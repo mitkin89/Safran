@@ -1,0 +1,4319 @@
+[
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "5:1",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "1a77d6349add501fcd17646d63ee55c0e0842b1265537a721baa0dbd5ffc2ff4",
+      "germanMainTextSha256": "8ed2a50af211dce19b1a226588a074570df8bf9df9a107f0f91b74a52a2321a9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "den Samenflüssigen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "wen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "der Samenflüssige",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "wer",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "den Samenflüssigen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "bewegt,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "wen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "der Samenflüssige",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "bewegt,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Speisen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und Getränke",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "tauchfähige",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Geräte",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "durch Be-Berührung,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "durch Tragen.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Josua",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "als Regel:",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Jeder,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Kleider",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "während",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "seiner Berührung",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "verunreinigt,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Speisen",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "und Getränke,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "dass sie",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "(unrein)",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Klammer verdeutlicht die Art des ersten Grades."
+        },
+        {
+          "de": "ersten Grades",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "werden,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "und Hände,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "dass sie",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "zweiten Grades",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "werden,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "weder",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "einen Menschen",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "irdene",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "Geräte.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Nachdem",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "er sich",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "von den ihn verunreinigenden Gegenständen",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "getrennt hat,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Getränke,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "dass sie",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "(unrein)",
+          "he": [],
+          "displayAt": 51,
+          "note": "Die Klammer verdeutlicht die Art des ersten Grades."
+        },
+        {
+          "de": "ersten Grades",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "werden,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "und die Speisen",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "und Hände,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "dass sie",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "zweiten Grades",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "werden,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "Kleider.",
+          "he": [
+            58
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7
+          ],
+          "reason": "Die Berliner Ausgabe hat kein eigenes Wort für das hebräische Objektzeichen."
+        },
+        {
+          "he": [
+            38
+          ],
+          "reason": "Die Negation in ואינו geht in die deutsche Paarformel „weder … noch“ ein."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "5:2",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "0e1ad5c19172faca7921b8f29ebaaa3843563c7dee809ecc3a3b394520cd98d8",
+      "germanMainTextSha256": "320e62f93e8b663497cfbdd9e95d5140866da4906a1d8d5ef4d6d43fbc790355"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Noch",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "andere",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Regel",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "er:",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            3
+          ],
+          "note": "אמרו hat einen pluralischen Sprecher („sie sagten“); die Berliner Ausgabe schreibt „sagt er“."
+        },
+        {
+          "de": "Alles,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "einem Samenflüssigen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "getragen wird,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Aber alles,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "worauf",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ein Samenflüssiger",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "getragen wird,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "mit Ausnahme",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "der Gegenstände,",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Ausgabe ergänzt „Gegenstände“ als Bezugswort des partizipialen הראוי."
+        },
+        {
+          "de": "die",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "zum",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Lager",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und Sitz",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "geeignet sind",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "und des Menschen.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Wie ist das gemeint?",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "der Finger",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "eines Samenflüssigen",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "der Steinmauer",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "liegt,",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Ausgabe ergänzt das Liegen des Fingers ausdrücklich."
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "der Reine",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "oben",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Grade",
+          "he": [],
+          "displayAt": 30,
+          "note": "„Grade“ benennt die Stufen der Unreinheit, die im Hebräischen gezählt werden."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "(noch)",
+          "he": [],
+          "displayAt": 32,
+          "note": "„Noch“ erläutert die zusätzliche Stufe."
+        },
+        {
+          "de": "einen",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "(weiteren)",
+          "he": [],
+          "displayAt": 32,
+          "note": "„Weiteren“ erläutert die zusätzliche Stufe."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Ist er getrennt, so verunreinigt er einen Grad und macht einen untauglich.",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe schließt an den ersten Fall bereits einen eigenen Satz über Trennung mit einem Grad an. Kaufmann beginnt unmittelbar den Fall „Unreiner oben“."
+        },
+        {
+          "de": "Ist",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "der Unreine",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "oben",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "und der Reine",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "unten,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Grade",
+          "he": [],
+          "displayAt": 38,
+          "note": "„Grade“ benennt die gezählten Stufen."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Ist er getrennt,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            43
+          ],
+          "note": "Die Berliner Ausgabe nennt einen, Kaufmann שנים, zwei."
+        },
+        {
+          "de": "Grad",
+          "he": [],
+          "displayAt": 43,
+          "note": "„Grad“ benennt die gezählte Stufe."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "Liegen",
+          "he": [],
+          "displayAt": 46,
+          "note": "Die Ausgabe ergänzt das Liegen ausdrücklich."
+        },
+        {
+          "de": "Speisen",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "und Getränke",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "und (zum) Lager",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "und Sitz",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "oder (zur) Auflage",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "(geeignete Gegenstände)",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die Ausgabe erläutert die Gegenstände durch ihre Eignung als Auflage."
+        },
+        {
+          "de": "oben,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "verunreinigen sie",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            53
+          ],
+          "note": "Die Berliner Ausgabe nennt zwei, Kaufmann אחד, einen."
+        },
+        {
+          "de": "Grade",
+          "he": [],
+          "displayAt": 53,
+          "note": "„Grade“ benennt die gezählten Stufen."
+        },
+        {
+          "de": "und machen",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "Sind sie getrennt,",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 57,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "verunreinigen sie",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "Grad",
+          "he": [],
+          "displayAt": 58,
+          "note": "„Grad“ benennt die gezählte Stufe."
+        },
+        {
+          "de": "und machen",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "Befinden sich",
+          "he": [],
+          "displayAt": 61,
+          "note": "Die Ausgabe ergänzt die Lage ausdrücklich."
+        },
+        {
+          "de": "die (zum) Lager",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "und Sitz",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "(geeigneten Gegenstände)",
+          "he": [],
+          "displayAt": 62,
+          "note": "Die Ausgabe erläutert die Gegenstände durch ihre Eignung als Sitz."
+        },
+        {
+          "de": "unten,",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 64,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "verunreinigen sie",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "Grade",
+          "he": [],
+          "displayAt": 65,
+          "note": "„Grade“ benennt die gezählten Stufen."
+        },
+        {
+          "de": "und machen",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "Sind sie getrennt,",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 69,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "verunreinigen sie",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "Grade",
+          "he": [],
+          "displayAt": 70,
+          "note": "„Grade“ benennt die gezählten Stufen."
+        },
+        {
+          "de": "und machen",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "Sind",
+          "he": [],
+          "displayAt": 73,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "Speisen,",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "Getränke",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "und (zur) Auflage",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "(geeignete Gegenstände)",
+          "he": [],
+          "displayAt": 75,
+          "note": "Die Ausgabe erläutert die Gegenstände durch ihre Eignung als Auflage."
+        },
+        {
+          "de": "unten,",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 77,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            77
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            0,
+            74
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            7
+          ],
+          "reason": "גבי konkretisiert den Rücken des Samenflüssigen; „von einem Samenflüssigen“ nennt nur den Träger."
+        },
+        {
+          "he": [
+            16
+          ],
+          "reason": "מן gehört zu חוץ מן („mit Ausnahme“)."
+        },
+        {
+          "he": [
+            18
+          ],
+          "reason": "לטמא („unrein zu machen“) bleibt bei „zum Lager und Sitz geeignet“ unausgedrückt."
+        },
+        {
+          "he": [
+            23
+          ],
+          "reason": "Das Possessivsuffix wird durch den nachfolgenden Genitiv „eines Samenflüssigen“ ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "5:3",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "0fd9514f9a17caa25494f03607eb4eef55a606ff5217d49bfbe6467ff9a74c35",
+      "germanMainTextSha256": "7e981572285cc27f581f113dcdecaf067ef14faf5db1450314392e4039693f19"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Weil",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "sie sagten:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Alles,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "was trägt",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "dem Lager",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "getragen wird,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "außer",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "dem",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Menschen.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            11
+          ],
+          "note": "Der Berliner Text setzt „Menschen“, Kaufmann schreibt hier האדן statt האדם."
+        },
+        {
+          "de": "Alles,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "was trägt",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "dem Aas",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "getragen wird,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ist rein,",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Ausgabe wiederholt das Urteil „ist rein“ im zweiten Fall. Kaufmann schließt unmittelbar die Ausnahme an."
+        },
+        {
+          "de": "außer",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "dem",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "(Menschen)",
+          "he": [],
+          "displayAt": 20,
+          "note": "„Menschen“ ergänzt den Träger des Partizips."
+        },
+        {
+          "de": "der",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "(es)",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe setzt ein deutsches Pronomen zur Verdeutlichung des gemeinten Satzglieds."
+        },
+        {
+          "de": "bewegt.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            22
+          ],
+          "note": "Die Ausgabe nennt „Elieser“, während Kaufmann אלעזר („Eleasar“) schreibt."
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "wer trägt.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Alles",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "was trägt",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "dem Toten",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "getragen wird,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "außer,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "wenn (es oder er)",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Ausgabe verdeutlicht, dass ein Gegenstand oder eine Person überdachen kann."
+        },
+        {
+          "de": "ein Zelt bildet",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "dem. Menschen,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            36
+          ],
+          "note": "Die Ausgabe schreibt „dem. Menschen“; Kaufmann hat ואדן statt ואדם."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "(ihn)",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Berliner Ausgabe setzt ein deutsches Pronomen zur Verdeutlichung des gemeinten Satzglieds."
+        },
+        {
+          "de": "bewegt.",
+          "he": [
+            39
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6,
+            16,
+            30
+          ],
+          "reason": "גבי in על גבי wird im deutschen „auf“ nicht eigens wiedergegeben."
+        },
+        {
+          "he": [
+            10,
+            19,
+            34
+          ],
+          "reason": "מן gehört zur Ausnahmeformel חוץ מן."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "5:4",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "0a31cbab253dc7da2f2f3a139536ef0df5208132695a729007a2cfdba2b258f3",
+      "germanMainTextSha256": "d62d76f2c0b619670b88c5d112994a28e1693313b04d0eafd8096b47cb98e313"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Liegt",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Ausgabe ergänzt die Lage als Prädikat."
+        },
+        {
+          "de": "ein Teil",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "des Unreinen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "dem Reinen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "oder ein Teil",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "des Reinen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "dem Unreinen,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "das",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "dem Unreinen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Anhaftende",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "dem Reinen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "dem Reinen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Anhaftende",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "dem Unreinen,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "(der bisher Reine)",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Ausgabe identifiziert den Betroffenen als den bisher Reinen."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Liegt",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Ausgabe ergänzt die Lage als Prädikat."
+        },
+        {
+          "de": "ein Teil",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "des Unreinen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "dem Reinen,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "so ist er",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Lag",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Ausgabe ergänzt die Lage als Prädikat."
+        },
+        {
+          "de": "ein Teil",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "des Reinen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "dem Unreinen,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "(der bisher Reine)",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Ausgabe identifiziert den Betroffenen als den bisher Reinen."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            29
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "5:5",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "eea61e93f9258b021c1a6d01c68a62ef9326d615e616a813c4859d41569f2b9f",
+      "germanMainTextSha256": "10107597d362f097023a0510cc5f10bfd0fd110abf524ca000d827cb64f1a2dd"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Befindet sich",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Ausgabe ergänzt die Lage als Prädikat."
+        },
+        {
+          "de": "der Unreine",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "einem Teil",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "des Lagers",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und der Reine",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "einem Teil",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "des Lagers,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "(der bisher Reine)",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Ausgabe identifiziert den Betroffenen als den bisher Reinen."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Befindet sich",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Ausgabe ergänzt die Lage als Prädikat."
+        },
+        {
+          "de": "ein Teil",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "des Unreinen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "dem Lager",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder ein Teil",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "des Reinen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "dem Lager,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "(der Reine)",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Ausgabe identifiziert den Reinen als Betroffenen."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Es ergibt sich daraus, dass",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Unreinheit",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "durch den kleineren Teil",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "(des Lagers)",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Ausgabe benennt das Lager als Bezugsgegenstand des geringeren Teils."
+        },
+        {
+          "de": "eintritt",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "und herausgeht.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "So ist auch",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "ein Brotlaib",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Priesterhebe,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "einem Lager",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "liegt,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "ein Stück Papier",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "dazwischen",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "mag es",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "über",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "(ihm)",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "oder",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "(ihm)",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "liegen.",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Berliner Ausgabe ergänzt die im Hebräischen elliptische Handlung."
+        },
+        {
+          "de": "Und ebenso",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "bei einem",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "mit Hausaussatz behafteten",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Stein",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            47,
+            48
+          ],
+          "note": "Im Hebräischen sind „sagt“ und „macht unrein“ getrennt. Das deutsche Funktionsverb „erklärt“ trägt beide Funktionen."
+        },
+        {
+          "de": "(ihn)",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die Berliner Ausgabe setzt ein deutsches Pronomen zur Verdeutlichung des gemeinten Satzglieds."
+        },
+        {
+          "de": "bei diesem",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "für unrein.",
+          "he": [
+            48
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4
+          ],
+          "reason": "Kaufmann führt das Urteil „unrein“ bereits nach dem ersten Lagerfall auf, im Deutschen steht es erst nach beiden Fällen."
+        },
+        {
+          "he": [
+            20,
+            21
+          ],
+          "reason": "Kaufmann verdoppelt „Unreinheit tritt ein“. Die Berliner Ausgabe gibt die Folge einmal wieder."
+        },
+        {
+          "he": [
+            24,
+            26
+          ],
+          "reason": "Die Richtungspronomina „in ihn“ und „von ihm“ sind durch die Verben „eintritt“ und „herausgeht“ nur mitgedacht."
+        },
+        {
+          "he": [
+            34
+          ],
+          "reason": "Die Konjunktion wird als konditionales „wenn“ umgestaltet."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "5:6",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d2299e905634634c22c4149ec3be79132b0d2ba587cb1322473bc9c652be6433",
+      "germanMainTextSha256": "a7e246a81889e7fcbd769eb7eea548004f6edee728d465d2e5bbccd96685caf8"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "eines Samenflüssigen,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            1
+          ],
+          "note": "Bei Kaufmann wird der Samenflüssige unmittelbar berührt. Der deutsche Genitiv ordnet ihn dem nachgestellten Sitz und Lager zu."
+        },
+        {
+          "de": "einer am Blutfluß Leidenden,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            2
+          ],
+          "note": "Bei Kaufmann ist die Blutflüssige unmittelbar Objekt der Berührung. Der deutsche Genitiv hängt am nachfolgenden Sitz und Lager."
+        },
+        {
+          "de": "einer Menstruierenden,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            3
+          ],
+          "note": "Bei Kaufmann ist die Menstruierende unmittelbar Objekt der Berührung. Der deutsche Genitiv hängt am nachfolgenden Sitz und Lager."
+        },
+        {
+          "de": "einer Gebärerin,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            4
+          ],
+          "note": "Bei Kaufmann ist die Gebärende unmittelbar Objekt der Berührung. Der deutsche Genitiv hängt am nachfolgenden Sitz und Lager."
+        },
+        {
+          "de": "eines Aussätzigen,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            5
+          ],
+          "note": "Bei Kaufmann ist der Aussätzige unmittelbar Objekt der Berührung. Der deutsche Genitiv hängt am nachfolgenden Sitz und Lager."
+        },
+        {
+          "de": "Sitz",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Lager",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Grade",
+          "he": [],
+          "displayAt": 9,
+          "note": "„Grade“ benennt die gezählten Stufen."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "(weiteren)",
+          "he": [],
+          "displayAt": 11,
+          "note": "„Weiteren“ erläutert die zusätzliche Stufe."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Hat er sich",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "(davon)",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "getrennt,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Grad",
+          "he": [],
+          "displayAt": 14,
+          "note": "„Grad“ benennt die gezählte Stufe."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Die gleiche Bestimmung gilt",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "für den, der berührt,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "der bewegt,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "der trägt",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "getragen wird.",
+          "he": [
+            23
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            20
+          ],
+          "reason": "Der dritte Träger der Bestimmung wird im Deutschen ohne erneutes „gleich“ angefügt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "5:7",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "530c6972c107fec1cf5476d2d8af33b5ae292b4c8fb1cd407c34ef5748e69657",
+      "germanMainTextSha256": "b559d83bdb99caa2b5130f3f99bb31c4b00800f711623dfe1fff7877ca1b787f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "an den Ausfluss",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "des Samenflüssigen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "rührt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "oder an seinen Speichel,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "seinen Samen,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "seinen Urin",
+          "he": [
+            6,
+            7
+          ],
+          "note": "„Sein Urin“ gibt das mit Possessivsuffix stehende מימי רגליו wieder."
+        },
+        {
+          "de": "oder an das Blut",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "der Menstruierenden,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Grade",
+          "he": [],
+          "displayAt": 11,
+          "note": "„Grade“ benennt die gezählten Stufen."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Hat er sich",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "(davon)",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "getrennt,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Grad",
+          "he": [],
+          "displayAt": 16,
+          "note": "„Grad“ benennt die gezählte Stufe."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Die gleiche Bestimmung gilt",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "für den, der berührt,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "den, der bewegt.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            24
+          ],
+          "note": "Die Ausgabe nennt „Elieser“, während Kaufmann אלעזר („Eleasar“) schreibt."
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "für den, der trägt.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Das Possessivsuffix wird durch den folgenden Genitiv ausgedrückt."
+        },
+        {
+          "he": [
+            4,
+            6
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Aufzählung mit Kommas ausgedrückt."
+        },
+        {
+          "he": [
+            4
+          ],
+          "reason": "שכבת bezeichnet den Erguss, der im deutschen „Samen“ nicht eigens ausgedrückt ist."
+        },
+        {
+          "he": [
+            21
+          ],
+          "reason": "אחד wird neben dem deutschen „und“ nicht als eigenes „gleich“ wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "5:8",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d14dc290e2fb4d544c530e41a1c4f7c69884479644369e1c898e9db4234433a8",
+      "germanMainTextSha256": "7b56ca558f1458d1de2f44a9429a2eae38560479767d525149905b78e0e074e2"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "das Reitzeug",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "trägt",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "auf ihm",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "getragen wird",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "oder es bewegt,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Grade",
+          "he": [],
+          "displayAt": 7,
+          "note": "„Grade“ benennt die gezählten Stufen."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Hat er sich",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "(davon)",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "getrennt,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Grad",
+          "he": [],
+          "displayAt": 12,
+          "note": "„Grad“ benennt die gezählte Stufe."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Wer",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "das Aas",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "trägt",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "das Entsündigungswasser",
+          "he": [
+            19,
+            20
+          ],
+          "note": "Das zusammengesetzte Wort „Entsündigungswasser“ vereint Wasser und Entsündigungsopfer."
+        },
+        {
+          "de": "in solcher Menge,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "sprengen",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "kann,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Grade",
+          "he": [],
+          "displayAt": 26,
+          "note": "„Grade“ benennt die gezählten Stufen."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Hat er sich",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "(davon)",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "getrennt,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Grad",
+          "he": [],
+          "displayAt": 31,
+          "note": "„Grad“ benennt die gezählte Stufe."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            32
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1,
+            16
+          ],
+          "reason": "Die Berliner Ausgabe hat kein eigenes Wort für das hebräische Objektzeichen."
+        },
+        {
+          "he": [
+            18
+          ],
+          "reason": "Das Objektzeichen in ואת erhält neben dem „und“ keine eigene Wiedergabe."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "5:9",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "80aec587eade0eda6743f9ab9dbee2e64873fcbc6e28b56919d41b1ad3311a4b",
+      "germanMainTextSha256": "aa6ce07a649cb477ea02667153a1527eb511134a619e2d4b7c6c61fd2cc46f76"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "vom Aase",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Vogels",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "isst,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "(das Fleisch)",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Ausgabe benennt das Vogelfleisch als Bezugsgegenstand des hebräischen Pronomens."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "im",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Schlunde,",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Der deutsche „Schlund“ bezeichnet den Ort des Schluckens, בית הבליעה, mit einem Wort."
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Grade",
+          "he": [],
+          "displayAt": 8,
+          "note": "„Grade“ benennt die gezählten Stufen."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Hat er",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "seinen Kopf",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "in den Luftraum",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "des Ofens",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "gesteckt,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "so ist er",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "rein",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "der Ofen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Hat er",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "das (Vogelfleisch)",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Ausgabe benennt das Vogelfleisch als Bezugsgegenstand des hebräischen Suffixes."
+        },
+        {
+          "de": "ausgespien",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "hintergeschluckt,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Grad",
+          "he": [],
+          "displayAt": 22,
+          "note": "„Grad“ benennt die gezählte Stufe."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "So lange es",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "seinem Munde",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "bevor",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„Bevor“ entspricht der negierten Zeitformel עד שלא."
+        },
+        {
+          "de": "er es verschlingt,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "5:10",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "cfdb3f69ea61632ab5d9c95c8400e1967e4b6544bd10a7fa3d5b525ec892f983",
+      "germanMainTextSha256": "3f3c5442922f3b0618530d0c97022a9a5856f945f343c5accc05171611b8edd5"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "(totes)",
+          "he": [],
+          "displayAt": 1,
+          "note": "„Totes“ präzisiert den Zustand des Kriechtieres."
+        },
+        {
+          "de": "Kriechtier",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "berührt",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "(männlichen)",
+          "he": [],
+          "displayAt": 2,
+          "note": "„Männlichen“ erläutert den Samen."
+        },
+        {
+          "de": "Samen,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "oder einen durch",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "einen Toten",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Verunreinigten",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "oder einen Aussätzigen",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "in den Tagen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "seines Zählens",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Entsündigungswasser",
+          "he": [
+            9,
+            10
+          ],
+          "note": "Das zusammengesetzte Wort „Entsündigungswasser“ vereint Wasser und Entsündigungsopfer."
+        },
+        {
+          "de": "in einer Menge,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "zum Sprengen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ausreicht,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder ein Aas",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "oder Reitzeug",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Grad",
+          "he": [],
+          "displayAt": 18,
+          "note": "„Grad“ benennt die gezählte Stufe."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Das",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die Regel:",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Jeder,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "von allen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "in der Thora",
+          "he": [
+            29,
+            30
+          ],
+          "note": "Die Präposition und der geteilte Relativanschluss ש־בתורה werden im deutschen Attribut „in der Thora“ zusammengezogen."
+        },
+        {
+          "de": "(genannten)",
+          "he": [],
+          "displayAt": 30,
+          "note": "„Genannten“ ergänzt ein deutsches Verb zur Ortsbestimmung שבתורה."
+        },
+        {
+          "de": "Unreinheitserzeugern",
+          "he": [
+            27,
+            28
+          ],
+          "note": "„Unreinheitserzeugern“ fasst die Hauptursachen und die Unreinheit zusammen."
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Grad",
+          "he": [],
+          "displayAt": 32,
+          "note": "„Grad“ benennt die gezählte Stufe."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "untauglich",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "mit Ausnahme",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "des",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Menschen.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            37
+          ],
+          "note": "Die Ausgabe setzt „Menschen“, während Kaufmann an dieser Stelle האדן schreibt."
+        },
+        {
+          "de": "Hat er sich getrennt,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Grad",
+          "he": [],
+          "displayAt": 40,
+          "note": "„Grad“ benennt die gezählte Stufe."
+        },
+        {
+          "de": "und macht",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            41
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "שכבת bezeichnet den Erguss, der im deutschen „Samen“ nicht eigens ausgedrückt ist."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "5:11",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "147f9319c99e4bede0ab1fc35e959982a6ad2fd7b423579e7136ece6d4b1c7b9",
+      "germanMainTextSha256": "13b98318e9073697804b30f17421f6b7293be49b19a26ef85a18700b7c7172af"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Samenerguss",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "hatte,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "wie einer, der",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ein Kriechtier",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "berührte.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Wer",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "einer Menstruierenden",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "beiwohnte,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "wie ein durch",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "einen Toten",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Verunreinigter.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Nur",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "insofern",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "einer, der",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "einer Menstruierenden",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "beiwohnte,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "schwerer,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "als er",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Lager",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und Sitz",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "zu einer Unreinheit",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "leichten Grades",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "verunreinigt,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "dass sie",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Speisen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und Getränke",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "verunreinigen.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4,
+            11
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            10
+          ],
+          "reason": "ממנו bezeichnet den Vergleichspartner ausdrücklich. Die Ausgabe nennt ihn neben dem komparativischen „schwerer“ nicht noch einmal."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "5:12",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ee01bd2dfb97747834f07265fcaeeed60c81e0c7afd381e9ec6608c5528e7858",
+      "germanMainTextSha256": "1dd22272b2910974a1a95a8577f57a2fb2a8ddd2af0e9a67d57049814822a431"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgende",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "machen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "die Priesterhebe",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "untauglich:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Wer",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "eine Speise",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ersten Grades",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "isst,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "oder wer",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "eine Speise",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "zweiten Grades",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "isst,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "oder wer",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "unreine",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Getränke",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "trinkt,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "oder wer",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "mit seinem Kopfe",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und dem größten Teile seines Körpers",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "geschöpftes",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "taucht,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder ein Reiner",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "dessen Kopf",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "und den",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "größten Teil seines Körpers",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Log",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "geschöpftes",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "fielen,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "das Buch,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "die Hände,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "wer",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "am heutigen Tage",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ein Tauchbad nahm,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "und Speisen",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "und Geräte,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "durch Getränke",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "verunreinigt wurden.",
+          "he": [
+            34
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "Die Berliner Ausgabe hat kein eigenes Wort für das hebräische Objektzeichen."
+        },
+        {
+          "he": [
+            28,
+            29,
+            30
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        }
+      ]
+    }
+  }
+]

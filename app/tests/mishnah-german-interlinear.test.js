@@ -156,7 +156,7 @@ test('Numbering differences project only explicitly bound groups and preserve th
  assert.equal(JSON.stringify(v),before,'Projection never rewrites German or Kaufmann source');
 });
 
-for(const [seder,scope]of Object.entries(require('./fixtures/mishnah-german-sedarim.cjs')).filter(([,scope])=>!scope.mixedEditionReviews))test('The pinned reviewed '+scope.name+' German scope retains source-bound context reviews',()=>{
+for(const [seder,scope]of Object.entries(require('./fixtures/mishnah-german-sedarim.cjs')))test('The pinned reviewed '+scope.name+' German scope retains source-bound context reviews',()=>{
  const raw={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,'mishnah-textcrit-catalog.js'),'utf8'),raw);
  const dir=path.join(ROOT,'tools/mishnah-german'),reviews=new Map();
  for(const f of ['reviewed-prefixes.json',...fs.readdirSync(dir).filter(f=>/^context-review-.*\.json$/.test(f)).sort()])for(const r of JSON.parse(fs.readFileSync(path.join(dir,f),'utf8')))if(r.fullUnit)reviews.set([r.title,r.version,r.ref].join('|'),r);
@@ -166,7 +166,7 @@ for(const [seder,scope]of Object.entries(require('./fixtures/mishnah-german-seda
   tractates++;assert(scope.titles.includes(title),'Unexpected tractate '+title);const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),s);const b=s.window.MISHNAH_GERMAN_BOOKS[title];
   const kw={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,tc.file),'utf8'),kw);const witness=(kw.window.MISHNAH_TEXTCRIT||kw.window.MISHNAH_TEXTCRIT_BOOKS[title]).witnesses.K,k=witness.units;
   assert.equal(b.witnessSha256,witness.sha256,title+' authoritative Kaufmann encoding');
-  if(scope.wordReviewed)assert.deepEqual(Object.keys(b.versions).sort(),['goldschmidt','hoffmann']);
+  if(scope.wordReviewed)assert.deepEqual(Object.keys(b.versions).sort(),scope.onlyMischnajot?.includes(title)?['hoffmann']:['goldschmidt','hoffmann']);
   for(const [version,v]of Object.entries(b.versions)){
    const seen=new Set(),targets=new Set([...Object.keys(k),...Object.keys(v.units),...Object.keys(b.crossUnitSources||{})]);
    for(const target of targets){
@@ -433,18 +433,18 @@ test('The attribution in Berakhot 1:1 starts after the night watch',()=>{
 test('In Niddah 5:9 the German demonstrative translates אלו in both editions',()=>{
  const env={window:{}},title='Mishnah Niddah';
  vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),env);
- for(const [key,version] of Object.entries(env.window.MISHNAH_GERMAN_BOOKS[title].versions)){
+ for(const version of Object.values(env.window.MISHNAH_GERMAN_BOOKS[title].versions)){
   const unit=M.project(version,'5:9'),groups=M.displayPlan(unit);
   const demonstrative=groups.find(g=>g.he.includes(37)&&g.wordReviewed);
   assert.match(demonstrative.de,/^(dies|dieses)$/i);
   assert.equal(unit.he[37],'אלו');
-  assert.equal(unit.wordReviewed,key==='goldschmidt');
+  assert.equal(unit.wordReviewed,true);
   const copula=groups[groups.indexOf(demonstrative)+1];
   assert.match(copula.de,/^sind$/i);
   assert.equal(copula.he.length,0);
   assert.deepEqual(copula.displayHe,[38]);
   assert.equal(copula.wordReviewed,true);
-  assert.equal(groups.some(g=>!g.wordReviewed),key==='hoffmann');
+  assert(groups.every(g=>g.wordReviewed));
  }
 });
 

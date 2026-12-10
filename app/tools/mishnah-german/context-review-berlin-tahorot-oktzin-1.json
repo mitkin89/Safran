@@ -1,0 +1,2052 @@
+[
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "7ba1cf6f5529302dee525a243e6b9ab958e46b36f3d1756f7419b616aad0e0ea",
+      "germanMainTextSha256": "46f641ed4bd6b8b69f17e28a41645a283f7ac08233c24760bc4f98020896452f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alles,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Griff",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und nicht",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Schutz",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "wird unrein",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und lässt unrein werden,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "vereinigt sich",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "aber nicht.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Schutz,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "obwohl",
+          "he": [
+            10,
+            11,
+            12
+          ],
+          "note": "אף על פי ist die konzessive Einleitung."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Griff,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "wird unrein,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "lässt unrein werden",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "verunreinigt sich.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            17
+          ],
+          "note": "Kaufmann ומצטרף „und schließt sich an“ weicht vom gedruckten „verunreinigt sich“ ab."
+        },
+        {
+          "de": "(Was)",
+          "he": [],
+          "displayAt": 18,
+          "note": "Das deutsche Pronomen nimmt den im Hebräischen vorausgesetzten Satzteil wieder auf."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Schutz",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und nicht",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Griff",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "wird",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "und lässt",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "unrein werden.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "09fd0b15ad59c1e3efadff2149c3d562004a94c6704941b2d74a71351003b7e5",
+      "germanMainTextSha256": "f9914eb62c908e5434e4a99fb2552e17421de3ff372bcecf461a46f1e2aa05d6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Wurzeln",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "des Knoblauches,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "der Zwiebeln",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und der Kaflote,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "frisch",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "sind,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ihre",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Blattkrone,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "mag sie",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "frisch",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "trocken",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "sein,",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "und die Säule,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "soweit sie",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Genießbaren",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "die Wurzeln",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "des Lattichs,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "des Rettichs",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und der Steckrübe,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "….",
+          "he": []
+        },
+        {
+          "de": "Das sind",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Meir’s.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Die Wurzel",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "des",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "großen",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Rettichs",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "vereinigt sich,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "seine",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "feine Fasern",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "vereinigen sich",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "nicht.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Die Wurzel",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "der Fenchelmerke,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            37
+          ],
+          "note": "מינתה bezeichnet Minze. Die pflanzliche Bestimmung des Übersetzers weicht ab."
+        },
+        {
+          "de": "der Raute,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "der Feldgemüse",
+          "he": [
+            39,
+            40
+          ],
+          "note": "ירקות שדה erscheint als Kompositum."
+        },
+        {
+          "de": "und der Gartengemüse,",
+          "he": [
+            41,
+            42
+          ],
+          "note": "ירקות גינה erscheint als Kompositum."
+        },
+        {
+          "de": "die man ausgerodet hat,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "um sie",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "(neu)",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "einzusetzen,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "das Mittelstück",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "der Ähre,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ihre",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Hüllblätter",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "….",
+          "he": []
+        },
+        {
+          "de": "R.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Elasar",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "der Staub",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            53
+          ],
+          "note": "Die botanische Bestimmung von הסיג und die deutsche Benennung „Staub“ bleiben offen."
+        },
+        {
+          "de": "auf",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "den Wurzeln.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            55
+          ],
+          "note": "רצפית ist eine Pflanzenbezeichnung, während im Deutschen nur „Wurzeln“ steht."
+        },
+        {
+          "de": "(All)",
+          "he": [],
+          "displayAt": 57,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "diese",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "werden unrein,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "lassen unrein werden",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "und vereinigen sich.",
+          "he": [
+            60
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            56
+          ],
+          "reason": "הרי leitet im Hebräischen den Nachsatz ein."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "919eea73a08b4d0eb09ab04f20d0cd9054509166cadcb0b1871bafe4b1d10dd8",
+      "germanMainTextSha256": "cc3138da77de2ec657331b9e09a7815d96d32030441d17e563233e7c2faa6658"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgende",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "werden unrein",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und lassen unrein werden,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "vereinigen sich",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "aber nicht:",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Die Wurzeln",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "des Knoblauchs,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "der Zwiebeln",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und der Kaflote,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "trocken",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "sind,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "die Säule,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "soweit sie nicht",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Genießbaren",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "der Griff",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "der Rebe,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "von beiden Seiten",
+          "he": [
+            20,
+            22
+          ],
+          "note": "Die beidseits wiederholte Richtung מיכן … מיכן wird zusammengezogen."
+        },
+        {
+          "de": "(bis)",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "eine Handbreit",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "lang,",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "der Griff",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "der Traube,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "in jeder Länge,",
+          "he": [
+            25,
+            26
+          ],
+          "note": "כל שהוא („wie groß auch immer“) wird als Größenangabe wiedergegeben."
+        },
+        {
+          "de": "das Gerippe",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "leeren",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Traube,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "der Griff",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "des Dattelbüschels",
+          "he": [
+            31,
+            32
+          ],
+          "note": "Büschel der Dattel wird als Kompositum übersetzt."
+        },
+        {
+          "de": "(bis)",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "vier",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Handbreiten",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "lang,",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "der Halm",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Ähre",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "(bis)",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "drei",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Handbreiten",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "lang,",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "der Griff",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "von allen",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "(Früchten)",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "die",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "gewöhnlich (mit Sense oder Sichel)",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Übersetzung ergänzt Gewohnheit und Schneidegeräte zu הנקצרין."
+        },
+        {
+          "de": "abgeschnitten werden,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "(bis)",
+          "he": [],
+          "displayAt": 43,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "drei",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "(Handbreiten",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "lang)",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "von denen, die",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "gewöhnlich",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "abgeschnitten werden,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ihre Griff",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "und ihre Wurzeln",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "in jeder Länge",
+          "he": [
+            50,
+            51
+          ],
+          "note": "כל שהן umschreibt eine beliebige Größe."
+        },
+        {
+          "de": "und die Granen",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "der Ähren.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "(All)",
+          "he": [],
+          "displayAt": 55,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "diese",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "werden unrein,",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "lassen unrein werden,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "vereinigen sich",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "aber nicht.",
+          "he": [
+            58
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            21
+          ],
+          "reason": "Die Handbreite wird im Deutschen nur einmal für beide Seiten angegeben."
+        },
+        {
+          "he": [
+            54
+          ],
+          "reason": "הרי leitet den Nachsatz ein."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "2701baf5d089366deeeaa7893da4e2dda0a640dc3ff85e550ae557b809e675a1",
+      "germanMainTextSha256": "e98e3b7fa2159c4a2a9be191f7d98f229c84fbe8314b2aaddd5c51c863cb740c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgende",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "lassen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "unrein werden",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und vereinigen sich",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "nicht:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Die Wurzeln",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "der Kohlstengel",
+          "he": [
+            8,
+            9
+          ],
+          "note": "Stengel des Kohls ist deutsch ein Wort."
+        },
+        {
+          "de": "und die wiederausschlagenden Wurzeln",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "des Mangold",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und der weißen Rübe,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "gewöhnlich",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "geschnitten wird,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "auch wenn es ausgerissen wurde.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "bei allen",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "für unrein,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "bei den Wurzeln",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "der Kohlstengel",
+          "he": [
+            25,
+            26
+          ],
+          "note": "Das Kompositum gibt den Stengel des Kohls wieder."
+        },
+        {
+          "de": "und der weißen Rübe",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "für rein.",
+          "he": [
+            23
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            13,
+            14
+          ],
+          "reason": "בזמן את bleibt vor dem Relativsatz ohne eigene Wiedergabe."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "1a610c889ca6e2e7a4cfc077094f68d578ca0e476e2309298ab50d8d827bd8e0",
+      "germanMainTextSha256": "29239d61064b6f16810414b9d545dd052fff2063aa19ada4bf3b286e5cc35b94"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alle",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Griffe",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "von genießbaren (Früchten),",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "die man",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "auf der Tenne",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "zertreten hat,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "sind rein.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "(sie)",
+          "he": [],
+          "displayAt": 8,
+          "note": "Das deutsche Pronomen nimmt den im Hebräischen vorausgesetzten Satzteil wieder auf."
+        },
+        {
+          "de": "für unrein.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Der Stengel",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "einer Traube,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "die man",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "(von Beeren)",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "entblößte,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Blieb",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Beere",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "daran,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist er unrein.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Der Stiel",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "einer Dattel,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "den man",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "(von Datteln)",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "entblößte,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ist rein,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "blieb",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Dattel",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "daran,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ist er unrein.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Und ebenso",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "bei Hülsenfrüchten:",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "eine Schote,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "die man entleerte,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Blieb",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Kügelchen",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "drin,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ist sie unrein,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Elasar",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ben",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Asarja",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "bei Bohnen",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "für rein,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "bei",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "(anderen)",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "Hülsenfrüchten",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "für unrein,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "(die Schote)",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "bei ihrer Berührung",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "wünscht.",
+          "he": [
+            47
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "1:6",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "b3457a3ebbed4b8b483e04864d6631e48bb714aa7888e7a7e23f43204437a171",
+      "germanMainTextSha256": "8b88350bd71e80c3a6fe66ca473a5365b9125c6a76f0e21aed5ad6ff3224f33e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Stiele",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "von (frischen)",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und trockenen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Feigen,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "von Süßholz",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und Karoben",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "werden unrein,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "lassen unrein werden",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und vereinigen sich.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der Stiel",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "vom Kürbis.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Die Stiele",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "von Birnen,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Krustumilen,",
+          "he": [
+            18,
+            19
+          ],
+          "note": "Die auf zwei Kaufmann-Wörter verteilte Sortenbezeichnung steht im Deutschen zusammengeschrieben."
+        },
+        {
+          "de": "Mispeln,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "der Stiel",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "des Kürbis",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "in Handbreitenlänge,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "der Artischoke",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "in Handbreitenlänge,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Elasar",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ben R.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Zadok",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "(in der Länge von)",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "zwei Handbreiten,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "diese",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "werden unrein",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "und lassen unrein werden,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            37
+          ],
+          "note": "Bei Kaufmann steht nochmals מיטמין statt einer Kausativform für das Übertragen der Unreinheit."
+        },
+        {
+          "de": "vereinigen sich",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "aber nicht.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Alle",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "übrigen",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Stiele",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "und lassen",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "unrein werden.",
+          "he": [
+            46
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5,
+            6
+          ],
+          "reason": "הרי אלו ist im ersten Satz nicht eigens wiedergegeben."
+        },
+        {
+          "he": [
+            20
+          ],
+          "reason": "הפרישין (Quitten) fehlen zwischen Krustumilen und Mispeln."
+        },
+        {
+          "he": [
+            25
+          ],
+          "reason": "Der wiederholte „Stiel“ wird im Deutschen vor „der Artischoke“ mitverstanden."
+        },
+        {
+          "he": [
+            34
+          ],
+          "reason": "הרי leitet die Wiederaufnahme des Urteils ein."
+        }
+      ]
+    }
+  }
+]

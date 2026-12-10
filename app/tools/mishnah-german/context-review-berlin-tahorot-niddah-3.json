@@ -1,0 +1,1944 @@
+[
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "3:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "76382ee9e75827b9b278830cd357f7b9eda631994bf86c6d86fdd0c2b7b95929",
+      "germanMainTextSha256": "f52a64fb04355a00d9aca14e6cc27e8c765d67a700d6b002771921a772a49a63"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "einer Frau",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ein Stück",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "abgeht,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "dabei",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "eine Blutung",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "hat,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 6,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "ist sie unrein,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ist sie rein.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "In beiden Fällen",
+          "he": [
+            13,
+            14,
+            15,
+            16
+          ],
+          "note": "„In beiden Fällen“ gibt בין כך ובין כך als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "ist sie unrein.",
+          "he": [
+            17
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "3:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "1880cf524fa72cf1937575312b755e7d404bfd8fe96ef8f7154761c1dac45946",
+      "germanMainTextSha256": "ebff815f1a66514afe26ebf05e2dac1b3227e2d75589c97a115c16e01f184330"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ihr etwas",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "einer Schale,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "einem Haar,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "der Erde,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 8,
+          "note": "„oder“ ergänzt im Deutschen den Satz bei יבחושים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "roten",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Mücken",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Ähnliches",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "abgeht,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "soll sie es",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "in Wasser",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "legen.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "sie sich auflösen,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ist sie unrein,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "wenn nicht, ist sie rein.",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe schließt an das Auflösen der Stücke ein ausdrückliches Reinheitsurteil bei negativem Ergebnis an. In Kaufmann folgt nach טמאה unmittelbar der neue Fall der fischähnlichen Fehlgeburt."
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "sie etwas",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Fischen,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Heuschrecken,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Gewürm",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "oder Kriechtieren",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Ähnliches",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "verliert,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ist sie unrein,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "falls",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "dabei",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "eine Blutung",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "stattfand,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ist sie rein.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ihr etwas",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Haustieren,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Gewild",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "oder Vögeln",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Ähnliches",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "abgeht,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "gleichgültig, ob",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Tiefen,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            35,
+            37
+          ],
+          "note": "„Tiefen“ ist der Wortlaut im Berliner Datensatz. Im Zusammenhang der reinen und unreinen Tiere ist wohl „Tieren“ gemeint. Kaufmann wiederholt hier kein Substantiv."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 40,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "muss sie die Wartezeit",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "für ein männliches Kind",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "einhalten,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "falls",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "(der Abort)",
+          "he": [],
+          "displayAt": 39,
+          "note": "„(der Abort)“ ergänzt im Deutschen den Satz bei זכר, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "männlich ist,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "für ein weibliches,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "falls",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "er weiblich ist.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Kann man es",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "erkennen,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 48,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "muss sie die Wartezeit",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "für ein männliches",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "und weibliches Kind",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "einhalten.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Dieses sind",
+          "he": [],
+          "displayAt": 51,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "Meirs,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "Aber die Weisen",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "Was",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "etwas",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            59,
+            60
+          ],
+          "note": "„von“ gibt מצורת האדם als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Menschenform",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "hat,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "nicht als Kind.",
+          "he": [
+            62
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3,
+            5,
+            7
+          ],
+          "reason": "כמין („von der Art …“) wird bei jeder Art wiederholt. Im Deutschen steht einmal „Ähnliches“ für die Reihe."
+        },
+        {
+          "he": [
+            44
+          ],
+          "reason": "תשב wird bei der zweiten Bedingung nicht wiederholt. Die Forderung „die Wartezeit … einhalten“ gilt für beide Teile."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "3:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d88ee0d4756ba84c90d2cce75ab705f7727aeb78629da9d93d2ed3d10b5f4ef3",
+      "germanMainTextSha256": "315998d7cf87f51e46562d8ba2b7b58038b77adcba758d911bc7b38d6df14a2c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ihr",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ein „Schefir“",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "voll",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 4,
+          "note": "„oder“ ergänzt im Deutschen den Satz bei מלא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "voll",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 6,
+          "note": "„oder“ ergänzt im Deutschen den Satz bei מלא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "voller",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "„Genunim“",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "abgeht,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "braucht sie",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "die Befürchtung",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "wegen eines Kindes",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "zu haben.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "War",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 13,
+          "note": "„aber“ ergänzt im Deutschen den Satz bei מרוקם, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "„gewirkt“,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "muss sie die Wartezeit",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "für ein männliches",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und weibliches Kind",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "einhalten.",
+          "he": [
+            14
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            11
+          ],
+          "reason": "אם wird durch die Verberststellung „war es …“ ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "3:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "47db1e05059bcdb91ddc8ec53b4cf0040f77ee333ef13544611d90ebab84d2bf",
+      "germanMainTextSha256": "92b22cd2903c43d0d1b6b158e7868920d6f60399355bd32f29310d6f421a883c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ihr",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ein „Sandal“",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ein „Schilja“",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "abgeht,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "muss sie die Wartezeit",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "für ein männliches",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und weibliches Kind",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "einhalten.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "eine „Schilja“",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "im Hause",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 8,
+          "note": "„ist,“ ergänzt im Deutschen den Satz bei בבית, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 9,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Kopula verbindet „das Haus“ und „unrein“ im hebräischen Nominalsatz."
+        },
+        {
+          "de": "das Haus",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Nicht",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "etwa,",
+          "he": [],
+          "displayAt": 11,
+          "note": "„etwa,“ ergänzt im Deutschen den Satz bei לא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "weil die „Schilja“",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ein Kind",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "wäre,",
+          "he": [],
+          "displayAt": 13,
+          "note": "„wäre,“ ergänzt im Deutschen den Satz bei ולד, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "sondern",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "weil es keine",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "„Schilja“",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ohne",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„ohne“ gibt שאין עימה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Kind",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "gibt.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Das Kind",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "hat sich aufgelöst,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "bevor",
+          "he": [
+            25,
+            26
+          ],
+          "note": "„bevor“ gibt עד שלא als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "es zur Welt kam.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "3:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "884e1a90b1975d03aa7975690a26e8394c15bc4dcbe41c6881d9def7b2f8c132",
+      "germanMainTextSha256": "59cb7848caad6baacc6bcb96db688e95040ee1e0dfb4bba50c9fbd19434b6091"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "sie",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "einen Unbestimmten",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "oder einen Zwitter",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "zur Welt bringt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "muss sie die Wartezeit",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "für ein männliches",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und weibliches Kind",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "einhalten.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ein unbestimmtes",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und ein männliches Kind,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "einen Zwitter",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und ein männliches Kind,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "muss sie die Wartezeit",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "für ein männliches",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und weibliches Kind",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "einhalten.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ein unbestimmtes",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und ein weibliches Kind,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "einen Zwitter",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und ein weibliches Kind,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "braucht sie",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "(nur)",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "die Wartezeit",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "für ein weibliches Kind",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "einzuhalten.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "(ein Kind)",
+          "he": [],
+          "displayAt": 20,
+          "note": "„(ein Kind)“ ergänzt im Deutschen den Satz bei יצא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "gliedweise zerstückelt",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "zur Welt kam,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "in verkehrter Lage,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            26
+          ],
+          "note": "„So“ gibt hier die hebräische Feststellungspartikel הרי wieder."
+        },
+        {
+          "de": "gilt",
+          "he": [],
+          "displayAt": 28,
+          "note": "„gilt“ ergänzt im Deutschen den Satz bei כילוד, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "es",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "als geboren,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "sobald",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "der größte Teil seines Körpers",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "zur Welt kam.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Kam",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ein Kind",
+          "he": [],
+          "displayAt": 29,
+          "note": "„ein Kind“ ergänzt im Deutschen den Satz bei יצא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "in normaler Weise",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "zur Welt,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "(gilt es als geboren)",
+          "he": [],
+          "displayAt": 31,
+          "note": "„(gilt es als geboren)“ ergänzt im Deutschen den Satz bei משיצא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "der größte Teil",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "seines Kopfes",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "zur Welt kam.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Und",
+          "he": [],
+          "displayAt": 34,
+          "note": "„Und“ ergänzt im Deutschen den Satz bei איזה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "was",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "der größte Teil",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "des Kopfes?",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "seine Stirn",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "draußen war.",
+          "he": [
+            38
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "3:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "a8b007cc2f0355765a65b6b71ea0b557b79af0adca8dab19014d095bb0cc57de",
+      "germanMainTextSha256": "28b9cd9c87d73bb271e3c9e57464a312a6798e2007e1672dd3926af949a30f37"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "sie etwas zur Welt bringt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "von dem man",
+          "he": [],
+          "displayAt": 1,
+          "note": "„von dem man“ ergänzt im Deutschen den Satz bei ואין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "weiß,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "es ist,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 5,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "hält sie die Wartezeit",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "für ein männliches",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und weibliches Kind.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Weiß man aber gar nicht, ob es ein Kind war oder nicht, muss sie die Wartezeit für ein männliches und weibliches Kind und als Menstruierende einhalten.",
+          "he": [],
+          "displayAt": 7,
+          "note": "Diese zweite Fallunterscheidung ist in der Berliner Ausgabe ausformuliert. Der entsprechende Zusatz über die Menstruierende ist im Digital-Mishnah-Befund bei Kaufmann getilgt und gehört nicht zur indizierten Hauptwortfolge."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "3:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e1c866280e8852c66500ff30b2c8a3d473b87b5ac7ec93c7e13bedfd6faa7dbe",
+      "germanMainTextSha256": "313afc5d8f27a450abc98c658e7dbf05f429cb9ff20a1a9c321cfe03de6ab6e9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ihr",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "40.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "etwas abgeht,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "braucht sie",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "die Befürchtung",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "wegen eines Kindes",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "zu haben.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Am",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "41.",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„41.“ gibt ארבעים ואחד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Tag,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "muss sie die Wartezeit",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "für ein männliches",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und weibliches Kind",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "einhalten",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und sich als Menstruierende betrachten.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Ismael",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Am",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "41.",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„41.“ gibt ארבעים ואחד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Tage,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "muss sie die Wartezeit",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "(nur)",
+          "he": [],
+          "displayAt": 20,
+          "note": "„(nur)“ ergänzt im Deutschen den Satz bei לזכר, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für ein männliches Kind",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und als Menstruierende",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "einhalten;",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "81.",
+          "he": [
+            23,
+            24
+          ],
+          "note": "„81.“ gibt שמונים ואחד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Tage",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "muss sie sie",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "für ein männliches",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "und ein weibliches Kind",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und als Menstruierende",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "einhalten.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Denn",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "die Bildung",
+          "he": [],
+          "displayAt": 30,
+          "note": "„die Bildung“ ergänzt im Deutschen den Satz bei ניגמר, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "des männlichen Kindes",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "41.",
+          "he": [
+            31,
+            32
+          ],
+          "note": "„41.“ gibt לארבעים ואחד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Tage",
+          "he": [],
+          "displayAt": 31,
+          "note": "„Tage“ ergänzt im Deutschen den Satz bei לארבעים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "vollendet,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "des weiblichen",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "81.",
+          "he": [
+            34,
+            35
+          ],
+          "note": "„81.“ gibt לשמונים ואחד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Die Weisen",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Es ist kein Unterschied",
+          "he": [
+            38,
+            41
+          ],
+          "note": "„Es ist kein Unterschied“ gibt אחד ואחד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "hinsichtlich der Bildung",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "eines männlichen",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "weiblichen Kindes,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "bei beiden",
+          "he": [
+            44,
+            45
+          ],
+          "note": "„bei beiden“ gibt זה וזה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "(findet sie)",
+          "he": [],
+          "displayAt": 46,
+          "note": "„(findet sie)“ ergänzt im Deutschen den Satz bei לארבעים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "am",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "41.",
+          "he": [
+            46,
+            47
+          ],
+          "note": "„41.“ gibt לארבעים ואחד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "(statt).",
+          "he": [],
+          "displayAt": 46,
+          "note": "„(statt).“ ergänzt im Deutschen den Satz bei לארבעים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            42
+          ],
+          "reason": "Die zweite Formulierung בריית („Bildung“) bei der weiblichen Frucht wird im Deutschen von der ersten Stelle her mitverstanden."
+        }
+      ]
+    }
+  }
+]

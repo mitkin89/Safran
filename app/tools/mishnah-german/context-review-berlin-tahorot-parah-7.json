@@ -1,0 +1,3359 @@
+[
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "7:1",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "e2ad5b27f27f65b489f63e64964d5835701ef1fbfa9962cafd3c9768bcb9f2e8",
+      "germanMainTextSha256": "e718e53f680a3fb9fc0b221a042b07341adb4e9913da74a30990a24e5a57696b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Berliner Ausgabe ergänzt „Wenn“ im deutschen Satz zu חמשה."
+        },
+        {
+          "de": "fünf Personen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "fünf",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Fässer",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "für",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "fünf",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Weihungen",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "gefüllt haben,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und sich",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ונימלכו."
+        },
+        {
+          "de": "entschlossen haben,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "sie für",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Weihung",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "zu verwenden,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „oder“ im deutschen Satz zu לקדשן."
+        },
+        {
+          "de": "für",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Weihung,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "und sich",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ונימלכו."
+        },
+        {
+          "de": "entschlossen haben,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "sie für",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "fünf",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Weihungen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "zu verwenden,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "alle",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "tauglich.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „Wenn“ im deutschen Satz zu יחיד."
+        },
+        {
+          "de": "ein Einzelner",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "fünf",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Fässer",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "für",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "fünf",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Weihungen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "gefüllt hat,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "und sich",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ונימלך."
+        },
+        {
+          "de": "entschlossen hat,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "sie für",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Weihung",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "zu verwenden,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe ergänzt „so ist“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "nur",
+          "he": [
+            32,
+            34
+          ],
+          "note": "Das deutsche „nur“ gibt den Ausdruck אין אלא gemeinsam wieder."
+        },
+        {
+          "de": "das letzte",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "für",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Weihung,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "und sich",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ונימלך."
+        },
+        {
+          "de": "entschlossen hat,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "sie für",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "fünf",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Weihungen",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "zu verwenden,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "nur",
+          "he": [
+            43,
+            45
+          ],
+          "note": "Das deutsche „nur“ gibt den Ausdruck אין אלא gemeinsam wieder."
+        },
+        {
+          "de": "dasjenige",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "das er",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "zuerst",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "geweiht hat.",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "Hat er",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "zu jemanden",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "gesagt:",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "„Weihe",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "für dich",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "diese“,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 56,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "nur",
+          "he": [
+            55,
+            57
+          ],
+          "note": "Das deutsche „nur“ gibt den Ausdruck אין אלא gemeinsam wieder."
+        },
+        {
+          "de": "das erste",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "„weihe",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "für mich",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "diese,“",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "alle",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "tauglich.",
+          "he": [
+            65
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            53,
+            61
+          ],
+          "reason": "Der hebräische Objektanzeiger את hat kein eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "7:2",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "e9b6dc0b7fb99fa5de73aaa6496f4e58e5b54f697f5e8851607b778e59d2f91d",
+      "germanMainTextSha256": "83cc94760c5a393bdff26a6817602e6825ac66e0ef367fb870190a3e7fc09fd7"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "mit der einen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Hand",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "füllt",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "mit der anderen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Hand",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "eine Handlung",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ausführt,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "wenn er",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "für sich",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und für einen anderen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "füllt",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "für zwei",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "zu gleicher Zeit",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "füllt,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "sind [die Wasser]",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt „sind [die Wasser]“ im deutschen Satz zu פסולין."
+        },
+        {
+          "de": "beide",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "untauglich,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "denn eine Handlung",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "macht",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "beim Füllen,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "sei es",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "für ihn selbst",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "sei es",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "für einen anderen,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            17
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "7:3",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "b172df81b446109b70c2e837198f0932fa7690fe5fe4a391a5d8e6f37b7444bf",
+      "germanMainTextSha256": "e4ce36adf81fc65036ffa22abcc177d1f4480ebcd5f2b4405d87f2c0436912bb"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "mit einer",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Hand",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "weiht",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "mit der anderen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "eine Handlung",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ausführt,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "er es",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „er es“ im deutschen Satz zu לו."
+        },
+        {
+          "de": "für sich",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "tut,",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „tut,“ im deutschen Satz zu לו."
+        },
+        {
+          "de": "ist [das Wasser]",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „ist [das Wasser]“ im deutschen Satz zu פסול."
+        },
+        {
+          "de": "untauglich,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "er es",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „er es“ im deutschen Satz zu לאחר."
+        },
+        {
+          "de": "für einen anderen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "tut,",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „tut,“ im deutschen Satz zu לאחר."
+        },
+        {
+          "de": "ist [das Wasser]",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „ist [das Wasser]“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "tauglich.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Wenn jemand",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "für sich",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und einen anderen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "weiht,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu פסול."
+        },
+        {
+          "de": "seines",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "untauglich",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "und des anderen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "tauglich.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Wenn jemand",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "für zwei",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "zu gleicher Zeit",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "weiht,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu כשירין."
+        },
+        {
+          "de": "beides",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "tauglich.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6
+          ],
+          "reason": "Das zweite ידו („seine Hand“) ist durch „mit der anderen“ implizit."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "7:4",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "f61893c4351b1ceb3d127adce425257a54936f96b30ac066167d95193f5e578f",
+      "germanMainTextSha256": "b2b0773afcf990d3974020fc30315b64dd81adc593e98c0a14f3f7c47a50b841"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "„Weihe du",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "für mich",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und ich werde",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "für dich",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "weihen“,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "das erste",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "„fülle du",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "für mich",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und ich werde",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "für dich",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "füllen“,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "das letzte",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "tauglich.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "„Weibe",
+          "he": [],
+          "displayAt": 11,
+          "note": "Diese dritte Wechselvereinbarung („Weibe du für mich …“) mit dem Urteil „beide tauglich“ steht zusätzlich zwischen dem zweiten und dem letzten Fall."
+        },
+        {
+          "de": "du für mich",
+          "he": [],
+          "displayAt": 11,
+          "note": "Diese dritte Wechselvereinbarung („Weibe du für mich …“) mit dem Urteil „beide tauglich“ steht zusätzlich zwischen dem zweiten und dem letzten Fall."
+        },
+        {
+          "de": "und ich werde für dich füllen“,",
+          "he": [],
+          "displayAt": 11,
+          "note": "Diese dritte Wechselvereinbarung („Weibe du für mich …“) mit dem Urteil „beide tauglich“ steht zusätzlich zwischen dem zweiten und dem letzten Fall."
+        },
+        {
+          "de": "sind beide tauglich,",
+          "he": [],
+          "displayAt": 11,
+          "note": "Diese dritte Wechselvereinbarung („Weibe du für mich …“) mit dem Urteil „beide tauglich“ steht zusätzlich zwischen dem zweiten und dem letzten Fall."
+        },
+        {
+          "de": "„fülle du",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "für mich",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und ich werde",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "für dich",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "weihen“,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe ergänzt „sind“ im deutschen Satz zu פסולין."
+        },
+        {
+          "de": "beide",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            17
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "7:5",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "d5ad258dbbe032a2f3c834a4671b3832b0c955a3b90515ee2fc229768d0613f9",
+      "germanMainTextSha256": "aab9667a94ccb53e19451bdf8435e7d3bf5cf4d785672e0069c804e8518a74c8"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "für den eigenen Gebrauch",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und für Entsündigungswasser",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "füllt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "füllt",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "für den eigenen Gebrauch",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "zuerst",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und knüpft es",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "an die Tragstange,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und dann",
+          "he": [
+            9,
+            10
+          ],
+          "note": "Das deutsche „und dann“ gibt den Ausdruck ואחר כך gemeinsam wieder."
+        },
+        {
+          "de": "füllt er",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "für das Entsündigungswasser.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Hat er",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "für das Entsündigungswasser",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "zuerst",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "gefüllt",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und dann",
+          "he": [
+            19,
+            20
+          ],
+          "note": "Das deutsche „und dann“ gibt den Ausdruck ואחר כך gemeinsam wieder."
+        },
+        {
+          "de": "für den eigenen Gebrauch",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "gefüllt,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu פס."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            24,
+            25
+          ],
+          "note": "Das deutsche „untauglich.“ gibt den Ausdruck פס ול gemeinsam wieder."
+        },
+        {
+          "de": "Das für den eigenen Gebrauch",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "hängt er",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "nach hinten",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "und das",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "für das Entsündigungswasser",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "nach vorne,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "hat er",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "das für das Entsündigungswasser",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "nach hinten",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "gehängt,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu פס."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            38,
+            39
+          ],
+          "note": "Das deutsche „untauglich.“ gibt den Ausdruck פס ול gemeinsam wieder."
+        },
+        {
+          "de": "Ist",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "beides",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "für Entsündigungswasser,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "kann er",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "nach vorne",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "und eines",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "nach hinten",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "hängen,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "und es ist",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die Berliner Ausgabe ergänzt „und es ist“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "es [anders]",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die Berliner Ausgabe ergänzt „es [anders]“ im deutschen Satz zu שאיפשר."
+        },
+        {
+          "de": "nicht möglich ist.",
+          "he": [
+            50
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4,
+            12,
+            16,
+            22,
+            27,
+            35
+          ],
+          "reason": "Der hebräische Objektanzeiger את hat kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            14,
+            33
+          ],
+          "reason": "אם ist durch die deutsche Wortstellung des Bedingungssatzes ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "7:6",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "c523c6b01ccff258e27e4b0ac16f1d09c70a087a6f199ec120d3c3deac76b6b9",
+      "germanMainTextSha256": "27d670dbaf6359b161d2511685727cdacb6e4767c9b3248eaf4a7a4d2bbd0d58"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "den [geborgten]",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Berliner Ausgabe ergänzt „den [geborgten]“ im deutschen Satz zu החבל."
+        },
+        {
+          "de": "Strick",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "in der Hand",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "auf seinen Weg",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "mitnimmt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "bleibt es",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „bleibt es“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "wenn er",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "aber deshalb",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „aber deshalb“ im deutschen Satz zu ושלא."
+        },
+        {
+          "de": "von seinem Wege",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "abweicht,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu פס."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            8,
+            9
+          ],
+          "note": "Das deutsche „untauglich.“ gibt den Ausdruck פס ול gemeinsam wieder."
+        },
+        {
+          "de": "Dessentwillen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ist einer",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "an drei",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Festen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "nach Jabne",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "gegangen,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und am",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "dritten",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Feste",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "haben sie es",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ihm",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "als eine",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt „als eine“ im deutschen Satz zu הוריית."
+        },
+        {
+          "de": "nur für das eine Mal geltende",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Entscheidung",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "für tauglich erklärt.",
+          "he": [
+            17
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Der hebräische Objektanzeiger את hat kein eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "7:7",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "2581325930a681627276003aa80124c2714ae072c6b1c595f01c19c46dcd0383",
+      "germanMainTextSha256": "595e4b556b49b181b7adb9db46a2cd5438ec47ecba4811ce0d686e39c89d12de"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn man",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "den Strick",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "nach",
+          "he": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "note": "על יד על יד ist eine wiederholte adverbiale Wendung für das allmähliche Aufwickeln. Die Berliner Ausgabe benennt die Hand zusätzlich nochmals als Ort."
+        },
+        {
+          "de": "und nach",
+          "he": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "note": "על יד על יד ist eine wiederholte adverbiale Wendung für das allmähliche Aufwickeln. Die Berliner Ausgabe benennt die Hand zusätzlich nochmals als Ort."
+        },
+        {
+          "de": "auf",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "die Hand",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "windet,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "man ihn",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "erst zuletzt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "umwindet,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu פסול."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "sagte:",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Dieses",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "haben sie",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "als eine",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe ergänzt „als eine“ im deutschen Satz zu הוריית."
+        },
+        {
+          "de": "nur für das eine Mal geltende",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Entscheidung",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "für tauglich erklärt.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Der hebräische Objektanzeiger את hat kein eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "7:8",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "849a705d109576cee4953d86f9c1a1f6a1cb0b61911c5f0873d556856b48963c",
+      "germanMainTextSha256": "dbdfef265aff03ac523a24c1ac1786c66579185649e2c3b43e2fd6d1d55fb215"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn man",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "das Fass",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "wegstellt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "damit es nicht",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "zerbrochen wird,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "seine Öffnung",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "umstülpt,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            9,
+            10
+          ],
+          "note": "Das deutsche „um“ gibt den Ausdruck על מנת gemeinsam wieder."
+        },
+        {
+          "de": "es auszutrocknen,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "um",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „um“ im deutschen Satz zu למלות."
+        },
+        {
+          "de": "damit",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "zu weihen,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            12
+          ],
+          "note": "Kaufmann hat למלות („füllen“), die Berliner Übersetzung „weihen“."
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "geweihtes",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "[Wasser]",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „[Wasser]“ im deutschen Satz zu הקידוש."
+        },
+        {
+          "de": "darin",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "wegzutragen,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu פסול."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Wenn man",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "aus der",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Tränkrinne",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Scherben",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "wegräumt,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [
+            24,
+            25
+          ],
+          "note": "Das deutsche „damit“ gibt den Ausdruck אם בשביל gemeinsam wieder."
+        },
+        {
+          "de": "sie",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "mehr",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "fasse,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu כשרין."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "wenn,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Berliner Ausgabe ergänzt „sie“ im deutschen Satz zu מעכבין."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "stören,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "das Wasser",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "heraushebt,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu פסול."
+        },
+        {
+          "de": "untauglich,",
+          "he": [
+            41
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1,
+            17,
+            39
+          ],
+          "reason": "Der hebräische Objektanzeiger את hat kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            33
+          ],
+          "reason": "יהו bildet mit מעכבין die verbale Aussage. Im Deutschen steht „stören“."
+        },
+        {
+          "he": [
+            35
+          ],
+          "reason": "אותו („ihn“) wird beim Stören nicht eigens übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "7:9",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "c0a6bab7d3933d65ae197dc1d097bc41ab1cb4cc808f555f3d996997e5091f41",
+      "germanMainTextSha256": "1c5a4b8031f6b44bf84bd6b38e41a6d2cdbd6776713d4f258dfdf12a9da6b0b9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "während er",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "das Wasser",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "auf der",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Schulter",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "trägt,",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „trägt,“ im deutschen Satz zu כתיפו."
+        },
+        {
+          "de": "eine Gesetzesentscheidung",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "trifft",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "anderen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "den Weg",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "zeigt",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „oder“ im deutschen Satz zu הרג."
+        },
+        {
+          "de": "eine Schlange",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            13
+          ],
+          "note": "ו־ verbindet mit „und“. Die Berliner Ausgabe gibt die Glieder als Alternativen."
+        },
+        {
+          "de": "einen Skorpion",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "tötet",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Speisen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "nimmt,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "um sie zu verwahren,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu פסול."
+        },
+        {
+          "de": "untauglich,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Speisen,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "um sie zu geniessen,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "eine Schlange",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            22
+          ],
+          "note": "ו־ verbindet mit „und“. Die Berliner Ausgabe gibt die Glieder als Alternativen."
+        },
+        {
+          "de": "einen Skorpion,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ihm",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "im Wege sind,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "tauglich.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "sagte:",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Dies",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu הכלל."
+        },
+        {
+          "de": "der Grundsatz,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu דבר."
+        },
+        {
+          "de": "eine",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Sache,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "eine Handlung",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ausgeführt wird,",
+          "he": [],
+          "displayAt": 36,
+          "note": "Die Berliner Ausgabe ergänzt „ausgeführt wird,“ im deutschen Satz zu מלאכה."
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu פסול."
+        },
+        {
+          "de": "untauglich,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "gleichviel ob er",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "[deswegen]",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Berliner Ausgabe ergänzt „[deswegen]“ im deutschen Satz zu עמד."
+        },
+        {
+          "de": "stehen blieb",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 43,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu ודבר."
+        },
+        {
+          "de": "eine Sache,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "durch die",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "keine",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "Handlung",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ausgeführt wird,",
+          "he": [],
+          "displayAt": 46,
+          "note": "Die Berliner Ausgabe ergänzt „ausgeführt wird,“ im deutschen Satz zu מלאכה."
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 49,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu פסול."
+        },
+        {
+          "de": "untauglich,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "wenn er",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "stehen blieb,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "[deswegen]",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die Berliner Ausgabe ergänzt „[deswegen]“ im deutschen Satz zu עמד."
+        },
+        {
+          "de": "stehen geblieben,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 53,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "tauglich.",
+          "he": [
+            53
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            9
+          ],
+          "reason": "Der hebräische Objektanzeiger את hat kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            41
+          ],
+          "reason": "Kaufmann wiederholt עמד, im Deutschen steht nur „oder nicht“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "7:10",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "d3f6482ceb10885ebaf80cea4b6c43e523cbdb2456f3d049a7f86bbd044989a7",
+      "germanMainTextSha256": "3578aff326a1c05a7638afa6718ddaf79f8c2d4505e34e5b0fb27f01640df45c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "sein Wasser",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "einem Unreinen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "übergibt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu פסולין."
+        },
+        {
+          "de": "untauglich",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "einem Reinen,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu כשירין."
+        },
+        {
+          "de": "tauglich;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            8
+          ],
+          "note": "Kaufmann nennt אלעזר (Eleasar), die Berliner Ausgabe Elieser."
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Auch",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „wenn“ im deutschen Satz zu לטמא."
+        },
+        {
+          "de": "einem Unreinen,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu כשירין."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der Eigentümer",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "keine",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Handlung",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ausgeführt hat.",
+          "he": [
+            15
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Der hebräische Objektanzeiger את hat kein eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "7:11",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "c862ee65584c1d75f4d2036e104aa148d4e53507833ecad68ee4705e3a56c12a",
+      "germanMainTextSha256": "6625ec62355dfcfef236f2d9068afc4c666737f4cc6d77faeeac0de9afb27d44"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Berliner Ausgabe ergänzt „Wenn“ im deutschen Satz zu שנים."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "für Entsündigungswasser",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "füllen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "hilft",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „hilft“ im deutschen Satz zu והגביהו."
+        },
+        {
+          "de": "dem",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "anderen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "es aufheben,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            8
+          ],
+          "note": "ו־ verbindet mit „und“. Die Berliner Ausgabe gibt die Glieder als Alternativen."
+        },
+        {
+          "de": "einer",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "zieht",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "dem anderen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "einen Dorn",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "heraus,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu בקידוש."
+        },
+        {
+          "de": "für",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Weihung,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "für zwei",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Weihungen,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu פסול."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Auch",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "wenn es",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe ergänzt „wenn es“ im deutschen Satz zu בשני."
+        },
+        {
+          "de": "für zwei",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Weihungen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ist, ist es",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „ist, ist es“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "sie es",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "unter einander",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "abgemacht haben.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Die Berliner Verbform gibt den Zeitbezug ohne ein eigenes Hilfsverb für היה wieder."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "7:12",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "272d6c1f8fb1c5cc8bae1ebe486f3000c884b8570c21c789e0ffb99b47930ae0",
+      "germanMainTextSha256": "6aed0a1413eb72b72b2bd0e59177a3aaba50dc38c42776f18cfcdeeba9780026"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand etwas niederreisst",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "mit der",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Absicht,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "es wieder aufzurichten,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "bleibt [das Wasser]",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „bleibt [das Wasser]“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "hat er es wieder aufgerichtet,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu פסול."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Wenn jemand",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "[Feigen]",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „[Feigen]“ im deutschen Satz zu האוכל."
+        },
+        {
+          "de": "isst,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "mit der",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Absicht,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "davon zum Trocknen bei Seite zu legen,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu כשר."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "hat er davon bei Seite gelegt,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu פסול."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Hat er gegessen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "und übrig gelassen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "das, was",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "er noch in der Hand hat,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "einem Feigenbaum",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "geworfen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "in die",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "trockenden Feigen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "hinein,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe ergänzt „es“ im deutschen Satz zu יאבד."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "verloren geht,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu פסול."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            30
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5,
+            13
+          ],
+          "reason": "אם ist in der deutschen Verb-Erststellung des Bedingungssatzes ausgedrückt."
+        },
+        {
+          "he": [
+            16
+          ],
+          "reason": "Die Berliner Verbform gibt den Zeitbezug ohne ein eigenes Hilfsverb für היה wieder."
+        }
+      ]
+    }
+  }
+]

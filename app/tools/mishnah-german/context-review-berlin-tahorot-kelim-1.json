@@ -1,0 +1,4057 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "acefc6587618bda9de19158c99bf0237f03205c24a63ce08f9389bd020a68364",
+      "germanMainTextSha256": "72eb80a7922d9f7d3e0e9e922da6281e04f9972873bebd62d214298bccdc3da5"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Quellen-Unreinheiten",
+          "he": [
+            0,
+            1
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile אבות הטמאות."
+        },
+        {
+          "de": "sind:",
+          "he": [],
+          "displayAt": 0,
+          "note": "„sind:“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "Das",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "(tote)",
+          "he": [],
+          "displayAt": 2,
+          "note": "„(tote)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Kriechtier,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "(männliche)",
+          "he": [],
+          "displayAt": 4,
+          "note": "„(männliche)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Samen,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "durch eine Leiche",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Verunreinigte,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "der Aussätzige",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "den Tagen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "seiner Zählung,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Entsündigungswasser,",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile ומי חטאת."
+        },
+        {
+          "de": "das nicht",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "so viel",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Ausgabe ergänzt „als“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "man",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Ausgabe ergänzt „man“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "zu einer Besprengung",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "braucht.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Diese",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Menschen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und Geräte",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "durch Berührung,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "irdenes",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Gerät",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "dadurch, dass sie",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Ausgabe ergänzt „dadurch, dass sie“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "in dessen Hohlraum",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "sich befinden.",
+          "he": [],
+          "displayAt": 25,
+          "note": "„sich befinden.“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Sie",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "dadurch, dass sie",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Ausgabe ergänzt „dadurch, dass sie“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "getragen werden.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3
+          ],
+          "reason": "Bei שכבת זרע nennt die Ausgabe allein den Samen. Die Ausscheidung (שכבת) ist nicht gesondert bezeichnet."
+        },
+        {
+          "he": [
+            14
+          ],
+          "reason": "בהן („in ihnen“) ist in der deutschen Angabe der Menge nicht ausdrücklich wiedergegeben."
+        },
+        {
+          "he": [
+            17
+          ],
+          "reason": "הרי als hinweisende Einleitung ist vor „Diese“ nicht gesondert ausgedrückt."
+        },
+        {
+          "he": [
+            3,
+            5,
+            7,
+            11,
+            23
+          ],
+          "reason": "Das aufzählende ו־ ist in der deutschen Reihung nicht jedes Mal als „und“ ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b0d61ce2b15c0799fdc89e789093893be6f82e0f0e678ab8ebf487c8c8634ece",
+      "germanMainTextSha256": "8cc03774c32016f28a3f0881858755cfff8291859a21cf444ca537073cb74fb2"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Höher",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "als diese",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 2,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "[die Unreinheit von]",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "Aas",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Entsündigungswasser,",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile ומי חטאת."
+        },
+        {
+          "de": "das",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "so viel",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "als man",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Ausgabe ergänzt „als man“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "zu einer Besprengung",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "braucht;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "diese",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 10,
+          "note": "„auch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "den Menschen,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der sie trägt,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "derart, dass er",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 14,
+          "note": "„auch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "die Kleider,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "(die er berührt)",
+          "he": [],
+          "displayAt": 15,
+          "note": "„(die er berührt)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "verunreinigt;",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "doch",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "die Kleider",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "nicht unrein,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "wenn er jene bloss",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Ausgabe ergänzt „wenn er jene bloss“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "berührt.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6
+          ],
+          "reason": "בהן („in ihnen“) wird in der deutschen Mengenangabe nicht eigens genannt."
+        },
+        {
+          "he": [
+            11
+          ],
+          "reason": "Das Akkusativzeichen את hat kein eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "187298f48dbed15fb3b591a52dc063de69cef8aa0eb2c5e7c03e022b9daa7ab0",
+      "germanMainTextSha256": "1463c92df3e515c1cd261411887104ee1ea973518c724f08610f7ec88f5f0199"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Höher",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "als diese",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 2,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "(die Unreinheit desjenigen)",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "der",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "einer Menstruirenden",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "beigewohnt hat;",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "untere",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Lager",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "in gleicher Art wie",
+          "he": [],
+          "candidateHe": [
+            8
+          ],
+          "status": "uncertain",
+          "note": "Ein Teil der deutschen Vergleichsformel hat im Wortlaut von Kaufmann keine sichere Entsprechung."
+        },
+        {
+          "de": "die Oberdecke",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "(beim Flüssigen.)",
+          "he": [],
+          "displayAt": 8,
+          "note": "„(beim Flüssigen.)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Höher",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "als diese",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 11,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die Unreinheit von",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "dem Fluss",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "des Flüssigen,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "von seinem Speichel,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Samen",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile ושכבת זרעו."
+        },
+        {
+          "de": "und",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Urin,",
+          "he": [
+            16,
+            17
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile ומימי רגליו."
+        },
+        {
+          "de": "und",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "die des",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "Menstruations-Blutes,",
+          "he": [
+            18,
+            19
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile ודם הנידה."
+        },
+        {
+          "de": "denn",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "diese",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "durch Berührung",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "und durch Tragen.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Höher",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "als diese",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 26,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "(die Unreinheit vom)",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "Reitzeug",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "des Flüssigen,",
+          "he": [],
+          "displayAt": 26,
+          "note": "„des Flüssigen,“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "denn",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "dieser",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "jenes",
+          "he": [],
+          "displayAt": 28,
+          "note": "„jenes“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "selbst, wenn es",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Ausgabe ergänzt „selbst, wenn es“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "unter",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "grossen",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Steine",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "liegt.",
+          "he": [],
+          "displayAt": 29,
+          "note": "„liegt.“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Höher",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "des Reitzeugs",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 35,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die des",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "Lagers,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "dessen Berührung",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "gleiche Wirkung hat",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "dessen Tragung.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Höher",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "des Lagers",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 42,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die des",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "Flüssigen;",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "bewirkt",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [],
+          "displayAt": 45,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "des Lagers,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "das Lager",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die Ausgabe ergänzt „kann“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "eine Lager-Unreinheit",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "bewirken.",
+          "he": [
+            48
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7,
+            8
+          ],
+          "reason": "Die Berliner Fassung setzt das untere Lager mit einer Oberdecke beim Flüssigen vergleichend in Beziehung. Kaufmann hat die Präposition ב־ am Wort בעליון."
+        },
+        {
+          "he": [
+            43
+          ],
+          "reason": "שהזב nennt den Flüssigen erneut. Im Deutschen steht nur das Pronomen „er“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6af827ebb30fa6af071a25c3f91c462084f461885e2759ef9ad0255e158201a8",
+      "germanMainTextSha256": "3a610737c19f97da35668ceb7344630ca0822ab20f247081002c4d42f2c39637"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Höher",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "des Flüssigen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 3,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "einer am Blutfluss leidenden Frau;",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "den ihr Beiwohnenden.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Höher",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "der Flussleidenden",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 11,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "des Aussätzigen;",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "(ein Haus)",
+          "he": [],
+          "displayAt": 14,
+          "note": "„(ein Haus)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "durch hineingehen.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Höher",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "des Aussätzigen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 18,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "eines Totenknochens",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "von der Grösse eines Gerstenkorns;",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Ausgabe ergänzt „auf“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "sieben Tage.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Am schwersten",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 24,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "des Toten;",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "durch Bedachung,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "bei",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "allen",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "anderen Unreinen",
+          "he": [],
+          "displayAt": 32,
+          "note": "„anderen Unreinen“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "der Fall ist.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6
+          ],
+          "reason": "Das Akkusativzeichen bleibt im Deutschen unausgedrückt."
+        },
+        {
+          "he": [
+            22
+          ],
+          "reason": "טמאת („Unreinheit“) wird nach dem Verb des Verunreinigens nicht nochmals übersetzt."
+        },
+        {
+          "he": [
+            25
+          ],
+          "reason": "מכולם („als alle“) wird mit dem deutschen Superlativ vorausgesetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f9ebb607a08892ee7873556ef1ec17f561000d182bf200ef27f39dcb1db1ecf1",
+      "germanMainTextSha256": "a759e6258ef592edb6a30f257e435e5882d899ae231947fea2dd3057a4fd7323"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Zehn",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Grade",
+          "he": [],
+          "displayAt": 1,
+          "note": "„Grade“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "von Unreinheiten",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gehen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Mensehen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "aus.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Wer",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "bloss noch",
+          "he": [],
+          "displayAt": 5,
+          "note": "„bloss noch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "der Sühne",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ermangelt,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "dem ist",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Heiliges",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "verboten,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Hebe",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und Zehnt",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "jedoch erlaubt.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Wird",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ein Unreiner, der",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "heute",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "untergetaucht ist,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 16,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist ihm",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Heiliges",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "und Hebe",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "verboten,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Zehnt",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "jedoch erlaubt.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Wird",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "durch einen nächtlichen Zufall",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 25,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "sind ihm",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "alle drei",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "verboten.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Hat er",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "einer Menstruirenden",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "beigewohnt,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 31,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "untere",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Lager",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "in gleicher Weise wie",
+          "he": [],
+          "candidateHe": [
+            34
+          ],
+          "status": "uncertain",
+          "note": "Ein Teil der deutschen Vergleichsformel hat im Wortlaut von Kaufmann keine sichere Entsprechung."
+        },
+        {
+          "de": "die Oberdecke",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "(beim Flüssigen).",
+          "he": [],
+          "displayAt": 34,
+          "note": "„(beim Flüssigen).“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Wird",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ein Flüssiger,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "bloss",
+          "he": [],
+          "displayAt": 39,
+          "note": "„bloss“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Wahrnehmungen",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "gehabt,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 41,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Lager",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "und Sitz",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "und muss",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Quellwasser",
+          "he": [
+            46,
+            47
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile מים חיים."
+        },
+        {
+          "de": "untertauchen,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ist aber frei",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Opfer.",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "Wahrnehmungen,",
+          "he": [],
+          "displayAt": 52,
+          "note": "„Wahrnehmungen,“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 53,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 53,
+          "note": "„auch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "zum Opfer",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "verpflichtet.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "Wird",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "ein Aussätziger,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "bloss",
+          "he": [],
+          "displayAt": 58,
+          "note": "„bloss“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "eingeschlossen wird,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "(ein Haus)",
+          "he": [],
+          "displayAt": 60,
+          "note": "„(ein Haus)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "durch Hineingehen,",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "ist aber frei",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "der Pflicht,",
+          "he": [],
+          "displayAt": 63,
+          "note": "Die Ausgabe ergänzt „der Pflicht,“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "sein Haar wild wachsen zu lassen,",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "die Kleider einzureissen,",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "sich scheren zu lassen",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "Vögel",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "zu bringen;",
+          "he": [],
+          "displayAt": 69,
+          "note": "„zu bringen;“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "wird",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "entschieden als Aussätziger erklärt,",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 73,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "zu allem",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "Obigen",
+          "he": [],
+          "displayAt": 74,
+          "note": "„Obigen“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "verpflichtet.",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "Sondert sich",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "von ihm",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "ein Glied",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "ab,",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "woran",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "gehörig",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "Fleisch",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 82,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "verunreinigt es",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "beim Berühren",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "und Tragen,",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "durch Bedachung.",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "gehörig",
+          "he": [
+            92
+          ]
+        },
+        {
+          "de": "Fleisch",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "daran,",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 93,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "verunreinigt es",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "beim Berühren",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "und Tragen",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "und durch Bedachung.",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "Gehörig",
+          "he": [],
+          "displayAt": 97,
+          "note": "„Gehörig“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "Fleisch",
+          "he": [
+            98
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 97,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "ein Quantum,",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            99
+          ]
+        },
+        {
+          "de": "am Gliede",
+          "he": [],
+          "displayAt": 100,
+          "note": "„am Gliede“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "heilbar",
+          "he": [
+            100,
+            101
+          ],
+          "note": "„heilbar“ fasst לעלות ארוכה (zur Heilung gelangen) in einem deutschen Adjektiv zusammen."
+        },
+        {
+          "de": "war.",
+          "he": [],
+          "displayAt": 100,
+          "note": "„war.“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "Rabbi",
+          "he": [
+            102
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            103
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            104
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            105
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            107
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            108
+          ]
+        },
+        {
+          "de": "Stelle",
+          "he": [
+            107
+          ]
+        },
+        {
+          "de": "so viel",
+          "he": [
+            109
+          ]
+        },
+        {
+          "de": "Fleisch",
+          "he": [],
+          "displayAt": 109,
+          "note": "„Fleisch“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "vorhanden ist,",
+          "he": [
+            106
+          ]
+        },
+        {
+          "de": "dass man damit",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "in der Dicke eines",
+          "he": [
+            111
+          ]
+        },
+        {
+          "de": "Einschlagfadens",
+          "he": [
+            111,
+            112
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile כחוט ערב."
+        },
+        {
+          "de": "das Glied umgeben könnte,",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 113,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "genügt",
+          "he": [
+            113
+          ]
+        },
+        {
+          "de": "dies,",
+          "he": [
+            114
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            115
+          ]
+        },
+        {
+          "de": "Heilung",
+          "he": [
+            116
+          ]
+        },
+        {
+          "de": "zu bewirken.",
+          "he": [
+            115
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12,
+            21,
+            27,
+            35,
+            55
+          ],
+          "reason": "חזר („erneut, wiederum“) bleibt in den wiederholten Fallwechseln unausgedrückt."
+        },
+        {
+          "he": [
+            28
+          ],
+          "reason": "Die Wendung להיות („zu sein“) ist im deutschen Perfekt des Beiwohnens nicht getrennt ausgedrückt."
+        },
+        {
+          "he": [
+            64,
+            66
+          ],
+          "reason": "Das wiederholte „und von“ ist in der deutschen Infinitivreihe vor Einreißen und Scheren nur mitverstanden."
+        },
+        {
+          "he": [
+            86
+          ],
+          "reason": "Das wiederholte Verb מטמא ist im deutschen Gegensatz nach „aber nicht“ ausgelassen."
+        },
+        {
+          "he": [
+            88
+          ],
+          "reason": "Die Bedingung אם steckt in der Voranstellung „Ist …“."
+        },
+        {
+          "he": [
+            99,
+            100
+          ],
+          "reason": "Der Ausdruck כדי לעלות ארוכה bezeichnet die zur Heilung ausreichende Menge. Die deutsche Formulierung „das am Gliede heilbar war“ gibt das nur sinngemäß wieder."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "1:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "a6040bd36dadbdeb26000dc59105b83bc40051744d9294eea9212ddcb4937d77",
+      "germanMainTextSha256": "f9dc978bfb348b2a9331fd41c4ebb9ebecf897edb625bde9af2cbbf7bf9c1233"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Zehn",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Heiligkeitsgrade",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Das Land",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Israel",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ist heilig",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "vor allen",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "andern",
+          "he": [],
+          "displayAt": 7,
+          "note": "„andern“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Ländern.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Worin",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "besteht",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "dessen Heiligkeit?",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Darin,",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Ausgabe ergänzt „Darin,“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "dass man",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "von ihm",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "das Omer-Opfer,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "die Erstlinge",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und die zwei",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Brote",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "darbringen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "kann,",
+          "he": [],
+          "displayAt": 11,
+          "note": "„kann,“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "was",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "bei allen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "andern",
+          "he": [],
+          "displayAt": 22,
+          "note": "„andern“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Ländern",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "der Fall ist.",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Ausgabe ergänzt „der Fall ist.“ für den deutschen Satzanschluss."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            19,
+            20
+          ],
+          "reason": "מביאין כן („so darbringen“) ist im allgemeinen Ausdruck „der Fall ist“ vorausgesetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "1:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3767a70ff3d5214a67f72a157c4a9716045faa2208264af0a5b424623b1d224f",
+      "germanMainTextSha256": "413f68621e5225d6b03f63a58fc4d29ea141e65b75d43420bfc0bf2651fd494c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Mit Mauern",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "umgebene",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Städte",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "sind heiliger,",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile מקודש ות."
+        },
+        {
+          "de": "indem man",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "aus ihnen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die Aussätzigen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ausweisen",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "muss,",
+          "he": [],
+          "displayAt": 6,
+          "note": "„muss,“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "und",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "eine Leiche",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "zwar",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Ausgabe ergänzt „zwar“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "darin",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "so lange",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Ausgabe ergänzt „so lange“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "umhergetragen werden",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "darf,",
+          "he": [],
+          "displayAt": 9,
+          "note": "„darf,“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "bis",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 13,
+          "note": "„sie“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "bestatten",
+          "he": [],
+          "displayAt": 13,
+          "note": "„bestatten“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "will;",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ist sie",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "aber einmal",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Ausgabe ergänzt „aber einmal“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "hinausgekommen,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 15,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "darf man",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "wieder hineinbringen.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5
+          ],
+          "reason": "ממנה nennt ausdrücklich den Vergleich „als es“ (das Land). Die Berliner Fassung drückt nur den Komparativ aus."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "1:8",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "0cc389cf7a8f289b233a4829604f78ec6fa4fe07b7a9f46495854211da21c52d",
+      "germanMainTextSha256": "3adb50dbf583ceb5f5ef0969aaf7f3d532c9a1f1fd8c1d822a0749e36b3eb2ef"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Innerhalb",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Mauern",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "(Jerusalems)",
+          "he": [],
+          "displayAt": 2,
+          "note": "„(Jerusalems)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 3,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "der Raum",
+          "he": [],
+          "displayAt": 0,
+          "note": "„der Raum“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "noch",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "heiliger,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "daselbst",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "darf",
+          "he": [],
+          "displayAt": 5,
+          "note": "„darf“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "man",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "leichter",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Heiliges",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Zehnt",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "essen.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Der Tempelberg",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile הר הבית."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 13,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "noch",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "heiliger,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "diesen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "dürfen",
+          "he": [],
+          "displayAt": 20,
+          "note": "„dürfen“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "keine",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Flüssigen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": ",",
+          "he": []
+        },
+        {
+          "de": "keine",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Ausgabe wiederholt die verneinende Bestimmung für dieses Glied der Aufzählung."
+        },
+        {
+          "de": "am Blutfluss leidenden",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Ausgabe ergänzt „oder“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "menstruierenden Frauen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "keine",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Ausgabe wiederholt die verneinende Bestimmung für dieses Glied der Aufzählung."
+        },
+        {
+          "de": "Wöchnerinnen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "betreten.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Der Zwinger",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 23,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "noch",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "heiliger;",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "dort",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "darf",
+          "he": [],
+          "displayAt": 29,
+          "note": "„darf“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "kein",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Nichtisraelit",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "kein",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Ausgabe wiederholt die verneinende Bestimmung für dieses Glied der Aufzählung."
+        },
+        {
+          "de": "an",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Toten",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Verunreinigter",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "hinkommen.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Der Frauen-Vorhof",
+          "he": [
+            31,
+            32
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile עזרת הנשים."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 33,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "noch",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "heiliger;",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "da",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "darf",
+          "he": [],
+          "displayAt": 38,
+          "note": "„darf“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "kein",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Unreiner, der",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "heute",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "untergetaucht ist,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "eintreten,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "doch",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ist man",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "deswegen",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "kein",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Sündopfer",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "schuldig.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Der Israeliten-Vorhof",
+          "he": [
+            44,
+            45
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile עזרת ישראל."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 46,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "noch",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "heiliger,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "diesen",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "darf",
+          "he": [],
+          "displayAt": 51,
+          "note": "„darf“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "keiner",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "betreten,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "welcher",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 49,
+          "note": "„noch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "der Sühne",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "ermangelt,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "man ist",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "deshalb",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "ein Sündopfer",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "schuldig.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "Der Priester-Vorhof",
+          "he": [
+            56,
+            57
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile עזרת הכהנים."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 58,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "noch",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "heiliger,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "kein",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "Jisraël",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "(Nichtpriester)",
+          "he": [],
+          "displayAt": 61,
+          "note": "„(Nichtpriester)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "darf",
+          "he": [],
+          "displayAt": 62,
+          "note": "„darf“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "dahin",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "kommen,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "ausser",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "er es nötig hat,",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "um",
+          "he": [],
+          "displayAt": 67,
+          "note": "Die Ausgabe ergänzt „um“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "(beim Opfer)",
+          "he": [],
+          "displayAt": 67,
+          "note": "„(beim Opfer)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "die Handauflegung,",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "Schlachtung",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 69,
+          "note": "Die Ausgabe ergänzt „oder“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "Schwingung",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "vorzunehmen.",
+          "he": [],
+          "displayAt": 69,
+          "note": "Die Ausgabe ergänzt „vorzunehmen.“ für den deutschen Satzanschluss."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Der deutsche Genitivartikel vertritt den mit מן gebildeten Bezug auf die Stadtmauer."
+        },
+        {
+          "he": [
+            14,
+            24,
+            34,
+            47,
+            59
+          ],
+          "reason": "Die Vergleichsbezüge auf die jeweils vorige Stufe („als dieser/diese“) erscheinen nur als „noch“ beim Komparativ."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "1:9",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6006e2ccc89f4e1492b5a1d46fdaf8531f02d78bbbb3d9d2edf2878a23302645",
+      "germanMainTextSha256": "e821d22ab399249aa08e1ef8dd3bb5529de31abf07e747541365431353d1f4ff"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Der Raum",
+          "he": [],
+          "displayAt": 0,
+          "note": "„Der Raum“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "zwischen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "der Vorhalle",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und dem Altar",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 3,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "noch",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "heiliger,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "dahin",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "dürfen",
+          "he": [],
+          "displayAt": 10,
+          "note": "„dürfen“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "keine",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "fehlerhaften",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Priester",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "keine",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Ausgabe wiederholt die verneinende Bestimmung für dieses Glied der Aufzählung."
+        },
+        {
+          "de": "mit wild wachsendem",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Haupthaare",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "kommen.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Der Tempel",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 13,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "noch",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "heiliger,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "dahin",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "darf",
+          "he": [],
+          "displayAt": 16,
+          "note": "„darf“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "niemand",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "kommen,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "der nicht",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Ausgabe ergänzt „der nicht“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "vorher",
+          "he": [],
+          "displayAt": 19,
+          "note": "„vorher“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "seine Hände",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und Füsse",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "gewaschen hat.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Das Allerheiligste",
+          "he": [
+            22,
+            23,
+            24
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile בית קודש הקדשים."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 25,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "heiliger",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "als jene",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "(genannten Räume),",
+          "he": [],
+          "displayAt": 26,
+          "note": "„(genannten Räume),“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "denn",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "dies",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "darf",
+          "he": [],
+          "displayAt": 28,
+          "note": "„darf“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "bloss",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "der Hohepriester",
+          "he": [
+            31,
+            32
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile כהן גדול."
+        },
+        {
+          "de": "am Versöhnungstage",
+          "he": [
+            33,
+            34
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile ביום הכיפורים."
+        },
+        {
+          "de": "zur Zeit",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "des Dienstes",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "betreten.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Es sagt",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Jose:",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "In",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die Ausgabe ergänzt „In“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "fünf",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Dingen",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 45,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "der Raum",
+          "he": [],
+          "displayAt": 42,
+          "note": "„der Raum“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "zwischen",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "der Vorhalle",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "und dem Altar",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "dem Tempel",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "gleich,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "nämlich",
+          "he": [],
+          "displayAt": 47,
+          "note": "Die Ausgabe ergänzt „nämlich“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "dass",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "kein",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "fehlerhafter",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Priester,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "keiner",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die Ausgabe wiederholt die verneinende Bestimmung für dieses Glied der Aufzählung."
+        },
+        {
+          "de": "mit wild wachsendem",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "Haupthaar,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "keiner,",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die Ausgabe wiederholt die verneinende Bestimmung für dieses Glied der Aufzählung."
+        },
+        {
+          "de": "der",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "Wein",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "getrunken hat,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "keiner,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "Hände",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "und Füsse",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "gewaschen hat,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "dahin",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "kommen",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "darf,",
+          "he": [],
+          "displayAt": 58,
+          "note": "„darf,“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "und",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "ferner,",
+          "he": [],
+          "displayAt": 60,
+          "note": "Die Ausgabe ergänzt „ferner,“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "dass man sich",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "während",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "der Opferung des Räucherwerks",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 60,
+          "note": "„auch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "von dem Raume",
+          "he": [],
+          "displayAt": 61,
+          "note": "„von dem Raume“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "zwischen",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "der Vorhalle",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "und dem Altar",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "fernhalten muss.",
+          "he": [
+            60
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            18
+          ],
+          "reason": "אלא beschränkt den Zutritt positiv auf Gewaschene. Im deutschen Satz ist diese Einschränkung als doppelte Verneinung formuliert („niemand … der nicht“)."
+        },
+        {
+          "he": [
+            6,
+            48
+          ],
+          "reason": "בעלי („Träger“) ist in der Verdeutlichung „Priester“ impliziert; der Stand als Priester ist aus dem Zusammenhang ergänzt."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,3188 @@
+[
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "5:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b4ce953b2401ea5df27137b73e4b23f03c8b065c6f2c84913f9fc51839d5c1cf",
+      "germanMainTextSha256": "6c573abdddae8b78eebd60e891768e2427fad1378eb86e9dc54ca7581ba762bc"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wegen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "eines Kindes,",
+          "he": [],
+          "displayAt": 0,
+          "note": "„eines Kindes,“ ergänzt im Deutschen den Satz bei יוצא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "das",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "(Öffnung der)",
+          "he": [],
+          "displayAt": 1,
+          "note": "„(Öffnung der)“ ergänzt im Deutschen den Satz bei דופן, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Bauchwand",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "zur Welt kam,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "hält",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            2,
+            3
+          ],
+          "note": "Der überlieferte Berliner Haupttext lautet positiv „hält … die Wartezeit“. Kaufmann verneint mit אין יושבין."
+        },
+        {
+          "de": "(die Mutter)",
+          "he": [],
+          "displayAt": 3,
+          "note": "„(die Mutter)“ ergänzt im Deutschen den Satz bei יושבין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die Wartezeit",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "der Tage",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "der Unreinheit",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und der Tage",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "der Reinheit.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Aber",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "seinetwegen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ist man",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "zum Opfer",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "verpflichtet.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "wie ein regelmäßig Geborenes.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Alle",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Frauen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            21
+          ],
+          "note": "Kaufmann מיטמות bezeichnet das Unreinwerden der Frauen. Die aktive deutsche Fassung „verunreinigen“ lässt diesen Vorgang wie eine Übertragung an andere erscheinen."
+        },
+        {
+          "de": "im",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Vorraum,",
+          "he": [
+            22,
+            23
+          ],
+          "note": "„Vorraum,“ gibt בבית החיצון als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "denn es heißt:",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "„Blut",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ihr Fluss",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "in ihrem Fleische“.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Aber",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "der an Samenfluss Leidende",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "und, wer",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "eine Pollution",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "hat,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "erst,",
+          "he": [
+            33,
+            35
+          ],
+          "note": "„erst,“ gibt אינן עד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ihre Unreinheit",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "nach außen",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "gedrungen ist.",
+          "he": [
+            36
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "5:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6d7b7d77a589050b436de0420b9114e026855fb7785d516323ae52623b33b515",
+      "germanMainTextSha256": "d040ada83447b9a3b66d6991609a40e61bc3df4df3a247135106afc451adf362"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "man",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Priesterhebe",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "aß",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und spürte,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "seine Glieder",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "erbebten,",
+          "he": [
+            4,
+            5,
+            6
+          ],
+          "note": "„erbebten,“ gibt שני זדעזע ו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "soll man",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "das Glied",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "halten",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "die Hebe",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "hinunterschlingen.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Auch verunreinigen sie",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "bei jedem",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Quantum,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "sogar",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "bei dem",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "eines Senfkornes",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "oder bei",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "geringerem.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            11
+          ],
+          "reason": "Das Objektzeichen את hat keinen deutschen Einzelwortbezug."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "5:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8a6338a7f7ce2b934cd49d883cc98ea4c14b856378d9639cbc05c09ef6054e8a",
+      "germanMainTextSha256": "acbf40d1896cdaa5173393f39383d251a5150f4051829d7758da8ac995bcc737"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Mädchen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "als Menstruierende",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "unrein werden,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "zehn",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "wegen des Blutflusses.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Ein Knabe",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "wegen des Samenflusses",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            15
+          ],
+          "note": "Der hebräische Haupttext hat בנידה („durch Menstruation“), die Berliner Ausgabe „wegen des Samenflusses“ für den Knaben."
+        },
+        {
+          "de": "unrein werden",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "wegen Aussatzes",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "unrein werden",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            18,
+            19
+          ],
+          "note": "„und“ gibt ומיט מא als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "als ein",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Totenunreiner",
+          "he": [
+            20,
+            21
+          ],
+          "note": "„Totenunreiner“ gibt בטמא מת als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "unrein werden,",
+          "he": [
+            18,
+            19
+          ],
+          "note": "„unrein werden,“ gibt ומיט מא als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "verpflichtet",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "zur Schwagerehe",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "und befreit",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "der Schwagerehe.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Er lässt",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "von der Priesterhebe",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "genießen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und macht",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "zur",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Hebe",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "unfähig.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Er erbt",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "und lässt erben.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Wer ihn tötet,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ist schuldig.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Auch ist",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "für seinen Vater,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "seine Mutter",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "und alle",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "seine Verwandten",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "wie ein",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "vollkommenes",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "(richtiges Kind)",
+          "he": [],
+          "displayAt": 43,
+          "note": "„(richtiges Kind)“ ergänzt im Deutschen den Satz bei שלם, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Familienmitglied.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            42
+          ],
+          "note": "כחתן bedeutet „wie ein Bräutigam“. Die deutsche Ausgabe umschreibt umfassender als „Familienmitglied“."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8
+          ],
+          "reason": "ימים steht neben der Zahl ausdrücklich; „mit zehn“ lässt die Tage mitverstehen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "5:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "a2b46ba287a42b25d7c74e805fe174a868204d9a57a911db8fdbbc4093d4c903",
+      "germanMainTextSha256": "01c38f38752675b20e2b807b8ea9942bc7f5dfd91ebb80704e3cd2a2d9e986e1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Mädchen von",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Jahren",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "durch Beiwohnung",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "geehelicht.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Und",
+          "he": [],
+          "displayAt": 7,
+          "note": "„Und“ ergänzt im Deutschen den Satz bei בא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "der Schwager",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ihr",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "beiwohnt,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "hat er sie sich zugeeignet.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Durch es",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "wird man",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "wegen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "(Schändung)",
+          "he": [],
+          "displayAt": 13,
+          "note": "„(Schändung)“ ergänzt im Deutschen den Satz bei משם, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "einer",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Ehefrau",
+          "he": [
+            14,
+            15
+          ],
+          "note": "„Ehefrau“ gibt אשת איש als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "schuldig.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Auch verunreinigt es",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "seinen Gatten,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "so dass er",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sein",
+          "he": [],
+          "displayAt": 20,
+          "note": "„sein“ ergänzt im Deutschen den Satz bei משכב, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "unterstes",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Lager",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "verunreinigt,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "wie die Oberdecke",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "(eines Flußleidenden).",
+          "he": [],
+          "displayAt": 22,
+          "note": "„(eines Flußleidenden).“ ergänzt im Deutschen den Satz bei כעליון, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Ist",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "das Mädchen von 3 Jahren",
+          "he": [],
+          "displayAt": 23,
+          "note": "„das Mädchen von 3 Jahren“ ergänzt im Deutschen den Satz bei נישאת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "mit einem Priester",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "verheiratet,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "kann es",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Hebe",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "genießen.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Wohnte",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ihm",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Untauglicher",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "bei,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 32,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "macht er es",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "zum",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Priestertum",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Wohnte",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ihm",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "in der Tora",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "(als verboten)",
+          "he": [],
+          "displayAt": 39,
+          "note": "„(als verboten)“ ergänzt im Deutschen den Satz bei העריות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "genannten",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Verwandten",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "bei,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 42,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "werden sie",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "seinetwegen",
+          "he": [
+            43,
+            44
+          ],
+          "note": "„seinetwegen“ gibt על ידיה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "getötet,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "es selbst aber",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ist straffrei.",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "Bei einem",
+          "he": [],
+          "displayAt": 47,
+          "note": "„Bei einem“ ergänzt im Deutschen den Satz bei פחות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "geringeren",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "(Alter)",
+          "he": [],
+          "displayAt": 47,
+          "note": "„(Alter)“ ergänzt im Deutschen den Satz bei פחות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "ist es,",
+          "he": [],
+          "displayAt": 49,
+          "note": "„ist es,“ ergänzt im Deutschen den Satz bei כנותן, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "als ob man",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "einen Finger",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "ins Auge",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "legt.",
+          "he": [
+            49
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3,
+            4
+          ],
+          "reason": "Kaufmann und die rechtliche Altersangabe nennen nach drei Jahren ausdrücklich „und einen Tag“; der Berliner Haupttext lässt diesen Zusatz aus."
+        },
+        {
+          "he": [
+            17
+          ],
+          "reason": "Das Objektzeichen את beim Partner wird durch die deutsche Grammatik wiedergegeben."
+        },
+        {
+          "he": [
+            30
+          ],
+          "reason": "מכל („unter allen“) bleibt hier ohne eigenen Ausdruck."
+        },
+        {
+          "he": [
+            38
+          ],
+          "reason": "Das מן in מכל steht im Deutschen als partitiver Genitiv. „Alle“ für כל fehlt."
+        },
+        {
+          "he": [
+            48
+          ],
+          "reason": "מיכן („als dies“) bleibt in „bei einem geringeren (Alter)“ nur mitgedacht."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "5:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "9b233870e8081df7ffe1f5de37a8792a6b019f89f174a68fa51aa57156fb2b8d",
+      "germanMainTextSha256": "afd6bc792be984d50773803c3aedc6ce8459487e43c8f5d6218c547fa456c900"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ein Knabe von",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "9",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Jahre",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "seiner Schwägerin",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "beiwohnte,",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„beiwohnte,“ gibt שבא על als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 8,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "hat er sie sich zugeeignet,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "kann aber",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "erst,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "wenn er volljährig wird,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "einen Scheidebrief",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "geben.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Er",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            14,
+            16
+          ],
+          "note": "Die Berliner Ausgabe gibt nur das aktive „verunreinigt“ wieder. Kaufmann unterscheidet sein Unreinwerden (ומיטמא) von der Weitergabe (לטמא)."
+        },
+        {
+          "de": "wegen einer Menstruierenden",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "untere",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Lager",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "wie die Oberdecke",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "(eines Flußleidenden",
+          "he": [],
+          "displayAt": 19,
+          "note": "„(eines Flußleidenden“ ergänzt im Deutschen den Satz bei כעליון, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": ").",
+          "he": []
+        },
+        {
+          "de": "Er macht untauglich,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "lässt",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "die Priesterhebe",
+          "he": [],
+          "displayAt": 22,
+          "note": "„die Priesterhebe“ ergänzt im Deutschen den Satz bei מאכיל, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "genießen.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Er macht",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ein Tier",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "untauglich",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "für den",
+          "he": [
+            26,
+            27
+          ],
+          "note": "„für den“ gibt מעל גבי als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Altar",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "und es",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "seinetwegen",
+          "he": [
+            31,
+            32
+          ],
+          "note": "„seinetwegen“ gibt על ידיו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "gesteinigt.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "in der Tora",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "(als verboten)",
+          "he": [],
+          "displayAt": 38,
+          "note": "„(als verboten)“ ergänzt im Deutschen den Satz bei העריות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "genannten",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Verwandten",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "beiwohnt,",
+          "he": [
+            34,
+            35
+          ],
+          "note": "„beiwohnt,“ gibt בא על als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "werden sie",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "seinetwegen",
+          "he": [
+            42,
+            43
+          ],
+          "note": "„seinetwegen“ gibt על ידיו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "getötet.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Er ist aber",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "straffrei.",
+          "he": [
+            45
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            24
+          ],
+          "reason": "Das Akkusativzeichen את vor dem Tier bleibt im Deutschen ohne Einzelwort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "5:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f173d51bac31209d39406fc04d7749d1be21fdabc6b5fbca5cd43d2617c5f5d5",
+      "germanMainTextSha256": "6e08abef4a1cf9eadb80eb85f1304df83f77c6dc28eb54d9098b9859105b8aad"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Bei einem Mädchen von",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "11",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„11“ gibt אחת עשרה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Jahren",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die Gelübde",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "geprüft.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Bei einem Mädchen von",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "12",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„12“ gibt שתים עשרה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Jahren",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Tag",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 15,
+          "note": "„sind“ ergänzt im Deutschen den Satz bei קיימין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die Gelübde",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "gültig;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "man prüft",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "während des ganzen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "zwölften",
+          "he": [
+            18,
+            19
+          ],
+          "note": "„zwölften“ gibt שתים עשרה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Jahres.",
+          "he": [],
+          "displayAt": 18,
+          "note": "„Jahres.“ ergänzt im Deutschen den Satz bei שתים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Bei einem Knaben von",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "12",
+          "he": [
+            21,
+            22
+          ],
+          "note": "„12“ gibt שתים עשרה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Jahren",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Tage,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "die Gelübde",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "geprüft.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Bei einem Knaben von",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "13",
+          "he": [
+            29,
+            30
+          ],
+          "note": "„13“ gibt שלש עשרה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Jahren",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 35,
+          "note": "„sind“ ergänzt im Deutschen den Satz bei קיימין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die Gelübde",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "gültig;",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "man prüft",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "während des ganzen",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "dreizehnten",
+          "he": [
+            38,
+            39
+          ],
+          "note": "„dreizehnten“ gibt שלש עשרה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Jahres.",
+          "he": [],
+          "displayAt": 38,
+          "note": "„Jahres.“ ergänzt im Deutschen den Satz bei שלש, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Vor",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "diesem",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Zeitpunkte",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "gelten",
+          "he": [],
+          "displayAt": 57,
+          "note": "„gelten“ ergänzt im Deutschen den Satz bei נדרים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "ihre Gelübde",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "als Gelübde,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "ihre Heiligung",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "als Heiligung,",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "selbst wenn",
+          "he": [
+            43,
+            44,
+            45
+          ],
+          "note": "„selbst wenn“ gibt אף על פי als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "sie sagten:",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "wir",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "wissen,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "zu",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "wem",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "wir das Gelübde getan,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "zu",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "wem",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "wir die Heiligung ausgesprochen haben.",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "Nach",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "diesem",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "Zeitpunkte",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [],
+          "displayAt": 78,
+          "note": "„gilt“ ergänzt im Deutschen den Satz bei נדרים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "das Gelübde",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "als Gelübde,",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "ihre Heiligung",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "als Heiligung,",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "selbst wenn",
+          "he": [
+            64,
+            65,
+            66
+          ],
+          "note": "„selbst wenn“ gibt אף על פי als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "sie sagten:",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "wir",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "wissen",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "zu",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "wem",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "wir das Gelübde getan,",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "zu",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "wem",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "wir die Heiligung aussprachen.",
+          "he": [
+            76
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "5:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "33e278297a505039a86d0e4a80441e496b2385d5f322d8cd9e7d270922f340e2",
+      "germanMainTextSha256": "8b11b35848b541d0a43e46665e41806f3dac15a7f7f03f56e5e1dc9f3f473422"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Weisen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "gebrauchten",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "für die Frau",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ein Gleichnis:",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "unreife,",
+          "he": [],
+          "displayAt": 4,
+          "note": "In der ersten Reihe steht bei Kaufmann nur בוחל וצמל, die reifende und die reife Frucht. פגה wird erst anschließend erklärt."
+        },
+        {
+          "de": "heranreifende",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und reife Frucht.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "„Unreife Frucht“",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "heißt sie als",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Kind;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "„Reifende Frucht“",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "drückt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ihre",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Entwicklungszeit",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„Entwicklungszeit“ gibt ימי הנעורים als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "aus.",
+          "he": [],
+          "displayAt": 10,
+          "note": "„aus.“ ergänzt im Deutschen den Satz bei אילו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "In beiden Stadien",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„In beiden Stadien“ gibt בזו ובזו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "hat",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ihr Vater",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Recht",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "an ihrem Funde,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ihrer Hände",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Arbeit",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "und der Zerstörung",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ihrer Gelübde.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "„Reife Frucht“",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "heißt",
+          "he": [],
+          "displayAt": 24,
+          "note": "„heißt“ ergänzt im Deutschen den Satz bei שבגרה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "sie,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "wenn die Geschlechtsreife eingetreten ist.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Von nun an",
+          "he": [],
+          "displayAt": 25,
+          "note": "„Von nun an“ ergänzt im Deutschen den Satz bei ואין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "hat",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "der Vater",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "keine",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Macht",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "mehr",
+          "he": [],
+          "displayAt": 25,
+          "note": "„mehr“ ergänzt im Deutschen den Satz bei ואין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "über sie.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "5:8",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f2d7a03f073fadd7b94738b2a293433443f6115c59f542730a83611f02e1f101",
+      "germanMainTextSha256": "ae3f825cf6a6f525b955d98143adca05d6530a27634b463e26a8704f24596a75"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Welches",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Welches“ gibt אי זה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "sind",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ihre Anzeichen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "R.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "der Galiläer",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "wenn sich",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "der Brust",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "eine Falte",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "zeigt.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "die Brüste",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "sich neigen.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Ben",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Asai",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "die Brustwarze",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "dunkel wird.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "in dem Stadium,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "die Spitze",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "(die Warze),",
+          "he": [],
+          "displayAt": 30,
+          "note": "„(die Warze),“ ergänzt im Deutschen den Satz bei העוקץ, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "auf",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "die Hand",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "legt,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "einsinkt",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 33,
+          "note": "„nur“ ergänzt im Deutschen den Satz bei ושוהא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "langsam",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "sich wieder aufrichtet.",
+          "he": [
+            34
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "5:9",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3fa9ee67e8020409846f132473e49755ea3851c02705148cda8a0bb325e0463c",
+      "germanMainTextSha256": "2deb5cd2451f519845463d0a20029c745331270d9ead56cbe46d18a5cfe985be"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "eine",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Zwanzigjährige",
+          "he": [
+            0,
+            1,
+            2
+          ],
+          "note": "„Zwanzigjährige“ gibt בת עשרים שנה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "noch nicht",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Haare",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "hat,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "soll sie",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Beweis",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "bringen,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "dass sie",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "zwanzigjährig",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„zwanzigjährig“ gibt בת עשרים als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "und dass sie",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Ailonit",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ist;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 14,
+          "note": "„Dann“ verdeutlicht die Abfolge. Das Deutsche ergänzt den Übergang vor dem zugehörigen Satzteil."
+        },
+        {
+          "de": "braucht sie",
+          "he": [],
+          "displayAt": 15,
+          "note": "„braucht sie“ ergänzt im Deutschen den Satz bei חולצת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "weder",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "den Chalizaakt zu vollziehen,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "wird an ihr die Schwagerehe vollzogen.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "eine",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Zwanzigjähriger",
+          "he": [
+            18,
+            19,
+            20
+          ],
+          "note": "„Zwanzigjähriger“ gibt בן עשרים שנה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "noch nicht",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Haare",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "hat,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "soll er",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "(man)",
+          "he": [],
+          "displayAt": 25,
+          "note": "„(man)“ ergänzt im Deutschen den Satz bei יביא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Beweis",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "bringen,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "dass er",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "zwanzigjährig",
+          "he": [
+            28,
+            29,
+            30
+          ],
+          "note": "„zwanzigjährig“ gibt בן עשרים שנה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "ist",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und dass er",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "die Merkmale",
+          "he": [],
+          "displayAt": 32,
+          "note": "„die Merkmale“ ergänzt im Deutschen den Satz bei סריס, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "eines Saris",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "hat,",
+          "he": [],
+          "displayAt": 32,
+          "note": "„hat,“ ergänzt im Deutschen den Satz bei סריס, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 33,
+          "note": "„Dann“ verdeutlicht die Abfolge. Das Deutsche ergänzt den Übergang vor dem zugehörigen Satzteil."
+        },
+        {
+          "de": "wird an ihm",
+          "he": [],
+          "displayAt": 34,
+          "note": "„wird an ihm“ ergänzt im Deutschen den Satz bei חולץ, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "weder",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "der Chalizaakt vollzogen,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "vollzieht er die Schwagerehe.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Dieses",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Übersetzung ergänzt die Kopula im hebräischen Nominalsatz. Das zuvor stehende Demonstrativpronomen entspricht ausdrücklich אלו."
+        },
+        {
+          "de": "die Worte der",
+          "he": [
+            38
+          ],
+          "note": "Die Übersetzung gibt כדברי als „die Worte der“ wieder. Das vergleichende כ־ ist nicht eigens übersetzt."
+        },
+        {
+          "de": "Bet",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Hillel.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Bet",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Schammai",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "beide",
+          "he": [
+            44,
+            45
+          ],
+          "note": "„beide“ gibt זה וזה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "achtzehnjährig.",
+          "he": [
+            46,
+            47,
+            48
+          ],
+          "note": "„achtzehnjährig.“ gibt בני שמונה עשרה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "R.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "bei Männern",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 53,
+          "note": "„ist es“ ergänzt im Deutschen den Satz bei כדברי, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "wie die Worte der",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "Bet",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "Hillel,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "bei Frauen",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "wie die Worte der",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "Bet",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "Schammai,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "weil die Frau",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "schneller",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "(zur Reife)",
+          "he": [],
+          "displayAt": 62,
+          "note": "„(zur Reife)“ ergänzt im Deutschen den Satz bei לבוא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "kommt",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "der Mann.",
+          "he": [
+            64
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

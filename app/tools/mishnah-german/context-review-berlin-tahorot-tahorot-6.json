@@ -1,0 +1,3429 @@
+[
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "6:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "904b70c66c87c6ae22da779eeb87749644c29365cd3e9e6fdadbc86e18fa138e",
+      "germanMainTextSha256": "5ad18e1557be274f446afc2c838ebf55d898e495a2c957d73ccc8eaa430bdecf"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "War",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ein Ort",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Privatgebiet",
+          "he": [
+            2,
+            3
+          ],
+          "note": "„Privatgebiet“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "und ist",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "öffentliches",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Gebiet",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "geworden,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und ist dann wieder",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Privatgebiet",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Privatgebiet“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "geworden,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 14,
+          "note": "„so ist“ ergänzt im Deutschen den Satz bei ספיקו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "ein Zweifelfall",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "auf ihm,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "während er",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Privatgebiet",
+          "he": [
+            12,
+            13
+          ],
+          "note": "„Privatgebiet“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "war,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "während er",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "öffentliches",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Gebiet",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "war,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "War jemand dem Tode nahe",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "in einem",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Privatgebiet,",
+          "he": [
+            22,
+            23
+          ],
+          "note": "„Privatgebiet,“ gibt ברשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "man hat ihn",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "nach einem",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "öffentlichen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Gebiet",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "hinausgeschafft",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "und dann wieder",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "nach einem",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Privatgebiet",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„Privatgebiet“ gibt לרשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "zurückgebracht,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 33,
+          "note": "„so ist“ ergänzt im Deutschen den Satz bei ספיקו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "ein dadurch entstandener Zweifelfall",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "[für die Zeit],",
+          "he": [],
+          "displayAt": 30,
+          "note": "„[für die Zeit],“ ergänzt im Deutschen den Satz bei כשהוא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "während er",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Privatgebiet",
+          "he": [
+            31,
+            32
+          ],
+          "note": "„Privatgebiet“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "war",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "während er",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "öffentlichen",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Gebiet",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "war,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "rein;",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Das",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "öffentliche",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "Gebiet",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ist dazwischen getreten.",
+          "he": [
+            45
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            19,
+            38
+          ],
+          "reason": "Der Zweifelfall wird im Deutschen beim öffentlichen Gebiet jeweils nur aus der ersten Satzhälfte verstanden."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "6:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "7de567769f1ec6ad51428618dbc7e6757c5cc53a5cbb41e0b7737898b9abc192",
+      "germanMainTextSha256": "ee4275b491cfdf44f0cfd416166ff5224718ea61daa0c2e25948262938183bf5"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Vier",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Zweifelfälle",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Josua",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "für unrein,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und die Weisen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "erklären",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 6,
+          "note": "„sie“ ergänzt im Deutschen den Satz bei מטהרין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für rein.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Welches sind diese?",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 9,
+          "note": "„Wenn“ ergänzt im Deutschen den Satz bei עומד, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "der Unreine",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "steht",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und der Reine",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "vorübergeht,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 13,
+          "note": "„wenn“ ergänzt im Deutschen den Satz bei עומד, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "der Reine",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "steht",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und der Unreine",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "vorübergeht,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 16,
+          "note": "„wenn“ ergänzt im Deutschen den Satz bei הטומאה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "das Unreine",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [],
+          "displayAt": 17,
+          "note": "„sich“ ergänzt im Deutschen den Satz bei ברשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "in eine im",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Privatgebiet",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„Privatgebiet“ gibt ברשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "und das Reine",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "in einem",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "öffentlichen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Gebiet,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "das Reine",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [],
+          "displayAt": 23,
+          "note": "„sich“ ergänzt im Deutschen den Satz bei ברשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "in einem",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Privatgebiet",
+          "he": [
+            23,
+            24
+          ],
+          "note": "„Privatgebiet“ gibt ברשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "und das Unreine",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "in einem",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "öffentlichen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Gebiet",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "befunden hat,",
+          "he": [],
+          "displayAt": 26,
+          "note": "„befunden hat,“ ergänzt im Deutschen den Satz bei ברשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "und es zweifelhaft ist, ob",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "eine Berührung stattgefunden hat",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ob",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "eine Überdachung stattgefunden hat",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ob",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "eine Bewegung stattgefunden hat",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Josua",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 45,
+          "note": "„es“ ergänzt im Deutschen den Satz bei מטמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für unrein,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "und die Weisen",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "erklären",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 47,
+          "note": "„es“ ergänzt im Deutschen den Satz bei מטהרין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für rein.",
+          "he": [
+            47
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            32,
+            37,
+            42
+          ],
+          "reason": "Die Verben für Berühren, Überdachen und Bewegen stehen bei Kaufmann in beiden Alternativen. In der deutschen Verneinung werden sie nicht wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "6:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "539404182e341912daf6bef1b7eb0a807c4b1c88f8639a494d818f44e87dd679",
+      "germanMainTextSha256": "ebd4a5b2587e07c286dcc2ffd2c7a587f33e991813258322ed76a285cb16d87b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Steht",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ein Baum",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "öffentlichem",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Gebiet",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und die Unreinheit",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "liegt",
+          "he": [],
+          "displayAt": 6,
+          "note": "„liegt“ ergänzt im Deutschen den Satz bei בתוכו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "auf ihm,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und es besteigt jemand",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "den Baum",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und ist im Zweifel, ob",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 10,
+          "note": "„sie“ ergänzt im Deutschen den Satz bei נגע, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "berührt hat",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 15,
+          "note": "„so ist“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "dieser Zweifelfall",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Steckt jemand",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "seine Hand",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "in ein Mauerloch,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "in welchem sich",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "eine Unreinheit",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "befindet,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und er ist im Zweifel, ob",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 23,
+          "note": "„sie“ ergänzt im Deutschen den Satz bei נגע, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "berührt hat",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 28,
+          "note": "„so ist“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "dieser Zweifelfall",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ein Laden",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "nach einem",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "öffentlichen",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Gebiet",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "geöffnet,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "und jemand ist im Zweifel, ob",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "er hineingegangen ist",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 41,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei טהור, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "dieser Zweifelfall",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ob er [etwas darin] berührt hat oder nicht, ist dieser Zweifelfall rein.",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Berliner Fassung schließt an das zweifelhafte Betreten des Ladens einen zweiten Zweifelsfall des Berührens mit Reinheitsurteil an. Der Kaufmann-Text springt hier unmittelbar zu den zwei Läden."
+        },
+        {
+          "de": "Ist von",
+          "he": [],
+          "displayAt": 42,
+          "note": "„Ist von“ ergänzt im Deutschen den Satz bei שתי, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Läden",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "und einer",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "und jemand ist",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "in einen",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "von ihnen",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "hineingegangen",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "und ist im Zweifel, ob er",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "in den unreinen",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "hineingegangen ist",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "in den reinen,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 58,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "dieser Zweifelfall",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            58
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "שהָיה begleitet im Hebräischen „stand“. Das Deutsche drückt dies allein mit dem Präsens „steht“ aus."
+        },
+        {
+          "he": [
+            13,
+            26,
+            39
+          ],
+          "reason": "Nach „oder nicht“ werden die zuvor genannten Verben in der deutschen Übersetzung ausgelassen."
+        },
+        {
+          "he": [
+            53
+          ],
+          "reason": "Im Deutschen gilt „hineingegangen ist“ auch für den reinen Laden. Kaufmann wiederholt das Verb."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "6:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f25fed9b6cf24ff2773190287e1362df4504b4d67e277356b88ce6305b6795fe",
+      "germanMainTextSha256": "fb42f826b51eb54b2e8e74c6556b5834929b27a7259f9da199248659d9537331"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "So vielfach",
+          "he": [
+            59
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "du",
+          "he": [
+            60
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "die Zweifel",
+          "he": [
+            63
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "und",
+          "he": [
+            64
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "Zweifelszweifel",
+          "he": [
+            64,
+            65
+          ],
+          "note": "„Zweifelszweifel“ gibt וספק ספיקות als gemeinsamen deutschen Ausdruck wieder.",
+          "heRef": "6:3"
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 59,
+          "note": "„auch“ ergänzt im Deutschen den Satz bei כל, ohne hier ein eigenes hebräisches Wort wiederzugeben.",
+          "heRef": "6:3"
+        },
+        {
+          "de": "häufen",
+          "he": [
+            62
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "kannst,",
+          "he": [
+            61
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "ist es immer",
+          "he": [],
+          "displayAt": 68,
+          "note": "„ist es immer“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben.",
+          "heRef": "6:3"
+        },
+        {
+          "de": "in einem",
+          "he": [
+            66
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "Privatgebiete",
+          "he": [
+            66,
+            67
+          ],
+          "note": "„Privatgebiete“ gibt ברשות היחיד als gemeinsamen deutschen Ausdruck wieder.",
+          "heRef": "6:3"
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            68
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "in einem",
+          "he": [
+            69
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "öffentlichen",
+          "he": [
+            70
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "Gebiete",
+          "he": [
+            69
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "rein.",
+          "he": [
+            71
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "Wie ist dies?",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Wenn jemand",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "eine Zugangsstrasse",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "betreten hat",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und die Unreinheit",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "befand sich",
+          "he": [],
+          "displayAt": 4,
+          "note": "„befand sich“ ergänzt im Deutschen den Satz bei בחצר, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "in einem der Höfe,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und es ist zweifelhaft, ob",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "diesen",
+          "he": [],
+          "displayAt": 6,
+          "note": "„diesen“ ergänzt im Deutschen den Satz bei ניכנס, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "betreten hat",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 10,
+          "note": "„oder“ ergänzt im Deutschen den Satz bei הטומאה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "befand sich",
+          "he": [],
+          "displayAt": 11,
+          "note": "„befand sich“ ergänzt im Deutschen den Satz bei בבית, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "in einem Hause",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und es ist zweifelhaft, ob",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "dieses",
+          "he": [],
+          "displayAt": 13,
+          "note": "„dieses“ ergänzt im Deutschen den Satz bei ניכנס, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "betreten hat",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "oder wenn",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "er es",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "selbst",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "betreten hätte,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "es noch zweifelhaft wäre, ob",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "dort",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "war",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "wäre sie",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "selbst",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "dort",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "gewesen,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "es noch zweifelhaft wäre, ob",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "die nötige Grösse",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "hatte",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "hätte",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "selbst",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "[die nötige Grösse]",
+          "he": [],
+          "displayAt": 37,
+          "note": "„[die nötige Grösse]“ ergänzt im Deutschen den Satz bei יש, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "gehabt,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "es noch zweifelhaft wäre, ob",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 40,
+          "note": "„es“ ergänzt im Deutschen den Satz bei טמאה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "eine unreine Sache war",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "eine reine,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "oder wenn",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 44,
+          "note": "„es“ ergänzt im Deutschen den Satz bei טמאה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "selbst",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "eine Unreinheit war,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "es noch zweifelhaft wäre, ob",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 46,
+          "note": "„sie“ ergänzt im Deutschen den Satz bei נגע, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "angerührt hat",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 51,
+          "note": "„so ist“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "dieser Zweifelfall",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "Elasar",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "Bei einem Zweifel",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "am Betreten",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 57,
+          "note": "„ist er“ ergänzt im Deutschen den Satz bei טהור, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "bei einem Zweifel",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "am Berühren",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "der Unreinheit",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 61,
+          "note": "„ist er“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            61
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            9,
+            16,
+            24,
+            25,
+            35,
+            49
+          ],
+          "reason": "Die verneinte Alternative endet in der Berliner Ausgabe mit „nicht“. Das wiederholte Verb, Ortsadverb oder Pronomen bleibt mitverstanden."
+        }
+      ]
+    },
+    "crossUnitSources": {
+      "6:3": {
+        "he": [
+          "אילן",
+          "שהיה",
+          "עומד",
+          "ברשות",
+          "הרבים",
+          "והטומאה",
+          "בתוכו",
+          "עלה",
+          "לראשו",
+          "ספק",
+          "נגע",
+          "ספק",
+          "לא",
+          "נגע",
+          "ספיקו",
+          "טמא",
+          "היכניס",
+          "ידו",
+          "לחור",
+          "שיש",
+          "בו",
+          "טומאה",
+          "ספק",
+          "נגע",
+          "ספק",
+          "לא",
+          "נגע",
+          "ספיקו",
+          "טמא",
+          "חנות",
+          "שהיא",
+          "טמאה",
+          "ופתוחה",
+          "לרשות",
+          "הרבים",
+          "ספק",
+          "ניכנס",
+          "ספק",
+          "לא",
+          "ניכנס",
+          "ספיקו",
+          "טהור",
+          "שתי",
+          "חניות",
+          "אחת",
+          "טמאה",
+          "ואחת",
+          "טהורה",
+          "ניכנס",
+          "לאחת",
+          "מהן",
+          "ספק",
+          "לטהורה",
+          "נכנס",
+          "ספק",
+          "לטמאה",
+          "ניכנס",
+          "ספיקו",
+          "טמא",
+          "כל",
+          "שאת",
+          "יכול",
+          "לרבות",
+          "ספיקות",
+          "וספק",
+          "ספיקות",
+          "ברשות",
+          "היחיד",
+          "טמא",
+          "ברשות",
+          "הרבים",
+          "טהור"
+        ],
+        "heWordsSha256": "539404182e341912daf6bef1b7eb0a807c4b1c88f8639a494d818f44e87dd679"
+      }
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "6:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "032a67868644ae93d7df6a56bdd774f5fc01852c9da72b5567d1cb58927edd93",
+      "germanMainTextSha256": "c9928a56a96f11bc42150c1509b324caf58d39155e582902d1fbe15a57ffde6a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ist jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "in der",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Regenzeit",
+          "he": [
+            2,
+            3
+          ],
+          "note": "„Regenzeit“ gibt בימות הגשמים als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "durch eine Felder-Ebene",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gegangen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und es war",
+          "he": [],
+          "displayAt": 4,
+          "note": "„und es war“ ergänzt im Deutschen den Satz bei והטומאה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "eine Unreinheit",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "auf einem",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "bestimmten",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Felde,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und er sagt:",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "„Ich bin",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "dort",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„dort“ gibt למקום הלז als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "gegangen,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ich weiss",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "aber nicht,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ob",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ich",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "jenes",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Feld",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "betreten habe",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "nicht“,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 22,
+          "note": "„so“ ergänzt im Deutschen den Satz bei מטהר, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Elasar",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [],
+          "displayAt": 22,
+          "note": "„ihn“ ergänzt im Deutschen den Satz bei מטהר, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für rein;",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "erklären",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [],
+          "displayAt": 24,
+          "note": "„ihn“ ergänzt im Deutschen den Satz bei מטמין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für unrein.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            19
+          ],
+          "reason": "In der Verneinung wiederholt die Übersetzung „betreten habe“ nicht."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "6:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "1729a36ddc2dc023ec78f73ae389e0579a73e025e93589c4b0cf3c2b000f891f",
+      "germanMainTextSha256": "5ce3b83fe151dace465a0c33f3565ed51cb0c56d86562c7f1a1b6cd22bbdec5d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Zweifelfall",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Privatgebiet",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„Privatgebiet“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "gilt als",
+          "he": [],
+          "displayAt": 3,
+          "note": "„gilt als“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "solange",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "„Ich habe",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "berührt“,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ein Zweifelfall",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "öffentlichen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Gebiet",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "gilt als",
+          "he": [],
+          "displayAt": 11,
+          "note": "„gilt als“ ergänzt im Deutschen den Satz bei טהור, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "solange",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "„Ich habe berührt“.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Was",
+          "he": [
+            15,
+            16
+          ],
+          "note": "„Was“ gibt אי זו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "ist",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "öffentliches",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            19
+          ],
+          "note": "Kaufmann fragt nach רשות היחיד, dem Privatgebiet. Die Berliner Fassung fragt nach dem öffentlichen Gebiet."
+        },
+        {
+          "de": "Gebiet?",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Die Stege",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Beth-Gilgal",
+          "he": [
+            21,
+            22
+          ],
+          "note": "„Beth-Gilgal“ gibt בית גולגול als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "und ebenso",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "alles, was",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ihnen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ähnlich ist,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "gelten",
+          "he": [],
+          "displayAt": 26,
+          "note": "„gelten“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für den Schabbat",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 26,
+          "note": "„als“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Privatgebiet,",
+          "he": [
+            26,
+            27
+          ],
+          "note": "„Privatgebiet,“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "für Verunreinigungen",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 29,
+          "note": "„als“ ergänzt im Deutschen den Satz bei ורשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "öffentliches",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Gebiet;",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Elasar",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Die Stege",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Beth-Gilgal",
+          "he": [
+            38,
+            39
+          ],
+          "note": "„Beth-Gilgal“ gibt בית גולגול als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "wurden",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "besonders",
+          "he": [],
+          "displayAt": 36,
+          "note": "„besonders“ ergänzt im Deutschen den Satz bei הוזכרו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "erwähnt,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "in beiden Hinsichten",
+          "he": [
+            44,
+            45
+          ],
+          "note": "„in beiden Hinsichten“ gibt לכך ולכך als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 42,
+          "note": "„als“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Privatgebiet",
+          "he": [
+            42,
+            43
+          ],
+          "note": "„Privatgebiet“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "zu bezeichnen.",
+          "he": [],
+          "displayAt": 41,
+          "note": "„zu bezeichnen.“ ergänzt im Deutschen den Satz bei שהן, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Stege,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "in Gruben,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Gräben,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Höhlen",
+          "he": [],
+          "displayAt": 49,
+          "note": "„Höhlen“ ergänzt im Deutschen den Satz bei ולשיחים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "oder Keltern",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "einmünden,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "gelten",
+          "he": [],
+          "displayAt": 51,
+          "note": "„gelten“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für den Schabbat",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 51,
+          "note": "„als“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Privatgebiet,",
+          "he": [
+            51,
+            52
+          ],
+          "note": "„Privatgebiet,“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "für Verunreinigungen",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 54,
+          "note": "„als“ ergänzt im Deutschen den Satz bei ורשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "öffentliches",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "Gebiet.",
+          "he": [
+            54
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            35
+          ],
+          "reason": "Die Konstruktion לא … אלא („nicht … außer/nur“) steht im Deutschen einfach als „nur“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "6:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "761ea0a9277ae7da5ec8675a35315aba8a43cddef516f7f5d3336843e936dd0d",
+      "germanMainTextSha256": "02e9c948b8e101d2ac6ff1f3cde068eb5dcfb40680f2c5ff100a1d215c7e48ee"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Eine Felder Ebene",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [],
+          "displayAt": 3,
+          "note": "„gilt“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "in der",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Sommerzeit",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„Sommerzeit“ gibt בימות החמה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "für den Schabbat",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 3,
+          "note": "„als“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Privatgebiet,",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Privatgebiet,“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "für Verunreinigungen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 6,
+          "note": "„als“ ergänzt im Deutschen den Satz bei ורשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "öffentliches",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Gebiet,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "in der",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Regenzeit",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Regenzeit“ gibt ובימות הגשמים als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "in beiden Hinsichten",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„in beiden Hinsichten“ gibt לכך ולכך als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 11,
+          "note": "„als“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Privatgebiet.",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„Privatgebiet.“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "6:8",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "565a2b1ee0f38d8e4a092697886f40276cb27c4b600d209dc5373d49f22951ad",
+      "germanMainTextSha256": "0975097457fa8f1cff591241c1b94bd46700e34d80c7bae226c1269f067cfd79"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Eine Basilika",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [],
+          "displayAt": 1,
+          "note": "„gilt“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für den Schabbat",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 1,
+          "note": "„als“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Privatgebiet,",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„Privatgebiet,“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "für Verunreinigungen",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 4,
+          "note": "„als“ ergänzt im Deutschen den Satz bei ורשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "öffentliches",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Gebiet;",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "an dem",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Eingang",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "stehend",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "durch den",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "anderen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Eingang",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Ein-",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Ausgehenden",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sehen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "kann,",
+          "he": [],
+          "displayAt": 15,
+          "note": "„kann,“ ergänzt im Deutschen den Satz bei ורואה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "gilt sie",
+          "he": [],
+          "displayAt": 22,
+          "note": "„gilt sie“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "in beiden Hinsichten",
+          "he": [
+            24,
+            25
+          ],
+          "note": "„in beiden Hinsichten“ gibt לכך ולכך als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 22,
+          "note": "„als“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Privatgebiet,",
+          "he": [
+            22,
+            23
+          ],
+          "note": "„Privatgebiet,“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "für den Schabbat",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 28,
+          "note": "„als“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Privatgebiet,",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„Privatgebiet,“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "für Verunreinigungen",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 31,
+          "note": "„als“ ergänzt im Deutschen den Satz bei ורשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "öffentliches",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Gebiet.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            16
+          ],
+          "reason": "Das Objektzeichen את vor den Eintretenden ist im deutschen Kasus aufgegangen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "6:9",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d82f65e9e4d303004fd1a1704e17f1dff6877fd3f1fbc44e9b93fcb6d111298b",
+      "germanMainTextSha256": "da7a93b14dfec5f83d1790111bef1d51a7c79b43d3b930cd0e3c5609a642b489"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Eine Durchgangsballe",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "gilt als",
+          "he": [],
+          "displayAt": 1,
+          "note": "„gilt als“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Privatgebiet",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„Privatgebiet“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "für den Schabbat",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und als",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "öffentliches",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Gebiet",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "für Verunreinigungen,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ebenso",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die Seitenräume;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Meïr",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Die Seitenräume",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "gelten",
+          "he": [],
+          "displayAt": 13,
+          "note": "„gelten“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "in beiden Hinsichten",
+          "he": [
+            15,
+            16
+          ],
+          "note": "„in beiden Hinsichten“ gibt לכך ולכך als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 13,
+          "note": "„als“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Privatgebiet.",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„Privatgebiet.“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "6:10",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "germanMainTextSha256": "f5a0c85d7e46d26bd7bf75d67df7747f034be6bff013c76bdfe86aa2dcc9d304"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Säulengänge",
+          "he": [
+            17
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "gelten als",
+          "he": [],
+          "displayAt": 18,
+          "note": "„gelten als“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben.",
+          "heRef": "6:9"
+        },
+        {
+          "de": "Privatgebiet",
+          "he": [
+            18,
+            19
+          ],
+          "note": "„Privatgebiet“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder.",
+          "heRef": "6:9"
+        },
+        {
+          "de": "für den Schabbat",
+          "he": [
+            20
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "und als",
+          "he": [
+            21
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "öffentliches",
+          "he": [
+            22
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "Gebiet",
+          "he": [
+            21
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "für Verunreinigungen.",
+          "he": [
+            23
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "Ein Hof,",
+          "he": [
+            24
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "durch den",
+          "he": [],
+          "displayAt": 25,
+          "note": "„durch den“ ergänzt im Deutschen den Satz bei שהרבים, ohne hier ein eigenes hebräisches Wort wiederzugeben.",
+          "heRef": "6:9"
+        },
+        {
+          "de": "die Menge",
+          "he": [
+            25
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "auf dieser Seite",
+          "he": [
+            27
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "hinein-",
+          "he": [
+            26
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "und",
+          "he": [
+            28
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "auf der anderen",
+          "he": [
+            29
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "hinausgeht,",
+          "he": [
+            28
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "gilt als",
+          "he": [],
+          "displayAt": 30,
+          "note": "„gilt als“ ergänzt im Deutschen den Satz bei רשות, ohne hier ein eigenes hebräisches Wort wiederzugeben.",
+          "heRef": "6:9"
+        },
+        {
+          "de": "Privatgebiet",
+          "he": [
+            30,
+            31
+          ],
+          "note": "„Privatgebiet“ gibt רשות היחיד als gemeinsamen deutschen Ausdruck wieder.",
+          "heRef": "6:9"
+        },
+        {
+          "de": "für den Schabbat",
+          "he": [
+            32
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "und als",
+          "he": [
+            33
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "öffentliches",
+          "he": [
+            34
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "Gebiet",
+          "he": [
+            33
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "für Verunreinigungen.",
+          "he": [
+            35
+          ],
+          "heRef": "6:9"
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "crossUnitSources": {
+      "6:9": {
+        "he": [
+          "הפרן",
+          "רשות",
+          "היחיד",
+          "לשבת",
+          "ורשות",
+          "הרבים",
+          "לטומאה",
+          "וכן",
+          "הצדדין",
+          "ר'",
+          "מאיר",
+          "אומ'",
+          "הצדדין",
+          "רשות",
+          "היחיד",
+          "לכך",
+          "ולכך",
+          "האסטוונות",
+          "רשות",
+          "היחיד",
+          "לשבת",
+          "ורשות",
+          "הרבים",
+          "לטומאה",
+          "חצר",
+          "שהרבים",
+          "ניכנסים",
+          "בזו",
+          "ויוצאין",
+          "בזו",
+          "רשות",
+          "היחיד",
+          "לשבת",
+          "ורשות",
+          "הרבים",
+          "לטומאה"
+        ],
+        "heWordsSha256": "d82f65e9e4d303004fd1a1704e17f1dff6877fd3f1fbc44e9b93fcb6d111298b"
+      }
+    }
+  }
+]

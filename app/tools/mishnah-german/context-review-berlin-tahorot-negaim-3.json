@@ -1,0 +1,2706 @@
+[
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "3:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "c8a9ba9a4e10291fd9d99f25cf5e92c5e6eb371dc73d9322beb6f1f381d677a4",
+      "germanMainTextSha256": "e898a8c53b4ab8e694775c368f29b84d54ee81737e32af1871ad2d4d9f0987f5"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alle",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Menschen",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Berliner Ausgabe ergänzt „Menschen“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "werden",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "durch Aussatzschäden",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ausgenommen",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„ausgenommen“ gibt die zusammengehörige Wortfolge „חוץ מן“ gemeinsam wieder."
+        },
+        {
+          "de": "Nicht - Israeliten",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Beisass-Proselyten.",
+          "he": [
+            6,
+            7
+          ],
+          "note": "„Beisass-Proselyten.“ gibt die zusammengehörige Wortfolge „וגר תושב“ gemeinsam wieder."
+        },
+        {
+          "de": "Jeder",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "befugt,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "die Aussatzschäden",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "zu besichtigen,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "die Unreinheits-",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und Reinheitserklärung",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "muss",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „muss“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "durch",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "einen Priester",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "erfolgen.",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „erfolgen.“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Man",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „kann“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "zu ihm",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "sprich:",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "„unrein“,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "und er",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "spreche:",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "„unrein“;",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "oder:",
+          "he": [],
+          "displayAt": 25,
+          "note": "„oder:“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "sprich:",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "„rein,”",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "und er",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "spricht:",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "„rein“.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Man",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "darf",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt „darf“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Schäden",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "auf einmal",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "besichtigen,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "es sei",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Person",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "an zwei",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Personen;",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "sondern",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "man besichtigt",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "den einen,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "verschliesst ihn,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "oder erklärt ihn für entschieden unrein,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "oder er spricht ihn frei;",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "dann schreitet man",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "zum zweiten.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Man",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [],
+          "displayAt": 51,
+          "note": "Die Berliner Ausgabe ergänzt „kann“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "den",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "schon",
+          "he": [],
+          "displayAt": 53,
+          "note": "Die Berliner Ausgabe ergänzt „schon“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Verschlossenen",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "noch einmal",
+          "he": [],
+          "displayAt": 51,
+          "note": "Die Berliner Ausgabe ergänzt „noch einmal“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verschliessen,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "auch nicht",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "den entschieden Unreinen",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "abermals",
+          "he": [],
+          "displayAt": 55,
+          "note": "Die Berliner Ausgabe ergänzt „abermals“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "für entschieden unrein erklären;",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "darf",
+          "he": [],
+          "displayAt": 59,
+          "note": "Die Berliner Ausgabe ergänzt „darf“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "den entschieden Unreinen",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "wiederum",
+          "he": [],
+          "displayAt": 59,
+          "note": "Die Berliner Ausgabe ergänzt „wiederum“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verschliessen,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "den Verschlossenen",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "wiederum",
+          "he": [],
+          "displayAt": 63,
+          "note": "Die Berliner Ausgabe ergänzt „wiederum“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "für entschieden unrein erklären.",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "Aber",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "anfangs",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "oder am Ende",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "der Woche",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [],
+          "displayAt": 70,
+          "note": "Die Berliner Ausgabe ergänzt „kann“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "man verschliessen",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 71,
+          "note": "„und“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nochmals",
+          "he": [],
+          "displayAt": 71,
+          "note": "Die Berliner Ausgabe ergänzt „nochmals“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verschliessen;",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "für entschieden unrein erklären",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 73,
+          "note": "„und“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "abermals",
+          "he": [],
+          "displayAt": 73,
+          "note": "Die Berliner Ausgabe ergänzt „abermals“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "für entschieden unrein erklären;",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "verschliessen",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "und freisprechen;",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "für entschieden unrein erklären",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "und freifreisprechen.",
+          "he": [
+            77
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            62
+          ],
+          "reason": "Das „nicht“ des letzten Verbots wird im Deutschen von der vorherigen Negation mitgeführt."
+        },
+        {
+          "he": [
+            72
+          ],
+          "reason": "Die Konjunktion der folgenden Fallgruppe wird in der deutschen Reihe durch ein Semikolon ausgedrückt."
+        },
+        {
+          "he": [
+            11
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        },
+        {
+          "he": [
+            43
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        },
+        {
+          "he": [
+            52
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        },
+        {
+          "he": [
+            56
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        },
+        {
+          "he": [
+            60
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        },
+        {
+          "he": [
+            64
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "3:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "498371e66f50fb19a7d1525b3d75c372f79729e21a9493aae855aa3ac640f865",
+      "germanMainTextSha256": "4897ee128a6f132837931d61097975308bca1b8d1f218cf20a3b2ed75ce47c60"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "einem Bräutigam",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ein Schaden",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "zeigt,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 4,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "lässt man",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ihm",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „noch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "die sieben",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Hochzeitstage;",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„Hochzeitstage;“ gibt die zusammengehörige Wortfolge „ימי המשתה“ gemeinsam wieder."
+        },
+        {
+          "de": "dies gilt sowohl",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „dies gilt sowohl“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "für seine Person",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "als für sein Haus",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und für sein Gewand.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Ebenso",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "lässt man",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "an einem Feste,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "alle",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Festtage",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„Festtage“ gibt die zusammengehörige Wortfolge „ימי הרגל“ gemeinsam wieder."
+        },
+        {
+          "de": "hingehen.",
+          "he": [
+            14
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            15
+          ],
+          "reason": "Das zweite לו („ihm“) bleibt bei der Festregel unausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "3:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "0b299a4391e234b07497641177957fa6b6ecdbafdb2ed831812bfe07be8a8184",
+      "germanMainTextSha256": "f90d120a0780f16b129632f411b40891eb8d46b18c1565dc50e7ad789fa109cc"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Haut",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "des Fleisches",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "kann unrein werden",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "innerhalb zweier",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Wochen,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "zwar",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „zwar“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "durch drei",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Zeichen:",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Durch",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "weisses",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Haar,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "gesundes Fleisch",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "oder Ausbreitung;",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "weisses",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Haar",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "oder gesundes Fleisch",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "anfangs,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 15,
+          "note": "„oder“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ersten",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 18,
+          "note": "„oder“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "oder auch",
+          "he": [],
+          "displayAt": 21,
+          "note": "„oder auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nach",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "der Freisprechung;",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "durch Ausbreitung",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ersten",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 27,
+          "note": "„oder“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "oder auch",
+          "he": [],
+          "displayAt": 30,
+          "note": "„oder auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nach",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "der Freisprechung.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Er wird unrein",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "in zwei",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Wochen,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "welche",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Berliner Ausgabe ergänzt „nur“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "dreizehn",
+          "he": [
+            36,
+            37
+          ],
+          "note": "„dreizehn“ gibt die zusammengehörige Wortfolge „שלשה עשר“ gemeinsam wieder."
+        },
+        {
+          "de": "Tage",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "sind.",
+          "he": [
+            35
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            9,
+            23,
+            32
+          ],
+          "reason": "Das einleitende ו־ hat in dieser Aufzählung kein eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "3:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ae77b8667c7bc84a2a33b596d4bd7066b1681e0b7a8df3c6e29e7b93c9b0cee9",
+      "germanMainTextSha256": "a98bc9e898b3f94b35754f76bce3857a346bb5e53524b5693a884d6717ba71ac"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Entzündung",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und das Brandgeschwür",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "werden unrein",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und zwar",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „und zwar“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "durch zwei",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Zeichen:",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "weisses",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Haar",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "oder Ausbreitung;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "weisses",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Haar",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "anfangs",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 13,
+          "note": "„oder“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der Woche,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "oder auch",
+          "he": [],
+          "displayAt": 15,
+          "note": "„oder auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nach",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "der Freisprechung;",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "durch Ausbreitung",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "der Woche,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "oder auch",
+          "he": [],
+          "displayAt": 20,
+          "note": "„oder auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nach",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "der Freisprechung.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Sie werden unrein",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "aus",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe ergänzt „aus“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sieben",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Tagen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "besteht.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            17,
+            22
+          ],
+          "reason": "Das einleitende ו־ ist in der deutschen Satzgliederung implizit."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "3:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e9114c1ab17e6f1b13ae70cc4fa9727367e50f69519800793b44b9c50d72e6ed",
+      "germanMainTextSha256": "96db47531f87f2914c4e4e0b144f78418b4257dedcbb1c25dc50bcfb0d73a71c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Haar-Aussatzschäden",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "werden unrein",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "innerhalb zweier",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Wochen,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und zwar",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „und zwar“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "durch zwei",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Zeichen:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "dünnes",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "goldgelbes",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Haar",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "oder durch Ausbreitung;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "dünnes",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "goldgelbes",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Haar",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "anfangs,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 14,
+          "note": "„oder“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ersten",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "oder am Ende",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "oder auch",
+          "he": [],
+          "displayAt": 20,
+          "note": "„oder auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nach",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "der Freisprechung;",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "durch Ausbreitung",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ersten",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "oder am Ende",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "oder auch",
+          "he": [],
+          "displayAt": 29,
+          "note": "„oder auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nach",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "der Freisprechung.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Sie werden unrein",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "in zwei",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Wochen,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "welche",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Berliner Ausgabe ergänzt „nur“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "dreizehn",
+          "he": [
+            35,
+            36
+          ],
+          "note": "„dreizehn“ gibt die zusammengehörige Wortfolge „שלשה עשר“ gemeinsam wieder."
+        },
+        {
+          "de": "Tage",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "sind.",
+          "he": [
+            34
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            22,
+            31
+          ],
+          "reason": "Das einleitende ו־ wird im Deutschen durch die Gliederung wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "3:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b0745bae961aba89d14d400bddc32fcf5ec791ec6c4e71b9beb5166d911cc2c5",
+      "germanMainTextSha256": "ff7b2de68f2a0be4ddf3e3e116816254b9080ac5c90d8225cdd9b07de58fc1a8"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Hinter-",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "oder Vorderglatze",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "werden unrein",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "innerhalb zweier",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Wochen,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "zwar",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „zwar“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "durch zwei",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Zeichen:",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "durch gesundes Fleisch,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "oder durch Ausbreitung;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "durch gesundes Fleisch",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "anfangs,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 11,
+          "note": "„oder“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ersten",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "oder am Ende",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "oder auch",
+          "he": [],
+          "displayAt": 17,
+          "note": "„oder auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nach",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "der Freisprechung;",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "durch Ausbreitung",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ersten",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "oder am Ende",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "oder auch",
+          "he": [],
+          "displayAt": 26,
+          "note": "„oder auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nach",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "der Freisprechung.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Sie werden unrein",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "in zwei",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Wochen,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "welche",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "dreizehn",
+          "he": [
+            32,
+            33
+          ],
+          "note": "„dreizehn“ gibt die zusammengehörige Wortfolge „שלשה עשר“ gemeinsam wieder."
+        },
+        {
+          "de": "Tage",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sind.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            19,
+            28
+          ],
+          "reason": "Die Gliederung vertritt im Deutschen das einleitende ו־."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "3:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b9a35559945bcfc072f27788cb6e3e8292c5e9bc798373affc1f5d0d92e86235",
+      "germanMainTextSha256": "c522ec28a8055446659879f13716fc19c45aa1b31bdc0bbcf6cabad9c1d2d5ff"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Kleider",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "werden unrein",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "innerhalb zweier",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Wochen,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und zwar",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „und zwar“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "durch drei",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Zeichen:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "durch dunkelgrün,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "oder dunkelrot,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "oder Ausbreitung.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Durch dunkelgrün",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 10,
+          "note": "„oder“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "dunkelrot",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "anfangs,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 12,
+          "note": "„oder“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ersten",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder am Ende",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "oder auch",
+          "he": [],
+          "displayAt": 18,
+          "note": "„oder auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nach",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "der Freisprechung;",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "durch Ausbreitung",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ersten",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "oder am Ende",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "oder auch",
+          "he": [],
+          "displayAt": 27,
+          "note": "„oder auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nach",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "der Freisprechung.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Sie werden unrein",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "in zwei",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Wochen,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "welche",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe ergänzt „nur“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "dreizehn",
+          "he": [
+            33,
+            34
+          ],
+          "note": "„dreizehn“ gibt die zusammengehörige Wortfolge „שלשה עשר“ gemeinsam wieder."
+        },
+        {
+          "de": "Tage",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "sind.",
+          "he": [
+            32
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            20,
+            29
+          ],
+          "reason": "Die Aufzählung lässt das einleitende ו־ ohne eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "3:8",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "feaa40e51689834ea08ad647d7708ba0589660eb079358f217062c41691fee42",
+      "germanMainTextSha256": "8008024f2cfd5fa96bd99c1aa9334316cd00ee73fba168ef4b3520c1d610579c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Häuser",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "werden unrein",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "innerhalb dreier",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Wochen,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und zwar",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „und zwar“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "durch drei",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Zeichen:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "durch dunkelgrün",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "oder dunkelrot,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "oder Ausbreitung.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Durch dunkelgrün",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "oder dunkelrot",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "anfangs,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 12,
+          "note": "„oder“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ersten",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder am Ende",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "oder am Ende",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "dritten",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Woche,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "oder auch",
+          "he": [],
+          "displayAt": 21,
+          "note": "„oder auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nach",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "der Freisprechung;",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "durch Ausbreitung am Ende der ersten Woche, oder am Ende der zweiten Woche, oder am Ende der dritten Woche, oder auch nach der Freisprechung.",
+          "he": [],
+          "displayAt": 22,
+          "note": "Nach הפטור fehlt bei Kaufmann die ganze zweite Aufzählung „durch Ausbreitung … nach der Freisprechung“. Die Ausgabe führt für die Ausbreitung die drei Wochen nochmals einzeln an."
+        },
+        {
+          "de": "Sie werden unrein",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "in drei",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Wochen,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "welche",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „nur“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "neunzehn",
+          "he": [
+            27,
+            28
+          ],
+          "note": "„neunzehn“ gibt die zusammengehörige Wortfolge „תשעה עשר“ gemeinsam wieder."
+        },
+        {
+          "de": "Tage",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "sind.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Es gibt",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "bei den Aussatzschäden",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "[eine Verschliessungszeit von]",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe ergänzt „[eine Verschliessungszeit von]“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "weniger",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Woche",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "und nicht",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "[eine solche von]",
+          "he": [],
+          "displayAt": 36,
+          "note": "Die Berliner Ausgabe ergänzt „[eine solche von]“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "mehr",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Wochen.",
+          "he": [
+            39
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            23
+          ],
+          "reason": "Das ו־ bleibt am Beginn des deutschen Satzes unausgesprochen."
+        }
+      ]
+    }
+  }
+]

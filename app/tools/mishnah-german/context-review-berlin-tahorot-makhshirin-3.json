@@ -1,0 +1,3461 @@
+[
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "3:1",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "cb5bd3a8bb797d338ffb05c569d2f1f1d0f27c37d0a8385335bdf27f4f373566",
+      "germanMainTextSha256": "b37c061fd85f53c1d6a6a6f4e4d2821df1f5387a9dd87efe97304c8c6ef940ea"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Man hatte",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Präposition bindet die Füllung an „angefüllt“."
+        },
+        {
+          "de": "Früchten",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "angefüllten",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Sack",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "das Ufer",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "eines Flusses",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "den Rand",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "einer Grube",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "die Stufen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "einer Höhle",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "gestellt,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und sie haben",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "(Wasser)",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe nennt das im Zusammenhang vorausgesetzte Wasser ausdrücklich."
+        },
+        {
+          "de": "angezogen,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "für",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "alle,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe nennt das im Zusammenhang vorausgesetzte Wasser ausdrücklich."
+        },
+        {
+          "de": "angezogen haben,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "die Bestimmung",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe macht mit diesen Wörtern die Anwendung der zitierten Bestimmung ausdrücklich."
+        },
+        {
+          "de": "„וכי",
+          "he": [
+            19
+          ],
+          "note": "Die Berliner Ausgabe zitiert mit einem einleitenden Waw (וכי). Kaufmann hat die Rechtsformel בכי ohne Waw vor כי."
+        },
+        {
+          "de": "יותן“.",
+          "he": [
+            20,
+            21
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Was",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "dem Wasser",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "zugewandt",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "dafür",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "„וכי",
+          "he": [
+            29
+          ],
+          "note": "Die Berliner Ausgabe zitiert mit einem einleitenden Waw (וכי). Kaufmann hat die Rechtsformel בכי ohne Waw vor כי."
+        },
+        {
+          "de": "יותן“,",
+          "he": [
+            30,
+            31
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "aber",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "für alles,",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "was",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "dem Wasser",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "zugewandt",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "„;וכי",
+          "he": [
+            36
+          ],
+          "note": "Die Berliner Ausgabe zitiert mit einem einleitenden Waw (וכי). Kaufmann hat die Rechtsformel בכי ohne Waw vor כי."
+        },
+        {
+          "de": "יותן“",
+          "he": [
+            37,
+            38
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "nicht.",
+          "he": [
+            35
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "שהוא wird im deutschen attributiven Partizip („angefüllten“) ohne Nebensatz ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "3:2",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "a3887edba51d5fe9a090dfc6a1ff79d8f977f89513d2c8fad1e0d8d7a4638944",
+      "germanMainTextSha256": "49bfb02a5cae54832275d3c85b63773e3182bb0d26675114bce50876ddc18e57"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Präposition bindet die Füllung an „gefülltes“."
+        },
+        {
+          "de": "Früchten",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "gefülltes",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Fass",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "war",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Flüssigkeiten",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "gestellt,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Ausgabe wiederholt den Artikel von „Fass“."
+        },
+        {
+          "de": "mit",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Präposition bindet die Füllung an „gefülltes“."
+        },
+        {
+          "de": "Flüssigkeiten",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "gefülltes",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "war",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Früchte",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "gestellt,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und sie haben angezogen,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "für",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "alle,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "die angezogen haben,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "„וכי",
+          "he": [
+            16
+          ],
+          "note": "Die Berliner Ausgabe zitiert mit einem einleitenden Waw (וכי). Kaufmann hat die Rechtsformel בכי ohne Waw vor כי."
+        },
+        {
+          "de": "יותן",
+          "he": [
+            17,
+            18
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "“.",
+          "he": []
+        },
+        {
+          "de": "Bei",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "folgenden",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            19
+          ],
+          "note": "באילו eröffnet eine Frage („bei welchen?“), die Ausgabe kündigt die Antwort mit „folgenden“ an."
+        },
+        {
+          "de": "Flüssigkeiten,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "sagten",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "(es die Weisen):",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Ausgabe benennt die Weisen als Sprecher und ergänzt „es“."
+        },
+        {
+          "de": "bei Wasser,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Wein",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "und Essig.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Aber",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "alle",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "übrigen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Flüssigkeiten",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Nechemja",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "bei der Hülsenfrucht",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "für rein,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "die Hülsenfrucht",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "(Flüssigkeiten)",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Ausgabe nennt den Gegenstand des Anziehens ausdrücklich."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "anzieht.",
+          "he": [
+            35
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Das Relativpronomen wird in das deutsche attributive Partizip umgeformt."
+        },
+        {
+          "he": [
+            4,
+            10,
+            23
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "3:3",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "83094bcfd2769595e18be6fcfb07b4fe32c0a383139b7b60b3181b68ea5949d3",
+      "germanMainTextSha256": "0890e2adea8443d9e04a281a36b7de3537705733c54fb8bbc0cc256de471afa9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "warmes",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Brot",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "(aus dem Backofen)",
+          "he": [],
+          "displayAt": 0,
+          "note": "Der Ofen benennt den impliziten Ausgangspunkt des Herausnehmens."
+        },
+        {
+          "de": "nimmt",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und es",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "den Rand",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "eines Weinfasses",
+          "he": [
+            6,
+            7
+          ],
+          "note": "„Weinfass“ fasst Fass und Wein in einem Kompositum zusammen."
+        },
+        {
+          "de": "legt,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe setzt ein deutsches Pronomen zur Verdeutlichung des gemeinten Satzglieds."
+        },
+        {
+          "de": "R.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Meir",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "für unrein,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "für rein.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "bei Weizen(brot)",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "für rein",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "bei Gersten(brot)",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "für unrein,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Gerste",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "anzieht.",
+          "he": [
+            22,
+            23
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "3:4",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "70d55d582cc4dd47d1243b5beec1825c1b45cb7f3d7f9d917b1049d18827f80d",
+      "germanMainTextSha256": "b440fd7d758848bb98aeefec5d6375d193650c72902b59ae746a9c1357f240ca"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "sein Haus",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "besprengt",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "(dann)",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "Weizen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "(auf den Boden",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe präzisiert „darin“ (בו) als Lage auf dem Boden."
+        },
+        {
+          "de": "legt,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und er wird feucht,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "die Bestimmung",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe macht mit diesen Wörtern die Anwendung der zitierten Bestimmung ausdrücklich."
+        },
+        {
+          "de": "„וכי",
+          "he": [
+            10
+          ],
+          "note": "Die Berliner Ausgabe zitiert mit einem einleitenden Waw (וכי). Kaufmann hat die Rechtsformel בכי ohne Waw vor כי."
+        },
+        {
+          "de": "יותז“,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            11,
+            12
+          ],
+          "note": "Die digitale Ausgabe schreibt יותז, Kaufmann י־ותן. Die Schlussbuchstaben weichen ab."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "das Wasser,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "durch",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "den Stein",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "(boden),",
+          "he": [],
+          "displayAt": 15,
+          "note": "„(boden)“ verdeutlicht den Stein als Fußboden."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "für ihn",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "„וכי",
+          "he": [
+            17
+          ],
+          "note": "Die Berliner Ausgabe zitiert mit einem einleitenden Waw (וכי). Kaufmann hat die Rechtsformel בכי ohne Waw vor כי."
+        },
+        {
+          "de": "יותן“",
+          "he": [
+            18,
+            19
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "nicht.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Wenn jemand",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "sein Gewand",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "in einem Troge",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "wäscht",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Weizen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "hinein",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "legt,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "und er wird feucht,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "„וכי",
+          "he": [
+            31
+          ],
+          "note": "Die Berliner Ausgabe zitiert mit einem einleitenden Waw (וכי). Kaufmann hat die Rechtsformel בכי ohne Waw vor כי."
+        },
+        {
+          "de": "יותן“,",
+          "he": [
+            32,
+            33
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "das Wasser,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "durch",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "sich selbst,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "für ihn",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "„וכי",
+          "he": [
+            38
+          ],
+          "note": "Die Berliner Ausgabe zitiert mit einem einleitenden Waw (וכי). Kaufmann hat die Rechtsformel בכי ohne Waw vor כי."
+        },
+        {
+          "de": "יותן“",
+          "he": [
+            39,
+            40
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "nicht.",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Wenn jemand",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "im Sand",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "befeuchtet,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "„וכי",
+          "he": [
+            45
+          ],
+          "note": "Die Berliner Ausgabe zitiert mit einem einleitenden Waw (וכי). Kaufmann hat die Rechtsformel בכי ohne Waw vor כי."
+        },
+        {
+          "de": "יותן“.",
+          "he": [
+            46,
+            47
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "Die Leute",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "aus Machos",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "hatten",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "einmal",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "im Sande",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "angefeuchtet,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 54,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "sagten",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "zu ihnen",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": ":",
+          "he": []
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "ihr",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 60,
+          "note": "Die Berliner Ausgabe setzt ein deutsches Pronomen zur Verdeutlichung des gemeinten Satzglieds."
+        },
+        {
+          "de": "so",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "zu tun",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "pflegtet,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 61,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "habt ihr",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "niemals",
+          "he": [
+            61,
+            64
+          ],
+          "note": "„Niemals“ vereinigt die Negation und die Zeitbestimmung „eure Tage hindurch“."
+        },
+        {
+          "de": "Reines",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "hergestellt.",
+          "he": [
+            62
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1,
+            21
+          ],
+          "reason": "Die Berliner Ausgabe hat kein eigenes Wort für das hebräische Objektzeichen."
+        },
+        {
+          "he": [
+            4
+          ],
+          "reason": "בו verweist auf das Haus als Ort. Die deutsche Erklärung „auf den Boden“ ersetzt das rückbezügliche „darin“."
+        },
+        {
+          "he": [
+            44
+          ],
+          "reason": "זה wird in der deutschen Folgerung nicht eigens genannt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "3:5",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "44b0903dc78dfa5762da0d16a357a21926f3e3a11ccd0a8906e39512dfcabd5a",
+      "germanMainTextSha256": "02cef35ffe8af0c3e49d30c1aff8de6d84515c4b280daaecd28baa1cf88c81e0"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn man",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "getrocknetem",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Lehm",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "(Weizen)",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Ausgabe ergänzt Weizen als feucht werdenden Gegenstand."
+        },
+        {
+          "de": "feucht werden lässt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": ":",
+          "he": []
+        },
+        {
+          "de": "wenn",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "benetzende",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Flüssigkeit",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "in ihm",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "die Bestimmung",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe macht mit diesen Wörtern die Anwendung der zitierten Bestimmung ausdrücklich."
+        },
+        {
+          "de": "„כי",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "יותן“,",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "„כי",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "יותן“.",
+          "he": [
+            18,
+            19
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "Wenn jemand",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "seine Tenne",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "besprengt,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "braucht er",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Ausgabe gibt den fehlenden Anlass zur Befürchtung modal mit „braucht er“ wieder."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "zu befürchten,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "dass vielleicht",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "der Weizen,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "den er",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "auf sie",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Ausgabe nennt die Tenne erneut als Ziel."
+        },
+        {
+          "de": "legte,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "angefeuchtet wurde.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Wenn jemand",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Gras",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "sammelte,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "während",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 31,
+          "note": "„Noch“ verdeutlicht das Fortbestehen der Betauung."
+        },
+        {
+          "de": "Tau",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "um",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Weizen",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "darin",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "frisch zu halten,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "die Bestimmung",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Berliner Ausgabe macht mit diesen Wörtern die Anwendung der zitierten Bestimmung ausdrücklich."
+        },
+        {
+          "de": "„כי",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "יותן“.",
+          "he": [
+            38,
+            39
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Berliner Ausgabe setzt ein deutsches Pronomen zur Verdeutlichung des gemeinten Satzglieds."
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "so",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "beabsichtigt hatte,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "wohl",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "„כי",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "יותן“.",
+          "he": [
+            46,
+            47
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "Wenn jemand",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Weizen",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "zum Mahlen",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "brachte",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "und es",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "regnete",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "auf ihn,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 56,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "„וכי",
+          "he": [
+            56
+          ],
+          "note": "Die Berliner Ausgabe zitiert mit einem einleitenden Waw (וכי). Kaufmann hat die Rechtsformel בכי ohne Waw vor כי."
+        },
+        {
+          "de": "יותן“,",
+          "he": [
+            57,
+            58
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "falls",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "er sich",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "(darüber)",
+          "he": [],
+          "displayAt": 55,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "freute.",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "sagte",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": ":",
+          "he": []
+        },
+        {
+          "de": "Es ist unmöglich,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "er sich",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "freute,",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "(aber „כי יותן“ gilt)",
+          "he": [],
+          "displayAt": 65,
+          "note": "Die Ausgabe wiederholt den Geltungssatz der Vorschrift im Klammerzusatz."
+        },
+        {
+          "de": "nur,",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "(unterwegs)",
+          "he": [],
+          "displayAt": 67,
+          "note": "Die Ausgabe verdeutlicht den Ort des Anhaltens."
+        },
+        {
+          "de": "Halt machte.",
+          "he": [
+            67
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            14
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            35
+          ],
+          "reason": "Das Suffix bei חיטיו („seinen Weizen“) erscheint nicht im Deutschen."
+        },
+        {
+          "he": [
+            44
+          ],
+          "reason": "זה steht ohne eigenen deutschen Demonstrativausdruck."
+        },
+        {
+          "he": [
+            51
+          ],
+          "reason": "ירדו bezeichnet das Herabfallen. Im Deutschen ist der Vorgang in „regnete“ enthalten."
+        },
+        {
+          "he": [
+            21
+          ],
+          "reason": "Die Berliner Ausgabe hat kein eigenes Wort für das hebräische Objektzeichen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "3:6",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ef4b9c9bc812845e7fc8813ca83d24157cd2f7926964eeae824aced8745724b5",
+      "germanMainTextSha256": "fd2e156b1559ef9ca59d98c2a0974b1b622afc662befcedb3c3e422270c3350e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Waren",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "seine Oliven",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "auf das Dach",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "gelegt,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und es hatte",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "auf sie",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "geregnet,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "die Bestimmung",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe macht mit diesen Wörtern die Anwendung der zitierten Bestimmung ausdrücklich."
+        },
+        {
+          "de": "„כי",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "יותן“,",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "falls",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "er sich",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "(darüber)",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "freute.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Es ist unmöglich,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "er sich",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "freute,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "(aber „כי יותן“ gilt)",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Ausgabe wiederholt den Geltungssatz der Vorschrift im Klammerzusatz."
+        },
+        {
+          "de": "nur,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "die Dachrinne",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "verstopfte",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "(die Oliven)",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Ausgabe verdeutlicht, dass die Oliven gerollt werden."
+        },
+        {
+          "de": "im",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "(Wasser)",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe nennt das im Zusammenhang vorausgesetzte Wasser ausdrücklich."
+        },
+        {
+          "de": "herumrollte.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4
+          ],
+          "reason": "ירדו bezeichnet das Herabfallen. Im Deutschen ist der Vorgang in „geregnet“ enthalten."
+        },
+        {
+          "he": [
+            21
+          ],
+          "reason": "Die Berliner Ausgabe hat kein eigenes Wort für das hebräische Objektzeichen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "3:7",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e8fc85746cc75b824ac849e4d51667d5d0115c67ad4013a3aa1cf94b76e28923",
+      "germanMainTextSha256": "85bb9fce8dbf340ae56dffe46a4a60ea1418bd0abb908a4f7af4af84062d7b8c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "die Eseltreiber",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "durch einen Fluss",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "gingen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ihre Säcke",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ins Wasser",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "fielen,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "die Bestimmung",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe macht mit diesen Wörtern die Anwendung der zitierten Bestimmung ausdrücklich."
+        },
+        {
+          "de": "„כי",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "יותן“,",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "falls",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "sie sich",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "(darüber)",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "freuten.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": ":",
+          "he": []
+        },
+        {
+          "de": "Es ist unmöglich,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "sie sich",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "freuten,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "(aber „כי יותן“ gilt)",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Ausgabe wiederholt den Geltungssatz der Vorschrift im Klammerzusatz."
+        },
+        {
+          "de": "nur,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "(die Säcke)",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Ausgabe benennt die Säcke erneut als Gegenstand des Umdrehens."
+        },
+        {
+          "de": "umdrehten.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Waren",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "(eines Wanderers)",
+          "he": [],
+          "displayAt": 22,
+          "note": "„Eines Wanderers“ benennt den Besitzer der Füße über das bloße Possessivsuffix hinaus."
+        },
+        {
+          "de": "Füße",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "voll",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "von Straßenkot",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "und ebenso",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "die Füße",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "seines Tieres,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und er ging",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "durch einen Fluss,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "die Bestimmung",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe macht mit diesen Wörtern die Anwendung der zitierten Bestimmung ausdrücklich."
+        },
+        {
+          "de": "כי",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "יותן““,",
+          "he": [
+            33,
+            34
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "falls",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "er sich",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "(darüber)",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "freute.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Es ist unmöglich,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "er sich",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "freute,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "(aber „כי יותן“ gilt)",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Ausgabe wiederholt den Geltungssatz der Vorschrift im Klammerzusatz."
+        },
+        {
+          "de": "nur,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "er Halt machte",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "und abspülte.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "Beim Menschen",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "Tier,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 49,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "(das Wasser)",
+          "he": [],
+          "displayAt": 49,
+          "note": "Die Berliner Ausgabe nennt das im Zusammenhang vorausgesetzte Wasser ausdrücklich."
+        },
+        {
+          "de": "immer",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            49
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Der hebräische Relativsatz mit היו wird als Bedingung im einfachen Präteritum übersetzt."
+        },
+        {
+          "he": [
+            8
+          ],
+          "reason": "Der Kaufmann-Text wechselt zum Singular, die deutsche Ausgabe behält bei den Eseltreibern den Plural bei."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "3:8",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d8508924bcaca4b8cdbd3c3f8bcd17dc0766c322ca3a2d9108b9a2b59d2483c5",
+      "germanMainTextSha256": "b5ba651a085b2cae1a8a3f9e30d253afeddd8bc8c3128e9ee25ca7efbb080bef"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "die Räder",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "das Rindergeschirr",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„Rindergeschirr“ fasst Gerät und Rind in einem deutschen Kompositum zusammen."
+        },
+        {
+          "de": "zur Zeit",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "des Ostwindes",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "in das Wasser",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "hinablässt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sie anquellen,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "die Bestimmung",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe macht mit diesen Wörtern die Anwendung der zitierten Bestimmung ausdrücklich."
+        },
+        {
+          "de": "„כי",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "יותן“.",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Wenn jemand",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "das Vieh",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "zum Trinken",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "hinabführt,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "für",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "das Wasser,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "an seinem Maule",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "mit hochkommt",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "„כי",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "יותן“,",
+          "he": [
+            23,
+            24
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "für das",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "an seinen Füßen,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "„כי",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "יותן“.",
+          "he": [
+            28,
+            29
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "daran",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "dachte,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "(des Tieres)",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Ausgabe benennt den Besitzer der Füße ausdrücklich."
+        },
+        {
+          "de": "Füße",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "abgespült werden sollen,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "für das,",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "was",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "an den Füßen",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "mit hochkommt",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "„כי",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "יותן“.",
+          "he": [
+            38,
+            39
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "(die Füße)",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Ausgabe ergänzt die Füße als Träger der Schwellung."
+        },
+        {
+          "de": "angeschwollen sind,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "zur Zeit",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "des Dreschens,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "das Wasser",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Berliner Ausgabe nennt das im Zusammenhang vorausgesetzte Wasser ausdrücklich."
+        },
+        {
+          "de": "immer",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "Hatte es",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ein Taubstummer,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ein Irrsinniger",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "oder ein Unmündiger",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "hinabgeführt,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 56,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "„כי",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "יותן“",
+          "he": [
+            57,
+            58
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            50,
+            51
+          ],
+          "note": "Die deutsche Konjunktion bildet mit „auch“ die Konzession אף על פי."
+        },
+        {
+          "de": "er",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "daran",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "dachte,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "seine Füße",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "abgespült werden sollen.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "Denn",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "bei ihnen",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "wohl",
+          "he": [],
+          "displayAt": 59,
+          "note": "Die deutsche Gegenüberstellung hebt die Geltung der Tat mit „wohl“ hervor."
+        },
+        {
+          "de": "die Tat",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "Bedeutung,",
+          "he": [],
+          "displayAt": 61,
+          "note": "Die Ausgabe verdeutlicht die rechtliche Geltung der Tat."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "der Gedanke.",
+          "he": [
+            64
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Die Berliner Ausgabe hat kein eigenes Wort für das hebräische Objektzeichen."
+        },
+        {
+          "he": [
+            3
+          ],
+          "reason": "Neben dem Anschluss „und“ steht das Objektzeichen את ohne eigene deutsche Entsprechung."
+        },
+        {
+          "he": [
+            12
+          ],
+          "reason": "זה wird in der deutschen Folgerung nicht eigens genannt."
+        },
+        {
+          "he": [
+            25
+          ],
+          "reason": "Der Anschluss ו־ bleibt in der deutschen Reihung unausgedrückt."
+        },
+        {
+          "he": [
+            36
+          ],
+          "reason": "ברגליה hat ein Possessivsuffix, auf Deutsch „an den Füßen“."
+        },
+        {
+          "he": [
+            63
+          ],
+          "reason": "Das zweite להם („ihnen“) ist im deutschen Nachsatz nicht wiederholt."
+        }
+      ]
+    }
+  }
+]

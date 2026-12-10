@@ -1,0 +1,1825 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "6:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b1e79183dce1a08163bf2aa84d6ac0008cb1e78ec3222712773178e7e15a5911",
+      "germanMainTextSha256": "8dafe4555e5f6c66b65ec69306d0e91f6c9b06aa2264b4fc91dc40da67a93fc9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn man",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Untersätze",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "am Erdboden",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "macht",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und sie",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "mit Lehm",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "verbindet,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "einen Topf",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "zu setzen,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 11,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist dies verunreinigungsfähig.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Nägel",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "in die Erde",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "eingeschlagen,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "den Topf",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "zu setzen,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 29,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist dies,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "obgleich",
+          "he": [
+            21,
+            22
+          ],
+          "note": "„obgleich“ fasst die Kaufmann-Wörter אפעל פי in einer deutschen Bezeichnung zusammen."
+        },
+        {
+          "de": "man",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "oben",
+          "he": [],
+          "candidateHe": [
+            24
+          ],
+          "status": "uncertain",
+          "note": "Die deutsche Angabe „oben“ entspricht einer Lesung בראשן („an ihren Köpfen“). In der Kaufmann-Wortfolge steht בראשון („am ersten“)."
+        },
+        {
+          "de": "eine Vorrichtung,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "worauf",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Ausgabe ergänzt „worauf“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "der Topf",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "stehen",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "sollte,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "gemacht hat,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "dennoch",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Ausgabe ergänzt „dennoch“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Wenn man",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Steine",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "zu einem Herde",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "macht",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "und sie",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "mit Lehm",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "verbindet,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 36,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er verunreinigungsfähig.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "erklärt ihn für rein,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "es sei denn,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "dass man",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "einen dritten",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Stein",
+          "he": [],
+          "displayAt": 42,
+          "note": "„Stein“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "dazu nimmt,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "nahe",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "an die Wand",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "stellt.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [],
+          "displayAt": 52,
+          "note": "„Ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "ein Stein",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "mit Lehm",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "verbunden",
+          "he": [],
+          "displayAt": 48,
+          "note": "„verbunden“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "und einer",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 52,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er rein.",
+          "he": [
+            52
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            9,
+            19
+          ],
+          "reason": "Das Objektzeichen geht jeweils im deutschen Akkusativ auf."
+        },
+        {
+          "he": [
+            44
+          ],
+          "reason": "Das zweite עד steht in Kaufmann erneut vor dem Anlehnen an die Wand und wird im Deutschen nicht wiederholt."
+        },
+        {
+          "he": [
+            51
+          ],
+          "reason": "Beim zweiten Stein entfällt das zweite בטיט. Die Ausgabe schreibt nur „einer nicht“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "6:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "5f15d777d751baddedd2ebc72958ea319169335d4f19c52aeed37c8252bf23a7",
+      "germanMainTextSha256": "105a2719ab06b3d77ab8383a351c00537f428adcd960e4196dce0141fe48da78"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Stein,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "auf den",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "den Topf",
+          "he": [],
+          "displayAt": 2,
+          "note": "„den Topf“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "setzt,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "so dass dieser",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Ausgabe ergänzt „so dass dieser“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "auf jenem",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "zugleich",
+          "he": [],
+          "displayAt": 4,
+          "note": "„zugleich“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "auf",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "dem Ofen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Ausgabe ergänzt „oder“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "Herde",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Ausgabe ergänzt „oder“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "Kuppach",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "steht,",
+          "he": [],
+          "displayAt": 2,
+          "note": "„steht,“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "ist verunreinigungsfähig.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Steht der Topf",
+          "he": [],
+          "displayAt": 13,
+          "note": "„Steht der Topf“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Ausgabe ergänzt „aber“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "auf dem Steine",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "zugleich",
+          "he": [],
+          "displayAt": 14,
+          "note": "„zugleich“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "auf",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "einem anderen Steine",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Ausgabe ergänzt „oder“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "auf",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "einem Felsen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Ausgabe ergänzt „oder“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "an",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "einer Wand,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 22,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er rein,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Ausgabe ergänzt „und“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "so",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "war",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "einen Felsen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "gelehnte",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Herd",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "der Nasiräer.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 32,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "am Herde",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "der Schlächter",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ein Stein",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "neben",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "den andern",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "angebracht wird,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 41,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "sind,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "von ihnen",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "unrein wird,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "alle",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "übrigen",
+          "he": [],
+          "displayAt": 42,
+          "note": "„übrigen“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            41
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6,
+            9,
+            16,
+            19
+          ],
+          "reason": "Die Wiederholung עליה („auf ihr“) wird in der deutschen Reihung ausgelassen."
+        },
+        {
+          "he": [
+            7,
+            10
+          ],
+          "reason": "Die hebräischen Präpositionen „und auf“ laufen beim Herd und beim Kuppach unter dem ersten „auf“ mit."
+        },
+        {
+          "he": [
+            27
+          ],
+          "reason": "שבירושלם („in Jerusalem“) fehlt in der Ortsangabe der deutschen Ausgabe."
+        },
+        {
+          "he": [
+            32
+          ],
+          "reason": "Die Fallbeschreibung mit שהוּא (Subjekt des Setzens) ist als Passiv „angebracht wird“ umgestellt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "6:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "1ddf25586600b30f23ed1586819b652191b858de2c9509f236690cd387e5f946",
+      "germanMainTextSha256": "6271c32a8b67affa1315289931cf3e7bc75730cb349087f02861a483a6a8145a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hat man",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Steine",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "zu",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Herden",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "eingerichtet",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Ausgabe ergänzt „und“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "einer",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "äusseren",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Steine",
+          "he": [],
+          "displayAt": 8,
+          "note": "„Steine“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "ist unrein geworden,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 12,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "vom mittleren",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "dem unreinen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "(Herde)",
+          "he": [],
+          "displayAt": 11,
+          "note": "„(Herde)“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "dienende",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Teil",
+          "he": [],
+          "displayAt": 10,
+          "note": "„Teil“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "unrein",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "und der",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "dem reinen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "dienende",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Wird",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "der reine",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "weggenommen,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 18,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "der mittlere",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Stein",
+          "he": [],
+          "displayAt": 19,
+          "note": "„Stein“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "vollständig",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "dem unreinen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "zugehörig;",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "der unreine",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "weggenommen,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 23,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "der mittlere",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "entschieden",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "dem reinen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "zugehörig.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Sind",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "die beiden",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "äusseren",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Steine",
+          "he": [],
+          "displayAt": 28,
+          "note": "„Steine“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "unrein geworden,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 33,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "wird,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "der mittlere",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "gross",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "von der einen Seite",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "soviel, als",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "zum Zustellen",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "nötig ist,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "dem einen Herde,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "von der anderen Seite",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "soviel, als",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "zum Zustellen",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "nötig ist,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "dem anderen Herde",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "zugerechnet,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "und das Übrige",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Ist er",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Ausgabe ergänzt „aber“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "klein,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 48,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Wird",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "der mittlere",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "Stein",
+          "he": [],
+          "displayAt": 50,
+          "note": "„Stein“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "weggenommen,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 57,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "das ganze,",
+          "he": [],
+          "displayAt": 57,
+          "note": "„das ganze,“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "grossen",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "Kessel",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "stellen",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "kann,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "Stellt man jenen",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "Stein",
+          "he": [],
+          "displayAt": 58,
+          "note": "„Stein“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "wieder zurück,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 59,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "alles",
+          "he": [],
+          "displayAt": 59,
+          "note": "„alles“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "Bestreicht man ihn",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "mit Lehm,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 62,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "nimmt es",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "Unreinheit",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "an,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "sobald man es",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "heizt,",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "dass man",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "ein Ei",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "kochen",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "kann.",
+          "he": [
+            65
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            44
+          ],
+          "reason": "אם erscheint als deutsche Verbvoranstellung „Ist er …“."
+        },
+        {
+          "he": [
+            68
+          ],
+          "reason": "Das Akkusativzeichen bleibt bei „ein Ei“ unausgesprochen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "6:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "751a0792dc4fe6852612b3abee35390477142a7afe6f7cebaf7ed080faf077e2",
+      "germanMainTextSha256": "c3c5fdc3ec5a7e9f00a31a11b2f01517451dc686e7b9c61bb3f45c1a575f30ea"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn man",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Steine",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "zum Herde",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "eingerichtet hat",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und sie verunreinigt worden sind,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Ausgabe ergänzt „und“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "man",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [],
+          "displayAt": 5,
+          "note": "„darauf“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "einen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Stein",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "an der einen Seite",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Stein",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "an der anderen Seite",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "daneben",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "setzt,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 16,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "von jedem",
+          "he": [
+            15,
+            20
+          ],
+          "note": "Die Ausgabe fasst die beiden gesonderten Aussagen für jeden Stein mit einer einzigen distributiven Formulierung („von jedem …“) zusammen."
+        },
+        {
+          "de": "der mittleren Steine",
+          "he": [],
+          "displayAt": 15,
+          "note": "„der mittleren Steine“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "die Hälfte",
+          "he": [
+            14,
+            19
+          ],
+          "note": "Die Ausgabe fasst die beiden gesonderten Aussagen für jeden Stein mit einer einzigen distributiven Formulierung („von jedem …“) zusammen."
+        },
+        {
+          "de": "unrein",
+          "he": [
+            16,
+            21
+          ],
+          "note": "Die Ausgabe fasst die beiden gesonderten Aussagen für jeden Stein mit einer einzigen distributiven Formulierung („von jedem …“) zusammen."
+        },
+        {
+          "de": "und die Hälfte",
+          "he": [
+            17,
+            22
+          ],
+          "note": "Die Ausgabe fasst die beiden gesonderten Aussagen für jeden Stein mit einer einzigen distributiven Formulierung („von jedem …“) zusammen."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            18,
+            23
+          ],
+          "note": "Die Ausgabe fasst die beiden gesonderten Aussagen für jeden Stein mit einer einzigen distributiven Formulierung („von jedem …“) zusammen."
+        },
+        {
+          "de": "Werden",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "die reinen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Steine",
+          "he": [],
+          "displayAt": 25,
+          "note": "„Steine“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "weggenommen,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 26,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "werden",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "die anderen",
+          "he": [],
+          "displayAt": 26,
+          "note": "„die anderen“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "wieder",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [],
+          "displayAt": 27,
+          "note": "„ganz“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6,
+            10
+          ],
+          "reason": "Die einzelnen Anschlüsse („an diesen und an jenen“) sind in „an der einen … an der anderen Seite daneben“ zusammengezogen."
+        }
+      ]
+    }
+  }
+]

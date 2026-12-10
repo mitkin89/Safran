@@ -17,6 +17,8 @@ Two translation lines under the unchanged Digital Mishnah Kaufmann word indices:
 
 **Kodashim.** The 91 German chapters comprise 590 Mischnajot and 549 Goldschmidt sections. The image-pointed Kaufmann transcription has 90 chapters, with a gap spanning Keritot 4. Both German editions retain the whole passage with a finding at the boundary of the gap. [Tractate counts, source differences and open readings](word-review-kodashim.md)
 
+**Tahorot, Berlin Mischnajot.** The 126 chapters in all twelve tractates contain 1,003 source sections and 83,010 German main-text tokens. [Tractate counts and open readings](word-review-tahorot-mischnajot.md)
+
 **Tahorot, Goldschmidt.** The ten available digital texts cover 94 chapters, 748 sections and 55,775 German main-text tokens. Oholot and Negaim survive in the printed edition and still await transcription. [Tractate counts and open readings](word-review-tahorot-goldschmidt.md)
 
 The machine-generated starting point is a **provisional automatic word-alignment dataset**, not a completed philological word-for-word edition. A sparse lexical model is trained on the available parallel units with a positional prior during training and decoding. Its starting candidates come from Safran’s existing Mishnah-specific word meanings and our own German lexical correspondences; candidate glosses are not treated as independently reviewed token translations. It does not consult biblical dictionaries. Unknown translations and missing Kaufmann units are retained as open, not declared omissions. Identical section numbers provide candidate parallel units; this release has not independently established every translation/manuscript numbering correspondence. Substantial differences and low lexical evidence require context review.
@@ -50,7 +52,7 @@ node app/tools/mishnah-german/audit-moed-context.cjs --require-word-reviewed --r
 node app/tools/mishnah-german/audit-nashim-context.cjs --require-word-reviewed --require-applied
 node app/tools/mishnah-german/audit-nezikin-context.cjs --require-word-reviewed --require-applied
 node app/tools/mishnah-german/audit-kodashim-context.cjs --require-word-reviewed --require-applied
-node app/tools/mishnah-german/audit-tahorot-goldschmidt.cjs --require-word-reviewed --require-applied
+node app/tools/mishnah-german/audit-tahorot-context.cjs --require-word-reviewed --require-applied
 node --test app/tests/mishnah-german-interlinear.test.js
 ```
 
@@ -68,9 +70,9 @@ Only Python's standard library and Node are needed. Temporary API snapshots, cor
 
 ## Partial word reviews
 
-`reviewed-spans-tahorot.json` records individually checked phrases within source sections that still contain machine suggestions. Each record pins the German edition, its main text, the Kaufmann witness and the section's Hebrew word sequence. Each span starts at a zero-based space-delimited word in the stored German main text. Its groups must reproduce that stretch of German exactly. After editing a span run `node app/tools/mishnah-german/apply-context-reviews.cjs`. For removal of a previously applied span, use the full rebuild from the source corpus.
+`reviewed-spans-tahorot.json` preserves the individually checked phrases that preceded the full Tahorot section reviews. Each record pins the German edition, its main text, the Kaufmann witness and the section's Hebrew word sequence. Each span starts at a zero-based space-delimited word in the stored German main text. Its groups must reproduce that stretch of German exactly. After editing a span run `node app/tools/mishnah-german/apply-context-reviews.cjs`. For removal of a previously applied span, use the full rebuild from the source corpus.
 
-In Niddah 5:9, both editions translate אלו with an explicit demonstrative. The added copula appears with כדברי. Hovering over either group shows its word-level review. The Mischnajot section retains its provisional status. Goldschmidt has a full word review. On promotion, the builder verifies the earlier span against the full review or requires an explicit correction with its reason.
+In Niddah 5:9, both editions translate אלו with an explicit demonstrative. The added copula appears with כדברי. Hovering over either group shows its word-level review. Both editions now have full word reviews. On promotion, the builder verifies the earlier span against the full review or requires an explicit correction with its reason.
 
 ## Reader verification
 
@@ -87,9 +89,9 @@ The historical Nashim audits document an independent second reading of selected 
 
 ## Current coverage
 
-- hoffmann has 275,564/362,528 German tokens linked and 3,178 whole units context-reviewed, including 3,178 with a separate word review. 276,723 tokens are in reviewed groups.
+- hoffmann has 308,459/362,528 German tokens linked and 4,181 whole units with a source-bound word review. 358,485 tokens are in reviewed groups.
 - goldschmidt has 257,228/295,483 German tokens linked and 3,765 whole units context-reviewed, including 3,765 with a separate word review. 291,810 tokens are in reviewed groups.
-- Zeraim, Moed, Nashim, Nezikin and Kodashim contain 6,195 word-reviewed source sections across both editions.
+- Across the six sedarim, all 7,946 bundled German source sections have an edition-specific word review. The register excludes unresolved word correspondences from its translation counts.
 
 The December 2026 placement review searched all 7,271 German source sections for misplaced German introductions and additions. It covered both available editions. Each lexical addition in Berakhot (484), Bava Kamma (1,684) and Kinnim (593) was read individually for placement. In the remaining tractates the review focused on attested patterns, clause boundaries, section changes and additions that belong to a whole passage. An omitted `displayAt` uses automatic placement in German source order.
 
@@ -102,7 +104,7 @@ The December 2026 placement review searched all 7,271 German source sections for
 | Kodashim | 1,139 | 2,546 | 108 | 6,373 |
 | Tahorot | 1,076 | 329 | 0 | 0 |
 
-The three placement columns count reviewed German additions containing letters or digits and having no confirmed or candidate Hebrew link. At the time of that placement review, Tahorot had 396 locally reviewed spans in 192 edition-specific sections. The placement counts predate the full Goldschmidt reviews.
+The three placement columns count reviewed German additions containing letters or digits and having no confirmed or candidate Hebrew link. At the time of that placement review, Tahorot had 396 locally reviewed spans in 192 edition-specific sections. The placement counts predate the full Tahorot reviews.
 
 ## Word placement and word-card findings
 

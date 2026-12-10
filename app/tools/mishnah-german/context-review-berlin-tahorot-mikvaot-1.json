@@ -1,0 +1,2955 @@
+[
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "4fb8447086c5c34dc12e65688dd20a44737b3ee1f73aa9a776047599deb40495",
+      "germanMainTextSha256": "719a49e00b67632a81c42094bb2b3dc3c94a165dfa7ea79e1b446fa0fae2cca9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Sechs",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Abstufungen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Berliner Ausgabe ergänzt „gibt es“ im deutschen Satz zu מעלות."
+        },
+        {
+          "de": "bei Wasseransammlungen,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "die eine",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "immer",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „immer“ im deutschen Satz zu למעלה."
+        },
+        {
+          "de": "auf einer höheren Stufe stehend",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "als die andere.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "In Bodenvertiefungen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "angesammeltes",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt „angesammeltes“ im deutschen Satz zu גבאין."
+        },
+        {
+          "de": "Wasser:",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Hat",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ein Unreiner",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "davon",
+          "he": [],
+          "displayAt": 11,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "getrunken,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und trinkt",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "dann davon",
+          "he": [],
+          "displayAt": 13,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "ein Reiner,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Hat",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ein Unreiner",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "davon",
+          "he": [],
+          "displayAt": 21,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "getrunken,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "und man schöpft",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "daraus",
+          "he": [],
+          "displayAt": 23,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "mit einem",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Gefäß,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ist dieses",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „ist dieses“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Hat",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ein Unreiner",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "davon",
+          "he": [],
+          "displayAt": 27,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "getrunken,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und es fällt",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ein Brot",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            30
+          ],
+          "note": "Kaufmann hat כיס („Beutel“), bei der Berliner Übersetzung steht „Brot“ wie in den folgenden Parallelfällen mit ככר."
+        },
+        {
+          "de": "aus Hebe",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "hinein,",
+          "he": [],
+          "displayAt": 29,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "ist dieses,",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Berliner Ausgabe ergänzt „ist dieses,“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "man es",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "darin",
+          "he": [],
+          "displayAt": 33,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "abgewaschen hat,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "hat man es",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "abgewaschen,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            38
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6,
+            7,
+            8
+          ],
+          "reason": "Kaufmann wiederholt זו למעלה מזו. Die deutsche Fassung fasst beide Vergleiche mit „immer“ in einer einzigen Steigerung zusammen."
+        },
+        {
+          "he": [
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "reason": "Kaufmann wiederholt den Fall „ein Unreiner trank, ein Reiner trank, unrein“. Die Berliner Fassung bringt den Fall nur einmal, vor dem Schöpfen mit reinem Gefäß."
+        },
+        {
+          "he": [
+            35
+          ],
+          "reason": "אם ist im Deutschen als Verb-Erst-Satz „hat man …“ ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "dfecdd089a7c4183db496a7d5b4b9d9c69e57e6b8aa4d05089c9dd081acdb474",
+      "germanMainTextSha256": "e9bcffd3bfe4fd787c03100fca351e48b51ed553dbc0145e532b380316c997f9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hat man",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "mit einem",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Gefäß",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "daraus",
+          "he": [],
+          "displayAt": 0,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "geschöpft",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ושתה."
+        },
+        {
+          "de": "ein Reiner",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "davon",
+          "he": [],
+          "displayAt": 3,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "getrunken,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "mit einem",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Gefäß",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "daraus",
+          "he": [],
+          "displayAt": 6,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "geschöpft,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ומילא."
+        },
+        {
+          "de": "mit einem",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Gefäß",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "daraus",
+          "he": [],
+          "displayAt": 9,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "geschöpft,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ist dieses",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „ist dieses“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "unrein",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "hat man",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "mit. einem",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Gefäß",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "daraus",
+          "he": [],
+          "displayAt": 13,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "geschöpft,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und ist",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ונפל."
+        },
+        {
+          "de": "ein Brot",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "aus Hebe",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "hineingefallen,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ist dieses,",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „ist dieses,“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "man es",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "darin",
+          "he": [],
+          "displayAt": 20,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "abgewaschen hat,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "bat man es",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "abgewaschen,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            22
+          ],
+          "reason": "ואם wird durch den deutschen Bedingungssatz mit vorangestelltem Verb („bat man …“, so der Druck) ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "5e2da3532bde194715dde8ecaeeb4e1c9a2ae57f62992df1c56b331b54ef2796",
+      "germanMainTextSha256": "b9de6d280ea6eb085a0eb054bcb1b2fd114e841def528f282ea2c7e10ff1b331"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ist",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "unreines",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "hineingefallen,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und hat",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ושתה."
+        },
+        {
+          "de": "ein Reiner",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "davon",
+          "he": [],
+          "displayAt": 3,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "getrunken,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "unreines",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "hineingefallen,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und hat man",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ומילא."
+        },
+        {
+          "de": "mit einem",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Gefäß",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "daraus",
+          "he": [],
+          "displayAt": 9,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "geschöpft,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ist dieses",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „ist dieses“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "unreines",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "hineingefallen,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ונפל."
+        },
+        {
+          "de": "ein Brot",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "aus Hebe",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "hineingefallen,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ist dieses,",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „ist dieses,“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "man es abgewaschen hat,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "hat man es",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "abgewaschen,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "rein",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": ";",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe ergänzt „;“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "R.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Es ist,",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Berliner Ausgabe ergänzt „Es ist,“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "ob",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "man es abgewaschen hat",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "abgewaschen hat,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            34
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            22
+          ],
+          "reason": "ואם wird durch den deutschen Bedingungssatz mit vorangestelltem Verb ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "64a88ffe24b8c2f895eaed62abc0b49ad9ac08a3759fe7426fce5357da7795c2",
+      "germanMainTextSha256": "99a09edd35611b5ae0d1cc348f247c300de59adddfd7cf6d62753ff671c01523"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ist",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ein Toter",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "hineingefallen,",
+          "he": [
+            1,
+            0
+          ],
+          "note": "Das deutsche „hineingefallen,“ gibt den Ausdruck לתוכן נפל gemeinsam wieder."
+        },
+        {
+          "de": "oder",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ein Unreiner",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "hindurchgegangen,",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Das deutsche „hindurchgegangen,“ gibt den Ausdruck שהילך בהן gemeinsam wieder."
+        },
+        {
+          "de": "und hat",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ושתה."
+        },
+        {
+          "de": "ein Reiner",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "davon",
+          "he": [],
+          "displayAt": 7,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "getrunken,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Es ist einerlei,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ob es",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „ob es“ im deutschen Satz zu גבאיין."
+        },
+        {
+          "de": "in Bodenvertiefungen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "oder in",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt „oder in“ im deutschen Satz zu בורות."
+        },
+        {
+          "de": "Gruben",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "oder in",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „oder in“ im deutschen Satz zu שיחים."
+        },
+        {
+          "de": "Gräben",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "oder in",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „oder in“ im deutschen Satz zu מערות."
+        },
+        {
+          "de": "Höhlen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "angesammeltes",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „angesammeltes“ im deutschen Satz zu מי."
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „ist,“ im deutschen Satz zu מי."
+        },
+        {
+          "de": "oder [von den Bergen]",
+          "he": [],
+          "displayAt": 20,
+          "note": "Das Deutsche erläutert die Herkunft und den Zufluss des abgeflossenen Wassers."
+        },
+        {
+          "de": "herabgeflossenes",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Wasser,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "nachdem es aufgehört hat",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "[herabzufließen),",
+          "he": [],
+          "displayAt": 21,
+          "note": "Das Deutsche erläutert die Herkunft und den Zufluss des abgeflossenen Wassers."
+        },
+        {
+          "de": "ebenso Wasseransammlungen,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "die nicht",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "vierzig",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Sea",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „Wasser“ im deutschen Satz zu בהן."
+        },
+        {
+          "de": "enthalten,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "so lange es",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "regnet,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Berliner Ausgabe ergänzt „sind“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "alle",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "der Regen",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "aufgehört,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "sind die,",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die Berliner Ausgabe ergänzt „sind die,“ im deutschen Satz zu טמאין."
+        },
+        {
+          "de": "die nahe",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "zur Stadt",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            39
+          ],
+          "note": "Die Berliner Fassung trennt mit „oder“, Kaufmann hat verbindendes ו־."
+        },
+        {
+          "de": "zu einem Wege",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "liegen,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "die entfernt davon liegenden",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "so lange",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Berliner Ausgabe ergänzt „so lange“ im deutschen Satz zu טהורין."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "die Mehrzahl",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "der Menschen",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "wieder angefangen hat,",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Berliner Ausgabe ergänzt „wieder angefangen hat,“ im deutschen Satz zu שיהלכו."
+        },
+        {
+          "de": "(auf den Wegen)",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Berliner Ausgabe ergänzt „(auf den Wegen)“ im deutschen Satz zu שיהלכו."
+        },
+        {
+          "de": "zu gehen.",
+          "he": [
+            44
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            13,
+            15,
+            17
+          ],
+          "reason": "Das wiederholte מי („Wasser von …“) bei Gruben, Gräben und Höhlen wird im Deutschen nur einmal für die Aufzählung ausgedrückt."
+        },
+        {
+          "he": [
+            31,
+            32,
+            33,
+            34
+          ],
+          "reason": "Die erste Angabe nach dem Aufhören des Regens (פסקו הגשמים הכל טהור) steht bei Kaufmann zusätzlich vor der Unterscheidung nach der Entfernung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "72fcd59ccf12a9f17979cd3bbc8cf8dfee1d9aaa6fe5c18b8872daa856f00f0e",
+      "germanMainTextSha256": "8b39f7ebf894b583ed3af39912d431aa1ee0fb4474ee250d19601e11f24a9d70"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Von wann an",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "gelten sie",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Berliner Ausgabe ergänzt „wieder“ im deutschen Satz zu טהרתן."
+        },
+        {
+          "de": "als rein?",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Beth-Schammai",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Das deutsche „Beth-Schammai“ gibt den Ausdruck בית שמי gemeinsam wieder."
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Wenn mehr Wasser hinzugekommen ist,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "(als darin war)",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „(als darin war)“ im deutschen Satz zu משירבו."
+        },
+        {
+          "de": "und sie überfließen;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Beth-Hillel",
+          "he": [
+            8,
+            9
+          ],
+          "note": "Das deutsche „Beth-Hillel“ gibt den Ausdruck ובית הילל gemeinsam wieder."
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Wenn mehr Wasser hinzugekommen ist",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "(als darin war),",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „(als darin war),“ im deutschen Satz zu רבו."
+        },
+        {
+          "de": "wenn sie auch",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Das deutsche „wenn sie auch“ gibt den Ausdruck אפעל פי gemeinsam wieder."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "überfließen;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "R. Simon sagt:",
+          "he": [],
+          "displayAt": 15,
+          "note": "Kaufmann hat nach der Aussage Hillels unmittelbar אפעל פי שלא רבו. Der Berliner Text nennt zusätzlich R. Simon und die Bedingung „wenn sie überfließen“."
+        },
+        {
+          "de": "wenn sie überfließen,",
+          "he": [],
+          "displayAt": 15,
+          "note": "Kaufmann hat nach der Aussage Hillels unmittelbar אפעל פי שלא רבו. Der Berliner Text nennt zusätzlich R. Simon und die Bedingung „wenn sie überfließen“."
+        },
+        {
+          "de": "wenn auch",
+          "he": [
+            16,
+            17
+          ],
+          "note": "Das deutsche „wenn auch“ gibt den Ausdruck אפעל פי gemeinsam wieder."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "mehr",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "(als darin war)",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt „(als darin war)“ im deutschen Satz zu רבו."
+        },
+        {
+          "de": "hinzugekommen ist.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Sie sind",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe ergänzt „Sie sind“ im deutschen Satz zu כשירין."
+        },
+        {
+          "de": "tauglich",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "(zur Benutzung)",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe ergänzt „(zur Benutzung)“ im deutschen Satz zu כשירין."
+        },
+        {
+          "de": "für Challa",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "und zum Waschen",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "der Hände.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            23
+          ],
+          "reason": "מהן („aus ihnen“) ist bei der Waschung der Hände nicht ausdrücklich wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "1:6",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "b753b915b502145e7a5055b4e80ba95d33a0a06b64c60754e513f5f3d19034df",
+      "germanMainTextSha256": "4673a516a975b53ec19fa83a90546d48312774c0774c6942e64fcac68dedfc0a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Auf einer höheren Stufe steht",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "von anderswoher",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "angesammeltes Wasser,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "solange der",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Zufluss",
+          "he": [],
+          "displayAt": 4,
+          "note": "Das Deutsche erläutert die Herkunft und den Zufluss des abgeflossenen Wassers."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "aufgehört hat.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Hat",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ein Unreiner",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "davon",
+          "he": [],
+          "displayAt": 5,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "getrunken",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ושתה."
+        },
+        {
+          "de": "ein Reiner",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "davon",
+          "he": [],
+          "displayAt": 7,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "getrunken,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Hat",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ein Unreiner",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "davon",
+          "he": [],
+          "displayAt": 10,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "getrunken,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und hat man",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ומילא."
+        },
+        {
+          "de": "mit einem",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Gefäß",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "daraus",
+          "he": [],
+          "displayAt": 12,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "geschöpft,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist dieses",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt „ist dieses“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Hat",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ein Unreiner",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "davon",
+          "he": [],
+          "displayAt": 16,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "getrunken,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "und ist",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ונפל."
+        },
+        {
+          "de": "ein Brot",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "aus Hebe",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "hineingefallen,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ist es,",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „ist es,“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "auch wenn",
+          "he": [
+            21,
+            22
+          ],
+          "note": "Das deutsche „auch wenn“ gibt den Ausdruck אפעל פי gemeinsam wieder."
+        },
+        {
+          "de": "man es abgewaschen hat,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "mit einem",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Gefäß",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "daraus",
+          "he": [],
+          "displayAt": 25,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "geschöpft,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "und hat",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ושתה."
+        },
+        {
+          "de": "ein Reiner",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            30
+          ],
+          "note": "Kaufmann beschreibt „trank mit einem reinen Gefäß“ (ושתה בכלי טהור). Berlin hat einen reinen Trinkenden."
+        },
+        {
+          "de": "davon",
+          "he": [],
+          "displayAt": 28,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "getrunken,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "mit einem",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Gefäß",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "daraus",
+          "he": [],
+          "displayAt": 32,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "geschöpft,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ומילא."
+        },
+        {
+          "de": "mit einem",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Gefäß",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "daraus",
+          "he": [],
+          "displayAt": 35,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "geschöpft,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ist dieses",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Berliner Ausgabe ergänzt „ist dieses“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "mit einem",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Gefäß",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "daraus",
+          "he": [],
+          "displayAt": 39,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "geschöpft,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "und ist",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ונפל."
+        },
+        {
+          "de": "ein Brot",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "aus Hebe",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "hineingefallen,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ist es,",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die Berliner Ausgabe ergänzt „ist es,“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "auch wenn",
+          "he": [
+            45,
+            46
+          ],
+          "note": "Das deutsche „auch wenn“ gibt den Ausdruck אפעל פי gemeinsam wieder."
+        },
+        {
+          "de": "man es abgewaschen hat,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "unreines",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "hineingefallen,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "und hat",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ושתה."
+        },
+        {
+          "de": "ein Reiner",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "davon",
+          "he": [],
+          "displayAt": 52,
+          "note": "Richtungsangabe zum Wasser der genannten Vertiefung. Die Berliner Fassung ergänzt sie im betreffenden Satz."
+        },
+        {
+          "de": "getrunken,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 54,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "unreines",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "hineingefallen,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "und hat man",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 58,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ומילא."
+        },
+        {
+          "de": "mit einem",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "Gefäß",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "geschöpft,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "ist dieses",
+          "he": [],
+          "displayAt": 61,
+          "note": "Die Berliner Ausgabe ergänzt „ist dieses“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "unreines",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "hineingefallen,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 65,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ונפל."
+        },
+        {
+          "de": "ein Brot",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "aus Hebe",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "hineingefallen,",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "ist es,",
+          "he": [],
+          "displayAt": 71,
+          "note": "Die Berliner Ausgabe ergänzt „ist es,“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "auch wenn",
+          "he": [
+            68,
+            69
+          ],
+          "note": "Das deutsche „auch wenn“ gibt den Ausdruck אפעל פי gemeinsam wieder."
+        },
+        {
+          "de": "man es abgewaschen hat,",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "Es ist",
+          "he": [],
+          "displayAt": 72,
+          "note": "Die Berliner Ausgabe ergänzt „Es ist“ im deutschen Satz zu כשרים."
+        },
+        {
+          "de": "tauglich",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "(zur Benutzung)",
+          "he": [],
+          "displayAt": 72,
+          "note": "Die Berliner Ausgabe ergänzt „(zur Benutzung)“ im deutschen Satz zu כשרים."
+        },
+        {
+          "de": "für Hebe",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "und zum Waschen",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "der Hände.",
+          "he": [
+            76
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "מהן („als diese“) ist nur in der Steigerungsform „höheren“ enthalten."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "בכלי bedeutet „mit einem Gefäß“. Berlin nennt stattdessen den Reinen als Trinkenden."
+        },
+        {
+          "he": [
+            75
+          ],
+          "reason": "מהן („aus ihnen“) wird bei der Handwaschung nicht eigens übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "1:7",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "6c18d0db107651d744c1c244dcb7f1dbec6a17ff1671dfc06841c60b5a4bf829",
+      "germanMainTextSha256": "e317217754c883ce890204ed59fdae2f53b6b3a38da6b22015e55129b543cfaa"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Auf einer höheren Stufe steht",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "eine Wasseransammlung,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "vierzig",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Sea",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „Wasser“ im deutschen Satz zu שיש."
+        },
+        {
+          "de": "enthält,",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Das deutsche „enthält,“ gibt den Ausdruck שיש בו gemeinsam wieder."
+        },
+        {
+          "de": "darin",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "man selbst untertauchen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und anderes untertauchen.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Auf einer höheren Stufe steht",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "eine Quelle,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "wenig",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "enthält",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe ergänzt „enthält“ im deutschen Satz zu שמימיו."
+        },
+        {
+          "de": "und",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "zu der",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "man",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt „man“ im deutschen Satz zu ושרבו."
+        },
+        {
+          "de": "mehr",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "geschöpftes",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "(als sie enthält)",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt „(als sie enthält)“ im deutschen Satz zu ושרבו."
+        },
+        {
+          "de": "hinzugegossen hat,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "sie ist",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "darin",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt „darin“ im deutschen Satz zu שווה."
+        },
+        {
+          "de": "dem Tauchbassin",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "gleich,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "dass sie",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „nur“ im deutschen Satz zu לטהר."
+        },
+        {
+          "de": "bei stehendem Wasser",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "(Unreines)",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „(Unreines)“ im deutschen Satz zu לטהר."
+        },
+        {
+          "de": "reinigt,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "darin aber",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Berliner Ausgabe ergänzt „darin aber“ im deutschen Satz zu ולמעלן."
+        },
+        {
+          "de": "dem Quellwasser,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            23
+          ],
+          "note": "Die Transkription bietet ולמעלן. Die Berliner Ausgabe liest hier den Vergleich mit einer Quelle."
+        },
+        {
+          "de": "dass man",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "darin",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "(Gegenstände)",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „(Gegenstände)“ im deutschen Satz zu להטביל."
+        },
+        {
+          "de": "untertauchen kann,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "auch wenn",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „auch wenn“ im deutschen Satz zu כל."
+        },
+        {
+          "de": "nur ein geringes Quantum",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „Wasser“ im deutschen Satz zu כל."
+        },
+        {
+          "de": "darin",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe ergänzt „darin“ im deutschen Satz zu בו."
+        },
+        {
+          "de": "ist.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1,
+            11
+          ],
+          "reason": "מהן („als diese“) bleibt nach „auf einer höheren Stufe“ ohne wiederholtes Vergleichsobjekt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "1:8",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "b769e8a3d11881a485ed5071d4af6ec4df71cb71c78ed1e6181151415f50338b",
+      "germanMainTextSha256": "545853432b2f2bd0d26383d65e00ec81e81c2f0a0478e32f512bb4fe6bf2b26d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Auf einer höheren Stufe steht",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "angeschlagenes",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "(Quell-)",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Berliner Ausgabe ergänzt „(Quell-)“ im deutschen Satz zu מים."
+        },
+        {
+          "de": "Wasser,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "reinigt,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „auch“ im deutschen Satz zu בזו."
+        },
+        {
+          "de": "während es fließt.",
+          "he": [
+            6,
+            7
+          ],
+          "note": "Das deutsche „während es fließt.“ gibt den Ausdruck בזו חלין gemeinsam wieder."
+        },
+        {
+          "de": "Auf einer höhern Stufe steht",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "reines",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „reines“ im deutschen Satz zu חיים."
+        },
+        {
+          "de": "Quellwasser,",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Das deutsche „Quellwasser,“ gibt den Ausdruck מים חיים gemeinsam wieder."
+        },
+        {
+          "de": "darin",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "tauchen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "die durch Ausfluss unreinen (Männer)",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "unter,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "damit werden",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "die Aussätzigen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "besprengt,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und es ist tauglich,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "aus ihm",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „aus ihm“ im deutschen Satz zu לקדש."
+        },
+        {
+          "de": "das geweihte",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „das geweihte“ im deutschen Satz zu לקדש."
+        },
+        {
+          "de": "Entsündigungswasser",
+          "he": [
+            19,
+            20
+          ],
+          "note": "Das deutsche „Entsündigungswasser“ gibt den Ausdruck מי חטאת gemeinsam wieder."
+        },
+        {
+          "de": "herzustellen.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1,
+            9
+          ],
+          "reason": "מהן („als diese“) bleibt nach der Steigerung ohne eigenes deutsches Vergleichsobjekt."
+        }
+      ]
+    }
+  }
+]

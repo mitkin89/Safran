@@ -1,0 +1,3005 @@
+[
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "3:1",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "2899b10af8fe87ac97d46fb96424928a3c3e5457aeec0e20ec221fccc61faa11",
+      "germanMainTextSha256": "0a9488543b1f50f061a88855aa2cde3edbd75260e0a3eb75f238d88f9e6050d4"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Manche Dinge",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "haben",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Befähigung",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "nötig,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "haben",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "aber keine",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Bestimmung",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "nötig,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "(manche)",
+          "he": [],
+          "displayAt": 8,
+          "note": "Das deutsche Pronomen nimmt den im Hebräischen vorausgesetzten Satzteil wieder auf."
+        },
+        {
+          "de": "Bestimmung,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "aber keine",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Befähigung",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "(manche)",
+          "he": [],
+          "displayAt": 11,
+          "note": "Das deutsche Pronomen nimmt den im Hebräischen vorausgesetzten Satzteil wieder auf."
+        },
+        {
+          "de": "weder",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Befähigung",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Bestimmung.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Alles",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "zum menschlichen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Genuss",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Bestimmte",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Befähigung",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "nötig,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "aber keine",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Bestimmung",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "nötig.",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6,
+            7
+          ],
+          "reason": "Die eigene Kombination מחשבה והכשר („Bestimmung und Befähigung“) fehlt in der deutschen Aufzählung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "3:2",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "c3e3e5507284c666dd77f658f6969cee565d7d9760c25a8455d3a2c7197c36b8",
+      "germanMainTextSha256": "35a731b22a2beac4b6a631722bf53353c5b366d647c99f36572c64040e8b5865"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Was man",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Menschen",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            2
+          ],
+          "note": "Kaufmann schreibt האדן, der Übersetzer liest „Menschen“ entsprechend האדם."
+        },
+        {
+          "de": "abschneidet,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Vieh,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Gewild",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "von",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Vögeln,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "vom Aas",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Vogels",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und das Fett",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "in den Dörfern",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "adle",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "übrigen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Feldgewächse",
+          "he": [
+            16,
+            17
+          ],
+          "note": "ירקות שדה erscheint als Kompositum."
+        },
+        {
+          "de": "außer",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            18
+          ],
+          "note": "Kaufmann schließt die Pilze mit ו־ an, die Berliner Ausgabe schließt sie mit „außer“ aus."
+        },
+        {
+          "de": "Trüffeln",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "und Schwämmen.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "außer",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "den",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "auf dem Felde",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "wachsenden",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "Schnittlaucharten,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "dem Portulak",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Petersilie;",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            27,
+            28
+          ],
+          "note": "נץ החלב bezeichnet den Milchstern; die deutsche Pflanzenbestimmung weicht ab."
+        },
+        {
+          "de": "R. Simon",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "sagt: außer",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "den",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "wilden Artischoken;",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "R. Jose",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "außer",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "dem",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "schwarzen Nachtschatten",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "—;",
+          "he": []
+        },
+        {
+          "de": "diese",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "haben",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Bestimmung",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "und Befähigung",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "nötig.",
+          "he": [
+            40
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            38
+          ],
+          "reason": "הרי leitet im Hebräischen den Nachsatz ein."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "3:3",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "91403efc40e0c9fceff1b6dd348839403dcf04964f5558c0c13a0e7f6aead90f",
+      "germanMainTextSha256": "77e085e307b4bca85616cb1a3415fa6930ac244f2d0b86ff4bea312696222ea3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Das Aas",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "unreinem",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Vieh",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Fassung nimmt das Prädikat schon beim ersten Glied vorweg."
+        },
+        {
+          "de": "überall,",
+          "he": [
+            3,
+            4
+          ],
+          "note": "בכל מקום („an jedem Ort“) ist als ein Adverb wiedergegeben."
+        },
+        {
+          "de": "das Aas",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Vogel",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "in den Dörfern",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Bestimmung",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "nötig,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sie haben",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "aber keine",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Befähigung",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "nötig.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Das Aas",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Vieh",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "überall",
+          "he": [
+            17,
+            18
+          ],
+          "note": "בכל מקום ist ein deutsches Adverb."
+        },
+        {
+          "de": "das Aas",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Vogel",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und das Fett",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "auf den Märkten",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "haben",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "weder",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Bestimmung",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Befähigung",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "nötig.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "das Kamel,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "der Hase,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "das Kaninchen",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "und das Schwein.",
+          "he": [
+            37
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            24
+          ],
+          "reason": "Die Verneinung אינן erhält neben dem folgenden „weder … noch“ keine zweite Entsprechung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "3:4",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "e12f5cbbd805d738fb0e05e6a2904458dd0353f7269dd980a754fcbb58ed1fd9",
+      "germanMainTextSha256": "e0d8cbb59ec2e69be89d5117bf18dbb002ec8a66bc7d4f14476c69cd2a148176"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Für",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "den Dill",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "geht",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "das Verbot",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Übersetzung ergänzt, welche Vorschrift der Hebe gemeint ist."
+        },
+        {
+          "de": "der Priesterhebe",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "mehr",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "an,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "wenn er",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "seinen Geschmack",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "in den Topf",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "gegeben hat;",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "(dann)",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "mehr",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "durch Speisenunreinheit.",
+          "he": [
+            10,
+            11
+          ],
+          "note": "טומאת אכלין ist als deutsches Kompositum wiedergegeben."
+        },
+        {
+          "de": "Die Triebe",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der Zweige",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und des Pfefferkrautes",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und die Blätter",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "des",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "wilden",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Lof",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "durch Speisenunreinheit,",
+          "he": [
+            20,
+            21
+          ],
+          "note": "Das Kompositum bezeichnet die Unreinheit der Speisen."
+        },
+        {
+          "de": "bis",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "sie schmackhaft werden.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "R. Simon",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ebenso",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "die der",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Koloquinten.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            29,
+            30
+          ],
+          "reason": "כיוצא בהן („wie diese“) wird nach dem deutschen „ebenso“ nicht wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "3:5",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "bb4fd1b7cfcdb648ecddd2dc1217d1f66aa664769e5f5cf63797cd1b0e0745e9",
+      "germanMainTextSha256": "0434f978d858fcbf6fb4a0ab112047baf89a67a071789ac5a25496dbcbce260a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Der Kostus,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "der Piment,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "die besten",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "wohlriechenden Pflanzen,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "der Hahnenfuß,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "der Asant,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "der Pfeffer,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Kuchen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "aus Safransamen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "dürfen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "für",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Zehntengeld",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Das Kompositum gibt כסף מעשר wieder."
+        },
+        {
+          "de": "gekauft werden,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            13
+          ],
+          "note": "מיטמאין beschreibt das Unreinwerden, der deutsche Text formuliert aktiv „verunreinigen“."
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "durch Speisenunreinheit.",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Die Statusbezeichnung ist im Deutschen ein Kompositum."
+        },
+        {
+          "de": "Das sind",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Akiba’s.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "zu ihm",
+          "he": [],
+          "displayAt": 19,
+          "note": "Ein indirektes Objekt wird zum Sprechverb ergänzt."
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Jochanan",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ben",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Nuri:",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "für",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Zehntengeld",
+          "he": [
+            26,
+            27
+          ],
+          "note": "כסף מעשר ist als ein Wort übersetzt."
+        },
+        {
+          "de": "gekauft werden dürfen,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "weshalb",
+          "he": [
+            28,
+            29
+          ],
+          "note": "מפני מה bildet eine Frage nach dem Grund."
+        },
+        {
+          "de": "sollen sie",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "durch Speisenunreinheit",
+          "he": [
+            32,
+            33
+          ],
+          "note": "Das Kompositum bezeichnet טומאת אכלין."
+        },
+        {
+          "de": "verunreinigen?",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Und wenn",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sie nicht",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "durch Speisenunreinheit",
+          "he": [
+            37,
+            38
+          ],
+          "note": "Das Kompositum bezeichnet טומאת אכלין."
+        },
+        {
+          "de": "verunreinigen,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "dürfen",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "für",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Zehntengeld",
+          "he": [
+            43,
+            44
+          ],
+          "note": "כסף מעשר ist als ein Wort übersetzt."
+        },
+        {
+          "de": "gekauft werden.",
+          "he": [
+            42
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "3:6",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "cc5d83fbed972eeff3cc0b3aef319a05c01e84889cb73e1d3213ca72d6596cce",
+      "germanMainTextSha256": "8853a68a1f88eb4c934ad26167093f26f7f808a12cf2fe927bd770f82743f4cd"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Unreife Feigen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und die unreife Weinbeere",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "für unrein.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Jochanan",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ben",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Nuri",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [],
+          "displayAt": 11,
+          "note": "Der deutsche Text ergänzt das Sprechverb."
+        },
+        {
+          "de": "nachdem sie",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "in die Zeit",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der Zehntenpflicht",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "gekommen sind.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Verdorbene",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Oliven",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und Weintrauben",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "erklären",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "die Bet",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Schammai",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "für unrein,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "die Bet",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Hillel",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "für rein.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Den Kümmel",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "erklären",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "die Bet",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Schammai",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "für rein,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "die Bet",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Hillel",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "für unrein.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Ebenso verhält es sich",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "hinsichtlich der Zehntenpflicht.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5,
+            6
+          ],
+          "reason": "Die nähere Bestimmung טומאת אוכלין „mit Speisenunreinheit“ fehlt im deutschen Urteil."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "3:7",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "8678a1f9c502586ea434392cfd22fc6a771f25c9208fd916179bc8a09c7bcdf6",
+      "germanMainTextSha256": "5924cdd7b86b8c132564744b5b2659f7b65f53343507c119dce74b6f1e38c97a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Der Gipfeltrieb der Dattelpalme",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "(sonst)",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "in jeder",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Hinsicht",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "wie Holz;",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            1
+          ],
+          "note": "Im Kaufmann-Text steht בעץ („im Holz“). „Wie Holz“ setzt die Vergleichslesung כעץ voraus."
+        },
+        {
+          "de": "nur",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "darf",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "für",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Zehntengeld",
+          "he": [
+            7,
+            8
+          ],
+          "note": "כסף מעשר ist ein deutsches Kompositum."
+        },
+        {
+          "de": "gekauft werden.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Die Dattelrispen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "Nahrungsmittel,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "aber frei",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der Zehntenpflicht.",
+          "he": [
+            13
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "3:8",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "3cf9e4a0dfc4efbf9c8274b52146abdb10d2942fb1c55a8c3a55aceac6b8e658",
+      "germanMainTextSha256": "4c854755506a84d18082d0d0d0ba6e0de45f6d8d87a671ce63ab399daefa55a7"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Von wann an",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "nehmen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Fische",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Unreinheit",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "Bet",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Schammai",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "nachdem man sie gefangen hat;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "Bet",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Hillel",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "nachdem sie tot sind.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "(noch)",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "leben",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "können,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "(nehmen sie Unreinheit nicht an).",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Übersetzung ergänzt das Urteil, das im hebräischen Bedingungssatz unausgesprochen bleibt."
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Einen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "abgerissenen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Feigenzweig,",
+          "he": [
+            18,
+            19
+          ],
+          "note": "Das Kompositum bezeichnet den Zweig der Feige."
+        },
+        {
+          "de": "der",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "(noch)",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "mit der Rinde",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "verbunden ist,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "für rein;",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "aber die Weisen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "(noch)",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "leben",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "kann.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Ein",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ausgerissener",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Getreidehalm,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "auch nur",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "durch eine",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "kleine",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Wurzel",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "verbunden ist,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            37
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "3:9",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "cfbd87a27a0ad2826de212b5b8c67571209085b8dd2d10d6d3253eac24539530",
+      "germanMainTextSha256": "e4d8e792f1344ee3929e544d824305ee435b78c2f1332a680992ef99b2848c8f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Das Fett",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Viehes",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "des Aases.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Deshalb",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "hat es",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Befähigung",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "nötig.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            8
+          ],
+          "note": "Der deutsche Text bejaht die Erforderlichkeit, Kaufmann verneint sie mit אינו vor צריך."
+        },
+        {
+          "de": "Das Fett eines unreinen Viehes hat die Unreinheit des Aases. Deshalb hat es Befähigung nicht nötig.",
+          "he": [],
+          "displayAt": 10,
+          "note": "Der gesamte zweite Vergleichsfall zum unreinen Vieh steht nur in der Berliner Fassung. Kaufmann fährt unmittelbar mit den Fischen fort."
+        },
+        {
+          "de": "Unreine",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Fische",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "unreine",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Heuschrecken",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "haben",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "in den Dörfern",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Bestimmung",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "nötig.",
+          "he": [
+            15
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "3:10",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "ea85c822fa339a4ebd3817b01b4b350a93b876e4e1a2fc90a70718716a8e33a3",
+      "germanMainTextSha256": "9e861f26b515b976d06f8debf4bf13e12e0a8850afced0e64b584724cc764933"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Auf",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "einem Bienenkorb",
+          "he": [
+            0,
+            1
+          ],
+          "note": "כוורת דבורין („Korb der Bienen“) wird zum Kompositum."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Elieser:",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "wie der Boden;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "man schreibt",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "auf ihn",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "einen Prosbol;",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "er nimmt",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "an seinem Platze",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Unreinheit",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "an;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "wer",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "aus ihm",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "(Waben)",
+          "he": [],
+          "displayAt": 15,
+          "note": "Das Objekt des Herausnehmens wird benannt."
+        },
+        {
+          "de": "am Sabbat",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "herausnimmt;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "zum Sündopfer",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Übersetzung bestimmt den Gegenstand der Verpflichtung genauer."
+        },
+        {
+          "de": "verpflichtet.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Aber die Weisen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Er ist nicht",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "wie der Boden;",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "man schreibt",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            24
+          ],
+          "note": "Kaufmann hat חותכין („schneiden“), während die Berliner Ausgabe „schreibt“ wiedergibt."
+        },
+        {
+          "de": "auf ihn",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "keinen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Prosbol;",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "er nimmt",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "an seinem Platze",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Unreinheit",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "an;",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "wer",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "aus ihm",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "(Waben)",
+          "he": [],
+          "displayAt": 30,
+          "note": "Das Objekt des Herausnehmens wird benannt."
+        },
+        {
+          "de": "am Sabbat",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "herausnimmt,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ist frei.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "3:11",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "850348dfa8e336bbbf66fcc219e67d5a63e3e5d212b2ac314d9fb56b0399268f",
+      "germanMainTextSha256": "db107ccc6e6913624e71df9a4a6a947df279fd668312a7d96e8b4a27096d4a65"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Von wann an",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "können",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Honigwaben",
+          "he": [
+            0,
+            1
+          ],
+          "note": "חלות דבש bildet ein deutsches Kompositum."
+        },
+        {
+          "de": "als",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Getränk",
+          "he": [],
+          "displayAt": 4,
+          "note": "Kaufmann hat משום ohne die erwartete ausdrückliche Nennung des Getränks."
+        },
+        {
+          "de": "unrein werden?",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Bet",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Schammai",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "wenn man erwärmt.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            8
+          ],
+          "note": "יחרחר bezeichnet hier das Aufbrechen oder Lockern der Waben; Berliner „erwärmt“ setzt eine andere Deutung voraus."
+        },
+        {
+          "de": "Bet",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Hillel",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "wenn man zerschneidet,",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "hoffmann",
+    "ref": "3:12",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "e13446e1e314f60b6bd3dfc32c6809b7de73cd5b973ebb681c34898f57979b60",
+      "germanMainTextSha256": "a31b05a8f85553a42a26c3c5a5df8890bdee91b20415553c1159e0b87f556ca3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "a966cf01ec4670c53eb73ad81ef46442d7fcbf036d155e036115dbcd42fe6458",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Es sagte",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Josua",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ben",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Levi:",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Einst wird",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "der Heilige,",
+          "he": [
+            6,
+            7
+          ],
+          "note": "Die auf zwei Kaufmann-Indizes verteilten Abkürzungen ה׳ ק׳ stehen gemeinsam für הקדוש."
+        },
+        {
+          "de": "gelobt",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sei",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "er,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "einem jeden",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Gerechten",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Die Wiederholung צדיק וצדיק wird nach „jedem“ im Deutschen einmal gesetzt."
+        },
+        {
+          "de": "310",
+          "he": [
+            14,
+            15,
+            16
+          ],
+          "note": "שלש מאות ועשרה ist die untrennbare Zahl 310."
+        },
+        {
+          "de": "Welten",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "zum Besitz geben.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Denn es heißt:",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "„Denen, die mich lieben,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Besitz",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "zu geben,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und ihre Schatzkammern",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "fülle ich an“",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "(Proverb. 8,21).",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die deutsche Quelle fügt den Bibelstellennachweis an."
+        },
+        {
+          "de": "Es sagte",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ben",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Chalafta:",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Der Heilige, gelobt sei er, fand in seiner Welt",
+          "he": [],
+          "displayAt": 29,
+          "note": "Der gedruckte Spruch beginnt mit dem suchenden Gott, Kaufmann unmittelbar mit אין לך („es gibt für dich kein …“)."
+        },
+        {
+          "de": "kein",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Gerät,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Segen",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "für Israel",
+          "he": [],
+          "displayAt": 34,
+          "note": "ישראל kommt bei Kaufmann in diesem Satz nicht vor."
+        },
+        {
+          "de": "enthält,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "außer",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "dem Frieden;",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "denn es heißt:",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "„Gott",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "gibt",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "seinem Volke",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Macht.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Gott",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Übersetzung wiederholt das Subjekt im zweiten Halbvers; Kaufmann hat hier unmittelbar יברך."
+        },
+        {
+          "de": "segnet",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "sein Volk",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "mit Frieden",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "(Ps. 29,11).",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Ausgabe ergänzt die Bibelstellenangabe."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            30
+          ],
+          "reason": "לך („dir“) wird in der abweichenden Satzfassung nicht ausdrücklich übersetzt."
+        },
+        {
+          "he": [
+            43
+          ],
+          "reason": "את markiert das Objekt „sein Volk“."
+        }
+      ]
+    }
+  }
+]

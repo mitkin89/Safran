@@ -1,0 +1,1451 @@
+[
+  {
+    "title": "Mishnah Yadayim",
+    "version": "hoffmann",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "e15490e7eea8c336de2e0a07a5aea85137edf29fc1eecec775482cdf825e202c",
+      "germanMainTextSha256": "1753ad7f5047b400078dfb6628c89bb98a9923d7f7d9cef60563dcf0608b235b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "6780f985ada43d60992f33c70645ced7e50dc71e86f5c6f5f48b2ed22c56115a",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Viertel",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "gibt man",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "auf die Hände",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "für eine,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "für zwei",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "(Personen)",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "ein halbes",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Log",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "für drei",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "oder vier,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "von einem Log",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "für fünf",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "und zehn",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und hundert.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Nur",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "darf es",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "für den letzten",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "von ihnen",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "weniger",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "als ein Viertel",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "sein.",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "Man darf",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "zum",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "(Wasser)",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "hinzufügen,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "man darf",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "zum",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ersten",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "hinzufügen.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7
+          ],
+          "reason": "Das Präfix מ־ „von“ steht beim halben Log ohne eigene Wiedergabe."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Yadayim",
+    "version": "hoffmann",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "04aad7b81856d7eaaca2eddc846c000e69847ea8c7d43af3cf0c7a12ad6e1418",
+      "germanMainTextSha256": "4f5606ae266e2b932acadb6e741c0bc24f80c7ef3a9908e45aa50b825d27615d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "6780f985ada43d60992f33c70645ced7e50dc71e86f5c6f5f48b2ed22c56115a",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Mit allen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Gefäßen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "darf man",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "(Wasser)",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "auf die Hände",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "geben,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "sogar",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "mit Gefäßen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "aus Mist,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "aus Stein",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "aus Erde.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Man darf",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "auf die Hände",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "weder",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "mit den Wänden",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "von Gefäßen,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "mit dem Boden",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "eines Zobers,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [
+            20,
+            21
+          ],
+          "note": "ולא ist in der Transkription auf ול und א verteilt."
+        },
+        {
+          "de": "mit dem Spund",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "des Fasses",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "geben.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Man darf",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "einen anderen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "(das Wasser auf die Hände)",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Übersetzung ergänzt Objekt und Ziel der Handlung."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "mit den hohlen Händen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "geben,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "das Entsündigungswasser",
+          "he": [
+            35,
+            36
+          ],
+          "note": "מי חטאת wird zu einem deutschen Fachwort."
+        },
+        {
+          "de": "nur",
+          "he": [
+            29,
+            40
+          ],
+          "note": "Die Einschränkung אין … אלא betrifft die ganze Aufzählung."
+        },
+        {
+          "de": "mit einem Gefäße",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "füllen,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "weihen",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "und sprengen",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "darf",
+          "he": [],
+          "displayAt": 30,
+          "note": "Das deutsche Modalverb verdeutlicht die Vorschrift."
+        },
+        {
+          "de": "und",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "(Wasser)",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "über die Hände",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "(nur mit einem Gefäß)",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die für alle Handlungen geltende Gefäßvorschrift wird hier in Klammern wiederholt."
+        },
+        {
+          "de": "geben darf.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Auch",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "schützen",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            42,
+            46
+          ],
+          "note": "אין … אלא schränkt auf Gefäße ein."
+        },
+        {
+          "de": "Gefäße",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "mittels des",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "fest anschließenden",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Deckels,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "wie auch",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            48,
+            53
+          ],
+          "note": "שאין … אלא schränkt auf die Gefäße ein."
+        },
+        {
+          "de": "Gefäße",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "vor",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "(der Unreinheit)",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "eines",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "irdenen",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "Gefäßes",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "schützen.",
+          "he": [
+            49
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7,
+            9
+          ],
+          "reason": "Das wiederholte בכלי ist im Deutschen aus „mit Gefäßen“ zu ergänzen."
+        },
+        {
+          "he": [
+            11
+          ],
+          "reason": "Die einleitende Verneinung erscheint neben „weder … noch“ nicht nochmals."
+        },
+        {
+          "he": [
+            31,
+            33,
+            37
+          ],
+          "reason": "Die wiederholten Einleitungsnegationen zum Weihen, Sprengen und Übergießen gehen in der gemeinsamen Einschränkung „nur“ auf."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Yadayim",
+    "version": "hoffmann",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "ebc8766233f4d319b8e722b529906b86fc3b1bdf5dbf12cc611e3989f976fad1",
+      "germanMainTextSha256": "7f8ebd3da930af386e80f212721e693a3195937c2813d280060d4111fcb67dfe"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "6780f985ada43d60992f33c70645ced7e50dc71e86f5c6f5f48b2ed22c56115a",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Das Wasser,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "zum Trinken",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "des Viehes",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "unbrauchbar wurde,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "in Gefäßen,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ist untauglich,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "aber im Boden,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ist tauglich.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Fiel",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Tinte,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Gummi",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "oder Vitriol",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "hinein",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "seine Färbung",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "veränderte sich,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist es untauglich.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Hatte man",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "mit ihm",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "eine Arbeit",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ausgeführt,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sein Brot",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "darin",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "eingeweicht,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist es untauglich.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "der Temani",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "auch wenn",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "er beabsichtigte,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "(das Brot)",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "in dem einen",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "(Gefäß)",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "einzuweichen,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "es fiel aber",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "in das andere,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "(das Wasser)",
+          "he": [],
+          "displayAt": 33,
+          "note": "Das deutsche Pronomen nimmt den im Hebräischen vorausgesetzten Satzteil wieder auf."
+        },
+        {
+          "de": "tauglich.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Yadayim",
+    "version": "hoffmann",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "dd856139f69031c3298d4fa37523100f9ad8ca06af8dd8aeb1d7e578a25ab2a8",
+      "germanMainTextSha256": "1d89facbe57e52355b5e841a5f69a416bd198184fd7c2935ddd24d4e69ed3275"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "6780f985ada43d60992f33c70645ced7e50dc71e86f5c6f5f48b2ed22c56115a",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hatte man",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "mit (dem Wasser)",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Gefäße",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "abgespült",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Maßgefäße",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ausgewischt,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist es untauglich.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Hatte man",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "mit ihm",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "(bereits)",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "abgespülte",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Gefäße",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "neue",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "abgespült,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist es tauglich.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "erklärt es",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "bei neuen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "(Gefäßen)",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "für untauglich.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2,
+            7
+          ],
+          "reason": "את markiert das jeweilige Objekt."
+        },
+        {
+          "he": [
+            6
+          ],
+          "reason": "בהן wird beim zweiten Vorgang im Deutschen mitverstanden."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Yadayim",
+    "version": "hoffmann",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "600b380a14b28c880b5164840ae3bf118bea05c6c4491cfb0f3d91def62065c9",
+      "germanMainTextSha256": "09414a329ecfec930fdc32dbb03441d903a74ceeb5d3caf9ebf7e8b458deca5d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "6780f985ada43d60992f33c70645ced7e50dc71e86f5c6f5f48b2ed22c56115a",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Das Wasser,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "in das",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "der Bäcker",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "die Brote",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "eintaucht,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist untauglich,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "aber das,",
+          "he": [],
+          "displayAt": 7,
+          "note": "Der Übersetzer eröffnet den zweiten Fall mit einem erneut aufgenommenen Bezugswort."
+        },
+        {
+          "de": "in dem",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "seine Hände",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "nass macht,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ist tauglich.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Alle",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sind tauglich,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "(Wasser)",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "über die Hände",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "zu geben,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "sogar",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ein Taubstummer,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ein Irrsinniger",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und ein Unmündiger.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Man darf",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ein Fass",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "zwischen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "seine Kniee",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "legen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "(die Hände)",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "übergießen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "zur",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Seite",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "neigen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "und übergießen.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Der Affe",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "darf",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "die Hände",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "übergießen.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "diesen",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "beiden",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Fällen (das Übergießen)",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Ausgabe ergänzt Fallbezeichnung und besprochene Handlung."
+        },
+        {
+          "de": "für untauglich.",
+          "he": [
+            36
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4,
+            10
+          ],
+          "reason": "את markiert das Objekt."
+        },
+        {
+          "he": [
+            27
+          ],
+          "reason": "Das wiederholte חבית („Fass“) steht im Deutschen nur beim ersten Vorgang."
+        }
+      ]
+    }
+  }
+]

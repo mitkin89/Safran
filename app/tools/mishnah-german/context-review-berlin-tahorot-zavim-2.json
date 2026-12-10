@@ -1,0 +1,1680 @@
+[
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "2:1",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "44168621f01f9461abb56142c9b7ca6b9a7d5b6eed1c180611ea0ad3f766c41a",
+      "germanMainTextSha256": "1d332a3702d79e09cd96550bc80f87976ff0a00a6ebff9e29e714aa5fd9a7dbf"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alle",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "können",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "durch Samenfluss",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "unrein werden,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Proselyten",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Sklaven",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "freigelassene",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "freigelassene",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "ein Taubstummer,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ein Irrsinniger,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ein Unmündiger,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "durch Menschen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Verschnittener,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "geborener",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "„Verschnittener“.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Einem Unbestimmten",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und einem Zwitter",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "gibt man",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "die Erschwerungen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "des Mannes",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "und die Erschwerungen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "der Frau.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Sie werden unrein",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "bei Blut",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "wie eine Frau,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "bei weißem Fluss",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "wie ein Mann,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "und ihre Unreinheit",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "zweifelhafter Natur.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7
+          ],
+          "reason": "Der Anfang der Alternative zwischen Freigelassenen und Nichtfreigelassenen ist nicht eigens eingeleitet."
+        },
+        {
+          "he": [
+            14,
+            17,
+            19,
+            21,
+            27,
+            30
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            22
+          ],
+          "reason": "עליהן („auf sie“) wird durch den vorausgestellten deutschen Dativ der Betroffenen vertreten."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "2:2",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8b8ed260e1f160f2503cc0d28fb1dcbe8abe8bcd45865302c5d29f9ea503707d",
+      "germanMainTextSha256": "9511faefd332c362e1c2c6998757ee781aff0bf096d4f2bb013b9b5fc2d76222"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Nach sieben",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Hinsichten",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "untersucht man",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "den Samenflüssigen,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "so lange",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "noch nicht",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "zu",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "(den Vorschriften)",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Ausgabe ergänzt die Vorschriften als Gegenstand der Verpflichtung."
+        },
+        {
+          "de": "des Samenflusses",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "verpflichtet ist:",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "durch Essen,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Trinken,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Tragen,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Springen,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Krankheit,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Anblick",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und Denken.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Wenn er",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "(an eine Frau)",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Ausgabe benennt die Frau als Gegenstand des Denkens."
+        },
+        {
+          "de": "dachte,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ohne dass",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            17
+          ],
+          "note": "עד שלא gibt eine zeitliche Reihenfolge („bevor“) an. Die deutsche Ausgabe sagt „ohne dass“."
+        },
+        {
+          "de": "er",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "(sie)",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe setzt ein deutsches Pronomen zur Verdeutlichung des gemeinten Satzglieds."
+        },
+        {
+          "de": "sah,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "wenn er",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "(sie)",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe setzt ein deutsches Pronomen zur Verdeutlichung des gemeinten Satzglieds."
+        },
+        {
+          "de": "sah,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "obwohl",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            22
+          ],
+          "note": "עד שלא gibt eine zeitliche Reihenfolge an. Das deutsche „obwohl“ macht daraus eine Einräumung."
+        },
+        {
+          "de": "er",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "(an sie)",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Ausgabe benennt den Gegenstand des Denkens."
+        },
+        {
+          "de": "dachte.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "wenn er sah,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "Vieh,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Wild",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "und Geflügel",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "einander",
+          "he": [
+            34,
+            35,
+            36
+          ],
+          "note": "„Einander“ fasst die wechselseitige Beziehung זה עם זה zusammen."
+        },
+        {
+          "de": "besprangen,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "wenn er",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "(nur)",
+          "he": [],
+          "displayAt": 37,
+          "note": "„Nur“ hebt die geringe Voraussetzung hervor."
+        },
+        {
+          "de": "bunte",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Kleider",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "der Frau",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "sah.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "auch wenn",
+          "he": [],
+          "displayAt": 45,
+          "note": "Die Ausgabe nimmt das einleitende „auch wenn“ des vorigen Ausspruchs wieder auf."
+        },
+        {
+          "de": "er",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "irgend eine",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "Speise,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "gute",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "schlechte",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "aß",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "irgend ein",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "Getränk",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "trank.",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 55,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "sagten sie",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "zu ihm:",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "Dann",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "gäbe es keine",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "Samenflüssige.",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 61,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "entgegnete er",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "ihnen:",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "Ihr",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "seid",
+          "he": [],
+          "displayAt": 64,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "verantwortlich",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "für Samenflüssige.",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Ist er",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "(bereits zu den Vorschriften)",
+          "he": [],
+          "displayAt": 68,
+          "note": "Die Ausgabe ergänzt die Vorschriften und verdeutlicht die bereits eingetretene Verpflichtung."
+        },
+        {
+          "de": "des Samenflusses",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "verpflichtet,",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 69,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "untersucht man",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "nicht.",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "Sein (durch äußeren) Zwang",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "(veranlasster Fluss),",
+          "he": [],
+          "displayAt": 72,
+          "note": "Die Ausgabe bezeichnet den von außen veranlassten Fluss ausdrücklich."
+        },
+        {
+          "de": "sein Zweifel",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "Samenerguss",
+          "he": [
+            74,
+            75
+          ],
+          "note": "„Samenerguss“ fasst beide Teile der hebräischen Bezeichnung zusammen."
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 76,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "es liegt ein Anhalt vor.",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "erste",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "Wahrnehmung,",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 82,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "untersucht man",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "ihn;",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "bei der zweiten",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "untersucht man ihn;",
+          "he": [],
+          "displayAt": 84,
+          "note": "Die deutsche Ausgabe wiederholt bei der zweiten Wahrnehmung „untersucht man ihn“. Bei Kaufmann ist das im vorigen Satz ausgedrückte Prüfen vorausgesetzt."
+        },
+        {
+          "de": "bei der dritten",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "untersucht man",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "nicht.",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            90
+          ],
+          "note": "„Elieser“ entspricht אליעזר. Kaufmann nennt אלעזר („Eleasar“)."
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "Auch",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "bei der dritten",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "untersucht man",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "wegen",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "des Opfers.",
+          "he": [
+            98
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3
+          ],
+          "reason": "Die Berliner Ausgabe hat kein eigenes Wort für das hebräische Objektzeichen."
+        },
+        {
+          "he": [
+            18
+          ],
+          "reason": "Die Negation שלא ist in der deutschen Umschreibung „ohne dass“ mit enthalten."
+        },
+        {
+          "he": [
+            31,
+            73
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            48
+          ],
+          "reason": "Der erste Teil von בין … בין wird nicht durch „sowohl“ eigens ausgedrückt."
+        },
+        {
+          "he": [
+            60
+          ],
+          "reason": "מעתה („von jetzt an“) wird nicht als eigene Zeitangabe wiedergegeben."
+        },
+        {
+          "he": [
+            78
+          ],
+          "reason": "לדבר benennt die Sache, für die ein Anhaltspunkt vorliegt, nicht separat übersetzt."
+        },
+        {
+          "he": [
+            92
+          ],
+          "reason": "Bei Kaufmann steht בשלישית vor אף בשלישית bereits einmal. In der Berliner Ausgabe wird „bei der dritten“ nur einmal gesprochen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "2:3",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d4e0c4721fdf2902901b8e0720f83101512d8700020a218fb550e71b50b1b52c",
+      "germanMainTextSha256": "97069386d9e77c4cdc0bf271f3d493fb0213c8724b48df1419ea452eeef6d6f3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "einen Samenerguss",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "wahrnimmt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Samenflusses wegen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "24 Stunden lang",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Die deutsche Zeitangabe „24 Stunden lang“ entspricht dem zusammengehörigen Maß מעת לעת."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "unrein werden.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "am selben Tage",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "(nicht).",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt die im Hebräischen elliptische Handlung."
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Ein Nichtjude,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Samenerguss",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "wahrgenommen hatte",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "und Proselyt wurde,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "sofort",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Samenflusses wegen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "unrein werden.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Bei der Frau, die",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "wahrnimmt",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und bei der die in Kindesnöten ist,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "(kommt) die Zeit von",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Ausgabe ergänzt das Prädikat zur Zeitberechnung."
+        },
+        {
+          "de": "24 Stunden",
+          "he": [
+            22,
+            23
+          ],
+          "note": "„24 Stunden“ entspricht der Tagesfrist מעת לעת."
+        },
+        {
+          "de": "(in Betracht).",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Ausgabe ergänzt das Prädikat zur Zeitberechnung."
+        },
+        {
+          "de": "Bei dem, der",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "seinen Sklaven",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "erschlägt,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "und dieser",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Ausgabe ergänzt den Sklaven als Subjekt des Zitates."
+        },
+        {
+          "de": "„einen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "zwei Tage“",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "(lebt),",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Ausgabe ergänzt das Weiterleben als Prädikat."
+        },
+        {
+          "de": "gilt die Zeit von",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Ausgabe ergänzt das Prädikat zur Zeitberechnung."
+        },
+        {
+          "de": "24 Stunden.",
+          "he": [
+            30,
+            31
+          ],
+          "note": "„24 Stunden“ entspricht der Tagesfrist מעת לעת."
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ein Hund",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Fleisch",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "vom Leichnam",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "gefressen,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "so gilt",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die Ausgabe ergänzt den deutschen Folgesatz."
+        },
+        {
+          "de": "dieses",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "während",
+          "he": [],
+          "displayAt": 36,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "dreier",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "zu 24 Stunden",
+          "he": [
+            38,
+            39
+          ],
+          "note": "„Zu 24 Stunden“ entspricht der Tagesfrist מעת לעת."
+        },
+        {
+          "de": "wie in seinem ursprünglichen Zustand.",
+          "he": [
+            41
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            16
+          ],
+          "reason": "Das ausdrücklich wiederholte הוא wird im Deutschen durch den voranstehenden Relativsatz mitgetragen."
+        },
+        {
+          "he": [
+            24
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            25
+          ],
+          "reason": "Die Berliner Ausgabe hat kein eigenes Wort für das hebräische Objektzeichen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "2:4",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d07d1afbd7b663881689f1178f7ddc99c9a8521384c85767fa66b474191c9e09",
+      "germanMainTextSha256": "0d3543dd914ddecad432940d9ad70a450983e1fb72b3ad3cb7e056eb6e7b4e48"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Der Samenflüssige",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "das Lager,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "dass es",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "einen Menschen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "verunreinigt,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "so dass",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "(wieder)",
+          "he": [],
+          "displayAt": 8,
+          "note": "„Wieder“ verdeutlicht die nächste Übertragungsstufe."
+        },
+        {
+          "de": "Kleider",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "verunreinigt,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "in fünffacher",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Weise:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "er steht,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sitzt,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "liegt,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "hängt,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "stützt sich.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Und das Lager",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "den Menschen,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "so dass er",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "(wieder)",
+          "he": [],
+          "displayAt": 21,
+          "note": "„Wieder“ verdeutlicht die nächste Übertragungsstufe."
+        },
+        {
+          "de": "Kleider",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "verunreinigt,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "in siebenfacher",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Weise:",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "er steht,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "sitzt,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "liegt,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "hängt,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "stützt sich",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "durch Berührung",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "und Tragen.",
+          "he": [
+            29
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2,
+            17
+          ],
+          "reason": "Die Berliner Ausgabe hat kein eigenes Wort für das hebräische Objektzeichen."
+        },
+        {
+          "he": [
+            14,
+            27
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        }
+      ]
+    }
+  }
+]

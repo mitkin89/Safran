@@ -1,0 +1,1690 @@
+[
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "7:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "894f155c9ad38c4df65cbc896e6ccc107dda24e88ca7bcafb11b4441515eb1dd",
+      "germanMainTextSha256": "219eefe1fb00d3de8812dd6e30524dfb0c135ce562f244dfa882968fd07de85f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Das Blut",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "der Menstruierenden",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und das Fleisch",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "des Toten",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "in feuchtem",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und verunreinigen",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "in trockenem Zustände.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Aber",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "der Samenfluss,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "der Schleim",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": ")",
+          "he": []
+        },
+        {
+          "de": "und der Speichel,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "(tote)",
+          "he": [],
+          "displayAt": 12,
+          "note": "„(tote)“ ergänzt im Deutschen den Satz bei והשרץ, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Kriechtier,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "das Aas,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der männliche",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Samen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "in feuchtem,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "in trockenem Zustände.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "man sie",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 21,
+          "note": "„aber“ ergänzt im Deutschen den Satz bei אם, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "aufweichen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "und sie",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "in ihren",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "früheren",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Zustand",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "zurückkehren",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "können,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "verunreinigen sie",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "in feuchtem",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "und verunreinigen sie",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "in trockenem Zustande.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Wie lange",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die deutsche Frage ergänzt ein Modalverb zur Dauer. Das hebräische היא nimmt die Dauer des Einweichens wieder auf."
+        },
+        {
+          "de": "ihr Aufweichen",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "dauern",
+          "he": [],
+          "displayAt": 33,
+          "note": "„dauern“ ergänzt im Deutschen den Satz bei שירייתן, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "Im lauwarmen Wasser",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "24 Stunden.",
+          "he": [
+            35,
+            36
+          ],
+          "note": "„24 Stunden.“ gibt מעת לעת als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "R.",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Das",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "vertrocknete",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Fleisch",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "eines Toten,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "das",
+          "he": [],
+          "displayAt": 44,
+          "note": "Das deutsche Relativpronomen knüpft den Nebensatz an das Fleisch. Kaufmann leitet einen Bedingungssatz mit אם ein."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "durch Einweichen",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "in seinen",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "früheren",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Zustand",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "zurückversetzt werden",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "kann,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            50
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            32
+          ],
+          "reason": "היא nimmt in der Maßfrage das Einweichen auf, ohne eigenes Pronomen in der deutschen Frage."
+        },
+        {
+          "he": [
+            43
+          ],
+          "reason": "אם („wenn“) wird in der Ausgabe durch einen Relativsatz ersetzt."
+        },
+        {
+          "he": [
+            10,
+            12,
+            13,
+            14
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge oder die Reihung mit Kommas ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "7:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "82c6fd6cb028012f5dd9c42dc5d82bd0882edfef4cb9ef3578871c441867e863",
+      "germanMainTextSha256": "befa5cb849fe4ac7465a07cfa36fd2cedcc7e12c57437603f55c07ee7524b260"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Das",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "(tote)",
+          "he": [],
+          "displayAt": 0,
+          "note": "„(tote)“ ergänzt im Deutschen den Satz bei השרץ, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Kriechtier,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "auf der Zugangsstraße",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "gefunden wird,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "rückwirkend,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "man sagen kann:",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "„Ich habe",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "diese",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Straße",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "untersucht,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "es war",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "kein",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Kriechtier",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "da“,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [],
+          "displayAt": 16,
+          "note": "„bis“ ergänzt im Deutschen den Satz bei בשעת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "zurzeit",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "des Ausfegens.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Ebenso",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 18,
+          "note": "„auch“ ergänzt im Deutschen den Satz bei וכן, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "ein Blutfleck,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "auf einem Hemd",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "gefunden wird,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "rückwirkend,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "man sagen kann:",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "„ich habe",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "das Hemd",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "untersucht,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "es war",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "kein",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Fleck",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "daran“,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [],
+          "displayAt": 35,
+          "note": "„bis“ ergänzt im Deutschen den Satz bei בשעת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "zur Zeit",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "des Waschens.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Es verunreinigt",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "feucht",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "trocken,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "Das Trockene",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "rückwirkend,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "das Feuchte",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            49,
+            51
+          ],
+          "note": "„nur“ gibt אינו אלא als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "bis zu",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "der Zeit,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "von der an",
+          "he": [],
+          "displayAt": 53,
+          "note": "„von der an“ ergänzt im Deutschen den Satz bei שעה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "es",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 56,
+          "note": "„noch“ ergänzt im Deutschen den Satz bei לחזור, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "hätte",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "feucht",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "sein",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "können,",
+          "he": [
+            55
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8,
+            27
+          ],
+          "reason": "Die Akkusativmarkierungen werden durch deutsche Kasusformen realisiert."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "הזה („dieses“) ist bei „das Hemd“ nicht ausdrücklich als Demonstrativum erhalten."
+        },
+        {
+          "he": [
+            38
+          ],
+          "reason": "Das erste בין ist im Deutschen beim ersten Glied ohne eigenes „sowohl“ ausgedrückt."
+        },
+        {
+          "he": [
+            50
+          ],
+          "reason": "„Verunreinigt“ wird im letzten Teilsatz nicht noch einmal gesagt."
+        },
+        {
+          "he": [
+            56
+          ],
+          "reason": "Die Rückkehr zum feuchten Zustand (לחזור) wird als „noch … feucht sein“ formuliert, ohne ein eigenes „zurückkehren“."
+        },
+        {
+          "he": [
+            11,
+            30,
+            37,
+            48
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge oder die Reihung mit Kommas ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "7:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "77cf933d0b5c197952e4fbd14c379642e8ce53174472f6c883493b5c7b3a6d42",
+      "germanMainTextSha256": "d1778de1418c392a06b0a86231067dbfed72b7a447b6fc351aba6b417d00a177"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alle",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Flecke,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "von Rekem",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "kommen,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "sind rein,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Jehude",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 7,
+          "note": "„sie“ ergänzt im Deutschen den Satz bei מטמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für unrein,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Proselyten",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "note": "Die Ausgabe verbindet „Proselyten“ und „sich irren“ mit „und“. Im Kaufmann-Text folgt טועים ohne Waw.",
+          "displayAt": 11
+        },
+        {
+          "de": "sich irren.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Die",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "aus einem Bezirk",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "von Nichtjuden",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "kommen,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "sind rein.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Von",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Israeliten",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Kutäern,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Meir",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "für unrein,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "für rein,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "hinsichtlich",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ihrer Flecke",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "verdächtigt wurden,",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            23
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge oder die Reihung mit Kommas ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "7:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "c60b214a6ede75fdbb7b6cce74625f55ea92447e24deed193ca6d0ee16709617",
+      "germanMainTextSha256": "70fe52b0978c8aac70d9a33b0daea7e6f8f7fade73cb11c3ae3a5c7675e841a9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alle",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Flecke,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "irgendwo",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„irgendwo“ gibt בכל מקום als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "gefunden werden,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "sind rein,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "außer",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "denen,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "in den Zimmern",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "gefunden werden",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und in der Umgebung",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "des Hauses",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "der Unreinen.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Das Haus der Unreinen,",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe wiederholt „Das Haus der Unreinen“ als eigenes Subjekt am Satzbeginn. Die Kaufmann-Wortfolge nennt בית הטמאות zuvor nur einmal."
+        },
+        {
+          "de": "der Kutäer,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "durch das Zelt,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "dort",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "die Fehlgeburten",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "begraben.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "sagte:",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "begraben",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 27,
+          "note": "„sie“ ergänzt im Deutschen den Satz bei קוברין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "sondern",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "sie werfen sie weg",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "und ein Tier",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "schleppt sie weg.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            20
+          ],
+          "reason": "את bezeichnet das Objekt ohne eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "7:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3c72a72444ce9bc59f9a02c1608f5ff31d656ac5578aae24be5e24950e3adbb8",
+      "germanMainTextSha256": "a52d5eb3f8970be3c69c7f6439cdad38e6d79f62a3e3c881dca35dfb21349ce6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Sie sind beglaubt",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "zu sagen:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "wir haben",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "dort",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "die Fehlgeburten",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "begraben",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "haben",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 8,
+          "note": "„sie“ ergänzt im Deutschen den Satz bei קברנו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "begraben.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Sie sind beglaubt,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "das Tier",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "zu sagen,",
+          "he": [],
+          "displayAt": 9,
+          "note": "„zu sagen,“ ergänzt im Deutschen den Satz bei ונאמנין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "ob",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "bereits",
+          "he": [],
+          "displayAt": 13,
+          "note": "„bereits“ ergänzt im Deutschen den Satz bei ביכרה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "ein Erstgeborenes geworfen hat,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder ob",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "geworfen hat.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Sie sind beglaubt",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "hinsichtlich",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "der Kennzeichnung",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "von Gräbern,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "aber sie sind nicht",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "beglaubt",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "hinsichtlich",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "der hervorstehenden Zweige",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "herausragenden Steine",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "hinsichtlich",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Grabfeldes.",
+          "he": [
+            31,
+            32
+          ],
+          "note": "„Grabfeldes.“ gibt בית הפרס als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Das",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 34,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei הכלל, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die Regel:",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "für",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "eine Sache,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "hinsichtlich deren",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "verdächtig sind,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "sind sie",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "glaubwürdig.",
+          "he": [
+            40
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4
+          ],
+          "reason": "את vor den Fehlgeburten bleibt als Objektzeichen unübersetzt."
+        },
+        {
+          "he": [
+            23,
+            27
+          ],
+          "reason": "Die deutsche Fassung verwendet ein gemeinsames „nicht“ für die Aufzählung und wiederholt bei den Steinen weder die Negation noch die Präposition."
+        },
+        {
+          "he": [
+            9,
+            17
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge oder die Reihung mit Kommas ausgedrückt."
+        }
+      ]
+    }
+  }
+]

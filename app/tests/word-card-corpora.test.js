@@ -83,7 +83,10 @@ test('Kaufmann word card counts each German edition at the same manuscript word'
  const kelim=hits.find(h=>h.title==='Mishnah Kelim'&&h.path[0]===4&&h.label==='7'&&h.token===28);
  assert.equal(model.mishnahWording(kelim,1),'VIER');
  assert(model.mishnahReverse(1,'vier').groups.some(g=>g.positions.has(kelim.id)));
- assert.equal(model.mishnahWording(kelim,0)||'','');
+ assert.equal(model.mishnahWording(kelim,0),'','the unresolved negation at this word excludes it from Berlin rendering counts');
+ const berlin=hits.find(h=>h.title==='Mishnah Kelim'&&h.path[0]===6&&h.label==='4'&&h.token===35);
+ assert.equal(model.mishnahWording(berlin,0),'vier');
+ assert(model.mishnahReverse(0,'vier').groups.some(g=>g.positions.has(berlin.id)));
  assert.equal(model.mishnahRenderings([four],0)[0][0],'vier');
  assert.equal(model.mishnahRenderings([four],1)[0][0],'vier'); // Goldschmidt's capitals in normal case
  assert.equal(model.mishnahRenderings([four],'pair')[0][0],'vier ⇄ vier');

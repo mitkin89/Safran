@@ -1,0 +1,3918 @@
+[
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "6:1",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "18ffdd30630c04a7d6d5cede8e5f3704ed75a2faafda47bb9136c787603c1a30",
+      "germanMainTextSha256": "93fe68bdb953fc095441accffcc1fe5207d03f79685e425c43f6b20c9459fef3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "seine Früchte",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "der Würmer (Milben)",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "wegen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "aufs Dach",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "bringt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und es ist",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Tau",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "auf sie",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "gefallen,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "„כי",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "יותן“",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "nicht.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "beabsichtigt,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "„כי",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "יותן“.",
+          "he": [
+            18,
+            19
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "Hatte sie",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ein Taubstummer,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ein Irrsinniger",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "oder ein Unmündiger",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "hinaufgebracht,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "„כי",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "יותן“",
+          "he": [
+            32,
+            33
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "auch",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            24,
+            25
+          ],
+          "note": "„Auch … wenn“ gibt die Formel אף על פי wieder."
+        },
+        {
+          "de": "der (Betreffende)",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Ausgabe benennt die denkende Person als „der Betreffende“."
+        },
+        {
+          "de": "daran",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "dachte,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "der Tau",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "auf sie",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "falle.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Denn",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "bei ihnen",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "wohl",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die deutsche Gegenüberstellung hebt die Geltung der Tat mit „wohl“ hervor."
+        },
+        {
+          "de": "die Tat",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Bedeutung,",
+          "he": [],
+          "displayAt": 36,
+          "note": "Die Ausgabe verdeutlicht die rechtliche Geltung der Tat."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "der Gedanke.",
+          "he": [
+            39
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "Der Bedingungsanschluss ואם wird durch die Verberststellung ausgedrückt."
+        },
+        {
+          "he": [
+            16
+          ],
+          "reason": "זה wird in der Folgerung nicht als Demonstrativ ausgesprochen."
+        },
+        {
+          "he": [
+            38
+          ],
+          "reason": "Das zweite להם („ihnen“) ist im deutschen Nachsatz nicht wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "6:2",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d4f4e9ce15d87fac6c1211e721dcf36b82e043fcea041b305c72fbe2fad03c1e",
+      "germanMainTextSha256": "dd73da7106e72729d22899d9a8d80631abe8cbc220fee37320c705da03e8a861"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn man",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "die Bündel",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "(von Kraut),",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Ausgabe erläutert, was in den Bündeln steckt."
+        },
+        {
+          "de": "die getrockneten Feigen,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "den Knoblauch",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "aufs Dach",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "bringt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sie frisch bleiben,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "„כי",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "יותן“",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Kaufmann trennt die Buchstaben des im Deutschen zusammengeschriebenen hebräischen Wortes auf zwei Wortindizes."
+        },
+        {
+          "de": "nicht.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Alles",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Kraut",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            15
+          ],
+          "note": "„Kraut“ nennt den Inhalt. Bei Kaufmann steht „Bündel“."
+        },
+        {
+          "de": "der",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Märkte",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "unrein",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "frischea)",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            22
+          ],
+          "note": "„frischea)“ verbindet das auf לחים bezogene Wort mit einem in den Haupttext geratenen Anmerkungszeichen. Die ursprüngliche Zeichenfolge bleibt erhalten."
+        },
+        {
+          "de": "Weil dieses nach R. Jehudas Ansicht nicht begossen wird.",
+          "he": [],
+          "displayAt": 22,
+          "note": "Der deutsche Quelltext enthält hier den Erklärungssatz „Weil dieses nach R. Jehudas Ansicht nicht begossen wird.“ Er erläutert das Urteil und hat keinen Wortlaut bei Kaufmann."
+        },
+        {
+          "de": "für rein.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "sagte",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Meir:",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Weshalb",
+          "he": [
+            27,
+            28
+          ],
+          "note": "„Weshalb“ entspricht der Frage מפני מה als einem deutschen Wort."
+        },
+        {
+          "de": "hat man es für unrein erklärt",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "doch",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "wegen",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "der Flüssigkeit",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "des Mundes.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Alle",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "groben",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "feinen",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Mehlarten",
+          "he": [
+            35,
+            36
+          ],
+          "note": "„Mehlarten“ liefert den gemeinsamen deutschen Oberbegriff für קמחים und סלתות."
+        },
+        {
+          "de": "der",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Märkte",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Die",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "halb-,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "drittel",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "-",
+          "he": []
+        },
+        {
+          "de": "und",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "viertelkörnigen",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Graupen",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die Ausgabe setzt „Graupen“ als gemeinsamen Oberbegriff der drei Zubereitungen."
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 43,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "überall",
+          "he": [
+            44,
+            45
+          ],
+          "note": "„Überall“ entspricht בכל מקום als Ortsbezeichnung."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            43
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1,
+            3,
+            5
+          ],
+          "reason": "Die Berliner Ausgabe hat kein eigenes Wort für das hebräische Objektzeichen."
+        },
+        {
+          "he": [
+            16,
+            37
+          ],
+          "reason": "בית als Bestandteil der Bezeichnung für den Markt wird nicht eigens wiedergegeben."
+        },
+        {
+          "he": [
+            41
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "6:3",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "7988e51391f72c7f214315ae24d3e9e967d5c1c05c3dac135246d42029fb726f",
+      "germanMainTextSha256": "875a5ba9738aed40f696467160e999c9a9ace600fa69bcb1145a6729d692dc11"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alle",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Eier",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "stehen in der Annahme",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "der Reinheit",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "außer",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "denen der Verkäufer",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "von Flüssigkeiten.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "mit",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "(den Eiern)",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Ausgabe löst das Pronomen „mit ihnen“ durch „(den Eiern)“ auf."
+        },
+        {
+          "de": "trockne",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Früchte",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "verkauften,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "(auch ihre Eier)",
+          "he": [],
+          "displayAt": 13,
+          "note": "Der Urteilssatz ergänzt ausdrücklich die Eier der Verkäufer."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Alle",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Fische",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "sind in der Annahme",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "der Unreinheit.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ein Stück",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "vom Altit,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "und der",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ägyptische",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Fisch,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "im Kasten",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "gebracht wird,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "und die",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "spanische",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Makrele",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "sind in der Annahme",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "der Reinheit.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Jede",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Salzlake",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ist in der Annahme",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "der Unreinheit.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Auf",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "alles Angeführte",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "der Am",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ha-Arez",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "beglaubt,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "auszusagen,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "sei",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "rein",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "außer",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "die (Lake)",
+          "he": [],
+          "displayAt": 47,
+          "note": "Die Ausgabe ergänzt die Lake, während Kaufmann unmittelbar die Fische nennt."
+        },
+        {
+          "de": "von Fischen",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "weil",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "dem",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "Am",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "ha-Arez",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "zum Aufbewahren gibt.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "ben",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "Jakob",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "Reine",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "Salzlake,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "in die",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "nur etwas",
+          "he": [
+            64,
+            65
+          ],
+          "note": "„Nur etwas“ gibt zusammen die unbestimmte kleine Menge כל שהן wieder."
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "fällt,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 66,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            66
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            29,
+            30
+          ],
+          "reason": "הרי אילו nimmt die aufgezählten Fischarten auf. Der deutsche Satz führt die Aufzählung ohne eigene Wiederaufnahme fort."
+        },
+        {
+          "he": [
+            33,
+            37
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "6:4",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "da4f242623bf887a177ed2df04b7f3cd637aa4d5709551e8ec3de7f5d9066d4e",
+      "germanMainTextSha256": "9f86b68cc1eadffbfdf741aa3d11c726d908c513d44307727671a286aacdb5d9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Sieben",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Flüssigkeiten",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "sind es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "der Tau,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "das Wasser,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "der Wein,",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Liste nennt als siebente Flüssigkeit Wein. Kaufmann zählt ebenfalls sieben, lässt den Wein hier aber aus."
+        },
+        {
+          "de": "das Oel,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "das Blut,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "die Milch",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Bienenhonig.",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„Bienenhonig“ fasst Honig und Tierbezeichnung in einem Wort zusammen."
+        },
+        {
+          "de": "Wespenhonig",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Wespenhonig“ fasst Honig und Tierbezeichnung in einem Wort zusammen."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "rein",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "zum Essen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "erlaubt.",
+          "he": [
+            13
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "reason": "Die Waw-Konjunktionen der hebräischen Aufzählung werden im Deutschen als Reihung mit Kommas ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "6:5",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "58bc0c933fef26ac7926a9fe9b64183d6ab97996bcfab09fbf3cee0af7879c23",
+      "germanMainTextSha256": "6be7c63972908f281efd42104b034d889522881154007a2d68689044826f1b5b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Unterarten",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "vom Wasser",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "(die Flüssigkeiten),",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Ausgabe ergänzt den Oberbegriff für die im Folgenden genannten Ausscheidungen."
+        },
+        {
+          "de": "die",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "aus",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "dem Auge,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "aus",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "dem Ohr,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "aus",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "der Nase",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und aus",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "dem Mund",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "kommen,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Urin",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„Urin“ gibt den festen Ausdruck מי רגלים wieder."
+        },
+        {
+          "de": "von Erwachsenen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "von Kindern,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ob er",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Ausgabe ergänzt die Einleitung der Alternative."
+        },
+        {
+          "de": "mit Wissen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "(des Menschen)",
+          "he": [],
+          "displayAt": 17,
+          "note": "Der Klammerzusatz benennt den Träger des Wissens."
+        },
+        {
+          "de": "oder",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ohne",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "sein Wissen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "abgegangen ist.",
+          "he": [],
+          "displayAt": 19,
+          "note": "„Abgegangen ist“ macht den aus dem Zusammenhang bekannten Vorgang ausdrücklich."
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Unterarten",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "des Blutes",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": ":",
+          "he": []
+        },
+        {
+          "de": "das",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "nach dem Schlachten",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Haustieres,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Wildes",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "und Vogels",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "(ausfließende)",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Ausgabe ergänzt „ausfließende“ als Bestimmung des Blutes."
+        },
+        {
+          "de": "Blut,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "das Blut",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "des Aderlasses,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "das",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "zum Trinken",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "bestimmt ist.",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Ausgabe formuliert den Zweck als Bestimmung."
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Molke",
+          "he": [
+            31,
+            32
+          ],
+          "note": "„Molke“ ist das deutsche Einzelwort für מי החלב."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "wie Milch.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Der",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "aus Oliven fließende",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Ausgabe erläutert die Herkunft und das Ausfließen des Safts."
+        },
+        {
+          "de": "Saft",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "wie Oel,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "der Saft",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ganz ohne",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            38,
+            39
+          ],
+          "note": "Die Ausgabe formuliert „ganz ohne“. Kaufmann beschreibt mit יוצא ידי das Entgehen oder Freisein vom Öl."
+        },
+        {
+          "de": "Oel",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ist.",
+          "he": [],
+          "displayAt": 36,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "Das sind",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Simons.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "Meir",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            48,
+            49
+          ],
+          "note": "Die deutsche Konjunktion bildet mit „auch“ die Konzession אף על פי."
+        },
+        {
+          "de": "kein",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "Oel",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "dabei",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ist.",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Das Blut",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "des Kriechtieres",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 55,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "wie sein Fleisch.",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "Es verunreinigt,",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "befähigt",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "zur Unreinheit.",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "Wir",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "haben",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "nichts",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "dem",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "Entsprechendes.",
+          "he": [
+            61
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7,
+            25,
+            28,
+            34,
+            59
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            13
+          ],
+          "reason": "Der erste Teil von בין … בין wird nicht durch „sowohl“ eigens ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "6:6",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "c01c8f46e7337cff2101c2fd685d3de32e0943ef4247170e8e6db53c08d862ef",
+      "germanMainTextSha256": "dfe21ffecc4ea8e985abcbd1f093c7c27f0a4295c2fc1b1339424ac9f8f966ad"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgende",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und befähigen zur Unreinheit",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": ":",
+          "he": []
+        },
+        {
+          "de": "der Fluss",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "des am Samenfluss Leidenden,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "sein Speichel,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "sein Samen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sein Urin,",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„Sein Urin“ gibt das mit Possessivsuffix stehende מימי רגליו wieder."
+        },
+        {
+          "de": "ein Viertel",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "(log)",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Ausgabe ergänzt die Maßeinheit."
+        },
+        {
+          "de": "(Blut)",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Ausgabe nennt ausdrücklich das abgemessene Blut."
+        },
+        {
+          "de": "vom",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Toten,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "und das Blut",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der Menstruierenden.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Männlicher",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            18
+          ],
+          "note": "„Männlicher“ erläutert die Ausscheidung, ohne dass שכבת ein Adjektiv für „männlich“ wäre."
+        },
+        {
+          "de": "Samen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "befähigt",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "zur Unreinheit.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "des Toten",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "befähigt",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "zur Unreinheit.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Fiel es",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "den Kürbis,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "kratzt man ihn ab,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "bleibt",
+          "he": [],
+          "displayAt": 42,
+          "note": "„Bleibt“ erläutert das Fortbestehen der Reinheit."
+        },
+        {
+          "de": "aber",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            42
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3,
+            5,
+            6,
+            10
+          ],
+          "reason": "Die hebräischen Waw-Anschlüsse bzw. bei זובו das Possessivsuffix erscheinen im Deutschen nur im Satzzusammenhang."
+        },
+        {
+          "he": [
+            6
+          ],
+          "reason": "Das Grundwort שכבת („Erguss“) ist in „sein Samen“ nicht eigens ausgedrückt."
+        },
+        {
+          "he": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "reason": "Der bei Kaufmann zwischen den Aussagen von R. Elieser und R. Simon stehende Satz R. Eleasars ben Asarja über Menstruationsblut fehlt in der Berliner Ausgabe."
+        },
+        {
+          "he": [
+            36
+          ],
+          "reason": "Der Bedingungsanschluss ואם wird durch die Verberststellung ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "6:7",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e86a0e8f0933de891d59e72cb4d2af878d3a10fc773c9c1e20bff8215b8701c6",
+      "germanMainTextSha256": "77d334bae40ed1975135fb3c3a2aec32e38c9a4f6a837e6d9a35057e44bb402b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgende",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            1
+          ],
+          "note": "Die Berliner Ausgabe negiert auch die Verunreinigung. Bei Kaufmann steht מטמין ohne Negation; ולא gehört zum zweiten Prädikat."
+        },
+        {
+          "de": "und",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "befähigen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "zur Unreinheit:",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "der Schweiß,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "übelriechender",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Eiter,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Kot",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und Blut,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "mit ihnen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "abgeht,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und eine Flüssigkeit,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "die von",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die deutsche Ausgabe ergänzt den Relativsatz zum Abgang der Flüssigkeit."
+        },
+        {
+          "de": "einem",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Achtmonatkind",
+          "he": [
+            12,
+            13
+          ],
+          "note": "„Achtmonatkind“ verbindet בן und שמונה in einem deutschen Wort."
+        },
+        {
+          "de": "abgeht",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die deutsche Ausgabe ergänzt den Abgang als Prädikat."
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "außer",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "seinem Blute",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "—wenn jemand",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "von Tiberias",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "trinkt,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "obwohl",
+          "he": [
+            22,
+            23
+          ],
+          "note": "„Obwohl“ entspricht der hebräischen Konzessivformel."
+        },
+        {
+          "de": "es",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "klar",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "abgeht,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "vom Schlachten",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "des",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Tieres,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Wildes",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "und Vogels,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "vom Aderlass,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "der",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "der Gesundheit wegen",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "vorgenommen wird.",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die deutsche Ausgabe führt die Zweckangabe mit einem Verb aus."
+        },
+        {
+          "de": "R.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Elasar",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "diese",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "(Blutarten)",
+          "he": [],
+          "displayAt": 39,
+          "note": "„Blutarten“ löst das hebräische Demonstrativ אילו aus dem Zusammenhang auf."
+        },
+        {
+          "de": "für unrein.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ben",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Elasar",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": ":",
+          "he": []
+        },
+        {
+          "de": "Milch",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "des Mannes",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 47,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            47
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5,
+            7,
+            29,
+            32
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "hoffmann",
+    "ref": "6:8",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "46edd2a95f2dac75029a6948657b16fa07c80fd5e7dc11e3e5083d79e1ec31a0",
+      "germanMainTextSha256": "63afd2d3be5eb35b59623fa7c035ef53c8f4984eea0f2f83a8dbd24a710fd677"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56b3e477cb36736040ba86a18a9d0bb7f4d5f7c2b06cf154d49db1ea072d198c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Milch",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "der Frau",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "mit Billigung",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ohne",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Billigung.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Die Milch",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "des Tieres",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "mit Billigung.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "sagte",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": ":",
+          "he": []
+        },
+        {
+          "de": "Hierbei",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "liegt doch ein Schluss",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Ausgabe macht den folgenden Schluss mit einer deutschen Einleitung ausdrücklich."
+        },
+        {
+          "de": "vom Leichteren",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "auf das Schwerere",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "vor:",
+          "he": [],
+          "displayAt": 15,
+          "note": "„Vorliegen“ gehört zur ergänzten deutschen Einleitung des Schlusses."
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "schon",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "die Milch",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "der Frau,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "für Kleine",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "bestimmt",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "mit Billigung",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ohne",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Billigung",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "verunreinigt,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "um wie viel mehr muss",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "die Milch",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "des Tieres,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "für Kleine",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "und Große",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "bestimmt",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "mit Billigung",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ohne",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Billigung",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "verunreinigen.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "entgegneten sie",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ihm",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": ":",
+          "he": []
+        },
+        {
+          "de": "Nein",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "!",
+          "he": []
+        },
+        {
+          "de": "wenn",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "die Milch",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "der Frau",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "(auch)",
+          "he": [],
+          "displayAt": 46,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "ohne",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Billigung",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "unrein ist,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "da",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "(bei ihr auch)",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die Ausgabe macht den Bezug der Wunde auf die Frau ausdrücklich."
+        },
+        {
+          "de": "das Blut",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ihrer Wunde",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 53,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "soll",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "deshalb auch",
+          "he": [],
+          "displayAt": 54,
+          "note": "„Deshalb auch“ führt den Schluss im Deutschen ausdrücklich fort."
+        },
+        {
+          "de": "die Milch",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "des Tieres",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "ohne",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "Billigung",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "unrein sein,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "bei dem das Blut",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "seiner Wunde",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "rein",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 61,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 62,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "entgegnete er",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "ihnen",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": ":",
+          "he": []
+        },
+        {
+          "de": "Ich",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "erschwere",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "bei Milch",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "mehr als",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "bei Blut.",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "Denn wenn man",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "zu Heilzwecken",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "melkt,",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 71,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "(die Milch)",
+          "he": [],
+          "displayAt": 71,
+          "note": "Die Ausgabe benennt die Milch ausdrücklich als Gegenstand des Urteils."
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "wenn man aber",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "zu Heilzwecken",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "zur Ader lässt,",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 74,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "(das Blut)",
+          "he": [],
+          "displayAt": 74,
+          "note": "Die Ausgabe benennt das Blut ausdrücklich als Gegenstand des Urteils."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 75,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "entgegneten sie",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "ihm:",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "Körbe",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "von Oliven",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "und Trauben",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "können als Gegenbeweis dienen;",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "die Flüssigkeiten,",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "aus ihnen",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "mit Billigung",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "fließen,",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 85,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "ohne",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "Billigung,",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 88,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 89,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "entgegnete er",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "ihnen",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": ":",
+          "he": []
+        },
+        {
+          "de": "Nein.",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            92
+          ]
+        },
+        {
+          "de": "ihr",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "(dieses)",
+          "he": [],
+          "displayAt": 93,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "bei Körben",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "von Oliven",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "und Trauben,",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "bei denen es sich anfangs",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "um",
+          "he": [],
+          "displayAt": 98,
+          "note": "Die Ausgabe umschreibt das Prädikat mit „sich handeln um“."
+        },
+        {
+          "de": "Speise",
+          "he": [
+            98
+          ]
+        },
+        {
+          "de": "und zuletzt",
+          "he": [
+            99
+          ]
+        },
+        {
+          "de": "um",
+          "he": [],
+          "displayAt": 100,
+          "note": "Die Ausgabe umschreibt das Prädikat mit „sich handeln um“."
+        },
+        {
+          "de": "Flüssigkeit",
+          "he": [
+            100
+          ]
+        },
+        {
+          "de": "handelt,",
+          "he": [],
+          "displayAt": 100,
+          "note": "Die Ausgabe umschreibt das Prädikat mit „sich handeln um“."
+        },
+        {
+          "de": "wollt ihr",
+          "he": [
+            101
+          ]
+        },
+        {
+          "de": "(es auch)",
+          "he": [],
+          "displayAt": 101,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "bei Milch",
+          "he": [
+            102
+          ]
+        },
+        {
+          "de": "sagen,",
+          "he": [
+            101
+          ]
+        },
+        {
+          "de": "die von Anfang",
+          "he": [
+            103
+          ]
+        },
+        {
+          "de": "bis zu Ende",
+          "he": [
+            104
+          ]
+        },
+        {
+          "de": "Flüssigkeit",
+          "he": [
+            105
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 105,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "So",
+          "he": [
+            107
+          ]
+        },
+        {
+          "de": "weit",
+          "he": [
+            106
+          ]
+        },
+        {
+          "de": "ging",
+          "he": [
+            108
+          ]
+        },
+        {
+          "de": "die Antwort.",
+          "he": [
+            109
+          ]
+        },
+        {
+          "de": "Es sagte",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            111
+          ]
+        },
+        {
+          "de": "Simon:",
+          "he": [
+            112
+          ]
+        },
+        {
+          "de": "Von hieran",
+          "he": [
+            113
+          ]
+        },
+        {
+          "de": "und weiter",
+          "he": [
+            114
+          ]
+        },
+        {
+          "de": "haben wir",
+          "he": [
+            115
+          ]
+        },
+        {
+          "de": "ihm",
+          "he": [
+            117
+          ]
+        },
+        {
+          "de": "geantwortet",
+          "he": [
+            116
+          ]
+        },
+        {
+          "de": ":",
+          "he": []
+        },
+        {
+          "de": "Regenwasser",
+          "he": [
+            118,
+            119
+          ],
+          "note": "„Regenwasser“ fasst Wasser und Regen in einem Wort zusammen."
+        },
+        {
+          "de": "kann als Gegenbeweis dienen;",
+          "he": [
+            120
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            121
+          ]
+        },
+        {
+          "de": "es ist",
+          "he": [],
+          "displayAt": 123,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "von Anfang",
+          "he": [
+            121
+          ]
+        },
+        {
+          "de": "bis zu Ende",
+          "he": [
+            122
+          ]
+        },
+        {
+          "de": "Flüssigkeit",
+          "he": [
+            123
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            124
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            125
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            126
+          ]
+        },
+        {
+          "de": "mit Billigung.",
+          "he": [
+            127
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 128,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "entgegnete er",
+          "he": [
+            128
+          ]
+        },
+        {
+          "de": "uns",
+          "he": [
+            129
+          ]
+        },
+        {
+          "de": ":",
+          "he": []
+        },
+        {
+          "de": "Nein.",
+          "he": [
+            130
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            131
+          ]
+        },
+        {
+          "de": "ihr",
+          "he": [
+            132
+          ]
+        },
+        {
+          "de": "(dies)",
+          "he": [],
+          "displayAt": 132,
+          "note": "Die Berliner Ausgabe ergänzt den Bezug im Deutschen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            132
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            133
+          ]
+        },
+        {
+          "de": "Regenwasser,",
+          "he": [
+            133,
+            134
+          ],
+          "note": "„Regenwasser“ fasst Wasser und Regen in einem Wort zusammen."
+        },
+        {
+          "de": "das",
+          "he": [
+            135
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            135
+          ]
+        },
+        {
+          "de": "zumeist",
+          "he": [
+            136
+          ]
+        },
+        {
+          "de": "für den Menschen",
+          "he": [
+            137
+          ]
+        },
+        {
+          "de": "(bestimmt ist),",
+          "he": [],
+          "displayAt": 137,
+          "note": "Die Ausgabe ergänzt ausdrücklich das Bestimmtsein für einen Zweck."
+        },
+        {
+          "de": "sondern",
+          "he": [
+            138
+          ]
+        },
+        {
+          "de": "für Ländereien",
+          "he": [
+            139
+          ]
+        },
+        {
+          "de": "und Bäume",
+          "he": [
+            140
+          ]
+        },
+        {
+          "de": "…,",
+          "he": []
+        },
+        {
+          "de": "aber",
+          "he": [
+            141
+          ]
+        },
+        {
+          "de": "die Milch",
+          "he": [
+            142
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 143,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "zumeist",
+          "he": [
+            141
+          ]
+        },
+        {
+          "de": "für den Menschen",
+          "he": [
+            143
+          ]
+        },
+        {
+          "de": "(bestimmt).",
+          "he": [],
+          "displayAt": 143,
+          "note": "Die Ausgabe ergänzt ausdrücklich das Bestimmtsein für einen Zweck."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6,
+            86
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            22,
+            8,
+            36,
+            124
+          ],
+          "reason": "Die deutsche Fassung formuliert die negierten Einschränkungen positiv mit „nur“ bzw. den rhetorisch negierten Schluss als „um wie viel mehr“."
+        }
+      ]
+    }
+  }
+]

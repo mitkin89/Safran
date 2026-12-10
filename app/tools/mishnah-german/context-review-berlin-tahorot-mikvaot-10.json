@@ -1,0 +1,2855 @@
+[
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "10:1",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "84a8e177c3233f13a6d3a65fd4b7617a9fc1c6eba5664a85049ba239f161b4f8",
+      "germanMainTextSha256": "2a7753f5b8f8ff47635968857751cec0111bfc7fa29eca5834c178afe8875136"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alle",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Griffe",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "von Geräten,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "die man",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "richtig",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "hineingesteckt hat,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "richtig",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "vollständig",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "hineingesteckt hat,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "vollständig hineingesteckt hat,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "die aber zerbrochen sind,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "gelten",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "trennend.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ein Gerät",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "mit der",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Öffnung",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "nach unten",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt „nach unten“ im deutschen Satz zu דרך."
+        },
+        {
+          "de": "untergetaucht,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ist es,",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „ist es,“ im deutschen Satz zu כאילו."
+        },
+        {
+          "de": "als wäre es",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "gar",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe ergänzt „gar“ im deutschen Satz zu לא."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "untergetaucht.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Hat man es",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "in richtiger Weise",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "untergetaucht,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "aber ohne",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "das Halsstück,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "(ist es nicht rein),",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt „(ist es nicht rein),“ im deutschen Satz zu עד."
+        },
+        {
+          "de": "bis",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "man es",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "auf die",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Seite",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "geneigt hat.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Ein Gerät,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "an beiden Enden",
+          "he": [
+            35,
+            36
+          ],
+          "note": "Das deutsche „an beiden Enden“ gibt den Ausdruck מיכן ומיכן gemeinsam wieder."
+        },
+        {
+          "de": "eng",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "in der Mitte",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "breit",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ist nicht",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "man es",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "auf die",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Seite",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "geneigt hat.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Eine Flasche,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "deren Öffnung",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "nach unten umgebogen ist,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ist nicht",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "an der Seite",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "ein Loch macht.",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "Ein Tintenfass",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "von Privatleuten",
+          "he": [],
+          "displayAt": 53,
+          "note": "Im Kaufmann-Text steht nur קלמרין („Tintenfass“). Die Berliner Fassung bestimmt es zusätzlich als Gegenstand von Privatleuten."
+        },
+        {
+          "de": "ist nicht",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "an der Seite",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "ein Loch macht.",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "Das Tintenfass",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "des Priesters",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "Josef",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "hatte",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "ein Loch",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "an der Seite.",
+          "he": [
+            64
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "10:2",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "5c61515cb848013b2a5f2cfc6bd652507b09b681e9e6472c8294371ccdda1ba4",
+      "germanMainTextSha256": "a0e866836a2d5bb3655bc7c7bf139eb96b8ae93b70fe14f5b8bfe4404e2dbf63"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Bei einer Decke",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            0
+          ],
+          "note": "Die Berliner Ausgabe gibt die beiden Gegenstände כר וכסת in der Reihenfolge „Decke und Kissen“ wieder. Welcher Ausdruck welcher Polsterart gilt, ist nicht sicher."
+        },
+        {
+          "de": "und einem Kissen",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            1
+          ],
+          "note": "Die Berliner Ausgabe gibt die beiden Gegenstände כר וכסת in der Reihenfolge „Decke und Kissen“ wieder. Welcher Ausdruck welcher Polsterart gilt, ist nicht sicher."
+        },
+        {
+          "de": "aus Leder",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "muss",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "das Wasser",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "in das Innere",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "hineinkommen,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "bei einem",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „bei einem“ im deutschen Satz zu כסת."
+        },
+        {
+          "de": "runden",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Kissen,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "einem Ball,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "einem Schuhleisten,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "einem Amulett",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und einem Tefillin-Gehäuse",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "braucht",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "das Wasser",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "hineinzukommen.",
+          "he": [
+            17,
+            18
+          ],
+          "note": "Das deutsche „hineinzukommen.“ gibt den Ausdruck שיבואו בהם gemeinsam wieder."
+        },
+        {
+          "de": "Dieses",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "gilt als Grundsatz",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „:“ im deutschen Satz zu הכלל."
+        },
+        {
+          "de": "Pflegt man",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "etwas",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe ergänzt „etwas“ im deutschen Satz zu להכניס."
+        },
+        {
+          "de": "in es hineinzustecken",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „wieder“ im deutschen Satz zu ולהוציא."
+        },
+        {
+          "de": "herauszunehmen,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "kann man es",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ungeöffnet",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "untertauchen.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3,
+            4
+          ],
+          "reason": "הרי אילו leitet die Bestimmung über die genannten Gegenstände ein. Im Deutschen steht keine demonstrative Wiederaufnahme."
+        },
+        {
+          "he": [
+            22
+          ],
+          "reason": "כל („alles“) eröffnet den allgemeinen Fall. Die deutsche Formulierung hat einen Bedingungssatz."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "10:3",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "1e690e94fcb5df3874cb4d3c041947bfc8b942986c344c518a1eafc2a9faa8ca",
+      "germanMainTextSha256": "134780d6beee1ccce6cac607f7865047297b2a8cbbf2ea3808a837de4750ad08"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "In",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "folgende Gegenstände",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "braucht",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "das Wasser",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "hineinzukommen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „:“ im deutschen Satz zu שיבאו."
+        },
+        {
+          "de": "Knoten",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "(in den Kleidern)",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „(in den Kleidern)“ im deutschen Satz zu קישרי."
+        },
+        {
+          "de": "eines Armen,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "in den Fransen,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "im Sandalen-Verschluss,",
+          "he": [
+            9,
+            10
+          ],
+          "note": "Das deutsche „im Sandalen-Verschluss,“ gibt den Ausdruck וחבט שלסנדל gemeinsam wieder."
+        },
+        {
+          "de": "der an dem",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „der an dem“ im deutschen Satz zu ותפילה."
+        },
+        {
+          "de": "Kopfgehäuse",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der Tefillin,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "fest zugezogen ist,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und der an dem",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Armgehäuse",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "der Tefillin,",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „der Tefillin,“ im deutschen Satz zu ושלזרוע."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "er sich",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            19
+          ],
+          "note": "Die Negation „nicht“ der deutschen Fassung findet sich in diesem Fall bei Kaufmann nicht."
+        },
+        {
+          "de": "herauf-",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und herabziehen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "lässt,",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt „lässt,“ im deutschen Satz zu עולה."
+        },
+        {
+          "de": "die an dem Zipfel",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "eines Schlauches",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "und an dem Zipfel",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "einer Hirtentasche.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "10:4",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "25ca1b5428af3ed7e222f1c6f37dc1400a0b40f3d33e581145116671a27971bc",
+      "germanMainTextSha256": "1631b0c7e8c72c21383b4605627f306cba52cb6929da939630e32f58a15de875"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "In",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "folgende Gegenstände",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "muss",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "das Wasser",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "hineinkommen,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "der Knoten",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "auf der Schulter",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "eines Unterkleides,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "der Hohlsaum",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "eines Leinüberwurfes",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "muss",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "glattgezogen werden,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der (Knoten)",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe ergänzt „der (Knoten)“ im deutschen Satz zu ותפילה."
+        },
+        {
+          "de": "am Kopfgehäuse",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "der Tefillin,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "er nicht",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "fest zugezogen ist,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "der am Armgehäuse,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "er sich",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "herauf-",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            20,
+            21
+          ],
+          "note": "Kaufmann hat שאינה עולה („nicht heraufgeht“). Die Berliner Fassung hat hier die positive Beweglichkeit."
+        },
+        {
+          "de": "und herabziehen",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "lässt,",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „lässt,“ im deutschen Satz zu עולה."
+        },
+        {
+          "de": "die Sandalenschlitze,",
+          "he": [
+            23,
+            24
+          ],
+          "note": "Das deutsche „die Sandalenschlitze,“ gibt den Ausdruck ושנץ שלסנדל gemeinsam wieder."
+        },
+        {
+          "de": "Tücher,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "die man",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "gewaschen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "untertaucht,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "(sind erst rein,)",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt „(sind erst rein,)“ im deutschen Satz zu עד."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Blasen aufsteigen,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "die man",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "trocken",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "untertaucht,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Blasen aufgestiegen sind",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "und aufgehört haben",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "aufzusteigen.",
+          "he": [
+            35
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "שהן leitet die Bestimmung der Gegenstände ein. Der deutsche Satz hat kein eigenes Relativpronomen dafür."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "10:5",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "6692c5317ccc5887189a0dbf7da1e4b3880a365e4d730880bb645767acf89282",
+      "germanMainTextSha256": "129fc5520ad5c93931aa80e7faf70df3247f049ac6528ca546d8413796395c56"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alle",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Griffe",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "von Geräten,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "lang",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und noch",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "beschnitten werden",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "sollen,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "brauchen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „nur“ im deutschen Satz zu עד."
+        },
+        {
+          "de": "bis zu der",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ihnen zugedachten",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt „ihnen zugedachten“ im deutschen Satz zu המידה."
+        },
+        {
+          "de": "Länge",
+          "he": [
+            9,
+            10
+          ],
+          "note": "Das deutsche „Länge“ gibt den Ausdruck מקום המידה gemeinsam wieder."
+        },
+        {
+          "de": "untergetaucht zu werden;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Sie",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt „Sie“ im deutschen Satz zu שיטביל."
+        },
+        {
+          "de": "müssen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "untergetaucht werden.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Die Kette",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "an einem",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "großen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Eimer",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "bis zu",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „bis zu“ im deutschen Satz zu ארבעה."
+        },
+        {
+          "de": "vier",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Handbreiten,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "die an einem kleinen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "bis zu",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „bis zu“ im deutschen Satz zu עשרה."
+        },
+        {
+          "de": "zehn,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "man braucht sie",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „nur“ im deutschen Satz zu עד."
+        },
+        {
+          "de": "bis zu der",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Stelle",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "unterzutauchen,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "wo",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt „wo“ im deutschen Satz zu המידה."
+        },
+        {
+          "de": "dieses Maß",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "endet;",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt „endet;“ im deutschen Satz zu המידה."
+        },
+        {
+          "de": "R.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Tarfon",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Den betreffenden Ring",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "muss",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "man",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe ergänzt „man“ im deutschen Satz zu שיטביל."
+        },
+        {
+          "de": "ganz",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "untertauchen.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Ein",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "an einen Korb",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "angebundener",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Strick",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "als mit ihm",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Berliner Ausgabe ergänzt „als mit ihm“ im deutschen Satz zu חיבור."
+        },
+        {
+          "de": "verbunden,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "außer",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "man ihn an ihn festgenäht hat.",
+          "he": [
+            45
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            16,
+            34
+          ],
+          "reason": "Der hebräische Objektanzeiger את hat kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            38
+          ],
+          "reason": "שהוא verbindet die Eigenschaft mit dem Strick. Berlin verwendet das attributive Partizip „angebundener“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "10:6",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "da86643f8f1ba3375a10e74f01bbde990069dfc2c994062468e19ea5cf2d15ab",
+      "germanMainTextSha256": "2d2b3ba5c5cf8306ab78c84e8c2e8a705f0ddfda48fc74bc243f87e4a5ef1eb1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Beth-Schammai",
+          "he": [
+            0,
+            1
+          ],
+          "note": "Das deutsche „Beth-Schammai“ gibt den Ausdruck בית שמי gemeinsam wieder."
+        },
+        {
+          "de": "sagen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Berliner Ausgabe ergänzt „:“ im deutschen Satz zu אומ'."
+        },
+        {
+          "de": "Heißes Wasser",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "kann man",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "in kaltem",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "untertauchen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "kaltes",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "in heißem,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "gutes",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "in schlechtem",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "schlechtes",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "in gutem;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Beth-Hillel",
+          "he": [
+            16,
+            17
+          ],
+          "note": "Das deutsche „Beth-Hillel“ gibt den Ausdruck ובית הלל gemeinsam wieder."
+        },
+        {
+          "de": "sagen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „:“ im deutschen Satz zu אומ'."
+        },
+        {
+          "de": "Man",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "kann es darin",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt „kann es darin“ im deutschen Satz zu מטבילין."
+        },
+        {
+          "de": "untertauchen.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "mit (anderen)",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Berliner Ausgabe ergänzt „mit (anderen)“ im deutschen Satz zu משקים."
+        },
+        {
+          "de": "Flüssigkeiten",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "gefülltes",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Gefäß",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "untergetaucht,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ist es,",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe ergänzt „ist es,“ im deutschen Satz zu כאילו."
+        },
+        {
+          "de": "als wäre es",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "untergetaucht,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "war es mit",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt „war es mit“ im deutschen Satz zu מלא."
+        },
+        {
+          "de": "Urin",
+          "he": [
+            29,
+            30
+          ],
+          "note": "Das deutsche „Urin“ gibt den Ausdruck מי רגלים gemeinsam wieder."
+        },
+        {
+          "de": "gefüllt,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "angesehen,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "als wäre",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "mit Wasser",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "gefüllt,",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Berliner Ausgabe ergänzt „gefüllt,“ im deutschen Satz zu מים."
+        },
+        {
+          "de": "war es mit",
+          "he": [],
+          "displayAt": 36,
+          "note": "Die Berliner Ausgabe ergänzt „war es mit“ im deutschen Satz zu מלא."
+        },
+        {
+          "de": "Entsündigungswasser",
+          "he": [
+            37,
+            38
+          ],
+          "note": "Das deutsche „Entsündigungswasser“ gibt den Ausdruck מי חטאת gemeinsam wieder."
+        },
+        {
+          "de": "gefüllt,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "(wird es erst rein sein),",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Berliner Ausgabe ergänzt „(wird es erst rein sein),“ im deutschen Satz zu עד."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "mehr",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Entsündigungswasser",
+          "he": [
+            43,
+            44
+          ],
+          "note": "Das deutsche „Entsündigungswasser“ gibt den Ausdruck מי חטאת gemeinsam wieder."
+        },
+        {
+          "de": "darin",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die Berliner Ausgabe ergänzt „darin“ im deutschen Satz zu שירבו."
+        },
+        {
+          "de": "ist;",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 47,
+          "note": "Die Berliner Ausgabe ergänzt „:“ im deutschen Satz zu אומ'."
+        },
+        {
+          "de": "Selbst wenn",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "das Gefäß",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "ein Kur",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "fasst",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            52,
+            54
+          ],
+          "note": "Das deutsche „nur“ gibt den Ausdruck ואין אלא gemeinsam wieder."
+        },
+        {
+          "de": "ein Viertel",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "(Log)",
+          "he": [],
+          "displayAt": 55,
+          "note": "Die Berliner Ausgabe ergänzt „(Log)“ im deutschen Satz zu רביעית."
+        },
+        {
+          "de": "davon",
+          "he": [],
+          "displayAt": 53,
+          "note": "Die Berliner Ausgabe ergänzt „davon“ im deutschen Satz zu בו."
+        },
+        {
+          "de": "darin",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 55,
+          "note": "Die Berliner Ausgabe ergänzt „ist,“ im deutschen Satz zu רביעית."
+        },
+        {
+          "de": "ist es,",
+          "he": [],
+          "displayAt": 56,
+          "note": "Die Berliner Ausgabe ergänzt „ist es,“ im deutschen Satz zu כאילו."
+        },
+        {
+          "de": "als wäre es",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "untergetaucht.",
+          "he": [
+            58
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            21
+          ],
+          "reason": "שהוא bezeichnet den Zustand des Gefäßes. Im Deutschen steht das attributive „gefülltes“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "10:7",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "7fe4f0527f8c98fa75575f3de9a5fa12b4b82e98a6e31052087f62482453b780",
+      "germanMainTextSha256": "dac4ad22771981a9dd1d742e6845a13ba6925258055f6ca690a29b9a0078737d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alle",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Speisen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "zählen zusammen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "zur Erreichung des Maßes",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „zur Erreichung des Maßes“ im deutschen Satz zu בכחצי."
+        },
+        {
+          "de": "eines halben",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Halbbrotes,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "den Körper",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "zu verunreinigen,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "alle",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Flüssigkeiten",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "zählen zusammen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "zu einem Viertellog,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "den Körper",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "zu verunreinigen.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Darin",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ist die Bestimmung",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „ist die Bestimmung“ im deutschen Satz zu חומר."
+        },
+        {
+          "de": "für das Trinken",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "von unreinen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Flüssigkeiten",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "strenger",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "als die",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "für",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe ergänzt „für“ im deutschen Satz zu מבמקוה."
+        },
+        {
+          "de": "die Tauche,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "bei jenem",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "alle",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            23
+          ],
+          "note": "שאר meint die übrigen Flüssigkeiten. Die Berliner Fassung formuliert „alle Flüssigkeiten“."
+        },
+        {
+          "de": "Flüssigkeiten",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "dem Wasser",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "gleichgestellt werden.",
+          "he": [
+            21
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4,
+            12
+          ],
+          "reason": "Der hebräische Objektanzeiger את hat kein eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "10:8",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "f6b0837ef130417496e5331840541b3cc88384f5d4306561430786a82aa74cb4",
+      "germanMainTextSha256": "5909ab82130ce86240c8203b017bec7dc8c48b08af593f97379e4fac31d75d70"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hat jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "unreine",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Speisen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gegessen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            3
+          ],
+          "note": "Berlin setzt „oder“ statt der hebräischen Verbindung mit ו־."
+        },
+        {
+          "de": "unreine",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Flüssigkeiten",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "getrunken,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu טבל."
+        },
+        {
+          "de": "untergetaucht,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und hat sie",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "dann wieder",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „dann wieder“ im deutschen Satz zu והקיאן."
+        },
+        {
+          "de": "ausgebrochen,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "sind sie",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „sind sie“ im deutschen Satz zu טמאין."
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt „sie“ im deutschen Satz zu שאינן."
+        },
+        {
+          "de": "im Körper",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "rein geworden sind.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Hat jemand",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "unreines",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "getrunken,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ist untergetaucht,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "und hat es",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "dann wieder",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe ergänzt „dann wieder“ im deutschen Satz zu והקיאן."
+        },
+        {
+          "de": "ausgebrochen,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „ist es“ im deutschen Satz zu טהורין."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "im Körper",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "rein geworden ist.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Hat jemand",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "einen reinen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Ring",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "verschluckt,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu וניכנס."
+        },
+        {
+          "de": "ein Totenzelt",
+          "he": [
+            27,
+            28
+          ],
+          "note": "Das deutsche „ein Totenzelt“ gibt den Ausdruck לאהל המת gemeinsam wieder."
+        },
+        {
+          "de": "betreten,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe ergänzt „darauf“ im deutschen Satz zu היזה."
+        },
+        {
+          "de": "der zweimaligen",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Besprengung unterzogen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "und ein Tauchbad genommen,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "und dann ihn",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe ergänzt „und dann ihn“ im deutschen Satz zu הקיאה."
+        },
+        {
+          "de": "wieder",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe ergänzt „wieder“ im deutschen Satz zu הקיאה."
+        },
+        {
+          "de": "ausgebrochen,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "so, wie",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "er gewesen ist.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Hat er",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "einen unreinen",
+          "he": [
+            39,
+            40
+          ],
+          "note": "Das deutsche „einen unreinen“ gibt den Ausdruck טמא ה gemeinsam wieder."
+        },
+        {
+          "de": "Ring",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "verschluckt,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "muss er untertauchen",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "u. kann",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ואוכל."
+        },
+        {
+          "de": "Hebe",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "genießen,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "bricht er ihn",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Berliner Ausgabe ergänzt „wieder“ im deutschen Satz zu הקיאה."
+        },
+        {
+          "de": "aus,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 45,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ im deutschen Satz zu טמאה."
+        },
+        {
+          "de": "unrein",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "und verunreinigt ihn.",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "Ein",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "in einem Menschen",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "steckender",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Pfeil",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "gilt als trennend,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "sichtbar ist,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "er nicht",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "sichtbar ist,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "kann man untertauchen",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 61,
+          "note": "Die Berliner Ausgabe ergänzt „dann“ im deutschen Satz zu ואוכל."
+        },
+        {
+          "de": "Hebe",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "genießen.",
+          "he": [
+            61
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            48
+          ],
+          "reason": "שהוא verbindet das Partizip mit „Pfeil“. Im Deutschen steht das attributive „steckender“."
+        },
+        {
+          "he": [
+            58,
+            59
+          ],
+          "reason": "אינו חוצץ („trennt er nicht“) ist in Kaufmann vor der Erlaubnis zum Untertauchen ausdrücklich wiederholt und im Deutschen ausgelassen."
+        }
+      ]
+    }
+  }
+]

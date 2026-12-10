@@ -1,0 +1,2737 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "2fbf33dfe84f7e72bb919e088bfbb21531d93da5a47eb07542aa3d601f28b02c",
+      "germanMainTextSha256": "6debd31e30de0afd71fce237a79aaa6a06357b15e9564945c0b75a3775842b02"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Schilde",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Der",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "gebogene",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Schild",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "der, mit welchem man",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "auf dem Spielplatz",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "spielt,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten-Unreinheit,",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Toten-Unreinheit,“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "und der Schild",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der Araber",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            14
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6433f02e109d41c03e9fda9f277cb00696b9acd989779ce6edf3516bedcaa6e5",
+      "germanMainTextSha256": "be539591b31b210510beb535537faec7bf851079e3ef285df7f5d3787213e5ee"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Es gibt",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Wagen:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Der",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "wie ein Sessel",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "geformt ist,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "der wie ein Bett",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "(geformt ist),",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „(geformt ist),“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten-Unreinheit;",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Toten-Unreinheit;“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "der für Steine",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "(gemacht ist),",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „(gemacht ist),“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "ist",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Die Kaufmann-Wortgrenze trennt die feminine Endung ה von טהור; im Deutschen ein einziges Prädikat."
+        },
+        {
+          "de": "ganz",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            12,
+            13
+          ],
+          "note": "„rein.“ gibt die zusammengehörige Wortfolge „טהור ה“ gemeinsam wieder."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "98dc1042abde736c172f38abb10930fef9096684c93e28bd0f82b8d9771bf673",
+      "germanMainTextSha256": "cc6af49ae80724bc5cbd62282090d8cbdabf218f06f00e9a9e38cbfe56d2286c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Backtröge",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Ein Backtrog,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "der",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „der“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "von zwei",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Log",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "9",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Kab",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "fasst,",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „fasst,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "wenn er gespalten ist,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ist er ganz,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 13,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "kann er verunreinigt werden",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten-Unreinheit;",
+          "he": [
+            14,
+            15
+          ],
+          "note": "„Toten-Unreinheit;“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "und der",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "(grosse)",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe ergänzt „(grosse)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Mass",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "enthält,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "9ce4545d2309ee29679b53870730b9d47f1bfa4bf96ca4b21a106abd292cf139",
+      "germanMainTextSha256": "1a9ecb5c59d0caeb9a505e9d9b5278144db4eeb61d56f8ca2f31f6f6a6b457f7"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Kasten",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Ein Kasten",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "mit der Öffnung",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "an der Seite",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist dieselbe",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „ist dieselbe“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "oben,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 9,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "ist er verunreinigungsfähig",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "-",
+          "he": []
+        },
+        {
+          "de": "Unreinheit,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 12,
+          "note": "„und“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "der",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "(grosse)",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe ergänzt „(grosse)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Maas",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "enthält,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            14
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "41b5eb838f5c99095d91569a9e946ec513e5e7e7360ef90449af93ae1986ea88",
+      "germanMainTextSha256": "a500cec0e13e9de7e3a005e79d07c2f8373afd686e09c4315b04f243903b34ff"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Felldecken",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Das der Barbiere",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "das,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "worauf",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "man isst,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten-Unreinheit,",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Toten-Unreinheit,“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "und das für Oliven",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "c98c3e099173f812d6130bce8e4abd24df1ebcfc6b21182de1ab15c8d0e1ccc8",
+      "germanMainTextSha256": "861ef82eca4fcab1d25af72e24f5d2251d9e692a5d191949d7b31aa93f78f5d5"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Untersätze",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Der vor",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "dem Bette",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und vor",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "den Schreibern",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "der des Anrichtetisches",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten-Unreinheit,",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„Toten-Unreinheit,“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "und der des Schrankes",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            14,
+            15
+          ],
+          "note": "„ist“ gibt die zusammengehörige Wortfolge „טהור ה“ gemeinsam wieder."
+        },
+        {
+          "de": "ganz",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            14,
+            15
+          ],
+          "note": "„rein.“ gibt die zusammengehörige Wortfolge „טהור ה“ gemeinsam wieder."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "5ef8d221e7ba1930f42863b3fbfb3bd7179eb557cfe6b5c63d9750734474bcdd",
+      "germanMainTextSha256": "8ac08dd94781ac350a28297053000b72f390d4807df91e6aa4c7fd61d801b5a3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Schreibtafeln",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Die Papyrus-Tafel",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„ist verunreinigungsfähig“ gibt die zusammengehörige Wortfolge „טמא ה“ gemeinsam wieder."
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "die,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "in der",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ein Behälter",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„ein Behälter“ gibt die zusammengehörige Wortfolge „בית קיבול“ gemeinsam wieder."
+        },
+        {
+          "de": "für",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „für“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Wachs",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "befindet,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten-Unreinheit,",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„Toten-Unreinheit,“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "und eine glatte",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:8",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6118d053b364b8c7c9ae5a066b70ec842b472319dd2762910d9600b3f481d3c0",
+      "germanMainTextSha256": "6705ab26de2829f1a827263dbb2ed39cac02cf24e4f3e096c6e29f5229437ee0"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Betten",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Das, welches",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "zum Lager",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "gemacht ist,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "kann verunreinigt werden",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "das der Glaser",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„ist verunreinigungsfähig“ gibt die zusammengehörige Wortfolge „טמא ה“ gemeinsam wieder."
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten-Unreinheit,",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Toten-Unreinheit,“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "und das der Sattler",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„ist“ gibt die zusammengehörige Wortfolge „טהור ה“ gemeinsam wieder."
+        },
+        {
+          "de": "ganz",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„rein.“ gibt die zusammengehörige Wortfolge „טהור ה“ gemeinsam wieder."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:9",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6f023c1773dbf6995400619ca6ad03a8144be593db3125388079d804b7be904d",
+      "germanMainTextSha256": "c09787e8b9947fdd14dde6ea1e7d4c629f7db23f9dd8a7344c8fd44cf8a10d3c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Lastkörbe",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Der zum Dünger",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„ist verunreinigungsfähig“ gibt die zusammengehörige Wortfolge „טמא ה“ gemeinsam wieder."
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "der zu Stroh",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„ist verunreinigungsfähig“ gibt die zusammengehörige Wortfolge „טמא ה“ gemeinsam wieder."
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "-",
+          "he": []
+        },
+        {
+          "de": "Unreinheit,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 12,
+          "note": "„und“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "der Strick-Korb",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der Kamele",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            14,
+            15
+          ],
+          "note": "„ist“ gibt die zusammengehörige Wortfolge „טהור ה“ gemeinsam wieder."
+        },
+        {
+          "de": "ganz",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            14,
+            15
+          ],
+          "note": "„rein.“ gibt die zusammengehörige Wortfolge „טהור ה“ gemeinsam wieder."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:10",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "bf5b2239a407eecb96c7e862142534e2c617063be540c01fe410205bcb9784e9",
+      "germanMainTextSha256": "05c697b02c66e3f2f0a0a7868f2226196ba0f8cad123a8267ffb19f3b03b887b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Matten",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Die",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "zum Sitzen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "gemachte",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "die der Färber",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten-",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Unreinheit,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und die der Keltern",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:11",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "7c2cc167f94d07fc3f4147ffda5fed33d0f0790c5c1ba216cf8bf35f93175b15",
+      "germanMainTextSha256": "2aa2b1e7b0b4c27c4d00c591d045971ac081c0e37904d251aea324249423cf77"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Schläuche",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und dreierlei",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Hirtentaschen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Die",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "(bestimmte)",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „(bestimmte)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Mass",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "enthalten,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "sind verunreinigungsfähig",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "die nicht",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "dieses Mass",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "enthalten,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sind verunreinigungsfähig",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten-Unreinheit,",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„Toten-Unreinheit,“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "und die aus",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Fischhaut",
+          "he": [
+            15,
+            16
+          ],
+          "note": "„Fischhaut“ gibt die zusammengehörige Wortfolge „ושלעור הדג“ gemeinsam wieder."
+        },
+        {
+          "de": "sind",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            17
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:12",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8c793744065b549cd136a33a1a13fb96a45142ebe0b1f308725c191e032de36c",
+      "germanMainTextSha256": "a52d1f63d30e86b17b9e86f06118645d32f8851534e8426a80b201779bdbc6d8"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Felle",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Das",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "zum Ausbreiten",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "gemachte",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "das, welches zum Einwickeln",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "von Geräten",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "dient,",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „dient,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten-Unreinheit,",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Toten-Unreinheit,“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "und das zu Riemen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "und Sandalen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "zu verwendende",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe ergänzt „zu verwendende“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "ist",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            14
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:13",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f2e60cee470a4105452e8c38accb25fa5738af96cd8f6fc7436df835d167e6c6",
+      "germanMainTextSha256": "4e304313236d7e3ee4c5cbeb8ae3c51f6cb0744a181f77358a081bb572621a2c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Leintücher",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Das",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "zur Unterlage",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "gemachte",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "das als Vorhang",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "dienende",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „dienende“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten-Unreinheit,",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Toten-Unreinheit,“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "und das, worauf Figuren",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "gezeichnet sind,",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „gezeichnet sind,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "ist",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:14",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f56bd43133c98f8fd9f0269683a5263aaa53377ee2f978439eafa52e2a9f12b8",
+      "germanMainTextSha256": "0606dba5caf9caefd0affa9a0cc8b59dc418b86bf9bf5f527e354cdfadd5307b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Tücher",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Das",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "(gewöhnliche)",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „(gewöhnliche)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Handtuch",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "das zu Büchern",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "dienende",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „dienende“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten-Unreinheit,",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„Toten-Unreinheit,“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "das zum Einwickeln",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und das zu den Harfen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "der Söhne",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Lewi’s",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "gebrauchte",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „gebrauchte“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "ist",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            14
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:15",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "93b095b4bd58993eb66574437ca78639ab9fbe50b84e99af6c515570fe460638",
+      "germanMainTextSha256": "55d4c2cbb5128daba61e006b4d694b657242a52f2c37cfbff2a8ee4a2a5ce6f1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Lederhandschuhe",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Die der",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Wild-",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Vogel-Fänger",
+          "he": [
+            3,
+            5
+          ],
+          "note": "„Vogel-Fänger“ gibt die zusammengehörige Wortfolge „שלצדי ועוף“ gemeinsam wieder."
+        },
+        {
+          "de": "sind verunreinigungsfähig",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Die der Heuschrecken",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "-",
+          "he": []
+        },
+        {
+          "de": "Fänger",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „Fänger“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sind verunreinigungsfähig",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten-Unreinheit,",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Toten-Unreinheit,“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "und die der",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Sommerfrucht-Trockner",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            12
+          ],
+          "note": "Der Ausdruck קוצים lässt verschiedene Sachdeutungen zu; der Berliner Text versteht ihn als Bezeichnung für die Trockner von Sommerfrüchten."
+        },
+        {
+          "de": "sind",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            13
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:16",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "9ee20706d3d2e0fe13e0c724c76938e6f4a02eb2e0dc5c7d392d3fd3d275aa07",
+      "germanMainTextSha256": "4db9ccf95b564ec88451735967aefae9d6172e0a49f2e46ea2e69ff75c0dd2fb"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Kopfnetze",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "das einer jungen Frau",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "das einer alten",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Toten-Unreinheit,",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„Toten-Unreinheit,“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "und das einer",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Dirne",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Dirne“ ist die interpretierende Wiedergabe der Wendung „die nach draußen geht“."
+        },
+        {
+          "de": "ist",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "24:17",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "1d8b7084d0f6d563d9316dd0a92686e31f08a0839ba0733fe8cd72fa7ecb1b40",
+      "germanMainTextSha256": "e41b452bac546dd5cbca12aa9970056c0cddd64f6d5feb07adb3d31b256cc80f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Dreierlei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Vorratskörbe",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gibt es:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Wenn man",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "einen abgenutzten",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „noch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "starken",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "(Korbe)",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „(Korbe)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "als Fleck aufgesetzt hat,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 7,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "richtet man sich",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "nach",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "dem starken;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "hat man",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt „hat man“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "einen kleinen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "grossen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "aufgesetzt,",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „aufgesetzt,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 13,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "richtet man sich",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "nach",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "dem grossen;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "waren",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "beide",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe ergänzt „beide“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "gleich,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 18,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "richtet man sich",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "nach",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "dem innern.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Wenn man",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Wagschale",
+          "he": [
+            24,
+            25
+          ],
+          "note": "„Wagschale“ gibt die zusammengehörige Wortfolge „כף שלמאזנים“ gemeinsam wieder."
+        },
+        {
+          "de": "auf den Boden",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "eines Wärmekessels",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "inwendig",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "aufgesetzt hat,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 30,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "wird dieser unrein;",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "hat man sie",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt „hat man sie“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "von aussen",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "angeheftet,",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt „angeheftet,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 32,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "bleibt er rein;",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "hat man sie",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "dessen Seite",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "angeheftet,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "einerlei ob",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "von innen",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "von aussen,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 40,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "bleibt er rein.",
+          "he": [
+            40
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

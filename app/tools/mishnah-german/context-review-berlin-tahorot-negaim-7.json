@@ -1,0 +1,2334 @@
+[
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "7:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ce0d5fb7bf57e51002fe7559a4997505e1d3c911e8aee545e17c410a24e9ec50",
+      "germanMainTextSha256": "c11660de8a55dcbfc1a04b2d69c3ffcfe2681a6678c16bdb8d3a9e2741e43db9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgende",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Flecke",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "rein:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Die",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "schon",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „schon“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "da",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "waren,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "bevor",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "die Tora",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "gegeben worden ist,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "die",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „die“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "an einem Nichtjuden,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „damit“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Jude geworden ist,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "an einem Kinde,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „damit“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "geboren ist,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "auf einer Falte,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 13,
+          "note": "„dann“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "bloßgelegt worden ist.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Waren sie",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "auf dem Kopf,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "am Bart,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "auf einer Entzündung",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "oder einem Brandgeschwür",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "oder einer Hitzewunde,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "während sie",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt „noch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "[der Heilung]",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt „[der Heilung]“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "widerstrebten,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und ist dann",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "der Kopf",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "oder der Bart",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "kahl geworden,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "aus",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "der Entzündung,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "dem Brandgeschwür,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "der Hitzewunde",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            26
+          ],
+          "note": "„Hitzewunde“ wiederholt den ersten Term, bei Kaufmann והקרח gegenüber ובקדח in der ersten Reihe."
+        },
+        {
+          "de": "eine Vernarbung",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "geworden,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "sind sie",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Waren sie",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "am Kopf",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "oder Bart,",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die deutsche Aufzählung ergänzt hier den Bart. Bei Kaufmann steht allein הראש."
+        },
+        {
+          "de": "bevor",
+          "he": [
+            31,
+            32
+          ],
+          "note": "„bevor“ gibt die zusammengehörige Wortfolge „עד שלא“ gemeinsam wieder."
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe ergänzt „noch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Haare",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe ergänzt „darauf“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "gewachsen waren,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 35,
+          "note": "„dann“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "sind",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Haare",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Berliner Ausgabe ergänzt „darauf“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "gewachsen,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 37,
+          "note": "„dann“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "sind sie",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Berliner Ausgabe ergänzt „wieder“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "kahl geworden,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "waren",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "die Entzündung,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "das Brandgeschwür",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "oder die Hitzewunde",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            40
+          ],
+          "note": "Wie vorher lautet das dritte Wort im Kaufmann-Text והקרח. Die deutsche Ausgabe hat „Hitzewunde“."
+        },
+        {
+          "de": "noch",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "vernarbt,",
+          "he": [
+            43,
+            44
+          ],
+          "note": "„vernarbt,“ gibt die zusammengehörige Wortfolge „נעשו צרבה“ gemeinsam wieder."
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 45,
+          "note": "„dann“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "sind sie",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "vernarbt,",
+          "he": [
+            45,
+            46
+          ],
+          "note": "„vernarbt,“ gibt die zusammengehörige Wortfolge „נעשו צרבה“ gemeinsam wieder."
+        },
+        {
+          "de": "und",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 47,
+          "note": "„dann“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "geheilt,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "sind sie nach",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die Berliner Ausgabe ergänzt „sind sie nach“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "R.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Elieser,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Sohn",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "des Jakob,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "weil sie am Anfang",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "und am Ende",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "waren,",
+          "he": [],
+          "displayAt": 55,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "erklären sie für rein.",
+          "he": [
+            57
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "7:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "309b3d5b3fe6eeb8c80667eeb5c38c24c0c477b06b8c2ab38a33716c14971837",
+      "germanMainTextSha256": "517bf1074370e12d9a8763aae11a7272623221a75ccac2c34ad8e82144edd0e9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Haben sie",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ihre Farbe",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "geändert,,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "sei es",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "zur Erleichterung",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "sei es",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "zur Erschwerung",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "wie",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "zur Erleichterung?",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "War er",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "schneeweiss",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und ist",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "wie der Kalk",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "des Tempels",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "geworden,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "weisse",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Wolle",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "eihäutchenweiss,",
+          "he": [
+            15,
+            16
+          ],
+          "note": "„eihäutchenweiss,“ gibt die zusammengehörige Wortfolge „וכקרום ביצה“ gemeinsam wieder."
+        },
+        {
+          "de": "ist er",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "annähernd wie",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ein Seëth",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "annähernd",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "hochweiss",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "geworden.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Wie",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "zur Erschwerung?",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "War er",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "eihäutchenweiss",
+          "he": [
+            26,
+            27
+          ],
+          "note": "„eihäutchenweiss“ gibt die zusammengehörige Wortfolge „כקרום ביצה“ gemeinsam wieder."
+        },
+        {
+          "de": "und ist",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "wollweiss",
+          "he": [
+            29,
+            30
+          ],
+          "note": "„wollweiss“ gibt die zusammengehörige Wortfolge „כצמר לבן“ gemeinsam wieder."
+        },
+        {
+          "de": "geworden,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "wie der Kalk",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "des Tempels",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 33,
+          "note": "„oder“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "schneeweiss",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "so ist er nach",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Berliner Ausgabe ergänzt „so ist er nach“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "R.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Elasar,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Sohn",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "des Asarja,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "rein;",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Eleasar",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Chisma",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 43,
+          "note": "Die Berliner Ausgabe ergänzt „Wenn“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "zur Erleichterung,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 45,
+          "note": "Die Berliner Ausgabe ergänzt „wenn“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "zur Erschwerung,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "muss er",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "wie ein neuer",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "besichtigt werden;",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "R. Akiba sagt: Sei es zur Erleichterung sei es zur Erschwerung, muss er wie ein neuer besichtigt werden.",
+          "he": [],
+          "displayAt": 47,
+          "note": "Der anschließende Ausspruch R. Akibas fehlt bei Kaufmann. Der hebräische Abschnitt endet mit der Stellungnahme Chismas."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "7:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b7ccd2293966187798f58f51aad1472283a3bb965fe439dce66d04d23f08661b",
+      "germanMainTextSha256": "6ada62e23b4d5b17c9cc3794a75383ad19dce3693d0615146f3901cf198202fc"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Fleck,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "auf dem",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "nichts",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "weiter",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "am Anfang",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 5,
+          "note": "„und“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ersten",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Woche",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "zu verschliessen,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Woche",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 12,
+          "note": "„und“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nach",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der Freisprechung",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "freizusprechen.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "War er noch im Begriff,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „ihn“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "zu verschliessen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "oder ihn freizusprechen,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "und es sind",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Unreinheitszeichen",
+          "he": [
+            20,
+            21
+          ],
+          "note": "„Unreinheitszeichen“ gibt die zusammengehörige Wortfolge „סימני טומאה“ gemeinsam wieder."
+        },
+        {
+          "de": "daran",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "entstanden,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "für entschieden unrein zu erklären.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Ein Fleck,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "auf dem",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Unreinheitszeichen",
+          "he": [
+            25,
+            26
+          ],
+          "note": "„Unreinheitszeichen“ gibt die zusammengehörige Wortfolge „סימני טומאה“ gemeinsam wieder."
+        },
+        {
+          "de": "sind,",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "für entschieden unrein zu erklären.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "War er noch im Begriff,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ihn für entschieden unrein zu erklären,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Unreinheitszeichen",
+          "he": [
+            32,
+            33
+          ],
+          "note": "„Unreinheitszeichen“ gibt die zusammengehörige Wortfolge „סימני טומאה“ gemeinsam wieder."
+        },
+        {
+          "de": "sind",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "geschwunden,",
+          "he": [
+            30,
+            31
+          ],
+          "note": "„geschwunden,“ gibt die zusammengehörige Wortfolge „והלכו להם“ gemeinsam wieder."
+        },
+        {
+          "de": "so ist er",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Berliner Ausgabe ergänzt „so ist er“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "am Anfang",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 35,
+          "note": "„und“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ersten",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Woche",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "zu verschliessen,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Woche",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 42,
+          "note": "„und“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nach",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "der Freisprechung",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "freizusprechen.",
+          "he": [
+            44
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "7:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "0b33416cd6fe72d54c83f34ea74433297f3206c3d3584bad16b0c48e5cd34f7f",
+      "germanMainTextSha256": "154af12f20576981f936a0127ff5be1fc83f4ad5537a93e3f04f8baa71103577"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Unreinheitszeichen",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„Unreinheitszeichen“ gibt die zusammengehörige Wortfolge „סימני טומאה“ gemeinsam wieder."
+        },
+        {
+          "de": "herausreisst",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "gesundes Fleisch",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "herausbrennt,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "übertritt",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ein Verbot,",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„ein Verbot,“ gibt die zusammengehörige Wortfolge „בלא תעשה“ gemeinsam wieder."
+        },
+        {
+          "de": "und",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "was",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            9
+          ],
+          "note": "Die Überleitung wird im Deutschen fragend paraphrasiert. Die Kaufmann-Transkription bietet hier וולד."
+        },
+        {
+          "de": "die Reinheitsbestimmung",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "betrifft,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            9
+          ],
+          "note": "„betrifft“ gehört zur deutschen Umschreibung der unklaren Überleitung וולד לטהרה."
+        },
+        {
+          "de": "so ist er,",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „so ist er,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "wenn es geschehen ist,",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „wenn es geschehen ist,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "bevor",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„bevor“ gibt die zusammengehörige Wortfolge „עד שלא“ gemeinsam wieder."
+        },
+        {
+          "de": "er",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "zum",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Priester",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "gekommen ist,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "nachdem",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "er für entschieden unrein erklärt worden ist,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Es sagte",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Akiba:",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Ich habe",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "den Rabban",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Gamliel",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Josua",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "gefragt,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "als sie",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "nach",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Narwad",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            31
+          ],
+          "note": "„Narwad“ bezeichnet das Reiseziel. Kaufmann hat מדבת (Medebat)."
+        },
+        {
+          "de": "gingen,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "während",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "des Verschlusses",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "darauf",
+          "he": [],
+          "displayAt": 36,
+          "note": "Die Berliner Ausgabe ergänzt „darauf“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sagten sie",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "zu mir:",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Das",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Berliner Ausgabe ergänzt „Das“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "haben wir",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "gehört,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "wir haben gehört,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "dass,",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Berliner Ausgabe ergänzt „dass,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "bevor",
+          "he": [
+            42,
+            43
+          ],
+          "note": "„bevor“ gibt die zusammengehörige Wortfolge „עד שלא“ gemeinsam wieder."
+        },
+        {
+          "de": "er",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "zum",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Priester",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "gekommen ist,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "er",
+          "he": [],
+          "displayAt": 47,
+          "note": "Die Berliner Ausgabe ergänzt „er“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "rein",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 47,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "nachdem",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "er für entschieden unrein erklärt worden ist,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "dagegen",
+          "he": [],
+          "displayAt": 50,
+          "note": "„dagegen“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "Darauf",
+          "he": [],
+          "displayAt": 51,
+          "note": "Die Berliner Ausgabe ergänzt „Darauf“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "habe ich angefangen,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ihnen",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "Beweisgründe",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "vor zubringen:",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "Es ist also",
+          "he": [],
+          "displayAt": 55,
+          "note": "Die Berliner Ausgabe ergänzt „Es ist also“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "einerlei,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "ob",
+          "he": [],
+          "displayAt": 56,
+          "note": "Die Berliner Ausgabe ergänzt „ob“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "er",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "vor",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "dem Priester",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "steht,",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "und einerlei,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "ob es",
+          "he": [],
+          "displayAt": 60,
+          "note": "Die Berliner Ausgabe ergänzt „ob es“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "während",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "seines Verschlusses",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 61,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "er ist",
+          "he": [],
+          "displayAt": 62,
+          "note": "Die Berliner Ausgabe ergänzt „er ist“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "dass ihn",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "der Priester",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "für unrein erklärt hat.",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "Von wann an",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [],
+          "displayAt": 68,
+          "note": "Die Berliner Ausgabe ergänzt „wieder“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "rein",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "R.",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "an ihm",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "anderer",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "Aussatzschaden",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "entstanden",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "und er",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "von diesem",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "rein geworden ist;",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "Erst",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "wenn er",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "am ganzen Körper",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "ausgebrochen",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "der Fleck",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "kleiner",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "als eine Bohnengraupe",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "geworden ist.",
+          "he": [
+            85
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            84
+          ],
+          "reason": "Das zweite עד wird im deutschen Alternativsatz nach „oder“ nicht wiederholt."
+        },
+        {
+          "he": [
+            4
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        },
+        {
+          "he": [
+            24
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "7:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d0d32b5a35c033bd2ed6c5a52cec7928ad1b73b52f56faaf3ef5a245b7fe998b",
+      "germanMainTextSha256": "673a45f47402301aecd66d42bde18fa5b0abe1f7aff1d93a7d33c271f429d872"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "einen Fleck",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "an sich",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "hatte,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und er ist herausgeschnitten worden,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "hat er ihn",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "mit Absicht",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "herausgeschnitten,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 10,
+          "note": "„So“ nimmt die vorangestellte Fallbedingung auf und führt im Deutschen zum Ausspruch des genannten Lehrers."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Elieser,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "[wird er erst rein],",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „[wird er erst rein],“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "anderer",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Aussatzschaden",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "an ihm",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "entsteht",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und er",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "von diesem",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "rein wird;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Erst",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "wenn er",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "am ganzen Körper",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ausgebrochen ist.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Ist er",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "oben auf",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "der Vorhaut,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "darf die Beschneidung vorgenommen werden",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

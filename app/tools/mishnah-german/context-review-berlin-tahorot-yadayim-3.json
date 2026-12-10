@@ -1,0 +1,2523 @@
+[
+  {
+    "title": "Mishnah Yadayim",
+    "version": "hoffmann",
+    "ref": "3:1",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "5198b2d9540e7a711775c789eecf4856b0604db9d488be9bb16a7428877bcb5b",
+      "germanMainTextSha256": "1c0b7329e2ea428affa0dcf9ded6850f7b999daeb8a9b956b0627eacf120c2b7"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "6780f985ada43d60992f33c70645ced7e50dc71e86f5c6f5f48b2ed22c56115a",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "seine Hände",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "in das",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "mit Aussatz behaftete",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Haus",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "hinein hält,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "so sind",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "seine Hände",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "(unrein)",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "ersten Grades.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Das sind",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte des",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Akiba.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Aber die Weisen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "zweiten Grades.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Jeder,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "die Kleider",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "im Augenblick",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "seiner Berührung",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "verunreinigt,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "die Hände,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "dass sie",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "(unrein)",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "ersten Grades",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "werden.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Das sind",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte des",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Akiba.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Aber die Weisen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "zweiten Grades.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Sie sagten",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "zu R.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Akiba:",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Wo",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "finden wir",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "irgendwo,",
+          "he": [
+            37,
+            38
+          ],
+          "note": "בכל מקום („an irgendeinem Ort“) wird zum Adverb."
+        },
+        {
+          "de": "dass die Hände",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ersten Grades werden?",
+          "he": [],
+          "displayAt": 36,
+          "note": "Nach שהידים fehlen bei Kaufmann das Prädikat und der erste Grad, die der deutsche Text nennt."
+        },
+        {
+          "de": "Er antwortete",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ihnen:",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Wie",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ist es möglich,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "dass sie",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "ersten Grades",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "werden,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ohne dass",
+          "he": [
+            47,
+            48,
+            49
+          ],
+          "note": "אלא אם כן („es sei denn, dass“) ist als eine Einschränkung wiedergegeben."
+        },
+        {
+          "de": "sein Körper",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "unrein wird,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "außer",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "in diesem Falle",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "Die Speisen",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "und Geräte,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "durch Flüssigkeiten",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "verunreinigt wurden,",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "die Hände,",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "dass sie",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "(unrein)",
+          "he": [],
+          "displayAt": 62,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "zweiten Grades",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "werden.",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "Das sind",
+          "he": [],
+          "displayAt": 63,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte des",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "Josua.",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "Aber die Weisen",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "Was",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "durch einen",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "Unreinheiterzeuger",
+          "he": [
+            70,
+            71
+          ],
+          "note": "אב הטומאה wird zum deutschen Fachwort."
+        },
+        {
+          "de": "verunreinigt wurde,",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "die Hände,",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "(was)",
+          "he": [],
+          "displayAt": 75,
+          "note": "Das deutsche Pronomen nimmt den im Hebräischen vorausgesetzten Satzteil wieder auf."
+        },
+        {
+          "de": "durch erzeugte",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "Unreinheit,",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "die Hände",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "nicht.",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "Simon ben",
+          "he": [],
+          "displayAt": 82,
+          "note": "Die Berliner Zuschreibung ergänzt Simon als Sohn Gamliels. Kaufmann nennt Rabban Gamliel allein."
+        },
+        {
+          "de": "Gamliel",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "sagte:",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "Es kam",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "einmal",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "eine Frau",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "zu",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "meinem Vater",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "und sagte",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "ihm:",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "„Meine Hände",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "gerieten",
+          "he": [
+            92
+          ]
+        },
+        {
+          "de": "in den Luftraum",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "irdenen",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "Gefäßes",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "“.",
+          "he": []
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 97,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "sagte er",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "ihr:",
+          "he": [
+            98
+          ]
+        },
+        {
+          "de": "Meine Tochter:",
+          "he": [],
+          "displayAt": 98,
+          "note": "Die Anrede steht allein in der Berliner Fassung."
+        },
+        {
+          "de": "„Und woher",
+          "he": [
+            99
+          ]
+        },
+        {
+          "de": "rührte",
+          "he": [
+            100
+          ]
+        },
+        {
+          "de": "seine Unreinheit",
+          "he": [
+            101
+          ]
+        },
+        {
+          "de": "her?“",
+          "he": [
+            100
+          ]
+        },
+        {
+          "de": "Ich habe",
+          "he": [
+            103
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            102
+          ]
+        },
+        {
+          "de": "gehört,",
+          "he": [
+            103
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            104
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            105
+          ]
+        },
+        {
+          "de": "ihm",
+          "he": [
+            106
+          ]
+        },
+        {
+          "de": "geantwortet hat.",
+          "he": [
+            105
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 107,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "sagten",
+          "he": [
+            107
+          ]
+        },
+        {
+          "de": "die Weisen:",
+          "he": [
+            108
+          ]
+        },
+        {
+          "de": "Es",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "ist klar:",
+          "he": [
+            109
+          ]
+        },
+        {
+          "de": "Was",
+          "he": [
+            112
+          ]
+        },
+        {
+          "de": "durch einen",
+          "he": [
+            113
+          ]
+        },
+        {
+          "de": "Unreinheiterzeuger",
+          "he": [
+            113,
+            114
+          ],
+          "note": "אב הטומאה steht hinter dem deutschen Fachwort."
+        },
+        {
+          "de": "verunreinigt wurde,",
+          "he": [
+            112
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            115
+          ]
+        },
+        {
+          "de": "die Hände,",
+          "he": [
+            116
+          ]
+        },
+        {
+          "de": "(was)",
+          "he": [],
+          "displayAt": 117,
+          "note": "Das deutsche Pronomen nimmt den im Hebräischen vorausgesetzten Satzteil wieder auf."
+        },
+        {
+          "de": "durch erzeugte",
+          "he": [
+            117
+          ]
+        },
+        {
+          "de": "Unreinheit,",
+          "he": [
+            118
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            120
+          ]
+        },
+        {
+          "de": "die Hände",
+          "he": [
+            122
+          ]
+        },
+        {
+          "de": "nicht.",
+          "he": [
+            119
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            11,
+            28
+          ],
+          "reason": "Die wiederaufgenommenen Wörter („seine Hände“, „zu werden“) stehen in den beiden deutschen Kurzantworten nicht."
+        },
+        {
+          "he": [
+            19,
+            59,
+            68,
+            73,
+            79,
+            111,
+            121
+          ],
+          "reason": "Die Objektmarker bleiben ohne eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            31
+          ],
+          "reason": "לו („ihm“) ist neben der Anrede „zu R. Akiba“ nicht zusätzlich wiedergegeben."
+        },
+        {
+          "he": [
+            41
+          ],
+          "reason": "וכי als Einleitung der rhetorischen Frage bleibt unausgedrückt."
+        },
+        {
+          "he": [
+            87
+          ],
+          "reason": "שבאה „die kam“ ist in der deutschen Erzählung nur einmal im Eröffnungsverb vertreten."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Yadayim",
+    "version": "hoffmann",
+    "ref": "3:2",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "9ad2e0af9563604894427aad58ce5c84a09d8d029a4085abe6f46f3736f3a647",
+      "germanMainTextSha256": "460d21e395e263dc72636923772294ebb72e6dee1592c81aac546fc6e0766781"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "6780f985ada43d60992f33c70645ced7e50dc71e86f5c6f5f48b2ed22c56115a",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alles,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "die Priesterhebe",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "untauglich macht,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "die Hände,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "(unrein)",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "zweiten Grades",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "zu sein.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Eine Hand",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "die andere.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Das sind",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte des",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Josua.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Aber die Weisen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "(Unreines)",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "zweiten Grades",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "macht",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "(unrein)",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "zweiten Grades.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "sagte er",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "zu ihnen:",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Heilige",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Schriften",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "doch",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "(unrein)",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "zweiten Grades",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und verunreinigen",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "die Hände.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "antworteten sie",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ihm:",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Man kann",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "keinen",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Schluss",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "auf Worte",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "der Thora",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "von Worten",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "der Schriftgelehrten",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ziehen",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "und nicht",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "auf Worte",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "der Schriftgelehrten",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "von Worten",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "der Thora",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "und nicht",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "auf Worte",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "der Schriftgelehrten",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "von Worten",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "der Schriftgelehrten.",
+          "he": [
+            48
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2,
+            5,
+            11,
+            29
+          ],
+          "reason": "את kennzeichnet das jeweilige Objekt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Yadayim",
+    "version": "hoffmann",
+    "ref": "3:3",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "4229c958a29d918c5577a327c2b3ce0a8d9db79b26bbe6bc3fe5e282ba8005dc",
+      "germanMainTextSha256": "a52625a4d30bbea4fdd0a7eb9118b1fb71744502084de1de30f41e1bdf2a1a9b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "6780f985ada43d60992f33c70645ced7e50dc71e86f5c6f5f48b2ed22c56115a",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Riemen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "von Tefillin",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "den Tefillin",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "die Hände.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Riemen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "von Tefillin",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "nicht.",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5
+          ],
+          "reason": "את markiert das Objekt."
+        },
+        {
+          "he": [
+            14
+          ],
+          "reason": "„die Hände“ wird im zweiten deutschen Satz nicht wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Yadayim",
+    "version": "hoffmann",
+    "ref": "3:4",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "64f127d70728f63b95c591d1c75d91614cda104dee2b7f7ab6fb402046adaa89",
+      "germanMainTextSha256": "33a2b54bc373a22d3e35293693e10a81a766b5ae821959d03a8a4e3d5ddea4db"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "6780f985ada43d60992f33c70645ced7e50dc71e86f5c6f5f48b2ed22c56115a",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Der Rand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "am Buch,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "oben",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "unten,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "am Anfang",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und am Ende",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die Hände.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "(Der Rand)",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "erst,",
+          "he": [
+            14,
+            18
+          ],
+          "note": "Die Negation plus עד nennt den Zeitpunkt, bis zu dem keine Verunreinigung eintritt."
+        },
+        {
+          "de": "wenn man",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "den Rollstock",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "anbringt.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8,
+            16
+          ],
+          "reason": "את markiert das Objekt."
+        },
+        {
+          "he": [
+            17
+          ],
+          "reason": "Die Hände werden im Deutschen nach „am Ende“ nicht erneut genannt."
+        },
+        {
+          "he": [
+            20
+          ],
+          "reason": "לו („für ihn“) wird beim Anbringen des Rollstocks mitverstanden."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Yadayim",
+    "version": "hoffmann",
+    "ref": "3:5",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "215edead2e7a9f8506dc57be80306299bd6013525b1781cc26d999f82d523467",
+      "germanMainTextSha256": "029d6904ccf96298e3cdbb4c58d156c692f91e76cc119ab27cc1846713966f13"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "6780f985ada43d60992f33c70645ced7e50dc71e86f5c6f5f48b2ed22c56115a",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Buch,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "(dessen Schrift)",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Ausgabe präzisiert, was ausgelöscht ist."
+        },
+        {
+          "de": "verlöscht ist,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "es sind aber",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "85",
+          "he": [
+            4,
+            5
+          ],
+          "note": "שמונים וחמשה ist im Deutschen eine Ziffernfolge."
+        },
+        {
+          "de": "Buchstaben",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "übrig geblieben,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "(so viel)",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "wie der Abschnitt",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ויהי",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "בנסוע",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "הארון,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "die Hände.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Eine Buchrolle,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "in der",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "85",
+          "he": [
+            17,
+            18
+          ],
+          "note": "שמונים וחמשה wird als eine Zahl gedruckt."
+        },
+        {
+          "de": "Buchstaben",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "geschrieben sind,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "(so viel)",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "wie der Abschnitt",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ויהי",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "בנסוע",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "הארון,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "die Hände.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Alle",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "heiligen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Schriften",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "die Hände.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Das Hohelied",
+          "he": [
+            33,
+            34
+          ],
+          "note": "שיר השירים wird als deutscher Buchtitel in einem Wort wiedergegeben."
+        },
+        {
+          "de": "und Kohelet",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "die Hände.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Das Hohelied",
+          "he": [
+            42,
+            43
+          ],
+          "note": "שיר השירים wird als deutscher Buchtitel in einem Wort wiedergegeben."
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "die Hände,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "aber bezüglich Kohelet’s",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "ein Streit.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "Kohelet",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "die Hände",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "aber bezüglich",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "des Hohenliedes",
+          "he": [
+            57,
+            58
+          ],
+          "note": "Das deutsche Wort gibt שיר השירים wieder."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 59,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "ein Streit.",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "Kohelet",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "gehört",
+          "he": [],
+          "displayAt": 64,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "zu den erleichternden Erscheinungen",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "der Bet",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "Schammai",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "und den erschwerenden",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "der Bet",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "Hillel.",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "Es sagte",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "ben",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "Asai:",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "Ich",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "habe eine Überlieferung",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "72",
+          "he": [
+            78,
+            79
+          ],
+          "note": "שבעים ושנים ist im Druck eine Zahl."
+        },
+        {
+          "de": "Ältesten",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "vom Tage,",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "da man",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "Elasar",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "ben",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "Asarja",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "(zum Vorsitzenden) der Akademie",
+          "he": [],
+          "displayAt": 82,
+          "note": "Die Ausgabe erläutert das Amt, das bei Kaufmann nur durch „einsetzte“ angedeutet ist."
+        },
+        {
+          "de": "einsetzte,",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "das Hohelied",
+          "he": [
+            88,
+            89
+          ],
+          "note": "שיר השירים ist ein einwortiger deutscher Titel."
+        },
+        {
+          "de": "und Kohelet",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "die Hände",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "(und dass)",
+          "he": [],
+          "displayAt": 94,
+          "note": "Die deutsche Ausgabe schließt Akibas Aussage als Teil der Überlieferung an."
+        },
+        {
+          "de": "R.",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "sagte:",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "„Gott bewahre",
+          "he": [
+            97,
+            98
+          ],
+          "note": "חס ושלום ist ein idiomatischer Ausruf der Abwehr."
+        },
+        {
+          "de": "!",
+          "he": []
+        },
+        {
+          "de": "Niemand",
+          "he": [
+            99,
+            101
+          ],
+          "note": "לא … אדן wird als ein negatives Indefinitpronomen übersetzt."
+        },
+        {
+          "de": "in Israel",
+          "he": [
+            102
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            100
+          ]
+        },
+        {
+          "de": "über",
+          "he": [
+            103
+          ]
+        },
+        {
+          "de": "das Hohelied",
+          "he": [
+            104,
+            105
+          ],
+          "note": "Ein deutscher Titel für שיר השירים."
+        },
+        {
+          "de": "gestritten,",
+          "he": [
+            100
+          ]
+        },
+        {
+          "de": "dass es",
+          "he": [
+            106
+          ]
+        },
+        {
+          "de": "etwa",
+          "he": [],
+          "displayAt": 106,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "die Hände",
+          "he": [
+            109
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            106
+          ]
+        },
+        {
+          "de": "verunreinige,",
+          "he": [
+            107
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            111
+          ]
+        },
+        {
+          "de": "ganze",
+          "he": [
+            112
+          ]
+        },
+        {
+          "de": "Welt",
+          "he": [
+            111
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 113,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "des Tages",
+          "he": [
+            114
+          ]
+        },
+        {
+          "de": "würdig,",
+          "he": [
+            113
+          ]
+        },
+        {
+          "de": "an dem",
+          "he": [
+            115
+          ]
+        },
+        {
+          "de": "das Hohelied",
+          "he": [
+            116,
+            117
+          ],
+          "note": "Ein deutscher Titel für שיר השירים."
+        },
+        {
+          "de": "Israel",
+          "he": [
+            118
+          ]
+        },
+        {
+          "de": "gegeben wurde;",
+          "he": [
+            115
+          ]
+        },
+        {
+          "de": "denn alle",
+          "he": [
+            119
+          ]
+        },
+        {
+          "de": "Hagiographen",
+          "he": [
+            120
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 121,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "heilig,",
+          "he": [
+            121
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            122
+          ]
+        },
+        {
+          "de": "das Hohelied",
+          "he": [
+            122,
+            123
+          ],
+          "note": "Ein deutscher Titel für שיר השירים."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 124,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "hochheilig“.",
+          "he": [
+            124,
+            125
+          ],
+          "note": "Der Superlativ קודש קדשים ist im Deutschen ein Adjektiv."
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            126
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            127
+          ]
+        },
+        {
+          "de": "also",
+          "he": [],
+          "displayAt": 126,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "stritten,",
+          "he": [
+            127
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 129,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "stritten sie",
+          "he": [
+            129
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            128
+          ],
+          "note": "Kaufmann hat לא נחלקו על קהלת („sie stritten nicht über Kohelet“), ohne אלא; Berlin beschränkt den Streit auf Kohelet."
+        },
+        {
+          "de": "über",
+          "he": [
+            130
+          ]
+        },
+        {
+          "de": "Kohelet.",
+          "he": [
+            131
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 132,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "sagte",
+          "he": [
+            132
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [],
+          "displayAt": 133,
+          "note": "Dem Namen Jochanan geht bei Kaufmann kein Titel voraus."
+        },
+        {
+          "de": "Jochanan,",
+          "he": [
+            133
+          ]
+        },
+        {
+          "de": "Sohn",
+          "he": [
+            134
+          ]
+        },
+        {
+          "de": "Josuas",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            135
+          ],
+          "note": "Kaufmann hat שמוע, Schamua, gegenüber Josua."
+        },
+        {
+          "de": "des Sohnes",
+          "he": [
+            136
+          ]
+        },
+        {
+          "de": "des Schwiegervaters",
+          "he": [
+            137
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            138
+          ]
+        },
+        {
+          "de": "Akibas:",
+          "he": [
+            139
+          ]
+        },
+        {
+          "de": "So wie",
+          "he": [
+            140
+          ]
+        },
+        {
+          "de": "Ben",
+          "he": [
+            141
+          ]
+        },
+        {
+          "de": "Asai",
+          "he": [
+            142
+          ]
+        },
+        {
+          "de": "sagt,",
+          "he": [
+            140
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            143
+          ]
+        },
+        {
+          "de": "stritten sie",
+          "he": [
+            144
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            145
+          ]
+        },
+        {
+          "de": "entschieden sie",
+          "he": [
+            146
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3
+          ],
+          "reason": "בו („in ihm“) ist nach „übrig geblieben“ nicht gesondert ausgedrückt."
+        },
+        {
+          "he": [
+            12,
+            25,
+            31,
+            37,
+            45,
+            55,
+            83,
+            92,
+            108
+          ],
+          "reason": "Die Objektmarker haben keine separate deutsche Entsprechung."
+        },
+        {
+          "he": [
+            145
+          ],
+          "reason": "Der zweite Vergleich וכן „und ebenso“ ist deutsch nur noch durch „und“ fortgeführt."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,2002 @@
+[
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e3c235c9b6422764cd8a6adc2299d78128356740b552c9caec14f2e6972efbc5",
+      "germanMainTextSha256": "9b176b7c4e1c5780c20a888a6492000b5958830303ff48209b1dc6f797bb3212"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Schammai",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Bei allen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Frauen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "genügt",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ihre Zeit",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "(um sie für unrein gelten zu lassen).",
+          "he": [],
+          "displayAt": 5,
+          "note": "„(um sie für unrein gelten zu lassen).“ ergänzt im Deutschen den Satz bei שעתן, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Hillel",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Von der",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "(vorletzten)",
+          "he": [],
+          "displayAt": 8,
+          "note": "„(vorletzten)“ ergänzt im Deutschen den Satz bei מפקידה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Untersuchung",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "bis zur",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "(letzten)",
+          "he": [],
+          "displayAt": 9,
+          "note": "„(letzten)“ ergänzt im Deutschen den Satz bei לפקידה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Untersuchung,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "wenn auch",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "für",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "viele",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Tage.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Die Weisen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Weder",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "wie die Worte",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "des einen,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "wie die",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "des anderen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "(ist die Halacha);",
+          "he": [],
+          "displayAt": 15,
+          "note": "„(ist die Halacha);“ ergänzt im Deutschen den Satz bei לא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "sondern",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "(rückwärts gerechnete)",
+          "he": [],
+          "displayAt": 22,
+          "note": "„(rückwärts gerechnete)“ ergänzt im Deutschen den Satz bei מעת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Zeitraum von 24 Stunden",
+          "he": [
+            22,
+            23
+          ],
+          "note": "„Zeitraum von 24 Stunden“ gibt מעת לעת als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "verringert",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "(die Annahme der Unreinheit)",
+          "he": [],
+          "displayAt": 24,
+          "note": "„(die Annahme der Unreinheit)“ ergänzt im Deutschen den Satz bei ממעטת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "neben",
+          "he": [
+            25,
+            26
+          ],
+          "note": "„neben“ gibt על יד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "(der Zeit)",
+          "he": [],
+          "displayAt": 27,
+          "note": "„(der Zeit)“ ergänzt im Deutschen den Satz bei מפקידה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "von der",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "(vorletzten)",
+          "he": [],
+          "displayAt": 27,
+          "note": "„(vorletzten)“ ergänzt im Deutschen den Satz bei מפקידה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Untersuchung",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "bis zur",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "(letzten",
+          "he": [],
+          "displayAt": 28,
+          "note": "„(letzten“ ergänzt im Deutschen den Satz bei לפקידה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": ")",
+          "he": []
+        },
+        {
+          "de": "und",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "die Zeit",
+          "he": [],
+          "displayAt": 29,
+          "note": "„die Zeit“ ergänzt im Deutschen den Satz bei ומפקידה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "von Untersuchung",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "bis Untersuchung",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "verringert",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "neben",
+          "he": [
+            32,
+            33
+          ],
+          "note": "„neben“ gibt על יד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "dem Zeitraum von 24 Stunden",
+          "he": [
+            34,
+            35
+          ],
+          "note": "„dem Zeitraum von 24 Stunden“ gibt מעת לעת als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Bei jeder",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Frau,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ihre",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "regelmäßige Periode",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "hat,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "genügt",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ihre Zeit.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Bei der Frau, die den ehelichen Verkehr",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "unter Anwendung von",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "(Untersuchungs)",
+          "he": [],
+          "displayAt": 44,
+          "note": "„(Untersuchungs)“ ergänzt im Deutschen den Satz bei בעידים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Tüchern",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "pflegt,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "diese",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "(Anwendung)",
+          "he": [],
+          "displayAt": 46,
+          "note": "„(Anwendung)“ ergänzt im Deutschen den Satz bei זו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "wie eine Untersuchung,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "so dass sie",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "neben",
+          "he": [
+            49,
+            50
+          ],
+          "note": "„neben“ gibt על יד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "dem Zeitraum von 24 Stunden",
+          "he": [
+            51,
+            52
+          ],
+          "note": "„dem Zeitraum von 24 Stunden“ gibt מעת לעת als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "verringert",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "neben",
+          "he": [
+            53,
+            54
+          ],
+          "note": "„neben“ gibt ועל יד als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "(der Zeit)",
+          "he": [],
+          "displayAt": 55,
+          "note": "„(der Zeit)“ ergänzt im Deutschen den Satz bei מפקידה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "von Untersuchung",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "bis Untersuchung.",
+          "he": [
+            56
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d148de499838e92168ecbd40fdf26b8fe6c86c4a3f412fb92f22d21e8875535b",
+      "germanMainTextSha256": "9707cd02d3efc2338d4d37254eb855094dbe50603425a6c07fa6d9918f7043fb"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wie ist zu verstehen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "„es genügt",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ihre Zeit“?",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Saß",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "auf einem Bette",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und hantierte",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "mit reinen Gegenständen,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "trennte sich",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und nahm",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "(danach Blut)",
+          "he": [],
+          "displayAt": 9,
+          "note": "„(danach Blut)“ ergänzt im Deutschen den Satz bei וראת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "wahr,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 10,
+          "note": "„Dann“ verdeutlicht die Abfolge. Das Deutsche ergänzt den Übergang vor dem zugehörigen Satzteil."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 11,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei טמאה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "sie",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "aber alles",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "(andere)",
+          "he": [],
+          "displayAt": 12,
+          "note": "„(andere)“ ergänzt im Deutschen den Satz bei וכולם, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 13,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei טהורות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Obwohl",
+          "he": [
+            14,
+            15,
+            16
+          ],
+          "note": "„Obwohl“ gibt אפ על פי als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "die (Weisen)",
+          "he": [],
+          "displayAt": 17,
+          "note": "„die (Weisen)“ ergänzt im Deutschen den Satz bei שאמרו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "sagten:",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "„Sie verunreinigt",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "rückwirkend",
+          "he": [],
+          "displayAt": 19,
+          "note": "„rückwirkend“ ergänzt im Deutschen den Satz bei מעת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für den Zeitraum von 24 Stunden“,",
+          "he": [
+            19,
+            20
+          ],
+          "note": "„für den Zeitraum von 24 Stunden“,“ gibt מעת לעת als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 22,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "zählt",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "doch",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "erst",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "von der Zeit,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "da sie wahrgenommen hat.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "036f227c7e167edaef9c28d2583bc12abd51fe357af206e2d73077e88bea2829",
+      "germanMainTextSha256": "2e0d0c8e680c24139ac5a34b060c41fc3a2b63a933dacb1d7e3c6fc4dd7dfb5f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "R.",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Für",
+          "he": [],
+          "displayAt": 3,
+          "note": "„Für“ ergänzt im Deutschen den Satz bei ארבע, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "4",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Frauen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "genügt",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ihre Zeit:",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Die Jugendliche,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die Schwangere,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "die Stillende",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und Matrone.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 11,
+          "note": "„Da“ ergänzt im Deutschen den Satz bei אמ', ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "sagte",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Josua:",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Ich habe es",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            14,
+            16
+          ],
+          "note": "„nur“ gibt לא אלא als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "hinsichtlich der Jungfrau",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "gehört.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Aber",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "die Halacha",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 19,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei הלכה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "wie",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "a584081ea9a8facf52ac4b7e6c695f99e23770aed071cc58c118b45a8996094c",
+      "germanMainTextSha256": "c2870fa71d6bad249b777ae9ddbc578e1daa0d30dd044925b66de391cd0cf93b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Was",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "„Jugendliche“",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "Eine jede,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "die,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "so lange sie lebt,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 4,
+          "note": "„noch“ ergänzt im Deutschen den Satz bei שלא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "keine",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Blutung",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "wahrgenommen hat,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "auch wenn",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„auch wenn“ gibt אפעל פי als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "sie verheiratet ist.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "„Schwanger“",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "(heißt) sie,",
+          "he": [],
+          "displayAt": 11,
+          "note": "„(heißt) sie,“ ergänzt im Deutschen den Satz bei מעוברת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ihr Kind",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "(schon)",
+          "he": [],
+          "displayAt": 12,
+          "note": "„(schon)“ ergänzt im Deutschen den Satz bei משיוודע, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "bemerkt werden kann,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "„Stillende“,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "bis sie",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            15
+          ],
+          "note": "Der hebräische Beginn משתגמול bezeichnet die Zeit ab dem Entwöhnen. Das deutsche „bis“ formuliert die Grenze aus der Perspektive des Stillstatus."
+        },
+        {
+          "de": "ihr Kind",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "entwöhnt.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Gab sie",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ihr Kind",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "einer Amme,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 21,
+          "note": "„oder“ ergänzt im Deutschen den Satz bei גמלתו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "hatte sie es entwöhnt,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ist es gestorben,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 26,
+          "note": "„da“ ergänzt im Deutschen den Satz bei אומ', ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Meir:",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "sie verunreinigt",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "(rückwirkend)",
+          "he": [],
+          "displayAt": 28,
+          "note": "„(rückwirkend)“ ergänzt im Deutschen den Satz bei מעת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "24 Stunden.",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„24 Stunden.“ gibt מעת לעת als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Aber die Weisen",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Es genügt ihr",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ihre Zeit.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            16
+          ],
+          "reason": "את wird im deutschen Kasus markiert."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "9e425b1d54fa87b5d36bc3c0a7ef4a5e624a6787cc59a311419eb6777cf1f4c5",
+      "germanMainTextSha256": "d0d02ef93cfa48031cee878e97980754b538ba6e10a2f6dff8626cc3233d4678"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Was",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Was“ gibt אי זו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "ist",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "eine „Matrone“",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "Eine jede,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "bei der",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "3",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Zeiträume",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "vorübergegangen sind,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "nachdem sie",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "(bereits)",
+          "he": [],
+          "displayAt": 9,
+          "note": "„(bereits)“ ergänzt im Deutschen den Satz bei סמוך, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "dem Matronenalter",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "nahe gekommen ist.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.Elasar",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            11,
+            12
+          ],
+          "note": "Der deutsche Haupttext zieht Titel und Namen zu „R.Elasar“ zusammen. Kaufmann hat ר׳ אליעז׳, die Kurzform von Elieser."
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Jeder",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Frau,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "bei der",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "3",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Zeiträume",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "vorübergegangen sind,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "genügt",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ihre Zeit,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Einer Schwangeren",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "und einer Stillenden,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "bei denen",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "3",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Zeiträume",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "vorübergegangen sind,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "genügt",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ihre Zeit.",
+          "he": [
+            32
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "1:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "135d1e81af469246a15210bfaab7e162f6ea86a82bb9608620881bc9e3303b7a",
+      "germanMainTextSha256": "f7edb54060c46594a73278009cc4a562a87f4338f17e24b2fb8c82d245d66339"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Bei welcher",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "(Blutung)",
+          "he": [],
+          "displayAt": 0,
+          "note": "„(Blutung)“ ergänzt im Deutschen den Satz bei ובמה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "sagten sie:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "es genügt ihr",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ihre Zeit",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "Bei der",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ersten",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Wahrnehmung.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Aber",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "bei der zweiten",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "verunreinigt sie",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "(rückwirkend)",
+          "he": [],
+          "displayAt": 9,
+          "note": "„(rückwirkend)“ ergänzt im Deutschen den Satz bei מעת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "24 Stunden.",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„24 Stunden.“ gibt מעת לעת als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "die erste",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "als Folge eines äußeren Anlasses",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "wahrgenommen hatte,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 17,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "genügt ihr",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "bei der zweiten",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ihre Zeit.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "1:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "0e56fd305f427583b18efa47eab015e0e4bfb427755c075aa37feecdf303006e",
+      "germanMainTextSha256": "6bdb9489c26ddc9cc3f7259b54db734a8287cbd8ba941d609955a45d6ddd0868"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Obwohl",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Obwohl“ gibt אפעל פי als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "sie sagten:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "es genügt ihr",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ihre Zeit,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "muss sie",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "doch",
+          "he": [],
+          "displayAt": 5,
+          "note": "„doch“ ergänzt im Deutschen den Satz bei צריכה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "untersuchen,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "außer",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„außer“ gibt חוץ מן als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 10,
+          "note": "„als“ ergänzt im Deutschen den Satz bei הנידה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Menstruierende",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und wenn sie sich",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "in der Zeit",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Blutreinheit",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„Blutreinheit“ gibt דם טהור als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "befindet,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "muss doch",
+          "he": [],
+          "displayAt": 15,
+          "note": "„muss doch“ ergänzt im Deutschen den Satz bei והמשמשת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "den ehelichen Verkehr",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "unter Anwendung von (Untersuchungs)tüchern",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "pflegen,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "außer,",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„außer,“ gibt חוץ מן als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "wenn sie sich",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "in der Zeit",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Blutreinheit",
+          "he": [
+            21,
+            22
+          ],
+          "note": "„Blutreinheit“ gibt דם טהור als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "befindet,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "(außer)",
+          "he": [],
+          "displayAt": 23,
+          "note": "„(außer)“ ergänzt im Deutschen den Satz bei ובתולה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "der jungen Frau,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "deren Blut",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "rein ist.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Und",
+          "he": [],
+          "displayAt": 26,
+          "note": "„Und“ ergänzt im Deutschen den Satz bei פעמים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "zweimal",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "muss",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "sich untersuchen:",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "am Morgen",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "und in",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "der Abenddämmerung,",
+          "he": [
+            32,
+            33
+          ],
+          "note": "„der Abenddämmerung,“ gibt ובין השמשות als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "und",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "(außerdem),",
+          "he": [],
+          "displayAt": 34,
+          "note": "„(außerdem),“ ergänzt im Deutschen den Satz bei ובשעה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "bevor",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "den ehelichen Verkehr pflegen",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "will.",
+          "he": [],
+          "displayAt": 36,
+          "note": "„will.“ ergänzt im Deutschen den Satz bei עוברת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Darüber hinaus",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "die Priesterfrauen,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "von der Priesterhebe",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "genießen.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "nachdem",
+          "he": [
+            51,
+            52
+          ],
+          "note": "„nachdem“ gibt בשעת עבירתן als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "sie",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "von der Priesterhebe",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "gegessen haben.",
+          "he": [
+            53
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6,
+            29
+          ],
+          "reason": "Das Hilfsverb להיות bei „sich untersuchen (müssen)“ hat in der deutschen Konstruktion kein eigenes Gegenstück."
+        },
+        {
+          "he": [
+            38,
+            39
+          ],
+          "reason": "Die Wendung לשמש את ביתה („ihrem Hause dienen“) ist als ehelicher Verkehr gedeutet. Objektmarker und „ihr Haus“ werden nicht ausdrücklich wiedergegeben."
+        }
+      ]
+    }
+  }
+]

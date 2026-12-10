@@ -1,0 +1,3032 @@
+[
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "7:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f3ab1eaaa0ad179812cdbca47e3e5b2c69e7f9941e1016dca35bf52db779552d",
+      "germanMainTextSha256": "4253001e478f55552bc0110bc96b6a5dec2df79af91a552ae0ec15b6d4732644"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 1,
+          "note": "„Wenn“ ergänzt im Deutschen den Satz bei שהניח, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "ein Topfhändler",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "seine Töpfe",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "stehen gelassen hat",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und hinuntergegangen ist,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "um zu trinken,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 7,
+          "note": "„sind“ ergänzt im Deutschen den Satz bei טהורות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die innen stehenden",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die aussen stehenden",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Darauf",
+          "he": [],
+          "displayAt": 10,
+          "note": "„Darauf“ ergänzt im Deutschen den Satz bei אמ', ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Jose:",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Wobei",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "dieses",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "gesagt?",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Wenn sie einzeln dastehen.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Sind sie",
+          "he": [],
+          "displayAt": 18,
+          "note": "„Sind sie“ ergänzt im Deutschen den Satz bei באגודות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "dagegen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "zusammengebunden,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "sind sie",
+          "he": [],
+          "displayAt": 20,
+          "note": "„sind sie“ ergänzt im Deutschen den Satz bei טהור, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "alle",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Wenn jemand",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "seinen Schlüssel",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "einem Am-ha-Arez",
+          "he": [
+            23,
+            24
+          ],
+          "note": "„einem Am-ha-Arez“ gibt לעם הארץ als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "übergibt,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 26,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei טהור, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "das Haus",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "er hat",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ihm",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "die Aufbewahrung",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "des Schlüssels",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "übertragen.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "את steht als Akkusativmarkierung ohne Einzelwort."
+        },
+        {
+          "he": [
+            27
+          ],
+          "reason": "Die Verneinung in שלא … אלא wird durch das einschränkende „nur“ wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "7:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "c514e261cbb06b89d1584c035a3724cba1e873d3cbbf90d4a111997cf8f5117b",
+      "germanMainTextSha256": "cc27774bbadc5340168a0ad4edce86c5cfbb0b84a68a971f0e6bc86a6c8d222f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "einen Am-ha-Arez",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„einen Am-ha-Arez“ gibt עם הארץ als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "in",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "seinem Hause",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "wachend",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "zurücklässt",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und ihn",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "wachend",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "wieder antrifft,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "schlafend",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "zurücklässt",
+          "he": [],
+          "displayAt": 8,
+          "note": "„zurücklässt“ ergänzt im Deutschen den Satz bei ישן, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "und",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "schlafend",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "wieder antrifft,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "wachend",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "zurücklässt",
+          "he": [],
+          "displayAt": 11,
+          "note": "„zurücklässt“ ergänzt im Deutschen den Satz bei ער, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "und",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "schlafend",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "wiederantrifft,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist das Haus",
+          "he": [],
+          "displayAt": 14,
+          "note": "„ist das Haus“ ergänzt im Deutschen den Satz bei טהור, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "schlafend",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "zurücklässt",
+          "he": [],
+          "displayAt": 15,
+          "note": "„zurücklässt“ ergänzt im Deutschen den Satz bei ישן, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "und",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "wachend",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "wieder antrifft,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 19,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "das Haus",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "das sind",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte des",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Meïr;",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Es ist",
+          "he": [],
+          "displayAt": 26,
+          "note": "„Es ist“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "nur",
+          "he": [
+            25,
+            27
+          ],
+          "note": "„nur“ gibt אין אלא als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "so",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "weit",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [],
+          "displayAt": 32,
+          "note": "„mit“ ergänzt im Deutschen den Satz bei לפשוט, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "seiner",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ausgestreckten",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Hand",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "berühren",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "konnte.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            33
+          ],
+          "reason": "את steht ohne gesonderte Entsprechung beim direkten Objekt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "7:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "64ab55d23838f055f7a996bd5eacf77e6919471891bb02ff0b62c592e86c3b46",
+      "germanMainTextSha256": "0b2ba186fcada63be10567b14eb7e88a276afe1c3c23c713ad6e477b460cd8ef"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Handwerker",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "seinem Hause",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "zurücklässt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 5,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "das Haus",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "das sind",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte des",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Meïr;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Es ist",
+          "he": [],
+          "displayAt": 12,
+          "note": "„Es ist“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "nur",
+          "he": [
+            11,
+            13
+          ],
+          "note": "„nur“ gibt אין אלא als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "so",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "weit",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [],
+          "displayAt": 19,
+          "note": "„mit“ ergänzt im Deutschen den Satz bei לפשוט, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "ihrer",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ausgestreckten",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Hand",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "berühren",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "konnten.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            14,
+            20
+          ],
+          "reason": "□ zeigt eine offene Schriftstelle."
+        },
+        {
+          "he": [
+            21
+          ],
+          "reason": "את wird im deutschen Kasus ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "7:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "19ec4de46b0c48b24a7a8e46744d6cccfe5e2704c5753452011e16f79ca3d982",
+      "germanMainTextSha256": "7c29724581ade69b7bf2094d7583599c7bba2ed293a925985f3a630f26320beb"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 2,
+          "note": "„Wenn“ ergänzt im Deutschen den Satz bei שהניחה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die Frau",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "eines Chaber",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "eine Frau",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "eines Am-ha-Arez",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„eines Am-ha-Arez“ gibt עם הארץ als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "in",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ihrem Hause",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "mahlend",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "zurückgelassen hat",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 9,
+          "note": "„und“ ergänzt im Deutschen den Satz bei פסקה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die Mühle",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "hat stillgestanden,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 12,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "das Haus",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "die Mühle",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "stillgestanden,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 17,
+          "note": "„ist es“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Dur",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            16,
+            18
+          ],
+          "note": "Die Quelle schreibt „Dur“. Hier ist im Zusammenhang ein „nur“ als Wiedergabe der Einschränkung אין … אלא zu erwarten. Der abweichende Wortlaut ist erhalten."
+        },
+        {
+          "de": "so",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "weit",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [],
+          "displayAt": 23,
+          "note": "„mit“ ergänzt im Deutschen den Satz bei לפשוט, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "ihrer",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ausgestreckten",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Hand",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "berühren",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "kann.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Waren es",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "zwei,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 34,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "in beiden Fällen",
+          "he": [
+            29,
+            30,
+            31,
+            32
+          ],
+          "note": "„in beiden Fällen“ gibt בין כך ובין כך als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "das Haus",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "weil,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "während",
+          "he": [],
+          "displayAt": 36,
+          "note": "„während“ ergänzt im Deutschen den Satz bei טוחנת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "eine",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "mahlt,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "die andere",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "alles",
+          "he": [],
+          "displayAt": 38,
+          "note": "„alles“ ergänzt im Deutschen den Satz bei ממשמשת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "betasten",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "kann,",
+          "he": [],
+          "displayAt": 38,
+          "note": "„kann,“ ergänzt im Deutschen den Satz bei ממשמשת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "das sind",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte des",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Meïr;",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Es ist",
+          "he": [],
+          "displayAt": 45,
+          "note": "„Es ist“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "nur",
+          "he": [
+            44,
+            46
+          ],
+          "note": "„nur“ gibt אין אלא als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "soweit",
+          "he": [
+            47,
+            48
+          ],
+          "note": "„soweit“ gibt עד מקום als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "sie",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [],
+          "displayAt": 51,
+          "note": "„mit“ ergänzt im Deutschen den Satz bei לפשוט, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "ausgestreckten",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "Händen",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "berühren",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "konnten.",
+          "he": [
+            50
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            24,
+            52
+          ],
+          "reason": "את ist im deutschen Kasus ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "7:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b13bafefde83eb8c6a9bbd77caddd19aeaf04192931b126a093ad51d12e4006f",
+      "germanMainTextSha256": "a5b124ace9d85b524cb4ec7534657c62517ddac271a7a793f6ba9ed4b37c7cbd"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "einen Am-ha-Arez",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„einen Am-ha-Arez“ gibt עם הארץ als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "in",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "seinem Hause",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "zurücklässt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "um es zu bewachen,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "so sind,",
+          "he": [],
+          "displayAt": 19,
+          "note": "„so sind,“ ergänzt im Deutschen den Satz bei טמאין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die Eingehenden",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Ausgehenden",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "sehen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "kann,",
+          "he": [],
+          "displayAt": 8,
+          "note": "„kann,“ ergänzt im Deutschen den Satz bei רואה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die Speisen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und Getränke",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "offenen",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„offenen“ gibt פת וחין als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "irdenen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Gefässe",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "dagegen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "die Lager,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Sitze",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "mit einem Deckel",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "fest",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "verschlossenen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "irdenen",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Gefässe",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Sieht",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 29,
+          "note": "„aber“ ergänzt im Deutschen den Satz bei אם, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die Eingehenden",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "die Ausgehenden",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "so ist,",
+          "he": [],
+          "displayAt": 43,
+          "note": "„so ist,“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "selbst wenn",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "jener",
+          "he": [],
+          "displayAt": 39,
+          "note": "„jener“ ergänzt im Deutschen den Satz bei מובל, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "geführt werden muss",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "gefesselt ist,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "alles",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            43
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            9,
+            33,
+            36
+          ],
+          "reason": "Die wiederholten Objektzeichen את haben im Deutschen keine selbständige Entsprechung."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "Die Bedingung אם ist in der deutschen Verberststellung „sieht“ enthalten."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "7:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "cc853291f194f85f879be1203d8b0e35bb69fc5db8a4dad82efc4005f5a1f1d1",
+      "germanMainTextSha256": "c5e167fceaf3e16a6194f95c0e741490f5232054feae2767cdc849822ca588fb"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 1,
+          "note": "„Wenn“ ergänzt im Deutschen den Satz bei שניכנסו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Steuererheber",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ein Haus",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "hineingegangen sind,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 5,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "das Haus",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ein Nichtisraelite",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "in ihrer Begleitung",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "war,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "sind sie",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "wohl",
+          "he": [],
+          "displayAt": 10,
+          "note": "„wohl“ ergänzt im Deutschen den Satz bei נאמנים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "beglaubt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "zu sagen,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "wir sind",
+          "he": [],
+          "displayAt": 12,
+          "note": "„wir sind“ ergänzt im Deutschen den Satz bei ניכנסנו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "nicht",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            12
+          ],
+          "note": "Die Berliner Fassung erlaubt die Aussage „wir sind nicht hineingegangen“. In Kaufmann folgt auf נאמנים unmittelbar das positive נכנסנו („wir sind hineingegangen“). Die deutsche Verneinung gehört zur zusätzlichen Alternative."
+        },
+        {
+          "de": "hineingegangen,",
+          "he": [],
+          "displayAt": 12,
+          "note": "„hineingegangen,“ ergänzt im Deutschen den Satz bei ניכנסנו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 13,
+          "note": "„aber“ ergänzt im Deutschen den Satz bei אבל, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "sie sind",
+          "he": [],
+          "displayAt": 10,
+          "note": "„sie sind“ ergänzt im Deutschen den Satz bei נאמנים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "nicht",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            10
+          ],
+          "note": "Die deutsche Ausgabe verneint die Glaubwürdigkeit beim Eingeständnis des Eintretens. In Kaufmann lautet die anerkannte Erklärung schlicht נכנסנו אבל לא נגענו („wir traten ein, berührten aber nichts“)."
+        },
+        {
+          "de": "beglaubt zu sagen,",
+          "he": [],
+          "displayAt": 11,
+          "note": "„beglaubt zu sagen,“ ergänzt im Deutschen den Satz bei לומ', ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "wir sind hineingegangen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "haben",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "angerührt.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Sind",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Diebe",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ein Haus",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "hineingegangen,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 21,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "nur",
+          "he": [
+            20,
+            22
+          ],
+          "note": "„nur“ gibt אין אלא als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "die Stelle",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "die",
+          "he": [],
+          "displayAt": 24,
+          "note": "„die“ ergänzt im Deutschen den Satz bei רגלי, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die Diebe",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "betreten haben.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Und was",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "sie?",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Speisen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "und Getränke",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "offene",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "irdene",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Gefässe,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "dagegen",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 42,
+          "note": "„sind“ ergänzt im Deutschen den Satz bei טהורין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Lager",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "und Sitze",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "mit einem Deckel",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "fest",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "verschlossene",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "irdene",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Gefässe",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "War",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 43,
+          "note": "„aber“ ergänzt im Deutschen den Satz bei אם, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "unter ihnen",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ein Nichtisraelite",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "eine Frau,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 50,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "alles",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            50
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            44
+          ],
+          "reason": "יש ist als Existenzangabe im deutschen Bedingungssatz mit „war“ enthalten."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "7:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "82a3ac2f59fcb8e349ce0554363d17d2fec6a2a86b88ceafe8350935e9ef84bf",
+      "germanMainTextSha256": "00cbde0a8a3a01ef9f36b68716b1f4ee228de1e3b21760e7a2eab81472fda38e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "seine Kleider",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "in einer Kleidernische",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "des Badedieners",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "lässt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Elasar,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Sohn des",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Asarja,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 10,
+          "note": "„sie“ ergänzt im Deutschen den Satz bei מטהר, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für rein;",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Nur wenn",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ihm",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "den Schlüssel",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ein Siegel",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "übergeben,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ein Zeichen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "daran",
+          "he": [],
+          "displayAt": 25,
+          "note": "„daran“ ergänzt im Deutschen den Satz bei סימן, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "gemacht hat.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Wenn jemand",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "seine Geräte",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "von einem Kelter",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "zum",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "nachfolgenden",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "zurücklässt,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 34,
+          "note": "„sind“ ergänzt im Deutschen den Satz bei טהורין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "seine Geräte",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ist es bei einem Israeliten,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "nur wenn",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "er sagt:",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ich habe darauf geachtet,",
+          "he": [
+            38,
+            39
+          ],
+          "note": "„ich habe darauf geachtet,“ gibt בליבי היה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "sie",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "[vor Verunreinigung]",
+          "he": [],
+          "displayAt": 40,
+          "note": "„[vor Verunreinigung]“ ergänzt im Deutschen den Satz bei לשומרם, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "zu behüten.",
+          "he": [
+            40
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1,
+            17,
+            27
+          ],
+          "reason": "Die Objektzeichen sind nicht als deutsche Einzelwörter ausgedrückt."
+        },
+        {
+          "he": [
+            5,
+            12
+          ],
+          "reason": "□ bezeichnet eine offene Schriftstelle."
+        },
+        {
+          "he": [
+            22
+          ],
+          "reason": "Das zweite עד ist in „oder er sich … gemacht hat“ nicht ausdrücklich wiederholt."
+        },
+        {
+          "he": [
+            30
+          ],
+          "reason": "„Von einem Kelter“ drückt das Demonstrativwort זו („dieser“) nicht ausdrücklich aus."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "7:8",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e2b9970da64cd6dfcd72a5b9547587dfd132612c71e62e51a6c1eb920585afd4",
+      "germanMainTextSha256": "712cb1e98ece55ad9e71f6d8df0e4c9bc5ed6425df78c539527e8407d36ef6f8"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "rein",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "war",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "vorgenommen hat,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "[Hebe]",
+          "he": [],
+          "displayAt": 6,
+          "note": "„[Hebe]“ ergänzt im Deutschen den Satz bei מלאכל, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "nicht mehr zu essen,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [],
+          "displayAt": 9,
+          "note": "„ihn“ ergänzt im Deutschen den Satz bei מטהר, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für rein,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Unreine",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "gewohnt sind,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "von ihm",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "zurückzuhalten;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "erklären",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [],
+          "displayAt": 15,
+          "note": "„ihn“ ergänzt im Deutschen den Satz bei מטמין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für unrein.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 16,
+          "note": "„Wenn“ ergänzt im Deutschen den Satz bei היו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "seine Hände",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "rein",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "waren",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "und er",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "vorgenommen hat,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "nicht mehr",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "[Hebe]",
+          "he": [],
+          "displayAt": 22,
+          "note": "„[Hebe]“ ergänzt im Deutschen den Satz bei מלאכל, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "zu essen,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 31,
+          "note": "„sind“ ergänzt im Deutschen den Satz bei טמאות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "seine Hände",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "obwohl",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "er sagt:",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ich",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "weiss,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ich mich",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            29
+          ],
+          "note": "„Ich mich“ ersetzt als Gegenstand der Verunreinigung die Person selbst. Kaufmann hat ידיי („meine Hände“)."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "verunreinigt habe,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "weil die Hände",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "tätig zu sein pflegen.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4,
+            20
+          ],
+          "reason": "את wird vor לבו syntaktisch, ohne Einzelwort, wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "hoffmann",
+    "ref": "7:9",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "14bb9f1125fa0567e577d7adcb4e58d6a94e2cdbf48bc6b98643fb54332bde80",
+      "germanMainTextSha256": "015eb0c6e78f2a85a2c91ad51ea7226669298c9e5ace77b9497b8d9d266df0d1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "489123696bab8fd33de53824b2d343b3944ff27a74533997f38b1856d67c06c4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 1,
+          "note": "„Wenn“ ergänzt im Deutschen den Satz bei שנכנסה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "eine Frau",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "hineingegangen ist,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "einem Armen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Brot",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "herauszuholen,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "trifft ihn",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 5,
+          "note": "„dann“ ergänzt im Deutschen den Satz bei ויצאת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "an der Seite",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "von Hebe",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "stehend,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ebenso",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 13,
+          "note": "„wenn“ ergänzt im Deutschen den Satz bei שיצאת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "eine Frau",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "herauskommt",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und trifft",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ihre Nachbarin",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "die Kohlen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "einem Topf",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "mit Hebe",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "schürend,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 23,
+          "note": "„es“ ergänzt im Deutschen den Satz bei מטמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "für unrein,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "erklären",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 25,
+          "note": "„es“ ergänzt im Deutschen den Satz bei מטהרין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für rein.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Darauf",
+          "he": [],
+          "displayAt": 26,
+          "note": "„Darauf“ ergänzt im Deutschen den Satz bei אמ', ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "sagte",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Elasar,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Sohn des",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Philo:",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Warum",
+          "he": [
+            32,
+            33
+          ],
+          "note": "„Warum“ gibt מפני מה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 36,
+          "note": "„es“ ergänzt im Deutschen den Satz bei מטמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für unrein",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "und die Weisen",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "für rein?",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Weil",
+          "he": [
+            39,
+            40
+          ],
+          "note": "„Weil“ gibt אלא שהנשים als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "die Frauen",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "genusssüchtig sind,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "deshalb",
+          "he": [],
+          "displayAt": 43,
+          "note": "„deshalb“ ergänzt im Deutschen den Satz bei חשודה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "im Verdacht steht,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "dass sie",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "den Topf",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ihrer Nachbarin",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "aufdeckt,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "um zu wissen,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "kocht.",
+          "he": [
+            51
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5
+          ],
+          "reason": "Das Verb ויצאת („sie kam heraus“) wird nur als zeitliche Fortsetzung „dann“ angedeutet."
+        },
+        {
+          "he": [
+            9
+          ],
+          "reason": "Die Brote ככרות sind beim hebräischen „neben den Hebebroten“ ausdrücklich genannt. Im Deutschen steht nur „von Hebe“."
+        },
+        {
+          "he": [
+            31
+          ],
+          "reason": "Die einleitende Fragepartikel וכי wird nicht einzeln übersetzt."
+        },
+        {
+          "he": [
+            45
+          ],
+          "reason": "את ist im deutschen Kasus berücksichtigt."
+        }
+      ]
+    }
+  }
+]

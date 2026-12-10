@@ -1,0 +1,2526 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "22:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ff9ff1bec0cfffaea934c096a1f41f43e7d78d528d591509a825c827985d45d5",
+      "germanMainTextSha256": "1bd2f4c10fe9e9dcaa9250db73281bb43c9f52551fd7635d4cf1dbd885a9e607"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ein Speisetisch",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "oder ein Anrichtetisch",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "beschädigt sind",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "man sie",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "mit Marmor",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "belegt hat,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "doch",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „noch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Platz",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "daran",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "geblieben ist,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Becher",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „darauf“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "zu setzen,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „so sind sie“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Platz,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Stücke",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „darauf“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "zu legen.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "22:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8229159b36fd4a783b15950b38c06508f70df8b70bfb87608252d0a6fff43162",
+      "germanMainTextSha256": "6b350993eb1bc9297f58671b5699411be17527aafc4b0b49a735a99ab1d48259"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Tisch,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "dem",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Fuss",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "weggenommen wird,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "rein;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 7,
+          "note": "„auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "der zweite",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "weggenommen,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "so ist er ebenfalls",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „so ist er ebenfalls“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "rein;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 10,
+          "note": "„auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "der dritte",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "weggenommen,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "so ist er",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „so ist er“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verunreinigungsfähig,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„man“ gibt die zusammengehörige Wortfolge „שיחש וב“ gemeinsam wieder."
+        },
+        {
+          "de": "darüber",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "den Gedanken hegte",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„den Gedanken hegte“ gibt die zusammengehörige Wortfolge „שיחש וב“ gemeinsam wieder."
+        },
+        {
+          "de": "(ihn als Platte zu gebrauchen",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt „(ihn als Platte zu gebrauchen“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": ").",
+          "he": []
+        },
+        {
+          "de": "R.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Es bedarf",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "dieses",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „dieses“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Gedankens.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Dasselbe gilt",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "vom Anrichtetisch.",
+          "he": [
+            23
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "22:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "bd022d15e1601154179f174715fb713c59343c0b816277564f2682775056bdcf",
+      "germanMainTextSha256": "60b5eadff9a531df2cb589dc5f1459da1c69f69455eb6aa3fd24323264d777c9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Eine Bank,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ihrer Füsse",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "entfernt wurde,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "rein;",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 6,
+          "note": "„auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "der zweite",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "entfernt,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "so ist sie ebenfalls",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „so ist sie ebenfalls“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„Ist“ gibt die zusammengehörige Wortfolge „אם יש“ gemeinsam wieder."
+        },
+        {
+          "de": "daran",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "eine Handbreit",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Höhe,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "so ist sie",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe ergänzt „so ist sie“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Eine Fussbank,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "von der",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "der Seitenbrettchen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "entfernt worden,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Dasselbe gilt",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "von",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe ergänzt „von“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "dem Schemel",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "vor",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "dem Lehnsessel.",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "22:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "5bd3b0d85a87da9f1c32f96efc50c56bb3c1a96a3f2e324cdf39db1d5ad4bde8",
+      "germanMainTextSha256": "956953cf3ebd045066ef8b9436219ac99b0980ba8fe27562b5fd983eacf3617f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Einen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Braut-Sessel,",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Braut-Sessel,“ gibt die zusammengehörige Wortfolge „כסא שלכלה“ gemeinsam wieder."
+        },
+        {
+          "de": "dessen Sitz",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "weggenommen ist,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "erklären",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Bet-Schammai",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„Bet-Schammai“ gibt die zusammengehörige Wortfolge „בית שמי“ gemeinsam wieder."
+        },
+        {
+          "de": "für verunreinigungsfähig;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Bet-Hillel",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„Bet-Hillel“ gibt die zusammengehörige Wortfolge „ובית הלל“ gemeinsam wieder."
+        },
+        {
+          "de": "aber",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "erklären ihn für rein.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Schammai",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Auch",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Stuhlrahmen",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„Stuhlrahmen“ gibt die zusammengehörige Wortfolge „מלבן שלכסא“ gemeinsam wieder."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Einen Stuhl,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "den man",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "in einen Backtrog",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "eingesetzt hat,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "erklären",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Bet-Schammai",
+          "he": [
+            19,
+            20
+          ],
+          "note": "„Bet-Schammai“ gibt die zusammengehörige Wortfolge „בית שמי“ gemeinsam wieder."
+        },
+        {
+          "de": "für verunreinigungsfähig,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Bet-Hillel",
+          "he": [
+            22,
+            23
+          ],
+          "note": "„Bet-Hillel“ gibt die zusammengehörige Wortfolge „ובית הלל“ gemeinsam wieder."
+        },
+        {
+          "de": "aber",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "erklären ihn für rein.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Schammai",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Auch",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "am Backtrog",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "selbst",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe ergänzt „selbst“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "angebrachte",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "(Stuhl ist verunreinigungsfähig).",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt „(Stuhl ist verunreinigungsfähig).“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "22:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "4b7c058e1f844b353c178cbfb9404b26041a93d37e25dd47b5d52d07126f7bef",
+      "germanMainTextSha256": "cb4fb2ac4ddc7aba886d850432c9fa5808c674dde2ee5e221b1c8c02cde0af1d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Stuhl,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "dessen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Sitzbrettchen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "(von den Seiten)",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „(von den Seiten)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "hervorragen,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "diese",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „diese“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 6,
+          "note": "„auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "entfernt werden,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "man ihn",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "gewöhnlich",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "seine Seite",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "legt",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und sich",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "setzt.",
+          "he": [
+            14
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "היה im Relativsatz wird vom deutschen Präsens „hervorragen“ aufgenommen."
+        },
+        {
+          "he": [
+            10
+          ],
+          "reason": "להיות bleibt vor der gewöhnlichen Handhabung des Stuhles ohne eigenen deutschen Infinitiv."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "22:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "21b4d4c4bb3c47899a363f0b572eb1fd3adee69a80a5e3ce75f00b158f83ac6d",
+      "germanMainTextSha256": "1cc9cb8c30e877c2c7adb04f0c62764c46356bdc6116a0e74c6faee75c46986e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Stuhl,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "dessen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "mittleres",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Sitzbrettchen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "weggenommen ist",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und die äusseren",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „noch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "bestehen,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "verunreinigungsfähig;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die äusseren",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "weggenommen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und das mittlere",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "besteht,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "so ist er (ebenfalls)",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „so ist er (ebenfalls)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Nur",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt „Nur“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "dieses",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "eine Handbreite",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "breit",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ist.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "22:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "62ab06fdcd4bcbfd3960ead5165e9126f709da0e680ca956d98fd24fba53510a",
+      "germanMainTextSha256": "d40b196e6b53cd9e9258b08b4019dc59117238a3d8f27f0231303661da71d1dd"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Einen Stuhl,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "wovon",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "nebeneinanderliegende",
+          "he": [
+            4,
+            5,
+            6
+          ],
+          "note": "„nebeneinanderliegende“ gibt die zusammengehörige Wortfolge „זה בצד זה“ gemeinsam wieder."
+        },
+        {
+          "de": "Sitzbrettchen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "weggenommen sind,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "für verunreinigungsfähig,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "erklären ihn für rein.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Es sagt",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Jehuda:",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Auch",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Braut-Sessel,",
+          "he": [
+            16,
+            17
+          ],
+          "note": "„Braut-Sessel,“ gibt die zusammengehörige Wortfolge „כסא שלכלה“ gemeinsam wieder."
+        },
+        {
+          "de": "dessen Sitz",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "weggenommen ist",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 20,
+          "note": "„und“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "an dem",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe ergänzt „noch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "ein",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Behältnis",
+          "he": [
+            22,
+            23
+          ],
+          "note": "„Behältnis“ gibt die zusammengehörige Wortfolge „בית קבלה“ gemeinsam wieder."
+        },
+        {
+          "de": "verblieb,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "rein;",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "da",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "die Hauptbestimmung",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "aufgehört hat,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "der Nebengebrauch",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "nicht beachtet.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "22:8",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "207f1368d5acedbe16fa6b1c07e4b8c4af34a61a9b6e1b6d72844b6a4203f3d1",
+      "germanMainTextSha256": "13cc3990dfa866dbd1bc08974a43715290a32c777dab75c31ca89b083104ef98"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Eine Kiste,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "deren",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "oberer Teil",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "weggenommen worden,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „noch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verunreinigungsfähig",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„verunreinigungsfähig“ gibt die zusammengehörige Wortfolge „טמא ה“ gemeinsam wieder."
+        },
+        {
+          "de": "wegen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "des untern;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "der untere Teil",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "weggenommen,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "so ist sie",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „so ist sie“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verunreinigungsfähig",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„verunreinigungsfähig“ gibt die zusammengehörige Wortfolge „טמא ה“ gemeinsam wieder."
+        },
+        {
+          "de": "wegen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "des obern;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der obere",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und untere Teil",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "weggenommen,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 18,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "erklärt sie",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „noch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "für verunreinigungsfähig",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "wegen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "der Seitenbretter.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Die Weisen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "erklären sie für rein.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Der Sitz",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "des Steinmetzen",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "midras-unrein",
+          "he": [
+            25,
+            26
+          ],
+          "note": "„midras-unrein“ gibt die zusammengehörige Wortfolge „טמאה מדרס“ gemeinsam wieder."
+        },
+        {
+          "de": "werden.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "22:9",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "646eddf3ef1172b48749f5a1bea3d37051511f0a20038216a3fb9f887768f4ca",
+      "germanMainTextSha256": "d3b769adb1222eee7b611f7bc0ec90af692c4ca33a0b5596928393cb895de1b1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn man",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "einen Block",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "rot",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "oder gelb",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "gefärbt",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„gefärbt“ gibt die zusammengehörige Wortfolge „שסרקו וכרכמו“ gemeinsam wieder."
+        },
+        {
+          "de": "oder",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "glatt",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "gehobelt hat.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 7,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ihn für verunreinigungsfähig;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "erklären ihn für rein,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "es sei denn,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "dass man",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "daran",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "(einen Sitz)",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „(einen Sitz)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "ausgehöhlt hat.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Wenn man",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "kleinen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "grossen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Korb",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„Korb“ gibt die zusammengehörige Wortfolge „הסל והכלכלה“ gemeinsam wieder."
+        },
+        {
+          "de": "mit Stroh",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Wollflocken",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "gefüllt",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 19,
+          "note": "„und“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "(dadurch)",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt „(dadurch)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "zum Sitze",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "hergerichtet hat,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sind sie noch",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „sind sie noch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Hat man sie",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 22,
+          "note": "„aber“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "mit Binsen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Schnüren",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "überflochten,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „so sind sie“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "22:10",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "507931871151b781b2a05a61c2bd214a9d51fc4ccfc6ece793a9898ae2d2c52e",
+      "germanMainTextSha256": "e02741f821f04c0cb9ec135dca9051f4f25ff7afdfbb259d51fda446d6c12da0"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Der Nachtstuhl",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "verunreinigungsfähig",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "durch Midras",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Toten-Unreinheit.",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Toten-Unreinheit.“ gibt die zusammengehörige Wortfolge „וטמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "Wird er getrennt,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „so ist“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "das Leder",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "durch Midras",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und das Eisen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Toten-Unreinheit",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„Toten-Unreinheit“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            7,
+            10
+          ],
+          "note": "„verunreinigungsfähig.“ gibt die zusammengehörige Wortfolge „טמאה טמא“ gemeinsam wieder."
+        },
+        {
+          "de": "Ein dreifüssiger Stuhl",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "lederner",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Bedeckung",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "verunreinigungsfähig",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "durch Midras",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Toten-Unreinheit.",
+          "he": [
+            19,
+            20
+          ],
+          "note": "„Toten-Unreinheit.“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "Wird er getrennt,",
+          "he": [
+            21,
+            22
+          ],
+          "note": "„Wird er getrennt,“ gibt die zusammengehörige Wortfolge „פרש ה“ gemeinsam wieder."
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „so ist“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "das Leder",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "durch Midras",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "der Stuhl",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "ganz",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Die Bank",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            29
+          ],
+          "note": "Die Berliner Ausgabe spricht hier von einer Bank, Kaufmann von mehreren Bänken ספסלים."
+        },
+        {
+          "de": "im Badehause,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "deren zwei",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Füsse",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "von Holz",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "sind,",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "einer",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "von Holz",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "und einer",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "von Stein,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "so ist sie",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Berliner Ausgabe ergänzt „so ist sie“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Die Bretter",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "im Badehause,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "die man zusammengefügt hat,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            44
+          ],
+          "note": "Die deutsche Zuschreibung nennt Akiba, der Kaufmann-Text nennt ausdrücklich ר׳ מאיר."
+        },
+        {
+          "de": "für verunreinigungsfähig,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "erklären sie für rein,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "da",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            48,
+            50
+          ],
+          "note": "„nur“ gibt die zusammengehörige Wortfolge „שאינן אלא“ gemeinsam wieder."
+        },
+        {
+          "de": "dazu dienen,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "das Wasser",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "darunter",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "abfliesse.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "Ein Räuchergefäss,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "an welchem",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "Behältnis",
+          "he": [
+            58,
+            59
+          ],
+          "note": "„Behältnis“ gibt die zusammengehörige Wortfolge „בית קבלת“ gemeinsam wieder."
+        },
+        {
+          "de": "für Kleider",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "sich befindet,",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 61,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "verunreinigungsfähig;",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 62,
+          "note": "„aber“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "wie ein Bienenkorb",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "geformt,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "so ist es",
+          "he": [],
+          "displayAt": 64,
+          "note": "Die Berliner Ausgabe ergänzt „so ist es“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            64
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

@@ -1,0 +1,2457 @@
+[
+  {
+    "title": "Mishnah Yadayim",
+    "version": "hoffmann",
+    "ref": "2:1",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "ff2a5c2670474cd38e1998c974183734ef14b6fad248929af61f16d216775775",
+      "germanMainTextSha256": "8e7b4084c5a399d7969700ff3834e55ad686d9819d7b37f8af024b280189c747"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "6780f985ada43d60992f33c70645ced7e50dc71e86f5c6f5f48b2ed22c56115a",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hatte man sich",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Hand",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Guss",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "übergossen,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "seine Hand",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Beide",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Hände",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Guss,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Meir",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "für unrein,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "mit einem Viertel",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "übergießt.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Fiel",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ein Laib",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "von Priesterhebe",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "(hinein),",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "bleibt er rein.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "(ihn)",
+          "he": [],
+          "displayAt": 23,
+          "note": "Das deutsche Pronomen nimmt den im Hebräischen vorausgesetzten Satzteil wieder auf."
+        },
+        {
+          "de": "für unrein.",
+          "he": [
+            23
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Yadayim",
+    "version": "hoffmann",
+    "ref": "2:2",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "a3258fc6a7a9174046c79aa8dc9288bf586b9efccd19fefad49c5b2438bdfc25",
+      "germanMainTextSha256": "a3c7d4b6031d8400d58fa812a930d0c0fadf5ff6b6a456db2a79be3dc980b5cb"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "6780f985ada43d60992f33c70645ced7e50dc71e86f5c6f5f48b2ed22c56115a",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hatte er",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "das erste",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "(Wasser)",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "an",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Stelle",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "übergossen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "das zweite",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "eine andere,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ein Laib",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "von Priesterhebe",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "fiel",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "das erste",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "(Wasser),",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist er unrein,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "das zweite,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist er rein.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "das erste",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "zweite",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "an",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "dieselbe",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Stelle",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "übergossen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ein Laib",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Priesterhebe",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "war",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "(dorthin)",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "gefallen,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist er unrein.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "das erste",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "übergossen,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "es fand sich aber",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "seinen Händen",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ein Stückchen Holz",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ein Krümchen Erde,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "sind",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "seine Hände",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "das spätere",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "reinigt",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            41,
+            45
+          ],
+          "note": "אין … אלא beschränkt das Reinigen auf das Wasser an der Hand."
+        },
+        {
+          "de": "das Wasser,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "das auf",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "seinen Händen",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "ist.",
+          "he": [],
+          "displayAt": 47,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "R.",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ben",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "Gamliel",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "Was",
+          "he": [
+            55,
+            56
+          ],
+          "note": "כל שהוא führt den unbestimmten Gegenstand ein."
+        },
+        {
+          "de": "im Wasser",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "entstanden",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "(lässt)",
+          "he": [],
+          "displayAt": 59,
+          "note": "Die Übersetzung deutet die Wirkung des Gegenstands auf die Reinheit an."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            59
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1,
+            19,
+            31
+          ],
+          "reason": "את markiert jeweils das Objekt des Übergießens."
+        },
+        {
+          "he": [
+            48
+          ],
+          "reason": "גבי („Oberseite“) bleibt neben „auf … Händen“ implizit."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Yadayim",
+    "version": "hoffmann",
+    "ref": "2:3",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "ff2014fb6bc42b941312c22ee82f6031dcdb3a95923760b5fead037ac175f8b6",
+      "germanMainTextSha256": "8a75a630e1b0da59ecd882525119699bd387d817514cbb7059167ca729c47d8a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "6780f985ada43d60992f33c70645ced7e50dc71e86f5c6f5f48b2ed22c56115a",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Hände",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "werden unrein",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und rein",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "bis zum",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Handabschnitt.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Wie ist dies gemeint?",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "das erste",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "(Wasser)",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "bis zum",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Handabschnitt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "gegossen,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "das zweite",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "über",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "den Abschnitt",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "hinaus,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "es floss aber",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "auf die Hand",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "zurück,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist sie rein.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "das erste",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "das zweite",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "(Wasser)",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "über",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "den Abschnitt",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "hinaus",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "gegossen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "und sie flossen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "auf die Hand",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "zurück,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist sie unrein.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "das erste",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "(Wasser)",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "über seine",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Hand",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "gegossen,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "dann überlegte er",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "und goss",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "das zweite",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "über seine",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "beiden",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Hände,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "sind",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "das erste",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "(Wasser)",
+          "he": [],
+          "displayAt": 43,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "über seine",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "beiden",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "Hände",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "gegossen,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "dann überlegte er",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "und goss",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "das zweite",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "über seine",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "Hand,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 53,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "seine Hand",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 56,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "seine",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "Hand",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "übergossen",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "und sie",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 57,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "an der anderen",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "abgerieben,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 59,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist sie unrein,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "an seinem Kopfe",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "an der Wand,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 63,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist sie rein.",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "Vier",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 66,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "fünf",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "Menschen",
+          "he": [],
+          "displayAt": 64,
+          "note": "Die Ausgabe benennt die Handelnden."
+        },
+        {
+          "de": "dürfen sich",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "nebeneinander",
+          "he": [
+            67,
+            68,
+            69
+          ],
+          "note": "זה בצד זה („einer neben dem anderen“) ergibt ein deutsches Adverb."
+        },
+        {
+          "de": "oder",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 70,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "übereinander",
+          "he": [
+            71,
+            72,
+            73,
+            74
+          ],
+          "note": "זה על גבי זה bezeichnet die senkrechte Anordnung."
+        },
+        {
+          "de": "übergießen;",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "müssen",
+          "he": [],
+          "displayAt": 76,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "sie",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "die Hände",
+          "he": [],
+          "displayAt": 76,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "locker halten,",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "so dass",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "das Wasser",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "an sie",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "kommen können.",
+          "he": [
+            77
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7,
+            11,
+            19,
+            29,
+            35,
+            42,
+            48
+          ],
+          "reason": "את markiert jeweils das Wasser als Objekt. Bei ואת השניין im ersten Fall ist auch der koordinierende Anschluss implizit."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Yadayim",
+    "version": "hoffmann",
+    "ref": "2:4",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "cf6799b61643997da77c901c2788395b3b975acd0203975f99cfe987ff738d22",
+      "germanMainTextSha256": "b5c968e663e0adb32b40a94e8c790decb89611ceb6a28f303d5b340ca6caac2b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "6780f985ada43d60992f33c70645ced7e50dc71e86f5c6f5f48b2ed22c56115a",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn es zweifelhaft ist, ob",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "mit dem Wasser",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "eine Arbeit",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "verrichtet ist,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "oder ob",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "keine",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Arbeit",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "mit ihm",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "verrichtet ist,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "wenn es zweifelhaft ist, ob",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "das (notwendige) Maß",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "hatte",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "oder ob",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "das Maß",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "hatte,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "wenn es zweifelhaft, ob",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "es unrein war,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "oder ob",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "es rein war,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "so gilt",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "im Zweifelsfall",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "„rein“,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "(die Weisen)",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Ausgabe benennt die Sprecher."
+        },
+        {
+          "de": "sagten:",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "(jeder)",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "Zweifel",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "betreffs der Hände",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "hinsichtlich des Unreinwerdens",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und des Verunreinigens",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "oder des Reinwerdens,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "gilt als",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "R.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "hinsichtlich des Reinwerdens",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "gilt als",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Wie ist das gemeint?",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Waren",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "seine Hände",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "und vor ihm",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "lagen",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "unreine",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Laibe",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "(Brot),",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "und es ist",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "nun",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ein Zweifel, ob",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "(sie)",
+          "he": [],
+          "displayAt": 45,
+          "note": "Die Laibe sind als Objekt aus dem Zusammenhang ergänzt."
+        },
+        {
+          "de": "berührte",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "berührte.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Waren",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "seine Hände",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "und vor ihm",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "lagen",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "reine",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "Laibe,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "und es ist",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "nun",
+          "he": [],
+          "displayAt": 56,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ein Zweifel, ob",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "(sie)",
+          "he": [],
+          "displayAt": 57,
+          "note": "Das Berührte wird im Deutschen pronominal wieder aufgenommen."
+        },
+        {
+          "de": "berührte",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "berührte.",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "War",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "seiner",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "beiden",
+          "he": [],
+          "displayAt": 62,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "Hände",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "die andere",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "und vor ihm",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "lagen",
+          "he": [],
+          "displayAt": 68,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "reine",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "Laibe,",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 72,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "einen",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "von ihnen",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "berührte er,",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "und es ist",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "nun",
+          "he": [],
+          "displayAt": 75,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ein Zweifel, ob",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [],
+          "displayAt": 77,
+          "note": "Der Brotlaib wird als Akkusativobjekt aus dem Zusammenhang aufgenommen."
+        },
+        {
+          "de": "mit der unreinen",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "(Hand)",
+          "he": [],
+          "displayAt": 76,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "berührte",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "mit der reinen",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "berührte.",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "Waren",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "seine Hände",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "und vor ihm",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "lagen",
+          "he": [],
+          "displayAt": 84,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "Laibe,",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "unreiner",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "und ein",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "reiner,",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "er berührte",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "einen,",
+          "he": [
+            92
+          ]
+        },
+        {
+          "de": "es ist aber ein Zweifel, ob",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "den unreinen",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "berührte",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "den reinen",
+          "he": [
+            98
+          ]
+        },
+        {
+          "de": "berührte.",
+          "he": [
+            99
+          ]
+        },
+        {
+          "de": "War",
+          "he": [
+            100
+          ]
+        },
+        {
+          "de": "von seinen Händen",
+          "he": [
+            101
+          ]
+        },
+        {
+          "de": "die eine",
+          "he": [
+            102
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            103
+          ]
+        },
+        {
+          "de": "die andere",
+          "he": [
+            104
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            105
+          ]
+        },
+        {
+          "de": "und vor ihm",
+          "he": [
+            106
+          ]
+        },
+        {
+          "de": "lagen",
+          "he": [],
+          "displayAt": 106,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            107
+          ]
+        },
+        {
+          "de": "Laibe,",
+          "he": [
+            108
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            109
+          ]
+        },
+        {
+          "de": "unreiner",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "und ein",
+          "he": [
+            111
+          ]
+        },
+        {
+          "de": "reiner,",
+          "he": [
+            112
+          ]
+        },
+        {
+          "de": "er berührte",
+          "he": [
+            113
+          ]
+        },
+        {
+          "de": "nun",
+          "he": [],
+          "displayAt": 113,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "beide,",
+          "he": [
+            114
+          ]
+        },
+        {
+          "de": "es ist aber ein Zweifel, ob",
+          "he": [
+            115
+          ]
+        },
+        {
+          "de": "den unreinen",
+          "he": [
+            117
+          ],
+          "note": "Im Hebräischen berührt die unreine Hand den unreinen Laib. Das Objekt von נגע ist mit ב־ angeschlossen."
+        },
+        {
+          "de": "mit der unreinen",
+          "he": [
+            116
+          ],
+          "note": "טמאה ist die unreine Hand, im Deutschen als Werkzeug der Berührung formuliert."
+        },
+        {
+          "de": "(Hand)",
+          "he": [],
+          "displayAt": 117,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "und",
+          "he": [
+            118
+          ]
+        },
+        {
+          "de": "den reinen",
+          "he": [
+            119
+          ]
+        },
+        {
+          "de": "mit der reinen",
+          "he": [
+            118
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            120
+          ]
+        },
+        {
+          "de": "den reinen",
+          "he": [
+            122
+          ]
+        },
+        {
+          "de": "mit der unreinen",
+          "he": [
+            121
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 123,
+          "note": "Der deutsche Haupttext verbindet die beiden über Kreuz berührten Laibe ausdrücklich mit „und“."
+        },
+        {
+          "de": "den unreinen",
+          "he": [
+            123
+          ]
+        },
+        {
+          "de": "mit der reinen",
+          "he": [],
+          "displayAt": 123,
+          "note": "Vor dem letzten בטמאה (dem berührten unreinen Laib) fehlt im Kaufmann-Text die zweite Hand. Der deutsche Haupttext nennt die reine Hand ausdrücklich."
+        },
+        {
+          "de": "u..",
+          "he": [],
+          "displayAt": 123,
+          "note": "Der gedruckte Haupttext enthält nach der Gegenüberstellung „u..“ ohne sichere Entsprechung."
+        },
+        {
+          "de": "Dann bleiben",
+          "he": [],
+          "displayAt": 125,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die Hände,",
+          "he": [
+            124
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            125
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            127
+          ],
+          "note": "Das Pluralsubjekt folgt aus היו. Das vorangehende שׁ leitet den Vergleichssatz ein."
+        },
+        {
+          "de": "waren,",
+          "he": [
+            127
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 128,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "die Laibe,",
+          "he": [
+            128
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            129
+          ]
+        },
+        {
+          "de": "sie waren.",
+          "he": [
+            130
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            63
+          ],
+          "reason": "Vor der Unterscheidung der beiden Hände steht im Kaufmann-Text zusätzlich טמאות („unrein“)."
+        },
+        {
+          "he": [
+            93
+          ],
+          "reason": "מהן („von ihnen“) ist nach „einen“ nicht eigens übersetzt."
+        },
+        {
+          "he": [
+            126
+          ],
+          "reason": "Die abgetrennte Relativpartikel שׁ schließt den Vergleich an. Die deutsche Fassung verwendet dafür das schon durch כמות ausgedrückte „wie“."
+        }
+      ]
+    }
+  }
+]

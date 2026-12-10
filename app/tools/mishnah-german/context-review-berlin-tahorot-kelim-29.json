@@ -1,0 +1,1741 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "29:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "9fed005dd49d7f3e935133f1890ece1d9777a6bf39b71297919e2f3e298595b5",
+      "germanMainTextSha256": "8e635b836e3d8ffe0395c8d94a2626bf4ed3e545eb318a92469e25ff5fbfce3d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Von den Fäden",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "des Leintuchs,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "des Schweisstuchs,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "der Mütze,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und der",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Filzkappe",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„Filzkappe“ gibt die zusammengehörige Wortfolge „והפליון שלראש“ gemeinsam wieder."
+        },
+        {
+          "de": "(ist das Mass)",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „(ist das Mass)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sechs",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Fingerbreiten;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "von den des Unterkleides",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "zehn",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Fingerbreiten.",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „Fingerbreiten.“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Von den Fäden",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "des Sagos,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "des Schleiers,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "des Hemdes",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und des Mantels",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Fingerbreiten.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Die Fäden",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "des Kopftuchs",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "einer alten Frau,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "der Gesichtsdecke",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "der Araber,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "des Kilikion,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "des Geldgürtels,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "des Turbans",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "und des Vorhangs,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "deren Fäden",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "auch noch so lang",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "sie sind.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "29:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3247217e93e7f0382060f07735159e69fae924a8ff222ef1b4fc47bb4d4bcdd6",
+      "germanMainTextSha256": "7295141f050ad235be23420046b1e4a4beec56db94ad17f5a8b6068ef0e206dd"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Drei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "wollene",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Kissen,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "sechs",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "leinene",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Kissen,",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „Kissen,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "drei",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Leintücher,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "zwölf",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„zwölf“ gibt die zusammengehörige Wortfolge „שתים עשרה“ gemeinsam wieder."
+        },
+        {
+          "de": "Handtücher,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Überärmel,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Hemd,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Mantel,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Winterdecke",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "bilden",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "je",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „je“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "eine Verbindung",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "betreffs der Verunreinigung",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und der Besprengung;",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "mehr",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "als diese",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Zahl von jedem",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe ergänzt „Zahl von jedem“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "bildet eine Verbindung",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "in Bezug auf die Verunreinigung,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "betreffs der Besprengung.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Auch",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "betreffs der Verunreinigung.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            26
+          ],
+          "reason": "Das erneut gebrauchte חיבור ist in „aber nicht betreffs der Besprengung“ nicht als eigenes Substantiv wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "29:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "739a84e347d6da86455027c28944088dc2f89b23285a1140e6df2c79535a07c8",
+      "germanMainTextSha256": "3f1bd59c46402bdec935b61843d65261367b02f165a400f18c6ce78875dbae77"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Bei",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Berliner Ausgabe ergänzt „Bei“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "der",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "(gewöhnlichen)",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Berliner Ausgabe ergänzt „(gewöhnlichen)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Senkblei-Schnur,",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Senkblei-Schnur,“ gibt die zusammengehörige Wortfolge „חוט משקלת“ gemeinsam wieder."
+        },
+        {
+          "de": "ist das Mass",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Berliner Ausgabe ergänzt „ist das Mass“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "zwölf",
+          "he": [
+            2,
+            3
+          ],
+          "note": "„zwölf“ gibt die zusammengehörige Wortfolge „שנים עשר“ gemeinsam wieder."
+        },
+        {
+          "de": "Handbreiten;",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Berliner Ausgabe ergänzt „Handbreiten;“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "bei der der Zimmerleute",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "achtzehn;",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„achtzehn;“ gibt die zusammengehörige Wortfolge „שמונה עשר“ gemeinsam wieder."
+        },
+        {
+          "de": "bei der der Baumeister",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "fünfzig",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Ellen.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Was",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "darüber",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "selbst",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „selbst“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "es daran lassen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "will,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Die Schnur",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „Die Schnur“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "der",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Tüncher",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "und der Stuck-Arbeiter",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "so lang wie immer",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sein.",
+          "he": [
+            20
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "29:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "04aa89c7d6a19ac64f285937590891de979f979432c03dc38e87471983d69e09",
+      "germanMainTextSha256": "79ae0f862c96dcd86b884a46ed76dcff703812527acb09aed6b207e494c87f57"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Bei",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „Bei“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "der Schnur",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "an der Wage",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "der Goldarbeiter",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und derjenigen,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "feinen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Purpur",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "wägen,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "(ist das Mass)",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „(ist das Mass)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "drei",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Fingerbreiten.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Vom",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "hinten hinausragenden",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Stiele",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "einer Axt",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "(ist das Mass)",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „(ist das Mass)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "drei",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Fingerbreiten.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Wenn er",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „Wenn er“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "eine Handbreite",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "hinausragt,",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „hinausragt,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "ist er rein.",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            0,
+            1,
+            2
+          ],
+          "reason": "Der Kaufmann-Text nennt zuerst die Waagschnur des Krämers, danach die der Goldschmiede. In diesem Abschnitt übersetzt Berlin nur die zweite."
+        },
+        {
+          "he": [
+            6
+          ],
+          "reason": "Das allein stehende ו vor ושל ist im deutschen Anschluss nicht nochmals wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "29:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "053f3b3eec21366f45ef15072dd24f046e2b10656e6cd4f9264d1b9abed40725",
+      "germanMainTextSha256": "5565a613c16276f4fc30312369d587c7d2491c9775b3da179365b161252db645"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Bei",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Berliner Ausgabe ergänzt „Bei“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "der Schnur",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "an der",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Krämer-",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            2
+          ],
+          "note": "Kaufmann שלשולחני bezeichnet den Geldwechsler; Berlin nennt hier den Krämer."
+        },
+        {
+          "de": "oder",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Hauswage",
+          "he": [
+            1,
+            3,
+            4
+          ],
+          "note": "„Hauswage“ gibt die zusammengehörige Wortfolge „מאזנים ושלבעלי בתים“ gemeinsam wieder."
+        },
+        {
+          "de": "(ist das Mass)",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „(ist das Mass)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "eine Handbreite.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Bei",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „Bei“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "dem Stiele",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "der Axt",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "nach vorn",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "(ist das Mass)",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „(ist das Mass)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "eine Handbreite.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Das Überbleibsel",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "des Schenkels",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "eines Zirkels",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "eine Handbreite;",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "beim Stiel",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "eines Meissels",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Steinschneider",
+          "he": [
+            16,
+            17
+          ],
+          "note": "„Steinschneider“ gibt die zusammengehörige Wortfolge „שלמפתחי אבנים“ gemeinsam wieder."
+        },
+        {
+          "de": "(ist das Mass)",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „(ist das Mass)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "eine Handbreite.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "29:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "884124821e9bcb23d4175413eac5453400b5c47df5989005e04101ea7c487e99",
+      "germanMainTextSha256": "aa3dc4ac96dd787538665f829ad0d5113f8c5ac6fc583c72defcc4abc49a45b5"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Bei",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Berliner Ausgabe ergänzt „Bei“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "der Schnur",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "der Wage",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "der Wollhändler",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und der",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Glas-Wäger",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Glas-Wäger“ gibt die zusammengehörige Wortfolge „ושלשוקלי זכוכית“ gemeinsam wieder."
+        },
+        {
+          "de": "(ist das Mass)",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „(ist das Mass)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "zwei Handbreiten.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Der Griff",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "des Mühlstein-Meisseis",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "zwei Handbreiten.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Der Stiel",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "der Streitaxt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "der Legionen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "zwei Handbreiten.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Der Griff",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "des Hammers",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "der Goldschläger",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "zwei Handbreiten,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "der des Hammers",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe ergänzt „der des Hammers“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "der Eisenschmiede",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Handbreiten.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "29:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "cc868fd20507b076681fbede947a60475b808edd7152a64dc32617d963c35ada",
+      "germanMainTextSha256": "f5939bd09244696462307d9bb06f42c1fc54a85afd5150ddbe96557f5e055bbb"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Beim Überbleibsel",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "des Rinderstachels",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "oben",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "(ist das Mass)",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „(ist das Mass)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "vier",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Handbreiten.",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „Handbreiten.“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Beim Stiel",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "eines Spatens",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "(ist das Mass) vier Handbreiten;",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „(ist das Mass) vier Handbreiten;“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "beim Stiel",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Jäthacke",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„Jäthacke“ gibt die zusammengehörige Wortfolge „קורדום שלנכיש“ gemeinsam wieder."
+        },
+        {
+          "de": "fünf;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "beim Stiel",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "kleinen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Hammers,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "bei dem",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "grossen",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt „grossen“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Hammers",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "sechs;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "beim Stiel",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Holz-",
+          "he": [
+            18,
+            19
+          ],
+          "note": "„Holz-“ gibt die zusammengehörige Wortfolge „של בקוע“ gemeinsam wieder."
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 20,
+          "note": "„oder“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "Erdhacke",
+          "he": [
+            17,
+            20
+          ],
+          "note": "„Erdhacke“ gibt die zusammengehörige Wortfolge „קורדום שלעדיר“ gemeinsam wieder."
+        },
+        {
+          "de": "sechs;",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 22,
+          "note": "„und“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "beim Stiel",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "des Hammers",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "der Steinhauer",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Berliner Ausgabe ergänzt „der Steinhauer“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sechs.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            13
+          ],
+          "reason": "Der Kaufmann-Text gibt dem Stiel des kleinen Hammers ebenfalls die Länge „fünf“. Dieses Maß fehlt im deutschen Satz."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "29:8",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "96c53277228aba73b537e519ce4bd2f843d4c3208835329ed3b92e8367fbea6d",
+      "germanMainTextSha256": "67cef38ac6e5d1ca90fd8d1c872b1785f182b5f792b095795ce21ec681a51a87"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Beim Überbleibsel",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "der Schaufel",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "(am Rinderstecken",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Berliner Ausgabe ergänzt „(am Rinderstecken“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": ")",
+          "he": []
+        },
+        {
+          "de": "unten",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "(ist das Mass)",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „(ist das Mass)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sieben",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Handbreiten.",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „Handbreiten.“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Beim Stiel",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "einer Kohlenschaufel",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Hausväter,",
+          "he": [
+            6,
+            7
+          ],
+          "note": "„Hausväter,“ gibt die zusammengehörige Wortfolge „שלבעלי בתים“ gemeinsam wieder."
+        },
+        {
+          "de": "sagen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Bet-Schammai:",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„Bet-Schammai:“ gibt die zusammengehörige Wortfolge „בית שמי“ gemeinsam wieder."
+        },
+        {
+          "de": "(Das Mass ist)",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „(Das Mass ist)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sieben",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Handbreiten;",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „Handbreiten;“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Bet-Hillel",
+          "he": [
+            12,
+            13
+          ],
+          "note": "„Bet-Hillel“ gibt die zusammengehörige Wortfolge „ובית הלל“ gemeinsam wieder."
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Acht.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Beim Stiele der Schaufel",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „Beim Stiele der Schaufel“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "der Tüncher,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "sagen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Bet-Schammai:",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„Bet-Schammai:“ gibt die zusammengehörige Wortfolge „בית שמי“ gemeinsam wieder."
+        },
+        {
+          "de": "Neun;",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Bet-Hillel",
+          "he": [
+            21,
+            22
+          ],
+          "note": "„Bet-Hillel“ gibt die zusammengehörige Wortfolge „ובית הלל“ gemeinsam wieder."
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Zehn.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Was",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "darüber",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "kann",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "nur,",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Berliner Ausgabe ergänzt „nur,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "es daran lassen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "will,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Berliner Ausgabe ergänzt „mit“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "unrein werden.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Der Stiel",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "der Geräte,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "deren man sich",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "am Feuer",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "bedient,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "mag",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "so lang wie immer",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sein.",
+          "he": [
+            35
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

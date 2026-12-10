@@ -121,6 +121,10 @@ module.exports={
       "Mishnah Oktzin"
     ],
     "chapters": 126,
-    "mixedEditionReviews": true
+    "wordReviewed": true,
+    "onlyMischnajot": ["Mishnah Oholot", "Mishnah Negaim"],
+    "unitsByEdition": {"hoffmann": 1003, "goldschmidt": 748},
+    "units": 1751,
+    "words": 138785
   }
 };

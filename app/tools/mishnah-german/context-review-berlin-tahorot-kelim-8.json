@@ -1,0 +1,3993 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "8:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "a5e9ec57f7b604dab7b09a159be0267c4e76be28941845fa2dddc2cb0edda5f6",
+      "germanMainTextSha256": "115a7cda351ac959dfccc6e1d015f97ff18320a8c1a7b1d79658c5891c2fe9c4"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn man",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "einen Ofen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "durch eine Scheidewand",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "von Brettern",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Teppichen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "(in zwei Teile)",
+          "he": [],
+          "displayAt": 1,
+          "note": "„(in zwei Teile)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "geteilt hat,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 10,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ein Kriechtier",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Abteilung",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "gefunden wird,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "alles",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "einen runden Korb,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "der durchbrochen,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "wenn auch",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Ausgabe ergänzt „wenn auch“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "mit Stroh",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [],
+          "displayAt": 13,
+          "note": "„wieder“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "zugestopft ist,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "in den innern Raum",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "eines Opfens",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "hinabgelassen,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 21,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 18,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "ein Kriechtier",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [],
+          "displayAt": 19,
+          "note": "„sich“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "im Korbe",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "befindet,",
+          "he": [],
+          "displayAt": 19,
+          "note": "„befindet,“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "der Ofen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "befindet sich",
+          "he": [],
+          "displayAt": 22,
+          "note": "„befindet sich“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "das Kriechtier",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "im Ofen,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 26,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "sind",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "die Speisen",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "im Korbe",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Ausgabe ergänzt „aber“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "erklärt sie für rein.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Es sagt",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Elieser:",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "dies",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "vor",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "schweren",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Toten-Unreinheit",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "schützt,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sollte es",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "vor",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "der leichten",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "irdenen",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Gefässe",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "schützen?",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Darauf",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Ausgabe ergänzt „Darauf“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "entgegnete man",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ihm:",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Wohl",
+          "he": [
+            44
+          ],
+          "note": "„Wohl“ formt das mit אם („wenn“) eingeleitete zugestandene Beispiel in einen deutschen Einräumungssatz um."
+        },
+        {
+          "de": "kann dies",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "vor",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "schweren",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "Toten-Unreinheit",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "schützen,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "weil man Zelte abteilen kann,",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die Berliner Ausgabe fügt die Begründung zur Teilbarkeit von Zelten hinzu. In Kaufmann folgt nach dem Schutz vor der schwereren Leichenunreinheit unmittelbar „weil man Tongefäße nicht abteilt“."
+        },
+        {
+          "de": "sollte dies aber vor der, wenn auch leichten, (Unreinheit) im irdenen Gefässe schützen,",
+          "he": [],
+          "displayAt": 48,
+          "note": "Hier erläutert die Berliner Ausgabe die Gegenfrage zur leichteren Unreinheit im Tongefäß nochmals. Bei Kaufmann steht an dieser Stelle direkt der verneinte Schlusssatz."
+        },
+        {
+          "de": "da",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "doch",
+          "he": [],
+          "displayAt": 48,
+          "note": "„doch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "diese",
+          "he": [
+            50,
+            51
+          ],
+          "note": "Das Pronomen „diese“ verweist auf die im folgenden Kaufmann-Text eigens genannten Tongefäße (כלי חרש)."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "abteilen kann.",
+          "he": [
+            49
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "8:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "9a5ba4f4388d7a4a294e5b5db33b79c4023c109af5083c201f9ff0aff64ab77a",
+      "germanMainTextSha256": "8cb8692a04b6476e111c4c00aaec92444ffcd98255f522513bc5fbd49005cd57"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ist",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "der Korb",
+          "he": [],
+          "displayAt": 0,
+          "note": "„der Korb“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "ganz,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "oder ist es",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "eine Kufe",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ein Schlauch,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 9,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 6,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "darin",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [],
+          "displayAt": 7,
+          "note": "„sich“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "ein Kriechtier",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "befindet,",
+          "he": [],
+          "displayAt": 7,
+          "note": "„befindet,“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "der Ofen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 9,
+          "note": "„noch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "rein;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "findet",
+          "he": [],
+          "displayAt": 10,
+          "note": "„findet“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "es",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [],
+          "displayAt": 10,
+          "note": "„sich“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "im Ofen,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 14,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "sind",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "die Speisen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "in jenen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Sind sie gelöchert,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 18,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist das",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "(gesetzliche)",
+          "he": [],
+          "displayAt": 18,
+          "note": "„(gesetzliche)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Mass",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "des Loches",
+          "he": [],
+          "displayAt": 18,
+          "note": "„des Loches“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "bei dem Gefässe,",
+          "he": [],
+          "displayAt": 16,
+          "note": "„bei dem Gefässe,“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "das",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "für Speisen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "diente,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "so gross,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Ausgabe ergänzt „dass“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "Oliven",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "durchfallen können;",
+          "he": [],
+          "displayAt": 19,
+          "note": "„durchfallen können;“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "diente es",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "für Getränke,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 22,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist jenes Mass so,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Ausgabe ergänzt „dass“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "Flüssigkeit",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "eindringen kann;",
+          "he": [],
+          "displayAt": 23,
+          "note": "„eindringen kann;“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "diente es",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "für beide Zwecke,",
+          "he": [
+            25,
+            26
+          ],
+          "note": "„für beide Zwecke“ fasst לכך ולכך, die beiden einzelnen Bezugnahmen auf Speisen und Getränke, zusammen."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 27,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "gilt",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "erschwerende",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Mass,",
+          "he": [],
+          "displayAt": 29,
+          "note": "„Mass,“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "nämlich das, dass",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Ausgabe ergänzt „nämlich das, dass“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "Flüssigkeit",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "eindringen kann.",
+          "he": [
+            30
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "8:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b58a97d73bd17f94b3fc1697ceb13c67c51ef2fb6d27cbf7038580b24c15f875",
+      "germanMainTextSha256": "0021ca8a31288057a701ac61bce1f96f40c696882db5d7d7faf6aab98b16e81f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hat man",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Öffnung",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "eines Ofens",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ein Siebwerk",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Ausgabe ergänzt „so“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "gelegt,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "dass es",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "hineinsinkt,",
+          "he": [
+            6,
+            7
+          ],
+          "note": "Das deutsche „hineinsinkt“ vereinigt das Einsinken שוקעת und das Dorthinein בתוכו in einem Verb."
+        },
+        {
+          "de": "es",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "aber keine",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Leisten,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 14,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 11,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "in demselben",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ein Kriechtier",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "sich befindet,",
+          "he": [],
+          "displayAt": 12,
+          "note": "„sich befindet,“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "der Ofen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 15,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "im Ofen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ein Kriechtier,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 19,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "sind",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "die Speisen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "in jenem",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Geräte",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "vor",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "irdenen",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Geräte",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "schützen.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 32,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "ein Fass,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "voll ist",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "reinem",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Getränke,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "unterhalb",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "des untersten Teiles",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "eines Ofens",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "gesetzt ist,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 40,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 36,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "ein Kriechtier",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "im Ofen",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "sich befindet,",
+          "he": [],
+          "displayAt": 37,
+          "note": "„sich befindet,“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "das Fass",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "nebst dem Getränke",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "War",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ein Fass",
+          "he": [],
+          "displayAt": 41,
+          "note": "„ein Fass“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "umgestülpt",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "dessen",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "Öffnung",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "liegt",
+          "he": [],
+          "displayAt": 45,
+          "note": "„liegt“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "an dem Hohlraum",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "des Ofens,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 53,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 47,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "ein Kriechtier",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "im Ofen",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "sich befindet,",
+          "he": [],
+          "displayAt": 48,
+          "note": "„sich befindet,“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "den Boden",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "des Fasses",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "benetzende",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "Flüssigkeit",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            53
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "8:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "0ac9f90f91ca7eb7b2ba43e56648a047438362a3caab51275fa59e4e63237138",
+      "germanMainTextSha256": "4b8aca00fd2f0839b4e1bacb643cef04b66d810f7cfe91173e52811eeb619833"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 1,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "ein Topf",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "in einen Ofen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "eingesetzt",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 7,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 4,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "ein Kriechtier",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "im Ofen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "sich befindet,",
+          "he": [],
+          "displayAt": 5,
+          "note": "„sich befindet,“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "der Topf",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "irdenes",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Gerät",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Geräte",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "verunreinigen kann.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Ist er",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Ausgabe ergänzt „aber“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "im Innern",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "von Flüssigkeit",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "benetzt,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 17,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist diese unrein",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "durch sie",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 18,
+          "note": "„auch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "der Topf.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Der Topf",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [],
+          "displayAt": 22,
+          "note": "„kann“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "also",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Was dich unrein gemacht hat,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "konnte",
+          "he": [],
+          "displayAt": 25,
+          "note": "„konnte“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "mich",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "verunreinigen,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "du aber",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "hast mich verunreinigt.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "8:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "5fd74f57c0297b67b6c8b04957f8b630ab3745462848722a0648e01f595c91e9",
+      "germanMainTextSha256": "04d690bf5add871aa6396b524ee7e458a11fb938770e71bff1c0620508702aed"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 1,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "ein Huhn",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ein Kriechtier",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "verschlungen hat,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "in den Raum",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "eines Ofens",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "fällt,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 7,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist dieser",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 7,
+          "note": "„noch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Ausgabe ergänzt „aber“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "das Huhn",
+          "he": [],
+          "displayAt": 9,
+          "note": "„das Huhn“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 9,
+          "note": "„da“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "stirbt,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "wird er unrein.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 12,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "ein Kriechtier",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "in einem Ofen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sich findet,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 16,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "hat",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "das Brot",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "darin",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "den zweiten Grad",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "der Unreinheit,",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Ausgabe ergänzt die Angabe der Unreinheit bei der Steigerung der Kategorien."
+        },
+        {
+          "de": "denn der Ofen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "hat den ersten Grad.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "Die hebräische Objektpartikel vor dem Kriechtier bleibt ohne eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "8:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "eb651839294d736c631d4d9b8006b2a1429fb80925f7233b0cdd4c7f891a938b",
+      "germanMainTextSha256": "e082c8ab75cd761430d71953c288497c7f93dbd15d0dc5c1a40c7b813df7a058"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 5,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "ein Sauerteig-Gefäss,",
+          "he": [
+            0,
+            1
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile בית שאור."
+        },
+        {
+          "de": "mit einem fest anschliessenden",
+          "he": [
+            3,
+            4
+          ],
+          "note": "צמיד פתיל ist die feste Bezeichnung für den dichten Verschluss. Die Ausgabe verdeutlicht ihn als fest anschließenden Deckel."
+        },
+        {
+          "de": "Deckel",
+          "he": [],
+          "displayAt": 3,
+          "note": "„Deckel“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "verschlossen,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "einen Ofen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "getan wird,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "während",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Ausgabe ergänzt „während“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "in jenem",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Sauerteig",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und ein Kriechtier",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sich befinden,",
+          "he": [],
+          "displayAt": 10,
+          "note": "„sich befinden,“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die durch",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "eine Scheidewand",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "getrennt sind,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 14,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "der Ofen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und der Sauerteig",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "War",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "eine Olivengrösse",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Toten",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "darin,",
+          "he": [],
+          "displayAt": 18,
+          "note": "„darin,“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 24,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "sind",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "der Ofen",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "und das Haus",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "und der Sauerteig",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Ausgabe ergänzt „aber“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "dort",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Handbreite",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "im Quadrat",
+          "he": [],
+          "displayAt": 31,
+          "note": "„im Quadrat“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "offen,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 33,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "alles",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            17,
+            27
+          ],
+          "reason": "Die beiden mit אם gebildeten Bedingungen werden durch die Voranstellung „War …/Ist …“ ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "8:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "96473f33a2c85acdeb27bf7f41c2182eec6c86489dd1e6fa3ebb534b9f35e6ef",
+      "germanMainTextSha256": "fb5da9a350fb059d80b6181b231a13ef3b0b706d1fa72a9e27dfe93d820d32b8"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 1,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "ein Kriechtier",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "im Auge",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "des Ofens",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Ausgabe ergänzt „oder“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "des Herdes",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Ausgabe ergänzt „oder“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "des Kuppach",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "dem",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "innern",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Rand",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "nach aussen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "sich findet,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 12,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er rein.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Befindet er sich",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "freien",
+          "he": [],
+          "displayAt": 15,
+          "note": "„freien“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Luftraume,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 20,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "selbst wenn",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 16,
+          "note": "„es“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "eine Olivengrösse",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "einem Toten",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 16,
+          "note": "„ist,“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "dennoch",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Ausgabe ergänzt „dennoch“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Ausgabe ergänzt „aber“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "dort",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "eine Öffnung",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "von einer Quadrat-Handbreite,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 27,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "alles",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4,
+            6
+          ],
+          "reason": "„Im Auge“ wird im Hebräischen bei Herd und Kuppach wiederholt, im Deutschen nur einmal genannt."
+        },
+        {
+          "he": [
+            13,
+            21
+          ],
+          "reason": "Die Konditionalpartikel ist in „Befindet …“ bzw. „Ist …“ durch die Wortstellung wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "8:8",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e7a6b43c96d3088c82a6d5561b6a35d48b0fe835edd79ca31ee0f3f4dfc8b13a",
+      "germanMainTextSha256": "f49f61512e583c4b74931c753acc4d4f6a51b63d2baaea92dda9ac21f701d11a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Findet es sich",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "an der Stelle,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "wo man",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "das Holz",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "hineintut,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 6,
+          "note": "„So“ nimmt die vorangestellte Fallbedingung auf und führt im Deutschen zum Ausspruch des genannten Lehrers."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Jehuda:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Wenn es",
+          "he": [],
+          "displayAt": 7,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "vom",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "äussersten",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Rande",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "weiter hinein",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "liegt,",
+          "he": [],
+          "displayAt": 10,
+          "note": "„liegt,“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 11,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er unrein.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Die Weisen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Wenn es",
+          "he": [],
+          "displayAt": 14,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "vom",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "innern",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Rande",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "nach aussen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "liegt,",
+          "he": [],
+          "displayAt": 17,
+          "note": "„liegt,“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 18,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er rein.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Liegt es",
+          "he": [],
+          "displayAt": 22,
+          "note": "„Liegt es“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "von",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "der dem Orte,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "wo",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Ausgabe ergänzt „wo“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "der Topf",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "steht,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "gegenüberliegenden Stelle",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "weiter hinein,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 26,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er unrein,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "wenn aber",
+          "he": [],
+          "displayAt": 27,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "von",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "dort",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„dort“ nimmt die hebräisch wiederholte Stelle des Kesselaufsetzens insgesamt auf."
+        },
+        {
+          "de": "nach aussen,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ist er rein.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Findet es sich",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "da, wo",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "der Bademeister,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "der Färber",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Ausgabe ergänzt „oder“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "der",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Olivensieder",
+          "he": [
+            41,
+            42
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile שלשולקי זיתים."
+        },
+        {
+          "de": "sitzt,.",
+          "he": [
+            34,
+            37,
+            40
+          ],
+          "note": "„sitzt“ ist das gemeinsame Prädikat der drei Personen. Kaufmann wiederholt für jede Person das Wort für Sitzen."
+        },
+        {
+          "de": "ist er rein.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Er ist",
+          "he": [],
+          "displayAt": 45,
+          "note": "„Er ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "nur",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 46,
+          "note": "Die Ausgabe ergänzt „dann“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "wenn es sich",
+          "he": [],
+          "displayAt": 47,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "vom",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "Verschluss",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "und weiter hinein",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "findet.",
+          "he": [],
+          "displayAt": 49,
+          "note": "„findet.“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            36,
+            39
+          ],
+          "reason": "Bei Färber und Olivensieder wird der „Ort“ im Deutschen nicht noch einmal genannt."
+        },
+        {
+          "he": [
+            44
+          ],
+          "reason": "אין … אלא schränkt hier mit einer Negation ein. Die deutsche Ausgabe drückt das mit „nur“ positiv aus."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "8:9",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "1900bf602b348dbfb1f18d2b8aa5945cc438da2e7bfad3070a72376bbe8daee2",
+      "germanMainTextSha256": "6f8a2723ba99bae55d16fd78da957946b4c1ee6a3bda4770b6fa5c38c9d66c5a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Schmelzofen,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "an welchem",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ein Ort",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "zum Zusetzen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "(eines Topfes)",
+          "he": [],
+          "displayAt": 4,
+          "note": "„(eines Topfes)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "sich befindet,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ebenso",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der Ofen",
+          "he": [],
+          "displayAt": 6,
+          "note": "„der Ofen“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "der",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Glas-Erzeuger,",
+          "he": [
+            6,
+            7
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile ושלעושה זכוכית."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "an ihm",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ein Ort",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "zum Zusetzen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "sich befindet,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Der Brennofen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "der Kalk-Erzeuger,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "der Glaser",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "und der Töpfer",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Der grosse Backofen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Leisten",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "hat,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ein Dach",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "hat.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Rabban",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Gamliël",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "einen Saum",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "hat.",
+          "he": [
+            36
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            37
+          ],
+          "reason": "Das zusammengeschriebene להספיות schließt לה („ihm/ihr“) und ספיות („Ränder/Säume“) ein."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "8:10",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "a03a1ceb0eb973dcbef7955491c57b32d77b7f7683849ba675f7e84bd36319b6",
+      "germanMainTextSha256": "1879d2f642f1c9b14e4ce547fb72fcef2305a4c5999a68aff453b31f189df3f3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "jemand,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "den",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "an einem Toten",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Verunreinigter",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "berührt hat,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Speisen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und Getränke",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Munde",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Ausgabe ergänzt „und“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "den Kopf",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "in den Raum",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Ofens",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "steckt,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 13,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "verunreinigen sie ihn.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 14,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "wieder",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ein Reiner",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Speisen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "und Getränke",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Munde",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Ausgabe ergänzt „und“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "den Kopf",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "in den Raum",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Ofens",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "steckt,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 25,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "werden sie unrein.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 26,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "jemand",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Feigenkuchen",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Händen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "isst",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Ausgabe ergänzt „und“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "die Hand",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "den Mund",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "steckt,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ein Steinchen",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "herauszunehmen,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 40,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "erklärt ihn",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Meïr",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "für unrein,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            42,
+            43
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile י הודה."
+        },
+        {
+          "de": "für rein.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "er ihn gewendet hat,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "ist er unrein,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "ist er rein.",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "dabei",
+          "he": [],
+          "displayAt": 56,
+          "note": "„dabei“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "einen Pondion",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "Munde,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 62,
+          "note": "„So“ nimmt die vorangestellte Fallbedingung auf und führt im Deutschen zum Ausspruch des genannten Lehrers."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "Jose,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "dies",
+          "he": [],
+          "displayAt": 64,
+          "note": "Die Ausgabe ergänzt „dies“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "des Durstes wegen",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "geschah,",
+          "he": [],
+          "displayAt": 64,
+          "note": "„geschah,“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 65,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist jener unrein.",
+          "he": [
+            65
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            36
+          ],
+          "reason": "Das Objektzeichen vor „ein Steinchen“ hat keine eigene deutsche Entsprechung."
+        },
+        {
+          "he": [
+            53
+          ],
+          "reason": "הפך, „gewendet“, wird im zweiten Fall nach „wenn nicht“ nur mitverstanden."
+        },
+        {
+          "he": [
+            55
+          ],
+          "reason": "Die Bedingung אם ist in der Voranstellung „Hatte er …“ ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "8:11",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "555113c51a3bf8fb50f180014829f6a41a96f7060f700ca2f094bd8fd3cca989",
+      "germanMainTextSha256": "cf30a6b75282173a0c754b00f59bf6b82e777811c9dd98ab75361159191fd5bc"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 1,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "einer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "(unreinen)",
+          "he": [],
+          "displayAt": 0,
+          "note": "„(unreinen)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Frau",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Milch",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "aus der Brust",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "trieft",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "in den Hohlraum",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "des Ofens",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "fällt,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 7,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist dieser unrein;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "unreine",
+          "he": [],
+          "displayAt": 8,
+          "note": "„unreine“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Flüssigkeit",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "verunreinigt,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "mag sie",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Ausgabe ergänzt „mag sie“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "mit Willen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "unwillkürlich",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile ושלא לרצון."
+        },
+        {
+          "de": "auf etwas gegeben worden sein.",
+          "he": [],
+          "displayAt": 10,
+          "note": "„auf etwas gegeben worden sein.“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Fegt sie",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "(den Ofen)",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "aus,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "sticht sich",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "an einem Splitter,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "so dass",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "herauskommt,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "sie verbrennt sich",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "und steckt",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "den Finger",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "den Mund,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 26,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "wird er unrein.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            18
+          ],
+          "reason": "ממנה („aus ihr“) wird beim Austreten des Bluts nicht als eigenes deutsches Wort ausgedrückt."
+        }
+      ]
+    }
+  }
+]
