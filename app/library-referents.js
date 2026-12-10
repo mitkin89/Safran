@@ -37,7 +37,7 @@ window.LibraryReferents = (() => {
     const rows = () => { // markierte Verse in Leserichtung; bei „gemeinsam“ nur Verse mit allen Einträgen
       const out = [];
       for (const row of root.querySelectorAll('.row[data-l]')) {
-        const slots = new Set([...row.querySelectorAll('.w.ref-mark')].map(w => w.dataset.refSlot));
+        const slots = new Set([...row.querySelectorAll('.ref-mark')].map(w => w.dataset.refSlot));
         if (slots.size && (!both || entries.length < 2 || slots.size === entries.length)) out.push(row);
       }
       return out;
@@ -73,7 +73,7 @@ window.LibraryReferents = (() => {
     }
     function sync() {
       frame = 0;
-      root.querySelectorAll('.w.ref-mark').forEach(w => { w.classList.remove('ref-mark'); delete w.dataset.refKind; delete w.dataset.refSlot; });
+      root.querySelectorAll('.ref-mark').forEach(w => { w.classList.remove('ref-mark'); delete w.dataset.refKind; delete w.dataset.refSlot; });
       const c = context();
       if (entries.length && (!c || c.book !== book || String(c.chap) !== String(chap))) { entries = []; pos = -1; }
       if (entries.length) {

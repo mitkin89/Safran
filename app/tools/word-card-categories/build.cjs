@@ -20,7 +20,7 @@ const D = load('word-card-corpora-data.js').WORD_CARD_CORPORA, heads = new Map()
 for (const [head, rows] of Object.entries(D.hebrew)) for (const [, morph, packed] of rows) {
   const corpus = D.works[D.places[packed[0]][0]][3]; if (corpus !== 'Mishnah' && corpus !== 'Tosefta') continue;
   const k = fold(head); if (!k) continue;
-  const h = heads.get(k) || {noun: false, verb: false, spell: new Set()}; heads.set(k, h); if (pointed(head)) h.spell.add(pointing(head));
+  const h = heads.get(k) || {noun: false, verb: false, spell: new Set(), orig: []}; heads.set(k, h); if (!h.orig.includes(head)) h.orig.push(head); if (pointed(head)) h.spell.add(pointing(head));
   if (corpus === 'Mishnah') { const seg = String(morph).replace(/^H/, '').split('/').find(p => /^[NVA]/.test(p)) || ''; if (/^[NA]/.test(seg)) h.noun = true; if (/^V/.test(seg)) h.verb = true; }
   else if (morph?.pos?.includes('Verb')) h.verb = true; else h.noun = true;
 }
@@ -123,9 +123,16 @@ const NOUNS = new Set(load('mishnah-german-case.js').MISHNAH_GERMAN_CAPITALISED)
 const nounsOf = (text, caps) => { const ws = text.split(/[\s,.;:!?()\[\]„“"…]+/).filter(Boolean);
   return ws.filter((w, i) => { const l = w.toLowerCase(); if (DE_SKIP.has(l)) return false; if (caps) return NOUNS.has(l.normalize('NFC').replace(/\p{M}/gu, ''));
     return /^[A-ZÄÖÜ]/.test(w) && (i > 0 || NOUNS.has(l)); }); };
+// zusammengesetzte Wörter: der längste bekannte Schlussteil („Grünkraut“ → Kraut, „Kohlenpfanne“ → Pfanne)
+// Ergänzung für häufige Sachwörter der Mischna, die als Übersetzung im Tanach fehlen oder zu selten sind (redaktionell)
+const DE_EXTRA_RAW = {Gemüse: '001003001', Kraut: '001003001', Leuchte: '001004001012', Laterne: '001004001012', Fass: '001004001003', Trichter: '001004001003', Spund: '001004001003',
+  Traube: '001004003004', Schreibzeug: '001004001014', Getränk: '001006007', Kriechtier: '001001002001006', Hohlgefäß: '001004001003', Topfscherbe: '001004001003', Glas: '001006009', Ofen: '001004001007', Bank: '001004001008', Haut: '001001002', Mund: '001001002', Knochen: '001001002', Fell: '001001002',
+  Röhre: '001004001', Kamm: '001004001017', Nadel: '001004001017', Messer: '001004001017', Sieb: '001004001003', Becher: '001004001003', Flasche: '001004001003'};
+const DE_EXTRA = Object.fromEntries(Object.entries(DE_EXTRA_RAW).map(([w, c]) => [deStem(w), c]));
+const deLookup = w => { const st = deStem(w); if (DE_EXTRA[st]) return DE_EXTRA[st]; if (deCat.has(st)) return deCat.get(st); for (let i = 1; i <= st.length - 4; i++) { const t = st.slice(i); if (deCat.has(t)) return deCat.get(t); } return null; };
 const MT = D.mishnah, renderCode = (loc, token) => { const tr = MT?.translations?.[loc]; if (!tr) return null; const votes = new Map();
   for (const [j, id] of [tr[token * 2], tr[token * 2 + 1]].entries()) { const text = MT.text[id]; if (!text) continue;
-    for (const w of nounsOf(text, j === 1)) { const c = deCat.get(deStem(w)); if (c) votes.set(c, (votes.get(c) || 0) + 1); } }
+    for (const w of nounsOf(text, j === 1)) { const c = deLookup(w); if (c) votes.set(c, (votes.get(c) || 0) + 1); } }
   const best = [...votes].sort((a, b) => b[1] - a[1]); return best.length && (best.length === 1 || best[0][1] > best[1][1]) ? best[0][0] : null; };
 // 5c. Levy, Neuhebräisches Wörterbuch: die deutsche Bedeutungsangabe am Anfang des Artikels (bis zur ersten Belegstelle),
 // deren Substantive über dieselbe Tanach-Zuordnung eingeordnet werden („חָבִית f. Fass“, „פָּנָס m. Leuchte, Laterne“).
@@ -185,6 +192,20 @@ const isPlantCode = c => c.startsWith('001003') || c.startsWith('001004003');
 
 // Levys erste Bedeutungsangabe als Kurzbedeutung (dg) für Grundformen ohne Mischna-Bedeutung (z. B. Wörter nur der Tosefta)
 for (const [k, x] of levyGloss) (out[k] ||= {}).dg = x.g;
+// 5e. Lieberman (Tosefta Kifschuta): geprüfte Liste seiner Bestimmungen (lieberman-review.json), je Grundform mit Stelle
+const LB = JSON.parse(fs.readFileSync(path.join(__dirname, 'lieberman-review.json'), 'utf8'));
+let lbN = 0; for (const [tr, ref, head, id, gr, cat] of LB.entries) { const k = fold(head); if (!k) continue; const w = out[k] || (out[k] = {});
+  (w.lb ||= []).push([id, gr, cat, 'Tosefta Kifshutah on ' + tr + ' ' + ref]); lbN++; }
+// 5f. Kurzbedeutung der Grundform (Safrans Mischna-Bedeutungen, sonst Levy): ihre Substantive über die Tanach-Zuordnung (gc);
+// enthält sie kein Substantiv („jeder“, „lösen“, „Feines“), ist das Wort kein Ding (gn)
+const MM = require(path.join(ROOT, 'mishnah-meanings.js')); let glossN = 0;
+for (const [k, h] of heads) { if (!h.noun) continue;
+  let g = ''; for (const head of h.orig) for (const m of ['HNcmsa', 'HNcfsa']) { if (g) break; const r = MM.lookup({lemma: head, morph: m}, 'de'); if (r?.text) g = r.text; }
+  if (!g) g = out[k]?.dg || levyGloss.get(k)?.g || ''; if (!g) continue;
+  const first = g.split(/[;(]/)[0], nouns = first.split(/[\s,.:!?]+/).filter(x => /^[A-ZÄÖÜ][a-zäöüß]{2,}/.test(x) && !/^(Pl|Adj|Stw|Name)$/.test(x));
+  const concrete = c => c === '001001002' || /^(001001002001|001003|001004|001005|001006)/.test(c); // mit Körperteilen
+  const code = nouns.map(deLookup).find(c => c && concrete(c));
+  const w = out[k] || (out[k] = {}); if (code) { w.gc = code; glossN++; } else if (!nouns.length) w.gn = 1; else w.gu = 1; }
 let levyN = 0, jaN = 0; for (const [k, h] of heads) { if (!h.noun) continue; const c = levyCode(k, h.spell); if (c) { (out[k] ||= {}).lv = c; levyN++; } const j = jastrowCode(k, h.spell); if (j) { (out[k] ||= {}).ja = j; jaN++; } }
 // 6. Je Traktat die Wörter mit Kategorie: Kapitel → [[Absatz, Wort, Grundform-Nr.], …] für den Überblick „Dinge“
 const outDir = path.join(ROOT, 'word-card-categories'); fs.rmSync(outDir, {recursive: true, force: true}); fs.mkdirSync(outDir);
@@ -212,4 +233,4 @@ for (const [title, b] of books) {
 for (const [k, r] of rHead) { const w = out[k] || (out[k] = {}); w.r = [...r].sort((a, b) => b[1] - a[1]); }
 fs.writeFileSync(path.join(ROOT, 'word-card-categories.js'), '// Erzeugt von tools/word-card-categories/build.cjs. SDBH-Kategorien aus MACULA Hebrew (CC BY-SA 4.0); Löw und Krauss nach ihren Registern in Safran.\nwindow.WORD_CARD_CATEGORIES=' + JSON.stringify(out) + ';\n');
 const count = f => Object.values(out).filter(w => w[f]).length;
-console.log({levy: levyN, jastrow: jaN, enStems: enCat.size, rendering: rHead.size, deStems: deCat.size, heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});
+console.log({gloss: glossN, lieberman: lbN, levy: levyN, jastrow: jaN, enStems: enCat.size, rendering: rHead.size, deStems: deCat.size, heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});

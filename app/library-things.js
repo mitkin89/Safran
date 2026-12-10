@@ -123,11 +123,21 @@ window.LibraryThings = (() => {
   const rabbinicSdbh = (w, head) => !w ? null : /[\u05b0-\u05bb]/.test(String(head).normalize('NFD')) && w.sp ? (w.sp[pointing(head)] || null) : (w.s || null);
   // Hauptkategorie einer Mischna-/Tosefta-Grundform: zuerst die deutschen Wiedergaben an diesen Stellen (codes), dann die der ganzen
   // Mischna (w.r, ab 70 % und drei Belegen), dann Levys Bedeutungsangabe (w.lv), sonst das gleich geschriebene Tanach-Wort; {code, src: 'de' | 'levy' | 'tanach'} oder null
+  // eigene Kategorien aus Liebermans Bestimmungen (Tosefta Kifschuta), für die SDBH keine eigene Gruppe hat
+  const LB = { 'lb:geraete': 'Geräte und Maschinen', 'lb:wasser': 'Wasserbauten', 'lb:muenzen': 'Münzen', 'lb:heil': 'Heilmittel' };
+  const describeCode = code => { if (LB[code]) { const t = window.I18N ? window.I18N.t(LB[code]) : LB[code]; return { code, top: t, fine: '', en: LB[code] }; } return describeList([[code, 1]])[0]; };
   function rabbinicMain(w, head, codes = []) {
+    if (w?.lb) return { code: w.lb[0][2], src: 'lieberman' }; // Liebermans Bestimmung an der Stelle
+    if (w?.gn) return null; // die Kurzbedeutung enthält kein Substantiv: kein Ding
+    if (w?.gc) return { code: w.gc, src: 'gloss' }; // Substantiv der Kurzbedeutung
     const maj = (pairs, share, min) => { const tot = pairs.reduce((t, x) => t + x[1], 0), top = [...pairs].sort((a, b) => b[1] - a[1])[0]; return top && top[1] >= min && top[1] >= share * tot ? top[0] : null; };
+    // Wiedergaben nur, wenn keine Kurzbedeutung vorliegt: bei Wörtern für Teile und Maße („Rücken“, „Mitte“, „Hälfte“) führen sie in die Irre
+    if (!w?.gu) {
     const cnt = new Map(); for (const c of codes) if (c) cnt.set(c, (cnt.get(c) || 0) + 1);
     const tc = cnt.size ? maj([...cnt], 0.6, 1) : null; if (tc) return { code: tc, src: 'de' };
     const rc = w?.r ? maj(w.r, 0.7, 3) : null; if (rc) return { code: rc, src: 'de' };
+    }
+    if (w?.gu) return null; // Kurzbedeutung ohne Sachwort („Rücken“, „Mitte“, „Saum“): keine Ersatzquellen
     if (w?.lv) return { code: w.lv, src: 'levy' }; // Bedeutungsangabe bei Levy
     if (w?.ja) return { code: w.ja, src: 'jastrow' }; // Bedeutungsangabe bei Jastrow
     const sd = rabbinicSdbh(w, head); return sd ? { code: describeList(sd)[0].code, src: 'tanach' } : null;
@@ -143,6 +153,6 @@ window.LibraryThings = (() => {
     });
   }
   const codes = () => Object.keys(window.SDBH_LABELS || DE).filter(c => !isPeople(c) && !['001', '001001', '003', '003001'].includes(c));
-  return { load, loadLabels, loadLexicon, categoriesOf, describeList, rabbinicSdbh, rabbinicMain, plantCode, name, inChapter, overview, finest, search, positions, lemmaKey, codes, BOOKS, DE, GROUPS };
+  return { load, loadLabels, loadLexicon, categoriesOf, describeList, describeCode, LB, rabbinicSdbh, rabbinicMain, plantCode, name, inChapter, overview, finest, search, positions, lemmaKey, codes, BOOKS, DE, GROUPS };
 })();
 if (typeof module !== 'undefined') module.exports = window.LibraryThings;

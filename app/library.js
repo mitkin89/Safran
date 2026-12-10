@@ -3924,25 +3924,34 @@
       // Kurzbedeutung wie im Tanach neben dem Wort: Safrans Mischna-Bedeutung, sonst Levy
       const gloss = head => { for (const m of ['HNcmsa', 'HNcfsa']) { const r = M?.lookup({ lemma: head, morph: m }, I18N.lang === 'de' ? 'de' : 'en'); if (r?.text) return r.text.split(';')[0]; } return I18N.lang === 'de' ? (W?.[fold(head)]?.dg || '').split(/[,;]/)[0] : ''; };
       const groups = new Map(), put = (key, label, w, tip, search) => { if (!groups.has(key)) groups.set(key, { label, search, items: [] }); groups.get(key).items.push({ ...w, tip }); };
-      const desc = code => { const d = TH.describeList([[code, 1]])[0]; return d.top + (d.fine ? ' › ' + d.fine : ''); };
-      const SRC = { de: 'nach den deutschen Übersetzungen', levy: 'nach Levy', jastrow: 'nach Jastrow', tanach: 'wie im Tanach' };
+      const desc = code => { const d = TH.describeCode(code); return d.top + (d.fine ? ' › ' + d.fine : ''); };
+      const SRC = { de: 'nach den deutschen Übersetzungen', levy: 'nach Levy', jastrow: 'nach Jastrow', tanach: 'wie im Tanach', lieberman: 'nach Lieberman' };
       for (const w of words.values()) {
-        const c = W?.[fold(w.head)], main = TH.rabbinicMain(c, w.head, w.codes), g = main && TH.GROUPS.find(x => x[2](main.code));
-        const loew = c?.l && (!main || TH.plantCode(main.code)) ? c.l : null;
-        const tip = [main ? desc(main.code) + ' (' + I18N.t(SRC[main.src]) + ')' : '', ...(loew || []).slice(0, 1).map(x => 'Löw: ' + x[0]), ...(c?.k || []).slice(0, 2).map(x => I18N.t('besprochen bei Krauss') + ': ' + x[0].split(' › ').pop())].filter(Boolean).join('\n');
-        if (g && g[0] !== 'other') put(g[0], g[1], w, tip, 'grp:' + g[0]);
+        const c = W?.[fold(w.head)]; if (c?.gn && !c.lb) continue; // Kurzbedeutung ohne Substantiv („jeder“, „Mitte“): kein Ding
+        // Liebermans Bestimmung an genau dieser Stelle (gleich geschriebene Wörter können anderswo anderes bedeuten)
+        const lbHere = (c?.lb || []).find(x => x[3].startsWith('Tosefta Kifshutah on ' + title.replace(/^Tosefta | \(Lieberman\)$/g, '') + ' ' + chap + ':'));
+        const main = lbHere ? { code: lbHere[2], src: 'lieberman' } : TH.rabbinicMain(c && c.lb ? { ...c, lb: null } : c, w.head, w.codes), g = main && TH.GROUPS.find(x => x[2](main.code));
+        const loew = c?.l && !c.gu && !c.gn && (!main || TH.plantCode(main.code)) ? c.l : null; // keine Pflanze, wenn die Kurzbedeutung etwas anderes sagt (אָב „Vater“)
+        const tip = [main ? desc(main.code) + ' (' + I18N.t(SRC[main.src]) + ')' : '', ...(lbHere ? [lbHere] : []).map(x => 'Lieberman: ' + x[0] + (x[1] ? ' (' + x[1] + ')' : '')), ...(loew || []).slice(0, 1).map(x => 'Löw: ' + x[0]), ...(c?.k || []).slice(0, 2).map(x => I18N.t('besprochen bei Krauss') + ': ' + x[0].split(' › ').pop())].filter(Boolean).join('\n');
+        w.fine = main && !TH.LB[main.code] && main.code !== '001001002' ? TH.describeCode(main.code).fine : ''; // „Lebewesen“ ist bei „Körper“ keine Unterkategorie
+        if (main && TH.LB[main.code]) put(main.code, TH.LB[main.code], w, tip, null);
+        else if (g && g[0] !== 'other') put(g[0], g[1], w, tip, 'grp:' + g[0]);
         else if (loew) put('plants', 'Pflanzen', w, tip, 'grp:plants');
         else if (!main && c?.k) put('krauss', 'Ohne Kategorie, bei Krauss besprochen', w, tip, null);
       }
-      const order = TH.GROUPS.map(g => g[0]), keys = [...groups.keys()].sort((a, b) => { const x = order.indexOf(a), y = order.indexOf(b); return (x < 0 ? 99 : x) - (y < 0 ? 99 : y); });
+      const order = [...TH.GROUPS.map(g => g[0]).slice(0, -1), ...Object.keys(TH.LB)], keys = [...groups.keys()].sort((a, b) => { const x = order.indexOf(a), y = order.indexOf(b); return (x < 0 ? 99 : x) - (y < 0 ? 99 : y); });
       const corpus = /^Tosefta /.test(title) ? 'Tosefta' : 'Mishnah';
       let n = 0;
+      const chip = it => { n++; const gl = gloss(it.head);
+        return `<button type="button" class="apChip" data-th-pos="${esc(JSON.stringify(it.pos))}" data-rc-head="${esc(it.head)}" data-rc-corpus="${corpus}" data-th-title="${esc(it.head + (gl ? ' ' + gl : ''))}" title="${esc(it.tip + '\n' + I18N.t('Im Kapitel markieren'))}"><bdi lang="he" dir="rtl">${esc(it.head)}</bdi>${gl ? ' ' + esc(gl) : ''}${it.pos.length > 1 ? ` <small class="muted">×${it.pos.length}</small>` : ''}</button>`; };
+      // innerhalb einer Gruppe nach der feineren Kategorie (Gefäße, Einrichtung, Leuchter …), wenn es mehrere gibt
       const html = `<div class="apThGrid">` + keys.map(k => { const g = groups.get(k); g.items.sort((a, b) => b.pos.length - a.pos.length || a.head.localeCompare(b.head, 'he'));
-        const label = g.search ? `<button type="button" class="apThG apThSearch" data-th-code="${g.search}" title="${esc(I18N.t('Alle Stellen dieser Gruppe im Tanach'))}">${esc(I18N.t(g.label))}</button>` : `<span class="apThG muted">${esc(I18N.t(g.label))}</span>`;
-        return label + '<div class="apThChips">' + g.items.map(it => { n++; const gl = gloss(it.head);
-          return `<button type="button" class="apChip" data-th-pos="${esc(JSON.stringify(it.pos))}" data-rc-head="${esc(it.head)}" data-rc-corpus="${corpus}" data-th-title="${esc(it.head + (gl ? ' ' + gl : ''))}" title="${esc(it.tip + '\n' + I18N.t('Im Kapitel markieren'))}"><bdi lang="he" dir="rtl">${esc(it.head)}</bdi>${gl ? ' ' + esc(gl) : ''}${it.pos.length > 1 ? ` <small class="muted">×${it.pos.length}</small>` : ''}</button>`; }).join('') + '</div>'; }).join('') + '</div>';
-      const src = `<p class="apSrcLine muted">${esc(I18N.t('Klick auf ein Wort markiert es im Kapitel, Klick auf die Gruppe sucht sie im Tanach'))} · ${esc(I18N.t('Kategorien nach den deutschen Übersetzungen (Mischnajot, Goldschmidt), Levy und dem Tanach'))} (SDBH/MACULA) · Löw · Krauss</p>`;
-      apSet('things', n, n ? apThPick(TH) + html + src : ''); apRestore();
+        const subs = new Map(); for (const it of g.items) { const f = it.fine || ''; if (!subs.has(f)) subs.set(f, []); subs.get(f).push(it); }
+        const label = `<span class="apThG muted">${esc(I18N.t(g.label))}</span>`;
+        const body = subs.size > 1 ? [...subs].sort((a, b) => (a[0] ? 0 : 1) - (b[0] ? 0 : 1) || b[1].length - a[1].length).map(([f, its]) => `<div class="apThSub2">${f ? `<span class="apThSubL muted">${esc(f)}</span>` : ''}${its.map(chip).join('')}</div>`).join('') : g.items.map(chip).join('');
+        return label + '<div class="apThChips">' + body + '</div>'; }).join('') + '</div>';
+      const src = `<p class="apSrcLine muted">${esc(I18N.t('Klick auf ein Wort markiert es im Kapitel'))} · ${esc(I18N.t('Kategorien nach den deutschen Übersetzungen (Mischnajot, Goldschmidt), Levy und dem Tanach'))} (SDBH/MACULA) · Löw · Krauss${/^Tosefta /.test(title) ? ' · Lieberman, Tosefta Kifschuta' : ''}</p>`;
+      apSet('things', n, n ? html + src : ''); apRestore();
     } catch { if (token === AP.token) apSet('things', 0, ''); }
   }
   const apThPick = TH => `<div class="apThPick"><select class="apThSel" aria-label="${esc(I18N.t('Kategorie im ganzen Tanach suchen'))}"><option value="">${esc(I18N.t('Feinere Kategorie im Tanach suchen …'))}</option>${TH.codes().filter(c => !c.startsWith('003')).map(c => `<option value="${esc(c)}">${'\u2003'.repeat(Math.max(0, c.length / 3 - 2))}${esc(TH.name(c).de)}</option>`).join('')}</select></div>`;

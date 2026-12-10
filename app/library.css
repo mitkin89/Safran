@@ -561,10 +561,10 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #wpop { position: fixed; z-index: 60; width: 300px; max-width: calc(100vw - 16px); max-height: calc(100vh - 16px); overflow-y: auto; background: var(--card); color: var(--fg); border: 1px solid var(--accent); border-radius: 8px; box-shadow: 0 6px 24px rgba(0,0,0,.25); padding: 8px 10px; font-size: 13px; line-height: 1.45; }
 #rOut.syntax-jump { padding-bottom: 50vh; }
 #rOut .w.macula-mark { outline: 1px solid var(--accent); outline-offset: 1px; border-radius: 2px; }
-#rOut .w.ref-mark { background: color-mix(in srgb, var(--accent) 28%, transparent); border-radius: 3px; }
-#rOut .w.ref-mark[data-ref-kind="p"], #rOut .w.ref-mark[data-ref-kind="s"] { background: color-mix(in srgb, var(--accent) 16%, transparent); text-decoration: underline dotted var(--accent); text-underline-offset: 4px; }
-#rOut .ilg:has(> .ilw .w.ref-mark) > .ilt { background: color-mix(in srgb, var(--accent) 22%, transparent); border-radius: 3px; }
-#rOut .ilg:has(> .ilw .w.ref-mark[data-ref-kind="p"]) > .ilt, #rOut .ilg:has(> .ilw .w.ref-mark[data-ref-kind="s"]) > .ilt { background: color-mix(in srgb, var(--accent) 12%, transparent); text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
+#rOut :is(.w,.mhw,.tosefta-word).ref-mark { background: color-mix(in srgb, var(--accent) 28%, transparent); border-radius: 3px; }
+#rOut :is(.w,.mhw,.tosefta-word).ref-mark[data-ref-kind="p"], #rOut :is(.w,.mhw,.tosefta-word).ref-mark[data-ref-kind="s"] { background: color-mix(in srgb, var(--accent) 16%, transparent); text-decoration: underline dotted var(--accent); text-underline-offset: 4px; }
+#rOut .ilg:has(> .ilw :is(.w,.mhw).ref-mark) > .ilt { background: color-mix(in srgb, var(--accent) 22%, transparent); border-radius: 3px; }
+#rOut .ilg:has(> .ilw :is(.w,.mhw).ref-mark[data-ref-kind="p"]) > .ilt, #rOut .ilg:has(> .ilw :is(.w,.mhw).ref-mark[data-ref-kind="s"]) > .ilt { background: color-mix(in srgb, var(--accent) 12%, transparent); text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
 :is(#wcBody,#fmBody,#fmCorpusBody) .wcTrCx .ln .wcCx { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 1px; margin: 0 0 6px 0; padding-inline-start: 8px; border-inline-start: 2px solid var(--line); font-size: 13px; color: var(--muted); }
 :is(#wcBody,#fmBody,#fmCorpusBody) .wcTrCx .ln .wcCx mark { background: color-mix(in srgb, var(--accent) 25%, transparent); color: var(--fg, inherit); border-radius: 3px; padding: 0 2px; }
 :is(#wcBody,#fmBody,#fmCorpusBody) .wcTrCx .ln .wcCxHe { font-size: 15px; }
@@ -630,11 +630,11 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #refMarkStatus .rmBoth[aria-pressed=true]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 18%,transparent)}
 #refMarkStatus .rmAct{border-color:var(--accent)}
 /* Farben je Eintrag (bis zu drei): erster wie bisher die Akzentfarbe, dann Orange und Grün */
-#refMarkStatus .rmE[data-slot="0"],#rOut .w.ref-mark[data-ref-slot="0"]{--rm-c:color-mix(in srgb,var(--accent) 28%,transparent)}
-#refMarkStatus .rmE[data-slot="1"],#rOut .w.ref-mark[data-ref-slot="1"]{--rm-c:color-mix(in srgb,#e8913a 34%,transparent)}
-#refMarkStatus .rmE[data-slot="2"],#rOut .w.ref-mark[data-ref-slot="2"]{--rm-c:color-mix(in srgb,#4fb36b 32%,transparent)}
-#rOut .w.ref-mark[data-ref-slot]{background:var(--rm-c)}
-#rOut .w.ref-mark[data-ref-slot][data-ref-kind="p"],#rOut .w.ref-mark[data-ref-slot][data-ref-kind="s"]{background:color-mix(in srgb,var(--rm-c) 60%,transparent)}
+#refMarkStatus .rmE[data-slot="0"],#rOut :is(.w,.mhw,.tosefta-word).ref-mark[data-ref-slot="0"]{--rm-c:color-mix(in srgb,var(--accent) 28%,transparent)}
+#refMarkStatus .rmE[data-slot="1"],#rOut :is(.w,.mhw,.tosefta-word).ref-mark[data-ref-slot="1"]{--rm-c:color-mix(in srgb,#e8913a 34%,transparent)}
+#refMarkStatus .rmE[data-slot="2"],#rOut :is(.w,.mhw,.tosefta-word).ref-mark[data-ref-slot="2"]{--rm-c:color-mix(in srgb,#4fb36b 32%,transparent)}
+#rOut :is(.w,.mhw,.tosefta-word).ref-mark[data-ref-slot]{background:var(--rm-c)}
+#rOut :is(.w,.mhw,.tosefta-word).ref-mark[data-ref-slot][data-ref-kind="p"],#rOut :is(.w,.mhw,.tosefta-word).ref-mark[data-ref-slot][data-ref-kind="s"]{background:color-mix(in srgb,var(--rm-c) 60%,transparent)}
 #wpop .refSec .refLine { margin: 2px 0; }
 #wpop .refSec .refMarkBtn { margin-inline-start: 4px; font-size: 12px; }
 .macula-roles h4 { margin: 0 0 4px; }
@@ -3842,3 +3842,5 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #fmHead .fmCat:hover { text-decoration: underline; }
 #fmHead .fmCats { display: block; flex-basis: 100%; margin-top: 4px; font-size: 14px; color: var(--muted); }
 #fmHead .fmCats .fmCatSrc { color: var(--muted); }
+#apBody .apThSub2 { display: flex; flex-wrap: wrap; gap: 4px; align-items: baseline; width: 100%; }
+#apBody .apThSubL { font-size: 12px; min-width: 7em; }
