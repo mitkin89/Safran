@@ -130,20 +130,24 @@ const MT = D.mishnah, renderCode = (loc, token) => { const tr = MT?.translations
 // 5c. Levy, Neuhebräisches Wörterbuch: die deutsche Bedeutungsangabe am Anfang des Artikels (bis zur ersten Belegstelle),
 // deren Substantive über dieselbe Tanach-Zuordnung eingeordnet werden („חָבִית f. Fass“, „פָּנָס m. Leuchte, Laterne“).
 // So bekommen auch Wörter der Tosefta, die in der Mischna fehlen, eine Kategorie. Punktierte Grundform: nur gleich punktierte Artikel.
-const LV = dict('e8d290b744f6'), levy = new Map();
+const LV = dict('e8d290b744f6'), levy = new Map(), levyGloss = new Map();
 LV.heads.forEach((hs, i) => {
   const t = LV.html[i].replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
   const lead = t.split(' ')[0].replace(/[‎,]/g, '');
   let def = t.slice(t.indexOf(' ') + 1).replace(/^([^A-ZÄÖÜ]*?)\b(?:m|f|n|pl|adj|Adj|Plur|masc|fem)\.\s*/, '').replace(/\([^)]*\)/g, ' ');
   const stop = def.search(/[\u05d0-\u05ea]|\b(?:[A-Z][a-z]{0,6}\.\s*(?:[IVX]+|\d))|\bs\. d\.|\bvgl\./); if (stop >= 0) def = def.slice(0, stop);
   def = def.split(/—|\b2\)/)[0]; // nur die erste Bedeutung
+  // bis vor die erste Belegstelle („B. kam. 98ᵃ“, „j. Pea II“)
+  const gloss = def.replace(/^\s*1\)\s*/, '').replace(/\s+/g, ' ').split(/\.\s+(?=\S*[\dᵃᵇᶜᵈ]|[A-Za-z]{1,6}\.|[a-z]{1,3}(?:\s|$))/)[0].replace(/\.\s*\S{1,3}$/, '').replace(/[\s,;.:]+$/, '').trim();
   const nouns = def.split(/[\s,.;:!?()\[\]„“"…]+/).filter(w => /^[A-ZÄÖÜ][a-zäöüß]{2,}$/.test(w) && !/^(Stw|Das|Ebenso|Ferner|Davon|Bildl|Trop|Pl|Plur|Name)$/.test(w));
   // nur gegenständliche Kategorien (Tiere, Pflanzen, Erzeugnisse, Bauten, Stoffe): Körper, Menschen und Weltall
   // ergeben sich bei Levy zu oft aus abstrakten Umschreibungen („Augenblick“, „Geschöpf“)
   const concrete = c => /^(001001002001|001003|001004|001005001|001006)/.test(c);
   const votes = new Map(); for (const w of nouns.slice(0, 3)) { const c = deCat.get(deStem(w)); if (c && concrete(c)) votes.set(c, (votes.get(c) || 0) + 1); }
-  if (!votes.size) return;
-  for (const h of hs) { const k = fold(h); if (k.length < 2 || !heads.has(k)) continue; const a = levy.get(k) || []; a.push({p: pointed(lead) ? pointing(lead) : '', votes}); levy.set(k, a); }
+  for (const h of hs) { const k = fold(h); if (k.length < 2 || !heads.has(k)) continue;
+    const g = gloss.replace(/^(?:Adj\.?|eig\.|N\. a\.)\s*/, '').replace(/(?:[;,]\s*|\s)(?:u|insbes|zuw|gew|vgl|s|bes|übrtr|trop)\.?$/, '').trim();
+    if (g.length <= 60 && /^[A-ZÄÖÜa-zäöü]/.test(g) && /[A-Za-zäöüß]{4,}/.test(g) && !levyGloss.has(k)) levyGloss.set(k, {p: pointed(lead) ? pointing(lead) : '', g});
+    if (!votes.size) continue; const a = levy.get(k) || []; a.push({p: pointed(lead) ? pointing(lead) : '', votes}); levy.set(k, a); }
 });
 const levyCode = (k, spell) => { const all = levy.get(k) || [], same = all.filter(x => x.p && spell.has(x.p)), use = same.length ? same : spell.size ? all.filter(x => !x.p) : all;
   const v = new Map(); for (const x of use) for (const [c, n] of x.votes) v.set(c, (v.get(c) || 0) + n);
@@ -179,6 +183,8 @@ const jastrowCode = (k, spell) => { const all = jastrow.get(k) || [], same = all
   const best = [...v].sort((a, b) => b[1] - a[1]); return best.length && (best.length === 1 || best[0][1] > best[1][1]) ? best[0][0] : null; };
 const isPlantCode = c => c.startsWith('001003') || c.startsWith('001004003');
 
+// Levys erste Bedeutungsangabe als Kurzbedeutung (dg) für Grundformen ohne Mischna-Bedeutung (z. B. Wörter nur der Tosefta)
+for (const [k, x] of levyGloss) (out[k] ||= {}).dg = x.g;
 let levyN = 0, jaN = 0; for (const [k, h] of heads) { if (!h.noun) continue; const c = levyCode(k, h.spell); if (c) { (out[k] ||= {}).lv = c; levyN++; } const j = jastrowCode(k, h.spell); if (j) { (out[k] ||= {}).ja = j; jaN++; } }
 // 6. Je Traktat die Wörter mit Kategorie: Kapitel → [[Absatz, Wort, Grundform-Nr.], …] für den Überblick „Dinge“
 const outDir = path.join(ROOT, 'word-card-categories'); fs.rmSync(outDir, {recursive: true, force: true}); fs.mkdirSync(outDir);

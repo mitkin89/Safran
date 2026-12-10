@@ -24,8 +24,18 @@ window.LibraryWordCards = (() => {
     host.$('#fmHead').innerHTML='<span class="fmLem" dir="auto">'+host.esc(head)+'</span>'+(mishnah?.gloss?'<span class="fmGloss">'+host.esc(mishnah.gloss)+'</span>':'')+'<button type="button" class="wdict" data-q="'+host.esc(head)+'">'+host.esc(I18N.t('Im Wörterbuch nachschlagen'))+'</button>';
     host.$('#wcBody').replaceChildren();host.$('#fmBody').replaceChildren();host.$('#fmConcordanceBody').replaceChildren();fmShowTab(tab);
     if(!greek)corpusCategories(head,token);
+    if(!greek&&!mishnah?.gloss)corpusGloss(head,mishnah?.morph,token);
     await corpora.attach({head,greek,only:true,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:'Mishnah',edition:mishnah.edition}:null)},()=>token===wcToken);
     if(token===wcToken)fmShowTab(tab);
+  }
+  // Kurzbedeutung, wenn die Wortkarte ohne sie geöffnet wurde (z. B. aus dem Überblick): Safrans Mischna-Bedeutungen
+  // (mishnah-meanings.js), sonst Levys erste Bedeutungsangabe (word-card-categories.js, dg)
+  async function corpusGloss(head,morph,token){
+    const [M,W]=await Promise.all([lazyScript('mishnah-meanings.js',()=>window.MishnahMeanings),lazyScript('word-card-categories.js',()=>window.WORD_CARD_CATEGORIES)]).catch(()=>[]);
+    if(token!==wcToken||host.$('#fmHead .fmGloss'))return;
+    let text='',src='';for(const m of [morph,'HNcmsa','HNcfsa'].filter(Boolean)){const r=M?.lookup({lemma:head,morph:m},I18N.lang==='de'?'de':'en');if(r?.text){text=r.text;break;}}
+    if(!text&&I18N.lang==='de'){const k=String(head).normalize('NFD').replace(/[^\u05d0-\u05ea]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]);text=W?.[k]?.dg||'';src=text?' title="'+host.esc(I18N.t('Erste Bedeutungsangabe bei Levy'))+'"':'';}
+    if(text)host.$('#fmHead .fmLem')?.insertAdjacentHTML('afterend','<span class="fmGloss"'+src+'>'+host.esc(text)+'</span>');
   }
   // Sachkategorien einer Mischna-/Tosefta-Grundform (word-card-categories.js): SDBH über das gleich geschriebene Tanach-Wort,
   // Löw (Pflanzen) und Krauss (Talmudische Archäologie) nach ihren Registern; Klick öffnet die Kategoriesuche bzw. die Stelle im Buch
