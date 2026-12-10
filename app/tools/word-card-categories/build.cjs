@@ -141,16 +141,45 @@ LV.heads.forEach((hs, i) => {
   // nur gegenständliche Kategorien (Tiere, Pflanzen, Erzeugnisse, Bauten, Stoffe): Körper, Menschen und Weltall
   // ergeben sich bei Levy zu oft aus abstrakten Umschreibungen („Augenblick“, „Geschöpf“)
   const concrete = c => /^(001001002001|001003|001004|001005001|001006)/.test(c);
-  const votes = new Map(); for (const w of nouns) { const c = deCat.get(deStem(w)); if (c && concrete(c)) votes.set(c, (votes.get(c) || 0) + 1); }
+  const votes = new Map(); for (const w of nouns.slice(0, 3)) { const c = deCat.get(deStem(w)); if (c && concrete(c)) votes.set(c, (votes.get(c) || 0) + 1); }
   if (!votes.size) return;
-  for (const h of hs) { const k = fold(h); if (!heads.has(k)) continue; const a = levy.get(k) || []; a.push({p: pointed(lead) ? pointing(lead) : '', votes}); levy.set(k, a); }
+  for (const h of hs) { const k = fold(h); if (k.length < 2 || !heads.has(k)) continue; const a = levy.get(k) || []; a.push({p: pointed(lead) ? pointing(lead) : '', votes}); levy.set(k, a); }
 });
 const levyCode = (k, spell) => { const all = levy.get(k) || [], same = all.filter(x => x.p && spell.has(x.p)), use = same.length ? same : spell.size ? all.filter(x => !x.p) : all;
   const v = new Map(); for (const x of use) for (const [c, n] of x.votes) v.set(c, (v.get(c) || 0) + n);
   const best = [...v].sort((a, b) => b[1] - a[1]); return best.length && (best.length === 1 || best[0][1] > best[1][1]) ? best[0][0] : null; };
+// 5d. Jastrow: die englische Bedeutungsangabe des Artikels (bis zur ersten Belegstelle), eingeordnet über die englische
+// Interlinear-Wiedergabe des Tanach (JPS 1985) – dieselbe Regel: ein Wort zählt, wenn 75 % seiner Tanach-Wiedergaben eine Kategorie tragen
+const enStem = w => { let x = String(w).toLowerCase().replace(/[^a-z]/g, ''); if (/ies$/.test(x) && x.length > 4) x = x.slice(0, -3) + 'y'; else if (/(ss|x|ch|sh)es$/.test(x)) x = x.slice(0, -2); else if (/[^s]s$/.test(x) && x.length > 3) x = x.slice(0, -1); return x; };
+const EN_SKIP = new Set('a an the of to in on at by for with from and or as is be his her its their your my our this that these those which who whom what when where one ones some any other each every all no not used made kind sort sp esp gen opp lit fig v ib a. fr'.split(' '));
+const enMap = new Map();
+for (const [key, [labels]] of Object.entries(IR.tr.JPS1985 || {})) {
+  const m = /^(\d+)\s*([a-z]?)$/.exec(key), n = m ? m[1].padStart(4, '0') : '', freq = POS[key]?.[1] || 0, noun = !POS[key]?.[0] || POS[key][0] === 'N';
+  const cats = m ? LEX[n + m[2]] || (!m[2] && LEX[n + 'a']) || LEX[n] : null;
+  const top = noun ? (cats || []).filter(([c, k]) => c.length > 3 && (!freq || k * 5 >= freq))[0] : null;
+  for (const group of labels) for (const [form, cnt] of group.slice(1)) {
+    const ws = String(form).split(/\s+/).filter(w => w && !EN_SKIP.has(w.toLowerCase())); const st = enStem(ws[ws.length - 1] || ''); if (st.length < 3) continue;
+    const mm = enMap.get(st) || new Map(); mm.set('', (mm.get('') || 0) + cnt); if (top) mm.set(top[0], (mm.get(top[0]) || 0) + cnt); enMap.set(st, mm); } }
+const enCat = new Map(); for (const [st, mm] of enMap) { const tot = mm.get('') || 0, all = [...mm].filter(([c]) => c).sort((a, b) => b[1] - a[1]); if (tot >= 5 && all[0] && all[0][1] >= 0.75 * tot) enCat.set(st, all[0][0]); }
+const JA = dict('d895bc1c727b'), jastrow = new Map();
+JA.heads.forEach((hs, i) => {
+  const t = JA.html[i].replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  const lead = hs[0];
+  let def = t.replace(/^[^a-z(]*/, '').replace(/\([^)]*\)/g, ' ').replace(/^(?:m|f|n|pl|adj|ch|h)\.\s*/, '');
+  const stop = def.search(/[\u05d0-\u05ea]|\b[A-Z][a-z]{0,6}\.\s*(?:[IVX]+|\d)|\bv\.\s|\bTarg\b|\bB\.\s|\bY\.\s|\bTosef/); if (stop >= 0) def = def.slice(0, stop);
+  def = def.split(/—|\b2\)/)[0];
+  const concrete = c => /^(001001002001|001003|001004|001005001|001006)/.test(c);
+  // nur die ersten drei Inhaltswörter: die eigentliche Bedeutung steht vorn („fortification, military camp“)
+  const votes = new Map(); for (const w of def.split(/[\s,.;:!?()\[\]"…]+/).filter(w => w && !EN_SKIP.has(w.toLowerCase()) && /^[a-z]+$/.test(w)).slice(0, 3)) { const c = enCat.get(enStem(w)); if (c && concrete(c)) votes.set(c, (votes.get(c) || 0) + 1); }
+  if (!votes.size) return;
+  for (const h of hs) { const k = fold(h); if (k.length < 2 || !heads.has(k)) continue; const a = jastrow.get(k) || []; a.push({p: pointed(lead) ? pointing(lead) : '', votes}); jastrow.set(k, a); }
+});
+const jastrowCode = (k, spell) => { const all = jastrow.get(k) || [], same = all.filter(x => x.p && spell.has(x.p)), use = same.length ? same : all;
+  const v = new Map(); for (const x of use) for (const [c, n] of x.votes) v.set(c, (v.get(c) || 0) + n);
+  const best = [...v].sort((a, b) => b[1] - a[1]); return best.length && (best.length === 1 || best[0][1] > best[1][1]) ? best[0][0] : null; };
 const isPlantCode = c => c.startsWith('001003') || c.startsWith('001004003');
 
-let levyN = 0; for (const [k, h] of heads) { if (!h.noun) continue; const c = levyCode(k, h.spell); if (!c) continue; (out[k] ||= {}).lv = c; levyN++; }
+let levyN = 0, jaN = 0; for (const [k, h] of heads) { if (!h.noun) continue; const c = levyCode(k, h.spell); if (c) { (out[k] ||= {}).lv = c; levyN++; } const j = jastrowCode(k, h.spell); if (j) { (out[k] ||= {}).ja = j; jaN++; } }
 // 6. Je Traktat die Wörter mit Kategorie: Kapitel → [[Absatz, Wort, Grundform-Nr.], …] für den Überblick „Dinge“
 const outDir = path.join(ROOT, 'word-card-categories'); fs.rmSync(outDir, {recursive: true, force: true}); fs.mkdirSync(outDir);
 const books = new Map(), rHead = new Map();
@@ -177,4 +206,4 @@ for (const [title, b] of books) {
 for (const [k, r] of rHead) { const w = out[k] || (out[k] = {}); w.r = [...r].sort((a, b) => b[1] - a[1]); }
 fs.writeFileSync(path.join(ROOT, 'word-card-categories.js'), '// Erzeugt von tools/word-card-categories/build.cjs. SDBH-Kategorien aus MACULA Hebrew (CC BY-SA 4.0); Löw und Krauss nach ihren Registern in Safran.\nwindow.WORD_CARD_CATEGORIES=' + JSON.stringify(out) + ';\n');
 const count = f => Object.values(out).filter(w => w[f]).length;
-console.log({levy: levyN, rendering: rHead.size, deStems: deCat.size, heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});
+console.log({levy: levyN, jastrow: jaN, enStems: enCat.size, rendering: rHead.size, deStems: deCat.size, heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});

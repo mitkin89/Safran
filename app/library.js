@@ -3924,10 +3924,10 @@
       for (const w of words.values()) {
         const c = W?.[fold(w.head)], main = TH.rabbinicMain(c, w.head, w.codes), g = main && TH.GROUPS.find(x => x[2](main.code));
         const loew = c?.l && (!main || TH.plantCode(main.code)) ? c.l : null;
-        const tip = [main ? desc(main.code) + ' (' + I18N.t(main.src === 'de' ? 'nach den deutschen Übersetzungen' : main.src === 'levy' ? 'nach Levy' : 'wie im Tanach') + ')' : '', ...(loew || []).slice(0, 1).map(x => 'Löw: ' + x[0]), ...(c?.k || []).slice(0, 2).map(x => 'Krauss: ' + x[0])].filter(Boolean).join('\n');
+        const tip = [main ? desc(main.code) + ' (' + I18N.t(main.src === 'de' ? 'nach den deutschen Übersetzungen' : main.src === 'levy' ? 'nach Levy' : main.src === 'jastrow' ? 'nach Jastrow' : 'wie im Tanach') + ')' : '', ...(loew || []).slice(0, 1).map(x => 'Löw: ' + x[0]), ...(c?.k || []).slice(0, 2).map(x => 'Krauss: ' + x[0])].filter(Boolean).join('\n');
         if (g && g[0] !== 'other') put(g[0], g[1], w, tip);
         else if (loew) put('plants', 'Pflanzen', w, tip);
-        else if (!main && c?.k) { const top = c.k[0][0].split(' › ')[0]; put('k:' + top, 'Krauss: ' + top, w, tip); }
+        else if (!main && c?.k) put('krauss', 'Ohne Kategorie, bei Krauss besprochen', w, tip); // Wortregister: Fundstellen, keine Kategorie
       }
       const order = [...TH.GROUPS.map(g => g[0])], keys = [...groups.keys()].sort((a, b) => { const x = order.indexOf(a), y = order.indexOf(b); return (x < 0 ? 99 : x) - (y < 0 ? 99 : y) || a.localeCompare(b); });
       const corpus = /^Tosefta /.test(title) ? 'Tosefta' : 'Mishnah';

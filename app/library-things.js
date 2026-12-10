@@ -129,6 +129,7 @@ window.LibraryThings = (() => {
     const tc = cnt.size ? maj([...cnt], 0.6, 1) : null; if (tc) return { code: tc, src: 'de' };
     const rc = w?.r ? maj(w.r, 0.7, 3) : null; if (rc) return { code: rc, src: 'de' };
     if (w?.lv) return { code: w.lv, src: 'levy' }; // Bedeutungsangabe bei Levy
+    if (w?.ja) return { code: w.ja, src: 'jastrow' }; // Bedeutungsangabe bei Jastrow
     const sd = rabbinicSdbh(w, head); return sd ? { code: describeList(sd)[0].code, src: 'tanach' } : null;
   }
   const plantCode = c => String(c).startsWith('001003') || String(c).startsWith('001004003');
