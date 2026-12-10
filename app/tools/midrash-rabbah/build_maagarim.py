@@ -17,7 +17,7 @@ from lxml import html
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / 'tosefta'))
-from align_maagarim import align, unique_windows
+from align_maagarim import align, forced_pairs, unique_windows
 
 # Ranges refer to Sefaria's chapter numbering only and constrain the Academy's partial works.
 WORKS = {
@@ -192,6 +192,106 @@ def gap_proposals(local, source, source_keys, aligned):
             yield i, j, rule
 
 
+def ordered_pairs(pairs):
+    """Keep only pairs that agree in order with every other pair, rejecting ties."""
+    pairs = sorted(set(pairs))
+    later = float('inf')
+    safe = set()
+    for i, j in reversed(pairs):
+        if j < later:
+            safe.add((i, j))
+        later = min(later, j)
+    earlier = -1
+    counts = Counter(i for i, _ in pairs)
+    for i, j in pairs:
+        if j > earlier and (i, j) in safe and counts[i] == 1:
+            yield i, j
+        earlier = max(earlier, j)
+
+
+def passage_matches(local, source, source_keys, aligned):
+    """Compare short passages bracketed by evidence in the same section of each edition."""
+    # A publication reference with no surface is not a word in the witness.
+    positions = [j for j, (_, _, _, analyses) in enumerate(source)
+                 if not all(not (word or '').strip() and (label or '').strip() == 'מראה המקום בפרסום'
+                            and str(code) == '0' for word, label, code in analyses)]
+    words = [row[3] for row in local]
+    surfaces = [source_keys[j] for j in positions]
+    a = [spelling_key(w) for w in words]
+    b = [spelling_key(w) for w in surfaces]
+    anchors = sorted(aligned)
+    projected = {j: t for t, j in enumerate(positions)}
+    known = {i: projected[j] for i, j in aligned.items()}
+    blocks = defaultdict(dict)
+
+    def block(i, j):
+        return local[i][0], source[positions[j]][0]
+
+    for i, j in known.items():
+        blocks[block(i, j)][i] = j
+
+    # Short phrases must be unique in both complete streams. A second,
+    # non-overlapping anchor in the section must independently support them.
+    size = 3
+    right = unique_windows(b, size)
+    groups = defaultdict(list)
+    for phrase, i in unique_windows(a, size).items():
+        j = right.get(phrase, -1)
+        if i < 0 or j < 0 or block(i, j) != block(i + size - 1, j + size - 1):
+            continue
+        pairs = list(zip(words[i:i + size], surfaces[j:j + size]))
+        if sum(x == y for x, y in pairs) < 2 or not all(same_spelling_or_variant(x, y) for x, y in pairs):
+            continue
+        at = bisect_left(anchors, i)
+        end = bisect_left(anchors, i + size)
+        if (at and known[anchors[at - 1]] >= j or end < len(anchors) and known[anchors[end]] < j + size
+                or any(known[n] != j + n - i for n in anchors[at:end])):
+            continue
+        groups[block(i, j)].append((i, j))
+
+    result = {}
+    for section, phrases in groups.items():
+        trusted = blocks[section]
+        safe = dict(ordered_pairs((i + n, j + n) for i, j in phrases for n in range(size)))
+        starts = {i: j for i, j in phrases if all(safe.get(i + n) == j + n for n in range(size))}
+        evidence = starts | trusted
+        points = sorted(evidence)
+        for i, j in starts.items():
+            nearby = points[bisect_left(points, i - 60):bisect_left(points, i + 61)]
+            for n in nearby:
+                t = evidence[n]
+                # Prior positional evidence can be a single bracketing word.
+                # A second new phrase must be wholly outside the first.
+                width = 1 if n in known else size
+                independent = (n + width <= i and t + width <= j or
+                               n >= i + size and t >= j + size)
+                dl, ds = abs(n - i), abs(t - j)
+                if independent and ds <= 60 and max(dl, ds) <= 2 * min(dl, ds) + 3:
+                    for offset in range(size):
+                        trusted[i + offset] = j + offset
+                        if i + offset not in known:
+                            result[i + offset] = positions[j + offset]
+                    break
+
+    for trusted in blocks.values():
+        ordered = sorted(trusted.items())
+        for (i, j), (x, y) in zip(ordered, ordered[1:]):
+            na, nb = x - i - 1, y - j - 1
+            if min(na, nb) <= 0 or max(na, nb) > 80 or max(na, nb) > 3 * min(na, nb) + 4:
+                continue
+            if '' in surfaces[j+1:y]:
+                continue
+            pairs = set(forced_pairs(a[i+1:x], b[j+1:y]))
+            compatible = {(u, v) for u, v in pairs
+                          if same_spelling_or_variant(words[i + 1 + u], surfaces[j + 1 + v])}
+            for u, v in compatible:
+                if ((u - 1, v - 1) in compatible or (u + 1, v + 1) in compatible
+                        or u == v == 0 or (u, v) == (na - 1, nb - 1)):
+                    result[i + 1 + u] = positions[j + 1 + v]
+    combined = ordered_pairs([*aligned.items(), *result.items()])
+    return {i: j for i, j in combined if i not in aligned}
+
+
 def build(name, sefaria, cache, out):
     title = name + ' Rabbah'
     doc = json.loads((sefaria / (title + '.json')).read_text())
@@ -214,6 +314,7 @@ def build(name, sefaria, cache, out):
     assigned = set()
     additions = []
     gap_additions = []
+    passage_additions = []
 
     def store(address, n, token, work, mm, position, wid, analyses, suggested, rule=None):
         if (address, n) in assigned:
@@ -254,15 +355,23 @@ def build(name, sefaria, cache, out):
                 else:
                     store(address, n, token, work, mm, position, wid, analyses, False)
 
-        for i, j, rule in gap_proposals(local, source, source_keys, matched | relaxed):
+        aligned = matched | relaxed
+        for i, j, rule in list(gap_proposals(local, source, source_keys, aligned)):
+            aligned[i] = j
             address, n, _, token, _ = local[i]
             mm, position, wid, analyses = source[j]
             gap_additions.append((address, n, token, work, mm, position, wid, analyses, True, rule))
 
+        for i, j in passage_matches(local, source, source_keys, aligned).items():
+            mm, position, wid, analyses = source[j]
+            if all(a[1] and a[2] and str(a[2]) != '0' for a in analyses):
+                address, n, _, token, _ = local[i]
+                passage_additions.append((address, n, token, work, mm, position, wid, analyses, True, 'passage'))
+
     # Also prefer exact evidence from a supplement over a spelling proposal from the main work.
     for row in additions:
         store(*row, True)
-    for row in gap_additions:
+    for row in gap_additions + passage_additions:
         store(*row)
     for _, _, rows in book['units'].values():
         rows.sort(key=lambda row: row[0])

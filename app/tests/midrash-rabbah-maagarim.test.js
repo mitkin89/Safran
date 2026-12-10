@@ -53,6 +53,7 @@ test('the two spellings of pedagogue in Bereshit Rabbah 1:1 link to distinct Aca
 
 test('anchored variants retain the Academy form, position and kind of comparison', () => {
   const cases = [
+    ['bereshit', '[0,2]', 153, 'במדינה', 'במדינה', 'passage', '001000003040 05', 7],
     ['vayikra', '[0,7]', 93, 'יודעים', 'יודעין', 'plural', '000001008020 00', 43],
     ['vayikra', '[0,3]', 226, 'שמא', 'שמה', 'final-letter', '000001004040 00', 35],
     ['kohelet', '[0,0,0]', 160, 'וקראו', 'קראו', 'sefaria-conjunction', '001001001040 00', 20],

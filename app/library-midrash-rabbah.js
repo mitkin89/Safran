@@ -5,6 +5,7 @@ window.MidrashRabbah = (() => {
   const pending = new Map(), editions = new WeakMap();
   let popup;
   const gapNotes = {
+    passage: 'Zuordnungsvorschlag aus parallelen Wortfolgen im Sefaria-Abschnitt und im Absatz bei Ma’agarim.',
     plural: 'Zuordnungsvorschlag: Die Pluralendungen ־ים und ־ין wechseln an dieser Stelle.',
     'final-letter': 'Zuordnungsvorschlag: Die Schreibweisen enden auf א und ה. Der Wörterbucheintrag bei Ma’agarim nennt die Sefaria-Form.',
     'sefaria-conjunction': 'Zuordnungsvorschlag: Sefaria hat hier ein zusätzliches ו („und“).',
