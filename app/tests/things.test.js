@@ -53,3 +53,12 @@ test('Wortkarte: Kategorie eines Wortes nach Strong (נַחַל Land und Natur �
   assert.equal(elohim[0].top, 'Wesen'); assert.equal(elohim[0].fine, 'Gottheiten');
   assert.deepEqual(await TH.categoriesOf('xyz'), []);
 });
+test('Mischna/Tosefta: Kategorien nach Tanach (SDBH), Löw und Krauss', () => {
+  const c = { window: {} }; require('node:vm').runInNewContext(require('node:fs').readFileSync(require.resolve('../word-card-categories.js'), 'utf8'), c);
+  const W = c.window.WORD_CARD_CATEGORIES;
+  assert.deepEqual([...W['גפנ'].l[0]], ['Vitis vinifera L – Weinstock', 'Flora der Juden 5:2']);
+  assert.equal(W['חטה'].l[0][0], 'Graminaceae');
+  assert(W['מנורה'].k.some(([label]) => /Beleuchtungsgeräte/.test(label)));
+  assert.equal(TH.describeList(W['שלחנ'].s)[0].fine, 'Einrichtung');
+  assert(!W['כוס'].l, 'Glossenregister ist kein Pflanzenregister');
+});

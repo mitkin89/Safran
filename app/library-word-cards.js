@@ -23,8 +23,23 @@ window.LibraryWordCards = (() => {
     const token=++wcToken;fmTrData=null;fmCur={lemma,greek,lem:[head],corpusOnly:true,dictionaryScope:mishnah?.dictionaries};host.$('#formsPanel').hidden=false;
     host.$('#fmHead').innerHTML='<span class="fmLem" dir="auto">'+host.esc(head)+'</span>'+(mishnah?.gloss?'<span class="fmGloss">'+host.esc(mishnah.gloss)+'</span>':'')+'<button type="button" class="wdict" data-q="'+host.esc(head)+'">'+host.esc(I18N.t('Im Wörterbuch nachschlagen'))+'</button>';
     host.$('#wcBody').replaceChildren();host.$('#fmBody').replaceChildren();host.$('#fmConcordanceBody').replaceChildren();fmShowTab(tab);
+    if(!greek)corpusCategories(head,token);
     await corpora.attach({head,greek,only:true,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:'Mishnah',edition:mishnah.edition}:null)},()=>token===wcToken);
     if(token===wcToken)fmShowTab(tab);
+  }
+  // Sachkategorien einer Mischna-/Tosefta-Grundform (word-card-categories.js): SDBH über das gleich geschriebene Tanach-Wort,
+  // Löw (Pflanzen) und Krauss (Talmudische Archäologie) nach ihren Registern; Klick öffnet die Kategoriesuche bzw. die Stelle im Buch
+  async function corpusCategories(head,token){
+    const fold=s=>String(s||'').normalize('NFD').replace(/[^\u05d0-\u05ea]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]);
+    const [W]=await Promise.all([lazyScript('word-card-categories.js',()=>window.WORD_CARD_CATEGORIES),window.LibraryThings?.loadLabels()]).catch(()=>[]);
+    const w=W?.[fold(head)],head_=host.$('#fmHead');if(!w||token!==wcToken||!head_||head_.querySelector('.fmCats'))return;
+    const e=host.esc,t=I18N.t,parts=[],more=(xs,n)=>xs.length>n?` <small class="muted">${e(I18N.t('+{} weitere',xs.length-n))}</small>`:'';
+    const ref=(x,cls)=>`<button type="button" class="fmCat ${cls}" data-sref="${e(x[1])}" title="${e(x[1])}">${e(x[0])}</button>`;
+    if(w.s&&window.LibraryThings){const cats=window.LibraryThings.describeList(w.s);parts.push(`<span class="fmCatSrc" title="${e(t('SDBH-Kategorie des gleich geschriebenen Tanach-Wortes'))}">${e(t('wie im Tanach'))}:</span> `+cats.map(c=>`<button type="button" class="fmCat" data-code="${e(c.code)}" title="${e(t('Alle Wörter dieser Kategorie im Tanach')+' · SDBH: '+c.en)}">${e(c.top)}${c.fine?' › '+e(c.fine):''}</button>`).join(' / '));}
+    if(w.l)parts.push(`<span class="fmCatSrc">Löw:</span> `+w.l.slice(0,2).map(x=>ref(x,'fmCatBook')).join(' / ')+more(w.l,2));
+    if(w.k)parts.push(`<span class="fmCatSrc">Krauss:</span> `+w.k.slice(0,3).map(x=>ref(x,'fmCatBook')).join(' / ')+more(w.k,3));
+    head_.insertAdjacentHTML('beforeend',`<span class="fmCats">${parts.join(' · ')}</span>`);
+    for(const b of head_.querySelectorAll('.fmCats .fmCat'))b.addEventListener('click',()=>b.dataset.code?host.openThings?.(b.dataset.code):host.jumpTo(b.dataset.sref));
   }
   // Wie die deutschen Übersetzer das Wort meist wiedergeben (lemma-de.js, nur wo die maschinelle Kurzbedeutung dort kaum vorkommt)
   const usualDe = lemma => { const x = I18N.lang === 'de' && window.LEMMA_DE && window.LEMMA_DE[lemma]; return x ? `<span class="fmUsual muted" title="${host.esc(`Häufigste Wiedergabe bei Zunz, Philippson und Breuer: ${x[1]} von ${x[2]} Belegen. Die Kurzbedeutung davor ist maschinell aus dem englischen Lexikon (BDB) übersetzt.`)}">· meist übersetzt: ${host.esc(x[0])}</span>` : ''; };

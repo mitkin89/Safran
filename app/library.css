@@ -3840,3 +3840,5 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 :is(#wcBody,#fmBody,#fmCorpusBody) .wcCorpusRef .wcCxHe { font-size: 15px; }
 #fmHead .fmCat { background: none; border: 0; padding: 0; font: inherit; color: var(--accent); cursor: pointer; }
 #fmHead .fmCat:hover { text-decoration: underline; }
+#fmHead .fmCats { display: block; flex-basis: 100%; margin-top: 4px; font-size: 14px; color: var(--muted); }
+#fmHead .fmCats .fmCatSrc { color: var(--muted); }

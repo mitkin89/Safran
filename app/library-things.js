@@ -116,6 +116,10 @@ window.LibraryThings = (() => {
     const m = /^(\d+)\s*([a-z]?)$/.exec(String(lemma || '').trim()); if (!m) return [];
     const [L] = await Promise.all([loadLexicon(), loadLabels()]); if (!L) return [];
     const n = m[1].padStart(4, '0'), list = L[n + m[2]] || (!m[2] && L[n + 'a']) || L[n] || [];
+    return describeList(list);
+  }
+  // [[code, Anzahl], …] → [{code, n, total, top, fine, en}]: häufigste zuerst, weitere ab einem Fünftel der Belege
+  function describeList(list) {
     const total = list.reduce((s, x) => s + x[1], 0), de = !!window.I18N && window.I18N.lang === 'de', t = x => window.I18N ? window.I18N.t(x) : x;
     return list.filter(([, c], i) => i === 0 || c * 5 >= total).slice(0, 3).map(([code, count]) => {
       let k = code; while (de && k.length > 3 && !DE[k]) k = k.slice(0, -3);
@@ -124,6 +128,6 @@ window.LibraryThings = (() => {
     });
   }
   const codes = () => Object.keys(window.SDBH_LABELS || DE).filter(c => !isPeople(c) && !['001', '001001', '003', '003001'].includes(c));
-  return { load, loadLabels, categoriesOf, name, inChapter, overview, finest, search, positions, lemmaKey, codes, BOOKS, DE, GROUPS };
+  return { load, loadLabels, loadLexicon, categoriesOf, describeList, name, inChapter, overview, finest, search, positions, lemmaKey, codes, BOOKS, DE, GROUPS };
 })();
 if (typeof module !== 'undefined') module.exports = window.LibraryThings;

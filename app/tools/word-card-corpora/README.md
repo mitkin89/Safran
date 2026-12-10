@@ -30,3 +30,9 @@ with a Maʾagarim entry at the passage are indexed. Lemma, homonym number and
 gloss come from the Academy; verbs also carry its stem and tense. Several
 entries for one word are counted once and marked as candidates. Text hashes of
 the shipped editions are checked.
+
+Categories for Mishnah and Tosefta lemmas: `node app/tools/word-card-categories/build.cjs`
+(after this index) writes `word-card-categories.js`. Sources: the SDBH categories of the
+Tanakh noun with the same consonants (nouns only), Löw's plant profiles and plant-name register
+(family with most references; doubtful names omitted), and Krauss's Hebrew-Aramaic word register
+of the Talmudische Archäologie (chapter › part › paragraph).
