@@ -7,7 +7,7 @@ module.exports = function ({out, add, root}) {
   const STEM = {'קל': 'Qal', 'נפעל': 'Nif‘al', 'פיעל': 'Pi‘el', 'פועל': 'Pu‘al', 'הפעיל': 'Hif‘il', 'הופעל': 'Hof‘al', 'התפעל': 'Hitpa‘el', 'נתפעל': 'Nitpa‘el', 'פולל': 'Polel'};
   const TENSE = {'עבר': 'Perfekt', 'עתיד': 'Imperfekt', 'בינוני': 'Partizip aktiv', 'בינוני פעל': 'Partizip aktiv', 'בינוני פעול': 'Partizip passiv', 'מקור': 'Infinitiv', 'ציווי': 'Imperativ'};
   const NIQ = /[֑-ׇ]/g;
-  function analysis(raw) {
+  function analysis(raw, rootEntry = '') {
     let h = String(raw || '').trim(), tag = null, gloss = '', homonym = '';
     let m = /\s*\[([^\[\]]*)\]\s*$/.exec(h); if (m) { tag = m[1]; h = h.slice(0, m.index); }
     m = /\s*\((.*)\)\s*$/.exec(h); if (m) { gloss = m[1]; h = h.slice(0, m.index); }
@@ -20,7 +20,9 @@ module.exports = function ({out, add, root}) {
     if (tag) {
       const [stem, tense] = tag.split(',', 2).map(x => x.trim().replace(NIQ, ''));
       if (TENSE[tense]) { f.pos = ['Verb']; if (STEM[stem]) f.stem = [STEM[stem]]; f.tense = [TENSE[tense]]; }
+      else if (/שם פרטי|שם ייחוס|שם מקום/.test(tag.replace(NIQ, ''))) f.pos = ['Eigenname'];
     }
+    if (!f.pos && (/^מילת|^כינוי/.test(gloss.replace(NIQ, '')) || /- מילת|כינוי/.test(String(rootEntry).replace(NIQ, '')))) f.pos = ['Partikel']; // Präpositionen, Pronomina u. ä. nach Maʾagarims Glosse oder Wurzeleintrag
     return {lemma, f};
   }
   const ctx = {window: {}}, dir = path.join(root, 'tosefta-maagarim');
@@ -32,7 +34,7 @@ module.exports = function ({out, add, root}) {
     const doc = JSON.parse(fs.readFileSync(path.join(root, 'bundled', rel), 'utf8'));
     if (crypto.createHash('sha256').update(JSON.stringify(doc.text)).digest('hex') !== book.textHash) throw Error('Tosefta text hash mismatch ' + book.title);
     const wi = out.works.push([book.title, book.versionTitle, rel, 'Tosefta']) - 1;
-    const parsed = book.entries.map(e => analysis(e[0]));
+    const parsed = book.entries.map(e => analysis(e[0], e[1]));
     doc.text.forEach((chapter, c) => (chapter || []).forEach((text, h) => {
       const unit = book.units[(c + 1) + ':' + (h + 1)];
       if (!unit) return;

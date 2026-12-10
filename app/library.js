@@ -3908,6 +3908,36 @@
   // ein Markierer für Bezüge, Personen und Dinge (library-referents.js)
   const refShared = () => window.LibraryReferents.shared({ root: $('#rOut'), context: () => { const vw = view, c = apChap(vw?.sections?.[vw.idx]); return vw?.group && /^\d+$/.test(c || '') ? { book: vw.group.title, chap: c } : null; }, westminsterWords: row => [...row.querySelectorAll('.cell[data-mt="1"]')].map(c => [...c.querySelectorAll('.w[data-m]')]) });
   // Suche nach Bedeutungskategorie im ganzen Tanach: Stellen je Buch; Klick springt hin und markiert die Wörter der Kategorie
+  // Dinge in Mischna und Tosefta: Grundformen des Kapitels mit Sachkategorie (word-card-categories), gruppiert wie im Tanach
+  // (SDBH über das gleich geschriebene Tanach-Wort; Pflanzen nach Löw); übrige Wörter nach Krauss' Kapiteln. Klick öffnet die Wortkarte.
+  async function apRabbinicThings(title, chap, verse, token) {
+    try {
+      const TH = window.LibraryThings, slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      const [W, P] = await Promise.all([wordCardsUI.lazyScript('word-card-categories.js', () => window.WORD_CARD_CATEGORIES),
+        wordCardsUI.lazyScript('word-card-categories/' + slug + '.js', () => window.WORD_CARD_CATEGORY_PLACES?.[title]).then(() => window.WORD_CARD_CATEGORY_PLACES?.[title]), TH.loadLabels()]);
+      if (token !== AP.token) return;
+      const fold = x => String(x || '').normalize('NFD').replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
+      const list = (P?.ch?.[chap] || []).filter(([vv]) => verse == null || vv === +verse), words = new Map();
+      for (const [vv, , hi] of list) { const head = P.heads[hi], w = words.get(head) || { head, n: 0, verses: new Set() }; w.n++; w.verses.add(vv); words.set(head, w); }
+      const groups = new Map(), put = (key, label, w, tip) => { if (!groups.has(key)) groups.set(key, { label, items: [] }); groups.get(key).items.push({ ...w, tip }); };
+      for (const w of words.values()) {
+        const c = W?.[fold(w.head)]; if (!c) continue;
+        const sdl = TH.rabbinicSdbh(c, w.head), sd = sdl ? TH.describeList(sdl)[0] : null, g = sd && TH.GROUPS.find(x => x[2](sd.code));
+        const tip = [sd ? (sd.top + (sd.fine ? ' › ' + sd.fine : '') + ' (' + I18N.t('wie im Tanach') + ')') : '', ...(c.l || []).slice(0, 1).map(x => 'Löw: ' + x[0]), ...(c.k || []).slice(0, 2).map(x => 'Krauss: ' + x[0])].filter(Boolean).join('\n');
+        if (g && g[0] !== 'other') put(g[0], g[1], w, tip);
+        else if (c.l) put('plants', 'Pflanzen', w, tip);
+        else if (c.k) { const top = c.k[0][0].split(' › ')[0]; put('k:' + top, 'Krauss: ' + top, w, tip); }
+      }
+      const order = [...TH.GROUPS.map(g => g[0])], keys = [...groups.keys()].sort((a, b) => { const x = order.indexOf(a), y = order.indexOf(b); return (x < 0 ? 99 : x) - (y < 0 ? 99 : y) || a.localeCompare(b); });
+      const corpus = /^Tosefta /.test(title) ? 'Tosefta' : 'Mishnah';
+      let n = 0;
+      const html = `<div class="apThGrid">` + keys.map(k => { const g = groups.get(k); g.items.sort((a, b) => b.n - a.n || a.head.localeCompare(b.head, 'he'));
+        return `<span class="apThG muted">${esc(I18N.t(g.label))}</span><div class="apThChips">` + g.items.map(it => { n++;
+          return `<button type="button" class="apChip" data-rc-head="${esc(it.head)}" data-rc-corpus="${corpus}" title="${esc(it.tip + '\n' + I18N.t('Wortkarte öffnen'))}"><bdi lang="he" dir="rtl">${esc(it.head)}</bdi>${it.n > 1 ? ` <small class="muted">${it.n}</small>` : ''}</button>`; }).join('') + '</div>'; }).join('') + '</div>';
+      const src = `<p class="apSrcLine muted">${esc(I18N.t('Klick auf ein Wort öffnet die Wortkarte'))} · SDBH/MACULA (${esc(I18N.t('wie im Tanach'))}) · Löw · Krauss</p>`;
+      apSet('things', n, n ? html + src : ''); apRestore();
+    } catch { if (token === AP.token) apSet('things', 0, ''); }
+  }
   function apThingsOpen(code) {
     apToggle(true); ++AP.token; AP.key = ''; // laufendes Rendern der Seitenleiste abbrechen; „Zurück“ zeigt wieder die Stelle
     $('#apTitle').textContent = I18N.t('Kategorie im Tanach'); $('#apNav').innerHTML = '';
@@ -4026,7 +4056,8 @@
     { const ns = whole ? (notesUI.notesAll || []).filter(n => n.key === g.key && n.sk === s.k) : P.notesAt(notesUI.notesAll, g.key, s.k, label, v);
       boxes.notes = ns.map(n => `<div class="apNote" data-id="${esc(n.id)}" title="${esc(I18N.t('Klicken: Notiz bearbeiten'))}"><span class="st">★</span> ${n.note ? esc(n.note) : `<span class="muted">${esc(I18N.t(notesUI.kindOf(n) === 'block' ? 'Favorit (Versauswahl)' : 'Lesezeichen'))}</span>`}${notesUI.noteTags(n).length ? ` <small class="muted">${notesUI.noteTags(n).map(t => '#' + esc(t)).join(' ')}</small>` : ''}</div>`); }
     // ----- Gerüst: alle Fächer in fester Reihenfolge; Wörter und Gliederung kommen nach -----
-    const wait = { things: !!window.LibraryThings && linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), persons: !!window.LibraryPersons && linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), stats: linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), dicts: (v != null || whole) && !!chap, outline: v != null || /:/.test(label) || (whole && secVs.length > 0) };
+    const rabbinic = /^(Mishnah|Tosefta) /.test(title);
+    const wait = { things: !!window.LibraryThings && (linksUI.TANAKH_BOOKS.has(title) || rabbinic) && /^\d+$/.test(chap || '') && (v != null || whole), persons: !!window.LibraryPersons && linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), stats: linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), dicts: (v != null || whole) && !!chap, outline: v != null || /:/.test(label) || (whole && secVs.length > 0) };
     nav.hidden = true; nav.replaceChildren();
     // Kommentare und Parallelstellen haben eigene Fenster (Kommentar-Bereich, Verknüpfungen) und stehen hier nicht mehr;
     // Personen und Orte zuerst, dann die Statistik
@@ -4084,7 +4115,8 @@
       }).catch(() => { if (token === AP.token) apSet('persons', 0, ''); });
     }
     // ----- Dinge (SDBH-Kategorien aus MACULA/MARBLE): je Kategorie die Wörter; Klick markiert sie im Kapitel, 🔍 sucht die Kategorie im ganzen Tanach -----
-    if (wait.things) {
+    if (wait.things && rabbinic) apRabbinicThings(title, chap, whole ? null : v, token);
+    else if (wait.things) {
       const TH = window.LibraryThings;
       Promise.all([TH.load(title), TH.loadLabels(), wordCardsUI.lazyScript('oshb-lemmas.js', () => window.OSHB_LEMMAS)]).then(([D]) => {
         if (token !== AP.token) return;
@@ -4215,6 +4247,7 @@
     // Klick: markieren und zur ersten Stelle springen; ⇧-Klick: zur Markierung hinzufügen; Aktionen (Wortkarte, Wörterbuch, Karte) in der Leiste unten
     const thp = e.target.closest('[data-th-pos]'); if (thp) { const key = thp.dataset.thKey;
       refShared().markList(view.group.title, apChap(view.sections[view.idx]), thp.dataset.thTitle, JSON.parse(thp.dataset.thPos).map(([v, i]) => [v, i, 'n']), { add: e.shiftKey, jump: true, actions: [...apActCard(key), ...apActDict(key, thp.dataset.thGrp)] }); return; }
+    const rc = e.target.closest('[data-rc-head]'); if (rc) { wordCardsUI.openCorpusForms(rc.dataset.rcHead, false, 'card', rc.dataset.rcCorpus === 'Tosefta' ? { corpus: { scope: 'Tosefta' } } : null, rc.dataset.rcCorpus === 'Mishnah' ? { dictionaries: window.LibraryMishnahMorph?.dictionaries?.() } : undefined); return; }
     const ths = e.target.closest('.apThSearch'); if (ths) { apThingsSearch(ths.closest('.apC'), ths.dataset.thCode); return; }
     const thb = e.target.closest('.apThBack'); if (thb) { apRender(); return; }
     const thr = e.target.closest('[data-th-ref]'); if (thr) { e.preventDefault(); const [book, cv] = [thr.dataset.thBook, thr.dataset.thRef]; const ok = await jumpTo(book + ' ' + cv); if (ok !== false) { const chap = cv.split(':')[0], list = await window.LibraryThings.positions(book, chap, thr.dataset.thCode, thr.dataset.thStrong); refShared().markList(book, chap, window.LibraryThings.name(thr.dataset.thCode).de, list); } return; }

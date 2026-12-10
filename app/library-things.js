@@ -118,6 +118,9 @@ window.LibraryThings = (() => {
     const n = m[1].padStart(4, '0'), list = L[n + m[2]] || (!m[2] && L[n + 'a']) || L[n] || [];
     return describeList(list);
   }
+  // SDBH-Kategorien einer Mischna-/Tosefta-Grundform aus word-card-categories.js: punktierte Grundform nach ihrer Punktierung (sp), sonst s
+  const pointing = s => String(s || '').normalize('NFD').replace(/[\u0591-\u05af\u05bc\u05bd\u05bf\u05c0\u05c3-\u05c6]/g, '').replace(/[^\u05b0-\u05bb\u05c1\u05c2\u05c7\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
+  const rabbinicSdbh = (w, head) => !w ? null : /[\u05b0-\u05bb]/.test(String(head).normalize('NFD')) && w.sp ? (w.sp[pointing(head)] || null) : (w.s || null);
   // [[code, Anzahl], …] → [{code, n, total, top, fine, en}]: häufigste zuerst, weitere ab einem Fünftel der Belege
   function describeList(list) {
     const total = list.reduce((s, x) => s + x[1], 0), de = !!window.I18N && window.I18N.lang === 'de', t = x => window.I18N ? window.I18N.t(x) : x;
@@ -128,6 +131,6 @@ window.LibraryThings = (() => {
     });
   }
   const codes = () => Object.keys(window.SDBH_LABELS || DE).filter(c => !isPeople(c) && !['001', '001001', '003', '003001'].includes(c));
-  return { load, loadLabels, loadLexicon, categoriesOf, describeList, name, inChapter, overview, finest, search, positions, lemmaKey, codes, BOOKS, DE, GROUPS };
+  return { load, loadLabels, loadLexicon, categoriesOf, describeList, rabbinicSdbh, name, inChapter, overview, finest, search, positions, lemmaKey, codes, BOOKS, DE, GROUPS };
 })();
 if (typeof module !== 'undefined') module.exports = window.LibraryThings;

@@ -59,6 +59,12 @@ test('Mischna/Tosefta: Kategorien nach Tanach (SDBH), Löw und Krauss', () => {
   assert.deepEqual([...W['גפנ'].l[0]], ['Vitis vinifera L – Weinstock', 'Flora der Juden 5:2']);
   assert.equal(W['חטה'].l[0][0], 'Graminaceae');
   assert(W['מנורה'].k.some(([label]) => /Beleuchtungsgeräte/.test(label)));
-  assert.equal(TH.describeList(W['שלחנ'].s)[0].fine, 'Einrichtung');
+  assert.equal(TH.describeList(TH.rabbinicSdbh(W['שלחנ'], 'שלחן'))[0].fine, 'Einrichtung');
+  assert.equal(TH.rabbinicSdbh(W['ברכה'], 'בְּרָכָה'), null, 'Segen ist kein Teich');
+  assert.equal(TH.describeList(TH.rabbinicSdbh(W['ברכה'], 'בְּרֵכָה'))[0].fine, 'Gewässer');
+  assert.equal(TH.rabbinicSdbh(W['דבר'], 'דבר'), null, 'דָּבָר überwiegt דֹּבֶר');
+  const k = { window: {} }; require('node:vm').runInNewContext(require('node:fs').readFileSync(require.resolve('../word-card-categories/mishnah-kelim.js'), 'utf8'), k);
+  const P = k.window.WORD_CARD_CATEGORY_PLACES['Mishnah Kelim'];
+  assert(P.ch[2].some(([, , h]) => P.heads[h] === 'מנורה'), 'Kelim 2: Leuchter');
   assert(!W['כוס'].l, 'Glossenregister ist kein Pflanzenregister');
 });

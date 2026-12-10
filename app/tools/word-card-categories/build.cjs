@@ -7,6 +7,9 @@
 const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm'), zlib = require('node:zlib');
 const ROOT = path.resolve(__dirname, '../..');
 const fold = s => String(s || '').normalize('NFD').replace(/[^א-ת]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
+// Punktierung zum Vergleich: Buchstaben, Vokale, Schin/Sin-Punkt; ohne Dagesch, Meteg, Akzente
+const pointing = s => String(s || '').normalize('NFD').replace(/[\u0591-\u05af\u05bc\u05bd\u05bf\u05c0\u05c3-\u05c6]/g, '').replace(/[^\u05b0-\u05bb\u05c1\u05c2\u05c7\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
+const pointed = s => /[\u05b0-\u05bb]/.test(String(s).normalize('NFD'));
 const load = file => { const c = {window: {}}; vm.runInNewContext(fs.readFileSync(path.join(ROOT, file), 'utf8'), c); return c.window; };
 const dict = id => JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(ROOT, 'bundled/dict', id + '.json.gz'))));
 const doc = rel => JSON.parse(fs.readFileSync(path.join(ROOT, 'bundled', rel), 'utf8'));
@@ -17,15 +20,19 @@ const D = load('word-card-corpora-data.js').WORD_CARD_CORPORA, heads = new Map()
 for (const [head, rows] of Object.entries(D.hebrew)) for (const [, morph, packed] of rows) {
   const corpus = D.works[D.places[packed[0]][0]][3]; if (corpus !== 'Mishnah' && corpus !== 'Tosefta') continue;
   const k = fold(head); if (!k) continue;
-  const h = heads.get(k) || {noun: false, verb: false}; heads.set(k, h);
+  const h = heads.get(k) || {noun: false, verb: false, spell: new Set()}; heads.set(k, h); if (pointed(head)) h.spell.add(pointing(head));
   if (corpus === 'Mishnah') { const seg = String(morph).replace(/^H/, '').split('/').find(p => /^[NVA]/.test(p)) || ''; if (/^[NA]/.test(seg)) h.noun = true; if (/^V/.test(seg)) h.verb = true; }
   else if (morph?.pos?.includes('Verb')) h.verb = true; else h.noun = true;
 }
 
 // 2. SDBH über das gleich geschriebene Tanach-Wort
-const LEM = load('oshb-lemmas.js').OSHB_LEMMAS, LEX = load('domains/lexicon.js').SDBH_LEXICON, byCons = new Map();
-for (const [key, l] of Object.entries(LEM)) { const m = /^(\d+)\s*([a-z]?)$/.exec(key); if (!m) continue; const n = m[1].padStart(4, '0'), cats = LEX[n + m[2]] || (!m[2] && LEX[n + 'a']) || LEX[n]; if (!cats) continue;
-  const k = fold(l[0]); const a = byCons.get(k) || []; a.push({key, cats}); byCons.set(k, a); }
+const POS = load('oshb-lemma-pos.js').OSHB_LEMMA_POS, LEM = load('oshb-lemmas.js').OSHB_LEMMAS, LEX = load('domains/lexicon.js').SDBH_LEXICON, byCons = new Map();
+for (const [key, l] of Object.entries(LEM)) { const m = /^(\d+)\s*([a-z]?)$/.exec(key); if (!m) continue; const n = m[1].padStart(4, '0'), cats = LEX[n + m[2]] || (!m[2] && LEX[n + 'a']) || LEX[n];
+  const k = fold(l[0]); const a = byCons.get(k) || []; a.push({key, cats, p: pointing(l[0]), pos: POS[key]?.[0] || '', freq: POS[key]?.[1] || 0}); byCons.set(k, a); }
+// Tanach-Wörter für eine Grundform: bei punktierter Grundform die gleich punktierten, sonst alle mit denselben Konsonanten
+// punktiert, aber kein gleich punktiertes Tanach-Wort (עֲבֵרָה ≠ עֲבָרָה): kein Übertrag
+const tanach = (k, h) => { const all = byCons.get(k) || [], same = all.filter(x => h.spell.has(x.p)); return same.length ? {list: same, exact: true} : {list: h.spell.size ? [] : all, exact: false}; };
+const isPlant = cats => cats?.some(([c]) => c.startsWith('001003') || c.startsWith('001004003')); // Pflanzen und pflanzliche Nahrung (Weizen, Feige)
 
 // 3. Krauss: Paragraph → Kapitel, Abschnitt, Titel
 const TA = doc('own/Talmudische Archäologie/de/Samuel Krauss, Talmudische Archäologie, Bände I–III (Leipzig 1910–1912) – Transkription mit Claude.json');
@@ -58,7 +65,7 @@ S.heads.forEach((hs, i) => {
   const m = /<b>(.*?)<\/b>(?: – ([^<]*))?(?: <span class="dl-note">\((.*?)\)<\/span>)?/.exec(S.html[i]); if (!m) return;
   const ref = /data-sref="(Flora der Juden \d+:\d+)"/.exec(S.html[i])?.[1] || '';
   const he = [...S.html[i].matchAll(/<i>Hebräisch:<\/i>(.*?)<\/div>/gs)].flatMap(x => [...x[1].matchAll(/<span dir="auto">([^<]*)<\/span>/g)].map(y => y[1]).filter(y => !/\[\?\]$/.test(y))); // fragliche Zuordnungen [?] nicht
-  for (const h of he) { const k = fold(h); if (!heads.has(k)) continue; steck.add(k);
+  for (const h of he) { const k = fold(h); if (!heads.has(k)) continue; const t = tanach(k, heads.get(k)); if (t.exact && !t.list.some(x => isPlant(x.cats))) continue; steck.add(k);
     add(k, 'l', [[m[3], [m[1], m[2]?.trim()].filter(Boolean).join(' – ')].filter(Boolean).join(' › '), ref]); }
 });
 const R = dict('3223077d1128');
@@ -69,18 +76,48 @@ R.heads.forEach((hs, i) => {
   const fams = new Map(); for (const r of refs) if (family(flTitle[+r[1] - 1])) fams.set(r[1], [...(fams.get(r[1]) || []), r]);
   const best = [...fams.values()].sort((a, b) => b.length - a.length)[0];
   for (const h of hs) { const k = fold(h); if (!heads.has(k) || steck.has(k) || !/[א-ת]/.test(h) || /\?/.test(h)) continue;
-    const r = best ? best[0] : refs[0]; if (!r) continue;
+    const r = best?.[0]; if (!r) continue; // nur Verweise in einen Pflanzenfamilien-Abschnitt, nicht bloße Erwähnungen
+    const t = tanach(k, heads.get(k)); if (t.exact && !t.list.some(x => isPlant(x.cats))) continue;
     add(k, 'l', [flTitle[+r[1] - 1], 'Flora der Juden ' + r[1] + ':' + r[2]]); }
 });
 
 // 5. SDBH zuletzt, nur für Nomina
 let sdbh = 0;
-for (const [k, h] of heads) { if (!h.noun) continue; const list = byCons.get(k); if (!list) continue;
-  const m = new Map(); for (const {cats} of list) for (const [code, n] of cats) m.set(code, (m.get(code) || 0) + n);
-  const w = words.get(k) || {}; w.s = [...m].sort((a, b) => b[1] - a[1]); words.set(k, w); sdbh++; }
+const sdbhOf = list => { const m = new Map(); for (const {cats, pos, freq} of list) if (pos === 'N' || !pos) for (const [code, n] of cats || []) if (code.length > 3 && (!freq || n * 5 >= freq)) m.set(code, (m.get(code) || 0) + n); return [...m].sort((a, b) => b[1] - a[1]); };
+// nur Gattungsnamen des Tanach; eine Kategorie zählt, wenn sie mindestens ein Fünftel der Belege des Tanach-Wortes trägt
+// (כֹּל ist einmal unter 5201 Belegen als Geländeform markiert); die bloße Oberkategorie „Dinge“ (001) nicht.
+// Je Punktierung getrennt (sp), damit בְּרָכָה nicht die Kategorie von בְּרֵכָה erhält; s für unpunktierte Grundformen
+for (const [k, h] of heads) { if (!h.noun) continue; const all = byCons.get(k) || []; if (!all.length) continue;
+  const sp = {}; for (const p of h.spell) { const x = sdbhOf(all.filter(y => y.p === p)); if (x.length) sp[p] = x; }
+  // unpunktiert: nur wenn die kategorisierten Belege mindestens ein Drittel aller Belege der gleich geschriebenen Tanach-Nomina ausmachen
+  // (דבר ist fast immer דָּבָר „Wort“, selten דֹּבֶר „Weide“)
+  const s = sdbhOf(h.spell.size ? all.filter(y => h.spell.has(y.p)) : all), raw = sdbhOf(all), nouns = all.filter(y => y.pos === 'N' || !y.pos);
+  const un = raw.reduce((t, x) => t + x[1], 0) * 3 >= nouns.reduce((t, y) => t + (y.freq || 0), 0) ? raw : [];
+  if (!s.length && !un.length && !Object.keys(sp).length) continue;
+  const w = words.get(k) || {}; if (un.length) w.s = un; if (h.spell.size) w.sp = sp; words.set(k, w); sdbh++; }
 
 const out = Object.fromEntries([...words].sort((a, b) => a[0].localeCompare(b[0])));
 for (const w of Object.values(out)) for (const f of ['k', 'l']) if (w[f]) w[f] = w[f].slice(0, 6);
 fs.writeFileSync(path.join(ROOT, 'word-card-categories.js'), '// Erzeugt von tools/word-card-categories/build.cjs. SDBH-Kategorien aus MACULA Hebrew (CC BY-SA 4.0); Löw und Krauss nach ihren Registern in Safran.\nwindow.WORD_CARD_CATEGORIES=' + JSON.stringify(out) + ';\n');
+// 6. Je Traktat die Wörter mit Kategorie: Kapitel → [[Absatz, Wort, Grundform-Nr.], …] für den Überblick „Dinge“
+const outDir = path.join(ROOT, 'word-card-categories'); fs.rmSync(outDir, {recursive: true, force: true}); fs.mkdirSync(outDir);
+const books = new Map();
+for (const [head, rows] of Object.entries(D.hebrew)) { const k = fold(head); if (!out[k]) continue;
+  for (const [, morph, packed] of rows) {
+   // nur Gattungsnamen: Mischna mit Hauptsegment Nc…, Tosefta ohne Verb-, Namen- oder Partikelangabe
+   const noun = typeof morph === 'string' ? /^Nc/.test(String(morph).replace(/^H/, '').split('/').find(x => /^[NVA]/.test(x)) || '') : !morph?.pos?.length;
+   if (!noun) continue;
+   for (let i = 0; i < packed.length; i += 2) {
+    const [wi, p, label] = D.places[packed[i]], [title, , , corpus] = D.works[wi]; if (corpus !== 'Mishnah' && corpus !== 'Tosefta') continue;
+    const b = books.get(title) || {heads: [], index: new Map(), ch: {}, seen: new Set()}; books.set(title, b);
+    if (!b.index.has(head)) b.index.set(head, b.heads.push(head) - 1);
+    const sig = p[0] + ':' + label + ':' + packed[i + 1] + ':' + k; if (b.seen.has(sig)) continue; b.seen.add(sig);
+    (b.ch[p[0] + 1] ||= []).push([+label, packed[i + 1], b.index.get(head)]);
+  } } }
+for (const [title, b] of books) {
+  for (const list of Object.values(b.ch)) list.sort((x, y) => x[0] - y[0] || x[1] - y[1]);
+  const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  fs.writeFileSync(path.join(outDir, slug + '.js'), 'window.WORD_CARD_CATEGORY_PLACES=window.WORD_CARD_CATEGORY_PLACES||{};window.WORD_CARD_CATEGORY_PLACES[' + JSON.stringify(title) + ']=' + JSON.stringify({heads: b.heads, ch: b.ch}) + ';\n');
+}
 const count = f => Object.values(out).filter(w => w[f]).length;
 console.log({heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});

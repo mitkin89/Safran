@@ -35,7 +35,7 @@ window.LibraryWordCards = (() => {
     const w=W?.[fold(head)],head_=host.$('#fmHead');if(!w||token!==wcToken||!head_||head_.querySelector('.fmCats'))return;
     const e=host.esc,t=I18N.t,parts=[],more=(xs,n)=>xs.length>n?` <small class="muted">${e(I18N.t('+{} weitere',xs.length-n))}</small>`:'';
     const ref=(x,cls)=>`<button type="button" class="fmCat ${cls}" data-sref="${e(x[1])}" title="${e(x[1])}">${e(x[0])}</button>`;
-    if(w.s&&window.LibraryThings){const cats=window.LibraryThings.describeList(w.s);parts.push(`<span class="fmCatSrc" title="${e(t('SDBH-Kategorie des gleich geschriebenen Tanach-Wortes'))}">${e(t('wie im Tanach'))}:</span> `+cats.map(c=>`<button type="button" class="fmCat" data-code="${e(c.code)}" title="${e(t('Alle Wörter dieser Kategorie im Tanach')+' · SDBH: '+c.en)}">${e(c.top)}${c.fine?' › '+e(c.fine):''}</button>`).join(' / '));}
+    const sd=window.LibraryThings?.rabbinicSdbh(w,head);if(sd){const cats=window.LibraryThings.describeList(sd);parts.push(`<span class="fmCatSrc" title="${e(t('SDBH-Kategorie des gleich geschriebenen Tanach-Wortes'))}">${e(t('wie im Tanach'))}:</span> `+cats.map(c=>`<button type="button" class="fmCat" data-code="${e(c.code)}" title="${e(t('Alle Wörter dieser Kategorie im Tanach')+' · SDBH: '+c.en)}">${e(c.top)}${c.fine?' › '+e(c.fine):''}</button>`).join(' / '));}
     if(w.l)parts.push(`<span class="fmCatSrc">Löw:</span> `+w.l.slice(0,2).map(x=>ref(x,'fmCatBook')).join(' / ')+more(w.l,2));
     if(w.k)parts.push(`<span class="fmCatSrc">Krauss:</span> `+w.k.slice(0,3).map(x=>ref(x,'fmCatBook')).join(' / ')+more(w.k,3));
     head_.insertAdjacentHTML('beforeend',`<span class="fmCats">${parts.join(' · ')}</span>`);
