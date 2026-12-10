@@ -47,7 +47,7 @@ module.exports=async({js,waitFor,book,win})=>{
  for(const title of scope.titles){
   await book(title);await waitFor(`[...document.querySelectorAll('#rOut .mgi-grid')].some(g=>g.dataset.mgiTitle===${JSON.stringify(title)})`,title+' German rows');
   if(scope.name==='Kodashim'||scope.mixedEditionReviews){
-   // Kodashim can open multiple Hebrew editions. Check the image-pointed edition by itself.
+   // These tractates can open multiple Hebrew editions. Check the image-pointed edition by itself.
    const imageEdition='pointing read from the manuscript images';
    await js(`{const wanted=[...document.querySelectorAll('#verList input')].find(e=>e.dataset.rel.includes(${JSON.stringify(imageEdition)}));if(!wanted)throw Error('Missing image-pointed edition');if(!wanted.checked)wanted.click();}`);
    const loadedSelection="([...document.querySelectorAll('#rOut .row.head [data-hv]')].flatMap(e=>JSON.parse(e.dataset.hv)).length===document.querySelectorAll('#verList input:checked').length)";
@@ -74,7 +74,8 @@ module.exports=async({js,waitFor,book,win})=>{
     const failures=[],title=${JSON.stringify(title)},book=window.MISHNAH_GERMAN_BOOKS[title];
     const grids=[...document.querySelectorAll('#rOut .mgi-grid')],chapter='${c+1}:';
     const wordReviewed=${Boolean(scope.wordReviewed)};
-    if(wordReviewed){
+    const mixedEditions=${Boolean(scope.mixedEditionReviews)};
+    if(wordReviewed||mixedEditions){
      const critical=title==='Mishnah Berakhot'?window.MISHNAH_TEXTCRIT:window.MISHNAH_TEXTCRIT_BOOKS[title];
      const refs=Object.keys(critical.witnesses.K.units).filter(ref=>ref.startsWith(chapter)).sort((a,b)=>Number(a.split(':')[1])-Number(b.split(':')[1]));
      if(JSON.stringify(grids.map(g=>g.dataset.mgiRef))!==JSON.stringify(refs))failures.push('expected Kaufmann sections '+refs.join(',')+', rendered '+grids.map(g=>g.dataset.mgiRef).join(','));
@@ -87,14 +88,14 @@ module.exports=async({js,waitFor,book,win})=>{
       const pieces=[...grid.querySelectorAll('.mgi-piece[data-mgi-version="'+version+'"]')].sort((a,b)=>+a.dataset.mgiGroup-+b.dataset.mgiGroup);
       const label=grid.querySelector('.mgi-label.mgi-'+version);
       if(!projection){
-       if(pieces.length||label||wordReviewed)failures.push(ref+' '+version+' missing or unbound projection');
+       if(pieces.length||label||wordReviewed||(mixedEditions&&version==='goldschmidt'))failures.push(ref+' '+version+' missing or unbound projection');
        continue;
       }
       if(!label||label.textContent!==v.label){failures.push(ref+' '+version+' missing source label');continue;}
       const expected=version==='goldschmidt'?window.MishnahGermanInterlinear.recaseGroups(projection.groups):projection.groups; // Goldschmidt's capitals are shown in normal case
       if(pieces.length!==expected.length||pieces.some((p,i)=>+p.dataset.mgiGroup!==i||p.textContent!==expected[i].de||p.dataset.mgiOriginRef!==expected[i].originRef||+p.dataset.mgiOriginGroup!==expected[i].originGroup))failures.push(ref+' '+version+' group text or source identity');
-      if(${Boolean(scope.mixedEditionReviews)}&&pieces.some((p,i)=>!p.classList.contains('mgi-punctuation')&&p.title.includes('Wortweise geprüft')!==Boolean(expected[i].wordReviewed)))failures.push(ref+' '+version+' incorrect word review status');
-      if(wordReviewed||projection.wordReviewed){
+      if(mixedEditions&&pieces.some((p,i)=>!p.classList.contains('mgi-punctuation')&&p.title.includes('Wortweise geprüft')!==Boolean(expected[i].wordReviewed)))failures.push(ref+' '+version+' incorrect word review status');
+      if(wordReviewed||projection.wordReviewed||(mixedEditions&&version==='goldschmidt')){
        const summaries=[...grid.parentElement.querySelectorAll('.mgi-context-review summary')];
        if(!summaries.some(s=>s.textContent===v.label+' · Wortweise geprüft'))failures.push(ref+' '+version+' review status');
        if(!projection.wordReviewed||pieces.some(p=>!p.classList.contains('mgi-punctuation')&&!p.title.includes('Wortweise geprüft')))failures.push(ref+' '+version+' word review missing');
@@ -120,7 +121,7 @@ module.exports=async({js,waitFor,book,win})=>{
     assert.equal(await js(`document.querySelectorAll('${card} .wcAx').length`),6);
     assert.equal(await js(`document.querySelectorAll('${card} [data-dist]').length`),63);
     assert.equal(await js(`document.querySelector('${card} [data-m-edition="0"] small').textContent`),'245');
-    assert.equal(await js(`document.querySelector('${card} [data-m-edition="1"] small').textContent`),'217');
+    assert.equal(await js(`document.querySelector('${card} [data-m-edition="1"] small').textContent`),'247');
     // Wiedergaben nach Grundwort gebündelt (Standard); ausgeschaltet jeder Wortlaut einzeln
     const groups=()=>js(`+document.querySelector('${card} .mhCardTranslations strong').textContent.match(/(\\d+) (Wiedergaben|renderings)/)[1]`);
     assert.equal(await js(`document.querySelector('${card} [data-m-bundle]').getAttribute('aria-pressed')`),'true');
