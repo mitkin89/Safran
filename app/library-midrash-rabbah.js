@@ -34,7 +34,15 @@ window.MidrashRabbah = (() => {
       const [work, mm] = book.passages[passage];
       dialog.append(el('h3', 'Ma’agarim · ' + book.title));
       const list = el('ul', '');
-      for (const [label] of book.readings[reading][1]) {
+      const [, analyses, sourceForm] = book.readings[reading];
+      if (sourceForm) {
+        const form = el('bdi', sourceForm);
+        form.dir = 'rtl';
+        const line = el('p', 'Wortform bei Ma’agarim: ');
+        line.append(form);
+        dialog.append(line);
+      }
+      for (const [label] of analyses) {
         const item = el('li', label);
         item.dir = 'rtl';
         list.append(item);
@@ -48,7 +56,9 @@ window.MidrashRabbah = (() => {
       link.onclick = event => {
         if (window.api?.openExternal) { event.preventDefault(); window.api.openExternal(link.href); }
       };
-      dialog.append(list, el('p', 'Maschinell anhand des Wortlauts und Kontexts zugeordnet.'), link);
+      const status = sourceForm ? 'Zuordnungsvorschlag aus dem Vergleich der Schreibweisen im Kontext.'
+        : 'Maschinell anhand des Wortlauts und Kontexts zugeordnet.';
+      dialog.append(list, el('p', status), link);
     } else {
       dialog.append(el('p', 'Für dieses Wort ist die Zuordnung zu einem Ma’agarim-Lemma offen.'));
     }
@@ -97,11 +107,13 @@ window.MidrashRabbah = (() => {
         button.type = 'button';
         button.className = 'rabbah-word';
         button.setAttribute('aria-haspopup', 'dialog');
-        button.title = evidence.has(i) ? 'Ma’agarim-Wortbeleg' : 'Lemmazuordnung offen';
+        const record = evidence.get(i);
+        button.title = record ? 'Ma’agarim-Wortbeleg' : 'Lemmazuordnung offen';
+        if (record && book.readings[record[1]][2]) button.title = 'Ma’agarim-Zuordnungsvorschlag';
         button.onclick = event => {
           if (String(window.getSelection()).trim()) return;
           event.stopPropagation();
-          show(button, book, evidence.get(i));
+          show(button, book, record);
         };
         range.deleteContents();
         range.insertNode(button);

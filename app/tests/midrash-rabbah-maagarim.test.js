@@ -36,3 +36,17 @@ test('every Midrash Rabbah occurrence has a unique target and a traceable Academ
     assert.ok(used.size > 0);
   }
 });
+
+test('the two spellings of pedagogue in Bereshit Rabbah 1:1 link to distinct Academy occurrences', () => {
+  const window = {};
+  vm.runInNewContext(fs.readFileSync(path.join(dir, 'bereshit.js'), 'utf8'), {window});
+  const book = window.MIDRASH_RABBAH_BOOKS['Bereshit Rabbah'];
+  for (const [index, mm, pos] of [[13, '001000001010 04', 15], [23, '001000001011 04', 2]]) {
+    const [, reading, passage, sourcePos] = book.units['[0,0]'][2].find(row => row[0] === index);
+    assert.equal(book.readings[reading][0], 'פדגוג');
+    assert.equal(book.readings[reading][2], 'פידגוג');
+    assert.equal(book.readings[reading][1][0][1], '25103');
+    assert.equal(book.passages[passage][1], mm);
+    assert.equal(sourcePos, pos);
+  }
+});
