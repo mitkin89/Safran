@@ -3750,7 +3750,7 @@
     if (AP.open&&!restore&&(!wasOpen||label!=null)) AP.whole = label == null; // über den Knopf: ganzes Kapitel; über eine Zeile (Kontextmenü): dieser Vers
     $('#allPanel').hidden = !AP.open;
     $('#apBtn').classList.toggle('active', AP.open);
-    if (!AP.open) { linksUI.hovApi && linksUI.hovApi.hide(); return; }
+    if (!AP.open) { apMarkOn = false; linksUI.hovApi && linksUI.hovApi.hide(); return; }
     if (label != null && label !== cmtRow) setCmtRow(label); // die Markierung der Zeile ist dieselbe wie beim Kommentar-Bereich
     apRender();
   }
@@ -3763,7 +3763,10 @@
     const corpus=apComparison==='book'?I18N.t('Buch: {}',st.book):I18N.t('Gesamter Tanach');
     apMarks.set({key:apMarkKey(),mode,scope,ids:xs.map(r=>r.w.lemma),verses:st.evidence.map(x=>String(x.verse)),label:I18N.t(mode==='names'?'Namen':mode==='rare'?'Seltene Wörter':'Auffällig häufig')+' · '+corpus});
   }
-  function apMarkRefresh(){if(!AP.open){apMarks.sync();return;}const pane=$$('#apBody .apScope').find(p=>!p.hidden),mode=pane?.querySelector('.apSeg button.on')?.dataset.seg;if(pane&&['lead','rare','names'].includes(mode))apMarkApply(mode,pane.dataset.scope);else{const mark=apMarks.snapshot();if(pane&&mark?.key===apMarkKey()&&mark.scope===pane.dataset.scope&&mark.mode===mode)apMarks.sync();else apMarks.clear();}}
+  // Markieren erst auf Klick (Reiter, Bereich, Vergleich); beim Öffnen und Neuaufbau bleibt nur eine schon gewählte Markierung
+  // apMarkOn: einmal per Klick gewählt, folgt die Markierung auch dem Kapitelwechsel; ✕ in der Leiste oder Schließen des Überblicks setzt zurück
+  let apMarkOn=false;document.querySelector('#passageMarkStatus button')?.addEventListener('click',()=>{apMarkOn=false;});
+  function apMarkRefresh(apply){if(apply)apMarkOn=true;if(!AP.open){apMarks.sync();return;}const pane=$$('#apBody .apScope').find(p=>!p.hidden),mode=pane?.querySelector('.apSeg button.on')?.dataset.seg;if(apMarkOn&&pane&&['lead','rare','names'].includes(mode))apMarkApply(mode,pane.dataset.scope);else{const mark=apMarks.snapshot();if(pane&&mark?.key===apMarkKey()&&mark.scope===pane.dataset.scope&&mark.mode===mode)apMarks.sync();else apMarks.clear();}}
 
   function apSelectEntry(button){
     const scope=button.closest('.apScope')?.dataset.scope,st=apCur?.[scope];if(!st)return;
@@ -4123,12 +4126,12 @@
     const cmp=e.target.closest('button[data-compare]');if(cmp&&apCur){
       const scope=cmp.closest('.apScope'),key=scope.dataset.scope,tab=scope.querySelector('.apSeg button.on')?.dataset.seg;
       apComparison=cmp.dataset.compare;try{localStorage.setItem('passageComparison',apComparison);}catch{}
-      for(const pane of $$('#apBody .apScope')){const k=pane.dataset.scope,old=pane.querySelector('.apSeg button.on')?.dataset.seg||tab;pane.innerHTML=apStatsScope(apCur[k],k,linksUI.verseOf(cmtRow));pane.querySelector('.apSeg button[data-seg="'+old+'"]')?.click();}apMarkRefresh();return;
+      for(const pane of $$('#apBody .apScope')){const k=pane.dataset.scope,old=pane.querySelector('.apSeg button.on')?.dataset.seg||tab;pane.innerHTML=apStatsScope(apCur[k],k,linksUI.verseOf(cmtRow));pane.querySelector('.apSeg button[data-seg="'+old+'"]')?.click();}apMarkRefresh(true);return;
     }
     const selection=e.target.closest('[data-ap-select]');if(selection){apSelectEntry(selection);return;}
     const statVerse=e.target.closest('[data-stat-verse]');if(statVerse){const profile=statVerse.closest('.apProfile');if(profile)profile.querySelectorAll('[data-stat-verse]').forEach(b=>b.classList.toggle('selected',b.dataset.statVerse===statVerse.dataset.statVerse));const row=$$('#rOut .row[data-l]').find(r=>r.dataset.l===statVerse.dataset.statVerse);if(row){setCmtRow(row.dataset.l);row.scrollIntoView({block:'center',behavior: 'auto'});row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),1200);}return;}
-    { const sc = e.target.closest('.apScopeSw button'); if (sc) { const box = sc.closest('.apBox'); box.querySelectorAll('.apScopeSw button').forEach(b => b.classList.toggle('on', b === sc)); box.querySelectorAll('.apScope').forEach(p => { p.hidden = p.dataset.scope !== sc.dataset.scope; }); apMarkRefresh(); return; }
-      const sg = e.target.closest('.apScope .apSeg button'); if (sg) { const box = sg.closest('.apScope'); box.querySelectorAll('.apSeg button').forEach(b => { b.classList.toggle('on', b === sg); b.setAttribute('aria-pressed',String(b === sg)); }); box.querySelectorAll('.apPane').forEach(p => { p.hidden = p.dataset.seg !== sg.dataset.seg; }); box.querySelector('.apCompare').hidden=!['lead','rare','vocab','names','profile','similar'].includes(sg.dataset.seg);{const tb=box.querySelector('.apCompare button[data-compare="tanakh"]');if(tb)tb.textContent=I18N.t(sg.dataset.seg==='similar'?'Andere Bücher':'Gesamter Tanach');}apMarkRefresh();if(sg.dataset.seg==='chaptercompare')apChapterCompareMount(box);if(sg.dataset.seg==='similar')apSimilarMount(box);return; }
+    { const sc = e.target.closest('.apScopeSw button'); if (sc) { const box = sc.closest('.apBox'); box.querySelectorAll('.apScopeSw button').forEach(b => b.classList.toggle('on', b === sc)); box.querySelectorAll('.apScope').forEach(p => { p.hidden = p.dataset.scope !== sc.dataset.scope; }); apMarkRefresh(true); return; }
+      const sg = e.target.closest('.apScope .apSeg button'); if (sg) { const box = sg.closest('.apScope'); box.querySelectorAll('.apSeg button').forEach(b => { b.classList.toggle('on', b === sg); b.setAttribute('aria-pressed',String(b === sg)); }); box.querySelectorAll('.apPane').forEach(p => { p.hidden = p.dataset.seg !== sg.dataset.seg; }); box.querySelector('.apCompare').hidden=!['lead','rare','vocab','names','profile','similar'].includes(sg.dataset.seg);{const tb=box.querySelector('.apCompare button[data-compare="tanakh"]');if(tb)tb.textContent=I18N.t(sg.dataset.seg==='similar'?'Andere Bücher':'Gesamter Tanach');}apMarkRefresh(true);if(sg.dataset.seg==='chaptercompare')apChapterCompareMount(box);if(sg.dataset.seg==='similar')apSimilarMount(box);return; }
       const cp = e.target.closest('.apCopy'); if (cp && apCur && apCur[cp.closest('.apScope').dataset.scope]) { const LEM = window.OSHB_LEMMAS || {}, L = I18N.lang; const txt = apCur[cp.closest('.apScope').dataset.scope].vocabularyByCorpus[apComparison].vocab.map(r => { const lem = LEM[r.w.lemma]; return [lem ? lem[0] : r.w.word, lem ? (L === 'de' && lem[2] ? lem[2] : lem[1]) : '', (apComparison==='book'?r.B:r.T) + '×'].join('\t'); }).join('\n'); try { navigator.clipboard.writeText(txt); cp.classList.add('ok'); setTimeout(() => cp.classList.remove('ok'), 1200); } catch { /* egal */ } return; } }
     const w = e.target.closest('.apW'); if (w) { apRemember();wordCardsUI.openForms(w.dataset.lemma, { lemma: w.dataset.lemma, word: w.dataset.word, m: w.dataset.m, l: w.dataset.l }, 'card'); return; }
     const ax = e.target.closest('a.anExt'); if (ax) { e.preventDefault(); anetUI.openExternal(ax.dataset.url); return; } // ANET-Fach: Link zu freier Edition

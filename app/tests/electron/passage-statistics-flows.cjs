@@ -30,6 +30,7 @@ module.exports=async({win,js,waitFor,book})=>{
  await waitFor("document.querySelector('#apBody [data-scope=c] .apRateGraph')",'Grafischer Häufigkeitsvergleich');
  assert(await js("[...document.querySelectorAll('#apBody [data-scope=c] .apRateGraph')].every(x=>x.querySelector('.here b')&&x.querySelector('.rest b')&&x.getAttribute('aria-label').length>10)"),'Beschriftete Vergleichsbalken mit Zahlen');
  assert(await js("!document.querySelector('#apBody .apMarkTools')"),'Keine doppelte Auswahl für Markierungen');
+ assert(await js("!document.querySelector('#rOut .w[data-passage-mark]')&&document.querySelector('#passageMarkStatus').hidden"),'Beim Öffnen nichts markiert, erst nach einem Klick');
  // Reader marks use the exact lemma of MT words, including prefixes.
  await js("document.querySelector('#apBody [data-scope=c] [data-compare=book]').click();document.querySelector('#apBody [data-scope=c] .apSeg [data-seg=rare]').click()");
  await waitFor("document.querySelector('#rOut .w[data-passage-mark=rare]')",'Seltene MT-Wörter farbig markiert');
