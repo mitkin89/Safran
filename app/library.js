@@ -1145,6 +1145,7 @@
 
   // reader-module:word-cards
   const wordCardsUI = window.LibraryWordCards.create({
+    openThings: code => apThingsOpen(code), // Kategorie aus der Wortkarte: Kategoriesuche im Tanach in der Seitenleiste
     concordanceCoverageHtml,
     searchTanakh: q => { // „In der Bibliothek suchen“: Reiter „Suche“ mit diesem Wort, ohne Einschränkung auf Bücher
       if (dictOpen) toggleDict(false); if (cmtOpen) toggleCmt(false);
@@ -3907,6 +3908,12 @@
   // ein Markierer für Bezüge, Personen und Dinge (library-referents.js)
   const refShared = () => window.LibraryReferents.shared({ root: $('#rOut'), context: () => { const vw = view, c = apChap(vw?.sections?.[vw.idx]); return vw?.group && /^\d+$/.test(c || '') ? { book: vw.group.title, chap: c } : null; }, westminsterWords: row => [...row.querySelectorAll('.cell[data-mt="1"]')].map(c => [...c.querySelectorAll('.w[data-m]')]) });
   // Suche nach Bedeutungskategorie im ganzen Tanach: Stellen je Buch; Klick springt hin und markiert die Wörter der Kategorie
+  function apThingsOpen(code) {
+    apToggle(true); ++AP.token; AP.key = ''; // laufendes Rendern der Seitenleiste abbrechen; „Zurück“ zeigt wieder die Stelle
+    $('#apTitle').textContent = I18N.t('Kategorie im Tanach'); $('#apNav').innerHTML = '';
+    const box = document.createElement('div'); box.className = 'apC'; $('#apBody').replaceChildren(box); $('#allPanel').scrollTop = 0;
+    apThingsSearch(box, code);
+  }
   async function apThingsSearch(box, code) {
     const TH = window.LibraryThings, nm = TH.name(code);
     box.innerHTML = `<p class="muted">${esc(I18N.t('Suche „{}“ im Tanach …', nm.de))}</p>`;
