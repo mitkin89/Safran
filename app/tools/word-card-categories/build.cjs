@@ -47,6 +47,21 @@ TA.text.forEach((sec, i) => {
   const m = /^(\d+)\.\s+([^.]{2,45}?)\./.exec(first), title = m && m[2].split(' ').length <= 5 && !/[א-ת]/.test(m[2]) ? m[1] + '. ' + m[2] : '';
   taChain[i + 1] = /^Nachträge/.test(plain(sec[0] || '')) ? null : [chapter, part, title].filter(Boolean);
 });
+// Krauss' Paragraphen mit eindeutigem Sachgebiet → Kategorie (redaktionelle Zuordnung); für Wörter ohne Kurzbedeutung
+const KRAUSS_CAT = {2: '001005001001', 4: '001005001008', 5: '001005001001', 8: '001006015', 9: '001006015', 10: '001006016', 11: '001006', 13: '001004001017',
+  15: '001005001001', 17: '001005001001', 18: '001005001001', 19: '001005001001', 20: '001005001001', 21: '001005001001', 23: '001005001001', 24: '001005001001',
+  25: '001005001001', 26: '001005001001', 27: '001005001001', 28: '001005001001', 29: '001005001001', 30: 'lb:wasser', 31: '001005001001',
+  39: '001004001008', 40: '001004001008', 41: '001004001008', 42: '001004001008', 43: '001004001', 44: '001004001012', 45: '001004001003', 46: '001004001008',
+  52: '001004001007', 55: 'lb:geraete', 56: '001004001017', 59: '001004003001', 60: '001004003001', 61: '001004003', 62: '001004003', 63: '001004003', 65: '001004003004',
+  67: '001003001', 69: '001006009', 76: '001006003', 79: '001004001002', 80: '001004001002', 82: '001004001002', 83: '001004001002', 84: '001004001002', 85: '001004001002',
+  96: 'lb:kosmetik', 97: 'lb:kosmetik', 98: 'lb:kosmetik', 105: 'lb:heil', 128: '001004001', 133: '001005001009',
+  142: '001001002001002', 143: '001001002001002', 144: '001001002001002', 145: '001001002001002', 146: '001001002001002', 147: '001001002001002', 148: '001001002001002', 149: '001001002001002',
+  150: '001004001', 152: '001005001007', 153: '001004003003', 154: '001001002001005', 156: '001004001018', 157: '001004001018', 166: '001004001017', 168: '001004003002', 171: '001004001017',
+  173: '001003001', 174: '001003001', 176: '001003002', 178: '001004003004', 179: 'lb:geraete', 181: '001006007', 183: '001004003004', 184: 'lb:geraete', 186: '001004003005', 187: '001004003005',
+  193: '001004001014', 194: '001004001', 197: '001004001003', 198: '001004001003', 199: '001004001003', 200: '001004001003', 201: '001006009', 202: '001006015', 203: '001004001003',
+  204: '001004001010', 205: '001004001017', 206: '001004001011', 207: '001006008', 208: '001006008', 210: '001005005', 211: '001005001', 212: '001004001019', 215: '001004001019',
+  225: 'lb:masse', 226: 'lb:masse', 227: 'lb:masse', 228: 'lb:masse', 229: 'lb:muenzen', 230: 'lb:muenzen', 231: 'lb:muenzen', 232: 'lb:muenzen', 249: '001004001013',
+  262: '001004001014', 263: '001004001014', 264: '001004001014', 275: '001004001014', 276: '001004001014', 278: '001004001014', 279: '001004001014', 285: '001005001001', 287: '001004001', 288: '001004001012'};
 const words = new Map(), add = (k, f, v) => { const w = words.get(k) || {}; (w[f] ||= []); if (!w[f].some(x => JSON.stringify(x) === JSON.stringify(v))) w[f].push(v); words.set(k, w); };
 const K = dict('a165571fb5cb');
 K.heads.forEach((hs, i) => {
@@ -127,9 +142,24 @@ const nounsOf = (text, caps) => { const ws = text.split(/[\s,.;:!?()\[\]„“"�
 // Ergänzung für häufige Sachwörter der Mischna, die als Übersetzung im Tanach fehlen oder zu selten sind (redaktionell)
 const DE_EXTRA_RAW = {Gemüse: '001003001', Kraut: '001003001', Leuchte: '001004001012', Laterne: '001004001012', Fass: '001004001003', Trichter: '001004001003', Spund: '001004001003',
   Traube: '001004003004', Schreibzeug: '001004001014', Getränk: '001006007', Kriechtier: '001001002001006', Hohlgefäß: '001004001003', Topfscherbe: '001004001003', Glas: '001006009', Ofen: '001004001007', Bank: '001004001008', Haut: '001001002', Mund: '001001002', Knochen: '001001002', Fell: '001001002',
-  Röhre: '001004001', Kamm: '001004001017', Nadel: '001004001017', Messer: '001004001017', Sieb: '001004001003', Becher: '001004001003', Flasche: '001004001003'};
+  Röhre: '001004001', Kamm: '001004001017', Nadel: '001004001017', Messer: '001004001017', Sieb: '001004001003', Becher: '001004001003', Flasche: '001004001003',
+  Flöte: '001004001013', Pfeife: '001004001013', Harfe: '001004001013', Zither: '001004001013', Schelle: '001004001013', Glocke: '001004001013', Trompete: '001004001013',
+  Maß: 'lb:masse', Hohlmaß: 'lb:masse', Sea: 'lb:masse', Log: 'lb:masse', Kab: 'lb:masse', Elle: 'lb:masse', Gewicht: 'lb:masse', Pfund: 'lb:masse', Litra: 'lb:masse', Viertel: 'lb:masse', Handbreite: 'lb:masse', Spanne: 'lb:masse',
+  Münze: 'lb:muenzen', Denar: 'lb:muenzen', Sela: 'lb:muenzen', Zuz: 'lb:muenzen', Pruta: 'lb:muenzen', Maa: 'lb:muenzen', Schekel: 'lb:muenzen', Pondion: 'lb:muenzen', Issar: 'lb:muenzen',
+  Salbe: 'lb:kosmetik', Salben: 'lb:kosmetik', Parfüm: 'lb:kosmetik', Duft: 'lb:kosmetik', Schminke: 'lb:kosmetik', Balsam: 'lb:kosmetik',
+  Pflaster: 'lb:heil', Verband: 'lb:heil', Arznei: 'lb:heil', Heilmittel: 'lb:heil',
+  Kanal: 'lb:wasser', Rinne: 'lb:wasser', Wasserleitung: 'lb:wasser', Rinnsal: 'lb:wasser', Graben: 'lb:wasser', Zisterne: '001005001012', Brunnen: '001005001012', Teich: '001005001012',
+  Mühle: 'lb:geraete', Presse: 'lb:geraete', Kelter: 'lb:geraete', Ölpresse: 'lb:geraete', Waage: 'lb:geraete', Schöpfrad: 'lb:geraete', Rad: 'lb:geraete',
+  Wagen: '001004001019', Sänfte: '001004001019', Sattel: '001004001', Halfter: '001004001', Joch: '001004001017', Pflug: '001004001017', Sichel: '001004001017', Hacke: '001004001017', Nagel: '001004001017', Pflock: '001004001',
+  Seil: '001004001004', Strick: '001004001004', Riemen: '001004001004', Schnur: '001004001004', Matte: '001004001005', Decke: '001004001005', Teppich: '001004001005',
+  Kissen: '001004001008', Polster: '001004001008', Truhe: '001004001008', Kiste: '001004001008', Lade: '001004001008', Schrank: '001004001008', Schlüssel: '001004001017', Riegel: '001005001001',
+  Säule: '001005001001', Dach: '001005001001', Söller: '001005001001', Tür: '001005001001', Fenster: '001005001001', Schwelle: '001005001001', Treppe: '001005001001', Leiter: '001004001017',
+  Tinte: '001006010', Griffel: '001004001014', Schreibtafel: '001004001014', Urkunde: '001004001014', Brief: '001004001014', Buch: '001004001014', Rolle: '001004001014',
+  Schlauch: '001004001003', Kessel: '001004001003', Topf: '001004001003', Pfanne: '001004001003', Teller: '001004001003', Kanne: '001004001003', Krug: '001004001003', Kasten: '001004001008'};
 const DE_EXTRA = Object.fromEntries(Object.entries(DE_EXTRA_RAW).map(([w, c]) => [deStem(w), c]));
-const deLookup = w => { const st = deStem(w); if (DE_EXTRA[st]) return DE_EXTRA[st]; if (deCat.has(st)) return deCat.get(st); for (let i = 3; i <= st.length - 5; i++) { const t = st.slice(i); if (deCat.has(t)) return deCat.get(t); } return null; }; // Vorderglied ≥ 3, Schlussteil ≥ 5 Buchstaben (sonst „Bereich“ → „Eiche“)
+const deLookup = w => { const st = deStem(w); if (DE_EXTRA[st]) return DE_EXTRA[st]; if (deCat.has(st)) return deCat.get(st);
+  for (let i = 3; i <= st.length - 3; i++) if (DE_EXTRA[st.slice(i)]) return DE_EXTRA[st.slice(i)];
+  /* Ergänzungsliste auch als Schlussteil („Kochtopf“, „Rohrflöte“) */ for (let i = 3; i <= st.length - 5; i++) { const t = st.slice(i); if (deCat.has(t)) return deCat.get(t); } return null; }; // Vorderglied ≥ 3, Schlussteil ≥ 5 Buchstaben (sonst „Bereich“ → „Eiche“)
 const MT = D.mishnah, renderCode = (loc, token) => { const tr = MT?.translations?.[loc]; if (!tr) return null; const votes = new Map();
   for (const [j, id] of [tr[token * 2], tr[token * 2 + 1]].entries()) { const text = MT.text[id]; if (!text) continue;
     for (const w of nounsOf(text, j === 1)) { const c = deLookup(w); if (c) votes.set(c, (votes.get(c) || 0) + 1); } }
@@ -203,9 +233,13 @@ for (const [k, h] of heads) { if (!h.noun) continue;
   let g = ''; for (const head of h.orig) for (const m of ['HNcmsa', 'HNcfsa']) { if (g) break; const r = MM.lookup({lemma: head, morph: m}, 'de'); if (r?.text) g = r.text; }
   if (!g) g = out[k]?.dg || levyGloss.get(k)?.g || ''; if (!g) continue;
   const first = g.split(/[;(]/)[0], nouns = first.split(/[\s,.:!?]+/).filter(x => /^[A-ZÄÖÜ][a-zäöüß]{2,}/.test(x) && !/^(Pl|Adj|Stw|Name)$/.test(x));
-  const concrete = c => c === '001001002' || /^(001001002001|001003|001004|001005|001006)/.test(c); // mit Körperteilen
+  const concrete = c => c === '001001002' || /^lb:/.test(c) || /^(001001002001|001003|001004|001005|001006)/.test(c); // mit Körperteilen und eigenen Gruppen
   const code = nouns.map(deLookup).find(c => c && concrete(c));
   const w = out[k] || (out[k] = {}); if (code) { w.gc = code; glossN++; } else if (!nouns.length) w.gn = 1; else w.gu = 1; }
+// Krauss: Kategorie aus den Paragraphen, in denen er das Wort bespricht – nur wenn mehr als die Hälfte der Paragraphen dieselbe hat
+let krN = 0; for (const [k, w] of Object.entries(out)) { if (!w.k) continue; const secs = w.k.map(x => +/Talmudische Archäologie (\d+):/.exec(x[1])[1]).filter(n => taChain[n]?.length === 3 || KRAUSS_CAT[n]);
+  const v = new Map(); for (const n of secs) { const c = KRAUSS_CAT[n]; if (c) v.set(c, (v.get(c) || 0) + 1); } const best = [...v].sort((a, b) => b[1] - a[1])[0];
+  if (best && best[1] * 2 > secs.length) { w.kc = best[0]; krN++; } }
 let levyN = 0, jaN = 0; for (const [k, h] of heads) { if (!h.noun) continue; const c = levyCode(k, h.spell); if (c) { (out[k] ||= {}).lv = c; levyN++; } const j = jastrowCode(k, h.spell); if (j) { (out[k] ||= {}).ja = j; jaN++; } }
 // 6. Je Traktat die Wörter mit Kategorie: Kapitel → [[Absatz, Wort, Grundform-Nr.], …] für den Überblick „Dinge“
 const outDir = path.join(ROOT, 'word-card-categories'); fs.rmSync(outDir, {recursive: true, force: true}); fs.mkdirSync(outDir);
@@ -238,4 +272,4 @@ for (const [title, b] of books) {
 for (const [k, r] of rHead) { const w = out[k] || (out[k] = {}); w.r = [...r].sort((a, b) => b[1] - a[1]); }
 fs.writeFileSync(path.join(ROOT, 'word-card-categories.js'), '// Erzeugt von tools/word-card-categories/build.cjs. SDBH-Kategorien aus MACULA Hebrew (CC BY-SA 4.0); Löw und Krauss nach ihren Registern in Safran.\nwindow.WORD_CARD_CATEGORIES=' + JSON.stringify(out) + ';\n');
 const count = f => Object.values(out).filter(w => w[f]).length;
-console.log({gloss: glossN, lieberman: lbN, levy: levyN, jastrow: jaN, enStems: enCat.size, rendering: rHead.size, deStems: deCat.size, heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});
+console.log({krauss_cat: krN, gloss: glossN, lieberman: lbN, levy: levyN, jastrow: jaN, enStems: enCat.size, rendering: rHead.size, deStems: deCat.size, heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});
