@@ -122,12 +122,13 @@ window.LibraryThings = (() => {
   const pointing = s => String(s || '').normalize('NFD').replace(/[\u0591-\u05af\u05bc\u05bd\u05bf\u05c0\u05c3-\u05c6]/g, '').replace(/[^\u05b0-\u05bb\u05c1\u05c2\u05c7\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
   const rabbinicSdbh = (w, head) => !w ? null : /[\u05b0-\u05bb]/.test(String(head).normalize('NFD')) && w.sp ? (w.sp[pointing(head)] || null) : (w.s || null);
   // Hauptkategorie einer Mischna-/Tosefta-Grundform: zuerst die deutschen Wiedergaben an diesen Stellen (codes), dann die der ganzen
-  // Mischna (w.r, ab 70 % und drei Belegen), sonst das gleich geschriebene Tanach-Wort; {code, src: 'de' | 'tanach'} oder null
+  // Mischna (w.r, ab 70 % und drei Belegen), dann Levys Bedeutungsangabe (w.lv), sonst das gleich geschriebene Tanach-Wort; {code, src: 'de' | 'levy' | 'tanach'} oder null
   function rabbinicMain(w, head, codes = []) {
     const maj = (pairs, share, min) => { const tot = pairs.reduce((t, x) => t + x[1], 0), top = [...pairs].sort((a, b) => b[1] - a[1])[0]; return top && top[1] >= min && top[1] >= share * tot ? top[0] : null; };
     const cnt = new Map(); for (const c of codes) if (c) cnt.set(c, (cnt.get(c) || 0) + 1);
     const tc = cnt.size ? maj([...cnt], 0.6, 1) : null; if (tc) return { code: tc, src: 'de' };
     const rc = w?.r ? maj(w.r, 0.7, 3) : null; if (rc) return { code: rc, src: 'de' };
+    if (w?.lv) return { code: w.lv, src: 'levy' }; // Bedeutungsangabe bei Levy
     const sd = rabbinicSdbh(w, head); return sd ? { code: describeList(sd)[0].code, src: 'tanach' } : null;
   }
   const plantCode = c => String(c).startsWith('001003') || String(c).startsWith('001004003');

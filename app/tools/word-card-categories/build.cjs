@@ -127,8 +127,30 @@ const MT = D.mishnah, renderCode = (loc, token) => { const tr = MT?.translations
   for (const [j, id] of [tr[token * 2], tr[token * 2 + 1]].entries()) { const text = MT.text[id]; if (!text) continue;
     for (const w of nounsOf(text, j === 1)) { const c = deCat.get(deStem(w)); if (c) votes.set(c, (votes.get(c) || 0) + 1); } }
   const best = [...votes].sort((a, b) => b[1] - a[1]); return best.length && (best.length === 1 || best[0][1] > best[1][1]) ? best[0][0] : null; };
+// 5c. Levy, Neuhebräisches Wörterbuch: die deutsche Bedeutungsangabe am Anfang des Artikels (bis zur ersten Belegstelle),
+// deren Substantive über dieselbe Tanach-Zuordnung eingeordnet werden („חָבִית f. Fass“, „פָּנָס m. Leuchte, Laterne“).
+// So bekommen auch Wörter der Tosefta, die in der Mischna fehlen, eine Kategorie. Punktierte Grundform: nur gleich punktierte Artikel.
+const LV = dict('e8d290b744f6'), levy = new Map();
+LV.heads.forEach((hs, i) => {
+  const t = LV.html[i].replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  const lead = t.split(' ')[0].replace(/[‎,]/g, '');
+  let def = t.slice(t.indexOf(' ') + 1).replace(/^([^A-ZÄÖÜ]*?)\b(?:m|f|n|pl|adj|Adj|Plur|masc|fem)\.\s*/, '').replace(/\([^)]*\)/g, ' ');
+  const stop = def.search(/[\u05d0-\u05ea]|\b(?:[A-Z][a-z]{0,6}\.\s*(?:[IVX]+|\d))|\bs\. d\.|\bvgl\./); if (stop >= 0) def = def.slice(0, stop);
+  def = def.split(/—|\b2\)/)[0]; // nur die erste Bedeutung
+  const nouns = def.split(/[\s,.;:!?()\[\]„“"…]+/).filter(w => /^[A-ZÄÖÜ][a-zäöüß]{2,}$/.test(w) && !/^(Stw|Das|Ebenso|Ferner|Davon|Bildl|Trop|Pl|Plur|Name)$/.test(w));
+  // nur gegenständliche Kategorien (Tiere, Pflanzen, Erzeugnisse, Bauten, Stoffe): Körper, Menschen und Weltall
+  // ergeben sich bei Levy zu oft aus abstrakten Umschreibungen („Augenblick“, „Geschöpf“)
+  const concrete = c => /^(001001002001|001003|001004|001005001|001006)/.test(c);
+  const votes = new Map(); for (const w of nouns) { const c = deCat.get(deStem(w)); if (c && concrete(c)) votes.set(c, (votes.get(c) || 0) + 1); }
+  if (!votes.size) return;
+  for (const h of hs) { const k = fold(h); if (!heads.has(k)) continue; const a = levy.get(k) || []; a.push({p: pointed(lead) ? pointing(lead) : '', votes}); levy.set(k, a); }
+});
+const levyCode = (k, spell) => { const all = levy.get(k) || [], same = all.filter(x => x.p && spell.has(x.p)), use = same.length ? same : spell.size ? all.filter(x => !x.p) : all;
+  const v = new Map(); for (const x of use) for (const [c, n] of x.votes) v.set(c, (v.get(c) || 0) + n);
+  const best = [...v].sort((a, b) => b[1] - a[1]); return best.length && (best.length === 1 || best[0][1] > best[1][1]) ? best[0][0] : null; };
 const isPlantCode = c => c.startsWith('001003') || c.startsWith('001004003');
 
+let levyN = 0; for (const [k, h] of heads) { if (!h.noun) continue; const c = levyCode(k, h.spell); if (!c) continue; (out[k] ||= {}).lv = c; levyN++; }
 // 6. Je Traktat die Wörter mit Kategorie: Kapitel → [[Absatz, Wort, Grundform-Nr.], …] für den Überblick „Dinge“
 const outDir = path.join(ROOT, 'word-card-categories'); fs.rmSync(outDir, {recursive: true, force: true}); fs.mkdirSync(outDir);
 const books = new Map(), rHead = new Map();
@@ -155,4 +177,4 @@ for (const [title, b] of books) {
 for (const [k, r] of rHead) { const w = out[k] || (out[k] = {}); w.r = [...r].sort((a, b) => b[1] - a[1]); }
 fs.writeFileSync(path.join(ROOT, 'word-card-categories.js'), '// Erzeugt von tools/word-card-categories/build.cjs. SDBH-Kategorien aus MACULA Hebrew (CC BY-SA 4.0); Löw und Krauss nach ihren Registern in Safran.\nwindow.WORD_CARD_CATEGORIES=' + JSON.stringify(out) + ';\n');
 const count = f => Object.values(out).filter(w => w[f]).length;
-console.log({rendering: rHead.size, deStems: deCat.size, heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});
+console.log({levy: levyN, rendering: rHead.size, deStems: deCat.size, heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});

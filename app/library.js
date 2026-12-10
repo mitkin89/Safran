@@ -3924,7 +3924,7 @@
       for (const w of words.values()) {
         const c = W?.[fold(w.head)], main = TH.rabbinicMain(c, w.head, w.codes), g = main && TH.GROUPS.find(x => x[2](main.code));
         const loew = c?.l && (!main || TH.plantCode(main.code)) ? c.l : null;
-        const tip = [main ? desc(main.code) + ' (' + I18N.t(main.src === 'de' ? 'nach den deutschen Übersetzungen' : 'wie im Tanach') + ')' : '', ...(loew || []).slice(0, 1).map(x => 'Löw: ' + x[0]), ...(c?.k || []).slice(0, 2).map(x => 'Krauss: ' + x[0])].filter(Boolean).join('\n');
+        const tip = [main ? desc(main.code) + ' (' + I18N.t(main.src === 'de' ? 'nach den deutschen Übersetzungen' : main.src === 'levy' ? 'nach Levy' : 'wie im Tanach') + ')' : '', ...(loew || []).slice(0, 1).map(x => 'Löw: ' + x[0]), ...(c?.k || []).slice(0, 2).map(x => 'Krauss: ' + x[0])].filter(Boolean).join('\n');
         if (g && g[0] !== 'other') put(g[0], g[1], w, tip);
         else if (loew) put('plants', 'Pflanzen', w, tip);
         else if (!main && c?.k) { const top = c.k[0][0].split(' › ')[0]; put('k:' + top, 'Krauss: ' + top, w, tip); }
@@ -3935,7 +3935,7 @@
       const html = `<div class="apThGrid">` + keys.map(k => { const g = groups.get(k); g.items.sort((a, b) => b.n - a.n || a.head.localeCompare(b.head, 'he'));
         return `<span class="apThG muted">${esc(I18N.t(g.label))}</span><div class="apThChips">` + g.items.map(it => { n++;
           return `<button type="button" class="apChip" data-rc-head="${esc(it.head)}" data-rc-corpus="${corpus}" title="${esc(it.tip + '\n' + I18N.t('Wortkarte öffnen'))}"><bdi lang="he" dir="rtl">${esc(it.head)}</bdi>${it.n > 1 ? ` <small class="muted">${it.n}</small>` : ''}</button>`; }).join('') + '</div>'; }).join('') + '</div>';
-      const src = `<p class="apSrcLine muted">${esc(I18N.t('Klick auf ein Wort öffnet die Wortkarte'))} · ${esc(I18N.t('Kategorien nach den deutschen Übersetzungen (Mischnajot, Goldschmidt) und dem Tanach'))} (SDBH/MACULA) · Löw · Krauss</p>`;
+      const src = `<p class="apSrcLine muted">${esc(I18N.t('Klick auf ein Wort öffnet die Wortkarte'))} · ${esc(I18N.t('Kategorien nach den deutschen Übersetzungen (Mischnajot, Goldschmidt), Levy und dem Tanach'))} (SDBH/MACULA) · Löw · Krauss</p>`;
       apSet('things', n, n ? html + src : ''); apRestore();
     } catch { if (token === AP.token) apSet('things', 0, ''); }
   }
