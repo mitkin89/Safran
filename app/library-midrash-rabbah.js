@@ -1,0 +1,112 @@
+// Positional Academy evidence for the Hebrew Sefaria Midrash Rabbah export.
+window.MidrashRabbah = (() => {
+  const titles = new Set(['Bereshit', 'Shemot', 'Vayikra', 'Bamidbar', 'Devarim', 'Shir HaShirim',
+    'Ruth', 'Esther', 'Kohelet', 'Eikhah'].map(name => name + ' Rabbah'));
+  const pending = new Map(), editions = new WeakMap();
+  let popup;
+  async function load(doc, lazy) {
+    const title = doc.entry?.title;
+    if (doc.entry?.kind !== 'he' || !titles.has(title) || !doc.textHash || editions.has(doc)) return;
+    if (!pending.has(title)) {
+      const slug = title.slice(0, -6).toLowerCase().replaceAll(' ', '-');
+      pending.set(title, lazy('midrash-rabbah-maagarim/' + slug + '.js', () => window.MIDRASH_RABBAH_BOOKS?.[title])
+        .catch(() => { pending.delete(title); return null; }));
+    }
+    const book = await pending.get(title);
+    if (book?.title === title && book.textHash === doc.textHash) editions.set(doc, book);
+  }
+  function el(tag, text) {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    return node;
+  }
+  function show(button, book, record) {
+    popup?.close();
+    const dialog = el('dialog', '');
+    popup = dialog;
+    dialog.className = 'tosefta-word-dialog';
+    dialog.setAttribute('aria-label', 'Wortbestimmung · Midrasch Rabba');
+    const heading = el('h2', button.textContent);
+    heading.dir = 'rtl';
+    dialog.append(heading);
+    if (record) {
+      const [, reading, passage, position, id] = record;
+      const [work, mm] = book.passages[passage];
+      dialog.append(el('h3', 'Ma’agarim · ' + book.title));
+      const list = el('ul', '');
+      for (const [label] of book.readings[reading][1]) {
+        const item = el('li', label);
+        item.dir = 'rtl';
+        list.append(item);
+      }
+      const link = el('a', 'Wortbeleg ' + id + ' in Ma’agarim öffnen');
+      const url = new URL('https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx');
+      url.search = new URLSearchParams({mishibbur: work, mm15: mm, mismilla: position});
+      link.href = url.href;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.onclick = event => {
+        if (window.api?.openExternal) { event.preventDefault(); window.api.openExternal(link.href); }
+      };
+      dialog.append(list, el('p', 'Maschinell anhand des Wortlauts und Kontexts zugeordnet.'), link);
+    } else {
+      dialog.append(el('p', 'Für dieses Wort ist die Zuordnung zu einem Ma’agarim-Lemma offen.'));
+    }
+    const close = el('button', 'Schließen');
+    close.type = 'button';
+    close.onclick = () => dialog.close();
+    dialog.append(close);
+    dialog.addEventListener('close', () => { dialog.remove(); if (popup === dialog) popup = null; }, {once: true});
+    document.body.append(dialog);
+    dialog.showModal();
+    close.focus();
+  }
+  function decorate(root, docs, path) {
+    popup?.close();
+    const ready = new Map(docs.filter(d => editions.has(d)).map(d => [d.entry.rel, editions.get(d)]));
+    if (!ready.size) return;
+    for (const cell of root.querySelectorAll('.cell[data-rel]')) {
+      const book = ready.get(cell.dataset.rel), txt = cell.querySelector('.txt');
+      if (!book || !txt || txt.dataset.rabbahReady) continue;
+      const label = cell.closest('.row')?.dataset.l;
+      const parts = label ? label.split(':') : [];
+      if (parts.some(p => !/^[1-9]\d*$/.test(p))) continue;
+      const unit = book.units[JSON.stringify(path.concat(parts.map(p => Number(p) - 1)))];
+      if (!unit) continue;
+      const walker = document.createTreeWalker(txt, NodeFilter.SHOW_TEXT), tokens = [];
+      for (let node; (node = walker.nextNode());) {
+        if (node.parentElement.closest('small,sup,.note,.footnote')) continue;
+        for (const m of node.data.matchAll(/[א-ת][א-ת\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7'’׳״"]*/gu)) {
+          const key = m[0].normalize('NFD').replace(/[\u0591-\u05c7]/gu, '').replace(/[׳’]/gu, "'").replace(/״/gu, '"');
+          tokens.push({node, offset: m.index, word: m[0], key});
+        }
+      }
+      if (tokens.length !== unit[0]) continue;
+      let hash = 2166136261;
+      for (const ch of tokens.map(t => t.key).join(' ')) hash = Math.imul(hash ^ ch.charCodeAt(0), 16777619);
+      if ((hash >>> 0) !== unit[1] || unit[2].some(([i, r]) => tokens[i]?.key !== book.readings[r][0])) continue;
+      txt.dataset.rabbahReady = '1';
+      const evidence = new Map(unit[2].map(r => [r[0], r]));
+      for (let i = tokens.length - 1; i >= 0; i--) {
+        const {node, offset, word} = tokens[i];
+        if (node.parentElement.closest('a,button')) continue;
+        const range = document.createRange();
+        range.setStart(node, offset);
+        range.setEnd(node, offset + word.length);
+        const button = el('button', word);
+        button.type = 'button';
+        button.className = 'rabbah-word';
+        button.setAttribute('aria-haspopup', 'dialog');
+        button.title = evidence.has(i) ? 'Ma’agarim-Wortbeleg' : 'Lemmazuordnung offen';
+        button.onclick = event => {
+          if (String(window.getSelection()).trim()) return;
+          event.stopPropagation();
+          show(button, book, evidence.get(i));
+        };
+        range.deleteContents();
+        range.insertNode(button);
+      }
+    }
+  }
+  return {load, decorate};
+})();

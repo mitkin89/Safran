@@ -433,6 +433,7 @@
         for (const k of cache.keys()) { if (tot <= 80e6 || cache.size <= 1) break; if (k === rel) continue; tot -= cache.get(k).__b || 0; cache.delete(k); } // nach Datenmenge begrenzen (große Talmud-Dateien)
       }
       await window.ToseftaMaagarim.load(d, wordCardsUI.lazyScript);
+      await window.MidrashRabbah.load(d, wordCardsUI.lazyScript);
       loaded.push(d);
     }
     if (V.loadTok !== tok) return; // ein neuerer Ladevorgang für diesen Tab läuft
@@ -894,6 +895,7 @@
     }
     $('#rOut').innerHTML = vfBar + (!canonical && !passages && independent ? '<p class="muted numbering-note">Abweichende Vers-/Absatzaufteilung: Die Fassungen stehen in getrennten Spalten mit ihrer eigenen Zählung; gleiche Nummern sind keine gesicherte Zuordnung.</p>' : '') + head + body;
     window.ToseftaMaagarim.decorate($('#rOut'), view.loaded, s.path, openDict);
+    window.MidrashRabbah.decorate($('#rOut'), view.loaded, s.path);
     mishnahMorphUI.refresh().finally(()=>mishnahNotesUI.refresh());
     if ($('#rOut .cell[data-gt]')) setTimeout(() => loadGM().catch(() => {}), 300); // Septuaginta-Morphologie schon laden, damit das Wort-Popup sofort da ist
     if (view.fnOpen && view.fnOpen.size) $$('#rOut .note[data-fn]').forEach(n => { if (view.fnOpen.has(fnKey(n))) n.classList.add('open'); }); // geöffnete Fußnoten bleiben offen (Tabwechsel, neu aufgebaut)
