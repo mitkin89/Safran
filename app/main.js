@@ -619,10 +619,20 @@ ipcMain.handle('off:removeEdition', async (e, rel) => {
       buttons: [t('Abbrechen', 'Cancel', 'ביטול'), t('Dauerhaft entfernen', 'Remove permanently', 'הסרה לצמיתות')],
       defaultId: 0, cancelId: 0, noLink: true,
     };
+    // dieselbe Ausgabe in den anderen Büchern derselben Sammlung (z. B. JPS in allen Tanach-Büchern); der Standardtext („merged“) gilt je Buch
+    const same = entry.versionTitle === 'merged' ? [] : Object.values(lib.index.entries).filter(x => x !== entry && x.versionTitle === entry.versionTitle
+      && x.kind === entry.kind && !!x.own === !!entry.own && !!x.bundled === !!entry.bundled && (x.categories || [])[0] === (entry.categories || [])[0]);
+    if (same.length) {
+      options.message = t(`Diese Ausgabe gibt es noch in ${same.length} weiteren Büchern. Überall entfernen?`, `This edition is also in ${same.length} other books. Remove it everywhere?`, `המהדורה קיימת בעוד ${same.length} ספרים. להסיר מכולם?`);
+      options.detail = entry.versionTitle + '\n' + [entry, ...same].map(x => x.title).slice(0, 12).join(', ') + (same.length > 11 ? ' …' : '');
+      options.buttons = [t('Abbrechen', 'Cancel', 'ביטול'), t(`In allen ${same.length + 1} Büchern entfernen`, `Remove from all ${same.length + 1} books`, `הסרה מכל ${same.length + 1} הספרים`), t('Nur in diesem Buch', 'Only in this book', 'רק בספר זה')];
+      options.defaultId = 1;
+    }
     const { response } = await (parent ? dialog.showMessageBox(parent, options) : dialog.showMessageBox(options));
-    if (response !== 1) return { removed: false };
+    if (response !== 1 && !(same.length && response === 2)) return { removed: false };
     if (lib !== await getLibrary()) return { error: M('Die Bibliothek wurde gewechselt.', 'The library was changed.') };
     await lib.removeEdition(rel, entry);
+    if (same.length && response === 1) for (const x of same) { if (lib.index.entries[x.rel] === x) await lib.removeEdition(x.rel, x).catch(() => {}); }
     invalidateReads();
     const caller = e.senderFrame;
     if (offlineWin && !offlineWin.isDestroyed()) {
