@@ -1,0 +1,2068 @@
+[
+  {
+    "title": "Mishnah Oholot",
+    "version": "goldschmidt",
+    "ref": "8:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "d959fd44257d1973fcb8da8e154b58d1df1781dcfd4e8760b40ea6fe3906d3ab",
+      "germanMainTextSha256": "ce2afb3e03357c79de37fc1c04f4c60a6624b50690b931655cd1b2fd53abbea4"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "MANCHES",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "BRINGT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            2,
+            3
+          ],
+          "note": "„DIE UNREINHEIT“ gibt die Wortgruppe את הטמאה gemeinsam wieder."
+        },
+        {
+          "de": "UND SCHLIESST",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "VOR IHR",
+          "he": [],
+          "displayAt": 4,
+          "note": "Goldschmidt ergänzt „VOR IHR“ im deutschen Satz."
+        },
+        {
+          "de": "AB,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "MANCHES",
+          "he": [],
+          "displayAt": 5,
+          "note": "Goldschmidt ergänzt „MANCHES“ im deutschen Satz."
+        },
+        {
+          "de": "BRINGT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [],
+          "displayAt": 5,
+          "note": "Goldschmidt ergänzt „DIE UNREINHEIT“ im deutschen Satz."
+        },
+        {
+          "de": "UND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SCHLIESST",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "VOR IHR",
+          "he": [],
+          "displayAt": 7,
+          "note": "Goldschmidt ergänzt „VOR IHR“ im deutschen Satz."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "AB,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "MANCHES",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt ergänzt „MANCHES“ im deutschen Satz."
+        },
+        {
+          "de": "SCHLIESST",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "VOR IHR",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt ergänzt „VOR IHR“ im deutschen Satz."
+        },
+        {
+          "de": "AB",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "BRINGT",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 10,
+          "note": "Goldschmidt ergänzt „SIE“ im deutschen Satz."
+        },
+        {
+          "de": "NICHT,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND MANCHES",
+          "he": [],
+          "displayAt": 11,
+          "note": "Goldschmidt ergänzt „UND MANCHES“ im deutschen Satz."
+        },
+        {
+          "de": "BRINGT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 12,
+          "note": "Goldschmidt ergänzt „SIE“ im deutschen Satz."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SCHLIESST",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "VOR IHR",
+          "he": [],
+          "displayAt": 14,
+          "note": "Goldschmidt ergänzt „VOR IHR“ im deutschen Satz."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "AB.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "FOLGENDES",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BRINGT",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt ergänzt „SIE“ im deutschen Satz."
+        },
+        {
+          "de": "UND SCHLIESST",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "VOR IHR",
+          "he": [],
+          "displayAt": 17,
+          "note": "Goldschmidt ergänzt „VOR IHR“ im deutschen Satz."
+        },
+        {
+          "de": "AB:",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EIN KASTEN,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EINE TRUHE,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "EIN SCHRANK,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "EIN BIENENKORB",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "AUS STROH,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "EIN BIENENKORB",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "AUS ROHR",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND DER WASSERBEHÄLTER",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ALEXANDRINISCHEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SCHIFFES,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DIE EINEN",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„DIE EINEN“ gibt die Wortgruppe שיש להם gemeinsam wieder."
+        },
+        {
+          "de": "FLACHEN",
+          "he": [],
+          "displayAt": 30,
+          "note": "Goldschmidt ergänzt „FLACHEN“ im deutschen Satz."
+        },
+        {
+          "de": "BODEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "HABEN",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„HABEN“ gibt die Wortgruppe שיש להם gemeinsam wieder."
+        },
+        {
+          "de": "UND",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "VIERZIG",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SEÁ",
+          "he": [],
+          "displayAt": 33,
+          "note": "Goldschmidt ergänzt „SEÁ“ im deutschen Satz."
+        },
+        {
+          "de": "FLÜSSIGES",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "FASSEN,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DAS SIND",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ZWEI KOR",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "TROCKENES,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "EIN TEPPICH,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "EIN SCHURZFELL,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "EINE BETTUNTERLAGE,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "EIN BETTLAKEN,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "EINE MATTE",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "UND EIN STROHGEFLECHT,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "WENN SIE",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "WIE ZELTE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "[GESPANNT] SIND,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "EINE HERDE",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "UNREINES",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "ODER REINES",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "VIEH,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "EIN RUDEL",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "WILD",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "ODER GEFLÜGEL,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "RUHENDER",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "VOGEL,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "VON EINER FRAU",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "FÜR IHR KIND",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "HERGERICHTETE",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "LAUBE",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "IN DEN ÄHREN,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "DIE IRISPFLANZE,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "DER EPHEU,",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "DAS ESELSKRAUT,",
+          "he": [
+            61,
+            62,
+            63
+          ],
+          "note": "„DAS ESELSKRAUT,“ gibt die Wortgruppe ויר יקת חמור gemeinsam wieder."
+        },
+        {
+          "de": "DER",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "GRIECHISCHE",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "KÜRBIS",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "REINE",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "SPEISEN.",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "JOḤANAN",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "NURI",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "PFLICHTET",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [
+            73,
+            74
+          ],
+          "note": "„BEI“ gibt die Wortgruppe היה מודה gemeinsam wieder."
+        },
+        {
+          "de": "HINSICHTLICH DER",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "SPEISEN,",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "AUSSER",
+          "he": [
+            77,
+            78
+          ],
+          "note": "„AUSSER“ gibt die Wortgruppe חוץ מן gemeinsam wieder."
+        },
+        {
+          "de": "DEM FEIGENKUCHEN.",
+          "he": [
+            79,
+            80
+          ],
+          "note": "„DEM FEIGENKUCHEN.“ gibt die Wortgruppe העיגול שלדבילה gemeinsam wieder."
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "goldschmidt",
+    "ref": "8:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "3fa70a23172e8827f8d6b69e92fa5cd792c9e6e4f714538bff33beace14de9fe",
+      "germanMainTextSha256": "c4979013ea6cb6723bd23e22526e192837d923a3da6ea99ddd9bcc6746725033"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "VORSPRÜNGE,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "BALKONE,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "TAUBENSCHLÄGE,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "BERGLÖCHER,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "GROTTEN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "KLIPPEN,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            5,
+            6
+          ],
+          "note": "Goldschmidts Liste nennt hier nur „Klippen“. Die Abgrenzung gegenüber den beiden Kaufmann-Ausdrücken והגחירים והשכנים ist unsicher."
+        },
+        {
+          "de": "ÜBERHÄNGENDE ZWEIGE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND MAUERVORSPRÜNGE,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WENN SIE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "LEICHTEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ESTRICH",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "TRAGEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "KÖNNEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "–",
+          "he": [],
+          "displayAt": 14,
+          "note": "Goldschmidt ergänzt „–“ im deutschen Satz."
+        },
+        {
+          "de": "SO",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "MEÍR;",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "MITTLEREN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ESTRICH.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ÜBERHÄNGENDE ZWEIGE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "HEISSEN SIE,",
+          "he": [
+            21,
+            22
+          ],
+          "note": "„HEISSEN SIE,“ gibt die Wortgruppe אילו הן gemeinsam wieder."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EIN BAUM",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ZUR",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ERDE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ÜBERHÄNGT.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "MAUERVORSPRÜNGE,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "AUS",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DER STEINWAND",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "RAGEN.",
+          "he": [
+            30
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "goldschmidt",
+    "ref": "8:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "4cdc89f8f0fb43ae18b2768857c0c463e9d457829ee854dbbd945c5c4471503c",
+      "germanMainTextSha256": "921512249d8ddc05ff14b3f127ddaaaa092c43fda68b96674b30e7960004788e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FOLGENDES",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "BRINGT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 1,
+          "note": "Goldschmidt ergänzt „SIE“ im deutschen Satz."
+        },
+        {
+          "de": "UND",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SCHLIESST",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "VOR IHR",
+          "he": [],
+          "displayAt": 3,
+          "note": "Goldschmidt ergänzt „VOR IHR“ im deutschen Satz."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "AB:",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EIN KASTEN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINE TRUHE,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EIN SCHRANK,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EIN BIENENKORB",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "AUS STROH,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EIN BIENENKORB",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "AUS ROHR",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND DER WASSERBEHÄLTER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ALEXANDRINISCHEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SCHIFFES,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "KEINEN",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            14
+          ],
+          "note": "„Keinen … Boden“ ist negativ. Kaufmann hat שיש להם שוליים („die einen Boden haben“). Erst vor dem Fassungsvermögen steht ואינן."
+        },
+        {
+          "de": "FLACHEN",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt ergänzt „FLACHEN“ im deutschen Satz."
+        },
+        {
+          "de": "BODEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HABEN",
+          "he": [
+            14,
+            15
+          ],
+          "note": "„HABEN“ gibt die Wortgruppe שיש להם gemeinsam wieder."
+        },
+        {
+          "de": "ODER KEINE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "VIERZIG",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SEÁ",
+          "he": [],
+          "displayAt": 19,
+          "note": "Goldschmidt ergänzt „SEÁ“ im deutschen Satz."
+        },
+        {
+          "de": "FLÜSSIGES",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "FASSEN,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DAS SIND",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ZWEI KOR",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "TROCKENES,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EIN TEPPICH,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "EIN SCHURZFELL,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EINE BETTUNTERLAGE,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EIN BETTLAKEN,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "EINE MATTE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UND EIN STROHGEFLECHT,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WENN SIE NICHT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WIE ZELTE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "[GESPANNT] SIND,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "TOTES",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "VIEH",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ODER WILD",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UNREINE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "SPEISEN.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ZU DIESEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "KOMMT NOCH",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "VON MENSCHEN ANGETRIEBENE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "MÜHLE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "HINZU.",
+          "he": [
+            38
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "goldschmidt",
+    "ref": "8:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "c432bb320b428db9d3cae307ec0a83fb4bb3dfbf101f438004523e374813d52b",
+      "germanMainTextSha256": "d8fb1c80fa8d1db4ce68579e53c553bc15195c58605cf1b6536dab1e0da567be"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FOLGENDES",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SCHLIESST",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "VOR IHR",
+          "he": [],
+          "displayAt": 1,
+          "note": "Goldschmidt ergänzt „VOR IHR“ im deutschen Satz."
+        },
+        {
+          "de": "AB",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "BRINGT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 3,
+          "note": "Goldschmidt ergänzt „SIE“ im deutschen Satz."
+        },
+        {
+          "de": "NICHT:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "GESPANNTER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "AUFZUG,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DAS STRICKGEFLECHT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINES BETTES,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "TRANSPORTKÖRBE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND FENSTERGITTER.",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„UND FENSTERGITTER.“ gibt die Wortgruppe והסריגות שבחלונות gemeinsam wieder."
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "goldschmidt",
+    "ref": "8:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "f87291c124909ccaa0ab43dbba472c0f05fcd4810d871676bf93d87384a8caf0",
+      "germanMainTextSha256": "4a93a3350d68765a8d496c85d5ccf5d11282ca9329ccb26fbec9cfa924bc0081"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FOLGENDES",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "BRINGT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 2,
+          "note": "Goldschmidt ergänzt „SIE“ im deutschen Satz."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SCHLIESST",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "VOR IHR",
+          "he": [],
+          "displayAt": 4,
+          "note": "Goldschmidt ergänzt „VOR IHR“ im deutschen Satz."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AB:",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "AM BODEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "HAFTENDE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SÄMEREIEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UND KRÄUTER,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„AUSGENOMMEN“ gibt die Wortgruppe חוץ מן gemeinsam wieder."
+        },
+        {
+          "de": "DIE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "GENANNTEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "KRÄUTER,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EIN KLUMPEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HAGEL,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SCHNEE,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "REIF,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EIS",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ODER SALZ,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "VON EINEM ORTE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ZUM ANDEREN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SPRINGT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "VON EINEM ORTE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ZUM ANDEREN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "HÜPFT,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "FLIEGENDER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "VOGEL,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "FLATTERNDER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "MANTEL",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND EIN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "AUF DEM",
+          "he": [
+            32,
+            33
+          ],
+          "note": "„AUF DEM“ gibt die Wortgruppe על פני gemeinsam wieder."
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SCHWIMMENDES",
+          "he": [
+            30,
+            31
+          ],
+          "note": "„SCHWIMMENDES“ gibt die Wortgruppe שהיא שטה gemeinsam wieder."
+        },
+        {
+          "de": "SCHIFF.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "EIN SCHIFF",
+          "he": [
+            36,
+            37
+          ],
+          "note": "„EIN SCHIFF“ gibt die Wortgruppe את הספינה gemeinsam wieder."
+        },
+        {
+          "de": "FESTGEBUNDEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "MIT EINER SACHE,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DIE ES",
+          "he": [
+            39,
+            40
+          ],
+          "note": "„DIE ES“ gibt die Wortgruppe שהיא יכול gemeinsam wieder."
+        },
+        {
+          "de": "HÄLT,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "EINEN MANTEL",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "MIT EINEM STEINE",
+          "he": [
+            43,
+            44
+          ],
+          "note": "„MIT EINEM STEINE“ gibt die Wortgruppe את האבן gemeinsam wieder."
+        },
+        {
+          "de": "FESTGEKLEMMT,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 48,
+          "note": "Goldschmidt ergänzt „SO“ im deutschen Satz."
+        },
+        {
+          "de": "BRINGEN SIE",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT.",
+          "he": [
+            49,
+            50
+          ],
+          "note": "„DIE UNREINHEIT.“ gibt die Wortgruppe את הטומאה gemeinsam wieder."
+        },
+        {
+          "de": "R.",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "EIN HAUS",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "AUF EINEM SCHIFFE",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "BRINGE",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            58,
+            59
+          ],
+          "note": "„DIE UNREINHEIT“ gibt die Wortgruppe את הטומאה gemeinsam wieder."
+        },
+        {
+          "de": "NICHT.",
+          "he": [
+            56
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            45
+          ],
+          "reason": "Für על steht in dieser Wiedergabe kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            46
+          ],
+          "reason": "Für גבי steht in dieser Wiedergabe kein eigenes deutsches Wort."
+        }
+      ]
+    },
+    "unrenderedHebrew": [
+      {
+        "he": [
+          45
+        ],
+        "reason": "Für על steht in dieser Wiedergabe kein eigenes deutsches Wort."
+      },
+      {
+        "he": [
+          46
+        ],
+        "reason": "Für גבי steht in dieser Wiedergabe kein eigenes deutsches Wort."
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "goldschmidt",
+    "ref": "8:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "da61081525f675c5b81ec1cc4bff5810116156dd58338eb332e3229fd742716c",
+      "germanMainTextSha256": "bdaecb1c4e38164d59c5768792997aa9abb316bf21929f6012ecc60edbbd38f0"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Goldschmidt ergänzt „WENN“ im deutschen Satz."
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "FÄSSER,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IN DENEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HALBE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "OLIVENGRÖSSEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND DIE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MIT EINEM FESTSCHLIESSENDEN DECKEL",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„MIT EINEM FESTSCHLIESSENDEN DECKEL“ gibt die Wortgruppe צמיד פתיל gemeinsam wieder."
+        },
+        {
+          "de": "VERSCHLOSSEN SIND,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "IM",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "HAUSE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "BEFINDEN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 13,
+          "note": "Goldschmidt ergänzt „SO“ im deutschen Satz."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND DAS HAUS",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "IST UNREIN.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„EINES“ gibt die Wortgruppe אחת מהן gemeinsam wieder."
+        },
+        {
+          "de": "GEÖFFNET,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 21,
+          "note": "Goldschmidt ergänzt „SO“ im deutschen Satz."
+        },
+        {
+          "de": "IST",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DIESES",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND DAS HAUS",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND DAS ANDERE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DASSELBE GILT VON",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ZIMMERN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "IN DAS HAUS",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "FÜHREN.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  }
+]

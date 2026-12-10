@@ -1,0 +1,2326 @@
+[
+  {
+    "title": "Mishnah Oholot",
+    "version": "goldschmidt",
+    "ref": "12:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "9378eef25745d6d484f47ea7bab122357d69d6ae9c5adc3b2606509b2f060571",
+      "germanMainTextSha256": "357e9c7e4fda04ac8d7091a82b0814e596494513b37dd7441247d6ab97bbd34c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "LIEGT",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„LIEGT“ gibt die Wortgruppe שהוא נתון gemeinsam wieder."
+        },
+        {
+          "de": "EIN BRETT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER MÜNDUNG",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "NEUEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "OFENS",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "AUF JEDER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SEITE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINE FAUSTWEITE",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„EINE FAUSTWEITE“ gibt die Wortgruppe פותח טפח gemeinsam wieder."
+        },
+        {
+          "de": "ÜBERRAGEND,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SO SIND, WENN",
+          "he": [],
+          "displayAt": 12,
+          "note": "Goldschmidt ergänzt „SO SIND, WENN“ im deutschen Satz."
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SICH UNTER DIESEM BEFINDET,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DIE GERÄTE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ÜBER DIESEM",
+          "he": [
+            15,
+            16
+          ],
+          "note": "„ÜBER DIESEM“ gibt die Wortgruppe שעל גביו gemeinsam wieder."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "displayAt": 18,
+          "note": "Goldschmidt ergänzt „UND WENN“ im deutschen Satz."
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SICH ÜBER DIESEM BEFINDET,",
+          "he": [
+            19,
+            20
+          ],
+          "note": "„SICH ÜBER DIESEM BEFINDET,“ gibt die Wortgruppe על גביו gemeinsam wieder."
+        },
+        {
+          "de": "DIE GERÄTE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UNTER DIESEM",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "IST ES EIN ALTER,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SO IST ALLES",
+          "he": [],
+          "displayAt": 25,
+          "note": "Goldschmidt ergänzt „SO IST ALLES“ im deutschen Satz."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [],
+          "displayAt": 26,
+          "note": "Goldschmidt ergänzt „UND NACH“ im deutschen Satz."
+        },
+        {
+          "de": "R.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "JOḤANAN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "NURI",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WENN ES",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ÖFEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "LIEGT",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 35,
+          "note": "Goldschmidt ergänzt „UND“ im deutschen Satz."
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "SICH ZWISCHEN IHNEN BEFINDET,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 37,
+          "note": "Goldschmidt ergänzt „SO SIND“ im deutschen Satz."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [],
+          "displayAt": 39,
+          "note": "Goldschmidt ergänzt „UND NACH“ im deutschen Satz."
+        },
+        {
+          "de": "R.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "JOḤANAN",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "NURI",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            43
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "goldschmidt",
+    "ref": "12:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "89bf4252a0e98bdad22b663f0c671ffe8229b5fef9f000006f197c56e70ee4d8",
+      "germanMainTextSha256": "b2499595da9fde05555a097759e0d5e646652c1b0118a61b25109ecca8d22b8d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "LIEGT",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„LIEGT“ gibt die Wortgruppe שהיא נתונה gemeinsam wieder."
+        },
+        {
+          "de": "EIN LÖCHERDECKEL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "FEST VERSCHLOSSEN",
+          "he": [
+            6,
+            7,
+            8
+          ],
+          "note": "„FEST VERSCHLOSSEN“ gibt die Wortgruppe מוקף צמיד פתיל gemeinsam wieder."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER MÜNDUNG",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINES OFENS,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO IST, WENN",
+          "he": [],
+          "displayAt": 9,
+          "note": "Goldschmidt ergänzt „SO IST, WENN“ im deutschen Satz."
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SICH UNTER DIESEM",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ÜBER DIESEM BEFINDET,",
+          "he": [
+            12,
+            13
+          ],
+          "note": "„ÜBER DIESEM BEFINDET,“ gibt die Wortgruppe על גבה gemeinsam wieder."
+        },
+        {
+          "de": "ALLES",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND WAS GEGENÜBER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DEM HOHLRAUME",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„DEM HOHLRAUME“ gibt die Wortgruppe אוויר ו gemeinsam wieder."
+        },
+        {
+          "de": "DES OFENS,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [],
+          "displayAt": 19,
+          "note": "Goldschmidt erklärt den Raum gegenüber der Ofenhöhlung ausdrücklich für rein. Im Kaufmann-Abschnitt steht hier kein טהור."
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "displayAt": 20,
+          "note": "Goldschmidt ergänzt „UND WENN“ im deutschen Satz."
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [],
+          "displayAt": 20,
+          "note": "Goldschmidt ergänzt „DIE UNREINHEIT“ im deutschen Satz."
+        },
+        {
+          "de": "SICH ÜBER DEM HOHLRAUME DES OFENS BEFINDET,",
+          "he": [],
+          "displayAt": 20,
+          "note": "Goldschmidt ergänzt „SICH ÜBER DEM HOHLRAUME DES OFENS BEFINDET,“ im deutschen Satz."
+        },
+        {
+          "de": "ALLES",
+          "he": [],
+          "displayAt": 20,
+          "note": "Goldschmidt ergänzt „ALLES“ im deutschen Satz."
+        },
+        {
+          "de": "IN GERADER RICHTUNG",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ZUM HIMMEL",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            23
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "goldschmidt",
+    "ref": "12:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "385a85e4c4f556400634ae08d24b01b1287d02b69c29d7db6eb951882c6a86a4",
+      "germanMainTextSha256": "648e010fb219513c310016bc7d7c52ad9d8cb3a0ee109a52954bdefba107208f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "LIEGT",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„LIEGT“ gibt die Wortgruppe שהוא נתון gemeinsam wieder."
+        },
+        {
+          "de": "EIN BRETT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER MÜNDUNG",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ALTEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "OFENS",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HIER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND DORT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINE HANDBREITE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ÜBERRAGEND,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DEN SEITEN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO SIND, WENN",
+          "he": [],
+          "displayAt": 15,
+          "note": "Goldschmidt ergänzt „SO SIND, WENN“ im deutschen Satz."
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SICH AN DER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SEITE BEFINDET,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DIE GERÄTE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AN DER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SEITE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [],
+          "displayAt": 22,
+          "note": "Goldschmidt ergänzt „UND NACH“ im deutschen Satz."
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DER SITZ",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "BRINGT",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„DIE UNREINHEIT“ gibt die Wortgruppe את הטומאה gemeinsam wieder."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "HINÜBER.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "EIN VORSPRUNG,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 33,
+          "note": "Goldschmidt ergänzt „SO“ im deutschen Satz."
+        },
+        {
+          "de": "BRINGT ER,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 33,
+          "note": "Goldschmidt ergänzt „WIE“ im deutschen Satz."
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ELIÉZER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            38,
+            39
+          ],
+          "note": "„DIE UNREINHEIT“ gibt die Wortgruppe את הטומאה gemeinsam wieder."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "HINÜBER;",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "JEHOŠUÁ",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "MAN BETRACHTE",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "DEN SITZ",
+          "he": [
+            44,
+            45
+          ],
+          "note": "„DEN SITZ“ gibt die Wortgruppe את הבטח gemeinsam wieder."
+        },
+        {
+          "de": "ALS",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "NICHT VORHANDEN,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "UND DER VORSPRUNG",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "DARÜBER",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "BRINGT",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            51,
+            52
+          ],
+          "note": "„DIE UNREINHEIT“ gibt die Wortgruppe את הטומאה gemeinsam wieder."
+        },
+        {
+          "de": "HINÜBER.",
+          "he": [
+            50
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "goldschmidt",
+    "ref": "12:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "6b9ec64af26c6d155f3e96e7b5aa6bd39e6a5f36d389b95f7ebd148a244b7393",
+      "germanMainTextSha256": "7a955f4a358957aa4882ffe8cd251365d4e95937a9517ae7e84efa7bbaa4bc66"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT MAN FÜR",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EINEN WIEGENUNTERSATZ",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„EINEN WIEGENUNTERSATZ“ gibt die Wortgruppe סנדל שלעריסה gemeinsam wieder."
+        },
+        {
+          "de": "[DIE SÖLLERDECKE]",
+          "he": [],
+          "displayAt": 2,
+          "note": "Goldschmidt ergänzt „[DIE SÖLLERDECKE]“ im deutschen Satz."
+        },
+        {
+          "de": "BIS INS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HAUS",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DURCHBROCHEN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SO IST,",
+          "he": [],
+          "displayAt": 5,
+          "note": "Goldschmidt ergänzt „SO IST,“ im deutschen Satz."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DIE ÖFFNUNG",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EINE FAUSTWEITE",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„EINE FAUSTWEITE“ gibt die Wortgruppe פותח טפח gemeinsam wieder."
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            6,
+            7
+          ],
+          "note": "„HAT,“ gibt die Wortgruppe יש בו gemeinsam wieder."
+        },
+        {
+          "de": "ALLES",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WENN ABER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "NICHT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 14,
+          "note": "Goldschmidt ergänzt „SO“ im deutschen Satz."
+        },
+        {
+          "de": "ZÄHLE MAN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DABEI,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "BEI EINEM TOTEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ZÄHLT.",
+          "he": [
+            17
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "goldschmidt",
+    "ref": "12:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "5293e56ca52a10f47ad0c7ab509297f5da5f381b851d2f223f6eb8af1a07bb7c",
+      "germanMainTextSha256": "fb8d0a86ef4fc50ae251c2649ba9c953f259fdb37903c5fbf5ccd81f5b937f17"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Goldschmidt ergänzt „WENN“ im deutschen Satz."
+        },
+        {
+          "de": "DIE BALKEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DES HAUSES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND DES SÖLLERS",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "KEINEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ESTRICH",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HABEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "GENAU [ÜBEREINANDER] LIEGEN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SO IST, WENN",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt ergänzt „SO IST, WENN“ im deutschen Satz."
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EINE UNREINHEIT",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SICH BEFINDET,",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt ergänzt „SICH BEFINDET,“ im deutschen Satz."
+        },
+        {
+          "de": "WAS",
+          "he": [],
+          "displayAt": 12,
+          "note": "Goldschmidt ergänzt „WAS“ im deutschen Satz."
+        },
+        {
+          "de": "UNTER DIESEM IST,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 14,
+          "note": "Goldschmidt ergänzt „WENN“ im deutschen Satz."
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            14,
+            16
+          ],
+          "note": "„ZWISCHEN“ gibt die Wortgruppe מן לעליונה gemeinsam wieder."
+        },
+        {
+          "de": "DEM UNTEREN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND DEM OBEREN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WAS DAZWISCHEN IST,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "displayAt": 19,
+          "note": "Goldschmidt ergänzt „UND WENN“ im deutschen Satz."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            19,
+            20
+          ],
+          "note": "„AUF“ gibt die Wortgruppe על גבי gemeinsam wieder."
+        },
+        {
+          "de": "EINEM DER OBEREN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ALLES",
+          "he": [],
+          "displayAt": 22,
+          "note": "Goldschmidt ergänzt „ALLES“ im deutschen Satz."
+        },
+        {
+          "de": "IN GERADER RICHTUNG",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ZUM HIMMEL",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "LIEGEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DIE OBEREN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "WIE ZWISCHEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DEN UNTEREN,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SO IST, WENN",
+          "he": [],
+          "displayAt": 30,
+          "note": "Goldschmidt ergänzt „SO IST, WENN“ im deutschen Satz."
+        },
+        {
+          "de": "EINE UNREINHEIT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [],
+          "displayAt": 31,
+          "note": "Goldschmidt ergänzt „SICH“ im deutschen Satz."
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "BEFINDET,",
+          "he": [],
+          "displayAt": 31,
+          "note": "Goldschmidt ergänzt „BEFINDET,“ im deutschen Satz."
+        },
+        {
+          "de": "ALLES",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "IHNEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "displayAt": 37,
+          "note": "Goldschmidt ergänzt „UND WENN“ im deutschen Satz."
+        },
+        {
+          "de": "ÜBER IHNEN,",
+          "he": [
+            37,
+            38
+          ],
+          "note": "„ÜBER IHNEN,“ gibt die Wortgruppe על גביהן gemeinsam wieder."
+        },
+        {
+          "de": "ALLES",
+          "he": [],
+          "displayAt": 39,
+          "note": "Goldschmidt ergänzt „ALLES“ im deutschen Satz."
+        },
+        {
+          "de": "IN GERADER RICHTUNG",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ZUM HIMMEL",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            42
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "goldschmidt",
+    "ref": "12:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "ab05c0651a38ab2f45362074ca4a8f8f830057f962aa290e7d337da5f20999ba",
+      "germanMainTextSha256": "52fd533d8a5b553fda5e5955cd9f98eb6e5e586cfe36d4fe4acd5693eb1127e5"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "EIN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "VON EINER WAND",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ZUR ANDEREN WAND",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "LAUFENDER",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„LAUFENDER“ gibt die Wortgruppe שהיא נתונה gemeinsam wieder."
+        },
+        {
+          "de": "BALKEN,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UNTER DEM",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINE UNREINHEIT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SICH BEFINDET,",
+          "he": [],
+          "displayAt": 6,
+          "note": "Goldschmidt ergänzt „SICH BEFINDET,“ im deutschen Satz."
+        },
+        {
+          "de": "BRINGT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt ergänzt „ER“ im deutschen Satz."
+        },
+        {
+          "de": "EINE FAUSTWEITE",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„EINE FAUSTWEITE“ gibt die Wortgruppe פותח טפח gemeinsam wieder."
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            12,
+            13
+          ],
+          "note": "„DIE UNREINHEIT“ gibt die Wortgruppe את הטומאה gemeinsam wieder."
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DEN GANZEN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "NICHT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 19,
+          "note": "Goldschmidt ergänzt „SO“ im deutschen Satz."
+        },
+        {
+          "de": "DRINGT",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AUFWÄRTS",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ABWÄRTS.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "WELCHEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UMFANG",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "MUSS ER HABEN,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UM",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EINE FAUSTWEITE",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„EINE FAUSTWEITE“ gibt die Wortgruppe פותח טפח gemeinsam wieder."
+        },
+        {
+          "de": "ZU HABEN?",
+          "he": [
+            26,
+            27
+          ],
+          "note": "„ZU HABEN?“ gibt die Wortgruppe ויהא בה gemeinsam wieder."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            30,
+            31
+          ],
+          "note": "„IST ER“ gibt die Wortgruppe בזמן שהיא gemeinsam wieder."
+        },
+        {
+          "de": "RUND,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SO MUSS",
+          "he": [],
+          "displayAt": 33,
+          "note": "Goldschmidt ergänzt „SO MUSS“ im deutschen Satz."
+        },
+        {
+          "de": "DER UMFANG",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "HANDBREITEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "BETRAGEN,",
+          "he": [],
+          "displayAt": 35,
+          "note": "Goldschmidt ergänzt „BETRAGEN,“ im deutschen Satz."
+        },
+        {
+          "de": "UND IST ER",
+          "he": [
+            36,
+            37
+          ],
+          "note": "„UND IST ER“ gibt die Wortgruppe בזמן שהיא gemeinsam wieder."
+        },
+        {
+          "de": "VIERECKIG,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "VIER,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DENN DAS QUADRAT",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "IST UM",
+          "he": [],
+          "displayAt": 42,
+          "note": "Goldschmidt ergänzt „IST UM“ im deutschen Satz."
+        },
+        {
+          "de": "EIN VIERTEL",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "GRÖSSER",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "DER KREIS.",
+          "he": [
+            44
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            40
+          ],
+          "reason": "Für טפחים steht in dieser Wiedergabe kein eigenes deutsches Wort."
+        }
+      ]
+    },
+    "unrenderedHebrew": [
+      {
+        "he": [
+          40
+        ],
+        "reason": "Für טפחים steht in dieser Wiedergabe kein eigenes deutsches Wort."
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "goldschmidt",
+    "ref": "12:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "10235b9665e24deea796e7231c45485f84976bbcaf3dd17be3e13905cdaf0341",
+      "germanMainTextSha256": "895e7dd9f6671be9cdc6a9c57cc89830d82074a4c642ed3da76530b281165e07"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "[RUNDER]",
+          "he": [],
+          "displayAt": 0,
+          "note": "Goldschmidt ergänzt „[RUNDER]“ im deutschen Satz."
+        },
+        {
+          "de": "PFEILER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IM FREIEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "LIEGT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 11,
+          "note": "Goldschmidt ergänzt „SO“ im deutschen Satz."
+        },
+        {
+          "de": "BRINGT ER,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SEIN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UMFANG",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "VIERUNDZWANZIG",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„VIERUNDZWANZIG“ gibt die Wortgruppe עשרים וארבעה gemeinsam wieder."
+        },
+        {
+          "de": "HANDBREITEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "BETRÄGT,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            12,
+            13
+          ],
+          "note": "„DIE UNREINHEIT“ gibt die Wortgruppe את הטומאה gemeinsam wieder."
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "GANZE",
+          "he": [],
+          "displayAt": 15,
+          "note": "Goldschmidt ergänzt „GANZE“ im deutschen Satz."
+        },
+        {
+          "de": "RUNDUNG,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WENN ABER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "NICHT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 19,
+          "note": "Goldschmidt ergänzt „SO“ im deutschen Satz."
+        },
+        {
+          "de": "BRINGT",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            19
+          ],
+          "note": "Goldschmidt druckt „bringt … aufwärts“. Das hebräische בוקעת bezeichnet ein Durchdringen wie in den parallelen Fällen."
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AUFWÄRTS",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ABWÄRTS.",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "goldschmidt",
+    "ref": "12:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "9d4605758226173e2bfc10e897d10aa71f1557a5e580041a7b37aff5c291d063",
+      "germanMainTextSha256": "3c128c57601083ba21940ace8f5dcb04b9b78c26927b4b336fe0703b43531383"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAFTET",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINE OLIVE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINEM TOTEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "AN DER SCHWELLE,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 7,
+          "note": "Goldschmidt ergänzt „SO IST“ im deutschen Satz."
+        },
+        {
+          "de": "DAS HAUS",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„DAS HAUS“ gibt die Wortgruppe את הבית gemeinsam wieder."
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 5,
+          "note": "Goldschmidt ergänzt „NACH“ im deutschen Satz."
+        },
+        {
+          "de": "R.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ELIÉZER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [],
+          "displayAt": 10,
+          "note": "Goldschmidt ergänzt „UND NACH“ im deutschen Satz."
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "JEHOŠUÁ",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "BEFINDET SIE SICH",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„BEFINDET SIE SICH“ gibt die Wortgruppe היה נתון gemeinsam wieder."
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DER SCHWELLE,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 17,
+          "note": "Goldschmidt ergänzt „SO IST“ im deutschen Satz."
+        },
+        {
+          "de": "[DIE SCHWELLE]",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt ergänzt „[DIE SCHWELLE]“ im deutschen Satz."
+        },
+        {
+          "de": "ALS",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IN ZWEI HÄLFTEN GETEILT",
+          "he": [
+            18,
+            19
+          ],
+          "note": "„IN ZWEI HÄLFTEN GETEILT“ gibt die Wortgruppe מחצה למחצה gemeinsam wieder."
+        },
+        {
+          "de": "ZU BETRACHTEN.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "HAFTET SIE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "AN DER OBERSCHWELLE,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 23,
+          "note": "Goldschmidt ergänzt „SO IST“ im deutschen Satz."
+        },
+        {
+          "de": "DAS HAUS",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [],
+          "displayAt": 24,
+          "note": "Goldschmidt ergänzt „UND NACH“ im deutschen Satz."
+        },
+        {
+          "de": "R.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "BEFINDET SIE SICH",
+          "he": [
+            27,
+            28
+          ],
+          "note": "„BEFINDET SIE SICH“ gibt die Wortgruppe היה נתון gemeinsam wieder."
+        },
+        {
+          "de": "IM",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "HAUSE,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SO IST,",
+          "he": [],
+          "displayAt": 31,
+          "note": "Goldschmidt ergänzt „SO IST,“ im deutschen Satz."
+        },
+        {
+          "de": "WAS",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DIE OBERSCHWELLE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 34,
+          "note": "Goldschmidt ergänzt „UND“ im deutschen Satz."
+        },
+        {
+          "de": "WAS",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "[UNTERE]",
+          "he": [],
+          "displayAt": 35,
+          "note": "Goldschmidt ergänzt „[UNTERE]“ im deutschen Satz."
+        },
+        {
+          "de": "SCHWELLE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 36,
+          "note": "Goldschmidt ergänzt „NACH“ im deutschen Satz."
+        },
+        {
+          "de": "R.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ELIÉZER",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "JEHOŠUÁ",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [],
+          "displayAt": 42,
+          "note": "Goldschmidt ergänzt „WAS“ im deutschen Satz."
+        },
+        {
+          "de": "VON EINER HANDBREITE",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "NACH UNTEN",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "[BERÜHRT],",
+          "he": [],
+          "displayAt": 43,
+          "note": "Goldschmidt ergänzt „[BERÜHRT],“ im deutschen Satz."
+        },
+        {
+          "de": "SEI REIN,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "UND WAS",
+          "he": [],
+          "displayAt": 45,
+          "note": "Goldschmidt ergänzt „UND WAS“ im deutschen Satz."
+        },
+        {
+          "de": "VON EINER HANDBREITE",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "NACH OBEN,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            47
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  }
+]

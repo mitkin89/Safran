@@ -122,9 +122,8 @@ module.exports={
     ],
     "chapters": 126,
     "wordReviewed": true,
-    "onlyMischnajot": ["Mishnah Oholot", "Mishnah Negaim"],
-    "unitsByEdition": {"hoffmann": 1003, "goldschmidt": 748},
-    "units": 1751,
-    "words": 138785
+    "unitsByEdition": {"hoffmann": 1003, "goldschmidt": 997},
+    "units": 2000,
+    "words": 159495
   }
 };

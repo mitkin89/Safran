@@ -3,7 +3,7 @@
 Two translation lines under the unchanged Digital Mishnah Kaufmann word indices:
 
 - **Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887–1933 [de]**: 63 tractates, 4,181 nonempty source units, downloaded from the explicitly selected Sefaria edition. The full translation, HTML and footnotes are bundled separately. Source license metadata are preserved, including `unknown`; no uniform license is asserted for the edition.
-- **Goldschmidt**: 61 tractates, 3,765 nonempty source units. The original 37 bundled tractates (2,220 units) are preserved. Ten additional Zeraim tractates (598 units), Shekalim in Moed (52 units), Eduyot and Pirkei Avot in Nezikin (171 units), Middot and Kinnim in Kodashim (49 units), and nine tractates in Tahorot (675 units) come directly from Sefaria’s edition **Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]**, marked Public Domain by Sefaria. The source HTML, footnotes, exact edition title, API URL, retrieval date and hashes are bundled; see `goldschmidt-zeraim-import.json`, `goldschmidt-moed-import.json`, `goldschmidt-nezikin-import.json`, `goldschmidt-kodashim-import.json` and `goldschmidt-tahorot-import.json`. No text is invented for unavailable tractates.
+- **Goldschmidt**: 63 tractates, 4,014 nonempty source units. The original 37 bundled tractates (2,220 units) are preserved. Ten additional Zeraim tractates (598 units), Shekalim in Moed (52 units), Eduyot and Pirkei Avot in Nezikin (171 units), Middot and Kinnim in Kodashim (49 units), and nine tractates in Tahorot (675 units) come directly from Sefaria’s edition **Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]**, marked Public Domain by Sefaria. The source HTML, footnotes, exact edition title, API URL, retrieval date and hashes are bundled; see `goldschmidt-zeraim-import.json`, `goldschmidt-moed-import.json`, `goldschmidt-nezikin-import.json`, `goldschmidt-kodashim-import.json` and `goldschmidt-tahorot-import.json`. The 249 sections of Oholot and Negaim come from the transcription of volume XII. [Print sources and checksums](goldschmidt-band12-import.json)
 
 ## Editorial state
 
@@ -19,7 +19,7 @@ Two translation lines under the unchanged Digital Mishnah Kaufmann word indices:
 
 **Tahorot, Berlin Mischnajot.** The 126 chapters in all twelve tractates contain 1,003 source sections and 83,010 German main-text tokens. [Tractate counts and open readings](word-review-tahorot-mischnajot.md)
 
-**Tahorot, Goldschmidt.** The ten available digital texts cover 94 chapters, 748 sections and 55,775 German main-text tokens. Oholot and Negaim survive in the printed edition and still await transcription. [Tractate counts and open readings](word-review-tahorot-goldschmidt.md)
+**Tahorot, Goldschmidt.** All twelve tractates cover 126 chapters, 997 sections and 76,485 German main-text tokens. [Tractate counts and open readings](word-review-tahorot-goldschmidt.md)
 
 The machine-generated starting point is a **provisional automatic word-alignment dataset**, not a completed philological word-for-word edition. A sparse lexical model is trained on the available parallel units with a positional prior during training and decoding. Its starting candidates come from Safran’s existing Mishnah-specific word meanings and our own German lexical correspondences; candidate glosses are not treated as independently reviewed token translations. It does not consult biblical dictionaries. Unknown translations and missing Kaufmann units are retained as open, not declared omissions. Identical section numbers provide candidate parallel units; this release has not independently established every translation/manuscript numbering correspondence. Substantial differences and low lexical evidence require context review.
 
@@ -83,15 +83,15 @@ cd app
 SAFRAN_SMOKE_MISHNAH_GERMAN=1 SAFRAN_SMOKE_MISHNAH_GERMAN_SEDER=2 npm run test:smoke
 ```
 
-Seder `1` selects the 75-chapter Zeraim check. Seder `3` selects the 71-chapter Nashim check, including source sections without an identically numbered Kaufmann unit. Seder `4` selects all 73 Nezikin chapters. Seder `5` checks the 90 extant Kaufmann chapters of Kodashim and the displayed German text for the gap in Keritot. Seder `6` checks all 126 Kaufmann chapters in Tahorot, including where Goldschmidt is unavailable. All checks also exercise the bounded Berakhot/Peah scenarios for independent German selection, shared highlighting, explicit differences and narrow layout. Book and chapter identifiers are checked before accepting each rendered result.
+Seder `1` selects the 75-chapter Zeraim check. Seder `3` selects the 71-chapter Nashim check, including source sections without an identically numbered Kaufmann unit. Seder `4` selects all 73 Nezikin chapters. Seder `5` checks the 90 extant Kaufmann chapters of Kodashim and the displayed German text for the gap in Keritot. Seder `6` checks all 126 Kaufmann chapters in Tahorot, in both German editions. All checks also exercise the bounded Berakhot/Peah scenarios for independent German selection, shared highlighting, explicit differences and narrow layout. Book and chapter identifiers are checked before accepting each rendered result.
 
 The historical Nashim audits document an independent second reading of selected context findings, the resulting corrections and the checksums of the corrected context files before the word reviews were added. [Context review audit records](semantic-qa-nashim/README.md)
 
 ## Current coverage
 
 - hoffmann has 308,459/362,528 German tokens linked and 4,181 whole units with a source-bound word review. 358,485 tokens are in reviewed groups.
-- goldschmidt has 257,228/295,483 German tokens linked and 3,765 whole units context-reviewed, including 3,765 with a separate word review. 291,810 tokens are in reviewed groups.
-- Across the six sedarim, all 7,946 bundled German source sections have an edition-specific word review. The register excludes unresolved word correspondences from its translation counts.
+- goldschmidt has 275,828/316,193 German tokens linked and 4,014 whole units with a source-bound word review. 312,435 tokens are in reviewed groups.
+- Across the six sedarim, all 8,195 bundled German source sections have an edition-specific word review. The register excludes unresolved word correspondences from its translation counts.
 
 The December 2026 placement review searched all 7,271 German source sections for misplaced German introductions and additions. It covered both available editions. Each lexical addition in Berakhot (484), Bava Kamma (1,684) and Kinnim (593) was read individually for placement. In the remaining tractates the review focused on attested patterns, clause boundaries, section changes and additions that belong to a whole passage. An omitted `displayAt` uses automatic placement in German source order.
 

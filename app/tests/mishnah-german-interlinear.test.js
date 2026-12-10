@@ -86,7 +86,7 @@ test('All 63 tractates retain German wording, source hashes and valid Kaufmann a
    }
   }
  }
- assert.equal(gold,61);assert.equal(units,7946);assert(reviewed>10);
+ assert.equal(gold,63);assert.equal(units,8195);assert(reviewed>10);
 });
 test('Keritot 4 preserves the German chapter across a gap in the image-pointed Kaufmann transcription',()=>{
  const title='Mishnah Keritot',env={window:{}};
@@ -166,7 +166,7 @@ for(const [seder,scope]of Object.entries(require('./fixtures/mishnah-german-seda
   tractates++;assert(scope.titles.includes(title),'Unexpected tractate '+title);const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),s);const b=s.window.MISHNAH_GERMAN_BOOKS[title];
   const kw={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,tc.file),'utf8'),kw);const witness=(kw.window.MISHNAH_TEXTCRIT||kw.window.MISHNAH_TEXTCRIT_BOOKS[title]).witnesses.K,k=witness.units;
   assert.equal(b.witnessSha256,witness.sha256,title+' authoritative Kaufmann encoding');
-  if(scope.wordReviewed)assert.deepEqual(Object.keys(b.versions).sort(),scope.onlyMischnajot?.includes(title)?['hoffmann']:['goldschmidt','hoffmann']);
+  if(scope.wordReviewed)assert.deepEqual(Object.keys(b.versions).sort(),['goldschmidt','hoffmann']);
   for(const [version,v]of Object.entries(b.versions)){
    const seen=new Set(),targets=new Set([...Object.keys(k),...Object.keys(v.units),...Object.keys(b.crossUnitSources||{})]);
    for(const target of targets){
@@ -494,15 +494,42 @@ test('a later word review must preserve older findings or identify the corrected
  assert.throws(()=>applyReviewedSpans({...unit,text:'unrein'},spans),/differs from source/);
 });
 
-test('Tahorot has Goldschmidt word reviews for every section of the ten digitally available tractates',()=>{
+test('Volume XII keeps its printed quantities, variant readings and chapter boundaries in the reader',()=>{
+ const imports=require('../tools/mishnah-german/goldschmidt-band12-import.json');
+ const examples={
+  'Mishnah Oholot':{ref:'1:5',de:'EINEN MENSCHEN',he:'בגדים'},
+  'Mishnah Negaim':{ref:'14:1',de:'EIN VIERTELLOG',he:'חצי לוג'}
+ };
+ for(const source of imports){
+  const sandbox={window:{}};
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[source.title].file),'utf8'),sandbox);
+  const book=sandbox.window.MISHNAH_GERMAN_BOOKS[source.title];
+  const version=book.versions.goldschmidt;
+  assert.equal(version.textHash,source.textSha256);
+  assert.equal(Object.keys(version.units).length,source.units);
+  const {ref,de,he}=examples[source.title];
+  const unit=M.project(version,ref,book.crossUnitSources);
+  const group=unit.groups.find(g=>g.de.replace(/[.,]$/,'')===de);
+  assert.equal(group.status,'uncertain');
+  assert.equal(group.he.length,0);
+  assert.equal(group.candidateHe.map(i=>unit.he[i]).join(' '),he);
+  if(source.title==='Mishnah Negaim'){
+   const previous=M.project(version,'13:6',book.crossUnitSources);
+   const subject=previous.groups.find(g=>g.originRef==='13:7'&&g.de==='EIN UNREINER');
+   assert.equal(previous.he[subject.he[0]],'הטמא');
+  }
+ }
+});
+
+test('Tahorot has Goldschmidt word reviews for every section of all twelve tractates',()=>{
  const {audit}=require('../tools/mishnah-german/audit-context.cjs');
  const report=audit({seder:6,name:'Tahorot',edition:'goldschmidt',requireApplied:true});
  const gaps=report.tractates.filter(t=>!t.units).map(t=>t.title);
- assert.deepEqual(gaps,['Mishnah Oholot','Mishnah Negaim']);
+ assert.deepEqual(gaps,[]);
  assert.equal(report.tractates.length,12);
- assert.equal(report.wordReviewedUnits,748);
- assert.equal(report.units,748);
- assert.equal(report.germanWords,55775);
+ assert.equal(report.wordReviewedUnits,997);
+ assert.equal(report.units,997);
+ assert.equal(report.germanWords,76485);
  assert.equal(report.reviewedGermanWords+report.uncertainGermanWords,report.germanWords);
  assert(report.uncertainGermanWords>0);
  for(const field of ['missing','schemaIssues','unaccountedHebrew','unreviewedHebrewUnits','unplacedGermanGroups']){
