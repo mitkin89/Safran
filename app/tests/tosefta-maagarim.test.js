@@ -55,3 +55,15 @@ test('Vienna word data matches every shipped halakha and preserves distinct Acad
   assert.deepEqual([berakhot.passages[passage][0], position, surface, berakhot.entries[entry][0], id],
     ['000001001010 00', 2, 'קורין', 'קרא [קל, בינוני]', '672118']);
 });
+
+test('dictionary hits for open Vienna words stay within the three rabbinic dictionaries', () => {
+  const window = {};
+  load('tosefta-dictionary.js', window);
+  const data = window.TOSEFTA_DICTIONARY;
+  assert.deepEqual(JSON.parse(JSON.stringify(data.dictionaries.map(d => d.id))), ['d895bc1c727b', 'e8d290b744f6', 'd701423861c6']);
+  assert.ok(data.summary.formsWithHit > 5000);
+  const {queries} = require('../tools/tosefta/dictionary_lookup.cjs');
+  assert.deepEqual(queries("אומ'"), []);
+  assert.deepEqual(queries('ובשדה').map(t => t.map(q => q.key)), [['ובשדה'], ['בשדה'], ['שדה']]);
+  assert.ok(data.forms['ובחזקה'].every(h => h[3] === 'proclitic' && /חזקה/.test(h[2].normalize('NFD').replace(/[^א-ת]/g, ''))));
+});

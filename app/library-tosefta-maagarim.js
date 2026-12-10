@@ -9,9 +9,51 @@ window.ToseftaMaagarim = (() => {
     '-1': 'Digital Mishnah ergänzt hier eine Lücke der Wiener Handschrift aus P120724.',
     '-2': 'Die Transkription markiert hier einen editorischen Eingriff, eine Beschädigung oder eine unsichere Lesung.'
   };
-  let popup;
+  let popup, lazy, openDictionary, dictionary;
+  const kinds = {
+    surface: 'Stichwort mit gleichen Konsonanten',
+    'surface-plural': 'Mögliche Singularform',
+    proclitic: 'Ohne mögliche Vorsilbe',
+    'proclitic-plural': 'Ohne mögliche Vorsilbe, mögliche Singularform'
+  };
+  const consonants = s => String(s).normalize('NFD').replace(/[^א-ת]/g, '');
+
+  async function dictionaryHits(word) {
+    dictionary ??= lazy?.('tosefta-dictionary.js', () => window.TOSEFTA_DICTIONARY).catch(() => { dictionary = null; return null; });
+    const data = await dictionary;
+    return data ? (data.forms[consonants(word)] || []).map(([d, entry, head, kind]) => ({dict: data.dictionaries[d], entry, head, kind})) : [];
+  }
+
+  async function addDictionaries(dialog, before, word) {
+    const hits = await dictionaryHits(word);
+    if (!dialog.isConnected) return;
+    const box = document.createElement('details');
+    box.className = 'tosefta-dictionaries';
+    box.open = true;
+    box.append(element('summary', 'Rabbinische Wörterbücher (' + hits.length + ')'));
+    if (!hits.length) {
+      box.append(element('p', 'Kein Stichwort in Jastrow, Levy oder Krauss gefunden.'));
+    } else {
+      box.append(element('p', 'Suchtreffer nach Stichwörtern. Sie bestimmen das Wort im Satz noch nicht.'));
+      const list = document.createElement('ul');
+      for (const h of hits) {
+        const item = document.createElement('li'), open = document.createElement('button');
+        open.type = 'button';
+        open.append(element('bdi', h.head, 'rtl'), ' · ' + h.dict.name);
+        open.addEventListener('click', () => {
+          dialog.close();
+          openDictionary?.(consonants(h.head), {id: h.dict.id, name: h.dict.name});
+        });
+        item.append(open, element('small', kinds[h.kind] || ''));
+        list.append(item);
+      }
+      box.append(list);
+    }
+    dialog.insertBefore(box, before);
+  }
 
   async function load(doc, lazyScript) {
+    lazy = lazyScript;
     const title = doc.entry?.title;
     if (doc.versionTitle !== version || !doc.textHash || editions.has(doc)) return;
     const match = /^Tosefta ([A-Za-z]+(?: [A-Za-z]+)*)(?: \(Lieberman\))?$/.exec(title);
@@ -79,6 +121,7 @@ window.ToseftaMaagarim = (() => {
       dialog.append(source);
     } else {
       dialog.append(element('p', statuses[word]));
+      addDictionaries(dialog, close, button.textContent);
     }
     dialog.append(close);
     dialog.addEventListener('close', () => {
@@ -91,7 +134,8 @@ window.ToseftaMaagarim = (() => {
     close.focus();
   }
 
-  function decorate(root, docs, path) {
+  function decorate(root, docs, path, openDict) {
+    if (openDict) openDictionary = openDict;
     popup?.close();
     if (path?.length !== 1 || !Number.isInteger(path[0])) return;
     const ready = new Map(docs.filter(d => editions.has(d)).map(d => [d.entry.rel, d]));

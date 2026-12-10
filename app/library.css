@@ -3829,3 +3829,7 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .tosefta-word-dialog li > * { display: block; }
 .tosefta-word-dialog small { margin-top: .3em; }
 .tosefta-word-dialog a { display: block; margin-block: 1em; }
+.tosefta-dictionaries ul { padding-inline-start: 1.2em; }
+.tosefta-dictionaries li { margin-block: .4em; }
+.tosefta-dictionaries button { background: none; border: 0; padding: 0; color: var(--accent, inherit); cursor: pointer; text-align: start; font: inherit; }
+.tosefta-dictionaries button:hover { text-decoration: underline; }
