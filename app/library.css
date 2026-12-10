@@ -3809,3 +3809,23 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #apBody .apThSel2 { margin: 8px 0 2px; }
 #apBody .apThHint { font-size: 12px; }
 #passageMarkStatus .pmCnt{color:var(--muted);font-variant-numeric:tabular-nums}
+
+.txt .tosefta-word {
+  display: inline;
+  font: inherit;
+  line-height: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  user-select: text;
+}
+.txt .tosefta-word:hover, .txt .tosefta-word:focus-visible { text-decoration: underline dotted; }
+.tosefta-word-dialog { max-width: min(30rem, 85vw); max-height: 80vh; overflow-y: auto; }
+.tosefta-word-dialog h2, .tosefta-word-dialog h3 { margin-block: .4em; }
+.tosefta-word-dialog li { margin-block: .7em; }
+.tosefta-word-dialog li > * { display: block; }
+.tosefta-word-dialog small { margin-top: .3em; }
+.tosefta-word-dialog a { display: block; margin-block: 1em; }

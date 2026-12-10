@@ -3,3 +3,24 @@
 `zuckermandel.json`: Seite der Tosefta-Ausgabe Zuckermandel (Pasewalk/Trier 1880/81) → Liste `[Traktat (Sefaria-Name), Kapitel, erste Halacha, letzte Halacha]` der auf dieser Seite gedruckten Abschnitte, gelesen aus den Kopfzeilen der Ausgabe (hebrewbooks.org 20419). Kapitel und Halachot nach Zuckermandels Hauptzählung; die Klammerzählung (z. B. „ו (ה)“) ist nicht übernommen.
 
 Gebrauch: Löw, Flora der Juden zitiert „TŠvi. V 68₆“ (Kapitel V auf S. 68, Zeile 6) → Tosefta Sheviit 5:3 (erster Abschnitt dieses Kapitels auf der Seite).
+
+## Wiener Tosefta und Maʾagarim
+
+Die Wortansicht für die Wiener Handschrift und die Excel-Datei beruhen auf derselben Zuordnung. In der Bibliothek öffnet ein Klick auf ein Wort der Fassung „Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription“ die Angaben der Akademie. Der Beleglink hebt das Wort im richtigen Absatz von Maʾagarim hervor.
+
+Die Ausgangstexte sind die [TEI-Transkription von Digital Mishnah](https://github.com/umd-mith/mishnah-data/blob/39389be30e93032d722e8dd3b7bcdfe15e76a421/tosefta/ref-t.xml) und [Maʾagarim, Werk 28000](https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx?mishibbur=28000). Maʾagarim nennt den Wiener Zeugen „Wien, Oesterreichische Nationalbibliothek, 46“. Die Abschnittszählungen können voneinander abweichen. Excel führt Safrans Stelle, die TEI-Wort-ID und Maʾagarims Absatz- und Wortnummer getrennt.
+
+Die Zuordnung sucht Folgen von sechs Wörtern, die in beiden Fassungen des Traktats jeweils einmal vorkommen und in derselben Reihenfolge stehen. In kurzen Zwischenräumen gelten nur eindeutige Treffer in allen längsten gemeinsamen Wortfolgen, die außerdem ein benachbarter Treffer stützt. Vokalzeichen und typographische Varianten der Abkürzungszeichen spielen beim Abgleich keine Rolle. Matres lectionis und Schlussbuchstaben bleiben erhalten. Bei einem Zeugenwechsel enden die Vergleichsfolgen. Für redaktionell markierte Lesungen und Lückenergänzungen aus P120724 führt der Datensatz den jeweiligen Status. Mehrere Einträge zu einem Wort stehen in der Reihenfolge der Akademie.
+
+Zum Nachbauen werden Python ab 3.10, lxml und für die Excel-Ausgabe XlsxWriter benötigt. Die 423 öffentlich zugänglichen Ergebnisseiten des verwendeten Quellenstands können als lokaler Cache abgelegt werden. Ein erneuter Abruf kann Änderungen der Akademie enthalten.
+
+```bash
+mkdir -p pages
+for page in $(seq 1 423); do
+  curl --fail --retry 3 -o "pages/$page.html" "https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx?mishibbur=28000&page=$page" && gzip -f "pages/$page.html" || break
+done
+curl --fail -o ref-t.xml https://raw.githubusercontent.com/umd-mith/mishnah-data/39389be30e93032d722e8dd3b7bcdfe15e76a421/tosefta/ref-t.xml
+python app/tools/tosefta/align_maagarim.py pages ref-t.xml --xlsx Wiener-Tosefta-Maagarim.xlsx
+```
+
+Der Generator vergleicht jede Halacha mit der ausgelieferten Wiener Fassung. Der Leser bindet die Daten eines Traktats an den SHA-256-Wert des vollständigen Editionstextes.
