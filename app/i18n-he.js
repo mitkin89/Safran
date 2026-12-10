@@ -20,6 +20,9 @@ window.I18N_HE = {
     "Quellstand der Wortzuordnung fehlt": "חסרה חתימת המקור של שיוך המילים",
     "Hebräische Fassung weicht vom Quellstand der Wortzuordnung ab": "הנוסח העברי שונה ממקור שיוך המילים",
     "Übersetzung weicht vom Quellstand der Wortzuordnung ab": "התרגום שונה ממקור שיוך המילים",
+    "Jewish Publication Society · englische Wortzuordnung zum Tanach": "החברה היהודית להוצאה לאור · התאמת מילים לתרגום האנגלי של התנ״ך",
+    "Ohne eigene Wortzuordnung": "ללא התאמה למילה מסוימת",
+    "JPS (1985): Wortzuordnung konnte nicht geladen werden": "JPS (1985): לא ניתן לטעון את התאמת המילים",
     "Textfassung konnte nicht geprüft werden": "לא ניתן לאמת את גרסת הטקסט",
 
     "Grammatik (Tanach)": "דקדוק (תנ״ך)",

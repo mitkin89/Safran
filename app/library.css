@@ -1676,6 +1676,8 @@ body.il .cell[data-k="he"] .ilg { display: inline-flex; flex-direction: column; 
 body.il .cell[data-k="he"] .ilw { display: block; text-align: center; white-space: nowrap; }
 body.il .cell[data-k="he"] .ilw .w { display: inline; margin: 0; }
 #ilBtn.on { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+body.il .cell[data-k="he"] .ilt[data-tr="JPS1985"] { color: var(--accent); }
+.illc[data-tr="JPS1985"], .ilpR:has(input[value="JPS1985"]) { --c: var(--accent); }
 /* Interlinear: Auswahl der Werke (Häkchen mit Bild) */
 .ilpop { position: fixed; z-index: 60; width: min(360px, calc(100vw - 16px)); max-height: 70vh; overflow: auto; padding: 8px; background: var(--bg); color: var(--fg, inherit); border: 1px solid var(--line, #8886); border-radius: 10px; box-shadow: 0 8px 28px rgba(0,0,0,.18); font: 13px var(--ui-font, system-ui, sans-serif); }
 .ilpop[hidden] { display: none; }

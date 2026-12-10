@@ -2,6 +2,10 @@
 
 [English](SOURCES.md) · **Deutsch**
 
+## Englische JPS-Wortzuordnung (1985)
+
+*Tanakh: The Holy Scriptures, published by JPS* (1985), © The Jewish Publication Society. Sefaria führt diese Fassung unter CC BY-NC. Die Interlinear-Zeile übernimmt die englischen Wörter ohne Fußnoten und Satzzeichen aus der geprüften Worttabelle und verbindet sie mit den Wortpositionen der Westminster-Ausgabe. [JPS-Ausgabe auf Sefaria](https://www.sefaria.org/Genesis.1?ven=Tanakh%3A%20The%20Holy%20Scriptures%2C%20published%20by%20JPS) · [Worttabelle](../docs/Tanach-JPS-1985-Pruefstand.xlsx)
+
 ## Morphologie-Pilot für Mischna Berakhot
 
 Eigene automatische Analysekandidaten für die vokalisierte Kaufmann-Lesefassung

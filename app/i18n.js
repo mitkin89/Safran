@@ -1252,6 +1252,9 @@
     "Quellstand der Wortzuordnung fehlt": "Source fingerprint for the word alignment is missing",
     "Hebräische Fassung weicht vom Quellstand der Wortzuordnung ab": "Hebrew version differs from the alignment source",
     "Übersetzung weicht vom Quellstand der Wortzuordnung ab": "Translation differs from the alignment source",
+    "Jewish Publication Society · englische Wortzuordnung zum Tanach": "Jewish Publication Society · English word alignment for the Tanakh",
+    "Ohne eigene Wortzuordnung": "No individual word alignment",
+    "JPS (1985): Wortzuordnung konnte nicht geladen werden": "JPS (1985): word alignment could not be loaded",
     "Textfassung konnte nicht geprüft werden": "Text version could not be verified",
 
     "Textsuche": "Text search",

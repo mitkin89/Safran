@@ -2,6 +2,10 @@
 
 **English** · [Deutsch](SOURCES.de.md)
 
+## English JPS interlinear (1985)
+
+*Tanakh: The Holy Scriptures, published by JPS* (1985), © The Jewish Publication Society. Sefaria lists this edition under CC BY-NC. The interlinear uses English words from the reviewed alignment workbook, omits footnotes and punctuation, and links the words to the Westminster text displayed in the reader. [JPS edition on Sefaria](https://www.sefaria.org/Genesis.1?ven=Tanakh%3A%20The%20Holy%20Scriptures%2C%20published%20by%20JPS) · [Alignment workbook](../docs/Tanach-JPS-1985-Pruefstand.xlsx)
+
 ## Mishnaic morphology pilot: Berakhot
 
 Original automatic candidate analyses for the pointed Be’eri edition based on
