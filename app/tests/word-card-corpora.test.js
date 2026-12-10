@@ -136,3 +136,13 @@ test('Mischna-Wiedergaben lassen sich nach deutschem Grundwort bündeln',()=>{
  assert.equal(linked.length,single.flatMap(([,g])=>g).length,'Bündeln verliert keine Belege');
  assert(model.mishnahRenderings(hits,'pair',true).every(([t])=>t.split(' ⇄ ').every(Boolean)),'beide Seiten benannt');
 });
+
+test('Vienna Tosefta words carry Maʾagarim lemmas at their halakha and open the shipped edition',()=>{
+ const D=c.window.WORD_CARD_CORPORA,shipped=require('../bundled/manifest.json').items;
+ const works=D.works.filter(w=>w[3]==='Tosefta');
+ assert.equal(works.length,61);assert.equal(D.coverage.tosefta.books,61);
+ assert(works.every(([title,version,rel])=>shipped.some(e=>!e.hidden&&e.title===title&&e.rel===rel&&e.versionTitle===version)));
+ const rows=model.extra('קרא',false).filter(r=>r.corpus==='Tosefta');
+ const first=rows.flatMap(r=>r.hits.map(h=>({...h,form:r.form,f:r.features}))).find(h=>h.title==='Tosefta Berakhot (Lieberman)'&&h.path[0]===0&&h.label==='1'&&h.id.endsWith(':1'));
+ assert.equal(first.form,'קורין');assert.deepEqual(JSON.parse(JSON.stringify(first.f)),{lemma:['קרא'],pos:['Verb'],stem:['Qal'],tense:['Partizip aktiv']});
+});

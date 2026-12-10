@@ -2,7 +2,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
  let pending,state=null;
  const panel=document.createElement('div');panel.id='fmCorpusControls';panel.hidden=true;$('#fmTabs').before(panel);
  const body=document.createElement('div');body.id='fmCorpusBody';body.hidden=true;$('#fmTabs').after(body);
- const t=s=>I18N.t(s),names={all:'Alle',Tanach:'Tanach',Mishnah:'Mischna',LXX:'Septuaginta',Josephus:'Josephus',Philo:'Philo',Samaritan:'Samaritanus',Aquila:'Aquila',Symmachus:'Symmachus',Theodotion:'Theodotion'};
+ const t=s=>I18N.t(s),names={all:'Alle',Tanach:'Tanach',Mishnah:'Mischna',Tosefta:'Tosefta',LXX:'Septuaginta',Josephus:'Josephus',Philo:'Philo',Samaritan:'Samaritanus',Aquila:'Aquila',Symmachus:'Symmachus',Theodotion:'Theodotion'};
  const dimensions={lemma:'Lemma',pos:'Wortart',stem:'Binyan',tense:'Form',mood:'Modus',voice:'Genus verbi',person:'Person',gender:'Genus',number:'Numerus',case:'Kasus',state:'Status',degree:'Steigerung'};
  const labels={pres:'Präsens',imperf:'Imperfekt',fut:'Futur',aor:'Aorist',perf:'Perfekt',plup:'Plusquamperfekt',futperf:'Futur II',ind:'Indikativ',subj:'Konjunktiv',opt:'Optativ',imperat:'Imperativ',inf:'Infinitiv',ptc:'Partizip',act:'Aktiv',mid:'Medium',pass:'Passiv','mid/pass':'Medium/Passiv',sg:'Sg.',pl:'Pl.',dual:'Du.',masc:'m.',fem:'f.',neut:'n.',nom:'Nominativ',gen:'Genitiv',dat:'Dativ',acc:'Akkusativ',voc:'Vokativ'};
  const label=(k,v)=>k==='lemma'?String(v).replace(/\|[A-Z]?$/,''):t(k==='pos'?(gm().POS[v]||v):(labels[v]||v));
@@ -39,8 +39,8 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   }
   return {forms:rows,sections,total:sum(items)};
  }
- function render(){const S=state;if(!S||S.loading)return;const {api,rows,scope,filters}=S,scopes=S.ctx.aramaic?['all',...new Set(rows.map(r=>r.corpus))]:S.ctx.greek?['all','LXX','Josephus','Philo','Aquila','Symmachus','Theodotion']:['all','Tanach','Mishnah','Samaritan'];
-  const coverageNote=!S.ctx.greek&&!S.ctx.aramaic&&(scope==='all'||scope==='Mishnah')?'<p class="muted">'+esc(I18N.t('Kaufmann A50 · {} Traktate. Die Belege beruhen auf möglichen Grundformen. Die gleiche Schreibung kann im Tanach eine andere Bedeutung haben.',api.coverage.mishnah.length))+'</p>':'';
+ function render(){const S=state;if(!S||S.loading)return;const {api,rows,scope,filters}=S,scopes=S.ctx.aramaic?['all',...new Set(rows.map(r=>r.corpus))]:S.ctx.greek?['all','LXX','Josephus','Philo','Aquila','Symmachus','Theodotion']:['all','Tanach','Mishnah','Tosefta','Samaritan'];
+  const coverageNote=!S.ctx.greek&&!S.ctx.aramaic&&(scope==='all'||scope==='Mishnah')?'<p class="muted">'+esc(I18N.t('Kaufmann A50 · {} Traktate. Die Belege beruhen auf möglichen Grundformen. Die gleiche Schreibung kann im Tanach eine andere Bedeutung haben.',api.coverage.mishnah.length))+'</p>':!S.ctx.greek&&!S.ctx.aramaic&&scope==='Tosefta'?'<p class="muted">'+esc(I18N.t('Wiener Handschrift · {} Traktate. Grundformen nach Maʾagarim an der Stelle; Wörter ohne Zuordnung fehlen.',api.coverage.tosefta?.books||0))+'</p>':'';
   const mishnah=scope==='Mishnah'&&!!api.mishnahBooks;
   const roots=mishnah?[...new Set(rows.filter(r=>r.corpus==='Mishnah'&&r.root).map(r=>r.root))]:[];
   if(mishnah&&S.root&&!roots.includes(S.root))S.root=null;

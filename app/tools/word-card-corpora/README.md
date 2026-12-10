@@ -23,3 +23,10 @@ Greek tokens use `hexapla-morph.js`; ambiguous analyses remain alternatives,
 counting each source token once. These are fragment counts, not full-translation
 coverage. Each hit retains the original reading, attribution and Field page,
 with access to original text and footnotes. Verse links open the Hebrew anchor.
+
+The Vienna Tosefta (61 tractates, Digital Mishnah transcription) is added by
+`scripts/build-tosefta-card-corpus.cjs` from `tosefta-maagarim/`. Only words
+with a Maʾagarim entry at the passage are indexed. Lemma, homonym number and
+gloss come from the Academy; verbs also carry its stem and tense. Several
+entries for one word are counted once and marked as candidates. Text hashes of
+the shipped editions are checked.

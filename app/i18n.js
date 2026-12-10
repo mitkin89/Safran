@@ -2195,6 +2195,7 @@
     "Aramäisch": "Aramaic",
     "Weitere Belege": "More occurrences",
     "Korpusdaten konnten nicht geladen werden.": "Could not load corpus data.",
+    "Wiener Handschrift · {} Traktate. Grundformen nach Maʾagarim an der Stelle; Wörter ohne Zuordnung fehlen.": "Vienna manuscript · {} tractates. Lemmas from Maʾagarim at the passage; words without an alignment are missing.",
     "Josephus/Philo: automatische Analysen mit vorhandenen manuellen Korrekturen.": "Josephus/Philo: automatic analyses with available manual corrections.",
     "Kaufmann A50 · {} Traktate. Die Belege beruhen auf möglichen Grundformen. Die gleiche Schreibung kann im Tanach eine andere Bedeutung haben.": "Kaufmann A50 · {} tractates. Occurrences are based on candidate lemmas. The same spelling can have a different meaning in the Tanakh.",
     "Peschitta: 39 alttestamentliche Bücher, belegte Analysen aus ETCBC. Fundstellen in Peschitta-Zählung.": "Peshitta: 39 Old Testament books, attested analyses from ETCBC. References use Peshitta numbering.",
