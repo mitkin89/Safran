@@ -67,3 +67,12 @@ test('dictionary hits for open Vienna words stay within the three rabbinic dicti
   assert.deepEqual(queries('ובשדה').map(t => t.map(q => q.key)), [['ובשדה'], ['בשדה'], ['שדה']]);
   assert.ok(data.forms['ובחזקה'].every(h => h[3] === 'proclitic' && /חזקה/.test(h[2].normalize('NFD').replace(/[^א-ת]/g, ''))));
 });
+
+test('same-form Academy analyses elsewhere carry a count and a Maʾagarim passage', () => {
+  const window = {};
+  load('tosefta-dictionary.js', window);
+  const list = window.TOSEFTA_DICTIONARY.elsewhere['פירות'];
+  assert.equal(list[0][0].normalize('NFD').replace(/[^א-ת]/g, ''), 'פרי');
+  assert.ok(list[0][1] > 100 && /^\d{12} \d\d$/.test(list[0][3]) && Number.isInteger(list[0][4]));
+  assert.ok(!JSON.stringify(window.TOSEFTA_DICTIONARY.elsewhere).includes('ציטוט'));
+});

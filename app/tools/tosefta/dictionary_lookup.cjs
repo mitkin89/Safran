@@ -42,7 +42,7 @@ function queries(word) {
 }
 
 function openWords() {
-  const ctx = {window: {}}, dir = path.join(ROOT, 'tosefta-maagarim'), words = new Map();
+  const ctx = {window: {}}, dir = path.join(ROOT, 'tosefta-maagarim'), words = new Map(), analysed = new Map();
   for (const f of fs.readdirSync(dir)) vm.runInNewContext(fs.readFileSync(path.join(dir, f), 'utf8'), ctx);
   for (const book of Object.values(ctx.window.TOSEFTA_MAAGARIM_BOOKS)) {
     const file = path.join(ROOT, 'bundled/own', book.title, 'he', VERSION + '.json');
@@ -52,16 +52,25 @@ function openWords() {
       if (!text) throw Error('Text missing: ' + book.title + ' ' + ref);
       const tokens = text.split(' ');
       if (tokens.length !== unit.length) throw Error('Token count differs: ' + book.title + ' ' + ref);
-      unit.forEach((w, i) => { if (Array.isArray(w)) return; const k = consonants(tokens[i]); if (!k) return;
+      unit.forEach((w, i) => {
+        const k = consonants(tokens[i]); if (!k) return;
+        if (Array.isArray(w)) { // the same written form with an Academy analysis elsewhere in the Tosefta
+          const [passage, position, , analyses] = w, mm = book.passages[passage][0];
+          const lemmas = analyses.map(a => book.entries[a[0]][0].trim()).filter(l => l && l !== 'ציטוט'); // ציטוט marks a Bible quotation, not a lemma
+          if (!lemmas.length || /['׳"״]/.test(tokens[i])) return;
+          const lemma = [...new Set(lemmas)].join(' | '), byLemma = analysed.get(k) || new Map(), r = byLemma.get(lemma) || {count: 0};
+          if (!r.count) Object.assign(r, {title: book.title.replace(' (Lieberman)', ''), ref, mm, position});
+          r.count++; byLemma.set(lemma, r); analysed.set(k, byLemma); return;
+        }
         const r = words.get(k) || {word: tokens[i], count: 0}; r.count++; words.set(k, r); });
     }
   }
-  return words;
+  return {words, analysed};
 }
 
 function build() {
-  const dicts = dictionaries(), words = openWords(), forms = {};
-  let positions = 0, hitPositions = 0;
+  const dicts = dictionaries(), {words, analysed} = openWords(), forms = {}, elsewhere = {};
+  let positions = 0, hitPositions = 0, elsewherePositions = 0;
   for (const [key, r] of words) {
     positions += r.count;
     const hits = [];
@@ -72,9 +81,12 @@ function build() {
       if (hits.length) break;
     }
     if (hits.length) { forms[key] = hits; hitPositions += r.count; }
+    const other = analysed.get(key);
+    if (other) { elsewhere[key] = [...other].sort((a, b) => b[1].count - a[1].count).slice(0, 4)
+      .map(([lemma, x]) => [lemma, x.count, x.title + ' ' + x.ref, x.mm, x.position]); elsewherePositions += r.count; }
   }
-  const summary = {forms: words.size, positions, formsWithHit: Object.keys(forms).length, positionsWithHit: hitPositions};
-  const out = {version: 1, dictionaries: dicts.map(({id, name, sha256}) => ({id, name, sha256})), summary, forms};
+  const summary = {forms: words.size, positions, formsWithHit: Object.keys(forms).length, positionsWithHit: hitPositions, formsAnalysedElsewhere: Object.keys(elsewhere).length, positionsAnalysedElsewhere: elsewherePositions};
+  const out = {version: 1, dictionaries: dicts.map(({id, name, sha256}) => ({id, name, sha256})), summary, forms, elsewhere};
   fs.writeFileSync(path.join(ROOT, 'tosefta-dictionary.js'), '// Generated headword search for open Vienna Tosefta words; hits are not analyses.\nwindow.TOSEFTA_DICTIONARY = ' + JSON.stringify(out) + ';\n');
   console.log(summary);
 }

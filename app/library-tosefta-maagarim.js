@@ -20,13 +20,50 @@ window.ToseftaMaagarim = (() => {
 
   async function dictionaryHits(word) {
     dictionary ??= lazy?.('tosefta-dictionary.js', () => window.TOSEFTA_DICTIONARY).catch(() => { dictionary = null; return null; });
-    const data = await dictionary;
-    return data ? (data.forms[consonants(word)] || []).map(([d, entry, head, kind]) => ({dict: data.dictionaries[d], entry, head, kind})) : [];
+    const data = await dictionary, key = consonants(word);
+    return {
+      hits: data ? (data.forms[key] || []).map(([d, entry, head, kind]) => ({dict: data.dictionaries[d], entry, head, kind})) : [],
+      elsewhere: data?.elsewhere?.[key] || []
+    };
+  }
+
+  function maagarimLink(mm, position, label) {
+    const url = new URL('https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx');
+    url.search = '?mishibbur=28000&mm15=' + encodeURIComponent(mm) + '&mismilla=' + position;
+    const link = element('a', label);
+    link.href = url.href;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.addEventListener('click', event => {
+      if (window.api?.openExternal) {
+        event.preventDefault();
+        window.api.openExternal(url.href);
+      }
+    });
+    return link;
+  }
+
+  function addElsewhere(dialog, before, elsewhere) {
+    if (!elsewhere.length) return;
+    const box = document.createElement('details');
+    box.className = 'tosefta-elsewhere';
+    box.open = true;
+    box.append(element('summary', 'Dieselbe Form an anderen Stellen in Maʾagarim'),
+      element('p', 'Bestimmungen der Akademie für die gleich geschriebene Form an anderen Tosefta-Stellen. Hier ist die Stelle nicht zugeordnet.'));
+    const list = document.createElement('ul');
+    for (const [lemma, count, ref, mm, position] of elsewhere) {
+      const item = document.createElement('li');
+      item.append(element('strong', lemma, 'auto'), element('small', count + '× · z. B. ' + ref), maagarimLink(mm, position, 'Beleg öffnen'));
+      list.append(item);
+    }
+    box.append(list);
+    dialog.insertBefore(box, before);
   }
 
   async function addDictionaries(dialog, before, word) {
-    const hits = await dictionaryHits(word);
+    const {hits, elsewhere} = await dictionaryHits(word);
     if (!dialog.isConnected) return;
+    addElsewhere(dialog, before, elsewhere);
     const box = document.createElement('details');
     box.className = 'tosefta-dictionaries';
     box.open = true;

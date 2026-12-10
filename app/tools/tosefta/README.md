@@ -29,6 +29,8 @@ Der Generator vergleicht jede Halacha mit der ausgelieferten Wiener Fassung. Der
 
 `tosefta-dictionary.js` enthält für jedes Wort der Wiener Fassung ohne Maʾagarim-Bestimmung die passenden Stichwörter aus Jastrow, Levy und Krauss (Teil II). Das sind Wörter mit offener Zuordnung, Lückenergänzungen und markierten Lesungen. Gesucht wird in Stufen: zuerst die geschriebene Form, dann ohne eine und ohne zwei mögliche Vorsilben (ו, ב, כ, ל, מ, ש, ה). Jede Stufe prüft auch eine mögliche Singularform zu -ים, -ין und -ות. Behalten wird nur die erste Stufe mit einem Treffer. Abkürzungen und abgekürzte Verweisstichwörter werden nicht gesucht. Ein Treffer bestimmt das Wort im Satz nicht. Er führt im Wortfenster zum Artikel.
 
+Dieselbe Datei nennt unter `elsewhere` die Maʾagarim-Bestimmungen der gleich geschriebenen Form an anderen Stellen der Wiener Tosefta, mit Anzahl und einem Beleg. Das Wortfenster zeigt sie als Hinweis. Die offene Stelle selbst bleibt unbestimmt.
+
 ```bash
 node app/tools/tosefta/dictionary_lookup.cjs
 ```
