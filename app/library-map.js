@@ -36,7 +36,11 @@ window.LibraryMap = (() => {
       const c = mk(pl[0], pl[4], pl[5]); let best = -1, bs = 1e9;
       for (let i = 0; i < BM.places.length; i++) {
         const p = BM.places[i], k = KEY[i], d = km([p[2], p[3]], [pl[2], pl[3]]);
-        if (d >= 10) { if (d < 250 && k.ns.includes(c.n) && c.n.length > 2 && AREA.test(pl[1]) && AREA.test(p[1]) && 500 + d < bs) { bs = 500 + d; best = i; } continue; } // Gebiet/Land/Gewässer: die Quellen setzen den Mittelpunkt verschieden
+        if (d >= 10) { if (d < 250 && k.ns.includes(c.n) && c.n.length > 2 && AREA.test(pl[1]) && AREA.test(p[1]) && 500 + d < bs) { bs = 500 + d; best = i; }
+          // Gebiet/Land/Gewässer mit demselben hebräischen Namen, auch weit entfernt gesetzt (Perat = Euphrates, Mitsrayim = Egypt, Fars = Persia):
+          // ALMA und OpenBible setzen den Punkt bei großen Flächen und Flüssen ganz verschieden; von mehreren Kandidaten der mit den meisten Bibelstellen
+          else if (d < 1500 && c.hc.length > 1 && AREA.test(pl[1]) && AREA.test(p[1]) && p[5] && String(p[5]).split(/[,;/(]/).some(x => heC(x) === c.hc)) { const sc = 700 + (999 - Math.min(p[4].length, 999)) / 10 + d / 1e4; if (sc < bs) { bs = sc; best = i; } }
+          continue; } // Gebiet/Land/Gewässer: die Quellen setzen den Mittelpunkt verschieden
         const sc = k.ns.includes(c.n) ? d : c.hc.length > 1 && k.hc === c.hc ? 20 + d : d < 4 && c.h.length > 1 && k.h === c.h ? 30 + d : d < 6 && ((c.s.length > 2 && (k.s === c.s || k.a.includes(c.s))) || (k.s.length > 2 && c.a.includes(k.s))) ? 40 + d
           : d < 0.55 && k.j && !AREA.test(pl[1]) && !AREA.test(p[1]) && km([pl[2], pl[3]], [35.235, 31.777]) > 3 ? 60 + d : -1; // zuletzt: dieselbe Fundstätte (ToposText und ALMA setzen Orte auf die Ausgrabung), auch bei ganz anderem Namen (Machairous = Mikhvar)
         if (sc >= 0 && sc < bs) { bs = sc; best = i; }
@@ -780,7 +784,10 @@ window.LibraryMap = (() => {
   window.__mapQFind = mapQFind;
   // Für das Sprungfeld oben: nur Orte, deren Name (deutsch, englisch, hebräisch) mit der Eingabe beginnt; Ort auf der Karte zeigen
   window.__mapQFindStrict = q => { const f = mqFold(q).trim(); if (f.length < 3) return []; return mapQFind(q).filter(i => { const k = mqKeys[i]; return k && (k[0].startsWith(f) || k[1].startsWith(f) || k[2].split(/\s+/).some(w => w.startsWith(f))); }); };
-  window.__mapPlace = i => { const p = BM && BM.places[i]; return p ? { name: p[0], he: mapHe(p), n: (p[4] || []).length, type: mapTypeT(p[1]) } : null; };
+  // n: alle Stellen; nb/nr/nj: Tanach (OpenBible), rabbinische Literatur (ALMA), Josephus (ToposText)
+  window.__mapPlace = i => { const p = BM && BM.places[i]; if (!p) return null; const r = p[4] || [], nO = BM.nOrig || BM.books.length;
+    const nr = r.filter(e => BM.alma?.has(e[0])).length, nb = r.filter(e => e[0] < nO && !BM.alma?.has(e[0])).length;
+    return { name: p[0], he: mapHe(p), n: r.length, nb, nr, nj: r.length - nb - nr, type: mapTypeT(p[1]) }; };
   window.__mapQGo = mapQGo;
   // Für die Wortkarte: Orte mit diesem hebräischen Namen (Konsonanten), Ereignisse am Ort (aus der Gliederung) und Orte in der Nähe
   const mqCons = s => mapPlain(s).replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => ({ 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' })[c]);

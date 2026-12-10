@@ -293,7 +293,7 @@ window.LibraryWordCards = (() => {
         const render = () => {
           sec.innerHTML = places.map(i => {
             const P = window.__mapPlace(i), near = window.__mapNearby(i, 8);
-            return `<h4>📍 ${host.esc(I18N.t('Ort'))}: ${host.esc(P.name)} <small>${host.esc([P.type, I18N.t(P.n === 1 ? '1 Stelle' : '{} Stellen', P.n)].filter(Boolean).join(' · '))}</small> <button type="button" class="plMap" data-pl="${i}">🗺 ${host.esc(I18N.t('Auf der Karte zeigen'))}</button></h4>`
+            return `<h4>📍 ${host.esc(I18N.t('Ort'))}: ${host.esc(P.name)} <small>${host.esc([P.type, ...wcPlaceCounts(P)].filter(Boolean).join(' · '))}</small> <button type="button" class="plMap" data-pl="${i}">🗺 ${host.esc(I18N.t('Auf der Karte zeigen'))}</button></h4>`
               + `<div class="plEv">${window.__mapEvents(i, () => { if (sec.isConnected) render(); }) || ''}</div>`
               + (near.length ? `<div class="sub"><b>${host.esc(I18N.t('In der Nähe'))}</b></div><div class="plNear">${near.map(q => `<button type="button" class="plNb" data-pl="${q.i}" title="${host.esc([q.type, I18N.t(q.n === 1 ? '1 Stelle' : '{} Stellen', q.n)].filter(Boolean).join(' · '))}">${host.esc(q.name)}${q.he ? ` <bdi lang="he" dir="rtl">${host.esc(q.he.split(/[,;(]/)[0])}</bdi>` : ''} <small class="muted">${Math.round(q.km)} km</small></button>`).join('')}</div>` : '');
           }).join('');
@@ -626,6 +626,12 @@ window.LibraryWordCards = (() => {
     const all = card.querySelector('.wcAll small'); if (all) all.textContent = wcNum(total);
     const open = host.$('#wcBookRefs')?.dataset.b; wcBookRefs(open || null);
     if (!set) card.querySelectorAll('.psFilter').forEach(b => b.setAttribute('aria-pressed', 'false'));
+  }
+  // Stellen eines Kartenorts nach Quelle: „42 Stellen im Tanach · 26 in der rabbinischen Literatur · 3 bei Josephus“
+  function wcPlaceCounts(P) {
+    const parts = [[P.nb, 'im Tanach'], [P.nr, 'in der rabbinischen Literatur'], [P.nj, 'bei Josephus']].filter(([n]) => n);
+    if (parts.length < 2) return [I18N.t(P.n === 1 ? '1 Stelle' : '{} Stellen', P.n)];
+    return parts.map(([n, where], k) => k ? I18N.t('{} ' + where, n) : I18N.t((n === 1 ? '1 Stelle ' : '{} Stellen ') + where, n));
   }
   function wcBookRefs(book, all) {
     const { D, mdl } = fmCur, box = host.$('#wcBookRefs');
