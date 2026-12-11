@@ -4110,7 +4110,7 @@
       if (cl.bacher.length && baOl === undefined) { baOl = null; outlineUI.olOwn(P.BACHER).then(o => { baOl = o || null; baIdx = null; if (o) apSoon(); }).catch(() => {}); }
       const pos = r => { const m = String(r).slice(P.BACHER.length + 1).match(/^(\d+):?(\d+)?/); return m ? [+m[1], +(m[2] || 1)] : [0, 0]; };
       boxes.bacher = cl.bacher.slice().sort((a, b) => { const p = pos(a.other), q = pos(b.other); return p[0] - q[0] || p[1] - q[1]; })
-        .map(x => { const k = baLabel(x.other); return ent(x, k ? esc(k.t) + ' · ' + esc(I18N.t('Abs. {}', k.par)) : '', [vTag(x), k && !k.t.startsWith(k.head) && k.head].filter(Boolean).join(' · '), false); });
+        .map(x => { const k = baLabel(x.other); return ent(x, k ? esc(k.t) + ' · ' + esc(I18N.t('Abs. {}', k.par)) : '', [vTag(x), k && !k.t.startsWith(k.head.replace(/^[IV]+ · /, '')) && k.head].filter(Boolean).join(' · '), false); });
     }
     { // Löw, Flora der Juden: Pflanze bzw. Abschnitt (aus der Gliederung) und Absatz
       if (cl.loew.length && loOl === undefined) { loOl = null; outlineUI.olOwn(P.LOEW).then(o => { loOl = o || null; loIdx = null; if (o) apSoon(); }).catch(() => {}); }

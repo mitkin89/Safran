@@ -1,10 +1,10 @@
 {
  "book": "Agada der Tannaiten",
  "title": "אגדת התנאים",
- "note": "Gliederung nach dem Inhaltsverzeichnis und den Zwischenüberschriften von W. Bacher, Die Agada der Tannaiten I (2. Aufl. 1903); Seitenzahlen = Druckseiten dieser Auflage.",
+ "note": "Gliederung nach den Inhaltsverzeichnissen und Zwischenüberschriften von W. Bacher, Die Agada der Tannaiten I (2. Aufl. 1903) und II (1890); S. = Druckseite von Band I, II, S. = Druckseite von Band II.",
  "sections": [
   {
-   "head": "Vorwort",
+   "head": "I · Vorwort",
    "items": [
     {
      "ref": "1:1",
@@ -17,7 +17,7 @@
    ]
   },
   {
-   "head": "Inhalt",
+   "head": "I · Inhalt",
    "items": [
     {
      "ref": "2:1",
@@ -26,7 +26,7 @@
    ]
   },
   {
-   "head": "I. Hillel",
+   "head": "I · I. Hillel",
    "items": [
     {
      "ref": "3:1",
@@ -35,7 +35,7 @@
    ]
   },
   {
-   "head": "II. Die Schulen Hillel's und Schammai's",
+   "head": "I · II. Die Schulen Hillel's und Schammai's",
    "items": [
     {
      "ref": "4:1",
@@ -44,7 +44,7 @@
    ]
   },
   {
-   "head": "III. Jochanan b. Zakkai",
+   "head": "I · III. Jochanan b. Zakkai",
    "items": [
     {
      "ref": "5:1",
@@ -53,7 +53,7 @@
    ]
   },
   {
-   "head": "IV. Jochanan b. Zakkai's Zeitgenossen und Schüler",
+   "head": "I · IV. Jochanan b. Zakkai's Zeitgenossen und Schüler",
    "items": [
     {
      "ref": "6:1",
@@ -62,7 +62,7 @@
    ]
   },
   {
-   "head": "IV. 1. Zadok",
+   "head": "I · IV. 1. Zadok",
    "items": [
     {
      "ref": "7:1",
@@ -71,7 +71,7 @@
    ]
   },
   {
-   "head": "IV. 2. Eleazar b. Zadok",
+   "head": "I · IV. 2. Eleazar b. Zadok",
    "items": [
     {
      "ref": "8:1",
@@ -80,7 +80,7 @@
    ]
   },
   {
-   "head": "IV. 3. Chanina, der Vorsteher der Priesterschaft",
+   "head": "I · IV. 3. Chanina, der Vorsteher der Priesterschaft",
    "items": [
     {
      "ref": "9:1",
@@ -89,7 +89,7 @@
    ]
   },
   {
-   "head": "IV. 4. Nechunja b. Hakkana",
+   "head": "I · IV. 4. Nechunja b. Hakkana",
    "items": [
     {
      "ref": "10:1",
@@ -98,7 +98,7 @@
    ]
   },
   {
-   "head": "IV. 5. Nachum aus Gimzô",
+   "head": "I · IV. 5. Nachum aus Gimzô",
    "items": [
     {
      "ref": "11:1",
@@ -107,7 +107,7 @@
    ]
   },
   {
-   "head": "IV. 6. Ben Paturi",
+   "head": "I · IV. 6. Ben Paturi",
    "items": [
     {
      "ref": "12:1",
@@ -116,7 +116,7 @@
    ]
   },
   {
-   "head": "IV. 7. Eliezer b. Jakob",
+   "head": "I · IV. 7. Eliezer b. Jakob",
    "items": [
     {
      "ref": "13:1",
@@ -125,7 +125,7 @@
    ]
   },
   {
-   "head": "IV. 8. Jôsê Hakkôhen",
+   "head": "I · IV. 8. Jôsê Hakkôhen",
    "items": [
     {
      "ref": "14:1",
@@ -134,7 +134,7 @@
    ]
   },
   {
-   "head": "IV. 9. Eleazar b. Arach",
+   "head": "I · IV. 9. Eleazar b. Arach",
    "items": [
     {
      "ref": "15:1",
@@ -143,7 +143,7 @@
    ]
   },
   {
-   "head": "V. Gamliel II",
+   "head": "I · V. Gamliel II",
    "items": [
     {
      "ref": "16:1",
@@ -152,7 +152,7 @@
    ]
   },
   {
-   "head": "VI. Eliezer b. Hyrkanos",
+   "head": "I · VI. Eliezer b. Hyrkanos",
    "items": [
     {
      "ref": "17:1",
@@ -197,7 +197,7 @@
    ]
   },
   {
-   "head": "VII. Eliezer b. Hyrkanos und Josua b. Chananja",
+   "head": "I · VII. Eliezer b. Hyrkanos und Josua b. Chananja",
    "items": [
     {
      "ref": "18:1",
@@ -226,7 +226,7 @@
    ]
   },
   {
-   "head": "VIII. Josua b. Chananja",
+   "head": "I · VIII. Josua b. Chananja",
    "items": [
     {
      "ref": "19:1",
@@ -251,7 +251,7 @@
    ]
   },
   {
-   "head": "IX. Eleazar aus Modiim",
+   "head": "I · IX. Eleazar aus Modiim",
    "items": [
     {
      "ref": "20:1",
@@ -268,7 +268,7 @@
    ]
   },
   {
-   "head": "X. Eleazar b. Azarja",
+   "head": "I · X. Eleazar b. Azarja",
    "items": [
     {
      "ref": "21:1",
@@ -277,7 +277,7 @@
    ]
   },
   {
-   "head": "XI. Ismael b. Elischa",
+   "head": "I · XI. Ismael b. Elischa",
    "items": [
     {
      "ref": "22:1",
@@ -310,7 +310,7 @@
    ]
   },
   {
-   "head": "XII. Akiba b. Joseph",
+   "head": "I · XII. Akiba b. Joseph",
    "items": [
     {
      "ref": "23:1",
@@ -351,7 +351,7 @@
    ]
   },
   {
-   "head": "XIII. Die Zeitgenossen und älteren Schüler Akiba’s",
+   "head": "I · XIII. Die Zeitgenossen und älteren Schüler Akiba’s",
    "items": [
     {
      "ref": "24:1",
@@ -360,7 +360,7 @@
    ]
   },
   {
-   "head": "XIII. 1. Tarphon",
+   "head": "I · XIII. 1. Tarphon",
    "items": [
     {
      "ref": "25:1",
@@ -369,7 +369,7 @@
    ]
   },
   {
-   "head": "XIII. 2. Jose, der Galiläer",
+   "head": "I · XIII. 2. Jose, der Galiläer",
    "items": [
     {
      "ref": "26:1",
@@ -378,7 +378,7 @@
    ]
   },
   {
-   "head": "XIII. 3. Jochanan b. Nuri",
+   "head": "I · XIII. 3. Jochanan b. Nuri",
    "items": [
     {
      "ref": "27:1",
@@ -387,7 +387,7 @@
    ]
   },
   {
-   "head": "XIII. 4. Eleazar Chisma",
+   "head": "I · XIII. 4. Eleazar Chisma",
    "items": [
     {
      "ref": "28:1",
@@ -396,7 +396,7 @@
    ]
   },
   {
-   "head": "XIII. 5. Samuel der Kleine",
+   "head": "I · XIII. 5. Samuel der Kleine",
    "items": [
     {
      "ref": "29:1",
@@ -405,7 +405,7 @@
    ]
   },
   {
-   "head": "XIII. 6. Chanina b. Antigonos",
+   "head": "I · XIII. 6. Chanina b. Antigonos",
    "items": [
     {
      "ref": "30:1",
@@ -414,7 +414,7 @@
    ]
   },
   {
-   "head": "XIII. 7. Jehuda b. Bathyra",
+   "head": "I · XIII. 7. Jehuda b. Bathyra",
    "items": [
     {
      "ref": "31:1",
@@ -423,7 +423,7 @@
    ]
   },
   {
-   "head": "XIII. 8. Matthia b. Charasch",
+   "head": "I · XIII. 8. Matthia b. Charasch",
    "items": [
     {
      "ref": "32:1",
@@ -432,7 +432,7 @@
    ]
   },
   {
-   "head": "XIII. 9. Chananja, der Neffe Josua's",
+   "head": "I · XIII. 9. Chananja, der Neffe Josua's",
    "items": [
     {
      "ref": "33:1",
@@ -441,7 +441,7 @@
    ]
   },
   {
-   "head": "XIII. 10. Jose, der Sohn der Damascenerin",
+   "head": "I · XIII. 10. Jose, der Sohn der Damascenerin",
    "items": [
     {
      "ref": "34:1",
@@ -450,7 +450,7 @@
    ]
   },
   {
-   "head": "XIII. 11. Chanina b. Teradjon",
+   "head": "I · XIII. 11. Chanina b. Teradjon",
    "items": [
     {
      "ref": "35:1",
@@ -459,7 +459,7 @@
    ]
   },
   {
-   "head": "XIII. 12. Jose b. Kisma",
+   "head": "I · XIII. 12. Jose b. Kisma",
    "items": [
     {
      "ref": "36:1",
@@ -468,7 +468,7 @@
    ]
   },
   {
-   "head": "XIII. 13. Eleazar b. Parta",
+   "head": "I · XIII. 13. Eleazar b. Parta",
    "items": [
     {
      "ref": "37:1",
@@ -477,7 +477,7 @@
    ]
   },
   {
-   "head": "XIII. 14. Jehuda b. Baba",
+   "head": "I · XIII. 14. Jehuda b. Baba",
    "items": [
     {
      "ref": "38:1",
@@ -486,7 +486,7 @@
    ]
   },
   {
-   "head": "XIII. 15. Simon b. Azzai",
+   "head": "I · XIII. 15. Simon b. Azzai",
    "items": [
     {
      "ref": "39:1",
@@ -495,7 +495,7 @@
    ]
   },
   {
-   "head": "XIII. 16. Simon ben Zôma",
+   "head": "I · XIII. 16. Simon ben Zôma",
    "items": [
     {
      "ref": "40:1",
@@ -504,7 +504,7 @@
    ]
   },
   {
-   "head": "XIII. 17. Elischa ben Abuja",
+   "head": "I · XIII. 17. Elischa ben Abuja",
    "items": [
     {
      "ref": "41:1",
@@ -513,7 +513,7 @@
    ]
   },
   {
-   "head": "XIII. 18. Chananja b. Chakhinai",
+   "head": "I · XIII. 18. Chananja b. Chakhinai",
    "items": [
     {
      "ref": "42:1",
@@ -522,7 +522,7 @@
    ]
   },
   {
-   "head": "XIII. 19. Chanina (Chananja) b. Gamliel",
+   "head": "I · XIII. 19. Chanina (Chananja) b. Gamliel",
    "items": [
     {
      "ref": "43:1",
@@ -531,7 +531,7 @@
    ]
   },
   {
-   "head": "XIII. 20. Chananja b. Jehuda",
+   "head": "I · XIII. 20. Chananja b. Jehuda",
    "items": [
     {
      "ref": "44:1",
@@ -540,7 +540,7 @@
    ]
   },
   {
-   "head": "XIII. 21. Eleazar b. Jehuda aus Barthôtha",
+   "head": "I · XIII. 21. Eleazar b. Jehuda aus Barthôtha",
    "items": [
     {
      "ref": "45:1",
@@ -549,7 +549,7 @@
    ]
   },
   {
-   "head": "XIII. 22. Levitas aus Jabne",
+   "head": "I · XIII. 22. Levitas aus Jabne",
    "items": [
     {
      "ref": "46:1",
@@ -558,7 +558,7 @@
    ]
   },
   {
-   "head": "XIII. 23. Simon aus Teman",
+   "head": "I · XIII. 23. Simon aus Teman",
    "items": [
     {
      "ref": "47:1",
@@ -567,7 +567,7 @@
    ]
   },
   {
-   "head": "XIII. 24. Simon aus Schikmona",
+   "head": "I · XIII. 24. Simon aus Schikmona",
    "items": [
     {
      "ref": "48:1",
@@ -576,7 +576,7 @@
    ]
   },
   {
-   "head": "XIII. 25. Chidka",
+   "head": "I · XIII. 25. Chidka",
    "items": [
     {
      "ref": "49:1",
@@ -585,7 +585,7 @@
    ]
   },
   {
-   "head": "XIII. 26. Simon b. Tarphon",
+   "head": "I · XIII. 26. Simon b. Tarphon",
    "items": [
     {
      "ref": "50:1",
@@ -594,7 +594,7 @@
    ]
   },
   {
-   "head": "XIII. 27. Jochanan b. Beroka",
+   "head": "I · XIII. 27. Jochanan b. Beroka",
    "items": [
     {
      "ref": "51:1",
@@ -603,7 +603,7 @@
    ]
   },
   {
-   "head": "Anhang I. Der Ursprung des Wortes Haggada (Agada)",
+   "head": "I · Anhang I. Der Ursprung des Wortes Haggada (Agada)",
    "items": [
     {
      "ref": "52:1",
@@ -612,7 +612,7 @@
    ]
   },
   {
-   "head": "Anhang II. Die Agada als einer der drei Zweige der alten jüdischen Traditionswissenschaft",
+   "head": "I · Anhang II. Die Agada als einer der drei Zweige der alten jüdischen Traditionswissenschaft",
    "items": [
     {
      "ref": "53:1",
@@ -621,7 +621,7 @@
    ]
   },
   {
-   "head": "Berichtigungen und Nachträge",
+   "head": "I · Berichtigungen und Nachträge",
    "items": [
     {
      "ref": "54:1",
@@ -630,7 +630,7 @@
    ]
   },
   {
-   "head": "Register",
+   "head": "I · Register",
    "items": [
     {
      "ref": "55:1",
@@ -643,6 +643,938 @@
     {
      "ref": "55:151",
      "text": "B. Amoräer (S. 495)"
+    }
+   ]
+  },
+  {
+   "head": "II · Inhalt",
+   "items": [
+    {
+     "ref": "56:1",
+     "text": "Inhalt (II, S. V)"
+    }
+   ]
+  },
+  {
+   "head": "II · Vorwort",
+   "items": [
+    {
+     "ref": "57:1",
+     "text": "Vorwort (II, S. VII)"
+    }
+   ]
+  },
+  {
+   "head": "II · I. Meir",
+   "items": [
+    {
+     "ref": "58:1",
+     "text": "I. Meir (II, S. 1)"
+    },
+    {
+     "ref": "58:8",
+     "text": "1. Sentenzen und Sprüche (II, S. 11)"
+    },
+    {
+     "ref": "58:13",
+     "text": "2. Das Studium der Lehre. — Das Gebet. — Die Gebote (II, S. 19)"
+    },
+    {
+     "ref": "58:17",
+     "text": "3. Israel. Heidenthum. — Polemisches (II, S. 26)"
+    },
+    {
+     "ref": "58:24",
+     "text": "4. Exegetisches (II, S. 36)"
+    },
+    {
+     "ref": "58:30",
+     "text": "5. Zu den biblischen Erzählungen und Personen (II, S. 49)"
+    },
+    {
+     "ref": "58:32",
+     "text": "6. Homiletisches. — Gleichnisse (II, S. 53)"
+    },
+    {
+     "ref": "58:36",
+     "text": "7. Zur Religionsphilosophie. — Eschatologisches (II, S. 60)"
+    }
+   ]
+  },
+  {
+   "head": "II · II. Simon b. Jochai",
+   "items": [
+    {
+     "ref": "59:1",
+     "text": "II. Simon b. Jochai (II, S. 70)"
+    },
+    {
+     "ref": "59:9",
+     "text": "1. Sentenzen und Sprüche (II, S. 80)"
+    },
+    {
+     "ref": "59:16",
+     "text": "2. Das Studium der Lehre. — Die Gebote. — Das Gebet (II, S. 87)"
+    },
+    {
+     "ref": "59:24",
+     "text": "3. Israel (II, S. 98)"
+    },
+    {
+     "ref": "59:30",
+     "text": "4. Exegetische Normen. — Exegetisches (II, S. 103)"
+    },
+    {
+     "ref": "59:43",
+     "text": "5. Zu den biblischen Personen und Erzählungen (II, S. 115)"
+    },
+    {
+     "ref": "59:51",
+     "text": "6. Homiletisches (II, S. 126)"
+    },
+    {
+     "ref": "59:56",
+     "text": "7. Gleichnisse (II, S. 134)"
+    },
+    {
+     "ref": "59:61",
+     "text": "8. Religionsphilosophisches. — Messianisches. — Eschatologisches (II, S. 143)"
+    },
+    {
+     "ref": "59:64",
+     "text": "9. Pseudepigraphisches (II, S. 146)"
+    }
+   ]
+  },
+  {
+   "head": "II · III. Jose b. Chalaftha",
+   "items": [
+    {
+     "ref": "60:1",
+     "text": "III. Jose b. Chalaftha (II, S. 150)"
+    },
+    {
+     "ref": "60:6",
+     "text": "1. Sentenzen und Sprüche (II, S. 156)"
+    },
+    {
+     "ref": "60:9",
+     "text": "2. Das Studium der Lehre. — Das Gebet. — Die Gebote (II, S. 160)"
+    },
+    {
+     "ref": "60:12",
+     "text": "3. Israel (II, S. 162)"
+    },
+    {
+     "ref": "60:17",
+     "text": "4. Religionsgespräche (II, S. 165)"
+    },
+    {
+     "ref": "60:36",
+     "text": "5. Exegetisches. — Chronologisches (II, S. 171)"
+    },
+    {
+     "ref": "60:40",
+     "text": "6. Zu den biblischen Personen und Erzählungen (II, S. 178)"
+    },
+    {
+     "ref": "60:42",
+     "text": "7. Homiletisches (II, S. 182)"
+    },
+    {
+     "ref": "60:46",
+     "text": "8. Religionsphilosophisches. — Eschatologisches (II, S. 185)"
+    },
+    {
+     "ref": "60:54",
+     "text": "9. Pseudepigraphisches (II, S. 189)"
+    }
+   ]
+  },
+  {
+   "head": "II · IV. Jehuda b. Ilai",
+   "items": [
+    {
+     "ref": "61:1",
+     "text": "IV. Jehuda b. Ilai (II, S. 191)"
+    },
+    {
+     "ref": "61:3",
+     "text": "1. Sentenzen. — Studium der Lehre. — Gebet. — Gebote (II, S. 196)"
+    },
+    {
+     "ref": "61:8",
+     "text": "2. Israel (II, S. 201)"
+    },
+    {
+     "ref": "61:13",
+     "text": "3. Exegetisches (II, S. 204)"
+    },
+    {
+     "ref": "61:21",
+     "text": "4. Zu den biblischen Personen und Erzählungen (II, S. 212)"
+    },
+    {
+     "ref": "61:23",
+     "text": "5. Homiletisches (II, S. 217)"
+    },
+    {
+     "ref": "61:26",
+     "text": "6. Religionsphilosophisches. Eschatologisches (II, S. 220)"
+    },
+    {
+     "ref": "61:30",
+     "text": "7. Pseudepigraphisches (II, S. 224)"
+    }
+   ]
+  },
+  {
+   "head": "II · V. Jehuda und Nechemja",
+   "items": [
+    {
+     "ref": "62:1",
+     "text": "V. Jehuda und Nechemja (II, S. 225)"
+    },
+    {
+     "ref": "62:4",
+     "text": "1. Nechemja (II, S. 228)"
+    },
+    {
+     "ref": "62:15",
+     "text": "2. Dialoge zwischen Jehuda und Nechemja (II, S. 237)"
+    },
+    {
+     "ref": "62:18",
+     "text": "3. Exegetisches und Homiletisches (II, S. 244)"
+    },
+    {
+     "ref": "62:38",
+     "text": "4. Zu den biblischen Personen und Erzählungen (II, S. 268)"
+    }
+   ]
+  },
+  {
+   "head": "II · VI. Eleazar b. Schammua",
+   "items": [
+    {
+     "ref": "63:1",
+     "text": "VI. Eleazar b. Schammua (II, S. 275)"
+    }
+   ]
+  },
+  {
+   "head": "II · VII. Eleazar b. Jakob",
+   "items": [
+    {
+     "ref": "64:1",
+     "text": "VII. Eleazar b. Jakob (II, S. 283)"
+    }
+   ]
+  },
+  {
+   "head": "II · VIII. Eliezer, der Sohn Jose's des Galiläers",
+   "items": [
+    {
+     "ref": "65:1",
+     "text": "VIII. Eliezer, der Sohn Jose's des Galiläers (II, S. 292)"
+    }
+   ]
+  },
+  {
+   "head": "II · IX. Josua b. Karcha",
+   "items": [
+    {
+     "ref": "66:1",
+     "text": "IX. Josua b. Karcha (II, S. 308)"
+    }
+   ]
+  },
+  {
+   "head": "II · X. Simon b. Gamliel II",
+   "items": [
+    {
+     "ref": "67:1",
+     "text": "X. Simon b. Gamliel II (II, S. 322)"
+    }
+   ]
+  },
+  {
+   "head": "II · XI. Aus der Schule Ismaels",
+   "items": [
+    {
+     "ref": "68:1",
+     "text": "XI. Aus der Schule Ismaels (II, S. 335)"
+    }
+   ]
+  },
+  {
+   "head": "II · XII. Josia und Jonathan",
+   "items": [
+    {
+     "ref": "69:1",
+     "text": "XII. Josia und Jonathan (II, S. 351)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. Andere Tannaiten der ersten nachhadrianischen Epoche",
+   "items": [
+    {
+     "ref": "70:1",
+     "text": "XIII. Andere Tannaiten der ersten nachhadrianischen Epoche (II, S. 365)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 1. Jochanan der Sandalar",
+   "items": [
+    {
+     "ref": "71:1",
+     "text": "XIII. 1. Jochanan der Sandalar (II, S. 365)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 2. Abba Saul",
+   "items": [
+    {
+     "ref": "72:1",
+     "text": "XIII. 2. Abba Saul (II, S. 366)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 3. Ismael, der Sohn Jochanan b. Beroka's",
+   "items": [
+    {
+     "ref": "73:1",
+     "text": "XIII. 3. Ismael, der Sohn Jochanan b. Beroka's (II, S. 369)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 4. Chananja b. Akabja",
+   "items": [
+    {
+     "ref": "74:1",
+     "text": "XIII. 4. Chananja b. Akabja (II, S. 370)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 5. Issi b. Akabja",
+   "items": [
+    {
+     "ref": "75:1",
+     "text": "XIII. 5. Issi b. Akabja (II, S. 371)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 6. Issi b. Jehuda",
+   "items": [
+    {
+     "ref": "76:1",
+     "text": "XIII. 6. Issi b. Jehuda (II, S. 373)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 7. Chananja b. Akaschja",
+   "items": [
+    {
+     "ref": "77:1",
+     "text": "XIII. 7. Chananja b. Akaschja (II, S. 376)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 8. Nehorai",
+   "items": [
+    {
+     "ref": "78:1",
+     "text": "XIII. 8. Nehorai (II, S. 377)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 9. Reuben b. Aristobulos",
+   "items": [
+    {
+     "ref": "79:1",
+     "text": "XIII. 9. Reuben b. Aristobulos (II, S. 383)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 10. Jannai",
+   "items": [
+    {
+     "ref": "80:1",
+     "text": "XIII. 10. Jannai (II, S. 385)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 11. Dosithai b. Jannai",
+   "items": [
+    {
+     "ref": "81:1",
+     "text": "XIII. 11. Dosithai b. Jannai (II, S. 385)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 12. Abba Jose b. Dosithai",
+   "items": [
+    {
+     "ref": "82:1",
+     "text": "XIII. 12. Abba Jose b. Dosithai (II, S. 388)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 13. Dosa",
+   "items": [
+    {
+     "ref": "83:1",
+     "text": "XIII. 13. Dosa (II, S. 389)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 14. Dosithai b. Jehuda",
+   "items": [
+    {
+     "ref": "84:1",
+     "text": "XIII. 14. Dosithai b. Jehuda (II, S. 390)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 15. Simon b. Jehuda aus Kefar Ikos",
+   "items": [
+    {
+     "ref": "85:1",
+     "text": "XIII. 15. Simon b. Jehuda aus Kefar Ikos (II, S. 392)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 16. Achai b. Josia",
+   "items": [
+    {
+     "ref": "86:1",
+     "text": "XIII. 16. Achai b. Josia (II, S. 393)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 17. Jakob",
+   "items": [
+    {
+     "ref": "87:1",
+     "text": "XIII. 17. Jakob (II, S. 395)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 18. Symmachos b. Josef",
+   "items": [
+    {
+     "ref": "88:1",
+     "text": "XIII. 18. Symmachos b. Josef (II, S. 397)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIII. 19. Jizchak",
+   "items": [
+    {
+     "ref": "89:1",
+     "text": "XIII. 19. Jizchak (II, S. 397)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIV. Die Söhne der Schüler Akiba's",
+   "items": [
+    {
+     "ref": "90:1",
+     "text": "XIV. Die Söhne der Schüler Akiba's (II, S. 400)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIV. 1. Eleazar b. Simon",
+   "items": [
+    {
+     "ref": "91:1",
+     "text": "XIV. 1. Eleazar b. Simon (II, S. 400)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIV. 2. Ismael b. Jose",
+   "items": [
+    {
+     "ref": "92:1",
+     "text": "XIV. 2. Ismael b. Jose (II, S. 407)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIV. 3. Eleazar b. Jose",
+   "items": [
+    {
+     "ref": "93:1",
+     "text": "XIV. 3. Eleazar b. Jose (II, S. 412)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIV. 4. Menachem b. Jose",
+   "items": [
+    {
+     "ref": "94:1",
+     "text": "XIV. 4. Menachem b. Jose (II, S. 415)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIV. 5. Eyrydemos b. Jose",
+   "items": [
+    {
+     "ref": "95:1",
+     "text": "XIV. 5. Eyrydemos b. Jose (II, S. 416)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIV. 6. Jose b. Jehuda",
+   "items": [
+    {
+     "ref": "96:1",
+     "text": "XIV. 6. Jose b. Jehuda (II, S. 417)"
+    }
+   ]
+  },
+  {
+   "head": "II · XV. Simon b. Eleazar",
+   "items": [
+    {
+     "ref": "97:1",
+     "text": "XV. Simon b. Eleazar (II, S. 422)"
+    }
+   ]
+  },
+  {
+   "head": "II · XVI. Nathan",
+   "items": [
+    {
+     "ref": "98:1",
+     "text": "XVI. Nathan (II, S. 437)"
+    }
+   ]
+  },
+  {
+   "head": "II · XVII. Jehuda I., der Patriarch",
+   "items": [
+    {
+     "ref": "99:1",
+     "text": "XVII. Jehuda I., der Patriarch (II, S. 454)"
+    },
+    {
+     "ref": "99:6",
+     "text": "1. Sentenzen. Gebete. Gelegentliche Anwendung von Bibelstellen (II, S. 459)"
+    },
+    {
+     "ref": "99:12",
+     "text": "2. Das Studium der Lehre. Die Gebote (II, S. 468)"
+    },
+    {
+     "ref": "99:15",
+     "text": "3. Israel (II, S. 471)"
+    },
+    {
+     "ref": "99:18",
+     "text": "4. Exegetisches (II, S. 473)"
+    },
+    {
+     "ref": "99:26",
+     "text": "5. Zu den biblischen Personen und Erzählungen (II, S. 483)"
+    },
+    {
+     "ref": "99:28",
+     "text": "6. Pseudepigraphisches (II, S. 485)"
+    }
+   ]
+  },
+  {
+   "head": "II · XVIII. Die Zeitgenossen Jehuda’s I",
+   "items": [
+    {
+     "ref": "100:1",
+     "text": "XVIII. Die Zeitgenossen Jehuda’s I (II, S. 487)"
+    }
+   ]
+  },
+  {
+   "head": "II · XVIII. 1. Simon b. Jose b. Lakonia",
+   "items": [
+    {
+     "ref": "101:1",
+     "text": "XVIII. 1. Simon b. Jose b. Lakonia (II, S. 488)"
+    }
+   ]
+  },
+  {
+   "head": "II · XVIII. 2. Simon b. Menaßja",
+   "items": [
+    {
+     "ref": "102:1",
+     "text": "XVIII. 2. Simon b. Menaßja (II, S. 489)"
+    }
+   ]
+  },
+  {
+   "head": "II · XVIII. 3. Jehuda b. Lakisch",
+   "items": [
+    {
+     "ref": "103:1",
+     "text": "XVIII. 3. Jehuda b. Lakisch (II, S. 494)"
+    }
+   ]
+  },
+  {
+   "head": "II · XVIII. 4. Pinchas b. Jair",
+   "items": [
+    {
+     "ref": "104:1",
+     "text": "XVIII. 4. Pinchas b. Jair (II, S. 495)"
+    }
+   ]
+  },
+  {
+   "head": "II · XVIII. 5. Eleazar Hakkappar",
+   "items": [
+    {
+     "ref": "105:1",
+     "text": "XVIII. 5. Eleazar Hakkappar (II, S. 500)"
+    }
+   ]
+  },
+  {
+   "head": "II · XVIII. 6. Bar Kappara",
+   "items": [
+    {
+     "ref": "106:1",
+     "text": "XVIII. 6. Bar Kappara (II, S. 503)"
+    }
+   ]
+  },
+  {
+   "head": "II · XVIII. 7. Chija",
+   "items": [
+    {
+     "ref": "107:1",
+     "text": "XVIII. 7. Chija (II, S. 520)"
+    }
+   ]
+  },
+  {
+   "head": "II · XVIII. 8. Simon b. Chalaftha",
+   "items": [
+    {
+     "ref": "108:1",
+     "text": "XVIII. 8. Simon b. Chalaftha (II, S. 530)"
+    }
+   ]
+  },
+  {
+   "head": "II · XVIII. 9. Levi b. Sisi",
+   "items": [
+    {
+     "ref": "109:1",
+     "text": "XVIII. 9. Levi b. Sisi (II, S. 536)"
+    }
+   ]
+  },
+  {
+   "head": "II · XVIII. 10. Benaja (oder Bannaja, Bannaa)",
+   "items": [
+    {
+     "ref": "110:1",
+     "text": "XVIII. 10. Benaja (oder Bannaja, Bannaa) (II, S. 539)"
+    }
+   ]
+  },
+  {
+   "head": "II · XVIII. 11. Simai",
+   "items": [
+    {
+     "ref": "111:1",
+     "text": "XVIII. 11. Simai (II, S. 543)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. Tannaiten verschiedener und unbestimmter Zeit",
+   "items": [
+    {
+     "ref": "112:1",
+     "text": "XIX. Tannaiten verschiedener und unbestimmter Zeit (II, S. 547)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 1. Abba Benjamin",
+   "items": [
+    {
+     "ref": "113:1",
+     "text": "XIX. 1. Abba Benjamin (II, S. 547)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 2. Abba Doresch",
+   "items": [
+    {
+     "ref": "114:1",
+     "text": "XIX. 2. Abba Doresch (II, S. 547)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 3. Abba Jose aus Machôz",
+   "items": [
+    {
+     "ref": "115:1",
+     "text": "XIX. 3. Abba Jose aus Machôz (II, S. 548)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 4. Abba Kohen aus Bardala",
+   "items": [
+    {
+     "ref": "116:1",
+     "text": "XIX. 4. Abba Kohen aus Bardala (II, S. 548)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 5. Abschalom der Alte",
+   "items": [
+    {
+     "ref": "117:1",
+     "text": "XIX. 5. Abschalom der Alte (II, S. 550)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 6. Acha",
+   "items": [
+    {
+     "ref": "118:1",
+     "text": "XIX. 6. Acha (II, S. 550)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 7. Antigonos",
+   "items": [
+    {
+     "ref": "119:1",
+     "text": "XIX. 7. Antigonos (II, S. 551)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 8. Chalaftha aus Kefar Chananja",
+   "items": [
+    {
+     "ref": "120:1",
+     "text": "XIX. 8. Chalaftha aus Kefar Chananja (II, S. 551)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 9. Chananja aus Tibeim",
+   "items": [
+    {
+     "ref": "121:1",
+     "text": "XIX. 9. Chananja aus Tibeim (II, S. 552)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 10. Chanina b. Idi",
+   "items": [
+    {
+     "ref": "122:1",
+     "text": "XIX. 10. Chanina b. Idi (II, S. 553)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 11. Eleazar b. Achwai",
+   "items": [
+    {
+     "ref": "123:1",
+     "text": "XIX. 11. Eleazar b. Achwai (II, S. 553)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 12. Eliezer b. Thaddai",
+   "items": [
+    {
+     "ref": "124:1",
+     "text": "XIX. 12. Eliezer b. Thaddai (II, S. 553)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 13. Gamliel III",
+   "items": [
+    {
+     "ref": "125:1",
+     "text": "XIX. 13. Gamliel III (II, S. 554)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 14. Jakob aus Kefar Chittaja",
+   "items": [
+    {
+     "ref": "126:1",
+     "text": "XIX. 14. Jakob aus Kefar Chittaja (II, S. 555)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 15. Jehuda b. Chananja",
+   "items": [
+    {
+     "ref": "127:1",
+     "text": "XIX. 15. Jehuda b. Chananja (II, S. 555)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 16. Jehuda b. Tema",
+   "items": [
+    {
+     "ref": "128:1",
+     "text": "XIX. 16. Jehuda b. Tema (II, S. 556)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 17. Jochanan b. Tortha",
+   "items": [
+    {
+     "ref": "129:1",
+     "text": "XIX. 17. Jochanan b. Tortha (II, S. 557)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 18. Jose b. Assi",
+   "items": [
+    {
+     "ref": "130:1",
+     "text": "XIX. 18. Jose b. Assi (II, S. 558)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 19. Jose b. Chanina",
+   "items": [
+    {
+     "ref": "131:1",
+     "text": "XIX. 19. Jose b. Chanina (II, S. 558)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 20. Jose b. Eleazar",
+   "items": [
+    {
+     "ref": "132:1",
+     "text": "XIX. 20. Jose b. Eleazar (II, S. 559)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 21. Jose b. Elischa",
+   "items": [
+    {
+     "ref": "133:1",
+     "text": "XIX. 21. Jose b. Elischa (II, S. 559)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 22. Menachem aus Gallaja",
+   "items": [
+    {
+     "ref": "134:1",
+     "text": "XIX. 22. Menachem aus Gallaja (II, S. 559)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 23. Simon aus Kitron",
+   "items": [
+    {
+     "ref": "135:1",
+     "text": "XIX. 23. Simon aus Kitron (II, S. 560)"
+    }
+   ]
+  },
+  {
+   "head": "II · XIX. 24. Theodosius (Theudas?) aus Rom",
+   "items": [
+    {
+     "ref": "136:1",
+     "text": "XIX. 24. Theodosius (Theudas?) aus Rom (II, S. 560)"
+    }
+   ]
+  },
+  {
+   "head": "II · Nachträgliches zum ersten Band",
+   "items": [
+    {
+     "ref": "137:1",
+     "text": "Nachträgliches zum ersten Band (II, S. 562)"
+    }
+   ]
+  },
+  {
+   "head": "II · Register",
+   "items": [
+    {
+     "ref": "138:1",
+     "text": "Register (II, S. 565)"
+    },
+    {
+     "ref": "138:2",
+     "text": "A. Tannaiten (II, S. 565)"
+    },
+    {
+     "ref": "138:170",
+     "text": "B. Amoräer (II, S. 569)"
+    }
+   ]
+  },
+  {
+   "head": "II · Sachregister zum I. und II. Bande",
+   "items": [
+    {
+     "ref": "139:1",
+     "text": "Sachregister zum I. und II. Bande (II, S. 572)"
     }
    ]
   }
