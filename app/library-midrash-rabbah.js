@@ -5,6 +5,9 @@ window.MidrashRabbah = (() => {
   const pending = new Map(), editions = new WeakMap();
   let popup;
   const gapNotes = {
+    bounded: 'Zuordnungsvorschlag zwischen zwei benachbarten Parallelbelegen. Beide Textfassungen stützen die Wortfolge.',
+    'unique-phrase': 'Zuordnungsvorschlag aus einer in beiden verglichenen Textabschnitten einmaligen Folge von fünf Wörtern.',
+    abbreviation: 'Zuordnungsvorschlag aus dem Kontext. Die Wortbestimmung bei Ma’agarim stützt die Auflösung der Abkürzung.',
     passage: 'Zuordnungsvorschlag aus parallelen Wortfolgen im Sefaria-Abschnitt und im Absatz bei Ma’agarim.',
     plural: 'Zuordnungsvorschlag: Die Pluralendungen ־ים und ־ין wechseln an dieser Stelle.',
     'final-letter': 'Zuordnungsvorschlag: Die Schreibweisen enden auf א und ה. Der Wörterbucheintrag bei Ma’agarim nennt die Sefaria-Form.',
@@ -27,7 +30,7 @@ window.MidrashRabbah = (() => {
     node.textContent = text;
     return node;
   }
-  function show(button, book, record) {
+  function show(button, book, record, example) {
     popup?.close();
     const dialog = el('dialog', '');
     popup = dialog;
@@ -36,13 +39,18 @@ window.MidrashRabbah = (() => {
     const heading = el('h2', button.textContent);
     heading.dir = 'rtl';
     dialog.append(heading);
-    if (record) {
-      const [, reading, passage, position, id] = record;
+    if (record || example) {
+      const [reading, passage, position, id] = record ? record.slice(1) : example;
       const [work, mm] = book.passages[passage];
       dialog.append(el('h3', 'Ma’agarim · ' + book.title));
       const list = el('ul', '');
       const [targetForm, analyses, sourceForm, rule] = book.readings[reading];
-      if (sourceForm) {
+      if (example) {
+        dialog.append(el('h3', 'Mögliche Grundform'),
+          el('p', 'Die Zuordnung an dieser Stelle ist offen. An ' + example[4] +
+            ' anderen Stellen dieses Werks hat dieselbe punktierte Sefaria-Wortform den folgenden Ma’agarim-Eintrag.'));
+      }
+      if (sourceForm && !example) {
         const form = el('bdi', sourceForm);
         form.dir = 'rtl';
         const line = el('p', 'Wortform bei Ma’agarim: ');
@@ -60,7 +68,7 @@ window.MidrashRabbah = (() => {
         item.dir = 'rtl';
         list.append(item);
       }
-      const link = el('a', 'Wortbeleg ' + id + ' in Ma’agarim öffnen');
+      const link = el('a', (example ? 'Vergleichsbeleg ' : 'Wortbeleg ') + id + ' in Ma’agarim öffnen');
       const url = new URL('https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx');
       url.search = new URLSearchParams({mishibbur: work, mm15: mm, mismilla: position});
       link.href = url.href;
@@ -71,7 +79,9 @@ window.MidrashRabbah = (() => {
       };
       const status = sourceForm ? 'Zuordnungsvorschlag aus dem Vergleich der Schreibweisen im Kontext.'
         : 'Maschinell anhand des Wortlauts und Kontexts zugeordnet.';
-      dialog.append(list, el('p', rule === 'pronoun' ? 'Parallelstelle maschinell anhand der Nachbarwörter vorgeschlagen.' : gapNotes[rule] || status), link);
+      dialog.append(list);
+      if (!example) dialog.append(el('p', rule === 'pronoun' ? 'Parallelstelle maschinell anhand der Nachbarwörter vorgeschlagen.' : gapNotes[rule] || status));
+      dialog.append(link);
     } else {
       dialog.append(el('p', 'Für dieses Wort ist die Zuordnung zu einem Ma’agarim-Lemma offen.'));
     }
@@ -122,13 +132,15 @@ window.MidrashRabbah = (() => {
         button.setAttribute('aria-haspopup', 'dialog');
         const record = evidence.get(i);
         button.title = record ? 'Ma’agarim-Wortbeleg' : 'Lemmazuordnung offen';
+        const example = !record && book.formExamples?.[word.normalize('NFD')];
+        if (example) button.title = 'Mögliche Grundform · Vergleichsbeleg';
         if (record && book.readings[record[1]][2]) {
           button.title = book.readings[record[1]][3] === 'pronoun' ? 'Ma’agarim-Lesart' : 'Ma’agarim-Zuordnungsvorschlag';
         }
         button.onclick = event => {
           if (String(window.getSelection()).trim()) return;
           event.stopPropagation();
-          show(button, book, record);
+          show(button, book, record, example);
         };
         range.deleteContents();
         range.insertNode(button);

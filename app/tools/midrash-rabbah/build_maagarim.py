@@ -209,12 +209,16 @@ def ordered_pairs(pairs):
         earlier = max(earlier, j)
 
 
+def publication_reference(analyses):
+    return all(not (word or '').strip() and (label or '').strip() == 'מראה המקום בפרסום'
+               and str(code) == '0' for word, label, code in analyses)
+
+
 def passage_matches(local, source, source_keys, aligned):
     """Compare short passages bracketed by evidence in the same section of each edition."""
     # A publication reference with no surface is not a word in the witness.
     positions = [j for j, (_, _, _, analyses) in enumerate(source)
-                 if not all(not (word or '').strip() and (label or '').strip() == 'מראה המקום בפרסום'
-                            and str(code) == '0' for word, label, code in analyses)]
+                 if not publication_reference(analyses)]
     words = [row[3] for row in local]
     surfaces = [source_keys[j] for j in positions]
     a = [spelling_key(w) for w in words]
@@ -292,6 +296,113 @@ def passage_matches(local, source, source_keys, aligned):
     return {i: j for i, j in combined if i not in aligned}
 
 
+# Single-word manuscript abbreviations with the Academy's matching grammatical
+# analysis. Composite abbreviations (e.g. אמר רבי) have no single target here.
+def expanded_form(form, analyses):
+    if len(analyses) == 1:
+        _, label, code = analyses[0]
+        if str(code) == '1921':
+            if form in {"אמ'", "א'"} and '[קל, עבר]' in label:
+                return 'אמר'
+            if form in {"אומ'", "או'"} and '[קל, בינוני]' in label:
+                return 'אומר'
+        if str(code) == '1923' and form in {"שנ'", "שנא'", "שנאמ'"} and '[נפעל, עבר]' in label:
+            return 'שנאמר'
+    return form
+
+
+def independent_phrases(local, source, keys, aligned):
+    """Locate unique phrases without assuming a shared order of paragraphs."""
+    words = [row[3] for row in local]
+    expanded = [expanded_form(form, row[3]) for form, row in zip(keys, source)]
+    reverse = {j: i for i, j in aligned.items()}
+    choices = defaultdict(set)
+    size = 5
+    right = unique_windows(expanded, size)
+    for phrase, i in unique_windows(words, size).items():
+        j = right.get(phrase, -1)
+        if i < 0 or j < 0 or len(set(phrase)) < 3:
+            continue
+        if local[i][0] != local[i + size - 1][0] or source[j][0] != source[j + size - 1][0]:
+            continue
+        if sum(words[i + n] == keys[j + n] for n in range(size)) < 3:
+            continue
+        if any(aligned.get(i + n, j + n) != j + n or reverse.get(j + n, i + n) != i + n for n in range(size)):
+            continue
+        for n in range(size):
+            if i + n not in aligned:
+                choices[i + n].add(j + n)
+
+    for i, j in aligned.items():
+        if (aligned.get(i + 2) == j + 2 and i + 1 not in aligned and j + 1 not in reverse
+                and local[i][0] == local[i + 2][0] and source[j][0] == source[j + 2][0]
+                and keys[j + 1] != expanded[j + 1] == words[i + 1]):
+            choices[i + 1].add(j + 1)
+
+    owners = Counter(j for hits in choices.values() for j in hits)
+    for i, hits in sorted(choices.items()):
+        if len(hits) == 1:
+            j, = hits
+            if owners[j] == 1:
+                yield i, j, 'abbreviation' if expanded[j] != keys[j] else 'unique-phrase'
+
+
+def nearby_matches(local, source, keys, aligned):
+    """Fill short gaps between consecutive positions in both witnesses, across paragraph breaks."""
+    back = sorted(aligned.values())
+    ranked = {j: n for n, j in enumerate(back)}
+    anchors = sorted(aligned.items())
+    for (i, j), (x, y) in zip(anchors, anchors[1:]):
+        if not (1 < x - i <= 50 and 1 < y - j <= 50) or ranked[y] != ranked[j] + 1:
+            continue
+        if local[i][2] != local[x][2]:
+            continue
+        if local[i][0] != local[x][0] and source[j][0] != source[y][0] and max(y - j, x - i) > 15:
+            continue
+        positions = [t for t in range(j + 1, y) if not publication_reference(source[t][3])]
+        forms = [expanded_form(keys[t], source[t][3]) for t in positions]
+        words = [row[3] for row in local[i + 1:x]]
+        if not forms or not all(forms):
+            continue
+        pairs = forced_pairs([spelling_key(w) for w in words], [spelling_key(w) for w in forms])
+        supported = {(u, v) for u, v in pairs if same_spelling_or_variant(words[u], forms[v])}
+        if 2 * len(supported) < max(len(words), len(forms)):
+            continue
+        for u, v in sorted(supported):
+            if ((u - 1, v - 1) in supported or (u + 1, v + 1) in supported
+                    or u == v == 0 or (u + 1, v + 1) == (len(words), len(forms))):
+                t = positions[v]
+                yield i + 1 + u, t, 'abbreviation' if forms[v] != keys[t] else 'bounded'
+
+
+def form_examples(book, target):
+    """Other occurrences of the same pointed Sefaria form in this individual work."""
+    pointed = {(address, n): unicodedata.normalize('NFD', form) for address, n, _, _, form in target}
+    labels = defaultdict(set)
+    donors = defaultdict(list)
+    covered = set()
+    for address, (_, _, rows) in book['units'].items():
+        for n, reading, passage, pos, wid in rows:
+            location = (address, n)
+            covered.add(location)
+            form = pointed[location]
+            entry = book['readings'][reading]
+            if entry[-1] == 'pronoun':
+                continue
+            labels[form].add(entry[1])
+            if len(entry[1]) == 1 and (len(entry) == 2 or key(entry[2]) == entry[0]):
+                donors[form].append((address, reading, passage, pos, wid))
+    open_forms = {form for loc, form in pointed.items() if loc not in covered}
+    result = {}
+    for form, examples in donors.items():
+        if form not in open_forms or len(labels[form]) != 1 or not re.search(r'[\u05b0-\u05bb\u05c7]', form):
+            continue
+        if len({r[0] for r in examples}) < 2 or len({r[2] for r in examples}) < 2:
+            continue
+        result[form] = [*examples[0][1:], len(examples)]
+    return result
+
+
 def build(name, sefaria, cache, out):
     title = name + ' Rabbah'
     doc = json.loads((sefaria / (title + '.json')).read_text())
@@ -315,6 +426,7 @@ def build(name, sefaria, cache, out):
     additions = []
     gap_additions = []
     passage_additions = []
+    phrase_additions = []
 
     def store(address, n, token, work, mm, position, wid, analyses, suggested, rule=None):
         if (address, n) in assigned:
@@ -362,21 +474,32 @@ def build(name, sefaria, cache, out):
             mm, position, wid, analyses = source[j]
             gap_additions.append((address, n, token, work, mm, position, wid, analyses, True, rule))
 
-        for i, j in passage_matches(local, source, source_keys, aligned).items():
+        passages_found = passage_matches(local, source, source_keys, aligned)
+        for i, j in passages_found.items():
             mm, position, wid, analyses = source[j]
             if all(a[1] and a[2] and str(a[2]) != '0' for a in analyses):
                 address, n, _, token, _ = local[i]
                 passage_additions.append((address, n, token, work, mm, position, wid, analyses, True, 'passage'))
 
+        aligned.update(passages_found)
+        phrases = list(independent_phrases(local, source, source_keys, aligned))
+        aligned.update((i, j) for i, j, rule in phrases)
+        for i, j, rule in [*phrases, *nearby_matches(local, source, source_keys, aligned)]:
+            mm, position, wid, analyses = source[j]
+            if all(a[1] and a[2] and str(a[2]) != '0' for a in analyses):
+                address, n, _, token, _ = local[i]
+                phrase_additions.append((address, n, token, work, mm, position, wid, analyses, True, rule))
+
     # Also prefer exact evidence from a supplement over a spelling proposal from the main work.
     for row in additions:
         store(*row, True)
-    for row in gap_additions + passage_additions:
+    for row in gap_additions + passage_additions + phrase_additions:
         store(*row)
     for _, _, rows in book['units'].values():
         rows.sort(key=lambda row: row[0])
     book['passages'] = list(passages)
     book['readings'] = list(readings)
+    book['formExamples'] = form_examples(book, target)
     slug = name.lower().replace(' ', '-')
     (out / (slug + '.js')).write_text('(window.MIDRASH_RABBAH_BOOKS ||= {})[' + compact(title) + ']=' + compact(book) + ';\n')
     print(title, len(target), len(assigned), flush=True)

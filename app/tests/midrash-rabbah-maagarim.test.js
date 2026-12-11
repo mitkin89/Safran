@@ -15,6 +15,7 @@ test('every Midrash Rabbah occurrence has a unique target and a traceable Academ
     assert.equal(book.title, title);
     assert.match(book.textHash, /^[a-f0-9]{64}$/);
     const used = new Set();
+    const occurrences = new Set();
     for (const [path, [count, checksum, rows]] of Object.entries(book.units)) {
       assert.ok(Array.isArray(JSON.parse(path)) && count > 0 && Number.isInteger(checksum));
       const seen = new Set();
@@ -28,12 +29,20 @@ test('every Midrash Rabbah occurrence has a unique target and a traceable Academ
         const address = [work, mm, position].join('|');
         assert.ok(!used.has(address));
         used.add(address);
+        occurrences.add([reading, passage, position, id].join('|'));
         const [surface, analyses] = book.readings[reading];
         assert.match(surface, /[א-ת]/u);
         assert.ok(analyses.length && analyses.every(([label, code]) => label.trim() && Number(code) > 0));
       }
     }
     assert.ok(used.size > 0);
+    for (const [form, [reading, passage, position, id, count]] of Object.entries(book.formExamples)) {
+      assert.ok(count >= 2 && occurrences.has([reading, passage, position, id].join('|')));
+      assert.equal(book.readings[reading][1].length, 1);
+      const consonants = form.normalize('NFD').replace(/[\u0591-\u05c7]/gu, '')
+        .replace(/[׳’]/gu, "'").replace(/״/gu, '"');
+      assert.equal(consonants, book.readings[reading][0]);
+    }
   }
 });
 
@@ -53,6 +62,7 @@ test('the two spellings of pedagogue in Bereshit Rabbah 1:1 link to distinct Aca
 
 test('anchored variants retain the Academy form, position and kind of comparison', () => {
   const cases = [
+    ['devarim', '[0,0]', 100, 'שנאמר', "שנא'", 'abbreviation', '000001001021 01', 24],
     ['bereshit', '[0,2]', 153, 'במדינה', 'במדינה', 'passage', '001000003040 05', 7],
     ['vayikra', '[0,7]', 93, 'יודעים', 'יודעין', 'plural', '000001008020 00', 43],
     ['vayikra', '[0,3]', 226, 'שמא', 'שמה', 'final-letter', '000001004040 00', 35],
