@@ -28,7 +28,7 @@ def join_lines(lines):
 P = {}
 for p in pages:
     raw = open(f'{D}/ocr/n{p:03d}.txt', encoding='utf-8').read()
-    if raw.strip() == 'LEER':
+    if raw.strip() in ('LEER', 'REGISTER'):
         continue
     ls = norm(raw).split('\n')
     body, notes, cont, cur, part = [], {}, [], None, 'body'
@@ -65,7 +65,13 @@ for p in sorted(P):
         used.add(n)
         return '\x00' + json.dumps(join_lines(fn), ensure_ascii=False) + '\x00'
     first = True
-    for l in P[p]['body']:
+    body = P[p]['body']
+    for i in range(len(body) - 1):  # Zeichen hinter Trennstrich am Zeilenende ans Ende des getrennten Wortes
+        m = re.search(r'-(\^(?:' + MARK + r')\)?)$', body[i])
+        if m:
+            body[i] = body[i][:m.start(1)]
+            body[i + 1] = re.sub(r'^(\S*?)([,.;:!?)]*(?:\s|$))', lambda k: k.group(1) + m.group(1) + k.group(2), body[i + 1], count=1)
+    for l in body:
         l = re.sub(r'\^(' + MARK + r')\)?', rep, l)
         if first:
             l = '\x02%d\x02' % p + l; first = False

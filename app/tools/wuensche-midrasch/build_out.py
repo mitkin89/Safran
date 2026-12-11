@@ -26,6 +26,17 @@ CFG = {
                'nach dem Digitalisat auf archive.org) und Zuordnung zu den Sefaria-Segmenten. Gesperrte Lemmata fett, Wünsches Anmerkungen als Fußnoten; '
                'die Einleitung ist nicht enthalten. Nicht korrekturgelesen; Druckfehler sind wie gedruckt belassen.'),
         cats=['Midrash', 'Aggadah'], sections=['Psalm', 'Comment']),
+    'kusari': dict(
+        title='Sefer Kuzari', he='ספר הכוזרי', prefix='Sefer Kuzari ',
+        vt='Das Buch Kusari, übersetzt von D. Cassel, 2. Aufl. Leipzig 1869 (Transkription mit Claude)',
+        src='https://archive.org/details/DasBuchKusari',
+        notes=('Jehuda ha-Levi, Das Buch Kusari, nach dem hebräischen Texte des Jehuda Ibn-Tibbon herausgegeben, übersetzt und mit einem Commentar '
+               'versehen von David Cassel, zweite verbesserte Auflage, Leipzig 1869; gemeinfrei. Eigene Transkription der deutschen Übersetzung '
+               '(Texterkennung mit Claude Opus nach dem Digitalisat auf archive.org) und Zuordnung zu den Sefaria-Segmenten nach Cassels Paragraphen. '
+               'Cassels erläuternde Anmerkungen stehen als Fußnoten; seine Zeichen stehen im Druck meist im hebräischen Text und sind hier an die '
+               'entsprechende Stelle der Übersetzung gesetzt. Reine Lesartenangaben zum hebräischen Text, die Einleitung und das Register sind nicht '
+               'enthalten. Gesperrtes fett. Nicht korrekturgelesen; Druckfehler sind wie gedruckt belassen.'),
+        cats=['Jewish Thought', 'Rishonim'], sections=['Essay', 'Statement']),
 }[WHICH]
 
 BOOKS = (r'(?:[1-5I]{1,3}\.?\s?)?(?:Gen|Ex|Exod|Lev|Num|Deut|Deuter|Dt|Jos|Jud|Richt|Sam|Reg|Kön|Jes|Jesaj|Jerem|Jer|Ezech|Ez|Hos|Joel|Am|Amos|Ob|Obad|Jon|'
@@ -36,6 +47,8 @@ REF = re.compile(r'\b(' + BOOKS + r')\s(\d{1,3}),\s?(\d{1,3})(?![\d,])')
 def fix(t):
     t = t.strip()
     t = re.sub(r'^[—–]\s*', '', t); t = re.sub(r'\s*[—–]$', '', t)
+    t = re.sub(r'\s*##\s*(?:Erster|Zweiter|Dritter|Vierter|Fünfter) Abschnitt\.\s*', ' ', t)  # Teilüberschriften (Kusari)
+    t = re.sub(r'\s*##\s*([^.<]{1,60}\.)\s*', r'<br><b>\1</b><br>', t)
     t = re.sub(r'<g>(.*?)</g>', r'<b>\1</b>', t)
     t = REF.sub(lambda m: m.group(1) + ' ' + m.group(2) + ':' + m.group(3), t)
     t = re.sub(r'\s+', ' ', t).replace(' </b>', '</b> ').replace('<b> ', ' <b>')
@@ -61,6 +74,11 @@ for k, v in seg.items():
     chs.setdefault(c, {})[s] = fix(v)
 last = max(chs)
 text = [[chs.get(c, {}).get(s, '') for s in range(1, max(chs[c]) + 1)] if c in chs else [] for c in range(1, last + 1)]
+for ch in text:  # Zwischenüberschrift am Segmentende an den Anfang des nächsten Segments
+    for i in range(len(ch) - 1):
+        m = re.search(r'<br><b>[^<]{1,60}</b><br>$', ch[i])
+        if m and ch[i + 1]:
+            ch[i] = ch[i][:m.start()].rstrip(); ch[i + 1] = '<b>' + m.group(0)[7:-8] + '</b><br>' + ch[i + 1]
 n = sum(1 for c in text for s in c if s)
 print('Segmente mit Text', n, 'von', len(seg))
 rel = f"own/{CFG['title']}/de/{CFG['vt']}.json"

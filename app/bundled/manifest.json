@@ -13887,6 +13887,19 @@
    ],
    "kind": "de",
    "hash": "9f57393174cf16a6531daab8a7ad1611dd9e1a0a"
+  },
+  {
+   "rel": "own/Sefer Kuzari/de/Das Buch Kusari, übersetzt von D. Cassel, 2. Aufl. Leipzig 1869 (Transkription mit Claude).json",
+   "title": "Sefer Kuzari",
+   "heTitle": "ספר הכוזרי",
+   "language": "English",
+   "versionTitle": "Das Buch Kusari, übersetzt von D. Cassel, 2. Aufl. Leipzig 1869 (Transkription mit Claude)",
+   "categories": [
+    "Jewish Thought",
+    "Rishonim"
+   ],
+   "kind": "de",
+   "hash": "60612afd9beeccf30de85a659593f489356b2936"
   }
  ]
 }
