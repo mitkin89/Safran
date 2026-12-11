@@ -42,13 +42,15 @@ window.MidrashRabbah = (() => {
     if (record || example) {
       const [reading, passage, position, id] = record ? record.slice(1) : example;
       const [work, mm] = book.passages[passage];
-      dialog.append(el('h3', 'Ma’agarim · ' + book.title));
+      const sourceTitle = example?.[5];
+      dialog.append(el('h3', 'Ma’agarim · ' + (sourceTitle || book.title)));
       const list = el('ul', '');
       const [targetForm, analyses, sourceForm, rule] = book.readings[reading];
       if (example) {
+        const places = sourceTitle ? ' Stellen in ' + sourceTitle : ' anderen Stellen dieses Werks';
         dialog.append(el('h3', 'Mögliche Grundform'),
           el('p', 'Die Zuordnung an dieser Stelle ist offen. An ' + example[4] +
-            ' anderen Stellen dieses Werks hat dieselbe punktierte Sefaria-Wortform den folgenden Ma’agarim-Eintrag.'));
+            places + ' hat dieselbe punktierte Sefaria-Wortform den folgenden Ma’agarim-Eintrag.'));
       }
       if (sourceForm && !example) {
         const form = el('bdi', sourceForm);
@@ -132,8 +134,9 @@ window.MidrashRabbah = (() => {
         button.setAttribute('aria-haspopup', 'dialog');
         const record = evidence.get(i);
         button.title = record ? 'Ma’agarim-Wortbeleg' : 'Lemmazuordnung offen';
-        const example = !record && book.formExamples?.[word.normalize('NFD')];
-        if (example) button.title = 'Mögliche Grundform · Vergleichsbeleg';
+        const form = word.normalize('NFD');
+        const example = !record && (book.formExamples?.[form] || book.crossWorkExamples?.[form]);
+        if (example) button.title = example[5] ? 'Vergleichsbeleg aus ' + example[5] : 'Mögliche Grundform · Vergleichsbeleg';
         if (record && book.readings[record[1]][2]) {
           button.title = book.readings[record[1]][3] === 'pronoun' ? 'Ma’agarim-Lesart' : 'Ma’agarim-Zuordnungsvorschlag';
         }

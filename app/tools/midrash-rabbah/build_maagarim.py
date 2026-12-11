@@ -375,7 +375,7 @@ def nearby_matches(local, source, keys, aligned):
                 yield i + 1 + u, t, 'abbreviation' if forms[v] != keys[t] else 'bounded'
 
 
-def form_examples(book, target):
+def form_evidence(book, target):
     """Other occurrences of the same pointed Sefaria form in this individual work."""
     pointed = {(address, n): unicodedata.normalize('NFD', form) for address, n, _, _, form in target}
     labels = defaultdict(set)
@@ -395,15 +395,49 @@ def form_examples(book, target):
     open_forms = {form for loc, form in pointed.items() if loc not in covered}
     result = {}
     for form, examples in donors.items():
-        if form not in open_forms or len(labels[form]) != 1 or not re.search(r'[\u05b0-\u05bb\u05c7]', form):
+        if len(labels[form]) != 1 or not re.search(r'[\u05b0-\u05bb\u05c7]', form):
             continue
         if len({r[0] for r in examples}) < 2 or len({r[2] for r in examples}) < 2:
             continue
         result[form] = [*examples[0][1:], len(examples)]
-    return result
+    book['formExamples'] = {form: example for form, example in result.items() if form in open_forms}
+    return labels, result, open_forms - book['formExamples'].keys()
 
 
-def build(name, sefaria, cache, out):
+def add_cross_work_examples(books, evidence):
+    labels = defaultdict(set)
+    sources = defaultdict(list)
+    for name, (analyses, examples, _) in evidence.items():
+        for form, entries in analyses.items():
+            labels[form].update(entries)
+        for form, example in examples.items():
+            sources[form].append((name, example))
+
+    for name, book in books.items():
+        cross = {}
+        readings = {entry: i for i, entry in enumerate(book['readings'])}
+        passages = {entry: i for i, entry in enumerate(book['passages'])}
+        for form in sorted(evidence[name][2]):
+            if len(labels.get(form, ())) != 1 or form not in sources:
+                continue
+            # A local qualifying example has already been removed from the open forms.
+            source, example = max(sources[form], key=lambda item: item[1][4])
+            assert source != name
+            r, p, pos, wid, count = example
+            donor = books[source]
+            reading = donor['readings'][r]
+            passage = donor['passages'][p]
+            if reading not in readings:
+                readings[reading] = len(book['readings'])
+                book['readings'].append(reading)
+            if passage not in passages:
+                passages[passage] = len(book['passages'])
+                book['passages'].append(passage)
+            cross[form] = [readings[reading], passages[passage], pos, wid, count, donor['title']]
+        book['crossWorkExamples'] = cross
+
+
+def build(name, sefaria, cache):
     title = name + ' Rabbah'
     doc = json.loads((sefaria / (title + '.json')).read_text())
     assert doc['title'] == title and doc['versionTitle'] == 'merged' and doc['language'] == 'he'
@@ -499,10 +533,9 @@ def build(name, sefaria, cache, out):
         rows.sort(key=lambda row: row[0])
     book['passages'] = list(passages)
     book['readings'] = list(readings)
-    book['formExamples'] = form_examples(book, target)
-    slug = name.lower().replace(' ', '-')
-    (out / (slug + '.js')).write_text('(window.MIDRASH_RABBAH_BOOKS ||= {})[' + compact(title) + ']=' + compact(book) + ';\n')
+    evidence = form_evidence(book, target)
     print(title, len(target), len(assigned), flush=True)
+    return book, evidence
 
 
 if __name__ == '__main__':
@@ -512,5 +545,11 @@ if __name__ == '__main__':
     parser.add_argument('--output', type=Path, default=HERE.parents[1] / 'midrash-rabbah-maagarim')
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
+    books, evidence = {}, {}
     for name in WORKS:
-        build(name, args.sefaria, args.cache, args.output)
+        books[name], evidence[name] = build(name, args.sefaria, args.cache)
+    add_cross_work_examples(books, evidence)
+    for name, book in books.items():
+        slug = name.lower().replace(' ', '-')
+        (args.output / (slug + '.js')).write_text(
+            '(window.MIDRASH_RABBAH_BOOKS ||= {})[' + compact(book['title']) + ']=' + compact(book) + ';\n')

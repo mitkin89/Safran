@@ -1,6 +1,6 @@
 import unittest
 
-from build_maagarim import (expanded_form, form_examples, gap_rule, independent_phrases, nearby_matches,
+from build_maagarim import (add_cross_work_examples, expanded_form, form_evidence, gap_rule, independent_phrases, nearby_matches,
                             passage_matches, same_spelling_or_variant, spelling_matches)
 
 
@@ -62,12 +62,29 @@ class SpellingAlignment(unittest.TestCase):
         target.append(('4', 0, 1, 'דבר', 'דבר'))
         book = {'units': {'0': [1, 0, [[0, 0, 0, 1, 10]]], '1': [1, 0, [[0, 0, 1, 1, 11]]]},
                 'readings': [('דבר', (('דָּבָר', '1'),)), ('דבר', (('דבר [פיעל]', '2'),))]}
-        self.assertEqual(form_examples(book, target), {form: [0, 0, 1, 10, 2]})
+        form_evidence(book, target)
+        self.assertEqual(book['formExamples'], {form: [0, 0, 1, 10, 2]})
         book['units']['1'][2][0][2] = 0
-        self.assertFalse(form_examples(book, target))
+        form_evidence(book, target)
+        self.assertFalse(book['formExamples'])
         book['units']['1'][2][0][2] = 1
         book['units']['2'] = [1, 0, [[0, 1, 2, 1, 12]]]
-        self.assertFalse(form_examples(book, target))
+        form_evidence(book, target)
+        self.assertFalse(book['formExamples'])
+
+    def test_cross_work_candidate_requires_global_agreement(self):
+        target = {'title': 'A', 'readings': [], 'passages': []}
+        reading = ('דבר', (('דָּבָר', '1'),))
+        source = {'title': 'B', 'readings': [reading], 'passages': [(123, 'paragraph')]}
+        form = 'דָבָר'
+        books = {'A': target, 'B': source}
+        evidence = {'A': ({}, {}, {form}),
+                    'B': ({form: {reading[1]}}, {form: [0, 0, 2, 45, 3]}, set())}
+        add_cross_work_examples(books, evidence)
+        self.assertEqual(target['crossWorkExamples'][form], [0, 0, 2, 45, 3, 'B'])
+        evidence['A'][0][form] = {(('דבר [פיעל]', '2'),)}
+        add_cross_work_examples(books, evidence)
+        self.assertFalse(target['crossWorkExamples'])
 
     def test_only_one_internal_letter(self):
         for other in ['ופדגוג', 'פדגוגי', 'פידגיוג', 'פתגוג']:
