@@ -13861,6 +13861,19 @@
    ],
    "bytes": 139616,
    "hash": "2388d93c6df4195e08ad86ed72406817277e4bd9"
+  },
+  {
+   "rel": "own/Midrash Mishlei/de/Der Midrasch Mischle, deutsch von A. Wünsche, Leipzig 1885 (Transkription mit Claude).json",
+   "title": "Midrash Mishlei",
+   "heTitle": "מדרש משלי",
+   "language": "English",
+   "versionTitle": "Der Midrasch Mischle, deutsch von A. Wünsche, Leipzig 1885 (Transkription mit Claude)",
+   "categories": [
+    "Midrash",
+    "Aggadah"
+   ],
+   "kind": "de",
+   "hash": "38eb0e233340a25056c8289eadb8357b0b423bbe"
   }
  ]
 }
