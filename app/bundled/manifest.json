@@ -41,6 +41,48 @@
    "hash": "59accbeb71a4b96d4edd4ee9e3c6c9d11f66a69d"
   },
   {
+   "rel": "own/Bereshit Rabbah/de/Der Midrasch Bereschit Rabba. Zum ersten Male ins Deutsche übertragen von Dr. August Wünsche. Leipzig 1881 [de].json",
+   "title": "Bereshit Rabbah",
+   "heTitle": null,
+   "language": "English",
+   "versionTitle": "Der Midrasch Bereschit Rabba. Zum ersten Male ins Deutsche übertragen von Dr. August Wünsche. Leipzig 1881 [de]",
+   "categories": [
+    "Midrash",
+    "Aggadah",
+    "Midrash Rabbah"
+   ],
+   "kind": "de",
+   "hash": "17ea70f9b5ed91f6e1e4f1f59a013bd1675a508f"
+  },
+  {
+   "rel": "own/Shemot Rabbah/de/Der Midrach Schemot Rabba. Zum ersten Male ins Deutsche übertragen von Dr. August Wünsche. Leipzig 1882 [de].json",
+   "title": "Shemot Rabbah",
+   "heTitle": null,
+   "language": "English",
+   "versionTitle": "Der Midrach Schemot Rabba. Zum ersten Male ins Deutsche übertragen von Dr. August Wünsche. Leipzig 1882 [de]",
+   "categories": [
+    "Midrash",
+    "Aggadah",
+    "Midrash Rabbah"
+   ],
+   "kind": "de",
+   "hash": "426311ea4fac69f57205f89f1190f9eaaa1f4370"
+  },
+  {
+   "rel": "own/Vayikra Rabbah/de/Der Midrach Wajikra Rabba. Zum ersten Male ins Deutsche übertragen von Dr. August Wünsche. Leipzig 1884 [de].json",
+   "title": "Vayikra Rabbah",
+   "heTitle": null,
+   "language": "English",
+   "versionTitle": "Der Midrach Wajikra Rabba. Zum ersten Male ins Deutsche übertragen von Dr. August Wünsche. Leipzig 1884 [de]",
+   "categories": [
+    "Midrash",
+    "Aggadah",
+    "Midrash Rabbah"
+   ],
+   "kind": "de",
+   "hash": "626867fd2499e4079fe7abdc2c552a987b1f1818"
+  },
+  {
    "rel": "own/Bamidbar Rabbah/de/Der Midrasch Bemidbar Rabba. Zum ersten Male ins Deutsche uebertragen von Dr. August Wünsche. Leizig 1885 [de].json",
    "title": "Bamidbar Rabbah",
    "heTitle": "במדבר רבה",

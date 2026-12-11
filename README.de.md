@@ -206,7 +206,7 @@ Safran bringt über 50 deutsche Werke mit: Bibelübersetzungen und Kommentare vo
 | Raschi nach Bamberger · Hertz, Pentateuch-Kommentar | Raschi: Exodus bis Deuteronomium · Hertz: Exodus, Numeri, Deuteronomium |
 | Goldschmidt, Übersetzung der Tora (1921) | Tora |
 | S. R. Hirsch, Tora und Psalmen · Julius Hirsch, Jesaja und die Zwölf Propheten · Joseph und Raphael Breuer: Josua, Richter, Jeremia, Jecheskel, Esra, Nehemia | Übersetzung und Kommentar |
-| Wünsches Midrasch-Übersetzungen | Bemidbar und Debarim Rabba, die Rabba-Bände zu den fünf Megillot, Pesikta des Rab Kahana, Midrasch Schmuel, *Mechiltha* (Mekhilta de-Rabbi Jischmael, mit Jakob Winter, 1909) |
+| Wünsches Midrasch-Übersetzungen | Midrasch Rabba zu allen fünf Büchern der Tora (Bereschit, Schemot, Wajikra, Bemidbar, Debarim), die Rabba-Bände zu den fünf Megillot, Pesikta des Rab Kahana, Midrasch Schmuel, *Mechiltha* (Mekhilta de-Rabbi Jischmael, mit Jakob Winter, 1909) |
 | *Mischne Tora* (Mandelstamm, 1851) | 39 Abschnitte |
 | *Führer der Unschlüssigen* (More Nevuchim) · *Kizzur Schulchan Aruch* (Bamberger) | |
 | Ginzberg, *Die Legenden der Juden*, Lesefassung nach seinem deutschen Manuskript, ausgerichtet an Sefarias *Legends of the Jews* | Bd. 1–4, über 4000 Noten Ginzbergs als Fußnoten; Abkürzungen beim Überfahren; 10.600 Quellen (Bibel, Midrasch, Talmud, Josephus, Philo …) in beide Richtungen verlinkt; Gliederung |
