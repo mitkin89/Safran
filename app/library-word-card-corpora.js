@@ -2,7 +2,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
  let pending,state=null;
  const panel=document.createElement('div');panel.id='fmCorpusControls';panel.hidden=true;$('#fmTabs').before(panel);
  const body=document.createElement('div');body.id='fmCorpusBody';body.hidden=true;$('#fmTabs').after(body);
- const t=s=>I18N.t(s),names={all:'Alle',Tanach:'Tanach',Mishnah:'Mischna',Tosefta:'Tosefta',LXX:'Septuaginta',Josephus:'Josephus',Philo:'Philo',Samaritan:'Samaritanus',Aquila:'Aquila',Symmachus:'Symmachus',Theodotion:'Theodotion'};
+ const t=s=>I18N.t(s),names={all:'Alle',Tanach:'Tanach',Mishnah:'Mischna',Tosefta:'Tosefta',MT:'Mischna + Tosefta',LXX:'Septuaginta',Josephus:'Josephus',Philo:'Philo',Samaritan:'Samaritanus',Aquila:'Aquila',Symmachus:'Symmachus',Theodotion:'Theodotion'};
  const dimensions={lemma:'Lemma',pos:'Wortart',stem:'Binyan',tense:'Form',mood:'Modus',voice:'Genus verbi',person:'Person',gender:'Genus',number:'Numerus',case:'Kasus',state:'Status',degree:'Steigerung'};
  const labels={pres:'Präsens',imperf:'Imperfekt',fut:'Futur',aor:'Aorist',perf:'Perfekt',plup:'Plusquamperfekt',futperf:'Futur II',ind:'Indikativ',subj:'Konjunktiv',opt:'Optativ',imperat:'Imperativ',inf:'Infinitiv',ptc:'Partizip',act:'Aktiv',mid:'Medium',pass:'Passiv','mid/pass':'Medium/Passiv',sg:'Sg.',pl:'Pl.',dual:'Du.',masc:'m.',fem:'f.',neut:'n.',nom:'Nominativ',gen:'Genitiv',dat:'Dativ',acc:'Akkusativ',voc:'Vokativ'};
  const label=(k,v)=>k==='lemma'?String(v).replace(/\|[A-Z]?$/,''):t(k==='pos'?(gm().POS[v]||v):(labels[v]||v));
@@ -39,7 +39,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   }
   return {forms:rows,sections,total:sum(items)};
  }
- function render(){const S=state;if(!S||S.loading)return;const {api,rows,scope,filters}=S,scopes=S.ctx.aramaic?['all',...new Set(rows.map(r=>r.corpus))]:S.ctx.greek?['all','LXX','Josephus','Philo','Aquila','Symmachus','Theodotion']:['all','Tanach','Mishnah','Tosefta','Samaritan'];
+ function render(){const S=state;if(!S||S.loading)return;const {api,rows,scope,filters}=S,scopes=S.ctx.aramaic?['all',...new Set(rows.map(r=>r.corpus))]:S.ctx.greek?['all','LXX','Josephus','Philo','Aquila','Symmachus','Theodotion']:['all','Tanach','Mishnah','Tosefta','MT','Samaritan'];
   const coverageNote=!S.ctx.greek&&!S.ctx.aramaic&&(scope==='all'||scope==='Mishnah')?'<p class="muted">'+esc(I18N.t('Kaufmann A50 · {} Traktate. Die Belege beruhen auf möglichen Grundformen. Die gleiche Schreibung kann im Tanach eine andere Bedeutung haben.',api.coverage.mishnah.length))+'</p>':!S.ctx.greek&&!S.ctx.aramaic&&scope==='Tosefta'?'<p class="muted">'+esc(I18N.t('Wiener Handschrift · {} Traktate. Grundformen nach Maʾagarim an der Stelle; Wörter ohne Zuordnung fehlen.',api.coverage.tosefta?.books||0))+'</p>':'';
   const mishnah=scope==='Mishnah'&&!!api.mishnahBooks;
   const roots=mishnah?[...new Set(rows.filter(r=>r.corpus==='Mishnah'&&r.root).map(r=>r.root))]:[];
@@ -76,6 +76,9 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   const note=S.ctx.greek&&selected.some(r=>['Josephus','Philo'].includes(r.corpus))?`<p class="muted">${esc(t('Josephus/Philo: automatische Analysen mit vorhandenen manuellen Korrekturen.'))}</p>`:'';
   S.orderHits=(a,b)=>{const u=api.mishnahBooks[a.title].order,v=api.mishnahBooks[b.title].order;return u[0]-v[0]||u[1]-v[1]||a.path[0]-b.path[0]||Number(a.label)-Number(b.label)||a.token-b.token;};
   if(mishnah)hits.sort(S.orderHits);
+  // Mischna + Tosefta: Traktate in der Reihenfolge der Mischna, die Tosefta jeweils dahinter
+  const mt=scope==='MT'&&!!api.toseftaBooks&&!!api.mishnahBooks;
+  if(mt){const ord=h=>h.corpus==='Tosefta'?api.toseftaBooks[h.title]?.order||[9,0]:api.mishnahBooks[h.title]?.order||[9,0];hits.sort((a,b)=>{const u=ord(a),v=ord(b);return u[0]-v[0]||u[1]-v[1]||(a.corpus<b.corpus?-1:a.corpus>b.corpus?1:0)||a.path[0]-b.path[0]||Number(a.label)-Number(b.label);});}
   const positions=new Map(hits.map((h,i)=>[h.id,i]));
   S.linkedHits=hits.slice();
   function hitIx(h){
@@ -85,6 +88,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   S.hitLink=(h,caption)=>`<a href="#" data-hit="${hitIx(h)}" data-hover-ref="${esc(h.title+' '+[...h.path.filter(n=>n!=='').map(n=>typeof n==='number'?n+1:n),h.label].join(':'))}" data-preview-source="${esc(JSON.stringify({title:h.title,rel:h.rel,path:h.path,label:h.label,field:h.field,version:h.version,corpus:h.corpus}))}" data-target-forms="${esc(JSON.stringify(h.targetForms||[]))}" data-hover-version="${esc(h.version)}">${esc(caption)}</a>`;
   const refs=(list=hits)=>`<div class="fmRL">${list.slice(0,S.limit).map(h=>`<div class="wcCorpusRef">${S.hitLink(h,h.title+' '+[...h.path.filter(n=>n!=='').map(n=>typeof n==='number'?n+1:n),h.label].join(':'))} · ${mishnah||h.corpus==='Tosefta'?`<bdi lang="he">${esc(h.targetForms[0])}</bdi>`+(mishnah?'':' · '+esc(t(names[h.corpus]))):esc(t(names[h.corpus]||h.corpus))}${h.n>1?' ×'+h.n:''}${h.field?`<br><bdi lang="grc">${esc(h.field.reading)}</bdi><br><small>Field ${h.field.volume===2?'II':'I'}, ${esc(String(h.field.page))} · ${esc(h.field.head)}</small><details data-hx-source="${h.field.index}"><summary>Field · Original</summary><div class="wcHexOriginal"></div></details>`:''}${window.MishnahWordCard?.refContext(S,h,esc)||''}</div>`).join('')}</div>${list.length>S.limit?`<button type="button" data-more>${esc(t('Weitere Belege'))}</button>`:''}`;
   S.hits=hits;S.refs=refs;S.selected=selected;S.portraitOf=portraitOf;S.featureLabel=label;S.dimensions=dimensions;
+  if(mt&&tab!=='concordance'&&tab!=='forms'){body.innerHTML=window.MishnahWordCard.compare(S,esc,t);showSelectedForm();return;}
   if(mishnah){
    if(tab==='concordance')body.innerHTML=`<p><b>${n.toLocaleString(I18N.loc)} ${esc(t('Belege'))}</b></p>`+refs();
    else if(tab==='forms'){
@@ -121,6 +125,8 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
  };
  body.onclick=async e=>{
  const action=e.target.closest('button');
+ const goto=e.target.closest('[data-goto-scope]');if(goto&&state){state.scope=goto.dataset.gotoScope;state.filters={};state.book=null;render();changed();return;}
+ if(action&&state?.scope==='MT'&&'mDensity' in action.dataset){state.density=!state.density;render();return;}
  if(action&&state?.scope==='Mishnah'){
   const d=action.dataset;
   if(d.mTab){$('#fmTabs [data-t="'+d.mTab+'"]').click();return;}

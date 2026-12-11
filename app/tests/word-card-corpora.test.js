@@ -154,3 +154,13 @@ test('context lines include words without a lemma and work for the Tosefta',()=>
  const t=model.unique(model.filter(rows,'Tosefta',{})).find(h=>h.title==='Tosefta Berakhot (Lieberman)'&&h.path[0]===2&&h.label==='15'&&h.token===2);
  assert.equal(model.mishnahContext(t,0).he.map(x=>x.t).join(' '),'העומדים בחוצה לארץ מכוונין את לבם כנגד');
 });
+
+test('Mischna + Tosefta: one bar per corpus and tractate, Tosefta behind its Mishnah tractate',()=>{
+ const w={I18N:{t:s=>s,loc:'de'}};w.window=w;vm.runInNewContext(fs.readFileSync(require.resolve('../word-card-chart.js'),'utf8'),w);vm.runInNewContext(fs.readFileSync(require.resolve('../mishnah-word-card.js'),'utf8'),w);
+ const rows=model.filter(model.extra('נר',false),'MT',{}),hits=model.unique(rows);
+ assert(hits.some(h=>h.corpus==='Mishnah')&&hits.some(h=>h.corpus==='Tosefta'));
+ const html=w.MishnahWordCard.compare({api:model,hits,selected:rows,refs:()=>'',density:false},s=>String(s).replace(/</g,'&lt;'),s=>s);
+ const keys=[...html.matchAll(/data-dist="([^"]+)"/g)].map(m=>m[1]);
+ assert(keys.indexOf('Tosefta|Tosefta Shabbat (Lieberman)')===keys.indexOf('Mishnah|Mishnah Shabbat')+1);
+ assert(keys.filter(k=>k.startsWith('Tosefta|')).length===61);
+});

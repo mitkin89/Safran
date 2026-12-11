@@ -433,6 +433,7 @@
         for (const k of cache.keys()) { if (tot <= 80e6 || cache.size <= 1) break; if (k === rel) continue; tot -= cache.get(k).__b || 0; cache.delete(k); } // nach Datenmenge begrenzen (große Talmud-Dateien)
       }
       await window.ToseftaMaagarim.load(d, wordCardsUI.lazyScript);
+      await window.MidrashRabbah.load(d, wordCardsUI.lazyScript);
       loaded.push(d);
     }
     if (V.loadTok !== tok) return; // ein neuerer Ladevorgang für diesen Tab läuft
@@ -894,6 +895,7 @@
     }
     $('#rOut').innerHTML = vfBar + (!canonical && !passages && independent ? '<p class="muted numbering-note">Abweichende Vers-/Absatzaufteilung: Die Fassungen stehen in getrennten Spalten mit ihrer eigenen Zählung; gleiche Nummern sind keine gesicherte Zuordnung.</p>' : '') + head + body;
     window.ToseftaMaagarim.decorate($('#rOut'), view.loaded, s.path, openDict);
+    window.MidrashRabbah.decorate($('#rOut'), view.loaded, s.path);
     mishnahMorphUI.refresh().finally(()=>mishnahNotesUI.refresh());
     if ($('#rOut .cell[data-gt]')) setTimeout(() => loadGM().catch(() => {}), 300); // Septuaginta-Morphologie schon laden, damit das Wort-Popup sofort da ist
     if (view.fnOpen && view.fnOpen.size) $$('#rOut .note[data-fn]').forEach(n => { if (view.fnOpen.has(fnKey(n))) n.classList.add('open'); }); // geöffnete Fußnoten bleiben offen (Tabwechsel, neu aufgebaut)
@@ -3955,7 +3957,7 @@
       const gloss = head => { for (const m of ['HNcmsa', 'HNcfsa']) { const r = M?.lookup({ lemma: head, morph: m }, I18N.lang === 'de' ? 'de' : 'en'); if (r?.text) return r.text.split(';')[0]; } return I18N.lang === 'de' ? (W?.[fold(head)]?.dg || '').split(/[,;]/)[0] : ''; };
       const groups = new Map(), put = (key, label, w, tip, search) => { if (!groups.has(key)) groups.set(key, { label, search, items: [] }); groups.get(key).items.push({ ...w, tip }); };
       const desc = code => { const d = TH.describeCode(code); return d.top + (d.fine ? ' › ' + d.fine : ''); };
-      const SRC = { de: 'nach den deutschen Übersetzungen', levy: 'nach Levy', jastrow: 'nach Jastrow', tanach: 'wie im Tanach', lieberman: 'nach Lieberman' };
+      const SRC = { de: 'nach den deutschen Übersetzungen', levy: 'nach Levy', jastrow: 'nach Jastrow', tanach: 'wie im Tanach', lieberman: 'nach Lieberman', gloss: 'nach der Kurzbedeutung', krauss: 'nach Krauss’ Sachgliederung' };
       for (const w of words.values()) {
         const k = rcClassify(W, title, chap, w.head, w.codes); if (!k) continue;
         const { main, loew, lbHere, c } = k;
@@ -4001,7 +4003,7 @@
     const st = { sub: '', head: '' }, count = (xs, f) => { const m = new Map(); for (const x of xs) { const k = f(x); m.set(k, (m.get(k) || 0) + x.pos.length); } return [...m].sort((a, b) => b[1] - a[1]); };
     const book = t => t.replace(/^(Mishnah|Tosefta) | \(Lieberman\)$/g, '');
     const render = () => {
-      const inSub = st.sub ? hits.filter(h => h.fine === st.sub) : hits, words = count(inSub, h => h.head), subs = isGroup ? count(hits, h => h.fine).filter(([f]) => f) : [];
+      const inSub = st.sub ? hits.filter(h => h.fine === st.sub) : hits, words = count(inSub, h => h.head), subs = count(hits, h => h.fine).filter(([f]) => f); // auch bei einer gewählten Kategorie wie „Tiere“: Haustiere, Vögel …
       const sel = st.head ? inSub.filter(h => h.head === st.head) : null, total = inSub.reduce((t, h) => t + h.pos.length, 0);
       const refs = xs => { const by = new Map(); for (const h of xs) { if (!by.has(h.title)) by.set(h.title, []); by.get(h.title).push(h); }
         return [...by].map(([t, hs]) => `<div class="apThBook"><span class="muted">${esc(book(t))}</span> ${hs.flatMap(h => [...new Set(h.pos.map(p => p[0]))].map(v => `<a href="#" data-rc-book="${esc(t)}" data-rc-ref="${h.chap}:${v}" data-rc-mark="${esc(h.head)}">${h.chap},${v}</a>`)).join(' ')}</div>`).join(''); };

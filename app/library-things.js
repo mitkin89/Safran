@@ -124,7 +124,7 @@ window.LibraryThings = (() => {
   // Hauptkategorie einer Mischna-/Tosefta-Grundform: zuerst die deutschen Wiedergaben an diesen Stellen (codes), dann die der ganzen
   // Mischna (w.r, ab 70 % und drei Belegen), dann Levys Bedeutungsangabe (w.lv), sonst das gleich geschriebene Tanach-Wort; {code, src: 'de' | 'levy' | 'tanach'} oder null
   // eigene Kategorien aus Liebermans Bestimmungen (Tosefta Kifschuta), für die SDBH keine eigene Gruppe hat
-  const LB = { 'lb:geraete': 'Geräte und Maschinen', 'lb:wasser': 'Wasserbauten', 'lb:muenzen': 'Münzen', 'lb:heil': 'Heilmittel' };
+  const LB = { 'lb:geraete': 'Geräte und Maschinen', 'lb:wasser': 'Wasserbauten', 'lb:masse': 'Maße und Gewichte', 'lb:muenzen': 'Münzen', 'lb:kosmetik': 'Salben und Duftstoffe', 'lb:heil': 'Heilmittel' };
   const describeCode = code => { if (LB[code]) { const t = window.I18N ? window.I18N.t(LB[code]) : LB[code]; return { code, top: t, fine: '', en: LB[code] }; } return describeList([[code, 1]])[0]; };
   function rabbinicMain(w, head, codes = []) {
     if (w?.lb) return { code: w.lb[0][2], src: 'lieberman' }; // Liebermans Bestimmung an der Stelle
@@ -140,6 +140,7 @@ window.LibraryThings = (() => {
     if (w?.gu) return null; // Kurzbedeutung ohne Sachwort („Rücken“, „Mitte“, „Saum“): keine Ersatzquellen
     if (w?.lv) return { code: w.lv, src: 'levy' }; // Bedeutungsangabe bei Levy
     if (w?.ja) return { code: w.ja, src: 'jastrow' }; // Bedeutungsangabe bei Jastrow
+    if (w?.kc) return { code: w.kc, src: 'krauss' }; // Sachgebiet der Paragraphen, in denen Krauss das Wort bespricht
     const sd = rabbinicSdbh(w, head); return sd ? { code: describeList(sd)[0].code, src: 'tanach' } : null;
   }
   const plantCode = c => String(c).startsWith('001003') || String(c).startsWith('001004003');
