@@ -29,6 +29,20 @@ if WORK == 'tann':
              'Stellenangaben (Bibel, Mischna, Tosefta, Bavli, Jeruschalmi nach Blatt und Spalte, Midrasch rabba, Sifrê nach §, Aboth di R. Nathan) sind verlinkt, '
              'ebenso die Seitenzahlen in Inhalt und Registern und Verweise innerhalb des Werkes („oben S. 24“); einige Kurztitel werden beim Überfahren aufgelöst. Zusätzlich sind die Einträge aus Bachers Bibelstellenregister zu den Agada-Bänden (Straßburg 1902) als Verknüpfungen zwischen Bibelvers und Absatz eingearbeitet.')
 
+elif WORK == 'breg':
+    TITLE = 'Agada der Tannaiten und Amoräer, Bibelstellenregister'
+    HE = 'מפתח הפסוקים לאגדות התנאים והאמוראים'
+    VT = 'Wilhelm Bacher, Die Agada der Tannaiten und Amoräer. Bibelstellenregister (Straßburg 1902) – Transkription mit Claude'
+    SRC = 'eigener Text (Digitalisat archive.org: dieagadadertanna00bach)'
+    OLNOTE = 'Gliederung nach den biblischen Büchern des Registers; S. = Druckseite des Registers.'
+    notes = ('Wilhelm Bacher, Die Agada der Tannaiten und Amoräer. Bibelstellenregister. Nebst einem Anhange: Namen-Register zur Agada der babylonischen Amoräer, '
+             'Straßburg (Karl J. Trübner) 1902; gemeinfrei. Vorlage: Digitalisat der University of Toronto auf archive.org (dieagadadertanna00bach). '
+             'Ein Abschnitt je biblisches Buch, ein Absatz je Registereintrag; T = Die Agada der Tannaiten (I 1884, II 1890), P = Die Agada der palästinensischen Amoräer (I–III), '
+             'B = Die Agada der babylonischen Amoräer (1878, nicht in Safran). Der Vers ist mit der Bibel verlinkt, jede Seitenzahl von T und P mit dem Absatz dieser Seite in Safran, '
+             'der den Vers nennt (Band I der Tannaiten nach der ersten Auflage, deren Seitenzahlen in Safran am Rand stehen). Das Vorwort und das Namen-Register zur Agada der babylonischen Amoräer '
+             'sind mit aufgenommen, die Verlagsanzeigen am Ende nicht. Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Zahlen tragen ein [?] '
+             f'({unc} Stellen).')
+
 else:
     TITLE = 'Agada der palästinensischen Amoräer'
     HE = 'אגדת אמוראי ארץ ישראל'
@@ -54,7 +68,7 @@ open(os.path.join(ROOT, 'bundled', rel), 'wb').write(buf)
 mp = os.path.join(ROOT, 'bundled', 'manifest.json')
 m = json.load(open(mp, encoding='utf-8'))
 items = [x for x in m['items'] if x['title'] != TITLE]
-i = [k for k, x in enumerate(items) if x['title'] in ('Flora der Juden', 'Agada der Tannaiten')][-1]
+i = [k for k, x in enumerate(items) if x['title'] in ('Flora der Juden', 'Agada der Tannaiten', 'Agada der palästinensischen Amoräer') and not (TITLE == 'Agada der palästinensischen Amoräer' and x['title'] == TITLE)][-1]
 items.insert(i + 1, {'rel': rel, 'title': TITLE, 'heTitle': HE, 'language': 'English', 'versionTitle': VT,
                      'categories': ['Eigene Texte', 'Nachschlagewerke'], 'kind': 'de', 'hash': hashlib.sha1(buf).hexdigest()})
 m['items'] = items

@@ -32,7 +32,7 @@ test('all 419 German files retain every original image; note and shape changes a
  const newGold=manifest.filter(i=>i.versionTitle==='Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]');
  const imports=['zeraim','moed','nezikin','kodashim','tahorot','band12'].flatMap(seder=>read('tools/mishnah-german/goldschmidt-'+seder+'-import.json'));
  assert.deepEqual(newGold.map(item=>item.title).sort(),imports.map(item=>item.title).sort());
- assert.equal(manifest.filter(i=>!i.versionTitle.startsWith('Mischnajot mit deutscher Übersetzung')&&!newGold.includes(i)).length,422); // Original audited collection plus Löw and Bacher (Agada der Tannaiten, Agada der palästinensischen Amoräer); both new Mishnah editions are checked separately.
+ assert.equal(manifest.filter(i=>!i.versionTitle.startsWith('Mischnajot mit deutscher Übersetzung')&&!newGold.includes(i)).length,423); // Original audited collection plus Löw and Bacher (Agada der Tannaiten, Agada der palästinensischen Amoräer, Bibelstellenregister); both new Mishnah editions are checked separately.
  assert.equal(manifest.filter(i=>i.versionTitle.startsWith('Mischnajot mit deutscher Übersetzung')).length,63);
  let total=0;
  for(const original of before.texts){
