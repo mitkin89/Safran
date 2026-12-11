@@ -1,29 +1,51 @@
 #!/usr/bin/env python3
 """Bacher, Agada der Tannaiten: text.json/outline.json aus tools/bacher/build.py in die Bibliothek übernehmen
 (bundled/own/…, Eintrag mit Hash in bundled/manifest.json, outlines/Agada der Tannaiten.json).
-Aufruf: python3 tools/bacher/install.py AUSGABEORDNER"""
+Aufruf: python3 tools/bacher/install.py [tann|palam] AUSGABEORDNER"""
 import json, hashlib, os, sys
 ROOT = os.path.join(os.path.dirname(__file__), '..', '..')
-OUT = sys.argv[1] if len(sys.argv) > 1 else '/tmp/bacher/out'
+WORK = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('/') else 'tann'
+OUT = next((a for a in sys.argv[1:] if a.startswith('/')), '/tmp/bacher/out')
 d = json.load(open(os.path.join(OUT, 'text.json'), encoding='utf-8'))
-TITLE = 'Agada der Tannaiten'
-VT = 'Wilhelm Bacher, Die Agada der Tannaiten, Bände I–II (Straßburg 1903 und 1890) – Transkription mit Claude'
 unc = json.dumps(d, ensure_ascii=False).count('[?]')
-notes = ('Wilhelm Bacher, Die Agada der Tannaiten. Erster Band: Von Hillel bis Akiba. Von 30 vor bis 135 nach der gewöhnlichen Zeitrechnung. '
-         'Zweite verbesserte und vermehrte Auflage, Straßburg (Karl J. Trübner) 1903. Zweiter Band: Von Akiba’s Tod bis zum Abschluß der Mischna '
-         '(135 bis 220 nach der gew. Zeitrechnung), Straßburg (Karl J. Trübner) 1890; gemeinfrei. Vorlage: Digitalisate der unveränderten Nachdrucke '
-         '(Berlin 1965 und 1966) auf archive.org (dieagadadertanna0000bach, dieagadadertanna0002bach_z3f7; Bibliothek der Claremont School of Theology). '
-         'Die Abschnitte folgen den Inhaltsverzeichnissen: zuerst Band I („I · …“: Vorwort, Inhalt, die Kapitel – die Tannaiten aus Kapitel IV und XIII je in einem eigenen Abschnitt –, '
-         'Anhang I und II, Berichtigungen und Nachträge, Register), dann Band II („II · …“: Inhalt, Vorwort, die Kapitel – die Tannaiten aus Kapitel XIII, XIV, XVIII und XIX je eigen –, '
-         'Nachträge zum ersten Bande, Register und das Sachregister zu beiden Bänden). '
-         'Die Druckseiten stehen als [S. …] (Band I) bzw. [II, S. …] (Band II) im Text, die Seitenzahlen der ersten Auflage von Band I (1884), die Bacher am Rand angibt, als [¹…]; '
-         'Band II zitiert Band I nach dieser ersten Auflage („oben I, 407“), solche Verweise führen an die Randzahl. Die Fußnoten stehen bei ihrem Zeichen. '
-         'Gesperrter Druck ist kursiv wiedergegeben. Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Lesungen tragen ein [?] '
-         f'({unc} Stellen); Druckfehler sind in der Regel wie gedruckt belassen, die Berichtigungen und Nachträge sind nicht in den Text eingearbeitet. '
-         'Stellenangaben (Bibel, Mischna, Tosefta, Bavli, Jeruschalmi nach Blatt und Spalte, Midrasch rabba, Sifrê nach §, Aboth di R. Nathan) sind verlinkt, '
-         'ebenso die Seitenzahlen in Inhalt und Registern und Verweise innerhalb des Werkes („oben S. 24“); einige Kurztitel werden beim Überfahren aufgelöst.')
-book = {'title': TITLE, 'heTitle': 'אגדת התנאים', 'language': 'English', 'versionTitle': VT,
-        'versionSource': 'eigener Text (Digitalisate archive.org: dieagadadertanna0000bach, dieagadadertanna0002bach_z3f7)', 'versionNotes': notes, 'license': 'Public Domain',
+if WORK == 'tann':
+    TITLE = 'Agada der Tannaiten'
+    HE = 'אגדת התנאים'
+    SRC = 'eigener Text (Digitalisate archive.org: dieagadadertanna0000bach, dieagadadertanna0002bach_z3f7)'
+    OLNOTE = 'Gliederung nach den Inhaltsverzeichnissen und Zwischenüberschriften von W. Bacher, Die Agada der Tannaiten I (2. Aufl. 1903) und II (1890); S. = Druckseite von Band I, II, S. = Druckseite von Band II.'
+    VT = 'Wilhelm Bacher, Die Agada der Tannaiten, Bände I–II (Straßburg 1903 und 1890) – Transkription mit Claude'
+    unc = json.dumps(d, ensure_ascii=False).count('[?]')
+    notes = ('Wilhelm Bacher, Die Agada der Tannaiten. Erster Band: Von Hillel bis Akiba. Von 30 vor bis 135 nach der gewöhnlichen Zeitrechnung. '
+             'Zweite verbesserte und vermehrte Auflage, Straßburg (Karl J. Trübner) 1903. Zweiter Band: Von Akiba’s Tod bis zum Abschluß der Mischna '
+             '(135 bis 220 nach der gew. Zeitrechnung), Straßburg (Karl J. Trübner) 1890; gemeinfrei. Vorlage: Digitalisate der unveränderten Nachdrucke '
+             '(Berlin 1965 und 1966) auf archive.org (dieagadadertanna0000bach, dieagadadertanna0002bach_z3f7; Bibliothek der Claremont School of Theology). '
+             'Die Abschnitte folgen den Inhaltsverzeichnissen: zuerst Band I („I · …“: Vorwort, Inhalt, die Kapitel – die Tannaiten aus Kapitel IV und XIII je in einem eigenen Abschnitt –, '
+             'Anhang I und II, Berichtigungen und Nachträge, Register), dann Band II („II · …“: Inhalt, Vorwort, die Kapitel – die Tannaiten aus Kapitel XIII, XIV, XVIII und XIX je eigen –, '
+             'Nachträge zum ersten Bande, Register und das Sachregister zu beiden Bänden). '
+             'Die Druckseiten stehen als [S. …] (Band I) bzw. [II, S. …] (Band II) im Text, die Seitenzahlen der ersten Auflage von Band I (1884), die Bacher am Rand angibt, als [¹…]; '
+             'Band II zitiert Band I nach dieser ersten Auflage („oben I, 407“), solche Verweise führen an die Randzahl. Die Fußnoten stehen bei ihrem Zeichen. '
+             'Gesperrter Druck ist kursiv wiedergegeben. Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Lesungen tragen ein [?] '
+             f'({unc} Stellen); Druckfehler sind in der Regel wie gedruckt belassen, die Berichtigungen und Nachträge sind nicht in den Text eingearbeitet. '
+             'Stellenangaben (Bibel, Mischna, Tosefta, Bavli, Jeruschalmi nach Blatt und Spalte, Midrasch rabba, Sifrê nach §, Aboth di R. Nathan) sind verlinkt, '
+             'ebenso die Seitenzahlen in Inhalt und Registern und Verweise innerhalb des Werkes („oben S. 24“); einige Kurztitel werden beim Überfahren aufgelöst.')
+
+else:
+    TITLE = 'Agada der palästinensischen Amoräer'
+    HE = 'אגדת אמוראי ארץ ישראל'
+    VT = 'Wilhelm Bacher, Die Agada der palästinensischen Amoräer, Bände I–II (Straßburg 1892 und 1896) – Transkription mit Claude'
+    SRC = 'eigener Text (Digitalisate archive.org: dieagadaderpal01bach, 11838573bsb)'
+    OLNOTE = 'Gliederung nach den Kapiteln und Zwischenüberschriften von W. Bacher, Die Agada der palästinensischen Amoräer I (1892) und II (1896); S. = Druckseite von Band I, II, S. = Druckseite von Band II.'
+    notes = ('Wilhelm Bacher, Die Agada der palästinensischen Amoräer. Erster Band: die erste und zweite Generation (von Chanina b. Chama bis Simlai), Straßburg (Karl J. Trübner) 1892; '
+             'Zweiter Band: Die Schüler Jochanans (Eleazar b. Pedath bis Chanina b. Papa), Straßburg 1896; gemeinfrei. Vorlage: Digitalisate auf archive.org (dieagadaderpal01bach, University of Toronto; 11838573bsb, Bayerische Staatsbibliothek). '
+             'Die Abschnitte folgen den Kapiteln: zuerst Band I („I · …“), dann Band II („II · …“), jeweils mit Anhang und Registern. '
+             'Die Druckseiten stehen als [S. …] (Band I) bzw. [II, S. …] (Band II) im Text, die Fußnoten bei ihrem Zeichen. Gesperrter Druck ist kursiv wiedergegeben. '
+             'Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Lesungen tragen ein [?] '
+             f'({unc} Stellen); Druckfehler sind in der Regel wie gedruckt belassen. '
+             'Stellenangaben (Bibel, Mischna, Tosefta, Bavli, Jeruschalmi nach Blatt und Spalte, Midrasch rabba, Sifrê nach §, Aboth di R. Nathan) sind verlinkt, '
+             'ebenso die Seitenzahlen der Register, Verweise innerhalb des Werkes („oben S. 24“) und auf die Agada der Tannaiten („Ag. d. Tann. I, 123“: Band I nach der ersten Auflage); einige Kurztitel werden beim Überfahren aufgelöst.')
+
+book = {'title': TITLE, 'heTitle': HE, 'language': 'English', 'versionTitle': VT,
+        'versionSource': SRC, 'versionNotes': notes, 'license': 'Public Domain',
         'sectionNames': ['Abschnitt', 'Absatz'], 'text': d['text']}
 rel = f'own/{TITLE}/de/{VT}.json'
 os.makedirs(os.path.join(ROOT, 'bundled', os.path.dirname(rel)), exist_ok=True)
@@ -32,12 +54,12 @@ open(os.path.join(ROOT, 'bundled', rel), 'wb').write(buf)
 mp = os.path.join(ROOT, 'bundled', 'manifest.json')
 m = json.load(open(mp, encoding='utf-8'))
 items = [x for x in m['items'] if x['title'] != TITLE]
-i = [k for k, x in enumerate(items) if x['title'] == 'Flora der Juden'][-1]
-items.insert(i + 1, {'rel': rel, 'title': TITLE, 'heTitle': 'אגדת התנאים', 'language': 'English', 'versionTitle': VT,
+i = [k for k, x in enumerate(items) if x['title'] in ('Flora der Juden', 'Agada der Tannaiten')][-1]
+items.insert(i + 1, {'rel': rel, 'title': TITLE, 'heTitle': HE, 'language': 'English', 'versionTitle': VT,
                      'categories': ['Eigene Texte', 'Nachschlagewerke'], 'kind': 'de', 'hash': hashlib.sha1(buf).hexdigest()})
 m['items'] = items
 open(mp, 'w', encoding='utf-8').write(json.dumps(m, ensure_ascii=False, indent=1) + '\n')
 ol = json.load(open(os.path.join(OUT, 'outline.json'), encoding='utf-8'))
-json.dump({'book': TITLE, 'title': 'אגדת התנאים', 'note': 'Gliederung nach den Inhaltsverzeichnissen und Zwischenüberschriften von W. Bacher, Die Agada der Tannaiten I (2. Aufl. 1903) und II (1890); S. = Druckseite von Band I, II, S. = Druckseite von Band II.', 'sections': ol},
+json.dump({'book': TITLE, 'title': HE, 'note': OLNOTE, 'sections': ol},
           open(os.path.join(ROOT, 'outlines', TITLE + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('geschrieben:', rel, len(d['text']), 'Abschnitte,', unc, '[?]')

@@ -245,6 +245,7 @@ window.I18N_HE = {
 "ganzes Kapitel": "כל הפרק",
 "Talmudische Archäologie (Krauss)": "ארכיאולוגיה תלמודית (קראוס)",
 "Agada der Tannaiten (Bacher)": "אגדת התנאים (באכר)",
+"Agada (Bacher)": "אגדה (באכר)",
 "Flora der Juden (Löw)": "צמחי היהודים (לעף)",
 "Kommentare zu": "פרשנים על",
 "Segment": "קטע",

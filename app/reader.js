@@ -140,7 +140,7 @@ function cleanHtml(s) {
     // Stellenverweis aus dem Text selbst (z. B. Ginzbergs Noten): <a class="aref" data-sref="Bereshit Rabbah 12:15"> – sonst kein <a>
     if (t === 'a') {
       if (m.startsWith('</')) return links > 0 ? (links--, '</a>') : '';
-      const ar = m.match(/^<a class="aref" data-sref="([A-Za-z0-9 ,:'.\-]{1,120})"(?: title="[A-Za-z0-9 ,:'.\-]{0,120}")?>$/);
+      const ar = m.match(/^<a class="aref" data-sref="([A-Za-z0-9äöüÄÖÜß ,:'.\-]{1,120})"(?: title="[A-Za-z0-9äöüÄÖÜß ,:'.\-]{0,120}")?>$/); // auch deutsche Werktitel (Bacher, Agada der palästinensischen Amoräer)
       if (!ar) return '';
       links++;
       return `<a class="aref" data-sref="${ar[1]}" title="${ar[1]}">`;

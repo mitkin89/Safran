@@ -3701,7 +3701,7 @@
     return `${he ? `<bdi lang="he" dir="rtl">${esc(he)}</bdi> ` : ''}${esc(de || p[0])}`; };
   const apPlaceTitle = i => { const p = mapUI.BM.places[i]; return ` title="${esc(p[0] + (p[9] ? ' · ' + p[9] : ''))}"`; };
   const AP_META = {
-    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], persons: ['👤', 'Personen und Völker'], things: ['📦', 'Dinge'], anet: ['🏛', 'Altorientalische Parallelen (COS · ANET)'], inscr: ['🪨', 'Inschriften und Papyri'], abarb: ['❔', 'Abarbanels Fragen'], legends: ['❧', 'Legenden (Ginzberg)'], bacher: ['🕮', 'Agada der Tannaiten (Bacher)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
+    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], persons: ['👤', 'Personen und Völker'], things: ['📦', 'Dinge'], anet: ['🏛', 'Altorientalische Parallelen (COS · ANET)'], inscr: ['🪨', 'Inschriften und Papyri'], abarb: ['❔', 'Abarbanels Fragen'], legends: ['❧', 'Legenden (Ginzberg)'], bacher: ['🕮', 'Agada (Bacher)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
     words: ['א', 'Wörter'], stats: ['∑', 'Statistik'], dicts: ['📖', 'In Wörterbüchern'], places: ['🗺', 'Orte'], topics: ['🏷', 'Themen'], mishtal: ['↔', 'Mischna ↔ Talmud'], outline: ['☰', 'Gliederung / Mizwa'], notes: ['★', 'Notizen'], other: ['🔗', 'Weitere Verknüpfungen'],
   };
   const apName = b => { const t = I18N.t(AP_META[b][1]); return t.charAt(0).toUpperCase() + t.slice(1); }; // „Orte“ ist englisch sonst klein („places“)
@@ -3715,14 +3715,16 @@
     for (const e of krIdx) { if (e[0] <= k) hit = e; else break; }
     return hit ? { t: hit[1], head: hit[2], par: m[2] || '1' } : null;
   }
-  let baOl, baIdx = null; // Gliederung von Bacher, Agada der Tannaiten (wird beim ersten Bedarf geladen)
-  function baLabel(ref) { // „Agada der Tannaiten 22:5“ -> { t: '2. Exegetisches (S. 280)', head: 'XII. Akiba b. Joseph', par: 5 }
-    if (!baOl) return null;
-    if (!baIdx) { baIdx = []; for (const s of baOl.sections || []) for (const it of s.items || []) { const m = String(it.ref).match(/^(\d+):(\d+)/); if (m) baIdx.push([+m[1] * 100000 + +m[2], it.text, s.head]); } baIdx.sort((a, b) => a[0] - b[0]); }
-    const m = String(ref).slice(window.Passage.BACHER.length + 1).match(/^(\d+):?(\d+)?/); if (!m) return null;
+  const baOl = {}, baIdx = {}; // Gliederungen der Werke Bachers (je Titel, beim ersten Bedarf geladen)
+  const baWork = ref => (window.Passage.BACHER_WORKS || [window.Passage.BACHER]).find(t => String(ref).startsWith(t + ' ')) || '';
+  const BA_SHORT = { 'Agada der Tannaiten': 'Ag. d. Tann.', 'Agada der palästinensischen Amoräer': 'Ag. d. pal. Am.' };
+  function baLabel(ref) { // „Agada der Tannaiten 22:5“ -> { t: '2. Exegetisches (S. 280)', head: 'I · XII. Akiba b. Joseph', par: 5, work }
+    const w = baWork(ref), ol = baOl[w]; if (!w || !ol) return null;
+    if (!baIdx[w]) { const ix = baIdx[w] = []; for (const s of ol.sections || []) for (const it of s.items || []) { const m = String(it.ref).match(/^(\d+):(\d+)/); if (m) ix.push([+m[1] * 100000 + +m[2], it.text, s.head]); } ix.sort((a, b) => a[0] - b[0]); }
+    const m = String(ref).slice(w.length + 1).match(/^(\d+):?(\d+)?/); if (!m) return null;
     const k = +m[1] * 100000 + +(m[2] || 1); let hit = null;
-    for (const e of baIdx) { if (e[0] <= k) hit = e; else break; }
-    return hit ? { t: hit[1], head: hit[2], par: m[2] || '1' } : null;
+    for (const e of baIdx[w]) { if (e[0] <= k) hit = e; else break; }
+    return hit ? { t: hit[1], head: hit[2], par: m[2] || '1', work: w } : null;
   }
   let loOl, loIdx = null; // Gliederung von Löw, Flora der Juden (wird beim ersten Bedarf geladen)
   function loLabel(ref) { // „Flora der Juden 5:117“ -> { t: '5. Weinstock. (S. 67)', head: 'Ampelidaceae', par: 117 }
@@ -4107,10 +4109,11 @@
         .map(x => { const k = krLabel(x.other); return ent(x, k ? esc(k.t) + ' · ' + esc(I18N.t('Abs. {}', k.par)) : '', [vTag(x), k && k.head].filter(Boolean).join(' · '), false); }); // das Porträt steht im Kopf des Fachs
     }
     { // Bacher, Agada der Tannaiten: Tannait bzw. Zwischenüberschrift (aus der Gliederung) und Absatz
-      if (cl.bacher.length && baOl === undefined) { baOl = null; outlineUI.olOwn(P.BACHER).then(o => { baOl = o || null; baIdx = null; if (o) apSoon(); }).catch(() => {}); }
-      const pos = r => { const m = String(r).slice(P.BACHER.length + 1).match(/^(\d+):?(\d+)?/); return m ? [+m[1], +(m[2] || 1)] : [0, 0]; };
-      boxes.bacher = cl.bacher.slice().sort((a, b) => { const p = pos(a.other), q = pos(b.other); return p[0] - q[0] || p[1] - q[1]; })
-        .map(x => { const k = baLabel(x.other); return ent(x, k ? esc(k.t) + ' · ' + esc(I18N.t('Abs. {}', k.par)) : '', [vTag(x), k && !k.t.startsWith(k.head.replace(/^[IV]+ · /, '')) && k.head].filter(Boolean).join(' · '), false); });
+      for (const w of new Set(cl.bacher.map(x => baWork(x.other)).filter(Boolean))) if (baOl[w] === undefined) { baOl[w] = null; outlineUI.olOwn(w).then(o => { baOl[w] = o || null; delete baIdx[w]; if (o) apSoon(); }).catch(() => {}); }
+      const works = window.Passage.BACHER_WORKS || [P.BACHER];
+      const pos = r => { const w = baWork(r), m = String(r).slice(w.length + 1).match(/^(\d+):?(\d+)?/); return m ? [works.indexOf(w), +m[1], +(m[2] || 1)] : [0, 0, 0]; };
+      boxes.bacher = cl.bacher.slice().sort((a, b) => { const p = pos(a.other), q = pos(b.other); return p[0] - q[0] || p[1] - q[1] || p[2] - q[2]; })
+        .map(x => { const k = baLabel(x.other); return ent(x, k ? esc(k.t) + ' · ' + esc(I18N.t('Abs. {}', k.par)) : '', [vTag(x), k && BA_SHORT[k.work], k && !k.t.startsWith(k.head.replace(/^[IV]+ · /, '')) && k.head].filter(Boolean).join(' · '), false); });
     }
     { // Löw, Flora der Juden: Pflanze bzw. Abschnitt (aus der Gliederung) und Absatz
       if (cl.loew.length && loOl === undefined) { loOl = null; outlineUI.olOwn(P.LOEW).then(o => { loOl = o || null; loIdx = null; if (o) apSoon(); }).catch(() => {}); }

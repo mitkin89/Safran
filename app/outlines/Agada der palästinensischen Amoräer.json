@@ -1,0 +1,810 @@
+{
+ "book": "Agada der palästinensischen Amoräer",
+ "title": "אגדת אמוראי ארץ ישראל",
+ "note": "Gliederung nach den Kapiteln und Zwischenüberschriften von W. Bacher, Die Agada der palästinensischen Amoräer I (1892) und II (1896); S. = Druckseite von Band I, II, S. = Druckseite von Band II.",
+ "sections": [
+  {
+   "head": "I · Vorwort",
+   "items": [
+    {
+     "ref": "1:1",
+     "text": "Vorwort"
+    },
+    {
+     "ref": "1:1",
+     "text": "Vorwort"
+    }
+   ]
+  },
+  {
+   "head": "I · I. Chanina b. Chama",
+   "items": [
+    {
+     "ref": "2:1",
+     "text": "I. Chanina b. Chama (S. 1)"
+    },
+    {
+     "ref": "2:8",
+     "text": "1. Sentenzen und Sprüche. Studium der Lehre. Gebet. Sabbath (S. 8)"
+    },
+    {
+     "ref": "2:14",
+     "text": "2. Israel. Heidenthum. Polemisches. Proselyten (S. 14)"
+    },
+    {
+     "ref": "2:19",
+     "text": "3. Exegetisches (S. 18)"
+    },
+    {
+     "ref": "2:24",
+     "text": "4. Zu den biblischen Erzählungen und Personen (S. 22)"
+    },
+    {
+     "ref": "2:26",
+     "text": "5. Homiletisches. Gleichnisse (S. 27)"
+    },
+    {
+     "ref": "2:29",
+     "text": "6. Gott und Welt. Eschatologisches. Pseudepigraphisches (S. 30)"
+    }
+   ]
+  },
+  {
+   "head": "I · II. Jannai",
+   "items": [
+    {
+     "ref": "3:1",
+     "text": "II. Jannai (S. 35)"
+    }
+   ]
+  },
+  {
+   "head": "I · III. Die Söhne Chija's",
+   "items": [
+    {
+     "ref": "4:1",
+     "text": "III. Die Söhne Chija's (S. 48)"
+    }
+   ]
+  },
+  {
+   "head": "I · IV. Jonathan b. Eleazar",
+   "items": [
+    {
+     "ref": "5:1",
+     "text": "IV. Jonathan b. Eleazar (S. 58)"
+    },
+    {
+     "ref": "5:3",
+     "text": "1. Sentenzen und Sprüche. Studium der Lehre. Gebet (S. 61)"
+    },
+    {
+     "ref": "5:7",
+     "text": "2. Israel. Polemisches (S. 65)"
+    },
+    {
+     "ref": "5:10",
+     "text": "3. Exegetisches und Homiletisches (S. 68)"
+    },
+    {
+     "ref": "5:18",
+     "text": "4 (S. 78)"
+    },
+    {
+     "ref": "5:19",
+     "text": "Zu den biblischen Erzählungen und Personen (S. 78)"
+    },
+    {
+     "ref": "5:26",
+     "text": "5 (S. 85)"
+    },
+    {
+     "ref": "5:27",
+     "text": "Gott und Welt. Eschatologisches (S. 85)"
+    }
+   ]
+  },
+  {
+   "head": "I · V. Hoschaja",
+   "items": [
+    {
+     "ref": "6:1",
+     "text": "V. Hoschaja (S. 89)"
+    },
+    {
+     "ref": "6:6",
+     "text": "1. Sentenzen und Sprüche. Studium der Lehre. Gebet. Israel (S. 94)"
+    },
+    {
+     "ref": "6:11",
+     "text": "2. Exegetisches und Homiletisches (S. 97)"
+    },
+    {
+     "ref": "6:15",
+     "text": "3. Zu den biblischen Erzählungen und Personen (S. 101)"
+    },
+    {
+     "ref": "6:20",
+     "text": "4. Gott und Welt. Messianisches (S. 107)"
+    }
+   ]
+  },
+  {
+   "head": "I · VI. Jose b. Zimra",
+   "items": [
+    {
+     "ref": "7:1",
+     "text": "VI. Jose b. Zimra (S. 109)"
+    }
+   ]
+  },
+  {
+   "head": "I · VII. Simon b. Jehozadak",
+   "items": [
+    {
+     "ref": "8:1",
+     "text": "VII. Simon b. Jehozadak (S. 119)"
+    }
+   ]
+  },
+  {
+   "head": "I · VIII. Josua b. Levi",
+   "items": [
+    {
+     "ref": "9:1",
+     "text": "VIII. Josua b. Levi (S. 124)"
+    },
+    {
+     "ref": "9:8",
+     "text": "1. Sentenzen und Sprüche (S. 132)"
+    },
+    {
+     "ref": "9:17",
+     "text": "2. Das Studium der Lehre. Gebet. Gebote (S. 137)"
+    },
+    {
+     "ref": "9:25",
+     "text": "3. Israel. Rom. Die Völker (S. 142)"
+    },
+    {
+     "ref": "9:30",
+     "text": "4. Exegetisches (S. 148)"
+    },
+    {
+     "ref": "9:39",
+     "text": "5. Zu den biblischen Erzählungen und Personen (S. 156)"
+    },
+    {
+     "ref": "9:48",
+     "text": "6. Homiletisches (S. 169)"
+    },
+    {
+     "ref": "9:59",
+     "text": "7. Gott und Welt. Messianisches. Eschatologisches (S. 182)"
+    },
+    {
+     "ref": "9:66",
+     "text": "8. Josua b. Levi in der Legende (S. 187)"
+    }
+   ]
+  },
+  {
+   "head": "I · IX. Alexander",
+   "items": [
+    {
+     "ref": "10:1",
+     "text": "IX. Alexander (S. 195)"
+    }
+   ]
+  },
+  {
+   "head": "I · X. Jochanan",
+   "items": [
+    {
+     "ref": "11:1",
+     "text": "X. Jochanan (S. 205)"
+    },
+    {
+     "ref": "11:21",
+     "text": "1. Sentenzen und Sprüche (S. 225)"
+    },
+    {
+     "ref": "11:33",
+     "text": "2. Das Studium der Lehre (S. 234)"
+    },
+    {
+     "ref": "11:41",
+     "text": "3. Das Gebet. Die Gebote (S. 241)"
+    },
+    {
+     "ref": "11:49",
+     "text": "4. Israel. Heidenthum. Rom. Götzendienst. Polemisches. Proselyten (S. 247)"
+    },
+    {
+     "ref": "11:61",
+     "text": "5. Die heilige Schrift. Schriftliche und mündliche Lehre. Normen. Etymologisches. Halachische Exegese (S. 258)"
+    },
+    {
+     "ref": "11:69",
+     "text": "6. Exegetisches (S. 268)"
+    },
+    {
+     "ref": "11:75",
+     "text": "7. Zu den biblischen Personen und Erzählungen (S. 278)"
+    },
+    {
+     "ref": "11:91",
+     "text": "8. Homiletisches (S. 297)"
+    },
+    {
+     "ref": "11:104",
+     "text": "9. Zum Hohenliede und den Klageliedern. Prooemien. Gleichnisse. Gruppensätze (S. 313)"
+    },
+    {
+     "ref": "11:113",
+     "text": "10. Gott und Welt (S. 326)"
+    },
+    {
+     "ref": "11:120",
+     "text": "11. Messianisches. Eschatologisches (S. 333)"
+    },
+    {
+     "ref": "11:126",
+     "text": "12. Pseudepigraphisches (S. 338)"
+    }
+   ]
+  },
+  {
+   "head": "I · XI. Simon b. Lakisch",
+   "items": [
+    {
+     "ref": "12:1",
+     "text": "XI. Simon b. Lakisch (S. 340)"
+    },
+    {
+     "ref": "12:10",
+     "text": "1. Sentenzen und Sprüche (S. 354)"
+    },
+    {
+     "ref": "12:20",
+     "text": "2. Das Studium der Lehre. Gebet. Gebote (S. 362)"
+    },
+    {
+     "ref": "12:30",
+     "text": "3. Israel (S. 369)"
+    },
+    {
+     "ref": "12:36",
+     "text": "4. Exegetisches (S. 374)"
+    },
+    {
+     "ref": "12:48",
+     "text": "5. Zu den biblischen Personen und Erzählungen (S. 383)"
+    },
+    {
+     "ref": "12:53",
+     "text": "6. Homiletisches (S. 389)"
+    },
+    {
+     "ref": "12:63",
+     "text": "7. Gruppensätze. Gleichnisse. Agadische Kühnheiten (S. 403)"
+    },
+    {
+     "ref": "12:69",
+     "text": "8. Gott und Welt. Eschatologisches (S. 410)"
+    }
+   ]
+  },
+  {
+   "head": "I · XII. Jose b. Chanina",
+   "items": [
+    {
+     "ref": "13:1",
+     "text": "XII. Jose b. Chanina (S. 419)"
+    },
+    {
+     "ref": "13:3",
+     "text": "1. Sentenzen. Studium der Lehre. Gebet. Gebote (S. 423)"
+    },
+    {
+     "ref": "13:10",
+     "text": "2. Israel. Heidenthum. Messianisches (S. 428)"
+    },
+    {
+     "ref": "13:16",
+     "text": "3. Exegetisches und Homiletisches (S. 432)"
+    },
+    {
+     "ref": "13:26",
+     "text": "4. Zu den biblischen Personen und Erzählungen (S. 442)"
+    }
+   ]
+  },
+  {
+   "head": "I · XIII. Chama b. Chanina",
+   "items": [
+    {
+     "ref": "14:1",
+     "text": "XIII. Chama b. Chanina (S. 447)"
+    },
+    {
+     "ref": "14:3",
+     "text": "1. Sentenzen und Sprüche. Studium der Lehre. Gebet (S. 449)"
+    },
+    {
+     "ref": "14:7",
+     "text": "2. Israel. Heidenthum. Messianisches (S. 453)"
+    },
+    {
+     "ref": "14:11",
+     "text": "3. Exegetisches und Homiletisches (S. 458)"
+    },
+    {
+     "ref": "14:19",
+     "text": "4. Zu den biblischen Personen und Erzählungen (S. 469)"
+    }
+   ]
+  },
+  {
+   "head": "I · XIV. Samuel b. Nachman",
+   "items": [
+    {
+     "ref": "15:1",
+     "text": "XIV. Samuel b. Nachman (S. 477)"
+    },
+    {
+     "ref": "15:7",
+     "text": "1. Sentenzen und Sprüche (S. 484)"
+    },
+    {
+     "ref": "15:13",
+     "text": "2. Das Studium der Lehre. Gebet. Sabbath (S. 490)"
+    },
+    {
+     "ref": "15:18",
+     "text": "3. Israel. Die Völker. Die Weltreiche. Rom. Proselyten (S. 493)"
+    },
+    {
+     "ref": "15:25",
+     "text": "2. Allgemeines zur h. Schrift. Normen. Exegetisches (S. 500)"
+    },
+    {
+     "ref": "15:34",
+     "text": "5. Zu den biblischen Personen und Erzählungen (S. 510)"
+    },
+    {
+     "ref": "15:40",
+     "text": "6. Homiletisches (S. 525)"
+    },
+    {
+     "ref": "15:48",
+     "text": "7. Homiletische Gruppensätze (S. 539)"
+    },
+    {
+     "ref": "15:53",
+     "text": "8. Gott und Welt. Messianisches. Eschatologisches (S. 544)"
+    }
+   ]
+  },
+  {
+   "head": "I · XV. Simlai",
+   "items": [
+    {
+     "ref": "16:1",
+     "text": "XV. Simlai (S. 552)"
+    }
+   ]
+  },
+  {
+   "head": "I · Anhang",
+   "items": [
+    {
+     "ref": "17:1",
+     "text": "Anhang (S. 567)"
+    },
+    {
+     "ref": "17:2",
+     "text": "Ergänzung (S. 567)"
+    },
+    {
+     "ref": "17:3",
+     "text": "zu Z. Frankel's Verzeichnisse der im jer. Talmud erwähnten Amoräer. (מבוא הירושלמי p. 55 b — 131 b) (S. 567)"
+    }
+   ]
+  },
+  {
+   "head": "I · Ergänzungen und Berichtigungen",
+   "items": [
+    {
+     "ref": "18:1",
+     "text": "Ergänzungen und Berichtigungen (S. 571)"
+    }
+   ]
+  },
+  {
+   "head": "I · Register",
+   "items": [
+    {
+     "ref": "19:1",
+     "text": "Register (S. 574)"
+    },
+    {
+     "ref": "19:2",
+     "text": "A. Amoräer (S. 574)"
+    },
+    {
+     "ref": "19:252",
+     "text": "B. Tannaiten (S. 580)"
+    }
+   ]
+  },
+  {
+   "head": "I · Sachregister",
+   "items": [
+    {
+     "ref": "20:1",
+     "text": "Sachregister (S. 582)"
+    }
+   ]
+  },
+  {
+   "head": "I · Inhalt",
+   "items": [
+    {
+     "ref": "21:1",
+     "text": "Inhalt (S. 587)"
+    }
+   ]
+  },
+  {
+   "head": "II · Vorwort",
+   "items": [
+    {
+     "ref": "22:1",
+     "text": "Vorwort (S. 587)"
+    },
+    {
+     "ref": "22:1",
+     "text": "Vorwort"
+    }
+   ]
+  },
+  {
+   "head": "II · Inhalt",
+   "items": [
+    {
+     "ref": "23:1",
+     "text": "Inhalt (II, S. VII)"
+    }
+   ]
+  },
+  {
+   "head": "II · I. Eleazar b. Pedath",
+   "items": [
+    {
+     "ref": "24:1",
+     "text": "I. Eleazar b. Pedath (II, S. 1)"
+    },
+    {
+     "ref": "24:11",
+     "text": "I. Sentenzen und Sprüche (II, S. 12)"
+    },
+    {
+     "ref": "24:24",
+     "text": "2. Das Studium der Lehre. Schriftliche u. mündliche Lehre (II, S. 27)"
+    },
+    {
+     "ref": "24:29",
+     "text": "3. Israel. Die Völker (II, S. 32)"
+    },
+    {
+     "ref": "24:33",
+     "text": "4. Exegetisches (II, S. 37)"
+    },
+    {
+     "ref": "24:43",
+     "text": "5. Zu den biblischen Personen und Erzählungen (II, S. 50)"
+    },
+    {
+     "ref": "24:53",
+     "text": "6. Homiletisches (II, S. 65)"
+    },
+    {
+     "ref": "24:63",
+     "text": "7. Homiletische Gruppensätze (II, S. 78)"
+    },
+    {
+     "ref": "24:69",
+     "text": "8. Gott und Welt. Messianisches. Eschatologisches (II, S. 82)"
+    }
+   ]
+  },
+  {
+   "head": "II · II. Abahu",
+   "items": [
+    {
+     "ref": "25:1",
+     "text": "II. Abahu (II, S. 88)"
+    },
+    {
+     "ref": "25:10",
+     "text": "1. Sentenzen und Sprüche (II, S. 103)"
+    },
+    {
+     "ref": "25:15",
+     "text": "2. Das Studium der Lehre. Das Gebet. Der Sabbath (II, S. 107)"
+    },
+    {
+     "ref": "25:20",
+     "text": "3. Israel. Die Völker. Polemisches (II, S. 111)"
+    },
+    {
+     "ref": "25:28",
+     "text": "4. Exegetisches (II, S. 118)"
+    },
+    {
+     "ref": "25:34",
+     "text": "5. Zu den biblischen Personen und Erzählungen (II, S. 124)"
+    },
+    {
+     "ref": "25:37",
+     "text": "6. Homiletisches (II, S. 128)"
+    },
+    {
+     "ref": "25:41",
+     "text": "7. Gott und Welt. Eschatologisches. Pseudepigraphisches (II, S. 138)"
+    }
+   ]
+  },
+  {
+   "head": "II · III. Ammi und Assi",
+   "items": [
+    {
+     "ref": "26:1",
+     "text": "III. Ammi und Assi (II, S. 143)"
+    },
+    {
+     "ref": "26:10",
+     "text": "1. Ammi (II, S. 156)"
+    },
+    {
+     "ref": "26:22",
+     "text": "2. Assi (II, S. 165)"
+    }
+   ]
+  },
+  {
+   "head": "II · IV. Chija b. Abba",
+   "items": [
+    {
+     "ref": "27:1",
+     "text": "IV. Chija b. Abba (II, S. 174)"
+    },
+    {
+     "ref": "27:7",
+     "text": "1. Das Studium der Lehre. Das Gebet. Sabbath. Israel. Eschatologisches (II, S. 181)"
+    },
+    {
+     "ref": "27:17",
+     "text": "2. Exegetisches und Homiletisches. Zu den biblischen Erzählungen (II, S. 188)"
+    },
+    {
+     "ref": "27:26",
+     "text": "3. Simon b. Abba (II, S. 201)"
+    }
+   ]
+  },
+  {
+   "head": "II · V. Jizchak",
+   "items": [
+    {
+     "ref": "28:1",
+     "text": "V. Jizchak (II, S. 205)"
+    },
+    {
+     "ref": "28:7",
+     "text": "1. Sentenzen und Sprüche (II, S. 213)"
+    },
+    {
+     "ref": "28:10",
+     "text": "2. Das Gebet. Die Gebote. Das Studium der Lehre. Schriftliche und mündliche Lehre (II, S. 217)"
+    },
+    {
+     "ref": "28:19",
+     "text": "3. Israel. Die Völker. Jerusalem (II, S. 226)"
+    },
+    {
+     "ref": "28:24",
+     "text": "4. Exegetiches (II, S. 231)"
+    },
+    {
+     "ref": "28:35",
+     "text": "5. Zu den biblischen Personen und Erzählungen (II, S. 239)"
+    },
+    {
+     "ref": "28:49",
+     "text": "6. Homiletisches (II, S. 253)"
+    },
+    {
+     "ref": "28:64",
+     "text": "7. Proemien. Gruppensätze (II, S. 275)"
+    },
+    {
+     "ref": "28:67",
+     "text": "8. Gleichnisse (II, S. 285)"
+    },
+    {
+     "ref": "28:72",
+     "text": "IX. Gott und Welt. Messianisches. Eschatologiches (II, S. 291)"
+    }
+   ]
+  },
+  {
+   "head": "II · VI. Levi",
+   "items": [
+    {
+     "ref": "29:1",
+     "text": "VI. Levi (II, S. 296)"
+    },
+    {
+     "ref": "29:9",
+     "text": "1. Sentenzen und Sprüche (II, S. 305)"
+    },
+    {
+     "ref": "29:16",
+     "text": "II. Das Studium der Lehre. Die Gebote. Das Gebet. Zum Ritualgesetz (II, S. 312)"
+    },
+    {
+     "ref": "29:23",
+     "text": "Israel. Die Völker. Rom. Jerusalem. Polemisches (II, S. 322)"
+    },
+    {
+     "ref": "29:32",
+     "text": "4. Exegetisches (II, S. 331)"
+    },
+    {
+     "ref": "29:38",
+     "text": "5. Zu den biblischen Personen und Erzählungen (II, S. 337)"
+    },
+    {
+     "ref": "29:48",
+     "text": "6. Homiletisches (II, S. 359)"
+    },
+    {
+     "ref": "29:68",
+     "text": "7. Prooemien. Gruppensätze (II, S. 391)"
+    },
+    {
+     "ref": "29:78",
+     "text": "8. Gleichnisse (II, S. 405)"
+    },
+    {
+     "ref": "29:109",
+     "text": "9. Gott und Welt. Messianisches. Eschatologisches (II, S. 424)"
+    },
+    {
+     "ref": "29:122",
+     "text": "10. Pseudepigraphisches (II, S. 434)"
+    }
+   ]
+  },
+  {
+   "head": "II · VII. Simon",
+   "items": [
+    {
+     "ref": "30:1",
+     "text": "VII. Simon (II, S. 437)"
+    },
+    {
+     "ref": "30:5",
+     "text": "1. Sentenzen und Sprüche. Gebet. Studium der Lehre. Israel. Rom (II, S. 441)"
+    },
+    {
+     "ref": "30:13",
+     "text": "2. Exegetisches (II, S. 445)"
+    },
+    {
+     "ref": "30:20",
+     "text": "3. Zu den biblischen Personen und Erzählungen (II, S. 449)"
+    },
+    {
+     "ref": "30:24",
+     "text": "4. Homiletisches (II, S. 453)"
+    },
+    {
+     "ref": "30:33",
+     "text": "5. Proemien. Gruppensätze. Gleichnisse (II, S. 465)"
+    },
+    {
+     "ref": "30:39",
+     "text": "6. Gott und Welt. Eschatologisches. Pseudepigraphisches (II, S. 472)"
+    }
+   ]
+  },
+  {
+   "head": "II · VIII. Abba b. Kahana",
+   "items": [
+    {
+     "ref": "31:1",
+     "text": "VIII. Abba b. Kahana (II, S. 475)"
+    },
+    {
+     "ref": "31:5",
+     "text": "1. Sentenzen. Die Gebote. Das Studium der Lehre. Israel (II, S. 478)"
+    },
+    {
+     "ref": "31:11",
+     "text": "2. Exegetisches (II, S. 482)"
+    },
+    {
+     "ref": "31:17",
+     "text": "3. Zu den biblischen Personen und Erzählungen (II, S. 485)"
+    },
+    {
+     "ref": "31:21",
+     "text": "4. Homiletisches (II, S. 489)"
+    },
+    {
+     "ref": "31:29",
+     "text": "5. Prooemien. Gruppensätze. Gleichnisse (II, S. 501)"
+    },
+    {
+     "ref": "31:35",
+     "text": "6. Gott und Welt. Eschatologisches (II, S. 510)"
+    }
+   ]
+  },
+  {
+   "head": "II · IX. Chanina b. Papa",
+   "items": [
+    {
+     "ref": "32:1",
+     "text": "IX. Chanina b. Papa (II, S. 513)"
+    },
+    {
+     "ref": "32:6",
+     "text": "1. Sentenzen. Das Studium der Lehre. Israel. Eschatologisches (II, S. 517)"
+    },
+    {
+     "ref": "32:12",
+     "text": "2. Exegetisches und Homiletisches. Prooemien. Zu den biblischen Personen und Erzählungen (II, S. 522)"
+    }
+   ]
+  },
+  {
+   "head": "II · Register",
+   "items": [
+    {
+     "ref": "33:1",
+     "text": "Register (II, S. 533)"
+    },
+    {
+     "ref": "33:2",
+     "text": "A. Amoräer (II, S. 533)"
+    },
+    {
+     "ref": "33:265",
+     "text": "B. Tannaiten (II, S. 539)"
+    }
+   ]
+  },
+  {
+   "head": "II · Sachregister",
+   "items": [
+    {
+     "ref": "34:1",
+     "text": "Sachregister (II, S. 540)"
+    }
+   ]
+  },
+  {
+   "head": "II · Berichtigungen",
+   "items": [
+    {
+     "ref": "35:1",
+     "text": "Berichtigungen (II, S. 545)"
+    }
+   ]
+  }
+ ]
+}

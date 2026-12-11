@@ -1680,6 +1680,7 @@
     'ganzes Kapitel': 'whole chapter',
     'Talmudische Archäologie (Krauss)': 'Talmudic Archaeology (Krauss)',
     'Agada der Tannaiten (Bacher)': 'Aggadah of the Tannaim (Bacher)',
+    'Agada (Bacher)': 'Aggadah (Bacher)',
     'Flora der Juden (Löw)': 'Flora of the Jews (Löw)',
     'Kommentare zu': 'Commentaries on',
     'Segment': 'Segment',

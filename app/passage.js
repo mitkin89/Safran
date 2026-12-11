@@ -11,6 +11,7 @@
   const KRAUSS = 'Talmudische Archäologie'; // Krauss: eigenes Fach wie Ginzbergs Legenden
   const LOEW = 'Flora der Juden'; // Löw: eigenes Fach wie Krauss
   const BACHER = 'Agada der Tannaiten'; // Bacher: eigenes Fach wie Krauss
+  const BACHER_WORKS = [BACHER, 'Agada der palästinensischen Amoräer']; // alle Werke Bachers im selben Fach
   const JOSEPHUS = ['The Antiquities of the Jews', 'The War of the Jews', 'Against Apion', 'The Life of Flavius Josephus'];
   const CAT = {
     parallels: new Set(['tanakh', 'parallelstellen', 'second temple', 'targum', 'apocrypha']),
@@ -28,7 +29,7 @@
     if (String(x.other).startsWith(LEG + ' ')) return 'legends';
     if (bookOf(x.other) === KRAUSS) return 'krauss';
     if (bookOf(x.other) === LOEW) return 'loew';
-    if (bookOf(x.other) === BACHER) return 'bacher';
+    if (BACHER_WORKS.includes(bookOf(x.other))) return 'bacher';
     if (JOSEPHUS.includes(bookOf(x.other))) return 'parallels';
     if (CAT.parallels.has(cat)) return 'parallels';
     if (CAT.rabbinic.has(cat)) return 'rabbinic';
@@ -185,6 +186,6 @@
     return { n, shown: BOXES.filter(b => n[b] > 0), total: BOXES.reduce((s, b) => s + n[b], 0) };
   }
 
-  const api = { isFunction:pos=>FUNC.test(pos||''), BOXES, KRAUSS, LOEW, BACHER, stats, rabbinicGroup, RGROUPS, boxOf, sourceOf, classify, commentators, words, bare, outlineAt, spans, secNo, notesAt, placesAt, topicsAt, summary, bookOf };
+  const api = { isFunction:pos=>FUNC.test(pos||''), BOXES, KRAUSS, LOEW, BACHER, BACHER_WORKS, stats, rabbinicGroup, RGROUPS, boxOf, sourceOf, classify, commentators, words, bare, outlineAt, spans, secNo, notesAt, placesAt, topicsAt, summary, bookOf };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.Passage = api;
 })();

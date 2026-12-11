@@ -8,18 +8,22 @@ Band II zitiert Band I nach der ersten Auflage („oben I, 407“): solche Verwe
 Aufruf: python3 tools/bacher/build.py SEITEN_BAND_I SEITEN_BAND_II AUSGABEORDNER  (schreibt text.json, outline.json, report.txt)"""
 import json, os, re, sys, glob, html, unicodedata
 
-SRC1 = sys.argv[1] if len(sys.argv) > 1 else '/tmp/bacher/txt'
-SRC2 = sys.argv[2] if len(sys.argv) > 2 else '/tmp/bacher2/txt'
-OUT = sys.argv[3] if len(sys.argv) > 3 else '/tmp/bacher/out'
+# Aufruf: build.py WERK AUSGABEORDNER   (WERK: tann = Agada der Tannaiten I–II, palam = Agada der palästinensischen Amoräer)
+WORK = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('/') else 'tann'
+OUT = next((a for a in sys.argv[1:] if a.startswith('/')), '/tmp/bacher/out')
 os.makedirs(OUT, exist_ok=True)
-TITLE = 'Agada der Tannaiten'
 report = []
-ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII']
-
-VOLS = [
-    {'vol': 'I', 'src': SRC1, 'toc': ['0011', '0012'], 'sub': {'IV', 'XIII'}, 'arabic': (13, 508), 'roman_from': (7, 5), 'last': 496, 'pfx': ''},
-    {'vol': 'II', 'src': SRC2, 'toc': ['0009', '0010'], 'sub': {'XIII', 'XIV', 'XVIII', 'XIX'}, 'arabic': (13, 590), 'roman_from': (9, 5), 'last': 578, 'pfx': 'II, '},
-]
+ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX']
+WORKS = {
+  'tann': {'title': 'Agada der Tannaiten', 'vols': [
+    {'vol': 'I', 'src': '/tmp/bacher/txt', 'toc': ['0011', '0012'], 'sub': {'IV', 'XIII'}, 'arabic': (13, 508), 'roman_from': (7, 5), 'last': 496, 'pfx': ''},
+    {'vol': 'II', 'src': '/tmp/bacher2/txt', 'toc': ['0009', '0010'], 'sub': {'XIII', 'XIV', 'XVIII', 'XIX'}, 'arabic': (13, 590), 'roman_from': (9, 5), 'last': 578, 'pfx': 'II, '}]},
+  'palam': {'title': 'Agada der palästinensischen Amoräer', 'vols': [
+    {'vol': 'I', 'src': '/tmp/bacherpa1/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 600, 'pfx': ''},
+    {'vol': 'II', 'src': '/tmp/bacherpa2/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 560, 'pfx': 'II, '}]},
+}
+TITLE = WORKS[WORK]['title']
+VOLS = WORKS[WORK]['vols']
 
 def first_word(x):
     w = re.sub(r'<[^>]+>', '', x).split()
@@ -39,9 +43,11 @@ def build_volume(cfg):
         i = 0
         if lines and lines[0].startswith('@page'):
             pg['page'] = lines[0][5:].strip(); i = 1
-        leaf = int(os.path.basename(fn)[:4]); a0, a1 = cfg['arabic']; r0, rn = cfg['roman_from']
-        if pg['page'] == '?' and a0 <= leaf <= a1: pg['page'] = str(leaf - 12)  # ungedruckte Seitenzahl aus der Bildfolge
-        elif pg['page'] == '?' and r0 <= leaf < a0: pg['page'] = ROMAN[rn - 1 + leaf - r0]
+        leaf = int(os.path.basename(fn)[:4])
+        if cfg['arabic']:
+            a0, a1 = cfg['arabic']; r0, rn = cfg['roman_from']
+            if pg['page'] == '?' and a0 <= leaf <= a1: pg['page'] = str(leaf - 12)  # ungedruckte Seitenzahl aus der Bildfolge
+            elif pg['page'] == '?' and r0 <= leaf < a0: pg['page'] = ROMAN[rn - 1 + leaf - r0]
         rest = lines[i:]
         if any(l.strip() in ('@blank', '@front') for l in rest[:2]):
             pg['kind'] = 'blank' if any(l.strip() == '@blank' for l in rest[:2]) else 'front'
@@ -70,6 +76,23 @@ def build_volume(cfg):
         return pg
 
     pages = [parse(f) for f in sorted(glob.glob(cfg['src'] + '/*.txt'))]
+    # ungedruckte Seitenzahl (Kapitelanfang): Vorgänger + 1; doppelt gescannte Seiten fallen weg
+    prev, seen, keep = None, set(), []
+    for pg in pages:
+        if pg['kind'] != 'text': keep.append(pg); continue
+        if pg['page'] == '?' and prev and prev.isdigit(): pg['page'] = str(int(prev) + 1)
+        elif pg['page'] == '?' and prev in ROMAN[:-1]: pg['page'] = ROMAN[ROMAN.index(prev) + 1]
+        if pg['page'] != '?' and pg['page'] in seen and pg['page'].isdigit():
+            report.append(f'{pg["file"]}: Seite {pg["page"]} doppelt gescannt, übersprungen'); continue
+        seen.add(pg['page']); prev = pg['page']; keep.append(pg)
+    pages = keep
+    # Kapitelnummer allein („## VI.“) und Name als nächste Überschrift („# Jose b. Zimra.“) zusammenfassen
+    for pg in pages:
+        b = pg['body']; i = 0
+        while i < len(b) - 1:
+            m1 = re.match(r'^#{1,3}\s+([IVXL]+)\.?\s*$', b[i]); m2 = re.match(r'^#{1,3}\s+(.*)$', b[i + 1])
+            if m1 and m2: b[i:i + 2] = ['# ' + m1.group(1) + '. ' + m2.group(1)]
+            i += 1
     # Unterkapitel aus dem Inhaltsverzeichnis: (Kapitel, Nummer) -> Name
     TOCSUB = {}; chap = None
     toc = '\n'.join(open(os.path.join(cfg['src'], t + '.txt'), encoding='utf-8').read() for t in cfg['toc'])
@@ -126,7 +149,7 @@ def build_volume(cfg):
                     new_section('Inhalt')
                 elif t_clean.rstrip('.') == 'Vorwort' and sections[-1]['title'] != 'Vorwort':
                     new_section('Vorwort')
-                elif lvl == 1 and (re.match(r'^[IVX]+\.', t_clean) or re.match(r'^(Anhang|Berichtigungen|Nachträg|Register|Sachregister)', t_clean)):
+                elif lvl == 1 and (re.match(r'^[IVX]+\.', t_clean) or re.match(r'^(Anhang|Berichtigungen|Ergänzungen|Nachträg|Register|Sachregister)', t_clean)):
                     new_section(t_clean.rstrip('.'))
                 elif lvl <= 2 and is_sub:
                     new_section(ch + '. ' + t_clean.rstrip('.'))
@@ -149,7 +172,8 @@ def build_volume(cfg):
                     w = re.match(r'[^\s,.;:!?)“]*', txt).group(0)
                     sections[-1]['paras'][-1] = prev[:mm.start(1) + 1] + w + mm.group(2) + (' ' + marker if marker else '') + txt[len(w):]
                 elif re.search(r'[A-Za-zäöüß]-$', prev) and txt[:1].islower():
-                    sections[-1]['paras'][-1] = prev[:-1] + txt + (' ' + marker if marker else '')  # Seitenmarke nach dem getrennten Wort
+                    w = re.match(r'[^\s,.;:!?)“]*', txt).group(0)
+                    sections[-1]['paras'][-1] = prev[:-1] + w + (' ' + marker if marker else '') + txt[len(w):]  # Seitenmarke nach dem getrennten Wort
                 else:
                     sections[-1]['paras'][-1] = prev + (' ' + marker if marker else '') + ' ' + txt
             else:
@@ -182,7 +206,7 @@ for cfg, secs, ols in vols:
         sections.append(s); outlines.append(o)
 # Berichtigungen/Nachträge: je Eintrag ein Absatz
 for s in sections:
-    if re.search(r'· (Berichtigungen|Nachträg)', s['title']):
+    if re.search(r'· (Berichtigungen|Ergänzungen|Nachträg)', s['title']):
         out = []
         for p in s['paras']:
             if '<b>' in p[:80]: out.append(p); continue
@@ -215,9 +239,9 @@ for s in sections:
                 return re.sub(r'(?<![\d.])(\d{1,3})(?=\.?\s*(?:—|\d{1,2}\.\s|$))', lambda m: plink(m.group(1), vol, m.group(1)), p) if inhalt else p
             name, _, pgs = p.partition('| '); pgs = pgs.replace(' | ', ', ').replace('| ', '')
             if sach:  # „I, 123, 125; II, 45“: Band vor der Zahl gilt bis zum nächsten Band; Band I nach der 1. Auflage (Randzahlen)
-                cur = ['I1']
+                cur = ['I1' if WORK == 'tann' else vol]
                 def sv(m):
-                    if m.group(1): cur[0] = 'I1' if m.group(1) == 'I' else 'II'
+                    if m.group(1): cur[0] = ('I1' if WORK == 'tann' else 'I') if m.group(1) == 'I' else 'II'
                     return (m.group(0)[:m.start(2) - m.start(0)]) + plink(m.group(2), cur[0], m.group(2))
                 pgs = re.sub(r'(?:\b(II|I)\b\.?,?\s*)?(?<![\d])(\d{1,3})(?![\d])', sv, pgs)
             else:
@@ -227,13 +251,30 @@ for s in sections:
 # Verweise im Buch: „oben S. 24“ (im selben Band), in Band II „oben I, 407“ (Band I nach der 1. Auflage), in Berichtigungen „S. 5“
 def selfref(p, vol, berichtigung=False):
     pat = r'(?:(?<=oben )|(?<=unten )|(?<=s\. )|(?<=S\. )|(?<=vgl\. )|(?<=Vgl\. ))S\.\s?(\d{1,3})(?![\d])' if not berichtigung else r'(?<![A-Za-zäöüÄÖÜß\[,])S\.\s?(\d{1,3})(?![\d])'
-    last = {'I': 496, 'II': 578}[vol]
+    last = next(c['last'] for c in VOLS if c['vol'] == vol)
     p = re.sub(pat, lambda m: plink(m.group(0), vol, m.group(1)) if int(m.group(1)) <= last else m.group(0), p)
-    if vol == 'II':
-        p = re.sub(r'(?:(?<=oben )|(?<=oben, )|(?<=s\. )|(?<=Vgl\. )|(?<=vgl\. )|(?<=und )|(?<=zu ))I,\s?(\d{1,3})(?![\d])', lambda m: plink(m.group(0), 'I1', m.group(1)), p)
+    if vol == 'II':  # Band II verweist auf Band I („oben I, 407“); die Tannaiten zitieren Band I nach der 1. Auflage
+        p = re.sub(r'(?:(?<=oben )|(?<=oben, )|(?<=s\. )|(?<=Vgl\. )|(?<=vgl\. )|(?<=und )|(?<=zu ))I,\s?(\d{1,3})(?![\d])', lambda m: plink(m.group(0), 'I1' if WORK == 'tann' else 'I', m.group(1)), p)
     return p
+# Verweise auf die Agada der Tannaiten („Ag. d. Tann. I, 123“, „Ag. d. T. II, 463“): Band I nach der 1. Auflage (Randzahlen), Band II nach Seiten
+TANN = None
+if WORK != 'tann':
+    try: TANN = json.load(open('/tmp/bacher/out/pages.json'))
+    except Exception: report.append('Seitenregister der Agada der Tannaiten fehlt (erst „build.py tann“ laufen lassen)')
+def tannref(p):
+    if not TANN: return p
+    def f(m):
+        vol, n = m.group(2), int(m.group(3)); P = TANN['I1' if vol == 'I' else 'II']
+        k = n
+        while k > 0 and str(k) not in P: k -= 1
+        if k == 0: return m.group(0)
+        r = P[str(k)]
+        return m.group(1) + f'<a class="aref" data-sref="Agada der Tannaiten {r[0]}:{r[1]}">{m.group(2)}, {m.group(3)}</a>'
+    return re.sub(r'(Ag(?:ada)?\.?\s*(?:d\.|der)\s*T(?:ann(?:aiten)?)?\.?\s*)(II|I)\s*,\s*(\d{1,3})(?![\d])', f, p)
 for s in sections:
-    s['paras'] = [selfref(p, s['vol'], s['vol'] == 'I' and bool(re.search(r'· (Berichtigungen|Nachträg)', s['title']))) if not (s['vol'] == 'II' and '· Nachträg' in s['title']) else p for p in s['paras']]
+    s['paras'] = [tannref(p) for p in s['paras']]
+for s in sections:
+    s['paras'] = [selfref(p, s['vol'], s['vol'] == 'I' and bool(re.search(r'· (Berichtigungen|Ergänzungen|Nachträg)', s['title']))) if not (s['vol'] == 'II' and '· Nachträg' in s['title']) else p for p in s['paras']]
 for s in sections:
     if s['vol'] == 'II' and re.search(r'· Nachträg', s['title']):
         s['paras'] = [re.sub(r'^(Zu S\.\s?|„\s?„\s?)(\d{1,3})(?![\d])', lambda m: m.group(1) + plink(m.group(2), 'I1', m.group(2)), p) for p in s['paras']]
@@ -254,15 +295,29 @@ GHOVER = {
   'Jellinek': 'A. Jellinek, Bet ha-Midrasch, Leipzig und Wien 1853–1877',
   'Brüll': 'J. Brüll, Mebo ha-Mischna (Einleitung in die Mischna), Frankfurt a. M. 1876–1885',
 }
-def hover(p):
+def hover(p):  # nur im Text, nicht in Tags und nicht in Verweisen
+    out, ina = [], 0
+    for part in re.split(r'(<[^>]+>)', p):
+        if part.startswith('<'):
+            if re.match(r'<a[\s>]', part): ina += 1
+            elif part.startswith('</a'): ina = max(0, ina - 1)
+            out.append(part)
+        else: out.append(part if ina else hover_text(part))
+    return ''.join(out)
+def hover_text(p):
     p = re.sub(r'(?<![\wäöü])((?:Die )?Ag(?:ada|\.)\s*(?:d\.|der)\s*(pal|p|palästinensischen|bab|b|babylonischen)\.?\s*Am(?:or|m)?\.?)',
                lambda m: f'<abbr class="gab kbib" data-t="{HOVER["bab" if m.group(2).startswith("b") else "pal"]}">{m.group(1)}</abbr>', p)
     def g(m):
         v = GHOVER.get(m.group(1))
         return f'<abbr class="gab kbib" data-t="{v}">{m.group(0)}</abbr>' if v else m.group(0)
+    return p
+def hover_names(p):
+    def g(m):
+        v = GHOVER.get(m.group(1))
+        return f'<abbr class="gab kbib" data-t="{v}">{m.group(0)}</abbr>' if v else m.group(0)
     return re.sub(r'<i>(' + '|'.join(GHOVER) + r')</i>(?=,?\s*(?:[IVX]+\b|\d|S\.|p\.|s\. v\.|Wörterb|Wörterbuch))', g, p)
 for s in sections:
-    s['paras'] = [hover(p) for p in s['paras']]
+    s['paras'] = [hover_names(hover(p)) for p in s['paras']]
 
 json.dump({'sections': [s['title'] for s in sections], 'text': [s['paras'] for s in sections]}, open(OUT + '/text.json', 'w'), ensure_ascii=False)
 # Gliederung: je Abschnitt ein Kopf mit Anfangsseite, darunter die Zwischenüberschriften
@@ -277,6 +332,7 @@ for i, (s, o) in enumerate(zip(sections, outlines)):
     ol_secs.append({'head': s['title'], 'items': items})
 json.dump(ol_secs, open(OUT + '/outline.json', 'w'), ensure_ascii=False, indent=0)
 open(OUT + '/report.txt', 'w').write('\n'.join(report))
+json.dump({k: {str(n): v for n, v in d.items()} for k, d in PAGE.items()}, open(OUT + '/pages.json', 'w'))
 print(len(sections), 'Abschnitte,', sum(len(s['paras']) for s in sections), 'Absätze,', len(report), 'Meldungen')
 if '-v' in sys.argv:
     for s in sections: print(' ', s['title'], len(s['paras']))
