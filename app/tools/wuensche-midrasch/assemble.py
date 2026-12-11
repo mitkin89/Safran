@@ -48,14 +48,12 @@ for p in pages:
         else: notes[cur].append(l.strip())
     P[p] = {'body': body, 'notes': notes, 'cont': cont}
 
-prev = None
+last = None  # letzte Fußnote (Liste), auch über mehrere Seiten
 for p in sorted(P):
     if P[p]['cont']:
-        if prev is not None and P[prev]['notes']:
-            k = list(P[prev]['notes'])[-1]; P[prev]['notes'][k] += P[p]['cont']
-        else:
-            print('Fortsetzung ohne Vorgänger', p, file=sys.stderr)
-    prev = p
+        if last is not None: last += P[p]['cont']
+        else: print('Fortsetzung ohne Vorgänger', p, file=sys.stderr)
+    if P[p]['notes']: last = P[p]['notes'][list(P[p]['notes'])[-1]]
 
 segs, pagepos = [], []
 for p in sorted(P):

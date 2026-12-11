@@ -13874,6 +13874,19 @@
    ],
    "kind": "de",
    "hash": "38eb0e233340a25056c8289eadb8357b0b423bbe"
+  },
+  {
+   "rel": "own/Midrash Tehillim/de/Midrasch Tehillim, deutsch von A. Wünsche, Trier 1892–1893 (Transkription mit Claude).json",
+   "title": "Midrash Tehillim",
+   "heTitle": "מדרש תהילים",
+   "language": "English",
+   "versionTitle": "Midrasch Tehillim, deutsch von A. Wünsche, Trier 1892–1893 (Transkription mit Claude)",
+   "categories": [
+    "Midrash",
+    "Aggadah"
+   ],
+   "kind": "de",
+   "hash": "9f57393174cf16a6531daab8a7ad1611dd9e1a0a"
   }
  ]
 }
