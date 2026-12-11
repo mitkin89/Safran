@@ -47,6 +47,9 @@ window.PORTRAITS = [
   { match: 'Krauss', img: 'krauss.jpg', name: 'Samuel Krauss (1866–1948)' },
   { match: 'Löw, Die Flora', img: 'loew.jpg', name: 'Immanuel Löw (1854–1944)' },
   { match: 'Bacher, Die Agada', img: 'bacher.jpg', name: 'Wilhelm Bacher (1850–1913)' },
+  { match: 'Bacher, Rabbanan', img: 'bacher.jpg', name: 'Wilhelm Bacher (1850–1913)' },
+  { match: 'Bacher, Tradition und Tradenten', img: 'bacher.jpg', name: 'Wilhelm Bacher (1850–1913)' },
+  { match: 'Bacher, Die exegetische Terminologie', img: 'bacher.jpg', name: 'Wilhelm Bacher (1850–1913)' },
   { match: 'Löw, Flora der Juden', img: 'loew.jpg', name: 'Immanuel Löw (1854–1944)' }, // Register-Wörterbuch und Pflanzen-Steckbriefe
   { match: 'Hamburger', img: 'hamburger.jpg', name: 'Jacob Hamburger (1826–1911)' },
   { match: 'Gesenius', img: 'gesenius.jpg', name: 'Wilhelm Gesenius (1786–1842)' },

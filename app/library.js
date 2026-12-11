@@ -3719,7 +3719,7 @@
   }
   const baOl = {}, baIdx = {}; // Gliederungen der Werke Bachers (je Titel, beim ersten Bedarf geladen)
   const baWork = ref => (window.Passage.BACHER_WORKS || [window.Passage.BACHER]).find(t => String(ref).startsWith(t + ' ')) || '';
-  const BA_SHORT = { 'Agada der Tannaiten': 'Ag. d. Tann.', 'Agada der palästinensischen Amoräer': 'Ag. d. pal. Am.', 'Agada der babylonischen Amoräer': 'Ag. d. bab. Am.' };
+  const BA_SHORT = { 'Agada der Tannaiten': 'Ag. d. Tann.', 'Agada der palästinensischen Amoräer': 'Ag. d. pal. Am.', 'Agada der babylonischen Amoräer': 'Ag. d. bab. Am.', 'Agada der Gelehrten': 'Rabbanan', 'Tradition und Tradenten': 'Trad. u. Trad.', 'Exegetische Terminologie der jüdischen Traditionsliteratur': 'Terminologie' };
   function baLabel(ref) { // „Agada der Tannaiten 22:5“ -> { t: '2. Exegetisches (S. 280)', head: 'I · XII. Akiba b. Joseph', par: 5, work }
     const w = baWork(ref), ol = baOl[w]; if (!w || !ol) return null;
     if (!baIdx[w]) { const ix = baIdx[w] = []; for (const s of ol.sections || []) for (const it of s.items || []) { const m = String(it.ref).match(/^(\d+):(\d+)/); if (m) ix.push([+m[1] * 100000 + +m[2], it.text, s.head]); } ix.sort((a, b) => a[0] - b[0]); }

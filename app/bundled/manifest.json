@@ -7085,17 +7085,17 @@
    "hash": "d90f2ed5a8f0a31d500eba8d7ee9af6ef0d7f677"
   },
   {
-   "rel": "own/Agada der babylonischen Amoräer/de/Wilhelm Bacher, Die Agada der babylonischen Amoräer (Straßburg 1878) – Transkription mit Claude.json",
+   "rel": "own/Agada der babylonischen Amoräer/de/Wilhelm Bacher, Die Agada der babylonischen Amoräer (Straßburg 1878, mit den Ergänzungen von 1913) – Transkription mit Claude.json",
    "title": "Agada der babylonischen Amoräer",
    "heTitle": "אגדת אמוראי בבל",
    "language": "English",
-   "versionTitle": "Wilhelm Bacher, Die Agada der babylonischen Amoräer (Straßburg 1878) – Transkription mit Claude",
+   "versionTitle": "Wilhelm Bacher, Die Agada der babylonischen Amoräer (Straßburg 1878, mit den Ergänzungen von 1913) – Transkription mit Claude",
    "categories": [
     "Eigene Texte",
     "Nachschlagewerke"
    ],
    "kind": "de",
-   "hash": "6c31bd98fda08e1dba625353f12da2a28a46cbbf"
+   "hash": "226479e332a34f9baaa71afb992390069f004bfc"
   },
   {
    "rel": "own/Agada der Tannaiten und Amoräer, Bibelstellenregister/de/Wilhelm Bacher, Die Agada der Tannaiten und Amoräer. Bibelstellenregister (Straßburg 1902) – Transkription mit Claude.json",
@@ -7109,6 +7109,45 @@
    ],
    "kind": "de",
    "hash": "3f5d7663851314efabb96bd8e4442f4402d4873e"
+  },
+  {
+   "rel": "own/Exegetische Terminologie der jüdischen Traditionsliteratur/de/Wilhelm Bacher, Die exegetische Terminologie der jüdischen Traditionsliteratur, Teile I–II (Leipzig 1899 und 1905) – Transkription mit Claude.json",
+   "title": "Exegetische Terminologie der jüdischen Traditionsliteratur",
+   "heTitle": "ערכי מדרש",
+   "language": "English",
+   "versionTitle": "Wilhelm Bacher, Die exegetische Terminologie der jüdischen Traditionsliteratur, Teile I–II (Leipzig 1899 und 1905) – Transkription mit Claude",
+   "categories": [
+    "Eigene Texte",
+    "Nachschlagewerke"
+   ],
+   "kind": "de",
+   "hash": "f2267d96cc8f0b3920b6efb0496f7ea7d370407c"
+  },
+  {
+   "rel": "own/Agada der Gelehrten/de/Wilhelm Bacher, Rabbanan. Die Gelehrten der Tradition – Die Agada der Gelehrten (Straßburg 1914) – Transkription mit Claude.json",
+   "title": "Agada der Gelehrten",
+   "heTitle": "רבנן",
+   "language": "English",
+   "versionTitle": "Wilhelm Bacher, Rabbanan. Die Gelehrten der Tradition – Die Agada der Gelehrten (Straßburg 1914) – Transkription mit Claude",
+   "categories": [
+    "Eigene Texte",
+    "Nachschlagewerke"
+   ],
+   "kind": "de",
+   "hash": "c438d05cdfdc2d0b95c903d53f9587b03e89080c"
+  },
+  {
+   "rel": "own/Tradition und Tradenten/de/Wilhelm Bacher, Tradition und Tradenten in den Schulen Palästinas und Babyloniens (Leipzig 1914) – Transkription mit Claude.json",
+   "title": "Tradition und Tradenten",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "Wilhelm Bacher, Tradition und Tradenten in den Schulen Palästinas und Babyloniens (Leipzig 1914) – Transkription mit Claude",
+   "categories": [
+    "Eigene Texte",
+    "Nachschlagewerke"
+   ],
+   "kind": "de",
+   "hash": "88dfcd7db320e21110dce7b8c99caad22dd3527f"
   },
   {
    "rel": "own/Graetz, Geschichte der Juden/de/Heinrich Graetz, Geschichte der Juden von den ältesten Zeiten bis auf die Gegenwart, 11 Bände (Leipzig 1853–1876; Text nach zeno.org).json",

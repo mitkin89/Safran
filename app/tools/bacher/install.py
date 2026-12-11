@@ -32,19 +32,64 @@ if WORK == 'tann':
 elif WORK == 'bab':
     TITLE = 'Agada der babylonischen Amoräer'
     HE = 'אגדת אמוראי בבל'
-    VT = 'Wilhelm Bacher, Die Agada der babylonischen Amoräer (Straßburg 1878) – Transkription mit Claude'
-    SRC = 'eigener Text (Digitalisat archive.org: dieagadaderbabyl00bach)'
+    VT = 'Wilhelm Bacher, Die Agada der babylonischen Amoräer (Straßburg 1878, mit den Ergänzungen von 1913) – Transkription mit Claude'
+    SRC = 'eigener Text (Digitalisate archive.org: dieagadaderbabyl00bach, ergnzungenundb00bach)'
     OLNOTE = 'Gliederung nach den Kapiteln und Zwischenüberschriften von W. Bacher, Die Agada der babylonischen Amoräer (1878); S. = Druckseite.'
     notes = ('Wilhelm Bacher, Die Agada der babylonischen Amoräer. Ein Beitrag zur Geschichte der Agada und zur Einleitung in den babylonischen Talmud, '
              'Straßburg (Karl J. Trübner) 1878 (zugleich im ersten Jahresbericht der Landes-Rabbinerschule in Budapest); gemeinfrei. '
              'Vorlage: Digitalisat der University of Toronto auf archive.org (dieagadaderbabyl00bach). Nach dieser ersten Ausgabe, nicht nach der zweiten (Frankfurt a. M. 1913), '
-             'zitieren Bachers spätere Bände und sein Bibelstellenregister (1902) das Werk. '
-             'Die Abschnitte folgen den Kapiteln (Inhalt, Berichtigungen, Einleitung, Kapitel I–VIII, Anhang). Die Druckseiten stehen als [S. …] im Text, die Fußnoten bei ihrem Zeichen; '
+             'zitieren Bachers spätere Bände und sein Bibelstellenregister (1902) das Werk. Die zweite Ausgabe ist ein unveränderter Neuabdruck; ihr Vorwort und Bachers Heft „Ergänzungen und Berichtigungen zur Agada der babylonischen Amoräer“ (Frankfurt a. M., J. Kauffmann 1913; Digitalisat der University of Toronto, ergnzungenundb00bach) stehen im letzten Abschnitt, die Seitenangaben dort führen an die Stelle im Band. '
+             'Die Abschnitte folgen den Kapiteln (Inhalt, Berichtigungen, Einleitung, Kapitel I–VIII, Anhang, Neuabdruck 1913). Die Druckseiten stehen als [S. …] im Text, die Fußnoten bei ihrem Zeichen; '
              'die Berichtigungen sind nicht in den Text eingearbeitet. Gesperrter Druck ist kursiv wiedergegeben. '
              'Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Lesungen tragen ein [?] '
              f'({unc} Stellen); Druckfehler sind in der Regel wie gedruckt belassen. '
              'Stellenangaben (Bibel, Mischna, Tosefta, Bavli, Jeruschalmi, Midrasch rabba) sind verlinkt, ebenso die Seitenzahlen in Inhalt und Berichtigungen und Verweise innerhalb des Werkes („oben S. 24“). '
              'Die Verweise der Agada der Tannaiten und der palästinensischen Amoräer auf dieses Werk („Ag. d. bab. Am. S. 120“) und die B-Seiten des Bibelstellenregisters führen hierher.')
+
+elif WORK == 'term':
+    TITLE = 'Exegetische Terminologie der jüdischen Traditionsliteratur'
+    HE = 'ערכי מדרש'
+    VT = 'Wilhelm Bacher, Die exegetische Terminologie der jüdischen Traditionsliteratur, Teile I–II (Leipzig 1899 und 1905) – Transkription mit Claude'
+    SRC = 'eigener Text (Digitalisate archive.org: dieltestetermino00bach, dieexegetischete0000bach_d7k2)'
+    OLNOTE = 'Gliederung nach den Buchstaben und Stichwörtern von W. Bacher, Die exegetische Terminologie der jüdischen Traditionsliteratur I (1899) und II (1905); S. = Druckseite von Teil I, II, S. = Druckseite von Teil II.'
+    notes = ('Wilhelm Bacher, Die exegetische Terminologie der jüdischen Traditionsliteratur. Erster Teil: Die bibelexegetische Terminologie der Tannaiten '
+             '(zuerst als „Die älteste Terminologie der jüdischen Schriftauslegung. Ein Wörterbuch der bibelexegetischen Kunstsprache der Tannaiten“), Leipzig (J. C. Hinrichs) 1899; '
+             'Zweiter Teil: Die bibel- und traditionsexegetische Terminologie der Amoräer, Leipzig 1905; gemeinfrei. Vorlage: Digitalisate auf archive.org '
+             '(dieltestetermino00bach, Princeton Theological Seminary Library; dieexegetischete0000bach_d7k2). '
+             'Die Abschnitte folgen den Buchstaben, zuerst Teil I („I · …“), dann Teil II („II · …“) mit Nachträgen und Register; jedes Stichwort steht in der Gliederung. '
+             'Die Druckseiten stehen als [S. …] (Teil I) bzw. [II, S. …] (Teil II) im Text, die Fußnoten bei ihrem Zeichen. '
+             'Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Lesungen tragen ein [?] '
+             f'({unc} Stellen); Druckfehler sind in der Regel wie gedruckt belassen. '
+             'Stellenangaben (Bibel, Mischna, Tosefta, Talmud, Midrasch) sind verlinkt, ebenso Verweise innerhalb des Werkes und Bachers Kurzzitate seiner Agada-Bände („A. T. I², 149“, „A. P. III, 770“, „Ag. bab. Am. 45“).')
+
+elif WORK == 'rab':
+    TITLE = 'Agada der Gelehrten'
+    HE = 'רבנן'
+    VT = 'Wilhelm Bacher, Rabbanan. Die Gelehrten der Tradition – Die Agada der Gelehrten (Straßburg 1914) – Transkription mit Claude'
+    SRC = 'eigener Text (Digitalisat archive.org: rabbanandiegeleh00bachuoft)'
+    OLNOTE = 'Gliederung nach den Kapiteln und Zwischenüberschriften von W. Bacher, Die Agada der Gelehrten (1914); S. = Druckseite.'
+    notes = ('Wilhelm Bacher, Rabbanan. Die Gelehrten der Tradition. Die Agada der Gelehrten. Beitrag zur Geschichte der anonymen Agada, '
+             'Straßburg (Karl J. Trübner) 1914 (zugleich im 37. Jahresbericht der Landes-Rabbinerschule in Budapest, aus dem Nachlass herausgegeben von Ludwig Blau); gemeinfrei. '
+             'Vorlage: Digitalisat der University of Toronto auf archive.org (rabbanandiegeleh00bachuoft). '
+             'Die Abschnitte folgen dem Inhaltsverzeichnis (Vorbemerkung, Einleitung, I. Agadische Kontroversen der Gelehrten, II. Agadasätze der Gelehrten, Berichtigungen). '
+             'Die Druckseiten stehen als [S. …] im Text, die Fußnoten bei ihrem Zeichen. '
+             'Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Lesungen tragen ein [?] '
+             f'({unc} Stellen); Druckfehler sind in der Regel wie gedruckt belassen. '
+             'Stellenangaben (Bibel, Mischna, Tosefta, Talmud, Midrasch) sind verlinkt, ebenso Verweise innerhalb des Werkes und Bachers Kurzzitate seiner Agada-Bände („A. T. I², 149“, „A. P. III, 770“, „Ag. bab. Am. 45“).')
+
+elif WORK == 'trad':
+    TITLE = 'Tradition und Tradenten'
+    HE = ''
+    VT = 'Wilhelm Bacher, Tradition und Tradenten in den Schulen Palästinas und Babyloniens (Leipzig 1914) – Transkription mit Claude'
+    SRC = 'eigener Text (Digitalisat archive.org: traditionundtrad00bach)'
+    OLNOTE = 'Gliederung nach den Kapiteln und Zwischenüberschriften von W. Bacher, Tradition und Tradenten (1914); S. = Druckseite.'
+    notes = ('Wilhelm Bacher, Tradition und Tradenten in den Schulen Palästinas und Babyloniens. Studien und Materialien zur Entstehungsgeschichte des Talmuds '
+             '(Schriften herausgegeben von der Gesellschaft zur Förderung der Wissenschaft des Judentums), Leipzig (Gustav Fock) 1914; gemeinfrei. '
+             'Vorlage: Digitalisat der University of Toronto auf archive.org (traditionundtrad00bach). '
+             'Die Abschnitte folgen den Kapiteln. Die Druckseiten stehen als [S. …] im Text, die Fußnoten bei ihrem Zeichen. '
+             'Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Lesungen tragen ein [?] '
+             f'({unc} Stellen); Druckfehler sind in der Regel wie gedruckt belassen. '
+             'Stellenangaben (Bibel, Mischna, Tosefta, Talmud, Midrasch) sind verlinkt, ebenso Verweise innerhalb des Werkes und Bachers Kurzzitate seiner Agada-Bände („A. T. I², 149“, „A. P. III, 770“, „Ag. bab. Am. 45“).')
 
 elif WORK == 'breg':
     TITLE = 'Agada der Tannaiten und Amoräer, Bibelstellenregister'
@@ -87,7 +132,7 @@ m = json.load(open(mp, encoding='utf-8'))
 old = [k for k, x in enumerate(m['items']) if x['title'] == TITLE]
 items = [x for x in m['items'] if x['title'] != TITLE]
 # vorhandener Eintrag bleibt an seiner Stelle, ein neuer kommt hinter Löw und die übrigen Werke Bachers
-i = old[0] - 1 if old else [k for k, x in enumerate(items) if x['title'] in ('Flora der Juden', 'Agada der Tannaiten', 'Agada der palästinensischen Amoräer', 'Agada der babylonischen Amoräer')][-1]
+i = old[0] - 1 if old else [k for k, x in enumerate(items) if x['title'] in ('Flora der Juden', 'Agada der Tannaiten', 'Agada der palästinensischen Amoräer', 'Agada der babylonischen Amoräer', 'Agada der Tannaiten und Amoräer, Bibelstellenregister', 'Agada der Gelehrten', 'Tradition und Tradenten', 'Exegetische Terminologie der jüdischen Traditionsliteratur')][-1]
 items.insert(i + 1, {'rel': rel, 'title': TITLE, 'heTitle': HE, 'language': 'English', 'versionTitle': VT,
                      'categories': ['Eigene Texte', 'Nachschlagewerke'], 'kind': 'de', 'hash': hashlib.sha1(buf).hexdigest()})
 m['items'] = items

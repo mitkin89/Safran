@@ -1,0 +1,469 @@
+{
+ "book": "Agada der Gelehrten",
+ "title": "רבנן",
+ "note": "Gliederung nach den Kapiteln und Zwischenüberschriften von W. Bacher, Die Agada der Gelehrten (1914); S. = Druckseite.",
+ "sections": [
+  {
+   "head": "Inhalt",
+   "items": [
+    {
+     "ref": "1:1",
+     "text": "Inhalt"
+    }
+   ]
+  },
+  {
+   "head": "Vorbemerkung",
+   "items": [
+    {
+     "ref": "2:1",
+     "text": "Vorbemerkung"
+    }
+   ]
+  },
+  {
+   "head": "Einleitung",
+   "items": [
+    {
+     "ref": "3:1",
+     "text": "Einleitung (S. 1)"
+    },
+    {
+     "ref": "3:3",
+     "text": "I (S. 2)"
+    },
+    {
+     "ref": "3:24",
+     "text": "II (S. 13)"
+    }
+   ]
+  },
+  {
+   "head": "I. Agadische Kontroversen der Gelehrten",
+   "items": [
+    {
+     "ref": "4:1",
+     "text": "I. Agadische Kontroversen der Gelehrten (S. 17)"
+    },
+    {
+     "ref": "4:2",
+     "text": "A. Tannaiten (S. 17)"
+    },
+    {
+     "ref": "4:3",
+     "text": "1. Akiba (S. 17)"
+    },
+    {
+     "ref": "4:5",
+     "text": "2. Die Schüler Akibas (S. 18)"
+    },
+    {
+     "ref": "4:20",
+     "text": "3. Jehuda und Nechemja (S. 23)"
+    },
+    {
+     "ref": "4:34",
+     "text": "4. Spätere Tannaiten (S. 30)"
+    },
+    {
+     "ref": "4:35",
+     "text": "Jehuda I (S. 30)"
+    },
+    {
+     "ref": "4:37",
+     "text": "Benaja (S. 31)"
+    },
+    {
+     "ref": "4:39",
+     "text": "Simai (S. 31)"
+    },
+    {
+     "ref": "4:41",
+     "text": "B. Amoräer (S. 31)"
+    },
+    {
+     "ref": "4:42",
+     "text": "1. Die älteren palästinensischen Amoräer (S. 31)"
+    },
+    {
+     "ref": "4:43",
+     "text": "Chanina b. Chama (S. 31)"
+    },
+    {
+     "ref": "4:45",
+     "text": "Jannai (S. 32)"
+    },
+    {
+     "ref": "4:47",
+     "text": "Hoschaja (S. 32)"
+    },
+    {
+     "ref": "4:49",
+     "text": "Zabdai b. Levi (S. 32)"
+    },
+    {
+     "ref": "4:51",
+     "text": "Alexander (S. 33)"
+    },
+    {
+     "ref": "4:53",
+     "text": "Josua b. Levi (S. 33)"
+    },
+    {
+     "ref": "4:66",
+     "text": "2. Jochanan und seine Zeitgenossen (S. 35)"
+    },
+    {
+     "ref": "4:67",
+     "text": "Jochanan (S. 35)"
+    },
+    {
+     "ref": "4:75",
+     "text": "Jochanan und Simon b. Lakisch (S. 38)"
+    },
+    {
+     "ref": "4:77",
+     "text": "Simon b. Lakisch (S. 39)"
+    },
+    {
+     "ref": "4:80",
+     "text": "Jose b. Chanina (S. 39)"
+    },
+    {
+     "ref": "4:82",
+     "text": "Chama b. Chanina (S. 40)"
+    },
+    {
+     "ref": "4:84",
+     "text": "Jehuda II (S. 40)"
+    },
+    {
+     "ref": "4:86",
+     "text": "Simlai (S. 40)"
+    },
+    {
+     "ref": "4:88",
+     "text": "Samuel b. Nachman (S. 41)"
+    },
+    {
+     "ref": "4:93",
+     "text": "3. Die Schüler Jochanans (S. 42)"
+    },
+    {
+     "ref": "4:94",
+     "text": "Abahu (S. 42)"
+    },
+    {
+     "ref": "4:96",
+     "text": "Assi (S. 43)"
+    },
+    {
+     "ref": "4:99",
+     "text": "Jizchak (S. 43)"
+    },
+    {
+     "ref": "4:101",
+     "text": "Levi (S. 44)"
+    },
+    {
+     "ref": "4:105",
+     "text": "Simon (b. Pazzi) (S. 46)"
+    },
+    {
+     "ref": "4:107",
+     "text": "Abba b. Kahana (S. 47)"
+    },
+    {
+     "ref": "4:111",
+     "text": "Chanina b. Papa (S. 48)"
+    },
+    {
+     "ref": "4:115",
+     "text": "4. Die palästinensischen Amoräer des vierten Jahrhunderts (S. 49)"
+    },
+    {
+     "ref": "4:116",
+     "text": "Chelbo (S. 49)"
+    },
+    {
+     "ref": "4:118",
+     "text": "Aibo (S. 49)"
+    },
+    {
+     "ref": "4:121",
+     "text": "Jirmeja (S. 51)"
+    },
+    {
+     "ref": "4:123",
+     "text": "Acha (S. 51)"
+    },
+    {
+     "ref": "4:126",
+     "text": "Jehuda b. Simon (= J. b. Pazzi) (S. 53)"
+    },
+    {
+     "ref": "4:129",
+     "text": "Judan (S. 56)"
+    },
+    {
+     "ref": "4:132",
+     "text": "Huna (S. 56)"
+    },
+    {
+     "ref": "4:135",
+     "text": "Josua b. Nechemja (S. 57)"
+    },
+    {
+     "ref": "4:137",
+     "text": "Berechja (S. 57)"
+    },
+    {
+     "ref": "4:140",
+     "text": "Abin (S. 58)"
+    },
+    {
+     "ref": "4:142",
+     "text": "Tanchuma (S. 59)"
+    },
+    {
+     "ref": "4:144",
+     "text": "5. Verschiedene paläst. Amoräer des 3. und 4. Jahrhunderts (S. 59)"
+    },
+    {
+     "ref": "4:145",
+     "text": "Abba (S. 59)"
+    },
+    {
+     "ref": "4:147",
+     "text": "Abina (S. 59)"
+    },
+    {
+     "ref": "4:149",
+     "text": "Adda b. Chunia (S. 60)"
+    },
+    {
+     "ref": "4:151",
+     "text": "Chama b. Ukba (S. 60)"
+    },
+    {
+     "ref": "4:153",
+     "text": "Chanina b. Jizchak (S. 60)"
+    },
+    {
+     "ref": "4:155",
+     "text": "Chilfai b. Kuraja (S. 60)"
+    },
+    {
+     "ref": "4:157",
+     "text": "Chilkija (S. 61)"
+    },
+    {
+     "ref": "4:159",
+     "text": "Ebjathar (S. 61)"
+    },
+    {
+     "ref": "4:161",
+     "text": "Jona aus Bozra (S. 61)"
+    },
+    {
+     "ref": "4:163",
+     "text": "Samuel b. Ammi (S. 62)"
+    },
+    {
+     "ref": "4:165",
+     "text": "Schela aus Kefar Tamartha (S. 62)"
+    },
+    {
+     "ref": "4:167",
+     "text": "Tabjomi (S. 62)"
+    },
+    {
+     "ref": "4:168",
+     "text": "Tanchum b. Chanilai (S. 62)"
+    },
+    {
+     "ref": "4:170",
+     "text": "6. Babylonische Amoräer (S. 62)"
+    },
+    {
+     "ref": "4:171",
+     "text": "Rab (S. 62)"
+    },
+    {
+     "ref": "4:176",
+     "text": "Die Schule Schelas (S. 64)"
+    },
+    {
+     "ref": "4:178",
+     "text": "Geniba (S. 64)"
+    },
+    {
+     "ref": "4:180",
+     "text": "Huna (S. 64)"
+    },
+    {
+     "ref": "4:182",
+     "text": "Rammi b. Jechezkel (S. 64)"
+    },
+    {
+     "ref": "4:184",
+     "text": "Joseph (S. 64)"
+    },
+    {
+     "ref": "4:186",
+     "text": "Papa (S. 65)"
+    },
+    {
+     "ref": "4:188",
+     "text": "Acha b. Jakob (S. 65)"
+    }
+   ]
+  },
+  {
+   "head": "II. Agadasätze der Gelehrten",
+   "items": [
+    {
+     "ref": "5:1",
+     "text": "II. Agadasätze der Gelehrten (S. 65)"
+    },
+    {
+     "ref": "5:2",
+     "text": "Genesis (S. 65)"
+    },
+    {
+     "ref": "5:32",
+     "text": "Exodus (S. 71)"
+    },
+    {
+     "ref": "5:55",
+     "text": "Leviticus (S. 73)"
+    },
+    {
+     "ref": "5:57",
+     "text": "Numeri (S. 74)"
+    },
+    {
+     "ref": "5:68",
+     "text": "Deuteronomium (S. 75)"
+    },
+    {
+     "ref": "5:95",
+     "text": "Josua (S. 79)"
+    },
+    {
+     "ref": "5:100",
+     "text": "Richter (S. 80)"
+    },
+    {
+     "ref": "5:105",
+     "text": "Samuel (S. 80)"
+    },
+    {
+     "ref": "5:115",
+     "text": "Könige (S. 82)"
+    },
+    {
+     "ref": "5:117",
+     "text": "Jesaja (S. 82)"
+    },
+    {
+     "ref": "5:123",
+     "text": "Jirmeja (S. 83)"
+    },
+    {
+     "ref": "5:125",
+     "text": "Jechezkel (S. 83)"
+    },
+    {
+     "ref": "5:129",
+     "text": "Joel (S. 84)"
+    },
+    {
+     "ref": "5:131",
+     "text": "Zacharja (S. 84)"
+    },
+    {
+     "ref": "5:133",
+     "text": "Maleachi (S. 84)"
+    },
+    {
+     "ref": "5:135",
+     "text": "Psalmen (S. 84)"
+    },
+    {
+     "ref": "5:151",
+     "text": "Proverbien (S. 86)"
+    },
+    {
+     "ref": "5:160",
+     "text": "Hiob (S. 87)"
+    },
+    {
+     "ref": "5:165",
+     "text": "Hohelied (S. 88)"
+    },
+    {
+     "ref": "5:175",
+     "text": "Echa (S. 89)"
+    },
+    {
+     "ref": "5:181",
+     "text": "Koheleth (S. 90)"
+    },
+    {
+     "ref": "5:188",
+     "text": "Esther (S. 91)"
+    },
+    {
+     "ref": "5:195",
+     "text": "Daniel (S. 92)"
+    },
+    {
+     "ref": "5:199",
+     "text": "Esra (S. 93)"
+    },
+    {
+     "ref": "5:201",
+     "text": "Sentenzen (S. 93)"
+    },
+    {
+     "ref": "5:203",
+     "text": "Gruppensätze. Zahlensprüche (S. 94)"
+    },
+    {
+     "ref": "5:206",
+     "text": "Gebote (S. 96)"
+    },
+    {
+     "ref": "5:208",
+     "text": "Israel (S. 96)"
+    },
+    {
+     "ref": "5:210",
+     "text": "Messianisches (S. 97)"
+    },
+    {
+     "ref": "5:212",
+     "text": "Gott und Welt (S. 98)"
+    },
+    {
+     "ref": "5:215",
+     "text": "Zu den biblischen Personen und Erzählungen (S. 99)"
+    },
+    {
+     "ref": "5:217",
+     "text": "Erzählungen aus der tannaitischen Zeit und andere Erzählungen (S. 101)"
+    }
+   ]
+  },
+  {
+   "head": "Berichtigungen und Ergänzungen",
+   "items": [
+    {
+     "ref": "6:1",
+     "text": "Berichtigungen und Ergänzungen (S. 103)"
+    }
+   ]
+  }
+ ]
+}

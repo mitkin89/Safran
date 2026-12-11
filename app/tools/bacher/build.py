@@ -22,8 +22,17 @@ WORKS = {
     {'vol': 'I', 'src': '/tmp/bacherpa1/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 600, 'pfx': ''},
     {'vol': 'II', 'src': '/tmp/bacherpa2/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 560, 'pfx': 'II, '},
     {'vol': 'III', 'src': '/tmp/bacherpa3/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 820, 'pfx': 'III, '}]},
+  'term': {'title': 'Exegetische Terminologie der jüdischen Traditionsliteratur', 'dict': True, 'vols': [
+    {'vol': 'I', 'src': '/tmp/bacherterm1/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 207, 'pfx': ''},
+    {'vol': 'II', 'src': '/tmp/bacherterm2/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 258, 'pfx': 'II, '}]},
+  'rab': {'title': 'Agada der Gelehrten', 'vols': [
+    {'vol': 'I', 'src': '/tmp/bacherrab/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 104, 'pfx': ''}]},
+  'trad': {'title': 'Tradition und Tradenten', 'vols': [
+    {'vol': 'I', 'src': '/tmp/bachertrad/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 704, 'pfx': ''}]},
   'bab': {'title': 'Agada der babylonischen Amoräer', 'vols': [
-    {'vol': 'I', 'src': '/tmp/bacherbab/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 151, 'pfx': ''}]},
+    {'vol': 'I', 'src': '/tmp/bacherbab/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 151, 'pfx': ''}],
+    # Neuabdruck 1913: Vorwort und „Ergänzungen und Berichtigungen“ (eigenes Heft, archive.org ergnzungenundb00bach) als letzter Abschnitt
+    'extra': {'src': '/tmp/bacherbabe/txt', 'title': 'Neuabdruck 1913: Vorwort, Ergänzungen und Berichtigungen', 'pfx': 'Erg. '}},
 }
 TITLE = WORKS[WORK]['title']
 VOLS = WORKS[WORK]['vols']
@@ -113,7 +122,7 @@ def build_volume(cfg):
     def inline(s, pid):
         s = re.sub(r'([A-Za-zäöüßÄÖÜ])-\s*(\{A1:[^}]+\})\s*([a-zäöüß][^\s,.;:!?)“]*)', r'\1\3 \2', s)  # Randzahl mitten im getrennten Wort: nach das Wort
         s = html.escape(s, quote=False)
-        s = s.replace('&lt;g&gt;', '<i>').replace('&lt;/g&gt;', '</i>').replace('&lt;b&gt;', '<b>').replace('&lt;/b&gt;', '</b>')
+        s = s.replace('&lt;g&gt;', '<i>').replace('&lt;/g&gt;', '</i>').replace('&lt;b&gt;', '<b>').replace('&lt;/b&gt;', '</b>').replace('&lt;i&gt;', '<i>').replace('&lt;/i&gt;', '</i>')
         s = re.sub(r'\s*\{A1:([^}]+)\}', lambda m: ' <small>[¹' + m.group(1) + ']</small>', s)
         s = re.sub(r'\s*\[\^([^\]]+)\]', lambda m: '\x00FN' + pid + '|' + m.group(1) + '\x00', s)
         return s
@@ -152,7 +161,9 @@ def build_volume(cfg):
                     new_section('Inhalt')
                 elif t_clean.rstrip('.') == 'Vorwort' and sections[-1]['title'] != 'Vorwort':
                     new_section('Vorwort')
-                elif lvl == 1 and (re.match(r'^[IVX]+\.', t_clean) or re.match(r'^(Einleitung|Anhang|Berichtigungen|Ergänzungen|Nachträg|Register|Sachregister)', t_clean)):
+                elif lvl <= 2 and re.match(r'^[\u05d0-\u05ea]\.?$', t_clean):  # Wörterbuch (Terminologie): Buchstabe als Abschnitt
+                    new_section(t_clean.rstrip('.'))
+                elif lvl == 1 and (re.match(r'^[IVXL]+a?\.', t_clean) or re.match(r'^(Vorbemerkung|Einleitung|Anhang|Berichtigungen|Ergänzungen|Nachträg|Register|Sachregister|Deutsches |Hebräisches )', t_clean)):
                     new_section(t_clean.rstrip('.'))
                 elif lvl <= 2 and is_sub:
                     new_section(ch + '. ' + t_clean.rstrip('.'))
@@ -207,6 +218,22 @@ for cfg, secs, ols in vols:
     for s, o in zip(secs, ols):
         s['vol'] = cfg['vol']; s['title'] = f'{cfg["vol"]} · {s["title"]}'
         sections.append(s); outlines.append(o)
+# Wörterbuch: jedes Stichwort („<b>בין</b>.“ am Absatzanfang) in die Gliederung
+if WORKS[WORK].get('dict'):
+    for s_, o in zip(sections, outlines):
+        o['items'] = [it for it in o['items'] if not re.match(r'^[\u05d0-\u05ea]\.?$', it['text'])]
+        for j, p in enumerate(s_['paras']):
+            m = re.match(r'^(?:<small>\[[^\]]*\]</small>\s*)?<b>([^<]{1,40})</b>', p)
+            if m and re.search(r'[\u05d0-\u05ea]', m.group(1)) and not re.match(r'^[\u05d0-\u05ea]\.?$', m.group(1).strip()): o['items'].append({'para': j + 1, 'text': m.group(1)})
+        o['items'].sort(key=lambda it: it['para'])
+EXTRA = WORKS[WORK].get('extra')
+if EXTRA:  # alle Seiten des Zusatzheftes in einem Abschnitt; Seitenzeichen „[Erg. S. n]“ (nicht im Seitenregister des Bandes)
+    secs, ols = build_volume({'vol': 'I', 'src': EXTRA['src'], 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 0, 'pfx': EXTRA['pfx']})
+    s = {'vol': 'I', 'title': 'I · ' + EXTRA['title'], 'paras': [p for x in secs for p in x['paras']], 'extra': True}
+    o = {'head': s['title'], 'items': []}; off = 0
+    for x, ol in zip(secs, ols):
+        o['items'] += [{'para': it['para'] + off, 'text': it['text']} for it in ol['items']]; off += len(x['paras'])
+    sections.append(s); outlines.append(o)
 # Berichtigungen/Nachträge: je Eintrag ein Absatz
 for s in sections:
     if re.search(r'· (Berichtigungen|Ergänzungen|Nachträg)', s['title']):
@@ -242,10 +269,14 @@ for s_ in sections:
             where = ', '.join(x for x in ['S. ' + c[0], f'Anm. {c[1]}' if c[1] else '', f'Z. {c[2]}' if c[2] else ''] if x)
             return f'{where}: für {c[3]} lies {c[4]}'  # „S. n“ verlinkt selfref unten
         s_['paras'] = [q for q in (tab(p) for p in s_['paras']) if q is not None]
+# Zusatzheft: „(Zu) S. <b>12</b>“ führt an die Seite des Bandes
+for s_ in sections:
+    if s_.get('extra'):
+        s_['paras'] = [re.sub(r'S\. <b>(\d{1,3})</b>', lambda m: plink(f'S. <b>{m.group(1)}</b>', 'I', m.group(1)), p) for p in s_['paras']]
 # Register, Inhalt: Seitenzahlen verlinken
 for s in sections:
     base = s['title'].split(' · ', 1)[1]
-    if base.startswith('Register') or base == 'Inhalt' or base.startswith('Sachregister'):
+    if base.startswith('Register') or base == 'Inhalt' or base.startswith('Sachregister') or re.match(r'(Deutsches|Hebräisches) (Namen|Sach)register', base):
         def reg(p, vol=s['vol'], sach=base.startswith('Sachregister'), inhalt=base == 'Inhalt'):
             if ' | ' not in p and not p.startswith('| '):
                 return re.sub(r'(?<![\d.])(\d{1,3})(?=\.?\s*(?:—|\d{1,2}\.\s|$))', lambda m: plink(m.group(1), vol, m.group(1)), p) if inhalt else p
@@ -302,6 +333,38 @@ def babref(p):
     return re.sub(r'(Ag(?:ada|\.)\s*(?:d\.|der)\s*(?:bab|b|babylonischen)\.?\s*Am(?:or|m)?\.?,?\s*)(S\.\s*)?(\d{1,3})(?![\d])', f, p)
 for s in sections:
     s['paras'] = [babref(p) for p in s['paras']]
+# Spätere Werke (Terminologie, Rabbanan, Tradition und Tradenten): Kurzzitate „A. T. I², 149, 3“, „A. P. III, 770“, „Ag. pal. Am. II, 297“, „A. B. 45“
+def outside_a(p, fn):  # fn nur auf Text außerhalb vorhandener Verweise anwenden
+    out, ina = [], 0
+    for part in re.split(r'(<a[\s>][^>]*>|</a>)', p):
+        if part.startswith('<a'): ina += 1; out.append(part)
+        elif part == '</a>': ina = max(0, ina - 1); out.append(part)
+        else: out.append(part if ina else fn(part))
+    return ''.join(out)
+AGP = {}
+if WORK in ('term', 'rab', 'trad'):
+    for k, f in (('T', '/tmp/bacher/out/pages.json'), ('P', '/tmp/bacherpa/out/pages.json'), ('B', '/tmp/bacherbab/out/pages.json')):
+        try: AGP[k] = json.load(open(f))
+        except Exception: report.append(f'Seitenregister {f} fehlt')
+AGT = {'T': 'Agada der Tannaiten', 'P': 'Agada der palästinensischen Amoräer', 'B': 'Agada der babylonischen Amoräer'}
+def agref(p):
+    if not AGP: return p
+    def f(m):
+        w = 'T' if re.search(r'T', m.group(2)) else 'P' if re.search(r'P|pal', m.group(2)) else 'B'
+        vol, sup, n = m.group(3), m.group(4), int(m.group(5))
+        if w == 'B': key = 'I'
+        elif w == 'T': key = 'I' if (vol == 'I' and sup) else ('I1' if vol == 'I' else vol)
+        else: key = vol
+        P = AGP.get(w, {}).get(key or '', {})
+        k = n
+        while k > 0 and str(k) not in P: k -= 1
+        if k == 0 or not vol and w != 'B': return m.group(0)
+        r = P[str(k)]
+        return m.group(1) + f'<a class="aref" data-sref="{AGT[w]} {r[0]}:{r[1]}">{m.group(0)[len(m.group(1)):]}</a>'
+    pat = r'((?<![\w.])(A\.\s?[TPB]\.|Ag\.\s?(?:d\.\s?)?(?:T(?:ann)?\.|pal\.\s?Am(?:or)?\.|bab\.\s?Am(?:or)?\.))\s?)(?:(III|II|I)(²|2)?,?\s?)?(\d{1,3})(?![\d])'
+    return re.sub(pat, f, p)
+for s in sections:
+    s['paras'] = [outside_a(p, agref) for p in s['paras']]
 for s in sections:
     s['paras'] = [selfref(p, s['vol'], s['vol'] == 'I' and bool(re.search(r'· (Berichtigungen|Ergänzungen|Nachträg)', s['title']))) if not (s['vol'] == 'II' and '· Nachträg' in s['title']) else p for p in s['paras']]
 for s in sections:

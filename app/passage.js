@@ -11,7 +11,7 @@
   const KRAUSS = 'Talmudische Archäologie'; // Krauss: eigenes Fach wie Ginzbergs Legenden
   const LOEW = 'Flora der Juden'; // Löw: eigenes Fach wie Krauss
   const BACHER = 'Agada der Tannaiten'; // Bacher: eigenes Fach wie Krauss
-  const BACHER_WORKS = [BACHER, 'Agada der palästinensischen Amoräer', 'Agada der babylonischen Amoräer']; // alle Werke Bachers im selben Fach
+  const BACHER_WORKS = [BACHER, 'Agada der palästinensischen Amoräer', 'Agada der babylonischen Amoräer', 'Agada der Gelehrten', 'Tradition und Tradenten', 'Exegetische Terminologie der jüdischen Traditionsliteratur']; // alle Werke Bachers im selben Fach
   const JOSEPHUS = ['The Antiquities of the Jews', 'The War of the Jews', 'Against Apion', 'The Life of Flavius Josephus'];
   const CAT = {
     parallels: new Set(['tanakh', 'parallelstellen', 'second temple', 'targum', 'apocrypha']),
