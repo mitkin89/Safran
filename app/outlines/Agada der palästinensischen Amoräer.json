@@ -1,7 +1,7 @@
 {
  "book": "Agada der palästinensischen Amoräer",
  "title": "אגדת אמוראי ארץ ישראל",
- "note": "Gliederung nach den Kapiteln und Zwischenüberschriften von W. Bacher, Die Agada der palästinensischen Amoräer I (1892) und II (1896); S. = Druckseite von Band I, II, S. = Druckseite von Band II.",
+ "note": "Gliederung nach den Kapiteln und Zwischenüberschriften von W. Bacher, Die Agada der palästinensischen Amoräer I (1892), II (1896) und III (1899); S. = Druckseite von Band I, II, S. / III, S. = Druckseite von Band II bzw. III.",
  "sections": [
   {
    "head": "I · Vorwort",
@@ -803,6 +803,1506 @@
     {
      "ref": "35:1",
      "text": "Berichtigungen (II, S. 545)"
+    }
+   ]
+  },
+  {
+   "head": "III · Vorwort",
+   "items": [
+    {
+     "ref": "36:1",
+     "text": "Vorwort (II, S. 545)"
+    },
+    {
+     "ref": "36:1",
+     "text": "Vorwort"
+    }
+   ]
+  },
+  {
+   "head": "III · I. Zeïra",
+   "items": [
+    {
+     "ref": "37:1",
+     "text": "I. Zeïra (III, S. 1)"
+    }
+   ]
+  },
+  {
+   "head": "III · II. Samuel b. Jizchak",
+   "items": [
+    {
+     "ref": "38:1",
+     "text": "II. Samuel b. Jizchak (III, S. 34)"
+    },
+    {
+     "ref": "38:5",
+     "text": "1. Sentenzen und Sprüche (III, S. 39)"
+    },
+    {
+     "ref": "38:7",
+     "text": "2. Zu den biblischen Personen und Erzählungen (III, S. 41)"
+    },
+    {
+     "ref": "38:13",
+     "text": "3. Exegetisches und Homiletisches (III, S. 46)"
+    },
+    {
+     "ref": "38:18",
+     "text": "4. Gleichnisse. Prooemien. Messianisches (III, S. 51)"
+    }
+   ]
+  },
+  {
+   "head": "III · III. Chelbo",
+   "items": [
+    {
+     "ref": "39:1",
+     "text": "III. Chelbo (III, S. 54)"
+    }
+   ]
+  },
+  {
+   "head": "III · IV. Aibo",
+   "items": [
+    {
+     "ref": "40:1",
+     "text": "IV. Aibo (III, S. 63)"
+    }
+   ]
+  },
+  {
+   "head": "III · V. Reuben",
+   "items": [
+    {
+     "ref": "41:1",
+     "text": "V. Reuben (III, S. 79)"
+    }
+   ]
+  },
+  {
+   "head": "III · VI. Chanin",
+   "items": [
+    {
+     "ref": "42:1",
+     "text": "VI. Chanin (III, S. 86)"
+    },
+    {
+     "ref": "42:4",
+     "text": "1. Sentenzen und Sprüche. Die Völker. Messianisches. Zu den bibl. Erzählungen (III, S. 89)"
+    },
+    {
+     "ref": "42:9",
+     "text": "2. Exegetisches und Homiletisches (III, S. 92)"
+    }
+   ]
+  },
+  {
+   "head": "III · VII. Jirmeja",
+   "items": [
+    {
+     "ref": "43:1",
+     "text": "VII. Jirmeja (III, S. 95)"
+    }
+   ]
+  },
+  {
+   "head": "III · VIII. Acha",
+   "items": [
+    {
+     "ref": "44:1",
+     "text": "VIII. Acha (III, S. 106)"
+    },
+    {
+     "ref": "44:8",
+     "text": "1. Sentenzen und Sprüche. Gebet. Studium der Lehre. Die h. Schrift (III, S. 113)"
+    },
+    {
+     "ref": "44:15",
+     "text": "2. Israel. Messianisches. Polemisches (III, S. 119)"
+    },
+    {
+     "ref": "44:21",
+     "text": "3. Zu den biblischen Personen und Erzählungen (III, S. 124)"
+    },
+    {
+     "ref": "44:29",
+     "text": "4. Exegetisches und Homiletisches (III, S. 129)"
+    },
+    {
+     "ref": "44:43",
+     "text": "5. Gleichnisse. Prooemien. Ein Gruppensatz (III, S. 153)"
+    },
+    {
+     "ref": "44:47",
+     "text": "6. Gott und Welt. Pseudepigraphisches (III, S. 158)"
+    }
+   ]
+  },
+  {
+   "head": "III · IX. Jehuda b. Simon",
+   "items": [
+    {
+     "ref": "45:1",
+     "text": "IX. Jehuda b. Simon (III, S. 160)"
+    },
+    {
+     "ref": "45:6",
+     "text": "1. Sentenzen und Sprüche. Die Lehre und die Gebote. Israel. Rom. Messianisches (III, S. 166)"
+    },
+    {
+     "ref": "45:19",
+     "text": "2. Zu den biblischen Personen und Erzählungen (III, S. 173)"
+    },
+    {
+     "ref": "45:23",
+     "text": "3. Exegetisches und Homiletisches (III, S. 178)"
+    },
+    {
+     "ref": "45:41",
+     "text": "4. Prooemien (III, S. 201)"
+    },
+    {
+     "ref": "45:43",
+     "text": "5. Gleichnisse (III, S. 205)"
+    },
+    {
+     "ref": "45:47",
+     "text": "6. Gruppensätze. Halachische Exegese (III, S. 213)"
+    },
+    {
+     "ref": "45:50",
+     "text": "5. Gott und Welt (III, S. 218)"
+    }
+   ]
+  },
+  {
+   "head": "III · X. Jona und Jose",
+   "items": [
+    {
+     "ref": "46:1",
+     "text": "X. Jona und Jose (III, S. 220)"
+    },
+    {
+     "ref": "46:3",
+     "text": "1. Jona (III, S. 224)"
+    },
+    {
+     "ref": "46:9",
+     "text": "2. Jose (III, S. 231)"
+    }
+   ]
+  },
+  {
+   "head": "III · XI. Judan",
+   "items": [
+    {
+     "ref": "47:1",
+     "text": "XI. Judan (III, S. 237)"
+    },
+    {
+     "ref": "47:6",
+     "text": "1. Sentenzen und Sprüche. Lehre. Studium (III, S. 243)"
+    },
+    {
+     "ref": "47:9",
+     "text": "2. Israel. Die Völker. Messianisches. Eschatologisches (III, S. 245)"
+    },
+    {
+     "ref": "47:14",
+     "text": "3. Zu den biblischen Personen und Erzählungen (III, S. 247)"
+    },
+    {
+     "ref": "47:17",
+     "text": "4. Exegetisches und Homiletisches (III, S. 250)"
+    },
+    {
+     "ref": "47:29",
+     "text": "5. Gleichnisse. Prooemien. Gruppensätze (III, S. 267)"
+    }
+   ]
+  },
+  {
+   "head": "III · XII. Huna",
+   "items": [
+    {
+     "ref": "48:1",
+     "text": "XII. Huna (III, S. 272)"
+    },
+    {
+     "ref": "48:9",
+     "text": "1. Das Studium der Lehre. Israel. Die Völker. Rom. Messianisches, (III, S. 279)"
+    },
+    {
+     "ref": "48:15",
+     "text": "2. Exegetisches und Homiletisches (III, S. 283)"
+    },
+    {
+     "ref": "48:28",
+     "text": "3. Gleichnisse. Gruppensätze. Prooemien. Halachische Exegese (III, S. 295)"
+    },
+    {
+     "ref": "48:35",
+     "text": "4. Von Huna tradirte Aussprüche Josephs (III, S. 298)"
+    }
+   ]
+  },
+  {
+   "head": "III · XIII. Josua b. Nechemja",
+   "items": [
+    {
+     "ref": "49:1",
+     "text": "XIII. Josua b. Nechemja (III, S. 303)"
+    }
+   ]
+  },
+  {
+   "head": "III · XIV. Pinchas b. Chama",
+   "items": [
+    {
+     "ref": "50:1",
+     "text": "XIV. Pinchas b. Chama (III, S. 310)"
+    },
+    {
+     "ref": "50:5",
+     "text": "1. Sprüche. Die Lehre. Die Gebote. Das Gebet. Israel. Die Völker. Gott und Welt (III, S. 315)"
+    },
+    {
+     "ref": "50:14",
+     "text": "2. Exegetisches und Homiletisches (III, S. 321)"
+    },
+    {
+     "ref": "50:25",
+     "text": "3. Prooemien. Gleichnisse. Erzählungen. Pseudepigraphisches (III, S. 335)"
+    }
+   ]
+  },
+  {
+   "head": "III · XV. Berechja",
+   "items": [
+    {
+     "ref": "51:1",
+     "text": "XV. Berechja (III, S. 344)"
+    },
+    {
+     "ref": "51:9",
+     "text": "1. Sentenzen und Sprüche. Das Thorastudium. Gott und Welt (III, S. 352)"
+    },
+    {
+     "ref": "51:14",
+     "text": "2. Israel. Die Völker. Polemisches. Messianisches (III, S. 357)"
+    },
+    {
+     "ref": "51:21",
+     "text": "3. Zu den biblischen Personen und Erzählungen (III, S. 364)"
+    },
+    {
+     "ref": "51:26",
+     "text": "4. Exegetisches und Homiletisches (III, S. 367)"
+    },
+    {
+     "ref": "51:40",
+     "text": "5. Prooemien. Gleichnisse. Erzählungen. Gruppensätze (III, S. 387)"
+    }
+   ]
+  },
+  {
+   "head": "III · XVI. Abin",
+   "items": [
+    {
+     "ref": "52:1",
+     "text": "XVI. Abin (III, S. 397)"
+    },
+    {
+     "ref": "52:11",
+     "text": "1. Sentenzen und Srüche. Die Lehre. Gebote. Israel. Die Völker. Messianisches. Gott und Welt (III, S. 407)"
+    },
+    {
+     "ref": "52:18",
+     "text": "2. Exegetisches und Homiletisches (III, S. 413)"
+    },
+    {
+     "ref": "52:29",
+     "text": "3. Zu den biblischen Personen und Erzählungen (III, S. 422)"
+    },
+    {
+     "ref": "52:31",
+     "text": "4. Gleichnisse. Prooemien. Gruppensätze. Pseudepigraphisches (III, S. 424)"
+    }
+   ]
+  },
+  {
+   "head": "III · XVII. Jehuda b. Schalom",
+   "items": [
+    {
+     "ref": "53:1",
+     "text": "XVII. Jehuda b. Schalom (III, S. 432)"
+    },
+    {
+     "ref": "53:3",
+     "text": "1. Sentenzen und Sprüche (III, S. 434)"
+    },
+    {
+     "ref": "53:5",
+     "text": "2. Israel und die Völker. Das Thorastudium (III, S. 436)"
+    },
+    {
+     "ref": "53:7",
+     "text": "3. Zu den biblischen Personen und Erzählungen (III, S. 437)"
+    },
+    {
+     "ref": "53:9",
+     "text": "4. Exegetisches und Homiletisches (III, S. 438)"
+    }
+   ]
+  },
+  {
+   "head": "III · XVIII. Mani",
+   "items": [
+    {
+     "ref": "54:1",
+     "text": "XVIII. Mani (III, S. 443)"
+    }
+   ]
+  },
+  {
+   "head": "III · XIX. Azarja",
+   "items": [
+    {
+     "ref": "55:1",
+     "text": "XIX. Azarja (III, S. 458)"
+    }
+   ]
+  },
+  {
+   "head": "III · XX. Tanchuma",
+   "items": [
+    {
+     "ref": "56:1",
+     "text": "XX. Tanchuma (III, S. 465)"
+    },
+    {
+     "ref": "56:8",
+     "text": "1. Das Studium der Lehre. Liturgisches. Exegetisches und Homiletisches. Gleichnisse (III, S. 470)"
+    },
+    {
+     "ref": "56:20",
+     "text": "2. Zu den Aussprüchen früherer Autoren (III, S. 480)"
+    },
+    {
+     "ref": "56:28",
+     "text": "3. Prooemien (III, S. 486)"
+    },
+    {
+     "ref": "56:48",
+     "text": "4. Die Tanchuma-Midraschim. Der Ur-Tanchuma. Jelamdenu (III, S. 500)"
+    },
+    {
+     "ref": "56:59",
+     "text": "Anhang (III, S. 512)"
+    },
+    {
+     "ref": "56:60",
+     "text": "Eine Hypothese über die Entstehung der Tanchuma- (oder Jelamdenu-) Midraschim (III, S. 512)"
+    }
+   ]
+  },
+  {
+   "head": "III · XXI. Verschiedene Amoräer des dritten Jahrhunderts",
+   "items": [
+    {
+     "ref": "57:1",
+     "text": "XXI. Verschiedene Amoräer des dritten Jahrhunderts (III, S. 515)"
+    },
+    {
+     "ref": "57:2",
+     "text": "1. Abba (III, S. 516)"
+    },
+    {
+     "ref": "57:12",
+     "text": "2. Abba aus Akko (III, S. 526)"
+    },
+    {
+     "ref": "57:14",
+     "text": "3. Abba b. Abina (III, S. 526)"
+    },
+    {
+     "ref": "57:16",
+     "text": "4. Abba b. Acha (III, S. 527)"
+    },
+    {
+     "ref": "57:18",
+     "text": "5. Abba b. Jirmeja (III, S. 529)"
+    },
+    {
+     "ref": "57:21",
+     "text": "6. Abba b. Memel (III, S. 530)"
+    },
+    {
+     "ref": "57:23",
+     "text": "7. Abba b. Samuel (III, S. 532)"
+    },
+    {
+     "ref": "57:25",
+     "text": "8. Abba b. Zabdai (od. Zabda) (III, S. 533)"
+    },
+    {
+     "ref": "57:27",
+     "text": "9. Abba b. Zutra (III, S. 535)"
+    },
+    {
+     "ref": "57:29",
+     "text": "10. Abba Simmuka (III, S. 536)"
+    },
+    {
+     "ref": "57:31",
+     "text": "11. Abdimi aus Chaifa (III, S. 536)"
+    },
+    {
+     "ref": "57:33",
+     "text": "12. Abin b. Chisdai, (III, S. 538)"
+    },
+    {
+     "ref": "57:35",
+     "text": "13. Abina (Abuna) (III, S. 539)"
+    },
+    {
+     "ref": "57:37",
+     "text": "14. Acha b. Chanina (III, S. 540)"
+    },
+    {
+     "ref": "57:44",
+     "text": "15. Acha b. Papa (III, S. 546)"
+    },
+    {
+     "ref": "57:46",
+     "text": "16. Anani b. Sason (III, S. 546)"
+    },
+    {
+     "ref": "57:48",
+     "text": "17. Bar Nezira (III, S. 548)"
+    },
+    {
+     "ref": "57:50",
+     "text": "18. Benjamin b. Jepheth (III, S. 548)"
+    },
+    {
+     "ref": "57:52",
+     "text": "19. Chama b. Hoschaja (III, S. 549)"
+    },
+    {
+     "ref": "57:54",
+     "text": "20. Chama b. Ukba (III, S. 549)"
+    },
+    {
+     "ref": "57:56",
+     "text": "21. Chananja, der Genosse der Gelehrten (III, S. 550)"
+    },
+    {
+     "ref": "57:59",
+     "text": "22. Chanina b. Agil (III, S. 552)"
+    },
+    {
+     "ref": "57:61",
+     "text": "23. Chanina b. Idi (III, S. 553)"
+    },
+    {
+     "ref": "57:67",
+     "text": "24. Chanina b. Pazzi (III, S. 555)"
+    },
+    {
+     "ref": "57:71",
+     "text": "25. Chanina der Schulmeister (III, S. 557)"
+    },
+    {
+     "ref": "57:73",
+     "text": "26. Chanina, der Vater Acha b. Chanina’s (III, S. 557)"
+    },
+    {
+     "ref": "57:75",
+     "text": "27. Chija aus Kefar Techumin (III, S. 558)"
+    },
+    {
+     "ref": "57:77",
+     "text": "28. Chija b. Gamda (III, S. 559)"
+    },
+    {
+     "ref": "57:79",
+     "text": "29. Chija b. Joseph (III, S. 560)"
+    },
+    {
+     "ref": "57:81",
+     "text": "30. Chilfai (Ilfa) (III, S. 561)"
+    },
+    {
+     "ref": "57:83",
+     "text": "31. Chilfai b. Karuja (III, S. 562)"
+    },
+    {
+     "ref": "57:85",
+     "text": "32. Ebjathar (III, S. 563)"
+    },
+    {
+     "ref": "57:87",
+     "text": "33. Eljehoenai (III, S. 564)"
+    },
+    {
+     "ref": "57:89",
+     "text": "34. Giddel (III, S. 564)"
+    },
+    {
+     "ref": "57:91",
+     "text": "35. Hoschaja, der Genosse der Gelehrten (III, S. 565)"
+    },
+    {
+     "ref": "57:93",
+     "text": "36. Hoschaja der Meturgeman (III, S. 566)"
+    },
+    {
+     "ref": "57:95",
+     "text": "37. Huna aus dem Hauran (III, S. 566)"
+    },
+    {
+     "ref": "57:98",
+     "text": "38. Huna aus Sepphoris (III, S. 567)"
+    },
+    {
+     "ref": "57:101",
+     "text": "39. Jaabez (III, S. 569)"
+    },
+    {
+     "ref": "57:103",
+     "text": "40. Jakob aus Kefar Chanan (III, S. 569)"
+    },
+    {
+     "ref": "57:105",
+     "text": "41. Jakob b. Idi (III, S. 571)"
+    },
+    {
+     "ref": "57:107",
+     "text": "42. Jannai b. Ismael (III, S. 572)"
+    },
+    {
+     "ref": "57:110",
+     "text": "43. Jannai, der Schwiegervater Ammi’s (III, S. 573)"
+    },
+    {
+     "ref": "57:112",
+     "text": "44. Jehuda b. Chabiba (III, S. 574)"
+    },
+    {
+     "ref": "57:114",
+     "text": "45. Jehuda b. Gadia (oder Gorion.) (III, S. 574)"
+    },
+    {
+     "ref": "57:116",
+     "text": "46. Jehuda b. Mispartha (III, S. 575)"
+    },
+    {
+     "ref": "57:118",
+     "text": "47. Jehuda b. Nachman (Nachmani) (III, S. 576)"
+    },
+    {
+     "ref": "57:121",
+     "text": "48. Jehuda b. Pedaja (III, S. 579)"
+    },
+    {
+     "ref": "57:123",
+     "text": "49. Jehuda b. Zebida (III, S. 580)"
+    },
+    {
+     "ref": "57:125",
+     "text": "50. Jehuda b. Zebina (III, S. 580)"
+    },
+    {
+     "ref": "57:127",
+     "text": "51. Jehuda II (III, S. 581)"
+    },
+    {
+     "ref": "57:129",
+     "text": "52. Jirmeja b. Abba (III, S. 582)"
+    },
+    {
+     "ref": "57:132",
+     "text": "53. Jirmeja b. Eleazar (III, S. 583)"
+    },
+    {
+     "ref": "57:140",
+     "text": "54. Jizchak aus Magdala (III, S. 588)"
+    },
+    {
+     "ref": "57:142",
+     "text": "55. Jizchak b. Chakula (III, S. 588)"
+    },
+    {
+     "ref": "57:144",
+     "text": "56. Jizchak b. Marion (III, S. 589)"
+    },
+    {
+     "ref": "57:146",
+     "text": "57. Jizchak der Aeltere (III, S. 591)"
+    },
+    {
+     "ref": "57:148",
+     "text": "58. Jochanan b. Scheïla (Saul) (III, S. 591)"
+    },
+    {
+     "ref": "57:150",
+     "text": "59. Jonathan aus Beth-Gubrin (Eleutheropolis) (III, S. 592)"
+    },
+    {
+     "ref": "57:152",
+     "text": "60. Jose aus Maon (III, S. 595)"
+    },
+    {
+     "ref": "57:154",
+     "text": "61. Jose b. Kezartha (III, S. 596)"
+    },
+    {
+     "ref": "57:156",
+     "text": "62. Jose b. Nehorai (III, S. 597)"
+    },
+    {
+     "ref": "57:158",
+     "text": "63. Jose (Joseph) b. Petros (III, S. 598)"
+    },
+    {
+     "ref": "57:160",
+     "text": "64. Jose b. Saul (III, S. 598)"
+    },
+    {
+     "ref": "57:163",
+     "text": "65. Josija (III, S. 599)"
+    },
+    {
+     "ref": "57:171",
+     "text": "66. Judan aus Gallaja (III, S. 603)"
+    },
+    {
+     "ref": "57:173",
+     "text": "67. Judan b. Ismael (III, S. 603)"
+    },
+    {
+     "ref": "57:175",
+     "text": "68. Judan b. Manasse (III, S. 604)"
+    },
+    {
+     "ref": "57:177",
+     "text": "69. Judan b. Simon (III, S. 604)"
+    },
+    {
+     "ref": "57:179",
+     "text": "70. Kahana (III, S. 607)"
+    },
+    {
+     "ref": "57:182",
+     "text": "71. Kahana b. Malkija (III, S. 610)"
+    },
+    {
+     "ref": "57:184",
+     "text": "72. Levi b. Parta (III, S. 610)"
+    },
+    {
+     "ref": "57:187",
+     "text": "73. Mani der Aeltere (III, S. 612)"
+    },
+    {
+     "ref": "57:189",
+     "text": "74. Mani b. Pattisch (III, S. 613)"
+    },
+    {
+     "ref": "57:191",
+     "text": "75. Mari b. Jakob (III, S. 613)"
+    },
+    {
+     "ref": "57:193",
+     "text": "76. Marinus b. Hoschaja (III, S. 613)"
+    },
+    {
+     "ref": "57:195",
+     "text": "77. Meascha, der Enkel Josua b. Levi’s (III, S. 614)"
+    },
+    {
+     "ref": "57:198",
+     "text": "78. Nachum b. Simai (III, S. 616)"
+    },
+    {
+     "ref": "57:200",
+     "text": "79. Paltija aus Nawe (III, S. 617)"
+    },
+    {
+     "ref": "57:202",
+     "text": "80. Pedath (III, S. 617)"
+    },
+    {
+     "ref": "57:204",
+     "text": "81. Sabbathai (III, S. 618)"
+    },
+    {
+     "ref": "57:207",
+     "text": "82. Samuel b. Abba (III, S. 619)"
+    },
+    {
+     "ref": "57:210",
+     "text": "83. Samuel b. Kahana (III, S. 620)"
+    },
+    {
+     "ref": "57:212",
+     "text": "84. Samuel b. Martha (III, S. 620)"
+    },
+    {
+     "ref": "57:214",
+     "text": "85. Samuel b. Schelath (III, S. 621)"
+    },
+    {
+     "ref": "57:216",
+     "text": "86. Samuel b. Nachum (III, S. 621)"
+    },
+    {
+     "ref": "57:218",
+     "text": "87. Schela aus Kefar Tamartha (III, S. 621)"
+    },
+    {
+     "ref": "57:220",
+     "text": "88. Simon b. Jannai (III, S. 623)"
+    },
+    {
+     "ref": "57:222",
+     "text": "89. Simon b. Zebid (Zabdai.) (III, S. 624)"
+    },
+    {
+     "ref": "57:224",
+     "text": "90. Tachlifa, der Schwiegervater Abahus (III, S. 625)"
+    },
+    {
+     "ref": "57:226",
+     "text": "91. Tachlifa aus Caesarea (III, S. 625)"
+    },
+    {
+     "ref": "57:228",
+     "text": "92. Tanchum b. Chanilai (III, S. 627)"
+    },
+    {
+     "ref": "57:238",
+     "text": "93. Tanchum b. Chija (III, S. 636)"
+    },
+    {
+     "ref": "57:246",
+     "text": "94. Zabdai b. Levi (III, S. 640)"
+    },
+    {
+     "ref": "57:250",
+     "text": "95. Zakkai (III, S. 642)"
+    },
+    {
+     "ref": "57:252",
+     "text": "96. Zakkai aus Kabul, (III, S. 643)"
+    },
+    {
+     "ref": "57:254",
+     "text": "97. Zeïri (III, S. 644)"
+    }
+   ]
+  },
+  {
+   "head": "III · XXII. Verschiedene Amoräer des vierten Jahrhunderts",
+   "items": [
+    {
+     "ref": "58:1",
+     "text": "XXII. Verschiedene Amoräer des vierten Jahrhunderts (III, S. 645)"
+    },
+    {
+     "ref": "58:2",
+     "text": "1. Abba b. Aibo (III, S. 646)"
+    },
+    {
+     "ref": "58:4",
+     "text": "2. Abba b. Bizna (III, S. 646)"
+    },
+    {
+     "ref": "58:6",
+     "text": "3. Abba b. Chija b. Abba (III, S. 648)"
+    },
+    {
+     "ref": "58:8",
+     "text": "4. Abba b. Eljaschib (III, S. 648)"
+    },
+    {
+     "ref": "58:10",
+     "text": "5. Abba b. Judan (III, S. 649)"
+    },
+    {
+     "ref": "58:12",
+     "text": "6. Abba b. Pappai (III, S. 650)"
+    },
+    {
+     "ref": "58:14",
+     "text": "7. Abba b. Zemina (od. Zebina) (III, S. 651)"
+    },
+    {
+     "ref": "58:16",
+     "text": "8. Abdimi aus Sepphoris (III, S. 652)"
+    },
+    {
+     "ref": "58:18",
+     "text": "9. Abun (Abin) b. Chija (III, S. 652)"
+    },
+    {
+     "ref": "58:20",
+     "text": "10. Abun (Abin) b. Kahana (III, S. 653)"
+    },
+    {
+     "ref": "58:22",
+     "text": "11. Acha b. Adda (III, S. 653)"
+    },
+    {
+     "ref": "58:24",
+     "text": "12. Acha b. Eljaschib (III, S. 654)"
+    },
+    {
+     "ref": "58:26",
+     "text": "13. Acha b. Jizchak (III, S. 654)"
+    },
+    {
+     "ref": "58:28",
+     "text": "14. Acha b. Ulla (III, S. 654)"
+    },
+    {
+     "ref": "58:30",
+     "text": "15. Adda b. Chunia (III, S. 655)"
+    },
+    {
+     "ref": "58:32",
+     "text": "16. Ahaba (Achawa, Acha) b. Zeïra (III, S. 656)"
+    },
+    {
+     "ref": "58:37",
+     "text": "17. Aibo b. Nagri (III, S. 659)"
+    },
+    {
+     "ref": "58:39",
+     "text": "18. Aristai (III, S. 660)"
+    },
+    {
+     "ref": "58:41",
+     "text": "19. Bar Chittaja (III, S. 660)"
+    },
+    {
+     "ref": "58:43",
+     "text": "20. Benjamin b. Levi (III, S. 661)"
+    },
+    {
+     "ref": "58:48",
+     "text": "21. Bezalel (III, S. 666)"
+    },
+    {
+     "ref": "58:50",
+     "text": "22. Bibi (Bebai) (III, S. 667)"
+    },
+    {
+     "ref": "58:53",
+     "text": "23. Bisna (III, S. 669)"
+    },
+    {
+     "ref": "58:55",
+     "text": "24. Chaggai (III, S. 670)"
+    },
+    {
+     "ref": "58:58",
+     "text": "25. Chananja (Chanina) aus Sepphoris (III, S. 673)"
+    },
+    {
+     "ref": "58:60",
+     "text": "26. Chanin (Chanan) aus Sepphoris (III, S. 674)"
+    },
+    {
+     "ref": "58:65",
+     "text": "27. Chanina b. Abahu (III, S. 676)"
+    },
+    {
+     "ref": "58:69",
+     "text": "28. Chanina b. Acha (III, S. 679)"
+    },
+    {
+     "ref": "58:72",
+     "text": "29. Chanina b. Jizchak (III, S. 681)"
+    },
+    {
+     "ref": "58:80",
+     "text": "30. Chija b. Adda aus Jope (III, S. 686)"
+    },
+    {
+     "ref": "58:82",
+     "text": "31. Chija b. Luliani (III, S. 687)"
+    },
+    {
+     "ref": "58:84",
+     "text": "32. Chija b. Nechemja (III, S. 688)"
+    },
+    {
+     "ref": "58:86",
+     "text": "33. Chilkija (III, S. 689)"
+    },
+    {
+     "ref": "58:88",
+     "text": "34. Chizkija (III, S. 690)"
+    },
+    {
+     "ref": "58:90",
+     "text": "35. Derosai (III, S. 691)"
+    },
+    {
+     "ref": "58:92",
+     "text": "36. Dimi (III, S. 691)"
+    },
+    {
+     "ref": "58:95",
+     "text": "37. Dosa (III, S. 693)"
+    },
+    {
+     "ref": "58:97",
+     "text": "38. Dosa b. Tebeth (III, S. 694)"
+    },
+    {
+     "ref": "58:99",
+     "text": "39. Dosithai (III, S. 695)"
+    },
+    {
+     "ref": "58:101",
+     "text": "40. Dosithai aus Biri (III, S. 695)"
+    },
+    {
+     "ref": "58:103",
+     "text": "41. Eleazar b. Abina (III, S. 696)"
+    },
+    {
+     "ref": "58:105",
+     "text": "42. Eleazar b. Menachem (III, S. 697)"
+    },
+    {
+     "ref": "58:107",
+     "text": "43. Eleazar bar Merom (Meron) (III, S. 698)"
+    },
+    {
+     "ref": "58:109",
+     "text": "43 a. Farazdak b. Nachscha (III, S. 699)"
+    },
+    {
+     "ref": "58:111",
+     "text": "44. Hela (III, S. 699)"
+    },
+    {
+     "ref": "58:115",
+     "text": "45. Hillel b. Berechja (III, S. 703)"
+    },
+    {
+     "ref": "58:117",
+     "text": "46. Hillel, Sohn Samuel b. Nachman’s (III, S. 703)"
+    },
+    {
+     "ref": "58:119",
+     "text": "47. Idi (III, S. 704)"
+    },
+    {
+     "ref": "58:123",
+     "text": "48. Jakim (Jakum) (III, S. 708)"
+    },
+    {
+     "ref": "58:125",
+     "text": "49. Jakob aus Kefar Nibburaja (III, S. 709)"
+    },
+    {
+     "ref": "58:127",
+     "text": "50. Jakob b. Abdimi (III, S. 712)"
+    },
+    {
+     "ref": "58:129",
+     "text": "51. Jakob b. Abina (auch Abin) (III, S. 712)"
+    },
+    {
+     "ref": "58:131",
+     "text": "52. Jakob b. Acha (III, S. 713)"
+    },
+    {
+     "ref": "58:133",
+     "text": "53. Jakob b. Taddai (III, S. 714)"
+    },
+    {
+     "ref": "58:135",
+     "text": "54. Jakob b. Zabdai (III, S. 714)"
+    },
+    {
+     "ref": "58:137",
+     "text": "55. Jakob, der Tochtersohn Jakobs (III, S. 715)"
+    },
+    {
+     "ref": "58:139",
+     "text": "56. Jehuda b. Ammi (III, S. 715)"
+    },
+    {
+     "ref": "58:141",
+     "text": "57. Jizchak b. Chija (III, S. 716)"
+    },
+    {
+     "ref": "58:143",
+     "text": "38. Jizchak b. Eleazar (III, S. 717)"
+    },
+    {
+     "ref": "58:147",
+     "text": "59. Jizchak b. Redifa (III, S. 719)"
+    },
+    {
+     "ref": "58:149",
+     "text": "60. Jizchak b. Tablai (III, S. 720)"
+    },
+    {
+     "ref": "58:151",
+     "text": "61. Jizchak b. Zeïra (III, S. 722)"
+    },
+    {
+     "ref": "58:153",
+     "text": "62. Jochanan b. Marja (III, S. 722)"
+    },
+    {
+     "ref": "58:155",
+     "text": "63. Jona aus Bozra (III, S. 723)"
+    },
+    {
+     "ref": "58:157",
+     "text": "64. Jose (Issi) aus Caesarea (III, S. 723)"
+    },
+    {
+     "ref": "58:159",
+     "text": "65. Jose aus Mallachaja (III, S. 724)"
+    },
+    {
+     "ref": "58:161",
+     "text": "66. Jose b. Abin (Abun) (III, S. 724)"
+    },
+    {
+     "ref": "58:165",
+     "text": "67. Jose b. Jakob (III, S. 729)"
+    },
+    {
+     "ref": "58:167",
+     "text": "68. Jose b. Jirmeja (III, S. 729)"
+    },
+    {
+     "ref": "58:169",
+     "text": "69. Jose b. Pazzi (III, S. 729)"
+    },
+    {
+     "ref": "58:171",
+     "text": "70. Josua aus dem Süden (III, S. 730)"
+    },
+    {
+     "ref": "58:173",
+     "text": "71. Josua aus Sichnin (III, S. 730)"
+    },
+    {
+     "ref": "58:175",
+     "text": "72. Josua b. Abin (III, S. 731)"
+    },
+    {
+     "ref": "58:177",
+     "text": "73. Judan aus Antandros (III, S. 732)"
+    },
+    {
+     "ref": "58:179",
+     "text": "74. Judan b. Pelaja (III, S. 732)"
+    },
+    {
+     "ref": "58:181",
+     "text": "75. Judan, der Vater Mattanja’s (III, S. 733)"
+    },
+    {
+     "ref": "58:183",
+     "text": "76. Justai b. Schunem (III, S. 733)"
+    },
+    {
+     "ref": "58:185",
+     "text": "77. Kohen (III, S. 734)"
+    },
+    {
+     "ref": "58:188",
+     "text": "78. Levi b. Chaitha (III, S. 734)"
+    },
+    {
+     "ref": "58:191",
+     "text": "79. Mani (Mana) aus Scheab (III, S. 737)"
+    },
+    {
+     "ref": "58:193",
+     "text": "80. Mattanja (III, S. 737)"
+    },
+    {
+     "ref": "58:195",
+     "text": "81. Menachem, Schwiegersohn Eleazar b. Abina’s (III, S. 738)"
+    },
+    {
+     "ref": "58:197",
+     "text": "82. Menachema (III, S. 738)"
+    },
+    {
+     "ref": "58:199",
+     "text": "83. Nachman (III, S. 739)"
+    },
+    {
+     "ref": "58:203",
+     "text": "84. Nachman b. Kohen (III, S. 743)"
+    },
+    {
+     "ref": "58:205",
+     "text": "85. Nachman, der Sohn Samuel b. Nachmans (III, S. 743)"
+    },
+    {
+     "ref": "58:207",
+     "text": "86. Samuel b. Abdimi (III, S. 744)"
+    },
+    {
+     "ref": "58:209",
+     "text": "87. Samuel b. Ammi (III, S. 744)"
+    },
+    {
+     "ref": "58:212",
+     "text": "88. Samuel b. Tanchum (III, S. 748)"
+    },
+    {
+     "ref": "58:214",
+     "text": "89. Samuel b. Zeïra (III, S. 748)"
+    },
+    {
+     "ref": "58:216",
+     "text": "90. Samuel, der Schwiegersohn Chananja’s des Genossen der Gelehrten (III, S. 748)"
+    },
+    {
+     "ref": "58:218",
+     "text": "91. Samuel, der Sohn Jose b. Abins (III, S. 749)"
+    },
+    {
+     "ref": "58:220",
+     "text": "92. Samuel der Kappadokier (III, S. 749)"
+    },
+    {
+     "ref": "58:222",
+     "text": "93. Schela aus Nawe (III, S. 749)"
+    },
+    {
+     "ref": "58:224",
+     "text": "94. Tabjomi (III, S. 750)"
+    },
+    {
+     "ref": "58:226",
+     "text": "95. Tanchum aus Edrei (III, S. 751)"
+    },
+    {
+     "ref": "58:228",
+     "text": "96. Tanchum b. Jirmeja (III, S. 751)"
+    },
+    {
+     "ref": "58:230",
+     "text": "97. Tanchum b. Judan (III, S. 752)"
+    },
+    {
+     "ref": "58:232",
+     "text": "98. Zacharia, der Schwiegersohn Levi’s (III, S. 753)"
+    },
+    {
+     "ref": "58:234",
+     "text": "99. Zakkai aus Scheab (III, S. 753)"
+    },
+    {
+     "ref": "58:236",
+     "text": "100. Zebida (III, S. 753)"
+    },
+    {
+     "ref": "58:239",
+     "text": "101. Zerika (III, S. 754)"
+    }
+   ]
+  },
+  {
+   "head": "III · XXIII. Amoräer aus unbestimmter Zeit",
+   "items": [
+    {
+     "ref": "59:1",
+     "text": "XXIII. Amoräer aus unbestimmter Zeit (III, S. 756)"
+    },
+    {
+     "ref": "59:2",
+     "text": "1. Abba b. Ephron (III, S. 756)"
+    },
+    {
+     "ref": "59:4",
+     "text": "2. Abba Serungaja (III, S. 756)"
+    },
+    {
+     "ref": "59:6",
+     "text": "3. Abdimi b. Chama b. Chasa (III, S. 757)"
+    },
+    {
+     "ref": "59:8",
+     "text": "4. Abdimi b. Jizchak (III, S. 758)"
+    },
+    {
+     "ref": "59:10",
+     "text": "5. Abdimi b. Nechunja (III, S. 759)"
+    },
+    {
+     "ref": "59:12",
+     "text": "6. Abin b. Jehuda (III, S. 759)"
+    },
+    {
+     "ref": "59:14",
+     "text": "7. Chaggai b. Eleazar (III, S. 759)"
+    },
+    {
+     "ref": "59:16",
+     "text": "8. Chalaftha b. Kahana (III, S. 759)"
+    },
+    {
+     "ref": "59:18",
+     "text": "9. Chalfon (III, S. 760)"
+    },
+    {
+     "ref": "59:20",
+     "text": "10. Chanin b. Levi (III, S. 760)"
+    },
+    {
+     "ref": "59:22",
+     "text": "11. Chija b. Jannai (III, S. 760)"
+    },
+    {
+     "ref": "59:24",
+     "text": "12. Chija b. Zabda (III, S. 760)"
+    },
+    {
+     "ref": "59:26",
+     "text": "13. Chizkija der Meturgeman (III, S. 761)"
+    },
+    {
+     "ref": "59:28",
+     "text": "14. Daniel der Schneider (III, S. 761)"
+    },
+    {
+     "ref": "59:30",
+     "text": "15. Eleasa (III, S. 761)"
+    },
+    {
+     "ref": "59:32",
+     "text": "16. Eleazar b. Philo (?) (III, S. 762)"
+    },
+    {
+     "ref": "59:34",
+     "text": "17. Eliezer b. Chalaftha (III, S. 762)"
+    },
+    {
+     "ref": "59:36",
+     "text": "18. Hillel b. Helene (III, S. 763)"
+    },
+    {
+     "ref": "59:38",
+     "text": "19. Huna b. Geniba (III, S. 763)"
+    },
+    {
+     "ref": "59:40",
+     "text": "20. Huna b. Gorion (III, S. 763)"
+    },
+    {
+     "ref": "59:42",
+     "text": "21. Ilai (Ilaa, Ela) b. Berechja (III, S. 764)"
+    },
+    {
+     "ref": "59:44",
+     "text": "22. Jakob aus Caesarea (III, S. 765)"
+    },
+    {
+     "ref": "59:46",
+     "text": "23. Jakob (III, S. 765)"
+    },
+    {
+     "ref": "59:48",
+     "text": "24. Jirmeja b. Schemaja (III, S. 766)"
+    },
+    {
+     "ref": "59:50",
+     "text": "25. Jirmeja b. Schalom (III, S. 766)"
+    },
+    {
+     "ref": "59:52",
+     "text": "26. Jissachar aus Kefar Mandi (III, S. 766)"
+    },
+    {
+     "ref": "59:54",
+     "text": "27. Jizchak b. Adda (III, S. 767)"
+    },
+    {
+     "ref": "59:56",
+     "text": "28. Jizchak b. Chilkija (III, S. 767)"
+    },
+    {
+     "ref": "59:58",
+     "text": "29. Jizchak b. Parnach (III, S. 767)"
+    },
+    {
+     "ref": "59:60",
+     "text": "30. Jizchak b. Simon (III, S. 768)"
+    },
+    {
+     "ref": "59:62",
+     "text": "31. Jizchak der Babylonier (III, S. 768)"
+    },
+    {
+     "ref": "59:64",
+     "text": "32. Jochanan b. Levi (III, S. 768)"
+    },
+    {
+     "ref": "59:66",
+     "text": "33. Jochanan aus Anath (III, S. 768)"
+    },
+    {
+     "ref": "59:68",
+     "text": "34. Jose b. Aka (III, S. 769)"
+    },
+    {
+     "ref": "59:70",
+     "text": "35. Josua b. Abiram (III, S. 769)"
+    },
+    {
+     "ref": "59:72",
+     "text": "36. Judan b. Chilfai (III, S. 769)"
+    },
+    {
+     "ref": "59:74",
+     "text": "37. Judan b. Jose (III, S. 769)"
+    },
+    {
+     "ref": "59:76",
+     "text": "38. Levi b. Chalaftha (III, S. 770)"
+    },
+    {
+     "ref": "59:78",
+     "text": "39. Levi b. Zacharia (III, S. 770)"
+    },
+    {
+     "ref": "59:80",
+     "text": "40. Menachem b. Abin (III, S. 771)"
+    },
+    {
+     "ref": "59:82",
+     "text": "41. Menachem b. Jakob (III, S. 771)"
+    },
+    {
+     "ref": "59:84",
+     "text": "42. Menachema b. Zeïra (III, S. 771)"
+    },
+    {
+     "ref": "59:86",
+     "text": "43. Nachman b. Chanin (III, S. 772)"
+    },
+    {
+     "ref": "59:88",
+     "text": "44. Nathan (III, S. 772)"
+    },
+    {
+     "ref": "59:90",
+     "text": "45. Nissim (III, S. 772)"
+    },
+    {
+     "ref": "59:92",
+     "text": "46. Perachja (III, S. 772)"
+    },
+    {
+     "ref": "59:94",
+     "text": "47. Philo (?) (III, S. 773)"
+    },
+    {
+     "ref": "59:96",
+     "text": "48. Pinchas b. Idi (III, S. 773)"
+    },
+    {
+     "ref": "59:98",
+     "text": "49. Samuel b. Gedalja (III, S. 773)"
+    },
+    {
+     "ref": "59:100",
+     "text": "50. Samuel b. Simon (III, S. 774)"
+    },
+    {
+     "ref": "59:102",
+     "text": "51. Schelemja (III, S. 774)"
+    },
+    {
+     "ref": "59:104",
+     "text": "52. Schemaja (III, S. 774)"
+    },
+    {
+     "ref": "59:106",
+     "text": "53. Simon aus Sidon (III, S. 775)"
+    },
+    {
+     "ref": "59:108",
+     "text": "54. Simon b. Absalom (III, S. 775)"
+    },
+    {
+     "ref": "59:110",
+     "text": "55. Simon b. Ismael (III, S. 775)"
+    },
+    {
+     "ref": "59:112",
+     "text": "56. Simon b. Schakkafa (III, S. 776)"
+    },
+    {
+     "ref": "59:114",
+     "text": "57. Tachlifa b. b. Chana (III, S. 776)"
+    },
+    {
+     "ref": "59:116",
+     "text": "58. Tobija b. Jizchak (III, S. 776)"
+    }
+   ]
+  },
+  {
+   "head": "III · Register",
+   "items": [
+    {
+     "ref": "60:1",
+     "text": "Register (III, S. 777)"
+    },
+    {
+     "ref": "60:2",
+     "text": "A. Amoräer (III, S. 777)"
+    },
+    {
+     "ref": "60:540",
+     "text": "B. Tannaiten (III, S. 790)"
+    }
+   ]
+  },
+  {
+   "head": "III · Sachregister",
+   "items": [
+    {
+     "ref": "61:1",
+     "text": "Sachregister (III, S. 792)"
+    }
+   ]
+  },
+  {
+   "head": "III · Berichtigungen und Ergänzungen",
+   "items": [
+    {
+     "ref": "62:1",
+     "text": "Berichtigungen und Ergänzungen (III, S. 801)"
+    }
+   ]
+  },
+  {
+   "head": "III · Inhalt",
+   "items": [
+    {
+     "ref": "63:1",
+     "text": "Inhalt (III, S. 803)"
     }
    ]
   }

@@ -20,7 +20,8 @@ WORKS = {
     {'vol': 'II', 'src': '/tmp/bacher2/txt', 'toc': ['0009', '0010'], 'sub': {'XIII', 'XIV', 'XVIII', 'XIX'}, 'arabic': (13, 590), 'roman_from': (9, 5), 'last': 578, 'pfx': 'II, '}]},
   'palam': {'title': 'Agada der palästinensischen Amoräer', 'vols': [
     {'vol': 'I', 'src': '/tmp/bacherpa1/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 600, 'pfx': ''},
-    {'vol': 'II', 'src': '/tmp/bacherpa2/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 560, 'pfx': 'II, '}]},
+    {'vol': 'II', 'src': '/tmp/bacherpa2/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 560, 'pfx': 'II, '},
+    {'vol': 'III', 'src': '/tmp/bacherpa3/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 820, 'pfx': 'III, '}]},
 }
 TITLE = WORKS[WORK]['title']
 VOLS = WORKS[WORK]['vols']
@@ -185,7 +186,7 @@ def build_volume(cfg):
         if key not in foot:
             report.append(f'{pid}: Fußnotenzeichen {n} ohne Fußnote'); return ''
         used.add(key)
-        return f'<sup class="footnote-marker">{html.escape(n)}</sup><i class="footnote">{inline(foot[key], pid)}</i>'
+        return f'<sup class="footnote-marker">{html.escape(n.split('~')[0])}</sup><i class="footnote">{inline(foot[key], pid)}</i>'
     for s in sections:
         for _ in range(2):  # auch Zeichen in Fußnoten
             s['paras'] = [re.sub('\x00FN([^\x00]+)\x00', fnrep, p) for p in s['paras']]
@@ -213,12 +214,12 @@ for s in sections:
             out.extend(re.split(r' — (?=(?:Zu )?S\.\s?\d)', p))
         s['paras'] = out
 # Seitenregister je Band: Druckseite -> (Abschnitt, Absatz); dazu die Randzahlen der 1. Auflage von Band I
-PAGE = {'I': {}, 'II': {}, 'I1': {}}
+PAGE = {'I': {}, 'II': {}, 'III': {}, 'I1': {}}
 nofn = lambda p: re.sub(r'<i class="footnote">.*?</i>', '', p)
 for i, s in enumerate(sections):
     for j, p in enumerate(s['paras']):
-        for m in re.finditer(r'<small>\[(II, )?S\. (\d+)\]</small>', nofn(p)):
-            PAGE['II' if m.group(1) else 'I'].setdefault(int(m.group(2)), (i + 1, j + 1))
+        for m in re.finditer(r'<small>\[(?:(III|II), )?S\. (\d+)\]</small>', nofn(p)):
+            PAGE[m.group(1) or 'I'].setdefault(int(m.group(2)), (i + 1, j + 1))
         for m in re.finditer(r'<small>\[¹(\d+)\]</small>', nofn(p)):
             PAGE['I1'].setdefault(int(m.group(1)), (i + 1, j + 1))
 def pref(vol, n):
@@ -241,9 +242,9 @@ for s in sections:
             if sach:  # „I, 123, 125; II, 45“: Band vor der Zahl gilt bis zum nächsten Band; Band I nach der 1. Auflage (Randzahlen)
                 cur = ['I1' if WORK == 'tann' else vol]
                 def sv(m):
-                    if m.group(1): cur[0] = ('I1' if WORK == 'tann' else 'I') if m.group(1) == 'I' else 'II'
+                    if m.group(1): cur[0] = ('I1' if WORK == 'tann' else 'I') if m.group(1) == 'I' else m.group(1)
                     return (m.group(0)[:m.start(2) - m.start(0)]) + plink(m.group(2), cur[0], m.group(2))
-                pgs = re.sub(r'(?:\b(II|I)\b\.?,?\s*)?(?<![\d])(\d{1,3})(?![\d])', sv, pgs)
+                pgs = re.sub(r'(?:\b(III|II|I)\b\.?,?\s*)?(?<![\d])(\d{1,3})(?![\d])', sv, pgs)
             else:
                 pgs = re.sub(r'(<b>)?(?<![\d])(\d{1,3})(</b>)?(?![\d])', lambda m: plink((m.group(1) or '') + m.group(2) + (m.group(3) or ''), vol, m.group(2)), pgs)
             return (name.rstrip() + ' … ' if name.strip() else '… ') + pgs
@@ -253,8 +254,9 @@ def selfref(p, vol, berichtigung=False):
     pat = r'(?:(?<=oben )|(?<=unten )|(?<=s\. )|(?<=S\. )|(?<=vgl\. )|(?<=Vgl\. ))S\.\s?(\d{1,3})(?![\d])' if not berichtigung else r'(?<![A-Za-zäöüÄÖÜß\[,])S\.\s?(\d{1,3})(?![\d])'
     last = next(c['last'] for c in VOLS if c['vol'] == vol)
     p = re.sub(pat, lambda m: plink(m.group(0), vol, m.group(1)) if int(m.group(1)) <= last else m.group(0), p)
-    if vol == 'II':  # Band II verweist auf Band I („oben I, 407“); die Tannaiten zitieren Band I nach der 1. Auflage
-        p = re.sub(r'(?:(?<=oben )|(?<=oben, )|(?<=s\. )|(?<=Vgl\. )|(?<=vgl\. )|(?<=und )|(?<=zu ))I,\s?(\d{1,3})(?![\d])', lambda m: plink(m.group(0), 'I1' if WORK == 'tann' else 'I', m.group(1)), p)
+    if vol in ('II', 'III'):  # spätere Bände verweisen auf frühere („oben I, 407“); die Tannaiten zitieren Band I nach der 1. Auflage
+        ok = ('I',) if vol == 'II' else ('I', 'II')
+        p = re.sub(r'(?:(?<=oben )|(?<=oben, )|(?<=s\. )|(?<=Vgl\. )|(?<=vgl\. )|(?<=und )|(?<=zu ))(II|I),\s?(\d{1,3})(?![\d])', lambda m: plink(m.group(0), ('I1' if WORK == 'tann' else 'I') if m.group(1) == 'I' else 'II', m.group(2)) if m.group(1) in ok else m.group(0), p)
     return p
 # Verweise auf die Agada der Tannaiten („Ag. d. Tann. I, 123“, „Ag. d. T. II, 463“): Band I nach der 1. Auflage (Randzahlen), Band II nach Seiten
 TANN = None
@@ -323,10 +325,10 @@ json.dump({'sections': [s['title'] for s in sections], 'text': [s['paras'] for s
 # Gliederung: je Abschnitt ein Kopf mit Anfangsseite, darunter die Zwischenüberschriften
 ol_secs = []; cur = None
 for i, (s, o) in enumerate(zip(sections, outlines)):
-    m0 = re.match(r'<small>\[((?:II, )?S\. [^\]]+)\]</small>', nofn(s['paras'][0]))
+    m0 = re.match(r'<small>\[((?:III, |II, )?S\. [^\]]+)\]</small>', nofn(s['paras'][0]))
     fp = m0.group(1) if m0 else cur
     for p in s['paras']:
-        for m in re.finditer(r'<small>\[((?:II, )?S\. [^\]]+)\]</small>', nofn(p)): cur = m.group(1)
+        for m in re.finditer(r'<small>\[((?:III, |II, )?S\. [^\]]+)\]</small>', nofn(p)): cur = m.group(1)
     items = [{'ref': f'{i + 1}:1', 'text': s['title'].split(' · ', 1)[1] + (f' ({fp})' if fp else '')}]
     items += [{'ref': f'{i + 1}:{it["para"]}', 'text': it['text']} for it in o['items']]
     ol_secs.append({'head': s['title'], 'items': items})

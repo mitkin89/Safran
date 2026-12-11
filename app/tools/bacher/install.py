@@ -22,27 +22,27 @@ if WORK == 'tann':
              'Die Abschnitte folgen den Inhaltsverzeichnissen: zuerst Band I („I · …“: Vorwort, Inhalt, die Kapitel – die Tannaiten aus Kapitel IV und XIII je in einem eigenen Abschnitt –, '
              'Anhang I und II, Berichtigungen und Nachträge, Register), dann Band II („II · …“: Inhalt, Vorwort, die Kapitel – die Tannaiten aus Kapitel XIII, XIV, XVIII und XIX je eigen –, '
              'Nachträge zum ersten Bande, Register und das Sachregister zu beiden Bänden). '
-             'Die Druckseiten stehen als [S. …] (Band I) bzw. [II, S. …] (Band II) im Text, die Seitenzahlen der ersten Auflage von Band I (1884), die Bacher am Rand angibt, als [¹…]; '
+             'Die Druckseiten stehen als [S. …] (Band I), [II, S. …] (Band II) bzw. [III, S. …] (Band III) im Text, die Seitenzahlen der ersten Auflage von Band I (1884), die Bacher am Rand angibt, als [¹…]; '
              'Band II zitiert Band I nach dieser ersten Auflage („oben I, 407“), solche Verweise führen an die Randzahl. Die Fußnoten stehen bei ihrem Zeichen. '
              'Gesperrter Druck ist kursiv wiedergegeben. Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Lesungen tragen ein [?] '
              f'({unc} Stellen); Druckfehler sind in der Regel wie gedruckt belassen, die Berichtigungen und Nachträge sind nicht in den Text eingearbeitet. '
              'Stellenangaben (Bibel, Mischna, Tosefta, Bavli, Jeruschalmi nach Blatt und Spalte, Midrasch rabba, Sifrê nach §, Aboth di R. Nathan) sind verlinkt, '
-             'ebenso die Seitenzahlen in Inhalt und Registern und Verweise innerhalb des Werkes („oben S. 24“); einige Kurztitel werden beim Überfahren aufgelöst.')
+             'ebenso die Seitenzahlen in Inhalt und Registern und Verweise innerhalb des Werkes („oben S. 24“); einige Kurztitel werden beim Überfahren aufgelöst. Zusätzlich sind die Einträge aus Bachers Bibelstellenregister zu den Agada-Bänden (Straßburg 1902) als Verknüpfungen zwischen Bibelvers und Absatz eingearbeitet.')
 
 else:
     TITLE = 'Agada der palästinensischen Amoräer'
     HE = 'אגדת אמוראי ארץ ישראל'
-    VT = 'Wilhelm Bacher, Die Agada der palästinensischen Amoräer, Bände I–II (Straßburg 1892 und 1896) – Transkription mit Claude'
-    SRC = 'eigener Text (Digitalisate archive.org: dieagadaderpal01bach, 11838573bsb)'
-    OLNOTE = 'Gliederung nach den Kapiteln und Zwischenüberschriften von W. Bacher, Die Agada der palästinensischen Amoräer I (1892) und II (1896); S. = Druckseite von Band I, II, S. = Druckseite von Band II.'
+    VT = 'Wilhelm Bacher, Die Agada der palästinensischen Amoräer, Bände I–III (Straßburg 1892–1899) – Transkription mit Claude'
+    SRC = 'eigener Text (Digitalisate archive.org: dieagadaderpal01bach, 11838573bsb, 11838574bsb)'
+    OLNOTE = 'Gliederung nach den Kapiteln und Zwischenüberschriften von W. Bacher, Die Agada der palästinensischen Amoräer I (1892), II (1896) und III (1899); S. = Druckseite von Band I, II, S. / III, S. = Druckseite von Band II bzw. III.'
     notes = ('Wilhelm Bacher, Die Agada der palästinensischen Amoräer. Erster Band: die erste und zweite Generation (von Chanina b. Chama bis Simlai), Straßburg (Karl J. Trübner) 1892; '
-             'Zweiter Band: Die Schüler Jochanans (Eleazar b. Pedath bis Chanina b. Papa), Straßburg 1896; gemeinfrei. Vorlage: Digitalisate auf archive.org (dieagadaderpal01bach, University of Toronto; 11838573bsb, Bayerische Staatsbibliothek). '
-             'Die Abschnitte folgen den Kapiteln: zuerst Band I („I · …“), dann Band II („II · …“), jeweils mit Anhang und Registern. '
-             'Die Druckseiten stehen als [S. …] (Band I) bzw. [II, S. …] (Band II) im Text, die Fußnoten bei ihrem Zeichen. Gesperrter Druck ist kursiv wiedergegeben. '
+             'Zweiter Band: Die Schüler Jochanans (Eleazar b. Pedath bis Chanina b. Papa), Straßburg 1896; Dritter Band: Die letzten Generationen, Straßburg 1899; gemeinfrei. Vorlage: Digitalisate auf archive.org (dieagadaderpal01bach, University of Toronto; 11838573bsb und 11838574bsb, Bayerische Staatsbibliothek). '
+             'Die Abschnitte folgen den Kapiteln: Band I („I · …“), Band II („II · …“) und Band III („III · …“), jeweils mit Anhang und Registern. '
+             'Die Druckseiten stehen als [S. …] (Band I), [II, S. …] (Band II) bzw. [III, S. …] (Band III) im Text, die Fußnoten bei ihrem Zeichen. Gesperrter Druck ist kursiv wiedergegeben. '
              'Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Lesungen tragen ein [?] '
              f'({unc} Stellen); Druckfehler sind in der Regel wie gedruckt belassen. '
              'Stellenangaben (Bibel, Mischna, Tosefta, Bavli, Jeruschalmi nach Blatt und Spalte, Midrasch rabba, Sifrê nach §, Aboth di R. Nathan) sind verlinkt, '
-             'ebenso die Seitenzahlen der Register, Verweise innerhalb des Werkes („oben S. 24“) und auf die Agada der Tannaiten („Ag. d. Tann. I, 123“: Band I nach der ersten Auflage); einige Kurztitel werden beim Überfahren aufgelöst.')
+             'ebenso die Seitenzahlen der Register, Verweise innerhalb des Werkes („oben S. 24“) und auf die Agada der Tannaiten („Ag. d. Tann. I, 123“: Band I nach der ersten Auflage); einige Kurztitel werden beim Überfahren aufgelöst. Zusätzlich sind die Einträge aus Bachers Bibelstellenregister zu den Agada-Bänden (Straßburg 1902) als Verknüpfungen zwischen Bibelvers und Absatz eingearbeitet.')
 
 book = {'title': TITLE, 'heTitle': HE, 'language': 'English', 'versionTitle': VT,
         'versionSource': SRC, 'versionNotes': notes, 'license': 'Public Domain',
