@@ -1,0 +1,158 @@
+// Dinge im Text: Bedeutungskategorien des Semantic Dictionary of Biblical Hebrew (SDBH) je Wort, aus MACULA Hebrew / MARBLE (CC BY-SA 4.0).
+// Daten: domains/<Buch>.js und domains/labels.js (tools/macula-domains/build.py). Personen und Gottheiten stehen im Fach „Personen“,
+// hier Tiere, Pflanzen, Erzeugnisse, Landschaft, Bauten und Stoffe sowie Namen von Orten, Landformen, Gewässern, Völkern u. a. Die deutschen Namen der Kategorien sind Bedienbezeichnungen
+// für die englischen SDBH-Namen; der englische Name steht jeweils als Hinweis daneben.
+window.LibraryThings = (() => {
+  'use strict';
+  const DE = {
+    '001': 'Dinge', '001001': 'Wesen', '001001001': 'Gottheiten', '001001002': 'Lebewesen', '001001002001': 'Tiere', '001001002001001': 'Wildtiere',
+    '001001002001002': 'Haustiere', '001001002001003': 'Kleintiere', '001001002001004': 'Wassertiere', '001001002001005': 'Vögel', '001001002001006': 'Gewimmel',
+    '001001002002': 'Geister', '001001002003': 'Menschen', '001002': 'Teile', '001003': 'Pflanzenwelt', '001003001': 'Pflanzen', '001003002': 'Bäume',
+    '001004': 'Erzeugnisse', '001004001': 'Gegenstände', '001004001001': 'Banner', '001004001002': 'Kleidung', '001004001003': 'Gefäße', '001004001004': 'Schnüre',
+    '001004001005': 'Decken und Hüllen', '001004001006': 'Kultgegenstände', '001004001007': 'Öfen', '001004001008': 'Einrichtung', '001004001009': 'Edelsteine',
+    '001004001010': 'Bilder', '001004001011': 'Schmuck', '001004001012': 'Leuchter', '001004001013': 'Musikinstrumente', '001004001014': 'Schriftrollen',
+    '001004001015': 'Schiffe', '001004001016': 'Zeichen', '001004001017': 'Werkzeuge', '001004001018': 'Fallen', '001004001019': 'Fahrzeuge', '001004001020': 'Waffen',
+    '001004002': 'Ausscheidungen', '001004003': 'Nahrung', '001004003001': 'Brot', '001004003002': 'Feldfrüchte', '001004003003': 'Milchprodukte', '001004003004': 'Früchte',
+    '001004003005': 'Wein', '001005': 'Umgebung', '001005001': 'Bauten', '001005001001': 'Gebäude', '001005001002': 'Kultstätten', '001005001003': 'Befestigungen',
+    '001005001004': 'Denkmäler', '001005001005': 'Häfen', '001005001006': 'Gefängnisse', '001005001007': 'Ställe', '001005001008': 'Zelte', '001005001009': 'Gräber',
+    '001005001010': 'Städte', '001005001011': 'Mauern', '001005001012': 'Brunnen und Zisternen', '001005002': 'Land', '001005003': 'Geländeformen',
+    '001005004': 'Landschaften', '001005005': 'Wege', '001005006': 'Weltall', '001005007': 'Gewässer', '001006': 'Stoffe', '001006001': 'Luft', '001006002': 'Asphalt',
+    '001006003': 'Gewebe', '001006004': 'Wolken', '001006005': 'Staub', '001006006': 'Feuer', '001006007': 'Flüssigkeiten', '001006008': 'Metalle', '001006009': 'Mineralien',
+    '001006010': 'Farbe', '001006011': 'Regen', '001006012': 'Seife', '001006013': 'Gewürze', '001006014': 'Geist', '001006015': 'Stein', '001006016': 'Holz',
+    '003': 'Namen', '003001': 'Namen', '003001001': 'Namen von Büchern', '003001002': 'Sternbilder', '003001003': 'Namen von Bauten', '003001005': 'Namen von Schriften',
+    '003001006': 'Völker und Gruppen', '003001008': 'Berge und Landformen', '003001009': 'Sprachen', '003001010': 'Ortsnamen', '003001011': 'Namen von Wegen',
+    '003001013': 'Namen von Zeiten', '003001014': 'Namen von Bäumen', '003001015': 'Gewässernamen',
+  };
+  const PEOPLE = ['001001001', '001001002003']; // Gottheiten und Menschen: Fach „Personen“
+  const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'Ruth', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'I Chronicles', 'II Chronicles',
+    'Ezra', 'Nehemiah', 'Esther', 'Job', 'Psalms', 'Proverbs', 'Ecclesiastes', 'Song of Songs', 'Isaiah', 'Jeremiah', 'Lamentations', 'Ezekiel', 'Daniel', 'Hosea', 'Joel', 'Amos',
+    'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi'];
+  const loading = new Map();
+  const loadLabels = () => window.SDBH_LABELS ? Promise.resolve(window.SDBH_LABELS) : (loading.get('labels') || (loading.set('labels', window.loadScript('domains/labels.js', () => window.SDBH_LABELS).then(() => window.SDBH_LABELS || null, () => null)), loading.get('labels')));
+  function load(book) {
+    if (window.SDBH_DOM && window.SDBH_DOM[book]) return Promise.resolve(window.SDBH_DOM[book]);
+    if (!loading.has(book)) loading.set(book, window.loadScript('domains/' + book + '.js', () => window.SDBH_DOM && window.SDBH_DOM[book]).then(() => (window.SDBH_DOM && window.SDBH_DOM[book]) || null, () => null));
+    return loading.get(book);
+  }
+  const name = code => { if (String(code).startsWith('grp:')) { const g = GROUPS.find(x => x[0] === code.slice(4)); const de = g ? g[1] : code; return { de: window.I18N ? I18N.t(de) : de, en: de }; } const L = window.SDBH_LABELS || {}; return { de: (window.I18N && window.I18N.lang === 'de' && DE[code]) || L[code] || code, en: L[code] || code }; };
+  const isPeople = code => PEOPLE.some(p => code.startsWith(p));
+  // OSHB-Schlüssel aus MACULAs Strong-Nummer („0929“ -> „929“, „2416c“ -> „2416 c“)
+  const lemmaKey = strong => { const m = /^0*(\d+)([a-z]?)$/.exec(String(strong || '')); if (!m) return null; const L = window.OSHB_LEMMAS || {}; const k = m[1] + (m[2] ? ' ' + m[2] : ''); return L[k] ? k : L[m[1]] ? m[1] : L[m[1] + ' a'] ? m[1] + ' a' : null; }; // ohne Buchstaben: nicht raten (der Bau schreibt den passenden Buchstaben dazu)
+  // Dinge im Kapitel bzw. Vers: [{code, items:[{strong, key, n, pos:[[v,i]]}]}], Reihenfolge der SDBH-Gliederung
+  function inChapter(D, chap, verse) {
+    const by = new Map();
+    for (const [k, list] of Object.entries(D.ch[String(chap)] || {})) {
+      const [v, i] = k.split(':').map(Number); if (verse != null && v !== verse) continue;
+      const strong = list[list.length - 1];
+      for (const ci of list.slice(0, -1)) {
+        const code = D.codes[ci]; if (isPeople(code)) continue;
+        if (!by.has(code)) by.set(code, new Map());
+        const m = by.get(code); if (!m.has(strong)) m.set(strong, { strong, key: lemmaKey(strong), pos: [] });
+        m.get(strong).pos.push([v, i]);
+      }
+    }
+    return [...by].sort((a, b) => a[0].localeCompare(b[0])).map(([code, m]) => ({ code, items: [...m.values()].sort((a, b) => b.pos.length - a.pos.length) }));
+  }
+  // Obergruppen für den Überblick: feste Reihenfolge; jedes Wort nur einmal, in seiner genauesten Kategorie
+  const GROUPS = [
+    ['body', 'Körper', c => c === '001001002' || c.startsWith('001004002')],
+    ['animals', 'Tiere und Wesen', c => c.startsWith('001001002001') || c.startsWith('001001002002')],
+    ['plants', 'Pflanzen', c => c.startsWith('001003')],
+    ['food', 'Nahrung', c => c.startsWith('001004003')],
+    ['objects', 'Gegenstände', c => c.startsWith('001004001')],
+    ['buildings', 'Bauten', c => c.startsWith('001005001')],
+    ['land', 'Land und Natur', c => /^00100500[2-7]/.test(c)],
+    ['stuff', 'Stoffe', c => c.startsWith('001006')],
+    ['other', 'Sonstiges', c => c.startsWith('001') && !isPeople(c)],
+  ];
+  const NAME_PLACE = ['003001003', '003001008', '003001010', '003001011', '003001015'], NAME_PEOPLE = '003001006';
+  // genaueste Kategorie eines Wortes: Codes, die Präfix eines anderen sind, entfallen; dann der längste (bei Gleichstand der erste)
+  const finest = cs => cs.filter(c => !cs.some(d => d !== c && d.startsWith(c))).sort((a, b) => b.length - a.length)[0];
+  const group = code => GROUPS.find(g => g[2](code));
+  // Überblick: {groups:[{id, label, items:[{strong, key, code, pos}]}], peoples:[…], places:[…]}; Namen getrennt (Fach „Personen und Völker“ bzw. „Orte“)
+  function overview(D, chap, verse) {
+    const by = new Map(), peoples = new Map(), places = new Map();
+    const put = (m, strong, code, v, i) => { if (!m.has(strong)) m.set(strong, { strong, key: lemmaKey(strong), code, pos: [] }); m.get(strong).pos.push([v, i]); };
+    for (const [k, list] of Object.entries(D.ch[String(chap)] || {})) {
+      const [v, i] = k.split(':').map(Number); if (verse != null && v !== verse) continue;
+      const strong = list[list.length - 1], cs = list.slice(0, -1).map(ci => D.codes[ci]);
+      if (cs.some(c => c.startsWith(NAME_PEOPLE))) { put(peoples, strong, NAME_PEOPLE, v, i); continue; }
+      const pl = cs.find(c => NAME_PLACE.some(x => c.startsWith(x))); if (pl) { put(places, strong, pl, v, i); continue; }
+      if (cs.some(c => c.startsWith('003'))) continue; // übrige Namen (Zeiten, Sprachen …) nicht unter „Dinge“
+      const code = finest(cs.filter(c => !isPeople(c))); if (!code) continue;
+      const g = group(code); if (!g) continue;
+      if (!by.has(g[0])) by.set(g[0], new Map());
+      put(by.get(g[0]), strong, code, v, i);
+    }
+    const sort = m => [...m.values()].sort((a, b) => b.pos.length - a.pos.length || a.pos[0][0] - b.pos[0][0] || a.pos[0][1] - b.pos[0][1]);
+    return { groups: GROUPS.filter(g => by.has(g[0])).map(g => ({ id: g[0], label: g[1], items: sort(by.get(g[0])) })), peoples: sort(peoples), places: sort(places) };
+  }
+  // Suchschlüssel: SDBH-Code (mit Unterkategorien) oder „grp:<Obergruppe>“
+  const matcher = code => { if (String(code).startsWith('grp:')) { const g = GROUPS.find(x => x[0] === code.slice(4)); return c => !!g && g[2](c); } return c => c.startsWith(code); };
+  // alle Stellen einer Kategorie (mit Unterkategorien) im Tanach: [{book, chap, verse, index, strong, code}]
+  async function search(code, onProgress) {
+    const out = []; let done = 0;
+    const all = await Promise.all(BOOKS.map(b => load(b).then(D => { if (onProgress) onProgress(++done, BOOKS.length); return D; }))); // parallel laden
+    for (const [k, book] of BOOKS.entries()) {
+      const D = all[k]; if (!D) continue;
+      const m = matcher(code), hit = new Set(D.codes.map((c, i) => m(c) ? i : -1).filter(i => i >= 0)); if (!hit.size) continue;
+      for (const [chap, words] of Object.entries(D.ch)) for (const [vi, list] of Object.entries(words)) {
+        const cs = list.slice(0, -1).filter(i => hit.has(i)).map(i => D.codes[i]); if (!cs.length) continue;
+        const [verse, index] = vi.split(':').map(Number), strong = list[list.length - 1];
+        out.push({ book, chap: +chap, verse, index, strong, key: lemmaKey(strong), code: finest(cs) });
+      }
+    }
+    return out.sort((a, b) => BOOKS.indexOf(a.book) - BOOKS.indexOf(b.book) || a.chap - b.chap || a.verse - b.verse || a.index - b.index);
+  }
+  // Wörter einer Kategorie in einem Kapitel (für die Markierung nach einem Sprung)
+  async function positions(book, chap, code, strong) { // mit strong: nur dieses Wort
+    const D = await load(book); if (!D) return [];
+    const m = matcher(code), out = []; for (const [vi, list] of Object.entries(D.ch[String(chap)] || {})) if (list.slice(0, -1).some(i => m(D.codes[i])) && (!strong || list[list.length - 1] === strong)) { const [v, i] = vi.split(':').map(Number); out.push([v, i, 'n']); }
+    return out;
+  }
+  // Kategorien eines Wortes (OSHB-Schlüssel „5158 a“, „929“) nach domains/lexicon.js: häufigste zuerst, weitere ab einem Fünftel der Belege
+  const loadLexicon = () => window.SDBH_LEXICON ? Promise.resolve(window.SDBH_LEXICON) : (loading.get('lexicon') || (loading.set('lexicon', window.loadScript('domains/lexicon.js', () => window.SDBH_LEXICON).then(() => window.SDBH_LEXICON || null, () => null)), loading.get('lexicon')));
+  async function categoriesOf(lemma) {
+    const m = /^(\d+)\s*([a-z]?)$/.exec(String(lemma || '').trim()); if (!m) return [];
+    const [L] = await Promise.all([loadLexicon(), loadLabels()]); if (!L) return [];
+    const n = m[1].padStart(4, '0'), list = L[n + m[2]] || (!m[2] && L[n + 'a']) || L[n] || [];
+    return describeList(list);
+  }
+  // SDBH-Kategorien einer Mischna-/Tosefta-Grundform aus word-card-categories.js: punktierte Grundform nach ihrer Punktierung (sp), sonst s
+  const pointing = s => String(s || '').normalize('NFD').replace(/[\u0591-\u05af\u05bc\u05bd\u05bf\u05c0\u05c3-\u05c6]/g, '').replace(/[^\u05b0-\u05bb\u05c1\u05c2\u05c7\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
+  const rabbinicSdbh = (w, head) => !w ? null : /[\u05b0-\u05bb]/.test(String(head).normalize('NFD')) && w.sp ? (w.sp[pointing(head)] || null) : (w.s || null);
+  // Hauptkategorie einer Mischna-/Tosefta-Grundform: zuerst die deutschen Wiedergaben an diesen Stellen (codes), dann die der ganzen
+  // Mischna (w.r, ab 70 % und drei Belegen), dann Levys Bedeutungsangabe (w.lv), sonst das gleich geschriebene Tanach-Wort; {code, src: 'de' | 'levy' | 'tanach'} oder null
+  // eigene Kategorien aus Liebermans Bestimmungen (Tosefta Kifschuta), für die SDBH keine eigene Gruppe hat
+  const LB = { 'lb:geraete': 'Geräte und Maschinen', 'lb:wasser': 'Wasserbauten', 'lb:muenzen': 'Münzen', 'lb:heil': 'Heilmittel' };
+  const describeCode = code => { if (LB[code]) { const t = window.I18N ? window.I18N.t(LB[code]) : LB[code]; return { code, top: t, fine: '', en: LB[code] }; } return describeList([[code, 1]])[0]; };
+  function rabbinicMain(w, head, codes = []) {
+    if (w?.lb) return { code: w.lb[0][2], src: 'lieberman' }; // Liebermans Bestimmung an der Stelle
+    if (w?.gn) return null; // die Kurzbedeutung enthält kein Substantiv: kein Ding
+    if (w?.gc) return { code: w.gc, src: 'gloss' }; // Substantiv der Kurzbedeutung
+    const maj = (pairs, share, min) => { const tot = pairs.reduce((t, x) => t + x[1], 0), top = [...pairs].sort((a, b) => b[1] - a[1])[0]; return top && top[1] >= min && top[1] >= share * tot ? top[0] : null; };
+    // Wiedergaben nur, wenn keine Kurzbedeutung vorliegt: bei Wörtern für Teile und Maße („Rücken“, „Mitte“, „Hälfte“) führen sie in die Irre
+    if (!w?.gu) {
+    const cnt = new Map(); for (const c of codes) if (c) cnt.set(c, (cnt.get(c) || 0) + 1);
+    const tc = cnt.size ? maj([...cnt], 0.6, 1) : null; if (tc) return { code: tc, src: 'de' };
+    const rc = w?.r ? maj(w.r, 0.7, 3) : null; if (rc) return { code: rc, src: 'de' };
+    }
+    if (w?.gu) return null; // Kurzbedeutung ohne Sachwort („Rücken“, „Mitte“, „Saum“): keine Ersatzquellen
+    if (w?.lv) return { code: w.lv, src: 'levy' }; // Bedeutungsangabe bei Levy
+    if (w?.ja) return { code: w.ja, src: 'jastrow' }; // Bedeutungsangabe bei Jastrow
+    const sd = rabbinicSdbh(w, head); return sd ? { code: describeList(sd)[0].code, src: 'tanach' } : null;
+  }
+  const plantCode = c => String(c).startsWith('001003') || String(c).startsWith('001004003');
+  // [[code, Anzahl], …] → [{code, n, total, top, fine, en}]: häufigste zuerst, weitere ab einem Fünftel der Belege
+  function describeList(list) {
+    const total = list.reduce((s, x) => s + x[1], 0), de = !!window.I18N && window.I18N.lang === 'de', t = x => window.I18N ? window.I18N.t(x) : x;
+    return list.filter(([, c], i) => i === 0 || c * 5 >= total).slice(0, 3).map(([code, count]) => {
+      let k = code; while (de && k.length > 3 && !DE[k]) k = k.slice(0, -3);
+      const fine = de ? DE[k] : name(code).en, g = group(code), top = g ? t(g[1]) : t(DE[code.slice(0, 6)] || '');
+      return { code, n: count, total, top, fine: fine === top ? '' : fine, en: name(code).en };
+    });
+  }
+  const codes = () => Object.keys(window.SDBH_LABELS || DE).filter(c => !isPeople(c) && !['001', '001001', '003', '003001'].includes(c));
+  return { load, loadLabels, loadLexicon, categoriesOf, describeList, describeCode, LB, rabbinicSdbh, rabbinicMain, plantCode, name, inChapter, overview, finest, search, positions, lemmaKey, codes, BOOKS, DE, GROUPS };
+})();
+if (typeof module !== 'undefined') module.exports = window.LibraryThings;

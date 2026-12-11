@@ -1,0 +1,3723 @@
+[
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "2051da9deabe24234f00d25a778fad38cd57f7e083f21627c1193dc5657c57a9",
+      "germanMainTextSha256": "86d6b4e740c1a8965961ac93e55783080b7b7baa8612dd6e3b81f5363fc54619"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DREIZEHN",
+          "he": [
+            0,
+            1
+          ],
+          "note": "שלשה עשר ist im Deutschen ein einziges Zahlwort."
+        },
+        {
+          "de": "DINGE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "GELTEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "BEIM AASE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "VON EINEM",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VOGEL:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ES BENÖTIGT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DER BEABSICHTIGUNG",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "BENÖTIGT",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DER BEFÄHIGUNG;",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ES MACHT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SPEISEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "BEI EIGRÖSSE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "IM",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SCHLUNDE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "BEI OLIVENGRÖSSE;",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WER ES GEGESSEN HAT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "BENÖTIGT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DES SONNENUNTERGANGES;",
+          "he": [
+            21,
+            22
+          ],
+          "note": "הערב שמש bezeichnet das Untergehen der Sonne, im Deutschen ein Substantiv."
+        },
+        {
+          "de": "MAN IST",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "WEGEN DESSEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SCHULDIG",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DES EINTRETENS",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            26
+          ],
+          "note": "Goldschmidt setzt den Eintritt voraus (vgl. ביאת in 1,3). Kaufmann hat טומאת, die Verunreinigung."
+        },
+        {
+          "de": "IN DEN TEMPEL;",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "WEGEN DESSEN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DIE HEBE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ZU VERBRENNEN;",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "EIN GLIED",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "LEBENDEM",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ISST,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ERHÄLT",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DIE VIERZIG",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "[GEISSELHIEBE];",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Art der Strafe ist im deutschen Text in Klammern erläutert."
+        },
+        {
+          "de": "DAS SCHLACHTEN",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "UND DAS KOPFABKNEIFEN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "MACHEN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ES TOTVERLETZT",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SO",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "MEÍR;",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "MACHEN",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 51,
+          "note": "Das Objekt der Reinigung wird im Deutschen wiederaufgenommen."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "DAS SCHLACHTEN",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "MACHE",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 56,
+          "note": "Deutsches Objektpronomen zur Reinigung des Vogels."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "DAS KOPFABKNEIFEN.",
+          "he": [
+            59
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            13
+          ],
+          "reason": "Der Status טומאת, „Unreinheit von“, tritt neben „macht … unrein“ nicht als eigenes Substantiv hervor."
+        },
+        {
+          "he": [
+            17
+          ],
+          "reason": "בית bezeichnet hier mit הבליעה den Schlund; „Haus“ wird im Ortsausdruck nicht eigens wiedergegeben."
+        },
+        {
+          "he": [
+            30,
+            38
+          ],
+          "reason": "Die Akkusativpartikeln vor Hebe und Vierzig bleiben ohne eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            40,
+            41,
+            43,
+            55,
+            59
+          ],
+          "reason": "Die hebräischen Possessivsuffixe für den betreffenden Vogel werden bei den Schlachtarten und der Verletzung nicht durch Possessivwörter ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "1271bcae24f2a0d1f6ff407b35f2afb2302ff59eb82104c6a5693024230e70bb",
+      "germanMainTextSha256": "38e975a1cba9e4fb5f53c6d131201c7a6ce5b72567bbe53359845f6c1f242757"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DIE FEDERN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND DIE FLAUMFEDERN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WERDEN UNREIN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND MACHEN UNREIN,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 4,
+          "note": "Das Deutsche verstärkt den Gegensatz vor der Verneinung."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "MITVEREINIGT;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "JIŠMA͑ÉL",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DIE FLAUMFEDERN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WERDEN MITVEREINIGT.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DER SCHNABEL",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND DIE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "KRALLENWERDEN",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Der deutsche Haupttext verbindet das Nomen „Krallen“ mit dem Hilfsverb „werden“ ohne Wortzwischenraum."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "MACHEN UNREIN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND WERDEN MITVEREINIGT;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DIE FLÜGELSPITZEN",
+          "he": [
+            20,
+            21
+          ],
+          "note": "Das deutsche Kompositum verbindet ראשי „Spitzen“ und גפיים „Flügel“."
+        },
+        {
+          "de": "UND DIE STEISSPITZE",
+          "he": [
+            22,
+            23
+          ],
+          "note": "Der Steiß und seine Spitze stehen im Deutschen in einem Kompositum."
+        },
+        {
+          "de": "WERDEN MIT VEREINIGT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DENN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "BEI DEN GEMÄSTETEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "[TIEREN]",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Übersetzung ergänzt das Bezugsnomen zu „gemästeten“."
+        },
+        {
+          "de": "LÄSST MAN SIE DARAN.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "731bc4147edfede6f3252989779f6a4677f8bcfac4c52997a2f6139430e7df82",
+      "germanMainTextSha256": "da2d507575e38ffcef040ddac446fcf3969da49e9e7a3b3dd9ed6d05227c46c2"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DAS AAS",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UNREINEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "VOGELS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "BENÖTIGT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER BEABSICHTIGUNG",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND DER BEFÄHIGUNG;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ES MACHT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SPEISEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "BEI EIGRÖSSE,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND IN DER GRÖSSE EINES HALBEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "PERAS",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "MACHT ES",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "KÖRPERUNTAUGLICH;",
+          "he": [
+            14,
+            12
+          ],
+          "note": "Der Haupttext zieht „Körper“ (הגוייה) und „untauglich“ (לפסול) ohne Zwischenraum zusammen."
+        },
+        {
+          "de": "ES",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "[VERUNREINIGT]",
+          "he": [],
+          "displayAt": 15,
+          "note": "In Klammern aus dem vorangehenden Satz ergänztes Verb."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BEI OLIVENGRÖSSE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SCHLUNDE;",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WER ES GEGESSEN HAT,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BENÖTIGT",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DES SONNENUNTERGANGES;",
+          "he": [
+            23,
+            24
+          ],
+          "note": "Der Ausdruck הערב שמש ist als deutsches Kompositum wiedergegeben."
+        },
+        {
+          "de": "MAN IST",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WEGEN DESSEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SCHULDIG",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "EINTRETENS",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "IN DEN TEMPEL,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WOHL ABER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "VERBRENNE MAN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "WEGEN DESSEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DIE HEBE;",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "EIN GLIED",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "LEBENDEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ISST,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ERHÄLT",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DIE VIERZIG",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "[GEISSELHIEBE];",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Einheit der Vierzig wird in Klammern erläutert."
+        },
+        {
+          "de": "DAS SCHLACHTEN",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "MACHT ES",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "DIE FEDERN",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "UND DIE FLAUMFEDERN",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "WERDEN UNREIN,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "MACHEN UNREIN",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "UND WERDEN MITVEREINIGT;",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "DER SCHNABEL",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "UND DIE KRALLEN",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "WERDEN UNREIN,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "MACHEN UNREIN",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "UND WERDEN MITVEREINIGT.",
+          "he": [
+            57
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7
+          ],
+          "reason": "Der nominale Status „Unreinheit“ wird in der verbalen Wiedergabe nicht noch einmal ausdrücklich genannt."
+        },
+        {
+          "he": [
+            13
+          ],
+          "reason": "Die Akkusativpartikel את hat kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            34,
+            43
+          ],
+          "reason": "Die Objektpartikel vor Hebe bzw. Vierzig wird nicht eigens übersetzt."
+        },
+        {
+          "he": [
+            6,
+            20,
+            25,
+            36,
+            45,
+            46,
+            51,
+            56
+          ],
+          "reason": "Die anschließenden Waw-Partikeln bzw. das Suffix des Schlachtens bleiben im deutschen Satzbau ohne eigenes Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "89c0d001dd38f438012a4113fadde8fb033da999e14f7b77ce0abc4d6069a59c",
+      "germanMainTextSha256": "8b10027b4028d1d110a43c2946346db2708e5c1949ce8fbb306d3e98c89cc884"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "BEIM VIEH",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DIE HAUT,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DER FLEISCHSAFT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIE GALLERTE,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DAS SCHABSEL,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DIE KNOCHEN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DIE ADERN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DIE HÖRNER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND DIE KLAUEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "MITVEREINIGT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "HINSICHTLICH",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DER SPEISENUNREINHEIT,",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Das deutsche Kompositum bezeichnet die Unreinheit (טומאת) der Speisen (אכלים)."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HINSICHTLICH",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Präposition wiederholt den Bezug auf die Art der Verunreinigung."
+        },
+        {
+          "de": "DER UNREINHEIT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ALS AAS.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DESGLEICHEN",
+          "he": [
+            17,
+            18
+          ],
+          "note": "כיוצא בו ist der feste Vergleichsausdruck „entsprechend diesem“."
+        },
+        {
+          "de": "VERUNREINIGT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNREINES",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "VIEH,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DAS MAN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "FÜR EINEN NICHTJUDEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "GESCHLACHTET HAT",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND DAS",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 24,
+          "note": "Goldschmidt verdeutlicht die Fortdauer des Zappelns."
+        },
+        {
+          "de": "ZAPPELT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ALS SPEISE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ALS AAS,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SONDERN",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Übersetzung führt die zeitliche Einschränkung als Gegensatz ein."
+        },
+        {
+          "de": "ERST",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "WENN ES TOT IST",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "IHM DEN KOPF",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ABGESCHLAGEN HAT.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DIE VERUNREINIGUNG",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "DER SPEISENUNREINHEIT",
+          "he": [
+            41,
+            42
+          ],
+          "note": "Das deutsche Kompositum vereinigt טומאת und deren Bestimmung אכלין."
+        },
+        {
+          "de": "IST ALSO",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Schlussfolgerung wird im Deutschen mit Kopula und Folgerungswort eingeführt."
+        },
+        {
+          "de": "AUSGEDEHNTER",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "DIE VERUNREINIGUNG",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "DER AASUNREINHEIT.",
+          "he": [
+            46,
+            47
+          ],
+          "note": "Das deutsche Kompositum verbindet טומאת mit נבילות."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reason": "Die hebräischen Reihungskonjunktionen werden im Deutschen durch Kommas wiedergegeben."
+        },
+        {
+          "he": [
+            10
+          ],
+          "reason": "Der Infinitiv „verunreinigen“ wird durch die Bezugnahme „hinsichtlich“ nur sinngemäß ausgedrückt."
+        },
+        {
+          "he": [
+            26,
+            30
+          ],
+          "reason": "Der Status טומאת steht im Deutschen nur implizit beim Verb „verunreinigt“."
+        },
+        {
+          "he": [
+            35
+          ],
+          "reason": "Die zweite Zeitgrenze עד wird nach „oder“ nicht wiederholt."
+        },
+        {
+          "he": [
+            37
+          ],
+          "reason": "את markiert das Objekt „Kopf“ ohne deutsches Einzelwort."
+        },
+        {
+          "he": [
+            44
+          ],
+          "reason": "Die Wiederholung „ausgedehnt hat“ fehlt im deutschen Vergleich."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3748c059c8bf0e74dcf410d2f7c5f89b47fa77d29ff60a62d1cbbbcc561e0b6b",
+      "germanMainTextSha256": "f1ac0c895abd0e9f49168040a760b8d2fffb9425aca1a73e41d78011ea3a50bf"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "EINE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DURCH EINE HAUPTUNREINHEIT",
+          "he": [
+            2,
+            3
+          ],
+          "note": "„Hauptunreinheit“ fasst אב „Vater/Hauptklasse“ und הטומאה „der Unreinheit“ zusammen."
+        },
+        {
+          "de": "UNREIN GEWORDENE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [],
+          "displayAt": 5,
+          "note": "Deutscher Artikel zum wiederholten Bezugswort „Speise“."
+        },
+        {
+          "de": "DURCH EINE ABSTAMMENDE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNREINHEIT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UNREIN GEWORDENE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SPEISE",
+          "he": [],
+          "displayAt": 5,
+          "note": "Goldschmidt wiederholt das Bezugswort aus dem ersten Glied."
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "MITEINANDER",
+          "he": [
+            9,
+            10,
+            11
+          ],
+          "note": "זה עם זה „dieses mit jenem“ bildet das reziproke Adverb."
+        },
+        {
+          "de": "VEREINIGT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UM",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WIE DIE LEICHTERE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNTER IHNEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ZU VERUNREINIGEN.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ZUM BEISPIEL.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "EIN HALBES",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EIGROSSES",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "displayAt": 19,
+          "note": "Das Rangwort setzt die Unreinheit voraus, Goldschmidt fügt sie in Klammern ausdrücklich hinzu."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UND EIN HALBES",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "EIGROSSES",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Unreinheit wird ergänzend ausgeschrieben."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "MITEINANDER",
+          "he": [
+            25,
+            26
+          ],
+          "note": "זה בזה beschreibt das gegenseitige Vermischen."
+        },
+        {
+          "de": "VERMENGT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 27,
+          "note": "Kopula, Subjekt und Folgewort zum hebräischen Rangprädikat."
+        },
+        {
+          "de": "ZWEITGRADIG.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "EIN HALBES",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "EIGROSSES",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Erläuterung in Klammern benennt die Unreinheit ausdrücklich."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND EIN HALBES",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "EIGROSSES",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DRITTGRADIG",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Erläuterung in Klammern benennt die Unreinheit ausdrücklich."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "MITEINANDER",
+          "he": [
+            37,
+            38
+          ],
+          "note": "זה בזה bezeichnet die wechselseitige Vermischung."
+        },
+        {
+          "de": "VERMENGT,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 39,
+          "note": "Subjekt und Kopula des deutschen Folgesatzes."
+        },
+        {
+          "de": "DRITTGRADIG.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "EIN EIGROSSES",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "displayAt": 42,
+          "note": "Goldschmidt erläutert den Rang der Unreinheit in Klammern."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UND EIN ELGROSSES",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "displayAt": 45,
+          "note": "Goldschmidt erläutert den Rang der Unreinheit in Klammern."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "MITEINANDER",
+          "he": [
+            47,
+            48
+          ],
+          "note": "זה בזה, wörtlich „dieses in jenes“, bezeichnet das Mischen."
+        },
+        {
+          "de": "VERMENGT,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 49,
+          "note": "Der Nominalsatz erhält im Deutschen Kopula und Subjekt."
+        },
+        {
+          "de": "ERSTGRADIG;",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "TEILT MAN SIE,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 51,
+          "note": "Deutsche Satzeinleitung und Kopula."
+        },
+        {
+          "de": "DAS EINE",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "UND DAS ANDERE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG.",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "FÄLLT",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "DAS EINE",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "GESONDERT",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "UND DAS ANDERE",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "GESONDERT",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "EINEN LAIB",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "VON HEBE,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 63,
+          "note": "Der Folgesatz wird im Deutschen eigens eingeleitet."
+        },
+        {
+          "de": "MACHEN SIE IHN UNTAUGLICH,",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "FALLEN",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "BEIDE",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "GLEICHZEITIG",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "DARAUF,",
+          "he": [],
+          "displayAt": 64,
+          "note": "Der Bezug auf den Laib wird im Deutschen beim zweiten Fallen wieder aufgenommen."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 67,
+          "note": "Der Folgesatz erhält einen deutschen Anschluss."
+        },
+        {
+          "de": "MACHEN SIE IHN",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG.",
+          "he": [
+            68
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4
+          ],
+          "reason": "Die Objektpartikel את wird im Deutschen nicht ausgedrückt."
+        },
+        {
+          "he": [
+            52
+          ],
+          "reason": "Das erste שני wird im Deutschen gemeinsam für beide Teile nur am Satzende ausgesprochen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "1:6",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "30efee70caad5857b03c3d4c5da3548e2d0c3d29969a1a9c08503df754813231",
+      "germanMainTextSha256": "e872437c011adb2ea56116e96ed13c2bba858e900824902cf183b43b1fad98f6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT MAN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EIN EIGROSSES",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Klammer verdeutlicht den Rang der Unreinheit."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 3,
+          "note": "Kaufmann reiht das zweite Maß ohne Bindewort an."
+        },
+        {
+          "de": "EIN EIGROSSES",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DRITTGRADIG",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "displayAt": 5,
+          "note": "Der Rang wird in Klammern erläutert."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "MITEINANDER",
+          "he": [
+            7,
+            8
+          ],
+          "note": "זה בזה beschreibt die wechselseitige Vermischung."
+        },
+        {
+          "de": "VERMENGT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 9,
+          "note": "Deutsche Kopula und Subjekt zum Rangprädikat."
+        },
+        {
+          "de": "ZWEITGRADIG;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "TEILT MAN SIE,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 11,
+          "note": "Kopula der deutschen Folgerung."
+        },
+        {
+          "de": "DAS EINE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DRITTGRADIG",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND DAS ANDERE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DRITTGRADIG.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "FÄLLT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DAS EINE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "GESONDERT",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND DAS ANDERE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "GESONDERT",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "EINEN LAIB",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "VON HEBE,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 24,
+          "note": "Folgewort im Bedingungssatz."
+        },
+        {
+          "de": "MACHTEN SIE IHN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UNTAUGLICH,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "FALLEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "BEIDE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "GLEICHZEITIG",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DARAUF,",
+          "he": [],
+          "displayAt": 25,
+          "note": "Der zuvor genannte Laib wird pronominal wiederaufgenommen."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 28,
+          "note": "Einleitung der Folge."
+        },
+        {
+          "de": "MACHEN SIE IHN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DRITTGRADIG.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "EIN EIGROSSES",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Klammer erläutert das Rangwort."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 33,
+          "note": "Vor dem nächsten Maß steht keine Konjunktion."
+        },
+        {
+          "de": "EIN EIGROSSES",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DRITTGRADIG",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Klammer erläutert das Rangwort."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "MITEINANDER",
+          "he": [
+            37,
+            38
+          ],
+          "note": "זה בזה drückt das gegenseitige Vermischen aus."
+        },
+        {
+          "de": "VERMENGT,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 39,
+          "note": "Der Nominalsatz erhält eine Kopula und ein Subjekt."
+        },
+        {
+          "de": "ERSTGRADIG;",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "TEILT MAN SIE,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 41,
+          "note": "Kopula der Folgerung."
+        },
+        {
+          "de": "DAS EINE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "UND DAS ANDERE",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DENN AUCH",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "DAS DRITTGRADIGE,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "DAS ERSTGRADIGE",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG.",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "EIGROSSE",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "displayAt": 54,
+          "note": "Die Unreinheit wird in Klammern verdeutlicht."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "UND ZWEI",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "EIGROSSE",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "displayAt": 58,
+          "note": "Die Unreinheit wird in Klammern verdeutlicht."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "MITEINANDER",
+          "he": [
+            60,
+            61
+          ],
+          "note": "Die beiden aufeinander bezogenen Demonstrativa bezeichnen die Mischung beider Anteile."
+        },
+        {
+          "de": "VERMENGT,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 62,
+          "note": "Das hebräische Rangprädikat erhält eine Kopula."
+        },
+        {
+          "de": "ERSTGRADIG;",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "TEILT MAN SIE,",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 64,
+          "note": "Deutsche Kopula des Folgesatzes."
+        },
+        {
+          "de": "DAS EINE",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "UND DAS ANDERE",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "ERSTGRADIG;",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 68,
+          "note": "Der Übersetzer leitet die elliptische Bedingung ein."
+        },
+        {
+          "de": "IN DREI",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "ODER IN VIER",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "TEILE,",
+          "he": [],
+          "displayAt": 69,
+          "note": "Die hebräischen Zahlen setzen die Teile aus dem Teilungsvorgang voraus."
+        },
+        {
+          "de": "SO SIND",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG.",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "EIGROSSE",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "displayAt": 76,
+          "note": "Die Klammer erläutert den Rang der Unreinheit."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "UND ZWEI",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "EIGROSSE",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "DRITTGRADIG",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "displayAt": 80,
+          "note": "Die Klammer erläutert den Rang der Unreinheit."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "MITEINANDER",
+          "he": [
+            82,
+            83
+          ],
+          "note": "זה וזה nimmt beide vermischten Anteile auf."
+        },
+        {
+          "de": "VERMENGT,",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 84,
+          "note": "Kopula und Subjekt der deutschen Folgerung."
+        },
+        {
+          "de": "ZWEITGRADIG;",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "TEILT MAN SIE,",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 86,
+          "note": "Kopula der Folgerung."
+        },
+        {
+          "de": "DAS EINE",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "UND DAS ANDERE",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG;",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "WENN IN",
+          "he": [],
+          "displayAt": 90,
+          "note": "Bedingung und Richtungsangabe werden elliptisch aus dem Teilen ergänzt."
+        },
+        {
+          "de": "DREI",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "ODER VIER",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "TEILE,",
+          "he": [],
+          "displayAt": 91,
+          "note": "Das deutsche Bezugsnomen macht den Teilungsvorgang ausdrücklich."
+        },
+        {
+          "de": "SO SIND",
+          "he": [
+            92
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "DRITTGRADIG.",
+          "he": [
+            94
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "1:7",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "df0eca4f6a1bf8ab7eaabfdb4da2ccb9f014f950461ae8fee8614b10c41a81d5",
+      "germanMainTextSha256": "6b29619c3abac7fac69aed8ba86295bf7bffa023e7a8046caa4c530565caeb48"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Goldschmidt leitet die Fallbeschreibung durch einen Bedingungssatz ein."
+        },
+        {
+          "de": "TEIGSTÜCKE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ANEINANDER",
+          "he": [
+            2,
+            3
+          ],
+          "note": "זו בזו bezeichnet wechselseitigen Kontakt."
+        },
+        {
+          "de": "KLEBEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ODER BROTE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ANEINANDER",
+          "he": [
+            6,
+            7
+          ],
+          "note": "זה בזה ist die reziproke Fügung zu den Broten."
+        },
+        {
+          "de": "KLEBEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 8,
+          "note": "Das Deutsche verbindet die folgende Bedingung eigens."
+        },
+        {
+          "de": "EINES",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DURCH EIN KRIECHTIER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UNREIN WIRD,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 12,
+          "note": "Folgewort und Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "[UNREIN];",
+          "he": [],
+          "displayAt": 13,
+          "note": "Der Klammerzusatz nennt die Unreinheit zum Rangwort."
+        },
+        {
+          "de": "LÖST MAN SIE,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 15,
+          "note": "Das deutsche Urteil erhält eine Kopula."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ERSTGRADIG.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die verkürzte zweite Bedingung wird im Deutschen neu eingeleitet."
+        },
+        {
+          "de": "DURCH EINE FLÜSSIGKEIT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 18,
+          "note": "Kopula zum deutschen Gruppenurteil."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "[UNREIN];",
+          "he": [],
+          "displayAt": 19,
+          "note": "Der Übersetzer erläutert den Rang in Klammern."
+        },
+        {
+          "de": "LÖST MAN SIE,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 21,
+          "note": "Subjekt und Kopula sind im Deutschen eigens ausgedrückt."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 23,
+          "note": "Deutsche Einleitung der nächsten Bedingung."
+        },
+        {
+          "de": "DURCH DIE HÄNDE,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 24,
+          "note": "Kopula des Gruppenurteils."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DRITTGRADIG",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "[UNREIN];",
+          "he": [],
+          "displayAt": 25,
+          "note": "Der Übersetzer ergänzt die Unreinheit."
+        },
+        {
+          "de": "LÖST MAN SIE,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die deutsche Fassung ergänzt den prädikativen Anschluss."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DRITTGRADIG.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "1:8",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "21030f5475baf5e083cbbbf9b0bb60566414b268be4167d2fbe6b6b28125a50b",
+      "germanMainTextSha256": "5436af0db2e0225bf63200db6c9d9e61d8a3a56c95fc467990d454ce530f5eeb"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EIN TEIGSTÜCK",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "[UNREIN]",
+          "he": [],
+          "displayAt": 2,
+          "note": "Der eingeklammerte Zusatz erläutert den Rang."
+        },
+        {
+          "de": "IST",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND MAN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AN DIESES",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die deutsche Fassung bezeichnet das zuvor genannte Teigstück ausdrücklich als Ansatzpunkt."
+        },
+        {
+          "de": "ANDERE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "KLEBT,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 5,
+          "note": "Das Urteil über die verbundenen Stücke erhält im Deutschen eine Kopula."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ERSTGRADIG;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "LÖST MAN SIE,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 8,
+          "note": "Deutsche Einleitung und Kopula der Folge."
+        },
+        {
+          "de": "DIESES",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND DIE ANDEREN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 11,
+          "note": "Deutsche Kopula zum Rangprädikat."
+        },
+        {
+          "de": "ZWEITGRADIG.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 12,
+          "note": "Der nächste Fall wird eigens als Bedingung eingeleitet."
+        },
+        {
+          "de": "ES",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "[UNREIN]",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Übersetzung ergänzt die Unreinheit zur Gradangabe."
+        },
+        {
+          "de": "IST",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND MAN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AN DIESES",
+          "he": [],
+          "displayAt": 14,
+          "note": "Das erste Teigstück ist als Bezugspunkt nur erschlossen."
+        },
+        {
+          "de": "ANDERE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "KLEBT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 16,
+          "note": "Kopula zur Beurteilung der Gruppe."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG;",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "LÖST MAN SIE,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 19,
+          "note": "Deutscher Anschluss an die Bedingung."
+        },
+        {
+          "de": "DIESES",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND ALLE ANDEREN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 22,
+          "note": "Deutsche Kopula des Nominalsatzes."
+        },
+        {
+          "de": "DRITTGRADIG.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "WENN ES DRITTGRADIG IST",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            23
+          ],
+          "note": "Die dritte Ausgangslage steht im deutschen Text ausdrücklich. Kaufmann beginnt hier mit והשיך und nennt den dritten Grad erst nach dem Ankleben."
+        },
+        {
+          "de": "UND MAN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "AN DIESES",
+          "he": [],
+          "displayAt": 23,
+          "note": "Deutsche Wiederaufnahme des vorausgesetzten Teigstücks."
+        },
+        {
+          "de": "ANDERE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "KLEBT,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die deutsche Fassung ergänzt die Kopula zum Urteil."
+        },
+        {
+          "de": "DIESES",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DRITTGRADIG",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND ALLE ANDEREN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 28,
+          "note": "Deutsch benötigt eine Kopula."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "EINERLEI OB",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "MAN SIE GELÖST HAT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "MAN SIE NICHT",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "GELÖST HAT.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "1:9",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "85037851b6de6ce1dd6b25eaae6b67fc6203e026f6b35c9fb1a6a6c11b5d18af",
+      "germanMainTextSha256": "97961dbe0875dbaba0db493040125c12f50d8a789bbda5abe88925a766ecf439"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "IST",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "HEILIGEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "BROTEN,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DEREN RISSEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "GEHEILIGTES",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SICH BEFINDET,",
+          "he": [],
+          "displayAt": 2,
+          "note": "Goldschmidt ergänzt zum hebräischen Ortsausdruck ein deutsches Verb."
+        },
+        {
+          "de": "EINES",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DURCH EIN KRIECHTIER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UNREIN GEWORDEN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 10,
+          "note": "Deutsche Ergänzung der Kopula und des Folgesignals."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SIND SIE",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die deutsche Bedingung enthält eine ausdrückliche Kopula und ein Subjekt."
+        },
+        {
+          "de": "VON HEBE,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 13,
+          "note": "Folgesignal im deutschen Satz."
+        },
+        {
+          "de": "MACHT ES",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ZWISCHEN IHNEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BEFEUCHTENDE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEIT,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 24,
+          "note": "Der Übersetzer führt die Folge mit einer Kopula aus."
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SOLCHEN",
+          "he": [],
+          "displayAt": 23,
+          "note": "Goldschmidt nimmt die Brote mit einem Pronomen auf."
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "Das verbindende Waw bleibt beim Beginn der neuen Bedingung unausgedrückt."
+        },
+        {
+          "he": [
+            17
+          ],
+          "reason": "Die Bedingung אם ist in der deutschen Verb-Erst-Stellung „ist …“ ausgedrückt, ohne ein eigenes „wenn“."
+        }
+      ]
+    }
+  }
+]

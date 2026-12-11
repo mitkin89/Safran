@@ -1,0 +1,1675 @@
+[
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "8:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "53bc1548d2950f5ea2f4228edc17c24979a98f1dd80338141030e2271e989c98",
+      "germanMainTextSha256": "258957f5dbc903330bc7bd91f06bc65318dd47874410209d50166184c26e66a0"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "eine Frau",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "einen Fleck",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ihrem Körper",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "zur",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Scham",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„Scham“ gibt בית תורפה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "hin",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "sieht,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 7,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "ist sie unrein,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "zur",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Scham",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Scham“ gibt בית תורפה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "hin,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ist sie rein.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "An",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ihrer Ferse",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und an",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Zehenspitze",
+          "he": [
+            16,
+            17
+          ],
+          "note": "„Zehenspitze“ gibt ראש גודלה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "ist sie unrein.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "An",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ihrem Schenkel",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und an",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ihrem Fuß",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "auf der Innenseite",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ist sie unrein;",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "auf der Außenseite",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ist sie rein;",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "an den Seiten, nach beiden Richtungen hin, ist sie rein.",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Fassung setzt nach innen und außen noch eine eigene Ortsregel für die Seiten hinzu. In Kaufmann folgt sofort der Fall des Hemdes."
+        },
+        {
+          "de": "Sah sie",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ihrem Hemde",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Gürtel",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "nach unten,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ist sie unrein;",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "oberhalb",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "des",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Gürtels,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ist sie rein.",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Sah sie",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Hemdsärmel,",
+          "he": [
+            40,
+            41,
+            42
+          ],
+          "note": "„Hemdsärmel,“ gibt בית יד שלחלוק als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "ist sie unrein,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "falls",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "zur",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Scham",
+          "he": [
+            46,
+            47
+          ],
+          "note": "„Scham“ gibt בית תורפה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "hin",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "reichte,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "sonst",
+          "he": [
+            49,
+            50
+          ],
+          "note": "„sonst“ gibt ואם לאו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "ist sie rein.",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "Hatte sie",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "es ausgezogen",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "und sich",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "nachts",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "zugedeckt,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 62,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "ist sie unrein,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "wenn sich",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "irgendwo",
+          "he": [
+            57,
+            58
+          ],
+          "note": "„irgendwo“ gibt כל מקום als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "ein Fleck",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "findet,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "sich verschiebt.",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "Ebenso",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 66,
+          "note": "„ist es“ ergänzt im Deutschen den Satz bei וכן, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "bei einer Decke.",
+          "he": [
+            67,
+            68
+          ],
+          "note": "„bei einer Decke.“ gibt בפ וליון als gemeinsamen deutschen Ausdruck wieder."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            60
+          ],
+          "reason": "Das Ortspronomen בו („daran“) beim gefundenen Fleck steht nicht eigens im Deutschen."
+        },
+        {
+          "he": [
+            8,
+            25
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge oder die Reihung mit Kommas ausgedrückt."
+        },
+        {
+          "he": [
+            17,
+            22
+          ],
+          "reason": "Bei der Zehenspitze (גודלה) und beim Fuß (פרסותיה) wird das Possessivsuffix nicht eigens ausgedrückt. „Fuß“ gibt die Pluralform im Singular wieder."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "8:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "c1e8f2f5732e4152c93ddf78323bd7811859cd45ef7976156e449d0fc778f01f",
+      "germanMainTextSha256": "b5b1a5af588e79172cc99c0bce147967ff20898d28cd11793fe6d2e8c0013678"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Sie kann",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "alles",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "als Ursache annehmen,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "irgendwie",
+          "he": [],
+          "displayAt": 4,
+          "note": "„irgendwie“ ergänzt im Deutschen den Satz bei יכולה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "anzunehmen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ist.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Hatte sie",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ein Vieh,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ein Wild,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ein Vogel",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "geschlachtet,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "hatte sie",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "mit Flecken",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "zu tun gehabt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "neben",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Menschen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "gesessen,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "zu tun hatten,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "hatte sie",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "eine Wanze",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "getötet,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            19
+          ],
+          "note": "„So“ gibt hier die hebräische Feststellungspartikel הרי wieder."
+        },
+        {
+          "de": "kann",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "als Ursache annehmen.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Wie",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "weit",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "annehmen?",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Chanina",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ben",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Antigonus",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "bis zu",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Bohnengraupe",
+          "he": [
+            33,
+            34
+          ],
+          "note": "„Bohnengraupe“ gibt כגריס שלפול als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "und,",
+          "he": [],
+          "displayAt": 35,
+          "note": "„und,“ ergänzt im Deutschen den Satz bei אף, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "obwohl",
+          "he": [
+            35,
+            36,
+            37
+          ],
+          "note": "„obwohl“ gibt אף על פי als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "sie",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "getötet hat.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Sie kann die Ursache",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "(des Fleckes)",
+          "he": [],
+          "displayAt": 40,
+          "note": "„(des Fleckes)“ ergänzt im Deutschen den Satz bei ותולה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 40,
+          "note": "„auch“ ergänzt im Deutschen den Satz bei ותולה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "bei ihrem Sohne",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "oder ihrem Manne",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "annehmen.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "eine Wunde",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "gehabt hatte",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "und sie",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [],
+          "displayAt": 48,
+          "note": "„wieder“ ergänzt im Deutschen den Satz bei להיגלע, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "aufbrechen",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "ausfließen,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            51
+          ],
+          "note": "„So“ gibt hier die hebräische Feststellungspartikel הרי wieder."
+        },
+        {
+          "de": "kann",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "(die Frau)",
+          "he": [
+            52
+          ],
+          "note": "Das deutsche Substantiv in Klammern benennt die Frau, auf die זו verweist."
+        },
+        {
+          "de": "sie",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "als Ursache annehmen.",
+          "he": [
+            53
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3
+          ],
+          "reason": "שהיא fasst die mögliche Zuordnung als Handlung der Frau. Die Berliner Fassung formuliert unpersönlich „anzunehmen ist“."
+        },
+        {
+          "he": [
+            9,
+            10
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge oder die Reihung mit Kommas ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "8:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "67e082acd0cd675964e4e8c77d537daaccfaa8e61e50c967ffff970c8b1305ae",
+      "germanMainTextSha256": "5421dd41d7d783c98346a7241f0d68999d15e6a8fefd42d2eb9e9961868c3c06"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Einst",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "kam",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Frau",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "vor",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Akiba.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Sie sagte",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "zu ihm:",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "„Ich habe",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "einen Fleck",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "gesehen“.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Er erwiderte",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ihr:",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "„Vielleicht",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "hattest du",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "eine Wunde",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "an dir“.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Sie sagte",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "zu ihm:",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "„Ja,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sie ist aber verheilt“.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Er erwiderte ihr:",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            21
+          ],
+          "note": "Das unpunktierte או lässt hier auch „oder“ lesen. Die Berliner Ausgabe gibt eine neue Redeeinleitung mit Adressatin („er erwiderte ihr“), als stünde „er sagte“."
+        },
+        {
+          "de": "„Vielleicht",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "konnte",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "aufbrechen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "herausfließen lassen“.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Sie sagte",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "zu ihm:",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "„Ja“.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Darauf",
+          "he": [],
+          "displayAt": 31,
+          "note": "„Darauf“ verdeutlicht die Abfolge im Deutschen. Die folgende Handlung beginnt an diesem Kaufmann-Wort."
+        },
+        {
+          "de": "erklärte",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "sie für rein.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Als er sah,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [],
+          "displayAt": 36,
+          "note": "„dass“ ergänzt im Deutschen den Satz bei מיסתכלים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "seine",
+          "he": [],
+          "displayAt": 35,
+          "note": "„seine“ ergänzt im Deutschen den Satz bei תלמידים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Schüler",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            37,
+            38
+          ],
+          "note": "„sich“ gibt זה בזה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "anschauten,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "sagte er",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "zu ihnen:",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Weshalb",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "note": "Die Ausgabe ergänzt die Kopula zur hebräischen Aussage über die Schwierigkeit.",
+          "displayAt": 43
+        },
+        {
+          "de": "es",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "in euren Augen",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 43,
+          "note": "„so“ ergänzt im Deutschen den Satz bei קשה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "schwer verständlich?",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "(Die Weisen)",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "haben",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "doch",
+          "he": [],
+          "displayAt": 45,
+          "note": "„doch“ ergänzt im Deutschen den Satz bei שלא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die Bestimmung",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "zum Erschweren,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "sondern",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "zum Erleichtern",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "gesagt.",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "Es heißt",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "doch:",
+          "he": [],
+          "displayAt": 52,
+          "note": "„doch:“ ergänzt im Deutschen den Satz bei שנ', ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Eine Frau,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "ihren",
+          "he": [],
+          "displayAt": 56,
+          "note": "„ihren“ ergänzt im Deutschen den Satz bei זבה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Fluss",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "es ist",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "nämlich",
+          "he": [],
+          "displayAt": 58,
+          "note": "„nämlich“ ergänzt im Deutschen den Satz bei יהיה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Blut",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "ihr Fluss",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "an ihrem Fleische",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "(Lev. 15, 19),",
+          "he": [],
+          "displayAt": 60,
+          "note": "„(Lev. 15, 19),“ ergänzt im Deutschen den Satz bei בבשרה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Blut",
+          "he": [],
+          "displayAt": 61,
+          "note": "„Blut“ ergänzt im Deutschen den Satz bei ולא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "und nicht",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "ein Fleck.",
+          "he": [
+            62
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            53
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge oder die Reihung mit Kommas ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "8:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "7b370fbe8b1a0fe4287ae4a280640bb81cfd1ca00f186c9f9d9b0a6850ffbfc2",
+      "germanMainTextSha256": "e14b3a30c34fe4c0a78a97f636af6918e3ccf6324ead5c1d3b2751a1a5eee8c6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ein(Untersuchungs)tuch",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "die Decke",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "gelegt",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "war,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und es findet sich",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "auf ihm",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Blut,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 10,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "ist es rein,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "(der Fleck)",
+          "he": [],
+          "displayAt": 9,
+          "note": "„(der Fleck)“ ergänzt im Deutschen den Satz bei עגול, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "rund",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 9,
+          "note": "„ist,“ ergänzt im Deutschen den Satz bei עגול, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "länglich",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 12,
+          "note": "„ist,“ ergänzt im Deutschen den Satz bei משוך, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 13,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "ist es unrein.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Das sind",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte des",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            16
+          ],
+          "note": "Im deutschen Namen steht Elieser (אליעזר), im Kaufmann-Text Eleasar (אלעזר). Die Sprecherangaben weichen voneinander ab."
+        },
+        {
+          "de": "ben R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Zadok.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

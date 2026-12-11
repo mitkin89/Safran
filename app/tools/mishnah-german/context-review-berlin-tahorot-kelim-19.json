@@ -1,0 +1,3178 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "19:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "85953a0080fd44ae424ddf152255941d02757fdb4880c1b099c839a4d7368852",
+      "germanMainTextSha256": "a43632ea505bc7a0f11016f41a5ed0d37cd9671608a9a72439ffe4734baea479"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "man",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "das Bett",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "zerlegt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "um es unterzutauchen,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 6,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "der, welcher",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "die Stricke",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Von wann an",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "der Strick",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Ausgabe ergänzt „als“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "mit dem Bette",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "verbunden",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "Sobald man",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Maschenreihen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "geflochten hat.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Was",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Knoten",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "einwärts",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ist unrein,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "was",
+          "he": [],
+          "displayAt": 24,
+          "note": "„was“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "vom",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Knoten",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "auswärts",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "(berührt),",
+          "he": [],
+          "displayAt": 24,
+          "note": "„(berührt),“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Was",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Ausgabe ergänzt „Was“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "die Fäden",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "des Knotens",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "betrifft,",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Ausgabe ergänzt „betrifft,“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 29,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "zum Knoten",
+          "he": [],
+          "displayAt": 28,
+          "note": "„zum Knoten“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Nötige",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Wie viel",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "das Nötige?",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Drei",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Fingerbreiten.",
+          "he": [
+            37
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Die hebräische Objektpartikel vor „das Bett“ ist nicht ausdrücklich übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "19:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "7c12b5564885315dbef7269d3a799c397d032e9e4206cf77df640f8a704f7ff2",
+      "germanMainTextSha256": "81bf93a303aafaa4fec4d3ab578bc29f34219c6f1c029edda40c33d4a986876f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Der",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "aus",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "dem Bette",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "herausragende",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Strick",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 4,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "er",
+          "he": [],
+          "displayAt": 4,
+          "note": "„er“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "bis",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "fünf",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Handbreiten",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "lang ist,",
+          "he": [],
+          "displayAt": 4,
+          "note": "„lang ist,“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "rein;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "beträgt er",
+          "he": [],
+          "displayAt": 8,
+          "note": "„beträgt er“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "von fünf",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "zehn",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Handbreiten,",
+          "he": [],
+          "displayAt": 10,
+          "note": "„Handbreiten,“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 11,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er unrein;",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "was",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Ausgabe ergänzt „was“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "von zehn",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "und darüber hinausragt,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Dieses Strickes",
+          "he": [
+            15
+          ],
+          "note": "„Dieses Strickes“ nimmt den pronominalen Instrumentalbezug von שבו („mit dem“) substantivisch auf."
+        },
+        {
+          "de": "bediente man sich",
+          "he": [],
+          "displayAt": 15,
+          "note": "„bediente man sich“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "nämlich,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "die Pesach-Lämmer",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "anzubinden",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "die Betten",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "hinabzulassen.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            17,
+            20
+          ],
+          "reason": "Die Objektpartikeln bei den Pessachlämmern und den Betten werden nicht gesondert übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "19:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "20b5365e804bd2f4d7e3a517ca0698c345ee98b4d6e8abac1559879a46aab4ca",
+      "germanMainTextSha256": "3ed24495e4a69a5af69e1f14b11d244bbda00d5d54bff1470a0aa706b238de94"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "aus",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "dem Bette",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "herabhängender",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Gurt",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 4,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "bei noch so viel",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„bei noch so viel“ fasst die Kaufmann-Wörter כל שהוא in einer deutschen Bezeichnung zusammen."
+        },
+        {
+          "de": "unrein;",
+          "he": [],
+          "displayAt": 4,
+          "note": "„unrein;“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "so",
+          "he": [
+            6
+          ],
+          "note": "Das allein stehende „so“ gibt die Zuschreibung דברי („Worte des …“) im Deutschen verkürzt wieder."
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Meïr.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Nur bis",
+          "he": [],
+          "displayAt": 12,
+          "note": "„Nur bis“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "zehn",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Handbreiten.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Das Überbleibsel",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "eines Bettgurtes",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig,",
+          "he": [],
+          "displayAt": 14,
+          "note": "„ist verunreinigungsfähig,“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "wenn es",
+          "he": [],
+          "displayAt": 16,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "sieben",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Handbreiten",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "lang ist;",
+          "he": [],
+          "displayAt": 17,
+          "note": "„lang ist;“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "weil",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "daraus",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "einen Gurt",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "für den Esel",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "machen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "kann.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "19:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "2849ee6e95bd5ea427c0ec5532c7660be0d498f69aaf4e17e48f4fc5ea7b3c31",
+      "germanMainTextSha256": "1f9906a5eb4109fc70601879c36bee24f0a416b3a59411a945e5e9f94cd3327b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "der Flüssige",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "dem Bette",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "dem Bettgurte",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "getragen wird,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 6,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "macht",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "dieser",
+          "he": [],
+          "displayAt": 6,
+          "note": "„dieser“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "in",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Ausgabe ergänzt „in“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 7,
+          "note": "„noch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Graden",
+          "he": [],
+          "displayAt": 7,
+          "note": "„Graden“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "unrein",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "im",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Ausgabe ergänzt „im“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "dritten",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Grade",
+          "he": [],
+          "displayAt": 9,
+          "note": "„Grade“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "unbrauchbar.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Dies",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Meïrs.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 16,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "der Flüssige",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "dem Bette",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und dem Bettgurte",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "getragen wird,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 23,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "macht",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "dieser",
+          "he": [],
+          "displayAt": 23,
+          "note": "„dieser“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "bis",
+          "he": [],
+          "displayAt": 21,
+          "note": "„bis“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "zehn",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Handbreiten",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "in",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Ausgabe ergänzt „in“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Graden",
+          "he": [],
+          "displayAt": 24,
+          "note": "„Graden“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "unrein",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "im",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Ausgabe ergänzt „im“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "dritten",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Grade",
+          "he": [],
+          "displayAt": 26,
+          "note": "„Grade“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "unbrauchbar,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "was",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Ausgabe ergänzt „was“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "über zehn",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Handbreiten",
+          "he": [],
+          "displayAt": 27,
+          "note": "„Handbreiten“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "hinausragt,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "macht",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 30,
+          "note": "„nur“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "in",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Ausgabe ergänzt „in“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "einem",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Grade",
+          "he": [],
+          "displayAt": 30,
+          "note": "„Grade“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "unrein",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "im",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Ausgabe ergänzt „im“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "unbrauchbar.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Wird er",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Bettgurte",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "getragen",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "auf den",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "zehn",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Handbreiten",
+          "he": [],
+          "displayAt": 36,
+          "note": "„Handbreiten“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "neben",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "dem Bette,",
+          "he": [],
+          "displayAt": 37,
+          "note": "„dem Bette,“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 38,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist es unrein;",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 39,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "auf dem Teile, der",
+          "he": [],
+          "displayAt": 39,
+          "note": "„auf dem Teile, der“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "über zehn",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Handbreiten",
+          "he": [],
+          "displayAt": 39,
+          "note": "„Handbreiten“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "vom Bette",
+          "he": [],
+          "displayAt": 40,
+          "note": "„vom Bette“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "entfernt ist,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 41,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist es rein.",
+          "he": [
+            41
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "19:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "629ba23657b02e74f73fec8e7e5d4b543e35ad5144b35731707de631e50216d1",
+      "germanMainTextSha256": "c62465c16c53a6571404f8c2a5b6717484325d539b5c6d792af7f9a785686a87"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 4,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "man",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ein Bett,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "midras-unrein",
+          "he": [
+            2,
+            3
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile טמאה מדרס."
+        },
+        {
+          "de": "geworden war,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "einen Gurt",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "gewickelt hat,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 8,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "das Ganze",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "midras-unrein.",
+          "he": [
+            8,
+            9
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile טמאה מדרס."
+        },
+        {
+          "de": "Nimmt man ihn",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [],
+          "displayAt": 10,
+          "note": "„wieder“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "ab,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 12,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "jenes",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "midrasunrein,",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile טמאה מדרס."
+        },
+        {
+          "de": "der Gurt aber",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [],
+          "displayAt": 15,
+          "note": "„gilt“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 15,
+          "note": "„nur“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "als von",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "der Midras-Unreinheit",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Berührtes.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Hatte jenes",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "siebentägige",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Unreinheit",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "bekommen,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "und man umwickelte",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "mit einem Gurte,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 25,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "das Ganze",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "siebentägig",
+          "he": [],
+          "candidateHe": [
+            27
+          ],
+          "status": "uncertain",
+          "note": "Die Ausgabe gibt den Grad als „siebentägig“ an. Kaufmann hat an dieser Stelle מדרס, Midras, anders als beim unmittelbar folgenden getrennten Bett."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Nimmt man ihn",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [],
+          "displayAt": 28,
+          "note": "„wieder“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "ab,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 30,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "jenes",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "siebentägig",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "der Gurt aber",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 36,
+          "note": "„nur“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "bis zum Abend",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [],
+          "displayAt": 37,
+          "note": "„ein“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "bis zum Abend",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "gewordenes",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Bett",
+          "he": [],
+          "displayAt": 37,
+          "note": "„Bett“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "mit einem Gurt",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "umwickelt,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 45,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "das Ganze",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "bis zum Abend",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Nimmt man ihn",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [],
+          "displayAt": 48,
+          "note": "„wieder“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "ab,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 50,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "jenes",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "bis zum Abend",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "und der Gurt",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            54
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            26,
+            31,
+            35,
+            39,
+            46,
+            51
+          ],
+          "reason": "Die wiederholten Nominalangaben טמאת bzw. טומאת werden in der deutschen Adjektivform „unrein“ mit der jeweiligen Bestimmung zusammengezogen."
+        },
+        {
+          "he": [
+            42
+          ],
+          "reason": "Das den Bezug des Gurts auf das Bett angebende לה wird nicht nochmals als Pronomen übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "19:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f769253794768c023a1552e19a70a8669cea0dd3b005d21b75d7c7eeeb281287",
+      "germanMainTextSha256": "923485984da90c3a9668429bdec18d91fe689a9e1e640293791dbd925a101cb1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 1,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "man",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ein Bett",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "mit einem Gurte",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "umwickelt hat,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "von einem Toten",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 7,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "sind sie",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "siebentägig",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Trennt man sie",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "von einander,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 11,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "bleiben sie",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 11,
+          "note": "„noch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "siebentägig",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Berührt",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ein Kriechtier,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 17,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "sind sie",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "bis zum Abend",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Werden sie",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "von einander getrennt,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 22,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "bleiben sie",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 22,
+          "note": "„noch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "bis zum Abend",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 26,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Längsseiten",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Bettes",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "abgenommen sind,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "und man",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "dafür",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "neue",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "gemacht hat,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ohne",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "die Löcher",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "zu ändern,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Ausgabe ergänzt „und“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "die neuen",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Bretter",
+          "he": [],
+          "displayAt": 38,
+          "note": "„Bretter“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "zerbrechen,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 39,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "bleibt",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "das Bett",
+          "he": [],
+          "displayAt": 39,
+          "note": "„das Bett“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Zerbrechen",
+          "he": [],
+          "displayAt": 40,
+          "note": "„Zerbrechen“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "die alten,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 41,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist es rein,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "denn alles",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "richtet sich",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "nach",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "den alten.",
+          "he": [
+            45
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "Der pronominale Bettbezug לה geht in der deutschen Verbkonstruktion „ein Bett … umwickelt“ auf."
+        },
+        {
+          "he": [
+            8,
+            12,
+            18,
+            23
+          ],
+          "reason": "Das wiederholte Substantiv טומאת hat neben dem deutschen „unrein“ kein eigenes Wort."
+        },
+        {
+          "he": [
+            19
+          ],
+          "reason": "Das zusätzliche שבעה („sieben“) neben ערב fehlt in der deutschen Bestimmung „bis zum Abend“."
+        },
+        {
+          "he": [
+            35
+          ],
+          "reason": "Die Objektpartikel vor „die Löcher“ ist nicht eigens übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "19:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "06d9223d5c1c397113d60c0e5e36d9903ff491513df01f1d6965358a8b81a27b",
+      "germanMainTextSha256": "eb7896fcb30873d0c6dc7141842e44ab7af4a1abef649fe0536c4f3f5877ed85"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Kasten,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "dessen Öffnung",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "oben",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 2,
+          "note": "„ist,“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "kann",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Toten-Unreinheit",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile טמא מת."
+        },
+        {
+          "de": "verunreinigt werden.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Ist er",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "oben",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "schadhalt geworden,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "bleibt er",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 8,
+          "note": "„noch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "so",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„so“ fasst die Kaufmann-Wörter טמא מת in einer deutschen Bezeichnung zusammen."
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Wird er",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "unten",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "beschädigt,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 13,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er rein.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Die",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Fächer-Behältnisse",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile מגור ות."
+        },
+        {
+          "de": "desselben",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Ausgabe ergänzt „aber“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "unrein",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "gelten",
+          "he": [],
+          "displayAt": 19,
+          "note": "„gelten“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Ausgabe ergänzt „als“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "mit demselben",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "verbunden.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "19:8",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "32141500f74d890720d314302201bf9054bb3efb7f6b4820462906f8ffa3b8fc",
+      "germanMainTextSha256": "1a9dedd8dcddd3c2c9e6abcb99a083557bff21d82baf5700dc81f27660e031bc"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 1,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "die Hirtentasche",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "beschädigt ist,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 4,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "bleibt",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "der Beutel",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "darin",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [],
+          "displayAt": 6,
+          "note": "„gilt“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Ausgabe ergänzt „als“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "mit jener",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "verbunden.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 13,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "in",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Ausgabe ergänzt „in“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "einem Schlauche,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "dessen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Hodenhäute",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "mit ihm",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "aufnehmen können,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "diese beschädigt sind,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 14,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "sind sie rein,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "weil sie nicht",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "mehr",
+          "he": [],
+          "displayAt": 15,
+          "note": "„mehr“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "wie gewöhnlich",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "aufnehmen können.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "19:9",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "694ce72c764dac21a6443d69265b9be2b7b021fefe91d9c12f903dd08001804e",
+      "germanMainTextSha256": "212bf92fa3c3afcf6238784ccad570e3b71caa31ab3a6b2d407497743bd78ee2"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Kasten,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "dessen Öffnung",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "an der Seite",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 1,
+          "note": "„ist,“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "kann",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "durch Midras",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und durch",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Toten-Unreinheit",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile וטמא מת."
+        },
+        {
+          "de": "verunreinigt werden.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Es sagt",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Jose:",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Wann",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "gilt jenes?",
+          "he": [],
+          "displayAt": 10,
+          "note": "„gilt jenes?“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "er nicht",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "zehn",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Handbreiten",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "hoch ist",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "keinen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Leisten",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "von",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Ausgabe ergänzt „von“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "einer Handbreite",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "hat.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Ist er",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "oben",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "beschädigt,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 23,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "kann er",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 23,
+          "note": "„noch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "die",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Toten-Unreinheit",
+          "he": [
+            24,
+            25
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile טמא מת."
+        },
+        {
+          "de": "annehmen.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Ist er",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "unten",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "beschädigt,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 30,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [],
+          "displayAt": 30,
+          "note": "„ihn“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "R.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Meïr",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "für verunreinigungsfähig.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Die Weisen",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "erklären",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [],
+          "displayAt": 32,
+          "note": "„ihn“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "für rein;",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "da",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "dessen",
+          "he": [],
+          "displayAt": 35,
+          "note": "„dessen“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Hauptbestimmung",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "zerstört ist,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "gilt auch",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "der Nebengebrauch",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "als aufgehoben.",
+          "he": [
+            36
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "19:10",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "1a16de673b10f5b38b5fef85dd74af2285d3372ded0ceb41fc38edc036d5a99d",
+      "germanMainTextSha256": "05e669ff3cea01eecd4a6a784e35781211a4f314103540343be862ef3681621d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 1,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "ein Mistkorb",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 1,
+          "note": "„so“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "zerstört ist,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "dass er keine",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Granatäpfel",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "mehr",
+          "he": [],
+          "displayAt": 2,
+          "note": "„mehr“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "fasst,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 6,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [],
+          "displayAt": 6,
+          "note": "„ihn“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "R.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Meïr",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 6,
+          "note": "„noch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "für verunreinigungsfähig,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "die Weisen aber",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "für rein;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "da",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "die Hauptbestimmung",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "zerstört ist,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "gilt auch",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der Nebengebrauch",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "als aufgehoben.",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

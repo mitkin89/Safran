@@ -1,0 +1,2244 @@
+[
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "13:1",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "939cad52fff70dd4e6d169ee8fe8b73b4d561c2cf36d4928c57dff9dd64f3b4d",
+      "germanMainTextSha256": "0c884937076e1351363ef34c7e21014e2faf8c714d32cb8ed255cfe52bcc2fba"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn man",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "eine Lichtöffnung",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "von vorne herein",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "macht,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "so ist,",
+          "he": [],
+          "displayAt": 3,
+          "note": "„so ist,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שיעורו."
+        },
+        {
+          "de": "deren Mass",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "wie die Dicke",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "des",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "grossen",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Bohrers",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "der Tempelhalle.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Beim Überbleibsel",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "einer Lichtöffnung",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "(ist das Mass)",
+          "he": [],
+          "displayAt": 10,
+          "note": "„(ist das Mass)“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei רום."
+        },
+        {
+          "de": "zwei Fingerbreiten",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Höhe",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "bei",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "einer Daumen-Breite.",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„Daumen-Breite“ gibt die hebräische Breite des Daumens als Kompositum wieder."
+        },
+        {
+          "de": "Unter",
+          "he": [],
+          "displayAt": 17,
+          "note": "„Unter“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שירי."
+        },
+        {
+          "de": "Überbleibsel",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "einer Lichtöffnung",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "folgendes",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "zu verstehen:",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Wenn man",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ein Fenster",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "zugestopft",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "(diese Arbeit)",
+          "he": [],
+          "displayAt": 23,
+          "note": "„(diese Arbeit)“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei לגומרה."
+        },
+        {
+          "de": "noch",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ganz vollendet",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "hat.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Haben",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 24,
+          "note": "„aber“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei חררוהו."
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Kriechtiere",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "die Öffnung ausgehöhlt,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ist sie durch",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Salpeter-Frass",
+          "he": [
+            29,
+            30
+          ],
+          "note": "„Salpeter-Frass“ verbindet das Fressen mit dem Salpeter als dessen Urheber."
+        },
+        {
+          "de": "entstanden,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 31,
+          "note": "„so ist“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שיעורו."
+        },
+        {
+          "de": "deren Mass",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "eine Faustgrösse.",
+          "he": [
+            32,
+            33
+          ],
+          "note": "„Faustgrösse“ fasst מלוא אגרוף zusammen."
+        },
+        {
+          "de": "Beabsichtigt man,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "zu gebrauchen,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 37,
+          "note": "„so ist“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שיעורו."
+        },
+        {
+          "de": "deren Mans",
+          "he": [
+            37
+          ],
+          "note": "Der deutsche Ausgangstext hat „Mans“ für das in שיעורו bezeichnete Maß."
+        },
+        {
+          "de": "eine Handbreiten-Weite;",
+          "he": [
+            38,
+            39
+          ],
+          "note": "„Handbreiten-Weite“ verbindet פותח טפח."
+        },
+        {
+          "de": "soll sie",
+          "he": [],
+          "displayAt": 40,
+          "note": "„soll sie“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei למאור."
+        },
+        {
+          "de": "als Lichtöffnung",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "dienen,",
+          "he": [],
+          "displayAt": 40,
+          "note": "„dienen,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei למאור."
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 41,
+          "note": "„so ist“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שיעורו."
+        },
+        {
+          "de": "deren Mass",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "wie die Dicke",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "des Bohrers.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Bei Gittern",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "und Jalousieen",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "nach der Ansicht von",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Bet-Schammai",
+          "he": [
+            50,
+            51
+          ],
+          "note": "Zusammengeschriebener Schulname."
+        },
+        {
+          "de": "(die einzelnen Zwischenräume)",
+          "he": [],
+          "displayAt": 46,
+          "note": "„(die einzelnen Zwischenräume)“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei מיצטרפות."
+        },
+        {
+          "de": "zur Grösse",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "einer Bohrer",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "-",
+          "he": []
+        },
+        {
+          "de": "Dicke",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "zusammengerechnet:",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "Bet-Hillel",
+          "he": [
+            52,
+            53
+          ],
+          "note": "Zusammengeschriebener Schulname."
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "Es",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "muss",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "Orte",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "eine Öffnung",
+          "he": [],
+          "displayAt": 59,
+          "note": "„eine Öffnung“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei כמלוא."
+        },
+        {
+          "de": "von der Grösse einer",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "Bohrer-Dicke",
+          "he": [
+            59,
+            60
+          ],
+          "note": "„Bohrer-Dicke“ fasst Maß und Bohrer in einem Kompositum zusammen."
+        },
+        {
+          "de": "sein.",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "Obige Masse gelten sowohl",
+          "he": [],
+          "displayAt": 61,
+          "note": "„Obige Masse gelten sowohl“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei להביא."
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "hereinzubringen,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "hinauszubringen.",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "Nur",
+          "he": [],
+          "displayAt": 70,
+          "note": "„Nur“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei להביא."
+        },
+        {
+          "de": "zum Hereinbringen",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "der Unreinheit,",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "zum Hinausbringen",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "der Unreinheit",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "bedarf es",
+          "he": [],
+          "displayAt": 77,
+          "note": "„bedarf es“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בפותח."
+        },
+        {
+          "de": "einer Handbreiten-Weite.",
+          "he": [
+            77,
+            78
+          ],
+          "note": "„Handbreiten-Weite“ gibt פותח טפח als Kompositum wieder."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            62,
+            65,
+            71,
+            75
+          ],
+          "reason": "Die Objektmarker bleiben im Deutschen ohne eigene Wiedergabe."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "13:2",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3b3642247c7e100d92e5f7171f16e8542dcb04816ce694a2f69bd8ec5afe5cf5",
+      "germanMainTextSha256": "e892a76907272079af5f910e2c1a7e6bf6aa51c5e5469d3dc130fe1d1c28ac31"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Bei",
+          "he": [],
+          "displayAt": 0,
+          "note": "„Bei“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei חלון."
+        },
+        {
+          "de": "einem Fenster,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "zur freien Luft",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "hinausgeht,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 3,
+          "note": "„ist“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שיעורה."
+        },
+        {
+          "de": "das Mass",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "die Bohrer-Dicke.",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„Bohrer-Dicke“ steht für מלוא מקדיח."
+        },
+        {
+          "de": "Baut man",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ausserhalb",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "desselben",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ein Haus,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 10,
+          "note": "„so ist“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שיעורה."
+        },
+        {
+          "de": "das Mass",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "eine Handbreiten-Weite.",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„Handbreiten-Weite“ steht für פותח טפח."
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "das Gebälke",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "an die Mitte",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "des Fensters",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "gesetzt,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "so hat",
+          "he": [],
+          "displayAt": 17,
+          "note": "„so hat“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei התחתון."
+        },
+        {
+          "de": "der untere Teil",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "das Mass",
+          "he": [],
+          "displayAt": 18,
+          "note": "„das Mass“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei פותח."
+        },
+        {
+          "de": "der Handbreiten-Weite,",
+          "he": [
+            18,
+            19
+          ],
+          "note": "„Handbreiten-Weite“ fasst פותח טפח zusammen."
+        },
+        {
+          "de": "und der obere Teil",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "das",
+          "he": [],
+          "displayAt": 21,
+          "note": "„das“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei מלוא."
+        },
+        {
+          "de": "der Bohrer-Dicke.",
+          "he": [
+            21,
+            22
+          ],
+          "note": "„Bohrer-Dicke“ steht für מלוא מקדיח."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "13:3",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d7bb7dccc0222650c8ef3ed3fe72133d90006868f1a635cb3b37a3fc1edb2037",
+      "germanMainTextSha256": "76058c21bef80fc9254234ba721d88ec4c9976af7fa772bdfab55609f54c010c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Das Loch",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "in der Türe",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "hat zum Masse",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "die Faust-Grösse;",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Faust-Grösse“ fasst מלוא אגרוף zusammen."
+        },
+        {
+          "de": "so",
+          "he": [
+            5
+          ],
+          "note": "Das allein stehende „so“ gibt die Zuschreibung דברי („Worte des …“) im Deutschen verkürzt wieder."
+        },
+        {
+          "de": "R.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Akiba.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Tarfon",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Eine Handbreiten-Weite.",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„Handbreiten-Weite“ fasst פותח טפח zusammen."
+        },
+        {
+          "de": "Hat",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der Zimmermann",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "unten",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "oben",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "eine Lücke",
+          "he": [],
+          "displayAt": 13,
+          "note": "„eine Lücke“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שייר."
+        },
+        {
+          "de": "gelassen,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 19,
+          "note": "„oder“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei הגיפה."
+        },
+        {
+          "de": "hat jemand die Türe zugemacht,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "vollständig angeschlossen,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 23,
+          "note": "„es“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שפתחתו."
+        },
+        {
+          "de": "hat sie",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "der Wind",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "geöffnet,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 25,
+          "note": "„so ist“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שיעורו."
+        },
+        {
+          "de": "das Mass",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "eine Faust-Grösse.",
+          "he": [
+            26,
+            27
+          ],
+          "note": "„Faust-Grösse“ steht für מלוא אגרוף."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            14
+          ],
+          "reason": "בה („in ihr“) wird in der ersten Alternative nicht eigens wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "13:4",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8e933927d34c23b68afcfbb017bf8e4cb75c17ee4f9fc8cb55143a2d9e99a8f7",
+      "germanMainTextSha256": "eb4de55748c413283eb903b204c7f4e73eb3bd5fcb41b43f03b28b5fd63395e3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn man",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "einen Platz",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "macht",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "für ein Rohr,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "für eine Spatel,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "oder für eine Lampe,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            4
+          ],
+          "note": "Die gedruckte „Lampe“ setzt נר voraus. Kaufmann hat ניר."
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 5,
+          "note": "„so ist“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שיעורו."
+        },
+        {
+          "de": "nach",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Bet-Schammai",
+          "he": [
+            9,
+            10
+          ],
+          "note": "Zusammengeschriebener Schulname."
+        },
+        {
+          "de": "das Mass",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "so viel",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "als zum Gebrauche nötig",
+          "he": [],
+          "displayAt": 7,
+          "note": "Den konkreten Bedarf „zum Gebrauche“ erläutert die Ausgabe in der Formel כל שהוא."
+        },
+        {
+          "de": "ist.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Bet-Hillel",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Zusammengeschriebener Schulname."
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Eine Handbreiten-Weite.",
+          "he": [
+            14,
+            15
+          ],
+          "note": "„Handbreiten-Weite“ verbindet Maß und Öffnung."
+        },
+        {
+          "de": "Macht man eine Öffnung",
+          "he": [],
+          "displayAt": 16,
+          "note": "„Macht man eine Öffnung“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei לזון."
+        },
+        {
+          "de": "zur",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Augenweide,",
+          "he": [
+            16,
+            18
+          ],
+          "note": "„Augenweide“ gibt die Augen und das Sich-Ergötzen daran mit einem Wort wieder."
+        },
+        {
+          "de": "oder um",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "seinem Freunde",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "zu sprechen,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "oder zum",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "sonstigen",
+          "he": [],
+          "displayAt": 22,
+          "note": "„sonstigen“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ולתשמיש."
+        },
+        {
+          "de": "Gebrauche,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "so ist das Mass",
+          "he": [],
+          "displayAt": 23,
+          "note": "„so ist das Mass“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בפותח."
+        },
+        {
+          "de": "eine Handbreiten-Weite.",
+          "he": [
+            23,
+            24
+          ],
+          "note": "„Handbreiten-Weite“ verbindet Maß und Öffnung."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            17
+          ],
+          "reason": "Der Akkusativmarker vor עיניו hat kein einzelnes deutsches Gegenstück."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "13:5",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "5c960a90f0fbcb8a43a3807a02948657991f3b7b1ac3e152688031ead5914cb7",
+      "germanMainTextSha256": "67cd5fbe58ae1838d89c09ebfb24e3873c829e7c9fa6a574a2ca088d01304eb0"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgende",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Dinge",
+          "he": [],
+          "displayAt": 0,
+          "note": "„Dinge“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei אילו."
+        },
+        {
+          "de": "vermindern",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "das Mass",
+          "he": [],
+          "displayAt": 3,
+          "note": "„das Mass“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei הטפח."
+        },
+        {
+          "de": "einer Handbreite.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Ein Stück",
+          "he": [],
+          "displayAt": 6,
+          "note": "„Ein Stück“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בשר."
+        },
+        {
+          "de": "Fleisch,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "das",
+          "he": [],
+          "displayAt": 4,
+          "note": "„das“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei פחות."
+        },
+        {
+          "de": "weniger",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "als eine Olive",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "gross ist,",
+          "he": [],
+          "displayAt": 5,
+          "note": "„gross ist,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei מכזית."
+        },
+        {
+          "de": "vermindert",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "den Raum einer Handbreiten-Weite,",
+          "he": [],
+          "displayAt": 7,
+          "note": "Der Raum der Handbreiten-Weite wird aus der Einleitung wiederholt."
+        },
+        {
+          "de": "so dass die Unreinheit",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Ausgabe beschreibt ausdrücklich den nicht erfolgenden Durchgang der Unreinheit."
+        },
+        {
+          "de": "von",
+          "he": [
+            8,
+            9
+          ],
+          "note": "Die Verbindung על ידי gibt den Bezug zum Knochenmaß an."
+        },
+        {
+          "de": "einem viertel Kab",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Totenknochen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "nicht durchgeht;",
+          "he": [],
+          "displayAt": 8,
+          "note": "„nicht durchgeht;“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei על."
+        },
+        {
+          "de": "ein Totenknochen,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der",
+          "he": [],
+          "displayAt": 12,
+          "note": "„der“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei פחות."
+        },
+        {
+          "de": "kleiner",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "als ein Gerstenkorn",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 14,
+          "note": "„ist,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei כשעורה."
+        },
+        {
+          "de": "vermindert",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "jenen Raum,",
+          "he": [],
+          "displayAt": 15,
+          "note": "„jenen Raum,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ממעט."
+        },
+        {
+          "de": "so dass die Unreinheit",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Ausgabe erläutert abermals die verhinderte Weitergabe der Unreinheit."
+        },
+        {
+          "de": "von",
+          "he": [
+            16,
+            17
+          ],
+          "note": "על ידי bezeichnet den Bezug zur Fleischmenge."
+        },
+        {
+          "de": "einem olivengrossen Stück",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Toten-Fleisch",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "nicht durchgeht,",
+          "he": [],
+          "displayAt": 16,
+          "note": "„nicht durchgeht,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei על."
+        },
+        {
+          "de": "(ferner vermindern das Mass):",
+          "he": [],
+          "displayAt": 20,
+          "note": "„(ferner vermindern das Mass):“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei פחות."
+        },
+        {
+          "de": "weniger",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "als eine Olivengrösse",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Toten,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "weniger",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "als eine Olivengrösse",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Aase,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "weniger",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "als eine Linsengrösse",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Kriechtier,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "weniger",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "als eine Eigrösse",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "von Speisen,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ins Fenster",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "hineingewachsene",
+          "he": [],
+          "displayAt": 36,
+          "note": "„hineingewachsene“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שבחלון."
+        },
+        {
+          "de": "Getreide,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Rohr-Mark",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "einiger Merklichkeit,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "das Aas",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Vogels,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "welches",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "zum Essen",
+          "he": [],
+          "displayAt": 45,
+          "note": "„zum Essen“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei חשב."
+        },
+        {
+          "de": "bestimmt hat,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "und das Aas",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Vogels,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "zum Essen",
+          "he": [],
+          "displayAt": 50,
+          "note": "„zum Essen“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שחשב."
+        },
+        {
+          "de": "bestimmt,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "(durch Benetzung)",
+          "he": [],
+          "displayAt": 53,
+          "note": "„(durch Benetzung)“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei הכשירה."
+        },
+        {
+          "de": "verunreinigungsfähig gemacht hat,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig gemacht,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "zum Essen",
+          "he": [],
+          "displayAt": 57,
+          "note": "„zum Essen“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei חשב."
+        },
+        {
+          "de": "bestimmt hat.",
+          "he": [
+            57
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "Der Akkusativmarker vor הטפח hat kein selbständiges deutsches Wort."
+        },
+        {
+          "he": [
+            39
+          ],
+          "reason": "Das Suffix in בה ist in der deutschen Adverbialbestimmung „von einiger Merklichkeit“ nicht eigens ausgedrückt."
+        },
+        {
+          "he": [
+            58
+          ],
+          "reason": "עליה wird im letzten Glied nicht erneut übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "13:6",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "23fb2a75e85d6959a2e01e849aafcb676e50c99be2dc05e5a8d1bcc747dfb829",
+      "germanMainTextSha256": "957d111202465bd140bf744009b327c0db7b7a72cedcd88b4432f15d6cc5c6b6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgende",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Dinge",
+          "he": [],
+          "displayAt": 0,
+          "note": "„Dinge“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei אלו."
+        },
+        {
+          "de": "vermindern",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "nicht:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Ein Totenknochen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "vermindert",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "gegen",
+          "he": [
+            6,
+            7
+          ],
+          "note": "על ידי entspricht hier der Beziehung „gegen“."
+        },
+        {
+          "de": "Totenknochen,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Totenfleisch",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "gegen",
+          "he": [
+            11,
+            12
+          ],
+          "note": "על ידי bezeichnet „gegen“."
+        },
+        {
+          "de": "Totenfleisch",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "auch nicht",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "eine Olivengrösse vom Toten,",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die zusätzliche Olivengröße vom Toten steht im Berliner Haupttext vor dem auch bei Kaufmann folgenden Aas."
+        },
+        {
+          "de": "eine Olivengrösse",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Aas,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "eine Linsengrösse",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Kriechtier,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "eine Eigrösse",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "von Speisen,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "nicht an Fenstern wachsendes Getreide,",
+          "he": [],
+          "displayAt": 25,
+          "note": "Der deutsche Haupttext nennt zusätzlich das am Fenster wachsende Getreide."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Rohr-Mark,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "woran",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "nichts",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Merkliches,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Aas",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "reinen",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Vogels,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "zum Essen",
+          "he": [],
+          "displayAt": 34,
+          "note": "„zum Essen“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שחשב."
+        },
+        {
+          "de": "bestimmt hat,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Aas",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Vogels,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "zum Essen",
+          "he": [],
+          "displayAt": 40,
+          "note": "„zum Essen“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שחשב."
+        },
+        {
+          "de": "bestimmt",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "und verunreinigungsfähig gemacht hat,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "mit Aussatz behaftete",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "Zetteloder",
+          "he": [
+            44
+          ],
+          "note": "Die gedruckte Form „Zetteloder“ verbindet den Zettel mit der nachfolgenden Alternativkonjunktion."
+        },
+        {
+          "de": "Einschlag-Fäden,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "und nicht",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ein Ziegel",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            48
+          ],
+          "note": "„Ziegel“ entspricht לבנה. Kaufmann liest נבילה („Aas“)."
+        },
+        {
+          "de": "von",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "einer Totenbein-Stätte;",
+          "he": [
+            49,
+            50
+          ],
+          "note": "„Totenbein-Stätte“ bezeichnet das בית הפרס."
+        },
+        {
+          "de": "so",
+          "he": [
+            51
+          ],
+          "note": "Das allein stehende „so“ gibt die Zuschreibung דברי („Worte des …“) im Deutschen verkürzt wieder."
+        },
+        {
+          "de": "R.",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "Meïr.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "Die Weisen",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "Ein solcher Ziegel",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            56
+          ],
+          "note": "Auch hier lautet der Kaufmann-Text הנבילה („das Aas“), während die Ausgabe den Ziegel benennt."
+        },
+        {
+          "de": "vermindert,",
+          "he": [
+            57,
+            58
+          ],
+          "note": "Das Prädikat ממעטת ist bei Kaufmann auf zwei Wortpositionen verteilt."
+        },
+        {
+          "de": "weil dessen Erde rein ist.",
+          "he": [],
+          "displayAt": 59,
+          "note": "Die Ausgabe erklärt die Reinheit mit der Erde des Ziegels."
+        },
+        {
+          "de": "Dies ist die Regel:",
+          "he": [],
+          "displayAt": 59,
+          "note": "Die deutsche Einleitung zur Regel steht nicht im Kaufmann-Text."
+        },
+        {
+          "de": "Das Reine",
+          "he": [],
+          "displayAt": 59,
+          "note": "Die Worte „Das Reine“ haben neben dem wiederholten ממעטת keinen eigenen hebräischen Nominalausdruck."
+        },
+        {
+          "de": "vermindert,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "das Unreine",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "vermindert",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "nicht.",
+          "he": [
+            61
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

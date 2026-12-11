@@ -1,0 +1,2932 @@
+[
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "6:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "acfd4a2da2fc2f1d1361d5830b4930538ba0580dbc9bbe666c30be2d08f6a75b",
+      "germanMainTextSha256": "b259cf32487b8d608d75a0a0197aaff33daa9f6d3c4c113b68222429f6e2d349"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ist",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "untere",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Zeichen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gekommen,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "während",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "das obere",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "noch nicht",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "kam,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 8,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "kann sie den Chalizaakt vollziehen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "die Schwagerehe kann an ihr vollzogen werden.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Kam",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "das obere,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "während",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "das untere",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "noch nicht",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "kam",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "obwohl",
+          "he": [
+            17,
+            18,
+            19
+          ],
+          "note": "„obwohl“ gibt אף על פי als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 21,
+          "note": "„es“ ergänzt im Deutschen den Satz bei איפשר, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "unmöglich",
+          "he": [
+            20,
+            21
+          ],
+          "note": "„unmöglich“ gibt שאי איפשר als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 21,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei איפשר, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "—,",
+          "he": []
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 24,
+          "note": "„Da“ leitet die anschließende Äußerung ein und ergänzt den Übergang im Deutschen."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Meir,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "sie kann",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "weder",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "den Chalizaakt vollziehen,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "kann die Schwagerehe an ihr vollzogen werden.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Aber die Weisen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "sie kann den Chalizaakt vollziehen",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "die Schwagerehe kann an ihr vollzogen werden.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Weil",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "sie sagten:",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "das untere",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "(Zeichen)",
+          "he": [],
+          "displayAt": 38,
+          "note": "„(Zeichen)“ ergänzt im Deutschen den Satz bei לתחתון, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "kann",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "kommen,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "das obere",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "noch nicht",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "gekommen ist,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "unmöglich",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            45
+          ],
+          "note": "Im zweiten Halbsatz steht in Kaufmann איפשר ohne Negation („möglich“). Die Berliner Folgerung („unmöglich“) setzt eine Verneinung voraus."
+        },
+        {
+          "de": "kann",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "das obere",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "kommen,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "das untere",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "gekommen ist.",
+          "he": [
+            50
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7,
+            31
+          ],
+          "reason": "Das erste או bei „entweder … oder“ bleibt jeweils unausgesprochen. Das zweite Glied hat sein „oder“ erhalten."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "6:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "a7dde2b4dd7ba9b447984cfd54fbb004c126248b91c5818b81cc15e80b9729fb",
+      "germanMainTextSha256": "f4ba3f9de67945c379ffbe3145fec36b611f2db10e0bc54573c282d11f8b7e2d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ähnlich",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "note": "Die deutsche Ausgabe ergänzt die Kopula des Vergleichs.",
+          "displayAt": 0
+        },
+        {
+          "de": "es",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "(auch in folgenden Dingen):",
+          "he": [],
+          "displayAt": 0,
+          "note": "„(auch in folgenden Dingen):“ ergänzt im Deutschen den Satz bei כיוצא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Jedes",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "irdene",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Gefäß,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "das einfließen lässt,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "lässt",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ausfließen.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Manches",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "lässt",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ausfließen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und nicht",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "einfließen.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Jedes",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Glied,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "die (Bestimmung)",
+          "he": [],
+          "displayAt": 16,
+          "note": "„die (Bestimmung)“ ergänzt im Deutschen den Satz bei צפורן, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "des Nagels",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "hat,",
+          "he": [
+            14,
+            15
+          ],
+          "note": "„hat,“ gibt שיש בו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "hat",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„hat“ gibt יש בו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 17,
+          "note": "„auch“ ergänzt im Deutschen den Satz bei יש, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die",
+          "he": [],
+          "displayAt": 19,
+          "note": "„die des“ ergänzt im Deutschen den Satz bei עצם, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "des Knochens.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Manches",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            21,
+            22
+          ],
+          "note": "„hat“ gibt שיש בו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "die",
+          "he": [],
+          "displayAt": 23,
+          "note": "„die des“ ergänzt im Deutschen den Satz bei עצם, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "des Knochens,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "die",
+          "he": [],
+          "displayAt": 26,
+          "note": "„die des“ ergänzt im Deutschen den Satz bei צפורן, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "des Nagels.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8
+          ],
+          "reason": "Das rückverweisende שהוא wird in der deutschen Kontrastierung „manches lässt …“ nicht noch einmal ausdrücklich wiedergegeben."
+        },
+        {
+          "he": [
+            25
+          ],
+          "reason": "בו („an ihm“) ist im „hat … nicht“ nur mitverstanden."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "6:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "0acf8539fb5a0ab9332b79f4c7d59727398753a94469af7592a0d078e94e9484",
+      "germanMainTextSha256": "9a3ea05ed4deae3533f37299ded46d6a7fafc2e629ba3413322195992952359a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alles",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "durch Darauftreten",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "unrein wird,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Totenunreines",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„Totenunreines“ gibt טמא מת als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Manches",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Totenunreines",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Totenunreines“ gibt טמא מת als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "durch Darauf treten.",
+          "he": [
+            13
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7
+          ],
+          "reason": "שהוא wird bei „manches“ nicht eigens wieder aufgenommen."
+        },
+        {
+          "he": [
+            12
+          ],
+          "reason": "„Unrein werden“ wird beim zweiten Gegensatz „aber nicht durch Darauftreten“ nicht noch einmal geschrieben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "6:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3843ba92a8c6f708b87eda3afa0aa78db89f672c32ed53f533fd853c061686e6",
+      "germanMainTextSha256": "f0aae261e12ebcf6c59c966fdb08639f83048b25e6bbe5494b32b3f91adf61d7"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "geeignet ist,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "bei",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Lebensstrafsachen",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Lebensstrafsachen“ gibt דיני נפשות als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Richter zu sein,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist geeignet,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "bei",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Geldstrafsachen",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„Geldstrafsachen“ gibt דיני ממונות als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "zu richten.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Mancher",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "geeignet,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "bei",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Geldstrafsachen",
+          "he": [
+            15,
+            16
+          ],
+          "note": "„Geldstrafsachen“ gibt דיני ממונות als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "zu richten,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "geeignet,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "bei",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Lebensstrafsachen",
+          "he": [
+            20,
+            21
+          ],
+          "note": "„Lebensstrafsachen“ gibt דיני נפשות als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Richter zu sein.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Wer",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "fähig",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "zum Richten",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 25,
+          "note": "„auch“ ergänzt im Deutschen den Satz bei כשר, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "fähig,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Zeuge zu sein.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Mancher",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 29,
+          "note": "„aber“ ergänzt im Deutschen den Satz bei כשר, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "fähig,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Zeuge zu sein,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "fähig,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Richter zu sein.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            11,
+            12
+          ],
+          "reason": "Kaufmann wiederholt „geeignet zu richten“ im selben Satz. Die Berliner Fassung hat die Wendung nur einmal."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "6:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "cfa104a7cb28cf0edf676d5fdbb94d099c5408225e95dac70dd257983200806c",
+      "germanMainTextSha256": "5913c66dc799ff54fe3acb8e34ffef944b03ec95437ec6511731d147cca8f575"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Was",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "zu den Zehnten",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "pflichtig",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "nimmt",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Speiseunreinheit",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„Speiseunreinheit“ gibt טומאת אכלין als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "an.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Manches",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "nimmt",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Speiseunreinheit",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Speiseunreinheit“ gibt טומאת אכלין als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "an,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "zu den Zehnten",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "pflichtig.",
+          "he": [
+            13
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8
+          ],
+          "reason": "שהוא leitet den Relativsatz „Manches nimmt … an“ ein. Die deutsche Ausgabe führt dafür kein eigenes Relativpronomen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "6:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "a6bb22f49fe7da483d7eae11c3644cb1c5c11308116a3d8f69a4a1e1f94fc16e",
+      "germanMainTextSha256": "b8c979436062bbf403d96467399f48e9a261666de7b6a5bd42c9298ecf42879e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Was",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "zur Pea",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "pflichtig",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "zu den Zehnten",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "pflichtig.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Manches",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "zu Zehnten",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "pflichtig,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "zur Pea",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "pflichtig.",
+          "he": [
+            11
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "6:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "be75366bc4271258148077a7360666c404fae412a2fe7cb7dcacf64bad2a9acc",
+      "germanMainTextSha256": "84a81231cce0b48c36885c074c5ca130f34cad891ad7a15d3ad5990e3a5da058"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Was",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "zum Erstling",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "der Schur",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "verpflichtet",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 5,
+          "note": "„auch“ ergänzt im Deutschen den Satz bei חייב, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "zu den (Priester)abgaben",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "verpflichtet.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Manches",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "zu den Abgaben",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "verpflichtet",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und nicht",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "zum Erstling",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der Schur",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "verpflichtet.",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "6:8",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "5bd639b18249540f8e3eade38448c8b82b83be74081333c6098bae24e7a8d580",
+      "germanMainTextSha256": "e5c9ece9af25c064972f4a91f7b04b87abebdcbd8f55a953fb48190f4e1e82cb"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Bei allem,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "bei dem",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "die Pflicht",
+          "he": [],
+          "displayAt": 3,
+          "note": "„die Pflicht“ ergänzt im Deutschen den Satz bei ביעור, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "des Wegschaffens",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "angeht,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "geht",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„geht“ gibt יש לו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 6,
+          "note": "„auch“ ergänzt im Deutschen den Satz bei שביעית, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die Heiligkeit",
+          "he": [],
+          "displayAt": 6,
+          "note": "„die Heiligkeit“ ergänzt im Deutschen den Satz bei שביעית, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "(der Früchte)",
+          "he": [],
+          "displayAt": 6,
+          "note": "„(der Früchte)“ ergänzt im Deutschen den Satz bei שביעית, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "des siebten Jahres",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "an.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Bei manchen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "geht",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„geht“ gibt שיש לו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "die Heiligkeit",
+          "he": [],
+          "displayAt": 10,
+          "note": "„die Heiligkeit“ ergänzt im Deutschen den Satz bei שביעית, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "des siebten Jahres",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "an,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "die Pflicht",
+          "he": [],
+          "displayAt": 13,
+          "note": "„die Pflicht“ ergänzt im Deutschen den Satz bei בעור, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "des Wegschaffens.",
+          "he": [
+            13
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "Das besitzanzeigende לו ist in der Gegenüberstellung nur mitverstanden."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "6:9",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e3af49b4617df9c37fd9616300c6046e6b35f1b9c8055768d9ad6a7711fa0ab1",
+      "germanMainTextSha256": "925fff332d7c00cbdbec8b74904ed85b6722be8189c44b9aeaea94c4f2781dc1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alles,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Schuppen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "hat,",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„hat,“ gibt שיש לו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "hat",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„hat“ gibt יש לו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Flossen.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Manches",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„hat“ gibt שיש לו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Flossen,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "aber keine",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„aber keine“ gibt ואין לו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Schuppen.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Alles,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Hörner",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "hat,",
+          "he": [
+            15,
+            16
+          ],
+          "note": "„hat,“ gibt שיש לו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "hat",
+          "he": [
+            18,
+            19
+          ],
+          "note": "„hat“ gibt יש לו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "gespaltene",
+          "he": [],
+          "displayAt": 20,
+          "note": "„gespaltene“ ergänzt im Deutschen den Satz bei טלפיים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Klauen.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Manches",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            22,
+            23
+          ],
+          "note": "„hat“ gibt שיש לו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "gespaltene",
+          "he": [],
+          "displayAt": 24,
+          "note": "„gespaltene“ ergänzt im Deutschen den Satz bei טלפיים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Klauen,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "aber keine",
+          "he": [
+            25,
+            26
+          ],
+          "note": "„aber keine“ gibt ואין לו als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Hörner.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "6:10",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "9e0dd39e7cc9b2836b63df9c158dce6142a2d205e326d685f4a872ee87a2b28b",
+      "germanMainTextSha256": "e9cb02b4e3acabc720ea838e3c8381fb531d8c1e299b2429aa5d120a42b67a47"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alles,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "nach seinem",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "(Genuss)",
+          "he": [],
+          "displayAt": 3,
+          "note": "„(Genuss)“ ergänzt im Deutschen den Satz bei לאחריו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "den Segenspruch",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "verlangt,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "verlangt",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "vorher",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "den Segenspruch.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Manches",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "verlangt",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "vorher",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "den Segenspruch,",
+          "he": [],
+          "displayAt": 9,
+          "note": "„den Segenspruch,“ ergänzt im Deutschen den Satz bei טעון, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "verlangt",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [],
+          "displayAt": 12,
+          "note": "„ihn“ ergänzt im Deutschen den Satz bei טעון, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "nachher.",
+          "he": [
+            13
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8
+          ],
+          "reason": "Das hebräische שהוא wird bei „manches verlangt“ nicht als eigenes deutsches Wort ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "6:11",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "71bc4072866ac650968943a0d1b0bf20f80592dd99e8735e4d6d16bf5bc6420e",
+      "germanMainTextSha256": "423d2d51bc4a01ef46602b2ac562fe03e166cc7583a8d71aeb9b011af44488e2"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Eine junge Frau,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Haare",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "hervorbrachte,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "zu allen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Geboten",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "verpflichtet,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "in der Tora",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "genannt sind.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Sie kann den Chalizaakt vollziehen,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "es kann an ihr die Schwagerehe vollzogen werden.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Ebenso",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ein Knabe,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Haare",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "hat,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "zu allen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Geboten",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "verpflichtet,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "in der Tora",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "genannt sind.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Er kann",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ungehorsamer",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "und widerspenstiger",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Sohn",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "werden,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "nachdem er",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Haare",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "hevorbrachte,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "der Bart",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "herangewachsen ist.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Der untere,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 34,
+          "note": "„aber“ ergänzt im Deutschen den Satz bei לא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "der obere;",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "haben",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "hier",
+          "he": [],
+          "displayAt": 38,
+          "note": "„hier“ ergänzt im Deutschen den Satz bei שדיברו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "nur",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "in einer",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "dezenten",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Ausdrucksweise",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "gesprochen.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Eine junge Frau,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            43,
+            44
+          ],
+          "note": "„die“ gibt שהביא ה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Haare",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "hervorbrachte,",
+          "he": [
+            43,
+            44
+          ],
+          "note": "„hervorbrachte,“ gibt שהביא ה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "kann",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "weigern.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "sagte:",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            53
+          ],
+          "note": "משירבה bezeichnet den Zeitpunkt, von dem an das Dunkle überwiegt. Die deutsche Formulierung hat „bis“ und lässt die Bezugsgrenze von der Gegenrichtung her lesen."
+        },
+        {
+          "de": "das Dunkele",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "die Oberhand gewinnt.",
+          "he": [
+            53
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            35
+          ],
+          "reason": "את ist im deutschen Kasus ausgedrückt, vor der Ellipse „der obere“ nicht einzeln übersetzt."
+        },
+        {
+          "he": [
+            9,
+            22
+          ],
+          "reason": "Die Konjunktion ו־ beim Chalizaakt und bei der Eignung des Knaben wird jeweils durch einen neuen deutschen Satz ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "6:12",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3ff7f9a3388c7f39fab404dc9df8a39f70b00e160a97c206c4a85025aaa782c7",
+      "germanMainTextSha256": "9ede539663394cda4ea00753a34f740ddf198745f1400ee66a435b45b942e593"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die zwei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Haare,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "bei der Kuh,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "bei den Aussatzplagen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 7,
+          "note": "„und“ ergänzt im Deutschen den Satz bei בכל, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "überall",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„überall“ gibt בכל מקום als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "erwähnt sind,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "(sind so lang),",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ihre Spitzen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "bis zu ihrer Wurzel",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "beugen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "kann.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Das sind",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Ismaels.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            20
+          ],
+          "note": "Die Berliner Ausgabe gibt den Namen als Elieser (אליעזר) wieder. Kaufmann nennt אלעזר (Eleasar)."
+        },
+        {
+          "de": "sagte:",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "dass man",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 23,
+          "note": "„sie“ ergänzt im Deutschen den Satz bei לקרוץ, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "mit dem Nagel",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "abreißen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "kann.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "mit der Scheere",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "weggenommen werden",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "können.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5,
+            6
+          ],
+          "reason": "Der Haupttext wiederholt „sie werden erwähnt“. „Erwähnt sind“ steht in der deutschen Ausgabe einmal für beide Anschlüsse."
+        },
+        {
+          "he": [
+            9,
+            10
+          ],
+          "reason": "Die hebräische Frage nach dem Maß („und wie groß ist …?“) wird in der Berliner Fassung als Klammer „(sind so lang)“ umformuliert."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "6:13",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ddcbcb1671147725c29c1ad6185d5274c7f37001caa91fb0fef740b7cd79357a",
+      "germanMainTextSha256": "02752b3a1c1e9dd70e6cdaebfb754e358307a6079917fbbb78f8ffe314ec30d0"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "sie",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "einen Flecken",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "sieht,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            2
+          ],
+          "note": "„So“ gibt hier die hebräische Feststellungspartikel הרי wieder."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 4,
+          "note": "„ist“ ergänzt im Deutschen den Satz bei מקולקלת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "sie",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "mit ihrer Rechnung",
+          "he": [],
+          "displayAt": 4,
+          "note": "„mit ihrer Rechnung“ ergänzt im Deutschen den Satz bei מקולקלת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "aus der Ordnung gekommen,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und sie muss",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "wegen",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "des Blutflusses",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "fürchten.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Das sind",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Meirs.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Die Weisen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Bei Flecken",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "geht",
+          "he": [],
+          "displayAt": 13,
+          "note": "„geht“ ergänzt im Deutschen den Satz bei אין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "keine",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "(Befürchtung)",
+          "he": [],
+          "displayAt": 13,
+          "note": "„(Befürchtung)“ ergänzt im Deutschen den Satz bei אין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "wegen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "des Blutflusses",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "an.",
+          "he": [],
+          "displayAt": 13,
+          "note": "„an.“ ergänzt im Deutschen den Satz bei אין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            11
+          ],
+          "reason": "Die Ausgabe setzt vor „Die Weisen“ einen neuen Satz und übersetzt das einleitende Waw nicht eigens."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "6:14",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "872703f4a7a2ba4eb0eaf1cc7efa6efa9e74c08217b0a1bc55b91d223a2653be",
+      "germanMainTextSha256": "2ed03e123a50c38787063e1b1352f0946f0151e3bf24d9935f90a1e9428d3e03"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "eine Frau",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "elften",
+          "he": [
+            2,
+            3
+          ],
+          "note": "„elften“ gibt אחד עשר als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "Tage",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "in der",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Abenddämmerung",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„Abenddämmerung“ gibt בין השמשות als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "(Blut)",
+          "he": [],
+          "displayAt": 0,
+          "note": "„(Blut)“ ergänzt im Deutschen den Satz bei הרואה, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "sieht,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 6,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "ist das (möglicherweise)",
+          "he": [],
+          "displayAt": 6,
+          "note": "„ist das (möglicherweise)“ ergänzt im Deutschen den Satz bei תחילת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Beginn",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "der Menstruation",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "(wie)",
+          "he": [],
+          "displayAt": 8,
+          "note": "„(wie)“ ergänzt im Deutschen den Satz bei וסוף, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "am",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Ende",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "der Menstruationswoche",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "(zugleich)",
+          "he": [],
+          "displayAt": 10,
+          "note": "„(zugleich)“ ergänzt im Deutschen den Satz bei תחילת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Beginn",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "des Blutflusses",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "(so zugleich)",
+          "he": [],
+          "displayAt": 12,
+          "note": "„(so zugleich)“ ergänzt im Deutschen den Satz bei וסוף, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Ende",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "des Blutflusses",
+          "he": [
+            13
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "reason": "Die Berliner digitale Haupttextfassung endet nach „Ende des Blutflusses“. Der vierzigste Tag beim Knaben, der achtzigste beim Mädchen und die Dämmerung werden darin nicht mehr genannt."
+        },
+        {
+          "he": [
+            22,
+            23,
+            24,
+            25
+          ],
+          "reason": "Das abschließende gemeinsame Urteil über die Frauen fehlt am Ende des digital vorliegenden Berliner Haupttextes."
+        },
+        {
+          "he": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "reason": "Die anschließende Äußerung R. Josuas zu den törichten und verständigen Frauen fehlt im digitalen Berliner Haupttext dieses Abschnitts."
+        }
+      ]
+    }
+  }
+]

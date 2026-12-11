@@ -57,7 +57,8 @@ test('All 63 tractates retain German wording, source hashes and valid Kaufmann a
     assert.equal(u.groups.map(g=>g.de).join(' '),u.text,title+' '+key+' '+ref);
     const id=[title,key,ref].join('|'),spans=partialUnits.get(id)?.spans||[];
     const reviewedWords=new Map();
-    for(const span of spans){
+    if(u.wordReview&&spans.length)assert.doesNotThrow(()=>require('../tools/mishnah-german/apply-reviewed-spans.cjs').applyReviewedSpans(u,spans));
+    for(const span of u.wordReview?[]:spans){
      let at=span.startWord;
      for(const g of span.groups){
       reviewedWords.set(at,{...g,status:g.status||'reviewed',confidence:g.status==='uncertain'?0:1,wordReviewed:true});
@@ -85,7 +86,7 @@ test('All 63 tractates retain German wording, source hashes and valid Kaufmann a
    }
   }
  }
- assert.equal(gold,52);assert.equal(units,7271);assert(reviewed>10);
+ assert.equal(gold,63);assert.equal(units,8195);assert(reviewed>10);
 });
 test('Keritot 4 preserves the German chapter across a gap in the image-pointed Kaufmann transcription',()=>{
  const title='Mishnah Keritot',env={window:{}};
@@ -437,13 +438,13 @@ test('In Niddah 5:9 the German demonstrative translates אלו in both editions'
   const demonstrative=groups.find(g=>g.he.includes(37)&&g.wordReviewed);
   assert.match(demonstrative.de,/^(dies|dieses)$/i);
   assert.equal(unit.he[37],'אלו');
-  assert.equal(unit.wordReviewed,false);
+  assert.equal(unit.wordReviewed,true);
   const copula=groups[groups.indexOf(demonstrative)+1];
   assert.match(copula.de,/^sind$/i);
   assert.equal(copula.he.length,0);
   assert.deepEqual(copula.displayHe,[38]);
   assert.equal(copula.wordReviewed,true);
-  assert(groups.some(g=>!g.wordReviewed));
+  assert(groups.every(g=>g.wordReviewed));
  }
 });
 
@@ -459,4 +460,79 @@ test('Partial reviews preserve neighboring proposals and reject conflicting sour
  assert.throws(()=>applyReviewedSpans(unit,[span,span]),/differs from source/);
  assert.throws(()=>applyReviewedSpans({...unit,groups:[{...machine,status:'reviewed'}]},[span]),/earlier source review/);
  assert.throws(()=>applyReviewedSpans({...unit,groups},[]),/outside the supplied spans/);
+});
+
+test('Tahorot Goldschmidt imports retain source markup and distinct review states',()=>{
+ const records=require('../tools/mishnah-german/goldschmidt-tahorot-import.json');
+ assert.equal(records.length,9);
+ assert.equal(records.reduce((n,r)=>n+r.units,0),675);
+ for(const record of records){
+  const sandbox={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[record.title].file),'utf8'),sandbox);
+  const b=sandbox.window.MISHNAH_GERMAN_BOOKS[record.title],v=b.versions.goldschmidt;
+  const doc=JSON.parse(fs.readFileSync(path.join(ROOT,'bundled',v.rel),'utf8'));
+  assert.equal(doc.versionTitle,'Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]');
+  assert.equal(doc.versionTitle,record.versionTitle);assert.equal(doc.license,'Public Domain');
+  assert.equal(doc.sourceApi,record.sourceApi);assert.equal(v.textHash,record.textSha256);
+  assert.equal(crypto.createHash('sha256').update(JSON.stringify(doc.text)).digest('hex'),record.textSha256);
+  assert.equal(Object.keys(v.units).length,record.units);
+  assert.match(doc.text.flat().join(''),/class="footnote"/);
+  for(const [ref,u] of Object.entries(v.units)){
+   assert.equal(u.groups.map(g=>g.de).join(' '),u.text,record.title+' '+ref);
+   assert.equal(u.status==='word-reviewed',Boolean(u.wordReview));
+  }
+ }
+});
+
+test('a later word review must preserve older findings or identify the corrected span',()=>{
+ const {applyReviewedSpans}=require('../tools/mishnah-german/apply-reviewed-spans.cjs');
+ const g={de:'rein',he:[0],note:'Älterer Befund'},spans=[{startWord:0,groups:[g]}];
+ const unit={text:'rein',wordReview:{},groups:[{...g,status:'reviewed'}]};
+ assert.equal(applyReviewedSpans(unit,spans),unit.groups);
+ unit.groups[0].he=[1];assert.throws(()=>applyReviewedSpans(unit,spans),/conflicts/);
+ unit.wordReview.supersededSpans=[{startWord:0,reason:'Die frühere Stelle gehört zum nächsten Satz.'}];
+ assert.equal(applyReviewedSpans(unit,spans),unit.groups);
+ assert.throws(()=>applyReviewedSpans({...unit,text:'unrein'},spans),/differs from source/);
+});
+
+test('Volume XII keeps its printed quantities, variant readings and chapter boundaries in the reader',()=>{
+ const imports=require('../tools/mishnah-german/goldschmidt-band12-import.json');
+ const examples={
+  'Mishnah Oholot':{ref:'1:5',de:'EINEN MENSCHEN',he:'בגדים'},
+  'Mishnah Negaim':{ref:'14:1',de:'EIN VIERTELLOG',he:'חצי לוג'}
+ };
+ for(const source of imports){
+  const sandbox={window:{}};
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[source.title].file),'utf8'),sandbox);
+  const book=sandbox.window.MISHNAH_GERMAN_BOOKS[source.title];
+  const version=book.versions.goldschmidt;
+  assert.equal(version.textHash,source.textSha256);
+  assert.equal(Object.keys(version.units).length,source.units);
+  const {ref,de,he}=examples[source.title];
+  const unit=M.project(version,ref,book.crossUnitSources);
+  const group=unit.groups.find(g=>g.de.replace(/[.,]$/,'')===de);
+  assert.equal(group.status,'uncertain');
+  assert.equal(group.he.length,0);
+  assert.equal(group.candidateHe.map(i=>unit.he[i]).join(' '),he);
+  if(source.title==='Mishnah Negaim'){
+   const previous=M.project(version,'13:6',book.crossUnitSources);
+   const subject=previous.groups.find(g=>g.originRef==='13:7'&&g.de==='EIN UNREINER');
+   assert.equal(previous.he[subject.he[0]],'הטמא');
+  }
+ }
+});
+
+test('Tahorot has Goldschmidt word reviews for every section of all twelve tractates',()=>{
+ const {audit}=require('../tools/mishnah-german/audit-context.cjs');
+ const report=audit({seder:6,name:'Tahorot',edition:'goldschmidt',requireApplied:true});
+ const gaps=report.tractates.filter(t=>!t.units).map(t=>t.title);
+ assert.deepEqual(gaps,[]);
+ assert.equal(report.tractates.length,12);
+ assert.equal(report.wordReviewedUnits,997);
+ assert.equal(report.units,997);
+ assert.equal(report.germanWords,76485);
+ assert.equal(report.reviewedGermanWords+report.uncertainGermanWords,report.germanWords);
+ assert(report.uncertainGermanWords>0);
+ for(const field of ['missing','schemaIssues','unaccountedHebrew','unreviewedHebrewUnits','unplacedGermanGroups']){
+  assert.deepEqual(report[field],[],field);
+ }
 });

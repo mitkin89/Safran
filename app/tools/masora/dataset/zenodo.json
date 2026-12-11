@@ -1,0 +1,15 @@
+{
+  "title": "Masorah notes from Corpus Masoreticum (BIMA) with German working translations",
+  "upload_type": "dataset",
+  "version": "{{VERSION}}",
+  "description": "The Masorah notes (Masora parva, magna, finalis) of 1,550 published pages from 18 Hebrew Bible manuscripts, as transcribed and published under CC BY-SA 4.0 by Corpus Masoreticum (Heidelberg Center for Jewish Studies) in BIMA (snapshot of 24 November 2026), as an offline JSON/TSV text dataset. Added: an AI-assisted German working translation of all 26,969 transcribed notes (92,315 readings, each marked draft or partial; quotations after older German Bible translations, named per reading), exact word references from the notes to the Masoretic text (Westminster Leningrad Codex), audits and SHA-256 hashes of every source response. Not an official publication of Corpus Masoreticum and not a critical edition; images are not included. Prepared for the Safran library (https://github.com/mitkin89/Safran).",
+  "creators": [{ "name": "Itkin, Igor Mendel" }],
+  "contributors": [{ "name": "Corpus Masoreticum, Heidelberg Center for Jewish Studies", "type": "DataCollector" }],
+  "license": "cc-by-sa-4.0",
+  "keywords": ["Masorah", "Masora parva", "Masora magna", "Hebrew Bible", "manuscripts", "Corpus Masoreticum", "BIMA", "German translation"],
+  "related_identifiers": [
+    { "identifier": "https://bima2.corpusmasoreticum.de/manuscripts", "relation": "isDerivedFrom", "scheme": "url" },
+    { "identifier": "https://corpusmasoreticum.de/", "relation": "isDerivedFrom", "scheme": "url" },
+    { "identifier": "https://github.com/mitkin89/Safran", "relation": "isSupplementTo", "scheme": "url" }
+  ]
+}

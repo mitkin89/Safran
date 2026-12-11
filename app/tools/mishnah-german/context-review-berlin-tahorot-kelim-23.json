@@ -1,0 +1,1005 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "23:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ab7e4bbde8fe616eb667c248fcbb1b79c028d185cdbcf5a5e6c525c36aa89045",
+      "germanMainTextSha256": "2ef917809d81cb4e1666998d0e29453f3a9d022a07d0e4657ddba97080651deb"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ein Ball,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ein Schuhleisten,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ein Amulet",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "oder Tefillin",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "zerrissen worden sind,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 7,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "wird",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "der, welcher",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "wer",
+          "he": [],
+          "displayAt": 9,
+          "note": "Der deutsche Satz ergänzt eine berührende Person; im Kaufmann-Text ist der Inhalt selbst das Subjekt von טהור."
+        },
+        {
+          "de": "aber",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "deren Inhalt",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [],
+          "displayAt": 9,
+          "note": "„berührt“ ist aus dem Vordersatz wiederholt."
+        },
+        {
+          "de": "bleibt rein.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ein Sattel",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "zerrissen wird,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 16,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "wird",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 16,
+          "note": "„auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "der, welcher",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Innere",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "die Naht",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "verbindet.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "23:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "cc12fb65691918e30cc60dfab26ae1156554e7caa80503c565b802dcd5d91812",
+      "germanMainTextSha256": "79b311340addf231ea6c430eeb6e6250e50427eb523bdc1a01947e8ddfb28c4d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgende Dinge",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "können",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Reitzeug",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "unrein werden:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "askalonische",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Gurt,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "medische",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Mörser,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "der Tragsessel",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "des Kamels",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und die Decke",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "des Pferdes.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "die Decke",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "des Pferdes",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 17,
+          "note": "„auch“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „als“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Sitz",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "auf dem Spielplatz",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "steht,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "der Sattel",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "des weiblichen Kamels",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "23:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "2bac024f6250547abb7585d930f9e9b11d49975f090ec57ccb9226b8a6b784bc",
+      "germanMainTextSha256": "9868cffbaadb74ca6df7b6f19efb2abe6f5d763b730d068ab8696ea59571d53a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Was",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist der Unterschied",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Berliner Ausgabe ergänzt „ist der Unterschied“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "zwischen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "(der Unreinheit als)",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Berliner Ausgabe ergänzt „(der Unreinheit als)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Reitzeug",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "(der als)",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „(der als)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Sitz?",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Beim Reitzeug",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "die Berührung",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "(in ihrer Wirkung)",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „(in ihrer Wirkung)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "unterschieden",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "vom Tragen,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "beim Sitz",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 9,
+          "note": "„aber“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "wird",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "zwischen Berührung und Tragen",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „zwischen Berührung und Tragen“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "unterschieden.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Der Saumsattel",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "des Esels,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "worauf",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "sitzt,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "daran",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "die Löcher",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "geändert,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "einander",
+          "he": [
+            24,
+            26
+          ],
+          "note": "„einander“ gibt die zusammengehörige Wortfolge „זה זה“ gemeinsam wieder."
+        },
+        {
+          "de": "eingebrochen,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "so ist er",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Berliner Ausgabe ergänzt „so ist er“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6
+          ],
+          "reason": "Das isolierte ג׳ zwischen חלק und מגעו hat in der Berliner Ausgabe keine eigene Wiedergabe."
+        },
+        {
+          "he": [
+            20
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "23:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "7944fe87c659ff74785fc80ef767e64673abdca9425dbb78e1839909c80cba9d",
+      "germanMainTextSha256": "b16d9730c48c24eb591fccddbd04fa65c422aaf47998c70ea6491e794351ad8f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Bahre,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "die Decke",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und das Kissen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "für den Toten",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "sind verunreinigungsfähig",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „durch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Midras.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Der Sessel",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "einer Braut,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "der Gebärstuhl",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "der Wöchnerin,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "der Sessel",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "des Wäschers,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "auf welchem",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "die Kleider",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "aufhäuft,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Jose,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Sitz",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "zu betrachten.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4,
+            5
+          ],
+          "reason": "Die hebräische Wiederaufnahme הרי אלו hat neben dem deutschen Pluralprädikat keine eigene Wiedergabe."
+        },
+        {
+          "he": [
+            23
+          ],
+          "reason": "בו ist im Urteil über die schon bezeichneten Sitze mitverstanden."
+        },
+        {
+          "he": [
+            17
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "23:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "54d4862134b26bf8e7dffd80a07b58672de2303a76614ea7034104ca85ffd780",
+      "germanMainTextSha256": "d49619ce66cee1df6db7aca57b28f50996dbca0812576c988ec8086a1eb6aa2b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Das Fischnetz",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "wegen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "des Beutels.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Die Netze,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "die Garne,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "die Vogelfalle,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "die Schlinge,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die Fangkästen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "der Schleusenbauer",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sind verunreinigungsfähig.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Die Fischreuse,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "der Vogelkorb",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "und der Käfig",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sind rein",
+          "he": [
+            14
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

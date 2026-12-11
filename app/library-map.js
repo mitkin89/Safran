@@ -36,7 +36,11 @@ window.LibraryMap = (() => {
       const c = mk(pl[0], pl[4], pl[5]); let best = -1, bs = 1e9;
       for (let i = 0; i < BM.places.length; i++) {
         const p = BM.places[i], k = KEY[i], d = km([p[2], p[3]], [pl[2], pl[3]]);
-        if (d >= 10) { if (d < 250 && k.ns.includes(c.n) && c.n.length > 2 && AREA.test(pl[1]) && AREA.test(p[1]) && 500 + d < bs) { bs = 500 + d; best = i; } continue; } // Gebiet/Land/Gewässer: die Quellen setzen den Mittelpunkt verschieden
+        if (d >= 10) { if (d < 250 && k.ns.includes(c.n) && c.n.length > 2 && AREA.test(pl[1]) && AREA.test(p[1]) && 500 + d < bs) { bs = 500 + d; best = i; }
+          // Gebiet/Land/Gewässer mit demselben hebräischen Namen, auch weit entfernt gesetzt (Perat = Euphrates, Mitsrayim = Egypt, Fars = Persia):
+          // ALMA und OpenBible setzen den Punkt bei großen Flächen und Flüssen ganz verschieden; von mehreren Kandidaten der mit den meisten Bibelstellen
+          else if (d < 1500 && c.hc.length > 1 && AREA.test(pl[1]) && AREA.test(p[1]) && p[5] && String(p[5]).split(/[,;/(]/).some(x => heC(x) === c.hc)) { const sc = 700 + (999 - Math.min(p[4].length, 999)) / 10 + d / 1e4; if (sc < bs) { bs = sc; best = i; } }
+          continue; } // Gebiet/Land/Gewässer: die Quellen setzen den Mittelpunkt verschieden
         const sc = k.ns.includes(c.n) ? d : c.hc.length > 1 && k.hc === c.hc ? 20 + d : d < 4 && c.h.length > 1 && k.h === c.h ? 30 + d : d < 6 && ((c.s.length > 2 && (k.s === c.s || k.a.includes(c.s))) || (k.s.length > 2 && c.a.includes(k.s))) ? 40 + d
           : d < 0.55 && k.j && !AREA.test(pl[1]) && !AREA.test(p[1]) && km([pl[2], pl[3]], [35.235, 31.777]) > 3 ? 60 + d : -1; // zuletzt: dieselbe Fundstätte (ToposText und ALMA setzen Orte auf die Ausgrabung), auch bei ganz anderem Namen (Machairous = Mikhvar)
         if (sc >= 0 && sc < bs) { bs = sc; best = i; }
@@ -466,7 +470,7 @@ window.LibraryMap = (() => {
   const mapRange = r => { const m = String(r).trim().match(/^(\d+)(?::(\d+))?(?:\s*[-–]\s*(\d+)(?::(\d+))?)?$/); if (!m) return null; const c1 = +m[1], v1 = m[2] ? +m[2] : 1;
     const [c2, v2] = m[3] && m[4] ? [+m[3], +m[4]] : m[3] && m[2] ? [c1, +m[3]] : m[3] ? [+m[3], 9999] : [c1, m[2] ? v1 : 9999]; return [c1 * 10000 + v1, c2 * 10000 + v2]; };
   const mapPlain = s => String(s || '').normalize('NFD').replace(/[֑-ׇ]/g, '');
-  function mapEvents(i) {
+  function mapEvents(i, onReady) {
     const p = BM.places[i]; if (typeof host.olOwnCache === 'undefined') return '';
     const byBook = new Map(); p[4].forEach(e => { if (!mapPerOk(e) || mapCorp(e[0]) !== 'Tanach') return; (byBook.get(e[0]) || byBook.set(e[0], []).get(e[0])).push(e[1] * 10000 + e[2]); });
     if (!byBook.size) return '';
@@ -475,7 +479,7 @@ window.LibraryMap = (() => {
     const here = [], seen = [];
     for (const [b, vs] of [...byBook].sort((a, c) => a[0] - c[0])) {
       const book = BM.books[b], ol = host.olOwnCache.get(book);
-      if (ol === undefined) { waiting = true; host.olOwn(book).then(() => { if (MP.sel === i) mapInfo(); }).catch(() => {}); continue; } if (!ol) continue;
+      if (ol === undefined) { waiting = true; host.olOwn(book).then(() => { if (onReady) onReady(); else if (MP.sel === i) mapInfo(); }).catch(() => {}); continue; } if (!ol) continue;
       ol.sections.forEach(sec => (sec.items || []).forEach(it => { const r = mapRange(it.ref); if (!r || !vs.some(v => v >= r[0] && v <= r[1])) return;
         const inPlace = String(it.place_en || '').toLowerCase().includes(en) || (he.length > 1 && mapPlain(it.place).includes(he));
         (inPlace ? here : seen).push({ ref: book + ' ' + String(it.ref).replace('–', '-'), show: String(it.ref).replace('-', '–'), book, text: T(it, 'text'), time: T(it, 'time'), place: T(it, 'place') }); }));
@@ -780,8 +784,21 @@ window.LibraryMap = (() => {
   window.__mapQFind = mapQFind;
   // Für das Sprungfeld oben: nur Orte, deren Name (deutsch, englisch, hebräisch) mit der Eingabe beginnt; Ort auf der Karte zeigen
   window.__mapQFindStrict = q => { const f = mqFold(q).trim(); if (f.length < 3) return []; return mapQFind(q).filter(i => { const k = mqKeys[i]; return k && (k[0].startsWith(f) || k[1].startsWith(f) || k[2].split(/\s+/).some(w => w.startsWith(f))); }); };
-  window.__mapPlace = i => { const p = BM && BM.places[i]; return p ? { name: p[0], he: mapHe(p), n: (p[4] || []).length, type: mapTypeT(p[1]) } : null; };
+  // n: alle Stellen; nb/nr/nj: Tanach (OpenBible), rabbinische Literatur (ALMA), Josephus (ToposText)
+  window.__mapPlace = i => { const p = BM && BM.places[i]; if (!p) return null; const r = p[4] || [], nO = BM.nOrig || BM.books.length;
+    const nr = r.filter(e => BM.alma?.has(e[0])).length, nb = r.filter(e => e[0] < nO && !BM.alma?.has(e[0])).length;
+    return { name: p[0], he: mapHe(p), n: r.length, nb, nr, nj: r.length - nb - nr, type: mapTypeT(p[1]) }; };
   window.__mapQGo = mapQGo;
+  // Für die Wortkarte: Orte mit diesem hebräischen Namen (Konsonanten), Ereignisse am Ort (aus der Gliederung) und Orte in der Nähe
+  const mqCons = s => mapPlain(s).replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => ({ 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' })[c]);
+  window.__mapPlacesForHe = he => { const k = mqCons(he); if (k.length < 2) return [];
+    return BM.places.map((p, i) => [p, i]).filter(([p]) => p[5] && p[4].length && String(p[5]).split(/[,;/(]/).some(x => mqCons(x) === k)).sort((a, b) => b[0][4].length - a[0][4].length).map(([, i]) => i); };
+  window.__mapEvents = (i, onReady) => mapEvents(i, onReady);
+  window.__mapNearby = (i, n = 8, maxKm = 30) => { const p = BM.places[i], d = (a, b) => Math.hypot((a[2] - b[2]) * 95, (a[3] - b[3]) * 111);
+    const seen = new Set([p[0]]); // gleichnamige Orte nur einmal (die Karte führt z. B. zwei Gilgal nahe beieinander)
+    return BM.places.map((q, j) => [j, d(p, q)]).filter(([j, k]) => j !== i && k > 0.3 && k <= maxKm && BM.places[j][4].length && !BM.places[j][7]).sort((a, b) => a[1] - b[1])
+      .filter(([j]) => !seen.has(BM.places[j][0]) && seen.add(BM.places[j][0])).slice(0, n)
+      .map(([j, k]) => ({ i: j, name: BM.places[j][0], he: mapHe(BM.places[j]), km: k, type: mapTypeT(BM.places[j][1]), n: BM.places[j][4].length })); };
   host.$('#mapAnetAll')?.addEventListener('click', () => window.__anetMapAll?.());
   host.$('#mapInscrAll')?.addEventListener('click', () => window.__inscrMapAll?.());
   window.__MP = MP; window.__mapCount = (t, r) => mapForRef(t, r).length;

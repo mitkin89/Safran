@@ -1,0 +1,5404 @@
+[
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "3:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "a4fc67ef0d6a733f2a0d217a72961b5359bdb0979d566b352c033fe15fcec128",
+      "germanMainTextSha256": "9036461939dcd0ae6acd1c898840bb3ab775e94ffdcdbbac6b3d8b4ef235a271"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "SIEBEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "VOR",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DEM VERBRENNEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER KUH",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "LIESS MAN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DEN PRIESTER,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DIE KUH",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "VERBRENNEN SOLLTE,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "VON SEINEM HAUSE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "NACH DER KAMMER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "DER BURG",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "NORDÖSTLICH",
+          "he": [
+            15,
+            16
+          ],
+          "note": "„Nordöstlich“ bündelt die zwei hebräischen Richtungsangaben צפונה und מזרחה."
+        },
+        {
+          "de": "ZURÜCKZIEHEN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DIESE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WURDE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "STEINHAUS",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„Steinhaus“ vereint בית und das Material אבן in einem Kompositum."
+        },
+        {
+          "de": "GENANNT,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND BESPRENGTE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "IHN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ALL",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DIE SIEBEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "MIT ALLEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGEN,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DORT",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WAREN.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "BESPRENGTE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "IHN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            33,
+            37
+          ],
+          "note": "Die Einschränkung לא … אלא wird im Deutschen mit „nur“ wiedergegeben."
+        },
+        {
+          "de": "AM DRITTEN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "UND AM SIEBENTEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "[TAGE].",
+          "he": [],
+          "displayAt": 39,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "R.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ḤANINA",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "PRIESTERVORSTEHER",
+          "he": [
+            43,
+            44
+          ],
+          "note": "„Priestervorsteher“ ist das deutsche Kompositum für סגן הכהנים, den Vorsteher bzw. Stellvertreter unter den Priestern."
+        },
+        {
+          "de": "SAGTE:",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "PRIESTER,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "DIE KUH",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "VERBRENNEN SOLLTE,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "BESPRENGTE MAN",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "SIEBEN",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "TAGE,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "UND DEN",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "VERSÖHNUNGSTAGES",
+          "he": [
+            57,
+            58
+          ],
+          "note": "„Versöhnungstag“ fasst יום הכיפורים zusammen."
+        },
+        {
+          "de": "BESPRENGTE MAN",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            59,
+            63
+          ],
+          "note": "Die Einschränkung לא … אלא wird im Deutschen mit „nur“ wiedergegeben."
+        },
+        {
+          "de": "AM DRITTEN",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "UND AM SIEBENTEN.",
+          "he": [
+            65
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8,
+            49
+          ],
+          "reason": "את ist der Akkusativmarker vor „die Kuh“."
+        },
+        {
+          "he": [
+            40,
+            66
+          ],
+          "reason": "בלבד steht im Hebräischen nochmals nach der bereits durch „nur“ ausgedrückten Beschränkung."
+        },
+        {
+          "he": [
+            52,
+            62
+          ],
+          "reason": "Die wiederaufnehmenden „auf ihn“ werden nicht wiederholt; der Priester ist im Deutschen bereits als Objekt genannt."
+        },
+        {
+          "he": [
+            60
+          ],
+          "reason": "Der hebräische Vergangenheitsanschluss mit היו erhält in „besprengte“ keine eigene Form."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "3:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "992d98c390991c1a846cbc4613b9edf22d33e9b27611ee7ab188c2b205a81396",
+      "germanMainTextSha256": "57160b28b9db2c2dd71184e46e1a6df6fe2f03c7832cfb34071c8868dfeaa4be"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "IN JERUŠALEM",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "GAB ES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "FELSBODEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GEBAUTE",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Die Transkription verteilt das feminine Pluralpartizip בנויות auf בנוי und ות. „Gebaute“ entspricht dem einen flektierten Wort."
+        },
+        {
+          "de": "HÖFE,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DIE UNTEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNTERHÖHLT WAREN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ETWAIGER",
+          "he": [],
+          "displayAt": 11,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "GRÄBER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "IM UNTERGRUNDE,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DORTHIN",
+          "he": [],
+          "displayAt": 13,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "BRACHTE MAN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SCHWANGERE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "FRAUEN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DA",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "NIEDERKAMEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "IHRE KINDER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "GROSSZOGEN.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "MAN HOLTE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DANN",
+          "he": [],
+          "displayAt": 22,
+          "note": "Goldschmidt setzt zur Einführung der Sprecherrede ein zusätzliches deutsches Zeit- oder Anschlussadverb."
+        },
+        {
+          "de": "OCHSEN,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DEREN RÜCKEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "TÜREN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "LAGEN,",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "UND",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DIESE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SETZTE MAN",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            29
+          ],
+          "note": "Goldschmidt macht das Hinsetzen zur Handlung der Erwachsenen („setzte man“), bei Kaufmann sitzen die Kinder selbst (יושבין)."
+        },
+        {
+          "de": "DIE KINDER",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "STEINERNEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "BECHERN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "IN DEN HÄNDEN.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "WAREN SIE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "AN DEN ŠILOAḤ",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "HERANGEKOMMEN,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "STIEGEN SIE HINAB",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UND FÜLLTEN SIE,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "SODANN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "KAMEN SIE HERAUF",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "UND STIEGEN",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "IHREN PLATZ.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "VON SEINEM PLATZE AUS",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "LIESS",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "JEDES",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die deutsche Fassung nennt den Gesprächs- oder Handlungsteilnehmer ausdrücklich, der im hebräischen Satz mitverstanden ist."
+        },
+        {
+          "de": "[DEN BECHER]",
+          "he": [],
+          "displayAt": 48,
+          "note": "Goldschmidt nennt ein aus dem Kontext zu ergänzendes Objekt ausdrücklich."
+        },
+        {
+          "de": "HINUNTER",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "UND FÜLLTE IHN.",
+          "he": [
+            49
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            19
+          ],
+          "reason": "שם wird nach der Aufzucht nicht eigens wiederholt."
+        },
+        {
+          "he": [
+            20
+          ],
+          "reason": "Der Akkusativmarker hat bei „ihre Kinder“ keine eigene Entsprechung."
+        },
+        {
+          "he": [
+            28
+          ],
+          "reason": "היו bezeichnet bei יושבין einen andauernden Zustand. Dieser Aspekt fehlt in der deutschen Handlung „setzte man“."
+        },
+        {
+          "he": [
+            40
+          ],
+          "reason": "וישבו bedeutet „und sie setzten sich“. „Und stiegen“ gibt die erneute Einnahme ihres Platzes mit anderem Bewegungsverb wieder."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "3:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "3b79a2df7cf0b911c89b6c6bc624c3478ea42041e4c38a37f810c12ed26185a2",
+      "germanMainTextSha256": "7cdf75fcfa35af9da4d0c400d8b9e30659232f25b60cfa9b3afa55c91e1272e3"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "AM",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "TEMPELBERGE",
+          "he": [
+            1,
+            2
+          ],
+          "note": "Der deutsche Bergname fasst הר und die nähere Bestimmung zu einem Kompositum zusammen."
+        },
+        {
+          "de": "ANGELANGT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "STIEGEN SIE HINUNTER.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "TEMPELBERG",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Der deutsche Bergname fasst הר und die nähere Bestimmung zu einem Kompositum zusammen."
+        },
+        {
+          "de": "UND DIE VORHÖFE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "WAREN UNTERHÖHLT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ETWAIGER",
+          "he": [],
+          "displayAt": 10,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "GRÄBER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "IM UNTERGRÜNDE,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND AN DER TÜR",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DES VORHOFES",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WAR",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "EINE URNE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "MIT DER ENTSÜNDIGUNGS[ASCHE].",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "MAN HOLTE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DANN",
+          "he": [],
+          "displayAt": 18,
+          "note": "Goldschmidt setzt zur Einführung der Sprecherrede ein zusätzliches deutsches Zeit- oder Anschlussadverb."
+        },
+        {
+          "de": "EIN MÄNNLICHES",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SCHAF,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BAND",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "IHM",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "EINEN STRICK",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DIE HÖRNER,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "AN DER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [],
+          "displayAt": 28,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "SEITE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DES STRICKES",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "BAND MAN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EINEN STOCK",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "FEST,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UMWICKELTE IHN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND WARF IHN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DIE URNE;",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SODANN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "VERSETZTE MAN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DEM BOCKE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "EINEN SCHLAG,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SODASS ER ERSCHRECKT",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ZURÜCKSPRANG,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UND MAN NAHM",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "[VON DER ASCHE]",
+          "he": [],
+          "displayAt": 38,
+          "note": "Goldschmidt nennt ein aus dem Kontext zu ergänzendes Objekt ausdrücklich."
+        },
+        {
+          "de": "UND TAT",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "SO- VIEL",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "HINEIN,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DASS ES",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            42,
+            43
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "DEM WASSER",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "SICHTBAR WAR.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "SAGT:",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "GEBT",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "DEN MINÄERN",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "KEINE",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "GELEGENHEIT",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "ZUM SPOTTEN;",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "VIELMEHR",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "NAHM MAN",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "SELBER",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "DIE ASCHE",
+          "he": [],
+          "displayAt": 55,
+          "note": "Goldschmidt nennt ein aus dem Kontext zu ergänzendes Objekt ausdrücklich."
+        },
+        {
+          "de": "UND TAT SIE HINEIN.",
+          "he": [
+            56
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7
+          ],
+          "reason": "תחתיהן („unter ihnen“) ist bei „unterhöhlt“ nur im Verb mitenthalten."
+        },
+        {
+          "he": [
+            15
+          ],
+          "reason": "Das Herrichten oder Bereitstellen der Urne (מותקן) wird nur durch die Feststellung ihres Vorhandenseins ausgedrückt."
+        },
+        {
+          "he": [
+            34
+          ],
+          "reason": "את hat vor „dem Bocke“ keine deutsche Entsprechung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "3:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "922bea8095d29013cbd71aef2a46ad8c1c137136f628c7dbc3bb8d30d787bf36",
+      "germanMainTextSha256": "a2f086c0cb998de3d97e48b981d0f785a1c3c671dd938961d5e4e52ddccd08ce"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "MAN LIESS",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DIE VORBEREITUNGEN",
+          "he": [],
+          "displayAt": 2,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "FÜR DAS EINE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSOPFERFÜR",
+          "he": [
+            4,
+            5,
+            6
+          ],
+          "note": "Das Haupttext-Token verbindet „Entsündigungsopfer“ (חטאת) mit „für“ (על גב)."
+        },
+        {
+          "de": "EIN ANDERES ENTSÜNDIGUNGSOPFER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GELTEN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EIN KIND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "FÜR",
+          "he": [
+            10,
+            11,
+            12
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "EIN ANDERES",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EINTRETEN.",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die deutsche Umschreibung macht die elliptische hebräische Aussage als vollständigen Satz lesbar."
+        },
+        {
+          "de": "DIE KINDER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "MUSSTEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "[EINANDER]",
+          "he": [],
+          "displayAt": 17,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "BESPRENGEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "–so",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DER GALILÄER;",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SIE BRAUCHTEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "[EINANDER]",
+          "he": [],
+          "displayAt": 28,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ZU BESPRENGEN.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1,
+            15,
+            26
+          ],
+          "reason": "Die mit היה gebildete Vergangenheits-/Gewohnheitskonstruktion wird im Deutschen durch die einfache Verbform ausgedrückt."
+        },
+        {
+          "he": [
+            3
+          ],
+          "reason": "Die zweite Negation vor dem ersten Glied wird im Deutschen nicht wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "3:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "04ed60fb53990cc1a8b3e8a55de9a46cd762cffabf2588bb3c306643d2ec438a",
+      "germanMainTextSha256": "93a35df288db74d91b9d034604b124de80801e16e57b3b7020b1da4749a596cc"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FANDEN SIE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "KEINE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "[ASCHENRESTE]",
+          "he": [],
+          "displayAt": 2,
+          "note": "Goldschmidt nennt ein aus dem Kontext zu ergänzendes Objekt ausdrücklich."
+        },
+        {
+          "de": "VON SIEBEN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 3,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "MACHTEN SIE ES",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "VON SECHS,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "VON FÜNF,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "VON VIER,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VON DREI,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "VON ZWEFL",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 9,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "VON EINER.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "HAT SIE HERGERICHTET?",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DIE ERSTE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "RICHTETE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "MOŠE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "HER,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DIE ZWEITE",
+          "he": [
+            15,
+            16
+          ],
+          "note": "Die Endung ה von השניה steht in der Transkription getrennt. „Die zweite“ gibt die ganze flektierte Ordinalzahl wieder."
+        },
+        {
+          "de": "RICHTETE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "E͑ZRA",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "HER,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND FÜNF",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "VON E͑ZRA AN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND WEITER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "–SO",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "MEÍR;",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SIEBEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "VON E͑ZRA AN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UND WEITER.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "HAT DIESE HERGERICHTET?",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DER GERECHTE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "HOCHPRIESTER",
+          "he": [
+            35,
+            36
+          ],
+          "note": "„Hohepriester“ vereinigt כהן und גדול zum deutschen Amtstitel."
+        },
+        {
+          "de": "JOḤANAN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "HABEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "JE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "HERGERICHTET,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 40,
+          "note": "Goldschmidt verbindet die Sätze durch eine zusätzliche Konjunktion."
+        },
+        {
+          "de": "ELJEHOENAJ,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "SOHN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DES HAQAJAPH,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ḤANAME͑L",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "DER MIZRI",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "UND JISMÁÉL,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "SOUN",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "DES PHABI,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "JE",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "EINE.",
+          "he": [
+            49
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5,
+            6,
+            7,
+            8,
+            25,
+            30,
+            43
+          ],
+          "reason": "Einleitendes ו wird in der deutschen Liste, beim Sprecherwechsel oder vor der Frage nicht als eigenes Wort wiederholt."
+        },
+        {
+          "he": [
+            48
+          ],
+          "reason": "עשו fehlt im letzten deutschen Listenglied; „hergerichtet“ ist aus dem vorigen Satz zu ergänzen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "3:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "8627d4580b92e929c99e2894f542fb04bcebb30ae78fa2fe9d65f2839f4dbbd7",
+      "germanMainTextSha256": "1c5ab185f813e076dfef9e9ca81701b4a859739a43fd84120af0c3edaf433add"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "VOM",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "TEMPELBERGE",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Der deutsche Bergname fasst הר und die nähere Bestimmung zu einem Kompositum zusammen."
+        },
+        {
+          "de": "ZUM",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ÖLBERGE",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Der deutsche Bergname fasst הר und die nähere Bestimmung zu einem Kompositum zusammen."
+        },
+        {
+          "de": "WAR",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EIN BRÜCKENGANG",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "HERGERICHTET,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WÖLBUNGEN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            8,
+            9
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "WÖLBUNGEN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 11,
+          "note": "Goldschmidt verbindet die Sätze durch eine zusätzliche Konjunktion."
+        },
+        {
+          "de": "GEGEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "JEDEN",
+          "he": [],
+          "displayAt": 13,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "PFEILER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WAR",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "EINE WÖLBUNG,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ETWAIGEN",
+          "he": [],
+          "displayAt": 15,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "GRABES",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "IM UNTERGRÜNDE.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ÜBER DIESEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "GING",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DER PRIESTER,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DIE KUH",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "VERBRENNEN SOLLTE,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DIE KUH",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UND ALLE,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DIE DABEI MITHELFEN SOLLTEN,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ZUM",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ÖLBERGE.",
+          "he": [
+            26,
+            27
+          ],
+          "note": "Der deutsche Bergname fasst הר und die nähere Bestimmung zu einem Kompositum zusammen."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            20
+          ],
+          "reason": "את vor der Kuh hat keine selbständige deutsche Wiedergabe."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "3:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "2cb6a51b16c1fbf8691c09bb914f7548f4cb05b7177ff165473ef2625301e40e",
+      "germanMainTextSha256": "0d3fee9694f0796bb2bebbcfca6ea555d224b0a2e1589fa6050ead6b55bc85cf"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "MAN LIESS",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "NICHT,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "DIE KUH",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GEHEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "WOLLTE,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "MIT IHR",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "EINE SCHWARZE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GEHEN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DAMIT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SAGE,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "MAN HABE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EINE SCHWARZE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "GESCHLACHTET;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AUCH NICHT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EINE ROTE,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DAMIT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SAGE,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "MAN HABE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "GESCHLACHTET.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            19
+          ],
+          "note": "Goldschmidt nennt R. Jose. Im Kaufmann-Text steht allein ר׳, ohne diese Namensangabe."
+        },
+        {
+          "de": "SAGTE:",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DESHALB,",
+          "he": [
+            22,
+            23
+          ],
+          "note": "משם זה, „aus diesem Grund“, entspricht dem deutschen Pronominaladverb „deshalb“."
+        },
+        {
+          "de": "SONDERN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "HEISST:er",
+          "he": [
+            26,
+            27
+          ],
+          "note": "Das am Zitatbeginn verbundene Haupttext-Token enthält die Zitatformel „heisst“ und „er“ als Subjekt von והוציא."
+        },
+        {
+          "de": "soll",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "hinausbringen,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ALLEIN.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "VORHER SCHON",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "WAREN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DIE ÄLTESTEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "JISRAE͑LS",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ZU FUSS",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ZUM",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ÖLBERGE",
+          "he": [
+            35,
+            36
+          ],
+          "note": "Der deutsche Bergname fasst הר und die nähere Bestimmung zu einem Kompositum zusammen."
+        },
+        {
+          "de": "HINGEGANGEN,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "WO",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "TAUCHBAD",
+          "he": [
+            37,
+            38
+          ],
+          "note": "„Tauchbad“ vereint בית und die nähere Bestimmung טבילה zum Namen des Ortes der Immersion."
+        },
+        {
+          "de": "SICH BEFAND,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "UND SIE VERUNREINIGTEN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DEN PRIESTER,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "DIE KUH",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ZU VERBRENNEN HATTE,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "DER SADUZÄER,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "DAMIT",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "DÜRFE",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "HERGETUCHTET WERDEN",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 53,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "DURCH SOLCHE, DIE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "DEN SONNENUNTERGANG",
+          "he": [
+            53,
+            54
+          ],
+          "note": "„Sonnenuntergang“ entspricht dem in מעורבי שמש ausgedrückten Eintritt des Abends für die Sonne."
+        },
+        {
+          "de": "ABGEWARTETHABEN.",
+          "he": [
+            53
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1,
+            42
+          ],
+          "reason": "היתה bzw. היו bei den Partizipien wird im Deutschen in der Verbform aufgenommen."
+        },
+        {
+          "he": [
+            43,
+            46
+          ],
+          "reason": "Der Akkusativmarker את hat bei „den Priester“ und „die Kuh“ kein eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "3:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "07af7b7d1ebc5c78c73efb5b1301289ee50ca4535144bac85f84720067da8a04",
+      "germanMainTextSha256": "de54b4ab49845f0c179488580d9697d8ed46ccfb398353b0dde38b4883f78758"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "SIE LEGTEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IHRE HÄNDE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "IHNUND",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„IHNUND“ enthält den pronominalen Teil von עליו und das Waw von ואומ׳."
+        },
+        {
+          "de": "SPRACHEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ZU IHM:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HERR",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "HOCHPRIESTER,",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„Hohepriester“ vereinigt כהן und גדול zum deutschen Amtstitel."
+        },
+        {
+          "de": "TAUCHE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNTER.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ER GING",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DANN",
+          "he": [],
+          "displayAt": 11,
+          "note": "Goldschmidt setzt zur Einführung der Sprecherrede ein zusätzliches deutsches Zeit- oder Anschlussadverb."
+        },
+        {
+          "de": "HINUNTER,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "NAHM EIN TAUCHBAD,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "KAM WIEDER HERAUF",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND TROCKNETE SICH AB.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DA",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WAR",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "BEREITS",
+          "he": [],
+          "displayAt": 17,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "AUFGESTAPELTES",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "HOLZ,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ZEDERNHOLZ,",
+          "he": [
+            19,
+            20
+          ],
+          "note": "Die Holzbezeichnung verbindet עץ mit dem Namen der Baumart."
+        },
+        {
+          "de": "ESCHENHOLZ",
+          "he": [
+            21,
+            22
+          ],
+          "note": "Die Holzbezeichnung verbindet עץ mit dem Namen der Baumart."
+        },
+        {
+          "de": "UND",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ZYPRESSENHOLZ,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND HOLZ",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "GLATTEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "FEIGENBÄUMEN,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND MAN MACHTE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DARAUS",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "EINE ART",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "PYRAMIDE,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "LIESS",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ZUGLÖCHER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "FREI,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 34,
+          "note": "Goldschmidt verbindet die Sätze durch eine zusätzliche Konjunktion."
+        },
+        {
+          "de": "DIE VORDERSEITE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "NACH WESTEN.",
+          "he": [
+            35
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "את vor den Händen hat kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            32
+          ],
+          "reason": "בה „darin“ ist beim Freilassen der Zuglöcher vorausgesetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "3:9",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "d3264d63a666a5f7d88012456df503e7dcdacab324c58a708f60e1daafd2d427",
+      "germanMainTextSha256": "0638ce8f4cfc8916c1c20e90d8ba3199186586a5916118e5296b96e905046e5a"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "SODANN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Goldschmidt setzt zur Einführung der Sprecherrede ein zusätzliches deutsches Zeit- oder Anschlussadverb."
+        },
+        {
+          "de": "FESSELTE MAN SIE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MIT EINEM",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "BINSENSTRICKE",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„Binsenstrick“ verbindet חבל mit seinem durch שלמגג bezeichneten Material."
+        },
+        {
+          "de": "UND LEGTE SIE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "DEN HOLZSTOSS",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MIT DEM KOPFE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "NACH SÜDEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND DEM GESICHTE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "NACH WESTEN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 11,
+          "note": "Goldschmidt verbindet die Sätze durch eine zusätzliche Konjunktion."
+        },
+        {
+          "de": "DER PRIESTER,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AUF DER OSTSEITE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "MIT DEM GESICHTE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "NACH WESTEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "STAND,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SCHLACHTETE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt nennt ein aus dem Kontext zu ergänzendes Objekt ausdrücklich."
+        },
+        {
+          "de": "UND NAHM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "[DAS BLUT]",
+          "he": [],
+          "displayAt": 18,
+          "note": "Goldschmidt nennt ein aus dem Kontext zu ergänzendes Objekt ausdrücklich."
+        },
+        {
+          "de": "MIT DER LINKEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "AUF,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NAHM ES",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "MIT DER RECHTEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND TAT ES",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "IN DIE LINKE,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "–UND SPRENGTE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "MIT DER RECHTEN.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SIEBENMAL",
+          "he": [
+            32,
+            33
+          ],
+          "note": "Das deutsche Häufigkeitswort fasst Zahl und פעמים („Male“) zusammen."
+        },
+        {
+          "de": "TAUCHTE ER EIN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND SPRENGTE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "GEGEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ALLERHEILIGSTE;",
+          "he": [
+            35,
+            36,
+            37
+          ],
+          "note": "„Allerheiligste“ bezeichnet den innersten Heiligtumsraum בית קודש הקדשים als Einheit."
+        },
+        {
+          "de": "ZU",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "JEDER",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "SPRENGUNG",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "EIN EINTAUCHEN.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "HATTE ER",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DAS SPRENGEN",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "BEENDET,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "WISCHTE ER",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DIE HAND",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "AM KÖRPER",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "DER KUH",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "AB,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "GING HINUNTER",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "UND ZÜNDETE",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "DAS FEUER",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "MIT KIENHOLZ",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "AN.",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "MIT TROCKENEN ZWEIGEN.",
+          "he": [
+            57
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            17
+          ],
+          "reason": "Bei der Schlachtung nennt Kaufmann ausdrücklich die rechte Hand. Goldschmidt nennt an dieser Stelle nur die linke Hand beim Auffangen."
+        },
+        {
+          "he": [
+            45,
+            51
+          ],
+          "reason": "Die Akkusativmarker vor Hand und Feuer werden nicht als eigene Wörter wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "3:10",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "42bb8392bf0ba278f518229a070c01c1be31186d2df5cba23354ff525a6c5aa3",
+      "germanMainTextSha256": "19d3d27cfb43207ff297cd10d42c7cdb0e96427cd361c2511efc43950b937de8"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "NACHDEM",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Bedingung ist im Hebräischen durch die Satzfolge, im Deutschen durch „wenn“ ausgedrückt."
+        },
+        {
+          "de": "SIE AUFGEPLATZTWAR,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "BLIEB ER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AUSSERHALB",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DER VERTIEFUNG",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "STEHEN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "NAHM",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ZEDERNHOLZ,",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Die Holzbezeichnung verbindet עץ mit dem Namen der Baumart."
+        },
+        {
+          "de": "YSOP",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "KARMESINROTE",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„Karmesinrote“ gibt die zusammengehörige Farbbezeichnung שני תולעת wieder."
+        },
+        {
+          "de": "WOLLE",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "UND RIEF",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "IHNEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ZU:",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "DIES",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ZEDERNHOLZ,",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Die Holzbezeichnung verbindet עץ mit dem Namen der Baumart."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "DIES",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ZEDERNHOLZ?",
+          "he": [
+            15,
+            16
+          ],
+          "note": "Die Holzbezeichnung verbindet עץ mit dem Namen der Baumart."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "DIES",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "KARMESINROTE",
+          "he": [
+            22,
+            23
+          ],
+          "note": "שני תולעת bezeichnet die Scharlachfarbe; die als Träger verwendete Wolle ist im deutschen Ausdruck benannt."
+        },
+        {
+          "de": "WOLLE,",
+          "he": [],
+          "displayAt": 22,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "DIES",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "KARMESINROTE",
+          "he": [
+            25,
+            26
+          ],
+          "note": "שני תולעת bezeichnet die Scharlachfarbe; die als Träger verwendete Wolle ist im deutschen Ausdruck benannt."
+        },
+        {
+          "de": "WOLLE?",
+          "he": [],
+          "displayAt": 25,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "DIES",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "YSOP,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "DIES",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "YSOP?",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "JEDER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SACHE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DREIMAL,",
+          "he": [
+            28,
+            29
+          ],
+          "note": "Das deutsche Häufigkeitswort fasst Zahl und פעמים („Male“) zusammen."
+        },
+        {
+          "de": "UND SIE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ERWIDERTEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "IHM:",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "JAWOHL,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "JAWOHL,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "JAWOHL.",
+          "he": [
+            39
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            33
+          ],
+          "reason": "Der in כל דבר ודבר wiederholte Ausdruck für „Sache“ wird im Deutschen nur einmal genannt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "3:11",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "7935d4fea96225d32ea82f0edc69b9e578f02e3c151f67dd85163e804f005456",
+      "germanMainTextSha256": "2b504df22ed79c85c36bdf1aa3c11492af38c4eafb73e4ab7da6d1506b5cfe95"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HIERAUF",
+          "he": [],
+          "displayAt": 0,
+          "note": "Goldschmidt setzt zur Einführung der Sprecherrede ein zusätzliches deutsches Zeit- oder Anschlussadverb."
+        },
+        {
+          "de": "UMWICKELTE ER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ESMIT",
+          "he": [
+            0,
+            1
+          ],
+          "note": "ESMIT verbindet das Objekt von כרכן mit der Präposition ב von בשירי."
+        },
+        {
+          "de": "DEM ENDE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DES WOLLSTREIFENS",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND WARF ES",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DEN FEUERBRAND.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "NACHDEM",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Bedingung ist im Hebräischen durch die Satzfolge, im Deutschen durch „wenn“ ausgedrückt."
+        },
+        {
+          "de": "SIE VERBRANNT WAR,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ZERKLOPFTE MAN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "MIT STÖCKEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND SIEBTE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "[DIE ASCHE]",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "MIT SIEBEN.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "JIŠMA͑ÉL",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DIES WURDE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "STEINERNEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "HÄMMERN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND MIT STEINERNEN SIEBEN",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            16,
+            17
+          ],
+          "note": "Goldschmidt nennt zusätzlich steinerne Siebe. Kaufmann hat an dieser Stelle nur die steinernen Hämmer; die früher genannten Siebe in Wort 12 haben keine Materialangabe."
+        },
+        {
+          "de": "VERRICHTET.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "EIN SCHWARZ",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "[GEBRANNTES STÜCK],",
+          "he": [],
+          "displayAt": 20,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "AN DEM",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ASCHE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "WAR,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ZERSTIESS MAN,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "AN DEM",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "KEINE WAR,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "LIESS MAN ZURÜCK;",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "KNOCHEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 30,
+          "note": "Goldschmidt führt den Gegenfall durch eine ausdrückliche deutsche Konjunktion ein."
+        },
+        {
+          "de": "ZERSTIESS MAN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SO.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SODANN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "TEILTE MAN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "[DIE ASCHE]",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "IN DREI",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "TEILE;",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "WURDE",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "IM ZWINGER",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "NIEDERGELEGT,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "WURDE",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "AUF DEM",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ÖLBERGE",
+          "he": [
+            46,
+            47
+          ],
+          "note": "Der deutsche Bergname fasst הר und die nähere Bestimmung zu einem Kompositum zusammen."
+        },
+        {
+          "de": "NIEDERGELEGT",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "UND EINER",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "WURDE",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "AN ALLE",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "PRIESTERWACHEN",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "VERTEILT.",
+          "he": [
+            50
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            25,
+            29
+          ],
+          "reason": "Die Objektpronomen אותו sind beim zerstoßenen bzw. zurückgelassenen Stück im Deutschen nicht wiederholt."
+        },
+        {
+          "he": [
+            35
+          ],
+          "reason": "היה zum Passivpartizip steht hinter der deutschen aktiven Umschreibung „zerstieß man“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "4:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "18d27b970970a1990768975a66fd7db7fafa41ca36d4b0cd3a71b6b88bb4bbf5",
+      "germanMainTextSha256": "83f1d8dd590793284bdf2b2d41216e356ca139b2de876018fc6082af0c36ef17"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT MAN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSKUH",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Entsündigungskuh“ vereinigt Tier und rituelle Bestimmung פרת חטאת."
+        },
+        {
+          "de": "GESCHLACHTET",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AUF IHREN NAMEN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 5,
+          "note": "Goldschmidt führt den Gegenfall durch eine ausdrückliche deutsche Konjunktion ein."
+        },
+        {
+          "de": "[DAS BLUT]",
+          "he": [],
+          "displayAt": 5,
+          "note": "Goldschmidt nennt ein aus dem Kontext zu ergänzendes Objekt ausdrücklich."
+        },
+        {
+          "de": "AUFGENOMMEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ODER GESPRENGT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "AUF IHREN NAMEN,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "AUF IHREN NAMEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "AUF IHREN NAMEN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AUF IHREN NAMEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND AUF IHREN NAMEN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 17,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE UNTAUGLICH,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [],
+          "displayAt": 18,
+          "note": "Goldschmidt führt den Gegenfall durch eine ausdrückliche deutsche Konjunktion ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ELEA͑ZAR",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "TAUGLICH.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "WENN DURCH EINEN, DER",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die deutsche Umschreibung macht die elliptische hebräische Aussage als vollständigen Satz lesbar."
+        },
+        {
+          "de": "HÄNDE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND FÜSSE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "GEWASCHEN HAT,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 25,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE UNTAUGLICH,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [],
+          "displayAt": 26,
+          "note": "Goldschmidt führt den Gegenfall durch eine ausdrückliche deutsche Konjunktion ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ELEA͑ZAR",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "TAUGLICH.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DURCH DEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "HOCHPRIESTER,",
+          "he": [
+            30,
+            31
+          ],
+          "note": "„Hohepriester“ vereinigt כהן und גדול zum deutschen Amtstitel."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 32,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE UNTAUGLICH,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [],
+          "displayAt": 33,
+          "note": "Goldschmidt führt den Gegenfall durch eine ausdrückliche deutsche Konjunktion ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "TAUGLICH.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 36,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "DURCH EINEN, DER",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DIE AMTsKLEIDER",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NICHT ANHATTE,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 38,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE UNTAUGLICH.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "SIE WURDE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "NÄMLICH",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "IN DEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "WEISSEN",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "KLEIDERN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "HERGERICHTET.",
+          "he": [
+            42
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "4:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "ef39edad917dc0bd244bb36c11928b05c4ba8caf64263393f58c9d042afa6c9b",
+      "germanMainTextSha256": "6cddfe2d769777d5e6a477222a201ba4d5e5326da6e9d20365b81b9b32da305f"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT ER SIE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUSSERHALB",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IHRER VERTIEFUNG",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "VERBRANNT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "VERTIEFUNGEN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "HAT ER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "VERTIEFUNG",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "VERBRANNT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 11,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE UNTAUGLICH.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "HAT ER GESPRENGT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "GENAU",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "GEGEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DEN EINGANG",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "GEZIELT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 17,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE UNTAUGLICH.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "HAT ER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "MIT DER SECHSTEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DIE SIEBENTE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "GESPRENGT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UND DARAUF",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DIE SIEBENTE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "WIEDERHOLT,",
+          "he": [
+            21,
+            22
+          ],
+          "note": "חזר והיזה bedeutet „er sprengte erneut“. Goldschmidt fasst die erneute Sprengung in „wiederholt“ zusammen."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 24,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE UNTAUGLICH;",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "MIT DER SIEBENTEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EINE ACHTE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND DARAUF",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "EINE ACHTE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "GESPRENGT,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 30,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE TAUGLICH.",
+          "he": [
+            30
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "4:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "3572bb393125a1b3f2d2260b5f10dcc3f23afcaa9b1394aa3537a43b7e3db6fa",
+      "germanMainTextSha256": "72db3e2edb64e2e28167b45c2a6809c696f422579bad68b8babf3a3640a8b2d5"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT ER SIE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "OHNE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "HOLZ",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "VERBRANNT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "MIT IRGEND",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [],
+          "displayAt": 5,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "HOLZARTEN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SOGAR",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MIT STOPPELN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ODER STREU,",
+          "he": [],
+          "displayAt": 7,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 8,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE TAUGLICH.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "HAT ER SIE ENTHÄUTET",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND ZERLEGT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 11,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE TAUGLICH.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "HAT ER SIE GESCHLACHTET",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "IN DER ABSICHT,",
+          "he": [
+            13,
+            14
+          ],
+          "note": "על מנת bezeichnet in zwei Bestandteilen die Absicht, deutsch „in der Absicht“."
+        },
+        {
+          "de": "VON IHREM FLEISCHE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ZU ESSEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "VON IHREM BLUTE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ZU TRINKEN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 19,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE TAUGLICH.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            20
+          ],
+          "note": "Die Ausgabe schreibt „B.“ vor Eliezer, Kaufmann hat das Kürzel für Rabbi."
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "[UNZULÄSSIGE]",
+          "he": [],
+          "displayAt": 24,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "ABSICHT",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "MACHE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DIE KUH",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "4:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "d32dd8b974f415131b002ee1e6d1e6758c4a610277b1a929b6e2f03e1024bf7b",
+      "germanMainTextSha256": "b0e0ae3570ea177aed90586d01dc3a2a0b456c03a9c46e3cdcee1e38e469834f"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ALLE,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DIE SICH",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "VON ANFANG",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ENDE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "MIT DER KUH",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "BEFASST HABEN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "MACHEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DIE KLEIDER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND MACHEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DURCH EINE NEBENARBEIT",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EREIGNET SICH",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "BEIM SCHLACHTEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "EINE UNTAUGLICHMACHUNG,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 16,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "MACHT SIE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DIE KLEIDER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UNREIN:",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EREIGNET SICH",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [],
+          "displayAt": 18,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "BEIM SPRENGEN,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 26,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "MACHT SIE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DIE KLEIDER",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DESSEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DER SICH",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "MIT IHR",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "VOR",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DER UNTAUGLICHWERDUNG",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "BEFASST HAT,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 30,
+          "note": "Goldschmidt verbindet die Sätze durch eine zusätzliche Konjunktion."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DIE KLEIDER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DESSEN",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die deutsche Umschreibung macht die elliptische hebräische Aussage als vollständigen Satz lesbar."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die deutsche Umschreibung macht die elliptische hebräische Aussage als vollständigen Satz lesbar."
+        },
+        {
+          "de": "NACH",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DER UNTAUGLICHWERDUNG.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ES ERGIBT SICH ALSO,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DASS BEI IHR",
+          "he": [],
+          "displayAt": 34,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "DIE ERSCHWERUNG",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "EINE ERLEICHTERUNG",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "IST.",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "BEI IHR",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "GIBT ES",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "STETS",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "EINE VERUNTREUUNG.",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "MAN DARF",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "HOLZ",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "HINZUFÜGEN.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "IHRE HERRICHTUNG",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "AM TAGE",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ZU ERFOLGEN,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DURCH EINEN PRIESTER.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DIE NEBENARBEIT",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "UNTAUGLICH,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "ASCHE",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "GEWORDEN IST;",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "UND DIE NEBENARBEIT",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 53,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "DAS WASSER",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "UNTAUGLICH,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "DIE ASCHE",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "HINEINGETAN HAT.",
+          "he": [
+            55
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12,
+            19
+          ],
+          "reason": "בה („an ihr“) wird in diesen deutschen Formulierungen nicht gesondert bezeichnet."
+        },
+        {
+          "he": [
+            40
+          ],
+          "reason": "לה „für sie“ ist bei der Hinzufügung des Holzes nur mitgedacht."
+        },
+        {
+          "he": [
+            56
+          ],
+          "reason": "את hat vor der Asche keine eigene deutsche Entsprechung."
+        }
+      ]
+    }
+  }
+]

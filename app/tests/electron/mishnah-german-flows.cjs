@@ -46,8 +46,8 @@ module.exports=async({js,waitFor,book,win})=>{
  const scope=require('../fixtures/mishnah-german-sedarim.cjs')[process.env.SAFRAN_SMOKE_MISHNAH_GERMAN_SEDER||1];
  for(const title of scope.titles){
   await book(title);await waitFor(`[...document.querySelectorAll('#rOut .mgi-grid')].some(g=>g.dataset.mgiTitle===${JSON.stringify(title)})`,title+' German rows');
-  if(scope.name==='Kodashim'){
-   // Kodashim can open multiple Hebrew editions. Check the image-pointed edition by itself.
+  if(scope.name==='Kodashim'||scope.name==='Tahorot'){
+   // These tractates can open multiple Hebrew editions. Check the image-pointed edition by itself.
    const imageEdition='pointing read from the manuscript images';
    await js(`{const wanted=[...document.querySelectorAll('#verList input')].find(e=>e.dataset.rel.includes(${JSON.stringify(imageEdition)}));if(!wanted)throw Error('Missing image-pointed edition');if(!wanted.checked)wanted.click();}`);
    const loadedSelection="([...document.querySelectorAll('#rOut .row.head [data-hv]')].flatMap(e=>JSON.parse(e.dataset.hv)).length===document.querySelectorAll('#verList input:checked').length)";
@@ -91,7 +91,7 @@ module.exports=async({js,waitFor,book,win})=>{
       if(!label||label.textContent!==v.label){failures.push(ref+' '+version+' missing source label');continue;}
       const expected=version==='goldschmidt'?window.MishnahGermanInterlinear.recaseGroups(projection.groups):projection.groups; // Goldschmidt's capitals are shown in normal case
       if(pieces.length!==expected.length||pieces.some((p,i)=>+p.dataset.mgiGroup!==i||p.textContent!==expected[i].de||p.dataset.mgiOriginRef!==expected[i].originRef||+p.dataset.mgiOriginGroup!==expected[i].originGroup))failures.push(ref+' '+version+' group text or source identity');
-      if(wordReviewed){
+      if(wordReviewed||projection.wordReviewed){
        const summaries=[...grid.parentElement.querySelectorAll('.mgi-context-review summary')];
        if(!summaries.some(s=>s.textContent===v.label+' · Wortweise geprüft'))failures.push(ref+' '+version+' review status');
        if(!projection.wordReviewed||pieces.some(p=>!p.classList.contains('mgi-punctuation')&&!p.title.includes('Wortweise geprüft')))failures.push(ref+' '+version+' word review missing');
@@ -116,8 +116,8 @@ module.exports=async({js,waitFor,book,win})=>{
     assert(await js(`document.querySelector('${card}').getBoundingClientRect().width>0&&getComputedStyle(document.querySelector('${card} .wcTrS.c1')).fill!==getComputedStyle(document.querySelector('${card} .wcTrS.c2')).fill`));
     assert.equal(await js(`document.querySelectorAll('${card} .wcAx').length`),6);
     assert.equal(await js(`document.querySelectorAll('${card} [data-dist]').length`),63);
-    assert.equal(await js(`document.querySelector('${card} [data-m-edition="0"] small').textContent`),'245');
-    assert.equal(await js(`document.querySelector('${card} [data-m-edition="1"] small').textContent`),'217');
+    assert.equal(await js(`document.querySelector('${card} [data-m-edition="0"] small').textContent`),'300');
+    assert.equal(await js(`document.querySelector('${card} [data-m-edition="1"] small').textContent`),'274');
     // Wiedergaben nach Grundwort gebündelt (Standard); ausgeschaltet jeder Wortlaut einzeln
     const groups=()=>js(`+document.querySelector('${card} .mhCardTranslations strong').textContent.match(/(\\d+) (Wiedergaben|renderings)/)[1]`);
     assert.equal(await js(`document.querySelector('${card} [data-m-bundle]').getAttribute('aria-pressed')`),'true');
@@ -129,6 +129,11 @@ module.exports=async({js,waitFor,book,win})=>{
     await js(`document.querySelector('${card} [data-m-edition="1"]').click();document.querySelector('${card} [data-m-rendering="vier"]').click()`);
     assert(await js(`!!document.querySelector('${card} .mhCardTranslations a[data-preview-source]')`));
     assert(await js(`[...document.querySelectorAll('${card} .wcTrCx .ln')].every(row=>row.querySelector('a[data-hit]')&&row.querySelector('[lang=he]')&&row.querySelector('[lang=de]').textContent)`));
+    // Kontext: Nachbarwörter der Handschrift und ihre Wiedergaben, das Wort hervorgehoben; abschaltbar
+    assert(await js(`[...document.querySelectorAll('${card} .wcTrCx .ln:not(.muted)')].every(row=>row.querySelector('.wcCx .wcCxHe mark')&&row.querySelector('.wcCx .wcCxDe'))`),'Kontextzeilen');
+    console.log('MCX',await js(`document.querySelector('${card} .wcTrCx .ln .wcCx').textContent`));
+    await js(`document.querySelector('${card} .wcTrCtxT').click()`);await waitFor(`!document.querySelector('${card} .wcCx')`,'Kontext aus');
+    await js(`document.querySelector('${card} .wcTrCtxT').click()`);await waitFor(`document.querySelector('${card} .wcCx')`,'Kontext an');
     await js(`document.querySelector('${card} [data-m-reverse="vier"][data-source="1"]').click()`);
     const reverse='.mhReverse',other=reverse+' [data-m-reverse-refs="ארבעה|N"]';
     await waitFor(`document.querySelector('${other}')`,'other Mishnah lemma for the Goldschmidt rendering');
@@ -186,6 +191,22 @@ module.exports=async({js,waitFor,book,win})=>{
     const finding='#mishnahMorphPopup .mhm-interlinear [data-mgi-kind="uncertain"]';
     await waitFor(`document.querySelector('${finding}')`,'variant in the required number of witnesses');
     assert(await js(`[...document.querySelectorAll('${finding}')].some(e=>e.textContent.includes('Goldschmidt')&&e.textContent.includes('10:1')&&e.textContent.includes('שני')&&e.querySelector('[lang=de]')?.textContent.toUpperCase()==='„EIN“')`),'one German witness in source 10:1 is shown at Kaufmann’s two in 10:2');
+    await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
+   }
+   if(title==='Mishnah Negaim'&&c===13){
+    const word='.mgi-grid[data-mgi-ref="14:1"] [data-vocalized-word="14:1|11"]';
+    await waitFor(`document.querySelector('${word}.mhw,${word} .mhw')`,'Kaufmann quantity in Negaim 14:1');
+    await js(`{const w=document.querySelector('${word}');(w.matches('.mhw')?w:w.querySelector('.mhw')).click();}`);
+    const finding='#mishnahMorphPopup .mhm-interlinear [data-mgi-kind="uncertain"]';
+    await waitFor(`[...document.querySelectorAll('${finding}')].some(e=>e.textContent.includes('Mischnajot')&&e.textContent.includes('חצי')&&e.querySelector('[lang=de]')?.textContent==='„ein Viertel“')`,'Berlin quarter and Kaufmann half log in the word card');
+    await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
+   }
+   if(title==='Mishnah Oktzin'&&c===1){
+    const word='.mgi-grid[data-mgi-ref="2:6"] [data-vocalized-word="2:6|17"]';
+    await waitFor(`document.querySelector('${word}.mhw,${word} .mhw')`,'Oktzin 2:6 manuscript word for the time limit');
+    await js(`{const w=document.querySelector('${word}');(w.matches('.mhw')?w:w.querySelector('.mhw')).click();}`);
+    const finding='#mishnahMorphPopup .mhm-interlinear [data-mgi-kind="uncertain"]';
+    await waitFor(`[...document.querySelectorAll('${finding}')].some(e=>e.textContent.includes('Goldschmidt')&&e.textContent.includes('2:5')&&e.textContent.includes('משירסם')&&e.querySelector('[lang=de]')?.textContent.toUpperCase()==='„BIS“')`,'Goldschmidt 2:5 marks the divergent time limit at Kaufmann 2:6');
     await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
    }
    if(title==='Mishnah Arakhin'&&c===1){

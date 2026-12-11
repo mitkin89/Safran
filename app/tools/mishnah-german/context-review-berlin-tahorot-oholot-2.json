@@ -1,0 +1,2387 @@
+[
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "2:1",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ed6221bc92dea4fb97cdfe53094f816a4eb61d3f3e2d911aebb78f0a54034f78",
+      "germanMainTextSha256": "46f15248acb1c8d490ce6f28cc335062fa5791d55c14faf54b802bd2fb94df06"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgende",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Dinge",
+          "he": [],
+          "displayAt": 0,
+          "note": "„Dinge“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei אילו."
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "durch Bedachung:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Ein Toter,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ein olivengrosses Stück",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "einem Toten,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ein olivengrosses Stück",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Aufgelöstes",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "(eines Toten),",
+          "he": [],
+          "displayAt": 9,
+          "note": "„(eines Toten),“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei נצל."
+        },
+        {
+          "de": "ein Löffel",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "voll",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Verwestes,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "das Rückgrat,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der Hirnschädel,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ein Glied",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Toten",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 18,
+          "note": "„oder“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei אבר."
+        },
+        {
+          "de": "ein Glied",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Lebenden,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "gehörig",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Fleisch",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "versehen sind,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ein viertel Kab",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Knochen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "vom grössten Teil",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "des Baues,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "vom grössten Teil",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "der Zahl,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "der grösste Teil",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "des Baues",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "oder der grösste Teil",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "der Zahl,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            37,
+            38,
+            39
+          ],
+          "note": "Die hebräische Fügung אף על פי drückt das deutsche „auch“ im konzessiven Nebensatz aus."
+        },
+        {
+          "de": "kein",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "viertel Kab",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "betragen,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "alle diese",
+          "he": [],
+          "displayAt": 43,
+          "note": "„alle diese“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמאים."
+        },
+        {
+          "de": "verunreinigen.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Wieviel",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "der grösste Teil",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "der Zahl?",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "Hundert",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "fünf",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "und zwanzig.",
+          "he": [
+            49
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8
+          ],
+          "reason": "Das partitive מן vor נצל ist in der deutschen Fügung „Stück Aufgelöstes“ implizit."
+        },
+        {
+          "he": [
+            36
+          ],
+          "reason": "שלמת („des Toten“) wird am Ende der zweiten Reihe nicht wiederholt."
+        },
+        {
+          "he": [
+            4,
+            7,
+            10,
+            14
+          ],
+          "reason": "Die ו־Anschlüsse der Aufzählung sind im Deutschen durch Reihung bezeichnet."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "2:2",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "2fe8f071f0510c08ffd70b435b8e3cd27566467b2c5d2d01f8b5daa4d4ea8964",
+      "germanMainTextSha256": "eb46ab6d8668fb52628ea559b38695a1363afb8f791b2712de8ab7309de2b1ef"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein viertel Log",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Blut,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "oder ein viertel Log",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Mischungs-Blut",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Mischungs-Blut“ verbindet דם und תבוסה zum Fachwort."
+        },
+        {
+          "de": "von",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Toten.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Selbst",
+          "he": [],
+          "displayAt": 10,
+          "note": "„Selbst“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei משני."
+        },
+        {
+          "de": "von zwei",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Toten.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Das",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ganz",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ausgelaufene",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "neugeborenen",
+          "he": [],
+          "displayAt": 13,
+          "note": "„neugeborenen“ präzisiert קטן."
+        },
+        {
+          "de": "Kindes,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Akiba,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 19,
+          "note": "„wenn“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei כל."
+        },
+        {
+          "de": "es",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "noch so wenig",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ist.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Die Weisen aber",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Nur wenn es",
+          "he": [],
+          "displayAt": 23,
+          "note": "„Nur wenn es“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei רביעית."
+        },
+        {
+          "de": "ein viertel Log",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "beträgt.",
+          "he": [],
+          "displayAt": 23,
+          "note": "„beträgt.“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei רביעית."
+        },
+        {
+          "de": "Eine Olivengrosse",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "von",
+          "he": [],
+          "displayAt": 25,
+          "note": "„von“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei רימה."
+        },
+        {
+          "de": "lebendem",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "totem",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Gewürm",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "der Leiche",
+          "he": [],
+          "displayAt": 25,
+          "note": "„der Leiche“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei רימה."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "für",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ebenso",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "verunreinigend",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "wie das Fleisch derselben.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Die Weisen aber",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "erklären es für rein.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Von der Asche",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "verbrannter Leichen,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Elieser,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [],
+          "displayAt": 41,
+          "note": "„verunreinigt“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שיעורו."
+        },
+        {
+          "de": "ein Mass",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "eines viertel Kab.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Die Weisen aber",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "erklären sie für rein.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "Etwas über",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ein Löffel",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "voll",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Gruftstaub",
+          "he": [
+            48,
+            49
+          ],
+          "note": "„Gruftstaub“ fasst עפר קברות in einem Wort zusammen."
+        },
+        {
+          "de": "ist verunreinigend.",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "erklärt es für rein.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "Wenn man",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "einen Löffel",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "voll",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "Verwestes",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "mit Wasser",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "geknetet hat,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "macht es",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "keine",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "Verbindung aus",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "hinsichtlich der Verunreinigung.",
+          "he": [
+            61
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            26
+          ],
+          "reason": "Das erste בין der Alternative erscheint nicht ausdrücklich vor „lebendem“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "2:3",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d3871052e7e4cec391aee58a4bf55798b9775639b1d1178799254f8c03a0a117",
+      "germanMainTextSha256": "712d4ae3b62ce9473fd7ebc6a94870bd9b7bbe60eddaa577b5e226e66e6cdca7"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgende",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "durch Berühren",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und Tragen,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "durch Bedachen:",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Ein Knochen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "wie ein Gerstenkorn,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Erde",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "vom Auslande,",
+          "he": [
+            10
+          ],
+          "note": "העמים („der Völker“) bezeichnet in der freien deutschen Fassung das Ausland."
+        },
+        {
+          "de": "eine Totenbein-Stätte,",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„Totenbein-Stätte“ gibt die feste Bezeichnung בית הפרס als deutsches Kompositum wieder."
+        },
+        {
+          "de": "ein Glied",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Toten",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "oder ein Glied",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Lebenden,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "die nicht",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "gehörig",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Fleisch",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "versehen sind,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ein Rückgrat",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "oder ein Hirnschädel,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "die unvollständig sind.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Wie viel",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "muss",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "am Rückgrat",
+          "he": [],
+          "displayAt": 28,
+          "note": "„am Rückgrat“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei חסרונן."
+        },
+        {
+          "de": "fehlen",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "Betschammai",
+          "he": [
+            29,
+            30
+          ],
+          "note": "Die Bezeichnung בית שמי ist als ein Name gedruckt."
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Zwei",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Wirbel.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Bet-Hillel",
+          "he": [
+            34,
+            35
+          ],
+          "note": "Die Bezeichnung בית הלל ist als ein Name gedruckt."
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Nur",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            37
+          ],
+          "note": "Die Ausgabe setzt „nur“, während אפילו „selbst“ bedeutet."
+        },
+        {
+          "de": "ein",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Wirbel.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Am Hirnschädel,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "sagen",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Bet",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "-",
+          "he": []
+        },
+        {
+          "de": "Schammai,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "soviel wie die Dicke",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "eines Bohrers.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Bet-Hillel",
+          "he": [
+            46,
+            47
+          ],
+          "note": "Die Bezeichnung בית הילל ist als ein Name gedruckt."
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Soviel als,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "wenn es",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "einem Lebenden",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "weggenommen würde,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "er sterben müsste.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "Von welchem",
+          "he": [
+            54,
+            55
+          ],
+          "note": "באי זה bildet die Frage nach der Art des Bohrers."
+        },
+        {
+          "de": "Bohrer",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "hat man gesprochen?",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "Von dem kleinen",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "der Aerzte;",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            60
+          ],
+          "note": "Das allein stehende „so“ gibt die Zuschreibung דברי („Worte des …“) im Deutschen verkürzt wieder."
+        },
+        {
+          "de": "R.",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "Meïr.",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "Die Weisen",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "Von dem grossen",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "der Tempelhalle.",
+          "he": [
+            66
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5
+          ],
+          "reason": "Das Verb „verunreinigen“ gilt auch im zweiten Glied und wird im Deutschen nicht wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "2:4",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ea956b8f794539262fa26f59448ba53bd7fb8c23abd76b82ef4ed2239571c87a",
+      "germanMainTextSha256": "70c155b819735ca7692885cb20a09b58f4cf102aaa190d9a934d7cd1cf0d503b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Der Grab-Verschluss",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "dessen",
+          "he": [],
+          "displayAt": 1,
+          "note": "„dessen“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei והדופק."
+        },
+        {
+          "de": "Stützen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "durch Berühren",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und Bedachen,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "durch Tragen.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Sie verunreinigen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 12,
+          "note": "„auch“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei במשא."
+        },
+        {
+          "de": "durch Tragen.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Josua",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Graberde",
+          "he": [
+            19,
+            20
+          ],
+          "note": "Die Ausgabe verbindet עפר קברות im Kompositum „Graberde“."
+        },
+        {
+          "de": "darunter",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "verunreinigen sie",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "durch Tragen;",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 26,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei מטמין."
+        },
+        {
+          "de": "verunreinigen sie",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "durch Tragen.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Was",
+          "he": [
+            28,
+            29
+          ],
+          "note": "אי זה ergibt das Fragewort „Was“."
+        },
+        {
+          "de": "versteht man unter",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "den Stützen?",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Diejenigen,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "wodurch",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "der Grab-Verschluss",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "gestützt wird;",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "die Stützen",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "dieser Stützen",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "sind rein.",
+          "he": [
+            39
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6
+          ],
+          "reason": "Das in beiden Gliedern auftretende מטמין wird im Deutschen nur im ersten ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "2:5",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "5e75223331cd69e8b385e76b1072c99c1201a06df57b1f79804f8c2df30f046d",
+      "germanMainTextSha256": "019cecabaa1ad5ae1c49087e293ca307f45fb13df4b6183eef2a64c993ff90c5"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgende",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "sind,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "etwas daran fehlt,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "rein:",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Ein olivengrosses Stück",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "einem Toten,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ein olivengrosses Stück",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Aufgelöstes,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ein Löffel",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "voll",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Verwestes,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ein viertel Log",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Blut,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ein Knochen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "wie ein Gerstenkorn",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und ein Glied",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "einem Lebenden,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "dessen Knochen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "unvollständig ist.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7,
+            9,
+            12,
+            14
+          ],
+          "reason": "Die deutschen Aufzählungsglieder lassen das hebräische ו־ unausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "2:6",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "4af3d6bc910aca079d80c3aa8bd89e2308949e791b5032702f266e00f7f33b5e",
+      "germanMainTextSha256": "c48df1f352f6cb86a0e19ca4be508b7bf0ce6e4982698fc312e29066f4b8ef15"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Rückgrat",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "oder ein Hirnschädel",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "von zwei",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Toten,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ein viertel Log",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "von zwei",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Toten,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ein viertel Kab",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Knochen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "von zwei",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Toten,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ein Glied",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "von zwei",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Toten",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "oder ein Glied",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "von zwei",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "(lebenden)",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Menschen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "für verunreinigend;",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "die Weisen aber",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "erklären sie für rein,",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            13,
+            14
+          ],
+          "reason": "Das erläuternde מן המת („vom Toten“) vor der Zahl wird nicht zusätzlich ausgesprochen."
+        },
+        {
+          "he": [
+            18
+          ],
+          "reason": "Das מן vor החי hat neben dem folgenden „von zwei“ kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "reason": "Die einleitenden ו־ stehen hier im Deutschen nur als Reihung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "2:7",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ed871eda05f97d5c28a5b16ead381934372718e2c0e167a8a74b0c3d16a55c7a",
+      "germanMainTextSha256": "81aee4a698bea7f1d39237edbc8f40ef82cfc923aecec83b38b5fb323b124230"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Einen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "gerstengrossen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Knochen,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "in zwei",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Stückchen",
+          "he": [],
+          "displayAt": 3,
+          "note": "„Stückchen“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei לשנים."
+        },
+        {
+          "de": "zerteilt ist,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "für verunreinigend,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Jochanan,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Sohn",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Nuri’s,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "erklärt ihn für rein.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Es sagte",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Jochanan,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Sohn",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Nuri’s:",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Man hat",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "gesagt:",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "„Gerstengrosse",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Knochen“,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sondern:",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "„ein",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "gerstengrosser",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Knochen“.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Ein viertel Kab",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Knochen,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "welche",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 26,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שנידקדקו."
+        },
+        {
+          "de": "zermalmt sind,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "kein",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "einzelnes",
+          "he": [
+            30,
+            31
+          ],
+          "note": "„einzelnes“ gibt die Distributivfügung אחד ואחד wieder."
+        },
+        {
+          "de": "Stück",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "davon",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "so gross wie ein Gerstenkorn",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 33,
+          "note": "„ist,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei כשעורה."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "für rein;",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "die Weisen aber",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "erklären es für verunreinigend.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Ein Glied",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "einem Lebenden,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "in zwei",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Stücke",
+          "he": [],
+          "displayAt": 43,
+          "note": "„Stücke“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei לשנים."
+        },
+        {
+          "de": "zerteilt ist,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "erklärt es für verunreinigend.",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "Er gesteht",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "zu,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "dasselbe,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "in Hälften",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "abgenommen worden ist,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "rein ist.",
+          "he": [
+            53
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            29
+          ],
+          "reason": "Das zweite בכל wird im Deutschen nicht wiederholt."
+        },
+        {
+          "he": [
+            39
+          ],
+          "reason": "Das ו־ vor אבר ist im deutschen Satzanfang nur als Reihung erkennbar."
+        }
+      ]
+    }
+  }
+]

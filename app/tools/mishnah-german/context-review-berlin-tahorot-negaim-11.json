@@ -1,0 +1,3921 @@
+[
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "11:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "9676b2891c1ec4e277b064e6f948b2c231ceda0cac3148ae164ef8783ff0fcc0",
+      "germanMainTextSha256": "551504bc551668f428ee9455d2e01e2fd672f7329823173d07f8433a91cdd679"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alle",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Kleider",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "durch Aussatzschäden",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ausgenommen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "die von Nichtisraeliten.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Kauft jemand",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Kleider",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "einem Nichtisraeliten,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "werden sie besichtigt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "wie bei einer Anfangs-Besichtigung.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Felle",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "von Wassertieren",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "durch Aussatzschäden",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "mit ihnen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "etwas",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt „etwas“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "von",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "auf dem Lande",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "entstehenden",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "[Tiere]",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe ergänzt „[Tiere]“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verbunden,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "selbst",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe ergänzt „nur“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "einen Faden,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "selbst nur",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „selbst nur“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "eine Schnur,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "etwas,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Unreinheit",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "annimmt,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "so ist es",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe ergänzt „so ist es“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            29
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "11:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "74e41cdce5ea0d8fb021f087a469ad147f66bd0d30dd2e8ffec2ca700aa4f111",
+      "germanMainTextSha256": "6f64f7df1a34a42680f222f115d78a8fbc5ce727df82ce5efcf83f6b87461fca"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Kamel-Wolle",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Kamel-Wolle“ gibt die zusammengehörige Wortfolge „צמר גמלים“ gemeinsam wieder."
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 2,
+          "note": "„und“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "Schaf-Wolle,",
+          "he": [
+            2,
+            3
+          ],
+          "note": "„Schaf-Wolle,“ gibt die zusammengehörige Wortfolge „צמר רחלים“ gemeinsam wieder."
+        },
+        {
+          "de": "die man",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "einander",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„einander“ gibt die zusammengehörige Wortfolge „זה בזה“ gemeinsam wieder."
+        },
+        {
+          "de": "vermischt hat,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "mehr",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Kamel-Wolle",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Kamel-Wolle“ gibt die zusammengehörige Wortfolge „מן הגמלים“ gemeinsam wieder."
+        },
+        {
+          "de": "darin,",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „darin,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "werden sie",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "durch Aussatzschäden",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "mehr",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Schaf-Wolle,",
+          "he": [
+            16,
+            17
+          ],
+          "note": "„Schaf-Wolle,“ gibt die zusammengehörige Wortfolge „מן הרחלים“ gemeinsam wieder."
+        },
+        {
+          "de": "werden sie",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "durch Aussätzschäden",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe ergänzt „wenn“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "von jeder",
+          "he": [
+            20,
+            21
+          ],
+          "note": "„von jeder“ gibt die zusammengehörige Wortfolge „מחצה למחצה“ gemeinsam wieder."
+        },
+        {
+          "de": "die Hälfte,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "werden sie",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "durch Aussatzschäden",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Ebenso",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ist es bei",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „ist es bei“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Flachs",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "und Hanf,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "die man",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "einander",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„einander“ gibt die zusammengehörige Wortfolge „זה בזה“ gemeinsam wieder."
+        },
+        {
+          "de": "vermischt hat.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "11:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "34e7d412d8b63f171802991cec5c86e9ced458bbf3e37ce36558ac88cd0bfe8e",
+      "germanMainTextSha256": "8ef6e480b39597c7a9146448ce9b7d1753bda02f20c249b960eedba183341639"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Farbige",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Felle",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und Kleider",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "durch Aussatzschäden",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Häuser",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "sowohl",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "farbig",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "nichtfarbig",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„nichtfarbig“ gibt die zusammengehörige Wortfolge „שאינן צבועים“ gemeinsam wieder."
+        },
+        {
+          "de": "durch Aussatzschäden",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "das sind",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte von",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Meïr;",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Die Felle",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "wie die Häuser;",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Die",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Natur",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "farbigen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "werden unrein,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "die durch Menschenhand gefärbten werden nicht unrein.",
+          "he": [],
+          "displayAt": 28,
+          "note": "Den Gegenfall der von Menschenhand gefärbten Sachen fügt die Ausgabe als eigenen Satz an. Kaufmann endet mit den durch den Himmel gefärbten."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "11:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "42bd8130ad704c2fe79091046edf1178dc1be8d9218204bbae095359c5c28a5e",
+      "germanMainTextSha256": "5574aff8d5b8ab1de981dca0212f9473a4b2e7ef06c1c8229d240331b0bc5322"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Bei",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Berliner Ausgabe ergänzt „Bei“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "einem Kleid,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "an dem der Aufzug",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "farbig",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und der Einschlag",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "weiss",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 5,
+          "note": "„oder“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "der Einschlag",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "farbig",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und der Aufzug",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "weiss,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "lichtet",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            10
+          ],
+          "note": "Der digitale deutsche Text hat „lichtet es sich nach“; die Wendung bei Kaufmann („folgt“) legt die Lesung „richtet“ nahe."
+        },
+        {
+          "de": "es",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "nach",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "dem",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "[mehr]",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „[mehr]“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sichtbaren.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Die Kleider",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "werden unrein",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "durch",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "stärkstes",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Grün",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und durch",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "stärkstes",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Rot.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "War er",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "grün",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und hat sich",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "in rot",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ausgebreitet,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "rot",
+          "he": [],
+          "displayAt": 22,
+          "note": "Vor dem zweiten Fall nennt die Ausgabe die rote Ausgangsfarbe nochmals. Kaufmann enthält אדמדם nur einmal nach dem ersten ופסה."
+        },
+        {
+          "de": "und hat sich",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "in grün",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ausgebreitet,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Hat er sich verändert",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "und sich ausgebreitet,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "sich verändert",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ausgebreitet,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "gilt es,",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt „gilt es,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "als",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "hätte er sich",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "verändert;",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Er muss",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "wie ein neuer",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "besichtigt werden.",
+          "he": [
+            37
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "11:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6b3abd7a62a8c25d25e0d20504ceb4b875d0f3068bcfd6765ef84993144c6b70",
+      "germanMainTextSha256": "f9c297f2a16f066d68cd72374477ac858f4c111b8fe6cc37c66d35d820a7a53c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ist er",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "in der ersten",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Woche",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Berliner Ausgabe ergänzt „Woche“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "unverändert geblieben,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "wird er gewaschen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "[wieder]",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „[wieder]“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verschlossen.",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„verschlossen.“ gibt die zusammengehörige Wortfolge „ויסג יר“ gemeinsam wieder."
+        },
+        {
+          "de": "Ist er",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "in der zweiten",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "unverändert geblieben,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "wird es verbrannt.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Hat er sich",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "in dieser",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "oder in jener",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ausgebreitet,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "wird es verbrannt.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Ist er",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "gleich anfangs",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "dunkler geworden,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "wird es",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "nach",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Ismael",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "gewaschen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "und verschlossen;",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Man braucht sich",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "mit ihm",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "zu befassen.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Ist er",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "in der ersten",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "dunkler geworden,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "wird er gewaschen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "und verschlossen.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Ist er",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "in der zweiten",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "dunkler geworden,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "reisst man ihn heraus",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "und verbrennt,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "man herausgerissen hat,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "und man muss",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "einen Flicken",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "einsetzen;",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Berliner Ausgabe ergänzt „einsetzen;“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "R.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Nehemia",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Man braucht",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "keinen",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Flicken",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "einzusetzen.",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Berliner Ausgabe ergänzt „einzusetzen.“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "11:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "37fc061f5f23fb2eb6205bb3e9766c50ea6a8edb078a9719aedd192d8c4883e7",
+      "germanMainTextSha256": "41070fb11c5243a6c2ce5982e907d78395ead323b24fce84ef1bb39b66b18b4a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ist wieder",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ein Aussatzschaden",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "auf dem Kleide",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "entstanden,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "der Flicken",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "nicht mit davon betroffen,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "auf dem Flicken",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "wieder entstanden,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "verbrennt man",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "das Kleid.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "dem verschlossenen Kleide",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "einen Flicken",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "in ein reines",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "eingesetzt",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und dann",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt „und dann“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "ist",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "auf dem Kleide",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ein Aussatzschaden",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "entstanden,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "verbrennt man",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "den Flicken,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "auf dem Flicken",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "wieder entstanden,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "verbrennt man",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "erste",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Kleid,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "und der Flicken",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "dient",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "dem",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "zweiten",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Kleide",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "bei dem",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "[Auftreten der]",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt „[Auftreten der]“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Zeichen.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        },
+        {
+          "he": [
+            9
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        },
+        {
+          "he": [
+            19
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        },
+        {
+          "he": [
+            28
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "11:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f1cf8ab4a9508489c4d694928fc20bf47a94d661cb730a6097ae473e439dd024",
+      "germanMainTextSha256": "241ab2abfe6fb8c74b871f795c8138c20bafde9661a7586c426e3db6f24fbfb4"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Bei",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Berliner Ausgabe ergänzt „Bei“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "einem Tuch,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "auf dem",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "farbige",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und weisse",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Felder",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "sind,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "die Ausbreitung",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "von einem",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "zum anderen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Geltung.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Man fragte",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "den R.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Elieser:",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "„Wenn aber",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "nur ein einziges",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "[weisses]",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt „[weisses]“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Feld",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "da ist?“",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Darauf",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe ergänzt „Darauf“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sagte er",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "zu ihnen:",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "„Darüber",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe ergänzt „„Darüber“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "habe",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ich",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "nichts",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "gehört“.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe ergänzt „Da“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sagte",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "zu ihm",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Jehuda,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Sohn",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "des Bethera:",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "„Ich",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "möchte",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt „möchte“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "es",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "erklären“.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Darauf",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Berliner Ausgabe ergänzt „Darauf“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sagte er",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "zu ihm:",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "„Wenn,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "die Worte",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "der Weisen",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "zu bestätigen,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "so tue es“.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Berliner Ausgabe ergänzt „Da“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sagte er",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "zu ihm:",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "„Vielleicht",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "wird er",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Wochen",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "unverändert",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "bleiben,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "und wenn er zwei Wochen unverändert eine Bohnengraupe gross bleibt,",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Druckfassung wiederholt Bedingung und Frist mit einer zusätzlichen Größenangabe für die Bohnengraupe. Bei Kaufmann folgt auf שני שבועות unmittelbar das Urteil."
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "unrein“.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "Darauf",
+          "he": [],
+          "displayAt": 45,
+          "note": "Die Berliner Ausgabe ergänzt „Darauf“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sagte er",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "zu ihm:",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "„Du",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "bist",
+          "he": [],
+          "displayAt": 47,
+          "note": "Die Berliner Ausgabe ergänzt „bist“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "ein",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "grosser",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Weiser,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "denn du hast",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "die Worte",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "der Weisen",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "bestätigt“.",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "Eine",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "sich anschliessende",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "Ausbreitung",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "gilt als solche,",
+          "he": [],
+          "displayAt": 56,
+          "note": "Die Berliner Ausgabe ergänzt „gilt als solche,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "wenn sie",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "noch so gering",
+          "he": [
+            56,
+            57
+          ],
+          "note": "„noch so gering“ gibt die zusammengehörige Wortfolge „כל שהוא“ gemeinsam wieder."
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 57,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "eine entfernt liegende",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "in der Grösse einer Bohnengraupe,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "und ein wieder auftretender",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "in der Grösse einer Bohnengraupe.",
+          "he": [
+            61
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            10
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        },
+        {
+          "he": [
+            51
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "11:8",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3d9e2bf8a025dc6a5eb57225dc95d3421a37beb29fd2d99d03e46da10efb1960",
+      "germanMainTextSha256": "3055a6f6cfbf462db7c24b8db89ee10d6d1738bb18fb9c9e248e46a6ea5859ea"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Der Aufzug",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und der Einschlag",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "sofort",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "durch Aussatzschäden",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            5
+          ],
+          "note": "Die digitale Ausgabe hat „B.“ vor Jehuda. Kaufmann r׳ kürzt den Titel Rabbi ab."
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Der Aufzug,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "wenn er abgekocht ist,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "der Einschlag",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sofort,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und die",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Flachsfäden,",
+          "he": [
+            12,
+            13
+          ],
+          "note": "„Flachsfäden,“ gibt die zusammengehörige Wortfolge „והאונין שלפישתן“ gemeinsam wieder."
+        },
+        {
+          "de": "nachdem sie gebleicht sind.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Wie gross",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "muss",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "das Knäuel",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "sein,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "dass es",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "durch Aussatzschäden",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "unrein wird?",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Dass",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "daraus",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "[ein Gewebe von]",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „[ein Gewebe von]“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "drei",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "[Fingerbreiten]",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „[Fingerbreiten]“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "im Geviert",
+          "he": [
+            25,
+            26
+          ],
+          "note": "„im Geviert“ gibt die zusammengehörige Wortfolge „על שלוש“ gemeinsam wieder."
+        },
+        {
+          "de": "Aufzug",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und Einschlag",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "weben",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "kann,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "selbst",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "wenn es",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Berliner Ausgabe ergänzt „wenn es“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "nur",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "aus",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Aufzug",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "aus",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Einschlag",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "besteht.",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Berliner Ausgabe ergänzt „besteht.“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Besteht es aus",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "gerissenen Fäden,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "wird es",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "durch Aussatzschäden",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Selbst",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "wenn es nur",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die Berliner Ausgabe ergänzt „wenn es nur“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "an einer",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Stelle",
+          "he": [],
+          "displayAt": 45,
+          "note": "Die Berliner Ausgabe ergänzt „Stelle“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "gerissen",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [],
+          "displayAt": 46,
+          "note": "Die Berliner Ausgabe ergänzt „wieder“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "zusammengeknüpft ist,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "wird es",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "durch Aussatzschäden",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            49
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            48
+          ],
+          "reason": "Der Kaufmann-Text enthält hier das unlesbare Zeichen □. Es bleibt ohne deutsche Einzelentsprechung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "11:9",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "265719b02284ff6b2b2d4c2f55808f051e27a0ecfc42ad2c4d36a4ad3c4c6e1b",
+      "germanMainTextSha256": "1b54aca495febdac878a58207d4e8051bc409858b120954cda2be2d64d1f11b4"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn man",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "dem einen Knäuel",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "auf das andere,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "der einen Spule",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "auf die andere,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "dem",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "oberen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Querbalken",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "auf den",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "unteren",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "aufwickelt,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ebenso",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "bei",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt „bei“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Seiten",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "eines Hemdes,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "und es zeigt sich",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ein Aussatzschaden",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "auf einem",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "von ihnen,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "das zweite",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "[Zeigt er sich]",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „[Zeigt er sich]“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "an",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "den",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "eingeschlagenen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Fäden,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "oder an der",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "stehenden",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Kette,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "durch Aussatzschäden",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "sofort",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Die Kettenfäden",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "erst",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die Berliner Ausgabe ergänzt „erst“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Berliner Ausgabe ergänzt „sie“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "dicht aneinander gereiht",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "sind.",
+          "he": [
+            38
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            0
+          ],
+          "reason": "Das unlesbare Zeichen am Anfang des Kaufmann-Abschnitts bleibt ohne deutsche Entsprechung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "11:10",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e43fb57d73a2f498b957e5adc8e5de83760c3323c542de1e6a9346f650e22d66",
+      "germanMainTextSha256": "8c7fa9547007a34d6c8d4796ca522fcfc5fccbd256c22d748e3d3658d603ffd2"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Zeigt er sich",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "an der",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "stehenden",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Kette,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "das Gewebte",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "zeigt er sich",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "an dem Gewebten,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "die",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "stehende",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Kette",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Zeigt er sich",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "am Leintuch,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "verbrennt man",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "die Saumfaden,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "zeigt er sich",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "an den Saumfäden,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "das Leintuch",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Zeigt sich",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "einem Hemd",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ein Aussatzschaden,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "kann man",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "die Borten",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "weiter gebrauchen,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "selbst",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe ergänzt „wenn“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sie",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "aus Purpurwolle",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "sind.",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            26,
+            30
+          ],
+          "reason": "Hier stehen unlesbare Zeichen (□) im Kaufmann-Text."
+        },
+        {
+          "he": [
+            27
+          ],
+          "reason": "Das rückbezügliche שבו („daran“) nach den Borten ist im deutschen Satz implizit."
+        },
+        {
+          "he": [
+            13
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        },
+        {
+          "he": [
+            24
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "11:11",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "671385a21cfda7011b35fdb9b08916be651ff7d53864ea282ebb530f159df99b",
+      "germanMainTextSha256": "20b5ac4d49301cde2ee9d2e4c44d296306e1df70758af1b1ff4cd60f8fbfab8d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alles,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„verunreinigungsfähig“ gibt die zusammengehörige Wortfolge „הראויי ליטמא“ gemeinsam wieder."
+        },
+        {
+          "de": "durch",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Toten-Unreinheit",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Toten-Unreinheit“ gibt die zusammengehörige Wortfolge „טמא מת“ gemeinsam wieder."
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„wenn“ gibt die zusammengehörige Wortfolge „אפעל פי“ gemeinsam wieder."
+        },
+        {
+          "de": "es",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„auch“ gibt die zusammengehörige Wortfolge „אפעל פי“ gemeinsam wieder."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„verunreinigungsfähig“ gibt die zusammengehörige Wortfolge „ראוי ליטמא“ gemeinsam wieder."
+        },
+        {
+          "de": "durch",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Midras",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "kann",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "durch Aussatzschäden",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "unrein werden,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "zum Beispiel:",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "das Segel",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "eines Schiffes,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ein Vorhang,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "das Stirnband",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "eines Kopfnetzes,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Bücher-Umhüllungen,",
+          "he": [
+            19,
+            20
+          ],
+          "note": "„Bücher-Umhüllungen,“ gibt die zusammengehörige Wortfolge „ומטפחת ספרים“ gemeinsam wieder."
+        },
+        {
+          "de": "Gürtel,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Schuh-",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Sandalen-Riemen,",
+          "he": [
+            22,
+            24
+          ],
+          "note": "„Sandalen-Riemen,“ gibt die zusammengehörige Wortfolge „ורצועות וסנדל“ gemeinsam wieder."
+        },
+        {
+          "de": "die",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "eine Bohnengraupe",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "breit",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "sind,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "diese",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "durch Aussatzschäden",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Zeigt sich",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "einem Filz-Mantel",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ein Aussatzschaden,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Elieser,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Sohn",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "des Jakob,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "wenn er sich",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "an dem Gewebten",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "und an den Wollflocken",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "zeigt.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Der Schlauch",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "und die Hirtentasche",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "werden besichtigt,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "wie man sie gewöhnlich zu tragen pflegt,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "und die Ausbreitung",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "bei ihnen",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die Berliner Ausgabe ergänzt „bei ihnen“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "[auch]",
+          "he": [],
+          "displayAt": 50,
+          "note": "„[auch]“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "von ihrer Innenseite",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "nach ihrer Rückseite",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "und von ihrer Rückseite",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "nach ihrer Innenseite.",
+          "he": [
+            54
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            26
+          ],
+          "reason": "בהם („an ihnen“) ist durch die deutsche Relativkonstruktion aufgenommen."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "הרי wird vor dem Demonstrativ „diese“ nicht gesondert ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "hoffmann",
+    "ref": "11:12",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6298fb29dc076c25f7222858ac80b2f0452b7d1543b556de9e7a34e78f6625d4",
+      "germanMainTextSha256": "f639fafa94619709ff324b927248ae7f2dfb9f9c6493f3e9458ef7de15c28375"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "d108421ce794a68446ca331ed1b7e29e4243e171a37b2a50dc7489b47b9f56a6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ist",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "verschlossenes",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Kleid",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "unter andere",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "geraten,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "sie alle",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "hat man es zerschnitten",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Charpie",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "daraus gemacht,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und es ist erlaubt,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "es zu benützen.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "ein für entschieden unrein erklärtes",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "hat man es zerschnitten",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Charpie",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "daraus gemacht,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe setzt für den hebräischen Nominalsatz eine Kopula."
+        },
+        {
+          "de": "unrein",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "und es ist verboten,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "es zu benutzen.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12,
+            16
+          ],
+          "reason": "An beiden Stellen weist die Transkription ein unlesbares Zeichen (□) aus."
+        },
+        {
+          "he": [
+            14,
+            15,
+            17
+          ],
+          "reason": "Im deutschen Haupttext fehlt beim verurteilten Kleid der einschränkende Satz „wenn es unter andere gemischt wurde“ und das ausdrücklich auf alle bezogene Urteil. Der Wortlaut springt direkt zu „unrein“."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,2135 @@
+[
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "9:1",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "07ca6d3ff938c29d322a6756d521a3726d13903fedb56993f570af931ed74ad1",
+      "germanMainTextSha256": "5022e065bba38fc2c842066e257e430955c56b09b4db7ec41bd4a75319d3297e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgende Dinge",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "gelten",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "am Menschen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "als trennend:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Wollfäden",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Das deutsche „Wollfäden“ gibt den Ausdruck חוטי צמר gemeinsam wieder."
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „und“ im deutschen Satz zu חוטי."
+        },
+        {
+          "de": "Flachsfäden",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Das deutsche „Flachsfäden“ gibt den Ausdruck חוטי פשתן gemeinsam wieder."
+        },
+        {
+          "de": "und Bänder",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "auf dem Kopfe",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "der Mädchen;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „:“ im deutschen Satz zu אומ'."
+        },
+        {
+          "de": "Die aus Wolle",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und aus Haar",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "trennen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "das Wasser",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "durch sie",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "durchdringt.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "9:2",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "205b5244e413e5b433969836d77f736d36789b651880145a9eacd2b074c769c9",
+      "germanMainTextSha256": "e4d55baf041c1a9f17589284566c0f9960e276ae956eb9b51a546d6927d30c57"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Haarwulste",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "auf dem Herzen,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "am Bart,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und an der",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Scham",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "bei einer Frau,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Augenschmalz",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "außerhalb",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "des Auges,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Schorf",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "außerhalb",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "der Wundöffnung",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und das Wundpiaster,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "vertrockneter",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Saft,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Schmutzkrusten",
+          "he": [
+            16,
+            17
+          ],
+          "note": "Das deutsche „Schmutzkrusten“ gibt den Ausdruck וגלדי צואה gemeinsam wieder."
+        },
+        {
+          "de": "auf dem",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Körper,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            21
+          ],
+          "note": "Kaufmann hat שעל („auf“ dem Nagel), Berlin setzt den Teig darunter."
+        },
+        {
+          "de": "einem Nagel",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "klebender",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „klebender“ im deutschen Satz zu שעל."
+        },
+        {
+          "de": "Teig,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Schweißkügelchen,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "schlammiger",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Lehm,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Töpferlehm",
+          "he": [
+            26,
+            27
+          ],
+          "note": "Das deutsche „Töpferlehm“ gibt den Ausdruck וטיט היוצרין gemeinsam wieder."
+        },
+        {
+          "de": "und",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Schmutzspritzer.",
+          "he": [
+            28,
+            29
+          ],
+          "note": "Das deutsche „Schmutzspritzer.“ gibt den Ausdruck וגץ יווני gemeinsam wieder."
+        },
+        {
+          "de": "Was",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "schlammiger",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Lehm",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "?",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Berliner Ausgabe ergänzt „?“ im deutschen Satz zu איזה."
+        },
+        {
+          "de": "Damit ist",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "der Schlamm",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "in den Gruben",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "gemeint,",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Berliner Ausgabe ergänzt „gemeint,“ im deutschen Satz zu זה."
+        },
+        {
+          "de": "wie es heißt:",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "„Er zog mich",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "aus der Grube",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "des Verderbens",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "heraus,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "aus dem",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "schlammigen",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Lehm“.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Töpferlehm",
+          "he": [
+            47,
+            48
+          ],
+          "note": "Das deutsche „Töpferlehm“ gibt den Ausdruck טיט היוצרין gemeinsam wieder."
+        },
+        {
+          "de": "ist, was der Ausdruck besagt",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": ";",
+          "he": [],
+          "displayAt": 49,
+          "note": "Die Berliner Ausgabe ergänzt „;“ im deutschen Satz zu כשמועו."
+        },
+        {
+          "de": "R.",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die Berliner Ausgabe ergänzt „sagt“ im deutschen Satz zu מטהר."
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die Berliner Ausgabe ergänzt „:“ im deutschen Satz zu מטהר."
+        },
+        {
+          "de": "Wenn es Töpferlehm ist,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ist er rein,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "wenn es Kittlehm ist,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "bleibt er unrein.",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "Schmutzspritzer,",
+          "he": [
+            56,
+            57
+          ],
+          "note": "Das deutsche „Schmutzspritzer,“ gibt den Ausdruck גץ יווני gemeinsam wieder."
+        },
+        {
+          "de": "das sind solche,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "die auf den",
+          "he": [],
+          "displayAt": 60,
+          "note": "Die Berliner Ausgabe ergänzt „die auf den“ im deutschen Satz zu הדרכין."
+        },
+        {
+          "de": "Straßen",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "(hart getreten)",
+          "he": [],
+          "displayAt": 59,
+          "note": "Die Berliner Ausgabe ergänzt „(hart getreten)“ im deutschen Satz zu יתדות."
+        },
+        {
+          "de": "wie Pfähle",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "empfunden werden.",
+          "he": [],
+          "displayAt": 59,
+          "note": "Die Berliner Ausgabe ergänzt „empfunden werden.“ im deutschen Satz zu יתדות."
+        },
+        {
+          "de": "In diesen Schlammarten",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "darf man",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "untertauchen,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "und man",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "darf mit ihnen",
+          "he": [],
+          "displayAt": 66,
+          "note": "Die Berliner Ausgabe ergänzt „darf mit ihnen“ im deutschen Satz zu אותן."
+        },
+        {
+          "de": "Behaftetes",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "untertauchen,",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "allen",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "anderen",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "Schlammarten",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "Behaftetes",
+          "he": [],
+          "displayAt": 71,
+          "note": "Die Berliner Ausgabe ergänzt „Behaftetes“ im deutschen Satz zu בו."
+        },
+        {
+          "de": "darf man untertauchen,",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "wenn es",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "feucht ist.",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "Mit Staub",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "auf den",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "Füßen",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "soll man",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "untertauchen.",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "Einen Kessel",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "darf man",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "mit daran haftenden Kohleresten",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "untertauchen,",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "sondern",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "muss",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "diese vorher",
+          "he": [],
+          "displayAt": 86,
+          "note": "Die Berliner Ausgabe ergänzt „diese vorher“ im deutschen Satz zu שיפשף."
+        },
+        {
+          "de": "abreiben.",
+          "he": [
+            86
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            13
+          ],
+          "reason": "שעליה („das darauf liegt“) bei dem Pflaster ist im Deutschen nicht eigens ausgedrückt."
+        },
+        {
+          "he": [
+            43,
+            44,
+            45,
+            46
+          ],
+          "reason": "Das hebräische Zitat setzt mit „und stellte meine Füße auf Fels“ fort. Die Berliner Fassung endet nach dem schlammigen Lehm."
+        },
+        {
+          "he": [
+            81
+          ],
+          "reason": "Der Objektanzeiger את hat kein eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "9:3",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "2afdd4d907e8a99042f54f668b8528c0d5812cd4ee84e1f9f93efbcbee32aef1",
+      "germanMainTextSha256": "a21f570e0a297a3bb058aa132e3188b195122a340e8863bb366920c7ab0687e0"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgende Dinge",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "gelten",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "als trennend",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Berliner Ausgabe ergänzt „:“ im deutschen Satz zu חוצצין."
+        },
+        {
+          "de": "Haarwulste",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "auf dem Kopf,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "unter dem",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Arm,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und auf der",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Scham",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "bei einem Manne;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            11
+          ],
+          "note": "Kaufmann nennt אלעזר (Eleasar), die Berliner Ausgabe Elieser."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „:“ im deutschen Satz zu אומ'."
+        },
+        {
+          "de": "Zwischen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Mann",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Frau",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ist kein Unterschied,",
+          "he": [
+            13,
+            15
+          ],
+          "note": "Das deutsche „ist kein Unterschied,“ gibt den Ausdruck אחד ואחד gemeinsam wieder."
+        },
+        {
+          "de": "alles,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "man als störend empfindet,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "trennt,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "man",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „man“ im deutschen Satz zu ושאינו."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "als störend empfindet,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "trennt",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "nicht.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "9:4",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "8ddf6237a0c1d07270c280b815e391667b75989e3b47b38d3cda6d03b23e648d",
+      "germanMainTextSha256": "81eca0fc7a4513d1992894cecedb3766710b736153a1f2ac2ba3bac88972abe4"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Augenschmalz",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "im Auge,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Schorf",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "auf der",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Wundöffnung,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "feuchter",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Saft,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "feuchter",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „feuchter“ im deutschen Satz zu ולכלוכי."
+        },
+        {
+          "de": "Schmutz",
+          "he": [
+            7,
+            8
+          ],
+          "note": "Das deutsche „Schmutz“ gibt den Ausdruck ולכלוכי צואה gemeinsam wieder."
+        },
+        {
+          "de": "auf dem",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Körper,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Schmutz",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "unter dem",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Nagel,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "lose hängender",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Nagel.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Durch",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „Durch“ im deutschen Satz zu כשות."
+        },
+        {
+          "de": "die Härchen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "auf einem Kinde",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "das Kind",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt „das Kind“ im deutschen Satz zu מיטמא."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und es",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "überträgt",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "durch sie",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „durch sie“ im deutschen Satz zu מטמא."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "auf anderes.",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „auf anderes.“ im deutschen Satz zu מטמא."
+        },
+        {
+          "de": "Durch",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe ergänzt „Durch“ im deutschen Satz zu קרום."
+        },
+        {
+          "de": "die Haut",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "auf einer",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Wunde",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "wird man unrein",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "und überträgt die Unreinheit",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "auf anderes.",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „auf anderes.“ im deutschen Satz zu ומטמא."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "9:5",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "01afaef88e8ade209aaf8202c84bb33bbbd69c3adc420e802ada748cb76ef4ad",
+      "germanMainTextSha256": "657bae17fbf6d541107074a98bbe114682e92c602ca7df8b2f03c9edf34fd56a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Folgendes",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "bei Gegenständen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "als trennend",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Berliner Ausgabe ergänzt „:“ im deutschen Satz zu חוצצין."
+        },
+        {
+          "de": "Pech",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und Myrrhe",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Glasgefäßen,",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Das deutsche „Glasgefäßen,“ gibt den Ausdruck בכלי זכוכית gemeinsam wieder."
+        },
+        {
+          "de": "sei es",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "auf der Innenseite",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sei es",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "auf der Außenseite.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Auf einem",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Tisch,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "auf einer",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Platte,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "auf einer",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Liegebank",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "gelten sie als trennend,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "wenn diese",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            17
+          ],
+          "note": "Kaufmann reiht die Gegenstände mit ועל („und auf …“) an. Die deutsche Fassung deutet sie als Bedingung zum Zustand der vorher genannten Möbel."
+        },
+        {
+          "de": "rein",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "sind,",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „sind,“ im deutschen Satz zu הנקיום."
+        },
+        {
+          "de": "wenn sie",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            20
+          ],
+          "note": "Kaufmann reiht die Gegenstände mit ועל („und auf …“) an. Die deutsche Fassung deutet sie als Bedingung zum Zustand der vorher genannten Möbel."
+        },
+        {
+          "de": "beschmutzt",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sind,",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „sind,“ im deutschen Satz zu הבלוסים."
+        },
+        {
+          "de": "gelten sie",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "als trennend.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Auf",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Bettstellen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "besseren",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Berliner Ausgabe ergänzt „besseren“ im deutschen Satz zu הבית."
+        },
+        {
+          "de": "Hausstandes",
+          "he": [
+            26,
+            27
+          ],
+          "note": "Das deutsche „Hausstandes“ gibt den Ausdruck בעל הבית gemeinsam wieder."
+        },
+        {
+          "de": "gilt es als trennend,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "auf denen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "eines Armen",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "gilt es",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "als trennend.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Auf dem",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Sattel",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "eines Privatmannes",
+          "he": [
+            35,
+            36
+          ],
+          "note": "Das deutsche „eines Privatmannes“ gibt den Ausdruck בעל הבית gemeinsam wieder."
+        },
+        {
+          "de": "gilt es als trennend,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "auf dem",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "von Schläuche-Beförderern",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "gilt es",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "als trennend.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Auf einer",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Satteldecke",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "gilt es als trennend;",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            45
+          ],
+          "note": "Kaufmann hat רבן („Rabban“); die Berliner Fassung kürzt den Titel mit „R.“ ab."
+        },
+        {
+          "de": "Simon,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "Sohn",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "des Gamliel,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "der Fleck",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die Berliner Ausgabe ergänzt „der Fleck“ im deutschen Satz zu עד."
+        },
+        {
+          "de": "so groß wie ein",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "italischer",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "Issar",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 51,
+          "note": "Die Berliner Ausgabe ergänzt „ist,“ im deutschen Satz zu כאסר."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "9:6",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "501ba856fd03cbb8f57ae5f67eedd75c68bcfc366484488e3aaa7f2f7eb0bfc8",
+      "germanMainTextSha256": "272eb68ada9a97fb82ab6355bd37cd7747028611fbd81f30a5da92b3f7f909de"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Auf",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Kleidern",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "gilt er",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "als trennend,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "wenn er nur",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Berliner Ausgabe ergänzt „wenn er nur“ im deutschen Satz zu מצד."
+        },
+        {
+          "de": "auf",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Seite",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Berliner Ausgabe ergänzt „ist,“ im deutschen Satz zu מצד."
+        },
+        {
+          "de": "wenn er auf",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „wenn er auf“ im deutschen Satz zu משני."
+        },
+        {
+          "de": "beiden",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Seiten",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „ist,“ im deutschen Satz zu צדדין."
+        },
+        {
+          "de": "gilt er als trennend",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": ";",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „;“ im deutschen Satz zu חוצץ."
+        },
+        {
+          "de": "R.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "im Namen des",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Ismael",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt „:“ im deutschen Satz zu ישמעא'."
+        },
+        {
+          "de": "Auch",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "wenn er nur",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „wenn er nur“ im deutschen Satz zu מצד."
+        },
+        {
+          "de": "auf",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Seite",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu מצד."
+        },
+        {
+          "de": ";",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „;“ im deutschen Satz zu מצד."
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Auf denen von Torabeflissenen,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "auch wenn er nur",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe ergänzt „auch wenn er nur“ im deutschen Satz zu מצד."
+        },
+        {
+          "de": "auf",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Seite",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe ergänzt „ist,“ im deutschen Satz zu מצד."
+        },
+        {
+          "de": "auf denen von Toraleeren,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "nur wenn er auf",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe ergänzt „nur wenn er auf“ im deutschen Satz zu משני."
+        },
+        {
+          "de": "beiden",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Seiten",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ist.",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „ist.“ im deutschen Satz zu צדדין."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "hoffmann",
+    "ref": "9:7",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "77ec7d3c654bf7179947e5915c2c6a35749f1d78d49be773b89acbb008912588",
+      "germanMainTextSha256": "32fd7eefe155f3c38acc9c1a651120d56ee6816a614872a805f6001a98e10ec2"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "df06fd8faeb5656a2e4b9e08fc62c2fe53c14076f5d9e72b4370b14f8f0d2abd",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Auf dem Schurz",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "von mit Pech Arbeitenden,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "von Töpfern,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und von",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Baumbeschneidern",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Das deutsche „Baumbeschneidern“ gibt den Ausdruck ושלמפסלי אילנות gemeinsam wieder."
+        },
+        {
+          "de": "gelten sie",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "als trennend;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Desgleichen",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Das deutsche „Desgleichen“ gibt den Ausdruck כיוצא בהן gemeinsam wieder."
+        },
+        {
+          "de": "auch",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt „nicht“ im deutschen Satz zu אף."
+        },
+        {
+          "de": "auf dem von Feigentrocknern.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Dies",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "gilt als Grundsatz:",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Alles,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "störend empfunden wird,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "gilt als trennend,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "als störend empfunden wird,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "gilt",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "als trennend.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

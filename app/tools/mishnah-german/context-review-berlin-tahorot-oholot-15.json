@@ -1,0 +1,3189 @@
+[
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "15:1",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e9324721e0a0fe51f52f48fc7d2f03ecaddd7b76a15332f3847ca23353fbd36d",
+      "germanMainTextSha256": "900d3032630157da86cc1db2b156ebfc8803221bf651811193a82e4bdd50bc0f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "dicker",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Mantel",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und ein",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "dicker",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Block",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "bringen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "keine",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Unreinheit,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "es sei denn,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "dass sie",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "eine Handbreite",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "hoch",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "über",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "der Erde",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "liegen.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Übereinander",
+          "he": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "note": "זו על גבי זו ist zum deutschen „Übereinander“ zusammengefasst."
+        },
+        {
+          "de": "liegende",
+          "he": [],
+          "displayAt": 15,
+          "note": "„liegende“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei קפילין."
+        },
+        {
+          "de": "Teile eines Kleides",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "bringen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "keine",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Unreinheit,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "es sei denn,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "der oberste Teil",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "eine Handbreite",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "hoch",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "über",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "der Erde",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "liegt.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Übereinander gelegte",
+          "he": [],
+          "displayAt": 32,
+          "note": "Das Aufeinanderliegen der Platten wird aus dem vorigen Beispiel erläutert."
+        },
+        {
+          "de": "Holzplatten",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "bringen",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "keine",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Unreinheit,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "es sei denn,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "die oberste",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "eine Handbreite",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "über",
+          "he": [
+            40,
+            41
+          ],
+          "note": "„über“ bezeichnet den Höhenunterschied gegenüber מן."
+        },
+        {
+          "de": "der Erde",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "liegt.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Bei",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Marmorplatten",
+          "he": [
+            47
+          ],
+          "note": "Das deutsche Kompositum bezeichnet die Platten mit dem Material des Ausdrucks שלשיש."
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 45,
+          "note": "„aber“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei אם."
+        },
+        {
+          "de": "dringt",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "aufwärts",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "abwärts.",
+          "he": [
+            52
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6,
+            22,
+            35
+          ],
+          "reason": "Die Akkusativmarker haben kein selbständiges deutsches Wort."
+        },
+        {
+          "he": [
+            13,
+            30,
+            43
+          ],
+          "reason": "Das ausdrückliche Öffnungsmaß פותח bleibt bei der Handbreite impliziert."
+        },
+        {
+          "he": [
+            46
+          ],
+          "reason": "Das Hilfsverb היו wird im Präpositionalausdruck „Bei Marmorplatten“ nicht eigens ausgedrückt."
+        },
+        {
+          "he": [
+            51
+          ],
+          "reason": "Das Durchdringungsverb wird nur einmal übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "15:2",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "891f430777fcd8e2c3532e8102b79c441bc1579a108ea5dece99918eabb786d6",
+      "germanMainTextSha256": "efa73185fd4a369441fffa74ffab4e7b89d01842c73cc709195d334e3799e64b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Holzplatten",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Holzplatten“ gibt טבליות שלעץ in einem Kompositum wieder."
+        },
+        {
+          "de": "mit ihren Eckspitzen",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "einander",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Die gegenseitige Berührung זו בזו entspricht „einander“."
+        },
+        {
+          "de": "berühren",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "eine Handbreite",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "hoch",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "über",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "der Erde",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "liegen,",
+          "he": [],
+          "displayAt": 8,
+          "note": "„liegen,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei גבוהות."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 19,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמא."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "wenn sich",
+          "he": [],
+          "displayAt": 13,
+          "note": "„wenn sich“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טומאה."
+        },
+        {
+          "de": "eine Unreinheit",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "derselben",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "befindet,",
+          "he": [],
+          "displayAt": 14,
+          "note": "„befindet,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei תחת."
+        },
+        {
+          "de": "derjenige, der",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "die zweite Platte",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "siebentägig",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Die Geräte",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "der ersten",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "sind unrein,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "die",
+          "he": [],
+          "displayAt": 26,
+          "note": "„die“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ושתחת."
+        },
+        {
+          "de": "unter",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "der zweiten",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "sind rein.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Ein Tisch",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "bringt",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "keine",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Unreinheit,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "es sei denn,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "darin",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ein Viereck",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Handbreiten-Weite",
+          "he": [
+            38,
+            39
+          ],
+          "note": "„Handbreiten-Weite“ fasst פותח טפח zusammen."
+        },
+        {
+          "de": "enthalten ist13.",
+          "he": [
+            35
+          ],
+          "note": "Der deutsche Haupttext hat eine angehängte Ziffer in „ist13.“."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            11
+          ],
+          "reason": "Die Öffnungsweite פותח ist in der Höhenangabe nicht eigens übersetzt."
+        },
+        {
+          "he": [
+            20
+          ],
+          "reason": "Das Abstraktum טומאת ist neben „unrein“ nicht noch einmal substantivisch wiedergegeben."
+        },
+        {
+          "he": [
+            32
+          ],
+          "reason": "Der Akkusativmarker wird durch den deutschen Kasus ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "15:3",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "97ddfcd5aed08af08ee471beb9c69af022e5d52aeb2167157e5c8a57acba23d2",
+      "germanMainTextSha256": "af4a885a59e3f7c0e71e21a1456c631e3ea4e4ba88f591d5d5cf9cfb36374572"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Fässer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "im Freien",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ihrem Boden",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "stehen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "umgelegt sind",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "einander",
+          "he": [
+            12,
+            13
+          ],
+          "note": "זו בזו bezeichnet die wechselseitige Beziehung."
+        },
+        {
+          "de": "in",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Handbreiten-Weite",
+          "he": [
+            14,
+            15
+          ],
+          "note": "„Handbreiten-Weite“ fasst פותח טפח zusammen."
+        },
+        {
+          "de": "berühren,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 21,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בוקעת."
+        },
+        {
+          "de": "dringt",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "befindliche",
+          "he": [],
+          "displayAt": 17,
+          "note": "„befindliche“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei תחת."
+        },
+        {
+          "de": "Unreinheit",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "senkrecht",
+          "he": [],
+          "displayAt": 22,
+          "note": "„senkrecht“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ועולה."
+        },
+        {
+          "de": "aufwärts",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "abwärts.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Wobei",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "dies",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "gesagt",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "Bei reinen",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "(Fässern);",
+          "he": [],
+          "displayAt": 28,
+          "note": "„(Fässern);“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בטהורות."
+        },
+        {
+          "de": "sind sie",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "stehen sie",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "eine Handbreite",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "hoch",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "über",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "der Erde,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 45,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמא."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [],
+          "displayAt": 39,
+          "note": "„sich“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טומאה."
+        },
+        {
+          "de": "eine Unreinheit",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "derselben",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "befindet,",
+          "he": [],
+          "displayAt": 40,
+          "note": "„befindet,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei תחת."
+        },
+        {
+          "de": "der Raum",
+          "he": [],
+          "displayAt": 43,
+          "note": "„der Raum“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei תחת."
+        },
+        {
+          "de": "unter",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "allen",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            45
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7,
+            8
+          ],
+          "reason": "„auf ihren Seiten“ wird in der Ausgabe durch das allgemeine „umgelegt“ mitverstanden."
+        },
+        {
+          "he": [
+            19
+          ],
+          "reason": "Die partitive Bestimmung מהן ist bei „unter einem“ implizit."
+        },
+        {
+          "he": [
+            20
+          ],
+          "reason": "Das Subjekt טומאה ist im Deutschen nicht wiederholt."
+        },
+        {
+          "he": [
+            23
+          ],
+          "reason": "Das zweite Verb des Durchdringens ist im Deutschen nicht wiederholt."
+        },
+        {
+          "he": [
+            37
+          ],
+          "reason": "Das Öffnungsmaß פותח wird bei der deutschen Höhe nicht eigens genannt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "15:4",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "2d579f9d889cdf993f24e89177b70c59b99b727bf213722174b98fedadfa0311",
+      "germanMainTextSha256": "9b3e451aa3a44d8c0c4feedc5eebbccfc6c576a23228c064b77bab0d5fa55e5e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn man",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ein Haus,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "mit Brettern",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Teppichen,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "den Seiten",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "den Balken",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "abgeteilt hat,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 14,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טהורין."
+        },
+        {
+          "de": "sind,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 10,
+          "note": "„wenn“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טומאה."
+        },
+        {
+          "de": "eine Unreinheit",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "im Hause",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "sich befindet,",
+          "he": [],
+          "displayAt": 11,
+          "note": "„sich befindet,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בבית."
+        },
+        {
+          "de": "die Geräte",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "in dem Abteil",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "rein;",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 15,
+          "note": "„ist“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טומאה."
+        },
+        {
+          "de": "eine Unreinheit",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "im Abteil,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 20,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמאין."
+        },
+        {
+          "de": "sind",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Geräte",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "im Hause",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "die Geräte",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "im Abteil",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sind,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "dort",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ein Raum",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "von einer Handbreiten-Weite",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "vorhanden ist,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "15:5",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "962a18055cb92db6b428177c0ad55067ebd20a838085cdc5ad460ca5b9fa53b2",
+      "germanMainTextSha256": "ef92cfa70c8ed7d6b97ab44931c0402c7657b745581e11712bb04d96e91b72d9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Teilt man es",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "vom Fussboden",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ab,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 6,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמאין."
+        },
+        {
+          "de": "sind,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "wenn sich",
+          "he": [],
+          "displayAt": 2,
+          "note": "„wenn sich“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טומאה."
+        },
+        {
+          "de": "eine Unreinheit",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "im Abteil",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "befindet,",
+          "he": [],
+          "displayAt": 3,
+          "note": "„befindet,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בחצץ."
+        },
+        {
+          "de": "die Geräte",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "im Hause",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [],
+          "displayAt": 7,
+          "note": "„Ist“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טומאה."
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "im Hause,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 18,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טהורין."
+        },
+        {
+          "de": "sind",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "die Geräte",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "im Abteil,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "an ihrer Stelle",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ein Raum",
+          "he": [],
+          "displayAt": 14,
+          "note": "„ein Raum“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טפח."
+        },
+        {
+          "de": "von einer Kubik-Handbreite",
+          "he": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "note": "Die hebräischen Maßangaben werden im deutschen Kubikmaß zusammengefasst."
+        },
+        {
+          "de": "vorhanden ist,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "rein;",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "denn der Fussboden",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "des Hauses",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "zum Abgrunde",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "hinab",
+          "he": [],
+          "displayAt": 26,
+          "note": "„hinab“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei התהום."
+        },
+        {
+          "de": "dem Hause gleich geachtet.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "15:6",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "c4a35bb9c4c355990e3c2afd49ed3d58b2db381345abb45fc6540818f8169c39",
+      "germanMainTextSha256": "7dc76f4820563238b6af23956e6a1f5fdd752725ed387a5ffa419ebc50e80c95"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ein Haus",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "mit Stroh",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "gefüllt",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "zwischen diesem",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "dem oberen Gebälke",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ein Raum",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "von einer Handbreite",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 16,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמאין."
+        },
+        {
+          "de": "sind,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 10,
+          "note": "„wenn“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טומאה."
+        },
+        {
+          "de": "inwendig",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "eine Unreinheit",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sich befindet,",
+          "he": [],
+          "displayAt": 11,
+          "note": "„sich befindet,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בפנים."
+        },
+        {
+          "de": "die",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "dem Ausgange",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Das hebräische Wort für den Ausgang ist in der Transkription auf zwei Indizes verteilt."
+        },
+        {
+          "de": "gegenüber",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "befindlichen",
+          "he": [],
+          "displayAt": 13,
+          "note": "„befindlichen“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שכנגד."
+        },
+        {
+          "de": "Geräte",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 17,
+          "note": "„ist“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טומאה."
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "draussen,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 28,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טהורין."
+        },
+        {
+          "de": "sind",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "die Geräte",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "inwendig,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "falls",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "an ihrer Stelle",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ein Raum",
+          "he": [],
+          "displayAt": 24,
+          "note": "„ein Raum“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טפח."
+        },
+        {
+          "de": "von einer Kubik-Handbreite",
+          "he": [
+            24,
+            25,
+            26,
+            27
+          ],
+          "note": "Das deutsche Kubikmaß gibt Grundmaß und Höhe gemeinsam wieder."
+        },
+        {
+          "de": "vorhanden ist,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "falls",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "zwischen",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "dem Stroh",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "und dem obern Gebälke",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ein Raum",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "von einer Handbreite,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 43,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמאין."
+        },
+        {
+          "de": "sind sie",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "in jedem Falle",
+          "he": [
+            39,
+            40,
+            41,
+            42
+          ],
+          "note": "בין כך ובין כך entspricht „in jedem Falle“."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            43
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "15:7",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6094dcf28cec38d64556e569814a7795a12ba2f4b3737d3b5e7e6f08856a4b8e",
+      "germanMainTextSha256": "1a29b4d5893f41fd717d719c74b113761dcd12cecf44ba43e551981a4c60f787"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "In",
+          "he": [],
+          "displayAt": 0,
+          "note": "„In“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בית."
+        },
+        {
+          "de": "einem Hause,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "das man",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "mit Erde",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "mit Steinchen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "angefüllt hat,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "die man für immer dort belassen will,",
+          "he": [
+            5
+          ],
+          "note": "„für immer dort belassen“ erklärt das rechtliche Aufheben der Selbständigkeit mit ביטלו."
+        },
+        {
+          "de": "ebenso",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "in einem Haufen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "von Getreide",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "in einem Haufen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "von Sternchen,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            11
+          ],
+          "note": "Die Ausgabe schreibt „Sternchen“. שלצרורות bedeutet „von Steinchen“."
+        },
+        {
+          "de": "selbst",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "wie der Steinhäufen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "über ’Achan,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "dringt",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "die Unreinheit,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "selbst",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 16,
+          "note": "„wenn“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טומאה."
+        },
+        {
+          "de": "sie",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "an der Seite",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "der Geräte",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "sich befindet,",
+          "he": [],
+          "displayAt": 17,
+          "note": "„sich befindet,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בצד."
+        },
+        {
+          "de": "nur senkrecht",
+          "he": [],
+          "displayAt": 21,
+          "note": "„nur senkrecht“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ועולה."
+        },
+        {
+          "de": "aufwärts",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "abwärts.",
+          "he": [
+            23
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            22
+          ],
+          "reason": "Das zweite Verb des Durchdringens ist im Deutschen nicht wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "15:8",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "45d3610a582bbd87646932e85439354c99716a3667a3343e42ca141776757b42",
+      "germanMainTextSha256": "2ccbe4f076e40882528029e9b602a04422355cc2087ec6279d40116bf4351b70"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Vorhofe",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "von Grabhöhlen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "steht,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist rein,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "derselbe",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "vier",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Ellen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "im Quadrat",
+          "he": [],
+          "displayAt": 9,
+          "note": "„im Quadrat“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei אמות."
+        },
+        {
+          "de": "misst;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "so nach",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Bet-Schammai.",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Zusammengeschriebener Schulname."
+        },
+        {
+          "de": "Bet-Hillel",
+          "he": [
+            13,
+            14
+          ],
+          "note": "Zusammengeschriebener Schulname."
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Vier",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Handbreiten",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "im Quadrat.",
+          "he": [],
+          "displayAt": 17,
+          "note": "„im Quadrat.“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טפחים."
+        },
+        {
+          "de": "Wenn man",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "einen Balken",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "als Verschluss",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "für ein Grab",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "anbringt,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "er mag",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "aufrecht stehen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "der Seite",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "liegen,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 29,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמא."
+        },
+        {
+          "de": "ist",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            28,
+            30
+          ],
+          "note": "אין … אלא ist mit „nur“ übersetzt."
+        },
+        {
+          "de": "der",
+          "he": [],
+          "displayAt": 31,
+          "note": "„der“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei כנגד."
+        },
+        {
+          "de": "vor",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "dem Eingang",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "befindliche Teil desselben",
+          "he": [],
+          "displayAt": 31,
+          "note": "„befindliche Teil desselben“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei כנגד."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "dessen Spitze",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "zum",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Grab-Verschluss",
+          "he": [
+            35,
+            36
+          ],
+          "note": "„Grab-Verschluss“ verbindet גולל und לקבר in einem Wort."
+        },
+        {
+          "de": "gemacht,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 38,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמא."
+        },
+        {
+          "de": "ist er",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            37,
+            39
+          ],
+          "note": "אין … אלא ist mit „nur“ übersetzt."
+        },
+        {
+          "de": "bis",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "vier",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Handbreiten",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "(das übrige)",
+          "he": [],
+          "displayAt": 46,
+          "note": "„(das übrige)“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei לגור."
+        },
+        {
+          "de": "wegzuschneiden",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "beabsichtigt.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Das Ganze",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "gilt als",
+          "he": [],
+          "displayAt": 51,
+          "note": "„gilt als“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei חיבור."
+        },
+        {
+          "de": "eine Verbindung.",
+          "he": [
+            51
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "15:9",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "15ac4ade562b2a8c09030cbe504deab6f46fcc55e87237bcac96d2766a84ac39",
+      "germanMainTextSha256": "9642748cf51ec6735d6834645ff36c4c4662799f7e591edef2cbdd749292820f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn man",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ein Fass",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "voll",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "reiner",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Getränke,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "mit einem",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "fest anschliessenden",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Deckel",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "versehen ist,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "zu einem",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Grab-Verschlusse",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Grab-Verschlusse“ verbindet גולל und לקבר."
+        },
+        {
+          "de": "gemacht hat,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 13,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמא."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "wer",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "siebentägig",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "das Fass aber",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "und die Getränke",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "sind rein.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Wenn man",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ein Tier",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "zu einem",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Grab-Verschlusse",
+          "he": [
+            21,
+            22
+          ],
+          "note": "„Grab-Verschlusse“ verbindet גולל und לקבר."
+        },
+        {
+          "de": "gemacht hat,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 25,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמא."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "wer",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "siebentägig",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Meïr",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Alles,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Lebensgeist",
+          "he": [
+            34,
+            35
+          ],
+          "note": "„Lebensgeist“ verbindet רוח und חיים im Kompositum."
+        },
+        {
+          "de": "hat,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Grab-Verschluss.",
+          "he": [
+            39
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            14,
+            26
+          ],
+          "reason": "Das Abstraktum טומאת ist neben „unrein“ nicht nochmals als Substantiv wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "15:10",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "496f6c8c6574ca997757d874762ae52200b706036817b0c385fa021fa7547f94",
+      "germanMainTextSha256": "c11e9eaa4a73e72a45579fca507e1a996a89ec025cd9f812584d97c44b42bccc"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "„Wenn“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei הנוגע."
+        },
+        {
+          "de": "jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "einen Toten",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "berührt",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Geräte",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "oder einen Toten überdacht und Geräte berührt,",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Ausgabe nennt den zusätzlichen Mischfall „oder einen Toten überdacht und Geräte berührt“. Diese Alternative fehlt hier bei Kaufmann."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 5,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמאין."
+        },
+        {
+          "de": "sind diese unrein.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 6,
+          "note": "„Wenn“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei מאהיל."
+        },
+        {
+          "de": "jemand",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 6,
+          "note": "„aber“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei מאהיל."
+        },
+        {
+          "de": "einen Toten",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "überdacht",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Geräte",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "überdacht,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "oder einen Toten berührt und Geräte überdacht,",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Ausgabe nennt einen zweiten zusätzlichen Mischfall mit Berühren des Toten und Überdachen der Geräte."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 12,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טהורין."
+        },
+        {
+          "de": "sind diese rein.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "in seiner Hand",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "eine Handbreiten-Weite,",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„Handbreiten-Weite“ fasst פותח טפח zusammen."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 19,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמאין."
+        },
+        {
+          "de": "sind sie unrein.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 20,
+          "note": "„Wenn“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שני."
+        },
+        {
+          "de": "in",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Häusern",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "je",
+          "he": [
+            23
+          ],
+          "note": "Zur deutschen distributiven Form „je“ gehört die Angabe der zwei halben Größen."
+        },
+        {
+          "de": "eine halbe",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Olivengrösse",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "vom Toten",
+          "he": [],
+          "displayAt": 25,
+          "note": "„vom Toten“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei זיתים."
+        },
+        {
+          "de": "sich befindet",
+          "he": [],
+          "displayAt": 22,
+          "note": "„sich befindet“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ובהן."
+        },
+        {
+          "de": "und jemand",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "seine",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "beiden",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Hände",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "in jene hinein",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ausstreckt,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 35,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei מביא."
+        },
+        {
+          "de": "bringt er,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "jeder",
+          "he": [],
+          "displayAt": 32,
+          "note": "„jeder“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בידיו."
+        },
+        {
+          "de": "seiner Hände",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "eine Handbreiten-Weite",
+          "he": [
+            33,
+            34
+          ],
+          "note": "„Handbreiten-Weite“ fasst פותח טפח zusammen."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "die Unreinheit;",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "wo aber",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "bringt er",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "nicht.",
+          "he": [
+            40
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7,
+            10
+          ],
+          "reason": "Die getrennte Präposition על ist im deutschen transitiven „überdachen“ enthalten."
+        },
+        {
+          "he": [
+            16
+          ],
+          "reason": "An dieser Stelle enthält die Kaufmann-Transkription ein unlesbares Zeichen (□). Eine eigene deutsche Entsprechung ist nicht feststellbar."
+        },
+        {
+          "he": [
+            36,
+            42
+          ],
+          "reason": "Die Akkusativmarker stehen im deutschen Kasus ohne besonderes Wort."
+        }
+      ]
+    }
+  }
+]

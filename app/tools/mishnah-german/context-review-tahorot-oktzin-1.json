@@ -1,0 +1,2130 @@
+[
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "7ba1cf6f5529302dee525a243e6b9ab958e46b36f3d1756f7419b616aad0e0ea",
+      "germanMainTextSha256": "9770b26bcce872acdae5bc413de35c69e507ed5c680f228ef54319a411cf519c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ALLES,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "WAS ALS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "STIEL",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die deutsche Gleichsetzung wiederholt beim Schutz die vergleichende Präposition."
+        },
+        {
+          "de": "SCHUTZ",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DIENT,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WIRD UNREIN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "MACHT UNREIN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "VEREINIGT;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WAS ALS",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Fassung ergänzt die Konstruktion des ersten Gliedes."
+        },
+        {
+          "de": "SCHUTZ,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WENN AUCH",
+          "he": [
+            10,
+            11,
+            12
+          ],
+          "note": "אף על פי ist die feste Einräumungsformel."
+        },
+        {
+          "de": "NICHT ALS",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "STIEL,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WIRD UNREIN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "MACHT UNREIN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND WIRD VEREINIGT;",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [],
+          "displayAt": 18,
+          "note": "Deutsche Einleitung der dritten Kategorie."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die deutsche Funktionsbeschreibung ergänzt die Präposition."
+        },
+        {
+          "de": "SCHUTZ",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die deutsche Funktionsbeschreibung ergänzt die Präposition."
+        },
+        {
+          "de": "STIEL,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "09fd0b15ad59c1e3efadff2149c3d562004a94c6704941b2d74a71351003b7e5",
+      "germanMainTextSha256": "afb51cf9aa3123afe7a83c997e77bd98ca61377ea39fda0887cd2280f74c3b8c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DIE WURZELN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DES KNOBLAUCHS,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DER ZWIERELN",
+          "he": [
+            2
+          ],
+          "note": "Die deutsche Quelle druckt ZWIERELN bei den Zwiebeln."
+        },
+        {
+          "de": "UND DES PORRES,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 6,
+          "note": "Goldschmidt verdeutlicht die fortbestehende Frische."
+        },
+        {
+          "de": "FRISCH",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [],
+          "displayAt": 6,
+          "note": "Kopula zum Qualitätsadjektiv."
+        },
+        {
+          "de": "UND DIE BLÜTENKRONE,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "OB:",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "FRISCH",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "TROKKEN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND DIE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SÄULEINNERHALB",
+          "he": [
+            13,
+            16
+          ],
+          "note": "Der Quelltext zieht „Säule“ (עמוד) und die Ortsbezeichnung für ihre Lage gegenüber dem Essbaren zusammen."
+        },
+        {
+          "de": "DES ESSBAREN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DIE WURZELN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DES LATTICHS,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DES RETTICHS",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND DER STECKRÜBE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SO",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "MEÍR.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DIE WURZEL",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "GROSSEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "RETTICHS",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WERDE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "MIT DIESEM",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Übersetzung nennt den Rettich als den zweiten Bestandteil der Zusammenrechnung ausdrücklich."
+        },
+        {
+          "de": "VEREINIGT,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SEINE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "FASERN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "VEREINIGT.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DIE WURZELN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DER MINZE,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DER RAUTE,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DER FELDKRÄUTER",
+          "he": [
+            39,
+            40
+          ],
+          "note": "ירקות שדה bezeichnet die Kräuter des Feldes; die deutsche Fassung bildet ein Kompositum."
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 41,
+          "note": "Kaufmann reiht die Gartengewächse ohne Konjunktion an."
+        },
+        {
+          "de": "DER GARTENKRÄUTER,",
+          "he": [
+            41,
+            42
+          ],
+          "note": "Das deutsche Kompositum verbindet die Pflanzen mit dem Garten."
+        },
+        {
+          "de": "DIE MAN",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ZUM PFLANZEN",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "HERAUSGEZOGEN HAT,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "DAS GERIPPE",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "DER ÄHRE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "UND DIE SPELZE.",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "ELEA͑ZAI;",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            50
+          ],
+          "note": "Der deutsche Haupttext hat die entstellte Namensform ELEA͑ZAI; Kaufmann nennt אלעזר."
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "DER STAUB",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "PFLANZENGEWEBE.",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "DIESE",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "WERDEN UNREIN,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "MACHEN UNREIN",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "UND WERDEN VEREINIGT.",
+          "he": [
+            60
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8
+          ],
+          "reason": "Das Possessivpronomen zur Blütenkrone erscheint im Deutschen nicht."
+        },
+        {
+          "he": [
+            14,
+            15
+          ],
+          "reason": "Die Relativkonstruktion „die gerade ausgerichtet ist“ wird auf den Ortsbezug „innerhalb“ verkürzt."
+        },
+        {
+          "he": [
+            48
+          ],
+          "reason": "Der possessive Rückbezug שלה auf die Ähre fehlt nach „Spelze“."
+        },
+        {
+          "he": [
+            56
+          ],
+          "reason": "הרי leitet im Hebräischen die Entscheidung ein; „diese“ entspricht אילו."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "919eea73a08b4d0eb09ab04f20d0cd9054509166cadcb0b1871bafe4b1d10dd8",
+      "germanMainTextSha256": "a2031dea61b401f3d4faa09762b95a1b5fae2618be15be18e79e6b603d85e324"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FOLGENDE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "WERDEN UNREIN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND MACHEN UNREIN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ABER NICHT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "VEREINIGT:",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DIE WURZELN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DES KNOBLAUCHS,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DER ZWIEBELN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND DES PORRES,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "VERTROCKNETSIND,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DIE SÄULE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AUSSERHALB",
+          "he": [
+            13,
+            14,
+            15
+          ],
+          "note": "Die negative Lagebestimmung שאינו מכוון כנגד „nicht entsprechend ausgerichtet gegenüber“ ist auf das Ortswort verkürzt."
+        },
+        {
+          "de": "DES ESSBAREN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DER STIEL",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DER REBE,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "HANDBREITEAN",
+          "he": [
+            19,
+            20
+          ],
+          "note": "„Handbreite“ steht unmittelbar vor der Präposition der ersten Seitenangabe."
+        },
+        {
+          "de": "DER EINEN SEITE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND EINE HANDBREITE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "AN DER ANDEREN SEITE,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DER STIEL",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DER TRAUBE,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "[LANG]",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Klammer nennt die hier gemeinte Dimension."
+        },
+        {
+          "de": "ER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "IST.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DIE SPINDEL",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "LEEREN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "TRAUBE,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DER STIEL",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DES DATTELBÜSCHELS,",
+          "he": [
+            31,
+            32
+          ],
+          "note": "מכבד שלתמרה meint den Büschel der Dattel; die deutsche Ausgabe hat dafür ein Kompositum."
+        },
+        {
+          "de": "VIER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "HANDBREITEN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DER HALM",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ÄHRE,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "HANDBREITEN,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DER STIEL",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "VON ALLEM,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "WAS GEMÄHT WIRD,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "HANDBREITEN,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "UND VON DEM, WAS NICHT",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "GEMÄHT WIRD.",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "STIEL",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "UND WURZEL",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "IN JEDER",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "LÄNGE,",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die deutsche Fassung ergänzt das Maßwort zum hebräischen כל שהן."
+        },
+        {
+          "de": "UND DIE GRANNEN",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "DER ÄHREN.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "DIESE",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "WERDEN UNREIN",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "UND MACHEN UNREIN,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "ABER NICHT",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "VEREINIGT.",
+          "he": [
+            59
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            46
+          ],
+          "reason": "דרכן („ihre Gewohnheit ist“) fehlt bei der deutschen Beschränkung auf Pflanzen, die nicht gemäht werden."
+        },
+        {
+          "he": [
+            51
+          ],
+          "reason": "Das pronominale שהן der Formel „wie groß sie auch sind“ hat in „in jeder Länge“ kein deutsches Einzelwort."
+        },
+        {
+          "he": [
+            54
+          ],
+          "reason": "הרי leitet das Schlussurteil ohne eigenes deutsches Wort ein."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "2701baf5d089366deeeaa7893da4e2dda0a640dc3ff85e550ae557b809e675a1",
+      "germanMainTextSha256": "7ece1f65d65979205ce3824c293192809ee9e86d3c98653de18aad525bde9488"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FOLGENDE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "MACHEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "VEREINIGT:",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DIE WURZELN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DER KOHLTRIEBE,",
+          "he": [
+            8,
+            9
+          ],
+          "note": "Das Kompositum verbindet die Triebe und die Pflanze אכרוב."
+        },
+        {
+          "de": "DER MANGOLDSTRÜNKE",
+          "he": [
+            10,
+            11
+          ],
+          "note": "חילפות תרדין bezeichnet die Teile des Mangolds in zwei Wörtern."
+        },
+        {
+          "de": "UND DER KOHLRÜBE,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 15,
+          "note": "Goldschmidt schließt eine weitere Gruppe an."
+        },
+        {
+          "de": "WAS",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "GEWÖHNLICH",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WEGGESCHNITTEN WIRD,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DAS MAN ABER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [],
+          "displayAt": 18,
+          "note": "Deutsch betont, dass beim Ausreißen auch der gewöhnlich geschnittene Teil mitgerissen wird."
+        },
+        {
+          "de": "HERAUSGERISSEN HAT.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 19,
+          "note": "Deutsche Präposition zur rabbinischen Meinung."
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SIND SIE",
+          "he": [],
+          "displayAt": 21,
+          "note": "Das aktive hebräische Urteil wird deutsch durch eine Kopula umschrieben."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "[MIT]",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Klammer verdeutlicht die Beteiligung an der Verunreinigung."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 23,
+          "note": "Goldschmidt kennzeichnet die nun folgende Ausnahme eigens."
+        },
+        {
+          "de": "DIE WURZELN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DER KOHLTRIEBE,",
+          "he": [
+            25,
+            26
+          ],
+          "note": "קולסי אכרוב wird als ein deutsches Kompositum wiedergegeben."
+        },
+        {
+          "de": "DER MANGOLDSTRÜNKE",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            26
+          ],
+          "note": "In der Wiederholung hat Kaufmann nach den Kohltrieben unmittelbar die Rübe; die deutsche Fassung wiederholt zusätzlich den Mangold."
+        },
+        {
+          "de": "UND DER KOHLRÜBEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            23
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            13,
+            14
+          ],
+          "reason": "Die transkribierten Wörter בזמן את bilden am Übergang zum Schneiden keine klare Entsprechung zur deutschen Satzverbindung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "1a610c889ca6e2e7a4cfc077094f68d578ca0e476e2309298ab50d8d827bd8e0",
+      "germanMainTextSha256": "4bc30c417b5ee61417f00ba726229e23aeb4a75c05f0b4f735e201ca3e5732c4"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ALLE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "STIELE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "VON ESSBAREM,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIE MAN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AUF DER TENNE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ZERTRETEN HAT,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SINDREIN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [],
+          "displayAt": 6,
+          "note": "Goldschmidt nennt den folgenden Sprecher durch eine Präposition."
+        },
+        {
+          "de": "R.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ENTLEERTES",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ÄSTCHEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINER TRAUBE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 12,
+          "note": "Deutsche Kopula der Entscheidung."
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "BEERE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "GEBLIEBEN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SO IST ES",
+          "he": [],
+          "displayAt": 17,
+          "note": "Deutscher Anschluss und Kopula des Urteils."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ENTLEERTE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "STIEL",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EINER DATTEL",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 21,
+          "note": "Deutsche Kopula der Entscheidung."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DATTEL",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "GEBLIEBEN,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 26,
+          "note": "Deutscher Anschluss und Kopula des Urteils."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DASSELBE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "GILT",
+          "he": [],
+          "displayAt": 27,
+          "note": "Der Vergleich וכן wird im Deutschen mit eigenem Verb formuliert."
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "VON HÜLSENFRÜCHTEN:",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ENTLEERTE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SCHOTE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 31,
+          "note": "Kopula des Reinheitsurteils."
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "KÖRNCHEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "GEBLIEBEN,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SO IST SIE",
+          "he": [],
+          "displayAt": 36,
+          "note": "Deutscher Anschluss und Kopula des Urteils."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 37,
+          "note": "Präposition zur Zuschreibung."
+        },
+        {
+          "de": "R.",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ELEA͑ZAR",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "A͑ZARJA",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 41,
+          "note": "Das deutsche Urteil ist prädikativ gefasst."
+        },
+        {
+          "de": "EINE SOLCHE VON",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "BOHNENREIN",
+          "he": [
+            42,
+            41
+          ],
+          "note": "Das deutsche Haupttext-Token endet mit dem von מטהר ausgedrückten Urteil „rein“."
+        },
+        {
+          "de": "UND",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [],
+          "displayAt": 44,
+          "note": "Der Gegensatz zu den Bohnen wird durch „anderen“ verdeutlicht."
+        },
+        {
+          "de": "HÜLSENFRÜCHTEN",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ZUM ANFASSEN",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "ERWÜNSCHT",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "IST.",
+          "he": [],
+          "displayAt": 47,
+          "note": "Deutsche Passivumschreibung des aktiven „will“."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "1:6",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b3457a3ebbed4b8b483e04864d6631e48bb714aa7888e7a7e23f43204437a171",
+      "germanMainTextSha256": "eb1042755d3bfea21072444f295d5ba48810466800d383a4d5a1f28c7cc2d298"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DIE STIELE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DER FRISCHFEIGEN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DER DÖRRFEIGEN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "KALISIMUND",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Der deutsche Haupttext bindet die nachstehende Konjunktion an die Bezeichnung Kalisim."
+        },
+        {
+          "de": "DES JOHANNISBROTES",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "WERDEN UNREIN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "MACHEN UNREIN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND WERDEN VEREINIGT.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DER STIEL",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DES KÜRBISSES.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DIE STIELE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DER BIRNEN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DER GOLDÄPFEL,",
+          "he": [
+            18,
+            19
+          ],
+          "note": "Die Kaufmann-Transkription trennt den Pflanzennamen קרסטרמילין nach קרס. Goldschmidt gibt ihn als ein deutsches Wort wieder."
+        },
+        {
+          "de": "DER QUITTEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND DER SPEIERLINGE.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DER STIEL",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DES KÜRBISSES",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EINE HANDBREITE;",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DER STIEL",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DER KARDONE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EINE HANDBREITE;",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ELEA͑ZAR",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "B. R.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ÇADOQ",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ZWEI HANDBREITEN.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DIESE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "WERDEN UNREIN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UND MACHEN UNREIN,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ABER NICHT",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "VEREINIGT.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "STIELE",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "MACHEN",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            46
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5,
+            6
+          ],
+          "reason": "Die hebräische Urteilsformel הרי אלו steht vor dem ersten Verb; das Deutsche beginnt dort ohne „siehe, diese“."
+        },
+        {
+          "he": [
+            34
+          ],
+          "reason": "Die einleitende Partikel הרי der zweiten Urteilsformel wird beim deutschen „diese“ nicht gesondert bezeichnet."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,1461 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "29:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "9fed005dd49d7f3e935133f1890ece1d9777a6bf39b71297919e2f3e298595b5",
+      "germanMainTextSha256": "7aa37c04c1810132247efadbe9ce36243b7f369960b072f30f476f9dfa87e5b0"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DIE NOPPEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DES LAKENS,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DES SUDARIUMS,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DES KOPFTUCHES",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND DES KOPFSCHLEIERS",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "BEI",
+          "he": [],
+          "displayAt": 6,
+          "note": "Goldschmidt formuliert den elliptisch genannten Messfall im Deutschen mit „bei“."
+        },
+        {
+          "de": "SECHS",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "FINGERBREITEN;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DIE DES UNTERKLEIDES",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [],
+          "displayAt": 9,
+          "note": "Goldschmidt formuliert den elliptisch genannten Messfall im Deutschen mit „bei“."
+        },
+        {
+          "de": "ZEHN.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DIE NOPPEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DER FRIESJACKE,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DES SCHLEIERS,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DES HEMDES",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND DES MANTELS",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [],
+          "displayAt": 15,
+          "note": "Goldschmidt formuliert den elliptisch genannten Messfall im Deutschen mit „bei“."
+        },
+        {
+          "de": "DREI",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "[FINGERBREITEN].",
+          "he": [
+            16
+          ],
+          "note": "Die Quelle setzt die Einheit in Klammern; Kaufmann nennt אצבעות ausdrücklich."
+        },
+        {
+          "de": "DIE NOPPEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DER HAUBE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EINER ALTEN [FRAU],",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DER GESICHTSDECKE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DER ARABER,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DES KILIKIONS,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DES GELDGÜRTELS,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DES TURBANS",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND DES VORHANGES;",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DEREN NOPPEN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WIE LANG SIE AUCH",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SIND.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "29:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3247217e93e7f0382060f07735159e69fae924a8ff222ef1b4fc47bb4d4bcdd6",
+      "germanMainTextSha256": "125a58e4505f595dc0a172ecf6a03f7f7b28fd22698e1aef4c03643fd4ceb7c9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DREI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "POLSTER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AUS WOLLE,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SECHS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AUS LEINEN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "LAKEN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ZWÖLF",
+          "he": [
+            7,
+            8
+          ],
+          "note": "Das deutsche Zahlwort fasst die beiden Zahlbestandteile bei Kaufmann zusammen."
+        },
+        {
+          "de": "HANDTÜCHER,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ÜBERÄRMEL,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HEMD,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "MANTEL",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WÄRMEDECKE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "BILDEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "JE",
+          "he": [],
+          "displayAt": 18,
+          "note": "Goldschmidt hebt die Einordnung jeder genannten Gruppe hervor."
+        },
+        {
+          "de": "EINE VERBINDUNG",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER UNREINHEIT",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND DES BESPRENGENS;",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "MEHR",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ALS IN DIESER ANZAHL",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "BILDEN SIE EINE VERBINDUNG",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER UNREINHEIT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NICHT ABER",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EINE VERBINDUNG",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DES BESPRENGENS.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER UNREINHEIT.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "29:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "739a84e347d6da86455027c28944088dc2f89b23285a1140e6df2c79535a07c8",
+      "germanMainTextSha256": "2a716f90843fbfddf70f76568ecc780115816d371538dc6a6a57cd3c91b04783"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "BEI DER SCHNUR",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "[GEWÖHNLICHEN]",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die eingeklammerte Bezeichnung unterscheidet den ersten Fall von den Berufswerkzeugen."
+        },
+        {
+          "de": "SENKBLEIES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ZWÖLF,",
+          "he": [
+            2,
+            3
+          ],
+          "note": "Das deutsche Zahlwort fasst die beiden Zahlbestandteile bei Kaufmann zusammen."
+        },
+        {
+          "de": "DER ZIMMERER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ACHTZEHN,",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Das deutsche Zahlwort fasst die beiden Zahlbestandteile bei Kaufmann zusammen."
+        },
+        {
+          "de": "DER BAUMEISTER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "FÜNFZIG",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ELLEN.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DARÜBER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die deutsche Fassung versteht den folgenden Bedingungssatz konzessiv."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "MAN ES",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DARAN LÄSST,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BEI DER DER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "TÜNCHER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND DER MALER,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SO LANG SIE AUCH",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "IST.",
+          "he": [
+            20
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            13
+          ],
+          "reason": "רצה bedeutet „er wollte“. Die deutsche Fassung nennt nur das tatsächliche Belassen der Schnur."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "29:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "04aa89c7d6a19ac64f285937590891de979f979432c03dc38e87471983d69e09",
+      "germanMainTextSha256": "7577f68c6d555f4f6c181523f0e1f73e0b8098ead28c38e83bfde1557e477c91"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "BEI DER SCHNUR",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER GOLDWAGE",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "UND DER EDELPURPURWAGE",
+          "he": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "note": "Die deutsche zusammengesetzte Gerätebezeichnung bündelt das Gerät der Wieger des guten Purpurs."
+        },
+        {
+          "de": "DREI",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "FINGERBREITEN.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "BEIM STIELE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DER AXT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "VON HINTEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "FINGERBREITEN.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BEI EINER HANDBREITE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SEI ER REIN.",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            0,
+            1,
+            2
+          ],
+          "reason": "Kaufmann nennt vor der Goldwage auch die Schnur der Waage des Krämers. Goldschmidt beginnt in diesem Abschnitt mit der Goldwage."
+        },
+        {
+          "he": [
+            6
+          ],
+          "reason": "Das isolierte ו hinter שלזהבים wird nicht als zweite deutsche Konjunktion wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "29:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "053f3b3eec21366f45ef15072dd24f046e2b10656e6cd4f9264d1b9abed40725",
+      "germanMainTextSha256": "ec0e7a81c4b6ee133adac207fbb67c9bd827a28a9d85cd4670084435577e4de3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "BEI DER SCHNUR",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DER KRÄMERWAGE",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            1,
+            2
+          ],
+          "note": "Kaufmann hat „Waage des Geldwechslers“ (שולחני), während die deutsche Ausgabe den Krämer nennt. Dessen Waage steht in Kaufmann schon im vorigen Abschnitt."
+        },
+        {
+          "de": "ODER DER HAUSHALTSWAGE",
+          "he": [
+            3,
+            4
+          ],
+          "note": "בעלי בתים bezeichnet die privaten Haushalter. Das Deutsche bildet daraus eine Gerätebezeichnung."
+        },
+        {
+          "de": "EINE HANDBREITE.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "BEIM STIELE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DER AXT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "NACH VORN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EINE HANDBREITE.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "BEIM ÜBERBLEIBSEL",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DES ZIRKELSCHENKELS",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "EINE HANDBREITE.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "BEIM STIELE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DES STEINMETZMEISSELS",
+          "he": [
+            15,
+            16,
+            17
+          ],
+          "note": "Das deutsche Kompositum bezeichnet das Werkzeug der Steinbearbeiter, das der hebräische Text mit einer Wortgruppe benennt."
+        },
+        {
+          "de": "EINE HANDBREITE.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "29:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "884124821e9bcb23d4175413eac5453400b5c47df5989005e04101ea7c487e99",
+      "germanMainTextSha256": "8e48cdc2314b965a53fd785a0181dc7bf1fed7a05eb5994ae9dfd3afade3f09a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "BEI DER SCHNUR",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DER WOLLWAGE",
+          "he": [
+            1,
+            2
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "UND DER GLASWAGE",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Das deutsche Kompositum bezeichnet die Waage derer, die Glas wiegen."
+        },
+        {
+          "de": "ZWEI HANDBREITEN.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "BEIM GRIFFE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DES MÜHLSTEINMEISSELS",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ZWEI HANDBREITEN;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "BEIM GRIFFE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DER STREITAXT",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Die Axt der Legionen wird im Deutschen nach ihrer militärischen Funktion benannt."
+        },
+        {
+          "de": "ZWEI HANDBREITEN;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "BEIM GRIFFE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DES GOLDSCHMIEDEHAMMERS",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "ZWEI HANDBREITEN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND BEI DEM DER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "GROBSCHMIEDEDREI",
+          "he": [
+            17,
+            18
+          ],
+          "note": "Die Quelle schreibt die deutschen Wörter ohne Zwischenraum. Die getrennten hebräischen Bestandteile können innerhalb dieses deutschen Tokens nur gemeinsam angezeigt werden."
+        },
+        {
+          "de": "HANDBREITEN.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "29:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "cc868fd20507b076681fbede947a60475b808edd7152a64dc32617d963c35ada",
+      "germanMainTextSha256": "1f2ecd6efd75c3331e76a0a2c071ec2f636c2fd091645d8f0dafa59057d353c6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "BEIM ÜBERBLEIBSEL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DES OCHSENSTECKENS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "OBENVIER",
+          "he": [
+            2,
+            3
+          ],
+          "note": "Die Quelle schreibt die deutschen Wörter ohne Zwischenraum. Die getrennten hebräischen Bestandteile können innerhalb dieses deutschen Tokens nur gemeinsam angezeigt werden."
+        },
+        {
+          "de": "[HANDBREITEN].",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die in Klammern genannte Einheit wird aus den benachbarten Maßen ergänzt."
+        },
+        {
+          "de": "BEIM STIELE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SPATENSVIER;",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            5
+          ],
+          "note": "Das deutsche Quelltoken verbindet „Spatens“ mit „vier“. Kaufmann nennt den Spaten, lässt die Maßzahl vor dem nächsten יד jedoch aus."
+        },
+        {
+          "de": "BEIM STIELE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DER JÄTEHACKE",
+          "he": [
+            7,
+            8
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "FÜNF;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "BEIM STIELE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DES HÄMMERCHENS",
+          "he": [
+            11,
+            12
+          ],
+          "note": "בן פטיש („Sohn des Hammers“) bezeichnet den kleineren Hammer, im Deutschen als Diminutiv."
+        },
+        {
+          "de": "FÜNF;",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "BEIM STIELE",
+          "he": [],
+          "displayAt": 14,
+          "note": "Der deutsche Text wiederholt „beim Stiele“, wo Kaufmann das Grundwort lediglich voraussetzt."
+        },
+        {
+          "de": "DES HAMMERS",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SECHS;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BEIM STIELE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DER SPALTEAXT",
+          "he": [
+            17,
+            18,
+            19
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "UND DER GRABEAXT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SECHS;",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "BEIM STIELE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DES STEINMETZHAMMERS",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SECHS.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "29:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "96c53277228aba73b537e519ce4bd2f843d4c3208835329ed3b92e8367fbea6d",
+      "germanMainTextSha256": "67d8ccafe38b4ae0fc44fe2d65b89f6e8efc604c03a4543f7a76327da9635052"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "BEIM ÜBERBLEIBSEL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DES SCHAUFELCHENS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UNTENSIEBEN",
+          "he": [
+            2,
+            3
+          ],
+          "note": "Die Quelle schreibt die deutschen Wörter ohne Zwischenraum. Die getrennten hebräischen Bestandteile können innerhalb dieses deutschen Tokens nur gemeinsam angezeigt werden."
+        },
+        {
+          "de": "[HANDBREITEN].",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die in Klammern genannte Einheit wird aus den benachbarten Maßen ergänzt."
+        },
+        {
+          "de": "BEIM STIELE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DER KOHLENSCHAUFEL",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "FÜR DEN HAUSGEBRAUCH,",
+          "he": [
+            6,
+            7
+          ],
+          "note": "בעלי בתים bezeichnet die privaten Haushalter. Deutsch benennt die Bestimmung für deren Haushalt."
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt stellt die Meinung als eingeschobene Zuschreibung vor. Ein Wort für „wie“ steht in dieser Redeeinleitung nicht."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SIEBEN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 12,
+          "note": "Goldschmidt stellt die Meinung als eingeschobene Zuschreibung vor. Ein Wort für „wie“ steht in dieser Redeeinleitung nicht."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ACHT;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BEI DEM DER TÜNCHER,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 17,
+          "note": "Goldschmidt stellt die Meinung als eingeschobene Zuschreibung vor. Ein Wort für „wie“ steht in dieser Redeeinleitung nicht."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "NEUN,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 21,
+          "note": "Goldschmidt stellt die Meinung als eingeschobene Zuschreibung vor. Ein Wort für „wie“ steht in dieser Redeeinleitung nicht."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ZEHN.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "WILL MAN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DAS, WAS",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DARÜBER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DARAN LASSEN,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 30,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ES UNREIN.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "BEIM STIELE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DER FEUERGERÄTE,",
+          "he": [
+            32,
+            33
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "WIE GROSS ER AUCH",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "IST.",
+          "he": [
+            35
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            27
+          ],
+          "reason": "אם ist in „will man …“ durch die Verberststellung ausgedrückt."
+        }
+      ]
+    }
+  }
+]

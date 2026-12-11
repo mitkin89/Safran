@@ -450,3 +450,7 @@ vorbereiteten Folgelisten sind weiterhin keine geprüften Korpusabfragen.
 ## Accordance (privat)
 
 Kommerzielle Accordance-Module (MISH-T) und alles, was daraus abgeleitet ist (vorläufig punktierte Texte, Vergleichs- und Entscheidungsdateien, `accordance-*`-Skripte und -Tests), liegen nur lokal und sind per `.gitignore` ausgeschlossen. Das öffentliche Repository enthält ausschließlich eigene Bestimmungen; Zeraim- und Moed-Daten werden ohne Accordance-Entscheidungen gebaut. Der private Zeraim-Build ist mit `SAFRAN_PRIVATE_ACCORDANCE=1 node tools/mishnah-morph/build-zeraim.cjs` möglich. Private Manifesteinträge stehen in `bundled/manifest.private-accordance.json`.
+
+## Ma’agarim-Abgleich der offenen Stellen (Dezember 2026)
+
+`maagarim-audit-evidence.py` liest `docs/Kaufmann-Maagarim-Wortstellen.xlsx` und schreibt `maagarim-audit-evidence.json`. Übernommen werden nur Stellen, an denen derselbe Wortlaut an derselben Stelle einen Eintrag hat („Ein Eintrag an der Stelle“, „Mehrere Einträge an der Stelle“; 7.140 Stellen). Parallelstellen, abweichende Schreibung oder Wortteilung bleiben offen. `maagarim.cjs` lädt die Datei nach den übrigen Belegdateien, `tools/mishnah/build_kaufmann_image_reading.cjs` baut daraus die Formen.

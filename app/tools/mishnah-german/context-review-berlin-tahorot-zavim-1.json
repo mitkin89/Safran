@@ -1,0 +1,2400 @@
+[
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "912b0554ecd2899d9a4b17c4237f13df93f29222b072908c44ca928c9651dafb",
+      "germanMainTextSha256": "4a446b8c5ce1c039bb8e2a742b7e722fcde3c32f9faf9d0519cf3f737dd53dca"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hat jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Wahrnehmung",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "von Samenfluss,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "sagen",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Bet",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Schammai:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "es gilt die Bestimmung",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Ausgabe ergänzt eine ausdrückliche Formel zur Anwendung der Vergleichsbestimmung."
+        },
+        {
+          "de": "wie bei einer Frau, die",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "einen (Reinheits)tag",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "nach",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "einem (Unreinheits)tag",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "abwarten muss.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Aber Bet",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Hillel",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "er ist",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "wie jemand, der am",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Samenerguss",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "leidet.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Wahrnehmung,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "am zweiten (Tage)",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "hatte er unterbrochen,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "aber am dritten",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "hatte er",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Wahrnehmungen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "in der Ausdehnung",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "von zweien,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "sagen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Bet",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Schammai:",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "er gilt als",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Ausgabe macht den Urteilssatz ausdrücklich."
+        },
+        {
+          "de": "eigentlicher",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Samenflüssiger.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Aber Bet",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Hillel",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "er verunreinigt",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Lager",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "und Sitz,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "muss auch",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Quellwasser",
+          "he": [
+            40,
+            41
+          ],
+          "note": "Das deutsche Einzelwort „Quellwasser“ entspricht מים חיים, lebendigem Wasser."
+        },
+        {
+          "de": "baden,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ist jedoch",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Opfer",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "befreit.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "Elasar",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ben",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "sagte:",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "In diesem Falle",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "geben",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "Bet",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "Schammai",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "zu,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "dass er nicht",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 55,
+          "note": "Die Ausgabe macht den Urteilssatz ausdrücklich."
+        },
+        {
+          "de": "eigentlicher",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "Samenflüssiger",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "gilt.",
+          "he": [],
+          "displayAt": 55,
+          "note": "Die Ausgabe macht den Urteilssatz ausdrücklich."
+        },
+        {
+          "de": "In",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "welchem Falle",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "ist der Streit?",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "Wenn jemand",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "Wahrnehmungen",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "hatte",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "in der Ausdehnung",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "von zweien,",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "am zweiten (Tag)",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "unterbrach",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "und am dritten",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "Wahrnehmung hatte,",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 74,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "sagen",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "Bet",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "Schammai:",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "er gilt als",
+          "he": [],
+          "displayAt": 75,
+          "note": "Die Ausgabe macht den Urteilssatz ausdrücklich."
+        },
+        {
+          "de": "eigentlicher",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "Samenflüssiger.",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "Aber",
+          "he": [],
+          "displayAt": 77,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "Bet",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "Hillel",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "Er verunreinigt",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "Lager",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "und Sitz,",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "muss auch",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "Quellwasser",
+          "he": [
+            85,
+            86
+          ],
+          "note": "Das deutsche Einzelwort „Quellwasser“ entspricht מים חיים, lebendigem Wasser."
+        },
+        {
+          "de": "baden,",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "ist jedoch",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "Opfer",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "befreit.",
+          "he": [
+            87
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            18,
+            57,
+            67
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            60
+          ],
+          "reason": "על leitet die Antwort auf die Streitfrage ein, während der deutsche Bedingungssatz ohne Präposition anschließt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "245429ded93acf6364de21e84fc2f0c1550db04ae8badb211c04fb62e78ab419",
+      "germanMainTextSha256": "4796d0ff72b3cf88f6ffaf7e347bd18de2b14c66ca594ee487c448af357dcb59"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn jemand",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "dritten",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "der Zählung",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "seines Samenflusses",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Samenerguss",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "wahrnimmt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "sagen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Bet",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Schammai:",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "er hebt",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "die beiden",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "vorangegangenen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "auf.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Aber Bet",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Hillel",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "er hebt",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "seinen Tag",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "auf.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Ismael",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Wer",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "am zweiten (Tag)",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "wahrnimmt,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "hebt",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "den vorangegangenen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "auf.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Es ist kein Unterschied,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ob er",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "am zweiten",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "am dritten (Tag)",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "wahrnimmt,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "denn Bet",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Schammai",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "er hebt",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "die beiden",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "vorangegangenen",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "auf.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Aber Bet",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Hillel",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Er hebt",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "seinen Tag",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "auf,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "und sie geben zu,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "der, welcher",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "am vierten (Tage)",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "wahrnimmt,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "seinen Tag",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "aufhebt,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "wenn er",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "Samenerguss",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "wahrnimmt.",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "Samenfluss",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "wahrnahm,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "sogar",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "siebten",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "(Tage),",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "hat er",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "die vorangegangenen",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "aufgehoben.",
+          "he": [
+            66
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            16,
+            46,
+            53
+          ],
+          "reason": "Die hebräische negative Einschränkung לא … אלא ergibt im Deutschen „nur“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "aae02159795080218a8dcd12478677b8ee5cf5b2a5c2c3c29ef676d5bdaa4435",
+      "germanMainTextSha256": "8b055040696e2f08362691fa7270c20d2447d5140b3d24fa049ef7a6e2a1241e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hatte er",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "heute",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Wahrnehmung",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "am nächsten Tage",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "zwei,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "heute",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "am nächsten Tage",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "eine,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "in drei",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Tagen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "in drei",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Nächten,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "er",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "eigentlicher",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Samenflüssiger.",
+          "he": [
+            17
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "c64361d0a258b9871cb9955c56b0bffb40a9db21331864513702f048e099dd4c",
+      "germanMainTextSha256": "c0ad770a65bea6eeb96b03c161f4d0961e6b0d2b6b8cfd2f5bdcc9ad04c998d1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hatte er",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Wahrnehmung",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und unterbrach",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "so lange wie",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ein Bad",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und Abtrocknen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "hatte",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [
+            6,
+            7
+          ],
+          "note": "ואחר כך bezeichnet den nachfolgenden Zeitpunkt."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Wahrnehmungen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "in der Ausdehnung",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "von zweien,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "er hatte",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Wahrnehmungen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "in der Ausdehnung",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "von zweien",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und unterbrach",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "so lange wie",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ein Bad",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "und Abtrocknen",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "hatte",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [
+            25,
+            26
+          ],
+          "note": "ואחר כך bezeichnet den nachfolgenden Zeitpunkt."
+        },
+        {
+          "de": "eine",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Wahrnehmung,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "er",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "eigentlicher",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Samenflüssiger.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b01a03371127b43c51c82924b2b8ea0f9a41ee68f99b2f67df36442170c1f723",
+      "germanMainTextSha256": "3dd8f11092e038d28793614604721e6dfd452e0c694300e6c1c85d3488d38e8e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hatte er",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Wahrnehmung",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "in der Ausdehnung",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "von dreien,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "nämlich",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "(so lange, dass man)",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die deutsche Klammer verdeutlicht, dass die Wegstrecke als Zeitmaß dient."
+        },
+        {
+          "de": "von Gad",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Jawan",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "bis zum Siloa",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "(gehen könnte),",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Klammer ergänzt das Zurücklegen des Weges."
+        },
+        {
+          "de": "das ist",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "so lang, wie",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "zweimal",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Baden",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und zweimal",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Abtrocknen,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "er",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "eigentlicher",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Samenflüssiger.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Wahrnehmung",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "in der Ausdehnung",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "von zweien,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "verunreinigt er",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Lager",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "und Sitz",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "und muss",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Quellwasser",
+          "he": [
+            27,
+            28
+          ],
+          "note": "Das deutsche Einzelwort „Quellwasser“ entspricht מים חיים, lebendigem Wasser."
+        },
+        {
+          "de": "baden,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ist aber befreit",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Opfer.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sagte:",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Von",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ausgedehnten",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Wahrnehmung",
+          "he": [],
+          "displayAt": 37,
+          "note": "Das Bezugswort „Wahrnehmung“ ist in אחת mitgedacht."
+        },
+        {
+          "de": "sprechen sie",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "nur,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "(die Ausdehnung)",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "wie von",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "dreien",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "ist.",
+          "he": [
+            41
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            35
+          ],
+          "reason": "Die hebräische negative Einschränkung לא … אלא ergibt im Deutschen „nur“."
+        },
+        {
+          "he": [
+            5
+          ],
+          "reason": "Das anlautende כ־ setzt die Dauer der Wahrnehmung zur Wegstrecke in Vergleich, in der deutschen Klammer mit „so lange“ umschrieben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "1:6",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ed28e343bf18cc3241c996f3345b70bf100873a46f984eb6356f86270fe15363",
+      "germanMainTextSha256": "4ff8e22a5cfcd1d9718a87c22b92fbf443cd2871e5377b2c101c6943763b1429"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hatte er",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "heute",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Wahrnehmung",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und eine",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "in der Abenddämmerung",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„Abenddämmerung“ bezeichnet die Zeit zwischen den Sonnen mit einem deutschen Wort."
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "eine",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "in der Abenddämmerung",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„Abenddämmerung“ bezeichnet die Zeit zwischen den Sonnen mit einem deutschen Wort."
+        },
+        {
+          "de": "und eine",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "am nächsten Tage,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "es sicher ist,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "dass ein Teil",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der Wahrnehmung",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "(noch)",
+          "he": [],
+          "displayAt": 15,
+          "note": "„Noch“ präzisiert die Grenze des Tages."
+        },
+        {
+          "de": "von heute",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "und ein Teil",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "zu morgen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "(gehört)",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Ausgabe ergänzt das Zugehören zu einem Tag."
+        },
+        {
+          "de": "so ist es",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "sicher",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "hinsichtlich des Opfers",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "der Unreinheit.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "es ein Zweifel ist,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ob ein Teil",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "der Wahrnehmung",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "(noch)",
+          "he": [],
+          "displayAt": 25,
+          "note": "„Noch“ präzisiert die Grenze des Tages."
+        },
+        {
+          "de": "von heute",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "und ein Teil",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "zu morgen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "(gehörte),",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Ausgabe ergänzt das Zugehören zu einem Tag."
+        },
+        {
+          "de": "so ist es",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "sicher",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "hinsichtlich der Unreinheit",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "und zweifelhaft",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "hinsichtlich des Opfers.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "(je) eine",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Ausgabe gibt die Verteilung der Beobachtungen auf die Tage ausdrücklich an."
+        },
+        {
+          "de": "Wahrnehmung",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Tagen",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "in der Abenddämmerung,",
+          "he": [
+            35,
+            36
+          ],
+          "note": "„Abenddämmerung“ bezeichnet die Zeit zwischen den Sonnen mit einem deutschen Wort."
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "ein Zweifel",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "hinsichtlich der Unreinheit",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "und des Opfers",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "(Hatte er nur)",
+          "he": [],
+          "displayAt": 46,
+          "note": "Die Ausgabe ergänzt verbal den letzten Fall einer einzigen Wahrnehmung."
+        },
+        {
+          "de": "eine",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "(Wahrnehmung)",
+          "he": [],
+          "displayAt": 46,
+          "note": "Das Bezugswort „Wahrnehmung“ ist in אחת mitgedacht."
+        },
+        {
+          "de": "in der Abenddämmerung,",
+          "he": [
+            47,
+            48
+          ],
+          "note": "„Abenddämmerung“ bezeichnet die Zeit zwischen den Sonnen mit einem deutschen Wort."
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 49,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "ein Zweifel",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "hinsichtlich der Unreinheit.",
+          "he": [
+            50
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            16,
+            26
+          ],
+          "reason": "Die Possessivsuffixe verweisen auf die Wahrnehmung, ohne im deutschen „ein Teil“ wiederholt zu werden."
+        },
+        {
+          "he": [
+            21
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "reason": "Kaufmann schiebt einen weiteren Fall einer Wahrnehmung bei Dämmerung mit Zweifel sowohl an Unreinheit als auch Opferpflicht ein; die Berliner Ausgabe geht unmittelbar zum letzten Fall mit Zweifel nur an der Unreinheit über."
+        }
+      ]
+    }
+  }
+]

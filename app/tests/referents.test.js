@@ -31,3 +31,9 @@ test('Verweis auf mehrere („sie aßen“: Jakob, Laban, Brüder) verschmilzt d
   assert(gs.length >= 2);
   assert.notEqual(R.at(D, 31, 45, 1)[0][0], R.at(D, 31, 47, 1)[0][0]); // Jakob ≠ Haufen
 });
+test('eigene Artikelregel: „der Haufen“ wird mit der vorigen Nennung verbunden (Gen 31,46–52 eine Sache)', () => {
+  const g = R.at(D, 31, 47, 1)[0][0], m = R.members(D, 31, g);
+  assert(m.some(([v, i, k]) => v === 46 && i === 8 && k === 'n'), 'erste Nennung „einen Haufen“ 31,46');
+  assert(m.some(([v, , k]) => v === 52 && k === 'n'), 'Nennung in 31,52');
+  assert(m.length >= 12);
+});

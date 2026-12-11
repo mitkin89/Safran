@@ -1,7 +1,30 @@
 'use strict';
 // Replace only the named German words. Surrounding machine groups keep their evidence and status.
 function applyReviewedSpans(unit,spans){
- if(unit.wordReview||unit.contextReview)throw Error('Partial review would replace a complete review');
+ if(unit.wordReview){
+  const revised=new Map((unit.wordReview.supersededSpans||[]).map(s=>[s.startWord,s.reason]));
+  const byWord=new Map();let start=0;
+  for(const g of unit.groups){byWord.set(start,g);start+=g.de.split(' ').length;}
+  for(const span of spans){
+   let at=span.startWord;
+   const source=span.groups.map(g=>g.de).join(' ');
+   if(unit.text.split(' ').slice(at,at+source.split(' ').length).join(' ')!==source)throw Error('Earlier review span differs from source: '+source);
+   if(revised.has(at)){
+    if(!revised.get(at)?.trim())throw Error('Missing reason for superseded review: '+source);
+    revised.delete(at);continue;
+   }
+   for(const g of span.groups){
+    const current=byWord.get(at);
+    if(!current||current.heRef||current.de!==g.de||current.displayAt!==g.displayAt||current.status!==(g.status||'reviewed')||
+     JSON.stringify(current.he)!==JSON.stringify(g.he)||JSON.stringify(current.candidateHe||[])!==JSON.stringify(g.candidateHe||[])||
+     (g.note&&!current.note?.includes(g.note)))throw Error('Complete review conflicts with earlier span at '+at+': '+g.de);
+    at+=g.de.split(' ').length;
+   }
+  }
+  if(revised.size)throw Error('Superseded review position has no earlier span');
+  return unit.groups;
+ }
+ if(unit.contextReview)throw Error('Partial review would replace a complete review');
  if(unit.groups.map(g=>g.de).join(' ')!==unit.text)throw Error('Invalid original German groups');
  const words=unit.text.split(' ');
  let sourceOffset=0;

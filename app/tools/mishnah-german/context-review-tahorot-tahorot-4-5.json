@@ -1,0 +1,8553 @@
+[
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "4:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3215a3c2855adfb788ca32d115cedd767be27aa87ba7743c7932b6f9be570826",
+      "germanMainTextSha256": "3a09b53fce6a1baf2fc458313f57c3c41fa2ba358d081abf2dbdb748cef64924"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WIRFT JEMAND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UNREINES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "VON EINER STELLE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "NACH EINER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 3,
+          "note": "Goldschmidt hebt den Wechsel der Stelle ausdrücklich hervor."
+        },
+        {
+          "de": "STELLE,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "[REINES]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 4,
+          "note": "Die eingeklammerte Reinheitsangabe verdeutlicht die Ausgangslage des Beispiels."
+        },
+        {
+          "de": "BROT",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "[UNREINE]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 6,
+          "note": "Die eingeklammerte Reinheitsangabe verdeutlicht die Ausgangslage des Beispiels."
+        },
+        {
+          "de": "SCHLÜSSEL,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 7,
+          "note": "Die eingeklammerte Reinheitsangabe verdeutlicht die Ausgangslage des Beispiels."
+        },
+        {
+          "de": "SCHLÜSSEL",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "[REINE]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 9,
+          "note": "Die eingeklammerte Reinheitsangabe verdeutlicht die Ausgangslage des Beispiels."
+        },
+        {
+          "de": "BROTE,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 10,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST ES REIN.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 14,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "EIN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "[REINES]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 14,
+          "note": "Die eingeklammerte Reinheitsangabe verdeutlicht die Ausgangslage des Beispiels."
+        },
+        {
+          "de": "BROT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "[UNREINE]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 16,
+          "note": "Die eingeklammerte Reinheitsangabe verdeutlicht die Ausgangslage des Beispiels."
+        },
+        {
+          "de": "SCHLÜSSEL,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SEI ES UNREIN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 18,
+          "note": "Goldschmidt leitet die zweite Alternative ausdrücklich ein."
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "[UNREINEN]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 18,
+          "note": "Die eingeklammerte Reinheitsangabe verdeutlicht die Ausgangslage des Beispiels."
+        },
+        {
+          "de": "SCHLÜSSEL",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "[REINE]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 20,
+          "note": "Die eingeklammerte Reinheitsangabe verdeutlicht die Ausgangslage des Beispiels."
+        },
+        {
+          "de": "BROTE,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SEIEN SIE REIN.",
+          "he": [
+            21
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            21
+          ],
+          "reason": "Kaufmann hat das Urteil im Singular טהור; Goldschmidt zieht die Brote als plurales Subjekt heran."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "4:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "534f90cf7bf2dbb1e327ee08a994f6bc144ea968216cae80053456972e9203ec",
+      "germanMainTextSha256": "d917008d64a021ac645c01019cef3bf26acc32aba90223c73b69d14ff1863014"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 2,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "EIN WIESEL",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "„Mit“ ordnet dem Wiesel seine Beute zu. Die hebräische Konstruktion beginnt direkt mit dem Kriechtier."
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "[TOTEN]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Der Übersetzer verdeutlicht den Zustand des verunreinigenden Tieres."
+        },
+        {
+          "de": "KRIECHTIERE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IM MAULE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„Auf“ gibt die hebräische Ortswendung als eine Präposition wieder."
+        },
+        {
+          "de": "BROTE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "LÄUFT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 8,
+          "note": "Die Ausgabe verbindet zwei Aussagen ausdrücklich."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DIESES SIE",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 9,
+          "note": "Goldschmidt nennt die beiden Beteiligten der Berührung pronominal. Das hebräische Verb steht ohne ausgedrücktes Objekt."
+        },
+        {
+          "de": "BERÜHRT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "BERÜHRT HAT,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 13,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DAS ZWEIFELHAFTE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            14
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3
+          ],
+          "reason": "Die hebräische Fortführung mit ו־ geht in der deutschen „wenn“-Konstruktion auf."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "4:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "9dba5c751cdec67413b72546ed9c26e001b5989790d14db6baa0d0579b8d6391",
+      "germanMainTextSha256": "5f7419b369b1271e4beeda9f34588f2e43c39d571d746336906afcabb6ede97e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 2,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "EIN WIESEL",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Die deutsche Begleitkonstruktion ordnet die Beute dem Wiesel zu."
+        },
+        {
+          "de": "EINEM KRIECHTIERE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IM MAULE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EIN HUND",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 3,
+          "note": "Die deutsche Begleitkonstruktion ordnet das Aas dem Hund zu."
+        },
+        {
+          "de": "AAS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "IM MAULE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "HINDURCH,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "REINE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ZWISCHEN DIESEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "HINDURCH GEHEN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 13,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DAS ZWEIFELHAFTE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AUF EINEM ORTE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "GERUHT HAT.",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 18,
+          "note": "Kaufmann sagt wörtlich, dass die Unreinheit keinen Ort hat. Das deutsche Ruheverb deutet dies als Gegensatz zur Bewegung."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 19,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DEM ERDBODEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "GENAGT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "HABEN,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "JEMAND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 24,
+          "note": "Die Übersetzung ergänzt das im Hebräischen nicht ausdrücklich gesetzte Subjekt."
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ER SEI",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "JENE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "STELLE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "GEKOMMEN,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "WISSE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ABER NICHT,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ER ES BERÜHRT HAT",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "NICHT,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 35,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DAS ZWEIFELHAFTE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "EINEN ORT",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "HATTE.",
+          "he": [
+            38
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            34
+          ],
+          "reason": "Nach „oder nicht“ ist das wiederholte נגעתי nur mitzudenken."
+        },
+        {
+          "he": [
+            13
+          ],
+          "reason": "Das Pluralsuffix (ihr Zweifel) wird durch das allgemeine „das Zweifelhafte“ wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "4:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "4486f615961c2d35059a1ff34e01c6a0fadefa35a05efe55575955515e74eaea",
+      "germanMainTextSha256": "9b437bbab7f3ade5c3e59ff2c8099a733ed376e9b2b71ca7da9c542e23e65938"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 4,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "EIN RABE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINE OLIVE",
+          "he": [
+            0
+          ],
+          "note": "Das hebräische כזית ist ein Mengenmaß („wie eine Olive“). Goldschmidt bezeichnet diese Menge verkürzt als Olive."
+        },
+        {
+          "de": "VON",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINEM TOTEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IM SCHNABEL",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 3,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 5,
+          "note": "Die Ausgabe verbindet zwei Aussagen ausdrücklich."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "IN EINEM",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "PRIVATGEBIETE",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Das deutsche Kompositum bezeichnet die Domäne רשות היחיד, das Gebiet des Einzelnen."
+        },
+        {
+          "de": "EINEN MENSCHEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "GERÄTE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "BEZELTET HAT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 13,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST ES",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BEI EINEM",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EINEN MENSCHEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "BETREFFENDEN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 14,
+          "note": "Die Ausgabe entfaltet das hebräische Verhältnis „Zweifel eines Menschen“ mit einem Partizip."
+        },
+        {
+          "de": "ZWEIFEL",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND BEI EINEM",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "GERÄTE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "BETREFFENDEN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 17,
+          "note": "Die Ausgabe entfaltet „Zweifel von Geräten“ mit einem Partizip."
+        },
+        {
+          "de": "ZWEIFEL",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 19,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 21,
+          "note": "Die deutsche Ausgabe führt die Eimer als Mittel des Schöpfens an."
+        },
+        {
+          "de": "ZEHN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "EIMERN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "GESCHÖPFT HAT",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "IN EINEM",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EIN KRIECHTIER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "GEFUNDEN WIRD,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 26,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DIESER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND ALLE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 28,
+          "note": "„Anderen“ grenzt die übrigen Eimer vom Fundgefäß ab."
+        },
+        {
+          "de": "SIND REIN.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 30,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "MAN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "AUS EINEM GEFÄSSE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "IN EIN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ANDERES",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 32,
+          "note": "Der Wechsel vom ersten zum zweiten Gefäß wird im Deutschen ausdrücklich markiert."
+        },
+        {
+          "de": "UMGEGOSSEN HAT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "IM UNTERSTEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "EIN KRIECHTIER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "GEFUNDEN AVIRD,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 36,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DAS OBERE",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            37
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7
+          ],
+          "reason": "Das hebräische על regiert das Ziel des Überzeltens. Das deutsche transitive Verb nimmt „einen Menschen“ ohne Präposition."
+        },
+        {
+          "he": [
+            9
+          ],
+          "reason": "Die Beziehung על zu den Geräten ist im Deutschen als Akkusativanschluss formuliert."
+        },
+        {
+          "he": [
+            32
+          ],
+          "reason": "כלי ist bei der Wiederholung zu „ein anderes“ elliptisch zu ergänzen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "4:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "a6d0d46d20efa78176160950b007e739423a7dfb92cbdaf861d5aa2f46b477a5",
+      "germanMainTextSha256": "896d48549e9be96ebdf128e148c86dd1760cc75c82d5f100f512187b3f324b9c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "BEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "FOLGENDEN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 1,
+          "note": "Der Übersetzer weist voraus auf die anschließende Aufzählung."
+        },
+        {
+          "de": "SECHS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ZWEIFELN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "VERBRENNE MAN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DIE HEBE:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINEM ZWEIFEL",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "INBETREFF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 8,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "EINES GRÄBERPFLUGES,",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„Gräberpflug“ benennt das בית הפרס, ein durch Pflügen verunreinigtes Gräberfeld."
+        },
+        {
+          "de": "BEI",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "EINEM ZWEIFEL",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 11,
+          "note": "Die Ausgabe wiederholt die Frage des Zweifels ausdrücklich; vor עפר steht bei Kaufmann nur ועל."
+        },
+        {
+          "de": "INBETREFF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 11,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "ERDE,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AUS DEM LANDE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DER VÖLKER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "GEBRACHT WORDEN IST,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINEM ZWEIFEL",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "INBETREFF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 18,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "KLEIDER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EINES MENSCHEN AUS DEM GEMEINEN VOLKE,",
+          "he": [
+            19,
+            20
+          ],
+          "note": "Die Umschreibung gibt den sozialen und halachischen Ausdruck עם הארץ („Mann des gemeinen Volkes“) wieder. „Land“ ist nicht als Herkunftsangabe übersetzt."
+        },
+        {
+          "de": "BEI",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "EINEM ZWEIFEL",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "INBETREFF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 24,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "GEFUNDENER",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "GERÄTE,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EINEM ZWEIFEL",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "INBETREFF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 29,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "GEFUNDENEN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 29,
+          "note": "Bei Kaufmann steht nur רוקין, Speichel. Die Ausgabe bezieht das Finden auch auf den Speichel."
+        },
+        {
+          "de": "SPEICHELS",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UND BEI",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "EINEM ZWEIFEL",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "INBETREFF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 32,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "DES URINS",
+          "he": [
+            32,
+            33
+          ],
+          "note": "Das deutsche Wort Urin gibt die hebräische Umschreibung „Wasser der Füße“ wieder."
+        },
+        {
+          "de": "VON EINEM MENSCHEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "NEBEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DEM URIN",
+          "he": [
+            38,
+            39
+          ],
+          "note": "Das deutsche Wort Urin gibt die hebräische Umschreibung „Wasser der Füße“ wieder."
+        },
+        {
+          "de": "VON EINEM TIERE;",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 43,
+          "note": "Goldschmidt ergänzt die Kopula im hebräischen Nominalsatz."
+        },
+        {
+          "de": "DIE BERÜHRUNG",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "BESTIMMT",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ERFOLGT",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 44,
+          "note": "Goldschmidt formuliert den sicheren Kontakt als eingetretenes Ereignis."
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 45,
+          "note": "Der Übersetzer verbindet die sichere Berührung mit der zweifelhaften Folge ausdrücklich."
+        },
+        {
+          "de": "DESHALB",
+          "he": [
+            45
+          ],
+          "note": "Die hebräische Fügung שהוא bestimmt die Gewissheit des Kontakts näher; Goldschmidt verdeutlicht den Zusammenhang als Folge."
+        },
+        {
+          "de": "DIE ZWEIFELHAFTE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "UNREINHEIT,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 49,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "VERBRENNE MAN",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "DIE HEBE.",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "PRIVATGEBIET,",
+          "he": [
+            61,
+            62
+          ],
+          "note": "Das deutsche Kompositum bezeichnet die Domäne רשות היחיד, das Gebiet des Einzelnen."
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "DIE BERÜHRUNG",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "ZWEIFELHAFT IST,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "UND DIE WEISEN",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            65,
+            67
+          ],
+          "note": "Das deutsche Kompositum bezeichnet die Domäne רשות היחיד, das Gebiet des Einzelnen."
+        },
+        {
+          "de": "BLEIBE SIE IN DER SCHWEBE",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "UND AUF",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "SEI SIE REIN.",
+          "he": [
+            71
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            42
+          ],
+          "reason": "ועל eröffnet eine neue Regel über sichere Berührung; deutsch steht dort eine unverbundene Bedingung."
+        },
+        {
+          "he": [
+            4
+          ],
+          "reason": "Der Akkusativmarker hat bei „die Hebe“ kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            50
+          ],
+          "reason": "Der Akkusativmarker hat bei „die Hebe“ kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            36
+          ],
+          "reason": "Das Relativprädikat „die sich befinden“ (שהן) ist in der deutschen Ortsangabe „neben“ nur mitgedacht."
+        },
+        {
+          "he": [
+            44
+          ],
+          "reason": "Das Suffix („ihre Berührung“) wird durch den bestimmten Artikel ersetzt."
+        },
+        {
+          "he": [
+            48
+          ],
+          "reason": "Das Suffix („ihre Unreinheit“) wird durch den bestimmten Artikel ersetzt."
+        },
+        {
+          "he": [
+            59
+          ],
+          "reason": "Das hebräische Possessivsuffix ist in „die Berührung“ nicht ausdrücklich übersetzt."
+        },
+        {
+          "he": [
+            14
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        },
+        {
+          "he": [
+            21
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        },
+        {
+          "he": [
+            27
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        },
+        {
+          "he": [
+            34
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        },
+        {
+          "he": [
+            41
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        },
+        {
+          "he": [
+            47
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        },
+        {
+          "he": [
+            52
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        },
+        {
+          "he": [
+            60
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        },
+        {
+          "he": [
+            66
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "4:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "7564ae607bd313ce5764f6d823464811813fbcd5da6d1b30f9f95634f99402db",
+      "germanMainTextSha256": "d4736b763223881227953f502802dd672505bbe2128f7816c98624010be5f5c6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "SIND ES",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "ZWEIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SPEICHEL,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "[ZWEIFELHAFT]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 3,
+          "note": "Die Ausgabe setzt „zweifelhaft“ als Erläuterung zur Unreinheit des Speichels ein."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND EINER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 6,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "BLEIBT ES",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "BEIM",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "BERÜHREN,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "TRAGEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SCHÜTTELN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            13,
+            14
+          ],
+          "note": "Das deutsche Kompositum bezeichnet die Domäne רשות היחיד, das Gebiet des Einzelnen."
+        },
+        {
+          "de": "IN DER SCHWEBE,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "BEIM",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BERÜHREN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "FEUCHT SIND,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND BEIM",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "TRAGEN,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EINERLEI OB",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "FEUCHT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "TROCKEN.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 28,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "ES",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 28,
+          "note": "Die Ausgabe markiert den Gegensatz zum vorherigen Fall zweier Speichelproben."
+        },
+        {
+          "de": "NUR EIN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SPEICHEL",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "JEMAND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 31,
+          "note": "Die Übersetzung ergänzt das im Hebräischen nicht ausdrücklich gesetzte Subjekt."
+        },
+        {
+          "de": "IHN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "GETRAGEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ODER GESCHÜTTELT HAT,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 37,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DIESERHALB",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DIE HEBE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ZU VERBRENNEN,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "SELBSTVERSTÄNDLICH",
+          "he": [
+            41,
+            42,
+            43
+          ],
+          "note": "„Selbstverständlich“ fasst אין צריך לומר „man braucht nicht zu sagen“ zusammen."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "PRIVATGEBIET.",
+          "he": [
+            44,
+            45
+          ],
+          "note": "Das deutsche Kompositum bezeichnet die Domäne רשות היחיד, das Gebiet des Einzelnen."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            9
+          ],
+          "reason": "ועל „und hinsichtlich“ wird vor „Tragen“ nach dem ersten „beim“ mitverstanden."
+        },
+        {
+          "he": [
+            39
+          ],
+          "reason": "Der Akkusativmarker hat im Deutschen kein eigenes Wort."
+        },
+        {
+          "he": [
+            33
+          ],
+          "reason": "Konjunktion und Objektsuffix werden im deutschen „getragen“ nicht wiederholt."
+        },
+        {
+          "he": [
+            8
+          ],
+          "reason": "Das Suffix der Speichelproben wird bei den deutschen Verbalnomina nicht wiederholt."
+        },
+        {
+          "he": [
+            10
+          ],
+          "reason": "„Tragen“ wiederholt das hebräische Objektsuffix nicht."
+        },
+        {
+          "he": [
+            12
+          ],
+          "reason": "„Schütteln“ wiederholt das hebräische Objektsuffix nicht."
+        },
+        {
+          "he": [
+            16
+          ],
+          "reason": "„Berühren“ wiederholt das hebräische Objektsuffix nicht."
+        },
+        {
+          "he": [
+            23
+          ],
+          "reason": "„Tragen“ wiederholt das hebräische Objektsuffix nicht."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "4:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "64b2a17553ed8bf84b835bbd638c2372438c6bf58563b747059960de2bcbb78a",
+      "germanMainTextSha256": "5aadc55c4c3788865c7b7ad535f6f8d93907449acb7d237c5f48d631e7609bc3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "BEI",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 1,
+          "note": "Der Übersetzer stellt die Fälle als präpositionale Reihe vor."
+        },
+        {
+          "de": "FOLGENDEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ZWEIFELN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "HABEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 2,
+          "note": "Die Ausgabe setzt ein deutsches Objekt zu „als rein erklären“."
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ALS REIN ERKLÄRT:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 5,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "GESCHÖPFTES",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "WASSERFÜR",
+          "he": [
+            5,
+            7
+          ],
+          "note": "Der ungetrennte Drucktoken enthält „Wasser“ (מים) und „für“ (ל־ von למקוה)."
+        },
+        {
+          "de": "EIN TAUCHBAD,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 9,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "EINE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„Auf“ gibt die hebräische Ortswendung als eine Präposition wieder."
+        },
+        {
+          "de": "DEM WASSER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SCHWIMMENDE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNREINHEIT.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "INBETREFF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 15,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "EINER FLÜSSIGKEIT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "GILT ES",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "HINSICHTLICH IHRES UNREINWERDENS",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ALS UNREIN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND IHRES UNREINMACHENS",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ALS REIN.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "INBETREFF DER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "HÄNDEGILT",
+          "he": [
+            21,
+            25
+          ],
+          "note": "Der zusammengedruckte Quelltoken enthält „Hände“ (ידים) und „gilt“ aus der deutschen Fassung des Urteils טהור."
+        },
+        {
+          "de": "ES",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "HINSICHTLICH IHRES UNREINWERDENS,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "IHRES UNREINMACHENS",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND IHRES REINWERDENS",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ALS REIN.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "[FERNER]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 26,
+          "note": "Die eingeklammerte Überleitung unterteilt die deutsche Aufzählung."
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "GEBIETE,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "INBETREFF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 30,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "EINER ANORDNUNG",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DER SCHRIFTGELEHRTEN,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 33,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "PROFANES,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 35,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "KRIECHTIERE,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 37,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "DEN AUSSATZ,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 39,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "DAS NAZIRAT,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 41,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "DAS ERSTGEBORENE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 42,
+          "note": "Die Ausgabe verbindet zwei Aussagen ausdrücklich."
+        },
+        {
+          "de": "BEI EINEM ZWEIFEI.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 43,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "OPFER.",
+          "he": [
+            43
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "4:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "14057f52f79863a9517c66195451b06cc7e1913f637754cf767529bc691e17e6",
+      "germanMainTextSha256": "73d386deba0f66331525270382b5581769b83e213b080a9385a22e1a10929e18"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "«BEI EINEM ZWEIFEL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 1,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "EINE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Auf“ gibt die hebräische Ortswendung als eine Präposition wieder."
+        },
+        {
+          "de": "DEM WASSER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SCHWIMMENDE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UNREINHEIT.»",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINERLEI OB",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "IN EINEM GEFÄSSE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "AUF DEM ERDBODEN.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 13,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "IN EINEM GEFÄSSE,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SEI ES UNREIN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 15,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "AUF DEM ERDBODEN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SEI ES REIN.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 20,
+          "note": "Goldschmidt ergänzt die Kopula im hebräischen Nominalsatz."
+        },
+        {
+          "de": "DER ZWEIFEL",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BEIM HINEINSTEIGEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "[ENTSTANDEN],",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 20,
+          "note": "Die deutsche Klammer verdeutlicht, wann der Zweifel auftrat."
+        },
+        {
+          "de": "SEI ES UNREIN,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 23,
+          "note": "Goldschmidt ergänzt die Kopula im hebräischen Nominalsatz."
+        },
+        {
+          "de": "DER ZWEIFEL",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "BEIM HERAUFKOMMEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "[ENTSTANDEN],",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 23,
+          "note": "Die deutsche Klammer verdeutlicht, wann der Zweifel auftrat."
+        },
+        {
+          "de": "SEI ES REIN.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SELBST WENN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DER RAUM",
+          "he": [
+            32
+          ],
+          "note": "„Der Raum“ entfaltet das hebräische שם „dort“ als Ortsbezeichnung."
+        },
+        {
+          "de": "NUR",
+          "he": [
+            31,
+            33
+          ],
+          "note": "Das deutsche „nur“ fasst die negative Einschränkung אין … אלא zusammen."
+        },
+        {
+          "de": "FÜR",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DEN MENSCHEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UND DIE UNREINHEIT",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "REICHTE,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SEI ER REIN.",
+          "he": [
+            38
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7
+          ],
+          "reason": "Kaufmann hat den Plural בכלים; Goldschmidt formuliert den Einzelfall im Singular."
+        },
+        {
+          "he": [
+            13
+          ],
+          "reason": "Kaufmann hat den Plural בכלים; Goldschmidt formuliert den Einzelfall im Singular."
+        },
+        {
+          "he": [
+            21
+          ],
+          "reason": "Der Besitzbezug „sein Hinabsteigen“ bleibt im nominalen deutschen Ausdruck unausgesprochen."
+        },
+        {
+          "he": [
+            24
+          ],
+          "reason": "Der Besitzbezug „sein Heraufsteigen“ bleibt im nominalen deutschen Ausdruck unausgesprochen."
+        },
+        {
+          "he": [
+            27
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        },
+        {
+          "he": [
+            35
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "4:9",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f82212cab87f4707817220c60eaa07f37b65313f6fced233d33553f3297ffd7e",
+      "germanMainTextSha256": "a07ddb132435c25ead7128255845edf2b92bb9ea945818f5d0be5e8613bafb72"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "«BEI EINEM ZWEIFEL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "INBETREFF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 2,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "EINER FLÜSSIGKEIT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "GILT ES",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "HINSICHTLICH IHRES UNREINWERDENS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ALS UNREIN.»",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "WENN BEISPIELSWEISE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EIN UNREINER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DEN FUSS",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "REINE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEITEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AUSGESTRECKT HAT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 15,
+          "note": "Die Ausgabe verbindet zwei Aussagen ausdrücklich."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ER SIE BERÜHRT HAT",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "BERÜHRT HAT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 21,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "BEI DIESEM ZWEIFEL",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 23,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            27
+          ],
+          "note": "Die deutsche Besitzkonstruktion benennt den Träger, der hebräisch im Personalsuffix „in seiner Hand“ steht."
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UNREINEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "LAIB",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "IN DER HAND",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "HATTE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND IHN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "REINE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEITEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "GEWORFEN HAT,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            28
+          ],
+          "note": "Goldschmidt spricht vom Werfen. Kaufmann hat ופשטה, das Ausstrecken oder Hinhalten des Laibs, nicht das bei dem späteren Stock verwendete וזרקה."
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 33,
+          "note": "Die Ausgabe verbindet zwei Aussagen ausdrücklich."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ER SIE BERÜHRT HAT",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "BERÜHRT HAT,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 38,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "BEI DIESEM ZWEIFEL",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "«UND IHRES UNREINMACHENS",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "REIN.»",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "WENN BEISPIELSWEISE",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "EINEN STOCK",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "UNREINEN",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEITEN",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "AN DER SPITZE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "IN DER HAND",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "HATTE",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "UND IHN",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "REINE",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "LAIBE",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "GEWORFEN HAT,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 53,
+          "note": "Die Ausgabe verbindet zwei Aussagen ausdrücklich."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ER SIE BERÜHRT HAT",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "BERÜHRT HAT,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 58,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "BEI DIESEM ZWEIFEL",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            59
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            9
+          ],
+          "reason": "Der Akkusativmarker steht vor רגלו und wird im Deutschen nicht eigens wiedergegeben."
+        },
+        {
+          "he": [
+            10
+          ],
+          "reason": "Das Possessivsuffix von רגלו („seinen Fuß“) erscheint im Deutschen als bestimmter Artikel."
+        },
+        {
+          "he": [
+            1
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        },
+        {
+          "he": [
+            7
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        },
+        {
+          "he": [
+            13
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        },
+        {
+          "he": [
+            20
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        },
+        {
+          "he": [
+            25
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        },
+        {
+          "he": [
+            31
+          ],
+          "reason": "Digital Mishnah kennzeichnet hier eine beschädigte Zeichenstelle mit □ (TEI gap, reason=damage). Ein lesbares Kaufmann-Wort für eine deutsche Einzelentsprechung fehlt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "4:10",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "bf03515a5d93c3fbb20929cf5e8ded9849104afb1ebbd0b5f163947338b6010b",
+      "germanMainTextSha256": "1a232c3f12b1b24c29b2227b43a485946f4dbf89215201cf31d2075ba7c0098b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "R.",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "INBETREFF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 4,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "EINER FLÜSSIGKEIT",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SEI ES",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "BEI SPEISEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND BEI GERÄTEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ZUM BEISPIEL.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WENN ES",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 10,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "FÄSSER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 10,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "EINES",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND EINES",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 16,
+          "note": "Die Ausgabe verbindet zwei Aussagen ausdrücklich."
+        },
+        {
+          "de": "MAN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "[MIT WASSER]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 18,
+          "note": "Die Ausgabe nennt den aus dem Fass entnommenen Stoff in Klammern."
+        },
+        {
+          "de": "AUS EINEM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "TEIG",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "BEREITET HAT,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 20,
+          "note": "Die Ausgabe verbindet zwei Aussagen ausdrücklich."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "MAN ES",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "AUS",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DEM UNREINEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ENTNOMMEN HAT",
+          "he": [
+            23
+          ],
+          "note": "עשה bezeichnet das Zubereiten des Teigs. Goldschmidt beschreibt es hier nach der Herkunft des dazu entnommenen Wassers."
+        },
+        {
+          "de": "ODER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DEM",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ENTNOMMEN HAT,",
+          "he": [
+            27
+          ],
+          "note": "Das wiederholte עשה bezeichnet das Zubereiten; die Ausgabe formuliert nach dem Entnehmen des verwendeten Wassers."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 28,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DIES",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEITEN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "BETREFFENDER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 31,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "ZWEIFEL,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WOBEI",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 32,
+          "note": "Die deutsche Fassung schließt die Urteile mit „wobei“ an."
+        },
+        {
+          "de": "ES",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "FÜR SPEISEN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ALS UNREIN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UND FÜR GERÄTE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ALS REIN GILT.",
+          "he": [
+            35
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "4:11",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3ff197381638a7b70640337a8c8b2611c67cd3d529fe5ac96c6e8830b1828307",
+      "germanMainTextSha256": "5645e5f5b8f3a9a189c7e630a2957d90f0def6189e92b37ef30c8e54f59586ec"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "«BEI EINEM ZWEIFEL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "INBETREFF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 1,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "DER HÄNDE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "GILT ES",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HINSICHTLICH IHRES UNREINWERDENS,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IHRES UNREINMACHENS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND IHRES REINWERDENS",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ALS REIN.»",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GEBIETE.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "«BEI EINEM ZWEIFEL",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "INBETREFF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 11,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "EINER ANORDNUNG",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DER SCHRIFTGELEHRTEN.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "»",
+          "he": []
+        },
+        {
+          "de": "[BESTEHT EIN ZWEIFEL, OB]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 13,
+          "note": "Die deutsche Klammer führt die folgenden Fälle als Inhalt des Zweifels ein."
+        },
+        {
+          "de": "ER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNREINE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SPEISEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "GEGESSEN HAT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNREINE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "GETRÄNKE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "GETRUNKEN HAT,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DEM KOPFE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND DEM GRÖSSEREN TEILE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DES KÖRPERS",
+          "he": [
+            21
+          ],
+          "note": "Goldschmidt verdeutlicht das hebräische „der größere Teil von ihm“ durch das Bezugswort Körper."
+        },
+        {
+          "de": "IN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "GESCHÖPFTES",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "GEKOMMENIST,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "LOG",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "GESCHÖPFTES",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "IHM",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DEN KOPF",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DEN GRÖSSEREN TEIL DES KÖRPERS",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "GEKOMMEN SIND,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 34,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "BEI DIESEM ZWEIFEL",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "HANDELT, ES SICH",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UM EINE",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "HAUPTUNREINHEIT,",
+          "he": [
+            39,
+            40
+          ],
+          "note": "Das Kompositum vereint אב (Hauptstufe) und הטומאה (der Unreinheit)."
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 41,
+          "note": "„Auch“ hebt hervor, dass das Urteil für eine rabbinische Anordnung gilt."
+        },
+        {
+          "de": "NACH EINER ANORDNUNG",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DER SCHRIFTGELEHRTEN,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 43,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "BEI DIESEM ZWEIFEL",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            44
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            9
+          ],
+          "reason": "Nach dem öffentlichen Gebiet setzt Kaufmann טהור ausdrücklich als Urteil. Die Übersetzung endet dort nach „Gebiete“."
+        },
+        {
+          "he": [
+            16
+          ],
+          "reason": "Die Konjunktion beim Trinken wird durch die deutsche Aufzählung mit Komma ersetzt."
+        },
+        {
+          "he": [
+            20
+          ],
+          "reason": "Die deutsche Wendung „dem Kopfe“ setzt einen bestimmten Artikel an die Stelle des Possessivsuffixes."
+        },
+        {
+          "he": [
+            28
+          ],
+          "reason": "Das zweite על ist vor „den größeren Teil“ im Deutschen nicht wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "4:12",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f75738f6b819a44f6c9f48eb13f92ae50b6114ca4dcb55d1c98b0855a1c393f0",
+      "germanMainTextSha256": "a080876717a89b2a739c504a2ffe6a4751411af260384126c3e5ea1d44b9ff88"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "«BEI EINEM ZWEIFEL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 1,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "PROFANES.»",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DAS IST",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIE REINHEIT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DURCH FERNHALTUNG.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "«BEI EINEM ZWEIFEL",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 6,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "KRIECHTIERE.»",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MAN RICHTE SICH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 7,
+          "note": "Die deutsche Ausgabe ergänzt das Entscheidungsverb zur hebräischen Maßangabe „wie zum Zeitpunkt“."
+        },
+        {
+          "de": "NACH DER ZEIT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DER AUFFINDUNG.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "«BEI EINEM ZWEIFEL",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 10,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "DEN AUSSATZ.»",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ANFÄNGLICH,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "NOCH NICHT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "FESTGESTELLT WORDEN IST;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "NACHDEM",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 17,
+          "note": "Der Übersetzer verdeutlicht den Gegensatz nach Feststellung der Unreinheit."
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "FESTGESTELLT WORDEN IST,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "«BEI EINEM ZWEIFEL",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 22,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "DAS NAZIRAT.»",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ESIST IHM ERLAUBT.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "«BEI EINEM ZWEIFEL",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 25,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "DAS ERSTGEBORENE.»",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EINERLEI OB",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ERSTGEBORENE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "VON MENSCHEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ERSTGEBORENE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "VOM VIEH,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "VOM UNREINEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "VOM REINEN,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DENN WER",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "VON SEINEM NÄCHSTEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "FORDERT,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DEN BEWEIS",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ZU ERBRINGEN.",
+          "he": [
+            38
+          ],
+          "note": "Das hebräische „auf ihm“ bezeichnet die Beweislast. „Hat … zu erbringen“ entfaltet diese Verpflichtung."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "Kaufmann hat ausdrücklich „anfänglich rein“ (כתחילה טהור). Goldschmidt nennt vor Feststellung der Unreinheit nur die zeitliche Bedingung, ohne das Wort „rein“."
+        },
+        {
+          "he": [
+            8
+          ],
+          "reason": "Das hebräische Suffix מציאתן (ihr Auffinden) wird durch einen bestimmten Artikel vertreten."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "4:13",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "62da78963a1cd15ef87e54b71672e1827c61d8f38e58a71b4d4be3bd87b18d9d",
+      "germanMainTextSha256": "209a124d56edc9f528a66bb56db32691138e9a383b55552ad315e1460a5d2101"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "«BEI EINEM ZWEIFEL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 1,
+          "note": "Die deutsche Präposition macht das Verhältnis des Zweifels zu seinem Gegenstand ausdrücklich."
+        },
+        {
+          "de": "OPFER.»",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINE FRAU",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "FÜNF",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ZWEIFELHAFTE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "GEBURTSFÄLLEODER",
+          "he": [
+            7
+          ],
+          "note": "Der Quelltoken enthält „Geburtsfälle“ zu לידות und den in Kaufmann nicht ausgedrückten Anschluss „oder“."
+        },
+        {
+          "de": "FÜNF",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ZWEIFELHAFTE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "FLUSSFÄLLE,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 11,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "BRINGE SIE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "OPFER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND SIE DARF",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "VON SCHLACHTOPFERN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ESSEN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 17,
+          "note": "Goldschmidt formuliert den Rest, השאר, als Gegenstand der Verpflichtung."
+        },
+        {
+          "de": "DER ÜBRIGEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "BESTEHT",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "FÜR SIE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "KEINE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "VERPFLICHTUNG.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4
+          ],
+          "reason": "Die hebräische Wendung שיש עליה „auf ihr liegen“ wird beim ersten Fall im einfachen deutschen „hat“ ausgedrückt. Für עליה steht keine eigene Wendung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "5:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "9fea43ad2245a45540f53c4341d3b679ad0e26cebabe9b2143e2ce3a0c374811",
+      "germanMainTextSha256": "04bce08659d43d9c79730ff1729cabd756dbaa19b2f0c79fe561d014f75490b2"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "EIN KRIECHTIER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND EIN FROSCH",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 2,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "BEFINDEN,",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 2,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "EIN OLIVENGROSSES",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINEM TOTEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND EIN OLIVENGROSSES",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINEM AASE,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "EIN KNOCHEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EINEM TOTEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND EIN KNOCHEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EINEM AASE,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINE ERDSCHOLLE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "REINEM",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "BODEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND EINE ERDSCHOLLE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "EINEM GRÄBERPFLUGE,",
+          "he": [
+            27,
+            28
+          ],
+          "note": "„Gräberpflug“ benennt das בית הפרס, ein durch Pflügen verunreinigtes Gräberfeld."
+        },
+        {
+          "de": "EINE ERDSCHOLLE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "REINEM",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "BODEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UND EINE ERDSCHOLLE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "AUS DEM LANDE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "WELTLICHEN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 22,
+          "note": "Der Übersetzer verdeutlicht, dass die fremden Völker gemeint sind. Kaufmann hat nur העמים."
+        },
+        {
+          "de": "VÖLKER,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "WENN ES",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 29,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "STEGE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 29,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "EINER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UND EINER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 35,
+          "note": "Die Ausgabe verbindet zwei Aussagen ausdrücklich."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "GEGANGEN IST",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "WEISS,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "WELCHEN",
+          "he": [
+            40,
+            41
+          ],
+          "note": "„Welchen“ entspricht der hebräischen Frage באי זה nach dem gewählten Weg."
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ER GEGANGEN IST,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 44,
+          "note": "Die Ausgabe koordiniert die Alternativen ausdrücklich mit „oder“. Bei Kaufmann stehen sie nebeneinander."
+        },
+        {
+          "de": "ER",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "BEZELTER HAT",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "WEISS,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "WELCHES",
+          "he": [
+            51,
+            52
+          ],
+          "note": "Das deutsche Fragepronomen gibt die zweiteilige Frage אי זה wieder."
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ER BEZELTET HAT,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 55,
+          "note": "Die Ausgabe koordiniert die Alternativen ausdrücklich mit „oder“. Bei Kaufmann stehen sie nebeneinander."
+        },
+        {
+          "de": "ER",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "GESCHÜTTELT HAT",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "WEISS,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "WELCHES",
+          "he": [
+            60,
+            61
+          ],
+          "note": "Das deutsche Fragepronomen gibt באי זה wieder."
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "ER GESCHÜTTELT HAT,",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 66,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 64,
+          "note": "Goldschmidt führt den Urheber der Entscheidung mit „nach“ an. Bei Kaufmann ist er das Subjekt."
+        },
+        {
+          "de": "R.",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            65
+          ],
+          "note": "Goldschmidt schreibt Aqiba. Kaufmann nennt an dieser Stelle יהושע (Josua). Erst die folgende Mischna nennt auch bei Kaufmann עקיבה."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 67,
+          "note": "Goldschmidt führt den Urheber der Entscheidung mit „nach“ an. Bei Kaufmann ist er das Subjekt."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            68
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4
+          ],
+          "reason": "Die Überleitung וכן vor der ersten Mengenangabe bleibt in der deutschen Aufzählung unausgedrückt."
+        },
+        {
+          "he": [
+            45
+          ],
+          "reason": "Das deutsche transitive Verb „bezelten“ steht ohne die hebräische Präposition על."
+        },
+        {
+          "he": [
+            50
+          ],
+          "reason": "Das Ziel des Überzeltens steht in der deutschen Frage im Akkusativ; על wird nicht gesondert ausgedrückt."
+        }
+      ]
+    },
+    "note": "Bei den Erdschollen steht der Fall des gepflügten Gräberfeldes bei Goldschmidt vor dem Fall des Völkerlandes. Kaufmann hat die umgekehrte Reihenfolge; die beiden Vergleiche sind nach ihrem Inhalt zugeordnet."
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "5:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "018b9e927ea14451cb5cd0a9a35bd8dc4e950277dab97a9637810e26673079ed",
+      "germanMainTextSha256": "66151bcd54f8d4dbe56a541a8fb3a68c3a90428db2b3caae78ad932ff35ae07c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "EINERLEI OB",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ER SAGT,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ER HABE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WISSE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ABER NICHT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UNREIN WAR",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "REIN WAR,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 12,
+          "note": "Die Ausgabe koordiniert die Alternativen ausdrücklich mit „oder“. Bei Kaufmann stehen sie nebeneinander."
+        },
+        {
+          "de": "[ER SAGT],",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 12,
+          "note": "Die Klammer wiederholt die zuvor genannte Redeeinleitung."
+        },
+        {
+          "de": "ER HABE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 12,
+          "note": "Die Ausgabe setzt das unbestimmte Objekt eigens. Kaufmann nennt erst bei der folgenden Frage die zwei Möglichkeiten."
+        },
+        {
+          "de": "VON BEIDEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WISSE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ABER NICHT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WELCHES",
+          "he": [
+            15,
+            16
+          ],
+          "note": "Das Fragepronomen entspricht באי זה."
+        },
+        {
+          "de": "ER BERÜHRT HAT:",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 19,
+          "note": "Goldschmidt führt den Urheber der Entscheidung mit „nach“ an. Bei Kaufmann ist er das Subjekt."
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "IST ER UNREIN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 22,
+          "note": "Goldschmidt führt den Urheber der Entscheidung mit „nach“ an. Bei Kaufmann ist er das Subjekt."
+        },
+        {
+          "de": "DEN WESSEN",
+          "he": [
+            22
+          ],
+          "note": "„WESSEN“ steht in der überlieferten deutschen Datei für die Weisen (חכמ׳)."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ERKLÄRT ES",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "IN ALL DIESEN FÄLLEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ALS UNREIN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 29,
+          "note": "„Nur“ verdeutlicht die Ausnahme von „allen“ im folgenden Wegfall."
+        },
+        {
+          "de": "IM FALLE VON DEN STEGEN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ALS REIN,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "MENSCHEN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ZU GEHEN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "PFLEGEN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "NICHT ABER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ZU BERÜHREN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "PFLEGEN.",
+          "he": [
+            34
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            10
+          ],
+          "reason": "Beim zweiten Prädikat „rein war“ wird das Subjekt הוא nicht wiederholt."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "Kaufmann hat בשביל im Singular („beim Weg“). Die deutsche Ausgabe gebraucht den Plural."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "5:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b6585bd87a6d44f2647bda835b2c30ac76cd2a7496fa8145ecadcdeb680b72fa",
+      "germanMainTextSha256": "6d5383d333ef2158f128285c5f96a0f1b084da202ecc2887db9f999d62d88a10"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN ES",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "STEGE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "EINER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND EINER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 6,
+          "note": "Die Ausgabe verbindet zwei Aussagen ausdrücklich."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GEGANGEN IST,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "REINE SPEISEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ZUBEREITET HAT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND SIE GEGESSEN WORDEN SIND,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DANN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 12,
+          "note": "Der Übersetzer ordnet die folgende Besprengung zeitlich ein."
+        },
+        {
+          "de": "SICH BESPRENGEN LIESS,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DIES WIEDERHOLT HAT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EIN TAUCHBAD GENOMMEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 15,
+          "note": "Die Ausgabe verbindet zwei Aussagen ausdrücklich."
+        },
+        {
+          "de": "REINHEIT ERLANGT HAT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND DARAUF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 16,
+          "note": "Die Übersetzung verbindet den erneuten Weggang ausdrücklich mit dem abgeschlossenen Reinigungsverfahren."
+        },
+        {
+          "de": "DEN ANDEREN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "GEGANGEN IST",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "REINE SPEISEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ZUBEREITET HAT,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DIE ERSTEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "NOCH VORHANDEN,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 28,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "BEFINDEN SICH",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DIESE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND JENE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "IN DER SCHWEBE.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "HAT ER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DAZWISCHEN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "KEINE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "REINHEIT ERLANGT,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 34,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "BEFINDEN SICH",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DIE ERSTEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "IN DER SCHWEBE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND DIE ANDEREN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "SIND ZU VERBRENNEN.",
+          "he": [
+            36
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            23
+          ],
+          "reason": "Die Bedingung אם ist in der deutschen Inversion „sind die ersten …“ ausgedrückt."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "Die Bedingung אם ist in der Inversion „hat er …“ ausgedrückt."
+        },
+        {
+          "he": [
+            9
+          ],
+          "reason": "Das Waw vor dem Zubereiten wird im Deutschen durch Komma fortgeführt."
+        },
+        {
+          "he": [
+            13
+          ],
+          "reason": "Das Waw beim wiederholten Besprengen wird im Deutschen durch Komma fortgeführt."
+        },
+        {
+          "he": [
+            14
+          ],
+          "reason": "Das Waw vor dem Tauchbad wird im Deutschen durch Komma fortgeführt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "5:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3db4b4e3c4841077885c2466b6433a5c25cda2815b71a4e6926774554e365e35",
+      "germanMainTextSha256": "5c9d818646b413c9d0381ea83dd3c64650b1e8a8323a0ff93d8746072d26cb8f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "EIN KRIECHTIER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND EIN FROSCH",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 2,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "BEFINDEN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 2,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "UND JEMAND",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "BERÜHRT HAT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "REINE SPEISEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ZUBEREITET HAT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND SIE GEGESSEN WORDEN SIND,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND NACHDEM",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 10,
+          "note": "Goldschmidt stellt das Tauchen ausdrücklich als Vorbedingung der zweiten Berührung dar."
+        },
+        {
+          "de": "ER EIN TAUCHBAD GENOMMEN HAT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DAS ZWEITE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "BERÜHRT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "REINE SPEISEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ZUBEREITET HAT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DIE ERSTEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "NOCH VORHANDEN,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 23,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "BEFINDEN SICH",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DIESE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND JENE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "IN DER SCHWEBE.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "HAT ER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DAZWISCHEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "KEIN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "TAUCHBAD GENOMMEN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 29,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "BEFINDEN SICH",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DIE ERSTEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "IN DER SCHWEBE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 30,
+          "note": "Die Ausgabe verbindet zwei Aussagen ausdrücklich."
+        },
+        {
+          "de": "DIE ANDEREN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SIND ZU VERBRENNEN.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            18
+          ],
+          "reason": "Die Bedingung אם wird durch Verb-Erst-Stellung im Deutschen wiedergegeben."
+        },
+        {
+          "he": [
+            24
+          ],
+          "reason": "Die Bedingung אם wird durch Verb-Erst-Stellung im Deutschen wiedergegeben."
+        },
+        {
+          "he": [
+            7
+          ],
+          "reason": "Das Waw vor dem Zubereiten wird im Deutschen durch Komma fortgeführt."
+        },
+        {
+          "he": [
+            11
+          ],
+          "reason": "Die Verbindung des Tauchens mit der zweiten Berührung ist im Deutschen als Nebensatz mit „nachdem“ gestaltet."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "5:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b01541b3791740a8f829d0730b77504b80da1a9eed01167fd46c67f1a59b6a84",
+      "germanMainTextSha256": "f5766d8b4da6598e1f74ce002adda459afc22a053b6a0eb2a4a0810022622ead"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN ES",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "STEGE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "EINER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND EINER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 6,
+          "note": "Die Ausgabe verbindet zwei Aussagen ausdrücklich."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GEGANGEN IST",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "REINE SPEISEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ZUBEREITET HAT,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 11,
+          "note": "Die Ausgabe markiert die Abfolge der beiden Personen."
+        },
+        {
+          "de": "EIN ANDERER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "GEKOMMEN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DEN ANDEREN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "GEGANGEN IST",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "REINE SPEISEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ZUBEREITET HAT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 28,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "SIND SIE,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 19,
+          "note": "Der Aussagesatz R. Jehudas ist deutsch in eine eingeschobene Redeeinleitung umgebildet."
+        },
+        {
+          "de": "R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DER EINE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "GESONDERT",
+          "he": [
+            23,
+            24
+          ],
+          "note": "„Gesondert“ ersetzt die Wendung בפני עצמו „für sich selbst“."
+        },
+        {
+          "de": "UND DER ANDERE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "GESONDERT",
+          "he": [
+            26,
+            27
+          ],
+          "note": "„Gesondert“ ersetzt בפני עצמו."
+        },
+        {
+          "de": "BEFRAGT WIRD,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 29,
+          "note": "Die Ausgabe verbindet zwei Aussagen ausdrücklich."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "BEIDE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "GLEICHZEITIG",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "BEFRAGT WERDEN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SIE SEIEN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            41
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "Die Bezeichnung חבירו („sein Gefährte“) erscheint als unbestimmtes „ein anderer“ ohne Besitzbezug."
+        },
+        {
+          "he": [
+            13
+          ],
+          "reason": "Das Waw vor dem zweiten Weggang wird durch ein Komma fortgeführt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "5:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "73513d34731225364cb320b8b2e91962ff86c429af6b911ff62ec23e38866e3c",
+      "germanMainTextSha256": "b1cf6edc2e55768a7708e045d4318b8ed64d474b3150689a2ed95e826a215d27"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "VON",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Die deutsche Wendung stellt die beiden Laibe der Auswahl „einen von ihnen“ voran."
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "LAIBEN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND EINER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "GEGESSEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "REINE SPEISEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ZUBEREITET HAT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 12,
+          "note": "Die Ausgabe verdeutlicht die Abfolge der beiden Personen."
+        },
+        {
+          "de": "EIN ANDERER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "GEKOMMEN IST",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DEN ANDEREN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "GEGESSEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "REINE SPEISEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ZUBEREITET HAT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 30,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "SIND SIE,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 21,
+          "note": "Der Aussagesatz R. Jehudas ist deutsch als Einschub formuliert."
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "GESONDERT",
+          "he": [
+            25,
+            26
+          ],
+          "note": "Das Adverb ersetzt בפני עצמו „für sich selbst“."
+        },
+        {
+          "de": "UND DER ANDERE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "GESONDERT",
+          "he": [
+            28,
+            29
+          ],
+          "note": "Das Adverb ersetzt בפני עצמו."
+        },
+        {
+          "de": "BEFRAGT WIRD,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 31,
+          "note": "Die Übersetzung eröffnet die zweite Möglichkeit mit einer ausdrücklichen Bedingung."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "GLEICHZEITIG",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "BEFRAGT WERDEN,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "SIE SEIEN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            42
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7
+          ],
+          "reason": "Der hebräische Akkusativmarker vor „einen“ hat kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            15
+          ],
+          "reason": "Der hebräische Akkusativmarker vor „den anderen“ hat kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            13
+          ],
+          "reason": "חבירו, „sein Gefährte“, wird ohne den hebräischen Besitzbezug als „ein anderer“ übersetzt."
+        },
+        {
+          "he": [
+            32
+          ],
+          "reason": "Die Zweizahl von שניהן („sie beide“) bleibt im deutschen „sie“ unausgesprochen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "5:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "5302011c43c2e52e92b3acc5fc8d4fd23e6b5ecfd0531cb818c21a5be1ca857a",
+      "germanMainTextSha256": "8b37b1d3ac2974ce43ac7618f4827a5176c598e64915ffb913106c2bb52dcf1d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "GESESSEN HAT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINERGEKOMMEN",
+          "he": [
+            5,
+            4
+          ],
+          "note": "Der Quelltoken verbindet „einer“ (אחר) und „gekommen“ (בא)."
+        },
+        {
+          "de": "IST",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "IHM",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DIE KLEIDER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GETRETEN HAT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "AUSGESPUCKT HAT",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND ER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DEN SPEICHEL",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "BERÜHRT HAT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 15,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DES SPEICHELS",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DIE HEBE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ZU VERBRENNEN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND HINSICHTLICH",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DER KLEIDER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "RICHTE MAN SICH",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DER MEHRHEIT.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            22
+          ],
+          "note": "Die Übersetzung setzt eine Lesung wie הרוב („die Mehrheit“) voraus. Die Kaufmann-Transkription bietet הרוק („der Speichel“)."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 23,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "GESCHLAFEN HAT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND AUFGESTANDEN IST,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 28,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SEINE SACHEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "–SO",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "MEÍR;",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 33,
+          "note": "Goldschmidt führt den Urheber der Entscheidung mit „nach“ an. Bei Kaufmann ist er das Subjekt."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 35,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "NACHTS",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "BERÜHRT HAT",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "WEISS,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "DIESER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 41,
+          "note": "Das deutsche Demonstrativpronomen wiederholt den zuvor Berührten als Subjekt."
+        },
+        {
+          "de": "GELEBT HAT",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "TOT WAR,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "UND AM MORGEN",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "AUFSTEHT",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "UND IHN",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "TOT",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "FINDET,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 50,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 48,
+          "note": "Goldschmidt führt den Urheber der Entscheidung mit „nach“ an. Bei Kaufmann ist er das Subjekt."
+        },
+        {
+          "de": "R.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "MEÍR",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 51,
+          "note": "Goldschmidt führt den Urheber der Entscheidung mit „nach“ an. Bei Kaufmann ist er das Subjekt."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "DENN BEI ALLEN",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "UNREINHEITEN",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "RICHTE MAN SICH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 55,
+          "note": "Goldschmidt ergänzt das Entscheidungsverb zur hebräischen Zeitbestimmung."
+        },
+        {
+          "de": "NACH DER ZEIT",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "DER AUFFINDUNG.",
+          "he": [
+            56
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            16
+          ],
+          "reason": "Der Akkusativmarker vor der Hebe hat kein deutsches Gegenwort."
+        },
+        {
+          "he": [
+            12
+          ],
+          "reason": "Der hebräische Besitzbezug „seinen Speichel“ ist deutsch durch den bestimmten Artikel wiedergegeben."
+        },
+        {
+          "he": [
+            14
+          ],
+          "reason": "Der hebräische Besitzbezug bleibt in „des Speichels“ unausgesprochen."
+        },
+        {
+          "he": [
+            19
+          ],
+          "reason": "Der hebräische Besitzbezug bleibt in „der Kleider“ unausgesprochen."
+        },
+        {
+          "he": [
+            56
+          ],
+          "reason": "Das Suffix von „ihrer Auffindung“ wird deutsch nicht wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "5:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "33da9e49a6c35a82a8ff5fa83384d1722026b86e78272a53285ca28d558acfb9",
+      "germanMainTextSha256": "b419c756f88ce704a5f2d778e22894710764fdafa2daadabf821806caa28062e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 2,
+          "note": "Die deutsche Wendung ergänzt ein Verb zu der hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "EINE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "BLÖDE,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINE NICHTJÜDIN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SAMARITANERININ",
+          "he": [
+            6,
+            2
+          ],
+          "note": "Das zusammengezogene „Samaritanerin in“ umfasst die כותות und die Ortspräposition ב־ des vorgezogenen בעיר."
+        },
+        {
+          "de": "DER STADT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 10,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SPEICHEL",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "IN DER STADT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 11,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EINE FRAU",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DIE KLEIDER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "GETRETEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "MIT IHM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AUF EINEM SCHIFFE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "GESESSEN HAT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 26,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "SIND,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SIE IHN KENNT,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DASS ER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "HEBE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ISST,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SEINE KLEIDER",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WENN ABER",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "NICHT,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 29,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "MUSS ER SIE BEFRAGEN.",
+          "he": [
+            29
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3
+          ],
+          "reason": "Die erste Alternative או steht in der deutschen Liste nur als Komma."
+        },
+        {
+          "he": [
+            15
+          ],
+          "reason": "Das hebräische Suffix „seine Kleider“ wird deutsch durch das Dativpronomen „einem“ am Satzanfang aufgefangen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "5:9",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "c4c3e84c442e8d13fc77ca2ee6fde3348abf0f3cb447521ca713343888d039eb",
+      "germanMainTextSha256": "3470e0cf3369912c5033132e97b16a79fc056b0859d8f99f5875b5890eec2fe3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "EIN ZEUGE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ER SEI UNREIN GEWORDEN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND ER SELBER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ER SEI",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UNREIN GEWORDEN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 7,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST ER REIN.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 8,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ER SEI UNREIN GEWORDEN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND ER SELBER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ER SEI",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNREIN GEWORDEN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 17,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 15,
+          "note": "Goldschmidt führt den Urheber der Entscheidung mit „nach“ an. Bei Kaufmann ist er das Subjekt."
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "MEÍR",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND DIE WEISEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SEI",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "FÜR",
+          "he": [
+            22,
+            23
+          ],
+          "note": "Die Wendung על ידי gibt mit עצמו den Bezug „in eigener Sache“ an. Eine wörtliche Hand-Bezeichnung steht im Deutschen nicht."
+        },
+        {
+          "de": "SICH SELBER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "GLAUBHAFT.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 25,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "EIN ZEUGE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ER SEI UNREIN GEWORDEN,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND ZWEI",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ER SEI",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UNREIN GEWORDEN,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "EINERLEI OB",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            33,
+            34
+          ],
+          "note": "Das deutsche Kompositum bezeichnet die Domäne רשות היחיד, das Gebiet des Einzelnen."
+        },
+        {
+          "de": "ODER",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "GEBIETE,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 38,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST ER REIN.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 39,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ER SEI UNREIN GEWORDEN,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UND EINER",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ER SEI",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "UNREIN GEWORDEN,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "EINERLEI OB",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            47,
+            48
+          ],
+          "note": "Das deutsche Kompositum bezeichnet die Domäne רשות היחיד, das Gebiet des Einzelnen."
+        },
+        {
+          "de": "ODER",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "GEBIETE,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 52,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST ER UNREIN.",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 53,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "EIN ZEUGE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "ER SEI UNREIN GEWORDEN,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "UND EIN ZEUGE",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "ER SEI",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "UNREIN GEWORDEN,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "EIN WEIB",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "ER SEI UNREIN GEWORDEN,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "UND EIN WEIB",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "ER SEI",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "UNREIN GEWORDEN,",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 69,
+          "note": "„So“ eröffnet die deutsche Folgeaussage."
+        },
+        {
+          "de": "IST ER,",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 67,
+          "note": "Die deutsche Fallkonstruktion ergänzt eine Konditionalpartikel."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "PRIVATGEBIET,",
+          "he": [
+            67,
+            68
+          ],
+          "note": "Das deutsche Kompositum bezeichnet die Domäne רשות היחיד, das Gebiet des Einzelnen."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 70,
+          "note": "Goldschmidt leitet die zweite örtliche Bedingung ausdrücklich ein."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "GEBIETE,",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            72
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "Die direkte Anrede „du bist unrein geworden“ wird als indirekte Rede in der dritten Person wiedergegeben."
+        },
+        {
+          "he": [
+            6
+          ],
+          "reason": "Die Antwort „ich bin nicht unrein geworden“ steht bei Goldschmidt in indirekter Rede."
+        },
+        {
+          "he": [
+            10
+          ],
+          "reason": "Die direkte Anrede der zwei Zeugen wird zur Aussage über den Betroffenen in der dritten Person."
+        },
+        {
+          "he": [
+            14
+          ],
+          "reason": "Die Antwort des Betroffenen in der ersten Person wird als indirekte Rede wiedergegeben."
+        }
+      ]
+    }
+  }
+]

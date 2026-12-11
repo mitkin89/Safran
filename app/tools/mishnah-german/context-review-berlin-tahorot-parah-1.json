@@ -1,0 +1,1962 @@
+[
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "d3bf123d8e5cd569d16fa78b02c07a4f3b6a57e4550ffa8da63d5bec268dd963",
+      "germanMainTextSha256": "9f0d84db1000f757f2dacad375893215d5a0fbe79a68370e3f4ba1b28412ce41"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "R.",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Das Kalb",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "darf nur",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „darf nur“ im deutschen Satz zu בת."
+        },
+        {
+          "de": "erstjährig",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Das deutsche „erstjährig“ gibt den Ausdruck בת שנתה gemeinsam wieder."
+        },
+        {
+          "de": "sein,",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „sein,“ im deutschen Satz zu בת."
+        },
+        {
+          "de": "und die Kuh",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "zweitjährig;",
+          "he": [
+            7,
+            8
+          ],
+          "note": "Das deutsche „zweitjährig;“ gibt den Ausdruck בת שתים gemeinsam wieder."
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Das Kalb",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "darf",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „darf“ im deutschen Satz zu בת."
+        },
+        {
+          "de": "zweitjährig",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Das deutsche „zweitjährig“ gibt den Ausdruck בת שתים gemeinsam wieder."
+        },
+        {
+          "de": "sein,",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „sein,“ im deutschen Satz zu בת."
+        },
+        {
+          "de": "die Kuh",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "drittjährig",
+          "he": [
+            15,
+            16
+          ],
+          "note": "Das deutsche „drittjährig“ gibt den Ausdruck בת שלוש gemeinsam wieder."
+        },
+        {
+          "de": "oder",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "viertjährig;",
+          "he": [
+            18,
+            19
+          ],
+          "note": "Das deutsche „viertjährig;“ gibt den Ausdruck בת ארבע gemeinsam wieder."
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Meïr",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Auch",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "fünftjährig.",
+          "he": [
+            24,
+            25
+          ],
+          "note": "Das deutsche „fünftjährig.“ gibt den Ausdruck בת חמש gemeinsam wieder."
+        },
+        {
+          "de": "Tauglich",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ist auch",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „ist auch“ im deutschen Satz zu כשירה."
+        },
+        {
+          "de": "eine ältere,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "lässt man",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "stehen,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "es könnten",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "sich schwarze",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Haare",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe ergänzt „Haare“ im deutschen Satz zu תשחיר."
+        },
+        {
+          "de": "zeigen,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "untauglich wird.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Es sagte",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Josua:",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "„Ich habe",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            39,
+            41
+          ],
+          "note": "Das deutsche „nur“ gibt den Ausdruck לא אלא gemeinsam wieder."
+        },
+        {
+          "de": "gehört,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "[die Kuh muss]",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Berliner Ausgabe ergänzt „[die Kuh muss]“ im deutschen Satz zu שלשית."
+        },
+        {
+          "de": "eine",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Berliner Ausgabe ergänzt „eine“ im deutschen Satz zu שלשית."
+        },
+        {
+          "de": "שלישת",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "[sein]“.",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Berliner Ausgabe ergänzt „[sein]“.“ im deutschen Satz zu שלשית."
+        },
+        {
+          "de": "Darauf",
+          "he": [],
+          "displayAt": 43,
+          "note": "Die Berliner Ausgabe ergänzt „Darauf“ im deutschen Satz zu אמרו."
+        },
+        {
+          "de": "sagte man",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "zu ihm:",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "„Warum",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "gebrauchst du",
+          "he": [],
+          "displayAt": 46,
+          "note": "Die Berliner Ausgabe ergänzt „gebrauchst du“ im deutschen Satz zu הלשון."
+        },
+        {
+          "de": "den Ausdruck",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "שְׁלשִׁית",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "“?",
+          "he": [],
+          "displayAt": 47,
+          "note": "Die Berliner Ausgabe ergänzt „“?“ im deutschen Satz zu שלשית."
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die Berliner Ausgabe ergänzt „Da“ im deutschen Satz zu אמ'."
+        },
+        {
+          "de": "sagte er",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "zu ihnen:",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "„So",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "habe ich es vernommen,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ohne weitere Erklärung“.",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 53,
+          "note": "Die Berliner Ausgabe ergänzt „Da“ im deutschen Satz zu אמ'."
+        },
+        {
+          "de": "sagte",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "Ben",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "Asai:",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "„Ich",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "werde es erklären.",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "du",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "ׂשְלִישִית",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "sagst,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "so [ist gemeint, die dritte]",
+          "he": [],
+          "displayAt": 61,
+          "note": "Die Berliner Ausgabe ergänzt „so [ist gemeint, die dritte]“ im deutschen Satz zu שלישית."
+        },
+        {
+          "de": "unter anderen",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "bei einer Zählung,",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "wenn du",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 64,
+          "note": "Die Berliner Ausgabe ergänzt „aber“ im deutschen Satz zu וכשאתה."
+        },
+        {
+          "de": "שְלישִית",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "sagst,",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "so [ist gemeint]",
+          "he": [],
+          "displayAt": 67,
+          "note": "Die Berliner Ausgabe ergänzt „so [ist gemeint]“ im deutschen Satz zu בת."
+        },
+        {
+          "de": "eine drittjährige“.",
+          "he": [
+            67,
+            68,
+            69
+          ],
+          "note": "Das deutsche „eine drittjährige“.“ gibt den Ausdruck בת שלוש שנים gemeinsam wieder."
+        },
+        {
+          "de": "Ein gleiches",
+          "he": [
+            70,
+            71
+          ],
+          "note": "Das deutsche „Ein gleiches“ gibt den Ausdruck כיוצא בו gemeinsam wieder."
+        },
+        {
+          "de": "über den Ausdruck",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "כֶּרֶם",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "רְבָעִי.",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "Man sagte",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "zu ihm:",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "„Warum",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [],
+          "displayAt": 78,
+          "note": "Die Berliner Ausgabe ergänzt „wird“ im deutschen Satz zu הלשון."
+        },
+        {
+          "de": "der Ausdruck",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "רְבָעִי",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "gebraucht“?",
+          "he": [],
+          "displayAt": 78,
+          "note": "Die Berliner Ausgabe ergänzt „gebraucht“?“ im deutschen Satz zu הלשון."
+        },
+        {
+          "de": "Darauf",
+          "he": [],
+          "displayAt": 80,
+          "note": "Die Berliner Ausgabe ergänzt „Darauf“ im deutschen Satz zu אמ'."
+        },
+        {
+          "de": "sagte er",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "zu ihnen:",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "„So",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "habe ich es vernommen,",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "ohne weitere Erklärung“.",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 85,
+          "note": "Die Berliner Ausgabe ergänzt „Da“ im deutschen Satz zu אמ'."
+        },
+        {
+          "de": "sagte",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "Ben",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "Asai:",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "Ich",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "werde es erklären.",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "du",
+          "he": [
+            92
+          ]
+        },
+        {
+          "de": "רְבִיעִי",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "sagst,",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "dann [ist gemeint, der vierte]",
+          "he": [],
+          "displayAt": 93,
+          "note": "Die Berliner Ausgabe ergänzt „dann [ist gemeint, der vierte]“ im deutschen Satz zu רביעי."
+        },
+        {
+          "de": "unter anderen",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "bei einer Zählung,",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "wenn du",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 96,
+          "note": "Die Berliner Ausgabe ergänzt „aber“ im deutschen Satz zu וכשאתה."
+        },
+        {
+          "de": "רְבָעִי",
+          "he": [
+            98
+          ]
+        },
+        {
+          "de": "sagst,",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "dann [ist gemeint],",
+          "he": [],
+          "displayAt": 99,
+          "note": "Die Berliner Ausgabe ergänzt „dann [ist gemeint],“ im deutschen Satz zu בן."
+        },
+        {
+          "de": "einer",
+          "he": [
+            99
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            99
+          ]
+        },
+        {
+          "de": "vierten",
+          "he": [
+            100
+          ]
+        },
+        {
+          "de": "Jahre.",
+          "he": [
+            101
+          ]
+        },
+        {
+          "de": "Ein gleiches",
+          "he": [
+            102,
+            103
+          ],
+          "note": "Das deutsche „Ein gleiches“ gibt den Ausdruck כיוצא בו gemeinsam wieder."
+        },
+        {
+          "de": "über den Ausspruch:",
+          "he": [
+            104
+          ]
+        },
+        {
+          "de": "Wer",
+          "he": [
+            105
+          ]
+        },
+        {
+          "de": "in einem",
+          "he": [
+            106
+          ]
+        },
+        {
+          "de": "aussätzigen",
+          "he": [
+            107
+          ]
+        },
+        {
+          "de": "Hause",
+          "he": [
+            106
+          ]
+        },
+        {
+          "de": "ein halbes Brot",
+          "he": [
+            108
+          ]
+        },
+        {
+          "de": "gegessen hat",
+          "he": [
+            105
+          ]
+        },
+        {
+          "de": "von dreien",
+          "he": [
+            109
+          ]
+        },
+        {
+          "de": "aus einem Kab.",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "Man sagte",
+          "he": [
+            111
+          ]
+        },
+        {
+          "de": "zu ihm:",
+          "he": [
+            112
+          ]
+        },
+        {
+          "de": "„Sage:",
+          "he": [],
+          "displayAt": 113,
+          "note": "Die Berliner Ausgabe ergänzt „„Sage:“ im deutschen Satz zu משמונה."
+        },
+        {
+          "de": "von achtzehn",
+          "he": [
+            113,
+            114
+          ],
+          "note": "Das deutsche „von achtzehn“ gibt den Ausdruck משמונה עשרה gemeinsam wieder."
+        },
+        {
+          "de": "aus einem Seah“.",
+          "he": [
+            115
+          ]
+        },
+        {
+          "de": "Darauf",
+          "he": [],
+          "displayAt": 116,
+          "note": "Die Berliner Ausgabe ergänzt „Darauf“ im deutschen Satz zu אמ'."
+        },
+        {
+          "de": "sagte er",
+          "he": [
+            116
+          ]
+        },
+        {
+          "de": "zu ihnen:",
+          "he": [
+            117
+          ]
+        },
+        {
+          "de": "„So",
+          "he": [
+            118
+          ]
+        },
+        {
+          "de": "habe ich es vernommen,",
+          "he": [
+            119
+          ]
+        },
+        {
+          "de": "ohne weitere Erklärung“.",
+          "he": [
+            120
+          ]
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 121,
+          "note": "Die Berliner Ausgabe ergänzt „Da“ im deutschen Satz zu אמ'."
+        },
+        {
+          "de": "sagte",
+          "he": [
+            121
+          ]
+        },
+        {
+          "de": "Ben",
+          "he": [
+            122
+          ]
+        },
+        {
+          "de": "Asai:",
+          "he": [
+            123
+          ]
+        },
+        {
+          "de": "„Ich",
+          "he": [
+            124
+          ]
+        },
+        {
+          "de": "werde es erklären:",
+          "he": [
+            125
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            126
+          ]
+        },
+        {
+          "de": "du",
+          "he": [
+            128
+          ]
+        },
+        {
+          "de": "sagst,",
+          "he": [
+            127
+          ]
+        },
+        {
+          "de": "von dreien",
+          "he": [
+            129
+          ]
+        },
+        {
+          "de": "aus einem Kab,",
+          "he": [
+            130
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 131,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu אין."
+        },
+        {
+          "de": "keine",
+          "he": [
+            131
+          ]
+        },
+        {
+          "de": "Challah",
+          "he": [
+            133
+          ]
+        },
+        {
+          "de": "davon",
+          "he": [
+            132
+          ]
+        },
+        {
+          "de": "genommen,",
+          "he": [],
+          "displayAt": 133,
+          "note": "Die Berliner Ausgabe ergänzt „genommen,“ im deutschen Satz zu חלה."
+        },
+        {
+          "de": "wenn du",
+          "he": [
+            134
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 134,
+          "note": "Die Berliner Ausgabe ergänzt „aber“ im deutschen Satz zu וכשאתה."
+        },
+        {
+          "de": "sagst,",
+          "he": [
+            135
+          ]
+        },
+        {
+          "de": "von achtzehn",
+          "he": [
+            136,
+            137
+          ],
+          "note": "Das deutsche „von achtzehn“ gibt den Ausdruck משמונה עשרה gemeinsam wieder."
+        },
+        {
+          "de": "aus einem Seah,",
+          "he": [
+            138
+          ]
+        },
+        {
+          "de": "ist es",
+          "he": [
+            139
+          ]
+        },
+        {
+          "de": "um die Challa",
+          "he": [
+            140
+          ]
+        },
+        {
+          "de": "weniger geworden.",
+          "he": [
+            139
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "0bf220fd70adb51b39af7aae67aa8dabc6230b481163de53ff74ec4d9ac686b8",
+      "germanMainTextSha256": "b986763be3265470b33075a3051610a86bb8b07d46b1a35779a5c10522158164"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "R.",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Jose,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "der Galiläer,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Stiere",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "dürfen nur",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „dürfen nur“ im deutschen Satz zu בני."
+        },
+        {
+          "de": "zweitjährig",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Das deutsche „zweitjährig“ gibt den Ausdruck בני שתים gemeinsam wieder."
+        },
+        {
+          "de": "sein,",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „sein,“ im deutschen Satz zu בני."
+        },
+        {
+          "de": "denn es heisst:",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "„Und einen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "zweit[jährig]en",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Stier,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "das Junge",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "eines Rindes,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "sollst du",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "zum Sündopfer",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "nehmen“;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "(Auch)",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „(Auch)“ im deutschen Satz zu בני."
+        },
+        {
+          "de": "drittjährige:",
+          "he": [
+            16,
+            17
+          ],
+          "note": "Das deutsche „drittjährige:“ gibt den Ausdruck בני שלוש gemeinsam wieder."
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Meïr",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Auch",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "viertjährige",
+          "he": [
+            22,
+            23
+          ],
+          "note": "Das deutsche „viertjährige“ gibt den Ausdruck בני ארבע gemeinsam wieder."
+        },
+        {
+          "de": "und",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "fünftjährige",
+          "he": [
+            24,
+            25
+          ],
+          "note": "Das deutsche „fünftjährige“ gibt den Ausdruck ובני חמש gemeinsam wieder."
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „sind“ im deutschen Satz zu כשירין."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "bringt man",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Würde",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "[des Heiligtums]",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe ergänzt „[des Heiligtums]“ im deutschen Satz zu הכבוד."
+        },
+        {
+          "de": "halber",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ältere Tiere.",
+          "he": [
+            30
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "e087c652e1ae01a6146cc63e297939c553fdefd962590b7494c64e7622b786e8",
+      "germanMainTextSha256": "6277a7c2fd86928634a5774c52846b4616271b4e1477ad4bc26fd29db57e1583"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Schafe",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "dürfen nur",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Berliner Ausgabe ergänzt „dürfen nur“ im deutschen Satz zu בני."
+        },
+        {
+          "de": "erstjährig",
+          "he": [
+            1,
+            2
+          ],
+          "note": "Das deutsche „erstjährig“ gibt den Ausdruck בני שנה gemeinsam wieder."
+        },
+        {
+          "de": "sein",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Berliner Ausgabe ergänzt „sein“ im deutschen Satz zu בני."
+        },
+        {
+          "de": "und Widder",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "zweitjährig,",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Das deutsche „zweitjährig,“ gibt den Ausdruck בני שתים gemeinsam wieder."
+        },
+        {
+          "de": "bei allen",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "[wird das Jahr]",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „[wird das Jahr]“ im deutschen Satz zu מיום."
+        },
+        {
+          "de": "vom Tage",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "bis zum",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "[wiederkehrenden]",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Berliner Ausgabe ergänzt „[wiederkehrenden]“ im deutschen Satz zu ליום."
+        },
+        {
+          "de": "Tage",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "[gerechnet].",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „[gerechnet].“ im deutschen Satz zu מיום."
+        },
+        {
+          "de": "Im",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "dreizehnten",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Das deutsche „dreizehnten“ gibt den Ausdruck שלשה עשר gemeinsam wieder."
+        },
+        {
+          "de": "Monat",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "[das Tier",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe ergänzt „[das Tier“ im deutschen Satz zu אינו."
+        },
+        {
+          "de": "weder",
+          "he": [
+            13,
+            15
+          ],
+          "note": "Das deutsche „weder“ gibt den Ausdruck אינו לא gemeinsam wieder."
+        },
+        {
+          "de": "als Widder",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "als Schaf",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Tarfon",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "nannte es",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "פלגס,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Ben",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Asai",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "nannte es",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "נוקד,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            26
+          ],
+          "note": "Ben Asais Benennung steht bei Kaufmann mit ר (נוקר), im Berliner Text mit ד (נוקד)."
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Ismael",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "nannte es",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "פרכריגמא.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Hat man es dargebracht,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "bringt man",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "dazu",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "das Giessopfer",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "für einen Widder,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "dadurch",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Berliner Ausgabe ergänzt „dadurch“ im deutschen Satz zu עלה."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "von seiner Opferpflicht",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "entbunden.",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Ist es",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die Berliner Ausgabe ergänzt „Ist es“ im deutschen Satz zu בן."
+        },
+        {
+          "de": "dreizehn",
+          "he": [
+            41,
+            42
+          ],
+          "note": "Das deutsche „dreizehn“ gibt den Ausdruck שלשה עשר gemeinsam wieder."
+        },
+        {
+          "de": "Monate",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Tag",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "alt,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ein Widder.",
+          "he": [
+            48
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            38
+          ],
+          "reason": "לא steht in der Transkription nach עלה. Ein eigenes zweites „nicht“ steht im Deutschen nicht."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "82ce7046b11e26641e5cfaaffcc77476e0e7af3c0710f7b0985b17c3f6a79505",
+      "germanMainTextSha256": "ccc265c45a22c1ef7dd54ebafedf603081087d7bb1b315110117ae89a4f38f69"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Sünd-",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und Ganzopfer",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "der Gemeinde,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Sündopfer",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "einer Einzelperson,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "das Schuldopfer",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "eines Nasir",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und das Schuldopfer",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "eines Aussätzigen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „sind“ im deutschen Satz zu כשירין."
+        },
+        {
+          "de": "vom",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "dreissigsten",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Tage an",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und weiter",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "auch schon",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "dreissigsten",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Tage,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "hat man sie",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "achten",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "dargebracht,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "sind sie",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe ergänzt „sind sie“ im deutschen Satz zu כשירין."
+        },
+        {
+          "de": "tauglich.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Gelübde",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "und freiwillige Gaben,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "die Erstgeburt,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "der Zehnt",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "und das Pessach-Opfer",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „sind“ im deutschen Satz zu כשירין."
+        },
+        {
+          "de": "vom",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "achten",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Tage an",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und weiter",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "auch schon",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "achten",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Tage.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            16
+          ],
+          "reason": "אם führt den Bedingungssatz ein, den die Berliner Ausgabe durch Verb-Erststellung „hat man …“ ausdrückt."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,3223 @@
+[
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "12:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "8e9b2491d27928668d11f749a1f40d2126ed0f2950c1654525c8b4cc53fe41af",
+      "germanMainTextSha256": "f724861a1b82f0c3629f5164c3af71e69fadffdd991e8ad3ba07e8b1c385bca9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ALLE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "HÄUSER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DURCH DEN AUSSATZ",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DIE DER NICHTJUDEN.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HAT JEMAND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "HÄUSER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "NICHTJUDEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "GEKAUFT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WIE ANFÄNGLICH",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ZU BEHANDELN.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "RUNDES",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HAUS,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DREIECKIGES",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "HAUS,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AUF EINEM SCHIFFE,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AUF EINEM FLOSSE",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            20
+          ],
+          "note": "Goldschmidt nennt ein Floß, bei Kaufmann steht באכסדרה („in einer Halle“)."
+        },
+        {
+          "de": "ODER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "VIER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "BALKEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "GEBAUTES",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "HAUS",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DURCH DEN AUSSATZ",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "IST ES",
+          "he": [
+            27,
+            28
+          ],
+          "note": "„IST ES“ gibt die Wortgruppe אם היה gemeinsam wieder."
+        },
+        {
+          "de": "VIERECKIG,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SO WIRD ES",
+          "he": [],
+          "displayAt": 34,
+          "note": "Goldschmidt ergänzt „SO WIRD ES“ im deutschen Satz."
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "VIER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "PFÄHLEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            34
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "12:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "5642910863f184e9e751e3eb9348b0d966341ff09f13245a2b072ca83846c52e",
+      "germanMainTextSha256": "2622bb88f741d93ac1d8182ec34f655865d6923706ceedce40b951a0fd1b0f30"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "EIN HAUS,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DESSEN EINE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SEITE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "MIT MARMOR",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "VERKLEIDET IST,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "MIT FELSSTEINEN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MIT ZIEGELSTEINEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ODER MIT ERDE,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EIN HAUS",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "AUS STEINEN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HOLZ",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND ERDE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "BESTEHT",
+          "he": [
+            14,
+            15
+          ],
+          "note": "„BESTEHT“ gibt die Wortgruppe היו בו gemeinsam wieder."
+        },
+        {
+          "de": "UND MAN, NACHDEM",
+          "he": [
+            24,
+            25
+          ],
+          "note": "„UND MAN, NACHDEM“ gibt die Wortgruppe ואחר כך gemeinsam wieder."
+        },
+        {
+          "de": "DER AUSSATZ",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "GEZEIGT HAT,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "STEINE,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "HOLZ",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UND ERDE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "EINGEFÜGT HAT,",
+          "he": [
+            26,
+            27
+          ],
+          "note": "„EINGEFÜGT HAT,“ gibt die Wortgruppe הביאו בו gemeinsam wieder."
+        },
+        {
+          "de": "SO IST ES",
+          "he": [],
+          "displayAt": 31,
+          "note": "Goldschmidt ergänzt „SO IST ES“ im deutschen Satz."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DASSELBE GILT AUCH VON",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "EINEM KLEIDE:",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "KEINE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ZU",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "[FINGERBREITEN]",
+          "he": [],
+          "displayAt": 39,
+          "note": "Goldschmidt ergänzt „[FINGERBREITEN]“ im deutschen Satz."
+        },
+        {
+          "de": "GEWEBT WAREN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UND MAN, NACHDEM",
+          "he": [
+            43,
+            44
+          ],
+          "note": "„UND MAN, NACHDEM“ gibt die Wortgruppe ואחר כך gemeinsam wieder."
+        },
+        {
+          "de": "DER AUSSATZ",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "GEZEIGT HAT,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ZU",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "[FINGERBREITEN]",
+          "he": [],
+          "displayAt": 49,
+          "note": "Goldschmidt ergänzt „[FINGERBREITEN]“ im deutschen Satz."
+        },
+        {
+          "de": "GEWEBT HAT,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "SO IST ES",
+          "he": [],
+          "displayAt": 50,
+          "note": "Goldschmidt ergänzt „SO IST ES“ im deutschen Satz."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "DAS HAUS",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "NUR DANN",
+          "he": [
+            51,
+            55
+          ],
+          "note": "„NUR DANN“ gibt die Wortgruppe אין עד gemeinsam wieder."
+        },
+        {
+          "de": "DURCH DEN AUSSATZ",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "WENN ES",
+          "he": [
+            55,
+            56,
+            57
+          ],
+          "note": "„WENN ES“ gibt die Wortgruppe עד שיהוא בו gemeinsam wieder."
+        },
+        {
+          "de": "AUS STEINEN,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "HOLZ",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "UND ERDE",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "BESTEHT.",
+          "he": [
+            56,
+            57
+          ],
+          "note": "„BESTEHT.“ gibt die Wortgruppe שיהוא בו gemeinsam wieder."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5
+          ],
+          "reason": "Für אחד steht in dieser Wiedergabe kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            7
+          ],
+          "reason": "Für ואחד steht in dieser Wiedergabe kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            9
+          ],
+          "reason": "Für ואחד steht in dieser Wiedergabe kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            18
+          ],
+          "reason": "Für □ steht in dieser Wiedergabe kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            23
+          ],
+          "reason": "Für □ steht in dieser Wiedergabe kein eigenes deutsches Wort."
+        }
+      ]
+    },
+    "unrenderedHebrew": [
+      {
+        "he": [
+          5
+        ],
+        "reason": "Für אחד steht in dieser Wiedergabe kein eigenes deutsches Wort."
+      },
+      {
+        "he": [
+          7
+        ],
+        "reason": "Für ואחד steht in dieser Wiedergabe kein eigenes deutsches Wort."
+      },
+      {
+        "he": [
+          9
+        ],
+        "reason": "Für ואחד steht in dieser Wiedergabe kein eigenes deutsches Wort."
+      },
+      {
+        "he": [
+          18
+        ],
+        "reason": "Für □ steht in dieser Wiedergabe kein eigenes deutsches Wort."
+      },
+      {
+        "he": [
+          23
+        ],
+        "reason": "Für □ steht in dieser Wiedergabe kein eigenes deutsches Wort."
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "12:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "1b50a2e8ebbb0e3a48da1acb78a5c008090df43d65cdab1a06fbeb048da9f608",
+      "germanMainTextSha256": "fdd8cea95e7afabb9252d15a5876f597a358ad07e5cff17a4d9ddcfcdf7f9505"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WIEVIEL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "STEINE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "MUSS",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HABEN?",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "JIŠMÁÉL",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VIER;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ÁQIBA",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ACHT.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "JIŠMÁÉL",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SAGT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "NÄMLICH,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "NUR WENN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ER SICH",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "GRAUPENGRÖSSEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "STEINEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "STEINE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ZEIGT,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 26,
+          "note": "Goldschmidt ergänzt „UND“ im deutschen Satz."
+        },
+        {
+          "de": "R.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ÁQIBA",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [],
+          "displayAt": 27,
+          "note": "Goldschmidt ergänzt „SAGT,“ im deutschen Satz."
+        },
+        {
+          "de": "NUR WENN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ER SICH",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "GRAUPENGRÖSSEN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "STEINEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "STEINE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ZEIGT.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ELEÁZAR",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "B. R.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ŠIMÓN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "NUR WENN",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "ER SICH",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "GRAUPENGRÖSSEN",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "STEINEN",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "AN ZWEI",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "WÄNDEN",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "IN EINEM WINKEL",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ZEIGT;",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "GRAUPENGRÖSSEN",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "LANG",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "EINE GRAUPENGRÖSSE",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "BREIT.",
+          "he": [
+            57
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "12:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "7aae95229e6c81931515f418b6ceaa0b1afd45bb0dd290283b2257adcc3edcc1",
+      "germanMainTextSha256": "ebc11246c7e590b4771484c9286f52b4527e251adf831cb3cd1e56f793c2712c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HOLZ",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SOVIEL, UM",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DIE OBERSCHWELLE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ZU LEGEN;",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UM DARAUS",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EINE VERSCHALUNG",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "FÜR DIE AUSSENSEITE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DER OBERSCHWELLE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "MACHEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ZU KÖNNEN.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ERDE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SOVIEL, UM",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINEM HALBSTEINE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND DEM ANDEREN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "TUN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ZU KÖNNEN.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DIE WÄNDE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "EINER KRIPPE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND DIE WÄNDE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "EINES VERSCHLAGES",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DURCH DEN AUSSATZ",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "[EIN HAUS]",
+          "he": [],
+          "displayAt": 26,
+          "note": "Goldschmidt ergänzt „[EIN HAUS]“ im deutschen Satz."
+        },
+        {
+          "de": "IN JERUŠALEM",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND AUSSERHALB",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DES LANDES",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DURCH DEN AUSSATZ",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            30
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "12:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "22d24f3a43a22fd9ae794a4a403ca0142b2cbbbe7a2eb3c22c844d46fc3a2600",
+      "germanMainTextSha256": "89575aa09959254c8a1bdbf72469185e21ab390fc46b525c833f3253c7856cf8"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WIE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ERFOLGT DIE BESICHTIGUNG",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DES HAUSES?Es",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "komme",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "der,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "dem",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "das Haus",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "gehört,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und spreche",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "zum Priester",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "also:",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Wie ein Aussatz",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "hat sich",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "mir",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "am Hause",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "gezeigt.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SELBST WENN ER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SCHRIFTGELEHRTER IST",
+          "he": [
+            15,
+            16
+          ],
+          "note": "„SCHRIFTGELEHRTER IST“ gibt die Wortgruppe תלמ' חכמ' gemeinsam wieder."
+        },
+        {
+          "de": "UND WEISS,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DASS ES",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SICHER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "EIN AUSSATZ",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DARF ER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ENTSCHEIDEND",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SAGEN:",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EIN AUSSATZ",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "HAT SICH",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "MIR",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "AM HAUSE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "GEZEIGT,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SONDERN:",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WIE EIN AUSSATZ",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "HAT SICH",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "MIR",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "AM HAUSE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "GEZEIGT.Dann",
+          "he": [
+            30,
+            33
+          ],
+          "note": "„GEZEIGT.Dann“ gibt die Wortgruppe נראה וצוה gemeinsam wieder."
+        },
+        {
+          "de": "befehle",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "der Priester,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "und man räume",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "das Haus",
+          "he": [
+            36,
+            37
+          ],
+          "note": "„das Haus“ gibt die Wortgruppe את הבית gemeinsam wieder."
+        },
+        {
+          "de": "aus,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "bevor der Priester den Aussatz besichtigen kommt,",
+          "he": [],
+          "displayAt": 37,
+          "note": "Goldschmidt gibt die Fortsetzung von Lev 14,36 wieder. Kaufmann beendet das wörtliche Zitat bei הבית."
+        },
+        {
+          "de": "damit nicht alles unrein werde, was im Hause ist,",
+          "he": [],
+          "displayAt": 37,
+          "note": "Goldschmidt ergänzt „damit nicht alles unrein werde, was im Hause ist,“ im deutschen Satz."
+        },
+        {
+          "de": "und nachher komme der Priester, das Haus zu besichtigen.",
+          "he": [],
+          "displayAt": 37,
+          "note": "Goldschmidt ergänzt „und nachher komme der Priester, das Haus zu besichtigen.“ im deutschen Satz."
+        },
+        {
+          "de": "SELBST",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "HOLZBÜNDEL",
+          "he": [],
+          "displayAt": 39,
+          "note": "Goldschmidt ergänzt „HOLZBÜNDEL“ im deutschen Satz."
+        },
+        {
+          "de": "UND ROHRBÜNDEL",
+          "he": [
+            39,
+            40
+          ],
+          "note": "„UND ROHRBÜNDEL“ gibt die Wortgruppe חבילי קנים gemeinsam wieder."
+        },
+        {
+          "de": "– SO",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "JEHUDA.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "ŠIMÓN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "SAGT:",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "DIES WÄRE",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "EINE BESCHÄFTIGUNG",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "FÜR MÜSSIGGÄNGER.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            49
+          ],
+          "note": "Goldschmidts „für Müssiggänger“ steht im Kaufmann-Text לפינויי gegenüber, das auch auf das Ausräumen bezogen werden kann."
+        },
+        {
+          "de": "R.",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "MEÍR",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "SPRACH:",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            53,
+            54
+          ],
+          "note": "„WAS“ gibt die Wortgruppe וכי מה gemeinsam wieder."
+        },
+        {
+          "de": "KANN",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "IHM",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "DA",
+          "he": [],
+          "displayAt": 56,
+          "note": "Goldschmidt ergänzt „DA“ im deutschen Satz."
+        },
+        {
+          "de": "UNREIN WERDEN:",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "MEINST DU ETWA",
+          "he": [
+            57,
+            58
+          ],
+          "note": "„MEINST DU ETWA“ gibt die Wortgruppe אם תאמר gemeinsam wieder."
+        },
+        {
+          "de": "SEINE HOLZGERÄTE,",
+          "he": [
+            59,
+            60
+          ],
+          "note": "„SEINE HOLZGERÄTE,“ gibt die Wortgruppe כלי עצו gemeinsam wieder."
+        },
+        {
+          "de": "SEINE KLEIDER",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "UND SEINE METALLGERÄTE,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "SO KANN ER SIE JA UNTERTAUCHEN,",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "UND SIE",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "WERDEN REIN!?",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "DIE TORA",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "SCHONTE",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "VIELMEHR",
+          "he": [],
+          "displayAt": 70,
+          "note": "Goldschmidt ergänzt „VIELMEHR“ im deutschen Satz."
+        },
+        {
+          "de": "SEIN TONGEFÄSS,",
+          "he": [
+            70,
+            71,
+            72
+          ],
+          "note": "„SEIN TONGEFÄSS,“ gibt die Wortgruppe על כלי חרשו gemeinsam wieder."
+        },
+        {
+          "de": "SEIN KRÜGLEIN",
+          "he": [
+            73,
+            74
+          ],
+          "note": "„SEIN KRÜGLEIN“ gibt die Wortgruppe ועל פכו gemeinsam wieder."
+        },
+        {
+          "de": "UND SEIN TROPFFLÄSCHCHEN.",
+          "he": [
+            75,
+            76
+          ],
+          "note": "„UND SEIN TROPFFLÄSCHCHEN.“ gibt die Wortgruppe ועל תפיו gemeinsam wieder."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "NUN",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "DIE TORA",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "SEINEN",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "MINDERWERTIGEN",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "BESITZ",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "SO SEHR",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "GESCHONT HAT,",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "UM WIEVIEL MEHR",
+          "he": [
+            84,
+            85
+          ],
+          "note": "„UM WIEVIEL MEHR“ gibt die Wortgruppe קול וחומר gemeinsam wieder."
+        },
+        {
+          "de": "SEINEN",
+          "he": [
+            86,
+            87
+          ],
+          "note": "„SEINEN“ gibt die Wortgruppe על ממונו gemeinsam wieder."
+        },
+        {
+          "de": "WERTVOLLEN",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "BESITZ.",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "SO SEHR",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "SEINEN BESITZ,",
+          "he": [
+            91,
+            92
+          ],
+          "note": "„SEINEN BESITZ,“ gibt die Wortgruppe על ממונו gemeinsam wieder."
+        },
+        {
+          "de": "UM WIEVIEL MEHR",
+          "he": [
+            93,
+            94
+          ],
+          "note": "„UM WIEVIEL MEHR“ gibt die Wortgruppe קול וחומר gemeinsam wieder."
+        },
+        {
+          "de": "DAS LEBEN",
+          "he": [
+            95,
+            96
+          ],
+          "note": "„DAS LEBEN“ gibt die Wortgruppe על נפש gemeinsam wieder."
+        },
+        {
+          "de": "SEINER SÖHNE",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "UND SEINER TÖCHTER.",
+          "he": [
+            98
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [
+            99
+          ]
+        },
+        {
+          "de": "SO SEHR",
+          "he": [
+            100
+          ]
+        },
+        {
+          "de": "DAS EINES SÜNDERS,",
+          "he": [
+            101,
+            102
+          ],
+          "note": "„DAS EINES SÜNDERS,“ gibt die Wortgruppe על שלרשע gemeinsam wieder."
+        },
+        {
+          "de": "UM WIEVIEL MEHR",
+          "he": [
+            103,
+            104
+          ],
+          "note": "„UM WIEVIEL MEHR“ gibt die Wortgruppe קל וחומר gemeinsam wieder."
+        },
+        {
+          "de": "DAS EINES GERECHTEN.",
+          "he": [
+            105,
+            106
+          ],
+          "note": "„DAS EINES GERECHTEN.“ gibt die Wortgruppe על שלצדיק gemeinsam wieder."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            66
+          ],
+          "reason": "Für ועל steht in dieser Wiedergabe kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            67
+          ],
+          "reason": "Für מה steht in dieser Wiedergabe kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            81
+          ],
+          "reason": "Für על steht in dieser Wiedergabe kein eigenes deutsches Wort."
+        }
+      ]
+    },
+    "unrenderedHebrew": [
+      {
+        "he": [
+          66
+        ],
+        "reason": "Für ועל steht in dieser Wiedergabe kein eigenes deutsches Wort."
+      },
+      {
+        "he": [
+          67
+        ],
+        "reason": "Für מה steht in dieser Wiedergabe kein eigenes deutsches Wort."
+      },
+      {
+        "he": [
+          81
+        ],
+        "reason": "Für על steht in dieser Wiedergabe kein eigenes deutsches Wort."
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "12:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "ee3fd2ea70377cdd76b1f5994f52a1a5669551402fcee1156f827fac5740c8eb",
+      "germanMainTextSha256": "b9a7b63c5f015bd97c623dcf4e72ab8118a81a6e7efc6e4455855c310937f396"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ER DARF NICHT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "HAUSE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "GEHEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND ES ABSCHLIESSEN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "AUCH NICHT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "IM",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "HAUSE,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "IN DEM",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DER AUSSATZ",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "[BLEIBEN]",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND ES ABSCHLIESSEN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "VIELMEHR",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "STEHE ER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DER TÜR",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DES HAUSES,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "IN DEM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DER AUSSATZ",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UND SCHLIESSE ES AB,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DENN ES HEISST:und",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "der Priester",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "gehe",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "aus",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "dem Hause",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "zur",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Tür",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "des Hauses",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und schließe",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "das Haus",
+          "he": [
+            29,
+            30
+          ],
+          "note": "„das Haus“ gibt die Wortgruppe את הבית gemeinsam wieder."
+        },
+        {
+          "de": "auf sieben",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ab.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DER WOCHE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "KOMME ER WIEDER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UND SCHAUE NACH,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "[DER AUSSATZ]",
+          "he": [],
+          "displayAt": 38,
+          "note": "Goldschmidt ergänzt „[DER AUSSATZ]“ im deutschen Satz."
+        },
+        {
+          "de": "ZUGENOMMEN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "HAT.Und",
+          "he": [
+            38,
+            39
+          ],
+          "note": "„HAT.Und“ gibt die Wortgruppe פסה וצוה gemeinsam wieder."
+        },
+        {
+          "de": "der Priester",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "befehle,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "und man reiße",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "die Steine",
+          "he": [
+            42,
+            43
+          ],
+          "note": "„die Steine“ gibt die Wortgruppe את האבנים gemeinsam wieder."
+        },
+        {
+          "de": "heraus,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "an denen",
+          "he": [
+            44,
+            45
+          ],
+          "note": "„an denen“ gibt die Wortgruppe אשר בהן gemeinsam wieder."
+        },
+        {
+          "de": "der Schaden,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "und werfe sie außerhalb der Stadt an einen unreinen Ort.",
+          "he": [],
+          "displayAt": 46,
+          "note": "Goldschmidt ergänzt „und werfe sie außerhalb der Stadt an einen unreinen Ort.“ im deutschen Satz."
+        },
+        {
+          "de": "Sodann nehme man",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "andere",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Steine,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "und bringe sie anstelle der Steine,",
+          "he": [
+            50
+          ],
+          "note": "Kaufmann kürzt das weitere Schriftzitat mit וגו׳ („und so weiter“) ab. Goldschmidt schreibt es aus."
+        },
+        {
+          "de": "und er nehme andere Erde und überstreiche das Haus.",
+          "he": [
+            50
+          ],
+          "note": "Auch die Worte über Erde und Verputzen führt Goldschmidt im von Kaufmann abgekürzten Zitat aus."
+        },
+        {
+          "de": "MAN DARF NICHT",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "STEINE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "VON DER",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "STELLE",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "NEHMEN",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "AN EINE ANDERE STELLE",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "HINTUN,",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "ERDE",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "VON DER",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "STELLE",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "NEHMEN",
+          "he": [],
+          "displayAt": 62,
+          "note": "Goldschmidt ergänzt „NEHMEN“ im deutschen Satz."
+        },
+        {
+          "de": "UND",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "AN EINE ANDERE STELLE",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "HINTUN,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "KALK",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "AUS KEINER",
+          "he": [
+            64,
+            66
+          ],
+          "note": "„AUS KEINER“ gibt die Wortgruppe ולא מכל gemeinsam wieder."
+        },
+        {
+          "de": "STELLE.",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "MAN DARF NICHT",
+          "he": [
+            68,
+            70
+          ],
+          "note": "„MAN DARF NICHT“ gibt die Wortgruppe ואינו לא gemeinsam wieder."
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "STATT",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "STATT",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "NEHMEN,",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "VIELMEHR",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "NEHME MAN",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "STATT",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "ZWEI,",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "STATT",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "ODER STATT",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "VIER.",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "HIERAUS FOLGERND",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "SAGTEN SIE:",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "WEHE",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "DEM FREVLER",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "UND WEHE",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "SEINEM NACHBAR.",
+          "he": [
+            92
+          ]
+        },
+        {
+          "de": "BEIDE",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "MÜSSEN",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "[DIE STEINE]",
+          "he": [],
+          "displayAt": 94,
+          "note": "Goldschmidt ergänzt „[DIE STEINE]“ im deutschen Satz."
+        },
+        {
+          "de": "HERAUSREISSEN,",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "BEIDE",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "MÜSSEN",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "[DIE ERDE]",
+          "he": [],
+          "displayAt": 96,
+          "note": "Goldschmidt ergänzt „[DIE ERDE]“ im deutschen Satz."
+        },
+        {
+          "de": "ABKRATZEN,",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "UND BEIDE",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "MÜSSEN",
+          "he": [
+            98
+          ]
+        },
+        {
+          "de": "[ANDERE]",
+          "he": [],
+          "displayAt": 100,
+          "note": "Goldschmidt ergänzt „[ANDERE]“ im deutschen Satz."
+        },
+        {
+          "de": "STEINE",
+          "he": [
+            99,
+            100
+          ],
+          "note": "„STEINE“ gibt die Wortgruppe את האבנים gemeinsam wieder."
+        },
+        {
+          "de": "HOLEN;",
+          "he": [
+            98
+          ]
+        },
+        {
+          "de": "ERDE",
+          "he": [
+            105,
+            106
+          ],
+          "note": "„ERDE“ gibt die Wortgruppe את העפר gemeinsam wieder."
+        },
+        {
+          "de": "ABER",
+          "he": [
+            101
+          ]
+        },
+        {
+          "de": "BRINGE",
+          "he": [
+            104
+          ]
+        },
+        {
+          "de": "DIESER",
+          "he": [
+            102
+          ]
+        },
+        {
+          "de": "ALLEIN,",
+          "he": [
+            103
+          ]
+        },
+        {
+          "de": "DENN ES HEISST:",
+          "he": [
+            107
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            108
+          ]
+        },
+        {
+          "de": "er nehme",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "andere",
+          "he": [
+            109
+          ]
+        },
+        {
+          "de": "Erde",
+          "he": [
+            108
+          ]
+        },
+        {
+          "de": "und überstreiche",
+          "he": [
+            111
+          ]
+        },
+        {
+          "de": "das Haus;",
+          "he": [
+            112,
+            113
+          ],
+          "note": "„das Haus;“ gibt die Wortgruppe את הבית gemeinsam wieder."
+        },
+        {
+          "de": "SEIN NACHBAR",
+          "he": [
+            115
+          ]
+        },
+        {
+          "de": "BRAUCHT SICH",
+          "he": [
+            116
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            114
+          ]
+        },
+        {
+          "de": "MIT IHM",
+          "he": [
+            117
+          ]
+        },
+        {
+          "de": "BEIM BESTREICHEN",
+          "he": [
+            118
+          ]
+        },
+        {
+          "de": "ZU BEFASSEN.",
+          "he": [
+            116
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "12:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "3e460a0a7081223bc27a31602bb320011cfcd13c7dd91d5b29cb2ee15da41eef",
+      "germanMainTextSha256": "bb8cf4113a09eb25c6a93605a37908969c428cf5abd1ea77273ce884c705c681"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "AM ENDE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DER WOCHE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "KOMME ER WIEDER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND SCHAUE NACH,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ER WIEDERGEKEHRT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "IST.Und",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„IST.Und“ gibt die Wortgruppe חזר ונתץ gemeinsam wieder."
+        },
+        {
+          "de": "er reiße",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "das Haus",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„das Haus“ gibt die Wortgruppe את הבית gemeinsam wieder."
+        },
+        {
+          "de": "nieder,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "seine Steine,",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„seine Steine,“ gibt die Wortgruppe את אבניו gemeinsam wieder."
+        },
+        {
+          "de": "sein Holz",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„sein Holz“ gibt die Wortgruppe ואת עציו gemeinsam wieder."
+        },
+        {
+          "de": "und die",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ganze",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Erde",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "des Hauses,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "und bringe es",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "außerhalb",
+          "he": [
+            18,
+            19
+          ],
+          "note": "„außerhalb“ gibt die Wortgruppe אל מחוץ gemeinsam wieder."
+        },
+        {
+          "de": "der Stadt",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Ort.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DIE ZUNAHME",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "[GILT ALS SOLCHE],",
+          "he": [],
+          "displayAt": 24,
+          "note": "Goldschmidt ergänzt „[GILT ALS SOLCHE],“ im deutschen Satz."
+        },
+        {
+          "de": "WENN ANSCHLIESSEND,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "BEI JEDER GRÖSSE,",
+          "he": [
+            26,
+            27
+          ],
+          "note": "„BEI JEDER GRÖSSE,“ gibt die Wortgruppe כל שהוא gemeinsam wieder."
+        },
+        {
+          "de": "WENN ENTFERNT,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "BEI GRAUPENGRÖSSE,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UND BEIM",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "(AN HÄUSERN)",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "WIEDERKEHRENDEN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "BEI ZWEI",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "GRAUPENGRÖSSEN.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  }
+]

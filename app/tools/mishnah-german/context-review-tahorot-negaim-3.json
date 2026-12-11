@@ -1,0 +1,2226 @@
+[
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "3:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "c8a9ba9a4e10291fd9d99f25cf5e92c5e6eb371dc73d9322beb6f1f381d677a4",
+      "germanMainTextSha256": "b92361c0ac64d840c92e826892ff8c082b79d6446acf1700f10c97571ee3da46"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "JEDER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DURCH DEN AUSSATZ",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„AUSGENOMMEN“ gibt die Wortgruppe חוץ מן gemeinsam wieder."
+        },
+        {
+          "de": "NICHTJUDEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UND DER BEISASSPROSELYT.",
+          "he": [
+            6,
+            7
+          ],
+          "note": "„UND DER BEISASSPROSELYT.“ gibt die Wortgruppe וגר תושב gemeinsam wieder."
+        },
+        {
+          "de": "JEDER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ZUR BESICHTIGUNG",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DES AUSSATZES",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„DES AUSSATZES“ gibt die Wortgruppe את הנגעים gemeinsam wieder."
+        },
+        {
+          "de": "ZULÄSSIG,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "LIEGT",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "[DIE ENTSCHEIDUNG ÜBER]",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt ergänzt „[DIE ENTSCHEIDUNG ÜBER]“ im deutschen Satz."
+        },
+        {
+          "de": "UNREINHEIT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ODER REINHEIT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "IN DEN HÄNDEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DES PRIESTERS.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "MAN SAGT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ZU IHM:",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SAGE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "'UNREIN',",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND ER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SAGT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "'UNREIN';",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SAGE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "'REIN',",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND ER",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SAGT",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "'REIN'.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "MAN BESICHTIGE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "AUSSATZMALE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "GLEICHZEITIG,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "PERSON",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "BEI ZWEI",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "PERSONEN,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "VIELMEHR",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "BESICHTIGE MAN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "EINEN,",
+          "he": [
+            43,
+            44
+          ],
+          "note": "„EINEN,“ gibt die Wortgruppe את הראשון gemeinsam wieder."
+        },
+        {
+          "de": "SCHLIESSE IHN AB,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ERKLÄRE IHN ALS POSITIV",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ODER ALS NEGATIV,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "UND NACHHER WENDE MAN SICH",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "ZUM ZWEITEN.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "MAN SCHLIESSE",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "DEN ABGESCHLOSSENEN",
+          "he": [
+            52,
+            53
+          ],
+          "note": "„DEN ABGESCHLOSSENEN“ gibt die Wortgruppe את המוסגר gemeinsam wieder."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "AB",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "MAN ERKLÄRE",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "DEN POSITIVEN",
+          "he": [
+            56,
+            57
+          ],
+          "note": "„DEN POSITIVEN“ gibt die Wortgruppe את המוחלט gemeinsam wieder."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "ALS POSITIV;",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "MAN SCHLIESSE",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "DEN POSITIVEN",
+          "he": [
+            60,
+            61
+          ],
+          "note": "„DEN POSITIVEN“ gibt die Wortgruppe את המוחלט gemeinsam wieder."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "AB",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "MAN ERKLÄRE",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "DEN ABGESCHLOSSENEN",
+          "he": [
+            64,
+            65
+          ],
+          "note": "„DEN ABGESCHLOSSENEN“ gibt die Wortgruppe את המוסגר gemeinsam wieder."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "ALS POSITIV.",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "ANFÄNGLICH",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "ODER AM ENDE",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "DER WOCHE",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "KANN MAN ABSCHLIESSEN",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "UND ABSCHLIESSEN,",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "ALS POSITIV ERKLÄREN",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "UND ALS POSITIV ERKLÄREN,",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "ABSCHLIESSEN",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "UND ALS NEGATIV ERKLÄREN,",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "ALS POSITIV ERKLÄREN",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "UND ALS NEGATIV ERKLÄREN.",
+          "he": [
+            77
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "3:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "498371e66f50fb19a7d1525b3d75c372f79729e21a9493aae855aa3ac640f865",
+      "germanMainTextSha256": "228bf6fc99ba92048273fc392ad77342e9b709cdabe8c5b67edf3cd7ecd49707"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EINEM HOCHZEITER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EIN AUSSATZMAL",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SICH ZEIGT,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 4,
+          "note": "Goldschmidt ergänzt „SO“ im deutschen Satz."
+        },
+        {
+          "de": "GEWÄHRE MAN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "IHM",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DIE SIEBEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DES GASTMAHLES;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DIES GILT",
+          "he": [],
+          "displayAt": 9,
+          "note": "Goldschmidt ergänzt „DIES GILT“ im deutschen Satz."
+        },
+        {
+          "de": "FÜR IHN SELBST,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "FÜR SEIN HAUS",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND FÜR SEIN GEWAND.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DESGLEICHEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "GEWÄHRE MAN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "AM FESTE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DES FESTES.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "3:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "0b299a4391e234b07497641177957fa6b6ecdbafdb2ed831812bfe07be8a8184",
+      "germanMainTextSha256": "ed2b15924ced5baa03da5c680d1d8df3b757071a941a05dcbd90d5fd52b40dc6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DIE HAUT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DES FLEISCHES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WIRD UNREIN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "WOCHEN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DURCH",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "[EINES VON]",
+          "he": [],
+          "displayAt": 5,
+          "note": "Goldschmidt ergänzt „[EINES VON]“ im deutschen Satz."
+        },
+        {
+          "de": "DREI",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ZEICHEN:",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "WEISSES",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "HAAR,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "HEILES FLEISCH",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND ZUNAHME.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DURCH",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WEISSES",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "HAAR",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND HEILES FLEISCH,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ANFÄNGLICH,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DER ERSTEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WOCHE,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DER ZWEITEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "WOCHE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DER NEGATIVITÄT;",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DURCH ZUNAHME,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DER ERSTEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WOCHE,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DER ZWEITEN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WOCHE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DER NEGATIVITÄT.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SIE WIRD UNREIN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "WOCHEN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 35,
+          "note": "Goldschmidt ergänzt „NUR“ im deutschen Satz."
+        },
+        {
+          "de": "DREIZEHN",
+          "he": [
+            36,
+            37
+          ],
+          "note": "„DREIZEHN“ gibt die Wortgruppe שלשה עשר gemeinsam wieder."
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "HABEN.",
+          "he": [
+            35
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "3:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "ae77b8667c7bc84a2a33b596d4bd7066b1681e0b7a8df3c6e29e7b93c9b0cee9",
+      "germanMainTextSha256": "0fbbf78b5adfb062afde73328d6cb31fba5aee1438b478b02d9a33545627ebef"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DAS GESCHWÜR",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND DIE BRANDWUNDE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WERDEN UNREIN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "WOCHE,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DURCH ZWEI",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ZEICHEN:",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "WEISSES",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "HAAR",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND ZUNAHME.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DURCH",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WEISSES",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "HAAR,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ANFÄNGLICH,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DER WOCHE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DER NEGATIVITÄT;",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DURCH ZUNAHME",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DER WOCHE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DER NEGATIVITÄT.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SIE WERDEN UNREIN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "WOCHE,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SIEBEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "HAT.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "3:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "e9114c1ab17e6f1b13ae70cc4fa9727367e50f69519800793b44b9c50d72e6ed",
+      "germanMainTextSha256": "e0e5f5cb781031978b6fd53d0004893688ee826337dcde166dbdf3fd926abf76"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DER HAARAUSSATZ",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "WIRD UNREIN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WOCHEN,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DURCH ZWEI",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ZEICHEN:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "GOLDGELBES",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "HAAR",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND ZUNAHME.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DURCH",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "GOLDGELBES",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "HAAR,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ANFÄNGLICH,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DER ERSTEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WOCHE,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DER ZWEITEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WOCHE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DER NEGATIVITÄT;",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DURCH ZUNAHME,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DER ERSTEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "WOCHE,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DER ZWEITEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WOCHE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DER NEGATIVITÄT.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SIE WERDEN UNREIN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "WOCHEN,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 34,
+          "note": "Goldschmidt ergänzt „NUR“ im deutschen Satz."
+        },
+        {
+          "de": "DREIZEHN",
+          "he": [
+            35,
+            36
+          ],
+          "note": "„DREIZEHN“ gibt die Wortgruppe שלשה עשר gemeinsam wieder."
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "HABEN.",
+          "he": [
+            34
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8
+          ],
+          "reason": "Für דק steht in dieser Wiedergabe kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            12
+          ],
+          "reason": "Für דק steht in dieser Wiedergabe kein eigenes deutsches Wort."
+        }
+      ]
+    },
+    "unrenderedHebrew": [
+      {
+        "he": [
+          8
+        ],
+        "reason": "Für דק steht in dieser Wiedergabe kein eigenes deutsches Wort."
+      },
+      {
+        "he": [
+          12
+        ],
+        "reason": "Für דק steht in dieser Wiedergabe kein eigenes deutsches Wort."
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "3:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "b0745bae961aba89d14d400bddc32fcf5ec791ec6c4e71b9beb5166d911cc2c5",
+      "germanMainTextSha256": "98fa5a1a2f11bb8549c825ebb3a228208b4f36672e34a57a7efbc998e6113b0f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DIE HINTERGLATZE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND DIE VORDERGLATZE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WERDEN UNREIN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "WOCHEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DURCH ZWEI",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ZEICHEN;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "HEILES FLEISCH",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND ZUNAHME.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DURCH HEILES FLEISCH,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ANFÄNGLICH,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DER ERSTEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WOCHE,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DER ZWEITEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WOCHE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DER NEGATIVITÄT;",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DURCH ZUNAHME,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DER ERSTEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "WOCHE,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DER ZWEITEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "WOCHE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DER NEGATIVITÄT.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SIE WERDEN UNREIN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WOCHEN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 31,
+          "note": "Goldschmidt ergänzt „NUR“ im deutschen Satz."
+        },
+        {
+          "de": "DREIZEHN",
+          "he": [
+            32,
+            33
+          ],
+          "note": "„DREIZEHN“ gibt die Wortgruppe שלשה עשר gemeinsam wieder."
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "HABEN.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "3:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "b9a35559945bcfc072f27788cb6e3e8292c5e9bc798373affc1f5d0d92e86235",
+      "germanMainTextSha256": "8ba3c6d7c6040fbd81f04e93eefe3b841343c8bbdadc745418f7278c3cb7ffcf"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "KLEIDER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "WERDEN UNREIN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WOCHEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DURCH DREI",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ZEICHEN:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DUNKELGRÜN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DUNKELROT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND ZUNAHME.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DUNKELGRÜN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND DUNKELROT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ANFÄNGLICH,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DER ERSTEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WOCHE,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DER ZWEITEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WOCHE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DER NEGATIVITÄT.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DURCH ZUNAHME,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DER ERSTEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "WOCHE,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DER ZWEITEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WOCHE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DER NEGATIVITÄT.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SIE WERDEN UNREIN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WOCHEN,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 32,
+          "note": "Goldschmidt ergänzt „NUR“ im deutschen Satz."
+        },
+        {
+          "de": "DREIZEHN",
+          "he": [
+            33,
+            34
+          ],
+          "note": "„DREIZEHN“ gibt die Wortgruppe שלשה עשר gemeinsam wieder."
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "HABEN.",
+          "he": [
+            32
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "3:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "feaa40e51689834ea08ad647d7708ba0589660eb079358f217062c41691fee42",
+      "germanMainTextSha256": "f2f65dbdbaeeb9072735547e657a2f016ef9007bbc5eae567314e52327d2992c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HÄUSER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "WERDEN UNREIN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IN DREI",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WOCHEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DURCH DREI",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ZEICHEN:",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DUNKELGRÜN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DUNKELROT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND ZUNAHME.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DUNKELGRÜN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND DUNKELROT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ANFÄNGLICH,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DER ERSTEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WOCHE,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DER ZWEITEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WOCHE,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DER DRITTEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "WOCHE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DER NEGATIVITÄT;",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DURCH ZUNAHME, AM ENDE DER ERSTEN WOCHE, AM ENDE DER ZWEITEN WOCHE, AM ENDE DER DRITTEN WOCHE UND NACH DER NEGATIVITÄT.",
+          "he": [],
+          "displayAt": 22,
+          "note": "Goldschmidt wiederholt die drei Wochenfristen für das Zeichen der Zunahme. Bei Kaufmann folgt nach הפטור unmittelbar ומיטמין בשלשה שבועות."
+        },
+        {
+          "de": "SIE WERDEN UNREIN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "IN DREI",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "WOCHEN,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 26,
+          "note": "Goldschmidt ergänzt „NUR“ im deutschen Satz."
+        },
+        {
+          "de": "NEUNZEHN",
+          "he": [
+            27,
+            28
+          ],
+          "note": "„NEUNZEHN“ gibt die Wortgruppe תשעה עשר gemeinsam wieder."
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "HABEN.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "BEIM AUSSATZ",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "GIBT ES KEINE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "[ABSCHLIESSUNG]",
+          "he": [],
+          "displayAt": 30,
+          "note": "Goldschmidt ergänzt „[ABSCHLIESSUNG]“ im deutschen Satz."
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "WOCHE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UND KEINE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            36,
+            37
+          ],
+          "note": "„ÜBER“ gibt die Wortgruppe יתר על gemeinsam wieder."
+        },
+        {
+          "de": "DREI",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "WOCHEN.",
+          "he": [
+            39
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  }
+]

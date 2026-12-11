@@ -1,0 +1,1967 @@
+[
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "2:1",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "d0bcb68d1909e7e1cf73ba0cfbe1a34eddb8196b66f4490ef5a776c5114a8fb5",
+      "germanMainTextSha256": "ae4f4a43c4086c3d1064eef562d9819db2b3dd1cc4ce1c4952025a48c3fb7560"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "R.",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Eine Entsündigungskuh,",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Das deutsche „Eine Entsündigungskuh,“ gibt den Ausdruck פרת חטאת gemeinsam wieder."
+        },
+        {
+          "de": "die trächtig ist,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu כשירה."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "erklären sie für untauglich.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Sie darf",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „Sie darf“ im deutschen Satz zu אינה."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "einem Nichtjuden",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "gekauft werden,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "erklären",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "[eine solche]",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „[eine solche]“ im deutschen Satz zu מכשירין."
+        },
+        {
+          "de": "für tauglich,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "und nicht",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "bei dieser",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "allein,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sondern",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "bei allen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Gemeinde",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Privatopfern,",
+          "he": [
+            26,
+            24
+          ],
+          "note": "Das deutsche „Privatopfern,“ gibt den Ausdruck והיחיד קרבנות gemeinsam wieder."
+        },
+        {
+          "de": "sie können",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Berliner Ausgabe ergänzt „sie können“ im deutschen Satz zu באים."
+        },
+        {
+          "de": "vom Inlande",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "wie vom",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Auslande,",
+          "he": [
+            29,
+            30
+          ],
+          "note": "Das deutsche „Auslande,“ gibt den Ausdruck ומחוץ לארץ gemeinsam wieder."
+        },
+        {
+          "de": "von",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "neuem",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "wie von",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "altem",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "gebracht werden,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ausgenommen",
+          "he": [
+            35,
+            36
+          ],
+          "note": "Das deutsche „ausgenommen“ gibt den Ausdruck חוץ מן gemeinsam wieder."
+        },
+        {
+          "de": "das Omer",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "und die beiden",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Brote,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            40,
+            42
+          ],
+          "note": "Das deutsche „nur“ gibt den Ausdruck שאינן אלא gemeinsam wieder."
+        },
+        {
+          "de": "von",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "neuem",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "und vom",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Inlande",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "gebracht werden",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "dürfen.",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Berliner Ausgabe ergänzt „dürfen.“ im deutschen Satz zu באים."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            16
+          ],
+          "reason": "Die Abkürzung ע'ע'ז' ergänzt die Kennzeichnung der Nichtjuden als Götzendiener. Dafür steht im Deutschen kein eigener Ausdruck."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "2:2",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "1ae256e8d9fae76857bc93a7b436ce0a29f19ee1b0a32ab5c5366081a06f0778",
+      "germanMainTextSha256": "5abe910dcc1838d8a64518538e49198e11cddd867f6272401b10f4c9def7dda7"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Sind",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Berliner Ausgabe ergänzt „Sind“ im deutschen Satz zu שקרניה."
+        },
+        {
+          "de": "die Hörner",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            2
+          ],
+          "note": "Kaufmann verbindet die Glieder mit ו־ („und“). Die Berliner Übersetzung formuliert sie als Alternativen."
+        },
+        {
+          "de": "die Klauen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "der Kuh",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "schwarz,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "schneidet man sie ab.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Der Augapfel,",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Das deutsche „Der Augapfel,“ gibt den Ausdruck גלגל העין gemeinsam wieder."
+        },
+        {
+          "de": "die Zähne",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und die Zunge",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "machen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "die Kuh",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Eine zwerghafte",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu כשירה."
+        },
+        {
+          "de": "tauglich.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Hatte",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "eine Blatter",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "und man hat sie abgeschnitten,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "erklärt sie",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "für untauglich;",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „Wenn“ im deutschen Satz zu כל."
+        },
+        {
+          "de": "an der Stelle,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "von wo man sie entfernt hat,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "kein",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "rotes",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Haar",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "gewachsen ist,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe ergänzt „ist sie“ im deutschen Satz zu פסולה."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            32
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            24
+          ],
+          "reason": "כל meint jede Stelle. Das Deutsche formuliert einen Bedingungssatz ohne „jede“."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "מקומו wiederholt den Ort der entfernten Blatter. Die Berliner Ausgabe nennt die Stelle nur einmal."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "2:3",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "6cc801f7e2dbacad8508ccfe8f7b9ced83a59b1b4b96b23541e73408d8257201",
+      "germanMainTextSha256": "f1f312d74e88c533ebffdbbc1edfcec09de1f78ebe6a9d16e89345430c39c77e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Eine",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Berliner Ausgabe ergänzt „Eine“ im deutschen Satz zu יוצא."
+        },
+        {
+          "de": "seitwärts",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "herausgezogene,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "als Buhlerin-Lohn",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            3
+          ],
+          "note": "Kaufmann verbindet die Glieder mit ו־ („und“). Die Berliner Übersetzung formuliert sie als Alternativen."
+        },
+        {
+          "de": "als Hundepreis",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "gegebene,",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „gegebene,“ im deutschen Satz zu ומחיר."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu פסולה."
+        },
+        {
+          "de": "untauglich;",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            6
+          ],
+          "note": "Kaufmann nennt אלעזר (Eleasar), die Berliner Übersetzung Elieser."
+        },
+        {
+          "de": "erklärt sie für tauglich,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "denn es heisst:",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "„Du sollst",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „als“ im deutschen Satz zu אתנן."
+        },
+        {
+          "de": "Buhlerin",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Lohn",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und als",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Hundepreis",
+          "he": [
+            13,
+            14
+          ],
+          "note": "Das deutsche „Hundepreis“ gibt den Ausdruck ומחיר כלב gemeinsam wieder."
+        },
+        {
+          "de": "Gegebenes",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe ergänzt „Gegebenes“ im deutschen Satz zu ומחיר."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "in das Haus",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "des Ewigen,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "deines Gottes,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "bringen“,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "diese",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt „aber“ im deutschen Satz zu זו."
+        },
+        {
+          "de": "kommt",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "in das Haus.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Alle",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Leibesfehler,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "die",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt „die“ im deutschen Satz zu פוסלין."
+        },
+        {
+          "de": "bei Opfertieren",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "die Untauglichkeit zur Folge haben,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "machen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „auch“ im deutschen Satz zu ופוסלין."
+        },
+        {
+          "de": "bei der Kuh",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Ist man",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "auf ihr",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "geritten,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "hat man sich",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "an sie",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "angelehnt,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "hat man sich",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "an ihren Schwanz",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "gehängt,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "mit ihr",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "einen Fluss",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "überquert,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "hat man",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "den Halfterstrick",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "auf sie hinauf",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "umgelegt,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "hat man",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "seinen Mantel",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "auf sie",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "gelegt,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 45,
+          "note": "Die Berliner Ausgabe ergänzt „ist sie“ im deutschen Satz zu פסולה."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Dagegen",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 60,
+          "note": "Die Berliner Ausgabe ergänzt „ist sie“ im deutschen Satz zu כשירה."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 47,
+          "note": "Die Berliner Ausgabe ergänzt „wenn“ im deutschen Satz zu קשרה."
+        },
+        {
+          "de": "man sie",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "mit dem Halfter",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "angebunden hat,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ihr",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "eine Sandale",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "gemacht hat,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 54,
+          "note": "Die Berliner Ausgabe ergänzt „sie“ im deutschen Satz zu תחליק."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ausgleite,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "seinen Mantel",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "der Fliegen",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "wegen",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "über sie",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "gebreitet hat.",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "Dieses",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 62,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu הכלל."
+        },
+        {
+          "de": "der Grundsatz:",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "Alles,",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "ihretwegen",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "lässt sie",
+          "he": [],
+          "displayAt": 66,
+          "note": "Die Berliner Ausgabe ergänzt „lässt sie“ im deutschen Satz zu כשירה."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "was",
+          "he": [],
+          "displayAt": 67,
+          "note": "Die Berliner Ausgabe ergänzt „was“ im deutschen Satz zu לצורך."
+        },
+        {
+          "de": "um",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "eines anderen",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "Zweckes willen,",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "macht sie",
+          "he": [],
+          "displayAt": 69,
+          "note": "Die Berliner Ausgabe ergänzt „macht sie“ im deutschen Satz zu פסולה."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            69
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            36,
+            40
+          ],
+          "reason": "את markiert das jeweilige direkte Objekt. Ein eigenes deutsches Wort dafür fehlt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "2:4",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "564c4be36197ebcfbded442c761bbb11d66159ec274b8f6f5ed3cc917aebc01d",
+      "germanMainTextSha256": "af19559d6e0ce0c96889ac65b93a3318e195d2f8b21deae52975b4f638d07aa3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hat sich",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ein Vogel",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "auf sie",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "niedergelassen,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „ist sie“ im deutschen Satz zu כשירה."
+        },
+        {
+          "de": "tauglich,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ein männliches Tier",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "besprungen,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „ist sie“ im deutschen Satz zu פסולה."
+        },
+        {
+          "de": "untauglich;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "er sie hat bespringen lassen,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe ergänzt „ist sie“ im deutschen Satz zu פסולה."
+        },
+        {
+          "de": "untauglich,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "hat es sie",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt „hat es sie“ im deutschen Satz zu אם."
+        },
+        {
+          "de": "von selbst",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "besprungen,",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt „besprungen,“ im deutschen Satz zu מעצמו."
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „ist sie“ im deutschen Satz zu כשירה."
+        },
+        {
+          "de": "tauglich.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            14
+          ],
+          "reason": "Die Bedingung אם ist in der deutschen Verb-Erststellung „hat es …“ enthalten."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "2:5",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "90e408ee9f1d5e8c32fd064d8d63ced376ebc653acd0821562909971242e30db",
+      "germanMainTextSha256": "7674fb7bacef8acf6868dc035d664bc3eae66a3d465c64f8f276a29d9ce90b11"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Sind",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "an ihr",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "schwarze",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "weisse",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Haare",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Haargrube,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt „ist sie“ im deutschen Satz zu פסולה."
+        },
+        {
+          "de": "untauglich;",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Auch wenn sie",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt „Auch wenn sie“ im deutschen Satz zu לתוך."
+        },
+        {
+          "de": "in",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Haarbecher",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "sind.",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt „sind.“ im deutschen Satz zu כוס."
+        },
+        {
+          "de": "Sind sie",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Haarbechern,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "stehen",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "einander",
+          "he": [
+            23,
+            25
+          ],
+          "note": "Das deutsche „einander“ gibt den Ausdruck זו זו gemeinsam wieder."
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Berliner Ausgabe ergänzt „aber“ im deutschen Satz zu והן."
+        },
+        {
+          "de": "gerade gegenüber,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „ist sie“ im deutschen Satz zu פסולה."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Selbst wenn",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt „es“ im deutschen Satz zu ארבע."
+        },
+        {
+          "de": "vier,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "selbst wenn",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe ergänzt „es“ im deutschen Satz zu חמש."
+        },
+        {
+          "de": "fünf",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "sind,",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe ergänzt „sind,“ im deutschen Satz zu חמש."
+        },
+        {
+          "de": "und sie",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "stehen",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Berliner Ausgabe ergänzt „stehen“ im deutschen Satz zu מפוזרות."
+        },
+        {
+          "de": "zerstreut,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "reisse man sie heraus;",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Selbst wenn",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Berliner Ausgabe ergänzt „es“ im deutschen Satz zu חמשים."
+        },
+        {
+          "de": "fünfzig",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "sind.",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Berliner Ausgabe ergänzt „sind.“ im deutschen Satz zu חמשים."
+        },
+        {
+          "de": "R.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Josua,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Sohn",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "des Bethera,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "Selbst wenn",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "an ihrem Kopfe",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "und eines",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "an ihrem Schwänze",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 51,
+          "note": "Die Berliner Ausgabe ergänzt „ist,“ im deutschen Satz zu בזנבה."
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die Berliner Ausgabe ergänzt „ist sie“ im deutschen Satz zu פסולה."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "Sind",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "an ihr",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "Haare",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "an der Wurzel",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "schwarz",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "und an der Spitze",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "rot,",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "an der Wurzel",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "rot",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "und an der Spitze",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "schwarz,",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "richtet es sich",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "immer",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "nach",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "dem, was sichtbar ist,",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "das sind",
+          "he": [],
+          "displayAt": 69,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte des",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "Meïr;",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "dagegen",
+          "he": [],
+          "displayAt": 72,
+          "note": "Die Berliner Ausgabe ergänzt „dagegen“ im deutschen Satz zu וחכמ'."
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "Nach",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "der Wurzel.",
+          "he": [
+            75
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            21
+          ],
+          "reason": "והן nimmt die Haare als Subjekt erneut auf. In der deutschen Fortsetzung fehlt das ausdrückliche Pronomen."
+        },
+        {
+          "he": [
+            24
+          ],
+          "reason": "Der Objektanzeiger את in זו את זו ist im deutschen Reflexiv „einander“ implizit."
+        }
+      ]
+    }
+  }
+]

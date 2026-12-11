@@ -1,0 +1,1872 @@
+[
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "5:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "3871990de4c33c6d56c585bc6d54b145f386530449ec01bcfd09b73009f47767",
+      "germanMainTextSha256": "6c9263337823590f71c599ccfcd3a86cc9a0a6ebc4f736f4b458202a690b61d8"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT MAN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINE QUELLE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EINE TRÄNKRINNE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "GELEITET,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SO IST ES",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HAT MAN SIE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ETWAS",
+          "he": [
+            10,
+            11
+          ],
+          "note": "כל שהוא bezeichnet ein beliebig kleines Quantum; die deutsche Wendung gibt die Maßformel als Ganze wieder."
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "RANDGELEITET,",
+          "he": [
+            9,
+            6
+          ],
+          "note": "„Randgeleitet“ enthält die Lippe השפה und das Leiten העבירו."
+        },
+        {
+          "de": "SO IST ES",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "AUSSERHALB",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DIESER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "TAUGLICH,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WEIL DIE QUELLE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BEI JEDEM",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "QUANTUM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "REIN MACHT.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HAT MAN SIE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "EINEN TEICH",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "GELEITET",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "[DEN ZUFLUSS]",
+          "he": [],
+          "displayAt": 23,
+          "note": "„[DEN ZUFLUSS]“ ergänzt die deutsche Formulierung bei והספיקו; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "UNTERBROCHEN,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "GILT ES",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ALS TAUCHBAD;",
+          "he": [
+            26,
+            27
+          ],
+          "note": "כמות שהיה bedeutet „wie er vorher war“. Goldschmidt macht den vorigen Status des Teichs als „Tauchbad“ ausdrücklich."
+        },
+        {
+          "de": "HAT",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "MAN IHN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WIEDER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "HINEINGELEITET,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "[DAS WASSER]",
+          "he": [],
+          "displayAt": 30,
+          "note": "„[DAS WASSER]“ ergänzt die deutsche Formulierung bei פסול; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "SOLANGE",
+          "he": [],
+          "displayAt": 37,
+          "note": "„SOLANGE“ ergänzt die deutsche Formulierung bei עד; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "UNTAUGLICH",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "FÜR FLUSSBEHAFTETE,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "FÜR AUSSÄTZIGE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UND ZUM WEIHEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSWASSERS,",
+          "he": [
+            35,
+            36
+          ],
+          "note": "„Entsündigungswasser“ fasst מי חטאת zu einem Wort zusammen."
+        },
+        {
+          "de": "BIS",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ES SICHER IST,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DASS",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DAS ERSTE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "[WASSER]",
+          "he": [],
+          "displayAt": 40,
+          "note": "„[WASSER]“ ergänzt die deutsche Formulierung bei הראשונים; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "FORT IST.",
+          "he": [
+            39
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3,
+            8,
+            21
+          ],
+          "reason": "גבי bezeichnet die Oberseite bzw. den Weg über den Gegenstand. Deutsch setzt für על גבי jeweils nur „über“."
+        },
+        {
+          "he": [
+            34
+          ],
+          "reason": "מהן bezeichnet die Herkunft des Wassers zum Weihen. Es fehlt eine eigene deutsche Entsprechung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "5:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "f828891f185b7ff12815b33546a17c957aac7ad2f8e0a4cdee6aa4a2a05362ab",
+      "germanMainTextSha256": "ba82cf702feea297a628bb305dc7e33ce701cc8f1adba9b7955325637a9e2b2a"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT MAN SIE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "GEFÄSSE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EINE BANK",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GELEITET,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "BLEIBT",
+          "he": [],
+          "displayAt": 11,
+          "note": "„BLEIBT“ ergänzt die deutsche Formulierung bei הרי; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "SIE,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 10,
+          "note": "„WIE“ ergänzt die deutsche Formulierung bei או'; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "R.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SIE WAR;",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "GELTE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ALS TAUCHBAD,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DÜRFE MAN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "NICHTS",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DER BANK",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UNTERTAUCHEN.",
+          "he": [
+            23
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2,
+            6,
+            25
+          ],
+          "reason": "גבי bezeichnet die Oberseite; für על גבי setzt die Übersetzung jeweils „über“. "
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "5:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "b749a04bd22701f98b2e799e0680003e2e7b86be7398d02bcf31bb61bfb36990",
+      "germanMainTextSha256": "833c2c3df49645ad9e57e39c25ea89c4f570cbb67b03a9c8e34fb7166b56c92a"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "EINE QUELLE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WIE EIN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "VIELFUSSAUSBREITET",
+          "he": [
+            3,
+            2
+          ],
+          "note": "„Vielfussausbreitet“ verbindet den Vergleich כנדל und das Fließen/Verzweigen מושך."
+        },
+        {
+          "de": "UND MAN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "[WASSER]",
+          "he": [],
+          "displayAt": 4,
+          "note": "„[WASSER]“ ergänzt die deutsche Formulierung bei ריבה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "HINZUFÜGT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SODASS SIE SICH",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "NOCH WEITER",
+          "he": [],
+          "displayAt": 6,
+          "note": "„NOCH WEITER“ ergänzt die deutsche Formulierung bei והמשיכו; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "AUSDEHNT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "BLEIBT",
+          "he": [],
+          "displayAt": 7,
+          "note": "„BLEIBT“ ergänzt die deutsche Formulierung bei הרי; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SO, WIE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SIE WAR;",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 11,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "ES",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 11,
+          "note": "„ABER“ ergänzt die deutsche Formulierung bei היה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "EINE STEHENDE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "[QUELLE]",
+          "he": [],
+          "displayAt": 12,
+          "note": "„[QUELLE]“ ergänzt die deutsche Formulierung bei עומד; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "IST",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND MAN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "[WASSER]",
+          "he": [],
+          "displayAt": 13,
+          "note": "„[WASSER]“ ergänzt die deutsche Formulierung bei וריבה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "HINZUFÜGT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND SIE SICH AUSDEHNT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Folgepartikel leitet das Urteil in der deutschen Fassung ein."
+        },
+        {
+          "de": "GLEICHT SIE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINEM TAUCHBADE,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "INDEM SIE",
+          "he": [],
+          "displayAt": 18,
+          "note": "„INDEM SIE“ ergänzt die deutsche Formulierung bei לטהר; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 19,
+          "note": "„NUR“ ergänzt die deutsche Formulierung bei באשבורן; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "STEHENDREINIGT,",
+          "he": [
+            19,
+            18
+          ],
+          "note": "„Stehendreinigt“ verbindet die Reinigung לטהר mit dem stehenden Wasser in der Vertiefung באשבורן."
+        },
+        {
+          "de": "UND EINER QUELLE,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "INDEM MAN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UNTERTAUCHEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "KANN,",
+          "he": [],
+          "displayAt": 21,
+          "note": "„KANN,“ ergänzt die deutsche Formulierung bei להטביל; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [],
+          "displayAt": 23,
+          "note": "„AUCH WENN“ ergänzt die deutsche Formulierung bei כל; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "[DAS WASSER]",
+          "he": [],
+          "displayAt": 24,
+          "note": "„[DAS WASSER]“ ergänzt die deutsche Formulierung bei שהוא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NOCH SO",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "WENIG IST.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "שהוא führt das Subjekt im Relativsatz wieder auf. Die deutsche Fassung verwendet einen einfachen Bedingungssatz."
+        },
+        {
+          "he": [
+            5,
+            14
+          ],
+          "reason": "עליו („zu ihr hinzu“) wird beim Hinzufügen nicht durch ein eigenes Pronomen ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "5:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "02ee40e924cf5eeb6c4aaf3268d91c9fec3e72ea0d34e2090428de56279a4628",
+      "germanMainTextSha256": "edb39d4fc116b7f4229a19b0b8cfe1f91ece950b5605f57f4af30dca3ee2469b"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ALLE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MEERE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "GLEICHENDER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WASSERANSAMMLUNG,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DENN ES HEISST:",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "die Wasseransammlungen",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„Wasseransammlungen“ übersetzt das biblische מקוה המים als ein deutsches Nomen."
+        },
+        {
+          "de": "nannte er",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Seen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SO",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "MEÍR.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 14,
+          "note": "„NUR“ ergänzt die deutsche Formulierung bei הים; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DAS",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "GROSSE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "MEER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "GLEICHE DER WASSERANSAMMLUNG,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 19,
+          "note": "„UND“ ergänzt die deutsche Formulierung bei ימים; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "‘SEEN’",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "HEISST ES",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            17,
+            20
+          ],
+          "note": "Die Einschränkung לא … אלא ergibt im Deutschen „nur“."
+        },
+        {
+          "de": "DESHALB,",
+          "he": [],
+          "displayAt": 21,
+          "note": "„DESHALB,“ ergänzt die deutsche Formulierung bei שיש; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "VIELE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "(ARTEN)",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SEEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ENTHÄLT.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SEEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "REINIGEN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "IM FLIESSEN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UND UNTAUGLICH",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SIND SIE",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 34,
+          "note": "„NUR“ ergänzt die deutsche Formulierung bei לזבים; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "FÜR FLUSSBEHAFTETE,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "FÜR AUSSÄTZIGE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UND ZUM WEIHEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSWASSERS.",
+          "he": [
+            38,
+            39
+          ],
+          "note": "„Entsündigungswasser“ übersetzt מי חטאת als ein deutsches Kompositum."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            37
+          ],
+          "reason": "מהן („von ihnen“) bezieht das Schöpfen zur Weihe auf die Seen. Der deutsche Satz nennt diese Herkunft nicht eigens."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "5:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "8127fd6c3ff0d78a34c73deb2ccb5a201282ffd051207fd9ac5d1a180078e377",
+      "germanMainTextSha256": "58e0bbc4ddfca39f5b3777d8b8fff94074277428d262ee0f1822580de273a3a2"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FLIESSENDES WASSER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GLEICHT DER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "QUELLEUND",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„Quelleund“ verbindet die Quelle und die Konjunktion des folgenden והנוטפין."
+        },
+        {
+          "de": "TROPFENDES",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DEM TAUCHBADE.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ÇADOQ",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "BEKUNDETE,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DASS, WENN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DAS FLIESSENDE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "MEHR IST",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DAS TROPFENDE,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "TAUGLICHSEI.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "TROPFENDES",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "FLIESSEND",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "GEMACHT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SO KANN MAN ES",
+          "he": [],
+          "displayAt": 17,
+          "note": "„SO KANN MAN ES“ ergänzt die deutsche Formulierung bei סומך; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "SOGAR",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "MIT EINEM STOCKE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            20
+          ],
+          "note": "Kaufmann wiederholt אפילו („sogar“); Goldschmidt setzt bei der zweiten Möglichkeit „oder“."
+        },
+        {
+          "de": "EINEM STÜCKE ROHR",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ABSPERREN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 22,
+          "note": "„UND“ ergänzt die deutsche Formulierung bei אפילו; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "SELBST",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "EIN FLUSSBEHAFTETER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            24
+          ],
+          "note": "Kaufmann wiederholt אפילו („sogar“); Goldschmidt setzt bei der zweiten Möglichkeit „oder“."
+        },
+        {
+          "de": "EINE FLUSSBEHAFTETE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DARF",
+          "he": [],
+          "displayAt": 26,
+          "note": "„DARF“ ergänzt die deutsche Formulierung bei יורד; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "HINABSTEIGEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [],
+          "displayAt": 27,
+          "note": "„DARIN“ ergänzt die deutsche Formulierung bei וטובל; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "UNTERTAUCHEN–",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "JEHUDA;",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DEM,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "FÜR",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DÜRFE MAN",
+          "he": [],
+          "displayAt": 40,
+          "note": "„DÜRFE MAN“ ergänzt die deutsche Formulierung bei מזחילין; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DAS FLIESSENDE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "[ABSPERREN].",
+          "he": [],
+          "displayAt": 40,
+          "note": "Das in Klammern ergänzte Absperren wiederholt die zuvor beschriebene Handlung. Kaufmann verwendet מזחילין für das Herbeiführen des Fließens."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            34
+          ],
+          "reason": "כל („alles“) eröffnet den allgemeinen Eignungssatz, den das deutsche freie Relativ „dem, was“ ausdrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "5:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "bc6698ba0ee0cb3086e6e1fcb5297b8320ea9c7a861c7100ddd32b3873c47b84",
+      "germanMainTextSha256": "e5329d7904adeb69f393698abee841ea2f5b17ece42467be2063ca2e979d9182"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "EINE WELLE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "VIERZIG",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SEÁ",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SICH GELÖST HAT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINEN MENSCHEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GERÄTE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "GEKOMMEN IST,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "MAN KANN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ALLEM,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WORIN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "VIERZIG",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SEÁ",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "[WASSER]",
+          "he": [],
+          "displayAt": 16,
+          "note": "„[WASSER]“ ergänzt die deutsche Formulierung bei סאה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "SIND,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SICH SELBST",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND ANDERES",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UNTERTAUCHEN.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "MAN KANN UNTERTAUCHEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "IN ERDLÖCHERN,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ERDRINNENUND",
+          "he": [
+            21,
+            22
+          ],
+          "note": "„Erdrinnenund“ schließt das vorhergehende Ortswort mit der Konjunktion von ובפרסת zusammen."
+        },
+        {
+          "de": "ESELSSTAPF-LACHEN,",
+          "he": [
+            22,
+            23
+          ],
+          "note": "„Eselsstapf-Lachen“ bezeichnet die Wasseransammlung im Hufabdruck פרסת חמור mit einem Kompositum."
+        },
+        {
+          "de": "DIE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "AUF DER EBENE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "VERBUNDENSIND.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SAMMAJS",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "MAN DÜRFE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "IN EINER WASSERLAVINE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UNTERTAUCHEN;",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "MAN DÜRFE",
+          "he": [],
+          "displayAt": 35,
+          "note": "„MAN DÜRFE“ ergänzt die deutsche Formulierung bei מטבילין; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DARIN",
+          "he": [],
+          "displayAt": 35,
+          "note": "„DARIN“ ergänzt die deutsche Formulierung bei מטבילין; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UNTERTAUCHEN.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "JEDOCH PFLICHTET DIESE BEI,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DASS MAN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 38,
+          "note": "„SIE“ ergänzt die deutsche Formulierung bei גודר; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "MIT GERÄTEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "EINZÄUNEN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UNTERTAUCHEN DARF;",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "DIE GERÄTE",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ABER,",
+          "he": [],
+          "displayAt": 42,
+          "note": "„ABER,“ ergänzt die deutsche Formulierung bei וכלים; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "MIT DENEN",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "MAN SIE EINGEZÄUNT HAT,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "GELTEN",
+          "he": [],
+          "displayAt": 46,
+          "note": "„GELTEN“ ergänzt die deutsche Formulierung bei הוטבלו; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ALS UNTERGETAUCHT.",
+          "he": [
+            46
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

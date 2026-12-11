@@ -13,8 +13,8 @@ function fitLabels(bar,selector,fits=()=>bar.scrollWidth<=bar.clientWidth+1){
  for(const b of candidates){if(fits())break;b.classList.add('icon-only');}
 }
 function create({$,panels,pins,open,automatic,activePair,afterOpen,available=()=>true,paired=()=>false,side="right",sideOf=()=>"right",assignSide=()=>{},peerVisible=()=>false,onOther=()=>{},onFocus=()=>{},focusSide=()=>"right"}){
- const labels={cmt:'Kommentare',forms:'Wortkarte',all:'Überblick',outline:'Gliederung',dict:'Wörterbuch',topic:'Themen',link:'Verknüpfungen',textcrit:'Apparatus',masora:'Masora',map:'Karte',anet:'ANET',inscr:'Inschriften'};
- const icons={forms:'א',cmt:'💬',textcrit:'≠',masora:'מ',all:'✦',outline:'≡',link:'🔗',topic:'🏷',map:'🗺',dict:'📖',anet:'🏛',inscr:'🪨'};
+ const labels={cmt:'Kommentare',forms:'Wortkarte',all:'Überblick',outline:'Gliederung',dict:'Wörterbuch',topic:'Themen',link:'Verknüpfungen',textcrit:'Apparatus',masora:'Masora',map:'Karte',anet:'ANET',inscr:'Inschriften',abarb:'Abarbanel'};
+ const icons={forms:'א',cmt:'💬',textcrit:'≠',masora:'מ',all:'✦',outline:'≡',link:'🔗',topic:'🏷',map:'🗺',dict:'📖',anet:'🏛',inscr:'🪨',abarb:'❔'};
  const order=Object.keys(labels),history=[],scrolls=new Map(),left=side==='left',barId=left?'leftDockTabs':'dockTabs',bodyClass=left?'has-left-dock-tabs':'has-dock-tabs';let preferred=null,switching=false,frame=0;
  let docked=true;try{docked=localStorage.getItem(left?'studyLeftPinned':'studyPinned')!=='0';}catch{}
  const bar=document.createElement('nav');bar.id=barId;bar.setAttribute('role','tablist');bar.setAttribute('aria-label',I18N.t(left?'Studienwerkzeuge links':'Studienwerkzeuge rechts'));bar.hidden=true;document.body.appendChild(bar);

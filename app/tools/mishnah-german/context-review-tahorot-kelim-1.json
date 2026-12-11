@@ -1,0 +1,3759 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "acefc6587618bda9de19158c99bf0237f03205c24a63ce08f9389bd020a68364",
+      "germanMainTextSha256": "c618d443e29d255d061d0e0d9973387e8ffc3778ec7721e509f06cbbacdae86f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAUPTUNREINHEITEN",
+          "he": [
+            0,
+            1
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile אבות הטמאות in der Bezeichnung „HAUPTUNREINHEITEN“ zu einem Wort verbunden."
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 1,
+          "note": "„SIND“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DAS KRIECHTIER,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DER SAMENERGUSS,",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile ושכבת זרע in der Bezeichnung „DER SAMENERGUSS,“ zu einem Wort verbunden."
+        },
+        {
+          "de": "DER LEICHENUNREINE,",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile וטמא מת in der Bezeichnung „DER LEICHENUNREINE,“ zu einem Wort verbunden."
+        },
+        {
+          "de": "DER AUSSÄTZIGE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WÄHREND",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SEINER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ZÄHLTAGE",
+          "he": [
+            9,
+            10
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile ימי ספרו in der Bezeichnung „ZÄHLTAGE“ zu einem Wort verbunden."
+        },
+        {
+          "de": "UND",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSWASSER,",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile ומי חטאת in der Bezeichnung „ENTSÜNDIGUNGSWASSER,“ zu einem Wort verbunden."
+        },
+        {
+          "de": "DAS",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ZUR",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "BESPRENGUNG",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ERFORDERLICHE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "QUANTUM",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HAT.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DIESE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "VERUNREINIGEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "MENSCHEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "GERÄTEDURCH",
+          "he": [
+            21,
+            22
+          ],
+          "note": "Das im Druck ungetrennte „GERÄTEDURCH“ enthält Bestandteile zu וכלים במגע."
+        },
+        {
+          "de": "BERÜHRUNG",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "TONGEFÄSSE",
+          "he": [
+            23,
+            24
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile וכלי חרש in der Bezeichnung „TONGEFÄSSE“ zu einem Wort verbunden."
+        },
+        {
+          "de": "IM LUFTRAUME;",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "VERUNREINIGEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DURCH TRAGEN.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            17
+          ],
+          "reason": "הרי führt die Aufzählung mit einer Feststellungspartikel fort. „Diese“ entspricht אילו; die Partikel wird nicht eigens übersetzt."
+        },
+        {
+          "he": [
+            3
+          ],
+          "reason": "Im deutschen Anschluss „DER SAMENERGUSS,“ bleibt das verbindende ו־ von ושכבת ohne eigenes Bindewort."
+        },
+        {
+          "he": [
+            5
+          ],
+          "reason": "Im deutschen Anschluss „DER LEICHENUNREINE,“ bleibt das verbindende ו־ von וטמא ohne eigenes Bindewort."
+        },
+        {
+          "he": [
+            7
+          ],
+          "reason": "Im deutschen Anschluss „DER AUSSÄTZIGE“ bleibt das verbindende ו־ von ומצורע ohne eigenes Bindewort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b0d61ce2b15c0799fdc89e789093893be6f82e0f0e678ab8ebf487c8c8634ece",
+      "germanMainTextSha256": "87612a82312e8b9710a99d5557338b59175b16fefeb40da43092689b3506309f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HÖHER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ALS DIESE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 2,
+          "note": "„SIND“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DAS AAS",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSWASSER,",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile ומי חטאת in der Bezeichnung „ENTSÜNDIGUNGSWASSER,“ zu einem Wort verbunden."
+        },
+        {
+          "de": "DAS",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ZUR BESPRENGUNG",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ERFORDERLICHE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "QUANTUM",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "HAT;",
+          "he": [
+            5,
+            6
+          ],
+          "note": "שיש בהן „in dem sich … befindet“ wird mit dem deutschen Besitzverb „hat“ ausgedrückt."
+        },
+        {
+          "de": "DIESE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "VERUNREINIGEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 13,
+          "note": "Die Angabe „AUCH“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "EINEN MENSCHEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DURCH TRAGEN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SODASS",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 15,
+          "note": "Die Angabe „AUCH“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "DIE KLEIDER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UNREIN MACHT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "KLEIDER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DURCH BERÜHRUNG.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            11
+          ],
+          "reason": "Der hebräische Akkusativmarker hat kein deutsches Gegenwort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "187298f48dbed15fb3b591a52dc063de69cef8aa0eb2c5e7c03e022b9daa7ab0",
+      "germanMainTextSha256": "be74b742b71f8a2fe3da314ac795c8a8417211ee9a04fdc07d0075f2a4d4e3bb"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HÖHER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ALS DIESE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 2,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "[DIE UNREINHEIT DESSEN,]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 2,
+          "note": "Die Angabe „[DIE UNREINHEIT DESSEN,]“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "DER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EINER MENSTRUIERENDEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "BEIGEWOHNT HAT;",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "VERUNREINIGT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DAS UNTERPOLSTER",
+          "he": [
+            6,
+            7
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile משכב תחתון in der Bezeichnung „DAS UNTERPOLSTER“ zu einem Wort verbunden."
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            8
+          ],
+          "note": "Goldschmidt vergleicht mit „wie“; die Kaufmann-Transkription bietet hier ב־ statt des Vergleichspräfixes כ־."
+        },
+        {
+          "de": "DIE OBER[DECKE].",
+          "he": [
+            8
+          ],
+          "note": "עליון bezeichnet das Obere. Goldschmidt verdeutlicht den Gegenstand innerhalb des Druckwortes durch [Decke]."
+        },
+        {
+          "de": "HÖHER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ALS DIESE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 11,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DER FLUSS",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DES FLUSSBEHAFTETEN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SEIN SPEICHEL,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SEIN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SAMENERGUSS,",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile ושכבת זרעו in der Bezeichnung „SAMENERGUSS,“ zu einem Wort verbunden."
+        },
+        {
+          "de": "SEIN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "URIN",
+          "he": [
+            16,
+            17
+          ],
+          "note": "„URIN“ ist die deutsche Entsprechung der festen Fügung ומימי רגליו."
+        },
+        {
+          "de": "UND DAS BLUT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DER MENSTRUIERENDEN;",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "VERUNREINIGEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DURCH BERÜHREN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UND TRAGEN.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "HÖHER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ALS DIESE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 26,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DAS REITZEUG;",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "VERUNREINIGT",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 28,
+          "note": "Die Angabe „AUCH“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "EINEM BLOCKSTEINE.",
+          "he": [
+            30,
+            31
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile אבן מסמא in der Bezeichnung „EINEM BLOCKSTEINE.“ zu einem Wort verbunden."
+        },
+        {
+          "de": "HÖHER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DAS REITZEUG",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 35,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DAS LAGER;",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "BEI DIESEM",
+          "he": [
+            37
+          ],
+          "note": "Goldschmidt führt den Bezug zur Lagerstätte voran. Bei Kaufmann drücken ihn die Possessivsuffixe in מגעו und למשאו aus („dessen Berührung“, „dessen Tragen“)."
+        },
+        {
+          "de": "GLEICHT",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DIE BERÜHRUNG",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DEM TRAGEN.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "HÖHER",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "DAS LAGER",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 42,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DER FLUSSBEHAFTETE;",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DER FLUSSBEHAFTETE",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DAS LAGER",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "[UNREIN],",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 44,
+          "note": "Die Angabe „[UNREIN],“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "DAS LAGER",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "DAS LAGER.",
+          "he": [
+            49
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            48
+          ],
+          "reason": "עושה („macht“) wird im elliptischen Gegenbeispiel nur mitverstanden."
+        },
+        {
+          "he": [
+            13
+          ],
+          "reason": "Im deutschen Anschluss „SEIN SPEICHEL,“ bleibt das verbindende ו־ von ורוקו ohne eigenes Bindewort."
+        },
+        {
+          "he": [
+            14
+          ],
+          "reason": "Im deutschen Anschluss „SAMENERGUSS,“ bleibt das verbindende ו־ von ושכבת ohne eigenes Bindewort."
+        },
+        {
+          "he": [
+            16
+          ],
+          "reason": "Im deutschen Anschluss „URIN“ bleibt das verbindende ו־ von ומימי ohne eigenes Bindewort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6af827ebb30fa6af071a25c3f91c462084f461885e2759ef9ad0255e158201a8",
+      "germanMainTextSha256": "83fdff71a67f8ed449e7aac276c7a01b389935cc1339cdc045bde55286e1424e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HÖHER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "[DIE UNREINHEIT DES]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 2,
+          "note": "Die Angabe „[DIE UNREINHEIT DES]“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "FLUSSBEHAFTETEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 3,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DIE",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 3,
+          "note": "Die Angabe „DIE“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "DER FLUSSBEHAFTETEN;",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "VERUNREINIGT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DEN IHR BEIWOHNENDEN.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "HÖHER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 10,
+          "note": "Die Angabe „DIE“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "DER FLUSSBEHAFTETEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 11,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DIE",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 11,
+          "note": "Die Angabe „DIE“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "DES AUSSÄTZIGEN;",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "VERUNREINIGT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DURCH DAS EINTRETEN.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "HÖHER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 17,
+          "note": "Die Angabe „DIE“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "DES AUSSÄTZIGEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 18,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DIE",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 18,
+          "note": "Die Angabe „DIE“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "EINES",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "GERSTENGROSSEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "KNOCHENS;",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "VERUNREINIGT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SIEBENTÄGIG.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "HÖHER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ALS ALLE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 26,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DIE",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 26,
+          "note": "Die Angabe „DIE“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "EINES TOTEN;",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "VERUNREINIGT",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DURCH BEZELTUNG,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WODURCH",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "JENE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "VERUNREINIGEN.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6
+          ],
+          "reason": "Der Akkusativmarker wird vor dem Beiwohnenden nicht eigens übersetzt."
+        },
+        {
+          "he": [
+            22
+          ],
+          "reason": "טמאת bezeichnet ausdrücklich eine Unreinheit von sieben Tagen; die Fassung verwendet allein „verunreinigt siebentägig“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f9ebb607a08892ee7873556ef1ec17f561000d182bf200ef27f39dcb1db1ecf1",
+      "germanMainTextSha256": "ece2b8c01f73b7a2b751c8e83f4992d4731bf2c19119aa542b33c7b73bc707b4"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ZEHN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GRADE",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 1,
+          "note": "Die Angabe „GRADE“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "VON UNREINHEIT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "GEHEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "MENSCHEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "AUS.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DEM",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DER SÜHNE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ERMANGELNDENIST",
+          "he": [
+            5,
+            7
+          ],
+          "note": "Das im Druck ungetrennte „ERMANGELNDENIST“ enthält Bestandteile zu מחוסר אסור."
+        },
+        {
+          "de": "HEILIGES",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "VERBOTEN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "JEDOCH",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "HEBE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND ZEHNT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ERLAUBT.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DEM,",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 14,
+          "note": "Das deutsche „DEM,“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "DER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SELBEN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 15,
+          "note": "Die Angabe „SELBEN“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UNTERGETAUCHT IST,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SINDHEILIGES",
+          "he": [
+            16,
+            17
+          ],
+          "note": "Das im Druck ungetrennte „SINDHEILIGES“ enthält Bestandteile zu אסור בקודש."
+        },
+        {
+          "de": "UND HEBE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "VERBOTEN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DER ZEHNT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ERLAUBT.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "JEMAND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 23,
+          "note": "„JEMAND“ erklärt den vorausgesetzten Gegenstand des Beispiels."
+        },
+        {
+          "de": "ERGUSSBEHAFTET,",
+          "he": [
+            23,
+            24
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile בעל קרי in der Bezeichnung „ERGUSSBEHAFTET,“ zu einem Wort verbunden."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 25,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "SIND IHM",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ALLE DREI",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "VERBOTEN.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "EINER MENSTRUIERENDEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "BEIGEWOHNT,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 31,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "VERUNREINIGT ER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DAS UNTERPOLSTER",
+          "he": [
+            32,
+            33
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile משכב תחתון in der Bezeichnung „DAS UNTERPOLSTER“ zu einem Wort verbunden."
+        },
+        {
+          "de": "WIE DIE OBER[DECKE].",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            34
+          ],
+          "note": "Die deutsche Vergleichskonstruktion „wie“ entspricht nicht der transkribierten Präposition ב־ am Wort בעליון."
+        },
+        {
+          "de": "IST",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "JEMAND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 37,
+          "note": "„JEMAND“ erklärt den vorausgesetzten Gegenstand des Beispiels."
+        },
+        {
+          "de": "FLUSSBEHAFTETER",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "WAHRNEHMUNGEN,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 41,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "VERUNREINIGT ER",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "LAGER",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "UND SITZ",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "UND BENÖTIGT",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DES UNTERTAUCHENS",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "QUELLWASSER,",
+          "he": [
+            46,
+            47
+          ],
+          "note": "מים חיים, „lebendiges Wasser“, wird im deutschen Kompositum als Quellwasser bezeichnet."
+        },
+        {
+          "de": "IST",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "JEDOCH",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "EINEM OPFER",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "FREI.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "DREIMAL",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 53,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 54,
+          "note": "Die Angabe „AUCH“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "EIN OPFER",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "SCHULDIG.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "JEMAND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 57,
+          "note": "„JEMAND“ erklärt den vorausgesetzten Gegenstand des Beispiels."
+        },
+        {
+          "de": "ABGESCHLOSSENER",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "AUSSÄTZIGER,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 59,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "VERUNREINIGT ER",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "DURCH EINTRETEN,",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "JEDOCH",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "IST ER FREI",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "WACHSENLASSEN DES HAARES,",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "EINREISSEN DER KLEIDER,",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "HAARSCHURUND",
+          "he": [
+            67,
+            68
+          ],
+          "note": "Das im Druck ungetrennte „HAARSCHURUND“ enthält Bestandteile zu התיגלחת ומן."
+        },
+        {
+          "de": "[DER DARBRINGUNG]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 69,
+          "note": "Die Angabe „[DER DARBRINGUNG]“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "DER VÖGEL.",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "JEMAND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 72,
+          "note": "„JEMAND“ erklärt den vorausgesetzten Gegenstand des Beispiels."
+        },
+        {
+          "de": "ABSOLUTER UNREINER,",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 73,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "ZU ALL DIESEM",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "VERPFLICHTET.",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "VON EINEM",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "EIN GLIED",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "ABGESONDERT,",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "WORAN",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "GEHÖRIG",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "FLEISCH",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 82,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "VERUNREINIGT ES",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "DURCH BERÜHRUNG",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "UND TRAGEN,",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "VERUNREINIGT ES",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "DURCH BEZELTUNG.",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "GEHÖRIG",
+          "he": [
+            92
+          ]
+        },
+        {
+          "de": "FLEISCH,",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 93,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "VERUNREINIGT ES",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "DURCH BERÜHRUNG,",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "DURCH TRAGEN",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "UND DURCH BEZELTUNG.",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "GEHÖRIG",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "FLEISCH",
+          "he": [
+            98
+          ]
+        },
+        {
+          "de": "HEISST ES,",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 97,
+          "note": "„HEISST ES,“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 99,
+          "note": "„WENN“ führt den Fall im Deutschen ein. Das hebräische Beispiel beginnt unmittelbar mit seinem Gegenstand."
+        },
+        {
+          "de": "ES SOVIEL IST,",
+          "he": [
+            99
+          ]
+        },
+        {
+          "de": "DASS",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 100,
+          "note": "Das deutsche „DASS“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 100,
+          "note": "Das deutsche „ES“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "HEILEN",
+          "he": [
+            100,
+            101
+          ],
+          "note": "Der hebräische Ausdruck לעלות ארוכה (zur Heilung gelangen) wird durch ein deutsches Verb wiedergegeben."
+        },
+        {
+          "de": "KANN.",
+          "he": [
+            99
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            102
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            103
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            104
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            106
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [
+            107
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            108
+          ]
+        },
+        {
+          "de": "STELLE",
+          "he": [
+            107
+          ]
+        },
+        {
+          "de": "SOVIEL VORHANDEN,",
+          "he": [
+            106
+          ]
+        },
+        {
+          "de": "DASS",
+          "he": [
+            109
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            111
+          ]
+        },
+        {
+          "de": "DER DICKE",
+          "he": [
+            111
+          ]
+        },
+        {
+          "de": "EINES EINSCHLAGFADENS[DAS",
+          "he": [
+            111,
+            112
+          ],
+          "note": "Der Quelltoken enthält „Einschlagfadens“ zu חוט ערב und den unmittelbar angeschlossenen Klammerartikel [das zum ergänzten „Glied“."
+        },
+        {
+          "de": "GLIED]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 110,
+          "note": "Die Angabe „GLIED]“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "UMGEBEN",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "WÜRDE,",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 113,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "GENÜGT",
+          "he": [
+            113
+          ]
+        },
+        {
+          "de": "ES,",
+          "he": [
+            114
+          ]
+        },
+        {
+          "de": "UM",
+          "he": [
+            115
+          ]
+        },
+        {
+          "de": "HEILEN",
+          "he": [
+            115,
+            116
+          ],
+          "note": "Der hebräische Ausdruck לעלות ארוכה (zur Heilung gelangen) wird durch ein deutsches Verb wiedergegeben."
+        },
+        {
+          "de": "ZU KÖNNEN.",
+          "he": [
+            113
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "חזר („ging über zu“) entfällt bei der beispielhaften Aufzählung."
+        },
+        {
+          "he": [
+            13
+          ],
+          "reason": "Der Übergang „zu werden“ wird in der ersten Benennung „dem, der …“ nicht eigens ausgedrückt."
+        },
+        {
+          "he": [
+            21
+          ],
+          "reason": "חזר, der Übergang zur nächsten Stufe, wird nicht eigens übersetzt."
+        },
+        {
+          "he": [
+            28
+          ],
+          "reason": "Das „zu werden“ zur nächsten Stufe entfällt im deutschen Perfektsatz „hat … beigewohnt“."
+        },
+        {
+          "he": [
+            27
+          ],
+          "reason": "חזר, der Übergang zur nächsten Stufe, wird nicht eigens übersetzt."
+        },
+        {
+          "he": [
+            35
+          ],
+          "reason": "חזר, der Übergang zur nächsten Stufe, wird nicht eigens übersetzt."
+        },
+        {
+          "he": [
+            55
+          ],
+          "reason": "חזר, der Übergang zur nächsten Stufe, wird nicht eigens übersetzt."
+        },
+        {
+          "he": [
+            70
+          ],
+          "reason": "Die Bedingung ואם ist in der deutschen Verb-Erst-Stellung zu erkennen."
+        },
+        {
+          "he": [
+            88
+          ],
+          "reason": "אם ist durch Verb-Erst-Stellung ohne eigenes deutsches Wort ausgedrückt."
+        },
+        {
+          "he": [
+            105
+          ],
+          "reason": "אם ist durch Verb-Erst-Stellung ohne eigenes deutsches Wort ausgedrückt."
+        },
+        {
+          "he": [
+            64
+          ],
+          "reason": "Im deutschen Anschluss „VOM“ bleibt das verbindende ו־ von ומן ohne eigenes Bindewort."
+        },
+        {
+          "he": [
+            66
+          ],
+          "reason": "Im deutschen Anschluss „VON“ bleibt das verbindende ו־ von ומן ohne eigenes Bindewort."
+        },
+        {
+          "he": [
+            95
+          ],
+          "reason": "Im deutschen Anschluss „DURCH TRAGEN“ bleibt das verbindende ו־ von ובמשא ohne eigenes Bindewort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "1:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "a6040bd36dadbdeb26000dc59105b83bc40051744d9294eea9212ddcb4937d77",
+      "germanMainTextSha256": "91dae1160ff22a7d077bcc50ada2e2497bbcacc831ede6d37dc743895a42b654"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ZEHN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GRADE",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 1,
+          "note": "Die Angabe „GRADE“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "DER HEILIGKEIT:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "JISRAÉLLAND",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile ארץ ישרא' in der Bezeichnung „JISRAÉLLAND“ zu einem Wort verbunden."
+        },
+        {
+          "de": "IST HEILIGER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 7,
+          "note": "Die Angabe „ANDEREN“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "LÄNDER.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WORIN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "BESTEHT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SEINE HEILIGKEIT?",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DASS MAN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "AUS DIESEM",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DIE SCHWINGEGARBE,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DIE ERSTLINGE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND DIE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BROTEBRINGT,",
+          "he": [
+            16,
+            11
+          ],
+          "note": "Das im Druck ungetrennte „BROTEBRINGT,“ enthält Bestandteile zu הלחם שמביאין."
+        },
+        {
+          "de": "WÄHREND",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ALLEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 22,
+          "note": "Die Angabe „ANDEREN“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "LÄNDERN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "BRINGT.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            14
+          ],
+          "reason": "Im deutschen Anschluss „DIE ERSTLINGE“ bleibt das verbindende ו־ von והביכורים ohne eigenes Bindewort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "1:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3767a70ff3d5214a67f72a157c4a9716045faa2208264af0a5b424623b1d224f",
+      "germanMainTextSha256": "3589715d42f91b5a042bb9cf46107a0370e34554bad42feb00cc6677e09b42e6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HEILIGER",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Kaufmanns Transkription teilt מקודש und die feminine Pluralendung ות auf zwei Wortindizes. Das deutsche „heiliger“ entspricht der ganzen Form."
+        },
+        {
+          "de": "ALS DIESES",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 3,
+          "note": "„SIND“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DIE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 2,
+          "note": "Das deutsche „MIT“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "EINER MAUER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UMRINGTEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "STÄDTE,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUS DIESEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DIE AUSSÄTZIGEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "HINAUSZUWEISEN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "IN DIESEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DARF MAN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ZWAR",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 9,
+          "note": "Die Angabe „ZWAR“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "EINEN TOTEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UMHERTRAGEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WILL,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 14,
+          "note": "Das deutsche „ABER“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "HINAUSGEKOMMEN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 15,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "DARF MAN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "IHN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WIEDER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HINEINBRINGEN.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "1:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "0cc389cf7a8f289b233a4829604f78ec6fa4fe07b7a9f46495854211da21c52d",
+      "germanMainTextSha256": "188e0e617efb21666c855453c82eae46d25b32c9c31152bfdf726e6168bd2332"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HEILIGER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ALS DIESE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "[DAS GEBIET]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Die Angabe „[DAS GEBIET]“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "INNERHALB",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„INNERHALB“ ist die deutsche Entsprechung der festen Fügung לפנים מן."
+        },
+        {
+          "de": "DER MAUER;",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IN DIESEM",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DARF MAN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "MINDERHEILIGES",
+          "he": [
+            7,
+            8
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile קדשים קלים in der Bezeichnung „MINDERHEILIGES“ zu einem Wort verbunden."
+        },
+        {
+          "de": "UND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ZWEITEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ZEHNTEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ESSEN.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HEILIGER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ALS DIESES",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 11,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DER TEMPELBERG;",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile הר הבית in der Bezeichnung „DER TEMPELBERG;“ zu einem Wort verbunden."
+        },
+        {
+          "de": "DIESEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DÜRFEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "MÄNNLICHE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND WEIBLICHE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "FLUSSBEHAFTETE,",
+          "he": [
+            16,
+            17
+          ],
+          "note": "Das gemeinsame deutsche Grundwort „Flussbehaftete“ beendet die Wendung, die zuvor in männliche זבים und weibliche זבות aufgeschlüsselt ist."
+        },
+        {
+          "de": "MENSTRUIERENDE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UND WÖCHNERINNEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BETRETEN.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "HEILIGER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ALS DIESER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 22,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DER ZWINGER;",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DIESEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DÜRFEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "NICHTJUDEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "LEICHENUNREINE",
+          "he": [
+            27,
+            28
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile וטמא מת in der Bezeichnung „LEICHENUNREINE“ zu einem Wort verbunden."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "BETRETEN.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "HEILIGER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ALS DIESER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 31,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DER FRAUENVORHOF;",
+          "he": [
+            31,
+            32
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile עזרת הנשים in der Bezeichnung „DER FRAUENVORHOF;“ zu einem Wort verbunden."
+        },
+        {
+          "de": "DIESEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DARF",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "JEMAND,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "AM SELBEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UNTERGETAUCHT IST,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "BETRETEN,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "JEDOCH",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "IST MAN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DIESERHALB",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "KEIN",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "SÜNDOPFER",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "SCHULDIG.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "HEILIGER",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ALS DIESER",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 44,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DER JISRAÉLITENVORHOF;",
+          "he": [
+            44,
+            45
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile עזרת ישראל in der Bezeichnung „DER JISRAÉLITENVORHOF;“ zu einem Wort verbunden."
+        },
+        {
+          "de": "DIESEN",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "DARF",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "DER SÜHNE",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "ERMANGELNDERNICHT",
+          "he": [
+            49,
+            48
+          ],
+          "note": "Das im Druck ungetrennte „ERMANGELNDERNICHT“ enthält Bestandteile zu מחוסר שאין."
+        },
+        {
+          "de": "BETRETEN,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "IST MAN",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "DIESERHALB",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "EIN SÜNDOPFER",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "SCHULDIG.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "HEILIGER",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "ALS DIESER",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 56,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DER PRIESTERVORHOF;",
+          "he": [
+            56,
+            57
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile עזרת הכהנים in der Bezeichnung „DER PRIESTERVORHOF;“ zu einem Wort verbunden."
+        },
+        {
+          "de": "DIESEN",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "DÜRFEN",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "JISRAÉLITEN",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "BETRETEN,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "AUSSER",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "SIE ES MÜSSEN,",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "ZUM STÜTZEN,",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "ZUM SCHLACHTEN",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "UND ZUM SCHWINGEN.",
+          "he": [
+            69
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "1:9",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6006e2ccc89f4e1492b5a1d46fdaf8531f02d78bbbb3d9d2edf2878a23302645",
+      "germanMainTextSha256": "2f4b95932986e7da1c122445ff5153523ca2e5595e62b469a8e4dc49df4a3a8d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HEILIGER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ALS DIESER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "[DER RAUM]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "Die Angabe „[DER RAUM]“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DER VORHALLE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND DEM ALTAR;",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIESEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DÜRFEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "FEHLERBEHAFTETE",
+          "he": [
+            6,
+            7
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile בעלי מומין in der Bezeichnung „FEHLERBEHAFTETE“ zu einem Wort verbunden."
+        },
+        {
+          "de": "UND",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ZAUSHAARIGENICHT",
+          "he": [
+            8,
+            9,
+            5
+          ],
+          "note": "Das im Druck ungetrennte „ZAUSHAARIGENICHT“ enthält Bestandteile zu ופרועי ראש שאין."
+        },
+        {
+          "de": "BETRETEN.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "HEILIGER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ALS DIESER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 12,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DAS TEMPELSCHIFF;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "HÄNDE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND FÜSSE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "GEWASCHEN HAT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DARF",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BETRETEN.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HEILIGER",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ALS ALLE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 22,
+          "note": "„IST“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "DAS ALLERHEILIGSTE;",
+          "he": [
+            22,
+            23,
+            24
+          ],
+          "note": "„DAS ALLERHEILIGSTE;“ ist die deutsche Entsprechung der festen Fügung בית קודש הקדשים."
+        },
+        {
+          "de": "DIESES",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DARF",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DER HOCHPRIESTER",
+          "he": [
+            31,
+            32
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile כהן גדול in der Bezeichnung „DER HOCHPRIESTER“ zu einem Wort verbunden."
+        },
+        {
+          "de": "AM",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "VERSÖHNUNGSTAGE",
+          "he": [
+            33,
+            34
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile ביום הכיפורים in der Bezeichnung „VERSÖHNUNGSTAGE“ zu einem Wort verbunden."
+        },
+        {
+          "de": "BEIM",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "TEMPELDIENSTE",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "BETRETEN.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "SAGTE:",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 41,
+          "note": "Das deutsche „IN“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "FÜNF",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "HINSICHTEN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "GLEICHT",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "[DER RAUM]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 42,
+          "note": "Die Angabe „[DER RAUM]“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DER VORHALLE",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "UND DEM ALTAR",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DEM TEMPELSCHIFFE:",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "IHN",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "DÜRFEN",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "FEHLERBEHAFTETE,",
+          "he": [
+            48,
+            49
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile בעלי מומין in der Bezeichnung „FEHLERBEHAFTETE,“ zu einem Wort verbunden."
+        },
+        {
+          "de": "ZAUSHAARIGE,",
+          "he": [
+            50,
+            51
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile ופרועי ראש in der Bezeichnung „ZAUSHAARIGE,“ zu einem Wort verbunden."
+        },
+        {
+          "de": "WEINTRUNKENE",
+          "he": [
+            52,
+            53
+          ],
+          "note": "Im Deutschen sind die hebräischen Bestandteile ושתויי יין in der Bezeichnung „WEINTRUNKENE“ zu einem Wort verbunden."
+        },
+        {
+          "de": "UND,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "HÄNDE",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "UND FÜSSE",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "GEWASCHEN HAT,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "BETRETEN,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "ENTFERNE MAN SICH",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "AUS",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "[DEM RAUME]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 61,
+          "note": "Die Angabe „[DEM RAUME]“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "DER VORHALLE",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "UND DEM ALTAR",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "WÄHREND",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "DER RÄUCHERUNG.",
+          "he": [
+            65
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            50
+          ],
+          "reason": "Im deutschen Anschluss „ZAUSHAARIGE,“ bleibt das verbindende ו־ von ופרועי ohne eigenes Bindewort."
+        },
+        {
+          "he": [
+            52
+          ],
+          "reason": "Im deutschen Anschluss „WEINTRUNKENE“ bleibt das verbindende ו־ von ושתויי ohne eigenes Bindewort."
+        }
+      ]
+    }
+  }
+]

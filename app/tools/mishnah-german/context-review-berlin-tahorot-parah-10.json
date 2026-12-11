@@ -1,0 +1,1853 @@
+[
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "10:1",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "30f6e86e864c3f5469a0c457f8486f44d888818fc25f6e7283b7f449a4af9e53",
+      "germanMainTextSha256": "9505d10753564f3b892b150bc1d2813238b9600f766a333b44700d46959823b6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alles,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "was geeignet ist,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "midras-unrein",
+          "he": [
+            2,
+            3
+          ],
+          "note": "Das deutsche „midras-unrein“ gibt den Ausdruck ליטמא מידרס gemeinsam wieder."
+        },
+        {
+          "de": "zu werden,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "macht maddaf-unrein",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "für Entsündigungswasser,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "sei es",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "sei es",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "das Gleiche",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Das deutsche „das Gleiche“ gibt den Ausdruck כיוצא בו gemeinsam wieder."
+        },
+        {
+          "de": "gilt",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt „gilt“ im deutschen Satz zu כיוצא."
+        },
+        {
+          "de": "für den Menschen.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Alles,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "was geeignet ist,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "toten-unrein",
+          "he": [
+            15,
+            16,
+            17
+          ],
+          "note": "Das deutsche „toten-unrein“ gibt den Ausdruck ליטמא טמא מת gemeinsam wieder."
+        },
+        {
+          "de": "zu werden,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "sei es",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sei es",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "macht,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 24,
+          "note": "„So“ nimmt die vorangestellte Fallbedingung auf und führt im Deutschen zum Ausspruch des genannten Lehrers."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Elieser,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "maddaf-unrein;",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Josua",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Es macht maddaf-unrein;",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Ist es unrein,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "macht es maddaf-unrein,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ist es rein,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "macht es",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "maddaf-unrein.",
+          "he": [
+            37
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "10:2",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "776c929ce2fe9ac1354bd46918e2d017422f0b605baa42a0428342f7bebb3879",
+      "germanMainTextSha256": "f9c6a04eff80c54301fc43009b61b6dc1472f16a28d4f4bd5400fbd4bed3a994"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hat",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "für Entsündigungswasser",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Reine",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "an eine Maddaf-Unreinheit",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "angerührt,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Hat",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "eine Flasche",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "für das Entsündigungswasser",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "an eine Maddaf-Unreinheit",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "angerührt,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „ist sie“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Hat",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "für Entsündigungswasser",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Reine",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "an Speisen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            14
+          ],
+          "note": "Die deutsche Alternative „oder“ steht gegen das hebräische verbindende ו־."
+        },
+        {
+          "de": "Getränke",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "mit seiner Hand",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "angerührt,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "mit seinem Fuss,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Hat er sie",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "mit seiner Hand",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "bewegt,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Josua",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ihn für unrein,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "erklären ihn für rein.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "10:3",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "bbc98d25803ede0435abc6a2e28a7b39944c2e3be40dffcdbb7d617ae9c9d759",
+      "germanMainTextSha256": "02c570f9a8394ce2d39a24bea24a3b298594c267ca2965158e8fe832bcd5eb4e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hat",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "der Krug",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "mit Entsündigungswasser",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "an ein Kriechtier",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "angerührt,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "hat man ihn",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [
+            6,
+            7
+          ],
+          "note": "Das deutsche „darauf“ gibt den Ausdruck על גביו gemeinsam wieder."
+        },
+        {
+          "de": "gestellt,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ihn für rein,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "erklären ihn für unrein.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Hat er",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "an Speisen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            15
+          ],
+          "note": "Die deutsche Alternative „oder“ steht gegen das hebräische verbindende ו־."
+        },
+        {
+          "de": "Getränke",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            16
+          ],
+          "note": "Die deutsche Alternative „oder“ steht gegen das hebräische verbindende ו־."
+        },
+        {
+          "de": "heilige",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Schriften",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "angerührt,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "hat man ihn",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "darauf",
+          "he": [
+            20,
+            21
+          ],
+          "note": "Das deutsche „darauf“ gibt den Ausdruck על גביהן gemeinsam wieder."
+        },
+        {
+          "de": "gestellt,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ihn für rein,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "erklären ihn für unrein.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "10:4",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "9044abdbb87c4d7fa3c88bc391fde170df51f3be55a99fae00362d73013355e8",
+      "germanMainTextSha256": "23456fbf160b041d1455948ad457bdd5d3d0a5f7120270ef4e9c6359140f4f48"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hat",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "für Entsündigungszwecke",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Reine",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "einen Ofen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "mit der Hand",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "an gerührt,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist er [der Mensch]",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Berliner Ausgabe ergänzt „ist er [der Mensch]“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "mit dem Fuss,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ im deutschen Satz zu טהור."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Hat er",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "auf dem",
+          "he": [
+            10,
+            11
+          ],
+          "note": "על גבי entspricht der deutschen Ortsangabe mit „auf“."
+        },
+        {
+          "de": "Ofen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "gestanden",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "seine Hand",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "mit der Flasche",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "darin",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ausserhalb",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "des Ofens",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ausgestreckt,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ebenso",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "die Tragstange",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "auf dem",
+          "he": [
+            24,
+            25
+          ],
+          "note": "על גבי entspricht der deutschen Ortsangabe mit „auf“."
+        },
+        {
+          "de": "Ofen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "liegt",
+          "he": [
+            22,
+            23
+          ],
+          "note": "Das deutsche „liegt“ gibt den Ausdruck נת ון gemeinsam wieder."
+        },
+        {
+          "de": "und daran",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Krüge",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "hängen,",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe ergänzt „hängen,“ im deutschen Satz zu קללות."
+        },
+        {
+          "de": "einer",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "auf dieser",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "und einer",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "auf jener Seite,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "es für rein,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "erklären es für unrein.",
+          "he": [
+            38
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "10:5",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "83d0c43006b47eec8941f448c2d64309130a1df0a8b3209251273c1533f52675",
+      "germanMainTextSha256": "4f118f3e0564287f9bc67fd98c37d4a307cbfeb78ae2741de4e46db29da79526"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hat er",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "entfernt",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "vom Ofen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "gestanden",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "seine Hände",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            5
+          ],
+          "note": "Kaufmann hat ידו („seine Hand“), die Berliner Ausgabe „seine Hände“."
+        },
+        {
+          "de": "nach der Fensternische",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ausgestreckt",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die Flasche",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "von dort",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe ergänzt „von dort“ im deutschen Satz zu ונטל."
+        },
+        {
+          "de": "genommen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und sie",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "über den",
+          "he": [
+            11,
+            12
+          ],
+          "note": "על גבי entspricht der deutschen Ortsangabe mit „auf“."
+        },
+        {
+          "de": "Ofen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "hinübergeführt,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "es für unrein,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "erklären es für rein.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Dagegen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "für Entsündigungszwecke",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Reine",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "auf dem",
+          "he": [
+            24,
+            25
+          ],
+          "note": "על גבי entspricht der deutschen Ortsangabe mit „auf“."
+        },
+        {
+          "de": "Ofen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "stehen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und in der Hand",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "leeres",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Gefäss",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "halten,",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Berliner Ausgabe ergänzt „halten,“ im deutschen Satz zu ובידו."
+        },
+        {
+          "de": "das",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "für Entsündigungszwecke",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "rein ist",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "oder in dem",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe ergänzt „oder in dem“ im deutschen Satz zu במים."
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Berliner Ausgabe ergänzt „noch“ im deutschen Satz zu שאינן."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "geweihtes",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ist.",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe ergänzt „ist.“ im deutschen Satz zu במים."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8
+          ],
+          "reason": "Der hebräische Objektanzeiger את hat kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            21
+          ],
+          "reason": "הוא wiederholt das Subjekt. Das Deutsche nennt „der … Reine“ nur einmal."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "hoffmann",
+    "ref": "10:6",
+    "fullUnit": true,
+    "scope": "Wortprüfung der Berliner Ausgabe am Kaufmann-Text.",
+    "sourceHashes": {
+      "heWordsSha256": "a81fae2f6f90e0dd274b5f69f7a5a92d9653ad3197522b01c4e9eb94b00fd060",
+      "germanMainTextSha256": "4bf2a9a3570766073044eef25db57b7ddd351a48e5d145999998a9ede34cd758"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "cad6bab66a6b4cfd5d8f87ec235f31f3c0562cdbc2e28eb23cc1a11aa60ece02",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hat",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "die Flasche",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "mit Entsündigungswasser",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "an eine mit Heiligem",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            4
+          ],
+          "note": "Die deutsche Alternative „oder“ steht gegen das hebräische verbindende ו־."
+        },
+        {
+          "de": "mit Hebe",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "angerührt,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "die mit Entsündigungswasser",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "die mit Heiligem",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und die mit Hebe",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Berliner Ausgabe ergänzt „sind“ im deutschen Satz zu טהורין."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Hat er",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt „Hat er“ im deutschen Satz zu שניהן."
+        },
+        {
+          "de": "beide",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "in beiden",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Händen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "gehalten,",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt „gehalten,“ im deutschen Satz zu ידיו."
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt „sind“ im deutschen Satz zu טמאין."
+        },
+        {
+          "de": "beide",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Waren",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe ergänzt „Waren“ im deutschen Satz zu שניהן."
+        },
+        {
+          "de": "beide",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "je in ein",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Papier",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "eingeschlagen,",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe ergänzt „eingeschlagen,“ im deutschen Satz zu ניירות."
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt „sind“ im deutschen Satz zu טהורין."
+        },
+        {
+          "de": "beide",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "die mit Entsündigungswasser",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "in einem Papier",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "und die für Hebe",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "in der",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "bloßen",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Berliner Ausgabe ergänzt „bloßen“ im deutschen Satz zu בידו."
+        },
+        {
+          "de": "Hand,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe ergänzt „sind“ im deutschen Satz zu טמאין."
+        },
+        {
+          "de": "beide",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "die für Hebe",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "in einem Papier",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und die mit Entsündigungswasser",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "in der",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "bloßen",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe ergänzt „bloßen“ im deutschen Satz zu בידו."
+        },
+        {
+          "de": "Hand,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt „sind“ im deutschen Satz zu טהורין."
+        },
+        {
+          "de": "beide",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "rein;",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Josua",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Die mit Entsündigungswasser",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 36,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Standen",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "beide",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Berliner Ausgabe ergänzt „beide“ im deutschen Satz zu נתונין."
+        },
+        {
+          "de": "auf der",
+          "he": [
+            39,
+            40
+          ],
+          "note": "על גבי entspricht der deutschen Ortsangabe mit „auf“."
+        },
+        {
+          "de": "Erde,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "und er hat",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "angerührt,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 46,
+          "note": "Die Berliner Ausgabe ergänzt „ist“ im deutschen Satz zu טמא."
+        },
+        {
+          "de": "die mit",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "Entsündigungswasser",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "die mit Heiligem",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "und die mit Hebe",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 49,
+          "note": "Die Berliner Ausgabe ergänzt „sind“ im deutschen Satz zu טהורין."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Hat er sie bewegt,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "R",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "Josua",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "sie für unrein,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "erklären sie für rein.",
+          "he": [
+            55
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

@@ -1,0 +1,1212 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "30:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "bc5e0e2643d33c221137b5af9e9d9639cde2dadcad0f414488478fcd53587982",
+      "germanMainTextSha256": "bbcc61865e720ed4e6ed740fb6884f27593720300aba5577881cbff7ba5277cc"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Von",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Berliner Ausgabe ergänzt „Von“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "gläsernen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Geräten",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "die flachen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "aber die mit einem Behälter versehenen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Zerbrechen sie,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 7,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "werden sie rein.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Macht man",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Geräte",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "aus denselben,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 12,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "nehmen sie",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "von nun ab",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und weiter",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Unreinheit",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "an.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Die Platte",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "und der flache Teller",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "aus Glas",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "sind rein.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Sind",
+          "he": [
+            20,
+            21
+          ],
+          "note": "„Sind“ gibt die zusammengehörige Wortfolge „אם יש“ gemeinsam wieder."
+        },
+        {
+          "de": "sie",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "einem Leisten",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "versehen,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 24,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "sind sie verunreinigungsfähig.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Hat man",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "den Boden",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "gläsernen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Schüssel",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            27
+          ],
+          "note": "Beim Teller steht Kaufmann nochmals „Boden“ (ושולי); das deutsche „oder“ schließt den Teller an den schon genannten Boden an."
+        },
+        {
+          "de": "des",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "gläsernen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Tellers",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "zum Gebrauche",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "bestimmt,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 32,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "bleiben sie",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die Berliner Ausgabe ergänzt „noch“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Hat man sie",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 33,
+          "note": "„aber“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "abgerieben",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "mit einer Feile",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "glatt gefeilt,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 36,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "sind sie verunreinigungsfähig.",
+          "he": [
+            36
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "30:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "c98d71a5802ff83f650ea968a319bbc2bedcb82c0ca020dd4458f8b9bbf6f882",
+      "germanMainTextSha256": "82537abcdb70bc85b05e69a1074bc6cdde38057b2220f8143b1ffd1869106ec6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Spiegel",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Eine grosse Schüssel,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "die man",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "zu einem Spiegel",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "gemacht hat,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Hat",
+          "he": [
+            6,
+            8
+          ],
+          "note": "„Hat“ gibt die zusammengehörige Wortfolge „אם עשאו“ gemeinsam wieder."
+        },
+        {
+          "de": "man sie",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 7,
+          "note": "„aber“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "gleich Anfangs",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "zu",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "einem Spiegel",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "gemacht,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 11,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "ist sie rein.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Ein Löffel,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "man ihn",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "den Tisch",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "legt,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "etwas",
+          "he": [
+            19,
+            20
+          ],
+          "note": "„etwas“ gibt die zusammengehörige Wortfolge „כל שהוא“ gemeinsam wieder."
+        },
+        {
+          "de": "halten kann,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig;",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "wo aber",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 26,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "erklärt ihr",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "für verunreinigungsfähig;",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Johanan,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Sohn",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Nuris,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 31,
+          "note": "„aber“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "erklärt ihn für rein.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "30:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "16911e9aa5ce529446adb1158ab73991a490876bf9d49164806670aaf83497e9",
+      "germanMainTextSha256": "dc1c8fcb66181919fec8f68fa53f68be639e267169055da9102de8913dc58ea3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Becher,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "dessen grösster Teil",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "schadhaft geworden ist,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "bleibt rein.",
+          "he": [],
+          "displayAt": 2,
+          "note": "Berlin macht aus שנפגם רובו einen eigenen Fall mit „bleibt rein“. Kaufmann schreibt das Urteil טהור erst nach שלוש ברובו."
+        },
+        {
+          "de": "Sind daran",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „Sind daran“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "drei",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "schadhafte Stellen, die",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Berliner Ausgabe ergänzt „schadhafte Stellen, die“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "durch den grössten Teil desselben",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "durchgehen,",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „durchgehen,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 5,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "ist er rein.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "den grössten Teil",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "des",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "(hineingeschütteten)",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt „(hineingeschütteten)“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Wassers",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ausfliessen lässt,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ist er rein.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Wenn er ein Loch bekommen hat",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "und man hat es",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe ergänzt „wieder“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "verklebt,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "es sei",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "mit Zinn",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Pech,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 22,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "bleibt er rein.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Mit Zinn",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "wird er verunreinigungsfähig;",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ist er",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt „ist er“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "mit Pech",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "verklebt worden,",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt „verklebt worden,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 29,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "bleibt er rein.",
+          "he": [
+            29
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "30:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "765f2bdfe6e54aad036715d1d93ed31aed8d39b6b1ff5679f64a0859dfc3bb32",
+      "germanMainTextSha256": "d7f51a3118f5b7231845bfbd3ccaf405735acab71f00bbe72dc0d4c466f70849"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Eine",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "kleine",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Flasche,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "deren Hals",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "weggenommen ist,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "bleibt",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig;",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            4
+          ],
+          "note": "Das Urteil über die kleine Flasche steht im Gegensatz zu Kaufmann טהורה („rein“)."
+        },
+        {
+          "de": "eine grosse Flasche aber,",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe schiebt nach der kleinen Flasche eine große Flasche mit abgenommenem Hals und eigenem Reinheitsurteil ein. Kaufmann fährt bereits mit dem Ölfläschchen fort."
+        },
+        {
+          "de": "deren Hals weggenommen ist,",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „deren Hals weggenommen ist,“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "bleibt rein.",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Berliner Ausgabe ergänzt „bleibt rein.“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "Eine Flasche zu wohlriechendem Öl,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "deren Hals",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "weggenommen ist,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "bleibt rein,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "da",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "die Hand",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "aufritzen würde.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "von",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt „von“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "grossen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Krügen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "der Hals",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "weggenommen ist,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 18,
+          "note": "„so“ verdeutlicht im Deutschen den Anschluss des Falls."
+        },
+        {
+          "de": "bleiben sie verunreinigungsfähig,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "zu Einmachgefässen",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "einrichtet.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Der",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "gläserne",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Mühlentrichter",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Es",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt „Es“ in diesem Satz. Dafür steht am Anschlusswort kein selbständiger hebräischer Ausdruck."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Jose:",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Heil dir",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Kelim,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "da du",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "mit Unreinheit",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "hereingekommen",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "mit Reinheit",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ausgegangen bist.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "Der Objektanzeiger bleibt in der deutschen Konstruktion unausgedrückt."
+        }
+      ]
+    }
+  }
+]

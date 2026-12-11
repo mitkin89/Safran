@@ -1,0 +1,4551 @@
+[
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "9:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "cbb38f349756f6de42b9d1140697191a3c6896ce0e05d15a5c534d33fb6e04d4",
+      "germanMainTextSha256": "99dcff8ec0294145791fcf88649e4ff0e4e2ff08a76216c95c66bc072bb9c3d1"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "IST",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIE KARAFFE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ETWAS",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Der hebräische mehrgliedrige Mengen- oder Gradidiom wird im Deutschen mit einer zusammenhängenden Maßangabe wiedergegeben."
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HINEINGEKOMMEN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 9,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SPRENGE MAN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 8,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SPRENGUNGEN;",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 12,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "IST ES UNTAUGLICH.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "IN DIESE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "TAU",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HINEINGEKOMMEN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 20,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "STELLE MAN SIE,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 19,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "IN DIE SONNE,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND DER TAU",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "STEIGT AUF;",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 24,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "IST ES UNTAUGLICH.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "IN DIESE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEITEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "FRUCHTSAFT",
+          "he": [
+            29,
+            30
+          ],
+          "note": "„Fruchtsaft“ fasst מי פירות, die Flüssigkeit von Früchten, in einem deutschen Wort zusammen."
+        },
+        {
+          "de": "HINEINGEKOMMKN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 31,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "ENTLEERE MAN SIE,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UND MAN MUSS",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 33,
+          "note": "Goldschmidt nennt ein aus dem Kontext zu ergänzendes Objekt ausdrücklich."
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 33,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "ABTROCKNEN;",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "WENN ABER",
+          "he": [],
+          "displayAt": 34,
+          "note": "Goldschmidt führt den Gegenfall durch eine ausdrückliche deutsche Konjunktion ein."
+        },
+        {
+          "de": "TINTE,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "GUMMI",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ODER VITRIOL,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "SONST",
+          "he": [],
+          "displayAt": 38,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "ETWAS,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "SPUREN HINTERLÄSST,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 41,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "ENTLEERE MAN SIE,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "MAN BRAUCHT",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 44,
+          "note": "Goldschmidt nennt ein aus dem Kontext zu ergänzendes Objekt ausdrücklich."
+        },
+        {
+          "de": "ABER NICHT",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ABZUTROCKNEN.",
+          "he": [
+            44
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "9:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "4d4f5cee8c2aedf3efe2d6521bd061045370a74ad921426c6d0f1533f3e22da5",
+      "germanMainTextSha256": "634c2c12c9cd1762091f26f1630691d922cd472dd2b9ab0b9d5d4f9b0e1eddf6"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "SIND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IN DIESE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EKEL-",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ODER KRIECHTIERE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HINEINGEKOMMEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND GEPLATZT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DAS AUSSEHEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "[DES WASSERS]",
+          "he": [],
+          "displayAt": 7,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "SICH VERÄNDERT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 8,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ES UNTAUGLICH;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "EIN MISTKÄFER,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 14,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ES",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNTAUGLICH,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINEM ROHRE GLEICHT.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "JA͑QOB",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "EIN KORNWURM",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "GETREIDELAUS,",
+          "he": [
+            26,
+            27
+          ],
+          "note": "„Getreidelaus“ verbindet כנה mit dem in שבתבואה genannten Getreide."
+        },
+        {
+          "de": "SEI ES TAUGLICH,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "IN IHNEN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "KEINE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "FEUCHTIGKEIT",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "IST.",
+          "he": [
+            30
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "9:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "0b0da3d8fea090169dc6cd15ea527c6b5ad8b744cbcfe3da0f11ae56c784095c",
+      "germanMainTextSha256": "be25ef8f1979fe3da12371f04e8c5caccd2de85353a751012a8d98f4b30c113c"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EIN VIEH",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EIN WILD",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "GETRUNKEN,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 5,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ES UNTAUGLICH.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VÖGEL",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "MACHEN ES UNTAUGLICH,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            9,
+            10
+          ],
+          "note": "חוץ מן wird im Deutschen mit dem einen Wort „ausgenommen“ wiedergegeben."
+        },
+        {
+          "de": "DIE TAUBE,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SAUGT.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "KEIN",
+          "he": [
+            15,
+            17
+          ],
+          "note": "כל … אין wird im Deutschen zum negativen Artikel „kein“ zusammengezogen."
+        },
+        {
+          "de": "KRIECHTIER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "MACHT ES UNTAUGLICH,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            19,
+            20
+          ],
+          "note": "חוץ מן wird im Deutschen mit dem einen Wort „ausgenommen“ wiedergegeben."
+        },
+        {
+          "de": "DAS WIESEL,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "LECKT.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "GAMLIÉL",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DIE SCHLANGE,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WEIL SIE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "AUSSPEIT.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            33
+          ],
+          "note": "Goldschmidt schreibt Eliezer, der Kaufmann-Text nennt אלעזר (Eleasar)."
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DIE MAUS.",
+          "he": [
+            36
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "9:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "013a4050b1e621d863d407cd6bf7f9355fd01ab4e91f481d4942686f739c35aa",
+      "germanMainTextSha256": "0eb3bee70876ed571b3acfb2eed0e330558bc9c67d9c952cb9fa3a7fc8716ac5"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT MAN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSWASSER",
+          "he": [
+            2,
+            3
+          ],
+          "note": "„Entsündigungswasser“ bildet aus מי und חטאת einen deutschen Sachbegriff."
+        },
+        {
+          "de": "ZU TRINKEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "BEABSICHTIGT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 8,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ES,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 7,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "JEHOŠUA͑",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ERST",
+          "he": [],
+          "displayAt": 12,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "WENN MAN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "[DAS GEFÄSS]",
+          "he": [],
+          "displayAt": 12,
+          "note": "Goldschmidt nennt ein aus dem Kontext zu ergänzendes Objekt ausdrücklich."
+        },
+        {
+          "de": "NEIGT.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SPRACH:",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DIES",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "GILT",
+          "he": [
+            18,
+            19
+          ],
+          "note": "אמרו („wurden gesagt“) ist in Kaufmann auf zwei Tokens verteilt. Die Wendung wird von Goldschmidt als „gilt“ formuliert."
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "IN DEM FALLE,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "DAS WASSER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 21,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "GEWEIHT WORDEN IST,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DAS WASSER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "BEREITS",
+          "he": [],
+          "displayAt": 25,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "GEWEIHT WORDEN,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 29,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ES [UNTAUGLICH],",
+          "he": [],
+          "displayAt": 29,
+          "note": "Goldschmidt wiederholt das aus dem vorigen Fall zu ergänzende Urteil."
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 28,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ERST",
+          "he": [],
+          "displayAt": 29,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "WENN MAN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "[DAS GEFÄSS]",
+          "he": [],
+          "displayAt": 29,
+          "note": "Goldschmidt nennt ein aus dem Kontext zu ergänzendes Objekt ausdrücklich."
+        },
+        {
+          "de": "NEIGT,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 32,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "JEHOŠUA͑",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ERST",
+          "he": [],
+          "displayAt": 33,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "WENN MAN DAVON TRINKT.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "HAT MAN DAVON",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "IN DEN HALS GEGOSSEN,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 36,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ES TAUGLICH.",
+          "he": [
+            36
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "על bestimmt den Gegenstand des Nachdenkens. Im Deutschen erscheint er als Gegenstand der beabsichtigten Handlung."
+        },
+        {
+          "he": [
+            34
+          ],
+          "reason": "אם wird mit konditionaler Verberststellung „hat man …“ wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "9:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "725692c69ac5a0e3ed16fcc386d781cd5ea85d9488382625dd917e7008dda60f",
+      "germanMainTextSha256": "b4be23f33cdab24b4691ef16bdf3a03c80f98aeb078adc7f709b7b9f8cd84a10"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "UNTAUGLICH GEWORDENES",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSWASSER",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Entsündigungswasser“ bildet aus מי und חטאת einen deutschen Sachbegriff."
+        },
+        {
+          "de": "DARF MAN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "MIT LEHM",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "VERKNETEN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DAMIT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MAN ES",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ZUM ANSTOSSE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "FÜR ANDERE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "MACHE;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ES HABE SICH VERLOREN.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EINE KUH",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSWASSER",
+          "he": [
+            16,
+            17
+          ],
+          "note": "„Entsündigungswasser“ bildet aus מי und חטאת einen deutschen Sachbegriff."
+        },
+        {
+          "de": "GETRUNKEN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 19,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "IHR FLEISCH",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EINEN STUNDENTAG",
+          "he": [
+            20,
+            21
+          ],
+          "note": "מעת לעת bezeichnet die Frist von einem Zeitpunkt bis zur gleichen Stunde des folgenden Tages. Das deutsche Zeitmaß „Stundentag“ fasst beide Wörter zusammen."
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ES HABE SICH",
+          "he": [
+            25,
+            26
+          ],
+          "note": "בטלו wird in der Transkription auf בטל und ו verteilt; Goldschmidt formuliert den Verlust der Wirkung reflexiv."
+        },
+        {
+          "de": "IN IHREM EINGEWEIDE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "VERLOREN.",
+          "he": [
+            25,
+            26
+          ],
+          "note": "Der deutsche Verbteil „verloren“ gehört zur hebräischen Form בטלו mit separat gezähltem Schluss-Waw."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "9:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "032d9b7c6d1a2778eed96ec8b3863440ff6ac3f778fc7b0a907aca10cda71151",
+      "germanMainTextSha256": "2783378ce4285fb9a3162747a5d1fb90196acf5920ab3321722cead6c53cb7d0"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "MAN DARF",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSWASSER",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Entsündigungswasser“ bildet aus מי und חטאת einen deutschen Sachbegriff."
+        },
+        {
+          "de": "UND DIE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSASCHE",
+          "he": [
+            2,
+            3
+          ],
+          "note": "„Entsündigungsasche“ vereinigt אפר mit חטאת."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "IN EINEM SCHIFFE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ÜBER DEN FLUSS",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "BRINGEN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "AUCH NICHT",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "DEM WASSER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SCHWIMMEN LASSEN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "AUCH NICHT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "AUF DER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "[FLUSS]SEITE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "STEHEND",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AUF DIE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ANDERE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SEITE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "HINÜBERWERFEN;",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WOHL ABER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DARF",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DAMIT",
+          "he": [],
+          "displayAt": 21,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "BIS",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "AN DEN HALS",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "IM WASSER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "HINÜBERGEHEN.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "FERNER",
+          "he": [],
+          "displayAt": 26,
+          "note": "Goldschmidt verbindet die Sätze durch eine zusätzliche Konjunktion."
+        },
+        {
+          "de": "DARF",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DES ENTSÜNDIGUNGSWASSERS",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "REINER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "LEEREN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "HINSICHTLICK DES ENTSÜNDIGUNGSWASSERS",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "REINEM",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "GEFÄSSE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "IN DER HAND",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "HINÜBERGEHEN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 35,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "MIT WASSER,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 37,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "GEWEIHT IST.",
+          "he": [
+            37
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5,
+            17
+          ],
+          "reason": "Die beiden Objektsuffixe nehmen Wasser und Asche gemeinsam auf; Goldschmidt nennt sie zu Beginn und wiederholt kein eigenes Pronomen vor „hinüberwerfen“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "9:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "206ab96bcac3e78022f2d18406005226fabd0cfd190271cf204a1c7c21302647",
+      "germanMainTextSha256": "0208efbc581c1168b6d86500f79385f8a1305773c5bcd95cc85bfab795e92bc5"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "IST",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "TAUGLICHE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ASCHE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HERDASCHE",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Herdasche“ fasst אפר מקלה, die Asche des gewöhnlichen Brandes, in einem deutschen Wort zusammen."
+        },
+        {
+          "de": "VERMISCHT WORDEN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 5,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "RICHTE MAN SICH",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "BEI DER VERUNREINIGUNG",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DER MEHRHEIT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "MAN DARF",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ZUM WEIHEN VERWENDEN;",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ELIÉ͑ZER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "MAN DÜRFE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DAS GANZE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ZUM WEIHEN VERWENDEN.",
+          "he": [
+            15
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "9:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "57ac7542bf11fda5658339509108f4d8a683a8faa24e121ff862b95e694be8dc",
+      "germanMainTextSha256": "54893f93a2998e2c682f01f504f76b0d6d21032503cf267377d4281b5177310d"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "UNTAUGLICH GEWORDENES",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSWASSER",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Entsündigungswasser“ bildet aus מי und חטאת einen deutschen Sachbegriff."
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER HEBE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DURCH DIE HÄNDE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND DURCH DEN KÖRPER,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DES ENTSÜNDIGUNGSWASSERS",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DURCH DIE HÄNDE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DURCH DEN KÖRPER.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "IST ES UNREIN GEWORDEN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 17,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "MACHT ES",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER HEBE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DURCH DIE HÄNDE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND DURCH DEN KÖRPER,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DES ENTSÜNDIGUNGSWASSERS",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DURCH DIE HÄNDE,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DURCH DEN KÖRPER.",
+          "he": [
+            29
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4,
+            9,
+            18,
+            23
+          ],
+          "reason": "Die Akkusativmarker haben kein eigenes deutsches Wort. Das Waw der beiden ואֶת erscheint jeweils als „und“."
+        },
+        {
+          "he": [
+            7,
+            8,
+            13,
+            15,
+            21,
+            22,
+            26,
+            29
+          ],
+          "reason": "Das hebräische Besitzsuffix für die Hände oder den Leib des Betroffenen ist im Deutschen durch bestimmte Artikel mitgetragen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "9:9",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "c22b2dd635673ebaabb831d2670c5e035b6c8d11f14ae317b00ee186ad0f8947",
+      "germanMainTextSha256": "e20741ef3e85e15cdbe038ffe8d46750fe9073db61b8a186a66b6adc208388e2"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT MAN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "TAUGLICHE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ASCHE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "GETAN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "FÜR DIE WEIHUNG",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNGEEIGNET",
+          "he": [
+            6,
+            7
+          ],
+          "note": "„Ungeeignet“ fasst שאינן ראויים („nicht geeignet“) in einem deutschen Wort zusammen."
+        },
+        {
+          "de": "IST,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 9,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "MACHT ES",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER HEBE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DURCH DIE HÄNDE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND DURCH DEN KÖRPER,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            11
+          ],
+          "note": "Goldschmidt ergänzt neben den Händen auch den Körper. Kaufmann nennt beim für die Hebe Reinen hier ausschließlich die Hände."
+        },
+        {
+          "de": "UND",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DES ENTSÜNDIGUNGSWASSERS",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DURCH DIE HÄNDE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DURCH DEN KÖRPER.",
+          "he": [
+            21
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            10,
+            14
+          ],
+          "reason": "את wird im Deutschen nicht gesondert bezeichnet; ו von ואת ist als „und“ erhalten."
+        },
+        {
+          "he": [
+            15
+          ],
+          "reason": "Kaufmann nennt erneut die Hände in der Objektgruppe „die Hände des … Reinen“. Goldschmidt drückt das erst in der anschließenden Verneinung „nicht durch die Hände“ aus."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "10:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "30f6e86e864c3f5469a0c457f8486f44d888818fc25f6e7283b7f449a4af9e53",
+      "germanMainTextSha256": "856ebfff520c6793f750141d16d8b9417b8fb25573b43a0332dd5f026aa08bd0"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WAS",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GEEIGNET IST,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UNREIN ZU WERDEN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "MACHT ALS GEHÄNGE UNREIN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "FÜR DAS ENTSÜNDIGUNGSWASSER,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ES UNREIN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "REIN IST,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DASSELBE GILT AUCH",
+          "he": [
+            11,
+            12
+          ],
+          "note": "כיוצא בו bezeichnet zusammen einen vergleichbaren Fall, deutsch „dasselbe gilt auch“."
+        },
+        {
+          "de": "VOM MENSCHEN.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "GEEIGNET IST,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            16,
+            17
+          ],
+          "note": "„Leichenunrein“ entspricht טמא מת, dem Zustand infolge von Leichenunreinheit."
+        },
+        {
+          "de": "ZU WERDEN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "MACHT,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 24,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ALS GEHÄNGE [ÜNREIN],",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND WIE",
+          "he": [],
+          "displayAt": 29,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "JEHOŠUA͑",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ALS GEHÄNGE [UNREIN];",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "IST ES UNREIN,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "MACHE ES ALS GEHÄNGE [UNREIN],",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND IST ES REIN,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "MACHE ES",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ALS GEHÄNGE [UNREIN].",
+          "he": [
+            37
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "10:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "776c929ce2fe9ac1354bd46918e2d017422f0b605baa42a0428342f7bebb3879",
+      "germanMainTextSha256": "f8725ce3cc256e2ba2ff50f8f3ca327fdfee9f99201c781583358e70dfc7edfd"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DES ENTSÜNDIGUNGSWASSERS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "REINER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EIN GEHÄNGE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 4,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ER UNREIN.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "EINE KRUKE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "FÜR DAS ENTSÜNDIGUNGSWASSER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EIN GEHÄNGE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 9,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE UNREIN.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DES ENTSÜNDIGUNGSWASSERS",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "REINER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SPEISEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND GETRÄNKE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 16,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ER,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "MIT DER HAND,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "MIT DEM FUSSE,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "HAT ER SIE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "MIT DER HAND",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "GESCHÜTTELT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 23,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 21,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "JEHOŠUA͑",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 24,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            15,
+            17,
+            20
+          ],
+          "reason": "Die Zugehörigkeit von Hand und Fuß zu dem Handelnden, in Kaufmann durch ‑ו bestimmt, bleibt im Deutschen implizit."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "10:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "bbc98d25803ede0435abc6a2e28a7b39944c2e3be40dffcdbb7d617ae9c9d759",
+      "germanMainTextSha256": "20f0df60bed6f5d5563b2339fc3559aa170342b8ef310d6da25e037beccb269a"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIE URNE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MIT DEM ENTSÜNDIGUNGSWASSER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EIN KRIECHTIER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 4,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE REIN;",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "HAT MAN SIE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [
+            6,
+            7
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "GESTELLT,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 10,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 8,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 11,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "HAT SIE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SPEISEN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "GETRÄNKEODER",
+          "he": [
+            15,
+            16
+          ],
+          "note": "GETRÄNKEODER verbindet den Gegenstand משקין mit der als „oder“ übersetzten hebräischen Konjunktion vor כתבי."
+        },
+        {
+          "de": "HEILIGE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SCHRIFTENBERÜHRT,",
+          "he": [
+            16,
+            13
+          ],
+          "note": "SCHRIFTENBERÜHRT verbindet כתבי und das Verb נגע zu einem deutschen Haupttext-Token."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 18,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE REIN;",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "HAT MAN SIE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [
+            20,
+            21
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "GESTELLT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 24,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "1ST SIE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 22,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 25,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "10:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "9044abdbb87c4d7fa3c88bc391fde170df51f3be55a99fae00362d73013355e8",
+      "germanMainTextSha256": "1edc2a26ba5e1baa66428950d20f9f830c0026e9805e1ad5c2a3a062dbf8dc0f"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DES ENTSÜNDIGUNGSWASSERS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "REINER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "OFENBERÜHRT,",
+          "he": [
+            3,
+            2
+          ],
+          "note": "OFENBERÜHRT enthält das Objekt תנור und נגע."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 5,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ER,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "MIT DER HAND,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "MIT DEM FUSSE,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "DEM OFEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "STEHT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DIE HAND",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "MIT DER KRUKE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AUSSERHALB",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DES OFENS",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AUSSTRECKT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DESGLEICHEN AUCH,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "EINE TRAGE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            24,
+            25
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "DEM OFEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "LIEGT,",
+          "he": [
+            22,
+            23
+          ],
+          "note": "נתון („hingelegt“) erscheint bei Kaufmann getrennt als נת und ון; daraus wird im Deutschen „liegt“."
+        },
+        {
+          "de": "UND",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "BEIDEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "[HÄNGEN DEN]",
+          "he": [],
+          "displayAt": 29,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "URNEN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "AN DER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SEITE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "AN DER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SEITE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "HINAUSRAGEN,",
+          "he": [],
+          "displayAt": 33,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 36,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 34,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 37,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            38
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4,
+            6,
+            14
+          ],
+          "reason": "Die Suffixe an Hand und Fuß sind durch den deutschen bestimmten Artikel nur implizit bezeichnet."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "10:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "83d0c43006b47eec8941f448c2d64309130a1df0a8b3209251273c1533f52675",
+      "germanMainTextSha256": "cee79b6e4f5b514558a200f56090c90b73433d2303aaf44f998e399c994414e6"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUSSERHALB",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "OFENSSTEHT",
+          "he": [
+            3,
+            1
+          ],
+          "note": "OFENSSTEHT enthält תנור und das Partizip עומד."
+        },
+        {
+          "de": "UND",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DIE HAND",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "NACH DER FENSTERNISCHE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "AUSSTRECKT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DIE KRUKE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "NIMMT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND SIE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "DEN OFEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "FÜHRT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 16,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 14,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 17,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WOHL ABER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DARF",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DES ENTSÜNDIGUNGSWASSERS",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "REINE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            24,
+            25
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "DEM OFEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "STEHEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND IN DER HAND",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "LEERES",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "GEFÄSS",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "HALTEN,",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die deutsche Umschreibung macht die elliptische hebräische Aussage als vollständigen Satz lesbar."
+        },
+        {
+          "de": "DAS",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DES ENTSÜNDIGUNGSWASSERS",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "REIN IST",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 32,
+          "note": "Goldschmidt führt den Gegenfall durch eine ausdrückliche deutsche Konjunktion ein."
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 34,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "GEWEIHTES",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ENTHÄLT.",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die deutsche Umschreibung macht die elliptische hebräische Aussage als vollständigen Satz lesbar."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5,
+            27
+          ],
+          "reason": "Hand und Handhaltung werden ohne eigenständiges deutsches Possessivpronomen ausgedrückt."
+        },
+        {
+          "he": [
+            8
+          ],
+          "reason": "Der Akkusativmarker את hat bei „die Kruke“ kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            21
+          ],
+          "reason": "הוא ist neben dem deutschen „der … Reine“ nicht eigens wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Parah",
+    "version": "goldschmidt",
+    "ref": "10:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "a81fae2f6f90e0dd274b5f69f7a5a92d9653ad3197522b01c4e9eb94b00fd060",
+      "germanMainTextSha256": "4f060a383317d8edfaa8a65c4a43bb9c0a031b24e9d902527b131103b733c609"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "49947d2d3d03660789b45d75bf0f1a40d03367e529e1be192a3e45649986389c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIE KRUKE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MIT ENTSÜNDIGUNGSWASSER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINE MIT HEILIGEM",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ODER HEBE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 6,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DIE MIT ENTSÜNDIGUNGSWASSER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UNREINUND",
+          "he": [
+            6,
+            7
+          ],
+          "note": "UNREINUND verbindet das Urteil טמא mit dem Waw des folgenden Gliedes ושלקודש."
+        },
+        {
+          "de": "DIE MIT HEILIGEM",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ODER HEBE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "HÄLT JEMAND",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Umschreibung macht die elliptische hebräische Aussage als vollständigen Satz lesbar."
+        },
+        {
+          "de": "BEIDE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "IN BEIDEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "HÄNDEN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 14,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "BEIDE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "BEIDE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "PAPIERE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EINGESCHLAGEN,",
+          "he": [],
+          "displayAt": 17,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 19,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "BEIDE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "DIE MIT DEM ENTSÜNDIGUNGSWASSER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "IN PAPIER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND DIE MIT DER HEBE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "IN DER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "BLOSSEN",
+          "he": [],
+          "displayAt": 23,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "HAND,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 25,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "BEIDE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "DIE MIT DER HEBE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "IN PAPIER",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND DIE MIT DEM ENTSÜNDIGUNGSWASSER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "IN DER",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "BLOSSEN",
+          "he": [],
+          "displayAt": 29,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "HAND,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 31,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "BEIDE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "JEHOŠUA͑",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DIE MIT DEM ENTSÜNDIGUNGSWASSER",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "SEI UNREIN.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            39,
+            40
+          ],
+          "note": "Die hebräische mehrgliedrige Ortsangabe mit על und dem Wort für Fläche/Seite entspricht hier einer deutschen Präposition."
+        },
+        {
+          "de": "DER ERDE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "STEHEN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "UND JEMAND",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "[GLEICHZEITIG]",
+          "he": [],
+          "displayAt": 42,
+          "note": "Goldschmidt ergänzt eine deutsche Erläuterung zur folgenden hebräischen Aussage."
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 46,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "DIE MIT DEM",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSWASSER",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "UND DIE MIT DEM HEILIGEN",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ODER DER HEBE",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "SCHÜTTELT ER SIE,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 53,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 51,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "JEHOSUA",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 54,
+          "note": "Das deutsche „wie/nach“ führt die im Hebräischen unmittelbar mitgeteilte Sprechermeinung ein."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            55
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12,
+            23,
+            29
+          ],
+          "reason": "Das Possessivsuffix von „seinen Händen/seiner Hand“ ist in Goldschmidts deutschen Artikeln nur mitverstanden."
+        }
+      ]
+    }
+  }
+]

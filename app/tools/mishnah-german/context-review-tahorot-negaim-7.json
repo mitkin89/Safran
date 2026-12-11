@@ -1,0 +1,2026 @@
+[
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "7:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "ce0d5fb7bf57e51002fe7559a4997505e1d3c911e8aee545e17c410a24e9ec50",
+      "germanMainTextSha256": "cf9586a37711ded3ef5d9c99be457d2a29d51a55e64e39d7241b6709acde1553"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FOLGENDE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GLANZFLECKE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SIND REIN:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIE SCHON",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "VOR",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DER GESETZGEBUNG",
+          "he": [
+            6,
+            7
+          ],
+          "note": "„DER GESETZGEBUNG“ gibt die Wortgruppe למתן תורה gemeinsam wieder."
+        },
+        {
+          "de": "DA",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "WAREN,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AN EINEM NICHTJUDEN,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DER SICH",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "[DAMIT]",
+          "he": [],
+          "displayAt": 9,
+          "note": "Goldschmidt ergänzt „[DAMIT]“ im deutschen Satz."
+        },
+        {
+          "de": "BEKEHRT HAT,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "AN EINEM KINDE,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "[DAMIT]",
+          "he": [],
+          "displayAt": 11,
+          "note": "Goldschmidt ergänzt „[DAMIT]“ im deutschen Satz."
+        },
+        {
+          "de": "GEBOREN IST,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "IN EINER FALTE,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DIE BLOSSGELEGT WURDE,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "AM KOPFE,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AM BARTE,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "AN EINEM GESCHWÜRE,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AN EINER BRANDWUNDE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND AN EINER VERLETZUNGSWUNDE,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DIE NOCH FRISCH SIND.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WENN SPÄTER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "[DIE STELLE]",
+          "he": [],
+          "displayAt": 20,
+          "note": "Goldschmidt ergänzt „[DIE STELLE]“ im deutschen Satz."
+        },
+        {
+          "de": "AM KOPFE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND AM BARTE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "KAHL WIRD",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ODER AUS",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DEM GESCHWÜRE,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DER BRANDWUNDE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND DER VERLETZUNGSWUNDE",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            26
+          ],
+          "note": "Goldschmidt wiederholt die Verletzungswunde. An dieser Stelle bietet der Kaufmann-Text והקרח, abweichend von והקדח in der Parallelformel."
+        },
+        {
+          "de": "EINE VERNARBUNG",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ENTSTEHT,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 29,
+          "note": "Goldschmidt ergänzt „SO SIND SIE“ im deutschen Satz."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 30,
+          "note": "Goldschmidt ergänzt „WENN“ im deutschen Satz."
+        },
+        {
+          "de": "AM KOPFE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND AM BARTE",
+          "he": [],
+          "displayAt": 30,
+          "note": "Goldschmidt ergänzt „UND AM BARTE“ im deutschen Satz."
+        },
+        {
+          "de": "KEIN",
+          "he": [
+            31,
+            32
+          ],
+          "note": "„KEIN“ gibt die Wortgruppe עד שלא gemeinsam wieder."
+        },
+        {
+          "de": "HAAR",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "WAR,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 35,
+          "note": "Goldschmidt ergänzt „SIE“ im deutschen Satz."
+        },
+        {
+          "de": "HAAR",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "BEKOMMEN HABEN,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UND DARAUF KAHL GEWORDEN SIND,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ODER DAS GESCHWÜR,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DIE BRANDWUNDE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "UND DIE VERLETZUNGSWUNDE",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            40
+          ],
+          "note": "Goldschmidt wiederholt die Verletzungswunde. An dieser Stelle bietet der Kaufmann-Text והקרח, abweichend von והקדח in der Parallelformel."
+        },
+        {
+          "de": "NOCH NICHT",
+          "he": [
+            41,
+            42
+          ],
+          "note": "„NOCH NICHT“ gibt die Wortgruppe עד שלא gemeinsam wieder."
+        },
+        {
+          "de": "DA WAREN,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            43,
+            44
+          ],
+          "note": "Goldschmidt beschreibt das vorherige Fehlen der Wunden. Kaufmann spricht an dieser Stelle davon, dass sie noch keine Narbe gebildet hatten."
+        },
+        {
+          "de": "VERNARBT SIND",
+          "he": [
+            45,
+            46
+          ],
+          "note": "„VERNARBT SIND“ gibt die Wortgruppe נעשו צרבה gemeinsam wieder."
+        },
+        {
+          "de": "UND DARAUF GEHEILT SIND,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "SO SIND SIE NACH",
+          "he": [],
+          "displayAt": 48,
+          "note": "Goldschmidt ergänzt „SO SIND SIE NACH“ im deutschen Satz."
+        },
+        {
+          "de": "R.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "ELIÉZER",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "JÁQOB",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "WEIL SIE AM ANFANG",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "UND AM ENDE",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "UNREIN WAREN,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "UND NACH DEN WEISEN",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            57
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "7:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "309b3d5b3fe6eeb8c80667eeb5c38c24c0c477b06b8c2ab38a33716c14971837",
+      "germanMainTextSha256": "66eb93360454c047a4e773b132c501df722a1ea0462897ab4490516e8da83df1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IHR AUSSEHEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SICH VERÄNDERT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ERLEICHTERND",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ERSCHWEREND",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "–",
+          "he": [],
+          "displayAt": 6,
+          "note": "Goldschmidt ergänzt „–“ im deutschen Satz."
+        },
+        {
+          "de": "ERLEICHTERND,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WENN ER NÄMLICH",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "[WEISS]",
+          "he": [],
+          "displayAt": 9,
+          "note": "Goldschmidt ergänzt „[WEISS]“ im deutschen Satz."
+        },
+        {
+          "de": "WIE SCHNEE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WAR",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WIE DER KALK",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DES TEMPELS,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WEISSE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WOLLE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ODER WIE DAS HÄUTCHEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EINES EIES",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "GEWORDEN IST,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WIE EIN",
+          "he": [],
+          "displayAt": 18,
+          "note": "Goldschmidt ergänzt „WIE EIN“ im deutschen Satz."
+        },
+        {
+          "de": "HOCHFLECK-AUSSCHLAG",
+          "he": [
+            18,
+            19
+          ],
+          "note": "„HOCHFLECK-AUSSCHLAG“ gibt die Wortgruppe מספחת שאת gemeinsam wieder."
+        },
+        {
+          "de": "ODER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "WIE EIN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "INTENSIV",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "[WEISSER]",
+          "he": [],
+          "displayAt": 22,
+          "note": "Goldschmidt ergänzt „[WEISSER]“ im deutschen Satz."
+        },
+        {
+          "de": "AUSSCHLAG",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "GEWORDEN IST;",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ERSCHWEREND,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "WENN ER NÄMLICH",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "WIE DAS HÄUTCHEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EINES EIES",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "WAR",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND WIE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WEISSE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WOLLE,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WIE DER KALK",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DES TEMPELS",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ODER WIE SCHNEE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "GEWORDEN IST",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "– SO SIND SIE NACH",
+          "he": [],
+          "displayAt": 34,
+          "note": "Goldschmidt ergänzt „– SO SIND SIE NACH“ im deutschen Satz."
+        },
+        {
+          "de": "R.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ELEÁZAR",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ÁZARJA",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ELEÁZAR",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ḤISMA",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "WENN ERLEICHTERND,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "SEIEN SIE REIN,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "UND WENN ERSCHWEREND,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "SEIEN SIE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "WIE ANFÄNGLICHE",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ZU BEHANDELN;",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "R. ÁQIBA SAGT,",
+          "he": [],
+          "displayAt": 47,
+          "note": "Der abschließende Ausspruch R. Aqibas steht bei Goldschmidt. Kaufmann endet mit der Stellungnahme R. Eleazars Ḥisma."
+        },
+        {
+          "de": "SIE SEIEN OB ERLEICHTERND ODER ERSCHWEREND",
+          "he": [],
+          "displayAt": 47,
+          "note": "Goldschmidt ergänzt „SIE SEIEN OB ERLEICHTERND ODER ERSCHWEREND“ im deutschen Satz."
+        },
+        {
+          "de": "WIE ANFÄNGLICHE ZU BEHANDELN.",
+          "he": [],
+          "displayAt": 47,
+          "note": "Goldschmidt ergänzt „WIE ANFÄNGLICHE ZU BEHANDELN.“ im deutschen Satz."
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "7:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "b7ccd2293966187798f58f51aad1472283a3bb965fe439dce66d04d23f08661b",
+      "germanMainTextSha256": "f64abc16eebbd31a62e72cf2d4809b297b9b40e8ca7b46a7796eea63179bd9ef"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "IST",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "GLANZFLECKE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "NICHTS,",
+          "he": [
+            1,
+            3
+          ],
+          "note": "„NICHTS,“ gibt die Wortgruppe ואין כלום gemeinsam wieder."
+        },
+        {
+          "de": "ANFÄNGLICH",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ODER AM ENDE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ERSTEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WOCHE,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt ergänzt „SO IST ER“ im deutschen Satz."
+        },
+        {
+          "de": "ABZUSCHLIESSEN;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WENN AM ENDE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ZWEITEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WOCHE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DER NEGATIVITÄT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 14,
+          "note": "Goldschmidt ergänzt „SO IST ER“ im deutschen Satz."
+        },
+        {
+          "de": "ALS NEGATIV ZU ERKLÄREN.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WENN ER DABEI IST,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "IHN ABZUSCHLIESSEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ODER ALS NEGATIV ZU ERKLÄREN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ZEICHEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DER UNREINHEIT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ENTSTEHEN,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 22,
+          "note": "Goldschmidt ergänzt „SO IST ER“ im deutschen Satz."
+        },
+        {
+          "de": "ALS POSITIV ZU ERKLÄREN.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DER GLANZFLECK",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ZEICHEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DER UNREINHEIT,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 27,
+          "note": "Goldschmidt ergänzt „SO IST ER“ im deutschen Satz."
+        },
+        {
+          "de": "ALS POSITIV ZU ERKLÄREN.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "WENN ER DABEI IST,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "IHN ALS POSITIV ZU ERKLÄREN,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DIE ZEICHEN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DER UNREINHEIT",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "GESCHWUNDEN SIND,",
+          "he": [
+            30,
+            31
+          ],
+          "note": "„GESCHWUNDEN SIND,“ gibt die Wortgruppe והלכו להם gemeinsam wieder."
+        },
+        {
+          "de": "OB ANFÄNGLICH",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ODER AM ENDE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ERSTEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "WOCHE,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 38,
+          "note": "Goldschmidt ergänzt „SO IST ER“ im deutschen Satz."
+        },
+        {
+          "de": "ABZUSCHLIESSEN;",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "WENN AM ENDE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ZWEITEN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "WOCHE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ODER NACH",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DER NEGATIVITÄT,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 44,
+          "note": "Goldschmidt ergänzt „SO IST ER“ im deutschen Satz."
+        },
+        {
+          "de": "ALS NEGATIV ZU ERKLÄREN.",
+          "he": [
+            44
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "7:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "0b33416cd6fe72d54c83f34ea74433297f3206c3d3584bad16b0c48e5cd34f7f",
+      "germanMainTextSha256": "0756f44f08204aed4839acab75804ded703740f17bbe25adb226f47ffaf46468"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DIE ZEICHEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DER UNREINHEIT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "HERAUSREISST",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DAS HEILE FLEISCH",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„DAS HEILE FLEISCH“ gibt die Wortgruppe את המחייה gemeinsam wieder."
+        },
+        {
+          "de": "HERAUSBRENNT,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ÜBERTRITT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EIN VERBOT.",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„EIN VERBOT.“ gibt die Wortgruppe בלא תעשה gemeinsam wieder."
+        },
+        {
+          "de": "UND WAS",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            9
+          ],
+          "note": "Goldschmidt leitet zum Thema Reinheit über. Die digitale Lesung וולד an dieser Stelle lässt sich damit nicht sicher verbinden."
+        },
+        {
+          "de": "DIE REINHEIT BETRIFFT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SO IST ER,",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt ergänzt „SO IST ER,“ im deutschen Satz."
+        },
+        {
+          "de": "WENN ER NOCH",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ZUM",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "PRIESTER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "GEGANGEN WAR,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND WENN NACH",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DER POSITIVITÄT,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ÁQIBA",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SAGTE:",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ICH FRAGTE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            24,
+            25
+          ],
+          "note": "„R.“ gibt die Wortgruppe את רבן gemeinsam wieder."
+        },
+        {
+          "de": "GAMLIÉL",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "JEHOŠUÁ,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ALS SIE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "NACH NADVATH",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "GINGEN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ES DENN SEI,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "WENN WÄHREND",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DER ABSCHLIESSUNG,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UND SIE ERWIDERTEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "MIR:",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DIES HABEN WIR",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "GEHÖRT,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "JEDOCH",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "HABEN WIR GEHÖRT,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DASS ER,",
+          "he": [],
+          "displayAt": 42,
+          "note": "Goldschmidt ergänzt „DASS ER,“ im deutschen Satz."
+        },
+        {
+          "de": "WENN ER NOCH",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "BEIM",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "PRIESTER",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "WAR,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "UND WENN NACH",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "DER POSITIVITÄT,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "UNREIN SEI.",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "DARAUF BEGANN ICH",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "IHNEN",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "BEWEISE",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "VORZUBRINGEN,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "DASS ER",
+          "he": [],
+          "displayAt": 62,
+          "note": "Goldschmidt ergänzt „DASS ER“ im deutschen Satz."
+        },
+        {
+          "de": "REIN SEI,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "EINERLEI OB ER",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "VOR",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "DEM PRIESTER",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "STEHT",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "SICH IN",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "DER ABSCHLIESSUNG",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "BEFINDET;",
+          "he": [],
+          "displayAt": 61,
+          "note": "Goldschmidt ergänzt „BEFINDET;“ im deutschen Satz."
+        },
+        {
+          "de": "NUR WENN",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "DER PRIESTER",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "IHN ALS UNREIN ERKLÄRT HAT.",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "WANN",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "ERFOLGT",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "SEINE REINHEIT?",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "ELIÉZER",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "SOBALD",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "AUSSATZ",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "BEKOMMT",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "VON DIESEM",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "REIN WIRD,",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "UND DIE WEISEN",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "WENN ER",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "ÜBER DEN GANZEN KÖRPER",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "AUSBRICHT",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "DER AUSSATZFLECK",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "AUF WENIGER ALS GRAUPENGRÖSSE",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "VERKLEINERT WIRD.",
+          "he": [
+            85
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            84
+          ],
+          "reason": "Für עד steht in dieser Wiedergabe kein eigenes deutsches Wort."
+        }
+      ]
+    },
+    "unrenderedHebrew": [
+      {
+        "he": [
+          84
+        ],
+        "reason": "Für עד steht in dieser Wiedergabe kein eigenes deutsches Wort."
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Negaim",
+    "version": "goldschmidt",
+    "ref": "7:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext aus Band XII am Kaufmann-Zeugen wortweise verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "d0d32b5a35c033bd2ed6c5a52cec7928ad1b73b52f56faaf3ef5a245b7fe998b",
+      "germanMainTextSha256": "6de0c0dcec2cc8909c7a57743a5b5669b391596fe6d862ec9178c3dd46a448a6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN JEMAND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINEN GLANZFLECK",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HATTE",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„HATTE“ gibt die Wortgruppe שהיתה בו gemeinsam wieder."
+        },
+        {
+          "de": "UND ER HERAUSGESCHNITTEN WORDEN IST,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 5,
+          "note": "Goldschmidt ergänzt „SO IST ER“ im deutschen Satz."
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HAT ER IHN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VORSÄTZLICH",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "HERAUSGESCHNITTEN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO WIRD ER [REIN], WIE",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt ergänzt „SO WIRD ER [REIN], WIE“ im deutschen Satz."
+        },
+        {
+          "de": "R.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ELIÉZER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ERST WENN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AUSSATZ",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "BEKOMMT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "VON DIESEM",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "REIN WIRD,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND WIE DIE WEISEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WENN DIESER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ÜBER DEN GANZEN KÖRPER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "AUSGEBROCHEN IST.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BEFINDET ER SICH",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "AN DER SPITZE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DER VORHAUT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 25,
+          "note": "Goldschmidt ergänzt „SO“ im deutschen Satz."
+        },
+        {
+          "de": "DARF DIE BESCHNEIDUNG ERFOLGEN.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "unrenderedHebrew": []
+  }
+]

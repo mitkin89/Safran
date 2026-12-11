@@ -40,3 +40,11 @@ test('DAHPN-Kennzeichnung über gemeinsame Stellen: Prophet Secharja, Iddo, Laba
   assert.deepEqual(at('Zechariah', '1:1', 5714), [['Großvater des Propheten Sacharja']]);
   assert.deepEqual(at('Genesis', '31:47', 3837), [['Aramäer, Bruder der Rebekka, Vater der Lea und der Rahel']]);
 });
+test('DAHPN-Kennzeichnung passend zur Namensform, ohne Doppelte; Träger ohne Beschreibung bleiben leer', () => {
+  const idx = (b, cv, n) => T.r[b][cv].find(([s]) => s === n)[1];
+  const jakob = idx('Genesis', '31:4', 3290), abraham = idx('Genesis', '31:42', 85), lea = idx('Genesis', '31:4', 3812);
+  assert.deepEqual(P.labels(jakob, 'יַעֲקֹב').map(x => x[0]), ['Sohn des Isaak und der Rebekka']);
+  assert.deepEqual(P.labels(jakob, 'יִשְׂרָאֵל').map(x => x[0]), ['Ehrenname von Jakob']);
+  assert.deepEqual(P.labels(abraham, 'אַבְרָהָם').map(x => x[0]), ['Vater des Isaak, alias Abram']);
+  assert.deepEqual(P.labels(lea, 'לֵאָה'), []);
+});

@@ -1,0 +1,2100 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "15:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "0100a513fe464a8dfbb186a6dcce0e5e15768f0ec7cf81b4767232bb2882f8f6",
+      "germanMainTextSha256": "5d91f9bcf3891b3343e58ce77e5d427caa1100dc20572ae8cada101d3a4bc07c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "VON",
+          "he": [],
+          "displayAt": 0,
+          "note": "„Von“ bindet die vier Werkstoffklassen als Bezugsmenge an „die flachen“."
+        },
+        {
+          "de": "HOLZGERÄTEN,",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Holzgeräten“ vereinigt כלי und den Werkstoff עץ."
+        },
+        {
+          "de": "LEDERGERÄTEN,",
+          "he": [
+            2,
+            3
+          ],
+          "note": "„Ledergeräten“ vereinigt כלי und den Werkstoff עור."
+        },
+        {
+          "de": "KNOCHENGERÄTEN",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„Knochengeräten“ vereinigt כלי und den Werkstoff עצם."
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 6,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "GLASGERÄTEN",
+          "he": [
+            6,
+            7
+          ],
+          "note": "„Glasgeräten“ vereinigt כלי und den Werkstoff זכוכית."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DIE FLACHEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND DIE VERTIEFTEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ZERBRECHEN SIE,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "SIND SIE REIN;",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "MACHT MAN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WIEDER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AUS IHNEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "GERÄTE,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "VON DANN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "AB",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "WIEDER",
+          "he": [],
+          "displayAt": 18,
+          "note": "„Wieder“ greift den Status vor dem Zerbrechen auf; der hebräische Satz betont den Beginn der neuen Empfänglichkeit."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "EIN KASTEN,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "EINE TRUHE,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EIN SCHRANK,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "EIN BIENENKORB",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "AUS STROH,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EIN BIENENKORB",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "AUS ROHR,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UND DER WASSERBEHÄLTER",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ALEXANDRIINISCHEN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SCHIFFES,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "BODEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "HABEN",
+          "he": [
+            32,
+            33
+          ],
+          "note": "„Haben“ gibt die hebräische Besitzkonstruktion יש להם wieder."
+        },
+        {
+          "de": "UND",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "VIERZIG",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "SEÁ",
+          "he": [],
+          "displayAt": 37,
+          "note": "Kaufmann nennt hier „vierzig“ ohne ein eigenes Wort für Seá. Die Übersetzung erklärt die Maßeinheit."
+        },
+        {
+          "de": "FLÜSSIGES",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "FASSEN,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DAS SIND",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ZWEI KOR",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "TROKKENES,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "GEFÄSSE,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "[SOVIEL]",
+          "he": [],
+          "displayAt": 49,
+          "note": "Die Klammer verdeutlicht das zuvor genannte Fassungsvermögen als mitgemeinte Größe."
+        },
+        {
+          "de": "FASSEN",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "[SOVIEL]",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die zweite Klammer nimmt dieselbe Menge auf."
+        },
+        {
+          "de": "FASSEN,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "SIND UNREIN",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SO",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "MEÍR.",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "DER WAGENBOTTICH,",
+          "he": [
+            60,
+            61
+          ],
+          "note": "„Wagenbottich“ umfasst den Behälter דרדור und den Wagen עגלה."
+        },
+        {
+          "de": "DER SPEISESCHRANK",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "DER KÖNIGE,",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "DER GERBERTROG,",
+          "he": [
+            64,
+            65
+          ],
+          "note": "„Gerbertrog“ bezeichnet עריבת (Trog) und den damit arbeitenden העובדן (Gerber) zusammen."
+        },
+        {
+          "de": "DER WASSERBEHÄLTER",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "KLEINEN",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "SCHIFFES",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "UND EINE LADE",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "SEIEN,",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            70,
+            71,
+            72
+          ],
+          "note": "„Auch wenn“ entspricht der konzessiven Wendung אף על פי."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "[SOVIEL]",
+          "he": [],
+          "displayAt": 73,
+          "note": "Die Klammer erläutert erneut das vorausgesetzte Volumen."
+        },
+        {
+          "de": "FASSEN,",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "DENN",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "MAN PFLEGT",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            75,
+            78
+          ],
+          "note": "Das einschränkende „nur“ fasst die Verneinung in שאינן mit אלא zusammen."
+        },
+        {
+          "de": "MIT",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "INHALT",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "FORTZUBEWEGEN.",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "GEFÄSSE",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "SEIEN,",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "WENN SIE",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "[SOVIEL]",
+          "he": [],
+          "displayAt": 84,
+          "note": "„[Soviel]“ wiederholt das mitgedachte Fassungsvermögen."
+        },
+        {
+          "de": "FASSEN,",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "WENN SIE",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "[SOVIEL]",
+          "he": [],
+          "displayAt": 87,
+          "note": "Die Mengenangabe ergänzt das vorausgesetzte Objekt von מקבלין."
+        },
+        {
+          "de": "FASSEN,",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "EIN UNTERSCHIED",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            92
+          ]
+        },
+        {
+          "de": "MEÍR",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "BESTEHT",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            89,
+            97
+          ],
+          "note": "„Nur“ gibt die Einschränkung אין … אלא wieder."
+        },
+        {
+          "de": "HINSICHTLICH",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "EINES TROGES",
+          "he": [
+            98
+          ]
+        },
+        {
+          "de": "FÜR DEN HAUSGEBRAUCH.",
+          "he": [
+            99,
+            100
+          ],
+          "note": "„Hausgebrauch“ steht für den Gebrauch des Hausherrn בעל הבית."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8,
+            10
+          ],
+          "reason": "Die hebräischen Suffixe beziehen die einfachen und aufnahmefähigen Teile auf die zuvor benannten Geräte; im Deutschen stehen substantivierte Adjektive."
+        },
+        {
+          "he": [
+            43
+          ],
+          "reason": "אלו nimmt die aufgezählten Gegenstände ausdrücklich wieder auf; im Deutschen erscheint kein entsprechendes Demonstrativpronomen."
+        },
+        {
+          "he": [
+            91,
+            94
+          ],
+          "reason": "דברי und לדברי nennen die Aussprüche beider Autoritäten als Vergleichsgegenstände. Im Deutschen werden nur die beiden Autoritäten genannt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "15:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "c1604def97d315343043b3a5133b245e2d9dffe469ab70414cc0e9487e52c350",
+      "germanMainTextSha256": "7444029a1eb417b86d776e54f90b5e9d598cee94a72653a14b1c22cb6053ed5d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DIE BACKBRETTER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DER BÄCKER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SIND UNREIN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DIE FÜR DEN HAUSGEBRAUCH",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Für den Hausgebrauch“ umschreibt שלבעלי בתים, die Zugehörigkeit zu Hausbesitzern."
+        },
+        {
+          "de": "SIND REIN;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HAT MAN SIE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MIT RÖTEL",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SAFRAN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ANGESTRICHEN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "SIND SIE UNREIN.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "AN DIE WAND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "BEFESTIGTE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "BÄCKERPLATTE",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Bäckerplatte“ vereinigt דף und dessen Zuordnung שלנחתומים."
+        },
+        {
+          "de": "IST",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ANRICHTEBRETTDER",
+          "he": [
+            19,
+            20
+          ],
+          "note": "ANRICHTEBRETTDER verbindet das Brett סרוד mit dem Genitivanschluss von שלנחתומים."
+        },
+        {
+          "de": "BÄCKER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "IST UNREIN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DAS FÜR DEN HAUSGEBRAUCH",
+          "he": [
+            22,
+            23
+          ],
+          "note": "Die zweite Hausgebrauchsangabe umfasst wiederum den Ausdruck בעלי בתים."
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "HAT ES",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EINE EINFASSUNG",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "VIER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SEITEN,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ES UNREIN;",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "IST SIE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SEITE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DURCHBROCHEN,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ES REIN.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "HAT MAN ES",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ZUGERICHTET,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "[DEN TEIG]",
+          "he": [],
+          "displayAt": 39,
+          "note": "Der Gegenstand der Zerteilung, der Teig, steht in deutschen Klammern; das hebräische פורץ nennt kein separates Objekt."
+        },
+        {
+          "de": "ZU",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ZERTEILEN,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ES UNREIN.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "EBENSO",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DAS WALGERHOLZ",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            44
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            36
+          ],
+          "reason": "אם ist durch Verberststellung „Hat man …“ wiedergegeben."
+        },
+        {
+          "he": [
+            27
+          ],
+          "reason": "Das Suffix an רוחותיו („seinen Seiten“) ist durch den bestimmten deutschen Artikel ersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "15:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "561b1beab414e62738b5a9270cec8d87d6d3fb117f17a5466c6ee3c0c19f6550",
+      "germanMainTextSha256": "46146f31511bf14632c18fc20b36c6bde61a1330cea510f7e0dea7af751e56ab"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DER SIEBUNTERSATZ",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Siebuntersatz“ gibt die Vorrichtung ים mit ihrer Bestimmung für das Sieb נפא wieder."
+        },
+        {
+          "de": "DER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "FEINMEHLSIEBER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "IST UNREIN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DER FÜR DEN HAUSGEBRAUCH",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Der Hausgebrauch bezeichnet den Gebrauch der בעלי בתים, der privaten Haushalte."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DER DER HAARFLECHTERINNEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ALS SITZ",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DIE MÄDCHEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SITZEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND FLECHTEN.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "15:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "19158deaca4268765ce502d18dfdf2b26c4cda3b988f6e41f56f24f1090f6821",
+      "germanMainTextSha256": "b4b4c32fff1fa241d4d56a48ca303a2e6de5495105d567f140ac7eb030796029"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ALLE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "HENKEL",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SIND UNREIN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER HENKEL",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINER SCHWINGE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UND EINES SIEBES",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "FÜR DEN HAUSGEBRAUCH",
+          "he": [
+            7,
+            8
+          ],
+          "note": "Die Bestimmung des Siebes als Eigentum eines בעל הבית wird mit „für den Hausgebrauch“ umschrieben."
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SO",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "MEÍR;",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SIE ALLE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SEIEN REIN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DER HENKEL",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EINER SCHWINGE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DER FEINMEHLSIEBER,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DER HENKEL",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "TENNENSIEBES,",
+          "he": [
+            21,
+            22
+          ],
+          "note": "„Tennensieb“ setzt כברת und גרנות zu einer Gerätebezeichnung zusammen."
+        },
+        {
+          "de": "DER HENKEL",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "HANDSICHEL",
+          "he": [
+            24,
+            25
+          ],
+          "note": "„Handsichel“ vereinigt מגל und יד."
+        },
+        {
+          "de": "UND DER HENKEL",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ZOLLFAHNDER-STOCKES,",
+          "he": [
+            27,
+            28
+          ],
+          "note": "„Zollfahnder-Stock“ vereinigt מקל mit der Bezeichnung für den Fahnder הבלשיין."
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DER ARBEIT",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "MITBENUTZT WERDEN.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DIE REGEL",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "HIERBEI",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "IST:",
+          "he": [],
+          "displayAt": 34,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "DER",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DER ARBEIT",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "MITBENUTZT WIRD,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 41,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "DER",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die deutsche Partikel markiert ausdrücklich das Verhältnis der genannten Fälle. Kaufmann reiht die Glieder hier ohne diese Partikel aneinander."
+        },
+        {
+          "de": "ZUM AUFHÄNGEN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DIENT,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            43
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12,
+            20,
+            23
+          ],
+          "reason": "Die hebräische Konjunktion erscheint vor den Weisen und vor zwei weiteren Henkelbeispielen nicht als eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "15:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "a6be826ca5e089586a3d02cdfed881cb034501e95a28e0dedce42d51b2c81cee",
+      "germanMainTextSha256": "ac22b1f269fb990e897ef115c284abb2693f242b74539980b9e1415bbca8dac3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DIE:",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GRÄUPNERSCHAUFEL",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Gräupnerschaufel“ vereint die Schaufel רחת mit ihrer Zuordnung הגרוסות."
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIE DER SPEICHER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "IST REIN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DIE DER KELTERN IST UNREIN, DIE DER TENNEN IST REIN.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            4
+          ],
+          "note": "Die zusätzlichen Gegensätze Kelter/Tenne und unrein/rein stehen zwischen Speicher und Schlussregel in Goldschmidt. Die Kaufmann-Transkription geht nach dem Speicher unmittelbar zu זה הכלל über."
+        },
+        {
+          "de": "DIE REGEL",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "HIERBEI",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "IST:",
+          "he": [],
+          "displayAt": 5,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "DIE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ZUM AUFNEHMEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DIENT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [],
+          "displayAt": 10,
+          "note": "Goldschmidt wiederholt das Relativpronomen aus der ersten Hälfte der Regel. Das Hebräische führt die zweite Verwendung nur mit einer Präposition an."
+        },
+        {
+          "de": "ZUM ZUSAMMENSCHAR REN",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Das deutsche ZUSAMMENSCHAR REN ist über zwei Tokens getrennt; die entsprechende Bezeichnung לכינוס ist in der Transkription auf ולכ und ינוס verteilt."
+        },
+        {
+          "de": "DIENT,",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Übersetzung ergänzt das im zweiten Glied nicht wiederholte Verwendungsverb."
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "15:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "9d9c9aca6373e837d86523c60b6066b7a6a02b62fe2d578e26dfaf015cdbf5b9",
+      "germanMainTextSha256": "0f1c0bc05a341ab546b853bc17a0acaded61494d7ae9a6d31a3903ed8c3df72a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "MUSIKHARFEN",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Musikharfen“ verbindet die Harfen ניבלי und die Angabe ihrer Bestimmung für den Gesang השרה."
+        },
+        {
+          "de": "SIND UNREIN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIE HARFEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER LEVITEN",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„Leviten“ fasst die Benennung בני לוי, die Angehörigen Levis, zusammen."
+        },
+        {
+          "de": "SIND REIN.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEITEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SIND UNREIN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DIE FLÜSSIGKEITEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "IM SCHLACHTRAUME",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„Schlachtraum“ vereinigt בית und die Angabe seiner Bestimmung מטבחייה."
+        },
+        {
+          "de": "SIND REIN.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "BÜCHERMACHEN",
+          "he": [
+            15,
+            16
+          ],
+          "note": "BÜCHERMACHEN enthält הספרים und den kausativen Bestandteil von מטמין."
+        },
+        {
+          "de": "DIE HÄNDE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DAS BUCH",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "IM TEMPELVORHOFE.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "HOLZPFERDIST",
+          "he": [
+            22,
+            23
+          ],
+          "note": "HOLZPFERDIST verbindet das Reitgerät המרכוב und die deutsche Kopula zu טהור."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DIE GUITARRE,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "STELZENINSTRUMENTUND",
+          "he": [
+            25,
+            26
+          ],
+          "note": "STELZENINSTRUMENTUND umfasst והניקטמון und das Waw vor dem folgenden Instrument והארוס."
+        },
+        {
+          "de": "DIE HANDTROMMEL",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DIE HANDTROMMEL",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SEI",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ALS SITZ",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DIE KLAGEFRAU",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "SITZT.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "WIESELFALLEIST",
+          "he": [
+            40,
+            41,
+            42
+          ],
+          "note": "WIESELFALLEIST umfasst die Falle מצודת, das Wiesel החולדה und die Kopula zu טמאה. Die Reinheitsbestimmung stößt in der Transkription mit der anschließenden Mäusebezeichnung zu טמאהושלעכברין zusammen."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DIE MAUSEFALLE",
+          "he": [
+            42
+          ],
+          "note": "Der zweite Teil des transkribierten Tokens טמאהושלעכברין bezeichnet die Falle für Mäuse; die vorausgehende Reinheitsbestimmung gehört zur Wieselfalle."
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            43
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            17
+          ],
+          "reason": "Der Objektmarker את vor den Händen bleibt im Deutschen unausgedrückt."
+        },
+        {
+          "he": [
+            28
+          ],
+          "reason": "אלו nimmt die aufgezählten Instrumente demonstrativ wieder auf. Die deutsche Fassung nennt sie nicht nochmals."
+        }
+      ]
+    }
+  }
+]

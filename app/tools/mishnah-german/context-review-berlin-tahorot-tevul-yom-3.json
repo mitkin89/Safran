@@ -1,0 +1,2208 @@
+[
+  {
+    "title": "Mishnah Tevul Yom",
+    "version": "hoffmann",
+    "ref": "3:1",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "4e30ab989616023baf9c3016dd66bb4dfb82d2a892bbf1278dbc17c9163985ee",
+      "germanMainTextSha256": "c41f1460baa7d2d2f3f71561ff6e13910ad049a21a58375df1b2efeea4b2de2b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "aeb4b8431b95af0a1fda7207b894b1296ea044b926dd8cdeab38e424b1ee22b4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alle",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Griffe",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "der Speisen,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "Verbindung",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "beim",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Unreinheitserzeuger",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Das Kompositum entspricht אב הטומאה."
+        },
+        {
+          "de": "gelten,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "gelten auch als",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "Verbindung",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "bei jemandem, der",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "heute",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sein Tauchbad nahm.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "eine Speise",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "auseinander getrennt ist,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "aber noch",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "etwas",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "zusammenhängt,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Meir:",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "das größere",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "(Stück)",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "ergreift",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "und das kleinere",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "hochgezogen,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "dieses",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "wie jenes.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "das kleinere",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ergreift",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "und das größere",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "hochgezogen,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "dieses",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "wie jenes.",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Nechemja",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "nach dem reinen",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "(Stück);",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "aber die Weisen",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "nach dem unreinen.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Alle",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "übrigen",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Speisen",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "(haben folgende Bestimmung):",
+          "he": [],
+          "displayAt": 47,
+          "note": "Die Berliner Ausgabe ergänzt die Einleitung zur folgenden Regel."
+        },
+        {
+          "de": "was gewöhnlich",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "am Blatt",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "ergriffen wird,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "ergreift man",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "am Blatt,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "(was)",
+          "he": [],
+          "displayAt": 56,
+          "note": "Das deutsche Pronomen nimmt den im Hebräischen vorausgesetzten Satzteil wieder auf."
+        },
+        {
+          "de": "am Stengel,",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "ergreift man",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "am Stengel.",
+          "he": [
+            59
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            48
+          ],
+          "reason": "את führt das Objekt ein."
+        },
+        {
+          "he": [
+            51
+          ],
+          "reason": "Das hebräische Objektpronomen bleibt in der passiven deutschen Konstruktion implizit."
+        },
+        {
+          "he": [
+            58
+          ],
+          "reason": "אותו wird im zweiten Teilsatz nicht wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tevul Yom",
+    "version": "hoffmann",
+    "ref": "3:2",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "4366a34f4c3f3515f19be5e7ee41f5773f429d0e5a407da04a934d46c921f95a",
+      "germanMainTextSha256": "1debe8dbba5cfc890458af84262e6541a9388fab7203b80c098f237f78e070b1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "aeb4b8431b95af0a1fda7207b894b1296ea044b926dd8cdeab38e424b1ee22b4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Lag",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Kraut",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "von Priesterhebe",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "geschlagenes",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Ei",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und berührte",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "jemand, der",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "heute",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sein Tauchbad nahm,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "das Ei,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "macht er",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            11,
+            13
+          ],
+          "note": "לא … אלא schränkt den Gegenstand ein."
+        },
+        {
+          "de": "den Stengel",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "untauglich,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der an dieser Stelle",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "war.",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "R.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ganze",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "oberste",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Reihe.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Lag",
+          "he": [
+            22,
+            23
+          ],
+          "note": "Die bedingende Verberststellung gibt ואם היתה wieder."
+        },
+        {
+          "de": "(das Ei)",
+          "he": [],
+          "displayAt": 23,
+          "note": "Das deutsche Pronomen nimmt den im Hebräischen vorausgesetzten Satzteil wieder auf."
+        },
+        {
+          "de": "wie ein",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Helm,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "so gilt es",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "Verbindung.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6
+          ],
+          "reason": "גביו („seiner Oberseite“) bleibt neben „auf Kraut“ ohne eigenen Ausdruck."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tevul Yom",
+    "version": "hoffmann",
+    "ref": "3:3",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "c8eb0d08bd08fdab4ea29f91747126fd1a8db7fd9fd145713712a828fd075332",
+      "germanMainTextSha256": "da01e4530d9cbb264cbf5779af0bd0d066656f4ff2ed54933618b8ca1e5afe67"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "aeb4b8431b95af0a1fda7207b894b1296ea044b926dd8cdeab38e424b1ee22b4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hatte sich",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ein Eifaden",
+          "he": [
+            0,
+            1
+          ],
+          "note": "Hebräischer Genitiv und Substantiv sind als Kompositum wiedergegeben."
+        },
+        {
+          "de": "an",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "den Wänden",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            4
+          ],
+          "note": "Kaufmann bietet רפנה, während die Übersetzung eine Bezeichnung der Gefäßwand (דפנה) voraussetzt."
+        },
+        {
+          "de": "einer Pfanne",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "verkrustet,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "jemand, der",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "heute",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sein Tauchbad nahm,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "berührte",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "innerhalb",
+          "he": [
+            11,
+            13
+          ],
+          "note": "מן … ולפנים gibt die Richtung vom Rand nach innen an."
+        },
+        {
+          "de": "des Randes,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "so gilt es als",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "Verbindung,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "außerhalb",
+          "he": [
+            15,
+            17
+          ],
+          "note": "מן … ולחוץ bezeichnet die Richtung vom Rand nach außen."
+        },
+        {
+          "de": "des Randes,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "gilt es",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "Verbindung.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Der Faden",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "und alles,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "mit ihm",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "abgeschält wird.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Ebenso",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ist es auch",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "mit Hülsenfrüchten,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "die sich",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Rande",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "eines Topfes",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "verkrustet haben.",
+          "he": [
+            29
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            10
+          ],
+          "reason": "Kaufmann hat neben בו noch בה, ohne zweites deutsches Pronomen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tevul Yom",
+    "version": "hoffmann",
+    "ref": "3:4",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "ad279862b167effb2d21224408fef04cb778399d332cd6d277e5c835b91caff3",
+      "germanMainTextSha256": "126fc140dbc9802eba5c38c61120d235724d682f2c993de7a2de6768a33c2c72"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "aeb4b8431b95af0a1fda7207b894b1296ea044b926dd8cdeab38e424b1ee22b4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Teig,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "in den (Priesterhebe) gemengt",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "mit Sauerteig",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "von Priesterhebe",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "gesäuert wurde,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "durch jemanden, der",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "heute",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sein Tauchbad nahm,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und R.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "erklären",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "(ihn)",
+          "he": [],
+          "displayAt": 14,
+          "note": "Das deutsche Pronomen nimmt den im Hebräischen vorausgesetzten Satzteil wieder auf."
+        },
+        {
+          "de": "für untauglich.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Ein Teig,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "(zur Annahme von Unreinheit)",
+          "he": [],
+          "displayAt": 16,
+          "note": "Der Übersetzer erläutert die rituelle Bedeutung des Befähigens."
+        },
+        {
+          "de": "befähigt war,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Fruchtsäften",
+          "he": [
+            19,
+            20
+          ],
+          "note": "Das deutsche Kompositum vereinigt Wasser/Saft und Früchte."
+        },
+        {
+          "de": "geknetet wurde,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "jemand, der sein Tauchbad nahm,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "berührte",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ihn,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "auf ihn",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Übersetzung ergänzt den Bezug der Aussage auf diesen Teig."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            26
+          ],
+          "note": "Kaufmann אלעזר, Eleasar, gegenüber dem deutschen Elieser."
+        },
+        {
+          "de": "ben",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "aus",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Bartota",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "im Namen",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Josua’s:",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Er machte",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "den ganzen",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "(Teig)",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "sagt",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "in seinem Namen:",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Er machte",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            42,
+            44
+          ],
+          "note": "Die Einschränkung entspricht לא … אלא."
+        },
+        {
+          "de": "seine",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "Berührungsstelle",
+          "he": [
+            45,
+            46
+          ],
+          "note": "מקום מגעו ist im Deutschen zu einem Wort verbunden."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            43
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            17
+          ],
+          "reason": "במשקה („durch Flüssigkeit“) ist bei der Befähigung des Teigs nicht ausgedrückt."
+        },
+        {
+          "he": [
+            24
+          ],
+          "reason": "Der Bestandteil יום („Tag“) bleibt ohne deutsches „heute“."
+        },
+        {
+          "he": [
+            36
+          ],
+          "reason": "את markiert das Objekt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tevul Yom",
+    "version": "hoffmann",
+    "ref": "3:5",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "9196b85ebd3051dfc9b808167a0de025939b3dde471fe521f33a3cbd2a37cf24",
+      "germanMainTextSha256": "10c79f00458cff4324af134e1dc4d7051279bbc5e13a9984d7330aca9a9c3e4d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "aeb4b8431b95af0a1fda7207b894b1296ea044b926dd8cdeab38e424b1ee22b4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hatte man",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Kraut",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "von Profanem",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "mit Oel",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "von Priesterhebe",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "gekocht,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "jemand, der",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "heute",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sein Tauchbad nahm,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "berührte",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "es,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            10
+          ],
+          "note": "Kaufmann לעזר steht dem gedruckten Elieser gegenüber."
+        },
+        {
+          "de": "ben",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "aus",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Bartota",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "im Namen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Josua’s:",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Er machte",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "alles",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "sagte",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "in seinem Namen:",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Er machte",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            26,
+            28
+          ],
+          "note": "לא … אלא ist die Einschränkung."
+        },
+        {
+          "de": "seine",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Berührungsstelle",
+          "he": [
+            29,
+            30
+          ],
+          "note": "מקום מגעו steht hinter dem deutschen Kompositum."
+        },
+        {
+          "de": "untauglich.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            20
+          ],
+          "reason": "את markiert das Objekt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tevul Yom",
+    "version": "hoffmann",
+    "ref": "3:6",
+    "fullUnit": true,
+    "scope": "Wortweise Prüfung des Berliner Haupttexts am Kaufmann-Zeugen.",
+    "sourceHashes": {
+      "heWordsSha256": "484105d3b0a9592c3525f1fc293ee99f7fe86a9635bb6dc39ae0189bc270fb52",
+      "germanMainTextSha256": "5d1f238b5154dd0b3fc0d05127cc1635aa37aee3199696b5493494926af229dd"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "aeb4b8431b95af0a1fda7207b894b1296ea044b926dd8cdeab38e424b1ee22b4",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hatte",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ein Reiner",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "einer Speise",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "gekaut",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und es war",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "(etwas davon)",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Übersetzung bestimmt den fallenden Gegenstand."
+        },
+        {
+          "de": "auf",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "seine Kleider",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "oder auf",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "einen Brotlaib",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "von Priesterhebe",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "gefallen,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist er rein.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "geöffnete",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Oliven",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "feuchte",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Datteln",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "gegessen,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "bei allem,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "wo er",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            18
+          ],
+          "note": "Der deutsche Satz bezieht das Saugen auf den männlich bezeichneten Esser. Die Kaufmann-Transkription schreibt שהיא mit femininem Pronomen."
+        },
+        {
+          "de": "an seinem Kern",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "saugen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "wollte",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und es war",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "(etwas)",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "auf",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "seine Kleider",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "oder auf",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "einen Brotlaib",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "von Priesterhebe",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "gefallen,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist er unrein.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Hatte er",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "trockene",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Oliven",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "getrocknete",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Datteln",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "gegessen,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "bei allem,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "wo er nicht",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "an seinem Kern",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "saugen",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "wollte,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "und es war",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "(etwas)",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Übersetzung ergänzt diesen Ausdruck zur Erklärung des im Satz gemeinten Vorgangs."
+        },
+        {
+          "de": "auf",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "seine Kleider",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "oder auf",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "einen Brotlaib",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "von Priesterhebe",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "gefallen,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die Übersetzung verdeutlicht den Satzanschluss."
+        },
+        {
+          "de": "ist er rein.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Der Reine",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "der, der",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "heute",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "sein Tauchbad nahm,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 49,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "in dieser Hinsicht",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "gleich.",
+          "he": [
+            49,
+            51
+          ],
+          "note": "Die Wendung אחד … ואחד stellt beide Fälle gleich."
+        },
+        {
+          "de": "R.",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "Meir",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "Diese",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "und jene",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "sind unrein",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "bei dem, der",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "heute",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "sein Tauchbad nahm,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "denn die Flüssigkeiten",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "des Unreinen",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "befähigen",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "(zur Unreinheit)",
+          "he": [
+            65
+          ],
+          "note": "מכשירין bedeutet hier, dass Flüssigkeit ein Lebensmittel für das Unreinwerden empfänglich macht. Die Klammer verdeutlicht das fachsprachliche Verb."
+        },
+        {
+          "de": "mit seiner Billigung",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "und ohne",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "seine Billigung",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "Aber die Weisen",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "Jemand, der",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "heute",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "sein Tauchbad nahm,",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            74
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            21,
+            40
+          ],
+          "reason": "את markiert jeweils das Objekt „Kern“."
+        },
+        {
+          "he": [
+            13
+          ],
+          "reason": "Das Besitzsuffix an זיתיו („seine Oliven“) wird nicht eigens übersetzt."
+        }
+      ]
+    }
+  }
+]

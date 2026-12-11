@@ -1,0 +1,2996 @@
+[
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "3:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "2899b10af8fe87ac97d46fb96424928a3c3e5457aeec0e20ec221fccc61faa11",
+      "germanMainTextSha256": "ce6d6198f6d60a410bb8fb8d24dd028703f2a5fb76c9a00ac325401819703881"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "MANCHES",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "BENÖTIGT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DER BEFÄHIGUNG",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER BESTIMMUNG,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "MANCHES",
+          "he": [],
+          "displayAt": 6,
+          "note": "Das in יש angelegte Aufzählen von Fällen wird im Deutschen mit „manches“ wiederholt."
+        },
+        {
+          "de": "DER BESTIMMUNG",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND DER BEFÄHIGUNG,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "MANCHES",
+          "he": [],
+          "displayAt": 8,
+          "note": "Das Deutsche nimmt den nächsten Fall der Aufzählung mit einem Indefinitpronomen auf."
+        },
+        {
+          "de": "DER BESTIMMUNG",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DER BEFÄHIGUNG,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND MANCHES",
+          "he": [],
+          "displayAt": 11,
+          "note": "Goldschmidt wiederholt das aufgezählte Subjekt."
+        },
+        {
+          "de": "WEDER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DER BEFÄHIGUNG",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DER BESTIMMUNG.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SPEISEN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "FÜR MENSCHEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UNGEEIGNET SIND,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            17
+          ],
+          "note": "המיוחדין sagt, dass die Speisen für den Menschen bestimmt sind. Das deutsche „UNGEEIGNET“ verkehrt diese Bestimmung ins Gegenteil."
+        },
+        {
+          "de": "BENÖTIGEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DER BEFÄHIGUNG",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DER BESTIMMUNG.",
+          "he": [
+            23
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4,
+            22
+          ],
+          "reason": "Kaufmann wiederholt jeweils das Verb „benötigen“ in der negativen Satzhälfte. Goldschmidt führt beide Objekte unter demselben Verb."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "3:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "c3e3e5507284c666dd77f658f6969cee565d7d9760c25a8455d3a2c7197c36b8",
+      "germanMainTextSha256": "7b129434edaaecf66a43c8f0aeaa396d4c056bab66fb5975459280fc02d1cae9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WAS MAN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINEM MENSCHEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ABSCHNEIDET,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINEM VIEH,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EINEM WILDE,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GEFLÜGEL,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "VOM AASE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNREINEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "VOGELS,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "TALG",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "IN DÖRFERN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "VERSCHIEDENEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "FELDKRÄUTER,",
+          "he": [
+            16,
+            17
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            18,
+            19
+          ],
+          "note": "Goldschmidt nimmt Trüffeln und Schwämme aus. Kaufmann zählt sie mit ו als weitere Gegenstände auf; vor ihnen steht kein חוץ."
+        },
+        {
+          "de": "TRÜFFELN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UND SCHWÄMME.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DER WILDE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SCHNITTLAUCH,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "PORTULAK",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND DIE MILCHBLUME.",
+          "he": [
+            27,
+            28
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "R. ŠIMO͑N",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DIE WILDE ARTISCHOKE.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "R. JOSE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DIE KALISIM.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            37
+          ],
+          "note": "Die Transkription bietet הבלוכסין. Goldschmidts Pflanzenbezeichnung „Kalisim“ lässt sich anhand dieser Form allein nicht sicher bestimmen."
+        },
+        {
+          "de": "DIESE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "BENÖTIGEN",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "DER BESTIMMUNG",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UND DER BEFÄHIGUNG.",
+          "he": [
+            42
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            31,
+            36
+          ],
+          "reason": "מן ist jeweils Teil der hebräischen Ausschlussformel. Im Deutschen folgt das ausgenommene Objekt ohne eine zweite Präposition auf „ausgenommen“."
+        },
+        {
+          "he": [
+            38
+          ],
+          "reason": "Die hinweisende Partikel הרי neben אילו ist nicht separat übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "3:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "91403efc40e0c9fceff1b6dd348839403dcf04964f5558c0c13a0e7f6aead90f",
+      "germanMainTextSha256": "09d70071c46b5a81f6ad1f1401821797a5b64e08e40752698685193f87b3ff72"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DAS AAS",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UNREINEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "VIEHS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ÜBERALL",
+          "he": [
+            3,
+            4
+          ],
+          "note": "בכל מקום, „an jedem Ort“, entspricht dem Adverb „überall“."
+        },
+        {
+          "de": "UND DAS AAS",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "[AUCH]",
+          "he": [],
+          "displayAt": 6,
+          "note": "Goldschmidt hebt in der Klammer den Einschluss der reinen Vogelart hervor."
+        },
+        {
+          "de": "EINES",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "VOGELS",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "IN DEN DÖRFERN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "BENÖTIGEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DER BESTIMMUNG",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "BENÖTIGEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DER BEFÄHIGUNG.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DAS AAS",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "VIEHS",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ÜBERALL,",
+          "he": [
+            17,
+            18
+          ],
+          "note": "בכל מקום, „an jedem Ort“, wird durch ein Adverb wiedergegeben."
+        },
+        {
+          "de": "DAS AAS",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "VOGELS",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND TALG",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "AUF DEN MÄRKTEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "BENÖTIGEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "WEDER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DER BESTIMMUNG",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DER BEFÄHIGUNG.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DAS KAMEL,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DER HASE,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DAS KANINCHEN",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            36
+          ],
+          "note": "Goldschmidt übersetzt שפן durch „Kaninchen“. Die zoologische Identifizierung ist von der Textzuordnung zu unterscheiden."
+        },
+        {
+          "de": "UND DAS SCHWEIN.",
+          "he": [
+            37
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            24
+          ],
+          "reason": "Die erste Negation אינן der nachfolgenden „weder … noch“-Reihe ist neben לא und ולא nicht separat wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "3:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e12f5cbbd805d738fb0e05e6a2904458dd0353f7269dd980a754fcbb58ed1fd9",
+      "germanMainTextSha256": "72e1217e0021c3ea506e741e9fe4b1c805dd82c518d6fabbeac942bdea03a29e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DILL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SOBALD ER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IM TOPFE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINEN GESCHMACK",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "VERLIEHEN HAT,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "NICHT MEHR",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "HEBE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "[VERBOTEN]",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Klammer erläutert die rechtliche Folge des Hebestatus."
+        },
+        {
+          "de": "UND NICHT MEHR",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ALS SPEISE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "VERUNREINIGUNGSFÄHIG.",
+          "he": [
+            9,
+            10
+          ],
+          "note": "טומאת אוכלין ist die technische Unreinheit bei Nahrungsmitteln. Das deutsche Prädikat umfasst den Unreinheitsaspekt und die Empfänglichkeit."
+        },
+        {
+          "de": "DIE TRIEBE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DER JUNGEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ZWEIGEUND",
+          "he": [
+            13,
+            14
+          ],
+          "note": "Die Quelle schreibt die deutschen Wörter ohne Zwischenraum. Die getrennten hebräischen Bestandteile können innerhalb dieses deutschen Tokens nur gemeinsam angezeigt werden."
+        },
+        {
+          "de": "DES PFEFFERKRAUTES",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND DIE BLÄTTER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DES WILDEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "LAUCHES",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EHER",
+          "he": [],
+          "displayAt": 22,
+          "note": "„Eher“ ist der deutsche Vorverweis auf „als bis“."
+        },
+        {
+          "de": "ALS SPEISE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "VERUNREINIGUNGSFÄHIG,",
+          "he": [
+            19,
+            20
+          ],
+          "note": "טומאת אוכלין ist die technische Unreinheit bei Nahrungsmitteln. Das deutsche Prädikat umfasst den Unreinheitsaspekt und die Empfänglichkeit."
+        },
+        {
+          "de": "ALS BIS",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SIE SCHMACKHAFTGEMACHT WERDEN.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "R. ŠIMO͑N",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DASSELBE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "GELTE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "VON DEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "KOLOQUINTEN.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5
+          ],
+          "reason": "בה ist die ausdrückliche Rückverweisung auf den Dill, die der deutsche Satz nicht als eigenes Pronomen benötigt."
+        },
+        {
+          "he": [
+            30
+          ],
+          "reason": "בהן („ihnen“) bezieht sich auf die vorigen Pflanzen. Der deutsche Vergleich nimmt diese nur mit „dasselbe“ auf."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "3:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "bb4fd1b7cfcdb648ecddd2dc1217d1f66aa664769e5f5cf63797cd1b0e0745e9",
+      "germanMainTextSha256": "6c17733b86f56cd7ecf26b0c786e152a0da6b94c7b4d49a025b51f1c00e93353"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "KOSTWURZ,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "NELKEN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WOHLRIECHENDE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "PFLANZENKÖPFE,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "POLEI,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ASANT,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "PFEFFER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND SAFRANWÜRFEL",
+          "he": [
+            7,
+            8
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "DÜRFEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "FÜR DEN ERLÖS",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "[ZWEITEN]",
+          "he": [],
+          "displayAt": 11,
+          "note": "Goldschmidt erläutert, dass mit dem hier genannten Zehnten der zweite Zehnt gemeint ist."
+        },
+        {
+          "de": "ZEHNTEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "GEKAUFT WERDEN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND SIE SIND NICHT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ALS SPEISE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "VERUNREINIGUNGSFÄHIG",
+          "he": [
+            13,
+            14
+          ],
+          "note": "טומאת אוכלין ist die technische Unreinheit bei Nahrungsmitteln. Das deutsche Prädikat umfasst den Unreinheitsaspekt und die Empfänglichkeit."
+        },
+        {
+          "de": "–",
+          "he": [],
+          "displayAt": 16,
+          "note": "Typographischer Gedankenstrich."
+        },
+        {
+          "de": "SO",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "A͑QIBA.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "JOḤANAN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "NURI",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SPRACH",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ZU IHM:",
+          "he": [],
+          "displayAt": 19,
+          "note": "Goldschmidt nennt den Adressaten des Einwands. Kaufmann hat hier lediglich „sagte“."
+        },
+        {
+          "de": "DÜRFEN SIE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "FÜR DEN ERLÖS",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "[ZWEITEN]",
+          "he": [],
+          "displayAt": 27,
+          "note": "Goldschmidt erläutert, dass mit dem hier genannten Zehnten der zweite Zehnt gemeint ist."
+        },
+        {
+          "de": "ZEHNTEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "GEKAUFT WERDEN,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "WIESO",
+          "he": [
+            28,
+            29
+          ],
+          "note": "מפני מה („aufgrund wovon?“) ist die hebräische Warumfrage."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ALS SPEISE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "VERUNREINIGUNGSFÄHIG,",
+          "he": [
+            31,
+            32
+          ],
+          "note": "טומאת אוכלין ist die technische Unreinheit bei Nahrungsmitteln. Das deutsche Prädikat umfasst den Unreinheitsaspekt und die Empfänglichkeit."
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 34,
+          "note": "Goldschmidt verbindet die Teilsätze mit einer Konjunktion. Der Anschluss erfolgt bei Kaufmann ohne eigenes Bindewort."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ALS SPEISE",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "VERUNREINIGUNGSFÄHIG,",
+          "he": [
+            36,
+            37
+          ],
+          "note": "טומאת אוכלין ist die technische Unreinheit bei Nahrungsmitteln. Das deutsche Prädikat umfasst den Unreinheitsaspekt und die Empfänglichkeit."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 42,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "DÜRFEN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "FÜR DEN ERLÖS",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "[ZWEITEN]",
+          "he": [],
+          "displayAt": 44,
+          "note": "Goldschmidt erläutert, dass mit dem hier genannten Zehnten der zweite Zehnt gemeint ist."
+        },
+        {
+          "de": "ZEHNTEN",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "GEKAUFT WERDEN.",
+          "he": [
+            42
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            24,
+            34
+          ],
+          "reason": "Beide hebräischen Bedingungen beginnen mit אם. Die deutsche Fassung verwendet jeweils die Verberststellung ohne „wenn“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "3:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "cc5d83fbed972eeff3cc0b3aef319a05c01e84889cb73e1d3213ca72d6596cce",
+      "germanMainTextSha256": "62f7b7cca7399c3816d39260957096ab48369d50f865e788add30eae6bfc1ac3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "UNREIFE FEIGEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND UNREIFE TRAUBEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "R.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ALS SPEISE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VERUNREINIGUNGSFÄHIG;",
+          "he": [
+            4,
+            5
+          ],
+          "note": "טומאת אוכלין ist die technische Unreinheit bei Nahrungsmitteln. Das deutsche Prädikat umfasst den Unreinheitsaspekt und die Empfänglichkeit."
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "JOḤANAN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "NURI",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [],
+          "displayAt": 10,
+          "note": "Goldschmidt ergänzt die knappe Sprecherangabe um ein Sprechverb."
+        },
+        {
+          "de": "NACHDEM SIE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ZEHNTPFLICHTIG",
+          "he": [
+            12,
+            13
+          ],
+          "note": "עונת המעשרות ist der Zeitpunkt der Zehntpflicht. Goldschmidt formuliert den Eintritt dieser Pflicht adjektivisch."
+        },
+        {
+          "de": "GEWORDEN SIND.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ENTARTETEOLIVEN",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Die Quelle schreibt die deutschen Wörter ohne Zwischenraum. Die getrennten hebräischen Bestandteile können innerhalb dieses deutschen Tokens nur gemeinsam angezeigt werden."
+        },
+        {
+          "de": "UND WEINTRAUBEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "DER SCHULE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "DER SCHULE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "KÜMMEL",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "DER SCHULE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "DER SCHULE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "EBENSO",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DES ZEHNTEN.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "3:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8678a1f9c502586ea434392cfd22fc6a771f25c9208fd916179bc8a09c7bcdf6",
+      "germanMainTextSha256": "50ce54fb2576dc206b0d51e12fa0d9ff283a7c73be8c9b8583a90f07d72510e7"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "PALMKOHL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GLEICHT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IN JEDER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "HINSICHT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DEM HOLZE,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DARF",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "FÜR DEN ERLÖS",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "[ZWEITEN]",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt erläutert, dass mit dem hier genannten Zehnten der zweite Zehnt gemeint ist."
+        },
+        {
+          "de": "ZEHNTEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GEKAUFT WERDEN.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SCHLECHTE DATTELN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "GELTEN ALS SPEISE,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "JEDOCH SIND SIE FREI",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DER VERZEHNTUNG.",
+          "he": [
+            13
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "3:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3cf9e4a0dfc4efbf9c8274b52146abdb10d2942fb1c55a8c3a55aceac6b8e658",
+      "germanMainTextSha256": "481b80314783eb3833e79665e41e9e0490eea21f2729374e50e0d5900ca2d747"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WANN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "FISCHE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "FÜR DIE UNREINHEIT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH?",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SOBALD SIE GEFANGEN WERDEN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt verbindet die Teilsätze mit einer Konjunktion. Der Anschluss erfolgt bei Kaufmann ohne eigenes Bindewort."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SOBALD SIE TOT SIND.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Übersetzung betont das weitere Leben der gefangenen Tiere."
+        },
+        {
+          "de": "LEBEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "KÖNNEN.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ABGEBROCHENER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ZWEIG",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "VON EINEM FEIGENBAUME,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DER NOCH",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "AN DER RINDE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "HAFTET,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Übersetzung betont den Fortbestand der Lebensfähigkeit."
+        },
+        {
+          "de": "LEBEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "KANN.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "AUSGERISSENER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "GETREIDEHALM,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DER NOCH HAFTET,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "WENN AUCH",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 34,
+          "note": "„Nur“ betont die geringe Größe des Wurzelrests."
+        },
+        {
+          "de": "AN EINEM",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "WINZIGEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "WURZELCHEN,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            37
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "3:9",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "cfbd87a27a0ad2826de212b5b8c67571209085b8dd2d10d6d3253eac24539530",
+      "germanMainTextSha256": "751c8f66e7aca7ec14e0e4f14fb79fbdfad814ff7ff539221b4bdf63b9208fe3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DER TALG",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "VIEHS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ALS AAS",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VERUNREINIGEND,",
+          "he": [
+            4,
+            5
+          ],
+          "note": "מטמא טומאת … drückt das Verunreinigen nach der betreffenden Kategorie aus."
+        },
+        {
+          "de": "DAHER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "BENÖTIGT",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            8,
+            9
+          ],
+          "note": "Kaufmann verneint אינו צריך, Goldschmidt bejaht das Bedürfen der Befähigung."
+        },
+        {
+          "de": "ERDE",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            8
+          ],
+          "note": "Das zusammengeschriebene „ERDE“ dürfte im Kontext Pronomen und Artikel vertreten; die Form ist beschädigt und wird unverändert bewahrt."
+        },
+        {
+          "de": "BEFÄHIGUNG.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DER TALG EINES UNREINEN VIEHS IST ALS AAS VERUNREINIGEND, DAHER BENÖTIGT ES NICHT DER BEFÄHIGUNG.",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Quelle setzt einen zweiten, gegensätzlichen Fall zum unreinen Vieh ein. Kaufmann geht direkt vom Fett des reinen Viehs zu den Fischen über."
+        },
+        {
+          "de": "UNREINE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "FISCHE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNREINE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "HEUSCHRECKEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "BENÖTIGEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "IN DÖRFERN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DER BESTIMMUNG.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "3:10",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ea85c822fa339a4ebd3817b01b4b350a93b876e4e1a2fc90a70718716a8e33a3",
+      "germanMainTextSha256": "f4574723152e550a2f99275ba02c3a60269dbf6ede6bc013186811d51f09ad2a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "EIN BIENENKORB",
+          "he": [
+            0,
+            1
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "GLEICHT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 2,
+          "note": "Goldschmidt stellt die Meinung als eingeschobene Zuschreibung vor. Ein Wort für „wie“ steht in dieser Redeeinleitung nicht."
+        },
+        {
+          "de": "R.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ELIÉZER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DEM BODEN;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "MAN SCHREIBE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DARAUFHIN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINEN PROSBUL,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ER IST",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AUF SEINEM PLATZE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "FÜR DIE UNREINHEIT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND WER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DARAUS",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AM ŠABBATH",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "[HONIG]",
+          "he": [],
+          "displayAt": 15,
+          "note": "Goldschmidt benennt das Objekt der Honigentnahme in Klammern."
+        },
+        {
+          "de": "NIMMT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "IST SCHULDIG.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ER GLEICHE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DEM BODEN;",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "MAN SCHREIBE",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            24
+          ],
+          "note": "Goldschmidt hat das Schreiben des Prosbuls. In Kaufmann steht hier חותכין („schneiden“), während im vorigen Fall כותבין steht."
+        },
+        {
+          "de": "DARAUFHIN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "KEINEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "PROSBUL,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ER SEI",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "AUF SEINEM PLATZE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "FÜR DIE UNREINHEIT",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND WER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DARAUS",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "AM ŠABBATH",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "[HONIG]",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die deutsche Klammer nennt den entnommenen Honig ausdrücklich."
+        },
+        {
+          "de": "NIMMT,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SEI FREI.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5,
+            6
+          ],
+          "reason": "הרי היא nimmt das vorangestellte Subjekt hinweisend wieder auf. Im deutschen Satz steht dafür kein eigenes Demonstrativpronomen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "3:11",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "850348dfa8e336bbbf66fcc219e67d5a63e3e5d212b2ac314d9fb56b0399268f",
+      "germanMainTextSha256": "bead823f192885748bf74494091360de25eb09cb656919b5b549cca057435235"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WANN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HONIGWABEN",
+          "he": [
+            0,
+            1
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "ALS",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "GETRÄNK",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Kaufmann-Transkription bricht die Kategorie nach משום („als“) ab. Goldschmidt nennt den Status als Getränk ausdrücklich."
+        },
+        {
+          "de": "UNREIN?",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SOBALD MAN SIE WÄRMT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SOBALD MAN SIE ZERBRICHT.",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oktzin",
+    "version": "goldschmidt",
+    "ref": "3:12",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e13446e1e314f60b6bd3dfc32c6809b7de73cd5b973ebb681c34898f57979b60",
+      "germanMainTextSha256": "1f0dbd76b62edf289fd02e244728313d21bfafe68cbaebd7f3aa3c619ed9703b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6faa94062c10903cb9a4e59ac4c9dc27aacb2afa5f969fd2ce0ec877ee771cb8",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "R.",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "JEHOŠUA͑",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "LEVISAGTE:",
+          "he": [
+            4,
+            0
+          ],
+          "note": "Die Quelle schreibt die deutschen Wörter ohne Zwischenraum. Die getrennten hebräischen Bestandteile können innerhalb dieses deutschen Tokens nur gemeinsam angezeigt werden."
+        },
+        {
+          "de": "DEREINST WIRD",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "HEILIGE,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GEPRIESEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SEI ER,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "JEDEM",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EINZELNEN",
+          "he": [
+            13
+          ],
+          "note": "Die Wiederholung וצדיק signalisiert distributiv jeden einzelnen Gerechten."
+        },
+        {
+          "de": "GERECHTEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DREIHUNDERTUNDZEHN",
+          "he": [
+            14,
+            15,
+            16
+          ],
+          "note": "Die drei hebräischen Zahlbestandteile ergeben ein deutsches Zahlwort."
+        },
+        {
+          "de": "WELTEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ZUM ERBBESITZE GEBEN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DENN ES",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "HEISST:daß",
+          "he": [
+            18,
+            19
+          ],
+          "note": "Der deutsche Quelltoken verbindet die Zitateinleitung und den Anschluss des zitierten Infinitivs ohne Leerzeichen."
+        },
+        {
+          "de": "ich",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "denen, die mich lieben,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Seiendesgehe,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            21,
+            19
+          ],
+          "note": "Das Quelltoken verbindet „Seiendes“ für יש mit einem entstellten Verb (gedruckt „gehe“), das nach להנחיל und dem Zusammenhang als „gebe“ zu erwarten wäre."
+        },
+        {
+          "de": "und ihre Schatzkammern",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "fÜlle ich.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ḤALAPHTA",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SAGTE;",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DER HEILIGE, GEPRIESEN SEI ER, FAND",
+          "he": [],
+          "displayAt": 29,
+          "note": "Goldschmidt nennt vor dem Gefäß ausdrücklich Gott als den Suchenden. Kaufmann schließt an den Sprechernamen mit der Existenzformel אין לך an."
+        },
+        {
+          "de": "FÜR JISRAÉL",
+          "he": [],
+          "displayAt": 34,
+          "note": "Der deutsche Satz nennt Israel als Empfänger. Kaufmann nennt diesen Empfänger hier nicht."
+        },
+        {
+          "de": "KEIN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ANDERES",
+          "he": [],
+          "displayAt": 29,
+          "note": "Das ausschließende Urteil wird im Deutschen durch „anderes“ hervorgehoben."
+        },
+        {
+          "de": "SEGEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ERHALTENDES",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "GEFÄSS,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DEN FRIEDEN,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DENN ES",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "HEISST:der",
+          "he": [
+            37,
+            38
+          ],
+          "note": "Der Quelltoken verbindet die Einleitung mit dem Artikel des Gottesnamens."
+        },
+        {
+          "de": "Herr",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "seinem Volke",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Macht",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "geben,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "der Herr",
+          "he": [],
+          "displayAt": 42,
+          "note": "Goldschmidt wiederholt im zweiten Halbvers das Subjekt „der Herr“. In der Mischna-Transkription Kaufmanns steht יברך ohne Wiederholung des Gottesnamens."
+        },
+        {
+          "de": "segnet",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "sein Volk",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "mit Frieden,",
+          "he": [
+            45
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            30
+          ],
+          "reason": "לך in der allgemeinen Wendung אין לך („du hast kein …“) ist in Goldschmidts personal umformulierter Aussage nicht eigens übersetzt."
+        },
+        {
+          "he": [
+            32
+          ],
+          "reason": "שהוא leitet einen Relativsatz ein. Das Deutsche verwendet das attributive Partizip „erhaltendes“ ohne eigenes Relativpronomen."
+        },
+        {
+          "he": [
+            43
+          ],
+          "reason": "Das Akkusativzeichen את vor „sein Volk“ hat keine selbständige deutsche Wiedergabe."
+        }
+      ]
+    }
+  }
+]

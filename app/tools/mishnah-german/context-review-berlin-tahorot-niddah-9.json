@@ -1,0 +1,4223 @@
+[
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "9:1",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "cd2bd4e3610663a73f6f5069c3cb52ba288497e9205c2c65920b7b95b29b9762",
+      "germanMainTextSha256": "fd135c7f7c1372b979a9fa6c0b63f7a5e441f7eab598fbac6b2a3871f6f22d26"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "eine Frau",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ihre Notdurft",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "verrichtete",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 4,
+          "note": "„Dann“ verdeutlicht die Abfolge. Das Deutsche ergänzt den Übergang vor dem zugehörigen Satzteil."
+        },
+        {
+          "de": "Blut",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "sah,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 8,
+          "note": "„Da“ leitet die anschließende Äußerung ein und ergänzt den Übergang im Deutschen."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Meir:",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "sie stand,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "sie saß,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "In beiden Fällen",
+          "he": [
+            18,
+            19,
+            20,
+            21
+          ],
+          "note": "Die deutsche Formulierung „in beiden Fällen“ fasst die beiden durch בין כך ובין כך bezeichneten Alternativen zusammen."
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Das hebräische Hilfspronomen im Relativsatz wird im deutschen Konditional nicht wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "9:2",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e08de8a1a73a3035c822f50dc2b0daa19de0e50154fe6c4a1c434578383a5c9c",
+      "germanMainTextSha256": "35b91b19cd019e4609a425713371454f74650a0441a2c69ada6b6079e1f4aaf0"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ein Mann",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und eine Frau",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ihre Notdurft",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "den(selben) Topf",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "verrichteten,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 6,
+          "note": "„Dann“ verdeutlicht die Abfolge. Das Deutsche ergänzt den Übergang vor dem zugehörigen Satzteil."
+        },
+        {
+          "de": "findet sich",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "dem Wasser,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 12,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "(sie)",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe setzt ein deutsches Pronomen zur Verdeutlichung des gemeinten Satzglieds."
+        },
+        {
+          "de": "für rein.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Aber",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "(sie)",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe setzt ein deutsches Pronomen zur Verdeutlichung des gemeinten Satzglieds."
+        },
+        {
+          "de": "für unrein;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "es ist nicht",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "die Art",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "des Mannes,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "von sich zu geben,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sondern",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "die Annahme",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "der Blutungen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "von",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "der Frau.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "9:3",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "2d79c2c5bb04f0783e4d4dc907bec2951e7bc9cd6334d54848b71b1fdadea559",
+      "germanMainTextSha256": "867c66166abd2abfcda6c8cd56b8fe0bb09023af3c08e7a327f67493f5be065b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hatte sie",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ihr Hemd",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "einer Nichtjüdin",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "einer Menstruierenden",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "verliehen,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            5
+          ],
+          "note": "„So“ gibt hier die hebräische Feststellungspartikel הרי wieder."
+        },
+        {
+          "de": "kann",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "bei ihr",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "vermuten.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "drei",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Frauen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "dasselbe",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Hemd",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "angezogen hatten",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "demselben",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Stuhl",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "gesessen hatten,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "nun",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "findet sich",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "daran",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Blut,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 22,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "alle",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Saßen sie",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "steinernen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Stuhl",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "einer Bank",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "im Bade,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 34,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Nechemja",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "(sie)",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Berliner Ausgabe setzt ein deutsches Pronomen zur Verdeutlichung des gemeinten Satzglieds."
+        },
+        {
+          "de": "für rein.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Nechemja",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "sagte",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "nämlich:",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Eine",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Sache,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "keine",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Unreinheit",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "annimmt,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "nimmt",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 44,
+          "note": "„Auch“ verknüpft die beiden Bedingungen."
+        },
+        {
+          "de": "keine",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Flecken",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "an,",
+          "he": [
+            44
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "9:4",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3be8e0c99f456ddfed27074b03ed69aeb289cb7ef11bb4d394cc61b5f70ae849",
+      "germanMainTextSha256": "b43caa0516aa5ec6542998d2a4deb31ad4d0db5dee37fe951318ec6f04ecd9d8"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hatten",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Frauen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "demselben",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Bette",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "geschlafen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "es findet sich",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "einer",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "von ihnen,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 12,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "sind sie",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "alle",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Hatte sich",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "von ihnen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "untersucht",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und sich",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [],
+          "candidateHe": [
+            18
+          ],
+          "status": "uncertain",
+          "note": "Die Ausgabe hat „unrein“. Kaufmann liest טהור („rein“). Die Aussagen über den Reinheitszustand widersprechen einander."
+        },
+        {
+          "de": "gefunden,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 19,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "sie",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [],
+          "candidateHe": [
+            20
+          ],
+          "status": "uncertain",
+          "note": "Die Ausgabe hat „unrein“. Kaufmann liest טהורה („rein“). Die Aussagen über den Reinheitszustand widersprechen einander."
+        },
+        {
+          "de": "aber die beiden",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "(anderen)",
+          "he": [],
+          "displayAt": 21,
+          "note": "„Anderen“ verdeutlicht, welche beiden Frauen gemeint sind."
+        },
+        {
+          "de": "rein.",
+          "he": [],
+          "candidateHe": [
+            22
+          ],
+          "status": "uncertain",
+          "note": "Die Ausgabe hat „rein“. Kaufmann liest טמאות („unrein“). Die Aussagen über den Reinheitszustand widersprechen einander."
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Und",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "(zuweilen)",
+          "he": [],
+          "displayAt": 23,
+          "note": "„Zuweilen“ schränkt den Satz im Deutschen ein."
+        },
+        {
+          "de": "können sie",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "beieinander",
+          "he": [
+            24,
+            25
+          ],
+          "note": "„Beieinander“ fasst die wechselseitige Bezugnahme זו בזו in einem Wort zusammen."
+        },
+        {
+          "de": "vermuten.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "geeignet",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "waren,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "(Blut)",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Ausgabe nennt ausdrücklich das Objekt des Sehens."
+        },
+        {
+          "de": "zu sehen,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "betrachten wir",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "sie,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "wäre",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "sie",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "geeignet.",
+          "he": [
+            35
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            34
+          ],
+          "reason": "הן ist Plural („sie“), die deutsche Form „wäre sie“ wechselt in den Singular."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "9:5",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "2a59bbfd8fc44c0b4c32d0b4a59ef97ad3383857f87148c5ed51e3a92f170559",
+      "germanMainTextSha256": "ad259e326c2271f60fa56f1f971057f76696142c1c15d71bb68d4c145941128e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hatten",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Frauen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "demselben",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Bett",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "geschlafen,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "es findet sich",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "der in der Mitte liegenden,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 13,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "sind sie",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "alle",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "der nach innen liegenden,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "so sind",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die beiden",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "nach innen liegenden",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "die nach außen liegende",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "(Fand sich das Blut)",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Ausgabe wiederholt ausdrücklich das Finden und das gefundene Blut."
+        },
+        {
+          "de": "unter",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "der nach außen liegenden,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 22,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die beiden",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "nach außen liegenden",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "die nach innen liegende",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Da sagte R. Jehuda:",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die deutsche Ausgabe führt die folgende Frage mit einer Sprecherangabe ein. Kaufmann beginnt mit אמתי („wann?“) ohne Sprecherangabe."
+        },
+        {
+          "de": "Wann",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "(trifft es zu),",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Frage ergänzt das Verb und den Bezug des hebräischen „Wann?“."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Fußende",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "des Bettes",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "hinübergegangen waren;",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "alle drei",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "so wie,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "man gewöhnlich",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Ausgabe erläutert die gewöhnliche Art des Aufsteigens."
+        },
+        {
+          "de": "(in das Bett)",
+          "he": [],
+          "displayAt": 38,
+          "note": "Das Bett als Ziel wird in der Ausgabe eigens genannt."
+        },
+        {
+          "de": "steigt,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "hinüber gegangen waren,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 39,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "sind sie",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "alle",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Hatte (sich)",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "von ihnen",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "untersucht",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "und sich",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "rein",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "gefunden,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 46,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 47,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "sie",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "rein",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "und die beiden",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "(anderen)",
+          "he": [],
+          "displayAt": 48,
+          "note": "„Anderen“ verdeutlicht die bezeichnete Gruppe."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Hatten sich",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die Berliner Ausgabe ergänzt die im Hebräischen elliptische Handlung."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "untersucht",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die Berliner Ausgabe ergänzt die im Hebräischen elliptische Handlung."
+        },
+        {
+          "de": "und sich",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "rein",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "gefunden,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 53,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 54,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "sie",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "rein",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "und die dritte",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "(Hatten sich)",
+          "he": [],
+          "displayAt": 57,
+          "note": "Die Berliner Ausgabe ergänzt die im Hebräischen elliptische Handlung."
+        },
+        {
+          "de": "alle drei",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "(untersucht)",
+          "he": [],
+          "displayAt": 57,
+          "note": "Die Berliner Ausgabe ergänzt die im Hebräischen elliptische Handlung."
+        },
+        {
+          "de": "und sich",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "rein",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "gefunden,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 60,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "sind sie",
+          "he": [],
+          "displayAt": 61,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "alle",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "Wem",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "gleicht",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "dies?",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "Einem",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "unreinen",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "Schutthaufen,",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "zwischen",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "reine",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "geraten ist",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 71,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "man hatte",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "von ihnen",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "durchsucht",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "rein",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "gefunden.",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "Dann",
+          "he": [],
+          "displayAt": 76,
+          "note": "„Dann“ verdeutlicht die Abfolge. Das Deutsche ergänzt den Übergang vor dem zugehörigen Satzteil."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 77,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "er",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "rein",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "und die zwei",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "(anderen)",
+          "he": [],
+          "displayAt": 78,
+          "note": "„Anderen“ verdeutlicht die bezeichnete Gruppe."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "(Hatte man)",
+          "he": [],
+          "displayAt": 80,
+          "note": "Die Berliner Ausgabe ergänzt die im Hebräischen elliptische Handlung."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "(durchsucht)",
+          "he": [],
+          "displayAt": 80,
+          "note": "Die Berliner Ausgabe ergänzt die im Hebräischen elliptische Handlung."
+        },
+        {
+          "de": "und",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "rein",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "gefunden,",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 83,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 84,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "sie",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "rein",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "und der dritte",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "(Hatte man)",
+          "he": [],
+          "displayAt": 87,
+          "note": "Die Berliner Ausgabe ergänzt die im Hebräischen elliptische Handlung."
+        },
+        {
+          "de": "alle drei",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "(durchsucht)",
+          "he": [],
+          "displayAt": 87,
+          "note": "Die Berliner Ausgabe ergänzt die im Hebräischen elliptische Handlung."
+        },
+        {
+          "de": "und",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "rein",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "gefunden,",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 90,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "sind sie",
+          "he": [],
+          "displayAt": 91,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "alle",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "Das sind",
+          "he": [],
+          "displayAt": 92,
+          "note": "Die deutsche Einleitung eröffnet die Zuschreibung. Im Kaufmann-Text beginnt sie unmittelbar mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
+          "he": [
+            92
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "Meirs;",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "Meir",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "sagte:",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "Jede",
+          "he": [
+            98
+          ]
+        },
+        {
+          "de": "Sache,",
+          "he": [
+            99
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            100
+          ]
+        },
+        {
+          "de": "in der Annahme",
+          "he": [
+            101
+          ]
+        },
+        {
+          "de": "der Unreinheit",
+          "he": [
+            102
+          ]
+        },
+        {
+          "de": "war,",
+          "he": [
+            100
+          ]
+        },
+        {
+          "de": "bleibt",
+          "he": [],
+          "displayAt": 105,
+          "note": "„Bleibt“ macht die Dauer ausdrücklich."
+        },
+        {
+          "de": "in der Unreinheit,",
+          "he": [
+            105
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            106
+          ]
+        },
+        {
+          "de": "dir",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            108
+          ],
+          "note": "Die Ausgabe spricht den Leser mit „dir“ an, Kaufmann hat לו („ihm“)."
+        },
+        {
+          "de": "bekannt wird,",
+          "he": [
+            107
+          ]
+        },
+        {
+          "de": "wo",
+          "he": [],
+          "displayAt": 109,
+          "note": "„Wo“ macht die Nachfrage nach dem Ort ausdrücklich."
+        },
+        {
+          "de": "die Unreinheit",
+          "he": [
+            109
+          ]
+        },
+        {
+          "de": "ist.",
+          "he": [],
+          "displayAt": 109,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "Aber die Weisen",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            111
+          ]
+        },
+        {
+          "de": "Man durchsucht,",
+          "he": [
+            112
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            113
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            114
+          ]
+        },
+        {
+          "de": "zum Felsen",
+          "he": [
+            116
+          ]
+        },
+        {
+          "de": "kommt",
+          "he": [
+            115
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            117
+          ]
+        },
+        {
+          "de": "zur jungfräulichen (Erde).",
+          "he": [
+            118
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            11,
+            12
+          ],
+          "reason": "Die Berliner Ausgabe schließt „die beiden nach innen liegenden“ an den zweiten Fall an. Bei Kaufmann stehen הפנימית שתים bereits vor „alle sind unrein“ im ersten Fall. Die Zuordnung folgt dem Inhalt dieser beiden Fälle."
+        },
+        {
+          "he": [
+            69
+          ],
+          "reason": "גלים („Haufen“) wird im verkürzten „zwischen zwei reine“ nicht wiederholt."
+        },
+        {
+          "he": [
+            103
+          ],
+          "reason": "לעולם („stets“) ist in „bleibt“ nur mitgedacht."
+        },
+        {
+          "he": [
+            104
+          ],
+          "reason": "הוא wird im Deutschen beim Hauptsatz nicht ausdrücklich als Pronomen aufgenommen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "9:6",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "81240c03e2266c306e224ff63f8629446043612236fc72740305017311934e27",
+      "germanMainTextSha256": "579f0230eaa21fce351bfc3bf406bc9cb4f318c346c999ea0d5be6d528b0a463"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Sieben",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Reinigungsmittel",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "lässt man",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "über",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "den Fleck",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "hinweggehen:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Geschmacklosen",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Speichel,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Graupenwasser,",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„Graupenwasser“ fasst Wasser und Graupen zusammen."
+        },
+        {
+          "de": "Urin,",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Urin“ entspricht dem festen Ausdruck מי רגלים."
+        },
+        {
+          "de": "Natron,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Borit,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Kimonia,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Aschlag.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Hatte man",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "(das Tuch)",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Ausgabe benennt ausdrücklich das getauchte Tuch."
+        },
+        {
+          "de": "getaucht",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "zu",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "reinen Gegenständen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "benutzt,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "(und dann)",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "hatte man",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "(die) sieben",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Reinigungsmittel",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "über",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "(den Fleck)",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Ausgabe benennt den Fleck als Bezugsgegenstand des hebräischen Suffixes."
+        },
+        {
+          "de": "hinweggehen lassen,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "er ist",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "weggegangen,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            26
+          ],
+          "note": "„So“ gibt hier die hebräische Feststellungspartikel הרי wieder."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "er",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Farbe.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Die reinen Gegenstände",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "bleiben",
+          "he": [],
+          "displayAt": 30,
+          "note": "„Bleiben“ macht das Fortbestehen der Reinheit ausdrücklich."
+        },
+        {
+          "de": "rein;",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "man braucht",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "unterzutauchen.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Ging",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "(der Fleck)",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die Ausgabe benennt den Fleck als Subjekt."
+        },
+        {
+          "de": "weg",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "wurde er schwächer,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            37
+          ],
+          "note": "„So“ gibt hier die hebräische Feststellungspartikel הרי wieder."
+        },
+        {
+          "de": "gilt",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Ausgabe macht den Urteilssatz ausdrücklich."
+        },
+        {
+          "de": "er",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Ausgabe macht den Urteilssatz ausdrücklich."
+        },
+        {
+          "de": "Blutfleck,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "und die",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "(bisher)",
+          "he": [],
+          "displayAt": 40,
+          "note": "„Bisher“ verdeutlicht die frühere Reinheit."
+        },
+        {
+          "de": "reinen Gegenstände",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "unrein",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "und man muss",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "(das Tuch)",
+          "he": [],
+          "displayAt": 43,
+          "note": "Die Ausgabe benennt das Tuch als Gegenstand des Tauchens."
+        },
+        {
+          "de": "untertauchen.",
+          "he": [
+            43
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7,
+            9,
+            11,
+            12,
+            14,
+            31
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "9:7",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3356fd1e79c7e16ee0cc71e5f53e7629037d521009e3340a31ad3dbfbe17c526",
+      "germanMainTextSha256": "c0f35514d5273b91e43d1efb02e874aaa4be949da0f3a91193031fe8c1513f66"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Was",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Was“ entspricht der Kaufmann-Frage אי זה."
+        },
+        {
+          "de": "ist",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "„geschmackloser",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Speichel“?",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Jeder",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "(Speichel des Menschen),",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Ausgabe wiederholt „Speichel“ und benennt die betreffende Person."
+        },
+        {
+          "de": "der",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "nichts",
+          "he": [
+            6,
+            8
+          ],
+          "note": "„Nichts“ entspricht der Negation לא in Verbindung mit כלום."
+        },
+        {
+          "de": "genossen hatte.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "(Was ist)",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Ausgabe ergänzt eine Frage nach der Bedeutung der Bezeichnung."
+        },
+        {
+          "de": "„Graupenwasser“",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Graupenwasser“ fasst Wasser und Graupen zusammen."
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "Zerkaute",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Bohnengraupen,",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„Bohnengraupen“ bezeichnet Graupen aus Bohnen mit einem deutschen Wort."
+        },
+        {
+          "de": "die sich",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "von selbst",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "zerteilt haben.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "(Was ist gemeint mit)",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Ausgabe ergänzt eine Frage nach der Bedeutung der Bezeichnung."
+        },
+        {
+          "de": "Urin?",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„Urin“ entspricht dem festen Ausdruck מי רגליים."
+        },
+        {
+          "de": "(Solcher),",
+          "he": [
+            19,
+            20
+          ],
+          "note": "„Solcher“ nimmt die wiederholte Bezeichnung מי רגלים pronominal auf."
+        },
+        {
+          "de": "der in Gärung übergegangen ist.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Und man muss",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "dreimal",
+          "he": [
+            24,
+            25
+          ],
+          "note": "Das deutsche Einzelwort „dreimal“ gibt Zahl und Wiederholung zusammen wieder."
+        },
+        {
+          "de": "mit",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "jedem",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "einzelnen",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„Einzelnen“ verdeutlicht die distributive Wiederholung דבר ודבר."
+        },
+        {
+          "de": "(Reinigungsmittel)",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Ausgabe spezifiziert die Mittel, auf die sich „jedes einzelne“ bezieht."
+        },
+        {
+          "de": "reiben.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Hat man sie",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "in ihrer Reihenfolge",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "über (den Fleck)",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Ausgabe nennt den Fleck als Bezug des Hinweggehenlassens ausdrücklich."
+        },
+        {
+          "de": "hinweggehen lassen",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "die sieben",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Reinigungsmittel",
+          "he": [],
+          "displayAt": 35,
+          "note": "„Reinigungsmittel“ benennt die sieben aus dem vorhergehenden Abschnitt."
+        },
+        {
+          "de": "gleichzeitig,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 38,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "hat man",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "nichts",
+          "he": [
+            37,
+            39
+          ],
+          "note": "„Nichts“ entspricht der Negation לא in Verbindung mit כלום."
+        },
+        {
+          "de": "getan.",
+          "he": [
+            38
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "Das zweite מי („Wasser“) vor den Bohnengraupen wird im deutschen Text nicht eigens wiedergegeben."
+        },
+        {
+          "he": [
+            34
+          ],
+          "reason": "Das hebräische Verb des Hinweggehenlassens steht im zweiten Fall erneut, bleibt im Deutschen elliptisch."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "9:8",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "287c3683bc3689ace77f8c257bf51e86d2f3225fb848a5304cc2862597b5dfd8",
+      "germanMainTextSha256": "d6b341b6a664b76bb16e20bbbe1b38b140f6df8ad987ebed22b37dcc625407c8"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Für jede",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Frau,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ihre",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Regel",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "hat,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "genügt",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ihre Zeit.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Folgende",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Arten",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Fassung erläutert, wie sie den hebräischen Plural הווסתות versteht."
+        },
+        {
+          "de": "der Regel:",
+          "he": [
+            9
+          ],
+          "note": "Das Deutsche gibt den hebräischen Plural mit einem Genitiv im Singular wieder."
+        },
+        {
+          "de": "Wenn sie gähnt,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "niest,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "am Nabel",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„Nabel“ benennt die Körperstelle, die Kaufmann als פי כריסה („Mündung ihres Bauches“) beschreibt."
+        },
+        {
+          "de": "oder",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "unten",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "am Unterleib",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Unbehagen hat,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Flüssigkeit auslaufen lässt,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "oder wenn",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "sie",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Schauder",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "überläuft",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ähnliche",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "(Erscheinungen).",
+          "he": [],
+          "displayAt": 23,
+          "note": "„Erscheinungen“ erläutert das Bezugswort des Vergleichs."
+        },
+        {
+          "de": "Alles,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "was sich",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "bei ihr",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "dreimal",
+          "he": [
+            28,
+            29
+          ],
+          "note": "Das deutsche Einzelwort „dreimal“ gibt Zahl und Wiederholung zusammen wieder."
+        },
+        {
+          "de": "wiederholt hat,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "gilt als",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Regel.",
+          "he": [
+            32
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12,
+            17,
+            25
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            18
+          ],
+          "reason": "כמין („eine Art von“) wird bei „Schauder“ nicht ausdrücklich ausgedrückt."
+        },
+        {
+          "he": [
+            24
+          ],
+          "reason": "Das Suffix בהן („ihnen“) wird im deutschen „ähnliche“ nicht als eigenes Pronomen ausgedrückt."
+        },
+        {
+          "he": [
+            31
+          ],
+          "reason": "זו ist im Urteil als bezugnehmendes Demonstrativ nicht gesondert ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "9:9",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "5988bc6b333783ae9cb45d07d6e481afa3b0cd8fbfac298450864fb817cb039e",
+      "germanMainTextSha256": "dc60787bcd9c6eac22ba0ec048e8d7e014a30377a70a08ed07ca2e233594d3fc"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "War sie",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "gewohnt,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "zu Beginn",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "der Regelerscheinungen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "zu sehen,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 6,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "alle",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "reinen Gegenstände,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "mit denen sie",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "während",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "der Erscheinungen",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "hantierte,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "(War sie gewöhnt),",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Ausgabe wiederholt die zuvor genannte Gewöhnung."
+        },
+        {
+          "de": "am Ende",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "der Regelerscheinungen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "(zu sehen),",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Ausgabe wiederholt das Sehen ausdrücklich."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 17,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "alle",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "reinen Gegenstände,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "mit denen sie",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "während",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "der Erscheinungen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "hantierte,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Auch",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und Stunden",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "gelten als",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Ausgabe macht die Einstufung durch die Verbalform „gelten als“ ausdrücklich."
+        },
+        {
+          "de": "Regeln,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "War sie",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "gewöhnt,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "bei",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Sonnenaufgang",
+          "he": [
+            35,
+            36
+          ],
+          "note": "„Sonnenaufgang“ fasst Aufstrahlen und Sonne in einem Wort zusammen."
+        },
+        {
+          "de": "zu sehen,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 38,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "ist sie",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "nur",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "bei",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            40
+          ],
+          "note": "עד bezeichnet die Grenze („bis“). Die Berliner Ausgabe setzt „bei“ und bezeichnet damit den Zeitpunkt."
+        },
+        {
+          "de": "Sonnenaufgang",
+          "he": [
+            41,
+            42
+          ],
+          "note": "„Sonnenaufgang“ fasst Aufstrahlen und Sonne in einem Wort zusammen."
+        },
+        {
+          "de": "verboten,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Der ganze",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            47
+          ],
+          "note": "Die Berliner Ausgabe hat „Tage“, Kaufmann הלילה („die Nacht“)."
+        },
+        {
+          "de": "gehört ihr,",
+          "he": [
+            48
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2,
+            32
+          ],
+          "reason": "להיות beim folgenden Partizip wird als deutscher Infinitiv „zu sehen“ umgeformt."
+        },
+        {
+          "he": [
+            12,
+            13,
+            14
+          ],
+          "reason": "Kaufmann wiederholt „während der Regelerscheinung unrein“. Die Berliner Ausgabe bringt diesen Satzteil nur einmal."
+        },
+        {
+          "he": [
+            37
+          ],
+          "reason": "אינו in der Einschränkung אינו … אלא wird durch das deutsche „nur“ ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "9:10",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b1cf30ddb47b54436b01ba2561b3e1508073e6ea265a0472c378194b4cea352b",
+      "germanMainTextSha256": "d15047d5485015172572294a85ab5c65a73b14d14d5f241c4522fec73fa678d5"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "War sie",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "gewöhnt,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "15,",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Das deutsche Zahlzeichen „15,“ gibt die beiden Bestandteile חמשה עשר als eine Zahl wieder."
+        },
+        {
+          "de": "Tage",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "zu sehen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und änderte",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die (Gewohnheit),",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Ausgabe benennt die Gewohnheit als Gegenstand der Änderung."
+        },
+        {
+          "de": "dass sie",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Ausgabe ergänzt den Anschluss des geänderten Zeitpunkts als Nebensatz."
+        },
+        {
+          "de": "am",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "20,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "gesehen hat,",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Ausgabe wiederholt das Sehen aus dem vorhergehenden Satz."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 10,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "dieser",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und jener",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "(Tag)",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Ausgabe benennt den Tag als Bezugswort."
+        },
+        {
+          "de": "verboten.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Änderte sie",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "zweimal",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "zum",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "20.,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 17,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "dieser",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "und jener",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "verboten.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Änderte sie",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "dreimal",
+          "he": [
+            21,
+            22
+          ],
+          "note": "Das deutsche Einzelwort „dreimal“ gibt Zahl und Wiederholung zusammen wieder."
+        },
+        {
+          "de": "zum",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "20„",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 25,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "der 15,",
+          "he": [
+            26,
+            27
+          ],
+          "note": "Das deutsche Zahlzeichen gibt die beiden Bestandteile חמשה עשר als eine Zahl wieder."
+        },
+        {
+          "de": "erlaubt,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "und sie hat",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "den",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "20,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "bestimmt.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Denn",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "eine Frau",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "bestimmt",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "die Regel",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "nicht,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "sie sie",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "dreimal",
+          "he": [
+            39,
+            40
+          ],
+          "note": "Das deutsche Einzelwort „dreimal“ gibt Zahl und Wiederholung zusammen wieder."
+        },
+        {
+          "de": "bestimmt hat,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "sie reinigt",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "(den Tag)",
+          "he": [],
+          "displayAt": 43,
+          "note": "„Den Tag“ erläutert, was die Übersetzung als Gegenstand des Reinigens versteht."
+        },
+        {
+          "de": "der",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Regel,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "dreimal",
+          "he": [
+            48,
+            49
+          ],
+          "note": "Das deutsche Einzelwort „dreimal“ gibt Zahl und Wiederholung zusammen wieder."
+        },
+        {
+          "de": "von ihr",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "genommen wurde,",
+          "he": [
+            46
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "להיות beim folgenden Partizip wird als deutscher Infinitiv „zu sehen“ umgeformt."
+        },
+        {
+          "he": [
+            42
+          ],
+          "reason": "Kaufmann מיטהרת hat rückbezügliche Form („sie wird rein“). Die deutsche Ausgabe konstruiert „reinigt ... den Tag“ transitiv."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "9:11",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ed08a82bde397b8b7e8b12fe7e1e6cfccbfff18ede2f94962a30b2b43d9d87af",
+      "germanMainTextSha256": "8fc3dd275a1674ad36b6ec62893bb35d50a99e5096d978c0707053da49ae98de"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Frauen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "hinsichtlich ihrer Jungfräulichkeit",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "wie die Weinstocke.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Mancher",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Weinstock",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "roten",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Wein,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "mancher",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "schwarzen.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Mancher",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Weinstock",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "viel",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Wein,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "mancher",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "wenig.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Jeder",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Weinstock",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "hat",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Wein;",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "wer",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "keinen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "hat,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "vertrocknet.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8,
+            9,
+            16,
+            17
+          ],
+          "reason": "In der abgekürzten deutschen Reihung bleiben „Weinstock“ und „sein Wein“ für den schwarzen bzw. wenigen Wein elliptisch."
+        },
+        {
+          "he": [
+            25
+          ],
+          "reason": "בה („in ihm“) bleibt im deutschen „hat Wein“ ohne eigene Lokalangabe."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "יין wird im Deutschen nur mit „keinen“ aufgenommen."
+        },
+        {
+          "he": [
+            30
+          ],
+          "reason": "זו steht ohne eigenen deutschen Demonstrativ im Urteil „ist vertrocknet“."
+        }
+      ]
+    }
+  }
+]

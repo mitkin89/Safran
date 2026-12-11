@@ -1,0 +1,2968 @@
+[
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "4:1",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "988b929be69823e774f94eb744a18cd707e319d556221e63c8758daf765bf370",
+      "germanMainTextSha256": "831b64780bda15be6ca0e7b77e5a71ed059bb48446639ed430a065bb246eba91"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "R.",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Josua",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "eine Menstruierende",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "einer Reinen",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "auf einem Sofa",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "saß,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "(sogar)",
+          "he": [],
+          "displayAt": 8,
+          "note": "„Sogar“ hebt den äußersten Kontaktgegenstand hervor."
+        },
+        {
+          "de": "das Kopftuch",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "auf ihrem Kopfe",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "midras-unrein.",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Midras-unrein“ fasst das Reinheitsurteil mit seiner Art zusammen."
+        },
+        {
+          "de": "Saß sie",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "auf einem Schiffe,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "so sind",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "(sogar)",
+          "he": [],
+          "displayAt": 14,
+          "note": "„Sogar“ hebt den äußersten Kontaktgegenstand hervor."
+        },
+        {
+          "de": "die Geräte",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "oben",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "am",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Mastbaum",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "midras-unrein.",
+          "he": [
+            18,
+            19
+          ],
+          "note": "„Midras-unrein“ fasst das Reinheitsurteil mit seiner Art zusammen."
+        },
+        {
+          "de": "Nimmt sie",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "mit",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Präposition bindet die Füllung an „angefüllten“."
+        },
+        {
+          "de": "Kleidern",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "angefüllten",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Trog",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "hoch,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "falls",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ihre Last",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "schwer",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ist.",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "Falls",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "leicht",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "sind sie",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Hat",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ein Samenflüssiger",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "einen Balken",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            35
+          ],
+          "note": "Die Berliner Ausgabe hat „Balken“. Die Kaufmann-Form כצוצרה lässt die genaue Bezeichnung des getroffenen Bauteils offen."
+        },
+        {
+          "de": "geschlagen,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ein Laib Brot",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "von Priesterhebe",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "fiel herab,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "so bleibt er",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Fortbestehen und Pronomen."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            39
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            17
+          ],
+          "reason": "שבספינה („der auf dem Schiff ist“) wird beim Mastbaum nicht eigens wiederholt."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "Die Wiederholung „ihre Last“ wird im Deutschen durch „sie“ ersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "4:2",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ed1c963f8368c5ba053e1c6d256a7edcb025396c7758a29aca3ab0c9868eca1c",
+      "germanMainTextSha256": "ce8ff1a0f31743aeed73f21a94322b91f96fd378c886cba43fe584449a6bd706"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hat er",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "den Balken",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "geschlagen,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "den Rahmen,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "die Dachrenne,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "das Brett,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "obwohl",
+          "he": [
+            9,
+            10,
+            11
+          ],
+          "note": "„Obwohl“ entspricht dem abgekürzten אף על פי."
+        },
+        {
+          "de": "es",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "(nur)",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Ausgabe hebt hervor, dass die Stricke zur Befestigung genügen."
+        },
+        {
+          "de": "mit Stricken",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "befestigt",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "auf",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "den Ofen,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "den Kasten",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "(der Mühle),",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Ausgabe benennt die Mühle ausdrücklich."
+        },
+        {
+          "de": "den Kegel,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "den Esel,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Handmühle,",
+          "he": [
+            23,
+            24
+          ],
+          "note": "„Handmühle“ fasst Mühle und Hand in einem Wort zusammen."
+        },
+        {
+          "de": "das Maß",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Oelmühle",
+          "he": [
+            27,
+            28
+          ],
+          "note": "„Oelmühle“ fasst Mühle und Oliven in einem Wort zusammen."
+        },
+        {
+          "de": "…",
+          "he": []
+        },
+        {
+          "de": "R.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "den Balken",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "der Bademeister,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "so ist er",
+          "he": [],
+          "displayAt": 36,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            36
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3,
+            7
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            5,
+            17,
+            19,
+            21,
+            25
+          ],
+          "reason": "Die deutschen Akkusative führen die Reihe ohne die jeweils wiederholte Konjunktion und Präposition ועל weiter."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "4:3",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "4c81883aa6da97adf1d5fb03144c494cd26a8524d42a349b9026bde1562cc110",
+      "germanMainTextSha256": "70ae9510eb0f30fae56e22d9ab8a2b434b5e3a0de32dc38b9e3d92c7fe19c846"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Hat er",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "die Tür",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "geschlagen,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "den Riegel,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "das Schloss,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "das Ruder,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "den Mühlenkorb,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "schwachen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Zweig",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "starken",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Baum,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ägyptische",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Leiter,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "mit einem Nagel",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "festgeschlagen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "auf",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "das Brückenbrett,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "den Balken",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "und auf",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "die Tür,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "mit Lehm",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "angemauert",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "sind,",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "die Kiste,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "den Kasten",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "den Schrank,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 46,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "Nechemja",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "und R.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "erklären",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "in diesen Fällen",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "für rein.",
+          "he": [
+            51
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5,
+            7,
+            9,
+            15,
+            22,
+            31
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            11,
+            12,
+            13,
+            14
+          ],
+          "reason": "Das eigene Glied „auf einen Baum, dessen Kraft gering ist“ fehlt vor dem schwachen Zweig."
+        },
+        {
+          "he": [
+            17
+          ],
+          "reason": "Die Stärke des Zweigs ist im deutschen Adjektiv zusammengefasst."
+        },
+        {
+          "he": [
+            19
+          ],
+          "reason": "Kaufmann reiht „und auf einen [starken] Baum“ an. Der deutsche Text bindet den Zweig an einen starken Baum."
+        },
+        {
+          "he": [
+            42
+          ],
+          "reason": "ועל („und auf“) wird bei „den Kasten“ nicht wiederholt."
+        },
+        {
+          "he": [
+            44
+          ],
+          "reason": "Die Präposition von ועל bleibt neben dem deutschen „und“ mitgedacht."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "4:4",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "97bc45179161f3742c27013e1d47b819c2f22725a54d79406b4c79c00eca7ada",
+      "germanMainTextSha256": "883dc159aec5e003be44a8cb046592352c3994ed431b1691d9ff89ee5e339c73"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Lag",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ein Samenflüssiger",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "fünf",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Bänken",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "fünf",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Säcken",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ihrer Länge nach,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Ihrer Breite nach,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Schlief er,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "so dass",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "er sich",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "vielleicht",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "auf ihnen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "umgewendet hat,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Lag",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "er",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sechs",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Stühlen:",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "seine",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "beiden",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Arme",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "zweien,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "seine",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "beiden",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Füße",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "zweien,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "sein Kopf",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "und sein Rumpf",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "einem,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "so ist",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "nur",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "seinem Rumpfe",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Stand er",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "Stühlen,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "sagt",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Simon:",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die Berliner Ausgabe setzt ein deutsches Pronomen zur Verdeutlichung des gemeinten Satzglieds."
+        },
+        {
+          "de": "von einander",
+          "he": [
+            53,
+            54
+          ],
+          "note": "Die beiden abgesetzten Objekte מזה ומזה ergeben in der deutschen Fassung eine gegenseitige Distanz."
+        },
+        {
+          "de": "entfernt",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "sind,",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 55,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            55
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "שהָיָה wird in dem deutschen Präteritum von „liegen“ mitgetragen."
+        },
+        {
+          "he": [
+            19
+          ],
+          "reason": "Bei Kaufmann steht חיה vor מוטל. Die Berliner Ausgabe schließt mit „Lag er“ an. Die Bedeutung der abweichenden Form ist offen."
+        },
+        {
+          "he": [
+            28,
+            32
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            38
+          ],
+          "reason": "Die einschränkende Negation אין … אלא wird in der Ausgabe mit „nur“ ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "4:5",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8afe271d05dd937ddd2c1b5bf11bfdd888246f7549bd9af5092c8a11c901e37e",
+      "germanMainTextSha256": "42b5ab29d364fd5c75c5d8e71c3f8196b33da66ac41159bd62adf4e4cb163abd"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Lagen",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Ausgabe ergänzt das Liegen der Tücher als Prädikat."
+        },
+        {
+          "de": "zehn",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Tücher",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "einander",
+          "he": [
+            2,
+            5
+          ],
+          "note": "„Einander“ fasst die beiden Demonstrative זו … זו zusammen."
+        },
+        {
+          "de": "(und der Samenflüssige)",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Ausgabe nennt den bisher vorausgesetzten Samenflüssigen als Subjekt des Sitzens."
+        },
+        {
+          "de": "saß",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "dem obersten,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "alle",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "War",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "der Samenflüssige",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Ausgabe verdeutlicht die erste der zwei Schalen."
+        },
+        {
+          "de": "Waagschale,",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„Waagschale“ fasst die Schale und die Waage zusammen."
+        },
+        {
+          "de": "Gegenstände, die als",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Ausgabe erläutert, dass Gegenstände als Lager oder Sitz dienen können."
+        },
+        {
+          "de": "Lager",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Sitz",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "gelten können,",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Ausgabe erläutert die Möglichkeit einer Verwendung als Sitz."
+        },
+        {
+          "de": "in der anderen,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "der Samenflüssige",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "hatte das Übergewicht,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "rein.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Hatten",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "das Übergewicht,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "War es",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "ein einziger",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Gegenstand,",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die Ausgabe nennt den Gegenstand ausdrücklich."
+        },
+        {
+          "de": "so ist er",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "unrein",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": ";",
+          "he": []
+        },
+        {
+          "de": "waren es",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "mehrere,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "dann",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "keiner",
+          "he": [
+            31,
+            32
+          ],
+          "note": "„Keiner“ verbindet die Negation אין mit dem Zahlwort אחד."
+        },
+        {
+          "de": "den größten Teil",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "(des Samenflüssigen)",
+          "he": [],
+          "displayAt": 35,
+          "note": "Der Klammerzusatz benennt den Träger des Gewichts, auf den das Possessivsuffix verweist."
+        },
+        {
+          "de": "trug.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4,
+            8
+          ],
+          "reason": "Die Wendung על גבי („auf der Oberseite von“) ist auf deutsches „auf“ verkürzt."
+        },
+        {
+          "he": [
+            15,
+            29
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        },
+        {
+          "he": [
+            34
+          ],
+          "reason": "Die Berliner Ausgabe hat kein eigenes Wort für das hebräische Objektzeichen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "4:6",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "61b29f17c261f19ca486d8ab418ab8766fce35e24d84d1e7094ef5a1eb426c92",
+      "germanMainTextSha256": "16a6dbf8e9536fac7133492cbc2d51f9e06e916851735d35dd92255e7c24640f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "War",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "der Samenflüssige",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "in",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Ausgabe verdeutlicht die erste der zwei Schalen."
+        },
+        {
+          "de": "Waagschale",
+          "he": [
+            1,
+            2,
+            3
+          ],
+          "note": "„Waagschale“ fasst die Schale und die auf zwei Indizes verteilte Waage zusammen."
+        },
+        {
+          "de": "und Speisen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "oder Getränke",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "in der",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "anderen,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Aber bei dem Toten",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "alles",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "rein,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ausgenommen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der Mensch.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Dies ist",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Ausgabe ergänzt die Einleitung des Nominalsatzes."
+        },
+        {
+          "de": "eine Erschwerung",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "bei dem Samenflüssigen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "gegenüber dem Toten.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "(Außerdem",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "gibt es",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "Erschwerung",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "beim Samenflüssigen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "gegenüber dem Toten),",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "dass der Samenflüssige",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "die (Unreinheit) von",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Ausgabe erläutert die von Lager und Sitz vermittelte Unreinheit."
+        },
+        {
+          "de": "Lager",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "und Sitz",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "unter sich",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "bewirkt,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "so dass sie",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Mensch",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Kleider",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "verunreinigen,",
+          "he": [
+            27,
+            29
+          ],
+          "note": "Die Ausgabe setzt für die beiden hebräischen Infinitive לטמא … ולטמא ein einziges „verunreinigen“."
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "auf",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "(die Unreinheit)",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die Ausgabe erklärt die Art der durch die Auflage vermittelten Unreinheit."
+        },
+        {
+          "de": "der Auflage,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "so dass sie",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Speisen",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "und Getränke",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "verunreinigen kann,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Unreinheiten,",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Ausgabe benennt den Bezugsgegenstand des Relativsatzes."
+        },
+        {
+          "de": "die",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "der Tote",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "veranlasst.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Beim Toten",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "findet",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Ausgabe formuliert den Nominalsatz mit „findet … statt“."
+        },
+        {
+          "de": "die Erschwerung",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "statt,",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Ausgabe formuliert den Nominalsatz mit „findet … statt“."
+        },
+        {
+          "de": "dass der Tote",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "Zeltunreinheit",
+          "he": [
+            45,
+            46
+          ],
+          "note": "„Zeltunreinheit“ fasst das Unreinmachen und die Unreinheit durch Überdachung zusammen."
+        },
+        {
+          "de": "und",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "siebentägige",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "Unreinheit",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "bewirkt,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "Unreinheit bewirkt,",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die digitale Ausgabe wiederholt „Unreinheit bewirkt“ vor dem Relativsatz; bei Kaufmann beginnt hier unmittelbar מה שאין."
+        },
+        {
+          "de": "Unreinheiten,",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die Ausgabe benennt den Bezugsgegenstand des Relativsatzes."
+        },
+        {
+          "de": "die",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "der Samenflüssige",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "bewirkt.",
+          "he": [
+            53
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            13
+          ],
+          "reason": "מן bei חוץ מן wird im einfachen deutschen „ausgenommen“ mit ausgedrückt."
+        },
+        {
+          "he": [
+            19
+          ],
+          "reason": "Das wiederholte שזב vor בזב hat im deutschen Haupttext keine eigene Entsprechung."
+        },
+        {
+          "he": [
+            43
+          ],
+          "reason": "Die Vergleichsangabe מבזב („gegenüber dem Samenflüssigen“) ist im Satz über die Erschwerung beim Toten ausgelassen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "hoffmann",
+    "ref": "4:7",
+    "fullUnit": true,
+    "scope": "Berliner Mischnajot abschnittsweise wortweise mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "251a33513aa62aed8429fff892ed0aa2d437e2273bb585e3c8b735cd7e591103",
+      "germanMainTextSha256": "85859e56281a740d68a891b76a108058ba132e0816af86f85670468a5ebc1019"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "be3da1658343781bb17c32d02abcb90791433636d73ff696fd987d68d1b3e383",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Saß",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "(der Samenflüssige)",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Ausgabe benennt das Subjekt des Sitzens mit „der Samenflüssige“."
+        },
+        {
+          "de": "auf",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "einem Sofa,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und vier",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Tücher",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "lagen",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Ausgabe ergänzt die Lage der Tücher als Prädikat."
+        },
+        {
+          "de": "unter",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "den",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "vier",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Füßen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "des Sofas,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "(das Sofa)",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Ausgabe löst das hebräische Pronomen durch „das Sofa“ auf."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "(Füßen)",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Ausgabe benennt die Füße erneut."
+        },
+        {
+          "de": "stehen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "kann,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "da",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Simon",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "für rein.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Ritt er",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "einem Tiere",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "und vier",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Tücher",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "lagen",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Ausgabe ergänzt die Lage der Tücher als Prädikat."
+        },
+        {
+          "de": "unter",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "den vier",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Füßen",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "des Tieres,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "so sind sie",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "rein,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "weil",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "(das Tier)",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "(Füßen)",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die Ausgabe benennt die Füße erneut."
+        },
+        {
+          "de": "stehen",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "kann.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "War",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ein",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Tuch",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "unter",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "den zwei",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Vorderfüßen",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "(oder)",
+          "he": [],
+          "displayAt": 45,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "den zwei",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "Hinterfüßen",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "(oder)",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "einem Vorder-",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die Berliner Ausgabe macht den Satzanschluss ausdrücklich."
+        },
+        {
+          "de": "einem Hinterfuß,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "so ist es",
+          "he": [],
+          "displayAt": 52,
+          "note": "Die deutsche Urteilsformel ergänzt Folgerung, Kopula und Pronomen."
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "Das Pferd",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "durch seine Hinterfüße,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "der Esel",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "durch seine Vorderfüße,",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "da der Stützpunkt",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "des Pferdes",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "seinen Hinterfüßen",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "und der Stützpunkt",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "des Esels",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "seinen Vorderfüßen",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "ruht.",
+          "he": [],
+          "displayAt": 68,
+          "note": "„Ruht“ ergänzt das Prädikat der beiden parallelen Ortsangaben."
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Saß",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "(der Samenflüssige)",
+          "he": [],
+          "displayAt": 69,
+          "note": "Die Ausgabe benennt das Subjekt des Sitzens mit „der Samenflüssige“."
+        },
+        {
+          "de": "auf",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "dem Balken",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "der Ölpresse,",
+          "he": [
+            72,
+            73
+          ],
+          "note": "Das deutsche Einzelwort „Ölpresse“ entspricht der Bezeichnung בית הבד."
+        },
+        {
+          "de": "so sind",
+          "he": [],
+          "displayAt": 76,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die Geräte",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "im Presskorb",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "unrein;",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "(saß er)",
+          "he": [],
+          "displayAt": 77,
+          "note": "Die Ausgabe wiederholt das Sitzen aus dem vorhergehenden Fall."
+        },
+        {
+          "de": "auf",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "der Presse",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "des Wäschers,",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "so sind",
+          "he": [],
+          "displayAt": 82,
+          "note": "Die Berliner Ausgabe ergänzt die Kopula des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "unter ihr",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "liegenden",
+          "he": [],
+          "displayAt": 81,
+          "note": "„Liegenden“ benennt die vorausgesetzte Lage ausdrücklich."
+        },
+        {
+          "de": "Geräte",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "Nechemja",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [],
+          "displayAt": 85,
+          "note": "Die Berliner Ausgabe setzt ein deutsches Pronomen zur Verdeutlichung des gemeinten Satzglieds."
+        },
+        {
+          "de": "für unrein.",
+          "he": [
+            85
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            0,
+            21
+          ],
+          "reason": "Das Hilfsverb היה zum Partizip wird durch das einfache deutsche Präteritum ausgedrückt."
+        },
+        {
+          "he": [
+            3,
+            24
+          ],
+          "reason": "Die Wendung על גבי („auf der Oberseite von“) ist auf deutsches „auf“ verkürzt."
+        },
+        {
+          "he": [
+            45,
+            48,
+            50
+          ],
+          "reason": "Die dreimal wiederholte Präposition תחת „unter“ fehlt bei den alternativen Angaben nach dem ersten deutschen „unter“."
+        },
+        {
+          "he": [
+            59
+          ],
+          "reason": "Der Anschluss mit ו־ wird im Deutschen durch die Satzfolge ausgedrückt."
+        }
+      ]
+    }
+  }
+]

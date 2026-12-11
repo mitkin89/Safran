@@ -15,6 +15,10 @@ module.exports=async function run({js,waitFor}){
   assert(await js("!!document.querySelector('#rOut .ilt[data-tr=Zunz].ildim') && !document.querySelector('#rOut .ilt[data-tr=Goldschmidt].ildim')"));
   await js("document.querySelector('#rOut .illc[data-tr=Goldschmidt]').dispatchEvent(new MouseEvent('mouseleave'));document.querySelector('#rOut .illc[data-tr=Goldschmidt]').click()");
   await waitFor("!document.querySelector('#rOut .ilt[data-tr=Goldschmidt]') && document.querySelector('#rOut .ilt[data-tr=Zunz]')",'Werk über Legende ausblenden');
+  await js("document.querySelector('#ilPop input[value=JPS1985]').click()");
+  await waitFor("document.querySelector('#rOut .ilt[data-tr=JPS1985] .ilx[data-ix=\"3\"]')", 'JPS unter Westminster laden');
+  const english = await js("[...document.querySelectorAll('#rOut .row[data-l]')][0].querySelector('.ilt[lang=en] .ilx[data-ix=\"3\"]')?.textContent");
+  assert.equal(english, 'God');
   await js("document.querySelector('#ilPop button[data-a=none]').click()");
   await waitFor("!document.querySelector('#rOut .ilt') && !document.querySelector('#ilBtn').classList.contains('on')",'Interlinear-Zeilen ausschalten');
   assert(await js("!!document.querySelector('#rOut .cell[data-k=de] .ilx')"),'Wortzuordnung bleibt auch ohne Interlinear-Zeile anklickbar');

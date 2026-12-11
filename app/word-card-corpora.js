@@ -20,7 +20,8 @@ function create(D,{GM,Forms,Morph}){
     for(let i=0;i<packed.length;i+=2){
      const loc=packed[i],token=packed[i+1],[work,path,label]=D.places[loc];
      const [title,version,rel,corpus]=D.works[work];
-     const hit={id:'x'+loc+':'+token,title,version,rel,corpus,path,label,n:1,targetForms:[form],field:D.field?.[loc]};
+     const hit={id:'x'+loc+':'+token,loc,title,version,rel,corpus,path,label,n:1,targetForms:[form],field:D.field?.[loc]};
+     if(corpus==='Tosefta')hit.token=token;
      if(corpus==='Mishnah'){
       const translations=D.mishnah?.translations[loc];
       hit.token=token;
@@ -78,13 +79,16 @@ function create(D,{GM,Forms,Morph}){
   if(/^[A-ZÄÖÜ]/.test(last)&&content.length===1)return 'N:'+last+'\u0001V:'+verbStem(last);   // groß: Substantiv oder Satzanfang
   return 'V:'+verbStem(last);};
  const bundleLabel=(variants)=>{const words=new Map();for(const[v,c]of variants){const ws=v.split(/\s+/).filter(w=>w&&!BUNDLE_SKIP.has(w.toLowerCase())&&w!=='…');const w=ws[ws.length-1];if(w)words.set(w,(words.get(w)||0)+c);}
-  const all=[...words].sort((a,b)=>b[1]-a[1]);if(!all.length)return '';const inf=all.find(([w])=>/en$/.test(w)&&!/^ge/.test(w.toLowerCase())&&w===w.toLowerCase());
+  const all=[...words].sort((a,b)=>b[1]-a[1]||a[0].length-b[0].length);if(!all.length)return '';const inf=all.find(([w])=>/en$/.test(w)&&!/^ge/.test(w.toLowerCase())&&w===w.toLowerCase());
   return (inf&&inf[1]*2>=all[0][1]?inf:all[0])[0];};  // Infinitiv, wenn er mindestens halb so oft vorkommt wie die häufigste Form
  function mishnahRenderings(hits,edition,bundle=false){
   const groups=new Map();
   // Großgeschriebenes Wort am Satzanfang („Sagt“) zum Verb stellen, wenn dieselbe Form klein als Verb vorkommt
-  const verbs=new Set();if(bundle)for(const hit of hits)for(const i of edition==='pair'?[0,1]:[edition]){const part=D.mishnah.text[hit.renderings?.[i]];if(part){const k=bundleKey(core(renderingLabel(part,i)));if(k.startsWith('V:'))verbs.add(k);}}
-  const resolveKey=k=>{const[n,v]=k.split('\u0001');return v&&verbs.has(v)?v:n;};
+  // Genitiv eines Namens („Josephs“, „Josef’s“) zur Grundform stellen, wenn diese belegt ist
+  // (auch in Wortgruppen wie „Vater Abrahams“ und bei Goldschmidts Großschrift, die klein gezählt wird)
+  const verbs=new Set(),keys=[];if(bundle)for(const hit of hits)for(const i of edition==='pair'?[0,1]:[edition]){const part=D.mishnah.text[hit.renderings?.[i]];if(part){const k=bundleKey(core(renderingLabel(part,i)));keys.push(k);if(k.startsWith('V:'))verbs.add(k);}}
+  const plain=k=>{const[n,v]=k.split('\u0001');return v&&verbs.has(v)?v:n;},seen=new Map(keys.map(k=>[plain(k).slice(2).toLowerCase(),plain(k)]));
+  const resolveKey=k=>{const r=plain(k),m=/^[NV]:(.+?)(?:['’]s|s|['’])$/i.exec(r),base=m&&m[1].toLowerCase();return base&&base.length>2&&seen.has(base)?seen.get(base):r;};
   for(const hit of hits){
    const eds=edition==='pair'?[0,1]:[edition],parts=eds.map(i=>D.mishnah.text[hit.renderings?.[i]]);
    if(parts.some(part=>!part))continue;
@@ -101,6 +105,21 @@ function create(D,{GM,Forms,Morph}){
   return [...groups.values()].map(g=>[label(g),g.hits,top(g.variants)]).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'de'));
  }
  const mishnahWording=(hit,edition)=>D.mishnah.text[hit.renderings?.[edition]]||'';
+ // Kontext eines Mischna-Belegs: die Handschriftformen ±W Wörter um das Wort und die Wiedergaben dieser Wörter
+ // (in der Reihenfolge des hebräischen Satzes, gleiche Wiedergaben hintereinander nur einmal). Der Index Ort → Formen
+ // wird beim ersten Aufruf einmal aus dem Lemma-Verzeichnis aufgebaut.
+ let mishnahForms=null;const CONTEXT=new Set(['Mishnah','Tosefta']);
+ function mishnahContext(hit,edition,W=4){
+  if(hit?.loc==null||hit.token==null)return null;
+  if(!mishnahForms){mishnahForms=new Map();
+   for(const rows of Object.values(D.hebrew))for(const [form,,packed] of rows)for(let i=0;i<packed.length;i+=2){const loc=packed[i];if(!CONTEXT.has(D.works[D.places[loc][0]][3]))continue;
+    let a=mishnahForms.get(loc);if(!a)mishnahForms.set(loc,a=[]);a[packed[i+1]]=form;}
+   for(const [loc,gaps] of Object.entries(D.gaps||{})){let a=mishnahForms.get(+loc);if(!a)mishnahForms.set(+loc,a=[]);for(let i=0;i<gaps.length;i+=2)if(!a[gaps[i]])a[gaps[i]]=gaps[i+1];}}
+  const forms=mishnahForms.get(hit.loc)||[],tr=D.mishnah?.translations[hit.loc]||[],n=Math.max(forms.length,tr.length/2),a=Math.max(0,hit.token-W),b=Math.min(n,hit.token+W+1);
+  const he=[];for(let t=a;t<b;t++)if(forms[t])he.push({t:forms[t],on:t===hit.token});
+  const de=[];let last=-1;for(let t=a;t<b;t++){const k=tr[t*2+edition];if(!k||k===last)continue;const x=D.mishnah.text[k];last=k;if(x)de.push({t:edition===1?recase(x):x,on:t===hit.token});}
+  return {he,de,before:a>0,after:b<n};
+ }
  // Resolve the clicked German rendering across the selected edition. Only the reviewed
  // single-token projection is indexed. Alternative analyses can share a manuscript token.
  const reverseKeys=[[],[]];
@@ -152,7 +171,7 @@ function create(D,{GM,Forms,Morph}){
   return GM.modelFromForms(head,forms,t,items=>count(items));
  }
  function suggest(q,greek,live){const key=fold(q);if(!key)return [];const heads=Object.keys(greek?D.greek:D.hebrew).filter(s=>live?fold(s).startsWith(key):fold(s)===key);const seen=new Set();return heads.filter(s=>{const k=greek?s:fold(s);if(seen.has(k))return false;seen.add(k);return true;}).slice(0,60).map(label=>({key:'corpus:'+label,id:label,label,kind:'corpus',greek,count:count(extra(label,greek)),language:greek?'Griechisch':'Hebräisch',source:[...new Set(extra(label,greek).map(r=>r.corpus==='Samaritan'?'Samaritanus':r.corpus==='Mishnah'?'Mischna':r.corpus))].join(' / ')}));}
- return {features,extra,base,unique,count,filter,facets,greekModel,suggest,coverage:D.coverage,mishnahBooks:D.mishnah?.books,mishnahRootRows,mishnahRenderings,mishnahWording,mishnahReverse,wordClass};
+ return {features,extra,base,unique,count,filter,facets,greekModel,suggest,coverage:D.coverage,mishnahBooks:D.mishnah?.books,mishnahRootRows,mishnahRenderings,mishnahWording,mishnahContext,mishnahReverse,wordClass};
 }
 const api={create,fold};if(typeof module==='object'&&module.exports)module.exports=api;else global.WordCardCorpora=api;
 })(typeof window==='object'?window:globalThis);

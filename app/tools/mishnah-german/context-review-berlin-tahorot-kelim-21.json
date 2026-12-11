@@ -1,0 +1,1000 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "21:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "178ff595af5890937266d9871452efa180c54b50b97b4c19ca66976c305bc1f6",
+      "germanMainTextSha256": "47beb6d7b387690f390bdb0027a128bc41a9be47533230da1d7cd926963643ce"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "den",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "obern",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Weberbaum,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "den",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "untern",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Weberbaum,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "die Schäfte,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "den Kamm,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "den",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "über",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„über“ fasst die Kaufmann-Wörter על גבי in einer deutschen Bezeichnung zusammen."
+        },
+        {
+          "de": "Purpur",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "gezogenen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Faden,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "oder ein Fadenende,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "das man nicht",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "(in das Gewebe)",
+          "he": [],
+          "displayAt": 15,
+          "note": "„(in das Gewebe)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "bringen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "will,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Wer",
+          "he": [],
+          "displayAt": 17,
+          "note": "„Wer“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Ausgabe ergänzt „aber“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "den",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "eingeschlagenen",
+          "he": [],
+          "candidateHe": [
+            18
+          ],
+          "status": "uncertain",
+          "note": "Die deutsche Bezeichnung des eingeschlagenen Fadens deutet die technische Verbindung נפש המסכת; das Attribut „eingeschlagenen“ hat für sich allein keine sichere wörtliche Entsprechung."
+        },
+        {
+          "de": "Faden,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "stehende",
+          "he": [],
+          "candidateHe": [
+            20
+          ],
+          "status": "uncertain",
+          "note": "Die Ausgabe beschreibt die Kette als „stehend“; bei Kaufmann lautet die entsprechende Bestimmung העומר, nicht העומד."
+        },
+        {
+          "de": "Kette,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "den",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "über",
+          "he": [
+            23,
+            24
+          ],
+          "note": "„über“ fasst die Kaufmann-Wörter על גבי in einer deutschen Bezeichnung zusammen."
+        },
+        {
+          "de": "Purpur",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "gezogenen",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Doppelfaden,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "oder ein Fadenende,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "das man",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "(in das Gewebe)",
+          "he": [],
+          "displayAt": 29,
+          "note": "„(in das Gewebe)“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "bringen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "will,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [],
+          "displayAt": 17,
+          "note": "„berührt,“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "ist unrein.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Wer",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "die Wolle",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "an",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "dem Spinnrocken,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Ausgabe ergänzt „oder“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "an der Spule",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Wer",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "den Kreisel",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "solange",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "er ihn",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "vom Faden",
+          "he": [],
+          "displayAt": 41,
+          "note": "„vom Faden“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "entblösst hat,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ist unrein;",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "wenn aber,",
+          "he": [],
+          "displayAt": 43,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "nachdem er ihn",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "entblösst hat,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 44,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er rein.",
+          "he": [
+            44
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "21:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "42510705b9de90d04aa0226a5d14c2e2e972a72c3d2562bc86a92177ed458e0e",
+      "germanMainTextSha256": "38fd9fb7dffde44e7f75ed17645af60aaf77f8211944e2a84a5387fd1dd1b9a1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "den Jochbalken,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "die Querstange,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "den Halsring,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "oder den Strick,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "selbst",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "während",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "der Arbeit,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Wer",
+          "he": [],
+          "displayAt": 9,
+          "note": "„Wer“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "die Sterze,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "den Pflugbaum",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "oder die Deichsel",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [],
+          "displayAt": 9,
+          "note": "„berührt,“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "ist unrein.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Wer",
+          "he": [],
+          "displayAt": 13,
+          "note": "„Wer“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "den",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "metallennen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Ring,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "die Streichbretter",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "oder die Pflugschar-Flügel",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [],
+          "displayAt": 13,
+          "note": "„berührt,“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "ist unrein.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "den",
+          "he": [],
+          "displayAt": 21,
+          "note": "„den“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "die Streichbretter",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Berührenden",
+          "he": [],
+          "displayAt": 21,
+          "note": "„Berührenden“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "für rein,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "denn sie",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "dienen",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [
+            22,
+            24
+          ],
+          "note": "„nur“ fasst die Kaufmann-Wörter שאינן אלא in einer deutschen Bezeichnung zusammen."
+        },
+        {
+          "de": "die Erde",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "zu vermehren.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            26
+          ],
+          "reason": "Die Objektpartikel vor „die Erde“ wird nicht eigens übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "21:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b101d47950570ae50c712bed3afd53a3fb1fd8ef100b55888c699b5d3a145ac7",
+      "germanMainTextSha256": "ce98def4e57fe5f4478c2e4603675d53b8f1b67ce43628583c19b5d55f99be08"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wer",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "den",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "einen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "oder andern",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Griff",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "der Säge",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ist unrein.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Wer",
+          "he": [],
+          "displayAt": 6,
+          "note": "„Wer“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "die Schnur",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "oder das Seil,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "das Querholz",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "oder die Spannhölzer,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "die Presse",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "des Zimmermanns,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "oder den Bogen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "des Bohrers",
+          "he": [],
+          "displayAt": 12,
+          "note": "„des Bohrers“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "berührt,",
+          "he": [],
+          "displayAt": 6,
+          "note": "„berührt,“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Auch",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "wer",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "den Rahmen",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "grossen",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Säge",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Wer",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "die Sehne",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "oder den Bogen,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "selbst wenn",
+          "he": [
+            27,
+            28,
+            29
+          ],
+          "note": "„selbst wenn“ fasst die Kaufmann-Wörter אף על פי in einer deutschen Bezeichnung zusammen."
+        },
+        {
+          "de": "er gespannt ist,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Eine",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Maulwurfsfalle",
+          "he": [
+            32,
+            33
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile מצודות האישות."
+        },
+        {
+          "de": "ist rein..",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "So lange",
+          "he": [
+            38,
+            39
+          ],
+          "note": "„So lange“ fasst die Kaufmann-Wörter כל זמן in einer deutschen Bezeichnung zusammen."
+        },
+        {
+          "de": "sie",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ausgespannt ist,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "gelten",
+          "he": [],
+          "displayAt": 42,
+          "note": "„gelten“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die Teile",
+          "he": [],
+          "displayAt": 42,
+          "note": "„die Teile“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Ausgabe ergänzt „als“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "verbunden.",
+          "he": [
+            42
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

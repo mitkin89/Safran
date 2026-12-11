@@ -80,6 +80,13 @@ test('Kaufmann word card counts each German edition at the same manuscript word'
  const rows=model.filter(model.extra('ארבע',false),'Mishnah',{}),hits=model.unique(rows);
  const four=hits.find(h=>h.title==='Mishnah Berakhot'&&h.path[0]===3&&h.label==='1'&&h.token===8);
  assert.equal(hits.length,368);
+ const kelim=hits.find(h=>h.title==='Mishnah Kelim'&&h.path[0]===4&&h.label==='7'&&h.token===28);
+ assert.equal(model.mishnahWording(kelim,1),'VIER');
+ assert(model.mishnahReverse(1,'vier').groups.some(g=>g.positions.has(kelim.id)));
+ assert.equal(model.mishnahWording(kelim,0),'','the unresolved negation at this word excludes it from Berlin rendering counts');
+ const berlin=hits.find(h=>h.title==='Mishnah Kelim'&&h.path[0]===6&&h.label==='4'&&h.token===35);
+ assert.equal(model.mishnahWording(berlin,0),'vier');
+ assert(model.mishnahReverse(0,'vier').groups.some(g=>g.positions.has(berlin.id)));
  assert.equal(model.mishnahRenderings([four],0)[0][0],'vier');
  assert.equal(model.mishnahRenderings([four],1)[0][0],'vier'); // Goldschmidt's capitals in normal case
  assert.equal(model.mishnahRenderings([four],'pair')[0][0],'vier ⇄ vier');
@@ -103,7 +110,7 @@ test('reverse lookup follows the reviewed edition through to the individual Kauf
   const reverse=model.mishnahReverse(edition,group[0]);
   const same=reverse.groups.find(g=>g.lemma==='זיד|V');
   assert.deepEqual(same.positions,new Set(group[1].map(h=>h.id)));
-  assert.equal(reverse.total,edition===1?29:11);
+  assert.equal(reverse.total,edition===1?31:11);
   assert(reverse.groups.some(g=>g.head==='זוד'));
  }
  const section=hits.filter(h=>h.title==='Mishnah Terumot'&&h.path[0]===1&&h.label==='3').sort((a,b)=>a.token-b.token);
@@ -128,4 +135,22 @@ test('Mischna-Wiedergaben lassen sich nach deutschem Grundwort bündeln',()=>{
  const linked=bundled.flatMap(([,g])=>g);assert.equal(new Set(linked.map(h=>h.id)).size,linked.length,'jeder Beleg nur einmal');
  assert.equal(linked.length,single.flatMap(([,g])=>g).length,'Bündeln verliert keine Belege');
  assert(model.mishnahRenderings(hits,'pair',true).every(([t])=>t.split(' ⇄ ').every(Boolean)),'beide Seiten benannt');
+});
+
+test('Vienna Tosefta words carry Maʾagarim lemmas at their halakha and open the shipped edition',()=>{
+ const D=c.window.WORD_CARD_CORPORA,shipped=require('../bundled/manifest.json').items;
+ const works=D.works.filter(w=>w[3]==='Tosefta');
+ assert.equal(works.length,61);assert.equal(D.coverage.tosefta.books,61);
+ assert(works.every(([title,version,rel])=>shipped.some(e=>!e.hidden&&e.title===title&&e.rel===rel&&e.versionTitle===version)));
+ const rows=model.extra('קרא',false).filter(r=>r.corpus==='Tosefta');
+ const first=rows.flatMap(r=>r.hits.map(h=>({...h,form:r.form,f:r.features}))).find(h=>h.title==='Tosefta Berakhot (Lieberman)'&&h.path[0]===0&&h.label==='1'&&h.id.endsWith(':1'));
+ assert.equal(first.form,'קורין');assert.deepEqual(JSON.parse(JSON.stringify(first.f)),{lemma:['קרא'],pos:['Verb'],stem:['Qal'],tense:['Partizip aktiv']});
+});
+
+test('context lines include words without a lemma and work for the Tosefta',()=>{
+ const rows=model.extra('ארץ',false);
+ const m=model.unique(model.filter(rows,'Mishnah',{})).find(h=>h.title==='Mishnah Berakhot'&&h.path[0]===0&&h.label==='5'&&h.token===30);
+ assert(model.mishnahContext(m,0).he.some(x=>x.t==="מצרִ'"));
+ const t=model.unique(model.filter(rows,'Tosefta',{})).find(h=>h.title==='Tosefta Berakhot (Lieberman)'&&h.path[0]===2&&h.label==='15'&&h.token===2);
+ assert.equal(model.mishnahContext(t,0).he.map(x=>x.t).join(' '),'העומדים בחוצה לארץ מכוונין את לבם כנגד');
 });

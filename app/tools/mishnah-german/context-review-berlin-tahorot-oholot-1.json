@@ -1,0 +1,2664 @@
+[
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e655239f0da74aedcef4c3840081efbf26e189e6b50253ef42596a85a3559c15",
+      "germanMainTextSha256": "b2e71c97f79478c998abaa83ff44fd0ecb4139f3a68152ee6b628894d9bc7e42"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Manchmal",
+          "he": [],
+          "displayAt": 0,
+          "note": "„Manchmal“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שנים."
+        },
+        {
+          "de": "werden",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Dinge",
+          "he": [],
+          "displayAt": 0,
+          "note": "„Dinge“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שנים."
+        },
+        {
+          "de": "durch einen Toten",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "eines",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "siebentägig-unrein,",
+          "he": [
+            4,
+            5,
+            6
+          ],
+          "note": "Das deutsche Kompositum für die Dauer der Unreinheit fasst טמא טומאת שבעה zusammen."
+        },
+        {
+          "de": "und eines",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "abend-unrein.",
+          "he": [
+            8,
+            9,
+            10
+          ],
+          "note": "Das deutsche Kompositum für die Dauer der Unreinheit fasst טמא טומאת ערב zusammen."
+        },
+        {
+          "de": "Manchmal",
+          "he": [],
+          "displayAt": 11,
+          "note": "„Manchmal“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שלשה."
+        },
+        {
+          "de": "werden",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Dinge",
+          "he": [],
+          "displayAt": 11,
+          "note": "„Dinge“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שלשה."
+        },
+        {
+          "de": "durch einen Toten",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "siebentägig-unrein",
+          "he": [
+            15,
+            16,
+            17
+          ],
+          "note": "Das deutsche Kompositum für die Dauer der Unreinheit fasst טמאים טמאת שבעה zusammen."
+        },
+        {
+          "de": "und eines",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "abend-unrein.",
+          "he": [
+            19,
+            20,
+            21
+          ],
+          "note": "Das deutsche Kompositum für die Dauer der Unreinheit fasst טמא טומאת ערב zusammen."
+        },
+        {
+          "de": "Manchmal endlich",
+          "he": [],
+          "displayAt": 22,
+          "note": "„Manchmal endlich“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ארבעה."
+        },
+        {
+          "de": "werden",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "vier",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Dinge",
+          "he": [],
+          "displayAt": 22,
+          "note": "„Dinge“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ארבעה."
+        },
+        {
+          "de": "durch einen Toten",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "siebentägig-unrein",
+          "he": [
+            26,
+            27,
+            28
+          ],
+          "note": "Das deutsche Kompositum für die Dauer der Unreinheit fasst טמאים טומאת שבעה zusammen."
+        },
+        {
+          "de": "und einer",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "abend-unrein.",
+          "he": [
+            30,
+            31,
+            32
+          ],
+          "note": "Das deutsche Kompositum für die Dauer der Unreinheit fasst טמא טמאת ערב zusammen."
+        },
+        {
+          "de": "Wieso",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "(werden)",
+          "he": [],
+          "displayAt": 34,
+          "note": "„(werden)“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שנים."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "(durch einen Toten unrein)?",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die eingeklammerte Erklärung wiederholt das Prädikat der vorausgehenden Aufzählung."
+        },
+        {
+          "de": "Ein Mensch,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "einen Toten",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "siebentägig-unrein",
+          "he": [
+            38,
+            39,
+            40
+          ],
+          "note": "Das deutsche Kompositum für die Dauer der Unreinheit fasst טמא טמאת שבעה zusammen."
+        },
+        {
+          "de": "und der Mensch,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "diesen",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "abend-unrein.",
+          "he": [
+            44,
+            45,
+            46
+          ],
+          "note": "Das deutsche Kompositum für die Dauer der Unreinheit fasst טמא טמאת ערב zusammen."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "af32f7f348334ddfc069e9f71379a900d5222098d06ac5033b5444fc894b0f09",
+      "germanMainTextSha256": "e0f6a8160b06a7eb074b427cc98b737c3603695da7d1b118257f43f9b243bc9b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wieso",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "drei?",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Geräte,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "einen Toten",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "berühren,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und die Geräte,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "welche",
+          "he": [],
+          "displayAt": 6,
+          "note": "„welche“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בכלים."
+        },
+        {
+          "de": "diese Geräte",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "berühren,",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die vorher genannte Berührung ist im zweiten Glied bei Kaufmann elliptisch."
+        },
+        {
+          "de": "werden",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "siebentägigunrein;",
+          "he": [
+            7,
+            8,
+            9
+          ],
+          "note": "Das deutsche Kompositum für die Dauer der Unreinheit fasst טמאין טמאת שבעה zusammen."
+        },
+        {
+          "de": "das dritte",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "aber,",
+          "he": [],
+          "displayAt": 10,
+          "note": "„aber,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei השלישי."
+        },
+        {
+          "de": "es sei",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Mensch",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Geräte,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "abend-unrein.",
+          "he": [
+            15,
+            16,
+            17
+          ],
+          "note": "Das deutsche Kompositum für die Dauer der Unreinheit fasst טמא טמאת ערב zusammen."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "7f4b312756a20507431e6a87423f30479027ebd1e8c50f3a9bbc71158c3f81f0",
+      "germanMainTextSha256": "c4b3248a00f3be3a6312a53420b43460095d0dc75f7b7f69caaa67dc21b8dcf5"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wieso",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "vier?",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "Geräte,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "einen Toten",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "berühren,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "and ein Mensch,",
+          "he": [
+            5
+          ],
+          "note": "Im deutschen Haupttext steht „and“ für den Anschluss ו־."
+        },
+        {
+          "de": "der",
+          "he": [],
+          "displayAt": 6,
+          "note": "„der“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בכלים."
+        },
+        {
+          "de": "diese Geräte",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [],
+          "displayAt": 6,
+          "note": "„berührt,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בכלים."
+        },
+        {
+          "de": "und die Geräte,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die",
+          "he": [],
+          "displayAt": 8,
+          "note": "„die“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei באדם."
+        },
+        {
+          "de": "diesen Menschen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "berühren,",
+          "he": [],
+          "displayAt": 8,
+          "note": "„berühren,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei באדם."
+        },
+        {
+          "de": "werden",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "siebentägig-unrein;",
+          "he": [
+            9,
+            10,
+            11
+          ],
+          "note": "Das deutsche Kompositum für die Dauer der Unreinheit fasst טמאין טומאת שבעה zusammen."
+        },
+        {
+          "de": "das vierte",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "aber,",
+          "he": [],
+          "displayAt": 12,
+          "note": "„aber,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei הרביעי."
+        },
+        {
+          "de": "es sei",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Mensch",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Geräte,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "abend-unrein.",
+          "he": [
+            17,
+            18,
+            19
+          ],
+          "note": "Das deutsche Kompositum für die Dauer der Unreinheit fasst טמא טמאת ערב zusammen."
+        },
+        {
+          "de": "Es sagt",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Akiba:",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Ich",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "weiss",
+          "he": [
+            23
+          ],
+          "note": "Freier Ausdruck von יש לי „ich habe“ als „ich weiss“."
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 25,
+          "note": "„noch“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei חמשי."
+        },
+        {
+          "de": "ein fünftes,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "nämlich: Wenn",
+          "he": [],
+          "displayAt": 26,
+          "note": "„nämlich: Wenn“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שפוד."
+        },
+        {
+          "de": "ein Zeltpflock",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "im Zelte",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "eingesteckt ist,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 29,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei האהל."
+        },
+        {
+          "de": "werden",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Zelt",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "und Pflock",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "und ein Mensch,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "den Pflock",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "und die Geräte,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "die",
+          "he": [],
+          "displayAt": 35,
+          "note": "„die“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei באדם."
+        },
+        {
+          "de": "diesen Menschen",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "berühren,",
+          "he": [],
+          "displayAt": 35,
+          "note": "„berühren,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei באדם."
+        },
+        {
+          "de": "siebentägigunrein;",
+          "he": [
+            36,
+            37,
+            38
+          ],
+          "note": "Das deutsche Kompositum für die Dauer der Unreinheit fasst טמאין טמאת שבעה zusammen."
+        },
+        {
+          "de": "das fünfte",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "aber,",
+          "he": [],
+          "displayAt": 39,
+          "note": "„aber,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei החמישי."
+        },
+        {
+          "de": "es sei",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Mensch",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Geräte,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "abendunrein.",
+          "he": [
+            44,
+            45,
+            46
+          ],
+          "note": "Das deutsche Kompositum für die Dauer der Unreinheit fasst טמא טמאת ערב zusammen."
+        },
+        {
+          "de": "Da",
+          "he": [],
+          "displayAt": 47,
+          "note": "„Da“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei אמרו."
+        },
+        {
+          "de": "sagte man",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "zu ihm:",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Das Zelt",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "mitgerechnet.",
+          "he": [
+            51
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8a4cf9c40b642538e8d05d656c3314475f5a8e24ebd8f78d1058a4153894d19f",
+      "germanMainTextSha256": "96069c25048f6748b26e7cc4e0bcd92b4caf7bbb053f426638568f699b885d3e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Mensch",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und Geräte",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "durch einen Toten",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "In einer Beziehung",
+          "he": [],
+          "displayAt": 4,
+          "note": "„In einer Beziehung“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei חומר."
+        },
+        {
+          "de": "wird",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "beim Menschen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "mehr erschwert",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "als bei Geräten,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "in anderer Beziehung",
+          "he": [],
+          "displayAt": 7,
+          "note": "„in anderer Beziehung“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ובכלים."
+        },
+        {
+          "de": "wird",
+          "he": [],
+          "displayAt": 7,
+          "note": "„wird“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ובכלים."
+        },
+        {
+          "de": "bei Geräten",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "mehr erschwert",
+          "he": [],
+          "displayAt": 7,
+          "note": "Das deutsche Gegenstück wiederholt das Prädikat חומר des ersten Vergleichs."
+        },
+        {
+          "de": "als beim Menschen.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Letzteres insofern,",
+          "he": [],
+          "displayAt": 9,
+          "note": "„Letzteres insofern,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שהכלים."
+        },
+        {
+          "de": "als bei Geräten",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "(die einen Toten berühren)",
+          "he": [],
+          "displayAt": 9,
+          "note": "„(die einen Toten berühren)“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שהכלים."
+        },
+        {
+          "de": "drei",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Dinge (unrein werden können ),",
+          "he": [],
+          "displayAt": 10,
+          "note": "„Dinge (unrein werden können ),“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שלשה."
+        },
+        {
+          "de": "beim Menschen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 12,
+          "note": "„nur“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שנים."
+        },
+        {
+          "de": "zwei.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "In der Beziehung",
+          "he": [],
+          "displayAt": 13,
+          "note": "„In der Beziehung“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei חומר."
+        },
+        {
+          "de": "wird",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "wieder",
+          "he": [],
+          "displayAt": 13,
+          "note": "„wieder“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei חומר."
+        },
+        {
+          "de": "beim Menschen",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "mehr erschwert,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "dass,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            15,
+            16
+          ],
+          "note": "„wenn“ gibt die zeitliche Fügung כל זמן wieder."
+        },
+        {
+          "de": "ein Mensch",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "in der Mitte",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "es",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "vier",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Dinge",
+          "he": [],
+          "displayAt": 20,
+          "note": "„Dinge“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ארבעה."
+        },
+        {
+          "de": "sind",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "(die unrein werden können );",
+          "he": [],
+          "displayAt": 20,
+          "note": "„(die unrein werden können );“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ארבעה."
+        },
+        {
+          "de": "wenn",
+          "he": [],
+          "displayAt": 21,
+          "note": "„wenn“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei אינו."
+        },
+        {
+          "de": "er",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 21,
+          "note": "„aber“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei אינו."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "in der Mitte",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sind es",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 24,
+          "note": "„nur“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שלשה."
+        },
+        {
+          "de": "drei.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e6f99b141bdad3314d0aa23cab3143cb8943fadb7feb19b3642372c8b86fe85b",
+      "germanMainTextSha256": "76149b24215f1a3cadbf6e44865e7a7bc4004455bd58a59110540c4e98a79302"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Mensch",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und Kleider",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "werden",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "durch einen Flüssigen",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "unrein.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "In einer Beziehung",
+          "he": [],
+          "displayAt": 4,
+          "note": "„In einer Beziehung“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei חומר."
+        },
+        {
+          "de": "wird",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "beim Menschen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "mehr erschwert",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "als bei Kleidern,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "in anderer Beziehung",
+          "he": [],
+          "displayAt": 7,
+          "note": "„in anderer Beziehung“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei וב."
+        },
+        {
+          "de": "wird",
+          "he": [],
+          "displayAt": 7,
+          "note": "„wird“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei וב."
+        },
+        {
+          "de": "bei",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Kleidern",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "mehr erschwert",
+          "he": [],
+          "displayAt": 8,
+          "note": "Das deutsche Gegenstück nimmt חומר des ersten Vergleichs wieder auf."
+        },
+        {
+          "de": "als bei Menschen.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Ersteres insofern,",
+          "he": [],
+          "displayAt": 10,
+          "note": "„Ersteres insofern,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שהאדם."
+        },
+        {
+          "de": "als ein Mensch,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "den Flüssigen",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "berührt,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "seine",
+          "he": [],
+          "displayAt": 14,
+          "note": "„seine“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בגדים."
+        },
+        {
+          "de": "Kleider",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "verunreinigt;",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "die Kleider",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "aber,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "einen Flüssigen",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "berühren,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "können",
+          "he": [],
+          "displayAt": 19,
+          "note": "„können“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei מטמין."
+        },
+        {
+          "de": "andere",
+          "he": [],
+          "displayAt": 20,
+          "note": "„andere“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei בגדים."
+        },
+        {
+          "de": "Kleider",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "verunreinigen.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Bei Kleidern",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "wird",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "wieder in der Beziehung",
+          "he": [],
+          "displayAt": 21,
+          "note": "„wieder in der Beziehung“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei חומר."
+        },
+        {
+          "de": "mehr erschwert,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "den Flüssigen",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "tragenden",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Kleider",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "einen Menschen",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "können;",
+          "he": [],
+          "displayAt": 27,
+          "note": "„können;“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei מטמין."
+        },
+        {
+          "de": "aber",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "den Flüssigen",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "tragende",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Mensch",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [],
+          "displayAt": 34,
+          "note": "„kann“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei מטמא."
+        },
+        {
+          "de": "keinen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "andern",
+          "he": [],
+          "displayAt": 35,
+          "note": "„andern“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei אדם."
+        },
+        {
+          "de": "Menschen",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "verunreinigen.",
+          "he": [
+            34
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            25,
+            32
+          ],
+          "reason": "Der Akkusativmarker vor הזב wird durch den deutschen Kasus ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "1:6",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ea4564755ff90f4a0dcdc89d2ed82ae840fb8180cb12d9ce390d2c397b75e1ca",
+      "germanMainTextSha256": "2db03f50f2786e1f48f58ae60affb9c6227721332c53f5bef79c9e2dd944a7f0"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Mensch",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "eher, als bis",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ihm die Seele",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ausgeht;",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "selbst",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "einer, dessen Sehnen zerschnitten sind,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "selbst",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "der Agonisierende",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "(verunreinigt nicht).",
+          "he": [],
+          "displayAt": 9,
+          "note": "„(verunreinigt nicht).“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei גוסס."
+        },
+        {
+          "de": "Ein solcher",
+          "he": [],
+          "displayAt": 10,
+          "note": "„Ein solcher“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei וזוקק."
+        },
+        {
+          "de": "verpflichtet",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "zur Leviratsehe",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und befreit",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der Leviratsehe.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Er",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "kann",
+          "he": [],
+          "displayAt": 15,
+          "note": "„kann“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ומאכיל."
+        },
+        {
+          "de": "zum Essen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "der Hebe",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "befugen,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "dazu",
+          "he": [
+            18,
+            19
+          ],
+          "note": "„dazu“ verweist auf den zuvor genannten Hebegenuss. Bei Kaufmann werden מן התרומה ausdrücklich wiederholt."
+        },
+        {
+          "de": "untauglich machen.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "So auch",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "verunreinigen",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Vieh",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "und Wild",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "eher, als bis",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ihnen das Leben",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ausgeht.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Ist",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ihnen der Kopf",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "abgeschnitten worden,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 33,
+          "note": "„so“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמאין."
+        },
+        {
+          "de": "sind sie,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "obgleich",
+          "he": [
+            30,
+            31
+          ],
+          "note": "Die konzessionale Fügung ergibt zusammen „obgleich“."
+        },
+        {
+          "de": "sie",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 32,
+          "note": "„noch“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei מפרכסין."
+        },
+        {
+          "de": "zappeln,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "schon",
+          "he": [],
+          "displayAt": 33,
+          "note": "„schon“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei טמאין."
+        },
+        {
+          "de": "unrein,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "es ist damit,",
+          "he": [],
+          "displayAt": 34,
+          "note": "„es ist damit,“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei כגון."
+        },
+        {
+          "de": "wie mit",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "dem Schwanze",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "einer Eidechse,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 38,
+          "note": "„noch“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei מפרכסת."
+        },
+        {
+          "de": "zappelt.",
+          "he": [
+            38
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            10,
+            15
+          ],
+          "reason": "In וזוקק und ומאכיל ist der anschließende Konnektor im deutschen Satzbeginn nicht eigens wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "1:7",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "af9e99b5f2de798bfd852c57475ccd407b8e99cc8b90660ea37cdb3cd8925420",
+      "germanMainTextSha256": "45c6a32a33a8081f32bf0b5386da21dab9000c1e8d3f9e050667b23fca0a113a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Glieder",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "haben",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "kein",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "(gesetzliches)",
+          "he": [],
+          "displayAt": 3,
+          "note": "„(gesetzliches)“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שיעור."
+        },
+        {
+          "de": "Mass;",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "selbst",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "weniger",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "als eine Olivengrösse",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "toten Menschen,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Aase,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "weniger",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "als eine Linsengrösse",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Kriechtier",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "bewirken",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "die ihnen eigentümliche Verunreinigung.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            9,
+            10
+          ],
+          "reason": "Das zweite „weniger als Olivengröße“ wird im Deutschen elliptisch aus dem ersten Glied mitverstanden. Der Anschluss ו־ erscheint als „oder“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Oholot",
+    "version": "hoffmann",
+    "ref": "1:8",
+    "fullUnit": true,
+    "scope": "Haupttext der Berliner Mischnajot wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "33a1bc6100cbda4e7f026d9525a9b1f07d109256990e445f68dff9271ca5ca92",
+      "germanMainTextSha256": "bd19026fa99d81c5a257850dc06a4c1498a745af88e63d958b0c6fc00d7d3d12"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "0c704f7ff3e60d670bef7b42d8d8f0f300c269b2fb4db052a6b00da55e7c1b16",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Zweihundert",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "achtundvierzig",
+          "he": [
+            1,
+            2
+          ],
+          "note": "Das deutsche Zahlwort fasst die Zahlenbestandteile וארבעים ושמונה zusammen."
+        },
+        {
+          "de": "Glieder",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [],
+          "displayAt": 4,
+          "note": "„sind“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei באדם."
+        },
+        {
+          "de": "am menschlichen Körper,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "nämlich:",
+          "he": [],
+          "displayAt": 5,
+          "note": "„nämlich:“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שלשים."
+        },
+        {
+          "de": "Dreissig",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "im",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Fuss,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und zwar",
+          "he": [],
+          "displayAt": 8,
+          "note": "„und zwar“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ששה."
+        },
+        {
+          "de": "sechs",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "an jeder",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Zehe,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "zehn",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "am Sprunggelenk,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "am Unterschenkel,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "fünf",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "im Knie,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "eins",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "im Oberschenkel,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "im Schenkelkopf,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "elf",
+          "he": [
+            21,
+            22
+          ],
+          "note": "Das deutsche Zahlwort fasst die Zahlenbestandteile ואחד עשרה zusammen."
+        },
+        {
+          "de": "Rippen,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "dreissig",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "in der",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Hand,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "und zwar",
+          "he": [],
+          "displayAt": 27,
+          "note": "„und zwar“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ששה."
+        },
+        {
+          "de": "sechs",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "an jedem",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Finger,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "im Vorderarm,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "im Ellenbogen,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "eins",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "im Oberarm,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "vier",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "in der Schulter,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "also",
+          "he": [],
+          "displayAt": 38,
+          "note": "„also“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei מאה."
+        },
+        {
+          "de": "hundert",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "und eins",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "an der einen,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ebensoviel",
+          "he": [
+            41,
+            42
+          ],
+          "note": "„ebensoviel“ nimmt die zweite ausdrückliche Nennung von hundertundeins zusammenfassend auf."
+        },
+        {
+          "de": "an der andern Seite,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "dazu",
+          "he": [],
+          "displayAt": 44,
+          "note": "„dazu“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei שמונה."
+        },
+        {
+          "de": "achtzehn",
+          "he": [
+            44,
+            45
+          ],
+          "note": "Das deutsche Zahlwort fasst die Zahlenbestandteile שמונה עשרה zusammen."
+        },
+        {
+          "de": "Wirbel",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "am Rückgrate,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "neun",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "im Kopfe,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "acht",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "im Halse,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "sechs",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "im Herzschlüssel,",
+          "he": [
+            53,
+            54
+          ],
+          "note": "Das deutsche „Herzschlüssel“ fasst מפתח שללב im Namen des Körperteils zusammen."
+        },
+        {
+          "de": "und fünf",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "an den Öffnungen.",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "Jedes",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "einzelne",
+          "he": [
+            58,
+            59
+          ],
+          "note": "Die Wiederholung אחד ואחד bezeichnet die Vereinzelung."
+        },
+        {
+          "de": "dieser Glieder",
+          "he": [],
+          "displayAt": 59,
+          "note": "„dieser Glieder“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei ואחד."
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "durch Berührung,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "durch Tragung",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "und durch Überdachung.",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "Wann",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "gehörig",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "Fleisch",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "daran",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "ist;",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 71,
+          "note": "„aber“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei אין."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "gehörig",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "Fleisch",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "daran",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "verunreinigen sie",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 75,
+          "note": "„nur“ ist ein Zusatz der Ausgabe an dieser Stelle des Satzes bei מטמין."
+        },
+        {
+          "de": "durch Berührung",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "und Tragung,",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "durch Überdachung.",
+          "he": [
+            80
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6,
+            25
+          ],
+          "reason": "פיסת (Fläche des Fußes bzw. der Hand) ist im Deutschen auf die Ortsangabe verkürzt."
+        },
+        {
+          "he": [
+            36
+          ],
+          "reason": "Der Anschluss ו־ vor ארבעה bleibt im Deutschen unausgedrückt."
+        },
+        {
+          "he": [
+            56
+          ],
+          "reason": "Das Possessivsuffix in נקוביו ist beim deutschen „den Öffnungen“ implizit."
+        },
+        {
+          "he": [
+            62
+          ],
+          "reason": "Der Anschluss ו־ erscheint im Deutschen bei der Tragung nur als Reihung."
+        },
+        {
+          "he": [
+            79
+          ],
+          "reason": "Die bei Kaufmann wiederholte Form מטמין wird im Deutschen aus dem vorigen Satzteil mitverstanden."
+        }
+      ]
+    }
+  }
+]

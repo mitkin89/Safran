@@ -10,6 +10,10 @@ Gruppen: ein Verweis mit genau einem Ziel verbindet Quelle und Ziel; Verweise au
 machen das Wort zum Mitglied beider Gruppen, ohne sie zu verschmelzen. Gleiche Eigennamen (gleiche Strong-Nummer) werden
 innerhalb eines Kapitels verbunden.
 
+Eigene Regel (keine Angabe aus MACULA, ausdrücklich so gewünscht): Ein Nomen mit bestimmtem Artikel („der Haufen“) wird mit der
+vorigen Nennung desselben Lemmas (gleiche Strong-Nummer) im selben Kapitel verbunden. So bleibt „der Haufen“ in Gen 31,46–52 eine Sache,
+auch wo kein Pronomen die Nennungen verbindet. Abschaltbar mit --ohne-artikelregel.
+
 Ausgabe: app/referents/<Buch>.js mit window.MACULA_REF[<Buch>] = {source, labels:[[Strong, Form]], ch:{c:{"v:i":[[gruppe, art], …]}}}
 art: "p" = Pronomen/Suffix, "s" = Subjekt eines Verbs, "n" = genanntes Wort (Name oder Nomen, auf das verwiesen wird)
 
@@ -62,6 +66,7 @@ def build(book, code, chapters, number, src):
     def union(a, b): parent[find(a)] = find(b)
 
     links = []  # (Quelle, [Ziele], Art)
+    article_links = []  # Nomen, die über die Artikelregel verbunden sind
     for wid, (c, v, n, w) in seg.items():
         for attr, kind in (('participantref', 'p'), ('subjref', 's')):
             ids = [x for x in (w.get(attr) or '').split() if x in seg]
@@ -79,7 +84,21 @@ def build(book, code, chapters, number, src):
         if any(x in referenced for x in ids):
             for x in ids[1:]: union(ids[0], x)
 
+    # eigene Regel: bestimmtes Nomen -> vorige Nennung desselben Lemmas im Kapitel
+    if ARTICLE_RULE:
+        order = sorted(seg)  # IDs: Buch, Kapitel, Vers, Wort, Segment – in Textfolge
+        last = {}  # (Kapitel, Strong) -> letzte Nennung
+        for k, wid in enumerate(order):
+            c, v, n, w = seg[wid]
+            if w.get('class') != 'noun' or w.get('type') == 'proper' or not w.get('strongnumberx'): continue
+            key = (c, w.get('strongnumberx'))
+            prev = order[k - 1] if k else None
+            definite = prev is not None and seg[prev][3].get('class') == 'art' and seg[prev][:3] == (c, v, n)
+            if definite and key in last:
+                union(wid, last[key]); article_links.append(wid); article_links.append(last[key])
+            last[key] = wid
     members = defaultdict(set)  # Gruppe -> Segmente
+    for x in article_links: members[find(x)].add(x)
     for src_id, ids, kind in links:
         for x in ids: members[find(x)].add(x)
         if len(ids) == 1: members[find(src_id)].add(src_id)
@@ -110,6 +129,9 @@ def build(book, code, chapters, number, src):
         for x in ids:
             r = find(x)
             if r in gid and r in members and x in members[r]: add(x, 'n', gid[r])
+    for x in article_links:
+        r = find(x)
+        if r in gid: add(x, 'n', gid[r])
     # pro Wort und Gruppe nur eine Art (Pronomen/Subjekt vor Nennung)
     ch = {}
     for c in sorted(out, key=int):
@@ -126,9 +148,15 @@ def build(book, code, chapters, number, src):
     print(f'{book}: {len(verified)}/{len(rows)} Verse ausgerichtet, {len(groups)} Gruppen, {words} Wörter mit Bezug, {len(text)//1024} KB', flush=True)
 
 
+ARTICLE_RULE = True
+
+
 def main():
-    src = Path(sys.argv[1])
-    only = set(sys.argv[2:])
+    global ARTICLE_RULE
+    args = [a for a in sys.argv[1:] if a != '--ohne-artikelregel']
+    ARTICLE_RULE = '--ohne-artikelregel' not in sys.argv
+    src = Path(args[0])
+    only = set(args[1:])
     for number, (book, code, chapters) in enumerate(BOOKS, start=1):
         if not only or book in only: build(book, code, chapters, number, src)
 

@@ -13587,6 +13587,160 @@
    ],
    "bytes": 32387,
    "hash": "b9ba28587cf584ef6644d3c6a07bc2909f789642"
+  },
+  {
+   "rel": "own/Mishnah Kelim/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Kelim",
+   "heTitle": "משנה כלים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 268065,
+   "hash": "a94d1cc3d147233cce4df4b4cb18152f007d8be4"
+  },
+  {
+   "rel": "own/Mishnah Parah/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Parah",
+   "heTitle": "משנה פרה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 91511,
+   "hash": "09c468006ca2357957b05ca10b40d36e032e2c54"
+  },
+  {
+   "rel": "own/Mishnah Tahorot/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Tahorot",
+   "heTitle": "משנה טהרות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 94021,
+   "hash": "f9d1036d712969a4b9fcdf3992a0379f8cfd0dee"
+  },
+  {
+   "rel": "own/Mishnah Mikvaot/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Mikvaot",
+   "heTitle": "משנה מקואות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 82431,
+   "hash": "b914d02c5a7c325c699a157e8efb3c19738922e5"
+  },
+  {
+   "rel": "own/Mishnah Makhshirin/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Makhshirin",
+   "heTitle": "משנה מכשירין",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 50819,
+   "hash": "f556d96f5ed0c7831b7dd5384e3b8145636a66c7"
+  },
+  {
+   "rel": "own/Mishnah Zavim/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Zavim",
+   "heTitle": "משנה זבים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 38697,
+   "hash": "104929f77bdecde8a41a82fd96c2bb07f61dfbfb"
+  },
+  {
+   "rel": "own/Mishnah Tevul Yom/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Tevul Yom",
+   "heTitle": "משנה טבול יום",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 27465,
+   "hash": "8fda49e7ef18a2ff44689a0bf2815f214cac593d"
+  },
+  {
+   "rel": "own/Mishnah Yadayim/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Yadayim",
+   "heTitle": "משנה ידים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 39013,
+   "hash": "971ddbacf54cbe2f7b2d2d2893b41bed3de133b1"
+  },
+  {
+   "rel": "own/Mishnah Oktzin/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Oktzin",
+   "heTitle": "משנה עוקצים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 27019,
+   "hash": "1468682f4b2a3dcda53eb3becd4146e34a96a9fc"
+  },
+  {
+   "rel": "own/Mishnah Oholot/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Oholot",
+   "heTitle": "משנה אהלות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 147167,
+   "hash": "0b65bef9bf7a281e1e96af0a9c22530486d450fa"
+  },
+  {
+   "rel": "own/Mishnah Negaim/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Negaim",
+   "heTitle": "משנה נגעים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 139616,
+   "hash": "2388d93c6df4195e08ad86ed72406817277e4bd9"
   }
  ]
 }

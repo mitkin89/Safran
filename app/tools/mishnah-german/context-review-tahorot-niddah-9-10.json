@@ -1,0 +1,7654 @@
+[
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "9:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "cd2bd4e3610663a73f6f5069c3cb52ba288497e9205c2c65920b7b95b29b9762",
+      "germanMainTextSha256": "39819c6f3a22a44064bf4b738e73580c09f8a66d48e4458edd6d7841c7201067"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "EINE FRAU",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IHRE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "[KLEINE]",
+          "he": [],
+          "displayAt": 3,
+          "note": "„Kleine“ erläutert die hier gemeinte Art der Notdurft; צרכיה selbst verwendet einen verhüllenden Ausdruck."
+        },
+        {
+          "de": "NOTDURFT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "VERRICHTET",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "BLUT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN HAT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 11,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE,",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 8,
+          "note": "„WIE“ ergänzt die deutsche Formulierung bei אומ'; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "R.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MEÍR",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "STEHEND,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 12,
+          "note": "„UND“ ergänzt die deutsche Formulierung bei אם; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SITZEND,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "שהיא führt die Frau im Relativsatz wieder auf. Goldschmidt integriert das Subjekt in den Bedingungssatz."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "9:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "e08de8a1a73a3035c822f50dc2b0daa19de0e50154fe6c4a1c434578383a5c9c",
+      "germanMainTextSha256": "3a72e5fb24e92b8226979f9d5f4728407df47991964de7e3e5b3f3a9745a1b2f"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "EIN MANN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND EIN WEIB",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IHRE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "[KLEINE]",
+          "he": [],
+          "displayAt": 3,
+          "note": "„[KLEINE]“ ergänzt die deutsche Formulierung bei צרכיהם; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NOTDURFT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EIN BECKEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "VERRICHTET HABEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "BLUT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DEM WASSER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "BEFINDET,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 12,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ES",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 10,
+          "note": "„NACH“ ergänzt die deutsche Formulierung bei ר'; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 13,
+          "note": "„NACH“ ergänzt die deutsche Formulierung bei ר'; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 15,
+          "note": "„ABER“ ergänzt die deutsche Formulierung bei מטמא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EIN MANN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "KEIN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "BLUT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ZU LASSEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "PFLEGT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "VIELMEHR",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "BESTEHT DIE ANNAHME,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DASS",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DAS BLUT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "WEIBE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "KOMMT.",
+          "he": [],
+          "displayAt": 24,
+          "note": "„KOMMT.“ ergänzt die deutsche Formulierung bei מן; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "Das einleitende ש־ ist in den deutschen Bedingungssatz integriert."
+        },
+        {
+          "he": [
+            23
+          ],
+          "reason": "דמים steht im Plural. Die Übersetzung verwendet das Stoffwort „Blut“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "9:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "2d79c2c5bb04f0783e4d4dc907bec2951e7bc9cd6334d54848b71b1fdadea559",
+      "germanMainTextSha256": "d3eb202c7fba6fed02da406ea173a675942839735ce2687aa828912b00114094"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HATTE SIE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IHR HEMD",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINER NICHTJÜDIN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINER MEINSTRUIERENDEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "GELIEHEN,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            5
+          ],
+          "note": "„So“ gibt hier die hebräische Feststellungspartikel הרי wieder."
+        },
+        {
+          "de": "FÜHRE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "[DEN BLUTFLECK]",
+          "he": [],
+          "displayAt": 7,
+          "note": "Goldschmidt ergänzt in Klammern den Gegenstand der Zuschreibung."
+        },
+        {
+          "de": "DARAUF",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ZURÜCK.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "DREI",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WEIBER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HEMD",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ANHATTEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "BANK",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SASSEN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "BLUT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "GEFUNDEN WIRD,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 22,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SASSEN SIE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "STEINERNEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "BANK",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DEM",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "VORSPRUNGEIM",
+          "he": [
+            30,
+            31
+          ],
+          "note": "Der deutsche Quelltext verbindet „Vorsprunge“ und „im“ ohne Leerzeichen. Das Nomen gibt האסטבה, die verschmolzene Präposition das ב־ von שבמרחץ wieder."
+        },
+        {
+          "de": "BADEHAUSE,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 34,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 32,
+          "note": "„NACH“ ergänzt die deutsche Formulierung bei ר'; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "R.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "NEḤEMJA",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "NEḤEMJA",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SAGT",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NÄMLICH,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            38,
+            39
+          ],
+          "note": "Das deutsche freie Relativpronomen fasst den allgemeinen Ausdruck כל דבר „jede Sache“ zusammen."
+        },
+        {
+          "de": "FÜR",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "SEI",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 44,
+          "note": "„AUCH“ ergänzt die deutsche Formulierung bei מקבל; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "FÜR",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "BLUTFLECKE",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH.",
+          "he": [
+            44
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "Das ב־ des Gewand-Ausdrucks wird im deutschen Verb „anhatten“ mitgedacht."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "9:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "3be8e0c99f456ddfed27074b03ed69aeb289cb7ef11bb4d394cc61b5f70ae849",
+      "germanMainTextSha256": "0866f55e09da61aa699a32013cb1fb275711f3bc65b6e3b814b7b2bf9ca57e4a"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "DREI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "FRAUEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "BETTE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "GESCHLAFEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HABEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 7,
+          "note": "„UND“ ergänzt die deutsche Formulierung bei נימצא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "BLUT",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "GEFUNDEN WIRD,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 12,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SICH UNTERSUCHT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND SICH",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [],
+          "candidateHe": [
+            18
+          ],
+          "status": "uncertain",
+          "note": "Die Ausgabe hat „unrein“. Kaufmann liest טהור („rein“). Die Aussagen über den Reinheitszustand widersprechen einander."
+        },
+        {
+          "de": "GEFUNDEN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 19,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [],
+          "candidateHe": [
+            20
+          ],
+          "status": "uncertain",
+          "note": "Die Ausgabe hat „unrein“. Kaufmann liest טהורה („rein“). Die Aussagen über den Reinheitszustand widersprechen einander."
+        },
+        {
+          "de": "UND DIE BEIDEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [],
+          "displayAt": 21,
+          "note": "„ANDEREN“ ergänzt die deutsche Formulierung bei ושתים; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "REIN.",
+          "he": [],
+          "candidateHe": [
+            22
+          ],
+          "status": "uncertain",
+          "note": "Die Ausgabe hat „rein“. Kaufmann liest טמאות („unrein“). Die Aussagen über den Reinheitszustand widersprechen einander."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "KÖNNEN",
+          "he": [],
+          "displayAt": 23,
+          "note": "„KÖNNEN“ ergänzt die deutsche Formulierung bei ותולות; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "[DEN BLUTFLECK]",
+          "he": [],
+          "displayAt": 23,
+          "note": "Der Blutfleck als Gegenstand der Zuschreibung steht erläuternd in Klammern."
+        },
+        {
+          "de": "AUF EINANDER",
+          "he": [
+            24,
+            25
+          ],
+          "note": "„Auf einander“ drückt das reziproke Verhältnis זו בזו („diese auf jene“) aus."
+        },
+        {
+          "de": "ZURÜCKFÜHREN.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ZUR WAHRNEHMUNG",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "GEEIGNET,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 31,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "BETRACHTE MAN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "GEEIGNET.",
+          "he": [
+            35
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            26
+          ],
+          "reason": "אם leitet die Bedingung ein. Im Deutschen kennzeichnet die Verberststellung „sind sie“ den Bedingungssatz."
+        },
+        {
+          "he": [
+            34
+          ],
+          "reason": "Das Subjekt הן nach כאילו entfällt in der deutschen Fügung „als geeignet“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "9:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "2a59bbfd8fc44c0b4c32d0b4a59ef97ad3383857f87148c5ed51e3a92f170559",
+      "germanMainTextSha256": "516bfbe5d8837aa74e482b8a65be974487951e9f498ca0a589d049e48e892b48"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "DREI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "WEIBER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "BETTE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "GESCHLAFEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HABEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 7,
+          "note": "„UND“ ergänzt die deutsche Formulierung bei נימצא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "BLUT",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "MITTELSTENGEFUNDEN",
+          "he": [
+            10,
+            7
+          ],
+          "note": "Das Druckwort vereint „mittelsten“ (האמצעית) mit „gefunden“ (נימצא); die Quellwortgrenze bleibt erhalten."
+        },
+        {
+          "de": "WIRD,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 13,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DER EINWÄRTIGEN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "DIE BEIDEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EINWÄRTIGEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND DIE AUSWÄRTIGE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DER AUSWÄRTIGEN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 22,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "DIE BEIDEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "AUSWÄRTIGEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND DIE EINWÄRTIGE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DIES",
+          "he": [],
+          "displayAt": 27,
+          "note": "„DIES“ ergänzt die deutsche Formulierung bei אמתי; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 27,
+          "note": "„NUR“ ergänzt die deutsche Formulierung bei אמתי; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DANN,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [],
+          "displayAt": 29,
+          "note": "„IN“ ergänzt die deutsche Formulierung bei שעלו; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DAS BETT",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "FUSSENDE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "AUS",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "GESTIEGEN SIND,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "[ÜBER EINANDER]",
+          "he": [],
+          "displayAt": 38,
+          "note": "„Über einander“ beschreibt in Klammern den Weg beim Hinaufsteigen. Kaufmann hat hier keinen reziproken Ausdruck."
+        },
+        {
+          "de": "STEIGEND,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 39,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "SICH UNTERSUCHT",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UND SICH",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "GEFUNDEN,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 46,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 47,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "UND DIE BEIDEN",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [],
+          "displayAt": 48,
+          "note": "„ANDEREN“ ergänzt die deutsche Formulierung bei ושתים; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "HABEN",
+          "he": [],
+          "displayAt": 50,
+          "note": "„HABEN“ ergänzt die deutsche Formulierung bei שתים; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "SICH UNTERSUCHT",
+          "he": [],
+          "displayAt": 50,
+          "note": "Goldschmidt wiederholt die Untersuchung aus dem vorangegangenen Fall. Kaufmann setzt sie bei שתים voraus."
+        },
+        {
+          "de": "UND SICH",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "GEFUNDEN,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 53,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 54,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "UND DIE DRITTE",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 57,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ALLE DREI",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "UND SICH",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "GEFUNDEN,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 60,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 61,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "DIES",
+          "he": [],
+          "displayAt": 63,
+          "note": "„DIES“ ergänzt die deutsche Formulierung bei הדבר; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 64,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "MIT",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "DEM FALLE",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "ZU VERGLEICHEN,",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 67,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "EIN",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "UNREINER",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "SCHUTTHAUFEN",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "MIT ZWEI",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "HAUFEN",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "VERMISCHT WORDEN IST:",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "UNTERSUCHT",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "GEFUNDEN,",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 76,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 77,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "DIESER",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "UND DIE BEIDEN",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [],
+          "displayAt": 78,
+          "note": "„ANDEREN“ ergänzt die deutsche Formulierung bei ושנים; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 80,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "GEFUNDEN,",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 83,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 84,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "DIESE",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "UND DER DRITTE",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 87,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ALLE DREI",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "GEFUNDEN,",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 90,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 91,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SO",
+          "he": [
+            92
+          ],
+          "note": "Das allein stehende „so“ gibt die Zuschreibung דברי („Worte des …“) im Deutschen verkürzt wieder."
+        },
+        {
+          "de": "R.",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "MEÍR.",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "MEÍR",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "SAGTE",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "NÄMLICH:",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "JEDE",
+          "he": [
+            98
+          ]
+        },
+        {
+          "de": "SACHE,",
+          "he": [
+            99
+          ]
+        },
+        {
+          "de": "DIE SICH",
+          "he": [
+            100
+          ]
+        },
+        {
+          "de": "IM ZUSTANDE",
+          "he": [
+            101
+          ]
+        },
+        {
+          "de": "DER UNREINHEIT",
+          "he": [
+            102
+          ]
+        },
+        {
+          "de": "BEFINDET,",
+          "he": [
+            100
+          ]
+        },
+        {
+          "de": "BLEIBT",
+          "he": [
+            105
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            103
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            105
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            106
+          ]
+        },
+        {
+          "de": "DIR",
+          "he": [],
+          "candidateHe": [
+            108
+          ],
+          "status": "uncertain",
+          "note": "לו bezeichnet einen Dritten. Goldschmidts „dir“ richtet sich an den Leser."
+        },
+        {
+          "de": "BEKANNT WIRD,",
+          "he": [
+            107
+          ]
+        },
+        {
+          "de": "WO",
+          "he": [],
+          "displayAt": 109,
+          "note": "Goldschmidt formuliert eine Ortsfrage. Kaufmann spricht davon, dass ihm die Unreinheit bekannt wird."
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            109
+          ]
+        },
+        {
+          "de": "SICH BEFINDET.",
+          "he": [],
+          "displayAt": 109,
+          "note": "Goldschmidt formuliert eine Ortsfrage. Kaufmann spricht davon, dass ihm die Unreinheit bekannt wird."
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            111
+          ]
+        },
+        {
+          "de": "MAN DURCHSUCHE",
+          "he": [
+            112
+          ]
+        },
+        {
+          "de": "SOLANGE,",
+          "he": [],
+          "displayAt": 113,
+          "note": "„SOLANGE,“ ergänzt die deutsche Formulierung bei עד; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "BIS",
+          "he": [
+            113
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            114
+          ]
+        },
+        {
+          "de": "AUF EINEN FELSEN",
+          "he": [
+            116
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            117
+          ]
+        },
+        {
+          "de": "JUNGFRÄULICHE [ERDE]",
+          "he": [
+            118
+          ]
+        },
+        {
+          "de": "STÖSST.",
+          "he": [
+            115
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            11,
+            12
+          ],
+          "reason": "Kaufmann stellt הפנימית שתים vor „alle unrein“. Die deutschen Wörter „der Einwärtigen“ und „die beiden“ gehören inhaltlich zum folgenden Teilfall; die Wortfolge der Zeugen unterscheidet sich."
+        },
+        {
+          "he": [
+            36,
+            37
+          ],
+          "reason": "שלשתן („alle drei“) und דרך („auf dem Weg“) werden nicht gesondert gesagt."
+        },
+        {
+          "he": [
+            35
+          ],
+          "reason": "Kaufmann nennt den Aufstieg mit עלו vor der Nominalwendung דרך עליה. Goldschmidt drückt das Hinaufsteigen nur einmal aus."
+        },
+        {
+          "he": [
+            104
+          ],
+          "reason": "הוא nimmt die unreine Sache wieder auf. Im deutschen Folgesatz gilt das Subjekt des vorangehenden Satzes fort."
+        },
+        {
+          "he": [
+            109
+          ],
+          "reason": "Das Possessivsuffix von טמאתו („seine Unreinheit“) hat keine eigene deutsche Entsprechung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "9:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "81240c03e2266c306e224ff63f8629446043612236fc72740305017311934e27",
+      "germanMainTextSha256": "7316ce12ee6ea29b476c5a04111efdfc2da9919b63954dde8be8739adb83dfa0"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "MAN FAHRE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [],
+          "displayAt": 0,
+          "note": "„MIT“ ergänzt die deutsche Formulierung bei שבעה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "SIEBEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "INGREDIENZENÜBER",
+          "he": [
+            1,
+            3
+          ],
+          "note": "Die Quelle zieht „Ingredienzen“ (סממנים) und „über“ (על) in ein Druckwort zusammen."
+        },
+        {
+          "de": "DEN BLUTFLECK:",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "NÜCHTERNEM",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SPEICHEL,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "GRAUPENSAFT,",
+          "he": [
+            7,
+            8
+          ],
+          "note": "Das Kompositum „Graupensaft“ übersetzt מי גריסים, die Flüssigkeit der zerteilten Hülsenfrüchte."
+        },
+        {
+          "de": "URIN,",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Urin“ gibt den euphemistischen Ausdruck מי רגלים als ein Wort wieder."
+        },
+        {
+          "de": "NATRON,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "LAUGENSALZ,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "KIMOLIA-KREIDE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND AŠLAG.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "MAN ESUNTERGETAUCHT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "REINEN DINGEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "BENUTZT HAT,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DANN",
+          "he": [],
+          "displayAt": 20,
+          "note": "„Dann“ verdeutlicht die Abfolge. Das Deutsche ergänzt den Übergang vor dem zugehörigen Satzteil."
+        },
+        {
+          "de": "DARÜBER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "MIT DEN",
+          "he": [],
+          "displayAt": 22,
+          "note": "„MIT DEN“ ergänzt die deutsche Formulierung bei שבעה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "SIEBEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "INGREDIENZEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "FÄHRT,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "[DER FLECK]",
+          "he": [],
+          "displayAt": 25,
+          "note": "„[DER FLECK]“ ergänzt die deutsche Formulierung bei עבר; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "VERGEHT,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            26
+          ],
+          "note": "„So“ gibt hier die hebräische Feststellungspartikel הרי wieder."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "ES",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "EIN FARBEN[FLECK];",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DAS IN REINHEIT ZUBEREITETE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "MAN BRAUCHT",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "[ABERMALS]",
+          "he": [],
+          "displayAt": 33,
+          "note": "„[ABERMALS]“ ergänzt die deutsche Formulierung bei להטביל; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "UNTERZUTAUCHEN.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 34,
+          "note": "„ABER“ ergänzt die deutsche Formulierung bei עבר; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "FORT",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "VERBLASST,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            37
+          ],
+          "note": "„So“ gibt hier die hebräische Feststellungspartikel הרי wieder."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "ES",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "EIN BLUTFLECK;",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DAS IN REINHEIT ZUBEREITETE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UND MAN MUSS",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 43,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "[ABERMALS]",
+          "he": [],
+          "displayAt": 43,
+          "note": "„[ABERMALS]“ ergänzt die deutsche Formulierung bei להטביל; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "UNTERTAUCHEN.",
+          "he": [
+            43
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            18
+          ],
+          "reason": "גביו bezeichnet die Oberfläche des behandelten Stücks. Die deutsche Wendung „bei reinen Dingen benutzt“ nennt diese Oberfläche nicht."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "9:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "3356fd1e79c7e16ee0cc71e5f53e7629037d521009e3340a31ad3dbfbe17c526",
+      "germanMainTextSha256": "a787de5324732e1d221dc5af8b03a48f868182d0229c1c40e327bdb229819c2d"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WELCHER",
+          "he": [
+            0,
+            1
+          ],
+          "note": "אי זה bildet zusammen das Fragewort „welcher“."
+        },
+        {
+          "de": "HEISST",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "NÜCHTERNER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SPEICHEL?",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "BEVOR",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ETWAS",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GEKOSTET HAT.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GRAUPENSAFT?",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Graupensaft“ übersetzt den Namen aus מי und גריסין."
+        },
+        {
+          "de": "ZERKAUTE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "GRAUPEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "GESCHÄLTEN",
+          "he": [
+            15,
+            16
+          ],
+          "note": "חלוקת נפש beschreibt die Beschaffenheit der Bohne. Die Fassung versteht den Ausdruck als „geschält“."
+        },
+        {
+          "de": "BOHNEN.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "URIN?",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„Urin“ ist die geschlossene Entsprechung der Fügung מי רגליים."
+        },
+        {
+          "de": "DER GESÄUERT HAT.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "MAN MUSS",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "JEDEM",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DREIMAL",
+          "he": [
+            24,
+            25
+          ],
+          "note": "Das Zahladverb drückt die Zahl und die Wiederholung (שלשה פעמים) in einem Wort aus."
+        },
+        {
+          "de": "REIBEN.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "IST MAN DARÜBER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "IN DER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "[GENANNTEN]",
+          "he": [],
+          "displayAt": 32,
+          "note": "„[GENANNTEN]“ ergänzt die deutsche Formulierung bei כסדרן; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "REIHENFOLGE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "GEFAHREN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "IST MAN DARÜBER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [],
+          "displayAt": 35,
+          "note": "„MIT“ ergänzt die deutsche Formulierung bei שבעתן; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "VLLEN SIEBEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "INGREDIENZEN",
+          "he": [],
+          "displayAt": 35,
+          "note": "„INGREDIENZEN“ ergänzt die deutsche Formulierung bei שבעתן; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ZUSAMMEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "GEFAHREN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 38,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "NICHTS",
+          "he": [
+            37,
+            39
+          ],
+          "note": "Das negative Indefinitum „nichts“ vereint לא und כלום."
+        },
+        {
+          "de": "GETAN.",
+          "he": [
+            38
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "מי „Wasser/Saft“ erscheint im wiederholten Ausdruck „zerkaute Graupen“ nicht eigens."
+        },
+        {
+          "he": [
+            19,
+            20
+          ],
+          "reason": "מי רגלים wird als Einleitung der Antwort wiederholt. Goldschmidt fährt allein mit „der“ fort."
+        },
+        {
+          "he": [
+            28,
+            29
+          ],
+          "reason": "דבר ודבר wiederholt „jedes einzelne Mittel“. Der deutsche Satz hat dafür das distributive „jedem“."
+        },
+        {
+          "he": [
+            6
+          ],
+          "reason": "Das zeitliche „bevor“ schließt das hebräische „noch nicht“ ein."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "9:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "287c3683bc3689ace77f8c257bf51e86d2f3225fb848a5304cc2862597b5dfd8",
+      "germanMainTextSha256": "71b382306e7d057218d7c38e8f6f139654af853e7c568ef5b8951d09223e58af"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "JEDE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "FRAU,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "FESTE",
+          "he": [],
+          "displayAt": 4,
+          "note": "„Feste“ verdeutlicht die Regelmäßigkeit der als ווסת bezeichneten Periode."
+        },
+        {
+          "de": "PERIODE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            2,
+            3
+          ],
+          "note": "יש לה („es gibt ihr“) wird durch die deutsche Besitzkonstruktion „hat“ ausgedrückt."
+        },
+        {
+          "de": "HAT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "AN IHRER ZEIT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "GENUG.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "FOLGENDE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "[ANZEICHEN]",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Fassung erläutert, wie sie den hebräischen Plural הווסתות versteht."
+        },
+        {
+          "de": "DER PERIODE:",
+          "he": [
+            9
+          ],
+          "note": "Das Deutsche gibt den hebräischen Plural mit einem Genitiv im Singular wieder."
+        },
+        {
+          "de": "GÄHNEN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "NIESEN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SCHMERZEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "BAUCHGEGEND",
+          "he": [
+            13,
+            14
+          ],
+          "note": "פי כריסה nennt den Eingang ihres Bauchs. Das Kompositum „Bauchgegend“ gibt den Ort ohne eigene Benennung der Öffnung an."
+        },
+        {
+          "de": "UND IM",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UNTERLEIBE,",
+          "he": [
+            15,
+            16
+          ],
+          "note": "„Unterleib“ fasst שיפולי מעיה, die unteren Partien ihres Leibes, zusammen."
+        },
+        {
+          "de": "BLUTEN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EINE ART",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SCHÜTTELFIEBER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "BEFÄLLT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SIE,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "MANCHES",
+          "he": [],
+          "displayAt": 23,
+          "note": "„MANCHES“ ergänzt die deutsche Formulierung bei כיוצא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ÄHNLICHE.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "HAT SIE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ESDREIMAL",
+          "he": [
+            28,
+            29
+          ],
+          "note": "Der Quelltext verschmilzt „es“ mit „dreimal“; שלשה פעמים gibt die Zahl der Wiederholungen an, das deutsche Objekt nimmt die Zeichen wieder auf."
+        },
+        {
+          "de": "FESTGESTELLT,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            30
+          ],
+          "note": "„So“ gibt hier die hebräische Feststellungspartikel הרי wieder."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die Übersetzung ergänzt im Nominalsatz die Kopula."
+        },
+        {
+          "de": "DIES",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DIE PERIODE.",
+          "he": [
+            32
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            24
+          ],
+          "reason": "בהן („ihnen“) verweist auf die zuvor aufgezählten Zeichen. „Ähnliche“ schließt den Vergleich ohne eigenes Bezugspronomen ab."
+        },
+        {
+          "he": [
+            25
+          ],
+          "reason": "וכל („und jeder [Fall]“) wird als neuer Bedingungssatz formuliert."
+        },
+        {
+          "he": [
+            27
+          ],
+          "reason": "לה bezeichnet die Frau als Betroffene der Feststellung, die deutsche Fassung nennt sie nur als Subjekt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "9:9",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "5988bc6b333783ae9cb45d07d6e481afa3b0cd8fbfac298450864fb817cb039e",
+      "germanMainTextSha256": "e56cfb2d56cff2cabf95c5f776325e3cadda71a56cd8473aa83b6a277370a225"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WAR SIE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GEWÖHNT,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ZU BEGINN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "PERIODEWAHRZUNEHMEN,",
+          "he": [
+            5,
+            3
+          ],
+          "note": "Das Druckwort verbindet „Periode“ (הווסת) und „wahrzunehmen“ (רואה)."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 6,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "REINEN DINGE,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "MIT DENEN SIE SICH",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WÄHREND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DER PERIODE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "BEFASST HAT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DER PERIODE,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 17,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "REINEN DINGE,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "MIT DENEN SIE SICH",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WÄHREND",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DER PERIODE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "BEFASST HAT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND STUNDEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "FÜR DIE PERIODE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "BESTIMMEND.",
+          "he": [],
+          "displayAt": 29,
+          "note": "„BESTIMMEND.“ ergänzt die deutsche Formulierung bei וסתות; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "WAR SIE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "GEWÖHNT,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SONNENAUFGANG",
+          "he": [
+            35,
+            36
+          ],
+          "note": "„Sonnenaufgang“ fasst das Aufgehen (הנץ) und die Sonne (החמה) in einem Wort zusammen."
+        },
+        {
+          "de": "WAHRZUNEHMEN,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 38,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIE",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "[IHREM MANNE]",
+          "he": [],
+          "displayAt": 38,
+          "note": "Goldschmidt ergänzt in Klammern den Ehemann als Betroffenen des Verbots."
+        },
+        {
+          "de": "NUR",
+          "he": [
+            37,
+            39
+          ],
+          "note": "Die Einschränkung „nur“ entspricht der negierenden Wendung אינו … אלא."
+        },
+        {
+          "de": "MIT",
+          "he": [],
+          "candidateHe": [
+            40
+          ],
+          "status": "uncertain",
+          "note": "Kaufmann setzt mit עד („bis“) die Grenze. Goldschmidt schreibt „mit“."
+        },
+        {
+          "de": "SONNENAUFGANG",
+          "he": [
+            41,
+            42
+          ],
+          "note": "„Sonnenaufgang“ fasst das Aufgehen (הנץ) und die Sonne (החמה) in einem Wort zusammen."
+        },
+        {
+          "de": "VERBOTEN.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [],
+          "candidateHe": [
+            47
+          ],
+          "status": "uncertain",
+          "note": "Goldschmidt hat „Tag“. Kaufmann liest הלילה, die Nacht."
+        },
+        {
+          "de": "GANZE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "TAG",
+          "he": [],
+          "candidateHe": [
+            47
+          ],
+          "status": "uncertain",
+          "note": "Goldschmidt hat „Tag“. Kaufmann liest הלילה, die Nacht."
+        },
+        {
+          "de": "GEHÖREIHR.",
+          "he": [
+            48
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2,
+            32
+          ],
+          "reason": "להיות („zu sein“) bildet mit רואה die umschriebene Tätigkeitsform. Der deutsche Infinitiv „wahrzunehmen“ enthält kein eigenes „sein“."
+        },
+        {
+          "he": [
+            12,
+            13,
+            14
+          ],
+          "reason": "Kaufmann wiederholt „innerhalb der Periode: unrein“ vor dem zweiten Fall; Goldschmidt wiederholt diese Entscheidung nicht."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "9:10",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "b1cf30ddb47b54436b01ba2561b3e1508073e6ea265a0472c378194b4cea352b",
+      "germanMainTextSha256": "49203a767b7ddab8b3919c37b1a8cd0521d0cdcdf6d4d7b7bf5762e825048051"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GEWÖHNT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WAR,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "FÜNFZEHNTEN",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Das zusammengesetzte hebräische Zahlwort חמשה עשר hat im deutschen Ordinalzahlwort eine einzige Entsprechung."
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "WAHRZUNEHMEN,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND ABWEICHEND",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ZWANZIGSTEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN HAT,",
+          "he": [],
+          "displayAt": 7,
+          "note": "Nach ושינת („und sie änderte [den Tag]“) ist die erneute Wahrnehmung im Hebräischen mitverstanden."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 10,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST IHR",
+          "he": [],
+          "displayAt": 12,
+          "note": "„IST IHR“ ergänzt die deutsche Formulierung bei אסורין; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "[DER GESCHLECHTSVERKEHR]",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Verdeutlichung benennt ausdrücklich den Gegenstand des Verbots."
+        },
+        {
+          "de": "AN DIESEM",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND AN JENEM",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "VERBOTEN;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ABWEICHEND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ZWEIMAL",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ZWANZIGSTEN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 17,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ER IHR",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "AN DIESEM",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND AN JENEM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "VERBOTEN;",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "ABWEICHEND",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DREIMAL",
+          "he": [
+            21,
+            22
+          ],
+          "note": "Das Zahladverb fasst שלשה פעמים (drei Male) in einem Wort zusammen."
+        },
+        {
+          "de": "AM",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ZWANZIGSTEN,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 25,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ER IHR",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "AM",
+          "he": [],
+          "displayAt": 26,
+          "note": "„AM“ ergänzt die deutsche Formulierung bei חמשה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "FÜNFZEHNTEN",
+          "he": [
+            26,
+            27
+          ],
+          "note": "Das zusammengesetzte hebräische Zahlwort חמשה עשר hat im deutschen Ordinalzahlwort eine einzige Entsprechung."
+        },
+        {
+          "de": "ERLAUBT,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "[IHRE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "PERIODE]",
+          "he": [],
+          "displayAt": 28,
+          "note": "Das Bezugswort „Periode“ beim Festsetzen wird in Klammern aus dem Zusammenhang ergänzt."
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "AUF DEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ZWANZIGSTEN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "FESTGESETZT.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "EIN WEIB",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [],
+          "displayAt": 34,
+          "note": "„KANN“ ergänzt die deutsche Formulierung bei קובעת; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NÄMLICH",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "IHRE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "PERIODE",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ERST",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DANN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "FESTSTELLEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "WENN ES SICH",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DREIMAL",
+          "he": [
+            39,
+            40
+          ],
+          "note": "Das Zahladverb fasst שלשה פעמים (drei Male) in einem Wort zusammen."
+        },
+        {
+          "de": "WIEDERHOLT HAT,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "UND SIE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "[AM TAGE]",
+          "he": [],
+          "displayAt": 44,
+          "note": "„[AM TAGE]“ ergänzt die deutsche Formulierung bei הווסת; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DER PERIODE",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "ERST",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DANN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "WENN SIE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "DREIMAL",
+          "he": [
+            48,
+            49
+          ],
+          "note": "Das Zahladverb fasst שלשה פעמים (drei Male) in einem Wort zusammen."
+        },
+        {
+          "de": "AUSGEBLIEBEN IST.",
+          "he": [
+            46
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "להיות bildet die hebräische Verbumschreibung und fehlt als eigener Infinitiv."
+        },
+        {
+          "he": [
+            30
+          ],
+          "reason": "יום wird nach „auf den“ als Kalendertag vorausgesetzt."
+        },
+        {
+          "he": [
+            43
+          ],
+          "reason": "מן bezeichnet die Befreiung von der bisherigen Periode; die deutsche Wendung ordnet den reinen Zustand dem Tag der Periode zu."
+        },
+        {
+          "he": [
+            47
+          ],
+          "reason": "ממנה „von ihr“ wird in der deutschen Fassung des Ausbleibens nicht gesondert bezeichnet."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "9:11",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "ed08a82bde397b8b7e8b12fe7e1e6cfccbfff18ede2f94962a30b2b43d9d87af",
+      "germanMainTextSha256": "54ea8fbe5e9024d20357a819b84977e094d8775afd6e72939bb61397caaf5ea4"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WEIBER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GLEICHEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "HINSICHTLICH IHRER JUNGFERNSCHAFT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WEINSTÖCKEN.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "MANCHER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "WEINSTOCK",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ROTEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "WEIN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 7,
+          "note": "„UND“ ergänzt die deutsche Formulierung bei יש; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "MANCHER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WEINSTOCK",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SCHWARZEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WEIN;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "MANCHER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WEINSTOCK",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "VIEL",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WEIN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 15,
+          "note": "„UND“ ergänzt die deutsche Formulierung bei יש; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "MANCHER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WEINSTOCK",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WENIG",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WEIN.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SAGTE:",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "JEDER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "WEINSTOCK",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            24,
+            25
+          ],
+          "note": "שיש בה („an dem sich … findet“) wird als Besitz mit „hat“ wiedergegeben."
+        },
+        {
+          "de": "WEIN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND DER KEINEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "WEIN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "VERTROCKNET.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            30
+          ],
+          "reason": "זו nimmt den zuvor charakterisierten Weinstock wieder auf. Die deutsche Fassung schließt direkt ans Relativsubjekt an."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "10:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "e9e03b89892d9864fc0eff0cd004613488cd49898798f73b6b39f5a69ee9bb42",
+      "germanMainTextSha256": "db87a9f14f68b12599c28233b6081979fadddb2d8dfe4d184057618e3632672d"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "EIN KLEINES MÄDCHEN,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DAS ALTER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER WAHRNEHMUNG",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 1,
+          "note": "„NOCH“ ergänzt die deutsche Formulierung bei שלא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ERLANGT HAT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "GEHEIRATET HAT,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 9,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "GEWÄHRE MAN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "IHR,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 8,
+          "note": "„WIE“ ergänzt die deutsche Formulierung bei אומ'; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "VIER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "NÄCHTE;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DIE WUNDE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "GEHEILT IST.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "HATTE SIE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DAS ALTER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DER WAHRNEHMUNG",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ERLANGT",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND GEHEIRATET,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 26,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "GEWÄHRE MAN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "IHR,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 25,
+          "note": "„WIE“ ergänzt die deutsche Formulierung bei אומ'; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ERSTE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "NACHT;",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "VIER",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "NÄCHTE,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ZUM AUSGANGE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DES ŠABBATHS.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "HATTE SIE",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "BEREITS",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "IHREM",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "VATERHAUSE",
+          "he": [
+            41,
+            40
+          ],
+          "note": "Im Kompositum „Vaterhause“ kommen בית „Haus“ und אביה „ihr Vater“ zusammen."
+        },
+        {
+          "de": "WAHRGENOMMEN,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 45,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "GEWÄHRE MAN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "IHR,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 44,
+          "note": "„WIE“ ergänzt die deutsche Formulierung bei אומ'; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "PFLICHTGEMÄSSE",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "BEIWOHNUNG;",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "GANZE",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "NACHT.",
+          "he": [
+            53
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            54
+          ],
+          "reason": "שלה („gehört ihr“) hat nach „die ganze Nacht“ keine eigene deutsche Wiedergabe."
+        },
+        {
+          "he": [
+            3,
+            20
+          ],
+          "reason": "Das jeweilige Possessivsuffix von זמנה („ihre Zeit“) wird durch den bestimmten Artikel „das Alter“ ersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "10:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "c0f6893d4ad3dce15aa3d2117f4166be46cafc4728211b7a22501ba4f341223f",
+      "germanMainTextSha256": "93df3787a75795dd545989075da9105462cd588e05a571bce46c4b1e328d03b7"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "EINE MENSTRUIERENDE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SIEBENTEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "MORGENS",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UNTERSUCHT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GEFUNDEN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DER ABENDDÄMMERUNG",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„Abenddämmerung“ gibt den idiomatischen Zeitbegriff בין השמשות („zwischen den Sonnen“) wieder."
+        },
+        {
+          "de": "ABER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "GETRENNTHATTE,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 12,
+          "note": "„UND“ ergänzt die deutsche Formulierung bei לאחר; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NACH",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "TAGEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SICH UNTERSUCHT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "FINDET,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            17
+          ],
+          "note": "„So“ gibt hier die hebräische Feststellungspartikel הרי wieder."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "SIEIN",
+          "he": [
+            18,
+            19
+          ],
+          "note": "Die Quelle verbindet „sie“ und „in“. Das Pronomen und die hebräische Präposition der folgenden Statusformel haben in diesem Druckwort Anteil."
+        },
+        {
+          "de": "DER ANNAHME",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DER REINHEIT.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SIEBENTEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "MORGENS",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UNTERSUCHT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "GEFUNDEN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ABENDDÄMMERUNG",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„Abenddämmerung“ gibt den idiomatischen Zeitbegriff בין השמשות („zwischen den Sonnen“) wieder."
+        },
+        {
+          "de": "ABER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "GETRENNT HATTE,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 32,
+          "note": "„UND“ ergänzt die deutsche Formulierung bei לאחר; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NACH",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "EINER ZEIT",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SICH UNTERSUCHT",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "FINDET,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 37,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "SIEIN",
+          "he": [
+            37,
+            39
+          ],
+          "note": "Die Quelle verbindet „sie“ und „in“. Das Pronomen und die hebräische Präposition der folgenden Statusformel haben in diesem Druckwort Anteil."
+        },
+        {
+          "de": "DER ANNAHME",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DER UNREINHEIT.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "SIE VERUNREINIGT",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "[RÜCKWIRKEND]",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Richtung der Zeitrechnung wird in Klammern ausdrücklich gemacht."
+        },
+        {
+          "de": "EINEN STUNDENTAG",
+          "he": [
+            42,
+            43
+          ],
+          "note": "מעת לעת bezeichnet die Frist von einem Zeitpunkt bis zur gleichen Stunde des Vortags. „Stundentag“ fasst beide Glieder zusammen."
+        },
+        {
+          "de": "ODERVON",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "[VORLETZTEN]",
+          "he": [],
+          "displayAt": 44,
+          "note": "„Vorletzten“ erläutert die erste der zwei Untersuchungen."
+        },
+        {
+          "de": "UNTERSUCHUNG",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "BIS ZUR",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "[LETZTEN]",
+          "he": [],
+          "displayAt": 45,
+          "note": "„Letzten“ erläutert die zweite Untersuchung."
+        },
+        {
+          "de": "UNTERSUCHUNG.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "FESTE",
+          "he": [],
+          "displayAt": 49,
+          "note": "„FESTE“ ergänzt die deutsche Formulierung bei ווסת; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "PERIODE,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 50,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "HAT SIE",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "AN IHRER",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ZEITGENUG.",
+          "he": [
+            51,
+            50
+          ],
+          "note": "Die Quelle verschmilzt „Zeit“ (שעתה) und „genug“ (דייה)."
+        },
+        {
+          "de": "R.",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "DER VESPERZEIT",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "AB",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "IN REINHEIT",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "GETRENNTHAT,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "BEFINDE SICH",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "IN DER ANNAHME",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "DER UNREINHEIT.",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "SOGAR",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 69,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "AM ZWEITEN",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [],
+          "displayAt": 69,
+          "note": "„TAGE“ ergänzt die deutsche Formulierung bei שנים; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "IHRER MENSTRUATION",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "SICH UNTERSUCHT",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "GEFUNDEN,",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "DER ABENDDÄMMERUNG",
+          "he": [
+            74,
+            75
+          ],
+          "note": "„Abenddämmerung“ gibt den idiomatischen Zeitbegriff בין השמשות („zwischen den Sonnen“) wieder."
+        },
+        {
+          "de": "ABER",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "GETRENNT HATTE,",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 78,
+          "note": "„UND“ ergänzt die deutsche Formulierung bei לאחר; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NACH",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "EINER ZEIT",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "SICH UNTERSUCHT",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "FINDET,",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "SEI",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "SIEIN",
+          "he": [
+            84,
+            85
+          ],
+          "note": "Die Quelle verbindet „sie“ und „in“. Das Pronomen und die hebräische Präposition der folgenden Statusformel haben in diesem Druckwort Anteil."
+        },
+        {
+          "de": "DER ANNAHME",
+          "he": [
+            85,
+            86
+          ],
+          "note": "Die Kaufmann-Transkription trennt בחזקת in בח und זקת. „Annahme“ gibt das über beide Indizes verteilte Nomen wieder."
+        },
+        {
+          "de": "DER REINHEIT.",
+          "he": [
+            87
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            46
+          ],
+          "reason": "אם eröffnet die Bedingung, die im Deutschen durch „hat sie“ mit Verberststellung ausgedrückt ist."
+        },
+        {
+          "he": [
+            63
+          ],
+          "reason": "זו bezeichnet die besprochene Frau erneut. Ihr deutsches Subjekt bleibt im Nebensatz mitverstanden."
+        },
+        {
+          "he": [
+            55
+          ],
+          "reason": "כל ist im generischen deutschen Relativsatz „die …“ enthalten, ohne eigenes „jede“."
+        },
+        {
+          "he": [
+            13,
+            33,
+            79
+          ],
+          "reason": "ימים bezeichnet mehrere Tage. An den beiden späteren Stellen steht dafür unbestimmt „einer Zeit“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "10:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "0a3b8e7c4bc3e1adc935fa1b92b8ec6ab5d248570a3da732f8818c46d262cd43",
+      "germanMainTextSha256": "8276e88743d475fac737646ad872f39d8ae1d1d11bf0f986243607516e278a81"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "EIN FLUSSBEHAFTETER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ODER EINE FLUSSBEHAFTETE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ERSTEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "TAGESICH",
+          "he": [
+            4,
+            3
+          ],
+          "note": "TAGESICH ist in der deutschen Quelle zusammengeschrieben. Es enthält den Tag (ביום) und das Reflexivpronomen (עצמן)."
+        },
+        {
+          "de": "UNTERSUCHT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GEFUNDEN HATTEN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 8,
+          "note": "„UND“ ergänzt die deutsche Formulierung bei ביום; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "AM",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SIEBENTEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "[SICH UNTERSUCHEN]",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Untersuchung am siebten Tag wird im Deutschen in Klammern wiederholt; Kaufmann nennt nach dem ersten Befund unmittelbar den siebten Tag."
+        },
+        {
+          "de": "UND REIN FINDEN,",
+          "he": [],
+          "displayAt": 8,
+          "note": "Auch „und rein finden“ ist für den siebten Tag bei Kaufmann elliptisch aus dem ersten Untersuchungsergebnis zu entnehmen."
+        },
+        {
+          "de": "IN",
+          "he": [],
+          "displayAt": 12,
+          "note": "„IN“ ergänzt die deutsche Formulierung bei הימים; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DEN TAGEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DAZWISCHEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNTERSUCHT HABEN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            18
+          ],
+          "note": "„So“ gibt hier die hebräische Feststellungspartikel הרי wieder."
+        },
+        {
+          "de": "BEFINDEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SICH,",
+          "he": [],
+          "displayAt": 18,
+          "note": "„SICH,“ ergänzt die deutsche Formulierung bei הרי; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 17,
+          "note": "„WIE“ ergänzt die deutsche Formulierung bei אומ'; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IN DER ANNAHME",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DER REINHEIT.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "JEHOŠUA͑",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SIE HABEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            25,
+            27
+          ],
+          "note": "Die deutsche Restriktion „nur“ vertritt die Negation אין zusammen mit אלא."
+        },
+        {
+          "de": "DEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ERSTEN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "TAG",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UND DEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SIEBENTENTAG.",
+          "he": [
+            31,
+            30
+          ],
+          "note": "Der deutsche Quelltext schließt „siebenten“ und „Tag“ in ein einziges Druckwort ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "SIE HABEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            36,
+            38
+          ],
+          "note": "Die deutsche Restriktion „nur“ vertritt die Negation אין zusammen mit אלא."
+        },
+        {
+          "de": "DEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "SIEBENTEN",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "TAG.",
+          "he": [
+            39
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            11
+          ],
+          "reason": "כל verstärkt die Gesamtheit der übrigen Tage; „Tagen dazwischen“ hat kein eigenes „alle“."
+        },
+        {
+          "he": [
+            32,
+            41
+          ],
+          "reason": "בלבד verstärkt die vorangehende Einschränkung אין … אלא. Goldschmidt drückt die Beschränkung jeweils einmal durch „nur“ aus."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "10:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "e390fcf03def1e1b75bd3078652f96024014f2ce352c019f75ffd7f91a138639",
+      "germanMainTextSha256": "ae0e1775e2d8020ed00c1ac6c92c804208e59a9019f12017a5d3d88045d6df48"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "EIN FLUSSBEHAFTETER,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINE FLUSSBEHAFTETE,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINE MENSTRUIERENDE,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EINE WÖCHNERIN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ODER EIN AUSSÄTZIGER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "GESTORBEN SIND,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 6,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "VERUNREINIGEN SIE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DURCH TRAGEN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DAS FLEISCH",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "VERWEST IST.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EIN NICHTJUDE,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DER TOT IST,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "IST REIN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 14,
+          "note": "„UND“ ergänzt die deutsche Formulierung bei מלטמא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "VERUNREINIGT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "NICHT.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "FRAUEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "STERBEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ALS MENSTRUIERENDE;",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "MENSTRUIERENDE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SEI SIE",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "NUR DANN,",
+          "he": [
+            26,
+            28
+          ],
+          "note": "„Nur dann“ fasst die negative Einschränkung אין … אלא vor der Bedingung zusammen."
+        },
+        {
+          "de": "WENN SIE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "TATSÄCHLICH",
+          "he": [],
+          "displayAt": 30,
+          "note": "„TATSÄCHLICH“ ergänzt die deutsche Formulierung bei נידה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ALS MENSTRUIERENDE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "GESTORBEN IST.",
+          "he": [
+            29
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            15
+          ],
+          "reason": "Kaufmann schränkt die Aussage beim Nichtjuden durch במשא („durch Tragen“) ein. In Goldschmidts deutschem Satz fehlt diese Bestimmung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "10:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "cc8cf510ada42430bf118d3291aa1308e3841468946ecaa70fcfa2ddf87fe429",
+      "germanMainTextSha256": "00c5fa506645d67cc80953455caeedd7c536a4916c24546f267b551d0dafbae6"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "EINE FRAU",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GESTORBEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IHR",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EIN VIERTEL[LOG]",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "BLUT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ABGEGANGEN IST,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 6,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "VERUNREINIGT ES",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "BLUTFLECK",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND VERUNREINIGT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DURCH BEZELTUNG.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ES VERUNREINIGE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "BLUTFLECK,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ES SICH",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ERST",
+          "he": [],
+          "displayAt": 20,
+          "note": "„ERST“ ergänzt die deutsche Formulierung bei משמתה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NACH IHREM TODE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "GELÖST HAT.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "JEDOCH PFLICHTET",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "BEI,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DASS,",
+          "he": [],
+          "displayAt": 24,
+          "note": "„DASS,“ ergänzt die deutsche Formulierung bei ביושבת; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "[EINE FRAU]",
+          "he": [],
+          "displayAt": 24,
+          "note": "„[EINE FRAU]“ ergänzt die deutsche Formulierung bei ביושבת; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DEM GEBÄRSTUHLE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SITZEND",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "GESTORBEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "IHR",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "EIN VIERTEL[LOG]",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "BLUT",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ABGEGANGEN IST,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "BLUTFLECK",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "VERUNREINIGE.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "SAGTE:",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DAHERVERUNREINIGT",
+          "he": [
+            39,
+            41
+          ],
+          "note": "Die deutsche Ausgabe schreibt „daher“ (לפיכך) und „verunreinigt“ (מטמא) ohne trennendes Leerzeichen."
+        },
+        {
+          "de": "ES",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "DURCH BEZELTUNG.",
+          "he": [
+            42
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4,
+            30
+          ],
+          "reason": "Die Maßeinheit „Log“ wird innerhalb des deutschen Druckwortes in Klammern ergänzt; רביעית nennt nur ein Viertel."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "10:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "58808e9e12a6b72f3b2495c01153f4d25ed84a0d670bc6de77c763966435f069",
+      "germanMainTextSha256": "cd4370eb31069faff65e7b4d8436011b23767b9fa46b68902e5e2cc00f057ddd"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "VORMALS",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SAGTEN SIE,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "REINHEITSBLUTUNG",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„Reinheitsblutung“ fasst דם „Blut“ und טהור „rein“ in einem deutschen Kompositum zusammen."
+        },
+        {
+          "de": "BEFINDLICHE FRAU",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DÜRFE",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt formuliert den erlaubenden Sinn der früheren Praxis mit einem Modalverb."
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "FÜR DAS PESAḤOPFER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UMGIESSEN;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SPÄTER ABER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SAGTEN SIE,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "GELTE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "FÜR DAS HEILIGE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [],
+          "displayAt": 15,
+          "note": "„VON“ ergänzt die deutsche Formulierung bei כמגע; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "LEICHENUNREINEN",
+          "he": [
+            17,
+            16
+          ],
+          "note": "Leichenunrein bezeichnet als Kompositum die Person, die durch einen Toten טמא מת geworden ist."
+        },
+        {
+          "de": "BERÜHRT.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            19
+          ],
+          "note": "Das allein stehende SO gibt die Zuschreibung כדברי („nach den Worten von“) verkürzt wieder."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "HILLELS;",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SOGAR",
+          "he": [],
+          "displayAt": 25,
+          "note": "„SOGAR“ ergänzt die deutsche Formulierung bei כטמא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ALS",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "LEICHENUNREINE.",
+          "he": [
+            25,
+            26
+          ],
+          "note": "Leichenunrein bezeichnet als Kompositum die Person, die durch einen Toten טמא מת geworden ist."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "היו markiert das frühere, andauernde Sagen. Der deutsche Satz hat dafür Präteritum und „vormals“."
+        },
+        {
+          "he": [
+            7
+          ],
+          "reason": "היתה drückt die frühere Praxis aus; Goldschmidt fasst die Aussage als Erlaubnis."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "10:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "b8b2c9c489b7b3a684d7ec06c1bc970327f5b9c96fcb99b10e67e451bf20419a",
+      "germanMainTextSha256": "135e17a74a8cfa629dc1da81d41af8ff678b2ea74bf00607b7557344f1b32f46"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "SIE PFLICHTEN BEI,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DASS SIE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "VOM ZEHNTEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ESSEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DARF,",
+          "he": [],
+          "displayAt": 2,
+          "note": "„DARF,“ ergänzt die deutsche Formulierung bei אוכלת; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DASS SIE",
+          "he": [],
+          "displayAt": 4,
+          "note": "„DASS SIE“ ergänzt die deutsche Formulierung bei וקוצה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DIE TEIGHEBE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ABTRENNEN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ANLEGENUND",
+          "he": [
+            6,
+            7
+          ],
+          "note": "„Anlegenund“ verbindet „anlegen“ von ומקפת mit der Konjunktion von וקורא."
+        },
+        {
+          "de": "MIT NAMEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "BENENNENDARF,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DASS,",
+          "he": [],
+          "displayAt": 10,
+          "note": "„DASS,“ ergänzt die deutsche Formulierung bei ואם; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ETWAS",
+          "he": [],
+          "displayAt": 12,
+          "note": "„ETWAS“ ergänzt die deutsche Formulierung bei מירוקה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "VON IHREM SPEICHEL",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "IHREM",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "REINHEITSBLUTE",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„Reinheitsblut“ gibt דם und טהרה als ein deutsches Nomen wieder."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EINEN LAIB",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "GEKOMMEN IST,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SEI.",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SIE BENÖTIGE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "NACHHEREINES",
+          "he": [
+            25,
+            24
+          ],
+          "note": "Das Druckwort verbindet das Adverb באחרונה und den deutschen Artikel des folgenden Nomens „Tauchbad“."
+        },
+        {
+          "de": "TAUCHBADES,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND DIE SCHULE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SIE BENÖTIGE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "NACHHER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "KEINES",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "TAUGHBADES.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8
+          ],
+          "reason": "לה bezeichnet beim Benennen die Teighebe als Empfängerin des Namens. „Mit Namen benennen“ nennt das Objekt nicht nochmals."
+        },
+        {
+          "he": [
+            7
+          ],
+          "reason": "Das mit „benennen“ verschmolzene „darf“ ist die deutsche Angabe der Erlaubnis."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "goldschmidt",
+    "ref": "10:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "ddcc1a49b54e83ccc5085154aaf1821e4be2b8f57f90ac47171ff75cc4ce8e02",
+      "germanMainTextSha256": "5746e1859ef636b6879ecf72fc086efcd3f1d07345e72ee2a4f572a0b1e6f4a2"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "6228be3eb1df39a482c00a089975aed0163c61ebc9aeb9b8aeb1e65724982718",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Übersetzung führt den Fall mit „wenn“ ein. An dieser Stelle beginnt Kaufmann die Fallbeschreibung ohne eigene Konditionalpartikel."
+        },
+        {
+          "de": "EINE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "[FRAU]",
+          "he": [],
+          "displayAt": 0,
+          "note": "„[FRAU]“ ergänzt die deutsche Formulierung bei הרואה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "AM",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ELFTEN",
+          "he": [
+            2,
+            3
+          ],
+          "note": "Das zusammengesetzte hebräische Zahlwort אחד עשר entspricht dem einen deutschen Zahlwort."
+        },
+        {
+          "de": "TAGEWAHRGENOMMEN,",
+          "he": [
+            1,
+            0
+          ],
+          "note": "Das Druckwort vereint „Tage“ (יום) mit „wahrgenommen“ (הרואה)."
+        },
+        {
+          "de": "ABENDS",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EIN TAUCHBAD GENOMMEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "displayAt": 6,
+          "note": "„DARAUF“ ergänzt die deutsche Formulierung bei ושימשה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DEN GESCHLECHTSAKT VOLLZOGEN HAT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 10,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "VERUNREINIGEN SIE,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 9,
+          "note": "„WIE“ ergänzt die deutsche Formulierung bei אומ'; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "LAGER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND SITZ,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND SIE SIND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EIN OPFER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SCHULDIG;",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [],
+          "displayAt": 17,
+          "note": "„SAGT,“ ergänzt die deutsche Formulierung bei פוטר; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "SIE SEIEN",
+          "he": [
+            17,
+            18
+          ],
+          "note": "Kaufmanns Transkription verteilt פוטרין („sprechen frei“) auf zwei Wortindizes."
+        },
+        {
+          "de": "VON",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "EINEM OPFER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "FREI.",
+          "he": [
+            17,
+            18
+          ],
+          "note": "Kaufmanns Transkription verteilt פוטרין („sprechen frei“) auf zwei Wortindizes."
+        },
+        {
+          "de": "HAT SIE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "FOLGENDEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "EIN TAUCHBAD GENOMMEN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DEN GESCHLECHTSAKT",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "VOLLZOGENUND",
+          "he": [
+            24,
+            27
+          ],
+          "note": "„Vollzogenund“ vereinigt das deutsche Verb zu ושמשה mit der folgenden Konjunktion aus ואחר."
+        },
+        {
+          "de": "DARAUF",
+          "he": [
+            27,
+            28
+          ],
+          "note": "„Darauf“ entspricht der geschlossenen zeitlichen Wendung אחר כך."
+        },
+        {
+          "de": "WAHRGENOMMEN,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 33,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "VERUNREINIGEN SIE,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 32,
+          "note": "„WIE“ ergänzt die deutsche Formulierung bei אומ'; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "LAGER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND SITZ,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UND SIE SIND",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "OPFERFREI;",
+          "he": [
+            38,
+            36
+          ],
+          "note": "Das zusammengeschriebene „Opferfrei“ enthält sowohl הקורבן als auch den Urteilsausdruck פטורין."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DIES",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SEI",
+          "he": [],
+          "displayAt": 43,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 43,
+          "note": "„NUR“ ergänzt die deutsche Formulierung bei גורגרן; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "GIER.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "SIE STIMMEN ÜBEREIN,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DASS,",
+          "he": [],
+          "displayAt": 45,
+          "note": "„DASS,“ ergänzt die deutsche Formulierung bei ברואה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "VTENN SIE",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "INNERHALB",
+          "he": [],
+          "candidateHe": [
+            46
+          ],
+          "status": "uncertain",
+          "note": "Kaufmann schreibt יום אחד עשר („Tag elf“). Goldschmidt formuliert „innerhalb der elf Tage“, also einen Zeitraum."
+        },
+        {
+          "de": "DER",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ELF",
+          "he": [
+            47,
+            48
+          ],
+          "note": "Das zusammengesetzte hebräische Zahlwort אחד עשר entspricht dem einen deutschen Zahlwort."
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ABENDS",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "EIN TAUCHBAD GENOMMEN",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "displayAt": 51,
+          "note": "„DARAUF“ ergänzt die deutsche Formulierung bei ושימשה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DEN GESCHLECHTSAKT VOLLZOGEN HAT,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "LAGER",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "UND SITZ",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "VERUNREINIGEN",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "EIN OPFER",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "SCHULDIG SIND.",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 58,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "FOLGENDEN",
+          "he": [
+            60,
+            61
+          ],
+          "note": "„Folgenden“ gibt die Fügung של אחריו („des danach Kommenden“) attributiv wieder."
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "EIN TAUCHBAD NIMMT",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "UNDDEN",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "GESCHLECHTSAKT VOLLZIEHT,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            63
+          ],
+          "note": "„So“ gibt hier die hebräische Feststellungspartikel הרי wieder."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 63,
+          "note": "Die Übersetzung ergänzt im Nominalsatz die Kopula."
+        },
+        {
+          "de": "DIES",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "ARGHEIT;",
+          "he": [
+            65,
+            66
+          ],
+          "note": "Das abstrakte „Argheit“ fasst תרבות רעה („üble Lebensart“) zusammen."
+        },
+        {
+          "de": "IHRE BERÜHRUNG",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "IHRE",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "BEIWOHNUNG",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "SIND IN DER SCHWEBE.",
+          "he": [
+            70
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            25,
+            26
+          ],
+          "reason": "Die verhüllende Fügung את ביתה („ihr Haus“) ist beim deutschen „Geschlechtsakt vollzogen“ nicht separat wiedergegeben."
+        },
+        {
+          "he": [
+            52,
+            53,
+            56
+          ],
+          "reason": "Der zweite Fall bei Kaufmann formuliert die Rechtsfolge für die Frau im Singular. Goldschmidt formuliert im Plural für beide Beteiligten."
+        }
+      ]
+    }
+  }
+]

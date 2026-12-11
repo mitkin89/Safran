@@ -1,0 +1,1883 @@
+[
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "2:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "dfa710eb4dda9b0bf9f22e74387e1a445799b4e90c6d9ed8519642c07f1d9b34",
+      "germanMainTextSha256": "c8d7adf2320340c4edef270a1ecc8e6c5f6210670b97494f721e140c7b7ce8fc"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Jede",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Hand,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "die viel",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "untersucht,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "bei Frauen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "zu loben,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "aber bei Männern",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "verdient sie abgehackt zu werden.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "den Taubstummen,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "den Irrsinnigen,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "den Blinden",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "den",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Geistesgestörten",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„Geistesgestörten“ gibt שמטרפה דעתה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "vollsinnige",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Frauen",
+          "he": [],
+          "displayAt": 18,
+          "note": "„Frauen“ ergänzt im Deutschen den Satz bei פיקחות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "zur Verfügung",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "stehen,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 19,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "können diese",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "versorgen,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und sie",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "können",
+          "he": [],
+          "displayAt": 22,
+          "note": "„können“ ergänzt im Deutschen den Satz bei אוכלות, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "von Priesterhebe",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "genießen.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Es ist die Art",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "der Töchter",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Israels,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "den ehelichen Verkehr",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "unter Anwendung von",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "(Untersuchungs) tüchern",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "zu pflegen,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "für ihn,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "einem",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "für sich.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Die Gewissenhaften",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "versorgen",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "sich",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "mit einem dritten,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "das Haus",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "herzurichten.",
+          "he": [
+            39
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            38
+          ],
+          "reason": "ואחד („und eines“) steht zusätzlich vor der Zweckangabe „um das Haus herzurichten“. Das Deutsche drückt dieses weitere Tuch nicht eigens aus."
+        },
+        {
+          "he": [
+            40
+          ],
+          "reason": "את steht ohne deutsche Einzelentsprechung beim Akkusativ."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "2:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "e87d295c29a5e72a6160d819a88d2261b9dfce7858d97b6cb0caf076d9435326",
+      "germanMainTextSha256": "a41469e6c07275922b9e91c649f6e82060ab79b23fc894db45cdcd65757271da"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Findet man",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "(Blut)",
+          "he": [],
+          "displayAt": 0,
+          "note": "„(Blut)“ ergänzt im Deutschen den Satz bei נימצא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "auf",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "seinem",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "(Tuch),",
+          "he": [],
+          "displayAt": 2,
+          "note": "„(Tuch),“ ergänzt im Deutschen den Satz bei שלו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 3,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "sind sie unrein",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und müssen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ein Opfer",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "bringen.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Findet man es",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ihrem",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sofort,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 10,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "sind sie unrein",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "und müssen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ein Opfer",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "bringen.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Findet man es",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "auf",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ihrem",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "nach",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "einiger Zeit,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 18,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "gelten sie als",
+          "he": [],
+          "displayAt": 18,
+          "note": "„gelten sie als“ ergänzt im Deutschen den Satz bei טמאין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "zweifelhaft",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "unrein",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "und sind frei",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "dem Opfer.",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "2:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8d20480d06a67b029a27e08be16767258b998244a0b895448fc00cea4b00e4ac",
+      "germanMainTextSha256": "69fdc64e7a51092ebceebc47f39c060b50dd21c72fe08435ec72ea75ec7a3979"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Was",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "heißt",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "„nach",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "einiger Zeit“",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "(Soviel Zeit), wie ausreicht,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "dass sie",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Bett",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "steigt,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ihr „Antlitz“",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "abwischen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "kann!",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Nachher",
+          "he": [
+            11,
+            12
+          ],
+          "note": "„Nachher“ gibt ואחר כך als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "verunreinigt sie",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "24 Stunden",
+          "he": [
+            14,
+            15
+          ],
+          "note": "„24 Stunden“ gibt מעת לעת als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "rückwärts,",
+          "he": [],
+          "displayAt": 14,
+          "note": "„rückwärts,“ ergänzt im Deutschen den Satz bei מעת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "verunreinigt",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "aber nicht",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ihren Gatten.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Sie verunreinigt",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "displayAt": 23,
+          "note": "„auch“ ergänzt im Deutschen den Satz bei מטמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "ihren Gatten.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Es geben aber",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "dem R.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "zu,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "dass sie",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ihren Gatten",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "verunreinigt,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "wenn sie",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "einen Fleck",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "sieht.",
+          "he": [
+            30
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            9,
+            18,
+            24,
+            34
+          ],
+          "reason": "את ist als Objektmarkierung im deutschen Kasus berücksichtigt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "2:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "28a1f74e1b92c1faa3d7eb43769d9ac0b19598bc0cbd299aadac15d014eca74c",
+      "germanMainTextSha256": "8df415c4c2386b135ac17e19349809b346668d79ad42f62dd819c064cc3b05d6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Alle",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Frauen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "stehen in der Annahme,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "für ihre Gatten",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "rein zu sein.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Auch",
+          "he": [],
+          "displayAt": 5,
+          "note": "„Auch“ ergänzt im Deutschen den Satz bei הבאין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die Frauen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "der Männer,",
+          "he": [],
+          "displayAt": 5,
+          "note": "„der Männer,“ ergänzt im Deutschen den Satz bei הבאין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "der Reise",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "kommen,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "stehen in der Annahme,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "für sie",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "rein zu sein.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "Bet",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Schammai",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Sie hat",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "für",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "jeden",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ehelichen Verkehr",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "(Untersuchungs)tücher",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "nötig,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "sie pflegen den Verkehr",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "beim Scheine",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "des Lichtes.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Bet",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Hillel",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "es genügen ihr",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "(Untersuchungs) tücher",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "für die ganze",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Nacht.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            21
+          ],
+          "reason": "Die Wiederholung ותשמיש („und Verkehr“) verstärkt כל; das Deutsche schreibt nur „jeden ehelichen Verkehr“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "2:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ab597de01439a4dbf3f795c2dbe352ce1313eb5fa78ffea6dc0f49bd255cb40d",
+      "germanMainTextSha256": "7311a6616cdac2ed912b90fa1978039b57f2318ee0e70c9e0d9fe85a50de50f4"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Weisen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "wandten",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "für die Frau",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "bildliche Ausdrücke",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "an:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "die Kammer,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "der Vorraum",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und das Obergemach.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Das Blut",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "der Kammer",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ist unrein.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Findet sich",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "(Blut)",
+          "he": [],
+          "displayAt": 10,
+          "note": "„(Blut)“ ergänzt im Deutschen den Satz bei נימצא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "im Vorraum,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 12,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "gilt es,",
+          "he": [],
+          "displayAt": 13,
+          "note": "„gilt es,“ ergänzt im Deutschen den Satz bei טמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "(trotzdem)",
+          "he": [],
+          "displayAt": 12,
+          "note": "„(trotzdem)“ ergänzt im Deutschen den Satz bei ספיקו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "ein Zweifel vorliegt,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "als unrein,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "weil anzunehmen ist,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "dass es",
+          "he": [],
+          "displayAt": 14,
+          "note": "„dass es“ ergänzt im Deutschen den Satz bei שחזקתו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "von",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "der Quelle",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "kommt.",
+          "he": [],
+          "displayAt": 15,
+          "note": "„kommt.“ ergänzt im Deutschen den Satz bei מן, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "2:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "003f59f875f5743d7d9dd0176706d5983b2eaa3c56001614b06dc344817bdd1f",
+      "germanMainTextSha256": "a8dcc2fc7bec07c359c0ee71b65880be9b2e61166117de52e696a94c13015950"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Fünf",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Blut",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "(arten",
+          "he": [],
+          "displayAt": 1,
+          "note": "„(arten“ ergänzt im Deutschen den Satz bei דמים, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": ")",
+          "he": []
+        },
+        {
+          "de": "sind",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "bei der Frau",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "unrein:",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "das rote",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "(Blut),",
+          "he": [],
+          "displayAt": 5,
+          "note": "„(Blut),“ ergänzt im Deutschen den Satz bei האדום, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "das schwarze,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "safranfarbige,",
+          "he": [
+            7,
+            8
+          ],
+          "note": "„safranfarbige,“ gibt וכקרן קורקום als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "das",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "erdwasserartige",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„erdwasserartige“ gibt וכמימי אדמה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "und das (von der Farbe) verdünnten Weines.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Bet",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Schammai",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "das",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "(von der Farbe)",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "des",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Mangoldwassers",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            16,
+            17
+          ],
+          "note": "תלתן ist Bockshornklee. „Mangoldwasser“ nennt eine andere Pflanze."
+        },
+        {
+          "de": "und der Brühe",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "gebratenen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Fleisches,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "während Bet",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Hillel",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "es",
+          "he": [],
+          "displayAt": 24,
+          "note": "„es“ ergänzt im Deutschen den Satz bei מטהרין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "für rein",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "erklären.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Gelbliche",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "(Flüssigkeit)",
+          "he": [],
+          "displayAt": 25,
+          "note": "„(Flüssigkeit)“ ergänzt im Deutschen den Satz bei והירוק, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Akabja",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ben",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Mahalalel",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "für unrein,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "während sie",
+          "he": [],
+          "displayAt": 31,
+          "note": "„während sie“ ergänzt im Deutschen den Satz bei מטהרין, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "für rein erklären.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Meir",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sagte:",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "(auch",
+          "he": [],
+          "displayAt": 36,
+          "note": "„(auch“ ergänzt im Deutschen den Satz bei אינו, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": ")",
+          "he": []
+        },
+        {
+          "de": "nicht",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "als",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Fleck",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "verunreinigt,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 40,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "muss sie",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "(doch",
+          "he": [],
+          "displayAt": 40,
+          "note": "„(doch“ ergänzt im Deutschen den Satz bei מטמא, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": ")",
+          "he": []
+        },
+        {
+          "de": "als",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Flüssigkeit",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "verunreinigen.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Jose",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "weder",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "so",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "so.",
+          "he": [
+            49
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            23
+          ],
+          "reason": "Die Redeeinleitung אומ׳ bei Bet Hillel steht nicht zusätzlich neben „erklären“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Niddah",
+    "version": "hoffmann",
+    "ref": "2:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext und Einzelwörter des Kaufmann-Textes geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8020c9c4c28f78835a31fc27bae6e3af1aa457d00d439d7130701c5682af7117",
+      "germanMainTextSha256": "47ca3342e7655b89c9b90be25b0bd97cb0aa991936f806aa3cdcaa937fc73992"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "1126ff79decb2e77fbd3831e2d4ab3738527744e570814b9ff4a0c874d6c3588",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Was",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "heißt",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "„rot“",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "?",
+          "he": []
+        },
+        {
+          "de": "Wie das Blut",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "der Wunde.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "„Schwarz“",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "wie",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "getrocknete",
+          "he": [],
+          "displayAt": 6,
+          "note": "„getrocknete“ ergänzt im Deutschen den Satz bei כחרת, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Tinte.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Noch dunkler ist unrein,",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Berliner Fassung setzt vor dem schwächeren Farbton eine Aussage über den dunkleren Ton. Kaufmann hat nur דיהא מיכן טהור („blasser als dieser ist rein“)."
+        },
+        {
+          "de": "schwächer",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Und „wie die",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "Safranfärbe“,",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Safranfärbe“,“ gibt וכקרן קורקום als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "wie die ausgesprochene.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Und wie",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "„Erdwasser“",
+          "he": [
+            15,
+            16
+          ],
+          "note": "„„Erdwasser““ gibt וכמימי אדמה als gemeinsamen deutschen Ausdruck wieder."
+        },
+        {
+          "de": "aus der Ebene",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Bet",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Kerem",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "und zwar, wenn man",
+          "he": [],
+          "displayAt": 20,
+          "note": "„und zwar, wenn man“ ergänzt im Deutschen den Satz bei מיצף, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "darüber fließen lässt.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Und „wie verdünnter Wein“",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Drittel",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Wasser",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "und ein",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "Drittel",
+          "he": [],
+          "displayAt": 26,
+          "note": "„Drittel“ ergänzt im Deutschen den Satz bei ואחד, ohne hier ein eigenes hebräisches Wort wiederzugeben."
+        },
+        {
+          "de": "Wein,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Saronswein.",
+          "he": [
+            29,
+            30
+          ],
+          "note": "„Saronswein.“ gibt היין השרוני als gemeinsamen deutschen Ausdruck wieder."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8
+          ],
+          "reason": "Der ausdrückliche Vergleich מיכן („als dieser“) bleibt im deutschen Komparativ implizit."
+        },
+        {
+          "he": [
+            13,
+            14
+          ],
+          "reason": "„Die ausgesprochene“ fasst den besonderen Farbton zusammen. שיש בו („den es darin gibt“) wird ausgelassen."
+        }
+      ]
+    }
+  }
+]

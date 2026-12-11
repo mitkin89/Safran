@@ -1,0 +1,2322 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "12:1",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8dacc3de906ef8d318dd5df653f977dc2f16e10a49878d567b08f1c3450bc575",
+      "germanMainTextSha256": "a211b6c7c76241d0535df21a35860c14f8810e715afbbe1578bfeb23f1c38783"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Der Ring",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "des Menschen",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig;",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Ausgabe ergänzt „aber“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "ein Ring",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "für Vieh",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "oder für Geräte",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und sonstige",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Ringe",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sind rein,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "der Balken",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "für Pfeile",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der",
+          "he": [],
+          "displayAt": 13,
+          "note": "„der“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "für Gefangene aber",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Das Halseisen",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Eine Kette,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "an der",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ein Schloss",
+          "he": [
+            20,
+            21
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile בית נעילה."
+        },
+        {
+          "de": "sich befindet,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "dagegen",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Ausgabe ergänzt „dagegen“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "ist",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "die, welche",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "zum Binden",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "dient,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "rein.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Die Kette",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "der Getreide-Händler",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "die",
+          "he": [],
+          "displayAt": 29,
+          "note": "„die“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "der Privatleute",
+          "he": [
+            29,
+            30
+          ],
+          "note": "„der Privatleute“ fasst die Kaufmann-Wörter ושלבעלי בתים in einer deutschen Bezeichnung zusammen."
+        },
+        {
+          "de": "aber",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Es sagt",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Jose:",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Wann",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "gilt dies?",
+          "he": [],
+          "displayAt": 35,
+          "note": "„gilt dies?“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "displayAt": 39,
+          "note": "„nur“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "ein",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Schlüssel",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "daran",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die Ausgabe ergänzt „daran“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "ist,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "sind",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "deren",
+          "he": [],
+          "displayAt": 42,
+          "note": "„deren“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "zwei",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "oder",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "hat man",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ans Ende",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "eine Schnecke",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "angebracht,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 48,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist sie verunreinigungsfähig.",
+          "he": [
+            48
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7
+          ],
+          "reason": "כל („alle“) ist vor „sonstige Ringe“ nicht ausdrücklich übersetzt."
+        },
+        {
+          "he": [
+            41
+          ],
+          "reason": "Wenn אם wird durch die Inversion „sind … zwei“ ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "12:2",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ac5063d871a810889db8fb1977430b29ef1d2acb639f5faf56a55a1df2be2c57",
+      "germanMainTextSha256": "80c1d79f5c2b80b685550697ee8925cf44724feee89dfff8464ccf365d1853e9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Der",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Wage-Balken",
+          "he": [
+            0,
+            1
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile קנה מאזנים."
+        },
+        {
+          "de": "der Wollkämmer",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "wegen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "der Haken,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "der",
+          "he": [],
+          "displayAt": 6,
+          "note": "„der“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "der Privatleute",
+          "he": [
+            6,
+            7
+          ],
+          "note": "„der Privatleute“ fasst die Kaufmann-Wörter ושלבעלי בתים in einer deutschen Bezeichnung zusammen."
+        },
+        {
+          "de": "ist",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "nur,",
+          "he": [],
+          "displayAt": 8,
+          "note": "„nur,“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "wenn",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Haken",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "daran",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sind,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Die Tragstange",
+          "he": [],
+          "candidateHe": [
+            13
+          ],
+          "status": "uncertain",
+          "note": "Die Ausgabe bezeichnet hier den ganzen Tragebalken. אונקלי ist der Haken an der Stange. Die sachliche Zuordnung ist enger als die deutsche Bezeichnung."
+        },
+        {
+          "de": "der Lastträger",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ist rein,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "die",
+          "he": [],
+          "displayAt": 16,
+          "note": "„die“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "der Gewürzkrämer",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Nur",
+          "he": [],
+          "displayAt": 22,
+          "note": "„Nur“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "der von den Gewürzkrämern",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "vorn",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "getragene Behälter",
+          "he": [],
+          "displayAt": 22,
+          "note": "„getragene Behälter“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "ist verunreinigungsfähig,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "der hinten",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "getragene",
+          "he": [],
+          "displayAt": 24,
+          "note": "„getragene“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Der Haken",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "einer Bettstelle",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "der",
+          "he": [],
+          "displayAt": 29,
+          "note": "„der“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "der Bettstangen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Der (Haken)",
+          "he": [],
+          "displayAt": 31,
+          "note": "„Der (Haken)“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "am Kasten",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "der",
+          "he": [],
+          "displayAt": 33,
+          "note": "„der“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "der Fischreuse",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "Der",
+          "he": [],
+          "displayAt": 35,
+          "note": "„Der“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "des Tisches",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "der",
+          "he": [],
+          "displayAt": 37,
+          "note": "„der“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "am",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "hölzernen",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Leuchter",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "Dies",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ist",
+          "he": [],
+          "displayAt": 40,
+          "note": "„ist“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "die Regel:",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Jeder (Haken),",
+          "he": [],
+          "displayAt": 42,
+          "note": "„Jeder (Haken),“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "der",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "mit Verunreinigungsfähigem",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "verbunden ist,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "mit Reinem",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "verbundene",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "Alle aber,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "einzeln",
+          "he": [
+            49,
+            50
+          ],
+          "note": "„einzeln“ fasst die Kaufmann-Wörter אחת ואחת in einer deutschen Bezeichnung zusammen."
+        },
+        {
+          "de": "für sich",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "allein,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "sind rein.",
+          "he": [
+            53
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "12:3",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f782a280f6b77d809d6c7be268a036009efe65a31298202be9fca56e3a80a233",
+      "germanMainTextSha256": "c4dbf001a39be057ab39531b1fced7caf975391e812a212a3d89acc08782bd77"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Den",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "metallenen",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Deckel",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "des Korbes",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "der Hausherren",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„der Hausherren“ fasst die Kaufmann-Wörter שלבעלי בתים in einer deutschen Bezeichnung zusammen."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Rabban",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Gamliel",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "für verunreinigungsfähig;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "die Weisen aber",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "erklären ihn für rein;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "der",
+          "he": [],
+          "displayAt": 10,
+          "note": "„der“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "der Ärzte",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Ausgabe ergänzt „aber“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "ist verunreinigungsfähig.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Die Türe",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "am Schranke",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "der Hausherrn",
+          "he": [
+            14,
+            15
+          ],
+          "note": "„der Hausherrn“ fasst die Kaufmann-Wörter שלבעלי בתים in einer deutschen Bezeichnung zusammen."
+        },
+        {
+          "de": "ist rein,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "die an dem",
+          "he": [],
+          "displayAt": 17,
+          "note": "„die an dem“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "der",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Ärzte",
+          "he": [],
+          "candidateHe": [
+            18
+          ],
+          "status": "uncertain",
+          "note": "Die Berliner Ausgabe hat hier „Ärzte“, Kaufmann רוכלין („Krämer“). Beim Deckel im vorigen Satz stehen tatsächlich die Ärzte."
+        },
+        {
+          "de": "ist verunreinigungsfähig.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Die Zangen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "sind verunreinigungsfähig,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "die Herdeisen",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "sind rein.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Der Skorpion",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "an",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Ausgabe ergänzt „an“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "der Ölkelter",
+          "he": [
+            25,
+            26
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile בית הבד."
+        },
+        {
+          "de": "ist verunreinigungsfähig,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "die Haken",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "an den Wänden",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "sind rein.",
+          "he": [
+            30
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "12:4",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "fb01fdb97d70e6911f54ccb4a46f72544d9274f107031a05c599589c348af06b",
+      "germanMainTextSha256": "6dd8fcaf1b6bc029674e3015af45ed5bafa8f7a91d85671b796d93d1fd9cfabc"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Die Lanzette",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "des Aderlassers",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig;",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "der Stift",
+          "he": [],
+          "displayAt": 3,
+          "note": "„der Stift“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "an der",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "Sonnenuhr",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile שלאבן שעות."
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Zadok",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "erklärt ihn für verunreinigungsfähig.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Der Nagel",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "des Webers",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig;",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "den Kasten",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der Gräupner",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Zadok",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "für verunreinigungsfähig,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "erklären ihn für rein.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 19,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "dessen",
+          "he": [],
+          "displayAt": 20,
+          "note": "„dessen“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "Wagen",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "von Metall",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 22,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er verunreinigungsfähig.",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "12:5",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "fa0ce92f6e6abf70392807d2cbb82d3ec012ceef7d28c90a7ba79c6b5605a71a",
+      "germanMainTextSha256": "deb11fdda148a4a57f8238c61b1f96397ee56b11768d8c0d0c6d635b5c0da82e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Ein Nagel,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "den man zugerichtet hat,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "auf-",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und zuzuschliessen,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ist verunreinigungsfähig;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "der, welcher",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "blos",
+          "he": [],
+          "displayAt": 8,
+          "note": "„blos“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "behufs",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Merkzeichens",
+          "he": [],
+          "candidateHe": [
+            8
+          ],
+          "status": "uncertain",
+          "note": "לשמירה bedeutet „zur Bewachung/Sicherung“. Die Ausgabe nennt ein „Merkzeichen“ als Zweck."
+        },
+        {
+          "de": "angebracht wird,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ist rein.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Einen Nagel,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "den man zugerichtet hat,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ein Fass",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "zu",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "öffnen,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Akiba",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "für verunreinigungsfähig;",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "die Weisen aber",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "erklären ihn für rein,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "man ihn geschmiedet hat.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Der Nagel",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "des Geldwechslers",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ist rein;",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "Zadok",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "erklärt ihn für verunreinigungsfähig.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "Drei",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Dinge",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Zadok",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "für verunreinigungsfähig,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "und die Weisen",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "erklären sie für rein:",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Den Nagel",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "des Geldwechslers,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "den Kasten",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Gräupner",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "und den Stift",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "an der",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "Sonnenuhr;",
+          "he": [
+            43,
+            44
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile שלאבן שעות."
+        },
+        {
+          "de": "diese",
+          "he": [],
+          "displayAt": 47,
+          "note": "„diese“ nennt den aus dem vorhergehenden Satz übernommenen Gegenstand nochmals."
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "Zadok",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "für verunreinigungsfähig,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "und die Weisen",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "erklären sie für rein.",
+          "he": [
+            49
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            15
+          ],
+          "reason": "Das hebräische Objektzeichen ist im deutschen Satz nicht gesondert bezeichnet."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "12:6",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "5dd567eb38e3c52e1dc454510abd823c02a426759b8f50f945fe4a3be848410c",
+      "germanMainTextSha256": "e29c1b4f400dc7a19eb99931e15b9999494b551e0693b59ecba3dc0a19344d74"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Vier",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Dinge",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "erklärt",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Gamliel",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "für verunreinigungsfähig,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "und die Weisen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "erklären sie für rein:",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Den",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Metall-Deckel",
+          "he": [
+            7,
+            9
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile כסוי שלמתכת."
+        },
+        {
+          "de": "des Korbes",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "der Hausherrn,",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„der Hausherrn,“ fasst die Kaufmann-Wörter שלבעלי בתים in einer deutschen Bezeichnung zusammen."
+        },
+        {
+          "de": "den Henkel",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "der Striegel,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "noch nicht fertige",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "Metall-Gefässe",
+          "he": [
+            15,
+            16,
+            17
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile כלי מתכ ות."
+        },
+        {
+          "de": "und",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "eine",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "in zwei Teile",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "geteilte",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Tafel.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Doch gestehen",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "dem R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Gamliel",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "zu,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "dass, wenn",
+          "he": [],
+          "displayAt": 26,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "eine Tafel",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "in zwei Stücke",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "geteilt ist,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "von denen",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die Ausgabe ergänzt „von denen“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "eines",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "grösser",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "als",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die Ausgabe ergänzt „als“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "das andere",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ist,",
+          "he": [],
+          "displayAt": 29,
+          "note": "„ist,“ ergänzt das Prädikat des hebräischen Nominalsatzes."
+        },
+        {
+          "de": "das grössere",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "und das kleinere",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "rein ist.",
+          "he": [
+            35
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            31
+          ],
+          "reason": "קטן („klein“) ist in „grösser als das andere“ nur durch die Komparativkonstruktion impliziert."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "12:7",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "a87159da14f950d9b436b4befc231e9fd7f4c9d5684da2da7f63e2eb7e86c24f",
+      "germanMainTextSha256": "b9197730b136b892d334314e3c1c30103449a8239b00d5bc4f53c03a86ef1dbe"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Wenn",
+          "he": [],
+          "displayAt": 1,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "ein Denar",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ungiltig geworden ist",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "und man ihn zugerichtet hat,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "um ihn",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "einem kleinen Mädchen",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "an den Hals",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "zu hängen,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 6,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "ist er verunreinigungsfähig.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "Ebenso",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die Ausgabe ergänzt „Ebenso“ für den deutschen Satzanschluss."
+        },
+        {
+          "de": "ist",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ein Sela,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "der ungiltig geworden",
+          "he": [
+            8,
+            9
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile שניפסל ה."
+        },
+        {
+          "de": "und zugerichtet worden ist,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "zu wägen,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "verunreinigungsfähig.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Bis",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "wieviel",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "kann ihm abgehen,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "man",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ihn",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "displayAt": 20,
+          "note": "„noch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "behalten",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "kann?",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Bis auf",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Denare.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "Ist er",
+          "he": [],
+          "displayAt": 25,
+          "note": "Der deutsche Konditionalsatz macht die vorausgesetzte Fallbedingung ausdrücklich."
+        },
+        {
+          "de": "weniger,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "so",
+          "he": [],
+          "displayAt": 27,
+          "note": "„so“ leitet in der deutschen Fassung den Nachsatz ein."
+        },
+        {
+          "de": "muss er zerschnitten werden.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "Das isolierte ק׳ zwischen להיות und שוקל hat in der Ausgabe keine gesicherte eigene Wiedergabe."
+        },
+        {
+          "he": [
+            26
+          ],
+          "reason": "מיכן („als dies“) steckt im Komparativ „weniger“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "hoffmann",
+    "ref": "12:8",
+    "fullUnit": true,
+    "scope": "Berliner Haupttext am Kaufmann-Text wortweise geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "3794361736bd8dc86cc674317434e08ef53163f516029561e92b20b150cf6e42",
+      "germanMainTextSha256": "4a415e173e83bd34990f5f75ca0c47238a47174e3a585ac2a3ecf2f8a860297b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-10",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-10",
+      "editionTextHash": "12db9347e15026668b613515a77d8dfe96e0311185cdfaa986df67810df381c0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Das Federmesser,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "die Feder,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "das Senkblei,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "die Gewichte,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "die Pressplatten",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "das Lineal",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und die Liniertafel",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "sind verunreinigungsfähig.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Auch alle",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "noch nicht fertigen",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "hölzernen",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Geräte",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "sind verunreinigungsfähig",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ausser",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "den von Buchsbaumholz.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Jehuda",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Auch",
+          "he": [],
+          "displayAt": 18,
+          "note": "„Auch“ erläutert hier den aus dem Zusammenhang vorausgesetzten Sachverhalt."
+        },
+        {
+          "de": "die von",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Ölbaum-Reisern",
+          "he": [
+            18,
+            19
+          ],
+          "note": "Das deutsche Wort umfasst die im Kaufmann-Text getrennt geschriebenen Bestandteile גרופית שלזית."
+        },
+        {
+          "de": "sind rein,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "es sei denn,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "dass man diese gesotten hat..",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

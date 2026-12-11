@@ -1,0 +1,2910 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "19:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "85953a0080fd44ae424ddf152255941d02757fdb4880c1b099c839a4d7368852",
+      "germanMainTextSha256": "69c27d594a44d86786500c6e284f1eefa5207d97e1b8f6a4dfd18fc83261e076"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT MAN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DAS BETT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "AUSEINANDERGENOMMEN,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UM ES UNTERZUTAUCHEN,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DIE STRICKE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VON WANN AB",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GILT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DER STRICK",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "MIT DEM BETTE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "VERBUNDEN?",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SOBALD MAN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "MASCHENREIHEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "GEFLOCHTEN HAT.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "KNOTEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EINWÄRTS",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND WAS",
+          "he": [],
+          "displayAt": 21,
+          "note": "Goldschmidt wiederholt mit „und was“ das Subjekt zur zweiten Richtungsangabe; Kaufmann beginnt direkt mit מן."
+        },
+        {
+          "de": "VOM",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "KNOTEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "AUSWÄRTS,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DIE ENDEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DES KNOTENS",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SOWEIT SIE FÜR DIESEN ERFORDERLICH SIND,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "IST UNREIN.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WIEVIEL",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "HEISST",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ERFORDERLICH?",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "FINGERBREITEN.",
+          "he": [
+            37
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "את kennzeichnet das Bett als direktes Objekt."
+        },
+        {
+          "he": [
+            13
+          ],
+          "reason": "בה bezeichnet das Bett als Ort des Flechtens. Bei Goldschmidt ist es aus dem Zusammenhang zu ergänzen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "19:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "7c12b5564885315dbef7269d3a799c397d032e9e4206cf77df640f8a704f7ff2",
+      "germanMainTextSha256": "a4dea34985845e9d536168a05759ea6357d27383e852d4a8f2d6c06fad7b82d7"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "BETTE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HERAUSRAGENDE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "STRICK",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            4
+          ],
+          "note": "עד bedeutet „bis“ fünf Handbreiten. Goldschmidts „bei“ bezeichnet die Grenze weniger ausdrücklich."
+        },
+        {
+          "de": "[EINER LÄNGE VON]",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Klammer „[einer Länge von]“ erläutert, welches Maß am Strick bestimmt wird."
+        },
+        {
+          "de": "FÜNF",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HANDBREITEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "BEI FÜNF",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ZEHN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 12,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "VON ZEHN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND DARÜBER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "MIT DIESEM",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "PFLEGTE MAN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DAS PESAḤLAMM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ANZUBINDEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DIE BETTEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "HINABZULASSEN.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            17,
+            20
+          ],
+          "reason": "את kennzeichnet die Pessachlämmer und die Betten als direkte Objekte."
+        },
+        {
+          "he": [
+            18
+          ],
+          "reason": "הפסחין steht in Kaufmann im Plural, bei Goldschmidt steht „das Pesaḥlamm“ im Singular."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "19:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "20b5365e804bd2f4d7e3a517ca0698c345ee98b4d6e8abac1559879a46aab4ca",
+      "germanMainTextSha256": "b9b9769210393c4c3461a68421b7739a037970c3337b67523072201021f86430"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUS",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DEM BETTE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HERAUSRAGENDE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "GURTBEI",
+          "he": [
+            0,
+            4
+          ],
+          "note": "GURTBEI verbindet den Gurt מיזרן mit der Einleitung zur Maßangabe כל שהוא."
+        },
+        {
+          "de": "JEDER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "GRÖSSE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SO",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "MEÍR.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die deutsche Partikel markiert ausdrücklich das Verhältnis der genannten Fälle. Kaufmann reiht die Glieder hier ohne diese Partikel aneinander."
+        },
+        {
+          "de": "BIS",
+          "he": [],
+          "displayAt": 12,
+          "note": "„Bis“ macht die Grenze ausdrücklich. Kaufmann nennt direkt die Zahl."
+        },
+        {
+          "de": "ZEHN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "HANDBREITEN.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DAS ÜBERBLEIB SEL",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "EINES GURTES",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "[IST UNREIN]",
+          "he": [],
+          "displayAt": 16,
+          "note": "Das Urteil „ist unrein“ steht in deutschen Klammern; Kaufmann nennt nur das erforderliche Maß des Restes."
+        },
+        {
+          "de": "BEI",
+          "he": [],
+          "displayAt": 16,
+          "note": "„Bei“ leitet das unmittelbar folgende hebräische Maß verbal ein."
+        },
+        {
+          "de": "SIEBEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HANDBREITEN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WORAUS",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "HALTEGURTFÜR",
+          "he": [
+            20,
+            21
+          ],
+          "note": "HALTEGURTFÜR enthält den Gurt חבק und die durch ל־ bezeichnete Zweckangabe zum Esel."
+        },
+        {
+          "de": "EINEN ESEL",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "MACHEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "KANN.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "19:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "2849ee6e95bd5ea427c0ec5532c7660be0d498f69aaf4e17e48f4fc5ea7b3c31",
+      "germanMainTextSha256": "d0dc5c610d5a6618361e7d169b18e6c4c95b950d6ddb76fe3f6de84e30991c53"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WIRD",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EIN FLUSSBEHAFTETER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "BETTE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND DEM",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "GURTE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "GETRAGEN,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "MACHT DIESER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GRADE",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die hebräische Zahl steht absolut. „Grade“ erläutert die Unreinheitsstufen."
+        },
+        {
+          "de": "UNREINUND",
+          "he": [
+            6,
+            8
+          ],
+          "note": "UNREINUND enthält die Verunreinigung מטמא und das Waw des nächsten Verbs ופוסל."
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UNTAUGLICH",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SO",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "MEÍR.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DER FLUSSBEHAFTETE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "BETTE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND DEM GURTE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "GETRAGEN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "MACHE ER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ZEHN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "HANDBREITEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "GRADE",
+          "he": [],
+          "displayAt": 24,
+          "note": "„Grade“ erklärt die allein stehende Zahl auch in der Entscheidung R. Joses."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UNTAUGLICH,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "VON ZEHN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND DARÜBER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die deutsche Partikel markiert ausdrücklich das Verhältnis der genannten Fälle. Kaufmann reiht die Glieder hier ohne diese Partikel aneinander."
+        },
+        {
+          "de": "MACHE ER",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "GRAD",
+          "he": [],
+          "displayAt": 30,
+          "note": "„Grad“ verdeutlicht die abkürzende Zahl אחד."
+        },
+        {
+          "de": "UNREINUND",
+          "he": [
+            29,
+            31
+          ],
+          "note": "UNREINUND schließt auch hier das Waw von ופוסל ein."
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "WIRD ER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die deutsche Partikel markiert ausdrücklich das Verhältnis der genannten Fälle. Kaufmann reiht die Glieder hier ohne diese Partikel aneinander."
+        },
+        {
+          "de": "VOM",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "GURTE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "GETRAGEN,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 37,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "INNERHALB",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ZEHN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "[HANDBREITEN],",
+          "he": [],
+          "displayAt": 36,
+          "note": "„Handbreiten“ wird in der letzten Fallbeschreibung aus dem vorherigen Urteil ergänzt."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 39,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 40,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "AUSSERHALB",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ZEHN,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            41
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "19:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "629ba23657b02e74f73fec8e7e5d4b543e35ad5144b35731707de631e50216d1",
+      "germanMainTextSha256": "9bec638e0d6d3b6e831016387500c090aa6be223b281cdd14880032a310d2036"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 1,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "EIN BETT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND MAN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EINEN GURT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "GEWICKELT HAT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GANZEDURCH",
+          "he": [
+            7,
+            9
+          ],
+          "note": "GANZEDURCH enthält כולה („das Ganze“) und die Einleitung der Unreinheitsart מדרס."
+        },
+        {
+          "de": "AUFTRETEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "NIMMT MAN IHN AB,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "JENES",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND DER GURT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DURCH BERÜHRUNG",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DES DURCH AUFTRETEN UNREINEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "[UNREIN].",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die eckige Klammer ergänzt das nur als Kontrast mitgenannte Urteil „unrein“ für den Gurt."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 17,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "IHM",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SIEBENTÄGIGE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNREINHEITANHAFTET",
+          "he": [
+            19,
+            18
+          ],
+          "note": "UNREINHEITANHAFTET enthält das Substantiv טומאת und den durch טמאה beschriebenen Zustand."
+        },
+        {
+          "de": "UND MAN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "EINEN GURT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "GEWICKELT HAT,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DAS GANZE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SIEBENTÄGIG",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            27
+          ],
+          "note": "Im zweiten Urteil steht hier bei Kaufmann מדרס („Auftreten“). Goldschmidt hat, entsprechend der vorausgesetzten und anschließenden Unreinheit, „siebentägig“."
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "NIMMT MAN IHN AB,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "JENES",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SIEBENTÄGIG",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND DER GURT",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "BIS ZUM ABEND",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 37,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "ES",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "BIS ZUM ABEND",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "WAR",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UND MAN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "EINEN GURT",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "GEWICKELT HAT,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 45,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "DAS GANZE",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "BIS ZUM ABEND",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "NIMMT MAN IHN AB,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "JENES",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "BIS ZUM ABEND",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "UND DER GURT",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            54
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            26,
+            31,
+            35,
+            39,
+            46,
+            51
+          ],
+          "reason": "Das hebräische Substantiv טומאת oder טמאת wiederholt nach „unrein“ die Unreinheit. Deutsch wird ihre jeweilige Art oder Dauer angeschlossen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "19:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "f769253794768c023a1552e19a70a8669cea0dd3b005d21b75d7c7eeeb281287",
+      "germanMainTextSha256": "1137ac4f21ab594415b4846bf9f6f1e5731eaf778f459665c287565188dfc4a4"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 1,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "MAN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EIN BETT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINEN GURT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "GEWICKELT HAT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "VON EINEM TOTEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "BERÜHRT WORDEN SIND,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SIEBENTÄGIG",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "NIMMT MAN IHN AB,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "BLEIBEN SIE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SIEBENTÄGIG",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "VON EINEM KRIECHTIERE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "BERÜHRT WORDEN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "BIS ZUM ABEND",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "NIMMT MAN IHN AB,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "BLEIBEN SIE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "BIS ZUM ABEND",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "VON EINEM BETTE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "BEIDE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "LÄNGSBRETTER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "HERAUSGENOMMEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "STATT DIESER",
+          "he": [],
+          "displayAt": 31,
+          "note": "„Statt dieser“ verdeutlicht, dass die neuen Bretter die herausgenommenen ersetzen. Kaufmann hat nur den Bezug zum Bett, לה."
+        },
+        {
+          "de": "NEUE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "EINGESETZT,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "LÖCHERABER",
+          "he": [
+            36,
+            33
+          ],
+          "note": "LÖCHERABER enthält הנקבין und das Waw der folgenden Verneinung ולא."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ABGEÄNDERT WORDEN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ES,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 37,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "DIE NEUEN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ZERBRECHEN,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 40,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "DIE ALTEN,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "RICHTE SICH",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "STETS",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DEN ALTEN.",
+          "he": [
+            45
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8,
+            12,
+            18,
+            23
+          ],
+          "reason": "טומאת („Unreinheit“) wird im Deutschen neben „unrein“ und der Zeitangabe nicht wiederholt."
+        },
+        {
+          "he": [
+            19
+          ],
+          "reason": "שבעה („sieben“) steht bei Kaufmann neben ערב in der Entscheidung über das Kriechtier. Goldschmidt nennt allein die Unreinheit bis zum Abend."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "שלה bezeichnet die Bretter ausdrücklich als die des Bettes; das Deutsche nennt sie als herausgenommene Teile des Bettes."
+        },
+        {
+          "he": [
+            31
+          ],
+          "reason": "לה bezieht das Anfertigen auf das Bett. Ein eigenes Pronomen für das Bett fehlt im deutschen Satz."
+        },
+        {
+          "he": [
+            35
+          ],
+          "reason": "את kennzeichnet die Löcher als direktes Objekt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "19:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "06d9223d5c1c397113d60c0e5e36d9903ff491513df01f1d6965358a8b81a27b",
+      "germanMainTextSha256": "4b82875f79f602f22bd5305f78c27649d474e8384584800a6f4d04fa8e00692c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "EIN KASTEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MIT DER ÖFFNUNG",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "OBEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            4,
+            5
+          ],
+          "note": "„Leichenunrein“ vereinigt טמא und מת."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "WIRD ER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "OBEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "BESCHÄDIGT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "BLEIBT ER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN.",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Leichenunrein“ gibt erneut die feste Verbindung טמא מת wieder."
+        },
+        {
+          "de": "WIRD ER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UNTEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "BESCHÄDIGT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER REIN;",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DARIN BEFINDLICHEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "FÄCHER",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Das Wort מגורות („Fächer“) ist in Kaufmann als מגור und ות mit getrennten Indizes transkribiert."
+        },
+        {
+          "de": "SIND UNREIN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND GELTEN NICHT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "MIT DIESEM",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "VERBUNDEN.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "19:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "32141500f74d890720d314302201bf9054bb3efb7f6b4820462906f8ffa3b8fc",
+      "germanMainTextSha256": "cfbe924bd3c2e5a599a5cd480a886e16289ff105d51842eb90f3bafb79f2597f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WIRD",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINE HIRTENTASCHE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "BESCHÄDIGT,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "BLEIBT",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DER BEUTEL",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND ER GILT NICHT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MIT DIESER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "VERBUNDEN.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 13,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "AN EINEM SCHLAUCHE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DIE EIER,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "MIT DIESEM ZUSAMMEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "FÜLLEN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "BESCHÄDIGT WERDEN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "SIND SIE REIN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WEIL SIE NICHT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "AUF GEWÖHNLICHE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WEISEAUFNEHMEN",
+          "he": [
+            17,
+            16
+          ],
+          "note": "WEISEAUFNEHMEN enthält die Wendung כדרכן und das Verb מקבלות."
+        },
+        {
+          "de": "KÖNNEN.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            10
+          ],
+          "reason": "שלה bezeichnet die „Eier“ als Bestandteile des Schlauches. Goldschmidt drückt das mit der Ortsangabe „an einem Schlauche“ aus, ohne Besitzpronomen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "19:9",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "694ce72c764dac21a6443d69265b9be2b7b021fefe91d9c12f903dd08001804e",
+      "germanMainTextSha256": "be9a4bf648c744b9cd6d0e15da382b941633b7ff848a641776895864700b2f08"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "EIN KASTEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MIT DER ÖFFNUNG",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AN DER SEITE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "WERDENUND",
+          "he": [
+            3,
+            5
+          ],
+          "note": "WERDENUND enthält die deutsche Verbklammer zu טמאה sowie das Waw der zweiten Unreinheitsart."
+        },
+        {
+          "de": "KANN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„Leichenunrein“ gibt וטמא מת als Statusbezeichnung wieder."
+        },
+        {
+          "de": "WERDEN.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SAGTE:",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 10,
+          "note": "„Nur“ hebt die Beschränkung hervor. אימתי ist die Frage „wann?“."
+        },
+        {
+          "de": "DANN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ER KEINE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ZEHN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "HANDBREITEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "HOCHIST",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "KEINE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "LEISTE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "VON EINER HANDBREITE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "HAT.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "OBEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "BESCHÄDIGT,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "KANN ER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die deutsche Partikel markiert ausdrücklich das Verhältnis der genannten Fälle. Kaufmann reiht die Glieder hier ohne diese Partikel aneinander."
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 24,
+          "note": "„Noch“ hebt hervor, welche Unreinheitsart bestehen bleibt."
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            24,
+            25
+          ],
+          "note": "„Leichenunrein“ gibt den Status טמא מת wieder."
+        },
+        {
+          "de": "SEIN;",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UNTEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "BESCHÄDIGT,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "MEÍR",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DENN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DIE HAUPTSÄCHLICHE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "[VERWENDUNG]",
+          "he": [],
+          "displayAt": 35,
+          "note": "„Verwendung“ ergänzt den Bezug von העיקר („die Hauptsache“)."
+        },
+        {
+          "de": "AUFHÖRT,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "HÖRT",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NEBENSÄCHLICHEAUF.",
+          "he": [
+            37,
+            36
+          ],
+          "note": "NEBENSÄCHLICHEAUF enthält הטפילה und die abgetrennte Silbe des Verbs בטלה."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "19:10",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "1a16de673b10f5b38b5fef85dd74af2285d3372ded0ceb41fc38edc036d5a99d",
+      "germanMainTextSha256": "fdf74422a7a2ae137089bf4739a14849e80f580b2e873eb7c52b0bf557ffb8b4"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "IST",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "TRANSPORTKORBSO",
+          "he": [
+            0,
+            1
+          ],
+          "note": "TRANSPORTKORBSO umfasst den Transportkorb משפלת und die deutsche Folgeformulierung für den Grad seiner Beschädigung שניפחתה."
+        },
+        {
+          "de": "BESCHÄDIGT,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DASS",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "KEINE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "GRANATÄPFEL",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AUFNIMMT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "MEÍR",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DENN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DIE HAUPTSÄCHLICHE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "[VERWENDUNG]",
+          "he": [],
+          "displayAt": 11,
+          "note": "„Verwendung“ identifiziert in Klammern die Hauptsache des Behältnisses."
+        },
+        {
+          "de": "AUFHÖRT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "HÖRT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DIE NEBENSÄCHLICHE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "AUF.",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]
