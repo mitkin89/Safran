@@ -232,7 +232,7 @@ const MM = require(path.join(ROOT, 'mishnah-meanings.js')); let glossN = 0;
 for (const [k, h] of heads) { if (!h.noun) continue;
   let g = ''; for (const head of h.orig) for (const m of ['HNcmsa', 'HNcfsa']) { if (g) break; const r = MM.lookup({lemma: head, morph: m}, 'de'); if (r?.text) g = r.text; }
   if (!g) g = out[k]?.dg || levyGloss.get(k)?.g || ''; if (!g) continue;
-  const first = g.split(/[;(]/)[0], nouns = first.split(/[\s,.:!?]+/).filter(x => /^[A-ZÄÖÜ][a-zäöüß]{2,}/.test(x) && !/^(Pl|Adj|Stw|Name)$/.test(x));
+  const first = g.split(/[;(]/)[0], nouns = first.split(/[\s,.:!?]+/).filter(x => /^[A-ZÄÖÜ][a-zäöüß]{1,}/.test(x) && !/^(Pl|Adj|Stw|Name)$/.test(x));
   const concrete = c => c === '001001002' || /^lb:/.test(c) || /^(001001002001|001003|001004|001005|001006)/.test(c); // mit Körperteilen und eigenen Gruppen
   const code = nouns.map(deLookup).find(c => c && concrete(c));
   const w = out[k] || (out[k] = {}); if (code) { w.gc = code; glossN++; } else if (!nouns.length) w.gn = 1; else w.gu = 1; }

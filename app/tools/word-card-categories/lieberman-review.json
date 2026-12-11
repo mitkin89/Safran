@@ -4,7 +4,9 @@
   "lb:geraete": "Geräte und Maschinen",
   "lb:wasser": "Wasserbauten",
   "lb:muenzen": "Münzen",
-  "lb:heil": "Heilmittel"
+  "lb:heil": "Heilmittel",
+  "lb:masse": "Maße und Gewichte (für Lieberman, Krauss und die Ergänzungsliste)",
+  "lb:kosmetik": "Salben und Duftstoffe (für Lieberman, Krauss und die Ergänzungsliste)"
  },
  "fields": ["Traktat", "Kapitel:Halacha", "Grundform (Maʾagarim)", "Bestimmung (Paraphrase)", "griechisch/lateinisch", "Kategorie"],
  "entries": [
