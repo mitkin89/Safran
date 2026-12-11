@@ -3384,6 +3384,8 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 /* Stable source colors shared by columns, legends and source switches. */
 #formsPanel [data-corpus=Tanach] { --corpus-color:#5b8fc9; }
 #formsPanel [data-corpus=Mishnah] { --corpus-color:#c36a91; }
+#formsPanel [data-corpus=Tosefta] { --corpus-color:#8a5cb8; }
+#formsPanel [data-corpus=MT] { --corpus-color:linear-gradient(90deg,#c36a91 50%,#8a5cb8 50%); }
 #formsPanel [data-corpus=LXX] { --corpus-color:#3b82d0; }
 #formsPanel [data-corpus=Josephus] { --corpus-color:#22945a; }
 #formsPanel [data-corpus=Philo] { --corpus-color:#d6ad20; }

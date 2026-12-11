@@ -28,12 +28,15 @@ module.exports = function ({out, add, root}) {
   const ctx = {window: {}}, dir = path.join(root, 'tosefta-maagarim');
   for (const file of fs.readdirSync(dir).sort()) vm.runInNewContext(fs.readFileSync(path.join(dir, file), 'utf8'), ctx);
   const books = Object.values(ctx.window.TOSEFTA_MAAGARIM_BOOKS).sort((a, b) => a.passages[0][0].localeCompare(b.passages[0][0]));
-  let words = 0, indexed = 0;
+  let words = 0, indexed = 0; const meta = {};
   for (const book of books) {
     const rel = path.join('own', book.title, 'he', book.versionTitle + '.json');
     const doc = JSON.parse(fs.readFileSync(path.join(root, 'bundled', rel), 'utf8'));
     if (crypto.createHash('sha256').update(JSON.stringify(doc.text)).digest('hex') !== book.textHash) throw Error('Tosefta text hash mismatch ' + book.title);
     const wi = out.works.push([book.title, book.versionTitle, rel, 'Tosefta']) - 1;
+    // Traktat der Mischna mit demselben Namen (Kelim Kamma/Metzia/Batra → Kelim): Reihenfolge und Vergleich in der Wortkarte
+    const name = book.title.replace(/^Tosefta | \(Lieberman\)$/g, '').replace(/^Kelim (Kamma|Metzia|Batra)$/, 'Kelim'), mt = 'Mishnah ' + ({Taanit: "Ta'anit", Oktsin: 'Oktzin'}[name] || name);
+    const mo = out.mishnah?.books?.[mt]?.order, before = words;
     const parsed = book.entries.map(e => analysis(e[0], e[1]));
     doc.text.forEach((chapter, c) => (chapter || []).forEach((text, h) => {
       const unit = book.units[(c + 1) + ':' + (h + 1)];
@@ -50,6 +53,8 @@ module.exports = function ({out, add, root}) {
         for (const a of found) add('hebrew', a.lemma, form, a.f, loc, token, found.length > 1 ? 'candidate' : 'source');
       });
     }));
+    meta[book.title] = {order: mo ? [mo[0], mo[1] + (/Metzia/.test(book.title) ? .1 : /Batra/.test(book.title) ? .2 : 0)] : [7, 0], words: words - before, mishnah: mo ? mt : null};
   }
+  out.tosefta = {books: meta};
   out.coverage.tosefta = {books: books.length, words, indexed};
 };
