@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """Bacher, Die Agada der Tannaiten und Amoräer. Bibelstellenregister (Straßburg 1902) als lesbarer Text.
 Ein Abschnitt je biblisches Buch (ein Absatz je Registereintrag: Vers verlinkt auf die Bibel, die Seiten von T und P
-auf den Absatz in der Agada der Tannaiten bzw. der palästinensischen Amoräer; B = Agada der babylonischen Amoräer, nicht verlinkt),
+auf den Absatz in der Agada der Tannaiten, der palästinensischen bzw. der babylonischen Amoräer),
 davor das Vorwort, danach das Namen-Register zur Agada der babylonischen Amoräer. Verlagsanzeigen entfallen.
-Aufruf: python3 tools/bacher/regtext.py SEITEN_REGISTER AUSGABE_TANN AUSGABE_PALAM AUSGABEORDNER  (schreibt text.json, outline.json)"""
+Aufruf: python3 tools/bacher/regtext.py SEITEN_REGISTER AUSGABE_TANN AUSGABE_PALAM AUSGABE_BAB AUSGABEORDNER  (schreibt text.json, outline.json)"""
 import os, re, sys, glob, json, html
 
-SRC, PT, PP, OUT = sys.argv[1:5]
-sys.argv = [sys.argv[0], SRC, PT, PP, '/nonexistent']
+SRC, PT, PP, PB, OUT = sys.argv[1:6]
 BOOKS = {'Genesis': 'Genesis', 'Exodus': 'Exodus', 'Leviticus': 'Leviticus', 'Numeri': 'Numbers', 'Deuteronomium': 'Deuteronomy',
          'Josua': 'Joshua', 'Richter': 'Judges', 'Samuel I': 'I Samuel', 'Samuel II': 'II Samuel', 'Könige I': 'I Kings', 'Könige II': 'II Kings',
          'Jesaja': 'Isaiah', 'Jeremias': 'Jeremiah', 'Ezekiel': 'Ezekiel', 'Hosea': 'Hosea', 'Joel': 'Joel', 'Amos': 'Amos', 'Obadja': 'Obadiah',
@@ -16,10 +15,11 @@ BOOKS = {'Genesis': 'Genesis', 'Exodus': 'Exodus', 'Leviticus': 'Leviticus', 'Nu
          'Ruth': 'Ruth', 'Klagelieder': 'Lamentations', 'Koheleth': 'Ecclesiastes', 'Esther': 'Esther', 'Daniel': 'Daniel', 'Esra': 'Ezra',
          'Nehemia': 'Nehemiah', 'Chronik I': 'I Chronicles', 'Chronik II': 'II Chronicles'}
 link_refs_cv = None
-TANN, PALAM = 'Agada der Tannaiten', 'Agada der palästinensischen Amoräer'
+TANN, PALAM, BAB = 'Agada der Tannaiten', 'Agada der palästinensischen Amoräer', 'Agada der babylonischen Amoräer'
 TT = json.load(open(os.path.join(PT, 'text.json')))['text']; TP = json.load(open(os.path.join(PP, 'text.json')))['text']
 PGT = json.load(open(os.path.join(PT, 'pages.json'))); PGP = json.load(open(os.path.join(PP, 'pages.json')))
-PLAIN = {TANN: [[re.sub(r'<[^>]+>', ' ', x) for x in sec] for sec in TT], PALAM: [[re.sub(r'<[^>]+>', ' ', x) for x in sec] for sec in TP]}
+TB = json.load(open(os.path.join(PB, 'text.json')))['text']; PGB = json.load(open(os.path.join(PB, 'pages.json')))['I']
+PLAIN = {BAB: [[re.sub(r'<[^>]+>', ' ', x) for x in sec] for sec in TB], TANN: [[re.sub(r'<[^>]+>', ' ', x) for x in sec] for sec in TT], PALAM: [[re.sub(r'<[^>]+>', ' ', x) for x in sec] for sec in TP]}
 
 def pref(P, n):
     k = n
@@ -48,11 +48,12 @@ def link_refs(refs, c, v):
         def tok(m):
             nonlocal sig, vol
             t = m.group(0)
-            if t in ('T', 'P', 'B'): sig, vol = t, None; return t
+            if t in ('T', 'P', 'B'): sig, vol = t, ('I' if t == 'B' else None); return t  # B: ein Band
             if t in ('I', 'II', 'III'): vol = t; return t
-            if not t.isdigit() or sig not in ('T', 'P') or not vol: return t
+            if not t.isdigit() or not sig or not vol: return t
             page = int(t)
-            P = PGT['I1'] if (sig == 'T' and vol == 'I') else (PGT if sig == 'T' else PGP).get(vol, {}); work = TANN if sig == 'T' else PALAM
+            if sig == 'B': P, work = PGB, BAB
+            else: P = PGT['I1'] if (sig == 'T' and vol == 'I') else (PGT if sig == 'T' else PGP).get(vol, {}); work = TANN if sig == 'T' else PALAM
             r = pref(P, page)
             if not r: return t
             r = refine(work, r, c, v, P, page)
@@ -120,7 +121,7 @@ for fn in sorted(glob.glob(SRC + '/*.txt')):
             continue
         if mode == 'names' and '|' in line:
             name, pages = [x.strip() for x in line.split('|', 1)]
-            sections[-1]['paras'].append(pending_page + f'{html.escape(name)} — B {pages}'); pending_page = ''
+            sections[-1]['paras'].append(pending_page + f'{html.escape(name)} — ' + link_refs('B ' + pages, None, None)); pending_page = ''
             continue
         if line.strip() in ('---',) or line.startswith('@'): continue
         if line.strip() == '': flush(); continue

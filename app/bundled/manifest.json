@@ -7069,7 +7069,7 @@
     "Nachschlagewerke"
    ],
    "kind": "de",
-   "hash": "8aebfc2597cd7f0fc135d09058b76aeadd91b91c"
+   "hash": "782dad14cc544fdf1457c1eb88cce96ea61f573e"
   },
   {
    "rel": "own/Agada der palästinensischen Amoräer/de/Wilhelm Bacher, Die Agada der palästinensischen Amoräer, Bände I–III (Straßburg 1892–1899) – Transkription mit Claude.json",
@@ -7082,7 +7082,20 @@
     "Nachschlagewerke"
    ],
    "kind": "de",
-   "hash": "a7482b94b4f2ed0f209b1f4cb6bd217d4dd0e933"
+   "hash": "d90f2ed5a8f0a31d500eba8d7ee9af6ef0d7f677"
+  },
+  {
+   "rel": "own/Agada der babylonischen Amoräer/de/Wilhelm Bacher, Die Agada der babylonischen Amoräer (Straßburg 1878) – Transkription mit Claude.json",
+   "title": "Agada der babylonischen Amoräer",
+   "heTitle": "אגדת אמוראי בבל",
+   "language": "English",
+   "versionTitle": "Wilhelm Bacher, Die Agada der babylonischen Amoräer (Straßburg 1878) – Transkription mit Claude",
+   "categories": [
+    "Eigene Texte",
+    "Nachschlagewerke"
+   ],
+   "kind": "de",
+   "hash": "6c31bd98fda08e1dba625353f12da2a28a46cbbf"
   },
   {
    "rel": "own/Agada der Tannaiten und Amoräer, Bibelstellenregister/de/Wilhelm Bacher, Die Agada der Tannaiten und Amoräer. Bibelstellenregister (Straßburg 1902) – Transkription mit Claude.json",
@@ -7095,7 +7108,7 @@
     "Nachschlagewerke"
    ],
    "kind": "de",
-   "hash": "ba88e26856689607dc548f71fa90f76caf122a1e"
+   "hash": "3f5d7663851314efabb96bd8e4442f4402d4873e"
   },
   {
    "rel": "own/Graetz, Geschichte der Juden/de/Heinrich Graetz, Geschichte der Juden von den ältesten Zeiten bis auf die Gegenwart, 11 Bände (Leipzig 1853–1876; Text nach zeno.org).json",

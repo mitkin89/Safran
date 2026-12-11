@@ -8,7 +8,7 @@ Band II zitiert Band I nach der ersten Auflage („oben I, 407“): solche Verwe
 Aufruf: python3 tools/bacher/build.py SEITEN_BAND_I SEITEN_BAND_II AUSGABEORDNER  (schreibt text.json, outline.json, report.txt)"""
 import json, os, re, sys, glob, html, unicodedata
 
-# Aufruf: build.py WERK AUSGABEORDNER   (WERK: tann = Agada der Tannaiten I–II, palam = Agada der palästinensischen Amoräer)
+# Aufruf: build.py WERK AUSGABEORDNER   (WERK: tann = Agada der Tannaiten I–II, palam = Agada der palästinensischen Amoräer I–III, bab = Agada der babylonischen Amoräer)
 WORK = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('/') else 'tann'
 OUT = next((a for a in sys.argv[1:] if a.startswith('/')), '/tmp/bacher/out')
 os.makedirs(OUT, exist_ok=True)
@@ -22,6 +22,8 @@ WORKS = {
     {'vol': 'I', 'src': '/tmp/bacherpa1/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 600, 'pfx': ''},
     {'vol': 'II', 'src': '/tmp/bacherpa2/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 560, 'pfx': 'II, '},
     {'vol': 'III', 'src': '/tmp/bacherpa3/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 820, 'pfx': 'III, '}]},
+  'bab': {'title': 'Agada der babylonischen Amoräer', 'vols': [
+    {'vol': 'I', 'src': '/tmp/bacherbab/txt', 'toc': [], 'sub': set(), 'arabic': None, 'roman_from': None, 'last': 151, 'pfx': ''}]},
 }
 TITLE = WORKS[WORK]['title']
 VOLS = WORKS[WORK]['vols']
@@ -150,7 +152,7 @@ def build_volume(cfg):
                     new_section('Inhalt')
                 elif t_clean.rstrip('.') == 'Vorwort' and sections[-1]['title'] != 'Vorwort':
                     new_section('Vorwort')
-                elif lvl == 1 and (re.match(r'^[IVX]+\.', t_clean) or re.match(r'^(Anhang|Berichtigungen|Ergänzungen|Nachträg|Register|Sachregister)', t_clean)):
+                elif lvl == 1 and (re.match(r'^[IVX]+\.', t_clean) or re.match(r'^(Einleitung|Anhang|Berichtigungen|Ergänzungen|Nachträg|Register|Sachregister)', t_clean)):
                     new_section(t_clean.rstrip('.'))
                 elif lvl <= 2 and is_sub:
                     new_section(ch + '. ' + t_clean.rstrip('.'))
@@ -231,6 +233,15 @@ def pref(vol, n):
 def plink(text, vol, num):
     r = pref(vol, num)
     return f'<a class="aref" data-sref="{TITLE} {r[0]}:{r[1]}">{text}</a>' if r else text
+# Berichtigungen als Tabelle (Seite | Anmerkung | Zeile | für | lies, bab. Am.): je Zeile ein Satz
+for s_ in sections:
+    if re.search(r'· Berichtigungen', s_['title']):
+        def tab(p, vol=s_['vol']):
+            c = [x.strip() for x in p.split('|')]
+            if len(c) != 5 or not c[0].isdigit(): return None if c[0] == 'Seite' else p
+            where = ', '.join(x for x in ['S. ' + c[0], f'Anm. {c[1]}' if c[1] else '', f'Z. {c[2]}' if c[2] else ''] if x)
+            return f'{where}: für {c[3]} lies {c[4]}'  # „S. n“ verlinkt selfref unten
+        s_['paras'] = [q for q in (tab(p) for p in s_['paras']) if q is not None]
 # Register, Inhalt: Seitenzahlen verlinken
 for s in sections:
     base = s['title'].split(' · ', 1)[1]
@@ -275,6 +286,22 @@ def tannref(p):
     return re.sub(r'(Ag(?:ada)?\.?\s*(?:d\.|der)\s*T(?:ann(?:aiten)?)?\.?\s*)(II|I)\s*,\s*(\d{1,3})(?![\d])', f, p)
 for s in sections:
     s['paras'] = [tannref(p) for p in s['paras']]
+# Verweise auf die Agada der babylonischen Amoräer (1878): „Ag. d. bab. Am. S. 120“, „Ag. d. bab. Am. 96“ – die Seitenzahl führt in den Text
+BAB = None
+if WORK != 'bab':
+    try: BAB = json.load(open('/tmp/bacherbab/out/pages.json'))['I']
+    except Exception: report.append('Seitenregister der Agada der babylonischen Amoräer fehlt (erst „build.py bab“ laufen lassen)')
+def babref(p):
+    if not BAB: return p
+    def f(m):
+        n = int(m.group(3)); k = n
+        while k > 0 and str(k) not in BAB: k -= 1
+        if k == 0 or n > 151: return m.group(0)
+        r = BAB[str(k)]
+        return m.group(1) + f'<a class="aref" data-sref="Agada der babylonischen Amoräer {r[0]}:{r[1]}">{m.group(2) or ""}{m.group(3)}</a>'
+    return re.sub(r'(Ag(?:ada|\.)\s*(?:d\.|der)\s*(?:bab|b|babylonischen)\.?\s*Am(?:or|m)?\.?,?\s*)(S\.\s*)?(\d{1,3})(?![\d])', f, p)
+for s in sections:
+    s['paras'] = [babref(p) for p in s['paras']]
 for s in sections:
     s['paras'] = [selfref(p, s['vol'], s['vol'] == 'I' and bool(re.search(r'· (Berichtigungen|Ergänzungen|Nachträg)', s['title']))) if not (s['vol'] == 'II' and '· Nachträg' in s['title']) else p for p in s['paras']]
 for s in sections:
@@ -331,7 +358,7 @@ for i, (s, o) in enumerate(zip(sections, outlines)):
         for m in re.finditer(r'<small>\[((?:III, |II, )?S\. [^\]]+)\]</small>', nofn(p)): cur = m.group(1)
     items = [{'ref': f'{i + 1}:1', 'text': s['title'].split(' · ', 1)[1] + (f' ({fp})' if fp else '')}]
     items += [{'ref': f'{i + 1}:{it["para"]}', 'text': it['text']} for it in o['items']]
-    ol_secs.append({'head': s['title'], 'items': items})
+    ol_secs.append({'head': s['title'] if len(VOLS) > 1 else s['title'].split(' · ', 1)[1], 'items': items})  # ein Band: ohne Bandangabe
 json.dump(ol_secs, open(OUT + '/outline.json', 'w'), ensure_ascii=False, indent=0)
 open(OUT + '/report.txt', 'w').write('\n'.join(report))
 json.dump({k: {str(n): v for n, v in d.items()} for k, d in PAGE.items()}, open(OUT + '/pages.json', 'w'))

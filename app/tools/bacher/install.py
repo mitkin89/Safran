@@ -27,7 +27,24 @@ if WORK == 'tann':
              'Gesperrter Druck ist kursiv wiedergegeben. Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Lesungen tragen ein [?] '
              f'({unc} Stellen); Druckfehler sind in der Regel wie gedruckt belassen, die Berichtigungen und Nachträge sind nicht in den Text eingearbeitet. '
              'Stellenangaben (Bibel, Mischna, Tosefta, Bavli, Jeruschalmi nach Blatt und Spalte, Midrasch rabba, Sifrê nach §, Aboth di R. Nathan) sind verlinkt, '
-             'ebenso die Seitenzahlen in Inhalt und Registern und Verweise innerhalb des Werkes („oben S. 24“); einige Kurztitel werden beim Überfahren aufgelöst. Zusätzlich sind die Einträge aus Bachers Bibelstellenregister zu den Agada-Bänden (Straßburg 1902) als Verknüpfungen zwischen Bibelvers und Absatz eingearbeitet.')
+             'ebenso die Seitenzahlen in Inhalt und Registern und Verweise innerhalb des Werkes („oben S. 24“); einige Kurztitel werden beim Überfahren aufgelöst; Verweise auf die Agada der babylonischen Amoräer führen in deren Text. Zusätzlich sind die Einträge aus Bachers Bibelstellenregister zu den Agada-Bänden (Straßburg 1902) als Verknüpfungen zwischen Bibelvers und Absatz eingearbeitet.')
+
+elif WORK == 'bab':
+    TITLE = 'Agada der babylonischen Amoräer'
+    HE = 'אגדת אמוראי בבל'
+    VT = 'Wilhelm Bacher, Die Agada der babylonischen Amoräer (Straßburg 1878) – Transkription mit Claude'
+    SRC = 'eigener Text (Digitalisat archive.org: dieagadaderbabyl00bach)'
+    OLNOTE = 'Gliederung nach den Kapiteln und Zwischenüberschriften von W. Bacher, Die Agada der babylonischen Amoräer (1878); S. = Druckseite.'
+    notes = ('Wilhelm Bacher, Die Agada der babylonischen Amoräer. Ein Beitrag zur Geschichte der Agada und zur Einleitung in den babylonischen Talmud, '
+             'Straßburg (Karl J. Trübner) 1878 (zugleich im ersten Jahresbericht der Landes-Rabbinerschule in Budapest); gemeinfrei. '
+             'Vorlage: Digitalisat der University of Toronto auf archive.org (dieagadaderbabyl00bach). Nach dieser ersten Ausgabe, nicht nach der zweiten (Frankfurt a. M. 1913), '
+             'zitieren Bachers spätere Bände und sein Bibelstellenregister (1902) das Werk. '
+             'Die Abschnitte folgen den Kapiteln (Inhalt, Berichtigungen, Einleitung, Kapitel I–VIII, Anhang). Die Druckseiten stehen als [S. …] im Text, die Fußnoten bei ihrem Zeichen; '
+             'die Berichtigungen sind nicht in den Text eingearbeitet. Gesperrter Druck ist kursiv wiedergegeben. '
+             'Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Lesungen tragen ein [?] '
+             f'({unc} Stellen); Druckfehler sind in der Regel wie gedruckt belassen. '
+             'Stellenangaben (Bibel, Mischna, Tosefta, Bavli, Jeruschalmi, Midrasch rabba) sind verlinkt, ebenso die Seitenzahlen in Inhalt und Berichtigungen und Verweise innerhalb des Werkes („oben S. 24“). '
+             'Die Verweise der Agada der Tannaiten und der palästinensischen Amoräer auf dieses Werk („Ag. d. bab. Am. S. 120“) und die B-Seiten des Bibelstellenregisters führen hierher.')
 
 elif WORK == 'breg':
     TITLE = 'Agada der Tannaiten und Amoräer, Bibelstellenregister'
@@ -38,9 +55,9 @@ elif WORK == 'breg':
     notes = ('Wilhelm Bacher, Die Agada der Tannaiten und Amoräer. Bibelstellenregister. Nebst einem Anhange: Namen-Register zur Agada der babylonischen Amoräer, '
              'Straßburg (Karl J. Trübner) 1902; gemeinfrei. Vorlage: Digitalisat der University of Toronto auf archive.org (dieagadadertanna00bach). '
              'Ein Abschnitt je biblisches Buch, ein Absatz je Registereintrag; T = Die Agada der Tannaiten (I 1884, II 1890), P = Die Agada der palästinensischen Amoräer (I–III), '
-             'B = Die Agada der babylonischen Amoräer (1878, nicht in Safran). Der Vers ist mit der Bibel verlinkt, jede Seitenzahl von T und P mit dem Absatz dieser Seite in Safran, '
+             'B = Die Agada der babylonischen Amoräer (1878). Der Vers ist mit der Bibel verlinkt, jede Seitenzahl von T, P und B mit dem Absatz dieser Seite in Safran, '
              'der den Vers nennt (Band I der Tannaiten nach der ersten Auflage, deren Seitenzahlen in Safran am Rand stehen). Das Vorwort und das Namen-Register zur Agada der babylonischen Amoräer '
-             'sind mit aufgenommen, die Verlagsanzeigen am Ende nicht. Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Zahlen tragen ein [?] '
+             'sind mit aufgenommen (auch dessen Seitenzahlen verlinkt), die Verlagsanzeigen am Ende nicht. Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Zahlen tragen ein [?] '
              f'({unc} Stellen).')
 
 else:
@@ -56,7 +73,7 @@ else:
              'Mit Claude (Opus) aus den Seitenbildern transkribiert und nicht korrekturgelesen: unsichere Lesungen tragen ein [?] '
              f'({unc} Stellen); Druckfehler sind in der Regel wie gedruckt belassen. '
              'Stellenangaben (Bibel, Mischna, Tosefta, Bavli, Jeruschalmi nach Blatt und Spalte, Midrasch rabba, Sifrê nach §, Aboth di R. Nathan) sind verlinkt, '
-             'ebenso die Seitenzahlen der Register, Verweise innerhalb des Werkes („oben S. 24“) und auf die Agada der Tannaiten („Ag. d. Tann. I, 123“: Band I nach der ersten Auflage); einige Kurztitel werden beim Überfahren aufgelöst. Zusätzlich sind die Einträge aus Bachers Bibelstellenregister zu den Agada-Bänden (Straßburg 1902) als Verknüpfungen zwischen Bibelvers und Absatz eingearbeitet.')
+             'ebenso die Seitenzahlen der Register, Verweise innerhalb des Werkes („oben S. 24“) und auf die Agada der Tannaiten („Ag. d. Tann. I, 123“: Band I nach der ersten Auflage); einige Kurztitel werden beim Überfahren aufgelöst; Verweise auf die Agada der babylonischen Amoräer führen in deren Text. Zusätzlich sind die Einträge aus Bachers Bibelstellenregister zu den Agada-Bänden (Straßburg 1902) als Verknüpfungen zwischen Bibelvers und Absatz eingearbeitet.')
 
 book = {'title': TITLE, 'heTitle': HE, 'language': 'English', 'versionTitle': VT,
         'versionSource': SRC, 'versionNotes': notes, 'license': 'Public Domain',
@@ -67,8 +84,10 @@ buf = json.dumps(book, ensure_ascii=False).encode()
 open(os.path.join(ROOT, 'bundled', rel), 'wb').write(buf)
 mp = os.path.join(ROOT, 'bundled', 'manifest.json')
 m = json.load(open(mp, encoding='utf-8'))
+old = [k for k, x in enumerate(m['items']) if x['title'] == TITLE]
 items = [x for x in m['items'] if x['title'] != TITLE]
-i = [k for k, x in enumerate(items) if x['title'] in ('Flora der Juden', 'Agada der Tannaiten', 'Agada der palästinensischen Amoräer') and not (TITLE == 'Agada der palästinensischen Amoräer' and x['title'] == TITLE)][-1]
+# vorhandener Eintrag bleibt an seiner Stelle, ein neuer kommt hinter Löw und die übrigen Werke Bachers
+i = old[0] - 1 if old else [k for k, x in enumerate(items) if x['title'] in ('Flora der Juden', 'Agada der Tannaiten', 'Agada der palästinensischen Amoräer', 'Agada der babylonischen Amoräer')][-1]
 items.insert(i + 1, {'rel': rel, 'title': TITLE, 'heTitle': HE, 'language': 'English', 'versionTitle': VT,
                      'categories': ['Eigene Texte', 'Nachschlagewerke'], 'kind': 'de', 'hash': hashlib.sha1(buf).hexdigest()})
 m['items'] = items
