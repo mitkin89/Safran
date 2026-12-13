@@ -3716,6 +3716,50 @@
     words: ['א', 'Wörter'], stats: ['∑', 'Statistik'], dicts: ['📖', 'In Wörterbüchern'], places: ['🗺', 'Orte'], topics: ['🏷', 'Themen'], mishtal: ['↔', 'Mischna ↔ Talmud'], outline: ['☰', 'Gliederung / Mizwa'], notes: ['★', 'Notizen'], other: ['🔗', 'Weitere Verknüpfungen'],
   };
   const apName = b => { const t = I18N.t(AP_META[b][1]); return t.charAt(0).toUpperCase() + t.slice(1); }; // „Orte“ ist englisch sonst klein („places“)
+  // Werke, die eine Stelle nur anführen (Bacher, Krauss, Löw, Ginzberg, Nachschlagewerke): unter dem Eintrag der Satz, in dem die Stelle steht
+  const AP_SNIP_BOXES = ['bacher', 'krauss', 'loew', 'legends', 'other'], apSnipCache = new Map();
+  const apRoman = n => { let r = ''; for (const [v, c] of [[100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']]) while (n >= v) { r += c; n -= v; } return r; };
+  function apSnipFind(text, title, chap, verse) {
+    const t = String(text).replace(/<sup[^>]*class="footnote-marker"[^>]*>.*?<\/sup>/g, ' ').replace(/<i class="footnote">|<\/i>/g, ' ¶ ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');
+    const page = /^(\d+)([ab])$/i.exec(chap || ''), c = page ? null : parseInt(chap, 10);
+    if (!page && !c) return '';
+    const num = page ? `\\b${page[1]}\\s?${page[2]}\\b` : `(?:\\b${c}|\\b${apRoman(c)})\\s?[,:.]\\s?` + (verse ? `${verse}(?![\\d])` : '\\d+');
+    const words = String(title).replace(/^(Mishnah|Tosefta|Jerusalem Talmud|Midrash|Sifrei|Sifra)\s+/, '').split(/[\s,]+/).filter(w => w.length > 1);
+    const keys = words.map(w => w.toLowerCase().replace(/^y/, 'j').replace(/^sh/, 's').replace(/^tz/, 'z').slice(0, 2));
+    if (/^Psalms/.test(title)) keys.splice(0, keys.length, 'ψ');
+    const ini0 = words.length > 1 ? words.map(w => w[0].toLowerCase()).join('') : '\u0000', pre0 = /^Mishnah/.test(title) ? 'm' : /^Tosefta/.test(title) ? 't' : /^Jerusalem/.test(title) ? 'j' : 'b';
+    let best = null;
+    for (const m of t.matchAll(new RegExp(num, 'g'))) {
+      const toks = t.slice(Math.max(0, m.index - 28), m.index).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/sch/g, 's').split(/[^a-zäöüψ]+/).filter(Boolean);
+      const tail2 = toks.slice(-keys.length - 1);
+      const all = keys.every(k => tail2.some(w => w.startsWith(k) || (w.length === 1 && w === k[0]))); // „B. Kamma“, „Berach.“, „Joma“
+      const ini = toks.length && [ini0, pre0 + ini0].includes(toks[toks.length - 1]); // „MBḳ“, „TBḳ“, „Bḳ“
+      const score = ini ? 2 : all ? 1 : 0;
+      if (score && (!best || score > best.score)) best = { score, i: m.index, j: m.index + m[0].length };
+    }
+    if (!best) return '';
+    // Satzgrenzen: Absatz/Fußnote (¶) oder Satzzeichen nach einem Wort aus mindestens vier Buchstaben (nicht „B.“, „vgl.“)
+    const END = /¶|(?<=[\p{L}'’)\]“"]{4}|\d[ab]|\d)[.;!?](?=\s+[„"\p{Lu}(\p{Script=Hebrew}]|\s*¶)/gu;
+    const lo = Math.max(0, best.i - 240); let a = -1;
+    for (const m of t.slice(lo, best.i).matchAll(END)) a = lo + m.index + m[0].length;
+    const tail = t.slice(best.i, best.j + 220); let e = -1;
+    for (const m of tail.matchAll(END)) if (best.i + m.index >= best.j - 1) { e = best.i + m.index + (m[0] === '¶' ? 0 : 1); break; }
+    let from = a >= 0 ? a : lo, cutA = a < 0 && lo > 0;
+    if (best.i - from > 150) { from = t.indexOf(' ', best.i - 130) + 1; cutA = true; } // langer Satz: nur das Stück vor der Stelle
+    const out = t.slice(from, e >= 0 ? e : best.i + tail.length).replace(/¶/g, ' ').trim();
+    return (cutA ? '… ' : '') + out + (e < 0 ? ' …' : '');
+  }
+  async function apSnips(token, title, chap, verse) {
+    for (const a of $$('#apBody .apBox a[data-ref]')) {
+      const box = a.closest('.apBox'); if (!box || !AP_SNIP_BOXES.includes(box.dataset.b) || a.parentElement.classList.contains('off')) continue;
+      const ref = a.dataset.ref.replace(/-.*$/, ''), vv = verse != null ? verse : (+a.dataset.v1 || null);
+      let txt = apSnipCache.get(ref);
+      if (txt === undefined) { try { const r = await linksUI.LK.preview(ref); txt = r && r.items ? r.items.join(' ') : ''; } catch { txt = ''; } apSnipCache.set(ref, txt); if (apSnipCache.size > 300) apSnipCache.delete(apSnipCache.keys().next().value); }
+      if (token !== AP.token) return;
+      const sn = txt && apSnipFind(txt, title, chap, vv);
+      if (sn && a.isConnected && !a.parentElement.querySelector('.apSnip')) a.parentElement.insertAdjacentHTML('beforeend', `<div class="apSnip">„${esc(sn)}“</div>`);
+    }
+  }
   const AP_ALL = { commentary: 1, parallels: 1, anet: 1, inscr: 1, abarb: 1, legends: 1, bacher: 1, krauss: 1, loew: 1, rabbinic: 1, halakhah: 1, places: 1, topics: 1, outline: 1, notes: 1, other: 1 }; // Fächer mit „alle anzeigen“
   let krOl, krIdx = null; // Gliederung von Krauss (wird beim ersten Bedarf geladen)
   function krLabel(ref) { // „Talmudische Archäologie 12:3“ -> { t: '12. Bett (S. 64)', head: 'I. Wohnung und Hausgerät', par: 3 }
@@ -4109,7 +4153,7 @@
     const isLocal = bk => !!tg(bk);
     const sortL = a => a.slice().sort((x, y) => { const bx = linksUI.splitOther(x.other), by = linksUI.splitOther(y.other); return linksUI.libCmpGroups(tg(bx), tg(by)) || linksUI.titleCmp(bx, by); });
     const apPic = t => { const p = portraitOf(t); return p ? `<img class="vpic" src="portraits/${encodeURIComponent(p.img)}" alt="" data-title="${esc(p.name || '')}" loading="lazy">` : ''; }; // Porträt, wo es eins gibt (portraits/index.js)
-    const ent = (x, text, tag, pic = true) => { const loc = isLocal(linksUI.splitOther(x.other)); return `<div class="ent${loc ? '' : ' off'}">${pic ? apPic(linksUI.splitOther(x.other)) : ''}<a data-ref="${esc(x.other)}"${loc ? '' : ` title="${esc(I18N.t('nicht in deiner Bibliothek'))}"`}>${text || esc(apRefLabel(x.other))}</a>${loc ? ` <button type="button" data-pv="${esc(x.other)}" title="Vorschau">▸</button>` : ''}${tag ? ` <small class="muted">${esc(tag)}</small>` : ''}</div>`; };
+    const ent = (x, text, tag, pic = true) => { const loc = isLocal(linksUI.splitOther(x.other)); return `<div class="ent${loc ? '' : ' off'}">${pic ? apPic(linksUI.splitOther(x.other)) : ''}<a data-ref="${esc(x.other)}"${x.v1 > 0 ? ` data-v1="${x.v1}"` : ''}${loc ? '' : ` title="${esc(I18N.t('nicht in deiner Bibliothek'))}"`}>${text || esc(apRefLabel(x.other))}</a>${loc ? ` <button type="button" data-pv="${esc(x.other)}" title="Vorschau">▸</button>` : ''}${tag ? ` <small class="muted">${esc(tag)}</small>` : ''}</div>`; };
     const boxes = {};
     { // Kommentare: je Kommentator eine Zeile (vorhandene zuerst, dann die bekanntesten)
       const cs = P.commentators(cl.commentary).sort((a, b) => { const ia = CMT_PRIO.indexOf(a.name), ib = CMT_PRIO.indexOf(b.name); return (isLocal(b.book) - isLocal(a.book)) || ((ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib)) || linksUI.titleCmp(a.book, b.book); });
@@ -4197,6 +4241,7 @@
       + (linksUI.linksReady ? '' : `<p class="muted apHint">${esc(I18N.t('Sefarias Verknüpfungen sind noch nicht heruntergeladen (Reiter „Herunterladen“ → Karte „4 · Verknüpfungen“); gezeigt wird, was Safran mitliefert.'))}</p>`);
     $('#apNone').hidden = $$('#apBody .apBox').some(x => !x.hidden);
     $('#allPanel').scrollTop = keep;
+    apSnips(token, title, chap, whole ? null : v); // bei Werken, die die Stelle nur anführen: der Satz, in dem sie angeführt wird
     // ----- Statistik des Kapitels (und, bei angeklicktem Vers, des Verses): Leitwörter, Vokabeln, Verben, Namen -----
     if (wait.stats) {
       const d = view.loaded.find(x => x.entry.kind === 'he' && /westminster/i.test(x.versionTitle || ''));
