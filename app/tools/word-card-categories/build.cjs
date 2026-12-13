@@ -226,6 +226,10 @@ for (const [k, x] of levyGloss) (out[k] ||= {}).dg = x.g;
 const LB = JSON.parse(fs.readFileSync(path.join(__dirname, 'lieberman-review.json'), 'utf8'));
 let lbN = 0; for (const [tr, ref, head, id, gr, cat] of LB.entries) { const k = fold(head); if (!k) continue; const w = out[k] || (out[k] = {});
   (w.lb ||= []).push([id, gr, cat, 'Tosefta Kifshutah on ' + tr + ' ' + ref]); lbN++; }
+// 5e'. redaktionelle Einordnung (editorial-review.json): Grundformen ohne Kategorie aus den übrigen Quellen, nach Kurzbedeutung und der
+// Worterklärung in Mishnat Eretz Yisrael bzw. Liebermans Tosefta Kifshuta eingeordnet; je Grundform Kategorie und Stelle der Erklärung
+const ED = JSON.parse(fs.readFileSync(path.join(__dirname, 'editorial-review.json'), 'utf8'));
+let edN = 0; for (const [k, [, code, ref]] of Object.entries(ED.entries)) { (out[k] ||= {}).ed = [code, ref]; edN++; }
 // 5f. Kurzbedeutung der Grundform (Safrans Mischna-Bedeutungen, sonst Levy): ihre Substantive über die Tanach-Zuordnung (gc);
 // enthält sie kein Substantiv („jeder“, „lösen“, „Feines“), ist das Wort kein Ding (gn)
 const MM = require(path.join(ROOT, 'mishnah-meanings.js')); let glossN = 0;
@@ -272,4 +276,4 @@ for (const [title, b] of books) {
 for (const [k, r] of rHead) { const w = out[k] || (out[k] = {}); w.r = [...r].sort((a, b) => b[1] - a[1]); }
 fs.writeFileSync(path.join(ROOT, 'word-card-categories.js'), '// Erzeugt von tools/word-card-categories/build.cjs. SDBH-Kategorien aus MACULA Hebrew (CC BY-SA 4.0); Löw und Krauss nach ihren Registern in Safran.\nwindow.WORD_CARD_CATEGORIES=' + JSON.stringify(out) + ';\n');
 const count = f => Object.values(out).filter(w => w[f]).length;
-console.log({krauss_cat: krN, gloss: glossN, lieberman: lbN, levy: levyN, jastrow: jaN, enStems: enCat.size, rendering: rHead.size, deStems: deCat.size, heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});
+console.log({editorial: edN, krauss_cat: krN, gloss: glossN, lieberman: lbN, levy: levyN, jastrow: jaN, enStems: enCat.size, rendering: rHead.size, deStems: deCat.size, heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});

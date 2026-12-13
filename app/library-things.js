@@ -128,6 +128,7 @@ window.LibraryThings = (() => {
   const describeCode = code => { if (LB[code]) { const t = window.I18N ? window.I18N.t(LB[code]) : LB[code]; return { code, top: t, fine: '', en: LB[code] }; } return describeList([[code, 1]])[0]; };
   function rabbinicMain(w, head, codes = []) {
     if (w?.lb) return { code: w.lb[0][2], src: 'lieberman' }; // Liebermans Bestimmung an der Stelle
+    if (w?.ed) return { code: w.ed[0], src: 'editorial' }; // redaktionell eingeordnet (Erklärung bei Mishnat Eretz Yisrael bzw. Lieberman)
     if (w?.gn) return null; // die Kurzbedeutung enthält kein Substantiv: kein Ding
     if (w?.gc) return { code: w.gc, src: 'gloss' }; // Substantiv der Kurzbedeutung
     const maj = (pairs, share, min) => { const tot = pairs.reduce((t, x) => t + x[1], 0), top = [...pairs].sort((a, b) => b[1] - a[1])[0]; return top && top[1] >= min && top[1] >= share * tot ? top[0] : null; };

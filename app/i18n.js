@@ -1719,6 +1719,9 @@
     'Im Verknüpfungs-Fenster zeigen': 'Show in the links panel',
     'Scan dieser Seite auf archive.org öffnen': 'Open the scan of this page on archive.org',
     'Gelehrte in diesem Abschnitt': 'Sages named in this passage',
+    'Redaktionell eingeordnet (Safran) nach der Kurzbedeutung und der Worterklärung im Kommentar': 'Classified editorially (Safran) from the short meaning and the explanation in the commentary',
+    'redaktionell': 'editorial',
+    'Erklärung': 'Explanation',
     'Zu dieser Stelle ist nichts verzeichnet.': 'Nothing is recorded for this passage.',
     'Sefarias Verknüpfungen sind noch nicht heruntergeladen (Reiter „Herunterladen“ → Karte „4 · Verknüpfungen“); gezeigt wird, was Safran mitliefert.': 'Sefaria\'s links have not been downloaded yet (“Download” tab → card “4 · Links”); shown is what Safran ships with.',
     // ----- Karte -----
