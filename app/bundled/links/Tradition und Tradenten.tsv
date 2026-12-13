@@ -4,8 +4,8 @@
 3:3	Judges 2:7	reference	Tanakh
 3:3	Kiddushin 71a	reference	Andere
 3:3	Agada der palästinensischen Amoräer 8:2	reference	Eigene Texte
-3:3	Bereshit Rabbah 3	reference	Andere
-3:4	Vayikra Rabbah 10	reference	Andere
+3:3	Bereshit Rabbah 3:4	reference	Andere
+3:4	Vayikra Rabbah 10:2	reference	Andere
 3:4	Leviticus 10:1	reference	Tanakh
 3:4	Agada der Tannaiten 17:7	reference	Eigene Texte
 3:4	Psalms 1:3	reference	Tanakh
@@ -22,7 +22,7 @@
 3:14	Ezekiel 28:18	reference	Tanakh
 3:15	Yoma 21b	reference	Andere
 3:15	Megillah 10b	reference	Talmud
-3:15	Bava Batra 99a	reference	Andere
+3:15	Bava Batra 99a:2	reference	Andere
 3:16	Jerusalem Talmud Yoma 3:7:8	reference	Andere
 3:16	Jerusalem Talmud Shekalim 5:1:6	reference	Andere
 3:16	Psalms 147:2	reference	Tanakh
@@ -36,12 +36,12 @@
 3:16	Genesis 50:24	reference	Tanakh
 3:16	Shemot Rabbah 3	reference	Andere
 3:16	Bereshit Rabbah 97	reference	Andere
-3:17	Vayikra Rabbah 11	reference	Andere
-3:17	Megillah 10b	reference	Talmud
+3:17	Vayikra Rabbah 11:7	reference	Andere
+3:17	Megillah 10b:4	reference	Talmud
 3:17	Agada der palästinensischen Amoräer 11:63	reference	Eigene Texte
 3:17	Psalms 68:18	reference	Tanakh
 3:17	Song of Songs 1:12	reference	Tanakh
-3:18	Sotah 34b	reference	Andere
+3:18	Sotah 34b:5	reference	Andere
 3:19	Exodus 15:23	reference	Tanakh
 3:19	Exodus 32:11	reference	Tanakh
 3:19	Shemot Rabbah 43	reference	Andere
@@ -57,7 +57,7 @@
 3:20	Yoma 38a	reference	Andere
 3:20	Jerusalem Talmud Pesachim 5:2:6	reference	Andere
 3:20	Megillah 10b	reference	Talmud
-3:20	Arakhin 32b	reference	Andere
+3:20	Arakhin 32b:7	reference	Andere
 3:22	Chullin 63b	reference	Talmud
 3:23	Exodus 19:2	reference	Tanakh
 3:25	Agada der palästinensischen Amoräer 2:11	reference	Eigene Texte
@@ -65,16 +65,16 @@
 3:27	Shevuot 30a	reference	Andere
 3:27	Zevachim 65b	reference	Andere
 3:27	Bava Metzia 38b	reference	Talmud
-3:27	Yevamot 42b	reference	Andere
-3:27	Yevamot 75a	reference	Andere
+3:27	Yevamot 42b:7	reference	Andere
+3:27	Yevamot 75a:17	reference	Andere
 3:27	Jerusalem Talmud Yevamot 8:1:13	reference	Andere
 3:28	Shabbat 117b	reference	Andere
 3:28	Niddah 7b	reference	Andere
 3:28	Jerusalem Talmud Niddah 1:1:7	reference	Andere
 3:30	Pesachim 38b	reference	Andere
-3:30	Yoma 66b	reference	Andere
+3:30	Yoma 66b:11	reference	Andere
 3:30	Sukkah 27b	reference	Andere
-3:30	Berakhot 27b	reference	Talmud
+3:30	Berakhot 27b:2	reference	Talmud
 3:30	Leviticus 10:20	reference	Tanakh
 3:30	Zevachim 101a	reference	Andere
 3:30	Deuteronomy 17:8	reference	Tanakh
@@ -91,30 +91,30 @@
 3:31	Pesachim 39b	reference	Andere
 3:31	Shabbat 95b	reference	Andere
 3:33	Isaiah 21:10	reference	Tanakh
-3:33	Menachot 18a	reference	Andere
-3:33	Eruvin 12b	reference	Andere
+3:33	Menachot 18a:6	reference	Andere
+3:33	Eruvin 12b:13	reference	Andere
 3:33	Jerusalem Talmud Pesachim 6:1:11	reference	Andere
 3:33	Jerusalem Talmud Shabbat 1:1:26	reference	Andere
 3:33	Ketubot 50a	reference	Talmud
-3:33	Niddah 48a	reference	Andere
+3:33	Niddah 48a:8	reference	Andere
 3:33	Vayikra Rabbah 29	reference	Andere
 3:33	Chagigah 14a	reference	Andere
-3:34	Chagigah 14a	reference	Andere
+3:34	Chagigah 14a:10	reference	Andere
 3:34	Bava Batra 45b	reference	Andere
 3:34	Sotah 40a	reference	Andere
 3:34	Sanhedrin 38b	reference	Talmud
 3:35	Ezekiel 3:17	reference	Tanakh
 3:35	Ezekiel 16:56	reference	Tanakh
-3:35	Yevamot 97a	reference	Andere
+3:35	Yevamot 97a:1-2	reference	Andere
 3:35	Bekhorot 31a	reference	Andere
 3:35	Sanhedrin 90a	reference	Talmud
 3:35	Agada der palästinensischen Amoräer 8:3	reference	Eigene Texte
 3:35	Jerusalem Talmud Berakhot 2:1:8	reference	Andere
 3:35	Psalms 61:5	reference	Tanakh
 3:35	Yevamot 96b	reference	Andere
-3:35	Bekhorot 31b	reference	Andere
+3:35	Bekhorot 31b:10-11	reference	Andere
 3:35	Berakhot 4b	reference	Talmud
-3:35	Chullin 137b	reference	Talmud
+3:35	Chullin 137b:1	reference	Talmud
 3:35	Sanhedrin 88b	reference	Talmud
 3:38	Pesachim 16a	reference	Andere
 3:38	Gittin 20b	reference	Andere
@@ -128,20 +128,20 @@
 3:38	Chullin 55b	reference	Talmud
 3:38	Jerusalem Talmud Sanhedrin 1:2:16	reference	Andere
 3:38	Sanhedrin 11b	reference	Talmud
-3:39	Beitzah 25a	reference	Andere
-3:39	Bekhorot 38a	reference	Andere
-3:39	Chullin 55b	reference	Talmud
+3:39	Beitzah 25a:5	reference	Andere
+3:39	Bekhorot 38a:3	reference	Andere
+3:39	Chullin 55b:14	reference	Talmud
 3:39	Rosh Hashanah 15a	reference	Talmud
 3:39	Sukkah 40a	reference	Andere
 3:40	Shabbat 125a	reference	Andere
 3:40	Yevamot 67a	reference	Andere
 3:40	Ketubot 104a	reference	Talmud
-3:41	Zevachim 25b	reference	Andere
-3:41	Pesachim 19a	reference	Andere
-3:41	Gittin 55a	reference	Andere
+3:41	Zevachim 25b:12	reference	Andere
+3:41	Pesachim 19a:6	reference	Andere
+3:41	Gittin 55a:6	reference	Andere
 3:41	Yevamot 113b	reference	Andere
 3:52	Nazir 25a	reference	Andere
-3:52	Shabbat 132a	reference	Andere
+3:52	Shabbat 132a:3	reference	Andere
 3:54	Shabbat 31a	reference	Andere
 3:54	Deuteronomy 33:10	reference	Tanakh
 3:54	Agada der Tannaiten 16:3	reference	Eigene Texte
@@ -155,7 +155,7 @@
 3:55	Psalms 16:6	reference	Tanakh
 3:55	Isaiah 24:5	reference	Tanakh
 3:55	Isaiah 5:24	reference	Tanakh
-4:3	Nazir 56b	reference	Andere
+4:3	Nazir 56b:12	reference	Andere
 4:3	Psalms 25:14	reference	Tanakh
 4:3	Amos 3:2	reference	Tanakh
 4:3	Malachi 3:22	reference	Tanakh
@@ -163,15 +163,15 @@
 4:4	Agada der Tannaiten 13:3	reference	Eigene Texte
 4:4	Megillah 15a	reference	Talmud
 4:4	Sanhedrin 21b	reference	Talmud
-4:4	Megillah 3a	reference	Talmud
-4:5	Kiddushin 43a	reference	Andere
-4:5	Rosh Hashanah 19b	reference	Talmud
-4:6	Yevamot 16a	reference	Andere
+4:4	Megillah 3a:4	reference	Talmud
+4:5	Kiddushin 43a:8	reference	Andere
+4:5	Rosh Hashanah 19b:14	reference	Talmud
+4:6	Yevamot 16a:9	reference	Andere
 4:6	Jerusalem Talmud Yevamot 1:2:9	reference	Andere
-4:7	Bekhorot 58a	reference	Andere
+4:7	Bekhorot 58a:16	reference	Andere
 4:7	Chullin 137b	reference	Talmud
-4:7	Nazir 53a	reference	Andere
-4:8	Sukkah 44a	reference	Andere
+4:7	Nazir 53a:7	reference	Andere
+4:8	Sukkah 44a:9	reference	Andere
 4:8	Jerusalem Talmud Sheviit 6:1:6	reference	Andere
 4:8	Pesachim 117a	reference	Andere
 4:8	Taanit 27a	reference	Talmud
@@ -182,11 +182,11 @@
 5:2	Jerusalem Talmud Sheviit 1:1:6	reference	Andere
 5:3	Leviticus 7:12	reference	Tanakh
 5:3	Menachot 89a	reference	Andere
-5:3	Niddah 73a	reference	Andere
+5:3	Niddah 73a:13	reference	Andere
 5:3	Jerusalem Talmud Berakhot 5:1:2	reference	Andere
 5:4	Jerusalem Talmud Peah 6:1:2	reference	Andere
-5:4	Pesachim 38b	reference	Andere
-5:5	Niddah 45a	reference	Andere
+5:4	Pesachim 38b:12	reference	Andere
+5:5	Niddah 45a:18	reference	Andere
 5:6	Menachot 29b	reference	Andere
 5:7	Isaiah 52:8	reference	Tanakh
 5:7	Bereshit Rabbah 1	reference	Andere
@@ -198,16 +198,16 @@
 5:10	Shabbat 28b	reference	Andere
 5:10	Megillah 24b	reference	Talmud
 5:11	Shabbat 79b	reference	Andere
-5:11	Menachot 32a	reference	Andere
+5:11	Menachot 32a:11	reference	Andere
 5:13	Shabbat 108a	reference	Andere
 5:14	Leviticus 11:47	reference	Tanakh
-5:14	Chullin 42a	reference	Talmud
+5:14	Chullin 42a:10	reference	Talmud
 5:15	Exodus 21:1	reference	Tanakh
 5:16	Agada der palästinensischen Amoräer 57:93	reference	Eigene Texte
 5:16	Sukkah 34a	reference	Andere
 5:16	Taanit 3a	reference	Talmud
 5:16	Moed Katan 3b	reference	Andere
-5:16	Zevachim 110b	reference	Andere
+5:16	Zevachim 110b:6	reference	Andere
 5:16	Sukkah 54b	reference	Andere
 5:17	Leviticus 19:23	reference	Tanakh
 5:17	Kiddushin 39a	reference	Andere
@@ -220,33 +220,33 @@
 5:21	Shabbat 28b	reference	Andere
 5:21	Menachot 35a	reference	Andere
 5:22	Eruvin 4a	reference	Andere
-5:22	Sukkah 5b	reference	Andere
+5:22	Sukkah 5b:13	reference	Andere
 5:23	Menachot 35a	reference	Andere
 5:23	Eruvin 97a	reference	Andere
 5:23	Menachot 35b	reference	Andere
 5:24	Shabbat 62a	reference	Andere
 5:24	Shabbat 28b	reference	Andere
-5:24	Menachot 35a	reference	Andere
+5:24	Menachot 35a:3	reference	Andere
 5:25	Menachot 32b	reference	Andere
-5:26	Pesachim 110b	reference	Andere
+5:26	Pesachim 110b:3	reference	Andere
 5:29	Jerusalem Talmud Shabbat 1:2:11	reference	Andere
-5:29	Bava Metzia 60a	reference	Talmud
+5:29	Bava Metzia 60a:6	reference	Talmud
 5:29	Shabbat 92b	reference	Andere
 5:29	Jerusalem Talmud Terumot 2:1:2	reference	Andere
-5:29	Bamidbar Rabbah 10	reference	Midrash
-5:29	Nazir 28b	reference	Andere
+5:29	Bamidbar Rabbah 10:7	reference	Midrash
+5:29	Nazir 28b:8	reference	Andere
 5:29	Jerusalem Talmud Peah 2:1:11	reference	Andere
 5:29	Jerusalem Talmud Chagigah 1:8:5	reference	Andere
 5:29	Agada der palästinensischen Amoräer 11:62	reference	Eigene Texte
 5:30	Leviticus 27:34	reference	Tanakh
-5:30	Makkot 23b	reference	Andere
+5:30	Makkot 23b:18	reference	Andere
 5:30	Deuteronomy 9:10	reference	Tanakh
 5:30	Jerusalem Talmud Peah 2:1:11	reference	Andere
 5:30	Megillah 19b	reference	Talmud
 5:31	Jerusalem Talmud Sanhedrin 10:1:17	reference	Andere
 5:31	Ecclesiastes 12:11	reference	Tanakh
-5:31	Bamidbar Rabbah 15	reference	Midrash
-5:31	Bamidbar Rabbah 14	reference	Midrash
+5:31	Bamidbar Rabbah 15:22	reference	Midrash
+5:31	Bamidbar Rabbah 14:4	reference	Midrash
 5:32	Temurah 16a	reference	Andere
 5:32	Sanhedrin 82a	reference	Talmud
 5:32	Numbers 25:7	reference	Tanakh
@@ -262,10 +262,10 @@
 5:34	Shabbat 3b	reference	Andere
 5:34	Sukkah 54b	reference	Andere
 5:34	I Chronicles 12:33	reference	Tanakh
-5:34	Bereshit Rabbah 72	reference	Andere
+5:34	Bereshit Rabbah 72:5	reference	Andere
 5:34	Agada der palästinensischen Amoräer 39:8	reference	Eigene Texte
 5:35	Berakhot 63a	reference	Talmud
-5:35	Sotah 21a	reference	Andere
+5:35	Sotah 21a:14	reference	Andere
 5:35	Kiddushin 20b	reference	Andere
 6:2	Sanhedrin 11b	reference	Talmud
 6:2	Yoma 69a	reference	Andere
@@ -279,8 +279,8 @@
 6:4	The Book of Maccabees I 7:12	reference	Second Temple
 6:4	Bereshit Rabbah 65	reference	Andere
 6:4	Jerusalem Talmud Sanhedrin 1:3:10	reference	Andere
-6:4	Sotah 47b	reference	Andere
-6:4	Sanhedrin 88b	reference	Talmud
+6:4	Sotah 47b:22	reference	Andere
+6:4	Sanhedrin 88b:7	reference	Talmud
 6:4	Jerusalem Talmud Chagigah 2:1:17	reference	Andere
 6:5	The Antiquities of the Jews 15:10:4	reference	Second Temple
 6:6	Jerusalem Talmud Sotah 9:6:3	reference	Andere
@@ -296,15 +296,15 @@
 7:2	Pesachim 39a	reference	Andere
 7:2	Pesachim 66a	reference	Andere
 7:2	Numbers 9:11	reference	Tanakh
-7:2	Pesachim 115a	reference	Andere
+7:2	Pesachim 115a:6	reference	Andere
 7:3	Deuteronomy 20:20	reference	Tanakh
-7:3	Sifrei Devarim 203	reference	Andere
+7:3	Sifrei Devarim 203:7	reference	Andere
 7:3	Shabbat 19a	reference	Andere
 7:3	Exodus 20:8	reference	Tanakh
 7:3	Agada der Tannaiten 4:9	reference	Eigene Texte
 7:3	Kiddushin 43a	reference	Andere
 7:3	Leviticus 11:34	reference	Tanakh
-7:4	Shabbat 15a	reference	Andere
+7:4	Shabbat 15a:3	reference	Andere
 7:4	Chagigah 77a	reference	Andere
 7:4	Shabbat 17a	reference	Andere
 7:5	Nazir 52b	reference	Andere
@@ -315,7 +315,7 @@
 7:8	Shabbat 25a	reference	Andere
 7:8	Beitzah 60b	reference	Andere
 7:8	Sotah 19b	reference	Andere
-7:8	Shabbat 77a	reference	Andere
+7:8	Shabbat 77a:4	reference	Andere
 7:8	Leviticus 25:6	reference	Tanakh
 7:10	Leviticus 12:6	reference	Tanakh
 7:10	Jerusalem Talmud Sheviit 3:4:4	reference	Andere
@@ -333,7 +333,7 @@
 7:14	Agada der Tannaiten 63:2	reference	Eigene Texte
 7:14	Jerusalem Talmud Sheviit 2:1:4	reference	Andere
 7:14	Bava Metzia 101a	reference	Talmud
-7:14	Ketubot 60b	reference	Talmud
+7:14	Ketubot 60b:1	reference	Talmud
 7:14	Yevamot 62a	reference	Andere
 7:14	Nedarim 69a	reference	Andere
 7:14	Nedarim 71a	reference	Andere
@@ -344,7 +344,7 @@
 7:14	Eruvin 30b	reference	Andere
 7:15	Agada der Tannaiten 43:5	reference	Eigene Texte
 7:15	Numbers 28:26	reference	Tanakh
-7:15	Eruvin 13a	reference	Andere
+7:15	Eruvin 13a:7	reference	Andere
 7:16	Chagigah 22b	reference	Andere
 7:16	Agada der Tannaiten 19:5	reference	Eigene Texte
 7:17	Beitzah 14a	reference	Andere
@@ -416,7 +416,7 @@
 8:2	Deuteronomy 14:23	reference	Tanakh
 8:2	Makkot 19a	reference	Andere
 8:2	Zevachim 60a	reference	Andere
-8:2	Temurah 21a	reference	Andere
+8:2	Temurah 21a:13	reference	Andere
 8:2	Exodus 21:5	reference	Tanakh
 8:2	Jerusalem Talmud Bava Kamma 1:1:11	reference	Andere
 8:2	Bava Kamma 14a	reference	Andere
@@ -441,7 +441,7 @@
 8:2	Yoma 59a	reference	Andere
 8:2	Gittin 39b	reference	Andere
 8:2	Menachot 14a	reference	Andere
-8:2	Zevachim 44b	reference	Andere
+8:2	Zevachim 44b:11	reference	Andere
 8:2	Agada der Tannaiten 67:3	reference	Eigene Texte
 8:5	Agada der Tannaiten 19:5	reference	Eigene Texte
 8:5	Megillah 6b	reference	Talmud
@@ -459,7 +459,7 @@
 8:7	Pesachim 13a	reference	Andere
 8:7	Amos 3:12	reference	Tanakh
 8:7	Nazir 56b	reference	Andere
-8:7	Sanhedrin 101a	reference	Talmud
+8:7	Sanhedrin 101a:3	reference	Talmud
 8:8	Agada der Tannaiten 58:25	reference	Eigene Texte
 8:8	Bava Kamma 79b	reference	Andere
 8:8	Ketubot 78b	reference	Talmud
@@ -475,7 +475,7 @@
 8:13	Rosh Hashanah 16a	reference	Talmud
 8:13	Agada der Tannaiten 23:61	reference	Eigene Texte
 8:13	Rosh Hashanah 31a	reference	Talmud
-8:13	Berakhot 22a	reference	Talmud
+8:13	Berakhot 22a:6	reference	Talmud
 8:13	Agada der Tannaiten 23:70	reference	Eigene Texte
 8:13	Gittin 23b	reference	Andere
 8:13	Agada der Tannaiten 22:24	reference	Eigene Texte
@@ -491,16 +491,16 @@
 8:27	Jerusalem Talmud Pesachim 3:1:12	reference	Andere
 8:28	Agada der Tannaiten 16:10	reference	Eigene Texte
 8:30	Sukkah 26a	reference	Andere
-8:32	Chullin 38a	reference	Talmud
+8:32	Chullin 38a:5	reference	Talmud
 8:32	Shabbat 78a	reference	Andere
 8:32	Agada der Tannaiten 58:26	reference	Eigene Texte
 8:32	Vayikra Rabbah 17	reference	Andere
-8:32	Niddah 21b	reference	Andere
+8:32	Niddah 21b:10	reference	Andere
 8:32	Shabbat 134a	reference	Andere
 8:32	Bava Metzia 106b	reference	Talmud
 8:32	Agada der Tannaiten 58:25	reference	Eigene Texte
 8:32	Kiddushin 40b	reference	Andere
-8:32	Kiddushin 47a	reference	Andere
+8:32	Kiddushin 47a:14	reference	Andere
 8:32	Agada der Tannaiten 58:7	reference	Eigene Texte
 8:32	Sanhedrin 103b	reference	Talmud
 8:32	Bava Metzia 87b	reference	Talmud
@@ -539,7 +539,7 @@
 8:41	Beitzah 9b	reference	Andere
 8:42	Rosh Hashanah 13b	reference	Talmud
 8:42	Menachot 30b	reference	Andere
-8:44	Bava Kamma 39b	reference	Andere
+8:44	Bava Kamma 39b:3-4	reference	Andere
 8:45	Ruth Rabbah 1	reference	Midrash
 9:3	Kiddushin 39a	reference	Andere
 9:3	Leviticus 19:23	reference	Tanakh
@@ -561,7 +561,7 @@
 10:3	Leviticus 4:2	reference	Tanakh
 10:3	Leviticus 13:3	reference	Tanakh
 10:3	Pesachim 117a	reference	Andere
-10:3	Meilah 7a	reference	Andere
+10:3	Meilah 7a:11	reference	Andere
 10:3	Jerusalem Talmud Yevamot 11:2:3	reference	Andere
 10:3	Niddah 68b	reference	Andere
 10:4	Leviticus 13:4	reference	Tanakh
@@ -585,7 +585,7 @@
 10:9	Zevachim 73a	reference	Andere
 10:11	Deuteronomy 14:23	reference	Tanakh
 10:11	Temurah 41a	reference	Andere
-10:12	Zevachim 28a	reference	Andere
+10:12	Zevachim 28a:12	reference	Andere
 10:12	Chullin 55b	reference	Talmud
 10:13	Jerusalem Talmud Terumot 2:2:2	reference	Andere
 10:13	Jerusalem Talmud Maasrot 1:2:13	reference	Andere
@@ -687,7 +687,7 @@
 11:11	Zevachim 86a	reference	Andere
 11:11	Zevachim 103b	reference	Andere
 11:11	Yoma 3b	reference	Andere
-11:11	Menachot 26a	reference	Andere
+11:11	Menachot 26a:9	reference	Andere
 11:11	Kiddushin 77a	reference	Andere
 11:11	Yevamot 74a	reference	Andere
 11:11	Yevamot 45a	reference	Andere
@@ -794,7 +794,7 @@
 11:28	Agada der Tannaiten 33:3	reference	Eigene Texte
 11:28	Jerusalem Talmud Kilayim 9:3:10	reference	Andere
 11:28	Bereshit Rabbah 74	reference	Andere
-11:28	Bereshit Rabbah 42	reference	Andere
+11:28	Bereshit Rabbah 42:8	reference	Andere
 11:28	Exodus 23:6	reference	Tanakh
 11:28	Jerusalem Talmud Sotah 5:6:2	reference	Andere
 11:28	Bereshit Rabbah 57	reference	Andere
@@ -823,10 +823,10 @@
 11:32	Berakhot 32a	reference	Talmud
 11:32	Jerusalem Talmud Peah 6:2:5	reference	Andere
 11:32	Deuteronomy 26:14	reference	Tanakh
-11:32	Yevamot 74a	reference	Andere
+11:32	Yevamot 74a:15	reference	Andere
 11:32	Jerusalem Talmud Kilayim 9:3:10	reference	Andere
 11:32	Ketubot 35b	reference	Talmud
-11:33	Bereshit Rabbah 5	reference	Andere
+11:33	Bereshit Rabbah 5:4	reference	Andere
 11:33	Psalms 93:5	reference	Tanakh
 11:33	Vayikra Rabbah 16	reference	Andere
 11:33	Agada der Tannaiten 39:12	reference	Eigene Texte
@@ -847,7 +847,7 @@
 11:37	Jerusalem Talmud Shabbat 15:3:3	reference	Andere
 11:37	Agada der Tannaiten 59:48	reference	Eigene Texte
 11:37	Sotah 11a	reference	Andere
-11:37	Sanhedrin 106a	reference	Talmud
+11:37	Sanhedrin 106a:4	reference	Talmud
 11:37	Shemot Rabbah 1	reference	Andere
 11:38	Psalms 101:8	reference	Tanakh
 11:38	Psalms 27:4	reference	Tanakh
@@ -870,14 +870,14 @@
 11:47	Agada der Tannaiten 5:7	reference	Eigene Texte
 11:47	Vayikra Rabbah 24	reference	Andere
 11:47	Agada der Tannaiten 62:16	reference	Eigene Texte
-11:48	Bereshit Rabbah 63	reference	Andere
+11:48	Bereshit Rabbah 63:6	reference	Andere
 11:48	Bereshit Rabbah 39	reference	Andere
 11:48	Agada der Tannaiten 65:4	reference	Eigene Texte
 11:48	Agada der Tannaiten 64:7	reference	Eigene Texte
 11:48	Agada der Tannaiten 108:3	reference	Eigene Texte
 11:48	Bereshit Rabbah 46	reference	Andere
 11:48	Vayikra Rabbah 25:6	reference	Andere
-11:48	Bereshit Rabbah 22	reference	Andere
+11:48	Bereshit Rabbah 22:5	reference	Andere
 11:48	Bereshit Rabbah 88	reference	Andere
 11:48	Bereshit Rabbah 76	reference	Andere
 11:48	Agada der Tannaiten 116:2	reference	Eigene Texte
@@ -890,22 +890,22 @@
 11:51	Bereshit Rabbah 19	reference	Andere
 11:51	Psalms 93:5	reference	Tanakh
 11:51	Bamidbar Rabbah 11	reference	Midrash
-11:51	Bereshit Rabbah 68	reference	Andere
+11:51	Bereshit Rabbah 68:4	reference	Andere
 11:51	Agada der Tannaiten 60:33	reference	Eigene Texte
 11:51	Exodus 15:22	reference	Tanakh
 11:51	Bereshit Rabbah 76	reference	Andere
 11:51	Jerusalem Talmud Ketubot 5:7:3	reference	Andere
 11:51	Bereshit Rabbah 22	reference	Andere
-11:52	Bereshit Rabbah 48	reference	Andere
+11:52	Bereshit Rabbah 48:14	reference	Andere
 11:53	Bereshit Rabbah 48	reference	Andere
 11:53	Vayikra Rabbah 1	reference	Andere
-11:53	Vayikra Rabbah 11	reference	Andere
-11:53	Bereshit Rabbah 42	reference	Andere
+11:53	Vayikra Rabbah 11:7	reference	Andere
+11:53	Bereshit Rabbah 42:3	reference	Andere
 11:54	Jerusalem Talmud Yoma 4:1:4	reference	Andere
 11:55	Agada der Tannaiten 98:12	reference	Eigene Texte
-11:56	Shabbat 64b	reference	Andere
-11:57	Gittin 57b	reference	Andere
-11:57	Nazir 23b	reference	Andere
+11:56	Shabbat 64b:13-14	reference	Andere
+11:57	Gittin 57b:1	reference	Andere
+11:57	Nazir 23b:13	reference	Andere
 11:57	Bava Kamma 28b	reference	Andere
 11:57	Bava Batra 91b	reference	Andere
 11:57	Horayot 11a	reference	Andere
@@ -929,7 +929,7 @@
 11:64	Pesachim 20b	reference	Andere
 11:64	Sukkah 11a	reference	Andere
 11:64	Chullin 113a	reference	Talmud
-11:64	Eruvin 10a	reference	Andere
+11:64	Eruvin 10a:16-17	reference	Andere
 11:65	Chullin 124a	reference	Talmud
 11:66	Sanhedrin 76a	reference	Talmud
 11:66	Agada der Tannaiten 23:6	reference	Eigene Texte
@@ -945,7 +945,7 @@
 11:68	Exodus 34:17	reference	Tanakh
 11:68	Deuteronomy 25:4	reference	Tanakh
 11:68	Deuteronomy 25:5	reference	Tanakh
-11:68	Yevamot 4a	reference	Andere
+11:68	Yevamot 4a:3	reference	Andere
 11:69	Eruvin 54b	reference	Andere
 11:69	Proverbs 12:27	reference	Tanakh
 11:69	Agada der Tannaiten 21:7	reference	Eigene Texte
@@ -965,11 +965,11 @@
 11:75	Berakhot 63a	reference	Talmud
 11:75	Job 22:25	reference	Tanakh
 11:76	Berakhot 40a	reference	Talmud
-11:77	Sotah 40a	reference	Andere
-12:5	Kiddushin 71a	reference	Andere
-12:5	Shabbat 49a	reference	Andere
+11:77	Sotah 40a:11	reference	Andere
+12:5	Kiddushin 71a:4	reference	Andere
+12:5	Shabbat 49a:13-14	reference	Andere
 12:5	Jerusalem Talmud Berakhot 4:1:22	reference	Andere
-12:6	Bereshit Rabbah 91	reference	Andere
+12:6	Bereshit Rabbah 91:9	reference	Andere
 12:6	Agada der Tannaiten 78:4	reference	Eigene Texte
 12:7	Berakhot 27b	reference	Talmud
 12:8	Nedarim 8a	reference	Andere
@@ -978,17 +978,17 @@
 12:10	Beitzah 14b	reference	Andere
 12:10	Yoma 69a	reference	Andere
 12:10	Tamid 27a	reference	Andere
-12:10	Beitzah 27a	reference	Andere
+12:10	Beitzah 27a:8	reference	Andere
 12:12	Pesachim 79a	reference	Andere
 12:12	Leviticus 17:6	reference	Tanakh
 12:13	Agada der Tannaiten 60:38	reference	Eigene Texte
 12:14	Bava Batra 113a	reference	Andere
 12:14	I Chronicles 2:22	reference	Tanakh
 12:15	Shabbat 47a	reference	Andere
-12:17	Ketubot 104a	reference	Talmud
+12:17	Ketubot 104a:17	reference	Talmud
 12:18	Yevamot 93a	reference	Andere
 12:19	Pesachim 107a	reference	Andere
-12:21	Zevachim 65b	reference	Andere
+12:21	Zevachim 65b:10	reference	Andere
 12:23	Gittin 57a	reference	Andere
 12:24	Vayikra Rabbah 29	reference	Andere
 12:24	Agada der Tannaiten 58:19	reference	Eigene Texte
@@ -1033,14 +1033,14 @@
 12:52	Kiddushin 67b	reference	Andere
 12:52	Deuteronomy 24:2	reference	Tanakh
 12:53	Psalms 82:6	reference	Tanakh
-12:53	Vayikra Rabbah 18	reference	Andere
+12:53	Vayikra Rabbah 18:3	reference	Andere
 12:53	Agada der Tannaiten 65:8	reference	Eigene Texte
 12:54	Jerusalem Talmud Berakhot 5:1:2	reference	Andere
 12:54	Agada der Tannaiten 65:5	reference	Eigene Texte
 12:55	Menachot 29b	reference	Andere
 12:55	Jerusalem Talmud Chagigah 2:1:10	reference	Andere
 12:55	Isaiah 26:4	reference	Tanakh
-12:56	Berakhot 35b	reference	Talmud
+12:56	Berakhot 35b:10-11	reference	Talmud
 12:56	Gittin 81a	reference	Andere
 12:56	Yoma 10a	reference	Andere
 12:56	Pesachim 114a	reference	Andere
@@ -1060,8 +1060,8 @@
 12:65	Agada der Tannaiten 55:215	reference	Eigene Texte
 12:66	Jerusalem Talmud Kiddushin 1:1:31	reference	Andere
 12:66	Leviticus 19:20	reference	Tanakh
-12:67	Bereshit Rabbah 20	reference	Andere
-12:67	Bereshit Rabbah 45	reference	Andere
+12:67	Bereshit Rabbah 20:6	reference	Andere
+12:67	Bereshit Rabbah 45:10	reference	Andere
 12:67	Jerusalem Talmud Sotah 7:1:2	reference	Andere
 12:67	Agada der Tannaiten 91:6	reference	Eigene Texte
 12:67	Psalms 9:6	reference	Tanakh
@@ -1084,21 +1084,21 @@
 12:77	Jerusalem Talmud Shabbat 2:1:17	reference	Andere
 12:77	Shabbat 28b	reference	Andere
 12:79	Kiddushin 55a	reference	Andere
-12:82	Chullin 7a	reference	Talmud
+12:82	Chullin 7a:5	reference	Talmud
 12:83	Yevamot 4a	reference	Andere
 12:85	Bekhorot 8a	reference	Andere
 12:85	Genesis 3:14	reference	Tanakh
-12:86	Berakhot 60b	reference	Talmud
+12:86	Berakhot 60b:12	reference	Talmud
 12:86	Agada der Tannaiten 23:10	reference	Eigene Texte
-12:86	Pesachim 3b	reference	Andere
-12:86	Chullin 63b	reference	Talmud
+12:86	Pesachim 3b:3	reference	Andere
+12:86	Chullin 63b:10	reference	Talmud
 12:87	Shabbat 25a	reference	Andere
-12:88	Beitzah 22b	reference	Andere
+12:88	Beitzah 22b:6-7	reference	Andere
 12:89	Niddah 66a	reference	Andere
 12:90	Shabbat 7b	reference	Andere
-12:91	Shabbat 101a	reference	Andere
+12:91	Shabbat 101a:4	reference	Andere
 12:91	Taanit 10b	reference	Talmud
-12:91	Chullin 76a	reference	Talmud
+12:91	Chullin 76a:9	reference	Talmud
 12:91	Eruvin 86a	reference	Andere
 12:92	Agada der Tannaiten 75:1	reference	Eigene Texte
 12:92	Pesachim 113b	reference	Andere
@@ -1106,7 +1106,7 @@
 12:94	Shabbat 40b	reference	Andere
 12:94	Shabbat 151b	reference	Andere
 12:94	Eruvin 13a	reference	Andere
-12:94	Sotah 20a	reference	Andere
+12:94	Sotah 20a:9	reference	Andere
 12:95	Niddah 22b	reference	Andere
 12:95	Niddah 23a	reference	Andere
 12:96	Gittin 58a	reference	Andere
@@ -1127,10 +1127,10 @@
 12:104	Agada der Tannaiten 59:26	reference	Eigene Texte
 12:105	Bereshit Rabbah 39	reference	Andere
 12:105	Agada der palästinensischen Amoräer 30:37	reference	Eigene Texte
-12:106	Sanhedrin 93a	reference	Talmud
+12:106	Sanhedrin 93a:19	reference	Talmud
 12:107	Hosea 2:1	reference	Tanakh
 12:109	Jerusalem Talmud Sukkah 4:3:3	reference	Andere
-12:109	Vayikra Rabbah 23	reference	Andere
+12:109	Vayikra Rabbah 23:8	reference	Andere
 12:111	Jerusalem Talmud Berakhot 2:3:15	reference	Andere
 12:112	Jerusalem Talmud Shekalim 4:1:3	reference	Andere
 12:112	Jerusalem Talmud Sheviit 1:1:6	reference	Andere
@@ -1159,9 +1159,9 @@
 12:122	Bereshit Rabbah 47	reference	Andere
 12:122	Genesis 17:20	reference	Tanakh
 12:122	Bava Kamma 81a	reference	Andere
-12:122	Berakhot 55b	reference	Talmud
+12:122	Berakhot 55b:16	reference	Talmud
 12:123	Jerusalem Talmud Terumot 10:2:6	reference	Andere
-12:123	Chullin 98a	reference	Talmud
+12:123	Chullin 98a:9	reference	Talmud
 12:126	Gittin 80a	reference	Andere
 12:126	Bava Metzia 55b	reference	Talmud
 12:127	Yoma 78a	reference	Andere
@@ -1178,7 +1178,7 @@
 13:7	Chagigah 16b	reference	Andere
 13:7	Eruvin 96b	reference	Andere
 13:7	Chullin 85a	reference	Talmud
-13:7	Rosh Hashanah 33a	reference	Talmud
+13:7	Rosh Hashanah 33a:6	reference	Talmud
 13:7	Leviticus 27:9	reference	Tanakh
 13:7	Chullin 69a	reference	Talmud
 13:7	Arakhin 5a	reference	Andere
@@ -1189,7 +1189,7 @@
 13:9	Leviticus 16:20	reference	Tanakh
 13:9	Menachot 26a	reference	Andere
 13:12	Leviticus 14:21	reference	Tanakh
-13:12	Menachot 89a	reference	Andere
+13:12	Menachot 89a:11	reference	Andere
 13:14	Avodah Zarah 7b	reference	Andere
 13:14	Bekhorot 31a	reference	Andere
 13:16	Leviticus 4:22	reference	Tanakh
@@ -1203,15 +1203,15 @@
 13:23	Shevuot 19a	reference	Andere
 13:23	Leviticus 11:39	reference	Tanakh
 13:23	Shabbat 136a	reference	Andere
-13:25	Sukkah 20a	reference	Andere
+13:25	Sukkah 20a:7	reference	Andere
 13:28	Nedarim 76b	reference	Andere
 13:28	Beitzah 17a	reference	Andere
 13:28	Yevamot 104a	reference	Andere
 13:28	Yevamot 101b	reference	Andere
-13:28	Yevamot 107b	reference	Andere
+13:28	Yevamot 107b:11	reference	Andere
 13:28	Avodah Zarah 7b	reference	Andere
 13:28	Berakhot 31a	reference	Talmud
-13:28	Shevuot 35b	reference	Andere
+13:28	Shevuot 35b:10	reference	Andere
 13:28	Ketubot 71a	reference	Talmud
 14:3	Shabbat 39b	reference	Andere
 14:3	Zevachim 24a	reference	Andere
@@ -1227,7 +1227,7 @@
 14:3	Sotah 29b	reference	Andere
 14:3	Chagigah 22a	reference	Andere
 14:3	Sanhedrin 81a	reference	Talmud
-14:3	Temurah 15b	reference	Andere
+14:3	Temurah 15b:2	reference	Andere
 14:3	Sanhedrin 20b	reference	Talmud
 14:3	Kiddushin 75a	reference	Andere
 14:3	Jerusalem Talmud Sheviit 4:2:7	reference	Andere
@@ -1241,8 +1241,8 @@
 14:3	Zevachim 55b	reference	Andere
 14:3	Zevachim 56a	reference	Andere
 14:4	Sanhedrin 78a	reference	Talmud
-14:5	Eruvin 52a	reference	Andere
-14:5	Eruvin 95a	reference	Andere
+14:5	Eruvin 52a:11	reference	Andere
+14:5	Eruvin 95a:16	reference	Andere
 14:5	Shabbat 6a	reference	Andere
 14:5	Shabbat 117a	reference	Andere
 14:5	Eruvin 6a	reference	Andere
@@ -1284,67 +1284,67 @@
 15:27	Agada der Tannaiten 62:1	reference	Eigene Texte
 15:40	Chullin 15a	reference	Talmud
 15:49	Agada der Tannaiten 69:1	reference	Eigene Texte
-16:3	Chagigah 22b	reference	Andere
+16:3	Chagigah 22b:4	reference	Andere
 16:3	Agada der Tannaiten 19:5	reference	Eigene Texte
 16:31	Yoma 60b	reference	Andere
 16:33	Agada der Tannaiten 34:2	reference	Eigene Texte
 16:41	Agada der Tannaiten 62:14	reference	Eigene Texte
-16:47	Gittin 12b	reference	Andere
+16:47	Gittin 12b:13	reference	Andere
 17:2	Meilah 19a	reference	Andere
 17:2	Arakhin 31b	reference	Andere
 17:4	Deuteronomy 21:3	reference	Tanakh
 17:10	Bava Metzia 47b	reference	Talmud
 17:27	Gittin 73b	reference	Andere
 17:49	Bereshit Rabbah 42	reference	Andere
-18:2	Beitzah 15b	reference	Andere
+18:2	Beitzah 15b:9	reference	Andere
 18:2	Chagigah 20a	reference	Andere
-18:2	Shabbat 12b	reference	Andere
-18:2	Shabbat 17a	reference	Andere
-18:2	Rosh Hashanah 13a	reference	Talmud
+18:2	Shabbat 12b:5	reference	Andere
+18:2	Shabbat 17a:2	reference	Andere
+18:2	Rosh Hashanah 13a:4	reference	Talmud
 18:3	Shabbat 64b	reference	Andere
-18:3	Nedarim 10a	reference	Andere
+18:3	Nedarim 10a:12	reference	Andere
 18:3	Yoma 52a	reference	Andere
-18:3	Niddah 18a	reference	Andere
+18:3	Niddah 18a:6	reference	Andere
 18:3	Megillah 4a	reference	Talmud
 18:3	Eruvin 86b	reference	Andere
 18:3	Berakhot 40b	reference	Talmud
 18:3	Yevamot 25b	reference	Andere
 18:3	Chullin 137b	reference	Talmud
 18:3	Chullin 85a	reference	Talmud
-18:3	Beitzah 27a	reference	Andere
+18:3	Beitzah 27a:7	reference	Andere
 18:3	Leviticus 26:14	reference	Tanakh
-18:3	Kiddushin 24b	reference	Andere
+18:3	Kiddushin 24b:7	reference	Andere
 18:3	Numbers 27:11	reference	Tanakh
-18:3	Pesachim 43a	reference	Andere
+18:3	Pesachim 43a:4	reference	Andere
 18:3	Shabbat 107b	reference	Andere
 18:3	Numbers 5:2	reference	Tanakh
-18:3	Bava Metzia 118b	reference	Talmud
-18:3	Eruvin 23b	reference	Andere
+18:3	Bava Metzia 118b:7	reference	Talmud
+18:3	Eruvin 23b:2	reference	Andere
 18:3	Ketubot 10b	reference	Talmud
 18:3	Kiddushin 80a	reference	Andere
-18:3	Eruvin 77a	reference	Andere
-18:3	Berakhot 4b	reference	Talmud
-18:3	Rosh Hashanah 31a	reference	Talmud
-18:3	Kiddushin 17b	reference	Andere
+18:3	Eruvin 77a:6	reference	Andere
+18:3	Berakhot 4b:2	reference	Talmud
+18:3	Rosh Hashanah 31a:6	reference	Talmud
+18:3	Kiddushin 17b:18-19	reference	Andere
 18:3	Bava Metzia 48a	reference	Talmud
-18:3	Shabbat 153b	reference	Andere
+18:3	Shabbat 153b:4	reference	Andere
 18:3	Pesachim 48b	reference	Andere
 18:3	Yevamot 10b	reference	Andere
 18:3	Gittin 24b	reference	Andere
 18:3	Sanhedrin 49b	reference	Talmud
 18:3	Bava Batra 75a	reference	Andere
-18:3	Yoma 80a	reference	Andere
+18:3	Yoma 80a:1	reference	Andere
 18:3	Eruvin 4b	reference	Andere
 18:3	Exodus 23:4	reference	Tanakh
 18:3	Numbers 9:10	reference	Tanakh
 18:3	Deuteronomy 24:19	reference	Tanakh
-18:3	Ketubot 2a	reference	Talmud
-18:4	Niddah 33b	reference	Andere
+18:3	Ketubot 2a:5	reference	Talmud
+18:4	Niddah 33b:19	reference	Andere
 18:4	Rosh Hashanah 22b	reference	Talmud
 18:4	Leviticus 26:4	reference	Tanakh
 18:4	Taanit 22b	reference	Talmud
 18:4	Sukkah 2b	reference	Andere
-18:4	Eruvin 96a	reference	Andere
+18:4	Eruvin 96a:13	reference	Andere
 18:4	Megillah 7b	reference	Talmud
 18:4	Ketubot 17a	reference	Talmud
 18:4	Ketubot 66b	reference	Talmud
@@ -1356,31 +1356,31 @@
 18:4	Ketubot 83a	reference	Talmud
 18:4	Gittin 15a	reference	Andere
 18:4	Bava Metzia 3a	reference	Talmud
-18:4	Bava Kamma 80a	reference	Andere
-18:4	Shabbat 147a	reference	Andere
-18:4	Niddah 9b	reference	Andere
+18:4	Bava Kamma 80a:10	reference	Andere
+18:4	Shabbat 147a:6	reference	Andere
+18:4	Niddah 9b:8	reference	Andere
 18:4	Eruvin 11a	reference	Andere
 18:4	Yevamot 98a	reference	Andere
 18:4	Bava Batra 82b	reference	Andere
 18:4	Bekhorot 35a	reference	Andere
 18:4	Chullin 53a	reference	Talmud
-18:4	Niddah 24b	reference	Andere
-18:4	Sanhedrin 32b	reference	Talmud
+18:4	Niddah 24b:10	reference	Andere
+18:4	Sanhedrin 32b:10	reference	Talmud
 18:4	Eruvin 2b	reference	Andere
 18:4	Bava Kamma 50a	reference	Andere
 18:4	Sukkah 56b	reference	Andere
 18:4	Menachot 109b	reference	Andere
-18:5	Eruvin 81b	reference	Andere
-18:5	Yevamot 20a	reference	Andere
+18:5	Eruvin 81b:9	reference	Andere
+18:5	Yevamot 20a:12	reference	Andere
 18:5	Niddah 12a	reference	Andere
 18:5	Bava Batra 75a	reference	Andere
-18:6	Berakhot 58a	reference	Talmud
+18:6	Berakhot 58a:8	reference	Talmud
 18:6	Pesachim 94b	reference	Andere
 18:6	Berakhot 3a	reference	Talmud
-18:6	Kiddushin 31a	reference	Andere
+18:6	Kiddushin 31a:10	reference	Andere
 18:6	Kiddushin 66a	reference	Andere
-18:6	Yevamot 16a	reference	Andere
-18:6	Bekhorot 58a	reference	Andere
+18:6	Yevamot 16a:4	reference	Andere
+18:6	Bekhorot 58a:15	reference	Andere
 18:7	Exodus 16:15	reference	Tanakh
 18:8	Deuteronomy 14:15	reference	Tanakh
 18:8	Leviticus 4:32	reference	Tanakh
@@ -1401,26 +1401,26 @@
 18:9	Exodus 21:37	reference	Tanakh
 18:9	Bava Metzia 32b	reference	Talmud
 18:12	Nehemiah 8:1	reference	Tanakh
-18:12	Kiddushin 30a	reference	Andere
+18:12	Kiddushin 30a:11	reference	Andere
 18:12	I Chronicles 2:55	reference	Tanakh
 18:12	Genesis 26:5	reference	Tanakh
 18:12	Deuteronomy 17:11	reference	Tanakh
-18:12	Sanhedrin 87a	reference	Talmud
-18:12	Sukkah 28a	reference	Andere
+18:12	Sanhedrin 87a:6	reference	Talmud
+18:12	Sukkah 28a:6	reference	Andere
 18:12	Megillah 16a	reference	Talmud
 18:12	Deuteronomy 9:10	reference	Tanakh
 18:12	Leviticus 15:4	reference	Tanakh
 18:13	Leviticus 5:2	reference	Tanakh
 18:13	Leviticus 15:33	reference	Tanakh
-18:13	Shabbat 64b	reference	Andere
+18:13	Shabbat 64b:15	reference	Andere
 18:13	Exodus 17:14	reference	Tanakh
-18:13	Nazir 53a	reference	Andere
+18:13	Nazir 53a:5	reference	Andere
 18:13	Nazir 56b	reference	Andere
 18:13	Sukkah 46a	reference	Andere
 18:14	Megillah 7a	reference	Talmud
-18:16	Sanhedrin 106b	reference	Talmud
-18:16	Shabbat 23b	reference	Andere
-18:18	Bereshit Rabbah 61	reference	Andere
+18:16	Sanhedrin 106b:10	reference	Talmud
+18:16	Shabbat 23b:6	reference	Andere
+18:18	Bereshit Rabbah 61:1	reference	Andere
 18:19	Sanhedrin 98a	reference	Talmud
 18:21	Exodus 22:25	reference	Tanakh
 18:21	Numbers 11:3	reference	Tanakh
@@ -1483,29 +1483,29 @@
 19:8	Sukkah 42a	reference	Andere
 19:8	Yoma 81b	reference	Andere
 19:8	Leviticus 23:27	reference	Tanakh
-19:8	Pesachim 106a	reference	Andere
+19:8	Pesachim 106a:7	reference	Andere
 19:8	Chullin 110b	reference	Talmud
 19:8	Kiddushin 17b	reference	Andere
 19:8	Deuteronomy 15:17	reference	Tanakh
 19:8	Bava Kamma 53a	reference	Andere
-19:8	Bava Kamma 10b	reference	Andere
-19:10	Pesachim 86a	reference	Andere
+19:8	Bava Kamma 10b:14	reference	Andere
+19:10	Pesachim 86a:15	reference	Andere
 19:10	Sotah 38a	reference	Andere
 19:10	Leviticus 25:39	reference	Tanakh
-19:10	Kiddushin 20a	reference	Andere
+19:10	Kiddushin 20a:8	reference	Andere
 19:10	Deuteronomy 15:16	reference	Tanakh
 19:10	Deuteronomy 4:9	reference	Tanakh
-19:10	Kiddushin 29a	reference	Andere
-19:10	Bava Kamma 107a	reference	Andere
-19:10	Bava Metzia 114b	reference	Talmud
+19:10	Kiddushin 29a:10	reference	Andere
+19:10	Bava Kamma 107a:2	reference	Andere
+19:10	Bava Metzia 114b:9	reference	Talmud
 19:12	Exodus 15:20	reference	Tanakh
 19:12	Deuteronomy 8:19	reference	Tanakh
 19:12	Psalms 82:1	reference	Tanakh
 19:12	Berakhot 6a	reference	Talmud
-19:15	Sanhedrin 70b	reference	Talmud
+19:15	Sanhedrin 70b:14-15	reference	Talmud
 19:15	Bava Metzia 28b	reference	Talmud
-19:17	Ketubot 67b	reference	Talmud
-19:17	Pesachim 36a	reference	Andere
+19:17	Ketubot 67b:8	reference	Talmud
+19:17	Pesachim 36a:8-9	reference	Andere
 19:17	Pesachim 109a	reference	Andere
 19:17	Ketubot 45b	reference	Talmud
 19:17	Sanhedrin 14b	reference	Talmud
@@ -1517,15 +1517,15 @@
 19:17	Sanhedrin 46b	reference	Talmud
 19:19	Exodus 21:2	reference	Tanakh
 19:19	Makkot 5b	reference	Andere
-19:21	Taanit 8b	reference	Talmud
+19:21	Taanit 8b:14	reference	Talmud
 19:21	Jerusalem Talmud Berakhot 1:2:7	reference	Andere
-19:23	Makkot 10b	reference	Andere
-19:23	Chullin 136a	reference	Talmud
-19:23	Beitzah 15a	reference	Andere
-19:23	Ketubot 29b	reference	Talmud
-19:23	Kiddushin 5b	reference	Andere
-19:23	Gittin 50a	reference	Andere
-19:23	Kiddushin 66b	reference	Andere
+19:23	Makkot 10b:19	reference	Andere
+19:23	Chullin 136a:12	reference	Talmud
+19:23	Beitzah 15a:2	reference	Andere
+19:23	Ketubot 29b:4	reference	Talmud
+19:23	Kiddushin 5b:15	reference	Andere
+19:23	Gittin 50a:7	reference	Andere
+19:23	Kiddushin 66b:12	reference	Andere
 19:23	Jerusalem Talmud Terumot 7:3:4	reference	Andere
 19:25	Deuteronomy 13:17	reference	Tanakh
 19:25	Sanhedrin 112a	reference	Talmud
@@ -1533,8 +1533,8 @@
 19:25	Proverbs 21:27	reference	Tanakh
 19:25	Yevamot 45b	reference	Andere
 19:25	Kiddushin 76a	reference	Andere
-19:25	Sanhedrin 21b	reference	Talmud
-19:25	Bekhorot 11b	reference	Andere
+19:25	Sanhedrin 21b:18-19	reference	Talmud
+19:25	Bekhorot 11b:2	reference	Andere
 19:25	Bekhorot 45b	reference	Andere
 19:25	Menachot 40b	reference	Andere
 19:26	Mishnah Chagigah 2:3	reference	Mishnah
@@ -1555,7 +1555,7 @@
 19:43	Zevachim 7b	reference	Andere
 19:43	Zevachim 8a	reference	Andere
 19:43	Bekhorot 30b	reference	Andere
-19:43	Pesachim 42a	reference	Andere
+19:43	Pesachim 42a:1	reference	Andere
 19:43	Temurah 7b	reference	Andere
 19:43	Sukkah 28b	reference	Andere
 19:50	Berakhot 30a	reference	Talmud
@@ -1565,7 +1565,7 @@
 19:50	Shabbat 19a	reference	Andere
 19:52	Arakhin 22a	reference	Andere
 19:52	Bava Kamma 57b	reference	Andere
-19:52	Sukkah 42a	reference	Andere
+19:52	Sukkah 42a:10	reference	Andere
 19:54	Psalms 140:13	reference	Tanakh
 19:54	Psalms 65:5	reference	Tanakh
 19:54	Psalms 84:5	reference	Tanakh
@@ -1580,15 +1580,15 @@
 19:61	Pesachim 91b	reference	Andere
 19:61	Pesachim 84a	reference	Andere
 19:61	Jerusalem Talmud Pesachim 7:13:4	reference	Andere
-19:61	Shabbat 28b	reference	Andere
-19:61	Beitzah 2b	reference	Andere
+19:61	Shabbat 28b:2	reference	Andere
+19:61	Beitzah 2b:10	reference	Andere
 19:61	Chullin 18a	reference	Talmud
 19:61	Bekhorot 37b	reference	Andere
 19:61	Kiddushin 25a	reference	Andere
 19:61	Bava Kamma 10b	reference	Andere
 19:63	Sanhedrin 97b	reference	Talmud
 19:63	Jerusalem Talmud Sanhedrin 10:2:21	reference	Andere
-19:63	Keritot 9a	reference	Andere
+19:63	Keritot 9a:4	reference	Andere
 19:63	Vayikra Rabbah 1	reference	Andere
 19:64	Deuteronomy 16:5	reference	Tanakh
 19:67	Leviticus 5:23	reference	Tanakh
@@ -1603,9 +1603,9 @@
 19:68	Makkot 8a	reference	Andere
 19:68	Makkot 10b	reference	Andere
 19:68	Bava Metzia 59b	reference	Talmud
-20:2	Yoma 62a	reference	Andere
+20:2	Yoma 62a:6	reference	Andere
 20:8	Eruvin 61b	reference	Andere
-20:59	Shabbat 94b	reference	Andere
+20:59	Shabbat 94b:9	reference	Andere
 20:60	Bava Metzia 47b	reference	Talmud
 20:61	Chullin 99b	reference	Talmud
 20:62	Shabbat 78b	reference	Andere
@@ -1836,7 +1836,7 @@
 22:4	Bereshit Rabbah 72	reference	Andere
 22:4	Vayikra Rabbah 5	reference	Andere
 22:4	Bereshit Rabbah 38	reference	Andere
-22:4	Bereshit Rabbah 49	reference	Andere
+22:4	Bereshit Rabbah 49:6	reference	Andere
 22:4	Bereshit Rabbah 60	reference	Andere
 22:4	Bereshit Rabbah 71	reference	Andere
 22:4	Bereshit Rabbah 82	reference	Andere
@@ -1915,7 +1915,7 @@
 22:5	Vayikra Rabbah 19	reference	Andere
 22:5	Vayikra Rabbah 21	reference	Andere
 22:5	Vayikra Rabbah 23	reference	Andere
-22:5	Yevamot 21a	reference	Andere
+22:5	Yevamot 21a:12	reference	Andere
 22:5	Moed Katan 5b	reference	Andere
 22:5	Vayikra Rabbah 24	reference	Andere
 22:5	Vayikra Rabbah 28	reference	Andere
@@ -1933,7 +1933,7 @@
 22:5	Bereshit Rabbah 94	reference	Andere
 22:5	Agada der Tannaiten 59:12	reference	Eigene Texte
 22:5	Numbers 6:25	reference	Tanakh
-22:5	Bamidbar Rabbah 11	reference	Midrash
+22:5	Bamidbar Rabbah 11:6	reference	Midrash
 22:5	Psalms 103:13	reference	Tanakh
 22:5	Bereshit Rabbah 78	reference	Andere
 22:5	Proverbs 5:6	reference	Tanakh
@@ -2014,14 +2014,14 @@
 23:3	Sanhedrin 28b	reference	Talmud
 23:4	Bava Metzia 6a	reference	Talmud
 23:4	Shevuot 47b	reference	Andere
-23:4	Berakhot 14a	reference	Talmud
-23:4	Bava Metzia 62b	reference	Talmud
-23:4	Yevamot 22a	reference	Andere
+23:4	Berakhot 14a:3	reference	Talmud
+23:4	Bava Metzia 62b:8-9	reference	Talmud
+23:4	Yevamot 22a:5	reference	Andere
 23:4	Eruvin 9b	reference	Andere
 23:4	Eruvin 17b	reference	Andere
 23:4	Shabbat 141b	reference	Andere
 23:4	Bava Metzia 75a	reference	Talmud
-23:4	Chullin 111b	reference	Talmud
+23:4	Chullin 111b:17	reference	Talmud
 23:4	Berakhot 41b	reference	Talmud
 23:4	Shabbat 42a	reference	Andere
 23:4	Ketubot 109a	reference	Talmud
@@ -2030,15 +2030,15 @@
 23:4	Nazir 63b	reference	Andere
 23:4	Menachot 12a	reference	Andere
 23:4	Niddah 62b	reference	Andere
-23:4	Eruvin 92a	reference	Andere
+23:4	Eruvin 92a:3	reference	Andere
 23:4	Yevamot 42b	reference	Andere
-23:5	Chullin 141a	reference	Talmud
-23:5	Bava Metzia 34a	reference	Talmud
-23:5	Chullin 121b	reference	Talmud
-23:5	Shabbat 24a	reference	Andere
+23:5	Chullin 141a:20	reference	Talmud
+23:5	Bava Metzia 34a:17	reference	Talmud
+23:5	Chullin 121b:6	reference	Talmud
+23:5	Shabbat 24a:3	reference	Andere
 23:5	Bava Kamma 111b	reference	Andere
-23:5	Bava Metzia 62b	reference	Talmud
-23:5	Bava Metzia 92b	reference	Talmud
+23:5	Bava Metzia 62b:12	reference	Talmud
+23:5	Bava Metzia 92b:9	reference	Talmud
 23:5	Bava Batra 95a	reference	Andere
 23:5	Yevamot 96a	reference	Andere
 23:5	Shevuot 47a	reference	Andere
@@ -2060,26 +2060,26 @@
 23:7	Exodus 12:19	reference	Tanakh
 23:7	Pesachim 7b	reference	Andere
 23:7	Pesachim 3a	reference	Andere
-23:7	Eruvin 70b	reference	Andere
-23:7	Shabbat 54a	reference	Andere
-23:7	Beitzah 29a	reference	Andere
+23:7	Eruvin 70b:3	reference	Andere
+23:7	Shabbat 54a:21	reference	Andere
+23:7	Beitzah 29a:17	reference	Andere
 23:7	Yoma 74a	reference	Andere
-23:7	Sukkah 56b	reference	Andere
+23:7	Sukkah 56b:3	reference	Andere
 23:7	Megillah 30a	reference	Talmud
 23:7	Shabbat 35b	reference	Andere
 23:7	Yoma 28b	reference	Andere
-23:8	Bekhorot 14b	reference	Andere
+23:8	Bekhorot 14b:18	reference	Andere
 23:8	Eruvin 10a	reference	Andere
 23:8	Yoma 24a	reference	Andere
 23:8	Sotah 49b	reference	Andere
 23:8	Chullin 108b	reference	Talmud
-23:8	Yevamot 10a	reference	Andere
-23:8	Ketubot 53b	reference	Talmud
+23:8	Yevamot 10a:11-12	reference	Andere
+23:8	Ketubot 53b:3	reference	Talmud
 23:8	Arakhin 7b	reference	Andere
-23:8	Bava Batra 52b	reference	Andere
+23:8	Bava Batra 52b:10	reference	Andere
 23:8	Kiddushin 76a	reference	Andere
-23:9	Sanhedrin 30b	reference	Talmud
-23:9	Bava Kamma 47b	reference	Andere
+23:9	Sanhedrin 30b:10	reference	Talmud
+23:9	Bava Kamma 47b:19	reference	Andere
 23:10	Bekhorot 36a	reference	Andere
 23:10	Shabbat 145a	reference	Andere
 23:10	Shabbat 52a	reference	Andere
@@ -2091,10 +2091,10 @@
 23:10	Menachot 37a	reference	Andere
 23:10	Arakhin 19b	reference	Andere
 23:10	Sanhedrin 56b	reference	Talmud
-23:11	Pesachim 101b	reference	Andere
+23:11	Pesachim 101b:3	reference	Andere
 23:13	Bava Batra 111b	reference	Andere
 23:13	Chullin 66b	reference	Talmud
-23:13	Gittin 43b	reference	Andere
+23:13	Gittin 43b:4	reference	Andere
 23:13	Shabbat 151b	reference	Andere
 23:13	Pesachim 3a	reference	Andere
 23:13	Chullin 42a	reference	Talmud
@@ -2243,11 +2243,11 @@
 23:13	Horayot 4b	reference	Andere
 23:13	Zevachim 12a	reference	Andere
 23:13	Meilah 9a	reference	Andere
-23:14	Niddah 55b	reference	Andere
+23:14	Niddah 55b:13	reference	Andere
 23:14	Pesachim 35a	reference	Andere
-23:14	Menachot 70b	reference	Andere
+23:14	Menachot 70b:3	reference	Andere
 23:14	Yoma 38b	reference	Andere
-23:15	Chullin 69b	reference	Talmud
+23:15	Chullin 69b:2	reference	Talmud
 23:15	Leviticus 11:3	reference	Tanakh
 23:15	Deuteronomy 12:9	reference	Tanakh
 23:15	Zevachim 49b	reference	Andere
@@ -2273,7 +2273,7 @@
 23:17	Kiddushin 43a	reference	Andere
 23:17	Bava Kamma 63a	reference	Andere
 23:17	Ketubot 35a	reference	Talmud
-23:17	Sanhedrin 37b	reference	Talmud
+23:17	Sanhedrin 37b:4	reference	Talmud
 23:17	Exodus 21:37	reference	Tanakh
 23:17	Kiddushin 26a	reference	Andere
 23:17	Shabbat 84a	reference	Andere
@@ -2284,7 +2284,7 @@
 23:18	Zevachim 91b	reference	Andere
 23:18	Leviticus 1:4	reference	Tanakh
 23:18	Menachot 93b	reference	Andere
-23:18	Yoma 45b	reference	Andere
+23:18	Yoma 45b:2	reference	Andere
 23:18	Zevachim 83b	reference	Andere
 23:18	Menachot 26b	reference	Andere
 23:18	Chullin 132a	reference	Talmud
@@ -2336,7 +2336,7 @@
 23:20	Agada der palästinensischen Amoräer 63:1	reference	Eigene Texte
 23:20	Megillah 71a	reference	Talmud
 23:21	Leviticus 17:4	reference	Tanakh
-23:21	Zevachim 115a	reference	Andere
+23:21	Zevachim 115a:12	reference	Andere
 23:21	Leviticus 12:8	reference	Tanakh
 23:21	Niddah 40a	reference	Andere
 23:21	Shabbat 25b	reference	Andere
@@ -2373,7 +2373,7 @@
 24:2	Menachot 85a	reference	Andere
 24:2	Nedarim 84a	reference	Andere
 24:2	Arakhin 29b	reference	Andere
-24:2	Bava Kamma 96b	reference	Andere
+24:2	Bava Kamma 96b:15	reference	Andere
 24:2	Pesachim 44b	reference	Andere
 24:2	Moed Katan 17b	reference	Andere
 24:2	Rosh Hashanah 33b	reference	Talmud
@@ -2448,16 +2448,16 @@
 24:7	Leviticus 11:22	reference	Tanakh
 24:7	Leviticus 4:20	reference	Tanakh
 24:7	Zevachim 41a	reference	Andere
-24:7	Shabbat 105a	reference	Andere
+24:7	Shabbat 105a:4	reference	Andere
 24:7	Deuteronomy 15:20	reference	Tanakh
 24:7	Bekhorot 27b	reference	Andere
 24:7	Numbers 30:3	reference	Tanakh
 24:7	Nedarim 37b	reference	Andere
-24:8	Kiddushin 49b	reference	Andere
-24:8	Shevuot 41b	reference	Andere
-24:8	Berakhot 47b	reference	Talmud
-24:8	Megillah 28b	reference	Talmud
-24:9	Berakhot 11b	reference	Talmud
+24:8	Kiddushin 49b:1	reference	Andere
+24:8	Shevuot 41b:12	reference	Andere
+24:8	Berakhot 47b:7	reference	Talmud
+24:8	Megillah 28b:12	reference	Talmud
+24:9	Berakhot 11b:15	reference	Talmud
 24:9	Kiddushin 33a	reference	Andere
 24:9	Yevamot 72b	reference	Andere
 24:9	Sanhedrin 86a	reference	Talmud
@@ -2521,7 +2521,7 @@
 25:28	Jerusalem Talmud Megillah 4:8:2	reference	Andere
 25:29	Agada der palästinensischen Amoräer 57:157	reference	Eigene Texte
 25:29	Jerusalem Talmud Shabbat 4:2:5	reference	Andere
-25:29	Shabbat 125b	reference	Andere
+25:29	Shabbat 125b:9	reference	Andere
 25:30	Ketubot 46a	reference	Talmud
 25:30	Deuteronomy 22:14	reference	Tanakh
 25:31	Jerusalem Talmud Orlah 1:2:4	reference	Andere
@@ -2531,7 +2531,7 @@
 25:32	Jerusalem Talmud Sanhedrin 3:5:7	reference	Andere
 25:32	Exodus 24:14	reference	Tanakh
 25:33	Ketubot 75a	reference	Talmud
-25:34	Chullin 12b	reference	Talmud
+25:34	Chullin 12b:4	reference	Talmud
 25:34	Niddah 26a	reference	Andere
 25:34	Taanit 24a	reference	Talmud
 25:34	Numbers 15:24	reference	Tanakh
@@ -2553,7 +2553,7 @@
 25:42	Gittin 50a	reference	Andere
 25:43	Agada der palästinensischen Amoräer 57:5	reference	Eigene Texte
 25:43	Chullin 104b	reference	Talmud
-25:44	Eruvin 36b	reference	Andere
+25:44	Eruvin 36b:9	reference	Andere
 25:44	Yoma 56b	reference	Andere
 25:44	Beitzah 37b	reference	Andere
 25:45	Shevuot 47a	reference	Andere
@@ -2606,19 +2606,19 @@
 25:50	Bava Batra 164b	reference	Andere
 25:50	Arakhin 16a	reference	Andere
 25:51	Gittin 50a	reference	Andere
-25:52	Pesachim 107a	reference	Andere
-25:52	Yoma 81b	reference	Andere
+25:52	Pesachim 107a:11-12	reference	Andere
+25:52	Yoma 81b:11	reference	Andere
 25:52	Eruvin 79b	reference	Andere
 25:53	Bava Kamma 65b	reference	Andere
 25:53	Temurah 30b	reference	Andere
 25:54	Shabbat 11a	reference	Andere
-25:55	Chullin 112a	reference	Talmud
+25:55	Chullin 112a:5	reference	Talmud
 25:55	Gittin 45b	reference	Andere
 25:55	Menachot 42b	reference	Andere
 25:55	Deuteronomy 6:8	reference	Tanakh
 25:56	Gittin 37a	reference	Andere
 25:56	Nazir 44b	reference	Andere
-25:56	Pesachim 115a	reference	Andere
+25:56	Pesachim 115a:3	reference	Andere
 25:57	Bekhorot 49a	reference	Andere
 25:58	Sanhedrin 30b	reference	Talmud
 25:59	Eruvin 39b	reference	Andere
@@ -2647,7 +2647,7 @@
 25:69	Berakhot 26a	reference	Talmud
 25:69	Berakhot 31a	reference	Talmud
 25:69	Eruvin 64a	reference	Andere
-25:70	Beitzah 7a	reference	Andere
+25:70	Beitzah 7a:16	reference	Andere
 25:70	Sotah 30b	reference	Andere
 25:70	Bava Kamma 23a	reference	Andere
 25:70	Bava Kamma 91a	reference	Andere
@@ -2663,7 +2663,7 @@
 25:72	Jerusalem Talmud Berakhot 2:3:15	reference	Andere
 25:72	Jerusalem Talmud Megillah 2:1:2	reference	Andere
 25:72	Deuteronomy 6:6	reference	Tanakh
-25:74	Nazir 51a	reference	Andere
+25:74	Nazir 51a:10	reference	Andere
 25:75	Agada der babylonischen Amoräer 10:13	reference	Eigene Texte
 25:76	Eruvin 97a	reference	Andere
 25:76	Rosh Hashanah 5a	reference	Talmud
@@ -2690,7 +2690,7 @@
 25:79	Gittin 22a	reference	Andere
 25:79	Yoma 25a	reference	Andere
 25:79	Bava Batra 8a	reference	Andere
-25:79	Shabbat 23a	reference	Andere
+25:79	Shabbat 23a:5	reference	Andere
 25:79	Bekhorot 37b	reference	Andere
 25:80	Avodah Zarah 23a	reference	Andere
 25:80	Numbers 19:2	reference	Tanakh
@@ -2707,7 +2707,7 @@
 25:83	Sanhedrin 47b	reference	Talmud
 25:83	Leviticus 21:4	reference	Tanakh
 25:84	Kiddushin 76a	reference	Andere
-25:85	Sotah 38b	reference	Andere
+25:85	Sotah 38b:17	reference	Andere
 25:86	I Kings 8:66	reference	Tanakh
 25:87	Megillah 27b	reference	Talmud
 25:87	Menachot 7b	reference	Andere
@@ -2795,7 +2795,7 @@
 25:96	Kiddushin 72a	reference	Andere
 25:96	Berakhot 7a	reference	Talmud
 26:5	Shabbat 106a	reference	Andere
-26:5	Bava Kamma 34b	reference	Andere
+26:5	Bava Kamma 34b:17	reference	Andere
 26:5	Avodah Zarah 26a	reference	Andere
 26:5	Deuteronomy 22:3	reference	Tanakh
 26:5	Jerusalem Talmud Yevamot 8:2:2	reference	Andere
@@ -2806,10 +2806,10 @@
 26:5	Jerusalem Talmud Bava Kamma 8:4:2	reference	Andere
 26:7	Exodus 23:15	reference	Tanakh
 26:7	Jerusalem Talmud Shabbat 2:1:2	reference	Andere
-26:8	Menachot 48a	reference	Andere
-26:8	Temurah 29a	reference	Andere
+26:8	Menachot 48a:11	reference	Andere
+26:8	Temurah 29a:7	reference	Andere
 26:8	Keritot 9a	reference	Andere
-26:8	Kiddushin 55b	reference	Andere
+26:8	Kiddushin 55b:1	reference	Andere
 26:8	Shabbat 4a	reference	Andere
 26:9	Agada der palästinensischen Amoräer 5:1	reference	Eigene Texte
 26:9	Shabbat 45b	reference	Andere
@@ -2827,7 +2827,7 @@
 26:13	Numbers 5:20	reference	Tanakh
 26:13	Jerusalem Talmud Sotah 1:1:9	reference	Andere
 26:14	Agada der palästinensischen Amoräer 25:16	reference	Eigene Texte
-26:14	Gittin 52b	reference	Andere
+26:14	Gittin 52b:12	reference	Andere
 26:14	Sotah 27a	reference	Andere
 26:14	Bava Kamma 33b	reference	Andere
 26:14	Bava Metzia 7a	reference	Talmud
@@ -2884,7 +2884,7 @@
 26:23	Bava Kamma 91b	reference	Andere
 26:23	Menachot 49a	reference	Andere
 26:24	Ketubot 60a	reference	Talmud
-26:25	Horayot 3b	reference	Andere
+26:25	Horayot 3b:10	reference	Andere
 26:25	Sanhedrin 7b	reference	Talmud
 26:25	Agada der palästinensischen Amoräer 57:43	reference	Eigene Texte
 26:25	Berakhot 33a	reference	Talmud
@@ -2919,9 +2919,9 @@
 26:30	Zevachim 55a	reference	Andere
 26:34	Berakhot 5a	reference	Talmud
 26:34	Berakhot 57a	reference	Talmud
-26:34	Shabbat 66b	reference	Andere
+26:34	Shabbat 66b:4	reference	Andere
 26:34	Pesachim 53b	reference	Andere
-26:34	Yoma 43b	reference	Andere
+26:34	Yoma 43b:5	reference	Andere
 26:34	Sanhedrin 103a	reference	Talmud
 26:34	Makkot 5b	reference	Andere
 26:34	Makkot 21a	reference	Andere
@@ -2931,13 +2931,13 @@
 26:35	Keritot 7a	reference	Andere
 26:35	Exodus 30:32	reference	Tanakh
 26:35	Niddah 10b	reference	Andere
-26:37	Bava Metzia 76b	reference	Talmud
+26:37	Bava Metzia 76b:10-11	reference	Talmud
 26:37	Zevachim 75b	reference	Andere
 26:37	Bekhorot 56a	reference	Andere
 26:37	Chullin 15a	reference	Talmud
-26:37	Niddah 24b	reference	Andere
+26:37	Niddah 24b:3	reference	Andere
 26:38	Sukkah 49b	reference	Andere
-26:38	Bekhorot 49b	reference	Andere
+26:38	Bekhorot 49b:5	reference	Andere
 26:39	Pesachim 9b	reference	Andere
 26:40	Sanhedrin 89b	reference	Talmud
 26:40	I Kings 13:23	reference	Tanakh
@@ -2968,21 +2968,21 @@
 26:46	Shabbat 111a	reference	Andere
 26:46	Kiddushin 48b	reference	Andere
 26:46	Sanhedrin 8b	reference	Talmud
-26:46	Shabbat 67a	reference	Andere
+26:46	Shabbat 67a:17	reference	Andere
 26:47	Ketubot 65b	reference	Talmud
 26:47	Agada der Tannaiten 79:2	reference	Eigene Texte
 26:47	Agada der palästinensischen Amoräer 11:28	reference	Eigene Texte
 26:47	Pesachim 113a	reference	Andere
-26:48	Chullin 64b	reference	Talmud
+26:48	Chullin 64b:3	reference	Talmud
 26:49	Temurah 24a	reference	Andere
 26:50	Berakhot 57a	reference	Talmud
 26:50	Bava Metzia 58b	reference	Talmud
 26:50	Berakhot 39b	reference	Talmud
 26:51	Ketubot 65a	reference	Talmud
-26:51	Zevachim 7b	reference	Andere
+26:51	Zevachim 7b:5	reference	Andere
 26:52	Beitzah 29b	reference	Andere
 27:2	Berakhot 19a	reference	Talmud
-27:2	Ketubot 8b	reference	Talmud
+27:2	Ketubot 8b:9	reference	Talmud
 27:2	Pesachim 35a	reference	Andere
 27:2	Menachot 70b	reference	Andere
 27:2	Deuteronomy 16:3	reference	Tanakh
@@ -3008,7 +3008,7 @@
 27:2	Sanhedrin 37b	reference	Talmud
 27:2	Shabbat 43b	reference	Andere
 27:2	Nazir 10a	reference	Andere
-27:2	Sanhedrin 107a	reference	Talmud
+27:2	Sanhedrin 107a:9	reference	Talmud
 27:7	Yoma 53b	reference	Andere
 27:7	Megillah 24b	reference	Talmud
 27:8	Berakhot 7b	reference	Talmud
@@ -3114,9 +3114,9 @@
 27:41	Sanhedrin 25b	reference	Talmud
 27:41	Zevachim 33b	reference	Andere
 27:42	Bava Batra 127a	reference	Andere
-27:44	Meilah 9b	reference	Andere
+27:44	Meilah 9b:6	reference	Andere
 27:44	Shabbat 40a	reference	Andere
-27:44	Eruvin 42a	reference	Andere
+27:44	Eruvin 42a:15	reference	Andere
 27:44	Gittin 58a	reference	Andere
 27:44	Bava Kamma 44b	reference	Andere
 27:44	Bava Metzia 49b	reference	Talmud
@@ -3124,7 +3124,7 @@
 27:46	Bava Batra 80b	reference	Andere
 27:47	Chullin 90b	reference	Talmud
 27:48	Shabbat 128b	reference	Andere
-27:48	Eruvin 49a	reference	Andere
+27:48	Eruvin 49a:2	reference	Andere
 27:48	Pesachim 43a	reference	Andere
 27:48	Bava Batra 9a	reference	Andere
 27:49	Sanhedrin 97a	reference	Talmud
@@ -3165,17 +3165,17 @@
 27:63	Beitzah 6b	reference	Andere
 27:63	Sukkah 14b	reference	Andere
 27:63	Gittin 18a	reference	Andere
-27:63	Pesachim 8b	reference	Andere
-27:63	Yoma 20b	reference	Andere
+27:63	Pesachim 8b:17	reference	Andere
+27:63	Yoma 20b:7	reference	Andere
 27:63	Pesachim 79b	reference	Andere
 27:63	Berakhot 24b	reference	Talmud
 27:63	Yevamot 66b	reference	Andere
 27:63	Pesachim 28a	reference	Andere
 27:63	Sotah 45a	reference	Andere
 27:63	Bava Kamma 20a	reference	Andere
-27:64	Pesachim 45a	reference	Andere
+27:64	Pesachim 45a:16	reference	Andere
 27:64	Gittin 46a	reference	Andere
-27:67	Shabbat 32b	reference	Andere
+27:67	Shabbat 32b:4-5	reference	Andere
 27:67	II Chronicles 32:33	reference	Tanakh
 27:67	Bava Kamma 16b	reference	Andere
 27:67	Yoma 42a	reference	Andere
@@ -3200,7 +3200,7 @@
 27:68	Zevachim 103a	reference	Andere
 27:68	Ketubot 50a	reference	Talmud
 27:69	Genesis 35:22	reference	Tanakh
-27:69	Bereshit Rabbah 98	reference	Andere
+27:69	Bereshit Rabbah 98:4	reference	Andere
 27:69	Shabbat 55b	reference	Andere
 27:69	Pesachim 119a	reference	Andere
 27:69	Bereshit Rabbah 19	reference	Andere
@@ -3260,7 +3260,7 @@
 28:4	Avodah Zarah 45a	reference	Andere
 28:4	Ketubot 32b	reference	Talmud
 28:5	Shabbat 6a	reference	Andere
-28:7	Vayikra Rabbah 6	reference	Andere
+28:7	Vayikra Rabbah 6:5	reference	Andere
 28:8	Bereshit Rabbah 44	reference	Andere
 28:9	Chagigah 79b	reference	Andere
 28:10	Bereshit Rabbah 82	reference	Andere
@@ -3596,7 +3596,7 @@
 31:12	Eruvin 49b	reference	Andere
 31:13	Chullin 63a	reference	Talmud
 31:13	Gittin 31b	reference	Andere
-31:13	Shabbat 112b	reference	Andere
+31:13	Shabbat 112b:4	reference	Andere
 31:13	Sanhedrin 8a	reference	Talmud
 31:14	Megillah 3a	reference	Talmud
 31:14	Kiddushin 72a	reference	Andere
@@ -3606,7 +3606,7 @@
 31:15	Niddah 16b	reference	Andere
 31:15	Megillah 30a	reference	Talmud
 31:15	Berakhot 30a	reference	Talmud
-31:15	Taanit 14a	reference	Talmud
+31:15	Taanit 14a:4	reference	Talmud
 31:15	Shabbat 145a	reference	Andere
 31:15	Niddah 42a	reference	Andere
 31:16	Shabbat 7a	reference	Andere
@@ -3614,7 +3614,7 @@
 31:16	Pesachim 7a	reference	Andere
 31:16	Yevamot 92b	reference	Andere
 31:17	Chullin 14a	reference	Talmud
-31:18	Berakhot 43a	reference	Talmud
+31:18	Berakhot 43a:14	reference	Talmud
 31:18	Avodah Zarah 31a	reference	Andere
 31:18	Sanhedrin 69b	reference	Talmud
 31:18	Menachot 110a	reference	Andere
@@ -3645,7 +3645,7 @@
 31:22	Gittin 39b	reference	Andere
 31:22	Sukkah 42a	reference	Andere
 31:22	Ketubot 21b	reference	Talmud
-31:22	Gittin 29b	reference	Andere
+31:22	Gittin 29b:16	reference	Andere
 31:22	Bava Kamma 21a	reference	Andere
 31:23	Berakhot 49a	reference	Talmud
 31:24	Yevamot 83b	reference	Andere
@@ -3653,10 +3653,10 @@
 31:24	Chullin 74a	reference	Talmud
 31:24	Makkot 3a	reference	Andere
 31:24	Berakhot 18a	reference	Talmud
-31:24	Chullin 57a	reference	Talmud
+31:24	Chullin 57a:7	reference	Talmud
 31:25	Megillah 18b	reference	Talmud
 31:25	Sanhedrin 29a	reference	Talmud
-31:25	Berakhot 56a	reference	Talmud
+31:25	Berakhot 56a:4	reference	Talmud
 31:25	Yevamot 63b	reference	Andere
 31:25	Ketubot 60a	reference	Talmud
 31:25	Shabbat 137b	reference	Andere
@@ -3664,7 +3664,7 @@
 31:25	Chullin 93a	reference	Talmud
 31:25	Gittin 35a	reference	Andere
 31:25	Bekhorot 36b	reference	Andere
-31:25	Chullin 18b	reference	Talmud
+31:25	Chullin 18b:5	reference	Talmud
 31:25	Chullin 45b	reference	Talmud
 31:25	Chullin 49a	reference	Talmud
 31:25	Eruvin 12a	reference	Andere
@@ -3734,12 +3734,12 @@
 31:41	Bava Batra 74b	reference	Andere
 31:41	Niddah 11b	reference	Andere
 31:42	Bava Batra 55a	reference	Andere
-31:45	Shabbat 108b	reference	Andere
+31:45	Shabbat 108b:10	reference	Andere
 31:47	Gittin 81b	reference	Andere
 31:49	Bava Batra 58a	reference	Andere
 31:49	Bava Batra 74b	reference	Andere
 31:51	Kiddushin 32a	reference	Andere
-31:53	Gittin 19b	reference	Andere
+31:53	Gittin 19b:17	reference	Andere
 31:55	Megillah 16b	reference	Talmud
 31:57	Chullin 80a	reference	Talmud
 31:59	Pesachim 118a	reference	Andere
@@ -3760,12 +3760,12 @@
 31:75	Ketubot 81b	reference	Talmud
 31:76	Bava Metzia 66b	reference	Talmud
 31:76	Bava Metzia 108a	reference	Talmud
-31:78	Chullin 43a	reference	Talmud
-31:80	Ketubot 109b	reference	Talmud
+31:78	Chullin 43a:12	reference	Talmud
+31:80	Ketubot 109b:14	reference	Talmud
 31:80	Bava Metzia 77b	reference	Talmud
 31:80	Bava Metzia 97a	reference	Talmud
 31:82	Shabbat 57a	reference	Andere
-31:84	Bava Metzia 49a	reference	Talmud
+31:84	Bava Metzia 49a:16	reference	Talmud
 31:86	Avodah Zarah 14a	reference	Andere
 32:3	Nedarim 36a	reference	Andere
 32:3	Zevachim 12b	reference	Andere
@@ -3791,7 +3791,7 @@
 32:8	Megillah 6b	reference	Talmud
 32:9	Shabbat 5a	reference	Andere
 32:9	Ketubot 33b	reference	Talmud
-32:9	Bava Kamma 71a	reference	Andere
+32:9	Bava Kamma 71a:6	reference	Andere
 32:9	Bava Kamma 107b	reference	Andere
 32:9	Bava Metzia 17a	reference	Talmud
 32:10	Makkot 16a	reference	Andere
@@ -3813,11 +3813,11 @@
 32:21	Berakhot 8a	reference	Talmud
 32:21	Ketubot 74a	reference	Talmud
 32:23	Shabbat 141a	reference	Andere
-32:23	Yevamot 43a	reference	Andere
+32:23	Yevamot 43a:12	reference	Andere
 32:24	Eruvin 57b	reference	Andere
 32:26	Shabbat 119b	reference	Andere
 32:26	Sanhedrin 70a	reference	Talmud
-32:27	Eruvin 80a	reference	Andere
+32:27	Eruvin 80a:19	reference	Andere
 32:28	Menachot 30b	reference	Andere
 32:30	Bava Kamma 80b	reference	Andere
 32:32	Niddah 63a	reference	Andere
@@ -3840,9 +3840,9 @@
 32:54	Chullin 49a	reference	Talmud
 32:55	Chullin 49a	reference	Talmud
 32:56	Berakhot 6b	reference	Talmud
-32:58	Bava Batra 75b	reference	Andere
+32:58	Bava Batra 75b:11	reference	Andere
 32:60	Kiddushin 13a	reference	Andere
-32:61	Bava Kamma 51b	reference	Andere
+32:61	Bava Kamma 51b:14-15	reference	Andere
 32:63	Tamid 31b	reference	Andere
 32:67	Niddah 10b	reference	Andere
 32:69	Chagigah 24b	reference	Andere
@@ -3891,7 +3891,7 @@
 33:17	Bava Batra 164b	reference	Andere
 33:17	Avodah Zarah 19a	reference	Andere
 33:17	Sanhedrin 104b	reference	Talmud
-33:17	Bekhorot 27b	reference	Andere
+33:17	Bekhorot 27b:1	reference	Andere
 33:18	Berakhot 30b	reference	Talmud
 33:18	Shabbat 12b	reference	Andere
 33:19	Beitzah 16a	reference	Andere
@@ -3953,8 +3953,8 @@
 33:31	Makkot 7b	reference	Andere
 33:31	Bekhorot 25a	reference	Andere
 33:31	Chullin 57b	reference	Talmud
-33:32	Niddah 60b	reference	Andere
-33:33	Bekhorot 32a	reference	Andere
+33:32	Niddah 60b:8	reference	Andere
+33:33	Bekhorot 32a:8	reference	Andere
 33:34	Sanhedrin 77b	reference	Talmud
 33:35	Beitzah 6a	reference	Andere
 33:36	Shabbat 43b	reference	Andere
@@ -3967,7 +3967,7 @@
 33:37	Berakhot 38b	reference	Talmud
 33:37	Eruvin 97a	reference	Andere
 33:37	Pesachim 107a	reference	Andere
-33:37	Sukkah 33b	reference	Andere
+33:37	Sukkah 33b:2	reference	Andere
 33:37	Yevamot 110b	reference	Andere
 33:37	Nazir 43b	reference	Andere
 33:37	Menachot 17a	reference	Andere
@@ -4013,7 +4013,7 @@
 33:45	Sanhedrin 14b	reference	Talmud
 33:45	Temurah 33a	reference	Andere
 33:45	Niddah 48a	reference	Andere
-33:47	Bava Metzia 86b	reference	Talmud
+33:47	Bava Metzia 86b:2	reference	Talmud
 33:48	Eruvin 16b	reference	Andere
 33:49	Shabbat 142a	reference	Andere
 33:49	Eruvin 3a	reference	Andere
@@ -4188,7 +4188,7 @@
 33:91	Keritot 24a	reference	Andere
 33:92	Meilah 16b	reference	Andere
 33:93	Niddah 23a	reference	Andere
-33:94	Berakhot 19b	reference	Talmud
+33:94	Berakhot 19b:5	reference	Talmud
 33:95	Berakhot 47a	reference	Talmud
 33:95	Berakhot 48a	reference	Talmud
 33:95	Shabbat 30b	reference	Andere
@@ -4213,17 +4213,17 @@
 33:96	Niddah 23b	reference	Andere
 33:97	Yevamot 45a	reference	Andere
 33:97	Megillah 18b	reference	Talmud
-33:97	Menachot 32b	reference	Andere
-33:97	Beitzah 25a	reference	Andere
+33:97	Menachot 32b:4	reference	Andere
+33:97	Beitzah 25a:3	reference	Andere
 33:97	Eruvin 11a	reference	Andere
 33:97	Gittin 86b	reference	Andere
 33:97	Rosh Hashanah 19b	reference	Talmud
-33:97	Megillah 29a	reference	Talmud
+33:97	Megillah 29a:7	reference	Talmud
 33:97	Chullin 95b	reference	Talmud
 33:97	Berakhot 38b	reference	Talmud
-33:97	Eruvin 16b	reference	Andere
-33:97	Bava Batra 82b	reference	Andere
-33:97	Bava Batra 154b	reference	Andere
+33:97	Eruvin 16b:27	reference	Andere
+33:97	Bava Batra 82b:2	reference	Andere
+33:97	Bava Batra 154b:11	reference	Andere
 33:97	Berakhot 30b	reference	Talmud
 33:97	Ketubot 56a	reference	Talmud
 33:98	Chullin 25b	reference	Talmud
@@ -4251,7 +4251,7 @@
 33:105	Pesachim 68a	reference	Andere
 33:105	Nazir 65b	reference	Andere
 33:106	Berakhot 49b	reference	Talmud
-33:106	Pesachim 6b	reference	Andere
+33:106	Pesachim 6b:7	reference	Andere
 33:107	Shevuot 45b	reference	Andere
 33:107	Menachot 108b	reference	Andere
 33:108	Eruvin 72b	reference	Andere
@@ -4274,11 +4274,11 @@
 33:113	Gittin 38b	reference	Andere
 33:114	Nedarim 27b	reference	Andere
 33:114	Bekhorot 10b	reference	Andere
-33:115	Yoma 53b	reference	Andere
-33:115	Kiddushin 70a	reference	Andere
+33:115	Yoma 53b:6	reference	Andere
+33:115	Kiddushin 70a:10	reference	Andere
 33:116	Bava Batra 93b	reference	Andere
 33:116	Beitzah 38b	reference	Andere
-33:117	Berakhot 12a	reference	Talmud
+33:117	Berakhot 12a:23-24	reference	Talmud
 33:118	Berakhot 25a	reference	Talmud
 33:118	Shabbat 97a	reference	Andere
 33:118	Eruvin 85b	reference	Andere
@@ -4371,7 +4371,7 @@
 33:138	Zevachim 64b	reference	Andere
 33:138	Menachot 11a	reference	Andere
 33:140	Eruvin 87b	reference	Andere
-33:140	Megillah 14b	reference	Talmud
+33:140	Megillah 14b:5	reference	Talmud
 33:140	Yevamot 83a	reference	Andere
 33:140	Bava Kamma 27b	reference	Andere
 33:140	Bava Batra 152a	reference	Andere
@@ -4439,7 +4439,7 @@
 33:161	Bava Kamma 113a	reference	Andere
 33:162	Nedarim 16b	reference	Andere
 33:164	Rosh Hashanah 32a	reference	Talmud
-33:164	Sukkah 11a	reference	Andere
+33:164	Sukkah 11a:12	reference	Andere
 33:164	Kiddushin 6a	reference	Andere
 33:165	Shabbat 52a	reference	Andere
 33:165	Taanit 10a	reference	Talmud
@@ -4547,14 +4547,14 @@
 33:206	Chullin 90a	reference	Talmud
 33:206	Tamid 29a	reference	Andere
 33:207	Pesachim 16b	reference	Andere
-33:208	Ketubot 101a	reference	Talmud
+33:208	Ketubot 101a:9	reference	Talmud
 33:209	Chullin 43b	reference	Talmud
 33:210	Eruvin 6b	reference	Andere
 33:210	Sukkah 11b	reference	Andere
 33:211	Beitzah 30b	reference	Andere
 33:211	Menachot 35b	reference	Andere
 33:212	Berakhot 29a	reference	Talmud
-33:212	Berakhot 38b	reference	Talmud
+33:212	Berakhot 38b:6	reference	Talmud
 33:212	Shabbat 57b	reference	Andere
 33:212	Shabbat 113a	reference	Andere
 33:212	Eruvin 16b	reference	Andere
@@ -4587,7 +4587,7 @@
 33:213	Taanit 6a	reference	Talmud
 33:213	Yoma 22b	reference	Andere
 33:213	Kiddushin 70a	reference	Andere
-33:214	Chullin 55b	reference	Talmud
+33:214	Chullin 55b:16	reference	Talmud
 33:215	Eruvin 34b	reference	Andere
 33:215	Beitzah 31a	reference	Andere
 33:216	Shabbat 104b	reference	Andere
@@ -4600,7 +4600,7 @@
 33:218	Keritot 13a	reference	Andere
 33:218	Ketubot 21b	reference	Talmud
 33:219	Bava Batra 43a	reference	Andere
-33:220	Ketubot 60a	reference	Talmud
+33:220	Ketubot 60a:2	reference	Talmud
 33:221	Shabbat 17b	reference	Andere
 33:221	Shabbat 146b	reference	Andere
 33:222	Kiddushin 39b	reference	Andere
@@ -4625,14 +4625,14 @@
 33:224	Ketubot 96a	reference	Talmud
 33:224	Gittin 35a	reference	Andere
 33:224	Chullin 8a	reference	Talmud
-34:3	Shabbat 38b	reference	Andere
+34:3	Shabbat 38b:3-4	reference	Andere
 34:3	Shabbat 108b	reference	Andere
 34:3	Chullin 111b	reference	Talmud
 34:4	Menachot 17b	reference	Andere
 34:5	Shabbat 156a	reference	Andere
 34:5	Sukkah 7b	reference	Andere
 34:5	Sotah 2b	reference	Andere
-34:5	Bava Batra 63a	reference	Andere
+34:5	Bava Batra 63a:1	reference	Andere
 34:6	Bava Metzia 110a	reference	Talmud
 34:6	Bava Batra 61b	reference	Andere
 34:7	Beitzah 16a	reference	Andere
@@ -4651,7 +4651,7 @@
 34:12	Zevachim 26a	reference	Andere
 34:12	Zevachim 27b	reference	Andere
 34:12	Menachot 77b	reference	Andere
-34:13	Shabbat 57b	reference	Andere
+34:13	Shabbat 57b:11	reference	Andere
 34:13	Eruvin 24a	reference	Andere
 34:14	Gittin 79a	reference	Andere
 34:16	Shabbat 17b	reference	Andere
@@ -4661,12 +4661,12 @@
 34:18	Gittin 24a	reference	Andere
 34:18	Gittin 64b	reference	Andere
 34:18	Bava Kamma 22a	reference	Andere
-34:18	Bava Metzia 71b	reference	Talmud
+34:18	Bava Metzia 71b:7	reference	Talmud
 34:18	Sanhedrin 42a	reference	Talmud
 34:18	Bekhorot 28b	reference	Andere
 34:18	Bekhorot 45a	reference	Andere
 34:20	Eruvin 21b	reference	Andere
-34:22	Zevachim 115b	reference	Andere
+34:22	Zevachim 115b:7	reference	Andere
 34:23	Keritot 9a	reference	Andere
 34:24	Ketubot 61b	reference	Talmud
 34:24	Avodah Zarah 35b	reference	Andere
@@ -4711,16 +4711,16 @@
 34:47	Sanhedrin 33a	reference	Talmud
 34:47	Chullin 92b	reference	Talmud
 34:49	Menachot 43a	reference	Andere
-34:51	Zevachim 38a	reference	Andere
+34:51	Zevachim 38a:9	reference	Andere
 34:53	Menachot 37b	reference	Andere
 34:53	Kiddushin 9b	reference	Andere
 34:53	Sotah 39b	reference	Andere
 34:55	Shabbat 107b	reference	Andere
 34:55	Shabbat 125a	reference	Andere
 34:55	Yevamot 83b	reference	Andere
-34:57	Keritot 3b	reference	Andere
-34:59	Chullin 53b	reference	Talmud
-34:61	Ketubot 86a	reference	Talmud
+34:57	Keritot 3b:4	reference	Andere
+34:59	Chullin 53b:16	reference	Talmud
+34:61	Ketubot 86a:6	reference	Talmud
 34:63	Shabbat 66b	reference	Andere
 34:63	Zevachim 62b	reference	Andere
 34:64	Menachot 78a	reference	Andere
@@ -4735,18 +4735,18 @@
 34:73	Berakhot 29b	reference	Talmud
 34:73	Bava Metzia 39a	reference	Talmud
 34:73	Ketubot 80a	reference	Talmud
-34:75	Chullin 44b	reference	Talmud
+34:75	Chullin 44b:11	reference	Talmud
 34:76	Menachot 17a	reference	Andere
 34:77	Avodah Zarah 63a	reference	Andere
 34:78	Eruvin 103b	reference	Andere
 34:78	Yevamot 74b	reference	Andere
 34:78	Zevachim 19a	reference	Andere
 34:79	Menachot 110a	reference	Andere
-34:80	Chullin 102a	reference	Talmud
+34:80	Chullin 102a:10	reference	Talmud
 34:81	Shabbat 7a	reference	Andere
 34:81	Shabbat 33a	reference	Andere
 34:81	Shabbat 63a	reference	Andere
-34:81	Bava Metzia 70a	reference	Talmud
+34:81	Bava Metzia 70a:5	reference	Talmud
 34:81	Menachot 33b	reference	Andere
 34:81	Chullin 102a	reference	Talmud
 34:82	Chullin 102a	reference	Talmud
@@ -4769,7 +4769,7 @@
 34:87	Ketubot 95a	reference	Talmud
 34:87	Sotah 39a	reference	Andere
 34:89	Chullin 51b	reference	Talmud
-34:91	Zevachim 36b	reference	Andere
+34:91	Zevachim 36b:10	reference	Andere
 34:93	Chullin 50b	reference	Talmud
 34:95	Taanit 25b	reference	Talmud
 34:95	Kiddushin 70a	reference	Andere
@@ -4793,7 +4793,7 @@
 34:101	Bava Kamma 21a	reference	Andere
 34:101	Bava Batra 77a	reference	Andere
 34:102	Beitzah 28b	reference	Andere
-34:103	Bava Batra 153a	reference	Andere
+34:103	Bava Batra 153a:1	reference	Andere
 34:104	Ketubot 97a	reference	Talmud
 34:105	Ketubot 4b	reference	Talmud
 34:105	Nedarim 38b	reference	Andere
@@ -4803,7 +4803,7 @@
 34:108	Eruvin 41b	reference	Andere
 34:109	Bava Batra 138b	reference	Andere
 34:109	Temurah 10a	reference	Andere
-34:109	Niddah 28a	reference	Andere
+34:109	Niddah 28a:10	reference	Andere
 34:110	Chullin 45b	reference	Talmud
 34:111	Nazir 42b	reference	Andere
 34:111	Menachot 36a	reference	Andere
@@ -4820,11 +4820,11 @@
 34:127	Yoma 47a	reference	Andere
 34:127	Nedarim 41b	reference	Andere
 34:129	Sanhedrin 90b	reference	Talmud
-34:130	Yoma 53b	reference	Andere
+34:130	Yoma 53b:7	reference	Andere
 34:130	Taanit 24b	reference	Talmud
 34:131	Menachot 39a	reference	Andere
 34:132	Yevamot 29b	reference	Andere
-34:133	Sanhedrin 41b	reference	Talmud
+34:133	Sanhedrin 41b:12	reference	Talmud
 34:133	Menachot 29a	reference	Andere
 34:134	Berakhot 19b	reference	Talmud
 34:135	Gittin 34a	reference	Andere
@@ -4836,7 +4836,7 @@
 34:138	Shabbat 129a	reference	Andere
 34:139	Yoma 53b	reference	Andere
 34:139	Taanit 24b	reference	Talmud
-34:139	Ketubot 7b	reference	Talmud
+34:139	Ketubot 7b:9	reference	Talmud
 34:140	Berakhot 18a	reference	Talmud
 34:140	Berakhot 33b	reference	Talmud
 34:140	Pesachim 13b	reference	Andere
@@ -4884,13 +4884,13 @@
 34:165	Arakhin 32a	reference	Andere
 34:166	Shabbat 50b	reference	Andere
 34:168	Zevachim 9b	reference	Andere
-34:170	Beitzah 28b	reference	Andere
+34:170	Beitzah 28b:10	reference	Andere
 34:172	Berakhot 10b	reference	Talmud
 34:172	Berakhot 15b	reference	Talmud
 34:172	Shabbat 116b	reference	Andere
 34:172	Eruvin 21b	reference	Andere
 34:172	Pesachim 40a	reference	Andere
-34:172	Yevamot 63b	reference	Andere
+34:172	Yevamot 63b:7	reference	Andere
 34:172	Ketubot 48a	reference	Talmud
 34:172	Ketubot 70a	reference	Talmud
 34:172	Gittin 88a	reference	Andere
@@ -4901,7 +4901,7 @@
 34:172	Niddah 52b	reference	Andere
 34:174	Niddah 61b	reference	Andere
 34:176	Shabbat 50a	reference	Andere
-34:176	Beitzah 8a	reference	Andere
+34:176	Beitzah 8a:7	reference	Andere
 34:177	Shabbat 108b	reference	Andere
 34:179	Chullin 132a	reference	Talmud
 34:181	Agada der babylonischen Amoräer 5:7	reference	Eigene Texte
@@ -4912,7 +4912,7 @@
 34:184	Shabbat 108b	reference	Andere
 34:186	Eruvin 3b	reference	Andere
 34:187	Bava Batra 148b	reference	Andere
-34:188	Bava Batra 47b	reference	Andere
+34:188	Bava Batra 47b:6	reference	Andere
 34:189	Bava Batra 121a	reference	Andere
 34:189	Taanit 30b	reference	Talmud
 34:190	Ketubot 100a	reference	Talmud
@@ -4978,11 +4978,11 @@
 34:209	Bava Metzia 62a	reference	Talmud
 34:209	Bava Kamma 94b	reference	Andere
 34:209	Sanhedrin 85a	reference	Talmud
-34:210	Pesachim 53b	reference	Andere
+34:210	Pesachim 53b:11	reference	Andere
 34:211	Eruvin 68b	reference	Andere
 34:212	Yevamot 10a	reference	Andere
 34:213	Pesachim 14a	reference	Andere
-34:213	Ketubot 68b	reference	Talmud
+34:213	Ketubot 68b:8	reference	Talmud
 34:214	Niddah 66b	reference	Andere
 34:215	Bava Batra 131b	reference	Andere
 34:215	Chullin 42b	reference	Talmud
@@ -4998,12 +4998,12 @@
 34:220	Bava Metzia 35a	reference	Talmud
 34:220	Niddah 26a	reference	Andere
 34:221	Ketubot 33b	reference	Talmud
-34:222	Ketubot 96a	reference	Talmud
+34:222	Ketubot 96a:11	reference	Talmud
 34:223	Ketubot 4a	reference	Talmud
 34:223	Menachot 33b	reference	Andere
 34:224	Bava Kamma 41b	reference	Andere
 34:225	Shabbat 50a	reference	Andere
-34:225	Beitzah 8a	reference	Andere
+34:225	Beitzah 8a:7	reference	Andere
 34:226	Shabbat 45b	reference	Andere
 34:226	Beitzah 27b	reference	Andere
 34:227	Shabbat 45b	reference	Andere
@@ -5126,12 +5126,12 @@
 34:243	Keritot 13a	reference	Andere
 34:243	Niddah 25a	reference	Andere
 34:243	Niddah 25b	reference	Andere
-34:245	Yevamot 16b	reference	Andere
+34:245	Yevamot 16b:4	reference	Andere
 34:246	Bava Kamma 100b	reference	Andere
 34:248	Berakhot 43a	reference	Talmud
 34:248	Ketubot 109a	reference	Talmud
 34:249	Agada der babylonischen Amoräer 10:9	reference	Eigene Texte
-34:251	Chullin 91a	reference	Talmud
+34:251	Chullin 91a:16	reference	Talmud
 34:253	Pesachim 109b	reference	Andere
 34:255	Chullin 48a	reference	Talmud
 34:257	Ketubot 93a	reference	Talmud
@@ -5152,19 +5152,19 @@
 34:268	Eruvin 68b	reference	Andere
 34:268	Bava Metzia 33a	reference	Talmud
 34:269	Niddah 37b	reference	Andere
-34:270	Yevamot 35a	reference	Andere
-34:270	Sotah 6a	reference	Andere
+34:270	Yevamot 35a:9	reference	Andere
+34:270	Sotah 6a:10	reference	Andere
 34:270	Bava Batra 53b	reference	Andere
 34:271	Ketubot 11b	reference	Talmud
 34:272	Eruvin 26a	reference	Andere
 34:272	Pesachim 102b	reference	Andere
 34:272	Yoma 25a	reference	Andere
-34:272	Yoma 70a	reference	Andere
+34:272	Yoma 70a:3	reference	Andere
 34:272	Sotah 41a	reference	Andere
 34:272	Ketubot 63b	reference	Talmud
 34:272	Ketubot 100b	reference	Talmud
 34:272	Bava Metzia 53b	reference	Talmud
-34:272	Menachot 88b	reference	Andere
+34:272	Menachot 88b:10	reference	Andere
 34:272	Arakhin 23b	reference	Andere
 34:273	Shabbat 63a	reference	Andere
 34:273	Sotah 21b	reference	Andere
@@ -5201,7 +5201,7 @@
 34:292	Pesachim 92b	reference	Andere
 34:292	Ketubot 28b	reference	Talmud
 34:292	Bekhorot 29a	reference	Andere
-34:292	Niddah 57a	reference	Andere
+34:292	Niddah 57a:11	reference	Andere
 34:292	Bava Batra 163a	reference	Andere
 34:292	Sanhedrin 26a	reference	Talmud
 34:293	Shabbat 10b	reference	Andere
@@ -5236,7 +5236,7 @@
 35:2	Sukkah 44a	reference	Andere
 35:2	Megillah 9b	reference	Talmud
 35:2	Yevamot 65b	reference	Andere
-35:2	Ketubot 7a	reference	Talmud
+35:2	Ketubot 7a:11	reference	Talmud
 35:2	Kiddushin 9b	reference	Andere
 35:2	Gittin 44b	reference	Andere
 35:2	Nedarim 57b	reference	Andere
@@ -5279,7 +5279,7 @@
 35:8	Zevachim 99a	reference	Andere
 35:8	Arakhin 6a	reference	Andere
 35:8	Temurah 18a	reference	Andere
-35:9	Gittin 41a	reference	Andere
+35:9	Gittin 41a:8	reference	Andere
 35:10	Shabbat 20a	reference	Andere
 35:10	Beitzah 35b	reference	Andere
 35:10	Gittin 25a	reference	Andere
@@ -5331,7 +5331,7 @@
 35:17	Menachot 56b	reference	Andere
 35:17	Bekhorot 33b	reference	Andere
 35:17	Berakhot 43b	reference	Talmud
-35:17	Shabbat 46a	reference	Andere
+35:17	Shabbat 46a:3	reference	Andere
 35:17	Eruvin 46b	reference	Andere
 35:17	Yevamot 47b	reference	Andere
 35:17	Pesachim 16a	reference	Andere
@@ -5413,12 +5413,12 @@
 35:29	Sanhedrin 104b	reference	Talmud
 35:29	Isaiah 8:23	reference	Tanakh
 35:29	Sanhedrin 94b	reference	Talmud
-35:30	Sotah 46a	reference	Andere
+35:30	Sotah 46a:20	reference	Andere
 35:30	Shabbat 81a	reference	Andere
 35:30	Shabbat 145b	reference	Andere
 35:30	Pesachim 25a	reference	Andere
 35:30	Pesachim 91b	reference	Andere
-35:30	Sukkah 12a	reference	Andere
+35:30	Sukkah 12a:9	reference	Andere
 35:30	Ketubot 5a	reference	Talmud
 35:30	Ketubot 33b	reference	Talmud
 35:30	Kiddushin 53b	reference	Andere
@@ -5453,7 +5453,7 @@
 35:34	Zevachim 43b	reference	Andere
 35:34	Chullin 116b	reference	Talmud
 35:35	Bekhorot 31a	reference	Andere
-35:36	Eruvin 62a	reference	Andere
+35:36	Eruvin 62a:9	reference	Andere
 35:36	Taanit 29b	reference	Talmud
 35:36	Ketubot 46a	reference	Talmud
 35:36	Chullin 101b	reference	Talmud
@@ -5473,7 +5473,7 @@
 35:37	Menachot 11b	reference	Andere
 35:37	Chullin 43a	reference	Talmud
 35:37	Niddah 65b	reference	Andere
-35:38	Berakhot 51a	reference	Talmud
+35:38	Berakhot 51a:1	reference	Talmud
 35:39	Bava Batra 137a	reference	Andere
 35:40	Berakhot 59b	reference	Talmud
 35:41	Gittin 39b	reference	Andere
@@ -5489,7 +5489,7 @@
 35:45	Keritot 24a	reference	Andere
 35:46	Berakhot 40a	reference	Talmud
 35:47	Shabbat 99b	reference	Andere
-35:48	Shabbat 146b	reference	Andere
+35:48	Shabbat 146b:1	reference	Andere
 35:49	Shabbat 14a	reference	Andere
 35:49	Megillah 32a	reference	Talmud
 35:49	Sukkah 32b	reference	Andere
@@ -5576,8 +5576,8 @@
 35:53	Chullin 29b	reference	Talmud
 35:53	Niddah 23a	reference	Andere
 35:53	Niddah 27a	reference	Andere
-35:54	Menachot 59b	reference	Andere
-35:54	Bava Batra 135b	reference	Andere
+35:54	Menachot 59b:10	reference	Andere
+35:54	Bava Batra 135b:7	reference	Andere
 35:54	Sanhedrin 31a	reference	Talmud
 35:56	Sanhedrin 31b	reference	Talmud
 35:57	Niddah 15b	reference	Andere
@@ -5585,7 +5585,7 @@
 35:58	Sanhedrin 31b	reference	Talmud
 35:59	Megillah 32a	reference	Talmud
 35:60	Shabbat 37b	reference	Andere
-35:61	Shabbat 146b	reference	Andere
+35:61	Shabbat 146b:6	reference	Andere
 35:62	Chagigah 16b	reference	Andere
 35:62	Pesachim 59b	reference	Andere
 35:62	Megillah 2a	reference	Talmud
@@ -5618,13 +5618,13 @@
 36:4	Pesachim 52b	reference	Andere
 36:5	Pesachim 52b	reference	Andere
 36:6	Berakhot 51a	reference	Talmud
-36:8	Gittin 33b	reference	Andere
+36:8	Gittin 33b:9	reference	Andere
 36:10	Shabbat 55a	reference	Andere
 36:12	Nedarim 41a	reference	Andere
 36:15	Chullin 50a	reference	Talmud
 36:16	Sukkah 27a	reference	Andere
 36:16	Sukkah 34b	reference	Andere
-36:17	Yevamot 21b	reference	Andere
+36:17	Yevamot 21b:2	reference	Andere
 36:18	Ketubot 106a	reference	Talmud
 36:18	Niddah 31a	reference	Andere
 36:18	Berakhot 63a	reference	Talmud
@@ -5634,7 +5634,7 @@
 36:21	Ketubot 43a	reference	Talmud
 36:22	Shabbat 45b	reference	Andere
 36:23	Berakhot 44a	reference	Talmud
-36:24	Berakhot 20b	reference	Talmud
+36:24	Berakhot 20b:15	reference	Talmud
 36:24	Pesachim 119b	reference	Andere
 36:24	Gittin 7a	reference	Andere
 36:24	Sotah 4b	reference	Andere
@@ -5656,7 +5656,7 @@
 36:31	Bava Batra 86b	reference	Andere
 36:32	Megillah 16b	reference	Talmud
 36:33	Beitzah 35b	reference	Andere
-36:35	Bava Metzia 114a	reference	Talmud
+36:35	Bava Metzia 114a:4	reference	Talmud
 36:37	Shabbat 71a	reference	Andere
 36:37	Keritot 4b	reference	Andere
 36:39	Gittin 86b	reference	Andere
@@ -5701,8 +5701,8 @@
 36:62	Chagigah 21b	reference	Andere
 36:64	Sotah 10a	reference	Andere
 36:64	Sanhedrin 67b	reference	Talmud
-36:65	Sanhedrin 29a	reference	Talmud
-36:66	Megillah 4a	reference	Talmud
+36:65	Sanhedrin 29a:31	reference	Talmud
+36:66	Megillah 4a:9	reference	Talmud
 36:68	Pesachim 33b	reference	Andere
 36:70	Ketubot 109a	reference	Talmud
 36:71	Bava Batra 163a	reference	Andere
@@ -5803,12 +5803,12 @@
 36:106	Meilah 7b	reference	Andere
 36:106	Niddah 25a	reference	Andere
 36:107	Chullin 76a	reference	Talmud
-36:109	Yoma 77b	reference	Andere
+36:109	Yoma 77b:17	reference	Andere
 36:111	Bava Metzia 8b	reference	Talmud
 36:111	Kiddushin 40a	reference	Andere
 36:111	Nedarim 5b	reference	Andere
 36:113	Bava Metzia 114a	reference	Talmud
-36:115	Bava Batra 147a	reference	Andere
+36:115	Bava Batra 147a:10	reference	Andere
 36:117	Pesachim 46a	reference	Andere
 36:117	Chullin 122b	reference	Talmud
 36:117	Ketubot 54b	reference	Talmud
@@ -5859,7 +5859,7 @@
 36:141	Kiddushin 25a	reference	Andere
 36:142	Kiddushin 18b	reference	Andere
 36:143	Yevamot 66a	reference	Andere
-36:143	Berakhot 5b	reference	Talmud
+36:143	Berakhot 5b:23	reference	Talmud
 36:143	Gittin 38b	reference	Andere
 36:144	Sukkah 44b	reference	Andere
 36:144	Chullin 16b	reference	Talmud
@@ -5943,10 +5943,10 @@
 36:162	Keritot 26a	reference	Andere
 36:162	Tamid 28a	reference	Andere
 36:164	Zevachim 25b	reference	Andere
-36:164	Zevachim 97a	reference	Andere
+36:164	Zevachim 97a:7	reference	Andere
 36:164	Leviticus 11:36	reference	Tanakh
 36:164	Leviticus 6:21	reference	Tanakh
-36:166	Shabbat 94b	reference	Andere
+36:166	Shabbat 94b:11	reference	Andere
 36:166	Pesachim 100a	reference	Andere
 36:166	Bava Metzia 105a	reference	Talmud
 36:167	Shabbat 94b	reference	Andere
@@ -5955,7 +5955,7 @@
 36:168	Menachot 62a	reference	Andere
 36:168	Zevachim 55b	reference	Andere
 36:169	Sotah 7b	reference	Andere
-36:171	Niddah 24a	reference	Andere
+36:171	Niddah 24a:1	reference	Andere
 36:171	Jerusalem Talmud Niddah 2:7:3	reference	Andere
 36:171	Chullin 56b	reference	Talmud
 36:173	Shabbat 151b	reference	Andere
@@ -5973,7 +5973,7 @@
 36:183	Yoma 65b	reference	Andere
 36:183	Megillah 29b	reference	Talmud
 36:184	Temurah 29b	reference	Andere
-36:186	Menachot 39a	reference	Andere
+36:186	Menachot 39a:6	reference	Andere
 36:186	Bekhorot 38b	reference	Andere
 36:190	Berakhot 8b	reference	Talmud
 36:191	Berakhot 59a	reference	Talmud
@@ -5988,7 +5988,7 @@
 36:195	Gittin 39a	reference	Andere
 36:195	Nedarim 56b	reference	Andere
 36:195	Chullin 19a	reference	Talmud
-36:196	Berakhot 34b	reference	Talmud
+36:196	Berakhot 34b:2	reference	Talmud
 36:197	Eruvin 19a	reference	Andere
 36:197	Sukkah 32b	reference	Andere
 36:197	Pesachim 103a	reference	Andere
@@ -6445,7 +6445,7 @@
 37:305	Vayikra Rabbah 36	reference	Andere
 37:306	Bereshit Rabbah 49	reference	Andere
 37:310	Bereshit Rabbah 20	reference	Andere
-37:313	Gittin 86b	reference	Andere
+37:313	Gittin 86b:14	reference	Andere
 37:314	Yevamot 5a	reference	Andere
 37:314	Gittin 50b	reference	Andere
 37:316	Eruvin 24b	reference	Andere
@@ -6715,7 +6715,7 @@
 37:701	Rosh Hashanah 56b	reference	Talmud
 37:704	Eruvin 20a	reference	Andere
 37:704	Bava Metzia 9a	reference	Talmud
-37:705	Shemot Rabbah 1	reference	Andere
+37:705	Shemot Rabbah 1:14	reference	Andere
 37:705	Exodus 1:16	reference	Tanakh
 37:706	Berakhot 3a	reference	Talmud
 37:708	Vayikra Rabbah 35	reference	Andere
@@ -7396,7 +7396,7 @@
 39:4	Sanhedrin 23b	reference	Talmud
 39:4	Sanhedrin 31b	reference	Talmud
 39:4	Shevuot 20b	reference	Andere
-39:4	Zevachim 20a	reference	Andere
+39:4	Zevachim 20a:3	reference	Andere
 39:4	Bekhorot 22a	reference	Andere
 39:4	Chullin 76b	reference	Talmud
 39:4	Chullin 137b	reference	Talmud
@@ -7504,8 +7504,8 @@
 39:12	Horayot 13a	reference	Andere
 39:12	Zevachim 19b	reference	Andere
 39:16	Eruvin 10b	reference	Andere
-39:16	Yoma 41b	reference	Andere
-39:16	Yevamot 55b	reference	Andere
+39:16	Yoma 41b:21-22	reference	Andere
+39:16	Yevamot 55b:14	reference	Andere
 39:16	Ketubot 82a	reference	Talmud
 39:16	Bava Kamma 43b	reference	Andere
 39:16	Exodus 21:30	reference	Tanakh
@@ -7539,8 +7539,8 @@
 39:21	Yoma 63a	reference	Andere
 39:22	Sukkah 32b	reference	Andere
 39:22	Zevachim 31a	reference	Andere
-39:24	Shabbat 21b	reference	Andere
-39:24	Eruvin 9b	reference	Andere
+39:24	Shabbat 21b:2	reference	Andere
+39:24	Eruvin 9b:4	reference	Andere
 39:24	Eruvin 22b	reference	Andere
 39:24	Agada der babylonischen Amoräer 8:3	reference	Eigene Texte
 39:24	Pesachim 25a	reference	Andere
@@ -7578,22 +7578,22 @@
 39:25	Niddah 18b	reference	Andere
 39:25	Bava Batra 171b	reference	Andere
 39:25	Nedarim 56b	reference	Andere
-39:25	Sanhedrin 20a	reference	Talmud
-39:25	Kiddushin 75b	reference	Andere
+39:25	Sanhedrin 20a:16	reference	Talmud
+39:25	Kiddushin 75b:7	reference	Andere
 39:26	Shabbat 112b	reference	Andere
 39:26	Gittin 86b	reference	Andere
-39:27	Kiddushin 54b	reference	Andere
+39:27	Kiddushin 54b:3	reference	Andere
 39:27	Shabbat 50a	reference	Andere
 39:27	Zevachim 61b	reference	Andere
 39:28	Ketubot 62a	reference	Talmud
-39:29	Sukkah 43b	reference	Andere
+39:29	Sukkah 43b:7	reference	Andere
 39:29	Chullin 124a	reference	Talmud
 39:29	Niddah 10b	reference	Andere
 39:29	Yoma 73a	reference	Andere
 39:29	Sukkah 32b	reference	Andere
 39:29	Menachot 95a	reference	Andere
 39:29	Chullin 134b	reference	Talmud
-39:29	Pesachim 70b	reference	Andere
+39:29	Pesachim 70b:11	reference	Andere
 39:33	Avodah Zarah 36b	reference	Andere
 39:33	Shabbat 17b	reference	Andere
 39:33	Exodus 19:9	reference	Tanakh
@@ -7612,7 +7612,7 @@
 39:39	Sanhedrin 56b	reference	Talmud
 39:39	Agada der palästinensischen Amoräer 29:18	reference	Eigene Texte
 39:39	Eruvin 27a	reference	Andere
-39:42	Zevachim 28a	reference	Andere
+39:42	Zevachim 28a:19	reference	Andere
 39:44	Shabbat 45b	reference	Andere
 39:44	Yevamot 64b	reference	Andere
 39:44	Bava Batra 134b	reference	Andere
@@ -7622,18 +7622,18 @@
 39:44	Bava Batra 143a	reference	Andere
 39:44	Menachot 33a	reference	Andere
 39:44	Zevachim 81b	reference	Andere
-39:44	Shabbat 13b	reference	Andere
-39:44	Chullin 132b	reference	Talmud
+39:44	Shabbat 13b:1	reference	Andere
+39:44	Chullin 132b:11	reference	Talmud
 39:45	Yevamot 64b	reference	Andere
 39:47	Yevamot 55b	reference	Andere
 39:49	Yoma 87a	reference	Andere
 39:51	Ketubot 21a	reference	Talmud
-39:51	Ketubot 76b	reference	Talmud
+39:51	Ketubot 76b:9	reference	Talmud
 39:53	Bava Kamma 38a	reference	Andere
-39:53	Berakhot 14b	reference	Talmud
+39:53	Berakhot 14b:4	reference	Talmud
 39:53	Gittin 23b	reference	Andere
-39:53	Chullin 116b	reference	Talmud
-39:53	Gittin 89a	reference	Andere
+39:53	Chullin 116b:15	reference	Talmud
+39:53	Gittin 89a:14	reference	Andere
 39:53	Shabbat 52a	reference	Andere
 39:53	Gittin 40a	reference	Andere
 39:53	Sanhedrin 31b	reference	Talmud
@@ -7643,25 +7643,25 @@
 39:53	Sanhedrin 62a	reference	Talmud
 39:55	Agada der babylonischen Amoräer 7:10	reference	Eigene Texte
 39:55	Berakhot 21b	reference	Talmud
-39:55	Pesachim 114a	reference	Andere
+39:55	Pesachim 114a:3	reference	Andere
 39:55	Rosh Hashanah 22b	reference	Talmud
-39:57	Nedarim 77b	reference	Andere
-39:57	Yevamot 22a	reference	Andere
-39:57	Chullin 51a	reference	Talmud
+39:57	Nedarim 77b:4	reference	Andere
+39:57	Yevamot 22a:7	reference	Andere
+39:57	Chullin 51a:4	reference	Talmud
 39:59	Temurah 21a	reference	Andere
 39:60	Pesachim 45b	reference	Andere
 39:60	Bava Metzia 105b	reference	Talmud
 39:60	Menachot 46a	reference	Andere
 39:61	Bekhorot 38b	reference	Andere
 39:62	Yevamot 117a	reference	Andere
-39:63	Temurah 21a	reference	Andere
-39:64	Chullin 55b	reference	Talmud
+39:63	Temurah 21a:10	reference	Andere
+39:64	Chullin 55b:1	reference	Talmud
 39:65	Agada der palästinensischen Amoräer 57:2	reference	Eigene Texte
-39:65	Shabbat 150b	reference	Andere
+39:65	Shabbat 150b:12	reference	Andere
 39:65	Bava Kamma 27b	reference	Andere
 39:65	Sanhedrin 42a	reference	Talmud
 39:66	Psalms 32:8	reference	Tanakh
-39:66	Berakhot 8a	reference	Talmud
+39:66	Berakhot 8a:15	reference	Talmud
 39:67	Shevuot 26a	reference	Andere
 39:67	Yevamot 88a	reference	Andere
 39:67	Sanhedrin 109a	reference	Talmud
@@ -7672,26 +7672,26 @@
 39:68	Bava Kamma 64b	reference	Andere
 39:68	Shevuot 5a	reference	Andere
 39:68	Zevachim 44a	reference	Andere
-39:68	Zevachim 91b	reference	Andere
+39:68	Zevachim 91b:5	reference	Andere
 39:68	Shabbat 30a	reference	Andere
-39:69	Beitzah 8b	reference	Andere
-39:70	Berakhot 45b	reference	Talmud
+39:69	Beitzah 8b:11	reference	Andere
+39:70	Berakhot 45b:10	reference	Talmud
 39:71	Chullin 55b	reference	Talmud
-39:72	Bava Batra 80a	reference	Andere
+39:72	Bava Batra 80a:4	reference	Andere
 39:72	Menachot 102b	reference	Andere
 39:72	Chullin 32a	reference	Talmud
 39:72	Chullin 52b	reference	Talmud
 39:72	Gittin 24b	reference	Andere
 39:72	Menachot 40b	reference	Andere
-39:72	Berakhot 45b	reference	Talmud
+39:72	Berakhot 45b:16	reference	Talmud
 39:72	Taanit 8b	reference	Talmud
 39:72	Bekhorot 45b	reference	Andere
-39:72	Bava Batra 16b	reference	Andere
+39:72	Bava Batra 16b:12	reference	Andere
 39:72	Sanhedrin 100a	reference	Talmud
 39:72	Horayot 13a	reference	Andere
 39:72	Zevachim 90b	reference	Andere
-39:72	Yoma 86b	reference	Andere
-39:73	Nedarim 38b	reference	Andere
+39:72	Yoma 86b:5	reference	Andere
+39:73	Nedarim 38b:6	reference	Andere
 39:73	Gittin 68a	reference	Andere
 39:73	Ecclesiastes 2:8	reference	Tanakh
 39:73	Yevamot 77a	reference	Andere
@@ -7707,8 +7707,8 @@
 39:75	Proverbs 18:22	reference	Tanakh
 39:75	Ecclesiastes 7:26	reference	Tanakh
 39:75	Chullin 17b	reference	Talmud
-40:4	Berakhot 4a	reference	Talmud
-40:4	Sanhedrin 16b	reference	Talmud
+40:4	Berakhot 4a:3	reference	Talmud
+40:4	Sanhedrin 16b:3	reference	Talmud
 40:4	Agada der palästinensischen Amoräer 59:53	reference	Eigene Texte
 40:4	Berakhot 53b	reference	Talmud
 40:4	Shabbat 139b	reference	Andere
@@ -7720,7 +7720,7 @@
 40:5	Bava Metzia 99a	reference	Talmud
 40:5	Chullin 86a	reference	Talmud
 40:5	Gittin 32a	reference	Andere
-40:5	Ketubot 61a	reference	Talmud
+40:5	Ketubot 61a:15	reference	Talmud
 40:6	Eruvin 7b	reference	Andere
 40:6	Menachot 32a	reference	Andere
 40:6	Bava Metzia 26a	reference	Talmud
@@ -7731,7 +7731,7 @@
 40:7	Bava Kamma 115b	reference	Andere
 40:8	Nedarim 37b	reference	Andere
 40:8	Niddah 27a	reference	Andere
-40:9	Avodah Zarah 75b	reference	Andere
+40:9	Avodah Zarah 75b:5	reference	Andere
 40:10	Berakhot 6b	reference	Talmud
 40:10	Shabbat 86a	reference	Andere
 40:10	Shabbat 120b	reference	Andere
@@ -7806,7 +7806,7 @@
 40:20	Gittin 35a	reference	Andere
 40:20	Shabbat 151b	reference	Andere
 40:20	Shabbat 63a	reference	Andere
-40:20	Beitzah 19b	reference	Andere
+40:20	Beitzah 19b:4	reference	Andere
 40:20	Pesachim 13b	reference	Andere
 40:20	Kiddushin 7a	reference	Andere
 40:20	Gittin 88a	reference	Andere
@@ -7821,7 +7821,7 @@
 40:21	Bava Metzia 85a	reference	Talmud
 40:21	Berakhot 17a	reference	Talmud
 40:21	Bava Batra 3a	reference	Andere
-40:21	Bava Metzia 83b	reference	Talmud
+40:21	Bava Metzia 83b:3	reference	Talmud
 40:22	Berakhot 17a	reference	Talmud
 40:22	Shabbat 33b	reference	Andere
 40:22	Shabbat 134b	reference	Andere
@@ -7851,7 +7851,7 @@
 40:24	Pesachim 3b	reference	Andere
 40:25	Yoma 18a	reference	Andere
 40:26	Gittin 88b	reference	Andere
-40:26	Yevamot 90a	reference	Andere
+40:26	Yevamot 90a:3	reference	Andere
 40:26	Nazir 2a	reference	Andere
 40:26	Chullin 73a	reference	Talmud
 40:26	Chullin 81a	reference	Talmud
@@ -7859,7 +7859,7 @@
 40:26	Berakhot 30a	reference	Talmud
 40:26	Horayot 8a	reference	Andere
 40:26	Megillah 2b	reference	Talmud
-40:26	Yoma 44a	reference	Andere
+40:26	Yoma 44a:7	reference	Andere
 40:26	Menachot 55b	reference	Andere
 40:26	Bava Metzia 2a	reference	Talmud
 41:5	Sukkah 51b	reference	Andere
@@ -7878,7 +7878,7 @@
 41:7	Zevachim 9b	reference	Andere
 41:8	Sanhedrin 6a	reference	Talmud
 41:9	Eruvin 12a	reference	Andere
-41:10	Zevachim 48b	reference	Andere
+41:10	Zevachim 48b:27	reference	Andere
 41:11	Pesachim 19a	reference	Andere
 41:12	Yoma 13b	reference	Andere
 41:13	Shabbat 83b	reference	Andere
@@ -7926,8 +7926,8 @@
 41:28	Gittin 31b	reference	Andere
 41:28	Bava Batra 45a	reference	Andere
 41:28	Niddah 51a	reference	Andere
-41:28	Yoma 26b	reference	Andere
-41:28	Berakhot 58a	reference	Talmud
+41:28	Yoma 26b:4	reference	Andere
+41:28	Berakhot 58a:7	reference	Talmud
 41:28	Yevamot 76b	reference	Andere
 41:30	Beitzah 6a	reference	Andere
 41:31	Bava Metzia 86b	reference	Talmud
@@ -7948,7 +7948,7 @@
 41:36	Berakhot 53b	reference	Talmud
 41:36	Berakhot 23a	reference	Talmud
 41:38	Yevamot 48b	reference	Andere
-41:39	Bava Batra 24b	reference	Andere
+41:39	Bava Batra 24b:19	reference	Andere
 41:40	Chullin 125a	reference	Talmud
 41:41	Pesachim 86a	reference	Andere
 41:42	Berakhot 23a	reference	Talmud
@@ -7958,7 +7958,7 @@
 41:43	Ketubot 61a	reference	Talmud
 41:44	Berakhot 32b	reference	Talmud
 41:44	Eruvin 64b	reference	Andere
-41:44	Chullin 45a	reference	Talmud
+41:44	Chullin 45a:12	reference	Talmud
 41:44	Sanhedrin 8a	reference	Talmud
 41:47	Yoma 73b	reference	Andere
 41:48	Gittin 86b	reference	Andere
@@ -8002,12 +8002,12 @@
 41:64	Gittin 57b	reference	Andere
 41:65	Sanhedrin 64a	reference	Talmud
 41:65	Bava Kamma 82a	reference	Andere
-41:66	Berakhot 41a	reference	Talmud
+41:66	Berakhot 41a:8	reference	Talmud
 41:66	Rosh Hashanah 4a	reference	Talmud
 41:67	Berakhot 33a	reference	Talmud
 41:68	Sanhedrin 41a	reference	Talmud
 41:68	Shabbat 74b	reference	Andere
-41:68	Nazir 23b	reference	Andere
+41:68	Nazir 23b:2	reference	Andere
 41:68	Sanhedrin 94a	reference	Talmud
 41:68	Bava Batra 138a	reference	Andere
 41:68	Chullin 39b	reference	Talmud
@@ -8024,13 +8024,13 @@
 41:72	Yevamot 40a	reference	Andere
 41:72	Berakhot 31b	reference	Talmud
 41:75	Rosh Hashanah 14b	reference	Talmud
-41:76	Berakhot 61a	reference	Talmud
+41:76	Berakhot 61a:15	reference	Talmud
 41:77	Yevamot 8a	reference	Andere
 41:77	Yevamot 54b	reference	Andere
 41:77	Kiddushin 67b	reference	Andere
 41:77	Keritot 2b	reference	Andere
 41:78	Chullin 89a	reference	Talmud
-41:79	Bava Kamma 60b	reference	Andere
+41:79	Bava Kamma 60b:20	reference	Andere
 41:79	Sanhedrin 81b	reference	Talmud
 41:79	Makkot 10a	reference	Andere
 42:5	Eruvin 18a	reference	Andere
@@ -8066,17 +8066,17 @@
 42:15	Sanhedrin 56b	reference	Talmud
 42:16	Shabbat 82a	reference	Andere
 42:17	Pesachim 90a	reference	Andere
-42:18	Eruvin 11a	reference	Andere
+42:18	Eruvin 11a:12	reference	Andere
 42:18	Menachot 33b	reference	Andere
-42:19	Yevamot 16b	reference	Andere
+42:19	Yevamot 16b:4	reference	Andere
 42:20	Shabbat 38b	reference	Andere
 42:21	Beitzah 8b	reference	Andere
 42:22	Yevamot 100a	reference	Andere
-42:23	Chagigah 14a	reference	Andere
+42:23	Chagigah 14a:9	reference	Andere
 42:24	Bava Batra 134b	reference	Andere
 42:24	Sotah 40a	reference	Andere
 42:24	Bava Batra 96a	reference	Andere
-42:25	Eruvin 24b	reference	Andere
+42:25	Eruvin 24b:10	reference	Andere
 42:25	Pesachim 74b	reference	Andere
 42:25	Megillah 26b	reference	Talmud
 42:25	Yevamot 11a	reference	Andere
@@ -8087,15 +8087,15 @@
 42:25	Sanhedrin 26b	reference	Talmud
 42:25	Shevuot 23b	reference	Andere
 42:25	Chullin 8b	reference	Talmud
-42:27	Yoma 5b	reference	Andere
-42:27	Avodah Zarah 46a	reference	Andere
+42:27	Yoma 5b:8	reference	Andere
+42:27	Avodah Zarah 46a:7	reference	Andere
 42:28	Sanhedrin 86b	reference	Talmud
 42:29	Zevachim 116a	reference	Andere
 42:30	Yoma 4b	reference	Andere
 42:30	Gittin 3a	reference	Andere
 42:31	Megillah 27a	reference	Talmud
 42:31	Yevamot 39a	reference	Andere
-42:31	Yevamot 39b	reference	Andere
+42:31	Yevamot 39b:2	reference	Andere
 42:31	Gittin 5b	reference	Andere
 42:31	Bava Batra 116a	reference	Andere
 42:31	Zevachim 52b	reference	Andere
@@ -8124,11 +8124,11 @@
 42:38	Nedarim 33b	reference	Andere
 42:38	Makkot 10b	reference	Andere
 42:38	Chullin 58b	reference	Talmud
-42:39	Berakhot 41a	reference	Talmud
-42:39	Sotah 34a	reference	Andere
+42:39	Berakhot 41a:6	reference	Talmud
+42:39	Sotah 34a:11	reference	Andere
 42:39	Makkot 4b	reference	Andere
 42:39	Menachot 11b	reference	Andere
-42:40	Shabbat 32b	reference	Andere
+42:40	Shabbat 32b:4-5	reference	Andere
 42:40	Sukkah 35a	reference	Andere
 42:41	Berakhot 4a	reference	Talmud
 42:42	Taanit 16a	reference	Talmud
@@ -8139,27 +8139,27 @@
 42:47	Sukkah 21b	reference	Andere
 42:48	Chullin 121a	reference	Talmud
 42:49	Shabbat 10a	reference	Andere
-42:50	Megillah 23a	reference	Talmud
+42:50	Megillah 23a:7	reference	Talmud
 42:50	Sanhedrin 10b	reference	Talmud
 42:50	Shevuot 16b	reference	Andere
 42:51	Berakhot 22b	reference	Talmud
 42:51	Zevachim 45b	reference	Andere
-42:52	Berakhot 45a	reference	Talmud
-42:52	Ketubot 55a	reference	Talmud
+42:52	Berakhot 45a:10	reference	Talmud
+42:52	Ketubot 55a:9	reference	Talmud
 42:52	Pesachim 27a	reference	Andere
-42:54	Yoma 12b	reference	Andere
-42:55	Yoma 42a	reference	Andere
+42:54	Yoma 12b:2	reference	Andere
+42:55	Yoma 42a:2	reference	Andere
 42:56	Yoma 10a	reference	Andere
-42:57	Shabbat 152b	reference	Andere
+42:57	Shabbat 152b:2	reference	Andere
 42:57	Eruvin 9b	reference	Andere
 42:57	Taanit 12a	reference	Talmud
 42:57	Sanhedrin 110b	reference	Talmud
 42:57	Shevuot 15b	reference	Andere
 42:57	Bekhorot 32a	reference	Andere
-42:60	Shabbat 32b	reference	Andere
-42:61	Bava Kamma 16b	reference	Andere
-42:62	Berakhot 49a	reference	Talmud
-42:62	Chullin 49a	reference	Talmud
+42:60	Shabbat 32b:5	reference	Andere
+42:61	Bava Kamma 16b:25	reference	Andere
+42:62	Berakhot 49a:5	reference	Talmud
+42:62	Chullin 49a:10	reference	Talmud
 42:63	Yoma 42a	reference	Andere
 42:63	Eruvin 25a	reference	Andere
 42:63	Sanhedrin 86b	reference	Talmud
@@ -8342,13 +8342,13 @@
 43:23	Bava Metzia 75b	reference	Talmud
 43:25	Sanhedrin 99b	reference	Talmud
 43:25	Niddah 45b	reference	Andere
-43:25	Yevamot 41a	reference	Andere
+43:25	Yevamot 41a:8	reference	Andere
 43:26	Yevamot 60a	reference	Andere
 43:27	Shevuot 21b	reference	Andere
 43:27	Yoma 73b	reference	Andere
 43:27	Shevuot 22b	reference	Andere
 43:27	Shevuot 23b	reference	Andere
-43:28	Ketubot 111b	reference	Talmud
+43:28	Ketubot 111b:2	reference	Talmud
 43:29	Kiddushin 33b	reference	Andere
 43:31	Shabbat 99b	reference	Andere
 43:32	Bekhorot 32a	reference	Andere
@@ -8358,7 +8358,7 @@
 43:36	Shevuot 43b	reference	Andere
 43:37	Gittin 21b	reference	Andere
 43:37	Gittin 23a	reference	Andere
-43:39	Yoma 61a	reference	Andere
+43:39	Yoma 61a:2	reference	Andere
 43:40	Yevamot 40a	reference	Andere
 43:41	Kiddushin 60a	reference	Andere
 43:42	Yoma 40b	reference	Andere
@@ -8369,8 +8369,8 @@
 43:47	Ketubot 73b	reference	Talmud
 43:48	Meilah 17a	reference	Andere
 43:49	Shabbat 94a	reference	Andere
-43:49	Bava Batra 36b	reference	Andere
-43:49	Yevamot 45a	reference	Andere
+43:49	Bava Batra 36b:5	reference	Andere
+43:49	Yevamot 45a:5	reference	Andere
 43:52	Rosh Hashanah 18b	reference	Talmud
 43:52	Sanhedrin 99b	reference	Talmud
 43:52	Yevamot 41a	reference	Andere
@@ -8418,11 +8418,11 @@
 43:89	Shabbat 10b	reference	Andere
 43:89	Ketubot 33a	reference	Talmud
 43:92	Gittin 47b	reference	Andere
-44:2	Berakhot 20a	reference	Talmud
-44:2	Sukkah 28a	reference	Andere
-44:2	Chullin 111a	reference	Talmud
-44:2	Keritot 3b	reference	Andere
-44:3	Shabbat 116b	reference	Andere
+44:2	Berakhot 20a:4	reference	Talmud
+44:2	Sukkah 28a:7	reference	Andere
+44:2	Chullin 111a:10	reference	Talmud
+44:2	Keritot 3b:7	reference	Andere
+44:3	Shabbat 116b:3	reference	Andere
 44:3	Shabbat 92a	reference	Andere
 44:3	Makkot 18b	reference	Andere
 44:3	Zevachim 9b	reference	Andere
@@ -8446,13 +8446,13 @@
 44:3	Kiddushin 44a	reference	Andere
 44:3	Chullin 77b	reference	Talmud
 44:3	Megillah 16b	reference	Talmud
-44:3	Bava Batra 158b	reference	Andere
-44:3	Sukkah 24a	reference	Andere
+44:3	Bava Batra 158b:7	reference	Andere
+44:3	Sukkah 24a:8	reference	Andere
 44:3	Beitzah 10b	reference	Andere
 44:3	Yevamot 120b	reference	Andere
 44:3	Gittin 25a	reference	Andere
 44:3	Chullin 7b	reference	Talmud
-44:3	Bava Kamma 115b	reference	Andere
+44:3	Bava Kamma 115b:11	reference	Andere
 44:3	Chullin 29b	reference	Talmud
 44:6	Shabbat 22a	reference	Andere
 44:6	Menachot 41b	reference	Andere
@@ -8491,7 +8491,7 @@
 44:6	Bava Metzia 79a	reference	Talmud
 44:6	Bava Metzia 101a	reference	Talmud
 44:6	Bava Batra 24a	reference	Andere
-44:6	Bava Batra 52a	reference	Andere
+44:6	Bava Batra 52a:8	reference	Andere
 44:6	Bava Batra 92a	reference	Andere
 44:6	Bava Kamma 46a	reference	Andere
 44:6	Bava Batra 96a	reference	Andere
@@ -8502,7 +8502,7 @@
 44:6	Niddah 16a	reference	Andere
 44:6	Niddah 24a	reference	Andere
 44:7	Beitzah 4b	reference	Andere
-44:7	Berakhot 36b	reference	Talmud
+44:7	Berakhot 36b:19	reference	Talmud
 44:9	Shabbat 50a	reference	Andere
 44:11	Beitzah 4b	reference	Andere
 44:11	Beitzah 30b	reference	Andere
@@ -8535,7 +8535,7 @@
 44:37	Bava Metzia 28b	reference	Talmud
 44:39	Nedarim 14b	reference	Andere
 44:39	Gittin 84a	reference	Andere
-44:41	Beitzah 35b	reference	Andere
+44:41	Beitzah 35b:8	reference	Andere
 44:41	Kiddushin 35a	reference	Andere
 44:43	Sukkah 50b	reference	Andere
 44:45	Chullin 69b	reference	Talmud
@@ -8568,7 +8568,7 @@
 44:69	Eruvin 15a	reference	Andere
 44:69	Pesachim 25b	reference	Andere
 44:69	Pesachim 30b	reference	Andere
-44:69	Pesachim 64b	reference	Andere
+44:69	Pesachim 64b:5-6	reference	Andere
 44:69	Sukkah 18a	reference	Andere
 44:69	Sukkah 46a	reference	Andere
 44:69	Kiddushin 51a	reference	Andere
@@ -8590,7 +8590,7 @@
 44:77	Sukkah 15a	reference	Andere
 44:77	Bava Kamma 15a	reference	Andere
 44:77	Ketubot 41a	reference	Talmud
-44:79	Bava Metzia 95a	reference	Talmud
+44:79	Bava Metzia 95a:18	reference	Talmud
 44:82	Berakhot 30b	reference	Talmud
 44:82	Berakhot 44b	reference	Talmud
 44:82	Sukkah 36b	reference	Andere
@@ -8599,8 +8599,8 @@
 44:82	Bava Metzia 76a	reference	Talmud
 44:82	Shevuot 45b	reference	Andere
 44:82	Menachot 17a	reference	Andere
-44:84	Sukkah 7a	reference	Andere
-44:84	Niddah 14a	reference	Andere
+44:84	Sukkah 7a:2	reference	Andere
+44:84	Niddah 14a:12	reference	Andere
 44:84	Beitzah 39a	reference	Andere
 44:84	Ketubot 10a	reference	Talmud
 44:86	Kiddushin 50b	reference	Andere
@@ -8611,7 +8611,7 @@
 44:92	Menachot 39a	reference	Andere
 44:94	Shabbat 156b	reference	Andere
 44:96	Sukkah 36b	reference	Andere
-44:97	Berakhot 35a	reference	Talmud
+44:97	Berakhot 35a:4	reference	Talmud
 44:99	Shabbat 71b	reference	Andere
 44:99	Pesachim 84a	reference	Andere
 44:99	Chullin 76b	reference	Talmud
@@ -8655,8 +8655,8 @@
 44:103	Menachot 50b	reference	Andere
 44:103	Menachot 94a	reference	Andere
 44:103	Chullin 119a	reference	Talmud
-44:105	Sukkah 44a	reference	Andere
-44:105	Yevamot 39a	reference	Andere
+44:105	Sukkah 44a:9	reference	Andere
+44:105	Yevamot 39a:20	reference	Andere
 44:105	Yevamot 65b	reference	Andere
 44:107	Temurah 10a	reference	Andere
 44:109	Shabbat 59a	reference	Andere
@@ -8668,12 +8668,12 @@
 44:113	Menachot 48a	reference	Andere
 44:113	Niddah 3b	reference	Andere
 44:115	Shabbat 125b	reference	Andere
-44:117	Zevachim 116a	reference	Andere
+44:117	Zevachim 116a:20	reference	Andere
 44:117	Agada der palästinensischen Amoräer 4:2	reference	Eigene Texte
 44:119	Berakhot 26b	reference	Talmud
 44:121	Pesachim 19b	reference	Andere
 44:121	Zevachim 116a	reference	Andere
-44:123	Chullin 113b	reference	Talmud
+44:123	Chullin 113b:13	reference	Talmud
 44:126	Eruvin 22b	reference	Andere
 44:126	Pesachim 15b	reference	Andere
 44:126	Ketubot 8a	reference	Talmud
@@ -8694,15 +8694,15 @@
 44:136	Zevachim 14b	reference	Andere
 44:136	Zevachim 70b	reference	Andere
 44:138	Sukkah 30a	reference	Andere
-44:141	Bava Metzia 41a	reference	Talmud
-44:141	Bava Metzia 45b	reference	Talmud
+44:141	Bava Metzia 41a:13	reference	Talmud
+44:141	Bava Metzia 45b:4	reference	Talmud
 44:141	Niddah 35b	reference	Andere
 44:141	Sanhedrin 87b	reference	Talmud
 44:141	Niddah 64b	reference	Andere
 44:141	Niddah 68a	reference	Andere
 44:143	Bava Metzia 63a	reference	Talmud
 44:143	Bava Kamma 103a	reference	Andere
-44:145	Ketubot 55a	reference	Talmud
+44:145	Ketubot 55a:9	reference	Talmud
 44:145	Chullin 75b	reference	Talmud
 44:145	Menachot 30b	reference	Andere
 44:147	Rosh Hashanah 18b	reference	Talmud
@@ -8718,71 +8718,71 @@
 44:155	Bava Metzia 38b	reference	Talmud
 44:157	Bava Kamma 20b	reference	Andere
 44:158	Chullin 108a	reference	Talmud
-45:3	Bava Kamma 94a	reference	Andere
-45:4	Pesachim 53b	reference	Andere
-45:5	Ketubot 31b	reference	Talmud
-45:5	Bekhorot 11a	reference	Andere
-45:5	Chullin 58a	reference	Talmud
-45:6	Chagigah 19b	reference	Andere
-45:7	Bava Kamma 78b	reference	Andere
-45:8	Nedarim 30a	reference	Andere
-45:9	Makkot 18b	reference	Andere
-45:10	Pesachim 41a	reference	Andere
+45:3	Bava Kamma 94a:20	reference	Andere
+45:4	Pesachim 53b:2	reference	Andere
+45:5	Ketubot 31b:8	reference	Talmud
+45:5	Bekhorot 11a:8	reference	Andere
+45:5	Chullin 58a:9	reference	Talmud
+45:6	Chagigah 19b:5	reference	Andere
+45:7	Bava Kamma 78b:5	reference	Andere
+45:8	Nedarim 30a:5	reference	Andere
+45:9	Makkot 18b:9	reference	Andere
+45:10	Pesachim 41a:21	reference	Andere
 45:11	Shabbat 4a	reference	Andere
 45:11	Pesachim 29a	reference	Andere
-45:11	Kiddushin 43a	reference	Andere
+45:11	Kiddushin 43a:17	reference	Andere
 45:11	Bava Kamma 110b	reference	Andere
-45:11	Menachot 3b	reference	Andere
+45:11	Menachot 3b:9	reference	Andere
 45:11	Zevachim 9b	reference	Andere
-45:11	Chullin 126a	reference	Talmud
-45:12	Niddah 23a	reference	Andere
+45:11	Chullin 126a:12	reference	Talmud
+45:12	Niddah 23a:2	reference	Andere
 45:12	Niddah 22b	reference	Andere
-45:13	Eruvin 90b	reference	Andere
-45:13	Zevachim 11b	reference	Andere
-45:14	Bava Kamma 112a	reference	Andere
-45:15	Eruvin 3a	reference	Andere
-45:17	Shabbat 59b	reference	Andere
-45:17	Yevamot 29b	reference	Andere
+45:13	Eruvin 90b:5	reference	Andere
+45:13	Zevachim 11b:5	reference	Andere
+45:14	Bava Kamma 112a:2	reference	Andere
+45:15	Eruvin 3a:22	reference	Andere
+45:17	Shabbat 59b:6	reference	Andere
+45:17	Yevamot 29b:4	reference	Andere
 45:17	Niddah 18a	reference	Andere
-45:19	Shabbat 74a	reference	Andere
-45:19	Yoma 63a	reference	Andere
-45:20	Shabbat 129a	reference	Andere
-45:21	Ketubot 77a	reference	Talmud
+45:19	Shabbat 74a:5	reference	Andere
+45:19	Yoma 63a:16	reference	Andere
+45:20	Shabbat 129a:2-3	reference	Andere
+45:21	Ketubot 77a:10	reference	Talmud
 45:22	Shabbat 54b	reference	Andere
 45:22	Sukkah 4b	reference	Andere
-45:22	Megillah 7a	reference	Talmud
+45:22	Megillah 7a:4	reference	Talmud
 45:22	Agada der babylonischen Amoräer 4:6	reference	Eigene Texte
-45:24	Shabbat 111b	reference	Andere
-45:24	Ketubot 6a	reference	Talmud
+45:24	Shabbat 111b:2	reference	Andere
+45:24	Ketubot 6a:5	reference	Talmud
 45:24	Bekhorot 34a	reference	Andere
 45:25	Bava Batra 19a	reference	Andere
 45:25	Niddah 58a	reference	Andere
-45:26	Menachot 39a	reference	Andere
-45:27	Zevachim 32a	reference	Andere
-45:27	Rosh Hashanah 8a	reference	Talmud
-45:28	Ketubot 100a	reference	Talmud
-45:29	Rosh Hashanah 20a	reference	Talmud
-45:29	Bava Batra 91a	reference	Andere
+45:26	Menachot 39a:8	reference	Andere
+45:27	Zevachim 32a:12	reference	Andere
+45:27	Rosh Hashanah 8a:15	reference	Talmud
+45:28	Ketubot 100a:10	reference	Talmud
+45:29	Rosh Hashanah 20a:20	reference	Talmud
+45:29	Bava Batra 91a:16	reference	Andere
 45:29	Avodah Zarah 11b	reference	Andere
 45:29	Chullin 111a	reference	Talmud
-45:30	Bava Kamma 82a	reference	Andere
+45:30	Bava Kamma 82a:2	reference	Andere
 45:31	Bekhorot 16a	reference	Andere
-45:33	Berakhot 62a	reference	Talmud
-45:36	Gittin 81b	reference	Andere
-45:36	Nedarim 21b	reference	Andere
-45:37	Zevachim 25b	reference	Andere
+45:33	Berakhot 62a:10	reference	Talmud
+45:36	Gittin 81b:24	reference	Andere
+45:36	Nedarim 21b:4	reference	Andere
+45:37	Zevachim 25b:6	reference	Andere
 45:38	Yevamot 45b	reference	Andere
-45:39	Ketubot 54a	reference	Talmud
+45:39	Ketubot 54a:17	reference	Talmud
 45:39	Kiddushin 31a	reference	Andere
 45:39	Sanhedrin 33b	reference	Talmud
-45:41	Chullin 110a	reference	Talmud
+45:41	Chullin 110a:4	reference	Talmud
 45:42	Eruvin 26a	reference	Andere
 45:42	Eruvin 26b	reference	Andere
-45:42	Nedarim 22a	reference	Andere
-45:42	Bava Kamma 108b	reference	Andere
+45:42	Nedarim 22a:6	reference	Andere
+45:42	Bava Kamma 108b:6	reference	Andere
 45:42	Zevachim 46b	reference	Andere
-45:43	Chullin 45b	reference	Talmud
-45:44	Nazir 57b	reference	Andere
+45:43	Chullin 45b:8	reference	Talmud
+45:44	Nazir 57b:4	reference	Andere
 45:46	Eruvin 78b	reference	Andere
 45:46	Sukkah 40a	reference	Andere
 45:46	Yevamot 11b	reference	Andere
@@ -8790,74 +8790,74 @@
 45:46	Gittin 29b	reference	Andere
 45:46	Zevachim 85b	reference	Andere
 45:46	Chullin 13a	reference	Talmud
-45:47	Ketubot 23a	reference	Talmud
+45:47	Ketubot 23a:8	reference	Talmud
 45:48	Chullin 76a	reference	Talmud
-45:50	Niddah 47b	reference	Andere
+45:50	Niddah 47b:4	reference	Andere
 45:51	Shabbat 67a	reference	Andere
 45:51	Kiddushin 72b	reference	Andere
 45:51	Pesachim 7a	reference	Andere
-45:52	Megillah 26b	reference	Talmud
+45:52	Megillah 26b:17	reference	Talmud
 45:53	Shabbat 81b	reference	Andere
-45:54	Yoma 63a	reference	Andere
-45:57	Zevachim 105a	reference	Andere
-45:58	Eruvin 25a	reference	Andere
+45:54	Yoma 63a:6	reference	Andere
+45:57	Zevachim 105a:2	reference	Andere
+45:58	Eruvin 25a:7	reference	Andere
 45:59	Bava Kamma 13a	reference	Andere
 45:63	Shabbat 23a	reference	Andere
 45:64	Rosh Hashanah 27a	reference	Talmud
-45:64	Bekhorot 34a	reference	Andere
-45:65	Zevachim 30a	reference	Andere
-45:66	Zevachim 46b	reference	Andere
+45:64	Bekhorot 34a:9	reference	Andere
+45:65	Zevachim 30a:13	reference	Andere
+45:66	Zevachim 46b:7	reference	Andere
 45:67	Shabbat 154a	reference	Andere
-45:67	Kiddushin 59b	reference	Andere
+45:67	Kiddushin 59b:4	reference	Andere
 45:68	Berakhot 25b	reference	Talmud
 45:71	Menachot 26b	reference	Andere
-45:71	Bekhorot 14b	reference	Andere
-45:72	Eruvin 27a	reference	Andere
-45:73	Yoma 3b	reference	Andere
+45:71	Bekhorot 14b:4	reference	Andere
+45:72	Eruvin 27a:10	reference	Andere
+45:73	Yoma 3b:9-10	reference	Andere
 45:73	Leviticus 8:34	reference	Tanakh
 45:74	Shabbat 48a	reference	Andere
-45:74	Bava Batra 86a	reference	Andere
-45:75	Sukkah 19a	reference	Andere
+45:74	Bava Batra 86a:5	reference	Andere
+45:75	Sukkah 19a:4	reference	Andere
 45:75	Bava Batra 142b	reference	Andere
 45:75	Niddah 46b	reference	Andere
 45:76	Gittin 35a	reference	Andere
-45:77	Bava Metzia 47a	reference	Talmud
-45:77	Kiddushin 6b	reference	Andere
+45:77	Bava Metzia 47a:9	reference	Talmud
+45:77	Kiddushin 6b:14	reference	Andere
 45:77	Gittin 14a	reference	Andere
 45:77	Chullin 17b	reference	Talmud
 45:77	Menachot 42b	reference	Andere
-45:77	Bekhorot 5a	reference	Andere
-45:77	Sanhedrin 69b	reference	Talmud
-45:77	Bava Batra 147a	reference	Andere
-45:77	Bekhorot 55a	reference	Andere
+45:77	Bekhorot 5a:5	reference	Andere
+45:77	Sanhedrin 69b:17	reference	Talmud
+45:77	Bava Batra 147a:11	reference	Andere
+45:77	Bekhorot 55a:17	reference	Andere
 45:78	Chullin 136a	reference	Talmud
 45:78	Chullin 87b	reference	Talmud
-45:78	Berakhot 50a	reference	Talmud
-45:78	Sanhedrin 17b	reference	Talmud
+45:78	Berakhot 50a:5	reference	Talmud
+45:78	Sanhedrin 17b:6	reference	Talmud
 45:78	Beitzah 8b	reference	Andere
-45:79	Sukkah 37b	reference	Andere
+45:79	Sukkah 37b:10	reference	Andere
 45:79	Menachot 62a	reference	Andere
 45:79	Zevachim 55b	reference	Andere
-45:80	Berakhot 8b	reference	Talmud
-45:80	Pesachim 88b	reference	Andere
-45:80	Shabbat 54a	reference	Andere
+45:80	Berakhot 8b:22	reference	Talmud
+45:80	Pesachim 88b:17	reference	Andere
+45:80	Shabbat 54a:7	reference	Andere
 45:80	Beitzah 24a	reference	Andere
 45:80	Bava Kamma 72a	reference	Andere
-45:80	Bava Metzia 71a	reference	Talmud
+45:80	Bava Metzia 71a:3	reference	Talmud
 45:80	Makkot 11a	reference	Andere
 45:80	Zevachim 88a	reference	Andere
-45:80	Bekhorot 10b	reference	Andere
+45:80	Bekhorot 10b:25	reference	Andere
 45:80	Arakhin 6b	reference	Andere
 45:80	Niddah 29a	reference	Andere
 45:81	Ketubot 34b	reference	Talmud
-45:81	Bava Kamma 112a	reference	Andere
-45:81	Pesachim 45a	reference	Andere
+45:81	Bava Kamma 112a:9	reference	Andere
+45:81	Pesachim 45a:15	reference	Andere
 45:81	Sanhedrin 99a	reference	Talmud
 45:81	Chullin 122a	reference	Talmud
-45:82	Nedarim 34a	reference	Andere
-45:83	Kiddushin 76b	reference	Andere
-45:83	Pesachim 45b	reference	Andere
-45:85	Nazir 9b	reference	Andere
+45:82	Nedarim 34a:4	reference	Andere
+45:83	Kiddushin 76b:2	reference	Andere
+45:83	Pesachim 45b:10	reference	Andere
+45:85	Nazir 9b:2	reference	Andere
 45:85	Bava Kamma 59a	reference	Andere
 45:85	Chullin 119b	reference	Talmud
 45:85	Temurah 6b	reference	Andere
@@ -8867,30 +8867,30 @@
 45:85	Temurah 30b	reference	Andere
 45:85	Niddah 29a	reference	Andere
 45:85	Niddah 38a	reference	Andere
-46:2	Ketubot 63b	reference	Talmud
+46:2	Ketubot 63b:2	reference	Talmud
 46:2	Jerusalem Talmud Sheviit 6:3:5	reference	Andere
 46:2	Jerusalem Talmud Ketubot 5:7:3	reference	Andere
 46:2	Ketubot 64a	reference	Talmud
-46:2	Rosh Hashanah 15a	reference	Talmud
+46:2	Rosh Hashanah 15a:13	reference	Talmud
 46:2	Pesachim 15a	reference	Andere
 46:2	Vayikra Rabbah 5	reference	Andere
 46:2	Devarim Rabbah 4	reference	Midrash
 46:2	Kiddushin 61b	reference	Andere
-46:2	Devarim Rabbah 2	reference	Midrash
+46:2	Devarim Rabbah 2:24	reference	Midrash
 46:2	Jerusalem Talmud Shabbat 2:1:2	reference	Andere
 46:3	Jerusalem Talmud Gittin 7:1:10	reference	Andere
 46:3	Gittin 72b	reference	Andere
 46:3	Jerusalem Talmud Niddah 3:2:9	reference	Andere
-46:3	Niddah 25b	reference	Andere
+46:3	Niddah 25b:13	reference	Andere
 46:4	Shevuot 47b	reference	Andere
-46:4	Sanhedrin 17b	reference	Talmud
+46:4	Sanhedrin 17b:5	reference	Talmud
 46:4	Ketubot 35b	reference	Talmud
 46:4	Jerusalem Talmud Shabbat 5:4:5	reference	Andere
 46:4	Jerusalem Talmud Bava Batra 3:1:2	reference	Andere
 46:4	Jerusalem Talmud Challah 4:2:9	reference	Andere
 46:4	Agada der palästinensischen Amoräer 51:2	reference	Eigene Texte
-46:4	Bamidbar Rabbah 7	reference	Midrash
-46:4	Beitzah 25b	reference	Andere
+46:4	Bamidbar Rabbah 7:4	reference	Midrash
+46:4	Beitzah 25b:11	reference	Andere
 46:5	Gittin 86b	reference	Andere
 46:5	Bereshit Rabbah 96	reference	Andere
 46:5	Exodus 17:13	reference	Tanakh
@@ -8902,17 +8902,17 @@
 46:9	Pesachim 117a	reference	Andere
 46:9	Rosh Hashanah 10b	reference	Talmud
 46:10	Exodus 12:41	reference	Tanakh
-46:10	Bereshit Rabbah 8	reference	Andere
+46:10	Bereshit Rabbah 8:11	reference	Andere
 46:10	Jerusalem Talmud Megillah 1:9:10	reference	Andere
 46:10	Megillah 9a	reference	Talmud
-46:10	Sanhedrin 98a	reference	Talmud
-46:10	Shemot Rabbah 1	reference	Andere
-46:11	Shemot Rabbah 13	reference	Andere
+46:10	Sanhedrin 98a:19	reference	Talmud
+46:10	Shemot Rabbah 1:30	reference	Andere
+46:11	Shemot Rabbah 13:1	reference	Andere
 47:4	Berakhot 3a	reference	Talmud
 47:4	Shabbat 3b	reference	Andere
 47:4	Eruvin 57a	reference	Andere
 47:4	Numbers 35:4	reference	Tanakh
-47:5	Eruvin 2a	reference	Andere
+47:5	Eruvin 2a:6	reference	Andere
 47:5	Chagigah 76a	reference	Andere
 47:5	Yevamot 5a	reference	Andere
 47:5	Ketubot 28b	reference	Talmud
@@ -8923,7 +8923,7 @@
 47:9	Sotah 22b	reference	Andere
 47:9	Sukkah 52a	reference	Andere
 47:9	Sanhedrin 23b	reference	Talmud
-47:10	Avodah Zarah 54b	reference	Andere
+47:10	Avodah Zarah 54b:4	reference	Andere
 47:11	Pesachim 31b	reference	Andere
 47:11	Ketubot 35b	reference	Talmud
 47:11	Bava Batra 17a	reference	Andere
@@ -8931,7 +8931,7 @@
 47:15	Shabbat 10a	reference	Andere
 47:16	Megillah 72b	reference	Talmud
 47:16	Pesachim 27a	reference	Andere
-47:17	Sotah 40a	reference	Andere
+47:17	Sotah 40a:12	reference	Andere
 47:17	Shabbat 8a	reference	Andere
 47:17	Shabbat 60b	reference	Andere
 47:17	Taanit 69b	reference	Talmud
@@ -8952,22 +8952,22 @@
 47:23	Megillah 71a	reference	Talmud
 47:24	Numbers 5:2	reference	Tanakh
 47:24	Pesachim 42a	reference	Andere
-47:24	Berakhot 17a	reference	Talmud
+47:24	Berakhot 17a:8	reference	Talmud
 47:25	Taanit 64b	reference	Talmud
 47:26	Berakhot 6a	reference	Talmud
 47:30	Berakhot 44a	reference	Talmud
 47:30	Berakhot 13a	reference	Talmud
 47:30	Eruvin 8a	reference	Andere
-47:30	Shabbat 97a	reference	Andere
+47:30	Shabbat 97a:14	reference	Andere
 47:30	Shabbat 7b	reference	Andere
 47:30	Shabbat 100a	reference	Andere
 47:31	Gittin 4b	reference	Andere
-47:31	Nedarim 53a	reference	Andere
+47:31	Nedarim 53a:2	reference	Andere
 47:31	Bava Metzia 74a	reference	Talmud
 47:31	Berakhot 48b	reference	Talmud
 47:31	Sotah 18b	reference	Andere
 47:31	Numbers 5:29	reference	Tanakh
-47:32	Berakhot 17b	reference	Talmud
+47:32	Berakhot 17b:7	reference	Talmud
 47:32	Berakhot 26b	reference	Talmud
 47:32	Shabbat 29b	reference	Andere
 47:32	Eruvin 15b	reference	Andere
@@ -8985,24 +8985,24 @@
 47:32	Sanhedrin 50b	reference	Talmud
 47:32	Menachot 27b	reference	Andere
 47:32	Chullin 134b	reference	Talmud
-47:32	Eruvin 71b	reference	Andere
+47:32	Eruvin 71b:1	reference	Andere
 47:32	Berakhot 44a	reference	Talmud
 47:32	Shabbat 78b	reference	Andere
 47:32	Arakhin 27a	reference	Andere
-47:32	Bava Batra 71a	reference	Andere
-47:32	Shabbat 34a	reference	Andere
+47:32	Bava Batra 71a:10	reference	Andere
+47:32	Shabbat 34a:4	reference	Andere
 47:32	Gittin 6b	reference	Andere
-47:32	Shabbat 153a	reference	Andere
+47:32	Shabbat 153a:12	reference	Andere
 47:32	Nazir 24b	reference	Andere
 47:32	Nedarim 35b	reference	Andere
 47:32	Bava Metzia 104a	reference	Talmud
-47:33	Berakhot 28a	reference	Talmud
+47:33	Berakhot 28a:3	reference	Talmud
 47:33	Menachot 52a	reference	Andere
-47:33	Berakhot 49a	reference	Talmud
-47:33	Yoma 42a	reference	Andere
+47:33	Berakhot 49a:5	reference	Talmud
+47:33	Yoma 42a:2	reference	Andere
 47:33	Horayot 14a	reference	Andere
 47:33	Joshua 20:1	reference	Tanakh
-47:33	Makkot 11a	reference	Andere
+47:33	Makkot 11a:4	reference	Andere
 47:33	II Chronicles 32:33	reference	Tanakh
 47:33	Bava Kamma 16b	reference	Andere
 47:33	Zechariah 12:12	reference	Tanakh
@@ -9010,78 +9010,78 @@
 47:33	Agada der Tannaiten 83:2	reference	Eigene Texte
 47:33	Jerusalem Talmud Sukkah 5:1:4	reference	Andere
 47:33	Avodah Zarah 54a	reference	Andere
-47:36	Berakhot 17a	reference	Talmud
-47:36	Kiddushin 29b	reference	Andere
-47:36	Pesachim 116b	reference	Andere
-47:36	Shabbat 41a	reference	Andere
+47:36	Berakhot 17a:14	reference	Talmud
+47:36	Kiddushin 29b:13	reference	Andere
+47:36	Pesachim 116b:9	reference	Andere
+47:36	Shabbat 41a:4	reference	Andere
 47:36	Pesachim 105a	reference	Andere
 47:36	Gittin 37a	reference	Andere
 47:36	Menachot 66a	reference	Andere
 47:36	Ketubot 22a	reference	Talmud
-47:36	Sanhedrin 30a	reference	Talmud
+47:36	Sanhedrin 30a:4-5	reference	Talmud
 47:36	Bava Kamma 85a	reference	Andere
 47:36	Ketubot 90b	reference	Talmud
 47:36	Bava Kamma 90b	reference	Andere
-47:36	Shabbat 58a	reference	Andere
+47:36	Shabbat 58a:6	reference	Andere
 47:36	Sukkah 31a	reference	Andere
-47:37	Ketubot 106a	reference	Talmud
-47:37	Yevamot 102b	reference	Andere
-47:37	Berakhot 22a	reference	Talmud
+47:37	Ketubot 106a:4	reference	Talmud
+47:37	Yevamot 102b:1	reference	Andere
+47:37	Berakhot 22a:21	reference	Talmud
 47:37	Sanhedrin 7b	reference	Talmud
-47:37	Yevamot 80b	reference	Andere
+47:37	Yevamot 80b:8	reference	Andere
 47:37	Shabbat 119a	reference	Andere
-47:37	Beitzah 15a	reference	Andere
+47:37	Beitzah 15a:8	reference	Andere
 47:37	Yevamot 62b	reference	Andere
-47:37	Eruvin 40b	reference	Andere
-47:37	Shabbat 30b	reference	Andere
-47:37	Kiddushin 31a	reference	Andere
+47:37	Eruvin 40b:16	reference	Andere
+47:37	Shabbat 30b:6	reference	Andere
+47:37	Kiddushin 31a:12	reference	Andere
 47:37	Berakhot 35b	reference	Talmud
 47:37	Yoma 72b	reference	Andere
 47:37	Bava Batra 22a	reference	Andere
-47:37	Chullin 49b	reference	Talmud
+47:37	Chullin 49b:12	reference	Talmud
 47:37	Berakhot 30a	reference	Talmud
-47:37	Yoma 78a	reference	Andere
+47:37	Yoma 78a:5	reference	Andere
 47:37	Ketubot 17a	reference	Talmud
-47:37	Berakhot 17a	reference	Talmud
+47:37	Berakhot 17a:15	reference	Talmud
 47:37	Berakhot 6a	reference	Talmud
 47:37	Berakhot 31a	reference	Talmud
 47:37	Yevamot 109a	reference	Andere
 47:37	Kiddushin 81a	reference	Andere
 47:37	Bava Batra 14a	reference	Andere
-47:37	Arakhin 20a	reference	Andere
-47:37	Bava Metzia 86a	reference	Talmud
+47:37	Arakhin 20a:27	reference	Andere
+47:37	Bava Metzia 86a:9	reference	Talmud
 47:37	Berakhot 62a	reference	Talmud
 47:37	Kiddushin 39b	reference	Andere
 47:37	Menachot 53a	reference	Andere
-47:38	Chagigah 15b	reference	Andere
+47:38	Chagigah 15b:12	reference	Andere
 47:38	Isaiah 33:18	reference	Tanakh
-47:38	Taanit 10a	reference	Talmud
+47:38	Taanit 10a:17	reference	Talmud
 47:38	Berakhot 46b	reference	Talmud
 47:38	Bava Batra 74a	reference	Andere
 47:38	Gittin 76b	reference	Andere
-47:38	Berakhot 48a	reference	Talmud
-47:38	Eruvin 65b	reference	Andere
-47:38	Shabbat 19a	reference	Andere
+47:38	Berakhot 48a:3	reference	Talmud
+47:38	Eruvin 65b:5	reference	Andere
+47:38	Shabbat 19a:11	reference	Andere
 47:38	Bava Batra 167a	reference	Andere
 47:38	Chullin 105a	reference	Talmud
 47:38	Shabbat 110a	reference	Andere
-47:38	Eruvin 68a	reference	Andere
-47:38	Chullin 94b	reference	Talmud
-47:38	Gittin 29b	reference	Andere
+47:38	Eruvin 68a:3	reference	Andere
+47:38	Chullin 94b:13	reference	Talmud
+47:38	Gittin 29b:11-12	reference	Andere
 47:38	Eruvin 54b	reference	Andere
-47:38	Kiddushin 32b	reference	Andere
-47:38	Taanit 9b	reference	Talmud
+47:38	Kiddushin 32b:2	reference	Andere
+47:38	Taanit 9b:1	reference	Talmud
 47:38	Bava Metzia 73b	reference	Talmud
-47:38	Nedarim 20b	reference	Andere
+47:38	Nedarim 20b:5	reference	Andere
 47:38	Berakhot 30a	reference	Talmud
 47:38	Bava Batra 12b	reference	Andere
-47:39	Berakhot 46a	reference	Talmud
+47:39	Berakhot 46a:1	reference	Talmud
 47:39	Berakhot 6b	reference	Talmud
 47:39	Eruvin 28b	reference	Andere
 47:39	Taanit 16a	reference	Talmud
-47:40	Berakhot 46b	reference	Talmud
-47:40	Bava Metzia 22a	reference	Talmud
-47:40	Bava Batra 167a	reference	Andere
+47:40	Berakhot 46b:6	reference	Talmud
+47:40	Bava Metzia 22a:10	reference	Talmud
+47:40	Bava Batra 167a:3	reference	Andere
 47:40	Sanhedrin 99b	reference	Talmud
 47:41	Berakhot 38a	reference	Talmud
 47:41	Shabbat 37b	reference	Andere
@@ -9097,13 +9097,13 @@
 47:41	Bava Kamma 99b	reference	Andere
 47:41	Bava Metzia 11b	reference	Talmud
 47:41	Shabbat 89a	reference	Andere
-47:41	Sukkah 53a	reference	Andere
-47:41	Yoma 38b	reference	Andere
-47:41	Kiddushin 13a	reference	Andere
+47:41	Sukkah 53a:12	reference	Andere
+47:41	Yoma 38b:7	reference	Andere
+47:41	Kiddushin 13a:10	reference	Andere
 47:41	Avodah Zarah 75b	reference	Andere
-47:41	Nedarim 56b	reference	Andere
-47:41	Bava Metzia 96b	reference	Talmud
-47:42	Eruvin 15a	reference	Andere
+47:41	Nedarim 56b:2	reference	Andere
+47:41	Bava Metzia 96b:16	reference	Talmud
+47:42	Eruvin 15a:17	reference	Andere
 47:42	Bava Batra 84b	reference	Andere
 47:42	Chullin 5b	reference	Talmud
 47:42	Gittin 39a	reference	Andere
@@ -9113,8 +9113,8 @@
 47:43	Taanit 23a	reference	Talmud
 47:43	Ketubot 105b	reference	Talmud
 47:43	Yevamot 108a	reference	Andere
-47:43	Sanhedrin 12a	reference	Talmud
-47:44	Menachot 48a	reference	Andere
+47:43	Sanhedrin 12a:6	reference	Talmud
+47:44	Menachot 48a:1	reference	Andere
 47:44	Taanit 12b	reference	Talmud
 47:44	Avodah Zarah 68b	reference	Andere
 47:44	Bekhorot 10a	reference	Andere
@@ -9122,7 +9122,7 @@
 47:44	Shevuot 37a	reference	Andere
 47:44	Nedarim 56a	reference	Andere
 47:44	Shabbat 21b	reference	Andere
-47:44	Bava Batra 33b	reference	Andere
+47:44	Bava Batra 33b:7	reference	Andere
 47:44	Menachot 70a	reference	Andere
 47:44	Shabbat 74a	reference	Andere
 47:44	Bava Batra 151b	reference	Andere
@@ -9154,9 +9154,9 @@
 47:44	Gittin 47a	reference	Andere
 47:44	Zevachim 44a	reference	Andere
 47:45	Shabbat 82a	reference	Andere
-47:45	Ketubot 27a	reference	Talmud
-47:45	Yoma 42a	reference	Andere
-47:45	Menachot 52a	reference	Andere
+47:45	Ketubot 27a:11	reference	Talmud
+47:45	Yoma 42a:2	reference	Andere
+47:45	Menachot 52a:19	reference	Andere
 47:46	Eruvin 76b	reference	Andere
 47:46	Yoma 78a	reference	Andere
 47:46	Megillah 5a	reference	Talmud
@@ -9166,21 +9166,21 @@
 47:50	Yevamot 45b	reference	Andere
 47:50	Sotah 26b	reference	Andere
 47:50	Temurah 30a	reference	Andere
-47:50	Chullin 10b	reference	Talmud
+47:50	Chullin 10b:7	reference	Talmud
 47:50	Chullin 74a	reference	Talmud
 47:50	Yevamot 62b	reference	Andere
 47:50	Bava Kamma 92a	reference	Andere
-47:50	Bava Batra 8b	reference	Andere
+47:50	Bava Batra 8b:1-2	reference	Andere
 47:50	Yoma 38b	reference	Andere
 47:50	Makkot 3b	reference	Andere
 47:50	Yevamot 50b	reference	Andere
-47:50	Bava Metzia 63b	reference	Talmud
-47:50	Yevamot 90b	reference	Andere
+47:50	Bava Metzia 63b:3	reference	Talmud
+47:50	Yevamot 90b:14-15	reference	Andere
 47:50	Ketubot 104b	reference	Talmud
-47:50	Shabbat 48b	reference	Andere
+47:50	Shabbat 48b:5	reference	Andere
 47:50	Rosh Hashanah 13b	reference	Talmud
-47:50	Zevachim 79a	reference	Andere
-47:50	Chullin 97a	reference	Talmud
+47:50	Zevachim 79a:4	reference	Andere
+47:50	Chullin 97a:6	reference	Talmud
 47:50	Beitzah 30a	reference	Andere
 47:50	Shabbat 128b	reference	Andere
 47:50	Shabbat 148a	reference	Andere
@@ -9188,8 +9188,8 @@
 47:50	Yevamot 96b	reference	Andere
 47:50	Yevamot 113b	reference	Andere
 47:50	Ketubot 60b	reference	Talmud
-47:50	Kiddushin 70a	reference	Andere
-47:51	Berakhot 25a	reference	Talmud
+47:50	Kiddushin 70a:14	reference	Andere
+47:51	Berakhot 25a:16	reference	Talmud
 47:51	Pesachim 46b	reference	Andere
 47:51	Pesachim 90b	reference	Andere
 47:51	Bekhorot 32a	reference	Andere
@@ -9200,14 +9200,14 @@
 47:51	Yevamot 31a	reference	Andere
 47:51	Yevamot 40b	reference	Andere
 47:51	Yevamot 98b	reference	Andere
-47:51	Sanhedrin 22b	reference	Talmud
-47:51	Kiddushin 28b	reference	Andere
+47:51	Sanhedrin 22b:14	reference	Talmud
+47:51	Kiddushin 28b:6	reference	Andere
 47:51	Bava Metzia 46b	reference	Talmud
 47:51	Niddah 34a	reference	Andere
 47:51	Gittin 5a	reference	Andere
-47:51	Yevamot 100b	reference	Andere
+47:51	Yevamot 100b:10	reference	Andere
 47:51	Makkot 20a	reference	Andere
-47:52	Pesachim 109b	reference	Andere
+47:52	Pesachim 109b:4	reference	Andere
 47:52	Gittin 36b	reference	Andere
 47:52	Yoma 2a	reference	Andere
 47:52	Yevamot 52a	reference	Andere
@@ -9215,29 +9215,29 @@
 47:52	Ketubot 47a	reference	Talmud
 47:52	Gittin 49b	reference	Andere
 47:52	Shevuot 45a	reference	Andere
-47:52	Ketubot 39b	reference	Talmud
+47:52	Ketubot 39b:10	reference	Talmud
 47:52	Berakhot 40b	reference	Talmud
 47:52	Berakhot 9b	reference	Talmud
 47:52	Bava Batra 150b	reference	Andere
 47:52	Yevamot 112b	reference	Andere
 47:52	Bava Kamma 89a	reference	Andere
-47:52	Bava Metzia 4a	reference	Talmud
-47:52	Pesachim 30b	reference	Andere
+47:52	Bava Metzia 4a:18	reference	Talmud
+47:52	Pesachim 30b:9	reference	Andere
 47:52	Pesachim 39b	reference	Andere
 47:52	Pesachim 116b	reference	Andere
 47:52	Yoma 31a	reference	Andere
 47:52	Yevamot 11a	reference	Andere
 47:52	Gittin 64b	reference	Andere
-47:52	Bekhorot 54a	reference	Andere
-47:52	Berakhot 22b	reference	Talmud
+47:52	Bekhorot 54a:4	reference	Andere
+47:52	Berakhot 22b:4	reference	Talmud
 47:52	Pesachim 57a	reference	Andere
-47:53	Sukkah 31a	reference	Andere
-47:53	Yevamot 37a	reference	Andere
+47:53	Sukkah 31a:9	reference	Andere
+47:53	Yevamot 37a:2	reference	Andere
 47:53	Gittin 52b	reference	Andere
-47:53	Bava Metzia 27b	reference	Talmud
+47:53	Bava Metzia 27b:1	reference	Talmud
 47:53	Yevamot 67b	reference	Andere
-47:53	Ketubot 3b	reference	Talmud
-47:53	Megillah 2a	reference	Talmud
+47:53	Ketubot 3b:6	reference	Talmud
+47:53	Megillah 2a:6	reference	Talmud
 47:54	Gittin 50a	reference	Andere
 47:54	Gittin 55b	reference	Andere
 47:54	Shabbat 78a	reference	Andere
@@ -9248,9 +9248,9 @@
 47:54	Bava Batra 48b	reference	Andere
 47:54	Gittin 2b	reference	Andere
 47:54	Megillah 19a	reference	Talmud
-47:54	Yevamot 88a	reference	Andere
+47:54	Yevamot 88a:11	reference	Andere
 47:54	Bava Metzia 64b	reference	Talmud
-47:54	Pesachim 12b	reference	Andere
+47:54	Pesachim 12b:10	reference	Andere
 47:54	Pesachim 34b	reference	Andere
 47:54	Bava Metzia 112b	reference	Talmud
 47:54	Ketubot 52b	reference	Talmud
@@ -9263,17 +9263,17 @@
 47:54	Moed Katan 13a	reference	Andere
 47:54	Ketubot 87b	reference	Talmud
 47:54	Bava Metzia 2b	reference	Talmud
-47:55	Ketubot 3a	reference	Talmud
+47:55	Ketubot 3a:3	reference	Talmud
 47:55	Gittin 73a	reference	Andere
-47:56	Berakhot 20b	reference	Talmud
-47:56	Pesachim 10a	reference	Andere
-47:56	Eruvin 87a	reference	Andere
+47:56	Berakhot 20b:11	reference	Talmud
+47:56	Pesachim 10a:1	reference	Andere
+47:56	Eruvin 87a:19	reference	Andere
 47:56	Shabbat 40b	reference	Andere
 47:57	Gittin 68a	reference	Andere
 47:57	Ketubot 106a	reference	Talmud
 47:57	Sotah 47a	reference	Andere
 47:57	Sanhedrin 107b	reference	Talmud
-47:57	Megillah 16a	reference	Talmud
+47:57	Megillah 16a:6	reference	Talmud
 47:57	Berakhot 48a	reference	Talmud
 47:57	Taanit 23a	reference	Talmud
 47:57	Bava Batra 3b	reference	Andere
@@ -9286,13 +9286,13 @@
 47:57	Bava Metzia 84b	reference	Talmud
 47:57	Ketubot 104a	reference	Talmud
 47:57	Yevamot 30b	reference	Andere
-47:57	Chagigah 15b	reference	Andere
+47:57	Chagigah 15b:11	reference	Andere
 47:60	Psalms 49:10	reference	Tanakh
-47:60	Chagigah 5b	reference	Andere
+47:60	Chagigah 5b:20	reference	Andere
 47:60	Taanit 10a	reference	Talmud
 47:60	Nedarim 20b	reference	Andere
-47:60	Kiddushin 72a	reference	Andere
-47:60	Shabbat 23b	reference	Andere
+47:60	Kiddushin 72a:10	reference	Andere
+47:60	Shabbat 23b:6	reference	Andere
 47:60	Yevamot 37b	reference	Andere
 47:60	Gittin 36a	reference	Andere
 47:60	Bava Batra 8b	reference	Andere
@@ -9302,15 +9302,15 @@
 47:60	Esther 3:6	reference	Tanakh
 47:60	Megillah 13b	reference	Talmud
 47:61	Shevuot 30b	reference	Andere
-47:61	Eruvin 39a	reference	Andere
-47:61	Pesachim 52a	reference	Andere
-47:61	Yevamot 121a	reference	Andere
-47:61	Bava Metzia 19a	reference	Talmud
+47:61	Eruvin 39a:3	reference	Andere
+47:61	Pesachim 52a:3	reference	Andere
+47:61	Yevamot 121a:17	reference	Andere
+47:61	Bava Metzia 19a:1	reference	Talmud
 47:61	Megillah 28b	reference	Talmud
-47:61	Berakhot 47b	reference	Talmud
+47:61	Berakhot 47b:7	reference	Talmud
 47:61	Berakhot 19a	reference	Talmud
 47:61	Agada der palästinensischen Amoräer 5:2	reference	Eigene Texte
-47:61	Pesachim 62b	reference	Andere
+47:61	Pesachim 62b:11	reference	Andere
 47:61	Megillah 28a	reference	Talmud
 47:61	Chagigah 5b	reference	Andere
 47:61	Bava Metzia 84b	reference	Talmud

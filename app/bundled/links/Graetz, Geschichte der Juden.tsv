@@ -1953,7 +1953,7 @@
 62:124	Sanhedrin 47a	reference	Talmud
 63:238	The Antiquities of the Jews 10:1:3	reference	Second Temple
 78:4	The Antiquities of the Jews 1:6:1	reference	Second Temple
-79:12	Bava Batra 14b	reference	Andere
+79:12	Bava Batra 14b:8	reference	Andere
 79:87	The Antiquities of the Jews 12:3:4	reference	Second Temple
 81:14	The Antiquities of the Jews 11:2:1	reference	Second Temple
 81:76	The Antiquities of the Jews 15:11:3	reference	Second Temple
@@ -1974,7 +1974,7 @@
 83:28	The Antiquities of the Jews 11:8:5	reference	Second Temple
 83:28	The Antiquities of the Jews 12:3:3	reference	Second Temple
 83:29	Bava Kamma 82a	reference	Andere
-83:30	Sotah 15a	reference	Andere
+83:30	Sotah 15a:13	reference	Andere
 83:30	The Antiquities of the Jews 17:6:2	reference	Second Temple
 83:32	The Antiquities of the Jews 3:10:5	reference	Second Temple
 83:47	The Antiquities of the Jews 18:11:3	reference	Second Temple
@@ -1999,7 +1999,7 @@
 85:130	The Antiquities of the Jews 12:3:2	reference	Second Temple
 85:132	The Antiquities of the Jews 12:3:3	reference	Second Temple
 85:133	The Antiquities of the Jews 12:3:3	reference	Second Temple
-86:4	Avodah Zarah 59a	reference	Andere
+86:4	Avodah Zarah 59a:5	reference	Andere
 86:4	Shabbat 121a	reference	Andere
 86:4	The Antiquities of the Jews 12:9:1	reference	Second Temple
 86:5	The Antiquities of the Jews 12:3:4	reference	Second Temple
@@ -2024,7 +2024,7 @@
 89:45	The Antiquities of the Jews 12:8:6	reference	Second Temple
 89:50	The Antiquities of the Jews 12:9:7	reference	Second Temple
 89:51	The Antiquities of the Jews 12:11:2	reference	Second Temple
-89:51	Yevamot 90b	reference	Andere
+89:51	Yevamot 90b:10	reference	Andere
 89:56	The Antiquities of the Jews 12:10:5	reference	Second Temple
 90:24	The Antiquities of the Jews 10:9:7	reference	Second Temple
 97:7	The Antiquities of the Jews 2:27	reference	Second Temple
@@ -2250,16 +2250,16 @@
 113:19	Yoma 23a	reference	Andere
 113:19	Gittin 36b	reference	Andere
 113:20	The Antiquities of the Jews 8:2:5	reference	Second Temple
-113:26	Shabbat 116b	reference	Andere
+113:26	Shabbat 116b:2	reference	Andere
 113:30	Sanhedrin 98a	reference	Talmud
 113:30	Sukkah 52a	reference	Andere
-113:37	Sanhedrin 67a	reference	Talmud
+113:37	Sanhedrin 67a:14	reference	Talmud
 113:37	Shabbat 104b	reference	Andere
-113:37	Sanhedrin 43a	reference	Talmud
+113:37	Sanhedrin 43a:20	reference	Talmud
 113:37	Taanit 20a	reference	Talmud
 113:38	Sanhedrin 43a	reference	Talmud
 113:38	The Antiquities of the Jews 18:3:3	reference	Second Temple
-113:40	Megillah 24b	reference	Talmud
+113:40	Megillah 24b:15	reference	Talmud
 113:42	The Antiquities of the Jews 18:4:2	reference	Second Temple
 114:4	The Antiquities of the Jews 19:5:1	reference	Second Temple
 114:5	The Antiquities of the Jews 18:6:1	reference	Second Temple
@@ -2440,18 +2440,18 @@
 140:2	Kiddushin 66a	reference	Andere
 140:6	The Antiquities of the Jews 13:10:5	reference	Second Temple
 140:6	The Antiquities of the Jews 13:10:6	reference	Second Temple
-140:7	Sotah 48a	reference	Andere
+140:7	Sotah 48a:6	reference	Andere
 141:2	Bava Kamma 53b	reference	Andere
 141:5	Yevamot 106b	reference	Andere
-142:2	Menachot 65a	reference	Andere
-142:3	Menachot 65a	reference	Andere
+142:2	Menachot 65a:11	reference	Andere
+142:3	Menachot 65a:9	reference	Andere
 142:5	Yoma 43b	reference	Andere
-142:6	Yoma 19b	reference	Andere
-142:10	Sanhedrin 88b	reference	Talmud
+142:6	Yoma 19b:3	reference	Andere
+142:10	Sanhedrin 88b:14	reference	Talmud
 142:12	The Antiquities of the Jews 18:1:3	reference	Second Temple
 142:12	The Antiquities of the Jews 17:6:2	reference	Second Temple
 142:13	The Antiquities of the Jews 18:1:4	reference	Second Temple
-142:13	Yoma 19b	reference	Andere
+142:13	Yoma 19b:4	reference	Andere
 143:2	The Antiquities of the Jews 18:1:5	reference	Second Temple
 143:4	Nazir 4a	reference	Andere
 143:6	Sotah 26a	reference	Andere
@@ -2461,35 +2461,35 @@
 143:9	The Antiquities of the Jews 18:1:5	reference	Second Temple
 143:10	The Antiquities of the Jews 18:1:5	reference	Second Temple
 144:2	The Antiquities of the Jews 13:16:2	reference	Second Temple
-144:2	Shabbat 16b	reference	Andere
+144:2	Shabbat 16b:2	reference	Andere
 144:3	The Antiquities of the Jews 13:13:5	reference	Second Temple
 144:3	Sukkah 48b	reference	Andere
 144:3	The Antiquities of the Jews 13:14:2	reference	Second Temple
-145:2	Shabbat 14b	reference	Andere
+145:2	Shabbat 14b:5	reference	Andere
 145:2	Shabbat 17b	reference	Andere
 145:4	Taanit 26b	reference	Talmud
 145:4	Taanit 28a	reference	Talmud
-146:2	Menachot 64b	reference	Andere
+146:2	Menachot 64b:5	reference	Andere
 146:2	Bava Kamma 82b	reference	Andere
 146:2	The Antiquities of the Jews 14:2:2	reference	Second Temple
 147:2	Yoma 71b	reference	Andere
 147:3	The Antiquities of the Jews 14:9:4	reference	Second Temple
 147:3	Sanhedrin 19a	reference	Talmud
-148:2	Yevamot 37a	reference	Andere
+148:2	Yevamot 37a:15	reference	Andere
 148:2	Yevamot 85a	reference	Andere
-148:5	Zevachim 49b	reference	Andere
+148:5	Zevachim 49b:14	reference	Andere
 148:5	Menachot 82a	reference	Andere
 149:2	The Antiquities of the Jews 20:6:1	reference	Second Temple
 150:2	Shabbat 15a	reference	Andere
-150:2	Avodah Zarah 8b	reference	Andere
-150:3	Shabbat 14b	reference	Andere
-150:4	Gittin 8a	reference	Andere
+150:2	Avodah Zarah 8b:10-11	reference	Andere
+150:3	Shabbat 14b:5	reference	Andere
+150:4	Gittin 8a:10	reference	Andere
 150:12	Sukkah 55a	reference	Andere
 151:2	The Antiquities of the Jews 17:6:4	reference	Second Temple
 152:20	The Antiquities of the Jews 18:2:2	reference	Second Temple
 153:2	Menachot 109b	reference	Andere
-153:24	Yoma 39b	reference	Andere
-153:24	Menachot 109b	reference	Andere
+153:24	Yoma 39b:4	reference	Andere
+153:24	Menachot 109b:12-13	reference	Andere
 157:22	The Antiquities of the Jews 18:8:9	reference	Second Temple
 158:5	The Antiquities of the Jews 19:7:2	reference	Second Temple
 158:19	The Antiquities of the Jews 20:4:3	reference	Second Temple
@@ -2499,8 +2499,8 @@
 162:4	The Antiquities of the Jews 15:10:4	reference	Second Temple
 162:6	The Antiquities of the Jews 18:1:1	reference	Second Temple
 162:6	Yevamot 15b	reference	Andere
-162:7	Shabbat 12a	reference	Andere
-162:7	Shabbat 19a	reference	Andere
+162:7	Shabbat 12a:11	reference	Andere
+162:7	Shabbat 19a:9	reference	Andere
 162:8	The Antiquities of the Jews 14:4:2	reference	Second Temple
 164:2	Shabbat 13b	reference	Andere
 164:4	Avodah Zarah 35b	reference	Andere
@@ -2508,11 +2508,11 @@
 164:4	Avodah Zarah 36b	reference	Andere
 164:4	The Antiquities of the Jews 12:3:1	reference	Second Temple
 164:14	Bava Batra 14b	reference	Andere
-164:15	Shabbat 13b	reference	Andere
-164:15	Gittin 45b	reference	Andere
-167:3	Gittin 56a	reference	Andere
-167:6	Shabbat 143a	reference	Andere
-168:27	Sukkah 37a	reference	Andere
+164:15	Shabbat 13b:8	reference	Andere
+164:15	Gittin 45b:3	reference	Andere
+167:3	Gittin 56a:5	reference	Andere
+167:6	Shabbat 143a:14	reference	Andere
+168:27	Sukkah 37a:5	reference	Andere
 168:68	Sotah 24b	reference	Andere
 171:8	Pesachim 26a	reference	Andere
 171:17	Bava Kamma 79b	reference	Andere
@@ -2525,7 +2525,7 @@
 172:5	Bava Metzia 74b	reference	Talmud
 172:5	Bava Kamma 74b	reference	Andere
 172:5	Eruvin 43b	reference	Andere
-172:6	Eruvin 6b	reference	Andere
+172:6	Eruvin 6b:12	reference	Andere
 172:7	Moed Katan 15b	reference	Andere
 172:7	Bava Metzia 59b	reference	Talmud
 172:13	Chagigah 3b	reference	Andere
@@ -2606,9 +2606,9 @@
 180:17	Yoma 86a	reference	Andere
 181:5	Shabbat 13b	reference	Andere
 181:6	Moed Katan 25b	reference	Andere
-181:6	Bava Metzia 84a	reference	Talmud
+181:6	Bava Metzia 84a:2	reference	Talmud
 181:6	Meilah 17a	reference	Andere
-181:6	Niddah 58a	reference	Andere
+181:6	Niddah 58a:16	reference	Andere
 182:3	Bava Metzia 84b	reference	Talmud
 182:4	Shabbat 113b	reference	Andere
 182:4	Eruvin 53b	reference	Andere
@@ -2649,12 +2649,12 @@
 184:7	Shabbat 119b	reference	Andere
 184:7	Bava Metzia 84a	reference	Talmud
 184:7	Yevamot 57a	reference	Andere
-184:7	Gittin 47a	reference	Andere
+184:7	Gittin 47a:4	reference	Andere
 184:7	Yoma 9b	reference	Andere
 184:9	Pesachim 62b	reference	Andere
 184:9	Makkot 23b	reference	Andere
 184:11	Shabbat 104b	reference	Andere
-185:4	Kiddushin 72a	reference	Andere
+185:4	Kiddushin 72a:2	reference	Andere
 185:4	Bava Batra 24a	reference	Andere
 185:4	Shabbat 60b	reference	Andere
 185:4	Eruvin 45a	reference	Andere
@@ -2858,42 +2858,42 @@
 193:12	Bava Metzia 86a	reference	Talmud
 193:14	Shabbat 66a	reference	Andere
 195:2	Sukkah 46a	reference	Andere
-195:3	Kiddushin 49a	reference	Andere
-195:3	Nedarim 35b	reference	Andere
-195:3	Sukkah 28a	reference	Andere
-196:2	Gittin 55b	reference	Andere
-196:2	Gittin 44a	reference	Andere
-197:2	Eruvin 13b	reference	Andere
-197:2	Eruvin 6b	reference	Andere
-198:2	Sukkah 28a	reference	Andere
-198:2	Yoma 66b	reference	Andere
-198:2	Chullin 129b	reference	Talmud
+195:3	Kiddushin 49a:14	reference	Andere
+195:3	Nedarim 35b:1	reference	Andere
+195:3	Sukkah 28a:6	reference	Andere
+196:2	Gittin 55b:9	reference	Andere
+196:2	Gittin 44a:2	reference	Andere
+197:2	Eruvin 13b:10	reference	Andere
+197:2	Eruvin 6b:12-13	reference	Andere
+198:2	Sukkah 28a:2-3	reference	Andere
+198:2	Yoma 66b:11	reference	Andere
+198:2	Chullin 129b:13	reference	Talmud
 199:2	Bava Metzia 59a	reference	Talmud
 199:2	Bava Batra 60b	reference	Andere
-199:2	Shabbat 153b	reference	Andere
+199:2	Shabbat 153b:5	reference	Andere
 200:2	Shevuot 26a	reference	Andere
 200:2	Yevamot 58b	reference	Andere
 200:2	Nazir 57a	reference	Andere
 204:2	Chullin 13b	reference	Talmud
-205:2	Gittin 56b	reference	Andere
-205:2	Avodah Zarah 11a	reference	Andere
-207:23	Yevamot 59b	reference	Andere
-207:23	Niddah 9b	reference	Andere
+205:2	Gittin 56b:18	reference	Andere
+205:2	Avodah Zarah 11a:2	reference	Andere
+207:23	Yevamot 59b:7	reference	Andere
+207:23	Niddah 9b:8	reference	Andere
 209:3	Gittin 57b	reference	Andere
-210:3	Kiddushin 40b	reference	Andere
+210:3	Kiddushin 40b:8	reference	Andere
 212:3	Shabbat 116a	reference	Andere
-212:4	Chagigah 15b	reference	Andere
-213:6	Kiddushin 68b	reference	Andere
+212:4	Chagigah 15b:15	reference	Andere
+213:6	Kiddushin 68b:7	reference	Andere
 215:4	Shabbat 122a	reference	Andere
-222:2	Chullin 101b	reference	Talmud
-226:2	Shabbat 20a	reference	Andere
-230:2	Niddah 67b	reference	Andere
+222:2	Chullin 101b:6	reference	Talmud
+226:2	Shabbat 20a:7	reference	Andere
+230:2	Niddah 67b:18	reference	Andere
 235:12	Yevamot 48a	reference	Andere
 238:18	Menachot 82b	reference	Andere
 247:7	Sanhedrin 43b	reference	Talmud
-254:2	Yevamot 115b	reference	Andere
-264:5	Kiddushin 66a	reference	Andere
-265:37	Chagigah 10b	reference	Andere
+254:2	Yevamot 115b:8	reference	Andere
+264:5	Kiddushin 66a:12	reference	Andere
+265:37	Chagigah 10b:10	reference	Andere
 265:37	Niddah 23a	reference	Andere
 265:37	Bava Kamma 2b	reference	Andere
 265:37	Chullin 17b	reference	Talmud
@@ -2902,8 +2902,8 @@
 305:8	Yoma 48a	reference	Andere
 305:8	Keritot 14b	reference	Andere
 311:28	Avodah Zarah 9b	reference	Andere
-321:27	Chagigah 12a	reference	Andere
-330:22	Bava Metzia 71a	reference	Talmud
+321:27	Chagigah 12a:13	reference	Andere
+330:22	Bava Metzia 71a:5	reference	Talmud
 330:22	Yoma 75a	reference	Andere
 370:22	Gittin 80a	reference	Andere
 25:20	Deuteronomy 9:4-5	reference	Tanakh
@@ -3508,7 +3508,7 @@
 314:49	Pirkei Avot 3:11	reference	Mishnah
 338:34	Pirkei Avot 4:5	reference	Mishnah
 402:15	Mishnah Nazir 5:5	reference	Mishnah
-232:8	Bamidbar Rabbah 18	reference	Midrash
+232:8	Bamidbar Rabbah 18:21	reference	Midrash
 107:25	Tosefta Sanhedrin 7:1	reference	Tosefta
 107:28	Tosefta Sanhedrin 4:6	reference	Tosefta
 171:17	Yalkut Shimoni on Torah 318	reference	Andere

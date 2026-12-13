@@ -1,7 +1,7 @@
 13b	Legends of the Jews 1:1:5	reference	Midrash
 12a	Legends of the Jews 1:1:7	reference	Midrash
 12a	Legends of the Jews 1:1:13	reference	Midrash
-12a	Legends of the Jews 1:1:14	reference	Midrash
+12a:19	Legends of the Jews 1:1:14	reference	Midrash
 12b	Legends of the Jews 1:1:16	reference	Midrash
 12a	Legends of the Jews 1:1:24	reference	Midrash
 13b	Legends of the Jews 1:1:30	reference	Midrash
@@ -63,7 +63,7 @@
 6a	Rosh Hashanah 6b:16	reference	Talmud
 27a	Rosh Hashanah 17a:8	reference	Talmud
 16b	Rosh Hashanah 33a:5	reference	Talmud
-14a	Sanhedrin 38b:17	reference	Talmud
+14a:5	Sanhedrin 38b:17	reference	Talmud
 26a	Sanhedrin 85a:16	reference	Talmud
 5a	Taanit 29a:1	reference	Talmud
 6a	David Zvi Hoffmann on Leviticus 1:10:3	reference	Commentary
@@ -83,9 +83,9 @@
 26b	David Zvi Hoffmann on Leviticus 24:2:5	reference	Commentary
 26b	Talmudische Archäologie 4:2	reference	Eigene Texte
 12a	Talmudische Archäologie 8:1	reference	Eigene Texte
-13b	Talmudische Archäologie 11:5	reference	Eigene Texte
+13b:2	Talmudische Archäologie 11:5	reference	Eigene Texte
 16a	Talmudische Archäologie 12:2	reference	Eigene Texte
-16a	Talmudische Archäologie 18:3	reference	Eigene Texte
+16a:16	Talmudische Archäologie 18:3	reference	Eigene Texte
 15a	Talmudische Archäologie 25:12	reference	Eigene Texte
 15b	Talmudische Archäologie 26:1	reference	Eigene Texte
 5b	Talmudische Archäologie 28:3	reference	Eigene Texte
@@ -95,17 +95,17 @@
 15b	Talmudische Archäologie 42:2	reference	Eigene Texte
 4b	Talmudische Archäologie 51:6	reference	Eigene Texte
 4b	Talmudische Archäologie 58:2	reference	Eigene Texte
-20a	Talmudische Archäologie 59:1	reference	Eigene Texte
+20a:7	Talmudische Archäologie 59:1	reference	Eigene Texte
 5a	Talmudische Archäologie 59:1	reference	Eigene Texte
 5a	Talmudische Archäologie 59:4	reference	Eigene Texte
 5a	Talmudische Archäologie 62:1	reference	Eigene Texte
-5a	Talmudische Archäologie 62:4	reference	Eigene Texte
+5a:13	Talmudische Archäologie 62:4	reference	Eigene Texte
 15b	Talmudische Archäologie 65:3	reference	Eigene Texte
 10a	Talmudische Archäologie 68:2	reference	Eigene Texte
-9b	Talmudische Archäologie 75:13	reference	Eigene Texte
+9b:12	Talmudische Archäologie 75:13	reference	Eigene Texte
 25a	Talmudische Archäologie 76:5	reference	Eigene Texte
 16b	Talmudische Archäologie 76:8	reference	Eigene Texte
-15b	Talmudische Archäologie 77:7	reference	Eigene Texte
+15b:15	Talmudische Archäologie 77:7	reference	Eigene Texte
 12a	Talmudische Archäologie 77:13	reference	Eigene Texte
 20a	Talmudische Archäologie 77:13	reference	Eigene Texte
 4a	Talmudische Archäologie 77:23	reference	Eigene Texte
@@ -115,10 +115,10 @@
 4a	Talmudische Archäologie 84:14	reference	Eigene Texte
 13b	Talmudische Archäologie 85:2	reference	Eigene Texte
 15a	Talmudische Archäologie 86:2	reference	Eigene Texte
-4b	Talmudische Archäologie 86:14	reference	Eigene Texte
+4b:11-12	Talmudische Archäologie 86:14	reference	Eigene Texte
 3a	Talmudische Archäologie 87:4	reference	Eigene Texte
 9b	Talmudische Archäologie 87:6	reference	Eigene Texte
-20a	Talmudische Archäologie 94:11	reference	Eigene Texte
+20a:6	Talmudische Archäologie 94:11	reference	Eigene Texte
 23a	Talmudische Archäologie 103:3	reference	Eigene Texte
 14b	Talmudische Archäologie 121:4	reference	Eigene Texte
 16b	Talmudische Archäologie 123:7	reference	Eigene Texte
@@ -127,7 +127,7 @@
 9b	Talmudische Archäologie 146:2	reference	Eigene Texte
 12b	Talmudische Archäologie 159:10	reference	Eigene Texte
 14b	Talmudische Archäologie 160:1	reference	Eigene Texte
-15a	Talmudische Archäologie 170:3	reference	Eigene Texte
+15a:7	Talmudische Archäologie 170:3	reference	Eigene Texte
 25b	Talmudische Archäologie 177:3	reference	Eigene Texte
 25a	Talmudische Archäologie 177:3	reference	Eigene Texte
 25a	Talmudische Archäologie 178:3	reference	Eigene Texte
@@ -136,8 +136,8 @@
 4a	Talmudische Archäologie 190:4	reference	Eigene Texte
 4a	Talmudische Archäologie 192:5	reference	Eigene Texte
 23a	Talmudische Archäologie 199:3	reference	Eigene Texte
-22b	Talmudische Archäologie 199:4	reference	Eigene Texte
-13b	Talmudische Archäologie 206:2	reference	Eigene Texte
+22b:16	Talmudische Archäologie 199:4	reference	Eigene Texte
+13b:2	Talmudische Archäologie 206:2	reference	Eigene Texte
 3b	Talmudische Archäologie 208:1	reference	Eigene Texte
 3a	Talmudische Archäologie 209:10	reference	Eigene Texte
 5a	Talmudische Archäologie 209:12	reference	Eigene Texte
@@ -152,16 +152,16 @@
 5b	Talmudische Archäologie 236:2	reference	Eigene Texte
 14b	Talmudische Archäologie 236:4	reference	Eigene Texte
 22b	Talmudische Archäologie 236:6	reference	Eigene Texte
-15b	Talmudische Archäologie 236:7	reference	Eigene Texte
+15b:10	Talmudische Archäologie 236:7	reference	Eigene Texte
 15a	Talmudische Archäologie 236:8	reference	Eigene Texte
 14a	Talmudische Archäologie 243:10	reference	Eigene Texte
 15b	Talmudische Archäologie 247:12	reference	Eigene Texte
-4b	Talmudische Archäologie 293:1	reference	Eigene Texte
-15b	Talmudische Archäologie 295:3	reference	Eigene Texte
-9b	Talmudische Archäologie 295:3	reference	Eigene Texte
+4b:11	Talmudische Archäologie 293:1	reference	Eigene Texte
+15b:6	Talmudische Archäologie 295:3	reference	Eigene Texte
+9b:10	Talmudische Archäologie 295:3	reference	Eigene Texte
 15a	Talmudische Archäologie 296:4	reference	Eigene Texte
-11b	Talmudische Archäologie 299:3	reference	Eigene Texte
-15b	Talmudische Archäologie 299:6	reference	Eigene Texte
+11b:17	Talmudische Archäologie 299:3	reference	Eigene Texte
+15b:2	Talmudische Archäologie 299:6	reference	Eigene Texte
 15a	Talmudische Archäologie 299:8	reference	Eigene Texte
 11b	Guide for the Perplexed, Prefatory Remarks 8	reference	Jewish Thought
 13a	Guide for the Perplexed, Prefatory Remarks 8	reference	Jewish Thought
@@ -171,17 +171,17 @@
 7a	Rashi on Exodus 34:20:5	reference	Tanakh
 9a	Rashi on Leviticus 23:39:4	reference	Tanakh
 18a	Rashi on Numbers 29:35:1	reference	Tanakh
-26a	Breuer on Judges 20:11	reference	Commentary
+26a:10	Breuer on Judges 20:11	reference	Commentary
 6b	Hirsch on Amos 5:25	reference	Commentary
 10a	Breuer on Lamentations 3:6	reference	Commentary
-9a	Breuer on Ecclesiastes 1:15	reference	Commentary
-3b	Breuer on Ecclesiastes 12:11	reference	Commentary
+9a:5	Breuer on Ecclesiastes 1:15	reference	Commentary
+3b:2	Breuer on Ecclesiastes 12:11	reference	Commentary
 5a	Breuer on Ecclesiastes 12:14	reference	Commentary
 12a	Avot DeRabbi Natan 1:8	reference	Talmud
 9a	Avot DeRabbi Natan 12:13	reference	Talmud
 13a	Müller on Tractate Soferim 5:15	reference	Commentary
 17a	Müller on Tractate Soferim 18:2	reference	Commentary
-3a	Müller on Tractate Soferim 18:6	reference	Commentary
+3a:17	Müller on Tractate Soferim 18:6	reference	Commentary
 18a	Müller on Tractate Soferim 19:3	reference	Commentary
 27b	Bava Metzia 44b:9	reference	Talmud
 13a	Talmudische Archäologie 28:3	reference	Eigene Texte
@@ -199,9 +199,9 @@
 10a	Graetz, Geschichte der Juden 190:18	reference	Eigene Texte
 5b	Graetz, Geschichte der Juden 190:19	reference	Eigene Texte
 13a	Graetz, Geschichte der Juden 192:24	reference	Eigene Texte
-15b	Graetz, Geschichte der Juden 212:4	reference	Eigene Texte
-10b	Graetz, Geschichte der Juden 265:37	reference	Eigene Texte
-12a	Graetz, Geschichte der Juden 321:27	reference	Eigene Texte
+15b:15	Graetz, Geschichte der Juden 212:4	reference	Eigene Texte
+10b:10	Graetz, Geschichte der Juden 265:37	reference	Eigene Texte
+12a:13	Graetz, Geschichte der Juden 321:27	reference	Eigene Texte
 12b	Mekhilta DeRabbi Yishmael, Tractate Vayassa 5:13	reference	Midrash
 12b	Flora der Juden 5:737	reference	Eigene Texte
 15a	Flora der Juden 33:435	reference	Eigene Texte
@@ -211,9 +211,9 @@
 5b	Flora der Juden 48:849	reference	Eigene Texte
 15b	Flora der Juden 51:53	reference	Eigene Texte
 25b	Flora der Juden 67:18	reference	Eigene Texte
-15b	Flora der Juden 71:355	reference	Eigene Texte
+15b:10	Flora der Juden 71:355	reference	Eigene Texte
 12b	Flora der Juden 73:591	reference	Eigene Texte
-15b	Flora der Juden 87:143	reference	Eigene Texte
+15b:11	Flora der Juden 87:143	reference	Eigene Texte
 14b	Flora der Juden 87:143	reference	Eigene Texte
 13b	Flora der Juden 87:148	reference	Eigene Texte
 27a	Flora der Juden 87:156	reference	Eigene Texte
@@ -227,105 +227,105 @@
 13b	Philippson on Isaiah 6:1	reference	Commentary
 12b	Dawidowicz on Job 26:7	reference	Commentary
 9b	Agada der Tannaiten 3:7	reference	Eigene Texte
-12a	Agada der Tannaiten 4:5	reference	Eigene Texte
+12a:17	Agada der Tannaiten 4:5	reference	Eigene Texte
 14b	Agada der Tannaiten 4:6	reference	Eigene Texte
 13a	Agada der Tannaiten 4:9	reference	Eigene Texte
 14b	Agada der Tannaiten 5:10	reference	Eigene Texte
-13a	Agada der Tannaiten 5:10	reference	Eigene Texte
-12a	Agada der Tannaiten 11:2	reference	Eigene Texte
-13a	Agada der Tannaiten 15:2	reference	Eigene Texte
+13a:2	Agada der Tannaiten 5:10	reference	Eigene Texte
+12a:20	Agada der Tannaiten 11:2	reference	Eigene Texte
+13a:13	Agada der Tannaiten 15:2	reference	Eigene Texte
 14b	Agada der Tannaiten 15:2	reference	Eigene Texte
-12a	Agada der Tannaiten 16:5	reference	Eigene Texte
+12a:7	Agada der Tannaiten 16:5	reference	Eigene Texte
 3b	Agada der Tannaiten 17:5	reference	Eigene Texte
-10a	Agada der Tannaiten 17:23	reference	Eigene Texte
+10a:6	Agada der Tannaiten 17:23	reference	Eigene Texte
 77b	Agada der Tannaiten 18:2	reference	Eigene Texte
 12a	Agada der Tannaiten 18:24	reference	Eigene Texte
-5b	Agada der Tannaiten 19:2	reference	Eigene Texte
-22b	Agada der Tannaiten 19:5	reference	Eigene Texte
+5b:5	Agada der Tannaiten 19:2	reference	Eigene Texte
+22b:6	Agada der Tannaiten 19:5	reference	Eigene Texte
 22b	Agada der Tannaiten 19:7	reference	Eigene Texte
-5b	Agada der Tannaiten 19:13	reference	Eigene Texte
+5b:3	Agada der Tannaiten 19:13	reference	Eigene Texte
 13b	Agada der Tannaiten 19:15	reference	Eigene Texte
 12b	Agada der Tannaiten 19:21	reference	Eigene Texte
 14b	Agada der Tannaiten 20:18	reference	Eigene Texte
-3a	Agada der Tannaiten 21:2	reference	Eigene Texte
-14a	Agada der Tannaiten 21:3	reference	Eigene Texte
+3a:16	Agada der Tannaiten 21:2	reference	Eigene Texte
+14a:6	Agada der Tannaiten 21:3	reference	Eigene Texte
 4b	Agada der Tannaiten 21:4	reference	Eigene Texte
 3b	Agada der Tannaiten 21:6	reference	Eigene Texte
 77b	Agada der Tannaiten 23:2	reference	Eigene Texte
-15b	Agada der Tannaiten 23:2	reference	Eigene Texte
-9b	Agada der Tannaiten 23:21	reference	Eigene Texte
-15a	Agada der Tannaiten 23:35	reference	Eigene Texte
+15b:16	Agada der Tannaiten 23:2	reference	Eigene Texte
+9b:12	Agada der Tannaiten 23:21	reference	Eigene Texte
+15a:11	Agada der Tannaiten 23:35	reference	Eigene Texte
 6b	Agada der Tannaiten 23:45	reference	Eigene Texte
 15a	Agada der Tannaiten 23:45	reference	Eigene Texte
-15b	Agada der Tannaiten 23:67	reference	Eigene Texte
+15b:16	Agada der Tannaiten 23:67	reference	Eigene Texte
 15a	Agada der Tannaiten 23:70	reference	Eigene Texte
-14a	Agada der Tannaiten 26:3	reference	Eigene Texte
+14a:5	Agada der Tannaiten 26:3	reference	Eigene Texte
 14b	Agada der Tannaiten 39:8	reference	Eigene Texte
 15a	Agada der Tannaiten 40:2	reference	Eigene Texte
 77b	Agada der Tannaiten 40:2	reference	Eigene Texte
 14b	Agada der Tannaiten 40:2	reference	Eigene Texte
 13a	Agada der Tannaiten 40:2	reference	Eigene Texte
 15a	Agada der Tannaiten 41:3	reference	Eigene Texte
-3a	Agada der Tannaiten 52:14	reference	Eigene Texte
-14a	Agada der Tannaiten 52:15	reference	Eigene Texte
-14a	Agada der Tannaiten 53:27	reference	Eigene Texte
+3a:16	Agada der Tannaiten 52:14	reference	Eigene Texte
+14a:10	Agada der Tannaiten 52:15	reference	Eigene Texte
+14a:9	Agada der Tannaiten 53:27	reference	Eigene Texte
 15b	Agada der Tannaiten 58:2	reference	Eigene Texte
-10a	Agada der Tannaiten 58:9	reference	Eigene Texte
+10a:11	Agada der Tannaiten 58:9	reference	Eigene Texte
 15b	Agada der Tannaiten 58:14	reference	Eigene Texte
 15b	Agada der Tannaiten 58:20	reference	Eigene Texte
-12b	Agada der Tannaiten 58:41	reference	Eigene Texte
-9b	Agada der Tannaiten 59:17	reference	Eigene Texte
-12b	Agada der Tannaiten 60:48	reference	Eigene Texte
-12b	Agada der Tannaiten 63:8	reference	Eigene Texte
+12b:5	Agada der Tannaiten 58:41	reference	Eigene Texte
+9b:15	Agada der Tannaiten 59:17	reference	Eigene Texte
+12b:2	Agada der Tannaiten 60:48	reference	Eigene Texte
+12b:3	Agada der Tannaiten 63:8	reference	Eigene Texte
 9b	Agada der Tannaiten 67:8	reference	Eigene Texte
-5b	Agada der Tannaiten 67:8	reference	Eigene Texte
+5b:1	Agada der Tannaiten 67:8	reference	Eigene Texte
 12b	Agada der Tannaiten 68:5	reference	Eigene Texte
 13b	Agada der Tannaiten 82:2	reference	Eigene Texte
 15b	Agada der Tannaiten 87:2	reference	Eigene Texte
-12a	Agada der Tannaiten 87:2	reference	Eigene Texte
-10a	Agada der Tannaiten 89:2	reference	Eigene Texte
-13a	Agada der Tannaiten 89:2	reference	Eigene Texte
+12a:12	Agada der Tannaiten 87:2	reference	Eigene Texte
+10a:8	Agada der Tannaiten 89:2	reference	Eigene Texte
+13a:10	Agada der Tannaiten 89:2	reference	Eigene Texte
 15b	Agada der Tannaiten 99:10	reference	Eigene Texte
 4b	Agada der Tannaiten 99:10	reference	Eigene Texte
 13a	Agada der Tannaiten 99:24	reference	Eigene Texte
 9b	Agada der Tannaiten 102:2	reference	Eigene Texte
-9b	Agada der Tannaiten 103:2	reference	Eigene Texte
+9b:16	Agada der Tannaiten 103:2	reference	Eigene Texte
 5b	Agada der Tannaiten 126:2	reference	Eigene Texte
-14a	Agada der Tannaiten 128:2	reference	Eigene Texte
-5a	Agada der palästinensischen Amoräer 3:5	reference	Eigene Texte
+14a:9	Agada der Tannaiten 128:2	reference	Eigene Texte
+5a:12	Agada der palästinensischen Amoräer 3:5	reference	Eigene Texte
 8a	Agada der palästinensischen Amoräer 4:2	reference	Eigene Texte
-14a	Agada der palästinensischen Amoräer 5:28	reference	Eigene Texte
+14a:3	Agada der palästinensischen Amoräer 5:28	reference	Eigene Texte
 5b	Agada der palästinensischen Amoräer 6:4	reference	Eigene Texte
 76b	Agada der palästinensischen Amoräer 9:36	reference	Eigene Texte
-26a	Agada der palästinensischen Amoräer 9:37	reference	Eigene Texte
+26a:10	Agada der palästinensischen Amoräer 9:37	reference	Eigene Texte
 12a	Agada der palästinensischen Amoräer 9:40	reference	Eigene Texte
 5a	Agada der palästinensischen Amoräer 10:2	reference	Eigene Texte
 13b	Agada der palästinensischen Amoräer 11:10	reference	Eigene Texte
 16a	Agada der palästinensischen Amoräer 11:10	reference	Eigene Texte
-5b	Agada der palästinensischen Amoräer 11:12	reference	Eigene Texte
+5b:21-22	Agada der palästinensischen Amoräer 11:12	reference	Eigene Texte
 15b	Agada der palästinensischen Amoräer 11:20	reference	Eigene Texte
-27a	Agada der palästinensischen Amoräer 11:22	reference	Eigene Texte
+27a:2	Agada der palästinensischen Amoräer 11:22	reference	Eigene Texte
 5a	Agada der palästinensischen Amoräer 11:26	reference	Eigene Texte
 15b	Agada der palästinensischen Amoräer 11:35	reference	Eigene Texte
 10a	Agada der palästinensischen Amoräer 11:40	reference	Eigene Texte
-16b	Agada der palästinensischen Amoräer 11:47	reference	Eigene Texte
-5b	Agada der palästinensischen Amoräer 11:95	reference	Eigene Texte
-5b	Agada der palästinensischen Amoräer 11:97	reference	Eigene Texte
-5b	Agada der palästinensischen Amoräer 11:114	reference	Eigene Texte
+16b:11	Agada der palästinensischen Amoräer 11:47	reference	Eigene Texte
+5b:21-22	Agada der palästinensischen Amoräer 11:95	reference	Eigene Texte
+5b:21	Agada der palästinensischen Amoräer 11:97	reference	Eigene Texte
+5b:21-22	Agada der palästinensischen Amoräer 11:114	reference	Eigene Texte
 16a	Agada der palästinensischen Amoräer 11:115	reference	Eigene Texte
 5a	Agada der palästinensischen Amoräer 11:116	reference	Eigene Texte
-16a	Agada der palästinensischen Amoräer 12:9	reference	Eigene Texte
+16a:14-15	Agada der palästinensischen Amoräer 12:9	reference	Eigene Texte
 12b	Agada der palästinensischen Amoräer 12:23	reference	Eigene Texte
-27a	Agada der palästinensischen Amoräer 12:32	reference	Eigene Texte
+27a:2	Agada der palästinensischen Amoräer 12:32	reference	Eigene Texte
 5a	Agada der palästinensischen Amoräer 12:35	reference	Eigene Texte
 10a	Agada der palästinensischen Amoräer 12:37	reference	Eigene Texte
 26b	Agada der palästinensischen Amoräer 12:47	reference	Eigene Texte
-13b	Agada der palästinensischen Amoräer 12:55	reference	Eigene Texte
+13b:5	Agada der palästinensischen Amoräer 12:55	reference	Eigene Texte
 13b	Agada der palästinensischen Amoräer 12:59	reference	Eigene Texte
-12a	Agada der palästinensischen Amoräer 12:70	reference	Eigene Texte
-27a	Agada der palästinensischen Amoräer 12:74	reference	Eigene Texte
-13b	Agada der palästinensischen Amoräer 13:21	reference	Eigene Texte
-12a	Agada der palästinensischen Amoräer 13:24	reference	Eigene Texte
+12a:15	Agada der palästinensischen Amoräer 12:70	reference	Eigene Texte
+27a:2	Agada der palästinensischen Amoräer 12:74	reference	Eigene Texte
+13b:2	Agada der palästinensischen Amoräer 13:21	reference	Eigene Texte
+12a:19	Agada der palästinensischen Amoräer 13:24	reference	Eigene Texte
 5b	Agada der palästinensischen Amoräer 15:31	reference	Eigene Texte
 9b	Agada der palästinensischen Amoräer 15:43	reference	Eigene Texte
 14a	Agada der palästinensischen Amoräer 15:56	reference	Eigene Texte
@@ -333,29 +333,29 @@
 13a	Agada der palästinensischen Amoräer 24:9	reference	Eigene Texte
 16a	Agada der palästinensischen Amoräer 24:20	reference	Eigene Texte
 16a	Agada der palästinensischen Amoräer 24:28	reference	Eigene Texte
-13b	Agada der palästinensischen Amoräer 24:28	reference	Eigene Texte
-5b	Agada der palästinensischen Amoräer 24:31	reference	Eigene Texte
+13b:4	Agada der palästinensischen Amoräer 24:28	reference	Eigene Texte
+5b:13	Agada der palästinensischen Amoräer 24:31	reference	Eigene Texte
 12a	Agada der palästinensischen Amoräer 24:44	reference	Eigene Texte
 12a	Agada der palästinensischen Amoräer 24:75	reference	Eigene Texte
-14a	Agada der palästinensischen Amoräer 25:3	reference	Eigene Texte
-13b	Agada der palästinensischen Amoräer 25:32	reference	Eigene Texte
-14a	Agada der palästinensischen Amoräer 25:33	reference	Eigene Texte
+14a:11	Agada der palästinensischen Amoräer 25:3	reference	Eigene Texte
+13b:7	Agada der palästinensischen Amoräer 25:32	reference	Eigene Texte
+14a:11	Agada der palästinensischen Amoräer 25:33	reference	Eigene Texte
 15b	Agada der palästinensischen Amoräer 25:36	reference	Eigene Texte
 12b	Agada der palästinensischen Amoräer 25:42	reference	Eigene Texte
-13a	Agada der palästinensischen Amoräer 25:42	reference	Eigene Texte
+13a:9	Agada der palästinensischen Amoräer 25:42	reference	Eigene Texte
 16a	Agada der palästinensischen Amoräer 25:42	reference	Eigene Texte
-26a	Agada der palästinensischen Amoräer 26:3	reference	Eigene Texte
-13a	Agada der palästinensischen Amoräer 26:27	reference	Eigene Texte
-16a	Agada der palästinensischen Amoräer 28:8	reference	Eigene Texte
-12b	Agada der palästinensischen Amoräer 29:17	reference	Eigene Texte
+26a:12	Agada der palästinensischen Amoräer 26:3	reference	Eigene Texte
+13a:6	Agada der palästinensischen Amoräer 26:27	reference	Eigene Texte
+16a:12	Agada der palästinensischen Amoräer 28:8	reference	Eigene Texte
+12b:9	Agada der palästinensischen Amoräer 29:17	reference	Eigene Texte
 7a	Agada der palästinensischen Amoräer 29:59	reference	Eigene Texte
-5b	Agada der palästinensischen Amoräer 31:2	reference	Eigene Texte
+5b:19	Agada der palästinensischen Amoräer 31:2	reference	Eigene Texte
 16a	Agada der palästinensischen Amoräer 31:27	reference	Eigene Texte
-5a	Agada der palästinensischen Amoräer 32:7	reference	Eigene Texte
-15a	Agada der palästinensischen Amoräer 32:10	reference	Eigene Texte
+5a:9	Agada der palästinensischen Amoräer 32:7	reference	Eigene Texte
+15a:11-12	Agada der palästinensischen Amoräer 32:10	reference	Eigene Texte
 76b	Agada der palästinensischen Amoräer 37:4	reference	Eigene Texte
 76a	Agada der palästinensischen Amoräer 37:25	reference	Eigene Texte
-13a	Agada der palästinensischen Amoräer 37:35	reference	Eigene Texte
+13a:5	Agada der palästinensischen Amoräer 37:35	reference	Eigene Texte
 5b	Agada der palästinensischen Amoräer 38:15	reference	Eigene Texte
 15b	Agada der palästinensischen Amoräer 44:38	reference	Eigene Texte
 16a	Agada der palästinensischen Amoräer 45:29	reference	Eigene Texte
@@ -363,24 +363,24 @@
 12b	Agada der palästinensischen Amoräer 45:51	reference	Eigene Texte
 13a	Agada der palästinensischen Amoräer 48:42	reference	Eigene Texte
 80b	Agada der palästinensischen Amoräer 50:2	reference	Eigene Texte
-16a	Agada der palästinensischen Amoräer 57:3	reference	Eigene Texte
+16a:11	Agada der palästinensischen Amoräer 57:3	reference	Eigene Texte
 11b	Agada der palästinensischen Amoräer 57:5	reference	Eigene Texte
-5b	Agada der palästinensischen Amoräer 57:102	reference	Eigene Texte
+5b:7	Agada der palästinensischen Amoräer 57:102	reference	Eigene Texte
 16b	Agada der palästinensischen Amoräer 57:119	reference	Eigene Texte
-16a	Agada der palästinensischen Amoräer 57:119	reference	Eigene Texte
+16a:14	Agada der palästinensischen Amoräer 57:119	reference	Eigene Texte
 13b	Agada der palästinensischen Amoräer 57:130	reference	Eigene Texte
 15b	Agada der palästinensischen Amoräer 57:151	reference	Eigene Texte
 7a	Agada der palästinensischen Amoräer 57:233	reference	Eigene Texte
 3a	Agada der palästinensischen Amoräer 57:236	reference	Eigene Texte
-15b	Agada der palästinensischen Amoräer 58:94	reference	Eigene Texte
-14a	Agada der palästinensischen Amoräer 58:94	reference	Eigene Texte
-5b	Agada der palästinensischen Amoräer 58:112	reference	Eigene Texte
+15b:10	Agada der palästinensischen Amoräer 58:94	reference	Eigene Texte
+14a:7	Agada der palästinensischen Amoräer 58:94	reference	Eigene Texte
+5b:7	Agada der palästinensischen Amoräer 58:112	reference	Eigene Texte
 78a	Agada der palästinensischen Amoräer 58:144	reference	Eigene Texte
 78a	Agada der palästinensischen Amoräer 58:162	reference	Eigene Texte
 16a	Agada der palästinensischen Amoräer 58:240	reference	Eigene Texte
 12a	Agada der babylonischen Amoräer 4:5	reference	Eigene Texte
 13b	Agada der babylonischen Amoräer 4:5	reference	Eigene Texte
-5b	Agada der babylonischen Amoräer 4:7	reference	Eigene Texte
+5b:22	Agada der babylonischen Amoräer 4:7	reference	Eigene Texte
 14a	Agada der babylonischen Amoräer 4:8	reference	Eigene Texte
 12a	Agada der babylonischen Amoräer 4:12	reference	Eigene Texte
 12a	Agada der babylonischen Amoräer 4:16	reference	Eigene Texte
@@ -394,8 +394,8 @@
 15a	Agada der babylonischen Amoräer 5:10	reference	Eigene Texte
 9b	Agada der babylonischen Amoräer 5:12	reference	Eigene Texte
 10a	Agada der babylonischen Amoräer 5:14	reference	Eigene Texte
-4b	Agada der babylonischen Amoräer 6:13	reference	Eigene Texte
-4a	Agada der babylonischen Amoräer 6:15	reference	Eigene Texte
+4b:6-7	Agada der babylonischen Amoräer 6:13	reference	Eigene Texte
+4a:10	Agada der babylonischen Amoräer 6:15	reference	Eigene Texte
 14a	Agada der babylonischen Amoräer 6:28	reference	Eigene Texte
 13b	Agada der babylonischen Amoräer 6:34	reference	Eigene Texte
 5b	Agada der babylonischen Amoräer 8:4	reference	Eigene Texte
@@ -413,57 +413,57 @@
 15b	Agada der babylonischen Amoräer 9:14	reference	Eigene Texte
 13b	Agada der babylonischen Amoräer 9:16	reference	Eigene Texte
 14a	Agada der babylonischen Amoräer 10:5	reference	Eigene Texte
-15a	Agada der babylonischen Amoräer 10:9	reference	Eigene Texte
-13a	Agada der babylonischen Amoräer 10:9	reference	Eigene Texte
+15a:4	Agada der babylonischen Amoräer 10:9	reference	Eigene Texte
+13a:1	Agada der babylonischen Amoräer 10:9	reference	Eigene Texte
 13b	Agada der babylonischen Amoräer 10:9	reference	Eigene Texte
 14a	Agada der babylonischen Amoräer 10:9	reference	Eigene Texte
 15b	Agada der babylonischen Amoräer 10:13	reference	Eigene Texte
-5b	Agada der babylonischen Amoräer 10:16	reference	Eigene Texte
+5b:11	Agada der babylonischen Amoräer 10:16	reference	Eigene Texte
 15a	Agada der babylonischen Amoräer 11:4	reference	Eigene Texte
 14b	Exegetische Terminologie der jüdischen Traditionsliteratur 3:6	reference	Eigene Texte
-3a	Exegetische Terminologie der jüdischen Traditionsliteratur 6:9	reference	Eigene Texte
-14a	Exegetische Terminologie der jüdischen Traditionsliteratur 6:9	reference	Eigene Texte
-3a	Exegetische Terminologie der jüdischen Traditionsliteratur 9:3	reference	Eigene Texte
-3b	Exegetische Terminologie der jüdischen Traditionsliteratur 9:25	reference	Eigene Texte
+3a:16	Exegetische Terminologie der jüdischen Traditionsliteratur 6:9	reference	Eigene Texte
+14a:10	Exegetische Terminologie der jüdischen Traditionsliteratur 6:9	reference	Eigene Texte
+3a:15	Exegetische Terminologie der jüdischen Traditionsliteratur 9:3	reference	Eigene Texte
+3b:3	Exegetische Terminologie der jüdischen Traditionsliteratur 9:25	reference	Eigene Texte
 6b	Exegetische Terminologie der jüdischen Traditionsliteratur 10:4	reference	Eigene Texte
-14a	Exegetische Terminologie der jüdischen Traditionsliteratur 12:9	reference	Eigene Texte
+14a:6	Exegetische Terminologie der jüdischen Traditionsliteratur 12:9	reference	Eigene Texte
 6a	Exegetische Terminologie der jüdischen Traditionsliteratur 12:21	reference	Eigene Texte
-17a	Exegetische Terminologie der jüdischen Traditionsliteratur 14:24	reference	Eigene Texte
-15b	Exegetische Terminologie der jüdischen Traditionsliteratur 16:15	reference	Eigene Texte
-22b	Exegetische Terminologie der jüdischen Traditionsliteratur 16:21	reference	Eigene Texte
+17a:8	Exegetische Terminologie der jüdischen Traditionsliteratur 14:24	reference	Eigene Texte
+15b:12	Exegetische Terminologie der jüdischen Traditionsliteratur 16:15	reference	Eigene Texte
+22b:6	Exegetische Terminologie der jüdischen Traditionsliteratur 16:21	reference	Eigene Texte
 11a	Exegetische Terminologie der jüdischen Traditionsliteratur 16:25	reference	Eigene Texte
-10b	Exegetische Terminologie der jüdischen Traditionsliteratur 20:3	reference	Eigene Texte
+10b:10	Exegetische Terminologie der jüdischen Traditionsliteratur 20:3	reference	Eigene Texte
 15b	Exegetische Terminologie der jüdischen Traditionsliteratur 20:17	reference	Eigene Texte
-14a	Exegetische Terminologie der jüdischen Traditionsliteratur 22:22	reference	Eigene Texte
+14a:10	Exegetische Terminologie der jüdischen Traditionsliteratur 22:22	reference	Eigene Texte
 5a	Exegetische Terminologie der jüdischen Traditionsliteratur 25:28	reference	Eigene Texte
-11b	Exegetische Terminologie der jüdischen Traditionsliteratur 25:58	reference	Eigene Texte
+11b:8	Exegetische Terminologie der jüdischen Traditionsliteratur 25:58	reference	Eigene Texte
 4a	Exegetische Terminologie der jüdischen Traditionsliteratur 25:63	reference	Eigene Texte
-7b	Exegetische Terminologie der jüdischen Traditionsliteratur 25:79	reference	Eigene Texte
-15b	Exegetische Terminologie der jüdischen Traditionsliteratur 27:18	reference	Eigene Texte
-3a	Exegetische Terminologie der jüdischen Traditionsliteratur 27:19	reference	Eigene Texte
-13a	Exegetische Terminologie der jüdischen Traditionsliteratur 27:20	reference	Eigene Texte
+7b:2	Exegetische Terminologie der jüdischen Traditionsliteratur 25:79	reference	Eigene Texte
+15b:6	Exegetische Terminologie der jüdischen Traditionsliteratur 27:18	reference	Eigene Texte
+3a:5	Exegetische Terminologie der jüdischen Traditionsliteratur 27:19	reference	Eigene Texte
+13a:7-8	Exegetische Terminologie der jüdischen Traditionsliteratur 27:20	reference	Eigene Texte
 11b	Exegetische Terminologie der jüdischen Traditionsliteratur 27:23	reference	Eigene Texte
-14a	Exegetische Terminologie der jüdischen Traditionsliteratur 28:3	reference	Eigene Texte
+14a:3	Exegetische Terminologie der jüdischen Traditionsliteratur 28:3	reference	Eigene Texte
 19a	Exegetische Terminologie der jüdischen Traditionsliteratur 28:9	reference	Eigene Texte
 13b	Exegetische Terminologie der jüdischen Traditionsliteratur 28:19	reference	Eigene Texte
-10b	Exegetische Terminologie der jüdischen Traditionsliteratur 29:39	reference	Eigene Texte
+10b:9	Exegetische Terminologie der jüdischen Traditionsliteratur 29:39	reference	Eigene Texte
 16b	Exegetische Terminologie der jüdischen Traditionsliteratur 29:42	reference	Eigene Texte
-10a	Exegetische Terminologie der jüdischen Traditionsliteratur 29:42	reference	Eigene Texte
+10a:2	Exegetische Terminologie der jüdischen Traditionsliteratur 29:42	reference	Eigene Texte
 3b	Exegetische Terminologie der jüdischen Traditionsliteratur 29:42	reference	Eigene Texte
 15b	Exegetische Terminologie der jüdischen Traditionsliteratur 29:43	reference	Eigene Texte
-17a	Exegetische Terminologie der jüdischen Traditionsliteratur 29:44	reference	Eigene Texte
+17a:9	Exegetische Terminologie der jüdischen Traditionsliteratur 29:44	reference	Eigene Texte
 3a	Exegetische Terminologie der jüdischen Traditionsliteratur 30:2	reference	Eigene Texte
 13b	Exegetische Terminologie der jüdischen Traditionsliteratur 34:17	reference	Eigene Texte
 8a	Exegetische Terminologie der jüdischen Traditionsliteratur 36:27	reference	Eigene Texte
 79a	Exegetische Terminologie der jüdischen Traditionsliteratur 37:12	reference	Eigene Texte
 79b	Exegetische Terminologie der jüdischen Traditionsliteratur 37:16	reference	Eigene Texte
-4b	Exegetische Terminologie der jüdischen Traditionsliteratur 37:17	reference	Eigene Texte
+4b:6-7	Exegetische Terminologie der jüdischen Traditionsliteratur 37:17	reference	Eigene Texte
 18a	Exegetische Terminologie der jüdischen Traditionsliteratur 37:37	reference	Eigene Texte
-13a	Exegetische Terminologie der jüdischen Traditionsliteratur 37:38	reference	Eigene Texte
+13a:10	Exegetische Terminologie der jüdischen Traditionsliteratur 37:38	reference	Eigene Texte
 77a	Exegetische Terminologie der jüdischen Traditionsliteratur 37:40	reference	Eigene Texte
 14a	Exegetische Terminologie der jüdischen Traditionsliteratur 37:45	reference	Eigene Texte
 76a	Exegetische Terminologie der jüdischen Traditionsliteratur 37:57	reference	Eigene Texte
-10a	Exegetische Terminologie der jüdischen Traditionsliteratur 37:61	reference	Eigene Texte
+10a:2	Exegetische Terminologie der jüdischen Traditionsliteratur 37:61	reference	Eigene Texte
 14a	Exegetische Terminologie der jüdischen Traditionsliteratur 37:61	reference	Eigene Texte
 11a	Exegetische Terminologie der jüdischen Traditionsliteratur 38:16	reference	Eigene Texte
 7a	Exegetische Terminologie der jüdischen Traditionsliteratur 39:7	reference	Eigene Texte
@@ -471,35 +471,35 @@
 6b	Exegetische Terminologie der jüdischen Traditionsliteratur 39:37	reference	Eigene Texte
 76b	Exegetische Terminologie der jüdischen Traditionsliteratur 39:39	reference	Eigene Texte
 11a	Exegetische Terminologie der jüdischen Traditionsliteratur 39:49	reference	Eigene Texte
-11a	Exegetische Terminologie der jüdischen Traditionsliteratur 40:8	reference	Eigene Texte
+11a:6	Exegetische Terminologie der jüdischen Traditionsliteratur 40:8	reference	Eigene Texte
 77b	Exegetische Terminologie der jüdischen Traditionsliteratur 40:24	reference	Eigene Texte
 77b	Exegetische Terminologie der jüdischen Traditionsliteratur 40:25	reference	Eigene Texte
 78a	Exegetische Terminologie der jüdischen Traditionsliteratur 41:22	reference	Eigene Texte
 15a	Exegetische Terminologie der jüdischen Traditionsliteratur 41:28	reference	Eigene Texte
-13a	Exegetische Terminologie der jüdischen Traditionsliteratur 41:44	reference	Eigene Texte
-9b	Exegetische Terminologie der jüdischen Traditionsliteratur 41:44	reference	Eigene Texte
+13a:5	Exegetische Terminologie der jüdischen Traditionsliteratur 41:44	reference	Eigene Texte
+9b:10	Exegetische Terminologie der jüdischen Traditionsliteratur 41:44	reference	Eigene Texte
 5b	Exegetische Terminologie der jüdischen Traditionsliteratur 41:46	reference	Eigene Texte
 14b	Exegetische Terminologie der jüdischen Traditionsliteratur 41:74	reference	Eigene Texte
-26a	Exegetische Terminologie der jüdischen Traditionsliteratur 41:76	reference	Eigene Texte
-15b	Exegetische Terminologie der jüdischen Traditionsliteratur 41:76	reference	Eigene Texte
+26a:12	Exegetische Terminologie der jüdischen Traditionsliteratur 41:76	reference	Eigene Texte
+15b:4	Exegetische Terminologie der jüdischen Traditionsliteratur 41:76	reference	Eigene Texte
 79b	Exegetische Terminologie der jüdischen Traditionsliteratur 43:16	reference	Eigene Texte
 3a	Exegetische Terminologie der jüdischen Traditionsliteratur 43:30	reference	Eigene Texte
 12a	Exegetische Terminologie der jüdischen Traditionsliteratur 43:38	reference	Eigene Texte
 10b	Exegetische Terminologie der jüdischen Traditionsliteratur 44:23	reference	Eigene Texte
 27a	Exegetische Terminologie der jüdischen Traditionsliteratur 44:23	reference	Eigene Texte
-15b	Exegetische Terminologie der jüdischen Traditionsliteratur 45:21	reference	Eigene Texte
-15b	Exegetische Terminologie der jüdischen Traditionsliteratur 45:43	reference	Eigene Texte
+15b:7	Exegetische Terminologie der jüdischen Traditionsliteratur 45:21	reference	Eigene Texte
+15b:11	Exegetische Terminologie der jüdischen Traditionsliteratur 45:43	reference	Eigene Texte
 79b	Exegetische Terminologie der jüdischen Traditionsliteratur 46:2	reference	Eigene Texte
 78b	Exegetische Terminologie der jüdischen Traditionsliteratur 46:8	reference	Eigene Texte
 79b	Exegetische Terminologie der jüdischen Traditionsliteratur 46:9	reference	Eigene Texte
 78b	Exegetische Terminologie der jüdischen Traditionsliteratur 46:25	reference	Eigene Texte
 14a	Agada der Gelehrten 3:36	reference	Eigene Texte
 12a	Agada der Gelehrten 4:127	reference	Eigene Texte
-14a	Agada der Gelehrten 4:187	reference	Eigene Texte
+14a:9	Agada der Gelehrten 4:187	reference	Eigene Texte
 15a	Agada der Gelehrten 4:189	reference	Eigene Texte
 12b	Agada der Gelehrten 5:213	reference	Eigene Texte
 14a	Tradition und Tradenten 3:33	reference	Eigene Texte
-14a	Tradition und Tradenten 3:34	reference	Eigene Texte
+14a:10	Tradition und Tradenten 3:34	reference	Eigene Texte
 16b	Tradition und Tradenten 6:4	reference	Eigene Texte
 77a	Tradition und Tradenten 7:4	reference	Eigene Texte
 22b	Tradition und Tradenten 7:16	reference	Eigene Texte
@@ -510,7 +510,7 @@
 16b	Tradition und Tradenten 13:7	reference	Eigene Texte
 24a	Tradition und Tradenten 14:3	reference	Eigene Texte
 22a	Tradition und Tradenten 14:3	reference	Eigene Texte
-22b	Tradition und Tradenten 16:3	reference	Eigene Texte
+22b:4	Tradition und Tradenten 16:3	reference	Eigene Texte
 20a	Tradition und Tradenten 18:2	reference	Eigene Texte
 8a	Tradition und Tradenten 18:8	reference	Eigene Texte
 76b	Tradition und Tradenten 21:5	reference	Eigene Texte
@@ -587,19 +587,19 @@
 10a	Tradition und Tradenten 41:32	reference	Eigene Texte
 2b	Tradition und Tradenten 41:32	reference	Eigene Texte
 9b	Tradition und Tradenten 41:34	reference	Eigene Texte
-14a	Tradition und Tradenten 42:23	reference	Eigene Texte
+14a:9	Tradition und Tradenten 42:23	reference	Eigene Texte
 76b	Tradition und Tradenten 42:67	reference	Eigene Texte
 78b	Tradition und Tradenten 42:133	reference	Eigene Texte
 76b	Tradition und Tradenten 42:135	reference	Eigene Texte
 27a	Tradition und Tradenten 43:22	reference	Eigene Texte
 76b	Tradition und Tradenten 43:89	reference	Eigene Texte
 3b	Tradition und Tradenten 44:151	reference	Eigene Texte
-19b	Tradition und Tradenten 45:6	reference	Eigene Texte
+19b:5	Tradition und Tradenten 45:6	reference	Eigene Texte
 76a	Tradition und Tradenten 47:5	reference	Eigene Texte
-15b	Tradition und Tradenten 47:38	reference	Eigene Texte
+15b:12	Tradition und Tradenten 47:38	reference	Eigene Texte
 5b	Tradition und Tradenten 47:44	reference	Eigene Texte
 21b	Tradition und Tradenten 47:51	reference	Eigene Texte
 5b	Tradition und Tradenten 47:57	reference	Eigene Texte
-15b	Tradition und Tradenten 47:57	reference	Eigene Texte
-5b	Tradition und Tradenten 47:60	reference	Eigene Texte
+15b:11	Tradition und Tradenten 47:57	reference	Eigene Texte
+5b:20	Tradition und Tradenten 47:60	reference	Eigene Texte
 5b	Tradition und Tradenten 47:61	reference	Eigene Texte

@@ -18,6 +18,14 @@ try { VCFG = JSON.parse(fs.readFileSync(path.join(ROOT, 'bundled', 'versificatio
 const safe = s => String(s || '_').replace(/[\\:*?"<>|\u0000-\u001f\/]/g, '_').replace(/^\.+$/, '_').replace(/[. ]+$/, '').slice(0, 150) || '_';
 const man = JSON.parse(fs.readFileSync(path.join(ROOT, 'bundled', 'manifest.json'), 'utf8')).items;
 const SKIP = new Set(['Legends of the Jews']);
+// grobe Ziele („Bereshit Rabbah 17“), die tools/ownlinks/refine.py über das hebräische Zitat oder den Namen des Gelehrten
+// einem Abschnitt zugeordnet hat: eigener Text, Stelle, grobes Ziel -> feines Ziel
+const REFINED = new Map();
+try {
+  for (const l of fs.readFileSync(path.join(__dirname, 'refined.tsv'), 'utf8').split('\n')) {
+    const c = l.split('\t'); if (c.length >= 4 && !l.startsWith('#')) REFINED.set(`${c[0]}\t${c[1]}\t${c[2]}`, c[3]);
+  }
+} catch { /* ohne Tabelle: Kapitelverweise bleiben grob */ }
 const ONLY = process.argv.includes('--only') ? process.argv[process.argv.indexOf('--only') + 1] : null; // hat schon eigene Verknüpfungen aus Ginzbergs Noten
 
 // Kategorie, unter der eine Stelle im Verknüpfungs-Reiter erscheint
@@ -103,10 +111,11 @@ for (const e of man) {
     if (!refs.size) return;
     const tail = addr.map((x, k) => (k === 0 && daf ? dafOf(x) : String(x + 1))).join(':');
     const src = `${srcTitle} ${tail}`;
-    for (const r of refs) {
-      if (!valid(r)) continue;
+    for (const r0 of refs) {
+      if (!valid(r0)) continue;
+      const r = REFINED.get(`${srcTitle}\t${tail}\t${r0}`) || r0;
       const { book: tb, tail: tt } = LK.splitRef(r);
-      const o = orig.get(r);
+      const o = orig.get(r0);
       if (o) {
         nConv++; if (trad === 'heb') nGuess++;
         convBy.set(e.versionTitle, (convBy.get(e.versionTitle) || 0) + 1);

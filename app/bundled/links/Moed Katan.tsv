@@ -34,7 +34,7 @@
 10b	Bava Metzia 109a:12	reference	Talmud
 21b	Chullin 50a:8	reference	Talmud
 15a	Ketubot 6b:4	reference	Talmud
-28b	Ketubot 69b:3	reference	Talmud
+28b:26	Ketubot 69b:3	reference	Talmud
 17b	Ketubot 75b:3	reference	Talmud
 8a	Megillah 20a:9	reference	Talmud
 19a	Rosh Hashanah 4b:13	reference	Talmud
@@ -49,22 +49,22 @@
 17b	Taanit 13b:4	reference	Talmud
 26b	Taanit 30b:7	reference	Talmud
 5a	Talmudische Archäologie 1:10	reference	Eigene Texte
-27a	Talmudische Archäologie 2:2	reference	Eigene Texte
+27a:16	Talmudische Archäologie 2:2	reference	Eigene Texte
 20a	Talmudische Archäologie 4:2	reference	Eigene Texte
 24b	Talmudische Archäologie 4:2	reference	Eigene Texte
 12b	Talmudische Archäologie 13:2	reference	Eigene Texte
 7a	Talmudische Archäologie 17:1	reference	Eigene Texte
 11a	Talmudische Archäologie 18:3	reference	Eigene Texte
 12b	Talmudische Archäologie 18:3	reference	Eigene Texte
-7a	Talmudische Archäologie 20:5	reference	Eigene Texte
-9a	Talmudische Archäologie 22:1	reference	Eigene Texte
-11a	Talmudische Archäologie 23:2	reference	Eigene Texte
-25a	Talmudische Archäologie 23:4	reference	Eigene Texte
+7a:5	Talmudische Archäologie 20:5	reference	Eigene Texte
+9a:6	Talmudische Archäologie 22:1	reference	Eigene Texte
+11a:7	Talmudische Archäologie 23:2	reference	Eigene Texte
+25a:10	Talmudische Archäologie 23:4	reference	Eigene Texte
 6b	Talmudische Archäologie 32:5	reference	Eigene Texte
 7a	Talmudische Archäologie 34:1	reference	Eigene Texte
 12a	Talmudische Archäologie 35:16	reference	Eigene Texte
-6a	Talmudische Archäologie 36:1	reference	Eigene Texte
-7a	Talmudische Archäologie 37:1	reference	Eigene Texte
+6a:6	Talmudische Archäologie 36:1	reference	Eigene Texte
+7a:6-7	Talmudische Archäologie 37:1	reference	Eigene Texte
 11a	Talmudische Archäologie 38:2	reference	Eigene Texte
 10b	Talmudische Archäologie 40:4	reference	Eigene Texte
 16b	Talmudische Archäologie 40:5	reference	Eigene Texte
@@ -75,12 +75,12 @@
 12b	Talmudische Archäologie 44:2	reference	Eigene Texte
 27a	Talmudische Archäologie 47:2	reference	Eigene Texte
 27a	Talmudische Archäologie 47:3	reference	Eigene Texte
-27a	Talmudische Archäologie 48:2	reference	Eigene Texte
+27a:17	Talmudische Archäologie 48:2	reference	Eigene Texte
 4b	Talmudische Archäologie 50:5	reference	Eigene Texte
 51a	Talmudische Archäologie 50:9	reference	Eigene Texte
 5a	Talmudische Archäologie 50:9	reference	Eigene Texte
-12b	Talmudische Archäologie 51:4	reference	Eigene Texte
-11a	Talmudische Archäologie 52:2	reference	Eigene Texte
+12b:7	Talmudische Archäologie 51:4	reference	Eigene Texte
+11a:3	Talmudische Archäologie 52:2	reference	Eigene Texte
 11a	Talmudische Archäologie 52:6	reference	Eigene Texte
 11a	Talmudische Archäologie 52:7	reference	Eigene Texte
 22b	Talmudische Archäologie 54:3	reference	Eigene Texte
@@ -89,15 +89,15 @@
 11a	Talmudische Archäologie 56:4	reference	Eigene Texte
 17a	Talmudische Archäologie 58:1	reference	Eigene Texte
 28a	Talmudische Archäologie 59:3	reference	Eigene Texte
-11a	Talmudische Archäologie 63:2	reference	Eigene Texte
-11a	Talmudische Archäologie 63:3	reference	Eigene Texte
+11a:20	Talmudische Archäologie 63:2	reference	Eigene Texte
+11a:19	Talmudische Archäologie 63:3	reference	Eigene Texte
 11a	Talmudische Archäologie 73:1	reference	Eigene Texte
-28a	Talmudische Archäologie 75:8	reference	Eigene Texte
+28a:4	Talmudische Archäologie 75:8	reference	Eigene Texte
 26b	Talmudische Archäologie 75:13	reference	Eigene Texte
 28b	Talmudische Archäologie 76:2	reference	Eigene Texte
 11a	Talmudische Archäologie 76:5	reference	Eigene Texte
 11b	Talmudische Archäologie 76:5	reference	Eigene Texte
-11a	Talmudische Archäologie 77:2	reference	Eigene Texte
+11a:3	Talmudische Archäologie 77:2	reference	Eigene Texte
 13b	Talmudische Archäologie 77:4	reference	Eigene Texte
 11b	Talmudische Archäologie 77:7	reference	Eigene Texte
 11a	Talmudische Archäologie 77:8	reference	Eigene Texte
@@ -106,23 +106,23 @@
 8b	Talmudische Archäologie 77:22	reference	Eigene Texte
 18a	Talmudische Archäologie 77:24	reference	Eigene Texte
 18b	Talmudische Archäologie 77:24	reference	Eigene Texte
-10b	Talmudische Archäologie 77:25	reference	Eigene Texte
+10b:4	Talmudische Archäologie 77:25	reference	Eigene Texte
 10a	Talmudische Archäologie 78:1	reference	Eigene Texte
-26a	Talmudische Archäologie 78:4	reference	Eigene Texte
-10a	Talmudische Archäologie 78:4	reference	Eigene Texte
+26a:26	Talmudische Archäologie 78:4	reference	Eigene Texte
+10a:1	Talmudische Archäologie 78:4	reference	Eigene Texte
 22b	Talmudische Archäologie 78:4	reference	Eigene Texte
 14a	Talmudische Archäologie 80:4	reference	Eigene Texte
 22b	Talmudische Archäologie 80:4	reference	Eigene Texte
 26b	Talmudische Archäologie 80:4	reference	Eigene Texte
-10a	Talmudische Archäologie 80:5	reference	Eigene Texte
+10a:1	Talmudische Archäologie 80:5	reference	Eigene Texte
 23b	Talmudische Archäologie 80:6	reference	Eigene Texte
-22b	Talmudische Archäologie 80:6	reference	Eigene Texte
+22b:12	Talmudische Archäologie 80:6	reference	Eigene Texte
 24a	Talmudische Archäologie 81:1	reference	Eigene Texte
 24a	Talmudische Archäologie 81:2	reference	Eigene Texte
 24a	Talmudische Archäologie 82:2	reference	Eigene Texte
 24a	Talmudische Archäologie 82:3	reference	Eigene Texte
 23a	Talmudische Archäologie 82:4	reference	Eigene Texte
-14a	Talmudische Archäologie 83:2	reference	Eigene Texte
+14a:9	Talmudische Archäologie 83:2	reference	Eigene Texte
 15b	Talmudische Archäologie 84:15	reference	Eigene Texte
 24a	Talmudische Archäologie 85:4	reference	Eigene Texte
 24a	Talmudische Archäologie 85:6	reference	Eigene Texte
@@ -136,24 +136,24 @@
 9b	Talmudische Archäologie 87:2	reference	Eigene Texte
 12b	Talmudische Archäologie 87:6	reference	Eigene Texte
 9b	Talmudische Archäologie 87:6	reference	Eigene Texte
-12b	Talmudische Archäologie 89:9	reference	Eigene Texte
+12b:12-13	Talmudische Archäologie 89:9	reference	Eigene Texte
 9b	Talmudische Archäologie 96:3	reference	Eigene Texte
-9b	Talmudische Archäologie 98:1	reference	Eigene Texte
+9b:10	Talmudische Archäologie 98:1	reference	Eigene Texte
 9a	Talmudische Archäologie 101:10	reference	Eigene Texte
 26a	Talmudische Archäologie 103:2	reference	Eigene Texte
 20b	Talmudische Archäologie 114:1	reference	Eigene Texte
-20a	Talmudische Archäologie 114:1	reference	Eigene Texte
+20a:17	Talmudische Archäologie 114:1	reference	Eigene Texte
 19b	Talmudische Archäologie 114:6	reference	Eigene Texte
 25a	Talmudische Archäologie 115:5	reference	Eigene Texte
 17a	Talmudische Archäologie 115:5	reference	Eigene Texte
 18b	Talmudische Archäologie 118:3	reference	Eigene Texte
 18b	Talmudische Archäologie 120:2	reference	Eigene Texte
 28a	Talmudische Archäologie 121:1	reference	Eigene Texte
-9b	Talmudische Archäologie 121:4	reference	Eigene Texte
+9b:12	Talmudische Archäologie 121:4	reference	Eigene Texte
 28b	Talmudische Archäologie 121:6	reference	Eigene Texte
 9a	Talmudische Archäologie 123:2	reference	Eigene Texte
-26b	Talmudische Archäologie 123:5	reference	Eigene Texte
-9b	Talmudische Archäologie 124:8	reference	Eigene Texte
+26b:21	Talmudische Archäologie 123:5	reference	Eigene Texte
+9b:5	Talmudische Archäologie 124:8	reference	Eigene Texte
 26b	Talmudische Archäologie 126:3	reference	Eigene Texte
 28a	Talmudische Archäologie 126:4	reference	Eigene Texte
 21a	Talmudische Archäologie 126:4	reference	Eigene Texte
@@ -164,113 +164,113 @@
 28b	Talmudische Archäologie 127:5	reference	Eigene Texte
 27a	Talmudische Archäologie 127:6	reference	Eigene Texte
 23a	Talmudische Archäologie 128:3	reference	Eigene Texte
-24b	Talmudische Archäologie 128:3	reference	Eigene Texte
+24b:4	Talmudische Archäologie 128:3	reference	Eigene Texte
 25a	Talmudische Archäologie 128:4	reference	Eigene Texte
-27b	Talmudische Archäologie 128:4	reference	Eigene Texte
+27b:1	Talmudische Archäologie 128:4	reference	Eigene Texte
 22a	Talmudische Archäologie 128:4	reference	Eigene Texte
 25a	Talmudische Archäologie 128:5	reference	Eigene Texte
 15b	Talmudische Archäologie 128:5	reference	Eigene Texte
-27b	Talmudische Archäologie 128:5	reference	Eigene Texte
+27b:3	Talmudische Archäologie 128:5	reference	Eigene Texte
 27a	Talmudische Archäologie 129:3	reference	Eigene Texte
-9b	Talmudische Archäologie 129:4	reference	Eigene Texte
-28a	Talmudische Archäologie 129:4	reference	Eigene Texte
+9b:6	Talmudische Archäologie 129:4	reference	Eigene Texte
+28a:2	Talmudische Archäologie 129:4	reference	Eigene Texte
 25a	Talmudische Archäologie 130:2	reference	Eigene Texte
-25a	Talmudische Archäologie 130:3	reference	Eigene Texte
+25a:5	Talmudische Archäologie 130:3	reference	Eigene Texte
 27b	Talmudische Archäologie 130:4	reference	Eigene Texte
 22b	Talmudische Archäologie 130:4	reference	Eigene Texte
 22a	Talmudische Archäologie 130:6	reference	Eigene Texte
-25a	Talmudische Archäologie 130:6	reference	Eigene Texte
+25a:17	Talmudische Archäologie 130:6	reference	Eigene Texte
 27b	Talmudische Archäologie 130:9	reference	Eigene Texte
 28b	Talmudische Archäologie 130:9	reference	Eigene Texte
 24b	Talmudische Archäologie 130:9	reference	Eigene Texte
 24b	Talmudische Archäologie 130:10	reference	Eigene Texte
 21b	Talmudische Archäologie 130:10	reference	Eigene Texte
-27b	Talmudische Archäologie 130:16	reference	Eigene Texte
+27b:7-8	Talmudische Archäologie 130:16	reference	Eigene Texte
 25a	Talmudische Archäologie 130:16	reference	Eigene Texte
 8a	Talmudische Archäologie 130:17	reference	Eigene Texte
 5b	Talmudische Archäologie 130:17	reference	Eigene Texte
-21b	Talmudische Archäologie 130:17	reference	Eigene Texte
-28b	Talmudische Archäologie 130:17	reference	Eigene Texte
+21b:6	Talmudische Archäologie 130:17	reference	Eigene Texte
+28b:5-6	Talmudische Archäologie 130:17	reference	Eigene Texte
 27a	Talmudische Archäologie 130:19	reference	Eigene Texte
 22a	Talmudische Archäologie 131:1	reference	Eigene Texte
-26b	Talmudische Archäologie 131:1	reference	Eigene Texte
+26b:23	Talmudische Archäologie 131:1	reference	Eigene Texte
 25b	Talmudische Archäologie 131:1	reference	Eigene Texte
 17a	Talmudische Archäologie 132:3	reference	Eigene Texte
 8b	Talmudische Archäologie 132:3	reference	Eigene Texte
 20a	Talmudische Archäologie 132:5	reference	Eigene Texte
-27a	Talmudische Archäologie 132:14	reference	Eigene Texte
-5b	Talmudische Archäologie 132:15	reference	Eigene Texte
+27a:3	Talmudische Archäologie 132:14	reference	Eigene Texte
+5b:16	Talmudische Archäologie 132:15	reference	Eigene Texte
 8a	Talmudische Archäologie 132:16	reference	Eigene Texte
-5b	Talmudische Archäologie 132:19	reference	Eigene Texte
+5b:13	Talmudische Archäologie 132:19	reference	Eigene Texte
 5a	Talmudische Archäologie 133:1	reference	Eigene Texte
 5b	Talmudische Archäologie 133:1	reference	Eigene Texte
-6a	Talmudische Archäologie 133:1	reference	Eigene Texte
+6a:6	Talmudische Archäologie 133:1	reference	Eigene Texte
 17a	Talmudische Archäologie 135:6	reference	Eigene Texte
 20b	Talmudische Archäologie 137:1	reference	Eigene Texte
 11a	Talmudische Archäologie 140:2	reference	Eigene Texte
 11b	Talmudische Archäologie 144:6	reference	Eigene Texte
 10b	Talmudische Archäologie 145:2	reference	Eigene Texte
-10b	Talmudische Archäologie 146:2	reference	Eigene Texte
+10b:2	Talmudische Archäologie 146:2	reference	Eigene Texte
 5a	Talmudische Archäologie 148:2	reference	Eigene Texte
 12a	Talmudische Archäologie 151:3	reference	Eigene Texte
 10b	Talmudische Archäologie 151:3	reference	Eigene Texte
-12a	Talmudische Archäologie 152:3	reference	Eigene Texte
+12a:11	Talmudische Archäologie 152:3	reference	Eigene Texte
 10b	Talmudische Archäologie 152:5	reference	Eigene Texte
 13b	Talmudische Archäologie 156:1	reference	Eigene Texte
 11a	Talmudische Archäologie 156:2	reference	Eigene Texte
-13b	Talmudische Archäologie 157:1	reference	Eigene Texte
+13b:6	Talmudische Archäologie 157:1	reference	Eigene Texte
 11a	Talmudische Archäologie 157:1	reference	Eigene Texte
 11b	Talmudische Archäologie 159:2	reference	Eigene Texte
 25b	Talmudische Archäologie 159:8	reference	Eigene Texte
 15a	Talmudische Archäologie 161:1	reference	Eigene Texte
-6b	Talmudische Archäologie 161:3	reference	Eigene Texte
+6b:7	Talmudische Archäologie 161:3	reference	Eigene Texte
 3b	Talmudische Archäologie 162:2	reference	Eigene Texte
-10b	Talmudische Archäologie 163:2	reference	Eigene Texte
-11b	Talmudische Archäologie 163:2	reference	Eigene Texte
+10b:6	Talmudische Archäologie 163:2	reference	Eigene Texte
+11b:5	Talmudische Archäologie 163:2	reference	Eigene Texte
 2a	Talmudische Archäologie 164:2	reference	Eigene Texte
 2a	Talmudische Archäologie 164:3	reference	Eigene Texte
 4a	Talmudische Archäologie 164:4	reference	Eigene Texte
 2a	Talmudische Archäologie 164:4	reference	Eigene Texte
 3a	Talmudische Archäologie 165:1	reference	Eigene Texte
 6a	Talmudische Archäologie 166:22	reference	Eigene Texte
-5b	Talmudische Archäologie 166:24	reference	Eigene Texte
+5b:9	Talmudische Archäologie 166:24	reference	Eigene Texte
 2b	Talmudische Archäologie 166:25	reference	Eigene Texte
 11b	Talmudische Archäologie 168:4	reference	Eigene Texte
 7a	Talmudische Archäologie 169:2	reference	Eigene Texte
 6b	Talmudische Archäologie 169:5	reference	Eigene Texte
 12b	Talmudische Archäologie 170:1	reference	Eigene Texte
-12b	Talmudische Archäologie 170:3	reference	Eigene Texte
-10b	Talmudische Archäologie 171:2	reference	Eigene Texte
+12b:16	Talmudische Archäologie 170:3	reference	Eigene Texte
+10b:5-6	Talmudische Archäologie 171:2	reference	Eigene Texte
 12b	Talmudische Archäologie 171:6	reference	Eigene Texte
 16b	Talmudische Archäologie 171:8	reference	Eigene Texte
 12b	Talmudische Archäologie 174:4	reference	Eigene Texte
 17a	Talmudische Archäologie 175:3	reference	Eigene Texte
 12b	Talmudische Archäologie 175:8	reference	Eigene Texte
-2a	Talmudische Archäologie 176:2	reference	Eigene Texte
+2a:12-13	Talmudische Archäologie 176:2	reference	Eigene Texte
 3a	Talmudische Archäologie 176:2	reference	Eigene Texte
-4b	Talmudische Archäologie 176:2	reference	Eigene Texte
+4b:3	Talmudische Archäologie 176:2	reference	Eigene Texte
 3a	Talmudische Archäologie 176:7	reference	Eigene Texte
 9b	Talmudische Archäologie 182:4	reference	Eigene Texte
 4a	Talmudische Archäologie 182:4	reference	Eigene Texte
-2b	Talmudische Archäologie 182:4	reference	Eigene Texte
-12a	Talmudische Archäologie 185:1	reference	Eigene Texte
+2b:6	Talmudische Archäologie 182:4	reference	Eigene Texte
+12a:18	Talmudische Archäologie 185:1	reference	Eigene Texte
 12b	Talmudische Archäologie 188:1	reference	Eigene Texte
 13b	Talmudische Archäologie 188:2	reference	Eigene Texte
 11b	Talmudische Archäologie 190:3	reference	Eigene Texte
 27a	Talmudische Archäologie 192:4	reference	Eigene Texte
 12b	Talmudische Archäologie 195:2	reference	Eigene Texte
 13b	Talmudische Archäologie 195:2	reference	Eigene Texte
-13b	Talmudische Archäologie 203:1	reference	Eigene Texte
+13b:1	Talmudische Archäologie 203:1	reference	Eigene Texte
 9a	Talmudische Archäologie 203:1	reference	Eigene Texte
 25b	Talmudische Archäologie 204:6	reference	Eigene Texte
 11a	Talmudische Archäologie 205:4	reference	Eigene Texte
 25b	Talmudische Archäologie 208:1	reference	Eigene Texte
 14a	Talmudische Archäologie 209:6	reference	Eigene Texte
-15b	Talmudische Archäologie 209:14	reference	Eigene Texte
+15b:8	Talmudische Archäologie 209:14	reference	Eigene Texte
 5b	Talmudische Archäologie 210:2	reference	Eigene Texte
-25b	Talmudische Archäologie 211:6	reference	Eigene Texte
+25b:1	Talmudische Archäologie 211:6	reference	Eigene Texte
 11b	Talmudische Archäologie 216:2	reference	Eigene Texte
-4b	Talmudische Archäologie 216:20	reference	Eigene Texte
+4b:17	Talmudische Archäologie 216:20	reference	Eigene Texte
 14a	Talmudische Archäologie 218:6	reference	Eigene Texte
 10b	Talmudische Archäologie 218:6	reference	Eigene Texte
 13b	Talmudische Archäologie 220:3	reference	Eigene Texte
@@ -283,27 +283,27 @@
 22b	Talmudische Archäologie 239:2	reference	Eigene Texte
 9a	Talmudische Archäologie 241:9	reference	Eigene Texte
 28b	Talmudische Archäologie 242:1	reference	Eigene Texte
-26a	Talmudische Archäologie 249:5	reference	Eigene Texte
+26a:10	Talmudische Archäologie 249:5	reference	Eigene Texte
 9b	Talmudische Archäologie 249:20	reference	Eigene Texte
 16a	Talmudische Archäologie 249:28	reference	Eigene Texte
 22b	Talmudische Archäologie 257:4	reference	Eigene Texte
-14b	Talmudische Archäologie 258:7	reference	Eigene Texte
+14b:4	Talmudische Archäologie 258:7	reference	Eigene Texte
 16b	Talmudische Archäologie 285:2	reference	Eigene Texte
 15a	Talmudische Archäologie 293:2	reference	Eigene Texte
 17a	Talmudische Archäologie 295:3	reference	Eigene Texte
 28a	Talmudische Archäologie 295:3	reference	Eigene Texte
-16b	Talmudische Archäologie 295:3	reference	Eigene Texte
+16b:6	Talmudische Archäologie 295:3	reference	Eigene Texte
 21a	Talmudische Archäologie 301:42	reference	Eigene Texte
 10b	Talmudische Archäologie 301:174	reference	Eigene Texte
 14b	Rashi on Leviticus 10:6:1	reference	Tanakh
 28b	Rashi on Leviticus 10:6:3	reference	Tanakh
 12b	Rashi on Leviticus 19:19:2	reference	Tanakh
 28a	Rashi on Numbers 20:1:2	reference	Tanakh
-15b	Breuer on Ezekiel 44:26	reference	Commentary
-16a	Breuer on Ezra 7:25	reference	Commentary
-16a	Breuer on Ezra 10:7	reference	Commentary
+15b:18	Breuer on Ezekiel 44:26	reference	Commentary
+16a:11	Breuer on Ezra 7:25	reference	Commentary
+16a:9	Breuer on Ezra 10:7	reference	Commentary
 16a	Breuer on Judges 5:23	reference	Commentary
-16b	Müller on Tractate Soferim 8:1	reference	Commentary
+16b:16	Müller on Tractate Soferim 8:1	reference	Commentary
 15a	Müller on Tractate Soferim 16:2	reference	Commentary
 16b	Müller on Tractate Soferim 18:2	reference	Commentary
 9a	Müller on Tractate Soferim 18:5	reference	Commentary
@@ -352,14 +352,14 @@
 25b	Flora der Juden 71:274	reference	Eigene Texte
 25b	Flora der Juden 71:335	reference	Eigene Texte
 12b	Flora der Juden 78:36	reference	Eigene Texte
-12b	Flora der Juden 78:54	reference	Eigene Texte
+12b:16	Flora der Juden 78:54	reference	Eigene Texte
 25b	Flora der Juden 80:53	reference	Eigene Texte
 25b	Flora der Juden 80:56	reference	Eigene Texte
 3a	Flora der Juden 91:644	reference	Eigene Texte
 12b	Flora der Juden 139:19	reference	Eigene Texte
 17a	Flora der Juden 139:19	reference	Eigene Texte
-15a	Agada der Tannaiten 17:23	reference	Eigene Texte
-3b	Agada der Tannaiten 106:2	reference	Eigene Texte
+15a:7	Agada der Tannaiten 17:23	reference	Eigene Texte
+3b:8	Agada der Tannaiten 106:2	reference	Eigene Texte
 24a	Agada der palästinensischen Amoräer 2:6	reference	Eigene Texte
 83b	Agada der palästinensischen Amoräer 11:38	reference	Eigene Texte
 83a	Agada der palästinensischen Amoräer 17:5	reference	Eigene Texte
@@ -376,7 +376,7 @@
 17a	Agada der babylonischen Amoräer 7:4	reference	Eigene Texte
 15a	Agada der babylonischen Amoräer 7:14	reference	Eigene Texte
 28b	Agada der babylonischen Amoräer 8:7	reference	Eigene Texte
-28a	Agada der babylonischen Amoräer 8:13	reference	Eigene Texte
+28a:11	Agada der babylonischen Amoräer 8:13	reference	Eigene Texte
 28a	Agada der babylonischen Amoräer 9:2	reference	Eigene Texte
 28b	Agada der babylonischen Amoräer 9:2	reference	Eigene Texte
 22a	Agada der babylonischen Amoräer 9:5	reference	Eigene Texte
@@ -385,13 +385,13 @@
 16a	Agada der babylonischen Amoräer 9:17	reference	Eigene Texte
 28b	Agada der babylonischen Amoräer 10:4	reference	Eigene Texte
 9a	Agada der babylonischen Amoräer 10:6	reference	Eigene Texte
-5a	Agada der babylonischen Amoräer 10:16	reference	Eigene Texte
+5a:19	Agada der babylonischen Amoräer 10:16	reference	Eigene Texte
 5a	Agada der babylonischen Amoräer 11:2	reference	Eigene Texte
 5a	Agada der babylonischen Amoräer 11:4	reference	Eigene Texte
-28a	Agada der babylonischen Amoräer 11:4	reference	Eigene Texte
+28a:22	Agada der babylonischen Amoräer 11:4	reference	Eigene Texte
 5a	Agada der babylonischen Amoräer 11:5	reference	Eigene Texte
-28a	Agada der babylonischen Amoräer 12:3	reference	Eigene Texte
-5a	Exegetische Terminologie der jüdischen Traditionsliteratur 29:14	reference	Eigene Texte
+28a:22	Agada der babylonischen Amoräer 12:3	reference	Eigene Texte
+5a:12	Exegetische Terminologie der jüdischen Traditionsliteratur 29:14	reference	Eigene Texte
 19b	Exegetische Terminologie der jüdischen Traditionsliteratur 29:44	reference	Eigene Texte
 2a	Exegetische Terminologie der jüdischen Traditionsliteratur 36:27	reference	Eigene Texte
 83a	Exegetische Terminologie der jüdischen Traditionsliteratur 40:12	reference	Eigene Texte

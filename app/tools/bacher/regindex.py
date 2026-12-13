@@ -257,3 +257,16 @@ js = ('// Bachers Gelehrtenkapitel und ihre hebräischen Namensformen (aus Guttm
 open(os.path.join(ROOT, 'bacher-rabbis-data.js'), 'w', encoding='utf-8').write(js)
 print(f'Gelehrte {len(gel)}, mit Kapitel {len(P)}, hebr. Formen {len(H)}; Rubriken {sum(len(v) for v in rubric_hits.values())}; '
       f'Tradentenpaare {len(chains)} ({sum(len(v) for v in chains.values())} Stellen)')
+
+# ---------- Kapitelanfänge mit hebräischen Namensformen (für tools/ownlinks/refine.py: Kapitelverweise über den Namen des Gelehrten verfeinern) ----------
+alias = collections.defaultdict(set)
+for h, ks in he2p.items():
+    for k in ks: alias[k].add(h)
+cn = collections.defaultdict(list)
+for k, p in people.items():
+    forms = sorted(alias.get(k, set()) | p['he'])
+    if not forms: continue
+    for t, vol, ref, text in p['ch']:
+        s_, p_ = map(int, ref.split(':')[:2]); cn[t].append([s_, p_, forms])
+for t in cn: cn[t].sort()
+json.dump(cn, open(os.path.join(os.path.dirname(__file__), 'chapter-names.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
