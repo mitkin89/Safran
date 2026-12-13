@@ -251,6 +251,7 @@
   "Beschädigung": "Damage",
   "Schreibweise": "Spelling",
   "Wortfolge": "Word order",
+  "„Preist!“ gegenüber „Gepriesen sei er!“": "“Bless!” versus “Blessed is he!”",
   "Pluralendung": "Plural ending",
   "Nach": "After",
   "Am Anfang": "At the beginning",

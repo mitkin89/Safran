@@ -2286,14 +2286,16 @@ body.il .cell[data-k="he"] .ilt.il-smr { direction: rtl; font-family: var(--he-f
 .tc-mishnah-base, .tc-mishnah-context { font-family:var(--he-font); font-size:1.2em; line-height:1.8; }
 .tc-mishnah-base { margin:8px 0 14px; }
 .tc-mishnah-annotation { margin:8px 0; }
-#tcBody .tc-mishnah-reading { display:flex; flex-wrap:wrap; gap:4px 8px; align-items:baseline; }
-#tcBody .tc-mishnah-reading bdi { font:1.25em/1.35 var(--he-font); overflow-wrap:anywhere; }
+#tcBody .tc-mishnah-line { grid-column:1 / -1; line-height:1.75; overflow-wrap:anywhere; }
+#tcBody .tc-mishnah-line bdi { font:1.3em/1.35 var(--he-font); }
+#tcBody .tc-mishnah-line .tc-divider { margin-inline:4px; color:var(--muted); }
+#tcBody .tc-mishnah-line .tc-witness-label, #tcBody .tc-mishnah-sources .tc-witness-label { font-weight:600; vertical-align:baseline; }
 #tcBody .tc-source.tc-mishnah-lemma { font:inherit; max-width:100%; text-align:start; padding:0; background:none; color:inherit; }
 #tcBody .tc-mishnah-lemma:hover { text-decoration:underline; }
 #tcBody .tc-mishnah-sources ~ .tc-locus-detail { margin-block:10px; }
 .tc-mishnah-xml { white-space:pre-wrap; font:11px/1.4 monospace; overflow-wrap:anywhere; }
 #tcBibleWitnesses { display:contents; }
-.tc-mishnah-sources { display:flex; gap:6px; margin:6px 0; }
+.tc-mishnah-sources { display:flex; flex-wrap:wrap; gap:4px 12px; margin:6px 0; font-size:.9em; }
 
 /* Source-preserving Mishnah word/group comparison. Columns wrap as whole groups. */
 .mci-grid{display:flex;gap:.5em;align-items:flex-start;margin:.6em 0}
