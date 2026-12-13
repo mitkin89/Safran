@@ -7111,7 +7111,7 @@
     "Nachschlagewerke"
    ],
    "kind": "de",
-   "hash": "782dad14cc544fdf1457c1eb88cce96ea61f573e"
+   "hash": "0cfa0f9aed5bb0af450ff1c1fec0579f2a32704c"
   },
   {
    "rel": "own/Agada der palästinensischen Amoräer/de/Wilhelm Bacher, Die Agada der palästinensischen Amoräer, Bände I–III (Straßburg 1892–1899) – Transkription mit Claude.json",
@@ -7137,7 +7137,7 @@
     "Nachschlagewerke"
    ],
    "kind": "de",
-   "hash": "226479e332a34f9baaa71afb992390069f004bfc"
+   "hash": "4d5ef102a04e2791a4b01f8e196807c02265bb79"
   },
   {
    "rel": "own/Agada der Tannaiten und Amoräer, Bibelstellenregister/de/Wilhelm Bacher, Die Agada der Tannaiten und Amoräer. Bibelstellenregister (Straßburg 1902) – Transkription mit Claude.json",
@@ -7163,7 +7163,7 @@
     "Nachschlagewerke"
    ],
    "kind": "de",
-   "hash": "f2267d96cc8f0b3920b6efb0496f7ea7d370407c"
+   "hash": "05231e941720cbdf99b8217fdeba46b4e3ef4031"
   },
   {
    "rel": "own/Agada der Gelehrten/de/Wilhelm Bacher, Rabbanan. Die Gelehrten der Tradition – Die Agada der Gelehrten (Straßburg 1914) – Transkription mit Claude.json",
@@ -7176,7 +7176,7 @@
     "Nachschlagewerke"
    ],
    "kind": "de",
-   "hash": "c438d05cdfdc2d0b95c903d53f9587b03e89080c"
+   "hash": "3ab7987003a2da8e05da6ec64b13421a0141b042"
   },
   {
    "rel": "own/Tradition und Tradenten/de/Wilhelm Bacher, Tradition und Tradenten in den Schulen Palästinas und Babyloniens (Leipzig 1914) – Transkription mit Claude.json",
@@ -7189,7 +7189,20 @@
     "Nachschlagewerke"
    ],
    "kind": "de",
-   "hash": "88dfcd7db320e21110dce7b8c99caad22dd3527f"
+   "hash": "c9ee981afac9f55d10c37015cc03db8de17fc177"
+  },
+  {
+   "rel": "own/Register zu Bachers Agada-Werken/de/Register zu Wilhelm Bachers Agada-Werken – für Safran zusammengestellt aus Bachers Gliederungen und Guttmanns Namenregister.json",
+   "title": "Register zu Bachers Agada-Werken",
+   "heTitle": "מפתחות לספרי האגדה של באכר",
+   "language": "English",
+   "versionTitle": "Register zu Wilhelm Bachers Agada-Werken – für Safran zusammengestellt aus Bachers Gliederungen und Guttmanns Namenregister",
+   "categories": [
+    "Eigene Texte",
+    "Nachschlagewerke"
+   ],
+   "kind": "de",
+   "hash": "88ae695470f49eac4c879157661a8f8f91e51732"
   },
   {
    "rel": "own/Graetz, Geschichte der Juden/de/Heinrich Graetz, Geschichte der Juden von den ältesten Zeiten bis auf die Gegenwart, 11 Bände (Leipzig 1853–1876; Text nach zeno.org).json",

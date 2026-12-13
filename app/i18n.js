@@ -1717,6 +1717,8 @@
     'Gliederung des Buches öffnen': 'Open the outline of the book',
     'Reiter „Notizen“ öffnen': 'Open the “Notes” tab',
     'Im Verknüpfungs-Fenster zeigen': 'Show in the links panel',
+    'Scan dieser Seite auf archive.org öffnen': 'Open the scan of this page on archive.org',
+    'Gelehrte in diesem Abschnitt': 'Sages named in this passage',
     'Zu dieser Stelle ist nichts verzeichnet.': 'Nothing is recorded for this passage.',
     'Sefarias Verknüpfungen sind noch nicht heruntergeladen (Reiter „Herunterladen“ → Karte „4 · Verknüpfungen“); gezeigt wird, was Safran mitliefert.': 'Sefaria\'s links have not been downloaded yet (“Download” tab → card “4 · Links”); shown is what Safran ships with.',
     // ----- Karte -----

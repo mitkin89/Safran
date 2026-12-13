@@ -1,0 +1,344 @@
+{
+ "book": "Register zu Bachers Agada-Werken",
+ "title": "מפתחות לספרי האגדה של באכר",
+ "note": "Gliederung des Registers: Gelehrte (alphabetisch), Sachrubriken, Tradentenketten.",
+ "sections": [
+  {
+   "head": "Vorbemerkung",
+   "items": [
+    {
+     "ref": "1:1",
+     "text": "Vorbemerkung"
+    }
+   ]
+  },
+  {
+   "head": "Gelehrte",
+   "items": [
+    {
+     "ref": "2:1",
+     "text": "A"
+    },
+    {
+     "ref": "2:67",
+     "text": "Ẓ"
+    },
+    {
+     "ref": "2:68",
+     "text": "A"
+    },
+    {
+     "ref": "2:133",
+     "text": "Ẓ"
+    },
+    {
+     "ref": "2:135",
+     "text": "A"
+    },
+    {
+     "ref": "2:196",
+     "text": "B"
+    },
+    {
+     "ref": "2:241",
+     "text": "C"
+    },
+    {
+     "ref": "2:385",
+     "text": "D"
+    },
+    {
+     "ref": "2:424",
+     "text": "Ẓ"
+    },
+    {
+     "ref": "2:426",
+     "text": "E"
+    },
+    {
+     "ref": "2:476",
+     "text": "Ẓ"
+    },
+    {
+     "ref": "2:483",
+     "text": "F"
+    },
+    {
+     "ref": "2:484",
+     "text": "G"
+    },
+    {
+     "ref": "2:504",
+     "text": "H"
+    },
+    {
+     "ref": "2:544",
+     "text": "I"
+    },
+    {
+     "ref": "2:564",
+     "text": "J"
+    },
+    {
+     "ref": "2:861",
+     "text": "K"
+    },
+    {
+     "ref": "2:873",
+     "text": "L"
+    },
+    {
+     "ref": "2:892",
+     "text": "M"
+    },
+    {
+     "ref": "2:967",
+     "text": "N"
+    },
+    {
+     "ref": "2:1016",
+     "text": "O"
+    },
+    {
+     "ref": "2:1021",
+     "text": "P"
+    },
+    {
+     "ref": "2:1047",
+     "text": "R"
+    },
+    {
+     "ref": "2:1112",
+     "text": "S"
+    },
+    {
+     "ref": "2:1258",
+     "text": "T"
+    },
+    {
+     "ref": "2:1292",
+     "text": "Ẓ"
+    },
+    {
+     "ref": "2:1293",
+     "text": "U"
+    },
+    {
+     "ref": "2:1304",
+     "text": "Ẓ"
+    },
+    {
+     "ref": "2:1305",
+     "text": "U"
+    },
+    {
+     "ref": "2:1306",
+     "text": "V"
+    },
+    {
+     "ref": "2:1307",
+     "text": "Z"
+    }
+   ]
+  },
+  {
+   "head": "Sachrubrik: Exegetisches",
+   "items": [
+    {
+     "ref": "3:1",
+     "text": "Exegetisches (40)"
+    }
+   ]
+  },
+  {
+   "head": "Sachrubrik: Homiletisches",
+   "items": [
+    {
+     "ref": "4:1",
+     "text": "Homiletisches (40)"
+    }
+   ]
+  },
+  {
+   "head": "Sachrubrik: Zu den biblischen Personen und Erzählungen",
+   "items": [
+    {
+     "ref": "5:1",
+     "text": "Zu den biblischen Personen und Erzählungen (32)"
+    }
+   ]
+  },
+  {
+   "head": "Sachrubrik: Zu den biblischen Geboten",
+   "items": [
+    {
+     "ref": "6:1",
+     "text": "Zu den biblischen Geboten (17)"
+    }
+   ]
+  },
+  {
+   "head": "Sachrubrik: Sentenzen und Sprüche",
+   "items": [
+    {
+     "ref": "7:1",
+     "text": "Sentenzen und Sprüche (34)"
+    }
+   ]
+  },
+  {
+   "head": "Sachrubrik: Studium der Lehre",
+   "items": [
+    {
+     "ref": "8:1",
+     "text": "Studium der Lehre (34)"
+    }
+   ]
+  },
+  {
+   "head": "Sachrubrik: Gebet",
+   "items": [
+    {
+     "ref": "9:1",
+     "text": "Gebet (23)"
+    }
+   ]
+  },
+  {
+   "head": "Sachrubrik: Gott und Welt",
+   "items": [
+    {
+     "ref": "10:1",
+     "text": "Gott und Welt (24)"
+    }
+   ]
+  },
+  {
+   "head": "Sachrubrik: Eschatologisches und Messianisches",
+   "items": [
+    {
+     "ref": "11:1",
+     "text": "Eschatologisches und Messianisches (32)"
+    }
+   ]
+  },
+  {
+   "head": "Sachrubrik: Israel und die Völker",
+   "items": [
+    {
+     "ref": "12:1",
+     "text": "Israel und die Völker (36)"
+    }
+   ]
+  },
+  {
+   "head": "Sachrubrik: Gleichnisse",
+   "items": [
+    {
+     "ref": "13:1",
+     "text": "Gleichnisse (18)"
+    }
+   ]
+  },
+  {
+   "head": "Sachrubrik: Erzählungen und Sagen",
+   "items": [
+    {
+     "ref": "14:1",
+     "text": "Erzählungen und Sagen (8)"
+    }
+   ]
+  },
+  {
+   "head": "Sachrubrik: Pseudepigraphisches",
+   "items": [
+    {
+     "ref": "15:1",
+     "text": "Pseudepigraphisches (16)"
+    }
+   ]
+  },
+  {
+   "head": "Sachrubrik: Prooemien",
+   "items": [
+    {
+     "ref": "16:1",
+     "text": "Prooemien (13)"
+    }
+   ]
+  },
+  {
+   "head": "Tradentenketten",
+   "items": [
+    {
+     "ref": "17:2",
+     "text": "A"
+    },
+    {
+     "ref": "17:14",
+     "text": "B"
+    },
+    {
+     "ref": "17:15",
+     "text": "C"
+    },
+    {
+     "ref": "17:25",
+     "text": "D"
+    },
+    {
+     "ref": "17:26",
+     "text": "E"
+    },
+    {
+     "ref": "17:28",
+     "text": "H"
+    },
+    {
+     "ref": "17:30",
+     "text": "I"
+    },
+    {
+     "ref": "17:32",
+     "text": "J"
+    },
+    {
+     "ref": "17:51",
+     "text": "K"
+    },
+    {
+     "ref": "17:52",
+     "text": "L"
+    },
+    {
+     "ref": "17:53",
+     "text": "M"
+    },
+    {
+     "ref": "17:57",
+     "text": "N"
+    },
+    {
+     "ref": "17:59",
+     "text": "P"
+    },
+    {
+     "ref": "17:60",
+     "text": "R"
+    },
+    {
+     "ref": "17:63",
+     "text": "S"
+    },
+    {
+     "ref": "17:70",
+     "text": "T"
+    },
+    {
+     "ref": "17:72",
+     "text": "Z"
+    }
+   ]
+  }
+ ]
+}

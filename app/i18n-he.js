@@ -281,6 +281,8 @@ window.I18N_HE = {
 "Gliederung des Buches öffnen": "פתיחת מבנה הספר",
 "Reiter „Notizen“ öffnen": "פתיחת הלשונית „הערות“",
 "Im Verknüpfungs-Fenster zeigen": "הצגה בחלונית הקישורים",
+"Scan dieser Seite auf archive.org öffnen": "פתיחת הסריקה של עמוד זה ב־archive.org",
+"Gelehrte in diesem Abschnitt": "חכמים הנזכרים בקטע זה",
 "Zu dieser Stelle ist nichts verzeichnet.": "אין נתונים למקום זה.",
 "Sefarias Verknüpfungen sind noch nicht heruntergeladen (Reiter „Herunterladen“ → Karte „4 · Verknüpfungen“); gezeigt wird, was Safran mitliefert.": "הקישורים של Sefaria עדיין לא הורדו (לשונית „הורדה“ ← כרטיס „4 · קישורים“); מוצג מה שמגיע עם Safran.",
 "Alle Formen (Tabelle)": "כל הצורות (טבלה)",

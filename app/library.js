@@ -2979,6 +2979,15 @@
       a.title = ok ? (a.dataset.oref ? linksUI.versNote(a) : a.dataset.sref) : I18N.t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).');
     });
   }, true);
+  // Bacher: ein Seitenzeichen „[S. 45]“ / „[II, S. 45]“ im Lesetext öffnet die Scan-Seite auf archive.org (zum Prüfen der Transkription)
+  const BACHER_SCANS = { 'Agada der Tannaiten': { I: 'dieagadadertanna0000bach', II: 'dieagadadertanna0002bach_z3f7' },
+    'Agada der palästinensischen Amoräer': { I: 'dieagadaderpal01bach', II: '11838573bsb', III: '11838574bsb' },
+    'Agada der babylonischen Amoräer': { I: 'dieagadaderbabyl00bach' }, 'Agada der Tannaiten und Amoräer, Bibelstellenregister': { I: 'dieagadadertanna00bach' },
+    'Exegetische Terminologie der jüdischen Traditionsliteratur': { I: 'dieltestetermino00bach', II: 'dieexegetischete0000bach_d7k2' },
+    'Agada der Gelehrten': { I: 'rabbanandiegeleh00bachuoft' }, 'Tradition und Tradenten': { I: 'traditionundtrad00bach' } };
+  const bacherScan = el => { const sm = el && el.closest && el.closest('#rOut small'); const sc = sm && view && view.group && BACHER_SCANS[view.group.title]; const m = sc && sm.textContent.match(/^\[(?:(I{1,3}), )?S\. (\d+)\]$/); return m && sc[m[1] || 'I'] ? [sm, `https://archive.org/details/${sc[m[1] || 'I']}/page/${m[2]}/mode/1up`] : null; };
+  document.addEventListener('click', e => { const h = bacherScan(e.target); if (!h) return; e.preventDefault(); window.api?.openExternal?.(h[1]); });
+  document.addEventListener('mouseover', e => { const h = bacherScan(e.target); if (h && !h[0].title) { h[0].title = I18N.t('Scan dieser Seite auf archive.org öffnen'); h[0].style.cursor = 'pointer'; } });
   $('#dictOut').addEventListener('click', e => {
     const s = e.target.closest('.dsrc[data-sref]');
     if (s) {   // Quellenangabe im Artikel (z. B. „Rosh Hashanah 18b“): im Reader öffnen; Cmd/Strg + Klick = neuer Tab, Umschalt + Klick = im zweiten Fenster rechts
@@ -3728,6 +3737,15 @@
     for (const e of baIdx[w]) { if (e[0] <= k) hit = e; else break; }
     return hit ? { t: hit[1], head: hit[2], par: m[2] || '1', work: w } : null;
   }
+  let baRx = null; // Namen aus Guttmanns Register (bacher-rabbis-data.js) als ein Suchmuster, längste Form zuerst
+  function baRabbis(text) { // -> [[Person, hebräische Form]] in der Reihenfolge des ersten Vorkommens, jede Person einmal
+    const R = window.BACHER_RABBIS; if (!R) return [];
+    if (!baRx) { const forms = R.he.map(x => x[0]).sort((a, b) => b.length - a.length); baRx = { re: new RegExp(`(?<![\u05d0-\u05ea])[ודלהבכמש]?(${forms.map(f => f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\u05d0-\u05ea]| (?:בן|בר|ב"ר|בריה|ברבי) )`, 'g'), of: new Map(R.he) }; }
+    const t = String(text).replace(/[\u0591-\u05c7]/g, '').replace(/[׳’ʼ]/g, "'").replace(/״/g, '"').replace(/(^|[^\u05d0-\u05ea])([ודלהבכמש]?)ר' /g, '$1$2רבי ').replace(/\s+/g, ' ');
+    const seen = new Map(); let m; baRx.re.lastIndex = 0;
+    while ((m = baRx.re.exec(t))) { const i = baRx.of.get(m[1]); if (i != null && !seen.has(i)) seen.set(i, m[1]); }
+    return [...seen];
+  }
   let loOl, loIdx = null; // Gliederung von Löw, Flora der Juden (wird beim ersten Bedarf geladen)
   function loLabel(ref) { // „Flora der Juden 5:117“ -> { t: '5. Weinstock. (S. 67)', head: 'Ampelidaceae', par: 117 }
     if (!loOl) return null;
@@ -3917,7 +3935,7 @@
     return items.slice(0, cap).join('') + `<div class="apMore" hidden>${rest.join('')}${items.length > 200 ? `<div class="muted ent">… ${esc(I18N.t('{} weitere (alle anzeigen)', (items.length - 200).toLocaleString(I18N.loc)))}</div>` : ''}</div><button type="button" class="apMoreB" data-n="${items.length - cap}">${esc(I18N.t('+ {} weitere', (items.length - cap).toLocaleString(I18N.loc)))}</button>`;
   };
   // Fach mit Werkgruppen: je Gruppe eine Überschrift mit Zähler, die ersten zwei Einträge sichtbar, der Rest klappt mit „weitere“ auf
-  const apGrouped = items => window.Passage.RGROUPS.map(g => { const xs = items.filter((_, i) => items.grp[i] === g); return xs.length ? `<h5 class="apGrp">${esc(I18N.t(g))} <small>${xs.length.toLocaleString(I18N.loc)}</small></h5>${apList(xs, 2)}` : ''; }).join('');
+  const apGrouped = items => (items.grpOrder || window.Passage.RGROUPS).map(g => { const xs = items.filter((_, i) => items.grp[i] === g); return xs.length ? `<h5 class="apGrp">${esc(I18N.t(g))} <small>${xs.length.toLocaleString(I18N.loc)}</small></h5>${apList(xs, 2)}` : ''; }).join('');
   // ein Markierer für Bezüge, Personen und Dinge (library-referents.js)
   const refShared = () => window.LibraryReferents.shared({ root: $('#rOut'), context: () => { const vw = view, c = apChap(vw?.sections?.[vw.idx]); return vw?.group && /^\d+$/.test(c || '') ? { book: vw.group.title, chap: c } : null; }, westminsterWords: row => { const tan = [...row.querySelectorAll('.cell[data-mt="1"]')].map(c => [...c.querySelectorAll('.w[data-m]')]); if (tan.length) return tan; // Mischna (Kaufmann) und Tosefta (Wien): Wörter in Reihenfolge der Handschrift
     return [...row.querySelectorAll('.cell[data-mishnah-morph-ready="1"]')].filter(c => /pointing read from the manuscript images/.test(c.dataset.rel || '')).map(c => [...c.querySelectorAll('.mhw')]).concat([...row.querySelectorAll('.cell')].filter(c => c.querySelector('.tosefta-word')).map(c => [...c.querySelectorAll('.tosefta-word')])); } });
@@ -4114,8 +4132,24 @@
       for (const w of new Set(cl.bacher.map(x => baWork(x.other)).filter(Boolean))) if (baOl[w] === undefined) { baOl[w] = null; outlineUI.olOwn(w).then(o => { baOl[w] = o || null; delete baIdx[w]; if (o) apSoon(); }).catch(() => {}); }
       const works = window.Passage.BACHER_WORKS || [P.BACHER];
       const pos = r => { const w = baWork(r), m = String(r).slice(w.length + 1).match(/^(\d+):?(\d+)?/); return m ? [works.indexOf(w), +m[1], +(m[2] || 1)] : [0, 0, 0]; };
-      boxes.bacher = cl.bacher.slice().sort((a, b) => { const p = pos(a.other), q = pos(b.other); return p[0] - q[0] || p[1] - q[1] || p[2] - q[2]; })
-        .map(x => { const k = baLabel(x.other); return ent(x, k ? esc(k.t) + ' · ' + esc(I18N.t('Abs. {}', k.par)) : '', [vTag(x), k && BA_SHORT[k.work], k && !k.t.startsWith(k.head.replace(/^[IV]+ · /, '')) && k.head].filter(Boolean).join(' · '), false); });
+      { // nach Werk und Gelehrtem (Kapitel) gruppiert; im Eintrag die Rubrik („Exegetisches …“) und der Absatz
+        const xs = cl.bacher.slice().sort((a, b) => { const p = pos(a.other), q = pos(b.other); return p[0] - q[0] || p[1] - q[1] || p[2] - q[2]; });
+        const grp = [], order = [];
+        boxes.bacher = xs.map(x => { const k = baLabel(x.other), w = baWork(x.other);
+          const g = [BA_SHORT[w] || w, k && k.head].filter(Boolean).join(' · '); grp.push(g); if (!order.includes(g)) order.push(g);
+          return ent(x, k ? esc(k.t === k.head ? I18N.t('Abs. {}', k.par) : k.t + ' · ' + I18N.t('Abs. {}', k.par)) : '', vTag(x), false); });
+        // Gelehrte, deren Name in diesem Abschnitt von Talmud oder Midrasch steht: Bachers Kapitel über sie (bacher-rabbis-data.js)
+        if (/^(Talmud|Midrash)$/.test((g.cats && g.cats[0]) || '')) {
+          const R = window.BACHER_RABBIS;
+          if (!R) { if (!AP.brLoad) AP.brLoad = window.loadScript('bacher-rabbis-data.js', () => window.BACHER_RABBIS).then(() => apSoon()).catch(() => { AP.brLoad = null; }); }
+          else {
+            const rows = whole ? $$('#rOut .row[data-l]') : [row];
+            const hits = baRabbis(rows.map(r => r.textContent).join(' ')), gn = I18N.t('Gelehrte in diesem Abschnitt');
+            for (const [i, he] of hits) for (const [ref, lab] of R.p[i][2]) { boxes.bacher.push(ent({ other: ref }, esc(R.p[i][0]) + ` <span dir="rtl">${esc(he)}</span>`, lab, false)); grp.push(gn); if (!order.includes(gn)) order.push(gn); }
+          }
+        }
+        if (order.length > 1) { boxes.bacher.grp = grp; boxes.bacher.grpOrder = order; }
+      }
     }
     { // Löw, Flora der Juden: Pflanze bzw. Abschnitt (aus der Gliederung) und Absatz
       if (cl.loew.length && loOl === undefined) { loOl = null; outlineUI.olOwn(P.LOEW).then(o => { loOl = o || null; loIdx = null; if (o) apSoon(); }).catch(() => {}); }
