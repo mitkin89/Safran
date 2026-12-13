@@ -63,21 +63,111 @@ function create(host){
  const noteDetails=(a,sig)=>{const A=window.MishnahAnnotations;if(!A)return Object.entries(a.attrs).map(([k,v])=>k+'='+v).join(' · ');return A.describe(a,sig).details.map(x=>typeof x==='object'?x.count+' '+(window.I18N?.textCrit?.('Zeichen')??'Zeichen'):x).join(' · ');};
  const noteLine=(a,sig)=>{const d=window.MishnahAnnotations?.describe(a,sig),text=a.tag==='gap'||a.tag==='space'?'':a.text||'',details=noteDetails(a,sig);return '<p class="mka-row mka-c-'+esc(d?.category||'script')+'">'+esc(annotationLabel(a))+(a.expansion?': <bdi lang="he" dir="rtl">'+esc(a.text)+'</bdi> → <bdi lang="he" dir="rtl">'+esc(a.expansion)+'</bdi>':text?(a.tag==='note'?': <span lang="en">'+esc(text)+'</span>':': <bdi lang="he" dir="rtl">'+esc(text)+'</bdi>'):'')+(details?' <small>('+esc(details)+')</small>':'')+'</p>';};
  const words=(sig,pairs)=>pairs.map(([ref,i])=>data.witnesses[sig].units[ref].words[i].text).join(' ');
- const contextButton=(sig,refs)=>projected()&&sig==='K'?'<span class="tc-witness-label" title="'+esc(derived()?currentLabel():'Kaufmann · vokalisierte Lesefassung')+'">'+esc(derived()?(data.source.versionTitle===SCAFFOLD_VERSION?'Kaufmann · Digital Mishnah':data.source.versionTitle===IMAGE_VERSION?'Kaufmann · Bild-Punktierung':data.source.versionTitle===ACCORDANCE_VERSION?'Kaufmann · Accordance (vorl.)':'Kaufmann · nach Be’eri'):'Kaufmann · vokalisiert')+'</span>':'<button type="button" class="tc-source tc-witness-label" data-tc-mishnah="'+esc(sig+'|'+refs.join(','))+'" aria-label="'+esc('Quellenbeleg und Kontext anzeigen')+'" title="'+esc(sig==='K'?'Kaufmann':sig==='D'?'Kaufmann · Digital Mishnah':sig==='P'?'Parma':'Cambridge')+'">'+esc(sig==='K'?'Kaufmann':sig==='D'?'Kaufmann · Digital Mishnah':sig==='P'?'Parma':'Cambridge')+'</button>';
+ const contextButton=(sig,refs,pairs=[])=>projected()&&sig==='K'?'<span class="tc-witness-label" title="'+esc(derived()?currentLabel():'Kaufmann · vokalisierte Lesefassung')+'">'+esc(derived()?(data.source.versionTitle===SCAFFOLD_VERSION?'Kaufmann · Digital Mishnah':data.source.versionTitle===IMAGE_VERSION?'Kaufmann · Bild-Punktierung':data.source.versionTitle===ACCORDANCE_VERSION?'Kaufmann · Accordance (vorl.)':'Kaufmann · nach Be’eri'):'Kaufmann · vokalisiert')+'</span>':'<button type="button" class="tc-source tc-witness-label" data-tc-mishnah="'+esc(sig+'|'+refs.join(','))+'" '+(pairs.length?'data-tc-mishnah-span="'+esc(JSON.stringify(pairs))+'" ':'')+'aria-label="'+esc('Quellenbeleg und Kontext anzeigen')+'" title="'+esc(sig==='K'?'Kaufmann':sig==='D'?'Kaufmann · Digital Mishnah':sig==='P'?'Parma':'Cambridge')+'">'+esc(sig==='K'?'Kaufmann':sig==='D'?'Kaufmann · Digital Mishnah':sig==='P'?'Parma':'Cambridge')+'</button>';
+ // Only fold attested pairs. A general deletion of yod/waw can change the word.
+ const spellings=new Map([
+  ['ליקרות','לקרות'],['מצוותן','מצותן'],['הראשונה','הראשנה'],['ייטו','יטו'],
+  ['שלוש','שלש'],['בשלוש','בשלש'],['שלושה','שלשה'],['שלושים','שלשים'],
+  ['ניכנס','נכנס'],['הכיפורים','הכפורים'],['ואיברים','ואברים']
+ ]);
+ const abbreviations=new Map([
+  ["אמ'","אמר"],["אומ'","אומר"],["או'","אומר"],["חכמ'","חכמים"],
+  ["ישרא'","ישראל"],["גמליא'","גמליאל"],["לומ'","לומר"]
+ ]);
+ const plurals=new Set(['נכנסים','מלכים','טהורים','טמאים','אברים','ואברים','שוכבים','הנאכלים']);
+ function readingKind(record,before,after,uncertain){
+  if(uncertain)return 'Beschädigt / unsicher';
+  if(record.operation==='insert')return 'Zusatz';
+  if(record.operation==='delete')return 'Mögliche Auslassung';
+  if(before!==after&&record.base.length>1&&before.split(' ').sort().join(' ')===after.split(' ').sort().join(' '))return 'Wortfolge';
+  if(spellings.get(before)===after||spellings.get(after)===before)return 'Schreibweise';
+  const a=before.replace(/[׳’]/g,"'"),b=after.replace(/[׳’]/g,"'");
+  if(before!==after&&(a===b||abbreviations.get(a)===b||abbreviations.get(b)===a))return 'Abkürzung';
+  if(plurals.has(a)&&a.slice(0,-1)+'ן'===b||plurals.has(b)&&b.slice(0,-1)+'ן'===a)return 'Pluralendung';
+  return 'Form / Wortlaut';
+ }
+ function apparatusGroups(ch,enabled){
+  const byRef=new Map();
+  for(const sig of enabled.filter(s=>s!=='K')){
+   const chapter=data.interlinear.chapters[ch]?.[sig];
+   if(!chapter||chapter.unavailable)continue;
+   const doubtfulBase=new Set(),doubtfulReading=new Set();
+   for(const link of chapter.links){
+    if(!link.uncertain)continue;
+    for(const pair of link.base)doubtfulBase.add(pair.join('|'));
+    for(const pair of link.reading)doubtfulReading.add(pair.join('|'));
+   }
+   for(const open of chapter.open)doubtfulReading.add(open.reading.join('|'));
+   for(const record of data.records){
+    if(record.witness!==sig||!record.ref.startsWith(ch+':'))continue;
+    const uncertain=record.uncertain||record.base.some(p=>doubtfulBase.has(p.join('|')))||
+      record.reading.some(p=>doubtfulReading.has(p.join('|')));
+    const before=words('K',record.base),after=words(sig,record.reading);
+    const kind=readingKind(record,before,after,uncertain);
+    const layer=uncertain?'uncertain':kind==='Abkürzung'||kind==='Schreibweise'?'spelling':'text';
+    if(!byRef.has(record.ref))byRef.set(record.ref,new Map());
+    const groups=byRef.get(record.ref);
+    // Group only identical Kaufmann spans or the exact same insertion point.
+    const key=JSON.stringify([layer,record.base.length?record.base:record.after]);
+    if(!groups.has(key))groups.set(key,{layer,record,before,readings:[]});
+    groups.get(key).readings.push({record,kind,after});
+   }
+  }
+  return byRef;
+ }
+ function apparatusLocus({layer,record,before,readings},base){
+  const word=before||base.words[record.after]?.text;
+  const prefix=before?'':esc(word?'Nach':'Am Anfang')+' ';
+  const pairs=before?record.base:[[record.ref,record.after]];
+  const refs=[...new Set(pairs.map(([ref])=>ref))];
+  const heading=prefix+(word?'<button type="button" class="tc-source tc-mishnah-lemma" title="'+esc('Quellenbeleg und Kontext anzeigen')+
+   '" data-tc-mishnah="K|'+esc(refs.join(','))+'" data-tc-mishnah-span="'+esc(JSON.stringify(pairs))+
+   '"><bdi dir="rtl" lang="he">'+esc(word)+'</bdi></button>':'');
+  const entries=readings.map(({record:r,kind,after})=>{
+   const source=contextButton(r.witness,r.sourceRefs,r.reading);
+   const reading='<bdi dir="rtl" lang="he" class="'+(layer==='uncertain'?'muted':'mt-diff')+'">'+esc(after||'—')+'</bdi>';
+   return '<article class="tc-entry tc-mishnah-entry"><div class="tc-mishnah-reading">'+source+' '+reading+
+    ' <small class="muted">'+esc(kind)+'</small></div></article>';
+  }).join('');
+  return '<section class="tc-locus" data-kind="'+layer+'"><h4 class="tc-locus-title">'+heading+
+   '</h4><div class="tc-locus-readings">'+entries+'</div></section>';
+ }
+ function apparatusNotes(ref,enabled){
+  const corrections=[],other=[];
+  for(const sig of enabled){
+   const refs=sig==='K'?[ref]:data.verses[ref].witnessRefs[sig]||[];
+   for(const sourceRef of refs){
+    const unit=data.witnesses[sig].units[sourceRef];
+    if(!unit)continue;
+    for(const note of unit.annotations){
+     const change=note.tag==='del'||(note.tag==='add'&&note.attrs.type!=='comm'&&note.attrs.place!=='implied'&&/[א-ת]/.test(note.text));
+     if(!change&&(sig!=='K'||note.tag==='choice'))continue;
+     const location=sig==='K'?'':' <small>'+esc(sourceRef)+'</small>';
+     const line=noteLine(note,sig).replace(/^<p[^>]*>|<\/p>$/g,'');
+     (change?corrections:other).push('<div class="tc-mishnah-annotation">'+contextButton(sig,[sourceRef])+location+' '+line+'</div>');
+    }
+   }
+  }
+  return {corrections,other};
+ }
  function apparatus(ch,refs,enabled){
   const head='<p class="tc-credit">'+esc('Bezugstext: Kaufmann A50 · maschineller Vergleich')+' <abbr class="ab" tabindex="0" title="'+esc('Lesestand mit Nachträgen und Ergänzungen; Abkürzungen bleiben erhalten. Referenzzählung der Transkriptionen, noch kein geprüfter Abgleich mit der Lesefassung. Keine vollständig geprüfte kritische Edition.')+'">ⓘ</abbr></p>';
+  const byRef=apparatusGroups(ch,enabled);
+  const section=(label,items,open=false)=>items.length?'<details class="tc-locus-detail"'+(open?' open':'')+'><summary>'+
+   esc(label)+' ('+items.length+')</summary>'+items.join('')+'</details>':'';
   return head+refs.map(ref=>{
    const base=data.witnesses.K.units[ref];if(!base)return unbased(ch,ref,enabled);
    const sources=contextButton('K',[ref])+enabled.filter(s=>s!=='K').map(sig=>contextButton(sig,data.verses[ref].witnessRefs[sig]||[])).join(' ');
-   const rs=data.records.filter(r=>r.ref===ref&&enabled.includes(r.witness));
-   const loci=rs.map(r=>{
-    const before=words('K',r.base),after=words(r.witness,r.reading),title=before||'Zusatz nach '+(base.words[r.after]?.text||'—');
-    const status=r.uncertain?'Unsichere Zuordnung / beschädigter Text':r.operation==='delete'?'Auslassung (maschineller Vergleich)':r.operation==='insert'?'Zusatz (maschineller Vergleich)':'Form- oder Wortlautunterschied (maschinell)';
-    const short=r.uncertain?'Beschädigt / unsicher':r.operation==='delete'?'Auslassung':r.operation==='insert'?'Zusatz':'Form / Wortlaut';
-    return '<section class="tc-locus"><h4 class="tc-locus-title"><bdi dir="rtl" lang="he">'+esc(title)+'</bdi></h4><div class="tc-locus-readings"><article class="tc-entry tc-mishnah-entry"><div class="tc-note-text">'+contextButton(r.witness,r.sourceRefs)+' <bdi dir="rtl" lang="he" class="'+(r.uncertain?'muted':'mt-diff')+'">'+esc(after||'—')+'</bdi> <abbr class="ab muted" title="'+esc(status)+'">'+esc(short)+'</abbr></div></article></div></section>';
-   }).join('');
-   const annotations=base.annotations.filter(a=>a.tag!=='choice').map(a=>'<div class="tc-mishnah-annotation">'+contextButton('K',[ref])+' '+noteLine(a,'K').replace(/^<p[^>]*>|<\/p>$/g,'')+'</div>').join('');
-   return '<section class="tc-reader-verse" data-rows="'+ref.split(':')[1]+'"><div class="tc-verse-summary">'+esc(title()+' '+ref+' · Kaufmann')+' · '+rs.length+' '+esc('Vergleichshinweise')+'</div><div class="tc-mishnah-sources">'+sources+'</div>'+loci+annotations+'</section>';
+   const groups=Array.from(byRef.get(ref)?.values()||[]);
+   const position=g=>g.record.base.length?g.record.base[0][1]:g.record.after+0.5;
+   groups.sort((a,b)=>position(a)-position(b));
+   const layers={text:[],spelling:[],uncertain:[]};
+   for(const group of groups)layers[group.layer].push(apparatusLocus(group,base));
+   const notes=apparatusNotes(ref,enabled);
+   return '<section class="tc-reader-verse" data-rows="'+ref.split(':')[1]+'"><div class="tc-verse-summary">'+esc(title()+' '+ref+' · Kaufmann')+
+    '</div><div class="tc-mishnah-sources">'+sources+'</div>'+layers.text.join('')+
+    section('Streichungen und Nachträge',notes.corrections,true)+section('Schreibweisen und Abkürzungen',layers.spelling)+
+    section('Unsichere Zuordnungen und Textschäden',layers.uncertain)+section('Weitere Quellenzeichen in Kaufmann',notes.other)+'</section>';
   }).join('')+'<p class="tc-credit">Digital Mishnah · Hayim Lapin / Meyerhoff Center · CC BY 4.0. '+esc('Eigene Handschriftenzählungen und Original-TEI bleiben erhalten. Quellenkontext über den Zeugensiglen.')+'</p>';
  }
  const name=s=>s==='K'?'Kaufmann':s==='D'?'Kaufmann · Digital Mishnah':s==='P'?'Parma':'Cambridge';
@@ -180,6 +270,16 @@ function create(host){
   return notice+(mode==='apparatus'?apparatus(ch,refs,enabled):mode==='tosefta'?tosefta(ch,refs):interlinear(ch,refs,enabled));
  }
  function contextText(u,ref,anchor){
+  if(anchor.dataset.tcMishnahSpan){
+   const indices=new Set(JSON.parse(anchor.dataset.tcMishnahSpan).filter(([r])=>r===ref).map(([,i])=>i));
+   let html='',offset=0;
+   for(const i of indices){
+    const w=u.words[i];
+    html+=esc(u.offsetText.slice(offset,w.start))+'<mark>'+esc(u.offsetText.slice(w.start,w.end))+'</mark>';
+    offset=w.end;
+   }
+   return html+esc(u.offsetText.slice(offset));
+  }
   const [r,i]=String(anchor.dataset.tcMishnahWord||'').split('|'),w=r===ref?u.words[+i]:null;
   if(!w||!Number.isInteger(w.start))return esc(u.text);
   return esc(u.offsetText.slice(0,w.start))+'<mark>'+esc(u.offsetText.slice(w.start,w.end))+'</mark>'+esc(u.offsetText.slice(w.end));

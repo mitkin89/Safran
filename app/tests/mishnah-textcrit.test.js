@@ -120,3 +120,28 @@ test('An intact word beside a gap keeps its normal variant colour',async()=>{
  const intact=words.find(m=>m[3]==='מוטל');assert(intact);assert(!intact[1].includes('muted'));
  const fragment=words.find(m=>m[3]==='שמ');assert(fragment);assert(fragment[1].includes('muted'));
 });
+
+test('apparatus groups witnesses by Kaufmann position and distinguishes damage, spelling and corrections',async()=>{
+ const data=fixture(),scope={window:{}};
+ for(const file of ['mishnah-annotations','library-mishnah-textcrit']){
+  vm.runInNewContext(fs.readFileSync(require.resolve('../'+file+'.js'),'utf8'),scope);
+ }
+ const ui=scope.window.LibraryMishnahTextCrit.create({esc:s=>String(s).replace(/"/g,'&quot;'),load:async()=>data});
+ await ui.load();
+ const html=ui.render(1,['1:1'],['K','P','C'],'apparatus');
+ const loci=html.match(/<section class="tc-locus"[^]*?<\/section>/g);
+ const spelling=loci.find(l=>l.includes('ליקרות'));
+ assert.match(spelling,/data-kind="spelling"/);
+ assert.equal((spelling.match(/>לקרות</g)||[]).length,2);
+ assert.match(html,/נכנסין[^]*?Pluralendung/);
+ assert.equal((html.match(/ואכילת פסחים/g)||[]).length,2);
+ const damaged=loci.find(l=>l.includes('>השחר<')&&l.includes('>—<'));
+ assert.match(damaged,/data-kind="uncertain"/);
+ assert(!damaged.includes('Auslassung'));
+ const parma=ui.render(1,['1:2'],['K','P'],'apparatus');
+ assert.match(parma,/Nach [^]*?לכרתן[^]*?וגומרה[^]*?Zusatz/);
+ assert(!parma.includes('Cambridge'));
+ const position=parma.match(/data-tc-mishnah-span="([^"]+)"[^>]*>Parma<\/button> <bdi[^>]*>וגומרה</);
+ const preview=ui.preview({dataset:{tcMishnah:'P|1:2',tcMishnahSpan:position[1].replace(/&quot;/g,'"')}});
+ assert(preview.includes('<mark>וגומרה</mark>'));
+});
