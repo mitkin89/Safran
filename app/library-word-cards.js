@@ -24,6 +24,7 @@ window.LibraryWordCards = (() => {
     host.$('#fmHead').innerHTML='<span class="fmLem" dir="auto">'+host.esc(head)+'</span>'+(mishnah?.gloss?'<span class="fmGloss">'+host.esc(mishnah.gloss)+'</span>':'')+'<button type="button" class="wdict" data-q="'+host.esc(head)+'">'+host.esc(I18N.t('Im Wörterbuch nachschlagen'))+'</button>';
     host.$('#wcBody').replaceChildren();host.$('#fmBody').replaceChildren();host.$('#fmConcordanceBody').replaceChildren();fmShowTab(tab);
     if(!greek)corpusCategories(head,token);
+    {const mo=mishnah?.morph;if(!greek&&(!mo||(typeof mo==='string'?/^H?Np/.test(mo):[].concat(mo.pos||[]).includes('Eigenname'))))corpusBacher(head,token);}
     if(!greek&&!mishnah?.gloss)corpusGloss(head,mishnah?.morph,token);
     await corpora.attach({head,greek,only:true,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:'Mishnah',edition:mishnah.edition}:null)},()=>token===wcToken);
     if(token===wcToken)fmShowTab(tab);
@@ -55,6 +56,28 @@ window.LibraryWordCards = (() => {
     head_.insertAdjacentHTML('beforeend',`<span class="fmCats">${parts.join(' · ')}</span>`);
     for(const b of head_.querySelectorAll('.fmCats .fmCat'))b.addEventListener('click',()=>b.dataset.code?host.openThings?.(b.dataset.code):b.dataset.sref&&host.jumpTo(b.dataset.sref));
     for(const a of head_.querySelectorAll('.fmLbRef'))a.addEventListener('click',ev=>{if(window.api?.openExternal){ev.preventDefault();window.api.openExternal(a.href);}});
+  }
+  // Eigennamen in Mischna und Tosefta: Bachers Kapitel über den Gelehrten (bacher-rabbis-data.js, aus Guttmanns Register);
+  // zuerst Gelehrte, die nur so heißen (רבי עקיבא), dann solche mit Zusatz (רבי אבא בר כהנא)
+  async function corpusBacher(head,token){
+    const fold=s=>String(s||'').normalize('NFD').replace(/[^א-ת ]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]).replace(/[אה](?= |$)/g,'א').trim(); // עקיבה = עקיבא
+    const R=await lazyScript('bacher-rabbis-data.js',()=>window.BACHER_RABBIS).catch(()=>null);
+    const h=fold(head),head_=host.$('#fmHead');if(!R||!h||h.includes(' ')||token!==wcToken||!head_||head_.querySelector('.fmBacher'))return;
+    const TITLE=/^(רבי|רבן|רב|מר)$/,exact=[],other=[],seen=new Set();
+    for(const [he,i] of R.he){
+      const ws=fold(he).split(' ').filter(w=>!TITLE.test(w));
+      if(!ws.includes(h))continue;
+      if(seen.has(i))continue;seen.add(i);
+      (ws.length===1?exact:other).push([he,i]);
+    }
+    if(!exact.length&&!other.length)return;
+    const e=host.esc,t=I18N.t;
+    const btn=([he,i])=>{const P=R.p[i];return P[2].map(([ref,lab])=>`<button type="button" class="fmCat fmCatBook" data-sref="${e(ref)}" title="${e(he+' · '+lab)}">${e(P[0])} <small class="muted">${e(lab)}</small></button>`).join(' ');};
+    const more=other.length>4?` <small class="muted">${e(t('+{} weitere',other.length-4))}</small>`:'';
+    const html=`<span class="fmCats fmBacher"><span class="fmCatSrc" title="${e(t('Bachers Kapitel über den Gelehrten (Agada der Tannaiten bzw. Amoräer), nach Guttmanns Namenregister'))}">${e(t('bei Bacher'))}:</span> `
+      +(exact.length?exact.map(btn).join(' '):'')+(exact.length&&other.length?` <span class="muted">·</span> `:'')+(other.length?`<span class="muted">${e(t(exact.length?'mit Zusatz':'Gelehrte mit diesem Namen'))}:</span> `+other.slice(0,4).map(btn).join(' ')+more:'')+`</span>`;
+    head_.insertAdjacentHTML('beforeend',html);
+    for(const b of head_.querySelectorAll('.fmBacher .fmCat'))b.addEventListener('click',()=>host.jumpTo(b.dataset.sref));
   }
   // Wie die deutschen Übersetzer das Wort meist wiedergeben (lemma-de.js, nur wo die maschinelle Kurzbedeutung dort kaum vorkommt)
   const usualDe = lemma => { const x = I18N.lang === 'de' && window.LEMMA_DE && window.LEMMA_DE[lemma]; return x ? `<span class="fmUsual muted" title="${host.esc(`Häufigste Wiedergabe bei Zunz, Philippson und Breuer: ${x[1]} von ${x[2]} Belegen. Die Kurzbedeutung davor ist maschinell aus dem englischen Lexikon (BDB) übersetzt.`)}">· meist übersetzt: ${host.esc(x[0])}</span>` : ''; };
