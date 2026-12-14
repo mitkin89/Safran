@@ -1,4 +1,4 @@
-"""Position-specific review of Shabbat 2a–3b, after the general Mishnah filter."""
+"""Position-specific review of Shabbat 2a–5b, after the general Mishnah filter."""
 import re
 
 from build_lexicon import reference
@@ -6,7 +6,7 @@ from gemara_analysis import reading
 from gemara_evidence import table
 
 STATUS = 'shabbat-context'
-PAGES = {'2a','2b','3a','3b'}
+PAGES = {'2a','2b','3a','3b','4a','4b','5a','5b'}
 
 
 def review(rows):

@@ -230,14 +230,36 @@ test('Shabbat displays the reviewed Gemara and skips the embedded Mishnah',()=>{
   assert.equal(reviewed('[4,4]',0,'שְׁנֵיהֶן').length,0);
   assert.match(reviewed('[3,10]',8,'עָסְקִינַן')[0].description,/Subjektklitikon/);
   assert.match(reviewed('[5,0]',16,'תְּשַׁיְּילֵיהּ')[0].description,/Pa‘el.*Präfixkonjugation.*Pronominalsuffix/);
-  let count=0;
+  assert.equal(reviewed('[6,4]',5,'מִחַיַּיב')[0].lemma,'חוב');
+  assert.equal(reviewed('[7,5]',14,'מְחַיֵּיב')[0].lemma,'חייב');
+  assert.equal(reviewed('[8,1]',12,'מִי')[0].lemma,'מי');
+  assert.equal(reviewed('[8,16]',12,'מֵי')[0].lemma,'מים');
+  assert.equal(reviewed('[9,4]',0,'שֶׁמֶן')[0].lemma,'שמן');
+  assert.equal(reviewed('[9,4]',12,'שֶׁמֶן').length,0);
+  assert.equal(reviewed('[10,0]',0,'מִידֵּי')[0].lemma,'מידי');
+  assert.equal(reviewed('[11,9]',24,'הַבִּקְעָה').length,0);
+  assert.equal(reviewed('[206,3]',22,'אָלֶ״ף')[0].gloss,'Buchstabe Alef');
+  assert.equal(reviewed('[313,1]',0,'וּמִדִּבְרֵיהֶם').length,0);
+  assert.equal(reviewed('[313,1]',6,'עוּלָּא')[0].lemma,'עולא');
+  assert.equal(reviewed('[313,1]',37,'אֲנָא')[0].gloss,'ich');
+  const pages=new Set();
+  let count=0, singles=0, total=0;
   for(const [addr,ids] of Object.entries(data.units)){
     const page=JSON.parse(addr)[0];
     for(const id of ids) if(id){
-      const inBatch=data.readings[id][1]==='shabbat-context';
-      assert.equal(inBatch,page>=2 && page<=5);
+      const [,status,options]=data.readings[id];
+      assert.ok(status.startsWith('shabbat-'));
+      assert.ok(options[0][0] && options[0][1] && options[0][4]);
+      pages.add(page);
+      total++;
+      const inBatch=status==='shabbat-context';
+      assert.equal(inBatch,page>=2 && page<=9);
       if(inBatch) count++;
+      if(status==='shabbat-terminal') singles++;
     }
   }
-  assert.equal(count,593);
+  assert.equal(total,106830);
+  assert.equal(singles,142);
+  assert.equal(pages.size,312);
+  assert.equal(count,1685);
 });

@@ -26,7 +26,7 @@ INFO = [
  'Die Blätter zählen Wortstellen. Die Detailtabellen enthalten eine Zeile je Lesart. Mehrere Lesarten teilen dieselbe Wortnummer und sind einzeln belegt. In Berakhot steht ein Arbeitsvorschlag zuerst.',
  'In Berakhot liegen zwei KI-Lesungen je Stelle vor. Außerhalb von 11a–17b wurden dieselben Vorschläge in unabhängiger Reihenfolge beurteilt und bei Bedarf ergänzt.',
  'In Berakhot wurden außerhalb von 11a–17b die Satzsprachen von zwei KI-Lesern verglichen. Das ist eine eigene Prüfung. Details enthält der separate Berakhot-Export.',
- 'In Schabbat 2a–3b wurden 593 Gemara-Wortstellen einzeln durch KI im Satz geprüft. Eine unabhängige zweite Lesung steht aus.',
+ 'Schabbat 2a–157b umfasst 1.827 einzelne KI-Lesungen. Alle übrigen Wortstellen sind automatische Vorschläge. Eine unabhängige Zweitlesung steht aus.',
  'Weitere Stellen beruhen auf maschinellen Vorschlägen oder vorhandenen Belegen. Ein Wörterbucheintrag belegt allein keine Satzfunktion.',
  'Bei Maʾagarim mit ergänzendem Formvorschlag ist das Lemma lokal belegt. Die Flexion ist anhand der Vokalisation ergänzt. Vergleiche belegen keine Satzbedeutung.',
  'Die gedruckte Seitenzahl bei Formvergleich verweist auf ein passendes Konsonantenmuster. Sie belegt keine eindeutige Flexion an dieser Stelle.',
@@ -88,8 +88,9 @@ def export(db, directory):
             pilot = sum(n for k,n in c.items() if k.startswith('pilot-') and k!='pilot-unresolved')
             found = c['academy']+c['variant']+c['corroborated']
             unknown = c['open']+c['pilot-unresolved']
-            other = size-c['excluded']-checked-pilot-found-unknown-c[SHABBAT]
-            start.write_row(nr,0,[title,size,c['excluded'],size-c['excluded'],checked,pilot,found,other,unknown,c[SHABBAT]],
+            singles = c[SHABBAT]+c['shabbat-terminal']
+            other = size-c['excluded']-checked-pilot-found-unknown-singles
+            start.write_row(nr,0,[title,size,c['excluded'],size-c['excluded'],checked,pilot,found,other,unknown,singles],
                             emphasis if title=='Gesamt' else None)
         for nr,line in enumerate(INFO,nr+2):
             start.merge_range(nr,0,nr,9,line,wrap)

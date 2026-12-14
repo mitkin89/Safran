@@ -18,6 +18,7 @@ from gemara_analysis import Analyzer, root_of
 from gemara_berakhot import Review, METHODS
 import gemara_review
 import gemara_shabbat
+import gemara_shabbat_context as sc
 from gemara_evidence import clean, evidence, js_value, neighborhoods, prepare, table
 
 LABELS = {
@@ -38,6 +39,7 @@ LABELS = {
 }
 LABELS.update({'ber-'+k:v+' · Vorschlag' for k,v in METHODS.items() if k not in ('double','prior')})
 LABELS.update(gemara_review.LABELS)
+LABELS.update(sc.LABELS)
 CHECKED = {'agree','resolved','ambiguous','partial'}
 SUPPLEMENT = CHECKED | {'formula','corroborated','additional','phrase','form','multiple','verse','syntax','compare','prefix'}
 SCHEMA = """
@@ -82,8 +84,11 @@ class Output:
     def write(self, book, analyzer, rows):
         title = book['title']
         shabbat = {}
+        model = None
         if title=='Shabbat':
             rows,shabbat = gemara_shabbat.review(rows)
+            rows = sc.outside_quotes(rows)
+            model = sc.make_model(rows,shabbat)
         review = Review() if title=='Berakhot' else None
         sentences = gemara_review.SentenceReview() if review else None
         slug = re.sub('[^a-z0-9]+','-',title.lower()).strip('-')
@@ -94,9 +99,10 @@ class Output:
         eligible = sum(sum(bool(w) for w in raw) for raw,_,_ in rows.values())
         tid = self.db.execute('INSERT INTO traktat(titel,text_hash,woerter,ausgeschlossen) VALUES(?,?,?,?)',
                               (title,book['textHash'],total,total-eligible)).lastrowid
-        labels = {k:v for k,v in LABELS.items() if k!=gemara_shabbat.STATUS and
+        labels = {k:v for k,v in LABELS.items() if k!=gemara_shabbat.STATUS and k not in sc.LABELS and
                   (review or k in SUPPLEMENT or k.startswith('pilot-'))}
         if shabbat:
+            labels.update(sc.LABELS)
             labels[gemara_shabbat.STATUS] = LABELS[gemara_shabbat.STATUS]
         observations, db_index, cards, units, stats = [], {}, {}, {}, Counter()
         for addr, (raw, stops, scripture) in rows.items():
@@ -105,12 +111,24 @@ class Output:
             records = {r[0]:(book['readings'][r[1]],r[-1]) for r in book['units'][addr][2]}
             contexts = {i:ctx['readings'][rid] for i,rid in ctx['units'].get(addr,())}
             ids = [0]*len(words)
+            later = {}
+            if model and daf not in gemara_shabbat.PAGES:
+                inputs = [None]*len(words)
+                for i,word in enumerate(raw):
+                    if word:
+                        record = records.get(i,(None,None))[0]
+                        result = analyzer.resolve(title,addr,i,word,*neighborhoods(words,stops,i),
+                                                  record,scripture.get(i),contexts.get(i))
+                        inputs[i] = (record,*result)
+                later = sc.analyze_segment(model,daf+':'+number,raw,words,stops,inputs)
             for i, word in enumerate(raw):
                 if not word:
                     continue
                 left, right = neighborhoods(words,stops,i)
                 record, witness = records.get(i,(None,None))
-                if (addr,i) in shabbat:
+                if i in later:
+                    status,options = later[i]
+                elif (addr,i) in shabbat:
                     status,options = gemara_shabbat.STATUS,(shabbat[addr,i],)
                 else:
                     status,options = analyzer.resolve(title,addr,i,word,left,right,record,scripture.get(i),contexts.get(i))
@@ -124,11 +142,13 @@ class Output:
                 key = (status,options,pages)
                 ident = db_index.setdefault(key,self.last+1+len(db_index))
                 observations.append((tid,daf,int(number),i+1,word,ident,witness))
-                if options and (review or status in SUPPLEMENT or status==gemara_shabbat.STATUS):
+                if options and (review or status in SUPPLEMENT or status==gemara_shabbat.STATUS or status in sc.LABELS):
                     entry = (words[i],status,options,pages)
                     ids[i] = cards.setdefault(entry,len(cards)+1)
             if any(ids):
                 units[addr] = ids
+        if model and model.passages:
+            raise ValueError(f'Unused Shabbat reading at {next(iter(model.passages))}')
         if stats.total()!=eligible or (title=='Berakhot' and sum(stats[k] for k in CHECKED)!=len(analyzer.checked)):
             raise ValueError((title,stats))
         self.db.executemany('INSERT INTO analyse VALUES(?,?,?)',
