@@ -3861,3 +3861,4 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #fmHead .rbList .psFam { margin: 4px 0 6px 18px; display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 12px; row-gap: 3px; }
 #fmHead .rbList .psFRow { display: contents; }
 #fmHead .rbList .psSep { margin: 0 6px; opacity: .5; }
+#fmHead .rbList .rbLink { color: var(--accent, #7aa2f7); text-decoration: none; } #fmHead .rbList .rbLink:hover { text-decoration: underline; }
