@@ -174,3 +174,24 @@ test('Berakhot keeps the verbal and nominal readings of עָנֵי apart',()=>{
   }
   assert.equal(at('[115,2]',26,'עָנֵי').analyses[0].gloss,'armer Mann');
 });
+
+test('follow-up distinguishes doubt, the final clause and the bricks of 61b',()=>{
+  const doubt = at('[5,27]',26,'מְסַפְּקָא').analyses[0];
+  assert.equal(doubt.morph,'AVpsfsa');
+  assert.match(doubt.note,/Sokoloff S. 827/);
+  const end = at('[2,9]',2,'סֵיפָא').analyses[0];
+  assert.equal(end.morph,'ANcfsd');
+  assert.match(end.note,/Siegal S. 57/);
+  const bricks = at('[121,15]',4,'לִבְנֵי').analyses[0];
+  assert.equal(bricks.lemma,'לבינתא');
+  assert.equal(bricks.gloss,'Ziegelsteine');
+  assert.match(bricks.note,/Sokoloff S. 617/);
+});
+
+test('the two opaque words in the formula on 62a remain visibly uncertain',()=>{
+  for (const [pos,word] of [[17,'תַּחִים'],[19,'תַּחְתִּים']]) {
+    const card = at('[122,21]',pos,word);
+    assert.match(card.badge,/unsichere Lesart/);
+    assert.match(card.analyses[0].gloss,/unklar/);
+  }
+});

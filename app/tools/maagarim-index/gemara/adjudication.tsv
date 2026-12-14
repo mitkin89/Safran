@@ -1,0 +1,1744 @@
+ref	word	hash	choice	decision	role	lemma	morph	gloss	subject	reason
+2a:10.3	סֵיפָא	b6cc540812796246	2	select	w	סוף	ANcfsd	die Schlussklausel	-	Vorangestelltes Thema vor דקתני. Sokoloff S. 795, Bedeutung 2, und Siegal S. 57 führen die Schlussklausel als Femininum.
+2a:13.1	מִלְּתָא	29adff54351030a5	1	keep	-	-	-	-	-	Vorangestelltes Objekt zu קמשמע לן, zwei Lemmaformen.
+2b:1.1	דִּילְמָא	de8845241bde7d63	1	keep	-	-	-	-	-	Vermutung eröffnet zugleich die Gegenfrage zur Dämmerung.
+2b:2.6	אִם	539ee641f474619a	2	keep	-	-	-	-	-	אם כן ist hebräische Formel im Aramäischen.
+2b:2.7	כֵּן	0cf4b112630e4ceb	2	keep	-	-	-	-	-	כן ergänzt die eingebettete Konditionalformel אם כן.
+2b:6.1	סֵיפָא	b6cc540812796246	2	select	s	סוף	ANcfsd	die Schlussklausel	-	Feminine Kongruenz mit פליגא. Sokoloff S. 795, Bedeutung 2, und Siegal S. 57 führen die Schlussklausel als Femininum.
+2b:6.4	אַמַּתְנִיתִין	ae0230f73bdedf61	1	keep	-	-	-	-	-	Verweis auf unsere Mischna, Endung auch erstarrt.
+2b:6.9	אַמַּתְנִיתִין	ae0230f73bdedf61	1	keep	-	-	-	-	-	Die Frage wiederholt denselben Bezug auf unsere Mischna.
+2b:19.13	אָמֵינָא	f6db1d3fe575c8aa	1	keep	-	-	-	ich meine	-	קא und אנא zeigen Partizip mit Sprecherklitikon.
+2b:19.20	אָמֵינָא	f6db1d3fe575c8aa	1	keep	-	-	-	ich meine	-	Wiederholtes אנא verdeutlicht den Sprecher der Gegenüberstellung.
+3a:8.29	סִימָנָא	eabcd943a7c6e09f	1	select	s	-	-	ein Zeichen	-	למה לי fragt nach der Notwendigkeit des Zeichens.
+3a:13.5	שְׁלֹשָׁה	fe25a2913427da7d	1	select	-	-	-	-	-	דברים verlangt die maskuline Zahlform שלשה.
+3a:14.32	חַיֶּיךָ	dc201a5e4565ab51	1	select	F	-	-	-	-	Bekräftigende Schwurformel parallel zu וחיי ראשך.
+3a:15.4	שְׁלֹשָׁה	fe25a2913427da7d	1	select	-	-	-	-	-	שלשה zählt die maskulinen דברים nach מפני.
+3b:3.5	לֵיכָּא	d4b4c08ea3c1e57d	1	keep	m	-	-	-	-	Verneinte Existenz eines Verdachts, kontrahiertes לא איכא.
+3b:8.5	לֵיכָּא	d4b4c08ea3c1e57d	1	keep	m	-	-	gibt es nicht	-	Negierte Existenz der Schädiger bei zwei Personen.
+3b:9.14	לֵיכָּא	d4b4c08ea3c1e57d	1	keep	m	-	-	-	-	ליכא steht im direkten Gegensatz zu איכא.
+3b:11.9	אִישׁ	03c1a98d01f2f541	1	select	s	-	-	-	-	מאה איש bildet mit Gideon das Subjekt.
+3b:15.26	שְׁתֵּי	9c74c72c6b37890e	1	select	-	-	-	-	-	Femininum im Status constructus vor משמרות.
+3b:16.4	מִשְׁמָרָה	ada1fa0fee8879fd	1	select	o	-	-	eine Nachtwache	-	Rückverweis durch להו beim Benennungsverb קרו.
+3b:28.26	אַלְמָא	c16bc841f67327e5	1	keep	-	-	-	-	-	אלמא führt die Schlussfolgerung aus כחצות ein.
+3b:28.27	מְסַפְּקָא	8d5dcf1489776b12	1	select	p	-	-	es ist ihm zweifelhaft	-	Sokoloff S. 827 führt מספקא ליה unter dem femininen passiven Paʿel-Partizip mit ל־ an. Das Suffix bezieht sich hier auf Mose.
+3b:29.31	מֵאֵלָיו	267086629f3a6f1e	1	select	-	-	-	-	-	מֵאֵלָיו enthält beide Präpositionen im festen Ausdruck.
+4a:1.7	אֵלּוּ	daf482cc9e1ad444	1	select	-	-	-	-	-	Rabbinisches אלו verweist auf אורים ותומים.
+4a:2.14	כְּרֵתִי״	c2acf2c958da1dd5	1	select	q	-	-	-	-	Zitierte Bezeichnung nach נקרא שמם.
+4a:2.15	וּ״פְלֵתִי״	5bdb3b5685bf02ba	1	select	q	-	-	-	-	Zweite zitierte Bezeichnung parallel zu כרתי.
+4a:5.8	לְאִתְּעוֹרֵי	4f204aff3c6cffa5	1	keep	-	-	-	-	-	Reflexives Erwachen, Stamm bei עור nicht eindeutig.
+4a:8.3	נַפְשִׁי	179d2d6079717b1f	1	select	-	-	-	mein Leben	-	נפש ist hier regulär feminines Objekt von שמרה.
+4b:10.3	סָבַר	e087bc449d8b2104	1	select	-	-	-	-	-	סָבַר ist perfektisch vokalisiert, Auffassung bleibt gegenwärtig.
+4b:12.3	סָבַר	e087bc449d8b2104	1	select	-	-	-	-	-	סָבַר mit Patach bezeichnet die vertretene Auffassung.
+4b:13.2	מָר	e10167141d7316a9	2	select	n	-	-	Mar	-	בריה דרבינא identifiziert den Gelehrten Mar.
+4b:18.5	בֵּית	a2fc155506d0f963	2	select	F	-	-	Bet	-	בית bezeichnet den zweiten Buchstaben des Alphabets.
+4b:22.29	הַנֹּפְלִים״	c7d75ba096797573	1	select	g	-	-	-	-	הנפלים ergänzt כל im zitierten Psalm.
+5a:2.55	סֶלָה״	1dedc733f0d22113	1	keep	j	-	-	-	-	Psalmenschluss mit funktional nicht eindeutig geklärtem סלה.
+5a:3.23	לֻחֹת״	67849f87c6a0c9a7	1	select	w	לוח	-	Tafeln	-	Zitiert לוחות aus der Verbindung לוחות האבן.
+5a:3.24	אֵלּוּ	daf482cc9e1ad444	1	select	-	-	-	-	-	אלו leitet die Deutung als Zehn Gebote ein.
+5a:4.14	שְׁתֵּי	9c74c72c6b37890e	1	select	-	-	-	-	-	שתי bestimmt die beiden Schneiden im Konstruktgefüge.
+5a:4.16	בְּיָדוֹ	261c375975a9b50f	1	select	-	-	-	-	-	יד ist regulär feminin, Suffix bezeichnet den Haltenden.
+5a:4.29	וְאִיתֵּימָא	78d13ec2ee3d49e2	1	keep	-	-	-	-	-	Alternative Zuschreibung an Rav Aschi, verbale Herkunft erkennbar.
+5a:5.36	וְקֶטֶב	31451b8ff1af4bcb	1	select	g	-	-	-	-	קטב ergänzt neben רשף das vorausgehende לחמי.
+5a:7.30	הַמַּחֲלָה	b1cf29c7ecac2559	1	select	o	-	-	Krankheit	-	Krankheit ist vorangestelltes Objekt zu לא אשים.
+5a:8.1	אָמַר	d92f7e1942be70f5	1	keep	-	-	-	-	-	אָמַר leitet einen hebräischen Lehrsatz mit aramäischer Zuschreibungsvariante ein.
+5a:8.4	וְאִיתֵּימָא	78d13ec2ee3d49e2	1	keep	-	-	-	-	-	איתימא führt Rabbi Chanina als weiteren Überlieferer an.
+5a:9.1	אָמַר	d92f7e1942be70f5	1	keep	-	-	-	-	-	Hebräischer Lehrsatz folgt der sprachlich gemischten Redeeinleitung.
+5a:9.3	וְאִיתֵּימָא	78d13ec2ee3d49e2	1	keep	-	-	-	-	-	Formel nennt Rav Chisda als alternativen Sprecher.
+5a:12.10	אָשָׁם	7c2d6ae377211b81	1	select	o	-	-	-	-	אשם ist die dargebrachte Gabe bei תשים.
+5a:12.11	נַפְשׁוֹ״	db41e3d6d770bc5c	1	select	s	-	-	-	-	Feminines נפשו passt zu תשים als dritter Person.
+5a:13.14	בְּיָדוֹ	261c375975a9b50f	1	select	-	-	-	bei ihm	-	Regulär feminines יד im Ausdruck für bleibenden Lernerfolg.
+5a:13.18	בְּיָדוֹ	4abaf2208e04db9b	1	select	-	-	-	durch seine Hand	-	Feminines יד mit Suffix im zitierten Jesajavers.
+5a:14.13	אֵלּוּ	daf482cc9e1ad444	1	select	-	-	-	-	-	אלו verweist gemeinsam mit הם auf die Leiden.
+5a:15.2	אָמַר	d92f7e1942be70f5	2	keep	-	-	-	-	-	וחד bildet den aramäischen Rahmen vor hebräischer Rede.
+5a:15.3	אֵלּוּ	daf482cc9e1ad444	1	select	-	-	-	-	-	Rabbinisches אלו weist zusammen mit הן auf יסורין.
+5a:16.11	אָמַר	d92f7e1942be70f5	2	keep	-	-	-	-	-	הכי rahmt die sprachlich offene Überlieferungsformel aramäisch.
+5a:19.1	וְהַיְינוּ	546d8752324e835b	1	keep	-	-	-	-	-	Rückverweis vor דרבי שמעון, auch als Partikel lesbar.
+5a:19.35	בְּמֶלַח	e7fd2062a4652e40	1	keep	-	-	-	beim Salz	-	Salz hat hier keine eigene eindeutige Genuskongruenz.
+5b:1.7	כׇּל	3ee80646e9defe19	1	select	-	-	-	-	-	Hebräisches כל regiert das suffigierte עונותיו.
+5b:2.25	וְכָבוֹד״	36ba30decea58550	1	select	-	-	-	-	-	כבוד steht als maskulines Schlussglied neben צדקה.
+5b:5.3	וְהָתַנְיָא	1ca6a89468a0d648	2	select	-	-	-	aber es wurde doch gelehrt	-	הא leitet den Einwand mit der Baraita ein.
+5b:5.6	שֶׁיֵּשׁ	94ad1b91310f3bf9	2	select	-	-	-	bei dem sich findet	-	יש bezeichnet das Vorliegen eines Krankheitszeichens.
+5b:9.10	אָמַר	d92f7e1942be70f5	2	select	-	-	-	-	-	והא und דין גרמא rahmen die Rede aramäisch.
+5b:11.18	שְׂכָרָן	86480ac4a659dc3c	1	select	s	-	-	der Lohn dafür	-	Zweites Subjekt zum elliptischen חביבין nach ולא.
+5b:14.12	בְּבֵית	54bbf2842d63de19	2	select	-	-	-	in einem Haus	-	אפל beschreibt das Haus als dunkel.
+5b:16.13	שְׂכָרָן	86480ac4a659dc3c	1	select	s	-	-	der Lohn dafür	-	Verneintes zweites Subjekt parallel zu הן.
+5b:18.6	דִּשְׁמִיעַ	911cb207711bf4ca	2	keep	-	-	-	dem zu Ohren gekommen ist	-	מלתא stützt feminine Kongruenz, Endung bleibt mehrdeutig.
+5b:18.8	מִלְּתָא	1cc7a297988788f6	1	select	s	-	-	eine Sache	-	מלתא ist das Gehörte beim passiven שמיע.
+5b:21.32	אִילֵּימָא	d671f411ffdb6766	1	keep	-	-	-	-	-	Hypothetische wörtliche Deutung mit verbaler Einleitungsformel.
+5b:21.41	וְאִיתֵּימָא	78d13ec2ee3d49e2	1	keep	-	-	-	-	-	Alternative Zuschreibung an Rabbi Jehoschua ben Levi.
+5b:23.6	אָמַר	d92f7e1942be70f5	1	keep	-	-	-	-	-	Aramäische Tradentenkette geht in hebräischen Lehrsatz über.
+5b:23.24	בָנִים״	5cbafda71f6b8a19	1	select	e	-	-	an Söhnen	-	Im Lehrbeweis bezeichnet בנים den Inhalt der Sättigung.
+5b:24.15	בִּטְנָם״	9daf416965a65580	1	select	o	-	-	-	-	בטנם ist das Gefüllte bei תמלא.
+6a:18.6	אֵשׁ	fe3a53c40923dbd8	2	select	-	-	-	Feuer des	-	אש steht als Leitwort vor דת.
+6a:19.14	נִקְרָא	d623a1ae70f7bdc4	2	select	-	-	-	ist ausgerufen worden	-	Bibelvers bezeichnet erfolgte Namensnennung mit resultierendem Zustand.
+6b:4.6	מִשּׁוּם	8cb4685db298c64c	1	select	l	-	-	weil	-	משום leitet mit ד die Begründung ein.
+6b:8.3	מְנָא	70599e431ad677fb	1	select	-	-	-	-	-	מנא לן fragt nach Abrahams Schriftbeleg.
+6b:24.7	אָמַר	d92f7e1942be70f5	2	keep	-	-	-	-	-	כי אתא rahmt אמר vor hebräischer Rede aramäisch.
+6b:26.4	אָמַר	d92f7e1942be70f5	1	keep	-	-	-	-	-	Überlieferungsformel zwischen zwei Namen vor hebräischer Lehre.
+6b:29.30	צְבָאוֹת״	dfd8640ea22b789e	1	select	-	-	-	der Heerscharen	-	צבאות ist der göttliche Beiname im Prophetenzitat.
+6b:34.9	שֶׁיֵּשׁ	94ad1b91310f3bf9	2	select	-	-	-	bei dem sich findet	-	יש bezeichnet vorhandene Gottesfurcht im Relativsatz.
+7a:4.34	מִלְּפָנֶיךָ	8a70d63a20711273	1	keep	-	-	-	vor dir	-	Formel vor שיכבשו erlaubt auch erstarrte Präposition.
+7a:11.1	וְהַיְינוּ	546d8752324e835b	1	keep	-	-	-	-	-	Verweis auf die folgende Prophetenrede mit דאמר.
+7a:13.1	וְהַיְינוּ	546d8752324e835b	1	keep	-	-	-	-	-	והיינו verweist vor דקאמר auf Bileams Ausspruch.
+7a:13.6	מָה	7aa3045a26acba08	2	select	-	-	-	wie	-	Rhetorische Frage nach der Möglichkeit des Verfluchens.
+7a:13.11	וּמָה	e3ba51e98408458c	2	select	-	-	-	und wie	-	Parallele rhetorische Frage zur Möglichkeit des Zürnens.
+7a:14.9	וְאִיתֵּימָא	c971f82aadbf9acf	1	keep	-	-	-	-	-	Überlieferungsvariante nennt Rabbi Avina statt Rabbi Avin.
+7a:22.44	מֵאָה״	b4bbd7f402ebc79d	1	select	-	-	-	-	-	Feminines Zahlwort zählt die vorausgesetzten hundert Schläge.
+7a:23.11	מִלִּפְנֵי	de7d71741113d3b1	2	keep	-	-	-	von	-	בקש מלפני zeigt präpositionalen Gebrauch vor dem Gottesnamen.
+7a:31.6	אָמַר	d92f7e1942be70f5	1	keep	-	-	-	-	-	Sprachgrenze innerhalb der aramäisch eingeleiteten Tradentenkette offen.
+7a:32.4	פָּנָיו״	f2a81e3fe65564d1	1	keep	-	-	-	-	-	Pluralwort פנים trägt ein Suffix für Mose.
+7a:33.15	חֲסִידָא	ad810893dc99a3bb	2	keep	-	-	-	der Fromme	-	Adjektivischer Beiname mit substantivischer Funktion nach שמעון.
+7a:35.1	מְנָא	70599e431ad677fb	1	select	-	-	-	-	-	מנא לן fragt nach dem Beleg bei Mose.
+7b:4.17	פָּנַי	5e17f1aaf09e65e3	2	select	-	-	-	mein Angesicht	-	ילכו zeigt hier maskuline Pluralkongruenz mit פנים.
+7b:4.18	יֵלֵכוּ	20fc414b201554bc	2	keep	-	-	-	wird mitgehen	-	Imperfekt von הלך mit alternativer Wurzelansetzung ילך.
+7b:9.16	וְתִשְׁבָּחוֹת	26f683c7dfac6617	2	keep	-	-	-	und Lobpreisungen	-	Beide Singularbildungen erlauben den belegten Plural neben שירות.
+7b:10.1	מְנָא	70599e431ad677fb	1	select	-	-	-	-	-	מנא לן erfragt den Nachweis der Namenswirkung.
+7b:11.24	מִפְּנֵי	aa64d91bd38e20e0	1	select	-	-	-	vor	-	בברחו מפני nennt den Verfolger Absalom.
+7b:11.30	מָה	7aa3045a26acba08	2	select	j	-	-	wie sehr	-	מה verstärkt רבו als Ausruf im Psalm.
+7b:11.49	מָה	7aa3045a26acba08	2	select	j	-	-	wie sehr	-	Zitiert denselben Ausruf über die zahlreichen Bedränger.
+7b:13.15	קוֹדֶם	988cf531436ad6fd	1	select	-	-	-	-	-	קודם ש bildet den zeitlichen Gegensatz zu לאחר ש.
+7b:16.52	עַוְלָה	66102d645452c068	2	select	-	עוולה	-	Unrecht	-	Femininum עַוְלָה ergänzt עושי in der Auslegung.
+7b:18.35	צוֹרְרָיו	f0ff0d6509a222b4	1	select	g	-	-	-	-	צורריו ergänzt כל und wird durch בהם wiederaufgenommen.
+7b:27.23	עַשְׂרָה	e395e45286b5c9d5	1	select	z	-	-	zehn Männer	-	Zehn Männer sollen sich für das Gebet versammeln.
+8a:2.1	רַבִּי	4ddfb4812d3bf73c	1	keep	-	-	-	-	-	Titel vor Josi im gemischten Rahmen mit מהכא.
+8a:2.5	אָמַר	d92f7e1942be70f5	2	keep	-	-	-	-	-	Aramäisches מהכא führt zum hebräischen Prophetenzitat.
+8a:3.5	אָמַר	d92f7e1942be70f5	2	keep	-	-	-	-	-	מהכא und וכתיב umrahmen die biblischen Belege aramäisch.
+8a:3.15	נַפְשִׁי	e4c63f2f25176a78	1	select	-	-	-	mein Leben	-	נפש ist feminines Objekt des Erlösens im Psalm.
+8a:4.25	נַפְשִׁי	e4c63f2f25176a78	1	select	-	-	-	mein Leben	-	Wiederholung desselben femininen Objekts im Psalmzitat.
+8a:5.2	רֵישׁ	892b4d4af7a829dd	1	select	N	-	-	-	-	ריש bildet mit לקיש den Gelehrtennamen.
+8a:7.17	רַבִּי	4ddfb4812d3bf73c	1	keep	-	-	-	-	-	Titel vor Acha, aramäische Frage מאי קרא folgt.
+8a:8.15	אֶלָּא	afa1c832c56983b2	2	select	-	-	-	vielmehr	-	אלא אימא korrigiert die vorangehende aramäische Rückfrage.
+8a:14.9	רַבִּי	4ddfb4812d3bf73c	1	keep	-	-	-	-	-	Titel Chaninas vor der aramäischen Belegfrage.
+8a:14.35	שְׁלָמָא	2646fd2dca3e2846	1	keep	-	-	-	-	-	Friedenswunsch am Spruchende, Lemma mit oder ohne א.
+8a:15.3	אָמַר	d92f7e1942be70f5	1	keep	-	-	-	-	-	Sprechformel zwischen dem Namen und hebräischer Auslegung.
+8a:21.1	וְאָמַר	81452378e58c72e7	2	keep	-	-	-	und es sagte	-	משמיה דעולא markiert den aramäischen Überlieferungsrahmen.
+8a:22.1	וְאָמַר	81452378e58c72e7	2	keep	-	-	-	und es sagte	-	בר אמי משמיה דעולא stützt aramäische Einleitung.
+8a:22.2	רַבִּי	4ddfb4812d3bf73c	1	keep	-	-	-	-	-	Rabbi als sprachübergreifender Titel Chijjas vor בר אמי.
+8a:25.1	אָמַר	d92f7e1942be70f5	2	keep	-	-	-	-	-	Aramäisch gerahmte Namenskette endet bei מאי דכתיב.
+8a:25.2	רַב	5bdfdd03b5de21a3	2	keep	-	-	-	-	-	Rav Hunas Titel steht unmittelbar vor בר יהודה.
+8a:25.6	אָמַר	d92f7e1942be70f5	2	keep	-	-	-	-	-	Weiteres אמר verbindet die Tradenten im aramäischen Rahmen.
+8a:25.7	רַבִּי	51f9ab827662b582	1	keep	-	-	-	-	-	Titel Menachems innerhalb sprachlich offener Überlieferungsformel.
+8a:25.9	אָמַר	d92f7e1942be70f5	2	keep	-	-	-	-	-	Abschluss der Überlieferungskette vor aramäischer Frage מאי דכתיב.
+8a:26.1	רַבִּי	4ddfb4812d3bf73c	2	keep	-	-	-	-	-	נפיק בין גברא לגברא liefert den aramäischen Satzrahmen.
+8b:2.8	דְּכֹלָּא	3992f4fd266b5ad9	2	select	-	-	-	-	-	Das auslautende א belegt die Langform vor שתא.
+8b:3.5	בַּעֲשָׂרָה	caa29b32ee5b7157	1	select	-	-	-	am zehnten Tag	-	Patach folgt dem Chataf-Patach von עשרה, parallel בתשעה.
+8b:3.17	כְּאִילּוּ	3debc13a0f8c0f22	1	keep	-	-	-	-	-	כ und אילו bilden zusammen eine Vergleichskonjunktion.
+8b:5.3	רַבִּי	4ddfb4812d3bf73c	2	keep	-	-	-	-	-	כדאמר להו und לבניה rahmen den Titel aramäisch.
+8b:14.1	אָמַר	d92f7e1942be70f5	2	keep	-	-	-	-	-	Aramäisches מאי קראה folgt der Redeeinleitung.
+8b:14.2	רַב	5bdfdd03b5de21a3	2	keep	-	-	-	-	-	Rav Addas Titel vor aramäischem Patronym בר אהבה.
+8b:18.16	קוֹדֶם	6220deb91c3e5118	1	keep	-	-	-	-	-	קודם ש bildet die zeitliche Entsprechung zu לאחר ש.
+8b:18.27	יְדֵי	f889d35d77f88acb	2	select	F	-	-	Erfüllung der	-	Femininer Dual im Ausdruck für Erfüllung der Pflicht.
+8b:19.24	יְדֵי	f889d35d77f88acb	2	select	F	-	-	Erfüllung der	-	Wiederkehrender Ausdruck יוצא ידי חובתו mit femininem יד.
+8b:22.8	אַהָא	66907de8af82eabc	2	keep	-	-	-	auf Folgendes	-	הא verweist voraus auf die zitierte Baraita.
+8b:22.36	יְדֵי	f889d35d77f88acb	2	select	F	-	-	Erfüllung der	-	ידי verbindet יוצא und חובתו als feste Wendung.
+8b:23.23	יְדֵי	f889d35d77f88acb	2	select	F	-	-	Erfüllung der	-	Wiederaufnahme derselben Wendung zur Erfüllung der Pflicht.
+9a:3.13	אָמַר	d92f7e1942be70f5	2	keep	-	-	-	-	-	Aramäischer Rahmen von הא דרבי bis לאו בפירוש איתמר.
+9a:4.12	לְקַמֵּיהּ	f46cf3c934de94fc	1	keep	R	-	-	vor ihn	-	Ziel des Kommens ist Rabbi Jehoschua.
+9a:4.19	הוּא	0b0909943888fea3	1	select	-	-	-	er	-	Hebräisches הוא nimmt Rabbi Schimon vorweg.
+9a:4.20	רַבִּי	4ddfb4812d3bf73c	1	select	-	-	-	-	-	Hebräische Rede כדאי הוא enthält Schimons Titel.
+9a:7.12	דִּלְמָא	177ef43d7dc4652a	2	select	k	-	-	vielleicht	-	או דלמא führt die zweite Möglichkeit ein.
+9a:9.1	וְרַבָּן	ff8a5999c6a55cfc	1	keep	-	-	-	-	-	Hebräischer Titel Gamliels in aramäischer Nachfrage מי קאמר.
+9a:13.4	עַרְבִית	1166b3c694771f08	2	select	D	-	-	abends	-	Bezeichnet den Zeitpunkt des Schemalesens parallel zu בלילי פסחים.
+9a:15.3	רַבִּי	4ddfb4812d3bf73c	1	keep	-	-	-	-	-	Titel Akivas zwischen אמר ליה und hebräischem Einwand.
+9a:16.6	תַּלְמוּד	8dab68447a3421c4	1	select	F	-	-	-	-	תלמוד לומר führt den Schriftbeleg בלילה ein.
+9a:17.2	לְרַבִּי	b8a385366c73050b	2	select	-	-	-	nach Rabbi	-	ל verbindet בשלמא mit der Position Rabbi Elazars.
+9a:18.7	דַּעְתָּךְ	3a4cb750805ce058	1	keep	-	-	-	-	-	סלקא verlangt feminines Subjekt, beide Lemmaansätze passen.
+9a:23.12	הַשֶּׁמֶשׁ	f4571297b7f6e6b2	1	select	s	-	-	-	-	Die Sonne ist Subjekt des Infinitivs בוא.
+9a:24.8	הַשֶּׁמֶשׁ״	fbf7e3f1cdcd27b9	1	select	s	-	-	-	-	Das Zitat bezieht בוא auf die untergehende Sonne.
+9a:24.23	הַשֶּׁמֶשׁ״	fbf7e3f1cdcd27b9	1	select	s	-	-	-	-	Auch Rabbi Jehoschua zitiert השמש als Subjekt von בוא.
+9a:25.11	אֶלָּא	afa1c832c56983b2	1	select	-	-	-	erst	-	לא נגאלו אלא beschränkt die Erlösung zeitlich.
+9a:29.12	אֶלָּא	afa1c832c56983b2	1	select	-	-	-	nur	-	אין נא אלא bestimmt die Bedeutung von נא.
+9a:29.15	אָמַר	aa2fa8ba6f5d3433	1	keep	-	-	-	-	-	ליה stützt Aramäisch, die anschließende Rede ist hebräisch.
+9a:29.21	בְּבַקָּשָׁה	411d5881f7821d74	1	select	F	-	-	ich bitte	-	Höflichkeitsformel בבקשה ממך leitet Moses Auftrag ein.
+9a:29.27	בְּבַקָּשָׁה	411d5881f7821d74	1	select	F	-	-	-	-	Formel בבקשה מכם richtet sich an Israel.
+9b:2.28	בְּבַקָּשָׁה	411d5881f7821d74	1	select	F	-	-	-	-	Bitte des Gefangenen vor dem Imperativ הוציאוני.
+9b:5.13	וְרֵישׁ	6c8cba195498f683	1	select	N	-	-	-	-	ריש bildet mit לקיש den zweiten Gelehrtennamen.
+9b:7.2	לְפָנָיו	dc6a237fa1b9119d	1	select	-	-	-	vor ihm	-	Suffix verweist auf den mit רבונו Angeredeten.
+9b:8.16	לִפְנֵי	8cb4f502237ee020	2	keep	-	-	-	vor	-	לפני bezeichnet den Adressaten von Elijas Gebet.
+9b:13.6	אָמַר	d92f7e1942be70f5	1	keep	-	-	-	-	-	Abajes Redeeinleitung steht zwischen hebräischen Halachaaussagen.
+9b:15.1	אָמַר	d92f7e1942be70f5	2	keep	-	-	-	-	-	מאי קראה legt aramäische Rahmung vor dem Psalm nahe.
+9b:15.2	רַבִּי	4ddfb4812d3bf73c	1	keep	-	-	-	-	-	Zeiras Titel steht vor aramäischer Frage מאי קראה.
+9b:17.27	רַבִּי	4ddfb4812d3bf73c	1	keep	-	-	-	-	-	Jochanans Titel verbindet דאמר mit hebräischem Lehrsatz.
+9b:18.3	רַבִּי	51f9ab827662b582	2	keep	-	-	-	-	-	אלעא spricht Ulla im aramäischen Dialog an.
+9b:18.19	הוּא	0b0909943888fea3	1	keep	-	-	-	er	-	הוא greift Bronas Person im gemischten Lob auf.
+9b:24.5	עַרְבִית	502cdbae3727560b	2	select	-	-	-	abends	-	ערבית bestimmt den Zeitpunkt von סמיך.
+9b:29.2	רַבִּי	4ddfb4812d3bf73c	2	keep	-	-	-	-	-	דאמר und בריה דרבי rahmen Jehudas Titel aramäisch.
+9b:31.2	רַבִּי	4ddfb4812d3bf73c	2	keep	-	-	-	-	-	Aramäische Tradentenkette mit דאמר und בר נחמני.
+9b:31.6	אָמַר	d92f7e1942be70f5	2	keep	-	-	-	-	-	אמר verbindet zwei Gelehrte im Rahmen von דאמר.
+9b:31.7	רַבִּי	4ddfb4812d3bf73c	1	keep	-	-	-	-	-	Jochanans Titel schließt die aramäisch eingeleitete Namenskette.
+10a:1.12	בְּ״אַשְׁרֵי״	d6fc1aad784a4294	1	select	-	-	-	mit „Wohl denen“	-	אשרי bleibt im zitierten Psalmwort Konstruktform.
+10a:3.14	אֶלָּא	afa1c832c56983b2	2	select	-	-	-	vielmehr	-	Aramäisches אלא leitet den Rat בעי רחמי ein.
+10a:8.5	לְרַבִּי	b8a385366c73050b	2	select	-	-	-	zu Rabbi	-	אמר ליה ההוא מינא nennt Abbahu als Adressaten.
+10a:8.11	מִפְּנֵי	aa64d91bd38e20e0	1	select	-	-	-	vor	-	Absalom ist der Verfolger im ersten Psalmzitat.
+10a:8.18	מִפְּנֵי	aa64d91bd38e20e0	1	select	-	-	-	vor	-	Saul ist der Verfolger im zweiten Psalmzitat.
+10a:8.25	מִכְּדִי	5bbda34c4084820c	1	keep	-	-	-	da doch	-	מכדי leitet die Voraussetzung zur zeitlichen Reihenfolge ein.
+10a:10.2	רַבִּי	4ddfb4812d3bf73c	1	keep	-	-	-	-	-	Jochanans Titel steht zwischen דאמר und hebräischer Belegfrage.
+10a:11.26	אֶלָּא	afa1c832c56983b2	2	select	-	-	-	aber	-	הוה הכא נמי הוה ist die aramäische Erwiderung.
+10a:12.1	אָמַר	d92f7e1942be70f5	1	keep	-	-	-	-	-	Hebräisches משום und aramäisches מאי rahmen die Überlieferung.
+10a:20.12	מִסֵּיפָא	963163f11ede6826	1	keep	-	-	-	-	-	סיפא bezeichnet hier den Schluss des Psalmabschnitts.
+10a:21.1	רַב	5bdfdd03b5de21a3	2	keep	-	-	-	-	-	בר עוקבא und ואמרי לה stützen aramäischen Kontext.
+10a:21.29	נַפְשִׁי	18d08acdb39a39c2	1	select	-	-	-	-	-	Femininum ברכי verlangt die weibliche Anrede נפשי.
+10a:21.82	וְהַיְינוּ	97f2bbb20296f61f	1	select	-	-	-	-	-	ו verbindet die Deutung mit Hannas Aussage.
+10a:23.30	יָדָיו	0ba26641c4659d1a	2	select	-	-	-	seiner Hände	-	Dual von femininem יד nach מעשה.
+10a:24.11	נַפְשִׁי״	d663662cc5853620	1	select	t	-	-	-	-	Angeredete Seele beim zitierten femininen Imperativ ברכי.
+10a:24.12	כְּנֶגֶד	31c475d82240f806	2	keep	-	-	-	in Bezug auf	-	כנגד מי fragt nach dem Bezug der fünf Aussprüche.
+10a:24.14	אֲמָרָן	b00154fad174395b	2	keep	-	-	-	er sprach sie	-	חמשה legt maskulinen Bezug des Pluralsuffixes nahe.
+10a:24.17	אֲמָרָן	b00154fad174395b	2	keep	-	-	-	er sprach sie	-	Wiederholtes אמרן greift dieselben fünf Aussprüche auf.
+10a:24.19	כְּנֶגֶד	31c475d82240f806	2	keep	-	-	-	in Bezug auf	-	Präposition nennt Gott als Bezug der Aussprüche.
+10a:25.5	מָלֵא	788cdd9e6f1a2b8e	2	select	-	-	-	erfüllt	-	Paralleles מלאה את כל הגוף stützt prädikativen Gebrauch.
+10a:25.70	שֶׁיֵּשׁ	94ad1b91310f3bf9	2	select	-	-	-	bei dem sich finden	-	יש bezeichnet das Vorhandensein der fünf Merkmale.
+10a:26.1	אָמַר	d92f7e1942be70f5	2	keep	-	-	-	-	-	Aramäische Frage מאי דכתיב folgt Rav Hamnunas Redeeinleitung.
+10a:26.2	רַב	5bdfdd03b5de21a3	2	keep	-	-	-	-	-	Hamnunas Titel steht vor aramäischer Belegfrage.
+10a:26.31	אַשְׁכְּחַן	da8cf4f818be5f4a	1	keep	-	-	-	wir finden	-	Belegformel bei Elija, Stamm trotz א nicht gesichert.
+10a:26.48	אַשְׁכְּחַן	da8cf4f818be5f4a	1	keep	-	-	-	wir finden	-	Gleichartige Belegformel bei Joram, Stammansatz bleibt offen.
+10b:2.4	פָּנָיו	f2a81e3fe65564d1	1	keep	-	-	-	-	-	Suffigiertes Pluralwort פנים ist Objekt des Wendens.
+10b:4.8	לְפָנָיו	dc6a237fa1b9119d	1	select	-	-	-	-	-	Der Beter redet den durch לפניו bezeichneten Gott an.
+10b:10.22	אָמְרִינַן	60551a1a68da2ed3	1	select	-	-	-	-	-	Endung bezeichnet die Sprechenden als Subjekt von אמר.
+10b:12.23	לְפָנָיו	a537000a92ba28d5	1	keep	-	-	-	-	-	Suffigiertes פנים bezeichnet Gottes Gegenwart im Psalmzitat.
+10b:13.26	וְהַיְינוּ	97f2bbb20296f61f	1	select	-	-	-	-	-	ו verbindet den Schriftbeleg mit Jehoschuas Lehrsatz.
+10b:18.2	לְמַאן	1e19dea2b008a97a	1	select	-	-	-	für denjenigen	-	למאן דאמר bezeichnet hier den Vertreter der Auffassung.
+10b:19.1	מְעוּלָּה״	29b4495eaa611931	1	select	-	-	-	-	-	Die Vokalisierung zeigt ein feminines passives Pualpartizip.
+10b:21.3	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Alternative Zuschreibung an Rabbi Jizchak. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+10b:23.5	רַב	5bdfdd03b5de21a3	2	keep	n	-	-	-	-	רב bezeichnet den zusammen mit Samuel genannten Gelehrten.
+10b:28.18	רֶגֶל	fffac7e8b02ac1ab	2	select	-	-	-	ein Bein	-	Das feminine ישרה bestätigt das Genus von רגל.
+10b:29.1	אָמַר	d92f7e1942be70f5	1	keep	-	-	-	-	-	Erste Redeeinleitung einer sprachlich gemischten Tradentenkette.
+10b:29.4	אָמַר	d92f7e1942be70f5	1	keep	-	-	-	-	-	Jizchak überliefert Jochanans Ausspruch, Sprachgrenze bleibt offen.
+10b:29.7	וְאָמַר	81452378e58c72e7	1	keep	-	-	-	und es sagte	-	ו koordiniert die zweite Überlieferung über Rabbi Josi.
+10b:29.8	רַבִּי	4ddfb4812d3bf73c	1	keep	-	-	-	-	-	Josis Titel steht vor ברבי חנינא משום.
+10b:29.25	קוֹדֶם	309bf852cabe9215	1	select	l	-	-	-	-	קודם ש setzt das Gebet zeitlich vor das Essen.
+10b:34.15	לְפָנֶיהָ	d6f8004d8222922f	1	select	D	-	-	-	-	Das Suffix verweist auf die Lesung, parallel לאחריה.
+10b:35.3	אָמַר	d92f7e1942be70f5	2	select	-	-	-	-	-	איכא דאמרי umrahmt Rav Chisdas Rede aramäisch.
+10b:35.6	אָמַר	d92f7e1942be70f5	2	keep	-	-	-	-	-	Mar Ukvas Ausspruch beginnt mit aramäischem מאי.
+10b:36.21	מִכְּלַל	cfbd7bded4c1bc49	1	select	F	מן/כלל	AR/Ncmsc	daraus folgt	-	מכלל ד leitet den Schluss auf rechtzeitiges Lesen ein.
+11a:1.18	כְּבֵית	6f6b048010ca615e	1	keep	b	-	-	-	-	Hebräischer Schulname Hillels mit sprachlich offenem Vergleichspräfix.
+11a:4.19	פָּטוּר	f5135b77ea944d0c	1	keep	-	-	-	-	-	Passivpartizip פטור steht adjektivisch im Gegensatz zu חייב.
+11a:5.2	מַשְׁמַע	3e3fb493e848e9ce	1	keep	-	-	-	-	-	מאי משמע fragt nach dem textlichen Anhaltspunkt.
+11a:6.1	אָמַר	1f524f6c9a679ec2	1	keep	-	-	-	-	-	Rav Pappas Antwort wechselt zum hebräischen Vergleich מה דרך.
+11a:7.10	אָמַר	1f524f6c9a679ec2	1	select	-	-	-	-	-	רחמנא und לקרי verankern אמר im aramäischen Einwand.
+11a:7.27	דְּמִחַיְּיבַתְּ	2e4843a40d2587f7	1	keep	-	-	-	-	-	Gegenüber פטירת liegt passive Verpflichtung nahe, Stamm bleibt offen.
+11a:10.14	אָמַר	1f524f6c9a679ec2	1	keep	-	-	-	-	-	אלמה rahmt die gemischte Einleitung der Trauerregel.
+11a:10.16	אַבָּא	4310588f0d3253f2	1	keep	n	-	-	-	-	Abba trägt das aramäische Patronym בר זבדא.
+11a:10.19	אָמַר	1f524f6c9a679ec2	1	keep	-	-	-	-	-	אמר verbindet Abbas Patronym mit Ravs hebräischem Lehrsatz.
+11a:10.21	אָבֵל	6efa4bb620bffcef	1	keep	-	-	-	-	-	Substantiviertes Partizip bezeichnet den zur Pflicht angehaltenen Trauernden.
+11a:10.29	הַתְּפִילִּין	44acc04f2521b6e0	1	select	B	-	-	-	-	בהם nimmt die Tefillin im Maskulinum auf.
+11a:15.42	שְׁמַע	7a9e05240f352f74	2	keep	g	-	-	Schema	-	Maʾagarim stützt den Gebetstitel nach קריאת, Imperativ bleibt erkennbar.
+11a:18.26	כְּבֵית	6f6b048010ca615e	1	keep	b	-	-	-	-	Schulname Schammais steht im aramäischen Satz סבירא להו.
+11a:20.3	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	Rav Josefs Redeeinleitung steht vor hebräischer Rechtsaussage.
+11a:23.5	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	Zwischen בר יצחק und עשה bleibt die Sprachgrenze offen.
+11a:26.3	מְבָרֵךְ	5afa48b9f7739fa0	1	keep	-	-	-	-	-	מאי fragt mit dem übernommenen Segensverb nach dem Wortlaut.
+11a:27.1	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	Rabbi Jakobs Überlieferung folgt auf die Frage מאי מברך.
+11a:27.4	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	Gemeinsames אמר führt Rabbi Oschajas Antwort ein.
+11b:5.2	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	אלא verbindet die Diskussion mit Ravas hebräischer Erklärung.
+11b:7.1	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	Abajes Redeeinleitung geht dem hebräischen Gebetswortlaut voraus.
+11b:8.4	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	ואידך מאי היא rahmt Jehudas Antwort aramäisch.
+11b:8.7	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	Redeeinleitung zwischen Jehuda und Samuels liturgischem Zitat.
+11b:10.1	אָמַר	c99044d79d4a4345	2	keep	-	-	-	sagte	-	Die Tradentenkette führt zum hebräischen Lehrsatz השכים לשנות.
+11b:10.4	אָמַר	c99044d79d4a4345	2	keep	-	-	-	sagte	-	Samuels hebräische Lehre folgt direkt auf das Redeverb.
+11b:11.1	אָמַר	c99044d79d4a4345	2	keep	-	-	-	sagte	-	Rav Hunas Lehre über Schrift und Midrasch ist hebräisch.
+11b:12.3	אָמַר	6a1f32900aff6fab	1	keep	-	-	-	-	-	Elazars Position setzt die hebräische Lehrreihe fort.
+11b:13.3	אָמַר	6a1f32900aff6fab	1	keep	-	-	-	-	-	Jochanans hebräische Lehre enthält aramäisches נמי.
+11b:14.2	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	Ravas Redeverb verbindet die parallelen Aussagen zum Lernen.
+11b:15.13	פִּרְקִין	34683e3293a6f1b8	1	keep	-	-	-	-	-	Gemeinsamer Unterricht im Sifra begünstigt possessive Lesung.
+11b:15.22	וּבָרֵיךְ	7202c162fdb9d0a9	1	keep	-	-	-	-	-	Paʿel ohne מ, wiederholte Handlung neben ומתני erlaubt Partizip.
+11b:15.25	פִּרְקִין	34683e3293a6f1b8	1	keep	-	-	-	-	-	לן stützt possessive Deutung, Plural bleibt möglich.
+11b:16.2	מְבָרֵךְ	5afa48b9f7739fa0	1	keep	-	-	-	-	-	Aramäisches מאי fragt nach dem hebräischen Segenswortlaut.
+11b:16.3	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	Rav Jehudas Antwort schließt an aramäisches מאי an.
+11b:16.6	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	Samuels Redeeinleitung steht unmittelbar vor der hebräischen Segensformel.
+11b:17.3	מְסַיֵּים	5a535c92550503b8	1	keep	-	-	-	-	-	בה הכי stützt Paʿel, hebräisches Piʿel klingt gleich.
+11b:18.3	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	Hamnuna zitiert nach der Redeeinleitung den hebräischen Torasegen.
+11b:18.16	נוֹתֵן	987ac2c619464afd	1	keep	-	-	-	Geber der	-	Titel vor התורה, auch Partizip mit Objekt möglich.
+11b:18.18	אָמַר	c99044d79d4a4345	2	keep	-	-	-	sagte	-	זו היא מעולה setzt Hamnunas hebräischen Wortlaut fort.
+11b:21.7	אַבָּא	e57ff5e289929897	1	keep	n	-	-	-	-	Abba steht mit Josi als Subjekt von אקלעו.
+11b:21.22	בִּידַיְיהוּ	d5e1588ff467b849	1	keep	-	-	-	ihnen bekannt	-	Paralleles בידיה begünstigt Singular, יי erlaubt beide Lesarten.
+11b:21.24	שַׁיְילוּהוּ	d24a254efae2872b	1	keep	-	-	-	-	-	יי stützt Paʿel, das Suffix bezeichnet Rav Matna.
+11b:21.31	שַׁיְילוּהוּ	d24a254efae2872b	1	keep	-	-	-	-	-	Erneut stützt יי Paʿel, Adressat ist jetzt Rav Jehuda.
+11b:21.37	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	הכי führt Samuels sprachlich offene Redeeinleitung ein.
+11b:22.1	וְאָמַר	918166ac640f9b50	1	keep	-	-	-	-	-	ו fügt Zerikas Überlieferung der vorigen Antwort hinzu.
+11b:22.3	זְרִיקָא	e42c007e9046995b	1	keep	n	-	-	-	-	Titel רבי und aramäische Namensform זריקא stehen zusammen.
+11b:22.4	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	Redeverb verbindet Zerika mit Rabbi Ammi als Gewährsmann.
+11b:22.7	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	Ammi überliefert Schimons Antwort יוצר אור.
+11b:22.20	אָמַר	c99044d79d4a4345	1	select	-	-	-	-	-	כי אתא und לאו בפירוש אתמר bilden aramäischen Rahmen.
+11b:22.23	זְרִיקָא	478ae7fb87e94bab	2	keep	n	-	-	Zerika	-	דרבי זריקא benennt den Urheber im aramäischen Satz.
+11b:22.32	זְרִיקָא	e42c007e9046995b	2	keep	n	-	-	Zerika	-	דאמר rahmt Zerikas wiederholte Überlieferung aramäisch.
+11b:22.33	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	Zerikas Bericht über Ammi folgt aramäischem דאמר.
+11b:22.36	אָמַר	c99044d79d4a4345	2	keep	-	-	-	sagte	-	Schimons Lehrsatz beginnt mit hebräischem זאת אומרת.
+12a:3.3	לְעוֹלָם	c99fa2b24029c673	1	keep	d	-	-	es bleibt möglich	-	לעולם eröffnet eine weiterhin mögliche Deutung nach מכללא.
+12a:5.1	אָמַר	c99044d79d4a4345	2	keep	-	-	-	sagte	-	Jehudas Überlieferung führt zu hebräischem אף בגבולין.
+12a:5.4	אָמַר	c99044d79d4a4345	2	keep	-	-	-	sagte	-	Samuel berichtet auf Hebräisch über die Lesung außerhalb des Tempels.
+12a:9.10	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	Aramäische Frage מאי geht Chelbos hebräischer Erklärung voraus.
+12a:10.14	וּפָתַח	fd5c846f637ac583	1	keep	-	-	-	-	-	Aramäischer Fall mit דשכרא, פתח auch hebräisch möglich.
+12a:10.15	וּמְבָרֵךְ	85022b37b6acba2e	1	keep	-	-	-	-	-	אדעתא דשכרא rahmt das sprachübergreifende Segenspartizip aramäisch.
+12a:12.5	אוֹ	f0cb2af367b5695d	1	keep	k	-	-	-	-	או verbindet zwei parallele Fragen mit אזלינן.
+12a:17.14	לְרַבִּי	dc9f21d0cd4477f4	1	keep	b	-	-	-	-	Titel mit ל markiert Jochanans Gegenposition nach אלא.
+12a:17.15	יוֹחָנָן	fbd256fab849279f	1	keep	n	-	-	-	-	Jochanans hebräische Titelfolge steht vor aramäischem דאמר.
+12a:20.7	אִילֵּימָא	ab5300f5f33c6fce	1	keep	F	-	-	-	-	אילימא eröffnet hypothetisches Brotbeispiel, Sprecherbezug bleibt offen.
+12a:23.1	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	משמיה דרב rahmt Rabbas hebräischen Lehrsatz aramäisch.
+12a:24.1	וְאָמַר	918166ac640f9b50	1	keep	-	-	-	-	-	ו verbindet Rabbas zweite Lehre über das Gebet.
+12a:25.1	אָמַר	c99044d79d4a4345	1	select	-	-	-	-	-	Samuel eröffnet die aramäische Frage מאי טעמא דרב.
+12a:28.11	לְךָ	816bca962b11562d	1	keep	i	-	-	-	-	לך zeigt hebräische Vokalisierung in Samuels aramäischer Anrede.
+12a:28.17	אָמַר	c99044d79d4a4345	1	keep	-	-	-	-	-	הכי und אבוך rahmen den Wechsel zum hebräischen Lehrsatz.
+12b:1.4	כָּרַע	60196b078dbe6bdf	1	keep	-	-	-	-	-	Paralleles כי קא זקיף stützt gewohnheitsmäßiges Sichbeugen.
+12b:1.5	כָּרַע	60196b078dbe6bdf	1	keep	-	-	-	-	-	Wiederholung beschreibt die Beugung im Vergleich כחיזרא.
+12b:2.1	וְאָמַר	b447091e47a42ffc	1	keep	-	-	-	-	-	משמיה דרב leitet Rabbas hebräische Jahresregel ein.
+12b:3.3	אָמַר	ed059e4b5d564daf	1	keep	-	-	-	-	-	Elazars Gegenposition setzt mit hebräischem אפילו אמר ein.
+12b:5.1	אָמַר	70a33294bf939442	1	keep	v	-	-	sagte	-	Rav Josef nennt unmittelbar die beiden Gebetsformeln.
+12b:5.11	אָמַר	16cbcaa77e4a4669	1	keep	v	-	-	-	-	Rabbas Gegenfassung steht vor aramäischem והלכתא כרבה.
+12b:6.1	וְאָמַר	b447091e47a42ffc	1	keep	-	-	-	-	-	ו setzt die aramäisch gerahmte Überlieferung Rabbas fort.
+12b:6.17	נִקְרָא	2b93b36c8068c4ab	1	select	-	-	-	-	-	Die allgemeine Regel und Maʾagarim stützen das Nifalpartizip.
+12b:7.1	אָמַר	70a33294bf939442	2	keep	v	-	-	sagte	-	Ravas hebräischer Bedingungssatz folgt unmittelbar.
+12b:7.4	תַּלְמִיד	db13cf5d029c8d85	1	keep	-	-	-	Schüler eines	-	Feste Gelehrtenbezeichnung ermöglicht Genitiv oder attributives חכם.
+12b:7.8	שֶׁיַּחֲלֶה	45276420964c8bc2	1	keep	-	-	-	dass er krank mache	-	עצמו begünstigt kausatives Hifʿil, emphatisches Qal bleibt möglich.
+12b:9.1	וְאָמַר	b447091e47a42ffc	1	keep	-	-	-	-	-	Aramäische Überlieferungsformel vor der hebräischen Aussage כל העושה.
+12b:9.20	לְמַעַן	bbeb94c72757403f	1	keep	l	-	-	-	-	למען leitet den Zwecksatz ein, OSHB klassifiziert präpositional.
+12b:10.16	צַר	d46ced333cdade51	1	keep	p	-	-	ich bin in Bedrängnis	-	Unpersönliches צר לי in 1 Sam 28,15 auch adjektivisch.
+12b:10.38	וְאִילּוּ	214d1d559ba33422	1	keep	k	-	-	-	-	Kontrast zum Schriftzitat im aramäischen Kommentar לא קאמר.
+12b:12.16	וְאָמַר	b447091e47a42ffc	2	keep	v	-	-	und es sagte	-	Jochanans hebräische Erklärung במחיצתי schließt ans Zitat an.
+12b:14.1	אָמַר	ed059e4b5d564daf	1	keep	v	-	-	-	-	Überlieferungskette vor hebräischem Bericht zur Balakpassage.
+12b:14.6	אָמַר	ed059e4b5d564daf	1	keep	v	-	-	-	-	Jehuda berichtet auf Hebräisch über die beabsichtigte Aufnahme.
+12b:14.16	שְׁמַע	bcd146a4238c5209	2	keep	g	-	-	Schma	-	Nach בקריאת ist der Imperativ zum Gebetstitel geworden.
+12b:15.6	בָּהּ	4a1f435974dad156	1	select	R	-	-	-	-	בה gehört zur aramäischen Zitierformel דכתיב בה.
+12b:16.2	אָמַר	ed059e4b5d564daf	2	keep	v	-	-	sagte	-	Zwischen אלא und דכתיב überwiegt Aramäisch.
+12b:16.9	בָּהּ	4a1f435974dad156	1	select	R	-	-	-	-	האי קרא bestätigt den aramäischen Rahmen von בה.
+12b:20.1	אָמַר	ed059e4b5d564daf	1	keep	v	-	-	-	-	Die Antwort מפני שיש בה beginnt hebräisch.
+12b:22.42	הַבְּעָלִים״	78552c1efdb6d5b1	1	keep	B	-	-	-	-	Gottheiten in Ri 8,33 auch pluralisch als Gattungsbegriff.
+12b:26.46	מֵאֶרֶץ	4e27e314af9b326d	1	keep	b	-	-	-	-	Richtungsform צפונה stützt absoluten Status in Jer 23,8.
+13a:1.9	טָפֵל	2247d0f0d1c6db4c	1	keep	y	-	-	-	-	Maʾagarim liest Partizip, Gegensatz zu עיקר erlaubt Adjektiv.
+13a:7.2	נַעֲשֵׂית	142102aad6b85607	2	keep	p	-	-	wurde	-	בתחלה eröffnet rückblickend zwei Stufen der Umbenennung.
+13a:7.3	שָׂרַי	0afd0e42be6ecad7	1	keep	y	-	-	-	-	Sarai wird als Fürstin ihres Volkes gedeutet.
+13a:7.6	נַעֲשֵׂית	142102aad6b85607	2	keep	p	-	-	wurde	-	ולבסוף markiert den zweiten Schritt der Namensgeschichte.
+13a:7.7	שָׂרָה	9d25e0b21f9bb6c0	1	keep	y	-	-	-	-	Sara bezeichnet im Wortspiel die Fürstin aller Menschen.
+13a:8.18	בְּלָאו	d0ced56df956cb21	1	select	b	-	-	-	-	עובר בלאו bezeichnet den Verstoß gegen ein Verbot.
+13a:10.5	אָמַר	c99044d79d4a4345	1	keep	v	-	-	-	-	Nach aramäischer Gottesbezeichnung folgt Abrahams hebräische Anrede.
+13a:13.6	וְאִיתֵּימָא	fb74a928f13fd90b	1	keep	v	-	-	-	-	Sprecherwechsel durch Itpeʿel nach Sokoloff S. 142, formelhaft gebraucht.
+13a:25.4	שְׁמַע	afb8eb6f0a4d2e30	2	keep	g	-	-	Schma	-	Maʾagarim führt den zitierten Imperativ als Gebetstitel.
+13a:27.3	טַעְמַיְיהוּ	440cd8af5ca6bf5d	1	keep	s	-	-	-	-	Gemeinsamer Grund der Weisen wie in מאי טעמא.
+13a:28.1	וּלְרַבִּי	677481e8913530c7	2	keep	b	-	-	und nach Rabbi	-	נמי הא כתיב stützt aramäische Einleitung des Einwands.
+13a:29.5	דְּאָמַר	4dc8adfa906da09c	1	keep	v	-	-	-	-	כמאן דאמר verweist auf eine weiterhin vertretene Äußerung.
+13a:32.2	דְּסָבַר	c7f4075249debde0	1	keep	p	-	-	-	-	Paralleles דסברי stützt gegenwärtige Meinung Rabbis.
+13b:2.1	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	Aramäische Namenskette vor hebräischem Halachasatz.
+13b:2.6	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Jochanans Entscheidung הלכה כרבי עקיבא ist hebräisch.
+13b:3.8	שְׁמַע	bcd146a4238c5209	2	keep	o	-	-	Schma	-	את markiert den Gebetstitel als Objekt von הקורא.
+13b:3.27	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	בר בר חנה verbindet beide Überlieferer im hebräischen Kontext.
+13b:3.32	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Jochanans Halachasatz folgt auf die aramäische Namenskette.
+13b:8.5	יִצְחָק	177ed960a9102e50	1	keep	n	-	-	-	-	Hebräischer Titel רבי im aramäischen Rahmen לכדרבי.
+13b:13.17	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	Rava leitet die hebräische Entscheidung zugunsten Meïrs ein.
+13b:14.11	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	Aramäisches Patronym vor der knappen Ergänzung ובדלית.
+13b:14.13	אַחָא	0ef0a45de939da44	1	keep	n	-	-	-	-	רב und בר umrahmen Achas Namen aramäisch.
+13b:14.15	יַעֲקֹב	7519a0f44e5b0e87	1	keep	n	-	-	-	-	Hebräischer Vatername in der aramäischen Verbindung בר יעקב.
+13b:14.17	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Aschis Einschränkung ובלבד שלא ist hebräisch formuliert.
+13b:15.12	מַאֲרֵיךְ	77da4d4bce3840fd	1	keep	p	-	-	-	-	הוה und טובא rahmen die Dauerhandlung aramäisch.
+13b:16.1	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	בר מר עוקבא kennzeichnet die aramäische Überliefererkette.
+13b:16.3	נָתָן	f9acdbd32afe96b5	1	keep	n	-	-	-	-	Natan erscheint vor aramäischer Vaterangabe בר מר.
+13b:16.7	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	Rav Jehuda erklärt einen hebräischen Bibelausdruck.
+13b:16.9	יְהוּדָה	129119995d321568	1	keep	n	-	-	-	-	Hebräischer Personenname im Überlieferertitel רב יהודה.
+13b:16.18	אֵימָא	7df0677dd1f5d8c9	1	select	v	-	-	-	-	אלא אימא fordert die Ergänzung von עד.
+13b:16.28	אָמַר	ed059e4b5d564daf	1	keep	v	-	-	-	-	Jochanans Gegenposition כל הפרשה כולה steht auf Hebräisch.
+13b:17.10	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	Aramäisches דאמר rahmt Jochanans hebräische Halacha.
+13b:18.11	שְׁמַע	bcd146a4238c5209	2	keep	g	-	-	Schma	-	קריאת bezeichnet hier die Rezitation des Gebets.
+13b:19.34	רַבִּי	b0a61158544416f5	1	keep	s	-	-	-	-	רבי steht für Jehuda ha-Nasi im Satz דמהדר.
+13b:19.42	דְּאָמְרַתְּ	2ce82b30f10f00df	1	keep	v	-	-	-	-	Paralleles דאמינא bezeichnet den gegenwärtig vertretenen Standpunkt.
+13b:19.47	לְאַהְדּוֹרֵי	515a349706218cea	1	keep	I	-	-	-	-	מהדר stützt Paʿel, א ermöglicht auch Afʿel.
+13b:21.1	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	בריה und משמיה prägen die aramäische Redekette.
+13b:21.3	אִילָא	b20aa214bb963d52	1	keep	n	-	-	-	-	Zwischen hebräischem רבי und aramäischem בריה.
+13b:21.6	שְׁמוּאֵל	60d49c54f2b8203b	1	keep	n	-	-	-	-	Hebräischer Name eingebettet zwischen דרב und בר מרתא.
+13b:22.1	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Josefs Verbot לא יקרא ist hebräisch formuliert.
+13b:22.8	שְׁמַע	bcd146a4238c5209	2	keep	g	-	-	Schma	-	Genitiv nach קריאת nennt das verbotene Gebet.
+13b:27.20	אֵימָא	7df0677dd1f5d8c9	1	select	v	-	-	-	-	אימא סיפא fordert zur Prüfung des Schlusses auf.
+14a:2.6	שְׁמַע	927c6997a2343029	2	keep	o	-	-	Schma	-	את vor dem Titel kennzeichnet das Rezitationsobjekt.
+14a:3.7	חִיָּיא	2d998bf0df7e3e96	1	keep	n	-	-	-	-	Titel רבי innerhalb der aramäischen Schulbezeichnung דבי.
+14a:3.8	מֵרַבִּי	df19cfc4635ce97d	2	keep	b	-	-	von Rabbi	-	מרבי greift aramäisches מיניה bei בעא auf.
+14a:3.9	חִיָּיא	95978b808aacd29b	1	keep	n	-	-	-	-	Chijja wird nach מיניה ausdrücklich als Befragter genannt.
+14a:3.18	שְׁמַע	479f42b8335d4034	2	keep	g	-	-	Schma	-	Gebetstitel nach קריאת im Vergleich mit Hallel.
+14a:4.7	אָמַר	c99044d79d4a4345	2	keep	v	-	-	sagte	-	Rabba unterscheidet Hallel-Tage in hebräischer Rede.
+14a:4.10	שֶׁהַיָּחִיד	412c0a89ecfec4fd	1	keep	s	-	-	-	-	Substantivierter Einzelner vollendet an diesen Tagen das Hallel.
+14a:4.25	הַיָּחִיד	0ad9ed29a71704a8	1	keep	s	-	-	-	-	היחיד bleibt Subjekt des verneinten גומר.
+14a:5.11	הַיָּחִיד	0ad9ed29a71704a8	1	keep	s	-	-	-	-	Die zitierte Hallelregel nennt den einzelnen Betenden.
+14a:5.17	פְּסֵיק	a245bbf66257b55b	1	keep	p	-	-	-	-	Einzelbesuch bei Ravina spricht für vergangene Handlung.
+14a:6.6	חֲשִׁיב	58525953f3ab141a	1	keep	y	-	-	-	-	Ansehen bei Ravina auch passiv als geachtet deutbar.
+14a:7.7	אַמֵּי	0b9cb2ec88896b21	1	keep	n	-	-	-	-	Ammi folgt auf רבי im aramäischen Schulausdruck דבי.
+14a:7.8	מֵרַבִּי	df19cfc4635ce97d	2	keep	b	-	-	von Rabbi	-	Aschijans Frage בעא מיניה wird mit מרבי fortgesetzt.
+14a:7.9	אַמֵּי	5d4ca81cfa5928a6	1	keep	n	-	-	-	-	Ammis Name nach מרבי identifiziert den Befragten.
+14a:10.2	אַמֵּי	46eb8e09cad24c1c	1	keep	s	-	-	-	-	Ammi ist mit Assi Subjekt des aramäischen טעמי.
+14a:10.4	אַסִּי	f4d26f8148ebed69	1	keep	s	-	-	-	-	ורבי verbindet Assi mit Ammi vor pluralischem טעמי.
+14a:11.1	אָמַר	c99044d79d4a4345	2	keep	v	-	-	sagte	-	Rav eröffnet die hebräische Regel כל הנותן שלום.
+14a:12.1	וּשְׁמוּאֵל	41337e8385a24340	2	keep	s	-	-	und Schmuel	-	Schmuels hebräische Gegendeutung beginnt mit koordinierendem ו.
+14a:12.2	אָמַר	c99044d79d4a4345	2	keep	v	-	-	sagte	-	Die Frage במה חשבתו ist hebräisch formuliert.
+14a:14.3	אַבָּא	0c4509702082ec35	1	keep	n	-	-	-	-	Aramäisches תרגמה führt den Ausleger רבי אבא ein.
+14a:15.1	אָמַר	c99044d79d4a4345	2	keep	v	-	-	sagte	-	Jona überliefert Seiras hebräischen Satz über Besorgungen.
+14a:15.4	אָמַר	c99044d79d4a4345	2	keep	v	-	-	sagte	-	כל העושה חפציו eröffnet Seiras hebräische Lehre.
+14a:16.10	אָמַר	c99044d79d4a4345	1	keep	v	-	-	-	-	Aramäische Kette mit דאמר vor hebräischem Verbot.
+14a:16.12	יִצְחָק	ec5a48bc1555ebed	1	keep	n	-	-	-	-	יצחק ist tradiertes Namensgut zwischen רב und בר.
+14a:17.1	וְאָמַר	7c8e30d0b879969a	1	keep	v	-	-	-	-	ואמר führt Idi mit erneutem בר אבין ein.
+14a:17.6	אָמַר	c99044d79d4a4345	1	keep	v	-	-	-	-	בר אשיאן verbindet Redekette mit hebräischem Lehrsatz.
+14a:17.8	יִצְחָק	ec5a48bc1555ebed	1	keep	n	-	-	-	-	Name des Lehrers vor dem Patronym בר אשיאן.
+14a:18.1	וְאָמַר	7c8e30d0b879969a	2	keep	v	-	-	und es sagte	-	ואמר setzt Jonas hebräische Überlieferungen fort.
+14a:18.4	אָמַר	c99044d79d4a4345	2	keep	v	-	-	sagte	-	Seiras hebräische Regel beginnt mit כל הלן.
+14a:18.13	נִקְרָא	2b93b36c8068c4ab	1	select	p	-	-	-	-	Allgemeingültige Aussage mit הלן stützt Maʾagarims Partizip.
+14a:19.7	חִיָּיא	a1d656aac480e9eb	1	keep	n	-	-	-	-	דרבי חייא benennt Achas Vater im aramäischen Bericht.
+14a:19.11	אָמַר	c99044d79d4a4345	1	keep	v	-	-	-	-	Aramäisches הכי leitet Chijjas Überlieferung ein.
+14a:19.14	אָמַר	c99044d79d4a4345	2	keep	v	-	-	sagte	-	Jochanans hebräische Aussage beginnt mit כל המשביע.
+14a:21.1	אָמַר	c99044d79d4a4345	2	keep	v	-	-	sagte	-	Abbahu überliefert Jochanans hebräische Halachaentscheidung.
+14a:21.4	אָמַר	c99044d79d4a4345	2	keep	v	-	-	sagte	-	הלכה כרבי יהודה folgt als hebräische Entscheidung.
+14a:21.17	אָמַר	c99044d79d4a4345	1	keep	v	-	-	-	-	Zweite Überlieferung Abbahus führt zur aramäischen Begründungsfrage.
+14a:21.20	אָמַר	c99044d79d4a4345	1	keep	v	-	-	-	-	מאי טעמיה kennzeichnet Jochanans anschließende aramäische Frage.
+14a:21.26	יְהוּדָה	3608dbe6ce2a43a4	1	keep	n	-	-	-	-	דרבי יהודה nennt den Urheber im aramäischen Genitiv.
+14b:3.1	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Abbahu berichtet auf Hebräisch über das wiederholte אמת.
+14b:3.4	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	חוזר ואומר אמת gibt Jochanans hebräische Anweisung wieder.
+14b:3.11	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Rabbas Gegenposition verneint dieselbe hebräische Aussage.
+14b:3.22	דְּאָמַר	0e3ee23b30a133d6	1	keep	v	-	-	wie er sagte	-	שמעיה beschreibt die Wahrnehmung beim zweimaligen Sprechen.
+14b:4.1	אָמַר	b7b1c9c2ebd4bfff	1	select	v	-	-	-	-	Josefs Ausruf כמה מעליא הא שמעתתא ist aramäisch.
+14b:4.11	שְׁמוּאֵל	8f75fa254236ce07	1	keep	n	-	-	-	-	אתא führt Schmuel mit aramäischem Patronym ein.
+14b:4.13	יְהוּדָה	9688738885018e95	1	keep	n	-	-	-	-	יהודה ergänzt בר als Name von Schmuels Vater.
+14b:4.17	עַרְבִית	29765d78d8099ce4	1	keep	D	-	-	-	-	ערבית bezeichnet Zeitpunkt oder Gottesdienst der Rezitation.
+14b:5.7	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	והא rahmt den Einwand mit Kahanas Überlieferung aramäisch.
+14b:5.10	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Ravs hebräisches Verbot beginnt mit לא יתחיל.
+14b:5.26	שְׁמוּאֵל	8f75fa254236ce07	1	keep	n	-	-	-	-	Schmuel folgt im aramäischen Einwand auf רב.
+14b:5.28	יִצְחָק	b8578925f08e07da	1	keep	n	-	-	-	-	Der Vatername יצחק steht nach aramäischem בר.
+14b:5.29	אָמַר	b7b1c9c2ebd4bfff	1	select	v	-	-	-	-	לא הוי התחלה setzt Ravs Erklärung aramäisch fort.
+14b:6.1	אָמַר	b7b1c9c2ebd4bfff	1	select	v	-	-	-	-	Pappas קסברי במערבא erläutert aramäisch die westliche Auffassung.
+14b:6.13	דְּאָמַר	c18a79c6d54da3f8	1	keep	v	-	-	er gesagt hat	-	עד markiert die Grenze beim Sprechen von ועשו.
+14b:7.1	אָמַר	b7b1c9c2ebd4bfff	1	select	v	-	-	-	-	Abajes Schlussfolgerung הלכך אנן ist ausdrücklich aramäisch.
+14b:7.16	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	דהא führt Kahanas Überlieferung als Begründung an.
+14b:7.19	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	לא יתחיל wird erneut auf Hebräisch zitiert.
+14b:8.4	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Erstes אמר leitet Chijjas hebräischen Konditionalsatz ein.
+14b:12.10	שְׁמַע״	92331939a49c2f28	2	keep	o	-	-	Schma	-	Zwei Abschnittstitel werden nach ihrer Reihenfolge verglichen.
+14b:13.2	שְׁמַע״	92331939a49c2f28	2	keep	w	-	-	Schma	-	אטו eröffnet die Frage zum Abschnitt Schma.
+14b:14.7	שְׁמַע״	92331939a49c2f28	2	keep	s	-	-	Schma	-	Der Abschnitt selbst soll laut שתקדם vorausgehen.
+14b:16.3	יְדֵיהּ	d0c9c7b4d6dcf344	1	select	o	-	-	-	-	ידיו in der parallelen Baraita bestätigt beide Hände.
+14b:16.6	שְׁמַע	1221d07cf418a432	2	keep	g	-	-	des Schma	-	קריאת bezeichnet Ravs Rezitation des benannten Gebets.
+14b:16.8	תְּפִילִּין	42ac49a953d350d4	1	keep	o	-	-	-	-	Feminine Einzelform תפילה, bei ואנח fehlt Genuskongruenz.
+14b:16.16	לְמֵת	93a640b7e0207ab6	1	keep	b	-	-	-	-	Maʾagarims substantiviertes Partizip bezeichnet den Verstorbenen.
+14b:16.18	פָּטוּר	12a40e19a45e6278	2	keep	y	-	-	befreit	-	Maʾagarim liest das Passivpartizip zur Befreiung des Grabenden.
+14b:16.20	שְׁמַע	1221d07cf418a432	2	keep	g	-	-	des Schma	-	Nach מקריאת bezeichnet שמע den Gegenstand der Befreiung.
+14b:16.24	הַתְּפִילִּין	525c763230340b39	1	keep	B	-	-	-	-	Artikel nach מן, feminine Einzelform bei Maʾagarim.
+14b:16.32	שְׁמַע	1221d07cf418a432	2	keep	g	-	-	des Schma	-	זמן קריאת bestimmt die Zeit der Schma-Rezitation.
+14b:16.37	תְּפִילִּין	42ac49a953d350d4	1	keep	o	-	-	-	-	Objekt des Anlegens, Einzelform תפילה bei Maʾagarim.
+14b:16.40	שְׁמַע	1221d07cf418a432	2	keep	g	-	-	des Schma	-	Nach וקורא קריאת steht der Gebetstitel.
+14b:17.3	קַשְׁיָא	81896b37d84bd935	1	keep	y	-	-	-	-	הא גופא benennt den inneren Widerspruch der Baraita.
+14b:17.5	אָמַר	b81e3811e31e2c1d	1	keep	v	-	-	-	-	רישא verweist auf die Aussage des ersten Teils.
+14b:17.6	פָּטוּר	12a40e19a45e6278	1	keep	y	-	-	-	-	פטור steht als rechtlicher Status gegen חייב.
+14b:18.3	קַשְׁיָא	81896b37d84bd935	1	keep	y	-	-	-	-	לא verneint die Schwierigkeit durch Unterscheidung der Fälle.
+14b:19.3	קַשְׁיָא	81896b37d84bd935	1	keep	y	-	-	-	-	לרב bezeichnet den Betroffenen des verbleibenden Einwands.
+14b:19.6	כְּרַבִּי	656fb82e9cd54235	1	keep	b	-	-	-	-	כרבי ergänzt aramäisches סבירא ליה um die Vergleichsperson.
+14b:19.12	דְּאָמַר	4ad7532f676e4338	1	keep	v	-	-	-	-	דאמר leitet Jehoschuas zitierte Lehrmeinung ein.
+14b:21.3	סָבַר	0443136c2a47e2a4	1	keep	p	-	-	-	-	מי fragt nach Ravs tatsächlich vertretener Auffassung.
+14b:21.5	כְּרַבִּי	656fb82e9cd54235	1	keep	b	-	-	-	-	Nach סבר ליה folgt der Vergleich mit Jehoschua.
+14b:21.22	יְדֵיהּ	d0c9c7b4d6dcf344	1	select	o	-	-	-	-	Waschung beider Hände wie beim früheren Bericht über Rav.
+14b:21.26	פִּרְקִין	34683e3293a6f1b8	1	keep	o	-	-	-	-	לן stützt das Possessivsuffix beim gemeinsamen Lehrabschnitt.
+14b:21.28	תְּפִילִּין	42ac49a953d350d4	1	keep	o	-	-	-	-	מנח bestimmt das Objekt ohne ausdrückliche Genuskongruenz.
+14b:21.32	שְׁמַע	1221d07cf418a432	2	keep	g	-	-	des Schma	-	Titel nach קריאת bei der anschließenden Rezitation.
+14b:21.39	שְׁמַע	1221d07cf418a432	2	keep	g	-	-	des Schma	-	זמן קריאת bezeichnet die Gebetszeit des Schma.
+14b:22.3	דְּאָמַר	893e631e0694d988	1	keep	v	-	-	-	-	ממאן verweist allgemein auf Vertreter der Gegenauffassung.
+14b:23.3	קַשְׁיָא	81896b37d84bd935	1	keep	y	-	-	-	-	מכל מקום nimmt den ungelösten Einwand gegen Rav auf.
+14b:24.1	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Ullas hebräischer Vergleich beginnt mit כל הקורא.
+14b:24.6	שְׁמַע	1221d07cf418a432	2	keep	g	-	-	des Schma	-	Maʾagarim identifiziert שמע nach קריאת als Titel.
+14b:24.8	תְּפִילִּין	42ac49a953d350d4	1	keep	B	-	-	-	-	בלא regiert תפילין, feminine Einzelform bei Maʾagarim.
+14b:24.14	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	בר אבא verbindet Chijja mit Jochanans hebräischem Vergleich.
+14b:24.19	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	כאילו הקריב führt den Opfervergleich hebräisch aus.
+14b:25.1	וְאָמַר	64a95c63638d1d5e	1	keep	v	-	-	-	-	ואמר fügt Jochanans hebräische Lehre zur Himmelsherrschaft an.
+15a:1.5	תְּפִילִּין	0de74a42b7d0c3c1	1	keep	o	-	-	-	-	Gebetskapseln als Objekt von ויניח, feminine Einzelform תפילה.
+15a:1.8	שְׁמַע	7a9e05240f352f74	2	keep	g	-	-	des Schma	-	קריאת bezeichnet das nach dem Anlegen rezitierte Gebet.
+15a:2.1	אָמַר	6a1f32900aff6fab	1	keep	v	-	-	-	-	Chijjas Patronym בר אבא steht vor hebräischem Lehrsatz.
+15a:2.6	אָמַר	6a1f32900aff6fab	1	keep	v	-	-	-	-	כל הנפנה eröffnet Jochanans hebräische Handlungsfolge.
+15a:2.14	תְּפִילִּין	0de74a42b7d0c3c1	1	keep	o	-	-	-	-	תפילין nach ומניח, zur Einzelform תפילה bei Maʾagarim.
+15a:2.17	שְׁמַע	7a9e05240f352f74	2	keep	g	-	-	Schma	-	Benanntes Gebet nach קריאת vor dem Beten.
+15a:2.40	סָבַר	39a6ab79ea082dcd	1	keep	p	-	-	-	-	Rava fragt מר nach seiner gegenwärtigen Auslegung.
+15a:2.49	כָּתַב	78aca6a909784626	1	keep	p	-	-	er schrieb	-	ולא כתב kontrastiert mit aramäischem דכתיב vor Schriftzitaten.
+15a:3.5	חֲזִי	c18095d272b61a0b	1	keep	p	-	-	-	-	Ravina fordert Rava mit höflichem מר zum Hinsehen auf.
+15a:5.4	שְׁמַע	7a9e05240f352f74	2	keep	g	-	-	Schma	-	לקריאת benennt die Rezitation im Gegensatz zum Gebet.
+15a:9.5	יוֹסֵי	70b9f5c3f82293ad	1	keep	n	-	-	-	-	דרבי יוסי ergänzt aramäisches מאי טעמא.
+15a:9.17	סָבַר	641a325b63915e4f	1	keep	p	-	-	-	-	Der erste Tanna vertritt die alternative Auslegung von שמע.
+15a:10.2	יוֹסֵי	70b9f5c3f82293ad	1	keep	s	-	-	-	-	Jose wird als Ausleger vor תרתי hervorgehoben.
+15a:10.4	שְׁמַע	309c81d5e33a27f7	1	keep	p	-	-	er schließt	-	Jose erschließt תרתי, daneben feste Formel שמע מינה.
+15a:13.1	אָמַר	c99044d79d4a4345	1	keep	v	-	-	-	-	Chisdas Identifikation schließt mit aramäischem דתנן.
+15a:13.5	יוֹסֵי	70b9f5c3f82293ad	1	keep	n	-	-	-	-	רבי יוסי identifiziert den Lehrer vor דתנן.
+15a:14.6	יוֹסֵי	70b9f5c3f82293ad	1	keep	s	-	-	-	-	Jose ist Sprecher nach aramäischem קאמר.
+15a:14.12	שְׁמַע	7a9e05240f352f74	2	keep	g	-	-	Schma	-	Gebetstitel nach קריאת mit nachfolgendem דאורייתא.
+15a:15.3	יוֹסֵי	70b9f5c3f82293ad	1	keep	n	-	-	-	-	ממאי דרבי eröffnet die Frage nach Joses Urheberschaft.
+15a:15.7	יְהוּדָה	6435a4d7d08adc63	1	keep	n	-	-	-	-	דילמא führt Jehuda als alternativen Urheber ein.
+15a:15.12	שְׁמַע	7a9e05240f352f74	2	keep	g	-	-	Schma	-	קריאת bezeichnet die im Einwand behandelte Schma-Rezitation.
+15a:16.8	יוֹסֵי	70b9f5c3f82293ad	1	keep	n	-	-	-	-	דרבי יוסי ergänzt כחו im gemischtsprachigen Begründungssatz.
+15a:16.15	יְהוּדָה	6435a4d7d08adc63	1	keep	n	-	-	-	-	דאי führt Jehuda als hypothetische Gegenposition ein.
+15a:17.4	יוֹסֵי	70b9f5c3f82293ad	1	keep	n	-	-	-	-	כרבי ordnet die aramäisch erfragte Lehre Jose zu.
+15a:18.4	יוֹסֵי	70b9f5c3f82293ad	1	keep	n	-	-	-	-	Joses Zuordnung wird nach מני zuerst verneint.
+15a:18.7	יְהוּדָה	6435a4d7d08adc63	1	keep	n	-	-	-	-	ולא schließt auch Jehudas Urheberschaft aus.
+15a:18.10	יְהוּדָה	6435a4d7d08adc63	1	keep	s	-	-	-	-	דאי setzt Jehuda hypothetisch als Sprecher von אמר.
+15a:18.18	יוֹסֵי	70b9f5c3f82293ad	1	keep	n	-	-	-	-	אי prüft Joses Position zur nachträglichen Gültigkeit.
+15a:19.4	יְהוּדָה	6435a4d7d08adc63	1	keep	n	-	-	-	-	אלא מאי fragt erneut nach Jehudas Urheberschaft.
+15a:20.5	יְהוּדָה	35a58176053ec493	1	keep	s	-	-	-	-	Jehuda überliefert laut דתני die folgende Baraita.
+15a:20.8	שִׁמְעוֹן	4fb197642822153d	1	keep	n	-	-	-	-	Aramäisches דרבי verbindet Schimon mit hebräischem בן פזי.
+15a:21.3	יְהוּדָה	6435a4d7d08adc63	1	keep	n	-	-	-	-	Jehuda ist der erste ausgeschlossene Gewährsmann.
+15a:21.6	יוֹסֵי	70b9f5c3f82293ad	1	keep	n	-	-	-	-	ולא verneint auch Joses Urheberschaft vor aramäischem אי.
+15a:21.9	יְהוּדָה	6435a4d7d08adc63	1	keep	s	-	-	-	-	Jehuda vertritt im Bedingungssatz die nachträgliche Gültigkeit.
+15a:21.18	יוֹסֵי	70b9f5c3f82293ad	1	keep	s	-	-	-	-	Laut הא אמר bestreitet Jose auch nachträgliche Gültigkeit.
+15a:22.4	יְהוּדָה	6435a4d7d08adc63	1	keep	n	-	-	-	-	לעולם bestätigt im aramäischen Argument die Zuschreibung an Jehuda.
+15a:22.9	קַשְׁיָא	a31de96ab1175260	1	select	y	-	-	-	-	לא קשיא unterscheidet Lehrer und Schüler, vgl. Sokoloff S. 1049.
+15a:22.25	שְׁמַע	7a9e05240f352f74	2	keep	o	-	-	Schma	-	הקורא את regiert hier den Gebetstitel vor dem Schriftzitat.
+15a:23.4	אֲפִילּוּ	87fa2f6768333b6c	1	select	l	-	-	-	-	אפילו תימא bildet die aramäische Einräumungsformel.
+15a:23.7	יְהוּדָה	6435a4d7d08adc63	1	keep	s	-	-	-	-	Jehuda folgt hypothetisch laut כרביה seinem Lehrer.
+15a:23.12	קַשְׁיָא	a31de96ab1175260	1	select	y	-	-	-	-	לא קשיא löst den Widerspruch durch getrennte Zuschreibung.
+15a:23.15	מֵאִיר	b195c394a6eb7599	1	keep	n	-	-	-	-	Erstes הא ordnet Meïr die erste Aussage zu.
+15a:23.18	יְהוּדָה	6435a4d7d08adc63	1	keep	n	-	-	-	-	Zweites הא unterscheidet Jehudas Position von Meïrs.
+15a:25.2	תָּנָא	9233e70b2a79aee4	1	keep	y	-	-	-	-	תָּנָא ist nominal vokalisiert, Parallelfrage ermöglicht Verbaldeutung.
+15a:25.7	אָמַר	c99044d79d4a4345	1	keep	v	-	-	-	-	Mattenas Antwort identifiziert mit דתנן den Lehrer.
+15a:25.11	יוֹסֵי	70b9f5c3f82293ad	1	keep	n	-	-	-	-	Jose wird vor היא דתנן als Urheber genannt.
+15a:26.3	יוֹסֵי	70b9f5c3f82293ad	1	keep	n	-	-	-	-	ממאי hinterfragt ausdrücklich die Zuweisung an Jose.
+15b:2.7	דְּשׁוֹטֶה	5eb7f16f1eab5a02	1	keep	g	-	-	-	-	Aramäisches ד verbindet דומיא mit hebräischem substantiviertem Partizip.
+15b:2.10	שׁוֹטֶה	56f8cd72c1f25934	1	keep	w	-	-	-	-	מה eröffnet den Vergleich mit שוטה und קטן.
+15b:4.4	כְּרַבִּי	9daa01a28982ff07	1	keep	b	-	-	-	-	כרבי ergänzt aramäisches לאוקמה um Jehudas Position.
+15b:6.3	כְּרַבִּי	9daa01a28982ff07	1	keep	b	-	-	-	-	אוקימתא fragt nach der Zuordnung zu Rabbi Jehuda.
+15b:9.11	אָמַר	2a519bfbff58e4d7	1	keep	v	-	-	-	-	הא verweist auf Jehudas bereits geäußerte Erlaubnis.
+15b:9.19	אָמַר	2a519bfbff58e4d7	1	keep	v	-	-	-	-	הא verweist auf Joses früher geäußerte Ablehnung.
+15b:10.9	קַשְׁיָא	81896b37d84bd935	1	select	y	-	-	-	-	לא קשיא trennt eigene Lehre und Lehrertradition.
+15b:10.25	שְׁמַע	213fd3b6abf30b52	2	keep	o	-	-	das Schma	-	את markiert den Titel vor dem zitierten Gebetsbeginn.
+15b:11.12	קַשְׁיָא	81896b37d84bd935	1	select	y	-	-	-	-	לא קשיא verteilt die Aussagen auf Jehuda und Meïr.
+15b:12.1	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Chisda übermittelt Schilas hebräische Halachaentscheidung.
+15b:12.4	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Schilas הלכה כרבי יהודה ist hebräisch formuliert.
+15b:13.1	וּצְרִיכָא	00c2a1d749781c2d	1	keep	p	-	-	-	-	דאי begründet die Notwendigkeit beider Lehrsätze.
+15b:15.1	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Josefs Unterscheidung מחלוקת בקריאת שמע ist hebräisch.
+15b:15.6	שְׁמַע	1221d07cf418a432	2	keep	g	-	-	des Schma	-	בקריאת grenzt die Schma-Rezitation gegen andere Gebote ab.
+15b:16.16	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	Aramäisches הכי אתמר kündigt Josefs korrigierte Fassung an.
+15b:16.21	שְׁמַע	1221d07cf418a432	2	keep	g	-	-	des Schma	-	Gebetstitel vor dem eigentlichen Schriftzitat שמע ישראל.
+15b:20.1	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Tavi überliefert Joschijas hebräische Entscheidung zur Erleichterung.
+15b:20.4	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	הלכה כדברי שניהם gibt Joschijas hebräischen Entscheid wieder.
+15b:21.1	וְאָמַר	64a95c63638d1d5e	1	keep	v	-	-	-	-	ואמר verbindet Tavis zweite Überlieferung mit aramäischer Frage.
+15b:21.4	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	מאי דכתיב eröffnet Joschijas aramäische Auslegungsfrage.
+15b:22.30	הַמֵּתִים	08fb1e68ae02d235	1	keep	g	-	-	-	-	תחיית regiert das bei Maʾagarim substantivierte Partizip.
+15b:23.3	אוֹשַׁעְיָא	97cb5b2861687e39	1	keep	s	-	-	-	-	Oschaja trägt laut תני vor Rava vor.
+15b:24.9	דְּאָמַר	893e631e0694d988	1	keep	v	-	-	-	-	Jehudas Lehrmeinung zur Sota wird als geltend angeführt.
+15b:27.3	עוֹבַדְיָה	4dc35a0733a9e195	1	keep	s	-	-	-	-	Ovadja steht zwischen רב und aramäischem קמיה דרבא.
+15b:27.13	הַדְּבָקִים	43f5de887751b879	1	keep	B	-	-	-	-	Nach בין bezeichnet das Partizip aneinanderstoßende gleiche Laute.
+15b:28.4	כְּגוֹן	d08687ce8591a8b5	1	select	d	-	-	-	-	כגון führt nach עני רבא konkrete Lautbeispiele an.
+15b:29.1	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Chamas כל הקורא beginnt eine hebräische Regel.
+15b:29.9	שְׁמַע	1221d07cf418a432	2	keep	g	-	-	des Schma	-	קריאת bezeichnet die lautgenaue Rezitation des Schma.
+15b:30.1	וְאָמַר	64a95c63638d1d5e	1	keep	v	-	-	-	-	ואמר schließt Chamas hebräische Frage למה נסמכו an.
+16a:1.9	כַּאֲהָלִים	b2e0019855c76e4b	1	keep	b	-	-	-	-	אֲהָלִים sind in Num 24,6 Aloebäume, homiletisch Zelte.
+16a:3.2	אַמֵּי	e4917333457fb70c	1	keep	s	-	-	-	-	Ammi ist erstes Subjekt von הוו קא קטרין.
+16a:3.4	אַסִּי	0aef0911edf9c8ec	1	keep	s	-	-	-	-	Assi bildet mit Ammi das aramäisch prädizierte Paar.
+16a:3.11	אֶלְעָזָר	a5c6a3804d5d1467	1	keep	n	-	-	-	-	לרבי nennt Eleasar als Begünstigten des Baldachinbaus.
+16a:3.30	יוֹחָנָן	a0cfc3cd5762df74	1	keep	n	-	-	-	-	Jochanan folgt auf die Ortsangabe קמיה דרבי.
+16a:5.4	יוֹחָנָן	9be3dc2bbe42bfae	1	keep	s	-	-	-	-	Jochanan spricht nach אמר ליה die hebräische Einschränkung.
+16a:5.19	נָקֵט	8d132f0939081cd3	1	select	p	-	-	-	-	ואתי bestätigt den gewohnten Fortgang, vgl. Sokoloff S. 809.
+16a:10.7	שְׁמוּאֵל	5b75b8df1b0941a0	1	keep	g	-	-	-	-	בת שמואל nennt im aramäischen Stammbaum den Großvater.
+16a:10.20	וּרְמִינְהִי	d4195062d10e1bd3	1	keep	v	-	-	-	-	נהי verweist auf zwei einander widersprechende Überlieferungen.
+16a:10.23	שְׁמַע	bcd146a4238c5209	2	keep	o	-	-	das Schma	-	את kennzeichnet das rezitierte Gebet als Objekt.
+16a:11.4	מִידֵּי	935a036f9400733e	1	keep	f	-	-	-	-	Sokoloff S. 664 zitiert מידי שמיע לך בהא unter der Fragepartikel.
+16a:11.11	אָמַר	1f524f6c9a679ec2	1	keep	v	-	-	-	-	הכי kündigt Scheschets hebräische Einschränkung an.
+16a:13.2	קַשְׁיָא	453a40c8d869943e	1	select	y	-	-	-	-	לא קשיא unterscheidet den ersten vom zweiten Abschnitt.
+16a:14.3	הַפּוֹעֲלִים	7215b18e0630895a	1	select	s	-	-	-	-	אצל בעל הבית kennzeichnet die Berufsgruppe der Lohnarbeiter.
+16a:14.12	שְׁמַע	bcd146a4238c5209	2	keep	g	-	-	Schma	-	Die Arbeiter rezitieren das durch קריאת bezeichnete Gebet.
+16a:15.5	אָמַר	1f524f6c9a679ec2	1	select	v	-	-	-	-	Scheschets Antwort beginnt mit aramäischem לא קשיא.
+16a:15.9	קַשְׁיָא	453a40c8d869943e	1	select	y	-	-	-	-	לא קשיא trennt Gamliels Position von Jehoschuas.
+16a:16.6	פּוֹעֲלִים	f4d63eaeced5f06a	1	select	w	-	-	-	-	מאי איריא kontrastiert Arbeiter mit jedem anderen Menschen.
+16a:16.7	אֲפִילּוּ	4e44b307dfae2ad2	2	keep	d	-	-	sogar	-	אפילו und נמי umschließen כל אדם im aramäischen Einwand.
+16a:17.7	קַשְׁיָא	453a40c8d869943e	1	select	y	-	-	-	-	לא קשיא unterscheidet Geldlohn und Verpflegung.
+16a:18.2	הַפּוֹעֲלִים	7215b18e0630895a	1	select	s	-	-	-	-	Die Baraita nennt beim Hausherrn beschäftigte Arbeiter.
+16a:18.11	שְׁמַע	bcd146a4238c5209	2	keep	g	-	-	Schma	-	קריאת regiert den Gebetstitel vor ומתפללין.
+16a:20.21	פָּטוּר	53572950271be661	1	keep	p	-	-	-	-	Maʾagarim liest Passivpartizip, Gegensatz zu חייב erlaubt Zustandsadjektiv.
+16a:21.2	מַשְׁמַע	47e9c7afe7a1e556	1	keep	p	-	-	lässt sich ableiten	-	מאי משמע fragt nach dem Grund der Ableitung.
+16a:21.3	אָמַר	1f524f6c9a679ec2	1	keep	v	-	-	-	-	Pappa erklärt die hebräische Analogie מה דרך רשות.
+16a:22.7	וַאֲפִילּוּ	76fab4fb7484a2fb	1	select	d	-	-	und selbst	-	ואפילו הכי ist eine aramäische konzessive Wendung.
+16a:23.13	דִּמְחַיְּיבַתְּ	2e4843a40d2587f7	1	keep	p	-	-	-	-	Gegensatz zu פטירת stützt passive Verpflichtung mit angehängtem את.
+16b:3.10	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	Aramäisches אלמה führt Abbas Überlieferung als Einwand ein.
+16b:3.12	אַבָּא	4310588f0d3253f2	1	keep	s	-	-	-	-	Abba steht zwischen רבי und aramäischem בר זבדא.
+16b:3.15	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	אבל חייב eröffnet Ravs hebräische Regel für Trauernde.
+16b:3.17	אָבֵל	6efa4bb620bffcef	1	keep	s	-	-	-	-	Maʾagarims substantiviertes Partizip bezeichnet den verpflichteten Trauernden.
+16b:10.13	אֲבֵלִים	6825276f1f229cc0	1	keep	g	-	-	-	-	ברכת regiert die Bezeichnung der trauernden Personen.
+16b:10.15	אֲבֵלִים	6825276f1f229cc0	1	keep	g	-	-	für die Trauernden	-	תנחומי regiert das von Maʾagarim belegte Partizip.
+16b:11.53	אֲבֵלִים	6825276f1f229cc0	1	keep	g	-	-	-	-	ברכת regiert das substantivierte Partizip für Trauernde.
+16b:11.56	אֲבֵלִים	6825276f1f229cc0	1	keep	g	-	-	für die Trauernden	-	Nach תנחומי sind die Empfänger des Trostes gemeint.
+16b:12.13	כָּשֵׁר	99d9edc2eb2d4db2	1	keep	a	-	-	-	-	כשר qualifiziert עבד als rechtschaffen, Maʾagarim liest Partizip.
+16b:12.29	לַכְּשֵׁרִים	603ad413e383c23f	1	keep	i	-	-	-	-	ל mit Artikel substantiviert die Bezeichnung der Rechtschaffenen.
+16b:14.33	חֲשִׁיבִי	8d66419dcbe5aa13	1	keep	y	-	-	-	-	עד הכא begrenzt den Kreis der Angesehenen.
+16b:14.36	חֲשִׁיבִי	8d66419dcbe5aa13	1	keep	y	-	-	-	-	טפי לא verneint die besondere Wertschätzung weiterer Personen.
+16b:16.4	דַּחֲשִׁיבִי	9ccc61ccc8b0f34f	1	keep	y	-	-	-	-	משום ד begründet die Ausnahme mit besonderem Ansehen.
+16b:17.1	אָמַר	b7b1c9c2ebd4bfff	1	select	v	-	-	-	-	Eleasars aramäische Auslegungsfrage beginnt mit מאי דכתיב.
+16b:17.17	שְׁמַע	1221d07cf418a432	2	keep	g	-	-	des Schma	-	זו קריאת identifiziert den Psalmvers mit dem Gebet.
+16b:18.6	אָמַר	067dd53f9044bdb9	1	keep	v	-	-	-	-	בתר דמסיים kennzeichnet Eleasars regelmäßiges Nachgebet.
+16b:18.13	שֶׁתְּשַׁכֵּן	ebd1533a3b6abf0a	1	keep	p	-	-	-	-	שַׁכֵּן zeigt Piʿel, Maʾagarim überliefert Hifʿil.
+16b:19.6	אָמַר	067dd53f9044bdb9	1	keep	v	-	-	-	-	Jochanans Bitte folgt regelmäßig auf den Gebetsabschluss.
+16b:20.2	זֵירָא	b88ec10866b12b43	1	keep	s	-	-	-	-	Seira steht vor der aramäischen Zeitangabe בתר דמסיים.
+16b:20.6	אָמַר	067dd53f9044bdb9	1	keep	v	-	-	-	-	Seiras wiederkehrende Bitte שלא נחטא stützt das Partizip.
+16b:21.2	חִיָּיא	52fb976c59074963	1	keep	s	-	-	-	-	Chijja ist Subjekt des aramäischen דמצלי.
+16b:21.5	אָמַר	067dd53f9044bdb9	1	keep	v	-	-	-	-	בתר דמצלי beschreibt Chijjas Gewohnheit nach dem Gebet.
+16b:22.4	אָמַר	067dd53f9044bdb9	1	keep	v	-	-	-	-	Ravs Bitte שתתן לנו folgt regelmäßig dem Gebet.
+16b:23.4	אָמַר	067dd53f9044bdb9	1	keep	v	-	-	-	-	בתר צלותיה rahmt Rabbis übliches anschließendes Gebet.
+16b:25.5	אָמַר	067dd53f9044bdb9	1	keep	v	-	-	-	-	Safras Friedensbitte gehört zur wiederkehrenden Reihe der Nachgebete.
+17a:2.2	אָלֶכְּסַנְדְרִי	e67bf5b45227ff1f	1	keep	s	-	-	-	-	Alexandri steht vor der aramäischen Gebetsformel בתר צלותיה.
+17a:2.5	אָמַר	a4e17c61ff32d6e5	2	keep	v	-	-	er pflegte zu sagen	-	Alexandris Bitte שתעמידנו wird als Gebetsbrauch berichtet.
+17a:2.33	אָלֶכְּסַנְדְרִי	e67bf5b45227ff1f	1	keep	s	-	-	-	-	ורבי nennt Alexandri in der alternativen Gebetsüberlieferung.
+17a:2.36	אָמַר	a4e17c61ff32d6e5	2	keep	v	-	-	er pflegte zu sagen	-	בתר דמצלי beschreibt Alexandris regelmäßig anschließende Bitte.
+17a:2.62	שָׁלֵם״	d13dac31d32905b9	1	keep	a	-	-	-	-	שלם bestimmt לבב, Maʾagarim liest ein Zustandspartizip.
+17a:3.4	אָמַר	a4e17c61ff32d6e5	2	keep	v	-	-	er pflegte zu sagen	-	Ravas Bekenntnis folgt der Reihe regelmäßiger Nachgebete.
+17a:3.27	מָלֵא	91dba7f754dac6e8	1	keep	a	-	-	-	-	בושה וכלימה geben den Inhalt des Gefäßes an.
+17a:3.55	זוּטֵי	281e14106eec92b4	1	keep	N	-	-	-	-	זוטי unterscheidet Hamnuna als Jüngeren, vgl. Sokoloff S. 403.
+17a:4.8	אָמַר	a4e17c61ff32d6e5	2	keep	v	-	-	er pflegte zu sagen	-	כי הוה מסיים markiert wiederkehrende Gebetsabschlüsse.
+17a:5.9	אָמַר	a4e17c61ff32d6e5	2	keep	v	-	-	er pflegte zu sagen	-	כי הוה יתיב bezeichnet Scheschets wiederholtes Fasten.
+17a:6.2	יוֹחָנָן	9be3dc2bbe42bfae	1	keep	s	-	-	-	-	Jochanan ist Subjekt des aramäischen הוה מסיים.
+17a:6.8	אָמַר	a4e17c61ff32d6e5	2	keep	v	-	-	er pflegte zu sagen	-	כי הוה מסיים bezeichnet jeden Abschluss des Ijobbuches.
+17a:6.22	שֶׁגָּדֵל	9500c6cb80f5ac03	1	keep	p	-	-	-	-	גָּדֵל und עושה stützen Partizip, Maʾagarim liest Vergangenheit.
+17a:7.4	מֵאִיר	7131e3d67a0f1546	1	keep	n	-	-	-	-	דרבי מאיר bezeichnet den Urheber des geläufigen Ausspruchs.
+17a:7.25	פִּיךְ	057059977f243afe	1	select	o	-	-	-	-	שמור und קדש sichern männliche Anrede trotz פִּיךְ.
+17a:7.28	וְטַהֵר	b116ac11ff4804f5	1	keep	p	-	-	-	-	Gemeinsames Objekt עצמך stützt Piʿel gegen Maʾagarims Qal.
+17a:7.29	וְקַדֵּשׁ	76693c8b9ff7b6ef	1	keep	p	-	-	-	-	Vokalisiertes קַדֵּשׁ mit עצמך stützt Piʿel, Maʾagarim liest Qal.
+17a:9.7	עָרוּם	d6edc1096022b852	1	keep	y	-	-	-	-	Nach יהא prädikative Eigenschaft, partizipiale Herkunft möglich.
+17a:14.5	חִיָּיא	e8e1b59da583f772	1	keep	n	-	-	-	-	Hebräischer Titel im aramäischen Gespräch mit Rav.
+17a:14.17	וְנָטְרִין	990f705d548465ec	1	keep	p	-	-	-	-	Frauen warten, die Endung ין ist formal mehrdeutig.
+17a:14.20	דְּאָתוּ	accf041c6f8c934d	1	keep	p	-	-	-	-	עד begrenzt das Warten bei wiederkehrender Rückkehr.
+17a:15.7	אַמֵּי	47cf3f430fca2bf6	1	keep	g	-	-	-	-	Ammi bezeichnet den Lehrer der aramäischen Schulformel.
+17a:15.12	חֲנִינָא	94061b6deb964266	1	keep	g	-	-	-	-	Chanina ersetzt Ammi in derselben Schulformel.
+17a:16.12	שְׁמוּאֵל	77f33c9c77fe73fe	1	keep	g	-	-	-	-	Hebräischer Lehrername vor aramäischem בר נחמני.
+17a:16.15	אָמְרוּ	bf9524f11b777b52	1	select	v	-	-	-	-	ליה הכי rahmt das Sprechen aramäisch.
+17a:17.8	יוֹחָנָן	79814d46666c9633	1	keep	n	-	-	-	-	Hebräischer Rabbinenname nach aramäischer Variantenformel.
+17a:17.10	אֶלְעָזָר	b54d842190ed07be	1	keep	n	-	-	-	-	Eleasar gehört zur alternativen aramäisch eingeführten Paarung.
+17a:17.12	אָמַר	a4e17c61ff32d6e5	1	keep	v	-	-	-	-	Erste Deutung nach חד lässt partizipiale Lesung zu.
+17a:17.18	אָמַר	a4e17c61ff32d6e5	1	keep	v	-	-	-	-	Parallele Redeformel zur ersten Deutung nach חד.
+17b:1.45	כְּגוֹן	f3ec514d02528b69	1	keep	d	-	-	-	-	Lexikalisierte Beispieleinleitung mit möglicher Zerlegung nach Maʾagarim.
+17b:2.8	וּשְׁמוּאֵל	41337e8385a24340	1	keep	n	-	-	-	-	Gemischte Namensreihe vor aramäischer Variantenformel.
+17b:2.16	אָמַר	2a519bfbff58e4d7	1	keep	v	-	-	sagte, sagt	-	חד eröffnet die erste traditionsgebundene Deutung.
+17b:2.26	אָמַר	2a519bfbff58e4d7	1	keep	v	-	-	sagte, sagt	-	וחד eröffnet die zweite gleich gebaute Deutung.
+17b:2.39	יְהוּדָה	3c605daa2634e5e7	1	keep	n	-	-	-	-	Hebräischer Personenname im aramäischen Verweis כדרב.
+17b:2.40	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	Überlieferungskette zwischen Verweis und hebräischem Lehrsatz.
+17b:3.3	יְהוּדָה	129119995d321568	1	keep	n	-	-	-	-	Aramäische Einleitung vor dem hebräischen Namen Jehuda.
+17b:3.4	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	Ravs hebräischer Ausspruch folgt der aramäischen Kette.
+17b:4.3	יְהוּדָה	3c605daa2634e5e7	1	keep	g	-	-	-	-	Jehudas Name ergänzt aramäisches ופליגא דרב.
+17b:4.6	יְהוּדָה	129119995d321568	1	keep	s	-	-	-	-	Jehuda spricht nach דאמר im aramäischen Satz.
+17b:4.12	אָמַר	b7b1c9c2ebd4bfff	1	select	v	-	-	-	-	Josefs Begründung mit דהא bleibt aramäisch.
+17b:5.1	אָמַר	b7b1c9c2ebd4bfff	1	select	v	-	-	-	-	Rav Aschis Aussage endet aramäisch auf נינהו.
+17b:5.4	בְּנֵי	aa865adee90515b9	1	keep	c	-	-	-	-	Einwohnerbezeichnung vor מתא מחסיא sprachlich doppelt lesbar.
+17b:7.14	שָׁמְעִינַן	7392d87e5c981a48	1	keep	p	-	-	-	-	Angekündigtes Gegenzeugnis erlaubt gegenwärtiges oder früheres Hören.
+17b:8.1	קַשְׁיָא	81896b37d84bd935	1	keep	y	-	-	widersprüchlich	-	Eine Lehre der Rabbinen widerspricht der anderen.
+17b:8.4	קַשְׁיָא	81896b37d84bd935	1	keep	y	-	-	widersprüchlich	-	Parallel betrifft der Widerspruch Rabban Schimons Aussagen.
+17b:9.1	אָמַר	b7b1c9c2ebd4bfff	2	keep	v	-	-	sagte	-	Hebräischer Lösungsvorschlag nach aramäischer Gegenüberstellung.
+17b:9.11	אָמַר	b7b1c9c2ebd4bfff	1	keep	v	-	-	-	-	Aramäische Herkunftsangabe vor hebräischem Lösungsvorschlag.
+17b:9.18	קַשְׁיָא	81896b37d84bd935	1	keep	y	-	-	widersprüchlich	-	לא verneint den Widerspruch zwischen Rabbineraussagen.
+17b:9.20	שְׁמַע	1221d07cf418a432	2	keep	g	-	-	des Schema	-	Der zitierte Imperativ benennt nach קריאת das Gebet.
+17b:10.10	קַשְׁיָא	81896b37d84bd935	1	keep	y	-	-	widersprüchlich	-	לא verneint den Widerspruch bei Rabban Schimon.
+17b:17.3	שֶׁמֵּתוֹ	1be78da7bf899efe	1	keep	s	-	-	-	-	Substantiviertes Partizip mit Possessivsuffix vor מוטל.
+18a:1.15	מִצְוֹת	e308babaa7731885	1	select	g	-	-	-	-	כל regiert die anschließend näher bestimmten Gebote.
+18a:1.32	הַמִּצְוֹת	a9c1168e3ff10b74	1	select	g	-	-	-	-	Die Sabbatpflicht erfasst durch כל sämtliche Gebote.
+18a:1.40	מִתּוֹךְ	af301568ccf7ac6f	1	select	l	-	-	da	-	Mit folgendem ש beginnt die Begründung.
+18a:3.10	וּמִכׇּל	b992ab84092414d2	1	select	c	-	-	-	-	Letzte koordinierte Befreiung vor der Ergänzung מצות.
+18a:3.11	מִצְוֹת	e308babaa7731885	1	select	g	-	-	-	-	מצות ergänzt die Mengenangabe כל nach פטור.
+18a:3.14	אָמַר	b0c5cc98a77ed517	1	select	v	-	-	sagte	-	Vorangestelltes Redeverb führt Rav Pappas Erklärung ein.
+18a:5.18	מִצְוֹת	e308babaa7731885	1	select	g	-	-	-	-	כל umfasst beim Totenwächter die Toragebote.
+18a:8.18	מִצְוֹת	e308babaa7731885	1	select	g	-	-	-	-	Genitiv nach כל vor der Zweierregelung.
+18a:10.18	מִפְּנֵי	52c2523e3ad82b81	1	select	l	-	-	weil	-	Mit שנוהג folgt der Grund des Verbots.
+18a:12.1	אָמַר	37733d1be1d98fc2	1	keep	v	-	-	-	-	Zweigliedrige Tradentenkette vor hebräischem Ausspruch.
+18b:1.6	עָלְמָא	bbd0470534c9f50e	1	select	g	-	-	Welt	-	Ergänzt כולי in der Frage nach allen Menschen.
+18b:2.21	דְבֵי	45bf143668cc2a0d	1	keep	c	-	-	-	-	Verkürztes בית vor רב bezeichnet dessen Schule.
+18b:3.32	הוּא	0b0909943888fea3	1	keep	s	-	-	er	-	Hebräische Formulierung zwischen Bibelzitat und aramäischer Auflösung.
+18b:3.33	אֶלָּא	afa1c832c56983b2	1	keep	k	-	-	vielmehr	-	Das Gegenargument führt zum aramäischen מעיקרא.
+18b:3.35	מֵעִיקָּרָא	7700cd89b2bf77d4	1	keep	D	-	-	-	-	Erstarrte Zeitangabe mit emphatischer Endung.
+18b:4.1	בְּנֵי	203995cfd1847505	2	keep	c	בר	ANcmpc	Söhne von	-	Aramäische Erzählung verlangt vor Chijja den Konstruktus.
+18b:4.17	יָדַע	80cb55206c594c71	1	select	p	-	-	weiß	-	Frage nach gegenwärtigem Wissen des Vaters.
+18b:4.24	מְנָא	70599e431ad677fb	1	select	f	-	-	-	-	Erfragt die Quelle des Wissens des Vaters.
+18b:7.87	הָעוֹלָם	97c10bbcedeeac03	1	select	g	-	-	Welt	-	Genitiv nach כל bezeichnet alle übrigen Saatbesitzer.
+18b:8.10	רוּחוֹת	a696994b36137070	1	select	g	-	-	-	-	Ergänzt שתי innerhalb des Objekts von שמע.
+18b:8.78	הָעוֹלָם	97c10bbcedeeac03	1	select	g	-	-	Welt	-	Nach כל vor dem zweiten Ernteschaden.
+18b:9.9	הָעוֹלָם	97c10bbcedeeac03	1	select	g	-	-	Welt	-	Ergänzt כל im Rückblick auf das Vorjahr.
+18b:9.18	הָעוֹלָם	97c10bbcedeeac03	1	select	g	-	-	Welt	-	Ergänzt כל beim Vergleich der jetzigen Ernte.
+18b:10.9	רוּחוֹת	a696994b36137070	1	select	o	-	-	-	-	אותן bezeichnet die gehörten Geister.
+18b:10.38	אַלְמָא	c16bc841f67327e5	1	keep	d	-	-	folglich	-	Aus dem Mithören folgt der Schluss ידעי.
+18b:12.44	אַלְמָא	c16bc841f67327e5	1	keep	d	-	-	folglich	-	Aus der Bitte folgt erneut ידעי.
+18b:14.71	לְלֵוִי	1bc0a77286449989	1	select	o	-	-	-	-	Aramäisches חזייה nimmt das Objekt Levi vorweg.
+18b:15.33	לְלֵוִי	1bc0a77286449989	1	select	o	-	-	-	-	Aramäische Verbform nimmt Levi als Objekt vorweg.
+18b:16.35	אַלְמָא	c16bc841f67327e5	1	keep	k	-	-	folglich	-	דידעי schließt die Folgerung über das Wissen an.
+19a:1.7	אָמַר	9e2f6e10d535021f	2	keep	v	-	-	er sagt	-	Hypothetisches Sprechen vor מאי הוי erlaubt Gegenwart.
+19a:3.11	שְׁמוּאֵל	012784f0b910c0c4	1	select	n	-	-	-	-	Aramäische Bezeichnung מר שמואל im Bericht Rav Pappas.
+19a:6.22	אֶלָּא	9a99b43e7b8a0234	1	keep	k	-	-	vielmehr	-	Wechselt von aramäischer Nachfrage zur hebräischen Korrektur.
+19a:12.2	לֵיכָּא	d4b4c08ea3c1e57d	1	keep	p	-	-	gibt es nicht	-	Frage nach weiteren Fällen kontrastiert mit איכא.
+19a:14.2	לֵיכָּא	d4b4c08ea3c1e57d	1	keep	p	-	-	gibt es nicht	-	Frage nach Mischnafällen greift den Gegensatz איכא auf.
+19a:17.17	לֵוִי	f220a7acaa0ef69c	1	keep	N	-	-	-	-	בן לוי schließt den Namen vor מדמה ab.
+19a:20.7	לְמֵימַר	d9ced9daf5ec85a3	1	select	I	-	-	-	-	ל markiert den Infinitiv nach לא מבעי.
+19a:20.13	לָקִישׁ	cf200ccb1036da8d	1	keep	N	-	-	-	-	Hebräisches בן im aramäisch eingeleiteten Tradentennamen.
+19b:2.4	אָמַר	37733d1be1d98fc2	1	keep	v	-	-	-	-	Zweite Überlieferungsstufe unmittelbar vor hebräischer Rechtsregel.
+19b:8.14	וּמִשּׁוּם	24e298677ab5ad4c	2	keep	r	-	-	und wegen	-	Lexikalisierte Präposition vor כבוד מלכים, Zerlegung möglich.
+19b:8.20	רַבָּנַן	2eb68f02f370446b	1	keep	s	-	-	-	-	Nachgestelltes Subjekt zu גזרו mit kollektivem Gelehrtentitel.
+19b:17.11	תַּלְמוּד	6fd63f1dc6437109	1	select	q	-	-	-	-	תלמוד לומר ist eine feste Schriftbeweisformel.
+20a:4.24	יְהוּדָה	76c7d1fc4268def6	1	keep	n	-	-	-	-	Hebräischer Name im aramäischen Zeitverweis בשני דרב.
+20a:5.24	כּוּתִית	0880d27ce7a77c08	1	select	o	-	-	-	-	Das Demonstrativum verweist auf die gesehene Samaritanerin.
+20a:6.19	רַבָּנַן	0e4d1d9c38c9e765	1	keep	S	-	-	-	-	Kollektiver Gelehrtentitel nach אמרי ליה vor der Warnung.
+20a:7.27	רַבָּנַן	0e4d1d9c38c9e765	1	keep	S	-	-	-	-	Dieselbe Sprechergruppe fragt nach dem bösen Blick.
+20a:8.27	עַיִן	aa34cea9f4da26c4	2	keep	s	-	-	Auge	-	שולטת zeigt eindeutig feminine Kongruenz beim Auge.
+20b:9.4	וְהָא	a068c37c6eae5628	1	select	h	-	-	-	-	Rava erhebt mit והא einen Einwand.
+20b:18.1	אֶלָּא	9a99b43e7b8a0234	1	select	k	-	-	wenn aber	-	אלא מאי eröffnet eine aramäische Gegenfrage.
+20b:20.1	וְרַב	7ae189c5fad8f534	1	select	t	-	-	und Rav	-	Rav Chisdas Gegenthese folgt auf Aramäisch.
+20b:20.3	אָמַר	65cc4d0bbccaf065	1	select	v	-	-	sagte	-	Nachgestelltes אמר eröffnet die aramäische Negativthese.
+20b:21.16	הָעוֹלָם	97c10bbcedeeac03	1	select	g	-	-	Welt	-	כל העולם fungiert kollektiv vor pluralischem עוסקין.
+21a:1.19	טַעְמָא	7dc2e11161b94dea	1	keep	s	-	-	-	-	Begründungsformel mit emphatischem Ausgang vor דאתחיל.
+21a:1.21	הָא	c6f649fa57c7469b	1	select	h	-	-	folglich	-	Gegenfall mit לא אתחיל zeigt inferentielle Partikel.
+21a:5.29	וּמָה	e3ba51e98408458c	2	select	F	ו/מה	-	wenn schon	-	קל וחומר eröffnet mit ומה den Ausgangsfall.
+21a:5.51	וּמָה	e3ba51e98408458c	2	select	F	ו/מה	-	wenn schon	-	Dasselbe Schlussmuster beginnt hier mit der Tora.
+21a:7.4	סָפֵק	dac81b0b701c4860	1	select	F	-	-	es ist ungewiss, ob	-	Eröffnet die Zweifelspaarung zur Schemalesung.
+21a:7.8	סָפֵק	dac81b0b701c4860	1	select	F	-	-	oder ob	-	Negierte Alternative zur erfolgten Schemalesung.
+21a:7.14	סָפֵק	dac81b0b701c4860	1	select	F	-	-	es ist ungewiss, ob	-	Eröffnet den Zweifel über אמת ויציב.
+21a:7.18	סָפֵק	dac81b0b701c4860	1	select	F	-	-	oder ob	-	Zweite Alternative zur Rezitation von אמת ויציב.
+21a:12.11	תַּרְתֵּי	6696e4955fcd930b	1	keep	z	-	-	-	-	Die feminine Zweizahl bezeichnet beide Vorzüge.
+21a:13.4	סָפֵק	dac81b0b701c4860	1	select	F	-	-	es ist ungewiss, ob	-	Eleasar eröffnet den Zweifelsfall der Schemalesung.
+21a:13.8	סָפֵק	dac81b0b701c4860	1	select	F	-	-	oder ob	-	Zweite Alternative vor Eleasars Wiederholungsgebot.
+21a:13.15	סָפֵק	dac81b0b701c4860	1	select	F	-	-	es ist ungewiss, ob	-	Eröffnet den neuen Zweifelsfall zum Gebet.
+21a:13.17	סָפֵק	dac81b0b701c4860	1	select	F	-	-	oder ob	-	Verneinte Alternative vor dem unterlassenen Wiederholen.
+21a:14.28	בְּנֵי	4fea960d150e5b43	2	select	c	-	-	die Schüler von	-	בני בי רב ist aramäische Schülerbezeichnung.
+21b:1.2	צִבּוּר	6cc1a6e185e8dbc8	1	select	u	-	-	-	-	Nach או beginnt das zweite Vergleichspaar.
+21b:1.3	וְצִבּוּר	fc935afa3caaab54	1	select	u	ו/ציבור	-	und eine weitere Gemeinde	-	Verbindet die zweite Gemeinde mit der ersten.
+21b:1.25	אֵימָא	61a76d27f11b2718	2	keep	v	-	-	ich könnte meinen	-	Hypothetische Folgerung vor צריכא legt Sprecherperspektive nahe.
+21b:4.18	דָּבָר	f4fb97dacea9cc19	1	select	g	-	-	Angelegenheit	-	Ergänzt כל vor der Bestimmung שבקדושה.
+21b:6.2	עָלְמָא	bbd0470534c9f50e	1	select	g	-	-	Welt	-	כולי עלמא signalisiert den Konsens aller Beteiligten.
+21b:8.35	אֲשֶׁר	2e42d223300b4ccc	1	select	l	-	-	an dem	-	Relativpartikel zum Zeitpunkt יום im Schriftzitat.
+21b:11.14	אוֹב	dfb40463f0719794	1	select	s	-	-	-	-	Erstes Subjekt vor dem pluralischen היו.
+21b:11.15	וְיִדְּעוֹנִי	66c729bcd35e5345	1	select	s	-	-	-	-	Zweites Subjekt neben אוב vor היו.
+21b:12.3	מְנָא	70599e431ad677fb	1	select	f	-	-	-	-	מנא לן fragt nach dem Schriftbeleg.
+21b:14.1	וּמִמַּאי	bcc1a83e0b1bcddc	1	select	f	-	-	-	-	מאי erfragt die Grundlage der speziellen Auslegung.
+21b:15.19	לֵוִי	f220a7acaa0ef69c	1	keep	N	-	-	-	-	Patronym nach בן in aramäisch eingeleiteter Lehre.
+21b:15.41	לִפְנֵי	ccdee27f709ecdab	1	select	r	-	-	-	-	לפני regiert den Gottesnamen im Schriftzitat.
+21b:18.23	סֵיפָא	9351af15b9218ac6	2	select	o	סוף	ANcfsd	die Schlussklausel	-	אימא fordert zum Zitieren der Schlussklausel auf. Sokoloff S. 795, Bedeutung 2, und Siegal S. 57 führen die Schlussklausel als Femininum.
+21b:19.1	לְמַאן	32b84b6cdc523781	1	select	f	-	-	nach wessen Ansicht	-	Gefragt ist die Position hinter der Lehre.
+21b:19.18	רַבָּנַן	2eb68f02f370446b	1	keep	s	-	-	-	-	Die Gelehrten stehen als Subjekt nach מחייבי.
+22a:1.15	אֶלָּא	9a99b43e7b8a0234	1	keep	k	-	-	sondern	-	Aramäische Korrektur zwischen zwei hebräischen Lesarten.
+22a:2.44	וּבֵין	93116e15ae3fb98c	1	select	k	-	-	wie auch	-	בין כך ובין כך verbindet beide Fälle.
+22a:8.18	לְמַעְלָה	02fa9f9c6291bfa4	1	select	R	-	-	oberhalb von	-	למעלה מן bezeichnet die Stellung zum Lehrer.
+22a:9.12	לְרַבִּי	37ec651d866bfcd8	1	select	t	-	-	-	-	Aramäisches מסייע ליה nimmt Rabbi Ilai vorweg.
+22a:9.17	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	sagte	-	Aramäische Tradentenkette vor hebräischer Rechtsentscheidung.
+22a:11.5	יִצְחָק	85f42ed39674509a	1	keep	N	-	-	-	-	Hebräischer Name im aramäischen Patronym בר יצחק.
+22a:11.10	סָבֵי	56dedc6a5592a4db	1	select	e	-	-	Ältesten	-	Nach תלת folgen drei namentlich aufgezählte Lehrer.
+22a:16.33	בְּמַעְרְבָא	cb5c22388424c5c6	1	keep	R	-	-	-	-	Bezeichnet den Westen als Herkunftsort beider Amoräer.
+22a:17.7	וּמִשּׁוּם	5c8aeb4af0d6ac72	2	keep	r	-	-	und wegen	-	Zweite Begründung mit hebräischem בטול in aramäischem Satz.
+22a:19.12	טִּיבָן	2685e6dbbf4eb0af	1	select	s	-	-	ihre Besonderheit	-	Wiederholt die Nachfrage zu den morgendlichen Tauchbädern.
+22a:20.1	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Chaninas hebräischer Spruch vor aramäischem Beleganschluss.
+22b:1.6	לְרַב	a1ca5a8bf36e3fd9	1	select	t	-	-	-	-	Aramäische Erzählung benennt Rav Assi als Befragten.
+22b:7.50	דְּאִיכָּא	0a1dbe1e5ab0eae1	1	select	p	-	-	bis vorhanden sind	-	Nach עד wird die erforderliche Wassermenge angegeben.
+22b:8.9	אָמַר	da960b9e79171d89	1	keep	v	-	-	-	-	חד eröffnet eine der konkurrierenden Sprecherpositionen.
+22b:8.11	דְאָמַר	c2a9890e5aedbdbe	1	select	v	-	-	was er sagte	-	הא דאמר verweist auf Jehudas überlieferte Aussage.
+22b:11.3	וְרַב	7ae189c5fad8f534	1	select	t	-	-	und Rav	-	Aramäisches בריה bestimmt den zweiten Tischgenossen.
+22b:11.11	שְׁמוּאֵל	012784f0b910c0c4	1	keep	N	-	-	-	-	Hebräischer Name im aramäischen Patronym vor כריכו.
+22b:11.33	שְׁמוּאֵל	012784f0b910c0c4	1	keep	N	-	-	-	-	Dasselbe Patronym identifiziert jetzt den antwortenden Sprecher.
+22b:12.5	יוֹמָא	591a8bcc2803e2ae	1	keep	g	-	-	des Tages	-	Bestimmt mit דפסחא den Vorabend des Festtags.
+22b:16.16	וְהָתַנְיָא	1ca6a89468a0d648	2	keep	q	-	-	doch es wurde gelehrt	-	Gegenbeleg לצדדין als Einwand oder rhetorische Frage.
+22b:16.24	אֶפְשָׁר	d109680fd755dec3	2	keep	y	-	-	möglich	-	לא negiert die Möglichkeit des seitlichen Ausweichens.
+22b:17.22	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Auf aramäischen Einwand folgt Ravas hebräischer Lösungssatz.
+23a:1.5	כְּדֵי	e386ec195dc8b7a5	2	select	D	-	-	lange genug, um	-	שהה verlangt die Dauer für vollständiges Rezitieren.
+23a:2.14	עָלְמָא	bbd0470534c9f50e	1	select	g	-	-	Welt	-	כולי עלמא bezeichnet die übereinstimmenden Lehrmeinungen.
+23a:2.17	כְּדֵי	e386ec195dc8b7a5	2	select	D	-	-	lange genug, um	-	Wiederholte Zeitspanne zwischen Unterbrechung und Neubeginn.
+23a:3.11	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Aramäische Variantenformel unterbricht die hebräische Lehrüberlieferung.
+23a:3.14	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Alternative Zuschreibung an Jehuda. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+23a:4.2	כַּמָּה	391b2e8a88634454	1	keep	f	-	-	wie weit	-	Fragt nach der durch פרסה bestimmten Strecke.
+23a:6.1	וְאָמַר	1b16ce7bcc744890	2	keep	v	-	-	und er sagte	-	Tradentenkette mit בר vor aramäischer Frage.
+23a:6.6	אָמַר	721c75e2b6b4dfd0	2	keep	v	-	-	sagte	-	Jonatans Auslegung beginnt mit aramäischem מאי דכתיב.
+23a:6.13	כַּאֲשֶׁר	09f68a578029c3a6	1	select	l	-	-	wenn	-	Temporaler Anschluss von תלך im Koheletzitat.
+23a:8.3	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Die Formel nennt alternativ Rabbi Chanina. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+23a:9.40	מִפְּנֵי	52c2523e3ad82b81	1	select	l	-	-	weil	-	Mit שעשאו folgt die Begründung des Abstands.
+23a:15.6	תְּפִילִּין	4e6b893727790c8d	2	keep	o	-	-	Gebetsriemen	-	Mehrfaches אותן stützt femininen Bezug trotz ין.
+23a:19.1	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Abajes hebräische Einschränkung folgt einer sprachübergreifenden Redeformel.
+23a:20.4	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Die Formel nennt alternativ Rav Aschi. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+23b:2.14	בָּהֶן	60ffefd8fac00ae1	1	keep	b	-	-	mit ihnen	-	Verweist auf תפילין mit möglicher gemeinsamer Pluralendung.
+23b:2.18	בָּהֶן	60ffefd8fac00ae1	1	keep	b	-	-	mit ihnen	-	Derselbe Rückbezug gilt für das Schlafverbot.
+23b:4.32	הָא	c6f649fa57c7469b	1	select	h	-	-	doch	-	Verstärkt die völlige Ablehnung durch Schammais Schule.
+23b:6.4	וְאִידֵּי	8567eb0db380bf04	2	select	h	-	-	und der andere Fall	-	Siegal S. 80–81 führt אידי als maskulines Demonstrativum. Die feste Verbindung אידי ואידי meint beide Fälle.
+23b:6.7	קַשְׁיָא	1afa635f047617de	1	select	y	-	-	widersprüchlich	-	Aramäische Widerspruchsformel vor der hebräischen Differenzierung.
+23b:7.10	וְאִידֵּי	8567eb0db380bf04	2	select	h	-	-	und der andere Fall	-	Siegal S. 80–81 führt אידי als maskulines Demonstrativum. Die feste Verbindung אידי ואידי meint beide Fälle.
+23b:8.17	דְמִלְּתָא	79ac182b2a826915	1	keep	g	-	-	-	-	Genitiv nach דרכא mit emphatischer femininer Endung.
+23b:14.8	עֲשָׂרָה	dd6529aee6c336cb	1	keep	z	-	-	-	-	Zehnerform vor פעמים lässt beide Lemmakonventionen zu.
+23b:15.12	וּפְלִיגָא	8ac6a7f179b4e020	1	select	p	-	-	und das widerspricht	-	Die Aussage widerspricht der Ansicht von Rabbi Chijja. Zur passiven Partizipform mit der Bedeutung „abweichen“ siehe Sokoloff S. 908–909 unter פלג.
+23b:16.3	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	sagte	-	Aramäische Zeitfrage vor hebräischer Antwort Rav Nachmans.
+23b:18.3	הָא	c6f649fa57c7469b	2	select	h	-	-	dieser Fall	-	Paariges הא דאזמניה unterscheidet zwei Sachverhalte.
+23b:21.8	מִפְּנֵי	52c2523e3ad82b81	1	select	l	-	-	weil	-	שנוהג nennt den Grund des Ablageverbots.
+24a:4.1	אָמַר	b0c5cc98a77ed517	1	select	v	-	-	sagte	-	Hamnuna leitet einen vergangenen Erlebnisbericht ein.
+24a:4.20	בֵּין	7446684de3dd6a6e	1	keep	r	-	-	-	-	Hebräische Ortsangabe nach aramäischem Verb des Findens.
+24a:9.3	שְׁמוּאֵל	012784f0b910c0c4	1	keep	s	-	-	-	-	Schmuels hypothetische Antwort verbindet beide Satzsprachen.
+24a:9.8	וְהָתַנְיָא	1ca6a89468a0d648	2	keep	q	-	-	doch es wurde gelehrt	-	Entgegenstehende Baraita verstärkt die vorausgehende Rückfrage.
+24a:9.29	אִית	fa413f628363d47a	2	select	p	-	-	es bleibt	-	אית לך למימר drückt eine notwendige Erklärung aus.
+24a:9.31	לְמֵימַר	d9ced9daf5ec85a3	1	select	I	-	-	-	-	ל markiert den Infinitiv nach אית לך.
+24a:10.35	מִפְּנֵי	52c2523e3ad82b81	1	select	l	-	-	weil	-	שיכולה erklärt die Erlaubnis für die Frau.
+24a:11.5	יִצְחָק	85f42ed39674509a	1	keep	N	-	-	-	-	Hebräischer Name im Patronym nach aramäischem בר.
+24a:13.27	אֶלָּא	9a99b43e7b8a0234	1	select	k	-	-	vielmehr	-	היכא דאיתמר setzt die aramäische Korrektur fort.
+24a:15.8	אִילֵּימָא	eb3a8353d8039e09	1	keep	l	-	-	-	-	Hypothetische Deutung vor dem Einwand והא.
+24a:15.15	לָמָּה	34f0415dfd54f326	1	keep	f	-	-	-	-	Fragt nach dem Grund der biblischen Aufzählung.
+24a:18.1	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Chaninas hebräischer Augenzeugenbericht beginnt mit אני ראיתי.
+24a:21.1	וְאִיבָּעֵית	96ac83e08e3cc9a3	1	select	p	-	-	-	-	אי leitet die Bedingung vor אימא ein.
+24b:5.12	זֵירָא	ac1e21641f6ff3d2	1	select	n	-	-	-	-	Zeiras Name steht zwischen דאמר und הא מילתא.
+24b:5.14	מִילְּתָא	065c8abcff92d38f	1	select	s	-	-	Lehre	-	Feminines אבלעא bezieht sich auf die Lehre.
+24b:6.10	אֶפְשָׁר	03638e18cc198411	2	keep	y	-	-	es ist möglich	-	Verweist auf die Möglichkeit nach Jehudas Lehre.
+24b:6.12	יְהוּדָה	76c7d1fc4268def6	1	keep	n	-	-	-	-	Hebräischer Name im aramäischen Verweis auf Jehuda.
+24b:6.56	דַּעְתַּאי	01625a8f242d5a2e	1	select	s	-	-	-	-	דעתאי kongruiert mit dem femininen אנינא.
+24b:7.8	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Huna schränkt den hebräischen Lehrsatz mit לא שנו ein.
+24b:7.27	וְהָנֵי	876f93c0df1ccd23	1	keep	h	-	-	-	-	Die Pluralform verweist auf feminines מילי.
+24b:8.36	אָמַר	da960b9e79171d89	1	select	v	-	-	er sagte sich	-	Rabbi Abba fasst im Erzählverlauf einen Entschluss.
+24b:13.22	הָאֱלֹהִים	871e0dbb9443f932	1	select	F	-	-	bei Gott	-	Bekräftigt Chisdas Widerspruch als selbständige Schwurformel.
+24b:14.3	אָמַר	721c75e2b6b4dfd0	2	keep	v	-	-	sagte	-	Aramäische Variantenformel eröffnet Rabbas Überlieferungskette.
+24b:14.8	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Zweite Überlieferungsstufe unmittelbar vor dem hebräischen Fall.
+24b:15.20	לַעֲמוֹד	d0c3cc00126c413f	1	select	I	-	-	zu stehen	-	Wiederholt das Stehen an unreinem Ort.
+24b:16.55	לְרַבִּי	37ec651d866bfcd8	1	select	t	-	-	-	-	ליה nimmt den Adressaten Jochanan vorweg.
+24b:16.63	כְּדֵי	e386ec195dc8b7a5	2	select	D	-	-	lange genug, um	-	שהית bezeichnet die für vollständiges Rezitieren ausreichende Dauer.
+24b:17.13	כְּדֵי	e386ec195dc8b7a5	2	select	D	-	-	lange genug, um	-	Dieselbe Zeitbedingung in der wiedergegebenen Antwort.
+24b:19.4	אָמַר	65cc4d0bbccaf065	1	keep	v	-	-	-	-	Aramäische Nachfrage vor der gemischten Tradentenkette.
+25a:7.10	שְׁמַעְתָּתָא	f512d49f9997af4a	1	select	B	-	-	Lehrsätzen	-	Bezeichnet nach בכל הני die betreffenden Lehrsätze.
+25a:8.4	שֵׁשֶׁת	f9a01eb73d7d1d1a	1	select	n	-	-	-	-	מיניה nimmt Rav Scheschet als Befragten vorweg.
+25a:8.23	וְהָנֵי	876f93c0df1ccd23	1	keep	h	-	-	-	-	Pluralisches הני begleitet מילי in der Einschränkungsformel.
+25a:10.3	מְנָא	70599e431ad677fb	1	select	f	-	-	-	-	Abaje fragt nach der Begründung seiner Ansicht.
+25a:11.2	אָמַר	da960b9e79171d89	2	select	v	-	-	er könnte erwidern	-	אמר לך formuliert Ravas hypothetische Erwiderung.
+25a:11.20	וְהָא	a068c37c6eae5628	2	keep	h	-	-	und dies	-	Verweist auf die zuvor geforderte Heiligkeit.
+25a:17.3	כַּמָּה	391b2e8a88634454	1	keep	f	-	-	wie lange	-	כל זמן beantwortet die Frage nach der Dauer.
+25a:17.33	אָמַר	65cc4d0bbccaf065	1	keep	v	-	-	-	-	Aramäische Quellenangabe vor Genivas hebräischer Zeitbestimmung.
+25a:19.1	אָמַר	be76e40a5c538db9	1	select	v	-	-	-	-	ליה und מאי חזית kennzeichnen aramäische Rede.
+25a:19.15	אָמַר	65cc4d0bbccaf065	1	keep	v	-	-	-	-	Aramäische Tradentenkette vor Ravs hebräischem Verbot.
+25a:20.5	אָמַר	721c75e2b6b4dfd0	2	keep	v	-	-	sagte	-	Aramäisches והיכי דמי leitet Rabbas Antwort ein.
+25a:20.10	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Jochanans hebräische Bestimmung folgt dem aramäischen Patronym.
+25a:20.18	וְאִיכָּא	292cfdfd577f8a80	1	select	p	-	-	-	-	ואיכא דאמרי eröffnet die abweichende Überlieferung.
+25a:22.8	אָמַר	37733d1be1d98fc2	1	keep	v	-	-	-	-	Hebräisches אסורה antwortet innerhalb aramäischer Streitdarstellung.
+25a:22.12	אָמַר	37733d1be1d98fc2	1	keep	v	-	-	-	-	Parallele Gegenposition mit hebräischem מותרת.
+25a:22.14	אָמַר	4fa760b0ddc8a850	1	select	v	-	-	sagte	-	Ravas Entscheidung beginnt mit aramäischem הלכתא.
+25a:24.9	הָא	c6f649fa57c7469b	1	select	h	-	-	folglich	-	Erschließt den erlaubten Gegenfall bloß sichtbarer Spuren.
+25a:24.15	לֵיכָּא	d4b4c08ea3c1e57d	1	keep	p	-	-	es lässt sich nicht	-	Vor למשמע negiert ליכא die Schlussmöglichkeit.
+25a:26.3	וּמַאי	5fa73b1b8ed202ea	1	select	f	-	-	und was bedeutet	-	Wiederholt מאי vor dem negierten Ausdruck.
+25a:26.25	הָא	c6f649fa57c7469b	1	select	h	-	-	folglich	-	Folgerung aus Jossis hypothetischer Einschränkung des Verbots.
+25a:26.44	לְמֵימַר	d9ced9daf5ec85a3	1	select	I	-	-	um zu sagen	-	ל kennzeichnet die Absicht nach ואתא.
+25a:26.50	הָא	c6f649fa57c7469b	1	select	h	-	-	folglich	-	Leitet erneut den Umkehrschluss aus דאסור ein.
+25a:27.3	עָלְמָא	bbd0470534c9f50e	1	select	g	-	-	Welt	-	כולי עלמא bezieht beide Streitparteien ein.
+25a:27.9	הָא	c6f649fa57c7469b	1	select	h	-	-	folglich	-	Hier ziehen beide Parteien denselben Umkehrschluss.
+25b:5.1	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	sagte	-	Variantenhinweis ואי תימא folgt auf Eleasars Zuschreibung.
+25b:10.1	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Abajes hebräische Anweisung beginnt mit צואה כל שהו.
+25b:10.12	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Zweite hebräische Anweisung Ravas zur Grube.
+25b:12.14	מַיָּא	f4fb4c1f8678f8d4	1	select	o	-	-	-	-	Gefragt ist die Menge des hineingegossenen Wassers.
+25b:18.24	בֵּית	b1276fa7a3979934	1	select	c	-	-	ein Raum von	-	Vokalisierung בֵּית vor dem Maß מאה אמה.
+25b:23.13	עַד	b214803581059b28	1	keep	r	-	-	-	-	Hebräische Maßangabe im aramäischen Vergleich der Höhen.
+25b:25.1	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Abajes hebräische Einschränkung endet im Aramäischen.
+25b:25.15	מָאנֵי	c30e6e4011f317d7	1	select	s	-	-	Behältnisse	-	Zehn Behältnisse gelten hier als eines.
+26a:1.59	בֵּיתָא	4c3c065ba70a225d	1	keep	s	-	-	Zimmer	-	אחרינא bestimmt den verfügbaren Raum nach אית ליה.
+26a:3.7	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	sagte	-	Chisdas hebräische Regel folgt dem aramäischen Einwand.
+26a:4.6	חֲנִינָא	ac2bf44bb21a9f7e	1	keep	N	-	-	-	-	Patronym mit בר vor dem hebräischen Rechtssatz.
+26a:5.21	לְצַלּוֹיֵי	acb138831cdcc84f	1	select	I	-	-	um zu beten	-	ל kennzeichnet das Beten als Zweck des Stehens.
+26a:6.1	אָמַר	4fa760b0ddc8a850	1	select	v	-	-	sagte	-	Ravas Ausspruch beginnt aramäisch mit הני בתי כסאי.
+26a:9.11	וְהָא	a068c37c6eae5628	1	select	h	-	-	aber doch	-	Führt die Analogie der beiden Reinheitsfälle ein.
+26a:15.2	עָלְמָא	bbd0470534c9f50e	1	select	g	-	-	Welt	-	כולי עלמא greift die angenommene allgemeine Befristung auf.
+26a:15.17	אַבָּא	1d0206c282b131e8	1	keep	N	-	-	-	-	Abba beschließt die aramäisch formulierte Abstammungskette.
+26a:15.18	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	sagte	-	Jochanans hebräischer Lehrsatz folgt der Abstammungskette.
+26a:17.17	עַרְבִית	5601f8dd9e77d302	1	keep	o	-	-	-	-	ערבית benennt das versäumte Gebet und seine Zeit.
+26a:17.23	יוֹמָא	1842412900138bd2	1	keep	y	-	-	Tag	-	חד יומא bildet das Prädikat vor הוא.
+26a:18.11	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	sagte	-	Letztes Redeglied vor hebräischer Regel zum Nachmittagsgebet.
+26b:3.8	הַמֵּתִים	2eeeb21628d57cd6	2	keep	g	-	-	der Toten	-	Maʾagarim belegt das substantivierte Partizip nach תחיית.
+26b:3.20	מִפְּנֵי	52c2523e3ad82b81	1	select	l	-	-	weil	-	שיכול begründet die entbehrliche Gebetswiederholung.
+26b:8.6	לֵוִי	f220a7acaa0ef69c	1	keep	N	-	-	-	-	Hebräisches Patronym in aramäischer Belegankündigung.
+26b:14.7	חֲנִינָא	ac2bf44bb21a9f7e	1	keep	N	-	-	-	-	Chanina beschließt den Namen nach aramäischem תיובתיה.
+26b:14.8	אָמַר	da960b9e79171d89	2	select	v	-	-	er könnte erwidern	-	אמר לך formuliert die mögliche Antwort Jossis.
+26b:14.13	חֲנִינָא	ac2bf44bb21a9f7e	1	keep	N	-	-	-	-	Dasselbe Patronym identifiziert den hypothetischen Sprecher.
+26b:14.29	לְרַבִּי	37ec651d866bfcd8	1	keep	t	-	-	nach Rabbi	-	Hebräischer Lehrertitel in aramäischer Zuständigkeitsfrage מאן תקנה.
+26b:14.40	רַבָּנַן	2eb68f02f370446b	1	keep	s	-	-	-	-	Nachgestelltes Subjekt zu ואסמכינהו bezeichnet die Gelehrten.
+26b:15.35	בֵּין	30f68dc6e735a1bc	1	keep	r	-	-	-	-	Zwischen aramäischem דאיכא und hebräischem Lehrernamen.
+26b:15.38	לְרַבָּנַן	f71b2fc840d7c3ea	1	keep	b	-	-	den Weisen	-	Zweites Vergleichsglied der Verbindung בין … ל.
+27a:1.2	רַבָּנַן	2eb68f02f370446b	1	keep	y	-	-	die Ansicht der Gelehrten	-	היינו setzt die Position mit der Gelehrtenmeinung gleich.
+27a:4.13	לְרַבָּנַן	f71b2fc840d7c3ea	1	keep	b	-	-	den Weisen	-	Erneutes Vergleichsglied nach בין רבי יהודה.
+27a:5.4	אַף	4e5a1da7fad83f61	1	select	d	-	-	auch	-	אף verstärkt אנן נמי im aramäischen Lehrverweis.
+27a:8.1	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Hebräische Entscheidung mit aramäischem Verweis auf בחירתא.
+27a:10.43	רַבָּנַן	2eb68f02f370446b	1	keep	s	-	-	-	-	Nach אי stehen die Gelehrten stellvertretend für ihre Ansicht.
+27a:11.33	דְּכוּלָּא	dc736a72465c406a	1	select	z	-	-	denn nach Ansicht der ganzen	-	דכולא עלמא markiert Einigkeit über die vierte Stunde.
+27a:12.3	אָמַר	4fa760b0ddc8a850	1	select	v	-	-	sagte	-	Zwischen aramäischer Nachfrage und aramäischer Schriftbeweisformel.
+27a:12.8	אָמַר	4fa760b0ddc8a850	1	select	q	-	-	sagt	-	אמר קרא leitet aramäisch den Schriftbeleg ein.
+27a:14.4	וְרַבָּנַן	f07a94bfcc8b9e13	1	keep	s	-	-	-	-	Die Gelehrten beten zusammen mit Rav Huna.
+27a:15.15	אַבָּא	1d0206c282b131e8	1	keep	N	-	-	-	-	Patronym mit בר innerhalb des aramäischen Gebetsberichts.
+27a:15.17	דְרַב	3a6c435a36df8919	1	select	g	-	-	Rav	-	Jirmeja steht hinter der Person Rav.
+27a:16.6	לֵוִי	f220a7acaa0ef69c	1	keep	N	-	-	-	-	בן לוי im aramäischen Belegverweis מסייע ליה.
+27a:17.7	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	sagte	-	Aramäisches והא eröffnet den Einwand mit Jehudas Überlieferung.
+27a:17.10	אָמַר	65cc4d0bbccaf065	1	keep	v	-	-	-	-	Zweite Tradentenstufe unmittelbar vor dem hebräischen Gebetsverbot.
+27b:4.25	הָהוּא	db7e3e1d1eb250ca	1	select	h	-	-	jener Fall	-	Verweist demonstrativ auf den berichteten Badehausbesuch.
+27b:7.5	אָמַר	65cc4d0bbccaf065	1	keep	v	-	-	-	-	Aramäischer Einwand vor Avidans hebräischem Erlebnisbericht.
+27b:9.40	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	sagte	-	Schmuels hebräische Lehre folgt Nachmans aramäischer Zitateinleitung.
+27b:10.23	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	sagte	-	Parallele Überlieferung Schmuels zum Ende des Sabbats.
+27b:12.16	יוֹסֵי	a85c5637f6320b89	1	keep	N	-	-	-	-	Jossi gehört zum zunächst verneinten Patronym Ismaels.
+27b:12.22	יוֹסֵי	a85c5637f6320b89	1	keep	N	-	-	-	-	Jossi bleibt beim korrigierten Namen Eleasar erhalten.
+27b:13.10	אִילֵּימָא	d671f411ffdb6766	1	keep	l	-	-	-	-	Leitet die versuchsweise Deutung der nächtlichen Gebetsfrist ein.
+27b:13.15	לֵילְיָא	cfb5dfcf82997668	1	keep	D	-	-	-	-	כוליה bestimmt die Dauer des möglichen Gebets.
+27b:14.9	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	sagte	-	Zweite Tradentenstufe vor hebräischem Streit über das Abendgebet.
+27b:21.13	דִּילְמָא	f56e25da144125a9	1	select	d	-	-	-	-	Äußert eine Befürchtung zur möglichen Bestrafung Akivas.
+27b:21.18	זְכוּת	f90150af38ac6a84	1	select	c	-	HNcfsc	Verdienst der	-	אבות ergänzt das schützende Verdienst der Vorfahren.
+27b:22.29	אַף	4e5a1da7fad83f61	1	keep	d	-	-	auch	-	אף hebt הוא vor aramäischem אזל hervor.
+28a:1.20	יוֹמָא	99797c4f5974f15b	1	keep	D	-	-	Tag	-	Bezeichnet mit ההוא den Tag des Wunders.
+28a:3.1	הַהוּא	6f6d176298538e83	1	select	a	-	-	jenem	-	Vor יומא verweist es auf den fraglichen Tag.
+28a:3.2	יוֹמָא	99797c4f5974f15b	1	keep	D	-	-	Tag	-	Zeitangabe zum Hinzufügen der neuen Sitzbänke.
+28a:3.15	וְרַבָּנַן	f07a94bfcc8b9e13	1	keep	s	-	-	-	-	Zweite Streitpartei bei der Zahl der Bänke.
+28a:3.34	דִּלְמָא	aefc72e65af72d4d	1	select	d	-	-	-	-	Drückt Gamliels persönliche Befürchtung nach אמר aus.
+28a:4.11	הַהוּא	6f6d176298538e83	1	select	a	-	-	jener	-	Bestimmt den durch בו ביום bezeichneten Tag.
+28a:11.6	לְרַבָּנַן	f71b2fc840d7c3ea	1	keep	i	-	-	den Weisen	-	להו nimmt die Empfänger der Nachricht vorweg.
+28a:11.30	לְמַאן	1e19dea2b008a97a	1	select	i	ל/מאן	AR/Pr	demjenigen	-	מאן דלביש benennt relativisch den Träger des Gewandes.
+28a:11.41	לְרַבָּנַן	40f62503f7e089c5	1	keep	i	-	-	den Weisen	-	Akiva richtet den Befehl an die Gelehrten.
+28a:16.19	רַבָּנַן	2eb68f02f370446b	1	keep	s	-	-	-	-	חלפי bezeichnet das Vorübergehen der Gelehrten.
+28a:17.27	מִשּׁוּם	c04535cd5a4927da	1	select	l	-	-	weil	-	משום ד führt den Grund der Unsicherheit ein.
+28a:19.36	יִצְחָק	85f42ed39674509a	1	keep	N	-	-	-	-	Hebräischer Name im aramäischen Patronym vor מהכא.
+28b:1.66	לְצַלּוֹיֵי	acb138831cdcc84f	1	select	I	-	-	zu beten	-	ל markiert den Infinitiv nach איבעי ליה.
+28b:1.95	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	sagte	-	Abbas hebräische Einschränkung folgt aramäischem אתמר עלה.
+28b:2.10	לֵוִי	f220a7acaa0ef69c	1	keep	N	-	-	-	-	Hebräisches בן לוי im aramäischen Rechtsentscheid.
+28b:2.18	לֵוִי	f220a7acaa0ef69c	1	keep	N	-	-	-	-	Wiederholtes Patronym im Verweis auf die Gegenposition.
+28b:2.23	לֵוִי	f220a7acaa0ef69c	1	keep	N	-	-	-	-	Patronym nach דאמר unmittelbar vor hebräischer Gebetsregel.
+28b:16.5	כְּנֶגֶד	31c475d82240f806	2	keep	r	-	-	entsprechend	-	Fragt nach der Entsprechung der achtzehn Segenssprüche.
+28b:17.1	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	sagte	-	Aramäische Vaterangabe leitet Hillels hebräische Antwort ein.
+28b:17.22	כְּנֶגֶד	31c475d82240f806	2	keep	r	-	-	entsprechend	-	Josefs Vergleich gilt den Gottesnennungen im Schema.
+28b:17.27	שְׁמַע	979799ae4de71961	1	select	g	-	-	-	-	Gebetsname ergänzt das Konstrukt שבקריאת.
+28b:19.4	כְּדֵי	b0863b6b7bf1356b	1	select	-	-	-	so weit, dass	-	עד כדי bezeichnet hier das erforderliche Ausmaß.
+28b:22.1	אָמַר	721c75e2b6b4dfd0	1	keep	-	-	-	sagte	-	Hebräisch vokalisiert, aramäische Überlieferungsformel ebenfalls möglich.
+28b:22.4	לְרַבִּי	47d242ff36a4077e	1	keep	-	-	-	zu Rabbi	-	Levis Adressat trägt einen sprachübergreifenden Titel.
+28b:22.20	שְׁמַע	979799ae4de71961	1	select	g	-	-	-	-	אחד wird innerhalb des Schma zitiert.
+29a:3.2	שְׁמוּאֵל	012784f0b910c0c4	1	keep	-	-	-	-	-	Aramäisches שאני umrahmt den Namen שמואל הקטן.
+29a:7.23	קַשְׁיָא	1afa635f047617de	1	select	-	-	-	es bleibt schwierig	-	Schlussformel des aramäischen Einwands gegen Rava.
+29a:8.7	דִּלְמָא	aefc72e65af72d4d	1	select	-	-	-	-	-	Vermutung über einen möglichen späteren Sinneswandel.
+29a:9.11	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Alternative Zuschreibung an Jehoschua. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+29a:11.12	כְּנֶגֶד	31c475d82240f806	2	select	-	-	-	entsprechend	-	Nennt die Entsprechung der neun Segenssprüche.
+29a:12.31	בְּיוֹמָא	bd35907094c2925f	2	keep	-	-	-	am Tag	-	יום mit aramäischer Determination vor דרחמי.
+29a:13.30	לִהְיוֹת	9d676df63abd33c6	1	select	-	-	-	-	-	ל leitet den Infinitiv vor גאולים ein.
+29a:16.5	שְׁמוּאֵל	012784f0b910c0c4	1	keep	N	-	-	-	-	Patronym nach aramäischem בר, Name auch hebräisch.
+29a:18.14	קַשְׁיָא	1afa635f047617de	1	select	-	-	-	es bleibt schwierig	-	Abschließender aramäischer Einwand gegen den Formulierungsvorschlag.
+29a:22.40	מִפְּנֵי	3e05e7d2a95c19d7	1	select	-	-	-	weil	-	מפני ש begründet das Ausbleiben der Wiederholung.
+29a:23.34	מִפְּנֵי	3e05e7d2a95c19d7	1	select	-	-	-	weil	-	מפני ש begründet mit der möglichen Havdala am Becher.
+29a:27.3	וְאִידֵּי	8567eb0db380bf04	2	select	h	-	-	und der andere Fall	-	Siegal S. 80–81 führt אידי als maskulines Demonstrativum. Die feste Verbindung אידי ואידי meint beide Fälle.
+29a:27.6	קַשְׁיָא	1afa635f047617de	1	select	-	-	-	schwierig	-	ולא קשיא löst den scheinbaren Widerspruch ein.
+29b:1.3	בָּתַר	94331da8346be83e	1	select	-	-	-	nach	-	Nach בתר folgt der Name des Segensspruchs.
+29b:5.14	אֶלָּא	9a99b43e7b8a0234	1	keep	-	-	-	nur	-	לא אמרן אלא begrenzt die Aussage vor hebräischem Nebensatz.
+29b:7.24	וְרַבָּנַן	f07a94bfcc8b9e13	1	select	S	-	-	-	-	רבנן bezeichnet kollektiv die Sprecher von אמרי.
+29b:7.36	תַּרְוַיְיהוּ	9e978e83ed527682	1	select	-	-	-	sie beide	-	Plurales Besitzsuffix bezieht sich auf Rabba und Rav Josef.
+29b:9.39	דּוֹר	ad852d2a5c5e1609	2	select	-	-	-	Generation	-	דורים ergänzt דור im Vers als Genitiv.
+29b:17.24	יָדַי	d99f1006c427e17a	2	keep	-	-	-	meiner Hände	-	Dual mit Possessivsuffix, יד gewöhnlich feminin.
+30a:4.9	לְצַלּוֹיֵי	acb138831cdcc84f	1	select	-	-	-	-	-	בעי verlangt den mit ל eingeleiteten Infinitiv.
+30a:4.14	וְכִי	f977cf21dfea0e4d	1	select	-	-	-	und wenn	-	מטי לביתיה eröffnet den aramäischen Temporalsatz.
+30a:4.20	לְצַלּוֹיֵי	acb138831cdcc84f	1	select	-	-	-	-	-	Infinitiv mit ל nach למהדר bezeichnet das wiederholte Beten.
+30a:4.25	לְצַלּוֹיֵי	acb138831cdcc84f	1	select	-	-	-	-	-	Negiertes בעי regiert den Infinitiv mit ל.
+30a:4.37	לְצַלּוֹיֵי	acb138831cdcc84f	1	select	-	-	-	-	-	Zweiter Infinitiv nach למהדר trägt eigenes ל.
+30a:7.3	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Wechsel von Rava zu alternativer Tradentenzuschreibung. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+30a:9.8	כְּנֶגֶד	31c475d82240f806	2	select	-	-	-	in Richtung	-	Präposition gibt die Gebetsrichtung nach Israel an.
+30a:9.81	כְּאִילּוּ	3debc13a0f8c0f22	2	select	-	-	-	als ob	-	Leitet eine vorgestellte Lage vor der Deckplatte ein.
+30a:9.96	פָּנָיו	f2a81e3fe65564d1	1	select	-	-	-	-	-	פנים mit Suffix ist Objekt von מחזיר.
+30a:9.100	פָּנָיו	f2a81e3fe65564d1	1	select	-	-	-	-	-	Gleiche Pluralform beim Wenden nach Süden.
+30a:10.4	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Abin und Abina sind alternative Tradentennamen. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+30a:11.17	שְׁמַע	979799ae4de71961	1	select	g	-	-	-	-	Gebetsname innerhalb der Zeitangabe זמן קריאת שמע.
+30a:11.18	קָרוּ	fba4e772a6421f34	1	keep	-	-	-	sie rezitierten	-	Wiederholte Rezitation durch beide Reisenden, zwei Lemmakonventionen.
+30a:12.21	שְׁמַע	979799ae4de71961	1	select	g	-	-	-	-	זמן קריאת bestimmt den Zeitpunkt der Schma-Rezitation.
+30a:12.32	שְׁמַע	979799ae4de71961	1	select	g	-	-	-	-	Auch beim Reisenden ist שמע der Gebetsname.
+30a:13.12	שְׁמַע	979799ae4de71961	1	select	g	-	-	-	-	Objekt von קורא ist die ganze Gebetsbezeichnung.
+30a:14.4	סָבַר	338de48b05f3c19d	2	keep	-	-	-	ist der Ansicht	-	Dauerhafte Lehrmeinung im Gegensatz zur zweiten Position.
+30a:14.9	סָבַר	338de48b05f3c19d	2	keep	-	-	-	ist der Ansicht	-	Paralleles מר סבר bezeichnet die Gegenposition.
+30b:3.29	מַאן	4d9b8ffc7047304f	1	select	-	-	-	wer	-	Indirekte Frage nach dem bezeugenden Gelehrten.
+30b:5.34	אִילֵּימָא	a97cce09eaea2887	1	keep	-	-	-	-	-	אילימא eröffnet den hypothetischen Erklärungsversuch mit משום.
+30b:5.35	מִשּׁוּם	c04535cd5a4927da	1	select	r	משום	AR	weil	-	משום ד führt den hypothetischen Grund ein.
+30b:12.8	טַעְמָא	731a8530badb2750	2	keep	-	-	-	einen Grund	-	Aramäisch determiniertes Objekt des Redeverbs קאמר.
+30b:12.14	לִי	df6acae6e67fb6e9	1	keep	-	-	-	für mich	-	מה לי חסר ומה לי מלא fragt nach Relevanz.
+30b:15.2	מְנָא	ad7720af0a7dbec9	2	select	-	-	-	woher	-	מנא הני מילי fragt nach der Belegstelle.
+30b:15.5	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	sagte	-	Hebräisch punktiertes אָמַר zwischen aramäischen Belegformeln.
+30b:16.2	דִּילְמָא	f56e25da144125a9	1	select	-	-	-	-	-	Hannas besondere Lage wird als Möglichkeit erwogen.
+30b:16.8	טוּבָא	c14dadcf2f9a0063	1	select	-	-	-	-	-	Verstärkt מרירא לבא als aramäisches Gradadverb.
+30b:20.4	אָמַר	d0a2ee380e4e8810	1	select	-	-	-	sagte	-	Das vokalisierte אָמַר leitet Addas Antwort ein.
+31a:1.7	זוּזִי	eb41cc940b31eb52	1	select	B	-	-	Susim	-	Währungseinheit nach der Mengenangabe vierhundert.
+31a:2.7	לְרַבָּנַן	e38ac743d92670c7	2	select	-	-	-	die Gelehrten	-	ל markiert die von Rav Aschi gesehenen Gelehrten.
+31a:4.12	שְׂחוֹק	5a621e594cbbb315	1	select	e	-	-	mit Lachen	-	Bezeichnet, womit jemand seinen Mund füllt.
+31a:4.21	וּלְשׁוֹנֵנוּ	c31991bf1361e88b	1	select	s	-	-	-	-	Paralleles Subjekt zu פינו bei ausgelassenem ימלא.
+31a:4.22	רִנָּה״	0df71538548fa350	1	select	e	-	-	mit Jubel	-	Die Zunge füllt sich parallel zum Mund.
+31a:4.29	לַעֲשׂוֹת	a90aee5cf283e3bf	1	select	-	-	-	zu handeln	-	Infinitiv mit ל nach הגדיל.
+31a:4.35	רֵישׁ	892b4d4af7a829dd	1	select	N	-	-	-	-	Erster Bestandteil des Gelehrtennamens Resch Lakisch.
+31a:4.47	יוֹחָנָן	121849dc5bfc7573	1	keep	-	-	-	-	-	Der hebräische Name steht vor aramäischem רביה.
+31a:13.12	אַבָּא	1d0206c282b131e8	1	keep	N	-	-	-	-	Patronym Jeremias im aramäischen Tradentenverzeichnis.
+31a:14.9	אָשֵׁי	1243962911f49e1a	1	select	N	-	-	-	-	Ashi folgt auf בר im aramäischen Reisebericht.
+31a:15.17	אֲשֶׁר	2e42d223300b4ccc	1	select	-	-	-	-	-	Relativpartikel mit Wiederaufnahme des Landes durch בה.
+31a:15.44	אֶרֶץ	988ce7db21309c0b	1	select	-	-	-	Land	-	נתישבה bestätigt die feminine Kongruenz von ארץ.
+31a:16.7	אָשֵׁי	1243962911f49e1a	1	select	N	-	-	-	-	בר אשי identifiziert Schimi auch beim zweiten Reiseweg.
+31a:17.17	אׇזְנֶךָ״	70386d5ecd620710	1	select	s	-	-	-	-	Nachgestelltes Subjekt des femininen Verbs תקשיב.
+31a:27.5	הִלְכְתָא	8ff2e08c65bd44a0	1	select	o	הלכתא	ANcfpd	Rechtsregeln	-	כמה und גברוותא zeigen den Plural. Das Objekt zu למשמע bezeichnet die abzuleitenden Rechtsregeln. Vgl. Sokoloff S. 277 und 378 zu Berakhot 31a.
+31b:1.13	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Kennzeichnet die alternative Zuschreibung an Rabbi Jossi. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+31b:3.14	לְהוֹדִיעוֹ	53f0814bffa9ed29	1	select	-	-	-	ihn aufzuklären	-	צריך regiert den Hifilinfinitiv mit ל und Objektsuffix.
+31b:4.5	לִפְנֵי	9922cd181d39c5f7	1	select	-	-	-	-	-	לפני regiert im Bibelzitat בת בליעל.
+31b:4.30	מַה	7aa3045a26acba08	2	select	F	-	-	wie	-	מה להלן eröffnet den Analogieschluss mit אף כאן.
+31b:4.34	אַף	f668c050d1268049	1	select	F	-	-	so auch	-	אף כאן bildet die Entsprechung zu מה להלן.
+31b:8.34	מִכׇּל	063317993f6639d6	1	select	b	-	-	von der ganzen	-	מן bezeichnet die Herkunft des erbetenen Stücks.
+31b:8.39	לִיתֵּן	c685baf803eebc90	1	select	-	-	-	zu geben	-	פרוסה ist die konkret erbetene Gabe.
+31b:11.29	לְמֵימַר	d9ced9daf5ec85a3	1	select	-	-	-	-	-	איכא regiert den aramäischen Infinitiv mit ל.
+31b:15.1	אָמַר	d0a2ee380e4e8810	1	select	-	-	-	sagte	-	Vokalisiertes Perfekt vor Jossi und hebräischer Frage.
+31b:17.4	אָמַר	65cc4d0bbccaf065	1	keep	-	-	-	-	-	Aramäische Auslegung folgt auf hebräisch vokalisierte Redeformel.
+31b:17.36	וְרַבָּנַן	f07a94bfcc8b9e13	1	select	S	-	-	-	-	Die Gelehrten formulieren mit אמרי eine Gegenposition.
+31b:20.11	לִפְנֵי	1207db0afedc79ba	2	select	-	-	-	vor	-	לפני regiert unmittelbar das Nomen רבו.
+31b:21.1	אֶלָּא	9a99b43e7b8a0234	1	keep	-	-	-	vielmehr	-	אלא verbindet die Einwendung mit Elis zweisprachiger Erzählung.
+31b:21.13	בָּתַר	94331da8346be83e	1	select	-	-	-	nach	-	מהדרי בתר כהן bedeutet nach einem Priester suchen.
+31b:21.21	בָּתַר	94331da8346be83e	1	select	-	-	-	nach	-	לאהדורי regiert בתר mit nominalem כהן.
+31b:23.18	לְפָנָיו	a537000a92ba28d5	1	select	-	-	-	-	-	Das Suffix verweist auf Hannas göttlichen Adressaten.
+31b:23.48	בָּהֶן	60ffefd8fac00ae1	2	keep	-	-	-	mit ihnen	-	Bezug auf דדים begünstigt das genusübergreifende Suffix.
+31b:23.57	בָּהֶן	60ffefd8fac00ae1	2	keep	-	-	-	mit ihnen	-	בהן greift ausdrücklich דדים הללו auf.
+31b:23.62	בָּהֶן	60ffefd8fac00ae1	2	keep	-	-	-	mit ihnen	-	Instrumentaler Rückverweis auf דדים beim Stillen.
+31b:25.7	יִצְחָק	85f42ed39674509a	1	keep	N	-	-	-	-	Patronym nach בר innerhalb aramäischer Frage und Antwort.
+31b:27.15	אָמַר	d0a2ee380e4e8810	1	select	-	-	-	sagte	-	אָמַר eröffnet Schmuels hebräische Frage mit מנין.
+32a:12.24	כֵּן	c7f4abbeb6ffc9f1	1	select	-	-	-	deshalb	-	על כן bezeichnet die Folge der Überhebung.
+32a:12.35	וְרַבָּנַן	f07a94bfcc8b9e13	1	select	S	-	-	-	-	אמרי מהכא führt den Gruppenbeleg der Gelehrten ein.
+32a:14.5	לֶךְ	2ad1f73f9439453f	1	select	-	-	-	-	-	Erster Imperativ an Mose, gefolgt von רד.
+32a:14.10	אָמַר	d0a2ee380e4e8810	1	select	-	-	-	sagte	-	Elasar beantwortet die Frage mit hebräischer Redeeinleitung.
+32a:14.33	לָמָּה	34709fc9358bd016	1	select	-	-	-	wozu	-	למה לי fragt nach Moses zukünftigem Nutzen.
+32a:14.52	דָּבָר	f4fb97dacea9cc19	1	select	s	-	-	Angelegenheit	-	דבר זה ist Subjekt des Prädikats תלוי.
+32a:16.35	לְפָנָיו	dc6a237fa1b9119d	1	select	-	-	-	-	-	Vor Gottes Anrede bezeichnet לפניו den Adressaten.
+32a:17.18	וּמָה	e3ba51e98408458c	2	select	F	-	-	wenn schon	-	Eröffnet den Schluss vom dreibeinigen zum einbeinigen Stuhl.
+32a:18.12	פַּרְנָס	234fb1b8bf88914c	1	select	o	-	-	Vorsteher	-	ראו fordert auf, den eingesetzten Leiter anzusehen.
+32a:19.4	פְּנֵי	3d96cdbb65945ff5	1	select	-	-	-	das Angesicht	-	פני bildet nach את das Konstrukt vor ה׳.
+32a:19.13	לִפְנֵי	15b8d25f02e014f2	1	select	-	-	-	-	-	Vor הקדוש steht die reguläre Präposition לפני.
+32a:19.33	וְאָמַר	81452378e58c72e7	2	keep	-	-	-	und der Lehrer sagte	-	אמר מר gehört zur aramäischen Beweisführung vor hebräischer Aussage.
+32a:23.4	פְּנֵי	3d96cdbb65945ff5	1	select	-	-	-	das Angesicht	-	פני ה׳ ist das durch את markierte Objekt.
+32a:24.12	אָמַר	d0a2ee380e4e8810	1	select	-	-	-	sagte	-	Vokalisiertes Perfekt vor Elasar, dessen Rede Mose zitiert.
+32a:24.31	כְּשֵׁם	745525f48222e2a3	1	select	l	-	-	-	-	כשם ש eröffnet den Vergleich mit כך.
+32a:26.25	לִפְנֵי	15b8d25f02e014f2	1	select	-	-	-	-	-	Moses Adressat folgt unmittelbar auf לפני.
+32a:32.40	וּבָאָרֶץ	105a65c55e217322	1	keep	-	-	-	und auf Erden	-	Ortsangabe parallel zum Himmel, ארץ überwiegend feminin.
+32b:6.5	בְּיוֹמָא	bd35907094c2925f	2	keep	-	-	-	an einem Tag	-	Determinierter יום vor דעיבא bezeichnet den bewölkten Tag.
+32b:6.7	מִשּׁוּם	8cb4685db298c64c	1	select	l	משום	HR	weil	-	משום שנאמר begründet Ravas Verhalten durch ein Schriftwort.
+32b:9.51	בַּהּ	d1c7c76c516a8ae1	1	keep	-	-	-	darauf	-	Bezug auf תפלה im aramäisch eingeleiteten ersten Fall.
+32b:9.54	וְלָא	b7ef2e5b1107ab05	1	keep	-	-	-	-	-	Negiert מעיין im zweiten parallel formulierten Fall.
+32b:9.56	בַּהּ	d1c7c76c516a8ae1	1	keep	-	-	-	darauf	-	Dasselbe feminine Gebetsobjekt bleibt bei negiertem מעיין erhalten.
+32b:12.4	מִנַּיִן	af560d36b0b76ced	1	select	-	-	-	-	-	Feste Belegfrage zu Tora und guten Taten.
+32b:13.2	מִנַּיִן	af560d36b0b76ced	1	select	-	-	-	-	-	שנאמר antwortet auf die Belegfrage zum Gebet.
+32b:14.3	מִנַּיִן	af560d36b0b76ced	1	select	-	-	-	-	-	Fragt nach dem Schriftbeleg für דרך ארץ.
+32b:15.12	רֵישׁ	892b4d4af7a829dd	1	select	N	-	-	-	-	Erster Namensbestandteil des Sprechers Resch Lakisch.
+32b:16.65	כְּנֶגֶד	31c475d82240f806	2	select	-	-	-	entsprechend	-	Das Zahlenverhältnis entspricht den Tagen des Sonnenjahres.
+32b:19.1	וְהַיְינוּ	97f2bbb20296f61f	1	select	-	-	-	-	-	Einleitendes ו verbindet mit Elasar als Tradenten.
+32b:21.4	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	sagte	-	Aramäische Belegfrage, hebräisch vokalisierte Einführung Jehoschuas.
+32b:23.24	מִנַּיִן	af560d36b0b76ced	1	select	-	-	-	-	-	Fragt nach dem Beleg für die Zeit danach.
+32b:25.2	מִתּוֹךְ	af301568ccf7ac6f	1	select	l	-	-	weil	-	מתוך ש nennt Frömmigkeit als Ursache.
+32b:28.4	אַנָּס	e44be90950739f3e	1	select	o	-	-	-	-	Gewaltmensch ist Wahrnehmungsobjekt und Handelnder bei בא.
+33a:19.8	שְׁתֵּי	9c74c72c6b37890e	1	select	-	-	-	-	-	Konstrukt der femininen Zwei vor אותיות.
+33a:20.13	מִקְּדָשׁ	f92e1ba47ac9441b	1	select	q	-	-	-	-	Im verkürzten Vers steht מקדש zwischen Gottesnamen.
+33a:22.6	אֶלָּא	afa1c832c56983b2	2	keep	-	-	-	aber dann	-	אלא מעתה verbindet aramäischen Einwand und hebräische Folgerung.
+33a:23.8	וְהַיְינוּ	546d8752324e835b	1	select	-	-	-	-	-	והיינו דאמר weist auf Ullas anschließende Erklärung.
+33a:25.6	אַבָּא	1d0206c282b131e8	1	keep	N	-	-	-	-	Abba gehört zum Patronym des aramäischen Fragestellers.
+33a:25.7	לְרַבִּי	37ec651d866bfcd8	1	keep	-	-	-	zu Rabbi	-	Aramäisches אמר ליה benennt Jochanan als Adressaten.
+33a:30.10	מִפְּנֵי	3e05e7d2a95c19d7	1	select	-	-	-	weil	-	מפני ש begründet jetzt mit tatsächlichem Vollzug.
+33a:35.37	וְאָמַר	bf5b4cb0e117a80b	1	keep	-	-	-	und es sagte	-	Aramäische Diskussionskette, hebräisch vokalisierte Einleitung Ravs.
+33a:35.39	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Leitet Resch Lakisch als alternativen Gewährsmann ein. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+33a:35.41	לָקִישׁ	cf200ccb1036da8d	1	keep	N	-	-	-	-	Zweiter Teil des Namens in aramäischer Überlieferungskette.
+33a:35.49	תַּרְוַיְיהוּ	9e978e83ed527682	1	select	-	-	-	sie beide	-	תרוייהו fasst Jochanan und Resch Lakisch zusammen.
+33a:37.6	שֵׁשֶׁת	f9a01eb73d7d1d1a	1	keep	-	-	-	-	-	Scheschet ist der von Rav Chisda Befragte.
+33b:5.5	רַבָּנַן	2eb68f02f370446b	1	select	-	-	-	-	-	פליגי hat das nachgestellte Kollektiv רבנן als Subjekt.
+33b:15.8	לַעֲשׂוֹת	a90aee5cf283e3bf	1	select	-	-	-	zu tun	-	ותלמדנו regiert den Infinitiv mit ל.
+33b:17.7	מִשּׁוּם	c04535cd5a4927da	1	select	l	משום	AR	weil	-	משום ד begründet den Anschein zweier Gewalten.
+33b:18.3	תְּרֵי	e70a4d8e3e1b49aa	2	select	-	-	-	zwei	-	תרי ist die gebundene Zahlform vor אמוראי.
+33b:18.5	בְּמַעְרְבָא	cb5c22388424c5c6	1	keep	-	-	-	-	-	מערבא bezeichnet hier den Westen aus babylonischer Sicht.
+33b:18.15	אָמַר	65cc4d0bbccaf065	1	keep	-	-	-	-	-	Aramäisches חד führt die erste hebräische Antwort ein.
+33b:18.16	מִפְּנֵי	3e05e7d2a95c19d7	1	select	-	-	-	weil	-	מפני ש leitet die Begründung mit Eifersucht ein.
+33b:18.22	אָמַר	65cc4d0bbccaf065	1	keep	-	-	-	-	-	וחד אמר führt die zweite hebräische Antwort ein.
+33b:21.1	הַהוּא	6f6d176298538e83	1	select	w	-	-	jener	-	Demonstrativum als Bezugswort des folgenden דנחית.
+33b:22.3	עַד	b214803581059b28	1	select	l	-	-	-	-	עד דסיים setzt die aramäische zeitliche Grenze.
+33b:22.14	לִי	775e9f4df71efa3f	1	keep	-	-	-	mir	-	למה לי כולי האי fragt nach dem Bedarf.
+33b:27.1	אָמַר	721c75e2b6b4dfd0	1	select	-	-	-	sagte	-	Zeiras hebräischer Ausspruch beginnt mit כל האומר.
+33b:29.12	פְּסוּקָא	32575b875696ad77	1	keep	d	-	-	für Vers	-	Verdoppelung bezeichnet die Verteilung der Wiederholungen.
+33b:30.7	מֵעִיקָּרָא	7700cd89b2bf77d4	2	keep	-	-	-	anfangs	-	Determiniertes עיקר bezeichnet den ersten Versuch vor ולבסוף.
+34a:1.3	שְׁמַיָּא	4aeeda736f04b588	1	select	-	-	-	-	-	שמיא bezeichnet aramäisch den Himmel als göttliche Instanz.
+34a:1.10	מֵעִיקָּרָא	7700cd89b2bf77d4	2	keep	-	-	-	anfangs	-	Wiederaufnahme des zeitlichen Gegensatzes bei mangelnder Konzentration.
+34a:4.5	לִפְנֵי	15b8d25f02e014f2	1	select	-	-	-	-	-	לפני התיבה lokalisiert den Vorbeter am Pult.
+34a:4.26	הוּא	0b0909943888fea3	1	select	-	-	-	er	-	כיצד הוא עושה fragt nach dem hebräisch beschriebenen Vorbeter.
+34a:5.3	שְׁלֹשָׁה	fe25a2913427da7d	1	select	-	-	-	-	-	Freistehende maskuline Zahl kündigt die Dreierliste an.
+34a:9.6	כּוּלְּהוּ	994eda3f0e420e67	1	select	z	-	-	-	-	Fasst die mittleren Segenssprüche zusammen.
+34a:10.25	לִפְנֵי	1207db0afedc79ba	2	select	-	-	-	vor	-	לפני רבו bezeichnet die Gegenwart des Herrn.
+34a:12.30	אֵל	661fc930cf251499	1	select	t	-	-	Gott	-	Mose spricht Gott direkt vor der Bitte an.
+34a:13.17	אֵל	661fc930cf251499	1	select	t	-	-	-	-	Der Gottesname eröffnet das kurze Heilungsgebet.
+34a:14.15	בָּא	8c46b408fef9be62	2	keep	-	-	-	sich anschickt	-	Generische Bedingung, בא לשוח beschreibt die beabsichtigte Verneigung.
+34b:3.20	זוֹ	b354fe1bdc27d5ba	1	select	-	-	-	das ist	-	זו verweist feminin auf השתחואה.
+34b:7.8	רַבָּנַן	2eb68f02f370446b	1	select	S	-	-	-	-	Die Gelehrten fragen Rava nach seiner Handlung.
+34b:8.1	וְהָתַנְיָא	1ca6a89468a0d648	2	select	-	-	-	es wurde doch gelehrt	-	והא תניא führt einen widersprechenden Lehrsatz an.
+34b:14.1	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	sagte	-	Aramäisches חד דבי folgt der zweisprachigen Tradentenkette.
+34b:14.4	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	sagte	-	Safras Überlieferungsformel steht vor aramäischem חד דבי.
+34b:16.1	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	sagte	-	Chijjas Tradentenformel mit hebräischer Vokalisierung und aramäischer Fortsetzung.
+34b:16.4	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	sagte	-	Safra überliefert im Namen eines Schulangehörigen.
+34b:17.7	מְנָא	ad7720af0a7dbec9	2	select	-	-	-	woher	-	מנא fragt nach der Quelle der Regel.
+34b:17.14	לֵוִי	f220a7acaa0ef69c	2	keep	N	-	-	-	-	Nach hebräischem בן folgt der Name des Vaters.
+34b:18.1	אָמַר	721c75e2b6b4dfd0	1	keep	-	-	-	sagte	-	Chijjas aramäisches Patronym steht in hebräisch vokalisierter Redeformel.
+34b:18.6	אָמַר	721c75e2b6b4dfd0	1	select	-	-	-	sagte	-	Jochanans hebräischer Ausspruch folgt direkt auf seinen Namen.
+34b:19.6	אָמַר	721c75e2b6b4dfd0	1	select	-	-	-	sagte	-	אָמַר leitet erneut Jochanans hebräischen Prophetenspruch ein.
+34b:20.1	וּפְלִיגָא	8ac6a7f179b4e020	1	select	p	-	-	und das widerspricht	-	Die Aussage widerspricht der Ansicht von Schmuel. Zur passiven Partizipform mit der Bedeutung „abweichen“ siehe Sokoloff S. 908–909 unter פלג.
+34b:21.6	אָמַר	721c75e2b6b4dfd0	1	select	-	-	-	sagte	-	Vokalisiertes Perfekt vor Jochanans hebräischem Lehrsatz.
+34b:22.1	וּפְלִיגָא	8ac6a7f179b4e020	1	select	p	-	-	und das widerspricht	-	Die Aussage widerspricht der Ansicht von Rabbi Abbahu. Zur passiven Partizipform mit der Bedeutung „abweichen“ siehe Sokoloff S. 908–909 unter פלג.
+34b:22.21	בְּרֵישָׁא	0a16678be6c22c01	2	select	d	-	-	zuerst	-	Aramäisches ריש bezeichnet die erste Stelle vor והדר.
+34b:24.9	לֵוִי	edb260e50b068042	1	keep	N	-	-	-	-	Das hebräische Patronym בן לוי schließt den Namen ab.
+34b:26.1	וְשֶׁמָּא	c7e2afb4642d7e99	1	select	d	-	-	-	-	שמא modifiziert תאמר als hypothetische Möglichkeit.
+34b:28.72	לִפְנֵי	8cb4f502237ee020	2	select	-	-	-	vor	-	לפני regiert המלך im Vergleich mit dem Diener.
+34b:28.77	לִפְנֵי	14a7e47e4fc3f281	1	select	-	-	-	-	-	Gebundene Form vor המלך im parallelen Fürstenvergleich.
+34b:29.6	אָמַר	721c75e2b6b4dfd0	1	select	-	-	-	sagte	-	Hebräisches Verbot אל יתפלל folgt auf Jochanans Redeformel.
+34b:31.6	מַאן	6b1e8db3982933b4	1	select	-	-	-	wer	-	מאן ד benennt denjenigen, der Sünden offenlegt.
+35a:2.2	מְנָא	ad7720af0a7dbec9	2	select	-	-	-	woher	-	Fragt nach der Schriftgrundlage der Segenspflicht.
+35a:2.6	רַבָּנַן	2eb68f02f370446b	1	select	S	-	-	-	-	דתנו רבנן nennt die Lehrer als Überlieferer.
+35a:2.23	קוֹדֶם	3307302dc350a12d	1	select	l	-	-	-	-	קודם ש setzt die zeitliche Grenze vor dem Segen.
+35a:3.29	שְׁמוּאֵל	012784f0b910c0c4	1	keep	-	-	-	-	-	Schmuel steht nach aramäischer Vergleichsformel vor בר נחמני.
+35a:3.32	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	sagte	-	Erste Nennung Jonatans in aramäischer Beweisführung.
+35a:3.40	אָמַר	4fa760b0ddc8a850	2	keep	-	-	-	sagte	-	Wiederholte Tradentenformel leitet Jonatans hebräische Belegfrage ein.
+35a:4.2	לְמַאן	1e19dea2b008a97a	1	select	-	-	-	für denjenigen	-	מאן דתני verweist auf den Überlieferer von נטע רבעי.
+35a:4.7	לְמַאן	1e19dea2b008a97a	1	select	-	-	-	für denjenigen	-	Die zweite Fassung nennt den Überlieferer von כרם רבעי.
+35a:4.13	לְמֵימַר	d9ced9daf5ec85a3	1	select	-	-	-	-	-	מאי איכא regiert den aramäischen Infinitiv mit ל.
+35a:5.31	הִלּוּל״	390c7c1abcc4b64d	1	select	s	-	-	-	-	Ein Lobpreis bleibt für den Segensspruch übrig.
+35a:6.7	מְנָא	ad7720af0a7dbec9	2	select	-	-	-	woher	-	מנא ליה fragt nach der Herleitung des Segens.
+35a:6.17	מִנַּיִן	af560d36b0b76ced	1	select	-	-	-	-	-	Fragt nach dem Beleg für den vorangehenden Segen.
+35a:11.3	מָה	7aa3045a26acba08	1	select	-	-	-	was	-	מה לקמה fragt nach dem Sondermerkmal stehenden Getreides.
+35a:15.3	קַשְׁיָא	1afa635f047617de	1	select	-	-	-	es bleibt schwierig	-	Aramäischer Einwand gegen das gemeinsame Vergleichsmerkmal.
+35a:15.10	בָּהֶן	60ffefd8fac00ae1	2	keep	-	-	-	bei ihnen	-	Genusübergreifendes Suffix verweist auf beide Vergleichsgegenstände.
+35a:15.13	אֶלָּא	9a99b43e7b8a0234	1	select	-	-	-	vielmehr	-	דיליף לה führt die alternative aramäische Herleitung ein.
+35a:18.15	בֵּיצִים	7bcab1cef31dd441	1	select	B	-	-	-	-	Zweites Beispiel nach כגון für nicht gepflanzte Lebensmittel.
+35a:18.16	וְדָגִים	8c289380d4c53649	1	select	B	-	-	und Fische	-	Drittes Beispiel im Geltungsbereich von כגון.
+35a:18.20	סְבָרָא	08b2f323793737c6	2	select	y	-	-	Vernunftschluss	-	Das Pronomen הוא und der maskuline Wörterbucheintrag für סברא bei Sokoloff S. 785 stützen diese Lesart.
+35a:21.1	אָמַר	721c75e2b6b4dfd0	1	keep	-	-	-	sagte	-	Jehuda eröffnet die sprachlich übergreifende Tradentenkette.
+35a:21.4	אָמַר	721c75e2b6b4dfd0	1	select	-	-	-	sagte	-	Schmuels hebräischer Lehrsatz beginnt mit כל הנהנה.
+35a:21.32	וְהָאָרֶץ	42a2c15610902230	1	select	o	-	-	-	-	Vorangestelltes Objekt zu נתן, Menschen sind Empfänger.
+35b:3.6	אָמַר	721c75e2b6b4dfd0	1	keep	-	-	-	sagte	-	Aramäische Belegfrage geht Chaninas hebräischer Erklärung voraus.
+35b:6.17	דְּבָרִים	0eefad3b7dd480f8	1	select	s	-	-	die Worte	-	ככתבן nimmt das plurale Subjekt דברים wieder auf.
+35b:8.1	אָמַר	721c75e2b6b4dfd0	1	select	-	-	-	sagte	-	Abajes hebräischer Bericht beginnt mit הרבה עשו.
+35b:9.4	לְרַבָּנַן	40f62503f7e089c5	2	select	-	-	-	den Gelehrten	-	לרבנן spezifiziert die mit להו angesprochenen Empfänger.
+35b:10.1	אָמַר	721c75e2b6b4dfd0	1	keep	-	-	-	sagte	-	Rabbas aramäisches Patronym unterbricht die hebräisch vokalisierte Tradentenkette.
+35b:11.1	וְאָמַר	1b16ce7bcc744890	1	keep	-	-	-	und es sagte	-	ו verbindet Rabbas zweite Überlieferung mit der vorhergehenden.
+35b:13.8	אִילֵּימָא	d671f411ffdb6766	2	keep	k	-	-	wenn man sagen wollte	-	Die Formel eröffnet einen Erklärungsversuch zur Sonderstellung des Weins.
+35b:13.27	אָמַר	721c75e2b6b4dfd0	1	keep	-	-	-	sagte	-	וכן verbindet Jizchaks Tradition mit Schmuels Ausspruch.
+35b:13.30	אָמַר	721c75e2b6b4dfd0	1	select	-	-	-	sagte	-	Unmittelbar folgt die hebräische Segensregel über Olivenöl.
+35b:14.3	מִשּׁוּם	c04535cd5a4927da	1	select	l	משום	AR	weil	-	משום דלא begründet die Unmöglichkeit einer anderen Formulierung.
+35b:17.16	וְאָמַר	1b16ce7bcc744890	1	keep	-	-	-	und es sagte	-	Rav Hunas Erklärung folgt einer hebräischen Formel im Diskurs.
+35b:18.1	אַלְמָא	c16bc841f67327e5	1	keep	-	-	-	folglich	-	אלמא zieht eine Folgerung zum Nährwert von Öl.
+35b:19.4	וְהָכְתִיב	30953a054537d232	1	select	-	-	-	-	-	והא כתיב führt einen widersprechenden Psalmvers an.
+35b:21.6	יִצְחָק	85f42ed39674509a	1	keep	N	-	-	-	-	Patronym Nachmans in aramäischer Frage an Rava.
+35b:21.19	הָוֵי	a96dd1bfe618675c	1	select	-	-	-	es gilt als	-	הָוֵי ist maskulin, hier unpersönlich vor קביעותא.
+35b:22.1	גּוּפָא	1db832de828a79c4	1	select	F	גופא	ANcmsc/Sp3fs	zur Sache selbst	-	גופא greift das zuvor angeführte Lehrwort wieder auf. Siegal S. 289 analysiert die Wiederaufnahmeformel mit femininem Suffix der dritten Person.
+35b:22.8	אָמַר	721c75e2b6b4dfd0	1	keep	-	-	-	sagte	-	וכן verbindet erneut die Überlieferungen Jizchaks und Schmuels.
+35b:22.23	אִילֵּימָא	d671f411ffdb6766	2	keep	k	-	-	wenn man sagen wollte	-	אילימא eröffnet die Hypothese des reinen Öltrinkens.
+35b:23.40	שְׁמוּאֵל	012784f0b910c0c4	1	keep	N	-	-	-	-	בר שמואל bildet Rabbas Patronym im aramäischen Abschnitt.
+36a:1.2	שִׁלְקֵי	7869679c5cf55ee0	1	select	g	-	-	gekochten Gemüsesorten	-	Ergänzt מיא vom vorausgehenden Blatt über דכולהו.
+36a:5.9	וְרַב	60c26cca66119505	2	keep	-	-	-	und Rav	-	Zweite Lehrmeinung im aramäischen Rahmen von קמחא דחיטי.
+36a:5.11	אָמַר	65cc4d0bbccaf065	1	keep	-	-	-	-	-	Nachmans aramäisch gerahmte Antwort zitiert den hebräischen Segen.
+36a:6.4	לְרַב	a1ca5a8bf36e3fd9	1	select	-	-	-	zu Rav	-	אמר ליה und לא תפלוג rahmen die Adressatenangabe.
+36a:6.25	אָמַר	721c75e2b6b4dfd0	1	select	-	-	-	sagte	-	Jochanans hebräische Ölregel steht nach vokalisiertem אָמַר.
+36a:6.35	אַלְמָא	e39563737ca8dfc0	1	keep	d	-	-	folglich	-	Folgert aus der Segensregel das Fortbestehen der Zuordnung.
+36a:13.9	אָמַר	65cc4d0bbccaf065	1	keep	-	-	-	-	-	Schmuels Gegenposition besteht aus einer hebräischen Segensformel.
+36a:14.10	אָמַר	65cc4d0bbccaf065	1	keep	-	-	-	-	-	Die wiederholte Antwort Schmuels erhält eine hebräische Begründung.
+36a:17.22	לְרַב	a1ca5a8bf36e3fd9	1	select	-	-	-	Rav	-	ל markiert Jehuda als Objekt des aramäischen קלסיה.
+36a:21.32	אֵימָא	61a76d27f11b2718	1	keep	-	-	-	nimm an	-	Hypothetischer Schluss nach הוה אמינא erlaubt beide Personen.
+36a:22.39	וְאֵלּוּ	e4def0ac27e18be0	1	keep	s	-	-	und jene	-	אלו ואלו bezeichnet die Anhänger beider Schulen.
+36b:4.4	אָמְרִינַן	d6197a7d690462de	1	select	-	-	-	-	-	נן bezeichnet das Subjekt der Frage היכא אמרינן.
+36b:4.10	בֵּין	d5ef7466b334da0d	1	keep	-	-	-	sowohl	-	Erstes בין eröffnet die Alternative beim abgetrennten Pflanzenteil.
+36b:4.12	בֵּין	d5ef7466b334da0d	1	keep	-	-	-	als auch	-	Zweites בין ergänzt den noch verbundenen Pflanzenteil.
+36b:5.16	אַלְמָא	e39563737ca8dfc0	1	keep	d	-	-	folglich	-	אלמא zieht den Schluss aus אין מצטרף.
+36b:6.5	אָמְרִינַן	d6197a7d690462de	1	select	-	-	-	-	-	Das Subjektklitikon נן bezeichnet die fragende Gemeinschaft.
+36b:9.8	מִי	921215e40cd6b320	1	select	-	-	-	etwa	-	רבנן ist bereits Subjekt der Entscheidungsfrage.
+36b:10.1	וְאָמַר	1b16ce7bcc744890	1	keep	-	-	-	und es sagte	-	Assis hebräische Gleichsetzung steht in aramäischer Beweisführung.
+36b:10.28	רַבָּנַן	0e4d1d9c38c9e765	1	select	-	-	-	-	-	רבנן beantwortet die Frage nach den Gewährsleuten.
+36b:11.5	אָמְרִינַן	d6197a7d690462de	1	select	-	-	-	-	-	נן markiert erneut das sprechende Wir vor דהוי.
+36b:14.17	בְּיוֹמָא	bd35907094c2925f	2	keep	-	-	-	am Tag	-	Determiniertes יום mit דכפורי datiert das Kauen von Pfeffer.
+36b:14.18	דְכִפּוּרֵי	ee6e04535b388d69	1	select	-	-	-	der Sühne	-	Aramäische Pluralendung ־ֵי in der Bezeichnung des Versöhnungstags.
+36b:14.22	בְּיוֹמָא	bd35907094c2925f	2	keep	-	-	-	am Tag	-	Dieselbe Zeitangabe wird beim Ingwer wiederholt.
+36b:15.27	וּפִרְיוֹ	dc78a10b67ab5997	1	select	g	-	-	und seiner Frucht	-	פריו koordiniert mit עצו als Ergänzung zu טעם.
+36b:15.43	אֶרֶץ	988ce7db21309c0b	1	select	w	-	-	Land	-	Bezugswort des Relativsatzes mit femininer Wiederaufnahme בה.
+36b:16.3	הָא	c6f649fa57c7469b	2	select	-	-	-	dies	-	Erstes הא weist auf frische Pfefferkörner.
+36b:16.5	הָא	c6f649fa57c7469b	2	select	-	-	-	jenes	-	Zweites הא bezeichnet den Gegenfall getrockneter Pfefferkörner.
+36b:17.7	בְּיוֹמָא	bd35907094c2925f	2	keep	-	-	-	am Tag	-	יום mit Determination bezeichnet erneut den Versöhnungstag.
+36b:17.9	פָּטוּר	83188fb752e040f9	2	keep	-	-	-	von Strafe befreit	-	Halachischer Status desjenigen, der Ingwer kaut.
+36b:17.16	מִבֵּי	7cb257c57a92376d	2	select	-	-	-	aus dem Land der	-	בי הנדואי bezeichnet die geographische Herkunft der Zubereitung.
+36b:17.26	הָא	c6f649fa57c7469b	2	select	-	-	-	dies	-	Erstes Demonstrativum der Fallunterscheidung nennt frischen Ingwer.
+36b:17.28	הָא	c6f649fa57c7469b	2	select	-	-	-	jenes	-	Zweites הא bezeichnet die getrocknete Variante des Ingwers.
+36b:18.20	עָלְמָא	bbd0470534c9f50e	1	select	g	-	-	Welt	-	כולי עלמא bezeichnet alle Beteiligten der Diskussion.
+36b:18.58	תַּרְוַיְיהוּ	9e978e83ed527682	1	select	-	-	-	sie beide	-	Rav und Schmuel vertreten gemeinsam die genannte Regel.
+36b:19.1	גּוּפָא	1db832de828a79c4	1	select	F	גופא	ANcmsc/Sp3fs	zur Sache selbst	-	גופא greift Ravs und Schmuels Regel erneut auf. Siegal S. 289 analysiert die Wiederaufnahmeformel mit femininem Suffix der dritten Person.
+36b:19.5	תַּרְוַיְיהוּ	9e978e83ed527682	1	select	-	-	-	sie beide	-	Das Pluralsuffix greift Rav und Schmuel auf.
+36b:19.21	תַּרְוַיְיהוּ	9e978e83ed527682	1	select	-	-	-	sie beide	-	Beide Tradenten stimmen auch bei der zweiten Fassung überein.
+37a:1.26	יְדֵי	f889d35d77f88acb	2	keep	F	-	-	durch	-	על ידי bezeichnet die Vermittlung durch eine Mischung.
+37a:3.3	וְלָא	6f38a848b3995d17	1	keep	-	-	-	-	-	Verneint die zweite Hälfte des Vergleichs mit Topfspeise.
+37a:6.25	וּלְבַסּוֹף	0a6924b459d4ace9	1	select	-	-	-	und am Ende	-	Zeitlicher Gegensatz zu בתחלה bei erhaltenen Brotscheiben.
+37a:8.2	אִילֵּימָא	d671f411ffdb6766	2	keep	k	-	-	wenn man sagen wollte	-	Eröffnet die hypothetische Zuschreibung an Jochanan ben Nuri.
+37a:11.17	הָא	c6f649fa57c7469b	2	select	-	-	-	dies	-	Erstes הא weist die Aussage Rabbi Jehuda zu.
+37a:11.20	וְהָא	a068c37c6eae5628	2	select	-	-	-	und jenes	-	Zweites והא ordnet die Gegenposition den Gelehrten zu.
+37a:12.25	וּלְבַסּוֹף	0a6924b459d4ace9	1	select	-	-	-	und am Ende	-	Bezeichnet den nachfolgenden Segen im Gegensatz zu בתחלה.
+37a:13.10	הָא	c6f649fa57c7469b	2	select	-	-	-	dies	-	Erster Verweis gilt Rabban Gamliels Position.
+37a:13.13	וְהָא	a068c37c6eae5628	2	select	-	-	-	und jenes	-	Zweiter Verweis nennt die abweichende Position der Gelehrten.
+37b:2.6	סֵיפָא	9351af15b9218ac6	2	select	o	סוף	ANcfsd	die Schlussklausel	-	סיפא דרישא bezeichnet den Schluss der ersten Klausel. Sokoloff S. 795, Bedeutung 2, und Siegal S. 57 führen die Schlussklausel als Femininum.
+37b:2.32	אָמַר	65cc4d0bbccaf065	1	keep	-	-	-	-	-	Aramäischer Einwand zitiert Gamliels hebräische Segensregel.
+37b:3.6	קַשְׁיָא	1afa635f047617de	1	select	-	-	-	es ergibt sich ein Widerspruch	-	דרבנן אדרבנן formuliert einen inneren Widerspruch.
+37b:3.9	אֶלָּא	9a99b43e7b8a0234	1	select	-	-	-	vielmehr	-	ותני setzt die aramäische Korrektur des Einwands fort.
+37b:4.35	וְאִידֵּי	8567eb0db380bf04	2	select	h	-	-	und der andere Fall	-	Siegal S. 80–81 führt אידי als maskulines Demonstrativum. Die feste Verbindung אידי ואידי meint beide Fälle.
+37b:5.17	וּלְבַסּוֹף	0a6924b459d4ace9	1	select	-	-	-	und am Ende	-	Abschließende drei Segenssprüche stehen dem Anfangssegen gegenüber.
+37b:6.4	מְנָא	70599e431ad677fb	1	select	-	-	-	-	-	מנא אמינא לה fragt nach Josefs Beleg.
+37b:8.8	סֵיפָא	9351af15b9218ac6	2	select	o	סוף	ANcfsd	die Schlussklausel	-	אימא fordert zum Zitieren der Schlussklausel auf. Sokoloff S. 795, Bedeutung 2, und Siegal S. 57 führen die Schlussklausel als Femininum.
+37b:11.7	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	sagte	-	Rabins aramäischer Ankunftsbericht leitet Jochanans hebräische Regel ein.
+38a:3.1	אָמַר	37733d1be1d98fc2	1	keep	-	-	-	-	-	Hebräisch vokalisierte Einführung vor aramäischem Namen und hebräischer Rede.
+38a:7.14	הָא	c6f649fa57c7469b	2	select	w	-	-	das	-	הא דאמר verweist auf Assis erinnerte Aussage.
+38a:8.8	אָמַר	65cc4d0bbccaf065	1	keep	-	-	-	-	-	Schmuel zitiert im aramäischen Streitgespräch die hebräische Segensformel.
+38a:10.21	שְׁרֵי	dfeea2d4fa65272e	2	select	-	-	-	-	-	מי fragt nach der Zulässigkeit der Heilbehandlung.
+38a:14.27	עָלְמָא	bbd0470534c9f50e	1	select	g	-	-	Welt	-	כולי עלמא fasst alle Ausleger von מוציא zusammen.
+38a:16.4	לְרַבִּי	37ec651d866bfcd8	1	select	-	-	-	gegenüber Rabbi	-	משתבחין ליה nimmt Zeira als Adressaten vorweg.
+38a:16.31	לְגַבֵּיהּ	9bcb7727b6a47776	1	select	-	-	-	-	-	איקלע verlangt die Zielangabe mit persönlichem Suffix.
+38a:16.36	וְאָמַר	81452378e58c72e7	2	keep	-	-	-	und er sagte	-	Aramäischer Erzählverlauf mündet in das hebräische מוציא.
+38b:6.7	שְׁמוּאֵל	012784f0b910c0c4	1	keep	A	-	-	-	-	שמואל identifiziert den zuvor רבינו genannten Lehrer.
+38b:9.1	אָמַר	721c75e2b6b4dfd0	1	keep	-	-	-	sagte	-	Chijjas Patronym verbindet aramäische Namensform und hebräisch vokalisierte Rede.
+38b:9.6	אָמַר	721c75e2b6b4dfd0	1	select	-	-	-	sagte	-	Jochanans hebräische Regel benennt den Erdfruchtsegen.
+38b:9.19	אָמַר	721c75e2b6b4dfd0	1	select	-	-	-	sagte	-	Benjamins Gegenüberlieferung nennt Jochanans abweichende hebräische Segensformel.
+38b:10.73	לְרַבִּי	37ec651d866bfcd8	1	keep	-	-	-	bei Rabbi	-	אתו ושאלו rahmt Jochanan als Adressaten aramäisch ein.
+38b:11.36	מֵעֵין	83dad863f4a6e944	2	keep	-	-	-	entsprechend	-	Festes מעין שלש, Genus von עין formal offen.
+38b:15.5	לְרַבִּי	37ec651d866bfcd8	1	select	-	-	-	zu Rabbi	-	אמר ליה und היכי rahmen Zeiras Anrede aramäisch.
+39a:4.4	תְּרֵי	e70a4d8e3e1b49aa	2	select	-	-	-	zwei	-	Gebundene maskuline Zahlform vor den beiden Schülern.
+39a:8.1	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	sagte	-	Zeiras aramäischer Erinnerungsbericht folgt hebräisch vokalisiertem אָמַר.
+39a:8.37	וְהָא	a068c37c6eae5628	2	select	h	-	-	und das	-	Verweist voraus auf die stärkere Zerkleinerung.
+39a:8.43	טַעְמֵיהּ	45da4eafa8603fde	1	select	s	-	-	sein Geschmack	-	Der Geschmack soll durch das Zerkleinern milder werden.
+39a:9.31	וְאִידֵּי	8567eb0db380bf04	2	select	h	-	-	und der andere Fall	-	Siegal S. 80–81 führt אידי als maskulines Demonstrativum. Die feste Verbindung אידי ואידי meint beide Fälle.
+39a:10.1	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Kamaz und hebräischer Spruch über das Mangoldgericht.
+39a:13.1	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Hebräischer Lehrsatz über trockenes Brot nach אָמַר.
+39a:13.5	אָשֵׁי	5351ad084e52127d	2	keep	N	-	-	Aschi	-	Aramäisches בר im Patronym der hebräischen Überlieferung.
+39b:4.1	אָמַר	4fa760b0ddc8a850	2	keep	v	-	-	sagte	-	Kamaz vor der aramäischen Überleitung כתנאי.
+39b:5.5	עָלְמָא	bbd0470534c9f50e	1	select	g	-	-	der Welt	-	Ergänzt כולי zur Gesamtgruppe der Urteilenden.
+39b:6.1	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Kamaz vor dem hebräischen Rat für Gottesfürchtige.
+39b:6.5	יִצְחָק	ff50be36e7d28f14	2	keep	N	-	-	Jizchak	-	Aramäisches Patronym innerhalb der hebräischen Redeformel.
+39b:8.1	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Hebräische Pesachregel nach der Formel mit Kamaz.
+39b:10.6	לְרַב	a1ca5a8bf36e3fd9	1	select	t	-	-	-	-	Titel Kahanas im aramäischen Objekt zu חזינא.
+39b:10.9	תַּרְתֵּי	6696e4955fcd930b	1	select	z	-	-	zwei	-	Zwei Brote im Gegensatz zum einen angeschnittenen.
+40a:1.36	אָמַר	37733d1be1d98fc2	1	keep	v	-	-	sagte	-	Hebräisches Urteil mit aramäischem Einschub נמי.
+40a:1.52	קוֹדֶם	3307302dc350a12d	1	select	D	-	-	-	-	קודם ש leitet den temporalen Nebensatz ein.
+40a:2.1	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Die hebräische Überlieferungskette beginnt mit אָמַר.
+40a:2.23	שְׁמוּאֵל	012784f0b910c0c4	1	keep	N	-	-	-	-	Patronym im aramäischen Bericht vom Besuch beim Exilarchen.
+40a:3.4	שְׁמוּאֵל	5477f0bf87984ca3	2	keep	N	-	-	Schmuel	-	Aramäisches בר innerhalb der hebräischen Tradentenkette.
+40a:3.14	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Kahana ergänzt die Regel auf Hebräisch.
+40a:3.22	לֵיכָּא	d4b4c08ea3c1e57d	1	select	p	-	-	es gibt keinen	-	Negative Existenzform mit nachgestelltem Subjekt עפר תיחוח.
+40a:4.1	וְאָמַר	7f8c4820b6c3e2d2	1	keep	v	-	-	und es sagte	-	משמיה דרבי rahmt den hebräischen Lehrsatz aramäisch.
+40a:6.1	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	אָמַר eröffnet die hebräische Sentenz über Linsen.
+40a:6.22	מִשּׁוּם	c04535cd5a4927da	1	select	l	משום	AR	weil	-	משום ד begründet hier die Einschränkung.
+40a:7.4	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Zweites Tradentenverb vor der hebräischen Senfregel.
+40a:9.32	הָא	c6f649fa57c7469b	2	select	h	-	-	-	-	Erster Fall der Gegenüberstellung betrifft den Geruch.
+40a:9.34	הָא	c6f649fa57c7469b	2	select	h	-	-	-	-	Zweiter Fall der Gegenüberstellung betrifft den Geschmack.
+40a:10.10	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Alternative Zuschreibung an Chinnana mit umstrittener Herleitung. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+40a:10.22	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Andere Überlieferung des Ausspruchs über Judas Begründung. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+40a:11.1	וְאָמַר	bc09bb1ccdefcd5e	2	select	v	-	-	und es sagte	-	Kamaz kennzeichnet das Perfekt der hebräischen Überlieferungsformel.
+40a:11.4	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Die zweite Namensangabe bietet eine alternative Überlieferung. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+40a:13.12	יִצְחָק	85f42ed39674509a	1	keep	N	-	-	-	-	בר und דתנן rahmen den Tradentennamen aramäisch.
+40a:14.13	אֶלָּא	afa1c832c56983b2	1	select	k	-	-	nur	-	Hebräische Beschränkung לא נצרכה אלא auf Judas Ansicht.
+40b:1.17	אֶלָּא	afa1c832c56983b2	2	keep	k	-	-	sondern	-	Aramäisches מברכינן regiert beide hebräischen Segensformeln.
+40b:5.8	לְרַבִּי	37ec651d866bfcd8	1	select	t	-	-	nach Rabbi	-	Joses Titel im aramäischen Argument אנא דאמרי.
+40b:9.41	אֵימָא	61a76d27f11b2718	2	keep	v	-	-	ich könnte meinen	-	Führt den hypothetischen Einwand nach אמינא fort.
+40b:10.1	גּוּפָא	1db832de828a79c4	1	select	F	גופא	ANcmsc/Sp3fs	zur Sache selbst	-	Wiederaufnahme von Ravs Aussage mit Suffix nach Siegal S. 289.
+40b:14.37	צוּרָתוֹ	eabb6f8d088e6e1e	1	select	o	-	-	sein Aussehen	-	Das Gericht hat sein Aussehen verändert.
+40b:17.10	אָמַר	65cc4d0bbccaf065	1	select	v	-	-	-	-	Aramäische Gegenüberstellung חד אמר mit zwei Dattelsorten.
+40b:21.5	עָלְמָא	bbd0470534c9f50e	1	select	g	-	-	-	-	כולי עלמא bezeichnet alle Beteiligten am Disput.
+40b:22.7	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Hebräische Artbestimmung nach der zweisprachigen Tradentenkette.
+40b:22.30	אָמַר	b0c5cc98a77ed517	1	select	v	-	-	sagte	-	Überlieferungsformel vor der aramäischen Erklärung der Sykomorenfrüchte.
+41a:1.23	וְאִידֵּי	8567eb0db380bf04	2	select	h	-	-	und der andere Fall	-	Siegal S. 80–81 führt אידי als maskulines Demonstrativum. Die feste Verbindung אידי ואידי meint beide Fälle.
+41a:1.28	וְאִידֵּי	8567eb0db380bf04	2	select	h	-	-	und der andere Fall	-	Siegal S. 80–81 führt אידי als maskulines Demonstrativum. Die feste Verbindung אידי ואידי meint beide Fälle.
+41a:2.6	אָמַר	37733d1be1d98fc2	1	keep	v	-	-	-	-	Hebräischer Lehrsatz geht in aramäische Begründung über.
+41a:4.4	סֵיפָא	9351af15b9218ac6	2	select	o	סוף	ANcfsd	die Schlussklausel	-	אימא fordert zum Zitieren der Schlussklausel auf. Sokoloff S. 795, Bedeutung 2, und Siegal S. 57 führen die Schlussklausel als Femininum.
+41a:5.18	לְפָנָיו	dc6a237fa1b9119d	1	keep	R	-	-	-	-	Beschreibt die Lage von Rettich und Olive.
+41a:8.4	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Zweite Zuschreibung der Vorrangregel an Jizchak. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+41b:2.21	אֶלָּא	9a99b43e7b8a0234	1	keep	k	-	-	vielmehr	-	Aramäische Widerlegung mündet in eine hebräische Neufassung.
+41b:2.22	אֶרֶץ	1bfd7147ce720293	1	select	w	-	-	ein Land	-	Hebräisches Bezugswort des folgenden Relativsatzes mit ש.
+41b:2.24	שִׁיעוּרֶיהָ	fcc2790828e8d464	1	select	g	-	-	-	-	רוב bestimmt den Anteil der Maße des Landes.
+41b:4.30	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Überlieferungsvariante nennt Jizchak statt Josef. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+41b:8.5	מִפְּנֵי	52c2523e3ad82b81	1	select	f	-	-	aus welchem Grund	-	מפני מה fragt nach dem Grund der Regel.
+41b:8.28	יַיִן	eb5f92237d02a8d9	1	select	o	-	-	-	-	Das Suffix in נפטריה greift Wein wieder auf.
+42a:2.6	בְּנֵי	203995cfd1847505	2	select	c	-	ANcmpc	von der Größe	-	Konstrukt vor aramäischer Angabe der Brotgröße.
+42a:2.18	אֶלָּא	9a99b43e7b8a0234	1	keep	k	-	-	vielmehr	-	Zwischen aramäischem Tadel und hebräischer Mahlzeitregel.
+42a:3.29	דִּילְמָא	de8845241bde7d63	1	select	f	-	-	etwa	-	Leitet die Vermutung über den gehörten Segensspruch ein.
+42a:5.10	בָּתַר	94331da8346be83e	1	select	r	-	-	nach	-	Der mit ד eingeleitete Satz ergänzt בתר.
+42a:7.36	אָשֵׁי	1243962911f49e1a	1	keep	N	-	-	-	-	Aramäisches Patronym vor Ravs hebräischer Dreierregel.
+42a:8.1	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Kamaz und hebräische Ergänzung אף אנו נאמר.
+42b:3.3	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Hebräische Überlieferungskette schließt an אתמר נמי an.
+42b:7.2	אָמַר	c6f41f8c88a8bd4e	1	select	v	-	-	-	-	Rav eröffnet die Reihe hebräischer Voten mit פוטר.
+42b:7.4	וְרַב	60c26cca66119505	1	select	t	-	-	und Rav	-	Hebräische Gegenposition Kahanas durch ו angeschlossen.
+42b:7.6	אָמַר	37733d1be1d98fc2	1	select	v	-	-	-	-	Kahanas hebräisches אינו פוטר antwortet auf פוטר.
+42b:7.11	אָמַר	37733d1be1d98fc2	1	select	v	-	-	-	-	Nachman wiederholt Ravs hebräisches Votum פוטר.
+42b:7.13	וְרַב	60c26cca66119505	1	select	t	-	-	und Rav	-	Verbindet Scheschets Gegenposition mit Nachmans Votum.
+42b:7.15	אָמַר	37733d1be1d98fc2	1	keep	v	-	-	-	-	Scheschets hebräischer Einwand vor der aramäischen Gruppenmeinung.
+42b:7.30	לְרַב	a1ca5a8bf36e3fd9	1	select	t	-	-	-	-	Titel des Adressaten im aramäischen איתיביה.
+42b:9.55	הוּא	87601a0a6d37fa17	1	select	x	-	-	gerade	-	Aramäische Fokusformel הוא ד hebt Brot hervor.
+42b:13.36	פְּלָנִיתָא״	9de0fd9e69388060	1	select	a	-	-	bestimmten	-	Femininum zu דוכתא mit Stamm פלני.
+43a:1.21	מַתְנִיתִין	6b077a88d86e6107	1	keep	o	-	-	-	-	Die eigene Mischna steht der Baraita gegenüber.
+43a:2.4	אָמַר	65cc4d0bbccaf065	1	keep	v	-	-	-	-	Hebräisches לא שנו führt in aramäische Einschränkung.
+43a:3.3	אָמַר	65cc4d0bbccaf065	1	keep	v	-	-	-	-	Aramäische Variantenformel vor hebräischem לא שנו.
+43a:4.38	מַיִם	868d861e426bcb30	1	select	s	-	HNcmpa	Wasser	-	Wasser kommt zu den Gästen wie zuvor Wein.
+43a:7.12	אֲבָל	0ea53a7be2c5baf5	1	select	k	-	-	-	-	Verbindet die aramäischen Aussagen zur Wirksamkeit des Liegens.
+43a:7.19	סֵיפָא	b6cc540812796246	2	select	s	סוף	ANcfsd	die Schlussklausel	-	Feminine Kongruenz mit קשיא. Sokoloff S. 795, Bedeutung 2, und Siegal S. 57 führen die Schlussklausel als Femininum.
+43a:8.3	דְּמִגּוֹ	76b2deedf259a8e4	1	select	l	-	-	weil schon	-	מגו ד begründet die Übertragung vom Brot auf Wein.
+43a:10.11	מִכְלָל	fc4634bcea358bf0	1	select	F	-	-	-	-	Aus dem Wortlaut wird auf einen Vorrang geschlossen.
+43a:12.8	אָשֵׁי	1243962911f49e1a	1	keep	N	-	-	-	-	Aramäisches Patronym innerhalb der Stützung von Ravs Aussage.
+43a:13.1	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Seira eröffnet die hebräische Frage nach dem Zeitpunkt.
+43a:13.4	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Zweites Tradentenverb vor מאימתי מברכין.
+43a:14.11	אָמַר	65cc4d0bbccaf065	2	keep	v	-	-	-	-	Kamaz vor Rav mit folgendem aramäischem Variantenhinweis.
+43a:14.18	אָמַר	65cc4d0bbccaf065	2	keep	v	-	-	-	-	Zeiris hebräischer Lehrsatz nach aramäischer Überlieferungsvariante.
+43b:3.29	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Die hebräische Belegfrage wird über Sutra tradiert.
+43b:4.1	וְאָמַר	1b16ce7bcc744890	1	select	v	-	-	und es sagte	-	Fortsetzung der hebräischen Überlieferungen Sutras über Israel.
+43b:4.6	אָמַר	37733d1be1d98fc2	1	select	v	-	-	-	-	Rav spricht auf Hebräisch über Israels junge Männer.
+43b:7.1	וְאָמַר	1b16ce7bcc744890	1	select	v	-	-	und es sagte	-	Sutra fügt die hebräische Fackelregel hinzu.
+43b:7.6	אָמַר	37733d1be1d98fc2	1	select	v	-	-	-	-	Ravs hebräischer Vergleich von Fackel und Mond.
+43b:8.1	וְאָמַר	7f8c4820b6c3e2d2	2	keep	v	-	-	und es sagte	-	Fortgesetzte hebräische Reihe mit aramäischer Variantenangabe.
+43b:8.6	אָמַר	65cc4d0bbccaf065	2	keep	v	-	-	-	-	Kamaz vor Rav an der Grenze zu ואמרי לה.
+43b:8.18	חֲסִידָא	ad810893dc99a3bb	1	keep	A	-	-	-	-	Adjektivischer Beiname Schimons auch substantivisch lesbar.
+43b:8.21	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Wechsel von ואמרי לה zu hebräischem משום.
+43b:8.36	הָאֵשׁ	abfcbd6595075722	1	keep	g	-	-	-	-	Bestimmt כבשן näher ohne sichtbare Genuskongruenz.
+43b:10.19	בְּרֵישָׁא	0a16678be6c22c01	2	select	D	-	-	zuerst	-	Aramäisches ריש im zeitlichen Gegensatz zu והדר.
+43b:11.50	מִפְּנֵי	52c2523e3ad82b81	1	select	l	-	-	weil	-	מפני ש begründet das Verbot parfümierten Auftretens.
+43b:13.6	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Auf die hebräische Marktregel folgt ein aramäisches Patronym.
+43b:13.14	אָמַר	4fa760b0ddc8a850	2	keep	v	-	-	sagte	-	Kamaz und hebräische Ortsbestimmung nach aramäischem Patronym.
+43b:13.31	זֵיעָה	0d8bf744447e0cee	1	select	s	זיעה	-	Schweiß	-	Der Schweiß entfernt den Duft vom Körper.
+43b:15.44	אֲבָל	0ea53a7be2c5baf5	1	select	k	-	-	-	-	Aramäische Unterscheidung der beiden Teile des Schuhs.
+43b:15.54	אֲבָל	0ea53a7be2c5baf5	1	select	k	-	-	-	-	Aramäisches בביתא kontrastiert mit באורחא.
+43b:17.9	דִּילְמָא	f56e25da144125a9	1	select	d	-	-	womöglich	-	Bezeichnet die Gefahr einer möglichen Beeinflussung.
+43b:18.6	מִשּׁוּם	c04535cd5a4927da	1	select	l	משום	AR	weil	-	משום ד begründet die Warnung vor spätem Eintreffen.
+43b:20.13	כְּאִילּוּ	3debc13a0f8c0f22	2	select	k	-	-	als ob	-	Vergleich des aufrechten Gangs mit dem Verdrängen der Schechina.
+44a:2.16	אָמַר	4fa760b0ddc8a850	2	keep	v	-	-	sagte	-	Kamaz und hebräische Auslegung nach aramäischem Patronym.
+44a:4.10	וְרַב	7ae189c5fad8f534	1	select	t	-	-	und Rav	-	Amis Titel im aramäischen Bericht הוו אכלי.
+44a:4.16	עַד	b214803581059b28	1	select	r	-	-	-	-	עד ד bezeichnet das Ende des Essens.
+44a:5.5	אָמַר	65cc4d0bbccaf065	2	keep	v	-	-	-	-	Aramäische Ankunftsformel vor der hebräischen Königserzählung.
+44a:9.12	אֶרֶץ	988ce7db21309c0b	1	keep	w	-	-	ein Land	-	בה greift das Land in Dtn 8,9 feminin auf.
+44a:10.2	אֶרֶץ״	61a5c4c4adf77d29	2	keep	q	-	-	Land	-	Zitiert ארץ als Gliederungssignal aus Dtn 8,9.
+44a:10.8	אֶרֶץ״	61a5c4c4adf77d29	2	keep	q	-	-	Land	-	Dasselbe Wort aus Dtn 8,9 wird erneut zitiert.
+44a:11.5	אִידִי	ae94b46966dfec44	2	keep	N	-	-	Idi	-	Patronym mit בר innerhalb der hebräischen Überlieferungskette.
+44a:15.8	אָמַר	65cc4d0bbccaf065	1	keep	v	-	-	-	-	Zwischen aramäischer Ankunftsformel und Ravs חתים.
+44a:16.3	אָמַר	37733d1be1d98fc2	1	keep	v	-	-	-	-	Chisdas Wortlaut ist Hebräisch im aramäischen Diskurs.
+44a:16.15	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	sagte	-	Amram erläutert die hebräischen Segensformeln auf Aramäisch.
+44a:17.15	אָמַר	37733d1be1d98fc2	1	keep	v	-	-	-	-	Aramäisches איפוך leitet die umgekehrte Zuschreibung ein.
+44b:1.26	אָמַר	65cc4d0bbccaf065	1	keep	v	-	-	-	-	Jizchaks aramäische Beispiele ירקא und מיא nach אָמַר.
+44b:2.15	וְסִימָנָךְ	7c879dbe002f42ac	1	select	s	-	-	-	-	חד כתרי erläutert die angekündigte Merkhilfe.
+44b:8.4	אָמַר	37733d1be1d98fc2	1	select	v	-	-	-	-	Rabbi vergleicht auf Hebräisch Lebensmittel mit Eiern.
+44b:8.12	כִּי	3cefdb3096eefe46	1	select	k	-	-	als	-	רבין ist Subjekt des temporalen כי אתא.
+44b:8.15	אָמַר	65cc4d0bbccaf065	1	select	v	-	-	-	-	Ravins Ankunft und Eiervergleich sind aramäisch.
+44b:9.14	אָמַר	4fa760b0ddc8a850	2	keep	v	-	-	sagte	-	Hebräische Kohlbestimmung antwortet auf die aramäische Frage.
+44b:10.16	יָרָק	f604e2767c3322e2	1	select	s	-	-	-	-	חי beschreibt das Gemüse als Subjekt von מוריק.
+44b:13.2	יָרָק	f604e2767c3322e2	1	select	s	-	-	-	-	Wiederholter Lehrsatz über die Wirkung rohen Gemüses.
+44b:14.7	קוֹדֶם	a07d1586781c9cba	2	select	r	-	-	vor Ablauf von	-	Vor der nominalen Zeitangabe ארבע שעות.
+44b:14.25	קוֹדֶם	a07d1586781c9cba	2	select	r	-	-	vor Ablauf von	-	Begrenzt das Verbot zeitlich durch ארבע שעות.
+44b:15.12	קוֹדֶם	a07d1586781c9cba	2	select	r	-	-	vor Ablauf von	-	Hebräische Zeitangabe innerhalb der aramäischen Tischgeschichte.
+44b:15.33	קוֹדֶם	a07d1586781c9cba	2	select	r	-	-	vor Ablauf von	-	Das Zitat nennt erneut die Vierstundengrenze.
+44b:19.7	אָמַר	721c75e2b6b4dfd0	2	keep	v	-	-	sagte	-	Aramäische Halsbezeichnung עונקא nach der hebräischen Regel.
+44b:19.11	יַעֲקֹב	528bee03ec546871	2	keep	N	-	-	Jakob	-	Patronym mit בר vor der aramäischen Antwort.
+44b:22.1	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Abaje eröffnet die hebräische Reihe mit מבלי בשר.
+44b:22.6	אָמַר	37733d1be1d98fc2	1	select	v	-	-	-	-	Rava ersetzt Fleisch durch Wein im hebräischen Ausdruck.
+44b:22.11	אָמַר	37733d1be1d98fc2	1	keep	v	-	-	-	-	Aramäisches איתמר vor Ravs hebräischer Erklärung.
+44b:22.15	אָמַר	37733d1be1d98fc2	1	select	v	-	-	-	-	Schmuel nennt auf Hebräisch das fehlende Holz.
+44b:22.20	אָמַר	37733d1be1d98fc2	1	select	v	-	-	-	-	Jochanan beschließt die hebräische Reihe mit מבלי יין.
+44b:23.23	כִּי	67fe4f0a78bcc429	1	select	r	-	-	-	-	כי הא führt Pappas Frau als Vergleichsfall an.
+44b:24.22	וְלָא	b7ef2e5b1107ab05	1	select	m	-	-	und nicht ganz	-	Verneint das wiederholte aramäische מטוי zum Teil.
+45a:6.2	מְנָא	30ff1d088bb183a6	1	select	f	-	-	woher	-	מנא הני מילי fragt nach der Schriftquelle.
+45a:7.1	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Hebräische Belegfrage מנין über die Antwort Amen.
+45a:7.8	אָמֵן״	54bca12f0cddc911	1	select	q	-	-	-	-	Als bejahende Antwort wörtlich nach לעונה angeführt.
+45a:8.22	תַּלְמוּד	650acb7bc9435834	1	select	s	-	-	Notwendigkeit	-	אין verneint die Notwendigkeit des Zusatzes בקול.
+45a:8.26	תַּלְמוּד	650acb7bc9435834	1	select	s	-	-	Lehre	-	מה erfragt den Lehrgehalt des Wortes בקול.
+45a:9.18	כְּנֶגֶד	31c475d82240f806	2	select	r	-	-	entsprechend	-	Gemeint ist die gleiche Lautstärke wie beim Vorleser.
+45a:14.6	מֵעִיקָּרָא	7700cd89b2bf77d4	1	select	D	-	-	-	-	Die Verpflichtung bestand schon vor dem Weggang.
+45b:1.6	מֵעִיקָּרָא	7700cd89b2bf77d4	1	select	D	-	-	-	-	Die Verpflichtung wird gleich zu Beginn begründet.
+45b:6.14	אָמַר	65cc4d0bbccaf065	2	keep	v	-	-	-	-	Ravs hebräischer Dreierfall folgt aramäischer Zitateinleitung.
+45b:6.27	טַעְמָא	7dc2e11161b94dea	1	select	s	-	-	der Grund	-	Der Zuruf ist die entscheidende Voraussetzung.
+45b:6.30	הָא	c6f649fa57c7469b	1	select	x	-	-	demnach	-	Leitet den Umkehrschluss für ausbleibenden Zuruf ein.
+45b:7.6	מֵעִיקָּרָא	7700cd89b2bf77d4	1	select	D	-	-	-	-	Die Pflicht entstand bereits bei der Gruppenbildung.
+45b:8.17	אָמַר	4fa760b0ddc8a850	2	keep	v	-	-	sagte	-	Hebräischer Zweierfall nach aramäischer Beweisführung.
+45b:9.12	וְאָמַר	1b16ce7bcc744890	1	select	v	-	-	und es sagte	-	Seira erläutert die hebräische Aussage mit לומר.
+45b:11.1	גּוּפָא	1db832de828a79c4	1	select	F	גופא	ANcmsc/Sp3fs	zur Sache selbst	-	Wiederaufnahme von Dimis Lehrsatz mit Suffix nach Siegal S. 289.
+45b:18.1	יְהוּדָה	76c7d1fc4268def6	1	select	n	-	-	-	-	Beginn der aramäischen Erzählung mit Jehuda bar Merimar.
+45b:18.38	דְּאִיכָּא	0a1dbe1e5ab0eae1	1	select	p	-	-	wo es gibt	-	היכא ד bezeichnet den Fall eines anwesenden Gelehrten.
+45b:19.5	לְקַמֵּיהּ	f46cf3c934de94fc	1	select	R	-	-	vor ihn	-	Das Suffix greift dem Namen Merimars vor.
+46a:1.16	יוֹמָא	360f6223df0fd08a	2	select	o	-	-	einen Tag	-	יומא טבא bezeichnet den versprochenen Festtag.
+46a:1.18	לְרַבָּנַן	40f62503f7e089c5	2	select	i	-	-	für die Gelehrten	-	Die Gelehrten sind die Begünstigten des Festes.
+46a:1.23	רַבָּנַן	2602c0dac1a8a9ee	1	select	i	-	-	Gelehrten	-	לכולהו bezeichnet sämtliche Gäste des Festmahls.
+46a:3.1	וְאִיהוּ	f0cfa2012b211e70	1	select	s	-	-	und er selbst	-	Betontes Pronomen vor der Frage nach seiner Ansicht.
+46a:4.2	הָא	c6f649fa57c7469b	2	select	h	-	-	-	-	כי הא verweist auf Jochanans folgende Lehre.
+46a:6.8	נְכָסָיו	12a2db713cfc8990	1	select	g	-	-	seinen Gütern	-	בכל bezieht sich auf sämtliche Güter des Gastgebers.
+46a:8.3	אָמַר	37733d1be1d98fc2	1	keep	v	-	-	-	-	Nachman bestimmt die Grenze anhand des hebräischen נברך.
+46a:8.8	אָמַר	37733d1be1d98fc2	1	keep	v	-	-	-	-	Scheschet nennt parallel das hebräische Gebetswort הזן.
+46a:10.6	וְרַב	7ae189c5fad8f534	1	select	t	-	-	und Rav	-	Scheschets Titel im aramäischen Parallelismus מתרץ לטעמיה.
+46a:13.1	אָמַר	4fa760b0ddc8a850	2	keep	v	-	-	sagte	-	Kamaz und תדע vor aramäischem לאו דאורייתא.
+46b:2.5	יִצְחָק	85f42ed39674509a	1	keep	N	-	-	-	-	Aramäisches Patronym vor der gemischtsprachigen Beweisführung.
+46b:5.8	אָמַר	da960b9e79171d89	2	keep	v	-	-	-	-	אמרי der Rabbinen stützt die parallele partizipiale Lesung.
+46b:6.27	לְמַעְלָה	7df9edcad2c9a053	1	select	R	-	-	oberhalb	-	Relative Lage des zweiten Gastes gegenüber dem ersten.
+46b:9.4	יָדָיו	11264f968e37cf29	2	keep	o	-	-	seine Hände	-	Dual bezeichnet die beiden gewaschenen Hände des Ältesten.
+46b:12.31	לְמַעְלָה	7df9edcad2c9a053	1	select	R	-	-	oberhalb	-	Im Gegensatz zum Platz des Dritten למטה.
+46b:13.8	אָשֵׁי	1243962911f49e1a	1	keep	N	-	-	-	-	Aramäisches Patronym zwischen Stützungsformel und hebräischer Waschregel.
+47a:7.31	אָמַר	37733d1be1d98fc2	1	select	v	-	-	-	-	Chisda präzisiert die hebräische Regel über Antwortende.
+47a:14.4	הָא	c6f649fa57c7469b	1	select	x	-	-	doch	-	Eröffnet den Einwand gegen die Eignung des Demai.
+47a:14.14	וְהָוֵי	ae86b486b14a3f8f	1	select	p	-	-	-	-	Maskulines עני beschreibt den nun mittellosen Besitzer.
+47a:15.25	אָמַר	65cc4d0bbccaf065	2	keep	v	-	-	-	-	Hebräische Zehntregel nach aramäischer Zitateinleitung.
+47b:2.17	וְהָא	a068c37c6eae5628	2	select	h	-	-	und dies	-	Verweist auf die Aussage über das ausstehende Fünftel.
+47b:7.36	וְהָתַנְיָא	1ca6a89468a0d648	2	keep	q	-	-	aber es wurde doch gelehrt	-	Einwand aus einer Baraita mit rhetorischer Frage.
+47b:18.28	דַּעְתָּךְ	495ca40a973f3932	1	select	s	-	-	dein Gedanke	-	דעתך ist Subjekt der rhetorischen Formel סלקא דעתך.
+47b:19.15	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Hunas hebräische Neunerregel korrigiert den aramäischen Vorschlag.
+47b:20.15	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Amis hebräische Korrektur folgt dem aramäischen Schabbateinwand.
+47b:20.32	וְרַב	7ae189c5fad8f534	1	select	t	-	-	und Rav	-	Chisda nennt Scheschet neben aramäischem אנא.
+47b:20.39	וְרַב	7ae189c5fad8f534	1	select	t	-	-	und Rav	-	Scheschet nennt umgekehrt Chisda neben אנא.
+47b:21.28	גוּפָא	8d133355894a4226	1	select	A	-	-	-	-	Verstärkt הא beim Einwand gegen die Baraita.
+48a:3.32	רַבָּנַן	dbcbd49e6727f2e0	1	select	y	-	-	Gelehrte	-	Bezeichnet die beiden Kinder als künftige Gelehrte.
+48a:4.29	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	er antwortete	-	Hebräisch vokalisiertes אָמַר vor aramäischem לא שנא.
+48a:4.37	לִי	775e9f4df71efa3f	1	select	i	-	-	mir	-	Aramäisches מבעיא regiert den Dativ des Fragenden.
+48a:4.48	טַעְמָא	7dc2e11161b94dea	1	select	s	-	-	-	-	מאי erfragt den Grund der Mehrheitsregel.
+48a:4.51	דְּאִיכָּא	0a1dbe1e5ab0eae1	1	select	p	-	-	dass es gibt	-	רובא bezeichnet die Mehrheit im Begründungssatz.
+48a:5.40	לְשִׁמְעוֹן	2fc7e11d9f9b7de6	1	select	o	-	-	-	-	Aramäisches ל markiert Schimon als herbeigebrachte Person.
+48a:7.25	אָמַר	4fa760b0ddc8a850	2	keep	v	-	-	sagte	-	Jochanans hebräische Regel nach aramäischer Einleitung דהכי.
+48b:1.27	יְהוּדָה	76c7d1fc4268def6	1	select	N	-	-	-	-	בר und משמיה umgeben den Vatersnamen aramäisch.
+48b:2.12	מָן	a3e7eea1fd1bf80b	1	select	s	-	-	-	-	Das Manna ist Subjekt des Herabfallens ירד.
+48b:6.44	תַּלְמוּד	6fd63f1dc6437109	1	select	q	-	-	-	-	תלמוד לומר eröffnet den Beleg für den Vorsegen.
+48b:7.13	מֵימֶיךָ״	77e29c1083cf3961	1	select	o	-	-	-	-	Wasser steht parallel zu Brot in Exodus 23,25.
+48b:7.22	קוֹדֶם	3307302dc350a12d	1	select	D	-	-	-	-	קודם ש leitet den Satz über den Verzehr ein.
+48b:9.23	אָמַר	37733d1be1d98fc2	1	select	v	-	-	-	-	Jochanans hebräische Begründung beginnt mit לפי שאין.
+48b:11.13	תַּלְמוּד	6fd63f1dc6437109	1	select	q	-	-	-	-	תלמוד לומר eröffnet den Schriftbeleg zum Unglück.
+48b:11.15	אֲשֶׁר	2e42d223300b4ccc	1	select	l	-	-	-	-	Relativpartikel im Zitat zu Gottes Landgabe.
+48b:12.13	טוֹבָה	6c2d48714ac21009	2	keep	s	טוב	-	gut	-	Adjektiv aus הטובה wird auf die Tora bezogen.
+49a:4.3	לְרַבִּי	37ec651d866bfcd8	1	select	t	-	-	Rabbi	-	Aramäisches מסייע ליה nennt Ila als Begünstigten.
+49a:4.8	אָמַר	4fa760b0ddc8a850	2	keep	v	-	-	sagte	-	Kamaz und hebräisches משום רבינו nach דאמר.
+49a:5.3	אַבָּא	1d0206c282b131e8	1	keep	N	-	-	-	-	Bestandteil des Tannaitennamens im aramäischen Disput פליגי.
+49a:7.19	וְהָתַנְיָא	1ca6a89468a0d648	2	keep	q	-	-	aber es wurde doch gelehrt	-	Rabbis Lehrsatz widerspricht Chisda in rhetorischer Frage.
+49a:8.1	גּוּפָא	1db832de828a79c4	1	select	F	גופא	ANcmsc/Sp3fs	zur Sache selbst	-	Wiederaufnahme von Rabbis Verbot mit Suffix nach Siegal S. 289.
+49a:11.7	תַּרְתֵּי	6696e4955fcd930b	1	select	z	-	-	zwei	-	Zwei getrennte Anliegen im Gegensatz zu חדא.
+49a:12.5	בִּשְׁתַּיִם	c3c9693395e3fa41	1	select	b	-	-	mit zweien	-	Feminine Form bezeichnet die beiden Segensinhalte.
+49a:15.56	אָמַר	65cc4d0bbccaf065	2	keep	v	-	-	-	-	Ravs hebräischer Lehrsatz im aramäisch eingeleiteten Zitat.
+49a:16.31	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Hebräisches לומר eröffnet eine zweisprachige Erklärung.
+49a:18.18	אָמַר	da960b9e79171d89	2	select	v	-	-	er erwähnt	-	Allgemeine Benimmregel zur Erwähnung der Himmelsherrschaft.
+49a:18.23	אָמַר	da960b9e79171d89	2	keep	v	-	-	-	-	Pappas Gegenposition im Präsens vor הכי קאמר.
+49b:2.5	אָמַר	65cc4d0bbccaf065	2	keep	v	-	-	-	-	Kamaz und hebräische Segensregel nach aramäischem Einwand.
+49b:2.16	אָמַר	4fa760b0ddc8a850	1	keep	v	-	-	sagte	-	Aramäisches איתמר עלה vor der hebräischen Tradentenkette.
+49b:2.21	אָמַר	65cc4d0bbccaf065	2	select	v	-	-	-	-	Ravs hebräische Einschränkung beginnt mit לא שנו.
+49b:4.18	קַשְׁיָא	1afa635f047617de	1	select	y	-	-	schwierig	-	Amram bezeichnet die Unterscheidung als auch ihm schwierig.
+49b:4.27	שְׁמוּאֵל	012784f0b910c0c4	1	select	n	-	-	-	-	Aramäisches מיניה דמר nennt Schmuel als Gewährsmann.
+49b:5.21	אָמַר	65cc4d0bbccaf065	2	keep	v	-	-	-	-	Hebräische Rückkehrregel folgt der aramäischen Bestätigung אין.
+49b:5.30	אָמַר	65cc4d0bbccaf065	2	keep	v	-	-	-	-	Hebräische Segensregel nach dem Einwand והא.
+49b:9.7	אָמַר	da960b9e79171d89	2	keep	v	-	-	-	-	Abajes aramäische Gegenposition mit vorangestelltem Sprechernamen.
+50a:4.6	וְהָכְתִיב	30953a054537d232	1	keep	q	-	-	-	-	Rhetorischer Einwand mit einem Schriftvers über Segen.
+50a:5.14	נְהַרְבְּלָאֵי	d020839b3b3eab33	1	select	s	-	-	-	-	Die Einwohner überliefern die umgekehrte Fassung.
+50a:7.27	קוּדְשָׁא	06dd301861caa31c	1	select	s	-	-	-	-	Antwort auf die Frage nach dem Wundertäter.
+50a:9.6	יְהוֹשֻׁעַ	76cde2be55804629	1	select	N	-	-	-	-	בריה דרב markiert den aramäischen Vatersnamen.
+50a:9.16	דְּאִיכָּא	0a1dbe1e5ab0eae1	1	select	p	-	-	wo es gibt	-	Bei zehn Teilnehmern kommt Gottes Name vor.
+50a:10.7	גוּפָא	8d133355894a4226	1	select	A	-	-	-	-	Verstärkt הא beim Hinweis auf inneren Widerspruch.
+50a:10.15	אַלְמָא	c16bc841f67327e5	1	select	d	-	-	-	-	Folgert aus dem Wortlaut die Gleichstellung beider Fälle.
+50a:13.28	אָמַר	4fa760b0ddc8a850	2	keep	v	-	-	sagte	-	Hebräischer Rechtssatz folgt aramäischem הכי.
+50a:14.10	שְׁלֹשָׁה	fe25a2913427da7d	1	select	z	-	-	je drei	-	Erste Hälfte der distributiven Dreierangabe beim Tischgebet.
+50a:14.11	שְׁלֹשָׁה	fe25a2913427da7d	1	select	z	-	-	drei	-	Verdoppelung bezeichnet einzelne Dreiergruppen.
+50a:14.13	עֲשָׂרָה	dd6529aee6c336cb	1	select	z	-	-	je zehn	-	Gegenvorschlag zum Tischgebet in Zehnergruppen.
+50a:14.14	עֲשָׂרָה	dd6529aee6c336cb	1	select	z	-	-	-	-	Die Wiederholung macht die Zehnerangabe distributiv.
+50a:14.26	עָלְמָא	bbd0470534c9f50e	1	select	g	-	-	-	-	כולי עלמא bezeichnet die gesamte lärmende Gesellschaft.
+50a:15.5	שְׁלֹשָׁה	fe25a2913427da7d	1	select	z	-	-	-	-	הני verweist auf die drei gemeinsam Essenden.
+50a:16.39	הָא	c6f649fa57c7469b	1	select	x	-	-	doch	-	Betont die bereits übliche Praxis nach Jischmael.
+50a:21.10	אָמַר	4fa760b0ddc8a850	2	keep	v	-	-	sagte	-	Schmuels hebräischer Dreierfall folgt aramäischer Zitateinleitung.
+50a:24.1	אָמַר	b0c5cc98a77ed517	1	keep	v	-	-	-	-	Isoliertes אָמַר רָבָא lässt den Zeitbezug offen.
+50b:4.6	יֵשׁ	923076658aa2e71d	2	select	p	-	-	es gibt	-	Existenz eines gemeinsamen Dieners als Bedingung.
+50b:11.1	אֶלָּא	9a99b43e7b8a0234	1	select	k	-	-	vielmehr	-	Aramäische Auflösung des Widerspruchs mit לא קשיא.
+51a:3.1	אָמַר	b0c5cc98a77ed517	1	select	v	-	-	sagte	-	Ravina zieht mit הלכך einen Schluss.
+51a:4.4	מֵעִיקָּרָא	7700cd89b2bf77d4	1	select	D	-	-	-	-	Im ersten Fall fehlte anfänglich die Eignung.
+51a:4.9	מֵעִיקָּרָא	7700cd89b2bf77d4	1	select	D	-	-	-	-	Im zweiten Fall lag anfängliche Eignung vor.
+51a:6.4	מִכְּלָל	42f1106d0875f826	1	select	F	-	AR/Ncmsc	daraus folgt	-	Der Hinweis aufs Herz lässt auf Wein schließen.
+51a:9.1	וְהָתַנְיָא	1ca6a89468a0d648	2	keep	q	-	-	aber es wurde doch gelehrt	-	Die Baraita über Brot dient als Gegeneinwand.
+51a:13.35	מִפְּנֵי	52c2523e3ad82b81	1	select	l	-	-	weil	-	מפני ש begründet die Anweisung zur Becherrückgabe.
+51a:14.34	מִפְּנֵי	52c2523e3ad82b81	1	select	l	-	-	weil	-	מפני ש leitet die Begründung des Todesengels ein.
+51a:16.1	אָמַר	4fa760b0ddc8a850	2	keep	v	-	-	sagte	-	Kamaz vor der Kette mit aramäischem Variantenhinweis.
+51a:16.4	אָמַר	4fa760b0ddc8a850	2	keep	v	-	-	sagte	-	Abbahus Nennung geht in ואמרי לה über.
+51a:17.1	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Jochanan beschränkt die Aufzählung auf Hebräisch auf vier.
+51a:21.4	אָמַר	721c75e2b6b4dfd0	2	keep	v	-	-	sagte	-	Zwischen hebräischer Anweisung und aramäischer Belegfrage.
+51a:22.8	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Jochanan zitiert auf Hebräisch die Frage der Früheren.
+51b:2.5	אָמַר	721c75e2b6b4dfd0	2	keep	v	-	-	sagte	-	Hebräischer Becherregel folgt die aramäische Frage מאי קראה.
+51b:3.8	דַּעְתֵּיהּ	aa7c66c2068a56b6	1	select	o	-	-	seine Aufmerksamkeit	-	Er soll seine Aufmerksamkeit am Becher halten.
+51b:7.1	אַדְּהָכִי	6cc624fd8b75066d	1	select	D	-	-	-	-	Das hörbare ד gehört zur Zeitformel vor Jaltas Reaktion.
+51b:8.23	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Nachman beantwortet die aramäische Frage mit כוס שני.
+51b:8.34	כִּפְלַיִם	5375911e8cc83aff	1	select	z	-	-	eine gerade Anzahl von Bechern	-	Der Dual bezeichnet das Trinken in Paaren.
+51b:23.7	תַּרְתֵּי	6696e4955fcd930b	1	select	z	-	-	zwei	-	Zwei Gründe dort stehen einem Grund hier gegenüber.
+51b:23.12	תַּרְתֵּי	6696e4955fcd930b	1	select	z	-	-	zwei	-	Die Erwiderung zählt auch hier zwei Gründe.
+51b:25.6	וְאִיבָּעֵית	96ac83e08e3cc9a3	1	select	p	-	-	-	-	Zweites איבעית אימא führt die spätere Datierung an.
+52a:4.3	דַּעְתָּךְ	495ca40a973f3932	1	select	s	-	-	-	-	Negierte Formel verwirft den Gedanken mittels דקתני.
+52a:5.1	וּמִמַּאי	bcc1a83e0b1bcddc	1	select	f	-	-	-	-	מאי erfragt den Beleg für Schammais Zuschreibung.
+52a:6.3	דַּעְתָּךְ	3a4cb750805ce058	1	select	s	-	-	-	-	דעתא bezeichnet die anhand der Mischna widerlegte Annahme.
+52a:7.14	יוֹמָא	47e2ddb6d8ff4c61	2	select	g	-	-	des Schabbats	-	Tagesbeginn als Gegenstück zum Tagesausgang.
+52a:7.20	יוֹמָא	47e2ddb6d8ff4c61	2	select	g	-	-	des Schabbats	-	Der hinausgezögerte Ausgang betrifft den Schabbat.
+52b:4.14	וְאִיכָּא	292cfdfd577f8a80	1	select	p	-	-	und es besteht Anlass	-	איכא mit למיחש bezeichnet einen Anlass zur Sorge.
+52b:20.3	לְרַבִּי	37ec651d866bfcd8	1	select	t	-	-	-	-	Jochanans Titel in der aramäischen Stützungsformel מסייע ליה.
+52b:22.1	אָמַר	b0c5cc98a77ed517	1	select	v	-	-	sagte	-	Die Tradentenkette führt zu Hunas aramäischem בכוליה פרקין.
+52b:22.5	חֲנִינָא	ac2bf44bb21a9f7e	1	keep	N	-	-	-	-	Aramäisches Patronym in der Überlieferung der Kapitelregel.
+52b:24.12	בְּרֵישָׁא	0a16678be6c22c01	2	select	D	-	-	zuerst	-	Aramäisches ריש bezeichnet den Vorrang der Gewürze.
+52b:31.10	מִפְּנֵי	52c2523e3ad82b81	1	select	l	-	-	weil	-	מפני ש begründet die Annahme über das Gastmahl.
+52b:32.1	הָא	c6f649fa57c7469b	1	select	x	-	-	doch	-	Eröffnet den Einwand aus dem Wortlaut der Schlussklausel.
+52b:32.15	מִכְלָל	fc4634bcea358bf0	1	select	F	-	-	-	-	Aus dem Schlussteil wird auf den Anfang geschlossen.
+53a:4.14	הָא	c6f649fa57c7469b	1	select	x	-	-	doch	-	Markiert den Einwand zur fehlenden Schabbatruhe.
+53a:9.2	גוּפָא	8d133355894a4226	1	select	A	-	-	-	-	Verstärkt הא beim Widerspruch zwischen den Mehrheitsregeln.
+53a:10.2	הוּא	79323f680999b0ee	1	keep	H	-	-	es ist	-	בדין הוא ד bewertet die folgende Gleichverteilung.
+53a:13.1	אָמַר	b0c5cc98a77ed517	1	select	v	-	-	sagte	-	Jehuda überliefert Ravs zeitliche Einordnung mit הכא.
+53a:13.16	הוּא	79323f680999b0ee	1	keep	s	-	-	er	-	Das Pronomen nimmt den Erwachsenen wieder auf.
+53a:13.20	הוּא	79323f680999b0ee	1	keep	s	-	-	es	-	Das Pronomen bezieht sich auf das Kind.
+53a:24.5	טַעְמָא	731a8530badb2750	1	select	o	-	-	den Grund	-	Hillels Schule erläutert ausdrücklich ihren Grund.
+53a:25.14	מִפְּנֵי	52c2523e3ad82b81	1	select	r	-	-	wegen	-	Das Nomen ביטול benennt den Grund des Schweigens.
+53a:31.27	מִפְּנֵי	52c2523e3ad82b81	1	select	l	-	-	weil	-	מפני ש leitet Joses Begründung durch Räucherpraktiken ein.
+53a:33.1	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	Hebräischer Lehrsatz über den Reisenden nach אָמַר.
+53a:33.20	מִפְּנֵי	52c2523e3ad82b81	1	select	l	-	-	weil	-	מפני ש begründet den Verzicht auf den Duftsegen.
+53b:2.21	אָמַר	721c75e2b6b4dfd0	1	select	v	-	-	sagte	-	וכן verbindet die hebräischen Aussagen zur Entfernung.
+53b:6.14	אָמַר	721c75e2b6b4dfd0	1	keep	v	-	-	sagte	-	Hebräische Glutprobe beantwortet das aramäische היכי דמי.
+53b:10.4	כְּדֵי	15447e84d4acdb21	2	select	z	-	-	genug, um	-	עולא beantwortet וכמה mit dem nötigen Lichtmaß.
+53b:10.11	כְּדֵי	15447e84d4acdb21	2	select	z	-	-	genug, um	-	Chiskija bestimmt das Lichtmaß durch andere Münzen.
+53b:12.25	אָמַר	65cc4d0bbccaf065	1	keep	v	-	-	-	-	Ravs Tradierungsformel steht im aramäischen Ichbericht.
+53b:12.34	לִי	775e9f4df71efa3f	1	select	i	-	-	mir	-	Aramäisches מקלע bezeichnet ein zufälliges Zusammentreffen.
+53b:13.4	אָמַר	4fa760b0ddc8a850	2	keep	v	-	-	sagte	-	Hebräischer Lehrsatz mit aramäischer alternativer Zuschreibung.
+53b:13.7	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Dimi wird als alternativer Tradent des Streitfalls genannt. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+53b:13.11	אַבָּא	1d0206c282b131e8	1	keep	N	-	-	-	-	Abba gehört zum Patronym des zweiten Tradenten.
+53b:17.2	תְּרֵי	e70a4d8e3e1b49aa	1	select	z	-	-	-	-	Kurzform des maskulinen Zahlworts vor תלמידי.
+53b:22.25	אָמַר	65cc4d0bbccaf065	2	keep	v	-	-	-	-	Hebräische Frage zum Verdauungszeitraum nach aramäischem Einwand.
+53b:26.1	אָמַר	c6f41f8c88a8bd4e	1	select	v	-	-	-	-	Kamaz und hebräische Einschränkung בשלא אכל עמהן.
+53b:27.4	מִמַּאן	a74ef8eeb8147b4a	1	select	-	-	-	als derjenige	-	Vergleich mit demjenigen, der Amen antwortet.
+53b:27.7	וְהָתַנְיָא	1ca6a89468a0d648	2	keep	q	-	-	aber es wurde doch gelehrt	-	Einwand mit Partikel הא, auch rhetorische Frage möglich.
+53b:30.27	וְהָנֵי	876f93c0df1ccd23	1	select	-	-	-	-	-	הני nimmt das feminine מילי auf.
+53b:32.5	יִצְחָק	85f42ed39674509a	1	keep	n	-	-	-	-	Vatersname nach aramäischem בר, in beiden Sprachen gebräuchlich.
+53b:32.20	אָמַר	65cc4d0bbccaf065	1	keep	-	-	-	-	-	Aramäische Tradentenkette, hebräisches Perfekt ebenfalls möglich.
+54a:10.2	מְנָא	70599e431ad677fb	1	select	f	-	-	-	-	Herkunftsfrage der Formel מנא הני מילי.
+54a:10.5	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	-	-	Zwischen aramäischer Frage und דאמר, Formel sprachübergreifend.
+54b:3.29	אָרְצָה״	874d05eac5c663bc	1	select	-	-	-	-	-	Richtungsendung an femininem ארץ in Exodus 9,33.
+54b:4.38	קוּדְשָׁא	06dd301861caa31c	1	select	-	-	-	-	-	Lexikalisierter Gottestitel vor בריך הוא.
+54b:5.11	מָצֵי	b0d803a540d3f82f	2	select	H	-	-	er konnte	-	Aktives Modalpartizip mit folgendem Infinitiv למשלפה.
+54b:6.5	אַמּוֹת	62bfc578df9eba5b	2	select	-	-	-	Ellen	-	Selbständige Pluralform nach dem Zahlwort עשר.
+54b:8.10	מֶלַח״	fda63affb7d3b6d0	2	select	-	-	-	Salz	-	Maskulines מלח ergänzt נציב im Genesiszitat.
+54b:15.1	מִי	7c67213e02dda9ce	1	select	-	-	-	wer	-	Freier Relativsatz benennt den Genesenen.
+54b:16.1	מִי	7c67213e02dda9ce	1	select	-	-	-	-	-	Relativischer Bezug auf den Gefangenen.
+54b:17.3	אָמַר	b0c5cc98a77ed517	1	select	-	-	-	-	-	Perfektformel vor Rav Jehudas Segensspruch.
+54b:17.26	רַבָּנַן	dbcbd49e6727f2e0	1	select	y	-	-	-	-	Gelehrte als Prädikatsnomen zu zwei Teilnehmern.
+54b:18.5	וְאֵימָא	0c6fba5d3c48e253	1	keep	-	-	-	-	-	Aufforderung zum Gegenvorschlag, auch Selbstvorschlag möglich.
+54b:18.15	וְאֵימָא	0c6fba5d3c48e253	1	keep	-	-	-	-	-	Erneuter Vorschlag zu Zahl und Zusammensetzung.
+54b:18.22	קַשְׁיָא	1afa635f047617de	1	select	-	-	-	-	-	Aramäische Schlussformel zur ungelösten Schwierigkeit.
+54b:22.7	בָּהֶן	60ffefd8fac00ae1	2	select	-	-	-	bei ihnen	-	Rückbezug auf maskulines דברים mit rabbinischem הן.
+54b:23.10	אָמַר	b0ac8edea0a4907b	2	select	-	-	-	-	-	Überlieferungsformel mit Perfekt אָמַר vor Rabbi Jochanan.
+55a:1.19	שְׁלֹשָׁה	fe25a2913427da7d	1	select	-	-	-	-	-	Maskuline Zahlform vor dem pluralischen דברים.
+55a:2.6	בַּהּ	d1c7c76c516a8ae1	1	select	-	-	-	-	-	Erstes Glied der aramäischen Gegenüberstellung הא דמעיין.
+55a:2.10	בַּהּ	d1c7c76c516a8ae1	1	select	-	-	-	-	-	Verneinte Parallele im aramäischen zweiten Glied.
+55a:2.14	בְּרַחֲמֵי	9b3c024f7f758d61	2	select	-	-	-	mit Bitten um Erbarmen	-	Aramäischer Plural auf ־ֵי ohne folgendes Genitivattribut.
+55a:3.21	לִפְנֵי	ccdee27f709ecdab	1	select	r	-	-	-	-	Feste Präposition לפני vor dem Gottesnamen.
+55a:3.32	תַּרְוַיְיהוּ	9e978e83ed527682	1	select	z	-	-	-	-	Aramäische Pluralflexion mit Suffix für beide Lehrer.
+55a:4.7	עֲשָׂרָה	dd6529aee6c336cb	1	select	-	-	-	-	-	Maskuline Zehnzahl zählt die folgenden Dinge.
+55a:6.7	לְרַבִּי	37ec651d866bfcd8	1	keep	i	-	-	zu Rabbi	-	Aramäischer Erzählrahmen mit eingebettetem hebräischem Titel.
+55a:6.19	הֵימָנוּתָא	cd7d66dcd03548fb	1	select	j	-	-	-	-	Beteuerung vor der Zurückweisung beider Berufe.
+55a:6.21	תַּרְוַיְיהוּ	9e978e83ed527682	1	select	s	-	-	-	-	Beide Tätigkeiten sind Subjekt von אסירן.
+55a:7.11	מִי	7c67213e02dda9ce	1	select	-	-	-	-	-	Wer eine Torarolle erhält, eröffnet die Aufzählung.
+55a:8.35	מִפְּנֵי	52c2523e3ad82b81	1	select	l	-	-	deshalb, weil	-	מפני ש beantwortet die vorangegangene Warumfrage.
+55a:10.4	שְׁלֹשָׁה	fe25a2913427da7d	1	select	-	-	-	-	-	Maskulines שלושה steht vor דברים.
+55a:11.18	בְּשֵׁם	4cee4ca5d3ce90a3	1	select	b	-	-	mit Namen	-	בצלאל ist der Berufene in Exodus 35,30.
+55a:13.4	אָמַר	37733d1be1d98fc2	1	keep	-	-	-	-	-	Hebräischer Lehrsatz, zweisprachig gebrauchte Einleitungsformel.
+55a:15.1	אָמַר	721c75e2b6b4dfd0	2	keep	-	-	-	-	-	Aramäisches טוות begünstigt aramäische Rahmung der Sentenz.
+55a:16.21	עִנְיַן	1d329c263188cc28	1	select	c	-	-	-	-	Status constructus vor בר ותבן.
+55a:17.13	מְנָא	70599e431ad677fb	1	select	f	-	-	-	-	מנא לן fragt nach dem Schriftbeleg.
+55b:2.46	הָא	c6f649fa57c7469b	1	keep	h	-	-	das ergibt	-	Einleitung des Rechenergebnisses, auch demonstrativ lesbar.
+55b:5.1	וְהָכְתִיב	30953a054537d232	1	select	q	-	-	-	-	Einwand durch Verweis auf Psalm 91.
+55b:5.20	הִרְהוּרִים	49aae55873a84869	1	select	s	-	-	-	-	Zweites koordiniertes Subjekt zum pluralischen יבהילוך.
+55b:6.34	יָדַע	80cb55206c594c71	2	select	-	-	-	er wusste	-	Perfekt zwischen zwei Erzählformen von חזא.
+55b:7.5	אַמֵּי	c8ef5a860ec11684	2	keep	n	-	-	-	-	Vatersname nach בר, auch hebräisch gebräuchlich.
+55b:7.6	אָמַר	721c75e2b6b4dfd0	1	keep	-	-	-	-	-	Überlieferungskette vermittelt zwischen aramäischem Namen und hebräischer Lehre.
+55b:7.62	וְלֵימְרוּ	9ae2c7713e8de421	1	keep	v	-	-	-	-	Aufforderung an die drei, jussivische Funktion.
+55b:11.16	מִלְּתָא	29adff54351030a5	1	select	o	-	-	-	-	Indefiniter Redeinhalt nach לימא, lexikalisiertes מילתא.
+55b:14.21	וְהָכְתִיב	30953a054537d232	1	select	q	-	-	-	-	Einwand mit ausdrücklicher Berufung auf Numeri 12,6.
+55b:17.36	אִישׁ	03c1a98d01f2f541	1	select	w	-	-	jedem Einzelnen	-	Vorangestellter Personenbezug zum Suffix von כחלמו.
+55b:20.4	שְׁלֹשָׁה	fe25a2913427da7d	1	select	-	-	-	-	-	Maskuline Zahlform zählt drei Arten von Träumen.
+55b:21.23	וְאִיבָּעֵית	96ac83e08e3cc9a3	1	select	-	-	-	-	-	Formel mit ausdrücklicher Konditionalpartikel אי vor בעית.
+55b:21.24	אֵימָא	61a76d27f11b2718	1	select	-	-	-	-	-	Imperativ passend zur Anrede in ואיבעית.
+56a:1.4	לְרַבִּי	37ec651d866bfcd8	1	keep	i	-	-	zu Rabbi	-	Aramäisches אמר ליה führt hebräischen Gelehrtentitel ein.
+56a:1.10	טוּבָא	c14dadcf2f9a0063	1	select	d	-	-	-	-	טובא steigert die behauptete Weisheit der Angeredeten.
+56a:2.46	וְלָא	b7ef2e5b1107ab05	1	select	m	-	-	-	-	Verneint aramäisches אהני vor למיכל.
+56a:4.40	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	-	-	Aramäische Tradentenkette, hebräische Zitierformel ebenfalls denkbar.
+56a:4.44	אַבָּא	1d0206c282b131e8	1	keep	n	-	-	-	-	Patronym nach בר innerhalb aramäischer Überlieferung.
+56a:4.45	אָמַר	65cc4d0bbccaf065	1	keep	-	-	-	-	-	מאי דכתיב begünstigt Aramäisch in der Redeformel.
+56a:15.30	תַּרְתֵּי	6696e4955fcd930b	2	select	z	-	AAcfpc	zwei	-	Zwei Tauben als feminines Zählobjekt.
+56a:15.51	הָהוּא	db7e3e1d1eb250ca	1	select	h	-	-	an jenem	-	Vollform des Demonstrativs vor יומא.
+56a:15.72	תְּרֵי	47a8e939683bf2ed	1	select	z	-	-	-	-	Zwei Schläge sind elliptisch ohne Bezugsnomen gezählt.
+56a:16.43	לְבֵינְתָּא	716b3ed03e7fa638	1	select	o	-	-	einen Ziegel	-	Erster Ziegel bezeichnet das Objekt zu שקול.
+56a:16.44	לְבֵינְתָּא	716b3ed03e7fa638	1	select	d	-	-	nach dem anderen	-	Wiederholung bildet distributiven Ausdruck für einzelne Ziegel.
+56a:17.48	הַהוּא	6f6d176298538e83	1	select	h	-	-	-	-	Vollform des Demonstrativs in ההוא גברא.
+56b:2.5	אֲחוֹתוֹ	3cfee2a076152035	1	select	g	-	-	seiner Schwester	-	Genitiv nach בן, Possessivsuffix verweist auf Rabbi Jischmael.
+56b:4.5	לְרַבִּי	37ec651d866bfcd8	1	keep	i	-	-	zu Rabbi	-	Aramäische Redeeinleitung vor dem hebräischen Titel.
+56b:4.113	יוֹנֵי	6392ed9691b67fd8	1	select	o	-	-	-	-	Gehaltene Tauben als Objekt von נקיטנא.
+56b:4.117	תַּרְתֵּי	6696e4955fcd930b	2	select	z	-	AAcfpc	zwei	-	Feminine Zweizahl steht vor נשי.
+56b:5.19	אַדְּהָכִי	6cc624fd8b75066d	1	select	D	-	-	-	-	Sichtbares דּ nach assimiliertem עד in der Zeitformel.
+56b:6.30	דֵּיקָא	6f6a28f735bbd6ea	2	select	w	-	-	-	-	Griechisches Zahlwort wird durch עשרה erläutert.
+56b:7.35	אָמַר	619ebdfc10e783ec	2	select	-	-	-	-	-	אָמַר leitet Ravas abweichende Auslegung ein.
+56b:8.32	אָמַר	721c75e2b6b4dfd0	1	keep	-	-	-	-	-	Hebräisches שנינו nach zweisprachiger Überlieferungsformel.
+56b:8.41	כַּאֲשֶׁר	09f68a578029c3a6	1	select	l	-	-	wie	-	Einfache Vergleichsverbindung כ und אשר im Michazitat.
+56b:9.16	קוֹדֶם	a07d1586781c9cba	1	select	l	-	-	-	-	קודם ש leitet beim Flussvers einen Temporalsatz ein.
+56b:9.34	קוֹדֶם	a07d1586781c9cba	1	select	l	-	-	-	-	Vor dem zweiten Vogelvers steht der Nebensatzanschluss ש.
+56b:9.52	קוֹדֶם	a07d1586781c9cba	1	select	l	-	-	-	-	Zeitverhältnis zweier Sprüche über den Topf.
+56b:10.8	קוֹדֶם	93ea27992924334a	1	select	l	-	-	-	-	Temporales קודם ש zwischen den Traubenversen.
+56b:10.20	מַה	d2037aafca679793	2	select	j	-	-	wie	-	Ausruf über die Füße des Freudenboten.
+56b:10.26	קוֹדֶם	93ea27992924334a	1	select	l	-	-	-	-	Temporalsatz vor dem ungünstigen zweiten Bergvers.
+56b:11.12	קוֹדֶם	93ea27992924334a	1	select	l	-	-	-	-	Zeitlicher Anschluss vor dem zweiten Schofarvers.
+56b:12.13	קוֹדֶם	93ea27992924334a	1	select	l	-	-	-	-	קודם ש ordnet die beiden Hundeverse zeitlich.
+56b:12.30	קוֹדֶם	93ea27992924334a	1	select	l	-	-	-	-	Vorzeitig zu sprechen ist der erste Löwenvers.
+56b:13.9	קוֹדֶם	a07d1586781c9cba	1	select	l	-	-	-	-	שיקדמנו ergänzt קודם nach dem Rasurvers.
+56b:13.27	קוֹדֶם	93ea27992924334a	1	select	l	-	-	-	-	Temporalsatz verbindet die beiden Brunnenverse.
+56b:13.43	קוֹדֶם	a07d1586781c9cba	1	select	l	-	-	-	-	Vor dem Gegenvers zum Rohr folgt שיקדמנו.
+56b:15.10	קוֹדֶם	a07d1586781c9cba	1	select	l	-	-	-	-	Temporales קודם ש vor dem stoßenden Ochsen.
+56b:18.10	לָךְ	947306e015b16377	2	select	i	-	-	zu dir	-	Angeredet ist die Tochter Zion in Sacharja 9,9.
+56b:19.42	יִצְחָק	85f42ed39674509a	1	keep	n	-	-	-	-	Hebräischer Name im aramäischen Patronym בר יצחק.
+56b:21.1	וְהָתַנְיָא	1ca6a89468a0d648	2	keep	q	-	-	aber es wurde doch gelehrt	-	Gegenbeleg zum Elefanten, auch rhetorisch fragend lesbar.
+57a:2.14	שְׁמַע	979799ae4de71961	1	keep	n	-	-	-	-	Gebetsbezeichnung zitiert zugleich den Anfangsimperativ.
+57a:9.10	עִזִּים	5073e06f18bd9cdc	1	select	o	-	-	-	-	Elliptisches Objekt zu wiederaufgenommenem הרואה.
+57a:9.48	לִפְנֵי	1207db0afedc79ba	2	select	r	-	-	vor	-	לפני regiert unmittelbar das folgende קונו.
+57a:10.15	אָמַר	721c75e2b6b4dfd0	1	keep	-	-	-	-	-	Zweisprachiger Erfahrungsbericht nach geläufiger Redeeinleitung.
+57a:17.7	יְהוֹשֻׁעַ	76cde2be55804629	1	keep	n	-	-	-	-	Hebräischer Vatersname in der Aramäischkonstruktion בריה דרב.
+57a:17.21	יְהוֹשֻׁעַ	76cde2be55804629	1	keep	n	-	-	-	-	Wiederholung des Vatersnamens vor דעייל ליער.
+57a:17.45	יְהוֹשֻׁעַ	76cde2be55804629	1	keep	n	-	-	-	-	Derselbe Vatersname in der zweiten Traumversion.
+57a:18.7	יִצְחָק	85f42ed39674509a	1	keep	n	-	-	-	-	Patronym mit בר vor hebräischer Lehrtradition.
+57b:2.1	שְׁלֹשָׁה	fe25a2913427da7d	1	select	-	-	-	-	-	Maskuline Dreizahl stimmt mit נביאים überein.
+57b:3.1	שְׁלֹשָׁה	fe25a2913427da7d	1	select	-	-	-	-	-	Maskuline Dreizahl vor כתובים גדולים.
+57b:9.3	מֵעֵין	ac7ff4d00dcce98e	1	keep	w	-	-	von der Art	-	Stichwort des Merkspruchs zitiert מעין, Genus unmarkiert.
+57b:10.20	הֵן	59945130a8240703	1	select	-	-	-	-	-	הן nimmt שלשה mit gemischtgeschlechtlicher Liste auf.
+57b:10.24	שְׁלֹשָׁה	fe25a2913427da7d	1	select	-	-	-	-	-	Maskuline Dreizahl bezeichnet Dinge der kommenden Welt.
+57b:10.28	אֵלּוּ	fb66904313644979	1	select	h	-	-	-	-	Rabbinisches אלו kündigt Schabbat, Sonne und תשמיש an.
+57b:10.29	הֵן	59945130a8240703	1	select	s	-	-	-	-	Rückbezug auf שלשה vor der gemischten Aufzählung.
+57b:11.3	אִילֵּימָא	8d743c15a3a254be	1	select	-	-	-	-	-	אי eröffnet die hypothetische Deutung als Beischlaf.
+57b:12.11	שְׁלֹשָׁה	fe25a2913427da7d	1	select	-	-	-	-	-	Maskuline Dreizahl mit pluralischem מרחיבין.
+57b:12.16	אֵלּוּ	1bbdeffdaed9e381	1	select	h	אלו	-	-	-	Genusübergreifende Liste beginnt mit דירה und אשה.
+57b:12.17	הֵן	59945130a8240703	1	select	-	-	-	-	-	הן verweist auf maskulines שלשה vor der Liste.
+57b:13.8	אֵלּוּ	daf482cc9e1ad444	1	select	-	-	-	-	-	Demonstrativ vor fünf unterschiedlich genusmarkierten Beispielen.
+57b:14.6	אֵלּוּ	daf482cc9e1ad444	1	select	-	-	-	-	-	Unmarkiertes אלו vor der Reihe der Genesungszeichen.
+57b:15.9	אֵלּוּ	1bbdeffdaed9e381	1	select	-	אלו	-	-	-	Liste nennt maskuline und feminine Heilmittel.
+57b:15.22	דָּגִים	870b8736ea932d99	1	select	s	-	-	-	-	Kleine Fische ergänzen das Subjekt von מרפאין.
+57b:16.9	אֵלּוּ	daf482cc9e1ad444	1	select	-	-	-	-	-	Rabbinisches Demonstrativ eröffnet die zehn Rückfallursachen.
+57b:17.32	אֵלּוּ	1bbdeffdaed9e381	2	select	h	אלו	-	diese	-	Antoninus und Rabbi sind beide männlich.
+57b:20.58	אַף	4e5a1da7fad83f61	2	select	d	-	HD	auch	-	Hebräische Hervorhebung von בחוץ לארץ in der Baraita.
+57b:21.53	מָקוֹם	7b62ca653b2f7268	1	select	o	-	-	-	-	Gesehener Ort ist direktes Objekt von ראה.
+57b:22.16	לְמֶעְבַּד	d3807fa315510a1d	1	select	-	-	-	-	-	ל markiert den Zweck des Laufens.
+58a:6.10	אֲשֶׁר	2e42d223300b4ccc	1	select	l	-	-	das	-	Relativanschluss zu פעלו im Hiobzitat.
+58a:7.7	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	-	-	Aramäische Alternativformeln folgen auf den ersten Tradenten.
+58a:7.9	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Alternative Zuschreibung an Rav Sevid. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+58a:7.12	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Zweite Alternativzuschreibung an Rav Oschaja. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+58a:10.20	מִינָא	f4929a7e4d1a79f5	1	select	s	-	-	-	-	Der Häretiker trifft Rav Scheschet, aramäische Vollform.
+58a:10.43	מִינָא	f4929a7e4d1a79f5	1	select	s	-	-	-	-	Derselbe Häretiker spricht bei der ersten Abteilung.
+58a:10.61	מִינָא	f4929a7e4d1a79f5	1	select	s	-	-	-	-	Wieder derselbe Sprecher bei der zweiten Abteilung.
+58a:11.4	מִינָא	f4929a7e4d1a79f5	1	select	s	-	-	-	-	Der Häretiker fragt nach der Begründung.
+58a:11.5	מְנָא	ad7720af0a7dbec9	2	select	f	-	-	woher	-	מנא לך הא fragt nach der Wissensquelle.
+58a:11.31	לִפְנֵי	9922cd181d39c5f7	1	select	r	-	-	-	-	לפני verbindet den Sturm mit dem Gottesnamen.
+58a:12.24	מִינָא	f4929a7e4d1a79f5	1	select	g	-	-	-	-	Genitivischer Nachtrag zum Suffix von עליה.
+58a:12.30	וְאִיכָּא	292cfdfd577f8a80	1	select	-	-	-	-	-	ואיכא דאמרי eröffnet die zweite Version.
+58a:13.5	גַּבְרָא	12cca8c8a4dbfbea	1	select	o	-	-	den Mann	-	Vorweggenommenes Objektssuffix in נגדיה bezeichnet den Mann.
+58a:14.12	וְהַגְּבוּרָה	edfac61c832376a7	1	select	s	-	-	-	-	Zweites Subjekt neben הגדלה im Lobvers.
+58a:15.6	הַהוּא	6f6d176298538e83	1	select	-	-	-	-	-	Demonstrativvollform greift den bekannten Mann auf.
+58a:16.13	זוֹ	b354fe1bdc27d5ba	1	select	h	-	-	das ist	-	Feminines זו verweist auf הגדלה.
+58a:16.23	חֵקֶר״	5d0a93f83dba8f6f	1	select	s	-	-	-	-	אין negiert die Möglichkeit der Erforschung.
+58a:16.57	נִצְחָם	22716eef82e0a0e7	1	select	s	-	-	-	-	Das Blut spritzt im Jesajazitat auf die Kleider.
+58a:16.68	כֵּן	c7f4abbeb6ffc9f1	1	select	F	-	-	deshalb	-	על כן begründet das folgende יאמר.
+58a:16.113	הִנְנִי	250aa99d406169bc	1	select	h	-	-	-	-	הנה mit Sprecherpronomen eröffnet die Anrede Gogs.
+58a:16.127	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	-	-	Aramäischer Ausspruch nach sprachübergreifender Tradentenkette.
+58a:16.134	שְׁמַיָּא	4aeeda736f04b588	1	select	B	-	-	-	-	Aramäische Himmelsbezeichnung nach מן vor מנו.
+58a:17.14	זוֹ	ba4322023e09fc39	1	select	h	-	-	das ist	-	Femininer Rückbezug auf הגבורה in der Auslegung.
+58a:17.25	זוֹ	ba4322023e09fc39	1	select	h	-	-	das ist	-	זו dient formelhaft zur Gleichsetzung mit dem Tempel.
+58b:2.45	אַף	f668c050d1268049	1	select	d	-	-	-	-	Steigerung von der Hälfte zum ganzen Körper.
+58b:2.47	גּוּפוֹ	b8f82ec6306c9f83	1	select	o	-	-	seinen Körper	-	Ergänztes Objekt zum vorhergehenden שׁוֹבֶרֶת.
+58b:3.25	דִּילְמָא	f56e25da144125a9	1	select	d	-	-	-	-	דסבר führt die Möglichkeit eines bedürftigen Besuchers ein.
+58b:6.1	אָמַר	d0a2ee380e4e8810	1	select	v	-	-	-	-	Perfekt אָמַר vor hebräischem Lehrsatz.
+58b:7.26	אֲשֶׁר	2e42d223300b4ccc	1	select	l	-	-	-	-	אשר eröffnet den Relativsatz der Segensformel.
+58b:12.1	שְׁמוּאֵל	012784f0b910c0c4	1	keep	n	-	-	-	-	Name vor aramäischem רמי, hebräisch identisch.
+58b:13.10	מַאן	6b1e8db3982933b4	1	select	w	-	-	-	-	כל מאן ד bildet freien Relativausdruck.
+58b:14.6	כֹּכְבֵי	8a39481a83b85c75	1	select	y	-	ANcmpd	Sterne	-	Sterne bilden die Erklärung des Sternbildnamens ohne Genitiv.
+59a:1.21	כּוֹכָבִים	5d87088f97677943	1	select	o	-	-	-	-	Zwei Sterne werden als Objekt von נטל entnommen.
+59a:1.30	כּוֹכָבִים	5d87088f97677943	1	select	o	-	-	-	-	Zweites נטל hat Sterne aus עיש als Objekt.
+59a:4.24	יָדַע	80cb55206c594c71	1	keep	p	-	-	er weiß	-	Die Frage gilt dem gegenwärtigen Wissen des Totenbeschwörers.
+59a:4.61	וְהַיְינוּ	546d8752324e835b	1	keep	h	-	-	-	-	Identifikationsformel benennt das zuvor erklärte Erdbeben.
+59a:6.1	וְרַב	7ae189c5fad8f534	1	select	t	-	-	und Rav	-	דידיה kennzeichnet den aramäischen Rahmen um Rav Ketina.
+59a:6.4	אָמַר	65cc4d0bbccaf065	1	keep	-	-	-	-	-	Zwischen aramäischem דידיה und hebräischem סופק כפיו.
+59a:6.41	יַעֲקֹב	528bee03ec546871	1	keep	n	-	-	-	-	Hebräischer Name im Patronym nach בר.
+59a:6.42	אָמַר	37733d1be1d98fc2	1	keep	-	-	-	-	-	Hebräische Deutung nach dem aramäischen Patronym.
+59a:7.34	יַעֲקֹב	2088783107a9fa75	1	keep	n	-	-	-	-	Aramäische Blitzdeutung mit hebräischem Vatersnamen.
+59a:9.14	וְאָמַר	7f8c4820b6c3e2d2	1	select	-	-	-	und er sagte	-	Aramäische Aufzählung setzt Ravas Erklärung von ברקא fort.
+59a:11.27	בָּבֵי	0c5b98679c9d1810	1	select	o	-	ANcmpd	die Türen	-	Gemeint sind die morgens geöffneten Türen, Objekt von מפתח.
+59a:11.28	מִיטְרָא	4f30994980b277ce	1	select	s	-	-	-	-	Der Regen fällt beim morgendlichen Öffnen der Türen.
+59a:12.50	בְּמַעְרְבָא	cb5c22388424c5c6	1	select	R	-	-	-	-	מערבא ist die aramäische Ortsbezeichnung für Israel.
+59a:12.51	מִשּׁוּם	c04535cd5a4927da	1	select	l	-	-	weil	-	משום ד begründet den Tadel des Niederfallens.
+59a:13.43	לֵיכָּא	d4b4c08ea3c1e57d	1	keep	m	-	-	-	-	Negiertes Gegenstück zu איכא, auch zerlegbar.
+59a:14.1	אָמַר	d0a2ee380e4e8810	1	select	v	-	-	-	-	Perfekt der hebräischen Überlieferungsformel vor הרואה.
+59b:3.19	מִבֵּי	7cb257c57a92376d	2	select	R	-	-	von Bei	-	בי שבור bezeichnet den Ausgangspunkt am Fluss.
+59b:5.7	מִשּׁוּם	c04535cd5a4927da	1	select	l	-	-	weil	-	משום ד erklärt die Klugheit der Bewohner.
+59b:5.13	מִשּׁוּם	c04535cd5a4927da	1	select	l	-	-	weil	-	Kausaler Anschluss zur Erklärung der Hautfarbe.
+59b:5.19	מִשּׁוּם	c04535cd5a4927da	1	select	l	-	-	weil	-	Dunkle Wohnräume begründen die Augenbewegungen.
+59b:7.11	טִפָּה	71f3702705b15e25	1	select	B	-	-	Tropfen	-	כל טפה hängt von על ab.
+59b:7.12	וְטִפָּה	8b4b750ba7bb0a58	1	select	B	-	-	und jeden einzelnen Tropfen	-	Wiederholung unter על כל betont jeden einzelnen Tropfen.
+59b:10.2	מִשְׁמָע	17c181b977156635	2	select	I	-	-	-	-	Aramäischer wurzelgleicher Infinitiv verstärkt דשמע.
+59b:11.3	וְאִידֵּי	8567eb0db380bf04	2	select	h	-	-	und der andere Fall	-	Siegal S. 80–81 führt אידי als maskulines Demonstrativum. Die feste Verbindung אידי ואידי meint beide Fälle.
+59b:15.20	דְּאִיכָּא	0a1dbe1e5ab0eae1	1	select	p	-	-	wenn es gibt	-	Existenzpartikel führt die miterbenden Brüder ein.
+59b:16.36	דְּאִיכָּא	0a1dbe1e5ab0eae1	1	select	p	-	-	wenn es gibt	-	Existenzpartikel führt die Mittrinkenden ein.
+59b:16.37	בְּנֵי	203995cfd1847505	1	select	c	-	-	Mitglieder der	-	Status constructus vor חבורה in hebräischer Wortverbindung.
+60a:1.1	מִכְּלָל	529d832f3b8c4ce9	1	select	F	-	-	-	-	מכלל דכי eröffnet eine Schlussfolgerung zum Wiederkauf.
+60a:2.29	מִכְּלָל	5260fd395b57fa90	1	select	F	מן/כלל	-	-	-	Parallele Schlussfolgerung zum Kauf bei vorhandenem Besitz.
+60a:12.37	עֲשָׂרָה	dd6529aee6c336cb	1	select	z	-	-	-	-	Die Zehnzahl summiert sechs und vier Söhne.
+60a:12.40	זָכָר	0813dfbb78fc9dab	1	keep	y	-	-	-	-	Nominale oder adjektivische Geschlechtsangabe zu זה.
+60a:13.24	זָכָר	0813dfbb78fc9dab	1	keep	y	-	-	-	-	Nach שיהא sind Substantiv und Adjektiv möglich.
+60a:17.1	הַהוּא	6f6d176298538e83	1	select	h	-	-	-	-	Demonstrativvollform führt den Schüler ein.
+60a:17.10	יוֹסֵי	a85c5637f6320b89	1	keep	n	-	-	-	-	Vatersname mit hebräischem ברבי im aramäischen Bericht.
+60a:17.33	הַהוּא	6f6d176298538e83	1	select	h	-	-	jener Vers	-	Selbständiger Rückverweis auf den gerade zitierten Vers.
+60a:18.15	הַהוּא	6f6d176298538e83	1	select	h	-	-	-	-	Demonstrativ vor גברא als indirekte Anrede.
+60a:18.34	הָהוּא	db7e3e1d1eb250ca	1	select	h	-	-	jener Vers	-	Rückverweis auf den Einwand aus den Sprüchen.
+60a:21.1	אָמַר	d0a2ee380e4e8810	1	select	v	-	-	-	-	Hebräisches לא שנו folgt auf die Perfektformel.
+60a:24.12	רֵישׁ	892b4d4af7a829dd	1	select	N	-	-	-	-	Erster Teil des Gelehrtennamens Resch Lakisch.
+60a:26.5	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	-	-	Antwort auf aramäisch gerahmte Frage vor hebräischem Gebet.
+60a:27.19	גַּבְרֵי	111d4fe35e9bd3bb	1	select	o	-	ANcmpd	Männer	-	Die Geretteten sind das Objekt von שזיב.
+60a:28.20	אֵל	7fef4f8e239a4bec	1	select	y	-	-	-	-	רופא נאמן beschreibt Gott im Prädikat zu אתה.
+60a:30.5	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	-	-	Zwischen aramäischem כי קאי und hebräischem Segen.
+60b:1.28	דִּלְמָא	aefc72e65af72d4d	2	keep	l	-	-	damit sie nicht etwa	-	Befürchtete Folge des Spruchs, auch modales Vielleicht.
+60b:1.65	חֲלָלִים	976cd0f2f1d253b4	1	select	o	-	-	-	-	Weitere Schöpfungsobjekte zu וברא neben den Öffnungen.
+60b:1.66	חֲלָלִים	976cd0f2f1d253b4	1	select	o	-	-	allerlei Hohlräume	-	Wiederholtes Objekt verdeutlicht die Vielzahl der Hohlräume.
+60b:1.83	לַעֲמוֹד	d0c3cc00126c413f	1	select	I	-	-	zu bestehen	-	ל markiert den Infinitiv nach אי אפשר.
+60b:2.11	אַבָּא	1d0206c282b131e8	1	select	n	-	-	-	-	Abba bezeichnet Rav in Schmuels aramäischer Erwiderung.
+60b:2.13	עָלְמָא	bbd0470534c9f50e	1	select	g	-	-	Welt	-	Ergänzt כולי in der Objektgruppe לכולי עלמא.
+60b:2.34	לַעֲשׂוֹת״	a90aee5cf283e3bf	1	select	I	-	-	zu tun	-	Durch ל angeschlossener Infinitiv nach מפליא.
+60b:7.14	אִילֵּימָא	d671f411ffdb6766	1	select	p	-	-	-	-	Hypothetischer Deutungsvorschlag mit anschließender כשם־כך-Konstruktion.
+60b:7.18	הַטּוֹבָה	1baac8190f9ff71e	1	select	-	-	-	-	-	Substantiv טובה steht parallel zu הרעה.
+60b:7.41	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	-	-	Ravas Erläuterung kombiniert לא נצרכה mit לקבולינהו.
+60b:9.16	זוֹ	b354fe1bdc27d5ba	1	select	h	-	-	das ist	-	Femininer Verweis auf die folgende מדה טובה.
+60b:11.1	וְרַבָּנַן	f07a94bfcc8b9e13	1	select	s	-	-	-	-	רבנן mit aramäischem Pluralverb אמרי.
+61a:2.38	כֵּן	c7f4abbeb6ffc9f1	1	select	F	-	-	deshalb	-	על כן begründet die Aufforderung zu wenigen Worten.
+61a:4.6	יִצְחָק	85f42ed39674509a	1	keep	n	-	-	-	-	Vatersname in aramäischer Frage mit מתקיף.
+61a:7.7	אָמַר	da960b9e79171d89	1	select	-	-	-	-	-	Zweites Perfekt im Wechsel חד אמר וחד אמר.
+61a:8.15	אָחוֹר	ffb1eff0726c25b1	1	select	d	-	-	von hinten	-	Räumliche Angabe parallel zu וקדם im Psalmzitat.
+61a:11.11	פְּנֵי	0ce96cf10723a4bb	1	select	c	-	-	die Oberfläche	-	Status constructus vor האדמה im Flutbericht.
+61a:11.16	בְּרֵישָׁא	0a16678be6c22c01	2	select	D	-	-	zuerst	-	Aramäisches רישא steht im Gegensatz zu והדר.
+61a:15.18	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	-	-	Aramäische Frage und alternative Überlieferung rahmen Jermejas Antwort.
+61a:15.21	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Erste alternative Zuschreibung an Rav Sevid. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+61a:15.24	וְאִיתֵּימָא	5db4c85a14652a58	1	select	F	-	-	oder nach anderer Überlieferung	-	Zweite alternative Zuschreibung an Rav Nachman. Sokoloff S. 142 belegt ואיתימא bei der alternativen Zuschreibung als Itpeʿel von אמר.
+61a:18.4	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	-	-	ואמרי לה folgt der zweisprachigen Einleitungsformel.
+61a:19.21	אֶרֶץ	f8bb3dc9530805bd	1	select	g	-	-	Anstand	-	Genitiv in der festen Wendung דרך ארץ.
+61a:20.7	בְּרֵישָׁא	0a16678be6c22c01	2	select	R	-	-	vorne	-	Gefragt ist die Position beim Gehen.
+61a:20.12	יִצְחָק	85f42ed39674509a	1	keep	n	-	-	-	-	Hebräischer Vatersname vor der aramäischen Antwort מסתברא.
+61a:20.14	דְּגַבְרָא	83cc6b48edb7e781	1	select	s	-	-	dass der Mann	-	ד leitet den Subjektsatz nach מסתברא ein.
+61a:20.16	בְּרֵישָׁא	0a16678be6c22c01	2	select	R	-	-	vorne	-	Antwort zur Position des vorangehenden Mannes.
+61a:20.25	אִשְׁתּוֹ	59659d498c7ec6bc	1	select	s	-	-	-	-	Das feminine נזדמנה bezieht sich auf die Ehefrau.
+61a:21.13	בְּיָדוֹ	261c375975a9b50f	1	keep	-	-	-	in seinem Besitz	-	Besitzformel יש בידו ohne erkennbare Genusmarkierung.
+61a:23.26	אֶלָּא	9a99b43e7b8a0234	1	keep	k	-	-	-	-	Aramäische Diskussion berichtigt die hebräische Versauslegung.
+61a:24.17	קְרָא	4acfe45e2f647f2c	1	select	p	-	-	-	-	Schreibform קרא bezeichnet das unterlassene Lesen.
+61b:2.20	פֶּשַׁע	d2888a10943bfa3b	1	select	s	-	-	-	-	Das personifizierte Vergehen spricht im Psalm zum Frevler.
+61b:4.20	הוּא	0b0909943888fea3	1	keep	s	-	-	-	-	Hebräische Bedingung im aramäisch eingeleiteten Ausspruch.
+61b:4.33	חֲנִינָא	ac2bf44bb21a9f7e	1	keep	n	-	-	-	-	Aramäische Einleitung vor hebräischem Namen mit בן דוסא.
+61b:4.42	חֲנִינָא	a9a906e7a221324c	1	keep	n	-	-	-	-	Im hebräischen Parallelglied wird Chanina erneut genannt.
+61b:6.32	מַלְכוּת	5ae8cee83d6db057	1	select	B	-	HNcfsa	der Staatsgewalt	-	Selbständiges Bezugswort nach מפני am Satzende.
+61b:7.23	מִפְּנֵי	aa64d91bd38e20e0	1	select	r	-	-	-	-	Feste Frageverbindung מפני מה vor אתם.
+61b:7.43	כְּשֵׁם	745525f48222e2a3	1	select	l	-	-	-	-	כשם ש vergleicht das Zusammenleben der Vorfahren.
+61b:7.62	וּמָה	e3ba51e98408458c	2	select	x	-	-	wenn schon	-	Einleitung des Schlusses vom geringeren zum größeren Risiko.
+61b:7.73	אַף	f668c050d1268049	1	select	d	-	-	auch	-	אף überträgt das Gleichnis auf die Lernenden.
+61b:10.13	יָדְךָ	ee85b74e71370ca7	1	select	b	-	-	durch deine Hand	-	Im Psalm dient Gottes Hand als Mittel der Rettung.
+61b:16.5	לִבְנֵי	e9fec7255c022786	1	select	s	לבינתא	ANcfpd	Ziegelsteine	-	Sokoloff S. 617 zitiert Berakhot 61b zu לבינתא. Die Ziegel liegen in Ost-West-Richtung. Das feminine Pluralpartizip שדיין stimmt damit überein.
+62a:1.44	פָּנֶיךָ	6cc17a6ade45d8cf	2	select	o	-	-	dein Gesicht	-	פנים als Objekt der festen Wendung העזת פניך.
+62a:4.16	אֵשׁ	fe3a53c40923dbd8	2	keep	c	-	-	Feuer	-	אש דת wird als Wortverbindung gelesen, Gliederung umstritten.
+62a:4.24	מִפְּנֵי	3e05e7d2a95c19d7	1	select	l	-	-	weil	-	מפני ש begründet die Schonung der rechten Hand.
+62a:4.33	מִפְּנֵי	3e05e7d2a95c19d7	1	select	l	-	-	weil	-	מפני ש führt das Binden der Tefillin an.
+62a:4.42	מִפְּנֵי	3e05e7d2a95c19d7	1	select	l	-	-	weil	-	מפני ש nennt das Zeigen der Vortragszeichen.
+62a:7.1	הַהוּא	6f6d176298538e83	1	select	h	-	-	-	-	Demonstrativvollform vor der Ortsbeschreibung in Tiberias.
+62a:9.12	בָּתַר	9e0a53b66d5828f8	2	select	l	-	-	-	-	בתר ד eröffnet den temporalen Nebensatz zu מלך.
+62a:13.7	כְּדֵי	8f7749d8f4bb1a80	1	select	l	-	-	so weit, dass	-	Antwort auf כמה bestimmt das Ausmaß der Entfernung.
+62a:16.7	מִשּׁוּם	c04535cd5a4927da	1	select	l	-	-	weil	-	משום ד begründet Rav Nachmans Interesse mit der Baraita.
+62a:16.9	כְּשֵׁם	745525f48222e2a3	1	select	l	-	-	-	-	כשם ש leitet Vergleich mit folgendem כך ein.
+62a:18.5	אָמַר	65cc4d0bbccaf065	1	keep	-	-	-	-	-	Aramäischer Einwand führt zur hebräischen Lehre über Gewohnheiten.
+62a:18.42	מַאן	4d9b8ffc7047304f	1	select	f	-	-	-	-	חזי eröffnet die indirekte Frage nach Anwesenden.
+62a:18.43	דְּאִיכָּא	0a1dbe1e5ab0eae1	1	select	p	-	-	der sich dort befindet	-	Nach מאן benennt דאיכא die Anwesenheit vor Ort.
+62a:22.18	תַּחִים	d5eedd078b3acb44	1	unsure	F	-	AN	Formelwort unklarer Bedeutung	-	Glied der Beschwörungsformel nach לא. Sokoloff S. 485 belegt die folgende Wendung mit חרשי. Wortart und Bedeutung dieses Gliedes bleiben offen.
+62a:22.20	תַּחְתִּים	1db1ca3449c8206b	1	unsure	F	-	AN	Formelwort unklarer Bedeutung	-	Glied der Beschwörungsformel nach לא. Sokoloff S. 485 belegt die folgende Wendung mit חרשי. Wortart und Bedeutung dieses Gliedes bleiben offen.
+62b:1.19	אָמַר	721c75e2b6b4dfd0	1	keep	-	-	-	-	-	Schmuels Ausspruch mischt hebräische und aramäische Wendungen.
+62b:3.9	לְמִיפַּק	f5918cd448f53da4	1	select	-	-	-	-	-	ל mit נפק kennzeichnet den Gang aufs Feld.
+62b:3.20	דִּלְמָא	aefc72e65af72d4d	1	select	d	-	-	-	-	Möglichkeit anwesender Frauen begründet das Blickverbot.
+62b:4.27	מִילֵּי	1226068a4e657b89	1	select	o	-	ANcfpd	Gepflogenheiten	-	ד markiert den Bezug zu Seïr eigenständig.
+62b:4.54	אַלְמָא	c16bc841f67327e5	1	keep	d	-	-	-	-	Folgerung aus dem Zitat, auch konjunktional auffassbar.
+62b:6.18	קָרֵי	9d86818f05c40ee5	1	select	v	-	-	er trug vor	-	Rabbi Elasar zitiert den Vers zur Begebenheit.
+62b:11.54	לֵךְ	2ad1f73f9439453f	1	select	p	-	-	-	-	Imperativ von הלך vor dem Zählbefehl מנה.
+62b:12.4	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	-	-	Aramäische Tradentenbezeichnungen um die Antwort zur Frist.
+62b:17.12	אָמַר	c7c76bf769aeeb68	2	select	v	-	AVqp3ms	er sagte	-	חד אמר verlangt hier das parallele Perfekt.
+62b:17.17	אָמַר	65cc4d0bbccaf065	1	select	v	-	-	-	-	Zweites Perfekt der aramäischen Gegenüberstellung חד וחד.
+62b:18.10	אָמַר	721c75e2b6b4dfd0	2	keep	-	-	-	-	-	Aramäisches מאי führt zu Ravas hebräischer Kurzantwort.
+62b:18.17	אַדָּא	64f32aa6d757a764	1	keep	n	-	-	-	-	Patronym vor aramäischer Angabe der Überlieferungsquelle.
+63a:2.20	הוּא	8cc472432a51743b	1	select	x	-	-	gerade das	-	Aramäische Hervorhebung vor דאסיר trotz femininem קפנדריא.
+63a:5.4	כּוּלָּן	ef5700c67fc48767	1	select	z	-	-	-	-	Verstärkender Rückbezug auf alle Segenssprüche im Femininum.
+63a:9.5	לַעֲשׂוֹת	a90aee5cf283e3bf	1	select	I	-	-	zu handeln	-	ל mit Infinitiv ergänzt עת im Psalm.
+63a:9.9	מִשּׁוּם	8cb4685db298c64c	1	select	r	-	-	wegen	-	Das Psalmwort begründet die Aufforderung zum Handeln.
+63a:9.19	מִשּׁוּם	8cb4685db298c64c	1	select	r	-	-	wegen	-	In umgekehrter Lesung begründet עת לעשות den Gesetzesbruch.
+63a:10.19	יֵשׁ	93e6ed31a3336d26	1	select	p	-	HTa	es gibt	-	Existenzsatz nennt den Freigebigen im Sprüchevers.
+63a:10.33	לַעֲשׂוֹת	a90aee5cf283e3bf	1	select	I	-	-	zu handeln	-	עת regiert den Infinitiv mit ל.
+63a:14.14	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	-	-	Aramäische Berufsbezeichnung beantwortet die hebräische Frage.
+63a:15.12	אִישׁ	83a9210562d84b33	2	select	c	-	-	ein Mann mit	-	איש regiert רעים in Sprüche 18,24.
+63a:22.32	מִצְוָה	7dee6cc348ae4893	1	select	e	-	-	Gebot	-	Elliptische Ergänzung zum zuvor genannten Nachlassen.
+63a:26.15	מִפְּנֵי	3e05e7d2a95c19d7	1	select	l	-	-	weil	-	מפני ש nennt die Kalenderfestsetzung als Grund.
+63b:7.5	פָּנִים	61b5e88936ee7d29	1	select	d	-	-	von Angesicht	-	Adverbiale Wendung פנים אל פנים im Exodusvers.
+63b:7.8	אָמַר	d0a2ee380e4e8810	1	select	v	-	-	-	-	Perfekt der hebräischen Moseauslegung nach dem Vers.
+63b:7.22	בַּהֲלָכָה	aa283fe45fd84dac	1	keep	b	-	-	-	-	Patach vor הֲ erlaubt auch vokalische Angleichung.
+63b:7.32	כְּשֵׁם	745525f48222e2a3	1	select	l	-	-	-	-	כשם ש eröffnet den Vergleich mit Moses Verhalten.
+63b:9.1	וְהַיְינוּ	546d8752324e835b	1	select	q	-	-	und das bedeutet	-	והיינו דכתיב verbindet die Auslegung mit dem Vers.
+63b:11.15	שְׁמַע	979799ae4de71961	1	keep	n	-	-	-	-	Gebetsname nach קריאת, zugleich zitiertes Anfangswort.
+63b:11.27	שְׁמַע	979799ae4de71961	1	keep	n	-	-	-	-	Wiederholung des Gebetsnamens mit enthaltenem Imperativ.
+63b:14.12	רֵישׁ	892b4d4af7a829dd	1	select	N	-	-	-	-	Erster Namensteil des nach כדאמר genannten Gelehrten.
+63b:14.13	לָקִישׁ	cf200ccb1036da8d	1	keep	n	-	-	-	-	Zweiter Namensteil nach ריש, auch hebräisch gebräuchlich.
+63b:14.15	רֵישׁ	892b4d4af7a829dd	1	select	N	-	-	-	-	Wiederholung des ersten Namensteils bei der Zitatangabe.
+63b:14.17	מִנַּיִן	af560d36b0b76ced	1	keep	f	-	-	-	-	Lexikalisiertes Frageadverb, historisch auch מן und אין.
+63b:20.1	אָמַר	4fa760b0ddc8a850	1	keep	-	-	-	-	-	Aramäische Auslegungsfrage מאי דכתיב nach dem Patronym.
+63b:21.32	וּמָה	e3ba51e98408458c	2	select	x	-	-	wenn schon	-	ומה leitet den leichteren Fall mit Jitro ein.
+63b:23.33	לְפָנָיו	a537000a92ba28d5	1	select	b	-	-	-	-	Räumlicher Bezug der Bundeslade auf den Gastgeber.
+64a:7.27	לִפְנֵי	9922cd181d39c5f7	1	select	r	-	-	-	-	לפני regiert האלהים im Exoduszitat.
+64a:12.5	אָשֵׁי	5351ad084e52127d	1	keep	n	-	-	-	-	Vatersname mit aramäischem בר vor hebräischer Lehre.

@@ -9,7 +9,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 import xlsxwriter
 
-from export_berakhot_check import export_checks
+from export_berakhot_check import CASE_FIELDS, CASE_WIDTHS, case_rows, export_checks, segment_words
 from export_gemara import QUERY, LABELS, descriptions, details
 from gemara_berakhot import METHODS
 
@@ -24,6 +24,7 @@ GUIDE = [
     ('Wörter','Eine Zeile pro Wortstelle. Die erste Lesart ist ein Arbeitsvorschlag. Die Bedeutungen sind Wortglossen und ergeben keine fortlaufende Übersetzung.'),
     ('Weitere Lesarten','Gleiche Blatt-, Segment- und Wortnummer wie in „Wörter“. Alternative Analysen können unvollständig sein. Ein fehlender Eintrag bedeutet keine Sicherheit.'),
     ('Doppelprüfung','Für alle Wortstellen stehen zwei KI-Lesungen in „Gegenprüfung“. Der frühere Durchgang 11a–17b ist dort gesondert erkennbar.'),
+    ('Nachprüfung','1.743 Stellen wurden nochmals einzeln von KI geprüft. „Nachprüfung“ dokumentiert die frühere Auswahl, die neue Erstlesart und die Begründung. Weitere Lesarten stehen im gleichnamigen Blatt.'),
     ('Verfahren','Außerhalb von 11a–17b sahen zwei Agenten dieselben Vorschläge in unabhängig gemischter Reihenfolge. Beide konnten korrigieren. Sie bewerteten die Wörter im Satz.'),
     ('Übereinstimmung','„Gleiche Form“ vergleicht normalisierte Grundform, Morphologie und Subjektklitikon. „Gleiche Funktion“ vergleicht die Rollen. Gemeinsame Ausgangsfehler sind möglich.'),
     ('Prüfgruppen','1 und 2 betreffen abweichende Sprachurteile mit und ohne mehrere Vorschläge. 3 und 4 betreffen gleiche Sprachurteile mit und ohne mehrere Vorschläge.'),
@@ -48,6 +49,7 @@ def export(db, directory):
     codes = descriptions(db)
     metadata = {tuple(r[:3]):r[3:] for r in db.execute('SELECT * FROM berakhot')}
     votes = {tuple(r[:3]):r[3:] for r in db.execute('SELECT * FROM satzpruefung')}
+    reasons = {tuple(r[:3]):r[3] for r in db.execute('SELECT blatt,segment,wort_nr,begruendung FROM nachpruefung')}
     counts = dict(db.execute('SELECT analyse_id,count(*) FROM lesart GROUP BY analyse_id'))
     sizes = {tuple(r[:3]):counts[r[3]] for r in db.execute(
         'SELECT blatt,segment,wort_nr,analyse_id FROM stelle WHERE traktat_id=? ORDER BY id',(tid,))}
@@ -113,6 +115,8 @@ def export(db, directory):
                 st,a,b,method,ref,ranked,partial = metadata[key]
                 v = votes.get(key)
                 check = [v[0], 'ja' if v[10] else 'nein', 'ja' if v[11] else 'nein',v[13]] if v else ['', '', '', 'Frühere Doppelprüfung']
+                if key in reasons:
+                    check[-1] = reasons[key]
                 r = details(raw,codes)
                 if raw[6]=='קא' and raw[7]=='AT':
                     r[9] = 'Aspektpartikel (קא)'
@@ -133,8 +137,13 @@ def export(db, directory):
                                    WHERE s.traktat_id=? ORDER BY s.id""",(tid,)):
                 v = votes.get(r[:3])
                 extra = [*v[:4], v[6],v[7],v[13]] if v else ['']*6+['Frühere Doppelprüfung']
+                if r[:3] in reasons:
+                    extra[-1] = reasons[r[:3]]
                 yield [*r[:-1],LABELS[r[-1]],*extra]
         output(audit,labels,pairs())
+        cases = sheet('Nachprüfung',CASE_FIELDS,CASE_WIDTHS,(3,5,6),4,height=78)
+        if output(cases,CASE_FIELDS,case_rows(db,segment_words(db)))!=len(reasons):
+            raise ValueError('Missing follow-up records')
         labels = ['Blatt','Segment','Wort Nr.','Wort','Grundform','Code','Maʾagarim-Abgleich','Maʾagarim-Eintrag',
                   'Paradigma · Siegal S.','Formbeleg','Textparallele im PDF']
         sources = sheet('Quellenabgleich',labels,[9,10,10,18,21,21,34,43,16,31,45],(3,4,7),4)
