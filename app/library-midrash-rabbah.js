@@ -1,14 +1,15 @@
-// Positional Academy evidence for Midrash Rabbah and the Jerusalem Talmud.
+// Positional Academy evidence for Midrash Rabbah, the Jerusalem Talmud and Mishneh Torah.
 window.MidrashRabbah = (() => {
   const titles = new Set(['Bereshit', 'Shemot', 'Vayikra', 'Bamidbar', 'Devarim', 'Shir HaShirim',
     'Ruth', 'Esther', 'Kohelet', 'Eikhah'].map(name => name + ' Rabbah'));
   const pending = new Map(), editions = new WeakMap();
   const jerusalem = /^Jerusalem Talmud ([A-Za-z]+(?: [A-Za-z]+)*)$/;
+  const rambam = /^Mishneh Torah, ([A-Za-z][A-Za-z ,']*)$/;
   const notes = {
     language: 'Ma’agarim kennzeichnet dieses Wort als aramäisch, arabisch oder ähnlich. Eine Grundform ist hier nicht angegeben.',
     quote: 'Ma’agarim führt dieses Wort als Teil eines Zitats ohne eigene Lemmabestimmung.'
   };
-  let popup;
+  let resources;
   const gapNotes = {
     bounded: 'Zuordnungsvorschlag zwischen zwei benachbarten Parallelbelegen. Beide Textfassungen stützen die Wortfolge.',
     'unique-phrase': 'Zuordnungsvorschlag aus einer in beiden verglichenen Textabschnitten einmaligen Folge von fünf Wörtern.',
@@ -23,97 +24,80 @@ window.MidrashRabbah = (() => {
     const title = doc.entry?.title;
     if (doc.entry?.kind !== 'he' || !doc.textHash || editions.has(doc)) return;
     const tractate = jerusalem.exec(title)?.[1];
-    if (!tractate && !titles.has(title)) return;
+    const section = rambam.exec(title)?.[1];
+    if (!section && !tractate && !titles.has(title)) return;
     if (!pending.has(title)) {
-      const slug = (tractate || title.slice(0, -6)).toLowerCase().replaceAll(' ', '-');
-      const folder = tractate ? 'yerushalmi-maagarim' : 'midrash-rabbah-maagarim';
-      const lookup = () => (tractate ? window.YERUSHALMI_BOOKS : window.MIDRASH_RABBAH_BOOKS)?.[title];
+      const slug = (section || tractate || title.slice(0, -6)).toLowerCase().replace(/[^a-z]+/g, '-');
+      const folder = section ? 'mishneh-torah-maagarim' : tractate ? 'yerushalmi-maagarim' : 'midrash-rabbah-maagarim';
+      const registry = section ? 'MISHNEH_TORAH_BOOKS' : tractate ? 'YERUSHALMI_BOOKS' : 'MIDRASH_RABBAH_BOOKS';
+      const lookup = () => window[registry]?.[title];
       pending.set(title, lazy(folder + '/' + slug + '.js', lookup)
         .catch(() => { pending.delete(title); return null; }));
     }
     const book = await pending.get(title);
-    if (book?.title === title && book.textHash === doc.textHash) editions.set(doc, book);
+    if (book?.title !== title || book.textHash !== doc.textHash) return;
+    resources ??= Promise.all([
+      lazy('mishnah-morph.js', () => window.MishnahMorph),
+      lazy('mishnah-meanings.js', () => window.MishnahMeanings).catch(() => null),
+      lazy('word-card-categories.js', () => window.WORD_CARD_CATEGORIES).catch(() => null),
+      lazy('mishnah-dictionary-data.js', () => window.MISHNAH_DICTIONARY_DATA).catch(() => null)
+    ]).catch(() => { resources = null; });
+    await resources;
+    if (window.MishnahMorph) editions.set(doc, book);
   }
   function el(tag, text) {
     const node = document.createElement(tag);
     node.textContent = text;
     return node;
   }
-  function show(button, book, record, example) {
-    popup?.close();
-    const dialog = el('dialog', '');
-    popup = dialog;
-    dialog.className = 'tosefta-word-dialog';
-    const tractate = jerusalem.exec(book.title)?.[1];
-    dialog.setAttribute('aria-label', tractate ? 'Wortbestimmung · Jeruschalmi' : 'Wortbestimmung · Midrasch Rabba');
-    const heading = el('h2', button.textContent);
-    heading.dir = 'rtl';
-    dialog.append(heading);
-    if (record || example) {
-      const [reading, passage, position, id] = record ? record.slice(1) : example;
-      const [work, mm] = book.passages[passage];
-      const sourceTitle = example?.[5];
-      const workTitle = tractate ? 'Jeruschalmi ' + tractate + ' · Handschrift Leiden' : sourceTitle || book.title;
-      dialog.append(el('h3', 'Ma’agarim · ' + workTitle));
-      const list = el('ul', '');
-      const [targetForm, analyses, sourceForm, rule] = book.readings[reading];
-      if (example) {
-        const places = sourceTitle ? ' Stellen in ' + sourceTitle : ' anderen Stellen dieses Werks';
-        dialog.append(el('h3', 'Mögliche Grundform'),
-          el('p', 'Die Zuordnung an dieser Stelle ist offen. An ' + example[4] +
-            places + ' hat dieselbe punktierte Sefaria-Wortform den folgenden Ma’agarim-Eintrag.'));
-      }
-      if (sourceForm && !example) {
-        const form = el('bdi', sourceForm);
-        form.dir = 'rtl';
-        const line = el('p', 'Wortform bei Ma’agarim: ');
-        line.append(form);
-        dialog.append(line);
-      }
-      if (rule === 'pronoun') {
-        dialog.append(el('h3', 'Abweichende Lesart'), el('p', targetForm === 'בו'
-          ? 'Sefaria: „in ihm“ (בו). Ma’agarim: „in ihr“ (בה).'
-          : 'Sefaria: „in ihr“ (בה). Ma’agarim: „in ihm“ (בו).'),
-          el('p', 'Wörterbucheintrag zur Ma’agarim-Lesart'));
-      }
-      for (const [label, , root] of analyses) {
-        const item = el('li', label);
-        item.dir = 'rtl';
-        if (root) item.append(el('small', 'Wurzeleintrag'), el('span', root));
-        list.append(item);
-      }
-      const link = el('a', (example ? 'Vergleichsbeleg ' : 'Wortbeleg ') + id + ' in Ma’agarim öffnen');
-      const url = new URL('https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx');
-      url.search = new URLSearchParams({mishibbur: work, mm15: mm, mismilla: position});
-      link.href = url.href;
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
-      link.onclick = event => {
-        if (window.api?.openExternal) { event.preventDefault(); window.api.openExternal(link.href); }
-      };
-      const status = sourceForm ? 'Zuordnungsvorschlag aus dem Vergleich der Schreibweisen im Kontext.'
-        : 'Maschinell anhand des Wortlauts und Kontexts zugeordnet.';
-      if (notes[rule]) {
-        dialog.append(el('p', notes[rule]));
-      } else {
-        dialog.append(list);
-        if (!example) dialog.append(el('p', rule === 'pronoun' ? 'Parallelstelle maschinell anhand der Nachbarwörter vorgeschlagen.' : gapNotes[rule] || status));
-      }
-      dialog.append(link);
-    } else {
-      dialog.append(el('p', 'Für dieses Wort ist die Zuordnung zu einem Ma’agarim-Lemma offen.'));
+  const stems = {'קל':['Qal','q'], 'נפעל':['Nifal','N'], 'פיעל':['Piel','p'], 'פועל':['Pual','P'],
+    'הפעיל':['Hifil','h'], 'הופעל':['Hofal','H'], 'התפעל':['Hitpael','t']};
+  const tenses = {'עבר':'Vergangenheit', 'עתיד':'Zukunft', 'בינוני':'Partizip', 'בינוני פעול':'Passivpartizip',
+    'ציווי':'Imperativ', 'מקור':'Infinitiv'};
+  const categories = {'שם פרטי':'Eigenname', 'שם מקום':'Ortsname', 'שם ייחוס':'Herkunftsbezeichnung',
+    'שם חיבור':'Werktitel', 'מספר':'Zahlwort', 'קיצור או ר"ת':'Abkürzung'};
+  function analysis(label, code, root) {
+    // Keep homonym numbers and editorial explanations in the original label.
+    const lemma = label.match(/^[א-ת][א-ת\u0591-\u05c7׳״'’"]*/u)?.[0] || '';
+    const [stemKey, tenseKey] = (label.match(/\[([^\]]+)\]/)?.[1] || '')
+      .normalize('NFD').replace(/[\u0591-\u05c7]/g,'').split(/,\s*/);
+    const stem = stems[stemKey], tense = tenses[tenseKey], category = categories[stemKey];
+    const features = {lemma:[lemma]};
+    if (category) features.pos = [category];
+    if (stem) {
+      features.pos = ['Verb'];
+      features.stem = [stem[0]];
+      if (tense) features.tense = [tense];
     }
-    const close = el('button', 'Schließen');
-    close.type = 'button';
-    close.onclick = () => dialog.close();
-    dialog.append(close);
-    dialog.addEventListener('close', () => { dialog.remove(); if (popup === dialog) popup = null; }, {once: true});
-    document.body.append(dialog);
-    dialog.showModal();
-    close.focus();
+    return {lemma, code, root:root?.split(/\s+-\s+/)[0], rootEntry:root, features,
+      morph:stem ? 'HV' + stem[1] : '', description:[category || stem?.[0], tense || tenseKey].filter(Boolean).join(' · ')};
   }
-  function decorate(root, docs, path) {
-    popup?.close();
+
+  function card(book, record, example, rel) {
+    if (!record && !example) return {status:'unresolved', analyses:[]};
+    const [reading, passage, position, id] = record ? record.slice(1) : example;
+    const [work, mm, witness] = book.passages[passage];
+    const [target, items, source, rule] = book.readings[reading];
+    const tractate = jerusalem.exec(book.title)?.[1];
+    const corpus = tractate ? 'yerushalmi' : rambam.test(book.title) ? 'mishneh-torah' : 'midrash-rabbah';
+    const title = tractate ? 'Jeruschalmi ' + tractate : example?.[5] || book.title;
+    const url = new URL('https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx');
+    url.search = new URLSearchParams({mishibbur:work, mm15:mm, mismilla:position});
+    const hints = [title, witness || (tractate ? 'Handschrift Leiden' : '')].filter(Boolean);
+    if (example) hints.push('Zuordnung offen. Dieselbe punktierte Form hat an ' + example[4] + ' anderen Stellen diesen Eintrag.');
+    if (source && !example) hints.push('Wortform bei Ma’agarim · ' + source);
+    if (rule === 'pronoun') hints.push(target === 'בו' ? 'Abweichende Lesart · בו (in ihm) gegenüber בה (in ihr)' : 'Abweichende Lesart · בה (in ihr) gegenüber בו (in ihm)');
+    else if (!example && (gapNotes[rule] || source)) hints.push(gapNotes[rule] || 'Schreibvariante im Kontext');
+    const analyses = items.filter(([,code]) => Number(code) > 0).map(item => analysis(...item)).filter(a => a.lemma);
+    const maagarim = {scope:example ? 'form' : 'place', analyses:items.map(([label,,root]) => root ? label + ' · ' + root : label),
+      links:[{url:url.href, title:(example ? 'Vergleichsbeleg ' : 'Wortbeleg ') + id}]};
+    for (const a of analyses) a.academy = {code:a.code, root:a.rootEntry, corpus, rel, title:book.title};
+    return {analyses, maagarim, hints, unknown:notes[rule], status:analyses.length ? 'candidate' : 'unresolved',
+      badge:example ? 'Mögliche Grundform · Vergleichsbeleg' : notes[rule] ? 'Ma’agarim · ohne Lemmabestimmung'
+        : rule === 'pronoun' ? 'Abweichende Lesart' : source ? 'Maschineller Vorschlag · abweichende Wortform' : 'Maschineller Vorschlag'};
+  }
+
+  function decorate(root, docs, path, cards) {
     const ready = new Map(docs.filter(d => editions.has(d)).map(d => [d.entry.rel, editions.get(d)]));
     if (!ready.size) return;
     for (const cell of root.querySelectorAll('.cell[data-rel]')) {
@@ -148,9 +132,10 @@ window.MidrashRabbah = (() => {
           fragment = document.createDocumentFragment();
           cursor = 0;
         }
-        const button = el('button', word);
-        button.type = 'button';
-        button.className = 'rabbah-word';
+        const button = el('span', word);
+        button.className = 'mhw rabbah-word';
+        button.tabIndex = 0;
+        button.setAttribute('role','button');
         button.setAttribute('aria-haspopup', 'dialog');
         const record = evidence.get(i);
         button.title = record ? 'Ma’agarim-Wortbeleg' : 'Lemmazuordnung offen';
@@ -161,11 +146,7 @@ window.MidrashRabbah = (() => {
         if (record && book.readings[record[1]][2]) {
           button.title = book.readings[record[1]][3] === 'pronoun' ? 'Ma’agarim-Lesart' : 'Ma’agarim-Zuordnungsvorschlag';
         }
-        button.onclick = event => {
-          if (String(window.getSelection()).trim()) return;
-          event.stopPropagation();
-          show(button, book, record, example);
-        };
+        cards.bindAcademy(button, () => card(book, record, example, cell.dataset.rel));
         fragment.append(node.data.slice(cursor, offset), button);
         cursor = offset + word.length;
         if (tokens[i + 1]?.node !== node) {
@@ -176,5 +157,49 @@ window.MidrashRabbah = (() => {
       }
     }
   }
-  return {load, decorate};
+  // Load just the slices for the selected Academy entry and its attested root.
+  // The key is the Academy ID, so homographs do not merge on consonants.
+  const names = {'mishneh-torah':'Mischne Tora', yerushalmi:'Jeruschalmi', 'midrash-rabbah':'Midrasch Rabba'};
+  async function concordance(source, lazy) {
+    const get = key => lazy('maagarim-index/' + key + '.js', () => window.MAAGARIM_INDEX?.[key]);
+    const catalog = await get('catalog');
+    const codes = new Set([source.code, ...(catalog.roots[source.root] || [])]);
+    const keys = new Set([...codes].map(code => Number(code) % catalog.chunks));
+    await Promise.all([...keys].map(get));
+    const rows = [], rootRows = [];
+    for (const code of codes) {
+      for (const [label, forms] of window.MAAGARIM_INDEX[Number(code) % catalog.chunks][code] || []) {
+        const {lemma, features} = analysis(label,code);
+        for (const [form, packed] of Object.entries(forms)) {
+          const grouped = new Map();
+          for (let i=0; i<packed.length; i+=2) {
+            const unit = packed[i], token = packed[i+1];
+            const [book,...address] = catalog.units[unit];
+            const {title,corpus} = catalog.books[book];
+            const first = address.findIndex(Number.isInteger);
+            const split = Math.min(address.length-1, first+1);
+            const hit = {id:'academy-'+unit+'-'+token, unit, token, corpus, title, version:'merged',
+              rel:source.title===title ? source.rel : undefined, n:1, targetForms:[form],
+              path:address.slice(0,split), label:address.slice(split).map(x=>x+1).join(':')};
+            if (!grouped.has(corpus)) grouped.set(corpus,[]);
+            grouped.get(corpus).push(hit);
+          }
+          for (const [corpus, hits] of grouped) {
+            const row = {head:lemma, corpus, features, form, hits};
+            if (code === source.code) rows.push(row);
+            rootRows.push(row);
+          }
+        }
+      }
+    }
+    const books = {};
+    for (const [corpus, name] of Object.entries(names)) {
+      books[corpus] = catalog.books.filter(b => b.corpus===corpus).map(b => {
+        const group = corpus==='mishneh-torah' ? (b.work===270000 ? 'Einleitung' : 'Buch ' + (b.work-270000)) : name;
+        return {...b, group, name:b.title.replace(/^(Mishneh Torah, |Jerusalem Talmud )/,'')};
+      }).sort((a,b) => a.work-b.work || a.section-b.section || a.title.localeCompare(b.title));
+    }
+    return {rows,rootRows,root:source.root,books,names};
+  }
+  return {load, decorate, card, analysis, concordance};
 })();

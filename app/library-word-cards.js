@@ -19,14 +19,14 @@ window.LibraryWordCards = (() => {
     jump:(hit,e)=>host.openCorpusRef(hit,host.BG(e)),changed:()=>{try{const sc=corpora.snapshot()?.scope;if(fmCur?.greek&&hebState&&sc&&sc in hebState.groups&&hebState.source!==sc){hebState.source=sc;renderHebrew();}}catch{/* Hebräische Vorlage zieht die Quelle des Diagramms mit */}fmShowTab();fmHistSave();}});
   async function openCorpusForms(head,greek,tab='card',rest,mishnah=rest?.info?.mishnah){
     if(greek){const D=await host.loadGM(),id=window.GMorph.findLemma(D,head);if(id&&window.GMorph.model(D,id)?.total)return openGForms(id,null,tab,rest);}
-    const lemma=(mishnah?'mishnah:':'corpus:')+head,info={corpus:true,head,greek,mishnah};fmHistOpen(greek,lemma,info,tab,rest);corpora.reset();
+    const lemma=(mishnah?.academy?'academy:'+mishnah.academy.code+':':mishnah?'mishnah:':'corpus:')+head,info={corpus:true,head,greek,mishnah};fmHistOpen(greek,lemma,info,tab,rest);corpora.reset();
     const token=++wcToken;fmTrData=null;fmCur={lemma,greek,lem:[head],corpusOnly:true,dictionaryScope:mishnah?.dictionaries};host.$('#formsPanel').hidden=false;
     host.$('#fmHead').innerHTML='<span class="fmLem" dir="auto">'+host.esc(head)+'</span>'+(mishnah?.gloss?'<span class="fmGloss">'+host.esc(mishnah.gloss)+'</span>':'')+'<button type="button" class="wdict" data-q="'+host.esc(head)+'">'+host.esc(I18N.t('Im Wörterbuch nachschlagen'))+'</button>';
     host.$('#wcBody').replaceChildren();host.$('#fmBody').replaceChildren();host.$('#fmConcordanceBody').replaceChildren();fmShowTab(tab);
     if(!greek)corpusCategories(head,token);
     {const mo=mishnah?.morph;if(!greek&&(!mo||(typeof mo==='string'?/^H?Np/.test(mo):[].concat(mo.pos||[]).includes('Eigenname'))))corpusBacher(head,token);}
     if(!greek&&!mishnah?.gloss)corpusGloss(head,mishnah?.morph,token);
-    await corpora.attach({head,greek,only:true,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:'Mishnah',edition:mishnah.edition}:null)},()=>token===wcToken);
+    await corpora.attach({head,greek,only:true,academy:mishnah?.academy,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:mishnah.academy?.corpus||'Mishnah',edition:mishnah.edition}:null)},()=>token===wcToken);
     if(token===wcToken)fmShowTab(tab);
   }
   // Kurzbedeutung, wenn die Wortkarte ohne sie geöffnet wurde (z. B. aus dem Überblick): Safrans Mischna-Bedeutungen

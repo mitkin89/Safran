@@ -97,19 +97,20 @@ window.MishnahWordCard = (() => {
  function overview(state,formsList,esc,t){
   const {api,hits,refs}=state,counts=new Map();
   for(const h of hits)counts.set(h.title,(counts.get(h.title)||0)+1);
-  const books=Object.entries(api.mishnahBooks).sort((a,b)=>a[1].order[0]-b[1].order[0]||a[1].order[1]-b[1].order[1]);
-  const bars=books.map(([title,{order,words}])=>{
-   const name=title.replace(/^Mishnah /,''),count=counts.get(title)||0,rate=words?1000*count/words:0;
-   return {key:'Mishnah|'+title,corpus:'Mishnah',group:t(orders[order[0]-1]),name,n:state.density?rate:count,label:name+' · '+num(count)+' '+t('Belege')+(state.density?' · '+num(rate)+' '+t('je 1000 Wörter'):'')};
+  const academy=state.academy;
+  const books=academy?academy.books.map(b=>[b.title,b]):Object.entries(api.mishnahBooks).sort((a,b)=>a[1].order[0]-b[1].order[0]||a[1].order[1]-b[1].order[1]);
+  const bars=books.map(([title,{order,words,group,name:short}])=>{
+   const name=short||title.replace(/^Mishnah /,''),count=counts.get(title)||0,rate=words?1000*count/words:0;
+   return {key:state.scope+'|'+title,corpus:state.scope,group:group||t(orders[order[0]-1]),name,n:state.density?rate:count,label:name+' · '+num(count)+' '+t('Belege')+(state.density?' · '+num(rate)+' '+t('je 1000 Wörter'):'')};
   });
   const chart=window.WordCardChart.render(bars,esc,{},true);
   const forms=formsList.slice(0,12).map(([form,rows])=>`<button type="button" class="fmF" data-f="${esc(form)}"><span lang="he" dir="rtl">${esc(form)}</span><small>${num(api.count(rows))}×</small></button>`).join('');
   const book=state.book?bars.find(b=>b.key===state.book):null;
   return `<div class="wcAct"><button type="button" class="wcAll" data-m-tab="concordance">${esc(t(state.root?'Alle Stellen dieser Wurzel':'Alle Stellen dieses Wortes'))} <small>${num(hits.length)}</small></button><button type="button" data-m-copy>${esc(t('Als Text kopieren'))}</button></div>
-   ${tosHint(state,esc,t)}<section class="wcSec"><h4>${esc(t('Verteilung in der Mischna'))} <small>${esc(I18N.t('{} Belege in {} von {} Traktaten',num(hits.length),num(counts.size),num(books.length)))}</small><button type="button" class="wcLink" data-m-density aria-pressed="${!!state.density}">${esc(t(state.density?'Absolute Häufigkeit':'je 1000 Wörter'))}</button></h4>${chart}
-   ${book?`<div class="wcRefBox"><strong>${esc(book.label)}</strong>${refs(hits.filter(h=>'Mishnah|'+h.title===book.key))}</div>`:''}</section>
+   ${academy?'':tosHint(state,esc,t)}<section class="wcSec"><h4>${esc(academy?t('Verteilung')+' · '+academy.name:t('Verteilung in der Mischna'))} <small>${esc(I18N.t(academy?'{} Belege in {} von {} Werken':'{} Belege in {} von {} Traktaten',num(hits.length),num(counts.size),num(books.length)))}</small><button type="button" class="wcLink" data-m-density aria-pressed="${!!state.density}">${esc(t(state.density?'Absolute Häufigkeit':'je 1000 Wörter'))}</button></h4>${chart}
+   ${book?`<div class="wcRefBox"><strong>${esc(book.label)}</strong>${refs(hits.filter(h=>state.scope+'|'+h.title===book.key))}</div>`:''}</section>
    <section class="wcSec"><h4>${esc(t('Häufigste Formen'))} <button type="button" class="wcLink" data-m-tab="forms">${esc(I18N.t('alle {} Formen',num(formsList.length))+' →')}</button></h4>
-   <div class="wcFiltForms">${forms}</div><div class="wcRefBox" data-filt-refs></div></section>${translations(state,esc,t)}`;
+   <div class="wcFiltForms">${forms}</div><div class="wcRefBox" data-filt-refs></div></section>${academy?'':translations(state,esc,t)}`;
  }
  // Mischna und Tosefta nebeneinander: je Traktat ein Balken für die Mischna und dahinter einer für die Tosefta
  function compare(state,esc,t){
@@ -130,14 +131,14 @@ window.MishnahWordCard = (() => {
    <p class="muted">${esc(t('Die Belege beruhen auf verschiedenen Grundlagen: Mischna nach Safrans Bestimmungen der Kaufmann-Handschrift, Tosefta nach Maʾagarim (Wiener Handschrift).'))}</p>`;
  }
  function copyText(state,t){
-  const sections=[state.root||state.ctx.head,t('Verteilung in der Mischna')],books=new Map(),forms=new Map();
+  const sections=[state.root||state.ctx.head,state.academy?.name||t('Verteilung in der Mischna')],books=new Map(),forms=new Map();
   for(const hit of state.hits){
    books.set(hit.title,(books.get(hit.title)||0)+1);
    const form=hit.targetForms[0];forms.set(form,(forms.get(form)||0)+1);
   }
   const lines=map=>[...map].map(([label,count])=>label+' · '+num(count)).join('\n');
   sections.push(lines(books),t('Häufigste Formen'),lines([...forms].sort((a,b)=>b[1]-a[1])));
-  editions.forEach((name,i)=>sections.push(name,lines(state.api.mishnahRenderings(state.hits,i).map(([label,hits])=>[label,hits.length]))));
+  if(!state.academy)editions.forEach((name,i)=>sections.push(name,lines(state.api.mishnahRenderings(state.hits,i).map(([label,hits])=>[label,hits.length]))));
   return sections.join('\n');
  }
  // Kontext unter einem Beleg der Stellenlisten (Mischna mit beiden Ausgaben, Tosefta nur hebräisch)

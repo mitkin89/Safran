@@ -133,6 +133,7 @@ window.LibraryMishnahMorph=(()=>{
   }
 
   function description(a){
+   if(a.academy)return a.description;
    if(a.partialFeatures){const p=a.partialFeatures,gender={m:'m.',f:'f.',c:'m./f.'}[p.gender],number={s:'Sg.',p:'Pl.',d:'Du.'}[p.number],prefix=p.prefixes?.length?window.Morph?.decode('H'+p.prefixes.join('/'),a.lemma)?.segs?.map(s=>[s.pos,s.info].filter(Boolean).map(t).join(' · ')).join(' + '):'';return [t('Teilbestimmung: nominale Form; Wortart im Kontext offen'),gender,number,p.state==='c'?t('Status constructus'):null,p.suffix?t('mit Pronominalsuffix')+' '+p.suffix:null,prefix].filter(Boolean).join(' · ');}
    const decoded=window.Morph?.decode(a.morph,a.lemma);
    return decoded?.segs?.map(s=>[s.pos,s.stem,s.tense,s.info].filter(Boolean).map(s=>t(s)).join(' · ')).join(' + ')||t('Keine vollständige Formenbestimmung.');
@@ -140,6 +141,11 @@ window.LibraryMishnahMorph=(()=>{
   function headLemma(a){return api().headLemma?api().headLemma(a):String(a.lemma||'').split('/').at(-1);}
   function meaning(a){
    const result=window.MishnahMeanings?.lookup(a,window.I18N?.lang||'de');
+   if(a.academy&&!result&&(window.I18N?.lang||'de')==='de'){
+    const key=headLemma(a).normalize('NFD').replace(/[^א-ת]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]);
+    const gloss=window.WORD_CARD_CATEGORIES?.[key]?.dg;
+    if(gloss)return `<p class="mhm-meaning"><span class="muted">${esc(t('Bedeutung'))}</span> ${esc(gloss)} <small class="muted">${esc(t('Erste Bedeutungsangabe bei Levy'))}</small></p>`;
+   }
    if(!result||!['editorial','dictionary'].includes(result.source))return `<p class="mhm-meaning muted">${esc(t('Noch keine Kurzbedeutung hinterlegt.'))}</p>`;
    const source=result.source==='dictionary'?'Kurzbedeutung nach Levy und Jastrow':'Redaktionelle Kurzbedeutung';
    return `<p class="mhm-meaning"><span class="muted">${esc(t('Bedeutung'))}</span> ${esc(result.text)} <small class="muted">${esc(t(source))}</small></p>`;
@@ -148,8 +154,8 @@ window.LibraryMishnahMorph=(()=>{
    const l=a.loanword;if(!l?.form||l.source!=='Krauss')return '';
    return `<p class="mhm-loanword"><small class="muted">${esc(t('Herkunftsangabe bei Krauss'))}</small><br>${esc(t(l.language))} · <bdi dir="ltr">${esc(l.form)}</bdi></p>`;
   }
-  function maagarim(analyses){
-   const m=(analyses||[]).find(a=>a.maagarim)?.maagarim;if(!m)return '';
+  function maagarim(analyses,evidence){
+   const m=evidence||(analyses||[]).find(a=>a.maagarim)?.maagarim;if(!m)return '';
    const links=(m.links||[]).filter(l=>/^https:\/\/maagarim\.hebrew-academy\.org\.il\//.test(l.url||''));
    // Links tragen die Stelle als Namen; dieselbe Stelle mehrfach (zwei Belege in einer Mischna) wird durchgezählt
    const name=l=>((l.title||'').replace(/^Mishnah /,'')+' '+(l.ref||'')).trim(),count={},seen={};links.forEach(l=>{count[name(l)]=(count[name(l)]||0)+1;});
@@ -219,18 +225,26 @@ window.LibraryMishnahMorph=(()=>{
    });
    formsDialog.querySelector('.mhm-close').onclick=closeForms;formsDialog.addEventListener('cancel',e=>{e.preventDefault();closeForms();});formsDialog.addEventListener('click',e=>{if(e.target===formsDialog)closeForms();});document.body.append(formsDialog);formsDialog.showModal();
   }
+  // The reader verifies positions and text hashes. Resolve evidence on demand
+  // so a long chapter does not allocate a complete card for every word.
+  function bindAcademy(word,resolve){
+   records.set(word,{word:word.textContent,key:api().normalize(word.textContent),resolve,
+    data:{forms:[]},dictionaryData:window.MISHNAH_DICTIONARY_DATA});
+   word.setAttribute('aria-label',t('Wortbestimmung für {} öffnen',word.textContent));
+  }
   function show(word){
    const record=records.get(word);if(!record||!word.isConnected||api().normalize(word.textContent)!==record.key)return;
    data=record.data;dictionaryData=record.dictionaryData;
    const same=word===anchor;closePopup();if(same)return;closeOther?.();
-   const form=api().form(data,record.id)||{status:'unresolved',analyses:[],hints:[]},analyses=form.analyses||[],labels={candidate:'Maschineller Vorschlag',ambiguous:'Mehrere mögliche Bestimmungen',partial:'Teilweise bestimmbar',unresolved:'Keine Bestimmung'};
+   const form=record.resolve?.()||api().form(data,record.id)||{status:'unresolved',analyses:[],hints:[]},analyses=form.analyses||[],labels={candidate:'Maschineller Vorschlag',ambiguous:'Mehrere mögliche Bestimmungen',partial:'Teilweise bestimmbar',unresolved:'Keine Bestimmung'};
    anchor=word;word.classList.add('mhw-selected');word.setAttribute('aria-expanded','true');popup=document.createElement('div');popup.id='mishnahMorphPopup';popup.setAttribute('role','dialog');popup.setAttribute('aria-label',t('Wortbestimmung'));
-   const unique=[...new Set(analyses.map(headLemma).filter(Boolean))],accordance=accordanceCard(form,data,record.sourceWordId,esc,t);
-   popup.innerHTML=`<div class="mhm-top"><bdi class="mhm-word" dir="rtl" lang="he">${esc(record.word)}</bdi><button type="button" class="mhm-close" aria-label="${esc(t('Schließen'))}">✕</button></div><div class="mhm-badge">${accordance.hasEvidence?esc(accordance.badge):`${form.status==='candidate'?'':esc(t('Maschinell'))+' · '}${esc(t(labels[form.status]||labels.unresolved))}`}</div>${derivedVersion(data.source?.versionTitle)?`<p class="mhm-analysis-note muted">${esc(t(editionLabel(data.source.versionTitle)))}${record.pointingStatus==='open'?' · '+esc(t('Punktierung offen')):''}</p>`:''}${form.morphologyWordGroup?`<p class="mhm-word-group">${esc(t('Zusammengehörige Quellteile'))}: <bdi lang="he" dir="rtl">${esc(form.morphologyWordGroup.parts.join(' + '))}</bdi> · ${esc(t('Die Bestimmung gehört zur ganzen Wortgruppe.'))}</p>`:''}${accordance.html}${accordance.hasEvidence&&analyses.length?`<h4>${esc(t('Weitere Formkandidaten'))}</h4><p class="mhm-analysis-note muted">${esc(t('Diese Kandidaten sind nicht durch die angezeigte Bildbestimmung bestätigt.'))}</p>`:''}${analyses.length?analyses.map(a=>`<div class="mhm-analysis"><div><span class="muted">${esc(t('Grundform'))}</span> <bdi dir="rtl" lang="he">${esc(headLemma(a))}</bdi>${a.root?` <span class="muted">· ${esc(t('Wurzel'))}</span> <bdi dir="rtl" lang="he">${esc(a.root)}</bdi>`:''}</div>${meaning(a)}${loanword(a)}${comparison(a)}<p>${esc(description(a))}</p>${a.note?`<p class="mhm-analysis-note muted">${esc(a.note.replace(/Accordance/g,'Vergleichsvorlage'))}</p>`:''}</div>`).join(''):accordance.hasEvidence?'':`<p class="mhm-unknown">${esc(t('Für dieses Wort liegt keine zugeordnete Bestimmung vor.'))}</p>`}${maagarim(analyses)}${(form.hints||[]).length?`<p class="mhm-hints">${form.hints.map(h=>esc((typeof h==='string'?h:h.label||h.text||'').replace(/Accordance/g,'Vergleichsvorlage'))).filter(Boolean).join(' · ')}</p>`:''}${provenance(form,record)}${imageEvidence(record)}${grammar(analyses)}${dictionaryEvidence(record)}<div class="mhm-actions">${unique.length?unique.map((lemma,i)=>`<div><button type="button" data-mhm-card="${i}">${esc(t('Wortkarte'))}${unique.length>1?' · <bdi lang="he" dir="rtl">'+esc(lemma)+'</bdi>':''}</button><button type="button" data-mhm-dict="${i}">${esc(t('Wörterbuch'))}${unique.length>1?` · <bdi lang="he" dir="rtl">${esc(lemma)}</bdi>`:''}</button></div>`).join(''):`<button type="button" data-mhm-word>${esc(t('Im Wörterbuch nachschlagen'))}</button>`}</div>`;
+   const actions=analyses.filter((a,i)=>headLemma(a)&&analyses.findIndex(b=>a.academy?b.code===a.code:headLemma(b)===headLemma(a))===i);
+   const unique=actions.map(headLemma),accordance=accordanceCard(form,data,record.sourceWordId,esc,t);
+   popup.innerHTML=`<div class="mhm-top"><bdi class="mhm-word" dir="rtl" lang="he">${esc(record.word)}</bdi><button type="button" class="mhm-close" aria-label="${esc(t('Schließen'))}">✕</button></div><div class="mhm-badge">${form.badge?esc(t(form.badge)):accordance.hasEvidence?esc(accordance.badge):`${form.status==='candidate'?'':esc(t('Maschinell'))+' · '}${esc(t(labels[form.status]||labels.unresolved))}`}</div>${derivedVersion(data.source?.versionTitle)?`<p class="mhm-analysis-note muted">${esc(t(editionLabel(data.source.versionTitle)))}${record.pointingStatus==='open'?' · '+esc(t('Punktierung offen')):''}</p>`:''}${form.morphologyWordGroup?`<p class="mhm-word-group">${esc(t('Zusammengehörige Quellteile'))}: <bdi lang="he" dir="rtl">${esc(form.morphologyWordGroup.parts.join(' + '))}</bdi> · ${esc(t('Die Bestimmung gehört zur ganzen Wortgruppe.'))}</p>`:''}${accordance.html}${accordance.hasEvidence&&analyses.length?`<h4>${esc(t('Weitere Formkandidaten'))}</h4><p class="mhm-analysis-note muted">${esc(t('Diese Kandidaten sind nicht durch die angezeigte Bildbestimmung bestätigt.'))}</p>`:''}${analyses.length?analyses.map(a=>`<div class="mhm-analysis"><div><span class="muted">${esc(t('Grundform'))}</span> <bdi dir="rtl" lang="he">${esc(headLemma(a))}</bdi>${a.root?` <span class="muted">· ${esc(t('Wurzel'))}</span> <bdi dir="rtl" lang="he">${esc(a.root)}</bdi>`:''}</div>${meaning(a)}${loanword(a)}${comparison(a)}<p>${esc(description(a))}</p>${a.note?`<p class="mhm-analysis-note muted">${esc(a.note.replace(/Accordance/g,'Vergleichsvorlage'))}</p>`:''}</div>`).join(''):accordance.hasEvidence?'':`<p class="mhm-unknown">${esc(t(form.unknown||'Für dieses Wort liegt keine zugeordnete Bestimmung vor.'))}</p>`}${maagarim(analyses,form.maagarim)}${(form.hints||[]).length?`<p class="mhm-hints">${form.hints.map(h=>esc((typeof h==='string'?h:h.label||h.text||'').replace(/Accordance/g,'Vergleichsvorlage'))).filter(Boolean).join(' · ')}</p>`:''}${provenance(form,record)}${imageEvidence(record)}${grammar(analyses)}${dictionaryEvidence(record)}<div class="mhm-actions">${unique.length?unique.map((lemma,i)=>`<div><button type="button" data-mhm-card="${i}">${esc(t('Wortkarte'))}${unique.length>1?' · <bdi lang="he" dir="rtl">'+esc(lemma)+'</bdi>':''}</button><button type="button" data-mhm-dict="${i}">${esc(t('Wörterbuch'))}${unique.length>1?` · <bdi lang="he" dir="rtl">${esc(lemma)}</bdi>`:''}</button></div>`).join(''):`<button type="button" data-mhm-word>${esc(t('Im Wörterbuch nachschlagen'))}</button>`}</div>`;
    popup.onclick=e=>{if(e.target.closest('.mhm-close')){closePopup();return;}const mg=e.target.closest('a.mhm-maagarim-link');if(mg){e.preventDefault();if(/^https:\/\/maagarim\.hebrew-academy\.org\.il\//.test(mg.href))openExternal?.(mg.href);return;}const image=e.target.closest('[data-mhm-image]');if(image){const link=imageLinks(record)[Number(image.dataset.mhmImage)];if(link&&imageURL(link.url))openExternal?.(link.url);return;}const evidence=e.target.closest('[data-mhm-evidence]');if(evidence){const h=dictionaryHits(record)[Number(evidence.dataset.mhmEvidence)];if(h){close();openRabbinicDictionary(h.head.normalize('NFD').replace(/[^א-ת]/g,''),{id:h.dictId,name:h.dict});}return;}const card=e.target.closest('[data-mhm-card]');if(card){
-    const head=unique[Number(card.dataset.mhmCard)];
-    const meanings=analyses.filter(a=>headLemma(a)===head).map(a=>window.MishnahMeanings?.lookup(a,window.I18N?.lang||'de')?.text).filter(Boolean);
-    close();openWordCard(head,{gloss:[...new Set(meanings)].join(' / '),morph:analyses.find(a=>headLemma(a)===head)?.morph||'',dictionaries:rabbinicScope()});return;
+    const action=actions[Number(card.dataset.mhmCard)],head=headLemma(action);
+    const meanings=analyses.filter(a=>action.academy?a.code===action.code:headLemma(a)===head).map(a=>window.MishnahMeanings?.lookup(a,window.I18N?.lang||'de')?.text).filter(Boolean);
+    close();openWordCard(head,{gloss:[...new Set(meanings)].join(' / '),morph:action.morph||'',academy:action.academy,dictionaries:rabbinicScope()});return;
    }const dict=e.target.closest('[data-mhm-dict]'),forms=e.target.closest('[data-mhm-forms]');if(dict){const q=unique[Number(dict.dataset.mhmDict)];close();openRabbinicDictionary(q);return;}if(forms){showForms(unique[Number(forms.dataset.mhmForms)],record);return;}if(e.target.closest('[data-mhm-word]')){close();openRabbinicDictionary(record.word);}};
    const interlinear=germanInterlinearSection(word,esc,t);if(interlinear)(popup.querySelector('.mhm-badge')||popup.querySelector('.mhm-top'))?.insertAdjacentHTML('afterend',interlinear);
    const notes=window.LibraryMishnahAnnotations?.section(word,esc);if(notes)(popup.querySelector('.mhm-badge')||popup.querySelector('.mhm-top'))?.insertAdjacentHTML('afterend',notes);
@@ -243,7 +257,7 @@ window.LibraryMishnahMorph=(()=>{
   addEventListener('resize',position);document.addEventListener('scroll',position,{capture:true,passive:true});
   new MutationObserver(()=>{if(anchor&&!anchor.isConnected)closePopup();if(formsAnchor&&!formsAnchor.isConnected)closeForms();}).observe($('#rOut'),{childList:true,subtree:true});
   new MutationObserver(()=>{if(document.documentElement.dataset.tab!=='read')close();}).observe(document.documentElement,{attributes:true,attributeFilter:['data-tab']});
-  return {refresh,close};
+  return {refresh,close,bindAcademy};
  }
  return {dictionaries:rabbinicScope,create,imageURL,sourceWord,boundImageEvidence,observedFeatures,accordanceTagDescription,accordanceCard,germanInterlinearSection,supports:(title,version)=>beeriTitle(title)&&version===VERSION||supportedDerived(title,version)||imageEdition(title,version)};
 })();

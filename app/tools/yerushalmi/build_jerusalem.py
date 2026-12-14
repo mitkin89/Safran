@@ -19,7 +19,7 @@ from lxml import html
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / 'midrash-rabbah'))
 from build_maagarim import (TOKEN, align, compact, expanded_form, fingerprint, key,
-                            nearby_matches, spelling_matches, units, words)
+                            nearby_matches, passage_matches, spelling_matches, units, words)
 
 CATALOG = 'https://raw.githubusercontent.com/Sefaria/Sefaria-Export/master/books.json'
 BASE = 'https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx?mishibbur='
@@ -48,6 +48,10 @@ def download(url):
 def fetch_texts(cache):
     missing = {PREFIX + name: cache / f'merged-{name}.json' for name in TRACTATES.values()
                if not (cache / f'merged-{name}.json').exists()}
+    fetch_missing(missing)
+
+
+def fetch_missing(missing):
     if not missing:
         return
     for entry in json.loads(download(CATALOG))['books']:
@@ -75,11 +79,10 @@ def read_page(cache, work, page):
     return total, blocks
 
 
-def source_words(cache, work):
+def academy_rows(cache, work, required_witness=None):
     # Alternate witnesses are interleaved paragraph by paragraph. Only compare
-    # the continuous Leiden text, preserving source positions before filtering.
+    # the requested witness, preserving source positions before filtering.
     seen = set()
-    rows = []
     first = read_page(cache, work, 1)
     for page in range(1, first[0] + 1):
         total, blocks = first if page == 1 else read_page(cache, work, page)
@@ -87,7 +90,8 @@ def source_words(cache, work):
             raise ValueError(f'Pagination changed in {work}')
         for block in blocks:
             witnesses = block.xpath('./div[@class="esBlockTitle"]//span[@mismsira]')
-            if len(witnesses) != 1 or witnesses[0].text_content().strip() != LEIDEN:
+            witness = ' / '.join(w.text_content().strip() for w in witnesses)
+            if required_witness and witness != required_witness:
                 continue
             for para in block.xpath('.//div[@class="esBlockPar"]'):
                 mm = para.get('mm15')
@@ -103,13 +107,17 @@ def source_words(cache, work):
                         continue
                     roots = tuple(span.get(f'srs{i}', '') for i in range(len(items)))
                     ids = tuple(span.get(f'kodm{i}') for i in range(len(items)))
-                    rows.append((mm, pos, ids, items, roots))
+                    yield witness, (mm, pos, ids, items, roots)
+
+
+def source_words(cache, work):
+    rows = [row for _, row in academy_rows(cache, work, LEIDEN)]
     if not rows:
         raise ValueError(f'Leiden witness missing in {work}')
     return rows
 
 
-def match(local, rows):
+def match(local, rows, *, compare_passages=False):
     # Keep quotations and Aramaic passages as context even without lexical analysis.
     source = [r[:4] for r in rows]
     surfaces = [key(items[0][0]) for _, _, _, items in source]
@@ -117,6 +125,8 @@ def match(local, rows):
     matches = align([t[3] for t in local], keys)
     matches.update(spelling_matches(local, source, keys, matches))
     matches.update((i, j) for i, j, _ in nearby_matches(local, source, keys, matches))
+    if compare_passages:
+        matches.update(passage_matches(local, source, keys, matches))
     ordered = [matches[i] for i in sorted(matches)]
     if any(a >= b for a, b in zip(ordered, ordered[1:])):
         raise ValueError('Non-monotone or reused Academy occurrence')
@@ -151,6 +161,12 @@ def build(cache, work, name, export):
     title = PREFIX + name
     if doc['title'] != title or doc['language'] != 'he' or doc['versionTitle'] != 'merged':
         raise ValueError(f'Unexpected edition for {title}')
+    return build_edition(doc, work, source_words(cache, work), export, separate_mishnah=True)
+
+
+def build_edition(doc, work, rows, export, *, separate_mishnah=False, witnesses=None,
+                  compare_passages=False, comparison_key=key):
+    title = doc['title']
     text_hash = hashlib.sha256(compact(doc['text']).encode()).hexdigest()
     book = dict(title=title, textHash=text_hash, units={}, passages=[], readings=[])
     target, local = [], []
@@ -162,7 +178,7 @@ def build(cache, work, name, export):
         address = compact(path)
         # Separate full prefixed Mishnah sections from the often identical
         # opening quotation of the discussion in the Leiden manuscript.
-        heading = re.match(r'^\s*<strong><big>(משנה|הלכה):</big></strong>', text)
+        heading = separate_mishnah and re.match(r'^\s*<strong><big>(משנה|הלכה):</big></strong>', text)
         preface = heading and heading[1] == 'משנה'
         start = 1 if heading else 0
         if not preface:
@@ -171,9 +187,8 @@ def build(cache, work, name, export):
         for n in range(start, len(tokens)):
             target.append((ref, n - start + 1, forms[n], None if preface else len(local)))
             if not preface:
-                local.append((address, n, path[0], tokens[n], forms[n]))
-    rows = source_words(cache, work)
-    matches = match(local, rows)
+                local.append((address, n, path[0], comparison_key(forms[n]), forms[n]))
+    matches = match(local, rows, compare_passages=compare_passages)
     readings, passages, counts = {}, {}, Counter()
     for ref, number, word, i in target:
         row = rows[matches[i]] if i in matches else None
@@ -185,10 +200,11 @@ def build(cache, work, name, export):
                 mm, pos, ids, items, roots = row
                 rule = {ARAM: 'language', QUOTE: 'quote', SHORT: 'abbreviation'}.get(status)
                 variant = items[0][0] if status in (SHORT, VARIANT) else None
-                reading = (token, tuple((label, code, root) for (_, label, code), root in zip(items, roots)),
+                reading = (key(word), tuple((label, code, root) for (_, label, code), root in zip(items, roots)),
                            variant, rule)
                 r = readings.setdefault(reading, len(readings))
-                p = passages.setdefault((work, mm), len(passages))
+                passage = (work, mm) if witnesses is None else (work, mm, witnesses[mm])
+                p = passages.setdefault(passage, len(passages))
                 book['units'][address][2].append([n, r, p, pos, int(ids[0])])
         counts[status] += 1
         if export:
@@ -201,7 +217,8 @@ def build(cache, work, name, export):
 
 
 class Spreadsheet:
-    def __init__(self, path):
+    def __init__(self, path, *, notes=None, section='Traktat', statuses=STATUSES):
+        self.statuses = statuses
         import xlsxwriter
         self.file = xlsxwriter.Workbook(path, {'constant_memory': True, 'strings_to_formulas': False})
         self.header = self.file.add_format({'bold': True, 'bg_color': '#254852', 'font_color': 'white'})
@@ -209,7 +226,7 @@ class Spreadsheet:
         self.overview = self.file.add_worksheet('Übersicht')
         self.overview.set_column(0, 0, 23)
         self.overview.set_column(1, 8, 19)
-        notes = [
+        notes = notes or [
             'Talmud Jeruschalmi · Sefaria (Hebrew, merged) und Maʾagarim · Automatischer Wortvergleich',
             'Textzeuge bei Maʾagarim · ' + LEIDEN + '. Die Stellen zählen Kapitel, Halacha und Segment nach Sefaria.',
             'Die Wortnummer zählt die hebräisch geschriebenen Wörter im Segment ab 1. Überschriften bleiben ungezählt.',
@@ -221,7 +238,7 @@ class Spreadsheet:
         for n, note in enumerate(notes):
             self.overview.merge_range(n, 0, n, 8, note, self.header if not n else None)
         self.start = len(notes) + 1
-        self.overview.write_row(self.start, 0, ['Traktat', 'Wörter', *STATUSES], self.header)
+        self.overview.write_row(self.start, 0, [section, 'Wörter', *statuses], self.header)
         self.overview.freeze_panes(self.start + 1, 1)
         self.index = self.start
 
@@ -250,11 +267,11 @@ class Spreadsheet:
 
     def summarize(self, name, counts):
         self.index += 1
-        self.overview.write_row(self.index, 0, [name, counts.total(), *(counts[s] for s in STATUSES)])
-        self.sheet.autofilter(0, 0, self.row, 12)
+        self.overview.write_row(self.index, 0, [name, counts.total(), *(counts[s] for s in self.statuses)])
+        self.sheet.autofilter(0, 0, self.row, self.sheet.dim_colmax)
 
     def finish(self, total):
-        self.overview.write_row(self.index + 1, 0, ['Gesamt', total.total(), *(total[s] for s in STATUSES)],
+        self.overview.write_row(self.index + 1, 0, ['Gesamt', total.total(), *(total[s] for s in self.statuses)],
                                 self.header)
         self.file.close()
 
