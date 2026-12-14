@@ -246,6 +246,12 @@ window.LibraryMishnahMorph=(()=>{
     const meanings=analyses.filter(a=>action.academy?a.code===action.code:headLemma(a)===head).map(a=>window.MishnahMeanings?.lookup(a,window.I18N?.lang||'de')?.text).filter(Boolean);
     close();openWordCard(head,{gloss:[...new Set(meanings)].join(' / '),morph:action.morph||'',academy:action.academy,dictionaries:rabbinicScope()});return;
    }const dict=e.target.closest('[data-mhm-dict]'),forms=e.target.closest('[data-mhm-forms]');if(dict){const q=unique[Number(dict.dataset.mhmDict)];close();openRabbinicDictionary(q);return;}if(forms){showForms(unique[Number(forms.dataset.mhmForms)],record);return;}if(e.target.closest('[data-mhm-word]')){close();openRabbinicDictionary(record.word);}};
+   // Gelehrtenname (nach „ר'“, „רבי“, „רב“, „רבן“, „בר“, „בן“ …): Knopf zur Wortkarte mit Bacher, Generation, Lehrern und Schülern
+   {const all=[...(word.closest('.txt')||document).querySelectorAll('.mhw')],prev=all[all.indexOf(word)-1],plain=s=>String(s||'').normalize('NFD').replace(/[^\u05d0-\u05ea'׳]/g,'');
+    const p=plain(prev?.textContent).replace(/׳/g,"'"),w=plain(record.word).replace(/['׳]/g,'');
+    if(prev&&/^[ודלש]?(ר'|רבי|ברבי|רב|רבן|מר|בר|בן)$/.test(p)&&w.length>1&&!/^(אמר|בר|בן|רבי|רב)$/.test(w)){
+     popup.querySelector('.mhm-actions')?.insertAdjacentHTML('afterbegin',`<button type="button" data-mhm-sage>${esc(t('Gelehrter'))} · <bdi lang="he" dir="rtl">${esc(w)}</bdi></button>`);
+     popup.querySelector('[data-mhm-sage]')?.addEventListener('click',ev=>{ev.stopPropagation();close();openWordCard(w,{gloss:'',morph:'HNp',dictionaries:rabbinicScope()});});}}
    const interlinear=germanInterlinearSection(word,esc,t);if(interlinear)(popup.querySelector('.mhm-badge')||popup.querySelector('.mhm-top'))?.insertAdjacentHTML('afterend',interlinear);
    const notes=window.LibraryMishnahAnnotations?.section(word,esc);if(notes)(popup.querySelector('.mhm-badge')||popup.querySelector('.mhm-top'))?.insertAdjacentHTML('afterend',notes);
    document.body.append(popup);position();

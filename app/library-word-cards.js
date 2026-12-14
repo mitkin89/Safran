@@ -68,7 +68,7 @@ window.LibraryWordCards = (() => {
     const fold=s=>String(s||'').normalize('NFD').replace(/[^א-ת ]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]).replace(/[אה](?= |$)/g,'א').replace(/ בר /g,' בן ').trim(); // עקיבה = עקיבא
     const [B,S]=await Promise.all([lazyScript('bacher-rabbis-data.js',()=>window.BACHER_RABBIS).catch(()=>null),lazyScript('rabbis-data.js',()=>window.RABBIS).catch(()=>null)]);
     const h=fold(head),head_=host.$('#fmHead');if((!B&&!S)||!h||h.includes(' ')||token!==wcToken||!head_||head_.querySelector('.fmBacher'))return;
-    const TITLE=/^(רבי|רבן|רב|מר|אבא)$/,words=he=>fold(he).split(' ').filter(w=>w&&!TITLE.test(w)),key=he=>words(he).join(' ');
+    const TITLE=/^(רבי|רבן|רב|מר|אבא)$/,words=he=>fold(he).split(' ').filter(w=>w&&!TITLE.test(w)),key=he=>{const f=String(he||'').normalize('NFD').replace(/[^\u05d0-\u05ea ]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]).replace(/ בר /g,' בן ').trim(),ws=f.split(/\s+/).filter(w=>w&&!TITLE.test(w));return ws.join(' ')||f;}; // genau (רבה ≠ רבא); „רב“ allein bleibt „רב“
     // Personen: Sefaria-Einträge (über alle hebräischen Namen) und Bachers Kapitel, über den Namen zusammengeführt
     const people=[],bySef=new Map(),byKey=new Map();
     if(S)S.forEach((r,i)=>{const names=[r[1],...r[4]].filter(Boolean);if(!names.some(n=>words(n).includes(h)))return;const p={sef:i,names,bacher:null};people.push(p);bySef.set(i,p);for(const n of names)byKey.set(key(n),p);});
