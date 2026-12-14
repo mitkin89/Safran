@@ -13,6 +13,7 @@ SERAIM = ('Berakhot', 'Peah', 'Demai', 'Kilayim', 'Sheviit', 'Terumot',
           'Maasrot', 'Maaser Sheni', 'Challah', 'Orlah', 'Bikkurim')
 MOED = ('Shabbat', 'Eruvin', 'Pesachim', 'Shekalim', 'Yoma', 'Sukkah',
         'Beitzah', 'Rosh Hashanah', 'Taanit', 'Megillah', 'Moed Katan', 'Chagigah')
+NASHIM = ('Yevamot', 'Ketubot', 'Nedarim', 'Nazir', 'Sotah', 'Gittin', 'Kiddushin')
 FIELDS = ('Grundform', 'Code', 'Glossenvorschlag', 'Satzfunktion / Gebrauch', 'Prüfstand',
           'Analysegrundlage', 'Anmerkung', 'Segal', 'Pérez Fernández · S.', 'Textzeichen')
 
@@ -69,9 +70,9 @@ def main():
     args = parser.parse_args()
     book = load_workbook(args.workbook, read_only=True)
     try:
-        orders = [order for order in (SERAIM, MOED) if set(order) <= set(book.sheetnames)]
+        orders = [order for order in (SERAIM, MOED, NASHIM) if set(order) <= set(book.sheetnames)]
         if len(orders) != 1:
-            raise ValueError('Expected exactly one complete order (Seraim or Moed)')
+            raise ValueError('Expected exactly one complete order (Seraim, Moed or Nashim)')
         files = [pack(book[t]) for t in orders[0]]
     finally:
         book.close()

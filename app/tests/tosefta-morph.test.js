@@ -14,7 +14,8 @@ const run = (file, window) => vm.runInNewContext(read(file), {window, URL});
 
 const orders = [
   ['Seraim', 'berakhot bikkurim challah demai kilayim maaser-sheni maasrot orlah peah sheviit terumot', [43109,3334,9]],
-  ['Moed', 'beitzah chagigah eruvin megillah moed-katan pesachim rosh-hashanah shabbat shekalim sukkah taanit yoma', [52303,0,30]]
+  ['Moed', 'beitzah chagigah eruvin megillah moed-katan pesachim rosh-hashanah shabbat shekalim sukkah taanit yoma', [52303,0,30]],
+  ['Nashim', 'gittin ketubot kiddushin nazir nedarim sotah yevamot', [41906,1641,15]]
 ];
 
 for (const [order, names, expected] of orders) test(order + ' covers each Vienna position and keeps the source witnesses separate', () => {
@@ -46,9 +47,12 @@ for (const [order, names, expected] of orders) test(order + ' covers each Vienna
           gaps++;
           assert.equal(status,'Offen');
           assert.ok(!lemma && !gloss && note);
-          // The quotation of Proverbs 28:17 in Yoma has a divergent reading.
+          // Only the divergent quotation in Yoma and the isolated dalet in Nazir lack a deletion mark.
           if (!words[i].includes('⟦')) {
-            assert.deepEqual([book.title,ref,i+1,words[i]], ['Tosefta Yoma (Lieberman)','4:11',26,'צום']);
+            const exception = order === 'Nashim'
+              ? ['Tosefta Nazir (Lieberman)','3:18',137,'ד']
+              : ['Tosefta Yoma (Lieberman)','4:11',26,'צום'];
+            assert.deepEqual([book.title,ref,i+1,words[i]], exception);
           }
           return;
         }
@@ -136,5 +140,15 @@ test('Moed opens contextual cards and distinguishes the public domain from the t
   assert.equal(reading.corpus, 'Tosefta');
   assert.match(reading.analyses[0].gloss, /Allgemeinheit|Öffentlichkeit|Viele/);
   assert.match(reading.hints[0], /Shabbat 1:1/);
+  assert.ok(reading.maagarim.links.length);
+});
+
+test('Nashim displays the possessive form and Academy evidence for co-wives', async () => {
+  const buttons = await bind(setup('yevamot', 'Yevamot'));
+  const reading = buttons.find(button => button.textContent === 'צרותיהן').resolve();
+  assert.equal(reading.analyses[0].head, 'צרה');
+  assert.match(reading.analyses[0].morph, /^HNcfpc\/Sp3[xf]p$/);
+  assert.match(reading.analyses[0].gloss, /ihre Mitfrauen/);
+  assert.match(reading.hints[0], /Yevamot 1:1/);
   assert.ok(reading.maagarim.links.length);
 });

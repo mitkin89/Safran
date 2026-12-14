@@ -7,6 +7,7 @@ window.ToseftaMaagarim = (() => {
   const morphology = new WeakMap();
   const zeraim = new Set(['Berakhot','Peah','Demai','Kilayim','Sheviit','Terumot','Maasrot','Maaser Sheni','Challah','Orlah','Bikkurim']);
   const moed = new Set(['Shabbat','Eruvin','Pesachim','Shekalim','Yoma','Sukkah','Beitzah','Rosh Hashanah','Taanit','Megillah','Moed Katan','Chagigah']);
+  const nashim = new Set(['Yevamot','Ketubot','Nedarim','Nazir','Sotah','Gittin','Kiddushin']);
   const statuses = {
     0: 'Für dieses Wort ist die Zuordnung zum Wiener Maʾagarim-Beleg offen.',
     '-1': 'Digital Mishnah ergänzt hier eine Lücke der Wiener Handschrift aus P120724.',
@@ -112,7 +113,7 @@ window.ToseftaMaagarim = (() => {
     const book = await loading.get(title);
     if (book?.title === title && book.versionTitle === version && book.textHash === doc.textHash) {
       await window.MidrashRabbah?.loadLexicon(lazyScript);
-      if (zeraim.has(match[1]) || moed.has(match[1])) {
+      if (zeraim.has(match[1]) || moed.has(match[1]) || nashim.has(match[1])) {
         const file = 'tosefta-morph/' + match[1].toLowerCase().replaceAll(' ', '-') + '.js';
         // A missing supplement must not hide the original Academy dialog.
         const pair = await Promise.all([
