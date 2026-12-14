@@ -1,5 +1,7 @@
 # Wilhelm Bacher – digitale Transkriptionen (Agada-Werke, Exegetische Terminologie, Tradition und Tradenten)
 
+<img src="portraits/bacher.jpg" alt="Porträt Wilhelm Bachers" width="180" align="right">
+
 [English](README.md)
 
 Version {{VERSION}} ({{DATE}}). Volltext-Transkriptionen der Hauptwerke **Wilhelm Bachers** (1850–1913) zur rabbinischen
