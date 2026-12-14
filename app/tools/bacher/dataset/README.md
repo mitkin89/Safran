@@ -31,6 +31,7 @@ of each JSON file and in `data/index.json`.
   links (`section:passage`) to their chapters.
 - `data/terminology-dictionary.json` – the Exegetical Terminology as a dictionary (headwords → article).
 - `data/index.json` – catalogue with counts; `manifest.json` – SHA-256 of every file and of the Safran inputs.
+- `portraits/bacher.jpg` – portrait of Wilhelm Bacher, unchanged from Safran (provenance in `portraits/README.md`).
 - `reports/check-report.md` – automatic checks (impossible Bible verses, page-number gaps); `scripts/` – the Safran
   tools that built and checked the data, plus `validate.cjs`.
 

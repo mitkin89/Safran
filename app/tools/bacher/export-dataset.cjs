@@ -95,6 +95,22 @@ for (const [title, slug] of WORKS) {
   }
 }
 
+// Porträt Wilhelm Bachers, unverändert aus Safran (Link auf die Fassung im letzten Commit, der es geändert hat)
+{
+  const img = read('portraits/bacher.jpg');
+  write('portraits/bacher.jpg', img);
+  let rev = 'main';
+  try { rev = cp.execFileSync('git', ['log', '-1', '--format=%H', '--', 'portraits/bacher.jpg'], { cwd: APP }).toString().trim() || 'main'; } catch { /* kein Git-Checkout */ }
+  write('portraits/README.md', `# Portrait / Porträt
+
+Original image file copied without modification from the portraits bundled with
+[Safran](https://github.com/mitkin89/Safran/tree/${rev}/app/portraits).
+The source link below identifies the exact image version used.
+
+- **Wilhelm Bacher (1850–1913)**: [bacher.jpg](https://github.com/mitkin89/Safran/blob/${rev}/app/portraits/bacher.jpg)
+`);
+}
+
 // Prüfbericht und Skripte
 if (fs.existsSync(path.join(APP, 'tools/bacher/check-report.md'))) write('reports/check-report.md', read('tools/bacher/check-report.md').toString());
 for (const f of fs.readdirSync(__dirname).filter(f => /\.(py|cjs)$/.test(f))) write(`scripts/${f}`, fs.readFileSync(path.join(__dirname, f), 'utf8'));

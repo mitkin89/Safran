@@ -2,7 +2,7 @@
 
 **Source texts.** The works of Wilhelm Bacher (1850–1913) reproduced here were published between 1878 and 1914 and
 are in the public domain. The register of names in *Tradition und Tradenten* (1914) is by Michael Guttmann (1872–1942)
-and is likewise in the public domain. The page images used (archive.org) are not included.
+and is likewise in the public domain. The page images used (archive.org) are not included. The portrait `portraits/bacher.jpg` is not covered by the licences below; it is copied unchanged from Safran (see `portraits/README.md`).
 
 **Transcription and data.** The transcriptions, markup, reference links, the index (`register-zu-den-agada-werken`),
 `data/rabbis.*`, `data/citations/`, `data/terminology-dictionary.json`, `data/index.json` and the reports are licensed under the

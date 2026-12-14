@@ -31,6 +31,7 @@ jeder JSON-Datei und in `data/index.json`.
   Namensformen und Verweisen (`Abschnitt:Absatz`) auf ihre Kapitel.
 - `data/terminology-dictionary.json` – die Exegetische Terminologie als Wörterbuch (Stichwörter → Artikel).
 - `data/index.json` – Katalog mit Zählungen; `manifest.json` – SHA-256 aller Dateien und der Safran-Eingaben.
+- `portraits/bacher.jpg` – Porträt Wilhelm Bachers, unverändert aus Safran (Herkunft in `portraits/README.md`).
 - `reports/check-report.md` – automatische Prüfungen (unmögliche Bibelverse, Lücken in der Seitenzählung);
   `scripts/` – die Safran-Werkzeuge, mit denen die Daten gebaut und geprüft wurden, und `validate.cjs`.
 
