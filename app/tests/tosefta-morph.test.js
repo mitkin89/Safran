@@ -12,16 +12,20 @@ const app = path.join(__dirname, '..');
 const read = file => fs.readFileSync(path.join(app, file), 'utf8');
 const run = (file, window) => vm.runInNewContext(read(file), {window, URL});
 
-test('Seraim proposals cover exactly the eleven Vienna texts, including substitutions and deletions', () => {
+const orders = [
+  ['Seraim', 'berakhot bikkurim challah demai kilayim maaser-sheni maasrot orlah peah sheviit terumot', [43109,3334,9]],
+  ['Moed', 'beitzah chagigah eruvin megillah moed-katan pesachim rosh-hashanah shabbat shekalim sukkah taanit yoma', [52303,0,30]]
+];
+
+for (const [order, names, expected] of orders) test(order + ' covers each Vienna position and keeps the source witnesses separate', () => {
   const window = {};
-  const files = fs.readdirSync(path.join(app, 'tosefta-morph')).sort();
-  assert.deepEqual(files, 'berakhot bikkurim challah demai kilayim maaser-sheni maasrot orlah peah sheviit terumot'.split(' ').map(s=>s+'.js'));
+  const files = names.split(' ').map(s=>s+'.js');
   let count = 0, gaps = 0, supplied = 0;
   for (const file of files) {
     run('tosefta-maagarim/' + file, window);
     run('tosefta-morph/' + file, window);
   }
-  assert.equal(Object.keys(window.TOSEFTA_MORPH).length, 11);
+  assert.equal(Object.keys(window.TOSEFTA_MORPH).length, files.length);
   for (const book of Object.values(window.TOSEFTA_MORPH)) {
     const source = window.TOSEFTA_MAAGARIM_BOOKS[book.title];
     assert.equal(source.versionTitle, book.versionTitle);
@@ -36,27 +40,31 @@ test('Seraim proposals cover exactly the eleven Vienna texts, including substitu
       ids.forEach((id,i) => {
         count++;
         if (source.units[ref][i] === -1) supplied++;
-        const [lemma,code,, ,status,method] = book.forms[id];
+        const [lemma,code,gloss,,status,method,note] = book.forms[id];
         assert.ok(status && method);
         if (!code) {
           gaps++;
           assert.equal(status,'Offen');
-          assert.match(words[i],/⟦/);
+          assert.ok(!lemma && !gloss && note);
+          // The quotation of Proverbs 28:17 in Yoma has a divergent reading.
+          if (!words[i].includes('⟦')) {
+            assert.deepEqual([book.title,ref,i+1,words[i]], ['Tosefta Yoma (Lieberman)','4:11',26,'צום']);
+          }
           return;
         }
-        assert.ok(lemma);
+        assert.ok(lemma && gloss);
         assert.equal(lemma.split('/').length,code.slice(1).split('/').filter(p=>!p.startsWith('S')).length);
         assert.ok(Morph.decode(code,lemma).segs.every(seg=>seg.pos));
       });
     }
   }
-  assert.deepEqual([count,supplied,gaps],[43109,3334,9]);
+  assert.deepEqual([count,supplied,gaps],expected);
 });
 
-function setup() {
+function setup(slug = 'berakhot', tractate = 'Berakhot') {
   const window = {MishnahMorph};
-  for (const path of ['tosefta-maagarim/berakhot.js','tosefta-morph/berakhot.js']) run(path, window);
-  const title = 'Tosefta Berakhot (Lieberman)';
+  for (const path of ['tosefta-maagarim/'+slug+'.js','tosefta-morph/'+slug+'.js']) run(path, window);
+  const title = 'Tosefta ' + tractate + ' (Lieberman)';
   const {versionTitle,textHash} = window.TOSEFTA_MAAGARIM_BOOKS[title];
   const {text} = JSON.parse(read(path.join('bundled','own',title,'he',versionTitle+'.json')));
   const doc = {entry:{title,rel:'doc'},text,versionTitle,textHash};
@@ -103,7 +111,7 @@ test('Vienna popup keeps Academy evidence distinct from grammatical proposals', 
   const incomplete = buttons[20].resolve();
   assert.equal(incomplete.maagarim,undefined);
   assert.match(incomplete.hints.join(' '),/זכאין/);
-  assert.match(incomplete.badge,/Unsicher/);
+  assert.match(incomplete.badge,/Text prüfen/);
 });
 
 test('mismatched or unavailable supplements preserve the old dialog, foreign editions get no annotation', async () => {
@@ -119,4 +127,14 @@ test('mismatched or unavailable supplements preserve the old dialog, foreign edi
     assert.equal(buttons.length===0,['version','text'].includes(fault));
     assert.ok(buttons.every(b=>!b.resolve));
   }
+});
+
+test('Moed opens contextual cards and distinguishes the public domain from the title Rav', async () => {
+  const buttons = await bind(setup('shabbat', 'Shabbat'));
+  const word = buttons.find(button => button.textContent === 'הרבים');
+  const reading = word.resolve();
+  assert.equal(reading.corpus, 'Tosefta');
+  assert.match(reading.analyses[0].gloss, /Allgemeinheit|Öffentlichkeit|Viele/);
+  assert.match(reading.hints[0], /Shabbat 1:1/);
+  assert.ok(reading.maagarim.links.length);
 });
