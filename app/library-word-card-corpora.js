@@ -1,4 +1,4 @@
-window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf,openMishnah,changed}){
+window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf,openMishnah,changed,readAcademySource}){
  let pending,state=null;
  const panel=document.createElement('div');panel.id='fmCorpusControls';panel.hidden=true;$('#fmTabs').before(panel);
  const body=document.createElement('div');body.id='fmCorpusBody';body.hidden=true;$('#fmTabs').after(body);
@@ -9,7 +9,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
  function model(){return pending||(pending=Promise.all([load('word-card-corpora.js',()=>window.WordCardCorpora),load('word-card-corpora-data.js',()=>window.WORD_CARD_CORPORA)]).then(([api,D])=>api.create(D,{GM:gm(),Forms:forms(),Morph:morph()})).catch(e=>{pending=null;throw e;}));}
  function reset(){state=null;panel.hidden=true;body.hidden=true;$('#formsPanel').classList.remove('corpus-filtered');}
  async function attach(ctx,current){reset();const marker=state={ctx,loading:true};try{const api=await model();if(state!==marker||!current())return;
-  const [tanach,index]=await Promise.all([ctx.loadTanach?.().catch(()=>null),ctx.academy?window.MidrashRabbah.concordance(ctx.academy,load):null]);
+  const [tanach,index]=await Promise.all([ctx.loadTanach?.().catch(()=>null),ctx.academy?window.MidrashRabbah.concordance(ctx.academy,load,readAcademySource):null]);
   if(state!==marker||!current())return;
   const base=ctx.rows||api.base(tanach||ctx),extra=ctx.rows?[]:[...new Set((ctx.heads||[ctx.head]).map(h=>ctx.greek?h:window.WordCardCorpora.fold(h)))].flatMap(h=>api.extra(h,ctx.greek));Object.assign(marker,{api,lemmaPreset:ctx.restore?.filters?.lemma?undefined:{head:ctx.head,cls:api.wordClass?.(ctx.mishnahMorph)||''},openTanach:tanach?.open,index,rows:[...base,...extra,...(index?.rows||[])],scope:ctx.only||ctx.greek?'all':'Tanach',filters:{...(ctx.restore?.filters||{})},limit:100,more:false,loading:false,root:ctx.restore?.root,edition:ctx.restore?.edition,reverse:ctx.restore?.reverse,translationFilters:{...ctx.restore?.translationFilters},reverseLemma:ctx.restore?.reverseLemma,reverseLimit:ctx.restore?.reverseLimit||30,density:ctx.restore?.density,rootCache:new Map()});if(ctx.restore?.scope)marker.scope=ctx.restore.scope;panel.hidden=false;render();
  }catch{if(state===marker){panel.hidden=false;panel.textContent=t('Korpusdaten konnten nicht geladen werden.');}}}
@@ -39,7 +39,23 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   }
   return {forms:rows,sections,total:sum(items)};
  }
- function render(){const S=state;if(!S||S.loading)return;const {api,rows,scope,filters}=S,scopes=S.ctx.aramaic?['all',...new Set(rows.map(r=>r.corpus))]:S.ctx.greek?['all','LXX','Josephus','Philo','Aquila','Symmachus','Theodotion']:['all','Tanach','Mishnah','Tosefta','MT','Samaritan'];
+ // Fill only the references actually shown, including mixed lists and form drill-downs.
+ function showContexts(box){
+  const S=state,card=window.MishnahWordCard;
+  if(!S?.index?.context||!card.ctxOn())return;
+  for(const link of box.querySelectorAll('.wcCorpusRef > a[data-hit]')){
+   const hit=S.linkedHits[link.dataset.hit];
+   if(!S.index.books[hit.corpus])continue;
+   S.index.context(hit).then(part=>{
+    if(part&&state===S&&body.contains(link))link.parentElement.insertAdjacentHTML('beforeend',card.contextLines([part],esc));
+   });
+  }
+ }
+ function render(){
+  renderBody();
+  if(!body.hidden)showContexts(body);
+ }
+ function renderBody(){const S=state;if(!S||S.loading)return;const {api,rows,scope,filters}=S,scopes=S.ctx.aramaic?['all',...new Set(rows.map(r=>r.corpus))]:S.ctx.greek?['all','LXX','Josephus','Philo','Aquila','Symmachus','Theodotion']:['all','Tanach','Mishnah','Tosefta','MT','Samaritan'];
   const index=S.index;
   if(index){Object.assign(names,index.names);scopes.push(...Object.keys(index.names));}
   const academy=index?.books[scope];
@@ -95,7 +111,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
    return positions.get(h.id);
   }
   S.hitLink=(h,caption)=>`<a href="#" data-hit="${hitIx(h)}" data-hover-ref="${esc(h.title+' '+[...h.path.filter(n=>n!=='').map(n=>typeof n==='number'?n+1:n),h.label].join(':'))}" data-preview-source="${esc(JSON.stringify({title:h.title,rel:h.rel,path:h.path,label:h.label,field:h.field,version:h.version,corpus:h.corpus}))}" data-target-forms="${esc(JSON.stringify(h.targetForms||[]))}" data-hover-version="${esc(h.version)}">${esc(caption)}</a>`;
-  const refs=(list=hits)=>`<div class="fmRL">${list.slice(0,S.limit).map(h=>`<div class="wcCorpusRef">${S.hitLink(h,h.title+' '+[...h.path.filter(n=>n!=='').map(n=>typeof n==='number'?n+1:n),h.label].join(':'))} · ${mishnah||index?.books[h.corpus]||h.corpus==='Tosefta'?`<bdi lang="he">${esc(h.targetForms[0])}</bdi>`+(mishnah?'':index?.books[h.corpus]?' · '+esc(I18N.t('Wort {}',h.token+1)):' · '+esc(t(names[h.corpus]))):esc(t(names[h.corpus]||h.corpus))}${h.n>1?' ×'+h.n:''}${h.field?`<br><bdi lang="grc">${esc(h.field.reading)}</bdi><br><small>Field ${h.field.volume===2?'II':'I'}, ${esc(String(h.field.page))} · ${esc(h.field.head)}</small><details data-hx-source="${h.field.index}"><summary>Field · Original</summary><div class="wcHexOriginal"></div></details>`:''}${window.MishnahWordCard?.refContext(S,h,esc)||''}</div>`).join('')}</div>${list.length>S.limit?`<button type="button" data-more>${esc(t('Weitere Belege'))}</button>`:''}`;
+  const refs=(list=hits)=>`<div class="fmRL">${academy&&list.length?`<div class="wcTrCx">${window.MishnahWordCard.contextToggle(esc,t)}</div>`:''}${list.slice(0,S.limit).map(h=>`<div class="wcCorpusRef">${S.hitLink(h,h.title+' '+[...h.path.filter(n=>n!=='').map(n=>typeof n==='number'?n+1:n),h.label].join(':'))} · ${mishnah||index?.books[h.corpus]||h.corpus==='Tosefta'?`<bdi lang="he">${esc(h.targetForms[0])}</bdi>`+(mishnah?'':index?.books[h.corpus]?' · '+esc(I18N.t('Wort {}',h.token+1)):' · '+esc(t(names[h.corpus]))):esc(t(names[h.corpus]||h.corpus))}${h.n>1?' ×'+h.n:''}${h.field?`<br><bdi lang="grc">${esc(h.field.reading)}</bdi><br><small>Field ${h.field.volume===2?'II':'I'}, ${esc(String(h.field.page))} · ${esc(h.field.head)}</small><details data-hx-source="${h.field.index}"><summary>Field · Original</summary><div class="wcHexOriginal"></div></details>`:''}${window.MishnahWordCard?.refContext(S,h,esc)||''}</div>`).join('')}</div>${list.length>S.limit?`<button type="button" data-more>${esc(t('Weitere Belege'))}</button>`:''}`;
   S.hits=hits;S.refs=refs;S.selected=selected;S.portraitOf=portraitOf;S.featureLabel=label;S.dimensions=dimensions;
   if(mt&&tab!=='concordance'&&tab!=='forms'){body.innerHTML=window.MishnahWordCard.compare(S,esc,t);showSelectedForm();return;}
   if(mishnah||academy){
@@ -174,7 +190,8 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
  const chip=e.target.closest('.fmF[data-i]');if(chip&&state?.table){
   const indices=state.formIndices=chip.dataset.i.split(',').map(Number),rows=indices.map(i=>state.table.forms[i]).filter(Boolean);
   body.querySelectorAll('.fmF.sel').forEach(b=>b.classList.remove('sel'));chip.classList.add('sel');
-  body.querySelector('[data-form-refs]').innerHTML=state.refs(state.api.unique(rows));return;
+  const box=body.querySelector('[data-form-refs]');
+  box.innerHTML=state.refs(state.api.unique(rows));showContexts(box);return;
  }
  const nav=e.target.closest('.fmNav [data-sec]');if(nav){const section=body.querySelector('.fmSec[data-sec="'+nav.dataset.sec+'"]');section.open=true;section.scrollIntoView({block:'start'});return;}
  const more=e.target.closest('.fmMoreB');if(more){more.previousElementSibling.hidden=false;more.hidden=true;return;}

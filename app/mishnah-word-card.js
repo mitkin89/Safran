@@ -7,12 +7,16 @@ window.MishnahWordCard = (() => {
  // Kontextzeile unter einem Beleg: Nachbarwörter der Handschrift, darunter ihre Wiedergaben je Ausgabe; das Wort hervorgehoben
  const ctxOn=()=>{try{return localStorage.getItem('wcTrCtx')!=='0';}catch{return true;}};
  function context(state,hit,sources,esc){
+  return contextLines(sources.map(i=>state.api.mishnahContext?.(hit,i)).filter(Boolean),esc);
+ }
+ function contextLines(parts,esc){
+  if(!parts.length)return '';
   const line=(xs,before,after)=>(before?'… ':'')+xs.map(x=>x.on?`<mark>${esc(x.t)}</mark>`:esc(x.t)).join(' ').replace(/\s+([,.;:!?])/g,'$1')+(after?' …':'');
-  const parts=sources.map(i=>state.api.mishnahContext?.(hit,i)).filter(Boolean);if(!parts.length)return '';
   const he=parts[0].he.length?`<span class="wcCxHe" lang="he" dir="rtl">${line(parts[0].he,parts[0].before,parts[0].after)}</span>`:'';
   const de=parts.map(c=>c.de.length?`<span class="wcCxDe" lang="de" dir="ltr">${line(c.de,c.before,c.after)}</span>`:'').join('');
   return he||de?`<div class="wcCx">${he}${de}</div>`:'';
  }
+ const contextToggle=(esc,t)=>`<div class="cxT"><button type="button" class="wcTrCtxT" aria-pressed="${ctxOn()}">${esc(t(ctxOn()?'Kontext ausblenden':'Kontext zeigen'))}</button></div>`;
  function occurrences(state,hits,sources,esc,t){
   let tractate='',html='';
   for(const [index,hit] of hits.slice(0,state.limit).entries()){
@@ -27,8 +31,7 @@ window.MishnahWordCard = (() => {
    const de=sources.map(i=>`<bdi class="de" lang="de">${esc(state.api.mishnahWording(hit,i))}</bdi>`).join('');
    html+=`<div class="ln${sources.length===2?' mhPair':''}" data-token="${hit.token}">${ref}<span><bdi class="he" lang="he">${esc(hit.targetForms[0])}</bdi>${position}</span>${de}${ctxOn()?context(state,hit,sources,esc):''}</div>`;
   }
-  const toggle=`<div class="cxT"><button type="button" class="wcTrCtxT" aria-pressed="${ctxOn()}">${esc(t(ctxOn()?'Kontext ausblenden':'Kontext zeigen'))}</button></div>`;
-  return `<div class="wcTrCx">${toggle}${html}${hits.length>state.limit?`<button type="button" data-more>${esc(t('Weitere Belege'))}</button>`:''}</div>`;
+  return `<div class="wcTrCx">${contextToggle(esc,t)}${html}${hits.length>state.limit?`<button type="button" data-more>${esc(t('Weitere Belege'))}</button>`:''}</div>`;
  }
  function reversePanel(state,esc,t){
   if(!state.reverse)return '';
@@ -143,5 +146,5 @@ window.MishnahWordCard = (() => {
  }
  // Kontext unter einem Beleg der Stellenlisten (Mischna mit beiden Ausgaben, Tosefta nur hebräisch)
  function refContext(state,hit,esc){return hit?.token!=null&&ctxOn()?context(state,hit,hit.corpus==='Mishnah'?[0,1]:[0],esc):'';}
- return {overview,copyText,refContext,compare};
+ return {overview,copyText,refContext,compare,contextLines,contextToggle,ctxOn};
 })();

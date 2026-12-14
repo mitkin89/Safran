@@ -1154,6 +1154,10 @@
       showTab('search'); searchUI.clearSelection(); searchUI.apply({ q: String(q || '').replace(/[\u0591-\u05C7]/g, ''), l: 'auto' }); searchUI.run();
     },
     syntaxSection: context => wordPopupUI.syntaxSection(context),
+    readAcademySource(hit){
+      const entry=entries.find(e=>e.kind==='he' && e.title===hit.title && (hit.rel ? e.rel===hit.rel : e.versionTitle===hit.version));
+      if(entry)return cache.get(entry.rel) || O.read(entry.rel);
+    },
     openCorpusRef(hit,mode){
       const entry=hit.rel?entries.find(e=>e.rel===hit.rel):entries.find(e=>e.title===hit.title&&(hit.version==='Westminster'?/^Westminster/.test(e.versionTitle):e.versionTitle===hit.version));
       if(!entry)return;

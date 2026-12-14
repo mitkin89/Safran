@@ -97,6 +97,56 @@ window.MidrashRabbah = (() => {
         : rule === 'pronoun' ? 'Abweichende Lesart' : source ? 'Maschineller Vorschlag · abweichende Wortform' : 'Maschineller Vorschlag'};
   }
 
+  // Reader and concordance share word boundaries, exclusions and the passage fingerprint.
+  function checkedTokens(txt, unit) {
+    const walker = document.createTreeWalker(txt, NodeFilter.SHOW_TEXT), tokens = [];
+    for (let node; (node = walker.nextNode());) {
+      if (node.parentElement?.closest('small,sup,.note,.footnote')) continue;
+      for (const m of node.data.matchAll(/[א-ת][א-ת\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7'’׳״"]*/gu)) {
+        const key = m[0].normalize('NFD').replace(/[\u0591-\u05c7]/gu, '').replace(/[׳’]/gu, "'").replace(/״/gu, '"');
+        tokens.push({node, offset: m.index, word: m[0], key});
+      }
+    }
+    if (tokens.length !== unit[0]) return null;
+    let hash = 2166136261;
+    for (const ch of tokens.map(t => t.key).join(' ')) hash = Math.imul(hash ^ ch.charCodeAt(0), 16777619);
+    return (hash >>> 0) === unit[1] ? tokens : null;
+  }
+
+  function contextReader(catalog, readSource) {
+    // One library read per work in a batch. Keep only the recent passages on this card.
+    const pending = new Map(), passages = new Map();
+    async function words(hit) {
+      const [book, ...address] = catalog.units[hit.unit];
+      const check = catalog.checks[hit.unit];
+      if (!pending.has(book)) {
+        pending.set(book, Promise.resolve().then(() => readSource(hit)).finally(() => pending.delete(book)));
+      }
+      const doc = await pending.get(book);
+      if (doc?.entry?.kind !== 'he' || doc.entry.title !== catalog.books[book].title) return null;
+      const html = address.reduce((node, part) => node?.[part], doc.text);
+      if (typeof html !== 'string') return null;
+      // Parse in an inert template. Only escaped words reach the card.
+      const template = document.createElement('template');
+      template.innerHTML = html;
+      const tokens = checkedTokens(template.content, check);
+      return tokens?.map(({word, key}) => ({word, key}));
+    }
+    return async function context(hit, radius = 4) {
+      if (!catalog.checks?.[hit.unit]) return null;
+      if (!passages.has(hit.unit)) {
+        if (passages.size >= 200) passages.delete(passages.keys().next().value);
+        passages.set(hit.unit, words(hit).catch(() => null));
+      }
+      const tokens = await passages.get(hit.unit);
+      const i = hit.token, start = catalog.checks[hit.unit][2] || 0;
+      if (i < start || !tokens?.[i] || !hit.targetForms.includes(tokens[i].key)) return null;
+      const a = Math.max(start, i - radius), b = Math.min(tokens.length, i + radius + 1);
+      const he = tokens.slice(a, b).map(({word}, j) => ({t:word, on:a + j === i}));
+      return {he, de:[], before:a > start, after:b < tokens.length};
+    };
+  }
+
   function decorate(root, docs, path, cards) {
     const ready = new Map(docs.filter(d => editions.has(d)).map(d => [d.entry.rel, editions.get(d)]));
     if (!ready.size) return;
@@ -108,18 +158,8 @@ window.MidrashRabbah = (() => {
       if (parts.some(p => !/^[1-9]\d*$/.test(p))) continue;
       const unit = book.units[JSON.stringify(path.concat(parts.map(p => Number(p) - 1)))];
       if (!unit) continue;
-      const walker = document.createTreeWalker(txt, NodeFilter.SHOW_TEXT), tokens = [];
-      for (let node; (node = walker.nextNode());) {
-        if (node.parentElement.closest('small,sup,.note,.footnote')) continue;
-        for (const m of node.data.matchAll(/[א-ת][א-ת\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7'’׳״"]*/gu)) {
-          const key = m[0].normalize('NFD').replace(/[\u0591-\u05c7]/gu, '').replace(/[׳’]/gu, "'").replace(/״/gu, '"');
-          tokens.push({node, offset: m.index, word: m[0], key});
-        }
-      }
-      if (tokens.length !== unit[0]) continue;
-      let hash = 2166136261;
-      for (const ch of tokens.map(t => t.key).join(' ')) hash = Math.imul(hash ^ ch.charCodeAt(0), 16777619);
-      if ((hash >>> 0) !== unit[1] || unit[2].some(([i, r]) => tokens[i]?.key !== book.readings[r][0])) continue;
+      const tokens = checkedTokens(txt, unit);
+      if (!tokens || unit[2].some(([i, r]) => tokens[i]?.key !== book.readings[r][0])) continue;
       txt.dataset.rabbahReady = '1';
       const evidence = new Map(unit[2].map(r => [r[0], r]));
       // Build one fragment per text node. Thousands of live ranges for a
@@ -160,7 +200,7 @@ window.MidrashRabbah = (() => {
   // Load just the slices for the selected Academy entry and its attested root.
   // The key is the Academy ID, so homographs do not merge on consonants.
   const names = {'mishneh-torah':'Mischne Tora', yerushalmi:'Jeruschalmi', 'midrash-rabbah':'Midrasch Rabba'};
-  async function concordance(source, lazy) {
+  async function concordance(source, lazy, readSource) {
     const get = key => lazy('maagarim-index/' + key + '.js', () => window.MAAGARIM_INDEX?.[key]);
     const catalog = await get('catalog');
     const codes = new Set([source.code, ...(catalog.roots[source.root] || [])]);
@@ -199,7 +239,7 @@ window.MidrashRabbah = (() => {
         return {...b, group, name:b.title.replace(/^(Mishneh Torah, |Jerusalem Talmud )/,'')};
       }).sort((a,b) => a.work-b.work || a.section-b.section || a.title.localeCompare(b.title));
     }
-    return {rows,rootRows,root:source.root,books,names};
+    return {rows,rootRows,root:source.root,books,names,context:readSource && contextReader(catalog, readSource)};
   }
   return {load, decorate, card, analysis, concordance};
 })();

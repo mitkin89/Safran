@@ -4,7 +4,7 @@
 const fs = require('node:fs'), path = require('node:path');
 const app = path.resolve(__dirname, '../..');
 const output = path.join(app, 'maagarim-index');
-const books = [], units = [], entries = new Map(), roots = new Map();
+const books = [], units = [], checks = [], entries = new Map(), roots = new Map();
 const corpora = ['yerushalmi', 'mishneh-torah', 'midrash-rabbah'];
 for (const corpus of corpora) {
   const dir = path.join(app, corpus + '-maagarim');
@@ -15,10 +15,12 @@ for (const corpus of corpora) {
     const [work, mm] = book.passages[0];
     const meta = {corpus, title: book.title, work, section: Number(mm.slice(0, 3)), words: 0};
     const b = books.push(meta) - 1;
-    for (const [address, [size, , records, start]] of Object.entries(book.units)) {
+    for (const [address, [size, checksum, records, start]] of Object.entries(book.units)) {
       meta.words += size - (start || 0);
       if (!records.length) continue;
       const unit = units.push([b, ...JSON.parse(address)]) - 1;
+      // Match the reader's tokenization before displaying a local excerpt.
+      checks.push(start ? [size, checksum, start] : [size, checksum]);
       for (const [i, reading] of records) {
         const [word, analyses] = book.readings[reading];
         for (const [label, code, root] of analyses) {
@@ -47,7 +49,7 @@ function write(file, key, data) {
   fs.writeFileSync(path.join(output, file + '.js'),
     'window.MAAGARIM_INDEX ??= {};\nwindow.MAAGARIM_INDEX[' + JSON.stringify(key) + '] = ' + JSON.stringify(data) + ';\n');
 }
-write('catalog', 'catalog', {books, units, chunks:chunks.length,
+write('catalog', 'catalog', {books, units, checks, chunks:chunks.length,
   roots:Object.fromEntries(Array.from(roots, ([key, codes]) => [key, [...codes]]))});
 chunks.forEach((chunk, n) => write(n, n, chunk));
 console.log(books.length, 'works,', units.length, 'passages,', entries.size, 'entries');
