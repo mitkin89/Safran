@@ -421,12 +421,27 @@ ipcMain.handle('book:download', async (e, o) => {
 });
 
 // ---------- Offline-Bibliothek: Daten und Dateizugriff ----------
+// Netzzugriff mit Ausweichquelle: Ist eine Datei des Sefaria-Exports nicht zu laden (Netzfehler, gesperrt, entfernt),
+// kommt sie aus der Kopie https://github.com/mitkin89/sefaria-mirror (mirror.js).
+const MIR = require('./mirror');
+const mirror = new MIR.Mirror((url, range) => fetchDirect(url, 120000, range));
 async function fetchBuffer(url, timeoutMs = 120000) {
+  try { return await fetchDirect(url, timeoutMs); }
+  catch (err) {
+    if (!MIR.handles(url)) throw err;
+    try { const buf = await mirror.fetch(url); console.warn('Sefaria-Export nicht erreichbar, aus der Kopie geladen:', url); return buf; }
+    catch { throw err; }
+  }
+}
+
+async function fetchDirect(url, timeoutMs = 120000, range = null) {
   const ac = new AbortController();
   let timer = setTimeout(() => ac.abort(), timeoutMs); // hängt die Verbindung, wird nach zwei Minuten abgebrochen (und von fetchWithRetry wiederholt)
   try {
-    const res = await net.fetch(url, { signal: ac.signal });
+    const headers = range ? { Range: `bytes=${range[0]}-${range[1]}` } : undefined;
+    const res = await net.fetch(url, { signal: ac.signal, headers });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    if (range && res.status !== 206) throw new Error('Bereichsanfrage nicht unterstützt');
     const buf = Buffer.from(await res.arrayBuffer());
     return buf;
   } catch (err) {
