@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below, together with the printed works of Wilhelm Bacher."
+type: dataset
+title: "Wilhelm Bacher – digital transcriptions of the Agada works, the Exegetical Terminology and Tradition und Tradenten"
+authors:
+  - family-names: Itkin
+    given-names: Igor Mendel
+version: "{{VERSION}}"
+date-released: "{{DATE}}"
+license: CC-BY-4.0
+repository-code: "https://github.com/mitkin89/bacher"
+keywords: [Wilhelm Bacher, Aggadah, Agada, Tannaim, Amoraim, rabbinic literature, exegetical terminology, transcription, German]
+references:
+  - type: book
+    title: "Die Agada der Tannaiten; Die Agada der palästinensischen Amoräer; Die Agada der babylonischen Amoräer; Die exegetische Terminologie der jüdischen Traditionsliteratur; Tradition und Tradenten; Rabbanan"
+    authors:
+      - family-names: Bacher
+        given-names: Wilhelm

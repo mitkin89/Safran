@@ -1,0 +1,13 @@
+{
+  "title": "Wilhelm Bacher – digital transcriptions of the Agada works, the Exegetical Terminology and Tradition und Tradenten",
+  "upload_type": "dataset",
+  "version": "{{VERSION}}",
+  "description": "Full-text transcriptions of Wilhelm Bacher's works on rabbinic aggadah: Die Agada der Tannaiten (I–II), Die Agada der palästinensischen Amoräer (I–III), Die Agada der babylonischen Amoräer, Rabbanan – Die Agada der Gelehrten, the Bibelstellenregister to the Agada volumes, Die exegetische Terminologie der jüdischen Traditionsliteratur (I–II) and Tradition und Tradenten, made with Claude (Anthropic) from public scans on archive.org; not proofread. Provided as JSON (HTML markup with footnotes, page numbers and linked references), plain text, citation tables (passage → Bible, Mishnah, Talmud, Midrash), a list of sages with links to Bacher's chapters, the terminology as a dictionary, and SHA-256 hashes. Bacher's texts are in the public domain; transcription and data CC BY 4.0. Prepared for the Safran library (https://github.com/mitkin89/Safran).",
+  "creators": [{ "name": "Itkin, Igor Mendel" }],
+  "license": "cc-by-4.0",
+  "language": "deu",
+  "keywords": ["Wilhelm Bacher", "Aggadah", "Agada", "Tannaim", "Amoraim", "rabbinic literature", "exegetical terminology", "transcription"],
+  "related_identifiers": [
+    { "identifier": "https://github.com/mitkin89/Safran", "relation": "isSupplementTo", "scheme": "url" }
+  ]
+}
