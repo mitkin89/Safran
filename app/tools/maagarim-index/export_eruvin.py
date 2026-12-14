@@ -13,6 +13,7 @@ from export_berakhot_check import context
 from export_gemara import APP, LABELS, QUERY, descriptions, details
 from eruvin_lexica import Lexica
 from gemara_eruvin_followup import UNCERTAIN
+from gemara_eruvin_review import REVIEWED, UNRESOLVED
 from gemara_comparison import skeleton
 from gemara_evidence import clean
 
@@ -84,11 +85,11 @@ def export(db, path):
             page['old_match'] += previous in UNCERTAIN and match == 'Lemma und Code gleich'
             page['old_diff'] += previous in UNCERTAIN and match == 'Code weicht ab'
             page['filled'] += not prior[3] and bool(row[9])
-            page['single'] += row[4] in ('eruvin-context', 'eruvin-terminal')
+            page['single'] += row[4] in ('eruvin-context', 'eruvin-terminal', REVIEWED, UNRESOLVED)
             page['table'] += bool(refs or pages_ref)
             page['academy'] += ma.startswith('Grundform')
             page['none'] += not (refs or pages_ref or ma.startswith('Grundform'))
-            page['uncertain'] += row[4] in UNCERTAIN
+            page['uncertain'] += row[4] in (*UNCERTAIN, UNRESOLVED)
             page['missing'] += not row[9]
             count += 1
             ws.write_row(count, 0, [*d[:4], d[6], d[11], d[9], d[10], d[12],
@@ -120,7 +121,7 @@ def export(db, path):
             ('Umfang', f"{count} Wortstellen. Die Blätter verlinken auf die erste Zeile je Seite. "
              "Die Tabelle zeigt jeweils den ersten Vorschlag. Alternativen stehen in Safran."),
             ('Status', f"{totals['single']} KI-Einzellesungen. Die übrigen Einträge sind Form- oder Kontextvorschläge. "
-             "Eine menschliche Prüfung und die direkte Durchsicht der Bücher stehen aus."),
+             "Direkte Belege sind in der Einzelprüfung ausdrücklich gekennzeichnet. Die menschliche Prüfung steht aus."),
             ('Formvergleich', f"{totals['table']} Treffer in den erfassten Formentabellen oder Paradigmen. "
              "Seitenangaben stammen aus lokalen Auszügen zu Bar-Asher Siegal (2013) und Sokoloff, DJBA (2002). "
              "Ein passendes Konsonantenmuster sichert keine Satzbedeutung."),

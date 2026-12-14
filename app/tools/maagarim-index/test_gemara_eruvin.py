@@ -118,3 +118,69 @@ class EruvinTests(unittest.TestCase):
         del words[12]
         self.assertFalse(lex.lookup('53b', words, 11, 'עלת')[2])
         self.assertEqual(list(citations('bErub 53ᵇ תפלא.')), [('53b', ' תפלא')])
+
+    def test_individual_review_binding_and_history(self):
+        import json
+        from gemara_eruvin_review import Review, fingerprint, UNRESOLVED
+        w = clean('מִנַּכְרָא')
+        old = 'eruvin-tentative'
+        opts = (reading('מן/נכרא', 'HR/Ncmsa', 'Test', 'ist erkennbar'),
+                reading('נכר', 'AVPrfsa', 'Alternative'))
+        key = ('92a', 10, 8)
+        row = dict(next(r for r in table('eruvin-review') if r['ref'] == '92a:10.8'),
+                   sha256=fingerprint(old, opts))
+        for changed in [(w, old, opts[:1]), (w, 'eruvin-context', opts), ('מנכרא', old, opts)]:
+            with self.assertRaisesRegex(ValueError, '92a:10.8'):
+                Review([row]).apply(key, *changed)
+        with self.assertRaises(ValueError):
+            Review([row, row])
+        with self.assertRaisesRegex(ValueError, 'Unused'):
+            Review([row]).save(None)
+        review = Review([row])
+        self.assertEqual(review.apply(('92a', 10, 13), w, old, opts), (old, opts))
+        state, new = review.apply(key, w, old, opts)
+        self.assertEqual(state, UNRESOLVED)
+        self.assertEqual(new[0][:2], ('נכר', 'AVirfsa'))
+        self.assertEqual(new[1:], opts[1:])
+        with sqlite3.connect(':memory:') as db:
+            review.save(db)
+            history, source = db.execute('SELECT vorher,quelle FROM eruvin_einzelpruefung').fetchone()
+            self.assertEqual(json.loads(history), list(map(list, opts)))
+            self.assertIn('Jastrow', source)
+
+    def test_review_cards_match_each_address_and_decision(self):
+        from build_lexicon import APP
+        from gemara_evidence import js_value
+        from gemara_eruvin_review import Review, REVIEWED, UNRESOLVED
+        from gemara_eruvin_followup import UNCERTAIN
+        from gemara_shabbat_context import ROLES
+        import json
+        data = js_value(APP / 'gemara' / 'eruvin.js', '{"title":')
+        pending = Review().pending
+        priority = 0
+        for address, line in data['units'].items():
+            page, segment = json.loads(address)
+            for i, rid in enumerate(line, 1):
+                if not rid:
+                    continue
+                word, status, options, _ = data['readings'][rid]
+                if status in UNCERTAIN:
+                    priority += 1
+                if status not in (REVIEWED, UNRESOLVED):
+                    continue
+                priority += 1
+                ref = f"{page//2+1}{'ab'[page%2]}:{segment+1}.{i}"
+                row = pending.pop(ref)
+                self.assertEqual(row['word'], word, ref)
+                self.assertEqual(status == UNRESOLVED, row['certainty'] == 'unsicher', ref)
+                first = options[0]
+                for col, field in [(0, 'lemma'), (1, 'morph'), (3, 'gloss'), (6, 'subject')]:
+                    if row[field] != '-':
+                        self.assertEqual(first[col], '' if row[field] == '0' else row[field], ref)
+                if row['role'] != '-':
+                    self.assertEqual(first[4], ROLES[row['role']], ref)
+                self.assertIn(row['note'], first[5], ref)
+                if row['source'] != '-':
+                    self.assertIn(row['source'], first[5], ref)
+        self.assertEqual(len(pending), 0)
+        self.assertEqual(priority, 8691)

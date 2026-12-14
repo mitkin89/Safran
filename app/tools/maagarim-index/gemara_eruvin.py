@@ -7,11 +7,14 @@ from build_lexicon import reference, GRAMMAR
 from gemara_analysis import sublemma
 from gemara_comparison import skeleton
 from gemara_evidence import clean, table
+from gemara_eruvin_review import Review, REVIEWED, UNRESOLVED
 from gemara_opening import ERUVIN_PAGES
 import gemara_shabbat_context as sc
 from gemara_sources import Sources, academy_check
 
 LABELS = {
+    REVIEWED: 'Eruvin · KI-Einzelprüfung im Satz',
+    UNRESOLVED: 'Eruvin · KI-Einzelprüfung · weiterhin unsicher',
     'eruvin-rule': 'Eruvin · Kontextregel',
     'eruvin-match': 'Eruvin · Kontextvergleich',
     'eruvin-form': 'Eruvin · Formvorschlag',
@@ -61,6 +64,7 @@ CLITICS.update({clean(w): '1cs' for w in ('אָמֵינָא', 'יָדַעְנָ�
 class Comparison:
     def __init__(self, followup=None):
         self.followup = followup
+        self.review = Review() if followup else None
         self.rows = []
         self.sources = Sources()
         self.grammar = {}
@@ -114,11 +118,30 @@ class Comparison:
             lemma, morph, _, _, _, note, subject = options[0]
             ma, evidence = academy_check(record, lemma, morph)
             result, refs, pages = self.compare_form(word, lemma, morph, subject)
+        if options:
+            first = self.with_hints(options[0], ma, result, refs, pages)
+            rest = list(options[1:])
+            if original[0] in ('multiple', 'formula', 'academy', 'variant') and len(original[1]) > 1:
+                for a in original[1]:
+                    if not any((skeleton(a[0]), a[1], a[6]) == (skeleton(b[0]), b[1], b[6])
+                               for b in (first, *rest)):
+                        rest.append(a)
+            options = (first, *rest)
+            if self.review:
+                updated, options = self.review.apply((daf, n, i), word, status, options)
+                if updated != status:
+                    status = updated
+                    lemma, morph, _, _, _, _, subject = options[0]
+                    ma, evidence = academy_check(record, lemma, morph)
+                    result, refs, pages = self.compare_form(word, lemma, morph, subject)
+                    options = (self.with_hints(options[0], ma, result, refs, pages), *options[1:])
         self.rows.append((daf, n, i, original[0], json.dumps(original[1], ensure_ascii=False),
                           ma, evidence, result, refs, pages))
-        if not options:
-            return status, options, ''
-        hints = [note]
+        return status, options, ''
+
+    @staticmethod
+    def with_hints(first, ma, result, refs, pages):
+        hints = [first[5]]
         if refs:
             hints.append('Formvergleich · ' + refs)
         if pages:
@@ -127,17 +150,11 @@ class Comparison:
             hints.append('Abweichende Merkmale in der aramäischen Formentabelle.')
         if ma in ('Anderer Lemmaansatz', 'Verbmerkmale abweichend'):
             hints.append('Maʾagarim · ' + ma)
-        first = (*options[0][:5], ' '.join(filter(None, hints)), subject)
-        rest = list(options[1:])
-        if original[0] in ('multiple', 'formula', 'academy', 'variant') and len(original[1]) > 1:
-            for a in original[1]:
-                if not any((skeleton(a[0]), a[1], a[6]) == (skeleton(b[0]), b[1], b[6])
-                           for b in (first, *rest)):
-                    rest.append(a)
-        return status, (first, *rest), ''
+        return (*first[:5], ' '.join(filter(None, hints)), first[6])
 
     def save(self, db):
         if self.followup:
             self.followup.save(db)
+            self.review.save(db)
         db.execute(SCHEMA)
         db.executemany('INSERT INTO eruvin_abgleich VALUES(?,?,?,?,?,?,?,?,?,?)', self.rows)
