@@ -278,12 +278,16 @@ test('Shabbat follow-up keeps homographs, letters and the repeated verse apart',
   assert.equal(get('[257,15]',23)[3],'deine Nabelschnur');
   assert.equal(get('[257,16]',9)[1],'HVPp3ms');
   assert.equal(get('[19,5]',71)[6],'1cs');
+  assert.equal(get('[157,4]',7)[6],'1cp');
+  assert.equal(get('[182,6]',37)[1],'AVip3ms');
+  assert.equal(get('[188,2]',36)[3],'Schilfrohre');
+  assert.equal(get('[66,8]',8)[3],'soll Geltung erlangen');
   assert.ok(data.units['[240,3]'].slice(14,27).every(x=>!x));
   assert.ok(data.units['[240,3]'][27]);
   assert.ok(data.units['[240,4]'].slice(53,62).every(x=>!x));
 });
 
-test('Eruvin 2a retains the discussion and masks the citations of Sukkah and Middot',()=>{
+test('Eruvin 2a–2b retains the discussion and masks the citations of Sukkah and Middot',()=>{
   const data=script('gemara/eruvin.js');
   const ids=data.units['[2,2]'];
   assert.equal(ids[0],0);
@@ -296,12 +300,15 @@ test('Eruvin 2a retains the discussion and masks the citations of Sukkah and Mid
   for(const [addr,line] of Object.entries(data.units)){
     for(const id of line) if(id){
       const [,status,options]=data.readings[id];
-      assert.equal(status==='eruvin-context',JSON.parse(addr)[0]===2);
+      assert.equal(status==='eruvin-context',[2,3].includes(JSON.parse(addr)[0]));
       if(status==='eruvin-context'){
         singles++;
         assert.ok(options[0][0] && options[0][1] && options[0][3] && options[0][4]);
       }
     }
   }
-  assert.equal(singles,214);
+  assert.equal(singles,480);
+  assert.ok(data.units['[3,13]'].slice(21).every(x=>!x));
+  assert.ok(data.units['[3,14]'].slice(15,18).every(x=>!x));
+  assert.equal(data.readings[data.units['[3,14]'][20]][2][0][3],'lehre ihn');
 });

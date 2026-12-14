@@ -93,10 +93,10 @@ class Output:
             rows,opening = gemara_shabbat.review(rows)
             rows = sc.outside_quotes(rows)
             model = sc.make_model(rows,opening)
-            followup = gemara_shabbat.Followup()
+            amendments = (gemara_shabbat.Followup(), gemara_shabbat.Revisions())
         elif title=='Eruvin':
             opening_status = 'eruvin-context'
-            rows,opening = gemara_opening.review(rows,title,{'2a'})
+            rows,opening = gemara_opening.review(rows,title,{'2a','2b'})
         review = Review() if title=='Berakhot' else None
         sentences = gemara_review.SentenceReview() if review else None
         slug = re.sub('[^a-z0-9]+','-',title.lower()).strip('-')
@@ -137,7 +137,8 @@ class Output:
                 record, witness = records.get(i,(None,None))
                 if i in later:
                     status,options = later[i]
-                    options = followup.apply(f'{daf}:{number}.{i+1}',word,status,options)
+                    for amendment in amendments:
+                        options = amendment.apply(f'{daf}:{number}.{i+1}',word,status,options)
                 elif (addr,i) in opening:
                     status,options = opening_status,(opening[addr,i],)
                 else:
@@ -158,7 +159,8 @@ class Output:
             if any(ids):
                 units[addr] = ids
         if model:
-            followup.finish()
+            for amendment in amendments:
+                amendment.finish()
         if model and model.passages:
             raise ValueError(f'Unused Shabbat reading at {next(iter(model.passages))}')
         if stats.total()!=eligible or (title=='Berakhot' and sum(stats[k] for k in CHECKED)!=len(analyzer.checked)):

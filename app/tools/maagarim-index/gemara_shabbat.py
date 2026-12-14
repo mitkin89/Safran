@@ -68,3 +68,46 @@ class Followup:
     def finish(self):
         if self.pending:
             raise ValueError(f'Unused Shabbat amendment at {next(iter(self.pending))}')
+
+
+class Revisions:
+    """Corrections keyed to a specific reading, never reused for model training."""
+
+    def __init__(self):
+        self.roles = {r['code']: r['role'] for r in table('roles')}
+        self.pending = {}
+        for row in table('shabbat-revisions'):
+            key = row['ref']
+            tags = row['morph'][1:].split('/')
+            if (
+                key in self.pending
+                or not all(row.values())
+                or row['role'] not in self.roles
+                or row['subject'] not in ('-', '1cp')
+                or not re.fullmatch('[HA][a-zA-Z0-9/]+', row['morph'])
+                or sum(not tag.startswith('S') for tag in tags) != len(row['lemma'].split('/'))
+                or (row['subject'] == '1cp' and not any(re.fullmatch('V.rmpa', t) for t in tags))
+            ):
+                raise ValueError(f'Invalid Shabbat revision at {key}')
+            self.pending[key] = row
+
+    def apply(self, key, word, status, options):
+        row = self.pending.pop(key, None)
+        if row is None:
+            return options
+        if (
+            word != row['word']
+            or status in (STATUS, 'shabbat-terminal')
+            or len(options) != 1
+            or options[0][:2] != (row['prior_lemma'], row['prior_morph'])
+            or (options[0][6] and options[0][6] != row['subject'])
+        ):
+            raise ValueError(f'Shabbat revision mismatch at {key}')
+        return (reading(
+            row['lemma'], row['morph'], 'Schabbat · erneuter Kontextvorschlag',
+            row['gloss'], self.roles[row['role']], row['note'], row['subject'].strip('-')
+        ),)
+
+    def finish(self):
+        if self.pending:
+            raise ValueError(f'Unused Shabbat revision at {next(iter(self.pending))}')

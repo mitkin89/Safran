@@ -61,7 +61,7 @@ def export(db, directory):
         ),
         (
             'Prüfstand',
-            f"{fmt(tot['individual'])} Wortstellen wurden einzeln durch KI gelesen. Das betrifft 2a–5b sowie die Übergänge 6a, Absätze 1–3 und 157a, Absatz 13 ab Wort 9 bis zum Schluss. Eine unabhängige Zweitlesung steht aus.",
+            f"{fmt(tot['individual'])} Wortstellen wurden einzeln durch KI gelesen. Das betrifft 2a–5b sowie die Übergänge 6a, Absätze 1–3 und 157a, Absatz 13 ab Wort 9 bis zum Schluss. Die regelgestützte Zweitbewertung mit verdeckter Herkunft der Vorschläge ersetzt keine vollständige Einzelprüfung.",
         ),
         (
             'Vorschläge',
@@ -77,7 +77,7 @@ def export(db, directory):
         ),
         (
             'Ergänzungen',
-            'Im zweiten Durchgang wurden 6.452 Glossen ergänzt. Die Spalten „Hinweis“ und „Quelle oder Vergleich“ unterscheiden reine Übersetzungsvorschläge von erneuten grammatischen Zuordnungen. Der ursprüngliche Prüfstand bleibt sichtbar.',
+            'Nach 6.452 ergänzten Glossen folgten 2.446 Änderungen im Kontext. Filtere „Quelle oder Vergleich“ nach „Schabbat · erneuter Kontextvorschlag“. Die Begründung steht im Hinweis. Der ursprüngliche Prüfstand bleibt sichtbar.',
         ),
         (
             'Textgrenzen',

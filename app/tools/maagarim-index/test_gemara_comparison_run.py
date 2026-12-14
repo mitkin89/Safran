@@ -7,7 +7,7 @@ from compare_gemara import Comparison, segments
 from gemara_analysis import reading
 from gemara_evidence import table
 from gemara_opening import review
-from gemara_shabbat import Followup
+from gemara_shabbat import Followup, Revisions
 
 
 class FollowupTests(unittest.TestCase):
@@ -38,22 +38,35 @@ class FollowupTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'already present'):
             data.apply(b['ref'], b['word'], 'shabbat-extra', (result,))
 
+    def test_shabbat_revision_checks_evidence_and_prior_analysis(self):
+        revisions = Revisions()
+        prior = (reading('שכח', 'AVvp3ms', 'Vergleich', 'vergessen'),)
+        (result,) = revisions.apply('92a:7.38', 'אִישְׁתְּכַח', 'shabbat-extra', prior)
+        self.assertEqual(result[:2], ('שכח', 'AVip3ms'))
+        self.assertEqual(result[3], 'es ergibt sich')
+        self.assertIn('Sokoloff S. 1144', result[5])
+        with self.assertRaisesRegex(ValueError, 'revision mismatch'):
+            revisions.apply('95a:3.37', 'קְנֵי', 'shabbat-tentative', prior)
+        with self.assertRaisesRegex(ValueError, 'Unused'):
+            revisions.finish()
+
     def test_eruvin_citations_are_position_checked(self):
         rows = {}
         for record in table('eruvin'):
             segment, index = map(int, record['ref'].split(':')[1].split('.'))
-            addr = f'[2,{segment-1}]'
+            page = 2 if record['ref'].startswith('2a:') else 3
+            addr = f'[{page},{segment-1}]'
             words = rows.setdefault(addr, ([], set(), {}))[0]
             words.extend([''] * (index - len(words)))
             words[index - 1] = record['word']
-        filtered, analyses = review(rows, 'Eruvin', {'2a'})
-        self.assertEqual(len(analyses), 214)
+        filtered, analyses = review(rows, 'Eruvin', {'2a', '2b'})
+        self.assertEqual(len(analyses), 480)
         self.assertTrue(rows['[2,6]'][0][1])
         self.assertFalse(any(filtered['[2,6]'][0][1:]))
         self.assertEqual(analyses['[2,10]', 7][-1], '2ms')
         rows['[2,6]'][0][1] = 'אחר'
         with self.assertRaisesRegex(ValueError, '2a:7.2'):
-            review(rows, 'Eruvin', {'2a'})
+            review(rows, 'Eruvin', {'2a', '2b'})
 
     def test_no_training_from_target_or_ambiguous_label(self):
         from pathlib import Path
