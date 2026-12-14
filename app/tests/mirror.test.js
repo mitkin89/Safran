@@ -39,5 +39,7 @@ test('Ausweichquelle: Datei des Exports aus dem passenden ZIP-Archiv über Berei
   await assert.rejects(m.fetch('https://storage.googleapis.com/sefaria-export/json/Tanakh/Torah/Leviticus/Hebrew/merged.json'));
   assert.ok(calls.every(([u, r]) => u.endsWith('archives.tsv') || r), 'Archive nur in Bereichen gelesen');
   assert.strictEqual(MIR.handles('https://www.sefaria.org/api/texts/Genesis.1'), false);
+  assert.deepStrictEqual(MIR.topicPath('https://www.sefaria.org/api/v2/topics/moses?with_refs=1&with_links=1&annotate_time_period=0'), { zip: 'topics-m.zip', path: 'topics/t/moses.json' });
+  assert.deepStrictEqual(MIR.topicPath('https://www.sefaria.org/api/topics?limit=0'), { zip: 'topics-list.zip', path: 'topics/list.json' });
   assert.strictEqual(MIR.archiveFor('links/links0.csv', new Set(['links-links0.csv.zip'])), 'links-links0.csv.zip');
 });

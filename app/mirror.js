@@ -15,9 +15,19 @@ const DIRECT = { // Dateien, die unverpackt in archives/ liegen
 
 const zname = rel => rel.replace(/[^A-Za-z0-9.]+/g, '-').replace(/^-+|-+$/g, '') + '.zip';
 
+// Themen (nicht im Export, nur über die API): gesichert in topics-<Anfangszeichen>.zip als topics/list.json und topics/t/<slug>.json
+const API = 'https://www.sefaria.org/api/';
+const topicPart = seg => 'topics-' + (/^[a-z0-9]/.test(seg) ? seg[0] : '_') + '.zip';
+function topicPath(url) {
+  if (url === API + 'topics?limit=0') return { zip: 'topics-list.zip', path: 'topics/list.json' };
+  const m = String(url).startsWith(API + 'v2/topics/') && /^([^?/]+)\?with_refs=1&with_links=1&annotate_time_period=0$/.exec(url.slice(API.length + 10));
+  return m ? { zip: topicPart(m[1]), path: 'topics/t/' + m[1] + '.json' } : null;
+}
+
 /** Pfad im Export zu einer URL, oder null, wenn die URL nicht zum Export gehört. */
 function exportPath(url) {
   if (DIRECT[url]) return { direct: DIRECT[url] };
+  const tp = topicPath(url); if (tp) return tp;
   if (!String(url).startsWith(EXPORT)) return null;
   try { return { path: decodeURIComponent(url.slice(EXPORT.length).split(/[?#]/)[0]) }; } catch { return null; }
 }
@@ -76,7 +86,8 @@ class Mirror {
     const p = exportPath(url);
     if (!p) throw new Error('keine Datei des Sefaria-Exports');
     if (p.direct) return this.get(this.base + 'archives/' + p.direct);
-    const z = archiveFor(p.path, await this.archives());
+    const names = await this.archives();
+    const z = p.zip ? (names.has(p.zip) ? p.zip : null) : archiveFor(p.path, names);
     if (!z) throw new Error('nicht in der Kopie: ' + p.path);
     const zurl = this.base + 'archives/' + encodeURIComponent(z);
     if (!this.dirs.has(z)) this.dirs.set(z, directory(this.get, zurl, this.sizes.get(z)).catch(e => { this.dirs.delete(z); throw e; }));
@@ -86,4 +97,4 @@ class Mirror {
   }
 }
 
-module.exports = { Mirror, handles, exportPath, archiveFor, zname, directory, entry, MIRROR };
+module.exports = { Mirror, handles, exportPath, topicPath, archiveFor, zname, directory, entry, MIRROR };
