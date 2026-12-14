@@ -9,6 +9,8 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 import xlsxwriter
 
+import export_blind
+
 from export_berakhot_check import CASE_FIELDS, CASE_WIDTHS, case_rows, export_checks, segment_words
 from export_gemara import QUERY, LABELS, descriptions, details
 from gemara_berakhot import METHODS
@@ -23,6 +25,7 @@ GUIDE = [
     ('Abgrenzung','Erkannte Mischna-Abschnitte und Zitate, Markierungen und Abschlussformeln sind ausgespart. Kurze freie Wiedergaben können unerkannt bleiben.'),
     ('Wörter','Eine Zeile pro Wortstelle. Die erste Lesart ist ein Arbeitsvorschlag. Die Bedeutungen sind Wortglossen und ergeben keine fortlaufende Übersetzung.'),
     ('Weitere Lesarten','Gleiche Blatt-, Segment- und Wortnummer wie in „Wörter“. Alternative Analysen können unvollständig sein. Ein fehlender Eintrag bedeutet keine Sicherheit.'),
+    ('Blindprüfung','Eine Zufallsstichprobe von 1.000 Stellen wurde ohne Vorschläge neu gelesen. „Blindprüfung“ vergleicht den früheren Stand mit der unabhängigen Lesung und der aktuellen Wortkarte.'),
     ('Doppelprüfung','Für alle Wortstellen stehen zwei KI-Lesungen in „Gegenprüfung“. Der frühere Durchgang 11a–17b ist dort gesondert erkennbar.'),
     ('Nachprüfung','1.743 Stellen wurden nochmals einzeln von KI geprüft. „Nachprüfung“ dokumentiert die frühere Auswahl, die neue Erstlesart und die Begründung. Weitere Lesarten stehen im gleichnamigen Blatt.'),
     ('Verfahren','Außerhalb von 11a–17b sahen zwei Agenten dieselben Vorschläge in unabhängig gemischter Reihenfolge. Beide konnten korrigieren. Sie bewerteten die Wörter im Satz.'),
@@ -50,6 +53,10 @@ def export(db, directory):
     metadata = {tuple(r[:3]):r[3:] for r in db.execute('SELECT * FROM berakhot')}
     votes = {tuple(r[:3]):r[3:] for r in db.execute('SELECT * FROM satzpruefung')}
     reasons = {tuple(r[:3]):r[3] for r in db.execute('SELECT blatt,segment,wort_nr,begruendung FROM nachpruefung')}
+    case_count = len(reasons)
+    reasons.update({tuple(r[:3]):r[3] for r in db.execute('SELECT blatt,segment,wort_nr,begruendung FROM korrektur')})
+    review = export_blind.decisions(db)
+    reasons.update({tuple(r[1:4]):r[-1] for r in review})
     counts = dict(db.execute('SELECT analyse_id,count(*) FROM lesart GROUP BY analyse_id'))
     sizes = {tuple(r[:3]):counts[r[3]] for r in db.execute(
         'SELECT blatt,segment,wort_nr,analyse_id FROM stelle WHERE traktat_id=? ORDER BY id',(tid,))}
@@ -141,8 +148,16 @@ def export(db, directory):
                     extra[-1] = reasons[r[:3]]
                 yield [*r[:-1],LABELS[r[-1]],*extra]
         output(audit,labels,pairs())
+        checks = list(export_blind.rows(db))
+        blind = sheet('Blindprüfung',export_blind.HEAD,export_blind.WIDTHS,(4,7,8,12,16),6,height=74)
+        if output(blind,export_blind.HEAD,(r for r in checks if r[0]))!=1000:
+            raise ValueError('Missing blind reviews')
+        extra = sheet('Abgleich',export_blind.DECISION_HEAD,export_blind.DECISION_WIDTHS,(4,6,9),5,height=89)
+        output(extra,export_blind.DECISION_HEAD,review)
+        parallels = sheet('Parallelkorrekturen',export_blind.HEAD,export_blind.WIDTHS,(4,7,8,12,16),6,height=74)
+        output(parallels,export_blind.HEAD,(r for r in checks if not r[0]))
         cases = sheet('Nachprüfung',CASE_FIELDS,CASE_WIDTHS,(3,5,6),4,height=78)
-        if output(cases,CASE_FIELDS,case_rows(db,segment_words(db)))!=len(reasons):
+        if output(cases,CASE_FIELDS,case_rows(db,segment_words(db)))!=case_count:
             raise ValueError('Missing follow-up records')
         labels = ['Blatt','Segment','Wort Nr.','Wort','Grundform','Code','Maʾagarim-Abgleich','Maʾagarim-Eintrag',
                   'Paradigma · Siegal S.','Formbeleg','Textparallele im PDF']
@@ -155,6 +170,7 @@ def export(db, directory):
         labels = ['Siegal S.','Klasse','Stamm','Form','Subjekt','Objekt oder Suffix','Wurzel','Muster','Hinweis']
         patterns = sheet('Paradigmen',labels,[12,21,14,20,13,16,16,23,70],(6,7))
         output(patterns,labels,db.execute('SELECT * FROM paradigma ORDER BY seite,rowid'))
+    export_blind.workbook(directory/'Berakhot-Blindpruefung.xlsx',checks,review)
     export_checks(db,directory)
     print(totals)
 

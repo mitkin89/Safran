@@ -1,0 +1,402 @@
+ref	word	hash	lemma	morph	gloss	role	subject	verdict	reason
+3a:6.22	הָוֵי	526bacbfc00900cb	הוי	AVqrmsa	besteht aus	Prädikat	-	P	הוי verbindet die Nacht mit der Zahl der Nachtwachen.
+3a:10.7	לְמַאן	2c240b14fa7930fa	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	E	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+3a:14.74	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+4a:14.3	קָרֵי	3c030b89e8e6dcfb	קרי	AVqrmsa	nennt	Prädikat	-	E	קָרֵי mit nachfolgender Bezeichnung bedeutet hier „nennen“.
+4a:19.4	חֲצוֹת	0650c7cd6340d400	חצות	HNcfsa	Mitternacht	Zeitangabe	-	E	חצות steht selbständig für die Mitte der Nacht.
+5a:1.12	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	es müsste heißen	Prädikat	-	E	מיבעי ליה למימר gibt den erwarteten Wortlaut an.
+5a:1.23	אוֹתִי	fcb1809c19c9c0ca	אֵת	HTo/Sp1cs	mich	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+5a:7.12	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+5a:7.57	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+6a:4.6	וְחַד	24dd137a87461715	ו/חד	AC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	כל חד וחד ist eine distributive Wendung.
+6a:15.7	מַהוּ	425b1f8d0f257577	מה/הוא	APi/Pp3ms	man könnte (mit דתימא „meinen“)	Fester Ausdruck	-	E	מהו דתימא führt eine mögliche Annahme ein.
+6a:21.31	אֶתְכֶם	231311ee5997bd93	את	HTo/Sp2mp	euch	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+6a:22.15	אֶתְכֶם	231311ee5997bd93	את	HTo/Sp2mp	euch	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+6a:23.11	בֵּיתָא	90ef5650a65547e4	ביתא	ANcmsd	Fach	Bezug einer Präposition	-	E	ביתא bezeichnet ein Fach der Gebetsriemen, in dem Schriftabschnitte liegen.
+6a:25.18	בֵּיתָא	90ef5650a65547e4	ביתא	ANcmsd	Fach	Bezug einer Präposition	-	E	ביתא bezeichnet ein Fach der Gebetsriemen, in dem Schriftabschnitte liegen.
+6a:25.25	בֵּיתָא	90ef5650a65547e4	ביתא	ANcmsd	Fach	Bezug einer Präposition	-	E	ביתא bezeichnet ein Fach der Gebetsriemen, in dem Schriftabschnitte liegen.
+6a:25.30	בֵּיתָא	90ef5650a65547e4	ביתא	ANcmsd	Fach	Bezug einer Präposition	-	E	ביתא bezeichnet ein Fach der Gebetsriemen, in dem Schriftabschnitte liegen.
+6a:25.34	בֵּיתָא	90ef5650a65547e4	ביתא	ANcmsd	Fach	Bezug einer Präposition	-	E	ביתא bezeichnet ein Fach der Gebetsriemen, in dem Schriftabschnitte liegen.
+7a:35.11	אוֹתְךָ	a63077a4d198de0e	אֵת	HTo/Sp2ms	dich	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+7a:35.14	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+7b:2.24	לְמַעַן	a26beeb0e5bf2c9f	למען	HR	um … willen	Präposition	-	E	למען steht mit einem folgenden Namen.
+7b:3.2	לְמַעַן	a26beeb0e5bf2c9f	למען	HR	um … willen	Präposition	-	E	למען steht mit einem folgenden Namen.
+7b:6.16	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+7b:8.3	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+8a:20.5	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+8a:30.17	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und einmal	Zahlwort oder Mengenangabe	-	E	Gegenüber den zwei Lesungen des Textes steht eine des Targums.
+9a:7.20	חֲצוֹת״	0650c7cd6340d400	חצות	HNcfsa	Mitternacht	Zeitangabe	-	E	חצות steht selbständig für die Mitte der Nacht.
+9a:7.37	חֲצוֹת״	0650c7cd6340d400	חצות	HNcfsa	Mitternacht	Zeitangabe	-	E	חצות steht selbständig für die Mitte der Nacht.
+9a:9.6	חֲצוֹת״	0650c7cd6340d400	חצות	HNcfsa	Mitternacht	Zeitangabe	-	E	חצות steht selbständig für die Mitte der Nacht.
+9a:10.11	חֲצוֹת״	0650c7cd6340d400	חצות	HNcfsa	Mitternacht	Zeitangabe	-	E	חצות steht selbständig für die Mitte der Nacht.
+9a:10.21	חֲצוֹת	0650c7cd6340d400	חצות	HNcfsa	Mitternacht	Zeitangabe	-	E	חצות steht selbständig für die Mitte der Nacht.
+9a:14.39	חֲצוֹת	0650c7cd6340d400	חצות	HNcfsa	Mitternacht	Zeitangabe	-	E	חצות steht selbständig für die Mitte der Nacht.
+9a:14.43	חֲצוֹת	0650c7cd6340d400	חצות	HNcfsa	Mitternacht	Zeitangabe	-	E	חצות steht selbständig für die Mitte der Nacht.
+9a:24.30	וְהוֹלֵךְ	07a62f8f6f26ffe0	ו/הלך	HC/Vqrmsa	und weiterhin	Hilfsverb	-	E	Das Partizip mit עד bezeichnet die Fortdauer bis zur genannten Zeit.
+9b:1.5	אֹתָם״	d89872215adc4e0f	אֵת	HTo/Sp3mp	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+9b:1.15	בָּהֶם	3dad90dd1ddb0631	ב	HR/Sp3mp	an ihnen	Präpositionale Ergänzung	-	E	בהם verweist auf die Menschen, an denen die Zusage erfüllt werden soll.
+9b:2.18	אוֹתְךָ	9f0a4a7007843351	את	HTo/Sp2ms	dich	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+9b:13.19	אוֹתָהּ	faaef6f3a33f18eb	את	HTo/Sp3fs	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+9b:14.7	אוֹתָהּ	faaef6f3a33f18eb	את	HTo/Sp3fs	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+10a:11.12	כְּלוּם	98bbdcf164262e15	כלום	HTi	etwa	Frageausdruck	-	E	כלום eröffnet eine rhetorische Frage.
+10a:11.21	כְּלוּם	98bbdcf164262e15	כלום	HTi	etwa	Frageausdruck	-	E	כלום eröffnet eine rhetorische Frage.
+10a:21.58	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+10a:21.73	בְּתוֹךְ	f6d65273cf7cf6fa	ב/תוך	HR/Ncmsc	in	Präpositionale Ergänzung	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+10a:23.32	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+10b:16.2	לְמַאן	6f66aad05f8fb079	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	E	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+10b:16.9	לְמַאן	6f66aad05f8fb079	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	E	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+10b:18.2	לְמַאן	f87bc18ab577b265	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+10b:18.9	לְמַאן	6f66aad05f8fb079	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	E	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+10b:25.18	בְּתוֹךְ	f6d65273cf7cf6fa	ב/תוך	HR/Ncmsc	in	Präpositionale Ergänzung	-	P	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+10b:30.28	וְאֹתִי	f30eeb96f6a0a4dc	ו/אֵת	HC/To/Sp1cs	und mich	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+13b:23.8	אַף	bbdf4447e1715949	אף	ATa	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+17a:12.21	מַשָּׂא	c7349d76aad84daf	משא	HNcmsa	Handel (mit ומתן)	Fester Ausdruck	-	P	משא ומתן meint in der Aufzählung geschäftlichen Umgang.
+18a:13.28	אוֹתָנוּ	24a24d9c6e41e8dd	את	HTo/Sp1cp	uns	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+18a:14.58	בְּתוֹךְ	f6d65273cf7cf6fa	ב/תוך	HR/Ncmsc	in	Präpositionale Ergänzung	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+18b:1.5	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	die ganze (mit עלמא zusammen „alle“)	Zahlwort oder Mengenangabe	-	E	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+18b:2.6	בְּתוֹךְ	f6d65273cf7cf6fa	ב/תוך	HR/Ncmsc	in	Präpositionale Ergänzung	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+18b:7.41	לָהּ	6c509dac75fef429	ל	HR/Sp3fs	ihr	Indirektes Objekt	-	E	Nach אמרה verweist לה auf die weibliche Gesprächspartnerin. Maʾagarim bestätigt die Präposition ל.
+18b:7.79	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+18b:8.8	אוֹתָן	9bb72ed947a8437d	את	HTo/Sp3fp	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+18b:8.71	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+18b:9.40	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+18b:9.45	אוֹתָהּ	faaef6f3a33f18eb	את	HTo/Sp3fs	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+18b:10.8	אוֹתָן	9bb72ed947a8437d	את	HTo/Sp3fp	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+19b:5.10	וְהוֹלֵךְ	0a5c4c68b5b0c1f5	ו/הלך	HC/Vqrmsa	und geht weiter	Prädikat	-	E	Beim Weitergehen wird der Boden geprüft.
+20a:4.25	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	das ganze	Zahlwort oder Mengenangabe	-	E	כולי gibt den ganzen Umfang des Lernstoffes an.
+20b:3.1	מַהוּ	425b1f8d0f257577	מה/הוא	APi/Pp3ms	man könnte (mit דתימא „meinen“)	Fester Ausdruck	-	E	מהו דתימא führt eine mögliche Annahme ein.
+20b:4.4	מַהוּ	425b1f8d0f257577	מה/הוא	APi/Pp3ms	man könnte (mit דתימא „meinen“)	Fester Ausdruck	-	E	מהו דתימא führt eine mögliche Annahme ein.
+20b:5.5	מַהוּ	425b1f8d0f257577	מה/הוא	APi/Pp3ms	man könnte (mit דתימא „meinen“)	Fester Ausdruck	-	E	מהו דתימא führt eine mögliche Annahme ein.
+20b:6.3	מַהוּ	425b1f8d0f257577	מה/הוא	APi/Pp3ms	man könnte (mit דתימא „meinen“)	Fester Ausdruck	-	E	מהו דתימא führt eine mögliche Annahme ein.
+20b:7.4	מַהוּ	425b1f8d0f257577	מה/הוא	APi/Pp3ms	man könnte (mit דתימא „meinen“)	Fester Ausdruck	-	E	מהו דתימא führt eine mögliche Annahme ein.
+21a:14.41	אוֹתָהּ	faaef6f3a33f18eb	את	HTo/Sp3fs	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+21a:16.14	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+21b:1.8	כְּמַאן	938c728691462ce3	כ/מאן	AR/Pr	wie jemand	Präpositionale Ergänzung	-	E	Die Konstruktion כמאן ד־ vergleicht mit einer Person, die das Folgende tut oder sagt.
+21b:2.11	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+21b:2.31	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+21b:4.14	בְּתוֹךְ	f6d65273cf7cf6fa	ב/תוך	HR/Ncmsc	inmitten	Präpositionale Ergänzung	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+21b:5.16	בְּתוֹךְ	f6d65273cf7cf6fa	ב/תוך	HR/Ncmsc	inmitten	Präpositionale Ergänzung	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+21b:14.6	לֵיהּ	154628c5d462482e	ל	AR/Sp3ms	daran	Präpositionale Ergänzung	-	P	סמיך ליה bezeichnet den Anschluss eines Verses an den vorigen.
+22b:8.21	בְּקַרְקַע	c60dc890e33e1484	ב/קרקע	HR/Ncfsa	im Boden	Präpositionale Ergänzung	-	E	קרקע steht selbständig ohne nachfolgende Genitivergänzung.
+22b:9.2	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+22b:9.16	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+22b:9.18	בְּקַרְקַע	c60dc890e33e1484	ב/קרקע	HR/Ncfsa	im Boden	Präpositionale Ergänzung	-	E	קרקע steht selbständig ohne nachfolgende Genitivergänzung.
+23a:2.10	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	es müsste heißen	Prädikat	-	E	מיבעי ליה formuliert den erwarteten Wortlaut eines Textes.
+23a:3.21	יָכוֹל	4597d4b09e33b87a	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+23a:3.26	יָכוֹל	4597d4b09e33b87a	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+23a:4.22	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+23a:13.14	אוֹתָם	3c0462d70999a7a3	את	HTo/Sp3mp	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+23a:15.14	אוֹתָן	9bb72ed947a8437d	את	HTo/Sp3fp	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+23a:15.18	אוֹתָן	9bb72ed947a8437d	את	HTo/Sp3fp	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+23a:15.27	אוֹתָן	9bb72ed947a8437d	את	HTo/Sp3fp	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+23b:5.12	לְאַחֲרָיו	0c249b63ea01b75f	ל/אחר	HR/R/Sp3ms	nach hinten	Richtungs- oder Ortsangabe	-	E	Der Gegensatz zu לפניו bezeichnet die räumliche Richtung.
+23b:5.18	לְאַחֲרָיו	0c249b63ea01b75f	ל/אחר	HR/R/Sp3ms	nach hinten	Richtungs- oder Ortsangabe	-	E	Der Gegensatz zu לפניו bezeichnet die räumliche Richtung.
+23b:7.4	לְאַחֲרָיו	0c249b63ea01b75f	ל/אחר	HR/R/Sp3ms	nach hinten	Richtungs- oder Ortsangabe	-	E	Der Gegensatz zu לפניו bezeichnet die räumliche Richtung.
+23b:19.7	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+23b:23.3	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+24a:9.13	וּבְנֵי	f7f355c8ef240eff	ו/בן	HC/Ncmpc	und die Angehörigen von	Leitwort einer Genitivverbindung	-	P	בני ביתו umfasst die Angehörigen seines Haushalts.
+24a:10.39	בְּקַרְקַע	c60dc890e33e1484	ב/קרקע	HR/Ncfsa	im Boden	Präpositionale Ergänzung	-	E	קרקע steht selbständig ohne nachfolgende Genitivergänzung.
+24a:13.10	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+24a:22.5	מַהוּ	425b1f8d0f257577	מה/הוא	APi/Pp3ms	man könnte (mit דתימא „meinen“)	Fester Ausdruck	-	E	מהו דתימא führt eine mögliche Annahme ein.
+24b:5.23	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	das ganze	Zahlwort oder Mengenangabe	-	E	כולי gibt den ganzen Umfang des Lernstoffes an.
+24b:6.40	לַאֲחוֹרֵיהּ	e5047f35d415fbc6	ל/אחור	AR/Ncmpc/Sp3ms	nach hinten	Richtungs- oder Ortsangabe	-	E	Der Speichel wird nach hinten gespuckt.
+24b:7.21	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+24b:8.33	אוֹתָם	3c0462d70999a7a3	את	HTo/Sp3mp	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+24b:11.7	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+25a:12.12	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+25a:23.31	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+25b:3.13	אוֹתָהּ	faaef6f3a33f18eb	את	HTo/Sp3fs	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+25b:11.25	מַהוּ	425b1f8d0f257577	מה/הוא	APi/Pp3ms	man könnte (mit דתימא „meinen“)	Fester Ausdruck	-	E	מהו דתימא führt eine mögliche Annahme ein.
+25b:22.30	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	stellt sich die Frage	Prädikat	-	E	מיבעי mit Personenbezug bezeichnet hier die offene Frage.
+26a:1.3	בְּתוֹךְ	a8755246106c9a9a	ב/תוך	HR/Ncmsc	in	Präposition	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+26a:5.2	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	stellt sich die Frage	Prädikat	-	E	מיבעי mit Personenbezug bezeichnet hier die offene Frage.
+26a:5.16	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	stellt sich die Frage	Prädikat	-	E	מיבעי mit Personenbezug bezeichnet hier die offene Frage.
+26a:6.7	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+26a:14.11	אוֹתָהּ	faaef6f3a33f18eb	את	HTo/Sp3fs	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+26a:15.4	חֲצוֹת	0650c7cd6340d400	חצות	HNcfsa	Mittag	Zeitangabe	-	E	Die Tageszeit חצות bezeichnet hier den Mittag.
+26a:16.1	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	den ganzen	Zahlwort oder Mengenangabe	-	E	כולי steht vor יומא und bezeichnet die gesamte Dauer.
+26a:16.6	חֲצוֹת	0650c7cd6340d400	חצות	HNcfsa	Mittag	Zeitangabe	-	E	Die Tageszeit חצות bezeichnet hier den Mittag.
+26b:2.6	כְּמַאן	938c728691462ce3	כ/מאן	AR/Pr	wie jemand	Präpositionale Ergänzung	-	E	Die Konstruktion כמאן ד־ vergleicht mit einer Person, die das Folgende tut oder sagt.
+26b:3.13	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+26b:3.19	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+26b:8.13	חֲצוֹת	0650c7cd6340d400	חצות	HNcfsa	Mittag	Zeitangabe	-	E	Die Tageszeit חצות bezeichnet hier den Mittag.
+26b:8.19	וְהוֹלֵךְ	0a5c4c68b5b0c1f5	ו/הלך	HC/Vqrmsa	und weiterhin	Hilfsverb	-	E	Das Partizip mit עד bezeichnet die Fortdauer bis zur genannten Zeit.
+26b:8.21	חֲצוֹת	0650c7cd6340d400	חצות	HNcfsa	Mittag	Zeitangabe	-	E	Die Tageszeit חצות bezeichnet hier den Mittag.
+26b:8.33	וְהוֹלֵךְ	0a5c4c68b5b0c1f5	ו/הלך	HC/Vqrmsa	und weiterhin	Hilfsverb	-	E	Das Partizip mit עד bezeichnet die Fortdauer bis zur genannten Zeit.
+26b:9.14	וְהוֹלֵךְ	0a5c4c68b5b0c1f5	ו/הלך	HC/Vqrmsa	und weiterhin	Hilfsverb	-	E	Das Partizip mit עד bezeichnet die Fortdauer bis zur genannten Zeit.
+26b:9.29	וְהוֹלֵךְ	0a5c4c68b5b0c1f5	ו/הלך	HC/Vqrmsa	und weiterhin	Hilfsverb	-	E	Das Partizip mit עד bezeichnet die Fortdauer bis zur genannten Zeit.
+26b:11.25	וְהוֹלֵךְ	0a5c4c68b5b0c1f5	ו/הלך	HC/Vqrmsa	und weiterhin	Hilfsverb	-	E	Das Partizip mit עד bezeichnet die Fortdauer bis zur genannten Zeit.
+27a:3.23	לְהוּ	390a737ffee500b5	ל	AR/Sp3mp	sie	Objekt	-	P	להו nimmt die beiden Gebete als Objekt von משכחת vorweg.
+27a:10.45	חֲצוֹת	0650c7cd6340d400	חצות	HNcfsa	Mittag	Zeitangabe	-	E	Die Tageszeit חצות bezeichnet hier den Mittag.
+27b:17.22	כְּלוּם	98bbdcf164262e15	כלום	HTi	etwa	Frageausdruck	-	E	כלום eröffnet eine rhetorische Frage.
+27b:18.20	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	Subjekt ist der Lebende, der den Toten widerlegen könnte.
+27b:18.31	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	Subjekt ist der Lebende, der den Toten widerlegen könnte.
+28a:2.2	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+28a:12.41	כְּלוּם	98bbdcf164262e15	כלום	HTi	etwa	Frageausdruck	-	E	כלום eröffnet eine rhetorische Frage.
+28a:13.44	וְאוֹתוֹ	011b9de8d6fa94e8	ו/את	HC/To/Sp3ms	und jener	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+28b:4.5	מַהוּ	425b1f8d0f257577	מה/הוא	HPi/Pp3ms	was	Frageausdruck	-	E	מהו mit folgendem Partizip fragt nach dem Wortlaut der Aussage.
+28b:5.2	מַהוּ	425b1f8d0f257577	מה/הוא	HPi/Pp3ms	was	Frageausdruck	-	E	מהו mit folgendem Partizip fragt nach dem Wortlaut der Aussage.
+28b:8.11	אוֹתָם	3c0462d70999a7a3	את	HTo/Sp3mp	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+28b:9.10	אוֹתִי	ce2a216d8520cd62	את	HTo/Sp1cs	mich	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+28b:9.35	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	Die erste Person אני oder איני bestimmt die deutsche Form.
+28b:9.48	אוֹתִי	ce2a216d8520cd62	את	HTo/Sp1cs	mich	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+28b:9.79	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	Die erste Person אני oder איני bestimmt die deutsche Form.
+28b:9.103	אוֹתִי	ce2a216d8520cd62	את	HTo/Sp1cs	mich	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+28b:19.24	כְּמַאן	938c728691462ce3	כ/מאן	AR/Pr	wie jemand	Präpositionale Ergänzung	-	E	Die Konstruktion כמאן ד־ vergleicht mit einer Person, die das Folgende tut oder sagt.
+28b:23.20	כְּלוּם	98bbdcf164262e15	כלום	HTi	etwa	Frageausdruck	-	E	כלום eröffnet eine rhetorische Frage.
+29a:2.15	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+29a:2.19	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+29a:10.13	קוֹלוֹת״	12da20d31e7c9c6a	קול	HNcmpa	Stimmen	Genitivische Ergänzung	-	P	Das Zahlwort שבעה regiert die sieben Stimmen in Psalm 29.
+29a:11.14	אַזְכָּרוֹת	6d811df35cf38a48	אזכרה	HNcfpa	Nennungen des Gottesnamens	Genitivische Ergänzung	-	P	Die neun Nennungen des Gottesnamens werden gezählt. Das Verb שאמרה steht erst im Relativsatz.
+29a:22.22	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+29a:22.28	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+29a:22.39	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+29a:23.16	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+29a:23.22	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+29a:23.33	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+29a:24.10	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+29a:24.15	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+29a:24.21	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+29a:26.21	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	es müsste heißen	Prädikat	-	E	מיבעי ליה formuliert den erwarteten Wortlaut eines Textes.
+29b:7.39	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+29b:14.17	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und jedem Einzelnen	Zahlwort oder Mengenangabe	-	P	Die Wiederholung in כל אחד ואחד hebt jeden Einzelnen hervor.
+30a:3.29	אוֹקְמַן	1d6f0a870d2a0de2	קום	AVav2ms/Sp1cs	lass mich anhalten	Prädikat	-	E	לדידי nennt den Sprecher selbst. Sokoloff übersetzt die Bitte in Berakhot 30a im Singular (PDF 2, Blatt 59).
+30a:8.6	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+30b:4.5	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+30b:5.49	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+30b:6.11	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+30b:6.19	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+30b:6.27	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+30b:10.15	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+30b:11.12	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+31b:11.2	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+31b:11.10	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+31b:15.35	כְּלוּם	98bbdcf164262e15	כלום	HTi	etwa	Frageausdruck	-	E	כלום eröffnet eine rhetorische Frage.
+31b:19.14	בְּתוֹךְ	a8755246106c9a9a	ב/תוך	HR/Ncmsc	innerhalb von	Präposition	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+31b:22.34	לִי	a4a883d055c3be76	ל	AR/Sp1cs	mich	Objekt	-	P	שבקי לי ist die Aufforderung, den Sprecher gewähren zu lassen.
+32a:11.31	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+32a:13.29	עָשׂוּ	00fec6481c653101	עשה	HVqp3cp	verwendeten sie	Prädikat	-	E	In Hos 2,10 wird das Gold für den Baal verwendet.
+32a:14.22	כְּלוּם	98bbdcf164262e15	כלום	HTi	etwa	Frageausdruck	-	E	כלום eröffnet eine rhetorische Frage.
+32a:16.9	אוֹתְךָ	9f0a4a7007843351	את	HTo/Sp2ms	dich	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+32a:17.2	אוֹתְךָ	9f0a4a7007843351	את	HTo/Sp2ms	dich	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+32a:17.24	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+32a:25.18	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	es müsste heißen	Prädikat	-	E	מיבעי ליה formuliert den erwarteten Wortlaut eines Textes.
+32a:27.4	יָכוֹל	4597d4b09e33b87a	יכל	HVqrmsa	fähig	Zitat oder Zitateinleitung	-	E	Die Diskussion stellt das maskuline יכול der Form יכולת gegenüber.
+32a:27.6	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	es müsste heißen	Prädikat	-	E	מיבעי ליה formuliert den erwarteten Wortlaut eines Textes.
+32a:28.21	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+32a:28.48	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+32a:28.51	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und einen	Zahlwort oder Mengenangabe	-	E	Teil der Zahl einunddreißig vor מלכים.
+32a:28.54	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+32b:7.22	אוֹתָהּ	faaef6f3a33f18eb	את	HTo/Sp3fs	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+32b:17.8	כְּלוּם	98bbdcf164262e15	כלום	HTi	etwa	Frageausdruck	-	E	כלום eröffnet eine rhetorische Frage.
+33a:2.3	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+33a:2.6	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+33a:8.31	פִּי	551e0c3290e1a51e	פה	HNcmsc	die Öffnung des	Leitwort einer Genitivverbindung	-	E	פי החור ist die Öffnung des Lochs, auf die der Fuß gesetzt wird.
+33a:8.36	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+33a:29.16	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+33a:29.22	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+33a:35.43	לַהּ	2dfe7c965ccc0973	ל	AR/Sp3fs	es	Objekt	-	E	In ואמרי לה nimmt das Suffix die überlieferte Aussage auf. Danach folgen die Namen der Sprecher.
+33b:1.13	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+33b:1.23	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+33b:19.29	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+33b:22.55	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+34a:10.40	וְהוֹלֵךְ	0a5c4c68b5b0c1f5	ו/הלך	HC/Vqrmsa	und geht fort	Prädikat	-	E	Der Diener verabschiedet sich und geht fort. לו gehört zur Wendung הולך לו.
+34a:11.25	כְּלוּם	98bbdcf164262e15	כלום	HTi	etwa	Frageausdruck	-	E	כלום eröffnet eine rhetorische Frage.
+34a:12.24	כְּלוּם	98bbdcf164262e15	כלום	HTi	etwa	Frageausdruck	-	E	כלום eröffnet eine rhetorische Frage.
+34a:14.26	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+34b:15.13	יָכוֹל	4597d4b09e33b87a	יכל	HVqrmsa	kann	Hilfsverb	-	E	יכול vor dem Infinitiv bezeichnet hier die Fähigkeit des Subjekts.
+34b:18.17	לְתַלְמִיד	ad34187944665c0a	ל/תלמיד	HR/Ncmsc	einem Gelehrten (mit חכם)	Präpositionale Ergänzung	-	P	תלמיד חכם ist die feste Bezeichnung für einen Gelehrten.
+34b:18.21	לְתַלְמִיד	ad34187944665c0a	ל/תלמיד	HR/Ncmsc	einem Gelehrten (mit חכם)	Präpositionale Ergänzung	-	P	תלמיד חכם ist die feste Bezeichnung für einen Gelehrten.
+34b:27.23	אוֹתָם	3c0462d70999a7a3	את	HTo/Sp3mp	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+34b:27.69	אוֹתָהּ	faaef6f3a33f18eb	את	HTo/Sp3fs	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+35a:3.8	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	wird benötigt	Prädikat	-	E	Der Ausdruck begründet, wofür die Textstelle benötigt wird.
+35a:4.2	לְמַאן	f87bc18ab577b265	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+35a:4.7	לְמַאן	f87bc18ab577b265	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+35b:8.4	עָשׂוּ	00fec6481c653101	עשה	HVqp3cp	handelten	Prädikat	-	E	עשו כרבי ישמעאל bedeutet, nach seiner Lehre zu handeln.
+36a:4.2	מַהוּ	425b1f8d0f257577	מה/הוא	APi/Pp3ms	man könnte (mit דתימא „meinen“)	Fester Ausdruck	-	E	מהו דתימא führt eine mögliche Annahme ein.
+36a:6.36	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	P	אף על גב leitet einen Einräumungssatz ein.
+36a:6.44	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+36a:17.17	וְאַף	de590a3328ab8bf5	ו/אף	HC/Ta	und obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+36b:7.23	קָרֵי	3c030b89e8e6dcfb	קרי	AVqrmsa	nennt	Prädikat	-	E	קָרֵי mit nachfolgender Bezeichnung bedeutet hier „nennen“.
+36b:11.13	לְשׁוֹמֵר	340643e335caf98b	ל/שמר	HR/Vqrmsa	die schützende Hülle	Objekt	-	E	Die Hülle schützt die Frucht. שומר steht hier ohne folgende Genitivergänzung. Maʾagarim liest ein aktives Partizip.
+36b:18.19	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	die ganze (mit עלמא zusammen „alle“)	Zahlwort oder Mengenangabe	-	E	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+37b:8.19	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	es müsste heißen	Prädikat	-	E	מיבעי ליה formuliert den erwarteten Wortlaut eines Textes.
+37b:10.9	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+38a:7.11	אָמְרַתְּ	1d980e2c35099049	אמר	AVqrmsa	du sagst	Redeverb	2ms	P	קא vor אמרת stützt die Analyse als Partizip mit Subjektklitikon der zweiten Person.
+38a:14.26	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	die ganze (mit עלמא zusammen „alle“)	Zahlwort oder Mengenangabe	-	E	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+38a:14.58	אֶתְכֶם	231311ee5997bd93	את	HTo/Sp2mp	euch	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+38a:15.22	יָתְכוֹן	8411bd82efb5ea86	ית	ATo/Sp2mp	euch	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+38b:10.41	מַהְדַּר	2e8562a6d7de0090	הדר	AVarmsa	wiederholt	Prädikat	-	E	Das Objekt ist der Lernstoff, der alle dreißig Tage wiederholt wird.
+38b:10.52	מַהְדַּר	2e8562a6d7de0090	הדר	AVarmsa	wiederholt	Prädikat	-	E	Die Gegenfrage nimmt die Wiederholung des Lernstoffs wieder auf.
+39a:4.38	כּוֹעֵס	e92a2eebaddad661	כעס	HVqrmsa	bin zornig	Prädikat	-	E	Das ausdrückliche Subjekt אני bestimmt die erste Person des deutschen Prädikats.
+39a:4.43	כּוֹעֵס	e92a2eebaddad661	כעס	HVqrmsa	bin zornig	Prädikat	-	E	Das ausdrückliche Subjekt אני bestimmt die erste Person des deutschen Prädikats.
+39a:4.64	כּוֹעֵס	e92a2eebaddad661	כעס	HVqrmsa	bin zornig	Prädikat	-	E	Das ausdrückliche Subjekt אני bestimmt die erste Person des deutschen Prädikats.
+39a:4.69	כּוֹעֵס	e92a2eebaddad661	כעס	HVqrmsa	bin zornig	Prädikat	-	E	Das ausdrückliche Subjekt אני bestimmt die erste Person des deutschen Prädikats.
+39b:5.4	כּוּלֵּי	fa4985f2a40225da	כל	ANcmsc	die ganze (mit עלמא zusammen „alle“)	Zahlwort oder Mengenangabe	-	E	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+39b:6.20	בְּתוֹךְ	92ea64aa50a26e68	ב/תוך	HR/Ncmsc	in	Richtungs- oder Ortsangabe	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+39b:7.10	בְּתוֹךְ	92ea64aa50a26e68	ב/תוך	HR/Ncmsc	in	Richtungs- oder Ortsangabe	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+39b:8.9	בְּתוֹךְ	92ea64aa50a26e68	ב/תוך	HR/Ncmsc	in	Richtungs- oder Ortsangabe	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+40a:2.20	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	Die Wiederholung in כל אחד ואחד hebt jeden Einzelnen hervor.
+40a:8.13	לִידֵי	dbbec39dcd5a09e1	ל/יד	HR/Ncbdc	zu (in בא לידי)	Fester Ausdruck	-	P	בא לידי חולי bedeutet hier, eine Krankheit zu bekommen.
+40a:10.40	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+40a:10.44	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+40b:8.4	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+40b:18.13	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+40b:18.23	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+40b:20.4	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+40b:20.13	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+40b:21.4	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	die ganze (mit עלמא zusammen „alle“)	Zahlwort oder Mengenangabe	-	E	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+40b:23.2	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+40b:23.17	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+41a:1.2	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+41a:1.8	קָרֵי	3c030b89e8e6dcfb	קרי	AVqrmsa	nennt	Prädikat	-	E	קָרֵי mit nachfolgender Bezeichnung bedeutet hier „nennen“.
+41a:1.13	קָרֵי	3c030b89e8e6dcfb	קרי	AVqrmsa	nennt	Prädikat	-	E	קָרֵי mit nachfolgender Bezeichnung bedeutet hier „nennen“.
+41a:1.17	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+41a:7.2	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+41a:7.9	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+41b:6.6	בְּתוֹךְ	f8a2a539149f01cb	ב/תוך	HR/Ncmsc	während	Zeitangabe	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+41b:7.9	בְּתוֹךְ	f8a2a539149f01cb	ב/תוך	HR/Ncmsc	während	Zeitangabe	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+41b:7.21	בְּתוֹךְ	f8a2a539149f01cb	ב/תוך	HR/Ncmsc	während	Zeitangabe	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+41b:8.12	בְּתוֹךְ	e8a0152b7d6a6e24	ב/תוך	HR/Ncmsc	während	Leitwort einer Genitivverbindung	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+42a:7.41	הֵן	cb8fcefc4034ac86	הן	HPp3fp	sie	Hilfsverb	-	P	הן bezieht sich auf das unmittelbar vorangehende feminine Pluralwort.
+42b:6.6	בְּתוֹךְ	f8a2a539149f01cb	ב/תוך	HR/Ncmsc	während	Zeitangabe	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+42b:7.35	בְּתוֹךְ	92ea64aa50a26e68	ב/תוך	HR/Ncmsc	während	Richtungs- oder Ortsangabe	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+42b:7.39	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	Die Wiederholung in כל אחד ואחד hebt jeden Einzelnen hervor.
+42b:7.56	בְּתוֹךְ	92ea64aa50a26e68	ב/תוך	HR/Ncmsc	während	Richtungs- oder Ortsangabe	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+42b:11.26	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	Die Wiederholung in כל אחד ואחד hebt jeden Einzelnen hervor.
+42b:11.36	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	Die Wiederholung in כל אחד ואחד hebt jeden Einzelnen hervor.
+43a:1.3	לַאֲחוֹרֵיהּ	e5047f35d415fbc6	ל/אחור	AR/Ncmpc/Sp3ms	auf seinen Rücken	Richtungs- oder Ortsangabe	-	P	Das zerrissene Kleid wird auf den Rücken gedreht.
+43a:4.22	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	Die Wiederholung in כל אחד ואחד hebt jeden Einzelnen hervor.
+43a:4.31	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	Die Wiederholung in כל אחד ואחד hebt jeden Einzelnen hervor.
+43a:4.44	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	Die Wiederholung in כל אחד ואחד hebt jeden Einzelnen hervor.
+43a:4.60	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	Die Wiederholung in כל אחד ואחד hebt jeden Einzelnen hervor.
+43a:9.16	בְּתוֹךְ	f8a2a539149f01cb	ב/תוך	HR/Ncmsc	während	Zeitangabe	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+43a:9.20	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	Die Wiederholung in כל אחד ואחד hebt jeden Einzelnen hervor.
+43b:5.18	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	Die Wiederholung in כל אחד ואחד hebt jeden Einzelnen hervor.
+43b:11.52	לְתַלְמִיד	ad34187944665c0a	ל/תלמיד	HR/Ncmsc	einem Gelehrten (mit חכם)	Präpositionale Ergänzung	-	P	תלמיד חכם ist die feste Bezeichnung für einen Gelehrten.
+43b:12.7	לְתַלְמִיד	ad34187944665c0a	ל/תלמיד	HR/Ncmsc	einem Gelehrten (mit חכם)	Präpositionale Ergänzung	-	P	תלמיד חכם ist die feste Bezeichnung für einen Gelehrten.
+43b:15.18	לְתַלְמִיד	ad34187944665c0a	ל/תלמיד	HR/Ncmsc	einem Gelehrten (mit חכם)	Präpositionale Ergänzung	-	P	תלמיד חכם ist die feste Bezeichnung für einen Gelehrten.
+44a:3.23	וְחַד	24dd137a87461715	ו/חד	AC/Acmsa	und jeden Einzelnen	Zahlwort oder Mengenangabe	-	P	כל חד וחד ist eine distributive Wendung.
+44a:3.34	וְחַד	24dd137a87461715	ו/חד	AC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	כל חד וחד ist eine distributive Wendung.
+44a:6.65	וְאַף	8652056880d7c492	ו/אף	HC/Ta	und obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+45b:20.5	מַהוּ	425b1f8d0f257577	מה/הוא	HPi/Pp3ms	was	Frageausdruck	-	E	מהו mit folgendem Partizip fragt nach dem Wortlaut der Aussage.
+46a:13.12	אוֹתָהּ	faaef6f3a33f18eb	את	HTo/Sp3fs	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+46b:2.13	אוֹתָהּ	faaef6f3a33f18eb	את	HTo/Sp3fs	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+46b:6.7	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+47a:13.27	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+47b:3.5	מַהוּ	425b1f8d0f257577	מה/הוא	APi/Pp3ms	man könnte (mit דתימא „meinen“)	Fester Ausdruck	-	E	מהו דתימא führt eine mögliche Annahme ein.
+47b:9.10	מַהוּ	425b1f8d0f257577	מה/הוא	APi/Pp3ms	man könnte (mit דתימא „meinen“)	Fester Ausdruck	-	E	מהו דתימא führt eine mögliche Annahme ein.
+47b:15.24	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+48a:4.14	וְאֶחָד	b8be620104098cb1	ו/אחד	HC/Acmsa	und einer	Subjekt	-	E	Eine Person wird der Gruppe der Getreide essenden Gäste gegenübergestellt.
+48b:8.13	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+48b:9.7	הֵן	cb8fcefc4034ac86	הן	HPp3fp	sie	Hilfsverb	-	P	הן bezieht sich auf das unmittelbar vorangehende feminine Pluralwort.
+49a:6.3	מַהוּ	425b1f8d0f257577	מה/הוא	HPi/Pp3ms	was	Frageausdruck	-	E	מהו mit folgendem Partizip fragt nach dem Wortlaut der Aussage.
+49a:11.9	חֲדָא	fa08aefabd11940d	חד	AAcfsa	jede einzelne	Zahlwort oder Mengenangabe	-	E	כל חדא וחדא verweist auf jeden Fall einzeln.
+49b:3.22	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+49b:3.27	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+49b:4.38	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+49b:4.50	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+50a:3.12	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+50a:3.17	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+50a:3.18	עַל	93b2ea63e3891ef5	על	HR	wegen	Präposition	-	P	תופסין אותו על כך bedeutet hier, jemanden dafür zu tadeln.
+50a:12.19	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	wird benötigt	Prädikat	-	E	Der Ausdruck begründet, wofür die Textstelle benötigt wird.
+50a:14.25	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	die ganze (mit עלמא zusammen „alle“)	Zahlwort oder Mengenangabe	-	E	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+51a:8.9	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+51a:8.26	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+51a:8.35	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+51a:9.4	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+51a:10.4	יָפֶה	745bf216e969c903	יפה	HAamsa	gut, zuträglich	Prädikatsnomen	-	E	יפה bezeichnet hier eine günstige Wirkung oder ein gutes Zeichen.
+51a:10.10	יָפֶה	745bf216e969c903	יפה	HAamsa	gut, zuträglich	Prädikatsnomen	-	E	יפה bezeichnet hier eine günstige Wirkung oder ein gutes Zeichen.
+52a:16.3	הֵן	efff217b3d5d8522	הן	HPp3fp	sie	Subjekt	-	P	הן bezieht sich auf das unmittelbar vorangehende feminine Pluralwort.
+52b:28.4	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	die ganze (mit עלמא zusammen „alle“)	Zahlwort oder Mengenangabe	-	P	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+52b:29.21	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	die ganze (mit עלמא zusammen „alle“)	Zahlwort oder Mengenangabe	-	E	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+52b:31.14	לַעֲבוֹדָה	491ec5242840f941	ל/עבודה	HR/Ncfsa	zum Götzendienst	Präpositionale Ergänzung	-	E	עבודה זרה bezeichnet hier fremden Kult.
+52b:33.23	לַעֲבוֹדָה	491ec5242840f941	ל/עבודה	HR/Ncfsa	zum Götzendienst	Präpositionale Ergänzung	-	E	עבודה זרה bezeichnet hier fremden Kult.
+53a:23.15	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	Die Wiederholung in כל אחד ואחד hebt jeden Einzelnen hervor.
+53b:15.1	מַהוּ	425b1f8d0f257577	מה/הוא	APi/Pp3ms	man könnte (mit דתימא „meinen“)	Fester Ausdruck	-	E	מהו דתימא führt eine mögliche Annahme ein.
+53b:25.3	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+53b:31.27	לַעֲבוֹדָה	491ec5242840f941	ל/עבודה	HR/Ncfsa	zum Tempeldienst	Präpositionale Ergänzung	-	E	פסול לעבודה bezeichnet die fehlende Eignung zum Tempeldienst.
+54a:13.41	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	die ganze (mit עלמא zusammen „alle“)	Zahlwort oder Mengenangabe	-	E	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+54b:19.23	יָתִי	6f8d2d86f067bb4c	ית	ATo/Sp1cs	mich	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+55a:10.31	אֹתוֹ״	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+55a:13.18	אֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+55b:6.32	דַּחֲזָא	4985c6b19764bc82	ד/חזי	ATr/Vqp3ms	der sah	Prädikat	-	E	Der Relativsatz beschreibt denjenigen, der den Traum gesehen hat.
+55b:11.13	וְחַד	24dd137a87461715	ו/חד	AC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	כל חד וחד ist eine distributive Wendung.
+55b:11.27	דַּחֲזָא	4985c6b19764bc82	ד/חזי	ATr/Vqp3ms	der sah	Prädikat	-	E	Der Relativsatz beschreibt denjenigen, der den Traum gesehen hat.
+55b:18.12	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	Die Wiederholung in כל אחד ואחד hebt jeden Einzelnen hervor.
+55b:20.16	בְּתוֹךְ	a8755246106c9a9a	ב/תוך	HR/Ncmsc	in	Präposition	-	E	Der Traum wird innerhalb eines anderen Traums gedeutet.
+56a:3.11	כְּבִישׁוּתֵיהּ	8869b072ee0e89af	כ/בישות	AR/Ncfsc/Sp3ms	seinem schlimmen Sinn entsprechend	Adverbiale Bestimmung	-	P	כ־ bezeichnet hier die Art der ungünstigen Traumdeutung. Sokoloff S. 207 zitiert zu Berakhot 56a eine abweichende Textform mit בישותא.
+56a:8.18	בְּעָלְמָא	ea2d04f6b0bcc76c	ב/עלמא	AR/Ncmsd	in der Welt	Richtungs- oder Ortsangabe	-	E	Im Traumgespräch geht es um die Verbreitung von Furcht beziehungsweise Lehrsätzen in der Welt.
+56a:8.28	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	die ganze (mit עלמא zusammen „alle“)	Zahlwort oder Mengenangabe	-	E	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+56a:10.13	וְאָתוּ	77c04cf1048ef720	ו/אתי	AC/Vqrmpa	und sie werden kommen	Prädikat	-	P	Die Traumdeutung sagt den künftigen Zulauf der Käufer voraus.
+56a:10.14	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	die ganze (mit עלמא zusammen „alle“)	Zahlwort oder Mengenangabe	-	E	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+56a:10.26	כּוּלֵּי	c1ebfc0dbaca5114	כל	AC/Vqrmpa	und sie werden kommen	Prädikat	-	P	Parallele Vorhersage im zweiten Teil der Traumdeutung.
+56a:12.17	קָאוֵי	b32e99574ee27f8f	קוי	AVqrmsa	wird sauer	Prädikat	-	E	Sokoloff S. 990 nennt Berakhot 56a zum Sauerwerden von Wein. Der Text vergleicht die Ware mit einem Granatapfel.
+56a:16.40	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	die ganze (mit עלמא zusammen „alle“)	Zahlwort oder Mengenangabe	-	E	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+56a:16.49	בְּעָלְמָא	ea2d04f6b0bcc76c	ב/עלמא	AR/Ncmsd	in der Welt	Richtungs- oder Ortsangabe	-	E	Im Traumgespräch geht es um die Verbreitung von Furcht beziehungsweise Lehrsätzen in der Welt.
+56b:1.24	וְחַד	24dd137a87461715	ו/חד	AC/Acmsa	und jeder Einzelne	Zahlwort oder Mengenangabe	-	E	כל חד וחד ist eine distributive Wendung.
+56b:8.6	הֵן	efff217b3d5d8522	הן	HPp3fp	es sind	Subjekt	-	P	הן nimmt die drei Friedenszeichen שלומות auf.
+56b:8.44	בְּתוֹךְ	f6d65273cf7cf6fa	ב/תוך	HR/Ncmsc	in	Präpositionale Ergänzung	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+57a:17.37	טַבְלָא	5edc9c16f030080d	טבלא	ANcmsd	Musikinstrument, wohl eine Trommel	Objekt	-	E	Sokoloff S. 494 nennt zu Berakhot 57a ein maskulines Instrument. Die genaue Bauart bleibt offen.
+57a:17.48	טַבְלָא	5edc9c16f030080d	טבלא	ANcmsd	Musikinstrument, wohl eine Trommel	Objekt	-	E	Sokoloff S. 494 nennt zu Berakhot 57a ein maskulines Instrument. Die genaue Bauart bleibt offen.
+57a:17.60	טַבְלָא	5edc9c16f030080d	טבלא	ANcmsd	Musikinstrument, wohl eine Trommel	Objekt	-	E	Sokoloff S. 494 nennt zu Berakhot 57a ein maskulines Instrument. Die genaue Bauart bleibt offen.
+57b:19.11	יָפֶה	8a087c3cd34eb4a8	יפה	HAamsa	gut, zuträglich	Attribut	-	E	יפה bezeichnet hier eine günstige Wirkung oder ein gutes Zeichen.
+58a:5.6	מַהוּ	425b1f8d0f257577	מה/הוא	HPi/Pp3ms	was	Frageausdruck	-	E	מהו mit folgendem Partizip fragt nach dem Wortlaut der Aussage.
+58a:5.36	מַהוּ	425b1f8d0f257577	מה/הוא	HPi/Pp3ms	was	Frageausdruck	-	E	מהו mit folgendem Partizip fragt nach dem Wortlaut der Aussage.
+58a:6.4	מַהוּ	425b1f8d0f257577	מה/הוא	HPi/Pp3ms	was	Frageausdruck	-	E	מהו mit folgendem Partizip fragt nach dem Wortlaut der Aussage.
+58a:10.8	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	die ganze (mit עלמא zusammen „alle“)	Zahlwort oder Mengenangabe	-	E	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+58a:12.14	לְמַאן	07e89a89641f3b72	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	E	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+58b:5.10	אֶתְכֶם	231311ee5997bd93	את	HTo/Sp2mp	euch	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+58b:5.13	אֶתְכֶם	231311ee5997bd93	את	HTo/Sp2mp	euch	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+58b:5.16	אֶתְכֶם	231311ee5997bd93	את	HTo/Sp2mp	euch	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+58b:5.19	אֶתְכֶם	231311ee5997bd93	את	HTo/Sp2mp	euch	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+58b:5.39	אֶתְכֶם	231311ee5997bd93	את	HTo/Sp2mp	euch	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+58b:8.38	הָרֹאשׁ	aa952377f613a216	ה/רֹאשׁ	HTd/Ncmsa	des Kopfes	Genitivische Ergänzung	-	E	Bei פתויי הראש geht es um die Beschaffenheit des Kopfes.
+58b:11.72	כְּמַאן	938c728691462ce3	כ/מאן	AR/Pr	wie jemand	Präpositionale Ergänzung	-	E	Die Konstruktion כמאן ד־ vergleicht mit einer Person, die das Folgende tut oder sagt.
+58b:12.12	הָא	effa4438ce6f7f4d	הא	HTm	nun	Hinweis oder Demonstrativum	-	P	הא כיצד vermittelt zwischen zwei hebräischen Schriftzitaten.
+58b:13.19	דְּקָאָמַר	24a74d9c6abba496	ד/קא/אמר	ATr/T/Vqrmsa	was er sagt	Redeverb	-	E	והיינו דקאמר verweist auf den anschließenden Wortlaut der Rede an Ijob.
+58b:15.18	כְּמַאן	938c728691462ce3	כ/מאן	AR/Pr	wie jemand	Präpositionale Ergänzung	-	E	Die Konstruktion כמאן ד־ vergleicht mit einer Person, die das Folgende tut oder sagt.
+59a:5.14	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	es müsste heißen	Prädikat	-	E	מיבעי ליה formuliert den erwarteten Wortlaut eines Textes.
+59a:5.29	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	die ganze (mit עלמא zusammen „alle“)	Zahlwort oder Mengenangabe	-	E	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+59a:7.21	עֲנָנֵי	f51cdd901083322c	עננא	ANcmpa	Wolken	Subjekt	-	P	Die Wolken sind Subjekt des folgenden Relativsatzes דשפכי מיא.
+59a:12.53	כְּמַאן	938c728691462ce3	כ/מאן	AR/Pr	wie jemand	Präpositionale Ergänzung	-	E	Die Konstruktion כמאן ד־ vergleicht mit einer Person, die das Folgende tut oder sagt.
+59a:14.19	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	die ganze	Zahlwort oder Mengenangabe	-	E	כולי steht vor ליליא und bezeichnet die gesamte Dauer.
+59a:14.26	לִשְׁמַיָּא	e220bdae5f631c9a	ל/שמיא	AR/Ncmpd	den Himmel	Objekt	-	E	Der Wind legt den Himmel frei. ל־ kennzeichnet das bestimmte Objekt.
+60a:8.7	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+60a:10.6	אַף	94532de000cc3fe5	אף	HD	obwohl	Fester Ausdruck	-	E	אף על גב leitet einen Einräumungssatz ein.
+60a:13.5	בְּתוֹךְ	f6d65273cf7cf6fa	ב/תוך	HR/Ncmsc	innerhalb von	Präpositionale Ergänzung	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+60a:16.18	בְּתוֹךְ	b28d34d3d5580fd3	ב/תוך	HR/Ncmsc	in	Subjekt	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+60a:20.4	מַהוּ	425b1f8d0f257577	מה/הוא	HPi/Pp3ms	was	Frageausdruck	-	E	מהו mit folgendem Partizip fragt nach dem Wortlaut der Aussage.
+61a:3.25	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	und einer	Zahlwort oder Mengenangabe	-	E	Bezeichnung des zweiten der beiden Triebe.
+61a:8.2	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+61a:8.11	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+61a:12.2	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+61a:12.11	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+61a:14.2	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+61a:14.11	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+61a:15.2	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+61a:15.11	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+61a:16.2	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+61a:16.9	לְמַאן	62490a299c370fa4	ל/מאן	AR/Pr	für denjenigen	Präpositionale Ergänzung	-	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+62b:8.3	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	es müsste heißen	Prädikat	-	E	מיבעי ליה formuliert den erwarteten Wortlaut eines Textes.
+62b:8.7	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	es müsste heißen	Prädikat	-	E	מיבעי ליה formuliert den erwarteten Wortlaut eines Textes.
+62b:11.6	מִנְחָה״	72bd171744295697	מנחה	HNcfsa	eine Opfergabe	Objekt	-	E	Das Verb ירח „er möge riechen“ in 1 Sam 26,19 bezieht sich auf eine Opfergabe.
+62b:11.29	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+62b:12.23	חֲצוֹת	0650c7cd6340d400	חצות	HNcfsa	Mittag	Zeitangabe	-	E	Die Tageszeit חצות bezeichnet hier den Mittag.
+62b:17.22	כְּמַאן	938c728691462ce3	כ/מאן	AR/Pr	wie jemand	Präpositionale Ergänzung	-	E	Die Konstruktion כמאן ד־ vergleicht mit einer Person, die das Folgende tut oder sagt.
+62b:18.25	כְּמַאן	938c728691462ce3	כ/מאן	AR/Pr	wie jemand	Präpositionale Ergänzung	-	E	Die Konstruktion כמאן ד־ vergleicht mit einer Person, die das Folgende tut oder sagt.
+63a:10.14	שֶׁהַתּוֹרָה	de4a10e9260ef703	ש/ה/תורה	HTr/Td/Ncfsa	der die Tora	Subjekt	-	E	Relativsatz über eine Generation, der die Tora lieb ist.
+63a:15.9	בְּתוֹךְ	a8755246106c9a9a	ב/תוך	HR/Ncmsc	in	Präposition	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+63a:16.8	בְּתוֹךְ	92ea64aa50a26e68	ב/תוך	HR/Ncmsc	in	Richtungs- oder Ortsangabe	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+63a:16.17	בְּתוֹךְ	92ea64aa50a26e68	ב/תוך	HR/Ncmsc	in	Richtungs- oder Ortsangabe	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+63a:16.21	לְאוֹתוֹ	d554c1ccc3bceb1b	ל/את	HR/To/Sp3ms	zu jenem	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+63a:24.18	אוֹתָם	3c0462d70999a7a3	את	HTo/Sp3mp	sie	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+63a:24.39	כְּאוֹתָהּ	d07e98be7c099b1b	כ/את	HR/To/Sp3fs	wie jene Überlieferung	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+63a:25.26	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kannst	Hilfsverb	-	E	אי אתה יכול verneint die Fähigkeit des Angesprochenen.
+63a:25.32	יָכוֹל	a7b0b1791cf95195	יכל	HVqrmsa	kannst	Hilfsverb	-	E	אי אתה יכול verneint die Fähigkeit des Angesprochenen.
+63b:10.16	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+63b:10.22	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	ihn	Objekt	-	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+63b:19.20	נְפָשׁוֹת	68913ca83bd4cecb	נפש	HNcfpa	über Leben und Tod	Genitivische Ergänzung	-	P	דיני נפשות bezeichnet Verfahren, bei denen es um Leben und Tod geht.
+63b:21.45	בְּתוֹךְ	a8755246106c9a9a	ב/תוך	HR/Ncmsc	in	Präposition	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+63b:22.50	בְּתוֹךְ	a8755246106c9a9a	ב/תוך	HR/Ncmsc	in	Präposition	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+63b:23.38	בְּתוֹךְ	a8755246106c9a9a	ב/תוך	HR/Ncmsc	in	Präposition	-	E	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.

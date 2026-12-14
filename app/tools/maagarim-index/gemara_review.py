@@ -7,6 +7,7 @@ from gemara_analysis import reading
 from gemara_comparison import skeleton
 from gemara_evidence import clean, table
 from gemara_sources import Sources
+from gemara_blind import BlindReview, SCHEMA as BLIND_SCHEMA
 from gemara_followup import FollowUp, SCHEMA as FOLLOWUP_SCHEMA
 
 LABELS = {
@@ -16,7 +17,7 @@ LABELS = {
     'pair-check':'KI-Gegenprüfung · unsichere Lesart',
 }
 
-SCHEMA = FOLLOWUP_SCHEMA + """
+SCHEMA = FOLLOWUP_SCHEMA + BLIND_SCHEMA + """
 CREATE TABLE satzpruefung(blatt TEXT, segment INTEGER, wort_nr INTEGER, prioritaet INTEGER,
     vorschlaege INTEGER, wahl_a INTEGER, wahl_b INTEGER, funktion_a TEXT, funktion_b TEXT,
     aenderung_a TEXT, aenderung_b TEXT, unsicher_a INTEGER, unsicher_b INTEGER,
@@ -70,6 +71,7 @@ class SentenceReview:
         self.edits = {}
         self.sources = Sources()
         self.followup = FollowUp(self.roles)
+        self.blind = BlindReview(self.roles)
         self.pairs = []
         self.rows = []
         for r in table('ballots'):
@@ -139,6 +141,7 @@ class SentenceReview:
                               *corrections,*marks,int(same),int(roles[0]==roles[1]),selected,why))
             status,options = kind,tuple(picked)
         status,options = self.followup.apply(position,word,status,options)
+        status,options = self.blind.apply(position,word,status,options)
         pages,book,links = self.sources.add(*position,clean(word),record,options[0])
         if status in LABELS and (book or links):
             lm,code,src,gloss,role,note,sub = options[0]
@@ -155,4 +158,5 @@ class SentenceReview:
         db.executemany('INSERT INTO satzpruefung VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',self.rows)
         db.executemany('INSERT INTO gegenpruefung VALUES(?,?,?,?,?,?,?,?,?,?,?)',self.pairs)
         self.followup.save(db)
+        self.blind.save(db)
         self.sources.save(db)

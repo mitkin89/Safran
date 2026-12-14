@@ -1,0 +1,1001 @@
+id	ref	word	hash	lemma	morph	role	gloss	verdict	reason
+1	53a:24.8	שַׁמַּאי	88498df800feca4d	שמאי	HNp	n	Schammai	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+2	3b:29.66	הַקּוֹמֶץ	09bc3df909d232fe	ה/קומץ	HTd/Ncmsa	s	die Handvoll	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+3	44b:24.7	שֶׁהוּא	2f4a7a21e22a47b2	ש/הוא	HTr/Pp3ms	s	dass er	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+4	57a:19.2	עֲוֹנוֹתָיו	80887ea48de878b3	עוון	HNcmpc/Sp3ms	s	seine Sünden	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+5	9a:29.9	יַנַּאי	4aef951744b1c976	ינאי	HNp	n	Jannai	M	Übereinstimmung der verglichenen Angaben.
+6	36b:11.21	מָיֵית	77d5d5bd82bf3804	מות	AVqrmsa	p	stirbt ab	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+7	33a:23.17	וְאַחַת	f303bd1a4f920325	ו/אחד	HC/Acfsa	z	und eine	M	Übereinstimmung der verglichenen Angaben.
+8	26b:11.13	כׇּל	b2a6671afa39a6fc	כל	HNcmsc	z	den ganzen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+9	46b:2.2	רַב	f16affc7292959c9	רב	ANcmsa	t	Rav	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+10	46a:6.33	חֵטְא	97b4a0507a6ff13e	חטא	HNcmsa	g	Sünde	M	Übereinstimmung der verglichenen Angaben.
+11	36b:11.13	לְשׁוֹמֵר	340643e335caf98b	ל/שומר	AR/Ncmsa	o	die Schutzhülle	E	Die Hülle schützt die Frucht. שומר steht hier ohne folgende Genitivergänzung. Maʾagarim liest ein aktives Partizip.
+12	61a:5.18	בָּאָדָם	4d010690c4af0eb4	ב/אדם	HRd/Ncmsa	b	beim Menschen	M	Übereinstimmung der verglichenen Angaben.
+13	5a:14.11	חַד	2abeb32c6fc4ce34	חד	AAcmsa	s	einer	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+14	56a:2.11	לֵיהּ	154628c5d462482e	ל	AR/Sp3ms	i	ihm	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+15	50a:3.18	עַל	93b2ea63e3891ef5	על	HR	r	wegen	P	תופסין אותו על כך bedeutet hier, jemanden dafür zu tadeln.
+16	34b:2.40	עַל	93b2ea63e3891ef5	על	HR	r	auf	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+17	63a:24.7	יוֹסֵי	79e264f55e0df321	יוסי	HNp	n	Jose	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+18	35a:20.20	כְּדֵי	41e8ae1bb43d886b	כדי	HC	l	damit	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+19	38a:12.12	וּרְפוּאָה	5695996b59d7f5a0	ו/רפואה	AC/Ncfsa	s	und die Heilung	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+20	12b:19.2	צִיצִית	08f7520a6569c527	ציצית	HNcfsa	g	Schaufäden	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+21	32b:7.27	הָעִיר״	43bd3a713c346f06	ה/עיר	HTd/Ncfsa	B	der Stadt	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+22	40b:20.19	פְּרִי	b7e7cb38a9d2c8fb	פרי	HNcmsc	c	Frucht	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+23	47b:16.14	לְבֵית	d457b486a2bace77	ל/בית	HR/Ncmsc	R	ins Haus	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+24	32b:30.22	שֶׁסִּייֵּם	8e113c7e5aff4354	ש/סיים	HTr/Vpp3ms	p	er beendet hatte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+25	15b:26.4	אָמֵינָא	5e7288bea59f0647	אמר	AVqrmsa+1cs	v	ich könnte sagen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+26	8a:14.20	אָמַר	edd171027d10925e	אמר	AVqp3ms	v	sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+27	3a:6.22	הָוֵי	526bacbfc00900cb	הוה	AVqrmsa	p	umfasst	P	הוי verbindet die Nacht mit der Zahl der Nachtwachen.
+28	24b:16.46	קְרִיאַת	262d07b8aa6e7e07	קריאה	HNcfsc	c	Rezitation	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+29	11b:21.30	אֲתוֹ	100fc5610e0bb0c5	אתי	AVqp3mp	p	sie kamen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+30	9a:4.2	זוּגָא	4ba063acfa451297	זוג	ANcmsd	s	Paar	M	Übereinstimmung der verglichenen Angaben.
+31	41a:2.18	סָבְרִי	ecca219279112b27	סבר	AVqrmpa	p	meinen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+32	22a:21.2	לְהוּ	77a8f0e1b99c4d92	ל	AR/Sp3mp	i	ihnen	M	Übereinstimmung der verglichenen Angaben.
+33	25b:6.5	ישֵׁב	ef487b0564c71f0b	ישב	HVqi3ms	p	er soll sich setzen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+34	50a:2.17	לָאו	7c8055f4a916eaf8	לאו	ATn	m	nicht	M	Übereinstimmung der verglichenen Angaben.
+35	27b:2.4	אוֹמֵר	b4a2caf6a0520514	אמר	HVqrmsa	v	sagt	M	Übereinstimmung der verglichenen Angaben.
+36	20b:7.9	ה׳	5abd36e79fc7599b	יהוה	HNp	s	der Herr	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+37	28a:1.46	וְלֹא	3f9425b90e0c807c	ו/לא	HC/Tn	m	und nicht	M	Übereinstimmung der verglichenen Angaben.
+38	24a:4.21	כַּר	007856c8e22f9d87	כר	HNcmsa	B	Kissen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+39	2b:6.1	סֵיפָא	40f7f2dd4a5e2bce	סיפא	ANcfsd	s	der Schlussteil	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+40	12a:19.12	שֶׁל	891f56464ad88798	של	HR	r	von	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+41	4b:12.10	שְׁמַע	aef13ad3960ebbc8	שמע	HVqv2ms	q	Schema	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+42	37b:7.25	תֵּימָא	de498dd04c26a1dd	אמר	AVqi2ms	v	du einwendest	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+43	43a:2.4	אָמַר	edd171027d10925e	אמר	AVqp3ms	v	sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+44	57a:4.27	תִּקְרֵי	b309e30815b3c6fc	קרא	HVqi2ms	p	lies	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+45	46b:4.2	זוּטְרָא	95665f95e0b5d096	זוטרא	ANp	n	Sutra	M	Übereinstimmung der verglichenen Angaben.
+46	32a:31.7	רַב	f16affc7292959c9	רב	ANcmsa	t	Rav	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+47	22b:1.5	וּשְׁאִלוּ	a7c84fcf0d31d51b	ו/שאל	AC/Vqp3mp	v	und fragten	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+48	15a:5.9	כַּמָּה	8549251d1bd10bf0	כמה	APi	f	wie weit	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+49	9b:26.22	שְׁמוֹנֶה	8a03f825b60dc0f3	שמונה	HAcfsa	z	acht	M	Übereinstimmung der verglichenen Angaben.
+50	4a:11.5	אֶלָּא	85bf5712c028dc48	אלא	HC	k	sondern	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+51	13b:16.23	מִכָּאן	d0dead41a76adfcf	מן/כאן	HR/D	d	von hier an	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+52	60a:21.2	רַב	f16affc7292959c9	רב	ANcmsa	t	Rav	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+53	53b:23.3	כָּאן	f95747c981eefff2	כאן	HD	d	in diesem Fall	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+54	29a:22.7	תְּפִלָּה״	d41bbb75c6417d40	תפילה	HNcfsa	o	das Gebet	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+55	45b:20.11	בָּרוּךְ	422ec1eeb6ade253	ברך	HVqsmsa	y	gepriesen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+56	16b:11.31	בְּפוֹשְׁרִים	08e663bd98ed731b	ב/פושר	HR/Aampa	b	an lauwarmem Wasser	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+57	63b:21.6	וְדָרַשׁ	41574244342b2b77	ו/דרש	HC/Vqp3ms	v	und legte aus	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+58	34b:23.6	רָחוֹק״	3f2de582dc84a6ae	רחוק	HAamsa	q	fern	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+59	51b:21.15	עַל	93b2ea63e3891ef5	על	HR	r	über	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+60	44a:6.65	וְאַף	8652056880d7c492	ו/אף	AC/D	F	und obwohl	E	אף על גב leitet einen Einräumungssatz ein.
+61	16a:20.9	פְּרָט	08bae0bde7c18735	פרט	HNcmsa	F	ausgenommen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+62	32b:7.11	בֵּין	27c4e6e4a7c4000d	בין	HR	r	zwischen	M	Übereinstimmung der verglichenen Angaben.
+63	39a:9.31	וְאִידֵּי	bc7fef087b77be1b	ו/אידי	AC/Pdxbs	h	und jenes	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+64	13b:22.16	דָּמֵי	85ffa3115f4debe8	דמי	AVqrmsa	p	ist zulässig	M	Übereinstimmung der verglichenen Angaben.
+65	42b:3.20	יוֹצֵא	cda93e9a3dfd0088	יצא	HVqrmsa	p	herauskommt	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+66	19a:22.25	אִם	0a4f319a503c7636	אם	HC	l	wenn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+67	51b:3.6	דְּלָא	d28dd12fb07b639f	ד/לא	ATr/Tn	m	damit nicht	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+68	5a:13.15	שֶׁנֶּאֱמַר	6be09946d76a635a	ש/אמר	HTr/Vnp3ms	q	wie es heißt	V	Nifʿal ist in Safran durch N kodiert. Die Schreibweise der Blindlesung ist abweichend.
+69	17b:1.32	שֶׁיָּצָא	b723ba3125897c01	ש/יצא	HTr/Vqp3ms	p	von dem ausging	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+70	58a:16.55	אוֹמֵר	7a9822afabe755d2	אמר	HVqrmsa	v	sagt	M	Übereinstimmung der verglichenen Angaben.
+71	12b:13.14	בְּחִיר	63ea93f0c7e1270b	בחיר	HNcmsc	c	Erwählter	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+72	15b:22.25	מִכָּאן	564921849f51845d	מן/כאן	HR/D	d	daraus	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+73	37a:5.21	כָּרֵת	38ee326b7f1c8511	כרת	HNcmsa	e	Ausrottung	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+74	60b:5.70	לֵימָא	0a26dfc1b5728b33	אמר	AVqj3ms	v	er soll sagen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+75	41b:6.19	אָמַר	316ea9764d75c574	אמר	HVqp3ms	v	sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+76	52a:17.14	נוֹטְלִין	86c3067caedc63b9	נטל	HVqrmpa	p	man wäscht	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+77	45b:6.24	לוֹ	159d530261fd21a2	ל	HR/Sp3ms	i	ihm	M	Übereinstimmung der verglichenen Angaben.
+78	32a:8.26	דַּי״	f144a648e9bb7c33	די	HTj	j	genug	U	Partikelfunktion und ursprüngliche nominale bzw. pronominale Analyse sind unterschiedlich gewichtet.
+79	60a:8.2	דָּמֵי	4b4d9b09c02d0dc7	דמי	AVqrmsa	p	verhält es sich	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+80	25b:22.30	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	p	stellt sich die Frage	E	מיבעי mit Personenbezug bezeichnet hier die offene Frage.
+81	7b:10.22	שֵׁמוֹת״	badd406f84f473e6	שם	HNcmpa	q	Namen	M	Übereinstimmung der verglichenen Angaben.
+82	51a:10.10	יָפֶה	745bf216e969c903	יפה	HAamsa	y	zuträglich	E	יפה bezeichnet hier eine günstige Wirkung oder ein gutes Zeichen.
+83	23a:11.29	אוֹמְרִים	3d409e534c7a7e3c	אמר	HVqrmpa	v	sagen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+84	9a:1.12	בְּהַהִיא	c8a42c2bbe36f55b	ב/ההיא	AR/Pdxfs	a	zu jener	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+85	56a:12.17	קָאוֵי	b32e99574ee27f8f	קוי	AVqrmsa	p	wird sauer ?	E	Sokoloff S. 990 nennt Berakhot 56a zum Sauerwerden von Wein. Der Text vergleicht die Ware mit einem Granatapfel.
+86	15b:5.12	קָתָנֵי	8431eae9e8ea0e8d	קא/תני	AT/Vqrmsa	v	so lehrt er	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+87	54b:17.27	שֶׁנֶּאֱמַר	6be09946d76a635a	ש/אמר	HTr/Vnp3ms	q	wie es heißt	V	Nifʿal ist in Safran durch N kodiert. Die Schreibweise der Blindlesung ist abweichend.
+88	61b:7.76	שֶׁאָנוּ	c7b31bf02bd06522	ש/אנו	HTr/Pp1cp	s	da wir	M	Übereinstimmung der verglichenen Angaben.
+89	7a:35.15	עַל	8f70cc96585f53fc	על	AR	F	obwohl (in der Wendung)	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+90	63b:10.10	יִשְׂרָאֵל	e6dd816f46cedcb4	ישראל	HNp	t	Israel	M	Übereinstimmung der verglichenen Angaben.
+91	23a:6.15	אֶל	93cc5215bdba0067	אל	HR	r	zum	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+92	50a:1.15	תְּנֵינָא	6aa3465e81b1eb25	תני	AVqp1cp	v	wir haben gelernt	M	Übereinstimmung der verglichenen Angaben.
+93	41a:2.33	עַל	93b2ea63e3891ef5	על	HR	r	über	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+94	37b:7.30	מִכּוּלָּן	b087d2f3af821348	מן/כל	HR/Ncmsc/Sp3fp	b	von allen	M	Übereinstimmung der verglichenen Angaben.
+95	31b:21.20	לְאַהְדּוֹרֵי	548efda3b5bc25d0	ל/הדר	AR/Vac	I	zu suchen	U	Die Vokalisierung und das Bedeutungsfeld des Suchens lassen die Stammbestimmung offen.
+96	16b:14.21	יָדְעִינַן	438d64300ce879af	ידע	AVqrmpa+1cp	p	wir wissen	M	Übereinstimmung der verglichenen Angaben.
+97	60b:6.89	רָע	b80c3b273300671c	רע	HAamsa	a	bösen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+98	60a:13.9	כִּדְתַנְיָא	2423126aa5750910	כ/ד/תני	AR/Tr/Vqsfsa	q	wie gelehrt wird	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+99	24b:16.41	דְּרַבִּי	97fe1c4a8675d106	ד/רבי	ATr/Ncmsa	t	des Rabbi	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+100	30a:1.11	ה׳	0d44d25b70708ff3	יהוה	HNp	t	Herr	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+101	36b:15.22	מַאֲכָל״	d2e6d6ec270a58c0	מאכל	HNcmsa	g	Nahrung	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+102	59b:16.30	אוֹמֵר	7a9822afabe755d2	אמר	HVqrmsa	v	er sagt	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+103	27b:10.7	בְּשַׁבָּת	76f870a32efa2e0d	ב/שבת	HR/Ncfsa	D	am Schabbat	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+104	15b:13.1	וּצְרִיכָא	bec88623cc4bc943	ו/צריך	AC/Aafsa	y	und es ist nötig	U	Neben der Partizipialanalyse kommt eine lexikalisierte oder anders gewichtete Form in Betracht.
+105	8a:24.6	הָא	240778bee7b3e8c4	הא	APdxfs	h	jener Fall	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+106	54a:16.3	נַחֲלֵי	ce56ad849a663b53	נחל	HNcmpc	c	Bäche	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+107	27b:9.27	עַל	93b2ea63e3891ef5	על	HR	r	über	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+108	10a:5.14	רָנִּי	08a88b47eda6693a	רנן	HVqv2fs	q	juble	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+109	60b:5.33	בָּרוּךְ	422ec1eeb6ade253	ברך	HVqsmsa	y	gepriesen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+110	40b:3.47	וְרַבִּי	e3b399a771c10720	ו/רבי	HC/Ncmsa	t	und Rabbi	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+111	22a:3.1	אָמַר	316ea9764d75c574	אמר	AVqp3ms	v	sagte	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+112	29b:11.27	וְהַטּוֹב	bac8b16c02aa1abb	ו/ה/טוב	HC/Td/Aamsa	o	und das Gute	M	Übereinstimmung der verglichenen Angaben.
+113	12b:10.12	לְהַעֲלוֹת	96c7b3cdba3d3410	ל/עלה	HR/Vhc	I	heraufzuholen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+114	17a:2.11	אֱלֹהֵינוּ	32e872b7ea1b0aee	אלוהים	HNcmpc/Sp1cp	t	unser Gott	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+115	37a:12.12	אֲפָאוֹ	93cb89ca642a38da	אפה	HVqp3ms/Sp3ms	p	er buk ihn	M	Übereinstimmung der verglichenen Angaben.
+116	45a:15.27	עִמָּהֶם	569f702cae24b602	עם	HR/Sp3mp	b	mit ihnen	M	Übereinstimmung der verglichenen Angaben.
+117	15b:22.5	וּמָה	3fd1b262d4a27ed8	ו/מה	HC/Pi	F	wenn schon	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+118	3b:26.2	אָמַר	edd171027d10925e	אמר	AVqp3ms	v	sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+119	56b:6.31	עַשְׂרָה	9b8d8bfc9db88520	עשר	HAcmsa	z	zehn	M	Übereinstimmung der verglichenen Angaben.
+120	7a:28.6	וְטוֹב	a343d1960986bec2	ו/טוב	HC/Aamsa	y	und es geht gut	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+121	12b:1.9	זָקֵיף	b815a75867c0fa3e	זקף	AVqrmsa	p	sich aufrichtete	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+122	14b:23.6	הוּא	551252b72f2a1257	הוא	APp3ms	H	war es	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+123	22b:4.18	אָמַר	17cb7065454b99ea	אמר	AVqp3ms	v	sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+124	13a:13.13	ה׳	24dde762b8a56157	יהוה	HNp	y	der Herr	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+125	57a:8.21	כִּשְׁתִלֵי	c428b504f78d9764	כ/שתיל	HR/Ncmpc	b	wie Setzlinge	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+126	56a:4.25	כְּעַם	b4f81f52fd326de4	כ/עם	HR/Ncmsa	b	wie ein Volk	M	Übereinstimmung der verglichenen Angaben.
+127	22a:14.16	מְקַבְּלִין	47bca06f4a71514b	קבל	HVprmpa	p	nehmen an	M	Übereinstimmung der verglichenen Angaben.
+128	40b:22.54	וְחַד	24dd137a87461715	ו/חד	AC/Acmsa	s	und der andere	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+129	12a:15.4	הַכֹּל	ad515d231ae9c390	ה/כל	HTd/Ncmsa	s	alles	M	Übereinstimmung der verglichenen Angaben.
+130	17a:12.21	מַשָּׂא	c7349d76aad84daf	משא	HNcmsa	F	Handel	P	משא ומתן meint in der Aufzählung geschäftlichen Umgang.
+131	37b:1.23	מִשִּׁבְעַת	820625f0b58faa29	מן/שבע	HR/Acmsc	z	von den sieben	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+132	31b:11.17	בְּרֶיוַח	28cfbcc5bd7ab970	ב/רווח	HR/Ncmsa	d	mit Leichtigkeit	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+133	16b:22.18	חַיִּים	2fa544a56e6402dc	חיים	HNcmpa	o	ein Leben	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+134	44b:23.28	בָּתַר	904b0d85f3b3fc4e	בתר	AR	l	nachdem	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+135	44a:3.48	לְהוּ	837296538d2b777a	ל	AR/Sp3mp	o	sie	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+136	59a:6.52	ה׳	5abd36e79fc7599b	יהוה	HNp	s	der Herr	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+137	30a:3.29	אוֹקְמַן	1d6f0a870d2a0de2	קום	AVav2ms/Sp1cs	p	lass mich anhalten	E	לדידי nennt den Sprecher selbst. Sokoloff übersetzt die Bitte in Berakhot 30a im Singular (PDF 2, Blatt 59).
+138	17b:1.29	כְּסִיעָתוֹ	44e01e66aad6a8f6	כ/סיעה	HR/Ncfsc/Sp3ms	b	wie seine Schar	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+139	13b:18.5	ה׳	37aa2b4872a5ea3b	יהוה	HNp	s	der Herr	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+140	8b:23.16	הַחַמָּה	d70bb176859f1979	ה/חמה	HTd/Ncfsa	g	der Sonne	M	Übereinstimmung der verglichenen Angaben.
+141	27a:15.29	מִינַּהּ	40cf712a4ad10e5c	מן	AR/Sp3fs	b	daraus	M	Übereinstimmung der verglichenen Angaben.
+142	39a:8.30	אֲמַר	e8a0d05bd948a14c	אמר	AVqp3ms	v	sagte	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+143	59a:7.21	עֲנָנֵי	f51cdd901083322c	ענן	ANcmpc	s	Wolken	P	Die Wolken sind Subjekt des folgenden Relativsatzes דשפכי מיא.
+144	10b:1.24	הַרְבֵּה	c597c4a1361cf52c	הרבה	HD	z	viele	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+145	38b:13.23	מְבוּשָּׁלִין	eabe5bb7f183041e	בשל	HVPrmpa	a	gekocht	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+146	53b:17.13	עֲבַד	aad1b98c5b6467f5	עבד	AVqp3ms	p	handelte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+147	62b:2.20	בַּר	87cfa109b6c2ccbf	בר	ANcmsc	t	Sohn	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+148	45b:6.27	טַעְמָא	010cb9d620ed9fa6	טעם	ANcmsd	s	der Grund	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+149	63a:13.7	שֶׁכָּל	7ea258883602c26f	ש/כל	HTr/Ncmsc	z	von dem alle	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+150	52b:29.27	כִּי	dc4a9cd3addc0739	כי	AC	l	wenn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+151	23a:21.27	הֲוָה	a4f4639944a26508	הוה	AVqp3ms	H	pflegte	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+152	58b:12.12	הָא	effa4438ce6f7f4d	הא	HT	h	dies	P	הא כיצד vermittelt zwischen zwei hebräischen Schriftzitaten.
+153	33a:17.10	וְרַבָּנַן	db1055b0c14ffa0c	ו/רבנן	AC/Ncmpa	S	und die Gelehrten	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+154	57a:3.13	ה׳	29f9ce4e9e968d0f	יהוה	HNp	g	des Herrn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+155	29b:14.17	וְאֶחָד	91a34d06c7dcf6fd	ו/אחד	HC/Acmsa	z	und jedem Einzelnen	P	Die Wiederholung in כל אחד ואחד hebt jeden Einzelnen hervor.
+156	33b:3.30	הַשַּׁבָּת	39447ae08d3e36c7	ה/שבת	HTd/Ncfsa	B	dem Schabbat	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+157	18a:10.33	בַּעֲצָמוֹת	3c5bc936ea9812f4	ב/עצם	HR/Ncfpa	b	über Gebeine	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+158	11b:16.5	יְהוּדָה	6b78f1e47728beab	יהודה	HNp	n	Jehuda	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+159	22a:5.10	בַּתּוֹרָה	2bbccabdddc2dd2d	ב/תורה	HRd/Ncfsa	b	in der Tora	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+160	16a:10.24	צָרִיךְ	652d065fbb2fa57b	צריך	HAamsa	p	muss	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+161	21a:15.4	גַּבְרָא	b22f63951c9f43a2	גבר	ANcmsd	s	der Mann	M	Übereinstimmung der verglichenen Angaben.
+162	6b:28.4	אַף	a6f73a4a6bb5e4ed	אף	HD	d	auch	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+163	37a:1.35	נָמֵי	77413b34f6ef6305	נמי	AD	d	ebenfalls	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+164	55b:2.39	הָוֵי	2ac90ee39e43bee8	הוה	AVqrmsa	p	ergibt das	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+165	63b:16.4	יַנַּאי	28a19c855ef895be	ינאי	HNp	n	Jannai	M	Übereinstimmung der verglichenen Angaben.
+166	52b:29.25	דְּבָרָא	2b4082439b8bd4da	ד/ברא	ATr/Vqp3ms	q	dass er erschuf	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+167	15b:14.16	לוֹ	fc23d8e3c9954882	ל	HR/Sp3ms	i	für ihn	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+168	16a:23.3	לֵימָא	2353a58e23605179	אמר	AVqj3ms	v	es soll sagen	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+169	56a:11.10	מִדְּלֵי	36b91ecf642d3105	דלי	AVirmsa	p	wird aufsteigen ?	U	Schon die Blindlesung markiert die Wortdeutung als unsicher. Keine hinreichend gestützte Korrektur.
+170	42b:3.25	דָּם	9e82c7eb7833fed5	דם	HNcmsa	g	Blut	M	Übereinstimmung der verglichenen Angaben.
+171	61b:13.2	הַיְינוּ	9ec001098d70ea47	היינו	AT	y	das ist doch dasselbe wie	U	Partikelfunktion und ursprüngliche nominale bzw. pronominale Analyse sind unterschiedlich gewichtet.
+172	27b:22.15	חָכָם	21615e8ef36941ea	חכם	HAamsa	y	weise	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+173	55b:4.4	כׇּל	b2a6671afa39a6fc	כל	HNcmsc	z	alle	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+174	8a:5.40	וּלְבָנָיו	90cd0945939e8147	ו/ל/בן	HC/R/Ncmpc/Sp3ms	i	und seinen Söhnen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+175	25a:13.26	בָּאַשְׁפָּה	e6a730505ce36920	ב/אשפה	HRd/Ncfsa	R	auf dem Misthaufen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+176	45b:9.10	עָנָה	cd7f101505e52de4	ענה	HVqp3ms	v	er antwortete	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+177	42a:7.32	דְּאָמַר	eaa595b31c3092ce	ד/אמר	ATr/Vqp3ms	v	was er sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+178	34b:28.66	לָהּ	b9ec0c3e8d5e54d9	ל	HR/Sp3fs	i	ihr	M	Übereinstimmung der verglichenen Angaben.
+179	17b:10.15	וַאֲנַן	7950061b17f62910	ו/אנן	AC/Pp1cp	s	und wir	M	Übereinstimmung der verglichenen Angaben.
+180	32a:10.24	בִּי	f8230f8ed61f72db	ב	HR/Sp1cs	b	gegen mich	M	Übereinstimmung der verglichenen Angaben.
+181	6a:25.25	בֵּיתָא	90ef5650a65547e4	בית	ANcmsd	B	Fach	E	ביתא bezeichnet ein Fach der Gebetsriemen, in dem Schriftabschnitte liegen.
+182	35a:14.20	פָּפָּא	b5572e980aae723c	פפא	ANp	n	Pappa	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+183	31b:15.2	רַבִּי	b6ab3d79d21a7d64	רבי	HNcmsa	t	Rabbi	M	Übereinstimmung der verglichenen Angaben.
+184	3a:11.13	כָּל	b9c1d1e0a5b4bcea	כל	HNcmsc	z	jede	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+185	28b:2.5	הוּנָא	08696e734e1d3f7c	הונא	ANp	n	Huna	M	Übereinstimmung der verglichenen Angaben.
+186	61a:9.26	מַתְחִילִין	4c4c76c8aded176d	תחל	HVhrmpa	p	beginnt man	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+187	46a:8.5	נְבָרֵךְ״	95cd3974b82a8816	ברך	HVpi1cp	q	Lasst uns segnen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+188	60a:20.14	לְשָׁלוֹם״	2806d96b8fb0b96e	ל/שלום	HR/Ncmsa	d	in Frieden	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+189	22b:3.8	סְאָה	233855942390ff77	סאה	HNcfsa	z	Sea	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+190	53b:5.4	וְאָזְלָא	1c989ddff92d0340	ו/אזל	AC/Vqrfsa	H	und immer weiter	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+191	55b:5.21	רָעִים	2cf7b04b42f7ed5e	רע	HAampa	a	böse	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+192	41b:7.6	הַבָּאִים	305ae1d0eadda4eb	ה/בוא	HTd/Vqrmpa	a	die gereicht werden	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+193	6a:7.21	שָׁם	e7ab85e067dbd447	שם	HD	R	dort	M	Übereinstimmung der verglichenen Angaben.
+194	62a:20.5	אָמַר	67f691eeb874fc49	אמר	AVqp3ms	v	sagte	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+195	32a:15.21	אוֹהֲבִי	ebe5e4303084f43b	אהב	HVqrmsc/Sp1cs	s	mein Freund	M	Übereinstimmung der verglichenen Angaben.
+196	28a:11.17	לְבֵי	d77f079c700fbe19	ל/בית	AR/Ncmsc	R	zum Haus	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+197	30b:19.28	וְגִילוּ	7757fe60772ac39f	ו/גיל	HC/Vqv2mp	p	und jubelt	M	Übereinstimmung der verglichenen Angaben.
+198	11b:13.12	צָרִיךְ	4ef878e937acd850	צריך	HAamsa	p	muss	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+199	37a:4.13	סוֹלֶת	5984e625e8f2261a	סולת	HNcfsa	A	Feinmehl	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+200	16a:3.28	קַמֵּיהּ	54a7497004b68a1d	קמי	AR/Sp3ms	R	vor ihm	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+201	33a:23.12	נְקָמוֹת	ae1e366fd80f7929	נקמה	HNcfpa	s	Vergeltungen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+202	46b:14.23	עַיֵּין	027d2807bb0849a2	עיין	AVpv2ms	p	richte deine Aufmerksamkeit	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+203	35a:20.19	בְּרָכוֹת	d717ca79a5430930	ברכה	HNcfpa	o	Segenssprüche	M	Übereinstimmung der verglichenen Angaben.
+204	9b:8.30	אֲשֶׁר	ee4734a4eb16f245	אשר	HTr	l	was	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+205	19b:6.40	לֵימָא	0a26dfc1b5728b33	אמר	AVqj3ms	v	man sollte sagen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+206	17a:8.37	שָׁנִינוּ	77036f82db1a849f	שנה	HVqp1cp	q	wir haben gelernt	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+207	61a:9.7	עַד	15f216c8a46ebc1e	עד	AR	r	bis	M	Übereinstimmung der verglichenen Angaben.
+208	31a:15.17	אֲשֶׁר	ee4734a4eb16f245	אשר	HTr	l	in dem	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+209	7a:26.8	צַדִּיק	befda54557f89896	צדיק	HAamsa	g	eines Gerechten	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+210	63a:22.9	עַצְמוֹ	a1bfe600df18cf14	עצם	HNcfsc/Sp3ms	o	sich selbst	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+211	17a:11.48	נוֹחַ	8c958c2356349f55	נוח	HAamsa	y	besser	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+212	50a:20.5	לַן	bf89194ce68c928a	ל	AR/Sp1cp	i	uns	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+213	6b:21.13	לְרַב	6cde39f145801a8b	ל/רב	AR/Ncmsa	i	zu Rav	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+214	11b:4.14	וְקָרֵינַן	98941d5642be212f	ו/קרי	AC/Vqrmpa+1cp	v	und wir lesen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+215	25b:9.17	צוֹאָה	6fac8e2a9f9c6adc	צואה	HNcfsa	w	Kot	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+216	7a:19.45	עַל	06036f2c1de35d0a	על	HR	r	über	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+217	43b:10.4	לְבֵי	d77f079c700fbe19	ל/בית	AR/Ncmsc	R	ins Haus	M	Übereinstimmung der verglichenen Angaben.
+218	43b:17.1	וְאַל	7b323184087e876c	ו/אל	HC/Tn	m	und er soll nicht	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+219	25b:9.9	כְּנֶגְדָּהּ	f47f027673c8f764	כ/נגד	HR/R/Sp3fs	R	ihr gegenüber	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+220	17a:2.1	רַבִּי	3e0bcb75ecae370c	רבי	HNcmsa	t	Rabbi	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+221	20a:7.24	כְּווֹתִי	5ba2802543c57eb8	כוות	AR/Sp1cs	b	wie ich	M	Übereinstimmung der verglichenen Angaben.
+222	56a:10.13	וְאָתוּ	77c04cf1048ef720	ו/אתי	AC/Vqrmpa	p	und sie werden kommen	P	Die Traumdeutung sagt den künftigen Zulauf der Käufer voraus.
+223	56a:19.72	קָא	f9b88d219ade0034	קא	AT	x	gerade	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+224	48b:5.34	הַטּוֹב	548b03dd31d71656	ה/טוב	HTd/Aamsa	a	der gute	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+225	2b:8.21	מִשָּׁעָה	4492b968d3de0f11	מן/שעה	HR/Ncfsa	D	von der Stunde an	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+226	29a:19.30	וְתֵן	8d1f66ec030b7b63	ו/נתן	HC/Vqv2ms	p	und gib	M	Übereinstimmung der verglichenen Angaben.
+227	44b:22.9	אִיתְּמַר	999751d692bcd911	אמר	AVip3ms	q	es wurde gesagt	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+228	22b:9.9	יְהוּדָה	9a8b20c85faa0319	יהודה	HNp	n	Jehuda	M	Übereinstimmung der verglichenen Angaben.
+229	30a:1.7	נֵימָא	19924f8d664a6e0d	אמר	AVqi3ms	v	soll man sagen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+230	25b:18.21	גַּמְלִיאֵל	109ba4c80c918273	גמליאל	HNp	n	Gamliel	M	Übereinstimmung der verglichenen Angaben.
+231	44b:8.24	רַב	f16affc7292959c9	רב	ANcmsa	t	Rav	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+232	22b:11.8	וְרָבָא	6c2f334260956b6f	ו/רבא	AC/Np	n	und Rava	M	Übereinstimmung der verglichenen Angaben.
+233	61b:14.23	רַבִּי	b6ab3d79d21a7d64	רבי	HNcmsa	t	Rabbi	M	Übereinstimmung der verglichenen Angaben.
+234	26b:11.27	שֶׁבַע	ce054709a1115606	שבע	HAcfsa	z	sieben	M	Übereinstimmung der verglichenen Angaben.
+235	54b:13.6	הַיָּם	1a8dbfe787ad0247	ה/ים	HTd/Ncmsa	g	des Meeres	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+236	7a:5.16	יֵלֵכוּ	3c53b57ec5a4e728	הלך	HVqi3mp	p	werden gehen	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+237	13a:31.1	וְרַבִּי	bfed5a55baaa1169	ו/רבי	AC/Ncmsa	t	und Rabbi	U	Titel oder Eigenname des ausdrücklich bezeichneten Gelehrten.
+238	12b:26.40	וַאֲשֶׁר	a69ae1448daf637b	ו/אשר	HC/Tr	l	und der	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+239	21a:5.5	בִּרְכַּת	6bab810a30397d22	ברכה	HNcfsc	c	den Segen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+240	56b:6.22	לְקַפּוֹדְקְיָא	0c133fd493c33078	ל/קפודקיא	AR/Np	R	nach Kappadokien	M	Übereinstimmung der verglichenen Angaben.
+241	10a:11.25	בְּאָבִיו	ebc9aaed421a26b1	ב/אב	HR/Ncmsc/Sp3ms	b	gegen seinen Vater	M	Übereinstimmung der verglichenen Angaben.
+242	26a:2.14	רַב	f16affc7292959c9	רב	ANcmsa	t	Rav	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+243	15b:21.7	מַאי	0064c0bff51c2d9d	מאי	APi	f	was bedeutet	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+244	58b:11.11	נְהִירִין	17933aa5fc2b90e1	נהיר	AAampa	y	vertraut	U	Neben der Partizipialanalyse kommt eine lexikalisierte oder anders gewichtete Form in Betracht.
+245	39a:13.6	פַּת	0d9d0b14bee82702	פת	HNcfsa	w	Brot	M	Übereinstimmung der verglichenen Angaben.
+246	10a:32.13	עַל	93b2ea63e3891ef5	על	HR	r	auf	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+247	33a:8.9	מַזִּיק	5d2804809dcf2511	נזק	HVhrmsa	p	schädigte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+248	28a:4.20	הַמִּדְרָשׁ	89e667fa8c18a388	ה/מדרש	HTd/Ncmsa	g	des Studiums	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+249	10b:24.13	שֶׁנֶּאֱמַר	6be09946d76a635a	ש/אמר	HTr/Vnp3ms	q	wie es heißt	V	Nifʿal ist in Safran durch N kodiert. Die Schreibweise der Blindlesung ist abweichend.
+250	36a:16.34	בּוֹרֵא	19b3c1c9d4dd418b	ברא	HVqrmsc	P	der erschafft	U	Bei der festen Segensformel stehen verbaler Gebrauch mit Objekt und eine Lesung als Konstruktkette nebeneinander.
+251	55a:14.22	שְׁמַע	e7975bf98e907a8d	שמע	AVqp3ms	p	hörte	M	Übereinstimmung der verglichenen Angaben.
+252	4b:2.51	אֲבָל	f32fb407d477a370	אבל	HC	k	sondern	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+253	25a:8.21	וְהָנֵי	4e22d51889e0e639	ו/הני	AC/Pdxmp	s	und diese	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+254	30b:8.7	הוּנָא	08696e734e1d3f7c	הונא	ANp	n	Huna	M	Übereinstimmung der verglichenen Angaben.
+255	43a:14.26	בְּשָׂמִים״	c9095d14cd05ba2a	בשם	HNcmpa	g	der Duftstoffe	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+256	8b:9.22	תִּגְנוֹ	61eda58bc7616cdf	גני	AVqi2mp	p	ihr sollt schlafen gehen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+257	33a:27.39	הַכּוֹס	74ccdad9fa9f6b9f	ה/כוס	HTd/Ncfsa	B	den Becher	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+258	50a:2.4	נְבָרֵךְ״	95cd3974b82a8816	ברך	HVpi1cp	q	Lasst uns segnen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+259	62b:23.54	לֹא	5089584369a1f965	לא	HTn	m	nicht	M	Übereinstimmung der verglichenen Angaben.
+260	22a:2.4	לְרַבִּי	658864c7c80b99f8	ל/רבי	AR/Ncmsa	b	für Rabbi	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+261	56b:4.120	וּפְטַרְתִּינּוּן	a59fbb58c252b346	ו/פטר	AC/Vqp2ms/Sp3mp	p	und du hast sie entlassen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+262	26a:14.11	אוֹתָהּ	faaef6f3a33f18eb	את	HTo/Sp3fs	o	sie	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+263	10b:7.19	מִטָּה	6845dd34fad26994	מטה	HNcfsa	B	einem Bett	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+264	48b:5.8	שֶׁנֶּאֱמַר	6be09946d76a635a	ש/אמר	HTr/Vnp3ms	q	wie es heißt	V	Nifʿal ist in Safran durch N kodiert. Die Schreibweise der Blindlesung ist abweichend.
+265	52a:10.2	מָר	dff73199ac54e807	מר	ANcmsa	t	der Meister	M	Übereinstimmung der verglichenen Angaben.
+266	55b:10.17	עֲמָשַׂי	9e5e0fca4c5ef06a	עמשי	HNp	n	Amasai	M	Übereinstimmung der verglichenen Angaben.
+267	37b:4.32	אָמַר	17cb7065454b99ea	אמר	AVqp3ms	v	sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+268	39b:11.7	מִתְרְמֵי	2e05e2bc76f79b4b	רמי	AVirmsa	p	sich einstellte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+269	47a:2.16	אֲמַר	edd171027d10925e	אמר	AVqp3ms	v	er sagte	M	Übereinstimmung der verglichenen Angaben.
+270	61a:4.36	וְאוֹי	78793a0a6ad43978	ו/אוי	HC/Tj	j	und wehe	M	Übereinstimmung der verglichenen Angaben.
+271	56a:18.8	בְּחִנָּם	f0b0086c1a8813d2	ב/חנם	HR/D	d	ohne Grund	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+272	10a:26.38	אֵלִיָּהוּ	54ff6a5389d683af	אליהו	HNp	n	Elija	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+273	58a:7.12	וְאִיתֵּימָא	4d0c4bf1bad4bd2d	ו/אי/אמר	AC/C/Vqi2ms	F	oder wenn du so sagen willst	U	Sokoloff S. 142 stützt die Itpeʿel-Analyse der Zuschreibungsformel. Die andere Herleitung bleibt strittig.
+274	6b:26.5	רַב	38534d1933e23133	רב	ANcmsa	t	Rav	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+275	61a:14.43	נִבְרָא	950ffa874e16b686	ברא	HVnp3ms	p	wurde erschaffen	V	Nifʿal ist in Safran durch N kodiert. Die Schreibweise der Blindlesung ist abweichend.
+276	50a:5.12	זֶה	53cdf0b8dab9de97	זה	HPdxms	s	dieser	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+277	9b:15.1	אָמַר	edd171027d10925e	אמר	AVqp3ms	v	sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+278	63a:20.7	רַבִּי	b6ab3d79d21a7d64	רבי	HNcmsa	t	Rabbi	M	Übereinstimmung der verglichenen Angaben.
+279	4a:17.5	ה׳	0d44d25b70708ff3	יהוה	HNp	t	Herr	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+280	42a:3.23	אָמַר	e8a0d05bd948a14c	אמר	AVqp3ms	v	er sagte	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+281	30b:6.27	אוֹתוֹ	96aef2f3a54493c4	את	HTo/Sp3ms	o	ihn	P	את trägt ein Pronominalsuffix. Die gesamte Form vertritt das Objekt.
+282	50b:10.18	לְקַמֵּיהּ	d27cf5a5dff960f7	ל/קמי	AR/R/Sp3ms	R	vor ihn	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+283	57b:1.13	תָּנוּ	bbb0b5ca837c2889	תני	AVqp3mp	q	lehrten	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+284	10b:24.10	וּמְשָׁרְתוֹ	b7ad102386fc7fe9	ו/שרת	HC/Vprmsc/Sp3ms	s	und sein Diener	M	Übereinstimmung der verglichenen Angaben.
+285	18a:12.30	דָּל״	2ecb445c882791c3	דל	HAamsa	o	einen Armen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+286	5b:14.35	אֶחָד	71f5d91de93245bb	אחד	HAcmsa	F	gleichermaßen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+287	28b:2.15	כְּרַבִּי	139e9d8494998ab7	כ/רבי	AR/Ncmsa	b	gemäß Rabbi	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+288	21b:14.6	לֵיהּ	154628c5d462482e	ל	AR/Sp3ms	b	daran	P	סמיך ליה bezeichnet den Anschluss eines Verses an den vorigen.
+289	61a:22.12	אִשְׁתּוֹ״	9d0c4f7271d56776	אשה	HNcfsc/Sp3ms	B	seiner Frau	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+290	19b:17.2	כְּשֵׁם	d8fb8b18f9502b48	כ/שם	HR/Ncmsa	l	ebenso wie	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+291	41b:7.4	הִלְכְתָא	4968ceda649ad8cd	הלכתא	ANcfsd	s	die geltende Regel	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+292	55a:16.37	אֶפְשָׁר	8d1b9679f7569b38	אפשר	HAamsa	y	möglich	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+293	29a:13.31	גְּאוּלִים	5137727677161f5f	גאל	HVqsmpa	y	erlöst	M	Übereinstimmung der verglichenen Angaben.
+294	11b:22.16	רַב	ec1ddbb32364c47f	רב	ANcmsa	t	Rav	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+295	8a:21.23	ה׳״	5cbce275e454fa6c	יהוה	HNp	n	den Herrn	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+296	50b:1.6	הָנָךְ	3bfd1c8c736d4ce0	הנך	APdxmp	s	jene	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+297	6b:29.11	וְאֵינוֹ	9bb3d7a7b49a76bd	ו/אין	HC/Tn/Sp3ms	m	und er nicht	M	Übereinstimmung der verglichenen Angaben.
+298	19a:17.3	נִדּוּי	aba4cb9100dde6ee	נידוי	HNcmsa	o	Bann	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+299	37a:14.18	עֲקִיבָא	d4931eb0bb00c1f2	עקיבא	HNp	n	Akiva	M	Übereinstimmung der verglichenen Angaben.
+300	26a:3.5	בַּר	9377dab711e3871a	בר	ANcmsc	N	Sohn des	M	Übereinstimmung der verglichenen Angaben.
+301	56b:14.29	תַּנְיָא	3d3d408da924dc27	תני	AVqsfsa	q	es wird gelehrt	M	Übereinstimmung der verglichenen Angaben.
+302	63b:20.26	לְפֶה	7829c43b27d3ecd4	ל/פה	HR/Ncmsa	R	an den Mund	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+303	42a:2.7	תְּלָתָא	17b5ea2033bd823a	תלת	AAcmsa	z	je drei	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+304	56a:8.18	בְּעָלְמָא	ea2d04f6b0bcc76c	ב/עלמא	AR/Ncmsd	R	in der Welt	E	Im Traumgespräch geht es um die Verbreitung von Furcht beziehungsweise Lehrsätzen in der Welt.
+305	18a:3.6	וּמִן	1a0355bb3d29c6ca	ו/מן	HC/R	r	und vom	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+306	23b:2.19	לֹא	5089584369a1f965	לא	HTn	m	weder	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+307	26a:8.36	לָא	0bd6993e0a0e28d6	לא	ATn	m	nicht	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+308	18b:3.15	יִשְׂרָאֵל״	ca4e679308b5d717	ישראל	HNp	n	Israels	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+309	52a:7.23	לֵיהּ	9de89fcad0926f17	ל	AR/Sp3ms	o	ihn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+310	7a:5.31	זַעַם	6178ca53be00d9ae	זעם	HNcmsa	g	des Zorns	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+311	10a:27.39	אַתָּה	1b297377a2f4cbbf	אתה	HPp2ms	s	du	M	Übereinstimmung der verglichenen Angaben.
+312	58b:13.19	דְּקָאָמַר	24a74d9c6abba496	ד/קא/אמר	ATr/T/Vqrmsa	v	was er sagt	E	והיינו דקאמר verweist auf den anschließenden Wortlaut der Rede an Ijob.
+313	61a:1.2	לְטוֹבָה	b7a6955d4d2267d3	ל/טובה	HR/Ncfsa	y	zum Guten	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+314	40b:5.31	אֲפִילּוּ	eff345ddb3907d49	אפילו	AD	d	sogar	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+315	5a:1.18	כְּגוֹן	9038b4b81dfce37e	כ/גון	AR/Ncmsa	F	zum Beispiel	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+316	40a:8.13	לִידֵי	dbbec39dcd5a09e1	ל/יד	HR/Ncfdc	F	in die Gewalt von	P	בא לידי חולי bedeutet hier, eine Krankheit zu bekommen.
+317	54b:5.13	וְהַיְינוּ	5a3de6abb277c613	ו/היינו	AC/T	q	und das ist es	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+318	33a:22.1	מַתְקִיף	e176dae3c5f5f3da	תקף	AVarmsa	v	erhebt Einwand	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+319	24b:7.2	קוֹלוֹ	7021a54f73209faa	קול	HNcmsc/Sp3ms	o	seine Stimme	M	Übereinstimmung der verglichenen Angaben.
+320	10b:6.10	הוֹדוּ	3a65d8a020e9b0e9	ידה	HVhp3cp	p	stimmten sie zu	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+321	20b:15.66	כְּזַיִת	e194665826c8a46f	כ/זית	HR/Ncmsa	z	die Größe einer Olive	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+322	59a:7.57	דַּנֵּי	08b7e37abda19b11	דנא	ANcmpd	g	der Krüge	U	Der nominale Status ist bei der verkürzten Pluralform nicht sicher abzulesen.
+323	15a:24.1	תְּנַן	7f9403040db067b0	תני	AVqp1cp	q	wir haben gelernt	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+324	28b:2.20	רַבִּי	b6ab3d79d21a7d64	רבי	HNcmsa	t	Rabbi	M	Übereinstimmung der verglichenen Angaben.
+325	52a:4.7	כָּךְ	64c27d29cda7ac46	כך	HD	D	danach	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+326	34a:6.6	רִאשׁוֹנוֹת	2a47dc1d9889a6df	ראשון	HAofpa	a	ersten	M	Übereinstimmung der verglichenen Angaben.
+327	43a:3.5	לֹא	5089584369a1f965	לא	HTn	m	nicht	M	Übereinstimmung der verglichenen Angaben.
+328	32a:24.32	שֶׁשָּׁמַיִם	1df474dbeb508f45	ש/שמים	HTr/Ncmpa	s	dass der Himmel	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+329	33a:8.31	פִּי	551e0c3290e1a51e	פה	HNcmsc	c	die Öffnung	E	פי החור ist die Öffnung des Lochs, auf die der Fuß gesetzt wird.
+330	10a:32.4	יוֹחָנָן	eb4d7e05851693ce	יוחנן	HNp	n	Jochanan	M	Übereinstimmung der verglichenen Angaben.
+331	19a:5.10	שֶׁל	64db07d3d6e4e96a	של	HR	r	von	M	Übereinstimmung der verglichenen Angaben.
+332	61b:11.22	אָמְרוּ	2e3ddd080b111a31	אמר	HVqp3cp	v	sie sagten	M	Übereinstimmung der verglichenen Angaben.
+333	13b:2.7	רַבִּי	3e0bcb75ecae370c	רבי	HNcmsa	t	Rabbi	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+334	27b:8.13	לְהוּ	390a737ffee500b5	ל	AR/Sp3mp	o	sie	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+335	23b:15.7	חוֹלֵץ	09e68effe7af58fc	חלץ	HVqrmsa	p	legt ab	M	Übereinstimmung der verglichenen Angaben.
+336	15a:2.50	אַרְחִיץ	3f44d585f0f49f87	רחץ	HVhi1cs	p	ich werde waschen lassen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+337	24a:15.14	שֵׁשֶׁת	8e6f26d7531568ba	ששת	HNp	n	Scheschet	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+338	36a:6.36	אַף	94532de000cc3fe5	אף	AD	F	obwohl	P	אף על גב leitet einen Einräumungssatz ein.
+339	19b:6.10	עַל	93b2ea63e3891ef5	על	HR	r	über	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+340	44b:21.11	רָבָא	e155b5d29b55522b	רבא	ANp	S	Rava	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+341	46a:5.2	מְבָרֵךְ	9b4dcbced8354e31	ברך	HVprmsa	v	spricht er als Segen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+342	55b:10.4	בּוֹרֵא	24689ea6f61afa50	ברא	HVqrmsa	P	der erschafft	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+343	33a:19.24	כִּי	fe3c58c4c7e561df	כי	HC	l	denn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+344	29a:18.5	וְנִכְלְלָה	cc23a7cd92a153f6	ו/כלל	AC/Vqi1cp/Sp3fs	p	und wir könnten sie einschließen ?	U	Der Personenbezug der Präfixkonjugation ist im Vorschlag zur Aufnahme der Hawdala offen.
+345	32a:14.28	יִשְׂרָאֵל	1d9045c74255bb46	ישראל	HNp	n	Israel	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+346	14b:8.17	אֵינוֹ	ed9f45a9275e891a	אין	HTn/Sp3ms	m	er braucht nicht	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+347	56b:4.94	זָנְתָה	56f4172183d5d961	זנה	HVqp3fs	p	sie trieb Unzucht	M	Übereinstimmung der verglichenen Angaben.
+348	4a:14.32	אֲנִי	3f36c9436c01e77f	אני	HPp1cs	s	ich	M	Übereinstimmung der verglichenen Angaben.
+349	14a:2.5	אֶת	0d5514f85eb16008	את	HTo	O	Akkusativzeichen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+350	28b:19.10	חֲנִינָא	d2a2d72aa0dee08a	חנינא	HNp	S	Chanina	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+351	25a:1.4	שֶׁיְּכַסֶּה	5584d4caffc4549f	ש/כסה	HTr/Vpi3ms	p	bis er bedeckt	M	Übereinstimmung der verglichenen Angaben.
+352	55b:12.28	מִזַּרְעָא	c98c5492be540e8a	מן/זרע	AR/Ncmsd	b	aus der Nachkommenschaft	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+353	6a:15.3	דַּאֲפִילּוּ	92760543f06501fe	ד/אפילו	ATr/D	l	dass sogar	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+354	8b:7.2	בְּזָקֵן	3025b2ea812df80f	ב/זקן	HR/Ncmsa	b	gegenüber einem Alten	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+355	54a:15.2	מַעְבְּרוֹת	cd0b96c33dc6b7e9	מעברה	HNcfpc	c	Übergänge	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+356	8b:18.7	פְּעָמִים	6496e2ece237840a	פעם	HNcfpa	D	manchmal	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+357	32a:15.28	זֶה	53cdf0b8dab9de97	זה	HPdxms	h	diese	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+358	18b:12.39	דְּכוּחְלָא	ce3d0ff0517f8f49	ד/כוחל	ATr/Ncmsd	g	für Augenschminke	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+359	10a:27.46	אַתָּה	33bd52fd8fb6316e	אתה	HPp2ms	s	du	M	Übereinstimmung der verglichenen Angaben.
+360	34b:27.44	אָנֹכִי	43263477eadb2947	אנכי	HPp1cs	s	ich	M	Übereinstimmung der verglichenen Angaben.
+361	51a:21.6	חִינָּנָא	e0d08334d57d05c0	חיננא	HNp	S	Chinana	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+362	63a:27.22	בְּאֶרֶץ	e79d6fe47c3ae40b	ב/ארץ	HR/Ncfsc	R	im Land	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+363	50b:13.13	אֶחָד	71f5d91de93245bb	אחד	HAcmsa	z	eine	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+364	62a:8.11	לֵיהּ	154628c5d462482e	ל	AR/Sp3ms	i	für ihn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+365	31b:22.35	דְּאֶעֶנְשֵׁיהּ	c6d3b211f4b03239	ד/ענש	ATr/Vqi1cs/Sp3ms	p	dass ich ihn bestrafe	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+366	61a:14.29	בְּצֶלֶם	47c469c1eeb1909c	ב/צלם	HR/Ncmsc	b	nach dem Bild	M	Übereinstimmung der verglichenen Angaben.
+367	20a:6.1	רַב	f16affc7292959c9	רב	ANcmsa	t	Rav	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+368	50a:5.8	תַּלְמִיד	0a8d209496a61b29	תלמיד	HNcmsc	y	ein Schüler	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+369	25a:22.3	עֲלַהּ	5b4a539bbd00ffcb	על	AR/Sp3fs	b	damit	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+370	28b:8.9	כֵּיוָן	12c2d4c544b50262	כיון	HC	l	sobald	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+371	30a:6.35	כָּךְ	43065668eaa5db2e	כך	HD	F	so	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+372	32a:4.9	וְעָשִׂיתִי	61b33c2b37b65935	ו/עשה	HC/Vqq1cs	p	und ich werde bewirken	M	Übereinstimmung der verglichenen Angaben.
+373	52b:26.7	הִלֵּל	0e337ce14252981a	הלל	HNp	n	Hillel	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+374	60b:4.4	אֱלֹהַי	a6e706c3b79b1215	אלהים	HNcmpc/Sp1cs	t	mein Gott	M	Übereinstimmung der verglichenen Angaben.
+375	63a:10.14	שֶׁהַתּוֹרָה	de4a10e9260ef703	ש/ה/תורה	HTr/Td/Ncfsa	s	dem die Tora	E	Relativsatz über eine Generation, der die Tora lieb ist.
+376	52b:18.10	כָּךְ	64c27d29cda7ac46	כך	HD	D	danach	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+377	28a:15.7	אַחַת	c7c31fe630db4c10	אחד	HAcfsa	z	eine	M	Übereinstimmung der verglichenen Angaben.
+378	14a:8.1	אָמַר	32859dd8955b1fed	אמר	AVqp3ms	v	er sagte	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+379	56a:4.46	רַב	38534d1933e23133	רב	ANp	S	Rav	U	Titel oder Eigenname des ausdrücklich bezeichneten Gelehrten.
+380	42a:7.37	אָמַר	67f691eeb874fc49	אמר	HVqp3ms	v	sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+381	29a:23.26	בְּ״שׁוֹמֵעַ	6afa9bbaa4fcaac4	ב/שמע	HR/Vqrmsc	b	im Segen „Der erhört“	U	Bei der festen Segensformel stehen verbaler Gebrauch mit Objekt und eine Lesung als Konstruktkette nebeneinander.
+382	16a:20.23	הָאַלְמָנָה	2142e7a2884a1481	ה/אלמנה	HTd/Ncfsa	o	die Witwe	M	Übereinstimmung der verglichenen Angaben.
+383	12b:12.14	וּבָנֶיךָ	061422640b080215	ו/בן	HC/Ncmpc/Sp2ms	s	und deine Söhne	M	Übereinstimmung der verglichenen Angaben.
+384	37a:7.14	פִּי	1b9786bf4624269d	פה	HNcmsc	F	obwohl	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+385	58a:9.8	לִקְרַאת	074d900ddf65e873	ל/קראת	HR/Ncfsc	r	entgegen	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+386	34a:7.1	וְרַב	247c4598fb04cc86	ו/רב	HC/Ncmsa	t	und Rav	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+387	55b:12.6	דְּעָיֵיל	87ed5e2169308e25	ד/עלל	ATr/Vqrmsa	p	der hineingeht	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+388	14b:22.4	לַמִּשְׁנָה	32a8117fa90d1c75	ל/משנה	HRd/Ncfsa	b	für die Mischna	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+389	3b:8.4	נָמֵי	77413b34f6ef6305	נמי	AD	d	auch	M	Übereinstimmung der verglichenen Angaben.
+390	53a:26.12	טַעְמָא	fb50227945345066	טעם	ANcmsd	s	der Grund	M	Übereinstimmung der verglichenen Angaben.
+391	6a:23.3	רַב	38534d1933e23133	רב	ANcmsa	t	Rav	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+392	22a:16.6	עָלָיו	73b6f47a558e52d9	על	HR/Sp3ms	b	über ihn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+393	60b:9.8	אֲהַלֵּל	e440da20192e8887	הלל	HVpi1cs	p	ich werde preisen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+394	61a:20.27	לוֹ	159d530261fd21a2	ל	HR/Sp3ms	i	ihm	M	Übereinstimmung der verglichenen Angaben.
+395	5a:3.4	בַּר	a97a773640adb79c	בר	ANcmsc	N	Sohn des	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+396	17b:9.22	דְּכוּלֵּי	f931b6ac86f3d062	ד/כל	ATr/Ncmsc	z	da alle	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+397	59a:1.24	מַבּוּל	82aede098a43b649	מבול	HNcmsa	o	eine Sintflut	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+398	31b:2.23	לָא	d915c8821be2f23b	לא	ATn	m	nicht	M	Übereinstimmung der verglichenen Angaben.
+399	23a:16.14	בִּימִינוֹ	cba56c21644a6a5e	ב/ימין	HR/Ncfsc/Sp3ms	b	in seiner Rechten	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+400	60a:12.44	רָחֵל	7a12dfd4cf9c5042	רחל	HNp	A	Rachel	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+401	43b:7.52	אֵינוֹ	857e4dcf2f38e8c5	אין	HTn/Sp3ms	m	er ist nicht	M	Übereinstimmung der verglichenen Angaben.
+402	64a:3.42	תַּרְתֵּין	feceac81397d606a	תרין	AAcfda	z	zwei	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+403	38a:10.13	סָלְקָא	8c1b4045c0d8ede8	סלק	AVqrfsa	p	kommt in den Sinn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+404	18b:14.48	אַבָּא	4e42ef30e9125421	אבא	ANp	n	Abba	M	Übereinstimmung der verglichenen Angaben.
+405	33a:25.7	לְרַבִּי	59bcd20560cdf9d3	ל/רבי	AR/Ncmsa	t	zu Rabbi	M	Übereinstimmung der verglichenen Angaben.
+406	43b:19.18	שֶׁל	64db07d3d6e4e96a	של	HR	r	von	M	Übereinstimmung der verglichenen Angaben.
+407	10a:3.9	דְּ״יִתַּמּוּ	6fa3544a45a35fca	ד/תמם	HTr/Vni3mp	p	sobald sie verschwinden	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+408	52a:3.6	דִּלְמָא	36ca09e947909fa5	דלמא	AD	d	vielleicht	M	Übereinstimmung der verglichenen Angaben.
+409	10b:26.14	בְּמָקוֹם	aa48a66303a51bdf	ב/מקום	HR/Ncmsa	R	an einem Ort	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+410	33a:20.3	אֶלְעָזָר	3805f914b67b17ee	אלעזר	HNp	S	Elasar	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+411	12b:14.21	מִשּׁוּם	e4231dae5bb6388a	משום	HR	r	wegen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+412	42a:4.20	עֲלֵיהֶן	b40ca06a273afae8	על	HR/Sp3fp	b	über sie	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+413	49a:14.14	עַל	93b2ea63e3891ef5	על	HR	r	über	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+414	55b:11.125	מִלְּפָנֶיךָ	fc4505729d5eeefe	מן/ל/פנים	HR/R/Ncmpc/Sp2ms	b	von dir	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+415	7a:25.47	צַדִּיק	b127acbd258aacd0	צדיק	HAamsa	s	ein Gerechter	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+416	29a:8.3	רָבָא	e155b5d29b55522b	רבא	ANp	S	Rava	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+417	49a:8.4	אֵין	8ee4ba7fb0be151d	אין	HTn	m	nicht	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+418	44b:9.11	דְּהָוֵה	c14af0499d814b33	ד/הוה	ATr/Vqrmsa	p	bei dem es ist	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+419	58a:5.64	וּבָנָיו	00520841dfa32085	ו/בן	HC/Ncmpc/Sp3ms	B	und seine Söhne	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+420	63a:18.13	לְפָרָשַׁת	ad28f68a5b11eb04	ל/פרשה	HR/Ncfsc	b	neben den Abschnitt	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+421	42b:4.22	יְהוֹשֻׁעַ	0ab7f1e2e9d30a5d	יהושע	HNp	S	Jehoschua	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+422	34b:3.18	בִּרְכָּיו״	91d0ce0ef7fa08db	ברך	HNcfdc/Sp3ms	B	seine Knie	M	Übereinstimmung der verglichenen Angaben.
+423	54b:15.16	אֶל	6b23098e1461657c	אל	HR	r	zu	M	Übereinstimmung der verglichenen Angaben.
+424	62a:22.30	דְחַרָּשְׁתָא״	bba007b15c2778c9	ד/חרשת	ATr/Ncfsd	g	der Zauberin	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+425	39a:4.43	כּוֹעֵס	e92a2eebaddad661	כעס	HVqrmsa	p	bin zornig	E	Das ausdrückliche Subjekt אני bestimmt die erste Person des deutschen Prädikats.
+426	55b:9.5	בְשָׁלוֹם	ea5d0817b88716b1	ב/שלום	HR/Ncmsa	d	in Frieden	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+427	44b:14.1	וְאָמַר	2b3fc0b0cce91d1c	ו/אמר	HC/Vqp3ms	v	und weiter sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+428	3b:14.22	לָךְ	13e7990ffe682a3b	ל	HR/Sp2ms	i	dir	M	Übereinstimmung der verglichenen Angaben.
+429	62a:4.32	אָמַר	67f691eeb874fc49	אמר	HVqp3ms	v	sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+430	5b:3.14	הָכָא	b73282e9e6b1eef8	הכא	AD	R	hier	M	Übereinstimmung der verglichenen Angaben.
+431	56b:16.26	עוֹלֶה	8130c98263206ffc	עלה	HVqrmsa	p	steigt auf	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+432	55a:11.24	הוּא	17f6348f90dfea7e	הוא	HPp3ms	s	er	M	Übereinstimmung der verglichenen Angaben.
+433	25b:3.4	יְהוֹשֻׁעַ	0ab7f1e2e9d30a5d	יהושע	HNp	n	Jehoschua	M	Übereinstimmung der verglichenen Angaben.
+434	59a:12.58	וַדַּאי	661e11bca41b7d65	ודאי	AD	d	gewiss	M	Übereinstimmung der verglichenen Angaben.
+435	47b:19.28	כִּי	dc4a9cd3addc0739	כי	AC	l	wenn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+436	10a:28.3	מַאי	2e2f6694258bf4cf	מאי	APi	f	warum	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+437	28a:9.22	אַתָּה	1b297377a2f4cbbf	אתה	HPp2ms	s	du	M	Übereinstimmung der verglichenen Angaben.
+438	37a:14.20	קָפַץ	513828d970bb07e3	קפץ	HVqp3ms	p	er sprang auf	M	Übereinstimmung der verglichenen Angaben.
+439	28a:13.27	בֶּן	f2c063687084f7d6	בן	HNcmsc	N	Sohn des	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+440	38a:8.5	נִהְיֶה	b44c27994aec07fb	היה	HVnrmsa	p	entsteht	V	Nifʿal ist in Safran durch N kodiert. Die Schreibweise der Blindlesung ist abweichend.
+441	61a:27.5	דּוֹמֶה	4182a74841f9a642	דמה	HVqrmsa	p	gleicht	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+442	23a:4.32	זְבִיד	f7d3f3654b81f771	זביד	ANp	S	Zevid	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+443	19a:3.1	אִינִי	bdb6df050e0a7cd2	איני	ATi	f	ist das so	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+444	32b:9.52	הָא	240778bee7b3e8c4	הא	APdxfs	h	dieser Fall	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+445	48a:4.27	שִׁבְעָה	4ef49cf76f515526	שבע	HAcmsa	z	sieben	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+446	57b:12.3	דַּעְתּוֹ	823efeee564ca4f7	דעת	HNcfsc/Sp3ms	o	seinen Sinn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+447	9b:1.15	בָּהֶם	3dad90dd1ddb0631	ב	HR/Sp3mp	b	an ihnen	E	בהם verweist auf die Menschen, an denen die Zusage erfüllt werden soll.
+448	13a:32.10	דְּאִי	b76dfdc1aaf311c3	ד/אי	ATr/C	l	denn wenn	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+449	34b:2.31	כְּכַלּוֹת	819990c1275d92ee	כ/כלה	HR/Vpc	I	als er vollendet hatte	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+450	49a:18.14	לָאו	7c8055f4a916eaf8	לאו	ATn	m	nicht	M	Übereinstimmung der verglichenen Angaben.
+451	60b:6.102	וּלְרַחֲמִים	99287f7674316ff1	ו/ל/רחמים	HC/R/Ncmpa	b	und zu Erbarmen	M	Übereinstimmung der verglichenen Angaben.
+452	42a:7.3	הָרָגִיל	a3713aab045300aa	ה/רגיל	HTd/Aamsa	s	wer gewohnt ist	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+453	54b:15.21	יִשְׁלַח	22b18095e4df5c54	שלח	HVqi3ms	p	er sendet	M	Übereinstimmung der verglichenen Angaben.
+454	32a:31.13	בָּרוּךְ	0e0db0f47c16fbc9	ברך	HVqsmsa	y	gepriesen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+455	5a:5.15	רֶשֶׁף	deaaa8450885ba1b	רשף	HNcmsa	g	der Glut	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+456	36b:10.8	הוּא	17f6348f90dfea7e	הוא	HPp3ms	s	es	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+457	41a:4.14	לֵית	176023197c3c2a2d	לית	ATn	m	hat nicht	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+458	41b:3.6	וְאִידָךְ	6f2689f240803baa	ו/אידך	AC/Aamsa	s	und der andere	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+459	22b:11.10	בַּר	a97a773640adb79c	בר	ANcmsc	N	Sohn des	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+460	44a:3.23	וְחַד	24dd137a87461715	ו/חד	AC/Acmsa	z	und jeden Einzelnen	P	כל חד וחד ist eine distributive Wendung.
+461	56b:8.35	וּבִקְדֵרָה	c9333f3e2238a251	ו/ב/קדרה	HC/R/Ncfsa	b	und von einem Topf	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+462	49a:11.9	חֲדָא	fa08aefabd11940d	חד	AAcfsa	z	jede einzelne	E	כל חדא וחדא verweist auf jeden Fall einzeln.
+463	3b:27.13	יָדַע	6b03a76fd14a0447	ידע	AVqrmsa	p	wusste	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+464	25a:27.3	עָלְמָא	306be4e58d402c09	עלם	ANcmsd	g	Welt	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+465	23b:5.18	לְאַחֲרָיו	0c249b63ea01b75f	ל/אחר	HR/R/Sp3ms	R	nach hinten	E	Der Gegensatz zu לפניו bezeichnet die räumliche Richtung.
+466	58a:1.8	נִתְקַלְּלוּ	b4b2452eadd8d9cb	קלל	HVtp3cp	p	sie wurden verflucht	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+467	15a:18.6	רַבִּי	3e0bcb75ecae370c	רבי	HNcmsa	t	Rabbi	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+468	2b:3.5	רַב	38534d1933e23133	רב	ANcmsa	t	Rav	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+469	18a:3.21	רַב	f16affc7292959c9	רב	ANcmsa	t	Rav	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+470	58a:15.30	אֲמַר	edd171027d10925e	אמר	AVqp3ms	v	er sagte	M	Übereinstimmung der verglichenen Angaben.
+471	56a:3.11	כְּבִישׁוּתֵיהּ	8869b072ee0e89af	כ/בישות	AR/Ncfsc/Sp3ms	d	gemäß seinem schlimmen Wortlaut	P	כ־ bezeichnet hier die Art der ungünstigen Traumdeutung. Sokoloff S. 207 zitiert zu Berakhot 56a eine abweichende Textform mit בישותא.
+472	18a:8.42	בְּזָוִית	2ec271ccd971a84c	ב/זוית	HR/Ncfsa	R	in einer Ecke	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+473	32a:13.24	שֶׁנֶּאֱמַר	6be09946d76a635a	ש/אמר	HTr/Vnp3ms	q	wie es heißt	V	Nifʿal ist in Safran durch N kodiert. Die Schreibweise der Blindlesung ist abweichend.
+474	37a:14.28	אֲמַר	e8a0d05bd948a14c	אמר	AVqp3ms	v	sagte	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+475	50a:6.3	יוֹחָנָן	eb4d7e05851693ce	יוחנן	HNp	S	Jochanan	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+476	60b:2.23	לַעֲשׂוֹת״	b73b569d90368630	ל/עשה	HR/Vqc	I	zu wirken	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+477	9b:18.18	גָּדוֹל	1a0099a4c45570c7	גדול	HAamsa	a	bedeutend	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+478	43b:15.28	אַבָּא	4e42ef30e9125421	אבא	ANp	N	Abba	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+479	33a:28.8	הַמַּבְדִּיל	44c82fe82f7de286	ה/בדל	HTd/Vhrmsa	s	wer die Hawdala spricht	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+480	60b:10.4	מֵהָכָא	b5fcd856dbd787cb	מן/הכא	AR/D	q	aus folgender Stelle	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+481	5a:21.6	אֲשֶׁר	b7fedb9872d5e646	אשר	HTr	l	den	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+482	13b:11.5	מִצְוַת	bc2e008b66e57196	מצוה	HNcfsc	c	das Gebot	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+483	14a:15.18	אָמְרַתְּ	b62bc06ab2ccb82c	אמר	AVqp2ms	v	hast du gesagt	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+484	37b:2.24	שָׁלֹשׁ	1f3c6c2bc4f1fdab	שלש	HAcfsa	z	drei	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+485	36a:21.27	אֲבָל	3fafdaaf6eb84261	אבל	AC	k	aber	M	Übereinstimmung der verglichenen Angaben.
+486	36a:23.23	מִין	d9d294fde3102b47	מין	HNcmsc	y	eine Art	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+487	34b:28.32	בֵּין	27c4e6e4a7c4000d	בין	HR	r	zwischen	M	Übereinstimmung der verglichenen Angaben.
+488	50a:3.26	חָכָם	dc95bc6623aa2a35	חכם	HNcmsa	g	eines Weisen	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+489	45b:2.18	נָשִׁים	d0eda1e3d1e04b62	אשה	HNcfpa	s	Frauen	M	Übereinstimmung der verglichenen Angaben.
+490	22a:19.23	מַה	ae9862f97c54f3f0	מה	HPi	f	was	M	Übereinstimmung der verglichenen Angaben.
+491	23b:2.31	הֲרֵי	f381f9ce58ba5db6	הרי	HT	h	siehe	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+492	23b:5.17	אִידַּךְ	739d636fc1279ace	אידך	AAafsa	s	die andere Überlieferung	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+493	60b:9.1	רַבִּי	b6ab3d79d21a7d64	רבי	HNcmsa	t	Rabbi	M	Übereinstimmung der verglichenen Angaben.
+494	34a:14.6	שׁוֹחֶה	43001098954010ec	שחה	HVqrmsa	p	sich verneigt	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+495	8a:19.19	מִשְּׁמֵיהּ	592cecb9ee81b2f9	מן/שם	AR/Ncmsc/Sp3ms	b	in seinem Namen	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+496	11b:10.9	שֶׁלֹּא	d814ff94301c4ffb	ש/לא	HTr/Tn	l	bevor	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+497	6a:10.6	עִמָּהֶם	569f702cae24b602	עם	HR/Sp3mp	b	bei ihnen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+498	24a:23.9	וּפִיהֵק	c9060ed957ee605c	ו/פהק	HC/Vpp3ms	p	und gähnte	M	Übereinstimmung der verglichenen Angaben.
+499	33a:34.17	הִבְדִּיל	e002d9c2b12136bb	בדל	HVhp3ms	p	er sprach die Hawdala	M	Übereinstimmung der verglichenen Angaben.
+500	7a:3.1	אָמַר	34548c6111481d1f	אמר	HVqp3ms	v	sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+501	5a:20.2	רַבִּי	b6ab3d79d21a7d64	רבי	HNcmsa	t	Rabbi	M	Übereinstimmung der verglichenen Angaben.
+502	60b:3.8	עַד	f4aaf02960306585	עד	HR	r	bis	M	Übereinstimmung der verglichenen Angaben.
+503	8b:11.20	אָסוּר	e4cafedc32f86577	אסור	HAamsa	p	es ist verboten	U	Neben der Partizipialanalyse kommt eine lexikalisierte oder anders gewichtete Form in Betracht.
+504	47b:7.10	תַּחְלִיפָא	c9b167579e0a6c85	תחליפא	ANp	N	Taḥlifa	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+505	35b:8.4	עָשׂוּ	00fec6481c653101	עשה	HVqp3cp	p	handelten	E	עשו כרבי ישמעאל bedeutet, nach seiner Lehre zu handeln.
+506	49a:5.9	אָמַר	edd171027d10925e	אמר	AVqp3ms	v	sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+507	31b:6.13	הוּא	17f6348f90dfea7e	הוא	HPp3ms	s	er	M	Übereinstimmung der verglichenen Angaben.
+508	37a:7.3	הָאוֹרֶז	bcbdf6a6d441a387	ה/אורז	HTd/Ncmsa	o	den Reis	M	Übereinstimmung der verglichenen Angaben.
+509	54b:10.39	וַיְהִי	3de02665fcd7a3ff	ו/היה	HC/Vqw3ms	p	und es geschah	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+510	29a:10.13	קוֹלוֹת״	12da20d31e7c9c6a	קול	HNcmpa	g	Stimmen	P	Das Zahlwort שבעה regiert die sieben Stimmen in Psalm 29.
+511	37b:4.49	עָלָיו	4e7f2108b2a7e0af	על	HR/Sp3ms	b	darüber	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+512	9a:21.7	מַאי	2e2f6694258bf4cf	מאי	APi	f	was bedeutet	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+513	54b:3.30	יָרְדוּ	21aa5f9e2d85c47a	ירד	HVqp3cp	p	sie fielen herab	M	Übereinstimmung der verglichenen Angaben.
+514	28b:4.7	יְהִי	b3748ab4cf00c9b4	היה	HVqj3ms	p	möge es sein	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+515	42a:7.39	שָׁלֹשׁ	1f3c6c2bc4f1fdab	שלש	HAcfsa	z	drei	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+516	11a:18.35	לְדוֹרוֹת	09fc3dc2e5943061	ל/דור	HR/Ncmpa	D	für kommende Generationen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+517	27a:3.23	לְהוּ	390a737ffee500b5	ל	AR/Sp3mp	o	sie	P	להו nimmt die beiden Gebete als Objekt von משכחת vorweg.
+518	16a:18.20	לְאַחֲרֶיהָ	63f693e011298f77	ל/אחר	HR/R/Sp3fs	D	danach	M	Übereinstimmung der verglichenen Angaben.
+519	17a:17.1	אַלּוּפֵינוּ	8e732d25d6c5f051	אלוף	HNcmpc/Sp1cp	s	unsere Anführer ?	U	Im zitierten Psalmwort ist die rabbinische Deutung der Anführer von der möglichen wörtlichen Bedeutung zu unterscheiden.
+520	53b:21.12	לָקִישׁ	78291b841ca926a1	לקיש	ANp	N	Lakisch	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+521	3b:32.10	יָעַץ	fb01fa8efbaeff96	יעץ	HVqp3ms	p	er riet	M	Übereinstimmung der verglichenen Angaben.
+522	23a:6.35	לִשְׁמוֹעַ	98e08db9213eeb44	ל/שמע	HR/Vqc	I	zu hören	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+523	63a:25.26	יָכוֹל	a7b0b1791cf95195	יכול	HAamsa	p	kannst	E	אי אתה יכול verneint die Fähigkeit des Angesprochenen.
+524	26a:20.8	בְּמַאי	83e138e679c038a9	ב/מאי	AR/Pi	f	womit	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+525	29a:11.14	אַזְכָּרוֹת	6d811df35cf38a48	אזכרה	HNcfpa	g	Nennungen des Gottesnamens	P	Die neun Nennungen des Gottesnamens werden gezählt. Das Verb שאמרה steht erst im Relativsatz.
+526	60b:2.3	אָמַר	edd171027d10925e	אמר	AVqp3ms	v	sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+527	52b:31.14	לַעֲבוֹדָה	491ec5242840f941	ל/עבודה	HR/Ncfsa	b	zum Götzendienst	E	עבודה זרה bezeichnet hier fremden Kult.
+528	38a:15.7	בְּרִיךְ	f359ec0c9551d03a	ברך	AVqsmsa	p	gepriesen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+529	15a:22.10	הָא	af6f161bc9ff5d02	הא	APdxfs	h	dies	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+530	54b:4.16	הָוֵי	2ac90ee39e43bee8	הוה	AVqrmsa	p	ist	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+531	17a:14.21	מִבֵּי	cf9ff197888ca5c5	מן/בית	AR/Ncmsc	R	aus dem Haus der	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+532	15a:17.16	יָצָא	f0c3aa74d9d4a50f	יצא	HVqp3ms	p	hat seine Pflicht erfüllt	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+533	25a:4.6	קְרִיאַת	262d07b8aa6e7e07	קריאה	HNcfsc	c	die Rezitation des	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+534	56a:15.72	תְּרֵי	de46f9ab1840e4c1	תרין	AAcmpc	z	zwei Schläge	U	Der nominale Status ist bei der verkürzten Pluralform nicht sicher abzulesen.
+535	56b:11.17	שׁוֹפָר	2515aa6b145bc189	שופר	HNcmsa	o	das Schofar	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+536	10b:25.18	בְּתוֹךְ	f6d65273cf7cf6fa	ב/תוך	HR/Ncmsc	r	in	P	בתוך bezeichnet hier einen Ort oder Zeitraum, in dem etwas geschieht.
+537	10a:11.21	כְּלוּם	98bbdcf164262e15	כלום	HTi	f	etwa	E	כלום eröffnet eine rhetorische Frage.
+538	40a:6.13	אַסְכָּרָה	0803b5061ff8816b	אסכרה	HNcfsa	o	Diphtherie	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+539	5a:4.9	מִטָּתוֹ	54150a90604696e8	מטה	HNcfsc/Sp3ms	B	seinem Bett	M	Übereinstimmung der verglichenen Angaben.
+540	19a:18.6	אֵין	8ee4ba7fb0be151d	אין	HTn	m	man soll nicht	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+541	5a:16.22	שֶׁל	64db07d3d6e4e96a	של	HR	r	der	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+542	24a:5.17	פָּנָיו	afde3f5a66d196e5	פנים	HNcmpc/Sp3ms	o	sein Gesicht	M	Übereinstimmung der verglichenen Angaben.
+543	50b:10.28	לְהָא	0fcf05b832de0f6c	ל/הא	AR/Pdxfs	o	dies	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+544	62b:19.19	מוּתָּר	7045cb1fcc5d2179	מותר	HAamsa	p	es ist erlaubt	U	Neben der Partizipialanalyse kommt eine lexikalisierte oder anders gewichtete Form in Betracht.
+545	6b:34.23	וְגוֹ׳״	45d379d2501b5df0	ו/גמר	HC/Vqrmsa	q	und so weiter	M	Übereinstimmung der verglichenen Angaben.
+546	25a:12.4	פִּי	249ade7497207aec	פה	HNcmsc	c	das Maul eines	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+547	3b:29.16	תָּלוּי	c7057cf3eab3bfc4	תלה	HVqsmsa	p	aufgehängt	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+548	22a:4.12	ה׳	d90ed6b4fcecceaf	יהוה	HNp	n	dem Ewigen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+549	10a:27.30	אֵלָיו	be71e4b417ce4562	אל	HR/Sp3ms	i	zu ihm	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+550	49a:7.5	אִיקְּלַע	df0b705a965955ee	קלע	AVip3ms	p	kam zufällig	M	Übereinstimmung der verglichenen Angaben.
+551	38b:3.16	יְרָקוֹת	5898dd5c38550adb	ירק	HNcmpa	s	Gemüse	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+552	17b:9.28	קָרֵי	f282900e73dcb880	קרא	AVqrmsa	p	rezitiert	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+553	33b:22.34	הֲוֵינַן	235c88d3291274f1	הוה	AVqp1cp	H	wären wir	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+554	25a:14.5	דְּרַב	f7c8303891c599b8	ד/רב	ATr/Ncmsa	t	von Rav	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+555	39a:4.51	בָּשָׂר	a72a1c1dcfab958a	בשר	HNcmsa	g	von Fleisch	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+556	46b:10.5	אֲמַר	e8a0d05bd948a14c	אמר	AVqp3ms	v	er antwortete	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+557	57b:8.23	מִינֵי	c1054600d16aeb32	מין	HNcmpc	c	Arten von	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+558	9b:22.4	אֶלְעָזָר	3805f914b67b17ee	אלעזר	HNp	S	Elasar	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+559	47b:10.18	וְרַחֲמָנָא	0728533aec065791	ו/רחמן	AC/Ncmsd	s	und der Barmherzige	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+560	18b:14.50	אַבָּא	4e42ef30e9125421	אבא	ANp	N	Abba	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+561	10a:28.6	אֲמַר	e8a0d05bd948a14c	אמר	AVqp3ms	v	er antwortete	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+562	17a:9.10	רַךְ	a47bbf824edbb5f5	רך	HAamsa	a	sanft	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+563	33a:35.43	לַהּ	2dfe7c965ccc0973	ל	AR/Sp3fs	o	es	E	In ואמרי לה nimmt das Suffix die überlieferte Aussage auf. Danach folgen die Namen der Sprecher.
+564	16b:12.20	וְנֶאֱמָן	dc10e667c8f72b5b	ו/נאמן	HC/Aamsa	a	und treu	U	Neben der Partizipialanalyse kommt eine lexikalisierte oder anders gewichtete Form in Betracht.
+565	14a:15.10	קוֹדֶם	1fd7e0bd923e55f1	קודם	HD	D	bevor	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+566	56a:4.9	לֵיהּ	ae16f91a738daa46	ל	AR/Sp3ms	i	ihm	M	Übereinstimmung der verglichenen Angaben.
+567	44a:13.28	וּרְחָבָה	d2de9d36394e82c2	ו/רחב	HC/Aafsa	a	und weit	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+568	24a:9.3	שְׁמוּאֵל	05cdba72a0e4fd6e	שמואל	ANp	S	Schmuel	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+569	49a:17.25	בּוֹנֵה	48d577d7a21a5452	בנה	HVqrmsc	q	der Erbauer von	U	Bei der festen Segensformel stehen verbaler Gebrauch mit Objekt und eine Lesung als Konstruktkette nebeneinander.
+570	59b:17.22	בָּהֶן	75e30c3112bdddd7	ב	HR/Sp3fp	b	ihnen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+571	9a:3.18	לָאו	7c8055f4a916eaf8	לאו	ATn	m	nicht	M	Übereinstimmung der verglichenen Angaben.
+572	63b:10.11	הַיּוֹם	969656e3c6777009	ה/יום	HTd/Ncmsa	D	an diesem Tag	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+573	55a:2.7	הָא	240778bee7b3e8c4	הא	APdxfs	h	dies	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+574	41b:4.33	כׇּל	ca04da8cad11728b	כל	HNcmsc	z	alles	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+575	56b:13.38	וְיֹאמַר	58f7ad284294ebeb	ו/אמר	HC/Vqi3ms	v	und er soll sagen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+576	33b:6.2	דִּפְלִיגִי	85ddc2a7afbd49ad	ד/פלג	ATr/Vqrmpa	p	dass sie uneins sind	U	Neben der Partizipialanalyse kommt eine lexikalisierte oder anders gewichtete Form in Betracht.
+577	10a:21.44	בָּרוּךְ	d32eb61758edd0d0	ברך	HVqsmsa	p	gepriesen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+578	55a:3.32	תַּרְוַיְיהוּ	7250ed208e2894f1	תרין	AAcmpc/Sp3mp	z	sie beide	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+579	20b:6.5	הוֹאִיל	c869c720c462761e	הואיל	HC	l	da	M	Übereinstimmung der verglichenen Angaben.
+580	32a:14.10	אָמַר	162831310569e624	אמר	HVqp3ms	v	sagte	M	Übereinstimmung der verglichenen Angaben.
+581	28a:12.48	וְאַתָּה	1194f93a0c563d3b	ו/אתה	HC/Pp2ms	s	und du	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+582	47b:12.6	הָכָא	b73282e9e6b1eef8	הכא	AD	R	hier	M	Übereinstimmung der verglichenen Angaben.
+583	41a:5.58	מְבָרֵךְ	8b05166bb17252ac	ברך	HVprmsa	p	man spricht den Segen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+584	48b:13.39	צָרִיךְ	ce1a82e2e0722ba4	צריך	HAamsa	p	man muss	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+585	45a:15.10	אוֹכֵל	802959784e3f3744	אכל	HVqrmsa	p	er darf essen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+586	43b:9.1	תָּנוּ	bbb0b5ca837c2889	תני	AVqp3mp	v	es lehrten	M	Übereinstimmung der verglichenen Angaben.
+587	19a:15.13	וְטִמְּאוּהוּ	64d14caa7d4c7ce6	ו/טמא	HC/Vpp3cp/Sp3ms	p	und sie erklärten ihn für unrein	M	Übereinstimmung der verglichenen Angaben.
+588	42a:3.22	הַמּוֹצִיא״	e374ea5c63d08597	ה/יצא	HTd/Vhrmsa	q	der hervorbringt	M	Übereinstimmung der verglichenen Angaben.
+589	24b:9.25	מַרְחִיק	2d2110f4c4ac513e	רחק	HVhrmsa	p	er tritt zurück	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+590	60a:27.10	אִתְרְחִישׁ	1fa9a6f63b6b47de	רחש	AVip3ms	p	geschah	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+591	28b:1.2	אַוְיָא	abc016c55e7efbb4	אויא	ANp	n	Awja	M	Übereinstimmung der verglichenen Angaben.
+592	35b:3.5	מַשְׁחִית״	aea0d008faab2d5a	שחת	HVhrmsa	a	der Verderben bringt	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+593	48b:5.37	אֲשֶׁר	ee4734a4eb16f245	אשר	HTr	l	das	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+594	11a:18.24	שְׁמַע	e4c71ac6ab470cd3	שמע	AVqv2ms	F	schließe daraus	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+595	52b:29.14	וְנוֹטֵיהֶם״	25c87bdcb13bb05b	ו/נטה	HC/Vqrmsc/Sp3mp	P	und sie ausspannt	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+596	23a:4.26	תְּפִלָּתוֹ	18faafaacf94d823	תפלה	HNcfsc/Sp3ms	s	sein Gebet	M	Übereinstimmung der verglichenen Angaben.
+597	7a:25.14	דְּרָכֶיךָ״	db07c7bd09c12afa	דרך	HNcbpc/Sp2ms	o	deine Wege	M	Übereinstimmung der verglichenen Angaben.
+598	46b:4.49	הַזֹּאת	f07438309c2248bb	ה/זאת	HTd/Pdxfs	a	diese	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+599	36b:19.5	תַּרְוַיְיהוּ	94f076eb547735bb	תרין	AAcmpc/Sp3mp	z	sie beide	M	Übereinstimmung der verglichenen Angaben.
+600	13b:18.37	פָּנָיו	07b83b74816228f8	פנים	HNcmpc/Sp3ms	B	sein Gesicht	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+601	22a:2.2	אִית	0bde17e7b93d0880	אית	AT	p	gibt es	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+602	16b:23.4	אָמַר	c602977a790c71d3	אמר	AVqp3ms	v	sagte	U	Das Tempus ist bei der Einleitung einer regelmäßig wiederholten Äußerung nicht eindeutig.
+603	31b:15.20	בִּדְקֵי	476c7af4de04ba9e	בדק	HNcmpc	c	Prüfungen auf Leben und Tod	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+604	22a:17.17	חֲכָמִים	3fd69f8f56f9b6f7	חכם	HNcmpa	g	der Weisen	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+605	4b:23.28	אֲשֶׁר	ee4734a4eb16f245	אשר	HTr	l	den	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+606	45b:7.4	לְהוּ	390a737ffee500b5	ל	AR/Sp3mp	i	ihnen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+607	44a:5.21	לְקוֹצְצֵי	0ae0e371068e62d5	ל/קצץ	HR/Vqrmpc	i	für die Pflücker von	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+608	17b:2.13	וְרַבִּי	c8c1f70d9dfec753	ו/רבי	AC/Ncmsa	t	und Rabbi	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+609	10b:25.23	עָלָיו	005b8ea38c23f74c	על	HR/Sp3ms	b	ihm	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+610	17a:17.19	אַלּוּפֵינוּ״	36efc9ad3f492b23	אלוף	HNcmpc/Sp1cp	q	unsere Anführer	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+611	63b:6.49	לִמְדִינָה	dc24df85e084eca9	ל/מדינה	HR/Ncfsa	R	zu einer Provinz	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+612	31a:21.1	יָכוֹל	a7b0b1791cf95195	יכול	HAamsa	f	könnte man meinen	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+613	54a:15.11	מַעְבְּרוֹת	cd0b96c33dc6b7e9	מעברה	HNcfpc	c	die Übergänge über den	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+614	52b:19.5	שַׁמָּשׁ	0205f355793cc30e	שמש	HNcmsa	s	der Diener	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+615	34b:17.7	מְנָא	5f2a86b5dbb4d035	מנא	AD	f	woher	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+616	57a:7.29	לְתוֹרָה	97ae4d9f973a0adb	ל/תורה	HR/Ncfsa	b	auf Toragelehrsamkeit	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+617	5a:6.10	בְּדֵילִין	365ca957499219e1	בדל	HVqrmpa	p	halten sich fern	M	Übereinstimmung der verglichenen Angaben.
+618	40b:22.8	רַבִּי	b6ab3d79d21a7d64	רבי	HNcmsa	t	Rabbi	M	Übereinstimmung der verglichenen Angaben.
+619	63a:26.16	שֶׁאַתָּה	ba69fb9f663d9271	ש/אתה	HTr/Pp2ms	s	dass du	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+620	9a:7.14	כְּווֹתָךְ	270271b252329477	כוות	AR/Sp2ms	d	wie du	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+621	33b:19.27	וְהָא	b9a5c33e9ad37dd6	ו/הא	AC/T	j	aber doch	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+622	49a:2.5	שֶׁיֹּאמַר	15beb1532f2a147d	ש/אמר	HTr/Vqi3ms	v	dass er sagt	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+623	49a:15.17	מַתְנֵינָא	30dd9740ac8bbce3	תני	AVarmsa+1cs	p	soll ich lehren	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+624	61b:2.34	יַעֲמֹד	51dc0d7e8dc925f4	עמד	HVqi3ms	p	er wird stehen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+625	17a:1.11	בֵּין	03d5251312eedbb1	בין	HC	k	ob	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+626	6a:19.9	עַמֵּי	6690982654c9fbd9	עם	HNcmpc	c	Völker der	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+627	34a:10.40	וְהוֹלֵךְ	0a5c4c68b5b0c1f5	ו/הלך	HC/Vqrmsa	p	und geht fort	E	Der Diener verabschiedet sich und geht fort. לו gehört zur Wendung הולך לו.
+628	29b:6.18	אֶלָּא	bdaff0a0d5745b2b	אלא	AC	k	nur	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+629	4a:9.30	לְטַהֵר	d46b1d1517d5535f	ל/טהר	HR/Vpc	I	für rein zu erklären	M	Übereinstimmung der verglichenen Angaben.
+630	46b:7.15	פָּרְסָאֵי	ec5e6282118a284a	פרסאי	ANcmpd	s	die Perser	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+631	8a:20.8	דַּהֲווֹ	86bd265387cbd708	ד/הוה	ATr/Vqp3mp	p	dass es gab	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+632	50a:11.10	הָא	240778bee7b3e8c4	הא	APdxfs	h	dies	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+633	41a:5.2	בִּצְנוֹן	8f0502864a0aaa2c	ב/צנון	AR/Ncmsa	b	mit Rettich	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+634	48a:10.11	לֹא	5089584369a1f965	לא	HTn	m	nicht	M	Übereinstimmung der verglichenen Angaben.
+635	5a:23.11	תּוֹכְחוֹת	41c547fefc7fba0c	תוכחה	HNcfpc	c	Zurechtweisungen der	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+636	43b:15.18	לְתַלְמִיד	ad34187944665c0a	ל/תלמיד	HR/Ncmsa	b	für einen Gelehrten	P	תלמיד חכם ist die feste Bezeichnung für einen Gelehrten.
+637	56b:4.109	לֵיהּ	ae16f91a738daa46	ל	AR/Sp3ms	i	ihm	M	Übereinstimmung der verglichenen Angaben.
+638	32b:1.18	עַל	6e9b7109d0e0a0cc	על	HR	F	trotz	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+639	7b:18.1	אִינִי	bdb6df050e0a7cd2	איני	ATi	f	ist das so	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+640	7b:18.28	וְלֹא	3f9425b90e0c807c	ו/לא	HC/Tn	m	und nicht	M	Übereinstimmung der verglichenen Angaben.
+641	21b:4.1	וְכֵן	fd262a96e8377f47	ו/כן	HC/D	d	und ebenso	M	Übereinstimmung der verglichenen Angaben.
+642	10b:26.12	יַעֲמוֹד	db53741f6def6844	עמד	HVqj3ms	p	er soll sich hinstellen	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+643	14b:10.21	לָךְ״	dc138af13436e2c1	ל	HR/Sp2ms	i	dir	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+644	13b:18.20	חִיָּיא	a50239958fbd9efc	חייא	ANp	n	Chijja	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+645	39b:4.5	אַבָּא	4e42ef30e9125421	אבא	ANp	N	Abba	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+646	28b:4.6	אוֹמֵר	7a9822afabe755d2	אמר	HVqrmsa	v	sagt er	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+647	10b:29.6	יוֹחָנָן	eb4d7e05851693ce	יוחנן	HNp	S	Jochanan	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+648	47b:21.16	עָלָיו	73b6f47a558e52d9	על	HR/Sp3ms	b	unter seiner Einbeziehung	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+649	34b:8.2	הַכּוֹרֵעַ	15e430dfdfe331c3	ה/כרע	HTd/Vqrmsa	s	wer sich verbeugt	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+650	60b:5.6	בָּרוּךְ	422ec1eeb6ade253	ברך	HVqsmsa	p	gepriesen sei	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+651	64a:12.27	בְּצִיּוֹן״	e9b3c71fe17a6493	ב/ציון	HR/Np	R	in Zion	M	Übereinstimmung der verglichenen Angaben.
+652	60b:6.112	ה׳	0d44d25b70708ff3	יהוה	HNp	t	Ewiger	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+653	63a:19.17	לוֹ	159d530261fd21a2	ל	HR/Sp3ms	i	ihm	M	Übereinstimmung der verglichenen Angaben.
+654	28a:11.16	יְהוֹשֻׁעַ	0ab7f1e2e9d30a5d	יהושע	ANp	S	Jehoschua	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+655	53b:11.7	רָבָא	e155b5d29b55522b	רבא	ANp	s	Rawa	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+656	56b:8.6	הֵן	efff217b3d5d8522	הן	HPp3fp	s	es sind	P	הן nimmt die drei Friedenszeichen שלומות auf.
+657	45b:21.8	וְהָא	8ad76e6ec1cb4525	ו/הא	AC/Pdxfs	h	und dies	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+658	62b:8.7	מִיבְּעֵי	c8f5941b9f306e6a	בעי	AVirmsa	p	es müsste heißen	E	מיבעי ליה formuliert den erwarteten Wortlaut eines Textes.
+659	27a:10.13	הַיּוֹם״	b503115f18567f8f	ה/יום	HTd/Ncmsa	g	des Tages	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+660	34b:27.73	רַבָּן	9713fc0b480c442a	רבן	HNcmsa	t	Rabban	M	Übereinstimmung der verglichenen Angaben.
+661	62b:9.2	הִיא	6f4781b175d261ba	היא	APp3fs	s	sie	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+662	24a:16.1	אֶלָּא	bdaff0a0d5745b2b	אלא	AC	k	vielmehr	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+663	7a:25.62	רָשָׁע	a05a3f35adb9442a	רשע	HAamsa	y	ein Frevler	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+664	40a:4.15	שְׁתִיָּיתְךָ	bddc34c0469b7e53	שתייה	HNcfsc/Sp2ms	g	deinem Trinken	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+665	59a:12.85	לְתַרְוַיְיהוּ	4618dd2063562c3f	ל/תרין	AR/Acmpc/Sp3mp	o	sie beide	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+666	6b:19.3	לָא	d915c8821be2f23b	לא	ATn	m	nicht	M	Übereinstimmung der verglichenen Angaben.
+667	29a:12.17	שֶׁהִכְנִיס	ec9d23d1d89370ad	ש/כנס	HTr/Vhp3ms	p	als er hineinbrachte	M	Übereinstimmung der verglichenen Angaben.
+668	14b:21.33	וְכִי	a6377f9dd351d711	ו/כי	AC/C	l	und wenn	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+669	16b:17.29	כְּמוֹ	861b3fa54f7a3f06	כמו	HR	r	wie	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+670	9a:7.7	וְיָחִיד	bd2726c6af597a88	ו/יחיד	HC/Ncmsa	s	und ein Einzelner	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+671	35b:12.5	חָצֵר	e36dfbb6a7dcb357	חצר	HNcfsa	s	ein Hof	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+672	44a:17.8	אָכְלִי	960170a286f5a3b8	אכל	AVqrmpa	p	sie essen	M	Übereinstimmung der verglichenen Angaben.
+673	18b:3.25	עַל	93b2ea63e3891ef5	על	HR	r	auf	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+674	63a:27.2	לָהֶם	8ced661a7d1da76d	ל	HR/Sp3mp	i	zu ihnen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+675	11b:4.12	כְּתִיב	674df69fcdbef6e0	כתב	AVqsmsa	q	es steht geschrieben	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+676	22b:8.21	בְּקַרְקַע	c60dc890e33e1484	ב/קרקע	HR/Ncfsa	R	im Boden	E	קרקע steht selbständig ohne nachfolgende Genitivergänzung.
+677	27b:17.17	אָמַר	515ac94e77199649	אמר	HVqp3ms	v	er sagte	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+678	24b:8.43	וַהֲדַר	a3d82dbfcc2a96da	ו/הדר	AC/D	D	und danach	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+679	32a:24.39	שֶׁנִּשְׁבַּעְתָּ	da7a4b9c99841ea4	ש/שבע	HTr/Vnp2ms	p	dass du geschworen hast	V	Nifʿal ist in Safran durch N kodiert. Die Schreibweise der Blindlesung ist abweichend.
+680	10b:18.2	לְמַאן	f87bc18ab577b265	ל/מאן	AR/Pr	b	für denjenigen	P	מאן ist das Bezugswort des anschließenden Relativsatzes mit ד־.
+681	4b:15.12	דָּמְיָא	68192b8f6e19a5bb	דמה	AVqrfsa	p	sie gleicht	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+682	26a:19.28	אוֹ	7e8660add5c82b3b	או	HC	k	oder	M	Übereinstimmung der verglichenen Angaben.
+683	7a:14.2	זַעְמוֹ	267931cc5d444e84	זעם	HNcmsc/Sp3ms	s	sein Zorn	M	Übereinstimmung der verglichenen Angaben.
+684	5b:11.2	יוֹחָנָן	eb4af28d36c118fe	יוחנן	ANp	n	Jochanan	M	Übereinstimmung der verglichenen Angaben.
+685	14b:18.3	קַשְׁיָא	fe29d62189c0b8e1	קשיא	AAafsa	y	schwierig	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+686	61a:3.18	בָּרָא	fa2f34ef7b434faf	ברא	HVqp3ms	p	er erschuf	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+687	38a:7.11	אָמְרַתְּ	1d980e2c35099049	אמר	AVqrmsa+2ms	v	du meinst	P	קא vor אמרת stützt die Analyse als Partizip mit Subjektklitikon der zweiten Person.
+688	63a:9.17	מַאי	cfab7fcd1cd63f8b	מאי	APi	f	was	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+689	58a:4.17	וְדָשׁ	1d28ecf74f14fbab	ו/דוש	HC/Vqp3ms	p	und er drosch	M	Übereinstimmung der verglichenen Angaben.
+690	17a:6.15	לִשְׁחִיטָה	14083de7fb800453	ל/שחיטה	HR/Ncfsa	y	zur Schlachtung	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+691	41a:4.46	מְבָרֵךְ	8b05166bb17252ac	ברך	HVprmsa	p	er spricht den Segen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+692	55b:12.4	הַאי	8647b0191c7ac2d0	האי	APdxms	h	dieser	M	Übereinstimmung der verglichenen Angaben.
+693	7a:33.7	אָמַר	34548c6111481d1f	אמר	HVqp3ms	v	sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+694	51a:5.2	רַבָּנַן	603d93ceb78ef115	רבנן	ANcmpa	s	die Weisen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+695	40a:14.38	הָאָדָם	3208ca0388d2a544	ה/אדם	HTd/Ncmsa	B	den Menschen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+696	10a:8.11	מִפְּנֵי	7342a13eb191cba8	מן/פנים	HR/Ncmpc	r	vor	M	Übereinstimmung der verglichenen Angaben.
+697	57b:22.20	בְּרֵיהּ	8a6df1448df8c613	בר	ANcmsc/Sp3ms	N	der Sohn	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+698	12b:20.7	שֶׁיֵּשׁ	8c10c435c0ee156b	ש/יש	HTr/T	p	weil es … gibt	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+699	8a:21.28	כְּתִיב	86e8b3eb31a8c73b	כתב	AVqsmsa	q	es steht geschrieben	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+700	55b:8.8	שַׂקִּי	00173598a8f3f557	שק	HNcmsc/Sp1cs	o	mein Trauergewand	M	Übereinstimmung der verglichenen Angaben.
+701	56a:16.49	בְּעָלְמָא	ea2d04f6b0bcc76c	ב/עלם	AR/Ncmsd	R	in der Welt	E	Im Traumgespräch geht es um die Verbreitung von Furcht beziehungsweise Lehrsätzen in der Welt.
+702	12a:7.2	בַּר	3064811cfba376ed	בר	ANcmsc	N	Sohn	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+703	35a:5.12	אוֹמֵר	7a9822afabe755d2	אמר	HVqrmsa	v	er sagt	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+704	22b:6.22	אַרְבָּעִים	ee081d28ab9bbe22	ארבעים	HAcbpa	z	vierzig	M	Übereinstimmung der verglichenen Angaben.
+705	42b:3.39	כּוֹס	2d20d5d47766565b	כוס	HNcfsa	B	Becher	M	Übereinstimmung der verglichenen Angaben.
+706	4b:13.1	מֵתִיב	4f387654ff67fb51	תוב	AVarmsa	v	er wendet ein	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+707	9a:29.11	נָא״	a7e6452b56fad2d9	נא	HT	q	bitte	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+708	22b:11.64	וְלָא	ec4e223666645e8c	ו/לא	AC/Tn	m	noch	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+709	18a:9.5	חוֹשְׁשִׁין	439da0a61ee7db35	חשש	HVqrmpa	p	man fürchtet	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+710	33b:21.13	וְהַיָּראוּי	0448d1ac542f5419	ו/ה/יראוי	HC/Td/Aamsa	a	und der Ehrfurchtgebietende ?	U	Schon die Blindlesung markiert die Wortdeutung als unsicher. Keine hinreichend gestützte Korrektur.
+711	21a:8.9	הָהוּא	0c70654cdff06070	ההוא	APdxms	h	jenes	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+712	40b:9.28	בִּלְשׁוֹן	fcfab3bea37b54dd	ב/לשון	HR/Ncfsc	b	in der Sprache	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+713	2b:8.52	לָנוּ	832bcb32dbaaec3a	ל	HR/Sp1cp	i	uns	M	Übereinstimmung der verglichenen Angaben.
+714	18a:14.34	שֶׁבְּמִיתָתָן	1ffe9e43ed2e4a1e	ש/ב/מיתה	HTr/R/Ncfsc/Sp3mp	D	die in ihrem Tod	U	Das Suffix auf ן hat männliche Bezugswörter. Form und Referenz werden in den beiden Analysen verschieden gewichtet.
+715	40a:14.62	חִטָּה	83332bddfcd63d73	חטה	HNcfsa	y	Weizen	M	Übereinstimmung der verglichenen Angaben.
+716	33b:18.24	שֶׁעוֹשֶׂה	4f5087ccb5b15b96	ש/עשה	HTr/Vqrmsa	p	weil er macht	M	Übereinstimmung der verglichenen Angaben.
+717	47a:13.2	דְּרַב	961e8b64c3969c9b	ד/רב	ATr/Np	g	des Rav	U	Titel oder Eigenname des ausdrücklich bezeichneten Gelehrten.
+718	54b:19.7	רַב	f16affc7292959c9	רב	ANcmsa	t	Rav	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+719	8a:5.21	ה׳	5abd36e79fc7599b	ה׳	HNp	n	der Herr	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+720	5a:5.33	רָעָב	84b934f54c945063	רעב	HNcmsa	g	des Hungers	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+721	8b:9.12	שֶׁהַצִּבּוּר	e67230baa42c41a2	ש/ה/ציבור	HTr/Td/Ncmsa	s	da die Gemeinde	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+722	59a:9.25	מַעֲרָבִית	a764f0e6889a512f	מערבי	HAafsa	a	westlichen	M	Übereinstimmung der verglichenen Angaben.
+723	33b:18.12	בַּר	9377dab711e3871a	בר	ANcmsc	N	Sohn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+724	19a:17.12	מַשְׁכַּחַתְּ	641224c076ce48d5	שכח	AVarmsa+2ms	p	du findest	M	Übereinstimmung der verglichenen Angaben.
+725	31b:5.12	חֲבֵרוֹ	fad0fe005836ae61	חבר	HNcmsc/Sp3ms	o	seinen Mitmenschen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+726	28b:2.28	מִנְחָה	eccc329ca4914caf	מנחה	HNcfsa	g	des Nachmittags	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+727	63a:10.17	פַּזֵּר	91f744d0f35431f3	פזר	HVpv2ms	p	verbreite sie	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+728	3b:27.7	אֵימַת	211bdad977699937	אימת	AD	f	wann	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+729	33a:12.5	מַאי	cfab7fcd1cd63f8b	מאי	APi	f	was	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+730	63b:5.20	יוֹסֵי	79e264f55e0df321	יוסי	HNp	n	Jose	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+731	61a:19.2	אֶל	6b23098e1461657c	אל	HR	r	zu	M	Übereinstimmung der verglichenen Angaben.
+732	28b:19.24	כְּמַאן	938c728691462ce3	כ/מאן	AR/Pr	b	wie jemand	E	Die Konstruktion כמאן ד־ vergleicht mit einer Person, die das Folgende tut oder sagt.
+733	61a:21.17	כְּמֹשֶׁה	1cd1ea5f1667f333	כ/משה	HR/Np	b	wie Mose	M	Übereinstimmung der verglichenen Angaben.
+734	8a:5.2	רֵישׁ	d1be150ff83f8418	ריש	ANp	N	Resch	U	Titel oder Eigenname des ausdrücklich bezeichneten Gelehrten.
+735	25a:17.30	גְּנִיבָא	6973d33fd7a065ff	גניבא	ANp	S	Geniva	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+736	41a:5.32	אֲבָל	f32fb407d477a370	אבל	HC	k	aber	M	Übereinstimmung der verglichenen Angaben.
+737	48b:1.12	וּלְהוֹצִיא	05e3271c45cbda2e	ו/ל/יצא	HC/R/Vhc	I	und um zu entbinden	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+738	62a:5.18	שֶׁמַּרְאֶה	ee839056fe26ff79	ש/ראה	HTr/Vhrmsa	p	weil er anzeigt	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+739	24b:19.18	נָתַתִּי	f3781668859f6e8b	נתן	HVqp1cs	p	ich gab	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+740	9b:25.16	רַבָּנַן	da52ddd2bd53d58f	רבנן	ANcmpa	s	die Weisen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+741	44b:24.41	שְׁתָה	1178a5ea2f0cca87	שתה	AVqp3ms	p	er trank	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+742	24b:19.21	לֹא	5089584369a1f965	לא	HTn	m	nicht	M	Übereinstimmung der verglichenen Angaben.
+743	31a:24.11	וְקוֹלָהּ	3f6b1a680dc94fbd	ו/קול	HC/Ncmsc/Sp3fs	s	und ihre Stimme	M	Übereinstimmung der verglichenen Angaben.
+744	30a:10.9	כְּמִגְדַּל	8368f0df346fec7f	כ/מגדל	HR/Ncmsc	b	wie der Turm	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+745	13b:14.2	סוֹמְכוֹס	f5aac3fdbc5e7e4b	סומכוס	HNp	S	Sumchos	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+746	35b:22.31	דְּתַנְיָא	247e933fd6ed73ac	ד/תנא	ATr/Vqsfsa	q	denn es wurde gelehrt	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+747	35a:17.10	כְּשֶׁהוּא	39e0bfcc48600c58	כ/ש/הוא	HR/Tr/Pp3ms	l	wenn er	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+748	58a:7.18	דָּוִד	792b2787216d5a33	דוד	HNp	g	Davids	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+749	36b:2.3	בִּמְקוֹם	4b5f1ba5830a2f10	ב/מקום	HR/Ncmsc	r	gegenüber	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+750	32b:31.10	אִילּוּ	c9950102f38ec39a	אילו	HC	l	wenn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+751	45b:16.2	רָבָא	150eddc7f82e84b8	רבא	ANp	S	Rava	M	Übereinstimmung der verglichenen Angaben.
+752	29b:11.21	מִמַּעַל	676f702a099d5cd9	מן/מעל	HR/D	R	droben	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+753	7b:2.24	לְמַעַן	a26beeb0e5bf2c9f	למען	HR	r	um … willen	E	למען steht mit einem folgenden Namen.
+754	16a:9.18	יוֹרְדִים	18af37f8818c5f8c	ירד	HVqrmpa	p	sie steigen hinab	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+755	60b:3.56	וְיִשְׁלוֹט	2c1f2b7b6d9eba79	ו/שלט	HC/Vqj3ms	p	und er möge herrschen	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+756	6a:23.6	דְּרָבָא	7c2722173bc3d434	ד/רבא	ATr/Np	g	des Rava	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+757	15b:26.6	כְּתִיבָה״	7f9eee55f624c38a	כתיבה	HNcfsa	q	Schreiben	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+758	23a:4.10	לַהּ	d84881def168b585	ל	AR/Sp3fs	o	es	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+759	10a:7.1	אֶלָּא	945e28f774bda2c6	אלא	AC	k	vielmehr	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+760	26b:15.42	עַד	18953e8e2e141f9c	עד	HR	q	bis	M	Übereinstimmung der verglichenen Angaben.
+761	11a:15.70	מְגוּדָּל	1eab06fa12ffa331	גדל	HVPsmsa	p	lang gewachsen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+762	24a:7.9	וְקוֹרֵא	0c589d05f26f173c	ו/קרא	HC/Vqrmsa	p	und er liest	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+763	9b:25.17	לְאַחַר	4db106fa73fb94c8	ל/אחר	HR/R	r	nach	M	Übereinstimmung der verglichenen Angaben.
+764	4b:2.25	אָדָם	97ca12fc6d49b876	אדם	HNcmsa	s	ein Mensch	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+765	44a:7.5	שֶׁאֵין	e6bd6f269026949f	ש/אין	HTr/Tn	m	in der es kein … gibt	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+766	22b:17.13	תְּפִלָּה	9ce5fc8e30617d47	תפלה	HNcfsa	y	ein Gebet	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+767	10a:26.3	הַמְנוּנָא	36ae4417008ae26e	המנונא	ANp	n	Hamnuna	M	Übereinstimmung der verglichenen Angaben.
+768	62b:17.29	יֵאָמֵר	d0bc565ae6972f02	אמר	HVni3ms	v	es wird gesagt	V	Nifʿal ist in Safran durch N kodiert. Die Schreibweise der Blindlesung ist abweichend.
+769	10b:10.2	טְעָה	26d730781a30f50a	טעה	AVqp3ms	p	er irrte	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+770	23a:13.5	הַכִּסֵּא	f8395578f062b19e	ה/כסא	HTd/Ncmsa	g	des Sitzes	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+771	35b:15.14	לָא	d915c8821be2f23b	לא	ATn	m	nicht	M	Übereinstimmung der verglichenen Angaben.
+772	45b:9.6	לַן	bf89194ce68c928a	ל	AR/Sp1cp	i	uns	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+773	58a:11.9	לֵיהּ	ae16f91a738daa46	ל	AR/Sp3ms	i	zu ihm	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+774	6a:7.16	הָרִנָּה	59ff27f41ece2a82	ה/רנה	HTd/Ncfsa	B	den Flehruf	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+775	9b:16.15	נִזּוֹק	902c4ccf9a080a9d	נזק	HVnsmsa	p	erleidet Schaden	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+776	38b:10.41	מַהְדַּר	2e8562a6d7de0090	הדר	AVarmsa	p	er wiederholt	E	Das Objekt ist der Lernstoff, der alle dreißig Tage wiederholt wird.
+777	55b:6.21	בַּל	e7a57227f8bc7059	בל	HTn	m	nicht	M	Übereinstimmung der verglichenen Angaben.
+778	55b:10.2	שְׁלוֹמוֹת	8553f686d67dd3c5	שלום	HNcmpa	o	Friedensverse	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+779	33a:25.10	אַנְשֵׁי	9ebf67853196a935	איש	HNcmpc	s	die Männer	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+780	58b:6.9	לְאַחַר	4db106fa73fb94c8	ל/אחר	HR/R	r	nach	M	Übereinstimmung der verglichenen Angaben.
+781	17a:16.5	מִבֵּי	cf9ff197888ca5c5	מן/בית	AR/Ncmsc	R	aus dem Lehrhaus	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+782	62a:18.56	בַּיּוֹם	7115e0c4c458349d	ב/יום	HRd/Ncmsa	D	am Tag	M	Übereinstimmung der verglichenen Angaben.
+783	38b:6.2	רַב	f16affc7292959c9	רב	ANcmsa	t	Rav	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+784	5b:22.5	בֵּין	27c4e6e4a7c4000d	בין	HR	r	zwischen	M	Übereinstimmung der verglichenen Angaben.
+785	55b:11.94	שֶׁהָפַכְתָּ	da3be501c0d709d9	ש/הפך	HTr/Vqp2ms	p	wie du verwandelt hast	M	Übereinstimmung der verglichenen Angaben.
+786	14b:3.29	כֹּל	9cbf49497c6e51e6	כל	ANcmsc	z	das ganze	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+787	3a:5.8	מִשְׁמָרוֹת	f16287dba58a10c8	משמרה	HNcfpa	y	Nachtwachen	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+788	56a:9.15	אֲמַר	e8a0d05bd948a14c	אמר	AVqp3ms	v	er sagte	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+789	45a:6.21	שֵׁם	14db3dc7ea4dd69a	שם	HNcmsc	o	den Namen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+790	59a:4.13	בְּאוֹרְחָא	f5a5591f106ca24d	ב/אורח	AR/Ncmsd	R	unterwegs	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+791	47a:3.21	מְכַבְּדִין	8ed7af54d74969ba	כבד	HVprmpa	p	man erweist Ehre	M	Übereinstimmung der verglichenen Angaben.
+792	19a:2.14	דְּלָא	d28dd12fb07b639f	ד/לא	ATr/Tn	m	dass sie nicht	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+793	59a:14.26	לִשְׁמַיָּא	e220bdae5f631c9a	ל/שמיא	AR/Ncmpd	o	den Himmel	E	Der Wind legt den Himmel frei. ל־ kennzeichnet das bestimmte Objekt.
+794	52a:5.9	בֵּית	9a34a8dc0277c955	בית	HNcmsc	c	die Schule	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+795	60a:12.24	שְׁנֵים	3195fb07e48296dd	שנים	HAcmda	z	zwei	M	Übereinstimmung der verglichenen Angaben.
+796	63b:19.20	נְפָשׁוֹת	68913ca83bd4cecb	נפש	HNcfpa	g	über Leben und Tod	P	דיני נפשות bezeichnet Verfahren, bei denen es um Leben und Tod geht.
+797	59b:17.14	שֶׁאֵין	e6bd6f269026949f	ש/אין	HTr/Tn	m	wenn er keine hat	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+798	21b:5.11	תּוֹךְ״	39479db09b82be4f	תוך	HNcmsa	q	Mitte	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+799	62b:1.8	שְׁכַב	1575865b3b1b46aa	שכב	HVqv2ms	p	leg dich hin	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+800	58a:4.50	מָצָא	4abb52b4005253c0	מצא	HVqp3ms	p	er fand	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+801	31b:15.22	בָּרָאתָ	7fdb6df743b81866	ברא	HVqp2ms	p	du hast geschaffen	M	Übereinstimmung der verglichenen Angaben.
+802	50b:7.11	שֶׁל	64db07d3d6e4e96a	של	HR	r	des	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+803	7a:32.16	מֵהַבִּיט״	210c90c03c6de755	מן/נבט	HR/Vhc	I	vor dem Hinsehen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+804	33a:9.3	כְּתֵפוֹ	8de462d201aaa619	כתף	HNcfsc/Sp3ms	B	seine Schulter	M	Übereinstimmung der verglichenen Angaben.
+805	55b:11.126	שֶׁתָּשִׂים	ee15ab60a36f8d8a	ש/שים	HTr/Vqi2ms	p	dass du legst	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+806	36b:8.7	דִּתְנַן	3f5b1f50d4a0761c	ד/תנא	ATr/Vqp1cp	q	denn wir haben gelernt	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+807	42a:5.31	אָמַר	e8a0d05bd948a14c	אמר	AVqp3ms	v	er sagte	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+808	64a:14.19	אַחַי	0a9c2afd91219667	אח	HNcmpc/Sp1cs	B	meiner Brüder	M	Übereinstimmung der verglichenen Angaben.
+809	57b:20.7	רַבָּנַן	603d93ceb78ef115	רבנן	ANcmpa	s	die Weisen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+810	8b:13.4	עֲקִיבָא	67e06fa0f79b2e5c	עקיבא	HNp	n	Akiva	M	Übereinstimmung der verglichenen Angaben.
+811	58a:5.36	מַהוּ	425b1f8d0f257577	מה/הוא	HPi/Pp3ms	f	was er	E	מהו mit folgendem Partizip fragt nach dem Wortlaut der Aussage.
+812	32a:23.28	שֶׁל	64db07d3d6e4e96a	של	HR	r	der	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+813	35b:21.16	אֵלִיָּהוּ	54ff6a5389d683af	אליהו	HNp	n	Elija	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+814	56b:4.53	חֲזַאי	fef6137ee73dfe2d	חזה	AVqp1cs	p	ich sah	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+815	9b:25.4	לְרָצוֹן	5a0cba514fe3fa1a	ל/רצון	HR/Ncmsa	y	zum Wohlgefallen	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+816	10a:2.9	מְצַעֲרוּ	ee56325ad39cc3a3	צער	AVprmpa	p	sie quälten	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+817	53a:31.18	רַבִּי	b6ab3d79d21a7d64	רבי	HNcmsa	t	Rabbi	M	Übereinstimmung der verglichenen Angaben.
+818	51b:5.15	לְרַב	30070f130f916d6b	ל/רב	AR/Ncmsa	i	dem Rav	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+819	44a:17.25	וְעַל	93a43de541101197	ו/על	HC/R	r	und für	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+820	53a:21.9	וְלָא	ec4e223666645e8c	ו/לא	AC/Tn	m	und nicht	M	Übereinstimmung der verglichenen Angaben.
+821	8a:13.33	כְּפִיטּוּרֵי	c35dfe1836238d96	כ/פיטור	AR/Ncmpa	b	wie Taue ?	U	Schon die Blindlesung markiert die Wortdeutung als unsicher. Keine hinreichend gestützte Korrektur.
+822	9a:7.20	חֲצוֹת״	0650c7cd6340d400	חצות	HNcfsa	D	Mitternacht	E	חצות steht selbständig für die Mitte der Nacht.
+823	31b:18.15	צָחוֹר	d743bc444a134928	צחור	HAamsa	a	blass	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+824	55b:2.13	מְנָלַן	5767e9738c25d01a	מנא/ל	AD/R/Sp1cp	f	woher wissen wir das	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+825	49b:9.22	שְׁתִיָּה	8f34b9318e872131	שתיה	HNcfsa	y	das Trinken	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+826	62b:19.27	ה׳	d4d19918648de010	ה׳	HNp	n	dem Herrn	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+827	60a:20.57	וְתִסְמְכֵנִי	a6c874b8fd783074	ו/סמך	HC/Vqi2ms/Sp1cs	p	und du mögest mich stützen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+828	32a:10.9	כְּחוּשָׁה	3bc97dddd8f34e89	כחוש	HAafsa	a	mager	U	Neben der Partizipialanalyse kommt eine lexikalisierte oder anders gewichtete Form in Betracht.
+829	27a:16.24	אַמֵּי	94e6ea97c7c5f7c1	אמי	ANp	n	Ammi	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+830	35b:2.31	וְאֵין	720df740446d7128	ו/אין	HC/Tn	m	und es bezeichnet nichts	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+831	62b:19.3	אָמַר	67f691eeb874fc49	אמר	HVqp3ms	v	er sagte	M	Übereinstimmung der verglichenen Angaben.
+832	18b:12.5	מַפְקֵיד	214231d929f37a28	פקד	AVarmsa	p	er hinterlegte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+833	9b:20.2	רַבִּי	b6ab3d79d21a7d64	רבי	HNcmsa	t	Rabbi	M	Übereinstimmung der verglichenen Angaben.
+834	64a:7.24	עִם	f68a1f57b25d653f	עם	HR	r	mit	M	Übereinstimmung der verglichenen Angaben.
+835	4a:14.3	קָרֵי	3c030b89e8e6dcfb	קרא	AVqrmsa	p	er nennt	E	קָרֵי mit nachfolgender Bezeichnung bedeutet hier „nennen“.
+836	58b:8.38	הָרֹאשׁ	aa952377f613a216	ה/ראש	HTd/Ncmsa	g	des Kopfes	E	Bei פתויי הראש geht es um die Beschaffenheit des Kopfes.
+837	22b:3.28	סָבַר	21c9a662c7b2fb39	סבר	AVqp3ms	v	vertritt die Ansicht	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+838	7a:19.37	שְׁמַע	a194906f82b316ef	שמע	AVqv2ms	F	schließe daraus	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+839	19a:17.21	וְרַבִּי	e3b399a771c10720	ו/רבי	AC/Ncmsa	t	und Rabbi	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+840	32a:3.3	וַאֲשֶׁר	de391d4c20365518	ו/אשר	HC/Tr	l	und denen ich	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+841	8a:19.41	הֵיכָא	e4c50fbbe04f4a3e	היכא	AD	R	dort, wo	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+842	17b:2.4	לֵב	7ca042187a95c677	לב	HNcmsa	g	des Herzens	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+843	57b:21.52	רָאָה	3f60cb5a54becc4c	ראה	HVqp3ms	p	sah er	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+844	23a:4.2	כַּמָּה	b6dcb23f358f2495	כמה	HPi	f	wie weit	M	Übereinstimmung der verglichenen Angaben.
+845	20b:21.12	כְּדֵי	3635b084f3cb456c	כדי	HC	l	damit	M	Übereinstimmung der verglichenen Angaben.
+846	55b:2.23	שָׁנָה	2eb1d8040b07adbb	שנה	HNcfsa	z	Jahre	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+847	43b:14.5	מִשּׁוּם	82b1c194a1a7abb1	משום	AR	r	wegen	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+848	24a:7.20	בֵיתוֹ	0722da2625364b18	בית	HNcmsc/Sp3ms	g	seines Hauses	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+849	6b:31.7	אֶת	019ebc0723c280c3	את	HTo	O	Objektzeichen	M	Übereinstimmung der verglichenen Angaben.
+850	53b:9.4	מַמָּשׁ	d911cbbabf2fb12f	ממש	AD	d	im wörtlichen Sinn	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+851	7b:27.35	בְּעִידָּנָא	8ecd9ec8dd47b0f9	ב/עידן	AR/Ncmsd	D	zur Zeit	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+852	32a:16.21	לְאוֹמְרוֹ	f76b99c09e1abff8	ל/אמר	HR/Vqc/Sp3ms	I	es zu sagen	M	Übereinstimmung der verglichenen Angaben.
+853	41b:8.31	פַּת	e2575ca2239442f7	פת	ANcfsa	s	das Brot	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+854	53a:9.4	אָמְרַתְּ	1d980e2c35099049	אמר	AVqp2ms	v	du hast gesagt	U	Das Tempus ist bei der Einleitung einer regelmäßig wiederholten Äußerung nicht eindeutig.
+855	63a:22.22	צַר	68282b174a014afd	צר	HAamsa	y	gering ist	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+856	6a:4.1	אָמַר	edd171027d10925e	אמר	HVqp3ms	v	sagte	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+857	57b:21.10	בְּרָכוֹת	d717ca79a5430930	ברכה	HNcfpa	o	Segenssprüche	M	Übereinstimmung der verglichenen Angaben.
+858	11a:15.40	זְמַן	0fb32a74882bba05	זמן	HNcmsc	s	der Zeitpunkt	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+859	34a:13.19	רְפָא	ef74722268df82d1	רפא	HVqv2ms	p	heile	M	Übereinstimmung der verglichenen Angaben.
+860	58b:4.12	גְּזֵירָה	7de86d44ab37fecb	גזרה	HNcfsa	s	ein Dekret	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+861	4b:24.4	אֶחָד״	5249c0405a1d47ed	אחד	HAcmsa	q	„einer“	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+862	46b:9.13	קַמֵּיהּ	5e2a58269ca19a0a	קמי	AR/Sp3ms	R	vor ihn	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+863	13a:3.12	וְנִיצַּל	2f5f42732ccf8c10	ו/נצל	HC/VNp3ms	p	und er entkam	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+864	33b:18.33	גְּזֵרוֹת	a8bbe4c2ce2d9bd9	גזרה	HNcfpa	y	Verordnungen	M	Übereinstimmung der verglichenen Angaben.
+865	57a:9.12	מִתְבָּרְכוֹת	1c1a780c38f9e396	ברך	HVtrfpa	p	werden gesegnet	M	Übereinstimmung der verglichenen Angaben.
+866	54a:14.35	לוֹט	e8aa09a55cc45eff	לוט	HNp	n	Lot	M	Übereinstimmung der verglichenen Angaben.
+867	54a:14.27	מֹשֶׁה	8f86f6dee091cc6c	משה	HNp	s	Mose	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+868	58a:17.23	יְרוּשָׁלַיִם	3fe291a47d5ced6e	ירושלים	HNp	y	Jerusalem	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+869	62a:21.21	וּמְמַשְׁמֵשׁ	3c3e5d2523036808	ו/משמש	HC/Vprmsa	P	und sich abtastet	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+870	13b:18.12	שֶׁל	b663b19c2b3f17cc	של	HR	r	von	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+871	31a:15.41	לְיִשּׁוּב	44dc4fae7795c44a	ל/ישוב	HR/Ncmsa	b	zur Besiedlung	M	Übereinstimmung der verglichenen Angaben.
+872	50a:12.39	ה׳	d90ed6b4fcecceaf	יהוה	HNp	A	den Herrn	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+873	62a:15.17	עֲיַילְתְּ	f7a37c3da1e29a05	עלל	AVqp2ms	p	bist du hineingegangen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+874	31a:9.8	רַב	f16affc7292959c9	רב	HNcmsa	t	Rav	M	Übereinstimmung der verglichenen Angaben.
+875	17a:3.46	עַל	0ea16f7e54ca050f	על	HR	r	durch	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+876	30b:9.9	אֶל	6b23098e1461657c	אל	HR	r	zum	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+877	24a:8.4	לָא	22a312d0539e4666	לא	ATn	m	nicht	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+878	55b:11.27	דַּחֲזָא	4985c6b19764bc82	ד/חזא	ATr/Vqp3ms	p	der sah	E	Der Relativsatz beschreibt denjenigen, der den Traum gesehen hat.
+879	46b:15.8	בִּגְשָׁרִים	c7a57f22d8cd8aa2	ב/גשר	HR/Ncmpa	R	auf Brücken	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+880	46b:12.62	מִן	020101e6541bda5c	מן	HR	r	von	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+881	6b:4.13	בְּטַח	a283cc6a4ac828f0	בטח	AVqp3ms	p	er vertraute	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+882	10b:30.33	תִּקְרֵי	bd9d97cf979497c1	קרא	HVqj2ms	v	lies	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+883	3a:9.20	אַחֲרוֹנָה	7cdd92cb64a544d7	אחרון	HAafsa	s	die letzte Wache	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+884	43a:1.3	לַאֲחוֹרֵיהּ	e5047f35d415fbc6	ל/אחור	AR/Ncmpc/Sp3ms	R	auf seinen Rücken	P	Das zerrissene Kleid wird auf den Rücken gedreht.
+885	53a:2.11	עֲבֵירָה	6f166bd80299a90f	עבירה	HNcfsa	g	einer Übertretung	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+886	21b:11.1	אָמַר	515ac94e77199649	אמר	HVqp3ms	v	sagte	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+887	30a:18.4	הַיְינוּ	9ec001098d70ea47	היינו	AT	p	das entspricht	U	Partikelfunktion und ursprüngliche nominale bzw. pronominale Analyse sind unterschiedlich gewichtet.
+888	43a:1.32	כְּהֵסַבּוּ	b1b61cea2c111f36	כ/סבב	HR/Vhp3cp	b	als hätten sie sich zu Tisch gelegt	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+889	12b:1.6	כְּחִיזְרָא	854135390e3bb67e	כ/חיזרא	AR/Ncmsd	d	wie ein Stock	U	Die Vergleichsform ist mehrdeutig. Der bisherige Hinweis auf Sokoloff bleibt stehen.
+890	58a:1.7	בָּבֶל	ce9897af0de746b3	בבל	HNp	s	Babylon	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+891	31b:26.12	ה׳״	d4d19918648de010	יהוה	HNp	B	den Herrn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+892	45b:9.13	רַבִּי	b6ab3d79d21a7d64	רבי	HNcmsa	t	Rabbi	M	Übereinstimmung der verglichenen Angaben.
+893	23a:6.47	אַל	1435f821c2e3508e	אל	HTn	m	nicht	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+894	28b:23.11	גַּמְלִיאֵל	109ba4c80c918273	גמליאל	HNp	n	Gamliel	M	Übereinstimmung der verglichenen Angaben.
+895	52b:28.4	כּוּלֵּי	c1ebfc0dbaca5114	כל	ANcmsc	z	die ganze	P	כולי עלמא bezeichnet die Gesamtheit der Beteiligten.
+896	17a:12.30	צַדִּיקִים	3bcbbae654166a41	צדיק	HAampa	s	Gerechte	M	Übereinstimmung der verglichenen Angaben.
+897	60b:5.58	כִּי	fa20f89fc4f9a475	כי	AC	l	wenn	M	Übereinstimmung der verglichenen Angaben.
+898	11b:22.25	בְּפֵירוּשׁ	ab9e4e4745956acd	ב/פירוש	AR/Ncmsa	d	ausdrücklich	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+899	44b:14.24	חַי	7ad7cc8cf2aa8378	חי	HAamsa	a	roh	M	Übereinstimmung der verglichenen Angaben.
+900	25b:23.13	עַד	15f216c8a46ebc1e	עד	AR	r	bis	M	Übereinstimmung der verglichenen Angaben.
+901	11a:18.25	מִינַּהּ	dfada166bad331fb	מן	AR/Sp3fs	F	daraus	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+902	36a:15.4	לְרַב	30070f130f916d6b	ל/רב	AR/Ncmsa	i	zu Rav	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+903	52b:21.15	לְהִשְׁתַּמֵּשׁ	49600ac49044b39a	ל/שמש	HR/Vtc	I	sich bedienen zu lassen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+904	5a:2.5	חָמָא	22b949f9661261ac	חמא	ANp	N	Chama	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+905	29b:2.16	רֹאשׁ	0f22727094fb94aa	ראש	HNcmsc	c	Anfang des	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+906	48b:8.24	כִּי	fe3c58c4c7e561df	כי	HC	l	denn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+907	41b:8.29	נָמֵי	77413b34f6ef6305	נמי	AD	d	auch	M	Übereinstimmung der verglichenen Angaben.
+908	20b:13.15	וּמַפֵּיק	188fc73529c76344	ו/נפק	AC/Varmsa	p	und entbindet von der Pflicht	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+909	38b:14.6	וְלֵיכָּא	39cc1818debb2c82	ו/ליכא	AC/Tn	p	und er fehlt	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+910	47b:7.35	תַּחְלִיפָא	c9b167579e0a6c85	תחליפא	ANp	N	Tachlifa	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+911	38a:9.18	לַהּ	d84881def168b585	ל	AR/Sp3fs	o	sie	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+912	49a:4.17	אָמַר	67f691eeb874fc49	אמר	HVqp3ms	v	erwähnt hat	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+913	58a:16.4	לִי	7445841d9c8b98b4	ל	AR/Sp1cs	i	mir	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+914	61b:1.31	יְשֵׁנִים	0c6978030bf4f601	ישן	HAampa	y	schlafen	U	Neben der Partizipialanalyse kommt eine lexikalisierte oder anders gewichtete Form in Betracht.
+915	62b:11.6	מִנְחָה״	72bd171744295697	מנחה	HNcfsa	o	eine Opfergabe	E	Das Verb ירח „er möge riechen“ in 1 Sam 26,19 bezieht sich auf eine Opfergabe.
+916	5b:15.13	וַדַּאי	661e11bca41b7d65	ודאי	AD	d	gewiss	M	Übereinstimmung der verglichenen Angaben.
+917	59b:1.28	נִיסָן	f27010a84d4d8b33	ניסן	ANp	g	des Nisan	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+918	62a:22.17	לָא	d915c8821be2f23b	לא	ATn	m	nicht	M	Übereinstimmung der verglichenen Angaben.
+919	36a:21.26	מִדְּרַבָּנַן	fa6bca5b5d8e2b3d	מן/ד/רב	AR/Tr/Ncmpa	y	nach rabbinischer Vorschrift	V	Abweichender Lemmaansatz oder andere Schreibweise. Der bisherige Ansatz bleibt vertretbar.
+920	4b:11.1	וְאִיבָּעֵית	2cf876d4400863b3	ו/אי/בעי	AC/C/Vqp2ms	F	und wenn du willst	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+921	30a:4.36	לְמֶהְדַּר	484810c6647d0edc	ל/הדר	AR/Vqc	I	nochmals	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+922	35b:6.3	וְאָסַפְתָּ	1c709a9dc7cc4803	ו/אסף	HC/Vqq2ms	p	und du wirst einsammeln	M	Übereinstimmung der verglichenen Angaben.
+923	53a:32.2	כּוּלְּהוּ	32eb00b87d295fe1	כל	ANcmsc/Sp3mp	s	sie alle	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+924	24b:12.4	לִבּוֹ	513cd4035208aca0	לב	HNcmsc/Sp3ms	s	sein Herz	M	Übereinstimmung der verglichenen Angaben.
+925	32a:2.13	שׂוֹנְאֵי	19f02953c0caa41e	שנא	HVqrmpc	c	die Feinde	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+926	48b:2.64	שֶׁנִּיתְּנוּ	5b278435ea75ca69	ש/נתן	HTr/VNp3cp	p	weil sie freigegeben wurden	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+927	33a:35.55	עוֹבֵר	273efa2f6280fa3e	עבר	HVqrmsa	p	verstößt	M	Übereinstimmung der verglichenen Angaben.
+928	57a:4.24	קְהִלַּת	f202d3dbbe645a1b	קהלה	HNcfsc	c	der Gemeinde	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+929	25b:14.2	רַב	f16affc7292959c9	רב	HNcmsa	t	Rav	M	Übereinstimmung der verglichenen Angaben.
+930	28b:17.37	שְׁמוֹנֶה	8a03f825b60dc0f3	שמונה	HAcfsa	z	acht	M	Übereinstimmung der verglichenen Angaben.
+931	5b:10.8	רַבִּי	b6ab3d79d21a7d64	רבי	ANcmsa	t	Rabbi	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+932	63a:26.7	וְאַתֶּם	db41db136787540b	ו/אתם	HC/Pp2mp	s	und ihr	M	Übereinstimmung der verglichenen Angaben.
+933	46a:9.33	דְּאָמַר	096023885adb692a	ד/אמר	ATr/Vqp3ms	v	der sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+934	12a:10.12	דְּשִׁכְרָא	17512791d2e1267d	ד/שכרא	ATr/Ncmsd	y	dass es Bier sei	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+935	28b:21.6	בְּיַבְנֶה	1c319c65613506b8	ב/יבנה	HR/Np	R	in Jawne	M	Übereinstimmung der verglichenen Angaben.
+936	23b:18.28	בֵּיהּ	379a65ba3071d3e4	ב	AR/Sp3ms	R	darin	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+937	55b:11.80	עַל	9734744240c3e768	על	HR	r	durch	M	Übereinstimmung der verglichenen Angaben.
+938	25a:6.28	צוֹאַת	7e74e01b83c52d62	צואה	HNcfsc	c	Kot von	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+939	53b:31.3	שֶׁמֶן	df2c094051bb3e01	שמן	HNcmsa	s	Öl	M	Übereinstimmung der verglichenen Angaben.
+940	23a:14.32	וְנָפַל	39541118644ed481	ו/נפל	HC/Vqp3ms	p	und er stürzte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+941	53b:31.9	זִילַאי	06be37a03c327bd1	זילאי	HNp	n	Silai	M	Übereinstimmung der verglichenen Angaben.
+942	16b:1.11	הָאַלְמָנָה	2142e7a2884a1481	ה/אלמנה	HTd/Ncfsa	o	die Witwe	M	Übereinstimmung der verglichenen Angaben.
+943	16a:1.18	הָאָדָם	b7f6d8d0427f0f9a	ה/אדם	HTd/Ncmsa	o	den Menschen	M	Übereinstimmung der verglichenen Angaben.
+944	57a:17.60	טַבְלָא	5edc9c16f030080d	טבלא	ANcfsa	o	eine Trommel ?	E	Sokoloff S. 494 nennt zu Berakhot 57a ein maskulines Instrument. Die genaue Bauart bleibt offen.
+945	16a:5.2	לֵיהּ	65be32006c82d3a1	ל	AR/Sp3ms	i	ihm	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+946	27b:21.5	לְרַבִּי	658864c7c80b99f8	ל/רבי	AR/Ncmsa	o	Rabbi	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+947	9b:14.11	כְּדֵי	41e8ae1bb43d886b	כדי	HC	l	damit	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+948	4a:4.9	נָמֵי	77413b34f6ef6305	נמי	AD	d	auch	M	Übereinstimmung der verglichenen Angaben.
+949	35b:18.32	סָעֵיד	3ceb0df1ab978d9f	סעד	AVqrmsa	p	sättigt	M	Übereinstimmung der verglichenen Angaben.
+950	44a:6.1	כִּי	fdbadbfdff38086f	כי	AC	l	als	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+951	22a:2.43	כָּךְ	43065668eaa5db2e	כך	HD	F	so	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+952	36a:14.4	בּוֹרֵא	24689ea6f61afa50	ברא	HVqrmsc	q	Schöpfer der	U	Bei der festen Segensformel stehen verbaler Gebrauch mit Objekt und eine Lesung als Konstruktkette nebeneinander.
+953	30b:16.1	מִמַּאי	75e2041e7dbcb7f2	מן/מאי	AR/Pi	f	woraus folgt das	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+954	53b:11.13	אַבָּיֵי	6ce4dc5ca5cdd30d	אביי	ANp	s	Abaje	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+955	18a:7.17	לִקְרִיאַת	1aa81294ea244dfc	ל/קריאה	HR/Ncfsc	b	für das Rezitieren des	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+956	51a:2.11	שֶׁיַּחֲזוֹר	e21cdc5e8df269db	ש/חזר	HTr/Vqi3ms	H	dass er nochmals	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+957	51a:13.44	לוֹ	159d530261fd21a2	ל	HR/Sp3ms	b	auf ihn	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+958	10a:28.2	לֵיהּ	e52b75a1a0edd1a5	ל	AR/Sp3ms	i	ihm	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+959	49a:15.36	כְּחִוְיָא	c39b856086f7a952	כ/חויא	AR/Ncmsd	d	wie eine Schlange	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+960	51a:9.7	לָא	22a312d0539e4666	לא	ATn	m	nicht	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+961	38b:6.7	שְׁמוּאֵל	5ba44b3df489e13c	שמואל	ANp	n	Samuel	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+962	14b:16.24	הַתְּפִילִּין	9a17542fcee279af	ה/תפילין	HTd/Ncfpa	B	den Gebetsriemen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+963	43b:8.1	וְאָמַר	2433e6c5feec579f	ו/אמר	HC/Vqp3ms	v	und es sagte	M	Übereinstimmung der verglichenen Angaben.
+964	43a:4.52	בָּא	459e9d95df553436	בוא	HVqp3ms	p	kam	M	Übereinstimmung der verglichenen Angaben.
+965	9b:24.13	אֶלָּא	bdaff0a0d5745b2b	אלא	AC	k	vielmehr	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+966	56b:13.43	קוֹדֶם	089532edab55bf81	קודם	HD	l	bevor	M	Übereinstimmung der verglichenen Angaben.
+967	39b:10.34	הָכִי	de12a1b4ee186e54	הכי	AD	d	so	M	Übereinstimmung der verglichenen Angaben.
+968	52b:24.5	אִיקְּלַע	df0b705a965955ee	קלע	AVip3ms	p	kam zufällig	M	Übereinstimmung der verglichenen Angaben.
+969	44a:3.29	עַשְׂרָה	9b8d8bfc9db88520	עשרה	AAcmsa	z	zehn	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+970	11a:15.75	הַמַּשְׁחִיתִים	ebfa078818a0cbe7	ה/שחת	HTd/Vhrmpa	B	die den Bart abrasieren	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+971	47b:11.9	כְּזַיִת״	a270f66c6ee9fd38	כ/זית	HR/Ncmsa	q	von der Größe einer Olive	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+972	57a:4.6	לְבִינָה	a9cf173bce9fce1d	ל/בינה	HR/Ncfsa	b	auf Einsicht	M	Übereinstimmung der verglichenen Angaben.
+973	32b:4.15	דָּמִים	464091acca70e503	דם	HNcmpa	o	Blut	M	Übereinstimmung der verglichenen Angaben.
+974	31b:22.34	לִי	a4a883d055c3be76	ל	AR/Sp1cs	o	mich	P	שבקי לי ist die Aufforderung, den Sprecher gewähren zu lassen.
+975	33a:29.6	וְלֹא	3f9425b90e0c807c	ו/לא	HC/Tn	m	und nicht	M	Übereinstimmung der verglichenen Angaben.
+976	24b:15.19	לוֹ	159d530261fd21a2	ל	HR/Sp3ms	i	ihm	M	Übereinstimmung der verglichenen Angaben.
+977	3b:14.9	אַמֵּי	94e6ea97c7c5f7c1	אמי	HNp	n	Ammi	M	Übereinstimmung der verglichenen Angaben.
+978	8a:18.1	וְהַיְינוּ	11ec190f40438d4e	ו/היינו	AC/T	h	und das ist es	V	Abweichende grammatische Einordnung. Kein eindeutiger Fehler im Satz nachweisbar.
+979	62b:19.23	וּבְבֹא	ef3d90a54d45f2d1	ו/ב/בוא	HC/R/Vqc	I	und beim Kommen des	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+980	31a:9.17	אָסוּר	21cb387b0365296f	אסור	HAamsa	y	ist verboten	U	Neben der Partizipialanalyse kommt eine lexikalisierte oder anders gewichtete Form in Betracht.
+981	42b:9.18	אֶת	019ebc0723c280c3	את	HTo	O	Objektzeichen	M	Übereinstimmung der verglichenen Angaben.
+982	21b:9.2	תֵּימָא	de498dd04c26a1dd	אמר	AVqi2ms	v	du einwenden solltest	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+983	61a:23.34	דְבָרֶיהָ	a8bf72445b5eeb68	דבר	HNcmpc/Sp3fs	B	ihren Worten	M	Übereinstimmung der verglichenen Angaben.
+984	20a:8.27	עַיִן	23723fe9ea19015f	עין	HNcfsc	s	das Auge	U	Im Ausdruck עין הרע ist der Status des ersten Gliedes aus der Form allein nicht sicher zu bestimmen.
+985	41a:6.34	וּמְבָרֵךְ	12d11076fe04f8e3	ו/ברך	HC/Vprmsa	p	und spricht den Segen	M	Übereinstimmung der verglichenen Angaben.
+986	31b:12.17	אִם	0a4f319a503c7636	אם	HC	l	wenn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+987	28b:21.10	תִּקְּנוּהָ	bbd8b89cdad7fa93	תקן	HVpp3cp/Sp3fs	p	sie führten ihn ein	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+988	55a:9.2	רַב	f16affc7292959c9	רב	HNcmsa	t	Rav	M	Übereinstimmung der verglichenen Angaben.
+989	35a:2.11	שֶׁטְּעוּנִים	a3056ce84f30a8cc	ש/טען	HTr/Vqsmpa	p	dass sie benötigen	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+990	37b:2.32	אָמַר	edd171027d10925e	אמר	AVqp3ms	v	sagte	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+991	31b:20.6	רַבִּי	b6ab3d79d21a7d64	רבי	HNcmsa	t	Rabbi	M	Übereinstimmung der verglichenen Angaben.
+992	49a:7.23	חוֹתְמִין	71eec3436cbe558a	חתם	HVqrmpa	p	man schließt ab	M	Übereinstimmung der verglichenen Angaben.
+993	40b:15.5	מֵאַרְעָא	a82d90c96299d740	מן/ארעא	AR/Ncfsd	b	aus der Erde	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+994	31a:4.33	עָלָיו	73b6f47a558e52d9	על	HR/Sp3ms	b	über ihn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+995	44b:16.6	יִצְחָק	80d81059443b72d9	יצחק	ANp	n	Jizchak	V	Abweichende Sprachzuordnung im gemischten Text. Für eine Änderung reicht die Evidenz nicht aus.
+996	3a:3.6	וְאִיבָּעֵית	eb0ff1266eecdfe0	ו/אי/בעי	AC/C/Vqp2ms	F	und wenn du willst	V	Abweichende Funktionsbezeichnung oder andere Betrachtungsebene. Die Wortkarte bleibt vertretbar.
+997	20a:5.6	מָסְרִי	266015ab64c23028	מסר	AVqrmpa	p	gaben hin	M	Übereinstimmung der verglichenen Angaben.
+998	4b:13.3	בְּרֵיהּ	bd2c3ab85c6d7cd2	בר	ANcmsc/Sp3ms	A	der Sohn	V	Abweichende deutsche Formulierung ohne klaren Bedeutungsfehler.
+999	54b:1.4	וּטְשׁוֹ	b225b917ec35f484	ו/טשי	AC/Vqp3mp	p	und sie versteckten sich	M	Übereinstimmung der verglichenen Angaben.
+1000	24a:9.13	וּבְנֵי	f7f355c8ef240eff	ו/בן	HC/Ncmpc	s	und die Angehörigen	P	בני ביתו umfasst die Angehörigen seines Haushalts.

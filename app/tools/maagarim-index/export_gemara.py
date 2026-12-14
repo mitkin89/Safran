@@ -11,6 +11,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 from build_gemara import APP, CHECKED, LABELS
 from gemara_review import LABELS as PAIRS
+from gemara_shabbat import STATUS as SHABBAT
 
 DETAIL = ['Blatt','Segment','Wort Nr.','Wort','Prüfstand','Lesart Nr.','Grundform mit Bestandteilen',
           'Sprache','Code','Grammatik','Subjektklitikon','Bedeutung','Funktion','Hinweis','Beleg',
@@ -25,6 +26,7 @@ INFO = [
  'Die Blätter zählen Wortstellen. Die Detailtabellen enthalten eine Zeile je Lesart. Mehrere Lesarten teilen dieselbe Wortnummer und sind einzeln belegt. In Berakhot steht ein Arbeitsvorschlag zuerst.',
  'In Berakhot liegen zwei KI-Lesungen je Stelle vor. Außerhalb von 11a–17b wurden dieselben Vorschläge in unabhängiger Reihenfolge beurteilt und bei Bedarf ergänzt.',
  'In Berakhot wurden außerhalb von 11a–17b die Satzsprachen von zwei KI-Lesern verglichen. Das ist eine eigene Prüfung. Details enthält der separate Berakhot-Export.',
+ 'In Schabbat 2a–3b wurden 593 Gemara-Wortstellen einzeln durch KI im Satz geprüft. Eine unabhängige zweite Lesung steht aus.',
  'Weitere Stellen beruhen auf maschinellen Vorschlägen oder vorhandenen Belegen. Ein Wörterbucheintrag belegt allein keine Satzfunktion.',
  'Bei Maʾagarim mit ergänzendem Formvorschlag ist das Lemma lokal belegt. Die Flexion ist anhand der Vokalisation ergänzt. Vergleiche belegen keine Satzbedeutung.',
  'Die gedruckte Seitenzahl bei Formvergleich verweist auf ein passendes Konsonantenmuster. Sie belegt keine eindeutige Flexion an dieser Stelle.',
@@ -75,8 +77,8 @@ def export(db, directory):
             s.write_row(0,0,labels,header)
             return s
         start = sheet('Übersicht',['Traktat','Positionen im Text','Ausgespart','Gemara','KI-Doppelprüfung','Früherer Pilot',
-                                 'Maʾagarim vor Ort','Automatische Vorschläge','Offen'],
-                     [24,19,17,17,20,19,20,21,17])
+                                 'Maʾagarim vor Ort','Automatische Vorschläge','Offen','KI-Einzelprüfung'],
+                     [24,19,17,17,20,19,20,21,17,19])
         start.set_default_row(22)
         start.set_row(0,40)
         total = sum(counts.values(),Counter())
@@ -86,11 +88,11 @@ def export(db, directory):
             pilot = sum(n for k,n in c.items() if k.startswith('pilot-') and k!='pilot-unresolved')
             found = c['academy']+c['variant']+c['corroborated']
             unknown = c['open']+c['pilot-unresolved']
-            other = size-c['excluded']-checked-pilot-found-unknown
-            start.write_row(nr,0,[title,size,c['excluded'],size-c['excluded'],checked,pilot,found,other,unknown],
+            other = size-c['excluded']-checked-pilot-found-unknown-c[SHABBAT]
+            start.write_row(nr,0,[title,size,c['excluded'],size-c['excluded'],checked,pilot,found,other,unknown,c[SHABBAT]],
                             emphasis if title=='Gesamt' else None)
         for nr,line in enumerate(INFO,nr+2):
-            start.merge_range(nr,0,nr,8,line,wrap)
+            start.merge_range(nr,0,nr,9,line,wrap)
             start.set_row(nr,33)
         coverage = sheet('Abdeckung',['Traktat','Gemara','Mit Grundform','Mit Grammatikcode, auch teilweise',
                                        'Mit deutscher Bedeutung','Mehrere Lesarten','Grundform offen'],

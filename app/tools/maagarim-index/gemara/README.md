@@ -66,6 +66,35 @@ Die 1.743 unterschiedlichen Positionen der ersten Prüfliste wurden einzeln von 
 
 Die Seitenangaben in den Begründungen beziehen sich auf die gedruckten Seiten. Beispielsweise belegt Sokoloff auf S. 617 die Ziegel in Berakhot 61b. Der zugehörige PDF-Suchhinweis verweist auf Blatt 618 des ersten Teils. Bei סֵיפָא in der Bedeutung „Schlussklausel“ ist die feminine Verwendung bei Sokoloff S. 795 unter Bedeutung 2 mit Siegal S. 57 zu vergleichen.
 
+## Blindprüfung der Gemara Berakhot
+
+Die Grundgesamtheit für die Stichprobe ist der Stand `806227ec51d1e89819939e4912a2375fa305da34` mit 66.587 Wortstellen. Jede Position hat das gleiche Gewicht, auch wenn dieselbe Form mehrfach vorkommt. Für jede Referenz wird SHA-256 über die vollständige Commit-ID, einen senkrechten Strich und die Referenz in UTF-8 berechnet. Die 1.000 kleinsten Hashwerte bestimmen die Stichprobe ohne Zurücklegen. Sie umfasst 124 der 125 Blattseiten.
+
+Sechs neue KI-Agenten bearbeiteten getrennte Teile der Stichprobe mit je einer unabhängigen Lesung pro Wort. Sie sahen die markierte Wortstelle mit Kontext, bei Bedarf das ganze Segment, und ein gemeinsames Kodierschema. Die bisherigen Vorschläge waren ausgeblendet. In einem zweiten Schritt wurden die Abweichungen anhand des Textes und punktuell der Fachliteratur bewertet. Grundformen werden ohne Vokalisation verglichen, die Funktion anhand des ersten Rollentextes. Bei der Wortart zählt die Hauptklasse des letzten Bestandteils ohne Pronominalsuffix, beim restlichen Formcode die ganze Zerlegung außer der Sprache. Ein Pluszeichen im Code leitet ein Subjektklitikon ein.
+
+| Urteil | Zahl | Bedeutung |
+|---|---:|---|
+| M | 245 | Übereinstimmung nach den Vergleichsregeln |
+| V | 659 | Abweichung ohne ausreichenden Beleg für eine Änderung, etwa Synonyme oder Rollendetail |
+| U | 34 | Zunächst offene Abweichung, später einzeln abgeglichen |
+| P | 27 | Präzisierung einer vertretbaren Angabe |
+| E | 35 | Als klar bewerteter Fehler in mindestens einem Merkmal, einschließlich der deutschen Glosse |
+
+Die geschätzte Quote festgestellter Fehler **vor** der Korrektur beträgt 3,5 % mit einem 95-%-Wilson-Intervall von 2,5 % bis 4,8 %. Dieses Intervall beschreibt die Stichprobenstreuung bei gegebenen Urteilen. Gemeinsame KI-Fehler, fehlende externe Referenzanalysen und Unsicherheiten des Abgleichs können die Schätzung beeinflussen. Die Stichprobe erlaubt keine Aussage zur verbleibenden Fehlerquote nach den Änderungen.
+
+* `blind.tsv` dokumentiert die 1.000 Blindlesungen und Urteile. Die Rohcodes folgen dem den Lesern gegebenen Schema. Einzelne Schreibvarianten wie N und n für Nifʿal können beim wörtlichen Codevergleich als Abweichung zählen.
+* `corrections.tsv` enthält die geänderten Erstlesarten und Begründungen. Neben den 62 Stichprobenpositionen wurden 339 weitere Stellen im Traktat über kontextabhängige Vergleiche korrigiert oder präzisiert. Dazu gehören die Unterscheidung von Mitternacht und Mittag bei חצות, das konditionale oder modale יכול und feste Wendungen wie כולי עלמא. Die zusätzlichen Stellen fließen nicht in die Schätzung ein.
+* `gemara_blind.py` überprüft beim Aufbau die Ziehung, Wortform und Prüfsumme der Ausgangslesart. Es schreibt die Tabellen `blindprobe`, `vor_blindprobe` und `korrektur`. Für frühere Prüfdurchgänge gelten deren historische Begründungen. Die aktuellen Analysen liefert die Sicht `wortkarten`.
+* Der Einzel-Export erstellt zusätzlich `Berakhot-Blindpruefung.xlsx` mit Auswertung, Stichprobe und weiteren Änderungen. Die Vergleichsblätter sind auch in der großen Arbeitsmappe und im CSV-Paket enthalten. Die 34 offenen Abweichungen dieses Audits sind anhand der Spalte „Urteil“ filterbar. Sie werden getrennt von den Alternativlesarten der früheren Prüfliste geführt.
+
+### Abgleich der 34 zunächst offenen Stellen
+
+In `decisions.tsv` stehen die späteren KI-Entscheidungen mit Begründung und gegebenenfalls einer zweiten Lesart. 28 Stellen haben eine Arbeitslesart, sechs behalten zwei. Die Kennung U dokumentiert weiterhin das ursprüngliche Blindurteil. Der Export enthält das eigene Blatt „Abgleich“, die Datenbank die Tabelle `abgleich` mit der Nummer aus `blindprobe`. Seiten in den Begründungen beziehen sich auf die gedruckte Ausgabe von Sokoloffs DJBA (2002) oder Siegal (2013). Die Fundstellen des automatischen Quellenvergleichs verwenden dagegen PDF-Blattnummern.
+
+## Schabbat 2a–3b
+
+`shabbat.tsv` dokumentiert eine KI-Einzelprüfung im Satz. 593 Stellen erhalten den Status `shabbat-context`, davon 2 auf 2a, 162 auf 2b, 152 auf 3a und 277 auf 3b. Die Wortnummer zählt ab 1 einschließlich ausgelassener Stellen. 23 zusätzliche Wörter aus Mischna-Zitaten sind als solche markiert und bleiben ohne Gemara-Analyse. Dazu gehört der Schluss des Zitats aus Schewuot 1,1 auf 2b. Die lokale Prüfung erfolgt nach dem Aufbau der gemeinsamen Vergleichsdaten und verändert keine anderen Traktate. Die Einzelprüfung umfasst keine unabhängige Zweitlesung. Der letzte Gedankengang setzt sich auf 4a fort.
+
 ## Abgrenzung
 
 `gemara_boundaries.py` beginnt jeden Traktat im Mischna-Modus. Es berücksichtigt die Abschnittsmarkierungen innerhalb von Segmenten, Kapitelabschlüsse und Überlappungen mit Sefarias Verknüpfungen in Pesachim und Sotah. Ein separater Vergleich mit dem Wortlaut der eingebetteten Mischna maskiert auch Zitate nach תנן und verwandten Formen. Kurze wörtliche Wiederaufnahmen am Diskussionsbeginn und gezielt geprüfte Zitate in ganz Berakhot (unter anderem die 170 Bereiche in `citations.tsv` mit erstem und letztem Wort als Kontrolle) werden zusätzlich maskiert. Indirekte oder sehr kurze Wiederholungen können unentdeckt bleiben. Die angezeigte Wortnummer zählt ab 1 und behält die ursprüngliche Position trotz ausgelassener Wörter bei.

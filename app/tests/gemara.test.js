@@ -195,3 +195,49 @@ test('the two opaque words in the formula on 62a remain visibly uncertain',()=>{
     assert.match(card.analyses[0].gloss,/unklar/);
   }
 });
+
+test('Berakhot blind review fixes a homograph and two misplaced analyses of לה',()=>{
+  const said = at('[64,34]',42,'לַהּ').analyses[0];
+  assert.equal(said.lemma,'ל');
+  assert.equal(said.morph,'AR/Sp3fs');
+  assert.equal(said.gloss,'es');
+  const recipient = at('[35,6]',40,'לָהּ').analyses[0];
+  assert.equal(recipient.morph,'HR/Sp3fs');
+  assert.equal(recipient.gloss,'ihr');
+  const offering = at('[123,10]',5,'מִנְחָה״').analyses[0];
+  assert.equal(offering.gloss,'eine Opfergabe');
+  assert.equal(at('[110,11]',16,'קָאוֵי').analyses[0].gloss,'wird sauer');
+});
+
+test('Berakhot retains the two interpretations on 8a and marks the copula on 30a',()=>{
+  const entry=at('[14,12]',32,'כְּפִיטּוּרֵי');
+  assert.equal(entry.status,'ambiguous');
+  assert.deepEqual(Array.from(entry.analyses.filter(a=>a.gemara),a=>a.gloss),['wie Pilze','wie Stricke']);
+  assert.match(entry.analyses[0].note,/Sokoloff.*899/);
+  const identity=at('[58,17]',3,'הַיְינוּ').analyses[0];
+  assert.match(identity.description,/Kopula/);
+  assert.match(identity.note,/Siegal.*102/);
+});
+
+test('Shabbat displays the reviewed Gemara and skips the embedded Mishnah',()=>{
+  script('bavli-maagarim/shabbat.js');
+  const data=script('gemara/shabbat.js');
+  const shabbat=window.BAVLI_BOOKS.Shabbat;
+  const reviewed=(addr,i,word)=>cards.card(shabbat,shabbat.units[addr][2].find(r=>r[0]===i),
+    null,'local',word,[addr,i]).analyses.filter(a=>a.gemara);
+  assert.equal(reviewed('[3,2]',0,'יְצִיאוֹת').length,0);
+  assert.equal(reviewed('[3,3]',4,'שְׁתַּיִם').length,0);
+  assert.equal(reviewed('[4,4]',0,'שְׁנֵיהֶן').length,0);
+  assert.match(reviewed('[3,10]',8,'עָסְקִינַן')[0].description,/Subjektklitikon/);
+  assert.match(reviewed('[5,0]',16,'תְּשַׁיְּילֵיהּ')[0].description,/Pa‘el.*Präfixkonjugation.*Pronominalsuffix/);
+  let count=0;
+  for(const [addr,ids] of Object.entries(data.units)){
+    const page=JSON.parse(addr)[0];
+    for(const id of ids) if(id){
+      const inBatch=data.readings[id][1]==='shabbat-context';
+      assert.equal(inBatch,page>=2 && page<=5);
+      if(inBatch) count++;
+    }
+  }
+  assert.equal(count,593);
+});
