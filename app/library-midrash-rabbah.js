@@ -52,10 +52,48 @@ window.MidrashRabbah = (() => {
     return [];
   }
   const notes = {
-    language: 'Ma’agarim kennzeichnet dieses Wort als aramäisch, arabisch oder ähnlich. Eine Grundform ist hier nicht angegeben.',
+    language: 'Ma’agarim kennzeichnet dieses Wort als aramäisch, arabisch oder ähnlich. Ma’agarim gibt keine Grundform an.',
     quote: 'Ma’agarim führt dieses Wort als Teil eines Zitats ohne eigene Lemmabestimmung.'
   };
-  let resources;
+  let resources, lemmaIndex;
+  function loadLexicon(lazy) {
+    return lemmaIndex ??= lazy('rabbinic-lemmas.js', () => window.RABBINIC_LEMMAS)
+      .catch(() => { lemmaIndex = null; });
+  }
+  function suggestion(word, corpus, kind) {
+    const data = window.RABBINIC_LEMMAS;
+    if (!data || !corpus || !word) return;
+    const key = word.normalize('NFD').replace(/[\u0591-\u05af\u05bd\u05bf\u05c4\u05c5]/gu, '');
+    const grammar = corpus === 'bavli' && data.grammar[key];
+    const bavli = grammar && (kind === 'language' || (kind === 'open' && !grammar[4])) && data.forms.bavli[key];
+    const hit = bavli || data.forms[kind === 'language' ? 'language' : 'general'][key];
+    if (!hit) return;
+    const [lemma, method, count, ids] = hit;
+    const description = {
+      pointed:'Stichwort mit gleicher Vokalisierung',
+      plain:'Gleiche Konsonanten in mehreren Lexika',
+      parallel:'Gleiche Form mit derselben Grundform an ' + count + ' anderen Maʾagarim-Stellen',
+      variant:'Zuordnung über eine Wort- oder Schreibvariante'
+    }[method];
+    const dictionaries = ids.map(i => {
+      const [id, name] = data.dictionaries[i];
+      return {id, name, label:name.split(',')[0]};
+    });
+    if (bavli) {
+      const [morphology, gloss, sokoloff, siegal] = grammar;
+      const note = 'Sokoloff (2002), S. ' + sokoloff + (siegal ? ' · Bar-Asher Siegal (2013), S. ' + siegal : '');
+      return {lemma, description:morphology, gloss, note, dictionaries, method};
+    }
+    return {lemma, description, dictionaries, method};
+  }
+  function withSuggestion(form, word, corpus, kind) {
+    if (form.analyses.length) return form;
+    const candidate = suggestion(word, corpus, kind);
+    if (!candidate) return form;
+    return {...form, status:'candidate', badge:candidate.method === 'grammar'
+      ? 'Babylonisches Aramäisch · Formvorschlag' : 'Mögliche Grundform · Lexikon',
+      analyses:[candidate], hints:[...(form.hints || []), form.unknown].filter(Boolean)};
+  }
   const gapNotes = {
     bounded: 'Zuordnungsvorschlag zwischen zwei benachbarten Parallelbelegen. Beide Textfassungen stützen die Wortfolge.',
     'unique-phrase': 'Zuordnungsvorschlag aus einer in beiden verglichenen Textabschnitten einmaligen Folge von fünf Wörtern.',
@@ -82,6 +120,7 @@ window.MidrashRabbah = (() => {
     const book = await pending.get(title);
     if (book?.title !== title || book.textHash !== doc.textHash) return;
     resources ??= Promise.all([
+      loadLexicon(lazy),
       lazy('mishnah-morph.js', () => window.MishnahMorph),
       lazy('mishnah-meanings.js', () => window.MishnahMeanings).catch(() => null),
       lazy('word-card-categories.js', () => window.WORD_CARD_CATEGORIES).catch(() => null),
@@ -119,13 +158,13 @@ window.MidrashRabbah = (() => {
       morph:stem ? 'HV' + stem[1] : '', description:[category || stem?.[0], tense || tenseKey].filter(Boolean).join(' · ')};
   }
 
-  function card(book, record, example, rel) {
-    if (!record && !example) return {status:'unresolved', analyses:[]};
+  function card(book, record, example, rel, word) {
+    const [corpus] = collection(book.title);
+    if (!record && !example) return withSuggestion({status:'unresolved', analyses:[]}, word, corpus, 'open');
     const [reading, passage, position, id] = record ? record.slice(1) : example;
     const [work, mm, witness] = book.passages[passage];
     const [target, items, source, rule] = book.readings[reading];
     const tractate = jerusalem.exec(book.title)?.[1];
-    const [corpus] = collection(book.title);
     const title = tractate ? 'Jeruschalmi ' + tractate : example?.[5] || book.title;
     const url = new URL('https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx');
     url.search = new URLSearchParams({mishibbur:work, mm15:mm, mismilla:position});
@@ -138,9 +177,10 @@ window.MidrashRabbah = (() => {
     const maagarim = {scope:example ? 'form' : 'place', analyses:items.map(([label,,root]) => root ? label + ' · ' + root : label),
       links:[{url:url.href, title:(example ? 'Vergleichsbeleg ' : 'Wortbeleg ') + id}]};
     for (const a of analyses) a.academy = {code:a.code, root:a.rootEntry, corpus, rel, title:book.title};
-    return {analyses, maagarim, hints, unknown:notes[rule], status:analyses.length ? 'candidate' : 'unresolved',
+    const form = {analyses, maagarim, hints, unknown:notes[rule], status:analyses.length ? 'candidate' : 'unresolved',
       badge:example ? 'Mögliche Grundform · Vergleichsbeleg' : notes[rule] ? 'Ma’agarim · ohne Lemmabestimmung'
         : rule === 'pronoun' ? 'Abweichende Lesart' : source ? 'Maschineller Vorschlag · abweichende Wortform' : 'Maschineller Vorschlag'};
+    return notes[rule] ? withSuggestion(form, word, corpus, rule) : form;
   }
 
   // Reader and concordance share word boundaries, exclusions and the passage fingerprint.
@@ -235,7 +275,7 @@ window.MidrashRabbah = (() => {
       button.title = notes[book.readings[row[1]][3]] || 'Ma’agarim-Wortbeleg';
       button.append(range.extractContents());
       range.insertNode(button);
-      cards.bindAcademy(button, () => card(book,row,null,rel));
+      cards.bindAcademy(button, () => card(book,row,null,rel,tokens[row[0]].word));
     }
   }
 
@@ -258,6 +298,21 @@ window.MidrashRabbah = (() => {
         continue;
       }
       const evidence = new Map(unit[2].map(r => [r[0], r]));
+      // The reader can hide vowels. Resolve the original token on demand, with
+      // the same fingerprint check, before consulting a pointed dictionary.
+      let original;
+      function sourceWord(i, word) {
+        if (/[\u05b0-\u05bc\u05c7]/u.test(word)) return word;
+        if (!original) {
+          const doc = docs.find(d => d.entry.rel === cell.dataset.rel);
+          const html = path.concat(parts.map(p => Number(p) - 1)).reduce((x, k) => x?.[k], doc?.text);
+          if (typeof html !== 'string') return;
+          const template = document.createElement('template');
+          template.innerHTML = html;
+          original = checkedTokens(template.content, unit) || [];
+        }
+        return original[i]?.word;
+      }
       // Build one fragment per text node. Thousands of live ranges for a
       // Talmud chapter otherwise have to be adjusted on every insertion.
       let fragment, cursor;
@@ -282,7 +337,13 @@ window.MidrashRabbah = (() => {
         if (record && book.readings[record[1]][2]) {
           button.title = book.readings[record[1]][3] === 'pronoun' ? 'Ma’agarim-Lesart' : 'Ma’agarim-Zuordnungsvorschlag';
         }
-        cards.bindAcademy(button, () => card(book, record, example, cell.dataset.rel));
+        cards.bindAcademy(button, () => {
+          if (example || record && !notes[book.readings[record[1]][3]]) return card(book, record, example, cell.dataset.rel);
+          const source = sourceWord(i, word);
+          const key = source?.normalize('NFD');
+          const other = !record && (book.formExamples?.[key] || book.crossWorkExamples?.[key]);
+          return card(book, record, other, cell.dataset.rel, source);
+        });
         fragment.append(node.data.slice(cursor, offset), button);
         cursor = offset + word.length;
         if (tokens[i + 1]?.node !== node) {
@@ -342,5 +403,5 @@ window.MidrashRabbah = (() => {
     }
     return {rows,rootRows,root:source.root,books,names,context:readSource && contextReader(catalog, readSource)};
   }
-  return {load, decorate, card, analysis, concordance};
+  return {load, decorate, card, analysis, concordance, loadLexicon, suggestion};
 })();

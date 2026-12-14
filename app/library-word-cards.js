@@ -26,7 +26,7 @@ window.LibraryWordCards = (() => {
     if(!greek)corpusCategories(head,token);
     {const mo=mishnah?.morph;if(!greek&&(!mo||(typeof mo==='string'?/^H?Np/.test(mo):[].concat(mo.pos||[]).includes('Eigenname'))))corpusBacher(head,token);}
     if(!greek&&!mishnah?.gloss)corpusGloss(head,mishnah?.morph,token);
-    await corpora.attach({head,greek,only:true,academy:mishnah?.academy,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:mishnah.academy?.corpus||'Mishnah',edition:mishnah.edition}:null)},()=>token===wcToken);
+    await corpora.attach({head,greek,only:true,academy:mishnah?.academy,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:mishnah.lexical?'all':mishnah.academy?.corpus||'Mishnah',edition:mishnah.edition}:null)},()=>token===wcToken);
     if(token===wcToken)fmShowTab(tab);
   }
   // Kurzbedeutung, wenn die Wortkarte ohne sie geöffnet wurde (z. B. aus dem Überblick): Safrans Mischna-Bedeutungen

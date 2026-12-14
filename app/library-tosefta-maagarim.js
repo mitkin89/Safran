@@ -9,7 +9,7 @@ window.ToseftaMaagarim = (() => {
     '-1': 'Digital Mishnah ergänzt hier eine Lücke der Wiener Handschrift aus P120724.',
     '-2': 'Die Transkription markiert hier einen editorischen Eingriff, eine Beschädigung oder eine unsichere Lesung.'
   };
-  let popup, lazy, openDictionary, dictionary;
+  let popup, lazy, openDictionary, dictionary, openCard;
   const kinds = {
     surface: 'Stichwort mit gleichen Konsonanten',
     'surface-plural': 'Mögliche Singularform',
@@ -104,6 +104,7 @@ window.ToseftaMaagarim = (() => {
     }
     const book = await loading.get(title);
     if (book?.title === title && book.versionTitle === version && book.textHash === doc.textHash) {
+      await window.MidrashRabbah?.loadLexicon(lazyScript);
       editions.set(doc, book);
     }
   }
@@ -160,6 +161,32 @@ window.ToseftaMaagarim = (() => {
       dialog.append(element('p', statuses[word]));
       addDictionaries(dialog, close, button.textContent);
     }
+    // Never infer a lemma for a supplied, damaged or uncertain reading.
+    const entries = Array.isArray(word) ? word[3].map(([i])=>book.entries[i]) : [];
+    if (word === 0 || entries.length && entries.every(e=>Number(e[2]) === 0)) {
+      const kind = word === 0 ? 'open' : entries[0][0].includes('ציטוט') ? 'quote' : 'language';
+      const guess = window.MidrashRabbah?.suggestion(button.textContent,'tosefta',kind);
+      if (guess) {
+        dialog.append(element('h3','Mögliche Grundform · Lexikon'), element('strong',guess.lemma,'rtl'),
+          element('p',guess.description), element('p','Die Bedeutung im Satz bleibt offen.'));
+        if (openCard) {
+          const card = element('button','Wortkarte');
+          card.type = 'button';
+          card.onclick = () => {
+            dialog.close();
+            openCard(guess.lemma, {lexical:true, gloss:'Mögliche Grundform · '+guess.dictionaries.map(d=>d.label).join(' / '),
+              dictionaries:window.LibraryMishnahMorph.dictionaries()});
+          };
+          dialog.append(card);
+        }
+        for (const d of guess.dictionaries) {
+          const link = element('button',d.label+' · '+guess.lemma);
+          link.type = 'button';
+          link.onclick = () => { dialog.close(); openDictionary?.(guess.lemma,{id:d.id,name:d.name}); };
+          dialog.append(link);
+        }
+      }
+    }
     dialog.append(close);
     dialog.addEventListener('close', () => {
       dialog.remove();
@@ -171,7 +198,8 @@ window.ToseftaMaagarim = (() => {
     close.focus();
   }
 
-  function decorate(root, docs, path, openDict) {
+  function decorate(root, docs, path, openDict, openWordCard) {
+    openCard = openWordCard;
     if (openDict) openDictionary = openDict;
     popup?.close();
     if (path?.length !== 1 || !Number.isInteger(path[0])) return;
