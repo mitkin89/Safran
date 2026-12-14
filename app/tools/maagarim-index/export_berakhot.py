@@ -9,22 +9,29 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 import xlsxwriter
 
+from export_berakhot_check import export_checks
 from export_gemara import QUERY, LABELS, descriptions, details
 from gemara_berakhot import METHODS
 
 HEADER = ['Blatt','Segment','Wort Nr.','Wort','Grundform','Bedeutung','Sprache','Grammatik',
-          'Code','Subjektklitikon','Funktion','Methode der Erstlesart','Lesart Nr.','Lesarten gesamt',
-          'Kontext A','Kontext B','Sprachvergleich','Nach Sprache umsortiert','Vergleichsstelle der Erstlesart',
-          'Beleg','Hinweis','Verbalansatz','Siegal S.','Maʾagarim-ID','Prüfstand der Wortkarte','Vorheriger Stand']
-WIDTHS = [9,10,9,19,21,29,14,54,23,13,34,32,10,11,11,11,20,13,17,42,52,15,12,16,34,32]
+          'Code','Subjektklitikon','Funktion','Herkunft des Ausgangsvorschlags','Lesart Nr.','Lesarten gesamt',
+          'Kontext A','Kontext B','Sprachvergleich','Früher umsortiert','Frühere Vergleichsstelle',
+          'Beleg','Hinweis','Verbalansatz','Siegal S.','Maʾagarim-ID','Prüfstand der Wortkarte','Vorheriger Stand','Prüfgruppe','Gleiche Form','Gleiche Funktion','Entscheidungsgrund']
+WIDTHS = [9,10,9,19,21,29,14,54,23,13,34,32,10,11,11,11,20,13,17,42,52,15,12,16,34,32,12,13,13,42]
 GUIDE = [
     ('Text','Bavli Berakhot, 2a bis 64a. Sefaria, hebräisch-aramäische Ausgabe in Safran. Die Zählung beginnt pro Segment bei 1.'),
     ('Abgrenzung','Erkannte Mischna-Abschnitte und Zitate, Markierungen und Abschlussformeln sind ausgespart. Kurze freie Wiedergaben können unerkannt bleiben.'),
     ('Wörter','Eine Zeile pro Wortstelle. Die erste Lesart ist ein Arbeitsvorschlag. Die Bedeutungen sind Wortglossen und ergeben keine fortlaufende Übersetzung.'),
     ('Weitere Lesarten','Gleiche Blatt-, Segment- und Wortnummer wie in „Wörter“. Alternative Analysen können unvollständig sein. Ein fehlender Eintrag bedeutet keine Sicherheit.'),
-    ('Doppelprüfung','Für 11a–17b stehen zwei unabhängige grammatische KI-Lesungen und die abschließende Entscheidung in „Gegenprüfung“.'),
+    ('Doppelprüfung','Für alle Wortstellen stehen zwei KI-Lesungen in „Gegenprüfung“. Der frühere Durchgang 11a–17b ist dort gesondert erkennbar.'),
+    ('Verfahren','Außerhalb von 11a–17b sahen zwei Agenten dieselben Vorschläge in unabhängig gemischter Reihenfolge. Beide konnten korrigieren. Sie bewerteten die Wörter im Satz.'),
+    ('Übereinstimmung','„Gleiche Form“ vergleicht normalisierte Grundform, Morphologie und Subjektklitikon. „Gleiche Funktion“ vergleicht die Rollen. Gemeinsame Ausgangsfehler sind möglich.'),
+    ('Prüfgruppen','1 und 2 betreffen abweichende Sprachurteile mit und ohne mehrere Vorschläge. 3 und 4 betreffen gleiche Sprachurteile mit und ohne mehrere Vorschläge.'),
+    ('Abgleich','Die Erstlesart nach dem Abgleich steht in „Wörter“. Sie berücksichtigt auch redaktionelle Korrekturen und Regeln. Eine unsichere Satzfunktion ist ausdrücklich markiert.'),
+    ('Quellenabgleich','PDF-Blätter zählen ab 1 in der jeweiligen hochgeladenen Datei. Sokoloff 1 und 2 bezeichnen die beiden Teile. Die Angaben sind Suchhinweise auf gemeinsame Wortfolgen.'),
+    ('Beleggrenzen','Eine Textparallele belegt für sich keine Lesart. Maʾagarim kann eine andere Schreibung, Segmentierung oder Wortart ansetzen. Leere Quellenfelder bleiben unbelegt.'),
     ('Satzsprache','Zwei KI-Lesungen pro Satzteil außerhalb von 11a–17b. A bedeutet Aramäisch, H Hebräisch, B hebräisches Bibelzitat. Die Sprache eines einzelnen Wortes kann abweichen.'),
-    ('Sprachvergleich','„Abweichend“ umfasst auch Unterschiede bei Zitatgrenzen. Stimmen die Sprachen überein, kann dies die Reihenfolge der Vorschläge beeinflussen.'),
+    ('Sprachvergleich','„Abweichend“ umfasst auch Unterschiede bei Zitatgrenzen. Die früheren Sprachurteile konnten die Reihenfolge im Ausgangsdatensatz beeinflussen.'),
     ('KI-Formanalyse','Analyse einer einzelnen Form am angegebenen Vorkommen mit kurzem Kontext. „KI-Glosse“ ergänzt eine deutsche Bedeutung zur vorhandenen Analyse.'),
     ('Formvergleich','Ein gleich vokalisiertes Wort liefert eine mögliche Analyse oder Glosse. Eine angegebene Vergleichsstelle verweist auf den Beleg. Die Bedeutung kann hier abweichen.'),
     ('Weitere Methoden','Kontextregeln verwenden lokale Wortfolgen. „Vorhandene Analyse“ umfasst auch frühere maschinelle Vorschläge. Der frühere Pilot 2a–10b ist separat gekennzeichnet.'),
@@ -40,9 +47,12 @@ def export(db, directory):
     tid, total, excluded = db.execute("SELECT id,woerter,ausgeschlossen FROM traktat WHERE titel='Berakhot'").fetchone()
     codes = descriptions(db)
     metadata = {tuple(r[:3]):r[3:] for r in db.execute('SELECT * FROM berakhot')}
+    votes = {tuple(r[:3]):r[3:] for r in db.execute('SELECT * FROM satzpruefung')}
     counts = dict(db.execute('SELECT analyse_id,count(*) FROM lesart GROUP BY analyse_id'))
     sizes = {tuple(r[:3]):counts[r[3]] for r in db.execute(
         'SELECT blatt,segment,wort_nr,analyse_id FROM stelle WHERE traktat_id=? ORDER BY id',(tid,))}
+    if db.execute('SELECT count(*) FROM gegenpruefung').fetchone()[0]!=len(sizes):
+        raise ValueError('Missing audit entries')
     if len(sizes)!=total-excluded or metadata.keys()!=sizes.keys():
         raise ValueError('Berakhot coverage mismatch')
     book = directory/'Berakhot.xlsx'
@@ -65,7 +75,7 @@ def export(db, directory):
             return s
         guide = sheet('Lesehilfe',['Berakhot','Gemara · Wortbestimmung und Quellen'],[28,112],height=38)
         pages = sheet('Blattübersicht',['Blatt','Wörter','Zwei Grammatiklesungen','Zwei Sprachlesungen','Abweichender Kontext',
-                   'Mehrere Lesarten','Formvergleich','Früher ohne Grundform'],[12,14,21,21,19,19,18,18],height=22)
+                   'Mehrere Lesarten','Früherer Formvergleich','Früher ohne Grundform'],[12,14,21,21,19,19,18,18],height=22)
         def output(s,labels,rows):
             n = 0
             with z.open(s.get_name()+'.csv','w') as stream, io.TextIOWrapper(stream,encoding='utf-8-sig',newline='') as out:
@@ -79,18 +89,18 @@ def export(db, directory):
         positions = defaultdict(Counter)
         for key, size in sizes.items():
             status,a,b,method,*_ = metadata[key]
-            positions[key[0]].update(words=1, double=int(method=='double'), context=int(bool(a and b)),
+            positions[key[0]].update(words=1, double=1, context=int(bool(a and b)),
                 diff=int(a!=b), multi=int(size>1), transfer=int(method=='transfer'), missing=int(status=='open'))
         totals = sum(positions.values(),Counter())
         def overview():
             for daf,stats in positions.items():
                 yield [daf]+[stats[k] for k in ('words','double','context','diff','multi','transfer','missing')]
         output(pages,['Blatt','Wörter','Grammatik doppelt','Satzsprache doppelt','Kontext abweichend','Mehrere Lesarten',
-                      'Formvergleich','Früher offen'],overview())
+                      'Früherer Formvergleich','Früher offen'],overview())
         def number(n):
             return f'{n:,}'.replace(',','.')
         intro = [('Umfang',f"{number(len(sizes))} Wörter auf {len(positions)} Blattseiten. {number(excluded)} der {number(total)} Positionen im Ausgangstext sind ausgespart."),
-                 ('Prüfstand',f"{number(totals['double'])} doppelte Grammatiklesungen und {number(totals['context'])} doppelte Sprachprüfungen. {number(totals['multi'])} Stellen mit mehreren Lesarten.")]
+                 ('Prüfstand',f"{number(totals['double'])} Wortstellen mit zwei KI-Lesungen und {number(totals['context'])} doppelte Sprachprüfungen. {number(totals['multi'])} Stellen mit mehreren Lesarten.")]
         for n,(title,body) in enumerate(intro+GUIDE,1):
             guide.write(n,0,title,accent)
             guide.write(n,1,body,text)
@@ -101,24 +111,42 @@ def export(db, directory):
                     continue
                 key = raw[:3]
                 st,a,b,method,ref,ranked,partial = metadata[key]
+                v = votes.get(key)
+                check = [v[0], 'ja' if v[10] else 'nein', 'ja' if v[11] else 'nein',v[13]] if v else ['', '', '', 'Frühere Doppelprüfung']
                 r = details(raw,codes)
                 if raw[6]=='קא' and raw[7]=='AT':
                     r[9] = 'Aspektpartikel (קא)'
                 yield [*key,r[3],r[6],r[11],r[7],r[9],r[8],r[10],r[12],METHODS[method],r[5],sizes[key],a,b,
                        ('gleich' if a==b else 'abweichend') if a else '', 'ja' if ranked else '', ref,
-                       r[14],r[13],r[17],r[15],r[16],r[4],LABELS[st]]
+                       r[14],r[13],r[17],r[15],r[16],r[4],LABELS[st],*check]
         for name,primary in [('Wörter',True),('Weitere Lesarten',False)]:
             s = sheet(name,HEADER,WIDTHS,(3,4,21),4,height=52)
             n = output(s,HEADER,tokens(primary))
             if n!=(len(sizes) if primary else sum(sizes.values())-len(sizes)):
                 raise ValueError(name)
             s.conditional_format(1,16,n,16,dict(type='text',criteria='containing',value='abweichend',format=warning))
-        labels = ['Blatt','Segment','Wort Nr.','Wort','Lemma A','Code A','Lesung A','Lemma B','Code B','Lesung B','Entscheidung']
-        audit = sheet('Gegenprüfung',labels,[10,10,10,19,18,21,46,18,21,46,38],(3,4,7),4)
-        output(audit,labels,([*r[:-1],LABELS[r[-1]]] for r in db.execute('SELECT * FROM gegenpruefung ORDER BY rowid')))
+        labels = ['Blatt','Segment','Wort Nr.','Wort','Lemma A','Code A','Lesung A','Lemma B','Code B','Lesung B',
+                  'Entscheidung','Gruppe','Vorschläge','Wahl A','Wahl B','Änderung A','Änderung B','Entscheidungsgrund']
+        audit = sheet('Gegenprüfung',labels,[10,10,10,19,18,21,46,18,21,46,38,10,13,11,11,42,42,45],(3,4,7),4)
+        def pairs():
+            for r in db.execute("""SELECT g.* FROM stelle s JOIN gegenpruefung g USING(blatt,segment,wort_nr)
+                                   WHERE s.traktat_id=? ORDER BY s.id""",(tid,)):
+                v = votes.get(r[:3])
+                extra = [*v[:4], v[6],v[7],v[13]] if v else ['']*6+['Frühere Doppelprüfung']
+                yield [*r[:-1],LABELS[r[-1]],*extra]
+        output(audit,labels,pairs())
+        labels = ['Blatt','Segment','Wort Nr.','Wort','Grundform','Code','Maʾagarim-Abgleich','Maʾagarim-Eintrag',
+                  'Paradigma · Siegal S.','Formbeleg','Textparallele im PDF']
+        sources = sheet('Quellenabgleich',labels,[9,10,10,18,21,21,34,43,16,31,45],(3,4,7),4)
+        output(sources,labels,db.execute("""SELECT s.blatt,s.segment,s.wort_nr,s.wort,l.lemma,l.morph,
+               q.akademie_abgleich,q.akademie_beleg,q.paradigma,q.formbeleg,q.parallelstelle
+               FROM stelle s JOIN quellenabgleich q USING(blatt,segment,wort_nr)
+               JOIN lesart l ON l.analyse_id=s.analyse_id AND l.alternative=1
+               WHERE s.traktat_id=? ORDER BY s.id""",(tid,)))
         labels = ['Siegal S.','Klasse','Stamm','Form','Subjekt','Objekt oder Suffix','Wurzel','Muster','Hinweis']
         patterns = sheet('Paradigmen',labels,[12,21,14,20,13,16,16,23,70],(6,7))
         output(patterns,labels,db.execute('SELECT * FROM paradigma ORDER BY seite,rowid'))
+    export_checks(db,directory)
     print(totals)
 
 

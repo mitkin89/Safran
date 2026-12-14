@@ -10,6 +10,7 @@ import subprocess
 from zipfile import ZipFile, ZIP_DEFLATED
 
 from build_gemara import APP, CHECKED, LABELS
+from gemara_review import LABELS as PAIRS
 
 DETAIL = ['Blatt','Segment','Wort Nr.','Wort','Prüfstand','Lesart Nr.','Grundform mit Bestandteilen',
           'Sprache','Code','Grammatik','Subjektklitikon','Bedeutung','Funktion','Hinweis','Beleg',
@@ -22,7 +23,7 @@ INFO = [
  'Alle 37 Traktate. Die Wortnummer zählt ab 1 im ursprünglichen Segment der Sefaria-Ausgabe in Safran. Die Zählung behält ausgelassene Positionen bei.',
  'Erkannte Mischna-Abschnitte, abgegrenzte Mischna-Zitate, Abschnittszeichen und Schlussformeln sind ausgespart. Kurze freie Zitate können unerkannt bleiben.',
  'Die Blätter zählen Wortstellen. Die Detailtabellen enthalten eine Zeile je Lesart. Mehrere Lesarten teilen dieselbe Wortnummer und sind einzeln belegt. In Berakhot steht ein Arbeitsvorschlag zuerst.',
- 'Berakhot 11a–17b wurde unabhängig von zwei KI-Agenten gelesen und anschließend abgeglichen. Der frühere Pilot 2a–10b hat einen eigenen Prüfstand.',
+ 'In Berakhot liegen zwei KI-Lesungen je Stelle vor. Außerhalb von 11a–17b wurden dieselben Vorschläge in unabhängiger Reihenfolge beurteilt und bei Bedarf ergänzt.',
  'In Berakhot wurden außerhalb von 11a–17b die Satzsprachen von zwei KI-Lesern verglichen. Das ist eine eigene Prüfung. Details enthält der separate Berakhot-Export.',
  'Weitere Stellen beruhen auf maschinellen Vorschlägen oder vorhandenen Belegen. Ein Wörterbucheintrag belegt allein keine Satzfunktion.',
  'Bei Maʾagarim mit ergänzendem Formvorschlag ist das Lemma lokal belegt. Die Flexion ist anhand der Vokalisation ergänzt. Vergleiche belegen keine Satzbedeutung.',
@@ -81,7 +82,7 @@ def export(db, directory):
         total = sum(counts.values(),Counter())
         for nr, (title, c) in enumerate([*((title,c) for (_,title),c in counts.items()),('Gesamt',total)],1):
             size = c.total()
-            checked = sum(c[k] for k in CHECKED)
+            checked = sum(c[k] for k in CHECKED | set(PAIRS))
             pilot = sum(n for k,n in c.items() if k.startswith('pilot-') and k!='pilot-unresolved')
             found = c['academy']+c['variant']+c['corroborated']
             unknown = c['open']+c['pilot-unresolved']
@@ -111,13 +112,13 @@ def export(db, directory):
         coverage.merge_range(nr+3,0,nr+3,6,'Die Spalten überschneiden sich. Für jede Angabe genügt eine Lesart. Auch automatische Vorschläge zählen mit.',wrap)
         coverage.set_row(nr+3,36)
         pages = sheet('Berakhot nach Blatt',['Blatt','Gemara','Doppelt gelesen','Übereinstimmung',
-                      'Geklärt','Alternativen nach Abgleich','Früherer Pilot','Grundform offen'],
+                      'Geklärt','Alternativen nach Abgleich','Unsicher','Grundform offen'],
                       [14,16,19,21,15,23,17,18])
         pages.set_default_row(23)
         pages.set_row(0,42)
         pages_data = db.execute("""SELECT s.blatt,count(*),count(g.entscheidung),
-            sum(a.status='agree'),sum(a.status='resolved'),sum(a.status='ambiguous'),
-            sum(a.status LIKE 'pilot-%'),sum(a.status IN ('open','pilot-unresolved'))
+            sum(a.status IN ('agree','pair-same')),sum(a.status IN ('resolved','pair-judged')),sum(a.status IN ('ambiguous','pair-multiple')),
+            sum(a.status IN ('partial','pair-check')),sum(a.status IN ('open','pilot-unresolved'))
             FROM stelle s JOIN analyse a ON s.analyse_id=a.id JOIN traktat t ON t.id=s.traktat_id
             LEFT JOIN gegenpruefung g USING(blatt,segment,wort_nr)
             WHERE t.titel='Berakhot' GROUP BY s.blatt ORDER BY min(s.id)""")

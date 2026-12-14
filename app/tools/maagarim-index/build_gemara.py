@@ -16,6 +16,7 @@ import sqlite3
 from build_lexicon import APP, reference, shared
 from gemara_analysis import Analyzer, root_of
 from gemara_berakhot import Review, METHODS
+import gemara_review
 from gemara_evidence import clean, evidence, js_value, neighborhoods, prepare, table
 
 LABELS = {
@@ -34,6 +35,7 @@ LABELS = {
     'compare':'Maʾagarim · Formvergleich', 'open':'Offen'
 }
 LABELS.update({'ber-'+k:v+' · Vorschlag' for k,v in METHODS.items() if k not in ('double','prior')})
+LABELS.update(gemara_review.LABELS)
 CHECKED = {'agree','resolved','ambiguous','partial'}
 SUPPLEMENT = CHECKED | {'formula','corroborated','additional','phrase','form','multiple','verse','syntax','compare','prefix'}
 SCHEMA = """
@@ -66,7 +68,7 @@ class Output:
         if path.exists():
             raise FileExistsError(path)
         self.db = sqlite3.connect(path)
-        self.db.executescript(SCHEMA)
+        self.db.executescript(SCHEMA + gemara_review.SCHEMA)
         self.db.executemany('INSERT INTO status VALUES(?,?)', LABELS.items())
         for name in ('strong','weak','suffix'):
             self.db.executemany('INSERT INTO paradigma VALUES(?,?,?,?,?,?,?,?,?)',
@@ -78,6 +80,7 @@ class Output:
     def write(self, book, analyzer, rows):
         title = book['title']
         review = Review() if title=='Berakhot' else None
+        sentences = gemara_review.SentenceReview() if review else None
         slug = re.sub('[^a-z0-9]+','-',title.lower()).strip('-')
         ctx = js_value(APP/'bavli-context'/(slug+'.js'), '{"title":')
         if ctx['title'] != title or ctx['textHash'] != book['textHash']:
@@ -101,7 +104,10 @@ class Output:
                 status, options = analyzer.resolve(title,addr,i,word,left,right,record,scripture.get(i),contexts.get(i))
                 if review:
                     status, options = review.apply(daf,int(number),i+1,words[i],left,right,status,options,status in CHECKED)
-                pages = analyzer.concordance(words[i],options)
+                    status,options,pages = sentences.apply((daf,int(number),i+1),word,record,
+                                                           status,options,review.audit[-1][4:6])
+                else:
+                    pages = analyzer.concordance(words[i],options)
                 stats[status] += 1
                 key = (status,options,pages)
                 ident = db_index.setdefault(key,self.last+1+len(db_index))
@@ -121,6 +127,7 @@ class Output:
                             'VALUES(?,?,?,?,?,?,?)',observations)
         if review:
             review.save(self.db)
+            sentences.save(self.db)
         self.last += len(db_index)
         self.db.commit()
         data = dict(title=title,textHash=book['textHash'],readings=[None,*cards],units=units,
@@ -149,6 +156,9 @@ class Output:
             LEFT JOIN analyse a ON s.analyse_id=a.id
             WHERE s.wort IS NOT g.wort OR a.status IS NOT g.entscheidung
         ''').fetchone()[0]
+        expected = self.db.execute("SELECT woerter-ausgeschlossen FROM traktat WHERE titel='Berakhot'").fetchone()
+        if expected != self.db.execute('SELECT count(*) FROM gegenpruefung').fetchone():
+            raise ValueError('Missing Berakhot reviews')
         if inconsistent:
             raise ValueError(f'{inconsistent} audit entries differ from the text or decision')
         if self.db.execute('PRAGMA quick_check').fetchone()!=('ok',):

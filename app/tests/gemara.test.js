@@ -50,7 +50,7 @@ test('wrong edition, wrong pointing, and Mishnah are excluded from the supplemen
 test('every Gemara supplement fits its tractate and reviewed labels are position-specific',()=>{
   const files=fs.readdirSync(path.join(app,'gemara')).filter(name=>name.endsWith('.js'));
   assert.equal(files.length,37);
-  let checked=0;
+  let checked=0, pairs=0;
   for (const file of files) {
     const data=script('gemara/'+file);
     script('bavli-maagarim/'+file);
@@ -63,6 +63,12 @@ test('every Gemara supplement fits its tractate and reviewed labels are position
         if(!id)continue;
         const [w,status,analyses]=data.readings[id];
         assert.ok(w && data.labels[status] && analyses.length);
+        if(status.startsWith('pair-')){
+          assert.equal(data.title,'Berakhot');
+          assert.ok(page<20 || page>33);
+          assert.ok(analyses[0][4]);
+          pairs++;
+        }
         if(['resolved','agree','partial','ambiguous'].includes(status)){
           assert.equal(data.title,'Berakhot');
           assert.ok(page>=20 && page<=33);
@@ -72,6 +78,7 @@ test('every Gemara supplement fits its tractate and reviewed labels are position
     }
   }
   assert.equal(checked,6523);
+  assert.equal(pairs,60064);
 });
 
 test('Berakhot keeps the object suffix in the first quotation only',()=>{
@@ -102,7 +109,8 @@ test('Berakhot masks resumptions of the Mishnah and keeps the separate baraita',
 
 test('previously unresolved pilot entries keep their separate review status',()=>{
   const x=at('[8,3]',28,'וְאִיתֵּימָא');
-  assert.match(x.badge,/Pilot/);
+  assert.match(x.badge,/KI-Gegenprüfung/);
+  assert.match(x.analyses[0].note,/Pilot/);
   assert.equal(x.status,'ambiguous');
   assert.deepEqual(Array.from(x.analyses.filter(a=>a.gemara),a=>a.morph),['AC/Vip3ms','AC/T']);
 });
@@ -131,10 +139,11 @@ test('Berakhot distinguishes sentence readings, form comparisons and the final p
   const noise = at('[76,9]',21,'תּוֹךְ').analyses[0];
   assert.match(noise.description,/Interjektion.*Brodeln/);
   const entered = at('[123,3]',2,'עָל');
-  assert.match(entered.badge,/Vergleich/);
+  assert.match(entered.badge,/KI-Gegenprüfung/);
+  assert.match(entered.analyses[0].note,/Vergleich/);
   assert.equal(entered.analyses[0].lemma,'עלל');
   const last = at('[126,0]',1,'פְּעֻלְּתַי');
-  assert.match(last.badge,/KI-Formanalyse/);
+  assert.match(last.badge,/KI-Gegenprüfung/);
   assert.equal(last.analyses[0].gloss,'Peulletai');
 });
 
@@ -145,4 +154,23 @@ test('Berakhot keeps the original gaps in short and cross-page quotations',()=>{
     for(let i=start-1;i<end;i++) assert.ok(!data.units[addr]?.[i],addr+' '+i);
   }
   for(const i of [30,53]) assert.ok(data.units['[123,3]'][i]);
+});
+
+test('contextual review distinguishes the imperative and the two readings of וברך',()=>{
+  const go = at('[5,28]',75,'לְכוּ').analyses[0];
+  assert.equal(go.morph,'HVqv2mp');
+  assert.match(go.gloss,/geht/);
+  const open = at('[42,7]',25,'פְּתַח').analyses[0];
+  assert.equal(open.morph,'HVqv2ms');
+  assert.equal(at('[95,6]',8,'וּבֵרַךְ').analyses[0].morph,'HC/Vpq3ms');
+  assert.equal(at('[95,6]',17,'וּבָרֵךְ״').analyses[0].morph,'HC/Vpv2ms');
+});
+
+test('Berakhot keeps the verbal and nominal readings of עָנֵי apart',()=>{
+  for (const index of [1,15]) {
+    const response = at('[89,23]',index,'עָנֵי').analyses[0];
+    assert.equal(response.morph,'AVqrmsa');
+    assert.equal(response.gloss,'antwortete');
+  }
+  assert.equal(at('[115,2]',26,'עָנֵי').analyses[0].gloss,'armer Mann');
 });
