@@ -138,6 +138,12 @@ window.LibraryMishnahMorph=(()=>{
    const decoded=window.Morph?.decode(a.morph,a.lemma);
    return decoded?.segs?.map(s=>[s.pos,s.stem,s.tense,s.info].filter(Boolean).map(s=>t(s)).join(' · ')).join(' + ')||t('Keine vollständige Formenbestimmung.');
   }
+  function levyGlossFor(W,head){ // Levys erste Bedeutung nur, wenn die Punktierung zum Stichwort passt (כֹּפֶר Lösegeld ≠ כָּפָר Dorf)
+    const k=String(head).normalize('NFD').replace(/[^\u05d0-\u05ea]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]),x=W?.[k];if(!x?.dg)return '';
+    const p=String(head).normalize('NFD').replace(/[\u0591-\u05af\u05bc\u05bd\u05bf\u05c0\u05c3-\u05c6]/g,'').replace(/[^\u05b0-\u05bb\u05c1\u05c2\u05c7\u05d0-\u05ea]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]),pointed=/[\u05b0-\u05bb]/.test(p);
+    if(!pointed)return x.dgs?'':x.dg;
+    if(x.dgs){const m=x.dgs.find(a=>a[0]===p);return m?m[1]:'';}
+    return x.dp&&x.dp!==p?'':x.dg;}
   function headLemma(a){if(a.head)return a.head;return api().headLemma?api().headLemma(a):String(a.lemma||'').split('/').at(-1);}
   function meaning(a){
    if(a.gloss&&a.method==='grammar')return '<p class="mhm-meaning"><span class="muted">'+esc(t('Mögliche Bedeutung'))+'</span> '+esc(a.gloss)+'</p>';
@@ -146,7 +152,7 @@ window.LibraryMishnahMorph=(()=>{
    const result=window.MishnahMeanings?.lookup(a,window.I18N?.lang||'de');
    if(a.academy&&!result&&(window.I18N?.lang||'de')==='de'){
     const key=headLemma(a).normalize('NFD').replace(/[^א-ת]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]);
-    const gloss=window.WORD_CARD_CATEGORIES?.[key]?.dg;
+    const gloss=levyGlossFor(window.WORD_CARD_CATEGORIES,headLemma(a));
     if(gloss)return `<p class="mhm-meaning"><span class="muted">${esc(t('Bedeutung'))}</span> ${esc(gloss)} <small class="muted">${esc(t('Erste Bedeutungsangabe bei Levy'))}</small></p>`;
    }
    if(!result||!['editorial','dictionary'].includes(result.source))return `<p class="mhm-meaning muted">${esc(t('Noch keine Kurzbedeutung hinterlegt.'))}</p>`;

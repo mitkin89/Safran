@@ -30,7 +30,7 @@ window.LibraryWordCards = (() => {
       host.$('#fmHead').append(line);
     }
     if(!greek)corpusCategories(head,token);
-    {const mo=mishnah?.morph;if(!greek&&(!mo||(typeof mo==='string'?/^H?Np/.test(mo):[].concat(mo.pos||[]).includes('Eigenname'))))corpusBacher(head,token);}
+    {const mo=mishnah?.morph;if(!greek&&mo&&((typeof mo==='string'?/^H?Np/.test(mo):[].concat(mo.pos||[]).includes('Eigenname'))))corpusBacher(head,token);}
     if(!greek&&!mishnah?.gloss&&!mishnah?.reading)corpusGloss(head,mishnah?.morph,token);
     await corpora.attach({head,greek,only:true,academy:mishnah?.academy,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:mishnah.lexical?'all':mishnah.corpus||mishnah.academy?.corpus||'Mishnah',edition:mishnah.edition}:null)},()=>token===wcToken);
     if(token===wcToken)fmShowTab(tab);
@@ -41,7 +41,7 @@ window.LibraryWordCards = (() => {
     const [M,W]=await Promise.all([lazyScript('mishnah-meanings.js',()=>window.MishnahMeanings),lazyScript('word-card-categories.js',()=>window.WORD_CARD_CATEGORIES)]).catch(()=>[]);
     if(token!==wcToken||host.$('#fmHead .fmGloss'))return;
     let text='',src='';for(const m of [morph,'HNcmsa','HNcfsa'].filter(Boolean)){const r=M?.lookup({lemma:head,morph:m},I18N.lang==='de'?'de':'en');if(r?.text){text=r.text;break;}}
-    if(!text&&I18N.lang==='de'){const k=String(head).normalize('NFD').replace(/[^\u05d0-\u05ea]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]);text=W?.[k]?.dg||'';src=text?' title="'+host.esc(I18N.t('Erste Bedeutungsangabe bei Levy'))+'"':'';}
+    if(!text&&I18N.lang==='de'){const k=String(head).normalize('NFD').replace(/[^\u05d0-\u05ea]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]);text=levyGlossFor(W,head);src=text?' title="'+host.esc(I18N.t('Erste Bedeutungsangabe bei Levy'))+'"':'';}
     if(text)host.$('#fmHead .fmLem')?.insertAdjacentHTML('afterend','<span class="fmGloss"'+src+'>'+host.esc(text)+'</span>');
   }
   // Sachkategorien einer Mischna-/Tosefta-Grundform (word-card-categories.js): SDBH über das gleich geschriebene Tanach-Wort,
@@ -63,6 +63,12 @@ window.LibraryWordCards = (() => {
     for(const b of head_.querySelectorAll('.fmCats .fmCat'))b.addEventListener('click',()=>b.dataset.code?host.openThings?.(b.dataset.code):b.dataset.sref&&host.jumpTo(b.dataset.sref));
     for(const a of head_.querySelectorAll('.fmLbRef'))a.addEventListener('click',ev=>{if(window.api?.openExternal){ev.preventDefault();window.api.openExternal(a.href);}});
   }
+  function levyGlossFor(W,head){ // Levys erste Bedeutung nur, wenn die Punktierung zum Stichwort passt (כֹּפֶר Lösegeld ≠ כָּפָר Dorf)
+    const k=String(head).normalize('NFD').replace(/[^\u05d0-\u05ea]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]),x=W?.[k];if(!x?.dg)return '';
+    const p=String(head).normalize('NFD').replace(/[\u0591-\u05af\u05bc\u05bd\u05bf\u05c0\u05c3-\u05c6]/g,'').replace(/[^\u05b0-\u05bb\u05c1\u05c2\u05c7\u05d0-\u05ea]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]),pointed=/[\u05b0-\u05bb]/.test(p);
+    if(!pointed)return x.dgs?'':x.dg;
+    if(x.dgs){const m=x.dgs.find(a=>a[0]===p);return m?m[1]:'';}
+    return x.dp&&x.dp!==p?'':x.dg;}
   // Eigennamen in Mischna und Tosefta: die Gelehrten dieses Namens, nach der Zeit geordnet – Generation nach Sefarias Personendaten
   // (rabbis-data.js), sonst nach Bachers Band und Kapitel (bacher-rabbis-data.js, Guttmanns Register); dazu Bachers Kapitel und,
   // wo Sefaria sie nennt, Lehrer, Schüler und Familie (wie der Stammbaum im Tanach)
