@@ -16,7 +16,7 @@ const inputs = {}, written = {};
 const read = rel => { const buf = fs.readFileSync(path.join(APP, rel)); inputs[rel] = sha(buf); return buf; };
 function write(file, data) {
   const abs = path.join(OUT, file); fs.mkdirSync(path.dirname(abs), { recursive: true });
-  const buf = Buffer.from(typeof data === 'string' ? data : JSON.stringify(data, null, 1) + '\n');
+  const buf = Buffer.isBuffer(data) ? data : Buffer.from(typeof data === 'string' ? data : JSON.stringify(data, null, 1) + '\n');
   fs.writeFileSync(abs, buf); written[file] = sha(buf);
 }
 
