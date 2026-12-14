@@ -895,7 +895,7 @@
     }
     $('#rOut').innerHTML = vfBar + (!canonical && !passages && independent ? '<p class="muted numbering-note">Abweichende Vers-/Absatzaufteilung: Die Fassungen stehen in getrennten Spalten mit ihrer eigenen Zählung; gleiche Nummern sind keine gesicherte Zuordnung.</p>' : '') + head + body;
     window.ToseftaMaagarim.decorate($('#rOut'), view.loaded, s.path, openDict,
-      (head,source)=>wordCardsUI.openCorpusForms(head,false,'card',null,source));
+      (head,source)=>wordCardsUI.openCorpusForms(head,false,'card',null,source), mishnahMorphUI);
     window.MidrashRabbah.decorate($('#rOut'), view.loaded, s.path, mishnahMorphUI);
     mishnahMorphUI.refresh().finally(()=>mishnahNotesUI.refresh());
     if ($('#rOut .cell[data-gt]')) setTimeout(() => loadGM().catch(() => {}), 300); // Septuaginta-Morphologie schon laden, damit das Wort-Popup sofort da ist

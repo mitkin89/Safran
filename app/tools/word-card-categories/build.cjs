@@ -170,7 +170,7 @@ const MT = D.mishnah, renderCode = (loc, token) => { const tr = MT?.translations
 const LV = dict('e8d290b744f6'), levy = new Map(), levyGloss = new Map();
 LV.heads.forEach((hs, i) => {
   const t = LV.html[i].replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
-  const lead = t.split(' ')[0].replace(/[‎,]/g, '');
+  const lead = (t.replace(/[\u200e\u200f]/g, '').trim().split(' ')[0] || '').replace(/,/g, ''); // Stichwort (ohne Richtungszeichen am Anfang)
   let def = t.slice(t.indexOf(' ') + 1).replace(/^([^A-ZÄÖÜ]*?)\b(?:m|f|n|pl|adj|Adj|Plur|masc|fem)\.\s*/, '').replace(/\([^)]*\)/g, ' ');
   const stop = def.search(/[\u05d0-\u05ea]|\b(?:[A-Z][a-z]{0,6}\.\s*(?:[IVX]+|\d))|\bs\. d\.|\bvgl\./); if (stop >= 0) def = def.slice(0, stop);
   def = def.split(/—|\b2\)/)[0]; // nur die erste Bedeutung
@@ -183,7 +183,7 @@ LV.heads.forEach((hs, i) => {
   const votes = new Map(); for (const w of nouns.slice(0, 3)) { const c = deCat.get(deStem(w)); if (c && concrete(c)) votes.set(c, (votes.get(c) || 0) + 1); }
   for (const h of hs) { const k = fold(h); if (k.length < 2 || !heads.has(k)) continue;
     const g = gloss.replace(/^(?:Adj\.?|eig\.|N\. a\.)\s*/, '').replace(/(?:[;,]\s*|\s)(?:u|insbes|zuw|gew|vgl|s|bes|übrtr|trop)\.?$/, '').trim();
-    if (g.length <= 60 && /^[A-ZÄÖÜa-zäöü]/.test(g) && /[A-Za-zäöüß]{4,}/.test(g) && !levyGloss.has(k)) levyGloss.set(k, {p: pointed(lead) ? pointing(lead) : '', g});
+    if (g.length <= 60 && /^[A-ZÄÖÜa-zäöü]/.test(g) && /[A-Za-zäöüß]{4,}/.test(g)) { const x = levyGloss.get(k); if (!x) levyGloss.set(k, {p: pointed(lead) ? pointing(lead) : '', g, all: [[pointed(lead) ? pointing(lead) : '', g]]}); else if (x.all.length < 6) x.all.push([pointed(lead) ? pointing(lead) : '', g]); }
     if (!votes.size) continue; const a = levy.get(k) || []; a.push({p: pointed(lead) ? pointing(lead) : '', votes}); levy.set(k, a); }
 });
 const levyCode = (k, spell) => { const all = levy.get(k) || [], same = all.filter(x => x.p && spell.has(x.p)), use = same.length ? same : spell.size ? all.filter(x => !x.p) : all;
@@ -221,7 +221,8 @@ const jastrowCode = (k, spell) => { const all = jastrow.get(k) || [], same = all
 const isPlantCode = c => c.startsWith('001003') || c.startsWith('001004003');
 
 // Levys erste Bedeutungsangabe als Kurzbedeutung (dg) für Grundformen ohne Mischna-Bedeutung (z. B. Wörter nur der Tosefta)
-for (const [k, x] of levyGloss) (out[k] ||= {}).dg = x.g;
+// Mehrere Levy-Artikel derselben Schreibung (כְּפַר Dorf, כֹּפֶר Lösegeld): alle mit Punktierung (dgs); die Anzeige wählt nach der Punktierung
+for (const [k, x] of levyGloss) { (out[k] ||= {}).dg = x.g; if (x.p) out[k].dp = x.p; if (x.all.length > 1 && new Set(x.all.map(a => a[1])).size > 1) out[k].dgs = x.all; }
 // 5e. Lieberman (Tosefta Kifschuta): geprüfte Liste seiner Bestimmungen (lieberman-review.json), je Grundform mit Stelle
 const LB = JSON.parse(fs.readFileSync(path.join(__dirname, 'lieberman-review.json'), 'utf8'));
 let lbN = 0; for (const [tr, ref, head, id, gr, cat] of LB.entries) { const k = fold(head); if (!k) continue; const w = out[k] || (out[k] = {});
