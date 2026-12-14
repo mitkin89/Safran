@@ -1,8 +1,13 @@
-// Positional Academy evidence for the Hebrew Sefaria Midrash Rabbah export.
+// Positional Academy evidence for Midrash Rabbah and the Jerusalem Talmud.
 window.MidrashRabbah = (() => {
   const titles = new Set(['Bereshit', 'Shemot', 'Vayikra', 'Bamidbar', 'Devarim', 'Shir HaShirim',
     'Ruth', 'Esther', 'Kohelet', 'Eikhah'].map(name => name + ' Rabbah'));
   const pending = new Map(), editions = new WeakMap();
+  const jerusalem = /^Jerusalem Talmud ([A-Za-z]+(?: [A-Za-z]+)*)$/;
+  const notes = {
+    language: 'Ma’agarim kennzeichnet dieses Wort als aramäisch, arabisch oder ähnlich. Eine Grundform ist hier nicht angegeben.',
+    quote: 'Ma’agarim führt dieses Wort als Teil eines Zitats ohne eigene Lemmabestimmung.'
+  };
   let popup;
   const gapNotes = {
     bounded: 'Zuordnungsvorschlag zwischen zwei benachbarten Parallelbelegen. Beide Textfassungen stützen die Wortfolge.',
@@ -16,10 +21,14 @@ window.MidrashRabbah = (() => {
   };
   async function load(doc, lazy) {
     const title = doc.entry?.title;
-    if (doc.entry?.kind !== 'he' || !titles.has(title) || !doc.textHash || editions.has(doc)) return;
+    if (doc.entry?.kind !== 'he' || !doc.textHash || editions.has(doc)) return;
+    const tractate = jerusalem.exec(title)?.[1];
+    if (!tractate && !titles.has(title)) return;
     if (!pending.has(title)) {
-      const slug = title.slice(0, -6).toLowerCase().replaceAll(' ', '-');
-      pending.set(title, lazy('midrash-rabbah-maagarim/' + slug + '.js', () => window.MIDRASH_RABBAH_BOOKS?.[title])
+      const slug = (tractate || title.slice(0, -6)).toLowerCase().replaceAll(' ', '-');
+      const folder = tractate ? 'yerushalmi-maagarim' : 'midrash-rabbah-maagarim';
+      const lookup = () => (tractate ? window.YERUSHALMI_BOOKS : window.MIDRASH_RABBAH_BOOKS)?.[title];
+      pending.set(title, lazy(folder + '/' + slug + '.js', lookup)
         .catch(() => { pending.delete(title); return null; }));
     }
     const book = await pending.get(title);
@@ -35,7 +44,8 @@ window.MidrashRabbah = (() => {
     const dialog = el('dialog', '');
     popup = dialog;
     dialog.className = 'tosefta-word-dialog';
-    dialog.setAttribute('aria-label', 'Wortbestimmung · Midrasch Rabba');
+    const tractate = jerusalem.exec(book.title)?.[1];
+    dialog.setAttribute('aria-label', tractate ? 'Wortbestimmung · Jeruschalmi' : 'Wortbestimmung · Midrasch Rabba');
     const heading = el('h2', button.textContent);
     heading.dir = 'rtl';
     dialog.append(heading);
@@ -43,7 +53,8 @@ window.MidrashRabbah = (() => {
       const [reading, passage, position, id] = record ? record.slice(1) : example;
       const [work, mm] = book.passages[passage];
       const sourceTitle = example?.[5];
-      dialog.append(el('h3', 'Ma’agarim · ' + (sourceTitle || book.title)));
+      const workTitle = tractate ? 'Jeruschalmi ' + tractate + ' · Handschrift Leiden' : sourceTitle || book.title;
+      dialog.append(el('h3', 'Ma’agarim · ' + workTitle));
       const list = el('ul', '');
       const [targetForm, analyses, sourceForm, rule] = book.readings[reading];
       if (example) {
@@ -65,9 +76,10 @@ window.MidrashRabbah = (() => {
           : 'Sefaria: „in ihr“ (בה). Ma’agarim: „in ihm“ (בו).'),
           el('p', 'Wörterbucheintrag zur Ma’agarim-Lesart'));
       }
-      for (const [label] of analyses) {
+      for (const [label, , root] of analyses) {
         const item = el('li', label);
         item.dir = 'rtl';
+        if (root) item.append(el('small', 'Wurzeleintrag'), el('span', root));
         list.append(item);
       }
       const link = el('a', (example ? 'Vergleichsbeleg ' : 'Wortbeleg ') + id + ' in Ma’agarim öffnen');
@@ -81,8 +93,12 @@ window.MidrashRabbah = (() => {
       };
       const status = sourceForm ? 'Zuordnungsvorschlag aus dem Vergleich der Schreibweisen im Kontext.'
         : 'Maschinell anhand des Wortlauts und Kontexts zugeordnet.';
-      dialog.append(list);
-      if (!example) dialog.append(el('p', rule === 'pronoun' ? 'Parallelstelle maschinell anhand der Nachbarwörter vorgeschlagen.' : gapNotes[rule] || status));
+      if (notes[rule]) {
+        dialog.append(el('p', notes[rule]));
+      } else {
+        dialog.append(list);
+        if (!example) dialog.append(el('p', rule === 'pronoun' ? 'Parallelstelle maschinell anhand der Nachbarwörter vorgeschlagen.' : gapNotes[rule] || status));
+      }
       dialog.append(link);
     } else {
       dialog.append(el('p', 'Für dieses Wort ist die Zuordnung zu einem Ma’agarim-Lemma offen.'));
@@ -122,18 +138,23 @@ window.MidrashRabbah = (() => {
       if ((hash >>> 0) !== unit[1] || unit[2].some(([i, r]) => tokens[i]?.key !== book.readings[r][0])) continue;
       txt.dataset.rabbahReady = '1';
       const evidence = new Map(unit[2].map(r => [r[0], r]));
-      for (let i = tokens.length - 1; i >= 0; i--) {
+      // Build one fragment per text node. Thousands of live ranges for a
+      // Talmud chapter otherwise have to be adjusted on every insertion.
+      let fragment, cursor;
+      for (let i = unit[3] || 0; i < tokens.length; i++) {
         const {node, offset, word} = tokens[i];
         if (node.parentElement.closest('a,button')) continue;
-        const range = document.createRange();
-        range.setStart(node, offset);
-        range.setEnd(node, offset + word.length);
+        if (!fragment) {
+          fragment = document.createDocumentFragment();
+          cursor = 0;
+        }
         const button = el('button', word);
         button.type = 'button';
         button.className = 'rabbah-word';
         button.setAttribute('aria-haspopup', 'dialog');
         const record = evidence.get(i);
         button.title = record ? 'Ma’agarim-Wortbeleg' : 'Lemmazuordnung offen';
+        if (record && notes[book.readings[record[1]][3]]) button.title = notes[book.readings[record[1]][3]];
         const form = word.normalize('NFD');
         const example = !record && (book.formExamples?.[form] || book.crossWorkExamples?.[form]);
         if (example) button.title = example[5] ? 'Vergleichsbeleg aus ' + example[5] : 'Mögliche Grundform · Vergleichsbeleg';
@@ -145,8 +166,13 @@ window.MidrashRabbah = (() => {
           event.stopPropagation();
           show(button, book, record, example);
         };
-        range.deleteContents();
-        range.insertNode(button);
+        fragment.append(node.data.slice(cursor, offset), button);
+        cursor = offset + word.length;
+        if (tokens[i + 1]?.node !== node) {
+          fragment.append(node.data.slice(cursor));
+          node.replaceWith(fragment);
+          fragment = null;
+        }
       }
     }
   }
