@@ -57,27 +57,42 @@ window.LibraryWordCards = (() => {
     for(const b of head_.querySelectorAll('.fmCats .fmCat'))b.addEventListener('click',()=>b.dataset.code?host.openThings?.(b.dataset.code):b.dataset.sref&&host.jumpTo(b.dataset.sref));
     for(const a of head_.querySelectorAll('.fmLbRef'))a.addEventListener('click',ev=>{if(window.api?.openExternal){ev.preventDefault();window.api.openExternal(a.href);}});
   }
-  // Eigennamen in Mischna und Tosefta: Bachers Kapitel über den Gelehrten (bacher-rabbis-data.js, aus Guttmanns Register);
-  // zuerst Gelehrte, die nur so heißen (רבי עקיבא), dann solche mit Zusatz (רבי אבא בר כהנא)
+  // Eigennamen in Mischna und Tosefta: die Gelehrten dieses Namens, nach der Zeit geordnet – Generation nach Sefarias Personendaten
+  // (rabbis-data.js), sonst nach Bachers Band und Kapitel (bacher-rabbis-data.js, Guttmanns Register); dazu Bachers Kapitel und,
+  // wo Sefaria sie nennt, Lehrer, Schüler und Familie (wie der Stammbaum im Tanach)
+  const RB_GEN = g => { const m = /^([ZTA])(\d)?/.exec(g || ''); if (!m) return null; return g === 'TA' ? 6.5 : m[1] === 'Z' ? +m[2] / 10 : m[1] === 'T' ? +m[2] : 7 + +m[2]; };
+  const RB_VOL = { 'Ag. d. Tann. I': 2.5, 'Ag. d. Tann. II': 4.5, 'Ag. d. pal. Am. I': 8, 'Ag. d. bab. Am.': 9.5, 'Ag. d. pal. Am. II': 9.6, 'Ag. d. pal. Am. III': 11 };
+  const rbGenLabel = g => { if (!g) return ''; const t = I18N.t; if (g === 'TA') return t('Übergang Tannaiten/Amoräer');
+    return g.split('/').map(x => { const m = /^([ZTA])(\d)/.exec(x); return m ? t(m[1] === 'Z' ? '{}. Paar (Zugot)' : m[1] === 'T' ? '{}. Gen. Tannaiten' : '{}. Gen. Amoräer', m[2]) : x; }).join(' / '); };
   async function corpusBacher(head,token){
-    const fold=s=>String(s||'').normalize('NFD').replace(/[^א-ת ]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]).replace(/[אה](?= |$)/g,'א').trim(); // עקיבה = עקיבא
-    const R=await lazyScript('bacher-rabbis-data.js',()=>window.BACHER_RABBIS).catch(()=>null);
-    const h=fold(head),head_=host.$('#fmHead');if(!R||!h||h.includes(' ')||token!==wcToken||!head_||head_.querySelector('.fmBacher'))return;
-    const TITLE=/^(רבי|רבן|רב|מר)$/,exact=[],other=[],seen=new Set();
-    for(const [he,i] of R.he){
-      const ws=fold(he).split(' ').filter(w=>!TITLE.test(w));
-      if(!ws.includes(h))continue;
-      if(seen.has(i))continue;seen.add(i);
-      (ws.length===1?exact:other).push([he,i]);
-    }
-    if(!exact.length&&!other.length)return;
+    const fold=s=>String(s||'').normalize('NFD').replace(/[^א-ת ]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]).replace(/[אה](?= |$)/g,'א').replace(/ בר /g,' בן ').trim(); // עקיבה = עקיבא
+    const [B,S]=await Promise.all([lazyScript('bacher-rabbis-data.js',()=>window.BACHER_RABBIS).catch(()=>null),lazyScript('rabbis-data.js',()=>window.RABBIS).catch(()=>null)]);
+    const h=fold(head),head_=host.$('#fmHead');if((!B&&!S)||!h||h.includes(' ')||token!==wcToken||!head_||head_.querySelector('.fmBacher'))return;
+    const TITLE=/^(רבי|רבן|רב|מר|אבא)$/,words=he=>fold(he).split(' ').filter(w=>w&&!TITLE.test(w)),key=he=>words(he).join(' ');
+    // Personen: Sefaria-Einträge (über alle hebräischen Namen) und Bachers Kapitel, über den Namen zusammengeführt
+    const people=[],bySef=new Map(),byKey=new Map();
+    if(S)S.forEach((r,i)=>{const names=[r[1],...r[4]].filter(Boolean);if(!names.some(n=>words(n).includes(h)))return;const p={sef:i,names,bacher:null};people.push(p);bySef.set(i,p);for(const n of names)byKey.set(key(n),p);});
+    if(B){const seen=new Set();for(const [he,i] of B.he){if(seen.has(i)||!words(he).includes(h))continue;seen.add(i);const p=byKey.get(key(he));if(p&&!p.bacher){p.bacher=i;continue;}if(!p)people.push({sef:null,names:[he],bacher:i});}}
+    if(!people.length)return;
     const e=host.esc,t=I18N.t;
-    const btn=([he,i])=>{const P=R.p[i];return P[2].map(([ref,lab])=>`<button type="button" class="fmCat fmCatBook" data-sref="${e(ref)}" title="${e(he+' · '+lab)}">${e(P[0])} <small class="muted">${e(lab)}</small></button>`).join(' ');};
-    const more=other.length>4?` <small class="muted">${e(t('+{} weitere',other.length-4))}</small>`:'';
-    const html=`<span class="fmCats fmBacher"><span class="fmCatSrc" title="${e(t('Bachers Kapitel über den Gelehrten (Agada der Tannaiten bzw. Amoräer), nach Guttmanns Namenregister'))}">${e(t('bei Bacher'))}:</span> `
-      +(exact.length?exact.map(btn).join(' '):'')+(exact.length&&other.length?` <span class="muted">·</span> `:'')+(other.length?`<span class="muted">${e(t(exact.length?'mit Zusatz':'Gelehrte mit diesem Namen'))}:</span> `+other.slice(0,4).map(btn).join(' ')+more:'')+`</span>`;
-    head_.insertAdjacentHTML('beforeend',html);
-    for(const b of head_.querySelectorAll('.fmBacher .fmCat'))b.addEventListener('click',()=>host.jumpTo(b.dataset.sref));
+    for(const p of people){const r=p.sef!=null?S[p.sef]:null,bp=p.bacher!=null?B.p[p.bacher]:null;
+      p.name=bp?bp[0]:(r&&r[2]||r&&r[1]||p.names[0]);p.gen=r?r[3]:'';
+      const ch=bp?+(/(\d+)(?::\d+)?$/.exec(bp[2][0][0])||[0,0])[1]:0;
+      p.sort=RB_GEN(p.gen)??(bp?(RB_VOL[bp[2][0][1]]??9)+ch/1000:99);p.only=words(p.names[0]).length===1;p.first=p.names.some(n=>words(n)[0]===h);p.rel=r&&(r[5].length||r[6].length||r[7].length);}
+    people.sort((a,b)=>(b.first-a.first)||a.sort-b.sort||(b.only-a.only));
+    const own=people.filter(p=>p.first),sons=people.filter(p=>!p.first); // „Josua“ selbst – „… b. Josua“ (Vatersname)
+    const bacherBtns=p=>p.bacher==null?'':B.p[p.bacher][2].slice(0,1).map(([ref,lab])=>` <button type="button" class="fmCat fmCatBook" data-sref="${e(ref)}" title="${e(t('Bachers Kapitel über den Gelehrten'))}">${e(lab)}</button>`).join('');
+    const nm=i=>{const r=S[i];return `<span title="${e(r[1])}">${e(r[2]||r[1])}</span>${r[3]?` <small class="muted">${e(r[3])}</small>`:''}`;};
+    const REL={'child-of':'Sohn/Tochter von','parent-of':'Vater/Mutter von','sibling-of':'Geschwister','spouse-of':'Ehe mit','child-in-law-of':'Schwiegersohn/-tochter von','parent-in-law-of':'Schwiegervater/-mutter von','ancestor-of':'Vorfahr von','descendant-of':'Nachkomme von'};
+    const tree=p=>{const r=S[p.sef],row=(k,v)=>`<div class="psFRow"><span class="psFKey muted">${e(t(k))}</span><div class="psFVal">${v}</div></div>`,list=xs=>xs.map(nm).join('<span class="psSep">·</span>');
+      const fam={};for(const [rel,j] of r[7])(fam[rel]||=[]).push(j);
+      return `<div class="psFam rbFam">`+(r[5].length?row('Lehrer',list(r[5])):'')+Object.entries(fam).map(([k,v])=>row(REL[k]||k,list(v))).join('')+(r[6].length?row('Schüler',list(r[6].slice(0,12))+(r[6].length>12?` <small class="muted">${e(t('+{} weitere',r[6].length-12))}</small>`:'')):'')+`</div>`;};
+    const item=p=>{const g=rbGenLabel(p.gen);const top=`<span class="rbName">${e(p.name)}</span>${g?` <small class="muted">· ${e(g)}</small>`:''}${bacherBtns(p)}`;
+      return p.rel?`<details class="rbItem"><summary>${top} <small class="muted">· ${e(t('Lehrer und Schüler'))}</small></summary>${tree(p)}</details>`:`<div class="rbItem">${top}</div>`;};
+    const shown=own.slice(0,8),rest=own.length-shown.length;
+    const sonsHtml=sons.length?`<div class="rbItem muted">${e(t('als Vatersname'))}: ${sons.slice(0,6).map(p=>e(p.name)+bacherBtns(p)).join('<span class="psSep">·</span>')}${sons.length>6?' '+e(t('+{} weitere',sons.length-6)):''}</div>`:'';
+    head_.insertAdjacentHTML('beforeend',`<div class="fmBacher rbList"><div class="fmCatSrc" title="${e(t('Generation nach Sefarias Personendaten, sonst nach Bachers Band und Kapitel; Lehrer, Schüler und Familie nach Sefaria'))}">${e(t(own.length>1?'Gelehrte dieses Namens, nach der Zeit':'Der Gelehrte'))}:</div>${shown.map(item).join('')}${rest?`<div class="muted">${e(t('+{} weitere',rest))}</div>`:''}${sonsHtml}</div>`);
+    for(const b of head_.querySelectorAll('.fmBacher .fmCat'))b.addEventListener('click',ev=>{ev.preventDefault();host.jumpTo(b.dataset.sref);});
   }
   // Wie die deutschen Übersetzer das Wort meist wiedergeben (lemma-de.js, nur wo die maschinelle Kurzbedeutung dort kaum vorkommt)
   const usualDe = lemma => { const x = I18N.lang === 'de' && window.LEMMA_DE && window.LEMMA_DE[lemma]; return x ? `<span class="fmUsual muted" title="${host.esc(`Häufigste Wiedergabe bei Zunz, Philippson und Breuer: ${x[1]} von ${x[2]} Belegen. Die Kurzbedeutung davor ist maschinell aus dem englischen Lexikon (BDB) übersetzt.`)}">· meist übersetzt: ${host.esc(x[0])}</span>` : ''; };

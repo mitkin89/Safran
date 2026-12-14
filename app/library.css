@@ -3854,3 +3854,10 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #fmHead .fmCats .fmCatSrc { color: var(--muted); }
 #apBody .apThSub2 { display: flex; flex-wrap: wrap; gap: 4px; align-items: baseline; width: 100%; }
 #apBody .apThSubL { font-size: 12px; min-width: 7em; }
+#fmHead .rbList { flex-basis: 100%; margin: 6px 0 2px; font-size: 14px; line-height: 1.55; }
+#fmHead .rbList .rbItem { margin: 2px 0; }
+#fmHead .rbList summary { cursor: pointer; }
+#fmHead .rbList .rbName { font-weight: 600; }
+#fmHead .rbList .psFam { margin: 4px 0 6px 18px; display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 12px; row-gap: 3px; }
+#fmHead .rbList .psFRow { display: contents; }
+#fmHead .rbList .psSep { margin: 0 6px; opacity: .5; }
