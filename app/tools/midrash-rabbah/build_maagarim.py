@@ -47,11 +47,15 @@ def units(text, path=()):
             yield from units(child, (*path, i))
 
 
-def words(text):
+def visible_pieces(text):
     fragment = html.fragment_fromstring(text, create_parent='div')
     for node in fragment.xpath('.//small|.//sup|.//*[@class="footnote"]'):
         node.drop_tree()
-    return [word for piece in fragment.itertext() for word in TOKEN.findall(piece)]
+    yield from fragment.itertext()
+
+
+def words(text):
+    return [word for piece in visible_pieces(text) for word in TOKEN.findall(piece)]
 
 
 def fingerprint(keys):

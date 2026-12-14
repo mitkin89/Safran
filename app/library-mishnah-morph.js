@@ -60,7 +60,7 @@ window.LibraryMishnahMorph=(()=>{
   });
   return rows.length?`<section class="mhm-interlinear"><h4>${esc(t('Deutsche Interlinearzuordnung'))}</h4>${rows.join('')}</section>`:'';
  }
- function create({$,esc,getView,load,openDict,closeOther,openExternal,openPassage,openWordCard}){
+ function create({$,esc,getView,load,openDict,closeOther,openExternal,openPassage,openWordCard,openBavliAnchor,openQumranWord}){
   let data=null,dictionaryData=null,selectedImages=null,generation=0,popup=null,anchor=null,formsDialog=null,formsAnchor=null;
   const pending=new Map(),records=new WeakMap(),t=(s,...args)=>window.I18N?.t(s,...args)??s;
   const api=()=>window.MishnahMorph;
@@ -252,6 +252,23 @@ window.LibraryMishnahMorph=(()=>{
     if(prev&&/^[ודלש]?(ר'|רבי|ברבי|רב|רבן|מר|בר|בן)$/.test(p)&&w.length>1&&!/^(אמר|בר|בן|רבי|רב)$/.test(w)){
      popup.querySelector('.mhm-actions')?.insertAdjacentHTML('afterbegin',`<button type="button" data-mhm-sage>${esc(t('Gelehrter'))} · <bdi lang="he" dir="rtl">${esc(w)}</bdi></button>`);
      popup.querySelector('[data-mhm-sage]')?.addEventListener('click',ev=>{ev.stopPropagation();close();openWordCard(w,{gloss:'',morph:'HNp',dictionaries:rabbinicScope()});});}}
+   if(openQumranWord&&word.classList.contains('rabbah-word')){
+    const parts=[...word.querySelectorAll('.wq[data-m]')];
+    const parent=word.closest('.wq[data-m]');
+    if(parent)parts.unshift(parent);
+    for(const part of parts){
+     const button=document.createElement('button');
+     button.type='button';button.textContent='ETCBC · '+part.textContent;
+     button.onclick=()=>{close();openQumranWord(part);};
+     popup.querySelector('.mhm-actions').append(button);
+    }
+   }
+   if(word.dataset.bavliAnchor&&openBavliAnchor){
+    const button=document.createElement('button');
+    button.type='button';button.textContent=t('Eigene Morphologie · Berakhot 2a–10b');
+    button.onclick=()=>{close();openBavliAnchor(word,word.dataset.bavliAnchor);};
+    popup.querySelector('.mhm-actions').append(button);
+   }
    const interlinear=germanInterlinearSection(word,esc,t);if(interlinear)(popup.querySelector('.mhm-badge')||popup.querySelector('.mhm-top'))?.insertAdjacentHTML('afterend',interlinear);
    const notes=window.LibraryMishnahAnnotations?.section(word,esc);if(notes)(popup.querySelector('.mhm-badge')||popup.querySelector('.mhm-top'))?.insertAdjacentHTML('afterend',notes);
    document.body.append(popup);position();

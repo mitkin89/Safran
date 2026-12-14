@@ -164,8 +164,8 @@ def forced_pairs(a, b):
     return [pairs[0] for _, pairs in sorted(by_rank.items()) if len(pairs) == 1]
 
 
-def align(a, b):
-    chain = anchors(a, b)
+def align(a, b, *, anchor_size=6):
+    chain = anchors(a, b, anchor_size)
     result = dict(chain)
     for (i, j), (x, y) in zip([(-1, -1)] + chain, chain + [(len(a), len(b))]):
         na, nb = x - i - 1, y - j - 1

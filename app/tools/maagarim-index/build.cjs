@@ -5,7 +5,8 @@ const fs = require('node:fs'), path = require('node:path');
 const app = path.resolve(__dirname, '../..');
 const output = path.join(app, 'maagarim-index');
 const books = [], units = [], checks = [], entries = new Map(), roots = new Map();
-const corpora = ['yerushalmi', 'mishneh-torah', 'midrash-rabbah'];
+const corpora = ['yerushalmi', 'mishneh-torah', 'midrash-rabbah', 'halakhic-midrash',
+  'aggadic-midrash', 'minor-tractates', 'other-hebrew', 'bavli', 'supplement', 'qumran'];
 for (const corpus of corpora) {
   const dir = path.join(app, corpus + '-maagarim');
   const files = fs.readdirSync(dir).filter(f => f.endsWith('.js')).sort();

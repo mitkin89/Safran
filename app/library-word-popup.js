@@ -5,7 +5,7 @@ window.LibraryWordPopup = (() => {
     openDict, lemIdsFor, matchSyriacAnalysis, canOpenCard, loadForms, openSForms, openForms, openGForms, openTForms, gSearchAll, jumpTo, getHover, jumpSyntax }) {
   // OSHB-Texte: Klick auf ein Wort zeigt Lemma, Stamm, Zeit und Form; „Im Wörterbuch“ schlägt das Lemma nach
   let wpop = null;
-  const closeWpop = () => { gTok++; if (wpop) { getHover?.()?.hideWithin(wpop); wpop.remove(); wpop = null; } $$('.tc-ps-word.sel, #rOut .syw.sel, #rOut .w.sel, #rOut .wt.sel, #rOut .wq.sel, #rOut .wa.sel, #rOut .wg.sel, #bavliInterlinear .bil-heword.sel').forEach(x => x.classList.remove('sel')); gSel = null; clearSyntaxMarks(); try { CSS.highlights.delete('gsel'); } catch { /* ältere Engine */ } };
+  const closeWpop = () => { gTok++; if (wpop) { getHover?.()?.hideWithin(wpop); wpop.remove(); wpop = null; } $$('.tc-ps-word.sel, #rOut .syw.sel, #rOut .w.sel, #rOut .rabbah-word.sel, #rOut .wt.sel, #rOut .wq.sel, #rOut .wa.sel, #rOut .wg.sel, #bavliInterlinear .bil-heword.sel').forEach(x => x.classList.remove('sel')); gSel = null; clearSyntaxMarks(); try { CSS.highlights.delete('gsel'); } catch { /* ältere Engine */ } };
   // Septuaginta (CATSS): Klick auf eine griechische Wortgruppe zeigt die hebräischen Wörter, denen sie zugeordnet ist
   const GFLAG = { z: 'Zusatz der Septuaginta (kein hebräisches Gegenstück)', m: 'Minus der Septuaginta (hebräisches Wort ohne griechisches Gegenstück)', d: 'Doublette: ein hebräisches Wort ist doppelt übersetzt', i: 'Infinitivus absolutus im Hebräischen', t: 'Transliteriertes hebräisches Wort', v: 'Griechisches Präverb für eine hebräische Präposition', s: 'Komparativ/Superlativ (hebr. מ)', u: 'Gegenstück steht an anderer Stelle im Vers (Umstellung oder Verteilung)' };
   // x (optional, mit Morphologie): { rows: HTML der Wort-Bestimmungen, buttons: HTML, word, at: Element/Range zum Ausrichten, on: Klick-Behandlung }
@@ -249,6 +249,15 @@ window.LibraryWordPopup = (() => {
       }
       const matched = B.matchWords(D, `Berakhot ${page}:${verse}`, tokens);
       if (!matched) continue; // Andere Textfassung: keine bloße Positionszuordnung erzwingen.
+      // Maʾagarim has already made these words interactive. Keep the
+      // independent Berakhot analysis available without nesting two buttons.
+      if (text.dataset.rabbahReady) {
+        nodes.forEach(({nd},i) => {
+          const word = nd.parentElement.closest('.rabbah-word');
+          if (word) word.dataset.bavliAnchor = page + ':' + verse + '/' + matched[i].token;
+        });
+        continue;
+      }
       for (let i = nodes.length - 1; i >= 0; i--) {
         const { nd, start, end } = nodes[i], occurrence = matched[i];
         const word = start ? nd.splitText(start) : nd;
@@ -525,6 +534,7 @@ window.LibraryWordPopup = (() => {
 
   function showReaderWord(e,force=false) {
     if(force)closeWpop();
+    else if(e.target.closest('.rabbah-word'))return;
     // The interlinear controller opens Samaritan words with their own IDs.
     // Do not invalidate its pending lazy morphology load in this handler.
     const smr=e.target.closest('.smr-word');if(smr)return force?showSamaritanWord(smr):undefined;

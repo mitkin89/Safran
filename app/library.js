@@ -1209,6 +1209,7 @@
   // end-reader-module:word-cards
 
   const mishnahMorphUI=window.LibraryMishnahMorph.create({
+    openBavliAnchor,openQumranWord:wordPopupUI.openQumranWord,
     openWordCard:(head,source)=>wordCardsUI.openCorpusForms(head,false,'card',null,source),
     openPassage(rel,chapter,mishnah){
       if(view?.selected.has(rel))return loadView({sectionPath:[chapter-1],rowLabel:String(mishnah)});

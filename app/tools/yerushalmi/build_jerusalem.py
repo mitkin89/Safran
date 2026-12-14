@@ -79,7 +79,7 @@ def read_page(cache, work, page):
     return total, blocks
 
 
-def academy_rows(cache, work, required_witness=None):
+def academy_rows(cache, work, required_witness=None, *, on_marker=None):
     # Alternate witnesses are interleaved paragraph by paragraph. Only compare
     # the requested witness, preserving source positions before filtering.
     seen = set()
@@ -102,6 +102,9 @@ def academy_rows(cache, work, required_witness=None):
                     seen.add((mm, pos))
                     items = [(span.get(f'zura{i}', ''), span.get(f'erec{i}', '').strip(),
                               span.get(f'kode{i}', '0')) for i in range(int(span.get('cnt')))]
+                    if on_marker and span.get('kode0') == '0' and not span.get('zura0', '').strip():
+                        for marker in span.iterfind('.//span[@class="mareMakomNosaf"]'):
+                            on_marker(mm, marker.text_content())
                     forms = {key(a[0]) for a in items}
                     if len(forms) != 1 or not TOKEN.fullmatch(next(iter(forms))):
                         continue
@@ -117,12 +120,12 @@ def source_words(cache, work):
     return rows
 
 
-def match(local, rows, *, compare_passages=False):
+def match(local, rows, *, compare_passages=False, anchor_size=6):
     # Keep quotations and Aramaic passages as context even without lexical analysis.
     source = [r[:4] for r in rows]
     surfaces = [key(items[0][0]) for _, _, _, items in source]
     keys = [expanded_form(form, row[3]) for form, row in zip(surfaces, source)]
-    matches = align([t[3] for t in local], keys)
+    matches = align([t[3] for t in local], keys, anchor_size=anchor_size)
     matches.update(spelling_matches(local, source, keys, matches))
     matches.update((i, j) for i, j, _ in nearby_matches(local, source, keys, matches))
     if compare_passages:
@@ -165,13 +168,16 @@ def build(cache, work, name, export):
 
 
 def build_edition(doc, work, rows, export, *, separate_mishnah=False, witnesses=None,
-                  compare_passages=False, comparison_key=key):
+                  compare_passages=False, comparison_key=key, matcher=None, classifier=classify, exclude=None,
+                  passage_works=None, select=None, tokenize=words, row_sources=None):
     title = doc['title']
     text_hash = hashlib.sha256(compact(doc['text']).encode()).hexdigest()
     book = dict(title=title, textHash=text_hash, units={}, passages=[], readings=[])
     target, local = [], []
     for path, text in units(doc['text']):
-        forms = words(text)
+        if select and not select(path, text):
+            continue
+        forms = tokenize(text)
         if not forms:
             continue
         tokens = [key(w) for w in forms]
@@ -183,19 +189,24 @@ def build_edition(doc, work, rows, export, *, separate_mishnah=False, witnesses=
         start = 1 if heading else 0
         if not preface:
             book['units'][address] = [len(tokens), fingerprint(tokens), [], start]
-        ref = ':'.join(str(p + 1) for p in path)
+        ref = ':'.join(str(p + 1) if isinstance(p, int) else p for p in path if p != '')
+        excluded = exclude(text) if exclude else ()
         for n in range(start, len(tokens)):
             target.append((ref, n - start + 1, forms[n], None if preface else len(local)))
             if not preface:
-                local.append((address, n, path[0], comparison_key(forms[n]), forms[n]))
-    matches = match(local, rows, compare_passages=compare_passages)
+                comparison = '' if n in excluded else comparison_key(forms[n])
+                local.append((address, n, path[0], comparison, forms[n]))
+    matches = matcher(local, rows) if matcher else match(local, rows, compare_passages=compare_passages)
     readings, passages, counts = {}, {}, Counter()
     for ref, number, word, i in target:
         row = rows[matches[i]] if i in matches else None
+        source_work = passage_works[row[0]] if row and passage_works else work
+        if row and row_sources:
+            source_work, witness = row_sources[matches[i]]
         status = MISHNAH if i is None else OPEN
         if row:
             address, n, _, token, _ = local[i]
-            status = classify(token, row)
+            status = classifier(token, row)
             if status != OPEN:
                 mm, pos, ids, items, roots = row
                 rule = {ARAM: 'language', QUOTE: 'quote', SHORT: 'abbreviation'}.get(status)
@@ -203,12 +214,15 @@ def build_edition(doc, work, rows, export, *, separate_mishnah=False, witnesses=
                 reading = (key(word), tuple((label, code, root) for (_, label, code), root in zip(items, roots)),
                            variant, rule)
                 r = readings.setdefault(reading, len(readings))
-                passage = (work, mm) if witnesses is None else (work, mm, witnesses[mm])
+                if row_sources:
+                    passage = (source_work, mm, witness)
+                else:
+                    passage = (source_work, mm) if witnesses is None else (source_work, mm, witnesses[mm])
                 p = passages.setdefault(passage, len(passages))
                 book['units'][address][2].append([n, r, p, pos, int(ids[0])])
         counts[status] += 1
         if export:
-            export.word(ref, number, word, status, work, row if status != OPEN else None)
+            export.word(ref, number, word, status, source_work, row if status != OPEN else None)
     book['passages'] = list(passages)
     book['readings'] = list(readings)
     if not counts[EXACT]:

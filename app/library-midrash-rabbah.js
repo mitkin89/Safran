@@ -1,10 +1,56 @@
-// Positional Academy evidence for Midrash Rabbah, the Jerusalem Talmud and Mishneh Torah.
+// Load positional Academy evidence for the matching Hebrew edition.
 window.MidrashRabbah = (() => {
   const titles = new Set(['Bereshit', 'Shemot', 'Vayikra', 'Bamidbar', 'Devarim', 'Shir HaShirim',
     'Ruth', 'Esther', 'Kohelet', 'Eikhah'].map(name => name + ' Rabbah'));
   const pending = new Map(), editions = new WeakMap();
   const jerusalem = /^Jerusalem Talmud ([A-Za-z]+(?: [A-Za-z]+)*)$/;
   const rambam = /^Mishneh Torah, ([A-Za-z][A-Za-z ,']*)$/;
+  const halakhic = new Set(['Mekhilta DeRabbi Yishmael', 'Sifra', 'Sifrei Bamidbar', 'Sifrei Devarim',
+    'Mekhilta DeRabbi Shimon Ben Yochai', 'Sifrei Zuta']);
+  const aggadic = new Set(['Pesikta DeRav Kahana', 'Midrash Shmuel', 'Midrash Mishlei', 'Midrash Tehillim',
+    'Seder Olam Rabbah', 'Tanna DeBei Eliyahu Zuta', 'Tanna DeBei Eliyahu Rabbah', 'Pirkei DeRabbi Eliezer',
+    'Pesikta Rabbati', 'Midrash Tanchuma Buber', 'Midrash Tanchuma']);
+  const minor = new Set(['Avot DeRabbi Natan', 'Avot DeRabbi Natan, Recension B', 'Tractate Soferim',
+    'Tractate Semachot', 'Tractate Kallah Rabbati', 'Tractate Kallah', 'Tractate Derekh Eretz Rabbah',
+    'Tractate Derekh Eretz Zuta']);
+  const bavli = new Set([
+    'Berakhot', 'Shabbat', 'Eruvin', 'Pesachim', 'Yoma', 'Sukkah', 'Beitzah',
+    'Rosh Hashanah', 'Taanit', 'Megillah', 'Moed Katan', 'Chagigah', 'Yevamot', 'Ketubot',
+    'Nedarim', 'Nazir', 'Sotah', 'Gittin', 'Kiddushin', 'Bava Kamma', 'Bava Metzia',
+    'Bava Batra', 'Sanhedrin', 'Makkot', 'Shevuot', 'Avodah Zarah', 'Horayot', 'Zevachim',
+    'Menachot', 'Chullin', 'Bekhorot', 'Arakhin', 'Temurah', 'Keritot', 'Meilah',
+    'Tamid', 'Niddah'
+  ]);
+  const supplements = new Set(['Halakhot Gedolot', 'Pesach Haggadah', "Megillat Ta'anit"]);
+  const scrolls = new Set([
+    'Community Rule (1QS)', 'Damascus Document (4Q266)',
+    'Damascus Document (4Q270)', 'Damascus Document (CD)',
+    'Hodayot (1QHa)', 'Jubilees (4Q216)',
+    'Jubilees (4Q223–224)', 'Pesher Habakkuk (1QpHab)',
+    'Qumran 4Q427', 'Qumran 4Q428',
+    'Qumran, further non-biblical scrolls, Cave 1', 'Qumran, further non-biblical scrolls, Cave 11',
+    'Qumran, further non-biblical scrolls, Cave 3', 'Qumran, further non-biblical scrolls, Cave 4',
+    'Reworked Pentateuch (4Q365)', 'Songs of the Sabbath Sacrifice (4Q405)',
+    'Temple Scroll (11Q19)', 'Temple Scroll (11Q20)',
+    'War Scroll (1QM)', 'War Scroll (4Q491)',
+    'Words of the Luminaries (4Q504)'
+  ]);
+  const scrollEdition = 'Qumran-Rollen, nichtbiblisch (ETCBC DSS)';
+  function collection(title) {
+    if (supplements.has(title)) return ['supplement', title];
+    if (scrolls.has(title)) return ['qumran', title];
+    if (bavli.has(title)) return ['bavli', title];
+    if (aggadic.has(title)) return ['aggadic-midrash', title];
+    if (minor.has(title)) return ['minor-tractates', title];
+    if (title === 'Ben Sira' || title === 'Kuzari' || title === 'Sefer Yetzirah') return ['other-hebrew', title];
+    if (halakhic.has(title)) return ['halakhic-midrash', title];
+    if (titles.has(title)) return ['midrash-rabbah', title.slice(0, -6)];
+    const section = rambam.exec(title)?.[1];
+    if (section) return ['mishneh-torah', section];
+    const tractate = jerusalem.exec(title)?.[1];
+    if (tractate) return ['yerushalmi', tractate];
+    return [];
+  }
   const notes = {
     language: 'Ma’agarim kennzeichnet dieses Wort als aramäisch, arabisch oder ähnlich. Eine Grundform ist hier nicht angegeben.',
     quote: 'Ma’agarim führt dieses Wort als Teil eines Zitats ohne eigene Lemmabestimmung.'
@@ -23,13 +69,12 @@ window.MidrashRabbah = (() => {
   async function load(doc, lazy) {
     const title = doc.entry?.title;
     if (doc.entry?.kind !== 'he' || !doc.textHash || editions.has(doc)) return;
-    const tractate = jerusalem.exec(title)?.[1];
-    const section = rambam.exec(title)?.[1];
-    if (!section && !tractate && !titles.has(title)) return;
+    const [corpus, name] = collection(title);
+    if (!corpus) return;
     if (!pending.has(title)) {
-      const slug = (section || tractate || title.slice(0, -6)).toLowerCase().replace(/[^a-z]+/g, '-');
-      const folder = section ? 'mishneh-torah-maagarim' : tractate ? 'yerushalmi-maagarim' : 'midrash-rabbah-maagarim';
-      const registry = section ? 'MISHNEH_TORAH_BOOKS' : tractate ? 'YERUSHALMI_BOOKS' : 'MIDRASH_RABBAH_BOOKS';
+      const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      const folder = corpus + '-maagarim';
+      const registry = corpus.toUpperCase().replaceAll('-', '_') + '_BOOKS';
       const lookup = () => window[registry]?.[title];
       pending.set(title, lazy(folder + '/' + slug + '.js', lookup)
         .catch(() => { pending.delete(title); return null; }));
@@ -58,10 +103,11 @@ window.MidrashRabbah = (() => {
     'שם חיבור':'Werktitel', 'מספר':'Zahlwort', 'קיצור או ר"ת':'Abkürzung'};
   function analysis(label, code, root) {
     // Keep homonym numbers and editorial explanations in the original label.
-    const lemma = label.match(/^[א-ת][א-ת\u0591-\u05c7׳״'’"]*/u)?.[0] || '';
+    const phrase = label.includes('[צירוף מילים]');
+    const lemma = phrase ? label.split(/\s+(?:\d|\(|\[)/)[0] : label.match(/^[א-ת][א-ת\u0591-\u05c7׳״'’"]*/u)?.[0] || '';
     const [stemKey, tenseKey] = (label.match(/\[([^\]]+)\]/)?.[1] || '')
       .normalize('NFD').replace(/[\u0591-\u05c7]/g,'').split(/,\s*/);
-    const stem = stems[stemKey], tense = tenses[tenseKey], category = categories[stemKey];
+    const stem = stems[stemKey], tense = tenses[tenseKey], category = phrase ? 'Wortgruppe' : categories[stemKey];
     const features = {lemma:[lemma]};
     if (category) features.pos = [category];
     if (stem) {
@@ -79,7 +125,7 @@ window.MidrashRabbah = (() => {
     const [work, mm, witness] = book.passages[passage];
     const [target, items, source, rule] = book.readings[reading];
     const tractate = jerusalem.exec(book.title)?.[1];
-    const corpus = tractate ? 'yerushalmi' : rambam.test(book.title) ? 'mishneh-torah' : 'midrash-rabbah';
+    const [corpus] = collection(book.title);
     const title = tractate ? 'Jeruschalmi ' + tractate : example?.[5] || book.title;
     const url = new URL('https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx');
     url.search = new URLSearchParams({mishibbur:work, mm15:mm, mismilla:position});
@@ -98,9 +144,10 @@ window.MidrashRabbah = (() => {
   }
 
   // Reader and concordance share word boundaries, exclusions and the passage fingerprint.
-  function checkedTokens(txt, unit) {
-    const walker = document.createTreeWalker(txt, NodeFilter.SHOW_TEXT), tokens = [];
-    for (let node; (node = walker.nextNode());) {
+  function checkedTokens(txt, unit, scroll = false) {
+    const walker = document.createTreeWalker(txt, NodeFilter.SHOW_TEXT);
+    const tokens = scroll ? scrollTokens(walker) : [];
+    if (!scroll) for (let node; (node = walker.nextNode());) {
       if (node.parentElement?.closest('small,sup,.note,.footnote')) continue;
       for (const m of node.data.matchAll(/[א-ת][א-ת\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7'’׳״"]*/gu)) {
         const key = m[0].normalize('NFD').replace(/[\u0591-\u05c7]/gu, '').replace(/[׳’]/gu, "'").replace(/״/gu, '"');
@@ -129,7 +176,7 @@ window.MidrashRabbah = (() => {
       // Parse in an inert template. Only escaped words reach the card.
       const template = document.createElement('template');
       template.innerHTML = html;
-      const tokens = checkedTokens(template.content, check);
+      const tokens = checkedTokens(template.content, check, catalog.books[book].corpus === 'qumran');
       return tokens?.map(({word, key}) => ({word, key}));
     }
     return async function context(hit, radius = 4) {
@@ -147,6 +194,51 @@ window.MidrashRabbah = (() => {
     };
   }
 
+  // The ETCBC reader splits prefixes from stems. Preserve those spans
+  // inside a single Academy word and keep the fragment's label out of it.
+  function scrollTokens(walker) {
+    const groups = [];
+    let current;
+    for (let node; (node = walker.nextNode());) {
+      if (node.parentElement?.closest('b,small,sup,.note,.footnote')) continue;
+      for (const m of node.data.matchAll(/[\s־]+|[^\s־]+/gu)) {
+        if (/^[\s־]/u.test(m[0])) { current = null; continue; }
+        if (!current) {
+          current = {node, offset:m.index, key:'', word:''};
+          groups.push(current);
+        }
+        current.word += m[0];
+        current.key += m[0].normalize('NFD').replace(/[\u0591-\u05c7]/gu,'').replace(/[׳’]/gu,"'").replace(/״/gu,'"');
+        current.endNode = node;
+        current.end = m.index + m[0].length;
+      }
+    }
+    return groups.filter(t=>/[א-ת]/u.test(t.key));
+  }
+
+  function bindScroll(book, records, tokens, cards, rel) {
+    // Work backwards so splitting a text node keeps the earlier offsets valid.
+    for (let j = records.length - 1; j >= 0; j--) {
+      const row = records[j];
+      const {node,offset,endNode,end} = tokens[row[0]];
+      const first = node.parentElement.closest('.wq'), last = endNode.parentElement.closest('.wq');
+      const range = document.createRange();
+      if (first && !offset) range.setStartBefore(first);
+      else range.setStart(node,offset);
+      if (last && end === endNode.length) range.setEndAfter(last);
+      else range.setEnd(endNode,end);
+      const button = document.createElement('span');
+      button.className = 'mhw rabbah-word';
+      button.tabIndex = 0;
+      button.setAttribute('role','button');
+      button.setAttribute('aria-haspopup','dialog');
+      button.title = notes[book.readings[row[1]][3]] || 'Ma’agarim-Wortbeleg';
+      button.append(range.extractContents());
+      range.insertNode(button);
+      cards.bindAcademy(button, () => card(book,row,null,rel));
+    }
+  }
+
   function decorate(root, docs, path, cards) {
     const ready = new Map(docs.filter(d => editions.has(d)).map(d => [d.entry.rel, editions.get(d)]));
     if (!ready.size) return;
@@ -158,9 +250,13 @@ window.MidrashRabbah = (() => {
       if (parts.some(p => !/^[1-9]\d*$/.test(p))) continue;
       const unit = book.units[JSON.stringify(path.concat(parts.map(p => Number(p) - 1)))];
       if (!unit) continue;
-      const tokens = checkedTokens(txt, unit);
+      const tokens = checkedTokens(txt, unit, book.scroll);
       if (!tokens || unit[2].some(([i, r]) => tokens[i]?.key !== book.readings[r][0])) continue;
       txt.dataset.rabbahReady = '1';
+      if (book.scroll) {
+        bindScroll(book,unit[2],tokens,cards,cell.dataset.rel);
+        continue;
+      }
       const evidence = new Map(unit[2].map(r => [r[0], r]));
       // Build one fragment per text node. Thousands of live ranges for a
       // Talmud chapter otherwise have to be adjusted on every insertion.
@@ -199,7 +295,10 @@ window.MidrashRabbah = (() => {
   }
   // Load just the slices for the selected Academy entry and its attested root.
   // The key is the Academy ID, so homographs do not merge on consonants.
-  const names = {'mishneh-torah':'Mischne Tora', yerushalmi:'Jeruschalmi', 'midrash-rabbah':'Midrasch Rabba'};
+  const names = {'mishneh-torah':'Mischne Tora', yerushalmi:'Jeruschalmi', bavli:'Bavli', 'midrash-rabbah':'Midrasch Rabba',
+    'halakhic-midrash':'Halachische Midraschim', 'aggadic-midrash':'Aggadische Midraschim',
+    'minor-tractates':'Kleine Traktate', 'other-hebrew':'Ben Sira, Kusari und Sefer Jezira',
+    supplement:'Haggada, Halachot Gedolot und Megillat Taʾanit', qumran:'Schriftrollen und Damaskusschrift'};
   async function concordance(source, lazy, readSource) {
     const get = key => lazy('maagarim-index/' + key + '.js', () => window.MAAGARIM_INDEX?.[key]);
     const catalog = await get('catalog');
@@ -218,7 +317,7 @@ window.MidrashRabbah = (() => {
             const {title,corpus} = catalog.books[book];
             const first = address.findIndex(Number.isInteger);
             const split = Math.min(address.length-1, first+1);
-            const hit = {id:'academy-'+unit+'-'+token, unit, token, corpus, title, version:'merged',
+            const hit = {id:'academy-'+unit+'-'+token, unit, token, corpus, title, version:corpus==='qumran' ? scrollEdition : 'merged',
               rel:source.title===title ? source.rel : undefined, n:1, targetForms:[form],
               path:address.slice(0,split), label:address.slice(split).map(x=>x+1).join(':')};
             if (!grouped.has(corpus)) grouped.set(corpus,[]);
@@ -235,7 +334,9 @@ window.MidrashRabbah = (() => {
     const books = {};
     for (const [corpus, name] of Object.entries(names)) {
       books[corpus] = catalog.books.filter(b => b.corpus===corpus).map(b => {
-        const group = corpus==='mishneh-torah' ? (b.work===270000 ? 'Einleitung' : 'Buch ' + (b.work-270000)) : name;
+        const group = corpus==='bavli' ? (b.work < 80012 ? 'Seraim' : b.work < 80024 ? 'Moed' :
+          b.work < 80031 ? 'Naschim' : b.work < 80041 ? 'Nesikin' : b.work < 80058 ? 'Kodaschim' : 'Toharot')
+          : corpus==='mishneh-torah' ? (b.work===270000 ? 'Einleitung' : 'Buch ' + (b.work-270000)) : name;
         return {...b, group, name:b.title.replace(/^(Mishneh Torah, |Jerusalem Talmud )/,'')};
       }).sort((a,b) => a.work-b.work || a.section-b.section || a.title.localeCompare(b.title));
     }
