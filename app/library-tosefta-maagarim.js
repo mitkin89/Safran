@@ -4,6 +4,8 @@ window.ToseftaMaagarim = (() => {
   const version = 'Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription';
   const editions = new WeakMap();
   const loading = new Map();
+  const morphology = new WeakMap();
+  const zeraim = new Set(['Berakhot','Peah','Demai','Kilayim','Sheviit','Terumot','Maasrot','Maaser Sheni','Challah','Orlah','Bikkurim']);
   const statuses = {
     0: 'Für dieses Wort ist die Zuordnung zum Wiener Maʾagarim-Beleg offen.',
     '-1': 'Digital Mishnah ergänzt hier eine Lücke der Wiener Handschrift aus P120724.',
@@ -27,17 +29,21 @@ window.ToseftaMaagarim = (() => {
     };
   }
 
-  function maagarimLink(mm, position, label) {
+  function sourceURL(mm, position) {
     const url = new URL('https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx');
     url.search = '?mishibbur=28000&mm15=' + encodeURIComponent(mm) + '&mismilla=' + position;
+    return url.href;
+  }
+
+  function maagarimLink(mm, position, label) {
     const link = element('a', label);
-    link.href = url.href;
+    link.href = sourceURL(mm, position);
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     link.addEventListener('click', event => {
       if (window.api?.openExternal) {
         event.preventDefault();
-        window.api.openExternal(url.href);
+        window.api.openExternal(link.href);
       }
     });
     return link;
@@ -105,6 +111,18 @@ window.ToseftaMaagarim = (() => {
     const book = await loading.get(title);
     if (book?.title === title && book.versionTitle === version && book.textHash === doc.textHash) {
       await window.MidrashRabbah?.loadLexicon(lazyScript);
+      if (zeraim.has(match[1])) {
+        const file = 'tosefta-morph/' + match[1].toLowerCase().replaceAll(' ', '-') + '.js';
+        // A missing supplement must not hide the original Academy dialog.
+        const pair = await Promise.all([
+          lazyScript(file, () => window.TOSEFTA_MORPH?.[title]),
+          lazyScript('mishnah-morph.js', () => window.MishnahMorph)
+        ]).catch(() => null);
+        const data = pair?.[0];
+        if (pair?.[1] && data?.title === title && data.versionTitle === version && data.textHash === doc.textHash) {
+          morphology.set(book, data);
+        }
+      }
       editions.set(doc, book);
     }
   }
@@ -144,19 +162,7 @@ window.ToseftaMaagarim = (() => {
         list.append(item);
       }
       dialog.append(list);
-      const url = new URL('https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx');
-      url.search = '?mishibbur=28000&mm15=' + encodeURIComponent(mm) + '&mismilla=' + position;
-      const source = element('a', 'Beleg in Maʾagarim öffnen');
-      source.href = url.href;
-      source.target = '_blank';
-      source.rel = 'noopener noreferrer';
-      source.addEventListener('click', event => {
-        if (window.api?.openExternal) {
-          event.preventDefault();
-          window.api.openExternal(url.href);
-        }
-      });
-      dialog.append(source);
+      dialog.append(maagarimLink(mm, position, 'Beleg in Maʾagarim öffnen'));
     } else {
       dialog.append(element('p', statuses[word]));
       addDictionaries(dialog, close, button.textContent);
@@ -198,7 +204,41 @@ window.ToseftaMaagarim = (() => {
     close.focus();
   }
 
-  function decorate(root, docs, path, openDict, openWordCard) {
+  // The lexical head is separate from the segmented display. Bound particles
+  // (e.g. בשאין) have no noun/verb for the shared headLemma helper to select.
+  function card(book, ref, index, analysis, open) {
+    const [lemma,morph,gloss,role,status,method,note,segal,perez,editorial] = analysis;
+    const source = book.units[ref][index];
+    const place = book.title.replace(' (Lieberman)', '') + ' ' + ref + ' · Wort ' + (index + 1);
+    const hints = [place, source === -1 ? statuses[-1] : 'Wien · ÖNB Cod. hebr. 20',
+      editorial, source === 0 ? statuses[0] : '', note].filter(Boolean);
+    const refs = [segal && 'Segal ' + segal, perez && 'Pérez Fernández S. ' + perez].filter(Boolean);
+    const badge = status === 'Offen' ? 'Grammatik offen'
+      : status.endsWith('vorschlag') ? 'Grammatik · ' + status : 'Grammatikvorschlag · ' + status;
+    const form = {
+      badge, corpus: 'Tosefta', hints,
+      analyses: [], unknown: 'Keine eigenständige Formenbestimmung.',
+      grammar: [{label:'Grundlage · ' + method, refs}],
+      sourceAction: {label:'Wiener Text und Quellen', open}
+    };
+    if (morph && lemma) {
+      const parts = lemma.split('/');
+      const head = /[NVA]/.test(morph.slice(1)) ? window.MishnahMorph.headLemma({lemma,morph}) : parts.at(-1);
+      const detail = [parts.length > 1 ? 'Segmente · ' + parts.join(' / ') : '',role].filter(Boolean).join(' · ');
+      form.analyses.push({lemma,head,morph,gloss,method:'grammar',corpus:'Tosefta',note:detail});
+    }
+    if (Array.isArray(source)) {
+      const [passage,position,,entries] = source;
+      const [mm,address] = book.passages[passage];
+      form.maagarim = {
+        analyses: entries.map(([j]) => book.entries[j][0]),
+        links: [{url:sourceURL(mm,position),title:address,ref:'Wort ' + position}]
+      };
+    }
+    return form;
+  }
+
+  function decorate(root, docs, path, openDict, openWordCard, cards) {
     openCard = openWordCard;
     if (openDict) openDictionary = openDict;
     popup?.close();
@@ -221,6 +261,9 @@ window.ToseftaMaagarim = (() => {
       }
       const words = raw.split(' ');
       if (tokens.length !== book.units[ref].length || tokens.some((t, i) => t.word !== words[i])) continue;
+      const data = morphology.get(book);
+      const ids = data?.units[ref];
+      const readyCards = cards && ids?.length === words.length && ids.every(id => data.forms[id]);
       for (let i = tokens.length - 1; i >= 0; i--) {
         const {node, offset, word} = tokens[i];
         if (node.parentElement.closest('a,button')) continue;
@@ -231,12 +274,19 @@ window.ToseftaMaagarim = (() => {
         button.type = 'button';
         button.className = 'tosefta-word';
         button.setAttribute('aria-haspopup', 'dialog');
-        button.title = 'Wortbestimmung in Maʾagarim';
-        button.addEventListener('click', e => {
-          if (String(window.getSelection()).trim()) return;
-          e.stopPropagation();
-          show(button, book, ref, i);
-        });
+        const details = () => show(button, book, ref, i);
+        if (readyCards) {
+          button.classList.add('mhw');
+          button.title = 'Wortbestimmung · Tosefta Seraʿim';
+          cards.bindAcademy(button, () => card(book, ref, i, data.forms[ids[i]], details));
+        } else {
+          button.title = 'Wortbestimmung in Maʾagarim';
+          button.addEventListener('click', e => {
+            if (String(window.getSelection()).trim()) return;
+            e.stopPropagation();
+            details();
+          });
+        }
         range.deleteContents();
         range.insertNode(button);
       }

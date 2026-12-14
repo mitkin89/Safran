@@ -34,3 +34,24 @@ Dieselbe Datei nennt unter `elsewhere` die Maʾagarim-Bestimmungen der gleich ge
 ```bash
 node app/tools/tosefta/dictionary_lookup.cjs
 ```
+
+## Grammatische Vorschläge zur Wiener Tosefta in Seraʿim
+
+Die elf Traktate umfassen 43.109 Wortpositionen in der Abschrift von Digital Mishnah. Davon stammen 3.334 aus den mit P120724 ergänzten Lücken. Die Wortkarte nennt den Textzeugen und zeigt Maʾagarim-Belege getrennt von den Grammatikvorschlägen. Die Vorschläge ändern weder den Text noch die Konkordanz der Akademie.
+
+Die Gegenprüfung verglich Formen und Kontexte gruppenweise. Auffällige Stellen wurden einzeln gelesen. Es gab keinen vollständigen Abgleich mit Handschriftenbildern. Die Prüfliste der Arbeitsmappe enthält 2.122 Stellen, darunter zehn Teilbestimmungen und neun gestrichene Fragmente ohne eigenen Code. Auch ein vollständiger Code bleibt ein Vorschlag. Für Lesarten wurde stellenweise die Ausgabe Lieberman über Sefaria verglichen. Quellen und Grammatikverweise stehen in `app/SOURCES.de.md`.
+
+### Import
+
+Vom Projektstamm aus mit Python ab 3.10 und der separat bereitgestellten Arbeitsmappe ausführen.
+
+```bash
+python -m pip install openpyxl
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Seraim-Gegenpruefung.xlsx
+cd app
+node --test tests/tosefta-morph.test.js tests/tosefta-maagarim.test.js
+```
+
+Der Import liest die elf Traktatblätter. Er vergleicht Text-Hash, Stellen, Wortnummern, Wortlaut und Textzeugen mit den ausgelieferten Daten und prüft die Segmentzahl von Grundform und Code. Mit `--out` lässt sich ein anderes Zielverzeichnis angeben. Die Tabellen zur Prüfung und zum Änderungsvergleich werden nicht in die App übernommen.
+
+In `app/tosefta-morph/` verweist jeder Eintrag in `units[Kapitel:Halacha]` über einen nullbasierten Index auf `forms`. Die Feldreihenfolge steht in `FIELDS` im Importskript. Jede Analyse enthält Grundform, Morphologiecode, Glosse, Satzfunktion, Prüfstand, Analysegrundlage, Anmerkung, zwei Grammatikverweise und Textzeichen. Schrägstriche trennen Segmente. Pronominalsuffixe mit S-Code erhalten keine eigene Grundform.
