@@ -68,3 +68,53 @@ class EruvinTests(unittest.TestCase):
         rows['[208,7]'][0][35] = 'x'
         with self.assertRaisesRegex(ValueError, '105a:8.36'):
             outside_quotes(rows, 'Eruvin', ERUVIN_PAGES)
+
+    def test_followup_boundaries_and_original_reading(self):
+        from gemara_eruvin_followup import Followup
+        revision = Followup()
+        key = ('53b', 9, 11)
+        original = reading('עלל', 'AVqp3fs', 'Test', 'sie kam hinein')
+        alt = reading('על', 'AR', 'Alternative')
+        status, opts = revision.apply(key, clean('עֶלֶת'), 'eruvin-extra', (original, alt), False)
+        self.assertEqual(status, 'eruvin-terminal')
+        self.assertEqual(opts[0][:2], ('עלת', 'ANcfsa'))
+        self.assertEqual(opts[0][3], 'Schöpfkelle')
+        self.assertEqual(opts[1], alt)
+        self.assertIn('sie kam hinein', revision.audit[0][4])
+        with self.assertRaises(ValueError):
+            Followup().apply(key, clean('עַלַּת'), 'eruvin-extra', (original,), False)
+        with self.assertRaises(ValueError):
+            Followup().apply(key, clean('עֶלֶת'), 'eruvin-context', (original,), False)
+
+    def test_gloss_is_limited_to_missing_suggestion(self):
+        from gemara_eruvin_followup import Followup
+        revision = Followup()
+        key = ('6a', 1, 200)
+        w = clean('בִּקְעָה')
+        old = reading('בקעה', 'HNcmsa', 'Test')
+        status, opts = revision.apply(key, w, 'eruvin-tentative', (old,), False)
+        self.assertEqual(status, 'eruvin-tentative')
+        self.assertEqual(opts[0][1], 'HNcfsa')
+        self.assertIn('Vorschlag', opts[0][5])
+        known = reading('בקעה', 'HNcfsa', 'Test', 'Tal')
+        self.assertEqual(revision.apply(key, w, 'eruvin-form', (known,), False)[1], (known,))
+        with self.assertRaises(ValueError):
+            revision.save(None)
+
+    def test_dictionary_hints_respect_daf_and_gaps(self):
+        from eruvin_lexica import Lexica, citations
+        source = 'Y. Erub. 53ᵇ; Tosef. Er. 53a; j. Erub. 53a; Erub. 53ᵇ עלת נקפת בכד.'
+        self.assertEqual(list(citations(source)), [('53b', ' עלת נקפת בכד')])
+        lex = Lexica.__new__(Lexica)
+        lex.heads = {'עלת': [(0, 1, clean('עַלַּת'))]}
+        lex.pages = {(0, 1): {'53b'}}
+        lex.phrases = {('53b', ('עלת', 'נקפת', 'בכד')): {'Jastrow'}}
+        words = {11: 'עֶלֶת', 12: 'נְקַפַת', 13: 'בְּכַד'}
+        pointed, cited, phrase = lex.lookup('53b', words, 11, 'עלת')
+        self.assertFalse(pointed)
+        self.assertIn('Jastrow', cited)
+        self.assertIn('עלת נקפת בכד', phrase)
+        self.assertFalse(any(lex.lookup('53a', words, 11, 'עלת')))
+        del words[12]
+        self.assertFalse(lex.lookup('53b', words, 11, 'עלת')[2])
+        self.assertEqual(list(citations('bErub 53ᵇ תפלא.')), [('53b', ' תפלא')])

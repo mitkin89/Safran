@@ -1,0 +1,64 @@
+"""Reproducible search hints, kept separate from grammar references and readings."""
+from collections import defaultdict
+import gzip
+import html
+import json
+import re
+
+from build_lexicon import APP, DICTS, VOWELS, lexica
+from gemara_analysis import sublemma
+from gemara_evidence import clean
+from gemara_shabbat_context import plain
+
+AUTHORS = ('Jastrow', 'Levy', 'Krauss')
+CITE = re.compile(r'\bb?Er(?:ub|uw|uv)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+OTHER = re.compile(r'(?:\b[YyJj]\.|\bTosef\w*\.?|\bTos\.)\s*$')
+
+
+def citations(entry):
+    text = html.unescape(re.sub('<[^>]*>', '', entry)).replace('\u200e', '')
+    for m in CITE.finditer(text):
+        if OTHER.search(text[max(0, m.start()-20):m.start()]):
+            continue
+        page = m[1] + {'ᵃ': 'a', 'ᵇ': 'b'}.get(m[2], m[2])
+        snippet = re.split(r'[.;—]', text[m.end():m.end()+140], 1)[0]
+        yield page, snippet
+
+
+def triples(words):
+    return zip(words, words[1:], words[2:])
+
+
+class Lexica:
+    def __init__(self):
+        _, self.heads = lexica()
+        self.pages = defaultdict(set)
+        self.phrases = defaultdict(set)
+        for d, key in enumerate(DICTS):
+            with gzip.open(APP / 'bundled' / 'dict' / (key + '.json.gz')) as stream:
+                doc = json.load(stream)
+            for i, entry in enumerate(doc['html']):
+                if 'Er' not in entry or not doc['heads'][i]:
+                    continue
+                for page, snippet in citations(entry):
+                    self.pages[d, i].add(page)
+                    # No skipping English or German words, punctuation or abbreviations.
+                    for group in triples(snippet.split()):
+                        if all(re.fullmatch(r'[א-ת\u05b0-\u05bc\u05c1\u05c2\u05c7]+', w) for w in group):
+                            phrase = tuple(map(plain, group))
+                            self.phrases[page, phrase].add(AUTHORS[d] + ' · ' + doc['heads'][i][0])
+
+    def lookup(self, page, words, i, lemma):
+        word = clean(words[i])
+        base = sublemma(lemma)
+        pointed, cited, phrase = set(), set(), set()
+        for d, index, head in self.heads.get(base, ()):
+            label = AUTHORS[d] + ' · ' + head
+            if VOWELS.search(word) and word == clean(head):
+                pointed.add(label)
+            if len(base) >= 3 and page in self.pages.get((d, index), ()):
+                cited.add(label)
+        for group in triples([plain(words.get(j, '')) for j in range(i-2, i+3)]):
+            for source in self.phrases.get((page, group), ()):
+                phrase.add(source + ' · ' + ' '.join(group))
+        return tuple(' | '.join(sorted(found)) for found in (pointed, cited, phrase))

@@ -350,6 +350,7 @@ test('Eruvin has source-aware suggestions through 105a, distinct from individual
     for(const id of line) if(id){
       const [,status,options]=data.readings[id];
       assert.ok(status.startsWith('eruvin-'));
+      assert.ok(options[0][3].trim());
       assert.ok(options[0][0] && options[0][1] && options[0][4]);
       total++;
       if(status==='eruvin-terminal' || status==='eruvin-context') singles++;
@@ -357,7 +358,7 @@ test('Eruvin has source-aware suggestions through 105a, distinct from individual
   }
   assert.equal(pages.size,207);
   assert.equal(total,62054);
-  assert.equal(singles,2151);
+  assert.equal(singles,2268);
   const first=(addr,i)=>data.readings[data.units[addr][i-1]]?.[2][0];
   assert.match(first('[2,2]',14)[5],/Sokoloff 634–635.*Siegal 95–96/);
   assert.equal(first('[7,2]',14)[1],'APdxcp');
@@ -369,6 +370,17 @@ test('Eruvin has source-aware suggestions through 105a, distinct from individual
   assert.equal(first('[34,13]',13)[0],'דיופרא');
   assert.equal(first('[15,15]',11)[0],'ב/שנים');
   assert.equal(first('[101,7]',17)[0],'ב/שנה');
+  assert.equal(first('[53,10]',5)[3],'Rindvieh');
+  assert.equal(first('[86,0]',9)[0],'מלא');
+  assert.equal(first('[105,5]',24)[3],'Esel');
+  assert.equal(first('[105,5]',27)[3],'Wein');
+  assert.equal(first('[105,8]',11)[3],'Schöpfkelle');
+  assert.match(first('[105,8]',11)[5],/Jastrow/);
+  assert.equal(first('[105,8]',13)[3],'gegen den Krug');
+  assert.equal(first('[105,9]',14)[3],'im Krug');
+  assert.match(first('[105,10]',13)[5],/Mangold/);
+  assert.match(first('[105,10]',15)[5],/Senf/);
+  assert.equal(first('[105,13]',18)[1],'HC/Vhp3fs/Sp3ms');
   assert.equal(first('[208,7]',36),undefined);
   assert.equal(first('[208,9]',6),undefined);
   assert.equal(first('[208,9]',19)[1],'HVqrmsa/Sp3fs');

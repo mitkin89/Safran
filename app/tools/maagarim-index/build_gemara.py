@@ -20,6 +20,7 @@ import gemara_review
 import gemara_shabbat
 import gemara_opening
 import gemara_eruvin as er
+from gemara_eruvin_followup import Followup
 import gemara_shabbat_context as sc
 from gemara_evidence import clean, evidence, js_value, neighborhoods, prepare, table
 
@@ -107,7 +108,7 @@ class Output:
             rows = sc.outside_quotes(rows,title,early_pages)
             model = er.model(rows,opening)
             amendments = ()
-            comparison = er.Comparison()
+            comparison = er.Comparison(Followup())
         review = Review() if title=='Berakhot' else None
         sentences = gemara_review.SentenceReview() if review else None
         slug = re.sub('[^a-z0-9]+','-',title.lower()).strip('-')

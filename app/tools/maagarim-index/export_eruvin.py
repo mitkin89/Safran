@@ -1,5 +1,6 @@
 """Write the Eruvin source comparison and a separate blind tagger comparison."""
 import argparse
+import json
 from collections import Counter, defaultdict
 from contextlib import closing
 from pathlib import Path
@@ -9,7 +10,9 @@ import xlsxwriter
 
 from compare_gemara import Comparison, segments
 from export_berakhot_check import context
-from export_gemara import APP, QUERY, descriptions, details
+from export_gemara import APP, LABELS, QUERY, descriptions, details
+from eruvin_lexica import Lexica
+from gemara_eruvin_followup import UNCERTAIN
 from gemara_comparison import skeleton
 from gemara_evidence import clean
 
@@ -28,8 +31,12 @@ def export(db, path):
     audit = {r[:3]: r[3:] for r in db.execute(
         'SELECT blatt,segment,wort_nr,maagarim,beleg,formvergleich,formquelle,paradigma FROM eruvin_abgleich'
     )}
+    before = {r[:3]: r[3:] for r in db.execute(
+        'SELECT blatt,segment,wort_nr,status,vorher,bisheriger_treffer,aenderung FROM eruvin_nachpruefung'
+    )}
+    dictionaries = Lexica()
     codes = descriptions(db)
-    if len(predictions) != expected or predictions.keys() != audit.keys():
+    if len(predictions) != expected or not predictions.keys() == audit.keys() == before.keys():
         raise ValueError('Missing Eruvin comparisons')
     pages = defaultdict(Counter)
     with xlsxwriter.Workbook(path, {'constant_memory': True, 'strings_to_urls': False,
@@ -47,10 +54,13 @@ def export(db, path):
                             'Subjektklitikon', 'Funktion', 'Kontext', 'Prüfstand', 'Formvergleich',
                             'Formquelle', 'Siegal S. · Paradigma', 'Maʾagarim', 'Akademiebeleg',
                             'Code', 'Zweiter Vergleich', 'Vergleichslemma', 'Vergleichscode', 'Vergleichsbasis',
-                            'Hinweis', 'Quelle des Vorschlags', 'Maʾagarim-ID'], header)
-        widths = [9, 10, 9, 17, 18, 30, 42, 13, 23, 53, 26, 27, 38, 17, 32, 38, 22, 23, 18, 22, 18, 65, 36, 16]
+                            'Hinweis', 'Quelle des Vorschlags', 'Maʾagarim-ID', 'Bisheriger Status',
+                            'Bisheriges Lemma', 'Bisheriger Code', 'Bisherige Glosse', 'Bisheriger Treffer',
+                            'Nachprüfung', 'Punktiertes Stichwort', 'Lemma und Blatt', 'Wortfolge auf dem Blatt'], header)
+        widths = [9, 10, 9, 17, 18, 30, 42, 13, 23, 53, 26, 27, 38, 17, 32, 38, 22, 23, 18, 22, 18, 65, 36, 16,
+                  30, 18, 19, 28, 17, 26, 34, 36, 45]
         for j, width in enumerate(widths):
-            ws.set_column(j, j, width, rtl if j in (3, 4, 9, 15, 18) else wrap)
+            ws.set_column(j, j, width, rtl if j in (3, 4, 9, 15, 18, 25) else wrap)
         count = 0
         for row in db.execute(QUERY, (tid,)):
             if row[5] != 1:
@@ -63,18 +73,29 @@ def export(db, path):
                      'nur Code gleich' if not lemma else 'Lemma weicht ab' if lemma != skeleton(row[6])
                      else 'Lemma und Code gleich')
             page = pages[row[0]]
+            previous, old, found, change = before.pop(key)
+            prior = json.loads(old)[0]
+            hints = dictionaries.lookup(row[0], sections[row[:2]], row[2], row[6])
             page['count'] += 1
+            page['old_none'] += not found
+            page['hint'] += not found and any(hints)
+            page['old_uncertain'] += previous in UNCERTAIN
+            page['old_changed'] += previous in UNCERTAIN and bool(change)
+            page['old_match'] += previous in UNCERTAIN and match == 'Lemma und Code gleich'
+            page['old_diff'] += previous in UNCERTAIN and match == 'Code weicht ab'
+            page['filled'] += not prior[3] and bool(row[9])
             page['single'] += row[4] in ('eruvin-context', 'eruvin-terminal')
             page['table'] += bool(refs or pages_ref)
             page['academy'] += ma.startswith('Grundform')
             page['none'] += not (refs or pages_ref or ma.startswith('Grundform'))
-            page['uncertain'] += row[4] in ('eruvin-tentative', 'eruvin-extra')
+            page['uncertain'] += row[4] in UNCERTAIN
             page['missing'] += not row[9]
             count += 1
             ws.write_row(count, 0, [*d[:4], d[6], d[11], d[9], d[10], d[12],
                                     context(sections[row[:2]], row[2]), d[4], status, refs, pages_ref,
                                     ma or 'Kein Stellenbeleg', evidence, d[8], match, lemma, code, mode,
-                                    d[13], d[14], d[16]])
+                                    d[13], d[14], d[16], LABELS[previous], prior[0], prior[1], prior[3],
+                                    'ja' if found else 'nein', change, *hints])
         if count != expected or predictions or audit or len(pages) != 207:
             raise ValueError('Incomplete Eruvin export')
         ws.autofilter(0, 0, count, len(widths) - 1)
@@ -98,7 +119,7 @@ def export(db, path):
         notes = [
             ('Umfang', f"{count} Wortstellen. Die Blätter verlinken auf die erste Zeile je Seite. "
              "Die Tabelle zeigt jeweils den ersten Vorschlag. Alternativen stehen in Safran."),
-            ('Status', f"{totals['single']} KI-Einzellesungen. Die übrigen Einträge sind automatische Vorschläge. "
+            ('Status', f"{totals['single']} KI-Einzellesungen. Die übrigen Einträge sind Form- oder Kontextvorschläge. "
              "Eine menschliche Prüfung und die direkte Durchsicht der Bücher stehen aus."),
             ('Formvergleich', f"{totals['table']} Treffer in den erfassten Formentabellen oder Paradigmen. "
              "Seitenangaben stammen aus lokalen Auszügen zu Bar-Asher Siegal (2013) und Sokoloff, DJBA (2002). "
@@ -109,6 +130,14 @@ def export(db, path):
              "Dazu zählen hebräische Formen außerhalb der aramäischen Tabellen sowie abweichende Lesarten."),
             ('Zweiter Vergleich', 'Der zweite Algorithmus erhält nur Wortformen und Positionslücken. '
              'Er nutzt 34 andere Traktate. Gemeinsame Quellen begrenzen die Aussagekraft einer Übereinstimmung.'),
+            ('Nachprüfung', f"{totals['filled']} fehlende Glossen ergänzt. Von ursprünglich "
+             f"{totals['old_uncertain']} unsicheren oder vorläufigen Vorschlägen wurden "
+             f"{totals['old_changed']} geändert. Der zweite Algorithmus stimmt bei {totals['old_match']} "
+             f"in Lemma und Code überein, bei {totals['old_diff']} weicht der Code ab."),
+            ('Wörterbuchhinweise', f"Bei {totals['hint']} der vorher {totals['old_none']} Stellen ohne Vergleichstreffer "
+             "gibt es Suchhinweise in Jastrow, Levy oder Krauss. Stichwort mit gleicher Punktierung, "
+             "Lemma mit Blattangabe und drei aufeinanderfolgende Wörter im Zitat werden getrennt ausgewiesen. "
+             "Keiner dieser Hinweise bestätigt die Analyse."),
             ('Text', 'Sefaria, Eruvin, hebräisch-aramäische Ausgabe (merged). Mischna und erkannte Zitate '
              'sind ausgespart. Die Nummerierung ab 1 behält Lücken bei. ⟦…⟧ markiert das Wort im Segment.'),
             ('Belege', 'Grundlagen sind die Daten in Safran, Maʾagarim, der Berakhot-Pilot sowie bei '

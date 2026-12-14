@@ -27,7 +27,7 @@ INFO = [
  'In Berakhot liegen zwei KI-Lesungen je Stelle vor. Außerhalb von 11a–17b wurden dieselben Vorschläge in unabhängiger Reihenfolge beurteilt und bei Bedarf ergänzt.',
  'In Berakhot wurden außerhalb von 11a–17b die Satzsprachen von zwei KI-Lesern verglichen. Das ist eine eigene Prüfung. Details enthält der separate Berakhot-Export.',
  'Schabbat 2a–157b umfasst 1.827 einzelne KI-Lesungen. Die übrigen Wortstellen beruhen auf Formvergleichen, Regeln und ergänzenden Vorschlägen. Die regelgestützte Zweitbewertung mit verdeckter Herkunft der Vorschläge ersetzt keine vollständige Einzelprüfung.',
- 'In Eruvin 2a–105a gibt es 2.151 KI-Einzellesungen. Alle ersten Lesarten durchlaufen den automatischen Abgleich mit den erfassten Formen und Paradigmen sowie Maʾagarim. Die Bücher wurden nicht erneut durchgesehen.',
+ 'In Eruvin 2a–105a gibt es 2.268 KI-Einzellesungen. Alle ersten Lesarten durchlaufen den automatischen Abgleich mit den erfassten Formen und Paradigmen sowie Maʾagarim. Die Bücher wurden nicht erneut durchgesehen.',
  'Weitere Stellen beruhen auf maschinellen Vorschlägen oder vorhandenen Belegen. Ein Wörterbucheintrag belegt allein keine Satzfunktion.',
  'Bei Maʾagarim mit ergänzendem Formvorschlag ist das Lemma lokal belegt. Die Flexion ist anhand der Vokalisation ergänzt. Vergleiche belegen keine Satzbedeutung.',
  'Die gedruckte Seitenzahl bei Formvergleich verweist auf ein passendes Konsonantenmuster. Sie belegt keine eindeutige Flexion an dieser Stelle.',

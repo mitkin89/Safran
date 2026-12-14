@@ -59,7 +59,8 @@ CLITICS.update({clean(w): '1cs' for w in ('אָמֵינָא', 'יָדַעְנָ�
 
 
 class Comparison:
-    def __init__(self):
+    def __init__(self, followup=None):
+        self.followup = followup
         self.rows = []
         self.sources = Sources()
         self.grammar = {}
@@ -107,6 +108,12 @@ class Comparison:
         if ma and not lemma:
             ma = 'Analyse offen'
         result, refs, pages = self.compare_form(word, lemma, morph, subject)
+        if self.followup:
+            old_match = bool(refs or pages or ma.startswith('Grundform'))
+            status, options = self.followup.apply((daf, n, i), word, status, options, old_match)
+            lemma, morph, _, _, _, note, subject = options[0]
+            ma, evidence = academy_check(record, lemma, morph)
+            result, refs, pages = self.compare_form(word, lemma, morph, subject)
         self.rows.append((daf, n, i, original[0], json.dumps(original[1], ensure_ascii=False),
                           ma, evidence, result, refs, pages))
         if not options:
@@ -130,5 +137,7 @@ class Comparison:
         return status, (first, *rest), ''
 
     def save(self, db):
+        if self.followup:
+            self.followup.save(db)
         db.execute(SCHEMA)
         db.executemany('INSERT INTO eruvin_abgleich VALUES(?,?,?,?,?,?,?,?,?,?)', self.rows)
