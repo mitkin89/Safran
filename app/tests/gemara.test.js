@@ -339,3 +339,38 @@ test('Eruvin distinguishes quotations, readings with the same consonants and sub
   assert.match(first('[8,9]',3,'מַשְׁכַּחַתְּ').description,/Subjektklitikon.*2\. Pers/);
   assert.match(first('[9,10]',8,'שֶׁנִּפְרַץ').description,/Nif‘al/);
 });
+
+test('Eruvin has source-aware suggestions through 105a, distinct from individual readings',()=>{
+  const data=script('gemara/eruvin.js');
+  const pages=new Set();
+  let total=0,singles=0;
+  for(const [addr,line] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    pages.add(page);
+    for(const id of line) if(id){
+      const [,status,options]=data.readings[id];
+      assert.ok(status.startsWith('eruvin-'));
+      assert.ok(options[0][0] && options[0][1] && options[0][4]);
+      total++;
+      if(status==='eruvin-terminal' || status==='eruvin-context') singles++;
+    }
+  }
+  assert.equal(pages.size,207);
+  assert.equal(total,62054);
+  assert.equal(singles,2151);
+  const first=(addr,i)=>data.readings[data.units[addr][i-1]]?.[2][0];
+  assert.match(first('[2,2]',14)[5],/Sokoloff 634–635.*Siegal 95–96/);
+  assert.equal(first('[7,2]',14)[1],'APdxcp');
+  assert.equal(first('[15,17]',7)[6],'1cp');
+  assert.equal(first('[21,12]',19)[1],'AVqv2ms/Sp3mp');
+  assert.equal(first('[21,12]',22)[1],'AVqp3ms/Sp3mp');
+  assert.equal(first('[34,13]',11),undefined);
+  assert.equal(first('[34,13]',12)[0],'מאי');
+  assert.equal(first('[34,13]',13)[0],'דיופרא');
+  assert.equal(first('[15,15]',11)[0],'ב/שנים');
+  assert.equal(first('[101,7]',17)[0],'ב/שנה');
+  assert.equal(first('[208,7]',36),undefined);
+  assert.equal(first('[208,9]',6),undefined);
+  assert.equal(first('[208,9]',19)[1],'HVqrmsa/Sp3fs');
+  assert.equal(first('[208,10]',18)[0],'רבנן');
+});

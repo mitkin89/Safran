@@ -1571,7 +1571,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 4b:3.11	סָלְקָא	סלק	AVqrfsa	-	p	kommt auf	סלקא דעתך fragt hier zurück, ob wirklich alle Maße gemeint sein können.
 4b:3.12	דַּעְתָּךְ	דעת	ANcfsc/Sp2ms	-	s	dein Gedanke	-
 4b:3.13	וְהָאִיכָּא	ו/הא/איכא	AC/T/T	-	p	es gibt doch	-
-4b:3.14	הָנֵי	הני	APdx	-	s	diese	-
+4b:3.14	הָנֵי	הני	APdxcp	-	s	diese	Plural mit Bezug auf die zuvor aufgezählten Maße. Der frühere Code APdx ließ den Numerus offen.
 4b:3.15	דַּאֲמַרַן	ד/אמר	ATr/Vqp1cp	-	v	die wir genannt haben	-
 4b:3.16	אֶלָּא	אלא	AC	-	k	vielmehr	-
 4b:3.17	אֵימָא	אמר	AVqv2ms	-	v	sage	-

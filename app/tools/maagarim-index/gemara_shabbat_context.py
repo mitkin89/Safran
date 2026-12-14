@@ -1,7 +1,7 @@
-"""Contextual suggestions after Shabbat 5b. These are never review decisions.
+"""Contextual suggestions after 5b in Shabbat and Eruvin. These are never review decisions.
 
 Fit local frequency tables to the first readings in the frozen Berakhot cards
-and the individually annotated opening of Shabbat. No predictions are fed back.
+and the individually annotated opening of the target tractate. No predictions are fed back.
 """
 
 from collections import Counter, defaultdict
@@ -70,9 +70,9 @@ PREFIX = {'ו': 'C', 'ב': 'R', 'ל': 'R', 'מ': 'R', 'כ': 'R', 'ש': 'Tr', 'ד
 ENDINGS = str.maketrans('כמנפצ', 'ךםןףץ')
 
 
-def outside_quotes(rows):
+def outside_quotes(rows, title='Shabbat', pages=PAGES):
     pending = defaultdict(list)
-    for r in table('shabbat-quotes'):
+    for r in table(title.lower() + '-quotes'):
         pending[r['ref']].append((int(r['start']) - 1, r['words'].split()))
     units = rows.copy()
     for addr, (raw, stops, bible) in rows.items():
@@ -81,12 +81,12 @@ def outside_quotes(rows):
             continue
         words = list(raw)
         for i, quote in pending.pop(ref):
-            if i < 0 or not quote or words[i : i + len(quote)] != quote or ref.split(':')[0] in PAGES:
-                raise ValueError(f'Shabbat citation changed at {ref}.{i+1}')
+            if i < 0 or not quote or words[i : i + len(quote)] != quote or ref.split(':')[0] in pages:
+                raise ValueError(f'{title} citation changed at {ref}.{i+1}')
             words[i : i + len(quote)] = [''] * len(quote)
         units[addr] = words, stops, bible
     if pending:
-        raise ValueError(f'Unused Shabbat citation at {next(iter(pending))}')
+        raise ValueError(f'Unused {title} citation at {next(iter(pending))}')
     return units
 
 
@@ -278,7 +278,9 @@ class Inflections:
 
 
 class Model:
-    def __init__(self, early):
+    def __init__(self, early, title='Shabbat'):
+        self.title = title
+        self.label = 'Schabbat' if title == 'Shabbat' else title
         self.forms = defaultdict(Counter)
         self.roles = defaultdict(Counter)
         self.gloss = defaultdict(Counter)
@@ -287,12 +289,12 @@ class Model:
         self.patterns = defaultdict(set)
         self.occurrences = Counter()
         self.extra = {}
-        for r in table('shabbat-extra'):
+        for r in table('shabbat-extra') if title == 'Shabbat' else ():
             if r['word'] in self.extra or not r['lemma'] or not re.fullmatch('[HA][a-zA-Z0-9/]+', r['morph']):
                 raise ValueError(r)
             self.extra[r['word']] = r
         self.passages = {}
-        for r in table('shabbat-passages'):
+        for r in table(title.lower() + '-passages'):
             if r['ref'] in self.passages:
                 raise ValueError(r)
             self.passages[r['ref']] = r
@@ -327,9 +329,10 @@ class Model:
                                 pre = lemma.rpartition('/')[0]
                                 self.patterns[frame, m[0]].add((radical, pre, m))
         self.bible = defaultdict(set)
-        for lemma, _, de in js_value(APP / 'oshb-lemmas.js', '{').values():
-            if de:
-                self.bible[plain(lemma)].add(de)
+        if title == 'Shabbat':
+            for lemma, _, de in js_value(APP / 'oshb-lemmas.js', '{').values():
+                if de:
+                    self.bible[plain(lemma)].add(de)
         for r in table('shabbat-forms'):
             w = clean(r['word'])
             if w in self.manual or r['role'] not in ROLES:
@@ -417,12 +420,12 @@ class Model:
                     'HNcmsc',
                     '',
                     'nach, gemäß',
-                    'Schabbat · על פי',
+                    f'{self.label} · על פי',
                     'In אף על פי hat die Verbindung konzessive Bedeutung.',
                 )
-            return 'rule', 'פה', 'HNcmsc', '', 'Öffnung, Mund von', 'Schabbat · Status constructus', ''
+            return 'rule', 'פה', 'HNcmsc', '', 'Öffnung, Mund von', f'{self.label} · Status constructus', ''
         if w == clean('מָנָא') and left and plain(left[-1]) == 'רב':
-            return 'rule', 'מנא', 'ANp', '', 'Mana', 'Schabbat · Name nach Rav', ''
+            return 'rule', 'מנא', 'ANp', '', 'Mana', f'{self.label} · Name nach Rav', ''
         if (
             w == clean('רַבִּי')
             and right
@@ -434,7 +437,7 @@ class Model:
                 'HNp',
                 '',
                 'Rabbi',
-                'Schabbat · Titel als Name',
+                f'{self.label} · Titel als Name',
                 'Gemeint ist Rabbi Jehuda ha-Nasi.',
             )
         if (
@@ -444,15 +447,15 @@ class Model:
             and plain(left[-1]) == plain(right[0])
             and plain(right[0]) in ('ארבעה', 'שלשה', 'שלש', 'ארבע', 'ששה', 'חמשה')
         ):
-            return 'rule', 'על', 'HR', '', 'mal', 'Schabbat · Maßangabe', ''
+            return 'rule', 'על', 'HR', '', 'mal', f'{self.label} · Maßangabe', ''
         if w == clean('מִשּׁוּם') and right and plain(right[0]) in TITLES:
-            return 'rule', 'משום', 'HR', '', 'im Namen von', 'Schabbat · Überlieferungsformel', ''
+            return 'rule', 'משום', 'HR', '', 'im Namen von', f'{self.label} · Überlieferungsformel', ''
         if w in self.manual:
             l, m, g, r, sub = self.manual[w]
             return 'rule', l, m, sub, g, 'Schabbat · Formenliste', ''
         rule = specific('', w, left, right, lang)
         if rule and not (plain(w) == 'רבי' and right and plain(right[0]) == 'אומר'):
-            return 'rule', rule[0], rule[1], rule[6], rule[3], 'Schabbat · Wortfolge', rule[4]
+            return 'rule', rule[0], rule[1], rule[6], rule[3], f'{self.label} · Wortfolge', rule[4]
         if status in ('syntax', 'formula', 'phrase') and not incomplete(m) and len(options) == 1:
             return 'rule', l, m, sub, g, src, hint
         pick = self.rank(w, left[-1] if left else '', right[0] if right else '', lang)
@@ -467,14 +470,14 @@ class Model:
             if not clash and not (
                 m.startswith('HV') and verbal_code(pm) and not verbal_code(pm).startswith(m[1:4])
             ):
-                return 'match', pl, pm, ps, pg, 'Schabbat · Vergleich mit Berakhot und Schabbat 2a–5b', ''
+                return 'match', pl, pm, ps, pg, f'{self.label} · Vergleich mit Berakhot und {self.label} 2a–5b', ''
         if not incomplete(m):
             return 'form', l, m, sub, g, src, hint
         if status == 'variant':
             root = ''
         split = self.split(w, root, lang)
         if split:
-            return 'form', *split, 'Schabbat · Vergleich nach Abtrennung der Vorsilbe', ''
+            return 'form', *split, f'{self.label} · Vergleich nach Abtrennung der Vorsilbe', ''
         if m.startswith('HV') and root:
             lemma, code = hebrew_verb(w, root, m, hint)
             return 'form', lemma, code, sub, g, src, 'Flexion aus der Wortform ergänzt.'
@@ -485,7 +488,7 @@ class Model:
                 *pattern,
                 sub,
                 g,
-                'Schabbat · Vergleich vokalisierter Verbalmuster',
+                f'{self.label} · Vergleich vokalisierter Verbalmuster',
                 'Analogie mit mindestens zwei anderen Verbalwurzeln.',
             )
         learned = self.inflections.predict(w, root, lang)
@@ -495,7 +498,7 @@ class Model:
                 *learned,
                 sub,
                 g,
-                'Schabbat · Flexionsvergleich',
+                f'{self.label} · Flexionsvergleich',
                 'Gleiches Vokalmuster und gleiche formbildende Konsonanten.',
             )
         if root and (lang == 'H' or status in ('academy', 'compare')):
@@ -530,7 +533,7 @@ class Model:
                     m,
                     '',
                     '',
-                    'Schabbat · Flexionsvergleich',
+                    f'{self.label} · Flexionsvergleich',
                     'Vorsilbe und Vokalmuster sind vorläufig bestimmt.',
                 )
         t = plain(w)
@@ -541,7 +544,7 @@ class Model:
                 'ANcxs' + 'd',
                 '',
                 '',
-                'Schabbat · Endung auf Alef',
+                f'{self.label} · Endung auf Alef',
                 'Mögliche aramäische Nominalform. Genus unbestimmt.',
             )
         if t.endswith(('ין', 'ים', 'ות')) and len(t) > 4:
@@ -551,12 +554,14 @@ class Model:
                 lang + 'Ncxpa',
                 '',
                 '',
-                'Schabbat · Pluralendung',
+                f'{self.label} · Pluralendung',
                 'Möglicher Plural. Wortart und Grundform unsicher.',
             )
         row = self.extra.get(w)
         if not row:
-            raise ValueError(f'Shabbat form missing for {w}')
+            if self.title == 'Shabbat':
+                raise ValueError(f'Shabbat form missing for {w}')
+            return None
         src = row['source']
         if src == 'form':
             source = 'Schabbat · ergänzende Formenliste'
@@ -754,7 +759,7 @@ def analyze_segment(model, ref, raw, words, stops, initial_data):
         if key in model.passages:
             case = model.passages.pop(key)
             if raw[i] != case['word']:
-                raise ValueError(f'Shabbat text changed at {key}')
+                raise ValueError(f'{model.title} text changed at {key}')
             individual[i] = case['role']
             chosen = (
                 'terminal',
@@ -762,14 +767,16 @@ def analyze_segment(model, ref, raw, words, stops, initial_data):
                 case['morph'],
                 '',
                 case['gloss'],
-                'Schabbat · KI-Einzellesung am Beleg',
+                f'{model.label} · KI-Einzellesung am Beleg',
                 case['note'].strip('-'),
             )
-        elif ref.startswith('104a:') and '״' in w:
+        elif model.title == 'Shabbat' and ref.startswith('104a:') and '״' in w:
             chosen = alphabet(w)
             individual[i] = 'q'
         else:
             chosen = model.choose(w, left, right, lang, status, opts)
+        if chosen is None:
+            continue
         selected[i] = chosen
         morphs[i] = chosen[2]
     answers = {}
@@ -779,6 +786,8 @@ def analyze_segment(model, ref, raw, words, stops, initial_data):
         key = contextual_role(model.roles, w, m, '' if i in stops else prev, '' if i + 1 in stops else nxt)
         if i in individual:
             key = individual[i]
+        elif category == 'extra' and model.title == 'Eruvin' and model.local[w]['role'] != 'e':
+            key = model.local[w]['role']
         elif w in model.manual and category == 'rule' and model.manual[w][3] != 'e':
             key = model.manual[w][3]
         elif (
@@ -795,7 +804,7 @@ def analyze_segment(model, ref, raw, words, stops, initial_data):
             main(m).startswith('Nc')
             and key in ('v', 'p', 'H', 'j', 'k', 'f', 't', 'm', 'x', 'O', 'l', 'u')
             and plain(w) not in TITLES
-            and category == 'tentative'
+            and (category == 'tentative' or (model.title == 'Eruvin' and category == 'extra'))
         ):
             key = 'U'
         if category == 'rule' and plain(w) == 'מנא' and m == 'ANp':
@@ -826,5 +835,5 @@ def analyze_segment(model, ref, raw, words, stops, initial_data):
                 note = (note + ' ' if note else '') + 'Glosse zur Grundform.'
         if not plain(l):
             raise ValueError((ref, i, w, l))
-        answers[i] = ('shabbat-' + category, (reading(l, m, source, g, ROLES[key], note, sub),))
+        answers[i] = (model.title.lower() + '-' + category, (reading(l, m, source, g, ROLES[key], note, sub),))
     return answers

@@ -19,6 +19,7 @@ from gemara_berakhot import Review, METHODS
 import gemara_review
 import gemara_shabbat
 import gemara_opening
+import gemara_eruvin as er
 import gemara_shabbat_context as sc
 from gemara_evidence import clean, evidence, js_value, neighborhoods, prepare, table
 
@@ -42,6 +43,7 @@ LABELS = {
 LABELS.update({'ber-'+k:v+' · Vorschlag' for k,v in METHODS.items() if k not in ('double','prior')})
 LABELS.update(gemara_review.LABELS)
 LABELS.update(sc.LABELS)
+LABELS.update(er.LABELS)
 CHECKED = {'agree','resolved','ambiguous','partial'}
 SUPPLEMENT = CHECKED | {'formula','corroborated','additional','phrase','form','multiple','verse','syntax','compare','prefix'}
 SCHEMA = """
@@ -70,7 +72,7 @@ CREATE VIEW wortkarten AS
 
 
 class Output:
-    def __init__(self, path):
+    def __init__(self, path, eruvin_only=False):
         if path.exists():
             raise FileExistsError(path)
         self.db = sqlite3.connect(path)
@@ -79,8 +81,10 @@ class Output:
         for name in ('strong','weak','suffix'):
             self.db.executemany('INSERT INTO paradigma VALUES(?,?,?,?,?,?,?,?,?)',
                                 (tuple(r.values()) for r in table(name)))
-        self.db.executemany('INSERT INTO gegenpruefung VALUES(?,?,?,?,?,?,?,?,?,?,?)',
-                            (tuple(r.values()) for r in table('audit')))
+        self.eruvin_only = eruvin_only
+        if not eruvin_only:
+            self.db.executemany('INSERT INTO gegenpruefung VALUES(?,?,?,?,?,?,?,?,?,?,?)',
+                                (tuple(r.values()) for r in table('audit')))
         self.last = 0
 
     def write(self, book, analyzer, rows):
@@ -88,6 +92,8 @@ class Output:
         opening = {}
         opening_status = None
         model = None
+        comparison = None
+        early_pages = gemara_shabbat.PAGES
         if title=='Shabbat':
             opening_status = gemara_shabbat.STATUS
             rows,opening = gemara_shabbat.review(rows)
@@ -96,7 +102,12 @@ class Output:
             amendments = (gemara_shabbat.Followup(), gemara_shabbat.Revisions())
         elif title=='Eruvin':
             opening_status = 'eruvin-context'
-            rows,opening = gemara_opening.review(rows,title,gemara_opening.ERUVIN_PAGES)
+            early_pages = gemara_opening.ERUVIN_PAGES
+            rows,opening = gemara_opening.review(rows,title,early_pages)
+            rows = sc.outside_quotes(rows,title,early_pages)
+            model = er.model(rows,opening)
+            amendments = ()
+            comparison = er.Comparison()
         review = Review() if title=='Berakhot' else None
         sentences = gemara_review.SentenceReview() if review else None
         slug = re.sub('[^a-z0-9]+','-',title.lower()).strip('-')
@@ -107,10 +118,10 @@ class Output:
         eligible = sum(sum(bool(w) for w in raw) for raw,_,_ in rows.values())
         tid = self.db.execute('INSERT INTO traktat(titel,text_hash,woerter,ausgeschlossen) VALUES(?,?,?,?)',
                               (title,book['textHash'],total,total-eligible)).lastrowid
-        labels = {k:v for k,v in LABELS.items() if k not in (gemara_shabbat.STATUS,'eruvin-context') and k not in sc.LABELS and
+        labels = {k:v for k,v in LABELS.items() if k not in (gemara_shabbat.STATUS,'eruvin-context') and k not in sc.LABELS and k not in er.LABELS and
                   (review or k in SUPPLEMENT or k.startswith('pilot-'))}
         if model:
-            labels.update(sc.LABELS)
+            labels.update(er.LABELS if comparison else sc.LABELS)
         if opening_status:
             labels[opening_status] = LABELS[opening_status]
         observations, db_index, cards, units, stats = [], {}, {}, {}, Counter()
@@ -121,7 +132,7 @@ class Output:
             contexts = {i:ctx['readings'][rid] for i,rid in ctx['units'].get(addr,())}
             ids = [0]*len(words)
             later = {}
-            if model and daf not in gemara_shabbat.PAGES:
+            if model and daf not in early_pages:
                 inputs = [None]*len(words)
                 for i,word in enumerate(raw):
                     if word:
@@ -143,7 +154,10 @@ class Output:
                     status,options = opening_status,(opening[addr,i],)
                 else:
                     status,options = analyzer.resolve(title,addr,i,word,left,right,record,scripture.get(i),contexts.get(i))
-                if review:
+                if comparison:
+                    original = inputs[i][1:] if daf not in early_pages else (status,options)
+                    status,options,pages = comparison.check(daf,int(number),i+1,words[i],record,status,options,original)
+                elif review:
                     status, options = review.apply(daf,int(number),i+1,words[i],left,right,status,options,status in CHECKED)
                     status,options,pages = sentences.apply((daf,int(number),i+1),word,record,
                                                            status,options,review.audit[-1][4:6])
@@ -153,7 +167,7 @@ class Output:
                 key = (status,options,pages)
                 ident = db_index.setdefault(key,self.last+1+len(db_index))
                 observations.append((tid,daf,int(number),i+1,word,ident,witness))
-                if options and (review or status in SUPPLEMENT or status==opening_status or status in sc.LABELS):
+                if options and (comparison or review or status in SUPPLEMENT or status==opening_status or status in sc.LABELS):
                     entry = (words[i],status,options,pages)
                     ids[i] = cards.setdefault(entry,len(cards)+1)
             if any(ids):
@@ -162,7 +176,7 @@ class Output:
             for amendment in amendments:
                 amendment.finish()
         if model and model.passages:
-            raise ValueError(f'Unused Shabbat reading at {next(iter(model.passages))}')
+            raise ValueError(f'Unused {title} reading at {next(iter(model.passages))}')
         if stats.total()!=eligible or (title=='Berakhot' and sum(stats[k] for k in CHECKED)!=len(analyzer.checked)):
             raise ValueError((title,stats))
         self.db.executemany('INSERT INTO analyse VALUES(?,?,?)',
@@ -171,6 +185,8 @@ class Output:
                             ((ident,n,*o,root_of(*o[:2])) for (_,opts,_),ident in db_index.items() for n,o in enumerate(opts,1)))
         self.db.executemany('INSERT INTO stelle(traktat_id,blatt,segment,wort_nr,wort,analyse_id,maagarim_id) '
                             'VALUES(?,?,?,?,?,?,?)',observations)
+        if comparison:
+            comparison.save(self.db)
         if review:
             review.save(self.db)
             sentences.save(self.db)
@@ -203,8 +219,17 @@ class Output:
             WHERE s.wort IS NOT g.wort OR a.status IS NOT g.entscheidung
         ''').fetchone()[0]
         expected = self.db.execute("SELECT woerter-ausgeschlossen FROM traktat WHERE titel='Berakhot'").fetchone()
-        if expected != self.db.execute('SELECT count(*) FROM gegenpruefung').fetchone():
+        if self.eruvin_only:
+            if expected or self.db.execute('SELECT titel FROM traktat').fetchall() != [('Eruvin',)]:
+                raise ValueError('Expected only Eruvin')
+        elif expected != self.db.execute('SELECT count(*) FROM gegenpruefung').fetchone():
             raise ValueError('Missing Berakhot reviews')
+        if self.db.execute("SELECT id FROM traktat WHERE titel='Eruvin'").fetchone():
+            n = self.db.execute('''SELECT count(*) FROM stelle s JOIN eruvin_abgleich e
+                USING(blatt,segment,wort_nr) JOIN traktat t ON s.traktat_id=t.id WHERE t.titel='Eruvin'
+            ''').fetchone()[0]
+            if n != self.db.execute("SELECT woerter-ausgeschlossen FROM traktat WHERE titel='Eruvin'").fetchone()[0]:
+                raise ValueError('Missing Eruvin source comparisons')
         if inconsistent:
             raise ValueError(f'{inconsistent} audit entries differ from the text or decision')
         if self.db.execute('PRAGMA quick_check').fetchone()!=('ok',):
@@ -212,9 +237,9 @@ class Output:
         self.db.close()
 
 
-def generate(source, ev, output):
+def generate(source, ev, output, eruvin_only=False):
     analyzer = Analyzer(ev)
-    results = Output(output)
+    results = Output(output, eruvin_only)
     counts = Counter()
     for book, rows in source:
         tally = results.write(book,analyzer,rows)
@@ -228,14 +253,18 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('cache',type=Path)
     parser.add_argument('output',type=Path)
-    parser.add_argument('--berakhot', action='store_true',
+    selected = parser.add_mutually_exclusive_group()
+    selected.add_argument('--eruvin', action='store_true',
+                          help='Use all books as evidence but only emit Eruvin and its card data.')
+    selected.add_argument('--berakhot', action='store_true',
                         help='Use all books as evidence but only emit Berakhot and its card data.')
     args = parser.parse_args()
+    target = 'Eruvin' if args.eruvin else 'Berakhot' if args.berakhot else None
     # Cache only this run's authenticated, masked inputs inside a private directory.
     with TemporaryDirectory() as tmp:
         def collect():
             for n, data in enumerate(prepare(args.cache)):
-                if not args.berakhot or data[0]['title']=='Berakhot':
+                if not target or data[0]['title']==target:
                     with (Path(tmp)/f'{n:02}.bin').open('wb') as stream:
                         pickle.dump(data,stream,protocol=5)
                 yield data
@@ -246,4 +275,4 @@ if __name__ == '__main__':
                     yield pickle.load(stream)
 
         ev = evidence(collect())
-        generate(replay(),ev,args.output)
+        generate(replay(),ev,args.output,args.eruvin)

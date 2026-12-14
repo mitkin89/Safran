@@ -136,9 +136,9 @@ Der Vergleich verwendet die Wortkarten der 34 übrigen Traktate unter `app/gemar
 
 Die CSV im ZIP enthält den Vergleich je Stelle. Nach den Korrekturen stimmen 72.264 Codes überein, 18.947 weichen bei Sprache oder Wortart ab, 14.439 bei anderen Merkmalen. An 160 Stellen hat der Vergleich keinen Vorschlag, darunter zahlreiche Kürzel. Ein Vergleichslemma erscheint nur bei eindeutigem Befund für dieselbe vokalisierte Form und den ausgewählten Code. Ein abweichender Code zeigt Prüfbedarf an. Der Vergleich ändert keine Wortkarten.
 
-## Eruvin 2a–5b
+## Eruvin 2a–105a
 
-In `eruvin.tsv` tragen 2.079 Wortstellen den Status `eruvin-context`. Das sind KI-Einzellesungen im Satz mit wiederverwendeten Formanalysen. Eine unabhängige Zweitlesung und eine menschliche Prüfung stehen aus. Ab 6a bleibt der bisherige Stand erhalten.
+In `eruvin.tsv` tragen 2.079 Wortstellen den Status `eruvin-context`. Das sind KI-Einzellesungen im Satz mit wiederverwendeten Formanalysen. Weitere 72 Stellen sind in `eruvin-passages.tsv` mit Wortnummer, Wortlaut und einer Einzelentscheidung dokumentiert. Die übrigen 59.903 Stellen sind Vorschläge. Eine unabhängige philologische Zweitlesung und eine menschliche Prüfung stehen aus.
 
 | Blatt | Einzellesungen | Zusätzlich ausgesparte Wörter aus Mischna-Zitaten |
 |---|---:|---:|
@@ -157,6 +157,24 @@ Die letzte Spalte zählt nur die nach der allgemeinen Abgrenzung noch vorhandene
 - Auf 3a folgt auf דתנן das Balkenzitat aus Middot 3,7. Die Baraita auf 3b, Segment 2 bleibt trotz des ähnlichen Wortlauts am Anfang von Eruvin 1,1 erhalten. Das Zitat aus Kilajim 4,1–2 reicht von Segment 16 bis zum Ende von Segment 18. In Segment 19 folgt Kilajim 5,2.
 - Auf 4a sind die Zitate aus Negaim 13,9 und Ohalot 2,3 ausgespart, auf 4b die aus Kelim 17,1 und 17,10. Die Zuordnung zu den Mischna-Stellen beruht auf dem Inhalt. Der Wortlaut im Bavli weicht teils ab. Die Schriftzitate und ihre Auslegung bleiben sichtbar.
 - Auf 5a steht in Segment 8 das aramäische אִין als Zustimmung und in Segment 9 das hebräische אֵין als Verneinung. Die letzte Wortkarte von 5b gehört zu einer Aussage, die auf 6a weitergeht.
+
+### Gesamtprüfung und Export
+
+Aus 68.757 Positionen bleiben 62.054 Wortstellen auf 207 Blattseiten. Die allgemeine Abgrenzung spart 4.793 Positionen aus, die Einzeldatei weitere 210 und `eruvin-quotes.tsv` weitere 1.700 in 129 Bereichen. Der Aufbau prüft die exakte Wortfolge einschließlich der Punktierung. Die ausgesparten Wörter verschieben keine Wortnummern. Kurze und frei formulierte Zitate können unerkannt bleiben.
+
+```sh
+python app/tools/maagarim-index/build_gemara.py --eruvin CACHE_DIR Eruvin.sqlite
+python app/tools/maagarim-index/export_eruvin.py Eruvin.sqlite Eruvin-2a-105a.xlsx
+```
+
+Der Einzelaufbau verwendet die 37 Quelldateien und schreibt nur die Wortkarten von Eruvin und die angegebene Datenbank. Die Arbeitsmappe enthält den Kontext und die erste Lesart. Die Datenbank bewahrt auch Alternativen. `eruvin_abgleich` hält je Stelle die Eingangslesarten, den Maʾagarim-Abgleich und den Formvergleich fest. Die Schlüssel sind Blatt, Segment und Wortnummer. Auf 2a–5b ist die Einzellesung der Ausgangsbefund.
+
+- Das Kontextmodell vergleicht mit den ersten Lesarten in Berakhot und den Einzelanalysen von Eruvin 2a–5b. Es verwendet auch die gemeinsamen Formregeln und Glossen aus Schabbat. Die Einzelfälle und die Buchstabenauslegung auf Schabbat 104a werden nicht übertragen. `eruvin-forms.tsv` ergänzt 1.014 punktierte Formen. Die Zuordnung zu einer Form belegt keine bestimmte Satzfunktion.
+- `eruvin-grammar.tsv` ordnet den 111 Einträgen aus `bavli_grammar.py` zulässige Analysen zu. Der Abgleich berücksichtigt Punktierung, gegliedertes Lemma, Sprache, Morphologie und Subjektklitikon. Hinzu kommen `frequent.tsv` und der Vergleich der Konsonanten mit den Paradigmen in `strong.tsv`, `weak.tsv` und `suffix.tsv`. Die Seitenangaben stammen aus den vorliegenden Tabellen zu Bar-Asher Siegal (2013) und Sokoloff (DJBA, 2002). Eine erneute Durchsicht der Bücher fand nicht statt. Die Kriterien prüfen die erste Lesart. Die Hinweise gelten nur für diese.
+- 10.693 Wortstellen passen zu einer erfassten Form, 2.644 zu einem Paradigma, zusammen 11.108 verschiedene Stellen. Bei 21.190 Stellen ist die Grundform im lokalen Maʾagarim-Beleg vergleichbar. Die Gruppen überschneiden sich. 29.796 Stellen bleiben ohne einen dieser Treffer. Eine andere Schreibung, Lemmakonvention oder Sprachzuordnung ist für sich genommen kein Fehlernachweis.
+- 5.664 Stellen sind als unsicher und 3.121 als vorläufige Formanalysen ausgewiesen. Bei 3.558 ersten Lesarten fehlt die deutsche Glosse. 7.171 Wortstellen enthalten mehr als eine Analyse. Diese Zahlen überschneiden sich.
+- Der zweite Algorithmus im Export vergleicht mit den 34 übrigen Traktaten ohne Berakhot, Schabbat und Eruvin. Eingaben sind die punktierten Wörter und die Lücken im Segment. Die Ergebnisse ändern keine Wortkarte und sind keine unabhängige fachliche Prüfung.
+- In 11b, Segment 13, ist שדינהו in Wort 19 ein Imperativ und in Wort 22 eine erzählende Verbform. Bei בשני regiert das Zahlwort in 8b, Segment 16, die beiden Wände. In 51b, Segment 8, ist von den Jahren der Hungersnot die Rede. In 105a, Segment 10, bezieht sich das Suffix in קושרה und עונבה auf die Saite.
 
 ## Abgrenzung
 
