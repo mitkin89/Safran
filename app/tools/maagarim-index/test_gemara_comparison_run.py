@@ -6,7 +6,7 @@ from unittest.mock import patch
 from compare_gemara import Comparison, segments
 from gemara_analysis import reading
 from gemara_evidence import table
-from gemara_opening import review
+from gemara_opening import ERUVIN_PAGES, review
 from gemara_shabbat import Followup, Revisions
 
 
@@ -53,20 +53,31 @@ class FollowupTests(unittest.TestCase):
     def test_eruvin_citations_are_position_checked(self):
         rows = {}
         for record in table('eruvin'):
-            segment, index = map(int, record['ref'].split(':')[1].split('.'))
-            page = 2 if record['ref'].startswith('2a:') else 3
+            daf, position = record['ref'].split(':')
+            segment, index = map(int, position.split('.'))
+            page = (int(daf[:-1]) - 1) * 2 + (daf[-1] == 'b')
             addr = f'[{page},{segment-1}]'
             words = rows.setdefault(addr, ([], set(), {}))[0]
             words.extend([''] * (index - len(words)))
             words[index - 1] = record['word']
-        filtered, analyses = review(rows, 'Eruvin', {'2a', '2b'})
-        self.assertEqual(len(analyses), 480)
+        filtered, analyses = review(rows, 'Eruvin', ERUVIN_PAGES)
+        self.assertEqual(len(analyses), 2079)
+        self.assertEqual(sum(sum(map(bool, raw)) for raw, _, _ in rows.values()), 2289)
+        self.assertEqual(analyses['[5,15]', 0][0], 'ד/תני')
+        self.assertFalse(any(filtered['[5,15]'][0][1:]))
+        self.assertFalse(any(filtered['[5,16]'][0]))
+        self.assertFalse(any(filtered['[5,17]'][0]))
+        self.assertEqual(analyses['[8,9]', 3][-1], '2ms')
         self.assertTrue(rows['[2,6]'][0][1])
         self.assertFalse(any(filtered['[2,6]'][0][1:]))
         self.assertEqual(analyses['[2,10]', 7][-1], '2ms')
+        rows['[9,10]'][0].append('אחר')
+        with self.assertRaisesRegex(ValueError, r'5b:11\.10'):
+            review(rows, 'Eruvin', ERUVIN_PAGES)
+        rows['[9,10]'][0].pop()
         rows['[2,6]'][0][1] = 'אחר'
         with self.assertRaisesRegex(ValueError, '2a:7.2'):
-            review(rows, 'Eruvin', {'2a', '2b'})
+            review(rows, 'Eruvin', ERUVIN_PAGES)
 
     def test_no_training_from_target_or_ambiguous_label(self):
         from pathlib import Path

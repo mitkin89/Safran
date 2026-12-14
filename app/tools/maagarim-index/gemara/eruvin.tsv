@@ -508,3 +508,1783 @@ ref	word	lemma	morph	subject	role	gloss	note
 2b:15.23	לְמַעֵט״	ל/מעט	HR/Vpc	-	I	zu verkleinern	-
 2b:16.1	אֶלָּא	אלא	AC	-	k	vielmehr	-
 2b:16.2	מֵעַתָּה	מן/עתה	HR/D	-	d	demnach	-
+3a:1.1	לָא	לא	ATn	-	m	nicht	-
+3a:1.2	תַּיהֲנֵי	הני	AVqi3fs	-	p	soll helfen	-
+3a:1.3	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+3a:1.4	אֲמַלְתְּרָא	אמלתרא	ANcfsd	-	s	ein Zierbalken	Die Frage setzt 2b fort. Das auffällige Bauteil soll eine größere Höhe ermöglichen. Seine Gestalt wird weiter unten erörtert.
+3a:1.5	דְּהָא	ד/הא	ATr/T	-	l	denn siehe	-
+3a:1.6	הֵיכָל	היכל	HNcmsa	-	Thema	der Tempelraum	-
+3a:1.7	אֲמַלְתְּרָא	אמלתרא	ANcfsd	-	s	ein Zierbalken	-
+3a:1.8	הַוְיָא	הוי	AVqp3fs	-	p	war vorhanden	-
+3a:1.9	לֵיהּ	ל	AR/Sp3ms	-	i	bei ihm	-
+3a:1.10	וַאֲפִילּוּ	ו/אפילו	AC/D	-	d	und selbst	-
+3a:1.11	הָכִי	הכי	AD	-	d	so	-
+3a:1.12	עֶשְׂרִים	עשרים	HAcbpa	-	z	zwanzig	-
+3a:1.13	אַמָּה	אמה	HNcfsa	-	e	Elle	-
+3a:1.14	הוּא	הוא	APp3ms	-	K	ist es	-
+3a:1.15	דְּגָבוֹהַּ	ד/גבוה	ATr/Aamsa	-	p	dass er hoch ist	-
+3a:1.16	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	denn wir haben gelernt	Es folgt das Zitat über die Balken aus Middot 3,7 in der Fassung des Bavli.
+3a:1.17	חָמֵשׁ	-	-	-	-	-	Mischna-Zitat
+3a:1.18	אֲמַלְתְּרָאוֹת	-	-	-	-	-	Mischna-Zitat
+3a:1.19	שֶׁל	-	-	-	-	-	Mischna-Zitat
+3a:1.20	מֵילָה	-	-	-	-	-	Mischna-Zitat
+3a:1.21	הָיוּ	-	-	-	-	-	Mischna-Zitat
+3a:1.22	עַל	-	-	-	-	-	Mischna-Zitat
+3a:1.23	גַּבָּיו	-	-	-	-	-	Mischna-Zitat
+3a:1.24	זוֹ	-	-	-	-	-	Mischna-Zitat
+3a:1.25	לְמַעְלָה	-	-	-	-	-	Mischna-Zitat
+3a:1.26	מִזּוֹ	-	-	-	-	-	Mischna-Zitat
+3a:1.27	וְזוֹ	-	-	-	-	-	Mischna-Zitat
+3a:1.28	לְמַעְלָה	-	-	-	-	-	Mischna-Zitat
+3a:1.29	מִזּוֹ	-	-	-	-	-	Mischna-Zitat
+3a:2.1	וְהַאי	ו/האי	AC/Pdms	-	h	und dies	-
+3a:2.2	מַאי	מאי	APi	-	f	was	-
+3a:2.3	תְּיוּבְתָּא	תיובתא	ANcfsd	-	y	eine Widerlegung	-
+3a:2.4	דִילְמָא	דילמא	AD	-	x	vielleicht	-
+3a:2.5	כִּי	כי	AC	-	l	als	-
+3a:2.6	תַּנְיָא	תני	AVqsfsa	-	p	gelehrt wurde	-
+3a:2.7	הָהִיא	ההיא	APdfs	-	s	jene Stelle	-
+3a:2.8	דַּאֲמַלְתְּרָאוֹת	ד/אמלתרא	ATr/Ncfpa	-	a	über die Zierbalken	-
+3a:2.9	בָּאוּלָם	ב/אולם	HRd/Ncmsa	-	b	von der Vorhalle	-
+3a:2.10	תַּנְיָא	תני	AVqsfsa	-	p	wurde es gelehrt	-
+3a:3.1	וְהַאי	ו/האי	AC/Pdms	-	h	und dies	-
+3a:3.2	מַאי	מאי	APi	-	f	was	-
+3a:3.3	קוּשְׁיָא	קושיא	ANcfsd	-	y	ein Einwand	-
+3a:3.4	דִילְמָא	דילמא	AD	-	x	vielleicht	-
+3a:3.5	תַּבְנִית	תבנית	HNcfsc	-	c	die Bauform	-
+3a:3.6	הֵיכַל	היכל	HNcmsa	-	g	des Tempelraums	-
+3a:3.7	כְּתַבְנִית	כ/תבנית	HR/Ncfsc	-	Vergleich	wie die Bauform	-
+3a:3.8	אוּלָם	אולם	HNcmsa	-	g	der Vorhalle	-
+3a:4.1	אַלְּמָה	אלמה	AD	-	f	weshalb dann	-
+3a:4.2	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:4.3	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+3a:4.4	אִילְעָא	אילעא	ANp	-	S	Ila	-
+3a:4.5	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:4.6	רַב	רב	ANp	-	S	Rav	-
+3a:4.7	רְחָבָה	רחב	HAafsa	-	p	ist sie breit	Das feminine Adjektiv bezieht sich auf die קורה, den Querbalken.
+3a:4.8	אַרְבָּעָה	ארבע	HAcmsa	-	z	vier [Handbreiten]	-
+3a:4.9	אַף	אף	HTa	-	F	selbst	-
+3a:4.10	עַל	על	HR	-	F	trotz	-
+3a:4.11	פִּי	פה	HNcmsc	-	F	des Umstands	-
+3a:4.12	שֶׁאֵינָהּ	ש/אין	HTr/Tn/Sp3fs	-	m	dass sie nicht ist	-
+3a:4.13	בְּרִיאָה	בריא	HAafsa	-	y	tragfähig	-
+3a:4.14	וְאִם	ו/אם	HC/C	-	k	und wenn	-
+3a:4.15	יֵשׁ	יש	HT	-	p	es gibt	-
+3a:4.16	לָהּ	ל	HR/Sp3fs	-	i	an ihr	-
+3a:4.17	אֲמַלְתְּרָא	אמלתרא	ANcfsd	-	s	ein Zierbalken	-
+3a:4.18	אֲפִילּוּ	אפילו	HC	-	k	selbst	-
+3a:4.19	גְּבוֹהָה	גבוה	HAafsa	-	p	sie ist hoch	-
+3a:4.20	יוֹתֵר	יותר	HD	-	d	mehr	-
+3a:4.21	מֵעֶשְׂרִים	מן/עשרים	HR/Acbpa	-	z	als zwanzig	-
+3a:4.22	אַמָּה	אמה	HNcfsa	-	e	Elle	-
+3a:4.23	אֵינוֹ	אין	HTn/Sp3ms	-	m	er ist nicht	-
+3a:4.24	צָרִיךְ	צריך	HAamsa	-	y	verpflichtet	-
+3a:4.25	לְמַעֵט	ל/מעט	HR/Vpc	-	I	zu verkleinern	-
+3a:5.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:5.2	רַב	רב	ANcmsa	-	t	Rav	-
+3a:5.3	יוֹסֵף	יוסף	HNp	-	S	Josef	-
+3a:5.4	אֲמַלְתְּרָא	אמלתרא	ANcfsd	-	Thema	die Vorschrift zum Zierbalken	-
+3a:5.5	מַתְנִיתָא	מתניתא	ANcfsd	-	y	eine Baraita	-
+3a:5.6	הִיא	היא	APp3fs	-	K	ist es	-
+3a:5.7	מַאן	מאן	APi	-	f	wer	-
+3a:5.8	קָתָנֵי	קא/תני	AT/Vqrmsa	-	v	er lehrt	-
+3a:5.9	לַהּ	ל	AR/Sp3fs	-	o	sie	-
+3a:6.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:6.2	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+3a:6.3	וְהָא	ו/הא	AC/T	-	j	aber doch	-
+3a:6.4	חָמָא	חמא	ANp	-	S	Chama	-
+3a:6.5	בְּרֵיהּ	בר	ANcmsc/Sp3ms	-	A	der Sohn	-
+3a:6.6	דְּרַבָּה	ד/רבה	ATr/Np	-	g	von Rabba	-
+3a:6.7	בַּר	בר	ANcmsc	-	N	Bar	-
+3a:6.8	אֲבוּהּ	אבוה	ANp	-	N	Avuha	-
+3a:6.9	קָתָנֵי	קא/תני	AT/Vqrmsa	-	v	er lehrt	-
+3a:6.10	לַהּ	ל	AR/Sp3fs	-	o	sie	-
+3a:6.11	וְתִיהְוֵי	ו/הוי	AC/Vqi3fs	-	K	und sie sei	-
+3a:6.12	אֲמַלְתְּרָא	אמלתרא	ANcfsd	-	s	die Vorschrift zum Zierbalken	-
+3a:6.13	מַתְנִיתָא	מתניתא	ANcfsd	-	y	eine Baraita	-
+3a:6.14	וְתִיקְשֵׁי	ו/קשי	AC/Vqi3fs	-	p	und sie widerspreche	-
+3a:6.15	לְרַב	ל/רב	AR/Np	-	i	Rav	-
+3a:7.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:7.2	לְךָ	ל	HR/Sp2ms	-	i	dir	-
+3a:7.3	רַב	רב	ANp	-	S	Rav	-
+3a:7.4	דַּל	דלל	AVqv2ms	-	p	lass beiseite	-
+3a:7.5	אֲנָא	אנא	APp1cs	-	o	mich	In דל אנא מהכא bittet Rav, die eigene Aussage aus dem Vergleich herauszunehmen.
+3a:7.6	מֵהָכָא	מן/הכא	AR/D	-	R	von hier	-
+3a:7.7	מַתְנְיָיתָא	מתניתא	ANcfpd	-	s	die Baraitot	-
+3a:7.8	מִי	מי	ATi	-	f	etwa?	-
+3a:7.9	לָא	לא	ATn	-	m	nicht	-
+3a:7.10	קַשְׁיָין	קשי	AAafpa	-	p	stehen im Widerspruch	-
+3a:7.11	אַהֲדָדֵי	על/הדדי	AR/Pf	-	b	zueinander	-
+3a:7.12	אֶלָּא	אלא	AC	-	k	vielmehr	-
+3a:7.13	מַאי	מאי	APi	-	f	was	-
+3a:7.14	אִית	אית	AT	-	p	es gibt	-
+3a:7.15	לָךְ	ל	AR/Sp2ms	-	i	dir	-
+3a:7.16	לְמֵימַר	ל/אמר	AR/Vqc	-	I	zu sagen	-
+3a:7.17	תַּנָּאֵי	תנא	ANcmpa	-	y	unterschiedliche Tannaiten	Gemeint ist eine Meinungsverschiedenheit zwischen Tannaiten.
+3a:7.18	הִיא	היא	APp3fs	-	K	ist es	-
+3a:7.19	לְדִידִי	ל/דידי	AR/Pp1cs	-	b	für mich	-
+3a:7.20	נָמֵי	נמי	AD	-	d	auch	-
+3a:7.21	תַּנָּאֵי	תנא	ANcmpa	-	y	unterschiedliche Tannaiten	-
+3a:7.22	הִיא	היא	APp3fs	-	K	ist es	-
+3a:8.1	רַב	רב	ANcmsa	-	t	Rav	-
+3a:8.2	נַחְמָן	נחמן	ANp	-	S	Nachman	-
+3a:8.3	בַּר	בר	ANcmsc	-	N	Bar	-
+3a:8.4	יִצְחָק	יצחק	HNp	-	N	Jizchak	-
+3a:8.5	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:8.6	בְּלָא	ב/לא	AR/Tn	-	r	ohne	-
+3a:8.7	רַב	רב	ANp	-	B	Rav	-
+3a:8.8	מַתְנְיָיתָא	מתניתא	ANcfpd	-	s	die Baraitot	-
+3a:8.9	אַהֲדָדֵי	על/הדדי	AR/Pf	-	b	zueinander	-
+3a:8.10	לָא	לא	ATn	-	m	nicht	-
+3a:8.11	קַשְׁיָין	קשי	AAafpa	-	p	stehen im Widerspruch	-
+3a:8.12	לְרַבָּנַן	ל/רבנן	AR/Ncmpa	-	b	nach den Weisen	-
+3a:8.13	קוֹרָה	קורה	HNcfsa	-	Thema	der Querbalken	-
+3a:8.14	טַעְמָא	טעמא	ANcmsd	-	s	der Grund	-
+3a:8.15	מַאי	מאי	APi	-	f	was	-
+3a:8.16	מִשּׁוּם	משום	HR	-	r	wegen	-
+3a:8.17	הֶיכֵּרָא	היכרא	ANcmsd	-	B	der Erkennbarkeit	-
+3a:8.18	וְהַאי	ו/האי	AC/Pdms	-	h	und dies	-
+3a:8.19	דְּקָתָנֵי	ד/קא/תני	ATr/T/Vqrmsa	-	q	dass er lehrt	-
+3a:8.20	יָתֵר	יתר	HD	-	d	höher	-
+3a:8.21	מִפִּתְחוֹ	מן/פתח	HR/Ncmsc/Sp3ms	-	Vergleich	als der Eingang	-
+3a:8.22	שֶׁל	של	HR	-	r	von	-
+3a:8.23	הֵיכָל״	היכל	HNcmsa	-	g	des Tempelraums	-
+3a:8.24	סִימָנָא	סימנא	ANcmsd	-	y	ein Merkzeichen	Das Tempelmaß dient hier als Merkregel für die Höhe.
+3a:8.25	בְּעָלְמָא	ב/עלמא	AR/Ncmsd	-	d	lediglich	-
+3a:9.1	וְרַב	ו/רב	AC/Ncmsa	-	t	und Rav	-
+3a:9.2	נַחְמָן	נחמן	ANp	-	Thema	Nachman	-
+3a:9.3	בַּר	בר	ANcmsc	-	N	Bar	-
+3a:9.4	יִצְחָק	יצחק	HNp	-	N	Jizchak	-
+3a:9.5	הָנִיחָא	ה/ניחא	AT/Aafsa	-	p	das leuchtet ein	-
+3a:9.6	אִי	אי	AC	-	l	wenn	-
+3a:9.7	לָא	לא	ATn	-	m	nicht	-
+3a:9.8	סְבִירָא	סבר	AVqsfsa	-	p	einleuchtet	-
+3a:9.9	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+3a:9.10	הָא	הא	APdfs	-	s	die Ansicht	-
+3a:9.11	דְּרַבָּה	ד/רבה	ATr/Np	-	g	von Rabba	-
+3a:9.12	אֶלָּא	אלא	AC	-	k	vielmehr	-
+3a:9.13	אִי	אי	AC	-	l	wenn	-
+3a:9.14	סְבִירָא	סבר	AVqsfsa	-	p	einleuchtet	-
+3a:9.15	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+3a:9.16	הָא	הא	APdfs	-	s	die Ansicht	-
+3a:9.17	דְּרַבָּה	ד/רבה	ATr/Np	-	g	von Rabba	-
+3a:9.18	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	denn es sagte	-
+3a:9.19	רַבָּה	רבה	ANp	-	S	Rabba	-
+3a:9.20	כְּתִיב	כתב	AVqsmsa	-	p	steht geschrieben	-
+3a:9.21	לְמַעַן	למען	HC	-	l	damit	Beginn des Zitats aus Lev 23,43.
+3a:9.22	יֵדְעוּ	ידע	HVqi3mp	-	p	sie wissen	-
+3a:9.23	דוֹרוֹתֵיכֶם	דור	HNcmpc/Sp2mp	-	s	eure Generationen	-
+3a:9.24	כִּי	כי	HC	-	l	dass	-
+3a:9.25	בַסֻּכּוֹת	ב/סוכה	HRd/Ncfpa	-	R	in den Hütten	-
+3a:9.26	הוֹשַׁבְתִּי״	ישב	HVhp1cs	-	p	ich wohnen ließ	-
+3a:9.27	עַד	עד	HR	-	r	bis zu	-
+3a:9.28	עֶשְׂרִים	עשרים	HAcbpa	-	z	zwanzig	-
+3a:9.29	אַמָּה	אמה	HNcfsa	-	e	Elle	-
+3a:9.30	אָדָם	אדם	HNcmsa	-	s	ein Mensch	-
+3a:9.31	יוֹדֵעַ	ידע	HVqrmsa	-	p	weiß	-
+3a:9.32	שֶׁדָּר	ש/דור	HTr/Vqrmsa	-	p	dass er wohnt	-
+3a:9.33	בַּסּוּכָּה	ב/סוכה	HRd/Ncfsa	-	R	in der Laubhütte	-
+3a:9.34	לְמַעְלָה	ל/מעלה	HR/D	-	R	oberhalb	-
+3a:9.35	מֵעֶשְׂרִים	מן/עשרים	HR/Acbpa	-	z	von zwanzig	-
+3a:9.36	אַמָּה	אמה	HNcfsa	-	e	Elle	-
+3a:9.37	אֵין	אין	HTn	-	m	nicht	-
+3a:9.38	אָדָם	אדם	HNcmsa	-	s	ein Mensch	-
+3a:9.39	יוֹדֵעַ	ידע	HVqrmsa	-	p	weiß	-
+3a:9.40	מִשּׁוּם	משום	HR	-	F	aus dem Grund	-
+3a:9.41	דְּלָא	ד/לא	ATr/Tn	-	m	dass nicht	-
+3a:9.42	שָׁלְטָא	שלט	AVqrfsa	-	p	erfasst	Das Subjekt עינא folgt dem Verb. Es geht darum, ob das Dach ins Blickfeld kommt.
+3a:9.43	בֵּיהּ	ב	AR/Sp3ms	-	b	es	Das maskuline Suffix bezieht sich dem Sinn nach wohl auf das Laubdach (סכך).
+3a:9.44	עֵינָא	עינא	ANcfsd	-	s	das Auge	-
+3a:10.1	אַלְמָא	אלמא	AD	-	d	folglich	-
+3a:10.2	גַּבֵּי	גבי	AR	-	r	in Bezug auf	-
+3a:10.3	סוּכָּה	סוכה	HNcfsa	-	B	die Laubhütte	-
+3a:10.4	נָמֵי	נמי	AD	-	d	auch	-
+3a:10.5	בְּהֶיכֵּרָא	ב/היכרא	AR/Ncmsd	-	b	über die Erkennbarkeit	-
+3a:10.6	פְּלִיגִי	פלג	AVqsmpa	-	p	sie sind uneinig	-
+3a:10.7	אִיפְּלוֹגֵי	פלג	AVic	-	I	sich zu streiten	-
+3a:10.8	בְּתַרְתֵּי	ב/תרתין	AR/Acfsa	-	b	in zwei Fällen	-
+3a:10.9	לְמָה	ל/מה	HR/Pi	-	f	wozu	-
+3a:10.10	לִי	ל	HR/Sp1cs	-	i	für mich	-
+3a:11.1	צְרִיכָא	צריך	AAafsa	-	y	es ist nötig	-
+3a:11.2	דְּאִי	ד/אי	ATr/C	-	l	denn wenn	-
+3a:11.3	אַשְׁמְעִינַן	שמע	AVap3ms/Sp1cp	-	p	er uns gelehrt hätte	-
+3a:11.4	גַּבֵּי	גבי	AR	-	r	in Bezug auf	-
+3a:11.5	סוּכָּה	סוכה	HNcfsa	-	B	die Laubhütte	-
+3a:11.6	בְּהָא	ב/הא	AR/Pdx	-	b	darüber	-
+3a:11.7	קָאָמַר	קא/אמר	AT/Vqrmsa	-	v	er sagt	-
+3a:11.8	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+3a:11.9	יְהוּדָה	יהודה	HNp	-	S	Jehuda	-
+3a:11.10	כֵּיוָן	כיון	AC	-	F	da	-
+3a:11.11	דְּלִישִׁיבָה	ד/ל/ישיבה	ATr/R/Ncfsa	-	b	zum Aufenthalt	-
+3a:11.12	עֲבִידָא	עבד	AVqsfsa	-	p	sie bestimmt ist	-
+3a:11.13	שָׁלְטָא	שלט	AVqrfsa	-	p	erfasst	-
+3a:11.14	בֵּיהּ	ב	AR/Sp3ms	-	b	es	Gemeint ist wohl das Laubdach, das der Bewohner im Blick hat.
+3a:11.15	עֵינָא	עינא	ANcfsd	-	s	das Auge	-
+3a:11.16	אֲבָל	אבל	HC	-	k	jedoch	-
+3a:11.17	מָבוֹי	מבוי	HNcmsa	-	Thema	eine Zugangsgasse	-
+3a:11.18	דִּלְהִילּוּךְ	ד/ל/הילוך	ATr/R/Ncmsa	-	b	die zum Durchgehen	-
+3a:11.19	עֲבִיד	עבד	AVqsmsa	-	p	bestimmt ist	-
+3a:11.20	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+3a:11.21	מוֹדֶה	ידה	HVhrmsa	-	p	er stimmt zu	-
+3a:11.22	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	-
+3a:11.23	לְרַבָּנַן	ל/רבנן	AR/Ncmpa	-	i	den Weisen	-
+3a:11.24	וְאִי	ו/אי	AC/C	-	l	und wenn	-
+3a:11.25	אַשְׁמְעִינַן	שמע	AVap3ms/Sp1cp	-	p	er uns gelehrt hätte	-
+3a:11.26	בְּהָא	ב/הא	AR/Pdx	-	b	darüber	-
+3a:11.27	בְּהָא	ב/הא	AR/Pdx	-	b	darüber	-
+3a:11.28	קָאָמְרִי	קא/אמר	AT/Vqrmpa	-	v	sie sagen	-
+3a:11.29	רַבָּנַן	רבנן	ANcmpa	-	s	die Weisen	-
+3a:11.30	אֲבָל	אבל	HC	-	k	aber	-
+3a:11.31	בְּהָךְ	ב/הך	AR/Pdfs	-	b	in jenem Fall	-
+3a:11.32	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+3a:11.33	מוֹדוּ	ידי	AVarmpa	-	p	sie stimmen zu	-
+3a:11.34	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+3a:11.35	לְרַבִּי	ל/רבי	HR/Ncmsa	-	t	Rabbi	-
+3a:11.36	יְהוּדָה	יהודה	HNp	-	i	Jehuda	-
+3a:11.37	צְרִיכָא	צריך	AAafsa	-	y	es ist nötig	Die Streitfrage muss sowohl für die Gasse als auch für die Laubhütte behandelt werden.
+3a:12.1	מַאי	מאי	APi	-	f	was	-
+3a:12.2	אֲמַלְתְּרָא	אמלתרא	ANcfsd	-	s	ein Zierbalken	-
+3a:12.3	רַב	רב	ANcmsa	-	t	Rav	-
+3a:12.4	חָמָא	חמא	ANp	-	S	Chama	-
+3a:12.5	בְּרֵיהּ	בר	ANcmsc/Sp3ms	-	A	der Sohn	-
+3a:12.6	דְּרַבָּה	ד/רבה	ATr/Np	-	g	von Rabba	-
+3a:12.7	בַּר	בר	ANcmsc	-	N	Bar	-
+3a:12.8	אֲבוּהּ	אבוה	ANp	-	N	Avuha	-
+3a:12.9	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:12.10	קִינֵּי	קינא	ANcmpa	-	y	Vogelnester	Erste Deutung von אמלתרא. Ob echte Vogelnester oder eine nestartige Verzierung gemeint sind, bleibt offen.
+3a:12.11	כִּי	כי	AC	-	D	als	-
+3a:12.12	אֲתָא	אתי	AVqp3ms	-	p	kam	-
+3a:12.13	רַב	רב	ANcmsa	-	t	Rav	-
+3a:12.14	דִּימִי	דימי	ANp	-	s	Dimi	-
+3a:12.15	אֲמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:12.16	אָמְרִי	אמר	AVqrmpa	-	v	man sagt	-
+3a:12.17	בְּמַעְרְבָא	ב/מערבא	AR/Ncmsd	-	R	im Westen	-
+3a:12.18	פִּסְקֵי	פסקא	ANcmpc	-	c	Stücke	-
+3a:12.19	דְאַרְזָא	ד/ארזא	ATr/Ncmsd	-	g	aus Zedernholz	-
+3a:13.1	מַאן	מאן	APi	-	s	wer	-
+3a:13.2	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+3a:13.3	פִּסְקֵי	פסקא	ANcmpc	-	c	Stücke	-
+3a:13.4	דְאַרְזָא	ד/ארזא	ATr/Ncmsd	-	g	aus Zedernholz	-
+3a:13.5	כׇּל	כל	HNcmsc	-	F	erst	-
+3a:13.6	שֶׁכֵּן	ש/כן	HTr/D	-	F	recht	כל שכן leitet einen Schluss vom weniger auffälligen Zedernholz auf die auffälligeren Nester ein.
+3a:13.7	קִינֵּי	קינא	ANcmpa	-	y	Vogelnester	-
+3a:13.8	מַאן	מאן	APi	-	s	wer	-
+3a:13.9	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+3a:13.10	קִינֵּי	קינא	ANcmpa	-	y	Vogelnester	-
+3a:13.11	אֲבָל	אבל	HC	-	k	jedoch	-
+3a:13.12	פִּסְקֵי	פסקא	ANcmpc	-	c	Stücke	-
+3a:13.13	דְאַרְזָא	ד/ארזא	ATr/Ncmsd	-	g	aus Zedernholz	-
+3a:13.14	לָא	לא	ATn	-	m	nicht	-
+3a:14.1	וּמַאן	ו/מאן	AC/Pi	-	s	und wer	-
+3a:14.2	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+3a:14.3	פִּסְקֵי	פסקא	ANcmpc	-	c	Stücke	-
+3a:14.4	דְאַרְזָא	ד/ארזא	ATr/Ncmsd	-	g	aus Zedernholz	-
+3a:14.5	מַאי	מאי	APi	-	f	was	-
+3a:14.6	טַעְמָא	טעמא	ANcmsd	-	s	der Grund	-
+3a:14.7	מִשּׁוּם	משום	HR	-	F	aus dem Grund	-
+3a:14.8	דִּנְפִישׁ	ד/נפיש	ATr/Aamsa	-	p	dass groß ist	-
+3a:14.9	מְשָׁכֵיהּ	משכא	ANcmsc/Sp3ms	-	s	seine Länge	-
+3a:14.10	וְהָא	ו/הא	AC/T	-	j	aber doch	-
+3a:14.11	סוּכָּה	סוכה	HNcfsa	-	Thema	Laubhütte	-
+3a:14.12	דִּנְפִישׁ	ד/נפיש	ATr/Aamsa	-	p	dass groß ist	-
+3a:14.13	מְשָׁכֵיהּ	משכא	ANcmsc/Sp3ms	-	s	ihre Ausdehnung	-
+3a:14.14	וְקָאָמְרִי	ו/קא/אמר	AC/T/Vqrmpa	-	v	und es sagen	-
+3a:14.15	רַבָּנַן	רבנן	ANcmpa	-	s	die Weisen	-
+3a:14.16	דְּלָא	ד/לא	ATr/Tn	-	m	dass es nicht genügt	-
+3a:15.1	אֶלָּא	אלא	AC	-	k	vielmehr	-
+3a:15.2	כֵּיוָן	כיון	AC	-	l	da	-
+3a:15.3	דְּקָא	ד/קא	ATr/T	-	l	dass	-
+3a:15.4	חֲשִׁיב	חשיב	AAamsa	-	p	es kostbar ist	-
+3a:15.5	אִית	אית	AT	-	p	es gibt	-
+3a:15.6	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+3a:15.7	קָלָא	קלא	ANcmsd	-	s	Bekanntheit	אית ליה קלא bedeutet hier, dass der kostbare Balken Aufmerksamkeit erregt.
+3a:16.1	מִקְצָת	מקצת	HNcfsc	-	c	ein Teil	-
+3a:16.2	קוֹרָה	קורה	HNcfsa	-	g	des Querbalkens	-
+3a:16.3	בְּתוֹךְ	ב/תוך	HR/Ncmsc	-	R	innerhalb von	-
+3a:16.4	עֶשְׂרִים	עשרים	HAcbpa	-	z	zwanzig	-
+3a:16.5	וּמִקְצָת	ו/מקצת	HC/Ncfsc	-	c	und ein Teil	-
+3a:16.6	קוֹרָה	קורה	HNcfsa	-	g	des Querbalkens	-
+3a:16.7	לְמַעְלָה	ל/מעלה	HR/D	-	R	oberhalb	-
+3a:16.8	מֵעֶשְׂרִים	מן/עשרים	HR/Acbpa	-	z	von zwanzig	-
+3a:16.9	מִקְצָת	מקצת	HNcfsc	-	c	ein Teil	-
+3a:16.10	סְכָךְ	סכך	HNcmsa	-	g	des Laubdachs	-
+3a:16.11	בְּתוֹךְ	ב/תוך	HR/Ncmsc	-	R	innerhalb von	-
+3a:16.12	עֶשְׂרִים	עשרים	HAcbpa	-	z	zwanzig	-
+3a:16.13	וּמִקְצָת	ו/מקצת	HC/Ncfsc	-	c	und ein Teil	-
+3a:16.14	סְכָךְ	סכך	HNcmsa	-	g	des Laubdachs	-
+3a:16.15	לְמַעְלָה	ל/מעלה	HR/D	-	R	oberhalb	-
+3a:16.16	מֵעֶשְׂרִים	מן/עשרים	HR/Acbpa	-	z	von zwanzig	-
+3a:16.17	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:16.18	רַבָּה	רבה	ANp	-	S	Rabba	-
+3a:16.19	בְּמָבוֹי	ב/מבוי	HR/Ncmsa	-	b	bei der Zugangsgasse	-
+3a:16.20	כָּשֵׁר	כשר	HAamsa	-	y	gültig	-
+3a:16.21	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei der Laubhütte	-
+3a:16.22	פָּסוּל	פסול	HAamsa	-	y	ungültig	-
+3a:17.1	מַאי	מאי	APi	-	f	was	-
+3a:17.2	שְׁנָא	שני	AVqp3ms	-	p	ist anders	-
+3a:17.3	בְּמָבוֹי	ב/מבוי	HR/Ncmsa	-	b	bei der Zugangsgasse	-
+3a:17.4	דְּכָשֵׁר	ד/כשר	ATr/Aamsa	-	y	dass es gültig ist	-
+3a:17.5	דְּאָמְרִינַן	ד/אמר	ATr/Vqrmpa	1cp	v	denn wir sagen	-
+3a:17.6	קְלוֹשׁ	קלש	AVqv2ms	-	p	dünne aus	Man denkt sich den oberhalb der Grenze liegenden Teil weg.
+3a:17.7	סוּכָּה	סוכה	HNcfsa	-	Thema	Laubhütte	-
+3a:17.8	נָמֵי	נמי	AD	-	d	auch	-
+3a:17.9	לֵימָא	אמר	AVqi3ms	-	v	soll man sagen	-
+3a:17.10	קְלוֹשׁ	קלש	AVqv2ms	-	p	dünne aus	-
+3a:18.1	אִי	אי	AC	-	l	wenn	-
+3a:18.2	קָלְשַׁתְּ	קלש	AVqp2ms	-	p	du ausdünnst	-
+3a:18.3	הָוְיָא	הוי	AVqrfsa	-	p	ergibt sich	-
+3a:18.4	לַהּ	ל	AR/Sp3fs	-	i	für sie	-
+3a:18.5	חֲמָתָהּ	חמה	HNcfsc/Sp3fs	-	s	ihr Sonnenlicht	-
+3a:18.6	מְרוּבָּה	רבה	HVPsfsa	-	y	größer	-
+3a:18.7	מִצִּילָּתָהּ	מן/צל	HR/Ncmsc/Sp3fs	-	Vergleich	als ihr Schatten	-
+3a:19.1	הָכָא	הכא	AD	-	R	hier	-
+3a:19.2	נָמֵי	נמי	AD	-	d	auch	-
+3a:19.3	אִי	אי	AC	-	l	wenn	-
+3a:19.4	קָלְשַׁתְּ	קלש	AVqp2ms	-	p	du ausdünnst	-
+3a:19.5	הָוְיָא	הוי	AVqrfsa	-	p	ergibt sich	-
+3a:19.6	לַהּ	ל	AR/Sp3fs	-	i	für sie	-
+3a:19.7	קוֹרָה	קורה	HNcfsa	-	s	der Querbalken	-
+3a:19.8	הַנִּיטֶּלֶת	ה/נטל	HTd/VNrfsa	-	a	der fortgetragen wird	-
+3a:19.9	בָּרוּחַ	ב/רוח	HRd/Ncfsa	-	b	vom Wind	-
+3a:19.10	אֶלָּא	אלא	AC	-	k	vielmehr	-
+3a:19.11	עַל	על	HR	-	F	gegen	-
+3a:19.12	כׇּרְחָךְ	כורח	HNcmsc/Sp2ms	-	F	deinen Willen	על כרחך leitet hier eine zwingende Folgerung ein.
+3a:19.13	נַעֲשׂוּ	עשה	HVNp3cp	-	p	sie gelten	-
+3a:19.14	כְּשַׁפּוּדִין	כ/שפוד	HR/Ncmpa	-	Vergleich	wie Spieße	-
+3a:19.15	שֶׁל	של	HR	-	r	von	-
+3a:19.16	מַתֶּכֶת	מתכת	HNcfsa	-	B	Metall	-
+3a:19.17	הָכָא	הכא	AD	-	R	hier	-
+3a:19.18	נָמֵי	נמי	AD	-	d	auch	-
+3a:19.19	עַל	על	HR	-	F	gegen	-
+3a:19.20	כׇּרְחָךְ	כורח	HNcmsc/Sp2ms	-	F	deinen Willen	-
+3a:19.21	נַעֲשֵׂית	עשה	HVNrfsa	-	p	es gilt	-
+3a:19.22	צִילָּתָהּ	צל	HNcmsc/Sp3fs	-	s	ihr Schatten	-
+3a:19.23	מְרוּבָּה	רבה	HVPsfsa	-	y	größer	-
+3a:19.24	מֵחַמָּתָהּ	מן/חמה	HR/Ncfsc/Sp3fs	-	Vergleich	als ihr Sonnenlicht	-
+3a:20.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:20.2	רָבָא	רבא	ANp	-	S	Rava	-
+3a:20.3	מִפַּרְזַקְיָא	מן/פרזקיא	AR/Np	-	N	aus Parzakja	-
+3a:20.4	סוּכָּה	סוכה	HNcfsa	-	Thema	Laubhütte	-
+3a:20.5	דִּלְיָחִיד	ד/ל/יחיד	ATr/R/Ncmsa	-	a	die einem Einzelnen gehört	-
+3a:20.6	הִיא	היא	APp3fs	-	K	ist es	-
+3a:20.7	לָא	לא	ATn	-	m	nicht	-
+3a:20.8	מִדְּכַר	דכר	AVirmsa	-	p	er erinnert sich	Der einzelne Nutzer könnte vergessen, die Höhe zu kontrollieren.
+3a:20.9	מָבוֹי	מבוי	HNcmsa	-	Thema	die Zugangsgasse	-
+3a:20.10	דִּלְרַבִּים	ד/ל/רבים	ATr/R/Ncmpa	-	a	die vielen gehört	-
+3a:20.11	מַדְכְּרִי	דכר	AVarmpa	-	p	sie erinnern	-
+3a:20.12	אַהֲדָדֵי	על/הדדי	AR/Pf	-	o	einander	-
+3a:21.1	רָבִינָא	רבינא	ANp	-	S	Ravina	-
+3a:21.2	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:21.3	סוּכָּה	סוכה	HNcfsa	-	Thema	Laubhütte	-
+3a:21.4	דְּאוֹרָיְיתָא	ד/אורייתא	ATr/Ncfsd	-	a	die auf der Tora beruht	-
+3a:21.5	אַחְמִירוּ	חמר	AVap3mp	-	p	sie entschieden strenger	-
+3a:21.6	בַּהּ	ב	AR/Sp3fs	-	b	bei ihr	-
+3a:21.7	רַבָּנַן	רבנן	ANcmpa	-	s	die Weisen	-
+3a:21.8	מָבוֹי	מבוי	HNcmsa	-	Thema	die Zugangsgasse	-
+3a:21.9	דְּרַבָּנַן	ד/רבנן	ATr/Ncmpa	-	a	die auf einer Regel der Weisen beruht	-
+3a:21.10	לָא	לא	ATn	-	m	nicht	-
+3a:21.11	אַחְמִירוּ	חמר	AVap3mp	-	p	sie entschieden strenger	-
+3a:21.12	בֵּיהּ	ב	AR/Sp3ms	-	b	bei ihr	-
+3a:21.13	רַבָּנַן	רבנן	ANcmpa	-	s	die Weisen	-
+3a:22.1	רַב	רב	ANcmsa	-	t	Rav	-
+3a:22.2	אַדָּא	אדא	ANp	-	S	Adda	-
+3a:22.3	בַּר	בר	ANcmsc	-	N	Bar	-
+3a:22.4	מַתְנָה	מתנה	ANp	-	N	Matna	-
+3a:22.5	מַתְנֵי	תני	AVarmsa	-	v	überliefert	-
+3a:22.6	לְהָא	ל/הא	AR/Pdfs	-	h	diese	-
+3a:22.7	שְׁמַעְתָּא	שמעתא	ANcfsd	-	o	Lehre	-
+3a:22.8	דְּרַבָּה	ד/רבה	ATr/Np	-	g	von Rabba	-
+3a:22.9	אִיפְּכָא	איפכא	AD	-	d	umgekehrt	Rav Adda bar Matna überliefert Rabbas Urteil mit vertauschten Ergebnissen.
+3a:22.10	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:22.11	רַבָּה	רבה	ANp	-	S	Rabba	-
+3a:22.12	בְּמָבוֹי	ב/מבוי	HR/Ncmsa	-	b	bei der Zugangsgasse	-
+3a:22.13	פָּסוּל	פסול	HAamsa	-	y	ungültig	-
+3a:22.14	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei der Laubhütte	-
+3a:22.15	כְּשֵׁירָה	כשר	HAafsa	-	y	gültig	-
+3a:23.1	מַאי	מאי	APi	-	f	was	-
+3a:23.2	שְׁנָא	שני	AVqp3ms	-	p	ist anders	-
+3a:23.3	סוּכָּה	סוכה	HNcfsa	-	Thema	Laubhütte	-
+3a:23.4	דִּכְשֵׁירָה	ד/כשר	ATr/Aafsa	-	y	dass sie gültig ist	-
+3a:23.5	דְּאָמְרִינַן	ד/אמר	ATr/Vqrmpa	1cp	v	denn wir sagen	-
+3a:23.6	קְלוֹשׁ	קלש	AVqv2ms	-	p	dünne aus	-
+3a:23.7	בְּמָבוֹי	ב/מבוי	HR/Ncmsa	-	b	bei der Zugangsgasse	-
+3a:23.8	נָמֵי	נמי	AD	-	d	auch	-
+3a:23.9	לֵימָא	אמר	AVqi3ms	-	v	soll man sagen	-
+3a:23.10	קְלוֹשׁ	קלש	AVqv2ms	-	p	dünne aus	-
+3a:24.1	אִי	אי	AC	-	l	wenn	-
+3a:24.2	קְלַשַׁת	קלש	AVqp3fs	-	p	sie dünner wurde	Die Punktierung קְלַשַׁת legt hier die 3. Person feminin nahe. Parallel steht in derselben Zeile קָלְשַׁתְּ mit direkter Anrede.
+3a:24.3	הָוֵי	הוי	AVqrmsa	-	p	es ergibt sich	-
+3a:24.4	לַהּ	ל	AR/Sp3fs	-	i	für sie	-
+3a:24.5	קוֹרָה	קורה	HNcfsa	-	s	der Querbalken	-
+3a:24.6	הַנִּיטֶּלֶת	ה/נטל	HTd/VNrfsa	-	a	der fortgetragen wird	-
+3a:24.7	בְּרוּחַ	ב/רוח	HR/Ncfsa	-	b	vom Wind	-
+3a:24.8	הָכָא	הכא	AD	-	R	hier	-
+3a:24.9	נָמֵי	נמי	AD	-	d	auch	-
+3a:24.10	אִי	אי	AC	-	l	wenn	-
+3a:24.11	קָלְשַׁתְּ	קלש	AVqp2ms	-	p	du ausdünnst	-
+3a:24.12	הָוְיָא	הוי	AVqrfsa	-	p	ergibt sich	-
+3a:24.13	לַהּ	ל	AR/Sp3fs	-	i	für sie	-
+3a:24.14	חֲמָתָהּ	חמה	HNcfsc/Sp3fs	-	s	ihr Sonnenlicht	-
+3a:24.15	מְרוּבָּה	רבה	HVPsfsa	-	y	größer	-
+3a:24.16	מִצִּילָּתָהּ	מן/צל	HR/Ncmsc/Sp3fs	-	Vergleich	als ihr Schatten	-
+3a:24.17	אֶלָּא	אלא	AC	-	k	vielmehr	-
+3a:24.18	עַל	על	HR	-	F	gegen	-
+3a:24.19	כׇּרְחֲךָ	כורח	HNcmsc/Sp2ms	-	F	deinen Willen	-
+3a:24.20	נַעֲשֵׂית	עשה	HVNrfsa	-	p	es gilt	-
+3a:24.21	צִילָּתָהּ	צל	HNcmsc/Sp3fs	-	s	ihr Schatten	-
+3a:24.22	מְרוּבָּה	רבה	HVPsfsa	-	y	größer	-
+3a:24.23	מֵחַמָּתָהּ	מן/חמה	HR/Ncfsc/Sp3fs	-	Vergleich	als ihr Sonnenlicht	-
+3a:24.24	הָכָא	הכא	AD	-	R	hier	-
+3a:24.25	נָמֵי	נמי	AD	-	d	auch	-
+3a:24.26	עַל	על	HR	-	F	gegen	-
+3a:24.27	כׇּרְחָךְ	כורח	HNcmsc/Sp2ms	-	F	deinen Willen	-
+3a:24.28	נַעֲשׂוּ	עשה	HVNp3cp	-	p	sie gelten	-
+3a:24.29	כְּשַׁפּוּדִין	כ/שפוד	HR/Ncmpa	-	Vergleich	wie Spieße	-
+3a:24.30	שֶׁל	של	HR	-	r	von	-
+3a:24.31	מַתֶּכֶת	מתכת	HNcfsa	-	B	Metall	-
+3a:25.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:25.2	רָבָא	רבא	ANp	-	S	Rava	-
+3a:25.3	מִפַּרְזַקְיָא	מן/פרזקיא	AR/Np	-	N	aus Parzakja	-
+3a:25.4	סוּכָּה	סוכה	HNcfsa	-	Thema	Laubhütte	-
+3a:25.5	דִּלְיָחִיד	ד/ל/יחיד	ATr/R/Ncmsa	-	a	die einem Einzelnen gehört	-
+3a:25.6	הִיא	היא	APp3fs	-	K	ist es	-
+3a:25.7	רָמֵי	רמי	AVqrmsa	-	p	er nimmt	-
+3a:25.8	אַנַּפְשֵׁיהּ	על/נפש	AR/Ncfsc/Sp3ms	-	b	auf sich	-
+3a:25.9	וּמִדְּכַר	ו/דכר	AC/Virmsa	-	p	und erinnert sich	-
+3a:25.10	מָבוֹי	מבוי	HNcmsa	-	Thema	die Zugangsgasse	-
+3a:25.11	דִּלְרַבִּים	ד/ל/רבים	ATr/R/Ncmpa	-	a	die vielen gehört	-
+3a:25.12	הִיא	היא	APp3fs	-	K	ist es	-
+3a:25.13	סָמְכִי	סמך	AVqrmpa	-	p	sie verlassen sich	-
+3a:25.14	אַהֲדָדֵי	על/הדדי	AR/Pf	-	b	aufeinander	-
+3a:25.15	וְלָא	ו/לא	AC/Tn	-	m	und nicht	-
+3a:25.16	מִדַּכְרִי	דכר	AVirmpa	-	p	sie erinnern sich	Anders als מַדְכְּרִי in der ersten Fassung auf 3a steht hier die reflexive Form מִדַּכְרִי.
+3a:25.17	דְאָמְרִי	ד/אמר	ATr/Vqrmpa	-	v	wie sagen	-
+3a:25.18	אִינָשֵׁי	אינש	ANcmpa	-	s	die Leute	אינשי ist das Subjekt von אמרי in der Einleitung des Sprichworts.
+3a:25.19	קִדְרָא	קדרא	ANcfsd	-	s	der Topf	Das Sprichwort vom Topf der Teilhaber erklärt, weshalb sich jeder auf die anderen verlässt.
+3a:25.20	דְבֵי	ד/בי	ATr/Ncmsc	-	c	aus dem Haus der	-
+3a:25.21	שׁוּתָּפֵי	שותפא	ANcmpa	-	g	Teilhaber	-
+3a:25.22	לָא	לא	ATn	-	m	nicht	-
+3a:25.23	חַמִּימָא	חמים	AAafsa	-	y	heiß	-
+3a:25.24	וְלָא	ו/לא	AC/Tn	-	m	und nicht	-
+3a:25.25	קָרִירָא	קריר	AAafsa	-	y	kalt	-
+3a:26.1	רָבִינָא	רבינא	ANp	-	S	Ravina	-
+3a:26.2	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:26.3	סוּכָּה	סוכה	HNcfsa	-	Thema	Laubhütte	-
+3a:26.4	דְּאוֹרָיְיתָא	ד/אורייתא	ATr/Ncfsd	-	a	die auf der Tora beruht	-
+3a:26.5	לָא	לא	ATn	-	m	nicht	-
+3a:26.6	בָּעֵי	בעי	AVqrmsa	-	p	braucht	-
+3a:26.7	חִיזּוּק	חיזוק	HNcmsa	-	o	zusätzliche Absicherung	-
+3a:26.8	מָבוֹי	מבוי	HNcmsa	-	Thema	die Zugangsgasse	-
+3a:26.9	דְּרַבָּנַן	ד/רבנן	ATr/Ncmpa	-	a	die auf einer Regel der Weisen beruht	-
+3a:26.10	בָּעֵי	בעי	AVqrmsa	-	p	braucht	-
+3a:26.11	חִיזּוּק	חיזוק	HNcmsa	-	o	zusätzliche Absicherung	-
+3a:27.1	מַאי	מאי	APi	-	f	was	-
+3a:27.2	הָוֵי	הוי	AVqrmsa	-	p	ergibt sich	-
+3a:27.3	עֲלַהּ	על	AR/Sp3fs	-	b	dazu	-
+3a:27.4	רַבָּה	רבה	ANp	-	S	Rabba	-
+3a:27.5	בַּר	בר	ANcmsc	-	N	Bar	-
+3a:27.6	רַב	רב	ANcmsa	-	N	Rav	-
+3a:27.7	עוּלָּא	עולא	ANp	-	N	Ulla	-
+3a:27.8	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:27.9	זֶה	זה	HPdms	-	s	dies	-
+3a:27.10	וָזֶה	ו/זה	HC/Pdms	-	s	und jenes	-
+3a:27.11	פָּסוּל	פסול	HAamsa	-	y	ungültig	-
+3a:27.12	רָבָא	רבא	ANp	-	S	Rava	-
+3a:27.13	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:27.14	זֶה	זה	HPdms	-	s	dies	-
+3a:27.15	וָזֶה	ו/זה	HC/Pdms	-	s	und jenes	-
+3a:27.16	כָּשֵׁר	כשר	HAamsa	-	y	gültig	-
+3b:1.1	חֲלַל	חלל	HNcmsc	-	c	die lichte Höhe	Rava bezieht die zwanzig Ellen auf den freien Raum bis zur Unterkante des Daches beziehungsweise des Balkens.
+3b:1.2	סוּכָּה	סוכה	HNcfsa	-	g	der Laubhütte	-
+3b:1.3	תְּנַן	תני	AVqp1cp	-	q	wir haben gelernt	-
+3b:1.4	חֲלַל	חלל	HNcmsc	-	c	die lichte Höhe	-
+3b:1.5	מָבוֹי	מבוי	HNcmsa	-	g	der Zugangsgasse	-
+3b:1.6	תְּנַן	תני	AVqp1cp	-	q	wir haben gelernt	-
+3b:2.1	אֲמַר	אמר	AVqp3ms	-	v	sagte	-
+3b:2.2	לֵיהּ	ל	AR/Sp3ms	-	i	zu ihm	-
+3b:2.3	רַב	רב	ANcmsa	-	t	Rav	-
+3b:2.4	פָּפָּא	פפא	ANp	-	S	Pappa	-
+3b:2.5	לְרָבָא	ל/רבא	AR/Np	-	i	zu Rava	-
+3b:2.6	תַּנְיָא	תני	AVqsfsa	-	q	es wurde gelehrt	Der folgende Wortlaut wird ausdrücklich als Baraita eingeführt. Der Vergleich mit dem Tempeleingang ist Teil dieser Fassung.
+3b:2.7	דִּמְסַיַּיע	ד/סייע	ATr/Vprmsa	-	p	die beisteht	-
+3b:2.8	לָךְ	ל	AR/Sp2ms	-	i	dir	-
+3b:2.9	מָבוֹי	מבוי	HNcmsa	-	Thema	eine Zugangsgasse	-
+3b:2.10	שֶׁהוּא	ש/הוא	HTr/Pp3ms	-	s	die	-
+3b:2.11	גָּבוֹהַּ	גבוה	HAamsa	-	y	hoch ist	-
+3b:2.12	מֵעֶשְׂרִים	מן/עשרים	HR/Acbpa	-	z	als zwanzig	-
+3b:2.13	אַמָּה	אמה	HNcfsa	-	e	Elle	-
+3b:2.14	יוֹתֵר	יותר	HD	-	d	mehr	-
+3b:2.15	מִפִּתְחוֹ	מן/פתח	HR/Ncmsc/Sp3ms	-	Vergleich	als der Eingang	-
+3b:2.16	שֶׁל	של	HR	-	r	von	-
+3b:2.17	הֵיכָל	היכל	HNcmsa	-	g	des Tempelraums	-
+3b:2.18	יְמַעֵט	מעט	HVpi3ms	-	p	soll man verkleinern	-
+3b:2.19	וְהֵיכָל	ו/היכל	HC/Ncmsa	-	Thema	und der Tempelraum	-
+3b:2.20	גּוּפוֹ	גוף	HNcmsc/Sp3ms	-	A	selbst	-
+3b:2.21	חֲלָלוֹ	חלל	HNcmsc/Sp3ms	-	s	seine lichte Höhe	-
+3b:2.22	עֶשְׂרִים	עשרים	HAcbpa	-	z	zwanzig	-
+3b:3.1	אֵיתִיבֵיהּ	יתב	AVap3ms/Sp3ms	-	v	er wandte gegen ihn ein	-
+3b:3.2	רַב	רב	ANcmsa	-	t	Rav	-
+3b:3.3	שִׁימִי	שימי	ANp	-	S	Schimi	-
+3b:3.4	בַּר	בר	ANcmsc	-	N	Bar	-
+3b:3.5	רַב	רב	ANcmsa	-	N	Rav	-
+3b:3.6	אָשֵׁי	אשי	ANp	-	N	Aschi	-
+3b:3.7	לְרַב	ל/רב	AR/Ncmsa	-	t	gegen Rav	-
+3b:3.8	פָּפָּא	פפא	ANp	-	i	Pappa	-
+3b:3.9	כֵּיצַד	כיצד	HD	-	f	wie	-
+3b:3.10	הָיָה	היה	HVqp3ms	-	H	pflegte er	-
+3b:3.11	עוֹשֶׂה	עשה	HVqrmsa	-	p	zu verfahren	-
+3b:3.12	מַנִּיחַ	נוח	HVhrmsa	-	p	man legt	-
+3b:3.13	קוֹרָה	קורה	HNcfsa	-	o	einen Querbalken	-
+3b:3.14	מִשְּׂפַת	מן/שפה	HR/Ncfsc	-	R	von der Grenze bei	-
+3b:3.15	עֶשְׂרִים	עשרים	HAcbpa	-	z	zwanzig	-
+3b:3.16	וּלְמַטָּה	ו/ל/מטה	HC/R/D	-	R	und abwärts	-
+3b:4.1	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+3b:4.2	וּלְמַעְלָה״	ו/ל/מעלה	HC/R/D	-	R	und aufwärts	-
+3b:4.3	וְהָא	ו/הא	AC/T	-	j	aber doch	-
+3b:4.4	לְמַטָּה״	ל/מטה	HR/D	-	R	abwärts	-
+3b:4.5	קָתָנֵי	קא/תני	AT/Vqrmsa	-	v	er lehrt	-
+3b:5.1	הָא	הא	APdfs	-	o	dies	-
+3b:5.2	קָא	קא	AT	-	x	Aspektpartikel	-
+3b:5.3	מַשְׁמַע	שמע	AVarmsa	-	v	er lässt wissen	-
+3b:5.4	לַן	ל	AR/Sp1cp	-	i	uns	-
+3b:5.5	דִּלְמַטָּה	ד/ל/מטה	ATr/R/D	-	R	dass unten	-
+3b:5.6	כִּלְמַעְלָה	כ/ל/מעלה	HR/R/D	-	Vergleich	wie oben	-
+3b:5.7	מָה	מה	HPi	-	Vergleich	wie	-
+3b:5.8	לְמַעְלָה	ל/מעלה	HR/D	-	R	oberhalb	-
+3b:5.9	חֲלָלָהּ	חלל	HNcmsc/Sp3fs	-	s	die lichte Höhe unter ihr	-
+3b:5.10	עֶשְׂרִים	עשרים	HAcbpa	-	z	zwanzig Ellen	-
+3b:5.11	אַף	אף	HTa	-	d	auch	-
+3b:5.12	לְמַטָּה	ל/מטה	HR/D	-	R	unterhalb	-
+3b:5.13	חֲלָלָהּ	חלל	HNcmsc/Sp3fs	-	s	die lichte Höhe unter ihr	-
+3b:5.14	עֲשָׂרָה	עשר	HAcmsa	-	z	zehn Handbreiten	-
+3b:6.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3b:6.2	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+3b:6.3	מִשְּׁמֵיהּ	מן/שם	AR/Ncmsc/Sp3ms	-	b	im Namen	-
+3b:6.4	דְּרַב	ד/רב	ATr/Ncmsa	-	g	von Rav	-
+3b:6.5	נַחְמָן	נחמן	ANp	-	g	Nachmans	-
+3b:6.6	אַמַּת	אמה	HNcfsc	-	c	das Ellenmaß	-
+3b:6.7	סוּכָּה	סוכה	HNcfsa	-	g	der Laubhütte	-
+3b:6.8	וְאַמַּת	ו/אמה	HC/Ncfsc	-	c	und das Ellenmaß	-
+3b:6.9	מָבוֹי	מבוי	HNcmsa	-	g	der Zugangsgasse	-
+3b:6.10	בְּאַמָּה	ב/אמה	HR/Ncfsa	-	b	nach einer Elle	-
+3b:6.11	בַּת	בת	HNcfsc	-	a	von	-
+3b:6.12	חֲמִשָּׁה	חמש	HAcmsa	-	z	fünf Handbreiten	-
+3b:6.13	אַמַּת	אמה	HNcfsc	-	c	das Ellenmaß	-
+3b:6.14	כִּלְאַיִם	כלאים	HNcmda	-	g	bei Mischpflanzungen	-
+3b:6.15	בְּאַמָּה	ב/אמה	HR/Ncfsa	-	b	nach einer Elle	-
+3b:6.16	בַּת	בת	HNcfsc	-	a	von	-
+3b:6.17	שִׁשָּׁה	שש	HAcmsa	-	z	sechs Handbreiten	-
+3b:7.1	אַמַּת	אמה	HNcfsc	-	c	das Ellenmaß	-
+3b:7.2	מָבוֹי	מבוי	HNcmsa	-	g	der Zugangsgasse	-
+3b:7.3	בְּאַמָּה	ב/אמה	HR/Ncfsa	-	b	nach einer Elle	-
+3b:7.4	בַּת	בת	HNcfsc	-	a	von	-
+3b:7.5	חֲמִשָּׁה	חמש	HAcmsa	-	z	fünf Handbreiten	-
+3b:7.6	לְמַאי	ל/מאי	AR/Pi	-	f	wofür	-
+3b:7.7	הִלְכְתָא	הלכתא	ANcfsd	-	s	die Regel	-
+3b:7.8	לְגוֹבְהוֹ	ל/גובה	HR/Ncmsc/Sp3ms	-	b	für ihre Höhe	-
+3b:7.9	וּלְפִירְצַת	ו/ל/פרצה	HC/R/Ncfsc	-	b	und für die Öffnung	-
+3b:7.10	מָבוֹי	מבוי	HNcmsa	-	g	der Zugangsgasse	-
+3b:8.1	וְהָא	ו/הא	AC/T	-	j	aber doch	-
+3b:8.2	אִיכָּא	איכא	AT	-	p	es gibt	-
+3b:8.3	מֶשֶׁךְ	משך	HNcmsc	-	c	die Mindestlänge	-
+3b:8.4	מָבוֹי	מבוי	HNcmsa	-	g	der Zugangsgasse	-
+3b:8.5	בְּאַרְבַּע	ב/ארבע	HR/Acfsa	-	z	bei vier	-
+3b:8.6	אַמּוֹת	אמה	HNcfpa	-	e	Ellen	-
+3b:8.7	דִּלְקוּלָּא	ד/ל/קולא	ATr/R/Ncfsd	-	p	was eine Erleichterung wäre	-
+3b:9.1	כְּמַאן	כ/מאן	AR/Pi	-	Vergleich	nach demjenigen	-
+3b:9.2	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+3b:9.3	בְּאַרְבָּעָה	ב/ארבע	HR/Acmsa	-	z	bei vier	-
+3b:9.4	טְפָחִים	טפח	HNcmpa	-	e	Handbreiten	-
+3b:10.1	וְאִיבָּעֵית	ו/אי/בעי	AC/C/Vqp2ms	-	F	und wenn du willst	-
+3b:10.2	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+3b:10.3	בְּאַרְבַּע	ב/ארבע	HR/Acfsa	-	z	bei vier	-
+3b:10.4	אַמּוֹת	אמה	HNcfpa	-	e	Ellen	-
+3b:10.5	וְרוֹב	ו/רוב	HC/Ncmsc	-	c	und die meisten	-
+3b:10.6	אַמּוֹת	אמה	HNcfpa	-	g	Ellenmaße	-
+3b:10.7	קָאָמַר	קא/אמר	AT/Vqrmsa	-	v	er sagt	-
+3b:11.1	אַמַּת	אמה	HNcfsc	-	c	das Ellenmaß	-
+3b:11.2	סוּכָּה	סוכה	HNcfsa	-	g	der Laubhütte	-
+3b:11.3	בְּאַמָּה	ב/אמה	HR/Ncfsa	-	b	nach einer Elle	-
+3b:11.4	בַּת	בת	HNcfsc	-	a	von	-
+3b:11.5	חֲמִשָּׁה	חמש	HAcmsa	-	z	fünf Handbreiten	-
+3b:11.6	לְמַאי	ל/מאי	AR/Pi	-	f	wofür	-
+3b:11.7	הִלְכְתָא	הלכתא	ANcfsd	-	s	die Regel	-
+3b:11.8	לְגוֹבְהָהּ	ל/גובה	HR/Ncmsc/Sp3fs	-	b	für ihre Höhe	-
+3b:11.9	וּלְדוֹפֶן	ו/ל/דופן	HC/R/Ncfsa	-	b	und für eine Wand	-
+3b:11.10	עֲקוּמָּה	עקום	HAafsa	-	a	die als abgebogen gilt	דופן עקומה bezeichnet die gedachte Fortsetzung der Wand über einen Teil des Daches.
+3b:12.1	וְהָא	ו/הא	AC/T	-	j	aber doch	-
+3b:12.2	אִיכָּא	איכא	AT	-	p	es gibt	-
+3b:12.3	מֶשֶׁךְ	משך	HNcmsc	-	c	die Mindestlänge	-
+3b:12.4	סוּכָּה	סוכה	HNcfsa	-	g	der Laubhütte	-
+3b:12.5	בְּאַרְבַּע	ב/ארבע	HR/Acfsa	-	z	bei vier	-
+3b:12.6	אַמּוֹת	אמה	HNcfpa	-	e	Ellen	-
+3b:12.7	דִּלְקוּלָּא	ד/ל/קולא	ATr/R/Ncfsd	-	p	was eine Erleichterung wäre	-
+3b:12.8	דְּתַנְיָא	ד/תני	ATr/Vqsfsa	-	q	denn es wird gelehrt	-
+3b:12.9	רַבִּי	רבי	HNcmsa	-	S	Rabbi	-
+3b:12.10	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+3b:12.11	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+3b:12.12	אֲנִי	אני	HPp1cs	-	s	ich	-
+3b:12.13	כׇּל	כל	HNcmsc	-	z	jede	-
+3b:12.14	סוּכָּה	סוכה	HNcfsa	-	s	Laubhütte	-
+3b:12.15	שֶׁאֵין	ש/אין	HTr/Tn	-	m	die nicht hat	-
+3b:12.16	בָּהּ	ב	HR/Sp3fs	-	R	in ihrem Inneren	-
+3b:12.17	אַרְבַּע	ארבע	HAcfsa	-	z	vier	-
+3b:12.18	אַמּוֹת	אמה	HNcfpa	-	e	Ellen	-
+3b:12.19	עַל	על	HR	-	r	mal	-
+3b:12.20	אַרְבַּע	ארבע	HAcfsa	-	z	vier	-
+3b:12.21	אַמּוֹת	אמה	HNcfpa	-	e	Ellen	-
+3b:12.22	פְּסוּלָה	פסול	HAafsa	-	y	ungültig	-
+3b:13.1	כְּרַבָּנַן	כ/רבנן	AR/Ncmpa	-	Vergleich	nach den Weisen	-
+3b:13.2	דְּאָמְרִי	ד/אמר	ATr/Vqrmpa	-	v	die sagen	-
+3b:13.3	אֲפִילּוּ	אפילו	HC	-	k	selbst	-
+3b:13.4	אֵינָהּ	אין	HTn/Sp3fs	-	m	sie nicht	-
+3b:13.5	מַחְזֶקֶת	חזק	HVhrfsa	-	p	Platz bietet	-
+3b:13.6	אֶלָּא	אלא	HC	-	k	außer für	-
+3b:13.7	רֹאשׁוֹ	ראש	HNcmsc/Sp3ms	-	o	seinen Kopf	-
+3b:13.8	וְרוּבּוֹ	ו/רוב	HC/Ncmsc/Sp3ms	-	o	und den größten Teil seines Körpers	-
+3b:13.9	וְשׁוּלְחָנוֹ	ו/שולחן	HC/Ncmsc/Sp3ms	-	o	und seinen Tisch	-
+3b:14.1	וְאִיבָּעֵית	ו/אי/בעי	AC/C/Vqp2ms	-	F	und wenn du willst	-
+3b:14.2	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+3b:14.3	לְעוֹלָם	ל/עולם	HR/Ncmsa	-	d	nach wie vor	-
+3b:14.4	רַבִּי	רבי	HNcmsa	-	y	Rabbi	-
+3b:14.5	הִיא	היא	APp3fs	-	K	ist es	-
+3b:14.6	וְרוֹב	ו/רוב	HC/Ncmsc	-	c	und die meisten	-
+3b:14.7	אַמּוֹת	אמה	HNcfpa	-	g	Ellenmaße	-
+3b:14.8	קָאָמַר	קא/אמר	AT/Vqrmsa	-	v	er sagt	-
+3b:15.1	אַמַּת	אמה	HNcfsc	-	c	das Ellenmaß	-
+3b:15.2	כִּלְאַיִם	כלאים	HNcmda	-	g	bei Mischpflanzungen	-
+3b:15.3	בְּאַמָּה	ב/אמה	HR/Ncfsa	-	b	nach einer Elle	-
+3b:15.4	בַּת	בת	HNcfsc	-	a	von	-
+3b:15.5	שִׁשָּׁה	שש	HAcmsa	-	z	sechs Handbreiten	-
+3b:15.6	לְמַאי	ל/מאי	AR/Pi	-	f	wofür	-
+3b:15.7	הִילְכְתָא	הלכתא	ANcfsd	-	s	die Regel	-
+3b:15.8	לְקָרַחַת	ל/קרחת	HR/Ncfsc	-	b	für die kahle Stelle	-
+3b:15.9	הַכֶּרֶם	ה/כרם	HTd/Ncmsa	-	g	des Weinbergs	-
+3b:15.10	וְלִמְחוֹל	ו/ל/מחול	HC/R/Ncmsc	-	b	und für den Randstreifen	-
+3b:15.11	הַכֶּרֶם	ה/כרם	HTd/Ncmsa	-	g	des Weinbergs	-
+3b:16.1	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	denn wir haben gelernt	Das folgende Zitat aus Kilajim 4,1–2 umfasst auch die beiden Definitionen in den nächsten Segmenten.
+3b:16.2	קָרַחַת	-	-	-	-	-	Mischna-Zitat
+3b:16.3	הַכֶּרֶם	-	-	-	-	-	Mischna-Zitat
+3b:16.4	בֵּית	-	-	-	-	-	Mischna-Zitat
+3b:16.5	שַׁמַּאי	-	-	-	-	-	Mischna-Zitat
+3b:16.6	אוֹמְרִים	-	-	-	-	-	Mischna-Zitat
+3b:16.7	עֶשְׂרִים	-	-	-	-	-	Mischna-Zitat
+3b:16.8	וְאַרְבַּע	-	-	-	-	-	Mischna-Zitat
+3b:16.9	אַמּוֹת	-	-	-	-	-	Mischna-Zitat
+3b:16.10	וּבֵית	-	-	-	-	-	Mischna-Zitat
+3b:16.11	הִלֵּל	-	-	-	-	-	Mischna-Zitat
+3b:16.12	אוֹמְרִים	-	-	-	-	-	Mischna-Zitat
+3b:16.13	שֵׁשׁ	-	-	-	-	-	Mischna-Zitat
+3b:16.14	עֶשְׂרֵה	-	-	-	-	-	Mischna-Zitat
+3b:16.15	אַמּוֹת	-	-	-	-	-	Mischna-Zitat
+3b:16.16	וּמְחוֹל	-	-	-	-	-	Mischna-Zitat
+3b:16.17	הַכֶּרֶם	-	-	-	-	-	Mischna-Zitat
+3b:16.18	בֵּית	-	-	-	-	-	Mischna-Zitat
+3b:16.19	שַׁמַּאי	-	-	-	-	-	Mischna-Zitat
+3b:16.20	אוֹמְרִים	-	-	-	-	-	Mischna-Zitat
+3b:16.21	שֵׁשׁ	-	-	-	-	-	Mischna-Zitat
+3b:16.22	עֶשְׂרֵה	-	-	-	-	-	Mischna-Zitat
+3b:16.23	אַמּוֹת	-	-	-	-	-	Mischna-Zitat
+3b:16.24	וּבֵית	-	-	-	-	-	Mischna-Zitat
+3b:16.25	הִלֵּל	-	-	-	-	-	Mischna-Zitat
+3b:16.26	אוֹמְרִים	-	-	-	-	-	Mischna-Zitat
+3b:16.27	שְׁתֵּים	-	-	-	-	-	Mischna-Zitat
+3b:16.28	עֶשְׂרֵה	-	-	-	-	-	Mischna-Zitat
+3b:16.29	אַמּוֹת	-	-	-	-	-	Mischna-Zitat
+3b:17.1	אֵיזוֹ	-	-	-	-	-	Mischna-Zitat
+3b:17.2	הִיא	-	-	-	-	-	Mischna-Zitat
+3b:17.3	קָרַחַת	-	-	-	-	-	Mischna-Zitat
+3b:17.4	הַכֶּרֶם	-	-	-	-	-	Mischna-Zitat
+3b:17.5	כֶּרֶם	-	-	-	-	-	Mischna-Zitat
+3b:17.6	שֶׁחָרַב	-	-	-	-	-	Mischna-Zitat
+3b:17.7	אֶמְצָעִיתוֹ	-	-	-	-	-	Mischna-Zitat
+3b:17.8	אֵין	-	-	-	-	-	Mischna-Zitat
+3b:17.9	שָׁם	-	-	-	-	-	Mischna-Zitat
+3b:17.10	שֵׁשׁ	-	-	-	-	-	Mischna-Zitat
+3b:17.11	עֶשְׂרֵה	-	-	-	-	-	Mischna-Zitat
+3b:17.12	אַמּוֹת	-	-	-	-	-	Mischna-Zitat
+3b:17.13	לֹא	-	-	-	-	-	Mischna-Zitat
+3b:17.14	יָבִיא	-	-	-	-	-	Mischna-Zitat
+3b:17.15	זֶרַע	-	-	-	-	-	Mischna-Zitat
+3b:17.16	לְשָׁם	-	-	-	-	-	Mischna-Zitat
+3b:17.17	הָיוּ	-	-	-	-	-	Mischna-Zitat
+3b:17.18	שָׁם	-	-	-	-	-	Mischna-Zitat
+3b:17.19	שֵׁשׁ	-	-	-	-	-	Mischna-Zitat
+3b:17.20	עֶשְׂרֵה	-	-	-	-	-	Mischna-Zitat
+3b:17.21	אַמָּה	-	-	-	-	-	Mischna-Zitat
+3b:17.22	נוֹתֵן	-	-	-	-	-	Mischna-Zitat
+3b:17.23	לוֹ	-	-	-	-	-	Mischna-Zitat
+3b:17.24	כְּדֵי	-	-	-	-	-	Mischna-Zitat
+3b:17.25	עֲבוֹדָתוֹ	-	-	-	-	-	Mischna-Zitat
+3b:17.26	וְזוֹרֵעַ	-	-	-	-	-	Mischna-Zitat
+3b:17.27	אֶת	-	-	-	-	-	Mischna-Zitat
+3b:17.28	הַמּוֹתָר	-	-	-	-	-	Mischna-Zitat
+3b:18.1	וְאֵיזֶהוּ	-	-	-	-	-	Mischna-Zitat
+3b:18.2	מְחוֹל	-	-	-	-	-	Mischna-Zitat
+3b:18.3	הַכֶּרֶם	-	-	-	-	-	Mischna-Zitat
+3b:18.4	בֵּין	-	-	-	-	-	Mischna-Zitat
+3b:18.5	כֶּרֶם	-	-	-	-	-	Mischna-Zitat
+3b:18.6	לַגָּדֵר	-	-	-	-	-	Mischna-Zitat
+3b:18.7	אֵין	-	-	-	-	-	Mischna-Zitat
+3b:18.8	שָׁם	-	-	-	-	-	Mischna-Zitat
+3b:18.9	שְׁתֵּים	-	-	-	-	-	Mischna-Zitat
+3b:18.10	עֶשְׂרֵה	-	-	-	-	-	Mischna-Zitat
+3b:18.11	אַמָּה	-	-	-	-	-	Mischna-Zitat
+3b:18.12	לֹא	-	-	-	-	-	Mischna-Zitat
+3b:18.13	יָבִיא	-	-	-	-	-	Mischna-Zitat
+3b:18.14	זֶרַע	-	-	-	-	-	Mischna-Zitat
+3b:18.15	לְשָׁם	-	-	-	-	-	Mischna-Zitat
+3b:18.16	הָיוּ	-	-	-	-	-	Mischna-Zitat
+3b:18.17	שָׁם	-	-	-	-	-	Mischna-Zitat
+3b:18.18	שְׁתֵּים	-	-	-	-	-	Mischna-Zitat
+3b:18.19	עֶשְׂרֵה	-	-	-	-	-	Mischna-Zitat
+3b:18.20	אַמָּה	-	-	-	-	-	Mischna-Zitat
+3b:18.21	נוֹתֵן	-	-	-	-	-	Mischna-Zitat
+3b:18.22	לוֹ	-	-	-	-	-	Mischna-Zitat
+3b:18.23	כְּדֵי	-	-	-	-	-	Mischna-Zitat
+3b:18.24	עֲבוֹדָתוֹ	-	-	-	-	-	Mischna-Zitat
+3b:18.25	וְזוֹרֵעַ	-	-	-	-	-	Mischna-Zitat
+3b:18.26	אֶת	-	-	-	-	-	Mischna-Zitat
+3b:18.27	הַשְּׁאָר	-	-	-	-	-	Mischna-Zitat
+3b:19.1	וְהָא	ו/הא	AC/T	-	j	aber doch	-
+3b:19.2	אִיכָּא	איכא	AT	-	p	es gibt	-
+3b:19.3	רְצוּפִים	רצוף	HAampa	-	s	dicht gepflanzte Reben	Bei der Mindestentfernung zwischen den Reben würde die längere Elle mehr Pflanzungen als zu dicht ausschließen.
+3b:19.4	בְּאַרְבַּע	ב/ארבע	HR/Acfsa	-	z	bei vier	-
+3b:19.5	אַמּוֹת	אמה	HNcfpa	-	e	Ellen	-
+3b:19.6	דִּלְקוּלָּא	ד/ל/קולא	ATr/R/Ncfsd	-	p	was eine Erleichterung wäre	-
+3b:19.7	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	denn wir haben gelernt	Es folgt Kilajim 5,2 über den Abstand zwischen Rebstöcken.
+3b:19.8	כֶּרֶם	-	-	-	-	-	Mischna-Zitat
+3b:19.9	הַנָּטוּעַ	-	-	-	-	-	Mischna-Zitat
+3b:19.10	עַל	-	-	-	-	-	Mischna-Zitat
+3b:19.11	פָּחוֹת	-	-	-	-	-	Mischna-Zitat
+3b:19.12	מֵאַרְבַּע	-	-	-	-	-	Mischna-Zitat
+3b:19.13	אַמּוֹת	-	-	-	-	-	Mischna-Zitat
+3b:19.14	רַבִּי	-	-	-	-	-	Mischna-Zitat
+3b:19.15	שִׁמְעוֹן	-	-	-	-	-	Mischna-Zitat
+3b:19.16	אוֹמֵר	-	-	-	-	-	Mischna-Zitat
+3b:19.17	אֵינוֹ	-	-	-	-	-	Mischna-Zitat
+3b:19.18	כֶּרֶם	-	-	-	-	-	Mischna-Zitat
+3b:19.19	וַחֲכָמִים	-	-	-	-	-	Mischna-Zitat
+3b:19.20	אוֹמְרִים	-	-	-	-	-	Mischna-Zitat
+3b:19.21	כֶּרֶם	-	-	-	-	-	Mischna-Zitat
+3b:19.22	וְרוֹאִין	-	-	-	-	-	Mischna-Zitat
+3b:19.23	אֶת	-	-	-	-	-	Mischna-Zitat
+3b:19.24	הָאֶמְצָעִיִּים	-	-	-	-	-	Mischna-Zitat
+3b:19.25	כְּאִילּוּ	-	-	-	-	-	Mischna-Zitat
+3b:19.26	אֵינָם	-	-	-	-	-	Mischna-Zitat
+3b:20.1	כְּרַבָּנַן	כ/רבנן	AR/Ncmpa	-	Vergleich	nach den Weisen	-
+3b:20.2	דְּאָמְרִי	ד/אמר	ATr/Vqrmpa	-	v	die sagen	-
+3b:20.3	הָוֵי	הוי	AVqrmsa	-	K	es gilt als	-
+3b:20.4	כֶּרֶם	כרם	HNcmsa	-	y	Weinberg	-
+3b:20.5	וְאִיבָּעֵית	ו/אי/בעי	AC/C/Vqp2ms	-	F	und wenn du willst	-
+3b:20.6	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+3b:20.7	לְעוֹלָם	ל/עולם	HR/Ncmsa	-	d	nach wie vor	-
+3b:20.8	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+3b:20.9	שִׁמְעוֹן	שמעון	HNp	-	y	Schimon	-
+3b:20.10	וְרוֹב	ו/רוב	HC/Ncmsc	-	c	und die meisten	-
+3b:20.11	אַמּוֹת	אמה	HNcfpa	-	g	Ellenmaße	-
+3b:20.12	קָאָמַר	קא/אמר	AT/Vqrmsa	-	v	er sagt	-
+3b:21.1	וְרָבָא	ו/רבא	AC/Np	-	S	und Rava	-
+3b:21.2	מִשְּׁמֵיהּ	מן/שם	AR/Ncmsc/Sp3ms	-	b	im Namen	-
+3b:21.3	דְּרַב	ד/רב	ATr/Ncmsa	-	g	von Rav	-
+3b:21.4	נַחְמָן	נחמן	ANp	-	g	Nachmans	-
+3b:21.5	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3b:21.6	כׇּל	כל	HNcmsc	-	z	alle	-
+3b:21.7	אַמּוֹת	אמה	HNcfpa	-	s	Ellenmaße	-
+3b:21.8	בְּאַמָּה	ב/אמה	HR/Ncfsa	-	b	nach einer Elle	-
+3b:21.9	בַּת	בת	HNcfsc	-	a	von	-
+3b:21.10	שִׁשָּׁה	שש	HAcmsa	-	z	sechs Handbreiten	-
+3b:21.11	אֶלָּא	אלא	AC	-	k	vielmehr	-
+3b:21.12	הַלָּלוּ	הללו	HPdbp	-	s	diese	-
+3b:21.13	שׂוֹחֲקוֹת	שחק	HVqrfpa	-	p	reichlich bemessen	Bei der weiten Elle bleibt zwischen den Fingern etwas Spielraum. Bei der knappen liegen sie eng aneinander.
+3b:21.14	וְהַלָּלוּ	ו/הללו	HC/Pdbp	-	s	und jene	-
+3b:21.15	עֲצֵבוֹת	עצב	HAafpa	-	y	knapp bemessen	-
+3b:22.1	מֵיתִיבִי	תוב	AVarmpa	-	v	man wendet ein	-
+3b:22.2	כׇּל	כל	HNcmsc	-	z	alle	-
+3b:22.3	אַמּוֹת	אמה	HNcfpa	-	s	Ellenmaße	-
+3b:22.4	שֶׁאָמְרוּ	ש/אמר	HTr/Vqp3cp	-	v	die festlegten	-
+3b:22.5	חֲכָמִים	חכם	HNcmpa	-	s	die Weisen	-
+3b:22.6	בְּאַמָּה	ב/אמה	HR/Ncfsa	-	b	nach einer Elle	-
+3b:22.7	בַּת	בת	HNcfsc	-	a	von	-
+3b:22.8	שִׁשָּׁה	שש	HAcmsa	-	z	sechs Handbreiten	-
+3b:22.9	וּבִלְבַד	ו/בלבד	HC/D	-	l	und vorausgesetzt	Die Bedingung wird am Anfang von 4a fortgesetzt.
+4a:1.1	שֶׁלֹּא	ש/לא	HTr/Tn	-	m	dass nicht	-
+4a:1.2	יְהוּ	היה	HVqi3mp	-	K	sie sollen sein	-
+4a:1.3	מְכֻוּוֹנוֹת	כוון	HVPsfpa	-	y	genau gleich bemessen	Die Bedingung bezieht sich auf die unterschiedlichen Ausführungen der Elle.
+4a:1.4	בִּשְׁלָמָא	בשלמא	AD	-	j	zugegeben	-
+4a:1.5	לְרָבָא	ל/רבא	AR/Np	-	b	nach Rava	-
+4a:1.6	כִּי	כי	AC	-	F	damit	-
+4a:1.7	הֵיכִי	היכי	AD	-	F	auf solche Weise	-
+4a:1.8	דְּלִיהֶוְיָין	ד/הוי	ATr/Vqi3fp	-	K	dass sie seien	-
+4a:1.9	הַלָּלוּ	הללו	HPdbp	-	s	diese	-
+4a:1.10	שׂוֹחֲקוֹת	שחק	HVqrfpa	-	p	reichlich bemessen	-
+4a:1.11	וְהַלָּלוּ	ו/הללו	HC/Pdbp	-	s	und jene	-
+4a:1.12	עֲצֵבוֹת	עצב	HAafpa	-	y	knapp bemessen	-
+4a:1.13	אֶלָּא	אלא	AC	-	k	aber	-
+4a:1.14	לְאַבָּיֵי	ל/אביי	AR/Np	-	b	nach Abaje	-
+4a:1.15	קַשְׁיָא	קשי	AAafsa	-	y	schwierig	-
+4a:2.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+4a:2.2	לָךְ	ל	AR/Sp2ms	-	i	dir	-
+4a:2.3	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+4a:2.4	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+4a:2.5	אַמַּת	אמה	HNcfsc	-	c	das Ellenmaß	-
+4a:2.6	כִּלְאַיִם	כלאים	HNcmda	-	g	bei Mischpflanzungen	-
+4a:2.7	בְּאַמָּה	ב/אמה	HR/Ncfsa	-	b	nach einer Elle	-
+4a:2.8	בַּת	בת	HNcfsc	-	a	von	-
+4a:2.9	שִׁשָּׁה	שש	HAcmsa	-	z	sechs Handbreiten	-
+4a:3.1	וְהָא	ו/הא	AC/T	-	j	aber doch	-
+4a:3.2	מִדְּקָתָנֵי	מן/ד/קא/תני	AR/Tr/T/Vqrmsa	-	q	daraus, dass er lehrt	-
+4a:3.3	סֵיפָא	סיפא	ANcfsd	-	R	am Schluss	-
+4a:3.4	רַבָּן	רבן	HNcmsa	-	t	Rabban	-
+4a:3.5	שִׁמְעוֹן	שמעון	HNp	-	S	Schimon	-
+4a:3.6	בֶּן	בן	HNcmsc	-	N	ben	-
+4a:3.7	גַּמְלִיאֵל	גמליאל	HNp	-	N	Gamliel	-
+4a:3.8	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+4a:3.9	כׇּל	כל	HNcmsc	-	z	alle	-
+4a:3.10	אַמּוֹת	אמה	HNcfpa	-	s	Ellenmaße	-
+4a:3.11	שֶׁאָמְרוּ	ש/אמר	HTr/Vqp3cp	-	v	die festlegten	-
+4a:3.12	חֲכָמִים	חכם	HNcmpa	-	s	die Weisen	-
+4a:3.13	בְּכִלְאַיִם	ב/כלאים	HR/Ncmda	-	b	bei Mischpflanzungen	-
+4a:3.14	בְּאַמָּה	ב/אמה	HR/Ncfsa	-	b	nach einer Elle	-
+4a:3.15	בַּת	בת	HNcfsc	-	a	von	-
+4a:3.16	שִׁשָּׁה	שש	HAcmsa	-	z	sechs Handbreiten	-
+4a:3.17	וּבִלְבַד	ו/בלבד	HC/D	-	l	und vorausgesetzt	-
+4a:3.18	שֶׁלֹּא	ש/לא	HTr/Tn	-	m	dass nicht	-
+4a:3.19	יְהוּ	היה	HVqi3mp	-	K	sie sollen sein	-
+4a:3.20	מְצוּמְצָמוֹת	צמצם	HVPsfpa	-	y	knapp bemessen	-
+4a:3.21	מִכְּלָל	מן/כלל	HR/Ncmsa	-	F	daraus folgt	-
+4a:3.22	דְּתַנָּא	ד/תנא	ATr/Ncmsd	-	s	dass der Lehrer	-
+4a:3.23	קַמָּא	קמא	AAamsd	-	a	der erste	-
+4a:3.24	כׇּל	כל	HNcmsc	-	z	alle	-
+4a:3.25	אַמּוֹת	אמה	HNcfpa	-	o	Ellenmaße	-
+4a:3.26	קָאָמַר	קא/אמר	AT/Vqrmsa	-	v	er sagt	-
+4a:4.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+4a:4.2	לָךְ	ל	AR/Sp2ms	-	i	dir	-
+4a:4.3	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+4a:4.4	וְלָאו	ו/לאו	AC/Tn	-	m	und nicht	-
+4a:4.5	מִי	מי	ATi	-	f	etwa?	-
+4a:4.6	אִיכָּא	איכא	AT	-	p	es gibt	-
+4a:4.7	רַבָּן	רבן	HNcmsa	-	t	Rabban	-
+4a:4.8	שִׁמְעוֹן	שמעון	HNp	-	s	Schimon	-
+4a:4.9	בֶּן	בן	HNcmsc	-	N	ben	-
+4a:4.10	גַּמְלִיאֵל	גמליאל	HNp	-	N	Gamliel	-
+4a:4.11	דְּקָאֵי	ד/קום	ATr/Vqrmsa	-	p	der steht	-
+4a:4.12	כְּווֹתִי	כוות	AR/Sp1cs	-	Vergleich	auf meiner Seite	-
+4a:4.13	אֲנָא	אנא	APp1cs	-	s	ich	-
+4a:4.14	דַּאֲמַרִי	ד/אמר	ATr/Vqp1cs	-	v	der ich sagte	Das vorangehende אנא weist auf die erste Person Singular. Hier spricht Abaje von seiner eigenen Ansicht.
+4a:4.15	כְּרַבָּן	כ/רבן	HR/Ncmsa	-	Vergleich	wie Rabban	-
+4a:4.16	שִׁמְעוֹן	שמעון	HNp	-	N	Schimon	-
+4a:4.17	בֶּן	בן	HNcmsc	-	N	ben	-
+4a:4.18	גַּמְלִיאֵל	גמליאל	HNp	-	N	Gamliel	-
+4a:5.1	לְאַבָּיֵי	ל/אביי	AR/Np	-	b	nach Abaje	-
+4a:5.2	וַדַּאי	ודאי	AD	-	d	gewiss	-
+4a:5.3	תַּנָּאֵי	תנא	ANcmpa	-	y	unterschiedliche Tannaiten	-
+4a:5.4	הִיא	היא	APp3fs	-	K	ist es	-
+4a:5.5	לְרָבָא	ל/רבא	AR/Np	-	b	nach Rava	-
+4a:5.6	מִי	מי	ATi	-	f	etwa?	-
+4a:5.7	לֵימָא	אמר	AVqi3ms	-	v	soll man sagen	-
+4a:5.8	תַּנָּאֵי	תנא	ANcmpa	-	y	unterschiedliche Tannaiten	-
+4a:5.9	הִיא	היא	APp3fs	-	K	ist es	-
+4a:6.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+4a:6.2	לָךְ	ל	AR/Sp2ms	-	i	dir	-
+4a:6.3	רָבָא	רבא	ANp	-	S	Rava	-
+4a:6.4	רַבָּן	רבן	HNcmsa	-	t	Rabban	-
+4a:6.5	שִׁמְעוֹן	שמעון	HNp	-	S	Schimon	-
+4a:6.6	בֶּן	בן	HNcmsc	-	N	ben	-
+4a:6.7	גַּמְלִיאֵל	גמליאל	HNp	-	N	Gamliel	-
+4a:6.8	הָא	הא	APdfs	-	o	dies	-
+4a:6.9	אֲתָא	אתי	AVqp3ms	-	p	kam	-
+4a:6.10	לְאַשְׁמוֹעִינַן	ל/שמע	AR/Vac/Sp1cp	-	I	uns mitzuteilen	-
+4a:6.11	אַמַּת	אמה	HNcfsc	-	c	das Ellenmaß	-
+4a:6.12	כִּלְאַיִם	כלאים	HNcmda	-	g	bei Mischpflanzungen	-
+4a:6.13	לֹא	לא	HTn	-	m	nicht	-
+4a:6.14	יְצַמְצֵם	צמצם	HVpi3ms	-	p	man soll knapp bemessen	-
+4a:7.1	וְלֵימָא	ו/אמר	AC/Vqi3ms	-	v	und er soll sagen	-
+4a:7.2	אַמַּת	אמה	HNcfsc	-	c	das Ellenmaß	-
+4a:7.3	כִּלְאַיִם	כלאים	HNcmda	-	g	bei Mischpflanzungen	-
+4a:7.4	לֹא	לא	HTn	-	m	nicht	-
+4a:7.5	יְצַמְצֵם״	צמצם	HVpi3ms	-	p	man soll knapp bemessen	-
+4a:7.6	בְּאַמָּה	ב/אמה	HR/Ncfsa	-	b	nach einer Elle	-
+4a:7.7	בַּת	בת	HNcfsc	-	a	von	-
+4a:7.8	שִׁשָּׁה	שש	HAcmsa	-	z	sechs Handbreiten	-
+4a:7.9	לְמַעוֹטֵי	ל/מעט	AR/Vpc	-	I	um auszuschließen	-
+4a:7.10	מַאי	מאי	APi	-	f	was	-
+4a:7.11	לָאו	לאו	ATn	-	m	nicht	-
+4a:7.12	לְמַעוֹטֵי	ל/מעט	AR/Vpc	-	I	um auszuschließen	-
+4a:7.13	אַמַּת	אמה	HNcfsc	-	c	das Ellenmaß	-
+4a:7.14	סוּכָּה	סוכה	HNcfsa	-	g	der Laubhütte	-
+4a:7.15	וְאַמַּת	ו/אמה	HC/Ncfsc	-	c	und das Ellenmaß	-
+4a:7.16	מָבוֹי	מבוי	HNcmsa	-	g	der Zugangsgasse	-
+4a:8.1	לָא	לא	ATn	-	j	nein	-
+4a:8.2	לְמַעוֹטֵי	ל/מעט	AR/Vpc	-	I	um auszuschließen	-
+4a:8.3	אַמָּה	אמה	HNcfsa	-	o	eine Elle	-
+4a:8.4	יְסוֹד	יסוד	HNcmsa	-	A	am Sockel	-
+4a:8.5	וְאַמָּה	ו/אמה	HC/Ncfsa	-	o	und eine Elle	-
+4a:8.6	סוֹבֵב	סבב	HVqrmsa	-	A	am umlaufenden Absatz	-
+4a:9.1	דִּכְתִיב	ד/כתב	ATr/Vqsmsa	-	q	denn es steht geschrieben	Ez 43,13 wird zunächst zusammenhängend zitiert. Die Auslegung greift anschließend einzelne Versglieder auf.
+4a:9.2	וְאֵלֶּה	ו/אלה	HC/Pdbp	-	h	und dies	-
+4a:9.3	מִדּוֹת	מידה	HNcfpc	-	c	die Maße	-
+4a:9.4	הַמִּזְבֵּחַ	ה/מזבח	HTd/Ncmsa	-	g	des Altars	-
+4a:9.5	בָּאַמּוֹת	ב/אמה	HRd/Ncfpa	-	b	in Ellen	-
+4a:9.6	אַמָּה	אמה	HNcfsa	-	s	eine Elle	-
+4a:9.7	אַמָּה	אמה	HNcfsa	-	y	eine Elle	-
+4a:9.8	וָטֹפַח	ו/טפח	HC/Ncmsa	-	e	und eine Handbreit	-
+4a:9.9	וְחֵיק	ו/חיק	HC/Ncmsc	-	c	und die Vertiefung	-
+4a:9.10	הָאַמָּה	ה/אמה	HTd/Ncfsa	-	g	der Elle	-
+4a:9.11	וְאַמָּה	ו/אמה	HC/Ncfsa	-	e	und eine Elle	-
+4a:9.12	רֹחַב	רוחב	HNcmsa	-	e	Breite	-
+4a:9.13	וּגְבוּלָהּ	ו/גבול	HC/Ncmsc/Sp3fs	-	s	und ihre Einfassung	-
+4a:9.14	אֶל	אל	HR	-	r	an	-
+4a:9.15	שְׂפָתָהּ	שפה	HNcfsc/Sp3fs	-	B	ihrem Rand	-
+4a:9.16	סָבִיב	סביב	HD	-	R	ringsum	-
+4a:9.17	זֶרֶת	זרת	HNcfsa	-	e	eine Spanne	-
+4a:9.18	הָאֶחָד	ה/אחד	HTd/Acmsa	-	a	je eine	-
+4a:9.19	וְזֶה	ו/זה	HC/Pdms	-	h	und dies	-
+4a:9.20	גַּב	גב	HNcmsc	-	c	Oberseite	-
+4a:9.21	הַמִּזְבֵּחַ״	ה/מזבח	HTd/Ncmsa	-	g	des Altars	-
+4a:9.22	חֵיק	חיק	HNcmsc	-	c	Vertiefung	-
+4a:9.23	הָאַמָּה״	ה/אמה	HTd/Ncfsa	-	g	der Elle	-
+4a:9.24	זֶה	זה	HPdms	-	s	dies	-
+4a:9.25	יְסוֹד	יסוד	HNcmsa	-	y	der Sockel	-
+4a:9.26	וְאַמָּה	ו/אמה	HC/Ncfsa	-	e	und eine Elle	-
+4a:9.27	רֹחַב״	רוחב	HNcmsa	-	e	Breite	-
+4a:9.28	זֶה	זה	HPdms	-	s	dies	-
+4a:9.29	סוֹבֵב	סבב	HVqrmsa	-	y	der umlaufende Absatz	-
+4a:9.30	וּגְבוּלָהּ	ו/גבול	HC/Ncmsc/Sp3fs	-	s	und ihre Einfassung	-
+4a:9.31	אֶל	אל	HR	-	r	an	-
+4a:9.32	שְׂפָתָהּ	שפה	HNcfsc/Sp3fs	-	B	ihrem Rand	-
+4a:9.33	סָבִיב״	סביב	HD	-	R	ringsum	-
+4a:9.34	אֵלּוּ	אלו	HPdbp	-	h	dies	-
+4a:9.35	הַקְּרָנוֹת	ה/קרן	HTd/Ncfpa	-	y	die Hörner	-
+4a:9.36	וְזֶה	ו/זה	HC/Pdms	-	h	und dies	-
+4a:9.37	גַּב	גב	HNcmsc	-	c	Oberseite	-
+4a:9.38	הַמִּזְבֵּחַ״	ה/מזבח	HTd/Ncmsa	-	g	des Altars	-
+4a:9.39	זֶה	זה	HPdms	-	s	dies	-
+4a:9.40	מִזְבַּח	מזבח	HNcmsc	-	c	der Altar	-
+4a:9.41	הַזָּהָב	ה/זהב	HTd/Ncmsa	-	g	aus Gold	-
+4a:10.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+4a:10.2	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+4a:10.3	חִיָּיא	חייא	ANp	-	S	Chijja	-
+4a:10.4	בַּר	בר	ANcmsc	-	N	Bar	-
+4a:10.5	אָשֵׁי	אשי	ANp	-	N	Aschi	-
+4a:10.6	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+4a:10.7	רַב	רב	ANp	-	S	Rav	-
+4a:10.8	שִׁיעוּרִין	שיעור	HNcmpa	-	s	die Maßbestimmungen	-
+4a:10.9	חֲצִיצִין	חציצה	HNcfpa	-	s	Hindernisse beim Untertauchen	-
+4a:10.10	וּמְחִיצִין	ו/מחיצה	HC/Ncfpa	-	s	und Trennwände	-
+4a:10.11	הֲלָכָה	הלכה	HNcfsa	-	y	eine überlieferte Vorschrift	-
+4a:10.12	לְמֹשֶׁה	ל/משה	HR/Np	-	i	an Mose	-
+4a:10.13	מִסִּינַי	מן/סיני	HR/Np	-	b	vom Sinai	-
+4a:11.1	שִׁיעוּרִין	שיעור	HNcmpa	-	s	die Maßbestimmungen	-
+4a:11.2	דְּאוֹרָיְיתָא	ד/אורייתא	ATr/Ncfsd	-	y	aus der Tora	-
+4a:11.3	הוּא	הוא	APp3ms	-	K	ist es	-
+4a:11.4	דִּכְתִיב	ד/כתב	ATr/Vqsmsa	-	q	denn es steht geschrieben	-
+4a:11.5	אֶרֶץ	ארץ	HNcfsc	-	c	ein Land	-
+4a:11.6	חִטָּה	חיטה	HNcfsa	-	g	Weizen	-
+4a:11.7	וּשְׂעוֹרָה	ו/שעורה	HC/Ncfsa	-	g	und Gerste	-
+4a:11.8	וְגוֹ׳״	ו/גמר	HC/Vqrmsa	-	F	und so weiter	Abkürzung für וגומר. Die folgenden Stichwörter stammen aus Dtn 8,8.
+4a:11.9	וְאָמַר	ו/אמר	AC/Vqp3ms	-	v	und es sagte	-
+4a:11.10	רַב	רב	ANcmsa	-	t	Rav	-
+4a:11.11	חָנָן	חנן	HNp	-	S	Chanan	-
+4a:11.12	כׇּל	כל	HNcmsc	-	z	der ganze	-
+4a:11.13	הַפָּסוּק	ה/פסוק	HTd/Ncmsa	-	s	Vers	-
+4a:11.14	הַזֶּה	ה/זה	HTd/Pdms	-	a	dieser	-
+4a:11.15	לְשִׁיעוּרִין	ל/שיעור	HR/Ncmpa	-	b	im Hinblick auf die Maße	-
+4a:11.16	נֶאֱמַר	אמר	HVNp3ms	-	p	wurde gesagt	-
+4a:12.1	חִטָּה״	חיטה	HNcfsa	-	q	Weizen	-
+4a:12.2	לִכְדִתְנַן	ל/כ/ד/תני	AR/R/Tr/Vqp1cp	-	q	für das, was wir gelernt haben	Es folgt Negaim 13,9 über die Zeit, in der man eine halbe Brotportion isst.
+4a:12.3	הַנִּכְנָס	-	-	-	-	-	Mischna-Zitat
+4a:12.4	לַבַּיִת	-	-	-	-	-	Mischna-Zitat
+4a:12.5	הַמְנוּגָּע	-	-	-	-	-	Mischna-Zitat
+4a:12.6	וְכֵלָיו	-	-	-	-	-	Mischna-Zitat
+4a:12.7	עַל	-	-	-	-	-	Mischna-Zitat
+4a:12.8	כְּתֵיפָיו	-	-	-	-	-	Mischna-Zitat
+4a:12.9	וְסַנְדָּלָיו	-	-	-	-	-	Mischna-Zitat
+4a:12.10	וְטַבְּעוֹתָיו	-	-	-	-	-	Mischna-Zitat
+4a:12.11	בְּיָדָיו	-	-	-	-	-	Mischna-Zitat
+4a:12.12	הוּא	-	-	-	-	-	Mischna-Zitat
+4a:12.13	וְהֵם	-	-	-	-	-	Mischna-Zitat
+4a:12.14	טְמֵאִין	-	-	-	-	-	Mischna-Zitat
+4a:12.15	מִיָּד	-	-	-	-	-	Mischna-Zitat
+4a:12.16	הָיָה	-	-	-	-	-	Mischna-Zitat
+4a:12.17	לָבוּשׁ	-	-	-	-	-	Mischna-Zitat
+4a:12.18	כֵּלָיו	-	-	-	-	-	Mischna-Zitat
+4a:12.19	וְסַנְדָּלָיו	-	-	-	-	-	Mischna-Zitat
+4a:12.20	בְּרַגְלָיו	-	-	-	-	-	Mischna-Zitat
+4a:12.21	וְטַבְּעוֹתָיו	-	-	-	-	-	Mischna-Zitat
+4a:12.22	בְּאֶצְבְּעוֹתָיו	-	-	-	-	-	Mischna-Zitat
+4a:12.23	הוּא	-	-	-	-	-	Mischna-Zitat
+4a:12.24	טָמֵא	-	-	-	-	-	Mischna-Zitat
+4a:12.25	מִיָּד	-	-	-	-	-	Mischna-Zitat
+4a:12.26	וְהֵן	-	-	-	-	-	Mischna-Zitat
+4a:12.27	טְהוֹרִין	-	-	-	-	-	Mischna-Zitat
+4a:12.28	עַד	-	-	-	-	-	Mischna-Zitat
+4a:12.29	שֶׁיִּשְׁהֶא	-	-	-	-	-	Mischna-Zitat
+4a:12.30	בִּכְדֵי	-	-	-	-	-	Mischna-Zitat
+4a:12.31	אֲכִילַת	-	-	-	-	-	Mischna-Zitat
+4a:12.32	פְּרָס	-	-	-	-	-	Mischna-Zitat
+4a:12.33	פַּת	-	-	-	-	-	Mischna-Zitat
+4a:12.34	חִיטִּין	-	-	-	-	-	Mischna-Zitat
+4a:12.35	וְלֹא	-	-	-	-	-	Mischna-Zitat
+4a:12.36	פַּת	-	-	-	-	-	Mischna-Zitat
+4a:12.37	שְׂעוֹרִין	-	-	-	-	-	Mischna-Zitat
+4a:12.38	מֵיסֵב	-	-	-	-	-	Mischna-Zitat
+4a:12.39	וְאוֹכֵל	-	-	-	-	-	Mischna-Zitat
+4a:12.40	בְּלִיפְתָּן	-	-	-	-	-	Mischna-Zitat
+4a:13.1	שְׂעוֹרָה״	שעורה	HNcfsa	-	q	Gerste	-
+4a:13.2	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	denn wir haben gelernt	Es folgt die auf einen gerstenkorngroßen Knochen verkürzte Regel aus Ohalot 2,3.
+4a:13.3	עֶצֶם	-	-	-	-	-	Mischna-Zitat
+4a:13.4	כִּשְׂעוֹרָה	-	-	-	-	-	Mischna-Zitat
+4a:13.5	מְטַמֵּא	-	-	-	-	-	Mischna-Zitat
+4a:13.6	בְּמַגָּע	-	-	-	-	-	Mischna-Zitat
+4a:13.7	וּבְמַשָּׂא	-	-	-	-	-	Mischna-Zitat
+4a:13.8	וְאֵינוֹ	-	-	-	-	-	Mischna-Zitat
+4a:13.9	מְטַמֵּא	-	-	-	-	-	Mischna-Zitat
+4a:13.10	בְּאֹהֶל	-	-	-	-	-	Mischna-Zitat
+4a:14.1	גֶּפֶן״	גפן	HNcfsa	-	q	Weinstock	-
+4a:14.2	כְּדֵי	כ/די	HR/Ncmsc	-	z	im Maß von	-
+4a:14.3	רְבִיעִית	רביעי	HAofsa	-	z	einem Viertel Log	-
+4a:14.4	יַיִן	יין	HNcmsa	-	e	Wein	-
+4a:14.5	לְנָזִיר	ל/נזיר	HR/Ncmsa	-	b	für einen Nasiräer	-
+4b:1.1	תְּאֵנָה״	תאנה	HNcfsa	-	q	Feige	-
+4b:1.2	כִּגְרוֹגֶרֶת	כ/גרוגרת	HR/Ncfsa	-	Vergleich	in der Größe einer getrockneten Feige	-
+4b:1.3	לְהוֹצָאַת	ל/הוצאה	HR/Ncfsc	-	b	für das Hinaustragen	-
+4b:1.4	שַׁבָּת	שבת	HNcfsa	-	g	am Schabbat	-
+4b:2.1	רִמּוֹן״	רימון	HNcmsa	-	q	Granatapfel	-
+4b:2.2	כְּדִתְנַן	כ/ד/תני	AR/Tr/Vqp1cp	-	q	wie wir gelernt haben	Die anschließende Maßangabe für Hausgeräte zitiert Kelim 17,1.
+4b:2.3	כׇּל	-	-	-	-	-	Mischna-Zitat
+4b:2.4	כְּלֵי	-	-	-	-	-	Mischna-Zitat
+4b:2.5	בַּעֲלֵי	-	-	-	-	-	Mischna-Zitat
+4b:2.6	בָתִּים	-	-	-	-	-	Mischna-Zitat
+4b:2.7	שִׁיעוּרָן	-	-	-	-	-	Mischna-Zitat
+4b:2.8	כְּרִימּוֹנִים	-	-	-	-	-	Mischna-Zitat
+4b:3.1	אֶרֶץ	ארץ	HNcfsc	-	c	ein Land	-
+4b:3.2	זֵית	זית	HNcmsc	-	c	Oliven	-
+4b:3.3	שֶׁמֶן	שמן	HNcmsa	-	g	für Öl	זית שמן bezeichnet in Dtn 8,8 Oliven zur Ölgewinnung.
+4b:3.4	וּדְבָשׁ	ו/דבש	HC/Ncmsa	-	g	und Honig	-
+4b:3.5	אֶרֶץ	ארץ	HNcfsa	-	s	ein Land	-
+4b:3.6	שֶׁכׇּל	ש/כל	HTr/Ncmsc	-	z	in dem alle	-
+4b:3.7	שִׁיעוּרֶיהָ	שיעור	HNcmpc/Sp3fs	-	s	Maße	-
+4b:3.8	כְּזֵיתִים	כ/זית	HR/Ncmpa	-	Vergleich	nach Oliven bemessen	-
+4b:3.9	כׇּל	כל	HNcmsc	-	z	alle	-
+4b:3.10	שִׁיעוּרֶיהָ	שיעור	HNcmpc/Sp3fs	-	s	seine Maße	-
+4b:3.11	סָלְקָא	סלק	AVqrfsa	-	p	kommt auf	סלקא דעתך fragt hier zurück, ob wirklich alle Maße gemeint sein können.
+4b:3.12	דַּעְתָּךְ	דעת	ANcfsc/Sp2ms	-	s	dein Gedanke	-
+4b:3.13	וְהָאִיכָּא	ו/הא/איכא	AC/T/T	-	p	es gibt doch	-
+4b:3.14	הָנֵי	הני	APdx	-	s	diese	-
+4b:3.15	דַּאֲמַרַן	ד/אמר	ATr/Vqp1cp	-	v	die wir genannt haben	-
+4b:3.16	אֶלָּא	אלא	AC	-	k	vielmehr	-
+4b:3.17	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+4b:3.18	אֶרֶץ	ארץ	HNcfsa	-	s	ein Land	-
+4b:3.19	שֶׁרוֹב	ש/רוב	HTr/Ncmsc	-	c	in dem die meisten	-
+4b:3.20	שִׁיעוּרֶיהָ	שיעור	HNcmpc/Sp3fs	-	g	seiner Maße	-
+4b:3.21	כְּזֵיתִים	כ/זית	HR/Ncmpa	-	Vergleich	nach Oliven bemessen	-
+4b:4.1	דְּבַשׁ״	דבש	HNcmsa	-	q	Honig	-
+4b:4.2	כְּכוֹתֶבֶת	כ/כותבת	HR/Ncfsa	-	Vergleich	in der Größe einer Dattel	-
+4b:4.3	הַגַּסָּה	ה/גס	HTd/Aafsa	-	a	der großen	-
+4b:4.4	לְיוֹם	ל/יום	HR/Ncmsc	-	b	für den Tag	-
+4b:4.5	הַכִּיפּוּרִים	ה/כיפור	HTd/Ncmpa	-	g	der Versöhnung	-
+4b:5.1	וְתִיסְבְּרָא	ו/סבר	AC/Vqi2ms	-	f	meinst du denn	-
+4b:5.2	שִׁיעוּרִין	שיעור	HNcmpa	-	s	die Maßbestimmungen	-
+4b:5.3	מִיכְתָּב	כתב	AVqc	-	I	ausdrücklich geschrieben	-
+4b:5.4	כְּתִיבִי	כתב	AVqsmpa	-	p	stehen sie geschrieben	-
+4b:5.5	אֶלָּא	אלא	AC	-	k	vielmehr	-
+4b:5.6	הִלְכְתָא	הלכתא	ANcfsd	-	y	überlieferte Vorschriften	-
+4b:5.7	נִינְהוּ	נינהו	APp3mp	-	K	es sind	-
+4b:5.8	וְאַסְמְכִינְהוּ	ו/סמך	AC/Vap3mp/Sp3mp	-	p	und sie stützten sie	Die Weisen weisen den Maßen Schriftstellen als Stütze zu.
+4b:5.9	רַבָּנַן	רבנן	ANcmpa	-	s	die Weisen	-
+4b:5.10	אַקְּרָאֵי	על/קרא	AR/Ncmpa	-	b	auf Schriftverse	-
+4b:6.1	חֲצִיצִין	חציצה	HNcfpa	-	s	Hindernisse beim Untertauchen	-
+4b:6.2	דְּאוֹרָיְיתָא	ד/אורייתא	ATr/Ncfsd	-	y	aus der Tora	-
+4b:6.3	נִינְהוּ	נינהו	APp3mp	-	K	es sind	-
+4b:6.4	דִּכְתִיב	ד/כתב	ATr/Vqsmsa	-	q	denn es steht geschrieben	-
+4b:6.5	וְרָחַץ	ו/רחץ	HC/Vqq3ms	-	p	und er soll waschen	Lev 15,16. Die Auslegung fragt nach einem Hindernis zwischen Körper und Wasser.
+4b:6.6	אֶת	את	HTo	-	O	bezeichnet das direkte Objekt	-
+4b:6.7	כָּל	כל	HNcmsc	-	z	den ganzen	-
+4b:6.8	בְּשָׂרוֹ	בשר	HNcmsc/Sp3ms	-	o	seinen Körper	-
+4b:6.9	בַּמַּיִם	ב/מים	HRd/Ncmpa	-	b	im Wasser	-
+4b:6.10	שֶׁלֹּא	ש/לא	HTr/Tn	-	m	dass nicht	-
+4b:6.11	יְהֵא	היה	HVqi3ms	-	H	es soll sein	-
+4b:6.12	דָּבָר	דבר	HNcmsa	-	s	ein Gegenstand	-
+4b:6.13	חוֹצֵץ	חצץ	HVqrmsa	-	p	bildet ein Hindernis	-
+4b:6.14	בֵּין	בין	HR	-	r	zwischen	-
+4b:6.15	בְּשָׂרוֹ	בשר	HNcmsc/Sp3ms	-	B	seinem Körper	-
+4b:6.16	לַמַּיִם	ל/מים	HRd/Ncmpa	-	B	und dem Wasser	-
+4b:6.17	בַּמַּיִם״	ב/מים	HRd/Ncmpa	-	b	im Wasser	-
+4b:6.18	בְּמֵי	ב/מים	HR/Ncmpc	-	b	im Wasser	-
+4b:6.19	מִקְוֶה	מקוה	HNcmsa	-	g	eines Tauchbads	-
+4b:6.20	כׇּל	כל	HNcmsc	-	z	den ganzen	-
+4b:6.21	בְּשָׂרוֹ״	בשר	HNcmsc/Sp3ms	-	q	seinen Körper	-
+4b:6.22	מַיִם	מים	HNcmpa	-	y	Wasser	-
+4b:6.23	שֶׁכׇּל	ש/כל	HTr/Ncmsc	-	z	in dem der ganze	-
+4b:6.24	גּוּפוֹ	גוף	HNcmsc/Sp3ms	-	s	Körper des Menschen	-
+4b:6.25	עוֹלֶה	עלה	HVqrmsa	-	p	Platz findet	-
+4b:6.26	בָּהֶן	ב	HR/Sp3fp	-	R	darin	-
+4b:6.27	וְכַמָּה	ו/כמה	HC/Pi	-	f	und wie viel	-
+4b:6.28	הֵן	הן	HPp3fp	-	s	sind es	-
+4b:6.29	אַמָּה	אמה	HNcfsa	-	e	Elle	-
+4b:6.30	עַל	על	HR	-	r	mal	-
+4b:6.31	אַמָּה	אמה	HNcfsa	-	e	Elle	-
+4b:6.32	בְּרוּם	ב/רום	HR/Ncmsc	-	b	in einer Höhe von	-
+4b:6.33	שָׁלֹשׁ	שלוש	HAcfsa	-	z	drei	-
+4b:6.34	אַמּוֹת	אמה	HNcfpa	-	e	Ellen	-
+4b:6.35	וְשִׁיעֲרוּ	ו/שער	HC/Vpp3cp	-	p	und sie bestimmten das Maß	-
+4b:6.36	חֲכָמִים	חכם	HNcmpa	-	s	die Weisen	-
+4b:6.37	מֵי	מים	HNcmpc	-	c	das Wasser	-
+4b:6.38	מִקְוֶה	מקוה	HNcmsa	-	g	eines Tauchbads	-
+4b:6.39	אַרְבָּעִים	ארבעים	HAcbpa	-	z	vierzig	-
+4b:6.40	סְאָה	סאה	HNcfsa	-	e	Sea	-
+4b:7.1	כִּי	כי	AC	-	l	wenn	-
+4b:7.2	אִיצְטְרִיךְ	צרך	AVip3ms	-	p	es nötig war	-
+4b:7.3	הִילְכְתָא	הלכתא	ANcfsd	-	s	die Regel	-
+4b:7.4	לִשְׂעָרוֹ	ל/שיער	HR/Ncmsc/Sp3ms	-	b	für sein Haar	-
+4b:7.5	וְכִדְרַבָּה	ו/כ/ד/רבה	AC/R/Tr/Np	-	Vergleich	und nach der Lehre Rabbas	-
+4b:7.6	בַּר	בר	ANcmsc	-	N	Bar	-
+4b:7.7	רַב	רב	ANcmsa	-	N	Rav	-
+4b:7.8	הוּנָא	הונא	ANp	-	N	Huna	-
+4b:7.9	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+4b:7.10	רַבָּה	רבה	ANp	-	S	Rabba	-
+4b:7.11	בַּר	בר	ANcmsc	-	N	Bar	-
+4b:7.12	רַב	רב	ANcmsa	-	N	Rav	-
+4b:7.13	הוּנָא	הונא	ANp	-	N	Huna	-
+4b:7.14	נִימָא	נימה	HNcfsa	-	s	ein Haar	נימא ist hier das Haar, das sich verknoten kann. Das folgende feminine Zahlwort gehört dazu.
+4b:7.15	אַחַת	אחד	HAcfsa	-	a	ein einziges	-
+4b:7.16	קְשׁוּרָה	קשר	HVqsfsa	-	a	verknotet	-
+4b:7.17	חוֹצֶצֶת	חצץ	HVqrfsa	-	p	bildet ein Hindernis	-
+4b:7.18	שָׁלֹשׁ	שלוש	HAcfsa	-	s	drei Haare	-
+4b:7.19	אֵינָן	אין	HTn/Sp3fp	-	m	sie sind nicht	-
+4b:7.20	חוֹצְצוֹת	חצץ	HVqrfpa	-	p	bilden ein Hindernis	-
+4b:7.21	שְׁתַּיִם	שנים	HAcfda	-	Thema	zwei Haare	-
+4b:7.22	אֵינִי	אין	HTn/Sp1cs	-	m	ich nicht	-
+4b:7.23	יוֹדֵעַ	ידע	HVqrmsa	-	p	weiß	איני verneint das Partizip יודע. Bei zwei Haaren lässt der Sprecher die Frage offen.
+4b:8.1	שְׂעָרוֹ	שיער	HNcmsc/Sp3ms	-	s	sein Haar	-
+4b:8.2	נָמֵי	נמי	AD	-	d	auch	-
+4b:8.3	דְּאוֹרָיְיתָא	ד/אורייתא	ATr/Ncfsd	-	y	aus der Tora	-
+4b:8.4	הוּא	הוא	APp3ms	-	K	ist es	-
+4b:8.5	דְּתַנְיָא	ד/תני	ATr/Vqsfsa	-	q	denn es wird gelehrt	-
+4b:8.6	וְרָחַץ	ו/רחץ	HC/Vqq3ms	-	p	und er soll waschen	-
+4b:8.7	אֶת	את	HTo	-	O	bezeichnet das direkte Objekt	-
+4b:8.8	כָּל	כל	HNcmsc	-	z	den ganzen	-
+4b:8.9	בְּשָׂרוֹ״	בשר	HNcmsc/Sp3ms	-	o	seinen Körper	-
+4b:8.10	אֶת	את	HTo	-	O	bezeichnet das direkte Objekt	Das zweite את führt die Auslegung ein. Sie bezieht auch das dem Körper anhaftende Haar mit ein.
+4b:8.11	הַטָּפֵל	ה/טפל	HTd/Aamsa	-	o	was anhaftet	-
+4b:8.12	לִבְשָׂרוֹ	ל/בשר	HR/Ncmsc/Sp3ms	-	b	seinem Körper	-
+4b:8.13	וְזֶהוּ	ו/זה/הוא	HC/Pdms/Pp3ms	-	h	und dies ist	-
+4b:8.14	שֵׂעָר	שיער	HNcmsa	-	y	das Haar	-
+4b:9.1	כִּי	כי	AC	-	l	als	-
+4b:9.2	אֲתַאי	אתי	AVqp3fs	-	p	kam	-
+4b:9.3	הִילְכְתָא	הלכתא	ANcfsd	-	s	die Regel	-
+4b:9.4	לְרוּבּוֹ	ל/רוב	HR/Ncmsc/Sp3ms	-	b	für den größeren Teil	-
+4b:9.5	וּלְמִיעוּטוֹ	ו/ל/מיעוט	HC/R/Ncmsc/Sp3ms	-	b	und für den kleineren Teil	-
+4b:9.6	וּלְמַקְפִּיד	ו/ל/קפד	HC/R/Vhrmsa	-	b	und für jemanden, den es stört	-
+4b:9.7	וּלְשֶׁאֵין	ו/ל/ש/אין	HC/R/Tr/Tn	-	m	und für jemanden, den es nicht	-
+4b:9.8	מַקְפִּיד	קפד	HVhrmsa	-	p	stört	-
+4b:9.9	וְכִדְרַבִּי	ו/כ/ד/רבי	AC/R/Tr/Ncmsa	-	t	und gemäß Rabbi	-
+4b:9.10	יִצְחָק	יצחק	HNp	-	B	Jizchak	-
+4b:10.1	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+4b:10.2	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+4b:10.3	יִצְחָק	יצחק	HNp	-	S	Jizchak	-
+4b:10.4	דְּבַר	דבר	HNcmsc	-	c	nach dem Recht	-
+4b:10.5	תּוֹרָה	תורה	HNcfsa	-	g	der Tora	-
+4b:10.6	רוּבּוֹ	רוב	HNcmsc/Sp3ms	-	s	der größere Teil	-
+4b:10.7	וּמַקְפִּיד	ו/קפד	HC/Vhrmsa	-	p	und er legt Wert	Gemeint ist, dass der Betroffene auf die Entfernung des Hindernisses Wert legt.
+4b:10.8	עָלָיו	על	HR/Sp3ms	-	b	darauf	-
+4b:10.9	חוֹצֵץ	חצץ	HVqrmsa	-	p	bildet ein Hindernis	-
+4b:10.10	וְשֶׁאֵינוֹ	ו/ש/אין	HC/Tr/Tn/Sp3ms	-	m	und wenn er nicht	-
+4b:10.11	מַקְפִּיד	קפד	HVhrmsa	-	p	Wert legt	-
+4b:10.12	עָלָיו	על	HR/Sp3ms	-	b	darauf	-
+4b:10.13	אֵינוֹ	אין	HTn/Sp3ms	-	m	es ist nicht	-
+4b:10.14	חוֹצֵץ	חצץ	HVqrmsa	-	y	hinderlich	-
+4b:10.15	וְגָזְרוּ	ו/גזר	HC/Vqp3cp	-	p	und sie erließen eine Schutzvorschrift	-
+4b:10.16	עַל	על	HR	-	r	für	-
+4b:10.17	רוּבּוֹ	רוב	HNcmsc/Sp3ms	-	B	den größeren Teil	-
+4b:10.18	שֶׁאֵינוֹ	ש/אין	HTr/Tn/Sp3ms	-	m	bei dem er nicht	-
+4b:10.19	מַקְפִּיד	קפד	HVhrmsa	-	p	auf Entfernung besteht	-
+4b:10.20	מִשּׁוּם	משום	HR	-	r	wegen	-
+4b:10.21	רוּבּוֹ	רוב	HNcmsc/Sp3ms	-	B	des größeren Teils	-
+4b:10.22	הַמַּקְפִּיד	ה/קפד	HTd/Vhrmsa	-	a	bei dem er auf Entfernung besteht	-
+4b:10.23	וְעַל	ו/על	HC/R	-	r	und für	-
+4b:10.24	מִיעוּטוֹ	מיעוט	HNcmsc/Sp3ms	-	B	den kleineren Teil	-
+4b:10.25	הַמַּקְפִּיד	ה/קפד	HTd/Vhrmsa	-	a	bei dem er auf Entfernung besteht	-
+4b:10.26	מִשּׁוּם	משום	HR	-	r	wegen	-
+4b:10.27	רוּבּוֹ	רוב	HNcmsc/Sp3ms	-	B	des größeren Teils	-
+4b:10.28	הַמַּקְפִּיד	ה/קפד	HTd/Vhrmsa	-	a	bei dem er auf Entfernung besteht	-
+4b:11.1	וְלִיגְזוֹר	ו/גזר	AC/Vqi3ms	-	p	und man soll eine Schutzvorschrift erlassen	-
+4b:11.2	נָמֵי	נמי	AD	-	d	auch	-
+4b:11.3	עַל	על	HR	-	r	für	-
+4b:11.4	מִיעוּטוֹ	מיעוט	HNcmsc/Sp3ms	-	B	den kleineren Teil	-
+4b:11.5	שֶׁאֵינוֹ	ש/אין	HTr/Tn/Sp3ms	-	m	bei dem er nicht	-
+4b:11.6	מַקְפִּיד	קפד	HVhrmsa	-	p	auf Entfernung besteht	-
+4b:11.7	מִשּׁוּם	משום	HR	-	r	wegen	-
+4b:11.8	מִיעוּטוֹ	מיעוט	HNcmsc/Sp3ms	-	B	des kleineren Teils	-
+4b:11.9	הַמַּקְפִּיד	ה/קפד	HTd/Vhrmsa	-	a	bei dem er auf Entfernung besteht	-
+4b:11.10	אִי	אי	AC	-	F	oder	-
+4b:11.11	נָמֵי	נמי	AD	-	d	auch	-
+4b:11.12	מִשּׁוּם	משום	HR	-	r	wegen	-
+4b:11.13	רוּבּוֹ	רוב	HNcmsc/Sp3ms	-	B	des größeren Teils	-
+4b:11.14	שֶׁאֵינוֹ	ש/אין	HTr/Tn/Sp3ms	-	m	bei dem er nicht	-
+4b:11.15	מַקְפִּיד	קפד	HVhrmsa	-	p	auf Entfernung besteht	-
+4b:12.1	הִיא	היא	APp3fs	-	s	sie	-
+4b:12.2	גּוּפַהּ	גוף	ANcmsc/Sp3fs	-	A	selbst	-
+4b:12.3	גְּזֵירָה	גזירה	HNcfsa	-	y	eine Schutzvorschrift	-
+4b:12.4	וַאֲנַן	ו/אנן	AC/Pp1cp	-	s	und wir	-
+4b:12.5	נֵיקוּם	קום	AVqi1cp	-	H	sollen wir hingehen	-
+4b:12.6	וְנִיגְזוֹר	ו/גזר	AC/Vqi1cp	-	p	und erlassen	-
+4b:12.7	גְּזֵירָה	גזירה	HNcfsa	-	o	eine Schutzvorschrift	-
+4b:12.8	לִגְזֵירָה	ל/גזירה	HR/Ncfsa	-	b	für eine Schutzvorschrift	-
+4b:13.1	מְחִיצּוֹת	מחיצה	HNcfpa	-	s	Trennwände	-
+4b:13.2	דְּאוֹרָיְיתָא	ד/אורייתא	ATr/Ncfsd	-	y	aus der Tora	-
+4b:13.3	נִינְהוּ	נינהו	APp3mp	-	K	es sind	-
+4b:14.1	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+4b:14.2	מָר	מר	ANcmsa	-	S	der Meister	-
+4b:14.3	אָרוֹן	ארון	HNcmsa	-	s	die Bundeslade	-
+4b:14.4	תִּשְׁעָה	תשע	HAcmsa	-	z	neun Handbreiten	-
+4b:14.5	וְכַפּוֹרֶת	ו/כפורת	HC/Ncfsa	-	s	und die Deckplatte	-
+4b:14.6	טֶפַח	טפח	HNcmsa	-	e	eine Handbreit	-
+4b:14.7	הֲרֵי	הרי	HT	-	h	somit	-
+4b:14.8	כָּאן	כאן	HD	-	R	hier	-
+4b:14.9	עֲשָׂרָה	עשר	HAcmsa	-	z	zehn [Handbreiten]	-
+4b:15.1	לָא	לא	ATn	-	j	nein	-
+4b:15.2	צְרִיכָא	צריך	AAafsa	-	y	es ist nötig	-
+4b:15.3	לְרַבִּי	ל/רבי	HR/Ncmsa	-	t	nach Rabbi	-
+4b:15.4	יְהוּדָה	יהודה	HNp	-	B	Jehuda	-
+4b:15.5	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	Die Gegenüberstellung von Bauelle und Geräteelle gibt Rabbi Jehudas Lehre aus Kelim 17,10 in abweichender Form wieder.
+4b:15.6	אַמַּת	-	-	-	-	-	Mischna-Zitat
+4b:15.7	בִּנְיָן	-	-	-	-	-	Mischna-Zitat
+4b:15.8	בְּאַמָּה	-	-	-	-	-	Mischna-Zitat
+4b:15.9	בַּת	-	-	-	-	-	Mischna-Zitat
+4b:15.10	שִׁשָּׁה	-	-	-	-	-	Mischna-Zitat
+4b:15.11	אַמַּת	-	-	-	-	-	Mischna-Zitat
+4b:15.12	כֵּלִים	-	-	-	-	-	Mischna-Zitat
+4b:15.13	בְּאַמָּה	-	-	-	-	-	Mischna-Zitat
+4b:15.14	בַּת	-	-	-	-	-	Mischna-Zitat
+4b:15.15	חֲמִשָּׁה	-	-	-	-	-	Mischna-Zitat
+4b:16.1	וּלְרַבִּי	ו/ל/רבי	HC/R/Ncmsa	-	t	und nach Rabbi	-
+4b:16.2	מֵאִיר	מאיר	HNp	-	B	Meir	-
+4b:16.3	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	Der Anfang von Rabbi Meirs Aussage aus Kelim 17,10 endet hier vor der erneuten Frage der Gemara.
+4b:16.4	כׇּל	-	-	-	-	-	Mischna-Zitat
+4b:16.5	הָאַמּוֹת	-	-	-	-	-	Mischna-Zitat
+4b:16.6	הָיוּ	-	-	-	-	-	Mischna-Zitat
+4b:16.7	בְּבֵינוֹנִית	-	-	-	-	-	Mischna-Zitat
+4b:16.8	מַאי	מאי	APi	-	f	was	-
+4b:16.9	אִיכָּא	איכא	AT	-	p	es gibt	-
+4b:16.10	לְמֵימַר	ל/אמר	AR/Vqc	-	I	zu sagen	-
+4b:17.1	לְרַבִּי	ל/רבי	HR/Ncmsa	-	t	nach Rabbi	-
+4b:17.2	מֵאִיר	מאיר	HNp	-	B	Meir	-
+4b:17.3	כִּי	כי	AC	-	l	als	-
+4b:17.4	אֲתַאי	אתי	AVqp3fs	-	p	kam	-
+4b:17.5	הִילְכְתָא	הלכתא	ANcfsd	-	s	die Regel	-
+4b:17.6	לְגוּד	ל/גוד	AR/Vqv2ms	-	b	für die gedachte Verlängerung	גוד ist hier als Fachausdruck zitiert. Eine Wand wird gedanklich nach oben oder unten fortgeführt.
+4b:17.7	וּלְלָבוּד	ו/ל/לבוד	HC/R/Aamsa	-	b	und für das gedankliche Schließen einer Lücke	-
+4b:17.8	וּלְדוֹפֶן	ו/ל/דופן	HC/R/Ncfsa	-	b	und für eine Wand	-
+4b:17.9	עֲקוּמָּה	עקום	HAafsa	-	a	die als abgebogen gilt	-
+4b:18.1	הָיָה	היה	HVqp3ms	-	K	war sie	-
+4b:18.2	גָּבוֹהַּ	גבוה	HAamsa	-	y	hoch	-
+4b:18.3	מֵעֶשְׂרִים	מן/עשרים	HR/Acbpa	-	z	als zwanzig	-
+4b:18.4	אַמָּה	אמה	HNcfsa	-	e	Elle	-
+4b:18.5	וּבָא	ו/בוא	HC/Vqp3ms	-	p	und man will	-
+4b:18.6	לְמַעֲטוֹ	ל/מעט	HR/Vpc/Sp3ms	-	I	die Höhe der Gasse verringern	-
+4b:18.7	כַּמָּה	כמה	HPi	-	f	wie viel	-
+4b:18.8	מְמַעֵט	מעט	HVprmsa	-	p	man verringert	-
+4b:18.9	כַּמָּה	כמה	HPi	-	f	wie viel	-
+4b:18.10	מְמַעֵט	מעט	HVprmsa	-	p	man verringert	-
+4b:18.11	כַּמָּה	כמה	HPi	-	f	wie viel	-
+4b:18.12	דִּצְרִיךְ	ד/צריך	ATr/Aamsa	-	p	wie nötig ist	-
+4b:18.13	לֵיהּ	ל	AR/Sp3ms	-	i	für sie	-
+4b:19.1	אֶלָּא	אלא	AC	-	k	vielmehr	-
+4b:19.2	רׇחְבּוֹ	רוחב	HNcmsc/Sp3ms	-	s	seine Breite	Gefragt ist die Breite der Aufschüttung, mit der man die lichte Höhe der Gasse verringert.
+4b:19.3	בְּכַמָּה	ב/כמה	HR/Pi	-	f	wie groß	-
+4b:19.4	רַב	רב	ANcmsa	-	t	Rav	-
+4b:19.5	יוֹסֵף	יוסף	HNp	-	S	Josef	-
+4b:19.6	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+4b:19.7	טֶפַח	טפח	HNcmsa	-	e	eine Handbreit	-
+4b:19.8	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+4b:19.9	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+4b:19.10	אַרְבָּעָה	ארבע	HAcmsa	-	z	vier [Handbreiten]	-
+4b:20.1	לֵימָא	אמר	AVqi3ms	-	v	soll man sagen	-
+4b:20.2	בְּהָא	ב/הא	AR/Pdx	-	b	darüber	-
+4b:20.3	קָא	קא	AT	-	x	Aspektpartikel	-
+4b:20.4	מִיפַּלְגִי	פלג	AVirmpa	-	p	sie sind uneins	-
+4b:20.5	דְּמַאן	ד/מאן	ATr/Pi	-	s	dass derjenige	-
+4b:20.6	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+4b:20.7	טֶפַח	טפח	HNcmsa	-	e	eine Handbreit	-
+4b:20.8	קָסָבַר	קא/סבר	AT/Vqrmsa	-	p	er meint	-
+4b:20.9	מוּתָּר	נתר	HVHsmsa	-	y	erlaubt	-
+4b:20.10	לְהִשְׁתַּמֵּשׁ	ל/שמש	HR/Vtc	-	I	den Raum zu benutzen	-
+4b:20.11	תַּחַת	תחת	HR	-	r	unter	-
+4b:20.12	הַקּוֹרָה	ה/קורה	HTd/Ncfsa	-	B	dem Querbalken	-
+5a:1.1	וּמַאן	ו/מאן	AC/Pi	-	s	und wer	-
+5a:1.2	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+5a:1.3	אַרְבָּעָה	ארבע	HAcmsa	-	z	vier [Handbreiten]	-
+5a:1.4	קָסָבַר	קא/סבר	AT/Vqrmsa	-	p	er meint	-
+5a:1.5	אָסוּר	אסר	HVqsmsa	-	y	verboten	-
+5a:1.6	לְהִשְׁתַּמֵּשׁ	ל/שמש	HR/Vtc	-	I	den Raum zu benutzen	-
+5a:1.7	תַּחַת	תחת	HR	-	r	unter	-
+5a:1.8	הַקּוֹרָה	ה/קורה	HTd/Ncfsa	-	B	dem Querbalken	-
+5a:2.1	לָא	לא	ATn	-	j	nein	-
+5a:2.2	דְּכוּלֵּי	ד/כול	ATr/Ncmsc	-	c	dass alle	-
+5a:2.3	עָלְמָא	עלמא	ANcmsd	-	g	Beteiligten	-
+5a:2.4	קָסָבְרִי	קא/סבר	AT/Vqrmpa	-	p	sie sind der Ansicht	-
+5a:2.5	מוּתָּר	נתר	HVHsmsa	-	y	erlaubt	-
+5a:2.6	לְהִשְׁתַּמֵּשׁ	ל/שמש	HR/Vtc	-	I	den Raum zu benutzen	-
+5a:2.7	תַּחַת	תחת	HR	-	r	unter	-
+5a:2.8	הַקּוֹרָה	ה/קורה	HTd/Ncfsa	-	B	dem Querbalken	-
+5a:2.9	וּבְהָא	ו/ב/הא	AC/R/Pdx	-	b	und darin	-
+5a:2.10	קָא	קא	AT	-	x	Aspektpartikel	-
+5a:2.11	מִיפַּלְגִי	פלג	AVirmpa	-	p	sie sind uneins	-
+5a:2.12	מָר	מר	ANcmsa	-	s	der eine Lehrer	-
+5a:2.13	סָבַר	סבר	AVqp3ms	-	p	vertrat die Auffassung	-
+5a:2.14	קוֹרָה	קורה	HNcfsa	-	s	der Querbalken	-
+5a:2.15	מִשּׁוּם	משום	HR	-	r	wegen	-
+5a:2.16	הֶיכֵּר	היכר	HNcmsa	-	B	der Erkennbarkeit	-
+5a:2.17	וּמָר	ו/מר	AC/Ncmsa	-	s	und der andere Lehrer	-
+5a:2.18	סָבַר	סבר	AVqp3ms	-	p	vertrat die Auffassung	-
+5a:2.19	קוֹרָה	קורה	HNcfsa	-	s	der Querbalken	-
+5a:2.20	מִשּׁוּם	משום	HR	-	r	wegen	-
+5a:2.21	מְחִיצָה	מחיצה	HNcfsa	-	B	der Abtrennung	Hier geht es um zwei Funktionen des Balkens. Er macht die Grenze kenntlich oder bildet selbst eine Abtrennung.
+5a:3.1	וְאִיבָּעֵית	ו/אי/בעי	AC/C/Vqp2ms	-	F	und wenn du willst	-
+5a:3.2	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+5a:3.3	דְּכוּלֵּי	ד/כול	ATr/Ncmsc	-	c	dass alle	-
+5a:3.4	עָלְמָא	עלמא	ANcmsd	-	g	Beteiligten	-
+5a:3.5	קוֹרָה	קורה	HNcfsa	-	s	der Querbalken	-
+5a:3.6	מִשּׁוּם	משום	HR	-	r	wegen	-
+5a:3.7	הֶיכֵּר	היכר	HNcmsa	-	B	der Erkennbarkeit	-
+5a:3.8	וְהָכָא	ו/הכא	AC/D	-	R	und hier	-
+5a:3.9	בְּהֶיכֵּר	ב/היכר	HR/Ncmsa	-	b	über das Erkennungszeichen	-
+5a:3.10	שֶׁל	של	HR	-	r	von	-
+5a:3.11	מַטָּה	מטה	HD	-	R	unten	-
+5a:3.12	וּבְהֶיכֵּר	ו/ב/היכר	HC/R/Ncmsa	-	b	und über das Erkennungszeichen	-
+5a:3.13	שֶׁל	של	HR	-	r	von	-
+5a:3.14	מַעְלָה	מעלה	HD	-	R	oben	-
+5a:3.15	קָא	קא	AT	-	x	Aspektpartikel	-
+5a:3.16	מִיפַּלְגִי	פלג	AVirmpa	-	p	sie sind uneins	-
+5a:3.17	דְּמָר	ד/מר	ATr/Ncmsa	-	s	dass der eine Lehrer	-
+5a:3.18	סָבַר	סבר	AVqp3ms	-	p	vertrat die Auffassung	-
+5a:3.19	אָמְרִינַן	אמר	AVqrmpa	1cp	v	wir sagen	-
+5a:3.20	הֶיכֵּר	היכר	HNcmsa	-	s	das Erkennungszeichen	-
+5a:3.21	שֶׁל	של	HR	-	r	von	-
+5a:3.22	מַטָּה	מטה	HD	-	R	unten	-
+5a:3.23	כְּהֶיכֵּר	כ/היכר	HR/Ncmsa	-	Vergleich	wie das Erkennungszeichen	-
+5a:3.24	שֶׁל	של	HR	-	r	von	-
+5a:3.25	מַעְלָה	מעלה	HD	-	R	oben	-
+5a:3.26	וּמָר	ו/מר	AC/Ncmsa	-	s	und der andere Lehrer	-
+5a:3.27	סָבַר	סבר	AVqp3ms	-	p	vertrat die Auffassung	-
+5a:3.28	לָא	לא	ATn	-	m	nicht	-
+5a:3.29	אָמְרִינַן	אמר	AVqrmpa	1cp	v	wir sagen	-
+5a:3.30	הֶיכֵּר	היכר	HNcmsa	-	s	das Erkennungszeichen	-
+5a:3.31	שֶׁל	של	HR	-	r	von	-
+5a:3.32	מַטָּה	מטה	HD	-	R	unten	-
+5a:3.33	כְּהֶיכֵּר	כ/היכר	HR/Ncmsa	-	Vergleich	wie das Erkennungszeichen	-
+5a:3.34	שֶׁל	של	HR	-	r	von	-
+5a:3.35	מַעְלָה	מעלה	HD	-	R	oben	-
+5a:4.1	וְאִיבָּעֵית	ו/אי/בעי	AC/C/Vqp2ms	-	F	und wenn du willst	-
+5a:4.2	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+5a:4.3	דְּכוּלֵּי	ד/כול	ATr/Ncmsc	-	c	dass alle	-
+5a:4.4	עָלְמָא	עלמא	ANcmsd	-	g	Beteiligten	-
+5a:4.5	אָמְרִינַן	אמר	AVqrmpa	1cp	v	wir sagen	-
+5a:4.6	הֶיכֵּר	היכר	HNcmsa	-	s	das Erkennungszeichen	-
+5a:4.7	שֶׁל	של	HR	-	r	von	-
+5a:4.8	מַטָּה	מטה	HD	-	R	unten	-
+5a:4.9	כְּהֶיכֵּר	כ/היכר	HR/Ncmsa	-	Vergleich	wie das Erkennungszeichen	-
+5a:4.10	שֶׁל	של	HR	-	r	von	-
+5a:4.11	מַעְלָה	מעלה	HD	-	R	oben	-
+5a:4.12	וְהָכָא	ו/הכא	AC/D	-	R	und hier	-
+5a:4.13	בִּגְזֵירָה	ב/גזירה	HR/Ncfsa	-	b	über eine Vorsichtsmaßnahme	-
+5a:4.14	שֶׁמָּא	שמא	HC	-	l	aus Sorge, dass	-
+5a:4.15	יִפְחוֹת	פחת	HVqi3ms	-	p	es geringer wird	Gemeint ist die Aufschüttung am Boden, die mit der Zeit niedriger werden kann.
+5a:4.16	קָמִיפַּלְגִי	קא/פלג	AT/Virmpa	-	p	sie streiten	-
+5a:5.1	הָיָה	היה	HVqp3ms	-	K	war sie	-
+5a:5.2	פָּחוֹת	פחות	HAamsa	-	y	weniger	-
+5a:5.3	מֵעֲשָׂרָה	מן/עשר	HR/Acmsa	-	Vergleich	als zehn	-
+5a:5.4	טְפָחִים	טפח	HNcmpa	-	e	Handbreiten	-
+5a:5.5	וְחָקַק	ו/חקק	HC/Vqp3ms	-	p	und man grub aus	-
+5a:5.6	בּוֹ	ב	HR/Sp3ms	-	R	darin	-
+5a:5.7	לְהַשְׁלִימוֹ	ל/שלם	HR/Vhc/Sp3ms	-	I	um das Maß zu ergänzen	-
+5a:5.8	לַעֲשָׂרָה	ל/עשר	HR/Acmsa	-	z	auf zehn	-
+5a:5.9	כַּמָּה	כמה	HPi	-	f	wie viel	-
+5a:5.10	חוֹקֵק	חקק	HVqrmsa	-	p	gräbt man aus	-
+5a:5.11	כַּמָּה	כמה	HPi	-	f	wie viel	-
+5a:5.12	חוֹקֵק	חקק	HVqrmsa	-	p	gräbt man aus	-
+5a:5.13	כַּמָּה	כמה	HPi	-	f	wie viel	-
+5a:5.14	דִּצְרִיךְ	ד/צריך	ATr/Aamsa	-	p	wie nötig ist	-
+5a:5.15	לֵיהּ	ל	AR/Sp3ms	-	i	dafür	-
+5a:5.16	אֶלָּא	אלא	AC	-	k	vielmehr	-
+5a:5.17	מִשְׁכּוֹ	משך	HNcmsc/Sp3ms	-	s	seine Länge	Die Frage betrifft die Länge des ausgehobenen Bereichs entlang der Gasse. Die erforderliche Tiefe ergibt sich bereits aus der Mindesthöhe.
+5a:5.18	בְּכַמָּה	ב/כמה	HR/Pi	-	f	wie groß	-
+5a:5.19	רַב	רב	ANcmsa	-	t	Rav	-
+5a:5.20	יוֹסֵף	יוסף	HNp	-	S	Josef	-
+5a:5.21	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+5a:5.22	בְּאַרְבָּעָה	ב/ארבע	HR/Acmsa	-	z	bei vier Handbreiten	-
+5a:5.23	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+5a:5.24	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+5a:5.25	בְּאַרְבַּע	ב/ארבע	HR/Acfsa	-	z	bei vier	-
+5a:5.26	אַמּוֹת	אמה	HNcfpa	-	e	Ellen	-
+5a:6.1	לֵימָא	אמר	AVqi3ms	-	v	soll man sagen	-
+5a:6.2	בִּדְרַבִּי	ב/ד/רבי	AR/Tr/Ncmsa	-	b	über die Lehre von Rabbi	-
+5a:6.3	אַמֵּי	אמי	ANp	-	g	Ammi	-
+5a:6.4	וְרַבִּי	ו/רבי	HC/Ncmsa	-	t	und Rabbi	-
+5a:6.5	אַסִּי	אסי	ANp	-	g	Assi	-
+5a:6.6	קָמִיפַּלְגִי	קא/פלג	AT/Virmpa	-	p	sie streiten	-
+5a:6.7	דְּאִיתְּמַר	ד/אמר	ATr/Vip3ms	-	q	denn es wurde überliefert	-
+5a:6.8	מָבוֹי	מבוי	HNcmsa	-	s	eine Zugangsgasse	-
+5a:6.9	שֶׁנִּפְרַץ	ש/פרץ	HTr/VNp3ms	-	p	in der ein Durchbruch entstanden ist	-
+5a:6.10	מִצִּידּוֹ	מן/צד	HR/Ncmsc/Sp3ms	-	R	an ihrer Seite	-
+5a:6.11	כְּלַפֵּי	כלפי	HR	-	r	in Richtung	-
+5a:6.12	רֹאשׁוֹ	ראש	HNcmsc/Sp3ms	-	B	ihres Eingangs	-
+5a:6.13	אִיתְּמַר	אמר	AVip3ms	-	q	es wurde überliefert	-
+5a:6.14	מִשְּׁמֵיהּ	מן/שם	AR/Ncmsc/Sp3ms	-	b	im Namen	-
+5a:6.15	דְּרַבִּי	ד/רבי	ATr/Ncmsa	-	t	von Rabbi	-
+5a:6.16	אַמֵּי	אמי	ANp	-	g	Ammi	-
+5a:6.17	וְרַבִּי	ו/רבי	HC/Ncmsa	-	t	und Rabbi	-
+5a:6.18	אַסִּי	אסי	ANp	-	g	Assi	-
+5a:6.19	אִם	אם	HC	-	l	wenn	-
+5a:6.20	יֵשׁ	יש	HT	-	p	es gibt	-
+5a:6.21	שָׁם	שם	HD	-	R	dort	-
+5a:6.22	פַּס	פס	HNcmsa	-	s	ein Wandstück	-
+5a:6.23	אַרְבָּעָה	ארבע	HAcmsa	-	z	vier [Handbreiten]	-
+5a:6.24	מַתִּיר	נתר	HVhrmsa	-	p	es erlaubt die Nutzung	-
+5a:6.25	בְּפִירְצָה	ב/פרצה	HR/Ncfsa	-	b	bei einem Durchbruch	-
+5a:6.26	עַד	עד	HR	-	r	bis zu	-
+5a:6.27	עֶשֶׂר	עשר	HAcfsa	-	z	zehn Ellen	-
+5a:7.1	וְאִם	ו/אם	HC/C	-	k	und wenn	-
+5a:7.2	לָאו	לאו	ATn	-	m	nicht	-
+5a:7.3	פָּחוֹת	פחות	HAamsa	-	y	weniger	-
+5a:7.4	מִשְּׁלֹשָׁה	מן/שלוש	HR/Acmsa	-	Vergleich	als drei Handbreiten	-
+5a:7.5	מַתִּיר	נתר	HVhrmsa	-	p	es erlaubt die Nutzung	-
+5a:7.6	שְׁלֹשָׁה	שלוש	HAcmsa	-	z	drei Handbreiten	-
+5a:7.7	אֵינוֹ	אין	HTn/Sp3ms	-	m	nicht	-
+5a:7.8	מַתִּיר	נתר	HVhrmsa	-	p	erlaubt es die Nutzung	-
+5a:7.9	לְרַב	ל/רב	AR/Ncmsa	-	t	nach Rav	-
+5a:7.10	יוֹסֵף	יוסף	HNp	-	B	Josef	-
+5a:7.11	אִית	אית	AT	-	p	gilt	-
+5a:7.12	לֵיהּ	ל	AR/Sp3ms	-	i	für ihn	-
+5a:7.13	דְּרַבִּי	ד/רבי	ATr/Ncmsa	-	s	die Lehre von Rabbi	-
+5a:7.14	אַמֵּי	אמי	ANp	-	g	Ammi	-
+5a:7.15	לְאַבָּיֵי	ל/אביי	AR/Np	-	b	nach Abaje	-
+5a:7.16	לֵית	לית	ATn	-	p	gilt nicht	-
+5a:7.17	לֵיהּ	ל	AR/Sp3ms	-	i	für ihn	-
+5a:7.18	דְּרַבִּי	ד/רבי	ATr/Ncmsa	-	s	die Lehre von Rabbi	-
+5a:7.19	אַמֵּי	אמי	ANp	-	g	Ammi	-
+5a:8.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+5a:8.2	לָךְ	ל	AR/Sp2ms	-	i	dir	-
+5a:8.3	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+5a:8.4	הָתָם	התם	AD	-	R	dort	-
+5a:8.5	סוֹף	סוף	HNcmsc	-	c	der Fortbestand	-
+5a:8.6	מָבוֹי	מבוי	HNcmsa	-	g	einer Zugangsgasse	-
+5a:8.7	הָכָא	הכא	AD	-	R	hier	-
+5a:8.8	תְּחִלַּת	תחילה	HNcfsc	-	c	die erstmalige Einrichtung	Abaje unterscheidet die erstmalige Einrichtung einer Gasse vom Fortbestand einer schon zulässigen Gasse nach einem Durchbruch.
+5a:8.9	מָבוֹי	מבוי	HNcmsa	-	g	einer Zugangsgasse	-
+5a:8.10	אִי	אי	AC	-	l	wenn	-
+5a:8.11	אִיכָּא	איכא	AT	-	p	es gibt	-
+5a:8.12	אַרְבַּע	ארבע	HAcfsa	-	z	vier	-
+5a:8.13	אַמּוֹת	אמה	HNcfpa	-	e	Ellen	-
+5a:8.14	אִין	אין	AT	-	j	ja	Das bejahende aramäische אִין antwortet auf die Bedingung. In der Baraita des nächsten Segments steht dagegen die hebräische Verneinung אֵין.
+5a:8.15	אִי	אי	AC	-	l	wenn	-
+5a:8.16	לָא	לא	ATn	-	m	nicht	-
+5a:8.17	לָא	לא	ATn	-	j	nein	-
+5a:9.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+5a:9.2	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+5a:9.3	מְנָא	מנא	AD	-	f	woher	-
+5a:9.4	אָמֵינָא	אמר	AVqrmsa	1cs	v	sage ich	-
+5a:9.5	לַהּ	ל	AR/Sp3fs	-	o	dies	-
+5a:9.6	דְּתַנְיָא	ד/תני	ATr/Vqsfsa	-	q	denn es wird gelehrt	-
+5a:9.7	אֵין	אין	HTn	-	m	nicht	-
+5a:9.8	מָבוֹי	מבוי	HNcmsa	-	s	eine Zugangsgasse	-
+5a:9.9	נִיתָּר	נתר	HVNrmsa	-	p	wird die Nutzung erlaubt	-
+5a:9.10	בְּלֶחִי	ב/לחי	HR/Ncmsa	-	b	durch einen Seitenpfosten	-
+5a:9.11	וְקוֹרָה	ו/קורה	HC/Ncfsa	-	B	und einen Querbalken	-
+5a:9.12	עַד	עד	HC	-	l	bis	-
+5a:9.13	שֶׁיְּהוּ	ש/היה	HTr/Vqi3mp	-	K	dass sie sind	-
+5a:9.14	בָּתִּים	בית	HNcmpa	-	s	Häuser	-
+5a:9.15	וַחֲצֵרוֹת	ו/חצר	HC/Ncfpa	-	s	und Höfe	-
+5a:9.16	פְּתוּחִין	פתח	HVqsmpa	-	y	geöffnet	-
+5a:9.17	לְתוֹכוֹ	ל/תוך	HR/Ncmsc/Sp3ms	-	R	in sie hinein	-
+5a:10.1	וְאִי	ו/אי	AC/C	-	l	und wenn	-
+5a:10.2	בְּאַרְבָּעָה	ב/ארבע	HR/Acmsa	-	z	bei vier Handbreiten	-
+5a:10.3	הֵיכִי	היכי	AD	-	f	wie	-
+5a:10.4	מַשְׁכַּחַתְּ	שכח	AVarmsa	2ms	p	findest du	-
+5a:10.5	לֵיהּ	ל	AR/Sp3ms	-	o	dies	-
+5a:11.1	וְכִי	ו/כי	AC/C	-	l	und wenn	-
+5a:11.2	תֵּימָא	אמר	AVqi2ms	-	v	du solltest sagen	-
+5a:11.3	דְּפָתַח	ד/פתח	ATr/Vqp3ms	-	p	dass er öffnete	-
+5a:11.4	לֵהּ	ל	AR/Sp3ms	-	i	zu ihr hin	-
+5a:11.5	בְּדוֹפֶן	ב/דופן	HR/Ncmsa	-	R	in der Wand	-
+5a:11.6	הָאֶמְצָעִי	ה/אמצעי	HTd/Aamsa	-	a	der mittleren	-
+5a:11.7	וְהָאָמַר	ו/הא/אמר	AC/Tm/Vqp3ms	-	v	hat doch gesagt	-
+5a:11.8	רַב	רב	ANcmsa	-	t	Rav	-
+5a:11.9	נַחְמָן	נחמן	ANp	-	S	Nachman	-
+5a:11.10	נְקִיטִינַן	נקט	AVqsmpa	1cp	v	wir haben überliefert	-
+5a:11.11	אֵיזֶהוּ	אי/זה/הוא	HTi/Pdms/Pp3ms	-	f	welche ist es	-
+5a:11.12	מָבוֹי	מבוי	HNcmsa	-	s	eine Zugangsgasse	-
+5a:11.13	שֶׁנִּיתָּר	ש/נתר	HTr/VNrmsa	-	p	deren Nutzung erlaubt wird	-
+5a:11.14	בְּלֶחִי	ב/לחי	HR/Ncmsa	-	b	durch einen Seitenpfosten	-
+5a:11.15	וְקוֹרָה	ו/קורה	HC/Ncfsa	-	B	und einen Querbalken	-
+5a:11.16	כֹּל	כל	HNcmsc	-	s	jede	-
+5a:11.17	שֶׁאׇרְכּוֹ	ש/אורך	HTr/Ncmsc/Sp3ms	-	s	deren Länge	-
+5a:11.18	יָתֵר	יתר	HAamsa	-	y	größer ist	-
+5a:11.19	עַל	על	HR	-	Vergleich	als	-
+5a:11.20	רׇחְבּוֹ	רוחב	HNcmsc/Sp3ms	-	B	ihre Breite	-
+5a:11.21	וּבָתִּים	ו/בית	HC/Ncmpa	-	s	und Häuser	-
+5a:11.22	וַחֲצֵרוֹת	ו/חצר	HC/Ncfpa	-	s	und Höfe	-
+5a:11.23	פְּתוּחִין	פתח	HVqsmpa	-	y	geöffnet	-
+5a:11.24	לְתוֹכוֹ	ל/תוך	HR/Ncmsc/Sp3ms	-	R	in sie hinein	-
+5a:12.1	וְרַב	ו/רב	AC/Ncmsa	-	t	und Rav	-
+5a:12.2	יוֹסֵף	יוסף	HNp	-	S	Josef	-
+5a:12.3	דְּפָתַח	ד/פתח	ATr/Vqp3ms	-	p	dass er öffnete	-
+5a:12.4	לֵיה	ל	AR/Sp3ms	-	i	zu ihr hin	-
+5a:12.5	בְּקֶרֶן	ב/קרן	HR/Ncfsc	-	R	an der Ecke	Rav Josef verlegt die Öffnungen in die Ecken der Zugangsgasse.
+5a:12.6	זָוִית	זווית	HNcfsa	-	g	eines Winkels	-
+5a:13.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+5a:13.2	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+5a:13.3	מְנָא	מנא	AD	-	f	woher	-
+5a:13.4	אָמֵינָא	אמר	AVqrmsa	1cs	v	sage ich	-
+5a:13.5	לַהּ	ל	AR/Sp3fs	-	o	dies	-
+5a:13.6	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	denn es sagte	-
+5a:13.7	רָמֵי	רמי	ANp	-	S	Rami	Hier beginnt der Name Rami bar Chama. Dieselbe Wortform bezeichnet in 3a die Übernahme einer Aufgabe.
+5a:13.8	בַּר	בר	ANcmsc	-	N	Bar	-
+5a:13.9	חָמָא	חמא	ANp	-	N	Chama	-
+5a:13.10	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+5a:13.11	רַב	רב	ANcmsa	-	t	Rav	-
+5a:13.12	הוּנָא	הונא	ANp	-	S	Huna	-
+5a:13.13	לֶחִי	לחי	HNcmsa	-	s	ein Seitenpfosten	-
+5a:13.14	הַבּוֹלֵט	ה/בלט	HTd/Vqrmsa	-	a	der vorspringt	-
+5a:13.15	מִדּוֹפְנוֹ	מן/דופן	HR/Ncmsc/Sp3ms	-	b	aus der Seitenwand	-
+5a:13.16	שֶׁל	של	HR	-	r	von	-
+5a:13.17	מָבוֹי	מבוי	HNcmsa	-	g	der Gasse	-
+5a:13.18	פָּחוֹת	פחות	HAamsa	-	y	weniger	-
+5a:13.19	מֵאַרְבַּע	מן/ארבע	HR/Acfsa	-	Vergleich	als vier	-
+5a:13.20	אַמּוֹת	אמה	HNcfpa	-	e	Ellen	-
+5a:13.21	נִידּוֹן	דין	HVNrmsa	-	p	wird behandelt	-
+5a:13.22	מִשּׁוּם	משום	HR	-	r	als	-
+5a:13.23	לֶחִי	לחי	HNcmsa	-	B	Seitenpfosten	-
+5a:13.24	וְאֵינוֹ	ו/אין	HC/Tn/Sp3ms	-	m	und er ist nicht	-
+5a:13.25	צָרִיךְ	צריך	HAamsa	-	y	angewiesen auf	-
+5a:13.26	לֶחִי	לחי	HNcmsa	-	o	einen Seitenpfosten	-
+5a:13.27	אַחֵר	אחר	HAamsa	-	a	einen weiteren	-
+5a:13.28	לְהַתִּירוֹ	ל/נתר	HR/Vhc/Sp3ms	-	I	um die Benutzung zu erlauben	-
+5a:13.29	אַרְבַּע	ארבע	HAcfsa	-	z	vier	-
+5a:13.30	אַמּוֹת	אמה	HNcfpa	-	e	Ellen	-
+5a:13.31	נִידּוֹן	דין	HVNrmsa	-	p	wird behandelt	-
+5a:13.32	מִשּׁוּם	משום	HR	-	r	als	-
+5a:13.33	מָבוֹי	מבוי	HNcmsa	-	B	Zugangsgasse	-
+5a:13.34	וְצָרִיךְ	ו/צריך	HC/Aamsa	-	y	und benötigt	-
+5a:13.35	לֶחִי	לחי	HNcmsa	-	o	einen Seitenpfosten	-
+5a:13.36	אַחֵר	אחר	HAamsa	-	a	einen weiteren	-
+5a:13.37	לְהַתִּירוֹ	ל/נתר	HR/Vhc/Sp3ms	-	I	um die Benutzung zu erlauben	-
+5a:14.1	וְרַב	ו/רב	AC/Ncmsa	-	t	und Rav	-
+5a:14.2	יוֹסֵף	יוסף	HNp	-	S	Josef	-
+5a:14.3	לְאַפּוֹקֵי	ל/נפק	AR/Vac	-	I	um auszuschließen	-
+5a:14.4	מִתּוֹרַת	מן/תורה	HR/Ncfsc	-	b	aus der Kategorie	-
+5a:14.5	לֶחִי	לחי	HNcmsa	-	g	eines Seitenpfostens	-
+5a:14.6	עַד	עד	HR	-	l	bis	-
+5a:14.7	דְּאִיכָּא	ד/איכא	ATr/T	-	p	dass vorhanden sind	-
+5a:14.8	אַרְבַּע	ארבע	HAcfsa	-	z	vier	-
+5a:14.9	אַמּוֹת	אמה	HNcfpa	-	e	Ellen	-
+5a:14.10	לְמִיהְוֵי	ל/הוי	AR/Vqc	-	I	um zu gelten als	-
+5a:14.11	מָבוֹי	מבוי	HNcmsa	-	y	Zugangsgasse	-
+5a:14.12	אֲפִילּוּ	אפילו	HC	-	k	selbst	-
+5a:14.13	בְּאַרְבָּעָה	ב/ארבע	HR/Acmsa	-	z	bei vier	-
+5a:14.14	טְפָחִים	טפח	HNcmpa	-	e	Handbreiten	-
+5a:14.15	נָמֵי	נמי	AD	-	d	auch	-
+5a:14.16	הָוֵי	הוי	AVqrmsa	-	K	gilt es als	-
+5a:14.17	מָבוֹי	מבוי	HNcmsa	-	y	Zugangsgasse	-
+5a:15.1	גּוּפָא	גופא	ANcmsd	-	Thema	zur Sache selbst	גופא nimmt die Aussage des Rav Huna aus der vorigen Diskussion wieder auf. Ihr Wortlaut reicht bis 5b.
+5a:15.2	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+5a:15.3	רָמֵי	רמי	ANp	-	S	Rami	-
+5a:15.4	בַּר	בר	ANcmsc	-	N	Bar	-
+5a:15.5	חָמָא	חמא	ANp	-	N	Chama	-
+5a:15.6	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+5a:15.7	רַב	רב	ANcmsa	-	t	Rav	-
+5a:15.8	הוּנָא	הונא	ANp	-	S	Huna	-
+5a:15.9	לֶחִי	לחי	HNcmsa	-	s	ein Seitenpfosten	-
+5a:15.10	הַבּוֹלֵט	ה/בלט	HTd/Vqrmsa	-	a	der vorspringt	-
+5a:15.11	מִדׇּפְנוֹ	מן/דופן	HR/Ncmsc/Sp3ms	-	b	aus der Seitenwand	-
+5a:15.12	שֶׁל	של	HR	-	r	von	-
+5a:15.13	מָבוֹי	מבוי	HNcmsa	-	g	der Gasse	-
+5b:1.1	פָּחוֹת	פחות	HAamsa	-	y	weniger	-
+5b:1.2	מֵאַרְבַּע	מן/ארבע	HR/Acfsa	-	Vergleich	als vier	-
+5b:1.3	אַמּוֹת	אמה	HNcfpa	-	e	Ellen	-
+5b:1.4	נִידּוֹן	דין	HVNrmsa	-	p	wird behandelt	-
+5b:1.5	מִשּׁוּם	משום	HR	-	r	als	-
+5b:1.6	לֶחִי	לחי	HNcmsa	-	B	Seitenpfosten	-
+5b:1.7	וְאֵין	ו/אין	HC/Tn	-	m	und nicht	-
+5b:1.8	צָרִיךְ	צריך	HAamsa	-	y	angewiesen auf	-
+5b:1.9	לֶחִי	לחי	HNcmsa	-	o	einen Seitenpfosten	-
+5b:1.10	אַחֵר	אחר	HAamsa	-	a	einen weiteren	-
+5b:1.11	לְהַתִּירוֹ	ל/נתר	HR/Vhc/Sp3ms	-	I	um die Benutzung zu erlauben	-
+5b:1.12	אַרְבַּע	ארבע	HAcfsa	-	z	vier	-
+5b:1.13	אַמּוֹת	אמה	HNcfpa	-	e	Ellen	-
+5b:1.14	נִידּוֹן	דין	HVNrmsa	-	p	wird behandelt	-
+5b:1.15	מִשּׁוּם	משום	HR	-	r	als	-
+5b:1.16	מָבוֹי	מבוי	HNcmsa	-	B	Zugangsgasse	-
+5b:1.17	וְצָרִיךְ	ו/צריך	HC/Aamsa	-	y	und benötigt	-
+5b:1.18	לֶחִי	לחי	HNcmsa	-	o	einen Seitenpfosten	-
+5b:1.19	אַחֵר	אחר	HAamsa	-	a	einen weiteren	-
+5b:1.20	לְהַתִּירוֹ	ל/נתר	HR/Vhc/Sp3ms	-	I	um die Benutzung zu erlauben	-
+5b:2.1	אוֹתוֹ	את	HT/Sp3ms	-	h	jenen	-
+5b:2.2	לֶחִי	לחי	HNcmsa	-	Thema	Seitenpfosten	-
+5b:2.3	הֵיכָן	היכן	HD	-	f	wo	-
+5b:2.4	מַעֲמִידוֹ	עמד	HVhrmsa/Sp3ms	-	p	stellt man ihn auf	-
+5b:2.5	אִי	אי	AC	-	l	wenn	-
+5b:2.6	דְּמוֹקֵי	ד/קום	ATr/Varmsa	-	p	dass er aufstellt	-
+5b:2.7	לֵיהּ	ל	AR/Sp3ms	-	o	ihn	-
+5b:2.8	בַּהֲדֵיהּ	בהדי	AR/Sp3ms	-	R	neben ihm	-
+5b:2.9	אוֹסֹפֵי	יסף	AVac	-	I	hinzuzufügen	Der vorangestellte Infinitiv betont, dass der zweite Pfosten den ersten lediglich verlängert.
+5b:2.10	הוּא	הוא	APp3ms	-	K	ist es	-
+5b:2.11	דְּקָא	ד/קא	ATr/T	-	l	dass gerade	-
+5b:2.12	מוֹסִיף	יסף	HVhrmsa	-	p	er fügt hinzu	-
+5b:2.13	עֲלֵיהּ	על	AR/Sp3ms	-	b	zu ihm	-
+5b:3.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+5b:3.2	רַב	רב	ANcmsa	-	t	Rav	-
+5b:3.3	פָּפָּא	פפא	ANp	-	S	Pappa	-
+5b:3.4	דְּמוֹקֵי	ד/קום	ATr/Varmsa	-	p	dass er aufstellt	-
+5b:3.5	לֵיהּ	ל	AR/Sp3ms	-	o	ihn	-
+5b:3.6	לְאִידַּךְ	ל/אידך	AR/Pdms	-	R	an der anderen	-
+5b:3.7	גִּיסָא	גיסא	ANcmsd	-	B	Seite	-
+5b:3.8	רַב	רב	ANcmsa	-	t	Rav	-
+5b:3.9	הוּנָא	הונא	ANp	-	S	Huna	-
+5b:3.10	בְּרֵיהּ	בר	ANcmsc/Sp3ms	-	A	der Sohn	-
+5b:3.11	דְּרַב	ד/רב	ATr/Ncmsa	-	g	von Rav	-
+5b:3.12	יְהוֹשֻׁעַ	יהושע	HNp	-	N	Jehoschua	-
+5b:3.13	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+5b:3.14	אֲפִילּוּ	אפילו	HC	-	k	selbst	-
+5b:3.15	תֵּימָא	אמר	AVqi2ms	-	v	du solltest sagen	-
+5b:3.16	דְּמוֹקֵי	ד/קום	ATr/Varmsa	-	p	dass er aufstellt	-
+5b:3.17	לֵהּ	ל	AR/Sp3ms	-	o	ihn	-
+5b:3.18	בַּהֲדֵיהּ	בהדי	AR/Sp3ms	-	R	neben ihm	-
+5b:3.19	דִּמְטַפֵּי	ד/טפי	ATr/Vprmsa	-	p	indem er vergrößert	Ein abweichendes Maß macht den zusätzlichen Pfosten als eigenes Bauteil kenntlich.
+5b:3.20	בֵּיהּ	ב	AR/Sp3ms	-	b	an ihm	-
+5b:3.21	אוֹ	או	HC	-	k	oder	-
+5b:3.22	דִּמְבַצַּר	ד/בצר	ATr/Vprmsa	-	p	indem er verkleinert	-
+5b:3.23	בֵּיהּ	ב	AR/Sp3ms	-	b	an ihm	-
+5b:4.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+5b:4.2	רַב	רב	ANcmsa	-	t	Rav	-
+5b:4.3	הוּנָא	הונא	ANp	-	S	Huna	-
+5b:4.4	בְּרֵיהּ	בר	ANcmsc/Sp3ms	-	A	der Sohn	-
+5b:4.5	דְּרַב	ד/רב	ATr/Ncmsa	-	g	von Rav	-
+5b:4.6	יְהוֹשֻׁעַ	יהושע	HNp	-	N	Jehoschua	-
+5b:4.7	לָא	לא	ATn	-	m	nicht	-
+5b:4.8	אֲמַרַן	אמר	AVqp1cp	-	v	wir sagten	-
+5b:4.9	אֶלָּא	אלא	AC	-	k	außer	-
+5b:4.10	בְּמָבוֹי	ב/מבוי	HR/Ncmsa	-	b	bei der Zugangsgasse	-
+5b:4.11	שְׁמוֹנָה	שמונה	HAcmsa	-	z	acht Ellen	Die acht Ellen bezeichnen die Gesamtbreite der Gasse. Vier Ellen entfallen auf den vorspringenden Wandteil.
+5b:4.12	אֲבָל	אבל	HC	-	k	jedoch	-
+5b:4.13	בְּמָבוֹי	ב/מבוי	HR/Ncmsa	-	b	bei der Zugangsgasse	-
+5b:4.14	שִׁבְעָה	שבע	HAcmsa	-	z	sieben Ellen	-
+5b:4.15	נִיתָּר	נתר	HVNrmsa	-	p	wird die Nutzung erlaubt	-
+5b:4.16	בְּעוֹמֵד	ב/עמד	HR/Vqrmsa	-	b	durch den stehenden Teil	-
+5b:4.17	מְרוּבֶּה	רבה	HVPsmsa	-	a	größer	-
+5b:4.18	עַל	על	HR	-	Vergleich	als	-
+5b:4.19	הַפָּרוּץ	ה/פרץ	HTd/Vqsmsa	-	B	die offene Strecke	-
+5b:5.1	וְקַל	ו/קל	HC/Aamsa	-	F	und ein Schluss vom Leichten	-
+5b:5.2	וָחוֹמֶר	ו/חומר	HC/Ncmsa	-	F	auf das Schwere	-
+5b:5.3	מֵחָצֵר	מן/חצר	HR/Ncfsa	-	b	vom Hof her	-
+5b:5.4	וּמָה	ו/מה	HC/Pi	-	F	wenn schon	-
+5b:5.5	חָצֵר	חצר	HNcfsa	-	s	ein Hof	-
+5b:5.6	שֶׁאֵינָהּ	ש/אין	HTr/Tn/Sp3fs	-	m	dass sie nicht ist	-
+5b:5.7	נִיתֶּרֶת	נתר	HVNrfsa	-	p	wird zur Benutzung erlaubt	-
+5b:5.8	בְּלֶחִי	ב/לחי	HR/Ncmsa	-	b	durch einen Seitenpfosten	-
+5b:5.9	וְקוֹרָה	ו/קורה	HC/Ncfsa	-	B	und einen Querbalken	-
+5b:5.10	נִיתֶּרֶת	נתר	HVNrfsa	-	p	wird zur Benutzung erlaubt	-
+5b:5.11	בְּעוֹמֵד	ב/עמד	HR/Vqrmsa	-	b	durch den stehenden Teil	-
+5b:5.12	מְרוּבֶּה	רבה	HVPsmsa	-	a	größer	-
+5b:5.13	עַל	על	HR	-	Vergleich	als	-
+5b:5.14	הַפָּרוּץ	ה/פרץ	HTd/Vqsmsa	-	B	die offene Strecke	-
+5b:5.15	מָבוֹי	מבוי	HNcmsa	-	Thema	eine Gasse	-
+5b:5.16	שֶׁנִּיתָּר	ש/נתר	HTr/VNrmsa	-	p	deren Nutzung erlaubt wird	-
+5b:5.17	בְּלֶחִי	ב/לחי	HR/Ncmsa	-	b	durch einen Seitenpfosten	-
+5b:5.18	וְקוֹרָה	ו/קורה	HC/Ncfsa	-	B	und einen Querbalken	-
+5b:5.19	אֵינוֹ	אין	HTn/Sp3ms	-	m	ist es nicht	-
+5b:5.20	דִּין	דין	HNcmsa	-	y	folgerichtig	-
+5b:5.21	שֶׁנִּיתָּר	ש/נתר	HTr/VNrmsa	-	p	dass die Nutzung erlaubt wird	-
+5b:5.22	בְּעוֹמֵד	ב/עמד	HR/Vqrmsa	-	b	durch den stehenden Teil	-
+5b:5.23	מְרוּבֶּה	רבה	HVPsmsa	-	a	größer	-
+5b:5.24	עַל	על	HR	-	Vergleich	als	-
+5b:5.25	הַפָּרוּץ	ה/פרץ	HTd/Vqsmsa	-	B	die offene Strecke	-
+5b:6.1	מָה	מה	HPi	-	f	was ist besonders	-
+5b:6.2	לֶחָצֵר	ל/חצר	HR/Ncfsa	-	b	am Hof	-
+5b:6.3	שֶׁכֵּן	שכן	HC	-	l	denn	-
+5b:6.4	פִּרְצָתָהּ	פרצה	HNcfsc/Sp3fs	-	s	seine Durchbruchgrenze	-
+5b:6.5	בְּעֶשֶׂר	ב/עשר	HR/Acfsa	-	z	bei zehn Ellen	-
+5b:6.6	תֹּאמַר	אמר	HVqi2ms	-	v	willst du sagen	-
+5b:6.7	בְּמָבוֹי	ב/מבוי	HR/Ncmsa	-	b	bei der Zugangsgasse	-
+5b:6.8	שֶׁפִּרְצָתוֹ	ש/פרצה	HTr/Ncfsc/Sp3ms	-	s	deren Durchbruchgrenze	-
+5b:6.9	בְּאַרְבַּע	ב/ארבע	HR/Acfsa	-	z	bei vier Handbreiten	Die Gegenüberstellung betrifft zehn Ellen beim Hof und vier Handbreiten bei der Gasse.
+5b:7.1	קָסָבַר	קא/סבר	AT/Vqrmsa	-	p	er meint	-
+5b:7.2	רַב	רב	ANcmsa	-	t	Rav	-
+5b:7.3	הוּנָא	הונא	ANp	-	S	Huna	-
+5b:7.4	בְּרֵיהּ	בר	ANcmsc/Sp3ms	-	A	der Sohn	-
+5b:7.5	דְּרַב	ד/רב	ATr/Ncmsa	-	g	von Rav	-
+5b:7.6	יְהוֹשֻׁעַ	יהושע	HNp	-	N	Jehoschua	-
+5b:7.7	מָבוֹי	מבוי	HNcmsa	-	Thema	die Zugangsgasse	-
+5b:7.8	נָמֵי	נמי	AD	-	d	auch	-
+5b:7.9	פִּרְצָתוֹ	פרצה	HNcfsc/Sp3ms	-	s	ihre Durchbruchgrenze	-
+5b:7.10	בְּעֶשֶׂר	ב/עשר	HR/Acfsa	-	z	bei zehn Ellen	-
+5b:7.11	לְמַאן	ל/מאן	AR/Pi	-	f	wem?	-
+5b:7.12	קָאָמְרִינַן	קא/אמר	AT/Vqrmpa	1cp	v	wir sagen	-
+5b:7.13	לְרַב	ל/רב	AR/Ncmsa	-	t	nach Rav	-
+5b:7.14	הוּנָא	הונא	ANp	-	B	Huna	-
+5b:7.15	וְהָא	ו/הא	AC/T	-	j	aber doch	-
+5b:7.16	רַב	רב	ANcmsa	-	t	Rav	-
+5b:7.17	הוּנָא	הונא	ANp	-	Thema	Huna	-
+5b:7.18	פִּרְצָתוֹ	פרצה	HNcfsc/Sp3ms	-	s	ihre Durchbruchgrenze	-
+5b:7.19	בְּאַרְבַּע	ב/ארבע	HR/Acfsa	-	z	bei vier Handbreiten	-
+5b:7.20	סְבִירָא	סבר	AVqsfsa	-	p	einleuchtet	-
+5b:7.21	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+5b:8.1	רַב	רב	ANcmsa	-	t	Rav	-
+5b:8.2	הוּנָא	הונא	ANp	-	S	Huna	-
+5b:8.3	בְּרֵיהּ	בר	ANcmsc/Sp3ms	-	A	der Sohn	-
+5b:8.4	דְּרַב	ד/רב	ATr/Ncmsa	-	g	von Rav	-
+5b:8.5	יְהוֹשֻׁעַ	יהושע	HNp	-	N	Jehoschua	-
+5b:8.6	טַעְמָא	טעמא	ANcmsd	-	o	die Begründung	-
+5b:8.7	דְנַפְשֵׁיהּ	ד/נפש	ATr/Ncfsc/Sp3ms	-	g	seiner eigenen Ansicht	Hier vertritt Rav Huna, der Sohn Rav Jehoschuas, seine eigene Ansicht. Zuvor wurde die Ansicht des älteren Rav Huna angeführt.
+5b:8.8	קָאָמַר	קא/אמר	AT/Vqrmsa	-	v	er sagt	-
+5b:9.1	רַב	רב	ANcmsa	-	t	Rav	-
+5b:9.2	אָשֵׁי	אשי	ANp	-	S	Aschi	-
+5b:9.3	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+5b:9.4	אֲפִילּוּ	אפילו	HC	-	k	selbst	-
+5b:9.5	תֵּימָא	אמר	AVqi2ms	-	v	du solltest sagen	-
+5b:9.6	בְּמָבוֹי	ב/מבוי	HR/Ncmsa	-	b	bei der Zugangsgasse	-
+5b:9.7	שְׁמוֹנֶה	שמונה	HAcfsa	-	z	acht Ellen	Wie in der ersten Fassung auf 5b geht es um eine Gassenbreite von acht Ellen.
+5b:9.8	נָמֵי	נמי	AD	-	d	auch	-
+5b:9.9	לָא	לא	ATn	-	m	nicht	-
+5b:9.10	צְרִיךְ	צריך	AAamsa	-	p	benötigt	-
+5b:9.11	לֶחִי	לחי	HNcmsa	-	o	einen Seitenpfosten	-
+5b:9.12	מָה	מה	HPi	-	f	was	-
+5b:9.13	נַפְשָׁךְ	נפש	ANcfsc/Sp2ms	-	F	deine Wahl	מה נפשך eröffnet eine Fallunterscheidung, die zum selben Ergebnis führen soll.
+5b:9.14	אִי	אי	AC	-	l	wenn	-
+5b:9.15	עוֹמֵד	עמד	HVqrmsa	-	s	der stehende Teil	-
+5b:9.16	נְפִישׁ	נפיש	AAamsa	-	y	überwiegt	-
+5b:9.17	נִיתָּר	נתר	HVNrmsa	-	p	wird die Nutzung erlaubt	-
+5b:9.18	בְּעוֹמֵד	ב/עמד	HR/Vqrmsa	-	b	durch den stehenden Teil	-
+5b:9.19	מְרוּבֶּה	רבה	HVPsmsa	-	a	größer	-
+5b:9.20	עַל	על	HR	-	Vergleich	als	-
+5b:9.21	הַפָּרוּץ	ה/פרץ	HTd/Vqsmsa	-	B	die offene Strecke	-
+5b:9.22	וְאִי	ו/אי	AC/C	-	l	und wenn	-
+5b:9.23	פָּרוּץ	פרץ	HVqsmsa	-	s	der offene Teil	-
+5b:9.24	נְפִישׁ	נפיש	AAamsa	-	y	überwiegt	-
+5b:9.25	נִידּוֹן	דין	HVNrmsa	-	p	wird behandelt	-
+5b:9.26	מִשּׁוּם	משום	HR	-	r	als	-
+5b:9.27	לֶחִי	לחי	HNcmsa	-	B	Seitenpfosten	-
+5b:10.1	מַאי	מאי	APi	-	f	was	-
+5b:10.2	אָמְרַתְּ	אמר	AVqp2ms	-	v	wendest du ein	-
+5b:10.3	דְּשָׁווּ	ד/שוי	ATr/Vqp3mp	-	p	dass sie gleich sind	-
+5b:10.4	תַּרְוַיְיהוּ	תרין	ANcmpc/Sp3mp	-	s	sie beide	-
+5b:10.5	כִּי	כי	AR	-	Vergleich	wie	-
+5b:10.6	הֲדָדֵי	הדדי	APf	-	Vergleich	einander	-
+5b:10.7	הָוֵה	הוי	AVqrmsa	-	K	es ergibt sich	-
+5b:10.8	לֵיהּ	ל	AR/Sp3ms	-	i	dabei	-
+5b:10.9	סְפֵק	ספק	HNcmsc	-	c	ein Zweifelsfall bei	-
+5b:10.10	דִּבְרֵיהֶן	דבר	HNcmpc/Sp3fp	-	g	ihren Vorschriften	-
+5b:10.11	וּסְפֵק	ו/ספק	HC/Ncmsc	-	c	und ein Zweifelsfall bei	-
+5b:10.12	דִּבְרֵיהֶן	דבר	HNcmpc/Sp3fp	-	g	ihren Vorschriften	-
+5b:10.13	לְהָקֵל	ל/קלל	HR/Vhc	-	I	zugunsten der Erleichterung entscheiden	Bei Zweifel über eine Vorschrift der Weisen gilt hier die mildere Entscheidung.
+5b:11.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+5b:11.2	רַב	רב	ANcmsa	-	t	Rav	-
+5b:11.3	חָנִין	חנין	ANp	-	S	Chanin	-
+5b:11.4	בַּר	בר	ANcmsc	-	N	Bar	-
+5b:11.5	רָבָא	רבא	ANp	-	N	Rava	-
+5b:11.6	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+5b:11.7	רַב	רב	ANp	-	S	Rav	-
+5b:11.8	מָבוֹי	מבוי	HNcmsa	-	s	eine Zugangsgasse	-
+5b:11.9	שֶׁנִּפְרַץ	ש/פרץ	HTr/VNp3ms	-	p	in der ein Durchbruch entstanden ist	Die Aussage über den Durchbruch setzt sich auf 6a fort.

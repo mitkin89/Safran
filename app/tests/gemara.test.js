@@ -287,7 +287,7 @@ test('Shabbat follow-up keeps homographs, letters and the repeated verse apart',
   assert.ok(data.units['[240,4]'].slice(53,62).every(x=>!x));
 });
 
-test('Eruvin 2a–2b retains the discussion and masks the citations of Sukkah and Middot',()=>{
+test('Eruvin 2a–5b retains the discussion and masks the Mishnah citations',()=>{
   const data=script('gemara/eruvin.js');
   const ids=data.units['[2,2]'];
   assert.equal(ids[0],0);
@@ -296,19 +296,46 @@ test('Eruvin 2a–2b retains the discussion and masks the citations of Sukkah an
   assert.equal(data.readings[ids[20]][2][0][3],'Zugangsgasse');
   assert.ok(data.units['[2,6]'][0]);
   assert.ok(data.units['[2,6]'].slice(1).every(x=>!x));
-  let singles=0;
+  const counts = Array(8).fill(0);
   for(const [addr,line] of Object.entries(data.units)){
+    const page=JSON.parse(addr)[0];
     for(const id of line) if(id){
       const [,status,options]=data.readings[id];
-      assert.equal(status==='eruvin-context',[2,3].includes(JSON.parse(addr)[0]));
+      assert.equal(status==='eruvin-context',page>=2 && page<=9);
       if(status==='eruvin-context'){
-        singles++;
+        counts[page-2]++;
         assert.ok(options[0][0] && options[0][1] && options[0][3] && options[0][4]);
       }
     }
   }
-  assert.equal(singles,480);
+  assert.deepEqual(counts,[214,266,473,212,192,247,288,187]);
   assert.ok(data.units['[3,13]'].slice(21).every(x=>!x));
   assert.ok(data.units['[3,14]'].slice(15,18).every(x=>!x));
   assert.equal(data.readings[data.units['[3,14]'][20]][2][0][3],'lehre ihn');
+});
+
+test('Eruvin distinguishes quotations, readings with the same consonants and subject clitics',()=>{
+  script('bavli-maagarim/eruvin.js');
+  const data=script('gemara/eruvin.js');
+  const eruvin=window.BAVLI_BOOKS.Eruvin;
+  const first=(addr,i,word)=>cards.card(eruvin,eruvin.units[addr][2].find(r=>r[0]===i),
+    null,'local',word,[addr,i]).analyses.find(a=>a.gemara);
+  assert.match(first('[4,0]',15,'דִּתְנַן').note,/Middot 3,7/);
+  assert.equal(first('[4,0]',16,'חָמֵשׁ'),undefined);
+  assert.equal(first('[4,19]',10,'מַדְכְּרִי').morph,'AVarmpa');
+  assert.equal(first('[4,24]',15,'מִדַּכְרִי').morph,'AVirmpa');
+  assert.equal(first('[4,24]',15,'מַדְכְּרִי'),undefined);
+  assert.match(first('[5,1]',5,'תַּנְיָא').note,/Baraita/);
+  assert.ok(data.units['[5,1]'].slice(8,18).every(Boolean));
+  assert.equal(data.units['[5,16]'],undefined);
+  assert.equal(data.units['[5,17]'],undefined);
+  assert.match(first('[6,11]',1,'לִכְדִתְנַן').note,/Negaim 13,9/);
+  assert.ok(data.units['[6,11]'].slice(2).every(x=>!x));
+  assert.equal(first('[7,6]',13,'נִימָא').gloss,'ein Haar');
+  assert.ok(data.units['[7,15]'].slice(3,7).every(x=>!x));
+  assert.equal(first('[7,15]',7,'מַאי').gloss,'was');
+  assert.equal(first('[8,7]',13,'אִין').gloss,'ja');
+  assert.equal(first('[8,8]',6,'אֵין').gloss,'nicht');
+  assert.match(first('[8,9]',3,'מַשְׁכַּחַתְּ').description,/Subjektklitikon.*2\. Pers/);
+  assert.match(first('[9,10]',8,'שֶׁנִּפְרַץ').description,/Nif‘al/);
 });

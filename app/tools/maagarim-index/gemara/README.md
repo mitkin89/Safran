@@ -136,9 +136,27 @@ Der Vergleich verwendet die Wortkarten der 34 übrigen Traktate unter `app/gemar
 
 Die CSV im ZIP enthält den Vergleich je Stelle. Nach den Korrekturen stimmen 72.264 Codes überein, 18.947 weichen bei Sprache oder Wortart ab, 14.439 bei anderen Merkmalen. An 160 Stellen hat der Vergleich keinen Vorschlag, darunter zahlreiche Kürzel. Ein Vergleichslemma erscheint nur bei eindeutigem Befund für dieselbe vokalisierte Form und den ausgewählten Code. Ein abweichender Code zeigt Prüfbedarf an. Der Vergleich ändert keine Wortkarten.
 
-## Eruvin 2a–2b
+## Eruvin 2a–5b
 
-Die 480 Einzellesungen (214 auf 2a, 266 auf 2b) in `eruvin.tsv` tragen den Status `eruvin-context`. Nach der allgemeinen Abgrenzung bleiben auf 2a noch 20 Wörter in den Zitaten aus Sukka und Middot und auf 2b neun weitere Wörter aus Eruvin 1,1 ohne Gemara-Karte. Auf 2b bleiben die gesondert eingeführten Baraitot und die abweichende Fassung von Rav am Ende der Diskussion erhalten. Die Einleitungen und die umgebende Diskussion behalten ihre Originalpositionen. Die restlichen Blattseiten haben keine neue Einzelprüfung erhalten. Beim erneuten Aufbau greift auch dort die aktuelle allgemeine Zitatabgrenzung.
+In `eruvin.tsv` tragen 2.079 Wortstellen den Status `eruvin-context`. Das sind KI-Einzellesungen im Satz mit wiederverwendeten Formanalysen. Eine unabhängige Zweitlesung und eine menschliche Prüfung stehen aus. Ab 6a bleibt der bisherige Stand erhalten.
+
+| Blatt | Einzellesungen | Zusätzlich ausgesparte Wörter aus Mischna-Zitaten |
+|---|---:|---:|
+| 2a | 214 | 20 |
+| 2b | 266 | 9 |
+| 3a | 473 | 13 |
+| 3b | 212 | 102 |
+| 4a | 192 | 46 |
+| 4b | 247 | 20 |
+| 5a | 288 | 0 |
+| 5b | 187 | 0 |
+
+Die letzte Spalte zählt nur die nach der allgemeinen Abgrenzung noch vorhandenen Zitatwörter. Die Wortnummern bleiben auch bei vollständig ausgesparten Segmenten erhalten.
+
+- Auf 2a sind Zitate aus Sukka und Middot ausgespart, auf 2b aus Eruvin 1,1. Die gesondert eingeführten Baraitot und die abweichende Fassung von Rav am Ende der Diskussion bleiben sichtbar.
+- Auf 3a folgt auf דתנן das Balkenzitat aus Middot 3,7. Die Baraita auf 3b, Segment 2 bleibt trotz des ähnlichen Wortlauts am Anfang von Eruvin 1,1 erhalten. Das Zitat aus Kilajim 4,1–2 reicht von Segment 16 bis zum Ende von Segment 18. In Segment 19 folgt Kilajim 5,2.
+- Auf 4a sind die Zitate aus Negaim 13,9 und Ohalot 2,3 ausgespart, auf 4b die aus Kelim 17,1 und 17,10. Die Zuordnung zu den Mischna-Stellen beruht auf dem Inhalt. Der Wortlaut im Bavli weicht teils ab. Die Schriftzitate und ihre Auslegung bleiben sichtbar.
+- Auf 5a steht in Segment 8 das aramäische אִין als Zustimmung und in Segment 9 das hebräische אֵין als Verneinung. Die letzte Wortkarte von 5b gehört zu einer Aussage, die auf 6a weitergeht.
 
 ## Abgrenzung
 

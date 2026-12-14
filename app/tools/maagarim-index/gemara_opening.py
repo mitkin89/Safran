@@ -7,6 +7,7 @@ from gemara_analysis import reading
 from gemara_evidence import table
 
 LABELS = {'Shabbat': 'Schabbat · KI-Einzelprüfung im Satz', 'Eruvin': 'Eruvin · KI-Einzellesung im Satz'}
+ERUVIN_PAGES = {f'{daf}{side}' for daf in range(2, 6) for side in 'ab'}
 
 
 def review(rows, title, pages):

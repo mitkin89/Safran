@@ -96,7 +96,7 @@ class Output:
             amendments = (gemara_shabbat.Followup(), gemara_shabbat.Revisions())
         elif title=='Eruvin':
             opening_status = 'eruvin-context'
-            rows,opening = gemara_opening.review(rows,title,{'2a','2b'})
+            rows,opening = gemara_opening.review(rows,title,gemara_opening.ERUVIN_PAGES)
         review = Review() if title=='Berakhot' else None
         sentences = gemara_review.SentenceReview() if review else None
         slug = re.sub('[^a-z0-9]+','-',title.lower()).strip('-')
