@@ -2287,6 +2287,7 @@ body.il .cell[data-k="he"] .ilt.il-smr { direction: rtl; font-family: var(--he-f
 .tc-mishnah-base { margin:8px 0 14px; }
 .tc-mishnah-annotation { margin:8px 0; }
 #tcBody .tc-mishnah-line { grid-column:1 / -1; line-height:1.75; overflow-wrap:anywhere; }
+#tcBody .tc-mishnah-finding { display:block; line-height:1.45; margin:2px 0 4px; }
 #tcBody .tc-mishnah-line bdi { font:1.3em/1.35 var(--he-font); }
 #tcBody .tc-mishnah-line .tc-divider { margin-inline:4px; color:var(--muted); }
 #tcBody .tc-mishnah-line .tc-witness-label, #tcBody .tc-mishnah-sources .tc-witness-label { font-weight:600; vertical-align:baseline; }

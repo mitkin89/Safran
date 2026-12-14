@@ -14,7 +14,7 @@ const DERIVED_LABEL='Digital Mishnah · Punktierung nach Be’eri · teilweise/o
 const supports=title=>title==='Mishnah Berakhot'||!!window.MISHNAH_TEXTCRIT_CATALOG?.[title];
 function create(host){
  const esc=s=>host.esc(window.I18N?.textCrit?.(String(s))??s);let data=null,vocalized=null,request=0;const pending=new Map(),vocalizedViews=new Map(),lieberman={};
- async function load(title='Mishnah Berakhot'){
+ async function load(title='Mishnah Berakhot',mode){
   if(!supports(title))throw Error('No Digital Mishnah source for '+title);
   const ticket=++request;
   if(!pending.has(title)){
@@ -22,6 +22,10 @@ function create(host){
    pending.set(title,host.load(file,()=>title==='Mishnah Berakhot'?window.MISHNAH_TEXTCRIT:window.MISHNAH_TEXTCRIT_BOOKS?.[title]).catch(err=>{pending.delete(title);throw err;}));
   }
   const selected=await pending.get(title);
+  if(mode==='apparatus'&&window.I18N?.lang!=='en'){
+   const slug=window.MISHNAH_TEXTCRIT_CATALOG?.[title]?.slug||'berakhot';
+   await host.load('mishnah-apparatus-notes/'+slug+'.js',()=>window.MISHNAH_APPARATUS_NOTES?.[title]).catch(()=>null);
+  }
   // Mishnah–Tosefta parallels for the other tractates (Berakhot carries its reviewed pilot links).
   const tf=window.MISHNAH_TOSEFTA_CATALOG?.[title]?.file;
   if(tf&&!selected.tosefta&&!window.MISHNAH_TOSEFTA_BOOKS?.[title])await host.load(tf,()=>window.MISHNAH_TOSEFTA_BOOKS?.[title]).catch(()=>null);
@@ -172,6 +176,37 @@ function create(host){
   return '<button type="button" class="tc-source tc-witness-label" title="'+esc(label)+'" aria-label="'+esc(label)+
    '" data-tc-mishnah="'+esc(sig+'|'+sources.join(','))+'"'+span+'>'+sig+'</button>';
  }
+ // The Lesarten sheet uses one-based positions and records insertions after a base word.
+ function comparisonNote(record,before,after){
+  const notes=window.MISHNAH_APPARATUS_NOTES?.[title()];
+  if(!notes||window.I18N?.lang==='en')return null;
+  const positions=pairs=>pairs.map(([ref,i])=>ref+' #'+(i+1)).join(', ');
+  const anchor=positions(record.base)||(record.after<0?'am Anfang':'nach '+record.ref+' #'+(record.after+1));
+  const key=[record.ref,record.witness,anchor,record.sourceRefs.join(', '),positions(record.reading)||'—',before||'—',after||'—'];
+  return notes[key.join('|')];
+ }
+ const pluralVerbs={hat:'haben',liest:'lesen',schreibt:'schreiben',ergänzt:'ergänzen',kürzt:'kürzen',
+  bejaht:'bejahen',spricht:'sprechen',befreit:'befreien'};
+ function comparisonLines(annotations,showSigla){
+  // Merge only the two witnesses of this reading, retaining distinct comments.
+  const groups=new Map();
+  for(const {sig,note} of annotations){
+   const [category,text]=note;
+   const pattern=text.replace(/\b[PC]\b/g,'{sig}');
+   if(!groups.has(pattern))groups.set(pattern,{category,sigla:[]});
+   groups.get(pattern).sigla.push(sig);
+  }
+  return [...groups].map(([pattern,{category,sigla}])=>{
+   const label=sigla.join(' und ');
+   const text=pattern.replace(/\{sig\}( [a-zäöü]+)?/g,(_,suffix='')=>{
+    const plural=sigla.length>1&&pluralVerbs[suffix.trim()];
+    return label+(plural?' '+plural:suffix);
+   });
+   const prefix=(showSigla||groups.size>1)&&!pattern.includes('{sig}')?label+' · ':'';
+   return '<small class="tc-mishnah-finding muted" lang="de" dir="ltr" data-witnesses="'+sigla.join(' ')+
+    '" title="'+host.esc(category)+'">'+host.esc(prefix+text)+'</small>';
+  }).join('');
+ }
  function apparatusLocus({layer,record,before,readings},base,indices){
   const word=before||base.words[record.after]?.text;
   const prefix=before?'':esc(word?'Nach':'Am Anfang')+' ';
@@ -189,20 +224,28 @@ function create(host){
    }
   }
   const variants=new Map();
+  let hasNotes=false;
   for(const {record:r,kind,after} of readings){
    const key=layer==='uncertain'?r.witness:after;
-   if(!variants.has(key))variants.set(key,{after,kind,sources:[]});
-   variants.get(key).sources.push(siglum(r.witness,r.reading,r.sourceRefs));
+   if(!variants.has(key))variants.set(key,{after,kind,sources:[],annotations:[]});
+   const variant=variants.get(key);
+   variant.sources.push(siglum(r.witness,r.reading,r.sourceRefs));
+   const note=comparisonNote(r,before,after);
+   if(note){
+    hasNotes=true;
+    variant.annotations.push({sig:r.witness,note});
+   }
   }
-  const entries=[...variants.values()].map(({after,kind,sources})=>{
+  const entries=[...variants.values()].map(({after,kind,sources,annotations})=>{
    const reading='<bdi dir="rtl" lang="he" class="'+(layer==='uncertain'?'muted':'mt-diff')+'">'+esc(after||'—')+'</bdi>';
    const label=kind==='Form / Wortlaut'?'':' <small class="muted">'+esc(kind)+'</small>';
-   return '<span class="tc-mishnah-entry" title="'+esc(kind)+'">'+reading+' '+sources.join(' ')+label+'</span>';
-  }).join(' · ');
+   const explanation=comparisonLines(annotations,variants.size>1||annotations.length<sources.length);
+   return '<span class="tc-mishnah-entry" title="'+esc(kind)+'">'+reading+' '+sources.join(' ')+label+'</span>'+explanation;
+  }).join(hasNotes?' ':' · ');
   // The repeated responses in Berakhot 7:3 have different witness support.
   const blessing=title()==='Mishnah Berakhot'&&record.ref==='7:3'&&record.base[0]?.[1]===54&&
    before==='ברכו'&&layer==='text'&&readings.some(r=>r.record.witness==='C'&&r.after==='ברוך הוא'&&r.record.reading[0][1]===46);
-  const note=blessing?'<small class="muted">'+esc('„Preist!“ gegenüber „Gepriesen sei er!“')+'</small>':'';
+  const note=blessing&&!hasNotes?'<small class="muted">'+esc('„Preist!“ gegenüber „Gepriesen sei er!“')+'</small>':'';
   return '<section class="tc-locus" data-kind="'+layer+'"><div class="tc-mishnah-line" dir="ltr">'+
    '<span class="tc-mishnah-base-reading">'+heading+' '+supporting.join(' ')+'</span> <span class="tc-divider">]</span> '+entries+(note?'<br>'+note:'')+'</div></section>';
  }

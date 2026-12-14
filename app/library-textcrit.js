@@ -167,7 +167,7 @@ function create(host){
       body.innerHTML='<p class="muted">'+esc('Apparat wird geladen …')+'</p>';
       try{
         const mode=$('#tcMishnahView').value,v=mode==='interlinear'?await mishnah.loadVocalized(c.book):null;
-        if(!v)await mishnah.load(c.book);if(token!==generation||panel.hidden)return;
+        if(!v)await mishnah.load(c.book,mode);if(token!==generation||panel.hidden)return;
         const refs=whole?(v?Object.keys(v.base).filter(r=>r.startsWith(c.chapter+':')):mishnah.refs(c.chapter)):[c.chapter+':'+c.row];
         $('#tcPlace').textContent=(whole?c.book+' '+c.chapter+' · ganzes Kapitel':c.ref)+' · '+(v?'Vokalisierte Kaufmann-Lesefassung':'Digital-Mishnah-Zählung');
         body.innerHTML=(v?mishnah.renderVocalized:mishnah.render)(c.chapter,refs,['K',...(v?['D']:[]),...($('#tcMishnahParma').checked?['P']:[]),...($('#tcMishnahCambridge').checked?['C']:[])],mode);markCurrent(c);host.refreshFind?.();

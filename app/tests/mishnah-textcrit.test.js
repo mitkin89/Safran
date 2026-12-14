@@ -170,3 +170,27 @@ test('Berakhot 7:3 cites the witnesses at the precise occurrence of the blessing
  link.uncertain=true;
  assert.match(locus(['K','P','C']).replace(/<[^>]+>/g,''),/ברכו K \] ברוך הוא C/);
 });
+
+test('German findings follow the visible witnesses and require both original readings',async()=>{
+ const scope={window:{}};
+ const run=file=>vm.runInNewContext(fs.readFileSync(require.resolve('../'+file),'utf8'),scope);
+ run('mishnah-textcrit-catalog.js');
+ run('library-mishnah-textcrit.js');
+ const ui=scope.window.LibraryMishnahTextCrit.create({
+  esc:String,load:async(file,ready)=>{if(!ready())run(file);return ready();}
+ });
+ const title='Mishnah Chullin';
+ const data=await ui.load(title,'interlinear');
+ assert(!scope.window.MISHNAH_APPARATUS_NOTES);
+ await ui.load(title,'apparatus');
+ const render=(...witnesses)=>ui.render(9,['9:4'],['K',...witnesses],'apparatus');
+ const both=render('P','C');
+ assert.equal(both.match(/Das Urteil kehrt sich um/g)?.length,1);
+ assert(both.includes('K liest „rein“, P und C „unrein“.'));
+ assert(render('P').includes('K liest „rein“, P „unrein“.'));
+ assert(render('C').includes('K liest „rein“, C „unrein“.'));
+ assert(!render().includes('tc-mishnah-finding'));
+ data.witnesses.P.units['9:4'].words[42].text='טמאה';
+ assert(!render('P').includes('Das Urteil kehrt sich um'));
+ assert(render('C').includes('Das Urteil kehrt sich um'));
+});
