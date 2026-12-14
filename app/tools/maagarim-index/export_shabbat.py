@@ -64,8 +64,8 @@ def export(db, directory):
             f"{fmt(tot['individual'])} Wortstellen wurden einzeln durch KI gelesen. Das betrifft 2a–5b sowie die Übergänge 6a, Absätze 1–3 und 157a, Absatz 13 ab Wort 9 bis zum Schluss. Eine unabhängige Zweitlesung steht aus.",
         ),
         (
-            'Automatische Vorschläge',
-            f"{fmt(tot['count']-tot['individual'])} Wortstellen beruhen auf Regeln und Vergleichen mit Berakhot und dem Anfang von Schabbat. Die erste Lesart ist ein Arbeitsvorschlag. Auch häufige Formen können im Satz eine andere Bedeutung haben.",
+            'Vorschläge',
+            f"{fmt(tot['count']-tot['individual'])} Wortstellen beruhen auf Regeln, Formvergleichen und ergänzenden KI-Vorschlägen. Die erste Lesart ist ein Arbeitsvorschlag. Auch häufige Formen können im Satz eine andere Bedeutung haben.",
         ),
         (
             'Zur Nachprüfung',
@@ -73,7 +73,11 @@ def export(db, directory):
         ),
         (
             'Deutsche Bedeutungen',
-            f"{fmt(tot['count']-tot['missing'])} Einträge enthalten eine Glosse. Bei {fmt(tot['missing'])} fehlt sie. Glossen zur Grundform können von der Bedeutung der flektierten Wortform abweichen. Eigennamen und Buchstaben werden teils nur identifiziert.",
+            f"{fmt(tot['count']-tot['missing'])} Einträge enthalten eine Glosse. {fmt(tot['missing'])} Einträge haben keine Glosse. Die Glossen sind Vorschläge. Bei Namen, Buchstaben und unklaren Formeln wird teils nur die Funktion oder Lautung angegeben.",
+        ),
+        (
+            'Ergänzungen',
+            'Im zweiten Durchgang wurden 6.452 Glossen ergänzt. Die Spalten „Hinweis“ und „Quelle oder Vergleich“ unterscheiden reine Übersetzungsvorschläge von erneuten grammatischen Zuordnungen. Der ursprüngliche Prüfstand bleibt sichtbar.',
         ),
         (
             'Textgrenzen',
@@ -150,7 +154,7 @@ def export(db, directory):
                 'Blatt',
                 'Wortstellen',
                 'KI-Einzellesung',
-                'Automatische Vorschläge',
+                'Vorschläge',
                 'Davon zur Nachprüfung',
                 'Ohne deutsche Glosse',
                 'Satzfunktion unsicher',

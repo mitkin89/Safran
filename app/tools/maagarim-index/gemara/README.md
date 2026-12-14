@@ -93,16 +93,20 @@ In `decisions.tsv` stehen die späteren KI-Entscheidungen mit Begründung und ge
 
 ## Schabbat 2a–157b
 
-Die Wortkarten erfassen 106.830 Wortstellen auf 312 Blattseiten. Von 116.350 Ausgangspositionen bleiben 9.520 ausgespart. Die allgemeine Abschnitts- und Zitatprüfung entfernt 6.774 Positionen. Weitere 77 Wörter aus Mischna-Zitaten sind in `shabbat.tsv` und 2.669 in `shabbat-quotes.tsv` markiert. Dazu gehören die Wiederaufnahme des Falls aus Schabbat 1,1 auf 5a, das Zitat über Öl auf Wein auf 5b und die ersten sechs Wörter von 157b, Segment 2. Die Wortnummer zählt ab 1 und behält die Position im ursprünglichen Segment bei. Kurze oder frei zitierte Mischna-Passagen können unerkannt bleiben.
+Die Wortkarten erfassen 105.810 Wortstellen auf 312 Blattseiten. Von 116.350 Ausgangspositionen bleiben 10.540 ausgespart. Die allgemeine Abschnitts- und Zitatprüfung entfernt 6.774 Positionen. Weitere 77 Wörter aus Mischna-Zitaten sind in `shabbat.tsv` und 3.689 in `shabbat-quotes.tsv` markiert. Dazu gehören die Wiederaufnahme des Falls aus Schabbat 1,1 auf 5a, das Zitat über Öl auf Wein auf 5b und die ersten sechs Wörter von 157b, Segment 2. Die Wortnummer zählt ab 1 und behält die Position im ursprünglichen Segment bei. Kurze oder frei zitierte Mischna-Passagen können unerkannt bleiben.
 
 Für 1.827 Stellen gibt es eine einzelne KI-Lesung im Satz. Eine unabhängige Zweitlesung steht aus.
 
 - `shabbat.tsv` enthält 1.685 Lesungen auf 2a–5b mit dem Status `shabbat-context`.
 - `shabbat-passages.tsv` ergänzt 142 Lesungen in den ersten drei Segmenten auf 6a sowie ab 157a, Segment 13, Wort 9 bis zum Schluss auf 157b. Sie tragen den Status `shabbat-terminal`.
 
-Die übrigen 105.003 Stellen sind automatische Vorschläge. `gemara_shabbat_context.py` vergleicht Wortformen und Nachbarschaften mit den ersten Lesarten in `app/gemara/berakhot.js` und den Einzelanalysen von Schabbat 2a–5b. Hinzu kommen vorhandene Belege, Flexionsmuster, Formregeln in `shabbat-forms.tsv`, Glossen in `shabbat-glosses.tsv` und ergänzende Ansätze für seltene Formen in `shabbat-extra.tsv`. Ein Formvergleich allein sichert weder die Bedeutung noch die Satzfunktion. Die erzeugten Vorschläge fließen nicht in die Vergleichsdaten zurück.
+Die übrigen 103.983 Stellen beruhen auf automatischen Vorschlägen und ergänzenden Formanalysen. `gemara_shabbat_context.py` vergleicht Wortformen und Nachbarschaften mit den ersten Lesarten in `app/gemara/berakhot.js` und den Einzelanalysen von Schabbat 2a–5b. Hinzu kommen vorhandene Belege, Flexionsmuster, Formregeln in `shabbat-forms.tsv`, Glossen in `shabbat-glosses.tsv` und ergänzende Ansätze für seltene Formen in `shabbat-extra.tsv`. Ein Formvergleich allein sichert weder die Bedeutung noch die Satzfunktion. Die erzeugten Vorschläge fließen nicht in die Vergleichsdaten zurück.
 
-Bei der Prüfung sind besonders die 11.368 Stellen mit `shabbat-tentative` und 2.492 mit `shabbat-extra` zu beachten. An 278 Stellen ist die Satzfunktion ausdrücklich unsicher. Bei 6.517 Stellen fehlt die deutsche Glosse. Diese Gruppen können sich überschneiden.
+Bei der Nachprüfung wurden 1.020 weitere Wortstellen als Mischna-Zitate abgegrenzt, darunter zwei Zitate auf 121a, und in `shabbat-quotes.tsv` aufgenommen. Von den ursprünglich 6.517 Stellen ohne Glosse gehörten 65 zu diesen Zitaten. Alle 6.452 übrigen haben jetzt deutsche Arbeitsvorschläge. Bei Eigennamen, Buchstaben und Formeln kann das eine Funktionsangabe oder eine Umschrift sein. Seltene Pflanzen- und Tiernamen sind besonders unsicher.
+
+`shabbat-followup.tsv` enthält 6.903 positionsgebundene Einträge. 5.780 ergänzen allein die Glosse. 1.123 geben auch eine Lesung mit Grundform, Grammatik und Satzfunktion vor. Bei 775 Stellen hat sich gegenüber dem vorherigen Stand die Grundform, der Morphologiecode oder das Subjektklitikon geändert. Die Vorschläge wurden nach Formen gruppiert und ausgewählte Homographen im Satz geprüft. So steht אַמְּתָא auf 32a für eine Magd und auf 98a für eine Elle. Für die Zitate auf 129b wurde Ez 16,4 in der OSHB-Ausgabe verglichen. Die Nachprüfung lässt den ursprünglichen Prüfstand sichtbar. Sie wird erst nach der ersten Analyse angewandt und beeinflusst die Vergleichsdaten der anderen Wörter nicht.
+
+11.241 Stellen mit `shabbat-tentative` und 2.483 mit `shabbat-extra` bleiben besonders prüfbedürftig. Bei 253 Stellen ist die Satzfunktion ausdrücklich unsicher. Diese Gruppen können sich überschneiden.
 
 Aus der oben erzeugten Gesamtdatenbank lässt sich die Arbeitsmappe für Schabbat separat erstellen.
 
@@ -111,6 +115,20 @@ python app/tools/maagarim-index/export_shabbat.py Gemara.sqlite OUTPUT_DIR
 ```
 
 In `Schabbat-2a-157b.xlsx` führt das Blatt „Blätter“ zur jeweils ersten Wortkarte der gewählten Seite. „Wortkarten“ enthält den markierten Satzkontext und lässt sich unter anderem nach Prüfstand, Grundform und fehlender Bedeutung filtern.
+
+## Zweiter maschineller Durchlauf
+
+```sh
+python app/tools/maagarim-index/compare_gemara.py Gemara.sqlite Schabbat-Vergleich.zip
+```
+
+Der Vergleich verwendet die Wortkarten der 34 übrigen Traktate unter `app/gemara` ohne Berakhot, Schabbat und Eruvin. Bei mehreren unterschiedlichen vollständigen Analysen derselben Stelle wird kein Trainingsbeispiel übernommen. Für die Vorhersage auf Schabbat verwendet das Verfahren nur die vokalisierten Wörter und die Grenzen der erhaltenen Wortfolgen. Es bewertet zuerst identische Wortformen oder ersatzweise Vokal- und Randmuster. Der Viterbi-Algorithmus berücksichtigt die Abfolge von Sprache und Wortart. Die erste Zuordnung wird erst danach zum Abgleich herangezogen. Die zugrunde liegenden Quellen überschneiden sich. Das Ergebnis ist keine unabhängige philologische Zweitlesung.
+
+Die CSV im ZIP enthält den Vergleich je Stelle. 71.980 Codes stimmen überein, 19.052 weichen bei Sprache oder Wortart ab, 14.618 bei anderen Merkmalen. An 160 Stellen hat der Vergleich keinen Vorschlag, darunter zahlreiche Kürzel. Ein Vergleichslemma erscheint nur bei eindeutigem Befund für dieselbe vokalisierte Form und den ausgewählten Code. Ein abweichender Code zeigt Prüfbedarf an. Der Vergleich ändert keine Wortkarten.
+
+## Eruvin 2a
+
+Die 214 Einzellesungen in `eruvin.tsv` tragen den Status `eruvin-context`. Nach der allgemeinen Abgrenzung bleiben 20 weitere Wörter in den Zitaten aus Sukka und Middot ohne Gemara-Karte. Die Einleitungen und die umgebende Diskussion behalten ihre Originalpositionen. Die restlichen Blattseiten haben keine neue Einzelprüfung erhalten. Beim erneuten Aufbau greift auch dort die aktuelle allgemeine Zitatabgrenzung.
 
 ## Abgrenzung
 

@@ -74,7 +74,7 @@ class ShabbatTests(unittest.TestCase):
 
     def test_later_positions_require_consistent_data(self):
         self.assertEqual(len(list(table('shabbat-passages'))),142)
-        self.assertEqual(sum(len(x['words'].split()) for x in table('shabbat-quotes')),2669)
+        self.assertEqual(sum(len(x['words'].split()) for x in table('shabbat-quotes')),3689)
         for name in ('shabbat-forms','shabbat-extra','shabbat-passages'):
             for r in table(name):
                 self.assertTrue(r['lemma'] and r['word'])

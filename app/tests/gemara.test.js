@@ -249,7 +249,7 @@ test('Shabbat displays the reviewed Gemara and skips the embedded Mishnah',()=>{
     for(const id of ids) if(id){
       const [,status,options]=data.readings[id];
       assert.ok(status.startsWith('shabbat-'));
-      assert.ok(options[0][0] && options[0][1] && options[0][4]);
+      assert.ok(options[0][0] && options[0][1] && options[0][3] && options[0][4]);
       pages.add(page);
       total++;
       const inBatch=status==='shabbat-context';
@@ -258,8 +258,50 @@ test('Shabbat displays the reviewed Gemara and skips the embedded Mishnah',()=>{
       if(status==='shabbat-terminal') singles++;
     }
   }
-  assert.equal(total,106830);
+  assert.equal(total,105810);
   assert.equal(singles,142);
   assert.equal(pages.size,312);
   assert.equal(count,1685);
+});
+
+test('Shabbat follow-up keeps homographs, letters and the repeated verse apart',()=>{
+  const data=script('gemara/shabbat.js');
+  const get=(addr,i)=>data.readings[data.units[addr][i]][2][0];
+  assert.equal(get('[12,1]',5)[0],'כ/ד/עולא');
+  assert.equal(get('[12,3]',9)[1],'HVNrmsa');
+  assert.equal(get('[39,10]',26)[3],'er schälte ab');
+  assert.equal(get('[157,0]',7)[3],'Pergament');
+  assert.equal(get('[62,1]',14)[3],'Magd');
+  assert.equal(get('[194,2]',11)[3],'Elle');
+  assert.equal(get('[41,9]',4)[3],'am fünfundzwanzigsten');
+  assert.equal(get('[205,5]',7)[3],'Buchstabe Alef');
+  assert.equal(get('[257,15]',23)[3],'deine Nabelschnur');
+  assert.equal(get('[257,16]',9)[1],'HVPp3ms');
+  assert.equal(get('[19,5]',71)[6],'1cs');
+  assert.ok(data.units['[240,3]'].slice(14,27).every(x=>!x));
+  assert.ok(data.units['[240,3]'][27]);
+  assert.ok(data.units['[240,4]'].slice(53,62).every(x=>!x));
+});
+
+test('Eruvin 2a retains the discussion and masks the citations of Sukkah and Middot',()=>{
+  const data=script('gemara/eruvin.js');
+  const ids=data.units['[2,2]'];
+  assert.equal(ids[0],0);
+  assert.ok(ids.slice(3,13).every(x=>!x));
+  assert.equal(ids[18],0);
+  assert.equal(data.readings[ids[20]][2][0][3],'Zugangsgasse');
+  assert.ok(data.units['[2,6]'][0]);
+  assert.ok(data.units['[2,6]'].slice(1).every(x=>!x));
+  let singles=0;
+  for(const [addr,line] of Object.entries(data.units)){
+    for(const id of line) if(id){
+      const [,status,options]=data.readings[id];
+      assert.equal(status==='eruvin-context',JSON.parse(addr)[0]===2);
+      if(status==='eruvin-context'){
+        singles++;
+        assert.ok(options[0][0] && options[0][1] && options[0][3] && options[0][4]);
+      }
+    }
+  }
+  assert.equal(singles,214);
 });
