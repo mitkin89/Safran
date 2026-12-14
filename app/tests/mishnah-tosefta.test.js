@@ -21,7 +21,7 @@ test('the reader shows the Tosefta parallel with the linked words highlighted',a
  vm.runInNewContext(fs.readFileSync(path.join(root,item.file),'utf8'),s);
  const loaded=[];const host={esc:t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'),load:async(file,get)=>{loaded.push(file);if(/mishnah-tosefta\//.test(file))vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),s);return get();}};
  vm.runInNewContext(fs.readFileSync(path.join(root,'library-mishnah-textcrit.js'),'utf8'),s);
- const ui=s.window.LibraryMishnahTextCrit.create(host);await ui.load('Mishnah Shabbat');
+ const ui=s.window.LibraryMishnahTextCrit.create(host);await ui.load('Mishnah Shabbat','tosefta');
  assert.ok(loaded.some(f=>f==='mishnah-tosefta/mishnah-shabbat.js'));
  const h=ui.render(5,['5:1'],['K'],'tosefta');
  assert.match(h,/Tosefta Shabbat 5:4/);assert.match(h,/<mark class="tc-tosefta-hit">הסוס<\/mark>/);assert.match(h,/Public Domain/);assert.match(h,/Projektzählung 4:4/);
@@ -34,7 +34,7 @@ test('with Lieberman in the reader’s library the parallel is shown there, with
  const host={esc:t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'),load:async(file,get)=>{if(/mishnah-tosefta\//.test(file))vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),s);return get();},
   readText:async(title,prefer)=>{asked.push(title);return title==='Tosefta Shabbat (Lieberman)'&&prefer('The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001')?{text,versionTitle:'The Tosefta according to to codex Vienna'}:null;}};
  vm.runInNewContext(fs.readFileSync(path.join(root,'library-mishnah-textcrit.js'),'utf8'),s);
- const ui=s.window.LibraryMishnahTextCrit.create(host);await ui.load('Mishnah Shabbat');
+ const ui=s.window.LibraryMishnahTextCrit.create(host);await ui.load('Mishnah Shabbat','tosefta');
  assert.ok(asked.includes('Tosefta Shabbat (Lieberman)'));
  const h=ui.render(5,['5:1'],['K'],'tosefta');
  assert.match(h,/Tosefta Shabbat \(Lieberman\) 4:4/);assert.match(h,/<mark class="tc-tosefta-hit">הסוס<\/mark>/);assert.match(h,/aus deiner Bibliothek \(Sefaria\)/);
@@ -52,7 +52,7 @@ test('codex Vienna stands as its own version beside Sefaria’s and the parallel
  const host={esc:t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'),load:async(file,get)=>{if(/mishnah-tosefta\//.test(file))vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),s);return get();},
   readText:async(title,prefer)=>prefer(V)?read(title):null};
  vm.runInNewContext(fs.readFileSync(path.join(root,'library-mishnah-textcrit.js'),'utf8'),s);
- const ui=s.window.LibraryMishnahTextCrit.create(host);await ui.load('Mishnah Shabbat');
+ const ui=s.window.LibraryMishnahTextCrit.create(host);await ui.load('Mishnah Shabbat','tosefta');
  const h=ui.render(5,['5:1'],['K'],'tosefta');
  assert.match(h,/Tosefta Shabbat \(Lieberman\) 4:4/);assert.match(h,/<mark class="tc-tosefta-hit">הסוס<\/mark>/);assert.match(h,/Hs\. Wien/);
 });

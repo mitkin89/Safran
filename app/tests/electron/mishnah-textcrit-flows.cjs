@@ -14,11 +14,17 @@ module.exports=async({docs,win,js,waitFor,book})=>{
  assert(await js("!document.querySelector('#verList input[data-rel=\"digital-mishnah/berakhot/K\"]')"),'Kaufmann ohne Punktierung nicht mehr in der Versionsliste');
  await waitFor("document.querySelector('#rOut .mci-base-word')||document.querySelector('#rOut .row[data-l]')",'Mischna-Lesetext mit punktiertem Bezugstext');
  await js("document.querySelector('#rSection').value='0';document.querySelector('#rSection').dispatchEvent(new Event('change',{bubbles:true}));if(document.querySelector('#textcritPanel').hidden)document.querySelector('#tcBtn').click();document.querySelector('#rOut .row[data-l=\"1\"] .txt').click()");
+ await waitFor("document.querySelector('#tcBody .tc-mishnah-entry')&&document.querySelector('[data-m-view=apparatus][aria-pressed=true]')",'Apparat als Standard');
+ await js("document.querySelector('#tcSearchBtn').click()");
+ await waitFor("document.querySelector('#tcmsOut .tcs-count')",'Mischna-Lesarten geladen');
+ await js("document.querySelector('#tcmsBook').value='Mishnah Berakhot';document.querySelector('#tcmsType').value='Pluralendung';document.querySelector('#tcmsType').dispatchEvent(new Event('input',{bubbles:true}))");
+ await waitFor("document.querySelector('#tcmsOut .tcs-hit')?.textContent.includes('נכנסים')&&document.querySelectorAll('#tcmsOut .tcs-hit').length<150",'Mischna-Filter');
+ await js("document.querySelector('#tcmsOut .tcs-hit').click()");
+ await waitFor("document.querySelector('#tcBody [data-tc-match]')?.textContent.includes('נכנסין')",'Direkt zur gewählten Lesart');
+ await js("document.querySelector('[data-m-view=interlinear]').click()");
  await waitFor("document.querySelector('#tcBody .mci-column .mci-word')&&document.querySelector('#tcBody .mci-word.mt-diff')",'Mischna-Interlinear und rote Abweichungen');
  await js("document.querySelector('#tcBody [data-tc-mishnah=\"P|1:1\"][data-tc-mishnah-word=\"1:1|17\"]').click()");await waitFor("document.querySelector('#tcHover mark')?.textContent==='וחכמין'",'Wort im Quellenkontext markiert');
- await js("document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));document.querySelector('#tcMishnahView').value='tosefta';document.querySelector('#tcMishnahView').dispatchEvent(new Event('change',{bubbles:true}))");
- await waitFor("document.querySelector('#tcBody').textContent.includes('Public Domain')&&document.querySelector('#tcBody').textContent.includes('מאימתי קורין')",'Geprüfte Tosefta-Parallelpassage');
- await js("document.querySelector('#tcMishnahView').value='apparatus';document.querySelector('#tcMishnahView').dispatchEvent(new Event('change',{bubbles:true}))");
+ await js("document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));document.querySelector('[data-m-view=apparatus]').click()");
  await waitFor("document.querySelector('#tcBody .tc-mishnah-sources')&&document.querySelector('#tcBody .tc-mishnah-entry')",'Mischna-Apparat geladen');
  assert(await js("document.querySelector('#tcBibleWitnesses').hidden&&!document.querySelector('#tcMishnahWitnesses').hidden&&document.querySelector('#tcSettings').hidden"),'Keine biblischen Zeugen oder MT-Zählung');
  assert(await js("document.querySelector('#tcPlace').textContent.includes('Digital Mishnah numbering')"));
@@ -28,7 +34,7 @@ module.exports=async({docs,win,js,waitFor,book})=>{
  await waitFor("!document.querySelector('#tcBody .tc-mishnah-entry [data-tc-mishnah^=\"C|\"]')",'Cambridge-Filter');
  await js("document.querySelector('#tcNext').click()");await waitFor("document.querySelector('#tcBody .tc-verse-summary')?.textContent.includes('1:2')",'Mischna-Navigation');
  await js("document.querySelector('#tcWhole').click()");await waitFor("document.querySelectorAll('#tcBody .tc-reader-verse').length===5",'Ganzes Mischna-Kapitel');
- await js("document.querySelector('#tcMishnahView').value='interlinear';document.querySelector('#tcMishnahView').dispatchEvent(new Event('change',{bubbles:true}))");await waitFor("document.querySelector('#tcBody .mci-base-word')",'Vokalisierter Interlinear Kapitel');
+ await js("document.querySelector('[data-m-view=interlinear]').click()");await waitFor("document.querySelector('#tcBody .mci-base-word')",'Vokalisierter Interlinear Kapitel');
  await js("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))");fs.writeFileSync('/tmp/safran-mishnah-pilot.png',(await win.webContents.capturePage()).toPNG());
  // The same comparison also belongs to the main reader, independent of the apparatus.
  await js("document.querySelector('#tcClose').click()");

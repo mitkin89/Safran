@@ -438,7 +438,10 @@
           <label>Zählung <select id="tcNumbering"><option value="auto">Wie angeklickter Lesetext</option><option value="mt">MT</option><option value="tal">Tal–Florentin</option></select></label>
         </div></details><button id="tcWhole" class="wholeBtn" type="button" hidden>Ganzes Kapitel</button><button id="tcClose" type="button" title="Schließen">✕</button></div>
       <div class="tc-nav">
-        <select id="tcMishnahView" aria-label="Vergleichsansicht" hidden><option value="interlinear">Interlinear</option><option value="apparatus">Apparat</option><option value="tosefta">Tosefta</option></select>
+        <div id="tcMishnahView" role="group" aria-label="Vergleichsansicht" hidden>
+          <button type="button" data-m-view="apparatus" aria-pressed="true">Apparat</button>
+          <button type="button" data-m-view="interlinear" aria-pressed="false">Interlinear</button>
+        </div>
         <button id="tcPrev" type="button" title="Voriger Vers" aria-label="Voriger Vers">▲</button><button id="tcNext" type="button" title="Nächster Vers" aria-label="Nächster Vers">▼</button><button id="tcFollow" type="button" title="Apparatus folgt dem Lesen" aria-pressed="false">⇣ Folgen</button><button id="tcFsMinus" type="button" title="Apparatus kleiner">A−</button><button id="tcFsPlus" type="button" title="Apparatus größer">A+</button>
         <button id="tcWitnessSummary" type="button" aria-expanded="false" aria-controls="tcWitnessOptions">▸ Textzeugen</button>
 
@@ -446,6 +449,7 @@
       <div id="tcWitnessOptions" class="tc-options" hidden><div id="tcBibleWitnesses"><label><input id="tcSmr" type="checkbox" checked> SMR · Tal–Florentin</label><label><input id="tcTov" type="checkbox" checked> Ο΄ (LXX) · Tov/Kraft (CATSS)</label><label title="Lesarten der LXX vom Typ Übersetzungstechnik"><input id="tcTovTech" type="checkbox"> LXX · auch Übersetzungstechnik</label><label><input id="tcDss" type="checkbox" checked> DSS · Tanach (ETCBC/Abegg)</label><label><input id="tcKen" type="checkbox" checked> Kennicott</label><label><input id="tcPs" type="checkbox" checked> Syr · Peschitta (Wortzuordnung)</label><label title="Lesarten der Peschitta vom Typ Übersetzungstechnik"><input id="tcPsTech" type="checkbox"> Syr · auch Übersetzungstechnik</label><label><input id="tcHex" type="checkbox" checked> Field · Hexapla (1875)</label><label title="Aleppo-Text (Miqra according to the Masorah) gegen den Leningradensis"><input id="tcMa" type="checkbox" checked> MA · Aleppo-Text (MAM)</label><label title="Auch Unterschiede, die nur die Akzente betreffen"><input id="tcMaAcc" type="checkbox"> MA · auch Akzente</label><label title="Nur die Lesartenzeile je Stelle zeigen; Einzelbelege aufklappbar"><input id="tcCompact" type="checkbox"> Kompakt · Einzelbelege einklappen</label><details id="tcFieldSigla" class="tc-field-legend"></details></div><span id="tcMishnahWitnesses" hidden><span>Kaufmann A50</span> <label><input id="tcMishnahParma" type="checkbox" checked> Parma</label><label><input id="tcMishnahCambridge" type="checkbox" checked> Cambridge</label></span></div>
     </div>
     <div id="tcSearch" hidden></div>
+    <div id="tcMishnahSearch" hidden></div>
     <div id="tcBody"></div>
   </aside>
 
@@ -717,9 +721,9 @@
   <script src="library-textcrit-peshitta.js"></script>
   <script src="library-textcrit-hexapla.js"></script>
   <script src="library-textcrit-aleppo.js"></script>
+  <script src="library-mishnah-search.js"></script>
   <script src="library-textcrit-search.js"></script>
   <script src="mishnah-textcrit-catalog.js"></script>
-  <script src="mishnah-tosefta-catalog.js"></script>
   <script src="mishnah-vocalized-catalog.js"></script>
   <script src="mishnah-kaufmann-kodashim-catalog.js"></script>
   <script src="library-mishnah-textcrit.js"></script>

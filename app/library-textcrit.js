@@ -7,7 +7,24 @@ function create(host){
   const torah=new Set(['Genesis','Exodus','Leviticus','Numbers','Deuteronomy']);
   const books=new Set([...torah,'Joshua','Judges','I Samuel','II Samuel','I Kings','II Kings','Isaiah','Jeremiah','Ezekiel','Hosea','Joel','Amos','Obadiah','Jonah','Micah','Nahum','Habakkuk','Zephaniah','Haggai','Zechariah','Malachi','Psalms','Proverbs','Job','Ruth','Song of Songs','Ecclesiastes','Lamentations','Esther','Daniel','Ezra','Nehemiah','I Chronicles','II Chronicles']);
   const mishnah=window.LibraryMishnahTextCrit.create(host);
-  const search=window.LibraryTextCritSearch.create({...host,onToggle:()=>applyFont(),closed:()=>{lastContentKey=null;render();},goVerse:async(book,ch,v,hit)=>{if(hit?.w==='MA'){$('#tcMa').checked=true;if(hit.type==='ma_a')$('#tcMaAcc').checked=true;}search.toggle(false);await host.goVerse(book,ch,v);selected=String(v);render();}});
+  let mode='apparatus',focusHit=null;
+  const modeButtons=$('#tcMishnahView');
+  function chooseMode(next){
+    mode=next;
+    for(const button of modeButtons.querySelectorAll('button'))button.setAttribute('aria-pressed',String(button.dataset.mView===mode));
+  }
+  const search=window.LibraryTextCritSearch.create({...host,isMishnah:()=>!!context()?.isMishnah,
+    onToggle:()=>{applyFont();panel.scrollTop=0;},closed:()=>{lastContentKey=null;render();},
+    goVerse:async(book,ch,v,hit)=>{
+      if(hit?.w==='MA'){$('#tcMa').checked=true;if(hit.type==='ma_a')$('#tcMaAcc').checked=true;}
+      if(hit?.key){
+        chooseMode('apparatus');whole=false;
+        $(hit.w==='P'?'#tcMishnahParma':'#tcMishnahCambridge').checked=true;
+      }
+      search.toggle(false,true);lastContentKey=null;
+      await host.goVerse(book,ch,v);
+      selected=String(v);focusHit=hit?.key?hit:null;render();
+    }});
   const tov=window.LibraryTov.create(host),dss=window.LibraryQumran.create(host),ken=window.LibraryKennicott.create(host),ps=window.LibraryPeshittaTC.create(host),hx=window.LibraryHexaplaTC.create(host),ma=window.LibraryAleppoTC.create(host);
   let key='',selected=null,clickedTal=null,generation=0,pending=null,previewData=null,hover=null,hoverAnchor=null,showTimer=null,hideTimer=null;
   let whole=false,follow=false,fontSize=14,searchFontSize=14,lastContentKey=null,followTimer=null;
@@ -159,18 +176,30 @@ function create(host){
     const token=++generation,c=context();$('#tcBtn').hidden=!c;
     if(panel.hidden)return;
     $('#tcWhole').hidden=!c||whole;
-    $('#tcMishnahView').hidden=!c?.isMishnah;
+    if(search.open&&search.inMishnah!==!!c?.isMishnah)search.toggle(false,true);
+    if(!c?.isMishnah&&mode!=='apparatus')chooseMode('apparatus');
+    modeButtons.hidden=!c?.isMishnah;
+    if(focusHit&&(focusHit.book!==c?.book||focusHit.ch!==c.chapter||focusHit.v!==Number(c.row)))focusHit=null;
     $('#tcSettings').hidden=!!c?.isMishnah;$('#tcBibleWitnesses').hidden=!!c?.isMishnah;$('#tcMishnahWitnesses').hidden=!c?.isMishnah;
     $('#tcPlace').textContent=c?(whole?c.book+' '+c.chapter+' · ganzes Kapitel':c.ref)+' · '+(c.isMishnah?'Digital-Mishnah-Zählung':c.numbering==='tal'?'Tal–Florentin-Zählung':'MT-Zählung'):'Keine Stelle ausgewählt';
     syncWitness();
     if(c?.isMishnah){
       body.innerHTML='<p class="muted">'+esc('Apparat wird geladen …')+'</p>';
       try{
-        const mode=$('#tcMishnahView').value,v=mode==='interlinear'?await mishnah.loadVocalized(c.book):null;
+        const v=mode==='interlinear'?await mishnah.loadVocalized(c.book):null;
         if(!v)await mishnah.load(c.book,mode);if(token!==generation||panel.hidden)return;
         const refs=whole?(v?Object.keys(v.base).filter(r=>r.startsWith(c.chapter+':')):mishnah.refs(c.chapter)):[c.chapter+':'+c.row];
         $('#tcPlace').textContent=(whole?c.book+' '+c.chapter+' · ganzes Kapitel':c.ref)+' · '+(v?'Vokalisierte Kaufmann-Lesefassung':'Digital-Mishnah-Zählung');
-        body.innerHTML=(v?mishnah.renderVocalized:mishnah.render)(c.chapter,refs,['K',...(v?['D']:[]),...($('#tcMishnahParma').checked?['P']:[]),...($('#tcMishnahCambridge').checked?['C']:[])],mode);markCurrent(c);host.refreshFind?.();
+        body.innerHTML=(v?mishnah.renderVocalized:mishnah.render)(c.chapter,refs,['K',...(v?['D']:[]),...($('#tcMishnahParma').checked?['P']:[]),...($('#tcMishnahCambridge').checked?['C']:[])],mode,focusHit?.key);markCurrent(c);
+        if(focusHit){
+          const match=body.querySelector('[data-tc-match]');
+          if(match){
+            const detail=match.closest('details');if(detail)detail.open=true;
+            const locus=match.closest('.tc-locus');
+            panel.scrollTop+=locus.getBoundingClientRect().top-panel.querySelector('.tc-head').getBoundingClientRect().bottom-10;
+          }
+        }
+        host.refreshFind?.();
       }
       catch{if(token===generation)body.textContent=window.I18N.t('Apparat konnte nicht geladen werden.');}
       return;
@@ -278,14 +307,21 @@ function create(host){
     }catch(e){if(token===generation){body.innerHTML='<p class="muted">Apparat konnte nicht geladen werden.</p><button type="button" id="tcRetry">Erneut versuchen</button>';$('#tcRetry').onclick=render;}}
   }
   function toggle(force){host.withAnchor(()=>{
+    const opening=panel.hidden;
     panel.hidden=force==null?!panel.hidden:!force;
+    if(panel.hidden&&search.open)search.toggle(false,true);
+    if(opening&&!panel.hidden){chooseMode('apparatus');focusHit=null;}
     $('#tcBtn').classList.toggle('active',!panel.hidden);$('#tcBtn').setAttribute('aria-expanded',String(!panel.hidden));
     if(!panel.hidden){lastContentKey=null;if(follow)followNow();}render();
   });}
   $('#tcBtn').onclick=()=>toggle();$('#tcClose').onclick=()=>toggle(false);
-  try{const view=localStorage.getItem('tcMishnahView');if(['interlinear','apparatus','tosefta'].includes(view))$('#tcMishnahView').value=view;}catch{}
-  ['#tcMishnahView','#tcMishnahParma','#tcMishnahCambridge','#tcNumbering','#tcSmr','#tcTov','#tcDss','#tcKen','#tcPs','#tcPsTech','#tcTovTech','#tcHex','#tcMa','#tcMaAcc','#tcCompact'].forEach(s=>$(s).onchange=()=>{
-    try{localStorage.setItem('tcMishnahView',$('#tcMishnahView').value);localStorage.setItem('tcMP',$('#tcMishnahParma').checked?'1':'0');localStorage.setItem('tcMC',$('#tcMishnahCambridge').checked?'1':'0');localStorage.setItem('tcKen',$('#tcKen').checked?'1':'0');localStorage.setItem('tcPs',$('#tcPs').checked?'1':'0');localStorage.setItem('tcPsTech',$('#tcPsTech').checked?'1':'0');localStorage.setItem('tcCompact',$('#tcCompact').checked?'1':'0');localStorage.setItem('tcTovTech',$('#tcTovTech').checked?'1':'0');localStorage.setItem('tcHex',$('#tcHex').checked?'1':'0');localStorage.setItem('tcMa',$('#tcMa').checked?'1':'0');localStorage.setItem('tcMaAcc',$('#tcMaAcc').checked?'1':'0');localStorage.setItem('tcDss',$('#tcDss').checked?'1':'0');localStorage.setItem('tcTov',$('#tcTov').checked?'1':'0');localStorage.setItem('tcSmr',$('#tcSmr').checked?'1':'0');}catch{}
+  modeButtons.onclick=e=>{
+    const button=e.target.closest('[data-m-view]');if(!button)return;
+    if(search.open)search.toggle(false,true);
+    chooseMode(button.dataset.mView);focusHit=null;panel.scrollTop=0;render();
+  };
+  ['#tcMishnahParma','#tcMishnahCambridge','#tcNumbering','#tcSmr','#tcTov','#tcDss','#tcKen','#tcPs','#tcPsTech','#tcTovTech','#tcHex','#tcMa','#tcMaAcc','#tcCompact'].forEach(s=>$(s).onchange=()=>{
+    try{localStorage.setItem('tcMP',$('#tcMishnahParma').checked?'1':'0');localStorage.setItem('tcMC',$('#tcMishnahCambridge').checked?'1':'0');localStorage.setItem('tcKen',$('#tcKen').checked?'1':'0');localStorage.setItem('tcPs',$('#tcPs').checked?'1':'0');localStorage.setItem('tcPsTech',$('#tcPsTech').checked?'1':'0');localStorage.setItem('tcCompact',$('#tcCompact').checked?'1':'0');localStorage.setItem('tcTovTech',$('#tcTovTech').checked?'1':'0');localStorage.setItem('tcHex',$('#tcHex').checked?'1':'0');localStorage.setItem('tcMa',$('#tcMa').checked?'1':'0');localStorage.setItem('tcMaAcc',$('#tcMaAcc').checked?'1':'0');localStorage.setItem('tcDss',$('#tcDss').checked?'1':'0');localStorage.setItem('tcTov',$('#tcTov').checked?'1':'0');localStorage.setItem('tcSmr',$('#tcSmr').checked?'1':'0');}catch{}
     render();
   });
   $('#rOut').addEventListener('click',e=>{

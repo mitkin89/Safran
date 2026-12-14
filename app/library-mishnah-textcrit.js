@@ -26,22 +26,24 @@ function create(host){
    const slug=window.MISHNAH_TEXTCRIT_CATALOG?.[title]?.slug||'berakhot';
    await host.load('mishnah-apparatus-notes/'+slug+'.js',()=>window.MISHNAH_APPARATUS_NOTES?.[title]).catch(()=>null);
   }
-  // Mishnah–Tosefta parallels for the other tractates (Berakhot carries its reviewed pilot links).
-  const tf=window.MISHNAH_TOSEFTA_CATALOG?.[title]?.file;
-  if(tf&&!selected.tosefta&&!window.MISHNAH_TOSEFTA_BOOKS?.[title])await host.load(tf,()=>window.MISHNAH_TOSEFTA_BOOKS?.[title]).catch(()=>null);
-  // Lieberman's Tosefta (Sefaria) is shown from the reader's own library where it is there; nothing is bundled.
-  const tb=window.MISHNAH_TOSEFTA_BOOKS?.[title];
-  if(tb&&host.readText)for(const lt of Object.keys(tb.source?.lieberman||{}))if(!(lt in lieberman))lieberman[lt]=await host.readText(lt,v=>/^The Tosefta according to/.test(v||'')).catch(()=>null);
-  // Safran's own codex Vienna version: the words the project linked, so the highlight is exact everywhere.
-  const vv=tb?.source?.vienna?.versionTitle;
-  if(vv&&host.readText)for(const vt of new Set(tb.records.filter(r=>r.vn).map(r=>r.vn.title)))if(!(('vn|'+vt) in lieberman))lieberman['vn|'+vt]=await host.readText(vt,v=>v===vv).catch(()=>null);
+  if(mode==='tosefta'){
+   // Mishnah–Tosefta parallels for the other tractates (Berakhot carries its reviewed pilot links).
+   const tf=window.MISHNAH_TOSEFTA_CATALOG?.[title]?.file;
+   if(tf&&!selected.tosefta&&!window.MISHNAH_TOSEFTA_BOOKS?.[title])await host.load(tf,()=>window.MISHNAH_TOSEFTA_BOOKS?.[title]).catch(()=>null);
+   // Lieberman's Tosefta (Sefaria) is shown from the reader's own library where it is there; nothing is bundled.
+   const tb=window.MISHNAH_TOSEFTA_BOOKS?.[title];
+   if(tb&&host.readText)for(const lt of Object.keys(tb.source?.lieberman||{}))if(!(lt in lieberman))lieberman[lt]=await host.readText(lt,v=>/^The Tosefta according to/.test(v||'')).catch(()=>null);
+   // Safran's own codex Vienna version: the words the project linked, so the highlight is exact everywhere.
+   const vv=tb?.source?.vienna?.versionTitle;
+   if(vv&&host.readText)for(const vt of new Set(tb.records.filter(r=>r.vn).map(r=>r.vn.title)))if(!(('vn|'+vt) in lieberman))lieberman['vn|'+vt]=await host.readText(vt,v=>v===vv).catch(()=>null);
+  }
   if(ticket===request)data=selected;return selected;
  }
  async function loadVocalized(title,versionTitle){
   const work=accordanceItem(title,versionTitle),accordance=workingVersion(versionTitle)&&!!work&&(work.versionTitle||ACCORDANCE_VERSION)===versionTitle,derived=accordance||title==='Mishnah Berakhot'&&versionTitle===DERIVED_VERSION;
   if(workingVersion(versionTitle)&&!accordance||versionTitle===DERIVED_VERSION&&title!=='Mishnah Berakhot')return null;
   const item=window.MISHNAH_VOCALIZED_CATALOG?.[title];if(!derived&&!item)return null;
-  const base=await load(title),key='vocalized/'+title+'/'+(derived?versionTitle:'original');
+  const base=await load(title,'interlinear'),key='vocalized/'+title+'/'+(derived?versionTitle:'original');
   if(!pending.has(key))pending.set(key,host.load(derived?(accordance?work.file:'mishnah-kaufmann-berakhot-data.js'):item.file,()=>derived?(accordance?window[work.global]:window.MISHNAH_KAUFMANN_BERAKHOT_DATA):window.MISHNAH_VOCALIZED?.[title]).catch(err=>{pending.delete(key);throw err;}));
   const v=await pending.get(key);
   // Image-pointing editions share the Digital Mishnah alignment; their own words are identical (row D).
@@ -177,13 +179,11 @@ function create(host){
    '" data-tc-mishnah="'+esc(sig+'|'+sources.join(','))+'"'+span+'>'+sig+'</button>';
  }
  // The Lesarten sheet uses one-based positions and records insertions after a base word.
- function comparisonNote(record,before,after){
-  const notes=window.MISHNAH_APPARATUS_NOTES?.[title()];
-  if(!notes||window.I18N?.lang==='en')return null;
+ function comparisonKey(record,before,after){
   const positions=pairs=>pairs.map(([ref,i])=>ref+' #'+(i+1)).join(', ');
   const anchor=positions(record.base)||(record.after<0?'am Anfang':'nach '+record.ref+' #'+(record.after+1));
   const key=[record.ref,record.witness,anchor,record.sourceRefs.join(', '),positions(record.reading)||'—',before||'—',after||'—'];
-  return notes[key.join('|')];
+  return key.join('|');
  }
  const pluralVerbs={hat:'haben',liest:'lesen',schreibt:'schreiben',ergänzt:'ergänzen',kürzt:'kürzen',
   bejaht:'bejahen',spricht:'sprechen',befreit:'befreien'};
@@ -207,7 +207,7 @@ function create(host){
     '" title="'+host.esc(category)+'">'+host.esc(prefix+text)+'</small>';
   }).join('');
  }
- function apparatusLocus({layer,record,before,readings},base,indices){
+ function apparatusLocus({layer,record,before,readings},base,indices,focusKey){
   const word=before||base.words[record.after]?.text;
   const prefix=before?'':esc(word?'Nach':'Am Anfang')+' ';
   const pairs=before?record.base:word?[[record.ref,record.after]]:[];
@@ -230,17 +230,20 @@ function create(host){
    if(!variants.has(key))variants.set(key,{after,kind,sources:[],annotations:[]});
    const variant=variants.get(key);
    variant.sources.push(siglum(r.witness,r.reading,r.sourceRefs));
-   const note=comparisonNote(r,before,after);
+   const id=comparisonKey(r,before,after);
+   if(id===focusKey)variant.match=true;
+   const note=window.I18N?.lang!=='en'&&window.MISHNAH_APPARATUS_NOTES?.[title()]?.[id];
    if(note){
     hasNotes=true;
     variant.annotations.push({sig:r.witness,note});
    }
   }
-  const entries=[...variants.values()].map(({after,kind,sources,annotations})=>{
+  const entries=[...variants.values()].map(({after,kind,sources,annotations,match})=>{
    const reading='<bdi dir="rtl" lang="he" class="'+(layer==='uncertain'?'muted':'mt-diff')+'">'+esc(after||'—')+'</bdi>';
-   const label=kind==='Form / Wortlaut'?'':' <small class="muted">'+esc(kind)+'</small>';
+   const category=annotations[0]?.note[0]||kind;
+   const label=category==='Form / Wortlaut'?'':' <small class="muted">'+esc(category)+'</small>';
    const explanation=comparisonLines(annotations,variants.size>1||annotations.length<sources.length);
-   return '<span class="tc-mishnah-entry" title="'+esc(kind)+'">'+reading+' '+sources.join(' ')+label+'</span>'+explanation;
+   return '<span class="tc-mishnah-entry" '+(match?'data-tc-match ':'')+'title="'+esc(kind)+'">'+reading+' '+sources.join(' ')+label+'</span>'+explanation;
   }).join(hasNotes?' ':' · ');
   // The repeated responses in Berakhot 7:3 have different witness support.
   const blessing=title()==='Mishnah Berakhot'&&record.ref==='7:3'&&record.base[0]?.[1]===54&&
@@ -267,7 +270,7 @@ function create(host){
   }
   return {corrections,other};
  }
- function apparatus(ch,refs,enabled){
+ function apparatus(ch,refs,enabled,focusKey){
   const head='<p class="tc-credit">'+esc('Bezugstext: Kaufmann A50 · maschineller Vergleich')+' <abbr class="ab" tabindex="0" title="'+esc('Lesestand mit Nachträgen und Ergänzungen; Abkürzungen bleiben erhalten. Referenzzählung der Transkriptionen, noch kein geprüfter Abgleich mit der Lesefassung. Keine vollständig geprüfte kritische Edition.')+'">ⓘ</abbr></p>';
   const {byRef,indices}=apparatusGroups(ch,enabled);
   const section=(label,items,open=false)=>items.length?'<details class="tc-locus-detail"'+(open?' open':'')+'><summary>'+
@@ -282,7 +285,7 @@ function create(host){
    const position=g=>g.record.base.length?g.record.base[0][1]:g.record.after+0.5;
    groups.sort((a,b)=>position(a)-position(b));
    const layers={text:[],spelling:[],uncertain:[]};
-   for(const group of groups)layers[group.layer].push(apparatusLocus(group,base,indices));
+   for(const group of groups)layers[group.layer].push(apparatusLocus(group,base,indices,focusKey));
    const notes=apparatusNotes(ref,enabled);
    return '<section class="tc-reader-verse" data-rows="'+ref.split(':')[1]+'"><div class="tc-verse-summary">'+esc(title()+' '+ref+' · Kaufmann')+
     '</div><div class="tc-mishnah-sources">'+sources+'</div>'+layers.text.join('')+
@@ -382,12 +385,12 @@ function create(host){
  function unbased(ch,ref,enabled){
   return '<section class="tc-reader-verse" '+vocalizedAttributes()+'data-rows="'+ref.split(':')[1]+'"><div class="tc-verse-summary">'+esc(title()+' '+ref)+'</div><p class="muted mci-unbased-notice">'+esc('Kein Kaufmann-Referenztext für dieses Kapitel; die anderen Zeugen werden ohne Wortzuordnung gezeigt.')+'</p>'+enabled.filter(sig=>sig!=='K').map(sig=>Object.entries(data.witnesses[sig].units).filter(([r])=>r.startsWith(ch+':')).map(([r,u])=>'<div class="mci-open">'+contextButton(sig,[r])+' <span dir="rtl">'+u.words.map((_,i)=>token(sig,[r,i])).join(' ')+'</span></div>').join('')).join('')+'</section>';
  }
- function render(ch,refs,enabled,mode='interlinear'){
+ function render(ch,refs,enabled,mode='interlinear',focusKey){
   if(!Object.values(data.witnesses).some(w=>Object.keys(w.units).some(r=>r.startsWith(ch+':'))))return '<p class="muted mci-coverage-notice">'+esc('Für dieses Kapitel ist in keinem der eingebundenen Zeugen Text vorhanden.')+'</p>';
   const missing=enabled.filter(sig=>sig!=='K'&&(data.interlinear.chapters[ch]?.[sig]?.unavailable||!Object.keys(data.witnesses[sig]?.units||{}).some(r=>r.startsWith(ch+':'))));
   enabled=enabled.filter(sig=>!missing.includes(sig));
   const notice=missing.map(sig=>'<p class="muted mci-coverage-notice">'+esc(name(sig))+': '+esc('Für dieses Kapitel ist kein Text im eingebundenen Zeugen vorhanden; keine belegte Auslassung.')+'</p>').join('');
-  return notice+(mode==='apparatus'?apparatus(ch,refs,enabled):mode==='tosefta'?tosefta(ch,refs):interlinear(ch,refs,enabled));
+  return notice+(mode==='apparatus'?apparatus(ch,refs,enabled,focusKey):mode==='tosefta'?tosefta(ch,refs):interlinear(ch,refs,enabled));
  }
  function contextText(u,ref,anchor){
   if(anchor.dataset.tcMishnahSpan){

@@ -2308,7 +2308,14 @@ body.il .cell[data-k="he"] .ilt.il-smr { direction: rtl; font-family: var(--he-f
 .mci-word.mt-diff{color:var(--diff-color,#ff5555)}.mci-word.muted{color:var(--muted,#999)}
 .mci-word:hover,.mci-word:focus-visible{outline:1px solid var(--accent,#78aaff);border-radius:3px}
 .mci-annotation{font-size:.6em;color:var(--muted,#999)}.mci-open{margin:.5em 0;color:var(--muted,#999)}
-#tcMishnahView[hidden]{display:none}.tc-mishnah-context mark{background:#56729566;color:inherit;outline:1px solid #78aaff}
+#tcMishnahView:not([hidden]) { display:inline-flex; }
+#tcMishnahView button { font-size:12px; min-height:28px; padding:3px 8px; }
+#tcMishnahView button:first-child { border-radius:6px 0 0 6px; }
+#tcMishnahView button:last-child { border-radius:0 6px 6px 0; margin-left:-1px; }
+#tcMishnahView button[aria-pressed=true] { background:color-mix(in srgb,var(--accent) 18%,transparent); border-color:var(--accent); color:var(--accent); position:relative; }
+#tcBody .tc-locus:has([data-tc-match]) { background:color-mix(in srgb,var(--accent) 14%,transparent); border-radius:5px; scroll-margin-top:calc(var(--tc-head-h, 160px) + 10px); }
+#tcBody [data-tc-match] { outline:1px solid var(--accent); border-radius:3px; }
+.tc-mishnah-context mark{background:#56729566;color:inherit;outline:1px solid #78aaff}
 
 /* Manuscripts use the shared comparison renderer inside a normal reading cell. */
 #rOut .mishnah-reader-text{direction:ltr;text-align:start}
@@ -2634,10 +2641,10 @@ body.il .cell[data-k="he"] .ilt.il-ma { direction: rtl; font-family: var(--he-fo
 /* Apparatus: Lesarten durchsuchen */
 #tcSearchBtn { margin-inline-start: auto; }
 #tcSearchBtn.on { background: var(--accent-bg, color-mix(in srgb, var(--accent, #5b9bd5) 25%, transparent)); }
-#tcSearch { padding: .4em .6em 1em; font-size: 13px; }
-#tcsOut { font-size: var(--tc-search-fs, 14px); line-height: 1.45; }
+#tcSearch, #tcMishnahSearch { padding: .4em .6em 1em; font-size: 13px; }
+#tcsOut, #tcmsOut { font-size: var(--tc-search-fs, 14px); line-height: 1.45; }
 .tcs-form { position: sticky; top: 0; background: var(--bg); padding-bottom: .4em; z-index: 1; }
-#tcsQ { width: 100%; box-sizing: border-box; font-size: 1em; padding: .35em .5em; }
+#tcsQ, #tcmsQ { width: 100%; box-sizing: border-box; font-size: 1em; padding: .35em .5em; }
 .tcs-filters { display: flex; flex-wrap: wrap; gap: .35em .8em; align-items: center; margin-top: .4em; font-size: .9em; }
 .tcs-count { margin: .3em 0 .5em; }
 .tcs-hit { display: block; width: 100%; text-align: start; background: none; border: 0; border-bottom: 1px solid var(--line, rgba(127,127,127,.25)); padding: .45em .2em; color: inherit; font: inherit; cursor: pointer; }
@@ -2647,6 +2654,13 @@ body.il .cell[data-k="he"] .ilt.il-ma { direction: rtl; font-family: var(--he-fo
 .tcs-note mark { background: color-mix(in srgb, #e5c07b 45%, transparent); color: inherit; }
 .tcs-both { font-size: .8em; border: 1px solid currentColor; border-radius: 3px; padding: 0 .25em; opacity: .8; }
 .tcs-more { margin-top: .6em; }
+#tcMishnahSearch .tcs-form { top:var(--tc-head-h,160px); background:var(--side-bg,var(--bg)); }
+#tcMishnahSearch select { max-width:100%; min-width:0; flex:1 1 11em; }
+#tcMishnahSearch .tcs-hit bdi { font:1.2em var(--he-font); }
+#tcMishnahSearch .tcs-hit mark { background:color-mix(in srgb,var(--accent) 30%,transparent); color:inherit; }
+#tcMishnahSearch .tcs-note { overflow-wrap:anywhere; }
+#tcMishnahSearch .tcs-filters label { white-space:nowrap; }
+#tcMishnahSearch .tcs-count { font-size:.9em; }
 
 /* Concordance: one original-source occurrence with surrounding words. */
 .ccRow .ccContext { font-size:1.15em; line-height:1.85; margin:.35em 0; overflow-wrap:anywhere; }

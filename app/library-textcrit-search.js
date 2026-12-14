@@ -111,14 +111,23 @@ function create(host){
     out.innerHTML='<p class="tcs-count muted">'+raw(window.I18N?.t?window.I18N.t('{} Lesarten in {} Versen',hits.length,verses):hits.length+' Lesarten in '+verses+' Versen')+'</p>'+
       hits.slice(0,shown).map(row).join('')+(hits.length>shown?'<button type="button" class="tcs-more">'+esc('Weitere anzeigen')+'</button>':'');
   }
-  function toggle(on){
-    const box=panel(),open=on??box.hidden;mount();
-    box.hidden=!open;$('#tcBody').hidden=open;$('#tcSearchBtn').classList.toggle('on',open);$('#tcSearchBtn').setAttribute('aria-pressed',String(open));
+  let mishnah,active=null;
+  function toggle(on,silent=false){
+    const open=on??!active;
+    if(active)active.hidden=true;
+    const isMishnah=open&&host.isMishnah?.();
+    active=open?(isMishnah?$('#tcMishnahSearch'):panel()):null;
+    if(active)active.hidden=false;
+    $('#tcBody').hidden=open;$('#tcSearchBtn').classList.toggle('on',open);$('#tcSearchBtn').setAttribute('aria-pressed',String(open));
     host.onToggle?.();
-    if(open){run();setTimeout(()=>$('#tcsQ').focus(),0);}else host.closed?.();
+    if(isMishnah){
+      mishnah??=window.LibraryMishnahSearch.create(host);
+      mishnah.open();
+    }else if(open){mount();run();setTimeout(()=>{if(active===panel())$('#tcsQ').focus();},0);}
+    else if(!silent)host.closed?.();
   }
   $('#tcSearchBtn').addEventListener('click',()=>toggle());
-  return {toggle,load,get open(){return !panel().hidden;}};
+  return {toggle,load,get open(){return !!active;},get inMishnah(){return active?.id==='tcMishnahSearch';}};
 }
 return {create,TYPES};
 })();
