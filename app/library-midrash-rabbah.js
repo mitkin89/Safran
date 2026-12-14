@@ -60,11 +60,14 @@ window.MidrashRabbah = (() => {
     return lemmaIndex ??= lazy('rabbinic-lemmas.js', () => window.RABBINIC_LEMMAS)
       .catch(() => { lemmaIndex = null; });
   }
-  function suggestion(word, corpus, kind) {
+  function pointed(word) {
+    return word.normalize('NFD').replace(/[\u0591-\u05af\u05bd\u05bf\u05c4\u05c5]/gu, '');
+  }
+  function suggestion(word, corpus, kind, allowGrammar = true) {
     const data = window.RABBINIC_LEMMAS;
     if (!data || !corpus || !word) return;
-    const key = word.normalize('NFD').replace(/[\u0591-\u05af\u05bd\u05bf\u05c4\u05c5]/gu, '');
-    const grammar = corpus === 'bavli' && data.grammar[key];
+    const key = pointed(word);
+    const grammar = allowGrammar && corpus === 'bavli' && data.grammar[key];
     const bavli = grammar && (kind === 'language' || (kind === 'open' && !grammar[4])) && data.forms.bavli[key];
     const hit = bavli || data.forms[kind === 'language' ? 'language' : 'general'][key];
     if (!hit) return;
@@ -86,11 +89,27 @@ window.MidrashRabbah = (() => {
     }
     return {lemma, description, dictionaries, method};
   }
-  function withSuggestion(form, word, corpus, kind) {
+  function contextual(book, location, word, kind, fallback) {
+    const data = window.BAVLI_CONTEXT?.[book.title];
+    if (!data || data.title !== book.title || data.textHash !== book.textHash) return fallback;
+    const [address, i] = location;
+    if (data.suppress[address]?.includes(i)) return suggestion(word, 'bavli', kind, false);
+    const entry = data.units[address]?.find(([index]) => index === i);
+    if (!entry) return fallback;
+    const [source, expected, lemma, description, gloss, djba, siegal, why] = data.readings[entry[1]];
+    if (kind !== expected || pointed(word) !== source) return fallback;
+    const note = [why, djba && 'Sokoloff (2002), S. ' + djba,
+      siegal && 'Bar-Asher Siegal (2013), S. ' + siegal].filter(Boolean).join(' · ');
+    const dictionaries = fallback?.lemma === lemma ? fallback.dictionaries : [];
+    return {lemma, description, gloss, note, dictionaries, method:'grammar', contextual:true};
+  }
+  function withSuggestion(form, word, corpus, kind, book, location) {
     if (form.analyses.length) return form;
-    const candidate = suggestion(word, corpus, kind);
+    const fallback = suggestion(word, corpus, kind);
+    const candidate = corpus === 'bavli' && location && word && kind !== 'quote'
+      ? contextual(book, location, word, kind, fallback) : fallback;
     if (!candidate) return form;
-    return {...form, status:'candidate', badge:candidate.method === 'grammar'
+    return {...form, status:'candidate', badge:candidate.contextual ? 'Bavli · Kontextvorschlag' : candidate.method === 'grammar'
       ? 'Babylonisches Aramäisch · Formvorschlag' : 'Mögliche Grundform · Lexikon',
       analyses:[candidate], hints:[...(form.hints || []), form.unknown].filter(Boolean)};
   }
@@ -109,8 +128,8 @@ window.MidrashRabbah = (() => {
     if (doc.entry?.kind !== 'he' || !doc.textHash || editions.has(doc)) return;
     const [corpus, name] = collection(title);
     if (!corpus) return;
+    const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     if (!pending.has(title)) {
-      const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
       const folder = corpus + '-maagarim';
       const registry = corpus.toUpperCase().replaceAll('-', '_') + '_BOOKS';
       const lookup = () => window[registry]?.[title];
@@ -126,7 +145,10 @@ window.MidrashRabbah = (() => {
       lazy('word-card-categories.js', () => window.WORD_CARD_CATEGORIES).catch(() => null),
       lazy('mishnah-dictionary-data.js', () => window.MISHNAH_DICTIONARY_DATA).catch(() => null)
     ]).catch(() => { resources = null; });
-    await resources;
+    const context = corpus === 'bavli'
+      ? lazy('bavli-context/' + slug + '.js', () => window.BAVLI_CONTEXT?.[title]).catch(() => null)
+      : null;
+    await Promise.all([resources, context]);
     if (window.MishnahMorph) editions.set(doc, book);
   }
   function el(tag, text) {
@@ -158,9 +180,9 @@ window.MidrashRabbah = (() => {
       morph:stem ? 'HV' + stem[1] : '', description:[category || stem?.[0], tense || tenseKey].filter(Boolean).join(' · ')};
   }
 
-  function card(book, record, example, rel, word) {
+  function card(book, record, example, rel, word, location) {
     const [corpus] = collection(book.title);
-    if (!record && !example) return withSuggestion({status:'unresolved', analyses:[]}, word, corpus, 'open');
+    if (!record && !example) return withSuggestion({status:'unresolved', analyses:[]}, word, corpus, 'open', book, location);
     const [reading, passage, position, id] = record ? record.slice(1) : example;
     const [work, mm, witness] = book.passages[passage];
     const [target, items, source, rule] = book.readings[reading];
@@ -180,7 +202,7 @@ window.MidrashRabbah = (() => {
     const form = {analyses, maagarim, hints, unknown:notes[rule], status:analyses.length ? 'candidate' : 'unresolved',
       badge:example ? 'Mögliche Grundform · Vergleichsbeleg' : notes[rule] ? 'Ma’agarim · ohne Lemmabestimmung'
         : rule === 'pronoun' ? 'Abweichende Lesart' : source ? 'Maschineller Vorschlag · abweichende Wortform' : 'Maschineller Vorschlag'};
-    return notes[rule] ? withSuggestion(form, word, corpus, rule) : form;
+    return notes[rule] ? withSuggestion(form, word, corpus, rule, book, location) : form;
   }
 
   // Reader and concordance share word boundaries, exclusions and the passage fingerprint.
@@ -288,7 +310,8 @@ window.MidrashRabbah = (() => {
       const label = cell.closest('.row')?.dataset.l;
       const parts = label ? label.split(':') : [];
       if (parts.some(p => !/^[1-9]\d*$/.test(p))) continue;
-      const unit = book.units[JSON.stringify(path.concat(parts.map(p => Number(p) - 1)))];
+      const address = JSON.stringify(path.concat(parts.map(p => Number(p) - 1)));
+      const unit = book.units[address];
       if (!unit) continue;
       const tokens = checkedTokens(txt, unit, book.scroll);
       if (!tokens || unit[2].some(([i, r]) => tokens[i]?.key !== book.readings[r][0])) continue;
@@ -342,7 +365,7 @@ window.MidrashRabbah = (() => {
           const source = sourceWord(i, word);
           const key = source?.normalize('NFD');
           const other = !record && (book.formExamples?.[key] || book.crossWorkExamples?.[key]);
-          return card(book, record, other, cell.dataset.rel, source);
+          return card(book, record, other, cell.dataset.rel, source, [address, i]);
         });
         fragment.append(node.data.slice(cursor, offset), button);
         cursor = offset + word.length;

@@ -252,7 +252,7 @@ window.LibraryMishnahMorph=(()=>{
    popup.onclick=e=>{if(e.target.closest('.mhm-close')){closePopup();return;}const mg=e.target.closest('a.mhm-maagarim-link');if(mg){e.preventDefault();if(/^https:\/\/maagarim\.hebrew-academy\.org\.il\//.test(mg.href))openExternal?.(mg.href);return;}const image=e.target.closest('[data-mhm-image]');if(image){const link=imageLinks(record)[Number(image.dataset.mhmImage)];if(link&&imageURL(link.url))openExternal?.(link.url);return;}const evidence=e.target.closest('[data-mhm-evidence]');if(evidence){const h=dictionaryHits(record)[Number(evidence.dataset.mhmEvidence)];if(h){close();openRabbinicDictionary(h.head.normalize('NFD').replace(/[^א-ת]/g,''),{id:h.dictId,name:h.dict});}return;}const card=e.target.closest('[data-mhm-card]');if(card){
     const action=actions[Number(card.dataset.mhmCard)],head=headLemma(action);
     if(action.dictionaries){
-     const gloss=action.method==='grammar' ? [t('Formvorschlag'),action.description,action.gloss,action.note].filter(Boolean).join(' · ')
+     const gloss=action.method==='grammar' ? [t(action.contextual?'Bavli · Kontextvorschlag':'Formvorschlag'),action.description,action.gloss,action.note].filter(Boolean).join(' · ')
       : t('Mögliche Grundform')+' · '+action.dictionaries.map(d=>d.label).join(' / ');
      close();openWordCard(head,{lexical:true,gloss,dictionaries:rabbinicScope()});return;
     }
