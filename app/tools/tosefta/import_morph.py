@@ -1,4 +1,4 @@
-"""Pack the reviewed Seraim workbook. Each analysis belongs to one source position."""
+"""Pack the Vienna Tosefta workbook for one order. Each analysis belongs to one source position."""
 from collections import defaultdict
 from hashlib import sha256
 from pathlib import Path
@@ -9,8 +9,10 @@ import re
 from openpyxl import load_workbook
 
 APP = Path(__file__).resolve().parents[2]
-TRACTATES = ('Berakhot', 'Peah', 'Demai', 'Kilayim', 'Sheviit', 'Terumot',
-             'Maasrot', 'Maaser Sheni', 'Challah', 'Orlah', 'Bikkurim')
+SERAIM = ('Berakhot', 'Peah', 'Demai', 'Kilayim', 'Sheviit', 'Terumot',
+          'Maasrot', 'Maaser Sheni', 'Challah', 'Orlah', 'Bikkurim')
+MOED = ('Shabbat', 'Eruvin', 'Pesachim', 'Shekalim', 'Yoma', 'Sukkah',
+        'Beitzah', 'Rosh Hashanah', 'Taanit', 'Megillah', 'Moed Katan', 'Chagigah')
 FIELDS = ('Grundform', 'Code', 'Glossenvorschlag', 'Satzfunktion / Gebrauch', 'Prüfstand',
           'Analysegrundlage', 'Anmerkung', 'Segal', 'Pérez Fernández · S.', 'Textzeichen')
 
@@ -66,7 +68,13 @@ def main():
     parser.add_argument('--out', type=Path, default=APP / 'tosefta-morph')
     args = parser.parse_args()
     book = load_workbook(args.workbook, read_only=True)
-    files = [pack(book[t]) for t in TRACTATES]
+    try:
+        orders = [order for order in (SERAIM, MOED) if set(order) <= set(book.sheetnames)]
+        if len(orders) != 1:
+            raise ValueError('Expected exactly one complete order (Seraim or Moed)')
+        files = [pack(book[t]) for t in orders[0]]
+    finally:
+        book.close()
     args.out.mkdir(exist_ok=True, parents=True)
     for slug, script in files:
         (args.out / (slug + '.js')).write_text(script, encoding='utf8', newline='\n')

@@ -35,23 +35,33 @@ Dieselbe Datei nennt unter `elsewhere` die Maʾagarim-Bestimmungen der gleich ge
 node app/tools/tosefta/dictionary_lookup.cjs
 ```
 
-## Grammatische Vorschläge zur Wiener Tosefta in Seraʿim
+## Grammatische Vorschläge zur Wiener Tosefta in Seraʿim und Moʿed
 
-Die elf Traktate umfassen 43.109 Wortpositionen in der Abschrift von Digital Mishnah. Davon stammen 3.334 aus den mit P120724 ergänzten Lücken. Die Wortkarte nennt den Textzeugen und zeigt Maʾagarim-Belege getrennt von den Grammatikvorschlägen. Die Vorschläge ändern weder den Text noch die Konkordanz der Akademie.
+Safran zeigt die grammatischen Vorschläge und ihren Prüfstand in der Wortkarte an. Der diplomatische Text, die Zuordnung zu Maʾagarim und die Konkordanz bleiben unverändert. „Wiener Text und Quellen“ öffnet den ursprünglichen Beleg. Die Einträge unterscheiden zwischen dem Wiener Zeugen und den Ergänzungen aus P120724.
 
-Die Gegenprüfung verglich Formen und Kontexte gruppenweise. Auffällige Stellen wurden einzeln gelesen. Es gab keinen vollständigen Abgleich mit Handschriftenbildern. Die Prüfliste der Arbeitsmappe enthält 2.122 Stellen, darunter zehn Teilbestimmungen und neun gestrichene Fragmente ohne eigenen Code. Auch ein vollständiger Code bleibt ein Vorschlag. Für Lesarten wurde stellenweise die Ausgabe Lieberman über Sefaria verglichen. Quellen und Grammatikverweise stehen in `app/SOURCES.de.md`.
+| Seder | Traktate | Positionen | Davon P120724 | Mit Code | Ohne Code |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Seraʿim | 11 | 43.109 | 3.334 | 43.100 | 9 |
+| Moʿed | 12 | 52.303 | 0 | 52.273 | 30 |
+
+In Seraʿim haben KI-Agenten alle 2.122 Stellen der ersten Prüfliste einzeln im Kontext beurteilt. Die neue Prüfliste enthält 465 Positionen, einschließlich der zweiten Teile zweier möglicher Wortverbindungen in Terumot 9,10. Die neun gestrichenen Fragmente bleiben offen.
+
+Für Moʿed wurden die Formen mit den Einträgen aus Maʾagarim, ihren Parallelen, den Grammatikmustern und bei markierten Zitaten mit der Open Scriptures Hebrew Bible verglichen. Die Einzelprüfung umfasst 2.774 Positionen mit zunächst fehlendem Code oder fehlender Glosse sowie 1.296 weitere Zweifelsfälle. Hinzu kommen gruppenweise Prüfungen. Die Prüfliste enthält 4.976 Positionen. Davon betreffen 4.521 den Textbefund und 425 unsichere Analysen. Bei 29 gestrichenen Positionen und der abweichenden Lesung צום im Zitat von Sprüche 28,17 in Joma 4,11 bleibt der Code offen.
+
+Die Arbeitsmappen trennen die sprachliche Beurteilung vom Textbefund. Auch grammatisch plausible Deutungen können eine Textprüfung erfordern. Es gab keinen vollständigen Abgleich mit Handschriftenbildern. Ein Code kann einzelne Merkmale offenlassen. Bei geteilter Schreibung kann derselbe gemeinsame Vorschlag an beiden Positionen erscheinen. Quellen und Grammatikverweise stehen in `app/SOURCES.de.md`.
 
 ### Import
 
-Vom Projektstamm aus mit Python ab 3.10 und der separat bereitgestellten Arbeitsmappe ausführen.
+Vom Projektstamm aus mit Python ab 3.10 und der jeweiligen separat bereitgestellten Arbeitsmappe ausführen.
 
 ```bash
 python -m pip install openpyxl
-python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Seraim-Gegenpruefung.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Seraim-Einzelpruefung.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Moed-Grammatik.xlsx
 cd app
 node --test tests/tosefta-morph.test.js tests/tosefta-maagarim.test.js
 ```
 
-Der Import liest die elf Traktatblätter. Er vergleicht Text-Hash, Stellen, Wortnummern, Wortlaut und Textzeugen mit den ausgelieferten Daten und prüft die Segmentzahl von Grundform und Code. Mit `--out` lässt sich ein anderes Zielverzeichnis angeben. Die Tabellen zur Prüfung und zum Änderungsvergleich werden nicht in die App übernommen.
+Der Import liest die Traktatblätter genau eines vollständigen Seder. Die Dateien des anderen Seder bleiben erhalten. Er vergleicht Text-Hash, Stellen, Wortnummern, Wortlaut und Textzeugen mit den ausgelieferten Daten und prüft die Segmentzahl von Grundform und Code. Mit `--out` lässt sich ein anderes Zielverzeichnis angeben. Die Tabellen zur Prüfung und zum Änderungsvergleich werden nicht in die App übernommen.
 
 In `app/tosefta-morph/` verweist jeder Eintrag in `units[Kapitel:Halacha]` über einen nullbasierten Index auf `forms`. Die Feldreihenfolge steht in `FIELDS` im Importskript. Jede Analyse enthält Grundform, Morphologiecode, Glosse, Satzfunktion, Prüfstand, Analysegrundlage, Anmerkung, zwei Grammatikverweise und Textzeichen. Schrägstriche trennen Segmente. Pronominalsuffixe mit S-Code erhalten keine eigene Grundform.

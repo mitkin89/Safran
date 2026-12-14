@@ -378,6 +378,16 @@ async function getLengths(title) {
   const t = await request('GET', `/api/v3/texts/${S.encRef(title)}`);
   const v = t.ok && t.data && t.data.versions && t.data.versions[0];
   if (v && Array.isArray(v.text)) return { lengths: S.chapterLengths(v.text) };
+  // Ohne API: zusammengeführte Fassung aus dem Sefaria-Export (bzw. dessen Kopie, siehe fetchBuffer) laden und Kapitel zählen
+  try {
+    const cat = await loadCatalog();
+    const books = (cat && cat.catalog.books || []).filter(b => b.title === title && /\/merged\.json$/.test(b.json_url || ''));
+    const pick = books.find(b => b.language === 'Hebrew') || books[0];
+    if (pick) {
+      const d = JSON.parse((await fetchBuffer(pick.json_url)).toString('utf8'));
+      if (Array.isArray(d.text)) return { lengths: S.chapterLengths(d.text) };
+    }
+  } catch { /* weiter zur Fehlermeldung */ }
   return { error: shape.error || t.error || 'Struktur nicht gefunden' };
 }
 
