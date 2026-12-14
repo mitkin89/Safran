@@ -148,7 +148,10 @@ window.MidrashRabbah = (() => {
     const context = corpus === 'bavli'
       ? lazy('bavli-context/' + slug + '.js', () => window.BAVLI_CONTEXT?.[title]).catch(() => null)
       : null;
-    await Promise.all([resources, context]);
+    const gemara = corpus === 'bavli'
+      ? lazy('gemara/' + slug + '.js', () => window.GEMARA_CARDS?.[title]).catch(() => null)
+      : null;
+    await Promise.all([resources, context, gemara]);
     if (window.MishnahMorph) editions.set(doc, book);
   }
   function el(tag, text) {
@@ -180,7 +183,43 @@ window.MidrashRabbah = (() => {
       morph:stem ? 'HV' + stem[1] : '', description:[category || stem?.[0], tense || tenseKey].filter(Boolean).join(' · ')};
   }
 
+  function gemaraEntry(book, address, index, word) {
+    if (!bavli.has(book.title)) return;
+    const data = window.GEMARA_CARDS?.[book.title];
+    if (!data || data.title !== book.title || data.textHash !== book.textHash) return;
+    const hit = data.readings[data.units[address]?.[index]];
+    if (hit && hit[0] === pointed(word).replace(/[״"]+$/u, '')) return hit;
+  }
+
+  // The reader has already fingerprinted the segment. Never transfer evidence
+  // on the basis of an unpointed word or a parallel edition.
   function card(book, record, example, rel, word, location) {
+    const form = baseCard(book, record, example, rel, word, location);
+    if (!location || !word || !bavli.has(book.title)) return form;
+    const hit = gemaraEntry(book,location[0],location[1],word);
+    if (!hit) return form;
+    const [, status, options, pages] = hit;
+    const badge = window.GEMARA_CARDS[book.title].labels[status];
+    const existing = form.analyses.filter(a => a.academy);
+    const proposals = options.map(([lemma,morph,source,gloss,role,note,subject]) => {
+      const language = {H:'Hebräisch',A:'Babylonisches Aramäisch'}[morph[0]];
+      const decoded = morph && window.BavliMorph && window.Morph
+        ? window.BavliMorph.describe({lemma,morph}, window.Morph).map(s => s.label).join(' + ') : '';
+      const person = subject && window.Morph?.segment('Sp' + subject,'A').info;
+      const details = [language, decoded || morph, subject && 'Subjektklitikon · ' + (person || subject), role].filter(Boolean);
+      const extra = [note, source, pages && 'Formvergleich · Siegal S. ' + pages].filter(Boolean);
+      const head = window.BavliMorph?.headLemma({lemma,morph}) || lemma.split('/').at(-1);
+      const dictionaries = form.analyses.find(a => a.lemma === head)?.dictionaries || [];
+      return {lemma, morph, gloss, description:details.join(' · ') || 'Mögliche Grundform',
+        note:extra.join(' · '), dictionaries, method:'grammar', gemara:badge};
+    });
+    const hints = new Set([...(form.hints || []),form.unknown].filter(Boolean));
+    if (existing.length && !example) hints.add('Der Stellenbeleg bei Maʾagarim bleibt separat erhalten.');
+    return {...form, badge, status:options.length > 1 ? 'ambiguous' : 'candidate',
+      hints:[...hints], analyses:[...proposals,...existing]};
+  }
+
+  function baseCard(book, record, example, rel, word, location) {
     const [corpus] = collection(book.title);
     if (!record && !example) return withSuggestion({status:'unresolved', analyses:[]}, word, corpus, 'open', book, location);
     const [reading, passage, position, id] = record ? record.slice(1) : example;
@@ -360,8 +399,15 @@ window.MidrashRabbah = (() => {
         if (record && book.readings[record[1]][2]) {
           button.title = book.readings[record[1]][3] === 'pronoun' ? 'Ma’agarim-Lesart' : 'Ma’agarim-Zuordnungsvorschlag';
         }
+        const supplement = window.GEMARA_CARDS?.[book.title]?.units[address]?.[i];
+        if (supplement) {
+          const hit = gemaraEntry(book,address,i,sourceWord(i,word) || '');
+          if (hit) button.title = window.GEMARA_CARDS[book.title].labels[hit[1]];
+        }
         cards.bindAcademy(button, () => {
-          if (example || record && !notes[book.readings[record[1]][3]]) return card(book, record, example, cell.dataset.rel);
+          if (!supplement && (example || record && !notes[book.readings[record[1]][3]])) {
+            return card(book, record, example, cell.dataset.rel);
+          }
           const source = sourceWord(i, word);
           const key = source?.normalize('NFD');
           const other = !record && (book.formExamples?.[key] || book.crossWorkExamples?.[key]);

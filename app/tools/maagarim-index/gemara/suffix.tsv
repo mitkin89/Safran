@@ -1,0 +1,315 @@
+page	class	stem	form	subject	object	root	pattern	note
+78	personal	-	pronoun	1cs	-	-	אנא	Selbständiges Personalpronomen · auch ältere Form
+78	personal	-	pronoun	2cs	-	-	את	Selbständiges Personalpronomen
+78	personal	-	pronoun	2cs	-	-	אנת	Ältere Nebenform des Personalpronomens
+78	personal	-	pronoun	3ms	-	-	הו	Selbständiges Personalpronomen
+78	personal	-	pronoun	3ms	-	-	הוא	Selbständiges Personalpronomen · auch ältere Form
+78	personal	-	pronoun	3ms	-	-	איהו	Selbständiges Personalpronomen
+78	personal	-	pronoun	3fs	-	-	הי	Selbständiges Personalpronomen
+78	personal	-	pronoun	3fs	-	-	היא	Selbständiges Personalpronomen · auch ältere Form
+78	personal	-	pronoun	3fs	-	-	איהי	Selbständiges Personalpronomen
+78	personal	-	pronoun	1cp	-	-	אנן	Selbständiges Personalpronomen
+78	personal	-	pronoun	1cp	-	-	אנחנא	Ältere Nebenform des Personalpronomens
+78	personal	-	pronoun	2mp	-	-	אתו	Selbständiges Personalpronomen
+78	personal	-	pronoun	2mp	-	-	אתון	Selbständiges Personalpronomen
+78	personal	-	pronoun	2mp	-	-	אנתו	Ältere Nebenform des Personalpronomens
+78	personal	-	pronoun	2mp	-	-	אנתון	Ältere Nebenform des Personalpronomens
+78	personal	-	pronoun	3mp	-	-	אינהו	Selbständiges Personalpronomen
+78	personal	-	pronoun	3mp	-	-	אינו	Ältere Nebenform des Personalpronomens
+78	personal	-	pronoun	3mp	-	-	אינון	Ältere Nebenform des Personalpronomens
+78	personal	-	pronoun	3fp	-	-	אינהי	Selbständiges Personalpronomen
+78	personal	-	pronoun	3fp	-	-	אינין	Ältere Nebenform des Personalpronomens
+80	demonstrative	-	pronoun	ms	-	-	האי	Demonstrativum · Nahbereich
+80	demonstrative	-	pronoun	ms	-	-	האיי	Demonstrativum · Nahbereich
+80	demonstrative	-	pronoun	ms	-	-	עדי	Demonstrativum · Nahbereich
+80	demonstrative	-	pronoun	ms	-	-	אידי	Demonstrativum · Nahbereich
+80	demonstrative	-	pronoun	fs	-	-	הא	Demonstrativum · Nahbereich
+80	demonstrative	-	pronoun	fs	-	-	עדא	Demonstrativum · Nahbereich
+80	demonstrative	-	pronoun	mp	-	-	הני	Demonstrativum · Nahbereich
+80	demonstrative	-	pronoun	mp	-	-	האני	Demonstrativum · Nahbereich
+80	demonstrative	-	pronoun	mp	-	-	עדי	Demonstrativum · Nahbereich
+80	demonstrative	-	pronoun	fp	-	-	הני	Demonstrativum · Nahbereich
+80	demonstrative	-	pronoun	ms	-	-	דין	Demonstrativum · Nahbereich · älter oder gaonäisch
+80	demonstrative	-	pronoun	ms	-	-	הדין	Demonstrativum · Nahbereich · älter oder gaonäisch
+80	demonstrative	-	pronoun	ms	-	-	דנא	Demonstrativum · Nahbereich · älter oder gaonäisch
+80	demonstrative	-	pronoun	ms	-	-	דנן	Demonstrativum · Nahbereich · älter oder gaonäisch
+80	demonstrative	-	pronoun	fs	-	-	דא	Demonstrativum · Nahbereich · älter oder gaonäisch
+80	demonstrative	-	pronoun	fs	-	-	הדא	Demonstrativum · Nahbereich · älter oder gaonäisch
+80	demonstrative	-	pronoun	fs	-	-	האדי	Demonstrativum · Nahbereich · älter oder gaonäisch
+80	demonstrative	-	pronoun	mp	-	-	אילן	Demonstrativum · Nahbereich · älter oder gaonäisch
+80	demonstrative	-	pronoun	mp	-	-	אילין	Demonstrativum · Nahbereich · älter oder gaonäisch
+80	demonstrative	-	pronoun	mp	-	-	הלין	Demonstrativum · Nahbereich · älter oder gaonäisch
+80	demonstrative	-	pronoun	fp	-	-	אילן	Demonstrativum · Nahbereich · älter oder gaonäisch · gleiche Formen wie im Maskulinum
+80	demonstrative	-	pronoun	fp	-	-	אילין	Demonstrativum · Nahbereich · älter oder gaonäisch · gleiche Formen wie im Maskulinum
+80	demonstrative	-	pronoun	fp	-	-	הלין	Demonstrativum · Nahbereich · älter oder gaonäisch · gleiche Formen wie im Maskulinum
+80	demonstrative	-	pronoun	ms	-	-	האיך	Demonstrativum · Mittlere Reihe
+80	demonstrative	-	pronoun	ms	-	-	האייך	Demonstrativum · Mittlere Reihe
+80	demonstrative	-	pronoun	ms	-	-	אידך	Demonstrativum · Mittlere Reihe
+80	demonstrative	-	pronoun	fs	-	-	הך	Demonstrativum · Mittlere Reihe
+80	demonstrative	-	pronoun	mp	-	-	הנך	Demonstrativum · Mittlere Reihe
+80	demonstrative	-	pronoun	mp	-	-	הלך	Demonstrativum · Mittlere Reihe
+80	demonstrative	-	pronoun	mp	-	-	אנך	Demonstrativum · Mittlere Reihe
+80	demonstrative	-	pronoun	mp	-	-	אינך	Demonstrativum · Mittlere Reihe
+80	demonstrative	-	pronoun	fp	-	-	הנך	Demonstrativum · Mittlere Reihe · gleiche Formen wie im Maskulinum
+80	demonstrative	-	pronoun	fp	-	-	הלך	Demonstrativum · Mittlere Reihe · gleiche Formen wie im Maskulinum
+80	demonstrative	-	pronoun	fp	-	-	אנך	Demonstrativum · Mittlere Reihe · gleiche Formen wie im Maskulinum
+80	demonstrative	-	pronoun	fp	-	-	אינך	Demonstrativum · Mittlere Reihe · gleiche Formen wie im Maskulinum
+80	demonstrative	-	pronoun	ms	-	-	ההו	Demonstrativum · Fernbereich
+80	demonstrative	-	pronoun	ms	-	-	ההוא	Demonstrativum · Fernbereich
+80	demonstrative	-	pronoun	fs	-	-	ההי	Demonstrativum · Fernbereich
+80	demonstrative	-	pronoun	fs	-	-	ההיא	Demonstrativum · Fernbereich
+80	demonstrative	-	pronoun	mp	-	-	הנהו	Demonstrativum · Fernbereich
+80	demonstrative	-	pronoun	mp	-	-	הנון	Demonstrativum · Fernbereich
+80	demonstrative	-	pronoun	fp	-	-	הנהי	Demonstrativum · Fernbereich
+80	demonstrative	-	pronoun	fs	-	-	האי	Nahbereich · maskuline Form vor femininem Bezugswort möglich (Anm. 93)
+90	genitive	-	suffix	-	1cs	-	Ø	Genitivsuffix · Reihe 1 · Nullendung, kein selbständiger Worttreffer
+90	genitive	-	suffix	-	1cs	-	אי	Genitivsuffix · Reihe 2 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	2ms	-	ך	Genitivsuffix · Reihe 1 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	2ms	-	יך	Genitivsuffix · Reihe 2 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	2fs	-	יך	Genitivsuffix · Reihe 1 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	2fs	-	יך	Genitivsuffix · Reihe 2 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	3ms	-	ה	Genitivsuffix · Reihe 1 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	3ms	-	י	Genitivsuffix · Reihe 1 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	3ms	-	יה	Genitivsuffix · Reihe 1 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	3ms	-	יה	Genitivsuffix · Reihe 2 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	3fs	-	יה	Genitivsuffix · Reihe 1 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	3fs	-	א	Genitivsuffix · Reihe 1 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	3fs	-	ה	Genitivsuffix · Reihe 1 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	3fs	-	ה	Genitivsuffix · Reihe 2 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	1cp	-	ן	Genitivsuffix · Reihe 1 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	1cp	-	ין	Genitivsuffix · Reihe 2 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	2mp	-	כו	Genitivsuffix · Reihe 1 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	2mp	-	יכו	Genitivsuffix · Reihe 2 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	2fp	-	יכי	Genitivsuffix · Reihe 2 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	2fp	-	יכו	Genitivsuffix · Reihe 2 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	3mp	-	הו	Genitivsuffix · Reihe 1 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	3mp	-	יהו	Genitivsuffix · Reihe 2 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	3fp	-	הי	Genitivsuffix · Reihe 1 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	3fp	-	הו	Genitivsuffix · Reihe 1 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	3fp	-	יהי	Genitivsuffix · Reihe 2 · Numerus des Nomens aus dem Kontext
+90	genitive	-	suffix	-	3fp	-	יהו	Genitivsuffix · Reihe 2 · Numerus des Nomens aus dem Kontext
+92	nominal	-	noun	-	1cs	בר	בר	Beispiel mit Genitivsuffix · mein Sohn
+92	nominal	-	noun	-	1cs	בר	ברי	Beispiel mit Genitivsuffix · mein Sohn
+92	nominal	-	noun	-	1cs	בר	בראי	Beispiel mit Genitivsuffix · mein Sohn
+92	nominal	-	noun	-	1cs	מר	מר	Beispiel mit Genitivsuffix · mein Herr
+92	nominal	-	noun	-	1cs	מר	מרי	Beispiel mit Genitivsuffix · mein Herr
+92	nominal	-	noun	-	2ms	מר	מרך	Beispiel mit Genitivsuffix · dein Herr
+92	nominal	-	noun	-	2ms	מר	מריך	Beispiel mit Genitivsuffix · dein Herr
+92	nominal	-	noun	-	2ms	מר	מריך	Beispiel mit Genitivsuffix · deine Herren
+92	nominal	-	noun	-	3fs	שיבב	שיבבאתהא	Beispiel mit Genitivsuffix · ihre Nachbarn
+92	nominal	-	noun	-	3fs	שיבב	שיבבתה	Beispiel mit Genitivsuffix · ihre Nachbarn
+92	nominal	-	noun	-	3fs	שיבב	שיבבתא	Beispiel mit Genitivsuffix · ihre Nachbarn
+92	nominal	-	noun	-	1cp	נפש	נפשין	Beispiel mit Genitivsuffix · unsere Seele oder unsere Seelen
+92	prepositional	-	preposition	-	1cs	ב	בי	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	1cs	מן	מינאי	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	1cs	מן	מיני	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	1cs	על	עלאי	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	1cs	על	עליי	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	1cs	עילאוי	עילאוי	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	1cs	קמי	קמאי	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	1cs	בתר	בתראי	Präposition mit Pronominalsuffix
+93	prepositional	-	preposition	-	1cs	ל	לי	Analog zu ב nach S. 93 · Modellform, Beleg im Kontext prüfen
+92	prepositional	-	preposition	-	2ms	ב	בך	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	2ms	מן	מינך	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	2ms	על	עליך	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	2ms	עילאוי	עילוך	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	2ms	קמי	קמך	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	2ms	קמי	קמיך	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	2ms	בתר	בתרך	Präposition mit Pronominalsuffix
+93	prepositional	-	preposition	-	2ms	ל	לך	Analog zu ב nach S. 93 · Modellform, Beleg im Kontext prüfen
+92	prepositional	-	preposition	-	2fs	ב	ביך	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	2fs	מן	מיניך	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	2fs	על	עליכי	Präposition mit Pronominalsuffix
+93	prepositional	-	preposition	-	2fs	ל	ליך	Analog zu ב nach S. 93 · Modellform, Beleg im Kontext prüfen
+92	prepositional	-	preposition	-	3ms	ב	ביה	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3ms	מן	מיניה	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3ms	על	עליה	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3ms	עילאוי	עילויה	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3ms	קמי	קמי	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3ms	קמי	קמיה	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3ms	בתר	בתריה	Präposition mit Pronominalsuffix
+93	prepositional	-	preposition	-	3ms	ל	ליה	Analog zu ב nach S. 93 · Modellform, Beleg im Kontext prüfen
+92	prepositional	-	preposition	-	3fs	ב	בה	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3fs	מן	מינה	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3fs	על	עלה	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3fs	עילאוי	עילוה	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3fs	קמי	קמה	Präposition mit Pronominalsuffix
+93	prepositional	-	preposition	-	3fs	ל	לה	Analog zu ב nach S. 93 · Modellform, Beleg im Kontext prüfen
+92	prepositional	-	preposition	-	1cp	ב	בן	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	1cp	מן	מינן	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	1cp	על	עלן	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	1cp	עילאוי	עילוון	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	1cp	קמי	קמן	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	1cp	בתר	בתרנא	Präposition mit Pronominalsuffix
+93	prepositional	-	preposition	-	1cp	ל	לן	Analog zu ב nach S. 93 · Modellform, Beleg im Kontext prüfen
+92	prepositional	-	preposition	-	2mp	ב	בכו	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	2mp	ב	בכון	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	2mp	מן	מינכו	Präposition mit Pronominalsuffix · kombinierte Schreibvarianten aus den Klammern
+92	prepositional	-	preposition	-	2mp	מן	מינכון	Präposition mit Pronominalsuffix · kombinierte Schreibvarianten aus den Klammern
+92	prepositional	-	preposition	-	2mp	מן	מינייכו	Präposition mit Pronominalsuffix · kombinierte Schreibvarianten aus den Klammern
+92	prepositional	-	preposition	-	2mp	מן	מינייכון	Präposition mit Pronominalsuffix · kombinierte Schreibvarianten aus den Klammern
+92	prepositional	-	preposition	-	2mp	על	עלייכו	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	2mp	קמי	קמיכו	Präposition mit Pronominalsuffix
+93	prepositional	-	preposition	-	2mp	ל	לכו	Analog zu ב nach S. 93 · Modellform, Beleg im Kontext prüfen
+93	prepositional	-	preposition	-	2mp	ל	לכון	Analog zu ב nach S. 93 · Modellform, Beleg im Kontext prüfen
+92	prepositional	-	preposition	-	2fp	על	עליכין	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3mp	ב	בהו	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3mp	ב	בהון	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3mp	מן	מינהו	Präposition mit Pronominalsuffix · kombinierte Schreibvarianten aus den Klammern
+92	prepositional	-	preposition	-	3mp	מן	מינהון	Präposition mit Pronominalsuffix · kombinierte Schreibvarianten aus den Klammern
+92	prepositional	-	preposition	-	3mp	מן	מינייהו	Präposition mit Pronominalsuffix · kombinierte Schreibvarianten aus den Klammern
+92	prepositional	-	preposition	-	3mp	מן	מינייהון	Präposition mit Pronominalsuffix · kombinierte Schreibvarianten aus den Klammern
+92	prepositional	-	preposition	-	3mp	על	עלייהו	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3mp	עילאוי	עילוייהו	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3mp	קמי	קמיהו	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3mp	בתר	בתריהו	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3mp	בתר	בתריהון	Präposition mit Pronominalsuffix
+93	prepositional	-	preposition	-	3mp	ל	להו	Analog zu ב nach S. 93 · Modellform, Beleg im Kontext prüfen
+93	prepositional	-	preposition	-	3mp	ל	להון	Analog zu ב nach S. 93 · Modellform, Beleg im Kontext prüfen
+92	prepositional	-	preposition	-	3fp	ב	בהי	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3fp	ב	בהין	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3fp	ב	בהו	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3fp	מן	מיניהי	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3fp	על	עלייהי	Präposition mit Pronominalsuffix
+92	prepositional	-	preposition	-	3fp	על	עלייהין	Präposition mit Pronominalsuffix
+93	prepositional	-	preposition	-	3fp	ל	להי	Analog zu ב nach S. 93 · Modellform, Beleg im Kontext prüfen
+93	prepositional	-	preposition	-	3fp	ל	להין	Analog zu ב nach S. 93 · Modellform, Beleg im Kontext prüfen
+93	prepositional	-	preposition	-	3fp	ל	להו	Analog zu ב nach S. 93 · Modellform, Beleg im Kontext prüfen
+321	accusative	-	suffix	2ms	1cs	קדם	קדמתן	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3ms	1cs	שבק	שיבקן	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3fs	1cs	קרץ	קרצתן	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2mp	1cs	קבל	קבילתון	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2mp	1cs	סכן	סכינתין	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2mp	1cs	סכן	סכינתון	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3mp	1cs	חשד	חשדון	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cs	2ms	גזל	גזלתך	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cs	2ms	פרע	פרעתיך	Schreibung möglicherweise vom Hebräischen beeinflusst (S. 195, Anm. 216)
+321	accusative	-	suffix	3ms	2ms	ברך	ברכך	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3ms	2ms	נשק	נשקיך	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3ms	2ms	נשק	נשקך	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3fs	2ms	שבק	שבקתך	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cp	2ms	קבל	קבלינך	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3mp	2ms	קדם	קדמוך	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3mp	2ms	שוי	שויוך	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3ms	2fs	הימן	הימניך	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cs	3ms	פרע	פרעתיה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cs	3ms	פרע	פרעתה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2ms	3ms	שבק	שבקתיה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2ms	3ms	פרע	פרעתה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3ms	3ms	שבק	שבקיה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3fs	3ms	טרק	טרקתיה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cp	3ms	נחת	אחתיניה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2mp	3ms	כסכס	כיסכסתוה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3mp	3ms	שבק	שבקוה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3mp	3ms	פרט	פרטוהי	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cs	3fs	זבן	זבנתה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cs	3fs	שמע	שמעתא	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2ms	3fs	שבק	שבקתה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2ms	3fs	קום	אוקמתה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2ms	3fs	קום	אוקימתא	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3ms	3fs	שבק	שבקה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3fs	3fs	זבן	זבנתיה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cp	3fs	בדק	בדקנה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2mp	3fs	תני	תניתוה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2mp	3fs	חרב	אחריבתוה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3mp	3fs	פשט	פשטוה	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3mp	3fs	זמן	אזמנוהא	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2ms	1cp	פטר	פטרתינן	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2ms	1cp	חזי	חזיתינן	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2ms	1cp	חשד	חשדתן	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3ms	1cp	שמע	אשמעינן	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3fs	1cp	נפק	נפקתנן	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3fs	1cp	נפק	נפקתינן	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3mp	1cp	שדר	שדרונן	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cs	2mp	קבל	קבילתינכו	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3ms	2mp	שוי	שוינכו	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cs	2fp	חנן	חננכי	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cs	3mp	בדק	בדקתינהו	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cs	3mp	שוי	שויתינהו	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2ms	3mp	פרע	פרעתינהו	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3ms	3mp	יהב	יהבינון	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3ms	3mp	שבע	אשבעינהו	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3ms	3mp	פרש	אפרשינון	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3fs	3mp	פסק	פסקתינהו	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3fs	3mp	בלע	בלעתנהו	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3fs	3mp	בלע	בלעתנון	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cp	3mp	דרך	אדרכננון	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3mp	3mp	תפס	תפסונון	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3mp	3mp	סמך	סמכונהו	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3mp	3mp	פרס	פרסוהי	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cs	3fp	עבד	עבדתינהי	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3ms	3fp	סתר	סתרנין	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3ms	3fp	פרק	פרקינהי	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3fs	3fp	כבש	כבישתינהי	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	1cp	3fp	תני	תננהי	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	2mp	3fp	שמע	שמעתונון	Beleg mit pronominalem Objekt
+321	accusative	-	suffix	3mp	3fp	כחל	כחילונהי	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	2ms	1cs	צער	תצערן	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	1cs	2ms	פטר	איפטרך	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	3ms	2ms	דכר	נידכרך	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	3ms	2ms	קטל	ליקטלך	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	1cs	2fs	אכל	אוכלך	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	3fs	2fs	אכל	תכליך	Dialektbeispiel · als Beleg für den Bavli nur bedingt verwertbar (S. 197, Anm. 217)
+322	accusative	-	prefix	3fs	2fs	אכל	תיכלך	Unsicherer Beleg · alternative Deutung mit reflexivem Dativ (S. 197, Anm. 217)
+322	accusative	-	prefix	1cs	3ms	הדר	אהדריה	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	2ms	3ms	שבק	תישבקיה	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	3ms	3ms	שקל	לישקליה	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	3fs	3ms	קדם	תיקדמיה	Eingeklammerte Form · femininer Bezug trotz maskuliner Endung (S. 197–198, Anm. 218)
+322	accusative	-	prefix	1cp	3ms	פטר	ניפטריה	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	1cs	3fs	סבר	אסברה	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	2ms	3fs	סבר	תיסברה	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	3ms	3fs	סבר	ליסברה	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	3ms	3fs	שקל	נישקליה	In der Tabelle eingeklammert · feminine Zuordnung prüfen
+322	accusative	-	prefix	3fs	3fs	קדם	תיקדמה	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	1cp	3fs	עקר	ניעקרה	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	3ms	1cp	פרק	לפרוקינן	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	1cs	2mp	יתב	אותבינכו	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	2ms	3mp	שבק	תישבוקינהו	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	3ms	3mp	פרק	ליפרוקינהו	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	3ms	3mp	פרש	לפרשינון	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	1cp	3mp	אמר	נימרינהו	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	3ms	3fp	מני	נימנינהו	Beleg mit pronominalem Objekt
+322	accusative	-	prefix	3ms	3fp	ערב	נערבינהי	Beleg mit pronominalem Objekt
+323	accusative	-	prefix	3mp	1cs	חשד	ניחשדון	Beleg mit pronominalem Objekt
+323	accusative	-	prefix	3mp	1cs	נטר	ננטרן	Beleg mit pronominalem Objekt
+323	accusative	-	prefix	3mp	2ms	קטל	יקטלוך	Beleg mit pronominalem Objekt
+323	accusative	-	prefix	2mp	3ms	דחק	תדחקוניה	Abweichende Bildung mit Nun (S. 199)
+323	accusative	-	prefix	2mp	3ms	קרע	תיקרעוה	Beleg mit pronominalem Objekt
+323	accusative	-	prefix	3mp	3ms	פלג	לפלגוהי	Beleg mit pronominalem Objekt
+323	accusative	-	prefix	3mp	3ms	עבר	ניעברוה	Beleg mit pronominalem Objekt
+323	accusative	-	prefix	3mp	3ms	קטל	ליקטלוה	Beleg mit pronominalem Objekt
+323	accusative	-	prefix	3mp	3fs	פסל	ניפיסלוה	Beleg mit pronominalem Objekt
+323	accusative	-	prefix	2mp	3mp	צית	תציתונהו	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2ms	1cs	פרע	פרען	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2ms	1cs	פרע	פירען	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2mp	1cs	שקי	אשקיון	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2mp	1cs	יתב	אותבן	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2ms	3ms	שקל	שקליה	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2ms	3ms	חשב	חישביה	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2fs	3ms	שבק	שבקיה	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2mp	3ms	מטי	אמטיוה	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2ms	3fs	שבק	שבקה	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2ms	3fs	בדק	בידקה	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2mp	3fs	שבק	שבקוה	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2mp	3fs	תפס	תיפסוה	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2ms	3mp	שבק	שבקינהו	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2fs	3mp	שדר	שדריניהו	Beleg mit pronominalem Objekt
+323	accusative	-	imperative	2mp	3mp	זבן	זבנוהי	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	1cs	נפק	לאפוקן	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	2ms	יתב	לאותבך	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	2ms	ידע	לאודעך	Beispiel aus gaonäischem Text (S. 200, Anm. 223)
+323	accusative	-	infinitive	-	3ms	נפק	לאפוקיה	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	3ms	פרק	לפרוקיה	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	3fs	נפק	לאפקה	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	3fs	זבן	למיזבנה	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	1cp	שמע	לאשמעינן	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	1cp	שמע	לאשמועינן	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	2mp	קמט	מיקמטינכו	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	2mp	בדק	למבדקינכו	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	3mp	קטל	למקטלהון	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	3mp	קטל	למקטלינון	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	3mp	קטל	למקטלאנון	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	3mp	פרק	לפרוקינהו	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	3mp	שלם	לשלומאנון	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	3fp	כתב	למכתבינהי	Beleg mit pronominalem Objekt
+323	accusative	-	infinitive	-	3fp	הימן	להימונאנין	Beleg mit pronominalem Objekt

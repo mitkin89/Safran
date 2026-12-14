@@ -1,0 +1,193 @@
+"""Generate read-only word-card supplements and a queryable Gemara analysis database.
+
+python build_gemara.py CACHE_DIR OUTPUT.sqlite
+Requires the Sefaria merged Hebrew texts used by build_bavli.py and the Safran
+artifacts for Maʾagarim, Bavli context, the Berakhot pilot and the OSHB.
+"""
+import argparse
+from collections import Counter
+import json
+from pathlib import Path
+import re
+import pickle
+from tempfile import TemporaryDirectory
+import sqlite3
+
+from build_lexicon import APP, reference, shared
+from gemara_analysis import Analyzer, root_of
+from gemara_berakhot import Review, METHODS
+from gemara_evidence import clean, evidence, js_value, neighborhoods, prepare, table
+
+LABELS = {
+    'agree':'Zwei KI-Lesungen stimmen überein', 'resolved':'KI-Abgleich mit Entscheidung',
+    'ambiguous':'KI-Abgleich · mehrere Lesarten', 'partial':'KI-Abgleich · teilweise bestimmt',
+    'pilot-reviewed':'Berakhot-Pilot · Einzelanalyse', 'pilot-ambiguous':'Berakhot-Pilot · mehrdeutig',
+    'pilot-partial':'Berakhot-Pilot · teilweise bestimmt', 'pilot-unresolved':'Berakhot-Pilot · offen',
+    'academy':'Maʾagarim · Stellenbeleg', 'variant':'Maʾagarim · Zuordnungsvorschlag',
+    'verse':'Vergleich · Bibelwortfolge', 'syntax':'Kontextregel', 'context':'Bavli · Kontextvorschlag',
+    'phrase':'Vergleich · Wortfolge', 'form':'Vergleich · Wortform', 'multiple':'Vergleich · mehrere Möglichkeiten',
+    'grammar':'Bavli · Formvorschlag', 'dictionary':'Lexikontreffer',
+    'prefix':'Mögliche Zerlegung · Vorsilbe',
+    'corroborated':'Maʾagarim · ergänzender Formvorschlag',
+    'formula':'Bavli · Kontextvorschlag zur Formel',
+    'additional':'Vergleich · Berakhot',
+    'compare':'Maʾagarim · Formvergleich', 'open':'Offen'
+}
+LABELS.update({'ber-'+k:v+' · Vorschlag' for k,v in METHODS.items() if k not in ('double','prior')})
+CHECKED = {'agree','resolved','ambiguous','partial'}
+SUPPLEMENT = CHECKED | {'formula','corroborated','additional','phrase','form','multiple','verse','syntax','compare','prefix'}
+SCHEMA = """
+CREATE TABLE methode(id TEXT PRIMARY KEY, beschreibung TEXT);
+CREATE TABLE berakhot(blatt TEXT, segment INTEGER, wort_nr INTEGER, ausgangsstatus TEXT,
+    kontext_a TEXT, kontext_b TEXT, methode TEXT, vergleichsstelle TEXT, umsortiert INTEGER,
+    verb_unvollstaendig INTEGER, PRIMARY KEY(blatt,segment,wort_nr));
+CREATE TABLE status(id TEXT PRIMARY KEY, beschreibung TEXT);
+CREATE TABLE gegenpruefung(blatt TEXT, segment INTEGER, wort_nr INTEGER, wort TEXT,
+    lemma_a TEXT, morph_a TEXT, lesung_a TEXT, lemma_b TEXT, morph_b TEXT, lesung_b TEXT, entscheidung TEXT,
+    PRIMARY KEY (blatt,segment,wort_nr));
+CREATE TABLE paradigma(seite INTEGER, klasse TEXT, stamm TEXT, form TEXT, subjekt TEXT, objekt TEXT,
+                       wurzel TEXT, muster TEXT, hinweis TEXT);
+CREATE TABLE traktat(id INTEGER PRIMARY KEY, titel TEXT UNIQUE, text_hash TEXT, woerter INTEGER, ausgeschlossen INTEGER);
+CREATE TABLE stelle(id INTEGER PRIMARY KEY, traktat_id INTEGER, blatt TEXT, segment INTEGER, wort_nr INTEGER,
+                    wort TEXT, analyse_id INTEGER, maagarim_id INTEGER);
+CREATE TABLE analyse(id INTEGER PRIMARY KEY, status TEXT, siegal_vergleich TEXT);
+CREATE TABLE lesart(analyse_id INTEGER, alternative INTEGER, lemma TEXT, morph TEXT, beleg TEXT, bedeutung TEXT,
+                    funktion TEXT, hinweis TEXT, subjekt TEXT, verbalansatz TEXT);
+CREATE VIEW wortkarten AS
+ SELECT t.titel, s.blatt, s.segment, s.wort_nr, s.wort, b.beschreibung AS pruefstand, l.alternative,
+ l.lemma, l.morph, l.verbalansatz, l.subjekt, l.bedeutung, l.funktion, l.hinweis, l.beleg, a.siegal_vergleich, s.maagarim_id
+ FROM stelle s JOIN traktat t ON s.traktat_id=t.id JOIN analyse a ON s.analyse_id=a.id
+ JOIN status b ON b.id=a.status LEFT JOIN lesart l ON a.id=l.analyse_id;
+"""
+
+
+class Output:
+    def __init__(self, path):
+        if path.exists():
+            raise FileExistsError(path)
+        self.db = sqlite3.connect(path)
+        self.db.executescript(SCHEMA)
+        self.db.executemany('INSERT INTO status VALUES(?,?)', LABELS.items())
+        for name in ('strong','weak','suffix'):
+            self.db.executemany('INSERT INTO paradigma VALUES(?,?,?,?,?,?,?,?,?)',
+                                (tuple(r.values()) for r in table(name)))
+        self.db.executemany('INSERT INTO gegenpruefung VALUES(?,?,?,?,?,?,?,?,?,?,?)',
+                            (tuple(r.values()) for r in table('audit')))
+        self.last = 0
+
+    def write(self, book, analyzer, rows):
+        title = book['title']
+        review = Review() if title=='Berakhot' else None
+        slug = re.sub('[^a-z0-9]+','-',title.lower()).strip('-')
+        ctx = js_value(APP/'bavli-context'/(slug+'.js'), '{"title":')
+        if ctx['title'] != title or ctx['textHash'] != book['textHash']:
+            raise ValueError(title)
+        total = sum(v[0] for v in book['units'].values())
+        eligible = sum(sum(bool(w) for w in raw) for raw,_,_ in rows.values())
+        tid = self.db.execute('INSERT INTO traktat(titel,text_hash,woerter,ausgeschlossen) VALUES(?,?,?,?)',
+                              (title,book['textHash'],total,total-eligible)).lastrowid
+        observations, db_index, cards, units, stats = [], {}, {}, {}, Counter()
+        for addr, (raw, stops, scripture) in rows.items():
+            daf, number = reference('bavli',addr).split(':')
+            words = tuple(map(clean,raw))
+            records = {r[0]:(book['readings'][r[1]],r[-1]) for r in book['units'][addr][2]}
+            contexts = {i:ctx['readings'][rid] for i,rid in ctx['units'].get(addr,())}
+            ids = [0]*len(words)
+            for i, word in enumerate(raw):
+                if not word:
+                    continue
+                left, right = neighborhoods(words,stops,i)
+                record, witness = records.get(i,(None,None))
+                status, options = analyzer.resolve(title,addr,i,word,left,right,record,scripture.get(i),contexts.get(i))
+                if review:
+                    status, options = review.apply(daf,int(number),i+1,words[i],left,right,status,options,status in CHECKED)
+                pages = analyzer.concordance(words[i],options)
+                stats[status] += 1
+                key = (status,options,pages)
+                ident = db_index.setdefault(key,self.last+1+len(db_index))
+                observations.append((tid,daf,int(number),i+1,word,ident,witness))
+                if options and (review or status in SUPPLEMENT):
+                    entry = (words[i],status,options,pages)
+                    ids[i] = cards.setdefault(entry,len(cards)+1)
+            if any(ids):
+                units[addr] = ids
+        if stats.total()!=eligible or (title=='Berakhot' and sum(stats[k] for k in CHECKED)!=len(analyzer.checked)):
+            raise ValueError((title,stats))
+        self.db.executemany('INSERT INTO analyse VALUES(?,?,?)',
+                            ((ident,s,p) for (s,_,p),ident in db_index.items()))
+        self.db.executemany('INSERT INTO lesart VALUES(?,?,?,?,?,?,?,?,?,?)',
+                            ((ident,n,*o,root_of(*o[:2])) for (_,opts,_),ident in db_index.items() for n,o in enumerate(opts,1)))
+        self.db.executemany('INSERT INTO stelle(traktat_id,blatt,segment,wort_nr,wort,analyse_id,maagarim_id) '
+                            'VALUES(?,?,?,?,?,?,?)',observations)
+        if review:
+            review.save(self.db)
+        self.last += len(db_index)
+        self.db.commit()
+        data = dict(title=title,textHash=book['textHash'],readings=[None,*cards],units=units,
+                    labels={k:v for k,v in LABELS.items() if review or k in SUPPLEMENT or k.startswith('pilot-')})
+        js = ('// Generated by tools/maagarim-index/build_gemara.py\n'
+              '(window.GEMARA_CARDS ??= {})['+json.dumps(title)+'] = '+shared.compact(data)+';\n')
+        directory = APP/'gemara'
+        directory.mkdir(exist_ok=True)
+        (directory/(slug+'.js')).write_text(js,encoding='utf-8')
+        return stats
+
+    def finish(self):
+        self.db.executescript("""
+          CREATE UNIQUE INDEX ort ON stelle(traktat_id,blatt,segment,wort_nr);
+          CREATE INDEX beleg ON stelle(analyse_id);
+          CREATE INDEX wortform ON stelle(wort);
+          CREATE INDEX grundform ON lesart(lemma);
+          CREATE INDEX grammatik ON lesart(morph);
+          CREATE INDEX lesarten ON lesart(analyse_id);
+          CREATE INDEX muster ON paradigma(muster);
+        """)
+        inconsistent = self.db.execute('''
+            SELECT count(*) FROM gegenpruefung g
+            LEFT JOIN stelle s ON s.traktat_id=(SELECT id FROM traktat WHERE titel='Berakhot')
+                AND s.blatt=g.blatt AND s.segment=g.segment AND s.wort_nr=g.wort_nr
+            LEFT JOIN analyse a ON s.analyse_id=a.id
+            WHERE s.wort IS NOT g.wort OR a.status IS NOT g.entscheidung
+        ''').fetchone()[0]
+        if inconsistent:
+            raise ValueError(f'{inconsistent} audit entries differ from the text or decision')
+        if self.db.execute('PRAGMA quick_check').fetchone()!=('ok',):
+            raise ValueError('Database check failed')
+        self.db.close()
+
+
+def generate(source, ev, output):
+    analyzer = Analyzer(ev)
+    results = Output(output)
+    counts = Counter()
+    for book, rows in source:
+        tally = results.write(book,analyzer,rows)
+        counts.update(tally)
+        print(book['title'],tally.total(),tally['open'],flush=True)
+    results.finish()
+    print(counts)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('cache',type=Path)
+    parser.add_argument('output',type=Path)
+    parser.add_argument('--berakhot', action='store_true',
+                        help='Use all books as evidence but only emit Berakhot and its card data.')
+    args = parser.parse_args()
+    # Cache only this run's authenticated, masked inputs inside a private directory.
+    with TemporaryDirectory() as tmp:
+        def collect():
+            for n, data in enumerate(prepare(args.cache)):
+                if not args.berakhot or data[0]['title']=='Berakhot':
+                    with (Path(tmp)/f'{n:02}.bin').open('wb') as stream:
+                        pickle.dump(data,stream,protocol=5)
+                yield data
+
+        def replay():
+            for path in sorted(Path(tmp).glob('*.bin')):
+                with path.open('rb') as stream:
+                    yield pickle.load(stream)
+
+        ev = evidence(collect())
+        generate(replay(),ev,args.output)

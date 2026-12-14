@@ -1,0 +1,425 @@
+segment	index	word	lemma	lang	morph	gloss	role	note	altLemma	altMorph	decision	subject
+1	1	יִפָּנֶה	פנה	H	HVNi3ms	er soll seine Notdurft verrichten	Erste Anweisung	-	-	-	agree	-
+1	2	וְיִטּוֹל	ו/נטל	H	HC/Vqi3ms	und soll waschen	Zweite Anweisung	נטל ידיו bezeichnet die rituelle Handwaschung.	-	-	agree	-
+1	3	יָדָיו	יד	H	HNcfdc/Sp3ms	seine Hände	Objekt	-	-	-	agree	-
+1	4	וְיַנִּיחַ	ו/נוח	H	HC/Vhi3ms	und soll anlegen	Dritte Anweisung	-	-	-	agree	-
+1	5	תְּפִילִּין	תפילין	H	HNcfpa	Gebetsriemen	Objekt	Maʾagarim belegt hier תפילה im Sinn der Gebetskapsel. Die Mehrzahl תפילין kann auch maskuline Kongruenz zeigen, vgl. Berakhot 11a und 14b.	תפילין	HNcmpa	ambiguous	-
+1	6	וְיִקְרָא	ו/קרא	H	HC/Vqi3ms	und soll rezitieren	Vierte Anweisung	-	-	-	agree	-
+1	7	קְרִיאַת	קריאה	H	HNcfsc	Rezitation des	Inneres Objekt zu קרא	-	-	-	agree	-
+1	8	שְׁמַע	שמע	H	HVqv2ms	Schema	Titelwort des Gebets	Das Wort bezeichnet das Gebet und zitiert den Imperativ aus Dtn 6,4. Maʾagarim verzeichnet שמע in dieser Funktion als Titel.	שמע	HNp	ambiguous	-
+1	9	וְיִתְפַּלֵּל	ו/פלל	H	HC/Vti3ms	und soll beten	Fünfte Anweisung	Gemeint ist die Amida.	-	-	agree	-
+1	10	וְזוֹ	ו/זו	H	HC/Pdxfs	und dies	Subjekt mit Rückverweis	-	-	-	agree	-
+1	11	הִיא	היא	H	HPp3fs	ist	Pronominale Kopula	-	-	-	agree	-
+1	12	מַלְכוּת	מלכות	H	HNcfsc	Herrschaft des	Prädikatsnomen	-	-	-	agree	-
+1	13	שָׁמַיִם	שמים	H	HNcmpa	Himmels	Genitivattribut	-	-	-	agree	-
+1	14	שְׁלֵמָה	שלם	H	HAafsa	vollständig	Attribut zu מלכות	-	-	-	agree	-
+2	1	אָמַר	אמר	H	HVqp3ms	sagte	Redeeinleitung	Die Redeeinleitung vor dem hebräischen Lehrsatz erlaubt auch eine aramäische Lesung.	אמר	AVqp3ms	ambiguous	-
+2	2	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+2	3	חִיָּיא	חייא	H	HNp	Chijja	Überlieferer	-	-	-	agree	-
+2	4	בַּר	בר	A	ANcmsc	Sohn von	Patronym	-	-	-	agree	-
+2	5	אַבָּא	אבא	A	ANp	Abba	Vatername	-	-	-	agree	-
+2	6	אָמַר	אמר	H	HVqp3ms	sagte	Redeeinleitung	Die Redeeinleitung vor dem hebräischen Lehrsatz erlaubt auch eine aramäische Lesung.	אמר	AVqp3ms	ambiguous	-
+2	7	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+2	8	יוֹחָנָן	יוחנן	H	HNp	Jochanan	Gewährsmann	-	-	-	agree	-
+2	9	כָּל	כל	H	HNcmsc	jeder	Quantifizierung	-	-	-	agree	-
+2	10	הַנִּפְנֶה	ה/פנה	H	HTd/VNrmsa	der seine Notdurft verrichtet	Vorangesetztes Thema	-	-	-	agree	-
+2	11	וְנוֹטֵל	ו/נטל	H	HC/Vqrmsa	und wäscht	Zweites Partizip der Aufzählung	-	-	-	agree	-
+2	12	יָדָיו	יד	H	HNcfdc/Sp3ms	seine Hände	Objekt	-	-	-	agree	-
+2	13	וּמַנִּיחַ	ו/נוח	H	HC/Vhrmsa	und anlegt	Drittes Partizip der Aufzählung	-	-	-	agree	-
+2	14	תְּפִילִּין	תפילין	H	HNcfpa	Gebetsriemen	Objekt	Maʾagarim belegt hier תפילה im Sinn der Gebetskapsel. Die Mehrzahl תפילין kann auch maskuline Kongruenz zeigen, vgl. Berakhot 11a und 14b.	תפילין	HNcmpa	ambiguous	-
+2	15	וְקוֹרֵא	ו/קרא	H	HC/Vqrmsa	und rezitiert	Viertes Partizip der Aufzählung	-	-	-	agree	-
+2	16	קְרִיאַת	קריאה	H	HNcfsc	Rezitation des	Inneres Objekt zu קרא	-	-	-	agree	-
+2	17	שְׁמַע	שמע	H	HVqv2ms	Schema	Titelwort des Gebets	Das Wort bezeichnet das Gebet und zitiert den Imperativ aus Dtn 6,4. Maʾagarim verzeichnet שמע in dieser Funktion als Titel.	שמע	HNp	ambiguous	-
+2	18	וּמִתְפַּלֵּל	ו/פלל	H	HC/Vtrmsa	und betet	Fünftes Partizip der Aufzählung	-	-	-	agree	-
+2	19	מַעֲלֶה	עלה	H	HVhrmsa	rechnet an	Prädikat des Hauptsatzes	-	-	-	agree	-
+2	20	עָלָיו	על	H	HR/Sp3ms	ihm	Begünstigter	-	-	-	agree	-
+2	21	הַכָּתוּב	ה/כתוב	H	HTd/Ncmsa	die Schrift	Subjekt des Hauptsatzes	-	-	-	agree	-
+2	22	כְּאִלּוּ	כאילו	H	HC	als ob	Einleitung des Vergleichs	-	-	-	agree	-
+2	23	בָּנָה	בנה	H	HVqp3ms	er gebaut hätte	Prädikat im Vergleich	-	-	-	agree	-
+2	24	מִזְבֵּחַ	מזבח	H	HNcmsa	einen Altar	Objekt	-	-	-	agree	-
+2	25	וְהִקְרִיב	ו/קרב	H	HC/Vhp3ms	und dargebracht hätte	Zweites Prädikat im Vergleich	-	-	-	agree	-
+2	26	עָלָיו	על	H	HR/Sp3ms	auf ihm	Ortsangabe	Rückbezug auf den Altar.	-	-	agree	-
+2	27	קׇרְבָּן	קרבן	H	HNcmsa	ein Opfer	Objekt	-	-	-	agree	-
+2	28	דִּכְתִיב	ד/כתב	A	ATr/Vqsmsa	wie geschrieben steht	Zitateinleitung	-	-	-	agree	-
+2	29	אֶרְחַץ	רחץ	H	HVqi1cs	ich wasche	Prädikat	Ps 26,6.	-	-	agree	-
+2	30	בְּנִקָּיוֹן	ב/נקיון	H	HR/Ncmsa	in Reinheit	Modalangabe	Die Auslegung bezieht die Reinheit auf das Waschen.	-	-	agree	-
+2	31	כַּפָּי	כף	H	HNcfdc/Sp1cs	meine Hände	Objekt	-	-	-	agree	-
+2	32	וַאֲסוֹבְבָה	ו/סבב	H	HC/Vmh1cs	und ich will umschreiten	Kohortativ	Poʿel nach OSHB, Ps 26,6.	-	-	agree	-
+2	33	אֶת	את	H	HTo	Akkusativzeichen	Objektmarkierung	-	-	-	agree	-
+2	34	מִזְבַּחֲךָ	מזבח	H	HNcmsc/Sp2ms	deinen Altar	Objekt	-	-	-	agree	-
+2	35	ה׳״	יהוה	H	HNp	Ewiger	Anrede	Gottesname abgekürzt.	-	-	agree	-
+2	36	אֲמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	-	-	-	agree	-
+2	37	לֵיהּ	ל	A	AR/Sp3ms	ihm	Adressat	-	-	-	agree	-
+2	38	רָבָא	רבא	A	ANp	Rava	Sprecher	-	-	-	agree	-
+2	39	לָא	לא	A	ATn	nicht	Negation der Frage	-	-	-	agree	-
+2	40	סָבַר	סבר	A	AVqrmsa	meint	Prädikat der Frage	Die Aussage betrifft die Auffassung eines Gelehrten. Die Form kann sowohl ein Partizip als auch eine Form der Suffixkonjugation sein.	סבר	AVqp3ms	ambiguous	-
+2	41	לַהּ	ל	A	AR/Sp3fs	dies	Verweis auf die Auffassung	-	-	-	agree	-
+2	42	מָר	מר	A	ANcmsa	der Meister	Subjekt der höflichen Anrede	Höfliche Anrede in der dritten Person.	-	-	agree	-
+2	43	כְּאִילּוּ	כאילו	H	HC	als ob	Einleitung der Alternativdeutung	-	-	-	agree	-
+2	44	טָבַל	טבל	H	HVqp3ms	er untergetaucht wäre	Prädikat des Vergleichs	-	-	-	agree	-
+2	45	דִּכְתִיב	ד/כתב	A	ATr/Vqsmsa	wie geschrieben steht	Zitateinleitung	-	-	-	agree	-
+2	46	אֶרְחַץ	רחץ	H	HVqi1cs	ich wasche mich	Zitierte Lesung	In der Deutung auf ein Eintauchen des ganzen Körpers bezogen.	-	-	agree	-
+2	47	בְּנִקָּיוֹן	ב/נקיון	H	HR/Ncmsa	in Reinheit	Umstandsangabe	Im Text ergänzt.	-	-	agree	-
+2	48	וְלָא	ו/לא	A	AC/Tn	und nicht	Negation	-	-	-	agree	-
+2	49	כָּתַב	כתב	A	AVqp3ms	er schrieb	Prädikat zum Schriftwort	Die Diskussion des Schriftworts wechselt zwischen Aramäisch und Hebräisch. Die Punktierung lässt auch hebräisches Qal zu.	כתב	HVqp3ms	ambiguous	-
+2	50	אַרְחִיץ	רחץ	H	HVhi1cs	ich wasche	kontrastiertes Zitatwort	Hypothetischer Hifʿil mit explizitem Objekt.	-	-	agree	-
+2	51	כַּפָּי	כף	H	HNcfdc/Sp1cs	meine Hände	Objekt	Ergänzung in eckigen Klammern zur hypothetischen Lesung ארחיץ.	-	-	agree	-
+3	1	אֲמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	-	-	-	agree	-
+3	2	לֵיהּ	ל	A	AR/Sp3ms	ihm	Adressat	-	-	-	agree	-
+3	3	רָבִינָא	רבינא	A	ANp	Ravina	Sprecher	-	-	-	agree	-
+3	4	לְרָבָא	ל/רבא	A	AR/Np	zu Rava	Benennung des Adressaten	-	-	-	agree	-
+3	5	חֲזִי	חזי	A	AVqv2ms	sieh	Aufforderung	Ravina richtet die Aufforderung an Rava. מר kann auch als Subjekt einer höflichen Frage mit Partizip gelesen werden.	חזי	AVqrmsa	ambiguous	-
+3	6	מָר	מר	A	ANcmsa	Meister	Anrede	-	-	-	agree	-
+3	7	הַאי	האי	A	APdxms	diesen	Zeigwort zum Gelehrten	-	-	-	agree	-
+3	8	צוּרְבָּא	צורבא	A	ANcmsd	Gelehrten	Objekt	Für die Verbindung צורבא מרבנן vgl. Sokoloff S. 956.	-	-	agree	-
+3	9	מֵרַבָּנָן	מן/רבנן	A	AR/Ncmpa	aus dem Kreis der Weisen	Zugehörigkeit	-	-	-	agree	-
+3	10	דַּאֲתָא	ד/אתי	A	ATr/Vqp3ms	der kam	Prädikat im Relativsatz	-	-	-	agree	-
+3	11	מִמַּעְרְבָא	מן/מערבא	A	AR/Ncmsd	aus dem Westen	Herkunft	Gemeint ist das Land Israel.	-	-	agree	-
+3	12	וְאָמַר	ו/אמר	A	AC/Vqp3ms	und sagte	Redeeinleitung im Relativsatz	-	-	-	agree	-
+3	13	מִי	מי	H	HPi	wer	Subjekt mit nachfolgendem Relativsatz	Freier Relativsatz.	-	-	agree	-
+3	14	שֶׁאֵין	ש/אין	H	HTr/Tn	der nicht hat	Negiertes Existenzprädikat	-	-	-	agree	-
+3	15	לוֹ	ל	H	HR/Sp3ms	ihm	Besitzerdativ	-	-	-	agree	-
+3	16	מַיִם	מים	H	HNcmpa	Wasser	Subjekt des Existenzsatzes	-	-	-	agree	-
+3	17	לִרְחוֹץ	ל/רחץ	H	HR/Vqc	zu waschen	Zweckangabe	-	-	-	agree	-
+3	18	יָדָיו	יד	H	HNcfdc/Sp3ms	seine Hände	Objekt	-	-	-	agree	-
+3	19	מְקַנֵּחַ	קנח	H	HVprmsa	reibt ab	Prädikat des Hauptsatzes	-	-	-	agree	-
+3	20	יָדָיו	יד	H	HNcfdc/Sp3ms	seine Hände	Objekt	-	-	-	agree	-
+3	21	בְּעָפָר	ב/עפר	H	HR/Ncmsa	mit Erde	Mittel	-	-	-	agree	-
+3	22	וּבִצְרוֹר	ו/ב/צרור	H	HC/R/Ncmsa	und mit einem Steinchen	Weiteres Mittel	-	-	-	agree	-
+3	23	וּבְקִסְמִית	ו/ב/קסמית	H	HC/R/Ncfsa	und mit einem Holzspan	Weiteres Mittel	-	-	-	agree	-
+4	1	אֲמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	-	-	-	agree	-
+4	2	לֵיהּ	ל	A	AR/Sp3ms	ihm	Adressat	-	-	-	agree	-
+4	3	שַׁפִּיר	שפיר	A	AD	richtig	Modalangabe	-	-	-	agree	-
+4	4	קָאָמַר	קא/אמר	A	AT/Vqrmsa	er sagt	Prädikat mit Aspektpartikel	קא markiert das Partizip.	-	-	agree	-
+4	5	מִי	מי	A	ATi	etwa	Rhetorische Fragepartikel	-	-	-	agree	-
+4	6	כְּתִיב	כתב	A	AVqsmsa	steht geschrieben	Prädikat der Zitatprüfung	-	-	-	agree	-
+4	7	אֶרְחַץ	רחץ	H	HVqi1cs	ich wasche	Zitatwort	Hypothetischer Wortlaut.	-	-	agree	-
+4	8	בְּמַיִם״	ב/מים	H	HR/Ncmpa	mit Wasser	Hypothetische Angabe des Mittels	Die Frage stellt במים dem tatsächlichen Wortlaut בנקיון aus Ps 26,6 gegenüber.	-	-	agree	-
+4	9	בְּנִקָּיוֹן״	ב/נקיון	H	HR/Ncmsa	in Reinheit	Tatsächlicher Wortlaut	-	-	-	agree	-
+4	10	כְּתִיב	כתב	A	AVqsmsa	steht geschrieben	Prädikat der Zitatprüfung	-	-	-	agree	-
+4	11	כֹּל	כל	A	ANcmsc	alles	Quantifizierung	-	-	-	agree	-
+4	12	מִידֵּי	מידי	A	APf	Beliebige	Bezugswort des Relativsatzes	כל מידי bezeichnet jedes beliebige Mittel zum Reinigen. Die Verbindung hat die Funktion eines Indefinitpronomens. Sokoloff S. 560.	-	-	resolved	-
+4	13	דִּמְנַקֵּי	ד/נקי	A	ATr/Vprmsa	das reinigt	Prädikat des Relativsatzes	-	-	-	agree	-
+4	14	דְּהָא	ד/הא	A	ATr/Tm	denn siehe	Einleitung der Begründung	-	-	-	agree	-
+4	15	רַב	רב	A	ANcmsa	Rav	Titel	-	-	-	agree	-
+4	16	חִסְדָּא	חסדא	A	ANp	Chisda	Subjekt zu לייט	-	-	-	agree	-
+4	17	לָיֵיט	לוט	A	AVqrmsa	verflucht	Prädikat	Peʿal von לוט, vgl. Sokoloff S. 620.	-	-	agree	-
+4	18	אַמַּאן	על/מאן	A	AR/Pr	denjenigen	Bezugswort	Nach der verkürzten Präposition על bildet מאן mit dem folgenden ד einen Relativausdruck. Vgl. Sokoloff S. 636.	-	-	resolved	-
+4	19	דִּמְהַדַּר	ד/הדר	A	ATr/Vprmsa	der sich auf die Suche macht	Prädikat des Relativsatzes	Paʿel, Sokoloff S. 365 zu Ber 15a.	-	-	agree	-
+4	20	אַמַּיָּא	על/מיא	A	AR/Ncmpd	nach Wasser	Ziel der Suche	א־ als Kurzform von על.	-	-	agree	-
+4	21	בְּעִידָּן	ב/עידן	A	AR/Ncmsc	zur Zeit des	Zeitangabe	-	-	-	agree	-
+4	22	צְלוֹתָא	צלותא	A	ANcfsd	Gebets	Genitivattribut	-	-	-	agree	-
+5	1	וְהָנֵי	ו/הני	A	AC/Pdxfp	und diese	Demonstrativattribut	הני kann beide Genera bezeichnen. Das folgende מילי legt hier den femininen Plural fest. Vgl. Siegal S. 80.	-	-	resolved	-
+5	2	מִילֵּי	מילתא	A	ANcfpa	Aussagen	Subjekt	מילי ist der feminine Plural zu מילתא und gehört zur Wendung הני מילי „dies gilt“. Vgl. Berakhot 11a und 14b.	-	-	resolved	-
+5	3	לִקְרִיאַת	ל/קריאה	H	HR/Ncfsc	für die Rezitation des	Geltungsbereich	-	-	-	agree	-
+5	4	שְׁמַע	שמע	H	HVqv2ms	Schema	Titelwort des Gebets	Das Wort bezeichnet das Gebet und zitiert den Imperativ aus Dtn 6,4. Maʾagarim verzeichnet שמע in dieser Funktion als Titel.	שמע	HNp	ambiguous	-
+5	5	אֲבָל	אבל	H	HC	aber	Gegenüberstellung	Auch in aramäischem Kontext.	-	-	agree	-
+5	6	לִתְפִלָּה	ל/תפילה	H	HR/Ncfsa	für das Gebet	Geltungsbereich	-	-	-	agree	-
+5	7	מְהַדַּר	הדר	A	AVprmsa	sucht man danach	Prädikat mit ergänztem Wasser	Nach Wasser zum Händewaschen.	-	-	agree	-
+5	8	וְעַד	ו/עד	H	HC/R	und bis	Einleitung der Frage nach der Entfernung	-	-	-	agree	-
+5	9	כַּמָּה	כמה	H	HPi	wie weit	Erfragtes Maß	-	-	-	agree	-
+5	10	עַד	עד	H	HR	bis	Entfernungsgrenze	-	-	-	agree	-
+5	11	פַּרְסָה	פרסה	H	HNcfsa	eine Parasange	Entfernungsmaß	-	-	-	agree	-
+5	12	וְהָנֵי	ו/הני	A	AC/Pdxfp	und diese	Demonstrativattribut	הני kann beide Genera bezeichnen. Das folgende מילי legt hier den femininen Plural fest. Vgl. Siegal S. 80.	-	-	resolved	-
+5	13	מִילֵּי	מילתא	A	ANcfpa	Aussagen	Subjekt	מילי ist der feminine Plural zu מילתא und gehört zur Wendung הני מילי „dies gilt“. Vgl. Berakhot 11a und 14b.	-	-	resolved	-
+5	14	לְקַמֵּיהּ	ל/קמי	A	AR/R/Sp3ms	vorwärts	Richtungsangabe	קמי bezeichnet mit Suffix die Richtung vor dem Reisenden. Das vorgeschaltete ל bezeichnet das Ziel. Vgl. Siegal S. 92–95.	-	-	resolved	-
+5	15	אֲבָל	אבל	H	HC	aber	Gegenüberstellung	Auch in aramäischem Kontext.	-	-	agree	-
+5	16	לַאֲחוֹרֵיהּ	ל/אחור	A	AR/Ncmpc/Sp3ms	hinter ihm	Richtungsangabe	Auf dem Rückweg.	-	-	agree	-
+5	17	אֲפִילּוּ	אפילו	H	HD	selbst	Hervorhebung im verneinten Satz	-	-	-	agree	-
+5	18	מִיל	מיל	H	HNcmsa	eine Meile	Entfernungsmaß	-	-	-	agree	-
+5	19	אֵינוֹ	אין	H	HTn/Sp3ms	er nicht	Negation zum Partizip	-	-	-	agree	-
+5	20	חוֹזֵר	חזר	H	HVqrmsa	kehrt um	Prädikat	-	-	-	agree	-
+5	21	וּמִינַּהּ	ו/מן	A	AC/R/Sp3fs	und daraus	Einleitung der Folgerung	Die Folgerungspartikel steht in der Vorlage in eckigen Klammern.	-	-	agree	-
+5	22	מִיל	מיל	H	HNcmsa	eine Meile	Hervorgehobenes Entfernungsmaß	-	-	-	agree	-
+5	23	הוּא	הוא	A	APp3ms	ist es	Hervorhebende Kopula	Die aramäische Konstruktion הוא ד hebt die Entfernung von einer Meile hervor. Vgl. Siegal S. 225–226.	-	-	resolved	-
+5	24	דְּאֵינוֹ	ד/אין	A	ATr/Tn/Sp3ms	dass er nicht	Einleitung des fokussierten Teilsatzes	Aramäisches ד־ vor hebräischem אינו.	-	-	agree	-
+5	25	חוֹזֵר	חזר	H	HVqrmsa	kehrt um	Prädikat	-	-	-	agree	-
+5	26	הָא	הא	A	ATm	folglich	Einleitung des Gegenschlusses	-	-	-	agree	-
+5	27	פָּחוֹת	פחות	H	HAamsa	weniger	Vergleichende Mengenangabe	-	-	-	agree	-
+5	28	מִמִּיל	מן/מיל	H	HR/Ncmsa	als eine Meile	Vergleichsmaß	-	-	-	agree	-
+5	29	חוֹזֵר	חזר	H	HVqrmsa	kehrt um	Prädikat	-	-	-	agree	-
+9	2	מַאי	מאי	A	APi	was	Frageprädikat	-	-	-	agree	-
+9	3	טַעְמָא	טעמא	A	ANcmsd	der Grund	Subjekt der Frage	-	-	-	agree	-
+9	4	דְּרַבִּי	ד/רבי	A	ATr/Ncmsa	des Rabbi	Anschluss des Urhebers	-	-	-	agree	-
+9	5	יוֹסֵי	יוסי	H	HNp	Jose	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יוסי	ANp	ambiguous	-
+9	6	מִשּׁוּם	משום	A	AR	deshalb	Begründung mit folgendem ד־	Mit דכתיב.	-	-	agree	-
+9	7	דִּכְתִיב	ד/כתב	A	ATr/Vqsmsa	wie geschrieben steht	Zitateinleitung	-	-	-	agree	-
+9	8	שְׁמַע״	שמע	H	HVqv2ms	höre	Zitiertes Gebot	Dtn 6,4.	-	-	agree	-
+9	9	הַשְׁמַע	שמע	H	HVhv2ms	lass hören	Imperativ der Auslegung	-	-	-	agree	-
+9	10	לְאׇזְנְךָ	ל/אוזן	H	HR/Ncfsc/Sp2ms	dein Ohr	Empfänger des Hörbaren	-	-	-	agree	-
+9	11	מָה	מה	H	HPi	was	Objekt mit Relativsatz	Freier Relativsatz.	-	-	agree	-
+9	12	שֶׁאַתָּה	ש/אתה	H	HTr/Pp2ms	du	Subjekt des Relativsatzes	-	-	-	agree	-
+9	13	מוֹצִיא	יצא	H	HVhrmsa	hervorbringst	Prädikat des Relativsatzes	-	-	-	agree	-
+9	14	מִפִּיךָ	מן/פה	H	HR/Ncmsc/Sp2ms	aus deinem Mund	Herkunft des Gesprochenen	-	-	-	agree	-
+9	15	וְתַנָּא	ו/תנא	A	AC/Ncmsd	und der Lehrer	Subjekt	-	-	-	agree	-
+9	16	קַמָּא	קמא	A	AAomsd	erste	Attribut zu תנא	קמא kennzeichnet die erste, anonym überlieferte Lehrmeinung und ist hier ein Ordinaladjektiv. Vgl. Sokoloff S. 1022.	-	-	resolved	-
+9	17	סָבַר	סבר	A	AVqrmsa	meint	Prädikat der Gegenposition	Die Aussage betrifft die Auffassung eines Gelehrten. Die Form kann sowohl ein Partizip als auch eine Form der Suffixkonjugation sein.	סבר	AVqp3ms	ambiguous	-
+9	18	שְׁמַע״	שמע	H	HVqv2ms	höre	Zitiertes Gebot	Dtn 6,4.	-	-	agree	-
+9	19	בְּכָל	ב/כל	H	HR/Ncmsc	in jeder	Sprachangabe	-	-	-	agree	-
+9	20	לָשׁוֹן	לשון	H	HNcbsa	Sprache	Ergänzung zu כל	-	-	-	agree	-
+9	21	שֶׁאַתָּה	ש/אתה	H	HTr/Pp2ms	du	Subjekt des Relativsatzes	-	-	-	agree	-
+9	22	שׁוֹמֵעַ	שמע	H	HVqrmsa	verstehst	Prädikat des Relativsatzes	Hier im Sinn von sprachlichem Verstehen.	-	-	agree	-
+10	1	וְרַבִּי	ו/רבי	H	HC/Ncmsa	und Rabbi	Titel zum Themenwechsel	Der hebräische Titel eröffnet zusammen mit dem Namen das neue Thema. Die Konjunktion ist in beiden Sprachen gleichlautend.	-	-	resolved	-
+10	2	יוֹסֵי	יוסי	H	HNp	Jose	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יוסי	ANp	ambiguous	-
+10	3	תַּרְתֵּי	תרתי	A	AAcfpa	beides	Objekt der Folgerung	תרתי ist die feminine Form des Zahlwortes für zwei. Gemeint sind zwei Folgerungen. Siegal S. 173 belegt dafür die Pluralform.	-	-	resolved	-
+10	4	שְׁמַע	שמע	A	AVqp3ms	folgert er	Prädikat	Rabbi Jose ist als Thema vorangestellt. Er leitet beides aus שמע ab. Daneben ist die feste Aufforderung שמע מינה „schließe daraus“ möglich. Vgl. Sokoloff S. 1159.	שמע	AVqv2ms	ambiguous	-
+10	5	מִינַּהּ	מן	A	AR/Sp3fs	daraus	Quelle der Folgerung	-	-	-	agree	-
+11	1	תְּנַן	תני	A	AVqp1cp	wir haben gelernt	Zitateinleitung	Leitet den Verweis auf eine andere Lehrstelle ein.	-	-	agree	-
+11	2	הָתָם	התם	A	AD	dort	Verweis auf einen anderen Traktat	-	-	-	agree	-
+12	1	מַאן	מאן	A	APi	wer	Fragendes Subjekt	-	-	-	agree	-
+12	2	תְּנָא	תני	A	AVqp3ms	lehrte	Prädikat	Vokalisierung תְּנָא spricht für die Verbform.	-	-	agree	-
+12	7	דִּיעֲבַד	דיעבד	A	AD	nachträglich	Geltung nach vollzogener Handlung	Sokoloff S. 839 belegt דיעבד für Berakhot 15a als Adverb. Es stammt aus einer Verbindung von ד mit dem Itpeʿel von עבד und bezeichnet den Fall nach vollzogener Handlung.	-	-	resolved	-
+12	8	אִין	אין	A	ATa	ja	Bejahendes Urteil	Aramäische Bejahung.	-	-	agree	-
+12	9	לְכַתְּחִלָּה	לכתחילה	H	HD	von vornherein	Geltung vor der Handlung	Die feste Wendung mit dem Grundwort תחילה wird als Adverb gebraucht. Sie bezeichnet die Zulässigkeit von vornherein. Vgl. Sokoloff S. 839 zu Berakhot 15a.	-	-	resolved	-
+12	10	לָא	לא	A	ATn	nein	Verneinende Antwort	-	-	-	agree	-
+13	1	אָמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	Die Redeeinleitung erlaubt eine aramäische und eine hebräische Lesung. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous	-
+13	2	רַב	רב	A	ANcmsa	Rav	Titel	רב ist der aramäische Titel vor dem Namen des babylonischen Gelehrten.	-	-	resolved	-
+13	3	חִסְדָּא	חסדא	A	ANp	Chisda	Sprecher	Die Namensform mit der Endung א oder ה folgt dem aramäischen Titel רב in der aramäischen Diskussion.	-	-	resolved	-
+13	4	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+13	5	יוֹסֵי	יוסי	H	HNp	Jose	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יוסי	ANp	ambiguous	-
+13	6	הִיא	היא	A	APp3fs	sie ist	Rückverweis auf die Lehre	Bezug auf die überlieferte Lehre.	-	-	agree	-
+13	7	דִּתְנַן	ד/תני	A	ATr/Vqp1cp	denn wir haben gelernt	Zitateinleitung	-	-	-	agree	-
+14	1	עַד	עד	A	AR	bis	Einschränkung	עד eröffnet die aramäische Einschränkung עד כאן לא … אלא. Sokoloff S. 843.	-	-	resolved	-
+14	2	כָּאן	כאן	A	AD	hier	Einschränkung	כאן gehört zur aramäischen Einschränkung עד כאן לא … אלא. Sokoloff S. 843.	-	-	resolved	-
+14	3	לָא	לא	A	ATn	nicht	Restriktion mit אלא	-	-	-	agree	-
+14	4	קָאָמַר	קא/אמר	A	AT/Vqrmsa	er sagt	Prädikat mit Aspektpartikel	קא markiert das Partizip.	-	-	agree	-
+14	5	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+14	6	יוֹסֵי	יוסי	H	HNp	Jose	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יוסי	ANp	ambiguous	-
+14	7	לֹא	לא	H	HTn	nicht	Negation	-	-	-	agree	-
+14	8	יָצָא	יצא	H	HVqp3ms	er hat seine Pflicht erfüllt	Urteil über die Gültigkeit	-	-	-	agree	-
+14	9	אֶלָּא	אלא	A	AC	außer	Einschränkung	Mit der vorangehenden Verneinung „nur“.	-	-	agree	-
+14	10	גַּבֵּי	גבי	A	AR	bei	Anwendungsbereich	-	-	-	agree	-
+14	11	קְרִיאַת	קריאה	H	HNcfsc	Rezitation des	Ergänzung zu גבי	-	-	-	agree	-
+14	12	שְׁמַע	שמע	H	HVqv2ms	Schema	Titelwort des Gebets	Das Wort bezeichnet das Gebet und zitiert den Imperativ aus Dtn 6,4. Maʾagarim verzeichnet שמע in dieser Funktion als Titel.	שמע	HNp	ambiguous	-
+14	13	דְּאוֹרָיְיתָא	ד/אורייתא	A	ATr/Ncfsd	aus der Tora	Rechtsgrund der Verpflichtung	-	-	-	agree	-
+14	14	אֲבָל	אבל	H	HC	aber	Gegenüberstellung	Auch in aramäischem Kontext.	-	-	agree	-
+14	15	תְּרוּמָה	תרומה	H	HNcfsa	Hebegabe	Kontrastiertes Thema	-	-	-	agree	-
+14	16	מִשּׁוּם	משום	H	HR	wegen	Begründung	-	-	-	agree	-
+14	17	בְּרָכָה	ברכה	H	HNcfsa	des Segensspruchs	Ergänzung zu משום	-	-	-	agree	-
+14	18	הוּא	הוא	A	APp3ms	es ist	Pronominale Kopula	-	-	-	agree	-
+14	19	וּבְרָכָה	ו/ברכה	H	HC/Ncfsa	und der Segensspruch	Subjekt	-	-	-	agree	-
+14	20	דְּרַבָּנַן	ד/רבנן	A	ATr/Ncmpa	von den Weisen eingesetzt	Prädikative Herkunftsangabe	-	-	-	agree	-
+14	21	וְלָא	ו/לא	A	AC/Tn	und nicht	Negation	-	-	-	agree	-
+14	22	בִּבְרָכָה	ב/ברכה	H	HR/Ncfsa	vom Segensspruch	Ergänzung zu תליא	-	-	-	agree	-
+14	23	תַּלְיָא	תלי	A	AVqsfsa	hängt ab	Prädikat	Passivische Form zum femininen מילתא.	-	-	agree	-
+14	24	מִילְּתָא	מילתא	A	ANcfsd	die Sache	Subjekt	Gemeint ist die Gültigkeit der Absonderung.	-	-	agree	-
+15	1	וּמִמַּאי	ו/מן/מאי	A	AC/R/Pi	und woraus	Frage nach der Grundlage	-	-	-	agree	-
+15	2	דְּרַבִּי	ד/רבי	A	ATr/Ncmsa	dass Rabbi	Anschluss des Inhaltssatzes	-	-	-	agree	-
+15	3	יוֹסֵי	יוסי	H	HNp	Jose	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יוסי	ANp	ambiguous	-
+15	4	הִיא	היא	A	APp3fs	sie ist	Rückverweis auf die Lehre	Bezug auf die überlieferte Lehre.	-	-	agree	-
+15	5	דִּילְמָא	דילמא	A	AD	vielleicht	Alternative Deutung	-	-	-	agree	-
+15	6	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+15	7	יְהוּדָה	יהודה	H	HNp	Jehuda	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יהודה	ANp	ambiguous	-
+15	8	הִיא	היא	A	APp3fs	sie ist	Rückverweis auf die Lehre	Bezug auf die überlieferte Lehre.	-	-	agree	-
+15	9	וְאָמַר	ו/אמר	A	AC/Vqp3ms	und er meint	Weiterführung der Alternative	-	-	-	agree	-
+15	10	גַּבֵּי	גבי	A	AR	bei	Anwendungsbereich	-	-	-	agree	-
+15	11	קְרִיאַת	קריאה	H	HNcfsc	Rezitation des	Ergänzung zu גבי	-	-	-	agree	-
+15	12	שְׁמַע	שמע	H	HVqv2ms	Schema	Titelwort des Gebets	Das Wort bezeichnet das Gebet und zitiert den Imperativ aus Dtn 6,4. Maʾagarim verzeichnet שמע in dieser Funktion als Titel.	שמע	HNp	ambiguous	-
+15	13	נָמֵי	נמי	A	AD	auch	Hervorhebung	-	-	-	agree	-
+15	14	דִּיעֲבַד	דיעבד	A	AD	nachträglich	Geltung nach vollzogener Handlung	Sokoloff S. 839 belegt דיעבד für Berakhot 15a als Adverb. Es stammt aus einer Verbindung von ד mit dem Itpeʿel von עבד und bezeichnet den Fall nach vollzogener Handlung.	-	-	resolved	-
+15	15	אִין	אין	A	ATa	ja	Bejahendes Urteil	Aramäische Bejahung.	-	-	agree	-
+15	16	לְכַתְּחִלָּה	לכתחילה	H	HD	von vornherein	Geltung vor der Handlung	Die feste Wendung mit dem Grundwort תחילה wird als Adverb gebraucht. Sie bezeichnet die Zulässigkeit von vornherein. Vgl. Sokoloff S. 839 zu Berakhot 15a.	-	-	resolved	-
+15	17	לָא	לא	A	ATn	nein	Verneinende Antwort	-	-	-	agree	-
+15	18	תֵּדַע	ידע	H	HVqi2ms	das ersiehst du	Beweisaufforderung	-	-	-	agree	-
+15	19	דְּקָתָנֵי	ד/קא/תני	A	ATr/T/Vqrmsa	dass er lehrt	Einleitung eines Wortlautbelegs	-	-	-	agree	-
+15	21	דִּיעֲבַד	דיעבד	A	AD	nachträglich	Geltung nach vollzogener Handlung	Sokoloff S. 839 belegt דיעבד für Berakhot 15a als Adverb. Es stammt aus einer Verbindung von ד mit dem Itpeʿel von עבד und bezeichnet den Fall nach vollzogener Handlung.	-	-	resolved	-
+15	22	אִין	אין	A	ATa	ja	Bejahendes Urteil	Aramäische Bejahung.	-	-	agree	-
+15	23	לְכַתְּחִלָּה	לכתחילה	H	HD	von vornherein	Geltung vor der Handlung	Die feste Wendung mit dem Grundwort תחילה wird als Adverb gebraucht. Sie bezeichnet die Zulässigkeit von vornherein. Vgl. Sokoloff S. 839 zu Berakhot 15a.	-	-	resolved	-
+15	24	לָא	לא	A	ATn	nein	Verneinende Antwort	-	-	-	agree	-
+16	1	אָמְרִי	אמר	A	AVqrmpa	man sagt	Unpersönliche Antwortformel	Wörtlich „sie sagen“.	-	-	agree	-
+16	2	הַאי	האי	A	APdxms	dies	Vorangestelltes Thema	-	-	-	agree	-
+16	3	דְּקָתָנֵי	ד/קא/תני	A	ATr/T/Vqrmsa	dass er lehrt	Bestimmung zum vorangestellten Thema	-	-	-	agree	-
+16	5	לְהוֹדִיעֲךָ	ל/ידע	H	HR/Vhc/Sp2ms	um dich erkennen zu lassen	Zweckangabe	-	-	-	agree	-
+16	6	כֹּחוֹ	כוח	H	HNcmsc/Sp3ms	die Tragweite seiner Auffassung	Objekt des Infinitivs	Vorwegnehmendes Suffix.	-	-	agree	-
+16	7	דְרַבִּי	ד/רבי	A	ATr/Ncmsa	des Rabbi	Anschluss des Besitzers	-	-	-	agree	-
+16	8	יוֹסֵי	יוסי	H	HNp	Jose	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יוסי	ANp	ambiguous	-
+16	9	דְּאָמַר	ד/אמר	A	ATr/Vqp3ms	der sagte	Prädikat des Relativsatzes	-	-	-	agree	-
+16	10	דִּיעֲבַד	דיעבד	A	AD	nachträglich	Geltung nach vollzogener Handlung	Sokoloff S. 839 belegt דיעבד für Berakhot 15a als Adverb. Es stammt aus einer Verbindung von ד mit dem Itpeʿel von עבד und bezeichnet den Fall nach vollzogener Handlung.	-	-	resolved	-
+16	11	נָמֵי	נמי	A	AD	auch	Hervorhebung	-	-	-	agree	-
+16	12	לָא	לא	A	ATn	nein	Verneinende Antwort	-	-	-	agree	-
+16	13	דְּאִי	ד/אי	A	ATr/C	denn wenn	Einleitung der Bedingung	-	-	-	agree	-
+16	14	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+16	15	יְהוּדָה	יהודה	H	HNp	Jehuda	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יהודה	ANp	ambiguous	-
+16	16	אֲפִילּוּ	אפילו	H	HD	sogar	Hervorhebung	-	-	-	agree	-
+16	17	לְכַתְּחִלָּה	לכתחילה	H	HD	von vornherein	Geltung vor der Handlung	Die feste Wendung mit dem Grundwort תחילה wird als Adverb gebraucht. Sie bezeichnet die Zulässigkeit von vornherein. Vgl. Sokoloff S. 839 zu Berakhot 15a.	-	-	resolved	-
+16	18	נָמֵי	נמי	A	AD	auch	Hervorhebung	-	-	-	agree	-
+16	19	יָצָא	יצא	H	HVqp3ms	er hat seine Pflicht erfüllt	Urteil über die Gültigkeit	-	-	-	agree	-
+17	1	בְּמַאי	ב/מאי	A	AR/Pi	nach wessen Ansicht	Frage nach der Zuordnung	-	-	-	agree	-
+17	2	אוֹקִימְתָּא	קום	A	AVap2ms	hast du sie eingeordnet	Frageprädikat	Afʿel, bezogen auf die Lehre von der Hebegabe.	-	-	agree	-
+17	3	כְּרַבִּי	כ/רבי	H	HR/Ncmsa	gemäß Rabbi	Zuordnung der Lehre	-	-	-	agree	-
+17	4	יוֹסֵי	יוסי	H	HNp	Jose	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יוסי	ANp	ambiguous	-
+17	5	וְאֶלָּא	ו/אלא	A	AC/C	aber dann	Einleitung der Gegenfrage	-	-	-	agree	-
+17	6	הָא	הא	A	APdxfs	diese Lehre	Thema der Gegenfrage	-	-	-	agree	-
+17	7	דְתַנְיָא	ד/תני	A	ATr/Vqsfsa	was gelehrt wurde	Einleitung der Baraita	Baraita.	-	-	agree	-
+17	8	לֹא	לא	H	HTn	nicht	Negation	-	-	-	agree	-
+17	9	יְבָרֵךְ	ברך	H	HVpi3ms	er soll sprechen	Verneinte Anweisung	-	-	-	agree	-
+17	10	אָדָם	אדם	H	HNcmsa	ein Mensch	Subjekt	-	-	-	agree	-
+17	11	בִּרְכַּת	ברכה	H	HNcfsc	den Segen über	Objekt	-	-	-	agree	-
+17	12	הַמָּזוֹן	ה/מזון	H	HTd/Ncmsa	die Speise	Genitivattribut	-	-	-	agree	-
+17	13	בְּלִבּוֹ	ב/לב	H	HR/Ncmsc/Sp3ms	in seinem Herzen	Art des Betens	Ohne hörbares Sprechen.	-	-	agree	-
+17	14	וְאִם	ו/אם	H	HC/C	und wenn	Bedingung	-	-	-	agree	-
+17	15	בֵּירַךְ	ברך	H	HVpp3ms	er den Segen sprach	Prädikat der Bedingung	-	-	-	agree	-
+17	16	יָצָא	יצא	H	HVqp3ms	er hat seine Pflicht erfüllt	Urteil über die Gültigkeit	-	-	-	agree	-
+18	1	מַנִּי	מני	A	APi	wessen Lehre ist es	Frage nach dem Urheber	מני ist das zusammengezogene Fragepronomen aus מאן היא. Gefragt ist die Zuschreibung der eben zitierten Lehre. Sokoloff S. 637.	-	-	resolved	-
+18	2	לָא	לא	A	ATn	weder	Verneinung der ersten Zuordnung	-	-	-	agree	-
+18	3	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+18	4	יוֹסֵי	יוסי	H	HNp	Jose	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יוסי	ANp	ambiguous	-
+18	5	וְלָא	ו/לא	A	AC/Tn	noch	Verneinung der zweiten Zuordnung	-	-	-	agree	-
+18	6	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+18	7	יְהוּדָה	יהודה	H	HNp	Jehuda	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יהודה	ANp	ambiguous	-
+18	8	דְּאִי	ד/אי	A	ATr/C	denn wenn	Einleitung der Bedingung	-	-	-	agree	-
+18	9	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+18	10	יְהוּדָה	יהודה	H	HNp	Jehuda	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יהודה	ANp	ambiguous	-
+18	11	הָא	הא	A	ATm	doch	Hinweispartikel	-	-	-	agree	-
+18	12	אָמַר	אמר	A	AVqp3ms	sagte	Rückverweis auf die Auffassung	Auch hebräisch lesbar.	-	-	agree	-
+18	13	לְכַתְּחִלָּה	לכתחילה	H	HD	von vornherein	Geltung vor der Handlung	Die feste Wendung mit dem Grundwort תחילה wird als Adverb gebraucht. Sie bezeichnet die Zulässigkeit von vornherein. Vgl. Sokoloff S. 839 zu Berakhot 15a.	-	-	resolved	-
+18	14	נָמֵי	נמי	A	AD	auch	Hervorhebung	-	-	-	agree	-
+18	15	יָצָא	יצא	H	HVqp3ms	er hat seine Pflicht erfüllt	Urteil über die Gültigkeit	-	-	-	agree	-
+18	16	אִי	אי	A	AC	wenn	Bedingung	-	-	-	agree	-
+18	17	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+18	18	יוֹסֵי	יוסי	H	HNp	Jose	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יוסי	ANp	ambiguous	-
+18	19	דִּיעֲבַד	דיעבד	A	AD	nachträglich	Geltung nach vollzogener Handlung	Sokoloff S. 839 belegt דיעבד für Berakhot 15a als Adverb. Es stammt aus einer Verbindung von ד mit dem Itpeʿel von עבד und bezeichnet den Fall nach vollzogener Handlung.	-	-	resolved	-
+18	20	נָמֵי	נמי	A	AD	auch	Hervorhebung	-	-	-	agree	-
+18	21	לָא	לא	A	ATn	nein	Verneinende Antwort	-	-	-	agree	-
+19	1	אֶלָּא	אלא	A	AC	vielmehr	Einleitung der Folgerung	-	-	-	agree	-
+19	2	מַאי	מאי	A	APi	was	Frageprädikat	-	-	-	agree	-
+19	3	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+19	4	יְהוּדָה	יהודה	H	HNp	Jehuda	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יהודה	ANp	ambiguous	-
+19	5	וְדִיעֲבַד	ו/דיעבד	A	AC/D	und nachträglich	Geltung nach vollzogener Handlung	ו verbindet die Aussage mit dem adverbialen Ausdruck דיעבד. Gemeint ist die Gültigkeit nach vollzogener Handlung. Sokoloff S. 839.	-	-	resolved	-
+19	6	אִין	אין	A	ATa	ja	Bejahendes Urteil	Aramäische Bejahung.	-	-	agree	-
+19	7	לְכַתְּחִלָּה	לכתחילה	H	HD	von vornherein	Geltung vor der Handlung	Die feste Wendung mit dem Grundwort תחילה wird als Adverb gebraucht. Sie bezeichnet die Zulässigkeit von vornherein. Vgl. Sokoloff S. 839 zu Berakhot 15a.	-	-	resolved	-
+19	8	לָא	לא	A	ATn	nein	Verneinende Antwort	-	-	-	agree	-
+20	1	אֶלָּא	אלא	A	AC	aber dann	Einleitung der Gegenfrage	-	-	-	agree	-
+20	2	הָא	הא	A	APdxfs	diese Lehre	Thema der Gegenfrage	-	-	-	agree	-
+20	3	דְתָנֵי	ד/תני	A	ATr/Vqrmsa	was lehrt	Prädikat des Relativsatzes	-	-	-	agree	-
+20	4	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+20	5	יְהוּדָה	יהודה	H	HNp	Jehuda	Überlieferer	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יהודה	ANp	ambiguous	-
+20	6	בְּרֵיהּ	בר	A	ANcmsc/Sp3ms	sein Sohn	Apposition mit vorweggenommenem Besitzersuffix	Vorwegnehmendes Suffix.	-	-	agree	-
+20	7	דְּרַבִּי	ד/רבי	A	ATr/Ncmsa	des Rabbi	Anschluss des Vaters	-	-	-	agree	-
+20	8	שִׁמְעוֹן	שמעון	H	HNp	Schimon	Vatername	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	שמעון	ANp	ambiguous	-
+20	9	בֶּן	בן	H	HNcmsc	Sohn von	Patronym	-	-	-	agree	-
+20	10	פַּזִּי	פזי	H	HNp	Pasi	Vatername	-	-	-	agree	-
+20	11	חֵרֵשׁ	חרש	H	HAamsa	ein Gehörloser	Subjekt	Maʾagarim führt die Bezeichnung für den gehörlosen Menschen als חֵרֵשׁ. Die Variante חירש ist eine alternative Schreibung.	-	-	resolved	-
+20	12	הַמְדַבֵּר	ה/דבר	H	HTd/Vprmsa	der spricht	Attribut zu חרש	-	-	-	agree	-
+20	13	וְאֵינוֹ	ו/אין	H	HC/Tn/Sp3ms	und der nicht	Negation zum zweiten Attribut	-	-	-	agree	-
+20	14	שׁוֹמֵעַ	שמע	H	HVqrmsa	hört	Negiertes zweites Attribut	-	-	-	agree	-
+20	15	תּוֹרֵם	תרם	H	HVqrmsa	darf die Hebegabe absondern	Prädikat	-	-	-	agree	-
+20	16	לְכַתְּחִלָּה	לכתחילה	H	HD	von vornherein	Geltung vor der Handlung	Die feste Wendung mit dem Grundwort תחילה wird als Adverb gebraucht. Sie bezeichnet die Zulässigkeit von vornherein. Vgl. Sokoloff S. 839 zu Berakhot 15a.	-	-	resolved	-
+20	17	מַנִּי	מני	A	APi	wessen Lehre ist es	Frage nach dem Urheber	מני ist das zusammengezogene Fragepronomen aus מאן היא. Gefragt ist die Zuschreibung der eben zitierten Lehre. Sokoloff S. 637.	-	-	resolved	-
+21	1	לָא	לא	A	ATn	weder	Verneinung der ersten Zuordnung	-	-	-	agree	-
+21	2	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+21	3	יְהוּדָה	יהודה	H	HNp	Jehuda	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יהודה	ANp	ambiguous	-
+21	4	וְלָא	ו/לא	A	AC/Tn	noch	Verneinung der zweiten Zuordnung	-	-	-	agree	-
+21	5	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+21	6	יוֹסֵי	יוסי	H	HNp	Jose	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יוסי	ANp	ambiguous	-
+21	7	אִי	אי	A	AC	wenn	Bedingung	-	-	-	agree	-
+21	8	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+21	9	יְהוּדָה	יהודה	H	HNp	Jehuda	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יהודה	ANp	ambiguous	-
+21	10	הָא	הא	A	ATm	doch	Hinweispartikel	-	-	-	agree	-
+21	11	אָמַר	אמר	A	AVqp3ms	sagte	Rückverweis auf die Auffassung	Auch hebräisch lesbar.	-	-	agree	-
+21	12	דִּיעֲבַד	דיעבד	A	AD	nachträglich	Geltung nach vollzogener Handlung	Sokoloff S. 839 belegt דיעבד für Berakhot 15a als Adverb. Es stammt aus einer Verbindung von ד mit dem Itpeʿel von עבד und bezeichnet den Fall nach vollzogener Handlung.	-	-	resolved	-
+21	13	אִין	אין	A	ATa	ja	Bejahendes Urteil	Aramäische Bejahung.	-	-	agree	-
+21	14	לְכַתְּחִלָּה	לכתחילה	H	HD	von vornherein	Geltung vor der Handlung	Die feste Wendung mit dem Grundwort תחילה wird als Adverb gebraucht. Sie bezeichnet die Zulässigkeit von vornherein. Vgl. Sokoloff S. 839 zu Berakhot 15a.	-	-	resolved	-
+21	15	לָא	לא	A	ATn	nein	Verneinende Antwort	-	-	-	agree	-
+21	16	אִי	אי	A	AC	wenn	Bedingung	-	-	-	agree	-
+21	17	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+21	18	יוֹסֵי	יוסי	H	HNp	Jose	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יוסי	ANp	ambiguous	-
+21	19	הָא	הא	A	ATm	doch	Hinweispartikel	-	-	-	agree	-
+21	20	אָמַר	אמר	A	AVqp3ms	sagte	Rückverweis auf die Auffassung	Auch hebräisch lesbar.	-	-	agree	-
+21	21	דִּיעֲבַד	דיעבד	A	AD	nachträglich	Geltung nach vollzogener Handlung	Sokoloff S. 839 belegt דיעבד für Berakhot 15a als Adverb. Es stammt aus einer Verbindung von ד mit dem Itpeʿel von עבד und bezeichnet den Fall nach vollzogener Handlung.	-	-	resolved	-
+21	22	נָמֵי	נמי	A	AD	auch	Hervorhebung	-	-	-	agree	-
+21	23	לָא	לא	A	ATn	nein	Verneinende Antwort	-	-	-	agree	-
+22	1	אֶלָּא	אלא	A	AC	vielmehr	Einleitung der Folgerung	-	-	-	agree	-
+22	2	לְעוֹלָם	ל/עולם	H	HR/Ncmsa	nach wie vor	Bestätigung der Zuordnung	Festhalten an der ursprünglichen Zuordnung.	-	-	agree	-
+22	3	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+22	4	יְהוּדָה	יהודה	H	HNp	Jehuda	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יהודה	ANp	ambiguous	-
+22	5	וַאֲפִילּוּ	ו/אפילו	H	HC/D	und sogar	Hervorhebung	-	-	-	agree	-
+22	6	לְכַתְּחִלָּה	לכתחילה	H	HD	von vornherein	Geltung vor der Handlung	Die feste Wendung mit dem Grundwort תחילה wird als Adverb gebraucht. Sie bezeichnet die Zulässigkeit von vornherein. Vgl. Sokoloff S. 839 zu Berakhot 15a.	-	-	resolved	-
+22	7	נָמֵי	נמי	A	AD	auch	Hervorhebung	-	-	-	agree	-
+22	8	וְלָא	ו/לא	A	AC/Tn	und nicht	Negation	-	-	-	agree	-
+22	9	קַשְׁיָא	קשי	A	AAafsa	ist widersprüchlich	Prädikat der Schwierigkeit	Sokoloff S. 1049 führt לא קשיא beim Adjektiv. Die feminine Form kann auch als Peʿal-Partizip erklärt werden. Gemeint ist die Auflösung eines Widerspruchs.	קשי	AVqrfsa	ambiguous	-
+22	10	הָא	הא	A	APdxfs	dies	Subjekt	-	-	-	agree	-
+22	11	דִידֵיהּ	דידיה	A	APp3ms	ist seine eigene Ansicht	Possessivprädikat	Das selbständige Possessivpronomen weist auf die eigene Auffassung Rabbi Jehudas. Die folgende Aussage betrifft seinen Lehrer. Siegal S. 108–109 und Sokoloff S. 1053.	-	-	resolved	-
+22	12	הָא	הא	A	APdxfs	dies	Subjekt	-	-	-	agree	-
+22	13	דְרַבֵּיהּ	ד/רב	A	ATr/Ncmsc/Sp3ms	ist die seines Lehrers	Possessivprädikat	-	-	-	agree	-
+22	14	דִּתְנַן	ד/תני	A	ATr/Vqp1cp	wie wir gelernt haben	Zitateinleitung	Die folgende Baraita steht auch in Berakhot 15b, Abschnitt 10. Dort lautet die Einleitung דתניא.	-	-	agree	-
+22	15	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+22	16	יְהוּדָה	יהודה	H	HNp	Jehuda	Sprecher	-	-	-	agree	-
+22	17	אוֹמֵר	אמר	H	HVqrmsa	sagt	Redeverb	-	-	-	agree	-
+22	18	מִשּׁוּם	משום	H	HR	im Namen von	Einleitung der Quellenangabe	-	-	-	agree	-
+22	19	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+22	20	אֶלְעָזָר	אלעזר	H	HNp	Eleasar	Gewährsmann	-	-	-	agree	-
+22	21	בֶּן	בן	H	HNcmsc	Sohn von	Patronym	-	-	-	agree	-
+22	22	עֲזַרְיָה	עזריה	H	HNp	Asarja	Vatername	-	-	-	agree	-
+22	23	הַקּוֹרֵא	ה/קרא	H	HTd/Vqrmsa	wer liest	Subjekt	-	-	-	agree	-
+22	24	אֶת	את	H	HTo	Akkusativzeichen	Objektmarkierung	-	-	-	agree	-
+22	25	שְׁמַע	שמע	H	HVqv2ms	Schema	Titelwort des Gebets	Das Wort bezeichnet das Gebet und zitiert den Imperativ aus Dtn 6,4. Maʾagarim verzeichnet שמע in dieser Funktion als Titel.	שמע	HNp	ambiguous	-
+22	26	צָרִיךְ	צריך	H	HAamsa	muss	Prädikat der Verpflichtung	-	-	-	agree	-
+22	27	שֶׁיַּשְׁמִיעַ	ש/שמע	H	HTr/Vhi3ms	es hören lassen	Inhalt der Verpflichtung	-	-	-	agree	-
+22	28	לְאׇזְנוֹ	ל/אוזן	H	HR/Ncfsc/Sp3ms	sein Ohr	Empfänger des Hörbaren	-	-	-	agree	-
+22	29	שֶׁנֶּאֱמַר	ש/אמר	H	HTr/VNp3ms	wie es heißt	Einleitung des Schriftbelegs	-	-	-	agree	-
+22	30	שְׁמַע	שמע	H	HVqv2ms	höre	Zitatwort	Hier beginnt das wörtliche Zitat aus Dtn 6,4. In der Parallele auf 15b endet das Zitat bereits nach ישראל.	-	-	agree	-
+22	31	יִשְׂרָאֵל	ישראל	H	HNp	Israel	Anrede	-	-	-	agree	-
+22	32	ה׳	יהוה	H	HNp	der Ewige	Subjekt	Gottesname abgekürzt.	-	-	agree	-
+22	33	אֱלֹהֵינוּ	אלהים	H	HNcmpc/Sp1cp	unser Gott	Prädikatsnomen	Morphologisch Plural, hier Singular.	-	-	agree	-
+22	34	ה׳	יהוה	H	HNp	der Ewige	Wiederaufgenommenes Subjekt	Gottesname abgekürzt.	-	-	agree	-
+22	35	אֶחָד״	אחד	H	HAcmsa	einer	Prädikatszahlwort	-	-	-	agree	-
+22	36	אָמַר	אמר	H	HVqp3ms	sagte	Redeeinleitung	-	-	-	agree	-
+22	37	לוֹ	ל	H	HR/Sp3ms	ihm	Adressat	-	-	-	agree	-
+22	38	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+22	39	מֵאִיר	מאיר	H	HNp	Meïr	Sprecher	-	-	-	agree	-
+22	40	הֲרֵי	הרי	H	HTm	siehe	Einleitung des Gegenbelegs	-	-	-	agree	-
+22	41	הוּא	הוא	H	HPp3ms	er	Subjekt der Zitierformel	Verweis auf den Schrifttext.	-	-	agree	-
+22	42	אוֹמֵר	אמר	H	HVqrmsa	sagt	Redeeinleitung	-	-	-	agree	-
+22	43	אֲשֶׁר	אשר	H	HTr	die	Einleitung des Relativsatzes	Bezugswort „Worte“ im ausgelassenen Anfang von Dtn 6,6.	-	-	agree	-
+22	44	אָנֹכִי	אנכי	H	HPp1cs	ich	Subjekt	-	-	-	agree	-
+22	45	מְצַוְּךָ	צוה	H	HVprmsc/Sp2ms	dir gebiete	Prädikat des Relativsatzes	Dtn 6,6 nach OSHB.	-	-	agree	-
+22	46	הַיּוֹם	ה/יום	H	HTd/Ncmsa	heute	Zeitangabe	-	-	-	agree	-
+22	47	עַל	על	H	HR	auf	Einleitung der Ortsangabe	-	-	-	agree	-
+22	48	לְבָבֶךָ״	לבב	H	HNcmsc/Sp2ms	deinem Herzen	Ergänzung zu על	-	-	-	agree	-
+22	49	אַחַר	אחר	H	HR	nach	Maßstab	-	-	-	agree	-
+22	50	כַּוָּנַת	כוונה	H	HNcfsc	der Ausrichtung	Präpositionsergänzung	-	-	-	agree	-
+22	51	הַלֵּב	ה/לב	H	HTd/Ncmsa	des Herzens	Genitivattribut	-	-	-	agree	-
+22	52	הֵן	הן	H	HPp3fp	sie	Hervorhebung	Rabbinisches הן mit Bezug auf das maskuline הדברים. Maʾagarim verzeichnet die Form unter הם.	-	-	agree	-
+22	53	הֵן	הן	H	HPp3fp	gerade sie	verstärkende Wiederholung	Die Verdoppelung hebt die Aussage hervor. Vgl. Berakhot 15b, Abschnitt 10.	-	-	agree	-
+22	54	הַדְּבָרִים	ה/דבר	H	HTd/Ncmpa	die Worte	Subjekt	Gemeint ist, dass die innere Ausrichtung entscheidet.	-	-	agree	-
+23	1	הַשְׁתָּא	השתא	A	AD	jetzt	Zeitlicher Ausgangspunkt der Folgerung	-	-	-	agree	-
+23	2	דְּאָתֵית	ד/אתי	A	ATr/Vqp2ms	da du gelangt bist	Prädikat des Temporalsatzes	Die Endung ת bezeichnet hier den Gesprächspartner. Sokoloff S. 176 belegt die ganze Wendung in Berakhot 15a.	-	-	agree	-
+23	3	לְהָכִי	ל/הכי	A	AR/D	zu diesem Punkt	Ziel der Argumentation	-	-	-	agree	-
+23	4	אֲפִילּוּ	אפילו	A	AD	selbst wenn	Konzessive Einleitung	אפילו eröffnet zusammen mit תימא eine aramäische Einräumung. Das Adverb ist auch hebräisch gebräuchlich.	אפילו	HD	ambiguous	-
+23	5	תֵּימָא	אמר	A	AVqi2ms	du sagst	Prädikat des Einräumungssatzes	-	-	-	agree	-
+23	6	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+23	7	יְהוּדָה	יהודה	H	HNp	Jehuda	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יהודה	ANp	ambiguous	-
+23	8	כְּרַבֵּיהּ	כ/רב	A	AR/Ncmsc/Sp3ms	wie sein Lehrer	Vergleichsmaßstab	-	-	-	agree	-
+23	9	סְבִירָא	סבר	A	AVqsfsa	gilt es als richtig	Prädikat	Mit ליה für die Übereinstimmung mit der Auffassung des Lehrers. Sokoloff S. 1053 zu Berakhot 15a.	-	-	agree	-
+23	10	לֵיהּ	ל	A	AR/Sp3ms	ihm	Träger der Auffassung	-	-	-	agree	-
+23	11	וְלָא	ו/לא	A	AC/Tn	und nicht	Negation	-	-	-	agree	-
+23	12	קַשְׁיָא	קשי	A	AAafsa	ist widersprüchlich	Prädikat der Schwierigkeit	Sokoloff S. 1049 führt לא קשיא beim Adjektiv. Die feminine Form kann auch als Peʿal-Partizip erklärt werden. Gemeint ist die Auflösung eines Widerspruchs.	קשי	AVqrfsa	ambiguous	-
+23	13	הָא	הא	A	APdxfs	diese Lehre	Erste Zuordnung	-	-	-	agree	-
+23	14	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+23	15	מֵאִיר	מאיר	H	HNp	Meïr	Vertreter der ersten Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	מאיר	ANp	ambiguous	-
+23	16	הָא	הא	A	APdxfs	jene Lehre	Zweite Zuordnung	-	-	-	agree	-
+23	17	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+23	18	יְהוּדָה	יהודה	H	HNp	Jehuda	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יהודה	ANp	ambiguous	-
+24	1	תְּנַן	תני	A	AVqp1cp	wir haben gelernt	Zitateinleitung	Kontrahiertes תנן.	-	-	agree	-
+24	2	הָתָם	התם	A	AD	dort	Verweis auf einen anderen Traktat	-	-	-	agree	-
+25	1	מַאן	מאן	A	APi	wer	Fragendes Subjekt	-	-	-	agree	-
+25	2	תָּנָא	תנא	A	ANcmsd	der Lehrer	Prädikatsnomen	Die Punktierung legt das Nomen „Lehrer“ nahe. Die parallele Frage in Abschnitt 12 lässt auch „wer lehrte“ zu.	תני	AVqp3ms	ambiguous	-
+25	3	חֵרֵשׁ	חרש	H	HAamsa	ein Gehörloser	Vorangesetztes Thema	Maʾagarim führt die Bezeichnung für den gehörlosen Menschen als חֵרֵשׁ. Die Variante חירש ist eine alternative Schreibung.	-	-	resolved	-
+25	4	דִּיעֲבַד	דיעבד	A	AD	nachträglich	Geltung nach vollzogener Handlung	Sokoloff S. 839 belegt דיעבד für Berakhot 15a als Adverb. Es stammt aus einer Verbindung von ד mit dem Itpeʿel von עבד und bezeichnet den Fall nach vollzogener Handlung.	-	-	resolved	-
+25	5	נָמֵי	נמי	A	AD	auch	Hervorhebung	-	-	-	agree	-
+25	6	לָא	לא	A	ATn	nein	Verneinende Antwort	-	-	-	agree	-
+25	7	אָמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	Die Redeeinleitung erlaubt eine aramäische und eine hebräische Lesung. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous	-
+25	8	רַב	רב	A	ANcmsa	Rav	Titel	רב ist der aramäische Titel vor dem Namen des babylonischen Gelehrten.	-	-	resolved	-
+25	9	מַתְנָה	מתנה	A	ANp	Matna	Sprecher	Die Namensform mit der Endung א oder ה folgt dem aramäischen Titel רב in der aramäischen Diskussion.	-	-	resolved	-
+25	10	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+25	11	יוֹסֵי	יוסי	H	HNp	Jose	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יוסי	ANp	ambiguous	-
+25	12	הִיא	היא	A	APp3fs	sie ist	Rückverweis auf die Lehre	Bezug auf die überlieferte Lehre.	-	-	agree	-
+25	13	דִּתְנַן	ד/תני	A	ATr/Vqp1cp	denn wir haben gelernt	Zitateinleitung	-	-	-	agree	-
+26	1	מִמַּאי	מן/מאי	A	AR/Pi	woraus	Frage nach der Grundlage	-	-	-	agree	-
+26	2	דְּרַבִּי	ד/רבי	A	ATr/Ncmsa	dass Rabbi	Anschluss des Inhaltssatzes	-	-	-	agree	-
+26	3	יוֹסֵי	יוסי	H	HNp	Jose	Vertreter der Auffassung	Der Name folgt auf den hebräischen Titel רבי im aramäischen Gespräch. Der Name selbst lässt auch eine aramäische Zuordnung zu.	יוסי	ANp	ambiguous	-
+26	4	הִיא	היא	A	APp3fs	sie ist	Rückverweis auf die Lehre	Bezug auf die überlieferte Lehre.	-	-	agree	-
+26	5	וְדִיעֲבַד	ו/דיעבד	A	AC/D	und nachträglich	Geltung nach vollzogener Handlung	ו verbindet die Aussage mit dem adverbialen Ausdruck דיעבד. Gemeint ist die Gültigkeit nach vollzogener Handlung. Sokoloff S. 839.	-	-	resolved	-
+26	6	נָמֵי	נמי	A	AD	auch	Hervorhebung	-	-	-	agree	-
+26	7	לָא	לא	A	ATn	nein	Verneinende Antwort	-	-	-	agree	-

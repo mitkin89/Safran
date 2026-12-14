@@ -1,0 +1,148 @@
+'use strict';
+
+const {test} = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+
+const app = path.join(__dirname, '..');
+const window = {Morph:require('../morph.js'), BavliMorph:require('../bavli-core.js')};
+function script(file) {
+  return vm.runInNewContext(fs.readFileSync(path.join(app,file),'utf8'),{window,URL,URLSearchParams});
+}
+script('library-midrash-rabbah.js');
+script('rabbinic-lemmas.js');
+script('bavli-maagarim/berakhot.js');
+script('bavli-context/berakhot.js');
+script('gemara/berakhot.js');
+const book = window.BAVLI_BOOKS.Berakhot;
+const cards = window.MidrashRabbah;
+function at(addr, index, word, edition = book) {
+  const record = book.units[addr][2].find(r=>r[0]===index);
+  return cards.card(edition,record,null,'local',word,[addr,index]);
+}
+
+test('Berakhot 11a keeps the language notice, lexical role, witness, and alternative',()=>{
+  const said = at('[20,0]',5,'מְפָרְשִׁי');
+  assert.match(said.badge,/KI-Lesungen/);
+  assert.match(said.analyses[0].description,/Pa‘el.*Partizip.*Pl.*Prädikat/);
+  assert.ok(said.maagarim.links.length);
+  const derivation = at('[20,4]',1,'מַשְׁמַע');
+  assert.equal(derivation.status,'ambiguous');
+  assert.equal(derivation.analyses.filter(a=>a.gemara).length,2);
+  assert.equal(derivation.analyses[0].lemma,'שמע');
+  assert.equal(derivation.analyses[1].lemma,'משמע');
+});
+
+test('wrong edition, wrong pointing, and Mishnah are excluded from the supplement',()=>{
+  const has = (a,i,w,b) => at(a,i,w,b).analyses.some(x=>x.gemara);
+  assert.ok(!has('[20,0]',5,'מְפָרְשִׁי',{...book,textHash:'wrong'}));
+  assert.ok(!has('[20,0]',5,'מפרשי'));
+  assert.ok(!has('[20,0]',5,'מְפָרְשֵׁי'));
+  assert.ok(!has('[20,23]',2,'מְבָרֵךְ'));
+  assert.ok(!has('[21,20]',1,'בְּרָכָה'));
+  assert.ok(!has('[22,9]',30,'עַל'));
+  assert.ok(!has('[23,22]',0,'מַתְנִי׳'));
+  assert.ok(!has('[20,0]',0,'גְּמָ׳'));
+});
+
+test('every Gemara supplement fits its tractate and reviewed labels are position-specific',()=>{
+  const files=fs.readdirSync(path.join(app,'gemara')).filter(name=>name.endsWith('.js'));
+  assert.equal(files.length,37);
+  let checked=0;
+  for (const file of files) {
+    const data=script('gemara/'+file);
+    script('bavli-maagarim/'+file);
+    const original=window.BAVLI_BOOKS[data.title];
+    assert.equal(data.textHash,original.textHash);
+    for(const [address,ids] of Object.entries(data.units)){
+      assert.equal(ids.length,original.units[address][0]);
+      const page=JSON.parse(address)[0];
+      for(const id of ids) {
+        if(!id)continue;
+        const [w,status,analyses]=data.readings[id];
+        assert.ok(w && data.labels[status] && analyses.length);
+        if(['resolved','agree','partial','ambiguous'].includes(status)){
+          assert.equal(data.title,'Berakhot');
+          assert.ok(page>=20 && page<=33);
+          checked++;
+        }
+      }
+    }
+  }
+  assert.equal(checked,6523);
+});
+
+test('Berakhot keeps the object suffix in the first quotation only',()=>{
+  const a=at('[27,12]',12,'וּקְשַׁרְתָּם״').analyses[0];
+  const b=at('[27,12]',27,'וּקְשַׁרְתֶּם״').analyses[0];
+  assert.equal(a.morph,'HC/Vqq2ms/Sp3mp');
+  assert.match(a.description,/Pronominalsuffix/);
+  assert.match(a.note,/Dtn 6,8/);
+  assert.equal(b.morph,'HC/Vqq2mp');
+  assert.doesNotMatch(b.description,/Pronominalsuffix/);
+  assert.match(b.note,/Dtn 11,18/);
+  const c=at('[25,18]',41,'דְּאָמְרַתְּ').analyses;
+  assert.match(c[0].description,/Subjektklitikon.*2\. Pers/);
+  assert.doesNotMatch(c[1].description,/Subjektklitikon/);
+});
+
+test('Berakhot masks resumptions of the Mishnah and keeps the separate baraita',()=>{
+  for (const [address,indices] of [
+      ['[24,28]',[5,8]],['[25,25]',[0,2]],['[25,26]',[21,25]],['[25,28]',[4,34]],
+      ['[26,0]',[0,7]],['[26,12]',[3,7]],['[27,10]',[0,9]],['[28,10]',[2,11]],
+      ['[29,4]',[12,41]],['[30,19]',[0,3]],['[31,8]',[0,3]],['[32,7]',[37,44]],
+      ['[33,6]',[16,46]],['[33,15]',[1,2]]]){
+    for (const i of indices) assert.ok(!window.GEMARA_CARDS.Berakhot.units[address]?.[i],address+' '+i);
+  }
+  assert.ok(window.GEMARA_CARDS.Berakhot.units['[26,1]'][0]);
+  assert.ok(window.GEMARA_CARDS.Berakhot.units['[28,21]'][14]);
+});
+
+test('previously unresolved pilot entries keep their separate review status',()=>{
+  const x=at('[8,3]',28,'וְאִיתֵּימָא');
+  assert.match(x.badge,/Pilot/);
+  assert.equal(x.status,'ambiguous');
+  assert.deepEqual(Array.from(x.analyses.filter(a=>a.gemara),a=>a.morph),['AC/Vip3ms','AC/T']);
+});
+
+test('Berakhot covers every retained word from 2a to 64a with a gloss and morphology',()=>{
+  const data = window.GEMARA_CARDS.Berakhot;
+  const pages = new Set();
+  let n = 0;
+  for (const [address,ids] of Object.entries(data.units)) {
+    const page = JSON.parse(address)[0];
+    for (const id of ids) {
+      if (!id) continue;
+      const [word,status,options] = data.readings[id];
+      const [lemma,morph,source,gloss] = options[0];
+      assert.ok(word && lemma && /^[AH].+/.test(morph) && source && gloss && data.labels[status],address);
+      pages.add(page);
+      n++;
+    }
+  }
+  assert.equal(n,66587);
+  assert.deepEqual([...pages].sort((a,b)=>a-b),Array.from({length:125},(_,i)=>i+2));
+});
+
+test('Berakhot distinguishes sentence readings, form comparisons and the final page',()=>{
+  assert.equal(at('[34,0]',8,'שְׁמַע').analyses[0].gloss,'Schma');
+  const noise = at('[76,9]',21,'תּוֹךְ').analyses[0];
+  assert.match(noise.description,/Interjektion.*Brodeln/);
+  const entered = at('[123,3]',2,'עָל');
+  assert.match(entered.badge,/Vergleich/);
+  assert.equal(entered.analyses[0].lemma,'עלל');
+  const last = at('[126,0]',1,'פְּעֻלְּתַי');
+  assert.match(last.badge,/KI-Formanalyse/);
+  assert.equal(last.analyses[0].gloss,'Peulletai');
+});
+
+test('Berakhot keeps the original gaps in short and cross-page quotations',()=>{
+  const data = window.GEMARA_CARDS.Berakhot;
+  for (const [addr,start,end] of [['[56,5]',4,9],['[65,25]',1,4],['[102,18]',15,20],
+      ['[103,0]',1,9],['[123,3]',32,53],['[124,23]',41,50],['[125,18]',22,38]]) {
+    for(let i=start-1;i<end;i++) assert.ok(!data.units[addr]?.[i],addr+' '+i);
+  }
+  for(const i of [30,53]) assert.ok(data.units['[123,3]'][i]);
+});

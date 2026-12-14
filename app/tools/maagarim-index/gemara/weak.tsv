@@ -1,0 +1,726 @@
+page	class	stem	form	subject	object	root	pattern	note
+306	I-n	Pe	prefix	1cs	-	נפק	איפוק	Beispielform
+306	I-n	Pe	prefix	1cs	-	נדר	אידר	Beispielform
+306	I-n	Pe	prefix	1cs	-	נטר	אינטר	Beispielform
+306	I-n	Pe	prefix	1cs	-	נסב	אינסיב	Beispielform
+306	I-n	Pe	prefix	2ms	-	נסב	תינסוב	Beispielform
+306	I-n	Pe	prefix	2ms	-	נסב	תינסיב	Beispielform
+306	I-n	Pe	prefix	2ms	-	נסב	תסב	Beispielform
+306	I-n	Pe	prefix	2ms	-	נהג	תינהוג	Beispielform
+306	I-n	Pe	prefix	2fs	-	נסב	תסבין	Beispielform
+306	I-n	Pe	prefix	3ms	-	נפל	לינפול	Beispielform
+306	I-n	Pe	prefix	3ms	-	נפל	ליפול	Beispielform
+306	I-n	Pe	prefix	3ms	-	נפח	לינפח	Beispielform
+306	I-n	Pe	prefix	3ms	-	נקט	נקוט	Schreibvariante aus Klammernotation
+306	I-n	Pe	prefix	3ms	-	נקט	ניקוט	Schreibvariante aus Klammernotation
+306	I-n	Pe	prefix	3ms	-	נקט	לקוט	Schreibvariante aus Klammernotation
+306	I-n	Pe	prefix	3ms	-	נקט	ליקוט	Schreibvariante aus Klammernotation
+306	I-n	Pe	prefix	3ms	-	נסח	ניסח	Beispielform
+306	I-n	Pe	prefix	3fs	-	נפל	תיפול	Beispielform
+306	I-n	Pe	prefix	3fs	-	נפק	תינפוק	Beispielform
+306	I-n	Pe	prefix	1cp	-	נתן	ניתין	Beispielform
+306	I-n	Pe	prefix	1cp	-	נתן	ליתין	Beispielform
+306	I-n	Pe	prefix	1cp	-	נטר	נינטר	Beispielform
+306	I-n	Pe	prefix	1cp	-	נפק	ניפוק	Beispielform
+306	I-n	Pe	prefix	2mp	-	נסב	תסבון	Beispielform
+306	I-n	Pe	prefix	3mp	-	נקט	נינקטו	Beispielform
+306	I-n	Pe	prefix	3mp	-	נתן	ליתנון	Beispielform
+306	I-n	Pe	prefix	3mp	-	נפק	ליפקו	Beispielform
+306	I-n	Pe	prefix	3mp	-	נפק	לינפקון	Beispielform
+306	I-n	Pe	prefix	3fp	-	נפק	לינפקון	Beispielform
+306	I-n	Pe	prefix	3fp	-	נפק	לינפקן	Beispielform
+306	I-n	Pe	prefix	3fp	-	נפק	ליפקה	Beispielform
+306	I-n	Pe	prefix	3fp	-	נפק	לינפקא	Beispielform
+306	I-n	Pe	imperative	2ms	-	נקט	נקוט	Beispielform
+306	I-n	Pe	imperative	2ms	-	נהג	נהוג	Beispielform
+306	I-n	Pe	imperative	2ms	-	נסב	נסיב	Beispielform
+306	I-n	Pe	imperative	2ms	-	נסב	סב	Beispielform
+306	I-n	Pe	imperative	2ms	-	נגד	גוד	Beispielform
+306	I-n	Pe	imperative	2fs	-	נהג	נהיג	Beispielform
+306	I-n	Pe	imperative	2mp	-	נפק	פוקו	Beispielform
+306	I-n	Pe	imperative	2mp	-	נגד	נגודו	Beispielform
+306	I-n	Pe	imperative	2mp	-	נגד	נגידו	Beispielform
+306	I-n	Pe	imperative	2mp	-	נהג	נהוגו	Beispielform
+306	I-n	Af	suffix	1cs	-	נפל	אפילי	Beispielform
+306	I-n	Af	suffix	1cs	-	נסח	אסחאי	Beispielform
+306	I-n	Af	suffix	2ms	-	נסח	אסחת	Beispielform
+306	I-n	Af	suffix	2ms	-	נחת	אנחתת	Beispielform
+306	I-n	Af	suffix	3ms	-	נגד	אגיד	Beispielform
+306	I-n	Af	suffix	3ms	-	נסח	אסח	Beispielform
+306	I-n	Af	suffix	3ms	-	נהר	אנהר	Beispielform
+306	I-n	Af	suffix	3ms	-	נסב	אנסיב	Beispielform
+306	I-n	Af	suffix	3fs	-	נפק	אפיק	Beispielform
+306	I-n	Af	suffix	3fs	-	נפק	אפיקא	Beispielform
+306	I-n	Af	suffix	3fs	-	נפל	אפילא	Beispielform
+306	I-n	Af	suffix	3fs	-	נפל	אפילת	Beispielform
+306	I-n	Af	suffix	1cp	-	נפק	אפקינן	Beispielform
+306	I-n	Af	suffix	3mp	-	נחת	אחיתו	Beispielform
+306	I-n	Af	prefix	1cs	-	נפש	אפיש	Beispielform
+306	I-n	Af	prefix	2ms	-	נפש	תפיש	Beispielform
+306	I-n	Af	prefix	2ms	-	נפק	תפיק	Beispielform
+306	I-n	Af	prefix	3ms	-	נפש	ליפיש	Beispielform
+306	I-n	Af	prefix	3ms	-	נפש	נפיש	Beispielform
+306	I-n	Af	prefix	3ms	-	נפק	לפיק	Beispielform
+306	I-n	Af	prefix	3fs	-	נפש	תפיש	Beispielform
+306	I-n	Af	prefix	2mp	-	נפק	תפיקו	Beispielform
+306	I-n	Af	prefix	3mp	-	נזק	ליזקו	Beispielform
+306	I-n	Pe	infinitive	-	-	נסב	מינסב	Beispielform
+306	I-n	Pe	infinitive	-	-	נסב	מיסב	Beispielform
+306	I-n	Af	infinitive	-	-	נפק	אפוקי	Beispielform
+306	I-n	Ittaf	infinitive	-	-	נקש	איתקושי	Beispielform
+307	I-n	Af	imperative	2ms	-	נקף	אקיף	Beispielform
+307	I-n	Af	imperative	2ms	-	נבע	אבע	Beispielform
+307	I-n	Af	imperative	2fs	-	נקף	אקיף	Beispielform
+307	I-n	Af	imperative	2mp	-	נחת	אחיתו	Beispielform
+307	I-n	Af	imperative	2mp	-	נחת	אחיתון	Beispielform
+307	I-n	Af	participial	1cs	-	נצל	מצילנא	Beispielform
+307	I-n	Af	participial	1cs	-	נצל	מצלנא	Beispielform
+307	I-n	Af	participial	2ms	-	נגע	מגעת	Beispielform
+307	I-n	Af	participial	3ms	-	נפק	מהנפיק	Beispielform
+307	I-n	Af	participial	3ms	-	נפק	מפיק	Beispielform
+307	I-n	Af	participial	3ms	-	נבע	מבע	Beispielform
+307	I-n	Af	participial	3ms	-	נסב	מנסיב	Beispielform
+307	I-n	Af	participial	3fs	-	נקט	מנקטא	Beispielform
+307	I-n	Af	participial	3fs	-	נפל	מפלא	Beispielform
+307	I-n	Af	participial	1cp	-	נקש	מקשינן	Beispielform
+307	I-n	Af	participial	1cp	-	נסב	מנסבינן	Beispielform
+307	I-n	Af	participial	3mp	-	נפק	מפקין	Beispielform
+307	I-n	Af	participial	3mp	-	נפק	מפקי	Beispielform
+307	I-n	Af	participial	3mp	-	נקט	מנקטי	Beispielform
+307	I-n	Af	participial	3fp	-	נבע	מבען	Beispielform
+307	I-n	Ittaf	suffix	1cs	-	נזק	איתזקי	Beispielform
+307	I-n	Ittaf	suffix	2ms	-	נזק	איתזקת	Beispielform
+307	I-n	Ittaf	suffix	3ms	-	נזק	איתזק	Beispielform
+307	I-n	Ittaf	suffix	3ms	-	נזק	איתזיק	Beispielform
+307	I-n	Ittaf	suffix	3ms	-	נקש	איתקיש	Beispielform
+307	I-n	Ittaf	suffix	3ms	-	נפק	איתהנפק	Im Druck eingeklammerte Form
+307	I-n	Ittaf	suffix	3ms	-	נפק	איתפק	Beispielform
+307	I-n	Ittaf	suffix	3fs	-	נקש	איתקש	Beispielform
+307	I-n	Ittaf	suffix	3fs	-	נזק	איתזיקא	Beispielform
+307	I-n	Ittaf	suffix	3mp	-	נצל	איתצלו	Beispielform
+307	I-n	Ittaf	suffix	3mp	-	נצל	איתצול	Beispielform
+307	I-n	Ittaf	suffix	3mp	-	נצל	איתנצול	Im Druck eingeklammerte Form
+307	I-n	Ittaf	participial	1cs	-	נצל	מיתצלנא	Beispielform
+307	I-n	Ittaf	participial	1cs	-	נצל	מיתצילנא	Beispielform
+307	I-n	Ittaf	participial	2ms	-	נצל	מיתצלת	Beispielform
+307	I-n	Ittaf	participial	3ms	-	נזק	מיתזיק	Beispielform
+307	I-n	Ittaf	participial	3ms	-	נזק	מתזק	Beispielform
+307	I-n	Ittaf	participial	3fs	-	נפק	מתפקא	Beispielform
+307	I-n	Ittaf	participial	3mp	-	נזק	מיתזקי	Beispielform
+307	I-n	Ittaf	prefix	3ms	-	נזק	ליתזק	Beispielform
+307	I-n	Ittaf	prefix	3mp	-	נזק	ליתזקו	Beispielform
+307	I-n	Ittaf	prefix	3mp	-	נפק	יתפקון	Beispielform
+308	I-w/y	Pe	prefix	1cs	-	יתב	איתיב	Beispielform
+308	I-w/y	Pe	prefix	1cs	-	יהב	איהיב	Beispielform
+308	I-w/y	Pe	prefix	2ms	-	ידע	תידע	Beispielform
+308	I-w/y	Pe	prefix	2ms	-	ידע	תדע	Beispielform
+308	I-w/y	Pe	prefix	2ms	-	יתב	תיתיב	Beispielform
+308	I-w/y	Pe	prefix	2ms	-	ינק	תינוק	Beispielform
+308	I-w/y	Pe	prefix	3ms	-	יזף	ליזוף	Beispielform
+308	I-w/y	Pe	prefix	3ms	-	יתב	ליתיב	Beispielform
+308	I-w/y	Pe	prefix	3ms	-	ילף	לילף	Beispielform
+308	I-w/y	Pe	prefix	3ms	-	ידע	נידע	Beispielform
+308	I-w/y	Pe	prefix	3fs	-	ירת	תירות	Beispielform
+308	I-w/y	Pe	prefix	1cp	-	ילף	נילף	Beispielform
+308	I-w/y	Pe	prefix	1cp	-	ילף	ניליף	Beispielform
+308	I-w/y	Pe	prefix	2mp	-	ירת	תירתו	Schreibvariante aus Klammernotation
+308	I-w/y	Pe	prefix	2mp	-	ירת	תירתון	Schreibvariante aus Klammernotation
+308	I-w/y	Pe	prefix	3mp	-	יתב	ליתבו	Beispielform
+308	I-w/y	Pe	prefix	3mp	-	יתב	ליתיבו	Beispielform
+308	I-w/y	Pe	prefix	3mp	-	יתב	ליתבון	Beispielform
+308	I-w/y	Pe	prefix	3mp	-	יתב	ניתיבו	Beispielform
+308	I-w/y	Pe	prefix	3mp	-	יהב	ליהבון	Beispielform
+308	I-w/y	Pe	imperative	2ms	-	יתב	תיב	Beispielform
+308	I-w/y	Pe	imperative	2fs	-	יהב	הבי	Beispielform
+308	I-w/y	Pe	imperative	2mp	-	ידע	אידעו	Beispielform
+308	I-w/y	Pe	imperative	2mp	-	יתב	תיבו	Beispielform
+308	I-w/y	Pe	imperative	2mp	-	יתב	איתיבו	Beispielform
+308	I-w/y	Pe	imperative	2mp	-	יהב	הבו	Beispielform
+308	I-w/y	Itpe/Itpa	suffix	3ms	-	ילד	אתיליד	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	suffix	3ms	-	ילד	איתליד	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	suffix	3ms	-	יתב	אייתיב	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	suffix	3fs	-	יהב	אתיהיבא	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	suffix	3fs	-	יהב	איתיהיבת	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	suffix	3fs	-	ילד	אתלידא	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	suffix	3mp	-	ילד	אתייליד	Auffällige Pluralzuordnung im Druck, vgl. S. 133 · Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	suffix	3mp	-	ילד	איתיליד	Auffällige Pluralzuordnung im Druck, vgl. S. 133 · Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	suffix	3mp	-	יאש	אייאוש	Auffällige Pluralzuordnung im Druck, vgl. S. 133 · Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	suffix	3fp	-	יקר	אתיקרו	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	2ms	-	ילד	מתילדת	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	3ms	-	ילד	מתיליד	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	3ms	-	ילד	מתליד	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	3ms	-	יחד	מייחיד	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	3ms	-	ידע	מיתדע	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	3ms	-	יקר	מתיקר	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	3ms	-	יקר	מיתייקר	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	3fs	-	יתב	מייתבא	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	3fs	-	ילד	מיתלדא	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	3fs	-	ילד	מתיילדא	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	3fs	-	ילד	מתיילדת	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	3mp	-	יקר	מייקרי	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	3mp	-	ילד	מיתיילדי	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	3fp	-	יקר	מתייקרי	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	participial	3fp	-	ילד	מתיילדן	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Pe	infinitive	-	-	ידע	מידע	Beispielform
+308	I-w/y	Itpe/Itpa	infinitive	-	-	יחד	אתיחודי	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	infinitive	-	-	יחד	לייחודי	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Itpe/Itpa	infinitive	-	-	יקר	אייקורי	Gemeinsame Spalte für beide Stämme
+308	I-w/y	Af	infinitive	-	-	יתב	אותובי	Beispielform
+309	I-w/y	Af	suffix	1cs	-	יסף	אוסיפית	Beispielform
+309	I-w/y	Af	suffix	1cs	-	יתב	אותיבי	Beispielform
+309	I-w/y	Af	suffix	1cs	-	יתב	אותבי	Beispielform
+309	I-w/y	Af	suffix	2ms	-	יזף	אוזפת	Beispielform
+309	I-w/y	Af	suffix	3ms	-	ילד	אוליד	Beispielform
+309	I-w/y	Af	suffix	3fs	-	ילד	אוליד	Beispielform
+309	I-w/y	Af	suffix	3fs	-	ילד	אולידה	Beispielform
+309	I-w/y	Af	suffix	3fs	-	יתב	אותבה	Beispielform
+309	I-w/y	Af	suffix	3mp	-	יסף	אוסיפו	Beispielform
+309	I-w/y	Af	suffix	3mp	-	ידע	אודעו	Beispielform
+309	I-w/y	Af	participial	1cs	-	יזף	מוזיפנא	Beispielform
+309	I-w/y	Af	participial	1cs	-	ידע	מודענא	Beispielform
+309	I-w/y	Af	participial	1fs	-	ינק	מונקאנא	Beispielform
+309	I-w/y	Af	participial	2ms	-	ידע	מודעת	Beispielform
+309	I-w/y	Af	participial	3ms	-	ילד	מוליד	Beispielform
+309	I-w/y	Af	participial	3ms	-	ידע	מודע	Beispielform
+309	I-w/y	Af	participial	3fs	-	ינק	מונקא	Beispielform
+309	I-w/y	Af	participial	1cp	-	יתב	מותבינן	Beispielform
+309	I-w/y	Af	participial	3mp	-	יתב	מותבין	Beispielform
+309	I-w/y	Af	participial	3mp	-	ידע	מודעי	Beispielform
+309	I-w/y	Af	participial	3fp	-	יבל	מובלן	Beispielform
+309	I-w/y	Af	participial	3ms	-	יתב	מיתב	Zuordnung unsicher, vgl. S. 134 Anm. 161 · Im Druck eingeklammerte Form
+309	I-w/y	Af	prefix	1cs	-	יקר	אוקיר	Beispielform
+309	I-w/y	Af	prefix	2ms	-	ילד	תוליד	Beispielform
+309	I-w/y	Af	prefix	3ms	-	יסף	לוסיף	Beispielform
+309	I-w/y	Af	prefix	3ms	-	יזף	נוזיף	Beispielform
+309	I-w/y	Af	prefix	3fs	-	ילד	תוליד	Beispielform
+309	I-w/y	Af	prefix	1cp	-	יסף	נוסיף	Beispielform
+309	I-w/y	Af	prefix	1cs	-	יקר	אייקיר	HPS · Im Druck eingeklammerte Form
+309	I-w/y	Af	imperative	2ms	-	יסף	אוסיף	Beispielform
+309	I-w/y	Af	imperative	2mp	-	יקר	אוקירו	Beispielform
+309	I-w/y	Ittaf	suffix	3ms	-	יסף	איתוסף	Beispielform
+309	I-w/y	Ittaf	suffix	3ms	-	יתב	איתותב	Beispielform
+309	I-w/y	Ittaf	suffix	3fs	-	יסף	איתוספא	Beispielform
+309	I-w/y	Ittaf	suffix	3mp	-	ידע	איתודעו	Beispielform
+309	I-w/y	Ittaf	suffix	3mp	-	יסף	איתוספו	Beispielform
+310	I-ʾ/ʿ	Pe	prefix	-	-	אמר	לימר	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Pe	prefix	-	-	אמר	נימר	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Pe	prefix	-	-	אזל	ליזיל	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Pe	prefix	-	-	אזל	ניזיל	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Pe	prefix	-	-	אכל	ליכול	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Pe	prefix	-	-	אכל	ניכול	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Pe	infinitive	-	-	אמר	מימר	Beispielform
+310	I-ʾ/ʿ	Pe	infinitive	-	-	אמר	מימרא	Beispielform
+310	I-ʾ/ʿ	Itpe	suffix	-	-	אמר	אתמר	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Itpe	suffix	-	-	אנס	איתניס	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Itpe	prefix	3fs	-	אמר	תיתמר	Beispielform
+310	I-ʾ/ʿ	Itpe	prefix	-	-	אסר	ליתסר	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Itpe	participial	-	-	אמר	מיתמר	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Itpe	participial	-	-	אנס	מיתניס	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Itpe	participial	-	-	אבל	מיתאביל	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Itpe	participial	1cs	-	אבל	מאבלינא	Beispielform
+310	I-ʾ/ʿ	Itpe	infinitive	-	-	אגר	איתגורי	Beispielform
+310	I-ʾ/ʿ	Pa	prefix	1cs	3mp	אבד	אבדינהו	Beispielform
+310	I-ʾ/ʿ	Af	suffix	-	-	אבד	אוביד	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Af	suffix	-	-	אגר	אוגר	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Af	suffix	-	-	אשר	איישר	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Af	prefix	-	-	אגר	לוגר	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Af	imperative	-	-	אגר	אוגר	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Af	participial	-	-	אבד	מוביד	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Af	participial	-	-	אגר	מוגר	Person nicht eigens ausgewiesen
+310	I-ʾ/ʿ	Af	infinitive	-	-	אבד	אובודי	Beispielform
+310	I-ʾ/ʿ	Ittaf	participial	-	-	אגר	מיתוגרא	Person nicht eigens ausgewiesen
+310	II-w/y	Pe	suffix	1cs	-	קום	קמית	a-Typ
+310	II-w/y	Pe	suffix	2ms	-	קום	קמת	a-Typ
+310	II-w/y	Pe	suffix	3ms	-	קום	קם	a-Typ
+310	II-w/y	Pe	suffix	3fs	-	קום	קמת	a-Typ
+310	II-w/y	Pe	suffix	3fs	-	קום	קמא	a-Typ
+310	II-w/y	Pe	suffix	3fs	-	קום	קם	a-Typ · Im Druck eingeklammerte Form
+310	II-w/y	Pe	suffix	1cp	-	קום	קמנן	a-Typ
+310	II-w/y	Pe	suffix	1cp	-	קום	קמנא	a-Typ
+310	II-w/y	Pe	suffix	1cp	-	קום	קומנא	a-Typ
+310	II-w/y	Pe	suffix	3mp	-	קום	קום	a-Typ
+310	II-w/y	Pe	suffix	3mp	-	קום	קמו	a-Typ
+310	II-w/y	Pe	suffix	3mp	-	פוש	פש	a-Typ · Im Druck eingeklammerte Form
+310	II-w/y	Pe	suffix	3ms	-	מות	מית	i-Typ
+310	II-w/y	Pe	suffix	3fs	-	מות	מתה	i-Typ
+310	II-w/y	Pe	suffix	3fs	-	מות	מיתת	i-Typ
+310	II-w/y	Pe	suffix	3fs	-	מות	מיתא	i-Typ
+310	II-w/y	Pe	suffix	1cp	-	מות	מיתינן	i-Typ
+310	II-w/y	Pe	suffix	1cp	-	מות	מיתנן	i-Typ
+310	II-w/y	Pe	suffix	3mp	-	מות	מיתו	i-Typ
+310	II-w/y	Pe	suffix	3fp	-	מות	מיתן	i-Typ
+310	II-w/y	Pe	prefix	1cs	-	קום	איקום	u-Typ
+310	II-w/y	Pe	prefix	2ms	-	דור	תדור	u-Typ
+310	II-w/y	Pe	prefix	2ms	-	שוף	תישוף	u-Typ
+310	II-w/y	Pe	prefix	3ms	-	קום	ליקום	u-Typ
+310	II-w/y	Pe	prefix	3ms	-	קום	ניקום	u-Typ
+310	II-w/y	Pe	prefix	3fs	-	קום	תיקום	u-Typ
+310	II-w/y	Pe	prefix	1cp	-	קום	ניקום	u-Typ
+310	II-w/y	Pe	prefix	1cp	-	קום	ליקום	u-Typ
+310	II-w/y	Pe	prefix	2mp	-	קום	תקומון	u-Typ
+310	II-w/y	Pe	prefix	2mp	-	קום	תקומו	u-Typ
+310	II-w/y	Pe	prefix	3mp	-	מות	לימותו	u-Typ
+310	II-w/y	Pe	prefix	3ms	-	צית	ניצית	i-Typ
+310	II-w/y	Pe	prefix	3ms	-	נום	לינים	i-Typ
+310	II-w/y	Pe	prefix	2mp	-	צית	תציתו	i-Typ
+311	II-w/y	Pe	infinitive	-	-	קום	מיקם	Beispielform
+311	II-w/y	Pe	infinitive	-	-	מות	ממת	Beispielform
+311	II-w/y	Pe	infinitive	-	-	שוך	מישיכה	Beispielform
+311	II-w/y	Itpe	suffix	-	-	דור	איתדר	Person nicht eigens ausgewiesen
+311	II-w/y	Itpe	suffix	-	-	עור	איתער	Person nicht eigens ausgewiesen
+311	II-w/y	Itpe	suffix	-	-	ציד	איתציד	Person nicht eigens ausgewiesen
+311	II-w/y	Itpe	prefix	-	-	עור	ליתער	Person nicht eigens ausgewiesen
+311	II-w/y	Itpe	prefix	-	-	דין	ליתדין	Person nicht eigens ausgewiesen
+311	II-w/y	Itpe	prefix	-	-	שום	ליתשום	Person nicht eigens ausgewiesen
+311	II-w/y	Itpe	participial	-	-	דור	מיתדר	Person nicht eigens ausgewiesen
+311	II-w/y	Af	suffix	-	-	קום	אוקים	Person nicht eigens ausgewiesen
+311	II-w/y	Af	prefix	-	-	קום	לוקים	Person nicht eigens ausgewiesen
+311	II-w/y	Af	prefix	-	-	קום	נוקים	Person nicht eigens ausgewiesen
+311	II-w/y	Af	participial	-	-	קום	מוקים	Person nicht eigens ausgewiesen
+311	II-w/y	Af	suffix	-	-	חוך	אחיך	Älteres Muster, vgl. S. 139–140 · Person nicht eigens ausgewiesen
+311	II-w/y	Af	prefix	-	-	חוך	תחיך	Älteres Muster, vgl. S. 139–140 · Person nicht eigens ausgewiesen
+311	II-w/y	Af	participial	-	-	חוך	מחיך	Älteres Muster, vgl. S. 139–140 · Person nicht eigens ausgewiesen
+311	II-w/y	Ittaf	suffix	-	-	תוב	איתותב	Person nicht eigens ausgewiesen
+311	II-w/y	Ittaf	prefix	-	-	קום	ליתוקם	Person nicht eigens ausgewiesen
+311	II-w/y	Ittaf	participial	-	-	קום	מיתוקם	Person nicht eigens ausgewiesen
+311	II-w/y	Ittaf	participial	-	-	קום	מתוקם	Person nicht eigens ausgewiesen
+311	II-w/y	Pe	prefix	1cs	-	נום	נינם	a-Typ
+311	II-w/y	Pe	prefix	1cs	-	נום	נינום	a-Typ · Im Druck eingeklammerte Form
+311	II-w/y	Pe	prefix	3ms	-	נוח	לינח	a-Typ
+311	II-w/y	Pe	prefix	3ms	-	נוח	נינח	a-Typ
+311	II-w/y	Pe	prefix	3fs	-	נוח	תינח	a-Typ
+311	II-w/y	Pe	imperative	2ms	-	קום	קום	Beispielform
+311	II-w/y	Pe	imperative	2ms	-	צית	צית	Beispielform
+311	II-w/y	Pe	imperative	2fs	-	תוב	תובי	Beispielform
+311	II-w/y	Pe	imperative	2mp	-	קום	קומו	Beispielform
+311	II-w/y	Pe	imperative	2mp	-	דין	דינו	Beispielform
+311	II-w/y	Pe	participial	1cs	-	קום	קאימנא	Beispielform
+311	II-w/y	Pe	participial	1cs	-	קום	קאיימנא	Beispielform
+311	II-w/y	Pe	participial	1cs	-	מות	מייתנא	Beispielform
+311	II-w/y	Pe	participial	2ms	-	קום	קיימת	Beispielform
+311	II-w/y	Pe	participial	2ms	-	מות	מיתת	Beispielform
+311	II-w/y	Pe	participial	3ms	-	קום	קאים	Beispielform
+311	II-w/y	Pe	participial	3ms	-	קום	קיים	Beispielform
+311	II-w/y	Pe	participial	3ms	-	מות	מאיית	Beispielform
+311	II-w/y	Pe	participial	3ms	-	מות	מיית	Beispielform
+311	II-w/y	Pe	participial	3fs	-	קום	קיימא	Beispielform
+311	II-w/y	Pe	participial	3fs	-	קום	קימא	Beispielform
+311	II-w/y	Pe	participial	3fs	-	קום	קאימא	Beispielform
+311	II-w/y	Pe	participial	1cp	-	קום	קיימינן	Beispielform
+311	II-w/y	Pe	participial	1cp	-	-	לישינן	Wurzel offen
+311	II-w/y	Pe	participial	1cp	-	מות	מיתמן	Beispielform
+311	II-w/y	Pe	participial	2mp	-	קום	קיימיתו	Beispielform
+311	II-w/y	Pe	participial	3mp	-	קום	קיימי	Beispielform
+311	II-w/y	Pe	participial	3mp	-	קום	קימי	Beispielform
+311	II-w/y	Pe	participial	3mp	-	קום	קיימין	Beispielform
+311	II-w/y	Pe	participial	3mp	-	קום	קאיימין	Beispielform
+311	II-w/y	Pe	participial	3mp	-	מות	מיתין	Beispielform
+311	II-w/y	Pe	participial	3fp	-	קום	קיימן	Beispielform
+311	II-w/y	Pe	participial	3fp	-	קום	קימן	Beispielform
+311	II-w/y	Pe	participial	3fp	-	קום	קימא	Beispielform
+311	II-w/y	Pe	participial	3fp	-	מות	מיתן	Beispielform
+311	II-w/y	Pe	passive	3ms	-	קום	קים	Beispielform
+311	II-w/y	Pe	passive	3ms	-	כיל	כייל	Beispielform
+311	II-w/y	Pe	passive	3fs	-	שוך	שיכא	Beispielform
+311	II-w/y	Pe	passive	3fs	-	שוף	שייפא	Beispielform
+311	II-w/y	Pe	passive	3mp	-	שוף	שיפי	Beispielform
+311	II-w/y	Pe	passive	3fp	-	שוך	שיכן	Beispielform
+312	II-ʾ/ʿ	Pe	suffix	-	-	שאל	שאיל	Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Pe	participial	-	-	שאל	שאילנא	Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Pe	participial	-	-	שאל	שיילא	Schreibung mit Jod · Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Pe	participial	-	-	דאג	דייגי	Schreibung mit Jod · Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Pe	participial	-	-	-	סיב	GBA · Ausfall des mittleren Radikals · Wurzel offen · Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Pe	participial	-	-	שאל	משילין	GBA · Ausfall des mittleren Radikals · Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Pe	prefix	-	-	שאל	לישאול	Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Pe	prefix	-	-	שאל	נשאול	Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Pe	prefix	-	-	כאב	ליכוב	Zauberschalen · Ausfall des mittleren Radikals · Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Pe	prefix	-	-	שאל	נשילינהו	GBA · Ausfall des mittleren Radikals · Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Pe	imperative	-	-	שאל	שאול	Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Pe	infinitive	-	-	שאל	מישאל	Beispielform
+312	II-ʾ/ʿ	Pe	infinitive	-	-	שאל	מישל	Ausfall des mittleren Radikals
+312	II-ʾ/ʿ	Itpe	suffix	-	-	שאל	איתשיל	Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Itpe	participial	-	-	שאל	מיתשיל	Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Itpe	participial	3mp	-	מאס	מימאסי	Beispielform
+312	II-ʾ/ʿ	Itpe	prefix	-	-	שאל	ליתשיל	Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Itpe	prefix	-	-	שאל	ניתשיל	Person nicht eigens ausgewiesen
+312	II-ʾ/ʿ	Itpe	infinitive	-	-	שאל	איתשולי	Beispielform
+313	II-ʾ/ʿ	Pa	suffix	-	-	שאל	שאיל	Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Pa	suffix	-	-	שאל	שייל	Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Pa	participial	-	-	שאל	משאיל	Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Pa	participial	-	-	שאל	משייל	Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Pa	participial	-	-	סאב	מסאב	Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Pa	prefix	-	-	שאל	נישייליה	Schreibung mit Jod · Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Pa	prefix	-	-	שאל	לישיילו	Schreibung mit Jod · Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Pa	prefix	-	-	שאל	לישילו	Schreibung mit Jod · Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Pa	imperative	2fs	-	שאל	שאילי	Beispielform
+313	II-ʾ/ʿ	Pa	imperative	-	-	שאל	שייל	Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Pa	imperative	-	-	שאל	שיול	Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Pa	infinitive	-	-	שאל	שאולי	Beispielform
+313	II-ʾ/ʿ	Pa	infinitive	-	-	שאל	שיולי	Beispielform
+313	II-ʾ/ʿ	Itpa	suffix	-	-	שאר	אשתייר	Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Itpa	suffix	-	-	סאב	אסתאב	Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Itpa	participial	-	-	שאר	משתייר	Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Itpa	participial	-	-	סאב	מסתיבין	Anan · Ausfall des mittleren Radikals · Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Itpa	participial	-	-	סאב	מסתיבי	Anan · Ausfall des mittleren Radikals · Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Itpa	prefix	-	-	שאר	נשתייר	Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Itpa	infinitive	-	-	שאר	אישתיורי	Beispielform
+313	II-ʾ/ʿ	Af	suffix	-	3fs	שאל	אושלה	Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Af	participial	-	-	שאל	מושיל	Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Af	imperative	-	-	שאל	אושלן	Person nicht eigens ausgewiesen
+313	II-ʾ/ʿ	Af	infinitive	-	-	שאל	אושולי	Beispielform
+314	geminate	Pe	suffix	1cs	-	חשש	חאשית	Beispielform
+314	geminate	Pe	suffix	1cs	-	חשש	חשאי	Beispielform
+314	geminate	Pe	suffix	1cs	-	חשש	חשי	Beispielform
+314	geminate	Pe	suffix	2ms	-	מצץ	מצית	Beispielform
+314	geminate	Pe	suffix	3ms	-	-	דש	Wurzel offen
+314	geminate	Pe	suffix	3ms	-	זלל	זיל	Beispielform
+314	geminate	Pe	suffix	3ms	-	גרר	גרר	Beispielform
+314	geminate	Pe	suffix	3fs	-	זלל	זלת	Beispielform
+314	geminate	Pe	suffix	3fs	-	זלל	זילא	Beispielform
+314	geminate	Pe	suffix	3fs	-	זלל	זל	Beispielform
+314	geminate	Pe	suffix	3fs	-	קשש	קשא	Beispielform
+314	geminate	Pe	suffix	3fs	-	רקק	רקה	Beispielform
+314	geminate	Pe	suffix	3fs	-	רקק	רקקה	Beispielform
+314	geminate	Pe	suffix	1cp	-	-	דשנן	Wurzel offen
+314	geminate	Pe	suffix	1cp	-	קשש	קשינן	Beispielform
+314	geminate	Pe	suffix	1cp	-	קשש	קשישנן	Beispielform
+314	geminate	Pe	suffix	2mp	-	פתת	תפיתו	Beispielform
+314	geminate	Pe	suffix	3mp	-	עלל	עלו	Beispielform
+314	geminate	Pe	suffix	3mp	-	עלל	עול	Beispielform
+314	geminate	Pe	suffix	3mp	-	גזז	גזזו	Beispielform
+314	geminate	Pe	suffix	3ms	-	נדד	נדא	Zuordnung fraglich, vgl. S. 143 Anm. 167 · Im Druck eingeklammerte Form
+314	geminate	Pe	prefix	1cs	-	עלל	איעול	Beispielform
+314	geminate	Pe	prefix	2ms	-	חשש	תחוש	Schreibvariante aus Klammernotation
+314	geminate	Pe	prefix	2ms	-	חשש	תיחוש	Schreibvariante aus Klammernotation
+314	geminate	Pe	prefix	2fs	-	עלל	תיעול	Beispielform
+314	geminate	Pe	prefix	3ms	-	חשש	ליחוש	Beispielform
+314	geminate	Pe	prefix	3ms	-	עלל	ניעול	Beispielform
+314	geminate	Pe	prefix	3ms	-	לתת	נילתות	Möglicher hebräischer Einfluss, S. 144–145
+314	geminate	Pe	prefix	3ms	-	צלל	ליציל	Beispielform
+314	geminate	Pe	prefix	3fs	-	חצץ	תיחוץ	Beispielform
+314	geminate	Pe	prefix	1cp	-	כפף	ניכוף	Beispielform
+314	geminate	Pe	prefix	1cp	-	חשש	ליחוש	Beispielform
+314	geminate	Pe	prefix	2mp	-	עלל	תיעלון	Beispielform
+314	geminate	Pe	prefix	2mp	-	חשש	תיחשו	Beispielform
+314	geminate	Pe	prefix	2mp	-	גזז	תיגוזו	Beispielform
+314	geminate	Pe	prefix	2mp	-	גזז	תיגזו	Beispielform
+314	geminate	Pe	prefix	3mp	-	עלל	ליעלו	Beispielform
+314	geminate	Pe	prefix	3mp	-	עלל	ליעלון	Beispielform
+314	geminate	Pe	prefix	3mp	-	גזז	ניגיזו	Beispielform
+314	geminate	Pe	prefix	3mp	-	גזז	ליגז	Beispielform
+314	geminate	Pe	prefix	3mp	-	גזז	ליגזזו	Beispielform
+314	geminate	Pe	prefix	3mp	-	גרר	ניגררו	Beispielform
+314	geminate	Pe	prefix	3fp	-	לפף	לילפן	Beispielform
+314	geminate	Pe	imperative	2ms	-	חשש	חוש	Beispielform
+314	geminate	Pe	imperative	2ms	-	דלל	דל	Beispielform
+314	geminate	Pe	imperative	2ms	-	ברר	ברור	Beispielform
+314	geminate	Pe	imperative	2ms	-	גזז	גיז	Beispielform
+314	geminate	Pe	imperative	2ms	-	גזז	גוז	Beispielform
+314	geminate	Pe	imperative	2mp	-	חשש	חושו	Beispielform
+314	geminate	Pe	imperative	2ms	-	גזז	גזי	Abweichende Handschriftenlesart, vgl. S. 143 Anm. 166
+314	geminate	Pe	participial	1cs	-	חשש	חיישנא	Beispielform
+314	geminate	Pe	participial	1cs	-	צרר	צארנא	Beispielform
+314	geminate	Pe	participial	2ms	-	חשש	חיישת	Beispielform
+314	geminate	Pe	participial	2ms	-	חשש	חישת	Beispielform
+314	geminate	Pe	participial	3ms	-	חקק	חאייק	Beispielform
+314	geminate	Pe	participial	3ms	-	חקק	חייק	Beispielform
+314	geminate	Pe	participial	3ms	-	כפף	כאיף	Beispielform
+314	geminate	Pe	participial	3ms	-	-	דיש	Wurzel offen
+314	geminate	Pe	participial	3ms	-	חשש	חייש	Beispielform
+314	geminate	Pe	participial	3fs	-	חצץ	חייצא	Beispielform
+314	geminate	Pe	participial	3fs	-	חצץ	חיצא	Beispielform
+314	geminate	Pe	participial	3fs	-	חשש	חיישא	Beispielform
+314	geminate	Pe	participial	1cp	-	חשש	חישינן	Beispielform
+314	geminate	Pe	participial	1cp	-	חשש	חיישינן	Beispielform
+314	geminate	Pe	participial	2mp	-	עלל	עייליתו	Beispielform
+314	geminate	Pe	participial	2mp	-	עלל	עיליתו	Beispielform
+314	geminate	Pe	participial	2mp	-	גנן	גניתון	Beispielform
+314	geminate	Pe	participial	2mp	-	גנן	גיניתו	Beispielform
+314	geminate	Pe	participial	3mp	-	-	דאשו	Wurzel offen
+314	geminate	Pe	participial	3mp	-	-	דישי	Wurzel offen
+314	geminate	Pe	participial	3mp	-	חפף	חייפי	Beispielform
+314	geminate	Pe	participial	3mp	-	זלל	זילי	Beispielform
+314	geminate	Pe	participial	3mp	-	מכך	מאיכי	Beispielform
+314	geminate	Pe	participial	3mp	-	מכך	מייכין	Beispielform
+314	geminate	Pe	participial	3fp	-	חצץ	חייצן	Beispielform
+314	geminate	Pe	participial	3fp	-	עלל	עאילן	Beispielform
+314	geminate	Pe	infinitive	-	-	זקק	מיזקק	Beispielform
+314	geminate	Pe	infinitive	-	-	חשש	מיחש	Beispielform
+314	geminate	Af	infinitive	-	-	חלל	אחולי	Beispielform
+315	geminate	Pe	passive	3ms	-	גרר	גריר	Beispielform
+315	geminate	Pe	passive	3ms	-	קלל	קיל	Beispielform
+315	geminate	Pe	passive	3ms	-	כפף	כייף	Beispielform
+315	geminate	Pe	passive	3fs	-	זלל	זילא	Beispielform
+315	geminate	Pe	passive	3fs	-	פתת	פתיתא	Beispielform
+315	geminate	Pe	passive	1cp	-	גרר	גרירנן	Beispielform
+315	geminate	Pe	passive	1cp	-	גרר	גרירינן	Beispielform
+315	geminate	Pe	passive	3mp	-	גרר	גרירי	Beispielform
+315	geminate	Pe	passive	3mp	-	קלל	קילי	Beispielform
+315	geminate	Pe	passive	3mp	-	צרר	צירין	Beispielform
+315	geminate	Pe	passive	3mp	-	צרר	צירי	Beispielform
+315	geminate	Pe	passive	3mp	-	צרר	ציירי	Beispielform
+315	geminate	Pe	passive	3fp	-	כפף	כיפן	Beispielform
+315	geminate	Pe	passive	3fp	-	קלל	קילן	Beispielform
+315	geminate	Pe	passive	-	-	כפף	כיפינן	Unter 3mp eingeordnet, S. 145 deutet jedoch auf 1cp · Person nicht eigens ausgewiesen
+315	geminate	Pe	passive	-	-	כפף	כייפינן	Unter 3mp eingeordnet, S. 145 deutet jedoch auf 1cp · Person nicht eigens ausgewiesen
+315	geminate	Af	suffix	1cs	-	חלל	אחילית	Beispielform
+315	geminate	Af	suffix	2ms	-	קלל	אקילת	Beispielform
+315	geminate	Af	suffix	3ms	-	חלל	אחיל	Beispielform
+315	geminate	Af	suffix	3fs	-	גנן	אגנא	Beispielform
+315	geminate	Af	suffix	3fs	-	חלל	אחלה	Beispielform
+315	geminate	Af	suffix	1cp	-	חלל	אחילנן	Beispielform
+315	geminate	Af	suffix	3mp	-	חלל	אחילו	Beispielform
+315	geminate	Af	prefix	3ms	-	קלל	נקיל	Beispielform
+315	geminate	Af	prefix	3ms	-	פרר	ליפר	Beispielform
+315	geminate	Af	prefix	3mp	-	חלל	ליחלו	Beispielform
+315	geminate	Af	prefix	3mp	-	חלל	נחלו	Beispielform
+315	geminate	Af	imperative	2ms	-	קלל	אקיל	Beispielform
+315	geminate	Af	participial	1cs	-	מצץ	ממצנא	Beispielform
+315	geminate	Af	participial	2ms	-	רעע	מרעת	Beispielform
+315	geminate	Af	participial	3ms	-	חלל	מחיל	Beispielform
+315	geminate	Af	participial	3ms	-	קלל	מקיל	Beispielform
+315	geminate	Af	participial	3ms	-	קלל	מיקל	Beispielform
+315	geminate	Af	participial	3ms	-	קלל	מוקיל	Beispielform
+315	geminate	Af	participial	3ms	-	פרר	מפר	Schreibvariante aus Klammernotation
+315	geminate	Af	participial	3ms	-	פרר	מיפר	Schreibvariante aus Klammernotation
+315	geminate	Af	participial	1cp	-	חלל	מחלינן	Beispielform
+315	geminate	Af	participial	1cp	-	קלל	מקילינן	Beispielform
+315	geminate	Af	participial	3mp	-	חלל	מחלי	Beispielform
+315	geminate	Af	participial	3mp	-	קלל	מקלין	Beispielform
+315	geminate	Af	participial	3fs	-	גנן	מגנא	Stamm und Diathese strittig, vgl. S. 146 Anm. 168
+315	geminate	Af	participial	3mp	-	גנן	מגנו	Stamm und Diathese strittig, vgl. S. 146 Anm. 168
+315	geminate	Af	passive	3fs	-	חלל	מחלא	Beispielform
+316	III-y	Pe	suffix	1cs	-	בני	בנאי	Modellformen nach §6.8
+316	III-y	Pe	suffix	1cs	-	בני	בניי	Modellformen nach §6.8
+316	III-y	Pe	suffix	1cs	-	בני	בני	Modellformen nach §6.8
+316	III-y	Pe	suffix	1cs	-	בני	בניתי	Modellformen nach §6.8
+316	III-y	Pe	suffix	1cs	-	בני	בנינא	Modellformen nach §6.8
+316	III-y	Pe	suffix	1cs	-	בני	באני	Modellformen nach §6.8
+316	III-y	Pe	suffix	2ms	-	בני	בנית	Modellformen nach §6.8
+316	III-y	Pe	suffix	2ms	-	בני	בניתא	Modellformen nach §6.8 · Im Druck eingeklammerte Form
+316	III-y	Pe	suffix	2ms	-	בני	בנת	Modellformen nach §6.8
+316	III-y	Pe	suffix	3ms	-	בני	בנא	Modellformen nach §6.8
+316	III-y	Pe	suffix	3ms	-	שתי	שתי	Modellformen nach §6.8 · Im Druck eingeklammerte Form
+316	III-y	Pe	suffix	3fs	-	בני	בנת	Modellformen nach §6.8
+316	III-y	Pe	suffix	3fs	-	בני	בנאי	Modellformen nach §6.8
+316	III-y	Pe	suffix	3fs	-	בני	בניא	Modellformen nach §6.8
+316	III-y	Pe	suffix	3fs	-	בני	בנא	Modellformen nach §6.8
+316	III-y	Pe	suffix	3fs	-	בני	באני	Modellformen nach §6.8
+316	III-y	Pe	suffix	1cp	-	בני	בנן	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	suffix	1cp	-	בני	בנאן	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	suffix	1cp	-	בני	בנינן	Modellformen nach §6.8
+316	III-y	Pe	suffix	1cp	-	בני	בנינא	Modellformen nach §6.8
+316	III-y	Pe	suffix	2mp	-	בני	בנתו	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	suffix	2mp	-	בני	בנתון	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	suffix	2mp	-	בני	בניתו	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	suffix	2mp	-	בני	בניתון	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	suffix	3mp	-	בני	בנו	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	suffix	3mp	-	בני	באנו	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	suffix	3fp	-	בני	בניין	Modellformen nach §6.8
+316	III-y	Pe	prefix	1cs	-	בני	איבני	Modellformen nach §6.8
+316	III-y	Pe	prefix	1cs	-	בני	ניבני	Modellformen nach §6.8 · Im Druck eingeklammerte Form
+316	III-y	Pe	prefix	2ms	-	בני	תבני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	prefix	2ms	-	בני	תיבני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	prefix	3ms	-	בני	ליבני	Modellformen nach §6.8
+316	III-y	Pe	prefix	3ms	-	בני	ניבני	Modellformen nach §6.8
+316	III-y	Pe	prefix	3ms	-	קרא	לקרא	Modellformen nach §6.8 · Im Druck eingeklammerte Form
+316	III-y	Pe	prefix	3fs	-	בני	תיבני	Modellformen nach §6.8
+316	III-y	Pe	prefix	1cp	-	בני	נבני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	prefix	1cp	-	בני	ניבני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	prefix	1cp	-	בני	לבני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	prefix	1cp	-	בני	ליבני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	prefix	2mp	-	בני	תבנו	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	prefix	2mp	-	בני	תבנון	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	prefix	2mp	-	בני	תיבנו	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	prefix	2mp	-	בני	תיבנון	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	prefix	2fp	-	בני	תיבניין	Modellformen nach §6.8
+316	III-y	Pe	prefix	2fp	-	בני	תבנן	Modellformen nach §6.8
+316	III-y	Pe	prefix	2fp	-	בני	תיבנון	Modellformen nach §6.8
+316	III-y	Pe	prefix	3mp	-	בני	ניבו	Modellformen nach §6.8 · Schreibvariante aus Klammernotation · Anordnung nach der Paralleltabelle S. 147
+316	III-y	Pe	prefix	3mp	-	בני	ניבון	Modellformen nach §6.8 · Schreibvariante aus Klammernotation · Anordnung nach der Paralleltabelle S. 147
+316	III-y	Pe	prefix	3mp	-	בני	ליבנו	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	prefix	3mp	-	בני	ליבנון	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	prefix	3mp	-	בני	נבני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation · Zuordnung unsicher, S. 147 Anm. 170
+316	III-y	Pe	prefix	3mp	-	בני	ניבני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation · Zuordnung unsicher, S. 147 Anm. 170
+316	III-y	Pe	prefix	3fp	-	בני	ניבניין	Modellformen nach §6.8
+316	III-y	Pe	imperative	2ms	-	בני	בני	Modellformen nach §6.8
+316	III-y	Pe	imperative	2fs	-	בני	בנאי	Modellformen nach §6.8
+316	III-y	Pe	imperative	2mp	-	בני	בנו	Modellformen nach §6.8
+316	III-y	Pe	imperative	2mp	-	בני	בני	Modellformen nach §6.8
+316	III-y	Pe	participial	1cs	-	בני	בנינא	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	1cs	-	בני	באנינא	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	1fs	-	בני	בניאנא	Modellformen nach §6.8
+316	III-y	Pe	participial	2ms	-	בני	בנית	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	2ms	-	בני	באנית	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3ms	-	בני	בני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3ms	-	בני	באני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3ms	-	בני	בנא	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3ms	-	בני	באנא	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3fs	-	בני	בניא	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3fs	-	בני	באניא	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3fs	-	בני	בניה	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3fs	-	בני	באניה	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3fs	-	בני	בנייא	Modellformen nach §6.8
+316	III-y	Pe	participial	1cp	-	בני	בניינן	Modellformen nach §6.8
+316	III-y	Pe	participial	1cp	-	בני	בנינן	Modellformen nach §6.8
+316	III-y	Pe	participial	1cp	-	בני	בנונן	Modellformen nach §6.8
+316	III-y	Pe	participial	1cp	-	בני	בנינא	Modellformen nach §6.8 · Schreibvariante aus Klammernotation · Wortstellung nach der Paralleltabelle S. 148
+316	III-y	Pe	participial	1cp	-	בני	בניננא	Modellformen nach §6.8 · Schreibvariante aus Klammernotation · Wortstellung nach der Paralleltabelle S. 148
+316	III-y	Pe	participial	1cp	-	בני	בנייננא	Modellformen nach §6.8
+316	III-y	Pe	participial	2mp	-	בני	בניתו	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	2mp	-	בני	בניתון	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	2mp	-	בני	באניתו	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	2mp	-	בני	באניתון	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	2mp	-	בני	בנייתון	Modellformen nach §6.8
+316	III-y	Pe	participial	3mp	-	בני	בניי	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3mp	-	בני	בניין	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3mp	-	בני	בנו	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3mp	-	בני	באנו	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3mp	-	בני	בנן	Modellformen nach §6.8
+316	III-y	Pe	participial	3mp	-	בני	בני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3mp	-	בני	באני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3fp	-	בני	בני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3fp	-	בני	בניאן	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3fp	-	בני	בניי	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	participial	3fp	-	בני	בניין	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	infinitive	-	-	בני	מבני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	infinitive	-	-	בני	מיבני	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	infinitive	-	-	בני	מבנא	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	infinitive	-	-	בני	מיבנא	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	infinitive	-	-	בני	מבניא	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pe	infinitive	-	-	בני	מיבניא	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+316	III-y	Pa	infinitive	-	-	צלי	צלויי	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+316	III-y	Pa	infinitive	-	-	צלי	צילויי	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pe	passive	1cs	-	בני	בנינא	Modellformen nach §6.8
+317	III-y	Pe	passive	2ms	-	בני	בנית	Modellformen nach §6.8
+317	III-y	Pe	passive	2fs	-	בני	בנית	Modellformen nach §6.8
+317	III-y	Pe	passive	3ms	-	בני	בני	Modellformen nach §6.8
+317	III-y	Pe	passive	3ms	-	בני	באני	Modellformen nach §6.8 · Im Druck eingeklammerte Form
+317	III-y	Pe	passive	3fs	-	בני	בניא	Modellformen nach §6.8
+317	III-y	Pe	passive	1cp	-	בני	בנינן	Modellformen nach §6.8
+317	III-y	Pe	passive	1cp	-	בני	בנונן	Modellformen nach §6.8
+317	III-y	Pe	passive	1cp	-	בני	בניינן	Modellformen nach §6.8
+317	III-y	Pe	passive	1cp	-	בני	בנינא	Modellformen nach §6.8
+317	III-y	Pe	passive	2mp	-	בני	בניתו	Modellformen nach §6.8
+317	III-y	Pe	passive	3mp	-	בני	בנו	Modellformen nach §6.8
+317	III-y	Pe	passive	3mp	-	בני	בני	Modellformen nach §6.8
+317	III-y	Pe	passive	3mp	-	בני	בניין	Modellformen nach §6.8
+317	III-y	Pe	passive	3fp	-	בני	בניא	Modellformen nach §6.8
+317	III-y	Pe	passive	3fp	-	בני	בניה	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+317	III-y	Pe	passive	3fp	-	בני	בניהן	Modellformen nach §6.8 · Schreibvariante aus Klammernotation
+317	III-y	Pe	passive	3fp	-	בני	בניין	Modellformen nach §6.8
+317	III-y	Pa	suffix	1cs	-	צלי	צלאי	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	suffix	1cs	-	צלי	צליי	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	suffix	2ms	-	צלי	צלית	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	suffix	3ms	-	צלי	צלי	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	suffix	3fs	-	צלי	צליא	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	suffix	3fs	-	צלי	צליאת	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	suffix	3fs	-	צלי	צלאי	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	suffix	1cp	-	צלי	צלין	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	suffix	1cp	-	צלי	צלינן	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	suffix	2mp	-	צלי	צליתו	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	suffix	2mp	-	צלי	צליתון	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	suffix	3mp	-	צלי	צלו	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	suffix	3mp	-	צלי	צליאו	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	suffix	3mp	-	צלי	צאלו	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	suffix	3fp	-	צלי	צליין	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	prefix	1cs	-	צלי	אצלי	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	prefix	1cs	-	צלי	איצלי	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	prefix	2ms	-	צלי	תיצלי	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	prefix	3ms	-	צלי	ליצלי	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	prefix	3fs	-	צלי	תיצלי	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	prefix	1cp	-	צלי	ניצלי	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	prefix	2mp	-	צלי	תיצלו	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	prefix	3mp	-	צלי	נצלו	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	prefix	3mp	-	צלי	ניצלו	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	prefix	3mp	-	צלי	לצלו	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	prefix	3mp	-	צלי	ליצלו	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	prefix	3fp	-	צלי	נצליין	Abgeleiteter Stamm nach S. 149–150 · Im Druck eingeklammerte Form
+317	III-y	Pa	imperative	2ms	-	צלי	צלי	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	imperative	2mp	-	צלי	צלו	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	participial	1cs	-	צלי	מצלינא	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	participial	2ms	-	צלי	מצלית	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	participial	3ms	-	צלי	מצלי	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	participial	3fs	-	צלי	מצליא	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	participial	1cp	-	צלי	מצלינן	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	participial	1cp	-	צלי	מצלניינן	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	participial	1cp	-	צלי	מצלנונן	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	participial	1cp	-	צלי	מצליינן	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	participial	1cp	-	צלי	מצלונן	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	participial	2mp	-	צלי	מצליתו	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	participial	2mp	-	צלי	מצליתון	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	participial	3mp	-	צלי	מצלו	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	participial	3mp	-	צלי	מצלן	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	participial	3mp	-	צלי	מצלין	Abgeleiteter Stamm nach S. 149–150 · Schreibvariante aus Klammernotation
+317	III-y	Pa	participial	3fp	-	צלי	מצליין	Abgeleiteter Stamm nach S. 149–150
+317	III-y	Pa	participial	3fp	-	צלי	מצליאן	Abgeleiteter Stamm nach S. 149–150
+318	I-n+II-w/y	Pe	suffix	-	-	נוח	ניח	Doppelt schwach nach §6.10.1.1 · Person nicht eigens ausgewiesen
+318	I-n+II-w/y	Pe	participial	-	-	נוח	נייח	Doppelt schwach nach §6.10.1.1 · Person nicht eigens ausgewiesen
+318	I-n+II-w/y	Pe	participial	-	-	נוח	נאיח	Doppelt schwach nach §6.10.1.1 · Person nicht eigens ausgewiesen
+318	I-n+II-w/y	Pe	participial	-	-	נוד	ניד	Doppelt schwach nach §6.10.1.1 · Person nicht eigens ausgewiesen
+318	I-n+II-w/y	Pe	prefix	-	-	נוח	לינח	Doppelt schwach nach §6.10.1.1 · Person nicht eigens ausgewiesen
+318	I-n+II-w/y	Pe	prefix	-	-	נוח	נינח	Doppelt schwach nach §6.10.1.1 · Person nicht eigens ausgewiesen
+318	I-n+II-w/y	Pe	infinitive	-	-	נוח	מינח	Doppelt schwach nach §6.10.1.1
+318	I-n+II-w/y	Itpe	suffix	-	-	נוח	איתנח	Doppelt schwach nach §6.10.1.1 · Person nicht eigens ausgewiesen
+318	I-n+II-w/y	Itpe	participial	-	-	נוח	מיתנח	Doppelt schwach nach §6.10.1.1 · Person nicht eigens ausgewiesen
+318	I-n+II-w/y	Itpe	prefix	-	-	נוח	ליתנח	Doppelt schwach nach §6.10.1.1 · Person nicht eigens ausgewiesen
+318	I-n+II-w/y	Itpe	infinitive	-	-	נוח	איתנוחי	Doppelt schwach nach §6.10.1.1
+318	I-n+II-w/y	Af	suffix	-	-	נוח	אנח	Doppelt schwach nach §6.10.1.1 · Person nicht eigens ausgewiesen
+318	I-n+II-w/y	Af	participial	-	-	נוח	מנח	Doppelt schwach nach §6.10.1.1 · Person nicht eigens ausgewiesen
+318	I-n+II-w/y	Af	participial	-	-	נוד	מניד	Doppelt schwach nach §6.10.1.1 · Person nicht eigens ausgewiesen
+318	I-n+II-w/y	Af	participial	-	-	נוד	מוניד	Doppelt schwach nach §6.10.1.1 · Person nicht eigens ausgewiesen
+318	I-n+II-w/y	Af	prefix	-	-	נוח	לינח	Doppelt schwach nach §6.10.1.1 · Person nicht eigens ausgewiesen
+318	I-n+II-w/y	Af	infinitive	-	-	נוח	אנוחי	Doppelt schwach nach §6.10.1.1
+318	I-ʾ/ʿ+geminate	Pe	suffix	-	-	עפף	עאייף	Klasse nach §6.10.2.2, abweichende Überschrift im Anhang · Person nicht eigens ausgewiesen
+318	I-ʾ/ʿ+geminate	Pe	suffix	-	-	עלל	עייל	Klasse nach §6.10.2.2, abweichende Überschrift im Anhang · Person nicht eigens ausgewiesen
+318	I-ʾ/ʿ+geminate	Pe	participial	-	-	אצץ	אייץ	Klasse nach §6.10.2.2, abweichende Überschrift im Anhang · Person nicht eigens ausgewiesen
+318	I-ʾ/ʿ+geminate	Pe	participial	-	-	עלל	עאייל	Klasse nach §6.10.2.2, abweichende Überschrift im Anhang · Person nicht eigens ausgewiesen
+318	I-ʾ/ʿ+geminate	Pe	prefix	-	-	עלל	ליעול	Klasse nach §6.10.2.2, abweichende Überschrift im Anhang · Person nicht eigens ausgewiesen
+318	I-ʾ/ʿ+geminate	Pe	prefix	-	-	עלל	ניעול	Klasse nach §6.10.2.2, abweichende Überschrift im Anhang · Person nicht eigens ausgewiesen
+318	I-ʾ/ʿ+geminate	Pe	infinitive	-	-	עפף	מיעף	Klasse nach §6.10.2.2, abweichende Überschrift im Anhang
+318	I-ʾ/ʿ+geminate	Pe	infinitive	-	-	עלל	מעל	Klasse nach §6.10.2.2, abweichende Überschrift im Anhang · Schreibvariante aus Klammernotation
+318	I-ʾ/ʿ+geminate	Pe	infinitive	-	-	עלל	מיעל	Klasse nach §6.10.2.2, abweichende Überschrift im Anhang · Schreibvariante aus Klammernotation
+318	quadriradical	Pa	suffix	-	-	שעבד	שעבד	Person nicht eigens ausgewiesen
+318	quadriradical	Pa	participial	-	-	שעבד	משעבד	Person nicht eigens ausgewiesen
+318	quadriradical	Pa	prefix	-	-	ערער	ניערער	Person nicht eigens ausgewiesen
+318	quadriradical	Pa	infinitive	-	-	שעבד	שעבודי	Beispielform
+318	quadriradical	Itpa	suffix	-	-	שעבד	אישתעבד	Person nicht eigens ausgewiesen
+318	quadriradical	Itpa	participial	-	-	שעבד	מישתעבד	Person nicht eigens ausgewiesen
+318	quadriradical	Itpa	prefix	-	-	שעבד	לישתעבד	Person nicht eigens ausgewiesen
+318	quadriradical	Itpa	infinitive	-	-	שעבד	אשתעבודי	Beispielform
+319	I-ʾ/ʿ+geminate	Itpe	suffix	-	-	אצץ	אתייצו	Klasse nach §6.10.2.2, abweichende Überschrift im Anhang · Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Pe	suffix	-	-	אתי	אתא	Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Pe	participial	-	-	אתי	אתי	Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Pe	participial	-	-	ארי	ארי	Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Pe	prefix	-	-	אתי	ליתי	Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Pe	infinitive	-	-	אתי	מיתי	Beispielform
+319	I-ʾ/ʿ+III-y	Pe	infinitive	-	-	אתי	מיתא	Beispielform
+319	I-ʾ/ʿ+III-y	Pe	imperative	2ms	-	אתי	תא	Beispielform
+319	I-ʾ/ʿ+III-y	Pe	imperative	2fs	-	אתי	תי	Beispielform
+319	I-ʾ/ʿ+III-y	Pe	imperative	2fs	-	אתי	תאי	Beispielform
+319	I-ʾ/ʿ+III-y	Pe	imperative	2mp	-	אתי	תו	Beispielform
+319	I-ʾ/ʿ+III-y	Pe	imperative	2mp	-	אתי	איתו	Beispielform
+319	I-ʾ/ʿ+III-y	Af	suffix	-	-	אתי	איתי	Schreibvariante aus Klammernotation · Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Af	suffix	-	-	אתי	אייתי	Schreibvariante aus Klammernotation · Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Af	suffix	-	-	ארי	איירי	Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Af	participial	-	-	אתי	מיתי	Schreibvariante aus Klammernotation · Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Af	participial	-	-	אתי	מייתי	Schreibvariante aus Klammernotation · Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Af	participial	-	-	ארי	מיירי	Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Af	prefix	-	-	אתי	ליתי	Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Af	infinitive	-	-	אתי	איתויי	Schreibvariante aus Klammernotation
+319	I-ʾ/ʿ+III-y	Af	infinitive	-	-	אתי	אייתויי	Schreibvariante aus Klammernotation
+319	I-ʾ/ʿ+III-y	Af	participial	-	-	אתי	מתיא	Femininum · Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Af	participial	-	-	אתי	מייתיא	Femininum · Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Af	imperative	-	-	אתי	איתי	Schreibvariante aus Klammernotation · Person nicht eigens ausgewiesen
+319	I-ʾ/ʿ+III-y	Af	imperative	-	-	אתי	אייתי	Schreibvariante aus Klammernotation · Person nicht eigens ausgewiesen
+319	I-y+III-y	Af	suffix	-	-	ידי	אודי	Person nicht eigens ausgewiesen
+319	I-y+III-y	Af	participial	-	-	ידי	מודי	Person nicht eigens ausgewiesen
+319	I-y+III-y	Af	prefix	-	-	ירי	לורי	Person nicht eigens ausgewiesen
+319	I-y+III-y	Af	infinitive	-	-	ירי	אורויי	Beispielform
+319	I-y+III-y	Af	infinitive	-	-	ימי	אומואי	Beispielform
+319	I-y+III-y	Af	imperative	-	-	ידי	אודי	Person nicht eigens ausgewiesen
+319	II-w/y+apocope	Pe	suffix	-	-	קום	קא	Apokope · Person nicht eigens ausgewiesen
+319	II-w/y+apocope	Pe	participial	-	-	קום	קאי	Apokope · Person nicht eigens ausgewiesen
+319	II-w/y+apocope	Pe	prefix	-	-	קום	ניקו	Apokope · Person nicht eigens ausgewiesen
+319	II-w/y+apocope	Pe	infinitive	-	-	קום	קי	Apokope
+319	II-w/y+apocope	Pe	imperative	-	-	קום	קו	Apokope · Person nicht eigens ausgewiesen

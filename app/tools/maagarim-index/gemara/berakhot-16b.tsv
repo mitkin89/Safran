@@ -1,0 +1,564 @@
+segment	index	word	lemma	lang	morph	gloss	role	note	altLemma	altMorph	decision	subject
+1	1	אִי	אי	A	AC	wenn	Bedingung	-	-	-	agree	-
+1	2	הָכִי	הכי	A	AD	so	Artangabe	-	-	-	agree	-
+1	3	מַאי	מאי	A	APi	was	Fragewort	-	-	-	agree	-
+1	4	אִירְיָא	איריא	A	ANcmsd	gerade die Nennung	Fragekern	In der Frage מאי איריא geht es um die ausdrückliche Nennung des Einzelfalls. Vgl. Sokoloff S. 125.	-	-	agree	-
+1	5	הַכּוֹנֵס	ה/כנס	H	HTd/Vqrmsa	wer heiratet	Thema	-	-	-	agree	-
+1	6	אֶת	את	H	HTo	Objektzeichen	Objektmarkierung	-	-	-	agree	-
+1	7	הַבְּתוּלָה	ה/בתולה	H	HTd/Ncfsa	die Jungfrau	Objekt	-	-	-	agree	-
+1	8	אֲפִילּוּ	אפילו	H	HD	sogar	Fokus	אפילו hebt den folgenden Fall hervor und wird hier adverbial gebraucht.	-	-	resolved	-
+1	9	כּוֹנֵס	כנס	H	HVqrmsa	wer heiratet	Thema	-	-	-	agree	-
+1	10	אֶת	את	H	HTo	Objektzeichen	Objektmarkierung	-	-	-	agree	-
+1	11	הָאַלְמָנָה	ה/אלמנה	H	HTd/Ncfsa	die Witwe	Objekt	-	-	-	agree	-
+1	12	נָמֵי	נמי	A	AD	auch	Erweiterung	-	-	-	agree	-
+2	1	הָכָא	הכא	A	AD	hier	Fallangabe	-	-	-	agree	-
+2	2	טְרִיד	טרד	A	AVqsmsa	er ist beunruhigt	Prädikat	Sokoloff S. 515 führt die Stelle unter dem passiven Peʿal-Partizip von טרד an.	-	-	agree	-
+2	3	וְהָכָא	ו/הכא	A	AC/D	und hier	Fallangabe	-	-	-	agree	-
+2	4	לָא	לא	A	ATn	nicht	Verneinung	-	-	-	agree	-
+2	5	טְרִיד	טרד	A	AVqsmsa	er ist beunruhigt	Prädikat	Sokoloff S. 515 führt die Stelle unter dem passiven Peʿal-Partizip von טרד an.	-	-	agree	-
+3	1	אִי	אי	A	AC	wenn	Bedingung	-	-	-	agree	-
+3	2	מִשּׁוּם	משום	A	AR	wegen	Grund	-	-	-	agree	-
+3	3	טִרְדָּא	טרדא	A	ANcfsd	Ablenkung	Ergänzung	Aramäisches Nomen zum vorangehenden טריד. Vgl. die Parallelstelle in Berakhot 11a und Sokoloff S. 515.	-	-	resolved	-
+3	4	אֲפִילּוּ	אפילו	H	HD	sogar	Fokus	אפילו hebt den folgenden Fall hervor und wird hier adverbial gebraucht.	-	-	resolved	-
+3	5	טָבְעָה	טבע	H	HVqp3fs	sank	Bedingungsprädikat	-	-	-	agree	-
+3	6	סְפִינָתוֹ	ספינה	H	HNcfsc/Sp3ms	sein Schiff	Subjekt	-	-	-	agree	-
+3	7	בַּיָּם	ב/ים	H	HRd/Ncmsa	im Meer	Ortsangabe	-	-	-	agree	-
+3	8	נָמֵי	נמי	A	AD	auch	Erweiterung	-	-	-	agree	-
+3	9	אַלְּמָה	אלמה	A	AC	warum dann	Einleitung der Gegenfrage	Die fragende Konjunktion leitet die Gegenfrage ein. Vgl. Sokoloff S. 135.	-	-	resolved	-
+3	10	אָמַר	אמר	A	AVqp3ms	sagte	Redeformel	Die Redeformel lässt sich aramäisch oder hebräisch lesen. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous	-
+3	11	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+3	12	אַבָּא	אבא	A	ANp	Abba	Subjekt	Aramäischer Name innerhalb der Folge רבי אבא בר זבדא. Auch eine hebräische Zuordnung zum Titel רבי ist möglich.	אבא	HNp	ambiguous	-
+3	13	בַּר	בר	A	ANcmsc	Sohn von	Patronym	-	-	-	agree	-
+3	14	זַבְדָּא	זבדא	A	ANp	Zavda	Vatersname	-	-	-	agree	-
+3	15	אָמַר	אמר	A	AVqp3ms	sagte	Redeformel	Die Redeformel lässt sich aramäisch oder hebräisch lesen. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous	-
+3	16	רַב	רב	A	ANp	Rav	Subjekt	-	-	-	agree	-
+3	17	אָבֵל	אבל	H	HVqrmsa	ein Trauernder	Subjekt	Maʾagarim bestimmt אבל hier als Qal-Partizip. Daneben ist die adjektivische Einordnung möglich.	אבל	HAamsa	ambiguous	-
+3	18	חַיָּיב	חייב	H	HAamsa	verpflichtet	Prädikativ	-	-	-	agree	-
+3	19	בְּכָל	ב/כל	H	HR/Ncmsc	zu allen	Geltungsbereich	-	-	-	agree	-
+3	20	מִצְוֹת	מצוה	H	HNcfpa	Geboten	Genitivattribut	Das kongruierende Attribut האמורות bestimmt die Gebote näher. Das Nomen steht im Status absolutus.	-	-	resolved	-
+3	21	הָאֲמוּרוֹת	ה/אמר	H	HTd/Vqsfpa	die genannt sind	Attribut	-	-	-	agree	-
+3	22	בַּתּוֹרָה	ב/תורה	H	HRd/Ncfsa	in der Tora	Textbezug	-	-	-	agree	-
+3	23	חוּץ	חוץ	H	HD	außer	Ausnahme	Adverb in der festen Wendung חוץ מן zur Angabe einer Ausnahme.	-	-	resolved	-
+3	24	מִן	מן	H	HR	von	Ausnahme	Mit חוץ.	-	-	agree	-
+3	25	הַתְּפִילִּין	ה/תפילין	H	HTd/Ncfpa	den Tefillin	Ausnahme	Das feminine Suffix in בהן verweist auf die Tefillin. Auch Maʾagarim setzt die feminine Einzelform תפילה an.	-	-	resolved	-
+3	26	שֶׁהֲרֵי	ש/הרי	H	HTr/Tm	denn ja	Begründung	-	-	-	agree	-
+3	27	נֶאֱמַר	אמר	H	HVNp3ms	wurde gesagt	Prädikat	-	-	-	agree	-
+3	28	בָּהֶן	ב	H	HR/Sp3fp	über sie	Bezug	-	-	-	agree	-
+3	29	פְּאֵר״	פאר	H	HNcmsa	Schmuck	Zitatwort	-	-	-	agree	-
+3	30	שֶׁנֶּאֱמַר	ש/אמר	H	HTr/VNp3ms	wie gesagt wird	Zitateinleitung	-	-	-	agree	-
+3	31	פְּאֵרְךָ	פאר	H	HNcmsc/Sp2ms	deinen Kopfschmuck	Objekt	Ez 24,17.	-	-	agree	-
+3	32	חֲבוֹשׁ	חבש	H	HVqv2ms	binde	Zitatimperativ	-	-	-	agree	-
+3	33	עָלֶיךָ	על	H	HR/Sp2ms	auf dich	Zielangabe	-	-	-	agree	-
+3	34	וְגוֹ׳״	ו/גמר	H	HC/Vqrmsa	und so weiter	Zitatabbruch	Die Abkürzung וגו׳ steht für וגומר. Das Partizip gehört zur Wurzel גמר.	-	-	resolved	-
+4	1	אָמְרִי	אמר	A	AVqrmpa	sie sagen	Prädikat	-	-	-	agree	-
+4	2	הָתָם	התם	A	AD	dort	Fallangabe	-	-	-	agree	-
+4	3	טִרְדָּא	טרדא	A	ANcfsd	Ablenkung	Subjekt	Aramäisches Nomen zum vorangehenden טריד. Vgl. die Parallelstelle in Berakhot 11a und Sokoloff S. 515.	-	-	resolved	-
+4	4	דִרְשׁוּת	ד/רשות	A	ATr/Ncfsa	einer freiwilligen Angelegenheit	Genitivattribut	Gegenbegriff zur religiösen Pflicht.	-	-	agree	-
+4	5	הָכָא	הכא	A	AD	hier	Fallangabe	-	-	-	agree	-
+4	6	טִרְדָּא	טרדא	A	ANcfsd	Ablenkung	Subjekt	Aramäisches Nomen zum vorangehenden טריד. Vgl. die Parallelstelle in Berakhot 11a und Sokoloff S. 515.	-	-	resolved	-
+4	7	דְמִצְוָה	ד/מצוה	A	ATr/Ncfsa	eines Gebots	Genitivattribut	-	-	-	agree	-
+8	2	מַאי	מאי	A	APi	was	Fragewort	-	-	-	agree	-
+8	3	טַעְמָא	טעמא	A	ANcmsd	der Grund	Subjekt	-	-	-	agree	-
+8	4	דְּרַבָּן	ד/רבן	A	ATr/Ncmsa	von Rabban	Titel	-	-	-	agree	-
+8	5	שִׁמְעוֹן	שמעון	H	HNp	Schimon	Bezugsperson	-	-	-	agree	-
+8	6	בֶּן	בן	H	HNcmsc	Sohn von	Patronym	-	-	-	agree	-
+8	7	גַּמְלִיאֵל	גמליאל	H	HNp	Gamliel	Vatersname	-	-	-	agree	-
+8	8	קָסָבַר	קא/סבר	A	AT/Vqrmsa	er meint	Prädikat	-	-	-	agree	-
+8	9	אֲנִינוּת	אנינות	H	HNcfsc	Trauer vor der Beisetzung	Subjekt	-	-	-	agree	-
+8	10	לַיְלָה	לילה	H	HNcmsa	der Nacht	Genitivattribut	-	-	-	agree	-
+8	11	דְּרַבָּנַן	ד/רבנן	A	ATr/Ncmpa	von den Weisen angeordnet	Prädikativ	Der absolute Plural רבנן steht nach ד und bezeichnet den rabbinischen Ursprung der Regel.	-	-	resolved	-
+8	12	דִּכְתִיב	ד/כתב	A	ATr/Vqsmsa	denn es steht geschrieben	Zitateinleitung	-	-	-	agree	-
+8	13	וְאַחֲרִיתָהּ	ו/אחרית	H	HC/Ncfsc/Sp3fs	und ihr Ende	Objekt	Am 8,10.	-	-	agree	-
+8	14	כְּיוֹם	כ/יום	H	HR/Ncmsa	wie ein Tag	Vergleich	-	-	-	agree	-
+8	15	מָר״	מר	H	HAamsa	bitter	Attribut	-	-	-	agree	-
+8	16	וּבִמְקוֹם	ו/ב/מקום	H	HC/R/Ncmsc	und im Falle	Fallangabe	-	-	-	agree	-
+8	17	אִיסְטְנִיס	איסטניס	H	HNcmsa	eines Empfindlichen	Genitivattribut	Griechisches Lehnwort.	-	-	agree	-
+8	18	לָא	לא	A	ATn	nicht	Verneinung	-	-	-	agree	-
+8	19	גְזַרוּ	גזר	A	AVqp3mp	sie verordneten	Prädikat	-	-	-	agree	-
+8	20	בֵּיהּ	ב	A	AR/Sp3ms	für ihn	Bezug	-	-	-	agree	-
+8	21	רַבָּנַן	רבנן	A	ANcmpa	die Gelehrten	Subjekt	-	-	-	agree	-
+10	1	תָּנוּ	תני	A	AVqp3mp	sie lehrten	Zitateinleitung	-	-	-	agree	-
+10	2	רַבָּנַן	רבנן	A	ANcmpa	die Gelehrten	Subjekt	-	-	-	agree	-
+10	3	עֲבָדִים	עבד	H	HNcmpa	Sklaven	Thema	-	-	-	agree	-
+10	4	וּשְׁפָחוֹת	ו/שפחה	H	HC/Ncfpa	und Sklavinnen	Thema	-	-	-	agree	-
+10	5	אֵין	אין	H	HTn	nicht	Verneinung	-	-	-	agree	-
+10	6	עוֹמְדִין	עמד	H	HVqrmpa	man steht	Prädikat	-	-	-	agree	-
+10	7	עֲלֵיהֶם	על	H	HR/Sp3mp	für sie	Bezug	-	-	-	agree	-
+10	8	בְּשׁוּרָה	ב/שורה	H	HR/Ncfsa	in einer Reihe	Artangabe	Aufstellung zum Beileidsbezeigen.	-	-	agree	-
+10	9	וְאֵין	ו/אין	H	HC/Tn	und nicht	Verneinung	-	-	-	agree	-
+10	10	אוֹמְרִים	אמר	H	HVqrmpa	man sagt	Prädikat	-	-	-	agree	-
+10	11	עֲלֵיהֶם	על	H	HR/Sp3mp	für sie	Bezug	-	-	-	agree	-
+10	12	בִּרְכַּת	ברכה	H	HNcfsc	den Segen	Objekt	-	-	-	agree	-
+10	13	אֲבֵלִים	אבל	H	HVqrmpa	der Trauernden	Genitivattribut	Substantiviertes Qal-Partizip, vgl. Maʾagarim zu אבל in Berakhot 16b. Auch als festes Nomen „Trauernde“ möglich.	אבל	HNcmpa	ambiguous	-
+10	14	וְתַנְחוּמֵי	ו/תנחומים	H	HC/Ncmpc	und Trostworte	Objekt	-	-	-	agree	-
+10	15	אֲבֵלִים	אבל	H	HVqrmpa	der Trauernden	Genitivattribut	Substantiviertes Qal-Partizip, vgl. Maʾagarim zu אבל in Berakhot 16b. Auch als festes Nomen „Trauernde“ möglich.	אבל	HNcmpa	ambiguous	-
+11	1	מַעֲשֶׂה	מעשה	H	HNcmsa	ein Vorfall	Erzähleinstieg	-	-	-	agree	-
+11	2	וּמֵתָה	ו/מות	H	HC/Vqp3fs	und es starb	Prädikat	-	-	-	agree	-
+11	3	שִׁפְחָתוֹ	שפחה	H	HNcfsc/Sp3ms	seine Sklavin	Subjekt	-	-	-	agree	-
+11	4	שֶׁל	של	H	HR	von	Genitivanschluss	-	-	-	agree	-
+11	5	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+11	6	אֱלִיעֶזֶר	אליעזר	H	HNp	Elieser	Bezugsperson	-	-	-	agree	-
+11	7	נִכְנְסוּ	כנס	H	HVNp3cp	sie traten ein	Prädikat	-	-	-	agree	-
+11	8	תַּלְמִידָיו	תלמיד	H	HNcmpc/Sp3ms	seine Schüler	Subjekt	-	-	-	agree	-
+11	9	לְנַחֲמוֹ	ל/נחם	H	HR/Vpc/Sp3ms	ihn zu trösten	Zweck	-	-	-	agree	-
+11	10	כֵּיוָן	כיון	H	HC	sobald	Zeitanschluss	Mit ש.	-	-	agree	-
+11	11	שֶׁרָאָה	ש/ראה	H	HTr/Vqp3ms	er sah	Zeitprädikat	-	-	-	agree	-
+11	12	אוֹתָם	את	H	HTo/Sp3mp	sie	Objekt	-	-	-	agree	-
+11	13	עָלָה	עלה	H	HVqp3ms	er stieg hinauf	Prädikat	-	-	-	agree	-
+11	14	לַעֲלִיָּיה	ל/עלייה	H	HRd/Ncfsa	ins Obergemach	Zielangabe	-	-	-	agree	-
+11	15	וְעָלוּ	ו/עלה	H	HC/Vqp3cp	und sie stiegen hinauf	Prädikat	-	-	-	agree	-
+11	16	אַחֲרָיו	אחר	H	HR/Sp3ms	ihm nach	Richtung	-	-	-	agree	-
+11	17	נִכְנַס	כנס	H	HVNp3ms	er trat ein	Prädikat	-	-	-	agree	-
+11	18	לָאַנְפִּילוֹן	ל/אנפילון	H	HRd/Ncmsa	in den Vorraum	Zielangabe	Griechisches Lehnwort.	-	-	agree	-
+11	19	נִכְנְסוּ	כנס	H	HVNp3cp	sie traten ein	Prädikat	-	-	-	agree	-
+11	20	אַחֲרָיו	אחר	H	HR/Sp3ms	ihm nach	Richtung	-	-	-	agree	-
+11	21	נִכְנַס	כנס	H	HVNp3ms	er trat ein	Prädikat	-	-	-	agree	-
+11	22	לַטְּרַקְלִין	ל/טרקלין	H	HRd/Ncmsa	in den Saal	Zielangabe	Griechisches Lehnwort.	-	-	agree	-
+11	23	נִכְנְסוּ	כנס	H	HVNp3cp	sie traten ein	Prädikat	-	-	-	agree	-
+11	24	אַחֲרָיו	אחר	H	HR/Sp3ms	ihm nach	Richtung	-	-	-	agree	-
+11	25	אָמַר	אמר	H	HVqp3ms	sagte	Redeformel	Sprachzugehörigkeit der Formel offen.	-	-	agree	-
+11	26	לָהֶם	ל	H	HR/Sp3mp	zu ihnen	Adressat	-	-	-	agree	-
+11	27	כִּמְדוּמֶּה	כ/דמה	H	HR/VPsmsa	anscheinend	Prädikativ	Das passive Puʿal-Partizip mit כ drückt zusammen mit אני die bisherige Annahme aus.	-	-	resolved	-
+11	28	אֲנִי	אני	H	HPp1cs	ich	Subjekt	-	-	-	agree	-
+11	29	שֶׁאַתֶּם	ש/אתם	H	HTr/Pp2mp	dass ihr	Subjekt	-	-	-	agree	-
+11	30	נִכְוִים	כוה	H	HVNrmpa	euch verbrüht	Prädikat	-	-	-	agree	-
+11	31	בְּפוֹשְׁרִים	ב/פושר	H	HR/Aampa	an Lauwarmem	Bezug	Ergänze Wasser.	-	-	agree	-
+11	32	עַכְשָׁיו	עכשיו	H	HD	jetzt	Zeitangabe	-	-	-	agree	-
+11	33	אִי	אי	H	HTn	nicht	Verneinung	Verkürzung von אין vor אתם, hier keine Bedingung.	-	-	agree	-
+11	34	אַתֶּם	אתם	H	HPp2mp	ihr	Subjekt	-	-	-	agree	-
+11	35	נִכְוִים	כוה	H	HVNrmpa	euch verbrüht	Prädikat	-	-	-	agree	-
+11	36	אֲפִילּוּ	אפילו	H	HD	sogar	Fokus	אפילו hebt den folgenden Fall hervor und wird hier adverbial gebraucht.	-	-	resolved	-
+11	37	בְּחַמֵּי	ב/חם	H	HR/Aampc	an heißestem	Bezug	Verstärkung durch das folgende חמין.	-	-	agree	-
+11	38	חַמִּין	חם	H	HAampa	heißen Wasser	Genitivattribut	Substantiviert.	-	-	agree	-
+11	39	לֹא	לא	H	HTn	nicht	Verneinung	-	-	-	agree	-
+11	40	כָּךְ	כך	H	HD	so	Artangabe	-	-	-	agree	-
+11	41	שָׁנִיתִי	שנה	H	HVqp1cs	ich lehrte	Prädikat	-	-	-	agree	-
+11	42	לָכֶם	ל	H	HR/Sp2mp	euch	Adressat	-	-	-	agree	-
+11	43	עֲבָדִים	עבד	H	HNcmpa	Sklaven	Thema	-	-	-	agree	-
+11	44	וּשְׁפָחוֹת	ו/שפחה	H	HC/Ncfpa	und Sklavinnen	Thema	-	-	-	agree	-
+11	45	אֵין	אין	H	HTn	nicht	Verneinung	-	-	-	agree	-
+11	46	עוֹמְדִים	עמד	H	HVqrmpa	man steht	Prädikat	-	-	-	agree	-
+11	47	עֲלֵיהֶם	על	H	HR/Sp3mp	für sie	Bezug	-	-	-	agree	-
+11	48	בְּשׁוּרָה	ב/שורה	H	HR/Ncfsa	in einer Reihe	Artangabe	Aufstellung zum Beileidsbezeigen.	-	-	agree	-
+11	49	וְאֵין	ו/אין	H	HC/Tn	und nicht	Verneinung	-	-	-	agree	-
+11	50	אוֹמְרִים	אמר	H	HVqrmpa	man sagt	Prädikat	-	-	-	agree	-
+11	51	עֲלֵיהֶם	על	H	HR/Sp3mp	für sie	Bezug	-	-	-	agree	-
+11	52	בִּרְכַּת	ברכה	H	HNcfsc	den Segen	Objekt	-	-	-	agree	-
+11	53	אֲבֵלִים	אבל	H	HVqrmpa	der Trauernden	Genitivattribut	Substantiviertes Qal-Partizip, vgl. Maʾagarim zu אבל in Berakhot 16b. Auch als festes Nomen „Trauernde“ möglich.	אבל	HNcmpa	ambiguous	-
+11	54	וְלֹא	ו/לא	H	HC/Tn	und nicht	Verneinung	-	-	-	agree	-
+11	55	תַּנְחוּמֵי	תנחומים	H	HNcmpc	Trostworte	Objekt	-	-	-	agree	-
+11	56	אֲבֵלִים	אבל	H	HVqrmpa	der Trauernden	Genitivattribut	Substantiviertes Qal-Partizip, vgl. Maʾagarim zu אבל in Berakhot 16b. Auch als festes Nomen „Trauernde“ möglich.	אבל	HNcmpa	ambiguous	-
+11	57	אֶלָּא	אלא	H	HC	vielmehr	Korrektur	-	-	-	agree	-
+11	58	מָה	מה	H	HPi	was	Frageobjekt	-	-	-	agree	-
+11	59	אוֹמְרִים	אמר	H	HVqrmpa	man sagt	Prädikat	-	-	-	agree	-
+11	60	עֲלֵיהֶם	על	H	HR/Sp3mp	für sie	Bezug	-	-	-	agree	-
+11	61	כְּשֵׁם	כ/שם	H	HR/Ncmsa	so wie	Vergleichseinleitung	Feste Wendung כשם ש.	-	-	agree	-
+11	62	שֶׁאוֹמְרִים	ש/אמר	H	HTr/Vqrmpa	wie man sagt	Vergleichsprädikat	-	-	-	agree	-
+11	63	לוֹ	ל	H	HR/Sp3ms	ihm	Dativ	-	-	-	agree	-
+11	64	לְאָדָם	ל/אדם	H	HR/Ncmsa	einem Menschen	Adressat	Präzisierung des vorangehenden לו.	-	-	agree	-
+11	65	עַל	על	H	HR	wegen	Anlass	-	-	-	agree	-
+11	66	שׁוֹרוֹ	שור	H	HNcmsc/Sp3ms	seines Ochsen	Anlass	-	-	-	agree	-
+11	67	וְעַל	ו/על	H	HC/R	und wegen	Anlass	-	-	-	agree	-
+11	68	חֲמוֹרוֹ	חמור	H	HNcmsc/Sp3ms	seines Esels	Anlass	-	-	-	agree	-
+11	69	שֶׁמֵּתוּ	ש/מות	H	HTr/Vqp3cp	die gestorben sind	Relativprädikat	-	-	-	agree	-
+11	70	הַמָּקוֹם	ה/מקום	H	HTd/Ncmsa	der Allgegenwärtige	Subjekt	Gottesbezeichnung.	-	-	agree	-
+11	71	יְמַלֵּא	מלא	H	HVpi3ms	er möge ersetzen	Wunschprädikat	-	-	-	agree	-
+11	72	לְךָ	ל	H	HR/Sp2ms	dir	Dativ	-	-	-	agree	-
+11	73	חֶסְרוֹנְךָ״	חסרון	H	HNcmsc/Sp2ms	deinen Verlust	Objekt	-	-	-	agree	-
+11	74	כָּךְ	כך	H	HD	so	Artangabe	-	-	-	agree	-
+11	75	אוֹמְרִים	אמר	H	HVqrmpa	man sagt	Prädikat	-	-	-	agree	-
+11	76	לוֹ	ל	H	HR/Sp3ms	ihm	Dativ	-	-	-	agree	-
+11	77	עַל	על	H	HR	wegen	Anlass	-	-	-	agree	-
+11	78	עַבְדּוֹ	עבד	H	HNcmsc/Sp3ms	seines Sklaven	Anlass	-	-	-	agree	-
+11	79	וְעַל	ו/על	H	HC/R	und wegen	Anlass	-	-	-	agree	-
+11	80	שִׁפְחָתוֹ	שפחה	H	HNcfsc/Sp3ms	seiner Sklavin	Anlass	-	-	-	agree	-
+11	81	הַמָּקוֹם	ה/מקום	H	HTd/Ncmsa	der Allgegenwärtige	Subjekt	Gottesbezeichnung.	-	-	agree	-
+11	82	יְמַלֵּא	מלא	H	HVpi3ms	er möge ersetzen	Wunschprädikat	-	-	-	agree	-
+11	83	לְךָ	ל	H	HR/Sp2ms	dir	Dativ	-	-	-	agree	-
+11	84	חֶסְרוֹנְךָ״	חסרון	H	HNcmsc/Sp2ms	deinen Verlust	Objekt	-	-	-	agree	-
+12	1	תַּנְיָא	תני	A	AVqsfsa	es wird gelehrt	Zitateinleitung	-	-	-	agree	-
+12	2	אִידַּךְ	אידך	A	APdxfs	eine andere Lehre	Subjekt	Die feminine Form תניא lässt hier eine weitere Baraita als Bezugswort erkennen.	-	-	resolved	-
+12	3	עֲבָדִים	עבד	H	HNcmpa	Sklaven	Thema	-	-	-	agree	-
+12	4	וּשְׁפָחוֹת	ו/שפחה	H	HC/Ncfpa	und Sklavinnen	Thema	-	-	-	agree	-
+12	5	אֵין	אין	H	HTn	nicht	Verneinung	-	-	-	agree	-
+12	6	מַסְפִּידִין	ספד	H	HVhrmpa	man hält eine Trauerrede	Prädikat	-	-	-	agree	-
+12	7	אוֹתָן	את	H	HTo/Sp3fp	sie	Objekt	Rabbinisches אותן auch für gemischte Bezugsgruppe.	-	-	agree	-
+12	8	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+12	9	יוֹסֵי	יוסי	H	HNp	Jose	Subjekt	-	-	-	agree	-
+12	10	אוֹמֵר	אמר	H	HVqrmsa	sagt	Prädikat	-	-	-	agree	-
+12	11	אִם	אם	H	HC	wenn	Bedingung	-	-	-	agree	-
+12	12	עֶבֶד	עבד	H	HNcmsa	ein Sklave	Prädikatsnomen	-	-	-	agree	-
+12	13	כָּשֵׁר	כשר	H	HVqrmsa	rechtschaffen	Attribut	Maʾagarim bestimmt כשר hier als Qal-Partizip. Daneben ist die adjektivische Deutung möglich.	כשר	HAamsa	ambiguous	-
+12	14	הוּא	הוא	H	HPp3ms	er	Subjekt	-	-	-	agree	-
+12	15	אוֹמְרִים	אמר	H	HVqrmpa	man sagt	Prädikat	-	-	-	agree	-
+12	16	עָלָיו	על	H	HR/Sp3ms	über ihn	Bezug	-	-	-	agree	-
+12	17	הוֹי	הוי	H	HTj	ach	Klage	Der Ausruf leitet die Klage um den Verstorbenen ein. Vgl. Maʾagarim zu הוי.	-	-	resolved	-
+12	18	אִישׁ	איש	H	HNcmsa	ein Mann	Ausruf	-	-	-	agree	-
+12	19	טוֹב	טוב	H	HAamsa	gut	Attribut	-	-	-	agree	-
+12	20	וְנֶאֱמָן	ו/אמן	H	HC/VNrmsa	und treu	Attribut	Adjektivisch gebrauchte Nifalform.	-	-	agree	-
+12	21	וְנֶהֱנֶה	ו/הנה	H	HC/VNrmsa	und er lebte	Attribut	Mit מיגיעו im Sinne von seiner Arbeit leben.	-	-	agree	-
+12	22	מִיגִיעוֹ״	מן/יגיע	H	HR/Ncmsc/Sp3ms	von seiner Arbeit	Herkunft	-	-	-	agree	-
+12	23	אָמְרוּ	אמר	H	HVqp3cp	sie sagten	Prädikat	-	-	-	agree	-
+12	24	לוֹ	ל	H	HR/Sp3ms	ihm	Dativ	-	-	-	agree	-
+12	25	אִם	אם	H	HC	wenn	Bedingung	-	-	-	agree	-
+12	26	כֵּן	כן	H	HD	so	Folge	-	-	-	agree	-
+12	27	מָה	מה	H	HPi	was	Frageobjekt	-	-	-	agree	-
+12	28	הִנַּחְתָּ	נוח	H	HVhp2ms	hast du übrig gelassen	Prädikat	-	-	-	agree	-
+12	29	לַכְּשֵׁרִים	ל/כשר	H	HRd/Vqrmpa	den Rechtschaffenen	Dativ	Substantiviertes Qal-Partizip zu כשר gemäß Maʾagarim. Auch als Adjektiv deutbar.	ל/כשר	HRd/Aampa	ambiguous	-
+13	1	תָּנוּ	תני	A	AVqp3mp	sie lehrten	Zitateinleitung	-	-	-	agree	-
+13	2	רַבָּנַן	רבנן	A	ANcmpa	die Gelehrten	Subjekt	-	-	-	agree	-
+13	3	אֵין	אין	H	HTn	nicht	Verneinung	-	-	-	agree	-
+13	4	קוֹרִין	קרא	H	HVqrmpa	man nennt	Prädikat	-	-	-	agree	-
+13	5	אָבוֹת״	אב	H	HNcmpa	Erzväter	Bezeichnung	-	-	-	agree	-
+13	6	אֶלָּא	אלא	H	HC	nur	Einschränkung	-	-	-	agree	-
+13	7	לִשְׁלֹשָׁה	ל/שלוש	H	HR/Acmsa	drei	Bezug	Das maskuline Zahlwort bezeichnet die drei Erzväter. Die Grundform שלוש fasst beide Genera zusammen.	-	-	resolved	-
+13	8	וְאֵין	ו/אין	H	HC/Tn	und nicht	Verneinung	-	-	-	agree	-
+13	9	קוֹרִין	קרא	H	HVqrmpa	man nennt	Prädikat	-	-	-	agree	-
+13	10	אִמָּהוֹת״	אם	H	HNcfpa	Erzmütter	Bezeichnung	-	-	-	agree	-
+13	11	אֶלָּא	אלא	H	HC	nur	Einschränkung	-	-	-	agree	-
+13	12	לְאַרְבַּע	ל/ארבע	H	HR/Acfsa	vier	Bezug	Auf die vier Erzmütter bezogen.	-	-	agree	-
+14	1	אָבוֹת	אב	H	HNcmpa	Erzväter	Thema	-	-	-	agree	-
+14	2	מַאי	מאי	A	APi	was	Fragewort	-	-	-	agree	-
+14	3	טַעְמָא	טעמא	A	ANcmsd	der Grund	Subjekt	-	-	-	agree	-
+14	4	אִילֵּימָא	אי/אמר	A	AC/Vqi3ms	wenn man sagen wollte	Bedingungsprädikat	Zusammenziehung von אי לימא.	-	-	agree	-
+14	5	מִשּׁוּם	משום	A	AR	weil	Begründung	-	-	-	agree	-
+14	6	דְּלָא	ד/לא	A	ATr/Tn	dass nicht	Negierter Anschluss	-	-	-	agree	-
+14	7	יָדְעִינַן	ידע	A	AVqrmpa	wir wissen	Prädikat	Aktives Peʿal-Partizip mit Subjektklitikon der 1. Person Plural. Die anschließende indirekte Frage nennt die unbekannte Abstammung.	-	-	resolved	1cp
+14	8	אִי	אי	A	AC	ob	Indirekte Frage	-	-	-	agree	-
+14	9	מֵרְאוּבֵן	מן/ראובן	A	AR/Np	von Reuven	Abstammung	-	-	-	agree	-
+14	10	קָא	קא	A	AT	–	Aspektpartikel	Aspektpartikel vor אתינן, hier ohne selbständige Zeitangabe.	-	-	agree	-
+14	11	אָתֵינַן	אתי	A	AVqrmpa	wir abstammen	Prädikat	Das Partizip von אתי mit Subjektklitikon der 1. Person Plural bezeichnet hier die Abstammung.	-	-	resolved	1cp
+14	12	אִי	אי	A	AC	oder	Alternative	-	-	-	agree	-
+14	13	מִשִּׁמְעוֹן	מן/שמעון	A	AR/Np	von Schimon	Abstammung	-	-	-	agree	-
+14	14	קָא	קא	A	AT	–	Aspektpartikel	Aspektpartikel vor אתינן, hier ohne selbständige Zeitangabe.	-	-	agree	-
+14	15	אָתֵינַן	אתי	A	AVqrmpa	wir abstammen	Prädikat	Das Partizip von אתי mit Subjektklitikon der 1. Person Plural bezeichnet hier die Abstammung.	-	-	resolved	1cp
+14	16	אִי	אי	A	AC	wenn	Bedingung	-	-	-	agree	-
+14	17	הָכִי	הכי	A	AD	so	Artangabe	-	-	-	agree	-
+14	18	אִמָּהוֹת	אם	H	HNcfpa	Erzmütter	Thema	-	-	-	agree	-
+14	19	נָמֵי	נמי	A	AD	auch	Erweiterung	-	-	-	agree	-
+14	20	לָא	לא	A	ATn	nicht	Verneinung	-	-	-	agree	-
+14	21	יָדְעִינַן	ידע	A	AVqrmpa	wir wissen	Prädikat	Aktives Peʿal-Partizip mit Subjektklitikon der 1. Person Plural. Die anschließende indirekte Frage nennt die unbekannte Abstammung.	-	-	resolved	1cp
+14	22	אִי	אי	A	AC	ob	Indirekte Frage	-	-	-	agree	-
+14	23	מֵרָחֵל	מן/רחל	A	AR/Np	von Rachel	Abstammung	-	-	-	agree	-
+14	24	קָא	קא	A	AT	–	Aspektpartikel	Aspektpartikel vor אתינן, hier ohne selbständige Zeitangabe.	-	-	agree	-
+14	25	אָתֵינַן	אתי	A	AVqrmpa	wir abstammen	Prädikat	Das Partizip von אתי mit Subjektklitikon der 1. Person Plural bezeichnet hier die Abstammung.	-	-	resolved	1cp
+14	26	אִי	אי	A	AC	oder	Alternative	-	-	-	agree	-
+14	27	מִלֵּאָה	מן/לאה	A	AR/Np	von Lea	Abstammung	-	-	-	agree	-
+14	28	קָא	קא	A	AT	–	Aspektpartikel	Aspektpartikel vor אתינן, hier ohne selbständige Zeitangabe.	-	-	agree	-
+14	29	אָתֵינַן	אתי	A	AVqrmpa	wir abstammen	Prädikat	Das Partizip von אתי mit Subjektklitikon der 1. Person Plural bezeichnet hier die Abstammung.	-	-	resolved	1cp
+14	30	אֶלָּא	אלא	A	AC	vielmehr	Korrektur	-	-	-	agree	-
+14	31	עַד	עד	A	AR	bis	Grenze	-	-	-	agree	-
+14	32	הָכָא	הכא	A	AD	hierher	Grenze	-	-	-	agree	-
+14	33	חֲשִׁיבִי	חשיב	A	AAampa	angesehen	Prädikativ	Das Adjektiv חשיב bedeutet hier „angesehen“. Auch als passives Peʿal-Partizip zu חשב deutbar, vgl. Sokoloff S. 487.	חשב	AVqsmpa	ambiguous	-
+14	34	טְפִי	טפי	A	AD	darüber hinaus	Gradangabe	-	-	-	agree	-
+14	35	לָא	לא	A	ATn	nicht	Verneinung	-	-	-	agree	-
+14	36	חֲשִׁיבִי	חשיב	A	AAampa	angesehen	Prädikativ	Das Adjektiv חשיב bedeutet hier „angesehen“. Auch als passives Peʿal-Partizip zu חשב deutbar, vgl. Sokoloff S. 487.	חשב	AVqsmpa	ambiguous	-
+15	1	תַּנְיָא	תני	A	AVqsfsa	es wird gelehrt	Zitateinleitung	-	-	-	agree	-
+15	2	אִידָךְ	אידך	A	APdxfs	eine andere Lehre	Subjekt	Die feminine Form תניא lässt hier eine weitere Baraita als Bezugswort erkennen.	-	-	resolved	-
+15	3	עֲבָדִים	עבד	H	HNcmpa	Sklaven	Thema	-	-	-	agree	-
+15	4	וּשְׁפָחוֹת	ו/שפחה	H	HC/Ncfpa	und Sklavinnen	Thema	-	-	-	agree	-
+15	5	אֵין	אין	H	HTn	nicht	Verneinung	-	-	-	agree	-
+15	6	קוֹרִין	קרא	H	HVqrmpa	man nennt	Prädikat	-	-	-	agree	-
+15	7	אוֹתָם	את	H	HTo/Sp3mp	sie	Objekt	-	-	-	agree	-
+15	8	אַבָּא	אבא	H	HNcmsa	Vater	Ehrentitel	-	-	-	agree	-
+15	9	פְּלוֹנִי״	פלוני	H	HAamsa	Soundso	Namensersatz	Das adjektivische פלוני ersetzt nach אבא einen männlichen Namen.	-	-	resolved	-
+15	10	וְ״אִמָּא	ו/אמא	H	HC/Ncfsa	und Mutter	Ehrentitel	-	-	-	agree	-
+15	11	פְּלוֹנִית״	פלוני	H	HAafsa	Soundso	Namensersatz	Die feminine Form von פלוני ersetzt nach אמא einen weiblichen Namen.	-	-	resolved	-
+15	12	וְשֶׁל	ו/של	H	HC/R	und die von	Genitivanschluss	Elliptisch für die Sklaven.	-	-	agree	-
+15	13	רַבָּן	רבן	H	HNcmsa	Rabban	Titel	-	-	-	agree	-
+15	14	גַּמְלִיאֵל	גמליאל	H	HNp	Gamliel	Bezugsperson	-	-	-	agree	-
+15	15	הָיוּ	היה	H	HVqp3cp	man pflegte	Hilfsverb	Mit Partizip zur Beschreibung der Gewohnheit.	-	-	agree	-
+15	16	קוֹרִים	קרא	H	HVqrmpa	zu nennen	Prädikat	-	-	-	agree	-
+15	17	אוֹתָם	את	H	HTo/Sp3mp	sie	Objekt	-	-	-	agree	-
+15	18	אַבָּא	אבא	H	HNcmsa	Vater	Ehrentitel	-	-	-	agree	-
+15	19	פְּלוֹנִי״	פלוני	H	HAamsa	Soundso	Namensersatz	Das adjektivische פלוני ersetzt nach אבא einen männlichen Namen.	-	-	resolved	-
+15	20	וְ״אִמָּא	ו/אמא	H	HC/Ncfsa	und Mutter	Ehrentitel	-	-	-	agree	-
+15	21	פְּלוֹנִית״	פלוני	H	HAafsa	Soundso	Namensersatz	Die feminine Form von פלוני ersetzt nach אמא einen weiblichen Namen.	-	-	resolved	-
+16	1	מַעֲשֶׂה	מעשה	H	HNcmsa	ein Beispielfall	Subjekt	-	-	-	agree	-
+16	2	לִסְתּוֹר	ל/סתר	H	HR/Vqc	zu widersprechen	Zweck	-	-	-	agree	-
+16	3	מִשּׁוּם	משום	A	AR	weil	Begründung	-	-	-	agree	-
+16	4	דַּחֲשִׁיבִי	ד/חשיב	A	ATr/Aampa	weil sie angesehen waren	Begründung	Die Aussage erklärt die besondere Wertschätzung der Bediensteten. Auch als passives Partizip zu חשב lesbar. Vgl. Sokoloff S. 487.	ד/חשב	ATr/Vqsmpa	ambiguous	-
+17	1	אָמַר	אמר	A	AVqp3ms	sagte	Redeformel	Die Redeformel lässt sich aramäisch oder hebräisch lesen. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous	-
+17	2	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+17	3	אֶלְעָזָר	אלעזר	H	HNp	Eleasar	Subjekt	-	-	-	agree	-
+17	4	מַאי	מאי	A	APi	was	Fragewort	-	-	-	agree	-
+17	5	דִּכְתִיב	ד/כתב	A	ATr/Vqsmsa	was geschrieben steht	Relativprädikat	-	-	-	agree	-
+17	6	כֵּן	כן	H	HTm	so	Artangabe	Ps 63,5.	-	-	agree	-
+17	7	אֲבָרֶכְךָ	ברך	H	HVpi1cs/Sp2ms	ich werde dich preisen	Prädikat	Ps 63,5.	-	-	agree	-
+17	8	בְחַיָּי	ב/חיים	H	HR/Ncmpc/Sp1cs	mein Leben lang	Zeitangabe	-	-	-	agree	-
+17	9	בְּשִׁמְךָ	ב/שם	H	HR/Ncmsc/Sp2ms	in deinem Namen	Artangabe	-	-	-	agree	-
+17	10	אֶשָּׂא	נשא	H	HVqi1cs	ich erhebe	Prädikat	-	-	-	agree	-
+17	11	כַפָּי״	כף	H	HNcfdc/Sp1cs	meine Hände	Objekt	-	-	-	agree	-
+17	12	כֵּן	כן	H	HTm	so	Artangabe	Ps 63,5.	-	-	agree	-
+17	13	אֲבָרֶכְךָ	ברך	H	HVpi1cs/Sp2ms	ich werde dich preisen	Prädikat	Ps 63,5.	-	-	agree	-
+17	14	בְחַיָּי״	ב/חיים	H	HR/Ncmpc/Sp1cs	mein Leben lang	Zeitangabe	-	-	-	agree	-
+17	15	זוֹ	זו	H	HPdxfs	das ist	Zuordnung	-	-	-	agree	-
+17	16	קְרִיאַת	קריאה	H	HNcfsc	die Rezitation	Prädikatsnomen	-	-	-	agree	-
+17	17	שְׁמַע	שמע	H	HVqv2ms	des Schema	Genitivattribut	Der Imperativ aus Dtn 6,4 dient hier als Titel der Rezitation.	שמע	HNp	ambiguous	-
+17	18	בְּשִׁמְךָ	ב/שם	H	HR/Ncmsc/Sp2ms	in deinem Namen	Artangabe	-	-	-	agree	-
+17	19	אֶשָּׂא	נשא	H	HVqi1cs	ich erhebe	Prädikat	-	-	-	agree	-
+17	20	כַפָּי״	כף	H	HNcfdc/Sp1cs	meine Hände	Objekt	-	-	-	agree	-
+17	21	זוֹ	זו	H	HPdxfs	das ist	Zuordnung	-	-	-	agree	-
+17	22	תְּפִלָּה	תפילה	H	HNcfsa	das Gebet	Prädikatsnomen	-	-	-	agree	-
+17	23	וְאִם	ו/אם	H	HC/C	und wenn	Bedingung	-	-	-	agree	-
+17	24	עוֹשֶׂה	עשה	H	HVqrmsa	er handelt	Bedingungsprädikat	-	-	-	agree	-
+17	25	כֵּן	כן	H	HD	so	Artangabe	-	-	-	agree	-
+17	26	עָלָיו	על	H	HR/Sp3ms	über ihn	Bezug	-	-	-	agree	-
+17	27	הַכָּתוּב	ה/כתב	H	HTd/Vqsmsa	die Schrift	Subjekt	Substantiviertes passives Qal-Partizip von כתב. Gemeint ist die Schriftstelle.	-	-	resolved	-
+17	28	אוֹמֵר	אמר	H	HVqrmsa	sagt	Prädikat	-	-	-	agree	-
+17	29	כְּמוֹ	כמו	H	HR	wie	Vergleich	-	-	-	agree	-
+17	30	חֵלֶב	חלב	H	HNcmsa	Fett	Vergleichsgröße	Ps 63,6.	-	-	agree	-
+17	31	וָדֶשֶׁן	ו/דשן	H	HC/Ncmsa	und Mark	Vergleichsgröße	-	-	-	agree	-
+17	32	תִּשְׂבַּע	שבע	H	HVqi3fs	wird satt	Prädikat	-	-	-	agree	-
+17	33	נַפְשִׁי״	נפש	H	HNcbsc/Sp1cs	meine Seele	Subjekt	-	-	-	agree	-
+17	34	וְלֹא	ו/לא	H	HC/Tn	und nicht	Verneinung	-	-	-	agree	-
+17	35	עוֹד	עוד	H	HD	weiterhin	Erweiterung	Mit ולא und אלא im Sinn von und mehr noch.	-	-	agree	-
+17	36	אֶלָּא	אלא	H	HC	vielmehr	Korrektur	-	-	-	agree	-
+17	37	שֶׁנּוֹחֵל	ש/נחל	H	HTr/Vqrmsa	dass er erbt	Prädikat	-	-	-	agree	-
+17	38	שְׁנֵי	שנים	H	HAcmdc	zwei	Zahlwort	-	-	-	agree	-
+17	39	עוֹלָמִים	עולם	H	HNcmpa	Welten	Objekt	-	-	-	agree	-
+17	40	הָעוֹלָם	ה/עולם	H	HTd/Ncmsa	die Welt	Apposition	-	-	-	agree	-
+17	41	הַזֶּה	ה/זה	H	HTd/Pdxms	diese	Demonstrativattribut	-	-	-	agree	-
+17	42	וְהָעוֹלָם	ו/ה/עולם	H	HC/Td/Ncmsa	und die Welt	Apposition	-	-	-	agree	-
+17	43	הַבָּא	ה/בוא	H	HTd/Vqrmsa	die kommt	Attribut	-	-	-	agree	-
+17	44	שֶׁנֶּאֱמַר	ש/אמר	H	HTr/VNp3ms	wie gesagt wird	Zitateinleitung	-	-	-	agree	-
+17	45	וְשִׂפְתֵי	ו/שפה	H	HC/Ncfdc	und mit Lippen	Mittel	Ps 63,6.	-	-	agree	-
+17	46	רְנָנוֹת	רננה	H	HNcfpa	des Jubels	Genitivattribut	-	-	-	agree	-
+17	47	יְהַלֶּל	הלל	H	HVpi3ms	wird preisen	Prädikat	-	-	-	agree	-
+17	48	פִּי״	פה	H	HNcmsc/Sp1cs	mein Mund	Subjekt	-	-	-	agree	-
+18	1	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+18	2	אֶלְעָזָר	אלעזר	H	HNp	Eleasar	Subjekt	-	-	-	agree	-
+18	3	בָּתַר	בתר	A	AC	nachdem	Temporalsatz	Zusammen mit folgendem ד ist בתר eine zeitliche Konjunktion. Vgl. Sokoloff S. 252 zu Berakhot 16b.	-	-	resolved	-
+18	4	דִּמְסַיֵּים	ד/סיים	A	ATr/Vprmsa	er beendet hatte	Zeitprädikat	Das Paʿel-Partizip bezeichnet das Beenden des Gebets, vgl. Sokoloff S. 801 zu Berakhot 16b.	-	-	agree	-
+18	5	צְלוֹתֵיהּ	צלותא	A	ANcfsc/Sp3ms	sein Gebet	Objekt	-	-	-	agree	-
+18	6	אָמַר	אמר	A	AVqrmsa	er pflegte zu sagen	Prädikat	Die wiederkehrende Gebetspraxis spricht für ein Partizip mit habitueller Bedeutung. Auch die Suffixkonjugation ist möglich.	אמר	AVqp3ms	ambiguous	-
+18	7	הָכִי	הכי	A	AD	so	Artangabe	-	-	-	agree	-
+18	8	יְהִי	היה	H	HVqj3ms	es möge sein	Wunschprädikat	Kurze Jussivform.	-	-	agree	-
+18	9	רָצוֹן	רצון	H	HNcmsa	Wille	Subjekt	-	-	-	agree	-
+18	10	מִלְּפָנֶיךָ	מן/ל/פנים	H	HR/R/Ncbpc/Sp2ms	vor dir	Umstandsangabe	Gebetsformel יהי רצון מלפניך. פנים ist ein Pluralwort beider Genera mit Suffix für den angeredeten Gott.	-	-	resolved	-
+18	11	ה׳	יהוה	H	HNp	Ewiger	Anrede	-	-	-	agree	-
+18	12	אֱלֹהֵינוּ	אלהים	H	HNcmpc/Sp1cp	unser Gott	Anrede	-	-	-	agree	-
+18	13	שֶׁתְּשַׁכֵּן	ש/שכן	H	HTr/Vpi2ms	dass du wohnen lässt	Wunschinhalt	Die überlieferte Punktierung spricht für Piʿel. Maʾagarim verzeichnet an dieser Stelle eine abweichende Hifʿil-Lesart.	ש/שכן	HTr/Vhi2ms	ambiguous	-
+18	14	בְּפוּרֵינוּ	ב/פור	H	HR/Ncmsc/Sp1cp	in unserem Los	Bereich	Raschi zu Berakhot 16b,18 und Pinner verstehen פור als „Los, Anteil“. Auch Maʾagarim setzt bei der Schreibung בפורנו dieses Nomen an.	-	-	resolved	-
+18	15	אַהֲבָה	אהבה	H	HNcfsa	Liebe	Objekt	-	-	-	agree	-
+18	16	וְאַחְוָה	ו/אחווה	H	HC/Ncfsa	und Brüderlichkeit	Objekt	-	-	-	agree	-
+18	17	וְשָׁלוֹם	ו/שלום	H	HC/Ncmsa	und Frieden	Objekt	-	-	-	agree	-
+18	18	וְרֵיעוּת	ו/רעות	H	HC/Ncfsa	und Freundschaft	Objekt	-	-	-	agree	-
+18	19	וְתַרְבֶּה	ו/רבה	H	HC/Vhi2ms	und du mehrst	Wunschprädikat	-	-	-	agree	-
+18	20	גְּבוּלֵנוּ	גבול	H	HNcmsc/Sp1cp	unseren Kreis	Objekt	Wörtlich unser Gebiet.	-	-	agree	-
+18	21	בְּתַלְמִידִים	ב/תלמיד	H	HR/Ncmpa	an Schülern	Bezug	-	-	-	agree	-
+18	22	וְתַצְלִיחַ	ו/צלח	H	HC/Vhi2ms	und du lässt gelingen	Wunschprädikat	-	-	-	agree	-
+18	23	סוֹפֵנוּ	סוף	H	HNcmsc/Sp1cp	unser Ende	Objekt	-	-	-	agree	-
+18	24	אַחֲרִית	אחרית	H	HNcfsa	Zukunft	Apposition	Anspielung auf Jer 29,11.	-	-	agree	-
+18	25	וְתִקְוָה	ו/תקווה	H	HC/Ncfsa	und Hoffnung	Apposition	Hebräisches Nomen für Hoffnung in der vollen Schreibung. Vgl. Jer 29,11.	-	-	resolved	-
+18	26	וְתָשִׂים	ו/שים	H	HC/Vqi2ms	und du bestimmst	Wunschprädikat	-	-	-	agree	-
+18	27	חֶלְקֵנוּ	חלק	H	HNcmsc/Sp1cp	unseren Anteil	Objekt	-	-	-	agree	-
+18	28	בְּגַן	ב/גן	H	HR/Ncmsc	im Garten	Ortsangabe	-	-	-	agree	-
+18	29	עֵדֶן	עדן	H	HNp	Eden	Genitivattribut	-	-	-	agree	-
+18	30	וְתַקְּנֵנוּ	ו/תקן	H	HC/Vpi2ms/Sp1cp	und du versiehst uns	Wunschprädikat	-	-	-	agree	-
+18	31	בְּחָבֵר	ב/חבר	H	HR/Ncmsa	mit einem Gefährten	Ergänzung	-	-	-	agree	-
+18	32	טוֹב	טוב	H	HAamsa	gut	Attribut	-	-	-	agree	-
+18	33	וְיֵצֶר	ו/יצר	H	HC/Ncmsa	und einem Trieb	Ergänzung	-	-	-	agree	-
+18	34	טוֹב	טוב	H	HAamsa	gut	Attribut	-	-	-	agree	-
+18	35	בְּעוֹלָמֶךָ	ב/עולם	H	HR/Ncmsc/Sp2ms	in deiner Welt	Ortsangabe	-	-	-	agree	-
+18	36	וְנַשְׁכִּים	ו/שכם	H	HC/Vhi1cp	und wir stehen früh auf	Wunschprädikat	-	-	-	agree	-
+18	37	וְנִמְצָא	ו/מצא	H	HC/Vqi1cp	und wir finden	Wunschprädikat	-	-	-	agree	-
+18	38	יִחוּל	ייחול	H	HNcmsc	das Sehnen	Objekt im Status constructus	Das Nomen ייחול steht vor לבבנו im Status constructus. Gemeint ist das Sehnen des Herzens.	-	-	resolved	-
+18	39	לְבָבֵנוּ	לבב	H	HNcmsc/Sp1cp	unseres Herzens	Genitivattribut	-	-	-	agree	-
+18	40	לְיִרְאָה	ל/ירא	H	HR/Vqc	zu fürchten	Infinitivergänzung	Auch als Substantiv lesbar, hier mit folgendem Objekt.	-	-	agree	-
+18	41	אֶת	את	H	HTo	Objektzeichen	Objektmarkierung	-	-	-	agree	-
+18	42	שְׁמֶךָ	שם	H	HNcmsc/Sp2ms	deinen Namen	Objekt	-	-	-	agree	-
+18	43	וְתָבֹא	ו/בוא	H	HC/Vqi3fs	und es komme	Wunschprädikat	-	-	-	agree	-
+18	44	לְפָנֶיךָ	ל/פנים	H	HR/Ncbpc/Sp2ms	vor dich	Ziel	Die Bitte ist an Gott gerichtet. Das Pluralwort פנים ist in beiden Genera belegt.	-	-	resolved	-
+18	45	קוֹרַת	קורה	H	HNcfsc	Zufriedenheit	Subjekt	Feste Wendung קורת נפש.	-	-	agree	-
+18	46	נַפְשֵׁנוּ	נפש	H	HNcbsc/Sp1cp	unserer Seele	Genitivattribut	Die feste Verbindung קורת נפש bezeichnet innere Genugtuung. נפש ist in beiden Genera belegt.	-	-	resolved	-
+18	47	לְטוֹבָה״	ל/טובה	H	HR/Ncfsa	zum Guten	Zielangabe	-	-	-	agree	-
+19	1	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+19	2	יוֹחָנָן	יוחנן	H	HNp	Jochanan	Subjekt	-	-	-	agree	-
+19	3	בָּתַר	בתר	A	AC	nachdem	Temporalsatz	Zusammen mit folgendem ד ist בתר eine zeitliche Konjunktion. Vgl. Sokoloff S. 252 zu Berakhot 16b.	-	-	resolved	-
+19	4	דִּמְסַיֵּים	ד/סיים	A	ATr/Vprmsa	er beendet hatte	Zeitprädikat	Das Paʿel-Partizip bezeichnet das Beenden des Gebets, vgl. Sokoloff S. 801 zu Berakhot 16b.	-	-	agree	-
+19	5	צְלוֹתֵיהּ	צלותא	A	ANcfsc/Sp3ms	sein Gebet	Objekt	-	-	-	agree	-
+19	6	אָמַר	אמר	A	AVqrmsa	er pflegte zu sagen	Prädikat	Die wiederkehrende Gebetspraxis spricht für ein Partizip mit habitueller Bedeutung. Auch die Suffixkonjugation ist möglich.	אמר	AVqp3ms	ambiguous	-
+19	7	הָכִי	הכי	A	AD	so	Artangabe	-	-	-	agree	-
+19	8	יְהִי	היה	H	HVqj3ms	es möge sein	Wunschprädikat	Kurze Jussivform.	-	-	agree	-
+19	9	רָצוֹן	רצון	H	HNcmsa	Wille	Subjekt	-	-	-	agree	-
+19	10	מִלְּפָנֶיךָ	מן/ל/פנים	H	HR/R/Ncbpc/Sp2ms	vor dir	Umstandsangabe	Gebetsformel יהי רצון מלפניך. פנים ist ein Pluralwort beider Genera mit Suffix für den angeredeten Gott.	-	-	resolved	-
+19	11	ה׳	יהוה	H	HNp	Ewiger	Anrede	-	-	-	agree	-
+19	12	אֱלֹהֵינוּ	אלהים	H	HNcmpc/Sp1cp	unser Gott	Anrede	-	-	-	agree	-
+19	13	שֶׁתָּצִיץ	ש/צוץ	H	HTr/Vhi2ms	dass du hinsiehst	Wunschinhalt	Auch Wurzel ציץ.	-	-	agree	-
+19	14	בְּבׇשְׁתֵּנוּ	ב/בושת	H	HR/Ncfsc/Sp1cp	auf unsere Schande	Bezug	-	-	-	agree	-
+19	15	וְתַבִּיט	ו/נבט	H	HC/Vhi2ms	und du blickst	Wunschprädikat	-	-	-	agree	-
+19	16	בְּרָעָתֵנוּ	ב/רעה	H	HR/Ncfsc/Sp1cp	auf unser Elend	Bezug	-	-	-	agree	-
+19	17	וְתִתְלַבֵּשׁ	ו/לבש	H	HC/Vti2ms	und du dich kleidest	Wunschprädikat	-	-	-	agree	-
+19	18	בְּרַחֲמֶיךָ	ב/רחמים	H	HR/Ncmpc/Sp2ms	in dein Erbarmen	Ergänzung	-	-	-	agree	-
+19	19	וְתִתְכַּסֶּה	ו/כסה	H	HC/Vti2ms	und du dich bedeckst	Wunschprädikat	-	-	-	agree	-
+19	20	בְּעֻזֶּךָ	ב/עוז	H	HR/Ncmsc/Sp2ms	mit deiner Stärke	Ergänzung	Das Suffix richtet sich an Gott. Die Grundform עוז steht hier in voller Schreibung.	-	-	resolved	-
+19	21	וְתִתְעַטֵּף	ו/עטף	H	HC/Vti2ms	und du dich hüllst	Wunschprädikat	-	-	-	agree	-
+19	22	בַּחֲסִידוּתֶךָ	ב/חסידות	H	HR/Ncfsc/Sp2ms	in deine Güte	Ergänzung	-	-	-	agree	-
+19	23	וְתִתְאַזֵּר	ו/אזר	H	HC/Vti2ms	und du dich gürtest	Wunschprädikat	-	-	-	agree	-
+19	24	בַּחֲנִינוּתֶךָ	ב/חנינות	H	HR/Ncfsc/Sp2ms	mit deiner Gnade	Ergänzung	-	-	-	agree	-
+19	25	וְתָבֹא	ו/בוא	H	HC/Vqi3fs	und es komme	Wunschprädikat	-	-	-	agree	-
+19	26	לְפָנֶיךָ	ל/פנים	H	HR/Ncbpc/Sp2ms	vor dich	Ziel	Die Bitte ist an Gott gerichtet. Das Pluralwort פנים ist in beiden Genera belegt.	-	-	resolved	-
+19	27	מִדַּת	מידה	H	HNcfsc	das Maß	Subjekt	-	-	-	agree	-
+19	28	טוּבְךָ	טוב	H	HNcmsc/Sp2ms	deiner Güte	Genitivattribut	-	-	-	agree	-
+19	29	וְעִנְוְתָנוּתֶךְ״	ו/ענוותנות	H	HC/Ncfsc/Sp2ms	und deiner Demut	Genitivattribut	Die kurze Suffixform bezieht sich wie das vorausgehende טובך auf den angeredeten Gott. Das Lemma steht in voller Schreibung.	-	-	resolved	-
+20	1	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+20	2	זֵירָא	זירא	A	ANp	Zera	Subjekt	Aramäischer Personenname in einer Redeeinleitung mit רבי. Eine hebräische Zuordnung zum Titel bleibt möglich.	זירא	HNp	ambiguous	-
+20	3	בָּתַר	בתר	A	AC	nachdem	Temporalsatz	Zusammen mit folgendem ד ist בתר eine zeitliche Konjunktion. Vgl. Sokoloff S. 252 zu Berakhot 16b.	-	-	resolved	-
+20	4	דִּמְסַיֵּים	ד/סיים	A	ATr/Vprmsa	er beendet hatte	Zeitprädikat	Das Paʿel-Partizip bezeichnet das Beenden des Gebets, vgl. Sokoloff S. 801 zu Berakhot 16b.	-	-	agree	-
+20	5	צְלוֹתֵיהּ	צלותא	A	ANcfsc/Sp3ms	sein Gebet	Objekt	-	-	-	agree	-
+20	6	אָמַר	אמר	A	AVqrmsa	er pflegte zu sagen	Prädikat	Die wiederkehrende Gebetspraxis spricht für ein Partizip mit habitueller Bedeutung. Auch die Suffixkonjugation ist möglich.	אמר	AVqp3ms	ambiguous	-
+20	7	הָכִי	הכי	A	AD	so	Artangabe	-	-	-	agree	-
+20	8	יְהִי	היה	H	HVqj3ms	es möge sein	Wunschprädikat	Kurze Jussivform.	-	-	agree	-
+20	9	רָצוֹן	רצון	H	HNcmsa	Wille	Subjekt	-	-	-	agree	-
+20	10	מִלְּפָנֶיךָ	מן/ל/פנים	H	HR/R/Ncbpc/Sp2ms	vor dir	Umstandsangabe	Gebetsformel יהי רצון מלפניך. פנים ist ein Pluralwort beider Genera mit Suffix für den angeredeten Gott.	-	-	resolved	-
+20	11	ה׳	יהוה	H	HNp	Ewiger	Anrede	-	-	-	agree	-
+20	12	אֱלֹהֵינוּ	אלהים	H	HNcmpc/Sp1cp	unser Gott	Anrede	-	-	-	agree	-
+20	13	שֶׁלֹּא	ש/לא	H	HTr/Tn	dass nicht	Negierter Wunsch	-	-	-	agree	-
+20	14	נֶחֱטָא	חטא	H	HVqi1cp	wir sündigen	Wunschprädikat	-	-	-	agree	-
+20	15	וְלֹא	ו/לא	H	HC/Tn	und nicht	Verneinung	-	-	-	agree	-
+20	16	נֵבוֹשׁ	בוש	H	HVqi1cp	wir uns schämen	Wunschprädikat	-	-	-	agree	-
+20	17	וְלֹא	ו/לא	H	HC/Tn	und nicht	Verneinung	-	-	-	agree	-
+20	18	נִכָּלֵם	כלם	H	HVNi1cp	wir beschämt werden	Wunschprädikat	-	-	-	agree	-
+20	19	מֵאֲבוֹתֵינוּ״	מן/אב	H	HR/Ncmpc/Sp1cp	vor unseren Vätern	Bezug	-	-	-	agree	-
+21	1	רַבִּי	רבי	H	HNcmsa	Rabbi	Titel	-	-	-	agree	-
+21	2	חִיָּיא	חייא	A	ANp	Chijja	Subjekt	Aramäischer Personenname in einer Redeeinleitung mit רבי. Eine hebräische Zuordnung zum Titel bleibt möglich.	חייא	HNp	ambiguous	-
+21	3	בָּתַר	בתר	A	AC	nachdem	Temporalsatz	Zusammen mit folgendem ד ist בתר eine zeitliche Konjunktion. Vgl. Sokoloff S. 252 zu Berakhot 16b.	-	-	resolved	-
+21	4	דִּמְצַלֵּי	ד/צלי	A	ATr/Vprmsa	er gebetet hatte	Zeitprädikat	Mit בתר und habituellem Partizip.	-	-	agree	-
+21	5	אָמַר	אמר	A	AVqrmsa	er pflegte zu sagen	Prädikat	Die wiederkehrende Gebetspraxis spricht für ein Partizip mit habitueller Bedeutung. Auch die Suffixkonjugation ist möglich.	אמר	AVqp3ms	ambiguous	-
+21	6	הָכִי	הכי	A	AD	so	Artangabe	-	-	-	agree	-
+21	7	יְהִי	היה	H	HVqj3ms	es möge sein	Wunschprädikat	Kurze Jussivform.	-	-	agree	-
+21	8	רָצוֹן	רצון	H	HNcmsa	Wille	Subjekt	-	-	-	agree	-
+21	9	מִלְּפָנֶיךָ	מן/ל/פנים	H	HR/R/Ncbpc/Sp2ms	vor dir	Umstandsangabe	Gebetsformel יהי רצון מלפניך. פנים ist ein Pluralwort beider Genera mit Suffix für den angeredeten Gott.	-	-	resolved	-
+21	10	ה׳	יהוה	H	HNp	Ewiger	Anrede	-	-	-	agree	-
+21	11	אֱלֹהֵינוּ	אלהים	H	HNcmpc/Sp1cp	unser Gott	Anrede	-	-	-	agree	-
+21	12	שֶׁתְּהֵא	ש/היה	H	HTr/Vqi3fs	dass sei	Wunschinhalt	Rabbinische Form תהא.	-	-	agree	-
+21	13	תּוֹרָתְךָ	תורה	H	HNcfsc/Sp2ms	deine Tora	Subjekt	-	-	-	agree	-
+21	14	אוּמָּנוּתֵנוּ	אומנות	H	HNcfsc/Sp1cp	unser Beruf	Prädikatsnomen	-	-	-	agree	-
+21	15	וְאַל	ו/אל	H	HC/Tn	und nicht	Negierter Wunsch	-	-	-	agree	-
+21	16	יִדְוֶה	דוה	H	HVqi3ms	es möge kranken	Wunschprädikat	-	-	-	agree	-
+21	17	לִבֵּנוּ	לב	H	HNcmsc/Sp1cp	unser Herz	Subjekt	-	-	-	agree	-
+21	18	וְאַל	ו/אל	H	HC/Tn	und nicht	Negierter Wunsch	-	-	-	agree	-
+21	19	יֶחְשְׁכוּ	חשך	H	HVqi3mp	sie mögen finster werden	Wunschprädikat	-	-	-	agree	-
+21	20	עֵינֵינוּ״	עין	H	HNcbdc/Sp1cp	unsere Augen	Subjekt	Dualform von עין für die beiden Augen mit Possessivsuffix der 1. Person Plural. Das Nomen ist in beiden Genera belegt.	-	-	resolved	-
+22	1	רַב	רב	A	ANp	Rav	Subjekt	-	-	-	agree	-
+22	2	בָּתַר	בתר	A	AR	nach	Zeitangabe	-	-	-	agree	-
+22	3	צְלוֹתֵיהּ	צלותא	A	ANcfsc/Sp3ms	seinem Gebet	Zeitbezug	-	-	-	agree	-
+22	4	אָמַר	אמר	A	AVqrmsa	er pflegte zu sagen	Prädikat	Die wiederkehrende Gebetspraxis spricht für ein Partizip mit habitueller Bedeutung. Auch die Suffixkonjugation ist möglich.	אמר	AVqp3ms	ambiguous	-
+22	5	הָכִי	הכי	A	AD	so	Artangabe	-	-	-	agree	-
+22	6	יְהִי	היה	H	HVqj3ms	es möge sein	Wunschprädikat	Kurze Jussivform.	-	-	agree	-
+22	7	רָצוֹן	רצון	H	HNcmsa	Wille	Subjekt	-	-	-	agree	-
+22	8	מִלְּפָנֶיךָ	מן/ל/פנים	H	HR/R/Ncbpc/Sp2ms	vor dir	Umstandsangabe	Gebetsformel יהי רצון מלפניך. פנים ist ein Pluralwort beider Genera mit Suffix für den angeredeten Gott.	-	-	resolved	-
+22	9	ה׳	יהוה	H	HNp	Ewiger	Anrede	-	-	-	agree	-
+22	10	אֱלֹהֵינוּ	אלהים	H	HNcmpc/Sp1cp	unser Gott	Anrede	-	-	-	agree	-
+22	11	שֶׁתִּתֵּן	ש/נתן	H	HTr/Vqi2ms	dass du gibst	Wunschinhalt	-	-	-	agree	-
+22	12	לָנוּ	ל	H	HR/Sp1cp	uns	Dativ	-	-	-	agree	-
+22	13	חַיִּים	חיים	H	HNcmpa	ein Leben	Objekt	-	-	-	agree	-
+22	14	אֲרוּכִּים	ארוך	H	HAampa	lang	Attribut	-	-	-	agree	-
+22	15	חַיִּים	חיים	H	HNcmpa	ein Leben	Apposition	-	-	-	agree	-
+22	16	שֶׁל	של	H	HR	von	Genitivanschluss	-	-	-	agree	-
+22	17	שָׁלוֹם	שלום	H	HNcmsa	Frieden	Genitivattribut	-	-	-	agree	-
+22	18	חַיִּים	חיים	H	HNcmpa	ein Leben	Apposition	-	-	-	agree	-
+22	19	שֶׁל	של	H	HR	von	Genitivanschluss	-	-	-	agree	-
+22	20	טוֹבָה	טובה	H	HNcfsa	Wohlergehen	Genitivattribut	-	-	-	agree	-
+22	21	חַיִּים	חיים	H	HNcmpa	ein Leben	Apposition	-	-	-	agree	-
+22	22	שֶׁל	של	H	HR	von	Genitivanschluss	-	-	-	agree	-
+22	23	בְּרָכָה	ברכה	H	HNcfsa	Segen	Genitivattribut	-	-	-	agree	-
+22	24	חַיִּים	חיים	H	HNcmpa	ein Leben	Apposition	-	-	-	agree	-
+22	25	שֶׁל	של	H	HR	von	Genitivanschluss	-	-	-	agree	-
+22	26	פַּרְנָסָה	פרנסה	H	HNcfsa	Lebensunterhalt	Genitivattribut	-	-	-	agree	-
+22	27	חַיִּים	חיים	H	HNcmpa	ein Leben	Apposition	-	-	-	agree	-
+22	28	שֶׁל	של	H	HR	von	Genitivanschluss	-	-	-	agree	-
+22	29	חִלּוּץ	חילוץ	H	HNcmsc	Kräftigung	Genitivattribut	Mit עצמות als körperliche Stärke.	-	-	agree	-
+22	30	עֲצָמוֹת	עצם	H	HNcfpa	der Knochen	Genitivattribut	-	-	-	agree	-
+22	31	חַיִּים	חיים	H	HNcmpa	ein Leben	Apposition	-	-	-	agree	-
+22	32	שֶׁיֵּשׁ	ש/יש	H	HTr/Tm	in dem es gibt	Relativprädikat	Die hebräische Existenzpartikel יש leitet nach ש eine nähere Bestimmung von חיים ein.	-	-	resolved	-
+22	33	בָּהֶם	ב	H	HR/Sp3mp	darin	Bezug	Bezug auf das Pluralwort חיים.	-	-	agree	-
+22	34	יִרְאַת	יראה	H	HNcfsc	Furcht	Subjekt	-	-	-	agree	-
+22	35	חֵטְא	חטא	H	HNcmsa	vor Sünde	Genitivattribut	-	-	-	agree	-
+22	36	חַיִּים	חיים	H	HNcmpa	ein Leben	Apposition	-	-	-	agree	-
+22	37	שֶׁאֵין	ש/אין	H	HTr/Tn	in dem es nicht gibt	Relativprädikat	-	-	-	agree	-
+22	38	בָּהֶם	ב	H	HR/Sp3mp	darin	Bezug	Bezug auf das Pluralwort חיים.	-	-	agree	-
+22	39	בּוּשָׁה	בושה	H	HNcfsa	Scham	Subjekt	-	-	-	agree	-
+22	40	וּכְלִימָּה	ו/כלימה	H	HC/Ncfsa	und Schande	Subjekt	-	-	-	agree	-
+22	41	חַיִּים	חיים	H	HNcmpa	ein Leben	Apposition	-	-	-	agree	-
+22	42	שֶׁל	של	H	HR	von	Genitivanschluss	-	-	-	agree	-
+22	43	עוֹשֶׁר	עושר	H	HNcmsa	Reichtum	Genitivattribut	-	-	-	agree	-
+22	44	וְכָבוֹד	ו/כבוד	H	HC/Ncmsa	und Ehre	Genitivattribut	-	-	-	agree	-
+22	45	חַיִּים	חיים	H	HNcmpa	ein Leben	Apposition	-	-	-	agree	-
+22	46	שֶׁתְּהֵא	ש/היה	H	HTr/Vqi3fs	dass sei	Wunschinhalt	Rabbinische Form תהא.	-	-	agree	-
+22	47	בָּנוּ	ב	H	HR/Sp1cp	in uns	Bezug	-	-	-	agree	-
+22	48	אַהֲבַת	אהבה	H	HNcfsc	Liebe	Subjekt	-	-	-	agree	-
+22	49	תּוֹרָה	תורה	H	HNcfsa	zur Tora	Genitivattribut	-	-	-	agree	-
+22	50	וְיִרְאַת	ו/יראה	H	HC/Ncfsc	und Furcht	Subjekt	-	-	-	agree	-
+22	51	שָׁמַיִם	שמים	H	HNcmpa	des Himmels	Genitivattribut	-	-	-	agree	-
+22	52	חַיִּים	חיים	H	HNcmpa	ein Leben	Apposition	-	-	-	agree	-
+22	53	שֶׁתְּמַלֵּא	ש/מלא	H	HTr/Vpi2ms	dass du erfüllst	Wunschinhalt	-	-	-	agree	-
+22	54	לָנוּ	ל	H	HR/Sp1cp	uns	Dativ	-	-	-	agree	-
+22	55	אֶת	את	H	HTo	Objektzeichen	Objektmarkierung	-	-	-	agree	-
+22	56	כָּל	כל	H	HNcmsc	alle	Quantor	-	-	-	agree	-
+22	57	מִשְׁאֲלוֹת	משאלה	H	HNcfpc	Wünsche	Objekt	-	-	-	agree	-
+22	58	לִבֵּנוּ	לב	H	HNcmsc/Sp1cp	unseres Herzens	Genitivattribut	-	-	-	agree	-
+22	59	לְטוֹבָה״	ל/טובה	H	HR/Ncfsa	zum Guten	Zielangabe	-	-	-	agree	-
+23	1	רַבִּי	רבי	H	HNp	Rabbi	Subjekt	Titel als Bezeichnung für Jehuda ha-Nasi.	-	-	agree	-
+23	2	בָּתַר	בתר	A	AR	nach	Zeitangabe	-	-	-	agree	-
+23	3	צְלוֹתֵיהּ	צלותא	A	ANcfsc/Sp3ms	seinem Gebet	Zeitbezug	-	-	-	agree	-
+23	4	אָמַר	אמר	A	AVqrmsa	er pflegte zu sagen	Prädikat	Die wiederkehrende Gebetspraxis spricht für ein Partizip mit habitueller Bedeutung. Auch die Suffixkonjugation ist möglich.	אמר	AVqp3ms	ambiguous	-
+23	5	הָכִי	הכי	A	AD	so	Artangabe	-	-	-	agree	-
+23	6	יְהִי	היה	H	HVqj3ms	es möge sein	Wunschprädikat	Kurze Jussivform.	-	-	agree	-
+23	7	רָצוֹן	רצון	H	HNcmsa	Wille	Subjekt	-	-	-	agree	-
+23	8	מִלְּפָנֶיךָ	מן/ל/פנים	H	HR/R/Ncbpc/Sp2ms	vor dir	Umstandsangabe	Gebetsformel יהי רצון מלפניך. פנים ist ein Pluralwort beider Genera mit Suffix für den angeredeten Gott.	-	-	resolved	-
+23	9	ה׳	יהוה	H	HNp	Ewiger	Anrede	-	-	-	agree	-
+23	10	אֱלֹהֵינוּ	אלהים	H	HNcmpc/Sp1cp	unser Gott	Anrede	-	-	-	agree	-
+23	11	וֵאלֹהֵי	ו/אלהים	H	HC/Ncmpc	und Gott	Anrede	-	-	-	agree	-
+23	12	אֲבוֹתֵינוּ	אב	H	HNcmpc/Sp1cp	unserer Väter	Genitivattribut	-	-	-	agree	-
+23	13	שֶׁתַּצִּילֵנוּ	ש/נצל	H	HTr/Vhi2ms/Sp1cp	dass du uns rettest	Wunschinhalt	-	-	-	agree	-
+23	14	מֵעַזֵּי	מן/עז	H	HR/Aampc	vor Dreisten	Gefahr	-	-	-	agree	-
+23	15	פָּנִים	פנים	H	HNcbpa	des Gesichts	Genitivattribut	Das Pluralwort פנים bildet mit עזי oder עזות eine Wendung für Unverschämtheit. Beide Genera sind belegt.	-	-	resolved	-
+23	16	וּמֵעַזּוּת	ו/מן/עזות	H	HC/R/Ncfsc	und vor Dreistigkeit	Gefahr	-	-	-	agree	-
+23	17	פָּנִים	פנים	H	HNcbpa	des Gesichts	Genitivattribut	Das Pluralwort פנים bildet mit עזי oder עזות eine Wendung für Unverschämtheit. Beide Genera sind belegt.	-	-	resolved	-
+23	18	מֵאָדָם	מן/אדם	H	HR/Ncmsa	vor einem Menschen	Gefahr	-	-	-	agree	-
+23	19	רָע	רע	H	HAamsa	böse	Attribut	-	-	-	agree	-
+23	20	וּמִפֶּגַע	ו/מן/פגע	H	HC/R/Ncmsa	und vor einem Geschick	Gefahr	-	-	-	agree	-
+23	21	רָע	רע	H	HAamsa	böse	Attribut	-	-	-	agree	-
+23	22	מִיֵּצֶר	מן/יצר	H	HR/Ncmsa	vor einem Trieb	Gefahr	-	-	-	agree	-
+23	23	רָע	רע	H	HAamsa	böse	Attribut	-	-	-	agree	-
+23	24	מֵחָבֵר	מן/חבר	H	HR/Ncmsa	vor einem Gefährten	Gefahr	-	-	-	agree	-
+23	25	רָע	רע	H	HAamsa	böse	Attribut	-	-	-	agree	-
+23	26	מִשָּׁכֵן	מן/שכן	H	HR/Ncmsa	vor einem Nachbarn	Gefahr	-	-	-	agree	-
+23	27	רָע	רע	H	HAamsa	böse	Attribut	-	-	-	agree	-
+23	28	וּמִשָּׂטָן	ו/מן/שטן	H	HC/R/Ncmsa	und vor dem Widersacher	Gefahr	-	-	-	agree	-
+23	29	הַמַּשְׁחִית	ה/שחת	H	HTd/Vhrmsa	der verdirbt	Attribut	-	-	-	agree	-
+23	30	וּמִדִּין	ו/מן/דין	H	HC/R/Ncmsa	und vor einem Urteil	Gefahr	-	-	-	agree	-
+23	31	קָשֶׁה	קשה	H	HAamsa	hart	Attribut	-	-	-	agree	-
+23	32	וּמִבַּעַל	ו/מן/בעל	H	HC/R/Ncmsc	und vor einem Gegner	Gefahr	Mit דין als Prozessgegner.	-	-	agree	-
+23	33	דִּין	דין	H	HNcmsa	im Rechtsstreit	Genitivattribut	-	-	-	agree	-
+23	34	קָשֶׁה	קשה	H	HAamsa	hart	Attribut	-	-	-	agree	-
+23	35	בֵּין	בין	H	HC	ob	Alternative	-	-	-	agree	-
+23	36	שֶׁהוּא	ש/הוא	H	HTr/Pp3ms	dass er ist	Nebensatz	-	-	-	agree	-
+23	37	בֶּן	בן	H	HNcmsc	Angehöriger	Prädikatsnomen	-	-	-	agree	-
+23	38	בְּרִית	ברית	H	HNcfsa	des Bundes	Genitivattribut	-	-	-	agree	-
+23	39	בֵּין	בין	H	HC	oder	Alternative	-	-	-	agree	-
+23	40	שֶׁאֵינוֹ	ש/אין	H	HTr/Tn/Sp3ms	dass er nicht ist	Nebensatz	-	-	-	agree	-
+23	41	בֶּן	בן	H	HNcmsc	Angehöriger	Prädikatsnomen	-	-	-	agree	-
+23	42	בְּרִית״	ברית	H	HNcfsa	des Bundes	Genitivattribut	-	-	-	agree	-
+24	1	וְאַף	ו/אף	A	AC/Ta	und obwohl	Einräumung	אף bildet mit על גב ד eine einräumende Wendung im Sinn von „obwohl“.	-	-	resolved	-
+24	2	עַל	על	A	AR	auf	Konzessive Wendung	Mit אף und גב.	-	-	agree	-
+24	3	גַּב	גב	A	ANcmsc	Rücken	Konzessive Wendung	Wörtlicher Bestandteil von אף על גב.	-	-	agree	-
+24	4	דְּקָיְימִי	ד/קום	A	ATr/Vqrmpa	dass sie stehen	Konzessivprädikat	-	-	-	agree	-
+24	5	קָצוֹצֵי	קצוצא	A	ANcmpa	wohl Wachleute	Subjekt	Der maskuline Plural ist bei Sokoloff S. 1033 belegt, die Wortbedeutung bleibt dort offen. Raschi zu Berakhot 16b,24 und Pinner verstehen die Gruppe als zum Schutz Rabbis abgestellte Beamte.	-	-	agree	-
+24	6	עֲלֵיהּ	על	A	AR/Sp3ms	um ihn	Ortsangabe	Vorausweisendes Suffix.	-	-	agree	-
+24	7	דְּרַבִּי	ד/רבי	A	ATr/Np	um Rabbi	Bezugsname	Der alleinstehende Titel Rabbi bezeichnet wie zu Beginn des Gebets Jehuda ha-Nasi.	-	-	resolved	-
+25	1	רַב	רב	A	ANcmsa	Rav	Titel	-	-	-	agree	-
+25	2	סָפְרָא	ספרא	A	ANp	Safra	Subjekt	-	-	-	agree	-
+25	3	בָּתַר	בתר	A	AR	nach	Zeitangabe	-	-	-	agree	-
+25	4	צְלוֹתֵיהּ	צלותא	A	ANcfsc/Sp3ms	seinem Gebet	Zeitbezug	-	-	-	agree	-
+25	5	אָמַר	אמר	A	AVqrmsa	er pflegte zu sagen	Prädikat	Die wiederkehrende Gebetspraxis spricht für ein Partizip mit habitueller Bedeutung. Auch die Suffixkonjugation ist möglich.	אמר	AVqp3ms	ambiguous	-
+25	6	הָכִי	הכי	A	AD	so	Artangabe	-	-	-	agree	-
+25	7	יְהִי	היה	H	HVqj3ms	es möge sein	Wunschprädikat	Kurze Jussivform.	-	-	agree	-
+25	8	רָצוֹן	רצון	H	HNcmsa	Wille	Subjekt	-	-	-	agree	-
+25	9	מִלְּפָנֶיךָ	מן/ל/פנים	H	HR/R/Ncbpc/Sp2ms	vor dir	Umstandsangabe	Gebetsformel יהי רצון מלפניך. פנים ist ein Pluralwort beider Genera mit Suffix für den angeredeten Gott.	-	-	resolved	-
+25	10	ה׳	יהוה	H	HNp	Ewiger	Anrede	-	-	-	agree	-
+25	11	אֱלֹהֵינוּ	אלהים	H	HNcmpc/Sp1cp	unser Gott	Anrede	-	-	-	agree	-
+25	12	שֶׁתָּשִׂים	ש/שים	H	HTr/Vqi2ms	dass du stiftest	Wunschinhalt	-	-	-	agree	-
+25	13	שָׁלוֹם	שלום	H	HNcmsa	Frieden	Objekt	-	-	-	agree	-

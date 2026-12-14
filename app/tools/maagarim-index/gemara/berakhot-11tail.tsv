@@ -1,0 +1,138 @@
+page	segment	index	word	lemma	lang	morph	gloss	role	note	altLemma	altMorph	decision
+20	20	1	רַב	רב	A	ANcmsa	Rav	Titel zum Subjekt	-	-	-	agree
+20	20	2	יוֹסֵף	יוסף	A	ANp	Josef	Subjekt	-	-	-	agree
+20	20	3	אָמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	Die Redeeinleitung kann aramäisch oder hebräisch gelesen werden. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous
+20	20	4	עָשָׂה	עשה	H	HVqp3ms	handelte	Prädikat des Bedingungsteils	Gedachtes Subjekt „wer“.	-	-	agree
+20	20	5	כְּדִבְרֵי	כ/דבר	H	HR/Ncmpc	gemäß den Worten von	Maßstab	-	-	-	agree
+20	20	6	בֵּית	בית	H	HNcmsc	der Schule von	Genitivattribut	-	-	-	agree
+20	20	7	שַׁמַּאי	שמאי	H	HNp	Schammai	Genitivattribut	-	-	-	agree
+20	20	8	לֹא	לא	H	HTn	nicht	Negation	-	-	-	agree
+20	20	9	עָשָׂה	עשה	H	HVqp3ms	hat erreicht	Prädikat der Folgerung	Die Handlung gilt als unwirksam.	-	-	agree
+20	20	10	וְלֹא	ו/לא	H	HC/Tn	auch nicht	Verstärkung der Negation	-	-	-	agree
+20	20	11	כְלוּם	כלום	H	HPf	irgendetwas	Objekt	לא עשה ולא כלום „hat überhaupt nichts erzielt“.	-	-	agree
+20	20	12	דִּתְנַן	ד/תני	A	ATr/Vqp1cp	denn wir haben gelernt	Begründende Zitateinleitung	Der anschließende Mischna-Wortlaut ist ausgenommen. Sokoloff S. 1219.	-	-	agree
+20	23	1	רַב	רב	A	ANcmsa	Rav	Titel zum Subjekt	-	-	-	agree
+20	23	2	נַחְמָן	נחמן	A	ANp	Nachman	Subjekt	-	-	-	agree
+20	23	3	בַּר	בר	A	ANcmsc	Sohn von	Patronym	-	-	-	agree
+20	23	4	יִצְחָק	יצחק	A	ANp	Jizchak	Genitivattribut	-	-	-	agree
+20	23	5	אָמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	Die Redeeinleitung kann aramäisch oder hebräisch gelesen werden. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous
+20	23	6	עָשָׂה	עשה	H	HVqp3ms	handelte	Prädikat des Bedingungsteils	Gedachtes Subjekt „wer“.	-	-	agree
+20	23	7	כְּדִבְרֵי	כ/דבר	H	HR/Ncmpc	gemäß den Worten von	Maßstab	-	-	-	agree
+20	23	8	בֵּית	בית	H	HNcmsc	der Schule von	Genitivattribut	-	-	-	agree
+20	23	9	שַׁמַּאי	שמאי	H	HNp	Schammai	Genitivattribut	-	-	-	agree
+20	23	10	חַיָּיב	חייב	H	HAamsc	ist schuldig	Prädikat	Prädikatives Adjektiv in der festen Verbindung חייב מיתה.	-	-	agree
+20	23	11	מִיתָה	מיתה	H	HNcfsa	des Todes	Ergänzung zu חייב	-	-	-	agree
+20	23	12	דִּתְנַן	ד/תני	A	ATr/Vqp1cp	denn wir haben gelernt	Begründende Zitateinleitung	Der anschließende Mischna-Wortlaut ist ausgenommen. Sokoloff S. 1219.	-	-	agree
+20	26	2	מַאי	מאי	A	APi	was	Fragewort	Frage nach dem Wortlaut der Beracha.	-	-	agree
+20	26	3	מְבָרֵךְ	ברך	H	HVprmsa	spricht er als Segen	Prädikat der Frage	Die aramäische Frage greift ein hebräisches Verb der vorangehenden Lehre auf. Die Form ist auch als aramäisches Paʿel möglich.	ברך	AVprmsa	ambiguous
+20	27	1	אָמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	Die Redeeinleitung kann aramäisch oder hebräisch gelesen werden. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous
+20	27	2	רַבִּי	רבי	H	HNcmsa	Rabbi	Gelehrtentitel	-	-	-	agree
+20	27	3	יַעֲקֹב	יעקב	H	HNp	Jakob	Subjekt	-	-	-	agree
+20	27	4	אָמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	Die Redeeinleitung kann aramäisch oder hebräisch gelesen werden. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous
+20	27	5	רַבִּי	רבי	H	HNcmsa	Rabbi	Gelehrtentitel	-	-	-	agree
+20	27	6	אוֹשַׁעְיָא	אושעיא	H	HNp	Oschaja	Zitierter Gewährsmann	-	-	-	agree
+21	20	1	תְּנַן	תני	A	AVqp1cp	wir haben gelernt	Zitateinleitung	Der anschließende Mischna-Wortlaut ist ausgenommen.	-	-	agree
+21	20	2	הָתָם	התם	A	AD	dort	Verweis auf eine weitere Lehrstelle	-	-	-	agree
+21	21	1	מַאי	מאי	A	APi	welcher ist gemeint	Frage nach dem Wortlaut	-	-	-	agree
+21	21	4	כִּי	כי	A	AR	wie	Vergleich	כי הא eröffnet einen Vergleich mit der folgenden Überlieferung.	-	-	agree
+21	21	5	הָא	הא	A	APdxfs	dieser Fall	Verweis	Einführung der folgenden Begebenheit.	-	-	agree
+21	21	6	דְּרַבִּי	ד/רבי	A	ATr/Ncmsa	dass Rabbi	Anschluss des Belegs mit Titel	Aramäische Anbindung des Namens.	-	-	agree
+21	21	7	אַבָּא	אבא	A	ANp	Abba	Erstes Subjekt	Der aramäische Name folgt hier auf רבי und steht wenig später auch nach בר. Die hebräische Zuordnung im Titel ist ebenfalls möglich.	אבא	HNp	ambiguous
+21	21	8	וְרַבִּי	ו/רבי	H	HC/Ncmsa	und Rabbi	Gelehrtentitel	-	-	-	agree
+21	21	9	יוֹסֵי	יוסי	H	HNp	Jose	koordiniertes Subjekt	-	-	-	agree
+21	21	10	בַּר	בר	A	ANcmsc	Sohn von	Patronym	-	-	-	agree
+21	21	11	אַבָּא	אבא	A	ANp	Abba	Genitivattribut	-	-	-	agree
+21	21	12	אִקְּלַעוּ	קלע	A	AVip3mp	kamen zufällig	Prädikat	Itpeʿel mit Assimilation des ת. Sokoloff S. 1020–1021.	-	-	agree
+21	21	13	לְהָהוּא	ל/ההוא	A	AR/Pdxms	an jenen	Zielangabe	-	-	-	agree
+21	21	14	אַתְרָא	אתרא	A	ANcmsd	Ort	Bezugswort von ההוא	-	-	-	agree
+21	21	15	בְּעוֹ	בעי	A	AVqp3mp	sie fragten	Prädikat mit ungenanntem Subjekt	Die Fragenden sind die Ortsansässigen.	-	-	agree
+21	21	16	מִנַּיְיהוּ	מן	A	AR/Sp3mp	sie	Befragte	Wörtlich „von ihnen“. Gemeint sind die beiden angereisten Gelehrten.	-	-	agree
+21	21	17	מַאי	מאי	A	APi	welcher ist gemeint	Frage nach dem Wortlaut	-	-	-	agree
+21	21	20	לָא	לא	A	ATn	nicht	Negation	-	-	-	agree
+21	21	21	הֲוָה	הוי	A	AVqp3ms	es war	Existenzprädikat	Mit בידי „die Antwort wissen“, wörtlich „zur Hand haben“.	-	-	agree
+21	21	22	בִּידַיְיהוּ	ב/ידא	A	AR/Ncfsc/Sp3mp	in ihrer Hand	Besitzangabe	Die Parallele בידיה legt den Singular nahe. Bei einem Suffix der 3. Person Plural kann יי auch nach einem Singular stehen. Vgl. Siegal S. 91. Gemeint ist, dass sie die Antwort nicht wussten.	ב/ידא	AR/Ncfpc/Sp3mp	ambiguous
+21	21	23	וַאֲתוֹ	ו/אתי	A	AC/Vqp3mp	und sie kamen	Erzählprädikat	-	-	-	agree
+21	21	24	שַׁיְילוּהוּ	שאל	A	AVpp3mp/Sp3ms	sie fragten ihn	Prädikat	Die Form mit יי in der Suffixkonjugation spricht für Paʿel, Siegal S. 141 und 313. Auch Peʿal kann „fragen“ bedeuten, Sokoloff S. 1098–1099. Das Suffix greift Rav Matna vor.	שאל	AVqp3mp/Sp3ms	ambiguous
+21	21	25	לְרַב	ל/רב	A	AR/Ncmsa	den Rav	Objekteinleitung	ל markiert das durch Suffix vorweggenommene Objekt.	-	-	agree
+21	21	26	מַתְנָה	מתנה	A	ANp	Matna	Objekt	-	-	-	agree
+21	21	27	לָא	לא	A	ATn	nicht	Negation	-	-	-	agree
+21	21	28	הֲוָה	הוי	A	AVqp3ms	es war	Existenzprädikat	Mit בידי „die Antwort wissen“, wörtlich „zur Hand haben“.	-	-	agree
+21	21	29	בִּידֵיהּ	ב/ידא	A	AR/Ncfsc/Sp3ms	in seiner Hand	Besitzangabe	Zusammen „er wusste es nicht“.	-	-	agree
+21	21	30	אֲתוֹ	אתי	A	AVqp3mp	sie kamen	Erzählprädikat	-	-	-	agree
+21	21	31	שַׁיְילוּהוּ	שאל	A	AVpp3mp/Sp3ms	sie fragten ihn	Prädikat	Die Form mit יי in der Suffixkonjugation spricht für Paʿel, Siegal S. 141 und 313. Auch Peʿal kann „fragen“ bedeuten, Sokoloff S. 1098–1099. Das Suffix greift Rav Jehuda vor.	שאל	AVqp3mp/Sp3ms	ambiguous
+21	21	32	לְרַב	ל/רב	A	AR/Ncmsa	den Rav	Objekteinleitung	-	-	-	agree
+21	21	33	יְהוּדָה	יהודה	A	ANp	Jehuda	Befragter	-	-	-	agree
+21	21	34	אֲמַר	אמר	A	AVqp3ms	er sagte	Antwort	-	-	-	agree
+21	21	35	לְהוּ	ל	A	AR/Sp3mp	ihnen	Adressaten	-	-	-	agree
+21	21	36	הָכִי	הכי	A	AD	so	Verweis auf den Wortlaut	-	-	-	agree
+21	21	37	אָמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	Die Redeeinleitung kann aramäisch oder hebräisch gelesen werden. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous
+21	21	38	שְׁמוּאֵל	שמואל	A	ANp	Schmuel	Zitierter Gewährsmann	-	-	-	agree
+21	21	39	אַהֲבָה	אהבה	H	HNcfsa	Liebe	Beginn des Segensspruchs	-	-	-	agree
+21	21	40	רַבָּה״	רב	H	HAafsa	große	Attribut zu אהבה	-	-	-	agree
+21	22	1	וְאָמַר	ו/אמר	A	AC/Vqp3ms	und es sagte	Redeeinleitung	Die Redeeinleitung mit ו erlaubt eine aramäische und eine hebräische Analyse.	ו/אמר	HC/Vqp3ms	ambiguous
+21	22	2	רַבִּי	רבי	H	HNcmsa	Rabbi	Gelehrtentitel	-	-	-	agree
+21	22	3	זְרִיקָא	זריקא	H	HNp	Zerika	Subjekt	Der Name gehört zur hebräischen Titelfolge רבי זריקא. Die Endung א und der aramäische Satzrahmen lassen auch eine aramäische Einordnung zu.	זריקא	ANp	ambiguous
+21	22	4	אָמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	Die Redeeinleitung kann aramäisch oder hebräisch gelesen werden. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous
+21	22	5	רַבִּי	רבי	H	HNcmsa	Rabbi	Gelehrtentitel	-	-	-	agree
+21	22	6	אַמֵּי	אמי	H	HNp	Ammi	Zitierter Gewährsmann	-	-	-	agree
+21	22	7	אָמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	Die Redeeinleitung kann aramäisch oder hebräisch gelesen werden. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous
+21	22	8	רַבִּי	רבי	H	HNcmsa	Rabbi	Gelehrtentitel	-	-	-	agree
+21	22	9	שִׁמְעוֹן	שמעון	H	HNp	Schimon	Zitierter Gewährsmann	-	-	-	agree
+21	22	10	בֶּן	בן	H	HNcmsc	Sohn von	Patronym	-	-	-	agree
+21	22	11	לָקִישׁ	לקיש	H	HNp	Lakisch	Genitivattribut	-	-	-	agree
+21	22	12	יוֹצֵר	יצר	H	HVqrmsa	der formt	Titelwort des Gebets	Anfang des Segensspruchs nach Jes 45,7.	-	-	agree
+21	22	13	אוֹר״	אור	H	HNcbsa	Licht	Objekt zu יוצר	In der Wendung aus Jes 45,7 ist kein Genus durch Kongruenz festgelegt. אור kann beide Genera haben.	-	-	resolved
+21	22	14	כִּי	כי	A	AC	als	Einleitung des Zeitsatzes	-	-	-	agree
+21	22	15	אֲתָא	אתי	A	AVqp3ms	kam	Prädikat des Zeitsatzes	-	-	-	agree
+21	22	16	רַב	רב	A	ANcmsa	Rav	Titel zum Subjekt	-	-	-	agree
+21	22	17	יִצְחָק	יצחק	A	ANp	Jizchak	Subjekt des Zeitsatzes	-	-	-	agree
+21	22	18	בַּר	בר	A	ANcmsc	Sohn von	Patronym	-	-	-	agree
+21	22	19	יוֹסֵף	יוסף	A	ANp	Josef	Genitivattribut	-	-	-	agree
+21	22	20	אָמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	Die Redeeinleitung kann aramäisch oder hebräisch gelesen werden. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous
+21	22	21	הָא	הא	A	APdxfs	diese Aussage	Thema	Gemeint ist die Lehre von Rabbi Zerika.	-	-	agree
+21	22	22	דְּרַבִּי	ד/רבי	A	ATr/Ncmsa	von Rabbi	Genitivattribut mit Titel	Aramäischer Genitivanschluss mit hebräischem Titel.	-	-	agree
+21	22	23	זְרִיקָא	זריקא	H	HNp	Zerika	Urheber der Aussage	Der Name gehört zur hebräischen Titelfolge רבי זריקא. Die Endung א und der aramäische Satzrahmen lassen auch eine aramäische Einordnung zu.	זריקא	ANp	ambiguous
+21	22	24	לָאו	לאו	A	ATn	nicht	Kontrastierende Negation	Widerspricht der ausdrücklichen Überlieferung.	-	-	agree
+21	22	25	בְּפֵירוּשׁ	ב/פירוש	A	AR/Ncmsa	ausdrücklich	Modalangabe	Sokoloff S. 904–905 belegt בפירוש in der aramäischen Formel mit מכללא. Das Substantiv stammt aus dem Hebräischen. Die Präpositionalgruppe steht hier adverbial.	-	-	resolved
+21	22	26	אִתְּמַר	אמר	A	AVip3ms	wurde überliefert	Passivprädikat	Itpeʿel, Sokoloff S. 142.	-	-	agree
+21	22	27	אֶלָּא	אלא	A	AC	sondern	Kontrast	-	-	-	agree
+21	22	28	מִכְּלָלָא	מן/כללא	A	AR/Ncmsd	durch Schlussfolgerung	Art und Weise	Aus einer allgemeineren Aussage erschlossen.	-	-	agree
+21	22	29	אִתְּמַר	אמר	A	AVip3ms	wurde überliefert	Passivprädikat	Itpeʿel, Sokoloff S. 142.	-	-	agree
+21	22	30	דְּאָמַר	ד/אמר	A	ATr/Vqp3ms	denn es sagte	Einleitung des Belegs	-	-	-	agree
+21	22	31	רַבִּי	רבי	H	HNcmsa	Rabbi	Gelehrtentitel	-	-	-	agree
+21	22	32	זְרִיקָא	זריקא	H	HNp	Zerika	Subjekt	Der Name gehört zur hebräischen Titelfolge רבי זריקא. Die Endung א und der aramäische Satzrahmen lassen auch eine aramäische Einordnung zu.	זריקא	ANp	ambiguous
+21	22	33	אָמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	Die Redeeinleitung kann aramäisch oder hebräisch gelesen werden. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous
+21	22	34	רַבִּי	רבי	H	HNcmsa	Rabbi	Gelehrtentitel	-	-	-	agree
+21	22	35	אַמֵּי	אמי	H	HNp	Ammi	Zitierter Gewährsmann	-	-	-	agree
+21	22	36	אָמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	Die Redeeinleitung kann aramäisch oder hebräisch gelesen werden. Person und Numerus bleiben gleich.	אמר	HVqp3ms	ambiguous
+21	22	37	רַבִּי	רבי	H	HNcmsa	Rabbi	Gelehrtentitel	-	-	-	agree
+21	22	38	שִׁמְעוֹן	שמעון	H	HNp	Schimon	Zitierter Gewährsmann	-	-	-	agree
+21	22	39	בֶּן	בן	H	HNcmsc	Sohn von	Patronym	-	-	-	agree
+21	22	40	לָקִישׁ	לקיש	H	HNp	Lakisch	Genitivattribut	-	-	-	agree
+21	22	41	זֹאת	זאת	H	HPdxfs	dies	Subjekt	-	-	-	agree
+21	22	42	אוֹמֶרֶת	אמר	H	HVqrfsa	besagt	Prädikat der Schlussformel	Formel der Folgerung.	-	-	agree
+21	22	43	בְּרָכוֹת	ברכה	H	HNcfpa	Segenssprüche	Thema	-	-	-	agree
+21	22	44	אֵין	אין	H	HTn	nicht	Negation zum Partizip	-	-	-	agree
+21	22	45	מְעַכְּבוֹת	עכב	H	HVprfpa	beeinträchtigen	Prädikat	Bedeutung mit vorausgehendem אין. Das Ausbleiben des einen Spruches beeinträchtigt den anderen nicht.	-	-	agree
+21	22	46	זוֹ	זו	H	HPdxfs	der eine	Subjekt	Teil der reziproken Konstruktion.	-	-	agree
+21	22	47	אֶת	את	H	HTo	Akkusativzeichen	Objektmarkierung	-	-	-	agree
+21	22	48	זוֹ	זו	H	HPdxfs	den anderen	Objekt	Zweiter Teil der reziproken Konstruktion.	-	-	agree
+21	23	1	אִי	אי	A	AC	wenn	Bedingung	-	-	-	agree
+21	23	2	אָמְרַתְּ	אמר	A	AVqp2ms	du sagst	Prädikat des Bedingungssatzes	Die Endung ת bezeichnet hier den angesprochenen Diskussionspartner.	-	-	agree
+21	23	3	בִּשְׁלָמָא	בשלמא	A	AD	einmal angenommen	Einräumung	-	-	-	agree
+21	23	4	יוֹצֵר	יצר	H	HVqrmsa	der formt	Titelwort des Gebets	Anfang des Segensspruchs nach Jes 45,7.	-	-	agree
+21	23	5	אוֹר״	אור	H	HNcbsa	Licht	Objekt zu יוצר	In der Wendung aus Jes 45,7 ist kein Genus durch Kongruenz festgelegt. אור kann beide Genera haben.	-	-	resolved
+21	23	6	הֲווֹ	הוי	A	AVqp3mp	sie pflegten	Hilfsverb	Periphrastisches Präteritum mit Partizip, Siegal S. 168–169.	-	-	agree
+21	23	7	אָמְרִי	אמר	A	AVqrmpa	zu sprechen	Prädikat mit הוו	-	-	-	agree
+21	23	8	הַיְינוּ	היינו	A	ATm	so erklärt sich	Identifizierende Partikel	Die demonstrative Partikel dient der Gleichsetzung und bleibt auch bei wechselndem Genus und Numerus unverändert. Vgl. Siegal S. 101–102.	-	-	resolved
+21	23	9	דִּבְרָכוֹת	ד/ברכה	A	ATr/Ncfpa	dass Segenssprüche	Einleitung des Folgesatzes mit Subjekt	Aramäisches ד vor hebräischer Wiederaufnahme.	-	-	agree
+21	23	10	אֵין	אין	H	HTn	nicht	Negation zum Partizip	-	-	-	agree
+21	23	11	מְעַכְּבוֹת	עכב	H	HVprfpa	beeinträchtigen	Prädikat	Bedeutung mit vorausgehendem אין. Das Ausbleiben des einen Spruches beeinträchtigt den anderen nicht.	-	-	agree
+21	23	12	זוֹ	זו	H	HPdxfs	der eine	Subjekt	Teil der reziproken Konstruktion.	-	-	agree
+21	23	13	אֶת	את	H	HTo	Akkusativzeichen	Objektmarkierung	-	-	-	agree
+21	23	14	זוֹ	זו	H	HPdxfs	den anderen	Objekt	Zweiter Teil der reziproken Konstruktion.	-	-	agree
+21	23	15	דְּלָא	ד/לא	A	ATr/Tn	weil nicht	Begründung mit Negation	-	-	-	agree
+21	23	16	קָא	קא	A	AT	gerade	Aspektpartikel	Bezieht sich auf das folgende Partizip.	-	-	agree
+21	23	17	אָמְרִי	אמר	A	AVqrmpa	sie sprechen	Prädikat	-	-	-	agree
+21	23	18	אַהֲבָה	אהבה	H	HNcfsa	Liebe	Wortlaut als Objekt	-	-	-	agree
+21	23	19	רַבָּה״	רב	H	HAafsa	große	Attribut zu אהבה	-	-	-	agree

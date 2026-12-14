@@ -1,0 +1,389 @@
+segment	index	word	lemma	lang	morph	gloss	role	note	altLemma	altMorph	decision	subject
+1	1	לֹא	לא	H	HTn	nicht	Negation	-	-	-	agree	-
+1	2	שֶׁיֵּעָקֵר	ש/עקר	H	HTr/VNi3ms	dass verdrängt werde	Prädikat des verneinten Satzes	-	-	-	agree	-
+1	3	יַעֲקֹב״	יעקב	H	HNp	Jakob	Subjekt	Name als Gegenstand der Auslegung.	-	-	agree	-
+1	4	מִמְּקוֹמוֹ	מן/מקום	H	HR/Ncmsc/Sp3ms	von seinem Platz	Herkunft	-	-	-	agree	-
+1	5	אֶלָּא	אלא	H	HC	sondern	Gegensatz	-	-	-	agree	-
+1	6	יִשְׂרָאֵל״	ישראל	H	HNp	Israel	Subjekt	-	-	-	agree	-
+1	7	עִיקָּר	עיקר	H	HNcmsa	Hauptname	Prädikatsnomen	-	-	-	agree	-
+1	8	וְ״יַעֲקֹב״	ו/יעקב	H	HC/Np	und Jakob	Zweites Subjekt	-	-	-	agree	-
+1	9	טָפֵל	טפל	H	HVqrmsa	nachgeordnet	Prädikativ	Maʾagarim führt טפל hier als Qal-Partizip des Musters פָּעֵל. In der Gegenüberstellung mit עיקר ist die adjektivische Lesung ebenfalls möglich.	טפל	HAamsa	ambiguous	-
+1	10	לוֹ	ל	H	HR/Sp3ms	ihm	Bezug	Bezieht sich auf den Namen Israel.	-	-	agree	-
+1	11	וְכֵן	ו/כן	H	HC/D	und so	Verweis	-	-	-	agree	-
+1	12	הוּא	הוא	H	HPp3ms	er	Subjekt der Zitierformel	-	-	-	agree	-
+1	13	אוֹמֵר	אמר	H	HVqrmsa	sagt	Prädikat	-	-	-	agree	-
+1	14	אַל	אל	H	HTn	nicht	Verneinung einer Aufforderung	Jes 43,18.	-	-	agree	-
+1	15	תִּזְכְּרוּ	זכר	H	HVqj2mp	denkt an	Verneinter Jussiv	Jes 43,18 laut OSHB.	-	-	agree	-
+1	16	רִאשֹׁנוֹת	ראשון	H	HAafpa	Früheres	Objekt	Substantiviertes Adjektiv, Jes 43,18.	-	-	agree	-
+1	17	וְקַדְמֹנִיּוֹת	ו/קדמוני	H	HC/Aafpa	und Vorzeitliches	Objekt	Jes 43,18.	-	-	agree	-
+1	18	אַל	אל	H	HTn	nicht	Verneinung einer Aufforderung	-	-	-	agree	-
+1	19	תִּתְבֹּנָנוּ״	בין	H	HVrj2mp	sinnt nach	Verneinter Jussiv	Hitpolel, Jes 43,18 laut OSHB.	-	-	agree	-
+1	20	אַל	אל	H	HTn	nicht	Verneinung einer Aufforderung	Jes 43,18.	-	-	agree	-
+1	21	תִּזְכְּרוּ	זכר	H	HVqj2mp	denkt an	Verneinter Jussiv	Jes 43,18 laut OSHB.	-	-	agree	-
+1	22	רִאשֹׁנוֹת״	ראשון	H	HAafpa	Früheres	Objekt	Substantiviertes Adjektiv, Jes 43,18.	-	-	agree	-
+1	23	זֶה	זה	H	HPdxms	dies	Rückverweis	-	-	-	agree	-
+1	24	שִׁעְבּוּד	שעבוד	H	HNcmsc	Unterwerfung	Prädikatsnomen	-	-	-	agree	-
+1	25	מַלְכֻיוֹת	מלכות	H	HNcfpa	unter die Reiche	Genitivattribut	-	-	-	agree	-
+1	26	וְקַדְמֹנִיּוֹת	ו/קדמוני	H	HC/Aafpa	und Vorzeitliches	Objekt	Jes 43,18.	-	-	agree	-
+1	27	אַל	אל	H	HTn	nicht	Verneinung einer Aufforderung	-	-	-	agree	-
+1	28	תִּתְבֹּנָנוּ״	בין	H	HVrj2mp	sinnt nach	Verneinter Jussiv	Hitpolel, Jes 43,18 laut OSHB.	-	-	agree	-
+1	29	זוֹ	זו	H	HPdxfs	dies	Rückverweis	-	-	-	agree	-
+1	30	יְצִיאַת	יציאה	H	HNcfsc	Auszug	Prädikatsnomen	-	-	-	agree	-
+1	31	מִצְרַיִם	מצרים	H	HNp	aus Ägypten	Genitivattribut	-	-	-	agree	-
+2	1	הִנְנִי	הנה	H	HTm/Sp1cs	siehe, ich	Präsentation mit Subjektbezug	Jes 43,19.	-	-	agree	-
+2	2	עֹשֶׂה	עשה	H	HVqrmsa	schaffe	Prädikat	-	-	-	agree	-
+2	3	חֲדָשָׁה	חדש	H	HAafsa	Neues	Objekt	Substantiviertes Adjektiv.	-	-	agree	-
+2	4	עַתָּה	עתה	H	HD	jetzt	Zeitangabe	-	-	-	agree	-
+2	5	תִצְמָח״	צמח	H	HVqi3fs	sprießt es	Prädikat	Femininer Bezug auf חדשה.	-	-	agree	-
+2	6	תָּנֵי	תני	A	AVqrmsa	lehrt	Überlieferungsformel	-	-	-	agree	-
+2	7	רַב	רב	A	ANcmsa	Rav	Titel zum Subjekt	-	-	-	agree	-
+2	8	יוֹסֵף	יוסף	A	ANp	Josef	Subjekt	-	-	-	agree	-
+2	9	זוֹ	זו	H	HPdxfs	dies	Rückverweis	-	-	-	agree	-
+2	10	מִלְחֶמֶת	מלחמה	H	HNcfsc	Krieg	Prädikatsnomen	-	-	-	agree	-
+2	11	גּוֹג	גוג	H	HNp	Gogs	Genitivattribut	-	-	-	agree	-
+2	12	וּמָגוֹג	ו/מגוג	H	HC/Np	und Magogs	Genitivattribut	-	-	-	agree	-
+3	1	מָשָׁל	משל	H	HNcmsa	Gleichnis	Erzählbeginn	-	-	-	agree	-
+3	2	לְמָה	ל/מה	H	HR/Pi	womit	Vergleichsfrage	-	-	-	agree	-
+3	3	הַדָּבָר	ה/דבר	H	HTd/Ncmsa	die Sache	Subjekt	-	-	-	agree	-
+3	4	דּוֹמֶה	דמה	H	HVqrmsa	ist vergleichbar	Prädikat	-	-	-	agree	-
+3	5	לְאָדָם	ל/אדם	H	HR/Ncmsa	mit einem Menschen	Vergleichsgröße	-	-	-	agree	-
+3	6	שֶׁהָיָה	ש/היה	H	HTr/Vqp3ms	der war	Hilfsverb	Zusammen mit dem Partizip eine andauernde Handlung.	-	-	agree	-
+3	7	מְהַלֵּךְ	הלך	H	HVprmsa	unterwegs	Prädikat	-	-	-	agree	-
+3	8	בַּדֶּרֶךְ	ב/דרך	H	HRd/Ncbsa	auf dem Weg	Ortsangabe	-	-	-	agree	-
+3	9	וּפָגַע	ו/פגע	H	HC/Vqp3ms	und begegnete	Prädikat	-	-	-	agree	-
+3	10	בּוֹ	ב	H	HR/Sp3ms	ihm	Ergänzung zu פגע	-	-	-	agree	-
+3	11	זְאֵב	זאב	H	HNcmsa	ein Wolf	Subjekt	-	-	-	agree	-
+3	12	וְנִיצַּל	ו/נצל	H	HC/VNp3ms	und er wurde gerettet	Prädikat	Subjekt ist der Mensch.	-	-	agree	-
+3	13	מִמֶּנּוּ	מן	H	HR/Sp3ms	vor ihm	Ergänzung zu ניצל	-	-	-	agree	-
+3	14	וְהָיָה	ו/היה	H	HC/Vqp3ms	und er pflegte	Hilfsverb	-	-	-	agree	-
+3	15	מְסַפֵּר	ספר	H	HVprmsa	zu erzählen	Prädikat	-	-	-	agree	-
+3	16	וְהוֹלֵךְ	ו/הלך	H	HC/Vqrmsa	und fuhr damit fort	Fortdauer der Handlung	הולך drückt die Fortdauer des Erzählens aus.	-	-	agree	-
+3	17	מַעֲשֵׂה	מעשה	H	HNcmsc	die Geschichte	Objekt	-	-	-	agree	-
+3	18	זְאֵב	זאב	H	HNcmsa	des Wolfs	Genitivattribut	-	-	-	agree	-
+3	19	פָּגַע	פגע	H	HVqp3ms	begegnete	Prädikat	-	-	-	agree	-
+3	20	בּוֹ	ב	H	HR/Sp3ms	ihm	Ergänzung zu פגע	-	-	-	agree	-
+3	21	אֲרִי	ארי	H	HNcmsa	ein Löwe	Subjekt	-	-	-	agree	-
+3	22	וְנִיצַּל	ו/נצל	H	HC/VNp3ms	und er wurde gerettet	Prädikat	Subjekt ist der Mensch.	-	-	agree	-
+3	23	מִמֶּנּוּ	מן	H	HR/Sp3ms	vor ihm	Ergänzung zu ניצל	-	-	-	agree	-
+3	24	וְהָיָה	ו/היה	H	HC/Vqp3ms	und er pflegte	Hilfsverb	-	-	-	agree	-
+3	25	מְסַפֵּר	ספר	H	HVprmsa	zu erzählen	Prädikat	-	-	-	agree	-
+3	26	וְהוֹלֵךְ	ו/הלך	H	HC/Vqrmsa	und fuhr damit fort	Fortdauer der Handlung	הולך drückt die Fortdauer des Erzählens aus.	-	-	agree	-
+3	27	מַעֲשֵׂה	מעשה	H	HNcmsc	die Geschichte	Objekt	-	-	-	agree	-
+3	28	אֲרִי	ארי	H	HNcmsa	des Löwen	Genitivattribut	-	-	-	agree	-
+3	29	פָּגַע	פגע	H	HVqp3ms	begegnete	Prädikat	-	-	-	agree	-
+3	30	בּוֹ	ב	H	HR/Sp3ms	ihm	Ergänzung zu פגע	-	-	-	agree	-
+3	31	נָחָשׁ	נחש	H	HNcmsa	eine Schlange	Subjekt	-	-	-	agree	-
+3	32	וְנִיצַּל	ו/נצל	H	HC/VNp3ms	und er wurde gerettet	Prädikat	Subjekt ist der Mensch.	-	-	agree	-
+3	33	מִמֶּנּוּ	מן	H	HR/Sp3ms	vor ihm	Ergänzung zu ניצל	-	-	-	agree	-
+3	34	שָׁכַח	שכח	H	HVqp3ms	er vergaß	Prädikat	-	-	-	agree	-
+3	35	מַעֲשֵׂה	מעשה	H	HNcmsc	die Geschichte	Objekt	-	-	-	agree	-
+3	36	שְׁנֵיהֶם	שנים	H	HAcmdc/Sp3mp	der beiden	Genitivattribut	Bezieht sich auf Wolf und Löwen.	-	-	agree	-
+3	37	וְהָיָה	ו/היה	H	HC/Vqp3ms	und er pflegte	Hilfsverb	-	-	-	agree	-
+3	38	מְסַפֵּר	ספר	H	HVprmsa	zu erzählen	Prädikat	-	-	-	agree	-
+3	39	וְהוֹלֵךְ	ו/הלך	H	HC/Vqrmsa	und fuhr damit fort	Fortdauer der Handlung	הולך drückt die Fortdauer des Erzählens aus.	-	-	agree	-
+3	40	מַעֲשֵׂה	מעשה	H	HNcmsc	die Geschichte	Objekt	-	-	-	agree	-
+3	41	נָחָשׁ	נחש	H	HNcmsa	der Schlange	Genitivattribut	-	-	-	agree	-
+3	42	אַף	אף	H	HD	ebenso	Vergleich	-	-	-	agree	-
+3	43	כָּךְ	כך	H	HD	so	Rückverweis	-	-	-	agree	-
+3	44	יִשְׂרָאֵל	ישראל	H	HNp	Israel	Thema	Israel wird mit dem Reisenden verglichen.	-	-	agree	-
+3	45	צָרוֹת	צרה	H	HNcfpa	Bedrängnisse	Subjekt	-	-	-	agree	-
+3	46	אַחֲרוֹנוֹת	אחרון	H	HAafpa	spätere	Attribut	-	-	-	agree	-
+3	47	מְשַׁכְּחוֹת	שכח	H	HVprfpa	lassen vergessen	Prädikat	Piʿel mit kausativem Sinn.	-	-	agree	-
+3	48	אֶת	את	H	HTo	Akkusativzeichen	Objektmarkierung	-	-	-	agree	-
+3	49	הָרִאשׁוֹנוֹת	ה/ראשון	H	HTd/Aafpa	die früheren	Objekt	Substantiviertes Attribut zu den vorausgesetzten Nöten.	-	-	agree	-
+4	1	אַבְרָם	אברם	H	HNp	Abram	Subjekt	1 Chr 1,27.	-	-	agree	-
+4	2	הוּא	הוא	H	HPp3ms	er	Kopula	-	-	-	agree	-
+4	3	אַבְרָהָם״	אברהם	H	HNp	Abraham	Prädikatsname	-	-	-	agree	-
+5	1	בַּתְּחִלָּה	ב/תחלה	H	HRd/Ncfsa	anfangs	Zeitangabe	Die punktierte Grundform bei Maʾagarim ist תְּחִלָּה. Die unpunktierte Schreibvariante תחילה bezeichnet dasselbe Wort.	-	-	resolved	-
+5	2	נַעֲשָׂה	עשה	H	HVNp3ms	wurde	Kopula	Das Qamatz am Wortende kennzeichnet hier die Vergangenheitsform.	-	-	agree	-
+5	3	אָב	אב	H	HNcmsa	Vater	Prädikatsnomen	Wortspiel mit dem Namen Abram.	-	-	agree	-
+5	4	לַאֲרָם	ל/ארם	H	HR/Np	für Aram	Ergänzung zu אב	Wortspiel mit Abram.	-	-	agree	-
+5	5	וּלְבַסּוֹף	ו/ל/ב/סוף	H	HC/R/Rd/Ncmsa	und schließlich	Zeitangabe	Patach unter ב und Dagesch in ס zeigen den Artikel innerhalb der festen Wendung לבסוף.	-	-	resolved	-
+5	6	נַעֲשָׂה	עשה	H	HVNp3ms	wurde	Kopula	Wie im ersten Teil des Vergleichs steht die Vergangenheitsform.	-	-	agree	-
+5	7	אָב	אב	H	HNcmsa	Vater	Prädikatsnomen	-	-	-	agree	-
+5	8	לְכָל	ל/כל	H	HR/Ncmsc	für die ganze	Bezugsbereich	-	-	-	agree	-
+5	9	הָעוֹלָם	ה/עולם	H	HTd/Ncmsa	Welt	Genitivattribut	-	-	-	agree	-
+5	10	כּוּלּוֹ	כל	H	HNcmsc/Sp3ms	insgesamt	Bekräftigung	Maskulines Suffix nach עולם.	-	-	agree	-
+6	1	שָׂרַי	שרי	H	HNp	Sarai	Subjekt	-	-	-	agree	-
+6	2	הִיא	היא	H	HPp3fs	sie	Kopula	-	-	-	agree	-
+6	3	שָׂרָה״	שרה	H	HNp	Sara	Prädikatsname	-	-	-	agree	-
+7	1	בַּתְּחִלָּה	ב/תחלה	H	HRd/Ncfsa	anfangs	Zeitangabe	Die punktierte Grundform bei Maʾagarim ist תְּחִלָּה. Die unpunktierte Schreibvariante תחילה bezeichnet dasselbe Wort.	-	-	resolved	-
+7	2	נַעֲשֵׂית	עשה	H	HVNrfsa	wurde	Prädikat	Die Form passt zum femininen Nifʿal-Partizip. Die zeitliche Abfolge und die Parallele נעשה bei Abraham lassen auch die rabbinische Vergangenheitsform für die 3. Person f. Sg. zu.	עשה	HVNp3fs	ambiguous	-
+7	3	שָׂרַי	שרי	H	HNp	Sarai	Prädikatsname	Die Auslegung bezieht den Namen Sarai auf die Fürstin des eigenen Volkes. Maʾagarim ordnet die Stelle dem Titel שר zu. Das Wortspiel begründet keine reguläre Suffixbildung.	שר	HNcfsa	ambiguous	-
+7	4	לְאוּמָּתָהּ	ל/אומה	H	HR/Ncfsc/Sp3fs	für ihr Volk	Bezugsbereich	-	-	-	agree	-
+7	5	וּלְבַסּוֹף	ו/ל/ב/סוף	H	HC/R/Rd/Ncmsa	und schließlich	Zeitangabe	Patach unter ב und Dagesch in ס zeigen den Artikel innerhalb der festen Wendung לבסוף.	-	-	resolved	-
+7	6	נַעֲשֵׂית	עשה	H	HVNrfsa	wurde	Prädikat	Die Form passt zum femininen Nifʿal-Partizip. Die zeitliche Abfolge und die Parallele נעשה bei Abraham lassen auch die rabbinische Vergangenheitsform für die 3. Person f. Sg. zu.	עשה	HVNp3fs	ambiguous	-
+7	7	שָׂרָה	שרה	H	HNp	Sara	Prädikatsname	Die Auslegung liest den Namen Sara zugleich als Titel „Fürstin“. Maʾagarim verzeichnet hier שר.	שר	HNcfsa	ambiguous	-
+7	8	לְכָל	ל/כל	H	HR/Ncmsc	für die ganze	Bezugsbereich	-	-	-	agree	-
+7	9	הָעוֹלָם	ה/עולם	H	HTd/Ncmsa	Welt	Genitivattribut	-	-	-	agree	-
+7	10	כּוּלּוֹ	כל	H	HNcmsc/Sp3ms	insgesamt	Bekräftigung	Maskulines Suffix nach עולם.	-	-	agree	-
+8	1	תָּנֵי	תני	A	AVqrmsa	lehrt	Überlieferungsformel	-	-	-	agree	-
+8	2	בַּר	בר	A	ANcmsc	Sohn	Bestandteil des Namens	-	-	-	agree	-
+8	3	קַפָּרָא	קפרא	A	ANp	Kappara	Namenszusatz	Bar Kappara als Personenname.	-	-	agree	-
+8	4	כָּל	כל	H	HNcmsc	jeder	Quantifizierung	-	-	-	agree	-
+8	5	הַקּוֹרֵא	ה/קרא	H	HTd/Vqrmsa	der nennt	Substantiviertes Subjekt	Substantiviertes Partizip.	-	-	agree	-
+8	6	לְאַבְרָהָם	ל/אברהם	H	HR/Np	Abraham	Benannter	-	-	-	agree	-
+8	7	אַבְרָם״	אברם	H	HNp	Abram	Prädikativer Name	-	-	-	agree	-
+8	8	עוֹבֵר	עבר	H	HVqrmsa	verstößt	Prädikat	-	-	-	agree	-
+8	9	בַּעֲשֵׂה	ב/עשה	H	HR/Vqv2ms	ein Gebot	Präpositionsergänzung	Maʾagarim bestätigt den zitierten Imperativ „tu!“ als Bezeichnung eines positiven Gebots.	-	-	agree	-
+8	10	שֶׁנֶּאֱמַר	ש/אמר	H	HTr/VNp3ms	wie geschrieben steht	Zitateinleitung	-	-	-	agree	-
+8	11	וְהָיָה	ו/היה	H	HC/Vqq3ms	und es soll sein	Kopula	Gen 17,5 laut OSHB.	-	-	agree	-
+8	12	שִׁמְךָ	שם	H	HNcmsc/Sp2ms	dein Name	Subjekt	Gen 17,5.	-	-	agree	-
+8	13	אַבְרָהָם״	אברהם	H	HNp	Abraham	Prädikatsname	-	-	-	agree	-
+8	14	רַבִּי	רבי	H	HNcmsa	Rabbi	Gelehrtentitel	-	-	-	agree	-
+8	15	אֱלִיעֶזֶר	אליעזר	H	HNp	Elieser	Subjekt	-	-	-	agree	-
+8	16	אוֹמֵר	אמר	H	HVqrmsa	sagt	Prädikat	-	-	-	agree	-
+8	17	עוֹבֵר	עבר	H	HVqrmsa	verstößt	Prädikat	-	-	-	agree	-
+8	18	בְּלָאו	ב/לאו	H	HR/Ncmsa	gegen ein Verbot	Ergänzung	לאו bezeichnet substantivisch ein Verbot, parallel zu עשה für ein Gebot. Maʾagarim führt die zugrunde liegende Negationspartikel.	ב/לאו	HR/Tn	ambiguous	-
+8	19	שֶׁנֶּאֱמַר	ש/אמר	H	HTr/VNp3ms	wie geschrieben steht	Zitateinleitung	-	-	-	agree	-
+8	20	וְלֹא	ו/לא	H	HC/Tn	und nicht	Negation	Gen 17,5.	-	-	agree	-
+8	21	יִקָּרֵא	קרא	H	HVNi3ms	soll genannt werden	Prädikat	Gen 17,5 laut OSHB.	-	-	agree	-
+8	22	עוֹד	עוד	H	HD	weiterhin	Zeitangabe	-	-	-	agree	-
+8	23	אֶת	את	H	HTo	–	Objektmarker	In eckigen Klammern. Gen 17,5 mit את bei passivischem Verb.	-	-	agree	-
+8	24	שִׁמְךָ	שם	H	HNcmsc/Sp2ms	deinen Namen	Objekt im unpersönlichen Passiv	-	-	-	agree	-
+8	25	אַבְרָם״	אברם	H	HNp	Abram	Prädikativer Name	-	-	-	agree	-
+9	1	אֶלָּא	אלא	A	AC	aber	Einwand	-	-	-	agree	-
+9	2	מֵעַתָּה	מן/עתה	H	HR/D	dann	Folgerung	-	-	-	agree	-
+9	3	הַקּוֹרֵא	ה/קרא	H	HTd/Vqrmsa	der nennt	Substantiviertes Subjekt	-	-	-	agree	-
+9	4	לְשָׂרָה	ל/שרה	H	HR/Np	Sara	Benannte	-	-	-	agree	-
+9	5	שָׂרַי״	שרי	H	HNp	Sarai	Prädikativer Name	-	-	-	agree	-
+9	6	הָכִי	הכי	A	AD	so	Verweis	-	-	-	agree	-
+9	7	נָמֵי	נמי	A	AD	auch	Erweiterung	Zusammen „gilt dasselbe?“.	-	-	agree	-
+10	1	הָתָם	התם	A	AD	dort	Verweis auf den Fall	-	-	-	agree	-
+10	2	קוּדְשָׁא	קודשא	A	ANcmsd	der Heilige	Subjekt	Gottesbezeichnung.	-	-	agree	-
+10	3	בְּרִיךְ	ברך	A	AVqsmsa	gepriesen	Prädikativ im Segenswunsch	Segensformel.	-	-	agree	-
+10	4	הוּא	הוא	A	APp3ms	er	Subjekt des Segenswunsches	-	-	-	agree	-
+10	5	אָמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	Die Gottesbezeichnung ist aramäisch, die folgende Anrede ein hebräisches Schriftzitat. Die Redeeinleitung selbst lässt beide Sprachen zu.	אמר	HVqp3ms	ambiguous	-
+10	6	לְאַבְרָהָם	ל/אברהם	A	AR/Np	zu Abraham	Adressat	Die Anrede gilt Abraham persönlich.	-	-	agree	-
+10	7	שָׂרַי	שרי	H	HNp	Sarai	Vorangestelltes Thema	Gen 17,15.	-	-	agree	-
+10	8	אִשְׁתְּךָ	אשה	H	HNcfsc/Sp2ms	deine Frau	Apposition	Gen 17,15.	-	-	agree	-
+10	9	לֹא	לא	H	HTn	nicht	Negation	-	-	-	agree	-
+10	10	תִקְרָא	קרא	H	HVqi2ms	sollst du nennen	Verneintes Prädikat	Gen 17,15.	-	-	agree	-
+10	11	אֶת	את	H	HTo	Akkusativzeichen	Objektmarkierung	-	-	-	agree	-
+10	12	שְׁמָהּ	שם	H	HNcmsc/Sp3fs	ihren Namen	Objekt	-	-	-	agree	-
+10	13	שָׂרָי	שרי	H	HNp	Sarai	Prädikativer Name	Pausalform in Gen 17,15.	-	-	agree	-
+10	14	כִּי	כי	H	HC	sondern	Gegensatz	-	-	-	agree	-
+10	15	שָׂרָה	שרה	H	HNp	Sara	Prädikatsname	-	-	-	agree	-
+10	16	שְׁמָהּ״	שם	H	HNcmsc/Sp3fs	ihr Name	Subjekt	-	-	-	agree	-
+11	1	אֶלָּא	אלא	A	AC	aber	Einwand	-	-	-	agree	-
+11	2	מֵעַתָּה	מן/עתה	H	HR/D	dann	Folgerung	-	-	-	agree	-
+11	3	הַקּוֹרֵא	ה/קרא	H	HTd/Vqrmsa	der nennt	Substantiviertes Subjekt	-	-	-	agree	-
+11	4	לְיַעֲקֹב	ל/יעקב	H	HR/Np	Jakob	Benannter	-	-	-	agree	-
+11	5	יַעֲקֹב״	יעקב	H	HNp	Jakob	Prädikativer Name	-	-	-	agree	-
+11	6	הָכִי	הכי	A	AD	so	Verweis	-	-	-	agree	-
+11	7	נָמֵי	נמי	A	AD	auch	Erweiterung	Zusammen „gilt dasselbe?“.	-	-	agree	-
+12	1	שָׁאנֵי	שני	A	AVqrmsa	anders ist es	Prädikat	-	-	-	agree	-
+12	2	הָתָם	התם	A	AD	dort	Verweis auf den Fall	-	-	-	agree	-
+12	3	דַּהֲדַר	ד/הדר	A	ATr/Vqp3ms	weil wiederum	Vorverb zum folgenden Afʿel	הדר hier adverbiell „wieder“. Sokoloff S. 364.	-	-	agree	-
+12	4	אַהְדְּרֵיהּ	הדר	A	AVap3ms/Sp3ms	ihn wieder einführte	Prädikat	Objektsuffix 3. Person m. Sg. verweist auf den Namen Jakob.	-	-	agree	-
+12	5	קְרָא	קרא	A	ANcmsd	der Schriftvers	Subjekt	-	-	-	agree	-
+12	6	דִּכְתִיב	ד/כתב	A	ATr/Vqsmsa	wie geschrieben steht	Zitateinleitung	-	-	-	agree	-
+12	7	וַיֹּאמֶר	ו/אמר	H	HC/Vqw3ms	und er sprach	Erzählprädikat	Gen 46,2 laut OSHB.	-	-	agree	-
+12	8	אֱלֹהִים	אלהים	H	HNcmpa	Gott	Subjekt	Formaler Plural mit singularischem Sinn.	-	-	agree	-
+12	9	לְיִשְׂרָאֵל	ל/ישראל	H	HR/Np	zu Israel	Adressat	-	-	-	agree	-
+12	10	בְּמַרְאוֹת	ב/מראה	H	HR/Ncfpc	in Gesichten	Umstand	-	-	-	agree	-
+12	11	הַלַּיְלָה	ה/לילה	H	HTd/Ncmsa	der Nacht	Genitivattribut	-	-	-	agree	-
+12	12	וַיֹּאמֶר	ו/אמר	H	HC/Vqw3ms	und er sprach	Erzählprädikat	Gen 46,2 laut OSHB.	-	-	agree	-
+12	13	יַעֲקֹב	יעקב	H	HNp	Jakob	Anrede	-	-	-	agree	-
+12	14	יַעֲקֹב״	יעקב	H	HNp	Jakob	Wiederholte Anrede	-	-	-	agree	-
+13	1	מֵתִיב	תוב	A	AVarmsa	wendet ein	Einwandsformel	Afʿel, Sokoloff S. 1196.	-	-	agree	-
+13	2	רַבִּי	רבי	H	HNcmsa	Rabbi	Gelehrtentitel	-	-	-	agree	-
+13	3	יוֹסֵי	יוסי	H	HNp	Jose	Subjekt	-	-	-	agree	-
+13	4	בַּר	בר	A	ANcmsc	Sohn	Bestandteil des Namens	-	-	-	agree	-
+13	5	אָבִין	אבין	A	ANp	Awins	Vatersname	-	-	-	agree	-
+13	6	וְאִיתֵּימָא	ו/אמר	A	AC/Vip3ms	oder nach anderer Überlieferung	Variante des Sprechernamens	Sokoloff S. 142 behandelt ואיתימא bei der Angabe eines anderen Gewährsmanns als Itpeʿel von אמר. Daneben kann die Wendung als feste Partikel aufgefasst werden.	ו/איתימא	AC/T	ambiguous	-
+13	7	רַבִּי	רבי	H	HNcmsa	Rabbi	Gelehrtentitel	-	-	-	agree	-
+13	8	יוֹסֵי	יוסי	H	HNp	Jose	Subjekt	-	-	-	agree	-
+13	9	בַּר	בר	A	ANcmsc	Sohn	Bestandteil des Namens	-	-	-	agree	-
+13	10	זְבִידָא	זבידא	A	ANp	Sewidas	Vatersname	-	-	-	agree	-
+13	11	אַתָּה	אתה	H	HPp2ms	du	Subjekt	Neh 9,7.	-	-	agree	-
+13	12	הוּא	הוא	H	HPp3ms	er	Kopula	-	-	-	agree	-
+13	13	ה׳	יהוה	H	HNp	der Ewige	Prädikatsname	Gottesname abgekürzt.	-	-	agree	-
+13	14	הָאֱלֹהִים	ה/אלהים	H	HTd/Ncmpa	der Gott	Apposition	Pluralform mit singularischem Bezug.	-	-	agree	-
+13	15	אֲשֶׁר	אשר	H	HTr	der	Relativpartikel	-	-	-	agree	-
+13	16	בָּחַרְתָּ	בחר	H	HVqp2ms	du erwählt hast	Prädikat des Relativsatzes	Neh 9,7.	-	-	agree	-
+13	17	בְּאַבְרָם״	ב/אברם	H	HR/Np	Abram	Ergänzung zu בחר	Zu בחר ב.	-	-	agree	-
+14	1	אָמַר	אמר	A	AVqp3ms	sagte	Redeeinleitung	Auch hebräisch möglich.	-	-	agree	-
+14	2	לֵיהּ	ל	A	AR/Sp3ms	ihm	Adressat	-	-	-	agree	-
+14	3	הָתָם	התם	A	AD	dort	Verweis auf den Fall	-	-	-	agree	-
+14	4	נָבִיא	נביא	H	HNcmsa	der Prophet	Fokussiertes Subjekt	Hebräisches Nomen im aramäischen Rahmen.	-	-	agree	-
+14	5	הוּא	הוא	A	APp3ms	er	Fokusmarkierung	Spaltsatz הוא ד, Siegal S. 225–226.	-	-	agree	-
+14	6	דְּקָא	ד/קא	A	ATr/T	der	Anschluss mit Aspektpartikel	קא als Aspektpartikel.	-	-	agree	-
+14	7	מְסַדַּר	סדר	A	AVprmsa	aufzählt	Prädikat	-	-	-	agree	-
+14	8	לְשִׁבְחֵיהּ	ל/שבחא	A	AR/Ncmsc/Sp3ms	zu seinem Lob	Angabe des Zwecks	Das Suffix verweist in diesem Wortlaut auf רחמנא. Sokoloff S. 789 und 1101 zitiert eine abweichende Fassung mit Abraham.	-	-	agree	-
+14	9	דְּרַחֲמָנָא	ד/רחמנא	A	ATr/Ncmsd	des Barmherzigen	Genitivattribut	-	-	-	agree	-
+14	10	מַאי	מאי	A	APi	das, was	Bezugswort eines freien Relativsatzes	Vor ד als Einleitung eines freien Relativsatzes.	-	-	agree	-
+14	11	דַּהֲוָה	ד/הוי	A	ATr/Vqp3ms	war	Relativsatz	-	-	-	agree	-
+14	12	מֵעִיקָּרָא	מן/עיקרא	A	AR/Ncmsd	ursprünglich	Zeitangabe	-	-	-	agree	-
+22	2	שְׁמַע	שמע	A	AVqv2ms	schließe	Imperativ der Folgerung	Schlussformel.	-	-	agree	-
+22	3	מִינַּהּ	מן	A	AR/Sp3fs	daraus	Ausgangspunkt der Folgerung	-	-	-	agree	-
+22	4	מִצְוֹת	מצוה	H	HNcfpa	Gebote	Subjekt	-	-	-	agree	-
+22	5	צְרִיכוֹת	צריך	H	HAafpa	benötigen	Prädikativ	-	-	-	agree	-
+22	6	כַּוָּונָה	כוונה	H	HNcfsa	Absicht	Ergänzung	Gemeint ist die Ausrichtung auf die Erfüllung des Gebots.	-	-	agree	-
+23	1	מַאי	מאי	A	APi	was	Fragewort	-	-	-	agree	-
+23	5	לִקְרוֹת	ל/קרא	H	HR/Vqc	zu lesen	Zielangabe	Erläuterung der erforderlichen Absicht.	-	-	agree	-
+23	6	לִקְרוֹת	ל/קרא	H	HR/Vqc	zu lesen	Rückfrage	Wiederholung des Vorschlags.	-	-	agree	-
+23	7	וְהָא	ו/הא	A	AC/Tm	aber doch	Einwand	-	-	-	agree	-
+23	8	קָא	קא	A	AT	gerade	Aspektpartikel	Bezieht sich auf das folgende Partizip.	-	-	agree	-
+23	9	קָרֵי	קרי	A	AVqrmsa	er liest	Prädikat	-	-	-	agree	-
+24	1	בְּקוֹרֵא	ב/קרא	H	HR/Vqrmsa	bei einem Lesenden	Fallangabe	Substantiviertes Partizip.	-	-	agree	-
+24	2	לְהַגִּיהַּ	ל/נגה	H	HR/Vhc	um Korrektur zu lesen	Zweckangabe	Hifʿil mit der Bedeutung „einen Text korrigieren“. Auch unter גיה verzeichnet.	-	-	agree	-
+25	1	תָּנוּ	תני	A	AVqp3mp	lehrten	Einleitung der Baraita	Die aramäische Zitierformel hat רבנן als Subjekt. Maskuliner Plural nach dem Paradigma bei Siegal S. 113.	-	-	resolved	-
+25	2	רַבָּנַן	רבנן	A	ANcmpa	die Gelehrten	Subjekt	Historisch mit Suffix.	-	-	agree	-
+25	3	קְרִיאַת	קריאה	H	HNcfsc	die Rezitation von	Thema	-	-	-	agree	-
+25	4	שְׁמַע	שמע	H	HVqv2ms	Höre	Gebetstitel	Der Gebetsname zitiert den Imperativ aus Dtn 6,4. Maʾagarim führt שמע an dieser Stelle als Werktitel.	שמע	HNp	ambiguous	-
+25	5	כִּכְתָבָהּ	כ/כתב	H	HR/Ncmsc/Sp3fs	gemäß ihrer Schriftform	Modalangabe	Hier in der Sprache des schriftlichen Wortlauts.	-	-	agree	-
+25	6	דִּבְרֵי	דבר	H	HNcmpc	die Worte von	Zuordnungsformel	-	-	-	agree	-
+25	7	רַבִּי	רבי	H	HNp	Rabbis	Urheber der Lehrmeinung	Titel als Eigenbezeichnung für Jehuda ha-Nasi.	-	-	agree	-
+25	8	וַחֲכָמִים	ו/חכם	H	HC/Aampa	die Weisen aber	Subjekt	Substantiviertes Adjektiv.	-	-	agree	-
+25	9	אוֹמְרִים	אמר	H	HVqrmpa	sagen	Prädikat	-	-	-	agree	-
+25	10	בְּכָל	ב/כל	H	HR/Ncmsc	in jeder	Sprachangabe	-	-	-	agree	-
+25	11	לָשׁוֹן	לשון	H	HNcbsa	Sprache	Genitivattribut	-	-	-	agree	-
+26	1	מַאי	מאי	A	APi	welcher	Frage nach dem Grund	-	-	-	agree	-
+26	2	טַעְמָא	טעמא	A	ANcmsd	Grund	Kern der Warum-Frage	-	-	-	agree	-
+26	3	דְּרַבִּי	ד/רבי	A	ATr/Np	Rabbis	Genitivattribut	Rabbi als Name des Jehuda ha-Nasi.	-	-	agree	-
+26	4	אָמַר	אמר	A	AVqp3ms	sagt	Redeeinleitung	Das folgende קרא ist Subjekt der aramäischen Zitateinleitung.	-	-	agree	-
+26	5	קְרָא	קרא	A	ANcmsd	der Schriftvers	Subjekt	-	-	-	agree	-
+26	6	וְהָיוּ״	ו/היה	H	HC/Vqq3cp	und sie sollen sein	Zitiertes Verb	Dtn 6,6 laut OSHB.	-	-	agree	-
+26	7	בַּהֲוָיָיתָן	ב/הויה	H	HR/Ncfsc/Sp3mp	in ihrer ursprünglichen Form	Modalangabe	Die Endung ן greift hier die Worte des Gebets auf. Das verkürzte Zitat aus Dtn 6,6 bezieht sich auf הדברים.	-	-	agree	-
+26	8	יְהוּ	היה	H	HVqi3mp	sie sollen bleiben	Prädikat	Rabbinische Kurzform des hebräischen Verbs היה. Maʾagarim verzeichnet Qal in der Präfixkonjugation.	-	-	agree	-
+27	1	וְרַבָּנַן	ו/רבנן	A	AC/Ncmpa	und die Gelehrten	Thema	-	-	-	agree	-
+27	2	מַאי	מאי	A	APi	welcher	Frage nach dem Grund	-	-	-	agree	-
+27	3	טַעְמַיְיהוּ	טעמא	A	ANcmsc/Sp3mp	ihre Begründung	Kern der Warum-Frage	Die Parallele מאי טעמא spricht für den Singular mit Pluralsuffix. יי kann auch mit einem pluralischen Nomen stehen. Vgl. Siegal S. 91.	טעמא	ANcmpc/Sp3mp	ambiguous	-
+27	4	אָמַר	אמר	A	AVqp3ms	sagt	Redeeinleitung	Das folgende קרא ist Subjekt der aramäischen Zitateinleitung.	-	-	agree	-
+27	5	קְרָא	קרא	A	ANcmsd	der Schriftvers	Subjekt	-	-	-	agree	-
+27	6	שְׁמַע״	שמע	H	HVqv2ms	höre	Schriftwort	Dtn 6,4. Als Verstehen ausgelegt.	-	-	agree	-
+27	7	בְּכָל	ב/כל	H	HR/Ncmsc	in jeder	Sprachangabe	-	-	-	agree	-
+27	8	לָשׁוֹן	לשון	H	HNcbsa	Sprache	Genitivattribut	-	-	-	agree	-
+27	9	שֶׁאַתָּה	ש/אתה	H	HTr/Pp2ms	die du	Subjekt im Relativsatz	-	-	-	agree	-
+27	10	שׁוֹמֵעַ	שמע	H	HVqrmsa	verstehst	Prädikat	Hier „verstehen“ im Unterschied zum bloßen Hören.	-	-	agree	-
+28	1	וּלְרַבִּי	ו/ל/רבי	H	HC/R/Np	und nach Rabbi	Standpunkt	Der Titel steht für Jehuda ha-Nasi. Die Präfixe ו und ל sind im aramäischen Einwand und im Hebräischen gleichlautend.	ו/ל/רבי	AC/R/Np	ambiguous	-
+28	2	נָמֵי	נמי	A	AD	auch	Erweiterung	-	-	-	agree	-
+28	3	הָא	הא	A	ATm	doch	Einwand	-	-	-	agree	-
+28	4	כְּתִיב	כתב	A	AVqsmsa	geschrieben steht	Passivprädikat	-	-	-	agree	-
+28	5	שְׁמַע״	שמע	H	HVqv2ms	höre	Zitiertes Gebot	Dtn 6,4.	-	-	agree	-
+28	6	הַהוּא	ההוא	A	APdxms	jener Vers	Subjekt	-	-	-	agree	-
+28	7	מִבְּעֵי	בעי	A	AVirmsa	wird benötigt	Prädikat	Itpeʿel mit assimiliertem ת.	-	-	agree	-
+28	8	לֵיהּ	ל	A	AR/Sp3ms	für ihn	Dativ der Beteiligten	-	-	-	agree	-
+28	9	הַשְׁמַע	שמע	H	HVhv2ms	lass hören	Imperativ	Hifʿil mit kausativer Funktion.	-	-	agree	-
+28	10	לְאָזְנֶיךָ	ל/אזן	H	HR/Ncfdc/Sp2ms	deine Ohren	Empfänger	Dual.	-	-	agree	-
+28	11	מַה	מה	H	HPi	was	Objekt mit folgendem Relativsatz	Vor ש in freier Relativkonstruktion.	-	-	agree	-
+28	12	שֶּׁאַתָּה	ש/אתה	H	HTr/Pp2ms	du	Subjekt im Relativsatz	-	-	-	agree	-
+28	13	מוֹצִיא	יצא	H	HVhrmsa	hervorbringst	Prädikat	Hifʿil mit kausativer Bedeutung.	-	-	agree	-
+28	14	מִפִּיךָ	מן/פה	H	HR/Ncmsc/Sp2ms	aus deinem Mund	Ausgangspunkt	-	-	-	agree	-
+29	1	וְרַבָּנַן	ו/רבנן	A	AC/Ncmpa	und die Gelehrten	Thema	-	-	-	agree	-
+29	2	סָבְרִי	סבר	A	AVqrmpa	sie meinen	Prädikat	-	-	-	agree	-
+29	3	לַהּ	ל	A	AR/Sp3fs	es	Objekt des Meinens	Bestandteil der Wendung סברי לה.	-	-	agree	-
+29	4	כְּמַאן	כ/מאן	A	AR/Pr	wie derjenige	Vergleich	מאן bildet mit dem folgenden ד einen Relativausdruck. Gemeint ist der Vertreter einer bestimmten Meinung. Sokoloff S. 636.	-	-	resolved	-
+29	5	דְּאָמַר	ד/אמר	A	ATr/Vqp3ms	der sagte	Relativsatz	Der Relativsatz bezeichnet den Vertreter der folgenden Lehrmeinung. Neben der Wiedergabe einer früheren Äußerung ist das Partizip „der sagt“ möglich.	ד/אמר	ATr/Vqrmsa	ambiguous	-
+30	1	וּלְרַבָּנַן	ו/ל/רבנן	A	AC/R/Ncmpa	und nach den Gelehrten	Standpunkt	-	-	-	agree	-
+30	2	נָמֵי	נמי	A	AD	auch	Erweiterung	-	-	-	agree	-
+30	3	הָא	הא	A	ATm	doch	Einwand	-	-	-	agree	-
+30	4	כְּתִיב	כתב	A	AVqsmsa	geschrieben steht	Passivprädikat	-	-	-	agree	-
+30	5	וְהָיוּ״	ו/היה	H	HC/Vqq3cp	und sie sollen sein	Zitiertes Verb	Dtn 6,6 laut OSHB.	-	-	agree	-
+30	6	הַהוּא	ההוא	A	APdxms	jener Vers	Subjekt	-	-	-	agree	-
+30	7	מִבְּעֵי	בעי	A	AVirmsa	wird benötigt	Prädikat	Itpeʿel mit assimiliertem ת.	-	-	agree	-
+30	8	לְהוּ	ל	A	AR/Sp3mp	für sie	Dativ der Beteiligten	-	-	-	agree	-
+30	9	שֶׁלֹּא	ש/לא	H	HTr/Tn	dass nicht	Einleitung mit Negation	-	-	-	agree	-
+30	10	יִקְרָא	קרא	H	HVqi3ms	man lesen soll	Prädikat	-	-	-	agree	-
+30	11	לְמַפְרֵעַ	למפרע	H	HD	in umgekehrter Folge	Modalangabe	Maʾagarim führt מפרע als Grundform. Mit ל bezeichnet die feste Wendung das Lesen in umgekehrter Reihenfolge.	-	-	agree	-
+31	1	וְרַבִּי	ו/רבי	H	HC/Np	und Rabbi	Thema	-	-	-	agree	-
+31	2	שֶׁלֹּא	ש/לא	H	HTr/Tn	dass nicht	Einleitung mit Negation	-	-	-	agree	-
+31	3	יִקְרָא	קרא	H	HVqi3ms	man lesen soll	Prädikat	-	-	-	agree	-
+31	4	לְמַפְרֵעַ	למפרע	H	HD	in umgekehrter Folge	Modalangabe	Maʾagarim führt מפרע als Grundform. Mit ל bezeichnet die feste Wendung das Lesen in umgekehrter Reihenfolge.	-	-	agree	-
+31	5	מְנָא	מנא	A	AD	woher	Frageadverb	-	-	-	agree	-
+31	6	לֵיהּ	ל	A	AR/Sp3ms	für ihn	Dativ der Frage	-	-	-	agree	-
+31	7	נָפְקָא	נפק	A	AVqrfsa	es ergibt sich	Prädikat	Implizites feminines Bezugswort wie die einschlägige Regel.	-	-	agree	-
+31	8	לֵיהּ	ל	A	AR/Sp3ms	für ihn	Dativ der Herleitung	-	-	-	agree	-
+31	9	מִ״דְּבָרִים״	מן/דבר	H	HR/Ncmpa	aus „Worte“	Herleitung aus dem Wortlaut	Gegenüberstellung von artikelloser und bestimmter Form.	-	-	agree	-
+31	10	הַדְּבָרִים״	ה/דבר	H	HTd/Ncmpa	die Worte	Zitierter Ausdruck	Dtn 6,6.	-	-	agree	-
+31	11	וְרַבָּנַן	ו/רבנן	A	AC/Ncmpa	und die Gelehrten	Thema	-	-	-	agree	-
+31	12	דְּבָרִים״	דבר	H	HNcmpa	Worte	Vergleichsform ohne Artikel	-	-	-	agree	-
+31	13	הַדְּבָרִים״	ה/דבר	H	HTd/Ncmpa	die Worte	Zitierter Ausdruck	Dtn 6,6.	-	-	agree	-
+31	14	לָא	לא	A	ATn	nicht	Negation	-	-	-	agree	-
+31	15	דָּרְשִׁי	דרש	A	AVqrmpa	legen aus	Prädikat	Aus der Artikeldifferenz ziehen sie keinen Schluss.	-	-	agree	-
+32	1	לְמֵימְרָא	ל/אמר	A	AR/Vqc	soll das heißen	Frageeinleitung	Peʿal-Infinitiv in einer Rückfrage.	-	-	agree	-
+32	2	דְּסָבַר	ד/סבר	A	ATr/Vqrmsa	dass er meint	Nebensatz	Die Parallelfrage mit דסברי zu den Gelehrten legt ein Partizip nahe. Auch die Suffixkonjugation „dass er meinte“ ist möglich.	ד/סבר	ATr/Vqp3ms	ambiguous	-
+32	3	רַבִּי	רבי	H	HNp	Rabbi	Subjekt	Titel als Eigenbezeichnung.	-	-	agree	-
+32	4	דְּכָל	ד/כל	A	ATr/Ncmsc	dass die ganze	Einleitung mit Quantor	Aramäischer Anschluss an die hebräische Aussage.	-	-	agree	-
+32	5	הַתּוֹרָה	ה/תורה	H	HTd/Ncfsa	Tora	Subjekt	-	-	-	agree	-
+32	6	כּוּלָּהּ	כל	H	HNcmsc/Sp3fs	insgesamt	Bekräftigung	-	-	-	agree	-
+32	7	בְּכָל	ב/כל	H	HR/Ncmsc	in jeder	Sprachangabe	-	-	-	agree	-
+32	8	לָשׁוֹן	לשון	H	HNcbsa	Sprache	Genitivattribut	-	-	-	agree	-
+32	9	נֶאֶמְרָה	אמר	H	HVNp3fs	gesprochen wurde	Passivprädikat	-	-	-	agree	-
+32	10	דְּאִי	ד/אי	A	ATr/C	denn wenn	Bedingung	-	-	-	agree	-
+32	11	סָלְקָא	סלק	A	AVqrfsa	aufsteigt	Prädikat	Zusammen mit דעתך „wenn du annimmst“.	-	-	agree	-
+32	12	דַּעְתָּךְ	דעתא	A	ANcfsc/Sp2ms	dein Gedanke	Subjekt	-	-	-	agree	-
+32	13	בִּלְשׁוֹן	ב/לשון	H	HR/Ncbsc	in der Sprache	Sprachangabe	-	-	-	agree	-
+32	14	הַקּוֹדֶשׁ	ה/קדש	H	HTd/Ncmsa	des Heiligen	Genitivattribut	Bezeichnung des Hebräischen.	-	-	agree	-
+32	15	נֶאֶמְרָה	אמר	H	HVNp3fs	gesprochen wurde	Passivprädikat	-	-	-	agree	-
+32	16	וְהָיוּ״	ו/היה	H	HC/Vqq3cp	und sie sollen sein	Zitiertes Verb	Dtn 6,6 laut OSHB.	-	-	agree	-
+32	17	דִּכְתַב	ד/כתב	A	ATr/Vqp3ms	das schrieb	Relativsatz	Bezieht sich auf die zitierte Form.	-	-	agree	-
+32	18	רַחֲמָנָא	רחמנא	A	ANcmsd	der Barmherzige	Subjekt	Gottesbezeichnung.	-	-	agree	-
+32	19	לְמָה	ל/מה	H	HR/Pi	wozu	Zweckfrage	Hebräischer Ausdruck im aramäischen Rahmen.	-	-	agree	-
+32	20	לִי	ל	H	HR/Sp1cs	mir	Dativ der Frage	למה לי „wozu brauche ich“.	-	-	agree	-
+33	1	אִיצְטְרִיךְ	צרך	A	AVip3ms	es war nötig	Unpersönliches Prädikat	Itpeʿel von צרך mit Umstellung der Laute. Sokoloff S. 972–973 belegt den unpersönlichen Gebrauch in Berakhot 13a.	-	-	resolved	-
+33	2	מִשּׁוּם	משום	A	AR	wegen	Begründung	Zusammen mit ד „weil“.	-	-	agree	-
+33	3	דִּכְתִיב	ד/כתב	A	ATr/Vqsmsa	wie geschrieben steht	Zitateinleitung	-	-	-	agree	-
+33	4	שְׁמַע״	שמע	H	HVqv2ms	höre	Zitiertes Gebot	Dtn 6,4.	-	-	agree	-
+34	1	לְמֵימְרָא	ל/אמר	A	AR/Vqc	soll das heißen	Frageeinleitung	Peʿal-Infinitiv in einer Rückfrage.	-	-	agree	-
+34	2	דְּסָבְרִי	ד/סבר	A	ATr/Vqrmpa	dass sie meinen	Nebensatz	-	-	-	agree	-
+34	3	רַבָּנַן	רבנן	A	ANcmpa	die Gelehrten	Subjekt	Historisch mit Suffix.	-	-	agree	-
+34	4	דְּכָל	ד/כל	A	ATr/Ncmsc	dass die ganze	Einleitung mit Quantor	Aramäischer Anschluss an die hebräische Aussage.	-	-	agree	-
+34	5	הַתּוֹרָה	ה/תורה	H	HTd/Ncfsa	Tora	Subjekt	-	-	-	agree	-
+34	6	כּוּלָּהּ	כל	H	HNcmsc/Sp3fs	insgesamt	Bekräftigung	-	-	-	agree	-
+34	7	בִּלְשׁוֹן	ב/לשון	H	HR/Ncbsc	in der Sprache	Sprachangabe	-	-	-	agree	-
+34	8	הַקּוֹדֶשׁ	ה/קדש	H	HTd/Ncmsa	des Heiligen	Genitivattribut	Bezeichnung des Hebräischen.	-	-	agree	-
+34	9	נֶאֶמְרָה	אמר	H	HVNp3fs	gesprochen wurde	Passivprädikat	-	-	-	agree	-
+34	10	דְּאִי	ד/אי	A	ATr/C	denn wenn	Bedingung	-	-	-	agree	-
+34	11	סָלְקָא	סלק	A	AVqrfsa	aufsteigt	Prädikat	Zusammen mit דעתך „wenn du annimmst“.	-	-	agree	-
+34	12	דַּעְתָּךְ	דעתא	A	ANcfsc/Sp2ms	dein Gedanke	Subjekt	-	-	-	agree	-
+34	13	בְּכָל	ב/כל	H	HR/Ncmsc	in jeder	Sprachangabe	-	-	-	agree	-
+34	14	לָשׁוֹן	לשון	H	HNcbsa	Sprache	Genitivattribut	-	-	-	agree	-
+34	15	נֶאֶמְרָה	אמר	H	HVNp3fs	gesprochen wurde	Passivprädikat	-	-	-	agree	-
+34	16	שְׁמַע״	שמע	H	HVqv2ms	höre	Zitiertes Gebot	Dtn 6,4.	-	-	agree	-
+34	17	דִּכְתַב	ד/כתב	A	ATr/Vqp3ms	das schrieb	Relativsatz	Bezieht sich auf die zitierte Form.	-	-	agree	-
+34	18	רַחֲמָנָא	רחמנא	A	ANcmsd	der Barmherzige	Subjekt	Gottesbezeichnung.	-	-	agree	-
+34	19	לְמָה	ל/מה	H	HR/Pi	wozu	Zweckfrage	Hebräischer Ausdruck im aramäischen Rahmen.	-	-	agree	-
+34	20	לִי	ל	H	HR/Sp1cs	mir	Dativ der Frage	למה לי „wozu brauche ich“.	-	-	agree	-
+35	1	אִיצְטְרִיךְ	צרך	A	AVip3ms	es war nötig	Unpersönliches Prädikat	Itpeʿel von צרך mit Umstellung der Laute. Sokoloff S. 972–973 belegt den unpersönlichen Gebrauch in Berakhot 13a.	-	-	resolved	-
+35	2	מִשּׁוּם	משום	A	AR	wegen	Begründung	Zusammen mit ד „weil“.	-	-	agree	-
+35	3	דִּכְתִיב	ד/כתב	A	ATr/Vqsmsa	wie geschrieben steht	Zitateinleitung	-	-	-	agree	-
+35	4	וְהָיוּ״	ו/היה	H	HC/Vqq3cp	und sie sollen sein	Zitiertes Verb	Dtn 6,6 laut OSHB.	-	-	agree	-
+36	1	תָּנוּ	תני	A	AVqp3mp	lehrten	Einleitung der Baraita	Die aramäische Zitierformel hat רבנן als Subjekt. Maskuliner Plural nach dem Paradigma bei Siegal S. 113.	-	-	resolved	-
+36	2	רַבָּנַן	רבנן	A	ANcmpa	die Gelehrten	Subjekt	Historisch mit Suffix.	-	-	agree	-
+36	3	וְהָיוּ״	ו/היה	H	HC/Vqq3cp	und sie sollen sein	Zitiertes Verb	Dtn 6,6 laut OSHB.	-	-	agree	-
+36	4	שֶׁלֹּא	ש/לא	H	HTr/Tn	dass nicht	Einleitung mit Negation	-	-	-	agree	-
+36	5	יִקְרָא	קרא	H	HVqi3ms	man lesen soll	Prädikat	-	-	-	agree	-
+36	6	לְמַפְרֵעַ	למפרע	H	HD	in umgekehrter Folge	Modalangabe	Maʾagarim führt מפרע als Grundform. Mit ל bezeichnet die feste Wendung das Lesen in umgekehrter Reihenfolge.	-	-	agree	-
+36	7	הַדְּבָרִים	ה/דבר	H	HTd/Ncmpa	die Worte	Subjekt	Im Zitat aus Dtn 6,6 sind zwischen הדברים und על לבבך mehrere Wörter ausgelassen.	-	-	agree	-
+36	8	עַל	על	H	HR	auf	Präposition im Zitat	-	-	-	agree	-
+36	9	לְבָבֶךָ״	לבב	H	HNcmsc/Sp2ms	deinem Herzen	Ergänzung zu על	Dtn 6,6.	-	-	agree	-
+36	10	יָכוֹל	יכל	H	HVqrmsa	könnte man meinen	Eröffnung einer möglichen Deutung	Maʾagarim verzeichnet an dieser Stelle ein Qal-Partizip zu יכל. Die Formel eröffnet eine mögliche Deutung, die der folgende Schriftbeleg einschränkt.	-	-	resolved	-
+36	11	תְּהֵא	היה	H	HVqi3fs	sei	Kopula	Rabbinisches Hebräisch.	-	-	agree	-
+36	12	כָּל	כל	H	HNcmsc	der ganze	Quantifizierung	-	-	-	agree	-
+36	13	הַפָּרָשָׁה	ה/פרשה	H	HTd/Ncfsa	der Abschnitt	Subjekt	-	-	-	agree	-
+36	14	צְרִיכָה	צריך	H	HAafsa	erfordert	Prädikativ	-	-	-	agree	-
+36	15	כַּוָּונָה	כוונה	H	HNcfsa	Absicht	Ergänzung zu צריך	-	-	-	agree	-
+36	16	תַּלְמוּד	תלמוד	H	HNcmsa	die Schrift lehrt	Belegformel	Nomen in der festen Wendung תלמוד לומר.	-	-	agree	-
+36	17	לוֹמַר	ל/אמר	H	HR/Vqc	indem sie sagt	Infinitivergänzung	-	-	-	agree	-
+36	18	הָאֵלֶּה״	ה/אלה	H	HTd/Pdxcp	diese	Zitiertes Demonstrativum	Dtn 6,6 laut OSHB.	-	-	agree	-
+36	19	עַד	עד	H	HR	bis	Grenzangabe	-	-	-	agree	-
+36	20	כָּאן	כאן	H	HD	hier	Endpunkt	-	-	-	agree	-
+36	21	צְרִיכָה	צריך	H	HAafsa	erfordert	Prädikativ	-	-	-	agree	-
+36	22	כַּוָּונָה	כוונה	H	HNcfsa	Absicht	Ergänzung zu צריך	-	-	-	agree	-
+36	23	מִכָּאן	מן/כאן	H	HR/D	von hier	Ausgangspunkt	-	-	-	agree	-
+36	24	וְאֵילָךְ	ו/אילך	H	HC/D	und weiter	Fortsetzung	-	-	-	agree	-
+36	25	אֵין	אין	H	HTn	nicht	Negation	-	-	-	agree	-
+36	26	צְרִיכָה	צריך	H	HAafsa	erfordert	Prädikativ	-	-	-	agree	-
+36	27	כַּוָּונָה	כוונה	H	HNcfsa	Absicht	Ergänzung zu צריך	-	-	-	agree	-
+36	28	דִּבְרֵי	דבר	H	HNcmpc	Worte	Zuschreibung	-	-	-	agree	-
+36	29	רַבִּי	רבי	H	HNcmsa	Rabbi	Gelehrtentitel	-	-	-	agree	-
+36	30	אֱלִיעֶזֶר	אליעזר	H	HNp	Eliesers	Namenszusatz zur Zuschreibung	-	-	-	agree	-
+37	1	אָמַר	אמר	H	HVqp3ms	sagte	Redeeinleitung in der Baraita	-	-	-	agree	-
+37	2	לוֹ	ל	H	HR/Sp3ms	zu ihm	Adressat	-	-	-	agree	-
+37	3	רַבִּי	רבי	H	HNcmsa	Rabbi	Gelehrtentitel	-	-	-	agree	-
+37	4	עֲקִיבָא	עקיבא	H	HNp	Akiva	Subjekt	-	-	-	agree	-
+37	5	הֲרֵי	הרי	H	HTm	siehe	Einleitung des Gegenbelegs	-	-	-	agree	-
+37	6	הוּא	הוא	H	HPp3ms	er	Subjekt der Zitierformel	-	-	-	agree	-
+37	7	אוֹמֵר	אמר	H	HVqrmsa	sagt	Prädikat	-	-	-	agree	-
