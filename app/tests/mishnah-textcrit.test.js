@@ -120,3 +120,53 @@ test('An intact word beside a gap keeps its normal variant colour',async()=>{
  const intact=words.find(m=>m[3]==='מוטל');assert(intact);assert(!intact[1].includes('muted'));
  const fragment=words.find(m=>m[3]==='שמ');assert(fragment);assert(fragment[1].includes('muted'));
 });
+
+test('apparatus groups witnesses by Kaufmann position and distinguishes damage, spelling and corrections',async()=>{
+ const data=fixture(),scope={window:{}};
+ for(const file of ['mishnah-annotations','library-mishnah-textcrit']){
+  vm.runInNewContext(fs.readFileSync(require.resolve('../'+file+'.js'),'utf8'),scope);
+ }
+ const ui=scope.window.LibraryMishnahTextCrit.create({esc:s=>String(s).replace(/"/g,'&quot;'),load:async()=>data});
+ await ui.load();
+ const html=ui.render(1,['1:1'],['K','P','C'],'apparatus');
+ const loci=html.match(/<section class="tc-locus"[^]*?<\/section>/g);
+ const spelling=loci.find(l=>l.includes('ליקרות'));
+ assert.match(spelling,/data-kind="spelling"/);
+ assert.equal((spelling.match(/>לקרות</g)||[]).length,1);
+ assert.match(spelling.replace(/<[^>]+>/g,''),/ליקרות K \] לקרות P C/);
+ assert.match(html,/נכנסין[^]*?Pluralendung/);
+ assert.equal((html.match(/ואכילת פסחים/g)||[]).length,2);
+ const damaged=loci.find(l=>l.includes('>השחר<')&&l.includes('>—<'));
+ assert.match(damaged,/data-kind="uncertain"/);
+ assert(!damaged.includes('Auslassung'));
+ const parma=ui.render(1,['1:2'],['K','P'],'apparatus');
+ assert.match(parma,/Nach [^]*?לכרתן[^]*?וגומרה[^]*?Zusatz/);
+ assert(!parma.includes('Cambridge'));
+ const position=parma.match(/>וגומרה<\/bdi> <button [^>]*data-tc-mishnah-span="([^"]+)"[^>]*>P<\/button>/);
+ const preview=ui.preview({dataset:{tcMishnah:'P|1:2',tcMishnahSpan:position[1].replace(/&quot;/g,'"')}});
+ assert(preview.includes('<mark>וגומרה</mark>'));
+});
+
+test('Berakhot 7:3 cites the witnesses at the precise occurrence of the blessing',async()=>{
+ const data=fixture(),scope={window:{}};
+ vm.runInNewContext(fs.readFileSync(require.resolve('../library-mishnah-textcrit.js'),'utf8'),scope);
+ const ui=scope.window.LibraryMishnahTextCrit.create({esc:s=>String(s).replace(/"/g,'&quot;'),load:async()=>data});
+ await ui.load();
+ const locus=enabled=>ui.render(7,['7:3'],enabled,'apparatus').match(/<section class="tc-locus"[^]*?<\/section>/g)
+  .find(l=>l.includes('[[&quot;7:3&quot;,54]]')&&l.includes('>ברכו<')&&l.includes('>ברוך הוא<'));
+ const html=locus(['K','P','C']);
+ assert.match(html.replace(/<[^>]+>/g,''),/ברכו K P \] ברוך הוא C/);
+ assert(html.includes('„Preist!“'));
+ for(const [sig,expected] of [['K',[54]],['P',[52]],['C',[46,47]]]){
+  const button=html.match(new RegExp('data-tc-mishnah="'+sig+'[|]7:3" data-tc-mishnah-span="([^"]+)"'));
+  const span=button[1].replace(/&quot;/g,'"');
+  assert.deepEqual(JSON.parse(span),expected.map(i=>['7:3',i]));
+  const preview=ui.preview({dataset:{tcMishnah:sig+'|7:3',tcMishnahSpan:span}});
+  assert.equal((preview.match(/<mark>/g)||[]).length,expected.length);
+ }
+ assert.match(locus(['K','C']).replace(/<[^>]+>/g,''),/ברכו K \] ברוך הוא C/);
+ assert(!locus(['K','P']));
+ const link=data.interlinear.chapters[7].P.links.find(l=>l.base.some(([r,i])=>r==='7:3'&&i===54));
+ link.uncertain=true;
+ assert.match(locus(['K','P','C']).replace(/<[^>]+>/g,''),/ברכו K \] ברוך הוא C/);
+});
