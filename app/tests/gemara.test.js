@@ -544,10 +544,10 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
   ['Bava Metzia','bava-metzia',235,79378,71,9981,2071],
   ['Bava Batra','bava-batra',349,83583,175,9915,2254],
   ['Sanhedrin','sanhedrin',223,96146,134,9335,2313],
-  ['Makkot','makkot',46,15191,75,1605,208],
+  ['Makkot','makkot',46,15191,305,1605,0],
   ['Shevuot','shevuot',95,29130,62,3467,487],
   ['Avodah Zarah','avodah-zarah',150,48585,82,5723,1464],
-  ['Horayot','horayot',25,11675,112,1411,151],
+  ['Horayot','horayot',25,11675,305,1411,0],
   ['Zevachim','zevachim',236,63998,70,6843,1120],
   ['Menachot','menachot',217,66743,73,6918,1229],
   ['Chullin','chullin',281,85644,92,10426,2458],
@@ -555,8 +555,8 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
   ['Arakhin','arakhin',65,21836,64,2373,446],
   ['Temurah','temurah',65,21349,59,2562,387],
   ['Keritot','keritot',53,23739,88,2554,363],
-  ['Meilah','meilah',41,6287,76,761,114],
-  ['Tamid','tamid',12,2496,144,282,88],
+  ['Meilah','meilah',41,6287,199,761,0],
+  ['Tamid','tamid',12,2496,243,282,0],
   ['Niddah','niddah',143,47077,362,5533,976],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
@@ -860,11 +860,26 @@ test('Nesikin preserves citation gaps, textual variants and unresolved readings'
   assert.equal(window.GEMARA_CARDS.Shevuot.units['[4,0]'],undefined);
   assert.match(first('[4,1]',1,'חֲדָא',window.BAVLI_BOOKS.Shevuot).gemara,/Einzellesung/);
   const hor=window.BAVLI_BOOKS.Horayot;
-  assert.equal(at('[3,8]',31,'מִעוּטִין',hor).status,'partial');
-  const open=at('[3,14]',14,'דְּמִיחַיְּיבוּ',hor);
+  assert.equal(first('[3,8]',32,'מִעוּטִין',hor).lemma,'מיעוט');
+  assert.match(first('[3,14]',15,'דְּמִיחַיְּיבוּ',hor).gemara,/KI-Einzellesung/);
+  const prefix=first('[24,6]',17,'לַ',hor);
+  assert.equal(prefix.morph,'HR/Td');
+  assert.match(prefix.note,/\(לַ\)יוֹם/);
+  assert.equal(first('[24,6]',18,'יוֹם',hor).lemma,'יום');
+  assert.equal(first('[10,7]',8,'אַחַיִּים',hor).gloss,'für die Lebenden');
+  assert.equal(first('[10,7]',11,'אַמֵּתִים',hor).gloss,'für die Toten');
+  const open=at('[3,14]',8,'מִכְּנֶגְדָּן',window.BAVLI_BOOKS['Bava Batra']);
   assert.match(open.badge,/Analyse offen/);
   assert.ok(!open.analyses.some(a=>a.gemara));
   assert.match(first('[26,5]',23,'תֵּיקוּ',hor).note,/Schlussformel/);
+  assert.equal(first('[25,5]',50,'מִזּוּהֲמָא',hor).lemma,'מ/זומליסטרון');
+  assert.equal(first('[25,5]',51,'לִיסְטְרוֹן',hor).lemma,'זומליסטרון');
+});
+
+test('Makkot 3b distinguishes the addressee from the sabbatical year in the same segment',()=>{
+  const reading=index=>at('[5,9]',index,'תְּשַׁמְּטֵנִי',window.BAVLI_BOOKS.Makkot).analyses.find(a=>a.gemara);
+  assert.equal(reading(5).morph,'HVpi2ms/Sp1cs');
+  assert.equal(reading(13).morph,'HVpi3fs/Sp1cs');
 });
 
 test('Kodaschim preserves the different suffixes in Keritot and the page boundary in Tamid',()=>{
@@ -879,7 +894,10 @@ test('Kodaschim preserves the different suffixes in Keritot and the page boundar
   assert.equal(keritot('[55,7]',19,'בָּנָיִךְ״').morph,'HNcmpc/Sp2fs');
   assert.equal(keritot('[55,7]',22,'בָּנֶיךָ').morph,'HNcmpc/Sp2ms');
   assert.equal(keritot('[55,7]',24,'בּוֹנָיִךְ').lemma,'בנה');
+  const meilah=load('Meilah','meilah');
+  assert.match(meilah('[34,5]',11,'לְנַוְולָה').note,/Jastrow.*Levy.*unsicher/);
   const tamid=load('Tamid','tamid');
+  assert.match(tamid('[62,9]',24,'אַתְרֵיסְתּוּן').note,/Afel.*Itpeel/);
   assert.equal(tamid('[53,17]',3,'אִישׁ'),undefined);
   assert.match(tamid('[54,1]',11,'מַתְנִיתָא').note,/Middot/);
   assert.equal(tamid('[61,10]',8,'דְּשַׁיִשׁ').gloss,'aus Marmor');

@@ -62,7 +62,21 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:7.27	לָא	לא	ATn	-	m	nicht	-
 2a:7.28	תְּנַן	תני	AVqp1cp	-	q	haben wir gelernt	-
 2a:7.29	הָכִי	הכי	AD	-	d	so	-
+2b:9.32	מִעוּטִין	מיעוט	HNcmpa	-	s	einschränkende Ausdrücke	שלשה zählt die sprachlichen Einschränkungen. מ gehört zum Wort.
+2b:15.15	דְּמִיחַיְּיבוּ	ד/חיב	ATr/VPrmpa	-	p	dass sie verpflichtet sind	Die Verpflichtung beruht hier auf der Entscheidung des Gerichts. Der Plural bezieht sich auf die Mitglieder der Minderheit.
+2b:15.25	נִיהַדַּר	הדר	AVpi3ms	-	p	er soll zurückkommen	ולבסוף stellt die Rückkehr zur Frage der Mehrheit ans Ende. Subjekt ist der Lehrer. Auch als erste Person Plural deutbar.
+2b:16.6	מִיעוּט	מיעוט	HNcmsa	-	B	die Minderheit	Die Horajot-Liste nennt allgemein „Minderung“. Nach על steht hier die Minderheit der Mehrheit רובא gegenüber.
+2b:16.7	דְּמִיחַיְּיבִין	ד/חיב	ATr/VPrmpa	-	p	die verpflichtet sind	Die Aussage betrifft die Angehörigen der Minderheit.
+3a:19.21	אִיסּוּרָן	איסור	HNcmsc/Sp3mp	-	s	ihr Verbot	אין und שוה verneinen die Gleichartigkeit der Verbote.
+3a:20.19	אִיסּוּרָן	איסור	HNcmsc/Sp3mp	-	s	ihr Verbot	אין und שוה verneinen die Gleichartigkeit der Verbote. Früherer Safran-Vorschlag zu Maʾagarim 307875 war אסור (HNcmsa).
+3b:2.19	שֶׁיִּשְׁגּוּ	ש/שגה	HTr/Vqi3mp	-	p	dass sie irren	Nach עד. כולן ist das Subjekt. Früherer Safran-Vorschlag zu Maʾagarim 32042 war שגי (HVqi3mp).
 3b:2.39	קַיְימָא	קום	AVqrfsa	-	F	es steht fest	קיימא לן führt den anerkannten Grundsatz רובו ככולו ein.
+3b:10.16	דְּנִימְטְיַין	ד/מטי	ATr/Vqi3ms/Sp1cp	-	p	damit uns zufällt	Der Span vom Balken steht für einen kleinen Anteil an der Verantwortung. Die Endung ist unsicher.
+3b:10.17	שִׁיבָּא	שיבא	ANcmsd	-	s	ein Span	Im Bild bleibt dem Einzelnen nur ein Span vom Balken. Die Horajot-Liste hat den Plural „Späne“.
+3b:10.36	דְּנִימְטְיַין	ד/מטי	ATr/Vqi3ms/Sp1cp	-	p	damit uns zufällt	Der Span vom Balken steht für einen kleinen Anteil an der Verantwortung. Die Endung ist unsicher.
+3b:10.37	שִׁיבָּא	שיבא	ANcmsd	-	s	ein Span	Rav Aschi verwendet das Bild des einzelnen Spans erneut. Die Horajot-Liste hat „Späne“.
+4a:3.33	דִּמְשַׁיֵּילֵּיהּ	ד/שאל	ATr/Vprmsa/Sp3ms	-	p	den er fragen könnte	Das Suffix verweist auf אינש. Die Frage gilt einer erreichbaren Auskunftsperson.
+4a:17.17	בִּימָמֵי	ב/יממא	AR/Ncmpa	-	D	bei Tage	Mit אלא auf die Tageszeit eingeschränkt.
 4b:1.24	עָקְרִיִין	עקר	AVqrmpa	-	p	sie heben auf	Die Richter heben das Verbot des Pflügens auf. ליה greift das anschließende לחרישה auf.
 4b:1.25	לֵיהּ	ל	AR/Sp3ms	-	o	es	Das Pronomen nimmt das Verbot vorweg. לחרישה nennt die Tätigkeit.
 4b:1.26	לַחֲרִישָׁהּ	ל/חרישה	HR/Ncfsa	-	A	das Pflügen	Das Verbot des Pflügens im Sabbatjahr dient als Beispiel. Die Punktierung des Schluss-He ist auffällig.
@@ -75,6 +89,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 4b:2.18	יוֹם	יום	HNcmsa	-	o	einen Tag	Zeitdauer beim Partizip שומרת. Der zweite Tag folgt nach כנגד.
 4b:2.21	כׇּל	כל	HNcmsc	-	c	ganz	כל עיקר verstärkt das Verb עקריין.
 4b:2.22	עִיקָּר	עיקר	HNcmsa	-	g	und gar	In כל עיקר wird die vollständige Aufhebung betont.
+4b:3.7	דְּקָאָמְרִין	ד/קא/אמר	ATr/T/Vqrmpa	-	v	dass sie sagen	Leitet die wiedergegebene Entscheidung ein.
+4b:3.8	כִּדְשַׁנִּין	כ/ד/שני	AR/Tr/Vpp1cp	-	Vergleich	wie wir antworteten	Die Horajot-Liste gibt den Sinn der Wendung wieder. Die Endung verweist auf die Sprechenden.
 4b:4.15	עָקְרִיִין	עקר	AVqrmpa	-	p	sie heben auf	להוצאה bezeichnet hier das Tragen aus einem Bereich in einen anderen. כל עיקר betont die vollständige Aufhebung.
 4b:4.16	לְהוֹצָאָה	ל/הוצאה	HR/Ncfsa	-	o	das Hinaustragen	ל bezeichnet den Gegenstand der aufgehobenen Vorschrift für den Schabbat.
 4b:4.17	כׇּל	כל	HNcmsc	-	c	ganz	כל עיקר verstärkt das Verb עקריין.
@@ -83,11 +99,188 @@ ref	word	lemma	morph	subject	role	gloss	note
 4b:6.13	לְהִשְׁתַּחֲוָיָה	ל/השתחויה	HR/Ncfsa	-	o	die Niederwerfung	Gemeint ist die vollständige Aufhebung des Verbots der Niederwerfung. Das ל markiert hier das betroffene Gebot.
 4b:6.14	כׇּל	כל	HNcmsc	-	c	ganz	כל עיקר verstärkt das Verb עקריין.
 4b:6.15	עִיקָּר	עיקר	HNcmsa	-	g	und gar	In כל עיקר wird die vollständige Aufhebung betont.
+4b:9.4	דִּמְקַיְּימִין	ד/קום	ATr/Vprmpa	-	p	dass sie aufrechterhalten	Die Fortsetzung nennt die übrigen Jahre, in denen das Gebot gilt.
 4b:9.18	עָקְרִיִין	עקר	AVqrmpa	-	p	sie heben auf	Die Frage vergleicht die Aufhebung im Sabbatjahr mit der Aufhebung des ganzen Gebots.
 4b:9.19	לֵיהּ	ל	AR/Sp3ms	-	o	es	Das Pronomen greift das behandelte Verbot auf.
 4b:9.20	בִּשְׁבִיעִית	ב/שביעי	HR/Aofsa	-	D	im Sabbatjahr	שביעית bezeichnet elliptisch das siebte Jahr.
 4b:9.21	כַּעֲקִירַת	כ/עקירה	HR/Ncfsc	-	c	wie die Aufhebung	Der Vergleich betrifft den Umfang der Aufhebung, vgl. 4b,1.
 4b:9.22	הַגּוּף	ה/גוף	HTd/Ncmsa	-	g	der ganzen Vorschrift	הגוף bildet den Gegensatz zur bloßen Einzelbestimmung.
+4b:10.14	וּלְקִיּוּם	ו/ל/קיום	HC/R/Ncmsc	-	b	und zur Aufrechterhaltung eines	Parallel zum vorangehenden ביטול.
+4b:10.34	כְּבִיטּוּל	כ/ביטול	HR/Ncmsc	-	Vergleich	wie die Aufhebung eines	מקצת gibt den Umfang an.
+5b:1.26	מִלְּכׇל	מ/ל/כל	HR/R/Ncmsc	-	q	aus „für das ganze“	Das erste מ leitet den Beleg ein. לכל gehört schon zum zitierten Wortlaut לכל העם.
+5b:1.27	הָעָם	ה/עם	HTd/Ncmsa	-	g	des Volkes	עם ist von כל im Verszitat abhängig.
+5b:5.23	דְּחָטָא	ד/חטא	ATr/Vqp3ms	-	p	dass er gesündigt hat	שבט אחד ist Subjekt. Die Form ist auch hebräisch erklärbar.
+5b:5.24	שֵׁבֶט	שבט	HNcmsa	-	s	ein Stamm	אחד macht den Singular ausdrücklich.
+5b:8.18	וּבְהוֹרָאַת	ו/ב/הוראה	HC/R/Ncfsc	-	b	und beim Entscheid des	בית דין הגדול bezeichnet das entscheidende Gericht.
+5b:11.24	דְּחָטָא	ד/חטא	ATr/Vqp3ms	-	p	dass er gesündigt hat	שבט אחד ist Subjekt. Die Form ist auch hebräisch erklärbar.
+5b:11.25	שֵׁבֶט	שבט	HNcmsa	-	s	ein Stamm	Nachgestelltes Subjekt zu דחטא mit dem Zahlwort אחד.
+5b:14.18	נָכַח	נכח	HR	-	r	gegenüber	Im Vers vor dem Tempelvorhof. Hier Ortsangabe.
+5b:16.21	דְּמִתְקַרְיַית	ד/קרי	ATr/Virmsa	2ms	p	dass du genannt wirst	קהל ist die Bezeichnung in der Anrede an Jakob. Der Personenbezug der Endung ist unsicher.
+6a:2.7	מֵהַשְּׁבִי	מן/ה/שבי	HR/Td/Ncmsa	-	R	aus der Gefangenschaft	Der Ausdruck gehört zu הבאים. Das י ist Bestandteil des Nomens.
+6a:6.2	דּוּקְיָא	דוקיא	ANcfsd	-	s	der Schluss	Die Folgerung wird Rav Pappa zugeschrieben.
+6a:8.4	כּוּלְּהוּ	כל	ANcmsc/Sp3mp	-	s	sie alle	Das Pronomen wird in איתינון wieder aufgenommen.
+6a:8.5	אִיתִינוּן	אית	AT/Sp3mp	-	p	sie sind vorhanden	כולהו betont die Gesamtheit.
+6a:8.6	מִגּוֹ	מגו	AR	-	l	aufgrund dessen	מגו ד führt die Wirkung für die Lebenden als Grund für die weitere Folgerung an. Die Horajot-Liste hat den räumlichen Sinn „innerhalb von“.
+6a:8.7	דִּמְכַפְּרָה	ד/כפר	ATr/Vprfsa	-	p	dass sie Sühne erwirkt	Die Sühne gilt hier den Lebenden.
+6a:8.8	אַחַיִּים	על/חי	AR/Aampa	-	b	für die Lebenden	Das א steht für על. Die Parallele אמתים schließt die Glosse „Brüder“ der Horajot-Liste aus.
+6a:8.9	מְכַפְּרָה	כפר	AVprfsa	-	p	sie erwirkt Sühne	נמי erweitert den Bezug auf die Toten.
+6a:8.11	אַמֵּתִים	על/מת	AR/Aampa	-	b	für die Toten	Auch hier steht א für על. Der frühere automatische Vorschlag lautete „Emet“. Mit נמי wird die Sühne von den Lebenden auf die Toten erweitert.
+6b:1.10	טָפִי	טפי	AD	-	p	es sind zu viele	Die Rechnung ergibt zu viele Stämme.
+6b:1.11	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	Die Rechnung würde für sie zu viele Stämme ergeben.
+6b:4.7	חֲנִיָּיתָן	חניה	HNcfsc/Sp3mp	-	s	ihr Lagern	Verglichen werden die Erbanteile und die Lagerordnung der Stämme. Früherer Safran-Vorschlag zu Maʾagarim 308462 war חניה (HNcfsa).
+6b:13.19	הוֹרָאָתוֹ	הוראה	HNcfsc/Sp3ms	-	g	seiner Entscheidung	Abhängig von דעת. Der Sprecher beruft sich auf die erteilte Weisung.
+7a:6.6	אַחֲרָיו	אחר	HR/Sp3ms	-	b	ihm folgend	Bezieht sich auf das Handeln entsprechend der ergangenen Weisung.
+7a:6.7	בְּהוֹרָאָתוֹ	ב/הוראה	HR/Ncfsc/Sp3ms	-	b	nach seiner Entscheidung	Die Handelnden richten sich nach dem zuvor genannten Entscheid.
+7a:6.10	מָשִׁיחַ	משיח	HNcmsa	-	s	der Gesalbte	Der gesalbte Priester tritt als Vergleichsfall neben die Gemeinde.
+7a:6.11	כְּשֶׁהוֹרָה	כ/ש/ירה	HR/Tr/Vhp3ms	-	D	als er entschied	Subjekt ist der gesalbte Priester.
+7a:6.13	אַחֲרָיו	אחר	HR/Sp3ms	-	b	ihm folgend	Gemeint ist das Handeln nach dem Entscheid des gesalbten Priesters.
+7a:6.14	בְּהוֹרָאָתוֹ	ב/הוראה	HR/Ncfsc/Sp3ms	-	b	nach seiner Entscheidung	Die Handelnden richten sich nach dem zuvor genannten Entscheid.
+7a:15.10	דְּמִתְכַּפֵּר	ד/כפר	ATr/VPrmsa	-	p	dass er Sühne erlangt	בפני עצמו bezeichnet die gesonderte Sühne des Priesters. Auch als hebräisches Hitpael mit aramäischem ד lesbar.
+7a:15.11	לוֹ	ל	HR/Sp3ms	-	i	für ihn	Der Einzelne erhält gesondert Sühne.
+7b:1.5	שֶׁהָיוּ	ש/היה	HTr/Vqp3cp	-	K	dass sie waren	Beide Beteiligten werden als herausragende Gelehrte beschrieben.
+7b:1.6	מוּפְלִין	פלא	HVHrmpa	-	y	herausragende Gelehrte	שניהן bezieht sich auf beide Seiten. Die verkürzte Partizipialform ist unsicher.
+7b:1.7	שְׁנֵיהֶן	שנים	HAcmdc/Sp3fp	-	s	beide	Das nachgestellte Subjekt nimmt beide Seiten der Entscheidung auf.
+7b:12.6	הַעָם״	ה/עם	HTd/Ncmsa	-	g	des Volkes	Teil des Versausdrucks לאשמת העם.
+8a:5.2	מִנָּלַן	מנא/ל	APi/R/Sp1cp	-	f	woher wissen wir	Kurzform von מנא לן. Das Suffix bezeichnet die Fragenden.
+8a:7.6	הַעָם״	ה/עם	HTd/Ncmsa	-	g	des Volkes	Teil des Versausdrucks לאשמת העם.
+8a:13.5	לְ״עָלֶיהָ״	ל/על	HR/R/Sp3fs	-	q	das Wort „über sie“	ל führt den zitierten Ausdruck עליה als Gegenstand der Auslegung ein. Das Suffix gehört zum Zitat.
+8a:13.13	לְ״עָלֶיהָ״	ל/על	HR/R/Sp3fs	-	q	das Wort „über sie“	ל führt den zitierten Ausdruck עליה als Gegenstand der Auslegung ein. Das Suffix gehört zum Zitat.
+8a:14.3	מִדְּמַתְנֵי	מ/ד/תני	AR/Tr/Varmsa	-	b	aus dem, was er lehrt	Rabbi Jehoschua ben Levi wird als Lehrer genannt.
+8a:16.19	לִיחִידִים	ל/יחיד	HR/Ncmpa	-	b	und Einzelnen	Zweites Glied nach בין רבים.
+8a:16.22	וּמָמוֹנָן	ו/ממון	HC/Ncmsc/Sp3mp	-	s	und ihr Vermögen	אבד und פלט unterscheiden Verlust und Erhalt des Vermögens.
+8a:16.26	וּמָמוֹנָן	ו/ממון	HC/Ncmsc/Sp3mp	-	s	und ihr Vermögen	אבד und פלט unterscheiden Verlust und Erhalt des Vermögens.
+8a:16.30	בְּקׇרְבְּנוֹתֵיהֶם	ב/קרבן	HR/Ncmpc/Sp3mp	-	b	bei ihren Opfern	Die Frage ist, ob sich die Unterscheidung auf die Opfer erstreckt.
+8a:21.45	שְׁמַעְנוּם	שמע	HVqp1cp/Sp3mp	-	p	wir hörten sie	Das Suffix bezeichnet die beiden zuvor angeführten Gebote.
+8b:6.33	אָשֵׁמוּ״	אשם	HVqp3cp	-	q	sie wurden schuldig	Zitierte Pluralform im wechselseitigen Vergleich mit אשם.
+8b:6.34	אָשֵׁמוּ״	אשם	HVqp3cp	-	q	sie wurden schuldig	Zitierte Pluralform im wechselseitigen Vergleich mit אשם.
+8b:8.6	וּ״מִצְוֹת	ו/מצוה	HC/Ncfpc	-	q	und „Gebote“	Stichwort des Schriftvergleichs. Der folgende Gottesname bestimmt מצות näher.
+8b:8.7	ה׳״	יהוה	HNp	-	g	des Ewigen	Bestimmt „Gebote“ im ersten Glied des Versvergleichs.
+8b:8.10	וּ״מִצְוֹת	ו/מצוה	HC/Ncfpc	-	q	und „Gebote“	Stichwort des Schriftvergleichs. Der folgende Gottesname bestimmt מצות näher.
+8b:8.11	ה׳״	יהוה	HNp	-	g	des Ewigen	Bestimmt „Gebote“ im zweiten Glied des Versvergleichs.
+8b:9.9	וּ״מִצְוֹת	ו/מצוה	HC/Ncfpc	-	q	und „Gebote“	Stichwort des Schriftvergleichs. Der folgende Gottesname bestimmt מצות näher.
+8b:9.10	ה׳	יהוה	HNp	-	g	des Ewigen	Ergänzt das unmittelbar vorausgehende מצות.
+8b:9.14	מִ״וְאָשֵׁם	מ/ו/אשם	HR/C/Vqp3ms	-	q	aus „und er wurde schuldig“	מ steht vor dem Zitat und kennzeichnet dessen Verwendung als Beleg.
+8b:9.33	וּ״מִצְוֹת	ו/מצוה	HC/Ncfpc	-	q	und „Gebote“	Stichwort des Schriftvergleichs. Der folgende Gottesname bestimmt מצות näher.
+8b:9.34	ה׳	יהוה	HNp	-	g	des Ewigen	Genitiv im wiederholten Versausdruck מצות ה׳.
+9a:1.2	תַגִּיעַ	נגע	HVhi3fs	-	p	sie reicht hin	Die Hand ידו ist grammatisches Subjekt. Mit לא geht es um fehlende finanzielle Mittel.
+9a:5.6	מִדַּלֵּי	מן/דל	HR/Aampc	-	b	von den Ärmsten	דלי דלות bezeichnet die äußerste Armut und hier die entsprechende Opferstufe. Früherer Safran-Vorschlag zu Maʾagarim 7131 war דלות (HNcfsa).
+9a:5.31	הַמִּתְכַּפֵּר	ה/כפר	HTd/Vtrmsa	-	s	wer Sühne erlangt	Das substantivierte Partizip bezeichnet die Person, für die die Regel gilt.
+9b:2.12	בְּדַלֵּי	ב/דל	HR/Aampc	-	b	bei den Ärmsten	Erstes Glied des Ausdrucks דלי דלות für die unterste Vermögensstufe. Früherer Safran-Vorschlag zu Maʾagarim 7131 war דלות (HNcfsa).
+9b:2.28	בְּדַלֵּי	ב/דל	HR/Aampc	-	b	bei den Ärmsten	Erstes Glied des Ausdrucks דלי דלות für die unterste Vermögensstufe.
+9b:5.16	לִיחִידִים	ל/יחיד	HR/Ncmpa	-	Vergleich	dem der Einzelnen	Bezug des Vergleichs nach שוה.
+9b:6.23	כְּבִקְבוּעָה	כ/ב/קבוע	HR/R/Aafsa	-	Vergleich	wie beim festgesetzten Sündopfer	קבועה steht verkürzt für חטאת קבועה. Verglichen wird die Androhung von כרת.
+9b:7.39	אַטּוּמְאַת	על/טומאה	AR/Ncfsc	-	b	auf die Unreinheit des	Die Kurzform א entspricht על. מקדש וקדשיו vervollständigt den Bezug.
+9b:7.40	מִקְדָּשׁ	מקדש	HNcmsa	-	g	des Heiligtums	Bestimmt die vorangehende טומאת näher.
+9b:8.14	אַכּוּלְּהוֹן	על/כל	AR/Ncmsc/Sp3mp	-	b	auf sie alle	Gegenvorschlag zur Beschränkung auf den Einzelfall.
+9b:9.34	כָּרֵת	כרת	HNcmsa	-	s	Ausrottung	Subjekt des passiven נאמר.
+9b:9.35	כְּבִקְבוּעָה	כ/ב/קבוע	HR/R/Aafsa	-	Vergleich	wie beim festgesetzten Sündopfer	קבועה steht verkürzt für חטאת קבועה. Verglichen wird die Androhung von כרת.
+9b:12.6	מִמְּשִׁיחוּתוֹ	מ/משיחות	HR/Ncfsc/Sp3ms	-	b	aus seinem Amt als Gesalbter	עבר bezeichnet das Ausscheiden aus dem Amt.
+10a:1.10	מִמְּשִׁיחוּתוֹ	מ/משיחות	HR/Ncfsc/Sp3ms	-	b	aus seinem Amt als Gesalbter	Die Parallelform מנשיאותו bezeichnet das Ausscheiden aus dem Fürstenamt. Maʾagarim hat משיחה, die vorliegende Endung spricht für משיחות.
+10a:1.11	צְרִיכָא	צריך	AAafsd	-	p	ist es erforderlich	Die Frage צריכא למימר gilt der Notwendigkeit einer ausdrücklichen Aussage.
+10a:1.19	מִנְּשִׂיאוּתוֹ	מ/נשיאות	HR/Ncfsc/Sp3ms	-	b	aus seinem Fürstenamt	Der Amtsverlust geht dem Fehltritt voraus.
+10a:13.16	לִכְשֶׁיֶּחֱטָא	ל/כ/ש/חטא	HR/R/Tr/Vqi3ms	-	D	wenn er sündigt	Die Auslegung liest die Bedingung in beiden Versen zeitlich.
+10a:13.19	לִכְשֶׁיֶּחֱטָא	ל/כ/ש/חטא	HR/R/Tr/Vqi3ms	-	D	wenn er sündigt	Die Auslegung liest die Bedingung in beiden Versen zeitlich.
+10a:18.14	מִנְּשִׂיאוּתֵיהּ	מן/נשיאותא	AR/Ncfsc/Sp3ms	-	b	aus seinem Amt	Bezug ist das Amt des Fürsten.
+10a:19.39	דְּאַיְתֵית	ד/אתי	ATr/Vap2ms	-	p	dass du mitgebracht hast	Rabban Gamliel fragt Rabbi Jehoschua nach dem mitgebrachten Mehl.
+10a:19.50	הַסְּפִינוֹת	ה/ספינה	HTd/Ncfpa	-	o	die Schiffe	Die „Schiffe“ der Horajot-Liste sind in der Vorlage eingeklammert. In eckigen Klammern folgt als Alternative הספנים „die Seeleute“. Es sind zwei Fassungen desselben Objekts.
+10a:19.51	הַסַּפָּנִים	ה/ספן	HTd/Ncmpa	-	o	die Seeleute	In der Sefaria-Vorlage steht (הַסְּפִינוֹת) [הַסַּפָּנִים]. Alternative zum vorhergehenden „die Schiffe“, kein zusätzliches Objekt.
+10a:19.55	וְיַתְעֶה	ו/תעה	HC/Vhi3ms	-	p	und er wird irreführen	Subjekt ist der Stern, das Objekt sind die Reisenden. Früherer Safran-Vorschlag zu Maʾagarim 35061 war ו/תעי (HC/Vhi3ms).
+10a:20.44	לְהוֹשִׁיבָם	ל/ישב	HR/Vhc/Sp3mp	-	I	sie an die Spitze zu setzen	Das Objekt sind die beiden mittellosen Schüler. בראש gibt ihre künftige Stellung an.
+10b:3.26	דְּאַשְׁרֵי	ד/אשרי	ATr/T	-	j	dass glücklich zu preisen sei	Die rhetorische Frage greift die Auslegung von אשר als אשרי auf. Früherer Safran-Vorschlag zu Maʾagarim 3277 war ד/אשרי (ATr/Ncmsa).
+10b:6.13	אוֹקֵימְתּוּן	קום	AVap2mp	-	p	habt ihr durchgearbeitet	Frage an die beiden Gelehrten zu den genannten Traktaten.
+10b:6.21	אִיעַתְּרִיתוּ	עתר	AVip2mp	-	p	seid ihr wohlhabend geworden	פורתא schränkt den Zuwachs ein. Die Antwort nennt den Erwerb eines Grundstücks.
+10b:6.26	דִּזְבַנַן	ד/זבן	ATr/Vqp1cp	-	p	denn wir kauften	Das kleine Grundstück ist Gegenstand des Kaufs.
+10b:6.27	קַטִּינָא	קטינא	AAamsd	-	o	ein kleines Stück	Substantiviertes Adjektiv. דארעא erklärt den erworbenen Gegenstand als Grundstück.
+10b:12.40	לְמִישְׁתֵּי	ל/שתי	AR/Vqc	-	I	zu trinken	Infinitiv nach לא איבעי ליה.
+11a:1.5	צַעֲרִינְהוּ	צער	AVpv2ms/Sp3mp	-	p	du darfst sie bedrängen	Zugeständnis gegenüber Moab im Gegensatz zum anschließenden vollständigen Verbot. Die modale Lesung des Imperativs ist kontextbedingt.
+11a:7.26	נִצְטְרֵף	צרף	AVii3ms	-	p	es soll sich verbinden	Beide Teilmengen des verzehrten Fetts sollen zusammengerechnet werden.
+11a:9.13	וְנִשְׁתַּמֵּד	ו/שמד	HC/Vtp3ms	-	p	und er fiel vom Glauben ab	Die Form beginnt nach ו mit נ. Der Code nähert den rabbinischen Nitpael dem Hitpael an.
+11a:18.20	דִּמְפַרְסַם	ד/פרסם	ATr/Vpsmsa	-	p	dass es allgemein bekannt ist	אסוריה ist Subjekt. Die Bekanntheit des Verbots begründet die Folgerung.
+11a:18.21	אִסּוּרֵיהּ	איסור	ANcmsc/Sp3ms	-	s	sein Verbot	Das in der Horajot-Liste genannte Verbot ist das, was allgemein bekannt ist.
+11b:3.19	מְחוֹקֵק״	חקק	HVprmsa	-	q	Herrscher	Zitierter Titel im Gegensatz zu שבט.
+11b:3.33	וּמְחוֹקֵק	ו/חקק	HC/Vprmsa	-	q	und ein Herrscher	Der Versausdruck wird im Folgenden auf die Nachkommen Hillels bezogen.
+11b:7.13	הָעִיקָּרִים	ה/עיקר	HTd/Ncmpa	-	o	die Gewürzwurzeln	Bestandteile des Salböls. Sie werden gekocht, bestrichen oder in Wasser eingeweicht.
+11b:7.23	הָעִקָּרִים	ה/עיקר	HTd/Ncmpa	-	o	die Gewürzwurzeln	Bestandteile des Salböls. Sie werden gekocht, bestrichen oder in Wasser eingeweicht.
+11b:7.29	הָעִקָּרִים	ה/עיקר	HTd/Ncmpa	-	o	die Gewürzwurzeln	Bestandteile des Salböls. Sie werden gekocht, bestrichen oder in Wasser eingeweicht.
+11b:7.31	וּמֵצִיף	ו/צוף	HC/Vhrmsa	-	p	und man lässt aufschwimmen	שמן ist das auf die Flüssigkeit gegossene Öl.
+11b:7.37	וְקוֹפְחוֹ	ו/קפח	HC/Vqrmsa/Sp3ms	-	p	und es hält ihn fest	Jastrow deutet die Variante auf das Festhalten des Duftes, Levy auf dessen Abschwächung. Stamm und Bedeutung bleiben unsicher.
+11b:8.18	נִמְשָׁח	משח	HVNrmsa	-	p	wurde gesalbt	Nach היה ist נמשח hier als Partizip gelesen. Die gleiche Form kann wie bei Maʾagarim Perfekt sein. Die Aufzählung beginnt mit משכן. Früherer Safran-Vorschlag zu Maʾagarim 19033 war משח (HVNp3ms).
+11b:9.43	בּוֹלְעִים	בלע	HVqrmpa	-	p	saugen auf	Subjekt sind die Wurzeln, die einen Teil des Öls aufnehmen.
+11b:9.58	נִמְשְׁחוּ	משח	HVNp3cp	-	p	wurden gesalbt	Die Subjekte sind Hohepriester und Könige.
+11b:18.11	שֶׁהָיָה	ש/היה	HTr/Vqp3ms	-	K	weil er war	Die Aussage begründet die Namensdeutung.
+11b:18.12	מְשׁוּלָּם	שלם	HVPrmsa	-	y	vollkommen	Der Name Schallum wird durch die Vollkommenheit der Taten erklärt.
+12a:5.4	מוֹצְקִין	יצק	HVhrmpa	-	p	man gießt	Die beiden Berichte unterscheiden den Zeitpunkt des Ausgießens des Öls.
+12a:5.27	מוֹצְקִים	יצק	HVhrmpa	-	p	man gießt	Die beiden Berichte unterscheiden den Zeitpunkt des Ausgießens des Öls.
+12a:6.40	דְּ״וַיִּמְשַׁח״	ד/ו/משח	HTr/C/Vqw3ms	-	q	weil es heißt „und er salbte“	Das einleitende ד steht vor der hebräischen Erzählform des Zitats.
+12a:7.51	כְּטַל	כ/טל	HR/Ncmsc	-	Vergleich	wie der Tau des	חרמון ist die zugehörige Ortsbezeichnung.
+12a:7.52	חֶרְמוֹן״	חרמון	HNp	-	g	des Hermon	Der Bergname der Horajot-Liste bestimmt טל im Vers.
+12a:10.10	שַׁתֵּיהּ	שתא	ANcfsc/Sp3ms	-	o	sein Jahr	Die Frage ist, ob der Betroffene das Jahr vollendet.
+12a:10.29	נִידַּע	ידע	AVqi3ms	-	p	er möge wissen	Die Folgerung aus dem Leuchten gilt dem Fragenden.
+12a:10.31	שַׁתֵּיהּ	שתא	ANcfsc/Sp3ms	-	o	sein Jahr	Die Frage ist, ob der Betroffene das Jahr vollendet.
+12a:12.25	לְבֵיתֵאּ	ל/ביתא	AR/Ncmsc/Sp3ms	-	R	in sein Haus	Die Rückkehr des Reisenden ist gemeint. Die Schreibung des Suffixes ist ungewöhnlich.
+12a:12.48	וְרוּבְּיָא	ו/רוביא	AC/Ncmsd	-	o	und Bockshornklee	Eine der Pflanzen für den Jahresanfang. Vgl. Jastrow zu רוביא. Die botanische Bestimmung ist unsicher.
+12a:13.9	וּמִיגְמַרי	ו/גמר	AC/Vqc	-	I	und zu lernen	Mit מיעל von בעיתו abhängig. Das auslautende י ist ungewöhnlich, die Formbestimmung unsicher.
+12a:13.11	רַבַּיְיכוּ	רב	ANcmpc/Sp2mp	-	B	euren Lehrern	קמי bezeichnet das Erscheinen vor den Lehrern.
+12a:13.12	גְּרֻסוּ	גרס	AVqv2mp	-	p	wiederholt	Aufforderung an die Lernenden. Vgl. Levy zu גרס für Horajot 12a.
+12a:13.16	רַבַּיְיכוּ	רב	ANcmpc/Sp2mp	-	B	euren Lehrern	קמי bezeichnet das Erscheinen vor den Lehrern.
+12a:13.30	גְּרֻסוּ	גרס	AVqv2mp	-	p	wiederholt	Aufforderung an die Lernenden. Vgl. Levy zu גרס für Horajot 12a.
+12a:13.36	דְּמָשְׁכִן	ד/משך	ATr/Vqrfpa	-	p	wie sie fließen	Subjekt ist das Wasser. Die Endung entspricht der folgenden Form משכן.
+12a:13.37	מַיָּא	מיא	ANcmpd	-	s	das Wasser	Subjekt des ersten משכן im Vergleich.
+12a:13.38	מׇשְׁכָן	משך	AVqrfpa	-	p	sie fließen	Das Fließen des Wassers wird auf die Lehrsätze übertragen.
+12a:13.39	שְׁמַעְתָּתַיְיכוּ	שמעתא	ANcfpc/Sp2mp	-	s	eure Lehrsätze	Nachgestelltes Subjekt des zweiten משכן.
+12a:13.41	אַקִּילְקְלֵי	על/קלקלתא	AR/Ncfpc	-	R	auf den Schutthaufen von	Gegensatz zu den Palästen von Pumbedita. Die genaue Grundform und die Deutung als Schutt- oder Misthaufen bleiben unsicher.
+12a:13.42	דְּמָתָא	ד/מתא	ATr/Np	-	N	von Mata	Erster Bestandteil von Mata Mechasja.
+12a:13.45	תִּיבוּ	יתב	AVqv2mp	-	p	sitzt	Mit לא verneinte zweite Aufforderung.
+12a:13.49	גִּלְדָּנָא	גלדנא	ANcmsd	-	s	ein kleiner Fisch	סריא bezeichnet den Fisch als verdorben. Vgl. Jastrow zu גלדנא.
+12a:14.3	בֵּאלֹהָי״	ב/אלהים	HR/Ncmpc/Sp1cs	-	b	in meinem Gott	Zitat aus Hannas Gebet. Trotz der Pluralform ist ein einziger Gott gemeint.
+12a:16.11	הַמְיוּמָּן	ה/ימן	HTd/VPrmsa	-	a	der Ausgezeichnete	Die Horajot-Liste nennt den Tüchtigsten. Der folgende Ausdruck grenzt die Auswahl auf die Gesalbten ein.
+12a:16.12	שֶׁבַּמְּשׁוּחִים	ש/ב/ה/משח	HTr/R/Td/Vqsmpa	-	b	unter den Gesalbten	Der Ausdruck grenzt die Vergleichsgruppe für המיומן ein.
+12a:20.2	אוֹקֵימְתֵּיהּ	קום	AVap2ms/Sp3ms	-	p	hast du es ausgelegt	במאי fragt nach dem Ansatz zur Erklärung der Aussage.
+12b:13.33	וִיהַיב	ו/יהב	AC/Vqp3ms	-	p	und er gab	ברתיה ist das Objekt, ליה bezeichnet den Empfänger.
+12b:18.44	פּוֹרְמִין	פרם	HVqrmpa	-	p	sie zerreißen	Es geht um das übliche Einreißen der Kleider.
+13a:4.22	חַסִּירָא	חסיר	AAafsa	-	y	unvollständig geschrieben	Die folgende Erklärung nennt das in לחטת fehlende Alef.
+13a:7.16	בְּגִין	בגין	HR	-	r	wegen	Bezeichnet den Anlass des Opfers, einmal den Tag, einmal das Brot. Als feste Präposition gelesen, auch in ב und גין zerlegbar.
+13a:7.17	לַ	ל/ה	HR/Td	-	r	für den	Die Sefaria-Vorlage schreibt (לַ)יוֹם. Ob das Präfix mitzulesen ist, bleibt unsicher. לַ ist hier nur das abgetrennte Präfix zu יום. Ohne den Klammerzusatz steht בגין יום.
+13a:7.18	יוֹם	יום	HNcmsa	-	B	Tag	Im Quelltext steht (לַ)יוֹם mit einem optionalen Präfix. Das Opfer wird um des Tages willen dargebracht.
+13a:7.22	בְּגִין	בגין	HR	-	r	wegen	Bezeichnet den Anlass des Opfers, einmal den Tag, einmal das Brot. Als feste Präposition gelesen, auch in ב und גין zerlegbar.
+13a:7.23	לֶחֶם	לחם	HNcmsa	-	B	des Brotes	Nach בגין als Anlass des Opfers dem Tag gegenübergestellt.
+13a:24.12	שֶׁסּוּרַן	ש/סור	HTr/Ncmsc/Sp3mp	-	s	dass ihr Wesen	Das Suffix bezeichnet die Mäuse. Vgl. Jastrow zu סור.
+13a:24.20	גָּיְיצִי	גוץ	AVqrmpa	-	p	sie zernagen	Die Mäuse nagen selbst an Kleidern und einem Gerätestiel. Vgl. Jastrow zu גוץ.
+13b:1.8	גָּיְיצִי	גוץ	AVqrmpa	-	p	sie zernagen	Die Mäuse nagen selbst an Kleidern und einem Gerätestiel. Vgl. Jastrow zu גוץ.
+13b:6.7	הָאַפְסָר	ה/אפסר	HTd/Ncmsa	-	B	den Halfterriemen	Die Person geht unter dem Halfter des Kamels hindurch.
+13b:6.49	בָּשָׂר	בשר	HNcmsa	-	o	Fleisch	Objekt des Essens.
+13b:6.50	מִזּוּהֲמָא	מ/זומליסטרון	HR/Ncmsa	-	b	vom Schöpflöffel	Nur zusammen mit dem folgenden ליסטרון. Jastrow nennt unter זומליסטרון ausdrücklich die geteilte Schreibung in Horajot 13b.
+13b:6.51	לִיסְטְרוֹן	זומליסטרון	HNcmsa	-	F	zweiter Teil von „Schöpflöffel“	Die Horajot-Liste hat ליסטרון als „Schöpfgerät“. Jastrow belegt זוהמא ליסטרון als ein Lehnwort. Die Wortgrenze der Vorlage bleibt erhalten.
+13b:9.33	וּלְהַעֲרִיב	ו/ל/ערב	HC/R/Vhc	-	I	und es abends zu tun	Neben להשכים. Gemeint ist der Zeitpunkt der Notdurft.
+13b:9.40	דַּחֲלַשׁא	ד/חלש	ATr/Vqp3fs	-	p	da sie schwach geworden ist	עלמא meint die Menschen. Die Endung ist bei diesem Subjekt ungewöhnlich. Levy belegt die Wendung unter חלש.
+13b:9.41	עָלְמָא	עלמא	ANcmsd	-	s	die Menschen	Die Welt steht hier für ihre Bewohner. Vgl. Levy zu חלש.
+13b:12.17	כְּדִרְגִילָא	כ/ד/רגיל	AR/Tr/Aafsa	-	Vergleich	wie es üblich ist	מילתא ist das feminine Subjekt.
+13b:12.18	מִילְּתָא	מילתא	ANcfsd	-	s	die Sache	Mit רגילא eine Wendung für den üblichen Brauch.
+13b:13.13	נְתַקֵּין	תקן	AVpi1cp	-	p	wir wollen veranlassen	Die beiden Sprecher entwerfen einen gemeinsamen Plan.
+13b:13.14	מִילְּתָא	מילתא	ANcfsd	-	o	etwas	Die Sprecher wollen einen Plan verabreden.
+13b:13.23	עוּקְצִים	עוקצין	HNp	-	n	Uksin	Name des Traktats, über den der Lehrer vortragen soll.
+13b:13.47	תְּהִלּוֹתָיו	תהילה	HNcfpc/Sp3ms	-	g	seine Lobpreisungen	Das Suffix nennt den Gegenstand des Lobes. כל umfasst den ganzen Plural.
+13b:14.5	קֻדְשַׁי	קדשי	HNp	-	N	Kodschai	Vatersname nach רבי יעקב בן.
+13b:14.17	עִילִּיתֵיהּ	עיליתא	ANcfsc/Sp3ms	-	B	seinem Obergemach	Nach אחורי. Der anschließende Name verdeutlicht den Besitzer.
+13b:15.30	כַּסֵּיפְיתֻּנַן	כסף	AVpp2mp/Sp1cp	-	p	ihr hättet uns beschämt	Der Redner meint sich selbst. Jastrow zu כסף verzeichnet für Horajot 13b auch eine Variante mit singularischem Bezug.
+13b:16.12	מִיפְּרִיק	פרק	AVirmsa	-	p	wird gelöst	Gegenstand ist eine auf einem Zettel eingereichte Frage. Die letzte Wiederholung steht unter der Verneinung.
+13b:16.13	מִיפְּרִיק	פרק	AVirmsa	-	p	wird gelöst	Gegenstand ist eine auf einem Zettel eingereichte Frage. Die letzte Wiederholung steht unter der Verneinung.
+13b:16.15	הֲווֹ	הוי	AVqp3mp	-	H	sie wurden	Hilfsverb vor מיפריק. Das pluralische הוו steht hier vor einer singularisch wirkenden Form.
+13b:16.16	מִיפְּרִיק	פרק	AVirmsa	-	p	wird gelöst	Gegenstand ist eine auf einem Zettel eingereichte Frage. Die letzte Wiederholung steht unter der Verneinung.
+13b:17.7	נִיעַיְּילִינְהוּ	עלל	AVai1cp/Sp3mp	-	p	wir wollen sie hereinlassen	Die beiden zuvor Ausgeschlossenen sollen wieder in das Lehrhaus dürfen.
+13b:17.9	נִיקְנְסִינְהוּ	קנס	AVqi1cp/Sp3mp	-	p	wir wollen sie mit einer Strafe belegen	מיהו schränkt die Wiederzulassung ein. Ihre Lehren sollen anonym bleiben.
+13b:17.24	בְּחֶלְמַיְיהוּ	ב/חלמא	AR/Ncmsc/Sp3mp	-	D	in ihrem Traum	Die Aufforderung ergeht im Traum an beide.
+13b:17.26	פַּיְּיסוּהוּ	פיס	HVpv2mp/Sp3ms	-	p	versöhnt ihn	Aufforderung an beide. Das Suffix wird durch לרבן שמעון בן גמליאל verdeutlicht.
+13b:17.60	לְמֶהֱוֵי	ל/הוי	AR/Vqc	-	I	zu sein	אב בית דין bezeichnet das Amt.
+13b:17.64	שַׁוִּינָיךְ	שוי	AVpp3ms/Sp2ms	-	p	hat er dich eingesetzt	Rhetorische Frage an Rabbi Natan nach der zusätzlichen Würde des Nasi. Das Subjekt ist wohl der zuvor genannte Gürtel des Vaters als Zeichen seines Ranges. Die Form ist unsicher.
+14a:2.15	חֳרָבוֹת	חרבה	HNcfpa	-	q	Ruinen	Wortlaut des zitierten Psalms.
+14a:2.23	מַעֲשַׂיְיהוּ	מעשה	ANcmpc/Sp3mp	-	s	ihre Handlungen	Subjekt von אהנו. Entscheidend ist, ob ihr Vorgehen wirksam war.
+14a:2.27	מַעֲשַׂיְיהוּ	מעשה	ANcmpc/Sp3mp	-	s	ihre Handlungen	Hier wird die Wirksamkeit des Handelns der Gelehrten verneint. Der aramäische Suffixgebrauch ergänzt das hebräische Lemma.
+14a:2.45	דְּעִנְוְותָנָא	ד/ענוותנא	ATr/Aamsd	-	a	der bescheiden ist	Beschreibt Rabbi. הוא folgt als Kopula.
+14a:2.46	הוּא	הוא	APp3ms	-	K	ist	Das Pronomen verbindet die Aussage über die Bescheidenheit mit Rabbi.
+14a:5.18	מִפְּרִיךְ	פרך	AVirmsa	-	p	wird widerlegt	Mit ולא als Kriterium für die Wahl des Leiters verneint.
+14a:5.22	אִיפְּרִיךְ	פרך	AVip3ms	-	p	wurde widerlegt	Beim zweiten Vorkommen wird die Widerlegung von Abajes Aussage mit לא verneint.
+14a:5.25	אִיפְּרִיךְ	פרך	AVip3ms	-	p	wurde widerlegt	Beim zweiten Vorkommen wird die Widerlegung von Abajes Aussage mit לא verneint.
 14a:6.1	אִיבַּעְיָא	בעי	AVip3fs	-	p	die Frage stellte sich	-
 14a:6.2	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	-
 14a:6.3	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-

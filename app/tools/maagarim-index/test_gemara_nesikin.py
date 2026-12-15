@@ -33,17 +33,18 @@ class PendingTractateTests(unittest.TestCase):
                 self.assertEqual([p for p, _ in lex.citations(text, pattern)], ['2a', '3b', '4a'])
 
     def test_pending_positions_must_match_word_and_missing_information(self):
-        audit = Comparison('Horayot')
-        word = clean('דְּמִיחַיְּיבוּ')
-        args = ('2b', 15, 15, word, None)
-        self.assertEqual(audit.check(*args, 'open', (), ('open', ()))[0], 'horayot-open')
+        audit = Comparison('Bava Batra')
+        word = clean('מִכְּנֶגְדָּן')
+        args = ('2b', 15, 9, word, None)
+        self.assertEqual(audit.check(*args, 'open', (), ('open', ()))[0], 'bava-batra-open')
         with self.assertRaisesRegex(ValueError, 'Incomplete'):
             audit.check(*args, 'open', (), ('open', ()))
         with self.assertRaisesRegex(ValueError, 'Incomplete'):
-            audit.check('2b', 9, 32, word, None, 'open', (), ('open', ()))
+            audit.check('2b', 15, 10, word, None, 'open', (), ('open', ()))
         with self.assertRaisesRegex(ValueError, 'Remove resolved'):
-            audit.check('2b', 15, 25, clean('נִיהַדַּר'), None, 'horayot-rule',
-                        (reading('הדר', 'AVqi1cp', 'Test', 'wir kehren zurück', 'Prädikat'),), ('open', ()))
+            audit.check('2b', 15, 24, word, None, 'bava-batra-rule',
+                        (reading('מן/כנגד', 'HR/R/Sp3fp', 'Test', 'ihnen gegenüber', 'Präposition'),),
+                        ('open', ()))
         with self.assertRaisesRegex(ValueError, 'Unused'):
             audit.save(None)
 

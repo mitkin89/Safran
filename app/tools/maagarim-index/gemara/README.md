@@ -4,9 +4,30 @@ Die Daten ergänzen Safrans Wortkarten der 37 Bavli-Traktate. Die separate Misch
 
 ## Bavli-weite Nachprüfung
 
-Die 37 Traktate enthalten nach Abgrenzung der Gemara 1.687.493 Wortstellen. Die erste Lesart hat an 1.668.875 Stellen eine Grundform, einen morphologischen Code, eine Glosse und eine Funktion. An 173.652 Positionen gibt es weitere Lesarten. Die Feldbelegung umfasst maschinelle Vorschläge. Eine sprachliche Einzelprüfung des gesamten Bavli steht aus.
+Die 37 Traktate enthalten nach Abgrenzung der Gemara 1.687.493 Wortstellen. Die erste Lesart hat an 1.669.436 Stellen eine Grundform, einen morphologischen Code, eine Glosse und eine Funktion. An 173.652 Positionen gibt es weitere Lesarten. Die Feldbelegung umfasst maschinelle Vorschläge. Eine sprachliche Einzelprüfung des gesamten Bavli steht aus.
 
-Gegenüber `474ee33c` sind von 21.259 Lücken noch 18.618 offen. Unter den 2.641 neu belegten Stellen sind 54 KI-Einzellesungen im Satz und 2.587 vorläufige Vorschläge. Die 19 Traktate bis einschließlich Kidduschin haben keine Feldlücken. Für die übrigen 18 Traktate gilt die folgende Aufteilung. Jede Position wird genau einmal gezählt.
+### Nachprüfung der Lücken in Makkot, Horajot, Meila und Tamid
+
+Gegenüber `88f87325` haben 561 zuvor offene Stellen eine KI-Einzellesung im Satz erhalten. Davon hatten 232 keine Analyse, 14 eine unvollständige Form und 315 keine Glosse oder Satzfunktion. Bei 84 weiteren Wortstellen wurden die Nachbarschaft, Satzbezüge und Lesarten im selben Durchgang geprüft und in den Passagenlisten festgehalten. Die Gesamtzahl von 645 neuen Einzellesungen bezieht sich nur auf diese Wortstellen. In den vier Traktaten zeigen weiterhin 1.131 der 35.649 Wortstellen Abweichungen beim Quellenvergleich. Darunter sind 12 der 645 neuen Lesungen. Ein Beispiel ist נמשח in Horajot 11b,8.18. Die Verbindung mit היה spricht für ein Partizip, Maʾagarim setzt Perfekt an.
+
+| Traktat | Zuvor ohne Analyse | Form ergänzt | Glosse oder Funktion ergänzt | Weitere Einzellesungen | Zusammen |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Makkot | 90 | 5 | 113 | 22 | 230 |
+| Horajot | 68 | 2 | 81 | 42 | 193 |
+| Meila | 43 | 5 | 66 | 9 | 123 |
+| Tamid | 31 | 2 | 55 | 11 | 99 |
+| Gesamt | 232 | 14 | 315 | 84 | 645 |
+
+Die Lesungen beziehen sich auf die punktierte Sefaria-Fassung, gebunden an Blatt, Segment, Wortnummer und Wortform. Die Karten behalten ihre Textpositionen. Für schwierige Fälle wurden unter anderem Jastrow und Levy herangezogen. Der maschinelle Vergleich mit den örtlich vorhandenen Maʾagarim-Daten und den Formtabellen zu Siegal und Sokoloff liefert nur bei einem Teil der Wörter einen Beleg. Eine abweichende Textform bei Maʾagarim ist kein sicherer Nachweis für die vorliegende Form.
+
+- In Makkot 3b,10.6 richtet sich תשמטני mit בשביעית an den Vertragspartner. Bei 3b,10.14 ist שביעית selbst Subjekt.
+- In Horajot 13a,7.17–18 trennt die Wortzählung das eingeklammerte Präfix in (לַ)יוֹם ab. In 10a,19.50–51 sind „Schiffe“ und „Seeleute“ alternative Lesarten für dasselbe Satzglied.
+- In Meila 18a,6.11 bleibt die Deutung von לנוולה als „für den Webstuhl“ oder „für den Weber“ unsicher.
+- Bei Tamid 29b,4.21 folgt die Karte der Lesung דקטרי für knotiges Holz und führt die bei Jastrow unter קטם genannte Variante דקטמי ausdrücklich an.
+
+### Verbleibende Lücken
+
+Von 21.259 Lücken gegenüber `474ee33c` wurden im ersten Durchgang 2.641 geschlossen, davon 54 durch KI-Einzellesungen und 2.587 durch vorläufige Vorschläge. Nach den weiteren 561 Einzellesungen bleiben 18.057 Lücken. Die 19 Traktate bis einschließlich Kidduschin sowie Makkot, Horajot, Meila und Tamid haben vollständig belegte Felder. Für die späteren 18 Traktate gilt die folgende Aufteilung. Jede Position wird genau einmal gezählt.
 
 | Traktat | Ohne Analyse | Formanalyse lückenhaft | Glosse oder Funktion fehlt | Insgesamt offen |
 | --- | ---: | ---: | ---: | ---: |
@@ -14,10 +35,10 @@ Gegenüber `474ee33c` sind von 21.259 Lücken noch 18.618 offen. Unter den 2.641
 | Bava Metzia | 831 | 33 | 1.207 | 2.071 |
 | Bava Batra | 871 | 34 | 1.349 | 2.254 |
 | Sanhedrin | 850 | 54 | 1.409 | 2.313 |
-| Makkot | 90 | 5 | 113 | 208 |
+| Makkot | 0 | 0 | 0 | 0 |
 | Schewuot | 215 | 5 | 267 | 487 |
 | Avoda Sara | 566 | 26 | 872 | 1.464 |
-| Horajot | 68 | 2 | 81 | 151 |
+| Horajot | 0 | 0 | 0 | 0 |
 | Sewachim | 442 | 18 | 660 | 1.120 |
 | Menachot | 375 | 24 | 830 | 1.229 |
 | Chullin | 703 | 44 | 1.711 | 2.458 |
@@ -25,18 +46,18 @@ Gegenüber `474ee33c` sind von 21.259 Lücken noch 18.618 offen. Unter den 2.641
 | Arachin | 171 | 13 | 262 | 446 |
 | Temura | 134 | 15 | 238 | 387 |
 | Keritot | 149 | 10 | 204 | 363 |
-| Meila | 43 | 5 | 66 | 114 |
-| Tamid | 31 | 2 | 55 | 88 |
+| Meila | 0 | 0 | 0 | 0 |
+| Tamid | 0 | 0 | 0 | 0 |
 | Niddah | 359 | 23 | 594 | 976 |
-| Gesamt | 6.759 | 370 | 11.489 | 18.618 |
+| Gesamt | 6.527 | 356 | 11.174 | 18.057 |
 
 ### Wie die Nachprüfung in die Karten eingeht
 
-- Die Passagenlisten enthalten gegenüber dem Ausgangsstand 216 zusätzliche Einzellesungen. Dazu gehören die 80 Wörter der Baraita mit der Reihe starker Dinge in Bava Batra 10a, Segment 12 und die 19 Wörter zur Definition von גוף אטום in Niddah 23b, Segment 16. In Bava Batra bezieht sich das Suffix in סובלו auf den Wind, das Suffix in שוברו auf den Körper. Die Listen unterscheiden die Aussagen auch bei identischer Schreibung.
+- Die Passagenlisten enthielten bei `88f87325` gegenüber `474ee33c` bereits 216 zusätzliche Einzellesungen. Dazu gehören die 80 Wörter der Baraita mit der Reihe starker Dinge in Bava Batra 10a, Segment 12 und die 19 Wörter zur Definition von גוף אטום in Niddah 23b, Segment 16. In Bava Batra bezieht sich das Suffix in סובלו auf den Wind, das Suffix in שוברו auf den Körper. Die Listen unterscheiden die Aussagen auch bei identischer Schreibung.
 - In `gap-proposals.tsv` sind Vorschläge an Traktat, Wortadresse, punktierte Kartenform und vorheriges Analysepaar gebunden. Ein Strich steht für einen fehlenden Wert. Der Aufbau prüft die Angaben nach der Kontextanalyse und vor dem Quellenvergleich. Änderungen der Eingabe, doppelt vergebene oder ungenutzte Adressen führen zum Abbruch. Die Vorschläge werden als `-tentative` ausgegeben und fließen nicht in das Training ein. Die Vergleichstabellen der Datenbank bewahren die Eingangslesarten.
 - Bei aramäischem ד vor hebräischem Nifal gilt die Sprachkennung für den Verbstamm, wie in Pessachim 35b,15.2. Das Präfix bleibt im Lemma sichtbar.
 - `audit_gemara.py` prüft die erste Lesart zusammen mit den positionsgebundenen Akademieangaben und den lokalen Formtabellen. Im TSV stehen die Hinweise mit einem Kontextfenster von bis zu fünf Wörtern je Seite. Das Fenster endet an Segmentgrenzen und ausgelassenen Positionen. Die Zählung der Hinweise kann sich überschneiden.
-- Zusätzlich zu den Lücken gibt es 58.030 ausgefüllte Stellen mit Vergleichshinweisen. Davon haben 22.798 eine abweichende Grundform oder Verbanalyse in Maʾagarim. Bei 35.232 weiteren weicht nur der Abgleich mit der aramäischen Formtabelle ab. Gründe sind etwa hebräisch-aramäische Homographen, nominal gebrauchte Partizipien und unterschiedliche Grundformkonventionen. Ein Beispiel für eine bewusst abweichende Lesung ist das Wortspiel mit אמר in Eruvin 53b,6.16 und 6.18. Die lokalen Tabellen ersetzen keine Lektüre der Grammatiken am einzelnen Beleg.
+- Zusätzlich zu den Lücken gibt es 58.040 ausgefüllte Stellen mit Vergleichshinweisen. Davon haben 22.809 eine abweichende Grundform oder Verbanalyse in Maʾagarim. Bei 35.231 weiteren weicht nur der Abgleich mit der aramäischen Formtabelle ab. Gründe sind etwa hebräisch-aramäische Homographen, nominal gebrauchte Partizipien und unterschiedliche Grundformkonventionen. Ein Beispiel für eine bewusst abweichende Lesung ist das Wortspiel mit אמר in Eruvin 53b,6.16 und 6.18. Die lokalen Tabellen ersetzen keine Lektüre der Grammatiken am einzelnen Beleg.
 
 Die folgenden Berichte zu einzelnen Traktaten dokumentieren ihre jeweiligen Bearbeitungsstände vor dieser Nachprüfung. Für aktuelle Zahlen gelten die Übersicht oben und die neu erzeugten Karten.
 
