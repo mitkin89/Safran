@@ -274,6 +274,16 @@ Tosefta nach der Wiener Handschrift (Österreichische Nationalbibliothek, Cod. h
 
 Die Wortkarten der Wiener Tosefta in allen sechs Ordnungen (`tosefta-morph/`) zeigen eigene, kontextuell geprüfte Grammatikvorschläge und getrennt davon die Belege der Akademie für die hebräische Sprache (Maʾagarim). Grammatikverweise beziehen sich auf M. H. Segal, *A Grammar of Mishnaic Hebrew*, und Miguel Pérez Fernández, *An Introductory Grammar of Rabbinic Hebrew*. Bei Bibelparallelen sind Analysen der [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Lemma-Tabelle](https://github.com/openscriptures/HebrewLexicon)) an die belegte Wortform und Segmentierung angepasst. Zum Prüfstand siehe `tools/tosefta/README.md`.
 
+### Jeruschalmi Berakhot
+
+Die Wortkarten zu Berakhot 1–9 (`yerushalmi-context/berakhot.js`) ergänzen die Angaben von Maʾagarim um eigene, maschinell und mit KI erstellte Grammatikvorschläge und deutsche Kurzglossen. Die Zuordnung gilt für die punktierte Sefaria-Textfassung mit dem im Datensatz gespeicherten SHA-256-Wert. Sie umfasst 38.145 Wortpositionen in 597 Diskussionsabschnitten. Vorangestellte Mischna-Texte und Überschriften bleiben ausgenommen.
+
+„Formvergleich“ bezeichnet eine Zuordnung anhand einer Formenliste oder einer Parallelstelle. „Kontextvorschlag“ berücksichtigt auch das Satzumfeld, etwa einen Gebetsanfang oder eine Namensfolge. „Nachprüfen“ markiert unter anderem seltene Formen, getrennte Wortteile, unvollständige Flexionsangaben und dialektübergreifende Vergleiche. Auch die übrigen Vorschläge sind keine durchgehend philologisch geprüfte Edition. Die Maʾagarim-Angaben bleiben gesondert sichtbar.
+
+Vergleichsmaterial sind die Wiener Tosefta, andere Jeruschalmi-Stellen, einzelne Bavli-Formen und die oben dokumentierten OSHB-Daten (Open Scriptures, [morphhb](https://github.com/openscriptures/morphhb) und [HebrewLexicon](https://github.com/openscriptures/HebrewLexicon), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), für den Formenvergleich aufbereitet und ins Deutsche übertragen).
+
+Literaturangaben an einzelnen Stellen beziehen sich auf Caspar Levias, *דקדוק הארמית הגלילית*, Gustaf Dalman, *Grammatik des jüdisch-palästinischen Aramäisch*, und Michael Sokoloff, *A Dictionary of Jewish Palestinian Aramaic of the Byzantine Period*. Ein Satzbeleg bestätigt den zitierten Zusammenhang. Nur ein ausdrücklicher Formbeleg betrifft die konkrete grammatische Form. Als „Suchhinweis“ markierte OCR-Treffer sind ungeprüft.
+
 ### Fundortkarte des ANET-Fachs
 `anet-sites.js` verbindet COS-Textnummern (auch in den TUAT-/ANET-/AOT²-Konkordanzen) mit archäologischen Fundorten. Vorhandene Koordinaten stammen unverändert aus `map/places.js` (OpenBible.info, CC BY 4.0), zusätzliche aus Wikidata P625 ([CC0](https://www.wikidata.org/wiki/Wikidata:Licensing)), abgerufen am 2. Dezember 2026. Einzelnachweise, Wikidata-Entitäten und Zuordnungsgründe stehen in `tools/anet/sites-provenance.json`. Kennzeichen 0 bezeichnet einen repräsentativen Handschriftenfundort oder eine unsichere Zuordnung, keinen ausschließlichen Abfassungsort. Leere Listen lassen ungeklärte Herkunft ausdrücklich offen. Übersetzungen, Einleitungen und Anmerkungen der Druckwerke werden nicht übernommen.
 
