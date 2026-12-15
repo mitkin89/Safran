@@ -12,9 +12,13 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   const MR=window.MidrashRabbah,talHeads=ctx.greek?[]:[...(ctx.heads||[ctx.head]),ctx.jerusalem?.lemma].filter(Boolean);
   // Bavli und Jeruschalmi aus dem Talmud-Index (alle bestimmten Wortstellen), übrige rabbinische Werke aus Maʾagarim
   const [tanach,index0,tal]=await Promise.all([ctx.loadTanach?.().catch(()=>null),ctx.academy?MR.concordance(ctx.academy,load,readAcademySource):null,talHeads.length&&MR?.talmudConcordance?MR.talmudConcordance(talHeads,load,readAcademySource).catch(()=>null):null]);
-  const index=MR?.mergeTalmud?MR.mergeTalmud(index0,tal):index0;
+  // Angezeigt werden nur Korpora mit eigener Wortbestimmung: Tanach, Mischna, Tosefta, Bavli, Jeruschalmi
+  // (Midraschim, Mischne Tora usw. aus Maʾagarim und der Samaritanus bleiben vorerst ausgeblendet)
+  const SHOW=new Set(['bavli','yerushalmi']),pick=o=>Object.fromEntries(Object.entries(o||{}).filter(([k])=>SHOW.has(k)));
+  const merged=MR?.mergeTalmud?MR.mergeTalmud(index0,tal):index0;
+  const index=merged&&{...merged,rows:merged.rows.filter(r=>SHOW.has(r.corpus)),rootRows:(merged.rootRows||[]).filter(r=>SHOW.has(r.corpus)),books:pick(merged.books),names:pick(merged.names)};
   if(state!==marker||!current())return;
-  const base=ctx.rows||api.base(tanach||ctx),extra=ctx.rows?[]:[...new Set((ctx.heads||[ctx.head]).map(h=>ctx.greek?h:window.WordCardCorpora.fold(h)))].flatMap(h=>api.extra(h,ctx.greek));Object.assign(marker,{api,lemmaPreset:ctx.restore?.filters?.lemma?undefined:{head:ctx.head,cls:api.wordClass?.(ctx.mishnahMorph)||''},openTanach:tanach?.open,index,rows:[...base,...extra,...(index?.rows||[])],scope:ctx.only||ctx.greek?'all':'Tanach',filters:{...(ctx.restore?.filters||{})},limit:100,more:false,loading:false,root:ctx.restore?.root,edition:ctx.restore?.edition,reverse:ctx.restore?.reverse,translationFilters:{...ctx.restore?.translationFilters},reverseLemma:ctx.restore?.reverseLemma,reverseLimit:ctx.restore?.reverseLimit||30,density:ctx.restore?.density,rootCache:new Map()});if(ctx.restore?.scope)marker.scope=ctx.restore.scope;panel.hidden=false;render();
+  const base=ctx.rows||api.base(tanach||ctx),extra=ctx.rows?[]:[...new Set((ctx.heads||[ctx.head]).map(h=>ctx.greek?h:window.WordCardCorpora.fold(h)))].flatMap(h=>api.extra(h,ctx.greek));Object.assign(marker,{api,lemmaPreset:ctx.restore?.filters?.lemma?undefined:{head:ctx.head,cls:api.wordClass?.(ctx.mishnahMorph)||''},openTanach:tanach?.open,index,rows:[...base,...extra,...(index?.rows||[])].filter(r=>ctx.greek||ctx.aramaic||r.corpus!=='Samaritan'),scope:ctx.only||ctx.greek?'all':'Tanach',filters:{...(ctx.restore?.filters||{})},limit:100,more:false,loading:false,root:ctx.restore?.root,edition:ctx.restore?.edition,reverse:ctx.restore?.reverse,translationFilters:{...ctx.restore?.translationFilters},reverseLemma:ctx.restore?.reverseLemma,reverseLimit:ctx.restore?.reverseLimit||30,density:ctx.restore?.density,rootCache:new Map()});if(ctx.restore?.scope&&(ctx.greek||ctx.aramaic||['all','Tanach','Mishnah','Tosefta','MT','bavli','yerushalmi'].includes(ctx.restore.scope)))marker.scope=ctx.restore.scope;else if(ctx.restore?.scope)marker.scope='all';panel.hidden=false;render();
  }catch{if(state===marker){panel.hidden=false;panel.textContent=t('Korpusdaten konnten nicht geladen werden.');}}}
  const enabled=()=>state&&!state.loading&&(state.ctx.only||state.scope!==(state.ctx.greek?'LXX':'Tanach')||Object.keys(state.filters).length);
 
@@ -58,7 +62,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   renderBody();
   if(!body.hidden)showContexts(body);
  }
- function renderBody(){const S=state;if(!S||S.loading)return;const {api,rows,scope,filters}=S,scopes=S.ctx.aramaic?['all',...new Set(rows.map(r=>r.corpus))]:S.ctx.greek?['all','LXX','Josephus','Philo','Aquila','Symmachus','Theodotion']:['all','Tanach','Mishnah','Tosefta','MT','Samaritan'];
+ function renderBody(){const S=state;if(!S||S.loading)return;const {api,rows,scope,filters}=S,scopes=S.ctx.aramaic?['all',...new Set(rows.map(r=>r.corpus))]:S.ctx.greek?['all','LXX','Josephus','Philo','Aquila','Symmachus','Theodotion']:['all','Tanach','Mishnah','Tosefta','MT'];
   const index=S.index;
   if(index){Object.assign(names,index.names);scopes.push(...Object.keys(index.names));}
   const academy=index?.books[scope];
