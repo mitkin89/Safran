@@ -274,7 +274,7 @@ Tosefta nach der Wiener Handschrift (Österreichische Nationalbibliothek, Cod. h
 
 Die Wortkarten der Wiener Tosefta in allen sechs Ordnungen (`tosefta-morph/`) zeigen eigene, kontextuell geprüfte Grammatikvorschläge und getrennt davon die Belege der Akademie für die hebräische Sprache (Maʾagarim). Grammatikverweise beziehen sich auf M. H. Segal, *A Grammar of Mishnaic Hebrew*, und Miguel Pérez Fernández, *An Introductory Grammar of Rabbinic Hebrew*. Bei Bibelparallelen sind Analysen der [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Lemma-Tabelle](https://github.com/openscriptures/HebrewLexicon)) an die belegte Wortform und Segmentierung angepasst. Zum Prüfstand siehe `tools/tosefta/README.md`.
 
-### Jeruschalmi – Seraim, Moed, Naschim und Nesikin
+### Jeruschalmi – Seraim, Moed, Naschim, Nesikin und Nidda
 
 Die Wortkarten ergänzen die Angaben von Maʾagarim um eigene, maschinell und mit KI erstellte Grammatikvorschläge und deutsche Kurzglossen. Die Zuordnung gilt für die punktierte Sefaria-Textfassung mit dem im jeweiligen Datensatz gespeicherten SHA-256-Wert. Vorangestellte Mischna-Texte und Überschriften bleiben ausgenommen.
 
@@ -318,6 +318,13 @@ Die Wortkarten ergänzen die Angaben von Maʾagarim um eigene, maschinell und mi
 | Schewuot 1–8 | 233 | 17.046 | `yerushalmi-context/shevuot.js` |
 | Avoda Sara 1–5 | 292 | 18.659 | `yerushalmi-context/avodah-zarah.js` |
 | Horajot 1–3 | 102 | 9.228 | `yerushalmi-context/horayot.js` |
+| Nidda 1–4 | 79 | 6.683 | `yerushalmi-context/niddah.js` |
+
+Alle 39 Traktate zusammen umfassen 700.114 Wortpositionen in den Diskussionen. Davon sind 596.349 mit Maʾagarim verknüpft. 108.791 Positionen sind zur Nachprüfung markiert, darunter 16.077 mit ausdrücklich offenen Angaben zur Grammatik oder Bedeutung. Die technische Zuordnung ist für jedes Wort überprüfbar. Die sprachlichen Vorschläge sind nur teilweise von Hand geprüft.
+
+Nidda enthält Diskussionen zu 19 Halachot. In Kapitel 4 stehen in dieser Ausgabe nur zu Halacha 1 Worte der Diskussion. Die Abschnitte 4,2–7 enthalten ausschließlich Mischna. Für 5.578 Wortpositionen gibt es einen Verweis auf Maʾagarim, davon für 3.624 einen lexikalischen Eintrag. 881 Positionen sind zur Nachprüfung markiert, davon 73 mit offenen Angaben. Für 28 Positionen wurde der Zusammenhang in neun Zitaten im Wörterbuch von Sokoloff am Scan geprüft.
+
+In Nidda 1,5,5 steht שְׁתֵּי vor einem Substantiv und bedeutet „zwei“. In 2,7,6 ist שָׁתֵי ein aramäisches Partizip und bedeutet „trinkt“. Die Karten unterscheiden auch עַד „bis“ und בְּעִד „mit einem Prüftuch“ in 1,1.
 
 Nesikin umfasst die acht Traktate mit Jeruschalmi-Diskussionen in dieser Ausgabe. Edujot und Pirke Avot haben hier keine eigene Gemara. In Makkot 3 enthalten die Halachot 1–12 nur Mischna. Die 151 Wortpositionen in den Diskussionsabschnitten von Halacha 13 sind enthalten.
 

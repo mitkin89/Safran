@@ -928,9 +928,12 @@
       let cancelled=false;const cancel=()=>{cancelled=true;};
       const events=['wheel','touchstart','pointerdown','keydown'];
       events.forEach(type=>window.addEventListener(type,cancel,{passive:true}));
-      Promise.allSettled([layoutReady,document.fonts.ready]).then(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))).then(()=>{
-        if(!cancelled&&hit.isConnected&&document.documentElement.dataset.tab==='read')hit.scrollIntoView({block:'center'});
-      }).finally(()=>events.forEach(type=>window.removeEventListener(type,cancel)));
+      // Interlinear, Wortkarten-Markierungen und Schriften ändern die Zeilenhöhen noch nach dem Sprung (auch durch einen
+      // zweiten, späteren Interlinear-Aufbau): bis zu 3 s jede Größenänderung des Textes mit erneutem Zentrieren beantworten
+      const center=()=>{if(!cancelled&&hit.isConnected&&document.documentElement.dataset.tab==='read')hit.scrollIntoView({block:'center'});};
+      const ro=window.ResizeObserver?new ResizeObserver(()=>requestAnimationFrame(center)):null;ro?.observe($('#rOut'));
+      Promise.allSettled([layoutReady,document.fonts.ready]).then(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))).then(center)
+        .then(()=>new Promise(resolve=>setTimeout(resolve,3000))).finally(()=>{ro?.disconnect();events.forEach(type=>window.removeEventListener(type,cancel));});
     }
   }
 

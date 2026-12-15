@@ -15,7 +15,7 @@ for (const file of [
     'rosh-hashanah', 'taanit', 'megillah', 'moed-katan', 'chagigah',
     'yevamot', 'ketubot', 'nedarim', 'nazir', 'sotah', 'gittin', 'kiddushin',
     'bava-kamma', 'bava-metzia', 'bava-batra', 'sanhedrin', 'makkot', 'shevuot',
-    'avodah-zarah', 'horayot'].flatMap(slug => [
+    'avodah-zarah', 'horayot', 'niddah'].flatMap(slug => [
     `yerushalmi-maagarim/${slug}.js`, `yerushalmi-context/${slug}.js`
   ])
 ]) {
@@ -219,7 +219,8 @@ for (const [tractate, sections, halakhot, chapters] of [
   ['Makkot', 47, 16, [1254, 1649, 151]],
   ['Shevuot', 233, 58, [3105, 1281, 2669, 2218, 1693, 2170, 1954, 1956]],
   ['Avodah Zarah', 292, 60, [3873, 5887, 3694, 2652, 2553]],
-  ['Horayot', 102, 20, [2459, 1496, 5273]]
+  ['Horayot', 102, 20, [2459, 1496, 5273]],
+  ['Niddah', 79, 19, [2696, 1850, 2106, 31]]
 ]) {
   test(tractate + ' covers all discussion words and preserves Maagarim links', () => {
     checkCoverage(window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + tractate], sections, halakhot, chapters);
@@ -383,4 +384,25 @@ test('Nezikin preserves split positions, checked dictionary citations and the te
   assert.deepEqual([...new Set(addresses.filter(([ch]) => ch === 2).map(([, hal]) => hal))], [12]);
   const shevuot = window.YERUSHALMI_BOOKS['Jerusalem Talmud Shevuot'];
   assert.ok(!at(2, 10, 'אוֹכֶל', shevuot, 3, 1).analyses.some(a => a.method === 'grammar'));
+});
+
+test('Niddah distinguishes similar forms and preserves checked sentence evidence', () => {
+  const nid = window.YERUSHALMI_BOOKS['Jerusalem Talmud Niddah'];
+  for (const [ch, hal, sec, pos, word, gloss] of [
+    [1, 1, 2, 6, 'דַּיָין', 'ihnen genügt'],
+    [1, 1, 2, 68, 'עַד', 'bis'],
+    [1, 1, 9, 12, 'בְּעִד', 'mit einem Prüftuch'],
+    [1, 5, 5, 79, 'שְׁתֵּי', 'zwei'],
+    [2, 7, 6, 107, 'שָׁתֵי', 'trinkt'],
+    [3, 4, 2, 3, 'סַנְדָּל', 'abgeflachter Fötus'],
+    [4, 1, 2, 16, 'אָדוֹם', 'rot']
+  ]) {
+    assert.equal(at(sec, pos, word, nid, ch, hal).analyses[0].gloss, gloss, word);
+  }
+  assert.ok(!at(6, 107, 'שְׁתֵּי', nid, 2, 7).analyses.some(a => a.method === 'grammar'));
+  const glasses = at(6, 17, 'כַּסָּיָיא', nid, 2, 7).analyses[0];
+  assert.equal(glasses.gloss, 'Trinkgläser');
+  assert.match(glasses.note, /Sokoloff S. 250.*Satzbeleg/);
+  const addresses = Object.keys(nid.units).map(a => JSON.parse(a));
+  assert.deepEqual(addresses.filter(([ch]) => ch === 3), [[3, 0, 1]]);
 });
