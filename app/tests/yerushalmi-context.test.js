@@ -528,3 +528,48 @@ test('Yerushalmi distinguishes lexical alternatives from quotation markers', () 
     assert.equal(card.status === 'partial', partial, name);
   }
 });
+
+test('Aramaic readings depend on the passage even when the spelling is identical', () => {
+  for (const [name, ch, hal, sec, pos, word, gloss, grammar] of [
+    ['Kilayim', 9, 1, 7, 32, 'זְבָנִית', 'ich kaufte', /Peʿal.*Perfekt 1/],
+    ['Gittin', 5, 3, 5, 52, 'זְבָנִית', 'ich verkaufte', /Paʿel.*Perfekt 1/],
+    ['Taanit', 4, 6, 3, 151, 'סַפָּרַיָיא', 'die Barbiere', /Substantiv.*Pl/],
+    ['Chagigah', 1, 7, 3, 57, 'סַפְרַיָיא', 'die Bibellehrer', /Substantiv.*Pl/],
+    ['Sheviit', 6, 1, 8, 10, 'כֵּיפְתָא', 'der Fels', /Substantiv/],
+    ['Nazir', 7, 1, 9, 14, 'כִּיפְתָּא', 'der Torbogen', /Substantiv/],
+    ['Avodah Zarah', 1, 7, 3, 20, 'כִיפְתָּא', 'die Kuppel', /Substantiv/]
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name];
+    const reading = at(sec, pos, word, edition, ch, hal).analyses[0];
+    assert.equal(reading.gloss, gloss, name);
+    assert.match(reading.description, grammar);
+  }
+});
+
+test('Textual parallels preserve distinct analyses and remaining uncertainty', () => {
+  const shevuot = window.YERUSHALMI_BOOKS['Jerusalem Talmud Shevuot'];
+  const hide = at(3, 49, 'מְשַׁך', shevuot, 3, 8).analyses[0];
+  assert.equal(hide.gloss, 'Haut');
+  assert.match(hide.description, /Substantiv/);
+  assert.match(hide.note, /Schlange.*Textvergleich.*Nedarim/);
+
+  const pesachim = window.YERUSHALMI_BOOKS['Jerusalem Talmud Pesachim'];
+  const card = at(2, 130, 'דַנָּה', pesachim, 5, 7);
+  assert.equal(card.status, 'partial');
+  assert.match(card.analyses[0].note, /Worttrennung unsicher/);
+});
+
+test('Maagarim language markers allow both Aramaic adjectives and Greek vocatives', () => {
+  for (const [name, ch, hal, sec, pos, word, gloss, grammar] of [
+    ['Kilayim', 8, 3, 4, 51, 'רָטִיב', 'frisch', /Aram\..*Adjektiv/],
+    ['Shabbat', 5, 1, 4, 34, 'נְגִיב', 'trocken', /Aram\..*Adjektiv/],
+    ['Nedarim', 3, 2, 8, 26, 'קורי', 'Herr!', /Griechisch.*Vokativ/],
+    ['Shevuot', 3, 8, 9, 23, 'קוּרִי', 'Herr!', /Griechisch.*Vokativ/]
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name];
+    const card = at(sec, pos, word, edition, ch, hal);
+    assert.equal(card.status, 'partial', name);
+    assert.equal(card.analyses[0].gloss, gloss, name);
+    assert.match(card.analyses[0].description, grammar);
+  }
+});

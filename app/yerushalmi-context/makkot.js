@@ -15,7 +15,7 @@ window.YERUSHALMI_CONTEXT["Jerusalem Talmud Makkot"] = {
     "[0,0,7]":[146,147,148,149,150,147,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,163,170,171,172,173,174,26,175,176,77,177],
     "[0,1,1]":[null,178,179,94,180,5,178,179,94,180,5,178,179,5,181,182,5,7,183,184,185,186,187,188,189,190,186,191,26,192,193,194,81,195,196,197,198,199,200,26,201,202,203,204,205,129,130,7,206,207,208,77,195,203,204,209,210,7,183,190,7,211,212,95,213,195,214,95,213,215,216,95,213,215,214,95,213,217,218,219,220,102,221,213,217,218,219,222,223,224,225,226],
     "[0,1,2]":[7,8,227,228,190,186,191,26,192,193,194,81,229,230,44,231,197,198,199,232,233,234,235,236,237,232,233,234,235,238,239,240,238,239,241,230,7,242,51,243,188,244,245,246,247,51,248,193,249,250,51,251,218,252],
-    "[0,1,3]":[253,254,237,47,255,256,254,237,47,255,257,51,191,26,192,258,86,259,195,260,254,237,261,7,206,205,262,263,264,265,264,266,47,73,264,265,73,264,266,267,268,107,263,264,265,264,266,81,269,148,254,237,44,259,195,270,271,237,272,273,77,47,274,275,276,277,278,263,264,265,264,266,279,276,6,7,183,184,185,186,187,188,189,190,186,191,26,192,193,194,81,195,280,197,281,282,7,283,263,264,265,264,266,47,73,264,265,73,264,266,267,268,107,263,264,265,264,266,81,269,148,284,239,285,286,287,286,288,284,239,289,273,77,47,274,275,276,277,278,263,264,265,264,266],
+    "[0,1,3]":[253,254,237,47,255,256,254,237,47,1434,257,51,191,26,192,258,86,259,195,260,254,237,261,7,206,205,262,263,264,265,264,266,47,73,264,265,73,264,266,267,268,107,263,264,265,264,266,81,269,148,254,237,44,259,195,270,271,237,272,273,77,47,274,275,276,277,278,263,264,265,264,266,279,276,6,7,183,184,185,186,187,188,189,190,186,191,26,192,193,194,81,195,280,197,281,282,7,283,263,264,265,264,266,47,73,264,265,73,264,266,267,268,107,263,264,265,264,266,81,269,148,284,239,285,286,287,286,288,284,239,289,273,77,47,274,275,276,277,278,263,264,265,264,266],
     "[0,2,1]":[null,44,2,3,4,5,7,183,184,185,221,290,150,79,47,291,47,292,207,293,294,295,70,296,225,297,7,228,116,298,299,300,7,211,301,302,303,304,305,26,306,307,308,309,310,311,120,312,313,314,312,315,316,317,318,319,320,309,310,311,120,312,313,314,312,315,316,321,318,322,323,86,324,163,122,4,151,325,326,327,163,328,329],
     "[0,3,1]":[null,44,2,330,6,129,331,332,333,17,334,86,335,336,56,70,337,77,335,338,339,340,341,276,6,7,342,343,344,345,346,347,348,349,350,150,351,352,353,352,148,354,355,356,357,358,256,148,354,355,356,357,358,301,302,303,304,359,360,361,26,362,363,364,365,366,367,360,368,369,370,364,148,354,371,372,364,260,373,360,374,84,375,376,6,7,183,184,185,377,378,304,379,58,380,381,382,383,341,276,301,151,384,385,386,387,388,44,389,390,391,84,73,218,354,352,392,84,73,393,394,395,396,397,378,304,379,58,398,381,382,383,47,399,70,193,400,395,401,6,7,211,332,333,17,334,86,335,336,56,70,337,77,335],
     "[0,4,1]":[null,6,7,8,343,344,345,5,402,403,404,405,402,406,407,408,133,403,404,279,133,406,407,409,410,403,404,411,412,413,26,414,415,44,416,26,417,75,418,419,420,107,122,169,421,133,406,407,222,133,403,404,409,410,406,407,422,423,416,26,417,412,326,424,26,414,75,418,425,419,420,107,122],
@@ -310,7 +310,7 @@ window.YERUSHALMI_CONTEXT["Jerusalem Talmud Makkot"] = {
     ["פְּרוֹזְבּוֹל","פרוזבול","Hebr. · Substantiv m. Sg.","Prosbul (Übertragung der Forderungen an das Gericht)","Formvergleich","",""],
     ["תַּנֵּי","תני","Aram. · Paʿel, Perfekt 3. m. Sg. oder Peʿal, passives Partizip m. Sg.","es wird gelehrt","Nachprüfen","Anonyme Einleitung eines Lehrsatzes. Die Punktierung legt Paʿel nahe. Sokoloff kennt auch ein passives Peʿal in dieser Funktion.","Sokoloff S. 585, תני, Peʿal 3 · Levias S. 132 · Dalman § 72, S. 341"],
     ["שְׁלֹשִׁים","שלושים","Hebr. · Kardinalzahl · m./f., Pl.","dreißig","Formvergleich","","Formvergleich · Berakhot"],
-    ["אַיְתִי","איתי","Wortart offen","Bedeutung offen","Nachprüfen","Die angeführte Wortfolge bietet einen Vergleich für den Satz. Sie sichert weder die Wortart noch die Bedeutung dieser Form.","Jastrow · *אִיתַי · Levy · אית · Wortfolge שלשים יום לא איתי"],
+    ["אַיְתִי","אתי","Aram. · Peʿal, Verbform m. Sg. (?) · Flexion offen","er kommt","Nachprüfen","Mit לא verneint. Die Aussage betrifft die dreißig Tage, in denen eine Person ausbleibt. Flexion offen.","Textvergleich · Schewiit 10,1,16 (Wort 5) · אַיְתֵיי · Vgl. Guggenheimer, Übersetzung zur Stelle · Jastrow · *אִיתַי · Levy · אית · Wortfolge שלשים יום לא איתי"],
     ["מָהוּ","מה+הוא","Fragewort + Pronomen","was ist","Formvergleich","",""],
     ["שְׁמוּאֵל","שמואל","Eigenname","Schmuel","Formvergleich","","Formvergleich · Berakhot"],
     ["סְתָם","סתם","Hebr. · Adverb","ohne nähere Bestimmung","Formvergleich","","Tosefta Wien · Maasrot 3:13 #3"],
@@ -685,7 +685,7 @@ window.YERUSHALMI_CONTEXT["Jerusalem Talmud Makkot"] = {
     ["הַתְּינּוֹק","תינוק","Hebr. · Artikel + Nomen · m., Sg.","Kind","Formvergleich","","Tosefta Wien · Shabbat 13:16 · Wort 7"],
     ["יָדוֹ","יד","Hebr. · Nomen · f., Sg., Status constructus + Pronominalsuffix · 3. Pers., m., Sg.","Hand","Formvergleich","","Tosefta Wien · Berakhot 4:8 #23"],
     ["וּרְצָצָהּ","רצץ","Hebr. · Qal, Perfekt","zerdrücken","Nachprüfen","Flexion nicht vollständig bestimmt.","Maʾagarim · Stelle"],
-    ["אַטְרַחְתְּ","אטרחת","Wortart offen","Bedeutung offen","Nachprüfen","Keine eindeutige Analyse. Als Suchform steht hier der unpunktierte Wortlaut.",""],
+    ["אַטְרַחְתְּ","טרח","Aram. · Afʿel, Perfekt 2. m. Sg. (?)","du hast dich bemüht","Nachprüfen","Vorläufige Deutung nach dem Wortlaut und dem Satzumfeld. Maʾagarim enthält hier nur einen Sprachhinweis.",""],
     ["בָּהּ","ב","Hebr. · Präposition + Suffix 3. f. Sg.","bei ihr","Nachprüfen","Mehrdeutige Form oder unsichere Lesung.",""],
     ["נִשְׁמַט","שמט","Hebr. · Verb · Nif‘al · Partizip aktiv · m., Sg., absolut","erlassen, ruhen lassen","Nachprüfen","","Tosefta Wien · Eruvin 8:14 · Wort 15"],
     ["הַבַּרְזֶל","ברזל","Hebr. · Artikel + Nomen · m., Sg., absolut","Eisen","Formvergleich","","OSHB · Vergleich Ecclesiastes 10,10"],
@@ -1327,7 +1327,7 @@ window.YERUSHALMI_CONTEXT["Jerusalem Talmud Makkot"] = {
     ["לְפַרְסֵם","פרסם","Hebr. · Piʿel, Infinitiv","machen öffentlich","Nachprüfen","Flexion nicht vollständig bestimmt.","Maʾagarim · Stelle"],
     ["בַּר","בר","Aram. · Substantiv m. Sg. constructus","Sohn von","Kontextvorschlag","בר נש bezeichnet einen Menschen.",""],
     ["נַשׁ","נש","Aram. · Substantiv m. Sg.","Mensch","Formvergleich","","Formvergleich · Berakhot"],
-    ["דַּחֲכַם","דחכם","Wortart offen","Bedeutung offen","Nachprüfen","Die angeführte Wortfolge bietet einen Vergleich für den Satz. Sie sichert weder die Wortart noch die Bedeutung dieser Form.","Levy · מיכלה · Wortfolge דחכם חדא מיכלה"],
+    ["דַּחֲכַם","חכם","Aram. · ד־ + Peʿal, Perfekt 3. m. Sg.","der kennt","Nachprüfen","Vorläufige Deutung im Satz. Maʾagarim gibt an dieser Stelle nur die Sprachgruppe an.","Levy · מיכלה · Wortfolge דחכם חדא מיכלה"],
     ["חָדָא","חדא","Aram. · Kardinalzahl · f., Sg., absolut","eine","Formvergleich","","Jeruschalmi · Vokalisierte Wortform"],
     ["מֵיכְלָה","מאכל","Aram. · Substantiv Sg.","seine Speise","Nachprüfen","Seltene Form. Lesung und grammatische Zuordnung prüfen.",""],
     ["וָאֲזִיל","אזל","Konjunktion ו + Aram. · Peʿal, aktives Partizip m. Sg.","geht","Nachprüfen","Präfix und Restform getrennt verglichen.",""],
@@ -1488,6 +1488,7 @@ window.YERUSHALMI_CONTEXT["Jerusalem Talmud Makkot"] = {
     ["כבוד","כבוד","Hebr. · Substantiv m. Sg.","Ehre","Formvergleich","",""],
     ["מלכותו","מלכות","Hebr. · Nomen · f., Sg., Status constructus + Pronominalsuffix · 3. Pers., m., Sg.","Herrschaft","Nachprüfen","","Tosefta Wien · Pesachim 3:19 · Wort 115"],
     ["ועד","עד","Hebr. · Konjunktion + Präposition","bis","Nachprüfen","","Tosefta Wien · Pesachim 3:19 · Wort 117"],
-    ["תַּנֵּי","תני","Aram. · Peʿal, passives Partizip m. Sg.","es wird gelehrt","Nachprüfen","Die mit רבי eingeleitete Aussage gibt den Wortlaut der Überlieferung wieder.","Sokoloff S. 585, תני, Peʿal 3"]
+    ["תַּנֵּי","תני","Aram. · Peʿal, passives Partizip m. Sg.","es wird gelehrt","Nachprüfen","Die mit רבי eingeleitete Aussage gibt den Wortlaut der Überlieferung wieder.","Sokoloff S. 585, תני, Peʿal 3"],
+    ["אַיְתִי","אתי","Aram. · Peʿal, Verbform m. Sg. (?) · Flexion offen","er kommt","Nachprüfen","Mit לא verneint. Die Aussage betrifft die dreißig Tage, in denen eine Person ausbleibt. Flexion offen.","Textvergleich · Schewiit 10,1,16 (Wort 10) · אַיְתֵיי · Vgl. Guggenheimer, Übersetzung zur Stelle · Jastrow · *אִיתַי · Levy · אית · Wortfolge שלשים יום לא איתי"]
   ]
 };
