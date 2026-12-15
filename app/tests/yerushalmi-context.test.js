@@ -509,3 +509,22 @@ test('Yerushalmi word cards distinguish context, citations and tentative compari
     assert.equal(card.status === 'partial', partial, name);
   }
 });
+
+test('Yerushalmi distinguishes lexical alternatives from quotation markers', () => {
+  for (const [name, ch, hal, sec, pos, word, lemma, gloss, note, partial] of [
+    ['Shekalim', 5, 1, 10, 13, 'לְזִיבָתִי', 'זיבה', /Ausfluss.*Wölfin/, /זאבה/, true],
+    ['Shekalim', 5, 1, 10, 38, 'לְזִיבָתִי', 'זיבה', /Ausfluss.*Wölfin/, /זאבה/, true],
+    ['Bava Metzia', 5, 6, 2, 77, 'בְּמִלְוָה', 'מלוה', /Darlehen/, /Vertragsform/, false],
+    ['Megillah', 4, 5, 3, 100, 'לִוְאִם', 'אם', /und wenn/, /אם und ואם/, false],
+    ['Ketubot', 4, 10, 2, 6, 'תִּשְׁתַּבְּיָין', 'שבה', /Gefangenschaft/, /Zitatmarker.*Mischna derselben Halacha, Wort 6/, false],
+    ['Nazir', 6, 9, 6, 53, 'מְחַמֵּעַ', 'חמע', /Teruma/, /מדמע/, true]
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name];
+    const card = at(sec, pos, word, edition, ch, hal);
+    const reading = card.analyses[0];
+    assert.equal(reading.lemma, lemma, name);
+    assert.match(reading.gloss, gloss);
+    assert.match(reading.note, note);
+    assert.equal(card.status === 'partial', partial, name);
+  }
+});

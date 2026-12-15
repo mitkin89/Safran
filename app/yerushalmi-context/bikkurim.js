@@ -2114,7 +2114,7 @@ window.YERUSHALMI_CONTEXT["Jerusalem Talmud Bikkurim"] = {
     ["מְצוּפּוֹת","צפי","Hebr. · Puʿal, Partizip f. Pl.","schauen, überziehen","Nachprüfen","Flexion aus der Wortform erschlossen. Am Kontext prüfen.","Maʾagarim · Stelle"],
     ["כֶּסֶף","כסף","Hebr. · Nomen · m., Sg.","Silber, Geld","Formvergleich","","Tosefta Wien · Peah 4:11 · Wort 8"],
     ["וַעֲטָרָה","עטרה","Hebr. · Nomen · f., Sg., absolut","Kranz","Nachprüfen","Mögliche Parallelform im Seder. Lesung und Anschluss prüfen.",""],
-    ["שֶׁלְזַיִת","שלזית","Wortart offen","Bedeutung offen","Nachprüfen","Keine eindeutige Analyse. Als Suchform steht hier der unpunktierte Wortlaut.",""],
+    ["שֶׁלְזַיִת","זית","של־ + Substantiv m. Sg.","aus Olivenzweigen","Kontextvorschlag","","Maʾagarim · Zitatmarker · vgl. Mischna derselben Halacha, Wort 17 (שֶׁלְזַיִת)"],
     ["בְּרֹאשׁוֹ","ראש","Hebr. · Präposition + Nomen · m., Sg., Status constructus + Pronominalsuffix · 3. Pers., m., Sg.","Kopf","Formvergleich","","OSHB · Vergleich I Samuel 25,39"],
     ["שִׁבְעָה","שבעה","Hebr. · Kardinalzahl · m., Sg.","sieben","Formvergleich","","Formvergleich · Berakhot"],
     ["בִּיכּוּרָיו","בכור","Substantiv","Erstgeborener","Nachprüfen","Wortart erschlossen. Flexion offen.","Maʾagarim · Stelle"],

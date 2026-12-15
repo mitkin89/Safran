@@ -1080,7 +1080,7 @@ window.YERUSHALMI_CONTEXT["Jerusalem Talmud Berakhot"] = {
     ["עַל","על","Biblisch-aram. · Präposition","zu","Kontextvorschlag","",""],
     ["חַד","חד","Biblisch-aram. · Zahlwort m.","einer","Kontextvorschlag","",""],
     ["מִן","מן","Biblisch-aram. · Präposition","von","Kontextvorschlag","",""],
-    ["קָמַיָיא","קום","Biblisch-aram. · Formvariante im Zitat · Lesung offen","die Dastehenden","Nachprüfen","Im Zitat aus Daniel 7,16 folgen zwei Lesungen aufeinander. Die Wörter nicht als zwei Personen zählen.",""],
+    ["קָמַיָיא","קום","Biblisch-aram. · Peʿal, Partizip m. Pl. determiniert (Lesung offen)","die Dastehenden","Nachprüfen","Daniel 7,16. Die Formen קמייא und קיימיא stehen als zwei Lesungen desselben Wortes nebeneinander. Sie bezeichnen keine zwei Personengruppen.","Maʾagarim · Zitatmarker"],
     ["קַיָימַּיָּא","קום","Biblisch-aram. · substantiviertes Partizip Pl. determiniert","die Dastehenden","Kontextvorschlag","",""],
     ["זֶה","זה","Hebr. · Demonstrativpronomen","dieser","Kontextvorschlag","",""],
     ["שֶׁרוֹאֶה","ראה","Hebr. · ש + Qal, aktives Partizip m. Sg.","der sieht","Kontextvorschlag","",""],
