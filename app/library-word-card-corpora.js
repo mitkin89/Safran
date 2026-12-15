@@ -9,7 +9,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
  function model(){return pending||(pending=Promise.all([load('word-card-corpora.js',()=>window.WordCardCorpora),load('word-card-corpora-data.js',()=>window.WORD_CARD_CORPORA)]).then(([api,D])=>api.create(D,{GM:gm(),Forms:forms(),Morph:morph()})).catch(e=>{pending=null;throw e;}));}
  function reset(){state=null;panel.hidden=true;body.hidden=true;$('#formsPanel').classList.remove('corpus-filtered');}
  async function attach(ctx,current){reset();const marker=state={ctx,loading:true};try{const api=await model();if(state!==marker||!current())return;
-  const MR=window.MidrashRabbah,talHeads=ctx.greek?[]:[...(ctx.heads||[ctx.head]),ctx.jerusalem?.lemma].filter(Boolean);
+  const MR=window.MidrashRabbah,talHeads=ctx.greek||ctx.D?[]:[...(ctx.heads||[ctx.head]),ctx.jerusalem?.lemma].filter(Boolean); // Tanach-Karte (ctx.D): kein Talmud – dort fände die gleiche Schreibung auch andere Wörter (חָרַךְ „versengen“ ≠ aram. חרך „rösten“)
   // Bavli und Jeruschalmi aus dem Talmud-Index (alle bestimmten Wortstellen), übrige rabbinische Werke aus Maʾagarim
   const [tanach,index0,tal]=await Promise.all([ctx.loadTanach?.().catch(()=>null),ctx.academy?MR.concordance(ctx.academy,load,readAcademySource):null,talHeads.length&&MR?.talmudConcordance?MR.talmudConcordance(talHeads,load,readAcademySource).catch(()=>null):null]);
   // Angezeigt werden nur Korpora mit eigener Wortbestimmung: Tanach, Mischna, Tosefta, Bavli, Jeruschalmi
