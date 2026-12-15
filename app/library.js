@@ -1663,7 +1663,7 @@
   const jumpFold = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05C7]/g, '').toLowerCase().replace(/ß/g, 'ss');
   const jumpHtml = (key, q, ...rest) => esc(I18N.t(key, '\u0000', ...rest)).replace('\u0000', `<span dir="auto">${esc(q)}</span>`);
   let jumpLemLoading = null, jumpCtxLoading = null, jumpPsLoading = null;
-  function jumpLater(promise, again, input) { const v = input.value; promise.then(() => { if (document.activeElement === input && input.value === v) again(); }); }
+  function jumpLater(promise, again, input) { if (promise.__jumpDone) return; const v = input.value; promise.then(() => { if (promise.__jumpDone) return; promise.__jumpDone = true; if (document.activeElement === input && input.value === v) again(); }); } // nur einmal neu zeichnen: schlägt das Nachladen fehl, entstünde sonst eine Endlosschleife
   async function openCardFor(ids) {
     if (ids.length > 1) { try { const D = await wordCardsUI.loadForms(); let best = -1, pick = ids[0]; for (const id of ids) { const m = window.Forms.model(D, id), n = m ? m.total : 0; if (n > best) { best = n; pick = id; } } ids = [pick]; } catch { ids = [ids[0]]; } }
     wordCardsUI.openForms(ids[0], null, 'card');
