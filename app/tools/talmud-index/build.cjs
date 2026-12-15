@@ -1,7 +1,7 @@
 // Talmud-Index für Wortkarte und Grammatiksuche (Bavli: gemara/*.js, Jeruschalmi: yerushalmi-context/*.js).
 // Ausgabe talmud-index/: catalog.js (Werke, Segmente mit Tokenzahl und Prüfwert, Grundformen, Codes, Formen),
 // l<n>.js (Grundform → Formen mit Code und Stellen), c<n>.js (Code → Grundform → Stellen). Eine Stelle ist eine Zahl:
-// Formen stehen in den Grundform-Stücken. ((Segment · 1024 + Wort) · 4 + Stufe), je Liste aufsteigend, als Abstände in Basis 36.
+// Formen stehen in den Grundform-Stücken. ((Segment · 4096 + Wort) · 4 + Stufe), je Liste aufsteigend, als Abstände in Basis 36.
 // Ein Code kann „~1cs“ tragen: Subjektklitikon des Bavli (Person, Genus, Numerus des Subjekts).
 // Stufe: 0 Grundform von Maʾagarim an derselben Stelle bestätigt · 1 KI im Satz · 2 maschinell übertragen · 3 unsicher.
 // Aufruf: node tools/talmud-index/build.cjs
@@ -19,7 +19,8 @@ const idx = (arr, map, key, val = key) => { let i = map.get(key); if (i == null)
 const byLemma = new Map(), byCode = new Map(), tierN = [0, 0, 0, 0];
 function post(lemma, lang, form, code, seg, tok, tier) {
   const li = idx(lemmas, lemmaIx, lang + '|' + lemma, [lemma, lang]), ci = idx(codes, codeIx, code), fi = idx(forms, formIx, form);
-  const p = (seg * 1024 + tok) * 4 + tier; tierN[tier]++;
+  if (tok > 4095) throw new Error('Wortnummer zu groß: ' + tok);
+  const p = (seg * 4096 + tok) * 4 + tier; tierN[tier]++;
   const k = li + ':' + fi + ':' + ci; if (!byLemma.has(k)) byLemma.set(k, []); byLemma.get(k).push(p);
   if (ci) { const ck = ci + ':' + li; if (!byCode.has(ck)) byCode.set(ck, []); byCode.get(ck).push(p); }
 }
@@ -59,6 +60,28 @@ for (const title of Object.keys(Y).sort()) {
       let tier = yTier(rd[4]); if (tier !== 3 && my?.lem.get(addr + '#' + tok)?.includes(fold(rd[1]))) tier = 0;
       post(rd[1], lang, rd[0], code, si, tok, tier); });
   }
+}
+// Tosefta (Wiener Handschrift): Safrans eigene Bestimmung (tosefta-morph/), Ort und Wortform aus word-card-corpora-data.js
+// (Segment trägt zusätzlich den Ort „loc“ der Wortkarten-Daten, damit Kontext und Reihenfolge wie in der Mischna-Karte gelten)
+{
+  const D = (() => { const c = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'word-card-corpora-data.js'), 'utf8'), c); return c.window.WORD_CARD_CORPORA; })();
+  const TM = load('tosefta-morph', 'TOSEFTA_MORPH'), placeOf = new Map(), surface = new Map();
+  D.places.forEach(([w, p, l], loc) => { if (D.works[w][3] === 'Tosefta') placeOf.set(w + '|' + (p[0] + 1) + ':' + l, loc); });
+  for (const rows of Object.values(D.hebrew)) for (const [form, , packed] of rows) for (let i = 0; i < packed.length; i += 2) { const loc = packed[i]; if (!placeOf.size) break; let a = surface.get(loc); if (!a) surface.set(loc, a = []); a[packed[i + 1]] = form; }
+  const yTierT = st => st === 'Kontextvorschlag' ? 1 : /Unsicher|Offen|Text prüfen/.test(st) ? 3 : 2;
+  D.works.forEach((w, wi) => {
+    if (w[3] !== 'Tosefta') return;
+    const base = w[0].replace(/ \(Lieberman\)$/, ''), T = TM[w[0]] || TM[base]; if (!T) return;
+    const bi = books.push({ title: w[0], corpus: 'tosefta', hash: T.textHash, version: w[1], rel: w[2] }) - 1;
+    for (const [ref, list] of Object.entries(T.units)) {
+      const loc = placeOf.get(wi + '|' + ref); if (loc == null) continue;
+      const [ch, hal] = ref.split(':').map(Number), si = segs.push([bi, [ch - 1, hal - 1], list.length, null, loc]) - 1, sf = surface.get(loc) || [];
+      list.forEach((fi, tok) => { const f = fi == null ? null : T.forms[fi]; if (!f || !f[0]) return;
+        const morph = f[1] || '', head = BM.headLemma({ lemma: f[0], morph }) || String(f[0]).split('/').at(-1), lang = morph[0] === 'A' ? 'A' : 'H';
+        let tier = yTierT(f[4]); if (tier !== 3 && f[5] === 'Maʾagarim') tier = 0; // Grundform nach Maʾagarim an dieser Stelle
+        post(head, lang, sf[tok] || f[0], morph, si, tok, tier); });
+    }
+  });
 }
 // Schreiben
 const pack = a => { a.sort((x, y) => x - y); let prev = 0; return a.map(v => { const d = (v - prev).toString(36); prev = v; return d; }).join(','); };

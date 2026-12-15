@@ -656,10 +656,12 @@ window.MidrashRabbah = (() => {
           const info = sg.info || ''; for (const [k, re] of [['person', /[123]\. Pers\./], ['gender', /m\.|f\.|c\./], ['number', /Sg\.|Pl\.|Du\./], ['state', /absolut|constructus|bestimmt/]]) { const m = info.match(re); if (m) f[k] = [m[0]]; } }
         if (subj) { f.person = [subj[0] + '. Pers.']; f.gender = [{m:'m.', f:'f.', c:'c.'}[subj[1]]]; f.number = [{s:'Sg.', p:'Pl.'}[subj[2]]]; } // Subjektklitikon bestimmt die Person
         const byTier = new Map();
-        for (const p of unpack(packed)) { const tier = p & 3, pos = p >> 2, seg = pos >> 10, token = pos & 1023, s0 = cat.segs[seg], b = cat.books[s0[0]];
+        for (const p of unpack(packed)) { const tier = p & 3, pos = p >> 2, seg = pos >> 12, token = pos & 4095, s0 = cat.segs[seg], b = cat.books[s0[0]];
           const address = s0[1], first = address.findIndex(Number.isInteger), split = Math.min(address.length - 1, first + 1);
           if (!byTier.has(tier)) byTier.set(tier, []);
-          byTier.get(tier).push({id:'tal-' + p, unit:seg, token, corpus:b.corpus, title:b.title, version:'merged', n:1, targetForms:[tokenKey(form)], path:address.slice(0, split), label:address.slice(split).map(x => x + 1).join(':')}); }
+          byTier.get(tier).push(b.corpus === 'tosefta' // Tosefta wie in der Mischna-Karte: Ort der Wortkarten-Daten, Kontext und Reihenfolge von dort
+            ? {id:'tal-' + p, loc:s0[4], token, corpus:'Tosefta', title:b.title, version:b.version, rel:b.rel, n:1, targetForms:[form], path:[address[0]], label:String(address[1] + 1)}
+            : {id:'tal-' + p, unit:seg, token, corpus:b.corpus, title:b.title, version:'merged', n:1, targetForms:[tokenKey(form)], path:address.slice(0, split), label:address.slice(split).map(x => x + 1).join(':')}); }
         for (const [tier, hits] of byTier) {
           const byCorpus = new Map(); for (const h of hits) { if (!byCorpus.has(h.corpus)) byCorpus.set(h.corpus, []); byCorpus.get(h.corpus).push(h); }
           for (const [corpus, hs] of byCorpus) rows.push({head:lemma, corpus, features:{...f, source:[TIERS[tier]]}, form, hits:hs, morph:code});

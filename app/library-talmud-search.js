@@ -76,7 +76,7 @@ window.LibraryTalmudSearch = (() => {
       if (note) note.textContent = t('Durchsucht Safrans Wortbestimmung des Talmud. Die Bestimmungen sind Vorschläge (KI und maschineller Vergleich); „Herkunft“ schränkt auf besser gestützte Lesungen ein.');
       book.innerHTML = `<option value="">${esc(t('Alle Traktate'))}</option>`;
       const {cat} = await getKit();
-      book.innerHTML += cat.books.map((b, i) => [b, i]).filter(([b]) => c === 'talmud' || b.corpus === c)
+      book.innerHTML += cat.books.map((b, i) => [b, i]).filter(([b]) => c === 'talmud' ? b.corpus !== 'tosefta' : b.corpus === c)
         .map(([b, i]) => `<option value="${i}">${esc((b.corpus === 'yerushalmi' ? t('Jeruschalmi') + ' ' : '') + b.title.replace(/^Jerusalem Talmud /, ''))}</option>`).join('');
     }
     $('#gCorpus').addEventListener('change', () => { fillBooks().catch(() => {}); });
@@ -93,7 +93,7 @@ window.LibraryTalmudSearch = (() => {
       const K = await getKit(); if (my !== token) return;
       const {cat} = K, BM = window.BavliMorph, mainIndex = BM ? m => BM.mainIndex(m) : null;
       const okCode = new Set(); cat.codes.forEach((code, i) => { if (i && (!Object.keys(G).length || gramTest(G, gramOf(code, mainIndex)))) okCode.add(i); });
-      const okBook = b => (onlyBook == null || b === onlyBook) && (c === 'talmud' || cat.books[b].corpus === c);
+      const okBook = b => (onlyBook == null || b === onlyBook) && (c === 'talmud' ? cat.books[b].corpus !== 'tosefta' : cat.books[b].corpus === c);
       const hits = []; // [pos, lemmaIdx, codeIdx]
       if (q) { // Grundform (Konsonanten wie in der Wortkarte)
         const ids = K.byFold.get(K.fold(q)) || [], chunks = new Map(await Promise.all([...new Set(ids.map(i => i % cat.lch))].map(n => K.chunk('l' + n).then(x => [n, x]))));
@@ -103,19 +103,19 @@ window.LibraryTalmudSearch = (() => {
         for (const ci of okCode) for (const [li, packed] of chunks.get(ci % cat.cch)?.[ci] || []) for (const p of K.unpack(packed)) hits.push([p, li, ci]);
       }
       if (my !== token) return;
-      const sel = hits.filter(([p]) => (p & 3) <= maxTier && okBook(cat.segs[(p >> 2) >> 10][0])).sort((a, b) => a[0] - b[0]);
+      const sel = hits.filter(([p]) => (p & 3) <= maxTier && okBook(cat.segs[(p >> 2) >> 12][0])).sort((a, b) => a[0] - b[0]);
       const byBook = new Map(), byTier = [0, 0, 0, 0];
-      for (const [p] of sel) { const b = cat.segs[(p >> 2) >> 10][0]; byBook.set(b, (byBook.get(b) || 0) + 1); byTier[p & 3]++; }
+      for (const [p] of sel) { const b = cat.segs[(p >> 2) >> 12][0]; byBook.set(b, (byBook.get(b) || 0) + 1); byTier[p & 3]++; }
       info.textContent = t('{} Wortvorkommen · {} Traktate', sel.length.toLocaleString(I18N.loc), byBook.size) + ' · ' + K.tiers.map((x, i) => byTier[i] ? t(x) + ' ' + byTier[i].toLocaleString(I18N.loc) : '').filter(Boolean).join(' · ');
       const per = onlyBook != null ? 500 : 25, shown = [], seen = new Map();
-      for (const h of sel) { const b = cat.segs[(h[0] >> 2) >> 10][0], n = seen.get(b) || 0; if (n < per) { shown.push(h); seen.set(b, n + 1); } if (shown.length >= 1000) break; }
+      for (const h of sel) { const b = cat.segs[(h[0] >> 2) >> 12][0], n = seen.get(b) || 0; if (n < per) { shown.push(h); seen.set(b, n + 1); } if (shown.length >= 1000) break; }
       const Morph = window.Morph, desc = code => { if (!code || !Morph) return code; try { const d = Morph.decode(code, '1'), m = mainIndex ? mainIndex(code) : d.main, s = d.segs[m] || {}; return [s.pos, s.stem, s.tense, s.info].filter(Boolean).join(' · '); } catch { return code; } };
-      const ref = h => { const s = cat.segs[(h[0] >> 2) >> 10], b = cat.books[s[0]], a = s[1], first = a.findIndex(Number.isInteger), split = Math.min(a.length - 1, first + 1), path = a.slice(0, split), label = a.slice(split).map(x => x + 1).join(':');
+      const ref = h => { const s = cat.segs[(h[0] >> 2) >> 12], b = cat.books[s[0]], a = s[1], first = a.findIndex(Number.isInteger), split = Math.min(a.length - 1, first + 1), path = a.slice(0, split), label = a.slice(split).map(x => x + 1).join(':');
         const parts = path.map(x => x + 1); if (b.corpus === 'bavli' && window.Reader?.dafLabel) parts[0] = window.Reader.dafLabel(path[0]);
         return {b, path, label, text:b.title.replace(/^Jerusalem Talmud /, t('Jeruschalmi') + ' ') + ' ' + [...parts, label].join(':')}; };
       const books = [...byBook].map(([b, n]) => `<button type="button" class="apChip" data-tbook="${b}">${esc(cat.books[b].title.replace(/^Jerusalem Talmud /, t('Jeruschalmi') + ' '))} <small>${n}</small></button>`).join(' ');
       out.innerHTML = (byBook.size > 1 ? `<div class="tsBooks">${books}</div>` : '') + shown.map((h, i) => { const r = ref(h), [lemma, lang] = cat.lemmas[h[1]];
-        return `<div class="tsRes" tabindex="0" data-ti="${i}"><span class="t">${esc(r.text)}</span> <span class="muted">· ${esc(t('Wort'))} ${((h[0] >> 2) & 1023) + 1} · <bdi lang="he">${esc(lemma)}</bdi>${lang === 'A' ? ' (' + esc(t('aram.')) + ')' : ''} · ${esc(desc(cat.codes[h[2]]))} · <i>${esc(t(K.tiers[h[0] & 3]))}</i></span><div class="tsCtx" dir="rtl" lang="he"></div></div>`; }).join('')
+        return `<div class="tsRes" tabindex="0" data-ti="${i}"><span class="t">${esc(r.text)}</span> <span class="muted">· ${esc(t('Wort'))} ${((h[0] >> 2) & 4095) + 1} · <bdi lang="he">${esc(lemma)}</bdi>${lang === 'A' ? ' (' + esc(t('aram.')) + ')' : ''} · ${esc(desc(cat.codes[h[2]]))} · <i>${esc(t(K.tiers[h[0] & 3]))}</i></span><div class="tsCtx" dir="rtl" lang="he"></div></div>`; }).join('')
         + (sel.length > shown.length ? `<p class="muted">${esc(t('Gezeigt: je Traktat die ersten 25; Traktat wählen, um alle zu sehen.'))}</p>` : '');
       out._ts = {shown, ref};
       out.onclick = e => { const tb = e.target.closest('[data-tbook]'); if (tb) { book.value = tb.dataset.tbook; run(); return; }
@@ -123,7 +123,7 @@ window.LibraryTalmudSearch = (() => {
         openRef({title:r.b.title, path:r.path, label:r.label, version:'merged', corpus:r.b.corpus}, e); };
       // Kontext der gezeigten Treffer nachladen (Wörter um das Treffwort, aus dem Lesetext)
       if (K.context) for (const [i, h] of shown.slice(0, 200).entries()) {
-        const s = cat.segs[(h[0] >> 2) >> 10], hit = {unit:(h[0] >> 2) >> 10, token:(h[0] >> 2) & 1023, title:cat.books[s[0]].title, version:'merged', targetForms:null};
+        const s = cat.segs[(h[0] >> 2) >> 12], hit = {unit:(h[0] >> 2) >> 12, token:(h[0] >> 2) & 4095, title:cat.books[s[0]].title, version:'merged', targetForms:null};
         K.context({...hit, targetForms:{includes:() => true}}).then(part => { if (my !== token || !part) return; const el = out.querySelector(`.tsRes[data-ti="${i}"] .tsCtx`); if (el) el.innerHTML = (part.before ? '… ' : '') + part.he.map(w => w.on ? `<mark class="tsHit">${esc(w.t)}</mark>` : esc(w.t)).join(' ') + (part.after ? ' …' : ''); }).catch(() => {});
       }
     }
