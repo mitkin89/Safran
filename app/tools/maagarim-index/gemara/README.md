@@ -4,7 +4,29 @@ Die Daten ergänzen Safrans Wortkarten der 37 Bavli-Traktate. Die separate Misch
 
 ## Bavli-weite Nachprüfung
 
-Alle 1.687.493 Wortstellen der Gemara in den 37 Bavli-Traktaten haben in der ersten Lesart eine Grundform, einen morphologischen Code, eine Glosse und eine Funktion. An 173.653 Positionen gibt es weitere Lesarten. Die Feldbelegung umfasst maschinelle Vorschläge. Eine sprachliche Einzelprüfung des gesamten Bavli steht aus.
+Alle 1.687.493 Wortstellen der Gemara in den 37 Bavli-Traktaten haben in der ersten Lesart eine Grundform, einen morphologischen Code, eine Glosse und eine Funktion. An 173.124 Positionen gibt es weitere Lesarten. Die Feldbelegung umfasst maschinelle Vorschläge. Eine sprachliche Einzelprüfung des gesamten Bavli steht aus.
+
+### Grundformen und aramäische Formtabelle
+
+Nach dem Verbvergleich blieben im Stand `275687f3` noch 50.958 Wortstellen zu prüfen. Die Tabelle zählt jede Stelle einmal. Wenn beide Quellen abweichen, hat der Vergleich mit Maʾagarim Vorrang.
+
+| Gegenstand | Beibehalten | Grundform oder Grammatik geändert | Nur Glosse oder Funktion geändert | Offen | Gesamt |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Grundform bei Maʾagarim | 12.730 | 2.659 | 619 | 128 | 16.136 |
+| Aramäische Formtabelle | 20.478 | 2.843 | 26 | 11.475 | 34.822 |
+| Gesamt | 33.208 | 5.502 | 645 | 11.603 | 50.958 |
+
+KI-Agenten verglichen die jeweilige Abweichung im Satz. Die Ausschnitte reichten bis zu fünf Wörter nach jeder Seite. Für wiederkehrende Wendungen wurden sie teils auf die unmittelbaren Nachbarwörter gekürzt. Gleiche Ausschnitte und gleich begründete Entscheidungen wurden gruppiert. Bei einzelnen schwierigen Stellen wurde zusätzlicher Kontext herangezogen. Die Prüfung umfasst weder jede Angabe der Wortkarte noch die gesamte Diskussion im Talmud. Eine menschliche Prüfung steht aus.
+
+- Berachot 2b,8.3 hat bei מַתְחִילִין „man beginnt“ jetzt die rabbinische Grundform תחל. In Berachot 3a,6.11 bezeichnet מִשְׁמָרוֹת die Nachtwachen, in Taʿanit 27a,5.5 die Dienstabteilungen.
+- In Berachot 32b,21.9 ist אָמַר Teil der aramäischen Formel אמר קרא „die Schrift sagt“. In Berachot 19a,5.1 lässt sich die Sprache des Redeverbs aus der anschließenden Rede allein nicht bestimmen. Auf אָמַר entfallen 9.862 der 11.603 offenen Stellen.
+- Die Formtabelle kann trotz begründeter Lesung weiter abweichen. Beispielsweise führt sie טעמא mit der Endung א an. Die Wortkarte kann den Stamm טעם und den Status emphaticus im Grammatikcode getrennt angeben.
+
+`source-review.tsv` verbindet die Wortadresse über eine ID mit der Begründung in `source-reasons.tsv`. Die Prüfsumme schließt neben den Eingaben des Verbvergleichs auch den vorhandenen Eintrag der Formtabelle ein. Unveränderte Lesungen behalten ihren Prüfstand. Bei offener Deutung bleibt die bisherige Lesung mit einem Hinweis sichtbar. Bei 784 Korrekturen entspricht die neue Analyse einer bisherigen Alternative. Sie wird mit ihrem Beleg übernommen und nur einmal angezeigt.
+
+Die Wortkarte liest `sourceReviews` nach Textkennung, Segment, Wortindex und punktierter Form. Identische Karten werden pro Traktat nur einmal gespeichert. Die SQL-Tabelle `quellenpruefung` enthält beide Prüfrunden und die Ansicht `verbpruefung` nur die Verbvergleiche. Der Bericht aus `audit_gemara.py` führt weiterhin abweichende Stellen mit den Entscheidungen in „KI-Verbvergleich“ und „KI-Grundform- und Formvergleich“ auf.
+
+Nach beiden Prüfrunden meldet der automatische Vergleich noch 51.998 der ursprünglich 56.995 Positionen. Jede davon hat eine Entscheidung. In der zweiten Runde entfiel der Hinweis bei 4.641 Stellen. Bei 1.506 Korrekturen bleibt eine Abweichung sichtbar. Zwei Korrekturen behalten ausdrücklich den früheren Unsicherheitsvermerk, Eruvin 28a,6.13 und Joma 16a,1.32. Sie zählen zu den Korrekturen. Über beide Prüfrunden hinweg haben 11.617 Stellen die Entscheidung „offen“.
 
 ### Vergleich mit den Verbansätzen von Maʾagarim
 
@@ -22,9 +44,9 @@ Im Ausgangsstand `ca36ada7` meldete der automatische Abgleich an 6.037 Stellen a
 - Joma 45a,1.5 zeigt für שֶׁנִּטְוֶה nach erneuter Prüfung das Nifalpartizip mit Segol in der Endsilbe. Die ältere Anmerkung zur Mehrdeutigkeit bleibt erhalten.
 - Offen bleiben Joma 47a,9.18, Sukka 35b,15.9, Jevamot 63b,13.26, Ketubot 84a,17.8, Kidduschin 7a,3.4 und 6.5 sowie 48a,12.10, Sanhedrin 82b,8.7 und 11.22, Menachot 44a,7.7, Temura 4a,6.16 und 9b,13.13 sowie Niddah 35b,5.24 und 5.32. Bei vier Belegen von מוּזֶרֶת unterscheiden sich die Wurzelansätze von Jastrow und Levy.
 
-Der erneute automatische Abgleich meldet 56.639 Stellen. Bei 356 der 6.037 geprüften Positionen entfällt der Hinweis. Bei 5.600 bleibt eine andere Verbanalyse und bei 81 eine andere Grundform sichtbar. So steht bei סופר als Berufsbezeichnung der Ansatz ספר in Maʾagarim gegenüber. Weitere 50.958 Positionen lagen außerhalb dieser Prüfrunde. Sie umfassen 16.136 andere Grundformen bei Maʾagarim und 34.822 weitere Stellen mit abweichender Formtabelle. Die Spalte „KI-Verbvergleich“ im Prüfbericht unterscheidet behandelte Positionen von den übrigen Hinweisen.
+Der automatische Abgleich nach der Verbprüfung meldete 56.639 Stellen. Bei 356 der 6.037 geprüften Positionen entfällt der Hinweis. Bei 5.600 bleibt eine andere Verbanalyse und bei 81 eine andere Grundform sichtbar. So steht bei סופר als Berufsbezeichnung der Ansatz ספר in Maʾagarim gegenüber. Weitere 50.958 Positionen lagen außerhalb dieser Prüfrunde. Sie umfassen 16.136 andere Grundformen bei Maʾagarim und 34.822 weitere Stellen mit abweichender Formtabelle. Die Spalte „KI-Verbvergleich“ im Prüfbericht unterscheidet behandelte Positionen von den übrigen Hinweisen.
 
-`verb-review.tsv` bindet jede Entscheidung an Traktat, Blatt, Segment, Wortnummer und punktierte Kartenform. Die SHA-256-Prüfsumme umfasst Textkennung, Adresse, ursprüngliche Karte mit Alternativen und Maʾagarim-Datensatz. Erst nach der bisherigen Analyse erzeugt `gemara_verb_review.py` die positionsgebundenen Einträge in `verbReviews` und der SQL-Tabelle `verbpruefung`. Die Ansicht `wortkarten` und die Exporte verwenden diese Lesungen. Die ursprünglichen Einträge bleiben in `readings`, `stelle` und den bisherigen Vergleichstabellen erhalten. Bei unveränderter Lesung bleibt der bisherige Prüfstand sichtbar. Ein neuer Hinweis erläutert den Vergleich.
+`verb-review.tsv` bindet jede Entscheidung an Traktat, Blatt, Segment, Wortnummer und punktierte Kartenform. Die SHA-256-Prüfsumme umfasst Textkennung, Adresse, ursprüngliche Karte mit Alternativen und Maʾagarim-Datensatz. Erst nach der bisherigen Analyse erzeugt `gemara_verb_review.py` die positionsgebundenen Einträge in `verbReviews` und der SQL-Ansicht `verbpruefung`. Die Ansicht `wortkarten` und die Exporte verwenden diese Lesungen. Die ursprünglichen Einträge bleiben in `readings`, `stelle` und den bisherigen Vergleichstabellen erhalten. Bei unveränderter Lesung bleibt der bisherige Prüfstand sichtbar. Ein neuer Hinweis erläutert den Vergleich.
 
 `training-berakhot.tsv` hält für sieben nachträglich korrigierte Belege die Eingaben des früheren Kontextmodells aus `fea8d105` fest. Ausschließlich das Training der anderen Traktate verwendet diese Werte. So bleiben die damaligen Kontextvorschläge reproduzierbar, während die Berachot-Karten ihre Korrekturen behalten.
 

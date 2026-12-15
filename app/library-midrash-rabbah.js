@@ -218,7 +218,9 @@ window.MidrashRabbah = (() => {
     if (!data || data.title !== book.title || data.textHash !== book.textHash) return;
     const hit = data.readings[data.units[address]?.[index]];
     if (!hit || hit[0] !== pointed(word).replace(/[״"]+$/u, '')) return;
-    const review = data.verbReviews?.[address]?.[index];
+    const extra = data.sourceReviews;
+    const review = data.verbReviews?.[address]?.[index] ??
+      extra?.readings[extra.units[address]?.[index]];
     return review && review[0] === hit[0] ? review : hit;
   }
 

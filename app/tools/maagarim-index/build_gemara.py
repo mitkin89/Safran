@@ -68,12 +68,15 @@ CREATE TABLE stelle(id INTEGER PRIMARY KEY, traktat_id INTEGER, blatt TEXT, segm
 CREATE TABLE analyse(id INTEGER PRIMARY KEY, status TEXT, siegal_vergleich TEXT);
 CREATE TABLE lesart(analyse_id INTEGER, alternative INTEGER, lemma TEXT, morph TEXT, beleg TEXT, bedeutung TEXT,
                     funktion TEXT, hinweis TEXT, subjekt TEXT, verbalansatz TEXT);
-CREATE TABLE verbpruefung(traktat_id INTEGER, blatt TEXT, segment INTEGER, wort_nr INTEGER,
+CREATE TABLE quellenpruefung(traktat_id INTEGER, blatt TEXT, segment INTEGER, wort_nr INTEGER, art TEXT,
     entscheidung TEXT, begruendung TEXT, analyse_id INTEGER, PRIMARY KEY(traktat_id,blatt,segment,wort_nr));
+CREATE VIEW verbpruefung AS
+ SELECT traktat_id, blatt, segment, wort_nr, entscheidung, begruendung, analyse_id
+ FROM quellenpruefung WHERE art='verb';
 CREATE VIEW wortkarten AS
  SELECT t.titel, s.blatt, s.segment, s.wort_nr, s.wort, b.beschreibung AS pruefstand, l.alternative,
  l.lemma, l.morph, l.verbalansatz, l.subjekt, l.bedeutung, l.funktion, l.hinweis, l.beleg, a.siegal_vergleich, s.maagarim_id
- FROM stelle s LEFT JOIN verbpruefung v USING (traktat_id,blatt,segment,wort_nr)
+ FROM stelle s LEFT JOIN quellenpruefung v USING (traktat_id,blatt,segment,wort_nr)
  JOIN traktat t ON s.traktat_id=t.id JOIN analyse a ON a.id=COALESCE(v.analyse_id,s.analyse_id)
  JOIN status b ON b.id=a.status LEFT JOIN lesart l ON a.id=l.analyse_id;
 """
@@ -197,11 +200,14 @@ class Output:
             raise ValueError((title,stats))
         data = dict(title=title,textHash=book['textHash'],readings=[None,*cards],units=units,
                     labels=labels)
-        decisions = verbs.reviews().get(title)
-        if decisions:
+        for name, decisions in (('verbReviews', verbs.reviews().get(title)),
+                                ('sourceReviews', verbs.source_reviews().get(title))):
+            if not decisions:
+                continue
             labels.update(verbs.LABELS)
-            data['verbReviews'] = verbs.apply(data, book, decisions)
-            for addr, changes in data['verbReviews'].items():
+            results = verbs.apply(data, book, decisions)
+            data[name] = results if name == 'verbReviews' else verbs.pack(results)
+            for addr, changes in results.items():
                 daf, number = reference('bavli', addr).split(':')
                 for index, (_, status, opts, pages) in changes.items():
                     n = int(index) + 1
@@ -210,8 +216,9 @@ class Output:
                     stats[previous] -= 1
                     stats[status] += 1
                     ident = db_index.setdefault((status, opts, pages), self.last+1+len(db_index))
-                    self.db.execute('INSERT INTO verbpruefung VALUES(?,?,?,?,?,?,?)',
-                                    (tid, daf, int(number), n, row['decision'], row['reason'], ident))
+                    self.db.execute('INSERT INTO quellenpruefung VALUES(?,?,?,?,?,?,?,?)',
+                                    (tid, daf, int(number), n, row.get('kind', 'verb'),
+                                     row['decision'], row['reason'], ident))
         self.db.executemany('INSERT INTO analyse VALUES(?,?,?)',
                             ((ident,s,p) for (s,_,p),ident in db_index.items()))
         self.db.executemany('INSERT INTO lesart VALUES(?,?,?,?,?,?,?,?,?,?)',

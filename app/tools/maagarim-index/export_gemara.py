@@ -18,7 +18,7 @@ DETAIL = ['Blatt','Segment','Wort Nr.','Wort','Prüfstand','Lesart Nr.','Grundfo
           'Siegal S. · Formvergleich','Maʾagarim-ID','Verbalansatz']
 QUERY = """SELECT s.blatt, s.segment, s.wort_nr, s.wort, a.status, l.alternative,
 l.lemma,l.morph,l.subjekt,l.bedeutung,l.funktion,l.hinweis,l.beleg,a.siegal_vergleich,s.maagarim_id,l.verbalansatz
-FROM stelle s LEFT JOIN verbpruefung v USING(traktat_id,blatt,segment,wort_nr)
+FROM stelle s LEFT JOIN quellenpruefung v USING(traktat_id,blatt,segment,wort_nr)
 JOIN analyse a ON a.id=COALESCE(v.analyse_id,s.analyse_id)
 LEFT JOIN lesart l ON l.analyse_id=a.id WHERE s.traktat_id=? ORDER BY s.id,l.alternative"""
 INFO = [
@@ -29,7 +29,7 @@ INFO = [
  'In Berakhot wurden außerhalb von 11a–17b die Satzsprachen von zwei KI-Lesern verglichen. Das ist eine eigene Prüfung. Details enthält der separate Berakhot-Export.',
  'Schabbat 2a–157b umfasst 1.827 einzelne KI-Lesungen. Die übrigen Wortstellen beruhen auf Formvergleichen, Regeln und ergänzenden Vorschlägen. Die regelgestützte Zweitbewertung mit verdeckter Herkunft der Vorschläge ersetzt keine vollständige Einzelprüfung.',
  'In Eruvin 2a–105a kommen zu 2.268 KI-Einzellesungen 8.691 Einzelprüfungen mit gesonderter Kennzeichnung verbleibender Unsicherheit hinzu. Alle ersten Lesarten durchlaufen den automatischen Abgleich mit den erfassten Formen und Paradigmen sowie Maʾagarim. Die Bücher wurden nicht erneut durchgesehen.',
- 'Der KI-Verbvergleich ergänzt 6.037 Stellen. Die Detailtabellen zeigen die aktuelle Lesung. Bei unveränderter Lesung bleibt der bisherige Prüfstand erhalten. Die Gegenprüfung und die Blattstatistik dokumentieren den ursprünglichen Berakhot-Abgleich.',
+ 'Der KI-Quellenvergleich umfasst 6.037 Verbvergleiche und 50.958 weitere Stellen. Die Detailtabellen zeigen die aktuelle Lesung. Bei unveränderter Lesung bleibt der bisherige Prüfstand erhalten. Die Gegenprüfung und die Blattstatistik dokumentieren den ursprünglichen Berakhot-Abgleich.',
  'Weitere Stellen beruhen auf maschinellen Vorschlägen oder vorhandenen Belegen. Ein Wörterbucheintrag belegt allein keine Satzfunktion.',
  'Bei Maʾagarim mit ergänzendem Formvorschlag ist das Lemma lokal belegt. Die Flexion ist anhand der Vokalisation ergänzt. Vergleiche belegen keine Satzbedeutung.',
  'Die gedruckte Seitenzahl bei Formvergleich verweist auf ein passendes Konsonantenmuster. Sie belegt keine eindeutige Flexion an dieser Stelle.',
@@ -61,7 +61,7 @@ def export(db, directory):
     counts = {}
     for tid, title, size, excluded in db.execute('SELECT id,titel,woerter,ausgeschlossen FROM traktat ORDER BY id'):
         c = Counter(dict(db.execute("""SELECT status, count(*) FROM stelle s
-                                      LEFT JOIN verbpruefung v USING(traktat_id,blatt,segment,wort_nr)
+                                      LEFT JOIN quellenpruefung v USING(traktat_id,blatt,segment,wort_nr)
                                       JOIN analyse a ON a.id=COALESCE(v.analyse_id,s.analyse_id)
                                       WHERE traktat_id=? GROUP BY status""",(tid,))))
         assert c.total()+excluded == size
@@ -94,7 +94,7 @@ def export(db, directory):
             found = c['academy']+c['variant']+c['corroborated']
             unknown = c['open'] + c['pilot-unresolved'] + sum(n for k, n in c.items() if k.endswith('-open'))
             singles = sum(n for k, n in c.items() if k.endswith('-terminal') or k in (
-                SHABBAT, 'verb-fix', 'eruvin-context', 'eruvin-reviewed', 'eruvin-review-uncertain',
+                SHABBAT, 'verb-fix', 'source-fix', 'source-uncertain', 'eruvin-context', 'eruvin-reviewed', 'eruvin-review-uncertain',
                 'yoma-reviewed', 'yoma-review-uncertain'))
             other = size-c['excluded']-checked-pilot-found-unknown-singles
             start.write_row(nr,0,[title,size,c['excluded'],size-c['excluded'],checked,pilot,found,other,unknown,singles],
@@ -112,7 +112,7 @@ def export(db, directory):
             SELECT analyse_id, max(lemma<>'') AS head, max(morph<>'') AS grammar,
                 max(bedeutung<>'') AS gloss, count(*)>1 AS alternatives FROM lesart GROUP BY analyse_id)
             SELECT t.titel, count(*),sum(head),sum(grammar),sum(gloss),sum(alternatives),count(*)-sum(head)
-            FROM stelle s LEFT JOIN verbpruefung v USING(traktat_id,blatt,segment,wort_nr)
+            FROM stelle s LEFT JOIN quellenpruefung v USING(traktat_id,blatt,segment,wort_nr)
             JOIN traktat t ON t.id=s.traktat_id
             LEFT JOIN flags f ON f.analyse_id=COALESCE(v.analyse_id,s.analyse_id) GROUP BY t.id ORDER BY t.id""")
         for nr,r in enumerate(rows,1):

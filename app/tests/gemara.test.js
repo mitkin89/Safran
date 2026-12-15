@@ -618,7 +618,9 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
         assert.deepEqual([surface,status],[word,slug+'-tentative'],ref);
         assert.deepEqual([options[0][0],options[0][1],options[0][3]],[lemma,morph,gloss],ref);
         const card=at(addr,n-1,word,edition).analyses.find(a=>a.gemara);
-        assert.match(card.gemara,/unsichere Analyse/,ref);
+        const revised=data.sourceReviews?.readings[data.sourceReviews.units[addr]?.[n-1]];
+        assert.match(data.labels[status],/unsichere Analyse/,ref);
+        assert.equal(card.gemara,data.labels[revised?.[1] || status],ref);
         assert.match(card.note,/vorläufig/,ref);
       }
     }
@@ -639,10 +641,12 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
       assert.deepEqual([original[2][0][0],original[2][0][1],original[2][0][3]],[lemma,morph,gloss],ref);
       const hit=at(addr,n-1,word,edition).analyses.find(a=>a.gemara);
       assert.ok(hit,ref);
-      const review=data.verbReviews?.[addr]?.[n-1];
+      const review=data.verbReviews?.[addr]?.[n-1] ??
+        data.sourceReviews?.readings[data.sourceReviews.units[addr]?.[n-1]];
       assert.equal(hit.gemara,data.labels[review?.[1] || original[1]],ref);
-      if(review?.[1]==='verb-open') assert.match(hit.gemara,/Deutung offen/,ref);
-      assert.deepEqual([hit.lemma,hit.morph,hit.gloss],[lemma,morph,gloss],ref);
+      if(review?.[1]?.endsWith('-open')) assert.match(hit.gemara,/Deutung offen/,ref);
+      const effective=review?.[2][0] || original[2][0];
+      assert.deepEqual([hit.lemma,hit.morph,hit.gloss],[effective[0],effective[1],effective[3]],ref);
       if(note!=='-') assert.ok(hit.note.includes(note),ref);
     }
     for(const [ref,start,quote] of rows('quotes')){
@@ -1177,4 +1181,46 @@ test('open Bavli comparisons explain the uncertainty without changing the prior 
   assert.match(hit.badge,/Deutung offen/);
   assert.match(hit.analyses[0].note,/Etrog/);
   assert.ok(hit.maagarim.links.length);
+});
+
+test('Bavli source reviews distinguish an uncertain attribution from the citation formula',()=>{
+  const uncertain=at('[36,4]',0,'אָמַר');
+  assert.match(uncertain.badge,/Deutung offen/);
+  assert.match(uncertain.analyses[0].note,/Hebräischen und im Aramäischen/);
+  const formula=at('[63,20]',8,'אָמַר');
+  assert.match(formula.badge,/KI-Einzellesung · Quellenvergleich/);
+  assert.equal(formula.analyses[0].morph,'AVqp3ms');
+  assert.match(formula.analyses[0].note,/Schrift das Subjekt/);
+  const beginning=at('[3,7]',2,'מַתְחִילִין');
+  assert.equal(beginning.analyses[0].lemma,'תחל');
+  assert.ok(beginning.maagarim.links.length);
+  assert.equal(at('[2,10]',10,'מִילֵּי').analyses[0].lemma,'מלה');
+});
+
+test('each packed Bavli source decision reaches only the indexed word of its edition',()=>{
+  let total=0;
+  for(const file of fs.readdirSync(path.join(app,'gemara')).filter(name=>name.endsWith('.js'))){
+    const data=script('gemara/'+file);
+    const title=data.title;
+    script('bavli-maagarim/'+file);
+    const edition=window.BAVLI_BOOKS[title];
+    const {units,readings}=data.sourceReviews;
+    for(const [addr,changes] of Object.entries(units)){
+      for(const [index,id] of Object.entries(changes)){
+        const [word,status,options]=readings[id];
+        const raw=data.readings[data.units[addr][index]];
+        assert.equal(word,raw[0]);
+        assert.equal(data.verbReviews?.[addr]?.[index],undefined);
+        const hit=at(addr,Number(index),word,edition);
+        assert.equal(hit.badge,data.labels[status],title+' '+addr+' '+index);
+        const first=hit.analyses.find(a=>a.gemara);
+        assert.equal(first.lemma,options[0][0]);
+        assert.equal(first.morph,options[0][1]);
+        assert.equal(first.gloss,options[0][3]);
+        assert.ok(first.note.includes(options[0][5]));
+        total++;
+      }
+    }
+  }
+  assert.equal(total,50958);
 });
