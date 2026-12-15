@@ -49,7 +49,32 @@ Safran zeigt die grammatischen Vorschläge und ihren Prüfstand in der Wortkarte
 | Taharot | 14 | 57.917 | 2.642 | 57.902 | 15 |
 | **Gesamt** | **61** | **293.080** | **8.869** | **293.003** | **77** |
 
-### Zweitprüfung aller sechs Ordnungen
+### XML-Abgleich und aktuelle Grammatik
+
+Der Import löst Verweise auf `tt`-Nummern mit unterschiedlichem Präfix auf. In `ref-t.xml` beginnen 1.014 Ziele mit `S00040.`, ihre Endmarken mit `wit.`. Bei weiteren 65 ist es umgekehrt. Ein exakter Verweis hat Vorrang. Die Ersatzzuordnung verlangt einen eindeutigen, unbeanspruchten Anker desselben Typs weiter hinten in derselben Halacha. Der direkt referenzierte `pc`-Tag in Sotah (`ref-t.3.5.12.5`) beendet die Schadensmarkierung.
+
+Gegenüber `ab3224e3` ändern sich Textzeichen an 25.530 Positionen. Alle Buchstaben, Wortgrenzen, Halachot und Zeugenwechsel bleiben erhalten. Die Zahlen beziehen sich auf Positionen, einschließlich nichtlexikalischer Platzhalter. 279.473 Wortpositionen sind Maʾagarim zugeordnet, 25.017 mehr als zuvor. Darin sind auch Quellenhinweise ohne grammatische Analyse enthalten. 1.762 Positionen sind editorisch markiert, 8.869 stammen aus P120724 und 2.976 bleiben ohne eindeutige Entsprechung.
+
+| Seder | Textzeichen geändert | Maʾagarim zugeordnet | Text prüfen | Grammatik unsicher |
+| --- | ---: | ---: | ---: | ---: |
+| Seraʿim | 0 | 39.119 | 176 | 90 |
+| Moʿed | 4.519 | 51.567 | 238 | 94 |
+| Naschim | 5.570 | 39.615 | 195 | 66 |
+| Nesikin | 6.169 | 52.594 | 326 | 107 |
+| Kodaschim | 4.020 | 42.311 | 249 | 81 |
+| Taharot | 5.252 | 54.267 | 397 | 222 |
+| **Gesamt** | **25.530** | **279.473** | **1.581** | **660** |
+
+Der erneute Vergleich der 679 grammatischen Zweifelsfälle mit den Akademiebelegen, anderen Vorkommen und wiederkehrenden Wortfolgen ergab 19 plausible Deutungen. Eine davon gehört wegen des Textbefunds weiterhin zu „Text prüfen“. Der Vergleich erfolgte systematisch mit gezielter Kontextlektüre einzelner Fälle. 77 Positionen haben weiterhin keinen Code. Die Korrektur der Markierungen bestätigt für sich allein keine grammatische Analyse.
+
+Zum Aktualisieren zuerst die Wiener Fassung mit der vorhandenen Segmentierung erzeugen. Danach die Wortzuordnung und die Wörterbuchtreffer wie oben sowie die Grammatik wie unten neu bauen. Alle drei Ausgaben müssen zu denselben Wortpositionen passen. Die Quelldatei bleibt unverändert.
+
+```bash
+python -m unittest discover -s app/tools/tosefta -p test_build_vienna.py
+python app/tools/tosefta/build_vienna.py /Pfad/zu/mishnah-data
+```
+
+### Zweitprüfung vor dem XML-Abgleich
 
 Ausgangspunkt ist der Stand `a2a5a448`. Sechs KI-Agenten haben die 2.728 zuvor unsicheren Analysen einzeln im Kontext beurteilt. Die grammatische Deutung erschien in 2.050 Fällen plausibel. Davon bleiben 374 wegen des Textbefunds auf „Text prüfen“. 678 Deutungen blieben unsicher. Bei einer zuvor offenen Position in Machschirin 1,5 kommt ein unsicherer Vorschlag hinzu.
 
@@ -67,10 +92,7 @@ Die 89 zuvor offenen Positionen wurden mit der TEI-Transkription und für Wien m
 
 Die systematische Kontrolle der 220.833 Regelvorschläge verglich unter anderem Verbformen, Suffixe, Wortverbindungen und die vokalisierten Einträge aus Maʾagarim. 7.545 dieser Vorschläge wurden bearbeitet, darunter viele Namensglossen. Die Prüfung nach Mustern kann Fehler im Einzelfall übersehen.
 
-**Hinweis zu den Textzeichen.** In `ref-t.xml` verweisen viele `spanTo`-Attribute auf `S00040.tt…`, während die zugehörigen Anker `wit.tt…` heißen. Der bisherige Import kann dadurch Markierungen bis zum Ende der Halacha fortsetzen. Ein Vergleich mit 1.014 eindeutig paarbaren Verweisen ergibt 23.945 Positionen mit abweichenden Zeichen. Der separate Prüfbericht listet diese Unterschiede. Der diplomatische Text bleibt unverändert. „Text prüfen“ ist daher kein Nachweis einer Streichung.
-
 ### Frühere Durchgänge bis a2a5a448
-
 
 In Seraʿim haben KI-Agenten alle 2.122 Stellen der ersten Prüfliste einzeln im Kontext beurteilt. Die neue Prüfliste enthält 465 Positionen, einschließlich der zweiten Teile zweier möglicher Wortverbindungen in Terumot 9,10. Die neun gestrichenen Fragmente bleiben offen.
 
@@ -96,12 +118,12 @@ Vom Projektstamm aus mit Python ab 3.10 und der jeweiligen separat bereitgestell
 
 ```bash
 python -m pip install openpyxl
-python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Seraim-Zweitpruefung.xlsx
-python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Moed-Zweitpruefung.xlsx
-python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Naschim-Zweitpruefung.xlsx
-python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Nesikin-Zweitpruefung.xlsx
-python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Kodaschim-Zweitpruefung.xlsx
-python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Taharot-Zweitpruefung.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Seraim-XML.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Moed-XML.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Naschim-XML.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Nesikin-XML.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Kodaschim-XML.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Taharot-XML.xlsx
 cd app
 node --test tests/tosefta-morph.test.js tests/tosefta-maagarim.test.js
 ```

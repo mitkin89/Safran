@@ -19,6 +19,7 @@ reproducible without the comparison texts. With --segment the division is comput
 read from Sefaria API files in LIEBERMAN_DIR and never written out.
 """
 import sys, re, json, gzip, hashlib, difflib, os
+from collections import defaultdict
 from pathlib import Path
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parents[1]
 COMMIT = '39389be30e93032d722e8dd3b7bcdfe15e76a421'
@@ -29,8 +30,46 @@ def cons(s): return re.sub('[^א-ת]', '', s or '').translate(FIN)
 def skel(s): c = cons(s); return c[0] + re.sub('[וי]', '', c[1:]) if c else ''
 TOK = re.compile(r'<[^>]+>|[^<]+')
 
+def span_aliases(xml):
+    """Match the two prefixes used for the same numbered TEI endpoint in ref-t.
+
+    A literal ID always wins. Only pair unique, unclaimed anchors of the
+    expected type that occur later in the same halakha.
+    """
+    starts, ends = defaultdict(list), defaultdict(list)
+    kinds = {'delSpan': 'del', 'addSpan': 'add', 'damageSpan': 'gap'}
+    block = 0
+    for m in re.finditer(r'<(ab|delSpan|addSpan|damageSpan|anchor|pc)\b[^>]*>', xml):
+        tag = m[1]
+        if tag == 'ab':
+            block += 1
+            continue
+        attrs = dict(re.findall(r'([\w:]+)="([^"]*)"', m[0]))
+        if tag in kinds:
+            target = attrs.get('spanTo', '')
+            if target.startswith('#'):
+                starts[target[1:]].append((block, m.start(), kinds[tag]))
+        elif 'xml:id' in attrs:
+            ends[attrs['xml:id']].append((block, m.start(), attrs.get('type') if tag == 'anchor' else None))
+
+    aliases = {}
+    for key, spans in starts.items():
+        match = re.fullmatch(r'(wit|S00040)\.(tt[0-9]+)', key)
+        if not match or key in ends or len(spans) != 1:
+            continue
+        other = ('wit.' if match[1] == 'S00040' else 'S00040.') + match[2]
+        if other in starts or len(ends.get(other, ())) != 1:
+            continue
+        start_block, start, kind = spans[0]
+        end_block, end, anchor_type = ends[other][0]
+        if start_block == end_block and start < end and kind == anchor_type:
+            aliases[key] = other
+    return aliases
+
+
 def parse(xml):
     """Tractate id (O.T) -> list of (word id, ref C:H, rendered word, alignment key)."""
+    aliases = span_aliases(xml)
     out = {}; state = {'del': set(), 'add': set(), 'dmg': set()}
     in_w = skip = 0; head = False; wid = src = None; buf = []; ab = None
     for t in TOK.findall(xml):
@@ -64,8 +103,9 @@ def parse(xml):
                 target = re.search(r'spanTo="#([^"]+)"', t)
                 if not target: continue
                 if in_w and not state[k]: buf.append({'del': '⟦', 'add': '⸂', 'dmg': '['}[k])
-                state[k].add(target.group(1))
-            elif name == 'anchor':
+                state[k].add(aliases.get(target[1], target[1]))
+            elif name in ('anchor', 'pc'):
+                # Sotah 12:5 points to the unitEnd punctuation itself.
                 aid = re.search(r'xml:id="([^"]+)"', t)
                 for k, open_ in state.items():
                     if aid and aid.group(1) in open_:
@@ -116,6 +156,7 @@ def main(data, lieb_dir=None):
     idx = json.loads((HERE / 'vienna-targets.json').read_text())          # title -> {heTitle, categories, shape}
     seg = json.loads(SEG.read_text()) if SEG.exists() and not lieb_dir else {}
     mf = ROOT / 'bundled/manifest.json'; manifest = json.loads(mf.read_text()); stats = {}
+    by_rel = {e['rel']: e for e in manifest['items'] if 'rel' in e}
     for o, vw in sorted(T.items(), key=lambda x: [int(y) for y in x[0].split('.')]):
         pd = PD.get('ref-t.' + o)
         if not pd: continue
@@ -147,9 +188,12 @@ def main(data, lieb_dir=None):
                'text': text}
         rel = f'own/{title}/he/{VERSION}.json'; p = ROOT / 'bundled' / rel; p.parent.mkdir(parents=True, exist_ok=True)
         b = (json.dumps(doc, ensure_ascii=False, indent=1) + '\n').encode(); p.write_bytes(b)
-        manifest['items'] = [e for e in manifest['items'] if e.get('rel') != rel]
-        manifest['items'].append({'rel': rel, 'title': title, 'heTitle': meta['heTitle'], 'language': 'Hebrew', 'versionTitle': VERSION,
-                                  'categories': meta['categories'], 'kind': 'he', 'hash': hashlib.sha1(b).hexdigest()})
+        entry = {'rel': rel, 'title': title, 'heTitle': meta['heTitle'], 'language': 'Hebrew', 'versionTitle': VERSION,
+                 'categories': meta['categories'], 'kind': 'he', 'hash': hashlib.sha1(b).hexdigest()}
+        if rel in by_rel:
+            by_rel[rel].update(entry)
+        else:
+            manifest['items'].append(entry)
         stats[title] = {'words': len(vw), 'supplied': sum(1 for w in vw if w[4]), 'halakhot': sum(1 for ch in text for h in ch if h)}
     mf.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + '\n')
     if lieb_dir: SEG.write_text(json.dumps(seg, ensure_ascii=False, separators=(',', ':')) + '\n')

@@ -33,7 +33,7 @@ const openReadings = new Map([
   ['Yoma 4:11 #26','צום'],
   ['Nazir 3:18 #137','ד'],
   ['Makkot 2:3 #108','⸢האה⸣'],
-  ['Shevuot 3:6 #87','⸂לשורין⸃'],
+  ['Shevuot 3:6 #87','לשורין'],
   ['Eduyot 2:3 #210','מ⸢ש⸣'],
   ['Kelim Batra 2:4 #207','00,'],
   ['Kelim Batra 2:4 #208','0⟩'],
@@ -111,6 +111,11 @@ test('Vienna review distinguishes split words, verb forms and uncertain readings
   const uncertain = tractate('makhshirin')('1:5',24);
   assert.equal(uncertain[4], 'Unsicher');
   assert.match(uncertain[6], /319v/);
+  assert.deepEqual(tractate('ketubot')('12:3',219).slice(0,3), ['שנה','HNcfpa','Jahre']);
+  assert.deepEqual(tractate('nazir')('6:1',338).slice(0,2), ['עשה','HVNi3fs']);
+  const corrected = tractate('shabbat')('2:9',13);
+  assert.equal(corrected[9], '');
+  assert.equal(corrected[4], 'Regelvorschlag');
   const yoma = tractate('yoma')('4:11',26);
   assert.equal(yoma[4], 'Offen');
   assert.match(yoma[6], /87r/);
