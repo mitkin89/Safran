@@ -35,7 +35,7 @@ class PesachimTests(unittest.TestCase):
 
     def test_forms_respect_verses_and_individual_readings(self):
         model = Model()
-        self.assertEqual(len(model.passages), 379)
+        self.assertEqual(len(model.passages), 433)
         w = clean('יָבִיא')
         original = reading('בוא', 'HVhi3ms', 'Test', 'Vers')
         self.assertEqual(model.choose(w, [], [], 'H', 'verse', (original,))[4], 'Vers')

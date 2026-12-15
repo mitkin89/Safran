@@ -111,6 +111,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 9b:4.4	דְּמָבוֹג	ד/מבוג	ATr/Np	-	n	des Mawog	-
 9b:5.19	כְּשֵׁירוֹת	כשר	HAafpa	-	y	gültig	-
 9b:9.9	דְּמָבוֹג	ד/מבוג	ATr/Np	-	n	des Mawog	-
+9b:11.6	דְּמֵת	ד/מות	HTr/Vqp3ms	-	p	dass er gestorben ist	Der Tod des Betreffenden begründet den Gegensatz zum folgenden Fall eines Lebenden.
 9b:13.9	דְּמָבוֹג	ד/מבוג	ATr/Np	-	n	des Mawog	-
 9b:14.6	דְּמָבוֹג	ד/מבוג	ATr/Np	-	n	des Mawog	-
 9b:23.1	וּבָעֲיִין	ו/בעי	AC/Vqrmpa	-	v	und man fragt	-
@@ -128,7 +129,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 12a:14.2	אַפְטוֹרִיקִי	אפטוריקי	HNp	-	n	Aftoriki	-
 12a:14.4	אַפְטוֹרִיקִי	אפטוריקי	HNp	-	n	Aftoriki	-
 12b:2.10	וְנִשְׁתַּמֵּד	ו/שמד	HC/VDp3ms	-	p	und er fiel vom Glauben ab	Vergleichsangabe aus Maʾagarim 33137 mit ו/שמד HC/Vtp3ms.
+12b:3.16	וְנִשְׁתַּטָּה	ו/שטה	HC/VDp3ms	-	p	und er verlor den Verstand	Das anlautende נ gehört zur Nitpaelbildung. וחזר ונשתפה bezeichnet die anschließende Genesung. Die Sewachim-Liste nennt „und er verlor den Verstand“.
 12b:8.19	שִׁיטְתָא	שיטה	ANcfsd	-	B	Lehrmeinung	-
+13a:4.21	לְחַדֵּד	ל/חדד	HR/Vpc	-	I	um zu schärfen	Der Infinitiv mit ל gibt an, wozu das Argument vorgetragen wurde. Die Sewachim-Liste nennt „schärfe“.
 13a:15.7	הִטֵּיתָ	נטה	HVhp2ms	-	p	du bist abgewichen	-
 13a:17.8	מִתְפַּגֵּל״	פגל	HVtrmsa	-	q	es wird zu Piggul	-
 13b:6.26	בהן	ב	HR/Sp3fp	-	b	bei ihnen	Klammerlesart im Plural neben בה im Singular.
@@ -188,6 +191,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 19a:2.19	הֶמְיָינַאי	המיינא	ANcmsc/Sp1cs	-	s	mein Gürtel	-
 19a:2.20	וְתַיְתְיֵיהּ	ו/תתי	AC/Vpp3ms/Sp3ms	-	p	und er zog ihn herunter	Sinn nach Jastrow zu המיינא. Der Verbalansatz ist unsicher.
 19a:2.40	אֹמְנַיִךְ״	אמן	HVqrmpc/Sp2fs	-	y	deine Pflegeväter	-
+19a:5.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	In ותיפוק ליה greift das Suffix den Fragenden auf. Es hat kein eigenes Lemma. Die Sewachim-Liste nennt „ihm“.
 19a:13.1	כִּינָּה	כינה	HNcfsa	-	Thema	eine Laus	-
 19a:14.3	תִּבְּעֵי	בעי	AVqi2ms	-	p	du brauchst zu fragen	Mit לא entfällt die Frage bei der toten Laus.
 19a:14.6	חָיְיצָא	חוץ	AVqrfsa	-	p	sie bildet eine Trennschicht	-
@@ -218,6 +222,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 20b:2.22	לִינָה	לינה	HNcfsa	-	s	das Übernachten	-
 20b:7.27	דְּקִידֵּשׁ	ד/קדש	ATr/Vpp3ms	-	p	dass er die Waschung vollzog	-
 20b:12.23	בִּמְקִידָּה	ב/מקידה	HR/Ncfsa	-	b	in einer Schale	-
+20b:16.9	נִטְמָא	טמא	HVNp3ms	-	p	wurde unrein	Die Punktierung נִטְמָא stützt Nifal. Subjekt ist der ganze Körper. Die Sewachim-Liste nennt „wurde unrein“.
 20b:17.23	בִּמְקִידָּה	ב/מקידה	HR/Ncfsa	-	b	in einer Schale	-
 21a:1.4	מְטַמֵּינַן	טמי	AVprmpa	1cp	p	wir machen unrein	-
 21a:1.21	בִּמְעוֹרְבֵי	ב/ערב	HR/VPrmpc	-	b	durch Personen, für die die Sonne bereits untergegangen war	-
@@ -252,6 +257,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 22a:12.15	מְכוָּּונוֹת	כון	HVPrfpa	-	a	genau abgemessen	-
 22a:13.5	קָדַח	קדח	HVqp3ms	-	p	er bohrte eine Vertiefung	-
 22b:12.7	לִדְרוֹמָאֵי	ל/דרומאי	AR/Ncmpa	-	i	den Gelehrten des Südens	-
+23a:2.24	שָׁנָה	שנה	HVqp3ms	-	p	er wiederholte	הכתוב ist Subjekt. Die Wiederholung macht die Vorschrift verbindlich.
 23a:3.20	קׇרְבְּנוֹתֵיהֶם	קרבן	HNcmpc/Sp3mp	-	o	ihre Opfer	-
 23a:5.17	מְרַצֶּה	רצה	HVprmsa	-	p	er erwirkt Annahme	-
 23a:5.24	קׇרְבְּנוֹתֵיהֶם	קרבן	HNcmpc/Sp3mp	-	o	ihre Opfer	-
@@ -260,6 +266,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 23a:9.28	קָיָימִינָא	קום	AVqrmsa	1cs	p	ich befasse mich	-
 23b:6.17	אִישְׁתְּרַיא	שרי	AVip3fs	-	p	sie wurde zugelassen	-
 23b:6.23	וַעֲוֹן	ו/עוון	HC/Ncmsc	-	Thema	und die Schuld der	-
+23b:9.9	שָׁנָה	שנה	HVqp3ms	-	p	er wiederholte	Das nachgestellte הכתוב ist Subjekt des Verbs.
 24a:3.36	רִצְפָּה	רצפה	HNcfsa	-	Thema	der Boden	-
 24a:6.4	נִדַּלְדְּלָה	דלדל	HVDp3fs	-	p	sie lockerte sich	Vergleichsangabe aus Maʾagarim 7124 mit דלדל HVtp.
 24a:6.17	חָיְיצָא	חוץ	AVqrfsa	-	p	sie bildet eine Trennschicht	-
@@ -275,6 +282,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 25b:1.1	וְרִידִין	וריד	HNcmpa	-	o	die Halsadern	-
 25b:1.12	וְרִידִין	וריד	HNcmpa	-	s	die Halsadern	-
 25b:3.7	הַזִּינּוּק	ה/זינוק	HTd/Ncmsa	-	B	dem Ausguss	Vergleichsangabe aus Maʾagarim 308318 mit זנוק HNcmsa.
+25b:3.13	צֵירַף	צרף	HVpp3ms	-	p	er hielt an	Das Gefäß wird mit der Öffnung an den Wasserstrahl gehalten. Die Punktierung zeigt hebräisches Piel. Die Sewachim-Liste nennt „er fügte an“.
 25b:3.15	לַזִּינּוּק	ל/ה/זינוק	HR/Td/Ncmsa	-	b	an den Ausguss	Vergleichsangabe aus Maʾagarim 308318 mit זנוק HNcmsa.
 25b:7.17	זִינּוּק	זינוק	HNcmsa	-	B	einen Strahl	-
 25b:9.21	הֲוָיָיתָן	הויה	HNcfsc/Sp3fp	-	s	ihr Zustandekommen	Vergleichsangabe aus Maʾagarim 7952 mit הֲוָיָה.
@@ -323,6 +331,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 30b:15.2	אִיבְעֵי	בעי	AVqi1cs	-	p	ich will fragen	-
 31a:13.15	נֻפָּח״	נפח	HVPp3ms	-	q	es wurde angefacht	-
 31a:15.7	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	durch zwei	Zahlwort im Status constructus vor בְּנֵי. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+31b:1.5	דְּלֶאֱכוֹל	ד/ל/אכל	HTr/R/Vqc	-	I	von „zu essen“	Zitierter Infinitiv parallel zu ולהקטיר. Die Sewachim-Liste nennt „iss“.
 31b:1.9	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	durch zwei	Zahlwort im Status constructus vor בְּנֵי. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 31b:10.5	מִדּוּקְיָא	מן/דיוקא	AR/Ncmsd	-	b	aus dem genauen Wortlaut	-
 31b:12.18	אוֹרְחֵיהּ	אורחא	ANcfsc/Sp3ms	-	F	üblich	כי אורחיה bedeutet „wie üblich“.
@@ -397,6 +406,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 37b:2.5	מִ״לְּךָ	מן/ל	HR/R/Sp2ms	-	q	aus „dir“	-
 37b:4.6	וּוְלָדָן	ו/ולד	HC/Ncmsc/Sp3fp	-	s	und ihr Junges	-
 37b:4.8	וְלָדָן	ולד	HNcmsc/Sp3fp	-	g	ihres Jungen	-
+37b:4.17	וְיֹאכְלוּ	ו/אכל	HC/VNi3mp	-	p	und sie dürfen gegessen werden	Die Tiere sind Gegenstand des Verzehrs durch ihre Besitzer. Der Sinn stützt trotz der aktiven Punktierung die passive Lesung.
 37b:13.13	לְטַפּוֹיֵי	ל/טפי	AR/Vpc	-	I	um hinzuzufügen	-
 37b:15.6	טַט״	טט	HT	-	q	Tat	Als Wort für zwei in כתפי angeführt.
 37b:15.10	בְּאַפְרִיקִי	ב/אפריקי	HR/Np	-	b	in der Sprache Afrikis	Vergleichsangabe aus Maʾagarim 2677 mit ב/אפריקה HR/Ncfsa.
@@ -476,6 +486,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 48b:13.3	אַחִיָּא	אחייא	HNp	-	n	Achija	-
 48b:13.7	אַחִיָּא	אחייא	HNp	-	n	Achija	-
 48b:22.12	אַחִיָּא	אחייא	HNp	-	n	Achija	-
+49a:1.21	נִטְמָא	טמא	HVNp3ms	-	p	es wurde unrein	Die bejahte Bedingung hat nach der Punktierung die Nifalform נִטְמָא. Die Sewachim-Liste nennt „wurde unrein“.
+49a:1.24	נִטְמָא	טמא	HVNp3ms	-	p	es wurde unrein	Das erste לא verneint die zuvor genannte Bedingung. Die Punktierung spricht für Nifal. Die Sewachim-Liste nennt „wurde unrein“.
 49a:2.3	אַלִּימָא	אלים	AAafsa	-	y	stark	-
 49a:2.4	קְדוּשָּׁתֵיהּ	קדושה	ANcfsc/Sp3ms	-	s	seine Heiligkeit	-
 49a:2.6	פִּדְיוֹנֵיהּ	פדיון	ANcmsc/Sp3ms	-	o	seinen Auslösungsbetrag	Vergleichsangabe aus Maʾagarim 25124 mit פִּדְיוֹן.
@@ -517,7 +529,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 52a:15.14	יִמָּצֵה״	מצה	HVNi3ms	-	p	es soll ausgepresst werden	-
 52a:15.15	וְהַנִּשְׁאָר	ו/ה/שאר	HC/Td/VNrmsa	-	s	und das Übriggebliebene	Subjekt zu ימצה im wiederholten Zitat. Die Sewachim-Liste nennt „blieben“.
 52a:15.16	יִמָּצֵה	מצה	HVNi3ms	-	p	es soll ausgepresst werden	-
+52b:1.2	נִשְׁאָר	שאר	HVNrmsa	-	p	übrig bleibt	Nach אינו ist ein Partizip im Singular zu erwarten. Die Perfektform lautet ebenso. Die Sewachim-Liste nennt „blieben“.
 52b:1.4	יִמָּצֵה	מצה	HVNi3ms	-	p	es soll ausgepresst werden	-
+52b:2.15	שֶׁנִּיתָּן	ש/נתן	HTr/VNrmsa	-	p	deren Blut aufgetragen wird	Die Vorschrift bestimmt die Opferart allgemein. Die Punktierung und der Gegensatz der Orte sprechen für das Partizip. Die Sewachim-Liste nennt „gegeben werden“.
+52b:2.20	שֶׁנִּיתָּן	ש/נתן	HTr/VNrmsa	-	p	deren Blut aufgetragen wird	Das zweite Partizip bezeichnet die Gegenklasse mit Blutauftrag unten. Die Sewachim-Liste nennt „gegeben werden“.
 52b:3.14	לַנִּיתָּנִין	ל/ה/נתן	HR/Td/VNrmpa	-	b	bei den vierfachen Blutgaben	-
 52b:4.8	לְמַטָּן	למטן	HD	-	R	unten	-
 52b:4.11	הָאֲמוּרִים	ה/אמר	HTd/Vqsmpa	-	a	die genannten	Auf דמים bezogen.
@@ -570,8 +585,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 56b:5.13	וּבִבְשָׂרָן	ו/ב/בשר	HC/R/Ncmsc/Sp3fp	-	b	und bei ihrem Fleisch	-
 56b:5.14	וּבְאֵימוּרֵיהֶן	ו/ב/אימור	HC/R/Ncmpc/Sp3fp	-	b	und bei ihren Opferteilen	-
 56b:5.28	וּבְאֵימוּרֵיהֶן	ו/ב/אימור	HC/R/Ncmpc/Sp3fp	-	b	und bei ihren Opferteilen	Vergleichsangabe aus Maʾagarim 1813 mit אמור HNcmsa.
+57a:11.4	וְנִסְתַּלֵּק	ו/סלק	HC/VDp3ms	-	p	und er trat zurück	Das נ der Form נסתלק kennzeichnet Nitpael. Subjekt ist Rabbi Tarfon.
 57a:12.3	הִיקַּשְׁתּוֹ	קש	HVhp2ms/Sp3ms	-	p	du hast es gleichgesetzt	Vergleichsangabe aus Maʾagarim 20952 mit נקשׁ HVhp.
 57a:13.21	הֲוָיָה	הויה	HNcfsa	-	o	einen weiteren Bestand	Gemeint ist eine weitere Frist für das Erstgeborene.
+58a:4.12	מוֹדֵי	ידי	AVarmsa	-	p	er stimmt zu	Der Auslaut von מוֹדֵי spricht für das aramäische Partizip im Fragesatz. Die Sewachim-Liste nennt „stimmt zu“.
 58a:11.3	דְּבַצְּרֵיהּ	ד/בצר	ATr/Vpp3ms/Sp3ms	-	p	dass er ihn verkleinerte	-
 58a:13.2	דַּק	דוק	AVqp3ms	-	p	er prüfte genau	-
 58b:5.14	מִשִּׁירַיִם	מן/שיריים	HR/Ncmda	-	b	von den Resten	-
@@ -604,6 +621,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 62a:2.11	מְכוֹנָתוֹ״	מכונה	HNcfsc/Sp3ms	-	q	seinem Fundament	-
 62a:5.32	הֵרִיחוּ	ריח	HVhp3cp	-	p	sie rochen	Vergleichsangabe aus Maʾagarim 30609 mit רוח HVhp.
 62a:5.36	הֵרִיחוּ	ריח	HVhp3cp	-	p	sie rochen	Vergleichsangabe aus Maʾagarim 30609 mit רוח HVhp.
+62a:10.15	שֶׁכָּשֵׁר	ש/כשר	HTr/Aamsa	-	y	dass er geeignet ist	לעבודה bezeichnet die Eignung des Altars für den Dienst. Die Form könnte auch ein statives Perfekt sein.
 62a:11.14	הכהנים	ה/כהן	HTd/Ncmpa	-	s	die Priester	Klammerlesart mit Artikel.
 62a:12.19	נִשְׁתַּרְקוּ	שרק	AVii3mp	-	p	sie ausrutschen	-
 62a:13.14	יִפְחָתֶנּוּ	פחת	HVqi3ms/Sp3ms	-	p	er mache ihn kleiner	-
@@ -627,6 +645,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 64a:6.25	וְהוֹלֵךְ	ו/הלך	HC/Vqrmsa	-	p	und er geht	Bewegung zur Ostseite.
 64a:6.26	לְמִזְרָחוֹ	ל/מזרח	HR/Ncmsc/Sp3ms	-	R	an seine Ostseite	-
 64a:8.11	יִתְעַשְּׁנוּ	עשן	HVti3mp	-	p	sie nehmen Rauchgeruch an	-
+64b:1.16	נַסֵּךְ״	נסך	HVpv2ms	-	p	gieß das Trankopfer aus	אומר לו führt eine direkte Aufforderung ein. Das vorherige לנסך ist ein Infinitiv. Die Sewachim-Liste nennt „ausgießen“.
 64b:8.5	יִמָּצֵה	מצה	HVNi3ms	-	q	es soll ausgepresst werden	-
 64b:8.10	שֶׁהַשְּׁיָרִין	ש/ה/שיריים	HTr/Td/Ncmpa	-	s	dessen Reste	-
 64b:8.12	מִתְמַצִּים	מצה	HVtrmpa	-	p	sie fließen ab	-
@@ -726,6 +745,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 75b:8.13	שֶׁהִתְפִּיסוֹ	ש/תפס	HTr/Vhp3ms/Sp3ms	-	a	das er geweiht hat	-
 75b:8.19	הַפְדּוּ״	פדה	HVhv2mp	-	q	löst aus	Vergleichsangabe aus Maʾagarim 25118 mit פדי HVhv2mp.
 75b:9.10	שקנו	ש/קנה	HTr/Vqp3cp	-	a	was sie erworben haben	Klammerlesart zu שקנוי.
+76a:3.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix nimmt Rav Josef vorweg. ל bleibt vor קמי sichtbar.
 76a:4.6	אוֹתְבִיתֵיהּ	תוב	AVap1cs/Sp3ms	-	p	ich hielt ihm entgegen	-
 76a:5.3	אוֹתְבִיתֵיהּ	תוב	AVap1cs/Sp3ms	-	p	ich hielt ihm entgegen	-
 76a:7.8	בִּרְעִיָּיה	ב/רעייה	HR/Ncfsa	-	b	durch Weidenlassen	Vergleichsangabe aus Maʾagarim 310047 mit ב/רעיה HR/Ncfsa.
@@ -958,6 +978,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 96a:4.7	דַּאֲפִיָּיתָן	ד/אפייה	ATr/Ncfsc/Sp3fp	-	s	deren Backen	Vergleichsangabe aus Maʾagarim 307878 mit ד/אפיה ATr/Ncfsa.
 96b:2.21	אַלְקַפְטָא	אלקפטא	ANcmsd	-	s	ein persischer Würdenträger	Nach Jastrow zu אלקפטא ein Sprichwort über eine flüchtige Bekanntschaft.
 96b:2.22	נַקְטַן	נקט	AVqp3ms/Sp1cp	-	p	er nahm uns an der Hand	-
+96b:2.30	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	zu ihm	Das Ziel des Weggehens ist Rav Scheschet. ל steht vor der Präposition קמי.
 96b:3.16	פָּרְכָא	פרך	AVqrfsa	-	p	sie widerlegt	-
 96b:3.31	וּפָרְכָא	ו/פרך	AC/Vqrfsa	-	p	und sie widerspricht	-
 96b:4.27	אַהַזָּאָה	על/הזאה	AR/Ncfsa	-	b	bei der Besprengung	-
@@ -1043,11 +1064,35 @@ ref	word	lemma	morph	subject	role	gloss	note
 102a:21.15	לַחֲלוּקָּה	ל/ה/חלוקה	HR/Td/Ncfsa	-	b	für die Verteilung	Vergleichsangabe aus Maʾagarim 10723 mit חלקה HNcfsa.
 102a:22.15	לַחֲלוּקָּה	ל/ה/חלוקה	HR/Td/Ncfsa	-	b	für die Verteilung	Vergleichsangabe aus Maʾagarim 10723 mit חלקה HNcfsa.
 102b:5.5	כדקאמר	כ/ד/קא/אמר	AR/Tr/T/Vqrmsa	-	d	wie er sagt	Klammerlesart neben כדקאמרת mit direkter Anrede.
+102b:8.4	נִטְמָא	טמא	HVNp3ms	-	p	er wurde unrein	בינתיים bezeichnet den Eintritt der Unreinheit zwischen zwei Handlungen. Punktierung als Nifal. Die Sewachim-Liste nennt „wurde unrein“.
 102b:9.13	דַּנְתָּהּ	דין	HVqp2ms/Sp3fs	-	p	du hast sie erörtert	Die Punktierung spricht für die zweite Person. Im Satz wäre auch ein Bericht des Sprechers über sich selbst denkbar.
+102b:10.13	שֶׁהוֹרַע	ש/רעע	HTr/VHp3ms	-	p	wo eingeschränkt wurde	כחך ist das Subjekt. Das Hofal beschreibt die Einschränkung des Rechts beim eigenen Speiseopfer. Die Sewachim-Liste nennt „baufällig“.
+102b:10.14	כֹּחֲךָ	כח	HNcmsc/Sp2ms	-	s	dein Recht	Subjekt von הורע ist das Recht des Angesprochenen. Die Sewachim-Liste nennt „Kraft“.
+102b:11.17	שֶׁהוֹרַע	ש/רעע	HTr/VHp3ms	-	p	dass eingeschränkt wurde	Der erste Teil des Vergleichs betrifft das eigene Recht des Sprechers, כחי. Die Sewachim-Liste nennt „baufällig“.
+102b:11.18	כֹּחִי	כח	HNcmsc/Sp1cs	-	s	mein Recht	Das Recht des Sprechers ist Subjekt des passiven הורע. Die Sewachim-Liste nennt „meine Kraft“.
+102b:11.20	הוֹרַע	רעע	HVHp3ms	-	p	wurde eingeschränkt	Der mit כך eingeleitete zweite Teil betrifft כחך, das Recht des Gegenübers. Die Sewachim-Liste nennt „baufällig“.
+102b:11.21	כֹּחֶךָ	כח	HNcmsc/Sp2ms	-	s	dein Recht	Subjekt von הורע ist das Recht des Angesprochenen. Die Sewachim-Liste nennt „Kraft“.
+102b:14.5	שֶׁהוֹרַע	ש/רעע	HTr/VHp3ms	-	p	wo eingeschränkt wurde	Das Hofal bezieht sich auf כחי beim eigenen Speiseopfer. Die Sewachim-Liste nennt „baufällig“.
+102b:14.6	כֹּחִי	כח	HNcmsc/Sp1cs	-	s	mein Recht	Das Recht des Sprechers ist Subjekt des passiven הורע. Die Sewachim-Liste nennt „meine Kraft“.
+102b:15.9	שֶׁהוֹרַע	ש/רעע	HTr/VHp3ms	-	p	dass eingeschränkt wurde	כחך nennt im ersten Teil des Vergleichs das Recht des Gegenübers. Die Sewachim-Liste nennt „baufällig“.
+102b:15.10	כֹּחֶךָ	כח	HNcmsc/Sp2ms	-	s	dein Recht	Subjekt von הורע ist das Recht des Angesprochenen. Die Sewachim-Liste nennt „Kraft“.
+102b:15.12	הוֹרַע	רעע	HVHp3ms	-	p	wurde eingeschränkt	Nach כך bezeichnet כחי das entsprechende Recht des Sprechers. Die Sewachim-Liste nennt „baufällig“.
+102b:15.13	כֹּחִי	כח	HNcmsc/Sp1cs	-	s	mein Recht	Das Recht des Sprechers ist Subjekt des passiven הורע. Die Sewachim-Liste nennt „meine Kraft“.
+102b:18.14	שֶׁהוֹרַע	ש/רעע	HTr/VHp3ms	-	p	wo eingeschränkt wurde	Die Einschränkung des Rechts betrifft hier das Friedensopfer. Die Sewachim-Liste nennt „baufällig“.
+102b:18.15	כֹּחֲךָ	כח	HNcmsc/Sp2ms	-	s	dein Recht	Subjekt von הורע ist das Recht des Angesprochenen. Die Sewachim-Liste nennt „Kraft“.
+102b:19.6	הוֹרַע	רעע	HVHp3ms	-	p	wurde eingeschränkt	כחי ist Subjekt des Hofals. Der Sprecher verweist auf seine Frauen und Sklaven. Die Sewachim-Liste nennt „baufällig“.
+102b:19.7	כֹּחִי	כח	HNcmsc/Sp1cs	-	s	mein Recht	Das Recht des Sprechers ist Subjekt des passiven הורע. Die Sewachim-Liste nennt „meine Kraft“.
 102b:21.3	יוֹם	יום	HNcmsa	-	g	des Tages	טבול יום bezeichnet denjenigen, der nach dem Tauchbad noch den Abend abwartet.
 102b:21.4	קוּלָּיו	קול	HNcmpc/Sp3ms	-	s	seine leichteren Fälle	-
 102b:21.5	וַחֲמוּרָיו	ו/חמור	HC/Aampc/Sp3ms	-	s	und seine schwereren Fälle	Wortspiel mit den Schlüssen vom Leichteren auf das Schwerere.
+102b:23.6	שֶׁהוֹרַע	ש/רעע	HTr/VHp3ms	-	p	wo eingeschränkt wurde	Der Sprecher führt die Beschränkung seines Rechts beim Sündopfer an. Die Sewachim-Liste nennt „baufällig“.
+102b:23.7	כֹּחִי	כח	HNcmsc/Sp1cs	-	s	mein Recht	Das Recht des Sprechers ist Subjekt des passiven הורע. Die Sewachim-Liste nennt „meine Kraft“.
+102b:24.6	שֶׁהוֹרַע	ש/רעע	HTr/VHp3ms	-	p	dass eingeschränkt wurde	Im ersten Teil des Vergleichs ist כחך Subjekt des Hofals. Die Sewachim-Liste nennt „baufällig“.
+102b:24.7	כֹּחֲךָ	כח	HNcmsc/Sp2ms	-	s	dein Recht	Subjekt von הורע ist das Recht des Angesprochenen. Die Sewachim-Liste nennt „Kraft“.
+102b:24.9	הוֹרַע	רעע	HVHp3ms	-	p	wurde eingeschränkt	Der mit כך eingeleitete Vergleich bezieht sich nun auf כחי. Die Sewachim-Liste nennt „baufällig“.
+102b:24.10	כֹּחִי	כח	HNcmsc/Sp1cs	-	s	mein Recht	Das Recht des Sprechers ist Subjekt des passiven הורע. Die Sewachim-Liste nennt „meine Kraft“.
 103a:12.24	אָשֹׁם	אשם	HVqa	-	q	sich gewiss verschulden	-
+103a:12.28	שֶׁבָּא	ש/בוא	HTr/Vqrmsa	-	p	was hereinkommt	כל שבא bezeichnet allgemein die aus Sündopfern und Schuldopfern stammenden Beträge. Die Form ist auch als Perfekt möglich.
 103a:12.33	יִלָּקַח	לקח	HVNi3ms	-	p	es soll gekauft werden	-
 103a:17.12	סִימַאי	סימאי	HNp	-	n	Simai	-
 103b:6.25	עוֹרָן	עור	HNcmsc/Sp3fp	-	B	ihrer Haut	-
@@ -1058,6 +1103,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 104a:3.31	יַפְשִׁיטֶנּוּ	פשט	HVhi3ms/Sp3ms	-	p	er soll ihm die Haut abziehen	-
 104a:6.4	הוּרְצָה	רצה	HVHp3ms	-	q	es wurde angenommen	-
 104a:8.9	הוּרְצָה	רצה	HVHp3ms	-	q	es wurde angenommen	-
+104a:9.5	נִטְמָא	טמא	HVNp3ms	-	p	wurde unrein	בשר ist Subjekt. Die Punktierung spricht wie beim folgenden נפסל für Nifal. Die Sewachim-Liste nennt „wurde unrein“.
 104a:18.18	כְּשֶׁהִתִּירוֹ	כ/ש/נתר	HR/Tr/Vhp3ms/Sp3ms	-	p	wenn er es erlaubt hat	Subjekt ist der Sachverständige.
 104b:7.8	וּפְשַׁטְנָא	ו/פשט	AC/Vqp1cs	-	p	und ich löste die Frage	-
 104b:9.17	וּבְלִינָה	ו/ב/לינה	HC/R/Ncfsa	-	b	und durch Übernachten	-
@@ -1070,12 +1116,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 105a:9.24	לְיטַמֵּא	ל/טמא	HR/Vpc	-	I	Unreinheit zu übertragen	Infinitiv nach סופן beziehungsweise סופה. Das zusätzliche י ist ungewöhnlich.
 106a:6.13	וּמִשֶּׁנַּעֲשִׂין	ו/מן/ש/עשה	HC/R/Tr/VNrmpa	-	D	und sobald sie zu Asche werden	-
 106a:6.14	אֵפֶר	אפר	HNcmsa	-	y	Asche	Prädikatsnomen nach נעשין.
+106b:8.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix nimmt Rava vorweg. ל gibt die Richtung an.
 106b:12.6	דָּמֶיהָ	דמים	HNcmpc/Sp3fs	-	o	ihren Gegenwert	Das Suffix bezeichnet den Gegenstand, für den der Gegenwert gezahlt wird. Die Sewachim-Liste nennt „ihr Gegenwert“ als Formvorschlag.
 106b:13.11	מִכְּלָלָן	מן/כלל	HR/Ncmsc/Sp3fp	-	b	von ihrer allgemeinen Regel	-
 107a:10.18	מִ״לַּעֲשׂוֹת	מן/ל/עשה	HR/R/Vqc	-	q	aus „zu tun“	-
 107a:13.18	יִשְׁחָט״	שחט	HVqi3ms	-	q	er schlachtet	-
 107a:14.19	מִ״זֶּה	מן/זה	HR/Pdxms	-	q	aus „dies“	-
 107a:15.17	יִשְׁחָט״	שחט	HVqi3ms	-	q	er schlachtet	-
+108a:12.10	נִטְמָא	טמא	HVNp3ms	-	p	wurde unrein	Nach ואחר כך ist das Fleisch das neue Subjekt. Die Punktierung stützt Nifal. Die Sewachim-Liste nennt „wurde unrein“.
 108a:13.3	כְּשֶׁנִּטְמָא	כ/ש/טמא	HR/Tr/VNp3ms	-	D	als es unrein wurde	-
 108b:8.3	מִדְּהַאי	מן/ד/האי	AR/Tr/Pdxms	-	b	daraus, dass dieses	-
 108b:8.28	מִ״דָּם	מן/דם	HR/Ncmsa	-	q	aus „Blut“	-

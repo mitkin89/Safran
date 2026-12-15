@@ -41,6 +41,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 2b:1.6	אִיַּיתַּרִי	יתר	AVip3mp	-	p	es blieben übrig	תרי nennt die zwei verbleibenden Ausdrücke für die Auslegung.
 2b:8.12	חוֹרִין	חורין	HNcmpa	-	F	frei	Rechtsstatus in Verbindung mit בן oder בת. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
 2b:9.8	חוֹרִין	חורין	HNcmpa	-	F	frei	Rechtsstatus in Verbindung mit בן oder בת. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
+2b:12.19	שֶׁבָּא	ש/בוא	HTr/Vqrmsa	-	p	wie er kommt	כדרך leitet den Vergleich des Sehens und Gesehenwerdens ein. Beide Formen von בא bezeichnen den gewöhnlichen Vorgang.
 2b:13.10	חוֹרִין	חורין	HNcmpa	-	F	frei	Rechtsstatus in Verbindung mit בן oder בת.
 2b:15.17	חוֹרִין	חורין	HNcmpa	-	F	frei	Rechtsstatus in Verbindung mit בן oder בת. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
 2b:16.11	חוֹרִין	חורין	HNcmpa	-	F	frei	Rechtsstatus in Verbindung mit בן oder בת. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
@@ -84,9 +85,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 5b:17.16	נִגְנָז	גנז	HVNrmsa	-	p	wird verwahrt	-
 5b:20.5	רִפְיוֹן	רפיון	HNcmsc	-	B	Erschlaffen der	-
 5b:20.12	מְרַפִּין	רפה	HVprmpa	-	p	sie entmutigen	ידי עם יהודה wörtlich die Hände des Volkes.
+6a:1.4	שֶׁהִתְנַדֵּב	ש/נדב	HTr/Vtp3ms	-	p	der freiwillig spendete	גוי ist das Subjekt. נדבה nennt die bereits angebotene Gabe für den Tempel. Die Arachin-Liste nennt „freiwillig geben“.
 6a:4.25	עָקַרְנָא	עקר	AVqrmsa	1cs	p	ich versetze	טורי ist das Objekt der Rede des Herrschers.
 6a:4.26	טוּרֵי״	טור	ANcmpa	-	o	Berge	Objekt der Ankündigung עקרנא.
 6a:5.15	הִפְרִישָׁהּ	פרש	HVhp3ms/Sp3fs	-	p	er sonderte sie aus	-
+6a:6.3	שֶׁהִתְנַדֵּב	ש/נדב	HTr/Vtp3ms	-	p	der freiwillig stiftete	Der Stifter hat einen Balken mit einer Inschrift gegeben. Das Verb hat ein direktes Objekt. Die Arachin-Liste nennt „freiwillig geben“.
 6a:6.14	הִפְרַשְׁתִּיהָ״	פרש	HVhp1cs/Sp3fs	-	p	ich habe sie ausgesondert	-
 6a:10.13	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie auszuwechseln	Die Aussage betrifft die für die Armen bestimmte Münze. Vergleichsangabe aus Maʾagarim 33356 mit שׁני HVpc.
 6a:11.13	בְּעֵינַאּ	ב/עין	AR/Ncfsc/Sp3fs	-	d	in ihrer ursprünglichen Form	Es geht um dieselbe Münze. Der Punkt im Alef weist auf das Suffix.
@@ -94,8 +97,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 6a:15.33	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie auszuwechseln	Die Aussage betrifft die für die Armen bestimmte Münze. Vergleichsangabe aus Maʾagarim 33356 mit שׁני HVpc.
 6a:16.12	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie auszuwechseln	Die Aussage betrifft die für die Armen bestimmte Münze. Vergleichsangabe aus Maʾagarim 33356 mit שׁני HVpc.
 6a:16.17	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie auszuwechseln	Die Aussage betrifft die für die Armen bestimmte Münze. Vergleichsangabe aus Maʾagarim 33356 mit שׁני HVpc.
+6b:2.4	שֶׁהִתְנַדֵּב	ש/נדב	HTr/Vtp3ms	-	p	der freiwillig stiftete	Der Relativsatz bezeichnet den Stifter eines Leuchters oder einer Lampe für die Synagoge. Die Arachin-Liste nennt „freiwillig geben“.
 6b:2.11	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie anders zu verwenden	Gegenstand ist eine Stiftung für die Synagoge. Vergleichsangabe aus Maʾagarim 33356 mit שׁני HVpc.
 6b:2.43	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie anders zu verwenden	Gegenstand ist eine Stiftung für die Synagoge.
+6b:3.8	שֶׁהִתְנַדֵּב	ש/נדב	HTr/Vtp3ms	-	p	der freiwillig stiftete	Der Relativsatz bezeichnet den Stifter eines Leuchters oder einer Lampe für die Synagoge. Die Arachin-Liste nennt „freiwillig geben“.
 6b:3.20	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie anders zu verwenden	Gegenstand ist eine Stiftung für die Synagoge.
 6b:3.25	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie anders zu verwenden	Gegenstand ist eine Stiftung für die Synagoge. Vergleichsangabe aus Maʾagarim 33356 mit שׁני HVpc.
 6b:6.1	שַׁעַזְרַק	שעזרק	ANp	-	s	Schaasrak	Eigenname des arabischen Stifters. Umschrift unsicher.
@@ -220,6 +225,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 13b:15.29	מְקַטְּטִי	קטט	AVprmpa	-	p	sie verzieren den Gesang	Der Vergleich betrifft die stimmliche Ausführung. Die genaue Art des Singens ist unsicher.
 13b:15.32	צֹעֲרֵי״	צער	HNcmpc	-	q	die Bedränger der	Wortspiel mit den jungen Sängern, die den Leviten durch ihre Stimme zusetzen. Vergleichsangabe aus Maʾagarim 27876 mit צער HVqr.
 13b:20.14	מַעֲרִיךְ	ערך	HVhrmsa	-	p	legt den Gelübdewert fest	Der Handelnde übernimmt die Verpflichtung nach dem festgelegten Wertsatz.
+14a:1.5	לַן	ל	AR/Sp1cp	-	i	uns	In קמשמע לן bezeichnet die Endung an ל die Adressaten der Belehrung. Die Arachin-Liste nennt „uns“.
 14a:2.14	מַיְירֵי	ארי	AVarmsa	-	p	er spricht davon	Afel nach der lokalen Formtabelle zu Siegal S. 319.
 14a:3.14	מִקְדָּישׁ	קדש	AVqc	-	I	heilig sein	Der Infinitiv nimmt קדישי vorweg. Die Stammbestimmung ist unsicher.
 14a:3.16	דְּקַדִּישִׁי	ד/קדש	ATr/Vqsmpa	-	p	dass sie heilig sind	-
@@ -271,6 +277,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 16a:15.18	מְעִיל	מעיל	HNcmsa	-	s	das Obergewand	-
 16a:17.20	מְעִיל	מעיל	HNcmsa	-	s	das Obergewand	-
 16a:18.14	בַּקׇּרְבָּנוֹת	ב/ה/קרבן	HR/Td/Ncmpa	-	b	bei den Opfern	-
+16b:2.27	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	unterscheidet sich	מה נשתנה fragt nach der Sonderstellung des Aussätzigen, der abgesondert wohnen muss. Das נ kennzeichnet Nitpael. Die Arachin-Liste nennt „hat sich geändert“.
+16b:3.7	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	unterscheidet sich	Die Frage betrifft hier die zwei Vögel zur Reinigung des Aussätzigen. Die Form mit נ ist Nitpael. Die Arachin-Liste nennt „hat sich geändert“.
 16b:3.22	פַּטִּיט	פטיט	HNcmsa	-	g	eines Schwätzers	Vgl. Jastrow zu פטיט für die Wortwiederholung.
 16b:3.28	פַּטִּיט	פטיט	HNcmsa	-	g	eines Zwitscherers	Die zweite Verwendung des Wortspiels bezieht sich auf den Vogel.
 16b:4.12	יִסְטְרֶנּוּ	סטר	HVqi3ms/Sp3ms	-	p	er soll ihn ohrfeigen	Mit לא verneint. Vergleichsangabe aus Maʾagarim 21739 mit סטר HVqi3mp.
@@ -293,9 +301,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 17b:2.6	אִיתְרַבּוֹ	רבי	AVip3mp	-	p	sie wurden einbezogen	-
 17b:9.24	בְּמָכוּתוֹ	ב/מכות	HR/Ncfsc/Sp3ms	-	d	in seiner Armut	Von מך, arm. Der Fall betrifft Armut von Anfang bis Ende.
 18a:1.13	נִתְפַּתֵּחַ	פתח	HVDp3ms	-	p	er wurde wieder sehend	-
+18a:1.15	וְנִשְׁתַּטָּה	ו/שטה	HC/VDp3ms	-	p	und er verlor den Verstand	Das Nitpael bezeichnet den Wechsel vom Zustand שפוי zur Geisteskrankheit. ונשתפה bezeichnet die Genesung. Die Arachin-Liste nennt „und er verlor den Verstand“.
 18a:3.30	עֵידָיו	עד	HNcmpc/Sp3ms	-	o	seine Zeugen	Vergleichsangabe aus Maʾagarim 23182 mit עוד HVq.
 18a:4.12	עֵידָיו	עד	HNcmpc/Sp3ms	-	o	seine Zeugen	Vergleichsangabe aus Maʾagarim 23182 mit עוד HVq.
 18a:7.11	כְּשֶׁהָיְתָה	כ/ש/היה	HR/Tr/Vqp3fs	-	D	als sie war	-
+18a:8.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	In ותיפוק ליה markiert das Suffix denjenigen, für den sich das Ergebnis bereits aus dem Fall des Schiffes ergeben müsste. Die Arachin-Liste nennt „ihm“.
 18a:11.5	הִקַּשְׁיתָּ	קשש	HVhp2ms	-	p	du hast gleichgesetzt	Vergleich zwischen Geldwert und Gelübdewert. Wurzelansatz unsicher.
 18b:2.14	וְ״רִאשׁוֹן״	ו/ראשון	HC/Aomsa	-	q	und „erster“	-
 18b:2.16	שְׁבִיעִי״	שביעי	HAomsa	-	q	siebter	-
@@ -343,6 +353,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 20a:24.6	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
 20a:24.7	חֶצְיִי	חצי	HNcmsc/Sp1cs	-	g	meiner Hälfte	-
 20a:24.10	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+20a:30.7	הִתְנַדֵּב	נדב	HVtp3ms	-	p	er spendete freiwillig	שלא verneint die übliche Art der Spende. Das finite Verb steht vor dem Partizip המתנדבים. Die Arachin-Liste nennt „freiwillig geben“.
 20a:30.11	אוֹרְחֵיהּ	אורחא	ANcmsc/Sp3ms	-	y	seine Gewohnheit	Gemeint ist das übliche Verhalten eines Spenders.
 20a:30.12	לְאִיתְנַדּוֹבֵי	ל/נדב	AR/VPc	-	I	freiwillig zu geloben	-
 20a:30.16	לְאִיתְנַדּוֹבֵי	ל/נדב	AR/VPc	-	I	freiwillig zu geloben	-
@@ -350,12 +361,15 @@ ref	word	lemma	morph	subject	role	gloss	note
 20b:1.15	אִישְׁתַּעְבּוֹדֵי	שעבד	AVPc	-	I	haften	Verstärkender Infinitiv vor אישתעבוד.
 20b:1.16	אִישְׁתַּעְבּוּד	שעבד	AVPp3mp	-	p	sie haften	נכסי bezeichnet das haftende Vermögen. Die Schreibung der Pluralendung ist ungewöhnlich.
 20b:3.11	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Das Gelübde verpflichtet den Sprecher, den Wert dieses Ochsen für ein Brandopfer aufzuwenden. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+20b:4.11	נִגְנַב	גנב	HVNp3ms	-	p	er wurde gestohlen	Der Stier ist Subjekt. Im ersten Fall fehlt עלי und damit die Ersatzpflicht. Die Arachin-Liste nennt „Dieb“.
+20b:4.25	נִגְנַב	גנב	HVNp3ms	-	p	er wurde gestohlen	Nach der Zusage mit עלי besteht bei Diebstahl Ersatzpflicht. נגנב steht parallel zu מת. Die Arachin-Liste nennt „Dieb“.
 20b:5.2	אַלִּימָא	אלים	AAafsa	-	y	stärker	Die Vergleichsgröße folgt mit מן.
 20b:5.6	דְּמֵי״	דמים	HNcmpc	-	q	„Wert von“	דמי wird als Bestandteil einer Gelübdeformel zitiert. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
 20b:5.10	דְּמֵי״	דמים	HNcmpc	-	q	„Wert von“	דמי wird als Bestandteil einer Gelübdeformel zitiert. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
 20b:6.4	דְּמֵי״	דמים	HNcmpc	-	q	„Wert von“	דמי wird als Bestandteil einer Gelübdeformel zitiert. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
 20b:6.8	דְּמֵי״	דמים	HNcmpc	-	q	„Wert von“	דמי wird als Bestandteil einer Gelübdeformel zitiert. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
 20b:6.11	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Für das Brandopfer ist hier der Geldwert des Ochsen bestimmt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+20b:6.21	נִגְנַב	גנב	HVNp3ms	-	p	er wurde gestohlen	Hier ist der Stier selbst ungeweiht. Die Verpflichtung betrifft seinen Wert. Die Arachin-Liste nennt „Dieb“.
 20b:7.4	דְּמֵי״	דמים	HNcmpc	-	q	„Wert von“	דמי wird als Bestandteil einer Gelübdeformel zitiert. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
 20b:7.7	יִקְדַּישׁ	קדש	HVqi3ms	-	p	er soll heilig werden	Der Ochse wird seinem Wert nach geweiht. Vergleichsangabe aus Maʾagarim 28422 mit קדשׁ HVqi.
 20b:10.19	נְתָצוֹ	נתץ	HVqp3ms/Sp3ms	-	p	er riss es ab	Vergleichsangabe aus Maʾagarim 21179 mit נתץ HVqp3ms.
@@ -403,8 +417,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 23b:1.6	קַבְּלָן	קבלן	HNcmsa	-	Thema	selbstschuldnerischer Bürge	-
 23b:3.8	קַבְּלָן	קבלן	HNcmsa	-	Thema	selbstschuldnerischer Bürge	-
 23b:5.6	גרשה	גרש	AVpp3ms/Sp3fs	-	p	er entließ sie	Unpunktierte Klammerlesart vor מגרשה. Der Anschluss an קא ist unsicher.
+23b:5.14	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frage wird Rav Pappa vorgelegt. Das ל vor קמי markiert die Richtung.
 23b:5.28	נִיחַשֵּׁיב	חשב	AVpi3ms	-	p	er soll aufzählen	Vergleich des Lehrers mit einem Händler.
 24a:5.13	דְּמֹשֵׁיל	ד/שאל	ATr/Varmsa	-	a	der ausleiht	ליה bezeichnet den Empfänger.
+24a:6.12	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Nach אתא bezeichnet die Verbindung das Ziel des Kommens. Das Suffix verweist auf Rav Jemar.
 24a:7.15	זבין	זבן	AVqp3ms	-	p	er verkaufte	Variante zu מזבין. Bei der unpunktierten Kurzform ist auch die Deutung als Partizip möglich.
 24a:10.16	הַהֶקְדֵּישׁוֹת	ה/הקדש	HTd/Ncmpa	-	g	der Weihgaben	-
 24b:1.7	קָהָדְרָא	קא/הדר	AT/Vqrfsa	-	p	sie fällt zurück	Die Frage betrifft die Rückkehr des Feldes zu seinen Eigentümern.
@@ -453,11 +469,13 @@ ref	word	lemma	morph	subject	role	gloss	note
 28a:5.14	לַחְרֵים	חרם	AVai3ms	-	p	er soll dem Bann weihen	-
 28a:5.18	לַיחְרְמֵיהּ	חרם	AVai3ms/Sp3ms	-	p	er soll es dem Bann weihen	-
 28a:6.14	בְּדִיסְתּוּרָן	ב/דיסתורן	AR/Ncmsa	-	b	mit Pachtarbeit	Ersatz für eigenen Grundbesitz. Vgl. Jastrow zu דיסתורא. Die genaue Vertragsform ist unsicher.
+28a:6.25	מְטַלְטְלִין	מטלטלין	HNcmpa	-	Thema	bewegliche Güter	Nach אבל steht die Vermögensart als eigenes Thema. Das Suffix in ליחרמינהו nimmt sie wieder auf.
 28a:6.26	לַיחְרְמִינְהוּ	חרם	AVai3ms/Sp3mp	-	p	er soll sie dem Bann weihen	-
 28a:14.8	שֶׁחֲרָמִין	ש/חרם	HTr/Ncmpa	-	s	weil die Bannweihen	-
 28a:14.15	מַחְרְמִי	חרם	AVarmpa	-	p	sie weihen dem Bann	-
 28a:14.24	לַיחְרְמֻי	חרם	AVai3mp	-	p	sie sollen dem Bann weihen	-
 28a:15.10	לַחְרֵים	חרם	AVai3ms	-	p	er soll dem Bann weihen	-
+28a:17.7	מְטַלְטְלִין	מטלטלין	HNcmpa	-	o	bewegliche Güter	Objekt zu החרים. נותנן greift die Güter mit einem Pluralsuffix auf.
 28b:3.14	מִלְּבַד	מלבד	HR	-	q	außer	-
 28b:4.22	דְּחוּלְפָּנָא	ד/חולפנא	ATr/Np	-	g	von Chulfana	Personenname nach משמיה.
 28b:8.4	בִּילְוָטִי	בילוטי	ANp	-	N	Bilwati	-
@@ -468,6 +486,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 29a:10.7	נֵפֵיךְ	הפך	AVqi1cp	-	p	wir sollten umkehren	Gegenvorschlag zur Angleichung von Mischna und Baraita.
 29a:10.27	וְתָנֵיתוּ	ו/תני	AC/Vqp2mp	-	p	und ihr lehrtet	-
 29a:11.3	דְּאַחְרְמִינְהוּ	ד/חרם	ATr/Vap3ms/Sp3mp	-	a	der sie dem Bann weihte	Das Suffix nimmt das Vermögen vorweg.
+29a:11.7	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Mann aus Pumbedita kommt zu Rav Jehuda. Das Suffix an קמי weist auf diesen voraus.
 29a:17.8	חֲרָמִין	חרם	HNcmpa	-	g	der Bannweihen	-
 29a:19.14	דְּחוּצָה	ד/חוץ	ATr/Ncmsa	-	g	außerhalb	Mit לארץ als Angabe für das Ausland. Vergleichsangabe aus Maʾagarim 10121 mit חוץ HNcmsa.
 29a:19.16	כְּמִטַּלְטְלֵי	כ/מטלטלין	AR/Ncmpc	-	Vergleich	wie bewegliches Gut aus	-
@@ -491,6 +510,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 30b:16.13	מִ״כֶּסֶף	מן/כסף	HR/Ncmsc	-	q	aus „Geld des“	-
 30b:19.15	מִשֶּׁיָּצְאָה	מן/ש/יצא	HR/Tr/Vqp3fs	-	D	nachdem sie herausgegangen war	Subjekt ist der Stein.
 30b:20.25	יַעַר	יער	HNcmsa	-	Thema	Wald	-
+30b:22.21	הוֹרַע	רעע	HVHp3ms	-	p	wurde geschwächt	כחו ist Subjekt der Hofalform. Gemeint ist die eingeschränkte Rechtsstellung des Verkäufers beim Rückkauf. Die Arachin-Liste nennt „baufällig“.
+30b:22.22	כֹּחוֹ	כוח	HNcmsc/Sp3ms	-	s	sein Recht	הורע ist passiv. Subjekt ist die Rechtsstellung des Betroffenen.
+30b:23.6	שֶׁהוֹרַע	ש/רעע	HTr/VHp3ms	-	p	dass sie geschwächt wurde	הואיל ש begründet die Regel mit der schwächeren Stellung dessen, der sein Erbfeld geweiht hat. Die Arachin-Liste nennt „baufällig“.
+30b:23.7	כֹּחוֹ	כוח	HNcmsc/Sp3ms	-	s	sein Recht	כחו ist Subjekt des Hofals im Begründungssatz.
 31a:7.17	לְמֵעֵת	ל/מן/עת	HR/R/Ncfsa	-	D	von einem Zeitpunkt an	למעת לעת meint eine vollständige Zeitspanne.
 31a:8.8	מִ״תְּמִימָה״	מן/תמים	HR/Aafsa	-	q	aus „vollständig“	-
 31a:9.15	שְׁנַת	שנה	HNcfsc	-	c	das Jahr des	-
@@ -535,8 +558,12 @@ ref	word	lemma	morph	subject	role	gloss	note
 33a:9.24	וּבְגִרְעוֹן	ו/ב/גירעון	HC/R/Ncmsc	-	b	und mit Abzug von	-
 33a:11.9	לְמַקְדִּישׁ	ל/קדש	HR/Vhrmsa	-	b	für jemanden, der weiht	-
 33a:12.10	אִיחֲלֵיט	חלט	AVip3ms	-	p	es fiel endgültig zu	ללוקח nennt den Käufer.
+33a:14.10	הוֹרַע	רעע	HVHp3ms	-	p	wurde geschwächt	כחו ist Subjekt. Beim Leviten steht die Weihe des Feldes dem Verkauf gegenüber. Die Arachin-Liste nennt „baufällig“.
+33a:14.19	שֶׁהוֹרַע	ש/רעע	HTr/VHp3ms	-	p	dass sie geschwächt wurde	Die Schlussfrage bezieht sich auf die Rechtsstellung eines Israeliten bei der Weihe des Feldes. Die Arachin-Liste nennt „baufällig“.
 33a:16.5	מִמְכָּריוֹ	ממכר	HNcmpc/Sp3ms	-	s	seine Verkäufe	Wortspiel mit dem vorausgehenden ממכר. Die Schreibung mit zusätzlichem Jod ist auffällig. Vergleichsangabe aus Maʾagarim 17816 mit מִמְכָּר .
 33a:20.10	אִיחֲלֵט	חלט	AVip3ms	-	p	es fiel endgültig zu	ללוקח nennt den Käufer.
+33b:9.14	הוֹרַע	רעע	HVHp3ms	-	p	wurde geschwächt	In der Gegenüberstellung von Levit und Israelit bildet הורע כחו das Gegenstück zu יפה כחו. Die Arachin-Liste nennt „baufällig“.
+33b:9.15	כֹּחוֹ	כוח	HNcmsc/Sp3ms	-	s	sein Recht	Der Gegensatz zum Leviten betrifft die Einschränkung seines Rechts.
 33b:14.18	בְּדִלְוִיִּם	ב/ד/לוי	AR/Tr/Np	-	b	bei dem der Leviten	Ergänzt ist der Besitz der Leviten.
 33b:18.10	לַצְּמִיתוּת״	ל/ה/צמיתות	HR/Td/Ncfsa	-	q	für immer	-
 34a:1.5	לְמִיסְתְּרִינְהוּ	ל/סתר	AR/Vqc/Sp3mp	-	I	sie niederzureißen	-

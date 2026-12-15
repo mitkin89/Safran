@@ -59,7 +59,9 @@ def export(db, directory):
     reasons.update({tuple(r[1:4]):r[-1] for r in review})
     counts = dict(db.execute('SELECT analyse_id,count(*) FROM lesart GROUP BY analyse_id'))
     sizes = {tuple(r[:3]):counts[r[3]] for r in db.execute(
-        'SELECT blatt,segment,wort_nr,analyse_id FROM stelle WHERE traktat_id=? ORDER BY id',(tid,))}
+        """SELECT s.blatt,s.segment,s.wort_nr,COALESCE(q.analyse_id,s.analyse_id)
+           FROM stelle s LEFT JOIN quellenpruefung q USING(traktat_id,blatt,segment,wort_nr)
+           WHERE s.traktat_id=? ORDER BY s.id""",(tid,))}
     if db.execute('SELECT count(*) FROM gegenpruefung').fetchone()[0]!=len(sizes):
         raise ValueError('Missing audit entries')
     if len(sizes)!=total-excluded or metadata.keys()!=sizes.keys():

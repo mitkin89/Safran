@@ -155,6 +155,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 11a:2.16	תִּתַּכְשַׁר	כשר	AVii3fs	-	p	sie möge als gültig gelten	-
 11a:3.20	אֵימָא	אמר	AVqv2ms	-	v	nimm an	Leitet תתכשר ein.
 11a:3.21	תִּתַּכְשַׁר	כשר	AVii3fs	-	p	sie möge als gültig gelten	-
+11a:4.14	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	Die Wendung ותיפוק ליה führt einen weiteren Einwand ein. Das Suffix gehört unmittelbar zu ל. Die Menachot-Liste nennt „ihm“.
 11a:7.2	לְהַשְׁווֹת	ל/שוה	HR/Vhc	-	I	um glattzustreichen	-
 11a:7.4	קוֹמֵץ	קמץ	HVqrmsa	-	p	er entnimmt eine Handvoll	-
 11a:16.6	בְּדַפְנֵיהּ	ב/דפנא	AR/Ncfsc/Sp3ms	-	b	an seiner Wand	-
@@ -208,6 +209,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 14b:3.5	גּוּף	גוף	HNcmsa	-	y	Einheit	גוף אחד bezeichnet die Zusammengehörigkeit der beiden Teile. Die Gegenposition lautet שני גופין.
 14b:6.14	דִּמְרַחֲקָן	ד/רחק	ATr/Vqrfpa	-	a	die voneinander entfernt sind	-
 15a:2.12	דְּהַצִּיץ	ד/ה/ציץ	HTr/Td/Ncmsa	-	s	dass das Stirnblatt	-
+15a:3.2	נִטְמָא	טמא	HVNp3ms	-	p	wurde unrein	Eines der Schälchen ist Subjekt. Die Punktierung stützt Nifal. Die Menachot-Liste nennt „wurde unrein“.
 15a:5.14	הַסְּדָרִין	ה/סדר	HTd/Ncmpa	-	B	den Reihen	-
 15a:11.28	דלחם	ד/לחם	HTr/Ncmsa	-	g	des Brots	Variante mit ד nach גלל.
 15a:11.32	דכבשים	ד/כבש	HTr/Ncmpa	-	g	der Lämmer	Variante mit ד nach גלל.
@@ -245,6 +247,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 17a:14.11	אַתְנְיוּהּ	תני	AVap3mp/Sp3ms	-	p	sie lehrten ihn	Die Überlieferer haben ihm die Fassung דברי הכל beigebracht.
 17a:20.3	מִדְּאַפְּקִינְהוּ	מן/ד/נפק	AR/Tr/Vap3ms/Sp3mp	-	b	daraus, dass er sie ausgedrückt hat	-
 18a:3.4	לְמֵימֵר	ל/אמר	AR/Vqc	-	I	um zu sagen	-
+18a:6.19	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	Rabbi Jehuda überlieferte dem Sprecher die Entscheidung פסול.
 18a:10.11	דהדר	ד/הדר	ATr/Vqp3ms	-	p	dass er zurückkehrte	Die danebenstehende Lesart דאהדר hat die kausative Bedeutung „zurückgab“.
 18a:10.16	פַּסְלוּת	פסלות	HNcfsa	-	g	der Ungültigkeit	-
 18b:1.3	נִבְלָלִין	בלל	HVNrmpa	-	p	sie werden vermischt	-
@@ -332,6 +335,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 24b:6.6	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor סְדִינִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 24b:8.14	שְׁלָשְׁתָּן	שלושה	HAcmpc/Sp3fp	-	s	alle drei zusammen	Vergleichsangabe aus Maʾagarim 32916 mit שלושה HNcfsa.
 24b:8.16	בְּבִיסָא	ב/ביסא	AR/Ncfsd	-	b	in eine Schüssel	Vergleichsangabe aus Maʾagarim 4394 mit בסא HNcmsa.
+24b:9.1	נִטְמָא	טמא	HVNp3ms	-	p	wurde unrein	מופרש ist das nachgestellte Subjekt. Die Form ist als Nifal punktiert. Die Menachot-Liste nennt „wurde unrein“.
+24b:9.9	נִטְמָא	טמא	HVNp3ms	-	p	wurde unrein	Hier ist ראשון das Subjekt derselben Nifalform. Die Menachot-Liste nennt „wurde unrein“.
 24b:16.12	אַעִשָּׂרוֹן	א/עשרון	AR/Ncmsa	-	b	für ein Zehntel Efa	Vergleichsangabe aus Maʾagarim 24865 mit עִשָּׂרוֹן.
 25a:9.4	סִימָא	סימא	ANp	-	n	Sima	-
 25a:9.13	סִימָא	סימא	ANp	-	n	Sima	-
@@ -431,9 +436,12 @@ ref	word	lemma	morph	subject	role	gloss	note
 29b:1.4	דְּהֵ״י	ד/הי	ATr/Ncmsa	-	g	des Buchstabens He	-
 29b:1.5	דְּ״הָעָם״	ד/ה/עם	HTr/Td/Ncmsa	-	q	im Wort „das Volk“	-
 29b:1.6	בְּנִיקְבָּא	ב/ניקבא	AR/Ncmsd	-	d	durch ein Loch	-
+29b:1.8	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix nimmt Rabbi Abba vorweg. Das erste ל gibt die Richtung an.
 29b:1.14	מִשְׁתַּיַּיר	שייר	AVirmsa	-	p	übrig bleibt	-
 29b:2.13	דְּ״וַיַהֲרֹג״	ד/ו/הרג	HTr/C/Vqw3ms	-	q	im Wort „und er tötete“	-
 29b:2.14	בְּנִיקְבָּא	ב/ניקבא	AR/Ncmsd	-	d	durch ein Loch	-
+29b:2.16	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rabbi Sera wird als Ziel des Kommens genannt. ל steht vor קמי.
+29b:3.42	לִדְרוֹשׁ	ל/דרש	HR/Vqc	-	I	auszulegen	עתיד leitet die Infinitivkonstruktion über die künftigen Auslegungen Rabbi Akivas ein.
 29b:3.47	תִּילִּין	תל	HNcmpa	-	o	ganze Haufen	-
 29b:3.48	תִּילִּין	תל	HNcmpa	-	o	ganze Haufen	-
 29b:4.11	לַאֲחוֹרֶךָ	ל/אחור	HR/Ncmsc/Sp2ms	-	R	nach hinten	Vergleichsangabe aus Maʾagarim 1031 mit אָחוֹר.
@@ -454,8 +462,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 29b:11.6	בְּהֵ״י	ב/הי	HR/Ncmsa	-	b	mit dem Buchstaben He	-
 29b:12.19	חֵן״	חן	HNcmsa	-	o	Gunst	-
 29b:12.32	תָּאגָא	תאגא	ANcmsd	-	s	ein Krönchen	-
+29b:14.25	יְתַקֵּן	תקן	HVpi3ms	-	p	er soll berichtigen	Die Punktierung יְתַקֵּן zeigt aktives Piel. Gemeint ist die Berichtigung von Schreibfehlern in der Torarolle. Die Menachot-Liste nennt „er bereite vor“.
+29b:15.4	יְתַקֵּן	תקן	HVpi3ms	-	p	er soll berichtigen	Die Punktierung יְתַקֵּן zeigt aktives Piel. Gemeint ist die Berichtigung von Schreibfehlern in der Torarolle. Die Menachot-Liste nennt „er bereite vor“.
 29b:16.8	בְּהָהוּא	ב/ההוא	AR/Pdxms	-	b	in jener	-
 29b:16.16	וְאִיתְיְהֵיב	ו/יהב	AC/Vip3ms	-	p	und es wurde zugelassen	-
+29b:17.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix nimmt Rabbi Abba vorweg. ל bezeichnet das Ziel der Vorsprache.
 30a:11.2	סגל״ם	סגלם	HT	-	x	Merkhilfe סגל״ם	-
 30a:12.12	מְשׁוֹטְטוֹת	שוטט	HVprfpa	-	p	sie schweifen umher	-
 31a:6.9	קִנְיָן	קניין	HNcmsa	-	s	ein Eigentumsrecht	-
@@ -503,6 +514,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 34a:5.18	מִשְּׂמָאלָא	מן/שמאלא	AR/Ncmsd	-	R	links	-
 34a:8.9	פַּצִּים	פצים	HNcmsa	-	s	ein Pfosten	-
 34a:9.30	מִעֲטוֹ	מעט	HVpp3ms/Sp3ms	-	p	er beschränkte es	Vergleichsangabe aus Maʾagarim 18200 mit מעט HVpp.
+34a:10.32	שֶׁיִּפְרֹט	ש/פרט	HTr/Vqi3ms	-	p	bis er ausdrücklich nennt	Die Vokale von יִפְרֹט sprechen für Qal. Subjekt ist הכתוב. Die Menachot-Liste nennt „dass er ausdrücklich nennt“.
 34a:15.15	לִיכְתְּבַהּ	כתב	AVqi3ms/Sp3fs	-	p	er soll sie schreiben	-
 34a:15.16	אַאַבְנָא	א/אבנא	AR/Ncfsd	-	R	auf einen Stein	-
 34a:15.17	וְלִיקְבְּעַהּ	ו/קבע	AC/Vqi3ms/Sp3fs	-	p	und er soll sie befestigen	-
@@ -511,6 +523,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 34b:2.6	טַט״	טט	HT	-	q	„Tat“	Als fremdsprachiges Wort für zwei erklärt. Sprachkennung behelfsmäßig.
 34b:2.10	בְּאַפְרִיקִי	ב/אפריקי	HR/Np	-	b	in der Sprache Afrikis	Vergleichsangabe aus Maʾagarim 2677 mit ב/אפריקה HR/Ncfsa.
 34b:4.30	חֲרִיצָן	חריץ	HNcmsc/Sp3fp	-	s	ihre Trennfurche	-
+34b:5.21	לְדַבֵּק	ל/דבק	HR/Vpc	-	I	zusammenzukleben	Nach וצריך bezeichnet der Infinitiv die erforderliche Handlung. Die Menachot-Liste nennt „füge an“.
 34b:6.21	שֶׁטּוֹלֶה	ש/טלה	HTr/Vqrmsa	-	p	dass er ein Stück aufsetzt	Vergleichsangabe aus Maʾagarim 12329 mit ש/טלא HTr/Vqrmsa.
 34b:8.6	בְּחַדְתָּתָא	ב/חדת	AR/Aafpd	-	b	bei neuen Gebetsriemen	-
 35a:4.3	חָרִיץ	חריץ	HNcmsa	-	s	die Trennfurche	-
@@ -579,6 +592,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 39a:5.19	לְגַרְדּוּמָּיו	ל/גרדום	HR/Ncmpc/Sp3ms	-	b	bei seinen Fadenresten	-
 39a:5.21	לְעׇנְבָן	ל/ענב	HR/Vqc/Sp3fp	-	I	sie zu einer Schleife zu binden	-
 39b:1.2	מִיגְּדִיל	גדל	AVirmsa	-	p	er ist geflochten	-
+39b:3.17	וּפוֹתְלֵיהוּ	ו/פתל	HC/Vqv2ms/Sp3ms	-	p	und verdrehe ihn	Der Imperativ setzt עשה fort. Das Suffix verweist auf den geflochtenen Strang. Die Menachot-Liste nennt „und drehe ihn“.
 39b:10.18	דְּמִיפַּטְרוּ	ד/פטר	ATr/Virmpa	-	p	dass sie der Pflicht genügen	-
 40a:2.15	הַמַּתְמִיהִין	ה/תמה	HTd/Vhrmpa	-	B	denen, die Verwunderung erregen	-
 40a:4.13	וּמִפַּרְסְמָא	ו/פרסם	AC/VPrfsa	-	p	und sie wird bekannt	Die Lesart למילתא legt auch eine aktive Konstruktion nahe.
@@ -650,6 +664,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 43a:7.15	וְאַצְלַח	ו/צלח	AC/Vap3ms	-	p	und es gedieh	-
 43a:7.16	עִיסְקַיְיהוּ	עסק	ANcmpc/Sp3mp	-	s	ihre Geschäfte	-
 43b:10.5	שֶׁסִּיבְּבָן	ש/סבב	HTr/Vpp3ms/Sp3fp	-	p	dass er sie umgab	-
+43b:13.7	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	unterscheidet sich	מה נשתנה fragt nach einer Besonderheit der blauen Farbe. Das נ kennzeichnet die Nitpaelbildung. Die Menachot-Liste nennt „hat sich geändert“.
 43b:13.35	דְּמוּת	דמות	HNcfsc	-	s	die Gestalt	-
 43b:16.8	טָבֵי	טב	AAampa	-	a	gute	Mit יומי sind Festtage gemeint.
 43b:16.13	וּמַגְדֵי	ו/מגדא	AC/Ncmpa	-	B	und feine Früchte	-
@@ -657,6 +672,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 44a:2.19	דָּמָיו	דמים	HNcmpc/Sp3ms	-	s	sein Preis	יקרִים bezieht sich auf den hohen Preis des חלזון. Das vorangehende בדמו bezeichnet dagegen sein Blut. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Menachot-Liste nennt „Blut“ als Formvorschlag.
 44a:5.34	סוּלָּם	סולם	HNcmsa	-	s	eine Leiter	-
 44a:6.40	מַנִּיחָתְךָ	נוח	HVhrfsa/Sp2ms	-	p	ich lasse dich gehen	Die Sprecherin verwendet die feminine Form. Vergleichsangabe aus Maʾagarim 19863 mit נוח HVhr.
+44a:7.34	נִדְמוּ	דמה	HVNp3cp	-	p	sie erschienen	Die Schaufäden erschienen ihm wie vier Zeugen. נִדְמוּ ist als Nifal punktiert. Die Menachot-Liste nennt „gleichen“.
 44a:8.4	מניחך	נוח	HVhrmsa/Sp2ms	-	p	ich lasse dich gehen	Maskuline Variante neben der zur Sprecherin passenden Form מניחתך.
 44a:8.5	מַנִּיחָתְךָ	נוח	HVhrfsa/Sp2ms	-	p	ich lasse dich gehen	Die Sprecherin verwendet die feminine Form. Vergleichsangabe aus Maʾagarim 19863 mit נוח HVhr.
 44a:10.12	וְיַעֲשׂוּנִי	ו/עשה	HC/Vqi3mp/Sp1cs	-	p	und sie sollen mich machen	-
@@ -680,6 +696,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 46a:5.24	נַנָּס	ננס	HNp	-	N	Nannas	-
 46a:5.25	וְרַבִּי	ו/רבי	HC/Ncmsa	-	t	und Rabbi	Titel vor dem Namen Akiva.
 46a:11.6	מַכְנִיסָהּ	כנס	HVhrmsa/Sp3fs	-	p	er bringt sie hinein	Der Kontext bezieht die Rückführung auf die Opfergabe mit ihrem Brot.
+46a:13.4	נִטְמָא	טמא	HVNp3ms	-	p	wurde unrein	Vor der Schlachtung wird das Brot unrein. נִטְמָא ist als Nifal punktiert. Die Menachot-Liste nennt „wurde unrein“.
+46a:13.11	נִטְמָא	טמא	HVNp3ms	-	p	wurde unrein	Hier tritt die Unreinheit des Brotes nach der Schlachtung ein. Die Punktierung bleibt Nifal. Die Menachot-Liste nennt „wurde unrein“.
 46a:13.21	מְרַצֶּה	רצה	HVprmsa	-	p	erwirkt Annahme	-
 46a:15.15	תִּיפְּסֵל	פסל	AVii3fs	-	p	sie soll ungültig werden	-
 46b:4.3	נַנָּס	ננס	HNp	-	N	Nannas	-
@@ -719,8 +737,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 50a:15.13	מִחַנַּךְ	חנך	AVPrmsa	-	p	er wird eingeweiht	-
 50a:15.16	מְיקַדֵּישׁ	קדש	AVirmsa	-	p	er wird geheiligt	-
 50a:17.4	זוֹהִי	זוהי	HPdxfs	-	h	dies ist	Feminine Lesart neben זהו zu קטרת.
+50a:18.12	מַקְרֵיב	קרב	HVhrmsa	-	p	er bringt dar	Der erste Teil der Frage nennt den Einzelnen. Das מַקְרֵיב entspricht dem hebräischen Hifil, danach folgt aramäisches מקרבי. Die Menachot-Liste nennt „er bringt dar“.
 50a:18.22	מַקְרְבִי	קרב	AVarmpa	-	p	sie bringen dar	-
 50b:7.16	וְחוֹצֵהוּ	ו/חצה	HC/Vqrmsa/Sp3ms	-	p	und er halbiert es	Vergleichsangabe aus Maʾagarim 11305 mit ו/חצי HC/Vqrmsa.
+50b:8.1	נִטְמָא	טמא	HVNp3ms	-	p	wurde unrein	Subjekt ist die für den Abend bestimmte Hälfte. Die Punktierung stützt Nifal. Die Menachot-Liste nennt „wurde unrein“.
 50b:9.7	וְחוֹצֵהוּ	ו/חצה	HC/Vqrmsa/Sp3ms	-	p	und er halbiert es	Vergleichsangabe aus Maʾagarim 11305 mit ו/חצי HC/Vqrmsa.
 50b:11.6	וְחוֹצֵהוּ	ו/חצה	HC/Vqrmsa/Sp3ms	-	p	und er halbiert es	Vergleichsangabe aus Maʾagarim 11305 mit ו/חצי HC/Vqrmsa.
 50b:11.13	אוֹבְדִין	אבד	HVqrmpa	-	p	gehen verloren	-
@@ -750,10 +770,18 @@ ref	word	lemma	morph	subject	role	gloss	note
 52a:11.6	בַּחֲבִיתִּים	ב/ה/חביתים	HR/Td/Ncmpa	-	b	bei den Pfannenkuchen des Hohepriesters	Vergleichsangabe aus Maʾagarim 9787 mit ב/חביתה HR/Ncfpa.
 52a:11.17	שְׁמִינִי	שמיני	HAomsa	-	s	der Achte	-
 52a:11.18	בַּחֲבִיתִּים	ב/ה/חביתים	HR/Td/Ncmpa	-	b	bei den Pfannenkuchen des Hohepriesters	-
+52a:11.21	דְּמֵת	ד/מות	HTr/Vqp3ms	-	p	dass er gestorben ist	Der Tod des Hohepriesters geht der ausbleibenden Ernennung eines Nachfolgers voraus.
 52a:16.5	מִבִּישׁוּתִין	מן/בישותא	AR/Ncfsc/Sp1cp	-	b	von unseren schlechten Aussagen	-
 52a:16.8	מִטֵּיבוּתִין	מן/טיבותא	AR/Ncfsc/Sp1cp	-	b	von unseren guten Aussagen	-
 52a:17.6	טֵיבוּתִין	טיבותא	ANcfsc/Sp1cp	-	y	eine unserer guten Aussagen	Die Endung wird als Possessivsuffix verstanden. Eine Plurallesung ist ebenfalls möglich.
+52b:1.2	הוּכְפְּלָה	כפל	HVHp3fs	-	p	wurde verdoppelt	Die Frage betrifft die Menge des Weihrauchs. לבונתו ist das weibliche Subjekt. Die Menachot-Liste nennt „eine gerade Anzahl von Bechern“.
+52b:1.3	לְבוֹנָתוֹ	לבונה	HNcfsc/Sp3ms	-	s	sein Weihrauch	Das feminine הוכפלה fragt nach der Verdoppelung der Weihrauchmenge. Maʾagarim 15546. Die Menachot-Liste nennt „Weihrauch“.
+52b:1.9	שֶׁהוּכְפְּלָה	ש/כפל	HTr/VHp3fs	-	p	dass sie verdoppelt wurde	Das Hofal bezieht sich hier auf die Menge des Feinmehls, סלתו. Die Menachot-Liste nennt „eine gerade Anzahl von Bechern“.
+52b:1.10	סׇלְתּוֹ	סלת	HNcfsc/Sp3ms	-	s	sein Feinmehl	Das feminine Hofal שהוכפלה stimmt mit סלת überein. Das Suffix verweist auf den Opfernden. Die Menachot-Liste nennt „Feinmehl“.
+52b:1.11	הוּכְפְּלָה	כפל	HVHp3fs	-	p	wurde verdoppelt	Die zweite Verbform betrifft den Weihrauch, dessen Menge aus der des Mehls erschlossen wird. Die Menachot-Liste nennt „eine gerade Anzahl von Bechern“.
+52b:1.12	לְבוֹנָתוֹ	לבונה	HNcfsc/Sp3ms	-	s	sein Weihrauch	Der Verdoppelung des Feinmehls wird die des Weihrauchs gegenübergestellt. Maʾagarim 15546. Die Menachot-Liste nennt „Weihrauch“.
 52b:6.7	דְּהוּכְפְּלָה	ד/כפל	HTr/VHp3fs	-	p	dass sie verdoppelt wurde	-
+52b:6.12	הוּכְפְּלָה	כפל	HVHp3fs	-	p	wurde verdoppelt	Mit לא verneint. Die Frage gilt dem Öl. Die Menachot-Liste nennt „eine gerade Anzahl von Bechern“.
 52b:7.20	הוּכְפַּל	כפל	HVHp3ms	-	p	wurde verdoppelt	-
 53a:5.6	מִדְּלָקֵי	מן/ד/לקי	AR/Tr/Vqrmsa	-	b	daraus, dass man Schläge erhält	-
 53a:6.16	רְבִיכָה	רביכה	HNcfsa	-	y	in heißem Wasser gebrühtes Gebäck	-
@@ -822,11 +850,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 59b:10.24	מִיבַּלְעָא	בלע	AVirfsa	-	p	sie wird aufgenommen	-
 59b:10.28	מִיבַּלְעָא	בלע	AVirfsa	-	p	sie wird aufgenommen	-
 59b:12.7	מִיבַּלְעָא	בלע	AVirfsa	-	p	sie wird aufgenommen	-
+59b:22.9	נָתָן	נתן	HVqp3ms	-	p	er gab	Die geringe Ölmenge ist Objekt des Verbs, רבי יוחנן schließt die Redeeinleitung ab. Die Menachot-Liste nennt „Natan (Personenname)“.
+59b:23.9	נָתָן	נתן	HVqp3ms	-	p	er gab	Diesmal ist die Weihrauchmenge das Objekt. Die Folge bezeichnet eine Handlung. Die Menachot-Liste nennt „Natan (Personenname)“.
 60a:3.14	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	mit zwei	שני zählt hier כהנים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
 60b:4.28	תַּשְׁוֶה	שוה	HVqi3fs	-	p	sie soll ihnen gleichen	-
 60b:16.5	מְצוּיָיה	מצוי	HAafsa	-	y	häufig	-
 61b:4.14	וְרַב	ו/רב	AC/Aamsa	-	p	und groß ist	גבריה ist das Subjekt. רב bezeichnet hier die Größe seiner Autorität.
 61b:4.15	גֻּבְרֵיהּ	גוברא	ANcmsc/Sp3ms	-	s	seine Bedeutung	-
+61b:12.6	הַמַּקְרִיב	ה/קרב	HTd/Vhrmsa	-	a	der darbringt	Der Artikel und die Punktierung kennzeichnen das hebräische Hifilpartizip als Attribut zu כהן. Die Menachot-Liste nennt „der darbringt“.
 62a:7.5	עֲצֶרֶת	עצרת	HNcfsa	-	g	des Wochenfestes	-
 62a:9.1	נִישְׁתַּקֵּל	שקל	HVDp3ms	-	p	er hält sich die Waage	Die Schriftstelle lässt zwei gleichwertige Deutungen zu. Vergleichsangabe aus Maʾagarim 33804 mit שׁקל HVtp.
 62a:11.9	יַרְכוֹתֵיהֶן	ירך	HNcfpc/Sp3fp	-	B	ihren Schenkeln	Vergleichsangabe aus Maʾagarim 13873 mit יָרֵךְ.
@@ -940,6 +971,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 70a:5.7	זְרִיעָתוֹ	זריעה	HNcfsc/Sp3ms	-	y	seine Aussaat	-
 70a:8.5	אִיחַבּוֹרֵי	חבר	AVPc	-	I	sich verbinden	-
 70a:8.8	מִיחַבְּרָא	חבר	AVPrfsa	-	p	sie verbindet sich	-
+70a:9.8	וְקָרָא	ו/קרא	HC/Vqp3ms	-	p	und er benannte	קרא עליה שם bezeichnet die ausdrückliche Bestimmung der Ähre.
 70a:9.14	דְּמֵרְחָהּ	ד/מרח	ATr/Vqp3ms/Sp3fs	-	p	dass er ihren Getreidehaufen geglättet hat	-
 70a:11.7	אִיחַיּוֹבֵי	חייב	AVPc	-	I	haftbar werden	-
 70a:12.3	מִדִּכְתַב	מן/ד/כתב	AR/Tr/Vqp3ms	-	b	von dem, was er schrieb	-
@@ -976,13 +1008,17 @@ ref	word	lemma	morph	subject	role	gloss	note
 73b:13.15	אַבְזָרַהָא	אבזר	ANcmpc/Sp3fs	-	s	ihre Zubehörteile	-
 73b:16.24	חַבְירָתַהּ	חברה	ANcfsc/Sp3fs	-	s	was sie begleitet	Lesart neben אבזרהא.
 73b:16.25	אַבְזָרַהָא	אבזר	ANcmpc/Sp3fs	-	s	ihre Zubehörteile	-
+74a:5.5	שֶׁבָּא	ש/בוא	HTr/Vqrmsa	-	p	der kommt	Das folgende ומקריב stützt auch bei בא die Lesung als Partizip.
+74a:6.14	שֶׁבָּא	ש/בוא	HTr/Vqrmsa	-	p	das dargebracht wird	Allgemeine Kennzeichnung eines Opfers für eine Sünde. Das Qal ist im Deutschen passiv wiedergegeben.
 74a:13.13	הִקַּשְׁתִּיהָ	נקש	HVhp1cs/Sp3fs	-	p	ich habe sie gleichgestellt	Die Ableitung vom Stamm נקש ist unsicher. Gemeint ist die Gleichsetzung durch Textvergleich.
 74a:19.11	בְּ״לֹא	ב/לא	HR/Tn	-	q	unter „nicht“	-
 74a:22.10	דְּזָרוּת	ד/זרות	HTr/Ncfsa	-	g	für einen Nichtpriester	-
 74b:4.20	לְשִׁיתִין	ל/שית	HR/Ncmpa	-	R	in die Abflussschächte	-
 74b:5.17	דִּלְשִׁיתִין	ד/ל/שית	ATr/R/Ncmpa	-	R	dass sie in die Abflussschächte	-
 75a:3.11	בּוֹלְלָן	בלל	HVqrmsa/Sp3fp	-	p	er vermischt sie	-
+75a:4.13	וְלָשָׁהּ	ו/לוש	HC/Vqrmsa/Sp3fs	-	p	und er knetet sie	Die Folge von Partizipien beschreibt den Arbeitsgang. Das Suffix verweist auf die Opfergabe. Die Menachot-Liste nennt „und knetet“.
 75a:5.4	בּוֹלְלָן	בלל	HVqrmsa/Sp3fp	-	p	er vermischt sie	-
+75a:5.17	וְלָשָׁהּ	ו/לוש	HC/Vqrmsa/Sp3fs	-	p	und er knetet sie	Die Folge von Partizipien beschreibt den Arbeitsgang. Das Suffix verweist auf die Opfergabe. Die Menachot-Liste nennt „und knetet“.
 75a:8.5	מְשׁוּחוֹת	משח	HVqsfpa	-	a	bestrichen	-
 75a:8.18	שֶׁטְּעוּנוֹת	ש/טען	HTr/Vqsfpa	-	p	die erfordern	-
 75a:8.22	שֶׁטְּעוּנוֹת	ש/טען	HTr/Vqsfpa	-	p	die erfordern	-
@@ -996,6 +1032,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 75a:12.23	מוֹשְׁחָן	משח	HVqrmsa/Sp3fp	-	p	er bestreicht sie	Vergleichsangabe aus Maʾagarim 19032 mit משח HVqrmsa.
 75a:13.26	מוֹשְׁחָן	משח	HVqrmsa/Sp3fp	-	p	er bestreicht sie	Vergleichsangabe aus Maʾagarim 19032 mit משח HVqrmsa.
 75b:3.21	פְּתִיתָה	פתית	HNcmsc/Sp3fs	-	o	ihr Bruchstück	Gemeint ist die weitere Teilung eines bereits abgetrennten Stücks.
+76a:7.11	נִפְסָל	פסל	HVNrmsa	-	p	wird untauglich	In der Aufzählung gemeinsamer Merkmale ist eine allgemeine Aussage zu erwarten. Das Perfekt wäre formgleich. Die Menachot-Liste nennt „untauglich werden“.
 76a:16.23	דכהן	ד/כהן	HTr/Ncmsa	-	g	des Priesters	Variante mit ד.
 76b:2.6	שאפה	ש/אפה	HTr/Vqp3ms	-	p	das er backte	Variante ohne Objektsuffix.
 76b:5.10	מוּבְחָר	בחר	HVHrmsa	-	a	von erlesener Qualität	-
@@ -1112,8 +1149,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 85b:15.23	הַלָּז	הלז	HPdxms	-	h	jenes	-
 85b:15.26	עוֹזֵק	עזק	HVqrmsa	-	p	er lockert die Erde	-
 85b:15.43	שֶׁאֲסַיֵּים	ש/סיים	HTr/Vpi1cs	-	p	dass ich beende	Vergleichsangabe aus Maʾagarim 21574 mit ש/סום HTr/Vpi1cs.
+85b:16.9	וּבָא	ו/בוא	HC/Vqrmsa	-	p	und er kam weiter	היה מסקל ובא beschreibt zwei verbundene Vorgänge auf dem Weg. Das Partizip gehört zu היה.
 85b:17.21	דָּמִים	דמים	HNcmpa	-	s	Geld	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Menachot-Liste nennt „Blut“ als Formvorschlag.
 85b:17.33	דָּמָיו	דמים	HNcmpc/Sp3ms	-	o	seinen Gegenwert	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Menachot-Liste nennt „Blut“ als Formvorschlag.
+85b:17.56	שְׂכָרוֹ	שכר	HVqp3ms/Sp3ms	-	p	er mietete ihn	Der Esel ist Bezug des Objektsuffixes. שלא verneint die Handlung. Die Menachot-Liste nennt „Lohn von“.
 85b:18.12	קַלְּסוּנִי	קלס	HVpv2mp/Sp1cs	-	p	lobt mich	-
 85b:19.9	אַנְפַּקְטָן	אנפקטן	HNcmsa	-	o	Öl aus unreifen Oliven	-
 86a:3.13	סְטָכְתָּא	סטכתא	ANcfsd	-	y	Myrrhenöl	-
@@ -1135,6 +1174,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 87a:11.9	כַּדִּיּוֹת	כדית	HNcfpa	-	A	runde Krüge	Vgl. Jastrow zu כדידית und Levy zu כדה.
 87a:11.10	לוּדִיּוֹת	לודי	HAafpa	-	a	aus Lod	Bestimmung der Gefäße. Die Menachot-Liste nennt „aus Lod“.
 87a:11.11	וּבֵינוֹנִיּוֹת	ו/בינוני	HC/Aafpa	-	a	und mittelgroße	-
+87a:14.5	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	Die folgende Nennung von Rabbi Jochanan erklärt den Bezug des Suffixes an ל. Die Menachot-Liste nennt „ihm“.
 87a:17.6	שֶׁגׇּבְהָן	ש/גובה	HTr/Ncmsc/Sp3fp	-	s	deren Höhe	-
 87a:17.19	מִקְנְךָ	מקנה	HNcmsc/Sp2ms	-	s	dein Vieh	-
 87b:3.9	מִ״וְּעִשָּׂרוֹן״	מן/ו/עשרון	HR/C/Ncmsa	-	q	aus „und ein Zehntel“	-
@@ -1267,6 +1307,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 99a:10.21	בְּרִיחָיו	בריח	HNcmpc/Sp3ms	-	o	seine Riegel	-
 99b:1.1	שֶׁבִּיטּוּלָהּ	ש/ביטול	HTr/Ncmsc/Sp3fs	-	s	dass ihre Unterbrechung	-
 99b:4.4	וּ״פֶן״	ו/פן	HC/C	-	q	und „damit nicht“	-
+99b:16.11	שָׁנָה	שנה	HVqp3ms	-	p	er studierte	פרק אחד ist der Lernstoff, אדם das Subjekt.
 99b:18.34	יוֹמָם	יומם	HD	-	D	bei Tag	-
 99b:21.49	מִגֵּיהִנָּם	מן/גיהנם	HR/Np	-	R	aus der Gehenna	-
 100a:17.11	וְלִיפְּסוּל	ו/פסל	AC/Vqi3ms	-	p	und es soll ungültig werden	-
@@ -1281,6 +1322,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 101a:8.4	מְשַׁפֵּי	שפי	AVprmsa	-	p	er behauen hat	-
 101a:8.17	מִיתַּכְשְׁרָה	כשר	AVirfsa	-	p	sie wird empfänglich für Unreinheit	-
 101a:11.31	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes. Die Menachot-Liste nennt „Blut“ als Formvorschlag.
+101b:16.13	לִפְדּוֹת	ל/פדה	HR/Vqc	-	I	ausgelöst zu werden	Die Punktierung לִפְדּוֹת spricht für den Qalinfinitiv. כפדוי zeigt, dass der Gegenstand ausgelöst werden soll. Die Menachot-Liste nennt „auslösen“.
 102a:2.2	פַּיגֵּל	פגל	HVpp3ms	-	p	er machte zu Piggul	-
 102a:3.15	פַּיגֵּל	פגל	HVpp3ms	-	p	er machte zu Piggul	-
 102a:4.1	פִּיגֵּל	פגל	HVpp3ms	-	p	er machte zu Piggul	-
@@ -1292,6 +1334,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 102b:7.16	לְמִימְנֵי	ל/מני	AR/Vqc	-	I	zu zählen	-
 102b:7.17	בֵּיהּ	ב	AR/Sp3ms	-	b	bei ihm	Bezug auf die Zählung der Unreinheitsgrade.
 102b:18.7	לַהּוֹ	ל	AR/Sp3mp	-	i	ihnen	Ungewöhnliche Endung für להו. Zu פליג „er teilt auf“.
+103b:7.7	הִתְנַדֵּב	נדב	HVtp3ms	-	p	er gelobte freiwillig	Die Aussage begründet die Befreiung mit einer durch שלא verneinten Handlung. Die Menachot-Liste nennt „freiwillig geben“.
 103b:14.25	נִבְלָלִין	בלל	HVNrmpa	-	p	sie werden vermischt	-
 103b:15.21	לְהִיבָּלֵל	ל/בלל	HR/VNc	-	I	vermischt zu werden	-
 103b:16.4	נִבְלָלִין	בלל	HVNrmpa	-	p	sie werden vermischt	-

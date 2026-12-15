@@ -684,3 +684,107 @@ test('Context distinguishes a drop in prices and an occupation from alternative 
     assert.match(card.analyses[0].note, /Guggenheimer/);
   }
 });
+
+test('Second readings keep the local review status and both parts of a plant name', () => {
+  const kilayim = window.YERUSHALMI_BOOKS['Jerusalem Talmud Kilayim'];
+  for (const [pos, word, part] of [[57, 'פֵיטְרָה', 'erster'], [58, 'סֵילִינוֹן', 'zweiter']]) {
+    const card = at(6, pos, word, kilayim, 1, 4);
+    assert.equal(card.status, 'partial');
+    const reading = card.analyses[0];
+    assert.equal(reading.lemma, 'פיטרה סילינון');
+    assert.equal(reading.gloss, 'Petersilie');
+    assert.ok(reading.description.includes(part + ' Wortteil'));
+    assert.match(reading.note, /Zwei KI-Kontextprüfungen/);
+  }
+  const parallel = at(4, 21, 'נִבְהָת', kilayim, 9, 3).analyses[0];
+  assert.equal(parallel.lemma, 'בהת');
+  assert.match(parallel.note, /Ketubbot 12,3,4/);
+});
+
+test('Dictionary citations distinguish contextual readings from unresolved meanings', () => {
+  for (const [name, ch, hal, sec, pos, word, gloss, grammar, page] of [
+    ['Maaser Sheni', 4, 6, 9, 211, 'בַּסִּים', 'Essig', /Substantiv/, 106],
+    ['Nedarim', 7, 2, 2, 8, 'דְּגָנָה', 'ihr Getreide', /Suffix 3\. f\. Sg\./, 139],
+    ['Nedarim', 7, 2, 2, 13, 'דְּגָנָה', 'ihr Getreide', /Suffix 3\. f\. Sg\./, 139],
+    ['Terumot', 8, 3, 16, 15, 'קָטָא', 'er gewann', /Lehnverb/, 485],
+    ['Avodah Zarah', 2, 3, 14, 6, 'קָטָה', 'er gewann', /Lehnverb/, 485],
+    ['Pesachim', 3, 1, 12, 77, 'צְרָף', 'Bedeutung offen', /Substantiv m\. Sg\./, 471],
+    ['Yevamot', 4, 15, 3, 70, 'דְּעַיְימָךְ', 'Bedeutung offen', /Wortart offen/, 403],
+    ['Kiddushin', 3, 12, 8, 72, 'דְּעַיְמָךְ', 'Bedeutung offen', /Wortart offen/, 403]
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name];
+    const card = at(sec, pos, word, edition, ch, hal);
+    assert.equal(card.status, 'partial', name);
+    const reading = card.analyses[0];
+    assert.equal(reading.gloss, gloss, name);
+    assert.match(reading.description, grammar);
+    assert.ok(reading.note.includes('Sokoloff S. ' + page));
+    assert.match(reading.note, /Satzbeleg/);
+    assert.doesNotMatch(reading.note, /Suchhinweis/);
+  }
+});
+
+test('Context separates homographs, names and conditional clauses at their own positions', () => {
+  for (const [name, ch, hal, sec, pos, word, lemma, gloss, evidence] of [
+    ['Berakhot', 1, 2, 5, 2, 'תְּנָיֵי', 'תניי', 'ein Tannait', /Sokoloff S. 55 und 586/],
+    ['Demai', 7, 5, 3, 17, 'תְּנַיי', 'תנאי', 'Bedingung', /34953/],
+    ['Berakhot', 3, 5, 6, 19, 'זְעִוֹרָה', 'זעורה', 'Zeʿura', /Rabbinentitel/],
+    ['Berakhot', 3, 1, 3, 48, 'וְאִין', 'אין', 'und wenn', /Sokoloff S. 63/],
+    ['Berakhot', 2, 5, 8, 12, 'גַבֵּי', 'גב', 'bei', /Sokoloff S. 118/],
+    ['Maaser Sheni', 1, 1, 15, 11, 'שֶׁלְחֲבֵירוֹ', 'חבר', 'seines Mitmenschen', /Segal § 385, S. 189/],
+    ['Kilayim', 8, 1, 4, 67, 'הִתְרוּ', 'תרי', 'sie verwarnten', /Segal § 153, S. 71/]
+  ]) {
+    const card = at(sec, pos, word, window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name], ch, hal);
+    assert.equal(card.status, 'partial', name);
+    const reading = card.analyses[0];
+    assert.equal(reading.lemma, lemma, word);
+    assert.equal(reading.gloss, gloss, word);
+    assert.match(reading.note, evidence);
+  }
+});
+
+test('Personal pronouns and disputed suffixes show the sources for the specific proposal', () => {
+  const we = at(4, 45, 'נָן', peah, 1, 3).analyses[0];
+  assert.equal(we.gloss, 'wir');
+  assert.match(we.note, /Dalman § 16, S. 106.*Levias § 36, S. 32.*Sokoloff S. 66/);
+  const shekalim = window.YERUSHALMI_BOOKS['Jerusalem Talmud Shekalim'];
+  const theft = at(7, 6, 'גְּנַבְתָהּ', shekalim, 5, 1);
+  assert.equal(theft.status, 'partial');
+  assert.match(theft.analyses[0].description, /Numerus offen/);
+  assert.match(theft.analyses[0].note, /Levias S. 148–149.*Sokoloff S. 132–133/);
+});
+
+test('Divided words retain both token positions with one analysis of the whole', () => {
+  for (const [name, ch, hal, sec, pos, words, lemma, gloss] of [
+    ['Megillah', 1, 5, 3, 51, ['לְקַ', 'ים'], 'קום', 'zu bestätigen'],
+    ['Horayot', 1, 3, 3, 170, ['וְתֵי', 'מַר'], 'אמר', 'und du sagst'],
+    ['Horayot', 3, 5, 12, 84, ['יֹאכְ', 'לֶנּוּ'], 'אכל', 'er wird es verzehren']
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name];
+    for (const [i, word] of words.entries()) {
+      const card = at(sec, pos + i, word, edition, ch, hal);
+      assert.equal(card.status, 'partial');
+      assert.equal(card.analyses[0].lemma, lemma);
+      assert.equal(card.analyses[0].gloss, gloss);
+      assert.ok(card.analyses[0].note.includes('Teil ' + (i + 1) + ' von 2'));
+    }
+  }
+});
+
+test('Direct lexical evidence disambiguates nouns and adjectives from biblical names', () => {
+  for (const [name, ch, hal, sec, pos, word, gloss, grammar] of [
+    ['Shabbat', 1, 1, 23, 18, 'עָמוֹק', 'tief', /Adjektiv/],
+    ['Terumot', 10, 6, 11, 36, 'חֶלְבּוֹן', 'Eiweiß', /Substantiv/],
+    ['Berakhot', 6, 8, 3, 52, 'הַמָּרָה', 'die Gallenblase', /Substantiv/],
+    ['Peah', 1, 1, 31, 77, 'שִׁילּוּחַ', 'Wegschicken der Vogelmutter', /constructus/],
+    ['Shabbat', 13, 1, 2, 29, 'שֶׁיְּשַׁלֵּשׁ', 'dass er drei Stiche macht', /Imperfekt 3\. m\. Sg\./]
+  ]) {
+    const card = at(sec, pos, word, window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name], ch, hal);
+    assert.equal(card.status, 'partial', name);
+    const reading = card.analyses[0];
+    assert.equal(reading.gloss, gloss, word);
+    assert.match(reading.description, grammar);
+    assert.match(reading.note, /Maʾagarim/);
+    assert.doesNotMatch(reading.note, /OSHB/);
+  }
+});

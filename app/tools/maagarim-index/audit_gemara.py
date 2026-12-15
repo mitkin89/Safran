@@ -14,6 +14,7 @@ from gemara_comparison import skeleton
 from gemara_eruvin import Comparison
 from gemara_evidence import book_slug, head, js_value
 from gemara_sources import academy_check
+from gemara_verb_review import at_unit
 
 
 def findings(first, academy, grammar):
@@ -100,6 +101,7 @@ def scan(title, comparison, writer):
     stats = Counter()
     for addr in sorted(cards['units'], key=json.loads):
         ids = cards['units'][addr]
+        reviewed = at_unit(cards, addr)
         data = book['units'][addr]
         if len(ids) != data[0]:
             raise ValueError(f'Length mismatch in {title} {addr}')
@@ -108,7 +110,7 @@ def scan(title, comparison, writer):
         for i, idx in enumerate(ids):
             if not idx:
                 continue
-            word, status, options, _ = cards['readings'][idx]
+            word, status, options, _ = reviewed.get(str(i), cards['readings'][idx])
             first = options[0] if options else None
             lemma, morph, _, gloss, role, _, subject = first or ('',) * 7
             academy, evidence = academy_check(records.get(i), lemma, morph) if lemma else ('', '')
@@ -124,10 +126,20 @@ def scan(title, comparison, writer):
             ref = reference('bavli', addr) + '.' + str(i + 1)
             match = comparison.grammar.get(word)
             expected = ' '.join([match[0], ', '.join(match[1]), match[2], *match[3]]) if match else ''
+            decision = ''
+            if str(i) in reviewed:
+                if status in ('verb-open', 'source-open'):
+                    decision = 'offen'
+                elif status in ('verb-fix', 'source-fix', 'source-uncertain'):
+                    decision = 'korrigiert'
+                else:
+                    decision = 'beibehalten'
+            verb = str(i) in cards.get('verbReviews', {}).get(addr, {})
             writer.writerow([title, ref, word, context(words, i), lemma, morph, subject, gloss,
                              role, cards['labels'][status], len(options), ' | '.join(issues),
                              evidence, expected, refs, pages,
-                             comparison_focus(lemma, morph, academy, evidence, grammar, match)])
+                             comparison_focus(lemma, morph, academy, evidence, grammar, match),
+                             decision if verb else '', '' if verb else decision])
     return stats
 
 
@@ -141,7 +153,8 @@ def main():
         writer = csv.writer(out, delimiter='\t', lineterminator='\n')
         writer.writerow(['Traktat', 'Stelle', 'Wort', 'Kontext', 'Grundform', 'Code', 'Subjekt',
                          'Glosse', 'Funktion', 'Status', 'Lesarten', 'Hinweise', 'Maʾagarim',
-                         'Aramäische Formtabelle', 'Formbeleg', 'Paradigma (Siegal S.)', 'Prüfschwerpunkt'])
+                         'Aramäische Formtabelle', 'Formbeleg', 'Paradigma (Siegal S.)', 'Prüfschwerpunkt', 'KI-Verbvergleich',
+                         'KI-Grundform- und Formvergleich'])
         for title in TRACTATES.values():
             stats = scan(title, comparison, writer)
             total.update(stats)

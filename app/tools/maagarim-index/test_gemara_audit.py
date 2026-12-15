@@ -2,12 +2,35 @@ import unittest
 
 from audit_gemara import comparison_focus, context, findings
 from gemara_analysis import reading
-from gemara_evidence import clean
+from build_lexicon import reference
+from gemara_evidence import APP, book_slug, clean, js_value, table
 from gemara_pesachim import Comparison
-from gemara_shabbat_context import prefix_analysis
+from gemara_shabbat_context import ROLES, prefix_analysis
 
 
 class AuditTests(unittest.TestCase):
+    def test_second_readings_are_bound_to_retained_pointed_words(self):
+        by_title = {}
+        for row in table('source-second-readings'):
+            refs = by_title.setdefault(row['title'], {})
+            self.assertNotIn(row['ref'], refs)
+            self.assertIn(row['role'], ROLES)
+            self.assertTrue(row['note'].strip() and row['gloss'].strip())
+            self.assertEqual(len(row['lemma'].split('/')),
+                             sum(not x.startswith('S') for x in row['morph'][1:].split('/')))
+            refs[row['ref']] = row['word']
+        self.assertEqual(sum(map(len, by_title.values())), 213)
+        for title, refs in by_title.items():
+            cards = js_value(APP / 'gemara' / (book_slug(title) + '.js'), '{"title":')
+            for addr, ids in cards['units'].items():
+                segment = reference('bavli', addr)
+                for i, idx in enumerate(ids, 1):
+                    ref = f'{segment}.{i}'
+                    if ref in refs:
+                        self.assertTrue(idx, (title, ref))
+                        self.assertEqual(cards['readings'][idx][0], refs.pop(ref), (title, ref))
+            self.assertFalse(refs, title)
+
     def test_context_is_bound_to_the_position_and_does_not_cross_a_quote(self):
         words = ['א', '', 'ב', 'ג', 'ב', 'ד', '', 'ה']
         self.assertEqual(context(words, 4), 'ב ג ⟦ב⟧ ד')

@@ -12,7 +12,9 @@ class YomaTests(unittest.TestCase):
     def test_readings_are_bound_to_positions_and_wording(self):
         model = Model('Yoma')
         self.assertEqual(Counter(ref.split(':')[0] for ref in model.passages),
-                         {'2a': 183, '13b': 2, '22b': 1, '23a': 1, '23b': 1, '26b': 1, '69b': 2, '88a': 238})
+                         {'2a': 183, '9b': 1, '13b': 2, '22b': 1, '23a': 1, '23b': 1,
+                          '26a': 1, '26b': 1, '69b': 2, '72a': 1, '72b': 1, '86b': 2,
+                          '87a': 1, '88a': 238})
         self.assertNotIn('2a:3.4', model.passages)
         self.assertEqual(model.passages['2a:3.27']['gloss'], 'und warum')
         self.assertEqual(model.passages['88a:9.17']['gloss'], 'schon am Vorabend')

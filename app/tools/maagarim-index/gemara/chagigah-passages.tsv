@@ -30,6 +30,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:4.31	בְּיוֹם	ב/יום	HR/Ncmsa	-	D	am Tag	-
 2a:4.32	שֵׁנִי	שני	HAomsa	-	a	zweiten	-
 2a:6.18	הָרְאִיָּיה	ה/ראייה	HTd/Ncfsa	-	B	der Pflicht zum Erscheinen	פטור מן bezeichnet eine Befreiung von der Pflicht, am Fest zu erscheinen.
+2a:6.23	שֶׁבָּא	ש/בוא	HTr/Vqrmsa	-	p	wie er kommt	כדרך vergleicht das Kommen zum Sehen mit dem Erscheinen. Die allgemeine Aussage legt das Partizip nahe, das bei בא dem Perfekt gleicht.
 2b:1.13	חוֹרִין	חורין	HNcmpa	-	g	freien Standes	בן חורין oder בת חורין bezeichnet eine freie Person.
 2b:2.25	חוֹרִין	חורין	HNcmpa	-	g	freien Standes	בן חורין oder בת חורין bezeichnet eine freie Person.
 2b:7.23	הָרְאִיָּיה	ה/ראייה	HTd/Ncfsa	-	B	der Pflicht zum Erscheinen	פטור מן bezeichnet eine Befreiung von der Pflicht, am Fest zu erscheinen.
@@ -38,12 +39,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 2b:8.24	הָרְאִיָּיה	ה/ראייה	HTd/Ncfsa	-	B	der Pflicht zum Erscheinen	פטור מן bezeichnet eine Befreiung von der Pflicht, am Fest zu erscheinen.
 3a:11.4	חִיגֵּר	חיגר	HAamsa	-	s	ein Gehbehinderter	-
 3a:13.18	לָרֶגֶל	ל/רגל	HR/Ncfsa	-	b	zum Wallfahrtsfest	-
+3b:3.7	יָתֵר	יתר	HVqrmsa	-	p	er nimmt zu	לא verneint die Zunahme beim Nagel. Die Parallelformen חסר und יתר stehen im zweiten Teil des Vergleichs im Plural.
 4a:9.15	הָרְאִיָּיה	ה/ראייה	HTd/Ncfsa	-	B	der Pflicht zum Erscheinen	פטור מן bezeichnet eine Befreiung von der Pflicht, am Fest zu erscheinen.
 4a:12.11	חוֹרִין	חורין	HNcmpa	-	g	freien Standes	בן חורין oder בת חורין bezeichnet eine freie Person.
 4a:12.41	חוֹרִין	חורין	HNcmpa	-	g	freien Standes	בן חורין oder בת חורין bezeichnet eine freie Person.
 4b:2.6	הָרְאִיָּיה	ה/ראייה	HTd/Ncfsa	-	B	der Pflicht zum Erscheinen	פטור מן bezeichnet eine Befreiung von der Pflicht, am Fest zu erscheinen.
 4b:4.6	הָרְאִיָּיה	ה/ראייה	HTd/Ncfsa	-	B	der Pflicht zum Erscheinen	פטור מן bezeichnet eine Befreiung von der Pflicht, am Fest zu erscheinen.
 4b:5.14	הָרְאִיָּיה	ה/ראייה	HTd/Ncfsa	-	B	der Pflicht zum Erscheinen	פטור מן bezeichnet eine Befreiung von der Pflicht, am Fest zu erscheinen.
+4b:5.19	שֶׁבָּא	ש/בוא	HTr/Vqrmsa	-	p	wie er kommt	כדרך vergleicht das Kommen zum Sehen mit dem Erscheinen. Die allgemeine Aussage legt das Partizip nahe, das bei בא dem Perfekt gleicht.
 6a:5.5	חִיגֵּר	חיגר	HAamsa	-	a	gehbehindert	-
 6a:9.6	הָרְאִיָּיה	ה/ראייה	HTd/Ncfsa	-	s	das Opfer beim Erscheinen	Die Wertangabe bezieht sich auf das beim Erscheinen dargebrachte Opfer.
 6a:10.4	הָרְאִיָּיה	ה/ראייה	HTd/Ncfsa	-	s	das Opfer beim Erscheinen	Die Wertangabe bezieht sich auf das beim Erscheinen dargebrachte Opfer.
@@ -52,9 +55,25 @@ ref	word	lemma	morph	subject	role	gloss	note
 7b:2.15	הָרְאִיָּיה	ה/ראייה	HTd/Ncfsa	-	B	der Pflicht zum Erscheinen	פטור מן bezeichnet eine Befreiung von der Pflicht, am Fest zu erscheinen.
 9a:13.6	חִיגֵּר	חיגר	HAamsa	-	s	ein Gehbehinderter	-
 9a:13.39	בִּשְׁנֵי	ב/שני	HRd/Aomsa	-	D	am zweiten Tag	Die Gegenüberstellung von בראשון und בשני legt wie am Satzanfang בַּשֵּׁנִי nahe. Die Punktierung בִּשְׁנֵי weicht ab. Die Lesung folgt dem Satzbau.
+10a:8.8	שֶׁיִּסָּמֵכוּ	ש/סמך	HTr/VNi3mp	-	p	worauf sie sich stützen können	Die Frage ist, ob die Regeln eine Stütze in der Schrift haben. Die Punktierung יִסָּמֵכוּ spricht für Nifal. Maʾagarim nennt Qal. Die Chagiga-Liste nennt „dass sie gestützt werden“.
+10a:8.23	שֶׁיִּסָּמֵכוּ	ש/סמך	HTr/VNi3mp	-	p	worauf sie sich stützen können	Die Frage ist, ob die Regeln eine Stütze in der Schrift haben. Die Punktierung יִסָּמֵכוּ spricht für Nifal. Maʾagarim nennt Qal. Die Chagiga-Liste nennt „dass sie gestützt werden“.
 10b:8.18	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	Zahlwort im Status constructus vor לָאוִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+12b:7.6	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
 12b:12.17	שֶׁעֲתִיד	ש/עתיד	HTr/Aafpa	-	a	die bestimmt sind	Die Vorlage trennt hier die Wortform שעתידות. Die Analyse bezieht sich auf die zusammengehörigen Teile.
 12b:12.18	וֹת	עתיד	HAafpa	-	U	feminine Pluralendung	Die Vorlage trennt hier die Wortform שעתידות. Die Analyse bezieht sich auf die zusammengehörigen Teile.
+14b:3.32	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
+14b:5.37	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
+15b:16.18	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
+16a:5.9	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
+16a:5.15	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
+16a:5.20	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
+16a:5.27	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
+16a:5.33	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
+16a:6.9	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
+16a:8.8	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
+16a:8.18	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
+16a:8.23	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
+16a:8.28	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
 17a:7.2	דְּאָמְרִי	ד/אמר	ATr/Vqrmpa	1cp	v	dass wir sagen	Die Vorlage trennt hier die Wortform דאמרינן. Die Analyse bezieht sich auf die zusammengehörigen Teile.
 17a:7.3	נַן	אמר	AVqrmpa	-	U	wir (Subjektendung)	Die Vorlage trennt hier die Wortform דאמרינן. Die Analyse bezieht sich auf die zusammengehörigen Teile.
 25b:5.10	לָרֶגֶל	ל/רגל	HR/Ncfsa	-	D	bis zum Fest	-

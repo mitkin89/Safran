@@ -73,7 +73,7 @@ class ShabbatTests(unittest.TestCase):
         self.assertEqual(sc.hebrew_verb('לִכְתּוֹב','כתב','HVqc',''),('ל/כתב','HR/Vqc'))
 
     def test_later_positions_require_consistent_data(self):
-        self.assertEqual(len(list(table('shabbat-passages'))),156)
+        self.assertEqual(len(list(table('shabbat-passages'))),175)
         self.assertEqual(sum(len(x['words'].split()) for x in table('shabbat-quotes')),3689)
         for name in ('shabbat-forms','shabbat-extra','shabbat-passages'):
             for r in table(name):

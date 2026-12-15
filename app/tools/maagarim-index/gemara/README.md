@@ -1,33 +1,98 @@
 # Wortbestimmung der Gemara
 
-Die Daten ergänzen Safrans Wortkarten der 37 Bavli-Traktate. Die separate Mischna-Ausgabe und die älteren Zuordnungen bleiben unverändert. Die neuen Datensätze betreffen ausschließlich die nach der Abschnitts- und Zitatprüfung verbliebenen Wortstellen.
+Die Daten ergänzen Safrans Wortkarten der 37 Bavli-Traktate. Die separate Mischna-Ausgabe und die Wortgrenzen der Gemara bleiben unverändert. Die neuen Datensätze betreffen ausschließlich die nach der Abschnitts- und Zitatprüfung verbliebenen Wortstellen.
 
 ## Bavli-weite Nachprüfung
 
-Die 37 Traktate enthalten nach Abgrenzung der Gemara 1.687.493 Wortstellen. Die erste Lesart hat an 1.680.472 Stellen eine Grundform, einen morphologischen Code, eine Glosse und eine Funktion. An 173.652 Positionen gibt es weitere Lesarten. Die Feldbelegung umfasst maschinelle Vorschläge. Eine sprachliche Einzelprüfung des gesamten Bavli steht aus.
+Alle 1.687.493 Wortstellen der Gemara in den 37 Bavli-Traktaten haben in der ersten Lesart eine Grundform, einen morphologischen Code, eine Glosse und eine Funktion. An 173.124 Positionen gibt es weitere Lesarten. Die Feldbelegung umfasst maschinelle Vorschläge. Eine sprachliche Einzelprüfung des gesamten Bavli steht aus.
 
-### Einzellesungen seit `5ec43b1f`
+### Grundformen und aramäische Formtabelle
 
-In 6 Traktaten wurden 9.032 Wortstellen im Satz durch KI einzeln beurteilt. Davon waren 8.503 unvollständig. 529 weitere Lesungen betreffen bereits ausgefüllte Stellen im Umfeld. Bei 304 anderen Wörtern änderte sich die automatisch bestimmte Satzfunktion. Diese sind in der Zahl der Einzellesungen nicht enthalten. 193 neue Einzellesungen behalten einen Vergleichshinweis. Die Bearbeitung ist keine menschliche Freigabe. Zusätzlich wurden vorbestehende Pronomenangaben in Niddah an die Reihenfolge der Merkmale in der Wortkarte angepasst.
+Nach dem Verbvergleich blieben im Stand `275687f3` noch 50.958 Wortstellen zu prüfen. Die Tabelle zählt jede Stelle einmal. Wenn beide Quellen abweichen, hat der Vergleich mit Maʾagarim Vorrang.
+
+| Gegenstand | Beibehalten | Grundform oder Grammatik geändert | Nur Glosse oder Funktion geändert | Offen | Gesamt |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Grundform bei Maʾagarim | 12.730 | 2.659 | 619 | 128 | 16.136 |
+| Aramäische Formtabelle | 20.478 | 2.843 | 26 | 11.475 | 34.822 |
+| Gesamt | 33.208 | 5.502 | 645 | 11.603 | 50.958 |
+
+KI-Agenten verglichen die jeweilige Abweichung im Satz. Die Ausschnitte reichten bis zu fünf Wörter nach jeder Seite. Für wiederkehrende Wendungen wurden sie teils auf die unmittelbaren Nachbarwörter gekürzt. Gleiche Ausschnitte und gleich begründete Entscheidungen wurden gruppiert. Bei einzelnen schwierigen Stellen wurde zusätzlicher Kontext herangezogen. Die Prüfung umfasst weder jede Angabe der Wortkarte noch die gesamte Diskussion im Talmud. Eine menschliche Prüfung steht aus.
+
+- Berachot 2b,8.3 hat bei מַתְחִילִין „man beginnt“ jetzt die rabbinische Grundform תחל. In Berachot 3a,6.11 bezeichnet מִשְׁמָרוֹת die Nachtwachen, in Taʿanit 27a,5.5 die Dienstabteilungen.
+- In Berachot 32b,21.9 ist אָמַר Teil der aramäischen Formel אמר קרא „die Schrift sagt“. In Berachot 19a,5.1 lässt sich die Sprache des Redeverbs aus der anschließenden Rede allein nicht bestimmen. Auf אָמַר entfallen 9.862 der 11.603 offenen Stellen.
+- Die Formtabelle kann trotz begründeter Lesung weiter abweichen. Beispielsweise führt sie טעמא mit der Endung א an. Die Wortkarte kann den Stamm טעם und den Status emphaticus im Grammatikcode getrennt angeben.
+
+`source-review.tsv` verbindet die Wortadresse über eine ID mit der Begründung in `source-reasons.tsv`. Die Prüfsumme schließt neben den Eingaben des Verbvergleichs auch den vorhandenen Eintrag der Formtabelle ein. Unveränderte Lesungen behalten ihren Prüfstand. Bei offener Deutung bleibt die bisherige Lesung mit einem Hinweis sichtbar. Bei 784 Korrekturen entspricht die neue Analyse einer bisherigen Alternative. Sie wird mit ihrem Beleg übernommen und nur einmal angezeigt.
+
+Die Wortkarte liest `sourceReviews` nach Textkennung, Segment, Wortindex und punktierter Form. Identische Karten werden pro Traktat nur einmal gespeichert. Die SQL-Tabelle `quellenpruefung` enthält beide Prüfrunden und die Ansicht `verbpruefung` nur die Verbvergleiche. Der Bericht aus `audit_gemara.py` führt weiterhin abweichende Stellen mit den Entscheidungen in „KI-Verbvergleich“ und „KI-Grundform- und Formvergleich“ auf.
+
+Nach beiden Prüfrunden meldet der automatische Vergleich noch 51.998 der ursprünglich 56.995 Positionen. Jede davon hat eine Entscheidung. In der zweiten Runde entfiel der Hinweis bei 4.641 Stellen. Bei 1.506 Korrekturen bleibt eine Abweichung sichtbar. Zwei Korrekturen behalten ausdrücklich den früheren Unsicherheitsvermerk, Eruvin 28a,6.13 und Joma 16a,1.32. Sie zählen zu den Korrekturen. Über beide Prüfrunden hinweg haben 11.617 Stellen die Entscheidung „offen“.
+
+### Vergleich mit den Verbansätzen von Maʾagarim
+
+Im Ausgangsstand `ca36ada7` meldete der automatische Abgleich an 6.037 Stellen abweichende Verbmerkmale. Sechs KI-Agenten beurteilten diese Stellen anhand der Satzumgebung. Bei 5.437 davon stand einem Partizip in Maʾagarim ein Substantiv oder Adjektiv in Safran gegenüber. Die Prüfung betrifft die konkrete Abweichung. Sie ist keine menschliche Freigabe sämtlicher Angaben der Wortkarte.
+
+| Entscheidung | Stellen |
+| --- | ---: |
+| Grundform oder Grammatikcode geändert, teils mit neuer Glosse oder Satzfunktion | 569 |
+| Nur deutsche Bedeutung oder Satzfunktion geändert | 2.840 |
+| Bisherige Lesung im Vergleich beibehalten | 2.614 |
+| Deutung offen, bisherige Lesung mit Hinweis sichtbar | 14 |
+| Gesamt | 6.037 |
+
+- Berachot 10a,25.10 liest מְלֵאָה mit dem direkten Objekt את כל הגוף als „sie erfüllt“. In 2b,8.22 bezeichnet שֶׁהַכֹּהֲנִים die Priester als Personengruppe. Der substantivische Ansatz bleibt dort trotz des Partizips bei Maʾagarim stehen.
+- Joma 45a,1.5 zeigt für שֶׁנִּטְוֶה nach erneuter Prüfung das Nifalpartizip mit Segol in der Endsilbe. Die ältere Anmerkung zur Mehrdeutigkeit bleibt erhalten.
+- Offen bleiben Joma 47a,9.18, Sukka 35b,15.9, Jevamot 63b,13.26, Ketubot 84a,17.8, Kidduschin 7a,3.4 und 6.5 sowie 48a,12.10, Sanhedrin 82b,8.7 und 11.22, Menachot 44a,7.7, Temura 4a,6.16 und 9b,13.13 sowie Niddah 35b,5.24 und 5.32. Bei vier Belegen von מוּזֶרֶת unterscheiden sich die Wurzelansätze von Jastrow und Levy.
+
+Der automatische Abgleich nach der Verbprüfung meldete 56.639 Stellen. Bei 356 der 6.037 geprüften Positionen entfällt der Hinweis. Bei 5.600 bleibt eine andere Verbanalyse und bei 81 eine andere Grundform sichtbar. So steht bei סופר als Berufsbezeichnung der Ansatz ספר in Maʾagarim gegenüber. Weitere 50.958 Positionen lagen außerhalb dieser Prüfrunde. Sie umfassen 16.136 andere Grundformen bei Maʾagarim und 34.822 weitere Stellen mit abweichender Formtabelle. Die Spalte „KI-Verbvergleich“ im Prüfbericht unterscheidet behandelte Positionen von den übrigen Hinweisen.
+
+`verb-review.tsv` bindet jede Entscheidung an Traktat, Blatt, Segment, Wortnummer und punktierte Kartenform. Die SHA-256-Prüfsumme umfasst Textkennung, Adresse, ursprüngliche Karte mit Alternativen und Maʾagarim-Datensatz. Erst nach der bisherigen Analyse erzeugt `gemara_verb_review.py` die positionsgebundenen Einträge in `verbReviews` und der SQL-Ansicht `verbpruefung`. Die Ansicht `wortkarten` und die Exporte verwenden diese Lesungen. Die ursprünglichen Einträge bleiben in `readings`, `stelle` und den bisherigen Vergleichstabellen erhalten. Bei unveränderter Lesung bleibt der bisherige Prüfstand sichtbar. Ein neuer Hinweis erläutert den Vergleich.
+
+`training-berakhot.tsv` hält für sieben nachträglich korrigierte Belege die Eingaben des früheren Kontextmodells aus `fea8d105` fest. Ausschließlich das Training der anderen Traktate verwendet diese Werte. So bleiben die damaligen Kontextvorschläge reproduzierbar, während die Berachot-Karten ihre Korrekturen behalten.
+
+### Einzellesungen von `793a438c` bis `ca36ada7`
+
+In 36 Traktaten wurden 18.970 neue KI-Einzellesungen im Satz erfasst. Davon schließen 16.370 eine Lücke, 2.600 betreffen bereits ausgefüllte Stellen. An 732 dieser 18.970 Stellen bleibt ein Quellenhinweis bestehen. 129 ältere Einzellesungen wurden überarbeitet, darunter 115 Erläuterungen zum Wortbezug bei Geldwerten. Bei weiteren 518 Wörtern änderte sich nur die automatisch bestimmte Satzfunktion. Die Zahlen beziehen sich auf Positionen. Eine KI-Einzellesung ist keine menschliche Freigabe.
 
 | Traktat | Ohne Analyse ergänzt | Form ergänzt | Glosse oder Funktion ergänzt | Weitere Einzellesungen | Zusammen |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Niddah | 359 | 23 | 594 | 47 | 1.023 |
-| Sewachim | 442 | 18 | 660 | 70 | 1.190 |
-| Menachot | 375 | 24 | 830 | 73 | 1.302 |
-| Avoda Sara | 566 | 26 | 872 | 76 | 1.540 |
-| Bava Kamma | 600 | 35 | 1.008 | 126 | 1.769 |
-| Bava Metzia | 831 | 33 | 1.207 | 137 | 2.208 |
-| Gesamt | 3.173 | 159 | 5.171 | 529 | 9.032 |
+| Bava Kamma | 600 | 35 | 1.008 | 212 | 1.855 |
+| Bava Metzia | 831 | 33 | 1.207 | 257 | 2.328 |
+| Bava Batra | 871 | 34 | 1.349 | 273 | 2.527 |
+| Sanhedrin | 850 | 54 | 1.409 | 327 | 2.640 |
+| Avoda Sara | 566 | 26 | 872 | 119 | 1.583 |
+| Sewachim | 442 | 18 | 660 | 118 | 1.238 |
+| Menachot | 375 | 24 | 830 | 116 | 1.345 |
+| Chullin | 701 | 43 | 1.710 | 233 | 2.687 |
+| Bechorot | 261 | 22 | 563 | 114 | 960 |
+| Niddah | 359 | 23 | 594 | 84 | 1.060 |
+| Weitere 26 Traktate | 0 | 0 | 0 | 747 | 747 |
+| Gesamt | 5.856 | 312 | 10.202 | 2.600 | 18.970 |
 
+Beim Quellenvergleich wurden 1.545 Stellen aus dem Ausgangsbericht einzeln betrachtet. Die Auswahl umfasst die Prüfschwerpunkte Verbform, Wortart und Verbansatz, unterschiedliche Morphemgliederung, mehrere Akademieansätze sowie Flexion oder Subjektklitikon. 1.332 davon wurden im ersten Schritt in die Passagenlisten übernommen. Die übrigen 213 stehen als eigenständige Beurteilungen in `source-second-readings.tsv`. Die Datei enthält die punktierte Kartenform und die genaue Adresse. Sie überschreibt keine Kartenlesung.
+
+Bei 84 dieser 213 Stellen wich die Zweitlesung zunächst in Grundform oder Formcode von der Karte ab. Nach erneuter Prüfung wurden 66 Lesungen in die Karten übernommen. 59 neue Einzellesungen entfallen auf Schabbat (19), Eruvin (33) und Joma (7). In Berachot wurden sieben bestehende Lesungen durch redaktionelle Entscheidungen ergänzt. Die ursprünglichen Stimmen A und B sind erhalten. Diese 66 Positionen sind in den Zahlen oben enthalten.
+
+An 18 Stellen weichen Grundform oder Code weiter ab. Die Gründe sind unterschiedlich.
+
+- In Berachot 5a,9.12 und 9.21, 6b,22.11, 7a,4.53 und 22a,21.10 bleibt die speziellere Pilpel-Kennzeichnung gegenüber der weiteren Einordnung als Piel erhalten. In 11a,15.26 behält die Karte die passive Kennzeichnung des Hofalpartizips. 56b,14.9 unterscheidet sich nur in der Punktierung des Lemmas.
+- In Berachot 9b,29.16, 25a,11.21 und 50b,10.18 unterscheiden sich die Zerlegungen von הללויה, ליכא und לקמיה. Bei נמצא in 30a,9.84 sind Perfekt und Partizip formgleich.
+- In Schabbat 21b,10.28 betrifft die Abweichung die Genusangabe beim Plural des Perfekts. In 99a,7.12, 112a,11.38, 116a,5.63 und 143a,7.6 wird das Pronomen im Lemma zusätzlich zum Suffixcode angesetzt. Die Zweitlesung gibt allein die Präposition als Lemma an.
+- Eruvin 3a,8.20 lässt eine adjektivische oder adverbiale Bestimmung von יתר zu. Joma 45a,1.5 bleibt als unsicher gekennzeichnet. Die Punktierung שֶׁנִּטְוֶה stützt die schon in der Karte erwähnte partizipiale Lesung.
+
+Beispiele aus der Nachprüfung
+
+- In Schabbat 31a,8.16 bezeichnet וקרא das Lesen. In Eruvin 42b,1.3, 3.6 und 6.9 sowie 60b,9.13 beschreibt היה מודד ובא einen Menschen, der beim Messen weitergeht. In Joma 86b,12.16 und 12.25 bezeichnet שנה die Wiederholung der Verfehlung.
+- Berachot 35a,21.14 unterscheidet das Perfekt נֶהֱנָה nach כאילו vom Partizip am Satzanfang. In 30a,2.28, 5.3 und 14.6 ist מעומד eine Angabe der Gebetshaltung.
+- Bava Batra 2b,15.9 und 15.24 bezieht das feminine Pluralsuffix in מכנגדן auf die Fenster. In Sanhedrin 79b,12–13 wechseln die Bezüge von דינו und דינן zwischen einem und mehreren Betroffenen. In 80a,4 verweist דינה auf die Kuh.
+- In Chullin 38a,1.15 sind אוני die Ohren, in 48a,7.5 bezeichnet דאוני die Lungenlappen. Bei כבד „Leber“ ist die Kongruenz in 46a,11.8 feminin und in 48a,1.5 maskulin.
+- Ketubot 2a,9.23 bis 2b,1.22 kennt vier Belege für נסתחפה שדהו. Das ת nach ס spricht für Nitpael.
 - In Niddah 66a,12.14 und 12.16 folgt identisch punktiertes בעתה einmal auf die Aufforderung זיל und einmal auf die Erzählform אזל. Die Wortkarten unterscheiden „erschrecke sie“ und „er erschreckte sie“.
 - Sewachim 35a,16.16–17 stellt den Kropf als Subjekt dem Ausdruck mit Präposition gegenüber. Menachot 28a,14.23–25 führt die Kelche, Knäufe und Blüten der Menora jeweils mit Possessivsuffix an.
 - In Bava Kamma 84a,2.22–27 wechseln Adjektive mit Verben. In Bava Metzia 40b,3.12 und 99b,11.5 bezeichnet ודמי den Wert der Kostproben. In 59a,1.46 steht דמי für „mein Blut“.
 - Avoda Sara 18b,5–7 erläutert כרקום als Belagerungslager. In 71a,1.5 ist das Belagerungsheer Subjekt. Levy belegt die Ortsbedeutung zu 18b.
 
-### Bechorot seit `793a438c`
-
-Für Bechorot wurden 909 Stellen durch KI im Satz einzeln beurteilt. Davon hatten 261 keine Analyse, 22 eine unvollständige Form und 563 keine Glosse oder Funktion. 63 weitere Lesungen betreffen benachbarte Wörter. An 22 weiteren Stellen änderte sich nur die automatisch bestimmte Satzfunktion. In den neuen Einzellesungen bleiben 15 Quellenhinweise erhalten.
+Für Bechorot sind folgende Deutungen zu beachten.
 
 - In 21b,4.7–10 bezeichnen רעותא דצלתא die Hirten von Zalta. Jastrow belegt an dieser Stelle אצר חיותא als Kontraktion der Gebärmutter.
 - In 40a,8.11 deutet Jastrow פירן als Gestüt, Levy als Ortsnamen. Die Karte nennt beide Möglichkeiten. In 44a,13.15–16 unterscheiden sich die Lesarten זיפין und זיפיו durch den Besitzbezug.
@@ -74,31 +139,9 @@ Die Lesungen beziehen sich auf die punktierte Sefaria-Fassung, gebunden an Blatt
 - In Meila 18a,6.11 bleibt die Deutung von לנוולה als „für den Webstuhl“ oder „für den Weber“ unsicher.
 - Bei Tamid 29b,4.21 folgt die Karte der Lesung דקטרי für knotiges Holz und führt die bei Jastrow unter קטם genannte Variante דקטמי ausdrücklich an.
 
-### Verbleibende Lücken
+### Stand der ursprünglich fehlenden Angaben
 
-Von 21.259 Lücken gegenüber `474ee33c` wurden im ersten Durchgang 2.641 geschlossen, davon 54 durch KI-Einzellesungen und 2.587 durch vorläufige Vorschläge. Zwei weitere Durchgänge schlossen 561 und 1.687 Lücken. Im nächsten Durchgang wurden alle 846 Lücken in Bechorot bearbeitet. 7.021 bleiben offen. Die folgende Tabelle zeigt den aktuellen Stand der letzten 18 Traktate. Die 19 Traktate bis einschließlich Kidduschin haben vollständig belegte Felder. Jede Position wird genau einmal gezählt.
-
-| Traktat | Ohne Analyse | Formanalyse lückenhaft | Glosse oder Funktion fehlt | Insgesamt offen |
-| --- | ---: | ---: | ---: | ---: |
-| Bava Kamma | 0 | 0 | 0 | 0 |
-| Bava Metzia | 0 | 0 | 0 | 0 |
-| Bava Batra | 871 | 34 | 1.349 | 2.254 |
-| Sanhedrin | 850 | 54 | 1.409 | 2.313 |
-| Makkot | 0 | 0 | 0 | 0 |
-| Schewuot | 0 | 0 | 0 | 0 |
-| Avoda Sara | 0 | 0 | 0 | 0 |
-| Horajot | 0 | 0 | 0 | 0 |
-| Sewachim | 0 | 0 | 0 | 0 |
-| Menachot | 0 | 0 | 0 | 0 |
-| Chullin | 701 | 43 | 1.710 | 2.454 |
-| Bechorot | 0 | 0 | 0 | 0 |
-| Arachin | 0 | 0 | 0 | 0 |
-| Temura | 0 | 0 | 0 | 0 |
-| Keritot | 0 | 0 | 0 | 0 |
-| Meila | 0 | 0 | 0 | 0 |
-| Tamid | 0 | 0 | 0 | 0 |
-| Niddah | 0 | 0 | 0 | 0 |
-| Gesamt | 2.422 | 131 | 4.468 | 7.021 |
+Gegenüber `474ee33c` wurden 21.259 Lücken geschlossen. Im ersten Durchgang waren es 2.641, davon 54 KI-Einzellesungen und 2.587 vorläufige Vorschläge. Die nächsten Durchgänge schlossen 561, 1.687 und 16.370 Lücken. Die Positionslisten für offene und teilweise ausgefüllte Lesungen enthalten jetzt nur noch die Kopfzeilen. Beim Neuaufbau werden wieder auftretende Lücken weiterhin geprüft.
 
 ### Wie die Nachprüfung in die Karten eingeht
 
@@ -106,7 +149,7 @@ Von 21.259 Lücken gegenüber `474ee33c` wurden im ersten Durchgang 2.641 geschl
 - In `gap-proposals.tsv` sind Vorschläge an Traktat, Wortadresse, punktierte Kartenform und vorheriges Analysepaar gebunden. Ein Strich steht für einen fehlenden Wert. Der Aufbau prüft die Angaben nach der Kontextanalyse und vor dem Quellenvergleich. Änderungen der Eingabe, doppelt vergebene oder ungenutzte Adressen führen zum Abbruch. Die Vorschläge werden als `-tentative` ausgegeben und fließen nicht in das Training ein. Die Vergleichstabellen der Datenbank bewahren die Eingangslesarten.
 - Bei aramäischem ד vor hebräischem Nifal gilt die Sprachkennung für den Verbstamm, wie in Pessachim 35b,15.2. Das Präfix bleibt im Lemma sichtbar.
 - `audit_gemara.py` prüft die erste Lesart zusammen mit den positionsgebundenen Akademieangaben und den lokalen Formtabellen. Im TSV stehen die Hinweise mit einem Kontextfenster von bis zu fünf Wörtern je Seite. Das Fenster endet an Segmentgrenzen und ausgelassenen Positionen. Die Zählung der Hinweise kann sich überschneiden. Die zusätzliche Spalte „Prüfschwerpunkt“ gruppiert die Unterschiede automatisch. Sie ändert keine Analyse und schließt keinen Befund. So erscheinen etwa טעם und טעמא bei gleichem Code für den Status emphaticus als unterschiedliche Ansätze der Grundform. Bei einer hebräischen Analyse und einer aramäischen Vergleichsform bleibt die Sprachwahl am Beleg zu prüfen.
-- Zusätzlich zu den Lücken gibt es 57.876 ausgefüllte Stellen mit Vergleichshinweisen. Davon haben 22.644 eine abweichende Grundform oder Verbanalyse in Maʾagarim. Bei 35.232 weiteren weicht nur der Abgleich mit der aramäischen Formtabelle ab. Gründe sind etwa hebräisch-aramäische Homographen, nominal gebrauchte Partizipien und unterschiedliche Grundformkonventionen. Ein Beispiel für eine bewusst abweichende Lesung ist das Wortspiel mit אמר in Eruvin 53b,6.16 und 6.18. Die lokalen Tabellen ersetzen keine Lektüre der Grammatiken am einzelnen Beleg.
+- Vor dem KI-Verbvergleich hatten 56.995 ausgefüllte Stellen Vergleichshinweise. Davon haben 22.173 eine abweichende Grundform oder Verbanalyse in Maʾagarim. Bei 34.822 weiteren weicht nur der Abgleich mit der aramäischen Formtabelle ab. Gründe sind etwa hebräisch-aramäische Homographen, nominal gebrauchte Partizipien und unterschiedliche Grundformkonventionen. Ein Beispiel für eine bewusst abweichende Lesung ist das Wortspiel mit אמר in Eruvin 53b,6.16 und 6.18. Die lokalen Tabellen ersetzen keine Lektüre der Grammatiken am einzelnen Beleg.
 
 Die folgenden Berichte zu einzelnen Traktaten dokumentieren ihre jeweiligen Bearbeitungsstände vor dieser Nachprüfung. Für aktuelle Zahlen gelten die Übersicht oben und die neu erzeugten Karten.
 

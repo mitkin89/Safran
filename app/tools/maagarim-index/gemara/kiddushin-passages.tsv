@@ -488,6 +488,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 3b:1.3	נַפְשַׁהּ	נפש	ANcfsc/Sp3fs	-	o	sich selbst	Das Subjekt אשה steht vor dem Blattwechsel. Im Gegensatz zu מיקניא auf 3a hat מקניא hier ein Objekt, נפשה.
 5b:1.11	הֶקְדֵּשׁוֹת	הקדש	HNcmpa	-	o	geweihte Güter	Die Mehrzahl הקדשות bezeichnet Dinge, die durch Zahlung ausgelöst werden können.
 5b:3.17	וּבִיאָה	ו/ביאה	HC/Ncfsa	-	s	und Geschlechtsverkehr	-
+7a:3.3	לִפְלוֹנִי	ל/פלני	HR/Pf	-	i	einem Dritten	Die Frau bezeichnet den Empfänger der Mine. Die Kidduschin-Liste nennt „ein gewisser“.
+7a:3.4	וְאֶקַּדֵּשׁ	ו/קדש	HC/Vti1cs	-	p	und ich verlobe mich	Die Frau erklärt ihre eigene Verlobung mit dem Dritten. אֶקַּדֵּשׁ lässt sich als verkürztes Hitpael mit angeglichenem ת lesen. Auch eine passive Deutung ist möglich. Die Kidduschin-Liste nennt „und ich verlobe“.
+7a:6.5	וְאֶקַּדֵּשׁ	ו/קדש	HC/Vti1cs	-	p	und ich verlobe mich	Die Frau erklärt ihre eigene Verlobung mit dem Angesprochenen. אֶקַּדֵּשׁ lässt sich als verkürztes Hitpael mit angeglichenem ת lesen. Auch eine passive Deutung ist möglich. Die Kidduschin-Liste nennt „und ich verlobe“.
 8a:23.8	הִתְקַדְּשִׁי	קדש	HVtv2fs	-	p	verlobe dich	-
 8a:23.9	לִי	ל	HR/Sp1cs	-	b	mit mir	-
 8a:23.10	בְּמָנֶה״	ב/מנה	HR/Ncmsa	-	b	für eine Mine	-
@@ -507,16 +510,23 @@ ref	word	lemma	morph	subject	role	gloss	note
 9a:2.23	לִי״	ל	AR/Sp1cs	-	b	mit mir	-
 9a:3.21	מִיקַּדְּשַׁתְּ	קדש	AVtrfsa	2fs	p	verlobst du dich	Die Frage nach der Verlobung richtet sich an die Frau. Die Endung des Partizips bezeichnet die zweite Person feminin.
 9a:3.22	לִי״	ל	AR/Sp1cs	-	b	mit mir	-
+9a:9.9	יַקְנוּ״	קנה	HVhi3mp	-	q	sie übertragen das Eigentum	קרי ביה führt die alternative Vokalisierung יַקְנוּ ein. Das Hifil beschreibt die Übertragung aus der Sicht des Verkäufers. Die Kidduschin-Liste nennt „sie erwerben“.
+9b:16.10	וּכְתִב	ו/כתב	AC/Vqsmsa	-	q	und es steht geschrieben	Die aramäische Formel nach הואיל führt ein Schriftzitat mit dem passiven Partizip ein.
+10a:8.26	יָתֵר	יתר	HVqrmsa	-	p	er hat mehr Rechte	Der Ehemann ist das Subjekt. עליו stellt den Vergleich mit dem Vater her, dem die Nutznießung fehlt.
+10a:8.27	עָלָיו	על	HR/Sp3ms	-	Vergleich	ihm gegenüber	יתר עליו vergleicht die Rechte des Ehemanns mit denen des Vaters.
+10b:4.37	לִדְרוֹשׁ	ל/דרש	HR/Vqc	-	I	auszulegen	Der vorangestellte Infinitiv gehört zu אי אתה יודע. בקל וחומר nennt das Verfahren des Schlusses vom Leichteren auf das Schwerere.
 10b:5.5	בִּיאָתָהּ	ביאה	HNcfsc/Sp3fs	-	s	der Verkehr mit ihr	Im Vergleich mit der kanaanäischen Magd ist ביאתה jeweils Subjekt zu מאכילתה. Die Frage betrifft das Recht auf den Genuss der Hebe.
 10b:5.12	שֶׁבִּיאָתָהּ	ש/ביאה	HTr/Ncfsc/Sp3fs	-	s	bei der der Verkehr mit ihr	Im Vergleich mit der kanaanäischen Magd ist ביאתה jeweils Subjekt zu מאכילתה. Die Frage betrifft das Recht auf den Genuss der Hebe.
 10b:10.8	בִּיאָתָהּ	ביאה	HNcfsc/Sp3fs	-	s	der Verkehr mit ihr	Im Vergleich mit der kanaanäischen Magd ist ביאתה jeweils Subjekt zu מאכילתה. Die Frage betrifft das Recht auf den Genuss der Hebe.
 10b:10.20	שֶׁבִּיאָתָהּ	ש/ביאה	HTr/Ncfsc/Sp3fs	-	s	bei der der Verkehr mit ihr	Im Vergleich mit der kanaanäischen Magd ist ביאתה jeweils Subjekt zu מאכילתה. Die Frage betrifft das Recht auf den Genuss der Hebe.
+10b:14.29	לִדְרוֹשׁ	ל/דרש	HR/Vqc	-	I	auszulegen	Der vorangestellte Infinitiv gehört zu אי אתה יודע. בקל וחומר nennt das Verfahren des Schlusses vom Leichteren auf das Schwerere.
 10b:15.5	בִּיאָתָהּ	ביאה	HNcfsc/Sp3fs	-	s	der Verkehr mit ihr	Im Vergleich mit der kanaanäischen Magd ist ביאתה jeweils Subjekt zu מאכילתה. Die Frage betrifft das Recht auf den Genuss der Hebe.
 10b:15.15	שֶׁבִּיאָתָהּ	ש/ביאה	HTr/Ncfsc/Sp3fs	-	s	bei der der Verkehr mit ihr	Im Vergleich mit der kanaanäischen Magd ist ביאתה jeweils Subjekt zu מאכילתה. Die Frage betrifft das Recht auf den Genuss der Hebe.
 12a:1.32	מָצְיָ	מצי	AVqrfsa	-	H	sie kann	Zusammen מציא. Der feminine Bezug ergibt sich aus der Möglichkeit der Magd, den Restpreis durch Abzug zu verringern.
 12a:1.33	א	א	AT	-	U	ergänztes Alef	Zusammen מציא. Der feminine Bezug ergibt sich aus der Möglichkeit der Magd, den Restpreis durch Abzug zu verringern.
 12a:1.34	מְיגָרְעָא	גרע	AVprfsa	-	p	abziehen	-
 12a:7.13	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	שני zählt hier סלעים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+12b:6.12	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rav Josef, an den Rav Acha bar Huna die Frage schickt. Die Kidduschin-Liste nennt „vor ihn“.
 13a:4.22	מִיקַּדְּשַׁתְּ	קדש	AVtrfsa	2fs	p	verlobst du dich	Die Frage nach der Verlobung richtet sich an die Frau. Die Endung des Partizips bezeichnet die zweite Person feminin.
 13a:4.23	לִי	ל	AR/Sp1cs	-	b	mit mir	-
 13a:9.4	דְּקִדְּשָׁהּ	ד/קדש	ATr/Vpp3ms/Sp3fs	-	p	dass er sie verlobte	-
@@ -557,12 +567,41 @@ ref	word	lemma	morph	subject	role	gloss	note
 16a:11.11	פִּדְיוֹנָהּ	פדיון	HNcmsc/Sp3fs	-	o	ihren Auslösungspreis	-
 16b:5.11	לָהּ	ל	HR/Sp3fs	-	b	für sie	לָהּ(ם) bietet die Einzahl passend zu מיתת אדון. Der Bezug der eingeklammerten Pluralvariante bleibt offen.
 16b:5.12	ם	ם	HT	-	U	eingeklammertes Mem	לָהּ(ם) bietet die Einzahl passend zu מיתת אדון. Der Bezug der eingeklammerten Pluralvariante bleibt offen.
+18a:5.31	וְנִשְׁנֵית	ו/שנה	HC/VNrfsa	-	p	und sie wird ein zweites Mal verkauft	Das Partizip ergänzt נמכרת unter der Verneinung אינה. Es geht um die Wiederholung des Verkaufs der hebräischen Magd. Die Kidduschin-Liste nennt „wurde gelehrt“.
 18a:10.16	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier בני. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+18a:15.11	וְנִשְׁנֵית	ו/שנה	HC/VNrfsa	-	p	und sie wird ein zweites Mal verkauft	Das Partizip ergänzt נמכרת unter der Verneinung אינה. Es geht um die Wiederholung des Verkaufs der hebräischen Magd. Die Kidduschin-Liste nennt „wurde gelehrt“.
 20a:7.7	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
+20b:9.6	נִמְכַּר״	מכר	HVNp3ms	-	q	er wurde verkauft	Die zitierte Form נִמְכַּר ist mit Patach als Perfekt vokalisiert. כולו schließt den Verkauf nur eines Teils aus. Die Kidduschin-Liste nennt „verkauft werden“.
+20b:15.7	נִשְׁמַע	שמע	HVqi1cp	-	p	wir können schließen	ממדרשו nennt die Quelle der Folgerung. נִשְׁמַע lässt sich als erste Person Plural des Qal lesen, ebenso wäre ein unpersönliches Nifal im Perfekt denkbar. Die Kidduschin-Liste nennt „es wird erschlossen“.
+20b:16.21	הוֹרַע	רעע	HVHp3ms	-	p	es wurde eingeschränkt	כחו bezeichnet das Recht des Verkäufers auf Rücklösung. Das Hofal drückt die Beschränkung dieses Rechts aus. Die Kidduschin-Liste nennt „baufällig“.
+20b:16.22	כֹּחוֹ	כוח	HNcmsc/Sp3ms	-	s	sein Recht	הורע ist passiv. Die Rechtsstellung des Betroffenen ist Subjekt des Satzes.
+20b:17.2	שֶׁהוֹרַע	ש/רעע	HTr/VHp3ms	-	p	dass es eingeschränkt wurde	כחו ist die Rechtsstellung des Stifters. Das Hofal beschreibt den Nachteil, der ihm beim Eintritt des Jubeljahrs droht. Die Kidduschin-Liste nennt „baufällig“.
+20b:17.3	כֹּחוֹ	כוח	HNcmsc/Sp3ms	-	s	sein Recht	הורע ist passiv. Die Rechtsstellung des Betroffenen ist Subjekt des Satzes.
+20b:18.9	וְהוֹרַע	ו/רעע	HC/VHp3ms	-	p	und es wurde eingeschränkt	הואיל ו führt den Grund ein. Das Hofal bezieht sich auf das zeitlich beschränkte Rücklösungsrecht bei Häusern in ummauerten Städten. Die Kidduschin-Liste nennt „baufällig“.
+20b:18.10	כֹּחוֹ	כוח	HNcmsc/Sp3ms	-	s	sein Recht	הורע ist passiv. Die Rechtsstellung des Betroffenen ist Subjekt des Satzes.
+20b:20.19	הוֹרַע	רעע	HVHp3ms	-	p	es wurde eingeschränkt	כחו bezeichnet das Recht des Verkäufers auf Rücklösung. Das Hofal drückt die Beschränkung dieses Rechts aus. Die Kidduschin-Liste nennt „baufällig“.
+20b:20.20	כֹּחוֹ	כוח	HNcmsc/Sp3ms	-	s	sein Recht	הורע ist passiv. Die Rechtsstellung des Betroffenen ist Subjekt des Satzes.
+20b:20.27	שֶׁהוֹרַע	ש/רעע	HTr/VHp3ms	-	p	dass es eingeschränkt wurde	כחו ist die Rechtsstellung des Stifters. Das Hofal beschreibt den Nachteil, der ihm beim Eintritt des Jubeljahrs droht. Die Kidduschin-Liste nennt „baufällig“.
+20b:20.28	כֹּחוֹ	כוח	HNcmsc/Sp3ms	-	s	sein Recht	הורע ist passiv. Die Rechtsstellung des Betroffenen ist Subjekt des Satzes.
+20b:21.6	הוֹרַע	רעע	HVHp3ms	-	p	es wurde eingeschränkt	Das Subjekt כחו bezeichnet das Recht des Verkäufers des Erbfelds. Die Beschränkung betrifft die sofortige Rücklösung. Die Kidduschin-Liste nennt „baufällig“.
+20b:21.7	כֹּחוֹ	כוח	HNcmsc/Sp3ms	-	s	sein Recht	הורע ist passiv. Die Rechtsstellung des Betroffenen ist Subjekt des Satzes.
+20b:21.8	לִיגָּאֵל	ל/גאל	HR/VNc	-	I	zurückgelöst zu werden	Die Vokalisierung לִיגָּאֵל zeigt das Nifal. מיד gibt an, wann der verkaufte Besitz zurückgelöst werden kann. Die Kidduschin-Liste nennt „ausgelöst zu werden“.
+20b:22.9	לִיגָּאֵל	ל/גאל	HR/VNc	-	I	zurückgelöst zu werden	Die Vokalisierung לִיגָּאֵל zeigt das Nifal. מיד gibt an, wann der verkaufte Besitz zurückgelöst werden kann. Die Kidduschin-Liste nennt „ausgelöst zu werden“.
+21a:4.18	הוֹרַע	רעע	HVHp3ms	-	p	es wurde eingeschränkt	Das Hofal bezieht sich auf כחו. Das Rücklösungsrecht des Hausverkäufers bleibt zeitlich beschränkt. Die Kidduschin-Liste nennt „baufällig“.
+21a:4.19	כֹּחוֹ	כוח	HNcmsc/Sp3ms	-	s	sein Recht	הורע ist passiv. Die Rechtsstellung des Betroffenen ist Subjekt des Satzes.
+21a:4.26	לִיגָּאֵל	ל/גאל	HR/VNc	-	I	zurückgelöst zu werden	Die Form לִיגָּאֵל ist als Nifal vokalisiert. לעולם bezieht sich auf die Möglichkeit, das Geweihte jederzeit zurückzulösen. Die Kidduschin-Liste nennt „ausgelöst zu werden“.
+21a:5.34	הוֹרַע	רעע	HVHp3ms	-	p	es wurde eingeschränkt	Das Subjekt כחו bezeichnet das Recht des Verkäufers des Erbfelds. Die Beschränkung betrifft die sofortige Rücklösung. Die Kidduschin-Liste nennt „baufällig“.
+21a:5.35	כֹּחוֹ	כוח	HNcmsc/Sp3ms	-	s	sein Recht	הורע ist passiv. Die Rechtsstellung des Betroffenen ist Subjekt des Satzes.
+21a:7.16	הוֹרַע	רעע	HVHp3ms	-	p	es wurde eingeschränkt	Das Subjekt כחם bezeichnet das gemeinsame Recht im Singular mit einem Pluralsuffix. Die Beschränkung betrifft das zweite Jahr. Die Kidduschin-Liste nennt „baufällig“.
+21a:7.17	כֹּחָם	כח	HNcmsc/Sp3mp	-	s	ihr Recht	Das Pluralsuffix nennt die Betroffenen. כחם ist Subjekt des Hofals. Die Kidduschin-Liste nennt „Kraft“.
 21a:10.8	דִּכְתִיבָ	ד/כתב	ATr/Vqsfsa	-	y	dass sie geschrieben steht	Beide Formen von כתיבא beziehen sich auf גאולה, Auslösung. Das abschließende Alef ist jeweils ergänzt.
 21a:10.9	א	א	AT	-	U	ergänztes Alef	Beide Formen von כתיבא beziehen sich auf גאולה, Auslösung. Das abschließende Alef ist jeweils ergänzt.
 21a:10.12	כְּתִיבָ	כתב	AVqsfsa	-	y	geschrieben steht	Beide Formen von כתיבא beziehen sich auf גאולה, Auslösung. Das abschließende Alef ist jeweils ergänzt.
 21a:10.13	א	א	AT	-	U	ergänztes Alef	Beide Formen von כתיבא beziehen sich auf גאולה, Auslösung. Das abschließende Alef ist jeweils ergänzt.
+22b:3.14	מְעוּמָּד	עמד	HVPsmsa	-	y	aufrecht	Das Puʿalpartizip beschreibt die aufrechte Stellung des Türpfostens. Die Form bleibt trotz des femininen מזוזה unverändert.
+22b:3.18	מְעוּמָּד	עמד	HVPsmsa	-	y	aufrecht	Der Vergleich mit dem Türpfosten erfordert eine aufrecht stehende Tür. Die Vokalisierung מְעוּמָּד spricht für das Puʿalpartizip.
+23a:4.6	לַן	ל	AR/Sp1cp	-	i	uns	In קמשמע לן bezeichnet das Suffix an ל die Adressaten der Belehrung über die Mitwirkung Dritter. Die Kidduschin-Liste nennt „uns“.
+25a:4.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי weist auf Rav Chisda voraus, der auf die Mischna über die Körperteile verweist. Die Kidduschin-Liste nennt „vor ihn“.
 25a:11.8	וְתַנְיַ	ו/תני	AC/Vqp3ms/Sp3fs	-	v	und er lehrte sie	Das He ergänzt den Rückverweis auf die Lehre Ben Asais.
 25a:11.9	הּ	ה	AT	-	U	ergänztes Suffix	Das He ergänzt den Rückverweis auf die Lehre Ben Asais.
 25a:19.1	נְהִי	נהי	AVqi3ms	-	j	zugestanden	-
@@ -577,8 +616,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 25a:19.10	מַיִם	מים	HNcmpa	-	s	Wasser	-
 25a:19.11	בָּעֵינַן	בעי	AVqrmpa	1cp	p	wir verlangen	-
 26a:7.36	דָּמִים	דמים	HNcmpa	-	o	Geld	Hier ist die Zahlung eines Betrags gemeint. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
+27a:9.5	וּמְטַלְטְלִין	ו/מטלטלין	HC/Ncmpa	-	s	und bewegliche Sachen	Parallel zu שדה benennt das substantivierte מטלטלין die zweite Vermögensart, die einem anderen Empfänger zufallen soll.
+27a:9.6	לְאַחֵר	ל/אחר	HR/Aamsa	-	i	einem anderen	Zweiter Empfänger im Gegensatz zum Empfänger des Grundstücks.
 27a:11.7	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
 27a:11.12	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
+27a:12.4	יָפֶה	יפה	HAamsa	-	y	stärker	Die Vergleichskonstruktion mit מן stellt die Rechtswirkung des Geldes derjenigen der Urkunde gegenüber. יָפֶה ist prädikatives Adjektiv.
 27a:12.19	הֶקְדֵּשׁוֹת	הקדש	HNcmpa	-	o	geweihte Güter	Die Mehrzahl הקדשות bezeichnet Dinge, die durch Zahlung ausgelöst werden können.
 27b:1.6	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Der Käufer hat den Preis für alle zehn Felder gezahlt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
 27b:1.12	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Im Gegenfall hat der Käufer den Gesamtpreis der Felder noch nicht entrichtet. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
@@ -590,6 +632,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 28b:6.3	א	א	AT	-	U	ergänztes Alef	שכיחא bezieht sich jeweils auf מילתא. Beim zweiten Vorkommen wird die Häufigkeit verneint.
 28b:6.9	שְׁכִיחָ	שכח	AVqsfsa	-	a	häufig ist	שכיחא bezieht sich jeweils auf מילתא. Beim zweiten Vorkommen wird die Häufigkeit verneint.
 28b:6.10	א	א	AT	-	U	ergänztes Alef	שכיחא bezieht sich jeweils auf מילתא. Beim zweiten Vorkommen wird die Häufigkeit verneint.
+30b:6.22	אָדָם	אדם	HNcmsa	-	g	des Menschen	של אדם bezeichnet den Träger des Triebes.
+30b:6.23	מִתְחַדֵּשׁ	חדש	HVtrmsa	-	p	er erneuert sich	יצרו ist das Subjekt. Das Hitpaelpartizip beschreibt die tägliche Erneuerung des Triebs. Die Kidduschin-Liste nennt „erneuern“.
 30b:10.14	וְ	ו	AC	-	k	und	Die Vorlage ergänzt Nun in ו[נ]לבשיה. Die Lesung der ersten Person Plural folgt der parallelen Form ונכסייה.
 30b:10.15	נַ	נ	AT	-	U	ergänztes Präfix	Die Vorlage ergänzt Nun in ו[נ]לבשיה. Die Lesung der ersten Person Plural folgt der parallelen Form ונכסייה.
 30b:10.16	לְבְּשַׁיהּ	לבש	AVai1cp/Sp3fs	-	p	wir kleiden sie	Die Vorlage ergänzt Nun in ו[נ]לבשיה. Die Lesung der ersten Person Plural folgt der parallelen Form ונכסייה.
@@ -601,6 +645,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 30b:10.22	קִפְצוּ	קפץ	AVqi3mp	-	p	sich bewerben	ד[ל]קפצו verteilt sich auf drei Positionen. Das ergänzte Lamed kennzeichnet die angestrebte Folge.
 30b:10.23	עֲלַהּ	על	AR/Sp3fs	-	b	um sie	-
 30b:10.24	אִינָשֵׁי	אנש	ANcmpa	-	s	Männer	-
+31b:8.6	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי bezeichnet Rabbi Jochanan, den Assi wegen der Reise zu seiner Mutter befragt. Die Kidduschin-Liste nennt „vor ihn“.
+31b:9.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rabbi Elasar, den Assi nach der Reaktion Rabbi Jochanans fragt. Die Kidduschin-Liste nennt „vor ihn“.
 34a:8.9	לְמַעַן	למען	HC	-	l	damit	-
 34a:8.10	יִרְבּוּ	רבה	HVqi3mp	-	p	sich mehren	-
 34a:8.11	יְמֵיכֶם״	יום	HNcmpc/Sp2mp	-	s	eure Tage	-
@@ -628,6 +674,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 39b:7.35	לָךְ	ל	HR/Sp2ms	-	i	dir	-
 39b:7.36	וְהַאֲרַכְתָּ	ו/ארך	HC/Vhp2ms	-	p	und du verlängerst	-
 39b:7.37	יָמִים״	יום	HNcmpa	-	o	die Tage	-
+39b:8.5	עֲלֵה	עלה	HVqv2ms	-	p	steig hinauf	Der Vater erteilt dem Sohn zwei Aufträge. עֲלֵה ist wie והבא ein Imperativ.
 39b:8.32	לְמַעַן	למען	HC	-	l	damit	Die Verheißungen aus Segment 7 werden hier auf die kommende Welt bezogen.
 39b:8.33	יִיטַב	יטב	HVqi3ms	-	p	es gut geht	-
 39b:8.34	לָךְ״	ל	HR/Sp2ms	-	i	dir	-
@@ -663,6 +710,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 40a:14.7	בֵּית	בית	HNcmsc	-	c	das Haus	-
 40a:14.8	יִשְׂרָאֵל	ישראל	HNp	-	g	Israel	-
 40a:14.9	בְּלִבָּם״	ב/לב	HR/Ncmsc/Sp3mp	-	b	an ihrem Herzen	-
+42b:2.11	נִקְנֶה	קנה	HVNrmsa	-	p	er kommt zustande	מקח ist das Subjekt. נִקְנֶה mit Segol ist als Nifalpartizip vokalisiert und bezeichnet das Zustandekommen des Kaufs. Die Kidduschin-Liste nennt „wird erworben“.
+42b:3.7	נִקְנֶה	קנה	HVNrmsa	-	p	er kommt zustande	מקח ist das Subjekt. נִקְנֶה mit Segol ist als Nifalpartizip vokalisiert und bezeichnet das Zustandekommen des Kaufs. Die Kidduschin-Liste nennt „wird erworben“.
+42b:4.3	יָתֵר	יתר	HD	-	d	mehr	Das adverbial gebrauchte יתר gibt mit משתות an, dass die Abweichung ein Sechstel übersteigt.
 42b:8.6	שָׁלִיחַ	שליח	HNcmsa	-	s	der Beauftragte	-
 42b:8.7	מָעַל	מעל	HVqp3ms	-	p	vergriff sich an Heiligem	מָעַל ist hier ein Verb. Wer für das Vergehen haftet, hängt von der Ausführung des Auftrags ab.
 42b:8.10	בַּעַל	בעל	HNcmsc	-	c	der Herr	-
@@ -672,10 +722,24 @@ ref	word	lemma	morph	subject	role	gloss	note
 44a:15.21	לָא	לא	ATn	-	m	nicht	-
 44a:15.22	עֲיַילִ	עלל	AVqp1cs	-	p	ich trat ein	Das Jod ergänzt die erste Person. אנא stützt diese Lesung.
 44a:15.23	י	י	AT	-	U	ergänztes Jod	Das Jod ergänzt die erste Person. אנא stützt diese Lesung.
+44b:7.11	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי weist auf Rav voraus, an den die Darstellung mit vertauschten Zuschreibungen geschickt wird. Die Kidduschin-Liste nennt „vor ihn“.
+44b:8.12	נִתְרַצָּה	רצה	HVDp3ms	-	p	er hat zugestimmt	שמא führt die mögliche Zustimmung des Vaters ein. Das Präfix נת kennzeichnet das rabbinische Nitpael. Die Kidduschin-Liste nennt „erklärte sich einverstanden“.
+44b:8.19	נִתְרַצָּה	רצה	HVDp3ms	-	p	er hat zugestimmt	שמא לא führt den Fall fehlender Zustimmung des Vaters ein. Das Präfix נת kennzeichnet das Nitpael. Die Kidduschin-Liste nennt „erklärte sich einverstanden“.
+45a:4.11	נִתְרַצָּה	רצה	HVDp3ms	-	p	er hat zugestimmt	Die mögliche Zustimmung des Vaters betrifft die erste Verlobung. נתרצה ist die rabbinische Nitpaelform. Die Kidduschin-Liste nennt „erklärte sich einverstanden“.
+45a:4.19	נִתְרַצָּה	רצה	HVDp3ms	-	p	er hat zugestimmt	Die Verneinung erfasst beide Verlobungen. Das Präfix נת kennzeichnet das Nitpael. Die Kidduschin-Liste nennt „erklärte sich einverstanden“.
+45a:5.30	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	רבי ist das Subjekt. Der Lehrsatz betrifft die Schwester einer geschiedenen Frau.
+45a:6.31	נִתְרַצָּה	רצה	HVDp3ms	-	p	er hat zugestimmt	שמא führt die mögliche Zustimmung des Vaters ein. Das Präfix נת kennzeichnet das rabbinische Nitpael. Die Kidduschin-Liste nennt „erklärte sich einverstanden“.
+45b:2.14	נִתְרַצָּה	רצה	HVDp3ms	-	p	er hat zugestimmt	שמא führt die mögliche Zustimmung des Vaters ein. Das Präfix נת kennzeichnet das rabbinische Nitpael. Die Kidduschin-Liste nennt „erklärte sich einverstanden“.
+45b:7.17	וִימַחֶה	ו/מחה	HC/Vpi3ms	-	p	und er erhebt Einspruch	Nach der Rückkehr könnte der Vater der Heirat widersprechen. Die Vokalisierung וִימַחֶה entspricht dem Piʿel des Verbs für das Einlegen eines Einspruchs. Die Kidduschin-Liste nennt „und er widerspreche“.
+45b:7.26	וִימַחֶה	ו/מחה	HC/Vpi3ms	-	p	und er erhebt Einspruch	Nach der Rückkehr könnte der Vater der Heirat widersprechen. Die Vokalisierung וִימַחֶה entspricht dem Piʿel des Verbs für das Einlegen eines Einspruchs. Die Kidduschin-Liste nennt „und er widerspreche“.
+45b:9.3	וְנִיסֵּת	ו/נשא	HC/VNp3fs	-	p	und sie heiratete	Der Verlobung mit Wissen des Vaters folgt die Heirat ohne sein Wissen. ניסת ist die verkürzte feminine Nifalform. Die Kidduschin-Liste nennt „zünden an“.
+45b:11.5	וְנִיסֵּת	ו/נשא	HC/VNp3fs	-	p	und sie heiratete	Sowohl Verlobung als auch Heirat erfolgen ohne Wissen des Vaters. ניסת ist die verkürzte feminine Nifalform. Die Kidduschin-Liste nennt „zünden an“.
+47a:14.12	שֶׁנִּגְנַב	ש/גנב	HTr/VNp3ms	-	p	dass es gestohlen worden war	Die Frau stellt fest, dass das hinterlegte Gut gestohlen wurde oder verloren ging. Das Nifal steht parallel zu שאבד. Die Kidduschin-Liste nennt „Dieb“.
 47b:10.41	וּבִמְקַדֵּשׁ	ו/ב/קדש	HC/R/Vprmsa	-	Thema	und bei dem, der sich verlobt	-
 47b:10.42	בְּמִלְוָה	ב/מלוה	HR/Ncfsa	-	b	mittels einer Darlehensforderung	-
 48a:6.18	וּבִמְקַדֵּשׁ	ו/ב/קדש	HC/R/Vprmsa	-	Thema	und bei dem, der sich verlobt	-
 48a:6.19	בְּמִלְוָה	ב/מלוה	HR/Ncfsa	-	b	mittels einer Darlehensforderung	-
+48a:12.10	וְאֶקַּדֵּשׁ	ו/קדש	HC/Vti1cs	-	p	und ich verlobe mich	Die Frau erklärt ihre eigene Verlobung mit dem Angesprochenen. אֶקַּדֵּשׁ lässt sich als verkürztes Hitpael mit angeglichenem ת lesen. Auch eine passive Deutung ist möglich. Die Kidduschin-Liste nennt „und ich verlobe“.
 48b:2.10	וּמְקַדֵּשׁ	ו/קדש	HC/Vprmsa	-	Thema	und wer sich verlobt	-
 48b:2.11	בְּמִלְוָה	ב/מלוה	HR/Ncfsa	-	b	mittels einer Darlehensforderung	-
 48b:3.16	וּמְקַדֵּשׁ	ו/קדש	HC/Vprmsa	-	Thema	und wer sich verlobt	-
@@ -690,11 +754,19 @@ ref	word	lemma	morph	subject	role	gloss	note
 50a:14.26	מִילֵּי	מלה	ANcfpa	-	o	Worte	-
 52b:2.19	מִיקַּדְּשַׁתְּ	קדש	AVtrfsa	2fs	p	du wirst verlobt	Hier folgt die Erklärung des Mannes auf die Übergabe fremden Geldes. Die Form allein entscheidet nicht über die Gültigkeit.
 52b:2.20	לִי	ל	AR/Sp1cs	-	b	mit mir	-
+52b:2.24	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי weist auf Rava voraus, dem die Verlobung mit geraubtem Geld vorgetragen wird. Die Kidduschin-Liste nennt „vor ihn“.
+52b:3.7	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rava, der den Pächter nach der Erlaubnis zur Verwendung der Zwiebeln fragt. Die Kidduschin-Liste nennt „vor ihn“.
+52b:4.18	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי bezeichnet Rava, der den Fall der Verlobung mit fremdem Bier beurteilt. Die Kidduschin-Liste nennt „vor ihn“.
 52b:10.9	וּמָעֲלָה	ו/מעל	HC/Vqp3fs	-	p	und sie begeht	In Lev 5,21 folgen auf das Verb ומעלה das stammverwandte Substantiv מַעַל und die Ergänzung בה׳. Vgl. das Verb מָעַל in 42b.
 52b:10.10	מַעַל	מעל	HNcmsa	-	o	eine Veruntreuung	In Lev 5,21 folgen auf das Verb ומעלה das stammverwandte Substantiv מַעַל und die Ergänzung בה׳. Vgl. das Verb מָעַל in 42b.
 52b:10.11	בַּה׳״	ב/יהוה	HR/Np	-	b	am Herrn	-
+52b:13.38	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	Rabbi Meir ist der Lehrer. לי bezeichnet Symmachos, der seine Lehre weitergibt.
+54a:2.15	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bezeichnet die dienenden Engel. Der Artikel und die Stellung nach מלאכי sprechen für den substantivischen Gebrauch des Verbalnomens.
+54a:5.11	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bezeichnet die dienenden Engel. Der Artikel und die Stellung nach מלאכי sprechen für den substantivischen Gebrauch des Verbalnomens.
+54b:8.7	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	Die Frage כמאן סבירא להו gilt der Auffassung der Schule Hillels. Das Pluralsuffix steht direkt an ל. Die Kidduschin-Liste nennt „ihnen“.
 56a:1.5	דָּמִים	דמים	HNcmpa	-	s	die Gelder	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
 56a:1.34	דָּמִים	דמים	HNcmpa	-	s	die Gelder	Die Gelder kehren an ihren ursprünglichen Ort zurück. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
+56b:10.23	שֶׁיִּפְרֹט	ש/פרט	HTr/Vqi3ms	-	p	dass er ausdrücklich nennt	Die Schrift ist das Subjekt. Das Cholam in יִפְרֹט spricht für Qal. Gemeint ist die ausdrückliche Angabe einer Ausnahme. Die Kidduschin-Liste nennt „dass er ausdrücklich nennt“.
 58a:5.6	פָּלְגָאָ	פלגאה	ANcmsd	-	s	der Streitlustige	Das ergänzte He ergibt פלגאה. Levy zu פלגאה nennt Mar Jehuda. Die genaue Nuance von אוקמינכו bleibt unsicher.
 58a:5.7	ה	ה	AT	-	U	ergänztes He	Das ergänzte He ergibt פלגאה. Levy zu פלגאה nennt Mar Jehuda. Die genaue Nuance von אוקמינכו bleibt unsicher.
 58a:5.8	אוֹקְמִינְכוּ	קום	AVap3ms/Sp2mp	-	p	er brachte euch zum Stehen	Das ergänzte He ergibt פלגאה. Levy zu פלגאה nennt Mar Jehuda. Die genaue Nuance von אוקמינכו bleibt unsicher.
@@ -708,6 +780,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 60b:13.14	קָאָמְרָ	קא/אמר	AT/Vqrfsa	-	v	sie sagt	Das ergänzte He in קאמרה markiert die Sprecherin.
 60b:13.15	ה	ה	AT	-	U	ergänztes He	Das ergänzte He in קאמרה markiert die Sprecherin.
 60b:16.27	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
+62b:3.27	לְגָרְשָׁהּ	ל/גרש	HR/Vpc/Sp3fs	-	I	sich von ihr zu scheiden	בידו regiert den Infinitiv mit ל. Das Suffix bezeichnet dieselbe Frau wie im folgenden לקדשה. Die Kidduschin-Liste nennt „er entließ sie“.
+63a:10.10	רְקוֹד	רקד	HVqv2ms	-	p	tanze	לפני bezeichnet die Sprecherin, vor der der Angesprochene tanzen soll. רְקוֹד steht parallel zu weiteren Aufforderungen. Die Kidduschin-Liste nennt „hüpfen“.
 65a:23.7	עֵדֵי	עד	HNcmpc	-	c	Zeugen	-
 65a:23.8	יִחוּד	יחוד	HNcmsa	-	g	des Alleinseins	-
 65a:23.9	וְלֵיכָּא	ו/ליכא	AC/Tn	-	m	und es gibt keine	-
@@ -721,21 +795,30 @@ ref	word	lemma	morph	subject	role	gloss	note
 65b:1.36	בִיאָה	ביאה	HNcfsa	-	g	des Geschlechtsverkehrs	Die Diskussion unterscheidet Zeugen des bloßen Alleinseins und Zeugen des Geschlechtsverkehrs.
 65b:4.13	מָצְיָ	מצי	AVqrfsa	-	H	sie kann	מציא ist die feminine Form. Es folgt die Aussage der Frau über die beiden Männer.
 65b:4.14	א	א	AT	-	U	ergänztes Alef	מציא ist die feminine Form. Es folgt die Aussage der Frau über die beiden Männer.
+66a:6.38	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי bezeichnet Mar Schmuel, den der Mann nach dem Bericht des Boten befragt. Die Kidduschin-Liste nennt „vor ihn“.
+66a:8.22	וְקָרָא	ו/קרא	HC/Vqp3ms	-	p	und er rief	König Jannai lässt bei seiner Rückkehr die Weisen Israels zusammenrufen. לכל חכמי ישראל bezeichnet die Gerufenen.
+66b:5.4	לָדוּן	ל/דון	HR/Vqc	-	I	zu argumentieren	התחיל regiert den Infinitiv. Rabbi Akiva beginnt einen Vergleich der Anforderungen an die Beweisführung. Die Kidduschin-Liste nennt „entscheide“.
 69b:15.14	יֹאכְל	אכל	HVqi3mp	-	p	sie sollen essen	Das ergänzte Waw vervollständigt die Pluralform יאכלו, die schon in Wort 7 ungeteilt steht.
 69b:15.15	וּ	ו	HT	-	U	ergänztes Waw	Das ergänzte Waw vervollständigt die Pluralform יאכלו, die schon in Wort 7 ungeteilt steht.
 70a:12.18	לְ	ל	AR	-	U	eingeklammertes Lamed	Die Vorlage setzt ל in Klammern. Ohne ל kann der Diener Rav Jehudas Subjekt von שקיל sein. Die Konstruktion bleibt offen.
 70a:12.19	שַׁמָּעֵיהּ	שמע	ANcmsc/Sp3ms	-	U	sein Diener	Die Vorlage setzt ל in Klammern. Ohne ל kann der Diener Rav Jehudas Subjekt von שקיל sein. Die Konstruktion bleibt offen.
+70a:13.5	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי bezeichnet Rav Nachman, vor dessen Gericht die Vorladung erfolgt. Die Kidduschin-Liste nennt „vor ihn“.
+70a:13.14	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Nach Erhalt der Vorladung sucht Rav Jehuda Rat. Das Suffix an קמי verweist auf Rav Huna. Die Kidduschin-Liste nennt „vor ihn“.
+70a:14.20	שֶׁנִּתְמַנָּה	ש/מנה	HTr/VDp3ms	-	p	dass er ernannt wurde	כיון ש führt den Zeitpunkt der Ernennung zum Gemeindevorsteher ein. נת kennzeichnet das rabbinische Nitpael. Die Kidduschin-Liste nennt „sobald er ernannt wird“.
 71b:15.20	מַעַבַּרְתָּ	מעברת	ANcfsd	-	B	die Furt	Zusammen מעברתא. Die Furt von Gizma ist hier eine geografische Grenze.
 71b:15.21	א	א	AT	-	U	ergänztes Alef	Zusammen מעברתא. Die Furt von Gizma ist hier eine geografische Grenze.
 72a:1.3	דְּ	ד	ATr	-	l	dass	Die ergänzte Partikel ד steht vor dem gleichlautenden ersten Wurzelkonsonanten von דליוהּ. Das Suffix verweist auf die Brücke.
 72a:1.4	דַלְיוּהּ	דלי	AVpp3mp/Sp3ms	-	p	sie verlegten ihn flussaufwärts	Die ergänzte Partikel ד steht vor dem gleichlautenden ersten Wurzelkonsonanten von דליוהּ. Das Suffix verweist auf die Brücke.
 72a:1.5	פָּרְסָאֵי	פרסאי	ANcmpa	-	s	die Perser	-
+72a:10.5	הַרְאֵנִי	ראה	HVhv2ms/Sp1cs	-	p	zeig mir	Rabbi fordert Levi auf, ihm die Perser zu beschreiben. ה gehört zum Hifilimperativ und ני bezeichnet den Sprecher. Die Kidduschin-Liste nennt „sah“.
+72a:10.32	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bezeichnet die dienenden Engel. Der Artikel und die Stellung nach מלאכי sprechen für den substantivischen Gebrauch des Verbalnomens.
 75a:3.12	שֶׁבִּיאָתוֹ	ש/ביאה	HTr/Ncfsc/Sp3ms	-	s	dessen Geschlechtsverkehr	-
 75a:3.18	שֶׁבִּיאָתוֹ	ש/ביאה	HTr/Ncfsc/Sp3ms	-	s	dessen Geschlechtsverkehr	-
 75a:14.9	לְמִיתְלְ	ל/תלי	AR/Vqc/Sp3fs	-	I	sie zuzuschreiben	Die Vorlage zerlegt למיתל[י]הּ. Es geht darum, die Schwangerschaft dem Verlobten zuzuschreiben.
 75a:14.10	יַ	י	AT	-	U	ergänzter Wortteil	Die Vorlage zerlegt למיתל[י]הּ. Es geht darum, die Schwangerschaft dem Verlobten zuzuschreiben.
 75a:14.11	הּ	ה	AT	-	U	abgetrenntes Suffix	Die Vorlage zerlegt למיתל[י]הּ. Es geht darum, die Schwangerschaft dem Verlobten zuzuschreiben.
 75a:14.12	בְּאָרוּס	ב/ארוס	HR/Ncmsa	-	b	dem Verlobten	-
+76b:8.20	לָדוּן	ל/דון	HR/Vqc	-	I	zu richten	כשרים regiert den Infinitiv. דיני נפשות bezeichnet die Art der zu verhandelnden Fälle. Die Kidduschin-Liste nennt „entscheide“.
 77a:8.41	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier עממים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
 77b:2.6	שָׁלֹשׁ	שלש	HAcfsa	-	z	drei	-
 77b:2.7	בִּיאוֹת	ביאה	HNcfpa	-	o	Akte des Geschlechtsverkehrs	Gemeint ist dreimaliger Verkehr mit derselben Witwe. Auf 37b bezeichnet dieselbe Form den Einzug ins Land.
@@ -792,6 +875,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 80b:3.21	ן	ן	HT	-	U	ergänztes Schlussnun	בהן verweist auf die klaren Flüssigkeiten. Die feminine Suffixform bleibt trotz des maskulinen Bezugswortes erhalten.
 81a:12.4	דְּ	ד	ATr	-	l	der	Das ergänzte ד verbindet die Hälfte mit der Leiter. Das Dalet von דרגא gehört zum Substantiv.
 81a:12.5	דַרְגָּא	דרגא	ANcmsd	-	g	Leiter	Das ergänzte ד verbindet die Hälfte mit der Leiter. Das Dalet von דרגא gehört zum Substantiv.
+81b:8.15	וְדָר	ו/דור	HC/Vqrmsa	-	p	und er wohnt	Das Partizip steht parallel zu מתייחד und beschreibt das erlaubte Zusammenwohnen mit Mutter oder Tochter.
 81b:8.21	אַמְרִ	אמר	AVqp1cs/Sp3fs	-	v	ich sagte es	Zusammen אמר[ית]הּ. Die erste Person berichtet, dass sie die Aussage vor Schmuel wiederholte.
 81b:8.22	יתַ	ית	AT	-	U	ergänzter Wortteil	Zusammen אמר[ית]הּ. Die erste Person berichtet, dass sie die Aussage vor Schmuel wiederholte.
 81b:8.23	הּ	ה	AT	-	U	abgetrenntes Suffix	Zusammen אמר[ית]הּ. Die erste Person berichtet, dass sie die Aussage vor Schmuel wiederholte.

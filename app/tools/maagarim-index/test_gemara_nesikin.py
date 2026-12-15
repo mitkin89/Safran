@@ -35,6 +35,8 @@ class PendingTractateTests(unittest.TestCase):
     def test_pending_positions_must_match_word_and_missing_information(self):
         audit = Comparison('Bava Batra')
         word = clean('מִכְּנֶגְדָּן')
+        # Exercise the pending guard even when the real backlog is empty.
+        audit.pending = {f'2b:15.{i}': (word, 'open') for i in (9, 24, 27)}
         args = ('2b', 15, 9, word, None)
         self.assertEqual(audit.check(*args, 'open', (), ('open', ()))[0], 'bava-batra-open')
         with self.assertRaisesRegex(ValueError, 'Incomplete'):

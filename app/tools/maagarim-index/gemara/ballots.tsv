@@ -21864,7 +21864,7 @@ ref	word	hash	A	B	pick	role	status	alt	reason
 28b:11.11	לְחִזְקִיָּהוּ	2c04a397f39b75f8	1i	1i	A	i	pair-same	-	same
 28b:11.12	מֶלֶךְ	d6ee1957ed00fa82	1c	1A	A	c	pair-same	-	role
 28b:11.13	יְהוּדָה	abdaaeb9f5500b3b	1g	1g	A	g	pair-same	-	same
-28b:11.14	שֶׁבָּא	5a61e307a80a5654	1p	1p	A	p	pair-same	-	same
+28b:11.14	שֶׁבָּא	5a61e307a80a5654	1p	1p	A	p	pair-judged	-	edit
 28b:16.2	הָנֵי	cfac3ca0d50c4eb6	1h	2h	1	h	pair-judged	-	lex
 28b:16.3	שְׁמוֹנֶה	1cd793e2b9799489	1z	1z	A	z	pair-same	-	same
 28b:16.4	עֶשְׂרֵה	0742a5199c4ee942	1z	1z	A	z	pair-same	-	same
@@ -23107,7 +23107,7 @@ ref	word	hash	A	B	pick	role	status	alt	reason
 30a:2.25	רַב	8da71f417e47ef68	1t	1t	A	t	pair-same	-	same
 30a:2.26	חִסְדָּא	3b9d844fb8b369b6	1n	1n	A	n	pair-same	-	same
 30a:2.27	אָמַר	24ed2f9a5db74cfa	2v	2v	A	v	pair-same	-	same
-30a:2.28	מְעוּמָּד	08d6981cb5927e79	1d	1d	A	d	pair-same	-	same
+30a:2.28	מְעוּמָּד	08d6981cb5927e79	1d	1d	A	d	pair-judged	-	edit
 30a:2.29	רַב	8da71f417e47ef68	1t	1t	A	t	pair-same	-	same
 30a:2.30	שֵׁשֶׁת	a57672f8d34ef371	1n	1n	A	n	pair-same	-	same
 30a:2.31	אָמַר	a91625ab3a1b777b	1v	1v	A	v	pair-same	-	same
@@ -23189,7 +23189,7 @@ ref	word	hash	A	B	pick	role	status	alt	reason
 30a:4.37	לְצַלּוֹיֵי	21bf76033fe524c2	1I	2I	A	I	pair-multiple	B	compare
 30a:5.1	וְהִלְכְתָא	e4dbc1138ed173cb	1y	1s	A	s	pair-same	-	role
 30a:5.2	הֲבִינֵנוּ״	4ff1958427b1cb7d	1q	1w	A	p	pair-same	-	role
-30a:5.3	מְעוּמָּד	08d6981cb5927e79	1d	1d	A	d	pair-same	-	same
+30a:5.3	מְעוּמָּד	08d6981cb5927e79	1d	1d	A	d	pair-judged	-	edit
 30a:5.4	תְּפִלָּה	b4dd5551a189ed26	1s	1w	A	s	pair-same	-	role
 30a:5.5	קְצָרָה	6ffd9e43c64065df	1a	1a	A	a	pair-same	-	same
 30a:5.6	בֵּין	4ab5ccf4823df2a7	1r	1k	A	r	pair-same	-	role
@@ -23461,7 +23461,7 @@ ref	word	hash	A	B	pick	role	status	alt	reason
 30a:14.3	מָר	b09ab64c8c187071	1s	2t	1	t	pair-judged	-	lex
 30a:14.4	סָבַר	897620cc1c7084cd	1v	2v	A	v	pair-multiple	B	compare
 30a:14.5	תְּפִלָּה	b4dd5551a189ed26	1s	1s	A	s	pair-same	-	same
-30a:14.6	מְעוּמָּד	08d6981cb5927e79	1d	1d	A	d	pair-same	-	same
+30a:14.6	מְעוּמָּד	08d6981cb5927e79	1d	1d	A	d	pair-judged	-	edit
 30a:14.7	עָדִיף	1a1e228cbaaf7424	1y	1y	A	y	pair-same	-	same
 30a:14.8	וּמָר	4c0e27196dd71396	1s	1t	A	t	pair-same	-	role
 30a:14.9	סָבַר	897620cc1c7084cd	1v	2v	A	v	pair-multiple	B	compare
@@ -29696,7 +29696,7 @@ ref	word	hash	A	B	pick	role	status	alt	reason
 35a:21.11	בְּלֹא	c4db74cbb34f0974	1r	1b	A	m	pair-same	-	role
 35a:21.12	בְּרָכָה	64730a915178295f	1B	1B	A	B	pair-same	-	same
 35a:21.13	כְּאִילּוּ	7b472f5e8ce3c84e	1k	1k	A	k	pair-same	-	same
-35a:21.14	נֶהֱנָה	93a2109b130658c0	1p	1p	A	p	pair-same	-	same
+35a:21.14	נֶהֱנָה	93a2109b130658c0	1p	1p	A	p	pair-judged	-	edit
 35a:21.15	מִקׇּדְשֵׁי	27a93f34406489ef	1b	1b	A	b	pair-same	-	same
 35a:21.16	שָׁמַיִם	435b658ae51ea67b	1g	1g	A	g	pair-same	-	same
 35a:21.17	שֶׁנֶּאֱמַר	70c05bae81c66be7	1q	1q	A	q	pair-same	-	same
@@ -46222,7 +46222,7 @@ ref	word	hash	A	B	pick	role	status	alt	reason
 54a:11.22	וְאִיתַּצַּל	b222f202ebce7770	1p	1p	A	p	pair-same	-	same
 54a:11.23	מִינֵּיהּ	f0638cb1293d44d0	1b	1b	A	b	pair-same	-	same
 54a:11.24	אֲתָא	86bd3ad9f941ba1e	1p	1p	A	p	pair-same	-	same
-54a:11.25	לְקַמֵּיהּ	bcb4954e94d03cf1	2b	2R	A	b	pair-judged	-	edit
+54a:11.25	לְקַמֵּיהּ	bcb4954e94d03cf1	2b	2R	A	R	pair-judged	-	edit
 54a:11.26	דְּרָבָא	a9f89102889b0ff5	1g	1g	A	g	pair-same	-	same
 54a:11.27	וַאֲמַר	8ad58e2010bf339e	1v	1v	A	v	pair-same	-	same
 54a:11.28	לֵיהּ	4a639314782d71ef	1i	2i	A	i	pair-judged	-	norm

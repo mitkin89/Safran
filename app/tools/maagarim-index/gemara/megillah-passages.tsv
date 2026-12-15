@@ -21,6 +21,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 2b:6.1	כְּרַכִּים	כרך	HNcmpa	-	Thema	Städte	-
 2b:21.36	כְּרַךְ	כרך	HNcmsa	-	Thema	ummauerte Stadt	כרך bezeichnet einen Ort, für den besondere Lesetermine gelten.
 2b:21.44	כִּכְרַךְ	כ/כרך	HR/Ncmsa	-	Vergleich	wie eine ummauerte Stadt	-
+3a:6.17	בֵּיהּ	ב	AR/Sp3ms	-	b	darin	Die Angabe über die Ankunft des Messias ist in dem besprochenen Text enthalten. Das Pronomen ist ein Suffix an ב. Die Megilla-Liste nennt „in ihm“.
 3b:11.7	כְּרַךְ	כרך	HNcmsa	-	Thema	ummauerte Stadt	כרך bezeichnet einen Ort, für den besondere Lesetermine gelten.
 3b:11.15	כִּכְרַךְ	כ/כרך	HR/Ncmsa	-	Vergleich	wie eine ummauerte Stadt	-
 3b:13.6	כְּרַךְ	כרך	HNcmsa	-	Thema	ummauerte Stadt	כרך bezeichnet einen Ort, für den besondere Lesetermine gelten.
@@ -36,17 +37,34 @@ ref	word	lemma	morph	subject	role	gloss	note
 4b:23.18	כְּפָרִים	כפר	HNcmpa	-	s	Dorfbewohner	Die Dörfer stehen hier für die Menschen, die dort wohnen.
 6a:8.35	דָּמִים	דמים	HNcmpa	-	B	Bezahlung	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Megilla-Liste nennt „Blut“ als Formvorschlag.
 6b:11.7	כְּרַךְ	כרך	HNcmsa	-	y	Stadt	-
+12b:10.4	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bedeutet „die diensttuenden Engel“. Jastrow führt שרת als Substantiv aus dem Piel-Infinitiv. Maʾagarim setzt den Infinitiv selbst an.
 13a:20.30	גּוּף	גוף	HNcmsa	-	s	Körper	Im Monat Tevet genießt ein Körper die Wärme des anderen. גוף ist Subjekt von שנהנה.
 16a:17.28	וּ	ו	AC	-	k	und	Die Vorlage trennt hier die Wortform ומבעי. Die Analyse bezieht sich auf die zusammengehörigen Teile.
 16a:17.29	מ	בעי	AVqrmsa	-	U	Partizippräfix	Die Vorlage trennt hier die Wortform ומבעי. Die Analyse bezieht sich auf die zusammengehörigen Teile.
 16a:17.30	בָעֵי	בעי	AVqrmsa	-	p	will	Die Vorlage trennt hier die Wortform ומבעי. Die Analyse bezieht sich auf die zusammengehörigen Teile.
+18a:1.15	בָּאתָה	בוא	HVqp3fs	-	p	es folgte	תפלה bezeichnet das Gebet und ist feminines Subjekt der erweiterten Perfektform באתה. Die Megilla-Liste nennt „kommen“.
+18a:1.16	תְּפִלָּה	תפלה	HNcfsa	-	s	das Gebet	Die Gebetsbitte folgt auf die Bitte um David.
+18a:2.13	שֶׁבָּאת	ש/בוא	HTr/Vqp3fs	-	p	als er kam	עבודה bezeichnet den Gottesdienst und ist feminines Subjekt. Das rabbinische Perfekt auf ת steht im selben Abschnitt neben der längeren Form באתה. Die Megilla-Liste nennt „dass du kamst“.
+18a:2.14	עֲבוֹדָה	עבודה	HNcfsa	-	s	der Tempeldienst	עבודה ist Subjekt des femininen Verbs באת.
+18a:18.2	קְרָאָהּ	קרא	HVqp3ms/Sp3fs	-	p	er las sie	Das Objekt der Lesung in den aufgezählten Sprachen ist die Esterrolle. Das ה mit Mappik ist das feminine Objektsuffix. Die Megilla-Liste nennt „Schriftvers“.
+18a:30.3	קְרָאָהּ	קרא	HVqp3ms/Sp3fs	-	p	er las sie	Das feminine Objektsuffix bezeichnet die Esterrolle. סירוגין beschreibt die Lesung mit Unterbrechungen. Die Megilla-Liste nennt „Schriftvers“.
+18a:30.4	סֵירוּגִין	סרוג	HNcmpa	-	d	mit Unterbrechungen	Die Art des Lesens ist gemeint. Das Objekt steht als Suffix an קראה. Die Megilla-Liste nennt „mit Unterbrechungen“.
 19a:8.24	הַכְּפָרִים	ה/כפר	HTd/Ncmpa	-	B	die Dörfer	-
 19a:9.4	כְּרַךְ	כרך	HNcmsa	-	g	einer ummauerten Stadt	-
 19a:9.14	כְּרַךְ	כרך	HNcmsa	-	g	einer ummauerten Stadt	-
+20b:2.18	וּבָא	ו/בוא	HC/Vqrmsa	-	F	und immer mehr	למאיר ובא bezeichnet das allmähliche Hellwerden. בא schließt als Partizip an מאיר an.
+20b:3.7	וּבָא	ו/בוא	HC/Vqrmsa	-	F	und immer mehr	למחשיך ובא bezeichnet das allmähliche Dunkelwerden. בא schließt als Partizip an מחשיך an.
+21a:16.13	מְעוּמָּד	מעומד	HD	-	d	im Stehen	Die Angabe bezeichnet die Haltung beim Torastudium. Jastrow führt מעומד als Adverb. Maʾagarim trennt מן und ein Qal-Partizip.
+21a:16.23	מְיוּשָּׁב	מיושב	HD	-	d	im Sitzen	Die Angabe bezeichnet die spätere Haltung beim Torastudium. Jastrow führt מיושב als Adverb. Maʾagarim trennt מן und ein Qal-Partizip.
+21b:5.8	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	bei ihm	איקלע bezeichnet hier das Eintreffen bei Raw Aschi. Das Suffix an קמי weist auf seinen Namen voraus.
 23b:16.5	דְּמֵי	דמים	HNcmpc/Sp1cs	-	s	mein Geldwert	In der Gelübdeformel דמי עלי verpflichtet sich der Sprecher zum eigenen Schätzwert. Trotz der Punktierung דְּמֵי ist der Bezug auf die erste Person aus dem Satz erschlossen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Megilla-Liste nennt „Blut“ als Formvorschlag.
 23b:16.9	דְּמֵי	דמים	HNcmpc/Sp1cs	-	s	mein Geldwert	In der Gelübdeformel דמי עלי verpflichtet sich der Sprecher zum eigenen Schätzwert. Trotz der Punktierung דְּמֵי ist der Bezug auf die erste Person aus dem Satz erschlossen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Megilla-Liste nennt „Blut“ als Formvorschlag.
 24a:8.18	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor עִנְיָינִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+24b:4.13	לִדְרוֹשׁ	ל/דרש	HR/Vqc	-	I	vorzutragen	Der Infinitiv mit ל schließt an צפו an. במרכבה nennt den göttlichen Thronwagen als Thema.
 26a:6.19	כְּפָרִים	כפר	HNcmpa	-	B	Dörfern	-
+26b:2.9	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Beim Kommen vor einen Gelehrten gibt ל die Richtung an. Das Suffix an קמי weist auf den folgenden Namen voraus.
+26b:3.49	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Beim Kommen vor einen Gelehrten gibt ל die Richtung an. Das Suffix an קמי weist auf den folgenden Namen voraus.
+26b:3.54	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	אתא ist aus dem vorigen Satzteil zu ergänzen. Das Suffix an קמי weist jetzt auf Raw Huna voraus.
 26b:5.12	בְּחַדְתָּ	ב/חדש	AR/Aafsd	-	b	bei neuen Ziegeln	Die Vorlage trennt hier die Wortform בחדתתא. Die Analyse bezieht sich auf die zusammengehörigen Teile.
 26b:5.13	תָ	חדש	AAafsd	-	U	Teil der Endung	Die Vorlage trennt hier die Wortform בחדתתא. Die Analyse bezieht sich auf die zusammengehörigen Teile.
 26b:5.14	א	חדש	AAafsd	-	U	Ende der Wortform	Die Vorlage trennt hier die Wortform בחדתתא. Die Analyse bezieht sich auf die zusammengehörigen Teile.

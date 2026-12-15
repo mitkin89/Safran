@@ -200,6 +200,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:9.8	וּבַלַּיְלָה	ו/ב/לילה	HC/Rd/Ncmsa	-	D	und in der Nacht	-
 2a:9.9	יְהִי	היה	HVqj3ms	-	K	ist er	-
 2a:9.10	כַגַּנָּב״	כ/גנב	HRd/Ncmsa	-	Vergleich	wie der Dieb	-
+2b:1.34	נִיתָּן	נתן	HVNrmsa	-	p	es ist gestattet	לא verneint die Erlaubnis in der allgemeinen Regel. נִיתָּן kann auch Nifal-Perfekt sein. Die Pessachim-Liste nennt „ist gegeben“.
 3a:9.1	אֶלָּא	אלא	AC	-	k	vielmehr	-
 3a:9.2	בֵּין	בין	HR	-	k	sowohl	-
 3a:9.3	רַב	רב	ANcmsa	-	t	Rav	-
@@ -230,12 +231,27 @@ ref	word	lemma	morph	subject	role	gloss	note
 3a:9.28	יְהוּדָה	יהודה	HNp	-	n	Jehuda	-
 3a:9.29	קָרוּ	קרי	AVqrmpa	-	v	nennt man es	-
 3a:9.30	לֵילֵי״	ליל	ANcmpc	-	q	„Lele“	Beide Ausdrücke meinen hier den Vorabend des 14. Nisan. Die Gemara erklärt den Unterschied durch örtlichen Sprachgebrauch.
+11b:14.3	כְּשֶׁתִּמְצָא	כ/ש/מצא	HR/Tr/Vqi2ms	-	F	wenn du zum Schluss kommst	Die Punktierung תִּמְצָא spricht für Qal. Maʾagarim und Jastrow zur Wendung mit לומר legen eine Nifal-Lesung nahe. Die Pessachim-Liste nennt „wenn du findest“.
+11b:16.5	כְּשֶׁתִּמְצָא	כ/ש/מצא	HR/Tr/Vqi2ms	-	F	wenn du zum Schluss kommst	Die Punktierung תִּמְצָא spricht für Qal. Maʾagarim und Jastrow zur Wendung mit לומר legen eine Nifal-Lesung nahe. Die Pessachim-Liste nennt „wenn du findest“.
 12a:5.1	תְּנַן	תני	AVqp1cp	-	q	wir haben gelernt	Es folgt die Liste der sieben Fragen aus Sanhedrin 5,1.
 12a:5.21	וְתַנְיָא	ו/תני	AC/Vqsfsa	-	q	und es wurde gelehrt	ותניא leitet die gesondert überlieferte Unterscheidung zwischen Hauptfragen und Nebenfragen ein.
 12a:5.22	מָה	מה	HPi	-	f	was	-
 12a:5.23	בֵּין	בין	HR	-	r	zwischen	-
 12a:5.24	חֲקִירוֹת	חקירה	HNcfpa	-	B	Hauptfragen	-
 12a:5.25	לִבְדִיקוֹת	ל/בדיקה	HR/Ncfpa	-	b	und Nebenfragen	-
+14a:6.15	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	a	das unrein wurde	Der Relativsatz bezeichnet Fleisch, das durch eine Hauptquelle der Unreinheit verunreinigt wurde. Die Punktierung נִטְמָא entspricht dem Nifal bei Jastrow. Maʾagarim ordnet die Form dem Hitpael zu. Die Pessachim-Liste nennt „das unrein wurde“.
+14a:14.6	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	a	das unrein wurde	Der Relativsatz bezeichnet Fleisch, das durch eine Hauptquelle der Unreinheit verunreinigt wurde. Die Punktierung נִטְמָא entspricht dem Nifal bei Jastrow. Maʾagarim ordnet die Form dem Hitpael zu. Die Pessachim-Liste nennt „das unrein wurde“.
+14a:15.23	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	a	die unrein wurde	Bezugswort ist נר, die Lampe. Die Punktierung נִטְמָא entspricht dem Nifal bei Jastrow, während Maʾagarim Hitpael ansetzt. Die Pessachim-Liste nennt „das unrein wurde“.
+15a:11.20	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	a	das unrein wurde	Die Unreinheit des Fleisches stammt aus einer abgeleiteten Quelle. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „das unrein wurde“.
+15a:11.27	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	a	das unrein wurde	Der Relativsatz bezeichnet Fleisch, das durch eine Hauptquelle der Unreinheit verunreinigt wurde. Die Punktierung נִטְמָא entspricht dem Nifal bei Jastrow. Maʾagarim ordnet die Form dem Hitpael zu. Die Pessachim-Liste nennt „das unrein wurde“.
+15a:12.10	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	a	die unrein wurde	Bezugswort ist נר, die Lampe. Die Punktierung נִטְמָא entspricht dem Nifal bei Jastrow, während Maʾagarim Hitpael ansetzt. Die Pessachim-Liste nennt „das unrein wurde“.
+15b:16.6	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	a	das unrein wurde	Der Relativsatz betrifft Fleisch, das durch Flüssigkeiten unrein wurde. Die Punktierung spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „das unrein wurde“.
+16a:9.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	ל bezeichnet das Ziel des Eintretens. Das Suffix an קמי weist auf Raw Pappa voraus.
+16b:4.4	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	a	das unrein wurde	דם ist das Bezugswort. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „das unrein wurde“.
+16b:5.13	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	a	das unrein wurde	Der Relativsatz folgt unmittelbar auf החלב am Ende einer Aufzählung. נִטְמָא ist als Nifal punktiert. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „das unrein wurde“.
+17a:17.22	נִטְמְאוּ	טמא	HVNp3cp	-	p	sie wurden unrein	Im zweiten Fall wurden die Flüssigkeiten draußen unrein. נִטְמְאוּ ist als Nifal punktiert. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „wurden unrein“.
+17b:10.14	נִטְמָא	טמא	HVNp3ms	-	p	es wurde unrein	Das Subjekt תוכו bezeichnet das Innere des Gefäßes. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „wurde unrein“.
+17b:13.25	נִטְמָא	טמא	HVNp3ms	-	p	es wurde unrein	Das Subjekt תוכו bezeichnet das Innere des Gefäßes. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „wurde unrein“.
 19a:5.1	נְפַק	נפק	AVqp3ms	-	p	ging hinaus	-
 19a:5.2	רַב	רב	ANcmsa	-	t	Rav	-
 19a:5.3	אָשֵׁי	אשי	ANp	-	s	Aschi	-
@@ -247,7 +263,13 @@ ref	word	lemma	morph	subject	role	gloss	note
 19a:5.9	וְאַשְׁכַּח	ו/שכח	AC/Vap3ms	-	p	und fand	-
 19a:5.10	הָא	הא	APdx	-	o	dies	-
 19a:5.11	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	was wir gelernt haben	-
+20a:8.1	נִמְצֵאת	מצא	HVNp3fs	-	p	sie wurde gefunden	Das Subjekt ist die Nadel. In der rabbinischen Fallschilderung ist die feminine Vergangenheitsform auf ת möglich. Die Punktierung erlaubt auch ein Partizip. Die Pessachim-Liste nennt „wird gefunden“.
+20b:3.17	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	a	das unrein wurde	Die Unreinheit des Fleisches stammt aus einer abgeleiteten Quelle. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „das unrein wurde“.
+20b:3.24	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	a	das unrein wurde	Der Relativsatz bezeichnet Fleisch, das durch eine Hauptquelle der Unreinheit verunreinigt wurde. Die Punktierung נִטְמָא entspricht dem Nifal bei Jastrow. Maʾagarim ordnet die Form dem Hitpael zu. Die Pessachim-Liste nennt „das unrein wurde“.
+20b:4.10	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	a	die unrein wurde	Bezugswort ist נר, die Lampe. Die Punktierung נִטְמָא entspricht dem Nifal bei Jastrow, während Maʾagarim Hitpael ansetzt. Die Pessachim-Liste nennt „das unrein wurde“.
 24a:15.9	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	Zahlwort im Status constructus vor לָאוִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+25a:9.16	וּבָא	ו/בוא	HC/Vqrmsa	-	F	und schon vorhanden	זרוע ובא bezeichnet die bereits ausgesäte Frucht im Gegensatz zur Aussaat im nun verbotenen Gemisch. בא setzt den vorausgehenden Zustand fort.
+25b:4.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Beim Kommen vor einen Gelehrten gibt ל die Richtung an. Das Suffix an קמי weist auf den folgenden Namen voraus.
 32a:2.10	דָמִים	דמים	HNcmpa	-	B	dem Geldwert	לפי דמים nennt den Maßstab der Erstattung im Gegensatz zur Menge. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Pessachim-Liste nennt „Geldwert, Blut“ als Formvorschlag.
 32a:2.28	דָּמִים	דמים	HNcmpa	-	B	dem Geldwert	Maßstab für den Ersatz ist der Wert. Die Pessachim-Liste nennt „Blut, Geld“ als Formvorschlag.
 32a:3.23	דָמִים	דמים	HNcmpa	-	B	dem Geldwert	לפי דמים nennt den Maßstab der Erstattung im Gegensatz zur Menge. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Pessachim-Liste nennt „Geldwert, Blut“ als Formvorschlag.
@@ -256,8 +278,15 @@ ref	word	lemma	morph	subject	role	gloss	note
 32b:1.26	דָמִים	דמים	HNcmpa	-	B	dem Geldwert	לפי דמים nennt den Maßstab der Erstattung im Gegensatz zur Menge. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Pessachim-Liste nennt „Geldwert, Blut“ als Formvorschlag.
 32b:2.15	דָמִים	דמים	HNcmpa	-	B	dem Geldwert	לפי דמים nennt den Maßstab der Erstattung im Gegensatz zur Menge. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Pessachim-Liste nennt „Geldwert, Blut“ als Formvorschlag.
 35b:15.2	דְּנִפְדּוּ	ד/פדה	HTr/VNp3cp	-	p	dass sie ausgelöst wurden	Aramäisches ד־ vor einer hebräischen Nifalform. Die Sprachangabe gilt für den Verbstamm.
+36b:4.7	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	a	der unrein wurde	Bezugswort ist der zweite Zehnt. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „das unrein wurde“.
+37b:4.33	שָׁנָה	שנה	HVqp3ms	-	p	er lehrte	מי ששנה זו לא שנה זו weist die beiden Lehren verschiedenen Überlieferern zu. Das zweite זו ist Objekt.
+42b:6.21	מְלֵאָה	מלא	HAafsa	-	y	sie ist voll	מְלֵאָה und חֲרֵבָה bezeichnen die gegensätzlichen Zustände der beiden Städte. Die Punktierung legt ein Adjektiv nahe. Maʾagarim liest Qal-Perfekt.
+42b:6.26	מְלֵאָה	מלא	HAafsa	-	y	sie ist voll	מְלֵאָה und חֲרֵבָה bezeichnen die gegensätzlichen Zustände der beiden Städte. Die Punktierung legt ein Adjektiv nahe. Maʾagarim liest Qal-Perfekt.
+47b:4.10	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	In ותיפוק ליה wird gefragt, ob sich die Folgerung für ihn bereits aus einem anderen Grund ergibt. Das Pronomen ist ein Suffix an ל. Die Pessachim-Liste nennt „ihm“.
 51a:8.4	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier אחין. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
 54a:12.4	דְּנִבְרָא	ד/ברא	HTr/VNp3ms	-	p	der erschaffen wurde	Aramäisches ד־ vor einer hebräischen Nifalform. Die Sprachangabe gilt für den Verbstamm.
+54a:13.67	וּכְלָלוֹ	ו/כלל	HC/Vqp3ms/Sp3ms	-	p	und er schloss ihn ein	חזר וכללו bezeichnet die nachträgliche Einbeziehung des zweiten Schöpfungstages in das Gesamturteil am sechsten Tag. Die Pessachim-Liste nennt „und sein Grundsatz“.
+54a:13.68	בַּשִּׁשִּׁי	ב/ששי	HRd/Aomsa	-	D	am sechsten Tag	Der zweite Tag wird am sechsten in das Gesamturteil eingeschlossen.
 58b:7.22	חָל	חול	HVqp3ms	-	p	fiel er	-
 58b:7.23	לִהְיוֹת	ל/היה	HR/Vqc	-	I	zu sein	-
 58b:7.24	בַּשַּׁבָּת	ב/שבת	HRd/Ncbsa	-	D	auf den Schabbat	-
@@ -265,7 +294,15 @@ ref	word	lemma	morph	subject	role	gloss	note
 58b:7.26	לִהְיוֹת	ל/היה	HR/Vqc	-	I	zu sein	-
 58b:7.27	בְּשֵׁנִי	ב/שני	HR/Aomsa	-	D	am zweiten Tag	-
 58b:7.28	בַּשַּׁבָּת	ב/שבת	HRd/Ncbsa	-	g	der Woche	-
+62a:13.3	נִטְמָא	טמא	HVNp3ms	-	p	es wurde unrein	Subjekt ist das Opferfett, während das Fleisch noch vorhanden ist. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „wurde unrein“.
+62a:13.10	נִטְמָא	טמא	HVNp3ms	-	p	es wurde unrein	Das Fleisch ist Subjekt. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „wurde unrein“.
+62b:8.4	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Beim Kommen vor einen Gelehrten gibt ל die Richtung an. Das Suffix an קמי weist auf den folgenden Namen voraus.
 67a:5.11	דְּנִדְחֶה	ד/דחה	HTr/VNrmsa	-	p	der zurückgestellt wird	Aramäisches ד־ vor einer hebräischen Nifalform. Die Sprachangabe gilt für den Verbstamm.
+67a:8.9	נִתְּקוֹ	נתק	HVpp3ms/Sp3ms	-	p	sie verwies ihn	Die Schrift verweist den Betroffenen auf das positive Gebot, außerhalb des Lagers zu wohnen. Das verdoppelte ת in נִתְּקוֹ spricht für Piel. Maʾagarim nennt Qal. Die Pessachim-Liste nennt „löste es heraus“.
+67a:13.26	נִתְּקוֹ	נתק	HVpp3ms/Sp3ms	-	p	sie verwies ihn	Die Schrift verweist den Betroffenen auf das positive Gebot, außerhalb des Lagers zu wohnen. Das verdoppelte ת in נִתְּקוֹ spricht für Piel. Maʾagarim nennt Qal. Die Pessachim-Liste nennt „löste es heraus“.
+67b:9.10	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	Das Suffix an ל weist auf Rabbi Jochanan voraus, dessen Ansicht hier gestützt wird. Die Pessachim-Liste nennt „ihm“.
+67b:12.6	לַן	ל	AR/Sp1cp	-	i	uns	In קמשמע לן bezeichnet das Suffix die Hörer. Die Präposition ל erhält kein zweites Lemma für das Pronomen. Die Pessachim-Liste nennt „uns“.
+73b:14.5	נִטְמְאוּ	טמא	HVNp3cp	-	p	sie wurden unrein	Die Mehrzahl bezieht sich auf die Eigentümer des Opfers. Die Punktierung נִטְמְאוּ spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „wurden unrein“.
 76a:1.8	חַם	חם	HAamsa	-	s	Heißes	-
 76a:1.9	לְתוֹךְ	ל/תוך	HR/Ncmsc	-	r	in	-
 76a:1.10	צוֹנֵן	צנן	HVqrmsa	-	B	Kaltes	-
@@ -280,12 +317,29 @@ ref	word	lemma	morph	subject	role	gloss	note
 76a:1.19	אָמַר	אמר	AVqp3ms	-	v	sagte	-
 76a:1.20	תַּתָּאָה	תתאה	AAamsd	-	s	das Untere	-
 76a:1.21	גָּבַר	גבר	AVqp3ms	-	p	überwiegt	גבר steht in beiden Aussagen als Verb. Umstritten ist, welcher Teil die Temperatur bestimmt.
+77b:17.17	נִטְמָא	טמא	HVNp3ms	-	q	es wurde unrein	Der zitierte Fall wird von Verlust und Verbrennung abgegrenzt. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „wurde unrein“.
+77b:18.10	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	p	dass es unrein wurde	Das folgende בשר ist Subjekt. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „das unrein wurde“.
+77b:20.11	נִטְמָא	טמא	HVNp3ms	-	p	es wurde unrein	Das Fleisch ist Subjekt. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „wurde unrein“.
+78b:7.27	שָׁנָה	שנה	HVqp3ms	-	p	sie wiederholte	Die Schrift wiederholt die Bestimmung, um sie zur notwendigen Voraussetzung zu machen. הכתוב ist Subjekt.
+78b:20.10	נִטְמְאוּ	טמא	HVNp3cp	-	p	sie wurden unrein	Die Mehrzahl bezieht sich auf die Eigentümer des Opfers. Die Punktierung נִטְמְאוּ spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „wurden unrein“.
+79a:1.15	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	p	dass es unrein wurde	Das folgende בשר ist Subjekt. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „das unrein wurde“.
+79a:1.20	שֶׁנִּטְמָא	ש/טמא	HTr/VNp3ms	-	p	dass es unrein wurde	Das folgende חלב ist Subjekt. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „das unrein wurde“.
+79a:2.4	נִטְמָא	טמא	HVNp3ms	-	p	es wurde unrein	Subjekt ist das Opferfett, während das Fleisch noch vorhanden ist. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „wurde unrein“.
+79a:2.11	נִטְמָא	טמא	HVNp3ms	-	p	es wurde unrein	Das Fleisch ist Subjekt. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „wurde unrein“.
+79a:3.1	נִטְמְאוּ	טמא	HVNp3cp	-	p	sie wurden unrein	Die Mehrzahl bezieht sich auf die Eigentümer des Opfers. Die Punktierung נִטְמְאוּ spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „wurden unrein“.
+79b:4.6	נִטְמָא	טמא	HVNp3ms	-	p	er wurde unrein	מיעוט הקהל bezeichnet den kleineren Teil der Gemeinde. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „wurde unrein“.
 80b:6.3	דְּנִזְרַק	ד/זרק	HTr/VNp3ms	-	p	dass es gesprengt wurde	Aramäisches ד־ vor einer hebräischen Nifalform. Die Sprachangabe gilt für den Verbstamm.
 80b:11.9	דְּנִזְרַק	ד/זרק	HTr/VNp3ms	-	p	dass es gesprengt wurde	Aramäisches ד־ vor einer hebräischen Nifalform. Die Sprachangabe gilt für den Verbstamm.
+80b:12.11	נִטְמָא	טמא	HVNp3ms	-	p	er wurde unrein	Subjekt ist הגוף, der Körper des Betroffenen. Die Punktierung נִטְמָא spricht für Nifal. Maʾagarim nennt Hitpael. Die Pessachim-Liste nennt „wurde unrein“.
 86b:4.10	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor מְקוֹמוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 86b:4.18	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor מְקוֹמוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 86b:12.5	דָּמִים	דמים	HNcmpa	-	g	in Geld	Es geht um die Bezahlung des Entgelts. Die Pessachim-Liste nennt „Blut, Geld“ als Formvorschlag.
 86b:12.9	דָּמִים	דמים	HNcmpa	-	o	Geld	Hier ist die Zahlung eines Betrags gemeint. Die Pessachim-Liste nennt „Blut, Geld“ als Formvorschlag.
+88b:11.4	נִמְצֵאת	מצא	HVNp3fs	-	p	sie wurde gefunden	פעם אחת führt einen einmaligen Fund der Eidechse ein. Die rabbinische feminine Vergangenheitsform auf ת gleicht hier dem Partizip. Die Pessachim-Liste nennt „wird gefunden“.
+88b:13.10	נִמְצֵאת	מצא	HVNrfsa	-	p	sie erweist sich	Die Abhängigkeit der ganzen Mahlzeit von Rabban Gamliel ergibt sich als Schlussfolgerung. Maʾagarim liest die Form auf ת als Perfekt. Die Pessachim-Liste nennt „wird gefunden“.
+95b:5.20	יֵעָשֶׂה	עשה	HVNi3ms	-	p	es werde dargebracht	Das Opfer ist Gegenstand der Handlung. יֵעָשֶׂה ist als Nifal punktiert, während Maʾagarim Qal ansetzt. Die Pessachim-Liste nennt „werde gemacht“.
+104b:3.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	ל gibt die Richtung beim Kommen an. Das Suffix an קמי verweist auf den anschließend genannten Vater.
+109b:5.10	וּבָא	ו/בוא	HC/Vqrmsa	-	F	und fortwährend	המשומר ובא beschreibt den anhaltenden Schutz dieser Nacht vor schädlichen Mächten. בא schließt als Partizip an המשומר an.
 110a:14.23	קָרַח	קרח	AVqp3ms	-	U	wurde kahl, unsicher	Lautspiel einer Beschwörung. Die Wiederholung der Konsonanten ist deutlich, Wortbildung und Bedeutung bleiben unsicher.
 110a:14.24	קָרְחַיְיכִי	קרח	ANcmsc/Sp2fs	-	U	deine Kahlheit, unsicher	Lautspiel einer Beschwörung. Die Wiederholung der Konsonanten ist deutlich, Wortbildung und Bedeutung bleiben unsicher.
 110a:14.25	פָּרַח	פרח	AVqp3ms	-	U	flog fort, unsicher	Lautspiel einer Beschwörung. Die Wiederholung der Konsonanten ist deutlich, Wortbildung und Bedeutung bleiben unsicher.

@@ -463,13 +463,16 @@ ref	word	lemma	morph	subject	role	gloss	note
 5b:7.13	שְׁלֵימִין״	שלם	HAampa	-	q	volle	Die Gemara deutet das Gelübde als Verpflichtung zu vollen Tagen. Das folgende תנן führt einen neuen Beleg ein.
 5b:8.1	תְּנַן	תני	AVqp1cp	-	q	wir haben gelernt	Die Gemara deutet das Gelübde als Verpflichtung zu vollen Tagen. Das folgende תנן führt einen neuen Beleg ein.
 8a:7.13	לְדָבָר	ל/דבר	HR/Ncmsa	-	b	auf eine Sache	-
+8a:8.13	שֶׁנִּגְנַב	ש/גנב	HTr/VNp3ms	-	p	dass er gestohlen wurde	Nach ומצאו folgen Diebstahl und Verlust des Getreidehaufens als Alternativen. נִגְנַב ist ein Nifalperfekt. Die Nazir-Liste nennt „Dieb“.
 10a:7.11	דֶּלֶת	דלת	HNcfsa	-	Thema	eine Tür	-
 10a:7.19	דֶּלֶת	דלת	HNcfsa	-	o	eine Tür	-
 10a:8.26	דֶּלֶת	דלת	HNcfsa	-	s	eine Tür	-
+14a:5.1	נִטְמָא	טמא	HVNp3ms	-	p	er wurde unrein	Der Fall betrifft den Eintritt der Unreinheit während der für den Sohn gezählten Tage. Die Punktierung נִטְמָא entspricht dem Nifal. Die Nazir-Liste nennt „er wurde unrein“.
 15b:7.5	זָב	זוב	HVqrmsa	-	s	ein Mann mit Ausfluss	-
 15b:7.6	בַּעַל	בעל	HNcmsc	-	c	mit	בעל verbindet hier den Betroffenen mit der Anzahl der beobachteten Austritte. Vgl. die andere Verwendung für den Ehemann auf 21b.
 15b:7.7	שְׁתֵּי	שנים	HAcfdc	-	z	zwei	-
 15b:7.8	רְאִיּוֹת	ראייה	HNcfpa	-	g	beobachteten Austritten	-
+18a:4.9	וְנִטְמָא	ו/טמא	HC/VNp3ms	-	p	und er wurde unrein	Auf den anfänglichen Zustand der Reinheit folgt der Eintritt der Unreinheit. נִטְמָא ist als Nifal punktiert. Die Nazir-Liste nennt „und er wurde unrein“.
 19a:4.1	מַאי	מאי	APi	-	f	was	-
 19a:4.2	קָסָבַר	קא/סבר	AT/Vqrmsa	-	p	meint er	-
 19a:4.3	אִי	אי	AC	-	l	wenn	-
@@ -934,6 +937,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 28a:9.14	בַּעֲלַת	בעלה	HNcfsc	-	c	mit	בעלת מום beschreibt ein Tier mit einem körperlichen Fehler, der es als Opfer ungeeignet macht. Die feminine Form bezieht sich auf בהמה.
 28a:9.15	מוּם	מום	HNcmsa	-	g	einem Fehler	-
 28a:9.21	דְּמֵי	דמי	ANcmpa	-	Thema	der Gegenwert	Die Gleichsetzung mit מעות erklärt die aramäische Form. Die Nazir-Liste nennt „Blut“ als Formvorschlag.
+32a:3.3	שֶׁנָּדַר	ש/נדר	HTr/Vqp3ms	-	a	der ein Gelübde ablegte	Das Gelübde ging dem Verstoß gegen die Nasiräerpflichten voraus. נָדַר ist ein Qalperfekt. Die Nazir-Liste nennt „er legt das Gelübde ab“.
 33a:1.1	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
 33a:1.2	אָמַר	אמר	AVqp3ms	-	v	sagte	-
 33a:1.3	כְּגוֹן	כגון	AR	-	d	etwa im Fall	-
@@ -965,6 +969,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 33a:2.13	הָוֵי	הוי	AVqrmsa	-	K	ist er	-
 33a:2.14	נָזִיר	נזיר	HNcmsa	-	y	Nasiräer	-
 33a:2.15	מַנִּי	מן	APi	-	f	wessen Ansicht	Die Frage nach dem Urheber der Ansicht wird auf 34a fortgeführt. Für 33b enthält die verwendete Ausgabe keinen Text.
+34a:2.18	שֶׁנִּגְנַב	ש/גנב	HTr/VNp3ms	-	p	dass er gestohlen wurde	Nach ומצאו folgen Diebstahl und Verlust des Getreidehaufens als Alternativen. נִגְנַב ist ein Nifalperfekt. Die Nazir-Liste nennt „Dieb“.
 34b:12.1	אַף	אף	HT	-	d	auch	-
 34b:12.2	כֹּל	כל	HNcmsc	-	z	jede	-
 34b:12.3	פְּרִי״	פרי	HNcmsa	-	q	Frucht	-
@@ -1142,6 +1147,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 39b:1.7	שְׁמַע	שמע	AVqv2ms	-	p	schließe	-
 39b:1.8	מִינַּהּ	מן	AR/Sp3fs	-	b	daraus	-
 40a:4.3	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	Zahlwort im Status constructus vor לָאוִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+40b:7.5	לִיקְּטוֹ	לקט	HVpp3ms/Sp3ms	-	p	er entfernte es	Die genannten Werkzeuge dienen der Haarentfernung. Das Suffix am Pielverb verweist auf das Haar. Die Nazir-Liste nennt „sammeln“.
 43b:3.21	וְהָא	ו/הא	AC/Td	-	j	aber doch	-
 43b:3.22	אִית	אית	ATa	-	p	es gibt	אית ליה ברא drückt Besitz aus. Die Existenzpartikel steht vor ליה.
 43b:3.23	לֵיהּ	ל	AR/Sp3ms	-	i	für ihn	-
@@ -1172,6 +1178,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 47b:10.1	וּלְאָבִיו	ו/ל/אב	HC/R/Ncmsc/Sp3ms	-	b	und für seinen Vater	-
 48a:9.29	לְאָבִיו	ל/אב	HR/Ncmsc/Sp3ms	-	b	für seinen Vater	-
 48b:4.3	לְאָבִיו	ל/אב	HR/Ncmsc/Sp3ms	-	b	für seinen Vater	-
+49b:6.4	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	Rabbi Meir ist Subjekt, לי bezeichnet den Schüler. כך kündigt den Wortlaut der Lehre an.
 51a:12.4	עוּבָּר	עובר	HNcmsa	-	s	ein Fötus	-
 51a:12.5	בִּמְעֵי	ב/מעי	HR/Ncmpc	-	c	im Leib	במעי אשה ist eine Ortsangabe. מעי steht im Status constructus vor אשה.
 51a:12.6	אִשָּׁה	אשה	HNcfsa	-	g	einer Frau	-
@@ -1179,6 +1186,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 51b:1.2	זֶרַע	זרע	HNcmsa	-	g	Samen	-
 51b:1.3	בִּמְעֵי	ב/מעי	HR/Ncmpc	-	c	im Leib	במעי אשה ist eine Ortsangabe. מעי steht im Status constructus vor אשה.
 51b:1.4	אִשָּׁה	אשה	HNcfsa	-	g	einer Frau	-
+52a:8.17	שֶׁבָּא	ש/בוא	HTr/Vqrmsa	-	a	das stammt	Das Glied setzt sich aus Teilen zweier Toter zusammen. Für das Partizip spricht die Parallele הבא weiter unten.
+52a:8.24	שֶׁבָּא	ש/בוא	HTr/Vqrmsa	-	a	das stammt	Hier stammt das Glied von zwei Lebenden. Die Reihe allgemeiner Beschreibungen mit הבא spricht für das Partizip.
+52a:8.32	שֶׁבָּא	ש/בוא	HTr/Vqrmsa	-	a	das stammt	Der Singular bezieht sich auf das halbe Kab Knochen. Die anschließende Parallele הבא spricht für das Partizip.
 52b:7.7	רוֹבַע	רובע	HNcmsc	-	c	ein Viertel-Kaw	-
 52b:7.8	עֲצָמוֹת	עצם	HNcfpa	-	g	Knochen	-
 52b:7.9	מִן	מן	HR	-	r	von	-
@@ -1322,7 +1332,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 65b:12.16	אֱלִיעֶזֶר	אליעזר	HNp	-	s	Elieser	-
 65b:12.17	דָּרֵישׁ	דרש	AVqrmsa	-	p	deutet	-
 65b:12.18	אֶתִּים	את	HNcmpa	-	o	die Vorkommen von „et“	ברביעית zählt hier das vierte Auftreten. אתים bezeichnet die mehrfach verwendete Partikel את, über deren Auslegung gestritten wird.
-65b:12.19	וְרַבָּנַן	ו/רבנן	AC/Ncmpd	-	s	und die Rabbinen	-
+65b:12.19	וְרַבָּנַן	ו/רבנן	AC/Ncmpa	-	s	und die Rabbinen	Die Endung ן entspricht dem absoluten Plural in der Formtabelle zu Sokoloff 1053 und Siegal 89–92. Der frühere Ansatz als emphatisch lässt sich aus dem deutschen Artikel allein nicht ableiten.
 65b:12.20	לָא	לא	ATn	-	m	nicht	-
 65b:12.21	דָּרְשִׁי	דרש	AVqrmpa	-	p	deuten	-
 65b:12.22	אֶתִּים	את	HNcmpa	-	o	die Vorkommen von „et“	ברביעית zählt hier das vierte Auftreten. אתים bezeichnet die mehrfach verwendete Partikel את, über deren Auslegung gestritten wird.

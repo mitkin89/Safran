@@ -260,7 +260,7 @@ test('Shabbat displays the reviewed Gemara and skips the embedded Mishnah',()=>{
     }
   }
   assert.equal(total,105810);
-  assert.equal(singles,156);
+  assert.equal(singles,175);
   assert.equal(pages.size,312);
   assert.equal(count,1685);
 });
@@ -359,7 +359,7 @@ test('Eruvin has source-aware suggestions through 105a, distinct from individual
   }
   assert.equal(pages.size,207);
   assert.equal(total,62054);
-  assert.equal(singles,2268);
+  assert.equal(singles,2301);
   const first=(addr,i)=>data.readings[data.units[addr][i-1]]?.[2][0];
   assert.match(first('[2,2]',14)[5],/Sokoloff 634–635.*Siegal 95–96/);
   assert.equal(first('[7,2]',14)[1],'APdxcp');
@@ -412,7 +412,7 @@ test('Pesachim 2a–121b keeps source positions and separates proposals from ind
     }
   }
   assert.deepEqual([Math.min(...pages),Math.max(...pages),pages.size],[2,241,240]);
-  assert.deepEqual([count,singles,alternatives],[76846,379,8822]);
+  assert.deepEqual([count,singles,alternatives],[76846,433,8822]);
   const first=(addr,i,word)=>cards.card(pesachim,pesachim.units[addr][2].find(r=>r[0]===i-1),
     null,'local',word,[addr,i-1]).analyses.find(a=>a.gemara);
   assert.equal(first('[2,2]',3,'אוֹר').morph,'HVqp3ms');
@@ -437,6 +437,7 @@ test('Yoma preserves gaps, the earlier readings and the new individual decisions
   const yoma=window.BAVLI_BOOKS.Yoma;
   assert.equal(data.textHash,yoma.textHash);
   const numbers=new Set(['[25,0].10','[25,2].47','[43,3].26','[44,10].11','[45,8].16','[51,5].16','[137,19].9','[137,20].7']);
+  const secondReadings=new Set(['[17,17].22','[50,2].5','[142,11].27','[143,19].28','[171,11].16','[171,11].25','[172,15].10']);
   let count=0,missing=0,earlier=0,priority=0;
   for(const [addr,ids] of Object.entries(data.units)){
     assert.equal(ids.length,yoma.units[addr][0]);
@@ -444,9 +445,10 @@ test('Yoma preserves gaps, the earlier readings and the new individual decisions
       const [word,status,options]=data.readings[id];
       assert.ok(word && data.labels[status] && status.startsWith('yoma-'));
       const number=numbers.delete(addr+'.'+(i+1));
-      assert.equal(status==='yoma-terminal',number || [2,174].includes(JSON.parse(addr)[0]));
+      const second=secondReadings.delete(addr+'.'+(i+1));
+      assert.equal(status==='yoma-terminal',number || second || [2,174].includes(JSON.parse(addr)[0]));
       if(number) assert.deepEqual(Array.from(options[0].slice(0,2)),['ב/שנים','HR/Acmpc']);
-      else if(status==='yoma-terminal') earlier++;
+      else if(!second && status==='yoma-terminal') earlier++;
       assert.ok(status!=='yoma-tentative' && status!=='yoma-extra');
       if(status==='yoma-reviewed' || status==='yoma-review-uncertain') priority++;
       const [lemma,morph,,gloss,role]=options[0];
@@ -456,6 +458,7 @@ test('Yoma preserves gaps, the earlier readings and the new individual decisions
     }
   }
   assert.equal(numbers.size,0);
+  assert.equal(secondReadings.size,0);
   assert.deepEqual([count,missing,earlier,priority],[51770,0,421,7962]);
   const start=data.units['[2,2]'];
   assert.ok(start[1] && start[2] && start.slice(3,26).every(id=>!id) && start[26]);
@@ -512,7 +515,7 @@ test('Sukkah 2a–56b retains quotation gaps and identifies readings by address 
     }
   }
   assert.deepEqual([Math.min(...pages),Math.max(...pages),pages.size],[2,111,110]);
-  assert.deepEqual([count,singles,alternatives],[29386,729,3390]);
+  assert.deepEqual([count,singles,alternatives],[29386,737,3390]);
   const start=data.units['[2,2]'];
   assert.ok(start[1] && start[2] && start.slice(3).every(id=>!id));
   assert.equal(data.units['[11,5]'],undefined);
@@ -531,37 +534,37 @@ const gapProposals=fs.readFileSync(path.join(app,'tools/maagarim-index/gemara/ga
   .trimEnd().split('\n').slice(1).map(line=>line.split('\t'));
 
 for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
-  ['Beitzah','beitzah',78,22892,93,2701],
-  ['Rosh Hashanah','rosh-hashanah',67,21440,67,2168],
-  ['Taanit','taanit',59,24469,80,2592],
-  ['Megillah','megillah',61,27164,80,2951],
-  ['Moed Katan','moed-katan',55,21592,62,2336],
-  ['Chagigah','chagigah',51,17194,112,1628],
-  ['Yevamot','yevamot',241,76582,736,8877],
-  ['Ketubot','ketubot',222,66420,737,8430],
-  ['Nedarim','nedarim',176,28567,1224,3708],
-  ['Nazir','nazir',129,23867,1402,3167],
-  ['Sotah','sotah',96,33922,786,3186],
-  ['Gittin','gittin',178,55667,1053,6995],
-  ['Kiddushin','kiddushin',162,55539,1019,6297],
-  ['Bava Kamma','bava-kamma',236,80213,1989,9297,0],
-  ['Bava Metzia','bava-metzia',235,79378,2328,9982,0],
-  ['Bava Batra','bava-batra',349,83583,222,9915,2254],
-  ['Sanhedrin','sanhedrin',223,96146,151,9335,2313],
-  ['Makkot','makkot',46,15191,308,1605,0],
-  ['Shevuot','shevuot',95,29130,589,3467,0],
-  ['Avodah Zarah','avodah-zarah',150,48585,1639,5723,0],
-  ['Horayot','horayot',25,11675,306,1411,0],
-  ['Zevachim','zevachim',236,63998,1273,6843,0],
-  ['Menachot','menachot',217,66743,1392,6918,0],
-  ['Chullin','chullin',281,85644,126,10426,2454],
-  ['Bekhorot','bekhorot',119,36655,1011,4047,0],
-  ['Arakhin','arakhin',65,21836,571,2373,0],
-  ['Temurah','temurah',65,21349,495,2562,0],
-  ['Keritot','keritot',53,23739,521,2554,0],
-  ['Meilah','meilah',41,6287,204,761,0],
-  ['Tamid','tamid',12,2496,244,282,0],
-  ['Niddah','niddah',143,47077,1435,5533,0],
+  ['Beitzah','beitzah',78,22892,110,2701],
+  ['Rosh Hashanah','rosh-hashanah',67,21440,84,2168],
+  ['Taanit','taanit',59,24469,98,2592],
+  ['Megillah','megillah',61,27164,98,2951],
+  ['Moed Katan','moed-katan',55,21592,80,2336],
+  ['Chagigah','chagigah',51,17194,131,1628],
+  ['Yevamot','yevamot',241,76582,802,8877],
+  ['Ketubot','ketubot',222,66420,816,8430],
+  ['Nedarim','nedarim',176,28567,1259,3708],
+  ['Nazir','nazir',129,23867,1412,3167],
+  ['Sotah','sotah',96,33922,809,3186],
+  ['Gittin','gittin',178,55667,1126,6995],
+  ['Kiddushin','kiddushin',162,55539,1103,6297],
+  ['Bava Kamma','bava-kamma',236,80213,2075,9297,0],
+  ['Bava Metzia','bava-metzia',235,79378,2448,9982,0],
+  ['Bava Batra','bava-batra',349,83583,2749,9915,0],
+  ['Sanhedrin','sanhedrin',223,96146,2791,9335,0],
+  ['Makkot','makkot',46,15191,318,1605,0],
+  ['Shevuot','shevuot',95,29130,631,3467,0],
+  ['Avodah Zarah','avodah-zarah',150,48585,1682,5723,0],
+  ['Horayot','horayot',25,11675,309,1411,0],
+  ['Zevachim','zevachim',236,63998,1321,6843,0],
+  ['Menachot','menachot',217,66743,1435,6918,0],
+  ['Chullin','chullin',281,85644,2813,10426,0],
+  ['Bekhorot','bekhorot',119,36655,1062,4047,0],
+  ['Arakhin','arakhin',65,21836,598,2373,0],
+  ['Temurah','temurah',65,21349,509,2562,0],
+  ['Keritot','keritot',53,23739,566,2554,0],
+  ['Meilah','meilah',41,6287,211,761,0],
+  ['Tamid','tamid',12,2496,245,282,0],
+  ['Niddah','niddah',143,47077,1472,5533,0],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -615,7 +618,9 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
         assert.deepEqual([surface,status],[word,slug+'-tentative'],ref);
         assert.deepEqual([options[0][0],options[0][1],options[0][3]],[lemma,morph,gloss],ref);
         const card=at(addr,n-1,word,edition).analyses.find(a=>a.gemara);
-        assert.match(card.gemara,/unsichere Analyse/,ref);
+        const revised=data.sourceReviews?.readings[data.sourceReviews.units[addr]?.[n-1]];
+        assert.match(data.labels[status],/unsichere Analyse/,ref);
+        assert.equal(card.gemara,data.labels[revised?.[1] || status],ref);
         assert.match(card.note,/vorläufig/,ref);
       }
     }
@@ -630,10 +635,18 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
     assert.equal(readings.length,singles);
     for(const [ref,word,lemma,morph,,,gloss,note] of readings){
       const [segment,n]=ref.split('.');
-      const hit=at(address(segment),n-1,word,edition).analyses.find(a=>a.gemara);
+      const addr=address(segment);
+      const original=data.readings[data.units[addr][n-1]];
+      assert.match(data.labels[original[1]],/KI-Einzellesung/,ref);
+      assert.deepEqual([original[2][0][0],original[2][0][1],original[2][0][3]],[lemma,morph,gloss],ref);
+      const hit=at(addr,n-1,word,edition).analyses.find(a=>a.gemara);
       assert.ok(hit,ref);
-      assert.match(hit.gemara,/KI-Einzellesung/);
-      assert.deepEqual([hit.lemma,hit.morph,hit.gloss],[lemma,morph,gloss],ref);
+      const review=data.verbReviews?.[addr]?.[n-1] ??
+        data.sourceReviews?.readings[data.sourceReviews.units[addr]?.[n-1]];
+      assert.equal(hit.gemara,data.labels[review?.[1] || original[1]],ref);
+      if(review?.[1]?.endsWith('-open')) assert.match(hit.gemara,/Deutung offen/,ref);
+      const effective=review?.[2][0] || original[2][0];
+      assert.deepEqual([hit.lemma,hit.morph,hit.gloss],[effective[0],effective[1],effective[3]],ref);
       if(note!=='-') assert.ok(hit.note.includes(note),ref);
     }
     for(const [ref,start,quote] of rows('quotes')){
@@ -855,7 +868,7 @@ test('Kiddushin distinguishes grammatical gender, legal senses and the baraita f
   assert.match(first('[163,4]',70,'יְנוּבוּן').note,/Schlussnun/);
 });
 
-test('Nesikin preserves citation gaps, textual variants and unresolved readings',()=>{
+test('Nesikin preserves citation gaps, textual variants and both window references',()=>{
   const az=window.BAVLI_BOOKS['Avodah Zarah'];
   const first=(addr,i,word,edition)=>at(addr,i-1,word,edition).analyses.find(a=>a.gemara);
   assert.equal(first('[2,1]',6,'אֵידֵיהֶן״',az).lemma,'איד');
@@ -872,9 +885,13 @@ test('Nesikin preserves citation gaps, textual variants and unresolved readings'
   assert.equal(first('[24,6]',18,'יוֹם',hor).lemma,'יום');
   assert.equal(first('[10,7]',8,'אַחַיִּים',hor).gloss,'für die Lebenden');
   assert.equal(first('[10,7]',11,'אַמֵּתִים',hor).gloss,'für die Toten');
-  const open=at('[3,14]',8,'מִכְּנֶגְדָּן',window.BAVLI_BOOKS['Bava Batra']);
-  assert.match(open.badge,/Analyse offen/);
-  assert.ok(!open.analyses.some(a=>a.gemara));
+  for(const i of [9,24]){
+    const opposite=first('[3,14]',i,'מִכְּנֶגְדָּן',window.BAVLI_BOOKS['Bava Batra']);
+    assert.match(opposite.gemara,/KI-Einzellesung/);
+    assert.equal(opposite.morph,'HR/R/R/Sp3fp');
+    assert.equal(opposite.lemma,'מן/כ/נגד');
+    assert.match(opposite.note,/Fenster/);
+  }
   assert.match(first('[26,5]',23,'תֵּיקוּ',hor).note,/Schlussformel/);
   assert.equal(first('[25,5]',50,'מִזּוּהֲמָא',hor).lemma,'מ/זומליסטרון');
   assert.equal(first('[25,5]',51,'לִיסְטְרוֹן',hor).lemma,'זומליסטרון');
@@ -1080,4 +1097,130 @@ test('Monetary readings explain the actual complement of דמי',()=>{
     assert.match(entry[5],/Grabstätte/);
     assert.match(entry[5],/Maʾagarim/);
   }
+});
+
+test('Chullin distinguishes ears from lung lobes and retains both agreements of כבד',()=>{
+  const data=script('gemara/chullin.js');
+  const read=(addr,n)=>data.readings[data.units[addr][n-1]][2][0];
+  assert.equal(read('[74,0]',15)[3],'die Ohren');
+  assert.equal(read('[94,6]',5)[3],'der Lungenlappen');
+  assert.equal(read('[90,10]',8)[1],'HNcfsa');
+  assert.equal(read('[94,0]',5)[1],'HNcmsa');
+});
+
+test('Sanhedrin 79b and 80a distinguish judgments concerning one, several and a cow',()=>{
+  const data=script('gemara/sanhedrin.js');
+  const read=(addr,n)=>data.readings[data.units[addr][n-1]][2][0];
+  assert.equal(read('[157,11]',9)[1],'HVNp3ms');
+  for(const [addr,n,suffix] of [['[157,11]',10,'3ms'],['[157,11]',15,'3mp'],['[158,3]',11,'3fs']]){
+    const row=read(addr,n);
+    assert.equal(row[1],'HNcmsc/Sp'+suffix);
+    assert.equal(row[4],'Subjekt');
+  }
+});
+
+test('Ketubot preserves all four instances of the Nitpael in נסתחפה שדהו',()=>{
+  const data=script('gemara/ketubot.js');
+  for(const [addr,n] of [['[2,8]',23],['[2,9]',6],['[3,0]',5],['[3,0]',22]]){
+    const row=data.readings[data.units[addr][n-1]][2][0];
+    assert.equal(row[0],'סחף');
+    assert.equal(row[1],'HVDp3fs');
+    assert.match(row[5],/Nitpael/);
+  }
+});
+
+test('Second readings distinguish narrative verbs from lookalike nouns',()=>{
+  const read=(data,addr,n)=>data.readings[data.units[addr][n-1]][2][0];
+  const shabbat=script('gemara/shabbat.js');
+  const eruvin=script('gemara/eruvin.js');
+  const yoma=script('gemara/yoma.js');
+  assert.equal(read(shabbat,'[60,7]',16)[3],'und er las');
+  assert.equal(read(shabbat,'[66,7]',7)[1],'HC/Vpv2ms');
+  assert.equal(read(eruvin,'[182,12]',9)[3],'er säte');
+  for(const [addr,n] of [['[83,0]',3],['[83,2]',6],['[83,5]',9],['[119,8]',13]]){
+    assert.equal(read(eruvin,addr,n)[1],'HC/Vqrmsa');
+    assert.equal(read(eruvin,addr,n)[3],'und er geht weiter');
+  }
+  for(const n of [16,25]) assert.equal(read(yoma,'[171,11]',n)[3],'er wiederholte sie');
+});
+
+test('Berakhot keeps the relative clause, prayer posture and the perfect after כאילו apart',()=>{
+  const data=script('gemara/berakhot.js');
+  const read=(addr,n)=>data.readings[data.units[addr][n-1]][2][0];
+  assert.equal(read('[55,10]',14)[3],'der kommt');
+  for(const [addr,n] of [['[58,1]',28],['[58,4]',3],['[58,13]',6]]){
+    assert.equal(read(addr,n)[1],'HD');
+    assert.equal(read(addr,n)[3],'im Stehen');
+  }
+  assert.equal(read('[68,20]',14)[1],'HVNp3ms');
+  assert.match(read('[68,20]',14)[5],/Partizip/);
+  assert.match(read('[7,21]',10)[5],/femininen Anrede/);
+});
+
+test('Bavli verb comparisons apply to the pointed position and retain the academy record',()=>{
+  const data = window.GEMARA_CARDS.Berakhot;
+  const addr = '[18,24]';
+  const base = data.readings[data.units[addr][9]];
+  const hit = at(addr,9,'מְלֵאָה');
+  assert.match(hit.badge,/KI-Einzellesung · Quellenvergleich/);
+  assert.ok(hit.maagarim.links.length);
+  assert.equal(hit.analyses[0].gloss,'sie erfüllt');
+  assert.equal(hit.analyses[0].morph,'HVqrfsa');
+  assert.match(hit.analyses[0].note,/direktes Objekt/);
+  assert.notEqual(base[2][0][1],hit.analyses[0].morph);
+  assert.ok(!at(addr,9,'מלאה').analyses.some(a=>a.gemara));
+  const kept = at('[3,7]',21,'שֶׁהַכֹּהֲנִים');
+  assert.match(kept.analyses[0].note,/Priesteramts/);
+  assert.match(kept.badge,/KI-Gegenprüfung/);
+});
+
+test('open Bavli comparisons explain the uncertainty without changing the prior analysis',()=>{
+  script('bavli-maagarim/sukkah.js');
+  script('gemara/sukkah.js');
+  const hit = at('[69,14]',8,'כְּשֵׁרָה',window.BAVLI_BOOKS.Sukkah);
+  assert.match(hit.badge,/Deutung offen/);
+  assert.match(hit.analyses[0].note,/Etrog/);
+  assert.ok(hit.maagarim.links.length);
+});
+
+test('Bavli source reviews distinguish an uncertain attribution from the citation formula',()=>{
+  const uncertain=at('[36,4]',0,'אָמַר');
+  assert.match(uncertain.badge,/Deutung offen/);
+  assert.match(uncertain.analyses[0].note,/Hebräischen und im Aramäischen/);
+  const formula=at('[63,20]',8,'אָמַר');
+  assert.match(formula.badge,/KI-Einzellesung · Quellenvergleich/);
+  assert.equal(formula.analyses[0].morph,'AVqp3ms');
+  assert.match(formula.analyses[0].note,/Schrift das Subjekt/);
+  const beginning=at('[3,7]',2,'מַתְחִילִין');
+  assert.equal(beginning.analyses[0].lemma,'תחל');
+  assert.ok(beginning.maagarim.links.length);
+  assert.equal(at('[2,10]',10,'מִילֵּי').analyses[0].lemma,'מלה');
+});
+
+test('each packed Bavli source decision reaches only the indexed word of its edition',()=>{
+  let total=0;
+  for(const file of fs.readdirSync(path.join(app,'gemara')).filter(name=>name.endsWith('.js'))){
+    const data=script('gemara/'+file);
+    const title=data.title;
+    script('bavli-maagarim/'+file);
+    const edition=window.BAVLI_BOOKS[title];
+    const {units,readings}=data.sourceReviews;
+    for(const [addr,changes] of Object.entries(units)){
+      for(const [index,id] of Object.entries(changes)){
+        const [word,status,options]=readings[id];
+        const raw=data.readings[data.units[addr][index]];
+        assert.equal(word,raw[0]);
+        assert.equal(data.verbReviews?.[addr]?.[index],undefined);
+        const hit=at(addr,Number(index),word,edition);
+        assert.equal(hit.badge,data.labels[status],title+' '+addr+' '+index);
+        const first=hit.analyses.find(a=>a.gemara);
+        assert.equal(first.lemma,options[0][0]);
+        assert.equal(first.morph,options[0][1]);
+        assert.equal(first.gloss,options[0][3]);
+        assert.ok(first.note.includes(options[0][5]));
+        total++;
+      }
+    }
+  }
+  assert.equal(total,50958);
 });
