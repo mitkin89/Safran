@@ -529,6 +529,7 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
   ['Megillah','megillah',61,27164,75,2951],
   ['Moed Katan','moed-katan',55,21592,61,2336],
   ['Chagigah','chagigah',51,17194,110,1628],
+  ['Yevamot','yevamot',241,76582,712,8877],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -557,7 +558,8 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
         count++;
       }
     }
-    assert.deepEqual([Math.min(...pages),Math.max(...pages),pages.size],[2,pageCount+1,pageCount]);
+    const firstPage=title==='Yevamot'?3:2;
+    assert.deepEqual([Math.min(...pages),Math.max(...pages),pages.size],[firstPage,firstPage+pageCount-1,pageCount]);
     assert.deepEqual([count,individual,multiple],[words,singles,alternatives]);
     const readings=rows('passages');
     assert.equal(readings.length,singles);
@@ -577,3 +579,25 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
     }
   });
 }
+
+test('Yevamot distinguishes homographs, preserves split words, and excludes the opening Mishnah',()=>{
+  script('bavli-maagarim/yevamot.js');
+  script('bavli-context/yevamot.js');
+  const data=script('gemara/yevamot.js');
+  const edition=window.BAVLI_BOOKS.Yevamot;
+  const first=(addr,i,word)=>at(addr,i-1,word,edition).analyses.find(a=>a.gemara);
+  assert.equal(first('[2,0]',1,'חֲמֵשׁ'),undefined);
+  for(const [addr,ids] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    if(page===3 || page===243){
+      for(const id of ids) if(id) assert.equal(data.readings[id][1],'yevamot-terminal');
+    }
+  }
+  assert.equal(first('[5,1]',7,'צָרַת').gloss,'Mitfrau von');
+  assert.equal(first('[125,14]',3,'צָרַת').gloss,'um die Sorge');
+  assert.equal(first('[211,8]',21,'יְבָמִי״').morph,'HNcmsc/Sp1cs');
+  assert.equal(first('[211,8]',24,'יַבְּמִי״').morph,'HVpc/Sp1cs');
+  assert.equal(first('[211,8]',24,'יְבָמִי״'),undefined);
+  assert.match(first('[81,13]',11,'ינַן').note,/משגח\[ינן\]/);
+  assert.match(first('[208,5]',6,'יְבָמָהּ').note,/unsicher/);
+});

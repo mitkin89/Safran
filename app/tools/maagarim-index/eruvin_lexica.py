@@ -21,6 +21,7 @@ TAANIT = re.compile(r'\bb?Taan(?:it)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])'
 MEGILLAH = re.compile(r'\bb?Meg(?:illah)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 MOED_KATAN = re.compile(r'\bb?M(?:oed|\.)\s*K(?:at(?:an)?)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 CHAGIGAH = re.compile(r'\bb?(?:Ch|Ḥ)ag(?:igah)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+YEVAMOT = re.compile(r'\bb?(?:Yevamot|[YJ]eb)\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 OTHER = re.compile(r'(?:\b[YyJj]\.|\bTosef\w*\.?|\bTos\.)\s*$')
 
 
@@ -44,6 +45,7 @@ class Lexica:
             CITE: ('Er',), PESACHIM: ('Pes',), YOMA: ('Yoma', 'Jom'), SUKKAH: ('Suc', 'Suk'),
             BEITZAH: ('Bets', 'Bez', 'Beitz'), ROSH_HASHANAH: ('Hash', 'hasch'),
             TAANIT: ('Taan',), MEGILLAH: ('Meg',), MOED_KATAN: ('Kat', 'K.'), CHAGIGAH: ('Chag', 'Ḥag'),
+            YEVAMOT: ('Yevamot', 'Yeb', 'Jeb'),
         }[pattern]
         _, self.heads = lexica()
         self.pages = defaultdict(set)

@@ -1,4 +1,4 @@
-"""Shared proposals for Bavli Moed from Pesachim through Chagigah. Keep source readings distinct from morphological suggestions."""
+"""Shared proposals for Bavli tractates from Pesachim through Yevamot. Keep source readings distinct from morphological suggestions."""
 from collections import defaultdict
 import re
 
@@ -13,6 +13,7 @@ TITLES = {
     'Pesachim': 'Pessachim', 'Yoma': 'Joma', 'Sukkah': 'Sukka',
     'Beitzah': 'Beitza', 'Rosh Hashanah': 'Rosch Haschana', 'Taanit': 'Taanit',
     'Megillah': 'Megilla', 'Moed Katan': 'Moed Katan', 'Chagigah': 'Chagiga',
+    'Yevamot': 'Jevamot',
 }
 CARD_LABELS = {
     title: {k.replace('eruvin-', book_slug(title) + '-'): v.replace('Eruvin', label)
@@ -72,7 +73,9 @@ class Model(sc.Model):
         self.local = {}
         for r in table(book_slug(title) + '-forms'):
             w = clean(r['word'])
-            if (not w or w in self.local or not r['gloss'] or r['role'] not in sc.ROLES
+            if (r.get('usage', '-') not in ('-', 'term') or
+                    (r.get('usage') == 'term' and (r['lemma'] == '-' or incomplete(r['morph']))) or
+                    not w or w in self.local or not r['gloss'] or r['role'] not in sc.ROLES
                     or (r['lemma'] == '-') != (r['morph'] == '-')
                     or not re.fullmatch(r'-|[HA][a-zA-Z0-9/]+', r['morph'])
                     or not re.fullmatch(r'-|[123][mfc][sp]', r['subject'])):
@@ -88,8 +91,12 @@ class Model(sc.Model):
         return key, g, note
 
     def choose(self, w, left, right, lang, status, options):
-        result = super().choose(w, left, right, lang, status, options)
         r = self.local.get(w)
+        # Exact pointed terminology only. Address-bound readings are applied upstream.
+        if r and r.get('usage') == 'term' and status != 'verse':
+            return ('extra', r['lemma'], r['morph'], r['subject'].strip('-'), r['gloss'],
+                    f'{self.label} · Fachwortschatz', 'Vorschlag zur Wortform. Die Bedeutung kann im Satz abweichen.')
+        result = super().choose(w, left, right, lang, status, options)
         if r and r['lemma'] != '-' and status != 'verse' and (
                 not result or incomplete(result[2]) or result[0] in ('tentative', 'form')):
             return ('extra', r['lemma'], r['morph'], r['subject'].strip('-'), r['gloss'],
