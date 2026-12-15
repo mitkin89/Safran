@@ -277,7 +277,7 @@ window.LibraryMishnahMorph=(()=>{
      close();openWordCard(head,{lexical:true,gloss,dictionaries:rabbinicScope()});return;
     }
     const meanings=analyses.filter(a=>action.academy?a.code===action.code:headLemma(a)===head).map(a=>window.MishnahMeanings?.lookup(a,window.I18N?.lang||'de')?.text).filter(Boolean);
-    close();openWordCard(head,{gloss:[...new Set(meanings)].join(' / '),morph:action.morph||'',academy:action.academy,dictionaries:rabbinicScope()});return;
+    close();openWordCard(head,{gloss:[...new Set(meanings)].join(' / '),morph:action.morph||'',academy:action.academy,jerusalem:action.jerusalem,dictionaries:rabbinicScope()});return;
    }const dict=e.target.closest('[data-mhm-dict]'),forms=e.target.closest('[data-mhm-forms]');if(dict){const q=unique[Number(dict.dataset.mhmDict)];close();openRabbinicDictionary(q);return;}if(forms){showForms(unique[Number(forms.dataset.mhmForms)],record);return;}if(e.target.closest('[data-mhm-word]')){close();openRabbinicDictionary(record.word);}};
    // Gelehrtenname (nach „ר'“, „רבי“, „רב“, „רבן“, „בר“, „בן“ …): Knopf zur Wortkarte mit Bacher, Generation, Lehrern und Schülern
    {const all=[...(word.closest('.txt')||document).querySelectorAll('.mhw')],prev=all[all.indexOf(word)-1],plain=s=>String(s||'').normalize('NFD').replace(/[^\u05d0-\u05ea'׳]/g,'');

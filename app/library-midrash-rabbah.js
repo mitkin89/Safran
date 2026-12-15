@@ -239,7 +239,7 @@ window.MidrashRabbah = (() => {
       if (!entry) return form;
       const [, lemma, description, gloss, status, explanation, source] = entry;
       const dictionaries = form.analyses.find(a => a.lemma === lemma)?.dictionaries || [];
-      const proposal = {lemma, description, gloss, method:'grammar', dictionaries,
+      const proposal = {lemma, description, gloss, method:'grammar', dictionaries, jerusalem:{lemma, title:book.title, rel},
         note:[explanation, source].filter(Boolean).join(' · ')};
       const hints = new Set([...(form.hints || []), form.unknown].filter(Boolean));
       const existing = form.analyses.filter(a => a.academy);
@@ -527,6 +527,9 @@ window.MidrashRabbah = (() => {
         }
       }
     }
+    return {rows,rootRows,root:source.root,books:booksOf(catalog),names,context:readSource && contextReader(catalog, readSource)};
+  }
+  function booksOf(catalog) {
     const books = {};
     for (const [corpus, name] of Object.entries(names)) {
       books[corpus] = catalog.books.filter(b => b.corpus===corpus).map(b => {
@@ -536,7 +539,41 @@ window.MidrashRabbah = (() => {
         return {...b, group, name:b.title.replace(/^(Mishneh Torah, |Jerusalem Talmud )/,'')};
       }).sort((a,b) => a.work-b.work || a.section-b.section || a.title.localeCompare(b.title));
     }
-    return {rows,rootRows,root:source.root,books,names,context:readSource && contextReader(catalog, readSource)};
+    return books;
   }
-  return {load, decorate, card, analysis, concordance, loadLexicon, suggestion, collection};
+  // Grundform-Vorschläge im Jeruschalmi (yerushalmi-context): alle Stellen derselben vorgeschlagenen Grundform in allen
+  // Traktaten, als Jeruschalmi-Belege der Wortkarte. Stellen und Kontext über den Maʾagarim-Katalog (gleiche Adressen und Tokens).
+  let jerusalemIndex = null;
+  async function jerusalemConcordance(source, lazy, readSource) {
+    const get = key => lazy('maagarim-index/' + key + '.js', () => window.MAAGARIM_INDEX?.[key]);
+    const catalog = await get('catalog');
+    if (!jerusalemIndex) jerusalemIndex = (async () => {
+      const unitOf = new Map(), byLemma = new Map(), titles = [];
+      catalog.books.forEach((b, i) => { if (b.corpus === 'yerushalmi') titles.push([i, b.title]); });
+      const bookOf = new Map(titles.map(([i, t]) => [i, t]));
+      catalog.units.forEach((u, n) => { if (bookOf.has(u[0])) unitOf.set(u[0] + '|' + JSON.stringify(u.slice(1)), n); });
+      await Promise.all(titles.map(async ([bi, title]) => {
+        const slug = title.replace(/^Jerusalem Talmud /, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+        const data = await lazy('yerushalmi-context/' + slug + '.js', () => window.YERUSHALMI_CONTEXT?.[title]).catch(() => null);
+        if (!data) return;
+        for (const [addr, list] of Object.entries(data.units)) {
+          const unit = unitOf.get(bi + '|' + addr); if (unit == null) continue;
+          list.forEach((r, token) => { const rd = r == null ? null : data.readings[r]; if (!rd || !rd[1]) return;
+            const a = byLemma.get(rd[1]) || []; a.push({unit, token, title, form:rd[0], desc:rd[2]}); byLemma.set(rd[1], a); });
+        }
+      }));
+      return byLemma;
+    })();
+    const byLemma = await jerusalemIndex, groups = new Map();
+    for (const h of byLemma.get(source.lemma) || []) {
+      const [, ...address] = catalog.units[h.unit], first = address.findIndex(Number.isInteger), split = Math.min(address.length-1, first+1);
+      const hit = {id:'yer-'+h.unit+'-'+h.token, unit:h.unit, token:h.token, corpus:'yerushalmi', title:h.title, version:'merged',
+        rel:source.title===h.title ? source.rel : undefined, n:1, targetForms:[h.form], path:address.slice(0,split), label:address.slice(split).map(x=>x+1).join(':')};
+      const key = h.form + '|' + (h.desc || ''); if (!groups.has(key)) groups.set(key, {head:source.lemma, corpus:'yerushalmi', features:{lemma:[source.lemma]}, form:h.form, hits:[]});
+      groups.get(key).hits.push(hit);
+    }
+    const rows = [...groups.values()];
+    return {rows, rootRows:rows, root:null, books:booksOf(catalog), names, context:readSource && contextReader(catalog, readSource)};
+  }
+  return {load, decorate, card, analysis, concordance, jerusalemConcordance, loadLexicon, suggestion, collection};
 })();
