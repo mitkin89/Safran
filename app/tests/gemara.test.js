@@ -530,6 +530,7 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
   ['Moed Katan','moed-katan',55,21592,61,2336],
   ['Chagigah','chagigah',51,17194,110,1628],
   ['Yevamot','yevamot',241,76582,712,8877],
+  ['Ketubot','ketubot',222,66420,724,8430],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -600,4 +601,31 @@ test('Yevamot distinguishes homographs, preserves split words, and excludes the 
   assert.equal(first('[211,8]',24,'יְבָמִי״'),undefined);
   assert.match(first('[81,13]',11,'ינַן').note,/משגח\[ינן\]/);
   assert.match(first('[208,5]',6,'יְבָמָהּ').note,/unsicher/);
+});
+
+test('Ketubot separates quoted words from discussion and distinguishes uses of the same form',()=>{
+  script('bavli-maagarim/ketubot.js');
+  script('bavli-context/ketubot.js');
+  const data=script('gemara/ketubot.js');
+  const edition=window.BAVLI_BOOKS.Ketubot;
+  const first=(addr,i,word)=>at(addr,i-1,word,edition).analyses.find(a=>a.gemara);
+  assert.equal(data.units['[2,0]'],undefined);
+  for(const [addr,ids] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    if(page===2 || page===223){
+      for(const id of ids) if(id) assert.equal(data.readings[id][1],'ketubot-terminal');
+    }
+  }
+  assert.equal(first('[3,1]',7,'נִישְּׂאוּ'),undefined);
+  assert.equal(first('[3,1]',13,'נָשְׂאוּ״').morph,'HVqp3cp');
+  assert.equal(first('[3,1]',18,'נִישְּׂאוּ״').morph,'HVNp3cp');
+  assert.equal(first('[8,5]',5,'בָּרְבִיעִי').gloss,'am Mittwoch');
+  assert.equal(first('[17,1]',10,'הָרְבִיעִי'),undefined);
+  assert.match(first('[17,1]',11,'לְיוֹם').note,/Abajes Folgerung/);
+  assert.equal(first('[83,1]',33,'מַעַל״').gloss,'einen Treubruch');
+  assert.equal(first('[178,0]',8,'כְּתוּבָּה').gloss,'die Eheurkunde');
+  assert.equal(first('[178,0]',14,'כְּתוּבָּה').gloss,'Ketubba-Betrag');
+  assert.equal(first('[189,15]',4,'נִיזּוֹנֶת״').morph,'HVNrfsa');
+  assert.equal(first('[189,15]',7,'הַנִּיזּוֹנֶת״').morph,'HTd/VNrfsa');
+  assert.match(first('[207,6]',13,'ן').note,/Jastrow.*unsicher/);
 });
