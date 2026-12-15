@@ -4,7 +4,15 @@ Die Daten ergänzen Safrans Wortkarten der 37 Bavli-Traktate. Die separate Misch
 
 ## Bavli-weite Nachprüfung
 
-Die 37 Traktate enthalten nach Abgrenzung der Gemara 1.687.493 Wortstellen. Die erste Lesart hat an 1.671.123 Stellen eine Grundform, einen morphologischen Code, eine Glosse und eine Funktion. An 173.652 Positionen gibt es weitere Lesarten. Die Feldbelegung umfasst maschinelle Vorschläge. Eine sprachliche Einzelprüfung des gesamten Bavli steht aus.
+Die 37 Traktate enthalten nach Abgrenzung der Gemara 1.687.493 Wortstellen. Die erste Lesart hat an 1.671.969 Stellen eine Grundform, einen morphologischen Code, eine Glosse und eine Funktion. An 173.652 Positionen gibt es weitere Lesarten. Die Feldbelegung umfasst maschinelle Vorschläge. Eine sprachliche Einzelprüfung des gesamten Bavli steht aus.
+
+### Bechorot seit `793a438c`
+
+Für Bechorot wurden 909 Stellen durch KI im Satz einzeln beurteilt. Davon hatten 261 keine Analyse, 22 eine unvollständige Form und 563 keine Glosse oder Funktion. 63 weitere Lesungen betreffen benachbarte Wörter. An 22 weiteren Stellen änderte sich nur die automatisch bestimmte Satzfunktion. In den neuen Einzellesungen bleiben 15 Quellenhinweise erhalten.
+
+- In 21b,4.7–10 bezeichnen רעותא דצלתא die Hirten von Zalta. Jastrow belegt an dieser Stelle אצר חיותא als Kontraktion der Gebärmutter.
+- In 40a,8.11 deutet Jastrow פירן als Gestüt, Levy als Ortsnamen. Die Karte nennt beide Möglichkeiten. In 44a,13.15–16 unterscheiden sich die Lesarten זיפין und זיפיו durch den Besitzbezug.
+- In 44a,21–22 bezeichnet זכרות den Kern von Hörnern und Hufen. Im anschließenden Vergleich geht es um Ausreißen und bündiges Abschneiden.
 
 ### Einzellesungen seit `2549eceb`
 
@@ -49,7 +57,7 @@ Die Lesungen beziehen sich auf die punktierte Sefaria-Fassung, gebunden an Blatt
 
 ### Verbleibende Lücken
 
-Von 21.259 Lücken gegenüber `474ee33c` wurden im ersten Durchgang 2.641 geschlossen, davon 54 durch KI-Einzellesungen und 2.587 durch vorläufige Vorschläge. Zwei weitere Durchgänge schlossen 561 und 1.687 Lücken. 16.370 bleiben offen. Die 19 Traktate bis einschließlich Kidduschin sowie Makkot, Schewuot, Horajot, Arachin, Temura, Keritot, Meila und Tamid haben vollständig belegte Felder. Für die späteren 18 Traktate gilt die folgende Aufteilung. Jede Position wird genau einmal gezählt.
+Von 21.259 Lücken gegenüber `474ee33c` wurden im ersten Durchgang 2.641 geschlossen, davon 54 durch KI-Einzellesungen und 2.587 durch vorläufige Vorschläge. Zwei weitere Durchgänge schlossen 561 und 1.687 Lücken. Im nächsten Durchgang wurden alle 846 Lücken in Bechorot bearbeitet. 15.524 bleiben offen. Die 19 Traktate bis einschließlich Kidduschin sowie Makkot, Schewuot, Horajot, Bechorot, Arachin, Temura, Keritot, Meila und Tamid haben vollständig belegte Felder. Für die späteren 18 Traktate gilt die folgende Aufteilung. Jede Position wird genau einmal gezählt.
 
 | Traktat | Ohne Analyse | Formanalyse lückenhaft | Glosse oder Funktion fehlt | Insgesamt offen |
 | --- | ---: | ---: | ---: | ---: |
@@ -64,14 +72,14 @@ Von 21.259 Lücken gegenüber `474ee33c` wurden im ersten Durchgang 2.641 geschl
 | Sewachim | 442 | 18 | 660 | 1.120 |
 | Menachot | 375 | 24 | 830 | 1.229 |
 | Chullin | 701 | 43 | 1.710 | 2.454 |
-| Bechorot | 261 | 22 | 563 | 846 |
+| Bechorot | 0 | 0 | 0 | 0 |
 | Arachin | 0 | 0 | 0 | 0 |
 | Temura | 0 | 0 | 0 | 0 |
 | Keritot | 0 | 0 | 0 | 0 |
 | Meila | 0 | 0 | 0 | 0 |
 | Tamid | 0 | 0 | 0 | 0 |
 | Niddah | 359 | 23 | 594 | 976 |
-| Gesamt | 5.856 | 312 | 10.202 | 16.370 |
+| Gesamt | 5.595 | 290 | 9.639 | 15.524 |
 
 ### Wie die Nachprüfung in die Karten eingeht
 
@@ -79,7 +87,7 @@ Von 21.259 Lücken gegenüber `474ee33c` wurden im ersten Durchgang 2.641 geschl
 - In `gap-proposals.tsv` sind Vorschläge an Traktat, Wortadresse, punktierte Kartenform und vorheriges Analysepaar gebunden. Ein Strich steht für einen fehlenden Wert. Der Aufbau prüft die Angaben nach der Kontextanalyse und vor dem Quellenvergleich. Änderungen der Eingabe, doppelt vergebene oder ungenutzte Adressen führen zum Abbruch. Die Vorschläge werden als `-tentative` ausgegeben und fließen nicht in das Training ein. Die Vergleichstabellen der Datenbank bewahren die Eingangslesarten.
 - Bei aramäischem ד vor hebräischem Nifal gilt die Sprachkennung für den Verbstamm, wie in Pessachim 35b,15.2. Das Präfix bleibt im Lemma sichtbar.
 - `audit_gemara.py` prüft die erste Lesart zusammen mit den positionsgebundenen Akademieangaben und den lokalen Formtabellen. Im TSV stehen die Hinweise mit einem Kontextfenster von bis zu fünf Wörtern je Seite. Das Fenster endet an Segmentgrenzen und ausgelassenen Positionen. Die Zählung der Hinweise kann sich überschneiden. Die zusätzliche Spalte „Prüfschwerpunkt“ gruppiert die Unterschiede automatisch. Sie ändert keine Analyse und schließt keinen Befund. So erscheinen etwa טעם und טעמא bei gleichem Code für den Status emphaticus als unterschiedliche Ansätze der Grundform. Bei einer hebräischen Analyse und einer aramäischen Vergleichsform bleibt die Sprachwahl am Beleg zu prüfen.
-- Zusätzlich zu den Lücken gibt es 57.675 ausgefüllte Stellen mit Vergleichshinweisen. Davon haben 22.444 eine abweichende Grundform oder Verbanalyse in Maʾagarim. Bei 35.231 weiteren weicht nur der Abgleich mit der aramäischen Formtabelle ab. Gründe sind etwa hebräisch-aramäische Homographen, nominal gebrauchte Partizipien und unterschiedliche Grundformkonventionen. Ein Beispiel für eine bewusst abweichende Lesung ist das Wortspiel mit אמר in Eruvin 53b,6.16 und 6.18. Die lokalen Tabellen ersetzen keine Lektüre der Grammatiken am einzelnen Beleg.
+- Zusätzlich zu den Lücken gibt es 57.690 ausgefüllte Stellen mit Vergleichshinweisen. Davon haben 22.458 eine abweichende Grundform oder Verbanalyse in Maʾagarim. Bei 35.232 weiteren weicht nur der Abgleich mit der aramäischen Formtabelle ab. Gründe sind etwa hebräisch-aramäische Homographen, nominal gebrauchte Partizipien und unterschiedliche Grundformkonventionen. Ein Beispiel für eine bewusst abweichende Lesung ist das Wortspiel mit אמר in Eruvin 53b,6.16 und 6.18. Die lokalen Tabellen ersetzen keine Lektüre der Grammatiken am einzelnen Beleg.
 
 Die folgenden Berichte zu einzelnen Traktaten dokumentieren ihre jeweiligen Bearbeitungsstände vor dieser Nachprüfung. Für aktuelle Zahlen gelten die Übersicht oben und die neu erzeugten Karten.
 

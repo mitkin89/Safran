@@ -49,36 +49,945 @@ ref	word	lemma	morph	subject	role	gloss	note
 2b:2.5	דָּמֶיהָ״	דמים	HNcmpc/Sp3fs	-	q	„ihr Wert“	Der vorgeschlagene Wortlaut wechselt von דמיו zum femininen Suffix. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „ihr Gegenwert“ als Formvorschlag.
 2b:2.9	דָּמָיו	דמים	HNcmpc/Sp3ms	-	o	seinen Gegenwert	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 2b:2.25	לְפַטּוֹמַהּ	ל/פטם	AR/Vpc/Sp3fs	-	I	um sie zu mästen	Das feminine Objekt des Infinitivs ist die trächtige בהמה.
+2b:3.21	כְּיָכוֹל	כ/יכל	HR/Vqrmsa	-	Vergleich	wie einer, der imstande ist	Mit להתרפאות geht es um die Möglichkeit der Heilung.
 2b:6.16	דָּמָיו	דמים	HNcmpc/Sp3ms	-	g	seines Wertes	Das Suffix verweist auf das bewertete Tier. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 2b:6.33	דָּמָיו	דמים	HNcmpc/Sp3ms	-	o	seinen Wert	Der Betrag ist an den Priester zu geben. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 2b:7.2	דָּמָיו	דמים	HNcmpc/Sp3ms	-	q	„sein Wert“	Die Form mit maskulinem Suffix wird zitiert. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 2b:7.5	דָּמֶיהָ״	דמים	HNcmpc/Sp3fs	-	q	„ihr Wert“	Als Ersatz für דמיו wird ein feminines Suffix vorgeschlagen. Die Bechorot-Liste nennt „ihr Gegenwert“ als Formvorschlag.
 2b:7.9	דָּמָיו	דמים	HNcmpc/Sp3ms	-	o	seinen Wert	Der Betrag ist an den Priester zu geben. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 2b:7.24	לְפַטּוֹמַהּ	ל/פטם	AR/Vpc/Sp3fs	-	I	um sie zu mästen	Das Suffix bezeichnet wiederum das trächtige Tier im Gegensatz zum Fötus.
+2b:8.20	כְּיָכוֹל	כ/יכל	HR/Vqrmsa	-	Vergleich	wie einer, der imstande ist	Mit להתרפאות geht es um die Möglichkeit der Heilung.
+2b:9.4	בְּהֵמָה	בהמה	HNcfsa	-	o	ein Tier	Objekt des Verkaufs in מכר בהמה לעובריה.
+2b:9.5	לְעוּבָּרֶיהָ	ל/עובר	HR/Ncmpc/Sp3fs	-	b	für ihre künftigen Jungen	-
+2b:14.17	עוּבָּרֶיהָ	עובר	HNcmpc/Sp3fs	-	B	ihrer Jungen	-
+2b:16.9	מְשַׁהֵא	שהא	AVprmsa	-	p	er behält sie	לה bezeichnet das Tier, dessen Abgabe aufgeschoben wird.
+2b:20.13	לְקַבְּלָנוּת	ל/קבלנות	HR/Ncfsa	-	b	für die Beteiligung an der Aufzucht	-
+2b:21.13	בְּשׇׁוְויוֹ	ב/שווי	HR/Ncmsc/Sp3ms	-	d	zu seinem Wert	-
 2b:21.16	דָּמָיו	דמים	HNcmpc/Sp3ms	-	g	seines Wertes	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 2b:21.32	דָּמָיו	דמים	HNcmpc/Sp3ms	-	o	seinen Gegenwert	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
+3a:12.22	אׇזְנָךְ	אוזן	HNcfsc/Sp2ms	-	o	dein Ohr	Der Anteil am Tier wird als Eigentum am Ohr bezeichnet.
+3a:16.16	מִקְנְךָ	מקנה	HNcmsc/Sp2ms	-	g	deines Viehs	-
+3b:5.9	אַוָּוז	אווז	HNcmsa	-	B	einer Gans	-
+3b:5.13	אַוָּוז	אווז	HNcmsa	-	B	einer Gans	-
+3b:10.8	לְפַטּוֹמַהּ	ל/פטם	AR/Vpc/Sp3fs	-	I	um es zu mästen	-
+3b:10.15	דְּחַשׁ	ד/חוש	ATr/Vqp3ms	-	p	der sich kümmert	לית דחש verneint, dass jemand die Ansicht berücksichtigt.
+4a:4.8	נִפַּטְרוּ	פטר	AVii3mp	-	p	sie sollten befreit sein	Die Frage erwartet eine Befreiung. Jastrow zu פטר liest ניפטרו in Bechorot 4a. Abweichende Punktierung gegenüber dem folgenden hebräischen Perfekt.
+4a:9.3	תַּיפְקַע	פקע	AVai3fs	-	p	sie soll befreien	Die Frage betrifft die Befreiung ihres Sohnes von der Auslösung.
+4b:1.9	בַּהֲוָויָיתָן	ב/הויה	HR/Ncfsc/Sp3fp	-	d	in ihrem bisherigen Stand	Wortspiel mit והיו und יהו. Das Suffix auf ן verweist auf die Leviten. Vergleichsangabe aus Maʾagarim 7952 mit הֲוָיָה .
+4b:2.2	דִּבְשֶׂה	ד/ב/שה	ATr/R/Ncbsa	-	b	dass es mit einem Lamm geschieht	Vergleichsangabe aus Maʾagarim 32151 mit ד/ב/שה ATr/R/Ncfsa.
+4b:22.32	בִּכְנִיסָתָם	ב/כניסה	HR/Ncfsc/Sp3mp	-	D	bei ihrem Einzug	-
+5a:6.3	וְאָפְכִית	ו/הפך	AC/Vqp2ms	-	p	und du hast umgekehrt	Die folgende Form ואפכיתו wendet sich an mehrere.
+5a:8.2	קוּנְטְרוּקוּס	קונטרוקוס	HNp	-	s	Kontrokos	Eigenname vor השר. Die Schreibung weicht vom Vergleichsansatz ab. Vergleichsangabe aus Maʾagarim 29258 mit קנטרקוס .
+5a:15.18	מְנָאָן	מנה	HVqp3ms/Sp3fp	-	p	er zählte sie	Subjekt ist הכתוב. Das Suffix nimmt die einzeln gezählten Beträge auf. Vergleichsangabe aus Maʾagarim 17915 mit מני HVqp3ms.
+5a:15.21	בִּפְרוֹטְרוֹט	ב/פרוטרוט	HR/Ncmsa	-	d	im Einzelnen	-
+5a:16.3	מְנָאָן	מנה	HVqp3ms/Sp3fp	-	p	er zählte sie	Subjekt ist הכתוב. Das Suffix nimmt die einzeln gezählten Beträge auf. Vergleichsangabe aus Maʾagarim 17915 mit מני HVqp3ms.
+5a:16.6	בִּפְרוֹטְרוֹט	ב/פרוטרוט	HR/Ncmsa	-	d	im Einzelnen	-
+5a:17.5	פְּרָטִי	פרט	ANcmpa	-	o	Einzelbeträge	Gegenüberstellung von כללי und פרטי in der Rechnung mit Talenten.
+5a:18.17	מְנָאָן	מנה	HVqp3ms/Sp3fp	-	p	er zählte sie	Subjekt ist הכתוב. Das Suffix nimmt die einzeln gezählten Beträge auf. Vergleichsangabe aus Maʾagarim 17915 mit מני HVqp3ms.
+5a:18.20	בִּפְרוֹטְרוֹט	ב/פרוטרוט	HR/Ncmsa	-	d	im Einzelnen	-
+5b:2.13	שְׁתוּתָא	שתותא	ANcfsd	-	s	ein Sechstel	-
+5b:3.9	מוֹתְבָא	מותבא	ANcmsd	-	g	der Versammlung	בית מותבא רבא bezeichnet den Ort der großen Versammlung.
+5b:3.24	שֶׁסִּיְּיעוּ	ש/סייע	HTr/Vpp3cp	-	p	dass sie unterstützten	Subjekt sind die Esel, die Israel beim Auszug halfen. Vergleichsangabe aus Maʾagarim 21596 mit ש/סוע HTr/Vpp3cp.
+5b:3.27	יְצִיאָתָם	יציאה	HNcfsc/Sp3mp	-	g	ihres Auszugs	-
+5b:4.5	רְפִידִים״	רפידים	HNp	-	q	Refidim	-
+5b:4.8	רְפִידִים	רפידים	HNp	-	y	Refidim	Der Name selbst wird als Erklärung angeführt.
+5b:4.14	רְפִידִים	רפידים	HNp	-	y	Refidim	Der Name selbst wird als Erklärung angeführt.
 5b:15.9	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 5b:16.11	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 5b:16.14	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
+6a:6.5	מִקְנְךָ	מקנה	HNcmsc/Sp2ms	-	g	deines Viehs	-
 6a:9.5	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 6a:12.11	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
+6a:21.5	תִּיחַלַּף	חלף	AVii3fs	-	p	sie dir verwechselt wird	Die Form warnt vor einer Verwechslung. Die Stammzuordnung bleibt unsicher.
+6b:2.12	הַגְּמַלָּה	ה/גמלה	HTd/Ncfsa	-	B	der Kamelstute	-
+6b:8.18	דְּחִידּוּשׁ	ד/חידוש	ATr/Ncmsa	-	y	dass es eine Besonderheit	Vergleichsangabe aus Maʾagarim 308380 mit חדוש HNcmsa.
+6b:11.7	מִדַּאֲסַר	מן/ד/אסר	AR/Tr/Vqp3ms	-	p	daraus, dass er verbot	-
+6b:12.9	בִּישּׁוּלֵיהּ	בישול	ANcmsc/Sp3ms	-	B	sein Kochen	-
+6b:20.7	הַשְּׁסוּעָה״	ה/שסע	HTd/Vqsfsa	-	B	des gespaltenen Tiers	Substantiviertes passives Partizip im Zitat.
+7a:3.7	שָׁבְקַהּ	שבק	AVqp3ms/Sp3fs	-	p	er ließ sie beiseite	Das Suffix nimmt die Frage der Essbarkeit vorweg.
+7a:3.11	אַבְּכוֹר	א/בכור	AR/Ncmsa	-	b	beim Erstgeborenen	Themenwechsel von der Essbarkeit zur Erstgeburt.
+7a:7.8	שֵׂה	שה	HNcbsc	-	q	ein Stück Kleinvieh von	-
+7a:8.32	שֵׂה	שה	HNcbsc	-	q	ein Stück Kleinvieh von	-
+7a:18.15	שֵׂה	שה	HNcbsc	-	q	ein Stück Kleinvieh von	-
+7a:18.18	שֵׂה״	שה	HNcbsa	-	q	„Stück Kleinvieh“	Hier ist das einzelne Wort im Vers Gegenstand der Frage.
+7a:23.11	עֲכִירִי	עכיר	AAampa	-	p	trüb sind	-
+7a:23.23	דַּעֲכִירִי	ד/עכיר	ATr/Aampa	-	p	dass sie trüb sind	-
+7a:23.29	מִימַּצְצִי	מצץ	AVirmpa	-	p	sie werden ausgesogen	-
+7a:23.38	דַּעֲכִירִי	ד/עכיר	ATr/Aampa	-	p	dass sie trüb sind	-
+7a:24.5	תְּנֵיתוּה	תני	AVqp2mp/Sp3fs	-	v	ihr habt es gelehrt	Das Suffix nimmt die folgende Lehre vorweg.
+7b:4.13	מְמַצּוֹת	מצה	HVprfpa	-	p	sie sondern ab	Subjekt sind die Bienen. Besprochen wird die Herkunft des Honigs aus dem Körper.
+7b:8.5	וְהַצִּירְעִין	ו/ה/צירעה	HC/Td/Ncfpa	-	g	und der Wespen	Plural auf ין in der Verbindung über den Honig der Insekten.
+7b:8.14	וְהַצִּירְעִין	ו/ה/צירעה	HC/Td/Ncfpa	-	g	und der Wespen	Plural auf ין in der Verbindung über den Honig der Insekten.
+7b:8.27	וְהַצִּירְעִין	ו/ה/צירעה	HC/Td/Ncfpa	-	g	und der Wespen	Plural auf ין in der Verbindung über den Honig der Insekten.
+7b:9.7	וְהַצִּירְעִין	ו/ה/צירעה	HC/Td/Ncfpa	-	g	und der Wespen	Plural auf ין in der Verbindung über den Honig der Insekten.
+7b:10.9	בְּכַוַּורְתּוֹ	ב/כוורת	HR/Ncfsc/Sp3ms	-	R	in seinem Bienenstock	Vergleichsangabe aus Maʾagarim 14384 mit כורת HNcmsa.
+7b:11.2	דְּיַחְמוּרְתָּא	ד/יחמורתא	ATr/Ncfsd	-	g	der Damhirschkuh	Levy zu Bechorot 7b nennt auch Raschis Deutung als Eselin. Die Tierart bleibt unsicher.
+7b:11.17	אַיָּלְתָּא	אילתא	ANcfsd	-	B	der Hirschkuh	-
+7b:11.19	דְּרַחְמָהּ	ד/רחם	ATr/Ncmsc/Sp3fs	-	s	dass ihr Mutterschoß	-
+7b:11.22	מִזְדַּקְקָא	זקק	AVPrfsa	-	p	sie lässt sich ein	-
+7b:11.25	יַחְמוּרְתָּא	יחמורתא	ANcfsd	-	B	der Damhirschkuh	Bei Levy zu Bechorot 7b auch als Eselin gedeutet.
+7b:12.13	פִּירְשָׁא	פירשא	ANcmsd	-	y	eine Ausscheidung	-
+7b:16.7	חֲזֵינֵיהּ	חזי	AVqp1cp/Sp3ms	-	p	wir sahen ihn	Das Suffix verweist auf den Fisch beim Verschlingen.
+7b:17.17	אִיעַכַּלָא	אכל	AVip3fs	-	p	sie wurde verdaut	Die genaue Stammanalyse der Form mit ע bleibt unsicher.
+8a:1.1	הַדּוֹלְפָנִין	ה/דולפן	HTd/Ncmpa	-	s	die Delfine	Jastrow unter דולפינין verzeichnet die Form in Bechorot 8a. Die folgende Deutung als Meereswesen ist zu berücksichtigen.
+8a:1.7	דּוֹלְפָנִין	דולפן	HNcmpa	-	q	„Delfine“	-
+8a:3.4	אֲוָוז	אווז	HNcmsa	-	s	eine Gans	-
+8a:3.5	וַאֲוָוז	ו/אווז	HC/Ncmsa	-	u	und eine Gans	בר spezifiziert die Wildgans.
+8a:3.6	בָּר	בר	HNcmsa	-	g	der Wildnis	אווז בר bezeichnet eine Wildgans im Gegensatz zur Hausgans.
+8a:3.7	כִּלְאַיִם	כלאיים	HNcmda	-	y	verschiedene Arten	Es geht um das Kreuzungsverbot für Hausgans und Wildgans.
+8a:7.29	בָהּ	ב	HR/Sp3fs	-	R	in ihr	-
+8a:14.1	אֶפְעֶה	אפעה	HNcmsa	-	Thema	die Viper	-
+8a:14.31	מוֹכְסָסִים	מוכססים	HNcmpa	-	y	eine Feigenart	Jastrow unter מוכססים zu Bechorot 8a. Gemeint ist ein Baum mit entsprechender Reifezeit.
+8a:16.5	שֶׁנִּתְקַלְּלָה	ש/קלל	HTr/VDp3fs	-	p	dass sie verflucht wurde	Nitpael mit נ vor ת. Das feminine Subjekt ist בהמה oder חיה.
+8a:17.3	שֶׁנִּתְקַלְּלָה	ש/קלל	HTr/VDp3fs	-	p	dass sie verflucht wurde	Nitpael mit נ vor ת. Das feminine Subjekt ist בהמה oder חיה. Vergleichsangabe aus Maʾagarim 28998 mit ש/קלל HTr/Vtp3fs.
+8b:1.15	שֶׁנִּתְקַלְּלָה	ש/קלל	HTr/VDp3fs	-	p	dass sie verflucht wurde	Nitpael mit נ vor ת. Das feminine Subjekt ist בהמה oder חיה. Vergleichsangabe aus Maʾagarim 28998 mit ש/קלל HTr/Vtp3fs.
+8b:2.3	שֶׁנִּתְקַלְּלָה	ש/קלל	HTr/VDp3fs	-	p	dass sie verflucht wurde	Nitpael mit נ vor ת. Das feminine Subjekt ist בהמה oder חיה. Vergleichsangabe aus Maʾagarim 28998 mit ש/קלל HTr/Vtp3fs.
+8b:4.11	וּמוֹלֵיד	ו/ילד	AC/Varmsa	-	p	und bringt Junge zur Welt	-
+8b:4.21	וְאוֹלִיד	ו/ילד	AC/Vap3ms	-	p	und brachte Junge zur Welt	Die Erzählung wechselt vom Plural der gepaarten Tiere zum Singular.
+8b:4.29	קָמְשַׁמְּשִׁי	קא/שמש	AT/Vprmpa	-	p	sie paaren sich	-
+8b:5.5	חֲכִימִינַן	חכים	AAampa	1cp	p	wir sind weiser	מינייהו führt die Vergleichsgröße ein.
+8b:5.6	מִינַּיְיהוּ	מן	AR/Sp3mp	-	Vergleich	als sie	Vergleich nach חכימינן.
+8b:5.10	זַכִּינְהוּ	זכי	AVpv2ms/Sp3mp	-	p	besiege sie	-
+8b:5.11	וְאַיְתִינְהוּ	ו/אתי	AC/Vav2ms/Sp3mp	-	p	und bring sie	-
+8b:7.13	דְּאֶשְׁבְּקָךְ	ד/שבק	ATr/Vqi1cs/Sp2ms	-	p	dass ich dich loslasse	-
+8b:7.30	כְּרִיכָא	כריכא	ANcmsd	-	o	ein Bündel	-
+8b:7.35	זִקְפֵהּ	זקף	AVqv2ms/Sp3ms	-	p	stell es aufrecht	-
+8b:8.2	דַּרְבְּנָאֵי	דרבנאה	ANcmpa	-	o	Wachen	Jastrow unter דרבנאה zu den Wachen in Athen.
+8b:8.4	וְדַרְבְּנָאֵי	ו/דרבנאה	AC/Ncmpa	-	u	und Wachen	-
+8b:9.2	לְסַנְדָּלֵיהּ	ל/סנדל	AR/Ncmsc/Sp3ms	-	o	seinen Schuh	ל markiert das Objekt von אפכה.
+8b:9.7	לְסַנְדָּלֵיהּ	ל/סנדל	AR/Ncmsc/Sp3ms	-	o	seinen Schuh	ל markiert das Objekt von אפכה.
+8b:10.18	קַשִּׁינַן	קשיש	AAampa	1cp	p	wir sind älter	Gegensatz zu den Kindern. Die Kurzform קשינן ist nicht eindeutig.
+8b:10.21	דַּרְדַּקֵּי	דרדק	ANcmpa	-	y	Kinder	-
+8b:11.26	זָכֵיתוּ	זכי	AVqp2mp	-	p	ihr siegt	-
+8b:11.32	זָכֵינָא	זכי	AVqp1cs	-	p	ich siege	-
+8b:12.23	עָאל	עלל	AVqp3ms	-	p	er drang ein	Subjekt ist der Pflock, der einmal eindringt und einmal nicht.
+8b:12.25	עָאל	עלל	AVqp3ms	-	p	er drang ein	Subjekt ist der Pflock, der einmal eindringt und einmal nicht.
+8b:13.2	דְּאוֹזֵיף	ד/יזף	ATr/Vap3ms	-	p	der Geld verlieh	Jastrow und Levy zu יזף in Bechorot 8b lesen hier den Darlehensgeber.
+8b:13.7	אוֹזֵיף	יזף	AVap3ms	-	p	er verlieh Geld	-
+8b:14.6	דִּבְדִיאִי	ד/בדא	ATr/Vqsmpa	-	a	die erfunden sind	-
+8b:14.11	כּוּדַנְיְתָא	כודניתא	ANcfsd	-	s	eine Mauleselin	-
+8b:14.12	דִּילִידָא	ד/ילד	ATr/Vqrfsa	-	p	die Junge gebiert	Die unmögliche Geburt ist Teil der erfundenen Erzählung.
+8b:14.27	וְכוּדַנְיְתָא	ו/כודניתא	AC/Ncfsd	-	s	und eine Mauleselin	-
+8b:14.37	דִבְדִיאִי	ד/בדא	ATr/Vqsmpa	-	a	die erfunden sind	-
+8b:15.10	דְכוּדַנְיְתָא	ד/כודניתא	ATr/Ncfsd	-	g	einer Mauleselin	-
+8b:15.14	לְכוּדַנְתָּא	ל/כודנתא	AR/Ncfsd	-	b	für eine Mauleselin	Schreibvariante zu כודניתא. Levy unter כודנתא.
+8b:16.8	תְּלָא	תלי	AVqp3ms	-	p	er schwebte	-
+8b:16.18	מְצִיעֲתֵיהּ	מציעתא	ANcfsc/Sp3ms	-	s	seine Mitte	דעלמא präzisiert den Bezug auf die Welt.
+8b:16.32	וּמְשַׁחוּ	ו/משח	AC/Vqv2mp	-	p	und messt	-
+8b:17.9	אַפְשִׁילוּ	פשל	AVav2mp	-	p	dreht	-
+8b:17.13	וַאֲעַיְּילֵיהּ	ו/עלל	AC/Vai1cs/Sp3ms	-	p	und ich werde ihn hineinbringen	Das Suffix steht für den Brunnen.
+8b:17.18	חַיְּיטַיהּ	חייט	AVpv2ms/Sp3fs	-	p	nähe sie zusammen	Die Aufforderung bezieht sich auf die zerbrochene Mühle.
+8b:17.24	וְאִיחַיְּיטַיהּ	ו/חייט	AC/Vpi1cs/Sp3fs	-	p	und ich werde sie zusammennähen	-
+8b:18.1	מְשָׁרָא	משרא	ANcmsd	-	s	ein Beet	Das Rätsel spricht von einem Beet, auf dem Messer wachsen. Vgl. Jastrow unter משרא.
+8b:18.13	מְשָׁרָא	משרא	ANcmsd	-	s	ein Beet	Das Rätsel spricht von einem Beet, auf dem Messer wachsen. Vgl. Jastrow unter משרא.
+8b:19.8	דְּזַגְתָּא	ד/זגתא	ATr/Ncfsd	-	g	von einer Henne	Jastrow und Levy zu זגתא in Bechorot 8b.
+8b:19.11	דְּזַגְתָּא	ד/זגתא	ATr/Ncfsd	-	g	von einer Henne	Jastrow und Levy zu זגתא in Bechorot 8b.
+8b:19.17	גְּבִינֵי	גבינא	ANcmpa	-	o	Käse	תרי zählt zwei Käselaibe.
+8b:20.1	וַרְצוּצָא	ורצוצא	ANcmsd	-	s	ein Küken im Ei	Die Wortform ist selten. Die Frage nach dem Austritt der Seele bezieht sich auf das im Ei gestorbene Küken. Der Lemmaansatz bleibt unsicher.
+8b:20.5	רוּחֵיהּ	רוח	ANcfsc/Sp3ms	-	s	seine Seele	-
+8b:20.14	חֲבִילֵיהּ	חבילא	ANcfsc/Sp3ms	-	o	den Schaden, den es verursacht	Jastrow unter חבילא zu Bechorot 8b. Das Gerät ist den beim Transport angerichteten Schaden nicht wert.
+8b:20.24	בְּתַרְעָא	ב/תרעא	AR/Ncmsd	-	R	durch das Tor	-
+8b:20.29	סִיתְרוּהּ	סתר	AVqv2mp/Sp3ms	-	p	reißt es ab	Das Tor müsste wegen der Matte abgerissen werden.
+8b:20.34	חֲבִילֵיהּ	חבילא	ANcfsc/Sp3ms	-	o	den Schaden, den es verursacht	Auflösung des Rätsels über den Wert der Matte. Jastrow unter חבילא.
+8b:21.1	אַיְתִינְהוּ	אתי	AVap3ms/Sp3mp	-	p	er brachte sie	-
+8b:21.16	לְסָפוֹנָא	ל/ספונא	AR/Ncmsd	-	i	zum Schiffer	Levy unter ספונא zu Bechorot 8b.
+8b:21.18	סְפִינְתָּךְ	ספינתא	ANcfsc/Sp2ms	-	o	dein Schiff	-
+9a:1.4	בְלִיעֵי	בליעא	ANcmpa	-	g	der Schlünde	בי בליעי bezeichnet die Meeresstrudel. Die geographische Identifikation bei Jastrow ist unsicher.
+9a:1.9	בְלִיעֵי	בליעא	ANcmpa	-	g	der Schlünde	בי בליעי bezeichnet die Meeresstrudel. Die geographische Identifikation bei Jastrow ist unsicher.
+9a:1.12	אוֹקְמִינְהוּ	קום	AVap3ms/Sp3mp	-	p	er stellte sie hin	-
+9a:1.17	מְעַנִּי	עני	AVpsmpa	-	p	sie waren niedergeschlagen	הוו und Partizip beschreiben den Zustand vor dem Kaiser. Die Form könnte auch eine gedemütigte Haltung bezeichnen.
+9a:2.5	בְלִיעֵי	בליעא	ANcmpa	-	g	der Schlünde	בי בליעי bezeichnet die Meeresstrudel. Die geographische Identifikation bei Jastrow ist unsicher.
+9a:2.7	בְּתִיגְדָּא	ב/תיגדא	AR/Ncmsd	-	R	in eine Rinne	Jastrow unter תגרא führt תיגדא als Variante an.
+9b:6.11	בְּשִׁילְקֵי	ב/שילקא	AR/Ncmpa	-	b	mit gekochtem Gemüse	-
+9b:13.18	בְּשֶׁלְּךָ	ב/של	HR/R/Sp2ms	-	b	mit dem Deinen	Vergleichsangabe aus Maʾagarim 32844 mit של HNcmsa.
+10a:4.16	שֶׁמִּטַּמְּאִין	ש/טמא	HTr/Vtrmpa	-	p	die unrein werden	Assimilation des ת im Hitpael. טומאת אוכלין bestimmt die Art der Unreinheit.
+10a:12.11	דְּעַרְפֵיהּ	ד/ערף	ATr/Vqp3ms/Sp3ms	-	p	dass er ihm das Genick brach	-
 10b:13.6	דָּמָיו	דמים	HNcmpc/Sp3ms	-	g	seines Wertes	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 10b:14.5	דָּמָיו	דמים	HNcmpc/Sp3ms	-	g	seines Wertes	Das Suffix verweist auf das bewertete Tier. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
+10b:14.6	בְּהָהוּא	ב/הוא	AR/Pdxms	-	b	in jenem Fall	-
 10b:14.29	דָּמָיו	דמים	HNcmpc/Sp3ms	-	g	seines Wertes	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
+10b:18.7	תַּרְגּוּמַהּ	תרגם	AVpp3ms/Sp3fs	-	v	er erklärte sie	Das Suffix verweist auf die angeführte Lehre.
+10b:19.15	יוּפְסַד	פסד	HVHi3ms	-	p	soll verloren gehen	-
+10b:20.6	מַיפְסַד	פסד	AVic	-	p	dem Verlust ausgesetzt	Mit וקאי wird der bereits bestehende Verlust ausgedrückt. Formbestimmung unsicher.
+10b:22.5	אַפְּסֵידָא	א/פסידא	AR/Ncmsd	-	b	auf den Verlust	דביני ביני schränkt auf die Differenz ein.
+10b:31.10	מִמָּה	מן/מה	HR/Pi	-	F	wie auch immer	ממה נפשך eröffnet eine Fallunterscheidung.
+10b:31.11	נַפְשָׁךְ	נפש	HNcfsc/Sp2ms	-	F	du es betrachtest	Zweiter Teil von ממה נפשך vor den beiden Fällen.
+10b:32.16	מַעֲרִיךְ	ערך	HVhrmsa	-	p	du schätzt	-
+11a:1.1	בְּהֶשֵּׂג	ב/השג	HR/Ncmsc	-	b	nach dem Vermögen	השג יד meint die verfügbaren Mittel.
+11a:2.12	פַּטְרוֹזָא	פטרוזא	ANcmsd	-	e	ein kümmerliches Lamm	Jastrow und Levy unter פטרוזא zu Bechorot 11a.
+11a:3.9	פַּטְרוֹזָא	פטרוזא	ANcmsd	-	e	ein kümmerliches Lamm	Jastrow und Levy unter פטרוזא zu Bechorot 11a.
+11a:4.29	בְּרִגְיָא	ב/רגיא	AR/Ncmsd	-	b	zum Mittelwert	Jastrow unter רגיא. Der Text setzt drei Sus an.
+11a:5.4	בְּרִגְיָא	ב/רגיא	AR/Ncmsd	-	b	zum Mittelwert	Jastrow unter רגיא. Der Text setzt drei Sus an.
+11a:10.27	בְּשִׁילְקֵי	ב/שילקא	AR/Ncmpa	-	b	mit gekochtem Gemüse	-
+11a:13.15	בְּבֵינֵי	ב/בין	AR/R	-	F	in der Zwischenzeit	Erster Bestandteil von בביני וביני.
+11a:20.14	וַדָּאִין	ודאי	HAampa	-	a	zweifelsfreie	-
+11a:22.12	מְמוֹרָחִין	מרח	HVPrmpa	-	a	deren Haufen geglättet sind	Die abschließende Glättung des Getreidehaufens ist für die Zehntpflicht maßgeblich.
+11a:23.7	מַפְרַישׁ	פרש	AVarmsa	-	p	er sondert ab	-
+11a:25.17	וּמַפְרַישׁ	ו/פרש	AC/Varmsa	-	p	und er sondert ab	-
+11b:1.1	מְמוֹרָחִין	מרח	HVPrmpa	-	a	deren Haufen geglättet sind	Die abschließende Glättung des Getreidehaufens ist für die Zehntpflicht maßgeblich.
+11b:2.1	דְּמָרְחִינְהוּ	ד/מרח	ATr/Vqp3ms/Sp3mp	-	p	der sie geglättet hat	Das Suffix verweist auf die Getreidehaufen. Die Diskussion wechselt das Subjekt.
+11b:2.4	דְּמָרְחִינְהוּ	ד/מרח	ATr/Vqp3ms/Sp3mp	-	p	der sie geglättet hat	Das Suffix verweist auf die Getreidehaufen. Die Diskussion wechselt das Subjekt.
+11b:3.2	דְּמָרְחִינְהוּ	ד/מרח	ATr/Vqp3ms/Sp3mp	-	p	der sie geglättet hat	Das Suffix verweist auf die Getreidehaufen. Die Diskussion wechselt das Subjekt.
+11b:3.8	קִנְיָן	קניין	HNcmsa	-	s	Eigentumserwerb	Es geht um den Einfluss des Eigentumserwerbs auf die Zehntpflicht.
+11b:3.24	אִישְׁתַּעֵית	שעי	AVPp2ms	-	p	du hast verhandelt	Eingeklammerte Form neben אישתעויי. Nach מצית ist der alternative Infinitiv „prozessieren“ syntaktisch vorzuziehen.
+11b:6.19	מִיתְּנַנְהוּ	נתן	AVqc/Sp3mp	-	I	sie zu geben	Mischform mit נתן. Die genaue Bildung ist unsicher. Empfänger ist der Priester.
+11b:7.24	לְמִיתְּבִינְהוּ	ל/יהב	AR/Vqc/Sp3mp	-	I	sie zu geben	-
+11b:7.36	מְמוֹרָחִין	מרח	HVPrmpa	-	a	deren Haufen geglättet sind	Die abschließende Glättung des Getreidehaufens ist für die Zehntpflicht maßgeblich.
+11b:9.11	מְמוֹרָחִין	מרח	HVPrmpa	-	a	deren Haufen geglättet sind	Die abschließende Glättung des Getreidehaufens ist für die Zehntpflicht maßgeblich.
+11b:10.3	נֶהֱנִים	הנה	HVNrmpa	-	p	man zieht Nutzen	-
+12a:7.9	פּוֹדִין	פדה	HVqrmpa	-	p	man löst aus	-
+12b:22.10	הִקַּשְׁיתִּיו	נקש	HVhp1cs/Sp3ms	-	p	ich habe es gleichgesetzt	הקיש leitet eine Analogie ein, hier allein hinsichtlich der Auslösung. Vergleichsangabe aus Maʾagarim 20952 mit נקשׁ HVhp.
+12b:24.10	וּבִנְזִירוּת	ו/ב/נזירות	HC/R/Ncfsa	-	u	und beim Nasiräat	-
+13a:3.20	דְּמַקֵּשׁי	ד/נקש	ATr/Varmsa	-	p	der eine Analogie zieht	-
 13a:11.24	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
+13a:12.14	דְּזוּטְרָן	ד/זוטר	ATr/Aafpa	-	p	weil sie kurz sind	מיליה ist nachgestelltes Subjekt.
+13a:17.10	יוֹכִיחַו	יכח	HVhi3mp	-	p	sie sollen es beweisen	Die Punktierung יוכיחַו weicht ab. Die Konsonanten legen den Plural יוכיחו nahe, trotz des kollektiv formulierten Beispiels.
+13a:23.3	יוֹכִיחַו	יכח	HVhi3mp	-	p	sie sollen es beweisen	Die Punktierung יוכיחַו weicht ab. Die Konsonanten legen den Plural יוכיחו nahe, trotz des kollektiv formulierten Beispiels.
+13b:6.32	כּוּרְחָיךְ	כורח	HNcmsc/Sp2ms	-	F	deinen Willen	על כורחיך bedeutet „zwangsläufig“. Die Endung ist ungewöhnlich geschrieben.
+13b:14.13	בְּדִבּוּרַיְיהוּ	ב/דיבורא	AR/Ncmsc/Sp3mp	-	b	zu ihrem Wort	Mit קיימי im Sinne von Wort halten.
+13b:14.20	בְּדִבּוּרַיְיהוּ	ב/דיבורא	AR/Ncmsc/Sp3mp	-	b	zu ihrem Wort	Mit קיימי im Sinne von Wort halten.
 14a:5.14	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 14a:7.4	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
+14b:15.2	מֵתוּ	מות	HVqp3cp	-	p	sie starben	אם führt den Bedingungssatz ein, יפדו die Folge.
+14b:15.3	יִפָּדוּ	פדה	HVNi3mp	-	p	sie sollen ausgelöst werden	-
+14b:18.13	לְתָנָא	ל/תנא	AR/Ncmsd	-	i	für den Lehrer	-
+14b:19.12	יִפָּדוּ	פדה	HVNi3mp	-	p	sie sollen ausgelöst werden	-
+15b:2.1	וּוְלָדָן	ו/ולד	HC/Ncmsc/Sp3fp	-	s	und ihr Junges	-
+15b:2.2	וַחֲלָבָן	ו/חלב	HC/Ncmsc/Sp3fp	-	s	und ihre Milch	-
+15b:4.8	וְלַדי	ולד	HNcmpc	-	c	die Jungen von	Das anlautende ו gehört zur Grundform.
+15b:5.9	פִּדְיוֹנָן	פדיון	HNcmsc/Sp3fp	-	B	ihrer Auslösung	-
+15b:6.2	פִּדְיוֹנָן	פדיון	HNcmsc/Sp3fp	-	B	ihrer Auslösung	-
+15b:6.15	לִיקְרְבִינְהוּ	קרב	AVai3ms/Sp3mp	-	p	soll er sie darbringen	-
+15b:6.22	אַלִּימִי	אלים	AAampa	-	p	stark genug	-
+15b:8.34	יְבֻכַּר	בכר	HVPi3ms	-	q	als Erstgeburt bestimmt wird	-
+15b:9.29	פִּדְיוֹנָן	פדיון	HNcmsc/Sp3fp	-	B	ihrer Auslösung	-
+15b:12.2	פִּדְיוֹנָן	פדיון	HNcmsc/Sp3fp	-	B	ihrer Auslösung	-
+16a:6.24	לַיקְרְבַיהּ	קרב	AVai3ms/Sp3fs	-	p	soll er sie darbringen	-
+16a:6.29	לִיפְרְקַהּ	פרק	AVqi3ms/Sp3fs	-	p	soll er sie auslösen	-
+16a:6.31	אַלִּימָא	אלים	AAafsa	-	p	stark genug	Die feminine Form bezieht sich auf die Heiligkeit des Tieres.
+16a:7.5	וְתִיתְּכִיל	ו/אכל	AC/Vii3fs	-	p	und sie soll gegessen werden	-
+16a:7.6	בְּמוּמָהּ	ב/מום	HR/Ncmsc/Sp3fs	-	d	mit ihrem Makel	-
+16a:7.20	וּוְלָדָן	ו/ולד	HC/Ncmsc/Sp3fp	-	s	und ihr Junges	-
+16a:7.22	וְלָדָן	ולד	HNcmsc/Sp3fp	-	g	ihres Jungen	ולד ולדן bezeichnet die nächste Generation.
+16a:8.22	מִיתְאַכְלָן	אכל	AVirfpa	-	p	sie werden gegessen	-
+16a:8.25	תְּמוּרָתָן	תמורה	HNcfsc/Sp3fp	-	s	ihr Ersatzopfer	Subjekt zu מיתאכלא.
+16a:8.26	מִיתְאַכְלָא	אכל	AVirfsa	-	p	sie wird gegessen	-
+16a:9.11	מִיתַּכְלִי	אכל	AVirmpa	-	p	sie werden gegessen	-
+16a:9.18	מִיתַּכְלִי	אכל	AVirmpa	-	p	sie werden gegessen	-
+16a:9.23	אַלִּימָא	אלים	AAafsa	-	p	stark genug	Die feminine Form bezieht sich auf die Heiligkeit des Tieres.
+16a:10.22	מִ״מַּפְרִיסֵי	מן/פרס	HR/Vhrmpc	-	q	von denen, die spalten	Zitierter Ausdruck mit הפרסה als Ergänzung.
+16a:11.10	מִמַּפְרִיסֵי	מן/פרס	HR/Vhrmpc	-	q	von denen, die spalten	Zitierter Ausdruck mit הפרסה als Ergänzung.
+16a:14.10	מִמַּפְרִיסֵי	מן/פרס	HR/Vhrmpc	-	q	von denen, die spalten	Zitierter Ausdruck mit הפרסה als Ergänzung. Vergleichsangabe aus Maʾagarim 26652 mit פרס HVhrmsa.
+16b:8.33	וְלָדוֹת	ולד	HNcmpa	-	o	die Jungen	-
+16b:9.5	וַלְדֵי	ולד	HNcmpc	-	c	die Jungen der	-
+16b:9.6	וְלָדוֹת	ולד	HNcmpa	-	g	Jungen	Das ו ist der erste Stammkonsonant.
+16b:9.13	וַולְדֵי	ו/ולד	HC/Ncmpc	-	c	und die Jungen der	-
+16b:9.14	ולדותיהן	ולד	HNcmpc/Sp3fp	-	g	ihrer Jungen	Eingeklammerte Lesart anstelle des folgenden ולדות ohne Suffix.
+16b:9.24	וַולְדֵי	ו/ולד	HC/Ncmpc	-	c	und die Jungen der	-
+16b:12.12	וַולְדֵי	ו/ולד	HC/Ncmpc	-	c	und die Jungen der	-
+16b:12.13	וַלְדֵי	ולד	HNcmpc	-	g	Jungen der	-
+16b:12.14	וְלָדוֹת	ולד	HNcmpa	-	g	Jungen	Das ו ist der erste Stammkonsonant.
+17a:1.35	אַ״הֶעֱמִיד״	א/עמד	HR/Vhp3ms	-	q	auf „er stellte“	Aramäische Präposition vor dem zitierten hebräischen Mischna-Wort. Der Verbcode bezieht sich auf das Zitat.
+17a:2.10	וַולְדֵי	ו/ולד	HC/Ncmpc	-	c	und die Jungen der	Vergleichsangabe aus Maʾagarim 8652 mit וָלָד .
+17a:3.17	וַולְדֵי	ו/ולד	HC/Ncmpc	-	c	und die Jungen der	-
+17a:6.12	שֶׁצַּמְרָן	ש/צמר	HTr/Ncmsc/Sp3fp	-	s	deren Wolle	-
+17a:10.5	אִימַּיהּ	אמא	ANcfsc/Sp3ms	-	B	seiner Mutter	אימיה דאימיה führt zur Mutter der Mutter.
+17a:10.6	דְּאִימֵּיהּ	ד/אמא	ATr/Ncfsc/Sp3ms	-	g	seiner Mutter	Das erste אימיה bezeichnet hier die Mutter dieser Mutter.
+17a:19.7	הִדְלָה	דלה	HVhp3ms	-	p	er ließ emporranken	-
+17a:19.8	הַגֶּפֶן	ה/גפן	HTd/Ncbsa	-	o	den Weinstock	Objekt zu הדלה.
+17a:20.4	הִדְלָה	דלה	HVhp3ms	-	p	er ließ emporranken	-
+17a:20.5	פִּשְׁתָּן	פשתן	HNcmsa	-	o	Flachs	Hier geht es um die Pflanze, die man emporzieht.
+17a:20.8	הִיגָא	היגא	ANcmsd	-	B	einen Dornstrauch	Vergleichsangabe aus Maʾagarim 9897 mit חגה HNcfsa.
+17a:20.11	דְּלִישְׁתַּנֵּי	ד/שני	ATr/VPi3ms	-	p	dass es sich ändern soll	-
+17b:6.4	מְכוּוָּן	כוון	HVPrmsa	-	y	genau in der Mitte ausgerichtet	-
+18a:3.17	וְיַתְנוּ	ו/תנה	HC/Vhi3mp	-	p	und sie sollen eine Bedingung stellen	Die beiden Städte bringen gemeinsam eine Färse unter Vorbehalt. Vergleichsangabe aus Maʾagarim 34983 mit ו/תני HC/Vhi3mp.
+18a:4.9	בִּ״קְרוֹבָה״	ב/קרוב	HR/Aafsa	-	q	über „nahe“	Der Singular steht der ausdrücklich ausgeschlossenen Mehrzahl קרובות gegenüber.
+18a:5.31	וְיַתְנוּ	ו/תנה	HC/Vhi3mp	-	p	und sie sollen eine Bedingung stellen	Die beiden Städte bringen gemeinsam eine Färse unter Vorbehalt. Vergleichsangabe aus Maʾagarim 34983 mit ו/תני HC/Vhi3mp.
+18b:1.2	שֶׁחֲלִיפָיו	ש/חליפין	HTr/Ncmpc/Sp3ms	-	s	dessen Ersatz	-
+18b:3.20	קָמְחַיֵּיב	קא/חייב	AT/Vprmsa	-	p	er verpflichtet	-
+18b:5.12	שֶׁחֲלִיפָיו	ש/חליפין	HTr/Ncmpc/Sp3ms	-	s	dessen Ersatz	-
+18b:18.4	בִּיכְּרוּ	בכר	HVpp3cp	-	p	sie hatten schon geworfen	Vergleichsangabe aus Maʾagarim 4159 mit בכר HVpp.
+18b:18.15	דִּילִידָא	ד/ילד	ATr/Vqrfsa	-	a	die eines zur Welt bringt	-
+18b:18.17	שְׁבִיחַ	שביח	AAamsa	-	p	besser ist	-
+18b:19.10	בִּיכְּרוּ	בכר	HVpp3cp	-	p	sie hatten schon geworfen	-
+19a:1.3	בִּיכְּרָה	בכר	HVpp3fs	-	p	sie hatte schon geworfen	-
+19a:1.4	שְׁבִיחַ	שביח	AAamsa	-	p	besser ist	-
+19b:2.28	מִ״בְּכוֹר״	מן/בכור	HR/Ncmsa	-	q	aus „Erstgeborener“	-
+19b:8.19	מֵילָד	ילד	AVqc	-	I	das Gebären	Verstärkender Infinitiv vor אוליד.
+20a:4.15	בְּוָולָד	ב/ולד	HR/Ncmsa	-	b	durch ein Junges	Vergleichsangabe aus Maʾagarim 8652 mit וָלָד .
+20a:4.23	הַוָּולָד	ה/ולד	HTd/Ncmsa	-	g	des Jungen	-
+20a:5.33	שֶׁבִּיכְּרָה	ש/בכר	HTr/Vpp3fs	-	p	dass sie schon geworfen hat	Vergleichsangabe aus Maʾagarim 4159 mit בכר HVpp.
+20a:7.3	דְּטַינִּוף	ד/טינוף	ATr/Ncmsa	-	e	dass ein Abgang vorliegt	Gemeint ist der als Anzeichen einer früheren Trächtigkeit gedeutete Ausfluss. Die Punktierung weicht von טינוף im Folgesatz ab.
+20a:9.9	בִּמְטַנֶּפֶת	ב/טנף	HR/Vprfsa	-	b	bei einem Tier mit Abgang	-
+20a:9.18	מְטַנֶּפֶת	טנף	HVprfsa	-	s	ein Tier mit Abgang	מטנפת bezeichnet hier ein weibliches Tier mit Anzeichen eines Fruchtabgangs.
+20a:9.25	מִדְּאוֹלִיד	מן/ד/ילד	AR/Tr/Vap3ms	-	p	daraus, dass es geworfen hat	-
+20a:9.28	טַנִּיף	טנף	AVpp3ms	-	p	es hatte einen Abgang	-
+20a:9.32	מְטַנֶּפֶת	טנף	HVprfsa	-	s	ein Tier mit Abgang	מטנפת bezeichnet hier ein weibliches Tier mit Anzeichen eines Fruchtabgangs.
+20a:10.24	לִסְבָרֵיהּ	ל/סברא	AR/Ncfsc/Sp3ms	-	b	und seiner eigenen Überlegung	Mit בין zweites Glied des Vergleichs.
+20a:11.1	שֶׁטִּינְּפָה	ש/טנף	HTr/Vpp3fs	-	p	dass sie einen Abgang hatte	-
+20a:12.5	לִסְבָרֵיהּ	ל/סברא	AR/Ncfsc/Sp3ms	-	b	nach seiner eigenen Überlegung	-
+20b:1.6	לִסְבָרֵיהּ	ל/סברא	AR/Ncfsc/Sp3ms	-	b	nach seiner eigenen Überlegung	-
+20b:2.11	לִסְבָרֵיהּ	ל/סברא	AR/Ncfsc/Sp3ms	-	b	nach seiner eigenen Überlegung	-
+20b:8.3	גְּדִיָּיה	גדיה	HNcfsa	-	s	ein weibliches Zicklein	-
+20b:8.21	שֶׁעִישְּׂרָה	ש/עשר	HTr/Vpp3fs	-	p	das zehn zusammenbrachte	Die Nachkommen des Tiers und seiner Töchter erreichen die Zahl für den Viehzehnten. Vergleichsangabe aus Maʾagarim 24853 mit עשׂר HVpp.
+20b:8.29	תּוֹלֵיד	ילד	AVai3fs	-	p	eine soll gebären	-
+20b:9.18	לֵילְדוּ	ילד	AVqi3mp	-	p	sie sollen gebären	-
+20b:9.23	וְתוֹלֵיד	ו/ילד	AC/Vai3fs	-	p	und sie soll gebären	-
+20b:9.24	בַּהֲדַיְהִי	בהדי	AR/Sp3fp	-	b	mit ihnen	-
+21a:1.3	מְטַנֶּפֶת	טנף	HVprfsa	-	s	ein Tier mit Abgang	מטנפת bezeichnet hier ein weibliches Tier mit Anzeichen eines Fruchtabgangs.
+21a:1.12	מְטַנֶּפֶת	טנף	HVprfsa	-	s	ein Tier mit Abgang	מטנפת bezeichnet hier ein weibliches Tier mit Anzeichen eines Fruchtabgangs.
+21a:2.6	גְּדִיָּיה	גדיה	HNcfsa	-	o	ein weibliches Zicklein	-
+21b:2.1	וְאַדְּיָלֵיף	ו/עד/ד/ילף	AC/R/Tr/Vqrmsa	-	p	und statt dass er ableitet	-
+21b:4.1	הֵיכִי	היכי	AD	-	f	wie	היכי דמי erfragt das Erscheinungsbild.
+21b:4.2	דָּמֵי	דמי	AVqrmsa	-	p	zeigt sich	Die Frage gilt dem Aussehen des Ausflusses.
+21b:4.3	טִינּוּף	טינוף	HNcmsa	-	s	der Ausfluss	Levy unter טנף zum Zeichen einer vorausgegangenen Geburt.
+21b:4.7	רָעֲוָתָא	רעיא	ANcmpd	-	s	die Hirten	Jastrow unter צלתא führt רעותא דצלתא ausdrücklich als die Hirten von Zalta an.
+21b:4.8	דְּצָלְתָּא	ד/צלתא	ATr/Np	-	g	von Zalta	Jastrow unter צלתא zu Bechorot 21b liest einen Ortsnamen. רעותא bezeichnet die Hirten.
+21b:4.9	אֲצַר	אצר	ANcmsc	-	c	Kontraktion	Die Bechorot-Liste nennt „er hortete“. Jastrow unter אצר II belegt an dieser Stelle den nominalen Ausdruck אצר חיותא.
+21b:4.10	חֵיוְתָא	חיותא	ANcfsd	-	g	der Gebärmutter	Die Bechorot-Liste nennt „Lebensunterhalt“. Jastrow unter חיותא verweist für die Gebärmutter ausdrücklich auf Bechorot 21b.
+21b:4.13	בַּעְבּוּעֵי	בעבועא	ANcmpc	-	c	Bläschen von	דדמא bestimmt den Inhalt.
+21b:5.7	הַוָּולָד	ה/ולד	HTd/Ncmsa	-	g	des Jungen	-
+21b:7.14	וַדָּאִין	ודאי	HAampa	-	a	zweifelsfreie	-
+22a:2.2	דְּוָלָד	ד/ולד	ATr/Ncmsa	-	s	dass es ein Junges	-
+22a:5.10	כְּפִיקָּה	כ/פיקה	HR/Ncfsa	-	Vergleich	wie ein Spinnwirtel	Vergleichsangabe aus Maʾagarim 26293 mit פקה HNcfsa.
+22a:5.12	כְּפִיקָּה	כ/פיקה	HR/Ncfsa	-	q	„wie ein Spinnwirtel“	Vergleichsangabe aus Maʾagarim 26293 mit פקה HNcfsa.
+22a:5.16	כְּפִיקָּה	כ/פיקה	HR/Ncfsa	-	Vergleich	wie ein Spinnwirtel	Vergleichsangabe aus Maʾagarim 26293 mit פקה HNcfsa.
+22a:6.4	פִּיקָּה	פיקה	HNcfsa	-	s	ein Spinnwirtel	-
+22a:6.20	מִשֶּׁיֵּרָאוּ	מן/ש/ראה	HR/Tr/VNi3mp	-	D	sobald sichtbar werden	Vergleichsangabe aus Maʾagarim 30114 mit ראי HVNi.
+22a:6.21	טְפִיפִיּוֹת	טפיפית	HNcfpa	-	s	ringförmige Wülste	Jastrow unter טפיפית und Levy unter טפיפה erklären die Erscheinung am Muttermund.
+22a:6.23	טְפִיפִיּוֹת	טפיפית	HNcfpa	-	q	„ringförmige Wülste“	-
+22a:6.43	פִּיקָּה	פיקה	HNcfsa	-	s	eine wirtelförmige Wölbung	Bild für die ineinander sichtbaren Ringe.
+22a:6.45	פִּיקָּה	פיקה	HNcfsa	-	B	einer wirtelförmigen Wölbung	-
+22a:7.6	פִּיקוֹת	פיקה	HNcfpa	-	o	Spinnwirtel	Unterschieden werden mehrere Größen als Vergleichsmaße. Vergleichsangabe aus Maʾagarim 26293 mit פקה HNcfpa.
+22a:7.24	פִּיקוֹת	פיקה	HNcfpa	-	o	Spinnwirtel	Unterschieden werden mehrere Größen als Vergleichsmaße. Vergleichsangabe aus Maʾagarim 26293 mit פקה HNcfpa.
+22a:7.34	פִּיקָּה	פיקה	HNcfsa	-	B	eines Spinnwirtels	-
+22a:7.37	סַקָּאִין	שקאי	HNcmpa	-	g	der Sackmacher	Die Textform סקאין schreibt ס für שׂ. Maʾagarim 33741 setzt שקאי an.
+22a:8.1	פִּיקָּה	פיקה	HNcfsa	-	s	ein Spinnwirtel	-
+22a:8.4	סַקָּאִין	שקאי	HNcmpa	-	g	der Sackmacher	Die Textform סקאין schreibt ס für שׂ. Maʾagarim 33741 setzt שקאי an.
+22a:8.13	כְּפִיקָּה	כ/פיקה	HR/Ncfsa	-	Vergleich	wie ein Spinnwirtel	Vergleichsangabe aus Maʾagarim 26293 mit פקה HNcfsa.
+22a:8.16	סַקָּאִין	שקאי	HNcmpa	-	g	der Sackmacher	Die Textform סקאין schreibt ס für שׂ. Maʾagarim 33741 setzt שקאי an.
+22a:8.26	הַלַּחְמִית	ה/לחמי	HTd/Aafsa	-	a	aus Bethlehem	Jastrow unter לחמי und Levy unter לחמית zum Fass in Bechorot 22a.
+22a:10.1	מִמָּה	מן/מה	HR/Pi	-	F	wie auch immer	-
+22a:10.2	נַפְשָׁךְ	נפש	HNcfsc/Sp2ms	-	F	du es betrachtest	Zweiter Teil von ממה נפשך vor den beiden Fällen.
+22b:1.7	תֵּירוֹם	רום	HVNi3fs	-	p	sie soll abgehoben werden	Die betreffende Sea wird aus der Mischung herausgenommen.
+22b:2.9	תִּילּוֹשׁ	לוש	HVNi3fs	-	p	sie soll geknetet werden	-
+23a:1.11	יִלּוֹשׁוּ	לוש	HVNi3mp	-	p	sie sollen geknetet werden	-
+23a:1.40	אֱיבַטְּלִינְהוּ	בטל	AVpi1cs/Sp3mp	-	p	ich werde sie aufheben	ברובא bezeichnet die Aufhebung durch die Mehrheit.
+23a:7.29	דִּנְהִי	ד/נהי	ATr/C	-	k	denn selbst wenn	Konzessive Einleitung vor dem Gegensatz von Berühren und Tragen.
+23b:6.45	בְּטִיל	בטיל	AAamsa	-	p	aufgehoben	-
+23b:9.26	מפליגי	פלג	AVarmpa	-	p	sie unterscheiden	Unpunktierte Klammerlesart מפליגי. Die Alternative מיפלג פליגי betont den tatsächlichen Dissens. Stamm unsicher.
+23b:11.27	אַשְּׂעַר	א/שער	AR/Ncmsc	-	b	über das Haar	Vergleichsangabe aus Maʾagarim 33552 mit שֵׂעָר .
+24a:3.6	דְּאַדְּרַבָּן	ד/א/רבן	ATr/R/Ncmsc	-	t	dass es um Rabban	Einleitung des Namens Rabban Schimon ben Gamliel.
+24a:3.7	שִׁמְעוֹן	שמעון	HNp	-	n	Schimon	Personenname nach רבן.
+24a:5.16	מַבְכִּירוֹת	בכר	HVhrfpa	-	s	erstmals werfende Tiere	-
+24a:5.17	וְשֶׁאֵינָן	ו/ש/אין	HC/Tr/Tn/Sp3fp	-	u	und solche, die nicht	Vergleichsangabe aus Maʾagarim 1323 mit אין HNcmsa.
+24a:5.18	מַבְכִּירוֹת	בכר	HVhrfpa	-	p	erstmals werfen	-
+24a:5.27	מַבְכִּירוֹת	בכר	HVhrfpa	-	p	erstmals werfen	-
+24a:5.30	בְּמַבְכִּירוֹת	ב/בכר	HR/Vhrfpa	-	b	bei erstmals werfenden Tieren	Vergleichsangabe aus Maʾagarim 4162 mit בכר HVhrfpa.
+24a:6.18	דְּאוֹלִיד	ד/ילד	ATr/Vap3ms	-	p	dass es geworfen hat	-
+24a:9.8	הַמַּבְכִּירוֹת	ה/בכר	HTd/Vhrfpa	-	o	die erstmals werfenden Tiere	-
+24a:9.12	מַבְכִּירוֹת	בכר	HVhrfpa	-	p	erstmals werfen	-
+24a:12.4	כִּדְאִיתֵאּ	כ/ד/אית	AR/Tr/T	-	F	entsprechend dem jeweiligen Fall	Das wiederholte האי כדאיתא beschränkt jede Aussage auf ihren Zusammenhang. Die Endpunktierung ist auffällig.
+24a:12.6	כִּדְאִיתֵאּ	כ/ד/אית	AR/Tr/T	-	F	entsprechend dem jeweiligen Fall	Das wiederholte האי כדאיתא beschränkt jede Aussage auf ihren Zusammenhang. Die Endpunktierung ist auffällig.
+24a:12.9	אַפְּטוּרָה	א/פטור	AR/Ncmsd	-	b	auf die Befreiung	דבכורה präzisiert die Erstgeburtspflicht.
+24a:18.15	דְּמִינַהּ	ד/מין	ATr/Ncmsc/Sp3fs	-	o	eines von ihrer Art	מינה ist hier מין mit femininem Suffix. Gegensatz zu nicht zur eigenen Art gehörenden Jungen.
+24b:3.8	דְּמִינַהּ	ד/מין	ATr/Ncmsc/Sp3fs	-	o	eines von ihrer Art	מינה ist hier מין mit femininem Suffix. Gegensatz zu nicht zur eigenen Art gehörenden Jungen.
+24b:4.13	דְּמִינַהּ	ד/מין	ATr/Ncmsc/Sp3fs	-	o	eines von ihrer Art	מינה ist hier מין mit femininem Suffix. Gegensatz zu nicht zur eigenen Art gehörenden Jungen.
+24b:8.14	אֶיפְשׁוֹט	פשט	AVqi1cs	-	p	ich will entscheiden	-
+25a:2.16	לְהַדּוֹקַיהּ	ל/הדק	AR/Vpc/Sp3ms	-	I	ihn festzudrücken	-
+25a:11.4	וְלִיגֻזַּהּ	ו/גזז	AC/Vqi3ms/Sp3fs	-	p	und er soll sie scheren	-
+25a:11.6	לַיקְדְּשַׁהּ	קדש	AVpi3ms/Sp3fs	-	p	er soll sie weihen	-
 25a:11.7	דָּמֶיהָ	דמים	HNcmpc/Sp3fs	-	s	ihr Preis	יקרין beschreibt die Höhe des Preises. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+25a:13.26	וּמִיכָּן	ו/מן/כאן	HC/R/D	-	R	und von hier	מיכן ומיכן bezeichnet die beiden Seiten. Vergleichsangabe aus Maʾagarim 14100 mit כאן HNcmsa.
+25a:15.19	יָזִיזוּ	זוז	HVhi3mp	-	p	sie sollen bewegen	Eingeklammerte Plurallesart יזיזו את gegenüber יזיזנו מִמְּקוֹמוֹ mit Singular und Suffix.
+25a:15.22	מִ	מן	HR	-	r	von	Isoliertes Präfix der Alternativlesung. Mit dem folgenden מקומו zu lesen.
+25b:9.2	יְבוּקַּר״	בקר	HVPi3ms	-	q	er soll untersucht werden	Die Frage ist, ob der Makel oder die frühere Zulassung durch einen Sachkundigen geprüft wird.
+25b:9.4	יְבוּקַּר״	בקר	HVPi3ms	-	q	er soll untersucht werden	Die Frage ist, ob der Makel oder die frühere Zulassung durch einen Sachkundigen geprüft wird.
+25b:10.4	יְבוּקַּר	בקר	HVPi3ms	-	q	er soll untersucht werden	Die Frage ist, ob der Makel oder die frühere Zulassung durch einen Sachkundigen geprüft wird.
+25b:11.21	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	-
+25b:14.6	מַחְלוֹקֶת	מחלוקת	HNcfsa	-	s	der Meinungsstreit	Die folgende Bedingung schränkt die Aussage ein.
+25b:14.7	כְּשֶׁבָּדַק	כ/ש/בדק	HR/Tr/Vqp3ms	-	D	als er nachsah	-
+25b:17.29	דִּבְדִקִי	ד/בדק	ATr/Vqsmpa	-	p	die geprüft sind	-
+25b:17.32	דִּרְכַּיְיהוּ	דרך	ANcmpc/Sp3mp	-	s	ihre Gewohnheit	Plural mit Suffix in idiomatischer Verwendung vor dem Infinitiv.
+25b:17.33	לְמִיפַּל	ל/נפל	AR/Vqc	-	I	aufzutreten	Subjekt ist der Makel.
+26a:6.30	דַּעֲקַבְיָא	ד/עקביא	ATr/Np	-	g	des Akawja	-
+26a:12.9	לַעֲקַבְיָא	ל/עקביא	AR/Np	-	b	nach Akawja	-
+26b:3.12	דַּעֲקַבְיָא	ד/עקביא	ATr/Np	-	g	des Akawja	-
+26b:3.16	בְּתוֹלֵשׁ	ב/תלש	HR/Vqrmsa	-	b	beim Ausreißen	-
+26b:4.13	דַּעֲקַבְיָא	ד/עקביא	ATr/Np	-	g	des Akawja	-
+26b:11.1	מְלֵאָתְךָ	מלאה	HNcfsc/Sp2ms	-	q	deinen Ernteertrag	-
+26b:12.7	לְדִמְאַחַר	ל/ד/אחר	AR/Tr/Vprmsa	-	b	dem, was später kommt	Parallel zu דמקדם למקדם.
+26b:16.23	שֶׁטִּפּוּלָהּ	ש/טיפול	HTr/Ncmsc/Sp3fs	-	s	weil ihre Pflege	-
 27a:4.4	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
+27a:4.10	מִיתַּחַל	חלל	AVirmsa	-	p	ausgelöst werden kann	Die Weihe soll auf das Geld übergehen. Die Stammzuordnung bleibt unsicher.
+27a:4.16	בְּהֹן	ב	AR/Sp3fp	-	b	mit ihnen	-
+27a:10.22	מַפְרְשָׁא	פרש	AVarfsa	-	p	sie sondert ab	-
+27a:10.28	תִּשְׁתַּכַּח	שכח	AVPi3fs	-	p	sie wird vergessen	Die Schreibung תשתכח enthält eine reflexive Bildung. Hebräisches Subjekt תורת חלה, aramäische Form im Satz. Vergleichsangabe aus Maʾagarim 32739 mit שׁכח HVti.
+27b:7.11	מֵ״וּבְשָׂרָם	מן/ו/בשר	HR/C/Ncmsc/Sp3mp	-	q	aus „und ihr Fleisch“	מן steht vor dem wörtlichen Zitat.
+28a:2.9	הֲוָיָה	הוויה	HNcfsa	-	o	eine Bestandszeit	-
+28a:6.17	וּמִשֶּׁנִּרְאָה	ו/מן/ש/ראה	HC/R/Tr/VNp3ms	-	D	und seit er geeignet war	Mit להראותו bezeichnet die Stelle die Möglichkeit der Vorführung beim Gelehrten. Vergleichsangabe aus Maʾagarim 30114 mit ראי HVNp.
+28a:11.19	מֵיהֲבָא	יהב	AVqc	-	Thema	eine Gewährung	Gegensatz zwischen dem Ergänzen einer Frist und der Gewährung einer neuen Frist. Die Form auf א ist ungewöhnlich.
+28a:14.9	מוּמָיו	מום	HNcmpc/Sp3ms	-	o	seine Makel	Vergleichsangabe aus Maʾagarim 16854 mit מוּם .
+28b:4.8	שָׂח	שיח	HVqp3ms	-	v	erzählte	-
+28b:4.18	מִשְׁתַּנִּים	שנה	HVtrmpa	-	p	sich verändern	-
+28b:11.4	דְּאַגַּע	ד/נגע	ATr/Vap3ms	-	p	dass er in Berührung brachte	-
+29a:3.19	לְמִיחְשְׁדֵיהּ	ל/חשד	AR/Vqc/Sp3ms	-	I	ihn zu verdächtigen	-
+29b:5.5	בִּדְעֶגְלָה	ב/ד/עגלה	AR/Tr/Ncfsa	-	b	mit dem einer jungen Kuh	Elliptisch für das Fleisch der Färse.
+29b:6.21	מַפְסְדוּ	פסד	AVarmpa	-	p	sie entziehen	-
+29b:8.7	חָיֵיק	חקק	AVqrmsa	-	p	er schneidet ein	-
+29b:8.8	לְזַכְרוּתֵיהּ	ל/זכרותא	AR/Ncfsc/Sp3ms	-	o	sein männliches Glied	-
+29b:8.9	וְאָמַר	ו/אמר	AC/Vqp3ms	-	v	und er sagte	Einleitung der Aussage über Mäuse.
+29b:9.6	וְצוֹאִי	ו/צואי	HC/Aamsa	-	u	und schmutzige	-
+29b:9.12	צוֹאִי	צואי	HAamsa	-	a	schmutzige	Vergleichsangabe aus Maʾagarim 27291 mit צואי HNcmsa.
+29b:10.13	נַמְטֵי	נמטא	ANcmpa	-	y	Filze	-
+30a:1.3	בְּמַר	ב/מר	AR/Ncmsc	-	b	als Fett des	מר דכנתא bezeichnet das erlaubte Darmfett. Jastrow und Levy unter מר zu Bechorot 30a.
+30a:1.5	קַנְסֵיהּ	קנס	AVqp3ms/Sp3ms	-	p	er bestrafte ihn	-
+30a:1.9	אַמְגּוֹזֵי	אמגוזא	ANcmpa	-	o	Nüsse	-
+30a:2.10	גְּרוּ	גרי	AVqp3mp	-	p	sie sind versessen	Mit באמגוזי von der Vorliebe der Kinder für Nüsse.
+30a:2.25	בְּמַר	ב/מר	AR/Ncmsc	-	b	als Fett des	מר דכנתא bezeichnet das erlaubte Darmfett. Jastrow und Levy unter מר zu Bechorot 30a.
+30a:8.5	כְּשֶׁרְאִינוּהוּ	כ/ש/ראה	HR/Tr/Vqp1cp/Sp3ms	-	D	als wir ihn sahen	-
+30a:11.5	דִּבְאַתְרֵיהּ	ד/ב/אתרא	ATr/R/Ncmsc/Sp3ms	-	R	dass am Ort	Das Suffix verweist voraus auf Rabbi Jehuda.
+30a:11.27	כְּוָותָךְ	כוות	AR/Sp2ms	-	Vergleich	wie du	-
+30b:16.13	שֶׁיֵּחָשֵׁדוּ	ש/חשד	HTr/VNi3mp	-	D	bis sie verdächtigt werden	עד steht vor dem Wort. Vergleichsangabe aus Maʾagarim 11742 mit חשׁד HVNi.
+31a:4.11	מֵחֲבֵירָתוֹ	מן/חברות	HR/Ncfsc/Sp3ms	-	b	aus seiner Gemeinschaft	Der Ausschluss betrifft den Status als Chawer. Der nominale Ansatz zur Schreibung חברתו ist unsicher.
+31a:5.20	קְטַיר	קטר	AVqp3ms	-	p	er band zurecht	-
+31a:5.24	תַּכְתָּקֵי	תכתקא	ANcmpa	-	o	Sitzschemel	Jastrow und Levy unter תכתקא zu den vierhundert Sitzgelegenheiten.
+31a:5.34	לְקַדְמוּתֵיהּ	ל/קדמותא	AR/Ncfsc/Sp3ms	-	R	zu seinem früheren Stand	-
+31a:7.15	וְנִשְׁאָל	ו/שאל	HC/VNrmsa	-	p	und er wird befragt	-
+31b:4.8	אַדְּמֵעִיקָּרָא	א/ד/מן/עיקר	AR/Tr/R/Ncmsd	-	D	auf das zuvor Gesagte	Rückverweis auf den Anfang des Abschnitts.
+31b:6.6	שֶׁהֲנָיָיתָן	ש/הנאה	HTr/Ncfsc/Sp3fp	-	s	deren Nutzen	-
+31b:7.13	נִמְכָּר	מכר	HVNrmsa	-	p	verkauft wird	-
+31b:8.3	אִיקַּשְׁיָא	קשי	AVip3fs	-	p	bereitete Schwierigkeiten	-
+31b:8.9	בְּקַדְמוּתָא	ב/קדמותא	AR/Ncfsd	-	D	am frühen Morgen	Gegenstück zu באורתא.
+31b:9.3	סַרְסְיֵהּ	סרסא	ANcmsc/Sp3ms	-	y	sein Verwalter	Jastrow unter סרסא und Levy unter סרסיא zu Rabbi Idi als Bedienstetem Rav Scheschets.
+31b:9.22	דְּעָקֵיץ	ד/עקץ	ATr/Vqrmsa	-	p	der sticht	Bild für denjenigen, der die Lehre ohne Namensnennung übernimmt.
+31b:9.23	לִיעְקְצֵיהּ	עקץ	AVqi3ms/Sp3ms	-	p	ihn soll stechen	עקרבא ist Subjekt. Wortspiel mit דעקיץ.
 31b:9.45	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor עוֹלָמִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+31b:12.16	וּבְגִידוֹ	ו/ב/גיד	HC/R/Ncmsc/Sp3ms	-	u	und in seiner Sehne	-
 31b:15.14	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
+32a:1.3	נִישּׁוֹם	שום	HVNrmsa	-	p	geschätzt wird	-
+32a:7.13	נִמְכָּר	מכר	HVNrmsa	-	p	verkauft wird	-
+32b:6.15	דְּאַלִּימָא	ד/אלים	ATr/Aafsa	-	p	weil sie stark ist	קדושתיה ist Subjekt.
+32b:7.16	לְמִיתְפָּס	ל/תפס	AR/Vqc	-	I	zu erfassen	-
+32b:8.12	אִיזְדַּבּוֹנֵי	זבן	AVPc	-	I	verkauft zu werden	Der Infinitiv wird vom folgenden finiten Verb wieder aufgenommen.
 32b:8.25	דָּמָיו	דמים	HNcmpc/Sp3ms	-	s	sein Erlös	Der Erlös des Gegenstandes wird weitergeleitet. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
+32b:8.33	אִיזְדַּבּוֹנֵי	זבן	AVPc	-	I	verkauft zu werden	Der Infinitiv wird vom folgenden finiten Verb wieder aufgenommen.
+33b:2.17	רַוְוחָא	רווחא	ANcmsd	-	s	ein Gewinn	-
+33b:8.33	יַנִּיחֶנָּה	נוח	HVhi3ms/Sp3fs	-	p	er soll sie hinlegen	Vergleichsangabe aus Maʾagarim 19863 mit נוח HVhi.
+33b:13.20	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	-
+33b:15.27	וְ״לֹא	ו/לא	HC/Tn	-	q	„und nicht“	Zitatbeginn innerhalb der Wortposition.
+34b:2.10	מִכִּגְרִיס	מן/כ/גריס	HR/R/Ncmsa	-	Vergleich	unter die Größe einer halben Bohne	Vergleichsangabe aus Maʾagarim 6323 mit גריס HNcmsa.
+34b:12.10	מְטַמֵּית	טמא	AVpp2ms	-	p	du erklärtest für unrein	Die Form spricht den Diskussionspartner an. Die genaue Tempusdeutung bleibt offen.
+34b:15.14	עַבְדֵהּ	עבד	AVqp3ms/Sp3ms	-	p	er hat es getan	לאיסורא benennt den Verstoß, den das Suffix vorwegnimmt.
+35a:1.10	הֶיזֵּק	היזק	HNcmsa	-	s	ein Schaden	Vergleichsangabe aus Maʾagarim 310806 mit הזק HNcmsa.
+35a:1.15	הֶיזֵּק	היזק	HNcmsa	-	y	Schaden	Vergleichsangabe aus Maʾagarim 310806 mit הזק HNcmsa.
+35a:14.17	בְּשִׂפְוָותֵיהּ	ב/שפה	AR/Ncfdc/Sp3ms	-	R	an seinen Lippen	-
+35a:15.18	וְשֶׁנִּגְמְמוּ	ו/ש/גמם	HC/Tr/VNp3cp	-	u	und die abgestutzt wurden	Gemeint sind Zähne, im Gegensatz zum vollständigen Herausreißen.
+35b:5.6	קַפּוֹסַאי	קפוסאי	HNp	-	N	Kapposai	Namensvariante mit ס gegenüber קפוצאי auf 39a.
+35b:5.11	קַפּוֹסַאי	קפוסאי	HNp	-	N	Kapposai	Namensvariante mit ס gegenüber קפוצאי auf 39a.
+35b:8.5	קַפּוֹסַאי	קפוסאי	HNp	-	N	Kapposai	Namensvariante mit ס gegenüber קפוצאי auf 39a.
+35b:11.14	שֶׁחֲלִיפָיו	ש/חליפין	HTr/Ncmpc/Sp3ms	-	s	dessen Ersatz	Vergleichsangabe aus Maʾagarim 10672 mit חלפה HNcfsa.
+35b:12.10	אַמּוּמֵי	א/מום	AR/Ncmpa	-	b	hinsichtlich der Makel	Das anlautende א ist die aramäische Präposition.
+35b:12.14	אַמּוּמֵי	א/מום	AR/Ncmpa	-	b	hinsichtlich der Makel	Das anlautende א ist die aramäische Präposition.
+36a:1.6	לְאַחְזוֹקִינְהוּ	ל/חזק	AR/Vac/Sp3mp	-	I	sie dafür zu halten	Die Frage unterscheidet den Verdacht von einer festen Vermutung.
 36a:8.16	דְּנִיכָּר	ד/נכר	HTr/VNrmsa	-	a	der erkennbar ist	Der Relativsatz bestimmt den Makel מומא.
+36a:12.12	אִיבְּזַע	בזע	AVip3ms	-	p	wurde aufgerissen	-
+36a:12.13	שִׂיפְתֵּיהּ	שפתא	ANcfsc/Sp3ms	-	s	seine Lippe	-
+36a:13.19	והא	ו/הא	AC/T	-	j	aber doch	Unpunktierte Klammerlesart vor der hebräischen Variante והלא.
+36b:4.12	קְבַעְתָּיהּ	קבע	AVqp1cs/Sp3fs	-	p	ich habe sie festgelegt	-
+36b:7.19	אַיְיתְיֵהּ	אתי	AVap3ms/Sp3ms	-	p	er brachte es	-
+36b:7.29	אַרְפְּסִינֵיהּ	רפס	AVap3ms/Sp3ms	-	p	er hob es an	לעיניה bezieht sich auf das Auge. Wie Rafram die Augen öffnete, ist sprachlich unsicher.
+36b:7.37	דִּיהֵיבְתֵּיהּ	ד/יהב	ATr/Vqp1cs/Sp3ms	-	p	der ich es gab	Das Suffix ist das Erstgeborene, לך bezeichnet den Empfänger.
+36b:11.11	אַמָּמוֹנֵיהּ	א/ממון	AR/Ncmsc/Sp3ms	-	b	hinsichtlich seines Vermögens	דכהן benennt den Besitzer.
+36b:18.11	וְשֶׁנִּשְׁתַּבְּרָה	ו/ש/שבר	HC/Tr/VDp3fs	-	u	und gebrochen wurde	רגלו ist das nachgestellte Subjekt. Nitpael.
+36b:18.12	רַגְלוֹ	רגל	HNcfsc/Sp3ms	-	s	sein Bein	Subjekt zu שנשתברה.
+37a:2.23	דְּמַסְבְּרִי	ד/סבר	ATr/Varmpa	-	p	dass man erklärt	ליה bezeichnet den Empfänger.
+37a:5.2	מכלל	מן/כלל	HR/Ncmsc	-	b	aus der Folgerung	Unpunktierte Klammerlesart neben aramäischem מכללא. Eine Aussage wird aus der anderen abgeleitet.
+37a:5.4	דַּחֲבִירְתַּהּ	ד/חבירתא	ATr/Ncfsc/Sp3fs	-	g	aus der jeweils anderen	Das Suffix verbindet die zwei Aussagen.
+37a:10.5	אַפְסֵדְתָּךְ	פסד	AVap1cs/Sp2ms	-	p	ich habe dir geschadet	-
+37a:11.14	מַחְזֵינָא	חזי	AVarmsa	1cs	p	ich würde zeigen	הוה mit Partizip und Subjektklitikon im Irrealis.
+37a:12.3	מַתְקֵינְנָא	תקן	AVarmsa	1cs	p	ich würde in Ordnung bringen	Gemeint ist das Absondern der Abgaben.
+37a:12.4	לְהוּ	ל	AR/Sp3mp	-	o	sie	טבלים wird als Objekt von מתקיננא wieder aufgenommen.
+37a:12.6	לְהוּ	ל	AR/Sp3mp	-	o	sie	טבלים wird als Objekt von אכלנא wieder aufgenommen.
+37b:1.4	וְנִגְמְמוּ	ו/גמם	HC/VNp3cp	-	u	und sie wurden abgestutzt	-
+37b:6.12	הַפְּגִימָה	ה/פגימה	HTd/Ncfsa	-	s	die Einkerbung	-
+37b:7.3	וּפְגִימָה	ו/פגימה	HC/Ncfsa	-	u	und eine Einkerbung	-
+37b:7.12	פְּגִימָה	פגימה	HNcfsa	-	g	einer Einkerbung	-
+37b:8.7	נְקִיבַת	נקיבה	HNcfsc	-	c	Durchlochung des	-
+37b:10.15	וְהַסִּירָה	ו/ה/סירה	HC/Td/Ncfsa	-	u	und den Dorn	-
+37b:11.6	שֶׁנִּלְקָח	ש/לקח	HTr/VNrmsa	-	p	das genommen wird	-
+37b:12.14	בַּמִּילָת	ב/מילת	HRd/Ncfsa	-	R	am Ohrläppchen	Levy und Jastrow unter מילת zu Bechorot 37b. Vergleichsangabe aus Maʾagarim 17392 mit ב/מילת HR/Ncmsa.
+37b:13.7	נִרְצָע	רצע	HVNrmsa	-	p	wird am Ohr durchbohrt	-
+37b:13.14	בַּמִּילָת	ב/מילת	HRd/Ncfsa	-	R	am Ohrläppchen	Levy und Jastrow unter מילת zu Bechorot 37b. Vergleichsangabe aus Maʾagarim 17392 mit ב/מילת HR/Ncmsa.
+37b:15.6	הִינְדָּא	הינדא	ANcmsd	-	y	die indische Wicke	Jastrow unter הינדא erklärt die genannte Größe der כרשינה.
+37b:17.7	בַּשִּׁדְרָה	ב/שדרה	HRd/Ncfsa	-	R	an der Wirbelsäule	-
+37b:21.4	שִׁיעֲרוּהוּ	שער	HVpp3cp/Sp3ms	-	p	sie bestimmten sein Maß	-
+37b:21.15	נִירוֹנִית	נירוני	HAafsa	-	a	neronischer Prägung	Das feminine Adjektiv bestimmt סלע. Vergleichsangabe aus Maʾagarim 20975 mit נרוני HNcmsa.
+38a:1.12	וְחִיסּוּמוֹ	ו/חיסום	HC/Ncmsc/Sp3ms	-	u	und seine Stahlkante	Levy unter חיסום zum Stahlbesatz des Werkzeugs. Vergleichsangabe aus Maʾagarim 308479 mit חסום HNcmsa.
+38a:2.11	וְחִיסּוּמוֹ	ו/חיסום	HC/Ncmsc/Sp3ms	-	u	und seine Stahlkante	Levy unter חיסום zum Stahlbesatz des Werkzeugs. Vergleichsangabe aus Maʾagarim 308479 mit חסום HNcmsa.
+38a:2.13	לְהִתָּלוֹת	ל/תלה	HR/VNc	-	I	sich zu stützen	Vergleichsangabe aus Maʾagarim 34742 mit תלי HVNc.
+38a:3.26	לַחֲלִיקָה	ל/חליקה	HR/Ncfsa	-	b	zur getrennten Behandlung	Es geht um die Unterscheidung von Außen- und Innenseite bei Unreinheit.
+38a:5.20	לַחֲלִיקָה	ל/חליקה	HR/Ncfsa	-	b	zur getrennten Behandlung	Es geht um die Unterscheidung von Außen- und Innenseite bei Unreinheit.
+38a:6.16	לַחֲלִיקָה	ל/חליקה	HR/Ncfsa	-	b	zur getrennten Behandlung	Es geht um die Unterscheidung von Außen- und Innenseite bei Unreinheit.
+38a:12.3	הֶיכֵּירָא	היכרא	ANcmsd	-	o	ein Erkennungszeichen	-
+38a:12.19	הֶיכֵּירָא	היכרא	ANcmsd	-	o	ein Erkennungszeichen	-
+38a:13.3	הֶיכֵּירָא	היכרא	ANcmsd	-	o	ein Erkennungszeichen	-
+38a:17.4	זוּטַרא	זוטר	AAamsa	-	p	kleiner	Die Endung א ist bei מקדח auffällig. Die Vergleichslesung folgt dem Satz.
+38a:20.5	נִירוֹנִית	נירוני	HAafsa	-	a	neronischer Prägung	Das feminine Adjektiv bestimmt סלע. Vergleichsangabe aus Maʾagarim 20975 mit נרוני HNcmsa.
+38a:20.11	זוּטַרא	זוטר	AAafsa	-	p	kleiner	-
+38b:1.3	הָרִיס	ה/ריס	HTd/Ncmsa	-	q	der Lidrand	Jastrow und Levy unter ריס zum äußeren Augenrand.
+38b:1.10	דַּק	דק	HNcmsa	-	q	Augenfleck	Jastrow unter דק zur Lesung דוק.
+38b:1.15	מְשׁוּקָּע	שקע	HVPrmsa	-	a	vertieft liegend	-
+38b:3.13	מְשׁוּקָּע	שקע	HVPrmsa	-	a	vertieft liegend	-
+38b:3.20	דַּק	דק	HNcmsa	-	s	ein Augenfleck	-
+38b:3.22	מְשׁוּקָּע	שקע	HVPrmsa	-	a	vertieft liegend	-
+38b:5.22	לָקוֹנְיָא	לקוניא	HNp	-	N	Lakonia	-
+38b:9.9	מֵחֵלֶב	מן/חלב	HR/Ncmsa	-	q	aus Fett	-
+38b:9.10	עֵינֵימוֹ״	עין	HNcfdc/Sp3mp	-	s	ihre Augen	Die Bechorot-Liste nennt „Auge“. Im Zitat ist עינימו Subjekt zu יצא, מחלב bezeichnet die Herkunft.
+38b:12.22	חֲוַרְוָור	חורוור	HNcmsa	-	s	weiße Augentrübung	Levy unter חורור verzeichnet die abweichenden Schreibungen.
+38b:16.29	תִשְׁרֵי	תשרי	HNp	-	g	Tischri	-
+38b:18.20	פֵּירֵי	פירא	ANcmpa	-	o	Früchte	Das Futter ist Objekt zu מאכילנן.
+38b:18.21	דֶּאֱלוּל	ד/אלול	ATr/Np	-	g	des Elul	-
+38b:18.23	מַאֲכִילִנַן	אכל	AVarmsa	1cp	p	wir füttern	-
+39a:3.2	וּבַשָּׂדֶה	ו/ב/שדה	HC/Rd/Ncmsa	-	u	und auf dem Feld	-
+39a:6.11	מָעֵיל	מעל	HVqrmsa	-	p	er begeht eine Veruntreuung	Es geht um den Gebrauch des Auslösungsgeldes.
+39a:7.7	מָעֵיל	מעל	HVqrmsa	-	p	er begeht eine Veruntreuung	Es geht um den Gebrauch des Auslösungsgeldes.
+39a:7.14	בַז״	בז	HNcmsa	-	q	Beute	Wortspiel mit בזזו im Zitat.
+39a:9.25	דְּשִׂיפְתֵּיהּ	ד/שפתא	ATr/Ncfsc/Sp3ms	-	g	seiner Lippe	-
+39a:11.6	תְּיוֹמֶת	תיומת	HNcfsa	-	q	Doppelzahn	Bezeichnet die Grenze zwischen vorderen und inneren Zähnen. Die anatomische Zuordnung ist unsicher.
+39a:11.10	וּתְיוֹמֶת	ו/תיומת	HC/Ncfsa	-	s	und der Doppelzahn	-
+39a:11.16	קַפּוֹצַאי	קפוצאי	HNp	-	N	Kappozai	Schreibung mit צ gegenüber קפוסאי.
+39a:12.7	קַפּוֹצַאי	קפוצאי	HNp	-	N	Kappozai	Schreibung mit צ gegenüber קפוסאי.
+39a:13.10	וּתְיוֹמֶת	ו/תיומת	HC/Ncfsa	-	s	und der Doppelzahn	-
+39a:13.17	וְשֶׁנִּגְמְמוּ	ו/ש/גמם	HC/Tr/VNp3cp	-	u	und die abgestutzt wurden	Gemeint sind Zähne, im Gegensatz zum vollständigen Herausreißen.
+39a:14.4	קַפּוֹצַאי	קפוצאי	HNp	-	N	Kappozai	Schreibung mit צ gegenüber קפוסאי.
+39a:14.12	פְּנִימִיּוֹת	פנימי	HAafpa	-	s	die inneren	Gemeint sind die Zähne. Vergleichsangabe aus Maʾagarim 25918 mit פנימי HNcfpa.
+39a:14.19	אִפְּסוֹלֵי	פסל	AVic	-	I	untauglich zu werden	Verstärkender Infinitiv vor מיפסל.
+39a:14.20	מִיפְּסֵל	פסל	AVirmsa	-	p	es wird untauglich	-
+39a:20.18	כְּשֶׁנִּבְרְאָה	כ/ש/ברא	HR/Tr/VNp3fs	-	D	als sie geschaffen wurde	-
+39a:20.19	בִּשְׁתַּיִם	ב/שתים	HR/Acfda	-	b	mit zweien	Gegensatz zum folgenden באחת.
+39a:20.22	כְּשֶׁנִּבְרְאָה	כ/ש/ברא	HR/Tr/VNp3fs	-	D	als sie geschaffen wurde	-
+39b:3.10	הֲוָיוֹתָיו	הוויה	HNcfpc/Sp3ms	-	s	seine Daseinsphasen	-
+39b:3.11	תָּם	תם	HAamsa	-	y	makellos	Das Tier soll in allen Daseinsphasen makellos sein.
+39b:4.2	אַבֶּן	א/בן	AR/Ncmsc	-	q	auf „Sohn von“	א bezieht die Auslegung auf בן שנה, die Altersangabe. Vergleichsangabe aus Maʾagarim 4337 mit בן HNp.
+39b:10.13	דְּמִיכַּוְוצָן	ד/כווץ	ATr/VPrfpa	-	p	dass sie zusammengezogen sind	-
+39b:10.33	דְּמִיכַּוְוצָן	ד/כווץ	ATr/VPrfpa	-	p	dass sie zusammengezogen sind	-
+39b:13.5	נִפְגַּם	פגם	HVNp3ms	-	p	wurde eingekerbt	-
+39b:13.14	נִפְגַּם	פגם	HVNp3ms	-	p	wurde eingekerbt	-
+40a:2.7	כשהיו	כ/ש/היה	HR/Tr/Vqp3cp	-	D	als sie waren	Eingeklammerte Fassung neben שהיו. Gemeint ist die Praxis der Handwerker.
+40a:3.6	וְזַהֲבָא	ו/זהבא	AC/Ncmsd	-	g	und Gold	-
+40a:8.11	בְּפָירָן	ב/פירן	HR/Ncmsa	-	R	im Gestüt	Jastrow unter פירן versteht hier die Stallungen des Hauses Menachem. Levy liest Piran als Ortsnamen. Die Deutung bleibt offen.
+40a:13.15	דִּסְדִיקָן	ד/סדק	ATr/Vqsfpa	-	p	dass sie gespalten sind	Gemeint sind die Hufe, vgl. Jastrow unter סדק.
+40a:14.7	כָּסוּל	כסול	HNcmsa	-	q	Tier mit Hüftfehlstellung	Die folgende Erklärung nennt ungleich angesetzte Beine.
+40a:14.13	כָּסוּל	כסול	HNcmsa	-	q	Tier mit Hüftfehlstellung	Die folgende Erklärung nennt ungleich angesetzte Beine. Vergleichsangabe aus Maʾagarim 14902 mit כסל HVqsmsa.
+40a:14.35	וּכְשֶׁל	ו/כ/של	HC/R/R	-	Vergleich	und wie die eines	Vergleichsangabe aus Maʾagarim 32844 mit ו/כ/של HC/R/Ncmsa.
+40a:20.27	בְּחִיוָּורָא	ב/חיוורא	AR/Ncmsd	-	b	am Weißen des Auges	Gegensatz zu באוכמא.
+40a:21.10	דִּשְׁפִיד	ד/שפד	ATr/Vqsmsa	-	p	dass es spitz zuläuft	Zum Maul des Tieres, vgl. Levy unter שפד.
+40a:21.19	שְׁפִיד	שפד	AVqsmsa	-	p	es läuft spitz zu	-
+40a:24.3	תַּנָּא	תני	AVqp3ms	-	p	er lehrte	מאי תנא fragt, was zuvor gelehrt wurde. Trotz der nominalen Punktierung ist hier ein Verb zu erwarten. Die Analyse bleibt unsicher.
+40a:24.14	דְּרַבִּי	ד/רבי	ATr/Ncmsa	-	B	Rabbis	Wie in der folgenden Wiederholung bezieht sich das Suffix in עליה auf Rabbi.
+40a:24.15	וְקָאָמְרִינַן	ו/קא/אמר	AC/T/Vqrmpa	1cp	v	und wir sagen	-
+40a:24.20	דְּרַבִּי	ד/רבי	ATr/Ncmsa	-	B	Rabbis	Nimmt das Suffix in עליה auf.
+40a:24.21	בִּשְׂפָתוֹ	ב/שפה	HR/Ncfsc/Sp3ms	-	b	bei seiner Lippe	-
+40a:24.22	עֶלְיוֹנָה	עליון	HAafsa	-	a	obere	Die Bechorot-Liste nennt „obere“. Das feminine Adjektiv bezieht sich auf שפתו.
+40a:24.23	עוֹדֶפֶת	עדף	HVqrfsa	-	p	sie ragt hinaus	Die Bechorot-Liste nennt „überschüssig sein“. Hier geht es um die vorstehende Oberlippe.
+40a:24.25	הַתַּחְתּוֹנָה	ה/תחתון	HTd/Aafsa	-	B	die untere	Die Bechorot-Liste nennt „die untere“. Die Unterlippe ist der Vergleichspunkt.
+40a:24.28	עוֹדֶפֶת	עדף	HVqrfsa	-	p	sie ragt hinaus	Hier ist die Unterlippe Subjekt.
+40a:24.30	הָעֶלְיוֹנָה	ה/עליון	HTd/Aafsa	-	B	die obere	Die Oberlippe ist der Vergleichspunkt.
+40b:1.5	עוֹדֵף	עדף	HVqrmsa	-	p	vorstehend	-
+40b:5.7	מְבוּלָּמוֹת	בלם	HVPrfpa	-	p	geschwollen	Jastrow unter בלם nennt auch die Deutung „zusammengezogen“.
+40b:5.19	בְּחַסְחֲסוּת	ב/חסחסות	HR/Ncfsa	-	b	mit einer Ohrknorpelstruktur	Jastrow unter חסחסות zu den Falten des äußeren Ohrs.
+40b:5.25	חַסְחֲסֻיוֹת	חסחסות	HNcfpa	-	B	Ohrknorpelstrukturen	Plural nach שתי.
+40b:6.8	לְשֶׁל	ל/של	HR/R	-	Vergleich	der eines	-
+40b:10.3	דְּיַבֶּלֶת	ד/יבלת	ATr/Ncfsa	-	s	dass eine Warze	Vergleichsangabe aus Maʾagarim 12853 mit ד/יבלת ATr/Ncmsa.
+40b:14.7	תִּלְתּוּל	תלתול	ANcmsa	-	y	ein Hautanhängsel	-
+40b:14.15	הַתִּילּוּלִין	ה/תילול	HTd/Ncmpa	-	g	der Hautanhängsel	-
+40b:16.11	אַוָּוז	אווז	HNcmsa	-	B	einer Gans	Vergleichsangabe aus Maʾagarim 737 mit אוז HNcmsa.
+41a:1.3	קֶפֶץ	קפץ	HNcmsa	-	q	Gelenk	Oberes und unteres Gelenk werden unterschieden.
+41a:1.6	קֶפֶץ	קפץ	HNcmsa	-	q	Gelenk	Oberes und unteres Gelenk werden unterschieden.
+41a:7.27	שֶׁמְּלַפֶּפֶת	ש/לפף	HTr/Vprfsa	-	p	die sich fest umschlingt	Worterklärung zu ילפת. Die Krankheit hält bis zum Tod an.
+41a:8.29	מִיתַּסֵּי	אסי	AVPrmsa	-	p	es wird geheilt	-
+41a:9.2	מִיתַּסֵּי	אסי	AVPrmsa	-	p	es wird geheilt	-
+41a:9.9	וּמִדִּכְתִיב	ו/מן/ד/כתב	AC/R/Tr/Vqsmsa	-	q	und daraus, dass geschrieben steht	-
+41a:10.13	וּמִבִּפְנִים	ו/מ/בפנים	HC/R/D	-	d	und von innen	-
+41a:10.17	וְלַח	ו/לח	HC/Aamsa	-	p	und feucht	-
+41a:10.23	אֲבַעְבּוּעוֹת	אבעבועה	HNcfpa	-	q	Blasen	-
+41a:11.2	וְהַחוֹלֶה	ו/ה/חולה	HC/Td/Aamsa	-	s	und das kranke Tier	-
+41a:11.3	וְהַמְזוֹהָם	ו/ה/זהם	HC/Td/VPrmsa	-	s	und das übelriechende Tier	-
+41a:18.16	נַקְבוּת	נקבות	HNcfsa	-	s	das weibliche Geschlechtsmerkmal	-
+41a:18.17	חָרִיץ	חריץ	HNcmsa	-	y	ein Einschnitt	Das Merkmal soll als Einschnitt gelten.
+41b:2.4	לְמִילְקֵא	ל/לקי	AR/Vqc	-	I	um dafür Schläge zu erhalten	-
+41b:2.5	עֲלֵיהּ	על	AR/Sp3ms	-	b	seinetwegen	Zur Strafbarkeit des Scherens oder Arbeitens mit dem Tier.
+41b:6.3	בָּתְרָאֵי	בתרא	AAampa	-	a	die letztgenannten	-
+41b:6.14	קא	קא	AT	-	x	Aspektpartikel	Eingeklammerte Variante ohne das ו von וקא vor ממעטי.
+41b:8.3	בָּתְרָאֵי	בתרא	AAampa	-	a	die letztgenannten	-
+41b:9.12	בְּטוּמְטוּם	ב/טומטום	HR/Ncmsa	-	b	bei einem Tier mit verdeckten Geschlechtsmerkmalen	-
+42a:12.24	אַאַנְדְּרוֹגִינוֹס	א/אנדרוגינוס	AR/Ncmsa	-	b	auf das Tier mit beiderlei Geschlechtsmerkmalen	-
+42b:1.13	בִּבְרִיָּה	ב/בריה	HR/Ncfsa	-	b	hinsichtlich einer eigenen Art	-
+42b:2.16	נַקְבוּת	נקבות	HNcfsa	-	g	des weiblichen Geschlechtsorgans	-
+42b:2.22	זַכְרוּתוֹ	זכרות	HNcfsc/Sp3ms	-	s	sein männliches Geschlechtsorgan	-
+42b:2.23	לְנַקְבוּתוֹ	ל/נקבות	HR/Ncfsc/Sp3ms	-	b	an die Stelle seines weiblichen Geschlechtsorgans	-
+42b:2.37	נַקְבוּת	נקבות	HNcfsa	-	g	des weiblichen Geschlechtsorgans	-
+42b:3.20	בָּתְרָאֵי	בתרא	AAampa	-	a	die letztgenannten	-
+42b:3.27	בְּטוּמְטוּם	ב/טומטום	HR/Ncmsa	-	b	bei einem Tier mit verdeckten Geschlechtsmerkmalen	-
+42b:4.16	בָּתְרָאֵי	בתרא	AAampa	-	a	die letztgenannten	-
+42b:5.4	סָבְרַהּ	סבר	AVqp3ms/Sp3fs	-	p	er vertrat diese Ansicht	Das Suffix verweist auf die Auffassung, nach der gefragt wird.
+42b:5.18	וְנַקְבוּתוֹ	ו/נקבות	HC/Ncfsc/Sp3ms	-	s	und sein weibliches Geschlechtsorgan	-
+42b:5.31	נַקְבוּת	נקבות	HNcfsa	-	g	des weiblichen Geschlechtsorgans	-
+42b:6.8	זַכְרוּתוֹ	זכרות	HNcfsc/Sp3ms	-	s	sein männliches Geschlechtsorgan	-
+42b:6.9	לְנַקְבוּתוֹ	ל/נקבות	HR/Ncfsc/Sp3ms	-	b	an die Stelle seines weiblichen Geschlechtsorgans	-
+43a:7.1	מֵילָף	ילף	AVqc	-	I	ableiten	Verstärkend vor ילפי.
+43a:11.15	קָלוּט	קלוט	HAamsa	-	s	ein Tier mit ungespaltenem Huf	-
+43a:11.22	לִיפַּסְלוּ	פסל	AVii3mp	-	p	sie sollten untauglich sein	Mit לא verneint.
+43a:12.19	לִיפַּסְלוּ	פסל	AVii3mp	-	p	sie sollten untauglich sein	Mit לא verneint.
+43a:13.20	וְלֵילְפִי	ו/ילף	AC/Vqi3mp	-	p	und sie sollen voneinander lernen	-
+43b:3.1	כִּילוֹן	כילון	HNcmsa	-	q	einer mit keilförmigem Kopf	Jastrow unter כילון vergleicht die Kopfform mit einem Korb.
+43b:3.8	לְגַדְגָּלִידָא	ל/גדגלידא	AR/Ncmsd	-	Vergleich	der oberen Scheibe	Vergleich mit einer Rübe. Jastrow unter גרגלידא nennt die vorliegende Schreibung als Variante.
+43b:4.1	מַקָּבָן	מקבן	HNcmsa	-	q	einer mit hammerförmigem Kopf	-
+43b:4.4	לְמַקָּבָן	ל/מקבן	AR/Ncmsa	-	Vergleich	einem Hammer	Jastrow unter מקבא bietet eine abweichende Textform. Die überlieferte Form ist unsicher.
+43b:4.8	וּסְקִיפָת״	ו/סקיפת	HC/Ncmsa	-	q	und einer mit eckigem Hinterkopf	Die Erklärung bezieht sich auf die Rückseite des Kopfes. Vgl. Jastrow unter סקיפס, abweichender Auslaut.
+43b:4.19	דַּחֲבִיס	ד/חבס	ATr/Vqsmsa	-	p	der zusammengedrückt ist	Zum kurzen Hals. Bei Jastrow unter שקוט steht eine andere Lesart.
+43b:4.20	מִחְבָּס	חבס	AVqc	-	I	zusammendrücken	Verstärkender Infinitiv nach חביס.
+43b:5.29	קִרְקוּרָא	קרקורא	ANcmsd	-	y	eine Wölbung	Mit דבישרא ist der fleischige Buckel ohne Knochen gemeint.
+43b:8.4	הַקַּרְחָנִין	ה/קרחן	HTd/Ncmpa	-	s	die Kahlköpfigen	-
+43b:8.5	וְהַנַּנָּסִין	ו/ה/ננס	HC/Td/Ncmpa	-	s	und die Kleinwüchsigen	-
+43b:8.6	וְהַזַּבְלְגָנִין	ו/ה/זבלגן	HC/Td/Ncmpa	-	s	und die mit tränenden Augen	Letztes Glied des mehrteiligen Subjekts zu פסולין.
+43b:8.14	קַרְחָנִין	קרחן	HNcmpa	-	o	Kahlköpfige	-
+43b:10.8	אִיתְנָא	תני	AVip3ms	-	p	es wurde gelehrt	Eingeklammerte Form neben מיתנא. Die Analyse als passives Perfekt ist unsicher.
+43b:11.21	הַקַּרְחָנִין	ה/קרחן	HTd/Ncmpa	-	s	die Kahlköpfigen	-
+43b:11.22	וְהַנַּנָּסִין	ו/ה/ננס	HC/Td/Ncmpa	-	s	und die Kleinwüchsigen	-
+43b:12.13	הַקַּרְחָנִין	ה/קרחן	HTd/Ncmpa	-	o	die Kahlköpfigen	-
+43b:14.10	גְּבִינִין	גבין	HNcmpa	-	s	Augenbrauen	-
+43b:14.14	גְּבִינִין	גבין	HNcmpa	-	s	Augenbrauen	-
+43b:14.19	גְּבִין	גבין	HNcmsa	-	s	eine Augenbraue	-
+43b:15.16	שִׁדְרָאוֹת	שדרה	HNcfpa	-	s	Wirbelsäulen	-
+43b:16.14	בְּשֶׁשִּׁדְרָתוֹ	ב/ש/שדרה	HR/Tr/Ncfsc/Sp3ms	-	s	wenn seine Wirbelsäule	-
+43b:18.4	חָרוּם״	חרום	HAamsa	-	q	mit eingesunkener Nase	Zitiertes Wort, dessen Reichweite hier diskutiert wird.
+43b:18.10	בּוֹלֵם	בלם	HVqrmsa	-	p	sie ist verstopft	Zu חוטמו. Jastrow unter בלם bevorzugt die passive Lesung בלום.
+43b:18.17	חָרוּם״	חרום	HAamsa	-	q	mit eingesunkener Nase	Zitiertes Wort, dessen Reichweite hier diskutiert wird.
+43b:18.22	חָרוּם״	חרום	HAamsa	-	q	mit eingesunkener Nase	Zitiertes Wort, dessen Reichweite hier diskutiert wird.
+44a:6.9	דַּק״	דק	HNcmsa	-	q	Augenfleck	-
+44a:7.11	מַחְסוֹרַיְיתָא	מחסורייתא	ANcfpd	-	s	Sehbeeinträchtigungen	Jastrow unter מחסורייתא liest femininen Plural. Gemeint ist die teilweise Einschränkung.
+44a:7.15	דַּק״	דק	HNcmsa	-	q	Augenfleck	-
+44a:7.19	דַּק״	דק	HNcmsa	-	q	Augenfleck	-
+44a:7.23	מְבַלְבְּלִיתָא	מבלבליתא	ANcfsd	-	s	Vermischung der Augenfarben	Bezug auf תבלול, das Übergreifen des Weißen ins Dunkle.
+44a:8.6	דִּמְבַלְבְּלָן	ד/בלבל	ATr/Vprfpa	-	p	dass sie sich vermischen	-
+44a:8.9	מְשַׁנְּיוּתָא	משניותא	ANcfsd	-	s	abweichendes Aussehen	-
+44a:9.6	כַּהְיוּתָא	כהיותא	ANcfsd	-	B	Trübung der Sehkraft	-
+44a:9.9	מַחְסוֹרַיְיתָא	מחסורייתא	ANcfpd	-	s	Sehbeeinträchtigungen	Jastrow unter מחסורייתא liest femininen Plural. Gemeint ist die teilweise Einschränkung.
+44a:9.10	מִ״דַּק״	מן/דק	AR/Ncmsa	-	q	aus „Augenfleck“	-
+44a:9.11	מְבַלְבְּלִיתָא	מבלבליתא	ANcfsd	-	s	Vermischung der Augenfarben	Bezug auf תבלול, das Übergreifen des Weißen ins Dunkle.
+44a:9.12	מִ״תְּבַלּוּל״	מן/תבלול	AR/Ncmsa	-	q	aus „Übergreifen des Augenweißes“	-
+44a:9.13	מְשַׁנְּיוּתָא	משניותא	ANcfsd	-	s	abweichendes Aussehen	-
+44a:9.14	מִ״בְּעֵינוֹ״	מן/ב/עין	AR/R/Ncfsc/Sp3ms	-	q	aus „an seinem Auge“	-
+44a:10.8	זַגְדְּיָין	זגדיין	HNcmsa	-	q	einer mit ungleichen Augen	Die folgende Demonstration vergleicht zwei verschiedene Augen. Vgl. Jastrow unter זגדום.
+44a:11.2	שָׁכְבָנָא	שכבנא	ANcmsd	-	q	einer mit herabhängenden Brauen	-
+44a:11.3	שֶׁגְּבִינָיו	ש/גבין	HTr/Ncmpc/Sp3ms	-	s	dessen Augenbrauen	Vergleichsangabe aus Maʾagarim 5113 mit ש/גבין HTr/Ncmsa.
+44a:11.5	זַגְדּוֹם	זגדום	HNcmsa	-	q	einer mit ungleichen Brauen	Die Erklärung nennt zunächst zwei verschiedene Farben und erweitert den Begriff auf ungleiche Paare.
+44a:11.16	זַגְדּוֹם״	זגדום	HNcmsa	-	q	einer mit ungleichen Brauen	Die Erklärung nennt zunächst zwei verschiedene Farben und erweitert den Begriff auf ungleiche Paare.
+44a:12.1	הַצַּיְרָן	ה/צירן	HTd/Ncmsa	-	q	der mit zuckenden Augen	Levy unter צירן erwägt auch „triefend“.
+44a:12.4	וְצִירָנִיּוֹת	ו/צירני	HC/Aafpa	-	p	und zuckend	Auf die Augen bezogen. Die genaue Erscheinung ist unsicher. Vergleichsangabe aus Maʾagarim 27535 mit ו/צירן HC/Ncfpa.
+44a:12.7	טוֹרְדוֹת	טרד	HVqrfpa	-	p	sie tränen unaufhörlich	Jastrow unter טרד nennt daneben die Deutung als ständiges Blinzeln.
+44a:13.2	הַזִּדֵּיר	ה/זדיר	HTd/Ncmsa	-	q	der mit unstetem Blick	Die Erklärung hat זויר. Die genaue Schreibung ist unsicher.
+44a:13.3	וְהַלּוּפְיָן	ו/ה/לופין	HC/Td/Ncmsa	-	q	und der mit dichten Brauen	-
+44a:13.4	וְהַתָּמִיר	ו/ה/תמיר	HC/Td/Ncmsa	-	q	und der ohne Brauen	Eingeklammerte Lesart neben והתימין, vgl. Jastrow unter תימוז.
+44a:13.5	וְהַתִּימְיָן	ו/ה/תימין	HC/Td/Ncmsa	-	q	und der ohne Brauen	Alternativlesart zu והתמיר.
+44a:13.6	זִוֵּיר	זויר	HNcmsa	-	q	einer mit unstetem Blick	Vgl. Jastrow unter זיור. Eingangs steht הזדיר.
+44a:13.7	דִּמְזַוַּר	ד/זור	ATr/Vprmsa	-	p	der die Augen verdreht	-
+44a:13.9	לוּפְיָן	לופין	HNcmsa	-	q	einer mit dichten Brauen	-
+44a:13.11	זִיפֵיהּ	זיף	ANcmpc/Sp3ms	-	s	seine Brauen	Plural nach נפישין. Levy unter זיף führt die Stelle an.
+44a:13.12	תָּמִיר	תמיר	HNcmsa	-	q	einer ohne Brauen	Eingeklammerte Lesart neben תימין.
+44a:13.13	תִּימְיָן	תימין	HNcmsa	-	q	einer ohne Brauen	Erklärung durch das Wortspiel mit תמו. Vergleichsangabe aus Maʾagarim 34898 mit תמן HNcmpa.
+44a:13.15	זִיפִין	זיף	HNcmpa	-	s	Augenbrauen	Eingeklammerte Fassung ohne Possessivsuffix.
+44a:13.16	זִיפָיו	זיף	HNcmpc/Sp3ms	-	s	seine Augenbrauen	Alternativlesart zu זיפין mit Possessivsuffix.
+44a:13.34	גַּרְדּוּמֵי	גרדומא	ANcmpa	-	s	Haarstümpfe	-
+44a:13.38	גַּרְדּוּמֵי	גרדומא	ANcmpa	-	s	Haarstümpfe	-
+44a:17.3	וכו׳	ו/כולי	HC/T	-	x	und so weiter	-
+44a:18.5	הַצִּימֵּחַ	ה/צימח	HTd/Ncmsa	-	q	der mit zottigen Hängeohren	Die Erklärung vergleicht ihn mit dem Zicklein des Händlers. Vgl. Jastrow unter צימח und חזיזא. Vergleichsangabe aus Maʾagarim 27714 mit צִמֵּעַ .
+44a:18.22	חֲזִיזָא	חזיזא	AAamsd	-	a	zottig	-
+44a:20.29	וְהַצִּימֵּם	ו/ה/צימם	HC/Td/Ncmsa	-	s	und der mit schwammigen Ohren	Levy unter צימם.
+44a:20.30	וְהַצִּימֵּעַ	ו/ה/צימע	HC/Td/Ncmsa	-	s	und der mit Hängeohren	Levy unter צימע.
+44a:21.6	נִטְּלוּ	נטל	HVNp3cp	-	p	wurden entfernt	Die Hörner sind Subjekt.
+44a:21.7	קַרְנוֹתָן	קרן	HNcfpc/Sp3fp	-	s	ihre Hörner	-
+44a:21.8	וְזַכְרוּתָן	ו/זכרות	HC/Ncfsc/Sp3fp	-	s	und ihr knöcherner Kern	Die Bechorot-Liste nennt „ihr Geschlechtsteil“. Die Hörner bestimmen die anatomische Bedeutung.
+44a:21.12	פּוֹדִין	פדה	HVqrmpa	-	p	man löst aus	-
+44a:21.14	נִטְּלוּ	נטל	HVNp3cp	-	p	wurden entfernt	-
+44a:21.15	טְלָפַיִים	טלף	HNcmda	-	s	beide Hufe	-
+44a:21.16	וְזַכְרוּתָם	ו/זכרות	HC/Ncfsc/Sp3mp	-	s	und ihr knöcherner Kern	Es geht um den Kern der Hufe.
+44a:22.2	נִטְּלוּ	נטל	HVNp3cp	-	p	wurden entfernt	Subjekt sind Hörner und Hufe.
+44a:22.3	קַרְנַיִין	קרן	HNcfda	-	s	die beiden Hörner	-
+44a:22.4	וּטְלָפַיִין	ו/טלף	HC/Ncmda	-	s	und beide Hufe	-
+44a:22.5	וְזַכְרוּתָן	ו/זכרות	HC/Ncfsc/Sp3fp	-	s	und ihr knöcherner Kern	Die Bechorot-Liste nennt „ihr Geschlechtsteil“. Die vorangehende Unterscheidung betrifft den Kern von Hörnern und Hufen.
+44a:22.8	וְנִפְדִּין	ו/פדה	HC/VNrmpa	-	p	und sie werden ausgelöst	Allgemeine Regel im Einwand.
+44a:22.13	דְּאִיתְעֲקוּר	ד/עקר	ATr/Vip3mp	-	p	dass sie ausgerissen wurden	Kontrast zum Abschneiden an der Oberfläche.
+44a:22.14	אִיתְעֲקוֹרֵי	עקר	AVic	-	I	ausreißen	Verstärkender Infinitiv.
+44a:22.16	דְּאִיגּוּם	ד/גמם	ATr/Vip3ms	-	p	dass es bündig abgeschnitten wurde	Jastrow unter גמם stellt איגום dem Ausreißen gegenüber.
+44a:22.17	אִיגּוֹמֵי	גמם	AVic	-	I	bündig abschneiden	Verstärkender Infinitiv zu איגום.
+44a:23.1	וּדְאִיגּוּם	ו/ד/גמם	AC/Tr/Vip3ms	-	s	und was bündig abgeschnitten wurde	-
+44a:23.2	אִיגּוֹמֵי	גמם	AVic	-	I	bündig abschneiden	Verstärkender Infinitiv zu איגום.
+44b:4.8	אַשְׁתֵּין	שתן	AVap3ms	-	p	er ließ Wasser	-
+44b:4.11	חֲמָתָךְ	חמה	ANcfsc/Sp2ms	-	s	deine Schwiegermutter	-
+44b:4.12	קָאָתְיָא	קא/אתי	AT/Vqrfsa	-	p	sie kommt	Die Bechorot-Liste nennt „kommt“ mit nominalem Code. Die Schwiegermutter ist das Subjekt des femininen Partizips.
+44b:4.15	בְּאוּדְנַהּ	ב/אודנא	AR/Ncfsc/Sp3fs	-	R	in ihr Ohr	-
+44b:5.4	עַלְקָא	עלקא	ANcfsd	-	B	eines Blutegels	Vergleichsangabe aus Maʾagarim 23853 mit עלקה HNcfsa.
+44b:6.10	שֶׁתֶן	שתן	HNcmsa	-	o	Urin	-
+44b:9.34	אַגִּיסָא	א/גיסא	AR/Ncmsd	-	R	seitlich	Gegensatz zu להדיא באנפי.
+44b:11.2	קַצְרִית	קצרית	HNcfsa	-	g	der Kurzatmigkeit	Levy unter קצרית erklärt רוח קצרית als Atemnot.
+44b:12.5	מְשׁוּבָּן	משובן	HNcmsa	-	q	einer mit vergrößerten Hoden	Die Erklärung identifiziert den Ausdruck mit קיין.
+44b:12.11	מְשׁוּבָּן	משובן	HNcmsa	-	q	einer mit vergrößerten Hoden	Die Erklärung identifiziert den Ausdruck mit קיין.
+44b:12.13	הַקַּיָּין	ה/קיין	HTd/Ncmsa	-	y	der mit vergrößerten Hoden	-
+44b:12.14	הַגְרַבְתָּן	ה/גרבתן	HTd/Ncmsa	-	q	der mit überlangem Glied	Vgl. Jastrow und Levy unter גרבתן.
+44b:12.18	קַיָּין	קיין	HNcmsa	-	q	einer mit vergrößerten Hoden	-
+44b:12.20	גְּרַבְתָּא	גרבתא	ANcfsd	-	q	übermäßige Länge des Gliedes	-
+44b:15.12	שֶׁנִּמְרְחוּ	ש/מרח	HTr/VNp3cp	-	p	dessen Hoden zerdrückt wurden	Subjekt ist das nachfolgende אשכיו.
+44b:15.19	מַמְרוֹחַ	מרח	HVPrmsa	-	q	zerquetscht	Hypothetische Formulierung zu אשך. Jastrow unter מרח liest ממורח statt ממרוח als passives Partizip. Die Punktierung des vorliegenden Textes weicht ab, die Analyse bleibt unsicher. Vergleichsangabe aus Maʾagarim 18751 mit מרוח HNcmsa.
+44b:17.2	כּוּשִׁי	כושי	HNgmsa	-	y	ein Kuschit	-
+44b:17.9	כּוּשִׁי״	כושי	HNgmsa	-	q	Kuschit	-
+45a:4.14	וְהָעִיקֵּל	ו/ה/עיקל	HC/Td/Ncmsa	-	o	und den O-Beinigen	Vergleichsangabe aus Maʾagarim 24385 mit עקל HNcmsa.
+45a:4.15	וְהַקִּילְבָּן	ו/ה/קילבן	HC/Td/Ncmsa	-	o	und den mit Klumpfuß	Vgl. Jastrow unter קולבן. Vergleichsangabe aus Maʾagarim 28917 mit קלבן HNcmsa.
+45a:4.23	הַקִּיפִּין	ה/קיפה	HTd/Ncfpa	-	g	der Wülste	Im erklärenden Satz הפיקין. Jastrow unter פיקה liest auch hier הפיקין.
+45a:4.24	וְהַשּׁוּפְנָר	ו/ה/שופנר	HC/Td/Ncmsa	-	s	und der ohne Wadenpolster	Vergleichsangabe aus Maʾagarim 33673 mit שפנר HNcmsa.
+45a:4.34	הַפִּיקִּין	ה/פיקה	HTd/Ncfpa	-	g	der Wülste	Entspricht dem vorigen הקיפין mit vertauschten Konsonanten.
+45a:4.39	שׁוּפְנָר	שופנר	HNcmsa	-	q	einer ohne Wadenpolster	Vgl. Jastrow und Levy unter שופנר.
+45a:5.1	פִּיקָּה	פיקה	HNcfsa	-	s	eine Wulst	-
+45a:5.2	יוֹצָא	יצא	HVqrmsa	-	p	tritt hervor	Maskuline Form nach פיקה. Levy unter פיקה zitiert יוצאת.
+45a:5.14	פַּרְסוֹתָיו	פרסה	HNcfpc/Sp3ms	-	s	seine Füße	-
+45a:5.15	רְחָבוֹת	רחב	HAafpa	-	p	breit	Bezieht sich auf פרסותיו.
+45a:5.17	אַוָּוז	אווז	HNcmsa	-	B	einer Gans	-
+45a:5.22	תֵּימָא	אמר	AVqi2ms	-	v	du sollst sagen	Mit לא wird eine mögliche Erklärung zurückgewiesen.
+45a:5.23	דִּטְרִיפָה	ד/טרף	ATr/Vqsfsa	-	p	dass sie flach ist	Zur Fußsohle, vgl. Levy unter טרף.
+45a:5.25	סְדִיקָא	סדק	AVqsfsa	-	p	gespalten	-
+45a:5.28	דִּטְרִיפָה	ד/טרף	ATr/Vqsfsa	-	p	dass sie flach ist	Zur Fußsohle, vgl. Levy unter טרף.
+45a:6.2	מוּרְכָּבוֹת	רכב	HVHrfpa	-	p	übereinanderliegend	Bezieht sich auf אצבעותיו.
+45a:10.33	וּבְשֶׁאֵינָהּ	ו/ב/ש/אין	HC/R/Tr/Tn/Sp3fs	-	m	und wenn sie nicht	Vergleichsangabe aus Maʾagarim 1323 mit אין HNcmsa.
+45a:14.3	הֶיכֵּירָא	היכרא	ANcmsd	-	o	ein Erkennungszeichen	-
+45a:14.7	לִישְׂרְפוּ	שרף	AVqi3mp	-	p	sie sollen verbrennen	Mit דלא wird das Verbrennen der Hebe und der Opfergaben ausgeschlossen.
+45a:14.8	עֲלַיְיהוּ	על	AR/Sp3mp	-	b	ihretwegen	Das Verbrennen der Hebe und der Opfergaben wird ausgeschlossen.
+45a:15.6	מִנְיָנוֹ	מניין	HNcmsc/Sp3ms	-	g	seiner Anzahl	Gemeint ist die Zahl der Knochen.
+45a:15.31	מִנְיָנוֹ	מניין	HNcmsc/Sp3ms	-	g	seiner Anzahl	Gemeint ist die Zahl der Knochen.
+45a:19.24	מִתְּמַח	מחי	AVirmsa	-	p	es löst sich auf	Der Infinitiv אתמוחי verstärkt die Aussage. Der Wurzelansatz ist unsicher.
+45b:4.6	אִיטֵּר	איטר	HAamsa	-	s	jemand, der die linke Seite bevorzugt	Hier auf Hand und Fuß bezogen.
+45b:4.22	אַתְחִלָא	תחל	AVap3fs	-	p	sie setzte ein	Einmal ist כחישותא, einmal בריותא Subjekt. Der Verbalansatz ist unsicher.
+45b:4.27	אַתְחִלָא	תחל	AVap3fs	-	p	sie setzte ein	Einmal ist כחישותא, einmal בריותא Subjekt. Der Verbalansatz ist unsicher.
+45b:6.2	כּוּשִׁי	כושי	HNgmsa	-	q	Kuschit	Der Abschnitt erklärt den Ausdruck mit אוכמא.
+45b:6.5	חִיוָּורָא	חיוורא	AAamsd	-	y	weiß	Erste, im Folgenden verworfene Erklärung von גיחור.
+45b:6.6	לַבְקָן	לבקן	HNcmsa	-	q	der Ausdruck „Lawkan“	Die erste Erklärung als rötlich wird anschließend verworfen.
+45b:6.15	לוּקְיָאנֵי״	לוקיאנא	ANcmpc	-	o	weiße Blumen	Jastrow unter לוקיאני versteht den Ruf als Angebot von Blumen. Die Bestimmung des Gegenstands bleibt unsicher. Vergleichsangabe aus Maʾagarim 15606 mit לבקן HNcmsa.
+45b:6.17	חִיוָּורָא	חיוורא	AAamsd	-	y	weiß	-
+45b:6.19	כּוּשִׁי	כושי	HNgmsa	-	q	Kuschit	Der Abschnitt erklärt den Ausdruck mit אוכמא.
+45b:6.26	גִּיחְיָא״	גיחיא	AAamsd	-	a	flammend	Vgl. Jastrow unter גיהיא zum Ausdruck סומקא גיחיא.
+45b:6.27	לַבְקָן	לבקן	HNcmsa	-	q	ein hellhäutiger Mensch	-
+45b:6.28	חִיוָּורָא	חיוורא	AAamsd	-	y	weiß	Abschließende Erklärung von לבקן.
+45b:6.29	כְּהָהוּא	כ/ההוא	AR/Pdxms	-	Vergleich	wie jener	-
+45b:6.34	לוּקְיָאנֵי״	לוקיאנא	ANcmpc	-	o	weiße Blumen	Jastrow unter לוקיאני versteht den Ruf als Angebot von Blumen. Die Bestimmung des Gegenstands bleibt unsicher.
+45b:7.32	סַנְיָא	סניא	AAamsd	-	a	unansehnlich	Die Deutung ist unsicher. Levy unter קיפח zitiert hier סגיא „sehr“.
+45b:8.7	גְּבוֹהִית	גבוה	HAafsa	-	o	eine hochgewachsene Frau	Vergleichsangabe aus Maʾagarim 5085 mit גבהית HNcfsa.
+45b:8.12	נַנָּס	ננס	HNcmsa	-	s	ein kleinwüchsiger Mann	-
+45b:8.15	נַנֶּסֶת	ננס	HAafsa	-	o	eine kleinwüchsige Frau	-
+45b:8.19	אֶצְבָּעִי	אצבעי	HNcmsa	-	s	ein nur fingergroßes Kind	-
+45b:8.27	בּוֹהֵק	בהק	HVqrmsa	-	s	ein auffallend heller Mensch	Jastrow unter בהק unterscheidet בוהק von לבן.
+45b:9.9	דְּמַחֲילִי	ד/חלל	ATr/Varmpa	-	p	die den Dienst entweihen	Objekt ist עבודה.
+45b:13.6	באותו	ב/את	HR/To/Sp3ms	-	q	bei „ihn“	Eingeklammerte Fassung mit ב neben dem Zitat אותו ואת בנו.
+45b:14.19	תְּיָישָׁה	תיישה	HNcfsa	-	s	eine Ziege	Vergleichsangabe aus Maʾagarim 34644 mit תישה HNcfsa.
+47a:4.13	דִּבְגַיּוּתָן	ד/ב/גיות	ATr/R/Ncfsc/Sp3mp	-	D	weil sie vor ihrem Übertritt	Das Suffix auf ן verweist auf die Söhne. Vergleichsangabe aus Maʾagarim 5670 mit ד/ב/גיות ATr/R/Ncfsc/Sp3fp.
+47a:14.12	מְזַהֲמִין	זהם	HVprmpa	-	p	man erklärt für untauglich	Zur Abstammung des Kindes, vgl. Jastrow unter זהם.
+47a:14.19	מְזַהֲמִין	זהם	HVprmpa	-	p	man erklärt für untauglich	Zur Abstammung des Kindes, vgl. Jastrow unter זהם.
+47a:15.19	תְּלָא	תלא	AVqp3ms	-	p	er machte es abhängig	רחמנא ist Subjekt. בפטר רחם nennt das Kriterium.
+47a:15.20	רַחְמָנָא	רחמנא	ANcmsd	-	s	der Barmherzige	Subjekt zu תלא.
+47a:22.13	בִּדְאִיעַבַּר	ב/ד/עבר	AR/Tr/Vip3ms	-	b	wenn er gezeugt wurde	מישראל bezeichnet die Herkunft des Kindes.
+47b:2.21	לְפִדְיוֹנוֹ	ל/פדיון	HR/Ncmsc/Sp3ms	-	b	zu seiner Auslösung	Eingeklammerte Fassung mit ל neben בפדיונו.
+47b:4.4	יָאסִינְיָא	יאסיניא	ANp	-	N	Jasina	-
+47b:6.13	וְלִידְחֲיֵיהּ	ו/דחי	AC/Vqi3ms/Sp3ms	-	p	und er soll ihn abweisen	Der jeweils Angesprochene kann den Anspruch zurückweisen.
+47b:6.16	וְלִידְחֲיֵיהּ	ו/דחי	AC/Vqi3ms/Sp3ms	-	p	und er soll ihn abweisen	Der jeweils Angesprochene kann den Anspruch zurückweisen.
+48a:3.3	הָאָב	ה/אב	HTd/Ncmsa	-	s	der Vater	Subjekt zum vorausgehenden Verb des Sterbens.
+48a:3.18	אִשְׁתַּעְבַּדוּ	שעבד	AVPp3mp	-	p	sie hafteten	Gemeint ist das für die Forderung haftende Vermögen.
+48a:3.19	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	Anschluss an אשתעבדו.
+48a:3.20	לנכסי	ל/נכס	AR/Ncmpc	-	b	dem Vermögen	Eingeklammerte Lesart. Die Fassung נכסי ohne ל ergibt das Subjekt zu אשתעבדו. Der Anschluss mit ל bleibt unsicher.
+48a:3.21	נִכְסֵי	נכס	ANcmpa	-	s	die Vermögenswerte	Alternative zu לנכסי. Pluralisches Subjekt von אשתעבדו.
+48a:4.27	וְלִידַחֲיֵיהּ	ו/דחי	AC/Vqi3ms/Sp3ms	-	p	und er soll ihn abweisen	Der jeweils Angesprochene kann den Anspruch zurückweisen.
+48a:4.31	וְלִידַחֲיֵיהּ	ו/דחי	AC/Vqi3ms/Sp3ms	-	p	und er soll ihn abweisen	Der jeweils Angesprochene kann den Anspruch zurückweisen.
+48a:5.25	מַסֵּיקְנָא	סלק	AVarmsa	1cs	p	ich habe zu fordern	בדידך oder בחברך bezeichnet den möglichen Schuldner.
+48a:5.32	מַסֵּיקְנָא	סלק	AVarmsa	1cs	p	ich habe zu fordern	בדידך oder בחברך bezeichnet den möglichen Schuldner.
+48b:7.22	אִישְׁתַּעְבַּדוּ	שעבד	AVPp3mp	-	p	sie hafteten	Gemeint ist das für die Forderung haftende Vermögen.
+48b:8.13	לִידַחֲיֵיהּ	דחי	AVqi3ms/Sp3ms	-	p	er soll ihn abweisen	-
+48b:8.16	וְלִידְחֲיֵיהּ	ו/דחי	AC/Vqi3ms/Sp3ms	-	p	und er soll ihn abweisen	Der jeweils Angesprochene kann den Anspruch zurückweisen.
+48b:9.26	מַסֵּיקְנָא	סלק	AVarmsa	1cs	p	ich habe zu fordern	בדידך oder בחברך bezeichnet den möglichen Schuldner.
+48b:9.33	מַסֵּיקְנָא	סלק	AVarmsa	1cs	p	ich habe zu fordern	בדידך oder בחברך bezeichnet den möglichen Schuldner.
+48b:10.4	נִכְסוֹהִי	נכס	ANcmpc/Sp3ms	-	s	sein Vermögen	-
+48b:19.7	וְלִידַחֲיֵיהּ	ו/דחי	AC/Vqi3ms/Sp3ms	-	p	und er soll ihn abweisen	Der jeweils Angesprochene kann den Anspruch zurückweisen.
+48b:19.11	וְלִידַחֲיֵיהּ	ו/דחי	AC/Vqi3ms/Sp3ms	-	p	und er soll ihn abweisen	Der jeweils Angesprochene kann den Anspruch zurückweisen.
+49b:7.27	חוֹרִין	חור	HNcmpa	-	g	Freie	בני חורין bezeichnet hier unbelastetes Vermögen. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
+49b:8.17	חוֹרִין	חור	HNcmpa	-	g	Freie	בני חורין bezeichnet hier unbelastetes Vermögen. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
+49b:12.14	ערבא	ערבא	AAamsd	-	a	arabisch	Eingeklammerte Schreibung neben ערביא. Bezieht sich auf den Dinar.
+50a:1.5	הַדְרִיָּינָא	הדריינא	AAamsd	-	a	hadrianisch	Bezeichnung des Denars nach Hadrian.
+50a:1.6	טִרְיָינָא	טריינא	AAamsd	-	a	trajanisch	Die Schreibungen des von Trajan abgeleiteten Münznamens variieren, vgl. Jastrow unter טריינא.
+50a:1.7	שְׁיָיפָא	שייף	AVqsmsd	-	a	abgerieben	Zustand der Münze, vgl. Jastrow unter טריינא.
+50a:1.14	שְׁתוּתָא	שתותא	ANcfsd	-	o	ein Sechstel	-
+50a:1.21	נְכֵי	נכי	AR	-	F	abzüglich	-
+50a:2.3	שְׁתוּתָא	שתותא	ANcfsd	-	o	ein Sechstel	-
+50a:2.10	נְכֵי	נכי	AR	-	F	abzüglich	-
+50a:2.16	וּשְׁתוּתָא	ו/שתותא	AC/Ncfsd	-	o	und ein Sechstel	-
+50a:3.3	סִילְעִים	סלע	HNcmpa	-	s	Sela-Münzen	-
+50a:3.14	מָעִין״	מעה	ANcfpa	-	q	Ma'a-Münzen	Im aramäischen Übersetzungszitat nach עשרין.
+50a:5.6	לַפְּרוֹטְרוֹט	ל/פרוטרוט	HRd/Ncmsa	-	b	für die Einzelbeträge	Zur Wechselgebühr, vgl. Jastrow unter קולבון. Vergleichsangabe aus Maʾagarim 26448 mit ל/פרוטרוט HR/Ncmsa.
+50a:6.2	דְּאוֹסִיפוּ	ד/יסף	ATr/Vap3mp	-	p	die sie hinzufügten	-
+50a:6.3	עִילָּוַיְיהוּ	עילוי	AR/Sp3mp	-	b	zu ihnen hinzu	Die Beträge werden erhöht.
+50a:7.5	שִׁבְסַר	שבסר	AAcmsa	-	z	siebzehn	-
+50a:7.29	דְּאוֹסִיפוּ	ד/יסף	ATr/Vap3mp	-	p	die sie hinzufügten	-
+50a:7.30	עִילָּוַיְיהוּ	עילוי	AR/Sp3mp	-	b	zu ihnen hinzu	Die Beträge werden erhöht.
+50a:8.12	דִּכְתוּבִין	ד/כתובים	ATr/Ncmpa	-	g	der Schriften	Gemeint ist der dritte Teil des Tanach.
+50a:8.13	קִינְטְרִין	קינטרא	ANcmpa	-	y	Zentner	-
+50a:8.25	קִינְטָרִין	קינטר	HNcmpa	-	y	Zentner	Vergleichsangabe aus Maʾagarim 29248 mit קנטנר HNcmpa.
+50a:8.32	לַסֹּחֵר״	ל/סחר	HRd/Vqrmsa	-	q	dem Händler	-
+50a:8.37	לְקִינְטָרָא	ל/קינטרא	AR/Ncmsd	-	b	zum Zentner	קרו führt die örtliche Bezeichnung für das Gewicht ein.
+50a:9.25	בָהּ	ב	HR/Sp3fs	-	q	in sie	-
+50a:10.1	וִירוּשָׁלַיִם	ו/ירושלים	HC/Np	-	s	und Jerusalem	-
+50a:10.10	דִּינָרָא	דינרא	ANcmsd	-	o	den Denar	Objekt zu לגנוז.
+50a:10.11	הַדְרִיָּינָא	הדריינא	AAamsd	-	a	hadrianisch	Bezeichnung des Denars nach Hadrian.
+50a:10.12	טִירְיָיאנָא	טריינא	AAamsd	-	a	trajanisch	Die Schreibungen des von Trajan abgeleiteten Münznamens variieren, vgl. Jastrow unter טריינא.
+50a:10.13	שְׁיָיאפָא	שייף	AVqsmsd	-	a	abgerieben	Zustand der Münze, vgl. Jastrow unter טריינא.
+50a:10.15	טִבְעָהּ	טבע	HNcmsc/Sp3fs	-	B	ihre Münzprägung	Das Suffix weist auf Jerusalem voraus.
+50a:10.28	בָהּ	ב	HR/Sp3fs	-	q	in sie	-
+51a:1.2	מָאכָא	מאכא	AAamsd	-	a	beschädigt	Jastrow unter מכא nennt den nicht mehr umlauffähigen Sus dieser Stelle.
+51a:3.20	דְּמֵילָף	ד/ילף	ATr/Vqc	-	I	dass sie ableiten	Verstärkender Infinitiv vor קא ילפי.
+51a:5.5	לְדַרְבּוֹנוֹת	ל/דרבון	HR/Ncmpa	-	b	in Dareiken	Umtausch der Schekel für den Transport.
+51a:6.12	סִיגָה	סיגה	HNcfsa	-	o	unedles Metall	Vgl. Jastrow unter סיג zur Textvariante סיגה.
+51a:12.14	פדה	פדה	HVqa	-	q	auslösen	Eingeklammerte Form vor תפדה. Als verstärkender Infinitiv möglich, im Zitat ist die Lesung unsicher.
+51a:15.20	שֶׁנִּלְקָח	ש/לקח	HTr/VNp3ms	-	a	das mit der Hand genommen wird	-
+51a:16.9	ורבי	ו/רבי	HC/Ncmsa	-	t	und Rabbi	-
+51b:3.19	סתימתא	סתימתאה	ANcmsd	-	A	Gewährsmann einer anonym überlieferten Lehre	Eingeklammerte Kurzform neben סתימתאה. Vgl. Jastrow unter סתימתאה.
+51b:6.5	ושקיל	ו/שקל	AC/Vqrmsa	-	p	und er nahm an	Eingeklammerte Lesart neben דשקיל. Gegenstand ist das Lösegeld.
+51b:6.20	וִיהֵיבְתְּ	ו/יהב	AC/Vqp2ms	-	p	und du gabst	גמרת ויהיבת beschreibt die endgültige Übergabe, hier verneint.
+52a:6.23	לַחֲלוּקָּה	ל/חלוקה	HRd/Ncfsa	-	b	bis zur Erbteilung	Vergleichsangabe aus Maʾagarim 10723 mit חלקה HNcfsa.
+52a:7.6	לַחֲלוּקָּה	ל/חלוקה	HRd/Ncfsa	-	b	bis zur Erbteilung	Vergleichsangabe aus Maʾagarim 10723 mit חלקה HNcfsa.
+52b:1.4	חֲפוּרָה	חפורה	HNcfsa	-	s	junges Getreide	Levy unter חפורה erklärt den Übergang zu reifen Ähren.
+52b:1.6	שׁוּבְלֵי	שובלא	ANcmpa	-	y	Ähren	-
+52b:1.7	שַׁלְפּוּפֵי	שלפופי	ANcmpa	-	s	unreife Datteln	Vgl. Jastrow unter שלפופי. Die Früchte reifen erst später.
+52b:14.13	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	-
 52b:15.29	דָּמִים	דמים	HNcmpa	-	Thema	das Geld	Gefragt wird nach dem Grund für die Rückzahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 52b:16.20	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 52b:17.25	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
+53a:11.15	לִיקְנִינְהוּ	קני	AVai3ms/Sp3mp	-	p	er soll sie übereignen	Das Suffix nimmt die Ohren der Tiere vorweg.
+53b:5.14	דְּפָסְילִי	ד/פסל	ATr/Vqrmpa	-	p	die untauglich machen	-
+53b:7.15	מַעַל	מעל	HNcmsa	-	q	eine Untreue	Inneres Objekt zu ומעלה im Zitat.
+53b:7.30	לִיעַשְּׂרוּ	עשר	AVpi3mp	-	p	sie sollen verzehnten	-
+53b:12.4	בְּ״לֹא	ב/לא	HR/Tn	-	q	beim Verbot	-
+53b:12.6	וּבְ״לֹא	ו/ב/לא	HC/R/Tn	-	q	und beim Verbot	-
+53b:15.30	צֹאן״	צאן	HNcbsa	-	q	Kleinvieh	Der Sammelbegriff umfasst Schafe und Ziegen.
+53b:17.35	יִצְהָר	יצהר	HNcmsa	-	q	Öl	-
+54b:9.18	מיניה	מן	AR/Sp3ms	-	b	davon	Eingeklammerte Singularvariante neben מיניהי.
+54b:9.19	מִינַיְהִי	מן	AR/Sp3fp	-	b	von ihnen	חדא bezieht sich auf eine der Äußerungen. Plurallesart neben מיניה.
+54b:12.22	דְּרוֹעֶה	ד/רעה	HTr/Vqrmsa	-	g	des Hirten	Aramäischer Anschluss an das hebräische Partizip. Vergleichsangabe aus Maʾagarim 31222 mit רעי HVqrmsa.
+55a:1.9	עוֹתְנַי	עותני	HNp	-	N	Otnai	Teil des Ortsnamens כפר עותני.
+55a:4.5	דְּרוֹעֶה	ד/רעה	HTr/Vqrmsa	-	g	des Hirten	Aramäischer Anschluss an das hebräische Partizip. Vergleichsangabe aus Maʾagarim 31222 mit רעי HVqrmsa.
+55a:4.8	דְּקָרֵי	ד/קרי	ATr/Vqrmsa	-	p	dass er ruft	Der Hirt ruft den Hund.
+55a:4.9	לֵיהּ	ל	AR/Sp3ms	-	o	ihn	Bezieht sich auf den gerufenen Hund.
+55a:4.10	וְאָתֵי	ו/אתי	AC/Vqrmsa	-	p	und er kommt	Der Hund folgt dem Ruf des Hirten.
+55a:4.18	וּמִצְטָרֵךְ	ו/צרך	AC/Virmsa	-	p	und er muss	-
+55a:4.20	לְמֵיזַל	ל/אזל	AR/Vqc	-	I	hinzugehen	Die Bechorot-Liste nennt „zurückzugehen“. Zusammen mit ואתייה bezeichnet dies das Holen des Hundes.
+55a:4.21	וְאֵתֹיֵיהּ	ו/אתי	AC/Vac/Sp3ms	-	V	und ihn holen	Infinitiv im Anschluss an למיזל, das Suffix bezeichnet den Hund.
+55a:6.4	מְיקָרְבָן	קרב	AVprfpa	-	p	sie liegen nahe beieinander	Mit לא verneint. Die genaue Stammform bleibt unsicher.
 55a:6.9	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	an zwei	Zahlwort im Status constructus vor עֶבְרֵי. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 55a:6.15	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier אבטילאות. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+55a:6.16	אַבְטִילָאוֹת	אבטליא	HNcfpa	-	B	Ortsbezirke	Levy unter אבטניא nennt die Lesart אבטילאות. Vergleichsangabe aus Maʾagarim 131 mit אוטונומיה HNcfpa.
+55a:6.20	וְנָמוֹרִי	ו/נמורי	HC/Np	-	n	und Namori	Zweiter Ortsname neben נמר. Vergleichsangabe aus Maʾagarim 20423 mit נמרי HNcmsa.
+55a:9.3	וְתָאַר	ו/תאר	HC/Vqp3ms	-	q	und sie bog ab	Subjekt ist die Grenze.
+55a:16.11	סִיבְכִי	סיבכי	HNp	-	n	Sibchi	Name des Sees im Lauf des Jordan. Vergleichsangabe aus Maʾagarim 22154 mit סמכו .
+55a:17.32	דָּן	דן	HNp	-	n	Dan	Neuer Ortsname von Leschem.
+55a:17.34	דָּן	דן	HNp	-	g	Dans	Name des Stammvaters.
+55a:18.4	זַכְרוּתֵיהּ	זכרותא	ANcfsc/Sp3ms	-	s	sein Hauptzufluss	Bezieht sich auf den Jordan. Vgl. Jastrow und Levy unter זכרותא.
+55a:19.1	זַכְרוּתָא	זכרותא	ANcfsd	-	s	Ursprung	Hier wird die Leber als Ursprung des Blutes bezeichnet.
+55a:20.1	זַכְרוּתָא	זכרותא	ANcfsd	-	s	Hauptquelle	Gemeint ist die Quelle des Wassers.
+55b:1.1	עֵינָתָא	עינתא	ANcfpd	-	s	Quellen	-
+55b:1.2	דְּמִידַּלְּיָין	ד/דלי	ATr/Virfpa	-	a	die hoch liegen	-
+55b:1.7	סוּלָּמֵי	סולמא	ANcmpc	-	y	die Quellgebiete	Bildlich für die Höhen am Euphrat, vgl. Jastrow unter סולמא.
+55b:4.23	וְרָבִים	ו/רבה	HC/Vqrmpa	-	p	und sich vermehren	Wortspiel mit dem Flussnamen פרת.
+55b:5.8	מִיבְּרִיךְ	ברך	AVirmsa	-	p	er schwillt an	Der Fluss wird aus eigener Quelle gespeist.
+55b:6.5	לִבְנָאתֵיהּ	ל/ברתא	AR/Ncfpc/Sp3ms	-	i	für seine Töchter	-
+55b:6.11	תִשְׁרֵי	תשרי	ANp	-	g	des Tischri	-
+55b:7.3	תִשְׁרֵי	תשרי	ANp	-	g	des Tischri	-
+55b:8.13	תִשְׁרֵי	תשרי	ANp	-	g	des Tischri	-
+56a:3.7	דְּבִנְךָ	ד/בן	ATr/Ncmsc/Sp2ms	-	Vergleich	wie „dein Sohn“	דומיא führt jeweils den Vergleich mit dem zitierten Wort ein. Vergleichsangabe aus Maʾagarim 4337 mit בן HNp.
+56a:4.7	דְּבִנְךָ	ד/בן	ATr/Ncmsc/Sp2ms	-	Vergleich	wie „dein Sohn“	דומיא führt jeweils den Vergleich mit dem zitierten Wort ein. Vergleichsangabe aus Maʾagarim 4337 mit בן HNp.
+56a:5.7	דְּבִנְךָ	ד/בן	ATr/Ncmsc/Sp2ms	-	Vergleich	wie „dein Sohn“	דומיא führt jeweils den Vergleich mit dem zitierten Wort ein. Vergleichsangabe aus Maʾagarim 4337 mit בן HNp.
+56b:1.1	וְתִיעַשְּׂרֵהּ	ו/עשר	AC/Vpi3fs/Sp3ms	-	p	und sie soll es verzehnten	איהי bezeichnet ausdrücklich die Frau als Subjekt.
+56b:2.4	וְתִיעַשְּׂרֵהּ	ו/עשר	AC/Vpi3fs/Sp3ms	-	p	und sie soll es verzehnten	איהי bezeichnet ausdrücklich die Frau als Subjekt.
+56b:5.6	קִדּוּשֵׁי	קידושין	ANcmpa	-	s	die Verlobung	תפסי bezeichnet ihre rechtliche Wirksamkeit.
+56b:5.13	קִדּוּשֵׁי	קידושין	ANcmpa	-	s	die Verlobung	תפסי bezeichnet ihre rechtliche Wirksamkeit.
+56b:11.14	בַּקָּלְבּוֹן	ב/קלבון	HRd/Ncmsa	-	b	zur Wechselgebühr	-
+56b:11.24	הַקָּלְבּוֹן	ה/קלבון	HTd/Ncmsa	-	B	der Wechselgebühr	-
+56b:13.2	בַּקָּלְבּוֹן	ב/קלבון	HRd/Ncmsa	-	b	zur Wechselgebühr	-
+56b:14.6	הַקָּלְבּוֹן	ה/קלבון	HTd/Ncmsa	-	B	der Wechselgebühr	Vergleichsangabe aus Maʾagarim 28915 mit קלבון .
+56b:15.20	בְּקָלְבּוֹן	ב/קלבון	HR/Ncmsa	-	b	zur Wechselgebühr	-
+56b:17.6	וּתְיָישִׁים	ו/תיש	HC/Ncmpa	-	o	und Ziegenböcke	-
+56b:17.8	תְּיָישִׁים	תיש	HNcmpa	-	B	Ziegenböcke	-
+56b:18.9	וּתְיָישִׁים	ו/תיש	HC/Ncmpa	-	o	und Ziegenböcke	-
+56b:18.11	תְּיָישִׁים	תיש	HNcmpa	-	B	Ziegenböcke	-
+57a:2.9	דּוּמְיָא	דומיא	ANcfsd	-	Vergleich	entsprechend	Leitet den Vergleich mit בנך ein.
+57a:2.10	דְּבִנְךָ	ד/בן	ATr/Ncmsc/Sp2ms	-	Vergleich	wie „dein Sohn“	דומיא führt jeweils den Vergleich mit dem zitierten Wort ein. Vergleichsangabe aus Maʾagarim 4337 mit בן HNp.
+57a:2.13	בְּבָרוּר	ב/ברר	HR/Vqsmsa	-	d	mit Gewissheit	-
+57a:2.18	בְּבָרוּר	ב/ברר	HR/Vqsmsa	-	d	mit Gewissheit	Vergleichsangabe aus Maʾagarim 4892 mit ברר HVqsmsa.
+57a:4.22	לִיבְרוֹר	ברר	AVqi3ms	-	p	er soll auswählen	-
+57a:11.5	רַבִּינְהוּ	רבי	AVpp3ms/Sp3mp	-	p	er schloss sie mit ein	רחמנא ist Subjekt, הני wird durch das Suffix wieder aufgenommen.
+57a:11.23	הַשְׁחָתָה	השחתה	HNcfsa	-	q	Verderbnis	-
+57a:14.14	לְאֶתְנַן	ל/אתנן	HR/Ncmsa	-	b	mit dem Dirnenlohn	-
+57b:3.5	סַתְרִיאֵל	סתריאל	HNp	-	N	Satriel	-
+57b:3.6	מֵעַרְקַת	מן/ערקת	HR/Np	-	R	aus Arkat	Erster Bestandteil von ערקת לבנה.
+57b:3.7	לִבְנָה	לבנה	HNp	-	N	Liwna	Zweiter Bestandteil des Ortsnamens ערקת לבנה.
+57b:4.1	חֲזֵירִין	חזיר	HNcmpa	-	s	Schweine	Bezug des Relativsatzes שבמקומנו.
+57b:4.2	שֶׁבִּמְקוֹמֵנוּ	ש/ב/מקום	HTr/R/Ncmsc/Sp1cp	-	a	die an unserem Ort sind	-
+57b:4.9	הֶמְסֵס	המסס	HNcmsa	-	g	des Blättermagens	Teil der anatomischen Bezeichnung בית המסס.
+57b:4.16	שֶׁבִּמְקוֹמֵנוּ	ש/ב/מקום	HTr/R/Ncmsc/Sp1cp	-	a	der an unserem Ort war	Vergleichsangabe aus Maʾagarim 18576 mit מָקוֹם .
+57b:5.7	וְטִבְּעָה	ו/טבע	HC/Vpp3fs	-	p	und es überschwemmte	Subjekt ist das herabgefallene Ei.
+57b:5.26	מוּזַרְתָּא	מוזרתא	AAafsd	-	y	unbefruchtet	Bezieht sich auf das Ei.
+57b:10.12	וְקַיְיטֵי	ו/קייטא	AC/Ncmpa	-	B	und die im Sommer geborenen Tiere	-
+58a:5.11	דְּהִלְכוֹת	ד/הלכה	ATr/Ncfpc	-	g	der Vorschriften für	-
+58a:8.9	הָאֱלוּלִין	ה/אלולי	HTd/Ncmpa	-	s	die im Elul geborenen Tiere	-
+58a:9.1	וְלִיעַשְּׂרִינְהוּ	ו/עשר	AC/Vpi3ms/Sp3mp	-	p	und er soll sie verzehnten	-
+58a:9.5	דִּמְחַסְּרִין	ד/חסר	ATr/Vprmpa	-	p	dass man verkürzt	Der Monat Aw wird auf 29 Tage festgesetzt.
+58a:9.6	לֵיהּ	ל	AR/Sp3ms	-	o	ihn	Verweist vor auf den Monat Aw, der verkürzt wird.
+58a:14.25	הָאֱלוּלִין	ה/אלולי	HTd/Ncmpa	-	s	die im Elul geborenen Tiere	-
+58a:15.10	אַטַּעְמַיְיהוּ	א/טעם	AR/Ncmsc/Sp3mp	-	b	auf ihre Begründung	Teil der Wendung „ihren Grund verstehen“. Die Zahl des Bezugswortes ist unsicher.
+58a:17.7	הָאֱלוּלִים	ה/אלולי	HTd/Ncmpa	-	s	die im Elul geborenen Tiere	-
+58b:1.4	הָאֱלוּלִין	ה/אלולי	HTd/Ncmpa	-	B	den im Elul geborenen Tieren	-
+58b:1.7	מִמָּה	מן/מה	HR/Pi	-	F	wie auch immer	ממה נפשך eröffnet die Fallunterscheidung.
+58b:1.8	נַפְשָׁךְ	נפש	HNcfsc/Sp2ms	-	F	du es betrachtest	Zweiter Teil von ממה נפשך vor den beiden Fällen.
+58b:1.14	דֶּאֱלוּל	ד/אלול	ATr/Np	-	s	die vom Elul	Vergleichsangabe aus Maʾagarim 1532 mit ד/אלול ATr/Ncmsa.
+58b:1.17	וּדְאָב	ו/ד/אב	AC/Tr/Np	-	s	und die vom Aw	-
+58b:6.4	בְּאֵי	ב/אי	HR/Pi	-	f	auf welche	באי זה צד fragt nach dem Verfahren.
+58b:6.21	אִימּוֹתֵיהֶם	אם	HNcfpc/Sp3mp	-	s	ihre Mütter	-
+58b:6.25	וְגוֹעוֹת	ו/געה	HC/Vqrfpa	-	p	und sie blöken	Vergleichsangabe aus Maʾagarim 6143 mit ו/געי HC/Vqrfpa.
+58b:7.1	וְלַפְּקִינְהוּ	ו/נפק	AC/Vai3mp/Sp3mp	-	p	und sie sollen sie herausführen	אינהו betont die Menschen, die die Tiere hinaustreiben könnten.
+58b:7.6	שֶׁיַּעֲבִירוּהוּ	ש/עבר	HTr/Vhi3mp/Sp3ms	-	q	dass sie es hindurchführen	Gegenüberstellung zum selbständigen Hindurchgehen in יעבור.
+58b:8.5	לְוָתֵיהּ	לות	AR/Sp3ms	-	R	zu ihm hin	Das Suffix bezieht sich auf das Grünfutter.
+58b:9.14	לִמְנוֹתָן	ל/מנה	HR/Vqc/Sp3fp	-	I	sie zu zählen	-
+58b:9.17	מְנָאָן	מנה	HVqp3ms/Sp3fp	-	p	er zählte sie	Vergleichsangabe aus Maʾagarim 17915 mit מני HVqp3ms.
+58b:9.20	שֶׁמְּנָאָן	ש/מנה	HTr/Vqp3ms/Sp3fp	-	p	dass er sie zählte	Vergleichsangabe aus Maʾagarim 17915 mit ש/מני HTr/Vqp3ms.
+59a:4.4	דְּאִיבָּרַר	ד/ברר	ATr/Vip3ms	-	p	dass es feststand	Subjekt ist das zehnte Tier.
+59b:4.5	דְּאִיבָּרַר	ד/ברר	ATr/Vip3ms	-	p	dass es feststand	Subjekt ist das zehnte Tier.
+59b:5.4	אִיבָּרַר	ברר	AVip3ms	-	p	es stand fest	Mit לא verneint.
+59b:6.20	מְנוּיִין	מנה	HVqsmpa	-	s	die bereits gezählten Tiere	Vergleichsangabe aus Maʾagarim 17915 mit מני HVqsmpa.
+59b:11.17	הַמְּנוּיִים	ה/מנה	HTd/Vqsmpa	-	B	den bereits gezählten Tieren	-
+59b:11.23	מִשֶּׁאֵינָן	מן/ש/אין	HR/Tr/Tn/Sp3fp	-	b	von denen, die nicht	Vergleichsangabe aus Maʾagarim 1323 mit אין HNcmsa.
+59b:11.24	מְנוּיִים	מנה	HVqsmpa	-	p	gezählt sind	-
+59b:11.26	מְנוּיִים	מנה	HVqsmpa	-	s	die bereits gezählten Tiere	-
+59b:11.28	וְשֶׁאֵינָן	ו/ש/אין	HC/Tr/Tn/Sp3fp	-	s	und diejenigen, die nicht	Vergleichsangabe aus Maʾagarim 1323 mit אין HNcmsa.
+59b:11.29	מְנוּיִים	מנה	HVqsmpa	-	p	gezählt sind	-
+59b:14.8	וְנִשְׁתַּיְּירוּ	ו/שייר	HC/VDp3cp	-	p	und es blieben übrig	Vergleichsangabe aus Maʾagarim 31811 mit שׁאר HVtp.
+60a:5.4	וּמְנָאָן	ו/מנה	HC/Vqp3ms/Sp3fp	-	p	und er zählte sie	-
+60a:10.5	מְנָאָן	מנה	HVqp3ms/Sp3fp	-	p	er zählte sie	Vergleichsangabe aus Maʾagarim 17915 mit מני HVqp3ms.
+60a:10.8	קִינְטָרִין	קינטר	HNcmpa	-	d	in Gruppen	Die Wiederholung bezeichnet eine Zählweise analog zu זוגות זוגות. Die genaue Gruppengröße ist unsicher.
+60a:10.9	קִינְטָרִין	קינטר	HNcmpa	-	d	in Gruppen	Die Wiederholung bezeichnet eine Zählweise analog zu זוגות זוגות. Die genaue Gruppengröße ist unsicher.
+60a:10.11	לְמִנְיָנוֹ	ל/מניין	HR/Ncmsc/Sp3ms	-	d	nach seiner Zählung	-
+60a:11.1	לְמִנְיָנוֹ״	ל/מניין	HR/Ncmsc/Sp3ms	-	q	nach seiner Zählung	Das Zitat wird anschließend ausgelegt.
+60a:15.3	מְנָאָן	מנה	HVqp3ms/Sp3fp	-	p	er zählte sie	Vergleichsangabe aus Maʾagarim 17915 mit מני HVqp3ms.
+60b:15.18	אִיעָרוּב	ערב	AVip3mp	-	p	sie vermischten sich	Es geht um zwei Tiere, die sich nach dem Vorstrecken eines Kopfes wieder vermischen.
+60b:16.9	אִיעָרוּב	ערב	AVip3mp	-	p	sie vermischten sich	Es geht um zwei Tiere, die sich nach dem Vorstrecken eines Kopfes wieder vermischen.
+60b:20.9	יִקְרְיבוּ	קרב	HVqi3mp	-	q	sie sollen als Opfer dargebracht werden	Die Punktierung יִקְרְיבוּ ist ungewöhnlich. Der Satz stellt das Opfern neben Weidenlassen und Sterben. Vergleichsangabe aus Maʾagarim 29676 mit קרב .
+61a:1.3	יִקְרְיבוּ	קרב	HVqi3mp	-	q	sie sollen als Opfer dargebracht werden	Die Punktierung יִקְרְיבוּ ist ungewöhnlich. Der Satz stellt das Opfern neben Weidenlassen und Sterben. Vergleichsangabe aus Maʾagarim 29676 mit קרב .
+61a:9.23	לִישַׁהִינְהוּ	שהי	AVpi3ms/Sp3mp	-	p	er soll sie zurückbehalten	-
+61a:9.25	דְּנִיפּוֹל	ד/נפל	ATr/Vqi3ms	-	p	bis eintritt	Subjekt ist מומא, ein körperlicher Fehler.
+61a:9.26	בְּהוּ	ב	AR/Sp3mp	-	b	bei ihnen	Bezieht sich auf die Tiere, an denen ein Fehler auftreten kann.
 61a:13.1	אָמְרִי	אמר	AVqrmpa	-	v	sie antworten	-
 61a:13.2	הָתָם	התם	AD	-	R	dort	-
 61a:13.3	כֵּיוָן	כיון	AC	-	l	da	-

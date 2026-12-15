@@ -555,7 +555,7 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
   ['Zevachim','zevachim',236,63998,83,6843,1120],
   ['Menachot','menachot',217,66743,90,6918,1229],
   ['Chullin','chullin',281,85644,126,10426,2454],
-  ['Bekhorot','bekhorot',119,36655,102,4047,846],
+  ['Bekhorot','bekhorot',119,36655,1011,4047,0],
   ['Arakhin','arakhin',65,21836,571,2373,0],
   ['Temurah','temurah',65,21349,495,2562,0],
   ['Keritot','keritot',53,23739,521,2554,0],
@@ -988,4 +988,25 @@ test('Niddah keeps the discussion around Mishnah citations and distinguishes the
   assert.equal(first('[144,14]',16,'הֲלִיכוֹת').lemma,'הליכה');
   assert.equal(first('[144,14]',23,'הֲלָכוֹת').lemma,'הלכה');
   assert.equal(first('[144,14]',23,'הֲלִיכוֹת'),undefined);
+});
+
+test('Bekhorot interprets the shepherds’ phrase as a construct chain in 21b',()=>{
+  const data=script('gemara/bekhorot.js');
+  const read=n=>data.readings[data.units['[41,3]'][n-1]][2][0];
+  assert.equal(read(7)[3],'die Hirten');
+  assert.equal(read(8)[0],'ד/צלתא');
+  assert.equal(read(9)[3],'Kontraktion');
+  assert.equal(read(10)[3],'der Gebärmutter');
+  assert.match(read(10)[5],/Jastrow/);
+});
+
+test('Bekhorot preserves both eyebrow readings and distinguishes the two kinds of removal',()=>{
+  const data=script('gemara/bekhorot.js');
+  const read=(addr,n)=>data.readings[data.units[addr][n-1]][2][0];
+  assert.equal(read('[86,12]',15)[1],'HNcmpa');
+  assert.equal(read('[86,12]',16)[1],'HNcmpc/Sp3ms');
+  assert.match(read('[86,12]',16)[5],/זיפין/);
+  assert.equal(read('[86,21]',13)[0],'ד/עקר');
+  assert.equal(read('[86,21]',16)[0],'ד/גמם');
+  assert.equal(read('[86,21]',5)[3],'und ihr knöcherner Kern');
 });
