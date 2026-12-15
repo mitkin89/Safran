@@ -100,6 +100,7 @@ def scan(title, comparison, writer):
     stats = Counter()
     for addr in sorted(cards['units'], key=json.loads):
         ids = cards['units'][addr]
+        reviewed = cards.get('verbReviews', {}).get(addr, {})
         data = book['units'][addr]
         if len(ids) != data[0]:
             raise ValueError(f'Length mismatch in {title} {addr}')
@@ -108,7 +109,7 @@ def scan(title, comparison, writer):
         for i, idx in enumerate(ids):
             if not idx:
                 continue
-            word, status, options, _ = cards['readings'][idx]
+            word, status, options, _ = reviewed.get(str(i), cards['readings'][idx])
             first = options[0] if options else None
             lemma, morph, _, gloss, role, _, subject = first or ('',) * 7
             academy, evidence = academy_check(records.get(i), lemma, morph) if lemma else ('', '')
@@ -127,7 +128,9 @@ def scan(title, comparison, writer):
             writer.writerow([title, ref, word, context(words, i), lemma, morph, subject, gloss,
                              role, cards['labels'][status], len(options), ' | '.join(issues),
                              evidence, expected, refs, pages,
-                             comparison_focus(lemma, morph, academy, evidence, grammar, match)])
+                             comparison_focus(lemma, morph, academy, evidence, grammar, match),
+                             ('offen' if status == 'verb-open' else 'korrigiert' if status == 'verb-fix'
+                              else 'beibehalten') if str(i) in reviewed else ''])
     return stats
 
 
@@ -141,7 +144,7 @@ def main():
         writer = csv.writer(out, delimiter='\t', lineterminator='\n')
         writer.writerow(['Traktat', 'Stelle', 'Wort', 'Kontext', 'Grundform', 'Code', 'Subjekt',
                          'Glosse', 'Funktion', 'Status', 'Lesarten', 'Hinweise', 'Maʾagarim',
-                         'Aramäische Formtabelle', 'Formbeleg', 'Paradigma (Siegal S.)', 'Prüfschwerpunkt'])
+                         'Aramäische Formtabelle', 'Formbeleg', 'Paradigma (Siegal S.)', 'Prüfschwerpunkt', 'KI-Verbvergleich'])
         for title in TRACTATES.values():
             stats = scan(title, comparison, writer)
             total.update(stats)

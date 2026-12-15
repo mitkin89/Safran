@@ -6,7 +6,29 @@ Die Daten ergänzen Safrans Wortkarten der 37 Bavli-Traktate. Die separate Misch
 
 Alle 1.687.493 Wortstellen der Gemara in den 37 Bavli-Traktaten haben in der ersten Lesart eine Grundform, einen morphologischen Code, eine Glosse und eine Funktion. An 173.653 Positionen gibt es weitere Lesarten. Die Feldbelegung umfasst maschinelle Vorschläge. Eine sprachliche Einzelprüfung des gesamten Bavli steht aus.
 
-### Einzellesungen seit `793a438c`
+### Vergleich mit den Verbansätzen von Maʾagarim
+
+Im Ausgangsstand `ca36ada7` meldete der automatische Abgleich an 6.037 Stellen abweichende Verbmerkmale. Sechs KI-Agenten beurteilten diese Stellen anhand der Satzumgebung. Bei 5.437 davon stand einem Partizip in Maʾagarim ein Substantiv oder Adjektiv in Safran gegenüber. Die Prüfung betrifft die konkrete Abweichung. Sie ist keine menschliche Freigabe sämtlicher Angaben der Wortkarte.
+
+| Entscheidung | Stellen |
+| --- | ---: |
+| Grundform oder Grammatikcode geändert, teils mit neuer Glosse oder Satzfunktion | 569 |
+| Nur deutsche Bedeutung oder Satzfunktion geändert | 2.840 |
+| Bisherige Lesung im Vergleich beibehalten | 2.614 |
+| Deutung offen, bisherige Lesung mit Hinweis sichtbar | 14 |
+| Gesamt | 6.037 |
+
+- Berachot 10a,25.10 liest מְלֵאָה mit dem direkten Objekt את כל הגוף als „sie erfüllt“. In 2b,8.22 bezeichnet שֶׁהַכֹּהֲנִים die Priester als Personengruppe. Der substantivische Ansatz bleibt dort trotz des Partizips bei Maʾagarim stehen.
+- Joma 45a,1.5 zeigt für שֶׁנִּטְוֶה nach erneuter Prüfung das Nifalpartizip mit Segol in der Endsilbe. Die ältere Anmerkung zur Mehrdeutigkeit bleibt erhalten.
+- Offen bleiben Joma 47a,9.18, Sukka 35b,15.9, Jevamot 63b,13.26, Ketubot 84a,17.8, Kidduschin 7a,3.4 und 6.5 sowie 48a,12.10, Sanhedrin 82b,8.7 und 11.22, Menachot 44a,7.7, Temura 4a,6.16 und 9b,13.13 sowie Niddah 35b,5.24 und 5.32. Bei vier Belegen von מוּזֶרֶת unterscheiden sich die Wurzelansätze von Jastrow und Levy.
+
+Der erneute automatische Abgleich meldet 56.639 Stellen. Bei 356 der 6.037 geprüften Positionen entfällt der Hinweis. Bei 5.600 bleibt eine andere Verbanalyse und bei 81 eine andere Grundform sichtbar. So steht bei סופר als Berufsbezeichnung der Ansatz ספר in Maʾagarim gegenüber. Weitere 50.958 Positionen lagen außerhalb dieser Prüfrunde. Sie umfassen 16.136 andere Grundformen bei Maʾagarim und 34.822 weitere Stellen mit abweichender Formtabelle. Die Spalte „KI-Verbvergleich“ im Prüfbericht unterscheidet behandelte Positionen von den übrigen Hinweisen.
+
+`verb-review.tsv` bindet jede Entscheidung an Traktat, Blatt, Segment, Wortnummer und punktierte Kartenform. Die SHA-256-Prüfsumme umfasst Textkennung, Adresse, ursprüngliche Karte mit Alternativen und Maʾagarim-Datensatz. Erst nach der bisherigen Analyse erzeugt `gemara_verb_review.py` die positionsgebundenen Einträge in `verbReviews` und der SQL-Tabelle `verbpruefung`. Die Ansicht `wortkarten` und die Exporte verwenden diese Lesungen. Die ursprünglichen Einträge bleiben in `readings`, `stelle` und den bisherigen Vergleichstabellen erhalten. Bei unveränderter Lesung bleibt der bisherige Prüfstand sichtbar. Ein neuer Hinweis erläutert den Vergleich.
+
+`training-berakhot.tsv` hält für sieben nachträglich korrigierte Belege die Eingaben des früheren Kontextmodells aus `fea8d105` fest. Ausschließlich das Training der anderen Traktate verwendet diese Werte. So bleiben die damaligen Kontextvorschläge reproduzierbar, während die Berachot-Karten ihre Korrekturen behalten.
+
+### Einzellesungen von `793a438c` bis `ca36ada7`
 
 In 36 Traktaten wurden 18.970 neue KI-Einzellesungen im Satz erfasst. Davon schließen 16.370 eine Lücke, 2.600 betreffen bereits ausgefüllte Stellen. An 732 dieser 18.970 Stellen bleibt ein Quellenhinweis bestehen. 129 ältere Einzellesungen wurden überarbeitet, darunter 115 Erläuterungen zum Wortbezug bei Geldwerten. Bei weiteren 518 Wörtern änderte sich nur die automatisch bestimmte Satzfunktion. Die Zahlen beziehen sich auf Positionen. Eine KI-Einzellesung ist keine menschliche Freigabe.
 
@@ -105,7 +127,7 @@ Gegenüber `474ee33c` wurden 21.259 Lücken geschlossen. Im ersten Durchgang war
 - In `gap-proposals.tsv` sind Vorschläge an Traktat, Wortadresse, punktierte Kartenform und vorheriges Analysepaar gebunden. Ein Strich steht für einen fehlenden Wert. Der Aufbau prüft die Angaben nach der Kontextanalyse und vor dem Quellenvergleich. Änderungen der Eingabe, doppelt vergebene oder ungenutzte Adressen führen zum Abbruch. Die Vorschläge werden als `-tentative` ausgegeben und fließen nicht in das Training ein. Die Vergleichstabellen der Datenbank bewahren die Eingangslesarten.
 - Bei aramäischem ד vor hebräischem Nifal gilt die Sprachkennung für den Verbstamm, wie in Pessachim 35b,15.2. Das Präfix bleibt im Lemma sichtbar.
 - `audit_gemara.py` prüft die erste Lesart zusammen mit den positionsgebundenen Akademieangaben und den lokalen Formtabellen. Im TSV stehen die Hinweise mit einem Kontextfenster von bis zu fünf Wörtern je Seite. Das Fenster endet an Segmentgrenzen und ausgelassenen Positionen. Die Zählung der Hinweise kann sich überschneiden. Die zusätzliche Spalte „Prüfschwerpunkt“ gruppiert die Unterschiede automatisch. Sie ändert keine Analyse und schließt keinen Befund. So erscheinen etwa טעם und טעמא bei gleichem Code für den Status emphaticus als unterschiedliche Ansätze der Grundform. Bei einer hebräischen Analyse und einer aramäischen Vergleichsform bleibt die Sprachwahl am Beleg zu prüfen.
-- 56.995 ausgefüllte Stellen haben Vergleichshinweise. Davon haben 22.173 eine abweichende Grundform oder Verbanalyse in Maʾagarim. Bei 34.822 weiteren weicht nur der Abgleich mit der aramäischen Formtabelle ab. Gründe sind etwa hebräisch-aramäische Homographen, nominal gebrauchte Partizipien und unterschiedliche Grundformkonventionen. Ein Beispiel für eine bewusst abweichende Lesung ist das Wortspiel mit אמר in Eruvin 53b,6.16 und 6.18. Die lokalen Tabellen ersetzen keine Lektüre der Grammatiken am einzelnen Beleg.
+- Vor dem KI-Verbvergleich hatten 56.995 ausgefüllte Stellen Vergleichshinweise. Davon haben 22.173 eine abweichende Grundform oder Verbanalyse in Maʾagarim. Bei 34.822 weiteren weicht nur der Abgleich mit der aramäischen Formtabelle ab. Gründe sind etwa hebräisch-aramäische Homographen, nominal gebrauchte Partizipien und unterschiedliche Grundformkonventionen. Ein Beispiel für eine bewusst abweichende Lesung ist das Wortspiel mit אמר in Eruvin 53b,6.16 und 6.18. Die lokalen Tabellen ersetzen keine Lektüre der Grammatiken am einzelnen Beleg.
 
 Die folgenden Berichte zu einzelnen Traktaten dokumentieren ihre jeweiligen Bearbeitungsstände vor dieser Nachprüfung. Für aktuelle Zahlen gelten die Übersicht oben und die neu erzeugten Karten.
 
