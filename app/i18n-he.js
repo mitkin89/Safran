@@ -284,6 +284,7 @@ window.I18N_HE = {
 "Scan dieser Seite auf archive.org öffnen": "פתיחת הסריקה של עמוד זה ב־archive.org",
 "Gelehrte in diesem Abschnitt": "חכמים הנזכרים בקטע זה",
 "Sache": "עניין",
+"Durchsucht die Tosefta (Wiener Handschrift) nach Safrans Wortbestimmung. Die Bestimmungen sind Vorschläge (Regel, Kontext, Übertragung); der Prüfstand steht an jedem Treffer.": "מחפש בתוספתא (כתב יד וינה) לפי ניתוח המילים של ספרן. הניתוחים הם הצעות (כלל, הקשר, העברה); מצב הבדיקה מוצג ליד כל תוצאה.",
 "Durchsucht die Mischna (Handschrift Kaufmann) nach Safrans Morphologie.": "מחפש במשנה (כתב יד קאופמן) לפי המורפולוגיה של ספרן.",
 "Durchsucht die Tosefta (Wiener Handschrift). Grundformen nach Maʾagarim; Wortart, Stamm und Zeitform nur bei Verben, Eigennamen und Partikeln.": "מחפש בתוספתא (כתב יד וינה). צורות היסוד לפי מאגרים; חלק דיבר, בניין וזמן רק בפעלים, בשמות פרטיים ובמיליות.",
 "Belegte Formen nach Safrans Wortbestimmung des Talmud. Klick auf eine Form zeigt ihre Stellen unter der Tabelle.": "צורות מתועדות לפי ניתוח המילים של ספרן לתלמוד. לחיצה על צורה מציגה את מקומותיה מתחת לטבלה.",

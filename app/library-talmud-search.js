@@ -53,15 +53,23 @@ window.LibraryTalmudSearch = (() => {
       for (const [head, rows] of Object.entries(D.hebrew)) for (const [form, morph, packed] of rows) {
         const code = typeof morph === 'string' ? morph : objCode(morph);
         for (let i = 0; i < packed.length; i += 2) { const loc = packed[i], tok = packed[i + 1], w = D.places[loc][0], corp = D.works[w][3]; if (!byCorpus[corp]) continue;
-          byCorpus[corp].push({head, form, code, loc, tok, w}); let a = forms.get(loc); if (!a) forms.set(loc, a = []); a[tok] = form; }
+          if (corp === 'Mishnah') byCorpus[corp].push({head, form, code, loc, tok, w}); let a = forms.get(loc); if (!a) forms.set(loc, a = []); a[tok] = form; }
       }
+      // Tosefta: Safrans eigene Bestimmung der Wiener Handschrift (tosefta-morph/, alle 61 Traktate, vollständige Codes)
+      const placeOf = new Map(); D.places.forEach(([w, path, label], loc) => { if (D.works[w][3] === 'Tosefta') placeOf.set(w + '|' + (path[0] + 1) + ':' + label, loc); });
+      await Promise.all(D.works.map((w, wi) => [w, wi]).filter(([w]) => w[3] === 'Tosefta').map(async ([w, wi]) => {
+        const base = w[0].replace(/ \(Lieberman\)$/, ''), slug = base.replace(/^Tosefta /, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+        const T = await load('tosefta-morph/' + slug + '.js', () => window.TOSEFTA_MORPH?.[w[0]] || window.TOSEFTA_MORPH?.[base]).catch(() => null); if (!T) return;
+        for (const [ref, list] of Object.entries(T.units)) { const loc = placeOf.get(wi + '|' + ref); if (loc == null) continue;
+          list.forEach((fi, tok) => { const f = fi == null ? null : T.forms[fi]; if (!f || !f[0]) return; byCorpus.Tosefta.push({head:window.BavliMorph?.headLemma({lemma:f[0], morph:f[1] || ''}) || String(f[0]).split('/').at(-1), form:forms.get(loc)?.[tok] || f[0], code:f[1] || '', loc, tok, w:wi, status:f[4]}); }); }
+      }));
       for (const a of Object.values(byCorpus)) a.sort((x, y) => x.loc - y.loc || x.tok - y.tok);
       return (mt = {D, byCorpus, forms});
     }
     const RAB = {mishnah:'Mishnah', tosefta:'Tosefta'};
     async function fillBooks() {
       const c = corpus(); tierSel.hidden = !c || !!RAB[c];
-      if (RAB[c]) { if (note) note.textContent = c === 'tosefta' ? t('Durchsucht die Tosefta (Wiener Handschrift). Grundformen nach Maʾagarim; Wortart, Stamm und Zeitform nur bei Verben, Eigennamen und Partikeln.') : t('Durchsucht die Mischna (Handschrift Kaufmann) nach Safrans Morphologie.');
+      if (RAB[c]) { if (note) note.textContent = c === 'tosefta' ? t('Durchsucht die Tosefta (Wiener Handschrift) nach Safrans Wortbestimmung. Die Bestimmungen sind Vorschläge (Regel, Kontext, Übertragung); der Prüfstand steht an jedem Treffer.') : t('Durchsucht die Mischna (Handschrift Kaufmann) nach Safrans Morphologie.');
         book.innerHTML = `<option value="">${esc(t('Alle Traktate'))}</option>`; const {D} = await getMT();
         book.innerHTML += D.works.map((w, i) => [w, i]).filter(([w]) => w[3] === RAB[c]).map(([w, i]) => `<option value="${i}">${esc(w[0].replace(/^(Mishnah|Tosefta) /, '').replace(/ \(Lieberman\)$/, ''))}</option>`).join(''); return; }
       if (!c) { book.innerHTML = tanachOptions; if (note) note.textContent = noteTanach; return; }
@@ -134,7 +142,7 @@ window.LibraryTalmudSearch = (() => {
       const books = [...byBook].map(([b, n]) => `<button type="button" class="apChip" data-tbook="${b}">${esc(name(b).replace(/^(Mishnah|Tosefta) /, ''))} <small>${n}</small></button>`).join(' ');
       const ctx = h => { const a = forms.get(h.loc) || [], from = Math.max(0, h.tok - 4), to = Math.min(a.length, h.tok + 5), words = []; for (let i = from; i < to; i++) if (a[i]) words.push(i === h.tok ? `<mark class="tsHit">${esc(a[i])}</mark>` : esc(a[i])); return (from > 0 ? '… ' : '') + words.join(' ') + (to < a.length ? ' …' : ''); };
       out.innerHTML = (byBook.size > 1 ? `<div class="tsBooks">${books}</div>` : '') + shown.map((h, i) => { const r = ref(h);
-        return `<div class="tsRes" tabindex="0" data-ti="${i}"><span class="t">${esc(r.text)}</span> <span class="muted">· ${esc(t('Wort'))} ${h.tok + 1} · <bdi lang="he">${esc(h.head)}</bdi>${h.code ? ' · ' + esc(desc(h.code)) : ''}</span><div class="tsCtx" dir="rtl" lang="he">${ctx(h)}</div></div>`; }).join('')
+        return `<div class="tsRes" tabindex="0" data-ti="${i}"><span class="t">${esc(r.text)}</span> <span class="muted">· ${esc(t('Wort'))} ${h.tok + 1} · <bdi lang="he">${esc(h.head)}</bdi>${h.code ? ' · ' + esc(desc(h.code)) : ''}${h.status ? ' · <i>' + esc(t(h.status)) + '</i>' : ''}</span><div class="tsCtx" dir="rtl" lang="he">${ctx(h)}</div></div>`; }).join('')
         + (sel.length > shown.length ? `<p class="muted">${esc(t('Gezeigt: je Traktat die ersten 25; Traktat wählen, um alle zu sehen.'))}</p>` : '');
       out.onclick = e => { const tb = e.target.closest('[data-tbook]'); if (tb) { book.value = tb.dataset.tbook; run(); return; }
         const row = e.target.closest('.tsRes'); if (!row) return; const h = shown[+row.dataset.ti], [w, path, label] = D.places[h.loc], [title, version, rel] = D.works[w];
