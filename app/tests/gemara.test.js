@@ -441,11 +441,13 @@ test('Yoma preserves gaps, the earlier readings and the new individual decisions
     for(const id of ids) if(id){
       const [word,status,options]=data.readings[id];
       assert.ok(word && data.labels[status] && status.startsWith('yoma-'));
+      assert.equal(status==='yoma-terminal',[2,174].includes(JSON.parse(addr)[0]));
       if(status==='yoma-terminal') earlier++;
-      if(['yoma-tentative','yoma-extra','yoma-reviewed','yoma-review-uncertain'].includes(status)) priority++;
+      assert.ok(status!=='yoma-tentative' && status!=='yoma-extra');
+      if(status==='yoma-reviewed' || status==='yoma-review-uncertain') priority++;
       const [lemma,morph,,gloss,role]=options[0];
       assert.ok(lemma && morph && role);
-      if(!gloss) missing++;
+      if(!gloss.trim()) missing++;
       count++;
     }
   }
@@ -456,7 +458,7 @@ test('Yoma preserves gaps, the earlier readings and the new individual decisions
   assert.equal(at('[27,2]',9,'הַמִּצְפָּה',yoma).analyses.find(a=>a.gemara).gloss,'Mizpa');
 });
 
-test('Yoma distinguishes excess volume, food quantity and elapsed time',()=>{
+test('Yoma cards distinguish similar words by their immediate context',()=>{
   script('bavli-maagarim/yoma.js');
   script('bavli-context/yoma.js');
   const data=script('gemara/yoma.js');
@@ -464,6 +466,12 @@ test('Yoma distinguishes excess volume, food quantity and elapsed time',()=>{
     const word=data.readings[data.units[addr][n-1]][0];
     return at(addr,n-1,word,window.BAVLI_BOOKS.Yoma);
   };
+  assert.equal(first('[116,14]',5).analyses[0].gloss,'der Altarrampe');
+  assert.equal(first('[123,4]',30).analyses[0].gloss,'Lamm');
+  assert.equal(first('[137,9]',5).analyses[0].gloss,'ein einzelnes Haar');
+  assert.equal(first('[138,16]',11).analyses[0].gloss,'wurden dargebracht');
+  assert.equal(first('[161,9]',2).analyses[0].gloss,'Salzlake');
+  assert.equal(first('[173,4]',2).analyses[0].gloss,'er spricht es');
   const more=first('[157,0]',57);
   assert.match(more.badge,/KI-Einzelprüfung im Satz/);
   assert.equal(more.analyses[0].gloss,'und noch etwas darüber');

@@ -72,3 +72,39 @@ class YomaTests(unittest.TestCase):
             history, source = db.execute('SELECT vorher,quelle FROM yoma_einzelpruefung').fetchone()
             self.assertEqual(json.loads(history), list(map(list, opts)))
             self.assertIn('Raschi', source)
+
+    def test_review_cards_match_each_address_and_decision(self):
+        import json
+        from build_lexicon import APP
+        from gemara_eruvin_review import YomaReview
+        from gemara_evidence import js_value
+        from gemara_shabbat_context import ROLES
+
+        data = js_value(APP / 'gemara' / 'yoma.js', '{"title":')
+        review = YomaReview()
+        self.assertEqual(len(review.pending), 7962)
+        visited = 0
+        for address, line in data['units'].items():
+            page, segment = json.loads(address)
+            for i, rid in enumerate(line, 1):
+                if not rid:
+                    continue
+                visited += 1
+                word, status, options, _ = data['readings'][rid]
+                self.assertNotIn(status, review.eligible)
+                if status not in (review.reviewed, review.unresolved):
+                    continue
+                ref = f"{page//2+1}{'ab'[page%2]}:{segment+1}.{i}"
+                row = review.pending.pop(ref)
+                self.assertEqual(row['word'], word, ref)
+                self.assertEqual(status == review.unresolved, row['certainty'] == 'unsicher', ref)
+                first = options[0]
+                for col, field in [(0, 'lemma'), (1, 'morph'), (3, 'gloss'), (6, 'subject')]:
+                    if row[field] != '-':
+                        self.assertEqual(first[col], '' if row[field] == '0' else row[field], ref)
+                if row['role'] != '-':
+                    self.assertEqual(first[4], ROLES[row['role']], ref)
+                self.assertIn(row['note'], first[5], ref)
+                self.assertEqual('Satzkontext' if row['source'] == '-' else row['source'], first[2], ref)
+        self.assertEqual(len(review.pending), 0)
+        self.assertEqual(visited, 51770)
