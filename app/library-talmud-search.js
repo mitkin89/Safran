@@ -31,7 +31,7 @@ window.LibraryTalmudSearch = (() => {
     const t = (s, ...a) => window.I18N ? I18N.t(s, ...a) : s, MR = () => window.MidrashRabbah;
     const form = $('#gForm'), book = $('#gBook'), tanachOptions = book.innerHTML;
     // Korpus- und Herkunftsauswahl vor dem Buch
-    const corpusSel = document.createElement('label'); corpusSel.innerHTML = `${esc(t('Korpus'))} <select id="gCorpus"><option value="">${esc(t('Tanach (Westminster)'))}</option><option value="bavli">${esc(t('Bavli'))}</option><option value="yerushalmi">${esc(t('Jeruschalmi'))}</option><option value="talmud">${esc(t('Bavli und Jeruschalmi'))}</option></select>`;
+    const corpusSel = document.createElement('label'); corpusSel.innerHTML = `${esc(t('Korpus'))} <select id="gCorpus"><option value="">${esc(t('Tanach (Westminster)'))}</option><option value="mishnah">${esc(t('Mischna'))}</option><option value="tosefta">${esc(t('Tosefta'))}</option><option value="bavli">${esc(t('Bavli'))}</option><option value="yerushalmi">${esc(t('Jeruschalmi'))}</option><option value="talmud">${esc(t('Bavli und Jeruschalmi'))}</option></select>`;
     const tierSel = document.createElement('label'); tierSel.hidden = true;
     tierSel.innerHTML = `${esc(t('Herkunft'))} <select id="gTier"><option value="3">${esc(t('alle Bestimmungen'))}</option><option value="2">${esc(t('ohne unsichere'))}</option><option value="1">${esc(t('KI im Satz oder Maʾagarim'))}</option><option value="0">${esc(t('nur von Maʾagarim bestätigt'))}</option></select>`;
     book.closest('label').before(corpusSel); book.closest('label').after(tierSel);
@@ -42,8 +42,28 @@ window.LibraryTalmudSearch = (() => {
     let kit = null;
     const getKit = async () => kit || (kit = await MR().talmudSearchKit(load, readSource));
     const corpus = () => $('#gCorpus').value;
+    // Mischna (Kaufmann, eigene Morphologie) und Tosefta (Maʾagarim: nur Wortart, Stamm, Zeitform) aus den Wortkarten-Daten
+    let mt = null;
+    const STEM = {'Qal':'q', 'Nif‘al':'N', 'Pi‘el':'p', 'Pu‘al':'P', 'Hif‘il':'h', 'Hof‘al':'H', 'Hitpa‘el':'t', 'Polel':'o'};
+    const TENSE = {'Perfekt':'p', 'Imperfekt':'i', 'Partizip aktiv':'r', 'Partizip passiv':'s', 'Imperativ':'v', 'Infinitiv':'c'};
+    const objCode = o => { const pos = o?.pos?.[0]; if (pos === 'Verb') return 'HV' + (STEM[o.stem?.[0]] || 'x') + (TENSE[o.tense?.[0]] || 'x'); if (pos === 'Eigenname') return 'HNp'; if (pos === 'Partikel') return 'HT'; return ''; };
+    async function getMT() {
+      if (mt) return mt;
+      const D = await load('word-card-corpora-data.js', () => window.WORD_CARD_CORPORA), byCorpus = {Mishnah:[], Tosefta:[]}, forms = new Map();
+      for (const [head, rows] of Object.entries(D.hebrew)) for (const [form, morph, packed] of rows) {
+        const code = typeof morph === 'string' ? morph : objCode(morph);
+        for (let i = 0; i < packed.length; i += 2) { const loc = packed[i], tok = packed[i + 1], w = D.places[loc][0], corp = D.works[w][3]; if (!byCorpus[corp]) continue;
+          byCorpus[corp].push({head, form, code, loc, tok, w}); let a = forms.get(loc); if (!a) forms.set(loc, a = []); a[tok] = form; }
+      }
+      for (const a of Object.values(byCorpus)) a.sort((x, y) => x.loc - y.loc || x.tok - y.tok);
+      return (mt = {D, byCorpus, forms});
+    }
+    const RAB = {mishnah:'Mishnah', tosefta:'Tosefta'};
     async function fillBooks() {
-      const c = corpus(); tierSel.hidden = !c;
+      const c = corpus(); tierSel.hidden = !c || !!RAB[c];
+      if (RAB[c]) { if (note) note.textContent = c === 'tosefta' ? t('Durchsucht die Tosefta (Wiener Handschrift). Grundformen nach Maʾagarim; Wortart, Stamm und Zeitform nur bei Verben, Eigennamen und Partikeln.') : t('Durchsucht die Mischna (Handschrift Kaufmann) nach Safrans Morphologie.');
+        book.innerHTML = `<option value="">${esc(t('Alle Traktate'))}</option>`; const {D} = await getMT();
+        book.innerHTML += D.works.map((w, i) => [w, i]).filter(([w]) => w[3] === RAB[c]).map(([w, i]) => `<option value="${i}">${esc(w[0].replace(/^(Mishnah|Tosefta) /, '').replace(/ \(Lieberman\)$/, ''))}</option>`).join(''); return; }
       if (!c) { book.innerHTML = tanachOptions; if (note) note.textContent = noteTanach; return; }
       if (note) note.textContent = t('Durchsucht Safrans Wortbestimmung des Talmud. Die Bestimmungen sind Vorschläge (KI und maschineller Vergleich); „Herkunft“ schränkt auf besser gestützte Lesungen ein.');
       book.innerHTML = `<option value="">${esc(t('Alle Traktate'))}</option>`;
@@ -61,6 +81,7 @@ window.LibraryTalmudSearch = (() => {
       $('#gError').hidden = true;
       const out = $('#sOut'), info = $('#sInfo');
       showResults?.(); info.textContent = t('Suche läuft …'); out.innerHTML = '';
+      if (RAB[c]) return runMT(my, G, q, c, onlyBook, out, info);
       const K = await getKit(); if (my !== token) return;
       const {cat} = K, BM = window.BavliMorph, mainIndex = BM ? m => BM.mainIndex(m) : null;
       const okCode = new Set(); cat.codes.forEach((code, i) => { if (i && (!Object.keys(G).length || gramTest(G, gramOf(code, mainIndex)))) okCode.add(i); });
@@ -97,6 +118,27 @@ window.LibraryTalmudSearch = (() => {
         const s = cat.segs[(h[0] >> 2) >> 10], hit = {unit:(h[0] >> 2) >> 10, token:(h[0] >> 2) & 1023, title:cat.books[s[0]].title, version:'merged', targetForms:null};
         K.context({...hit, targetForms:{includes:() => true}}).then(part => { if (my !== token || !part) return; const el = out.querySelector(`.tsRes[data-ti="${i}"] .tsCtx`); if (el) el.innerHTML = (part.before ? '… ' : '') + part.he.map(w => w.on ? `<mark class="tsHit">${esc(w.t)}</mark>` : esc(w.t)).join(' ') + (part.after ? ' …' : ''); }).catch(() => {});
       }
+    }
+    async function runMT(my, G, q, c, onlyBook, out, info) {
+      const {D, byCorpus, forms} = await getMT(); if (my !== token) return;
+      const BM = window.BavliMorph, mainIndex = BM ? m => BM.mainIndex(m) : null, has = Object.keys(G).length, cache = new Map();
+      const ok = code => { if (!has) return true; if (!cache.has(code)) cache.set(code, gramTest(G, gramOf(code, mainIndex))); return cache.get(code); };
+      const fold = x => String(x || '').normalize('NFD').replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, ch => 'כמנפצ'['ךםןףץ'.indexOf(ch)]), qf = fold(q);
+      const sel = byCorpus[RAB[c]].filter(h => (onlyBook == null || h.w === onlyBook) && (!q || fold(h.head) === qf || fold(h.form) === qf) && ok(h.code));
+      const byBook = new Map(); for (const h of sel) byBook.set(h.w, (byBook.get(h.w) || 0) + 1);
+      info.textContent = t('{} Wortvorkommen · {} Traktate', sel.length.toLocaleString(I18N.loc), byBook.size);
+      const per = onlyBook != null ? 500 : 25, shown = [], seen = new Map();
+      for (const h of sel) { const n = seen.get(h.w) || 0; if (n < per) { shown.push(h); seen.set(h.w, n + 1); } if (shown.length >= 1000) break; }
+      const Morph = window.Morph, desc = code => { if (!code || !Morph) return code || ''; try { const d = Morph.decode(code, '1'), s = d.segs[mainIndex ? mainIndex(code) : d.main] || {}; return [s.pos, s.stem, s.tense, s.info].filter(Boolean).join(' · '); } catch { return code; } };
+      const name = w => D.works[w][0].replace(/ \(Lieberman\)$/, ''), ref = h => { const [w, path, label] = D.places[h.loc], parts = path.filter(n => n !== '').map(n => typeof n === 'number' ? n + 1 : n); return {w, path, label, text:name(w) + ' ' + [...parts, label].join(':')}; };
+      const books = [...byBook].map(([b, n]) => `<button type="button" class="apChip" data-tbook="${b}">${esc(name(b).replace(/^(Mishnah|Tosefta) /, ''))} <small>${n}</small></button>`).join(' ');
+      const ctx = h => { const a = forms.get(h.loc) || [], from = Math.max(0, h.tok - 4), to = Math.min(a.length, h.tok + 5), words = []; for (let i = from; i < to; i++) if (a[i]) words.push(i === h.tok ? `<mark class="tsHit">${esc(a[i])}</mark>` : esc(a[i])); return (from > 0 ? '… ' : '') + words.join(' ') + (to < a.length ? ' …' : ''); };
+      out.innerHTML = (byBook.size > 1 ? `<div class="tsBooks">${books}</div>` : '') + shown.map((h, i) => { const r = ref(h);
+        return `<div class="tsRes" tabindex="0" data-ti="${i}"><span class="t">${esc(r.text)}</span> <span class="muted">· ${esc(t('Wort'))} ${h.tok + 1} · <bdi lang="he">${esc(h.head)}</bdi>${h.code ? ' · ' + esc(desc(h.code)) : ''}</span><div class="tsCtx" dir="rtl" lang="he">${ctx(h)}</div></div>`; }).join('')
+        + (sel.length > shown.length ? `<p class="muted">${esc(t('Gezeigt: je Traktat die ersten 25; Traktat wählen, um alle zu sehen.'))}</p>` : '');
+      out.onclick = e => { const tb = e.target.closest('[data-tbook]'); if (tb) { book.value = tb.dataset.tbook; run(); return; }
+        const row = e.target.closest('.tsRes'); if (!row) return; const h = shown[+row.dataset.ti], [w, path, label] = D.places[h.loc], [title, version, rel] = D.works[w];
+        openRef({title, version, rel, path, label}, e); };
     }
     form.addEventListener('submit', e => { if (!corpus()) return; e.preventDefault(); e.stopImmediatePropagation(); run().catch(() => { $('#sInfo').textContent = t('Die Suche ist fehlgeschlagen.'); }); }, true);
     return {run};

@@ -1720,6 +1720,8 @@
     'Scan dieser Seite auf archive.org öffnen': 'Open the scan of this page on archive.org',
     'Gelehrte in diesem Abschnitt': 'Sages named in this passage',
     'Sache': 'Item',
+    "Durchsucht die Mischna (Handschrift Kaufmann) nach Safrans Morphologie.": "Searches the Mishnah (Kaufmann manuscript) by Safran's morphology.",
+    "Durchsucht die Tosefta (Wiener Handschrift). Grundformen nach Maʾagarim; Wortart, Stamm und Zeitform nur bei Verben, Eigennamen und Partikeln.": "Searches the Tosefta (Vienna manuscript). Base forms according to Maʾagarim; part of speech, stem and tense only for verbs, proper names and particles.",
     "Belegte Formen nach Safrans Wortbestimmung des Talmud. Klick auf eine Form zeigt ihre Stellen unter der Tabelle.": "Attested forms according to Safran's word analysis of the Talmud. Click a form to see its passages below the table.",
     "Tanach (Westminster)": "Tanakh (Westminster)",
     "Jeruschalmi": "Yerushalmi",
