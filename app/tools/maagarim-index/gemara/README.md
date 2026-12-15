@@ -250,13 +250,38 @@ Die 76.846 verbleibenden Stellen auf 240 Blattseiten haben je eine erste Analyse
 
 Von 57.024 Positionen verbleiben nach der allgemeinen Abgrenzung 53.739 und nach 179 zusätzlichen Zitatbereichen 51.770. Auf 56a besteht das einzige Segment aus der Fortsetzung des Zitats von 55b. Die Wortnummern bleiben erhalten. Die Zitatabgrenzung kann noch Lücken enthalten.
 
-Die Quelldaten enthalten 421 KI-Einzellesungen im Satz, davon 183 auf 2a und 238 auf 88a. Sie decken die erhaltenen Gemara-Wortstellen dieser beiden Seiten ab. Auf 2a, Segment 8, stehen לעשות und לכפר zuerst im Vers und anschließend als Stichwörter der Auslegung. Auf 88a, Segment 10, bezeichnet תני das Vortragen und תנא den Vortragenden. Die übrigen 51.349 Stellen bleiben Vorschläge. Eine menschliche Prüfung steht aus.
+Auf 2a und 88a liegen bereits 421 KI-Einzellesungen vor, davon 183 auf 2a und 238 auf 88a. Auf 2a, Segment 8, stehen לעשות und לכפר zuerst im Vers und anschließend als Stichwörter der Auslegung. Auf 88a, Segment 10, bezeichnet תני das Vortragen und תנא den Vortragenden. Die weiteren 7.962 Einzelprüfungen ergeben zusammen mit diesen Lesungen 8.383 einzeln bearbeitete Stellen. Die übrigen 43.387 bleiben Vorschläge. Eine menschliche Prüfung steht aus.
 
-Die Liste `yoma-forms.tsv` umfasst 1.759 Einträge mit Grundform und Code und 1.911 reine Glossen. Für die zuvor offenen 938 Stellen liegen Glossen zu allen 684 punktierten Formen vor. Ein isolierter Formvergleich sichert die Bedeutung im Satz nicht. Die Abgleiche mit den lokalen Tabellen stehen in `yoma_abgleich`. Joma bleibt beim zweiten Vergleich vom Training ausgeschlossen.
+Die Liste `yoma-forms.tsv` umfasst 1.759 Einträge mit Grundform und Code und 1.911 reine Glossen. Für die früher offenen 938 Stellen liegen bereits in den Quelldaten von `378df64` Glossen zu allen 684 punktierten Formen vor. Der Neuaufbau aus diesem Stand stimmt mit den Joma-Karten von `4c6151b` überein und ist die Vergleichsbasis der Einzelprüfung.
+
+### Einzelprüfung der 7.962 priorisierten Wortstellen
+
+In [yoma-review.tsv](yoma-review.tsv) steht für jede der 5.322 unsicheren und 2.640 vorläufigen Erstlesarten eine Entscheidung zum Satz. Die Adressen zählen ab 1 und schließen Lücken bei der Wortzählung ein. Blatt, Segment, Wortnummer, punktiertes Wort und eine SHA-256-Prüfsumme über den bisherigen Status und alle bisherigen Lesarten binden jede Zeile an ihren Ausgangsbefund. Ein Strich lässt das Analysefeld unverändert. Eine Null bei `subject` entfernt ein Subjektklitikon. Für `role` gilt [roles.tsv](roles.tsv).
+
+- Auf 59a:15.5 bezeichnet הַכֶּבֶשׁ die Altarrampe, von der man hinabsteigt. Auf 62b:5.30 ist כֶּבֶשׂ ein Lamm. Auf 79b:1.57 erklärt Raschi וּסְרִיחַ als Übermaß.
+- Dasselbe דִּבְהָכִי verweist auf 80b:2.26 auf die Essensmenge und auf 80b:5.18 auf die Zeit für den Verzehr. Bei מִיַּתְּבָא auf 80b:2.27 bleibt der Verbalstamm unsicher. Auf 87b:5.2 und 87b:5.8 nimmt das Suffix von אוֹמְרוֹ das Schuldbekenntnis als Objekt auf.
+- `yoma-reviewed` kennzeichnet 7.298 bevorzugte KI-Lesungen. Bei 664 weiteren bleibt der Vorbehalt als `yoma-review-uncertain` auf der Wortkarte sichtbar. Bei gemischten Formen kann der Sprachcode nur eine Sprache wiedergeben.
+- Als direkte Belege gelten gelesene Artikel von Jastrow, Levy und Krauss aus `app/bundled/dict` sowie Raschi zu Joma im hebräischen Sefaria-Text. Gezählt wird pro Stelle der erste direkte Beleg. Er kann einen Teil der Analyse stützen, etwa den Wortsinn bei unsicherer Flexion. `Vergleich` verweist auf Parallelstellen, den Bibeltext oder Tabellen. Ein Strich im Quellenfeld bedeutet, dass die Entscheidung aus dem Satz ohne gesonderten Nachweis begründet ist.
+- Maʾagarim, OSHB, die lokalen Formenlisten und die Verweise auf Bar-Asher Siegal und Sokoloff dienten zum Vergleich. Für Siegal und Sokoloff lagen keine vollständigen Originalausgaben zur direkten Lektüre vor. Automatische Treffer zählen getrennt.
+
+| Bereich | Geprüft | Lemma geändert | Morphologie geändert | Glosse geändert | Wörterbuch | Raschi | Unsicher |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2b–15b | 1119 | 254 | 441 | 657 | 513 | 0 | 87 |
+| 16a–29b | 1170 | 221 | 431 | 750 | 268 | 445 | 115 |
+| 30a–42b | 1147 | 216 | 426 | 808 | 546 | 0 | 77 |
+| 43a–55b | 1159 | 242 | 571 | 777 | 151 | 655 | 108 |
+| 56a–69b | 1102 | 208 | 473 | 703 | 398 | 0 | 63 |
+| 70a–78b | 1188 | 313 | 533 | 761 | 406 | 38 | 111 |
+| 79a–87b | 1077 | 288 | 454 | 712 | 199 | 471 | 103 |
+| Gesamt | 7962 | 1742 | 3329 | 5168 | 2481 | 1609 | 664 |
+
+Pro Position zählt jede Änderungskategorie höchstens einmal. Für das Lemma gilt die gegliederte Grundform einschließlich der Präfixe. Die Morphologie umfasst 3328 geänderte Codes und 9 geänderte Subjektklitika mit Überschneidungen. Die Glossenzahl umfasst auch Präzisierungen. Die Satzfunktion änderte sich an 3594 Stellen. Bei den Wörterbüchern entfallen 2302 Erstbelege auf Jastrow, 122 auf Levy und 57 auf Krauss. Weitere 2428 Stellen haben einen Vergleichsverweis und 1444 stützen sich auf den Satz ohne gesonderten Einzelbeleg.
+
+Die SQLite-Tabelle `yoma_einzelpruefung` bewahrt in `vorher` alle bisherigen Lesarten als JSON. Die 7.329 weiteren Lesarten an 5.350 Positionen bleiben auch in den Wortkarten erhalten. Der wiederholte Abgleich der Erstlesarten in `yoma_abgleich` ergibt 7.320 Stellen mit Form- oder Paradigmentreffer und 17.061 mit vergleichbarer Grundform am Ort in Maʾagarim. 27.433 haben in beiden Vergleichen keinen Treffer. Joma bleibt beim zweiten Vergleich vom Training ausgeschlossen.
 
 `python app/tools/maagarim-index/export_pesachim.py --yoma Joma.sqlite Joma-Pruefung.xlsx`
 
-Die neu erzeugten Wortkarten enthalten alle 421 Einzellesungen. Für 5.350 Positionen liegen weitere Analysen vor. Der Abgleich findet bei 7.306 Stellen eine passende Tabellenform oder ein Paradigma und bei 17.441 Stellen eine vergleichbare Grundform am Ort in Maʾagarim. 27.067 Stellen haben in beiden Vergleichen keinen Treffer.
+Im Gesamtexport stehen ab Spalte AG der Status vor der Einzelprüfung, die alte Erstlesart mit Klitikon, Glosse und Satzfunktion sowie Sicherheit, Quelle und Begründung.
 
 ## Sukka 2a–56b
 
