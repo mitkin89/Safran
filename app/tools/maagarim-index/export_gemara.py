@@ -88,10 +88,10 @@ def export(db, directory):
             checked = sum(c[k] for k in CHECKED | set(PAIRS))
             pilot = sum(n for k,n in c.items() if k.startswith('pilot-') and k!='pilot-unresolved')
             found = c['academy']+c['variant']+c['corroborated']
-            unknown = c['open']+c['pilot-unresolved']
-            singles = sum(c[k] for k in (SHABBAT, 'shabbat-terminal', 'eruvin-context', 'eruvin-terminal',
-                                         'eruvin-reviewed', 'eruvin-review-uncertain', 'yoma-terminal',
-                                         'yoma-reviewed', 'yoma-review-uncertain'))
+            unknown = c['open'] + c['pilot-unresolved'] + sum(n for k, n in c.items() if k.endswith('-open'))
+            singles = sum(n for k, n in c.items() if k.endswith('-terminal') or k in (
+                SHABBAT, 'eruvin-context', 'eruvin-reviewed', 'eruvin-review-uncertain',
+                'yoma-reviewed', 'yoma-review-uncertain'))
             other = size-c['excluded']-checked-pilot-found-unknown-singles
             start.write_row(nr,0,[title,size,c['excluded'],size-c['excluded'],checked,pilot,found,other,unknown,singles],
                             emphasis if title=='Gesamt' else None)

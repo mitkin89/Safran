@@ -62,7 +62,8 @@ test('every Gemara supplement fits its tractate and reviewed labels are position
       for(const id of ids) {
         if(!id)continue;
         const [w,status,analyses]=data.readings[id];
-        assert.ok(w && data.labels[status] && analyses.length);
+        assert.ok(w && data.labels[status]);
+        assert.equal(analyses.length===0,status.endsWith('-open'));
         if(status.startsWith('pair-')){
           assert.equal(data.title,'Berakhot');
           assert.ok(page<20 || page>33);
@@ -522,7 +523,7 @@ test('Sukkah 2a–56b retains quotation gaps and identifies readings by address 
   assert.equal(first('[111,7]',25,'יֹאכֵלוּ״').gloss,'sie werden essen');
 });
 
-for(const [title,slug,pageCount,words,singles,alternatives] of [
+for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
   ['Beitzah','beitzah',78,22892,78,2701],
   ['Rosh Hashanah','rosh-hashanah',67,21440,66,2168],
   ['Taanit','taanit',59,24469,77,2592],
@@ -536,6 +537,14 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
   ['Sotah','sotah',96,33922,773,3186],
   ['Gittin','gittin',178,55667,1026,6995],
   ['Kiddushin','kiddushin',162,55539,998,6297],
+  ['Bava Kamma','bava-kamma',236,80213,92,9297,1832],
+  ['Bava Metzia','bava-metzia',235,79378,67,9981,2223],
+  ['Bava Batra','bava-batra',349,83583,84,9915,2387],
+  ['Sanhedrin','sanhedrin',223,96146,127,9335,2385],
+  ['Makkot','makkot',46,15191,71,1605,230],
+  ['Shevuot','shevuot',95,29130,60,3467,513],
+  ['Avodah Zarah','avodah-zarah',150,48585,78,5723,1526],
+  ['Horayot','horayot',25,11675,86,1411,159],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -550,23 +559,38 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
       return JSON.stringify([2*Number(daf)-2+(side==='b'?1:0),Number(segment)-1]);
     };
     const pages=new Set();
+    const pending=new Map();
+    if(pendingCount) for(const [ref,word,kind] of rows('pending')){
+      const [segment,n]=ref.split('.');
+      pending.set(address(segment)+'.'+n,[word,slug+'-'+kind]);
+    }
+    assert.equal(pending.size,pendingCount);
     let count=0,individual=0,multiple=0;
     for(const [addr,ids] of Object.entries(data.units)){
       pages.add(JSON.parse(addr)[0]);
       assert.equal(ids.length,edition.units[addr][0]);
-      for(const id of ids) if(id){
+      for(const [index,id] of ids.entries()) if(id){
         const [word,status,options]=data.readings[id];
-        const [lemma,morph,,gloss,role]=options[0];
-        assert.ok(word && lemma && morph && gloss.trim() && role);
-        assert.ok(data.labels[status] && status.startsWith(slug+'-'));
+        assert.ok(word && data.labels[status] && status.startsWith(slug+'-'));
+        const key=addr+'.'+(index+1);
+        if(pending.has(key)){
+          assert.deepEqual([word,status],pending.get(key));
+          assert.equal(options.length===0,status===slug+'-open');
+          pending.delete(key);
+        } else {
+          const [lemma,morph,,gloss,role]=options[0];
+          assert.ok(lemma && morph && gloss.trim() && role);
+          assert.ok(status!==slug+'-open' && status!==slug+'-partial');
+        }
         if(status===slug+'-terminal') individual++;
         if(options.length>1) multiple++;
         count++;
       }
     }
-    const firstPage=['Yevamot','Nedarim'].includes(title)?3:2;
-    // Nedarim 45b, 52a and 57a contain only Mishnah. Nazir 33b is empty.
-    const gaps=({Nedarim:[89,102,112],Nazir:[65]})[title] || [];
+    assert.equal(pending.size,0);
+    const firstPage=['Yevamot','Nedarim','Sanhedrin','Shevuot'].includes(title)?3:2;
+    // Nedarim 45b, 52a and 57a contain only Mishnah. Nazir 33b is empty. Bava Batra 158a is Mishnah.
+    const gaps=({Nedarim:[89,102,112],Nazir:[65],'Bava Batra':[314]})[title] || [];
     const expectedPages=Array.from({length:pageCount+gaps.length},(_,i)=>i+firstPage);
     assert.deepEqual(pages,new Set(expectedPages.filter(page=>!gaps.includes(page))));
     assert.deepEqual([count,individual,multiple],[words,singles,alternatives]);
@@ -797,4 +821,20 @@ test('Kiddushin distinguishes grammatical gender, legal senses and the baraita f
   assert.match(first('[163,3]',9,'תַּנְיָא').note,/Baraita/);
   assert.match(first('[163,3]',19,'קַיָּיץ').note,/Feigentrockner/);
   assert.match(first('[163,4]',70,'יְנוּבוּן').note,/Schlussnun/);
+});
+
+test('Nesikin preserves citation gaps, textual variants and unresolved readings',()=>{
+  const az=window.BAVLI_BOOKS['Avodah Zarah'];
+  const first=(addr,i,word,edition)=>at(addr,i-1,word,edition).analyses.find(a=>a.gemara);
+  assert.equal(first('[2,1]',6,'אֵידֵיהֶן״',az).lemma,'איד');
+  assert.equal(first('[2,1]',9,'עֵידֵיהֶן״',az).lemma,'עיד');
+  assert.equal(first('[2,2]',18,'עֵדֵיהֶם',az).lemma,'עד');
+  assert.equal(window.GEMARA_CARDS.Shevuot.units['[4,0]'],undefined);
+  assert.match(first('[4,1]',1,'חֲדָא',window.BAVLI_BOOKS.Shevuot).gemara,/Einzellesung/);
+  const hor=window.BAVLI_BOOKS.Horayot;
+  assert.equal(at('[3,8]',31,'מִעוּטִין',hor).status,'partial');
+  const open=at('[3,14]',14,'דְּמִיחַיְּיבוּ',hor);
+  assert.match(open.badge,/Analyse offen/);
+  assert.ok(!open.analyses.some(a=>a.gemara));
+  assert.match(first('[26,5]',23,'תֵּיקוּ',hor).note,/Schlussformel/);
 });

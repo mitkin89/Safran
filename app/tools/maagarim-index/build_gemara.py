@@ -176,7 +176,9 @@ class Output:
                 key = (status,options,pages)
                 ident = db_index.setdefault(key,self.last+1+len(db_index))
                 observations.append((tid,daf,int(number),i+1,word,ident,witness))
-                if options and (comparison or review or status in SUPPLEMENT or status==opening_status or status in sc.LABELS):
+                # Preserve explicitly open positions in Nesikin, including those without a reading.
+                if status == slug + '-open' or (options and (comparison or review or status in SUPPLEMENT
+                                                          or status == opening_status or status in sc.LABELS)):
                     entry = (words[i],status,options,pages)
                     ids[i] = cards.setdefault(entry,len(cards)+1)
             if any(ids):
@@ -255,7 +257,7 @@ def generate(source, ev, output, only=None):
     for book, rows in source:
         tally = results.write(book,analyzer,rows)
         counts.update(tally)
-        print(book['title'],tally.total(),tally['open'],flush=True)
+        print(book['title'], tally.total(), tally['open'] + tally[book_slug(book['title']) + '-open'], flush=True)
     results.finish()
     print(counts)
 

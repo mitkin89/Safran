@@ -28,6 +28,20 @@ NAZIR = re.compile(r'\bb?Na[zs](?:ir)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])
 SOTAH = re.compile(r'\bb?Sot(?:ah?)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 GITTIN = re.compile(r'\bb?Git(?:t(?:in)?)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 KIDDUSHIN = re.compile(r'\bb?Kid(?:d(?:ushin|uschin)?)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+
+
+def tractate(abbreviation):
+    return re.compile(r'\bb?(?:' + abbreviation + r')\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+
+
+BAVA_KAMMA = tractate(r'B(?:ava|\.)\s*[Kk]am(?:ma)?|B[kK]')
+BAVA_METZIA = tractate(r'B(?:ava|\.)\s*[Mm]e(?:ts|tzia|z)|B[mM]')
+BAVA_BATRA = tractate(r'B(?:ava|\.)\s*[Bb]at(?:h(?:ra?)?|ra)|B[bB]')
+SANHEDRIN = tractate(r'Snh(?:dr)?|Sanh(?:edrin)?')
+MAKKOT = tractate(r'Ma(?:cc?|kk?(?:ot)?)')
+SHEVUOT = tractate(r'Shevuot|Sc?heb(?:u(?:oth)?)?')
+AVODAH_ZARAH = tractate(r'Ab\.?\s*(?:Zar|sar)a?|Avodah Zarah|Az')
+HORAYOT = tractate(r'Hor(?:aj(?:ot)?|ayot)?')
 OTHER = re.compile(r'(?:\b[YyJj]\.|\bTosef\w*\.?|\bTos\.)\s*$')
 
 
@@ -52,6 +66,9 @@ class Lexica:
             BEITZAH: ('Bets', 'Bez', 'Beitz'), ROSH_HASHANAH: ('Hash', 'hasch'),
             TAANIT: ('Taan',), MEGILLAH: ('Meg',), MOED_KATAN: ('Kat', 'K.'), CHAGIGAH: ('Chag', 'Ḥag'),
             YEVAMOT: ('Yevamot', 'Yeb', 'Jeb'), KETUBOT: ('Ket',), NEDARIM: ('Ned',), NAZIR: ('Naz', 'Nas'),
+            BAVA_KAMMA: ('Kam', 'kam', 'Bk', 'BK'), BAVA_METZIA: ('Met', 'met', 'Mez', 'mez', 'Bm', 'BM'),
+            BAVA_BATRA: ('Bat', 'bat', 'Bb', 'BB'), SANHEDRIN: ('Snh', 'Sanh'), MAKKOT: ('Mac', 'Mak'),
+            SHEVUOT: ('Sheb', 'Scheb', 'Shev'), AVODAH_ZARAH: ('Zar', 'sar', 'Az'), HORAYOT: ('Hor',),
             SOTAH: ('Sot',), GITTIN: ('Git',), KIDDUSHIN: ('Kid',),
         }[pattern]
         _, self.heads = lexica()

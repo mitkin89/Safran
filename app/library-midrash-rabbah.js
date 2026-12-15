@@ -242,6 +242,8 @@ window.MidrashRabbah = (() => {
     if (!hit) return form;
     const [, status, options, pages] = hit;
     const badge = window.GEMARA_CARDS[book.title].labels[status];
+    if (!options.length) return {...form, badge};
+
     const existing = form.analyses.filter(a => a.academy);
     const proposals = options.map(([lemma,morph,source,gloss,role,note,subject]) => {
       const language = {H:'Hebräisch',A:'Babylonisches Aramäisch'}[morph[0]];
@@ -257,7 +259,8 @@ window.MidrashRabbah = (() => {
     });
     const hints = new Set([...(form.hints || []),form.unknown].filter(Boolean));
     if (existing.length && !example) hints.add('Der Stellenbeleg bei Maʾagarim bleibt separat erhalten.');
-    return {...form, badge, status:options.length > 1 ? 'ambiguous' : 'candidate',
+    return {...form, badge, status:status.endsWith('-partial') && !options[0][3] ? 'partial' :
+        options.length > 1 ? 'ambiguous' : 'candidate',
       hints:[...hints], analyses:[...proposals,...existing]};
   }
 

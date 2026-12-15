@@ -1,4 +1,4 @@
-"""Shared proposals for Bavli tractates from Pesachim through Kiddushin. Keep source readings distinct from morphological suggestions."""
+"""Shared proposals for Bavli tractates from Pesachim through Horayot. Keep source readings distinct from morphological suggestions."""
 from collections import defaultdict
 import re
 
@@ -9,18 +9,29 @@ import gemara_shabbat_context as sc
 from gemara_evidence import book_slug, clean, table
 from gemara_analysis import reading
 
+NESIKIN = {
+    'Bava Kamma': 'Bava Kamma', 'Bava Metzia': 'Bava Metzia', 'Bava Batra': 'Bava Batra',
+    'Sanhedrin': 'Sanhedrin', 'Makkot': 'Makkot', 'Shevuot': 'Schewuot',
+    'Avodah Zarah': 'Avoda Sara', 'Horayot': 'Horajot',
+}
 TITLES = {
     'Pesachim': 'Pessachim', 'Yoma': 'Joma', 'Sukkah': 'Sukka',
     'Beitzah': 'Beitza', 'Rosh Hashanah': 'Rosch Haschana', 'Taanit': 'Taanit',
     'Megillah': 'Megilla', 'Moed Katan': 'Moed Katan', 'Chagigah': 'Chagiga',
     'Yevamot': 'Jevamot', 'Ketubot': 'Ketubot', 'Nedarim': 'Nedarim', 'Nazir': 'Nazir', 'Sotah': 'Sota', 'Gittin': 'Gittin',
     'Kiddushin': 'Kidduschin',
+    **NESIKIN,
 }
 CARD_LABELS = {
     title: {k.replace('eruvin-', book_slug(title) + '-'): v.replace('Eruvin', label)
             for k, v in (er.CARD_LABELS if title == 'Yoma' else er.LABELS).items()}
     for title, label in TITLES.items()
 }
+for title, label in NESIKIN.items():
+    CARD_LABELS[title].update({
+        book_slug(title) + '-open': label + ' · Analyse offen',
+        book_slug(title) + '-partial': label + ' · unvollständiger Vorschlag',
+    })
 
 
 def comparison_table(title):
@@ -116,14 +127,32 @@ class Comparison(er.Comparison):
         if title == 'Yoma':
             self.review = YomaReview()
         self.table = comparison_table(title)
+        self.pending = {}
+        if title in NESIKIN:
+            for row in table(book_slug(title) + '-pending'):
+                ref = row['ref']
+                if ref in self.pending or row['status'] not in ('open', 'partial'):
+                    raise ValueError(row)
+                self.pending[ref] = (row['word'], row['status'])
 
     def check(self, daf, n, i, word, record, status, options, original):
         required = (0, 1, 3, 4)
+        # A missing reading is a real Gemara position. Never treat it as a
+        # quotation or silently allow a formerly complete position to regress.
+        ref = f'{daf}:{n}.{i}'
+        pending = self.pending.pop(ref, None)
         if not options or not all(options[0][j] for j in required) or incomplete(options[0][1]):
-            raise ValueError(f'Incomplete {self.title} proposal at {daf}:{n}.{i} {word}')
+            kind = 'partial' if options else 'open'
+            if pending != (word, kind) or status.endswith('-terminal'):
+                raise ValueError(f'Incomplete {self.title} proposal at {ref} {word}')
+            status = book_slug(self.title) + '-' + kind
+        elif pending:
+            raise ValueError(f'Remove resolved {self.title} entry at {ref}')
         return super().check(daf, n, i, word, record, status, options, original)
 
     def save(self, db):
+        if self.pending:
+            raise ValueError(f'Unused {self.title} pending entry at {next(iter(self.pending))}')
         if self.review:
             self.review.save(db)
         db.execute(er.SCHEMA.replace('eruvin_abgleich', self.table))

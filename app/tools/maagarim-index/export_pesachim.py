@@ -1,4 +1,4 @@
-"""Filterable first readings with position-bound evidence for Bavli tractates from Pesachim through Kiddushin."""
+"""Filterable first readings with position-bound evidence for Bavli tractates from Pesachim through Horayot."""
 import argparse
 from collections import Counter, defaultdict
 from contextlib import closing
@@ -11,8 +11,9 @@ import xlsxwriter
 from compare_gemara import Comparison, segments
 from eruvin_lexica import (Lexica, PESACHIM, SUKKAH, YOMA, BEITZAH, ROSH_HASHANAH,
                            TAANIT, MEGILLAH, MOED_KATAN, CHAGIGAH, YEVAMOT, KETUBOT, NEDARIM, NAZIR, SOTAH, GITTIN,
-                           KIDDUSHIN)
-from gemara_pesachim import TITLES, comparison_table
+                           KIDDUSHIN, BAVA_KAMMA, BAVA_METZIA, BAVA_BATRA, SANHEDRIN,
+                           MAKKOT, SHEVUOT, AVODAH_ZARAH, HORAYOT)
+from gemara_pesachim import NESIKIN, TITLES, comparison_table
 from export_berakhot_check import context
 from export_gemara import APP, QUERY, descriptions, details
 from gemara_comparison import skeleton
@@ -38,6 +39,14 @@ def export(db, path, title='Pesachim'):
         'Sotah': ('Sota 2a–49b', SOTAH, 96),
         'Gittin': ('Gittin 2a–90b', GITTIN, 178),
         'Kiddushin': ('Kidduschin 2a–82b', KIDDUSHIN, 162),
+        'Bava Kamma': ('Bava Kamma 2a–119b', BAVA_KAMMA, 236),
+        'Bava Metzia': ('Bava Metzia 2a–119a', BAVA_METZIA, 235),
+        'Bava Batra': ('Bava Batra 2a–176b', BAVA_BATRA, 349),
+        'Sanhedrin': ('Sanhedrin 2b–113b', SANHEDRIN, 223),
+        'Makkot': ('Makkot 2a–24b', MAKKOT, 46),
+        'Shevuot': ('Schewuot 2b–49b', SHEVUOT, 95),
+        'Avodah Zarah': ('Avoda Sara 2a–76b', AVODAH_ZARAH, 150),
+        'Horayot': ('Horajot 2a–14a', HORAYOT, 25),
     }[title]
     slug = book_slug(title)
     tid, expected = db.execute("SELECT id,woerter-ausgeschlossen FROM traktat WHERE titel=?", (title,)).fetchone()
@@ -93,18 +102,18 @@ def export(db, path, title='Pesachim'):
             ws.set_column(j, j, width, rtl if j in (3, 4, 9, 19, 23, 30) else wrap)
         count = 0
         for row in db.execute(QUERY, (tid,)):
-            if row[5] != 1:
+            if row[5] not in (1, None):
                 continue
             key = row[:3]
             d = details(row, codes)
             ma, evidence, status, refs, paradigm, previous, old = audit.pop(key)
             prior = json.loads(old)
             lemma, code, mode = predictions.pop(key)
-            match = ('offen' if not code else 'Code weicht ab' if code != row[7] else
-                     'nur Code gleich' if not lemma else 'Lemma weicht ab' if lemma != skeleton(row[6])
+            match = ('offen' if not code or not row[7] else 'Code weicht ab' if code != row[7] else
+                     'nur Code gleich' if not lemma or not row[6] else 'Lemma weicht ab' if lemma != skeleton(row[6])
                      else 'Lemma und Code gleich')
             segment = sections[row[:2]]
-            hints = lexica.lookup(row[0], segment, row[2], row[6])
+            hints = lexica.lookup(row[0], segment, row[2], row[6] or '')
             found = bool(refs or paradigm or ma.startswith('Grundform'))
             page = pages[row[0]]
             page['count'] += 1
@@ -115,6 +124,8 @@ def export(db, path, title='Pesachim'):
                 extra = [state, first[0], first[1], first[6], first[3], first[4], certainty, source, why]
             page['single'] += row[4] == f'{slug}-terminal' or bool(extra)
             page['uncertain'] += row[4] in (f'{slug}-extra', f'{slug}-tentative', YomaReview.unresolved)
+            page['open'] += row[4] == f'{slug}-open'
+            page['partial'] += row[4] == f'{slug}-partial'
             page['table'] += bool(refs or paradigm)
             page['academy'] += ma.startswith('Grundform')
             page['none'] += not found
@@ -130,6 +141,8 @@ def export(db, path, title='Pesachim'):
             raise ValueError(f'Incomplete {title} export')
         ws.autofilter(0, 0, count, len(widths) - 1)
         fields = ['count', 'single', 'uncertain', 'table', 'academy', 'none', 'hint', 'same', 'different']
+        if title in NESIKIN:
+            fields.extend(['open', 'partial'])
         index.freeze_panes(1, 1)
         index.set_column(0, len(fields), 19)
         index.set_row(0, 54)
@@ -137,6 +150,8 @@ def export(db, path, title='Pesachim'):
                                'Form oder Paradigma', 'Maʾagarim vergleichbar', 'Kein Vergleichstreffer',
                                'Davon mit Wörterbuchhinweis', 'Zweiter Vergleich · Lemma und Code gleich',
                                'Zweiter Vergleich · Code weicht ab'], header)
+        if title in NESIKIN:
+            index.write_row(0, len(fields) - 1, ['Analyse offen', 'Unvollständiger Vorschlag'], header)
         line = 2
         for i, (daf, page) in enumerate(pages.items(), 1):
             index.write_url(i, 0, f'internal:Wortstellen!A{line}', string=daf)
@@ -147,10 +162,12 @@ def export(db, path, title='Pesachim'):
         intro.set_column(1, 1, 95, wrap)
         intro.set_default_row(64)
         intro.write_row(0, 0, [heading, f'Gemara · {page_count} Blattseiten mit Belegen'], header)
+        pending = (f"{totals['open']} Stellen ohne Analyse, {totals['partial']} unvollständige Vorschläge. "
+                   if title in NESIKIN else '')
         notes = [
             ('Lesen', f"{count} Wortstellen. Unter „Blätter“ führt ein Klick zur ersten Zeile der Seite. "
              "Das Blatt „Wortstellen“ zeigt die erste Lesart je Position. Alternativen stehen in Safran."),
-            ('Prüfstand', f"{totals['single']} KI-Einzellesungen im Satz. Die übrigen Einträge sind Vorschläge. "
+            ('Prüfstand', f"{totals['single']} KI-Einzellesungen im Satz. {pending}Alle weiteren Einträge sind Vorschläge. "
              f"Besonders prüfbedürftig sind {totals['uncertain']} unsichere oder vorläufige Formanalysen. "
              "Die menschliche Prüfung steht aus."),
             ('Vergleichstreffer', f"{totals['table']} Treffer in lokalen Formtabellen oder Paradigmen und "
