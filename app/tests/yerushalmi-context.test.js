@@ -573,3 +573,60 @@ test('Maagarim language markers allow both Aramaic adjectives and Greek vocative
     assert.match(card.analyses[0].description, grammar);
   }
 });
+
+test('A Greek quotation overrides a Hebrew form comparison at the article alone', () => {
+  const rh = window.YERUSHALMI_BOOKS['Jerusalem Talmud Rosh Hashanah'];
+  for (const [pos, word, lemma, grammar] of [
+    [4, 'פָּרָא', 'παρά', /Präposition/],
+    [5, 'בַּסִילֵיוֹס', 'βασιλεύς', /Genitiv/],
+    [6, 'אוֹ', 'ὁ', /Artikel/],
+    [7, 'נוֹמוֹס', 'νόμος', /Substantiv/],
+    [8, 'אַוגְרַיפֹיס', 'ἄγραφος', /Adjektiv/]
+  ]) {
+    const card = at(5, pos, word, rh, 1, 3);
+    const reading = card.analyses[0];
+    assert.equal(card.status, 'partial');
+    assert.equal(reading.lemma, lemma);
+    assert.match(reading.description, /Griechisch/);
+    assert.match(reading.description, grammar);
+  }
+});
+
+test('Single occurrences preserve divided names and distinguish a verse from a verb', () => {
+  const beitzah = window.YERUSHALMI_BOOKS['Jerusalem Talmud Beitzah'];
+  for (const [pos, word, part] of [[139, 'לְקַלִּה', 1], [140, 'דְרוֹמָה', 2]]) {
+    const reading = at(3, pos, word, beitzah, 1, 9).analyses[0];
+    assert.equal(reading.gloss, 'Kallidromos');
+    assert.match(reading.description, new RegExp('Teil ' + part + ' von 2'));
+  }
+  const sanhedrin = window.YERUSHALMI_BOOKS['Jerusalem Talmud Sanhedrin'];
+  const verse = at(20, 51, 'דְקִרְיָיה', sanhedrin, 10, 2).analyses[0];
+  assert.equal(verse.gloss, 'des Schriftverses');
+  assert.match(verse.description, /Substantiv/);
+  assert.match(verse.note, /Levy.*Jastrow/);
+});
+
+test('A grammatical example supports the context while uncertain readings stay open', () => {
+  const kilayim = window.YERUSHALMI_BOOKS['Jerusalem Talmud Kilayim'];
+  const purpose = at(8, 300, 'דִּיהַלְּכוּן', kilayim, 9, 3);
+  assert.equal(purpose.status, 'partial');
+  assert.match(purpose.analyses[0].note, /Zwecksatz.*Levias S\. 259/);
+  const shabbat = window.YERUSHALMI_BOOKS['Jerusalem Talmud Shabbat'];
+  const ambiguous = at(7, 100, 'הַוֵוי', shabbat, 7, 1);
+  assert.equal(ambiguous.status, 'partial');
+  assert.match(ambiguous.analyses[0].description, /Funktion offen/);
+});
+
+test('Context distinguishes a drop in prices and an occupation from alternative readings', () => {
+  for (const [name, ch, hal, sec, pos, word, lemma, gloss] of [
+    ['Moed Katan', 2, 3, 2, 38, 'וּמֵיזְלָא', 'זלל', 'und sie drückt die Preise'],
+    ['Yevamot', 1, 1, 18, 3, 'אִיסָטַיָיה', 'איסטי', 'der Waidbauer']
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name];
+    const card = at(sec, pos, word, edition, ch, hal);
+    assert.equal(card.status, 'partial');
+    assert.equal(card.analyses[0].lemma, lemma);
+    assert.equal(card.analyses[0].gloss, gloss);
+    assert.match(card.analyses[0].note, /Guggenheimer/);
+  }
+});
