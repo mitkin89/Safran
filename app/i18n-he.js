@@ -284,6 +284,7 @@ window.I18N_HE = {
 "Scan dieser Seite auf archive.org öffnen": "פתיחת הסריקה של עמוד זה ב־archive.org",
 "Gelehrte in diesem Abschnitt": "חכמים הנזכרים בקטע זה",
 "Sache": "עניין",
+"Belegte Formen nach Safrans Wortbestimmung des Talmud. Klick auf eine Form zeigt ihre Stellen unter der Tabelle.": "צורות מתועדות לפי ניתוח המילים של ספרן לתלמוד. לחיצה על צורה מציגה את מקומותיה מתחת לטבלה.",
 "Korpus": "קורפוס",
 "Tanach (Westminster)": "תנ״ך (וסטמינסטר)",
 "Jeruschalmi": "ירושלמי",

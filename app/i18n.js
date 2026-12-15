@@ -1720,6 +1720,7 @@
     'Scan dieser Seite auf archive.org öffnen': 'Open the scan of this page on archive.org',
     'Gelehrte in diesem Abschnitt': 'Sages named in this passage',
     'Sache': 'Item',
+    "Belegte Formen nach Safrans Wortbestimmung des Talmud. Klick auf eine Form zeigt ihre Stellen unter der Tabelle.": "Attested forms according to Safran's word analysis of the Talmud. Click a form to see its passages below the table.",
     "Tanach (Westminster)": "Tanakh (Westminster)",
     "Jeruschalmi": "Yerushalmi",
     "Bavli und Jeruschalmi": "Bavli and Yerushalmi",

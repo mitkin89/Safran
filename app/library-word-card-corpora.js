@@ -130,7 +130,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
    if(tab==='concordance')body.innerHTML=`<p><b>${n.toLocaleString(I18N.loc)} ${esc(t('Belege'))}</b></p>`+refs();
    else if(tab==='forms'){
     S.table=semiticModel(selected,api);
-    body.innerHTML=forms().render(S.table,{esc,t,lemmaLabel:x=>label('lemma',x),note:academy?t('Belegte Schreibweisen · Formenbestimmungen nach Maʾagarim, soweit vorhanden.'):t('Belegte Kaufmann-Formen nach grammatischer Analyse. Mehrdeutige Formen können in mehreren Gruppen vorkommen.')})+'<div class="wcRefBox" data-form-refs></div>';
+    body.innerHTML=forms().render(S.table,{esc,t,lemmaLabel:x=>label('lemma',x),note:academy&&index?.talmud&&(scope==='bavli'||scope==='yerushalmi')?t('Belegte Formen nach Safrans Wortbestimmung des Talmud. Klick auf eine Form zeigt ihre Stellen unter der Tabelle.'):academy?t('Belegte Schreibweisen · Formenbestimmungen nach Maʾagarim, soweit vorhanden.'):t('Belegte Kaufmann-Formen nach grammatischer Analyse. Mehrdeutige Formen können in mehreren Gruppen vorkommen.')})+'<div class="wcRefBox" data-form-refs></div>';
     if(S.formIndices)body.querySelector('[data-form-refs]').innerHTML=refs(api.unique(S.formIndices.map(i=>S.table.forms[i]).filter(Boolean)));
    }else {body.innerHTML=window.MishnahWordCard.overview(S,formsList,esc,t);showSelectedForm();}
    return;
@@ -203,7 +203,8 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   const indices=state.formIndices=chip.dataset.i.split(',').map(Number),rows=indices.map(i=>state.table.forms[i]).filter(Boolean);
   body.querySelectorAll('.fmF.sel').forEach(b=>b.classList.remove('sel'));chip.classList.add('sel');
   const box=body.querySelector('[data-form-refs]');
-  box.innerHTML=state.refs(state.api.unique(rows));showContexts(box);return;
+  const tbl=chip.closest('table');if(tbl&&tbl.nextElementSibling!==box)tbl.after(box); // Belege direkt unter der Tabelle der angeklickten Form, nicht am Ende der Formenübersicht
+  box.innerHTML=state.refs(state.api.unique(rows));showContexts(box);box.scrollIntoView({block:'nearest'});return;
  }
  const nav=e.target.closest('.fmNav [data-sec]');if(nav){const section=body.querySelector('.fmSec[data-sec="'+nav.dataset.sec+'"]');section.open=true;section.scrollIntoView({block:'start'});return;}
  const more=e.target.closest('.fmMoreB');if(more){more.previousElementSibling.hidden=false;more.hidden=true;return;}
