@@ -3877,3 +3877,9 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #fmHead .rbList .psFRow { display: contents; }
 #fmHead .rbList .psSep { margin: 0 6px; opacity: .5; }
 #fmHead .rbList .rbLink { color: var(--accent, #7aa2f7); text-decoration: none; } #fmHead .rbList .rbLink:hover { text-decoration: underline; }
+/* Kategorie im Tanach: Filterfeld, Sortierung, Kanonteil und Buch; lange Stellenlisten je Buch einklappbar */
+#apBody .apThTools { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
+#apBody .apThQ { font: inherit; font-size: 12px; padding: 2px 8px; min-width: 12em; flex: 1 1 12em; }
+#apBody .apThSort, #apBody .apThBookSel { font: inherit; font-size: 12px; }
+#apBody .apThPart, #apBody .apThKind { font: inherit; font-size: 12px; padding: 1px 9px; border-radius: 999px; }
+#apBody details.apThBook > summary { cursor: pointer; }

@@ -4119,20 +4119,34 @@
     const kindOf = g => { const G = groups.get(g); if (!G) return 'other'; if (TRIBES.has(String(G.key || '').split(' ')[0])) return 'tribe'; const i = placeOf(g); if (i != null) return KIND[window.BMAP.places[i][1]] || 'other'; return G.people ? 'people' : 'other'; };
     const bookName = b => I18N.lang === 'de' ? (deNames(b).split(' / ')[0] || b) : b;
     const count = (xs, f) => { const m = new Map(); for (const x of xs) { const k = f(x); m.set(k, (m.get(k) || 0) + 1); } return [...m].sort((a, b) => b[1] - a[1]); };
-    const subs = count(hits, h => h.code), st = { sub: '', strong: '', more: false, kind: '' };
+    const subs = count(hits, h => h.code), st = { sub: '', strong: '', more: false, kind: '', q: '', sort: 'n', part: '', book: '' };
+    const TORAH = new Set(TH.BOOKS.slice(0, 5)), KETUVIM = new Set(['Psalms', 'Proverbs', 'Job', 'Song of Songs', 'Ruth', 'Lamentations', 'Ecclesiastes', 'Esther', 'Daniel', 'Ezra', 'Nehemiah', 'I Chronicles', 'II Chronicles']);
+    const partOf = b => TORAH.has(b) ? 'torah' : KETUVIM.has(b) ? 'ketuvim' : 'neviim', PARTS = [['torah', 'Tora'], ['neviim', 'Propheten'], ['ketuvim', 'Schriften']];
+    const firstAt = new Map(); hits.forEach((h, n) => { if (!firstAt.has(h.g)) firstAt.set(h.g, n); });
+    const fold = x => String(x || '').normalize('NFD').replace(/[\u0591-\u05c7]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]).toLowerCase();
     const nVerses = xs => new Set(xs.map(h => h.book + ' ' + h.chap + ':' + h.verse)).size;
     const refs = xs => { const by = new Map(); for (const h of xs) { if (!by.has(h.book)) by.set(h.book, new Map()); const m = by.get(h.book), k = h.chap + ':' + h.verse; m.set(k, (m.get(k) || 0) + 1); }
-      return [...by].map(([book, m]) => `<div class="apThBook"><span class="muted">${esc(bookName(book))}</span> ${[...m].map(([cv, k]) => `<a href="#" data-th-book="${esc(book)}" data-th-ref="${esc(cv)}" data-th-code="${esc(code)}"${st.strong ? ` data-th-strong="${esc([...(groups.get(st.strong)?.strongs || [])].join(','))}"` : ''}>${esc(cv.replace(':', ','))}</a>${k > 1 ? `<small class="muted">×${k}</small>` : ''}`).join(' ')}</div>`).join(''); };
+      const many = xs.length > 150;
+      return [...by].map(([book, m]) => `<${many ? 'details' : 'div'} class="apThBook">${many ? `<summary><span class="muted">${esc(bookName(book))}</span> <small class="muted">${[...m.values()].reduce((a, b) => a + b, 0)}</small></summary>` : `<span class="muted">${esc(bookName(book))}</span>`} ${[...m].map(([cv, k]) => `<a href="#" data-th-book="${esc(book)}" data-th-ref="${esc(cv)}" data-th-code="${esc(code)}"${st.strong ? ` data-th-strong="${esc([...(groups.get(st.strong)?.strongs || [])].join(','))}"` : ''}>${esc(cv.replace(':', ','))}</a>${k > 1 ? `<small class="muted">×${k}</small>` : ''}`).join(' ')}</${many ? 'details' : 'div'}>`).join(''); };
     const render = () => {
-      const inSub0 = st.sub ? hits.filter(h => h.code === st.sub) : hits, inSub = st.kind ? inSub0.filter(h => kindOf(h.g) === st.kind) : inSub0;
-      const words = count(inSub, h => h.g), sel = st.strong ? inSub.filter(h => h.g === st.strong) : null;
+      const inPart = hits.filter(h => (!st.part || partOf(h.book) === st.part) && (!st.book || h.book === st.book));
+      const inSub0 = st.sub ? inPart.filter(h => h.code === st.sub) : inPart, inSub = st.kind ? inSub0.filter(h => kindOf(h.g) === st.kind) : inSub0;
+      const q = fold(st.q).trim(), match = g => { if (!q) return true; const w = word(g); return fold(w.he).replace(/[^א-ת]/g, '').includes(q.replace(/[^א-ת]/g, '') || '\u0000') || fold(w.de).includes(q); };
+      const collator = new Intl.Collator(I18N.loc), SORT = { n: (a, b) => b[1] - a[1], he: (a, b) => fold(word(a[0]).he).localeCompare(fold(word(b[0]).he), 'he'), de: (a, b) => collator.compare(word(a[0]).de, word(b[0]).de), first: (a, b) => firstAt.get(a[0]) - firstAt.get(b[0]) };
+      const words = count(inSub, h => h.g).filter(([g]) => match(g)).sort((a, b) => a[0].startsWith('#') - b[0].startsWith('#') || (SORT[st.sort] || SORT.n)(a, b)), sel = st.strong ? inSub.filter(h => h.g === st.strong) : null;
       const kinds = mapIdx.size ? count(inSub0, h => kindOf(h.g)) : [], kindN = new Map(kinds.map(([k]) => [k, new Set(inSub0.filter(h => kindOf(h.g) === k).map(h => h.g)).size]));
       const selPlace = st.strong ? placeOf(st.strong) : null;
-      const CAP = 40, shown = st.more ? words : words.slice(0, CAP);
+      const CAP = st.q ? 200 : 40, shown = st.more ? words : words.slice(0, CAP);
+      const booksIn = TH.BOOKS.filter(b => (!st.part || partOf(b) === st.part) && hits.some(h => h.book === b));
+      const tools = `<div class="apThTools"><input type="search" class="apThQ" placeholder="${esc(I18N.t('Namen filtern …'))}" value="${esc(st.q)}" aria-label="${esc(I18N.t('Namen filtern …'))}">`
+        + ` <select class="apThSort" aria-label="${esc(I18N.t('Sortierung'))}">${[['n', 'nach Häufigkeit'], ['he', 'nach Alef-Bet'], ['de', 'nach Name (A–Z)'], ['first', 'nach erstem Vorkommen']].map(([k, l]) => `<option value="${k}"${st.sort === k ? ' selected' : ''}>${esc(I18N.t(l))}</option>`).join('')}</select>`
+        + ` <span class="apThParts">${[['', 'Tanach']].concat(PARTS).map(([k, l]) => `<button type="button" class="apThPart" aria-pressed="${st.part === k && !st.book}" data-part="${k}">${esc(I18N.t(l))}</button>`).join('')}</span>`
+        + ` <select class="apThBookSel" aria-label="${esc(I18N.t('Buch'))}"><option value="">${esc(I18N.t('alle Bücher'))}</option>${booksIn.map(b => `<option value="${esc(b)}"${st.book === b ? ' selected' : ''}>${esc(bookName(b))}</option>`).join('')}</select></div>`;
       box.innerHTML = `<div class="apThRes"><button type="button" class="apThBack">← ${esc(I18N.t('Zurück'))}</button> <b title="${esc('SDBH: ' + nm.en)}">${esc(nm.de)}</b> <small class="muted">${esc(I18N.t('{} Namen', groups.size.toLocaleString(I18N.loc)))} · ${esc(I18N.t('{} Wörter in {} Versen', hits.length.toLocaleString(I18N.loc), nVerses(hits).toLocaleString(I18N.loc)))}</small>`
+        + tools
         + (kinds.length > 1 ? `<div class="apThSubs apThKinds"><button type="button" class="apThKind" aria-pressed="${!st.kind}" data-kind="">${esc(I18N.t('Alle'))}</button>${KINDS.filter(([k]) => kindN.get(k)).map(([k, l]) => `<button type="button" class="apThKind" aria-pressed="${st.kind === k}" data-kind="${k}">${esc(I18N.t(l))} <small>${kindN.get(k).toLocaleString(I18N.loc)}</small></button>`).join('')}</div>` : '')
         + (subs.length > 1 ? `<div class="apThSubs"><button type="button" class="apThSub" aria-pressed="${!st.sub}" data-sub="">${esc(I18N.t('Alle'))}</button>${subs.map(([c, n]) => `<button type="button" class="apThSub" aria-pressed="${st.sub === c}" data-sub="${esc(c)}" title="${esc('SDBH: ' + TH.name(c).en)}">${esc(TH.name(c).de)} <small>${n.toLocaleString(I18N.loc)}</small></button>`).join('')}</div>` : '')
-        + `<div class="apThWords">${shown.map(([k, n]) => { const w = word(k), G = groups.get(k); return `<button type="button" class="apChip apThWord" aria-pressed="${st.strong === k}" data-strong="${esc(k)}"${G && G.strongs.size > 1 ? ` title="${esc(I18N.t('zusammengeführt: {}', [...G.strongs].join(', ')))}"` : ''}><bdi lang="he" dir="rtl">${esc(w.he)}</bdi> ${esc(w.de)} <small class="muted">${n.toLocaleString(I18N.loc)}</small></button>`; }).join('')}${words.length > shown.length ? `<button type="button" class="apThMore">${esc(I18N.t('+{} weitere', words.length - shown.length))}</button>` : ''}</div>`
+        + `<div class="apThWords">${words.length ? '' : `<span class="muted">${esc(I18N.t('Keine Treffer.'))}</span>`}${shown.map(([k, n]) => { const w = word(k), G = groups.get(k); return `<button type="button" class="apChip apThWord" aria-pressed="${st.strong === k}" data-strong="${esc(k)}"${G && G.strongs.size > 1 ? ` title="${esc(I18N.t('zusammengeführt: {}', [...G.strongs].join(', ')))}"` : ''}><bdi lang="he" dir="rtl">${esc(w.he)}</bdi> ${esc(w.de)} <small class="muted">${n.toLocaleString(I18N.loc)}</small></button>`; }).join('')}${words.length > shown.length ? `<button type="button" class="apThMore">${esc(I18N.t('+{} weitere', words.length - shown.length))}</button>` : ''}</div>`
         + (sel ? `<div class="apThSel2"><b>${esc(word(st.strong).de)}</b>${selPlace != null ? ` <button type="button" class="apThMap" data-i="${selPlace}" title="${esc(I18N.t('Ort auf der Karte zeigen'))}">${esc(I18N.t('Auf Karte zeigen'))}</button>` : ''} <small class="muted">${esc(I18N.t('{} Wörter in {} Versen', sel.length.toLocaleString(I18N.loc), nVerses(sel).toLocaleString(I18N.loc)))}</small></div>${refs(sel)}`
           : inSub.length <= 150 ? refs(inSub) : `<p class="muted apThHint">${esc(I18N.t('Wähle ein Wort, um seine Stellen zu sehen.'))}</p>`)
         + '</div>';
@@ -4142,10 +4156,16 @@
       const f = box._thState; if (!f) return;
       const sb = e.target.closest('.apThSub'); if (sb) { f.st.sub = sb.dataset.sub; f.st.strong = ''; f.st.more = false; f.render(); return; }
       const w = e.target.closest('.apThWord'); if (w) { f.st.strong = f.st.strong === w.dataset.strong ? '' : w.dataset.strong; f.render(); return; }
+      const pt = e.target.closest('.apThPart'); if (pt) { f.st.part = pt.dataset.part; f.st.book = ''; f.st.strong = ''; f.st.more = false; f.render(); return; }
       const kd = e.target.closest('.apThKind'); if (kd) { f.st.kind = kd.dataset.kind; f.st.strong = ''; f.st.more = false; f.render(); return; }
       const mp = e.target.closest('.apThMap'); if (mp) { if (!mapUI.BM) return; if ($('#mapPanel').hidden) mapUI.mapOpen(); const i = +mp.dataset.i; requestAnimationFrame(() => requestAnimationFrame(() => mapUI.mapSelect(i, true))); return; }
       const mo = e.target.closest('.apThMore'); if (mo) { f.st.more = true; f.render(); }
     }); }
+    if (!box.dataset.thWired2) { box.dataset.thWired2 = '1';
+      box.addEventListener('input', e => { const f = box._thState, q = e.target.closest('.apThQ'); if (!f || !q) return; f.st.q = q.value; f.st.more = false; f.render();
+        const n = box.querySelector('.apThQ'); if (n) { n.focus(); n.setSelectionRange(n.value.length, n.value.length); } });
+      box.addEventListener('change', e => { const f = box._thState; if (!f) return; const so = e.target.closest('.apThSort'), bs = e.target.closest('.apThBookSel');
+        if (so) { f.st.sort = so.value; f.render(); } else if (bs) { f.st.book = bs.value; f.st.strong = ''; f.st.more = false; f.render(); } }); }
     box._thState = { st, render };
   }
   function apRender() {
