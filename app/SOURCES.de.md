@@ -274,7 +274,7 @@ Tosefta nach der Wiener Handschrift (Österreichische Nationalbibliothek, Cod. h
 
 Die Wortkarten der Wiener Tosefta in allen sechs Ordnungen (`tosefta-morph/`) zeigen eigene, kontextuell geprüfte Grammatikvorschläge und getrennt davon die Belege der Akademie für die hebräische Sprache (Maʾagarim). Grammatikverweise beziehen sich auf M. H. Segal, *A Grammar of Mishnaic Hebrew*, und Miguel Pérez Fernández, *An Introductory Grammar of Rabbinic Hebrew*. Bei Bibelparallelen sind Analysen der [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Lemma-Tabelle](https://github.com/openscriptures/HebrewLexicon)) an die belegte Wortform und Segmentierung angepasst. Zum Prüfstand siehe `tools/tosefta/README.md`.
 
-### Jeruschalmi – Seraim und Moed
+### Jeruschalmi – Seraim, Moed und Naschim
 
 Die Wortkarten ergänzen die Angaben von Maʾagarim um eigene, maschinell und mit KI erstellte Grammatikvorschläge und deutsche Kurzglossen. Die Zuordnung gilt für die punktierte Sefaria-Textfassung mit dem im jeweiligen Datensatz gespeicherten SHA-256-Wert. Vorangestellte Mischna-Texte und Überschriften bleiben ausgenommen.
 
@@ -303,6 +303,19 @@ Die Wortkarten ergänzen die Angaben von Maʾagarim um eigene, maschinell und mi
 | Megilla 1–4 | 194 | 18.136 | `yerushalmi-context/megillah.js` |
 | Moed Katan 1–3 | 137 | 11.650 | `yerushalmi-context/moed-katan.js` |
 | Chagiga 1–3 | 126 | 12.636 | `yerushalmi-context/chagigah.js` |
+| Jewamot 1–16 | 495 | 38.095 | `yerushalmi-context/yevamot.js` |
+| Ketubbot 1–13 | 396 | 32.081 | `yerushalmi-context/ketubot.js` |
+| Nedarim 1–11 | 252 | 16.141 | `yerushalmi-context/nedarim.js` |
+| Nasir 1–9 | 250 | 19.813 | `yerushalmi-context/nazir.js` |
+| Sota 1–9 | 308 | 22.906 | `yerushalmi-context/sotah.js` |
+| Gittin 1–9 | 274 | 21.317 | `yerushalmi-context/gittin.js` |
+| Kidduschin 1–4 | 286 | 25.773 | `yerushalmi-context/kiddushin.js` |
+
+Naschim umfasst 176.126 Wortpositionen in den Diskussionen der sieben Traktate. Zehn Halachot in Jewamot enthalten in dieser Fassung nur Mischna-Text. Ketubbot 4,5 ist leer. An 150.211 Positionen gibt es einen Verweis auf Maʾagarim, davon 99.781 auf einen lexikalischen Eintrag.
+
+Von den 26.639 zur Nachprüfung markierten Positionen in Naschim haben 3.929 ausdrücklich offene Angaben zur Grammatik oder Bedeutung. 74 getrennt geschriebene Wörter und Zahlen belegen 165 Positionen. Bei 35 Wortpositionen wurde der Zusammenhang in 14 Wörterbuchstellen bei Sokoloff am Scan geprüft. Weitere 1.176 Positionen tragen ungeprüfte OCR-Suchhinweise.
+
+Die Karten unterscheiden zum Beispiel in Jewamot 1,1,2 das maskuline יְבָמָהּ mit Possessivsuffix („ihr Schwager“) vom femininen יְבָמָה in 1,1,10. In Sota steht dieselbe Form מַשְׁקֶה in 1,1,6 für „lässt trinken“ und in 5,2,6 für „Flüssigkeit“.
 
 In Moed enthält die verwendete Ausgabe 225.844 Wortpositionen in den Diskussionen von zwölf Traktaten. Schabbat 21–24 enthält in dieser Textfassung ausschließlich Mischna-Text. Die vier Kapitel haben deshalb keine zusätzlichen Grammatikkarten. Auf 194.025 Positionen verweist Safran auf Maʾagarim. Davon betreffen 123.956 einen lexikalischen Eintrag. Übrige Verweise können auch Zitate, Abkürzungen oder Sprachhinweise sein.
 

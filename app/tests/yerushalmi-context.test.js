@@ -12,7 +12,8 @@ for (const file of [
   ...['berakhot', 'peah', 'demai', 'kilayim', 'sheviit', 'terumot', 'maasrot',
     'maaser-sheni', 'challah', 'orlah', 'bikkurim',
     'shabbat', 'eruvin', 'pesachim', 'shekalim', 'yoma', 'sukkah', 'beitzah',
-    'rosh-hashanah', 'taanit', 'megillah', 'moed-katan', 'chagigah'].flatMap(slug => [
+    'rosh-hashanah', 'taanit', 'megillah', 'moed-katan', 'chagigah',
+    'yevamot', 'ketubot', 'nedarim', 'nazir', 'sotah', 'gittin', 'kiddushin'].flatMap(slug => [
     `yerushalmi-maagarim/${slug}.js`, `yerushalmi-context/${slug}.js`
   ])
 ]) {
@@ -201,7 +202,14 @@ for (const [tractate, sections, halakhot, chapters] of [
   ['Taanit', 205, 40, [4112, 3958, 2530, 7465]],
   ['Megillah', 194, 38, [10039, 1991, 2647, 3459]],
   ['Moed Katan', 137, 24, [2970, 1019, 7661]],
-  ['Chagigah', 126, 23, [3530, 5329, 3777]]
+  ['Chagigah', 126, 23, [3530, 5329, 3777]],
+  ['Yevamot', 495, 133, [3700, 2611, 2337, 3855, 1523, 1848, 1852, 4561, 1025, 2977, 2148, 2366, 2697, 512, 2274, 1809]],
+  ['Ketubot', 396, 120, [3906, 2936, 3029, 3833, 3061, 1401, 2060, 1581, 2754, 1142, 1866, 2198, 2314]],
+  ['Nedarim', 252, 94, [1894, 807, 1965, 1497, 1024, 2165, 840, 1218, 1264, 1702, 1765]],
+  ['Nazir', 250, 55, [1808, 2028, 1663, 1747, 1939, 3872, 3301, 1412, 2043]],
+  ['Sotah', 308, 73, [4245, 2323, 2676, 943, 2755, 915, 2364, 2640, 4045]],
+  ['Gittin', 274, 75, [3006, 1592, 2126, 2745, 3794, 1821, 1990, 2000, 2243]],
+  ['Kiddushin', 286, 43, [12454, 4041, 4932, 4346]]
 ]) {
   test(tractate + ' covers all discussion words and preserves Maagarim links', () => {
     checkCoverage(window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + tractate], sections, halakhot, chapters);
@@ -278,4 +286,48 @@ test('Rosh Hashanah keeps the two reader positions of a word divided by a zero-w
   assert.match(month.note, /Sokoloff S. 84.*Satzbeleg/);
   assert.doesNotMatch(month.note, /Suchhinweis/);
   assert.ok(!at(3, 9, 'יָרְחָא', rh, 1, 4).analyses.some(a => a.method === 'grammar'));
+});
+
+test('Nashim uses both the pointing and the sentence to distinguish readings', () => {
+  for (const [tractate, ch, hal, sec, pos, word, gloss] of [
+    ['Yevamot', 1, 1, 2, 29, 'יְבָמָהּ', 'ihr Schwager'],
+    ['Yevamot', 1, 1, 10, 29, 'יְבָמָה', 'Schwägerin in Leviratsbindung'],
+    ['Ketubot', 1, 1, 9, 87, 'מְנָה', 'Mine (100 Dinar)'],
+    ['Ketubot', 5, 6, 5, 150, 'מָנָה', 'Mana'],
+    ['Ketubot', 3, 1, 7, 79, 'הַמּוֹצִיא', 'verleumdet'],
+    ['Ketubot', 8, 8, 2, 2, 'הַמּוֹצִיא', 'tätigt'],
+    ['Ketubot', 8, 8, 2, 3, 'יְצִיאוֹת', 'Aufwendungen'],
+    ['Ketubot', 13, 8, 2, 2, 'הַמּוֹצִיא', 'legt vor'],
+    ['Nedarim', 1, 1, 2, 14, 'נֶדֶר', 'Gelübde'],
+    ['Nedarim', 1, 1, 12, 3, 'נָדַר', 'er legte ein Gelübde ab'],
+    ['Nazir', 3, 5, 2, 8, 'נָזַר', 'er gelobte das Nasiräat'],
+    ['Nazir', 9, 1, 4, 31, 'נֵזֶר', 'Weihe'],
+    ['Sotah', 1, 1, 6, 60, 'מַשְׁקֶה', 'lässt trinken'],
+    ['Sotah', 3, 2, 2, 3, 'מַשְׁקָהּ', 'lässt sie trinken'],
+    ['Sotah', 5, 2, 6, 12, 'מַשְׁקֶה', 'Flüssigkeit'],
+    ['Gittin', 1, 1, 2, 17, 'בְּפָנַיי', 'in meiner Gegenwart'],
+    ['Gittin', 1, 1, 3, 68, 'כָּתַב', 'er schrieb'],
+    ['Gittin', 2, 3, 2, 109, 'כְּתָב', 'Schrift'],
+    ['Kiddushin', 1, 1, 32, 33, 'עֶבֶד', 'Sklave'],
+    ['Kiddushin', 1, 2, 3, 17, 'עֲבַד', 'er tat, handelte']
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + tractate];
+    assert.equal(at(sec, pos, word, edition, ch, hal).analyses[0].gloss, gloss, tractate);
+  }
+});
+
+test('Nashim preserves split numbers and distinguishes dictionary evidence from OCR hints', () => {
+  const nazir = window.YERUSHALMI_BOOKS['Jerusalem Talmud Nazir'];
+  for (const [i, word] of ['ש', 'ס', 'ה'].entries()) {
+    const card = at(2, 16 + i, word, nazir, 1, 5);
+    assert.equal(card.status, 'partial');
+    assert.equal(card.analyses[0].gloss, '365');
+    assert.ok(card.analyses[0].note.includes('Teil ' + (i + 1) + ' von 3'));
+  }
+  const yevamot = window.YERUSHALMI_BOOKS['Jerusalem Talmud Yevamot'];
+  const needles = at(2, 31, 'מַחֲטִין', yevamot, 12, 5).analyses[0];
+  assert.equal(needles.gloss, 'Nadeln');
+  assert.match(needles.note, /Sokoloff S. 107.*Satzbeleg/);
+  assert.doesNotMatch(needles.note, /Suchhinweis/);
+  assert.ok(!at(2, 29, 'יְבָמָה', yevamot).analyses.some(a => a.method === 'grammar'));
 });
