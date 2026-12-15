@@ -54,28 +54,1330 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:6.15	לִישַׁנֵּי	שני	AVpj3ms	-	p	soll er weiter abweichen	Zwei Begründungen stehen zur Wahl. לישני ist in der rhetorischen Frage eine Verbform zu שני und bezeichnet ein erneutes Abweichen.
 2a:6.16	בָּהּ	ב	AR/Sp3fs	-	b	bei ihr	-
 2a:6.17	וְנֵיזִיל	ו/אזל	AC/Vqj3ms	-	V	und damit fortfahren	-
+2b:13.12	מְרַצָּה	רצה	HVprfsa	-	p	sie erwirkt Wohlgefallen	Vergleichsangabe aus Maʾagarim 31454 mit רצי HVprfsa.
 2b:17.7	דְמִינַּכְרָא	ד/נכר	ATr/Virfsa	-	a	die erkennbar ist	Das Partizip stimmt mit מחשבה überein. Zuvor steht dieselbe Form nach דלא.
+2b:18.4	מָלַק	מלק	HVqp3ms	-	p	er kniff dem Vogel den Nacken ab	-
 3a:2.13	דְּחַטַּאת	ד/חטאת	ATr/Ncfsc	-	c	dass es ein Sündopfer von	עוף ergänzt חטאת. Die Ausführung unterscheidet das Vogelsündopfer vom Brandopfer.
+3a:2.24	וּמִיצּוּי	ו/מיצוי	HC/Ncmsa	-	o	und das Auspressen des Blutes	-
+3a:16.5	לִירַצֵּי	רצי	AVpi3ms	-	p	es möge Wohlgefallen erwirken	-
+3a:19.5	לִירַצֵּי	רצי	AVpi3ms	-	p	es möge Wohlgefallen erwirken	-
+3a:20.2	וּפַר	ו/פר	HC/Ncmsa	-	s	und ein Stier	-
+3a:20.9	וּפַר	ו/פר	HC/Ncmsa	-	s	und ein Stier	-
+3b:4.13	דְּמַחְשָׁבָה	ד/מחשבה	HTr/Ncfsa	-	s	dass die Absicht	Vergleichsangabe aus Maʾagarim 17256 mit ד/מחשבה ATr/Ncfsa.
+3b:7.21	וּתְרַצֶּה	ו/רצה	HC/Vpi3fs	-	p	und sie soll Wohlgefallen erwirken	-
+3b:12.13	דְּמַחְשָׁבָה	ד/מחשבה	HTr/Ncfsa	-	s	dass die Absicht	-
+3b:12.16	תִּיפְּסֵל	פסל	AVii3fs	-	p	sie soll ungültig sein	-
+3b:14.9	חֲרֵבָה	חרב	HAafsa	-	Thema	ein trockenes Speisopfer	-
+5a:2.9	נִיתַּן	נתן	HVNp3ms	-	p	es wurde aufgetragen	-
+5a:2.13	בְּהוֹנוֹת	בהן	HNcfpa	-	B	Daumen und große Zehen	-
+5a:7.1	וּמְחוּסְּרֵי	ו/חסר	HC/VPrmpc	-	s	und diejenigen, denen noch etwas fehlt	-
+5a:8.3	אִיסּוּרָן	איסור	HNcmsc/Sp3fp	-	g	ihres Verbots	Vergleichsangabe aus Maʾagarim 307875 mit אסור HNcmsa.
+5a:10.9	אִיסּוּרָן	איסור	HNcmsc/Sp3fp	-	g	ihres Verbots	Vergleichsangabe aus Maʾagarim 307875 mit אסור HNcmsa.
+5a:12.18	בְּהוֹנוֹת	בהן	HNcfpa	-	g	der Daumen und großen Zehen	-
+5a:12.26	בְּהוֹנוֹת	בהן	HNcfpa	-	g	der Daumen und großen Zehen	-
+5a:15.11	בְּדָמָהּ	ב/דם	HR/Ncmsc/Sp3fs	-	b	in ihrem Blut	-
+5a:16.41	בְּדָמָהּ	ב/דם	HR/Ncmsc/Sp3fs	-	b	in ihrem Blut	-
+5a:16.42	וְלַקְרֵיב	ו/קרב	AC/Vai3ms	-	p	und er soll das Schuldopfer darbringen	-
+5a:16.45	לַיקְרֵב	קרב	AVai3ms	-	p	er soll darbringen	-
+5a:16.46	חַטָּאת	חטאת	HNcfsa	-	s	das Sündopfer	Subjekt zu ליקרב im zweiten Teil der Abfolge. Die Menachot-Liste nennt „Sündopfer, Sünde“.
+5b:4.23	כַּמְחוּסַּר	כ/חסר	HR/VPrmsc	-	Vergleich	wie eines, dessen Zeit noch fehlt	-
+5b:6.16	דְּחִדּוּשׁ	ד/חידוש	HTr/Ncmsa	-	y	dass es eine Sonderregel ist	-
+5b:6.22	נִפְגַּם	פגם	HVNp3ms	-	p	beschädigt wurde	-
+5b:11.13	מְלִיקָתָהּ	מליקה	HNcfsc/Sp3fs	-	y	das Abkneifen ihres Nackens	-
+5b:12.2	הֵשַׁבְתָּה	שוב	HVhp2ms	-	p	du hast eingewandt	Die Endung תה bezeichnet hier die zweite Person. Vergleichsangabe aus Maʾagarim 32186 mit שׁוב HVhp.
+5b:13.3	הֵשַׁבְתָּה״	שוב	HVhp2ms	-	p	du hast eingewandt	Die Endung תה bezeichnet hier die zweite Person.
+5b:15.6	סְפִיחִין	ספיח	HNcmpa	-	o	von selbst aufgegangenes Getreide	-
+5b:15.11	סְפִיחִין	ספיח	HNcmpa	-	s	von selbst aufgegangene Pflanzen	-
+5b:16.12	לִפְרוֹךְ	פרך	AVqi3ms	-	p	er könnte einwenden	-
+5b:18.12	וְתַתִּיר	ו/נתר	HC/Vhi3fs	-	p	und sie soll erlauben	-
+5b:19.7	מְפַטֵּם	פטם	HVprmsc	-	s	wer den Weihrauch mischt	Vergleichsangabe aus Maʾagarim 25456 mit פטם HVprmsa.
+5b:19.14	מְפַטֵּם	פטם	HVprmsa	-	s	der Mischer	-
+5b:20.2	פִּטּוּם	פיטום	HNcmsc	-	s	die Zubereitung	-
+5b:20.10	לְפִטּוּם	ל/פיטום	HR/Ncmsc	-	b	an der Zubereitung	Vergleichsangabe aus Maʾagarim 309551 mit ל/פטום HR/Ncmsa.
+5b:25.5	מִכְּלָלָן	מן/כלל	HR/Ncmsc/Sp3fp	-	b	von der für sie geltenden Regel	-
+6a:11.8	מִכְּלָלָן	מן/כלל	HR/Ncmsc/Sp3fp	-	b	von der für sie geltenden Regel	-
+6a:12.23	אִשְׁתְּרוֹיֵי	שרי	AVic	-	I	ausdrücklich zugelassen	Verstärkender Infinitiv vor אשתרי.
+6a:14.15	מוּמָהּ	מום	HNcmsc/Sp3fs	-	s	ihr Makel	-
+6a:16.1	מִ״כֹּל	מן/כל	HR/Ncmsc	-	q	aus „alles“	-
+6a:17.3	מִ״מַּשְׁקֵה	מן/משקה	HR/Ncmsc	-	q	aus „Getränk“	-
+6a:17.14	דֻּמְיָא	דומיא	ANcfsd	-	Vergleich	ähnlich wie	-
+6a:17.15	דְּעׇרְלָה	ד/ערלה	ATr/Ncfsa	-	Vergleich	der Früchte der ersten drei Jahre	דומיא führt den Vergleich mit Orla und Mischsaat im Weinberg ein.
+6a:17.24	תִּתַּכְשַׁר	כשר	AVii3fs	-	p	sie möge als gültig gelten	-
+6a:18.14	דֻּמְיָא	דומיא	ANcfsd	-	Vergleich	ähnlich wie	-
+6a:18.24	אֵימָא	אמר	AVqv2ms	-	v	nimm an	Einleitung der möglichen Folgerung.
+6a:18.25	תִּתַּכְשַׁר	כשר	AVii3fs	-	p	sie möge als gültig gelten	-
+6b:1.29	תִּתַּכְשַׁר	כשר	AVii3fs	-	p	sie möge als gültig gelten	-
+6b:9.6	הֶכְשֵׁירָא	הכשירא	ANcmsd	-	o	eine Zulassung	-
+6b:9.13	הֶכְשֵׁירָא	הכשירא	ANcmsd	-	o	eine Zulassung	-
+6b:15.2	אַ״זֹּאת	א/זאת	AR/Pdxfs	-	b	auf „dies“	א schließt die Schriftstelle an סמיך an.
+6b:22.11	קְמִיצַת	קמיצה	HNcfsc	-	s	die Entnahme einer Handvoll durch	-
+6b:22.24	קְמִיצַת	קמיצה	HNcfsc	-	s	die Entnahme einer Handvoll durch	-
+6b:22.25	פְּסוּלִין	פסול	HAampa	-	g	der zum Dienst Untauglichen	Gemeint sind diejenigen, die den Griff ins Mehl ausführen. Die Menachot-Liste nennt „ungültig“.
+7a:4.6	לְבִיסָא	ל/ביסא	AR/Ncfsd	-	b	in eine Schüssel	Vergleichsangabe aus Maʾagarim 4394 mit בסא HNcmsa.
+7a:5.1	וּמִקְמָץ	ו/קמץ	AC/Vqc	-	I	und eine Handvoll entnehmen	-
+7a:5.7	לְבִיסָא	ל/ביסא	AR/Ncfsd	-	b	in eine Schüssel	Vergleichsangabe aus Maʾagarim 4394 mit בסא HNcmsa.
+7a:6.21	וּמְנִיד	ו/נוד	AC/Varmsa	-	p	und er bewegt es	-
+7a:7.31	אֲבִימִי	אבימי	ANp	-	n	Awimi	-
+7a:8.10	טָאבֵי	טב	AAampa	-	a	tüchtige	Verstärkt קולפי „Schläge“.
+7a:9.3	אִיתְעֲקַרָא	עקר	AVip3fs	-	p	sie war ihm entfallen	Feminine Form zu מסכתא. Daneben die kürzere Lesart איתעקר.
+7a:12.5	הוּצְרַכְתָּה	צרך	HVHp2ms	-	p	du hättest nötig	Vergleichsangabe aus Maʾagarim 28110 mit צרך.
+7a:15.6	לִקְמוֹץ	ל/קמץ	HR/Vqc	-	I	eine Handvoll zu entnehmen	Vergleichsangabe aus Maʾagarim 29159 mit קמץ HVqc.
+7b:4.5	קוֹמֵץ	קמץ	HVqrmsa	-	p	er entnimmt eine Handvoll	-
+7b:4.12	בְּסִילּוּק	ב/סילוק	HR/Ncmsc	-	b	beim Entfernen	Vergleichsangabe aus Maʾagarim 307493 mit סלוק HNcmsa.
 7b:6.9	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor כֵּלִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+7b:10.22	מְסַפֵּיג	ספג	HVprmsa	-	p	er wischt das Blut auf	Vergleichsangabe aus Maʾagarim 22366 mit ספג HVpr.
+7b:13.8	מְסַפֵּיג	ספג	HVprmsa	-	p	er wischt das Blut auf	-
+7b:15.25	מִשֶּׁהִזָּה	מן/ש/נזה	HR/Tr/Vhp3ms	-	D	nachdem er gesprengt hat	Vergleichsangabe aus Maʾagarim 19986 mit נזי HVhp3ms.
+7b:16.7	וּמִשֶּׁגָּמַר	ו/מן/ש/גמר	HC/R/Tr/Vqp3ms	-	D	und nachdem er beendet hat	-
+7b:16.8	הַזָּאָתוֹ	הזאה	HNcfsc/Sp3ms	-	o	seine Besprengung	Objekt zu גמר.
+7b:16.11	דְּשִׁירַיִם	ד/שיריים	HTr/Ncmda	-	s	dass die Reste	-
+7b:17.9	וּמִשֶּׁיָּצְאָה	ו/מן/ש/יצא	HC/R/Tr/Vqp3fs	-	D	und sobald sie ausgetreten ist	-
+7b:17.10	הַזָּאָה	הזאה	HNcfsa	-	s	die Sprengflüssigkeit	Subjekt zu יצאה und נתזה.
+7b:18.4	מִלְּהַזּוֹת	מן/ל/נזה	HR/R/Vhc	-	I	mit dem Sprengen	Vergleichsangabe aus Maʾagarim 19986 mit נזי HVhc.
+7b:21.6	כְּפוֹרֵי	כפור	HNcmpc	-	q	Schalen aus	-
+8a:1.23	בְּסִילּוּק	ב/סילוק	HR/Ncmsc	-	b	beim Entfernen	Vergleichsangabe aus Maʾagarim 307493 mit סלוק HNcmsa.
+8a:6.6	בְּרִיר	ברר	AVqsmsa	-	p	bestimmt ist	Bezieht sich auf den auszusondernden Opferanteil.
+8a:6.11	בְּרִיר	ברר	AVqsmsa	-	p	bestimmt ist	Bezieht sich auf den auszusondernden Opferanteil.
+8a:8.34	חֳצֵיהוּ	חצה	HVqv2ms/Sp3ms	-	p	teile es in zwei Hälften	-
+8a:9.13	וְחוֹצֵהוּ	ו/חצה	HC/Vqrmsa/Sp3ms	-	p	und er halbiert es	Vergleichsangabe aus Maʾagarim 11305 mit ו/חצי HC/Vqrmsa.
+8b:9.11	בְּסִילּוּק	ב/סילוק	HR/Ncmsc	-	b	beim Entfernen	Vergleichsangabe aus Maʾagarim 307493 mit סלוק HNcmsa.
+9a:12.16	אִישְׁתְּיַיר	שייר	AVip3ms	-	p	übrig blieb	-
+9a:12.19	דְּאִישְׁתְּיַיר	ד/שייר	ATr/Vip3ms	-	p	wo etwas übrig blieb	-
+10a:2.4	על	על	HR	-	r	auf	Lesart ohne verbindendes ו.
+10a:3.13	נִתְקַנֵּחַ	קנח	HVDp3ms	-	p	es wurde abgewischt	Vergleichsangabe aus Maʾagarim 29238 mit קנח HVtp3ms.
+10a:4.9	נִתְקַנֵּחַ	קנח	HVDp3ms	-	p	es wurde abgewischt	Vergleichsangabe aus Maʾagarim 29238 mit קנח HVtp3ms.
+10a:5.13	יְמָנִית	ימני	HAafsa	-	q	„rechte“	Vergleichsangabe aus Maʾagarim 13437 mit ימני HNcmsa.
+10a:10.5	יְמָנִית	ימני	HAafsa	-	a	rechte	-
+10a:10.6	דְּעָנִי	ד/עני	ATr/Aamsa	-	g	des Armen	Zu den zuvor genannten Körperteilen.
+10a:16.3	דבר	דבר	HNcmsa	-	y	eine Handlung	Lesart ohne ד.
+10b:7.23	תִּתַּכְשַׁר	כשר	AVii3fs	-	p	sie möge als gültig gelten	-
+11a:2.15	אֵימָא	אמר	AVqv2ms	-	v	nimm an	Leitet תתכשר ein.
+11a:2.16	תִּתַּכְשַׁר	כשר	AVii3fs	-	p	sie möge als gültig gelten	-
+11a:3.20	אֵימָא	אמר	AVqv2ms	-	v	nimm an	Leitet תתכשר ein.
+11a:3.21	תִּתַּכְשַׁר	כשר	AVii3fs	-	p	sie möge als gültig gelten	-
+11a:7.2	לְהַשְׁווֹת	ל/שוה	HR/Vhc	-	I	um glattzustreichen	-
+11a:7.4	קוֹמֵץ	קמץ	HVqrmsa	-	p	er entnimmt eine Handvoll	-
+11a:16.6	בְּדַפְנֵיהּ	ב/דפנא	AR/Ncfsc/Sp3ms	-	b	an seiner Wand	-
+11a:22.25	לִיפְּסִיל	פסל	AVii3ms	-	p	es werde ungültig	-
+11b:2.15	קוֹמֵץ	קומץ	HNcmsa	-	z	eine Handvoll	Die Gegenüberstellung mit zwei Körnern meint das Maß an Weihrauch.
+11b:3.17	דְּאִיקְּבַעָה	ד/קבע	ATr/Vip3fs	-	p	der festgelegt wurde	Gemeint ist der dem Speisopfer zugeordnete Weihrauch.
+11b:12.4	דִּבְרִיר	ד/ברר	ATr/Vqsmsa	-	p	dass er bestimmt ist	-
+12a:8.16	דְּאוֹתָן	ד/אותו	HTr/Pdxmp	-	h	dass jene	Vergleichsangabe aus Maʾagarim 3305 mit את HNcmsa.
+12a:8.21	דְּתִיהַנֵּי	ד/הני	ATr/Vai3fs	-	p	ob sie wirksam sei	-
+12a:9.1	ולפקינהו	ו/ל/נפק	AC/R/Vac/Sp3mp	-	I	und sie auszunehmen	Zwei Schreibungen für die Aufhebung der Haftung wegen Veruntreuung von Heiligem.
+12a:9.2	וּלְאַפֹּקִינְהוּ	ו/ל/נפק	AC/R/Vac/Sp3mp	-	I	und sie auszunehmen	Zwei Schreibungen für die Aufhebung der Haftung wegen Veruntreuung von Heiligem.
+12b:1.3	אַשִּׁירַיִם	א/שיריים	AR/Ncmda	-	b	hinsichtlich der Reste	-
+12b:3.9	מִקּוּמְצָהּ	מן/קומץ	HR/Ncmsc/Sp3fs	-	b	von ihrer Handvoll	-
+12b:3.11	בְּשִׁירַיִם	ב/שיריים	HR/Ncmda	-	b	bei den Resten	-
+12b:6.1	וְאִיכְּפֵל	ו/כפל	AC/Vip3ms	-	p	und er bemühte sich eigens	-
+12b:7.13	נִפְרְסָה	פרס	HVNp3fs	-	p	sie zerbrach	-
+12b:7.16	חַלּוֹתֶיהָ	חלה	HNcfpc/Sp3fs	-	s	ihre Brote	-
+12b:8.5	גַּוַּואי	גוואי	AD	-	R	drinnen	-
+12b:8.18	נִפְרְסָה	פרס	HVNp3fs	-	p	sie zerbrach	-
+12b:11.10	נִפְרְסָה	פרס	HVNp3fs	-	p	sie zerbrach	-
+12b:11.16	נִפְרְסָה	פרס	HVNp3fs	-	p	sie zerbrach	-
+13a:1.9	שאין	ש/אין	HTr/Tn	-	m	was man sonst nicht	Die Variante ש allein ergibt die gegenteilige Aussage. Vergleichsangabe aus Maʾagarim 1323 mit ש/אין HTr/Ncmsa.
+13a:4.13	אוֹרְחֵיהּ	אורחא	ANcfsc/Sp3ms	-	F	üblich	כי אורחיה bedeutet „wie üblich“, hier verneint.
+13a:4.14	קָמְחַשֵּׁב	קא/חשב	AT/Vprmsa	-	p	er fasst die Absicht	-
+13a:5.5	אוֹרְחֵיהּ	אורחא	ANcfsc/Sp3ms	-	F	üblich	Teil der Wendung כי אורחיה.
+13a:5.6	קָמְחַשֵּׁב	קא/חשב	AT/Vprmsa	-	p	er fasst die Absicht	-
+13a:5.7	וּבְהַאי	ו/ב/האי	AC/R/Pdxms	-	b	und in diesem Fall	-
+13a:5.12	אֵימָא	אמר	AVqv2ms	-	v	nimm an	Einleitung der möglichen Folgerung.
+13a:5.13	לִצְטָרֵף	צרף	AVii3ms	-	p	es möge zusammengerechnet werden	-
 13b:3.4	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor בְּזִיכֵי. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 13b:4.17	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor בְּזִיכֵי. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+13b:4.20	דְּמִינַהּ	ד/מין	ATr/Ncmsc/Sp3fs	-	y	die von derselben Art sind	Das Suffix steht vor der wechselseitigen Angabe דהדדי.
+13b:4.24	מְפַגְּלִי	פגל	AVprmpa	-	p	sie machen zum Piggul	-
+13b:5.20	שִׁינְּתָה	שנה	HVpp2ms	-	p	du hast einen Unterschied gemacht	Frage an den Lehrer in der zweiten Person.
+13b:6.6	בְּעִיכּוּב	ב/עיכוב	HR/Ncmsc	-	b	unter den Voraussetzungen für die Gültigkeit	Vergleichsangabe aus Maʾagarim 309375 mit עכוב HNcmsa.
+13b:7.24	אִיקְּבַעוּ	קבע	AVip3mp	-	p	sie wurden festgelegt	-
+13b:10.2	קוֹמֵץ	קמץ	HVqrmsa	-	s	wer eine Handvoll entnimmt	-
+13b:12.14	כֻּרְחָיךְ	כורח	HNcmpc/Sp2ms	-	F	zwangsläufig	Mit על als feste Wendung.
+13b:12.31	כֻּרְחָיךְ	כורח	HNcmpc/Sp2ms	-	F	zwangsläufig	Mit על als feste Wendung.
+13b:12.35	הוֹלָכָה	הולכה	HNcfsa	-	Vergleich	das Hintragen	-
+13b:16.14	נִתְפַּגֵּל	פגל	HVDp3ms	-	p	wurde zu Piggul	-
+14a:12.10	מִיפַּגַּל	פגל	AVirmsa	-	p	wird zu Piggul	-
+14a:13.3	לְאִפַּגּוֹלֵי	ל/פגל	AR/VPc	-	I	damit das Fleisch zu Piggul wird	-
+14a:13.16	מִיפַּגַּל	פגל	AVirmsa	-	p	wird zu Piggul	-
+14a:13.25	דְּפִיגֵּל	ד/פגל	HTr/Vpp3ms	-	p	dass er zu Piggul machte	-
+14a:13.28	פִּיגֵּל	פגל	HVpp3ms	-	p	er machte zu Piggul	-
+14a:15.10	מִיפַּגַּל	פגל	AVirmsa	-	p	wird zu Piggul	-
+14b:1.1	מִיפַּגְּלִי	פגל	AVirmpa	-	p	sie werden zu Piggul	-
 14b:2.11	גּוּף	גוף	HNcmsa	-	y	Einheit	גוף אחד bezeichnet die Zusammengehörigkeit der beiden Teile. Die Gegenposition lautet שני גופין.
 14b:2.17	גּוּף	גוף	HNcmsa	-	y	Einheit	גוף אחד bezeichnet die Zusammengehörigkeit der beiden Teile. Die Gegenposition lautet שני גופין.
 14b:3.5	גּוּף	גוף	HNcmsa	-	y	Einheit	גוף אחד bezeichnet die Zusammengehörigkeit der beiden Teile. Die Gegenposition lautet שני גופין.
+14b:6.14	דִּמְרַחֲקָן	ד/רחק	ATr/Vqrfpa	-	a	die voneinander entfernt sind	-
+15a:2.12	דְּהַצִּיץ	ד/ה/ציץ	HTr/Td/Ncmsa	-	s	dass das Stirnblatt	-
+15a:5.14	הַסְּדָרִין	ה/סדר	HTd/Ncmpa	-	B	den Reihen	-
+15a:11.28	דלחם	ד/לחם	HTr/Ncmsa	-	g	des Brots	Variante mit ד nach גלל.
+15a:11.32	דכבשים	ד/כבש	HTr/Ncmpa	-	g	der Lämmer	Variante mit ד nach גלל.
+15a:11.37	דלחם	ד/לחם	HTr/Ncmsa	-	g	des Brots	Variante mit ד nach גלל.
+15a:12.11	מִפַּגְּלָא	פגל	AVirfsa	-	p	wird zu Piggul	-
+15a:12.12	תּוֹדָה	תודה	HNcfsa	-	s	das Dankopfer	Subjekt von מפגלא.
+15a:12.29	לִיפַּגְּלִי	פגל	AVii3mp	-	p	sie sollten zu Piggul werden	-
+15a:13.24	מִיפַּגְּלָא	פגל	AVirfsa	-	p	sie wird zu Piggul	-
+15a:14.8	מִצְטָרְפָה	צרף	AVirfsa	-	p	sie wird mitgerechnet	-
+15a:14.9	תּוֹדָה	תודה	HNcfsa	-	s	das Dankopfer	Subjekt von מצטרפה.
+15a:15.18	מִתְפַּגֵּל	פגל	HVtrmsa	-	p	wird zu Piggul	-
+15a:15.26	יִתְפַּגֵּל	פגל	HVti3ms	-	p	er zu Piggul werde	-
+15b:2.4	קַנְבּוֹס	קנבוס	HNcmsa	-	o	Hanf	Vergleichsangabe aus Maʾagarim 29203 mit קנביס HNcmsa.
+15b:2.5	וְלוּף	ו/לוף	HC/Ncmsa	-	o	und die Lufpflanze	-
+15b:2.12	קַנְבּוֹס	קנבוס	HNcmsa	-	e	mit Hanf	-
+15b:2.13	וְלוֹף	ו/לוף	HC/Ncmsa	-	e	und der Lufpflanze	-
+15b:2.18	גַּבֵּיהֶם	גב	HNcmpc/Sp3mp	-	F	über ihnen	-
+15b:5.17	מִתְפַּגֵּל	פגל	HVtrmsa	-	p	wird zu Piggul	-
+15b:5.25	יִתְפַּגֵּל	פגל	HVti3ms	-	p	er zu Piggul werde	-
+15b:6.7	גַּוְנָא	גוונא	ANcmsd	-	Vergleich	Art	-
+15b:7.4	קַנְבּוֹס	קנבוס	HNcmsa	-	o	Hanf	Vergleichsangabe aus Maʾagarim 29203 mit קנביס HNcmsa.
+15b:7.5	וָלוּף	ו/לוף	HC/Ncmsa	-	o	und die Lufpflanze	-
+15b:8.4	אַתּוֹדָה	א/תודה	AR/Ncfsa	-	b	auf das Dankopfer bezogen	-
+15b:15.28	וְלוּגּוֹ	ו/לוג	HC/Ncmsc/Sp3ms	-	s	und sein Log Öl	Das Hohlmaß steht für die zugehörige Ölmenge. Die Menachot-Liste nennt „Log (Hohlmaß)“.
+15b:15.29	מִיכָּן	מכאן	HD	-	D	von jetzt an	-
+15b:16.12	לְשַׁנּוֹתוֹ	ל/שנה	HR/Vpc/Sp3ms	-	I	um es umzuwidmen	Vergleichsangabe aus Maʾagarim 33356 mit שׁני HVpc.
+16a:16.25	פַּיגּוֹלֵי	פגל	AVpc	-	I	die Piggulabsicht zu fassen	-
+16a:17.32	פַּגּוֹלֵי	פגל	AVpc	-	I	die Piggulabsicht zu fassen	-
+16b:3.4	כְּהַרְצָאַת	כ/הרצאה	HR/Ncfsc	-	Vergleich	wie die Annahme	-
+16b:6.9	לְפַגּוֹלֵי	ל/פגל	AR/Vpc	-	I	um Piggul zu bewirken	-
+16b:6.10	מְרַצֵּי	רצי	AVprmsa	-	p	er wirkt die Annahme	-
+17a:7.4	עֲנִי	עני	AVqp3ms	-	v	hat er geantwortet	Frage, ob der Lehrer im Namen Raws sprach.
+17a:7.5	מָרִי	מר	ANcmsc/Sp1cs	-	s	mein Herr	Höfliche Anrede in der Frage Abajes.
+17a:10.6	אַבְלַע	בלע	AVap3ms	-	p	er ließ nebenbei einfließen	-
+17a:14.11	אַתְנְיוּהּ	תני	AVap3mp/Sp3ms	-	p	sie lehrten ihn	Die Überlieferer haben ihm die Fassung דברי הכל beigebracht.
+17a:20.3	מִדְּאַפְּקִינְהוּ	מן/ד/נפק	AR/Tr/Vap3ms/Sp3mp	-	b	daraus, dass er sie ausgedrückt hat	-
+18a:3.4	לְמֵימֵר	ל/אמר	AR/Vqc	-	I	um zu sagen	-
+18a:10.11	דהדר	ד/הדר	ATr/Vqp3ms	-	p	dass er zurückkehrte	Die danebenstehende Lesart דאהדר hat die kausative Bedeutung „zurückgab“.
+18a:10.16	פַּסְלוּת	פסלות	HNcfsa	-	g	der Ungültigkeit	-
+18b:1.3	נִבְלָלִין	בלל	HVNrmpa	-	p	sie werden vermischt	-
+18b:1.7	נִבְלָלִין	בלל	HVNrmpa	-	p	sie werden vermischt	-
+18b:1.12	נִבְלָלִין	בלל	HVNrmpa	-	p	sie werden vermischt	-
+18b:4.2	שֶׁפְּתָתָן	ש/פתת	HTr/Vqp3ms/Sp3fp	-	p	dass er sie zerbröckelte	-
+18b:4.3	פִּתִּים	פת	HNcfpa	-	o	Stücke	Resultat des Zerteilens. Die Menachot-Liste nennt „Brot“.
+18b:4.4	מְרוּבּוֹת	מרובה	HAafpa	-	a	zahlreiche	Bezieht sich auf פתים.
+18b:4.11	פִּתִּין	פת	HNcfpa	-	o	Stücke	-
+18b:4.12	מְרוּבּוֹת	מרובה	HAafpa	-	a	zahlreiche	Bezieht sich auf פתין.
+18b:4.15	פִּתִּין	פת	HNcfpa	-	o	Stücke	-
+18b:4.16	מְרוּבּוֹת״	מרובה	HAafpa	-	a	zahlreiche	Wiederholung des zu erklärenden Ausdrucks.
+18b:8.1	הַיְּצִיקוֹת	ה/יציקה	HTd/Ncfpa	-	s	das Aufgießen	-
+18b:8.2	וְהַבְּלִילוֹת	ו/ה/בלילה	HC/Td/Ncfpa	-	s	und das Vermischen	-
+18b:8.3	וְהַפְּתִיתוֹת	ו/ה/פתיתה	HC/Td/Ncfpa	-	s	und das Zerkleinern	-
+18b:8.4	וְהַמְּלִיחוֹת	ו/ה/מליחה	HC/Td/Ncfpa	-	s	und das Salzen	-
+18b:8.12	וְהַשְׁקָאַת	ו/השקאה	HC/Ncfsc	-	s	und das Tränken	-
+18b:8.14	וַעֲרִיפַת	ו/עריפה	HC/Ncfsc	-	s	und das Genickbrechen	-
+18b:8.15	עֶגְלָה	עגלה	HNcfsa	-	g	einer jungen Kuh	עריפת עגלה bezeichnet den Ritus des Genickbrechens.
+18b:13.10	מִנִּקְמָצוֹת	מן/קמץ	HR/VNrfpa	-	b	von den Speisopfern mit Handvollentnahme	-
+18b:13.11	כְּנִקְמָצוֹת	כ/קמץ	HR/VNrfpa	-	Vergleich	wie die Speisopfer mit Handvollentnahme	-
+19a:9.14	פַּר	פר	HNcmsc	-	o	den Stier	-
+19a:11.2	נת״ץ	נתץ	HT	-	x	erster Teil der Merkhilfe נת״ץ	-
+19a:11.3	יקמ״ל	יקמל	HT	-	x	zweiter Teil der Merkhilfe יקמ״ל	-
+19a:16.12	וְחוּקָּה	ו/חוקה	HC/Ncfsa	-	s	und die Vorschrift	-
+19a:17.3	וְחוּקָּה	ו/חוקה	HC/Ncfsa	-	s	und die Vorschrift	Vergleichsangabe aus Maʾagarim 11374 mit חקה HNcfsa.
+19a:20.22	הַסְּדָרִין	ה/סדר	HTd/Ncmpa	-	s	die Reihen	-
+19a:20.23	וְהַבָּזִיכִין	ו/ה/בזך	HC/Td/Ncmpa	-	s	und die Schalen	Vergleichsangabe aus Maʾagarim 3811 mit בזך HNcmpa.
+19b:3.10	בִּ״מְלֹא	ב/מלוא	HR/Ncmsc	-	q	bei „die Fülle“	-
+19b:10.13	מַגִּישָׁהּ	נגש	HVhrmsa/Sp3fs	-	p	er bringt sie heran	-
+19b:11.37	וְתוֹפְשִׂין	ו/תפש	HC/Vqrmpa	-	p	und man hält fest	-
+20a:21.13	אֵיבָרֶיךָ	איבר	HNcmpc/Sp2ms	-	B	deinen Opfergliedern	-
+20a:22.7	א״ש	אש	HT	-	x	erster Teil der Merkhilfe א״ש	-
+20a:22.8	בנטמ״א	בנטמא	HT	-	x	zweiter Teil der Merkhilfe בנטמ״א	-
+20a:22.9	סִימָן	סימן	HNcmsa	-	x	Merkzeichen	Kennzeichnet eine Merkhilfe.
+21a:5.15	דְּמַלְחֵיהּ	ד/מלח	ATr/Vqp3ms/Sp3ms	-	p	dass er es gesalzen hat	-
+21a:8.21	הִקְפָּה	קפה	HVhp3ms	-	p	er ließ gerinnen	Vergleichsangabe aus Maʾagarim 29406 mit קפא HVhp3ms.
+21a:9.4	שֶׁהִקְפָּה	ש/קפה	HTr/Vhp3ms	-	p	dass er es gerinnen ließ	-
+21a:9.7	שֶׁהִקְפָּה	ש/קפה	HTr/Vhp3ms	-	p	dass er es gerinnen ließ	-
+21a:11.7	הַחִיצוֹנִיּוֹת	ה/חיצון	HTd/Aafpa	-	a	die äußeren	-
+21a:15.7	תְּבוֹנֵהוּ	בין	HVpi2ms/Sp3ms	-	q	du sollst es durch und durch salzen	Ungewöhnliche Form. Jastrow zu בין bespricht mehrere Deutungen des Wortes in Menachot 21a.
+21a:17.2	תְּבוֹנֵהוּ״	בין	HVpi2ms/Sp3ms	-	q	du sollst es durch und durch salzen	Ungewöhnliche Form. Jastrow zu בין bespricht mehrere Deutungen des Wortes in Menachot 21a.
+21a:17.10	יִתְבּוֹנֶנּוּ	תבן	HVpi3ms/Sp3ms	-	q	er vermenge es wie Stroh mit Lehm	Wortspiel mit תבן „Stroh“. Die genaue Stammbildung ist unsicher. Vergleichsangabe aus Maʾagarim 3710 mit בון HNcmsa.
+21a:17.18	יִתְבּוֹנֶנּוּ״	תבן	HVpi3ms/Sp3ms	-	q	er vermenge es wie Stroh mit Lehm	Wortspiel mit תבן „Stroh“. Die genaue Stammbildung ist unsicher.
+21a:17.39	תְּבוּנֵהוּ	בין	HVpi2ms/Sp3ms	-	q	du sollst es würzen	Die abweichende Vokalisierung führt zum Vergleich mit בינה. Die Stammbildung bleibt unsicher.
+21a:18.2	תְּבוּנֵהוּ״	בין	HVpi2ms/Sp3ms	-	q	du sollst es würzen	Die abweichende Vokalisierung führt zum Vergleich mit בינה. Die Stammbildung bleibt unsicher. Vergleichsangabe aus Maʾagarim 3707 mit בון HVqi2mp.
+21b:1.18	ואמר	ו/אמר	AC/Vqp3ms	-	v	und er sagte	Variante mit ו.
+21b:2.9	נְאוֹתִין	נאות	HVNrmpa	-	p	sie haben Nutzen	-
+21b:13.18	בּוּכְרִי	בוכרי	HNp	-	N	Buchri	-
+21b:14.7	בּוּכְרִי	בוכרי	HNp	-	N	Buchri	-
+21b:16.2	בּוּכְרִי	בוכרי	HNp	-	N	Buchri	-
+21b:16.14	מְעַיֵּיל	עלל	AVarmsa	-	p	er bringt hinein	-
+22a:2.5	דְּמִשֶּׁל	ד/מן/של	ATr/R/R	-	b	dass es aus dem Besitz von	-
+22a:5.2	מוֹרִיגִּים״	מורג	HNcmpa	-	q	Dreschschlitten	-
+22a:5.7	טַרְבֵּל	טרבל	HNcmsa	-	g	eines Dreschschlittens	-
+22a:5.11	טַרְבֵּל	טרבל	HNcmsa	-	g	eines Dreschschlittens	-
+22a:5.16	דְּקוּרְקְסָא	ד/קורקסא	ATr/Ncmsd	-	a	mit Haken	עיזא דקורקסא ist nach Jastrow die Bezeichnung des Dreschschlittens.
+22a:5.19	דִּשְׁתָּאֵי	דשתאה	ANcmpa	-	s	die Drescher	Jastrow zu דשתאה führt diese Stelle an.
+22b:1.2	לָעוֹלִין	ל/ה/עלה	HR/Td/Vqrmpa	-	b	für die auf den Altar kommenden Teile	-
+22b:2.4	לָעוֹלִין	ל/ה/עלה	HR/Td/Vqrmpa	-	b	für die auf den Altar kommenden Teile	-
+23a:2.15	מְשַׁכְשְׁכוֹ	שכשך	HVprmsa/Sp3ms	-	p	er schwenkt ihn	-
+23a:3.14	שֶׁמֶן	שמן	HNcmsa	-	o	Öl	Objekt zu יקבע.
+23a:3.15	כְּחַבְרוֹתֶיהָ	כ/חברה	HR/Ncfpc/Sp3fs	-	Vergleich	wie bei den übrigen ihrer Art	-
+23a:6.19	פָּרוּשֵׁי	פרש	AVpc	-	I	ausdrücklich erläutern	-
+23a:16.10	מַסְרְחָה	סרח	AVarfsa	-	p	sie verwest	-
+23b:12.13	בַּשִּׁירַיִם	ב/ה/שיריים	HR/Td/Ncmda	-	b	bei den Resten	Vergleichsangabe aus Maʾagarim 32696 mit ב/שירים HR/Ncmsa.
+23b:14.14	בְּטִיל	בטל	AVqsmsa	-	p	wird aufgehoben	-
+23b:19.9	בַּשִּׁירַיִם	ב/ה/שיריים	HR/Td/Ncmda	-	b	bei den Resten	-
+23b:19.22	בַּשִּׁירַיִם	ב/ה/שיריים	HR/Td/Ncmda	-	b	bei den Resten	Vergleichsangabe aus Maʾagarim 32696 mit ב/שירים HR/Ncmsa.
+23b:20.19	דְּאַפֵּישׁ	ד/אפש	ATr/Vap3ms	-	p	dass er reichlich hinzugefügt hat	-
+23b:21.11	מִעַפְּשָׁא	עפש	AVirfsa	-	p	sie schimmelt	-
+23b:22.5	אַפִּישׁ	אפש	AVap3ms	-	p	er hat reichlich hinzugefügt	-
+24a:1.2	בְּבִיסָא	ב/ביסא	AR/Ncfsd	-	b	in eine Schüssel	Vergleichsangabe aus Maʾagarim 4394 mit בסא HNcmsa.
+24a:2.15	לְבֵינֵיהֶן	ל/בין	HR/R/Sp3fp	-	R	zwischen sie	-
+24a:5.6	לִקְמוֹץ	ל/קמץ	HR/Vqc	-	I	eine Handvoll zu entnehmen	Vergleichsangabe aus Maʾagarim 29159 mit קמץ HVqc.
+24a:7.3	לִקְמוֹץ	ל/קמץ	HR/Vqc	-	I	eine Handvoll zu entnehmen	-
+24a:7.5	כְּשֵׁירוֹת	כשר	HAafpa	-	p	sie sind gültig	-
+24a:8.4	בְּגוּשִּׁין	ב/גוש	HR/Ncmpa	-	b	bei Klumpen	-
 24a:9.16	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor כֵּלִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+24a:10.18	דְּמִיפַּסְקָן	ד/פסק	ATr/Vqrfpa	-	p	dass sie trennen	Die Wände trennen die Mengen unten. Auch passive Auffassung möglich.
+24a:10.19	מְחִיצָתָא	מחיצתא	ANcfpd	-	s	die Trennwände	Subjekt von דמיפסקן.
+24a:11.15	דְּמִיפַּסְקָן	ד/פסק	ATr/Vqrfpa	-	p	dass sie trennen	Die Wände trennen die Mengen unten. Auch passive Auffassung möglich.
+24a:11.16	מְחִיצָתָא	מחיצתא	ANcfpd	-	s	die Trennwände	Subjekt von דמיפסקן.
+24a:16.9	בְּבִיסָא	ב/ביסא	AR/Ncfsd	-	b	in eine Schüssel	Vergleichsangabe aus Maʾagarim 4394 mit בסא HNcmsa.
 24b:6.6	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor סְדִינִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+24b:8.14	שְׁלָשְׁתָּן	שלושה	HAcmpc/Sp3fp	-	s	alle drei zusammen	Vergleichsangabe aus Maʾagarim 32916 mit שלושה HNcfsa.
+24b:8.16	בְּבִיסָא	ב/ביסא	AR/Ncfsd	-	b	in eine Schüssel	Vergleichsangabe aus Maʾagarim 4394 mit בסא HNcmsa.
+24b:16.12	אַעִשָּׂרוֹן	א/עשרון	AR/Ncmsa	-	b	für ein Zehntel Efa	Vergleichsangabe aus Maʾagarim 24865 mit עִשָּׂרוֹן.
+25a:9.4	סִימָא	סימא	ANp	-	n	Sima	-
+25a:9.13	סִימָא	סימא	ANp	-	n	Sima	-
+25b:4.20	מְרַצֶּה	רצה	HVprmsa	-	p	erwirkt Annahme	-
+25b:11.5	הַפִּיגּוּלִין	ה/פיגול	HTd/Ncmpa	-	o	die Piggulopfer	-
+25b:12.6	הַפִּיגּוּלִין	ה/פיגול	HTd/Ncmpa	-	s	die Piggulopfer	Vergleichsangabe aus Maʾagarim 309521 mit פגול HNcmpa.
+25b:12.7	כַּנּוֹתָרוֹת	כ/ה/נותר	HR/Td/Ncfpa	-	Vergleich	wie die übrig gebliebenen Teile	-
+25b:21.9	הוּרְצָה	רצה	HVHp3ms	-	p	es wurde angenommen	-
+26a:1.22	הוּרְצָה	רצה	HVHp3ms	-	p	es wurde angenommen	-
+26a:8.17	דְּזִיבְחָא	ד/זבחא	ATr/Ncmsd	-	g	des Opfers	-
+26a:15.5	שֶׁקְּמָצוֹ	ש/קמץ	HTr/Vqp3ms/Sp3ms	-	p	dass er es als Handvoll entnommen hat	Vergleichsangabe aus Maʾagarim 29159 mit ש/קמץ HTr/Vqp3ms.
+26a:15.11	בְּהֶמְיָינוֹ	ב/המיין	HR/Ncmsc/Sp3ms	-	b	in seinem Gürtel	Vergleichsangabe aus Maʾagarim 8227 mit ב/המין HR/Ncmsa.
+26a:15.13	בִּמְקִידָּה	ב/מקידה	HR/Ncfsa	-	b	in einer Schale	-
+26a:20.24	שֶׁקְּמָצוֹ	ש/קמץ	HTr/Vqp3ms/Sp3ms	-	p	dass er es als Handvoll entnommen hat	Vergleichsangabe aus Maʾagarim 29159 mit ש/קמץ HTr/Vqp3ms.
+26a:21.3	שֶׁקְּמָצוֹ	ש/קמץ	HTr/Vqp3ms/Sp3ms	-	p	dass er es als Handvoll entnommen hat	-
+26b:10.10	מִשֶּׁמָּשְׁלָה	מן/ש/משל	HR/Tr/Vqp3fs	-	D	sobald das Feuer es erfasst hat	-
+26b:10.17	מִשֶּׁתַּצִּית	מן/ש/יצת	HR/Tr/Vhi3fs	-	D	sobald das Feuer es entzündet	-
+26b:11.27	שֶׁתַּצִּית	ש/יצת	HTr/Vhi3fs	-	p	dass das Feuer es entzündet	-
+26b:11.28	הָאוּר	ה/אור	HTd/Ncbsa	-	s	das Feuer	Das Feuer erfasst den größten Teil.
+26b:14.10	שֶׁמִּתְעַכְּלִין	ש/עכל	HTr/Vtrmpa	-	p	die nach und nach verbrennen	-
+26b:15.8	שֶׁתַּצִּית	ש/יצת	HTr/Vhi3fs	-	p	dass das Feuer es entzündet	-
+26b:15.9	הָאוּר	ה/אור	HTd/Ncbsa	-	s	das Feuer	Subjekt zu שתצית.
+26b:16.9	בְּפוֹקְעִין	ב/פקע	HR/Vqrmpa	-	b	bei den abgesprungenen Teilen	-
+27a:2.19	דְּ״עַל	ד/על	ATr/R	-	q	wie bei „auf“	-
+27a:2.20	הַמִּזְבֵּחַ״	ה/מזבח	HTd/Ncmsa	-	B	den Altar	Bezug von על.
+27a:16.3	עֲצֶרֶת	עצרת	HNcfsa	-	g	des Wochenfestes	-
+27a:16.8	הֲוָיָה	הויה	HNcfsa	-	q	die Formulierung mit „sein“	-
+27a:16.11	הֲוָיָה	הויה	HNcfsa	-	q	die Formulierung mit „sein“	-
+27a:17.7	הַסְּדָרִין	ה/סדר	HTd/Ncmpa	-	s	die Reihen	-
+27a:17.8	וְהַבָּזִיכִין	ו/ה/בזך	HC/Td/Ncmpa	-	s	und die Schalen	-
+27a:25.6	קִיחָה	קיחה	HNcfsa	-	q	das Wort „Nehmen“	Wortgleichheit als Grundlage des Analogieschlusses.
+27a:25.7	קִיחָה	קיחה	HNcfsa	-	q	das Wort „Nehmen“	Wortgleichheit als Grundlage des Analogieschlusses.
+27a:26.10	קִיחָה	קיחה	HNcfsa	-	q	das Wort „Nehmen“	Wortgleichheit als Grundlage des Analogieschlusses.
+27a:26.11	קִיחָה״	קיחה	HNcfsa	-	q	das Wort „Nehmen“	Wortgleichheit als Grundlage des Analogieschlusses.
+27a:28.8	וְאַנְוֵהוּ״	ו/נוה	HC/Vhi1cs/Sp3ms	-	p	und ich will ihn verherrlichen	-
+27a:31.4	וּדְפַר	ו/ד/פר	HC/Tr/Ncmsc	-	g	und des Stiers	-
+27b:2.16	אוֹהֶל	אוהל	HNcmsc	-	g	des Zeltes	-
+27b:7.34	בְּ״לֹא	ב/לא	HR/Tn	-	q	unter „nicht“	-
+27b:7.38	וְ״אֶל	ו/אל	HC/R	-	q	und „zu“	-
+27b:7.41	בְּ״לֹא	ב/לא	HR/Tn	-	q	unter „nicht“	-
+27b:8.6	וּ״מִבֵּית	ו/מן/בית	HC/R/Ncmsc	-	q	und „innerhalb“	-
+27b:8.7	לַפָּרֹכֶת״	ל/פרוכת	HRd/Ncfsa	-	b	des Vorhangs	מבית לפרכת bedeutet „innerhalb des Vorhangs“. Die Menachot-Liste nennt „des Vorhangs“.
+27b:8.8	בְּ״לֹא	ב/לא	HR/Tn	-	q	unter „nicht“	-
+27b:8.10	וְ״אֶל	ו/אל	HC/R	-	q	und „zu“	-
+27b:8.13	בְּ״לֹא	ב/לא	HR/Tn	-	q	unter „nicht“	-
+27b:9.14	וְ״אֶל	ו/אל	HC/R	-	q	und „zu“	-
+27b:11.15	וּ״מִבֵּית	ו/מן/בית	HC/R/Ncmsc	-	q	und „innerhalb“	-
+27b:11.16	לַפָּרֹכֶת״	ל/פרוכת	HRd/Ncfsa	-	b	des Vorhangs	מבית לפרכת bedeutet „innerhalb des Vorhangs“. Die Menachot-Liste nennt „des Vorhangs“.
+27b:12.15	מְשׁוּפָּשׁ	משופש	HNcmsa	-	g	eines Seiteneingangs	Jastrow erwägt hier auch einen gewundenen Weg.
+27b:17.7	מִדְּ״אֶל״	מן/ד/אל	AR/Tr/R	-	q	daraus, dass „zu“	-
+28a:1.5	וְאַדִּי	ו/נדי	AC/Vap3ms	-	p	und er sprengte	Das Blut wird in die genannte Richtung gesprengt.
+28a:1.10	וְאַדִּי	ו/נדי	AC/Vap3ms	-	p	und er sprengte	Das Blut wird in die genannte Richtung gesprengt.
+28a:8.4	הֲוָיָה	הויה	HNcfsa	-	q	die Formulierung mit „sein“	-
+28a:9.25	וַהֲוָיָה	ו/הויה	HC/Ncfsa	-	q	und die Formulierung mit „sein“	-
+28a:9.31	וַהֲוָיָה	ו/הויה	HC/Ncfsa	-	q	und die Formulierung mit „sein“	-
+28a:10.14	דְּאַ״מִּקְשָׁה״	ד/א/מקשה	ATr/R/Ncfsa	-	b	dass zu „aus einem Stück getrieben“	-
+28a:10.16	הֲוָיָה	הויה	HNcfsa	-	q	die Formulierung mit „sein“	-
+28a:14.23	גְּבִיעֶיהָ	גביע	HNcmpc/Sp3fs	-	s	ihre Kelche	Teil der Aufzählung der Verzierungen. Die Menachot-Liste nennt „Becher“.
+28a:14.24	כַּפְתּוֹרֶיהָ	כפתור	HNcmpc/Sp3fs	-	s	ihre Knäufe	-
+28a:14.25	וּפְרָחֶיהָ״	ו/פרח	HC/Ncmpc/Sp3fs	-	s	und ihre Blüten	Zusammen mit Kelchen und Knäufen an der Menora. Die Menachot-Liste nennt „blühen, fliegen“.
+28a:17.15	עֲשָׂאָם	עשה	HVqp3ms/Sp3mp	-	p	er fertigte sie an	-
+28a:18.9	וַהֲוָיָה	ו/הויה	HC/Ncfsa	-	q	und die Formulierung mit „sein“	-
+28a:18.14	וַהֲוָיָה	ו/הויה	HC/Ncfsa	-	q	und die Formulierung mit „sein“	-
+28b:2.20	דִּלְךָ	ד/ל	ATr/R/Sp2ms	-	b	dass es „für dich“ heißt	-
+28b:3.10	כִּבְיָכוֹל	כביכול	HD	-	d	sozusagen	Einschränkende Formel vor der Aussage in erster Person. Die Menachot-Liste nennt „sozusagen“.
+28b:3.11	בְּשֶׁלְּךָ	ב/של	HR/R/Sp2ms	-	b	an dem Deinen	Vergleichsangabe aus Maʾagarim 32844 mit של HNcmsa.
+28b:4.22	בַּעַץ	בעץ	HNcmsa	-	B	Zinn	-
+28b:4.26	גִּיסְטְרוֹן	גיסטרון	HNcmsa	-	B	Gistron	Jastrow zu גסיטרון gibt Zinn an. Die genaue Abgrenzung von בעץ bleibt offen. Vergleichsangabe aus Maʾagarim 29355 mit קסיטרון HNcmsa.
+28b:12.21	שַׁפּוּדִים	שפוד	HNcmpa	-	s	Stäbe	-
+28b:13.20	וְכַפְתּוֹר	ו/כפתור	HC/Ncmsa	-	s	und ein Knauf	-
+28b:13.25	כַּפְתּוֹר	כפתור	HNcmsa	-	s	ein Knauf	-
+28b:14.18	כַּפְתּוֹר	כפתור	HNcmsa	-	s	ein Knauf	-
+28b:14.36	כַּפְתּוֹר	כפתור	HNcmsa	-	s	ein Knauf	-
+28b:14.59	גְּבִיעִין	גביע	HNcmpa	-	s	Kelche	-
+28b:14.60	וְכַפְתּוֹר	ו/כפתור	HC/Ncmsa	-	s	und ein Knauf	-
+28b:15.1	וּגְבִיעִין	ו/גביע	HC/Ncmpa	-	Thema	und die Kelche	-
+28b:15.14	הַכְּרֵתִיִּים	ה/כרתי	HTd/Agmpa	-	g	der Kreter	-
+28b:15.23	גְּבִיעִין	גביע	HNcmpa	-	s	Kelche	-
+28b:17.16	כַּפְתּוֹר	כפתור	HNcmsa	-	q	ein Knauf	-
+29a:1.7	כַּפְתּוֹרִין	כפתור	HNcmpa	-	Thema	die Knäufe	-
+29a:1.11	כַּפְתּוֹרִין	כפתור	HNcmpa	-	s	Knäufe	-
+29a:1.16	וְכַפְתֹּר	ו/כפתור	HC/Ncmsa	-	q	„und ein Knauf“	-
+29a:1.17	וְכַפְתֹּר	ו/כפתור	HC/Ncmsa	-	q	„und ein Knauf“	-
+29a:1.18	וְכַפְתֹּר	ו/כפתור	HC/Ncmsa	-	q	„und ein Knauf“	-
+29a:5.42	וְהֶעֱמִידוּהוּ	ו/עמד	HC/Vhp3cp/Sp3ms	-	p	und sie brachten es auf das Gewicht	Vergleichsangabe aus Maʾagarim 23874 mit עמד HVhp.
+29a:6.12	יַעַר	יער	HNcmsc	-	g	des Waldes	-
+29a:7.22	קוּרְדְיָקֵינִי	גורדייני	HAamsa	-	a	gordianisch	Nach Jastrow zu גורדייני ein unter Gordian geprägter Golddenar. Die überlieferte Schreibung weicht ab.
+29a:7.27	וְהֶעֱמִידוּהָ	ו/עמד	HC/Vhp3cp/Sp3fs	-	p	und sie brachten sie auf das Gewicht	-
+29a:9.35	וּמַרְאִים	ו/ראה	HC/Vhrmpa	-	p	und sie zeigen	-
+29a:12.26	כְּתַבְנִיתָם	כ/תבנית	HR/Ncfsc/Sp3mp	-	Vergleich	nach ihrem Vorbild	-
+29a:13.17	כְּתַבְנִיתָם״	כ/תבנית	HR/Ncfsc/Sp3mp	-	Vergleich	nach ihrem Vorbild	-
+29a:17.9	לְקוֹצָהּ	ל/קוץ	HR/Ncmsc/Sp3fs	-	b	für ihre Spitze	-
+29a:17.16	לִכְאִידַּךְ	ל/כ/אידך	AR/R/Pdxms	-	b	für einen Fall wie den anderen	-
+29a:18.4	נַדְבָּךְ	נדבך	ANp	-	N	Nadbach	-
+29a:18.11	הֵ״י	הי	HNcmsa	-	g	des Buchstabens He	-
+29a:18.36	הֵ״י	הי	HNcmsa	-	g	des Buchstabens He	-
+29b:1.4	דְּהֵ״י	ד/הי	ATr/Ncmsa	-	g	des Buchstabens He	-
+29b:1.5	דְּ״הָעָם״	ד/ה/עם	HTr/Td/Ncmsa	-	q	im Wort „das Volk“	-
+29b:1.6	בְּנִיקְבָּא	ב/ניקבא	AR/Ncmsd	-	d	durch ein Loch	-
+29b:1.14	מִשְׁתַּיַּיר	שייר	AVirmsa	-	p	übrig bleibt	-
+29b:2.13	דְּ״וַיַהֲרֹג״	ד/ו/הרג	HTr/C/Vqw3ms	-	q	im Wort „und er tötete“	-
+29b:2.14	בְּנִיקְבָּא	ב/ניקבא	AR/Ncmsd	-	d	durch ein Loch	-
+29b:3.47	תִּילִּין	תל	HNcmpa	-	o	ganze Haufen	-
+29b:3.48	תִּילִּין	תל	HNcmpa	-	o	ganze Haufen	-
+29b:4.11	לַאֲחוֹרֶךָ	ל/אחור	HR/Ncmsc/Sp2ms	-	R	nach hinten	Vergleichsangabe aus Maʾagarim 1031 mit אָחוֹר.
+29b:5.45	בְּמָקוֹלִין	ב/מקולין	HR/Ncmpa	-	R	auf dem Fleischmarkt	Vergleichsangabe aus Maʾagarim 18575 mit ב/מקולין HR/Ncmsa.
+29b:6.10	שעטנ״ז	שעטנז	HT	-	q	die Buchstaben Schin, Ajin, Tet, Nun und Sajin	-
+29b:6.11	ג״ץ	גץ	HT	-	q	die Buchstaben Gimel und Zade	-
+29b:6.21	דְּחָטְרִי	ד/חטר	ATr/Vqrmpa	-	p	die einen Aufsatz anbringen	-
+29b:6.24	דְּחֵי״ת	ד/חית	ATr/Ncmsa	-	g	des Buchstabens Chet	-
+29b:6.28	דְּהֵ״י	ד/הי	ATr/Ncmsa	-	g	des Buchstabens He	-
+29b:7.1	חׇטְרִי	חטר	AVqrmpa	-	p	sie bringen einen Aufsatz an	-
+29b:7.4	דְּחֵי״ת	ד/חית	ATr/Ncmsa	-	g	des Buchstabens Chet	-
+29b:7.14	דְּהֵ״י	ד/הי	ATr/Ncmsa	-	g	des Buchstabens He	-
+29b:7.37	בִּטְחוֹנוֹ	ביטחון	HNcmsc/Sp3ms	-	o	sein Vertrauen	Vergleichsangabe aus Maʾagarim 3906 mit בטחון HNcmsa.
+29b:9.15	בְּהֵ״י	ב/הי	HR/Ncmsa	-	b	mit dem Buchstaben He	-
+29b:9.26	בְּהֵ״י	ב/הי	HR/Ncmsa	-	b	mit dem Buchstaben He	-
+29b:9.33	בְּהֵ״י	ב/הי	HR/Ncmsa	-	b	mit dem Buchstaben He	-
+29b:10.12	בְּהֵ״י	ב/הי	HR/Ncmsa	-	b	mit dem Buchstaben He	-
+29b:11.6	בְּהֵ״י	ב/הי	HR/Ncmsa	-	b	mit dem Buchstaben He	-
+29b:12.19	חֵן״	חן	HNcmsa	-	o	Gunst	-
+29b:12.32	תָּאגָא	תאגא	ANcmsd	-	s	ein Krönchen	-
+29b:16.8	בְּהָהוּא	ב/ההוא	AR/Pdxms	-	b	in jener	-
+29b:16.16	וְאִיתְיְהֵיב	ו/יהב	AC/Vip3ms	-	p	und es wurde zugelassen	-
+30a:11.2	סגל״ם	סגלם	HT	-	x	Merkhilfe סגל״ם	-
+30a:12.12	מְשׁוֹטְטוֹת	שוטט	HVprfpa	-	p	sie schweifen umher	-
+31a:6.9	קִנְיָן	קניין	HNcmsa	-	s	ein Eigentumsrecht	-
+31a:7.11	קִנְיָן	קניין	HNcmsa	-	s	ein Eigentumsrecht	-
+31a:9.28	שֶׁשָּׁנָה	ש/שנה	HTr/Vqp3ms	-	v	wo er gelehrt hat	-
 31b:2.11	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	an zwei	Zahlwort im Status constructus vor שִׁיטִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+31b:2.12	שִׁיטִין	שיטה	HNcfpa	-	B	Zeilen	-
+31b:2.40	חַדְתָּתָא	חדת	AAafsd	-	Thema	das neue Pergament	-
+31b:3.4	מַמַּשׁ	ממש	HD	-	d	im wörtlichen Sinn	-
+31b:3.6	חַדְתָּתָא	חדת	AAafsd	-	Thema	das neue Pergament	-
+31b:3.7	חַדְתָּתָא	חדת	AAafsd	-	y	wirklich neu	-
+31b:3.8	מַמַּשׁ	ממש	HD	-	d	im wörtlichen Sinn	-
+31b:3.19	בִּגְרָדִין	ב/גרד	HR/Ncmpa	-	b	mit Fäden vom Webrand	-
+32a:3.18	אַטְבָּא	אטבא	ANcmsd	-	g	einer Buchklammer	Nach Jastrow zu אטבא dient sie zum Festhalten der Blätter.
+32b:3.22	מְשׂוּרְטֶטֶת	שרטט	HVPrfsa	-	p	mit Linien versehen	Vergleichsangabe aus Maʾagarim 22687 mit סרטט HVPrfsa.
+32b:10.7	בְּפוּנְדְּקוֹתֵיהֶן	ב/פונדק	HR/Ncmpc/Sp3fp	-	R	in ihren Herbergen	-
 33a:2.17	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	an zwei	Zahlwort im Status constructus vor סִיפִּין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+33a:2.18	סִיפִּין	סף	HNcmpa	-	B	Türpfosten	-
+33a:2.21	בְּסַף	ב/סף	HR/Ncmsa	-	R	an einem Türpfosten	-
+33a:2.26	סִיפִּין	סף	HNcmpa	-	B	Türpfosten	-
+33a:8.24	קְשִׁירָה	קשירה	HNcfsa	-	s	das Anbinden	-
+33b:1.7	לְהַרְחִיקָהּ	ל/רחק	HR/Vhc/Sp3fs	-	I	sie entfernt anzubringen	-
+33b:1.9	לְהַרְחִיקָהּ	ל/רחק	HR/Vhc/Sp3fs	-	I	sie entfernt anzubringen	-
+33b:4.16	בְּפַצִּין	ב/פצים	HR/Ncmsa	-	R	in einem Türpfosten	-
+33b:8.22	תִּקְרָה	תקרה	HNcfsa	-	s	eine Decke	-
+33b:9.21	לְחִיזּוּק	ל/חיזוק	HR/Ncmsc	-	d	zur Stützung	-
+33b:9.22	תִּקְרָה	תקרה	HNcfsa	-	g	der Decke	-
+33b:10.13	לְחִיזּוּק	ל/חיזוק	HR/Ncmsa	-	d	zur Verstärkung	-
+33b:10.19	לְאִיסְפְּלִידִי	ל/איספלידא	AR/Ncmpa	-	o	die offenen Hallen	-
+33b:10.24	פַּצִּימֵי	פצימא	ANcmpa	-	s	Pfosten	-
+33b:10.29	לְחִיזּוּק	ל/חיזוק	HR/Ncmsc	-	d	zur Stützung	-
+33b:10.30	תִּקְרָה	תקרה	HNcfsa	-	g	der Decke	-
+33b:11.14	כְּאִינְדְּרוֹנָא	כ/אינדרונא	AR/Ncmsd	-	Vergleich	wie ein Zimmer	-
+33b:12.7	הַרְזִיקֵי	הרזיקי	ANcmpa	-	F	eines Torhauses	בי הרזיקי bezeichnet laut Jastrow ein Torhaus zwischen Hof und Wohnräumen.
+33b:12.13	הַרְזִיקֵי	הרזיקי	ANcmpa	-	F	eines Torhauses	בי הרזיקי bezeichnet laut Jastrow ein Torhaus zwischen Hof und Wohnräumen.
+33b:13.7	וּלְקִיטוֹנִית	ו/ל/קיטונית	HC/R/Ncfsa	-	b	und zu einer Kammer	Vergleichsangabe aus Maʾagarim 28807 mit ו/ל/קיטון HC/R/Ncmsa.
+33b:13.12	כְּקִיטוֹנִית	כ/קיטונית	HR/Ncfsa	-	Vergleich	wie eine Kammer	-
+33b:14.7	קִיטוֹנִית	קיטונית	HNcfsa	-	s	die Kammer	-
+34a:3.2	לוּל	לול	HNcmsa	-	s	ein Durchgang	-
+34a:3.34	אִינְדְּרוֹנָא	אינדרונא	ANcmsd	-	Thema	ein Zimmer	-
+34a:4.5	דְּאַקַּרְנָא	ד/א/קרנא	ATr/R/Ncfsd	-	a	an der Ecke	-
+34a:4.20	פַּצִּימֵי	פצימא	ANcmpa	-	s	Pfosten	-
+34a:5.14	פַּצִּים	פצים	HNcmsa	-	s	ein Pfosten	-
+34a:5.17	פַּצִּימָא	פצימא	ANcmsd	-	A	ein Pfosten	-
+34a:5.18	מִשְּׂמָאלָא	מן/שמאלא	AR/Ncmsd	-	R	links	-
+34a:8.9	פַּצִּים	פצים	HNcmsa	-	s	ein Pfosten	-
+34a:9.30	מִעֲטוֹ	מעט	HVpp3ms/Sp3ms	-	p	er beschränkte es	Vergleichsangabe aus Maʾagarim 18200 mit מעט HVpp.
+34a:15.15	לִיכְתְּבַהּ	כתב	AVqi3ms/Sp3fs	-	p	er soll sie schreiben	-
+34a:15.16	אַאַבְנָא	א/אבנא	AR/Ncfsd	-	R	auf einen Stein	-
+34a:15.17	וְלִיקְבְּעַהּ	ו/קבע	AC/Vqi3ms/Sp3fs	-	p	und er soll sie befestigen	-
+34a:17.9	לְקוֹצוֹ	ל/קוץ	HR/Ncmsc/Sp3ms	-	b	für seine Spitze	-
+34a:17.11	יוּד	יוד	HNcmsa	-	g	des Buchstabens Jod	-
+34b:2.6	טַט״	טט	HT	-	q	„Tat“	Als fremdsprachiges Wort für zwei erklärt. Sprachkennung behelfsmäßig.
+34b:2.10	בְּאַפְרִיקִי	ב/אפריקי	HR/Np	-	b	in der Sprache Afrikis	Vergleichsangabe aus Maʾagarim 2677 mit ב/אפריקה HR/Ncfsa.
+34b:4.30	חֲרִיצָן	חריץ	HNcmsc/Sp3fp	-	s	ihre Trennfurche	-
+34b:6.21	שֶׁטּוֹלֶה	ש/טלה	HTr/Vqrmsa	-	p	dass er ein Stück aufsetzt	Vergleichsangabe aus Maʾagarim 12329 mit ש/טלא HTr/Vqrmsa.
+34b:8.6	בְּחַדְתָּתָא	ב/חדת	AR/Aafpd	-	b	bei neuen Gebetsriemen	-
+35a:4.3	חָרִיץ	חריץ	HNcmsa	-	s	die Trennfurche	-
+35a:10.9	דְּמִתְהַפְכִין	ד/הפך	ATr/Virmpa	-	p	dass sie sich umdrehen	-
+35a:14.26	בְּחַדְתָּתָא	ב/חדת	AR/Aafpd	-	b	bei neuen Gebetsriemen	-
+35a:15.8	חַדְתָּתָא	חדת	AAafpd	-	s	neue	-
+35a:15.24	חַדְתָּתָא	חדת	AAafpd	-	y	neu	-
+35b:1.11	חַדְתָּתָא	חדת	AAafpd	-	y	neu	-
+35b:2.20	קְשִׁירָה	קשירה	HNcfsa	-	s	die Bindung	-
+35b:3.11	לְמִיתְפְּרֵיהּ	ל/תפר	AR/Vqc/Sp3ms	-	I	ihn zusammenzunähen	-
+35b:3.12	וְעַיֹּילֵיהּ	ו/עלל	AC/Vap3ms/Sp3ms	-	p	und er verlegte sie nach innen	Gemeint ist die Naht. Die Form könnte auch als Aufforderung verstanden werden.
+35b:4.4	גַּרְדּוּמֵּי	גרדום	HNcmpc	-	s	die verbliebenen Enden	Vergleichsangabe aus Maʾagarim 6279 mit גרדם HNcmsa.
+35b:4.14	גַּרְדּוּמֵּי	גרדום	HNcmpc	-	s	die verbliebenen Enden	Vergleichsangabe aus Maʾagarim 6279 mit גרדם HNcmsa.
+35b:4.16	וְגַרְדּוּמֵּי	ו/גרדום	HC/Ncmpc	-	s	und die Stummel	Vergleichsangabe aus Maʾagarim 6279 mit ו/גרדם HC/Ncmsa.
+35b:6.13	וּמְתַלֵּית	ו/תלת	AC/Vprmsa	-	p	und er legt sie dreifach	-
+35b:6.19	כְּדִידַן	כ/דיד	AR/Pp1cp	-	Vergleich	wie bei uns	-
+35b:7.29	אִיתְהַפְכָא	הפך	AVip3fs	-	p	sie hatte sich verdreht	-
+35b:10.5	בֵּידָרֵי	בידרי	ANp	-	N	Bedare	-
+35b:10.52	קְשִׁירָה	קשירה	HNcfsa	-	g	des Bindens	-
+36b:3.23	דְּמֵהֵיכָא	ד/מן/היכא	ATr/R/D	-	l	denn von wo	Leitet den Vergleich der beiden Ableitungen ein. Die Menachot-Liste nennt „wo“.
+36b:3.24	דְּמִמַּעֲטָא	ד/מעט	ATr/VPrfsa	-	p	wo ausgeschlossen wird	-
+36b:10.29	תַּסִּיחַ	סוח	HVhi2ms	-	p	du sollst ablenken	Lesart in der zweiten Person neben יסיח. Mit שלא als Verbot.
+37a:1.3	הַחוֹרָם	ה/חורם	HTd/Ncmsa	-	N	der Netzmacher	Beiname des Rabbi Jossi. Auch „Fischer“ ist möglich. Vergleichsangabe aus Maʾagarim 11577 mit ה/חרם HTd/Vqrmsa.
+37a:2.15	קְשִׁירָה	קשירה	HNcfsa	-	s	das Binden	-
+37a:2.18	דִּקְשִׁירָה	ד/קשירה	ATr/Ncfsa	-	s	dass das Binden	-
+37a:2.25	הַחוֹרָם	ה/חורם	HTd/Ncmsa	-	N	der Netzmacher	Beiname des Rabbi Jossi. Auch „Fischer“ ist möglich. Vergleichsangabe aus Maʾagarim 11577 mit ה/חרם HTd/Vqrmsa.
+37a:3.6	בְּהֵ״י	ב/הי	HR/Ncmsa	-	b	mit He	-
+37a:3.16	שֶׁבְּכֹחַ	ש/ב/כח	HTr/R/Ncmsa	-	a	die Kraft hat	-
+37a:3.21	בְּחֵי״ת	ב/חית	HR/Ncmsa	-	b	mit Chet	-
+37a:4.3	בְּהֵ״י	ב/הי	HR/Ncmsa	-	b	mit He	-
+37a:5.3	אִטֵּר	איטר	HAamsa	-	s	ein Linkshänder	-
+37a:8.16	נִטְרַף	טרף	HVNp3ms	-	p	er wurde tödlich verletzt	-
+37b:1.6	תְּלָא	תלי	AVqp3ms	-	p	er machte es abhängig	-
+37b:4.23	מִתְחַזְיָין	חזי	AVirfpa	-	p	sie sind zu sehen	-
+37b:4.24	תְּפִילִּין	תפילין	HNcmpa	-	s	Gebetsriemen	Subjekt von מתחזיין.
+37b:11.9	דְּבַצְּרֵיהּ	ד/בצר	ATr/Vqp3ms/Sp3ms	-	p	der ihn verkürzt hat	-
+37b:12.20	חֲמָתוֹת	חמת	HNcfpa	-	s	Lederschläuche	-
+37b:15.14	דְּחוּטֵיהּ	ד/חוטא	ATr/Ncmsc/Sp3ms	-	g	seines Fadens	-
+38b:9.4	צִיבְעָא	צבעא	ANcmsd	-	s	die Farbe	-
+38b:9.13	לְגַרְדּוּמִּין	ל/גרדום	HR/Ncmpa	-	b	für die Fadenreste	-
+38b:9.15	אִיגַּרְדַּם	גרדם	AVip3ms	-	p	er wurde bis auf den Rest abgerissen	-
+38b:9.20	אִיגַּרְדַּם	גרדם	AVip3ms	-	p	er wurde bis auf den Rest abgerissen	-
+38b:9.21	לָבָן	לבן	HAamsa	-	s	der weiße Faden	Gegenstück zu תכלת.
+38b:10.5	גַּרְדּוּמֵּי	גרדום	HNcmpc	-	s	die verbliebenen Enden	Vergleichsangabe aus Maʾagarim 6279 mit גרדם HNcmsa.
+38b:10.8	וְגַרְדּוּמֵּי	ו/גרדום	HC/Ncmpc	-	s	und die Stummel	-
+38b:10.13	גַּרְדּוּמִּין	גרדום	HNcmpa	-	g	der Fadenreste	Vergleichsangabe aus Maʾagarim 6279 mit גרדם HNcmpa.
+38b:10.20	לְעׇנְבָן	ל/ענב	HR/Vqc/Sp3fp	-	I	sie zu einer Schleife zu binden	Vergleichsangabe aus Maʾagarim 24005 mit ענב HVqc.
+38b:11.4	לְעׇנְבָן	ל/ענב	HR/Vqc/Sp3fp	-	I	sie zu einer Schleife zu binden	Vergleichsangabe aus Maʾagarim 24005 mit ענב HVqc.
+38b:11.5	לְעׇנְבָן	ל/ענב	HR/Vqc/Sp3fp	-	I	sie zu einer Schleife zu binden	-
+38b:11.6	כּוּלְּהוּ	כל	ANcmsc/Sp3mp	-	o	sie alle	Objekt zum Binden der Fäden.
+38b:12.6	מִיעַנְבִי	ענב	AVirmpa	-	p	sie lassen sich zur Schleife binden	-
+38b:12.10	מִיעַנְבִי	ענב	AVirmpa	-	p	sie lassen sich zur Schleife binden	-
+38b:12.23	מִצְוָתַיְיהוּ	מצוותא	ANcfsc/Sp3mp	-	s	ihre Bestimmung zur Gebotserfüllung	-
+38b:14.21	גַּרְדּוּמֵּי	גרדום	HNcmpc	-	s	die verbliebenen Enden	Vergleichsangabe aus Maʾagarim 6279 mit גרדם HNcmsa.
+38b:14.24	וְגַרְדּוּמֵּי	ו/גרדום	HC/Ncmpc	-	s	und die Stummel	-
+39a:3.34	וְגַרְדּוּמָּיו	ו/גרדום	HC/Ncmpc/Sp3ms	-	s	und seine Fadenreste	Vergleichsangabe aus Maʾagarim 6279 mit ו/גרדם HC/Ncmsa.
+39a:4.4	גַּרְדּוּמָּיו	גרדום	HNcmpc/Sp3ms	-	q	„seine Fadenreste“	Vergleichsangabe aus Maʾagarim 6279 mit גרדם HNcmsa.
+39a:4.9	מִינַּיְיהוּ	מן	AR/Sp3mp	-	b	von ihnen	Bezug auf die gekürzten Fäden.
+39a:4.10	וְאִישְׁתַּיַּיר	ו/שייר	AC/Vip3ms	-	p	und es blieb ein Teil übrig	-
+39a:4.11	מִינַּיְיהוּ	מן	AR/Sp3mp	-	b	von ihnen	Bezug auf die verbleibenden Fadenreste.
+39a:4.12	גַּרְדּוּמָּיו״	גרדום	HNcmpc/Sp3ms	-	q	„seine Fadenreste“	Vergleichsangabe aus Maʾagarim 6279 mit גרדם HNcmsa.
+39a:4.13	דְּאִיגַּרְדּוּם	ד/גרדם	ATr/Vip3ms	-	p	dass er bis auf einen Stummel abgerissen wurde	-
+39a:4.14	אִיגַּרְדּוֹמֵי	גרדם	AVic	-	I	bis auf einen Stummel abgerissen	Der Infinitiv verstärkt das vorangehende Verb.
+39a:5.5	גַּרְדּוּמָּיו	גרדום	HNcmpc/Sp3ms	-	g	seiner Fadenreste	Vergleichsangabe aus Maʾagarim 6279 mit גרדם HNcmsa.
+39a:5.9	גַּרְדּוּמָּיו״	גרדום	HNcmpc/Sp3ms	-	q	„seine Fadenreste“	-
+39a:5.19	לְגַרְדּוּמָּיו	ל/גרדום	HR/Ncmpc/Sp3ms	-	b	bei seinen Fadenresten	-
+39a:5.21	לְעׇנְבָן	ל/ענב	HR/Vqc/Sp3fp	-	I	sie zu einer Schleife zu binden	-
+39b:1.2	מִיגְּדִיל	גדל	AVirmsa	-	p	er ist geflochten	-
+39b:10.18	דְּמִיפַּטְרוּ	ד/פטר	ATr/Virmpa	-	p	dass sie der Pflicht genügen	-
+40a:2.15	הַמַּתְמִיהִין	ה/תמה	HTd/Vhrmpa	-	B	denen, die Verwunderung erregen	-
+40a:4.13	וּמִפַּרְסְמָא	ו/פרסם	AC/VPrfsa	-	p	und sie wird bekannt	Die Lesart למילתא legt auch eine aktive Konstruktion nahe.
+40a:4.14	למילתא	ל/מילתא	AR/Ncfsd	-	o	die Sache	Lesart mit ל neben מילתא.
+40a:4.18	דְּמַתְמְהוּ	ד/תמה	ATr/Varmpa	-	p	dass sie sich wundern	-
+40a:4.19	עִילָּוַן	על	AR/Sp1cp	-	b	über uns	-
+40a:5.1	וְלִידְרְשַׁהּ	ו/דרש	AC/Vqi3ms/Sp3fs	-	p	und er soll sie öffentlich darlegen	-
+40a:8.1	וְלִיבְדְּקוּהָ	ו/בדק	AC/Vqi3mp/Sp3fs	-	p	und sie sollen sie prüfen	-
+40a:8.5	טְעִימָה	טעימה	HNcfsa	-	B	einer Probefärbung	-
+40a:9.1	וְלִיכְתְּבָה	ו/כתב	AC/Vqi3ms/Sp3fs	-	p	und er soll sie aufschreiben	-
+40a:9.2	אַדִּיסְקֵי	א/דיסקא	AR/Ncmpa	-	b	auf Rundschreiben	-
+40a:9.3	אַדִּיסְקֵי	א/דיסקא	AR/Ncmpa	-	b	auf Rundschreiben	-
+40b:1.7	אַדִּיסְקֵי	א/דיסקא	AR/Ncmpa	-	b	auf Rundschreiben	-
+40b:2.12	כְּוָותִי	כוות	AR/Sp1cs	-	Vergleich	wie ich	-
+40b:2.15	סְדִינוֹ	סדין	HNcmsc/Sp3ms	-	s	sein Leinentuch	-
+40b:5.11	כְּוָותִי	כוות	AR/Sp1cs	-	Vergleich	wie ich	-
+41a:12.8	סְדִינָא	סדינא	ANcmsd	-	o	ein Leinentuch	-
+41a:12.13	סְדִינָא	סדינא	ANcmsd	-	Thema	ein Leinentuch	-
+41a:16.5	טַצְדְּקֵי	טצדקא	ANcmpa	-	o	Ausflüchte	-
+41b:10.14	חָרִיץ	חריץ	HNcmsa	-	o	eine Furche	-
+41b:11.10	סִיסָא	סיסא	ANcmsd	-	o	ein Bündel	Nach Jastrow zu סיסא werden die Schaufäden aufgerollt.
+41b:11.12	חָיֵיט	חיט	AVqrmsa	-	p	er näht sie fest	-
+41b:11.14	מֵיחָט	חיט	AVqc	-	I	festnähen	Verstärkender Infinitiv zu חייט.
+41b:13.28	בְּגוּדָל	ב/גודל	HR/Ncmsa	-	d	in Daumenbreiten	Vergleichsangabe aus Maʾagarim 374 mit אגודל HNcmsa.
+42a:3.17	לְפָרוֹדַהּ	ל/פרד	AR/Vpc/Sp3fs	-	I	ihre Fäden zu trennen	-
+42a:7.15	לַירְחֵיק	רחק	AVai3ms	-	p	er soll weiter abrücken	-
+42a:10.7	תִּתְּקִיף	תקף	AVqi3fs	-	p	es soll Schwierigkeiten bereiten	Mit לא als Beruhigung verstanden. Die genaue Konstruktion ist unsicher.
+42a:11.9	מֵיעָף	עיף	AVqc	-	I	doppelt legen	-
+42a:11.13	וְאָבֵיק	ו/אבק	AC/Vqrmsa	-	p	und er verschlingt sie	-
+42a:11.15	מֵיבָק	אבק	AVqc	-	I	zu Schlaufen verschlingen	-
+42a:12.9	אָבֵיק	אבק	AVqrmsa	-	p	er verschlingt sie	-
+42a:12.15	כְּדִידַן	כ/דיד	AR/Pp1cp	-	Vergleich	wie bei uns	-
+42a:18.7	מִיפְסָיל	פסל	AVqc	-	I	für ungültig erklären	Verstärkender Infinitiv vor פסיל.
+42a:21.13	כּוּתִיִּים	כותי	HAgmpa	-	g	der Samaritaner	-
+42b:9.19	עִיבְּדָן	עבד	HVpp3ms/Sp3fp	-	p	er gerbte sie	-
+42b:10.19	וְסַמָּנִין	ו/סמן	HC/Ncmpa	-	o	und Zusatzstoffe	Vergleichsangabe aus Maʾagarim 22172 mit סמן HNcmpa.
+42b:10.26	וְטָעֲמִינַן	ו/טעם	AC/Vqrmpa	1cp	p	und wir machen eine Färbeprobe	-
+42b:10.29	וְשָׁדֵינַן	ו/שדי	AC/Vqrmpa	1cp	p	und wir werfen weg	-
+42b:10.30	לַיהּ	ל	AR/Sp3ms	-	o	es	Verweist voraus auf das weggeworfene Material. Die Menachot-Liste nennt „ihm“.
+42b:10.33	וְקָלֵינַן	ו/קלי	AC/Vqrmpa	1cp	p	und wir verbrennen	-
+42b:11.6	טְעִימָה	טעימה	HNcfsa	-	s	eine Probefärbung	-
+42b:11.15	טְעִימָה	טעימה	HNcfsa	-	s	eine Probefärbung	-
+42b:12.2	טְעִימָה	טעימה	HNcfsa	-	s	eine Probefärbung	-
+42b:12.15	טְעִימָה	טעימה	HNcfsa	-	s	eine Probefärbung	-
+42b:13.2	טְעִימָה	טעימה	HNcfsa	-	s	eine Probefärbung	-
+42b:15.8	נִיקַּחַת	לקח	HVNrfsa	-	p	sie wird gekauft	-
+42b:16.14	בְּגֶשֶׁם	בגשם	HT	-	x	Merkhilfe בגשם	-
+42b:16.16	מַגְבְּיָא	מגביא	ANcmsd	-	o	Alaun	מגביא גילא bezeichnet nach Jastrow flüssigen Alaun.
+43a:1.4	וְתָרֵי	ו/תרי	AC/Vqrmsa	-	p	und er weicht sie ein	-
+43a:1.10	אִיפְּרֵד	פרד	AVip3ms	-	p	verblasste	-
+43a:1.11	חֲזוּתַיהּ	חזותא	ANcfsc/Sp3fs	-	s	ihre Farbe	-
+43a:1.14	אִיפְּרֵד	פרד	AVip3ms	-	p	verblasste	-
+43a:1.15	חֲזוּתַיהּ	חזותא	ANcfsc/Sp3fs	-	s	ihre Farbe	-
+43a:2.11	אַרְכְּסָא	ארכס	AAamsd	-	a	fest durchgeknetet	Bezieht sich auf den Sauerteig aus Gerste.
+43a:2.12	דִּשְׂעָרֵי	ד/שערא	ATr/Ncmpa	-	g	aus Gerste	Zur Art des Sauerteigs.
+43a:2.16	אִישְׁתַּנַּאי	שני	AVip3ms	-	p	es veränderte sich	-
+43a:3.7	אַטְּעִימָה	א/טעימה	AR/Ncfsa	-	b	auf die Probefärbung bezogen	Vergleichsangabe aus Maʾagarim 308584 mit טעימה HNcfsa.
+43a:4.14	וְאִיפְּרֵד	ו/פרד	AC/Vip3ms	-	p	und sie verblasste	-
+43a:4.15	חֲזוּתַיהּ	חזותא	ANcfsc/Sp3fs	-	s	ihre Farbe	-
+43a:4.18	וְאִישְׁתַּנַּאי	ו/שני	AC/Vip3ms	-	p	und es veränderte sich	-
+43a:5.19	שְׁמוּעָתָא	שמועתא	ANcfpa	-	s	die Überlieferungen	אהדדי zeigt, dass die beiden Aussagen aufeinander bezogen werden.
+43a:6.9	אִיפְּרֵד	פרד	AVip3ms	-	p	verblasste	-
+43a:6.10	חֲזוּתַיהּ	חזותא	ANcfsc/Sp3fs	-	s	ihre Farbe	-
+43a:6.12	אִיפְּרֵד	פרד	AVip3ms	-	p	verblasste	-
+43a:6.13	חֲזוּתַיהּ	חזותא	ANcfsc/Sp3fs	-	s	ihre Farbe	-
+43a:6.19	אַרְכְּסָא	ארכס	AAamsd	-	a	fest durchgeknetet	Bezieht sich auf den Sauerteig aus Gerste.
+43a:6.20	אִישְׁתַּנַּי	שני	AVip3ms	-	p	es veränderte sich	-
+43a:6.27	שְׁמוּעָתָא	שמועתא	ANcfpa	-	s	die Überlieferungen	אהדדי zeigt, dass die beiden Aussagen aufeinander bezogen werden.
+43a:7.15	וְאַצְלַח	ו/צלח	AC/Vap3ms	-	p	und es gedieh	-
+43a:7.16	עִיסְקַיְיהוּ	עסק	ANcmpc/Sp3mp	-	s	ihre Geschäfte	-
+43b:10.5	שֶׁסִּיבְּבָן	ש/סבב	HTr/Vpp3ms/Sp3fp	-	p	dass er sie umgab	-
+43b:13.35	דְּמוּת	דמות	HNcfsc	-	s	die Gestalt	-
+43b:16.8	טָבֵי	טב	AAampa	-	a	gute	Mit יומי sind Festtage gemeint.
+43b:16.13	וּמַגְדֵי	ו/מגדא	AC/Ncmpa	-	B	und feine Früchte	-
+43b:17.13	אֵלוּ	אלו	HPdxcp	-	h	dies	-
 44a:2.19	דָּמָיו	דמים	HNcmpc/Sp3ms	-	s	sein Preis	יקרִים bezieht sich auf den hohen Preis des חלזון. Das vorangehende בדמו bezeichnet dagegen sein Blut. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Menachot-Liste nennt „Blut“ als Formvorschlag.
+44a:5.34	סוּלָּם	סולם	HNcmsa	-	s	eine Leiter	-
+44a:6.40	מַנִּיחָתְךָ	נוח	HVhrfsa/Sp2ms	-	p	ich lasse dich gehen	Die Sprecherin verwendet die feminine Form. Vergleichsangabe aus Maʾagarim 19863 mit נוח HVhr.
+44a:8.4	מניחך	נוח	HVhrmsa/Sp2ms	-	p	ich lasse dich gehen	Maskuline Variante neben der zur Sprecherin passenden Form מניחתך.
+44a:8.5	מַנִּיחָתְךָ	נוח	HVhrfsa/Sp2ms	-	p	ich lasse dich gehen	Die Sprecherin verwendet die feminine Form. Vergleichsangabe aus Maʾagarim 19863 mit נוח HVhr.
+44a:10.12	וְיַעֲשׂוּנִי	ו/עשה	HC/Vqi3mp/Sp1cs	-	p	und sie sollen mich machen	-
+44a:10.13	גִּיּוֹרֶת	גיורת	HNcfsa	-	y	zur Konvertitin	Ergänzung zu ויעשוני. Die Menachot-Liste nennt „Konvertitin“.
+44a:13.18	מִיכָּן	מכאן	HD	-	D	von da an	-
 44a:19.7	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	Zahlwort im Status constructus vor עֲשֵׂה. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+44b:5.9	לִכְדִזְעֵירִי	ל/כ/ד/זעירי	AR/R/Tr/Np	-	b	für eine Aussage wie die Seiris	-
+44b:6.5	לִכְדִזְעֵירִי	ל/כ/ד/זעירי	AR/R/Tr/Np	-	b	für eine Aussage wie die Seiris	-
+44b:9.18	דְּמִיתְאַמְרָא	ד/אמר	ATr/Virfsa	-	p	dass vorgetragen wird	-
+45a:1.8	דַּעֲצֶרֶת	ד/עצרת	ATr/Ncfsa	-	g	des Wochenfestes	-
+45a:1.11	הֲוָיָה	הויה	HNcfsa	-	q	die Formulierung mit „sein“	-
+45a:2.2	דַּעֲצֶרֶת	ד/עצרת	ATr/Ncfsa	-	g	des Wochenfestes	Vergleichsangabe aus Maʾagarim 24325 mit ד/עצרת ATr/Ncmsa.
+45a:13.16	מִלּוּאִים	מילואים	HNcmpa	-	o	Einweihungsopfer	-
+45a:16.6	שֹׁגֶה	שגה	HVqrmsa	-	a	der sich irrt	-
+45a:18.8	שֹׁגֶה	שגה	HVqrmsa	-	a	der sich irrt	-
+45b:17.2	נַנָּס	ננס	HNp	-	N	Nannas	-
+45b:18.2	נַנָּס	ננס	HNp	-	N	Nannas	-
+45b:18.14	מִ״יִּהְיוּ״	מן/היה	HR/Vqi3mp	-	q	aus „sie sollen sein“	-
+45b:21.6	מִ״יִּהְיוּ״	מן/היה	HR/Vqi3mp	-	q	aus „sie sollen sein“	-
+45b:23.2	נַנָּס	ננס	HNp	-	N	Nannas	-
+46a:5.24	נַנָּס	ננס	HNp	-	N	Nannas	-
+46a:5.25	וְרַבִּי	ו/רבי	HC/Ncmsa	-	t	und Rabbi	Titel vor dem Namen Akiva.
+46a:11.6	מַכְנִיסָהּ	כנס	HVhrmsa/Sp3fs	-	p	er bringt sie hinein	Der Kontext bezieht die Rückführung auf die Opfergabe mit ihrem Brot.
+46a:13.21	מְרַצֶּה	רצה	HVprmsa	-	p	erwirkt Annahme	-
+46a:15.15	תִּיפְּסֵל	פסל	AVii3fs	-	p	sie soll ungültig werden	-
+46b:4.3	נַנָּס	ננס	HNp	-	N	Nannas	-
+46b:6.16	וּפַר	ו/פר	HC/Ncmsa	-	s	und ein Stier	-
+46b:10.12	אַחֲרִינִי	אחרין	AAampa	-	a	andere	-
+46b:11.26	קָדַשׁוֹ	קדש	HVqp3ms/Sp3ms	-	p	er hat es geheiligt	Mit לא verneint. Die Punktierung passt nicht glatt zum folgenden הלחם. Auch „das Brot wurde geheiligt“ ist denkbar.
+46b:11.27	הַלֶּחֶם	ה/לחם	HTd/Ncmsa	-	o	das Brot	Nimmt das Suffix in קדשו auf. Die Lesung als Subjekt bei anderer Verbauffassung bleibt möglich.
+46b:13.14	עִיבּוּר	עיבור	HNcmsc	-	o	die Veränderung	עיבור צורה bezeichnet das Abwarten bis zum Verlust der Opferfähigkeit.
+46b:16.12	בּוּכְרִי	בוכרי	HNp	-	N	Buchri	-
+46b:19.15	מְנַדְּבִי	נדב	AVprmpa	-	p	sie stiften freiwillig	-
+46b:24.18	הַקְרָבָתָם	הקרבה	HNcfsc/Sp3mp	-	g	ihrer Darbringung	-
+46b:24.28	הַקְרָבָתָם	הקרבה	HNcfsc/Sp3mp	-	g	ihrer Darbringung	-
+47b:4.1	מִדִּזְרִיקַת	מן/ד/זריקה	HR/Tr/Ncfsc	-	b	daraus, dass die Sprengung	-
+47b:6.2	בִּדְאִיתַנְהוּ	ב/ד/אית	AR/Tr/T/Sp3mp	-	b	wenn sie sich befinden	-
+47b:7.12	מִיפַּסְלִי	פסל	AVirmpa	-	p	sie werden ungültig	-
+47b:9.11	זְבִיחָה	זביחה	HNcfsa	-	s	die Schlachtung	-
+48a:3.13	גַּוַּואי	גוואי	AD	-	R	drinnen	-
+48a:4.9	גַּוַואי	גוואי	AD	-	R	drinnen	-
+48a:4.13	הָוְויָין	הוי	AVqrfpa	-	p	sie werden	-
+48a:5.8	פּוֹדָן	פדה	HVqrmsa/Sp3fp	-	p	er löst sie aus	Vergleichsangabe aus Maʾagarim 25115 mit פדי HVqrmsa.
+48a:5.10	פּוֹדָן	פדה	HVqrmsa/Sp3fp	-	p	er löst sie aus	Vergleichsangabe aus Maʾagarim 25115 mit פדי HVqrmsa.
+48a:9.4	טִירָתָא	טירתא	ANp	-	N	Tirta	Beiname des Rabbi Chanina.
+48a:10.6	הִפְסַדְתָּ	פסד	HVhp2ms	-	p	du hast um den Anspruch gebracht	-
+48a:12.10	יֻתְּנוּ	נתן	HVNi3mp	-	p	sie sollen aufgetragen werden	-
+48b:14.19	שֶׁבְּהֶכְשֵׁירוֹ	ש/ב/הכשר	HTr/R/Ncmsc/Sp3ms	-	a	das in gültiger Weise erfolgt	-
+49a:1.2	אַ״זֹּאת	א/זאת	AR/Pdxfs	-	b	auf „dies“	-
+49a:3.7	בִּכְסָבוּר	ב/כ/סבר	HR/R/Vqsmsa	-	b	wenn er irrtümlich annahm	כסבור steht als feste Wendung für eine Annahme.
+49a:10.14	חֲרֵבָה	חרב	HAafsa	-	Thema	ein trockenes Speisopfer	-
+49a:10.21	חֲרֵבָה	חרב	HAafsa	-	y	trocken	-
+49a:12.20	עָקַיר	עקר	AVqrmsa	-	p	er hebt auf	-
+49b:11.4	דְּהָאִיכָּא	ד/הא/איכא	ATr/T/T	-	p	denn es gibt ja	-
+50a:4.17	נִתְחַנֵּךְ	חנך	HVDp3ms	-	p	wurde eingeweiht	Vergleichsangabe aus Maʾagarim 10989 mit חנך HVtp3ms.
+50a:4.20	נִתְחַנֵּךְ	חנך	HVDp3ms	-	p	wurde eingeweiht	Vergleichsangabe aus Maʾagarim 10989 mit חנך HVtp3ms.
+50a:7.5	נִתְחַנֵּךְ	חנך	HVDp3ms	-	p	wurde eingeweiht	Vergleichsangabe aus Maʾagarim 10989 mit חנך HVtp3ms.
+50a:7.8	נִתְחַנֵּךְ	חנך	HVDp3ms	-	p	wurde eingeweiht	Vergleichsangabe aus Maʾagarim 10989 mit חנך HVtp3ms.
+50a:15.10	אִיחַנּוֹכֵי	חנך	AVPc	-	I	eingeweiht werden	-
+50a:15.13	מִחַנַּךְ	חנך	AVPrmsa	-	p	er wird eingeweiht	-
+50a:15.16	מְיקַדֵּישׁ	קדש	AVirmsa	-	p	er wird geheiligt	-
+50a:17.4	זוֹהִי	זוהי	HPdxfs	-	h	dies ist	Feminine Lesart neben זהו zu קטרת.
+50a:18.22	מַקְרְבִי	קרב	AVarmpa	-	p	sie bringen dar	-
+50b:7.16	וְחוֹצֵהוּ	ו/חצה	HC/Vqrmsa/Sp3ms	-	p	und er halbiert es	Vergleichsangabe aus Maʾagarim 11305 mit ו/חצי HC/Vqrmsa.
+50b:9.7	וְחוֹצֵהוּ	ו/חצה	HC/Vqrmsa/Sp3ms	-	p	und er halbiert es	Vergleichsangabe aus Maʾagarim 11305 mit ו/חצי HC/Vqrmsa.
+50b:11.6	וְחוֹצֵהוּ	ו/חצה	HC/Vqrmsa/Sp3ms	-	p	und er halbiert es	Vergleichsangabe aus Maʾagarim 11305 mit ו/חצי HC/Vqrmsa.
+50b:11.13	אוֹבְדִין	אבד	HVqrmpa	-	p	gehen verloren	-
+50b:13.13	עִיבּוּר	עיבור	HNcmsc	-	o	die Veränderung	עיבור צורה bezeichnet das Abwarten bis zum Verlust der Opferfähigkeit.
+50b:14.14	עִיבּוּר	עיבור	HNcmsc	-	o	die Veränderung	עיבור צורה bezeichnet das Abwarten bis zum Verlust der Opferfähigkeit.
+50b:16.18	מְטַגְּנָהּ	טגן	HVprmsa/Sp3fs	-	p	er brät sie	-
+50b:16.24	מְטַגְּנָהּ	טגן	HVprmsa/Sp3fs	-	p	er brät sie	Vergleichsangabe aus Maʾagarim 12029 mit טגן HVprfsa/Sp3fs.
+50b:20.14	אִינַּשְׁפָה	נשף	AVip3fs	-	p	sie verlor ihren Glanz	Nach Jastrow zu נשף vom altbacken werdenden Gebäck.
+51a:2.12	אִיפְּסִילָא	פסל	AVip3fs	-	p	sie wurde ungültig	-
+51a:6.5	תבש״ט	תבשט	HT	-	q	Merkhilfe für Regelmäßigkeit, Pflicht, Schabbat und Unreinheit	-
+51a:6.6	מתבש״ט	מן/תבשט	HR/T	-	q	aus dem Vergleichsfall תבש״ט	-
+51a:7.3	תבש״ט	תבשט	HT	-	q	Merkhilfe für Regelmäßigkeit, Pflicht, Schabbat und Unreinheit	-
+51a:7.4	מִשֶּׁאֵינוֹ	מן/ש/אין	HR/Tr/Tn/Sp3ms	-	b	von einem Fall, auf den dies nicht zutrifft	-
+51a:7.5	תבש״ט	תבשט	HT	-	q	Merkhilfe für Regelmäßigkeit, Pflicht, Schabbat und Unreinheit	-
+51a:8.6	יגי״ל	יגיל	HT	-	q	Merkhilfe für den Einzelnen, den eigenen Anlass, Wein und Weihrauch	-
+51a:8.7	מיגי״ל	מן/יגיל	HR/T	-	q	aus dem Vergleichsfall יגי״ל	-
+51a:9.3	יגי״ל	יגיל	HT	-	q	Merkhilfe für den Einzelnen, den eigenen Anlass, Wein und Weihrauch	-
+51a:9.4	מִשֶּׁאֵינוֹ	מן/ש/אין	HR/Tr/Tn/Sp3ms	-	b	von einem Fall, auf den dies nicht zutrifft	-
+51a:9.5	יגי״ל	יגיל	HT	-	q	Merkhilfe für den Einzelnen, den eigenen Anlass, Wein und Weihrauch	-
+51a:19.20	כְּדִמְסַיֵּים	כ/ד/סיים	AR/Tr/Vprmsa	-	Vergleich	wie er abschließt	-
+51b:5.4	חׇק	חוק	HNcmsc	-	q	Satzung	-
+51b:12.4	חׇק	חוק	HNcmsc	-	q	Satzung	-
+51b:13.21	בְּ״לֹא	ב/לא	HR/Tn	-	q	unter „nicht“	-
+51b:21.6	מִידַּחְקָא	דחק	AVirfsa	-	p	sie gerät in Bedrängnis	-
+51b:21.7	לִישְׁכָּה	לשכה	HNcfsa	-	s	die Kammer	Hier geht es um die Mittel der Tempelkasse. Die Menachot-Liste nennt „eine Kammer“.
+51b:21.9	דְּלִגְבֵּי	ד/גבי	ATr/Vqi3ms	-	p	dass man eintreiben soll	-
+52a:11.6	בַּחֲבִיתִּים	ב/ה/חביתים	HR/Td/Ncmpa	-	b	bei den Pfannenkuchen des Hohepriesters	Vergleichsangabe aus Maʾagarim 9787 mit ב/חביתה HR/Ncfpa.
+52a:11.17	שְׁמִינִי	שמיני	HAomsa	-	s	der Achte	-
+52a:11.18	בַּחֲבִיתִּים	ב/ה/חביתים	HR/Td/Ncmpa	-	b	bei den Pfannenkuchen des Hohepriesters	-
+52a:16.5	מִבִּישׁוּתִין	מן/בישותא	AR/Ncfsc/Sp1cp	-	b	von unseren schlechten Aussagen	-
+52a:16.8	מִטֵּיבוּתִין	מן/טיבותא	AR/Ncfsc/Sp1cp	-	b	von unseren guten Aussagen	-
+52a:17.6	טֵיבוּתִין	טיבותא	ANcfsc/Sp1cp	-	y	eine unserer guten Aussagen	Die Endung wird als Possessivsuffix verstanden. Eine Plurallesung ist ebenfalls möglich.
+52b:6.7	דְּהוּכְפְּלָה	ד/כפל	HTr/VHp3fs	-	p	dass sie verdoppelt wurde	-
+52b:7.20	הוּכְפַּל	כפל	HVHp3ms	-	p	wurde verdoppelt	-
+53a:5.6	מִדְּלָקֵי	מן/ד/לקי	AR/Tr/Vqrmsa	-	b	daraus, dass man Schläge erhält	-
+53a:6.16	רְבִיכָה	רביכה	HNcfsa	-	y	in heißem Wasser gebrühtes Gebäck	-
+53a:8.12	וְאִיפְּסוֹלֵי	ו/פסל	AC/Vic	-	I	und ungültig werden	-
+53a:10.14	יַחֲמִיצוּ	חמץ	HVhi3mp	-	p	sie sollen säuern	-
+53a:11.7	הַחְיֶיהָ	חיה	HVhv2ms/Sp3fs	-	p	erhalte sie am Leben	Wortspiel mit תהיה. Der Teig soll ungesäuert bleiben. Vergleichsangabe aus Maʾagarim 10375 mit חיי HVhv.
+53a:13.11	אַבְטוֹלָס	אבטולס	HNp	-	n	Awtolas	-
+53a:14.10	אֲבָהָן	אב	ANcmpa	-	g	vornehmer Vorfahren	-
+53a:14.14	אֲבָהָן	אב	ANcmpa	-	g	vornehmer Vorfahren	-
+53a:14.18	אִישָּׁא	אישא	ANcfsd	-	s	Feuer	-
+53a:14.19	תֵּיכְלֵיהּ	אכל	AVqi3fs/Sp3ms	-	p	es soll ihn verzehren	-
+53a:15.3	עֲכִירָא	עכיר	AAafsa	-	y	getrübt	-
+53b:3.40	הֵטִיבָה	יטב	HVhv2ms	-	p	tue Gutes	-
+53b:6.24	מִיעוּטָן	מיעוט	HNcmsc/Sp3fp	-	s	eine Minderheit von ihnen	-
+53b:7.24	רָעָתֵכִי	רעה	HNcfsc/Sp2fs	-	s	deine Bosheit	-
+53b:9.15	מִילֵּיהֶן	מילה	HNcfpc/Sp3fp	-	g	ihrer Worte	Vergleichsangabe aus Maʾagarim 17604 mit מִלָּה.
+53b:9.18	נִיתְרוֹעֲעוּ	רעע	HVDp3cp	-	p	sie zerbrachen	Vergleichsangabe aus Maʾagarim 31288 mit רעע.
+53b:9.36	מִמֶּנוּ״	מן	HR/Sp1cp	-	Vergleich	als wir	Der folgende Midrasch bezieht dieselbe Schreibung auf „als er“.
+53b:9.39	מִמֶּנוּ״	מן	HR/Sp1cp	-	Vergleich	als wir	Der folgende Midrasch bezieht dieselbe Schreibung auf „als er“.
+53b:12.52	כְּתִיתָה	כתיתה	HNcfsa	-	B	Zerstoßen	-
+53b:13.4	הַשְּׂאוֹר	ה/שאור	HTd/Ncmsa	-	o	den Sauerteig	Objekt zu בודה. Die Menachot-Liste nennt „Rest“.
+53b:13.5	בּוֹדֶה	בדה	HVqrmsa	-	p	er entnimmt ein Stück	Der Sauerteig wird aus dem Teig der Brote selbst gewonnen.
+53b:13.8	וּמְחַמְּיצָן	ו/חמץ	HC/Vprmsa/Sp3fp	-	p	und er lässt sie säuern	-
+53b:17.4	וְלַיחְמְצֵיהּ	ו/חמץ	AC/Vai3ms/Sp3ms	-	p	und er soll es säuern lassen	-
+53b:17.6	וְלַיְתְיַהּ	ו/אתי	AC/Vai3ms/Sp3fs	-	p	und er soll es bringen	-
+53b:17.7	וְנִילוּשֵׁיהּ	ו/לוש	AC/Vqi1cp/Sp3ms	-	p	und wir kneten es	-
+54a:8.18	מִשְׁתַּעֲרִין	שער	AVPrmpa	-	p	sie werden bemessen	-
+54a:14.8	וְצָמַק	ו/צמק	HC/Vqp3ms	-	p	und es schrumpfte	-
+54b:1.7	וְצָמַק	ו/צמק	HC/Vqp3ms	-	p	und es schrumpfte	-
+55b:2.21	לִישָׁתָהּ	לישה	HNcfsc/Sp3fs	-	o	ihr Kneten	-
+55b:2.22	וַעֲרִיכָתָהּ	ו/עריכה	HC/Ncfsc/Sp3fs	-	o	und ihr Formen	-
+55b:9.3	אַפְטוֹרִיקִי	אפטוריקי	HNp	-	n	Aftoriki	-
+55b:12.30	שֶׁטְּעוּנוֹת	ש/טען	HTr/Vqsfpa	-	p	die erfordern	-
+55b:15.18	וְאִיתְרַבּוֹ	ו/רבי	AC/Vip3mp	-	p	und sie wurden einbezogen	-
+55b:17.4	מִ״וְשָׁחַט	מן/ו/שחט	HR/C/Vqp3ms	-	q	aus „und er schlachte“	-
+55b:19.8	לִיתְרַבֵּי	רבי	AVii3ms	-	p	er möge einbezogen werden	-
+56a:8.19	שֶׁלָּא	ש/לא	HTr/Tn	-	m	für das er nicht	-
+56a:11.16	שֶׁלָּא	ש/לא	HTr/Tn	-	m	für das er nicht	-
+56a:17.16	עֲרִיכָתָהּ	עריכה	HNcfsc/Sp3fs	-	B	ihr Formen	-
+56a:17.19	אֲפִיָּיתָהּ	אפייה	HNcfsc/Sp3fs	-	B	ihr Backen	Vergleichsangabe aus Maʾagarim 307878 mit אפיה HNcfsa.
+56a:18.4	דַּעֲרַךָ	ד/ערך	ATr/Vqp3ms	-	p	dass er formte	-
+56a:18.9	דַּעֲרַךָ	ד/ערך	ATr/Vqp3ms	-	p	dass er formte	-
+56a:18.11	וִיהַיב	ו/יהב	AC/Vqp3ms	-	p	und er gab	-
+56b:2.20	וְ״לֹא	ו/לא	HC/Tn	-	q	und „nicht“	-
+56b:7.16	לִיתַּסְרִי	אסר	AVii3mp	-	p	sie sollten verboten sein	Abweichender Auslaut neben ליתסרו.
+56b:9.12	וְנִתְחַמְּצָה	ו/חמץ	HC/VDp3fs	-	p	und sie säuerte	Vergleichsangabe aus Maʾagarim 10849 mit ו/חמץ HC/Vtp3fs.
+56b:9.13	מֵאֵלֶיהָ	מן/אל	HR/R/Sp3fs	-	d	von selbst	Ungesteuerter Gärungsvorgang. Die Menachot-Liste nennt „von selbst“.
+57a:6.23	לְבָבָא	ל/בבא	AR/Ncmsd	-	b	für die Öffnung eines Schlüssels	Die Deutung des Schlüsselteils ist unsicher. Vgl. Jastrow zu אקלידא.
+57a:7.43	לְבָבָא	ל/בבא	AR/Ncmsd	-	b	für die Öffnung eines Schlüssels	Die Deutung des Schlüsselteils ist unsicher. Vgl. Jastrow zu אקלידא.
+57a:11.7	וְחִימְּצָהּ	ו/חמץ	HC/Vpp3ms/Sp3fs	-	p	und er ließ sie säuern	-
+57a:11.11	אִיפְּסִילָה	פסל	AVip3fs	-	p	sie wurde ungültig	-
+57a:15.19	לְחִימּוּץ	ל/חימוץ	HR/Ncmsa	-	b	hinsichtlich des Säuerungsverbots	Vergleichsangabe aus Maʾagarim 308452 mit חמוץ HNcmsa.
+57a:15.30	לְחִימּוּץ	ל/חימוץ	HR/Ncmsa	-	b	hinsichtlich des Säuerungsverbots	Vergleichsangabe aus Maʾagarim 308452 mit חמוץ HNcmsa.
+57b:3.9	הַצָּעָה	הצעה	HNcfsa	-	s	der Wortlaut	-
+57b:3.18	לְחִימּוּץ	ל/חימוץ	HR/Ncmsa	-	b	hinsichtlich des Säuerungsverbots	Vergleichsangabe aus Maʾagarim 308452 mit חמוץ HNcmsa.
+57b:3.29	לְחִימּוּץ	ל/חימוץ	HR/Ncmsa	-	b	hinsichtlich des Säuerungsverbots	Vergleichsangabe aus Maʾagarim 308452 mit חמוץ HNcmsa.
+57b:6.30	סֹלֶת	סולת	HNcfsa	-	g	Feinmehl	-
+57b:6.40	שֶׁנֶּאֱפוּ	ש/אפה	HTr/VNp3cp	-	p	dass sie gebacken wurden	Vergleichsangabe aus Maʾagarim 2533 mit ש/אפי HTr/VNp3cp.
+57b:10.15	דְּכַיְילָא	ד/כיל	ATr/Vqp3ms/Sp3fs	-	p	dass er sie abmaß	Das Suffix bezieht sich auf die Gabe.
+57b:11.13	לָשׁ	לוש	AVqp3ms	-	p	er knetete	-
+58a:9.9	הַסַּלִּין	ה/סל	HTd/Ncmpa	-	g	der Körbe	-
+58a:9.12	וְהַסַּלִּים	ו/ה/סל	HC/Td/Ncmpa	-	s	und die Körbe	-
+59a:17.2	פִּיגּוּלָא	פיגולא	ANcmsd	-	o	Piggul	-
+59a:21.1	מוּגָּשׁ	נגש	HVHrmsa	-	q	wird herangebracht	-
+59b:2.1	פִּיגּוּלָא	פיגולא	ANcmsd	-	q	Piggul	-
+59b:10.24	מִיבַּלְעָא	בלע	AVirfsa	-	p	sie wird aufgenommen	-
+59b:10.28	מִיבַּלְעָא	בלע	AVirfsa	-	p	sie wird aufgenommen	-
+59b:12.7	מִיבַּלְעָא	בלע	AVirfsa	-	p	sie wird aufgenommen	-
 60a:3.14	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	mit zwei	שני zählt hier כהנים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+60b:4.28	תַּשְׁוֶה	שוה	HVqi3fs	-	p	sie soll ihnen gleichen	-
+60b:16.5	מְצוּיָיה	מצוי	HAafsa	-	y	häufig	-
+61b:4.14	וְרַב	ו/רב	AC/Aamsa	-	p	und groß ist	גבריה ist das Subjekt. רב bezeichnet hier die Größe seiner Autorität.
+61b:4.15	גֻּבְרֵיהּ	גוברא	ANcmsc/Sp3ms	-	s	seine Bedeutung	-
+62a:7.5	עֲצֶרֶת	עצרת	HNcfsa	-	g	des Wochenfestes	-
+62a:9.1	נִישְׁתַּקֵּל	שקל	HVDp3ms	-	p	er hält sich die Waage	Die Schriftstelle lässt zwei gleichwertige Deutungen zu. Vergleichsangabe aus Maʾagarim 33804 mit שׁקל HVtp.
+62a:11.9	יַרְכוֹתֵיהֶן	ירך	HNcfpc/Sp3fp	-	B	ihren Schenkeln	Vergleichsangabe aus Maʾagarim 13873 mit יָרֵךְ.
+62a:17.20	לְאִתְגָּרוֹיֵי	ל/גרי	AR/VPc	-	I	sich mit ihm anzulegen	-
+63a:2.9	אַרִחוּשֵׁי	א/ריחוש	AR/Ncmpc	-	b	für die Regungen	Vergleichsangabe aus Maʾagarim 310012 mit רחוש HNcmsa.
+63a:2.18	אַמַּחְבּוֹאֵי	א/מחבוא	AR/Ncmpc	-	b	für die Geheimnisse	Vergleichsangabe aus Maʾagarim 17059 mit מחבוא HNcmsa.
+63a:3.5	אַמַּחְבּוֹאֵי	א/מחבוא	AR/Ncmpc	-	b	für die Geheimnisse	-
+63a:3.13	אַרִחוּשֵׁי	א/ריחוש	AR/Ncmpc	-	b	für die Regungen	Vergleichsangabe aus Maʾagarim 310012 mit רחוש HNcmsa.
+63a:3.19	שִׂיפְוָותֵיהּ״	שפוותא	ANcfpc/Sp3ms	-	s	seine Lippen	-
+63a:7.21	בִּלְוָטֵי	בלוט	HNcmpc	-	g	der Nüsse	Jastrow zu בלוט führt die griechischen Nüsse dieser Stelle an. Vergleichsangabe aus Maʾagarim 4211 mit בַּלּוּט.
+63b:11.7	מוּבְחָר	בחר	HVHrmsa	-	a	von erlesener Qualität	-
+63b:12.9	מוּבְחָר	בחר	HVHrmsa	-	a	von erlesener Qualität	-
+63b:13.7	מוּבְחָר	בחר	HVHrmsa	-	a	von erlesener Qualität	-
+63b:13.26	בְּהַרְקָדָה	ב/הרקדה	HR/Ncfsa	-	d	beim Sieben	-
+64a:3.8	סְגַן	סגן	HNcmsc	-	t	Vorsteher	-
+64a:4.6	סְגַן	סגן	HNcmsc	-	t	Vorsteher	-
+64a:6.9	סְגַן	סגן	HNcmsc	-	t	Vorsteher	-
+64a:19.13	בְּעוֹקֶץ	ב/עוקץ	HR/Ncmsa	-	b	an einem Stiel	-
+64a:19.27	מְמַעֲטָא	מעט	AVPrfsa	-	p	wird vermindert	-
+64b:5.18	וַאֲרִיסְטוֹבְּלוּס	ו/אריסטובלוס	HC/Np	-	s	und Aristobulos	Vergleichsangabe aus Maʾagarim 3041 mit ארסטובלוס HNp.
+64b:6.8	יְוָונִית	יוונית	HNcfsa	-	g	der griechischen Sprache	Vergleichsangabe aus Maʾagarim 13154 mit יוני HNcmsa.
+64b:6.12	יְוָונִית	יוונית	HNcfsa	-	g	der griechischen Sprache	-
+64b:7.11	יְוָונִית	יוונית	HNcfsa	-	g	der griechischen Sprache	Vergleichsangabe aus Maʾagarim 13156 mit יונית HNcfsa.
+64b:7.25	סוֹכֵר	סוכר	HNp	-	N	Socher	-
+64b:8.10	אַכְרֻזוֹ	כרז	AVap3mp	-	v	sie ließen ausrufen	-
+64b:9.21	אַסִּיכְרָא	א/סיכרא	AR/Ncmsd	-	R	auf einen Riegel	Nach Jastrow zu סוכרא dient die Gebärde als Hinweis auf den Ortsnamen.
+64b:9.30	סוֹכֵר״	סוכר	HNp	-	N	Socher	-
+64b:9.32	סוֹכֵר	סוכר	HNp	-	N	Socher	-
+64b:9.33	עַיִן״	עין	HNp	-	N	Ajin	Zweite mögliche Reihenfolge des Ortsnamens.
+64b:10.12	לְיַמָּתִי״	ל/ימה	HR/Ncfsc/Sp1cs	-	q	„für mein Meer“	Zunächst als Hinweis auf eine starke Blutung verstanden, später auf eine Gefahr auf See bezogen. Vergleichsangabe aus Maʾagarim 13407 mit ל/ימה HR/Ncfsa.
+64b:10.15	לְעוֹנָתִי״	ל/עונה	HR/Ncfsc/Sp1cs	-	q	„für meine Regel“	Später als Hinweis auf eine Gefahr für das Auge gedeutet. Vergleichsangabe aus Maʾagarim 23247 mit ל/עונה HR/Ncfsa.
+64b:11.6	לְיַמָּתִי״	ל/ימה	HR/Ncfsc/Sp1cs	-	q	„für mein Meer“	Zunächst als Hinweis auf eine starke Blutung verstanden, später auf eine Gefahr auf See bezogen.
+64b:11.7	לְיַמָּתִי	ל/ימה	HR/Ncfsc/Sp1cs	-	b	für meinen starken Blutfluss	So die erste Deutung der bildlichen Angabe „mein Meer“.
+64b:11.9	לְעוֹנָתִי״	ל/עונה	HR/Ncfsc/Sp1cs	-	q	„für meine Regel“	Später als Hinweis auf eine Gefahr für das Auge gedeutet. Vergleichsangabe aus Maʾagarim 23247 mit ל/עונה HR/Ncfsa.
+64b:12.17	וְאַשְׁכֻּח	ו/שכח	AC/Vav2ms	-	p	und finde es heraus	Die Punktierung legt eine Aufforderung nahe. Dem Sinn nach auch „und sie fanden es“.
+65a:3.3	בָּיֵיל	ביל	AVqrmsa	-	p	er studierte eingehend	Wortspiel mit בלשן. Vgl. Jastrow zu ביל.
+65a:3.4	לִישָּׁנֵי	לישנא	ANcmpa	-	o	Sprachen	Objekt zu בייל. Die Menachot-Liste nennt „Fassungen“.
+65a:12.17	מְשִׁיבוֹ	שוב	HVhrmsa/Sp3ms	-	v	er antwortete ihm	-
+65a:12.22	מְפַטְפֵּט	פטפט	HVprmsa	-	v	er schwatzte	-
+65b:5.20	מָחֳרַת	מחרת	HNcfsc	-	D	der Tag nach	-
+65b:5.26	שֶׁסְּפִירָתָהּ	ש/ספירה	HTr/Ncfsc/Sp3fs	-	s	dessen Zählung	-
+65b:7.3	עֲצֶרֶת	עצרת	HNcfsa	-	s	das Wochenfest	-
+65b:7.9	נִיכֶּרֶת	נכר	HVNrfsa	-	p	erkennbar	Feminines Partizip mit תהא.
+65b:7.10	מִשֶּׁלְּפָנֶיהָ	מן/ש/ל/פנים	HR/Tr/R/Ncmpc/Sp3fs	-	b	von dem vor ihr liegenden	-
+65b:11.24	סְפִירוֹת	ספירה	HNcfpa	-	s	Zählungen	-
+66a:1.13	שֶׁסְּפִירָתָהּ	ש/ספירה	HTr/Ncfsc/Sp3fs	-	s	dessen Zählung	-
+66a:9.10	בָּתְרָאֵי	בתרא	AAampa	-	a	die letzten	-
+66a:10.11	לְמִימְנֵי	ל/מני	AR/Vqc	-	I	zu zählen	-
+66a:10.14	לְמִימְנֵי	ל/מני	AR/Vqc	-	I	zu zählen	-
+66a:16.5	לְמִימְנֵי	ל/מני	AR/Vqc	-	I	zu zählen	-
+66a:16.8	לְמִימְנֵי	ל/מני	AR/Vqc	-	I	zu zählen	-
+66b:2.2	קָלוּי	קלה	HVqsmsa	-	a	geröstet	-
+66b:2.8	קָלוּי״	קלה	HVqsmsa	-	a	geröstet	-
+66b:2.11	קָלוּי״	קלה	HVqsmsa	-	a	geröstet	-
+66b:4.3	בָּאֳהָבִים״	ב/אהבים	HR/Ncmpa	-	d	in Liebesfreuden	-
+66b:4.9	בָּאֳהָבִים	ב/אהבים	HR/Ncmpa	-	d	in Liebesfreuden	-
+66b:5.7	וְנִתְחַטֵּא	ו/חטא	HC/VDp3ms	-	p	und er gibt sich ausgelassen	Deutung des Ausdrucks נעלסה. Der genaue Sinn ist unsicher.
+66b:10.3	דְּמֵירוּחַ	ד/מירוח	HTr/Ncmsc	-	s	dass das Glätten des Getreidehaufens	Vergleichsangabe aus Maʾagarim 308957 mit מרוח HNcmsa.
+66b:13.5	דְּמֵירוּחַ	ד/מירוח	HTr/Ncmsc	-	s	dass das Glätten des Getreidehaufens	Vergleichsangabe aus Maʾagarim 308957 mit מרוח HNcmsa.
+66b:14.12	וּמִשֶּׁל	ו/מן/של	HC/R/R	-	b	und vom Ertrag von	Vergleichsangabe aus Maʾagarim 32844 mit ו/מן/של HC/R/Ncmsa.
+66b:14.17	וּמִשֶּׁל	ו/מן/של	HC/R/R	-	b	und vom Ertrag von	Vergleichsangabe aus Maʾagarim 32844 mit ו/מן/של HC/R/Ncmsa.
+66b:14.18	כּוּתִיִּים	כותי	HAgmpa	-	B	Samaritanern	-
+66b:14.21	כּוּתִיִּים	כותי	HAgmpa	-	B	Samaritanern	-
+66b:14.22	וּמִשֶּׁל	ו/מן/של	HC/R/R	-	b	und vom Ertrag von	Vergleichsangabe aus Maʾagarim 32844 mit ו/מן/של HC/R/Ncmsa.
+66b:15.12	וּמִשֶּׁל	ו/מן/של	HC/R/R	-	b	und vom Ertrag von	-
+66b:15.16	כּוּתִיִּים	כותי	HAgmpa	-	B	Samaritanern	-
+66b:15.17	וּמִשֶּׁל	ו/מן/של	HC/R/R	-	b	und vom Ertrag von	-
+66b:15.18	כּוּתִיִּים	כותי	HAgmpa	-	B	Samaritanern	-
+66b:15.30	כּוּתִיִּים	כותי	HAgmpa	-	B	Samaritanern	-
+66b:15.35	כּוּתִיִּים	כותי	HAgmpa	-	B	Samaritanern	-
+67a:1.12	מִשֶּׁגִּלְגְּלָה	מן/ש/גלגל	HR/Tr/Vpp3fs	-	D	nachdem sie geknetet hat	-
+67a:3.13	דְּקָמְחַיְּיבִי	ד/קא/חייב	ATr/T/Vprmpa	-	p	die verpflichten	-
+67a:6.10	עִיסַּתְכֶם	עיסה	HNcfsc/Sp2mp	-	g	eures Teiges	-
+67a:8.5	דְּאֶחְזְיֵהּ	ד/חזי	ATr/Vqi1cs/Sp3ms	-	p	dass ich ihn sehe	-
+67a:8.6	בְּחֶילְמָא	ב/חילמא	AR/Ncmsd	-	d	im Traum	Umstand der Erscheinung. Die Menachot-Liste nennt „im Traum“.
+67a:11.25	וּמְדַמַּעַת	ו/דמע	HC/Vprfsa	-	p	und sie macht die Mischung zu Medumma	-
+68b:7.13	שִׁבְסַר	שבסר	AAcmsa	-	D	der siebzehnte Tag	-
+68b:8.7	דְּשִׁבְסַר	ד/שבסר	ATr/Acmsa	-	D	des siebzehnten Tages	-
+68b:10.13	דְּשִׁבְסַר	ד/שבסר	ATr/Acmsa	-	D	des siebzehnten Tages	-
+68b:10.15	תְּמָנֵיסַר	תמניסר	AAcmsa	-	D	der achtzehnte Tag	-
+68b:14.18	שֶׁהֵשַׁבְתָּ	ש/שוב	HTr/Vhp2ms	-	v	dass du geantwortet hast	-
+68b:17.2	הֲנָצָא	הנצה	HNcfsa	-	x	Aufblühen	Stichwort der Merkhilfe.
+69a:2.7	הֲנָצָה	הנצה	HNcfsa	-	s	das Aufblühen	-
+69a:2.10	חֲנָטָה	חנטה	HNcfsa	-	s	der Fruchtansatz	-
+69a:2.11	שָׁרְיָיה	שרי	AVqrfsa	-	p	sie gibt frei	Parallel zu שריא. Die abweichende Schreibung ist unsicher.
+69a:2.13	הֲנָצָה	הנצה	HNcfsa	-	q	Aufblühen	-
+69a:2.15	חֲנָטָה	חנטה	HNcfsa	-	q	Fruchtansatz	-
+69a:2.17	הֲנָצָה	הנצה	HNcfsa	-	s	das Aufblühen	-
+69a:2.19	וַחֲנָטָה	ו/חנטה	HC/Ncfsa	-	s	und der Fruchtansatz	-
+69a:2.24	הֲנָצָה	הנצה	HNcfsa	-	s	das Aufblühen	-
+69a:2.25	וַחֲנָטָה	ו/חנטה	HC/Ncfsa	-	s	und der Fruchtansatz	-
+69a:3.2	הֲנָצָה	הנצה	HNcfsa	-	s	das Austreiben	-
+69a:3.4	וַחֲנָטָה	ו/חנטה	HC/Ncfsa	-	s	und die Ausbildung des Blattes	-
+69a:6.3	דְּחַצְדִינְהוּ	ד/חצד	ATr/Vqp3ms/Sp3mp	-	p	dass er sie geerntet hat	-
+69a:6.19	דְּשַׁדְיָיא	ד/שדי	ATr/Vqsfsa	-	p	die hineingelegt ist	-
+69a:9.20	דְּשַׁדְיָיא	ד/שדי	ATr/Vqsfsa	-	p	die hineingelegt ist	-
+69a:10.7	כִּדְשַׁדְיָיא	כ/ד/שדי	AR/Tr/Vqsfsa	-	Vergleich	als läge sie	-
+69a:10.10	וּכְמִטַּלְטְלֵי	ו/כ/טלטל	AC/R/VPrmpa	-	Vergleich	und wie bewegliche Güter	-
+69a:13.16	אַזְדָּא	אזל	AVqp3fs	-	p	sie ist verschwunden	-
+69a:13.17	למאיסותייהו	ל/מאיסותא	AR/Ncfsc/Sp3mp	-	b	hinsichtlich ihrer Widerlichkeit	Lesart mit ל neben dem bloßen Subjekt.
+69a:13.18	מְאִיסוּתַיְיהוּ	מאיסותא	ANcfsc/Sp3mp	-	s	ihre Widerlichkeit	-
+69a:15.2	לְמִבְטַל	ל/בטל	AR/Vqc	-	I	zum Erlöschen	-
+69a:15.3	טוּמְאָתַהּ	טומאה	HNcfsc/Sp3fs	-	o	ihre Unreinheit	Objekt des Aufhebens.
+69b:5.5	דְּחוּצָה	ד/חוצה	ATr/D	-	a	von außerhalb	-
+69b:6.7	כְּדַעֲדִי	כ/ד/עדי	AR/Tr/Np	-	Vergleich	wie im Fall des Adi	Eigenname vor טייעא nach Jastrow zu עדי.
+69b:6.12	כִּיזְבָא	כיזבא	ANcmsd	-	g	eines Kisba	Vermutlich ein Längenmaß. Der genaue Wert ist unsicher.
+70a:1.2	וְעַשְּׂרִינְהוּ	ו/עשר	AC/Vpp3ms/Sp3mp	-	p	und er verzehntete sie	-
+70a:1.4	וְהוֹסִיפָה	ו/יסף	HC/Vhp3fs	-	p	und sie wuchs weiter	Hebräische Variante neben der aramäischen Form.
+70a:1.5	וְאוֹסִיפָא	ו/יסף	AC/Vap3fs	-	p	und sie brachte ihnen Zuwachs	-
+70a:5.3	זְרִיעָתוֹ	זריעה	HNcfsc/Sp3ms	-	y	seine Aussaat	-
+70a:5.7	זְרִיעָתוֹ	זריעה	HNcfsc/Sp3ms	-	y	seine Aussaat	-
+70a:8.5	אִיחַבּוֹרֵי	חבר	AVPc	-	I	sich verbinden	-
+70a:8.8	מִיחַבְּרָא	חבר	AVPrfsa	-	p	sie verbindet sich	-
+70a:9.14	דְּמֵרְחָהּ	ד/מרח	ATr/Vqp3ms/Sp3fs	-	p	dass er ihren Getreidehaufen geglättet hat	-
+70a:11.7	אִיחַיּוֹבֵי	חייב	AVPc	-	I	haftbar werden	-
+70a:12.3	מִדִּכְתַב	מן/ד/כתב	AR/Tr/Vqp3ms	-	b	von dem, was er schrieb	-
+70a:15.6	מִשֶּׁאֵינוֹ	מן/ש/אין	HR/Tr/Tn/Sp3ms	-	b	von einem, das nicht	Vergleichsangabe aus Maʾagarim 1323 mit אין HNcmsa.
+70b:9.6	בִּיבֵשׁוֹת	ב/יבש	HR/Aafpa	-	b	bei trockenen	-
+71a:13.16	וְ״לֹא	ו/לא	HC/Tn	-	q	und „nicht“	-
+71b:3.11	וְהַשְּׁלוּלִית	ו/ה/שלולית	HC/Td/Ncfsa	-	s	und der Wassergraben	-
+71b:6.15	קַרְסְמוּהָ	כרסם	HVpp3cp/Sp3fs	-	p	sie nagten sie ab	-
+71b:6.16	נְמָלִים	נמלה	HNcfpa	-	s	Ameisen	Subjekt zu קרסמוה. Die Menachot-Liste nennt „Ameise“.
+71b:6.17	שִׁבְּרַתָּהוֹ	שבר	HVpp3fs/Sp3ms	-	p	sie zerbrach ihn	-
+71b:6.18	הָרוּחַ	ה/רוח	HTd/Ncbsa	-	s	der Wind	Subjekt zu שברתהו.
+71b:7.14	בְּשֶׁהֵבִיא	ב/ש/בוא	HR/Tr/Vhp3ms	-	d	wenn er erreicht hat	-
+71b:8.6	בְּשֶׁהֵבִיא	ב/ש/בוא	HR/Tr/Vhp3ms	-	d	wenn er erreicht hat	-
+71b:11.21	הַמְנַמֵּר	ה/נמר	HTd/Vprmsa	-	s	wer stellenweise aberntet	-
+71b:12.16	בִּמְנַמֵּר	ב/נמר	HR/Vprmsa	-	b	bei einem, der stellenweise aberntet	-
+71b:12.19	בִּמְנַמֵּר	ב/נמר	HR/Vprmsa	-	b	bei einem, der stellenweise aberntet	-
+71b:13.14	בִּמְנַמֵּר	ב/נמר	HR/Vprmsa	-	b	bei einem, der stellenweise aberntet	-
+72a:13.15	מִדְּדָחֵי	מן/ד/דחי	AR/Tr/Vqrmsa	-	b	daraus, dass er verdrängt	-
+72a:15.19	לְקַרְפֵּיף	ל/קרפיף	HR/Ncmsa	-	R	in einen umfriedeten Platz	Vergleichsangabe aus Maʾagarim 29902 mit קַרְפִּיף.
+72a:15.21	לְקַרְפֵּיף	ל/קרפיף	HR/Ncmsa	-	R	in einen umfriedeten Platz	Vergleichsangabe aus Maʾagarim 29902 mit קַרְפִּיף.
+72b:12.5	וְדִכְוָתַהּ	ו/ד/כוות	AC/Tr/R/Sp3fs	-	Vergleich	und entsprechend	-
+72b:13.6	לַאֲפִיָּה	ל/אפייה	HR/Ncfsa	-	b	zum Backen	-
+72b:13.15	אִיפְּסִילָה	פסל	AVip3fs	-	p	sie wurde ungültig	-
+72b:23.1	וּשְׁיָרֵיהֶן	ו/שיריים	HC/Ncmdc/Sp3fp	-	s	und ihre Reste	-
+72b:24.15	מִדְּנִקְמֶצֶת	מן/ד/קמץ	HR/Tr/VNrfsa	-	b	daraus, dass ihr eine Handvoll entnommen wird	-
+72b:25.17	דְּמִיקַּמְצָא	ד/קמץ	ATr/Virfsa	-	p	der eine Handvoll entnommen wird	-
+72b:25.19	מִיתְאַכְלָא	אכל	AVirfsa	-	p	sie wird gegessen	-
+72b:27.27	עִנְיָן	עניין	HNcmsa	-	F	Bezug	אם אינו ענין leitet die Übertragung einer Aussage auf einen anderen Fall ein.
+72b:27.28	לַחֲרֵבָה	ל/ה/חרב	HR/Td/Aafsa	-	b	für das trockene Speisopfer	-
+72b:27.33	לַחֲרֵבָה	ל/ה/חרב	HR/Td/Aafsa	-	b	für das trockene Speisopfer	-
+73a:5.15	רַכִּין	רך	HAampa	-	y	weich	-
+73b:5.7	וּשְׁיָרֵיהֶן	ו/שיריים	HC/Ncmdc/Sp3fp	-	s	und ihre Reste	Vergleichsangabe aus Maʾagarim 32696 mit ו/שירים HC/Ncmsa.
+73b:13.14	חַבְירָתַהּ	חברה	ANcfsc/Sp3fs	-	s	was sie begleitet	Lesart neben אבזרהא.
+73b:13.15	אַבְזָרַהָא	אבזר	ANcmpc/Sp3fs	-	s	ihre Zubehörteile	-
+73b:16.24	חַבְירָתַהּ	חברה	ANcfsc/Sp3fs	-	s	was sie begleitet	Lesart neben אבזרהא.
+73b:16.25	אַבְזָרַהָא	אבזר	ANcmpc/Sp3fs	-	s	ihre Zubehörteile	-
+74a:13.13	הִקַּשְׁתִּיהָ	נקש	HVhp1cs/Sp3fs	-	p	ich habe sie gleichgestellt	Die Ableitung vom Stamm נקש ist unsicher. Gemeint ist die Gleichsetzung durch Textvergleich.
+74a:19.11	בְּ״לֹא	ב/לא	HR/Tn	-	q	unter „nicht“	-
+74a:22.10	דְּזָרוּת	ד/זרות	HTr/Ncfsa	-	g	für einen Nichtpriester	-
+74b:4.20	לְשִׁיתִין	ל/שית	HR/Ncmpa	-	R	in die Abflussschächte	-
+74b:5.17	דִּלְשִׁיתִין	ד/ל/שית	ATr/R/Ncmpa	-	R	dass sie in die Abflussschächte	-
+75a:3.11	בּוֹלְלָן	בלל	HVqrmsa/Sp3fp	-	p	er vermischt sie	-
+75a:5.4	בּוֹלְלָן	בלל	HVqrmsa/Sp3fp	-	p	er vermischt sie	-
+75a:8.5	מְשׁוּחוֹת	משח	HVqsfpa	-	a	bestrichen	-
+75a:8.18	שֶׁטְּעוּנוֹת	ש/טען	HTr/Vqsfpa	-	p	die erfordern	-
+75a:8.22	שֶׁטְּעוּנוֹת	ש/טען	HTr/Vqsfpa	-	p	die erfordern	-
+75a:8.30	מְשׁוּחוֹת	משח	HVqsfpa	-	a	bestrichen	-
+75a:9.9	מְשׁוּחוֹת	משח	HVqsfpa	-	a	bestrichen	-
+75a:10.2	מוֹשְׁחָן	משח	HVqrmsa/Sp3fp	-	p	er bestreicht sie	-
+75a:11.12	וְחוֹצֵהוּ	ו/חצה	HC/Vqrmsa/Sp3ms	-	p	und er halbiert es	-
+75a:12.2	בּוֹלְלָן	בלל	HVqrmsa/Sp3fp	-	p	er vermischt sie	Vergleichsangabe aus Maʾagarim 4244 mit בלל HVqrmsa.
+75a:12.4	מוֹשְׁחָן	משח	HVqrmsa/Sp3fp	-	p	er bestreicht sie	Vergleichsangabe aus Maʾagarim 19032 mit משח HVqrmsa.
+75a:12.7	הָרָקִיק	ה/רקיק	HTd/Ncmsa	-	o	den Fladen	-
+75a:12.23	מוֹשְׁחָן	משח	HVqrmsa/Sp3fp	-	p	er bestreicht sie	Vergleichsangabe aus Maʾagarim 19032 mit משח HVqrmsa.
+75a:13.26	מוֹשְׁחָן	משח	HVqrmsa/Sp3fp	-	p	er bestreicht sie	Vergleichsangabe aus Maʾagarim 19032 mit משח HVqrmsa.
+75b:3.21	פְּתִיתָה	פתית	HNcmsc/Sp3fs	-	o	ihr Bruchstück	Gemeint ist die weitere Teilung eines bereits abgetrennten Stücks.
+76a:16.23	דכהן	ד/כהן	HTr/Ncmsa	-	g	des Priesters	Variante mit ד.
+76b:2.6	שאפה	ש/אפה	HTr/Vqp3ms	-	p	das er backte	Variante ohne Objektsuffix.
+76b:5.10	מוּבְחָר	בחר	HVHrmsa	-	a	von erlesener Qualität	-
+76b:7.17	מוּבְחָר	בחר	HVHrmsa	-	a	von erlesener Qualität	-
+76b:12.18	הַחִיסָּחוֹן	ה/חיסחון	HTd/Ncmsa	-	B	die Ersparnis	Schreibvariante zu חיסכון.
+76b:13.6	הַחִיסָּחוֹן״	ה/חיסחון	HTd/Ncmsa	-	B	die Ersparnis	Schreibvariante zu חיסכון.
+77a:9.7	לִמְטְיֵיהּ	מטי	AVqi3ms/Sp3ms	-	p	ihn treffe	-
+77a:9.8	דְּיָאנָה	דיאנה	ANcmsd	-	s	ein Verlust	Nach Jastrow zu זיינא steht דיאנה im Gegensatz zum Gewinn.
+77a:9.9	דְּיָאנָה	דיאנה	ANcmsd	-	s	ein Verlust	Nach Jastrow zu זיינא steht דיאנה im Gegensatz zum Gewinn.
+77a:9.12	לִימְטְיֵיהּ	מטי	AVqi3ms/Sp3ms	-	p	ihn treffe	-
+77a:11.23	שְׁתוּתָא	שתותא	ANcfsd	-	s	ein Sechstel	-
+77b:2.18	שָׁוִוין	שוה	HAampa	-	y	gleich	Maskuline Variante neben שוות.
+77b:16.28	סֹלֶת	סולת	HNcfsa	-	q	Feinmehl	-
+77b:18.11	יְנַתֵּחַ	נתח	HVpi3ms	-	p	er soll zerlegen	-
+78a:1.13	בְּעֶשְׂרוֹנוֹת	ב/עשרון	HR/Ncmpa	-	b	in Zehnteln eines Efa	-
+78a:7.33	רָקִיק״	רקיק	HNcmsa	-	q	Fladen	-
+78a:7.34	רָקִיק	רקיק	HNcmsa	-	q	Fladen	-
+78a:8.6	אַנְתָּא	אנתא	ANcmsd	-	y	die Substanz	Nach Jastrow zu אנתא wird eine aus erstarrtem Öl geformte Masse erwogen.
+78a:9.6	הִמָּשְׁחוֹ	משח	HVNc/Sp3ms	-	g	seiner Salbung	-
+78a:9.9	חִינּוּכוֹ	חינוך	HNcmsc/Sp3ms	-	o	seine Amtseinführung	-
+78a:9.12	הִמָּשְׁחוֹ	משח	HVNc/Sp3ms	-	s	seine Salbung	Vergleichsangabe aus Maʾagarim 19033 mit משׁח HVNc.
+78a:9.15	חִינּוּכוֹ	חינוך	HNcmsc/Sp3ms	-	s	seine Amtseinführung	-
+78a:10.6	הַמִּתְקָרֵב	ה/קרב	HTd/Vtrmsa	-	a	der herantritt	-
+78a:10.15	לְחִינּוּכוֹ	ל/חינוך	HR/Ncmsc/Sp3ms	-	b	zu seiner Amtseinführung	Vergleichsangabe aus Maʾagarim 308464 mit חנוך HNcmsa.
+78b:19.21	אַלִּימָא	אלים	AAafsa	-	y	wirksam	-
+78b:19.30	מְיקַדְּשָׁה	קדש	AVprfsa	-	p	sie heiligt	-
+78b:19.35	אַלִּימָא	אלים	AAafsa	-	y	wirksam	-
+78b:24.5	שֶׁפִּיסּוּלוֹ	ש/פיסול	HTr/Ncmsc/Sp3ms	-	s	dessen Ungültigkeit	-
+78b:24.11	פִּיסּוּלוֹ	פיסול	HNcmsc/Sp3ms	-	s	seine Ungültigkeit	-
+79a:12.6	מִדַּהֲדַר	מן/ד/הדר	AR/Tr/Vqp3ms	-	b	daraus, dass er widerrief	-
+79a:12.7	בֵּיהּ	ב	AR/Sp3ms	-	F	davon	הדר ביה bedeutet „er nahm seine Meinung zurück“.
+79a:13.29	דָּיְינַתְּ	דין	AVqrmsa	2ms	p	du leitest ab	-
+79b:4.1	וְלַיתְנוֹ	ו/תני	AC/Vai3mp	-	p	und sie sollen zur Bedingung machen	-
+79b:4.3	דְּנִיפְּקוּ	ד/נפק	ATr/Vqi3mp	-	p	dass sie übergehen	-
+79b:11.6	בִּרְעִיָּיה	ב/רעייה	HR/Ncfsa	-	d	durch Weidenlassen	Vergleichsangabe aus Maʾagarim 310047 mit ב/רעיה HR/Ncfsa.
+79b:14.18	וְלָדוֹת	ולד	HNcmpa	-	o	Jungtiere	-
+79b:14.43	חִילּוּפָהּ	חילוף	HNcmsc/Sp3fs	-	s	ihr Ersatz	-
+79b:16.7	אַחֲלִיפֵי	א/חליף	AR/Ncmpc	-	b	auf die Ersatztiere für	-
+80a:1.2	אַחֲלִיפֵי	א/חליף	AR/Ncmpc	-	b	auf die Ersatztiere für	Vergleichsangabe aus Maʾagarim 10672 mit חלפה HNcfsa.
+80a:7.6	גַּוְנָא	גוונא	ANcmsd	-	Vergleich	Art	-
+80b:1.1	וְנִתּוֹתְרוּ	ו/יתר	HC/VDp3cp	-	p	und sie blieben übrig	Vergleichsangabe aus Maʾagarim 14054 mit יתר HVtp.
+80b:1.7	וְנִתּוֹתְרוּ	ו/יתר	HC/VDp3cp	-	p	und sie blieben übrig	Vergleichsangabe aus Maʾagarim 14054 mit יתר HVtp.
+80b:11.2	לְמוּדִים	לימוד	HNcmpa	-	x	Ableitungen	Stichwort der Merkhilfe. Genaue Auflösung unsicher.
+80b:11.7	דְּדָמָהּ	ד/דם	HTr/Ncmsc/Sp3fs	-	x	dass ihr Blut	Stichwort der Merkhilfe.
+81a:3.3	עֲנִי	עני	AVqv2ms	-	v	antworte	-
+81a:3.4	מָרִי	מר	ANcmsc/Sp1cs	-	t	mein Herr	Anrede nach dem Imperativ עני.
+81a:5.7	לַנְפִינְהוּ	נוף	AVai3ms/Sp3mp	-	p	er soll sie schwingen	-
+81a:5.12	גַּוַּואי	גוואי	AD	-	R	drinnen	-
+81a:6.10	לִדְחִזְקִיָּה	ל/ד/חזקיה	AR/Tr/Np	-	b	der Aussage Chiskijas	-
+81a:8.20	בִּוְולָדָהּ	ב/ולד	HR/Ncmsc/Sp3fs	-	b	durch ihr Junges	Vergleichsangabe aus Maʾagarim 8652 mit וָלָד.
+81a:10.3	לְדַמְהַורְיָא	ל/דמהוריא	AR/Np	-	R	nach Damhorja	-
+81a:10.11	מִדַּמְהַורְיָא	מן/דמהוריא	AR/Np	-	R	aus Damhorja	-
+81a:11.15	וְלִינְדּוֹר	ו/נדר	AC/Vqi3ms	-	p	und er soll geloben	-
+81b:2.23	איקָרֵיב	קרב	AVip3ms	-	p	es wurde dargebracht	Die Mischpunktierung macht den genauen Stamm unsicher.
+81b:17.23	מֵחִיטִּין	מן/חיטה	HR/Ncfpa	-	b	aus Weizen	Die folgende Ergänzung gibt die Herkunft der Mittel an.
+81b:17.24	הַלְּקוּחוֹת	ה/לקח	HTd/Vqsfpa	-	a	die gekauft wurden	-
+81b:18.17	הַלְּקוּחוֹת	ה/לקח	HTd/Vqsfpa	-	a	die gekauft wurden	-
+81b:18.31	מֵחִיטִּין	מן/חיטה	HR/Ncfpa	-	b	aus Weizen	Die folgende Ergänzung gibt die Herkunft der Mittel an.
+81b:18.32	הַלְּקוּחוֹת	ה/לקח	HTd/Vqsfpa	-	a	die gekauft wurden	-
+82a:2.7	יָלֵיפְנָא	ילף	AVqrmsa	1cs	p	ich leite ab	-
+82a:3.15	אַלִּימָא	אלים	AAafsa	-	y	wirksam	-
+82a:3.16	קְדוּשָּׁה	קדושה	HNcfsa	-	s	die Heiligkeit	Subjekt zu אלימא. Die Menachot-Liste nennt „Heiligkeit“.
+82a:7.35	קרי	קרי	AVqrmsa	-	v	er nennt	Die Variante קריב ergibt stattdessen „wird dargebracht“.
+82a:7.40	מַיתְפְּסַתְּ	תפס	AVarmsa	2ms	p	du weihst es	-
+82a:8.8	פּוֹדָן	פדה	HVqrmsa/Sp3fp	-	p	er löst sie aus	Vergleichsangabe aus Maʾagarim 25115 mit פדי HVqrmsa.
+82b:9.3	לִיפְרוֹךְ	פרך	AVqi3ms	-	p	man könnte einwenden	-
+83a:4.5	בְּבִלּוּעַ	ב/בילוע	HR/Ncmsa	-	d	durch Aufnahme des Opferstoffes	-
+83a:4.9	בְּבִלּוּעַ	ב/בילוע	HR/Ncmsa	-	d	durch Aufnahme des Opferstoffes	-
+83a:6.1	מִלּוּאִים״	מילואים	HNcmpa	-	q	Einweihungsopfer	-
+83a:6.3	מִלּוּאִים	מילואים	HNcmpa	-	Thema	Einweihungsopfer	-
+83a:7.5	וּמִתְפַּגְּלִין	ו/פגל	HC/Vtrmpa	-	p	und sie werden zu Piggul	-
+83a:7.9	וּמִתְפַּגְּלִין	ו/פגל	HC/Vtrmpa	-	p	und sie werden zu Piggul	-
+83a:8.13	בְּבִלּוּעַ	ב/בילוע	HR/Ncmsa	-	d	durch Aufnahme des Opferstoffes	-
+83a:8.17	בְּבִלּוּעַ	ב/בילוע	HR/Ncmsa	-	d	durch Aufnahme des Opferstoffes	-
+83a:9.26	קָדִיר	קדר	AVqrmsa	-	p	es dringt ein	Nach Jastrow zu קדר, der auch die Variante קריר anführt.
+83b:1.25	צֹאן	צאן	HNcbsa	-	o	Kleinvieh	-
+83b:2.4	מִדַּאֲבוּהּ	מן/ד/אב	AR/Tr/Ncmsc/Sp3ms	-	b	aus dem Ausspruch seines Vaters	-
+83b:2.5	דִּשְׁמוּאֵל	ד/שמואל	ATr/Np	-	g	Samuels	אבוה דשמואל bezeichnet Samuels Vater.
+84a:3.14	וְ״כִּי	ו/כי	HC/C	-	q	und „wenn“	-
+84a:4.4	סְפִיחִין	ספיח	HNcmpa	-	g	des von selbst aufgegangenen Getreides	-
+84a:5.10	סְפִיחִין	ספיח	HNcmpa	-	g	des von selbst aufgegangenen Getreides	-
+84a:7.8	מִדְּאֶשְׁתָּקַד	מן/ד/אשתקד	AR/Tr/D	-	b	vom vorigen Jahr	-
+84b:8.5	שֶׁבְּעָצִיץ	ש/ב/עציץ	HTr/R/Ncmsa	-	a	das im Pflanztopf wächst	-
+84b:9.21	דְּמִיתְאַכְלָן	ד/אכל	ATr/Virfpa	-	p	die gegessen werden	-
+84b:17.5	שֶׁבְּעָצִיץ	ש/ב/עציץ	HTr/R/Ncmsa	-	a	das im Pflanztopf wächst	-
+84b:19.2	אַחוּרְבָּה	א/חורבה	AR/Ncfsa	-	b	gegen die Aussage über die Ruine	Vergleichsangabe aus Maʾagarim 11444 mit חרבה HNcfsa.
+85a:2.8	שֶׁבְּעָצִיץ	ש/ב/עציץ	HTr/R/Ncmsa	-	a	das im Pflanztopf wächst	-
+85a:3.10	יוֹחָנָא	יוחנא	ANp	-	n	Jochana	-
+85a:3.16	לְעֶפְרַיִים	ל/עפריים	HR/Np	-	R	nach Afrajim	-
+85a:8.4	נָרָהּ	נור	HVqrmsa/Sp3fs	-	p	er pflügt sie	-
+85a:8.5	שָׁנָה	שנה	HNcfsa	-	D	im Jahr	Mit ראשונה Angabe des ersten Jahres.
+85a:8.11	נָרָהּ	נור	HVqrmsa/Sp3fs	-	p	er pflügt sie	Vergleichsangabe aus Maʾagarim 19962 mit נור HVqrfsa.
+85a:8.15	נָרָהּ	נור	HVqrmsa/Sp3fs	-	p	er pflügt sie	-
+85a:8.19	נָרָהּ	נור	HVqrmsa/Sp3fs	-	p	er pflügt sie	Vergleichsangabe aus Maʾagarim 19962 mit נור HVqrfsa.
+85a:8.25	נָרָהּ	נור	HVqrmsa/Sp3fs	-	p	er pflügt sie	Nach בלא sinngemäß „ohne sie zu pflügen“. Vergleichsangabe aus Maʾagarim 19962 mit נור HVqrfsa.
+85a:9.9	כָּרָזִיִּים	כרזיים	HNp	-	g	von Korazim	-
+85a:9.14	לִירוּשָׁלַיִם	ל/ירושלים	HR/Np	-	R	nach Jerusalem	-
+85a:9.25	הַשָּׂדוֹת	ה/שדה	HTd/Ncmpa	-	B	den Feldern	-
+85a:9.26	הַמּוּדְרָמוֹת	ה/דרם	HTd/VHrfpa	-	a	die nach Süden ausgerichteten	-
+85a:9.27	וְהַמְנוֹנָרוֹת	ו/ה/ניר	HC/Td/VPrfpa	-	a	und die gepflügten	Reduplizierte Stammbildung.
+85a:10.3	נָרָהּ	נור	HVqrmsa/Sp3fs	-	p	er pflügt sie	Vergleichsangabe aus Maʾagarim 19962 mit נור HVqrfsa.
+85a:11.22	וְנַפֵּה	ו/נפה	HC/Vpv2ms	-	p	und siebe	Vergleichsangabe aus Maʾagarim 20655 mit ו/נפי HC/Vpv2ms.
+85b:3.7	נָר	נור	HVqrmsa	-	p	er pflügt	-
+85b:3.11	נָר	נור	HVqrmsa	-	p	er pflügt	-
+85b:4.11	הַמּוּדְרָמוֹת	ה/דרם	HTd/VHrfpa	-	a	die nach Süden ausgerichteten	-
+85b:5.18	מוּדְרֶמֶת	דרם	HVHrfsa	-	a	nach Süden ausgerichtet	-
+85b:5.26	נָיר	ניר	HVqrmsa	-	p	er pflügt	-
+85b:5.30	נָיר	ניר	HVqrmsa	-	p	er pflügt	-
+85b:6.9	נָר	נור	HVqp3ms	-	p	er pflügte	-
+85b:6.23	לְחִיטֵּי	ל/חיטא	AR/Ncmpa	-	o	den Weizen	-
+85b:14.19	לוּדְקִיָּא	לודקיא	HNp	-	g	von Laodikeia	Vergleichsangabe aus Maʾagarim 15656 mit לדקיא HNcmsa.
+85b:14.24	פּוּלְמוֹסְטוּס	פולמוסטוס	HNcmsa	-	o	einen Beauftragten	Jastrow verweist für diese Schreibung auf אפימליטיס.
+85b:15.2	לִירוּשָׁלַיִם	ל/ירושלים	HR/Np	-	R	nach Jerusalem	-
+85b:15.23	הַלָּז	הלז	HPdxms	-	h	jenes	-
+85b:15.26	עוֹזֵק	עזק	HVqrmsa	-	p	er lockert die Erde	-
+85b:15.43	שֶׁאֲסַיֵּים	ש/סיים	HTr/Vpi1cs	-	p	dass ich beende	Vergleichsangabe aus Maʾagarim 21574 mit ש/סום HTr/Vpi1cs.
 85b:17.21	דָּמִים	דמים	HNcmpa	-	s	Geld	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Menachot-Liste nennt „Blut“ als Formvorschlag.
 85b:17.33	דָּמָיו	דמים	HNcmpc/Sp3ms	-	o	seinen Gegenwert	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Menachot-Liste nennt „Blut“ als Formvorschlag.
+85b:18.12	קַלְּסוּנִי	קלס	HVpv2mp/Sp1cs	-	p	lobt mich	-
+85b:19.9	אַנְפַּקְטָן	אנפקטן	HNcmsa	-	o	Öl aus unreifen Oliven	-
+86a:3.13	סְטָכְתָּא	סטכתא	ANcfsd	-	y	Myrrhenöl	-
+86a:4.7	אַנְפִּקִנוֹן	אנפיקנון	HNcmsa	-	s	Öl aus unreifen Oliven	-
+86a:21.20	בְּסַלִּין	ב/סל	HR/Ncmpa	-	R	in Körbe	-
+86a:23.3	עוֹטְנוֹ	עטן	HVqrmsa/Sp3ms	-	p	er lagert ihn zum Weichwerden	-
+86a:23.24	בְּסַלִּין	ב/סל	HR/Ncmpa	-	R	in Körbe	-
+86b:3.10	סֹלֶת	סולת	HNcfsa	-	g	Feinmehl	-
+86b:3.22	הַחִיסָּכוֹן	ה/חיסכון	HTd/Ncmsa	-	B	der Ersparnis	Vergleichsangabe aus Maʾagarim 11109 mit חסכון HNcmsa.
+86b:4.2	חִיסָּכוֹן״	חיסכון	HNcmsa	-	q	Ersparnis	Vergleichsangabe aus Maʾagarim 11109 mit חסכון HNcmsa.
+86b:7.7	שְׁקוּפִין	שקוף	HAampa	-	y	schmal geöffnet	Die Tempelfenster verengen sich nach innen.
+86b:7.9	וַאֲטוּמִים	ו/אטום	HC/Aampa	-	y	und nach außen verbreitert	Kontextuelle Deutung der Fensterform. Der Wortsinn „verschlossen“ ist hier schwierig.
+87a:4.9	מְעוּשָּׁן	עשן	HVPrmsa	-	a	geräuchert	-
+87a:4.19	הֶלִיסְטְיוֹן	הליסטיון	HNcmsa	-	o	sonnengetrockneten Wein	Wein aus in der Sonne getrockneten Trauben.
+87a:6.15	לַ	ל/ה	HR/Td	-	q	für das	Die Wortzählung trennt לכבש wegen einzelner Präsentationsformen im Schriftzitat.
+87a:6.16	בֶ	כבש	HNcmsa	-	q	Lamm	Nur der mittlere Buchstabe von כבש erscheint an dieser Wortposition.
+87a:10.10	רִיפְקָא	ריפקא	ANcmsd	-	o	einen Hackdurchgang	-
+87a:11.5	בַּחֲצָבִין	ב/ה/חצב	HR/Td/Ncmpa	-	R	in den Krügen	-
+87a:11.9	כַּדִּיּוֹת	כדית	HNcfpa	-	A	runde Krüge	Vgl. Jastrow zu כדידית und Levy zu כדה.
+87a:11.10	לוּדִיּוֹת	לודי	HAafpa	-	a	aus Lod	Bestimmung der Gefäße. Die Menachot-Liste nennt „aus Lod“.
+87a:11.11	וּבֵינוֹנִיּוֹת	ו/בינוני	HC/Aafpa	-	a	und mittelgroße	-
+87a:17.6	שֶׁגׇּבְהָן	ש/גובה	HTr/Ncmsc/Sp3fp	-	s	deren Höhe	-
+87a:17.19	מִקְנְךָ	מקנה	HNcmsc/Sp2ms	-	s	dein Vieh	-
+87b:3.9	מִ״וְּעִשָּׂרוֹן״	מן/ו/עשרון	HR/C/Ncmsa	-	q	aus „und ein Zehntel“	-
+87b:7.14	וְחוֹצֵהוּ	ו/חצה	HC/Vqrmsa/Sp3ms	-	p	und er halbiert es	Vergleichsangabe aus Maʾagarim 11305 mit ו/חצי HC/Vqrmsa.
+87b:16.14	מִדִּמְקַדֵּשׁ	מן/ד/קדש	AR/Tr/Vprmsa	-	b	daraus, dass er heiligt	-
+88a:5.11	בֵּירוּצֵי	בירוץ	HNcmpc	-	s	der Überlauf	Vergleichsangabe aus Maʾagarim 308007 mit ברוץ HNcmsa.
+88a:6.6	בֵּירוּצֵי	בירוץ	HNcmpc	-	s	der Überlauf	Vergleichsangabe aus Maʾagarim 308007 mit ברוץ HNcmsa.
+88a:6.20	בֵּירוּצִין	בירוץ	HNcmpa	-	s	überlaufende Mengen	-
+88a:7.6	בֵּירוּצֵי	בירוץ	HNcmpc	-	s	der Überlauf	Vergleichsangabe aus Maʾagarim 308007 mit ברוץ HNcmsa.
+88a:7.21	בֵּירוּצִין	בירוץ	HNcmpa	-	s	überlaufende Mengen	-
+88a:8.5	בֵּירוּצֵי	בירוץ	HNcmpc	-	s	der Überlauf	-
+88a:8.15	בִּמְלֵאִים	ב/מלא	HR/Aampa	-	q	über den Ausdruck „voll“	-
+88a:12.12	וְאִיגְּנֵז	ו/גנז	AC/Vip3ms	-	p	und es wurde verwahrt	-
+88a:14.22	מְדִידוֹת	מדידה	HNcfpa	-	s	Messungen	-
+88b:5.8	נִידַּשֵּׁן	דשן	HVDp3ms	-	p	es gilt als Asche	Vergleichsangabe aus Maʾagarim 7637 mit דשן HVtp3ms.
+88b:5.10	נִידַּשְּׁנָה	דשן	HVDp3fs	-	p	sie gilt als Asche	Vergleichsangabe aus Maʾagarim 7637 mit דשן HVtp3fs.
+88b:5.11	הַפְּתִילָה	ה/פתילה	HTd/Ncfsa	-	s	der Docht	Subjekt zu נידשנה.
+88b:7.22	נפיש	נפיש	AAamsa	-	p	es ist zu viel	Die Variante נפישי stimmt im Numerus mit מדות überein.
+88b:9.21	נִידַּשֵּׁן	דשן	HVDp3ms	-	p	es gilt als Asche	Vergleichsangabe aus Maʾagarim 7637 mit דשן HVtp3ms.
+88b:9.23	נִידַּשְּׁנָה	דשן	HVDp3fs	-	p	sie gilt als Asche	-
+88b:9.24	הַפְּתִילָה	ה/פתילה	HTd/Ncfsa	-	s	der Docht	Subjekt zu נידשנה.
+88b:11.18	מִטַּיְּיבָא	טייב	AVPrfsa	-	p	sie wird gereinigt	-
+88b:12.6	בְּאוֹהֶל	ב/אוהל	HR/Ncmsa	-	b	in einem Reinigungsmittel	Das Abwischen mit einem Schwamm legt die bei Jastrow zu אהל belegte Bedeutung als Lauge nahe.
+88b:14.5	לְאוֹזוֹזַהּ	ל/זוז	AR/Vac/Sp3fs	-	I	sie zu bewegen	-
+88b:14.7	מֵזֵיז	זוז	AVarmsa	-	p	er bewegt	-
+88b:20.31	אַשְׁחוֹרֵי	שחר	AVac	-	I	schwarz werden	-
+89a:6.11	וְלָרְבִיכָה	ו/ל/ה/רביכה	HC/R/Td/Ncfsa	-	b	und für das gebrühte Gebäck	-
+89a:6.15	בָּרְבִיכָה	ב/ה/רביכה	HR/Td/Ncfsa	-	b	beim gebrühten Gebäck	-
+89a:6.21	לָרְבִיכָה	ל/ה/רביכה	HR/Td/Ncfsa	-	b	für das gebrühte Gebäck	-
+89a:6.28	וְחוֹצֵיהוּ	ו/חצה	HC/Vqrmsa/Sp3ms	-	p	und er halbiert es	Vergleichsangabe aus Maʾagarim 11305 mit חצי HVqr.
+89a:6.33	לָרְבִיכָה	ל/ה/רביכה	HR/Td/Ncfsa	-	b	für das gebrühte Gebäck	-
+89a:13.15	מנה	מנה	HNcfsa	-	o	eine Portion	Unsichere Lesart neben מנחה „Speisopfer“. Möglicherweise fehlt ח.
+89b:8.9	סׇלְתָּן	סולת	HNcfsc/Sp3fp	-	s	ihr Feinmehl	-
+89b:10.8	סׇלְתָּן	סולת	HNcfsc/Sp3fp	-	s	ihr Feinmehl	Vergleichsangabe aus Maʾagarim 22112 mit סלת HNcmsc/Sp3fp.
+89b:10.18	סׇלְתָּן	סולת	HNcfsc/Sp3fp	-	s	ihr Feinmehl	Vergleichsangabe aus Maʾagarim 22112 mit סלת HNcmsc/Sp3fp.
+89b:10.30	סֹלֶת	סולת	HNcfsa	-	o	Feinmehl	-
+89b:10.31	וְשֶׁמֶן	ו/שמן	HC/Ncmsa	-	o	und Öl	Neben dem Feinmehl Objekt des Vermischens.
 89b:17.30	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	durch zwei	Zahlwort im Status constructus vor כֹהֲנִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+90a:2.16	בְּהוֹנוֹת	בהן	HNcfpa	-	B	Daumen und große Zehen	-
+90a:7.11	מְדִידוֹת	מדידה	HNcfpa	-	s	Messungen	-
+90a:8.1	מִדֹּת	מידה	HNcfpc	-	Thema	die Maße	-
+90a:8.3	בֵּירוּצֵיהֶן	בירוץ	HNcmpc/Sp3fp	-	s	ihr Überlauf	-
+90a:11.16	וּמִגַּוֵּוהּ	ו/מן/גו	AC/R/Ncmsc/Sp3ms	-	R	und aus seinem Inneren	-
+90a:19.6	בֵּירוּצֵי	בירוץ	HNcmpc	-	s	der Überlauf	Vergleichsangabe aus Maʾagarim 308007 mit ברוץ HNcmsa.
+90a:19.20	יְסַפֵּק	ספק	HVpi3ms	-	p	er soll liefern	-
+90b:3.7	בֵּירוּצֵי	בירוץ	HNcmpc	-	s	der Überlauf	Vergleichsangabe aus Maʾagarim 308007 mit ברוץ HNcmsa.
+90b:8.12	לְפַלֵּא	ל/פלא	HR/Vpc	-	I	um ausdrücklich abzulegen	-
+91a:8.3	לְפַלֵּא	ל/פלא	HR/Vpc	-	I	um ausdrücklich abzulegen	-
+91a:9.12	לְפַלֵּא	ל/פלא	HR/Vpc	-	I	um ausdrücklich abzulegen	-
+91a:11.7	מְרַבֵּית	רבי	AVprmsa	2ms	p	du beziehst ein	-
+91a:13.3	לִרְעִיָּה	ל/רעייה	HR/Ncfsa	-	b	zum Weiden	-
+91a:14.5	לְפַלֵּא	ל/פלא	HR/Vpc	-	I	um ausdrücklich abzulegen	-
+91a:20.1	לְפַלֵּא	ל/פלא	HR/Vpc	-	I	um ausdrücklich abzulegen	-
+91b:13.4	מִ״בְּמוֹעֲדֵיכֶם״	מן/ב/מועד	HR/R/Ncmpc/Sp2mp	-	q	aus „an euren Festen“	-
+91b:22.22	רְחֵלָה	רחלה	HNcfsa	-	g	eines Mutterschafes	-
+92a:1.2	רְחֵלָה	רחלה	HNcfsa	-	g	eines Mutterschafes	-
+92a:1.4	וּפָשְׁטִינָא	ו/פשט	AC/Vqrmsa	1cs	p	und ich löse die Frage	-
+92a:11.39	פָּר	פר	HNcmsa	-	g	des Stiers	-
+92a:12.16	בִּדְנַפְשֵׁיהּ	ב/ד/נפש	AR/Tr/Ncfsc/Sp3ms	-	b	durch sein eigenes	-
+92a:15.27	וִידּוּיוֹ	וידוי	HNcmsc/Sp3ms	-	s	sein Sündenbekenntnis	-
+92a:15.29	פָּר	פר	HNcmsa	-	g	des Stiers	-
+92b:4.25	מֵ״הַחַי״	מן/ה/חי	HR/Td/Aamsa	-	q	aus „der lebende“	-
+92b:13.6	דְּ״כׇל	ד/כל	HTr/Ncmsc	-	q	von „alle“	-
+92b:14.4	וִיהוּ	ו/היה	HC/Vqi3mp	-	p	und sie sollen sein	-
+93a:4.3	אֶיפְכַאּי	הפך	AVqi1cs	-	p	soll ich umkehren	Die ungewöhnliche Endung lässt die Form unsicher. Gemeint ist das Vertauschen der Zuschreibungen.
+93b:6.12	אֵימָא	אמר	AVqv2ms	-	v	nimm an	Leitet die mögliche Folgerung ein.
+93b:6.13	תִּיסְמֹךְ	סמך	AVqi3fs	-	p	sie soll die Hände auflegen	-
+93b:14.15	יָדָו״	יד	HNcfdc/Sp3ms	-	o	seine beiden Hände	Defektive Schreibung. Die Zahl שתי sichert den Dual.
+94a:5.6	לַינְפּוּ	נוף	AVai3mp	-	p	sie sollen schwingen	-
+94a:5.13	לָינֵיף	נוף	AVai3ms	-	p	er soll schwingen	-
+94a:5.15	וְלָינֵיף	ו/נוף	AC/Vai3ms	-	p	und er soll schwingen	-
+94a:6.3	לֵיתַהּ	לית	ATn/Sp3fs	-	p	es gibt sie nicht	-
+94a:15.7	דְּפוּסִין	דפוס	HNcmpa	-	s	Formen	-
+94a:15.25	תִּתְקַלְקֵל	קלקל	HVti3fs	-	p	sie verdorben werde	-
+94a:15.26	וְלַהְדְּרַהּ	ו/ל/הדר	AC/R/Vac/Sp3fs	-	I	und sie zurückzulegen	-
+94b:5.22	תָּלַח	תלח	AVqp3ms	-	p	es zerfiel	Das Gewicht des Brotes begründet den Bedarf an Stützen.
+95a:2.14	מְפוּצָּלִין	פצל	HVPrmpa	-	a	gespalten	-
+95a:4.10	בַּחֲנִיָּיתוֹ	ב/חנייה	HR/Ncfsc/Sp3ms	-	D	während seines Lagerns	Vergleichsangabe aus Maʾagarim 308462 mit ב/חניה HR/Ncfsa.
+95a:4.14	בִּנְסִיעָתוֹ	ב/נסיעה	HR/Ncfsc/Sp3ms	-	D	während seines Aufbruchs	-
+95a:6.12	בַּחֲנִיָּיתוֹ	ב/חנייה	HR/Ncfsc/Sp3ms	-	D	während seines Lagerns	Vergleichsangabe aus Maʾagarim 308462 mit ב/חניה HR/Ncfsa.
+95a:6.18	מִיפְּסֵיל	פסל	AVirmsa	-	p	es wird ungültig	-
+95a:6.20	בִּנְסִיעָתוֹ	ב/נסיעה	HR/Ncfsc/Sp3ms	-	D	während seines Aufbruchs	-
+95a:6.26	מִיפְּסֵיל	פסל	AVirmsa	-	p	es wird ungültig	-
+95a:7.15	בִּמְסוּדָּר	ב/סדר	HR/VPrmsa	-	b	beim bereits aufgelegten Brot	-
+95a:8.10	בַּחֲנִיָּיתוֹ	ב/חנייה	HR/Ncfsc/Sp3ms	-	D	während seines Lagerns	Vergleichsangabe aus Maʾagarim 308462 mit ב/חניה HR/Ncfsa.
+95a:8.14	בִּנְסִיעָתוֹ	ב/נסיעה	HR/Ncfsc/Sp3ms	-	D	während seines Aufbruchs	-
+95a:8.15	מִיפְּסֵל	פסל	AVirmsa	-	p	es wird ungültig	-
+95a:10.11	בַּחֲנִיָּיתוֹ	ב/חנייה	HR/Ncfsc/Sp3ms	-	D	während seines Lagerns	Vergleichsangabe aus Maʾagarim 308462 mit ב/חניה HR/Ncfsa.
+95a:10.17	מִיפְּסֵיל	פסל	AVirmsa	-	p	es wird ungültig	-
+95a:10.19	בִּנְסִיעָתוֹ	ב/נסיעה	HR/Ncfsc/Sp3ms	-	D	während seines Aufbruchs	-
+95a:10.25	מִיפְּסֵיל	פסל	AVirmsa	-	p	es wird ungültig	-
+95a:15.8	בִּמְסוּדָּר	ב/סדר	HR/VPrmsa	-	b	beim bereits aufgelegten Brot	-
+95a:17.3	יוֹמָם	יומם	HD	-	D	bei Tag	-
+95a:17.4	וָלָיְלָה״	ו/לילה	HC/Ncmsa	-	D	und nachts	Zeitangabe neben יומם im Zitat. Die Menachot-Liste nennt „der Nacht“.
+95a:18.5	הזבין	ה/זב	HTd/Ncmpa	-	s	die an Ausfluss Leidenden	Variante mit Artikel.
+95b:5.3	וַעֲרִיכָתָן	ו/עריכה	HC/Ncfsc/Sp3fp	-	s	und ihr Formen	-
+95b:5.10	וַאֲפִיָּיתָן	ו/אפייה	HC/Ncfsc/Sp3fp	-	s	und ihr Backen	Vergleichsangabe aus Maʾagarim 307878 mit ו/אפיה HC/Ncfsa.
+95b:7.6	וַאֲפִיָּיתָן	ו/אפייה	HC/Ncfsc/Sp3fp	-	s	und ihr Backen	-
+95b:9.12	לִישָׁה	לישה	HNcfsa	-	Thema	das Kneten	-
+95b:9.13	וַעֲרִיכָה	ו/עריכה	HC/Ncfsa	-	Thema	und das Formen	-
+95b:9.18	לִישָׁה	לישה	HNcfsa	-	Thema	das Kneten	-
+95b:9.19	וַעֲרִיכָה	ו/עריכה	HC/Ncfsa	-	Thema	und das Formen	-
+95b:11.14	אָפֵיתוּ	אפי	AVqrmpa	2mp	p	ihr backt	-
+95b:15.17	דְּ״הַיּוֹם	ד/ה/יום	HTr/Td/Ncmsa	-	q	dass „heute“	-
+96a:2.17	וּכְשֵׁרוֹת	ו/כשר	HC/Aafpa	-	p	und sie sind gültig	-
+96a:19.4	שַׁקּוֹעֵי	שקע	AVpc	-	I	einsenken	-
+96a:19.5	מְשַׁקַּע	שקע	AVprmsa	-	p	er senkt ein	-
+96b:2.11	פַּרְקוֹדֵי	פרקד	AVpc	-	I	schräg liegen	-
+96b:2.13	מְפַרְקְדָא	פרקד	AVprfsa	-	p	sie neigt sich	Nach Jastrow zu פרקד ist die Einfassung geneigt.
+96b:11.9	וְהַדּוּלְבָּקִי	ו/ה/דולבקי	HC/Td/Ncmsa	-	s	und der Beistelltisch	Vergleichsangabe aus Maʾagarim 7188 mit דֶּלְפֵּק.
+97a:2.16	אֶכְּסְלָגוֹס	אכסלגוס	HNcmsa	-	g	aus gewöhnlichem Holz	Vergleichsangabe aus Maʾagarim 1441 mit אכסלגס HNcmsa.
+97a:2.22	מִסְמָס	מסמס	HNcmsa	-	g	aus wertvollem Holz	Nach Levy eine kostbare Holzart. Jastrow erwägt poliertes Holz. Vergleichsangabe aus Maʾagarim 21825 mit סיסם HNcmsa.
+97a:2.32	מִסְמָס	מסמס	HNcmsa	-	g	aus wertvollem Holz	Nach Levy eine kostbare Holzart. Jastrow erwägt poliertes Holz. Vergleichsangabe aus Maʾagarim 21825 mit סיסם HNcmsa.
+97a:6.3	דְּפוּסִין	דפוס	HNcmpa	-	y	Formen	-
+97a:6.7	קְשׂוֹתָיו״	קשות	HNcfpc/Sp3ms	-	q	seine Krüge	Die Auslegung bezieht das Wort auf die Stützen des Tisches.
+97a:6.14	יֻסַּךְ	סכך	HVHi3ms	-	p	er wird bedeckt	-
+97a:9.4	לִיעַפַּשׁ	עפש	AVpi3ms	-	p	es schimmle	-
+97a:10.6	וְשֹׁמְטָן	ו/שמט	HC/Vqrmsa/Sp3fp	-	p	und er zieht sie heraus	-
+97b:2.18	כְּזֶה	כ/זה	HR/Pdxms	-	Vergleich	wie dieses	Vergleichsangabe aus Maʾagarim 8887 mit כ/זה HR/Ncfsa.
+97b:6.17	וּמוֹלֵק	ו/מלק	HC/Vqrmsa	-	p	und er kneift ab	-
+97b:12.16	וארבע	ו/ארבע	HC/Acfsa	-	z	und vier	Variante neben וארבעה.
+97b:15.18	וְחָמֵשׁה	ו/חמישה	HC/Acmsa	-	z	und fünf	-
+98a:15.6	סֹלֶת	סולת	HNcfsa	-	o	Feinmehl	-
+98a:17.10	וְ״שֵׁשׁ״	ו/שש	HC/Acfsa	-	q	und „sechs“	-
+98a:17.20	וְ״שֵׁשׁ״	ו/שש	HC/Acfsa	-	q	und „sechs“	-
+98a:17.24	יֵאָמְרוּ	אמר	HVNi3mp	-	p	sie werden gesagt	-
+98b:19.8	יָתְיבִי	יתב	AVqrmpa	-	p	sie stehen	-
+99a:4.9	דְּמַידְלֵי	ד/דלי	ATr/Varmsa	-	p	dass er ihn höher stellt	-
+99a:4.13	וּמְיתַתֵּי	ו/תתי	AC/Virmsa	-	p	und er steht etwas tiefer	Zur räumlichen Anordnung vgl. Jastrow zu תתי.
+99a:10.21	בְּרִיחָיו	בריח	HNcmpc/Sp3ms	-	o	seine Riegel	-
+99b:1.1	שֶׁבִּיטּוּלָהּ	ש/ביטול	HTr/Ncmsc/Sp3fs	-	s	dass ihre Unterbrechung	-
+99b:4.4	וּ״פֶן״	ו/פן	HC/C	-	q	und „damit nicht“	-
+99b:18.34	יוֹמָם	יומם	HD	-	D	bei Tag	-
+99b:21.49	מִגֵּיהִנָּם	מן/גיהנם	HR/Np	-	R	aus der Gehenna	-
+100a:17.11	וְלִיפְּסוּל	ו/פסל	AC/Vqi3ms	-	p	und es soll ungültig werden	-
 100b:11.15	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes. Die Menachot-Liste nennt „Blut“ als Formvorschlag.
 100b:11.18	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes. Die Menachot-Liste nennt „Blut“ als Formvorschlag.
+100b:14.28	לִיפְּרוּק	פרק	AVqi3mp	-	p	man soll auslösen	-
+101a:1.5	דְּמִיפְּרִיק	ד/פרק	ATr/Virmsa	-	p	dass es ausgelöst wird	-
+101a:6.6	לִיפַּרְקוּ	פרק	AVii3mp	-	p	sie sollen ausgelöst werden	-
+101a:7.6	דְּנִטְמְאוּ	ד/טמא	HTr/VNp3cp	-	p	dass sie unrein wurden	-
+101a:7.13	אַשְׁוֹיֵי	שוי	AVac	-	I	zu etwas machen	-
+101a:7.19	מַשְׁוֵה	שוי	AVarmsa	-	p	macht zu	-
+101a:8.4	מְשַׁפֵּי	שפי	AVprmsa	-	p	er behauen hat	-
+101a:8.17	מִיתַּכְשְׁרָה	כשר	AVirfsa	-	p	sie wird empfänglich für Unreinheit	-
 101a:11.31	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes. Die Menachot-Liste nennt „Blut“ als Formvorschlag.
+102a:2.2	פַּיגֵּל	פגל	HVpp3ms	-	p	er machte zu Piggul	-
+102a:3.15	פַּיגֵּל	פגל	HVpp3ms	-	p	er machte zu Piggul	-
+102a:4.1	פִּיגֵּל	פגל	HVpp3ms	-	p	er machte zu Piggul	-
+102a:12.2	לִינָה	לינה	HNcfsa	-	Thema	das Übernachten	-
+102a:12.10	שהיה	ש/היה	HTr/Vqp3ms	-	p	das war	Maskuline Lesart neben שהיתה.
+102a:15.13	רָכְבָא	רכב	AVqrfsa	-	p	sie ruht darauf	-
 102b:1.6	דָּמָיו	דמים	HNcmpc/Sp3ms	-	s	sein Erlös	Der Erlös des Gegenstandes wird weitergeleitet. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Menachot-Liste nennt „Blut“ als Formvorschlag.
+102b:7.13	לִיקְּרוֹיֵי	ל/קרי	AR/Vac	-	I	zu nennen	-
+102b:7.16	לְמִימְנֵי	ל/מני	AR/Vqc	-	I	zu zählen	-
+102b:7.17	בֵּיהּ	ב	AR/Sp3ms	-	b	bei ihm	Bezug auf die Zählung der Unreinheitsgrade.
+102b:18.7	לַהּוֹ	ל	AR/Sp3mp	-	i	ihnen	Ungewöhnliche Endung für להו. Zu פליג „er teilt auf“.
+103b:14.25	נִבְלָלִין	בלל	HVNrmpa	-	p	sie werden vermischt	-
+103b:15.21	לְהִיבָּלֵל	ל/בלל	HR/VNc	-	I	vermischt zu werden	-
+103b:16.4	נִבְלָלִין	בלל	HVNrmpa	-	p	sie werden vermischt	-
+103b:16.8	נִבְלָלִין	בלל	HVNrmpa	-	p	sie werden vermischt	-
+103b:16.23	קֻרְטוֹב	קורטוב	HNcmsa	-	z	ein Kortow	Vergleichsangabe aus Maʾagarim 29773 mit קָרְטוֹב.
+103b:18.3	נִבְלָלִין	בלל	HVNrmpa	-	p	sie werden vermischt	-
+103b:20.5	בִּיסְנָא	ביסנא	ANp	-	N	Bisna	-
+103b:20.26	עֲרוֹדְיָאוֹת	ערוד	HNcfpa	-	o	Wildeselinnen	Vgl. die bei Jastrow zu ערוד genannten Lesarten.
+103b:20.28	בְּאִיסְטַרְיָא	ב/איסטריא	HR/Ncfsa	-	R	in der Arena	Nach Jastrow zu אסטריא die königliche Arena. Auch Platz vor dem Palast oder Straße sind mögliche Deutungen.
+103b:20.36	רְכוּבּוֹתֵיהֶן	רכובה	HNcfpc/Sp3fp	-	B	ihren Knien	Vergleichsangabe aus Maʾagarim 30975 mit רכבה HNcfsa.
+103b:22.1	וּפָחַדְתָּ	ו/פחד	HC/Vqp2ms	-	p	und du wirst dich fürchten	-
+104a:2.9	מוֹרְיָינָא	מוריינא	ANcmsd	-	y	Rechtslehrer	-
+104a:9.10	וּדְמָר	ו/ד/מר	AC/Tr/Ncmsa	-	g	und des anderen Herrn	-
+104a:12.16	וּפַר	ו/פר	HC/Ncmsa	-	B	und einen Stier	-
+104b:1.20	קָמְכַוֵּוין	קא/כוון	AT/Vprmsa	-	p	er beabsichtigt	-
+104b:8.11	לְמִנְחֹתֵיכֶם״	ל/מנחה	HR/Ncfpc/Sp2mp	-	q	zu euren Speisopfern	-
+104b:10.9	בָהּ	ב	HR/Sp3fs	-	b	bei ihr	-
+104b:11.7	שנאמר	ש/אמר	HTr/VNp3ms	-	p	bei der gesagt wurde	Singularvariante neben שנאמרו. Vergleichsangabe aus Maʾagarim 1923 mit אמר HVNp.
+104b:11.12	טִיגּוּן	טיגון	HNcmsa	-	g	der Zubereitung in Öl	-
+104b:11.33	טִיגּוּן	טיגון	HNcmsa	-	g	der Zubereitung in Öl	-
+105a:9.12	מִיקַּרְיָין	קרי	AVirfpa	-	p	sie werden genannt	-
+105a:20.13	לְסַפּוֹקַהּ	ל/ספק	AR/Vpc/Sp3fs	-	I	sie als zweifelhaft anzusehen	-
+105b:2.7	בְּהוֹנוֹת	בהן	HNcfpa	-	g	der Daumen und großen Zehen	-
+105b:6.24	לוּגִּין	לוג	HNcmpa	-	B	Log	-
+105b:8.13	קָמֵיצְנָא	קמץ	AVqrmsa	1cs	p	ich entnehme eine Handvoll	-
+105b:8.18	קָמֵיצְנָא	קמץ	AVqrmsa	1cs	p	ich entnehme eine Handvoll	-
+105b:8.29	קָמֵיצְנָא	קמץ	AVqrmsa	1cs	p	ich entnehme eine Handvoll	-
+105b:8.37	קָמֵיצְנָא	קמץ	AVqrmsa	1cs	p	ich entnehme eine Handvoll	-
+106a:4.14	מוֹשְׁחָן	משח	HVqrmsa/Sp3fp	-	p	er bestreicht sie	Vergleichsangabe aus Maʾagarim 19032 mit משח HVqrmsa.
+106a:5.9	לְסַפּוֹקַהּ	ל/ספק	AR/Vpc/Sp3fs	-	I	sie als zweifelhaft anzusehen	-
+106a:6.10	מְקַמְּצָה״	קמץ	HVprmsa/Sp3fs	-	x	er entnimmt ihr eine Handvoll	Stichwort der Merkhilfe. Genaue Form unsicher.
+106a:13.5	וְקָבַעְתִּי	ו/קבע	HC/Vqp1cs	-	p	und ich legte fest	-
+106b:7.11	לוּגָּה	לוג	ANcmsd	-	o	ein Log	Ungewöhnliche Schreibung mit ה. Auch ein Possessivsuffix ist denkbar.
+107b:9.9	פָּר	פר	HNcmsa	-	o	einen Stier	-
+107b:9.14	מִמָּה	מן/מה	HR/Ti	-	F	wie auch immer	Teil der Formel ממה נפשך.
+107b:9.15	נַפְשָׁךְ	נפש	HNcfsc/Sp2ms	-	F	du es betrachtest	Zweiter Teil von ממה נפשך.
+107b:15.8	קמ״ף	קמף	HT	-	x	Merkhilfe קמ״ף	-
+107b:15.9	קנ״ז	קנז	HT	-	x	Merkhilfe קנ״ז	-
+107b:15.10	ש״ע	שע	HT	-	x	Merkhilfe ש״ע	-
+108a:13.4	מוֹתַר	מותר	HNcmsc	-	s	der Überschuss	-
+108a:18.10	מוֹתַר	מותר	HNcmsc	-	s	der Überschuss	-
+108a:20.1	וּמִדְּאֵינָהּ	ו/מן/ד/אין	HC/R/Tr/Tn/Sp3fs	-	b	und daraus, dass sie nicht	Vergleichsangabe aus Maʾagarim 1323 mit אין HNcmsa.
+108b:2.3	וְנִסְתָּאֵב	ו/סאב	HC/VDp3ms	-	p	und es bekam einen Makel	Vergleichsangabe aus Maʾagarim 21238 mit ו/סאב HC/Vtp3ms.
+108b:3.2	שְׁוָורִין	שור	HNcmpa	-	s	Stiere	-
+108b:3.5	וְנִסְתָּאֲבוּ	ו/סאב	HC/VDp3cp	-	p	und sie bekamen einen Makel	-
+108b:7.6	וְנִסְתָּאֵב	ו/סאב	HC/VDp3ms	-	p	und es bekam einen Makel	Vergleichsangabe aus Maʾagarim 21238 mit ו/סאב HC/Vtp3ms.
+108b:7.14	וְנִסְתָּאֵב	ו/סאב	HC/VDp3ms	-	p	und es bekam einen Makel	Vergleichsangabe aus Maʾagarim 21238 mit ו/סאב HC/Vtp3ms.
+108b:8.3	מִמִּינָא	מן/מינא	AR/Ncmsd	-	b	von einer Art	-
+108b:9.6	וְנִסְתָּאֵב	ו/סאב	HC/VDp3ms	-	p	und es bekam einen Makel	Vergleichsangabe aus Maʾagarim 21238 mit ו/סאב HC/Vtp3ms.
+108b:22.11	שֶׁיּוּמַם	ש/מום	HTr/VHi3ms	-	p	bis er einen Makel bekommt	-
+108b:23.24	בְּתוֹרַאי״	ב/תורא	AR/Ncmpc/Sp1cs	-	b	unter meinen Stieren	-
+108b:24.13	בְּבָתַּי	ב/בית	HR/Ncmpc/Sp1cs	-	b	unter meinen Häusern	-
+108b:26.1	תַּרְגּוּמָא	תרגומא	ANcmsd	-	s	die Erklärung	-
+109a:1.3	הֵיידֵן	היידן	APi	-	f	welcher	-
+109a:1.5	הֵיידֵן	היידן	APi	-	f	welcher	-
+109a:9.17	לְאִיצְטַעוֹרֵי	ל/צער	AR/VPc	-	I	zu leiden	-
+109a:10.18	לְאִיצְטַעוֹרֵי	ל/צער	AR/VPc	-	I	zu leiden	-
+109a:16.32	יִגְּשׁוּ	נגש	HVqi3mp	-	p	sie sollen sich nähern	-
+109a:22.7	וּבְמֵזִיד	ו/ב/מזיד	HC/R/Ncmsa	-	d	und vorsätzlich	-
+109b:13.9	נִתְקַנֵּא	קנא	HVDp3ms	-	p	er wurde eifersüchtig	Vergleichsangabe aus Maʾagarim 29189 mit קנא HVtp3ms.
+109b:13.10	בּוֹ	ב	HR/Sp3ms	-	b	auf ihn	Auf wen Schimi eifersüchtig wurde. Die Menachot-Liste nennt „in ihm“.
+109b:13.29	העמידו	עמד	HVhp3ms/Sp3ms	-	p	er stellte ihn hin	Variante ohne ו.
+109b:13.45	שֶׁאֶשְׁתַּמֵּשׁ	ש/שמש	HTr/Vti1cs	-	p	an dem ich dienen werde	-
+109b:15.26	נִתְקַנֵּא	קנא	HVDp3ms	-	p	er wurde eifersüchtig	Vergleichsangabe aus Maʾagarim 29189 mit קנא HVtp3ms.
+109b:15.29	בְּשִׁמְעִי	ב/שמעי	HR/Np	-	b	auf Schimi	-
+109b:16.51	וּמַצֵּבָה	ו/מצבה	HC/Ncfsa	-	s	und ein Gedenkstein	-
+109b:18.26	קוּמְקוּם	קומקום	HNcmsa	-	o	einen Kessel	-
+109b:19.5	וּכְשֶׁעָלָה	ו/כ/ש/עלה	HC/R/Tr/Vqp3ms	-	D	und als er aufstieg	-
+110a:2.2	הַהֶרֶס	ה/הרס	HTd/Ncmsa	-	g	der Zerstörung	Der Ortsname עיר ההרס wird über חרס „Sonne“ mit der Sonnenstadt verbunden.
+110a:2.7	הַהֶרֶס	ה/הרס	HTd/Ncmsa	-	g	der Zerstörung	Der Ortsname עיר ההרס wird über חרס „Sonne“ mit der Sonnenstadt verbunden.
+110a:2.13	קַרְתָּא	קרתא	ANcfsd	-	s	die Stadt	-
+110a:2.17	לְמִיחֲרַב״	ל/חרב	AR/Vqc	-	I	zerstört zu werden	-
+110a:2.18	אִיתְאֲמַר	אמר	AVip3ms	-	v	es wurde gesagt	-
+110a:2.24	הַהֶרֶס״	ה/הרס	HTd/Ncmsa	-	g	der Zerstörung	Der Ortsname עיר ההרס wird über חרס „Sonne“ mit der Sonnenstadt verbunden.
+110a:2.32	יִזְרָח״	זרח	HVqi3ms	-	p	sie geht auf	-
+110a:4.19	קַרְטִיגְנֵי	קרטיגני	HNp	-	R	Karthago	Vergleichsangabe aus Maʾagarim 29772 mit קרתגו HNcmsa.
+110a:4.28	מַעֲרָב	מערב	HNcmsa	-	B	Westen	Bezug von כלפי. Die Menachot-Liste nennt „Westen“.
+110a:4.29	וּמִקַּרְטִיגְנֵי	ו/מן/קרטיגני	HC/R/Np	-	R	und von Karthago	Vergleichsangabe aus Maʾagarim 29772 mit קרתגו HNcmsa.
+110a:5.16	מֻקְטָר	קטר	HVHrmsa	-	s	Räucherwerk	-
+110a:5.17	מֻגָּשׁ	נגש	HVHrmsa	-	p	wird dargebracht	-
+110a:5.28	דֵּאלָהָא	ד/אלהא	ATr/Ncmsd	-	g	der Götter	Die Wendung wird als „Gott der Götter“ verstanden. Die vorliegende Form sieht wie ein Singular aus.
+110a:6.3	מֻקְטָר	קטר	HVHrmsa	-	s	Räucherwerk	-
+110a:6.4	מֻגָּשׁ	נגש	HVHrmsa	-	p	wird dargebracht	-
+110a:16.12	כִּשְׁרוֹן	כשרון	HNcmsa	-	s	Vorteil	-
+110a:19.9	אֶרְעַב	רעב	HVqi1cs	-	p	ich hungere	-
+110a:19.37	עַתּוּדִים	עתוד	HNcmpa	-	g	der Böcke	-
 110a:23.1	אָמַר	אמר	HVqp3ms	-	v	er sagte	-
 110a:23.2	לוֹ	ל	HR/Sp3ms	-	i	zu ihm	-
 110a:23.3	זוֹ	זו	HPd	-	s	dies	-

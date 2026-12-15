@@ -552,8 +552,8 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
   ['Shevuot','shevuot',95,29130,589,3467,0],
   ['Avodah Zarah','avodah-zarah',150,48585,99,5723,1464],
   ['Horayot','horayot',25,11675,306,1411,0],
-  ['Zevachim','zevachim',236,63998,83,6843,1120],
-  ['Menachot','menachot',217,66743,90,6918,1229],
+  ['Zevachim','zevachim',236,63998,1273,6843,0],
+  ['Menachot','menachot',217,66743,1392,6918,0],
   ['Chullin','chullin',281,85644,126,10426,2454],
   ['Bekhorot','bekhorot',119,36655,1011,4047,0],
   ['Arakhin','arakhin',65,21836,571,2373,0],
@@ -561,7 +561,7 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
   ['Keritot','keritot',53,23739,521,2554,0],
   ['Meilah','meilah',41,6287,204,761,0],
   ['Tamid','tamid',12,2496,244,282,0],
-  ['Niddah','niddah',143,47077,412,5533,976],
+  ['Niddah','niddah',143,47077,1435,5533,0],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -1009,4 +1009,30 @@ test('Bekhorot preserves both eyebrow readings and distinguishes the two kinds o
   assert.equal(read('[86,21]',13)[0],'ד/עקר');
   assert.equal(read('[86,21]',16)[0],'ד/גמם');
   assert.equal(read('[86,21]',5)[3],'und ihr knöcherner Kern');
+});
+
+test('Niddah distinguishes a command from the identically pointed narration in 66a',()=>{
+  const data=script('gemara/niddah.js');
+  const read=n=>data.readings[data.units['[130,11]'][n-1]];
+  assert.equal(read(14)[0],read(16)[0]);
+  assert.equal(read(14)[2][0][1],'AVpv2ms/Sp3fs');
+  assert.equal(read(16)[2][0][1],'AVpp3ms/Sp3fs');
+  assert.equal(read(14)[2][0][3],'erschrecke sie');
+  assert.equal(read(16)[2][0][3],'er erschreckte sie');
+});
+
+test('Menachot keeps the three ornaments of the lampstand with possessive suffixes',()=>{
+  const data=script('gemara/menachot.js');
+  const read=n=>data.readings[data.units['[54,13]'][n-1]][2][0];
+  assert.deepEqual([23,24,25].map(n=>read(n)[0]),['גביע','כפתור','ו/פרח']);
+  for(const n of [23,24,25]) assert.match(read(n)[1],/Sp3fs$/);
+});
+
+test('Zevachim distinguishes the crop as subject from the prepositional phrase',()=>{
+  const data=script('gemara/zevachim.js');
+  const read=n=>data.readings[data.units['[68,15]'][n-1]][2][0];
+  assert.equal(read(16)[0],'מוראה');
+  assert.equal(read(16)[4],'Subjekt');
+  assert.equal(read(17)[0],'ב/מוראה');
+  assert.equal(read(17)[4],'Präpositionale Ergänzung');
 });
