@@ -186,6 +186,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:13.11	אֶחָד	אחד	HAcmsa	-	z	allein	In Dtn 19,15 ist אחד ausdrücklich hinzugesetzt. Die Folgerung dazu wird auf 2b entfaltet.
 2a:13.12	בְּאִישׁ״	ב/איש	HR/Ncmsa	-	b	gegen jemanden	-
 8a:8.1	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	denn wir haben gelernt	דתנן leitet eine Aufzählung ein. Eine genaue Entsprechung in der eingebetteten Mischna ist unklar. Der Abschnitt bleibt in der Analyse.
+8a:9.12	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor כֹּהֲנִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 9a:8.4	שָׁלֹשׁ	שלוש	HAcfsa	-	z	drei	In der Vorlage steht ה isoliert zwischen שלש und כוסות. Die Funktion ist unsicher. Der Code für den Artikel ist behelfsmäßig, da der Fortgang mit אחת feminin zählt.
 9a:8.5	ה	ה	HTd	-	U	abgetrenntes He	In der Vorlage steht ה isoliert zwischen שלש und כוסות. Die Funktion ist unsicher. Der Code für den Artikel ist behelfsmäßig, da der Fortgang mit אחת feminin zählt.
 9a:8.6	כּוֹסוֹת	כוס	HNcfpa	-	s	Becher	In der Vorlage steht ה isoliert zwischen שלש und כוסות. Die Funktion ist unsicher. Der Code für den Artikel ist behelfsmäßig, da der Fortgang mit אחת feminin zählt.
@@ -226,6 +227,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 18a:12.17	נִטְמֵאת	טמא	HVNp2fs	-	p	du dich verunreinigt hast	Die Anrede עליך und ביך zeigt, dass נטמאת in der Eidesformel die zweite Person feminin meint.
 18a:12.18	יָבוֹאוּ	בוא	HVqi3mp	-	p	sie eindringen	-
 18a:12.19	בִּיךְ״	ב	HR/Sp2fs	-	b	in dich	-
+18b:16.23	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor אֲנָשִׁים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+18b:17.11	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor אֲנָשִׁים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+19a:1.3	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor אֲנָשִׁים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+19a:2.7	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier אנשים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
 19b:13.28	דְּמַחֲקִי	ד/מחק	ATr/Vqrmpa	-	p	die tilgen	-
 19b:13.29	מָצְיָ	מצי	AVqrfsa	-	H	sie kann	מציא ist auf zwei Positionen verteilt. א hat keine eigene Satzfunktion. הדרה בה meint hier den Widerruf, vgl. die Verneinung am Ende des Segments.
 19b:13.30	א	א	AT	-	U	Wortende von מציא	מציא ist auf zwei Positionen verteilt. א hat keine eigene Satzfunktion. הדרה בה meint hier den Widerruf, vgl. die Verneinung am Ende des Segments.
@@ -303,12 +308,19 @@ ref	word	lemma	morph	subject	role	gloss	note
 28a:3.14	בּוֹעֵל״	בעל	HVqrmsa	-	q	„der mit ihr verkehrt“	Die Gemara erläutert die Wortwahl selbst. בעל ist ein Substantiv, בועל ein substantiviertes aktives Partizip derselben Wurzel.
 29a:5.8	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
 29a:5.9	וּבוֹעֵל	ו/בעל	HC/Vqrmsa	-	s	und der Mann, der mit ihr verkehrt	-
+31b:8.20	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	durch zwei	Zahlwort im Status constructus vor עֵדִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+31b:8.24	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	durch zwei	Zahlwort im Status constructus vor עֵדִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+34a:9.19	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	mit zwei	Zahlwort im Status constructus vor מוֹטוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 35a:7.31	בַּעַל	בעל	HNcmsc	-	c	der Herr	-
 35a:7.32	הַבַּיִת	ה/בית	HTd/Ncmsa	-	g	des Hauses	-
 38b:11.19	בַּעַל	בעל	HNcmsc	-	c	Träger von	-
 38b:11.20	כָּנָף״	כנף	HNcfsa	-	g	Flügeln	-
+38b:12.37	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	Zahlwort im Status constructus vor לָאוִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+41a:5.10	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor עִנְיָינִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+41a:6.7	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor עִנְיָינִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 42a:1.6	בַּעַל	בעל	HNcmsc	-	c	Inhaber eines	In Jer 37,13 bezeichnet בעל פקדת den Wachhabenden am Tor.
 42a:1.7	פְּקִדֻת	פקודה	HNcfsa	-	g	Aufsichtsamts	-
+44a:10.63	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	Zahlwort im Status constructus vor לָאוִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 45b:14.7	דְּנִמְצָא	ד/מצא	HTr/VNp3ms	-	p	dass gefunden wurde	ראשו ist Subjekt. Kopf und Körper wurden an verschiedenen Orten gefunden.
 46a:6.24	מוּם	מום	HNcmsa	-	s	ein Makel	-
 46a:6.25	פּוֹסֵל	פסל	HVqrmsa	-	p	macht untauglich	-

@@ -32,7 +32,534 @@ ref	word	lemma	morph	subject	role	gloss	note
 3a:3.16	לְהוּ	ל	AR/Sp3mp	-	o	sie	-
 3a:3.17	לְכוּלְּהוּ	ל/כל	AR/Ncmsc/Sp3mp	-	A	sie alle	-
 3a:4.17	וְאַיְּידֵי	ו/איידי	AC/R	-	k	und weil	דתנא תרתי liefert die Begründung für תנא כולהו.
+3a:5.7	דְּזוּטְרָן	ד/זוטר	ATr/Aafpa	-	y	weil sie wenige sind	Bezogen auf die Zahl der zu behandelnden Fälle.
+3a:5.8	מִילַּיְיהוּ	מלה	ANcfpc/Sp3mp	-	s	ihre Fälle	Die Schewuot-Liste nennt „ihre Worte“. Die Zahl der Fälle ist der Grund für die knappe Behandlung.
+4a:7.26	מוֹקֵימְנָא	קום	AVarmsa	1cs	p	ich lege es aus	-
+4a:8.14	וּלְמַלְקוּת	ו/ל/מלקות	HC/R/Ncfsa	-	b	und im Hinblick auf die Geißelung	-
+4a:9.4	הַתְרָאוֹת״	התראה	HNcfpa	-	q	Verwarnungen	-
+4a:9.12	דְּהַתְרָאוֹת״	ד/התראה	ATr/Ncfpa	-	g	der Verwarnungen	-
+4a:10.19	הַעֲלָמָה	העלמה	HNcfsa	-	Thema	Vergessen	-
+4a:11.11	בִּידִיעוֹת	ב/ידיעה	HR/Ncfpa	-	b	bei den Kenntnisfällen	Bezogen auf die Kenntnis der Unreinheit.
+4b:2.2	בִּידִיעוֹת	ב/ידיעה	HR/Ncfpa	-	b	bei den Kenntnisfällen	Bezogen auf die Kenntnis der Unreinheit.
+4b:3.4	בִּידִיעוֹת	ב/ידיעה	HR/Ncfpa	-	b	bei den Kenntnisfällen	Bezogen auf die Kenntnis der Unreinheit.
+4b:11.10	וְהַסִּירָה	ו/ה/סירה	HC/Td/Ncfsa	-	u	und der Dorn	Vgl. Jastrow zu סירה für die Verbindung mit הסול.
+4b:11.19	שֶׁנִּלְקָח	ש/לקח	HTr/VNrmsa	-	a	das genommen wird	ביד nennt die Art des Ergreifens.
 5a:4.18	וְדוּנֵם	ו/דון	HC/Vqv2ms/Sp3mp	-	p	und lege sie aus	Zweiter Imperativ nach הטל. Das Suffix greift die allgemeinen Aussagen auf.
+5b:9.3	לִיצָרְפֵיהּ	צרף	AVpi3ms/Sp3ms	-	p	er soll es zusammenrechnen	בהדי benennt die jeweils zum Vergleich herangezogene Farbe.
+5b:9.4	לִיצָרְפֵיהּ	צרף	AVpi3ms/Sp3ms	-	p	er soll es zusammenrechnen	בהדי benennt die jeweils zum Vergleich herangezogene Farbe.
+5b:9.11	לִיצָרְפֵיהּ	צרף	AVpi3ms/Sp3ms	-	p	er soll es zusammenrechnen	בהדי benennt die jeweils zum Vergleich herangezogene Farbe.
+5b:10.8	לִיצָרְפֵיהּ	צרף	AVpi3ms/Sp3ms	-	p	er soll es zusammenrechnen	בהדי benennt die jeweils zum Vergleich herangezogene Farbe.
+5b:10.9	לִיצָרְפֵיהּ	צרף	AVpi3ms/Sp3ms	-	p	er soll es zusammenrechnen	בהדי benennt die jeweils zum Vergleich herangezogene Farbe.
+5b:10.16	לִיצָרְפֵיהּ	צרף	AVpi3ms/Sp3ms	-	p	er soll es zusammenrechnen	בהדי benennt die jeweils zum Vergleich herangezogene Farbe.
+6a:1.14	דִּקְרוּם	ד/קרום	ATr/Ncmsc	-	s	dass die Haut des	Vergleichsangabe aus Maʾagarim 7461 mit דקר HVqp3ms.
+6a:1.17	דִּשְׂאֵת	ד/שאת	ATr/Ncfsa	-	g	des erhabenen Hautmals	-
+6a:1.28	דְּמִנַּחֲתָא	ד/נחת	ATr/Virfsa	-	p	die niedriger eingestuft ist	Die Farbe liegt auf der Helligkeitsskala deutlich unter der Vergleichsfarbe. Formansatz unsicher.
+6a:1.29	מִינַּיהּ	מן	AR/Sp3ms	-	Vergleich	als dieser	Die Schewuot-Liste führt מיניה als „daraus“. Hier folgt die Vergleichsgröße.
+6a:9.6	בְּפָתוּךְ	ב/פתך	HR/Vqsmsa	-	b	bei gemischter Farbe	-
+6a:10.7	בְּפָתוּךְ	ב/פתך	HR/Vqsmsa	-	b	bei gemischter Farbe	-
+6a:10.12	וּבְפָתוּךְ	ו/ב/פתך	HC/R/Vqsmsa	-	b	und bei gemischter Farbe	-
+6a:10.21	אֲדַמְדַּם	אדמדם	HAamsa	-	s	der rötliche Mischton	-
+6a:10.22	שֶׁבָּזֶה	ש/ב/זה	HTr/R/Pdms	-	a	das in diesem	Die Schewuot-Liste nennt „diese“. Im parallelen Ausdruck שבזה ושבזה werden beide Farbtöne verglichen.
+6a:10.23	וְשֶׁבָּזֶה	ו/ש/ב/זה	HC/Tr/R/Pdms	-	a	und das in jenem	Die Schewuot-Liste nennt „diese“. Zweites Glied des Farbvergleichs.
+6a:10.34	דֵּיהָה	דהה	HAafsa	-	y	blasser	הימנה leitet jeweils den Vergleich mit der helleren Farbe ein.
+6a:10.35	הֵימֶנָּה	מן	HR/Sp3fs	-	Vergleich	als sie	Die Schewuot-Liste nennt „von ihr“. Nach דיהה ist die hellere Farbe die Vergleichsgröße.
+6b:1.5	דֵּיהָה	דהה	HAafsa	-	y	blasser	הימנה leitet jeweils den Vergleich mit der helleren Farbe ein.
+6b:1.6	הֵימֶנָּה״	מן	HR/Sp3fs	-	Vergleich	als sie	Vergleich mit der vorangehenden helleren Farbe.
+6b:2.15	דֵּיהָה	דהה	HAafsa	-	y	blasser	הימנה leitet jeweils den Vergleich mit der helleren Farbe ein.
+6b:2.16	הֵימֶנָּה״	מן	HR/Sp3fs	-	Vergleich	als sie	Vergleich mit der vorangehenden helleren Farbe.
+6b:2.20	דֵּיהָה	דהה	HAafsa	-	y	blasser	הימנה leitet jeweils den Vergleich mit der helleren Farbe ein.
+6b:2.21	הֵימֶנָּה״	מן	HR/Sp3fs	-	Vergleich	als sie	Vergleich mit der vorangehenden helleren Farbe.
+6b:3.2	דְּבַהֶרֶת	ד/בהרת	ATr/Ncfsa	-	s	dass der helle Hautfleck	Vergleichsangabe aus Maʾagarim 3644 mit ד/בהרת ATr/Ncmsa.
+6b:8.20	וְאִיפַּרְכוֹ	ו/איפרך	HC/Ncmsc/Sp3ms	-	s	und sein Statthalter	-
+6b:8.24	מֵאִיפַּרְכוֹ	מן/איפרך	HR/Ncmsc/Sp3ms	-	Vergleich	als sein Statthalter	-
+6b:10.6	מֵאִיפַּרְכֵיהּ	מן/איפרכא	AR/Ncmsc/Sp3ms	-	Vergleich	als sein Statthalter	-
+6b:10.12	מֵאִיפַּרְכֵיהּ	מן/איפרכא	AR/Ncmsc/Sp3ms	-	Vergleich	als sein Statthalter	-
+6b:11.8	וְאַלְקַפְטָא	ו/אלקפטא	AC/Ncmsd	-	u	und der hohe persische Würdenträger	Vgl. Jastrow zu אלקפטא. Die Beispiele verändern die Rangfolge.
+6b:11.9	רוּפִילָא	רופילא	ANcmsd	-	u	der königliche Stellvertreter	Vgl. Jastrow zu רופילא.
+6b:11.20	וְרוּפִילָא	ו/רופילא	AC/Ncmsd	-	u	und der königliche Stellvertreter	Vergleichsangabe aus Maʾagarim 30685 mit ו/רופילא HC/Ncmsa.
+6b:11.21	וְאַלְקַפְטָא	ו/אלקפטא	AC/Ncmsd	-	u	und der hohe persische Würdenträger	Vgl. Jastrow zu אלקפטא. Die Beispiele verändern die Rangfolge.
+6b:13.11	בְּחוּרְשַׁיָּא	ב/חורשא	AR/Ncmpd	-	R	im Wald	Bild für Rom nach der Walddeutung bei Levy. Jastrow zu חורשא bietet auch die abweichende Lesung בחורשיה mit Bezug auf die Kehle. Deutung unsicher.
+6b:13.22	וְתֵאכֻל	ו/אכל	AC/Vqi3fs	-	q	und es wird verschlingen	Aramäisches Zitat über das vierte Reich.
+6b:13.25	וּתְדוּשִׁנַּהּ	ו/דוש	AC/Vqi3fs/Sp3fs	-	q	und es wird sie zertreten	-
+6b:13.26	וְתַדְּקִנַּהּ״	ו/דקק	AC/Vai3fs/Sp3fs	-	q	und es wird sie zermalmen	-
+6b:14.7	סְדִינָא	סדינא	ANcmsd	-	u	das Tuch	-
+7a:1.6	אַשְּׁמִיעַת	על/שמיעה	AR/Ncfsc	-	b	für das Hören einer	-
+7a:4.5	דּוֹלֶה	דלה	HVqrmsa	-	p	er schöpft	-
+7a:8.12	מְמַעֲטִינַן	מעט	AVprmpa	1cp	p	wir schließen aus	לא verneint den Ausschluss jeweils eines anderen Falles.
+7a:9.4	מְמַעֲטִינַן	מעט	AVprmpa	1cp	p	wir schließen aus	לא verneint den Ausschluss jeweils eines anderen Falles.
+7b:9.14	מִטּוּמְאוֹת	מן/טומאה	HR/Ncfpa	-	b	von den Unreinheiten	-
+7b:14.7	אִתְיְידַע	ידע	AVip3ms	-	p	es wurde bekannt	Mit ולא und dem Empfänger ליה ist die fehlende Kenntnis gemeint.
+8a:2.7	אִתְיְדַע	ידע	AVip3ms	-	p	es wurde bekannt	Mit ולא und dem Empfänger ליה ist die fehlende Kenntnis gemeint.
+8a:4.7	אִתְיְדַע	ידע	AVip3ms	-	p	es wurde bekannt	Mit ולא und dem Empfänger ליה ist die fehlende Kenntnis gemeint.
+8a:13.15	נִגְעֵיהּ	נגעא	ANcmsc/Sp3ms	-	s	sein Hautmal	-
+8a:19.11	אַדְּמַיְיתֵי	עד/ד/אתי	AR/Tr/Varmsa	-	D	bis er bringt	-
+8b:3.55	מִתְיְדַע	ידע	AVirmsa	-	p	es wird bekannt	-
+8b:5.4	נֵיפוֹךְ	הפך	AVqi1cp	-	p	wir könnten umkehren	-
+8b:6.1	וְנִתְכַּפַּר	ו/כפר	HC/Vti3ms	-	p	und er soll Sühne erlangen	Klammerlesart neben ונכפר. Der Zusammenhang fragt nach vollständiger Sühne.
+8b:9.1	מִכְּדֵי	מכדי	AT	-	j	nun aber	Einleitung des Einwands aus dem wechselseitigen Vergleich.
+8b:9.2	אִיתַּקּוֹשֵׁי	קשש	AVic	-	I	gleichgesetzt werden	Mit איתקוש und להדדי ein wechselseitiger Vergleich. Wurzelansatz unsicher.
+8b:10.10	דְּאֵירְעָה	ד/אירע	HTr/Vqp3fs	-	a	die eintrat	Zeitpunkt zwischen den beiden Sühnehandlungen.
+9a:7.27	שֶׁמִּיעַטְתִּי	ש/מעט	HTr/Vpp1cs	-	p	dass ich verkleinert habe	Objekt ist der Mond. Vergleichsangabe aus Maʾagarim 18200 mit מעט HVpp.
+9a:11.19	מִדְּרֹאשׁ	מן/ד/ראש	AR/Tr/Ncmsc	-	b	von dem des Beginns des	ראש חדש bezeichnet den Neumond.
+9a:11.24	מִדְּיוֹם	מן/ד/יום	AR/Tr/Ncmsc	-	b	von dem des Tages der	Gemeint ist das Opfer des Versöhnungstages.
+9b:1.5	מִדְּיוֹם	מן/ד/יום	AR/Tr/Ncmsc	-	b	von dem des Tages der	Gemeint ist das Opfer des Versöhnungstages.
+9b:4.12	וְחֵטְא	ו/חטא	HC/Ncmsa	-	u	und eine Sünde	-
+9b:8.5	נְכַפַּר	כפר	AVpi3ms	-	p	er soll sühnen	Gemeint ist der Bock für den Neumond.
+9b:8.9	וְאַדְּצִיץ	ו/על/ד/ציץ	AC/R/Tr/Ncmsa	-	b	und für den Fall des Stirnblatts	-
+9b:9.4	וְאַדְּרֹאשׁ	ו/על/ד/ראש	AC/R/Tr/Ncmsc	-	b	und für den Fall des Monatsbeginns	-
+9b:9.9	דְּאֵירְעָה	ד/אירע	HTr/Vqp3fs	-	a	die eintrat	Zeitpunkt zwischen den beiden Sühnehandlungen.
+10a:2.3	נִיכַפְּרוּ	כפר	AVpi3mp	-	p	sie sollen sühnen	Auf die jeweiligen Opfer bezogen. Der Satz entscheidet, ob die Möglichkeit erwogen oder verneint wird.
+10a:2.4	אַדְּרֹאשׁ	על/ד/ראש	AR/Tr/Ncmsc	-	b	für den Fall des Monatsbeginns	-
+10a:3.3	נִיכַפְּרוּ	כפר	AVpi3mp	-	p	sie sollen sühnen	Auf die jeweiligen Opfer bezogen. Der Satz entscheidet, ob die Möglichkeit erwogen oder verneint wird.
+10a:10.5	מִקַּמָּא	מן/קמא	AR/Aamsd	-	b	vom ersten	-
+10a:13.15	מַלְּיוּהּוֹ	מלא	HVpp3cp/Sp3ms	-	p	sie machten ihn voll	Tammus erhielt in jenem Jahr dreißig Tage.
+10a:17.5	שַׁיְּירֵהּ	שייר	AVpp3ms/Sp3ms	-	p	er ließ ihn aus	Bezug auf den inneren Sündenbock.
+10a:17.6	וכפרתן	ו/כפרה	HC/Ncfsc/Sp3fp	-	o	und ihre Sühne	Unpunktierte Variante neben dem Singular וכפרתו.
+10a:19.19	דִּרְגָלִים	ד/רגל	ATr/Ncmpa	-	s	die der Wallfahrtsfeste	Gemeint sind die Opferböcke der Feste.
+10a:19.20	נִיכַפְּרוּ	כפר	AVpi3mp	-	p	sie sollen sühnen	Auf die jeweiligen Opfer bezogen. Der Satz entscheidet, ob die Möglichkeit erwogen oder verneint wird.
+10a:19.21	אַדְּרָאשֵׁי	על/ד/ראש	AR/Tr/Ncmpc	-	b	für die Fälle der Monatsanfänge	-
+10a:20.21	נִיכַפְּרוּ	כפר	AVpi3mp	-	p	sie sollen sühnen	Auf die jeweiligen Opfer bezogen. Der Satz entscheidet, ob die Möglichkeit erwogen oder verneint wird.
+10a:20.22	אַדִּרְגָלִים	על/ד/רגל	AR/Tr/Ncmpa	-	b	für die Fälle der Wallfahrtsfeste	-
+10b:3.22	נִיכַפְּרוּ	כפר	AVpi3mp	-	p	sie sollen sühnen	Auf die jeweiligen Opfer bezogen. Der Satz entscheidet, ob die Möglichkeit erwogen oder verneint wird.
+10b:3.23	אַדְּרָאשֵׁי	על/ד/ראש	AR/Tr/Ncmpc	-	b	für die Fälle der Monatsanfänge	-
+10b:4.25	נִיכַפְּרוּ	כפר	AVpi3mp	-	p	sie sollen sühnen	Auf die jeweiligen Opfer bezogen. Der Satz entscheidet, ob die Möglichkeit erwogen oder verneint wird.
+10b:4.26	אַדִּרְגָלִים	על/ד/רגל	AR/Tr/Ncmpa	-	b	für die Fälle der Wallfahrtsfeste	-
+10b:5.13	נְכַפְּרוּ	כפר	AVpi3mp	-	p	sie sollen sühnen	Auf die jeweiligen Opfer bezogen. Der Satz entscheidet, ob die Möglichkeit erwogen oder verneint wird.
+11a:1.2	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes. Die Schewuot-Liste nennt „Blut“ als Formvorschlag.
+11a:3.5	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Schewuot-Liste nennt „Blut“ als Formvorschlag.
+11a:3.6	מִיפַּסְלִי	פסל	AVirmpa	-	p	sie werden untauglich	-
+11a:5.24	מִשֶּׁהוּקְדְּשׁוּ	מן/ש/קדש	HR/Tr/VHp3cp	-	D	seit sie geweiht wurden	-
+11a:5.30	יוֹם	יום	HNcmsa	-	g	des Tages	Teil der Reinheitsbezeichnung טבול יום.
+11a:5.31	וּבִמְחוּסַּר	ו/ב/חסר	HC/R/VPrmsc	-	b	und durch einen, dem noch fehlt	כפורים ergänzt die noch ausstehende Sühne.
+11a:5.33	וּבְלִינָה	ו/ב/לינה	HC/R/Ncfsa	-	b	und durch Liegenlassen über Nacht	-
+11b:5.10	וְהַעֲרָכָה	ו/הערכה	HC/Ncfsa	-	u	und Wertfestsetzung	-
+11b:5.22	וְהַעֲרָכָה	ו/הערכה	HC/Ncfsa	-	u	und Wertfestsetzung	-
+11b:5.30	וְהַעֲרָכָה	ו/הערכה	HC/Ncfsa	-	u	und Wertfestsetzung	-
+11b:9.21	דְּעוֹרָהּ	ד/עור	ATr/Ncmsc/Sp3fs	-	g	ihrer Haut	Bei der Bedingung des Gerichts ist das Fell des Tieres gemeint.
+12a:1.5	רְעִיָּה	רעייה	HNcfsa	-	g	des Weidens	Räucherwerk kann nicht wie ein Tier auf die Weide geschickt werden.
+12a:6.11	נִפְדִּין	פדה	HVNrmpa	-	p	sie werden ausgelöst	Vergleichsangabe aus Maʾagarim 25117 mit פדי HVNrmpa.
+12a:6.14	נִפְדִּין	פדה	HVNrmpa	-	p	sie werden ausgelöst	Vergleichsangabe aus Maʾagarim 25117 mit פדי HVNrmpa.
+12a:11.2	נִקְרְבוּ	קרב	AVqi3mp	-	p	sie sollen dargebracht werden	-
+12b:2.23	בּוּרְכְתָא	בורכתא	ANcfsd	-	y	Unsinn	מאי בורכתא fragt nach dem Grund der Zurückweisung. Vgl. Jastrow zu בורכא.
+12b:3.17	שֶּׁהֵן	ש/הן	HTr/Pp3fp	-	K	was sie sind	Pronominaler Rückbezug auf die Gemeindeopfer. Vergleichsangabe aus Maʾagarim 8202 mit הם HNcmsa.
+12b:5.3	הוּקְדַּשׁ	קדש	HVHp3ms	-	p	er wurde geweiht	-
+13a:1.2	בְּמִרְדּוֹ	ב/מרד	HR/Ncmsc/Sp3ms	-	d	in seinem Aufbegehren	-
+13a:12.2	סְתָם	סתם	HNcmsc	-	o	die anonyme Lehre des	Die Schewuot-Liste nennt das Adverb „gewöhnlich“. רמי stellt hier zwei Lehren aus dem Sifra einander gegenüber.
+13a:12.3	סִיפְרָא	ספרא	ANp	-	g	des Sifra	Erste der beiden anonym überlieferten Lehren im Sifra.
+13a:12.4	אַסְּתַם	על/סתם	AR/Ncmsc	-	b	gegen die anonyme Lehre des	רמי stellt zwei ungenannte Lehrmeinungen im Sifra einander gegenüber.
+13a:12.5	סִיפְרָא	ספרא	ANp	-	g	des Sifra	Zweite der beiden anonym überlieferten Lehren im Sifra.
+13b:4.47	שֶׁהַפָּר	ש/ה/פר	HTr/Td/Ncmsa	-	s	dass der Stier	-
+13b:7.37	וִידּוּיוֹ	וידוי	HNcmsc/Sp3ms	-	s	das Bekenntnis über ihn	של פר benennt das Tier. Das Waw gehört zum Substantiv.
+13b:8.16	בִּדְנַפְשֵׁיהּ	ב/ד/נפש	AR/Tr/Ncfsc/Sp3ms	-	b	durch das eigene Opfer	בִּדְנַפְשֵׁיהּ ist eine verkürzte Bezeichnung des jeweils eigenen Anteils.
+14a:4.12	מִדְּעַם	מן/ד/עם	AR/Tr/Ncmsa	-	b	aus dem Eigentum des Volkes	Die folgende Ableitung aus ומאת עדת bestätigt die Trennung von מדעם.
+14a:4.15	מִ״וּמֵאֵת	מן/ו/מן/את	HR/C/R/R	-	q	aus „und vonseiten“	-
+14a:7.8	בִּדְעַם	ב/ד/עם	AR/Tr/Ncmsa	-	b	durch das Opfer des Volkes	-
+14a:7.19	בִּדְאַהֲרֹן	ב/ד/אהרן	AR/Tr/Np	-	b	durch das Opfer Aarons	-
+14a:8.7	וִידּוּיִן	וידוי	HNcmpa	-	s	Bekenntnisse	-
+14a:9.5	וִידּוּיִן	וידוי	HNcmpa	-	s	Bekenntnisse	-
+14b:11.7	אַרְבְּעֵי	ארבע	AAcfpa	-	z	vier	-
+14b:11.10	מַיְיתַן	אתי	AVarfpa	-	p	sie bringen	-
+14b:11.17	אַרְבְּעֵה	ארבע	AAcfpa	-	z	vier	Dieselbe Zählung wie ארבעי mit abweichender Endung.
+14b:11.19	דְּמַיְיתַן	ד/אתי	ATr/Varfpa	-	a	die bringen	-
+14b:12.17	אַרְבְּעֵי	ארבע	AAcfpa	-	z	vier	-
+14b:14.27	דְּכַעֲדָשָׁה	ד/כ/עדשה	ATr/R/Ncfsa	-	b	dass bei Linsengröße	-
+14b:14.35	הַעֲלָמָה	העלמה	HNcfsa	-	y	Unkenntnis	-
+14b:17.33	הַעֲלָמָה	העלמה	HNcfsa	-	y	Unkenntnis	-
+15a:6.9	בִּבְשָׂרָן	ב/בשר	HR/Ncmsc/Sp3fp	-	b	bei ihrem Fleisch	-
+15b:1.3	דְּמַחְמֵיץ	ד/חמץ	ATr/Varmsa	-	p	dass er säuern lässt	-
+15b:6.1	נִשְׁבְּקֵהּ	שבק	AVqi1cp/Sp3ms	-	p	lassen wir es	Vorschlag, den Bau auf später zu verschieben.
+15b:6.6	אִיפְּסִילָא	פסל	AVip3fs	-	p	sie wurde untauglich	בלינה bezeichnet den Grund der Untauglichkeit.
+15b:7.4	וּנְשַׁיַּיר	ו/שייר	AC/Vpi1cp	-	p	und wir lassen übrig	-
+15b:7.32	מְקִימוֹ	קום	HVhrmsa/Sp3ms	-	p	er richtet ihn auf	Der Gegensatz von Tag und Nacht betrifft die Errichtung des Mischkans.
+15b:7.35	מְקִימוֹ	קום	HVhrmsa/Sp3ms	-	p	er richtet ihn auf	Der Gegensatz von Tag und Nacht betrifft die Errichtung des Mischkans.
+15b:8.20	אֲרוֹמִמְךָ	רום	HVoi1cs/Sp2ms	-	q	ich will dich erheben	Polel im zitierten Psalm.
+15b:8.23	דִלִּיתָנִי	דלה	HVpp2ms/Sp1cs	-	q	du hast mich emporgezogen	-
+15b:8.27	פְּגָעִים	פגע	HNcmpa	-	g	der Bedrängnisse	-
+15b:9.11	פְּגָעִים	פגע	HNcmpa	-	q	Bedrängnisse	-
+15b:9.13	יִפֹּל	נפל	HVqi3ms	-	q	es fällt	-
+15b:10.7	יִתְלוֹנָן״	לון	HVri3ms	-	q	er übernachtet	Reflexivform im zitierten Psalm.
+15b:11.19	לְהִתְרַפְּאוֹת	ל/רפא	HR/Vtc	-	I	sich heilen zu lassen	-
+15b:15.32	מְיקַדְּשִׁי	קדש	AVprmpa	-	p	sie heiligen	Beide Brote wirken gleichzeitig.
+15b:16.9	מְיקַדְּשָׁא	קדש	AVprfsa	-	p	sie heiligt	Die Frage betrifft die Wirkung eines einzelnen Brotes.
+16a:6.7	בִּיצְעִין	ביצעא	ANcmpa	-	s	Teiche	Vgl. Levy zu בצעים und Jastrow zu בצעה. Der Text zählt zwei Geländeabschnitte am Ölberg.
+16a:9.11	הִכְנִיסוּהָ	כנס	HVhp3cp/Sp3fs	-	p	sie bezogen sie ein	Die Einbeziehung in die Stadtgrenze wird begründet.
+16a:9.13	שֶׁתּוֹרְפָּהּ	ש/תורפה	HTr/Ncfsc/Sp3fs	-	y	weil sie ihre Schwachstelle war	של ירושלים nennt die Stadt.
+16a:14.25	בְּצֻרוֹת	בצר	HVqsfpa	-	q	befestigte	-
+16a:14.26	חוֹמָה	חומה	HNcfsa	-	q	Mauer	Im Zitat nach ערים בצורות, gefolgt von גבהה.
+16b:5.11	שֶׁהִשְׁתַּחֲוָה	ש/חוה	HTr/Vvp3ms	-	p	dass er sich niederwarf	-
+16b:5.15	הִשְׁתַּחֲוָה	חוה	HVvp3ms	-	p	er warf sich nieder	-
+16b:6.19	שֶׁהִשְׁתַּחֲוָה	ש/חוה	HTr/Vvp3ms	-	p	dass er sich niederwarf	-
+16b:6.32	הִשְׁתַּחֲוָה	חוה	HVvp3ms	-	p	er warf sich nieder	-
+16b:6.41	דִּכְלַפֵּי	ד/כלפי	ATr/R	-	a	die gerichtet ist nach	-
+16b:8.43	כְּמִ״וַּיִכְרְעוּ״	כ/מן/ו/כרע	HR/R/C/Vqw3mp	-	q	etwa von „und sie knieten“ an	Anfang des Versabschnitts, dessen Dauer als Maß dient.
+17a:6.3	שְׁהִיּוֹת	שהייה	HNcfpa	-	Thema	Aufenthaltszeiten	-
+17a:8.21	דִּשְׁהָה	ד/שהה	HTr/Vqp3ms	-	p	dass er verweilte	-
+17b:3.17	מִיעַכְּלִי	עכל	AVirmpa	-	p	sie verbrennen	Auf das Verzehren der Opferteile im Feuer bezogen. Verglichen wird die Dauer.
+17b:3.24	מִיעַכְּלִי	עכל	AVirmpa	-	p	sie verbrennen	Auf das Verzehren der Opferteile im Feuer bezogen. Verglichen wird die Dauer.
+17b:4.7	מִיעַכְּלִי	עכל	AVirmpa	-	p	sie verbrennen	Auf das Verzehren der Opferteile im Feuer bezogen. Verglichen wird die Dauer.
+17b:4.11	מִיעַכְּלִי	עכל	AVirmpa	-	p	sie verbrennen	Auf das Verzehren der Opferteile im Feuer bezogen. Verglichen wird die Dauer.
+17b:12.25	אַכְּנִיסָה	על/כניסה	AR/Ncfsa	-	b	für das Eindringen	-
+17b:13.13	אַכְּנִיסָה	על/כניסה	AR/Ncfsa	-	b	für das Eindringen	-
+18a:2.13	אַכְּנִיסָה	על/כניסה	AR/Ncfsa	-	b	für das Eindringen	Vergleichsangabe aus Maʾagarim 307532 mit כניסה HNcfsa.
+18a:6.14	וְאַפְּרִישָׁה	ו/על/פרישה	AC/R/Ncfsa	-	b	und für das Zurückziehen	-
+18a:7.13	וְאַפְּרִישָׁה	ו/על/פרישה	AC/R/Ncfsa	-	b	und für das Zurückziehen	-
+18a:7.17	וְ״נִמְצָא״	ו/מצא	HC/VNp3ms	-	q	und „es wurde gefunden“	Der Ausdruck wird zeitlich ausgelegt.
+18a:8.9	אֵצֵית	ציית	AVqi1cs	-	p	soll ich zuhören	-
+18a:9.4	תָּנֵיתָא	תני	AVqp2ms/Sp3fs	-	p	du hast sie gelernt	-
+18a:10.19	וְטוּבֵיהּ	ו/טוב	AC/Ncmsc/Sp3ms	-	F	und wohl ihm	-
+18b:4.8	לָקוֹנְיָא	לקוניא	HNp	-	N	Lakonja	-
+18b:4.14	לָקוֹנְיָא	לקוניא	HNp	-	N	Lakonja	-
+18b:6.24	תִּגַּשׁ	נגש	HVqj2ms	-	q	du sollst näher kommen	Verneint durch אל.
+18b:7.18	לְוִסְתָּן	ל/וסת	HR/Ncmsc/Sp3fp	-	D	vor ihrer Regelblutung	-
+18b:9.14	הוֹיִין	היה	HVqrmpa	-	p	es werden sein	Mit לו und בנים als Zusage von Söhnen. Vergleichsangabe aus Maʾagarim 8059 mit היי HVqrmpa.
+18b:9.36	הוֹיִין	היה	HVqrmpa	-	p	es werden sein	Mit לו und בנים als Zusage von Söhnen. Vergleichsangabe aus Maʾagarim 8059 mit היי HVqrmpa.
+18b:10.15	הוֹיִין	היה	HVqrmpa	-	p	es werden sein	Mit לו und בנים als Zusage von Söhnen. Vergleichsangabe aus Maʾagarim 8059 mit היי HVqrmpa.
+18b:11.15	הוֹיִין	היה	HVqrmpa	-	p	es werden sein	Mit לו und בנים als Zusage von Söhnen. Vergleichsangabe aus Maʾagarim 8059 mit היי HVqrmpa.
+18b:13.28	דְּאִיטַּמָּא	ד/טמא	ATr/Vip3ms	-	p	dass er unrein wurde	-
+19a:3.18	מַחְלֵיף	חלף	AVarmsa	-	p	er vertauscht	Gemeint ist die Zuordnung der Lehrmeinungen.
+19b:11.5	מְיַיתְּרִי	יתר	AVprmpa	-	p	sie sind überzählig	Subjekt ist קראי.
+19b:15.3	דְּ״שֶׁאוֹכַל״	ד/ש/אכל	HTr/Tr/Vqi1cs	-	q	dass „ich essen werde“	-
+20a:3.15	לִישָּׁנֵיהּ	לישנא	ANcfsc/Sp3ms	-	s	seine Zunge	-
+20a:3.16	דאיתקילא	ד/תקל	ATr/Vip3fs	-	a	die gestrauchelt ist	Unpunktierte Fassung neben איתקילא. Gemeint ist ein Versprecher.
+20a:3.17	אִיתְּקִילא	תקל	AVip3fs	-	p	sie ist gestrauchelt	Die Zunge als Bild für den Versprecher.
+20a:5.8	מִיתְּפֵיס	תפס	AVirmsa	-	Thema	wer an einen Eid anknüpft	Das folgende בשבועה gibt den Anknüpfungspunkt an. Vergleichsangabe aus Maʾagarim 35164 mit תפס HVhr.
+20a:5.15	מִיתְּפֵיס	תפס	AVirmsa	-	Thema	wer an einen Eid anknüpft	Das folgende בשבועה gibt den Anknüpfungspunkt an. Vergleichsangabe aus Maʾagarim 35164 mit תפס HVhr.
+20a:6.2	דְּמִבְטָא	ד/מבטא	ATr/Ncmsa	-	s	dass die Äußerung	-
+20a:8.1	מְבַטֵּא	בטא	HVprmsa	-	q	wer ausspricht	Die Punktierung als Partizip weicht von der vorausgehenden nominalen Lesung מבטא ab. Vergleichsangabe aus Maʾagarim 16424 mit מבטא HNcmsa.
+20a:10.6	מִיתְּפֵיס	תפס	AVirmsa	-	Thema	wer an einen Eid anknüpft	Das folgende בשבועה gibt den Anknüpfungspunkt an.
+20a:10.20	אִסָּרֵיהּ	איסר	ANcmsc/Sp3ms	-	Thema	seine Bindungswirkung	Auf איסר bezogen.
+20a:10.21	דְּאִיסָּר	ד/איסר	ATr/Ncmsa	-	g	der Bindung	Hier die Bindung durch eine Erklärung, keine Münzbezeichnung.
+20a:14.3	מִדְּמַתְפִּיס	מן/ד/תפס	HR/Tr/Vhrmsa	-	b	daraus, dass einer anknüpft	Nach aramäischen Partikeln folgt das hebräische Partizip. Der Sprachwechsel ist im Code nur teilweise abbildbar.
+20b:2.8	אִיסַּר	איסר	HNcmsc	-	Thema	die Bindung eines	-
+20b:4.32	מִיתְּפֵיס	תפס	AVirmsa	-	y	einer, der an ein Gelübde anknüpft	Vergleichsangabe aus Maʾagarim 35164 mit תפס HVhr.
+21a:6.28	מְנַקִּין	נקה	HVprmpa	-	p	sie sprechen frei	Mit אין verneint. Vergleichsangabe aus Maʾagarim 20873 mit נקי HVprmpa.
+21a:6.37	וּמְנַקִּין	ו/נקה	HC/Vprmpa	-	p	und sie sprechen frei	Vergleichsangabe aus Maʾagarim 20873 mit ו/נקי HC/Vprmpa.
+21a:7.36	וּמְנַקִּין	ו/נקה	HC/Vprmpa	-	p	und sie sprechen frei	Vergleichsangabe aus Maʾagarim 20873 mit ו/נקי HC/Vprmpa.
+22a:8.4	בְּ״שֶׁלֹּא	ב/ש/לא	HR/Tr/Tn	-	q	bei „dass ich nicht“	Beginn der verglichenen Schwurformeln.
+22a:8.7	בְּ״שֶׁלֹּא	ב/ש/לא	HR/Tr/Tn	-	q	bei „dass ich nicht“	Beginn der verglichenen Schwurformeln.
+22a:9.22	כְּדִמְפָרֵשׁ	כ/ד/פרש	AR/Tr/Vprmsa	-	Vergleich	wie einer, der ausdrücklich angibt	-
+22a:13.22	כְּקוּנָּמוֹת	כ/קונם	HR/Ncmpa	-	Vergleich	wie Konamgelübde	Vergleichsangabe aus Maʾagarim 28581 mit כ/קונם HR/Ncfpa.
+22b:7.9	דְּמִתְאֲכִיל	ד/אכל	ATr/Virmsa	-	a	das gegessen wird	-
+22b:7.24	אַמַּשֶּׁהוּ	על/משהו	AR/Ncmsa	-	b	auf die kleinste Menge	-
+22b:8.19	אַהֶתֵּירָא	על/היתרא	AR/Ncmsd	-	b	auf das Erlaubte	-
+22b:8.23	אַמַּשֶּׁהוּ	על/משהו	AR/Ncmsa	-	b	auf die kleinste Menge	Vergleichsangabe aus Maʾagarim 101213 mit משהו HNcmsa.
+22b:13.13	דִּרְבִיעַ	ד/רבע	ATr/Vqsmsa	-	a	der lagert	Im Bild vom Löwen, der auf dem verbotenen Gegenstand liegt.
+22b:13.14	עִילָּוַוהּ	על	AR/Sp3fs	-	b	auf ihr	-
+22b:17.35	לְשַׁכֵּן	ל/שכן	HR/Vpc	-	q	wohnen zu lassen	-
+23a:2.15	סִילְקִי	סילקא	ANcmpa	-	g	Gemüsearten	Im zweiten Rezept wird das Kochwasser verschiedener Gemüse genannt. Bedeutung des Pflanzennamens unsicher.
+23b:3.15	מְיַיתְּרָא	יתר	AVprfsa	-	p	es ist überzählig	פת ist das wiederholte Wort.
+23b:3.28	מִמַּשְׁקִין	מן/משקה	HR/Ncmpa	-	b	von Getränken	-
+23b:11.10	אַכְּלָלֵי	על/כלל	AR/Ncmpa	-	b	für die allgemeinen Aussagen	-
+23b:11.15	אַכְּלָלֵי	על/כלל	AR/Ncmpa	-	b	für die allgemeinen Aussagen	-
+23b:13.7	אַכְּלָלָא	על/כללא	AR/Ncmsd	-	b	für die allgemeine Aussage	-
+24a:4.7	וָהֵן	ו/הן	HC/Ta	-	u	und Bejahung	Gegenstück zur verneinenden Form des Eids. Vergleichsangabe aus Maʾagarim 8266 mit ו/הן HC/Ncmsa.
+24a:7.6	אכל	אכל	AVqp3ms	-	p	er aß	Klammerlesart vor אכליה mit Objektsuffix.
+24a:7.10	ליה	ל	AR/Sp3ms	-	i	ihm	Unpunktierte Variante vor עליה. Der Bezug des Suffixes ist unsicher.
+24b:1.1	חשובי	חשב	AVpc	-	I	Bedeutung beizumessen	Variante neben אחשובי. Der Gegensatz betrifft die Aufwertung einer geringen Menge.
+24b:5.26	אַתְּאֵנִים	על/תאנה	AR/Ncfpa	-	b	auf Feigen	-
+24b:10.16	אַתְּמָרִים	על/תמר	AR/Ncmpa	-	b	auf Datteln	-
+24b:16.2	אוֹקְמִינַן	קום	AVap1cp	-	p	wir erklärten	בבכור benennt den zugrunde gelegten Fall.
+24b:20.11	אַפָּחוֹת	על/פחות	AR/Aamsa	-	b	auf weniger	-
+24b:23.3	מֵאַוֵּירְיָא	מן/אויריא	AR/Np	-	R	aus Awirja	Vgl. Jastrow zu אויריא für Schewuot 24b.
+25a:2.7	אַמִּידֵּי	על/מידי	AR/Ncmsa	-	b	auf etwas	Die Relativsätze bestimmen den jeweiligen Gegenstand des Eids.
+25a:2.13	אַמִּידֵּי	על/מידי	AR/Ncmsa	-	b	auf etwas	Die Relativsätze bestimmen den jeweiligen Gegenstand des Eids.
+25a:4.6	אַמִּידֵּי	על/מידי	AR/Ncmsa	-	b	auf etwas	Die Relativsätze bestimmen den jeweiligen Gegenstand des Eids.
+25a:4.12	אַמִּידֵּי	על/מידי	AR/Ncmsa	-	b	auf etwas	Die Relativsätze bestimmen den jeweiligen Gegenstand des Eids.
+25a:17.5	אֶזְרוֹק״	זרק	HVqi1cs	-	q	ich werde werfen	Das vorangehende ושלא verneint die Aussage.
+25b:4.12	וָהֵן	ו/הן	HC/Ta	-	u	und Bejahung	Gegenstück zur verneinenden Form des Eids. Vergleichsangabe aus Maʾagarim 8266 mit ו/הן HC/Ncmsa.
+25b:5.13	וָהֵן	ו/הן	HC/Ta	-	u	und Bejahung	Gegenstück zur verneinenden Form des Eids. Vergleichsangabe aus Maʾagarim 8266 mit ו/הן HC/Ncmsa.
+25b:8.42	בִּ״יהֵא	ב/היה	HR/Vqi3ms	-	q	bei „es soll sein“	-
+25b:15.4	אַפְּקָיהּ	נפק	AVap3ms/Sp3ms	-	p	er nahm es aus	-
+25b:19.15	חִידּוּשׁוֹ	חידוש	HNcmsc/Sp3ms	-	s	seine Besonderheit	-
+26a:12.5	דִּ״לְהָרַע	ד/ל/רעע	HTr/R/Vhc	-	q	von „Böses zu tun“	Das aramäische ד eröffnet das hebräische Zitat.
+26a:17.34	אִישְׁתְּבַעִי	שבע	AVip1cs	-	p	ich habe geschworen	Der Sprecher fragt nach seinem eigenen Eid.
+26a:18.4	אֲנָסָךְ	אנס	HVqp3ms/Sp2ms	-	p	hat dich gezwungen	לבך ist Subjekt. Der Irrtum war unwillentlich.
+26a:20.20	דִּשְׁבוּעֲתֵיהּ	ד/שבועתא	ATr/Ncfsc/Sp3ms	-	o	dass seinen Eid	Der Eid steht dem Gegenstand gegenüber. Ob er vergessen oder erinnert wurde, folgt aus dem Verb.
+26a:21.12	דִּשְׁבוּעֲתֵיהּ	ד/שבועתא	ATr/Ncfsc/Sp3ms	-	o	dass seinen Eid	Der Eid steht dem Gegenstand gegenüber. Ob er vergessen oder erinnert wurde, folgt aus dem Verb.
+26a:23.36	דִּשְׁבוּעֲתֵיהּ	ד/שבועתא	ATr/Ncfsc/Sp3ms	-	o	dass seinen Eid	Der Eid steht dem Gegenstand gegenüber. Ob er vergessen oder erinnert wurde, folgt aus dem Verb.
+26a:28.9	פָרֵישׁ	פרש	AVqrmsa	-	p	er enthält sich	-
+26b:4.20	דְּחִידּוּשׁ	ד/חידוש	ATr/Ncmsa	-	y	dass es eine Besonderheit ist	-
+26b:7.1	מִסְתַּכֵּן	סכן	HVtrmsa	-	p	er ist in Gefahr	-
+27b:6.4	בְּ״לֹא	ב/לא	HR/Tn	-	q	bei „nicht“	Die Möglichkeit einer verneinten Schwurformel wird erörtert.
+27b:6.5	אֵיטִיב״	יטב	HVhi1cs	-	q	ich werde Gutes tun	-
+27b:14.12	מַשְׁכַּחַת	שכח	AVarfsa	-	p	sie findet	שבועה ist Subjekt und רווחא Objekt.
+27b:14.13	רַוְוחָא	רווחא	ANcmsd	-	o	Spielraum	Die Schewuot-Liste nennt auch Gewinn. Gemeint ist die Möglichkeit, dass ein weiterer Eid wirksam wird.
+27b:17.12	מִימְנָא	מני	AVqc	-	I	zu zählen	-
+28b:5.5	אַרִאשׁוֹנָה	על/ראשון	AR/Aofsa	-	b	für den ersten Eid	Vergleichsangabe aus Maʾagarim 30145 mit ראשון HNcmsa.
+28b:6.19	אֳונָסִין	אונס	HNcmpa	-	g	der Zwangslagen	-
+28b:9.1	עֵיפָא	עיפא	ANp	-	s	Efa	-
+28b:12.7	דְּעֵיפָא	ד/עיפא	ATr/Np	-	g	von Efa	-
+29a:1.15	וְאַחֲצִי	ו/על/חצי	AC/R/Ncmsc	-	b	und für ein halbes	-
+29a:1.47	וְאַחֲצִי	ו/על/חצי	AC/R/Ncmsc	-	b	und für ein halbes	-
+29a:9.9	צִיפּוֹרָא	ציפורא	ANcmsd	-	o	einen Vogel	-
+29a:10.37	אִיסְקוּנְדְּרֵי	איסקונדרי	ANcmpa	-	o	Spielsteine	Vgl. Jastrow zu איסקונדרי für die als Geld ausgegebenen Marken.
+29a:16.9	וּלְטַעֲמֵיךְ	ו/ל/טעם	AC/R/Ncmsc/Sp2ms	-	b	und deiner Auffassung nach	-
+29b:1.7	לִשְׁבוּעֲתַיְיהוּ	ל/שבועתא	AR/Ncfsc/Sp3mp	-	b	für ihren Eid	-
+29b:3.7	טְרִיפִין	טרף	AVqsmpa	-	y	abgeflacht	Die Frage betrifft die Körperform der Schlange. Die genaue Bedeutung von טרוף ist unsicher.
+29b:10.20	בִּכְשֵׁרִין	ב/כשר	HR/Aampa	-	b	bei geeigneten Zeugen	-
+29b:10.26	בִּרְאוּיִן	ב/ראה	HR/Vqsmpa	-	b	bei den Befähigten	-
+29b:13.18	בִּכְשֵׁרִין	ב/כשר	HR/Aampa	-	b	bei geeigneten Zeugen	-
+29b:13.19	וּבִפְסוּלִין	ו/ב/פסול	HC/R/Aampa	-	u	und bei untauglichen Zeugen	-
+29b:15.7	דּוּקְיָא	דוקיא	ANcfsd	-	o	den genauen Schluss	-
+30a:14.18	עָמִית	עמית	HNcmsa	-	y	ein Gefährte	-
+30b:4.16	מִסְתַּתְּמָן	סתם	AVPrfpa	-	p	sie werden gehemmt	Subjekt sind die Einwände des Prozessgegners.
+30b:4.17	טַעֲנָתֵיהּ	טענה	ANcfpc/Sp3ms	-	s	seine Einwände	Der nachgestellte Genitiv bezeichnet die Gegenpartei.
+30b:4.37	עִלָּוַואי	על	AR/Sp1cs	-	b	auf mich	-
+30b:7.34	מִסְתַּתְּמָן	סתם	AVPrfpa	-	p	sie werden gehemmt	Subjekt sind die Einwände des Prozessgegners.
+30b:7.35	טַעֲנָתֵיהּ	טענה	ANcfpc/Sp3ms	-	s	seine Einwände	-
+30b:8.33	עִידָּנֵיהּ	עידנא	ANcmsc/Sp3ms	-	s	seine Zeit	Die beiden Fälle unterscheiden sich durch die feste Vereinbarung eines Zeitpunkts.
+30b:8.37	עִידָּנֵיהּ	עידנא	ANcmsc/Sp3ms	-	s	seine Zeit	Die beiden Fälle unterscheiden sich durch die feste Vereinbarung eines Zeitpunkts.
+30b:12.2	סָנֵיגָרוֹן	סניגור	HNcmsa	-	x	Fürsprecher	Merkwort nach סימן. Die Form סניגרון ist auch als Plural überliefert.
+30b:13.7	סָנִיגָרוֹן	סניגור	HNcmsa	-	o	einen Verteidiger	Der Richter soll seine eigenen Worte nicht verteidigen. Jastrow nennt bei סניגור auch die Pluralvariante.
+30b:15.6	מְרוּמֶּה	רמה	HVPrmsa	-	y	betrügerisch	Der Fall beruht erkennbar auf Täuschung.
+31a:2.7	סְמַרְטוּט	סמרטוט	HNcmsa	-	x	Lumpen	Merkwort zur unterschiedlichen Kleidung der Parteien.
+31a:2.9	וּמַטְעִים	ו/טעם	HC/Vhrmsa	-	x	und wer darlegt	Merkwort zur einseitigen Darlegung eines Rechtsstreits.
+31a:4.14	וְאֶסְתְּרֶנּוּ	ו/סתר	HC/Vqi1cs/Sp3ms	-	p	und ich werde es widerlegen	-
+31a:5.15	מְבַדֶּה	בדה	HVprmsa	-	p	ich erfinde	Mit איני verneint. Der Sprecher beteuert die Wahrheit. Vergleichsangabe aus Maʾagarim 3522 mit בדי HVprfsa.
+31a:6.38	מִפּוּמָּךְ	מן/פום	AR/Ncmsc/Sp2ms	-	b	aus deinem Mund	-
+31a:6.39	שִׁקְרָא	שקרא	ANcmsd	-	o	eine Lüge	Die Schewuot-Liste nennt „Lügner“. Das Verb des Aussprechens hat die unwahre Aussage zum Objekt.
+31a:10.10	אִיצְטְלִית	איצטלית	HNcfsa	-	o	ein Gewand	-
+31a:10.37	פּוּזְמוּקַיְיכוּ	פוזמק	ANcmpc/Sp2mp	-	o	eure Fußbekleidung	Vgl. Jastrow zu פוזמקי. Die Parteien sollen gleich gekleidet auftreten.
+31a:14.4	בִּרְאוּיִן	ב/ראה	HR/Vqsmpa	-	b	bei den Befähigten	-
+31a:14.5	לְהָעִיד	ל/עוד	HR/Vhc	-	I	auszusagen	Der Infinitiv bestimmt die Eignung als Zeuge.
+31b:3.1	וּמִדְּמַיְיתוּ	ו/מן/ד/אתי	AC/R/Tr/Varmpa	-	b	und daraus, dass sie ableiten	-
+31b:4.24	בִּכְשֵׁרִין	ב/כשר	HR/Aampa	-	b	bei geeigneten Zeugen	-
+32a:2.9	דְּרָץ	ד/רוץ	HTr/Vqp3ms	-	p	dass er lief	-
+32a:11.1	מְנָלַן	מן/אן/ל	AR/Pi/R/Sp1cp	-	f	woher wissen wir	Zusammengezogene Frageform.
+32a:11.2	דְּאַכְּפִירָה	ד/על/כפירה	ATr/R/Ncfsa	-	b	dass wegen der Verweigerung	-
+32a:11.7	אַחוּץ	על/חוץ	AR/Ncmsa	-	b	für den Fall außerhalb	-
+32a:20.9	אָתֵא	אתי	AVqrmsa	-	p	er kommt	Es geht um die Rechtsfolge der Aussage eines einzelnen Zeugen.
+32a:20.13	אָתֵא	אתי	AVqrmsa	-	p	er kommt	Es geht um die Rechtsfolge der Aussage eines einzelnen Zeugen.
+32a:20.22	אָתֵא	אתי	AVqrmsa	-	p	er kommt	Es geht um die Rechtsfolge der Aussage eines einzelnen Zeugen.
+32a:25.7	קִינּוּי	קינוי	HNcmsa	-	g	der Eifersuchtswarnung	-
+32b:2.3	בְּשֶׁכְּנֶגְדּוֹ	ב/ש/כנגד	HR/Tr/R/Sp3ms	-	b	im Fall, dass sein Gegner	Der Prozessgegner ist hinsichtlich des Eides verdächtig.
+32b:2.4	חָשׁוּד	חשוד	HAamsa	-	y	verdächtig	Zweifel an der Zuverlässigkeit des Eidpflichtigen.
+32b:3.3	בְּשֶׁכְּנֶגְדּוֹ	ב/ש/כנגד	HR/Tr/R/Sp3ms	-	b	im Fall, dass sein Gegner	Der Prozessgegner ist hinsichtlich des Eides verdächtig.
+32b:3.4	חָשׁוּד	חשוד	HAamsa	-	y	verdächtig	Der nachfolgende Gegenstand ist der Eid.
+32b:3.26	דְּמִשְׁתְּבַעְתְּ	ד/שבע	ATr/Virmsa	2ms	p	dass du schwörst	-
+32b:4.4	חֲשׁוּדֵין	חשוד	HAampa	-	y	verdächtig	-
+32b:5.25	דְּמִיחְטָף	ד/חטף	ATr/Vqc	-	I	dass er tatsächlich entriss	Der Infinitiv verstärkt das folgende Verb derselben Wurzel.
+32b:6.5	לִדַיְּינֵי	דין	AVpi3mp	-	p	sie sollen entscheiden	Variante ohne das Objektsuffix der folgenden Form.
+32b:6.6	לִידַיְּינוּהּ	דין	AVpi3mp/Sp3ms	-	p	sie sollen ihn entscheiden	Die Richter sind Subjekt, der Prozess ist das Objekt.
+32b:6.14	לִיפְטְרֵיהּ	פטר	AVqi3ms/Sp3ms	-	p	er soll ihn freisprechen	-
+32b:6.19	דְּמִחְטָף	ד/חטף	ATr/Vqc	-	I	dass er tatsächlich entriss	Der Infinitiv verstärkt das folgende Verb derselben Wurzel.
+32b:6.21	לִישְׁתְּבַע	שבע	AVii3ms	-	p	er soll schwören	-
+32b:10.8	דִּתְפִישָׂא	ד/תפס	ATr/Vqsfsa	-	p	dass sie in Besitz hat	מטלטלי bezeichnet die beweglichen Gegenstände.
+33a:19.8	גְּדִישִׁי	גדיש	HNcmsc/Sp1cs	-	o	meinen Getreidehaufen	-
+33b:8.9	אוֹרַכְתָּא	אורכתא	ANcfsd	-	o	eine Prozessvollmacht	Vgl. Jastrow zu אורכתא.
+33b:11.5	שְׁבוּעָה	שבועה	HNcfsa	-	s	ein Eid	Subjekt der Existenzformel שיש עמהן.
+33b:11.6	מֵ״אוֹאִין״	מן/או	HR/Ncmpa	-	b	aus den „oder“	אואין ist die Pluralbildung zur zitierten Konjunktion.
+33b:13.9	מֵ״אוֹאִין״	מן/או	HR/Ncmpa	-	b	aus den „oder“	אואין ist die Pluralbildung zur zitierten Konjunktion.
+33b:14.6	יֶאְשַׁם	אשם	HVqi3ms	-	q	er wird schuldig	-
+33b:15.19	וּבִידִיעָה	ו/ב/ידיעה	HC/R/Ncfsa	-	u	und durch Kenntnis	-
+33b:17.5	מָנֶה	מנה	HNcmsa	-	o	eine Mine	Geldbetrag im Beispiel eines Schuldanerkenntnisses.
+33b:17.6	הוֹדֵיתָה	ידה	HVhp2ms	-	p	du hast eingeräumt	Die Endung תה bezeichnet hier die zweite Person.
+34a:2.17	כַּנִּשְׁבָּע	כ/ה/שבע	HR/Td/VNrmsa	-	Vergleich	wie den selbst Schwörenden	Gegenüberstellung von fremder Vereidigung und eigenem Schwur.
+34a:5.8	מִ״תֶּחֱטָא״	מן/חטא	HR/Vqi3fs	-	q	aus „sie sündigt“	-
+34a:9.6	יֶאְשַׁם	אשם	HVqi3ms	-	q	er wird schuldig	-
+34a:11.3	אַ״אוֹאִין״	על/או	AR/Ncmpa	-	b	auf die „oder“	Die mehrfach zitierte Konjunktion ist Gegenstand der Auslegung.
+34a:16.16	וּבִידִיעָה	ו/ב/ידיעה	HC/R/Ncfsa	-	u	und durch Kenntnis	-
+34a:17.19	הָאוֹחֵר	ה/אחר	HTd/Vqrmsa	-	a	das brünstig ist	Bezogen auf das Kamel. Vgl. Jastrow zu אחר. Vergleichsangabe aus Maʾagarim 1108 mit אחר HVqrmsa.
+34a:22.13	מָנֶה	מנה	HNcmsa	-	o	eine Mine	Ausgezahlter Betrag, gefolgt von מניתיך.
+34a:22.14	מְנִיתִיךְ	מנה	HVqp1cs/Sp2ms	-	p	ich habe dir ausgezählt	Die Geldsumme geht voraus.
+34b:3.21	אַסְהִידוּ	סהד	AVap3mp	-	p	sie sagten aus	-
+34b:12.3	אַמֵּזִיד	על/זיד	HR/Vhrmsa	-	b	auf den vorsätzlich Handelnden	-
+34b:12.4	כַּשּׁוֹגֵג	כ/שגג	HR/Vqrmsa	-	Vergleich	wie den versehentlich Handelnden	Die Schewuot-Liste nennt den versehentlich Handelnden. כ markiert den Vergleich.
+34b:15.3	אַדְּגָמַר	עד/ד/גמר	AR/Tr/Vqp3ms	-	l	statt dass er ableitet	-
+34b:17.8	מִ״תֶּחֱטָא״	מן/חטא	HR/Vqi3fs	-	q	aus „sie sündigt“	-
+34b:19.12	וְ״אוֹאִין״	ו/או	HC/Ncmpa	-	u	und die „oder“	Plural zur zitierten Konjunktion.
+34b:21.31	כַּנִּשְׁבָּע	כ/ה/שבע	HR/Td/VNrmsa	-	Vergleich	wie den selbst Schwörenden	Gegenüberstellung von fremder Vereidigung und eigenem Schwur.
+34b:22.12	דְּקָמָא	ד/קום	ATr/Vqp3fs	-	p	dass sie feststand	Subjekt ist der Analogieschluss גזירה שוה.
+34b:24.12	כַּנִּשְׁבָּע	כ/ה/שבע	HR/Td/VNrmsa	-	Vergleich	wie den selbst Schwörenden	Gegenüberstellung von fremder Vereidigung und eigenem Schwur.
+34b:25.3	וְתִגְמֵר	ו/גמר	AC/Vqi3fs	-	p	und sie soll ableiten	Subjekt ist עדות.
+35a:14.46	בִּרְאוּיִן	ב/ראה	HR/Vqsmpa	-	b	bei den Befähigten	-
+35a:24.14	כּוֹבֵל	כבל	HVqrmsa	-	q	ich binde	Zitierte Eidesformel. Vgl. Levy zu כבל.
+35a:28.13	וְ״רַב	ו/רב	HC/Aamsc	-	q	und reich an	-
+35b:4.8	מֵ״יְיָ״	מן/יהוה	HR/Np	-	b	aus dem Gottesnamen	Die Vorlage schreibt יי. Gegenstand sind die Buchstaben des Namens.
+35b:4.18	מֵ״אֲדֹנָי״	מן/אדני	HR/Np	-	b	aus „Adonai“	-
+35b:6.9	מִלְּאַחֲרָיו	מן/ל/אחר	HR/R/R/Sp3ms	-	b	von dem, was ihm folgt	-
+35b:6.15	לַייָ׳״	ל/יהוה	HR/Np	-	q	dem Ewigen	Beispiel für vorangestelltes ל beim abgekürzt geschriebenen Gottesnamen.
+35b:6.16	ל׳	ל	HT	-	q	der Buchstabe Lamed	-
+35b:6.18	בַּייָ׳״	ב/יהוה	HR/Np	-	q	im Ewigen	Beispiel für vorangestelltes ב beim Gottesnamen.
+35b:6.19	ב׳	ב	HT	-	q	der Buchstabe Bet	-
+35b:6.21	וַייָ׳״	ו/יהוה	HC/Np	-	q	und der Ewige	Beispiel für vorangestelltes ו beim Gottesnamen.
+35b:6.22	ו׳	ו	HT	-	q	der Buchstabe Waw	-
+35b:6.24	מֵיְיָ׳״	מן/יהוה	HR/Np	-	q	vom Ewigen	Beispiel für vorangestelltes מ beim Gottesnamen.
+35b:6.25	מ׳	מ	HT	-	q	der Buchstabe Mem	-
+35b:6.27	שֶׁיְיָ׳״	ש/יהוה	HTr/Np	-	q	dass der Ewige	Beispiel für vorangestelltes ש beim Gottesnamen.
+35b:6.28	ש׳	ש	HT	-	q	der Buchstabe Schin	-
+35b:6.30	הַיְיָ׳״	ה/יהוה	HTd/Np	-	q	der Ewige	Das vorangestellte ה wird als Buchstabe diskutiert. Artikel oder Fragepartikel bleibt unsicher.
+35b:6.33	כַּייָ׳״	כ/יהוה	HR/Np	-	q	wie der Ewige	Beispiel für vorangestelltes כ beim Gottesnamen.
+35b:6.34	כ׳	כ	HT	-	q	der Buchstabe Kaf	-
+35b:7.4	נוּ	נו	HT	-	q	die Endung „unser“	Als Endung von אלהינו zitiert.
+35b:7.7	הֶם	הם	HT	-	q	die Endung „ihr“	Als Endung der dritten Person Plural von אלהיהם zitiert.
+35b:7.10	כֶם	כם	HT	-	q	die Endung „euer“	Als Endung von אלהיכם zitiert.
+35b:8.2	דְּלָטְיָא	ד/לטי	ATr/Vqrfsa	-	x	die verflucht	Teil des Merkspruchs zu den Gottesnamen. Die genaue Zuordnung ist unsicher.
+35b:15.12	לִנְצוֹחַ	ל/נצח	HR/Vqc	-	I	zu siegen	Ungewöhnliche Vokalisation vor dem passiven Gegenstück. Vergleichsangabe aus Maʾagarim 20743 mit נצח HVpc.
+35b:15.13	אִם	אם	HC	-	k	oder	Zweites אם der indirekten Alternativfrage.
+35b:15.14	לִנָּצֵחַ	ל/נצח	HR/VNc	-	I	besiegt zu werden	Vergleichsangabe aus Maʾagarim 20742 mit נצח HVNc.
+35b:17.16	מִיעַנְשָׁא	ענש	AVirfsa	-	p	sie wird bestraft	לא verneint die Bestrafung der Herrschaft מלכותא.
+35b:19.18	חִסְנָא	חסן	ANcmsd	-	q	Macht	-
+35b:19.19	וְתׇקְפָּא	ו/תקף	AC/Ncmsd	-	q	und Stärke	-
+35b:19.20	וִיקָרָא	ו/יקר	AC/Ncmsd	-	q	und Ehre	-
+35b:20.9	לְשָׂנְאָךְ	ל/שנא	AR/Vqrmpc/Sp2ms	-	q	deinen Hassern	-
+35b:20.10	וּפִשְׁרֵהּ	ו/פשר	AC/Ncmsc/Sp3ms	-	q	und seine Deutung	-
+35b:20.11	לְעָרָךְ״	ל/ער	AR/Ncmpc/Sp2ms	-	q	deinen Feinden	-
+35b:20.17	לִנְבוּכַדְ	ל/נבוכד	AR/Np	-	i	zu Nebukadnezar (erster Namensteil)	Mit dem nachfolgenden נצר ein Königsname.
+35b:20.18	נֶצַּר	נצר	ANp	-	N	Nebukadnezar (zweiter Namensteil)	Mit dem vorangehenden לנבוכד ein einziger Königsname. Die Schewuot-Liste nennt „Nezer“ als Formvorschlag. Der Zusammenhang ergibt sich aus dem vorausgehenden Namensteil.
+35b:20.21	שָׂנְאוֹתֵיהּ	שנא	ANcmpc/Sp3ms	-	s	seine Feinde	Der Plural in נינהו stützt den Bezug auf mehrere Personen. Formbildung unsicher.
+35b:24.26	תְּקַלֵּל״	קלל	HVpi2ms	-	q	du sollst verfluchen	Die Verbotsform richtet sich an die zweite Person. Vergleichsangabe aus Maʾagarim 28996 mit קלל HVpi3fs.
+35b:24.39	תְּקַלֵּל״	קלל	HVpi2ms	-	q	du sollst verfluchen	Die Verbotsform richtet sich an die zweite Person. Vergleichsangabe aus Maʾagarim 28996 mit קלל HVpi3fs.
+36a:6.18	אַשְׁבְּעִינְהוּ	שבע	AVap3ms/Sp3mp	-	p	er vereidigte sie	-
+36a:6.19	וְלַיְיטִינְהוֹ	ו/לטי	AC/Vpp3ms/Sp3mp	-	p	und er verfluchte sie	-
+36a:7.5	נִגַּשׂ	נגש	HVNp3ms	-	q	wurde bedrängt	-
+36a:7.19	וִיהוֹנָתָן	ו/יהונתן	HC/Np	-	q	und Jonatan	-
+36a:7.32	אַשְׁבְּעִינְהוּ	שבע	AVap3ms/Sp3mp	-	p	er vereidigte sie	-
+36a:7.33	וְלַיְיטִינְהוֹ	ו/לטי	AC/Vpp3ms/Sp3mp	-	p	und er verfluchte sie	-
+36a:9.13	הַאֲמָנַת	האמנה	HNcfsc	-	s	die Bekräftigung von	-
+36a:12.2	הַאֲמָנַת	האמנה	HNcfsc	-	s	die Bekräftigung von	-
+36a:13.32	מִדְּ״לָאו״	מן/ד/לאו	AR/Tr/Tn	-	b	daraus, dass „nein“	-
+36a:14.28	וּמִדְּ״לָאו״	ו/מן/ד/לאו	AC/R/Tr/Tn	-	b	und daraus, dass „nein“	-
+36a:20.28	תְקַלֵּל	קלל	HVpi2ms	-	q	du sollst verfluchen	Die Verbotsform richtet sich an die zweite Person.
+36a:21.1	יַכְּךָ	נכה	HVhi3ms/Sp2ms	-	q	er möge dich schlagen	Der zitierte Fluch steht in der zweiten Person.
+36a:21.25	כַּנֵּה	כנה	HVpv2ms	-	p	umschreibe es	Aufforderung, die direkte Anrede zu vermeiden. Vgl. Jastrow zu כני.
+36a:22.22	כַּנֵּה	כנה	HVpv2ms	-	p	umschreibe es	Aufforderung, die direkte Anrede zu vermeiden. Vgl. Jastrow zu כני.
+36a:23.13	מְכַנֵּינַן	כני	AVprmpa	1cp	p	wir umschreiben	-
+36a:24.3	וִ״יבָרֶכְךָ״	ו/ברך	HC/Vpi3ms/Sp2ms	-	q	und „er möge dich segnen“	-
+37a:1.9	דְּחִידּוּשׁ	ד/חידוש	ATr/Ncmsa	-	y	dass es eine Besonderheit ist	Vergleichsangabe aus Maʾagarim 308380 mit חדוש HNcmsa.
+37a:7.19	בִּדְאַתְרוֹ	ב/ד/תרי	AR/Tr/Vap3mp	-	b	im Fall, dass sie verwarnten	ביה bezeichnet den Verwarnten. Wurzelansatz unsicher.
+37a:12.7	תְּסַיְּיעַן	סייע	AVpi2ms/Sp1cp	-	p	du sollst uns unterstützen	Mit לא wird der Beleg zurückgewiesen.
+37a:13.33	מִתַּרְוֵינַן	מן/תרי	AR/Acmpc/Sp1cp	-	b	von uns beiden	-
+37b:4.3	כִּדְרָבִינָא	כ/ד/רבינא	AR/Tr/Np	-	Vergleich	wie bei Rawina	-
+37b:16.17	מטלטל	טלטל	HVPrmsa	-	p	wird bewegt	Unpunktierte Singularvariante neben dem Plural מטלטלין.
+38a:5.6	בִּ״וְלֹא	ב/ו/לא	HR/C/Tn	-	q	bei „und nicht“	-
+38a:7.13	בִּ״וְלֹא	ב/ו/לא	HR/C/Tn	-	q	bei „und nicht“	-
+38a:8.15	דִּ״וְלֹא	ד/ו/לא	HTr/C/Tn	-	q	dass „und nicht“	-
+38a:8.26	אַדְּמַשְׁמַע	עד/ד/שמע	AR/Tr/Varmsa	-	l	statt dass er lehrt	-
+38a:8.32	נַשְׁמְעִינַן	שמע	AVai3ms/Sp1cp	-	p	er soll uns lehren	-
+38a:11.6	וּתְשׂוּמֶת	ו/תשומה	HC/Ncfsc	-	u	und ein anvertrauter Betrag	תשומת יד ist die Bezeichnung einer Geldforderung.
+38a:17.10	אַכְּלָלֵי	על/כלל	AR/Ncmpa	-	b	für die allgemeinen Aussagen	-
+38a:17.15	אַכְּלָלֵי	על/כלל	AR/Ncmpa	-	b	für die allgemeinen Aussagen	-
+38a:19.11	וּתְשׂוּמֶת	ו/תשומה	HC/Ncfsc	-	u	und ein anvertrauter Betrag	תשומת יד ist die Bezeichnung einer Geldforderung.
+38b:4.40	אַחִטִּין	על/חיטה	AR/Ncfpa	-	b	über Weizen	-
+38b:4.41	אַקּוּשְׁטָא	על/קושטא	AR/Ncmsd	-	b	der Wahrheit gemäß	-
+38b:22.11	לְאַתְפּוֹשֵׂי	ל/תפס	AR/Vac	-	I	in die Hand zu geben	-
+38b:23.6	דְּאַשְׁבַּע	ד/שבע	ATr/Vap3ms	-	a	der vereidigte	-
+38b:23.21	דְּאַשְׁבַּע	ד/שבע	ATr/Vap3ms	-	a	der vereidigte	-
+39a:7.17	סוּרוּ	סור	HVqv2mp	-	q	entfernt euch	-
+39a:10.11	לְהִתְחַדֵּשׁ	ל/חדש	HR/Vtc	-	I	neu eingeführt zu werden	Vergleichsangabe aus Maʾagarim 10002 mit חדשׁ HVtc.
+39a:13.27	דְּאִתְיְהֵב	ד/יהב	ATr/Vip3ms	-	p	dass es gegeben wurde	-
+39a:13.32	אִתְיְהֵב	יהב	AVip3ms	-	p	es wurde gegeben	-
+39a:19.18	חָטָאת	חטא	HVqp3fs	-	p	sie hat gesündigt	משפחתו ist das Subjekt. Das Schluss-Taw ist ungewöhnlich.
+39b:5.17	סוּרוּ	סור	HVqv2mp	-	q	entfernt euch	-
+40a:1.15	וּטְרֵיסִית	ו/טריסית	HC/Ncfsa	-	u	und eine Trissit	Kleine Münze in der Aufzählung. Vergleichsangabe aus Maʾagarim 12702 mit טרסית HNcfsa.
+40a:2.4	בְּשֶׁטְּעָנוֹ	ב/ש/טען	HR/Tr/Vqp3ms/Sp3ms	-	b	im Fall, dass er ihn belangte	-
+40a:2.6	מַטְבְּעוֹת	מטבע	HNcmpa	-	o	Münzen	-
+40a:9.18	וְהַעֲדָאַת	ו/העדה	HC/Ncfsc	-	u	und die Aussage eines	-
+40a:13.14	דִּטְעָנוֹ	ד/טען	HTr/Vqp3ms/Sp3ms	-	p	dass er von ihm verlangte	Gegenstand der Forderung ist Weizen.
+40b:5.5	גְּרָרָא	גררא	ANcfsd	-	F	beiläufig	אגב גררא bezeichnet die Anführung aus dem Zusammenhang.
+40b:7.13	דִּטְעָנוֹ	ד/טען	HTr/Vqp3ms/Sp3ms	-	p	dass er von ihm verlangte	Gegenstand der Forderung ist Weizen.
+40b:10.36	גְּרָרָא	גררא	ANcfsd	-	F	beiläufig	אגב גררא bezeichnet die Anführung aus dem Zusammenhang.
+41a:2.14	מַפְּכִינַן	הפך	AVarmpa	1cp	p	wir übertragen	Gemeint ist die Übertragung der Eidespflicht auf die Gegenpartei.
+41a:2.17	מַפְּכִינַן	הפך	AVarmpa	1cp	p	wir übertragen	Gemeint ist die Übertragung der Eidespflicht auf die Gegenpartei.
+41a:3.8	מַפְּכִינַן	הפך	AVarmpa	1cp	p	wir übertragen	Gemeint ist die Übertragung der Eidespflicht auf die Gegenpartei.
+41a:3.13	דְּאוֹרָיְיתָא	ד/אורייתא	ATr/Ncfsd	-	B	einer Vorschrift der Tora	Erstes Glied des Gegensatzes nach בין.
+41a:3.14	לִדְרַבָּנַן	ל/ד/רבנן	AR/Tr/Ncmpa	-	b	und einer rabbinischen Vorschrift	Zweites Glied nach בין.
+41a:5.31	דְּאוֹרָיְיתָא	ד/אורייתא	ATr/Ncfsd	-	B	einer Vorschrift der Tora	Gegenstück zur rabbinischen Vorschrift.
+41a:5.32	לִדְרַבָּנַן	ל/ד/רבנן	AR/Tr/Ncmpa	-	b	und einer rabbinischen Vorschrift	Zweites Glied nach בין.
+41a:8.8	בְּכוּבְסֵיהּ	ב/כובסא	AR/Ncmsc/Sp3ms	-	b	an seinen Hoden	Bild für unverhältnismäßigen Druck, damit jemand seinen Mantel herausgibt. Vgl. Jastrow und Levy zu כבסא.
+41a:8.23	נִגְדֵּיהּ	נגדא	ANcmsc/Sp3ms	-	g	seiner Geißelung	Abhängig von זמן. Vgl. Jastrow zu נגדא.
+41a:9.13	פְּרִיעַ	פרע	AVqsmsa	-	y	bezahlt	Das Dokument betrifft eine bereits beglichene Schuld.
+41a:9.24	לִשְׁתְּבַע	שבע	AVii3ms	-	p	er soll schwören	-
+41a:11.10	טָעֲנִינַן	טען	AVqrmpa	1cp	p	wir bringen vor	אנן betont das Gericht als Sprecher.
+41b:2.10	אוֹזְפֵיהּ	יזף	AVap3ms/Sp3ms	-	p	er lieh ihm	-
+41b:2.11	בְּעֵדִים	ב/עד	HR/Ncmpa	-	d	vor Zeugen	Umstand der Darlehensgewährung.
+41b:8.10	עַפְצֵי	עפצא	ANcmpa	-	x	Galläpfel	Merkwort für den folgenden Fall einer Rückzahlung in Waren.
+41b:9.6	פָּרְעַתַּן	פרע	AVqp2ms/Sp1cs	-	p	du mir zurückzahlst	Klammerlesart vor פרעת לי. Die Suffixanalyse ist unsicher.
+41b:9.9	פִּרְעַן	פרע	AVqv2ms/Sp3mp	-	p	zahle sie zurück	לי bezeichnet den Empfänger und das Suffix die Münzen.
+41b:10.8	פִּרְעַן	פרע	AVqv2ms/Sp3mp	-	p	zahle sie zurück	לי bezeichnet den Empfänger und das Suffix die Münzen.
+41b:10.19	לְדִילֵיהּ	ל/דיל	AR/R/Sp3ms	-	F	unter vier Augen	בין דיליה לדיליה bezeichnet die Zahlung ohne weitere Anwesende.
+41b:10.20	אִיתְּנִיסוּ	אנס	AVip3mp	-	p	sie gingen durch höhere Gewalt verloren	Die nachgestellten Münzen sind Subjekt.
+41b:11.9	קַבֵּלְתִּינְהוּ	קבל	AVpp1cs/Sp3mp	-	p	ich nahm sie an	Der Sprecher bezeichnet das Geld als Verwahrung.
+41b:11.18	דְּמִתְרְמוּ	ד/רמי	ATr/Virmpa	-	p	bis sich einfinden	עד steht vor der Form. Gemeint sind zwei im Recht Bewanderte.
+41b:12.4	דְּקָא	ד/קא	ATr/T	-	l	dass	קא leitet das folgende Partizip ein.
+41b:12.5	מוֹדֵית	ידי	AVarmsa	2ms	p	du gibst zu	-
+41b:13.8	זוּזֵי	זוז	ANcmpa	-	o	Sus	Die Geldstücke sind das Objekt von הב.
+41b:13.9	דְּאוֹזֵיפְתָּךְ״	ד/יזף	ATr/Vap1cs/Sp2ms	-	a	die ich dir lieh	-
+41b:13.24	נִיעְבּוּד	עבד	AVqi1cp	-	p	was sollen wir tun	מאי steht vor dem Verb.
+41b:13.27	אוֹזְפֵיהּ	יזף	AVap3ms/Sp3ms	-	p	er lieh ihm	-
+41b:14.9	דְּמַסֵּיקְנָא	ד/סלק	ATr/Varmsa	1cs	a	die ich zu fordern habe	בך bezeichnet den Schuldner.
+41b:15.10	דְּמַסֵּיקְנָא	ד/סלק	ATr/Varmsa	1cs	a	die ich zu fordern habe	בך bezeichnet den Schuldner.
+41b:15.15	פְּרַעְתָּיךָ	פרע	HVqp1cs/Sp2ms	-	p	ich zahlte dir zurück	-
+42a:1.1	עַפְצֵי	עפצא	ANcmpa	-	g	Galläpfel	Die Maßangabe beginnt im vorigen Segment.
+42a:1.43	דְּתַרְעָא	ד/תרעא	ATr/Ncmsd	-	g	des Marktpreises	-
+42a:2.9	דְּמַסֵּיקְנָא	ד/סלק	ATr/Varmsa	1cs	a	die ich zu fordern habe	בך bezeichnet den Schuldner.
+42a:3.13	דְּמַסֵּיקְנָא	ד/סלק	ATr/Varmsa	1cs	a	die ich zu fordern habe	בך bezeichnet den Schuldner.
+42a:3.20	אַתּוֹרֵי	על/תור	AR/Ncmpa	-	b	für Rinder	-
+42a:3.24	וְאִיתֵּיבְתְּ	ו/יתב	AC/Vqp2ms	-	p	und du setztest dich	-
+42a:3.25	אַמְּסַחְתָּא	על/מסחתא	AR/Ncfsd	-	R	an den Fleischstand	Vgl. Jastrow zu מסחתא für die Einnahme des Erlöses am Verkaufsstand.
+42a:4.4	אַתּוֹרֵי	על/תור	AR/Ncmpa	-	b	für Rinder	-
+42a:6.27	וּכְדַאֲבִימִי	ו/כ/ד/אבימי	AC/R/Tr/Np	-	Vergleich	und wie bei Awimi	-
+42a:7.5	מְהֵימְנַתְּ	הימן	AVasmsa	2ms	y	du bist glaubwürdig	Der Sprecher vereinbart die Glaubwürdigkeit des Vertragspartners.
+42a:8.5	מְהֵימְנַתְּ	הימן	AVasmsa	2ms	y	du bist glaubwürdig	Der Sprecher vereinbart die Glaubwürdigkeit des Vertragspartners.
+42a:10.7	מְהֵימְנַתְּ	הימן	AVasmsa	2ms	y	du bist glaubwürdig	Der Sprecher vereinbart die Glaubwürdigkeit des Vertragspartners.
+42a:15.12	בְּשֶׁטְּעָנוֹ	ב/ש/טען	HR/Tr/Vqp3ms/Sp3ms	-	b	im Fall, dass er ihn belangte	-
+43a:4.23	בִּסְרוּקוֹת	ב/סרק	HR/Aafpa	-	b	bei unfruchtbaren Pflanzen	Gegenstück zu den mit Früchten beladenen Pflanzen.
+43a:5.10	לְהִבָּצֵר	ל/בצר	HR/VNc	-	I	geerntet zu werden	Bezogen auf Trauben.
+43a:9.26	אֲזוֹרָה	אזורה	HNcfsa	-	s	ein Gürtel	-
+43a:9.35	אֲזוֹרָה	אזורה	HNcfsa	-	s	ein Gürtel	-
+43a:15.3	אֲזוֹרָה	אזורה	HNcfsa	-	o	einen Gürtel	-
+43a:15.6	וְלוֹקְמֵי	ו/קום	AC/Vai3ms	-	p	und er soll erklären	-
+43a:15.7	בִּדְלַיְיפִי	ב/ד/לוף	AR/Tr/Vqsmpa	-	b	bei zusammengenähten Stücken	Vgl. Jastrow zu לוף für Schewuot 43a.
+43a:15.9	דְּלַיְיפִי	ד/לוף	ATr/Vqsmpa	-	a	die zusammengenäht sind	-
+43b:3.32	אַמַּלְוֶה	על/מלוה	AR/Ncmsa	-	b	auf den Gläubiger	Auf ihn wird die Eidespflicht verlagert.
+43b:5.21	קַתָּאתֵי	קתא	ANcfpa	-	z	Griffe	Zwei als Pfand gegebene Gerätegriffe.
+43b:6.6	קַתָּאתֵי	קתא	ANcfpa	-	z	Griffe	Zwei als Pfand gegebene Gerätegriffe.
+43b:7.24	קַבֵּילְתֵּיהּ״	קבל	AVpp1cs/Sp3ms	-	p	ich habe es angenommen	Bezug auf das Pfand.
+43b:8.2	בִּדְפָרֵישׁ	ב/ד/פרש	AR/Tr/Vpp3ms	-	b	wenn er ausdrücklich bestimmte	-
+44a:1.11	וּבְדִשְׁמוּאֵל	ו/ב/ד/שמואל	AC/R/Tr/Np	-	b	und über die Ansicht Schmuels	-
+44a:2.10	בִּדְשָׁוֵי	ב/ד/שוי	AR/Tr/Vqrmsa	-	b	wenn es wert ist	-
+44a:2.13	וּבִדְרַבִּי	ו/ב/ד/רבי	AC/R/Tr/Ncmsa	-	b	und über die Ansicht Rabbis	Der Name Jizchak folgt.
+44b:5.5	וּבְדִשְׁמוּאֵל	ו/ב/ד/שמואל	AC/R/Tr/Np	-	b	und über die Ansicht Schmuels	-
+45a:14.39	דְּאִיתַּגְרוּן	ד/אגר	ATr/Vip3mp	-	p	dass sie sich verdingten	Klammerlesart vor דליתגרון. Das Verhältnis der beiden Formen ist unsicher.
+45a:14.40	דְּלִיתַּגְרוּן	ד/אגר	ATr/Vii3mp	-	p	damit sie sich verdingen	-
+45a:15.5	דִּלְשְׁתְּבַע	ד/שבע	ATr/Vii3ms	-	p	dass er schwört	Der Arbeitgeber ist das Subjekt.
+45a:15.8	וְנִפְקַע	ו/פקע	AC/Vqi3ms	-	p	und er wird frei	-
+45a:15.11	דְּלֵיגְרֵיהּ	ד/אגר	ATr/Vqi3ms/Sp3ms	-	p	damit er ihn einstellt	-
+46a:10.23	דְּמֵקֵיל	ד/קלל	ATr/Varmsa	-	a	wo er milder entscheidet	-
+46a:15.4	דְּגָזֵים	ד/גזם	ATr/Vqrmsa	-	a	der droht	ולא עביד stellt der Drohung die unterlassene Ausführung gegenüber.
+46a:15.9	דְּגָזֵים	ד/גזם	ATr/Vqrmsa	-	a	der droht	ולא עביד stellt der Drohung die unterlassene Ausführung gegenüber.
+46b:2.26	בִּגְנוּבִין	ב/גנב	HR/Vqsmpa	-	b	bei gestohlenen Sachen	-
+46b:7.4	נִתְחַכֵּךְ	חכך	HVtp3ms	-	p	er scheuerte sich	-
+46b:8.1	וּכְשֶׁנֶּגְדּוֹ	ו/כ/ש/נגד	HC/R/Tr/R/Sp3ms	-	l	und wenn sein Gegner	Der Zusatz betrifft den Verdacht gegen den Prozessgegner.
+46b:8.2	חָשׁוּד	חשוד	HAamsa	-	y	verdächtig	Zweifel an der Zuverlässigkeit des Eidpflichtigen.
+47a:8.22	דְּמִחְטָף	ד/חטף	ATr/Vqc	-	I	dass er tatsächlich entriss	Der Infinitiv verstärkt das folgende Verb derselben Wurzel.
+47a:8.23	חַטְפֵהּ	חטף	AVqp3ms/Sp3ms	-	p	er entriss es ihm	מיניה bezeichnet die Person, der es weggenommen wurde.
+47a:9.5	לִידַיְּינוּ	דין	AVpi3mp	-	p	sie sollen urteilen	-
+47a:9.6	דַּיָּינֵי	דיין	ANcmpa	-	s	die Richter	Subjekt von לידיינו.
+47a:12.21	אֲבוּהָא	אב	ANcmsc/Sp3ms	-	s	sein Vater	Die Schreibung mit Schluss-Alef ist ungewöhnlich. Der Kontext vergleicht den Mann mit seinem Vater.
+47b:4.15	תַּנְאִיף	נאף	HVhi2ms	-	q	du sollst zum Ehebruch verleiten	Auslegung der Verbotsform als Kausativ. Vergleichsangabe aus Maʾagarim 19374 mit נאף HVhi3fs.
+47b:5.8	וְגִינִּיתֶם	ו/גנה	HC/Vpp2mp	-	p	und ihr habt verunglimpft	Vergleichsangabe aus Maʾagarim 6073 mit גני HVpp.
+47b:6.12	דְהִינָא	דהינא	AAamsd	-	B	einem Großen	Sprichwort. Jastrow zu דהינא gibt das Bild des Fetten, Levy den übertragenen Sinn.
+47b:6.13	וְאִידְּהַן	ו/דהן	AC/Viv2ms	-	p	und werde selbst groß	Zweiter Teil des Sprichworts über die Nähe zu einem Mächtigen.
+47b:8.1	קִיבְּלַהּ	קבל	AVpp3ms/Sp3fs	-	p	er nahm sie an	Gefragt ist die Übernahme der Lehre.
+47b:8.5	קִיבְּלַהּ	קבל	AVpp3ms/Sp3fs	-	p	er nahm sie an	Gefragt ist die Übernahme der Lehre.
+47b:9.11	דְּלִיכַּסְפוּ	ד/כסף	ATr/Vii3mp	-	p	damit sie sich schämen	-
+47b:9.12	מִינֵּיהּ	מן	AR/Sp3ms	-	b	vor ihm	Von Scham gegenüber dem Ladeninhaber.
+48a:4.18	דְּמַרְקְבִי	ד/רקב	ATr/Varmpa	-	p	dass sie verderben	-
+48a:4.20	דְּמַרְקְבִי	ד/רקב	ATr/Varmpa	-	p	weil sie verderben	-
+48a:4.27	מַרְקְבִי	רקב	AVarmpa	-	p	sie verderben	Das Geld bildet mit לא den Gegensatz zum Obst.
+48b:4.17	נֶעְקְרַהּ	עקר	AVqi1cp/Sp3fs	-	p	wir wollen sie aufheben	Bezug auf die Entscheidung von Rav und Schmuel.
+48b:4.23	אִיכַּפְלִי	כפל	AVip1cs	-	p	ich habe mir die Mühe gemacht	Rhetorische Frage zur weiten Reise. Vgl. Jastrow zu כפל.
+48b:4.28	לְמֶעְקְרַהּ	ל/עקר	AR/Vqc/Sp3fs	-	I	sie aufzuheben	-
+48b:4.35	לוֹסֵיף	יסף	AVai3ms	-	p	man soll hinzufügen	דלא schließt eine Ausweitung der Regel aus.
+48b:5.12	לוֹסֵיף	יסף	AVai3ms	-	p	man soll hinzufügen	דלא schließt eine Ausweitung der Regel aus.
+48b:6.13	לוֹסֵיף	יסף	AVai3ms	-	p	man soll hinzufügen	דלא schließt eine Ausweitung der Regel aus.
+48b:8.24	וּמִקְרָע	ו/קרע	AC/Vqc	-	I	und zerreißen	Verstärkender Infinitiv vor לא קרעינן.
+48b:10.4	בְּשׁוּפְטָנֵי	ב/שופטנא	AR/Ncmpa	-	b	mit Toren	Rhetorische Frage nach dem vorausgesetzten Verhalten.
+48b:16.23	אַפְקַעְתֵּיהּ	פקע	AVap3fs/Sp3ms	-	p	sie hob ihn auf	שביעית ist das Subjekt.
+49b:10.11	וָהֵן	ו/הן	HC/Ta	-	u	und Bejahung	Vergleichsangabe aus Maʾagarim 8266 mit ו/הן HC/Ncmsa.
+49b:12.28	שֶׁהַדַּיָּינִים	ש/ה/דיין	HTr/Td/Ncmpa	-	s	welche die Richter	-
 49b:15.1	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
 49b:15.2	אֶלְעָזָר	אלעזר	HNp	-	S	Elasar	-
 49b:15.3	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-

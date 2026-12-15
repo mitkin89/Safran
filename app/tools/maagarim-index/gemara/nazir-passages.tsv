@@ -878,6 +878,13 @@ ref	word	lemma	morph	subject	role	gloss	note
 22b:4.16	לַהּ	ל	AR/Sp3fs	-	i	für sie	-
 22b:4.17	בַּעְלַהּ	בעל	ANcmsc/Sp3fs	-	s	ihr Ehemann	-
 22b:4.18	וַאֲסִירָא	ו/אסר	AC/Vqsfsa	-	y	und sie bleibt gebunden	-
+24b:7.10	דְּמֵי	דמים	HNcmpc	-	c	die Mittel für	Geld für das im Anschluss genannte Opfer. Die Nazir-Liste nennt „Blut“ als Formvorschlag.
+24b:7.19	דְּמֵי	דמים	HNcmpc	-	c	die Mittel für	Geld für das im Anschluss genannte Opfer. Die Nazir-Liste nennt „Blut“ als Formvorschlag.
+24b:7.25	דְּמֵי	דמים	HNcmpc	-	c	die Mittel für	Die Gelder sind für ein bestimmtes Opfer vorgesehen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Nazir-Liste nennt „Blut“ als Formvorschlag.
+25a:1.2	דְּמֵי	דמים	HNcmpc	-	c	die Mittel für	Die Gelder sind für ein bestimmtes Opfer vorgesehen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Nazir-Liste nennt „Blut“ als Formvorschlag.
+26a:6.11	דְּמֵי	דמים	HNcmpc	-	c	die Mittel für	Geld für das im Anschluss genannte Opfer. Die Nazir-Liste nennt „Blut“ als Formvorschlag.
+26b:1.9	דְּמֵי	דמים	HNcmpc	-	c	die Mittel für	Geld für das im Anschluss genannte Opfer. Die Nazir-Liste nennt „Blut“ als Formvorschlag.
+26b:2.6	דְּמֵי	דמים	HNcmpc	-	c	die Mittel für	Geld für das im Anschluss genannte Opfer. Die Nazir-Liste nennt „Blut“ als Formvorschlag.
 26b:4.15	בַּעֲלַת	בעלה	HNcfsc	-	c	mit	בעלת מום beschreibt ein Tier mit einem körperlichen Fehler, der es als Opfer ungeeignet macht. Die feminine Form bezieht sich auf בהמה.
 26b:4.16	מוּם	מום	HNcmsa	-	g	einem Fehler	-
 27a:1.1	אֲמַר	אמר	AVqp3ms	-	v	sagte er	-
@@ -919,12 +926,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 27b:4.16	מוּם	מום	HNcmsa	-	g	einem Fehler	-
 27b:5.3	בַּעֲלַת	בעלה	HNcfsc	-	c	mit	בעלת מום beschreibt ein Tier mit einem körperlichen Fehler, der es als Opfer ungeeignet macht. Die feminine Form bezieht sich auf בהמה.
 27b:5.4	מוּם	מום	HNcmsa	-	g	einem Fehler	-
+27b:5.8	דְּמֵי	דמי	ANcmpa	-	Thema	der Gegenwert	Die Gleichsetzung mit מעות erklärt die aramäische Form. Die Nazir-Liste nennt „Blut“ als Formvorschlag.
 28a:8.7	בַּעֲלַת	בעלה	HNcfsc	-	c	mit	בעלת מום beschreibt ein Tier mit einem körperlichen Fehler, der es als Opfer ungeeignet macht. Die feminine Form bezieht sich auf בהמה.
 28a:8.8	מוּם	מום	HNcmsa	-	g	einem Fehler	-
 28a:9.2	בַּעֲלַת	בעלה	HNcfsc	-	c	mit	בעלת מום beschreibt ein Tier mit einem körperlichen Fehler, der es als Opfer ungeeignet macht. Die feminine Form bezieht sich auf בהמה.
 28a:9.3	מוּם	מום	HNcmsa	-	g	einem Fehler	-
 28a:9.14	בַּעֲלַת	בעלה	HNcfsc	-	c	mit	בעלת מום beschreibt ein Tier mit einem körperlichen Fehler, der es als Opfer ungeeignet macht. Die feminine Form bezieht sich auf בהמה.
 28a:9.15	מוּם	מום	HNcmsa	-	g	einem Fehler	-
+28a:9.21	דְּמֵי	דמי	ANcmpa	-	Thema	der Gegenwert	Die Gleichsetzung mit מעות erklärt die aramäische Form. Die Nazir-Liste nennt „Blut“ als Formvorschlag.
 33a:1.1	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
 33a:1.2	אָמַר	אמר	AVqp3ms	-	v	sagte	-
 33a:1.3	כְּגוֹן	כגון	AR	-	d	etwa im Fall	-
@@ -1132,6 +1141,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 39b:1.6	רָבֵי	רבי	AVqrmsa	-	p	wächst es	Der Satz reicht über den Blattwechsel. Beim gefärbten Bart werden die Haaransätze weiß. Vgl. Jastrow unter חור und דקן. Daraus wird auf das Wachstum am Ansatz geschlossen.
 39b:1.7	שְׁמַע	שמע	AVqv2ms	-	p	schließe	-
 39b:1.8	מִינַּהּ	מן	AR/Sp3fs	-	b	daraus	-
+40a:4.3	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	Zahlwort im Status constructus vor לָאוִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 43b:3.21	וְהָא	ו/הא	AC/Td	-	j	aber doch	-
 43b:3.22	אִית	אית	ATa	-	p	es gibt	אית ליה ברא drückt Besitz aus. Die Existenzpartikel steht vor ליה.
 43b:3.23	לֵיהּ	ל	AR/Sp3ms	-	i	für ihn	-

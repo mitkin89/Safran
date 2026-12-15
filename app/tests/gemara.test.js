@@ -260,7 +260,7 @@ test('Shabbat displays the reviewed Gemara and skips the embedded Mishnah',()=>{
     }
   }
   assert.equal(total,105810);
-  assert.equal(singles,142);
+  assert.equal(singles,156);
   assert.equal(pages.size,312);
   assert.equal(count,1685);
 });
@@ -412,7 +412,7 @@ test('Pesachim 2a–121b keeps source positions and separates proposals from ind
     }
   }
   assert.deepEqual([Math.min(...pages),Math.max(...pages),pages.size],[2,241,240]);
-  assert.deepEqual([count,singles,alternatives],[76846,366,8822]);
+  assert.deepEqual([count,singles,alternatives],[76846,379,8822]);
   const first=(addr,i,word)=>cards.card(pesachim,pesachim.units[addr][2].find(r=>r[0]===i-1),
     null,'local',word,[addr,i-1]).analyses.find(a=>a.gemara);
   assert.equal(first('[2,2]',3,'אוֹר').morph,'HVqp3ms');
@@ -436,14 +436,17 @@ test('Yoma preserves gaps, the earlier readings and the new individual decisions
   const data=script('gemara/yoma.js');
   const yoma=window.BAVLI_BOOKS.Yoma;
   assert.equal(data.textHash,yoma.textHash);
+  const numbers=new Set(['[25,0].10','[25,2].47','[43,3].26','[44,10].11','[45,8].16','[51,5].16','[137,19].9','[137,20].7']);
   let count=0,missing=0,earlier=0,priority=0;
   for(const [addr,ids] of Object.entries(data.units)){
     assert.equal(ids.length,yoma.units[addr][0]);
-    for(const id of ids) if(id){
+    for(const [i,id] of ids.entries()) if(id){
       const [word,status,options]=data.readings[id];
       assert.ok(word && data.labels[status] && status.startsWith('yoma-'));
-      assert.equal(status==='yoma-terminal',[2,174].includes(JSON.parse(addr)[0]));
-      if(status==='yoma-terminal') earlier++;
+      const number=numbers.delete(addr+'.'+(i+1));
+      assert.equal(status==='yoma-terminal',number || [2,174].includes(JSON.parse(addr)[0]));
+      if(number) assert.deepEqual(Array.from(options[0].slice(0,2)),['ב/שנים','HR/Acmpc']);
+      else if(status==='yoma-terminal') earlier++;
       assert.ok(status!=='yoma-tentative' && status!=='yoma-extra');
       if(status==='yoma-reviewed' || status==='yoma-review-uncertain') priority++;
       const [lemma,morph,,gloss,role]=options[0];
@@ -452,6 +455,7 @@ test('Yoma preserves gaps, the earlier readings and the new individual decisions
       count++;
     }
   }
+  assert.equal(numbers.size,0);
   assert.deepEqual([count,missing,earlier,priority],[51770,0,421,7962]);
   const start=data.units['[2,2]'];
   assert.ok(start[1] && start[2] && start.slice(3,26).every(id=>!id) && start[26]);
@@ -508,7 +512,7 @@ test('Sukkah 2a–56b retains quotation gaps and identifies readings by address 
     }
   }
   assert.deepEqual([Math.min(...pages),Math.max(...pages),pages.size],[2,111,110]);
-  assert.deepEqual([count,singles,alternatives],[29386,724,3390]);
+  assert.deepEqual([count,singles,alternatives],[29386,729,3390]);
   const start=data.units['[2,2]'];
   assert.ok(start[1] && start[2] && start.slice(3).every(id=>!id));
   assert.equal(data.units['[11,5]'],undefined);
@@ -527,37 +531,37 @@ const gapProposals=fs.readFileSync(path.join(app,'tools/maagarim-index/gemara/ga
   .trimEnd().split('\n').slice(1).map(line=>line.split('\t'));
 
 for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
-  ['Beitzah','beitzah',78,22892,78,2701],
-  ['Rosh Hashanah','rosh-hashanah',67,21440,66,2168],
-  ['Taanit','taanit',59,24469,77,2592],
-  ['Megillah','megillah',61,27164,76,2951],
-  ['Moed Katan','moed-katan',55,21592,61,2336],
-  ['Chagigah','chagigah',51,17194,110,1628],
-  ['Yevamot','yevamot',241,76582,714,8877],
-  ['Ketubot','ketubot',222,66420,724,8430],
-  ['Nedarim','nedarim',176,28567,1215,3708],
-  ['Nazir','nazir',129,23867,1392,3167],
-  ['Sotah','sotah',96,33922,774,3186],
-  ['Gittin','gittin',178,55667,1028,6995],
-  ['Kiddushin','kiddushin',162,55539,999,6297],
-  ['Bava Kamma','bava-kamma',236,80213,96,9297,1643],
-  ['Bava Metzia','bava-metzia',235,79378,71,9981,2071],
-  ['Bava Batra','bava-batra',349,83583,175,9915,2254],
-  ['Sanhedrin','sanhedrin',223,96146,134,9335,2313],
-  ['Makkot','makkot',46,15191,305,1605,0],
-  ['Shevuot','shevuot',95,29130,62,3467,487],
-  ['Avodah Zarah','avodah-zarah',150,48585,82,5723,1464],
-  ['Horayot','horayot',25,11675,305,1411,0],
-  ['Zevachim','zevachim',236,63998,70,6843,1120],
-  ['Menachot','menachot',217,66743,73,6918,1229],
-  ['Chullin','chullin',281,85644,92,10426,2458],
-  ['Bekhorot','bekhorot',119,36655,69,4047,846],
-  ['Arakhin','arakhin',65,21836,64,2373,446],
-  ['Temurah','temurah',65,21349,59,2562,387],
-  ['Keritot','keritot',53,23739,88,2554,363],
-  ['Meilah','meilah',41,6287,199,761,0],
-  ['Tamid','tamid',12,2496,243,282,0],
-  ['Niddah','niddah',143,47077,362,5533,976],
+  ['Beitzah','beitzah',78,22892,93,2701],
+  ['Rosh Hashanah','rosh-hashanah',67,21440,67,2168],
+  ['Taanit','taanit',59,24469,80,2592],
+  ['Megillah','megillah',61,27164,80,2951],
+  ['Moed Katan','moed-katan',55,21592,62,2336],
+  ['Chagigah','chagigah',51,17194,112,1628],
+  ['Yevamot','yevamot',241,76582,736,8877],
+  ['Ketubot','ketubot',222,66420,737,8430],
+  ['Nedarim','nedarim',176,28567,1224,3708],
+  ['Nazir','nazir',129,23867,1402,3167],
+  ['Sotah','sotah',96,33922,786,3186],
+  ['Gittin','gittin',178,55667,1053,6995],
+  ['Kiddushin','kiddushin',162,55539,1019,6297],
+  ['Bava Kamma','bava-kamma',236,80213,220,9297,1643],
+  ['Bava Metzia','bava-metzia',235,79378,120,9981,2071],
+  ['Bava Batra','bava-batra',349,83583,222,9915,2254],
+  ['Sanhedrin','sanhedrin',223,96146,151,9335,2313],
+  ['Makkot','makkot',46,15191,308,1605,0],
+  ['Shevuot','shevuot',95,29130,589,3467,0],
+  ['Avodah Zarah','avodah-zarah',150,48585,99,5723,1464],
+  ['Horayot','horayot',25,11675,306,1411,0],
+  ['Zevachim','zevachim',236,63998,83,6843,1120],
+  ['Menachot','menachot',217,66743,90,6918,1229],
+  ['Chullin','chullin',281,85644,126,10426,2454],
+  ['Bekhorot','bekhorot',119,36655,102,4047,846],
+  ['Arakhin','arakhin',65,21836,571,2373,0],
+  ['Temurah','temurah',65,21349,495,2562,0],
+  ['Keritot','keritot',53,23739,521,2554,0],
+  ['Meilah','meilah',41,6287,204,761,0],
+  ['Tamid','tamid',12,2496,244,282,0],
+  ['Niddah','niddah',143,47077,412,5533,976],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -901,6 +905,72 @@ test('Kodaschim preserves the different suffixes in Keritot and the page boundar
   assert.equal(tamid('[53,17]',3,'אִישׁ'),undefined);
   assert.match(tamid('[54,1]',11,'מַתְנִיתָא').note,/Middot/);
   assert.equal(tamid('[61,10]',8,'דְּשַׁיִשׁ').gloss,'aus Marmor');
+});
+
+test('Passage readings distinguish variant wording, cited letters and uncertain anatomical terms',()=>{
+  const read=(title,addr,n,word)=>{
+    const slug=title.toLowerCase();
+    script('bavli-maagarim/'+slug+'.js');
+    script('bavli-context/'+slug+'.js');
+    script('gemara/'+slug+'.js');
+    const card=at(addr,n-1,word,window.BAVLI_BOOKS[title]).analyses.find(a=>a.gemara);
+    assert.match(card.gemara,/KI-Einzellesung/);
+    return card;
+  };
+  assert.equal(read('Keritot','[9,9]',11,'נִמְעַל').morph,'HVqi1cp');
+  assert.equal(read('Keritot','[4,8]',5,'לְמִיתְנָא').gloss,'zu lehren');
+  assert.match(read('Temurah','[34,8]',14,'מִמִּירְעַיְיהוּ').gloss,/Weideplätzen/);
+  assert.match(read('Temurah','[34,8]',17,'מִמּוֹרִגַּיְיהוּ').gloss,/Dreschschlitten/);
+  assert.match(read('Arakhin','[37,1]',22,'הָאַצִּיל').note,/Ellenbogen.*Levy.*Achsel/);
+  assert.equal(read('Shevuot','[69,5]',15,'לַייָ׳״').lemma,'ל/יהוה');
+  assert.match(read('Shevuot','[69,5]',16,'ל׳').gloss,/Buchstabe Lamed/);
+});
+
+test('Money and blood stay distinct even within a single segment',()=>{
+  const data=script('gemara/menachot.js');
+  const words=data.units['[86,1]'].map(id=>data.readings[id]);
+  assert.equal(words[14][2][0][0],'ו/ב/דם');
+  const price=words[18];
+  assert.equal(price[1],'menachot-terminal');
+  assert.deepEqual(Array.from(price[2][0].slice(0,2)),['דמים','HNcmpc/Sp3ms']);
+  assert.equal(price[2][0][3],'sein Preis');
+  assert.match(price[2][0][5],/בדמו.*Blut/);
+  const niddah=script('gemara/niddah.js');
+  for(const index of [6,13]){
+    const reading=niddah.readings[niddah.units['[16,6]'][index]][2][0];
+    assert.equal(reading[0],'דם');
+    assert.equal(reading[3],'ihre Blutungen');
+  }
+});
+
+test('Same pointed form can refer to years or an ordinal day',()=>{
+  const pesachim=script('gemara/pesachim.js');
+  const years=pesachim.readings[pesachim.units['[110,9]'][41]];
+  const chagigah=script('gemara/chagigah.js');
+  const day=chagigah.readings[chagigah.units['[16,12]'][38]];
+  assert.equal(years[0],day[0]);
+  assert.equal(years[2][0][0],'ב/שנה');
+  assert.equal(day[2][0][0],'ב/שני');
+  assert.equal(day[2][0][3],'am zweiten Tag');
+  assert.match(day[2][0][5],/Punktierung/);
+});
+
+test('Niddah distinguishes a witness, an examination cloth and an inclusive limit',()=>{
+  const data=script('gemara/niddah.js');
+  const read=(addr,n)=>data.readings[data.units[addr][n-1]][2][0];
+  assert.equal(read('[14,6]',6)[3],'eines Zeugen');
+  assert.equal(read('[23,2]',8)[3],'Prüftüchern');
+  assert.match(read('[23,2]',8)[5],/Jastrow/);
+  assert.equal(read('[115,20]',2)[3],'bei „bis“');
+});
+
+test('Chullin preserves the three different suffixes on הכשר',()=>{
+  const data=script('gemara/chullin.js');
+  const read=n=>data.readings[data.units['[53,9]'][n-1]][2][0];
+  assert.deepEqual([8,15,22].map(n=>read(n)[1]),['HNcmsc/Sp3fs','HNcmsc/Sp3fp','HNcmsc/Sp3ms']);
+  assert.match(read(2)[5],/Levy/);
+  assert.match(read(16)[5],/unsicher/);
+  assert.equal(read(34)[3],'Schuppenhaut');
 });
 
 test('Niddah keeps the discussion around Mishnah citations and distinguishes the closing wordplay',()=>{

@@ -343,6 +343,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 5a:7.34	חָיְישִׁינַן	חיש	AVqrmpa	1cp	p	fürchten wir	-
 7a:7.29	הַ	ה	HTd	-	x	der	Der Artikel steht in runden Klammern vor צורך.
 7a:7.30	צוֹרֶךְ	צורך	HNcmsa	-	g	Bedarf	-
+9a:10.12	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	durch zwei	Zahlwort im Status constructus vor עֵדִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 9b:2.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
 9b:2.2	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
 9b:2.3	אַף	אף	AT	-	x	auch	-
@@ -375,6 +376,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 28a:6.35	קָא	קא	AT	-	x	gerade	Die Aspektpartikel ist eingeklammert.
 28a:6.36	גָּיְיסִי	גיס	AVqrmpa	-	p	sie vertraut sind	-
 28a:6.37	בַּהֲדָדֵי	ב/הדדי	AR/Pp3mp	-	b	miteinander	-
+34b:6.24	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
 36b:4.18	דִּשְׁטָרָא	ד/שטרא	ATr/Ncmsd	-	s	dass die Urkunde	-
 36b:4.19	דְּ	ד	ATr	-	l	die	Das zweite ד steht in Klammern vor זייפא. Die syntaktische Anbindung bleibt unsicher.
 36b:4.20	זַיְיפָא	זייפא	AAamsd	-	y	gefälscht	-
@@ -436,6 +438,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 75b:3.19	הָ	ה	HTd	-	x	der	Der eingeklammerte Artikel steht jeweils vor dem Namen der Partei, deren Aussage Glauben findet.
 75b:3.20	אָב	אב	HNcmsa	-	s	Vater	-
 75b:3.21	מְהֵימַן	הימן	AVarmsa	-	y	ist glaubwürdig	-
+76b:6.20	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
+76b:11.3	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
+79b:7.27	דָּמִים	דמים	HNcmpa	-	o	Geldersatz	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
+84a:8.14	דָּמִים	דמים	HNcmpa	-	Thema	das Geld	Gefragt wird nach dem Grund für die Rückzahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
+84a:9.19	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
+84a:10.6	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
+86a:4.9	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
+86a:4.19	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
 88a:2.29	וּמוֹקֵים	ו/קום	AC/Varmsa	-	p	und er behandelt	-
 88a:2.30	לְה	ל	AR/Sp3mp	-	o	sie	Das Waw von לה[ו] beendet das Pluralsuffix. Der Bezug sind die ersten Zahlungen.
 88a:2.31	וּ	הם	APp3mp	-	U	Ende des Suffixes	Das Waw von לה[ו] beendet das Pluralsuffix. Der Bezug sind die ersten Zahlungen.
@@ -472,6 +482,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 90a:1.22	כְּתוּבָּה	כתובה	HNcfsa	-	g	der Ketubba	-
 90a:1.23	הָרִאשׁוֹנָה	ה/ראשון	HTd/Aofsa	-	a	ursprünglichen	-
 90a:1.24	הֶחְזִירָהּ	חזר	HVhp3ms/Sp3fs	-	p	nimmt sie zurück	-
+91b:15.9	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
+91b:15.18	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
+95a:11.16	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor לָקוֹחוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 95b:16.2	אִיבַּעְיָא	בעי	AVip3fs	-	p	es stellte sich die Frage	-
 95b:16.3	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	-
 95b:16.4	נִיזּוֹנֶת״	זון	HVNrfsa	-	q	sie erhält Unterhalt	Ohne Artikel sagt ניזונת der Witwe Unterhalt zu. Die Gemara verbindet damit die Praxis in Galiläa.

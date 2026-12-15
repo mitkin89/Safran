@@ -34,8 +34,515 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:7.4	נְפָשֹׁת״	נפש	HNcfpa	-	q	Personen	-
 2a:7.5	כָּל	כל	HNcmsc	-	z	jede	-
 2a:7.6	דְּהוּ	ד/הוא	ATr/Pp3ms	-	F	wer es auch sei	-
+2a:13.5	מֵימֵר	מור	HVhrmsa	-	p	nimmt einen Austausch vor	Der Erbe tritt beim Austausch des Opfertiers an die Stelle des Erblassers. אינו verneint die Befugnis.
+2a:13.14	מֵימֵר	מור	HVhrmsa	-	p	nimmt einen Austausch vor	Der Erbe tritt beim Austausch des Opfertiers an die Stelle des Erblassers. אינו verneint die Befugnis.
+2a:14.25	מֵימֵר	מור	HVhrmsa	-	p	nimmt einen Austausch vor	Der Erbe tritt beim Austausch des Opfertiers an die Stelle des Erblassers. אינו verneint die Befugnis.
+2a:15.16	מֵימֵר	מור	HVhrmsa	-	p	nimmt einen Austausch vor	Der Erbe tritt beim Austausch des Opfertiers an die Stelle des Erblassers. אינו verneint die Befugnis.
 2b:1.6	אִיַּיתַּרִי	יתר	AVip3mp	-	p	es blieben übrig	תרי nennt die zwei verbleibenden Ausdrücke für die Auslegung.
+2b:8.12	חוֹרִין	חורין	HNcmpa	-	F	frei	Rechtsstatus in Verbindung mit בן oder בת. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
+2b:9.8	חוֹרִין	חורין	HNcmpa	-	F	frei	Rechtsstatus in Verbindung mit בן oder בת. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
+2b:13.10	חוֹרִין	חורין	HNcmpa	-	F	frei	Rechtsstatus in Verbindung mit בן oder בת.
+2b:15.17	חוֹרִין	חורין	HNcmpa	-	F	frei	Rechtsstatus in Verbindung mit בן oder בת. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
+2b:16.11	חוֹרִין	חורין	HNcmpa	-	F	frei	Rechtsstatus in Verbindung mit בן oder בת. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
+3a:13.16	דְּמַסְבְּרִי	ד/סבר	ATr/Varmpa	-	p	dass man ihm erklärt	Die beiden Fälle unterscheiden sich durch sein Verständnis der Erklärung.
+3a:13.20	דְּמַסְבְּרִי	ד/סבר	ATr/Varmpa	-	p	dass man ihm erklärt	Die beiden Fälle unterscheiden sich durch sein Verständnis der Erklärung.
+3b:3.3	לִירוּשָׁלַיִם״	ל/ירושלים	HR/Np	-	R	nach Jerusalem	-
+3b:16.6	כּוּלַּיהּ	כל	ANcmsc/Sp3ms	-	z	das ganze	Bezieht sich auf das Jahr.
+4a:6.7	זָר	זר	HAamsa	-	s	ein Nichtpriester	-
 4a:6.16	לִיצְטָרֵף	צרף	AVii3ms	-	p	er soll sich anschließen	לא verneint den Anschluss an die Tischgemeinschaft mit dem Priester.
+4a:7.13	בּוּכְרִי	בוכרי	HNp	-	N	Buchri	-
+4a:7.20	בּוּכְרִי	בוכרי	HNp	-	N	Buchri	Vergleichsangabe aus Maʾagarim 14200 mit כברי HNp.
+4a:10.2	בּוּכְרִי	בוכרי	HNp	-	N	Buchri	-
+4a:12.10	מַעֲרִיךְ	ערך	HVhrmsa	-	p	legt den Gelübdewert fest	Der Handelnde übernimmt die Verpflichtung nach dem festgelegten Wertsatz.
+4a:19.16	בְּהַעֲרָכָה	ב/הערכה	HR/Ncfsa	-	b	bei der Wertfestsetzung	-
+4a:19.21	בְּהַעֲרָכָה	ב/הערכה	HR/Ncfsa	-	b	bei der Wertfestsetzung	-
+4b:1.11	שֶׁהֶעֱרִיכָה	ש/ערך	HTr/Vhp3fs	-	a	die ein Wertgelübde abgelegt hat	-
+4b:1.14	שֶׁהֶעֱרִיכָה	ש/ערך	HTr/Vhp3fs	-	a	die ein Wertgelübde abgelegt hat	-
+4b:12.11	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+4b:16.7	מִ״וְּהֶעֱמִיד	מן/ו/עמד	HR/C/Vhq3ms	-	q	aus „und er soll hinstellen“	-
+4b:18.14	שֶׁהֶעֱרִיכָה	ש/ערך	HTr/Vhp3fs	-	a	die ein Wertgelübde abgelegt hat	-
+4b:18.17	שֶׁהֶעֱרִיכָה	ש/ערך	HTr/Vhp3fs	-	a	die ein Wertgelübde abgelegt hat	-
+4b:21.14	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+4b:21.18	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+5a:10.9	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+5a:10.18	דְּאֶשְׁמְעַהּ	ד/שמע	ATr/Vqi1cs/Sp3fs	-	p	dass ich sie höre	Bezug auf die nachgestellte Baraita. מקמי bestimmt die zeitliche Folge.
+5a:11.4	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+5a:14.14	דְּמִיפְּרִיק	ד/פרק	ATr/Virmsa	-	p	das ausgelöst wird	-
+5a:15.16	דְּמִיפָּרְקָא	ד/פרק	ATr/Virfsa	-	p	das ausgelöst wird	Bezug auf das Erbfeld.
+5a:15.31	דְּמִיפְּרִיק	ד/פרק	ATr/Virmsa	-	p	das ausgelöst wird	-
+5b:3.23	דָּמֶיהָ	דמים	HNcmpc/Sp3fs	-	o	ihren Gegenwert	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+5b:5.13	לְמַרַּהּ	ל/מר	AR/Ncmsc/Sp3fs	-	i	ihrem Eigentümer	-
+5b:5.22	דְּמֵי	דמים	HNcmpc	-	q	„Wert von“	Der Wortlaut eines Gelübdes wird erörtert. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+5b:10.18	מַעֲרִיךְ	ערך	HVhrmsa	-	p	legt den Gelübdewert fest	Der Handelnde übernimmt die Verpflichtung nach dem festgelegten Wertsatz.
+5b:13.17	מַעֲרִיךְ	ערך	HVhrmsa	-	p	legt den Gelübdewert fest	Der Handelnde übernimmt die Verpflichtung nach dem festgelegten Wertsatz.
+5b:14.3	הִלְכְתֵיהּ	הלכתא	ANcfsc/Sp3ms	-	s	seine Rechtsentscheidung	Unterschieden von der Begründung der Entscheidung.
+5b:14.14	הִלְכְתֵיהּ	הלכתא	ANcfsc/Sp3ms	-	s	seine Rechtsentscheidung	Unterschieden von der Begründung der Entscheidung.
+5b:15.1	הִלְכְתֵיהּ	הלכתא	ANcfsc/Sp3ms	-	s	seine Rechtsentscheidung	Unterschieden von der Begründung der Entscheidung.
+5b:16.8	מִטּוּמְטוּם	מן/טומטום	HR/Ncmsa	-	b	von einer Person unbestimmbaren Geschlechts	-
+5b:16.9	וְאַנְדְּרוֹגִינוֹס	ו/אנדרוגינוס	HC/Ncmsa	-	u	und von einem Androgynos	Die Arachin-Liste nennt die Person. Die Präposition מן beim ersten Beispiel gilt mit.
+5b:16.18	הִלְכְתֵיהּ	הלכתא	ANcfsc/Sp3ms	-	s	seine Rechtsentscheidung	Unterschieden von der Begründung der Entscheidung.
+5b:17.16	נִגְנָז	גנז	HVNrmsa	-	p	wird verwahrt	-
+5b:20.5	רִפְיוֹן	רפיון	HNcmsc	-	B	Erschlaffen der	-
+5b:20.12	מְרַפִּין	רפה	HVprmpa	-	p	sie entmutigen	ידי עם יהודה wörtlich die Hände des Volkes.
+6a:4.25	עָקַרְנָא	עקר	AVqrmsa	1cs	p	ich versetze	טורי ist das Objekt der Rede des Herrschers.
+6a:4.26	טוּרֵי״	טור	ANcmpa	-	o	Berge	Objekt der Ankündigung עקרנא.
+6a:5.15	הִפְרִישָׁהּ	פרש	HVhp3ms/Sp3fs	-	p	er sonderte sie aus	-
+6a:6.14	הִפְרַשְׁתִּיהָ״	פרש	HVhp1cs/Sp3fs	-	p	ich habe sie ausgesondert	-
+6a:10.13	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie auszuwechseln	Die Aussage betrifft die für die Armen bestimmte Münze. Vergleichsangabe aus Maʾagarim 33356 mit שׁני HVpc.
+6a:11.13	בְּעֵינַאּ	ב/עין	AR/Ncfsc/Sp3fs	-	d	in ihrer ursprünglichen Form	Es geht um dieselbe Münze. Der Punkt im Alef weist auf das Suffix.
+6a:12.14	בְּאַחְרָיוּתַהּ	ב/אחריות	AR/Ncfsc/Sp3fs	-	b	zur Haftung für sie	-
+6a:15.33	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie auszuwechseln	Die Aussage betrifft die für die Armen bestimmte Münze. Vergleichsangabe aus Maʾagarim 33356 mit שׁני HVpc.
+6a:16.12	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie auszuwechseln	Die Aussage betrifft die für die Armen bestimmte Münze. Vergleichsangabe aus Maʾagarim 33356 mit שׁני HVpc.
+6a:16.17	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie auszuwechseln	Die Aussage betrifft die für die Armen bestimmte Münze. Vergleichsangabe aus Maʾagarim 33356 mit שׁני HVpc.
+6b:2.11	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie anders zu verwenden	Gegenstand ist eine Stiftung für die Synagoge. Vergleichsangabe aus Maʾagarim 33356 mit שׁני HVpc.
+6b:2.43	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie anders zu verwenden	Gegenstand ist eine Stiftung für die Synagoge.
+6b:3.20	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie anders zu verwenden	Gegenstand ist eine Stiftung für die Synagoge.
+6b:3.25	לְשַׁנּוֹתָהּ	ל/שנה	HR/Vpc/Sp3fs	-	I	sie anders zu verwenden	Gegenstand ist eine Stiftung für die Synagoge. Vergleichsangabe aus Maʾagarim 33356 mit שׁני HVpc.
+6b:6.1	שַׁעַזְרַק	שעזרק	ANp	-	s	Schaasrak	Eigenname des arabischen Stifters. Umschrift unsicher.
+6b:6.3	אִינַּדַּב	נדב	AVip3ms	-	p	er stiftete	-
+6b:6.11	וְאִיקְּפֵד	ו/קפד	AC/Vip3ms	-	p	und er nahm Anstoß	Die Fassungen nennen verschiedene Personen nach dem Verb.
+6b:6.17	וְאִיקְּפֵד	ו/קפד	AC/Vip3ms	-	p	und er nahm Anstoß	Die Fassungen nennen verschiedene Personen nach dem Verb.
+6b:6.21	שַׁנְּיֻיהּ	שני	AVpp3mp/Sp3ms	-	p	sie verwendeten ihn anders	Die Synagogendiener sind Subjekt.
+6b:6.24	וְאִיקְּפֵד	ו/קפד	AC/Vip3ms	-	p	und er nahm Anstoß	Die Fassungen nennen verschiedene Personen nach dem Verb.
+6b:6.26	וְאִיקְּפֵד	ו/קפד	AC/Vip3ms	-	p	und er nahm Anstoß	Die Fassungen nennen verschiedene Personen nach dem Verb.
+6b:7.7	דְּאִיקְּפֵד	ד/קפד	ATr/Vip3ms	-	a	der Anstoß nahm	-
+6b:15.3	וּמַעֲרִיךְ	ו/ערך	HC/Vhrmsa	-	u	und jemand, der ein Wertgelübde ablegt	-
+7a:4.22	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+7a:6.9	דְּיָיתְבִי	ד/יתב	ATr/Vqrmpa	-	p	dass sie sitzen	Nachgestelltes Subjekt sind die Richter.
+7a:6.10	דַּיָּינֵי	דיין	ANcmpa	-	s	die Richter	Das ד gehört zum Stamm. Die Richter sind das Subjekt von דייתבי. Die Arachin-Liste nennt „Richter“ als Formvorschlag.
+7a:12.20	לַיפְסְדֵיהּ	פסד	AVai3ms/Sp3ms	-	p	er soll es ihm entziehen	In Verbindung mit ולא verneint. Der genaue Suffixbezug bleibt unsicher.
+7a:12.21	מִינֵּיהּ	מן	AR/Sp3ms	-	b	von ihm	Er ist derjenige, dem etwas entzogen würde.
+7a:13.17	הַוָּולָד	ה/ולד	HTd/Ncmsa	-	o	das Kind	-
+7a:14.13	מִ״גַּם״	מן/גם	HR/Ta	-	q	aus „auch“	-
+7a:16.16	הַוָּולָד	ה/ולד	HTd/Ncmsa	-	s	das Kind	-
+7a:16.31	דְּוָולָד	ד/ולד	ATr/Ncmsa	-	s	dass das Kind	Vergleichsangabe aus Maʾagarim 8652 mit וָלָד .
+7a:19.6	דְּוָולָד	ד/ולד	ATr/Ncmsa	-	s	dass das Kind	Vergleichsangabe aus Maʾagarim 8652 mit וָלָד .
+7a:20.7	פִּרְכּוּסֵי	פרכוס	HNcmpc	-	z	Zuckungen	-
+7a:20.12	דִּמְפַרְכֶּסֶת	ד/פרכס	ATr/Vprfsa	-	a	die zuckt	-
+7a:21.14	וּמְקָרְעִים	ו/קרע	HC/Vprmpa	-	p	und sie öffnen	-
+7a:21.19	הַוָּולָד	ה/ולד	HTd/Ncmsa	-	o	das Kind	-
+7b:3.8	דְּחַיּוּתָא	ד/חיותא	ATr/Ncfsd	-	g	des Lebens	חזקה דחיותא ist die Vermutung fortdauernden Lebens.
+7b:3.15	דְּחַיּוּתָא	ד/חיותא	ATr/Ncfsd	-	g	des Lebens	חזקה דחיותא ist die Vermutung fortdauernden Lebens.
+7b:9.13	גּוּפַיהּ	גוף	ANcmsc/Sp3ms	-	F	der Körper selbst	Die Analogie betrifft jeweils den Körper selbst.
+7b:9.17	גּוּפַיהּ	גוף	ANcmsc/Sp3ms	-	F	der Körper selbst	Die Analogie betrifft jeweils den Körper selbst.
+7b:17.16	מַעֲרִיךְ	ערך	HVhrmsa	-	p	legt den Gelübdewert fest	Der Handelnde übernimmt die Verpflichtung nach dem festgelegten Wertsatz.
+7b:20.6	מַעֲרִיךְ	ערך	HVhrmsa	-	p	legt den Gelübdewert fest	Der Handelnde übernimmt die Verpflichtung nach dem festgelegten Wertsatz.
+8b:4.12	תִּימְנֵי	מני	AVqi3fs	-	p	sie soll zählen	-
+8b:7.3	הַטּוֹעוֹת	ה/טעה	HTd/Vqrfpa	-	s	die Frauen, die sich verzählt haben	-
+9a:4.7	מְיַיתְּרָא	יתר	AVprfsa	-	p	sie ist voraus	Der Mond ist um die genannte Anzahl Tage voraus.
+9a:4.8	סֵיהֲרָא	סיהרא	ANcmsd	-	s	der Mond	Er ist um drei Tage voraus.
+9a:4.14	מְיַיתְּרָא	יתר	AVprfsa	-	p	sie ist voraus	Der Mond ist um die genannte Anzahl Tage voraus.
+9a:6.6	אִיתְחֲזוֹיֵי	חזי	AVic	-	I	sichtbar werden	Verstärkender Infinitiv vor איתחזי.
+9b:1.7	עִיבּוּר	עיבור	HNcmsc	-	s	die Einschaltung in ein	-
+9b:2.7	הָנֵף	הנף	HNcmsa	-	g	der Schwingung	יום הנף ist der Tag des Schwingens der Omergarbe.
+9b:2.15	הָנֵף	הנף	HNcmsa	-	g	der Schwingung	יום הנף ist der Tag des Schwingens der Omergarbe.
+9b:3.4	הָנֵף	הנף	HNcmsa	-	g	der Schwingung	יום הנף ist der Tag des Schwingens der Omergarbe.
+9b:5.6	מְעוּבָּרִין	עבר	HVPrmpa	-	o	volle Monate	Bezeichnet Monate mit einem zusätzlichen Tag.
+9b:8.5	הָנֵף	הנף	HNcmsa	-	g	der Schwingung	יום הנף ist der Tag des Schwingens der Omergarbe.
+9b:9.19	הָנֵף	הנף	HNcmsa	-	g	der Schwingung	יום הנף ist der Tag des Schwingens der Omergarbe.
+10a:1.4	אישתקד	אשתקד	AD	-	D	im vorigen Jahr	Klammerlesart ohne Konjunktion.
+10a:1.5	וְאִישְׁתָּקַד	ו/אשתקד	AC/D	-	D	und im vorigen Jahr	Vergleichsangabe aus Maʾagarim 3302 mit אֶשְׁתָּקַד .
+10b:3.7	אִיקַּדַּישׁ	קדש	AVPp3ms	-	p	er wurde geheiligt	-
+10b:4.7	וְאִיקַּדּוּשׁ	ו/קדש	AC/VPp3mp	-	p	und sie wurden geheiligt	-
+10b:10.16	חָלִיל	חליל	HNcmsa	-	y	Flöte	-
+10b:10.22	חָלִיל״	חליל	HNcmsa	-	q	Flöte	Erklärung der Benennung durch den süßen Klang.
+10b:11.8	דַּק	דק	HAamsa	-	y	dünn	-
+10b:11.17	הַמֶּלֶךְ	ה/מלך	HTd/Ncmsa	-	s	der König	Er gibt den Auftrag zur Vergoldung.
+10b:11.18	וְצִיפּוּהוּ	ו/צפה	HC/Vpp3cp/Sp3ms	-	p	und sie überzogen es	-
+10b:11.19	זָהָב	זהב	HNcmsa	-	b	mit Gold	Material des Überzugs.
+10b:11.26	צִפּוּיוֹ	ציפוי	HNcmsc/Sp3ms	-	o	seinen Überzug	-
+10b:11.41	וְנִפְגַּם	ו/פגם	HC/VNp3ms	-	p	und es wurde beschädigt	-
+10b:12.14	נִתְפַּגְּמָה	פגם	HVDp3fs	-	p	sie wurde beschädigt	-
+10b:13.7	וְנִתְפַּגְּמוּ	ו/פגם	HC/VDp3cp	-	p	und sie wurden beschädigt	-
+10b:13.18	מְמוֹרָק״	מרק	HVPrmsa	-	a	blank poliert	-
+10b:13.24	מוּצְהָב	צהב	HVHrmsa	-	a	goldglänzend	-
+10b:17.8	הִרְדַּוְלִים	הרדולים	HNcmsa	-	s	Wasserorgel	Levy führt הרדולים an. Jastrow liest הרדוליס. Das Prädikat steht im Singular.
+10b:17.13	הִרְדַּוְלִים	הרדולים	HNcmsa	-	Thema	Wasserorgel	Die Frage wiederholt den Instrumentennamen.
+10b:17.17	גּוּרְגְּדָנָא	גורגדנא	ANcmsd	-	A	Orgel	Erklärung zu הרדולים. Levy zu גורגנא verzeichnet die abweichende Druckform גורגדנא.
+11a:4.9	לְיוּחֲסִין	ל/יוחסין	HR/Ncmpa	-	b	für den Abstammungsnachweis	Vergleichsangabe aus Maʾagarim 13271 mit יחס HNcmpa.
+11a:5.10	לְיוּחֲסִין	ל/יוחסין	HR/Ncmpa	-	b	für den Abstammungsnachweis	Vergleichsangabe aus Maʾagarim 13271 mit יחס HNcmpa.
+11a:5.21	לְיוּחֲסִין	ל/יוחסין	HR/Ncmpa	-	b	für den Abstammungsnachweis	-
+11a:5.31	לְיוּחֲסִין	ל/יוחסין	HR/Ncmpa	-	b	für den Abstammungsnachweis	-
+11a:12.5	בְכׇל	ב/כל	HR/Ncmsc	-	q	an allem	-
+11a:12.9	טוּב	טוב	HNcmsc	-	q	Freude des	טוב לבב als Ausdruck der Herzensfreude.
+11a:16.7	יָשׂוֹר	שור	HVqi3ms	-	q	er leitet	Der Text kontrastiert ישור mit ישיר. Die genaue Wurzelzuordnung des zitierten Wortes ist unsicher.
+11a:16.8	בַּמַּשָּׂא	ב/משא	HR/Ncmsa	-	q	beim Vortrag	Das Chronikzitat wird auf die Leitung des Gesangs bezogen. Der Handelssinn von משא ומתן passt hier nicht.
+11a:16.14	יָשׂוֹר״	שור	HVqi3ms	-	q	er leitet	Der Text kontrastiert ישור mit ישיר. Die genaue Wurzelzuordnung des zitierten Wortes ist unsicher.
+11a:17.1	בִּלְוָוטֵי	בלווטי	ANp	-	S	Balwati	Vgl. Levy zu בלווטי für die Namenslesung in Arachin 11a.
+11b:3.11	בְּשֶׁלָּהֶם	ב/של	HR/R/Sp3mp	-	b	bei ihrem Dienst	-
+11b:3.13	בְּשֶׁלָּכֶם	ב/של	HR/R/Sp2mp	-	b	bei eurem Dienst	-
+11b:3.16	בְּשֶׁלָּהֶם	ב/של	HR/R/Sp3mp	-	b	bei ihrem Dienst	Vergleichsangabe aus Maʾagarim 32844 mit של HNcmsa.
+11b:4.22	זָר	זר	HAamsa	-	q	Fremder	-
+11b:4.32	דְּאוֹתָהּ	ד/אותה	ATr/Pdfs	-	g	für jenen	Die folgende עבודה bestimmt, für welchen Dienst der Betreffende fremd ist.
+11b:4.33	עֲבוֹדָה	עבודה	HNcfsa	-	B	Dienst	אותה bestimmt den betreffenden Dienst.
+11b:5.4	וּמְשׁוֹעֵר	ו/שער	HC/Vprmsa	-	s	und ein Torhüter	-
+11b:6.11	בְּהַגָּפַת	ב/הגפה	HR/Ncfsc	-	b	beim Schließen der	-
+11b:6.28	הַמְשׁוֹעֲרִים	ה/שער	HTd/Vprmpa	-	B	den Torhütern	-
+11b:11.17	דְּלִיקְרַב	ד/קרב	ATr/Vii3ms	-	p	sodass es dargebracht wird	Die Frage gilt dem Neumondsopfer.
+11b:13.18	דְּלִיקְרַיב	ד/קרב	ATr/Vii3ms	-	p	sodass es dargebracht wird	Die Frage gilt dem Neumondsopfer.
+11b:18.4	עֲבִידְתַּיהּ	עבידתא	ANcfsc/Sp3fs	-	F	seine Bewandtnis	מאי עבידתיה fragt nach dem Anlass des Gesangs.
+11b:19.21	דְּאִיתְרְמִיא	ד/רמי	ATr/Vip3fs	-	p	der sich zufällig ergab	Die Form bezieht sich auf שירה.
+11b:20.21	אִילְיָיא	אילייא	ANcmsd	-	y	ein Klagelied	Im Gegensatz zum regulären Gesang des Wochentages.
+12a:3.4	עֲבִידְתַּיהּ	עבידתא	ANcfsc/Sp3fs	-	F	seine Bewandtnis	מאי עבידתיה fragt nach dem Anlass des Gesangs.
+12a:4.17	דְּאַרְבְּעָה	ד/ארבע	ATr/Acmsa	-	D	vom vierten Tag	Mit בשבא der Mittwoch.
+12a:4.21	אִילְיָיא	אילייא	ANcmsd	-	y	ein Klagelied	Im Gegensatz zum regulären Gesang des Wochentages.
+12a:8.17	הָוְויָין	הוי	AVqrfpa	-	K	es sind	-
+12a:13.4	וּלְדִידָךְ	ו/ל/דיד	AC/R/R/Sp2ms	-	b	und deiner Ansicht nach	-
+12b:3.17	תְּמָנְיָא	תמניא	AAcmpa	-	z	acht	Vierhundert Jahre entsprechen acht Jubelperioden. Die Arachin-Liste nennt „acht“ als Formvorschlag.
+12b:3.18	יוֹבֵלֵי	יובל	ANcmpa	-	z	Jubelperioden	-
+12b:4.13	תְּמָנְיָא	תמניא	AAcmpa	-	z	acht	Die acht einzurechnenden Jahre verteilen sich auf acht Jubelperioden.
+12b:4.14	מִתְּמָנְיָא	מן/תמניא	AR/Acmpa	-	z	aus acht	Die Arachin-Liste nennt „vom achten“. Hier werden acht Jubelperioden gezählt.
+12b:4.15	יוֹבֵלֵי	יובל	ANcmpa	-	B	Jubelperioden	-
+12b:5.11	יוֹבֵלוֹת	יובל	HNcmpa	-	o	Jubelperioden	Vergleichsangabe aus Maʾagarim 13114 mit יובל HNcfpa.
+12b:5.42	הֻכְּתָה	נכה	HVHp3fs	-	q	sie wurde geschlagen	Im Zitat ist die Stadt das Subjekt.
+12b:6.15	הֻכְּתָה	נכה	HVHp3fs	-	q	sie wurde geschlagen	Im Zitat ist die Stadt das Subjekt.
+12b:7.7	יוֹבֵלֵי	יובל	ANcmpa	-	B	Jubelperioden	-
+12b:8.3	דְּאַגְלִינְהוּ	ד/גלי	ATr/Vap3ms/Sp3mp	-	p	in denen er sie verschleppte	Sanherib ist das Subjekt.
+13a:5.4	יוֹבֵלוֹת	יובל	HNcmpa	-	o	Jubelperioden	-
+13a:5.35	הֻכְּתָה	נכה	HVHp3fs	-	q	sie wurde geschlagen	Im Zitat ist die Stadt das Subjekt.
+13a:6.16	בַּרְנֵעַ	ברנע	HNp	-	N	Barnea	Zweiter Teil von Kadesch-Barnea.
+13a:7.14	עֲבוּר	עבר	AVqp3mp	-	p	sie überschritten	Objekt ist der Jordan. Die Schreibung mit Waw vor Resch ist auffällig.
+13a:7.21	תְּמָנַן	תמנן	AAcbpa	-	z	achtzig	-
+13a:7.22	נְכֵי	נכי	AR	-	F	abzüglich	-
+13a:7.36	כִּיבְּשׁוּ	כבש	HVpp3cp	-	p	sie eroberten	שבע gibt die Dauer in Jahren an.
+13a:8.7	כִּיבְּשׁוּ	כבש	HVpp3cp	-	p	sie eroberten	שבע gibt die Dauer in Jahren an.
+13a:8.20	הֻכְּתָה	נכה	HVHp3fs	-	q	sie wurde geschlagen	Im Zitat ist die Stadt das Subjekt.
+13b:1.1	הַמְבוּקָּרִים	ה/בקר	HTd/VPrmpa	-	a	die untersuchten	Bezug auf die Lämmer in der Kammer.
+13b:4.26	מַחְצְרִים	חצר	HVprmpa	-	p	sie blasen	Im Zitat über die Trompeten der Priester.
+13b:4.27	בַּחֲצוֹצְרוֹת״	ב/ה/חצוצרה	HR/Td/Ncfpa	-	b	mit den Trompeten	Die Arachin-Liste gibt das Instrument des Blasens an. Der Artikel ist in der Präposition enthalten.
+13b:10.12	דְּנֵבֶל	ד/נבל	ATr/Ncmsa	-	s	dass die Harfe	-
+13b:10.33	שׂבַע	שובע	HNcmsc	-	q	Fülle von	Der folgende Lesungsvorschlag deutet die Buchstaben als Zahl sieben.
+13b:10.34	שְׂמָחוֹת	שמחה	HNcfpa	-	g	Freuden	Die Arachin-Liste führt den Singular. Im Zitat steht der Plural.
+13b:15.20	קָטִין	קטין	AAamsa	-	y	hoch	Beschreibt die dünne Stimme der Jüngeren.
+13b:15.23	עָב	עב	HAamsa	-	y	tief	Gegensatz zum hohen Klang der Kinderstimmen.
+13b:15.24	קָלַיְיהוּ	קל	ANcmsc/Sp3mp	-	s	ihre Stimme	Die Arachin-Liste nennt „ihr Geräusch“. Im Vergleich der Sänger ist es die Stimmlage.
+13b:15.26	מְקַטְּטִי	קטט	AVprmpa	-	p	sie verzieren den Gesang	Der Vergleich betrifft die stimmliche Ausführung. Die genaue Art des Singens ist unsicher.
+13b:15.29	מְקַטְּטִי	קטט	AVprmpa	-	p	sie verzieren den Gesang	Der Vergleich betrifft die stimmliche Ausführung. Die genaue Art des Singens ist unsicher.
+13b:15.32	צֹעֲרֵי״	צער	HNcmpc	-	q	die Bedränger der	Wortspiel mit den jungen Sängern, die den Leviten durch ihre Stimme zusetzen. Vergleichsangabe aus Maʾagarim 27876 mit צער HVqr.
+13b:20.14	מַעֲרִיךְ	ערך	HVhrmsa	-	p	legt den Gelübdewert fest	Der Handelnde übernimmt die Verpflichtung nach dem festgelegten Wertsatz.
+14a:2.14	מַיְירֵי	ארי	AVarmsa	-	p	er spricht davon	Afel nach der lokalen Formtabelle zu Siegal S. 319.
+14a:3.14	מִקְדָּישׁ	קדש	AVqc	-	I	heilig sein	Der Infinitiv nimmt קדישי vorweg. Die Stammbestimmung ist unsicher.
+14a:3.16	דְּקַדִּישִׁי	ד/קדש	ATr/Vqsmpa	-	p	dass sie heilig sind	-
+14a:7.10	פּוֹדָן	פדה	HVqrmsa/Sp3fp	-	p	er löst sie aus	Das Suffix ן bezieht sich auf die zuvor genannten Gegenstände. Vergleichsangabe aus Maʾagarim 25115 mit פדי HVqrmsa.
+14a:7.13	בְּשׇׁוְויָן	ב/שווי	HR/Ncmsc/Sp3fp	-	d	zu ihrem Wert	-
+14a:8.12	בְּפַרְדֵּיסוֹת	ב/פרדס	HR/Ncmpc	-	R	in den Gärten von	-
+14a:8.13	סְבַסְטֵי	סבסטי	HNp	-	R	Sebaste	-
+14a:8.25	לְפַרְדֵּיסוֹת	ל/פרדס	HR/Ncmpa	-	b	für Gärten	-
+14a:13.6	אִילָנוֹתָיו	אילן	HNcmpc/Sp3ms	-	o	seine Bäume	-
+14a:16.11	אִילָנוֹתָיו	אילן	HNcmpc/Sp3ms	-	o	seine Bäume	-
+14a:17.7	וְלִיפְרְקוּ	ו/פרק	AC/Vii3mp	-	p	und sie sollen ausgelöst werden	-
+14b:6.5	טְרָשִׁין	טרש	HNcmpa	-	o	Felsboden	-
+14b:6.6	פּוֹדָן	פדה	HVqrmsa/Sp3fp	-	p	er löst sie aus	Das Suffix ן bezieht sich auf die zuvor genannten Gegenstände. Vergleichsangabe aus Maʾagarim 25115 mit פדי HVqrmsa.
+14b:6.7	בְּשׇׁוְויָן	ב/שווי	HR/Ncmsc/Sp3fp	-	d	zu ihrem Wert	-
+14b:8.2	טְרָשִׁין	טרש	HNcmpa	-	o	Felsboden	-
+14b:9.4	פּוֹדָן	פדה	HVqrmsa/Sp3fp	-	p	er löst sie aus	Das Suffix ן bezieht sich auf die zuvor genannten Gegenstände. Vergleichsangabe aus Maʾagarim 25115 mit פדי HVqrmsa.
+14b:11.6	פּוֹדָן	פדה	HVqrmsa/Sp3fp	-	p	er löst sie aus	Das Suffix ן bezieht sich auf die zuvor genannten Gegenstände.
+14b:11.7	בְּשׇׁוְויָן	ב/שווי	HR/Ncmsc/Sp3fp	-	d	zu ihrem Wert	-
+14b:11.12	וְלִיפְרְקוּהָ	ו/פרק	AC/Vqi3mp/Sp3fs	-	p	und man soll sie auslösen	Das Suffix steht im Singular trotz der Bäume im Plural. Bezug unsicher.
+14b:12.17	מִשִּׁיפּוּלָא	מן/שיפולא	AR/Ncmsd	-	R	vom Fuß des Baumes	-
+14b:13.4	שׇׁוְויוֹ	שווי	HNcmsc/Sp3ms	-	o	seinen Wert	-
+14b:13.26	מִכְסַת״	מכסה	HNcfsc	-	q	Maß von	Als einzelnes Zitatwort zur Berechnung des Wertes.
+14b:21.19	חוֹרִין״	חורין	HNcmpa	-	F	frei	Rechtsstatus in Verbindung mit בן oder בת. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
+15a:9.13	סְאָתָן	סאה	HNcfsc/Sp3fp	-	s	ihr Maß	Das volle Maß steht für die Summe der Verfehlungen.
+15a:9.29	סִפְקוֹ	ספק	HNcmsc/Sp3ms	-	q	seiner Genüge	-
+15a:12.23	מִמֶּנוּ״	מן	HR/Sp1cp	-	q	als wir	Ausgangspunkt der Umdeutung des mehrdeutigen ממנו.
+15a:12.29	מִמֶּנוּ״	מן	HR/Sp1cp	-	q	als wir	Die verworfene Lesung nach אל תיקרי. Es folgt die Deutung „als er“.
+15a:14.7	נִיסּוּ	נסה	HVpp3cp	-	p	sie stellten auf die Probe	Vergleichsangabe aus Maʾagarim 20474 mit נסי HVpp3cp.
+15a:19.4	וּבִרְפִידִים	ו/ב/רפידים	HC/R/Np	-	R	und in Refidim	Vergleichsangabe aus Maʾagarim 31373 mit ו/ב/רפידים HC/R/Ncmsa.
+15a:19.8	מָרָתָה	מרה	HNp/Sd	-	R	nach Mara	-
+15b:2.11	סִיר	סיר	HNcmsc	-	q	Topf des	-
+15b:7.23	לַחֲלוּטִין	ל/חלוטין	HR/Ncmpa	-	d	für immer	Als Übersetzungsäquivalent zu לצמיתת.
+15b:17.20	חֲלָקוֹת	חלק	HAafpa	-	q	glatte	-
+15b:19.13	עֲוֹנִי	עוון	HNcmsc/Sp1cs	-	q	meine Schuld	-
+15b:21.8	לַמְסַפְּרוֹ	ל/ספר	HR/Vprmsc/Sp3ms	-	o	den, der es erzählt	Erster der drei von der üblen Nachrede Betroffenen.
+15b:22.23	מְמִיתָה	מות	HVhrfsa	-	p	tötet	Die Zunge ist Subjekt. Beim zweiten Vorkommen mit אינה אלא eingeschränkt.
+15b:22.35	מְמִיתָה	מות	HVhrfsa	-	p	tötet	Die Zunge ist Subjekt. Beim zweiten Vorkommen mit אינה אלא eingeschränkt.
+15b:27.5	דְּמִיתְאַמְרָא	ד/אמר	ATr/Virfsa	-	a	die gesagt wird	-
+15b:27.17	חוּצְפָּא	חוצפא	ANcfsd	-	y	Unverschämtheit	-
+16a:1.7	דְּמִיתְאַמְרָא	ד/אמר	ATr/Virfsa	-	a	die gesagt wird	-
+16a:2.15	תֵּחָשֵׁב	חשב	HVNi3fs	-	q	sie wird angerechnet	-
+16a:2.29	נִיבָרְכֵיהּ	ברך	AVpi3ms/Sp3ms	-	p	er möge ihn segnen	רחמנא ist das Subjekt.
+16a:2.30	לִפְלָנְיָא	ל/פלניא	AR/Ncmsd	-	o	den und den	ל markiert den Begünstigten des Segens und nimmt das Objektsuffix wieder auf. Die Arachin-Liste nennt „dem und dem“ als Formvorschlag.
+16a:4.26	מְקַיְּימַתְּ	קיים	AVprmsa	2ms	p	du befolgst	Frage an den Kranken nach der Befolgung der Regel.
+16a:4.48	קַיֵּימְתַּהּ	קיים	AVpp1cs/Sp3fs	-	p	ich hätte sie befolgt	Antwort auf die Frage. Der vorausgehende Bedingungssatz bezieht sich auf die Kenntnis der Regel.
+16a:5.32	צָרוּת	צרות	HNcfsc	-	B	Engherzigkeit des	צרות העין bedeutet Missgunst.
+16a:12.2	צָרוּת	צרות	HNcfsc	-	B	Engherzigkeit des	צרות העין bedeutet Missgunst.
+16a:14.19	מכפרת	כפר	HVprfsa	-	p	sie sühnt	Klammerlesart im Femininum neben מכפר.
+16a:15.18	מְעִיל	מעיל	HNcmsa	-	s	das Obergewand	-
+16a:17.20	מְעִיל	מעיל	HNcmsa	-	s	das Obergewand	-
+16a:18.14	בַּקׇּרְבָּנוֹת	ב/ה/קרבן	HR/Td/Ncmpa	-	b	bei den Opfern	-
+16b:3.22	פַּטִּיט	פטיט	HNcmsa	-	g	eines Schwätzers	Vgl. Jastrow zu פטיט für die Wortwiederholung.
+16b:3.28	פַּטִּיט	פטיט	HNcmsa	-	g	eines Zwitscherers	Die zweite Verwendung des Wortspiels bezieht sich auf den Vogel.
+16b:4.12	יִסְטְרֶנּוּ	סטר	HVqi3ms/Sp3ms	-	p	er soll ihn ohrfeigen	Mit לא verneint. Vergleichsangabe aus Maʾagarim 21739 mit סטר HVqi3mp.
+16b:5.24	מִשְׁתַּנִּים	שנה	HVtrmpa	-	p	sie verändern sich	פניו bezieht sich auf die Gesichtsfarbe des Beschämten.
+16b:7.11	שֶׁהַרְבֵּה	ש/הרבה	HTr/D	-	z	dass viele	Vergleichsangabe aus Maʾagarim 8403 mit ש/הרבה HTr/Ncfsa.
+16b:7.12	פְּעָמִים	פעם	HNcfpa	-	D	Male	הרבה פעמים gibt die Häufigkeit an.
+16b:8.19	מוֹדֵית	ידי	AVarmsa	2ms	p	du räumst ein	-
+16b:8.20	דַּעֲנָוָה	ד/ענווה	ATr/Ncfsa	-	s	dass Demut	Die Arachin-Liste nennt Demut. Sie ist Subjekt des Vergleichs mit עדיפא.
+16b:9.31	דְּתוּ	ד/תו	ATr/D	-	d	dass weiterhin	Mit לא zusammen „dass nicht mehr“.
+16b:9.58	יְדַאי	יד	ANcfdc/Sp1cs	-	F	durch mich	Mit על als Angabe des Verursachers.
+16b:11.17	נַעֲוַת	עוה	HVNrfsc	-	q	einer verkehrten	Im Zitat בן נעוות המרדות. Die Form wird auch nominal verstanden.
+16b:14.15	שֶׁיַּפְשִׁלוּ	ש/פשל	HTr/Vhi3mp	-	p	bis sie zurückwerfen	-
+16b:15.7	בְּהַפְשָׁלַת	ב/הפשלה	HR/Ncfsc	-	b	beim Zurückwerfen der	-
+16b:20.7	וְאִתּוֹ	ו/את	HC/R/Sp3ms	-	q	und mit ihm	-
+16b:23.14	לְמִישְׁדְּיַיהּוֹ	ל/שדי	AR/Vqc/Sp3mp	-	I	sie wegzuwerfen	-
+17a:13.2	הֶשֵּׂג	השג	HNcmsc	-	Thema	das Vermögen der	השג יד meint die verfügbaren Mittel. Vergleichsangabe aus Maʾagarim 311265 mit השג HNcmsa.
+17a:14.7	הֶשֵּׂג	השג	HNcmsc	-	Thema	das Vermögen der	השג יד meint die verfügbaren Mittel. Vergleichsangabe aus Maʾagarim 311265 mit השג HNcmsa.
+17a:16.2	בַּקׇּרְבָּנוֹת	ב/ה/קרבן	HR/Td/Ncmpa	-	b	bei den Opfern	-
+17b:2.5	וְאִיתְרַבּוֹ	ו/רבי	AC/Vip3mp	-	p	und sie wurden einbezogen	-
+17b:2.6	אִיתְרַבּוֹ	רבי	AVip3mp	-	p	sie wurden einbezogen	-
+17b:9.24	בְּמָכוּתוֹ	ב/מכות	HR/Ncfsc/Sp3ms	-	d	in seiner Armut	Von מך, arm. Der Fall betrifft Armut von Anfang bis Ende.
+18a:1.13	נִתְפַּתֵּחַ	פתח	HVDp3ms	-	p	er wurde wieder sehend	-
+18a:3.30	עֵידָיו	עד	HNcmpc/Sp3ms	-	o	seine Zeugen	Vergleichsangabe aus Maʾagarim 23182 mit עוד HVq.
+18a:4.12	עֵידָיו	עד	HNcmpc/Sp3ms	-	o	seine Zeugen	Vergleichsangabe aus Maʾagarim 23182 mit עוד HVq.
+18a:7.11	כְּשֶׁהָיְתָה	כ/ש/היה	HR/Tr/Vqp3fs	-	D	als sie war	-
+18a:11.5	הִקַּשְׁיתָּ	קשש	HVhp2ms	-	p	du hast gleichgesetzt	Vergleich zwischen Geldwert und Gelübdewert. Wurzelansatz unsicher.
+18b:2.14	וְ״רִאשׁוֹן״	ו/ראשון	HC/Aomsa	-	q	und „erster“	-
+18b:2.16	שְׁבִיעִי״	שביעי	HAomsa	-	q	siebter	-
+18b:3.23	הִילְכָּךְ	הילכך	AD	-	d	daher	Die Arachin-Liste nennt „daher“. Das Adverb leitet die Folgerung ein.
+18b:3.24	אִישְׁתְּקִלוּ	שקל	AVip3mp	-	p	sie wiegen einander auf	-
+19a:2.5	מִיזַּקְנָא	זקן	AVirfsa	-	p	sie alt wird	-
+19a:2.7	אַתִּילְּתָא	על/תילתא	AR/Ncmsd	-	b	auf einem Drittel	Bruchteil des bisherigen Werts.
+19a:2.13	אַתִּילְּתָא	על/תילתא	AR/Ncmsd	-	b	auf einem Drittel	Bruchteil des bisherigen Werts.
+19a:2.20	פָּאחָא	פחא	ANcmsd	-	y	ein Hindernis	Wörtlich eine Falle. Vgl. Jastrow und Levy zum Sprichwort in Arachin 19a.
+19a:2.24	סִימָא	סימא	ANcmsd	-	y	ein Schatz	Gegenstück zur Falle im ersten Teil des Sprichworts.
+19a:7.1	כִּרְחָבָה	כ/רחבה	AR/Np	-	Vergleich	wie Rachawa	-
+19a:7.6	כּוֹפְרָא	כופרא	ANcmsd	-	o	Pech	Die Ware wird örtlich nach Gewicht verkauft. Vgl. Jastrow zu כופרא.
+19a:7.15	דִּתְקֵל	ד/תקל	ATr/Vqp3ms	-	a	der wiegt	-
+19a:8.21	בְּטִיל	בטל	AVqsmsa	-	p	ist aufgehoben	-
+19a:10.20	יַרְמַטְיָא	ירמטיא	HNp	-	g	Jarmatja	-
+19a:10.26	לִירוּשָׁלַיִם	ל/ירושלים	HR/Np	-	R	nach Jerusalem	-
+19a:11.10	נִכְפָּף	כפף	HVNrmsa	-	a	der sich biegen lässt	Durch שאינו verneint.
+19a:11.16	הַנִּכְפָּף	ה/כפף	HTd/VNrmsa	-	a	der sich biegen lässt	-
+19a:11.26	נִכְפָּף	כפף	HVNrmsa	-	a	der sich biegen lässt	Durch שאינו verneint.
+19a:13.23	לְטַפּוֹיֵי	ל/טפי	AR/Vpc	-	I	um hinzuzufügen	-
+19a:13.32	לְטַפּוֹיֵי	ל/טפי	AR/Vpc	-	I	um hinzuzufügen	-
+19a:14.3	עוֹמְדֵי״	עומד	HNcmsc/Sp1cs	-	q	meine Standhöhe	Zitierte Form eines Gelübdes.
+19b:2.22	הָאַצִּיל	ה/אציל	HTd/Ncmsa	-	B	den Ellenbogen	Jastrow zu אציל liest Ellenbogen, Levy an dieser Stelle Achsel. Die Abgrenzung bleibt umstritten.
+19b:4.28	יָמוֹדּוּ	מדד	HVqi3mp	-	p	sie sollen messen	-
+19b:5.3	הָאַצִּיל	ה/אציל	HTd/Ncmsa	-	B	den Ellenbogen	Jastrow zu אציל liest Ellenbogen, Levy an dieser Stelle Achsel. Die Abgrenzung bleibt umstritten.
+19b:6.23	קִיבּוֹרִית	קיבורת	HNcfsa	-	y	der Oberarm	Vergleichsangabe aus Maʾagarim 28291 mit קִבֹּרֶת .
+19b:7.2	קִיבּוּרִית	קיבורת	HNcfsa	-	y	der Oberarm	Vergleichsangabe aus Maʾagarim 28291 mit קִבֹּרֶת .
+19b:7.3	כּוּלַּהּ	כל	HNcmsc/Sp3fs	-	a	der ganze	Bezieht sich auf den Oberarm קיבורית.
+19b:11.10	מֵהָאַרְכּוּבָּה	מן/ה/ארכובה	HR/Td/Ncfsa	-	b	vom Knie	-
+19b:12.22	דְּ״מֵעַל״	ד/מן/על	ATr/R/R	-	q	von „oberhalb“	-
+19b:15.12	שְׁבִיחַ	שביח	AAamsa	-	y	an Wert gestiegen	-
+19b:17.8	דְּמֵי	דמים	HNcmpc/Sp1cs	-	s	mein Geldwert	In der Gelübdeformel דמי עלי verpflichtet sich der Sprecher zum eigenen Schätzwert. Trotz der Punktierung דְּמֵי ist der Bezug auf die erste Person aus dem Satz erschlossen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+19b:18.12	דְּמֵי	דמים	HNcmpc/Sp1cs	-	s	mein Geldwert	דמי עלי bezeichnet das Gelübde über den eigenen Schätzwert. Der Bezug auf die erste Person ist trotz der Punktierung דְּמֵי aus dem Zusammenhang erschlossen. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+19b:18.17	דְּמֵי	דמים	HNcmpc/Sp1cs	-	s	mein Geldwert	In der Gelübdeformel דמי עלי verpflichtet sich der Sprecher zum eigenen Schätzwert. Trotz der Punktierung דְּמֵי ist der Bezug auf die erste Person aus dem Satz erschlossen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+19b:19.2	דְּמֵי	דמים	HNcmpc/Sp1cs	-	s	mein Geldwert	In der Gelübdeformel דמי עלי verpflichtet sich der Sprecher zum eigenen Schätzwert. Trotz der Punktierung דְּמֵי ist der Bezug auf die erste Person aus dem Satz erschlossen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+19b:19.8	דְּמֵי	דמים	HNcmpc/Sp1cs	-	s	mein Geldwert	In der Gelübdeformel דמי עלי verpflichtet sich der Sprecher zum eigenen Schätzwert. Trotz der Punktierung דְּמֵי ist der Bezug auf die erste Person aus dem Satz erschlossen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+20a:1.8	דִּבְזֶה	ד/ב/זה	ATr/R/Pdms	-	d	dass in dieser	בזה אחר זה bedeutet nacheinander. Vergleichsangabe aus Maʾagarim 8887 mit ד/ב/זה ATr/R/Ncfsa.
+20a:2.5	דִּבְזֶה	ד/ב/זה	ATr/R/Pdms	-	d	dass in dieser	בזה אחר זה bedeutet nacheinander.
+20a:2.34	כְּזֶה	כ/זה	HR/Pdms	-	Vergleich	wie dieser	זה אחר זה bezeichnet die zeitliche Abfolge. Vergleichsangabe aus Maʾagarim 8887 mit כ/זה HR/Ncfsa.
+20a:3.7	כְּזֶה	כ/זה	HR/Pdms	-	Vergleich	wie dieser	זה אחר זה bezeichnet die zeitliche Abfolge.
+20a:16.12	דָּמֶיהָ	דמים	HNcmpc/Sp3fs	-	o	ihren Gegenwert	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+20a:17.11	דָּמֶיהָ	דמים	HNcmpc/Sp3fs	-	o	ihren Gegenwert	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+20a:19.33	דְּמֵי	דמים	HNcmpc	-	q	„Wert von“	דמי wird als Bestandteil einer Gelübdeformel zitiert. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+20a:21.7	וכו׳	ו/כולי	HC/T	-	x	und so weiter	Abkürzung einer Fortsetzung.
+20a:24.6	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+20a:24.7	חֶצְיִי	חצי	HNcmsc/Sp1cs	-	g	meiner Hälfte	-
+20a:24.10	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+20a:30.11	אוֹרְחֵיהּ	אורחא	ANcmsc/Sp3ms	-	y	seine Gewohnheit	Gemeint ist das übliche Verhalten eines Spenders.
+20a:30.12	לְאִיתְנַדּוֹבֵי	ל/נדב	AR/VPc	-	I	freiwillig zu geloben	-
+20a:30.16	לְאִיתְנַדּוֹבֵי	ל/נדב	AR/VPc	-	I	freiwillig zu geloben	-
+20b:1.7	אִישְׁתַּעְבּוּד	שעבד	AVPp3mp	-	p	sie haften	נכסי bezeichnet das haftende Vermögen. Die Schreibung der Pluralendung ist ungewöhnlich.
+20b:1.15	אִישְׁתַּעְבּוֹדֵי	שעבד	AVPc	-	I	haften	Verstärkender Infinitiv vor אישתעבוד.
+20b:1.16	אִישְׁתַּעְבּוּד	שעבד	AVPp3mp	-	p	sie haften	נכסי bezeichnet das haftende Vermögen. Die Schreibung der Pluralendung ist ungewöhnlich.
+20b:3.11	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+20b:5.2	אַלִּימָא	אלים	AAafsa	-	y	stärker	Die Vergleichsgröße folgt mit מן.
+20b:5.6	דְּמֵי״	דמים	HNcmpc	-	q	„Wert von“	דמי wird als Bestandteil einer Gelübdeformel zitiert. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+20b:5.10	דְּמֵי״	דמים	HNcmpc	-	q	„Wert von“	דמי wird als Bestandteil einer Gelübdeformel zitiert. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+20b:6.4	דְּמֵי״	דמים	HNcmpc	-	q	„Wert von“	דמי wird als Bestandteil einer Gelübdeformel zitiert. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+20b:6.8	דְּמֵי״	דמים	HNcmpc	-	q	„Wert von“	דמי wird als Bestandteil einer Gelübdeformel zitiert. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+20b:6.11	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+20b:7.4	דְּמֵי״	דמים	HNcmpc	-	q	„Wert von“	דמי wird als Bestandteil einer Gelübdeformel zitiert. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+20b:7.7	יִקְדַּישׁ	קדש	HVqi3ms	-	p	er soll heilig werden	Der Ochse wird seinem Wert nach geweiht. Vergleichsangabe aus Maʾagarim 28422 mit קדשׁ HVqi.
+20b:10.19	נְתָצוֹ	נתץ	HVqp3ms/Sp3ms	-	p	er riss es ab	Vergleichsangabe aus Maʾagarim 21179 mit נתץ HVqp3ms.
+21a:10.3	דְּאַקְדְּמַיהּ	ד/קדם	ATr/Vap3ms/Sp3ms	-	p	dass er ihm den Vorzug gab	קרא ist das Subjekt.
+21a:11.16	וַאֲשָׁמוֹ	ו/אשם	HC/Ncmsc/Sp3ms	-	s	und sein Schuldopfer	Parallel zum vorangehenden Sündopfer.
+21a:11.17	עֹיכַבְתּוֹ	עכב	HVpp3fs/Sp3ms	-	p	es hinderte ihn	Die Punktierung mit zusätzlichem Cholam ist ungewöhnlich. Die beiden Satzglieder sind parallel gebaut.
+21a:11.20	עֹיכַבְתּוֹ	עכב	HVpp3fs/Sp3ms	-	p	es hinderte ihn	Die Punktierung mit zusätzlichem Cholam ist ungewöhnlich. Die beiden Satzglieder sind parallel gebaut.
+21a:14.13	מִדְּחַבְרֵיהּ	מן/ד/חבר	AR/Tr/Ncmsc/Sp3ms	-	b	von dem seines Mitmenschen	-
+21b:3.9	דְּאִירַצִּי	ד/רצי	ATr/Vip3ms	-	p	dass er zustimmte	-
+21b:9.4	כּוֹפִין	כפה	HVqrmpa	-	p	man zwingt	-
+21b:9.14	מוֹדָעֵיהּ	מודעא	ANcfsc/Sp3ms	-	s	sein vorheriger Widerruf	Die Erklärung betrifft den erzwungenen Scheidebrief.
+21b:9.15	מוֹדָעָא	מודעא	ANcfsd	-	y	ein gültiger Vorbehalt	Die Arachin-Liste nennt „Einwand“. Gefragt wird nach der Wirkung der vorherigen Erklärung.
+21b:10.3	דְּעַשְּׂאוּהּ	ד/עשה	HTr/Vpp3cp/Sp3ms	-	p	dass sie ihn zwangen	עשו im Sinn von nötigen.
+21b:11.12	לְמוֹדָעֵיהּ	ל/מודעא	AR/Ncfsc/Sp3ms	-	o	seinen vorherigen Widerruf	-
+21b:14.27	סַיְּירוּ	סייר	AVpv2mp	-	p	besichtigt	Aufforderung an die Arbeiter zur Prüfung des Grundstücks.
+21b:14.33	דְּנִידְּכַר	ד/דכר	ATr/Vii3ms	-	p	damit er sich erinnert	-
+21b:14.37	נִישַׁיְּילִינְהוּ	שאל	AVpi1cs/Sp3mp	-	p	ich will sie befragen	-
+22a:2.27	דִּיתוֹמִים	ד/יתום	ATr/Ncmpa	-	g	der Waisen	-
+22a:2.32	דִּיתוֹמִים	ד/יתום	ATr/Ncmpa	-	g	der Waisen	-
+22a:4.9	טָאבֵי	טב	AAampa	-	a	tüchtige	Verstärkt קולפי, die Schläge.
+22a:5.16	תְּמָנֵיסַר	תמניסר	AAcmpa	-	z	achtzehn	-
+22a:9.25	מַפְסְדָא	פסד	AVarfsa	-	p	sie verursacht einen Verlust	Unterhaltsanspruch der Witwe gegen den Nachlass.
+22a:9.31	מַרְוְוחִינַן	רוח	AVarmpa	1cp	p	wir erzielen einen Gewinn	-
+22a:9.34	מַרְוְוחִינַן	רוח	AVarmpa	1cp	p	wir erzielen einen Gewinn	-
+22a:11.3	אִיזְדְּקוֹקֵי	זקק	AVic	-	I	sich damit befassen	Der Infinitiv hebt das folgende verneinte Verb hervor.
+22a:11.9	דְּאִיזְדַּקְקִינַן	ד/זקק	ATr/Vip1cp	-	p	dass wir uns damit befasst haben	-
+22a:21.3	כתובתה	כתובה	HNcfsc/Sp3fs	-	o	ihre Ketubba	Unpunktierte Fassung neben כתובה.
+22a:22.8	דְּקָמַפְסְדָא	ד/קא/פסד	ATr/T/Varfsa	-	a	die einen Verlust verursacht	Die Unterhaltskosten werden dem Nachlass entnommen.
+22a:24.24	שִׁיבְקַיְיהוּ״	שבקא	ANcmpc/Sp3mp	-	B	ihren Erblassern	Vgl. Jastrow zu שבקא für den Ausspruch über die Erben.
+22a:26.9	שַׁמְּתוּהּ	שמת	AVpp3mp/Sp3ms	-	p	sie belegten ihn mit dem Bann	-
+22a:26.10	וּמִית	ו/מות	AC/Vqp3ms	-	p	und er starb	Die Aussage wechselt vom Plural der Bannenden zum gebannten Mann. Die Arachin-Liste nennt „starb“ als Formvorschlag.
+22a:26.11	בְּשַׁמְתֵּיהּ	ב/שמתא	AR/Ncfsc/Sp3ms	-	d	während seines Banns	Der Bann bestand beim Tod noch fort. Das Präfix ב leitet die Umstandsangabe ein. Die Arachin-Liste nennt „er bannte ihn“ als Formvorschlag.
+22a:27.3	דְּשַׁמְּתוּהּ	ד/שמת	ATr/Vpp3mp/Sp3ms	-	p	dass sie ihn mit dem Bann belegten	-
+22a:27.4	וּמִית	ו/מות	AC/Vqp3ms	-	p	und er starb	Die Aussage wechselt vom Plural der Bannenden zum gebannten Mann. Die Arachin-Liste nennt „starb“ als Formvorschlag.
+22a:27.5	בְּשַׁמְתֵּיהּ	ב/שמתא	AR/Ncfsc/Sp3ms	-	d	während seines Banns	Der Bann bestand beim Tod noch fort. Das Präfix ב leitet die Umstandsangabe ein. Die Arachin-Liste nennt „er bannte ihn“ als Formvorschlag.
+22b:4.4	לִינְטַר	נטר	AVqi3ms	-	p	er soll warten	עד דגדלי begrenzt die Wartezeit.
+22b:7.14	לִינְטַר	נטר	AVqi3ms	-	p	er soll warten	עד דגדלי begrenzt die Wartezeit.
+22b:13.5	אִזְדְּקוֹקֵי	זקק	AVic	-	I	sich damit befassen	Der Infinitiv hebt das folgende verneinte Verb hervor.
+23a:11.11	עַצְרִי	עצרי	ANp	-	N	Azri	-
+23a:11.31	דְּלִיגָרֵשׁ	ד/גרש	ATr/Vpi3ms	-	p	dass er sich scheiden lasse	-
+23a:11.33	וְתִיתְבַּע	ו/תבע	AC/Vqi3fs	-	p	und sie soll einfordern	Objekt ist die Ketubba.
+23a:11.36	וְלַהְדְּרַהּ	ו/הדר	AC/Vai3ms/Sp3fs	-	p	und er soll sie zurücknehmen	Bezug auf die Frau nach Einziehung der Ketubba.
+23a:11.37	מִיהֲדָרי	הדר	AVac	-	I	wieder zurücknehmen	Verstärkender Ausdruck nach ולהדרה. Die Endung ist ungewöhnlich und die Formenbestimmung unsicher.
+23b:1.1	קַבְּלָן	קבלן	HNcmsa	-	y	selbstschuldnerischer Bürge	-
+23b:1.6	קַבְּלָן	קבלן	HNcmsa	-	Thema	selbstschuldnerischer Bürge	-
+23b:3.8	קַבְּלָן	קבלן	HNcmsa	-	Thema	selbstschuldnerischer Bürge	-
+23b:5.6	גרשה	גרש	AVpp3ms/Sp3fs	-	p	er entließ sie	Unpunktierte Klammerlesart vor מגרשה. Der Anschluss an קא ist unsicher.
+23b:5.28	נִיחַשֵּׁיב	חשב	AVpi3ms	-	p	er soll aufzählen	Vergleich des Lehrers mit einem Händler.
+24a:5.13	דְּמֹשֵׁיל	ד/שאל	ATr/Varmsa	-	a	der ausleiht	ליה bezeichnet den Empfänger.
+24a:7.15	זבין	זבן	AVqp3ms	-	p	er verkaufte	Variante zu מזבין. Bei der unpunktierten Kurzform ist auch die Deutung als Partizip möglich.
+24a:10.16	הַהֶקְדֵּישׁוֹת	ה/הקדש	HTd/Ncmpa	-	g	der Weihgaben	-
+24b:1.7	קָהָדְרָא	קא/הדר	AT/Vqrfsa	-	p	sie fällt zurück	Die Frage betrifft die Rückkehr des Feldes zu seinen Eigentümern.
+24b:3.11	שֶׁאַחַר	ש/אחר	HTr/R	-	a	das nach	-
+24b:9.25	שְׁנַת	שנה	HNcfsc	-	c	das Jahr des	-
+25a:8.16	מְעֻבֶּה	עבה	HVPrmsa	-	y	dicht gesät	Vergleichsangabe aus Maʾagarim 22910 mit עבי HVPrfsa.
+25a:8.18	מֵידֵק	דקק	AVarmsa	-	y	dünn gesät	Gegensatz zu מעובה. Die Formbestimmung ist unsicher.
+25a:12.7	נְגָאנֵי	נגאנא	ANcmpc	-	y	Senken des	Gegensatz zu den Rücken des Geländes. Vgl. Levy zu נגאנא.
+25a:12.10	שִׁידְרֵי	שידרא	ANcmpc	-	y	Rücken des	-
+25a:15.12	הֲרֵינוּ	הרי	HT/Sp1cp	-	h	wir sind bereit	-
+25b:8.18	מוֹקְמָה	קום	AVarfsa	-	p	sie erhält es	Die Frage ist, ob eine Tochter dem Vater das Feld erhalten kann.
+25b:8.31	מוֹקְמָה	קום	AVarfsa	-	p	sie erhält es	Die Frage ist, ob eine Tochter dem Vater das Feld erhalten kann.
+25b:12.12	גֵּירָעוֹן	גירעון	HNcmsa	-	g	des Abzugs	בת גירעון bezeichnet die Möglichkeit eines Preisabzugs. Vergleichsangabe aus Maʾagarim 6399 mit גרעון HNcmsa.
+25b:12.16	גֵּירָעוֹן	גירעון	HNcmsa	-	g	des Abzugs	בת גירעון bezeichnet die Möglichkeit eines Preisabzugs. Vergleichsangabe aus Maʾagarim 6399 mit גרעון HNcmsa.
+26a:8.22	לְמִיפְרְקַהּ	ל/פרק	AR/Vqc/Sp3fs	-	I	es auszulösen	Das Suffix verweist auf das Feld.
+26a:9.5	תִּיפְרוֹק	פרק	AVqi3fs	-	p	sie soll ausgelöst werden	Verneint durch לא. Die aktive Form mit Bezug auf das Grundstück ist unsicher.
+26a:14.15	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+26a:15.12	תִּיפְרוֹק	פרק	AVqi3fs	-	p	sie soll ausgelöst werden	Verneint durch לא. Die aktive Form mit Bezug auf das Grundstück ist unsicher.
+26a:15.13	כְּלָל	כלל	AD	-	d	überhaupt	Verstärkt לא vor dem Verb.
+26b:5.22	לְמִיפְרְקַהּ	ל/פרק	AR/Vqc/Sp3fs	-	I	es auszulösen	Das Suffix verweist auf das Feld.
+26b:5.27	תִּיפְרוֹק	פרק	AVqi3fs	-	p	sie soll ausgelöst werden	Verneint durch לא. Die aktive Form mit Bezug auf das Grundstück ist unsicher.
+26b:9.7	קָיָהֲבִי	קא/יהב	AT/Vqrmpa	-	p	sie zahlen	בעלים ist das Subjekt.
+26b:9.8	בְּעָלִים	בעל	HNcmpa	-	s	die Eigentümer	Die Arachin-Liste nennt die Eigentümer. Sie leisten die Zahlung.
+26b:9.9	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+26b:9.14	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Arachin-Liste nennt „Blut“ als Formvorschlag.
+26b:9.16	בִּידַיְהוּ	ב/יד	AR/Ncfdc/Sp3mp	-	R	in ihren Händen	-
+26b:10.12	תִּיפְרוֹק	פרק	AVqi3fs	-	p	sie soll ausgelöst werden	Verneint durch לא. Die aktive Form mit Bezug auf das Grundstück ist unsicher.
+26b:10.13	כְּלָל	כלל	AD	-	d	überhaupt	Mit לא wird die Möglichkeit der Auslösung insgesamt verneint.
+27a:1.3	אַשְׁכֻּחַ	שכח	AVap3mp	-	p	sie fanden	Subjekt sind die Schriftausleger, deren Auslegung folgt.
+27a:1.4	וּדְרֻשׁי	ו/דרש	AC/Vqp3mp	-	p	und sie legten aus	Ungewöhnliche Schreibung mit Schluss-Jod.
+27a:2.10	מִדְּיִשְׂרָאֵל	מן/ד/ישראל	AR/Tr/Np	-	b	vom Fall Israels	-
+27b:12.3	רַוְוחָא	רווחא	ANcmsd	-	y	ein Gewinn	Die Ergänzung nennt jeweils den Begünstigten.
+27b:12.10	רַוְוחָא	רווחא	ANcmsd	-	y	ein Gewinn	Die Ergänzung nennt jeweils den Begünstigten.
+27b:12.14	תִּיפְרוֹק	פרק	AVqi3fs	-	p	sie soll einlösen	Die Hauptsumme soll zur vollen Auslösung reichen. Der Subjektbezug ist unsicher.
+27b:13.15	בַּחֲרִיקִין	ב/חריקא	AR/Ncmsc/Sp1cp	-	d	an unserer Stelle	Wörtliche Rede der Eigentümer. Vgl. Jastrow zu חריקא.
+27b:15.14	נִישּׁוֹם	שום	HVNp3ms	-	p	es wurde geschätzt	Die Frage ist, ob eine Schätzung durch drei Personen vorausging.
+27b:15.18	נִישּׁוֹם	שום	HVNp3ms	-	p	es wurde geschätzt	Die Frage ist, ob eine Schätzung durch drei Personen vorausging.
+27b:16.17	נִישּׁוֹם	שום	HVNp3ms	-	p	es wurde geschätzt	Die Frage ist, ob eine Schätzung durch drei Personen vorausging.
+27b:16.23	דְּנִישּׁוֹם	ד/שום	HTr/VNp3ms	-	p	dass es geschätzt wurde	Vergleichsangabe aus Maʾagarim 32271 mit שום HVNp3ms.
+27b:17.9	נִישּׁוֹם	שום	HVNp3ms	-	p	es wurde geschätzt	Die Frage ist, ob eine Schätzung durch drei Personen vorausging.
+27b:18.5	דְּנִישּׁוֹם	ד/שום	HTr/VNp3ms	-	p	dass es geschätzt wurde	Vergleichsangabe aus Maʾagarim 32271 mit שום HVNp3ms.
+27b:18.12	וְלִיתְנְיַהּ	ו/תני	AC/Vqi3ms/Sp3fs	-	p	und er soll sie lehren	Gemeint ist die Lehre unter den Erleichterungen des Hauses Schammai.
+27b:18.23	נִישּׁוֹם	שום	HVNp3ms	-	p	es wurde geschätzt	Die Frage ist, ob eine Schätzung durch drei Personen vorausging.
+27b:20.4	בַּחֲרִיקִין	ב/חריקא	AR/Ncmsc/Sp1cp	-	d	an unserer Stelle	Wörtliche Rede der Eigentümer. Vgl. Jastrow zu חריקא.
+28a:4.7	מוּחְרָמִין	חרם	HVHrmpa	-	p	sie sollen dem Bann verfallen	-
+28a:5.14	לַחְרֵים	חרם	AVai3ms	-	p	er soll dem Bann weihen	-
+28a:5.18	לַיחְרְמֵיהּ	חרם	AVai3ms/Sp3ms	-	p	er soll es dem Bann weihen	-
+28a:6.14	בְּדִיסְתּוּרָן	ב/דיסתורן	AR/Ncmsa	-	b	mit Pachtarbeit	Ersatz für eigenen Grundbesitz. Vgl. Jastrow zu דיסתורא. Die genaue Vertragsform ist unsicher.
+28a:6.26	לַיחְרְמִינְהוּ	חרם	AVai3ms/Sp3mp	-	p	er soll sie dem Bann weihen	-
+28a:14.8	שֶׁחֲרָמִין	ש/חרם	HTr/Ncmpa	-	s	weil die Bannweihen	-
+28a:14.15	מַחְרְמִי	חרם	AVarmpa	-	p	sie weihen dem Bann	-
+28a:14.24	לַיחְרְמֻי	חרם	AVai3mp	-	p	sie sollen dem Bann weihen	-
+28a:15.10	לַחְרֵים	חרם	AVai3ms	-	p	er soll dem Bann weihen	-
+28b:3.14	מִלְּבַד	מלבד	HR	-	q	außer	-
+28b:4.22	דְּחוּלְפָּנָא	ד/חולפנא	ATr/Np	-	g	von Chulfana	Personenname nach משמיה.
+28b:8.4	בִּילְוָטִי	בילוטי	ANp	-	N	Bilwati	-
+28b:8.10	וְלַיקֵּישׁ	ו/נקש	AC/Vai3ms	-	p	und er soll gleichsetzen	Bewegliches Gut wird mit Grundstücken verglichen. Die Wurzelzuordnung bleibt unsicher.
+28b:8.11	מִטַּלְטְלֵי	מטלטלין	ANcmpa	-	o	bewegliches Gut	Das מ ist Bestandteil der Bezeichnung für bewegliche Güter. Gegenbegriff zu Grundstücken. Die Arachin-Liste nennt „bewegliches Gut“ als Formvorschlag.
+29a:1.4	חֶרְמֵי	חרם	HNcmpc	-	Thema	die Bannweihen der	-
+29a:1.9	וְנִותָּנִין	ו/נתן	HC/VNrmpa	-	p	und sie werden gegeben	Die Schreibung mit Waw vor dem Taw ist ungewöhnlich.
+29a:10.7	נֵפֵיךְ	הפך	AVqi1cp	-	p	wir sollten umkehren	Gegenvorschlag zur Angleichung von Mischna und Baraita.
+29a:10.27	וְתָנֵיתוּ	ו/תני	AC/Vqp2mp	-	p	und ihr lehrtet	-
+29a:11.3	דְּאַחְרְמִינְהוּ	ד/חרם	ATr/Vap3ms/Sp3mp	-	a	der sie dem Bann weihte	Das Suffix nimmt das Vermögen vorweg.
+29a:17.8	חֲרָמִין	חרם	HNcmpa	-	g	der Bannweihen	-
+29a:19.14	דְּחוּצָה	ד/חוץ	ATr/Ncmsa	-	g	außerhalb	Mit לארץ als Angabe für das Ausland. Vergleichsangabe aus Maʾagarim 10121 mit חוץ HNcmsa.
+29a:19.16	כְּמִטַּלְטְלֵי	כ/מטלטלין	AR/Ncmpc	-	Vergleich	wie bewegliches Gut aus	-
+29a:23.20	לְאַקְדּוֹשֵׁיהּ	ל/קדש	AR/Vac/Sp3ms	-	I	es zu weihen	-
+29b:10.2	אִיזְדַּבּוֹנֵי	זבן	AVPc	-	I	verkauft werden	Verstärkt das folgende Verb.
+29b:10.3	מִיזְדַּבְּנָה	זבן	AVPrfsa	-	p	sie wird verkauft	-
+29b:10.11	נֵיכְלַיהּ	אכל	AVqi3ms/Sp3ms	-	p	er soll den Ertrag nutzen	Zwei Erntejahre sind Gegenstand der Nutzung.
+29b:10.14	וְנַיהְדְּרַהּ	ו/הדר	AC/Vai3ms/Sp3fs	-	p	und er soll sie zurückgeben	-
+29b:12.11	מיניה	מן	AR/Sp3ms	-	b	davon	Unpunktierte Singularvariante neben מינייהו.
+29b:12.12	מִינַּיְהוּ	מן	AR/Sp3mp	-	b	von ihnen	-
+29b:13.21	מִדְּקָרֵי	מן/ד/קרי	AR/Tr/Vqrmsa	-	b	daraus, dass er nennt	-
+30a:4.5	הַשְׁתָּא	השתא	AD	-	j	nun	Einleitung eines Schlusses vom leichteren auf den schwereren Fall.
+30a:4.6	הוֹבִירָהּ	בור	HVhp3ms/Sp3fs	-	p	er ließ es brachliegen	Vergleichsangabe aus Maʾagarim 3741 mit בור HVhp.
+30a:4.9	נָרָהּ	ניר	HVqp3ms/Sp3fs	-	p	er pflügte es	Gegensatz zum Brachliegenlassen des Feldes. Vergleichsangabe aus Maʾagarim 19962 mit נור HVqp3ms.
+30a:5.1	נָרָהּ	ניר	HVqp3ms/Sp3fs	-	p	er pflügte es	Gegensatz zum Brachliegenlassen des Feldes. Vergleichsangabe aus Maʾagarim 19962 mit נור HVqp3ms.
+30a:19.12	נִמְכָּר	מכר	HVNrmsa	-	Thema	wer verkauft wird	Vergleichsangabe aus Maʾagarim 17524 mit מכר HVNp3ms.
+30b:2.43	מִיכָּן	מכאן	HD	-	d	daher	-
+30b:9.21	לֵיתַהּ	לית	AT/Sp3fs	-	p	sie ist nicht einbezogen	Das Suffix verweist auf die Tochter.
+30b:12.16	אֶידְחֶה	דחה	HVqi1cs	-	p	ich soll stoßen	Im Bild vom Stein hinter dem Fallenden. Vergleichsangabe aus Maʾagarim 6897 mit דחי HVqi.
+30b:15.6	אַרְבְּעֵי	ארבע	AAcfpa	-	s	vier	-
+30b:16.13	מִ״כֶּסֶף	מן/כסף	HR/Ncmsc	-	q	aus „Geld des“	-
+30b:19.15	מִשֶּׁיָּצְאָה	מן/ש/יצא	HR/Tr/Vqp3fs	-	D	nachdem sie herausgegangen war	Subjekt ist der Stein.
+30b:20.25	יַעַר	יער	HNcmsa	-	Thema	Wald	-
+31a:7.17	לְמֵעֵת	ל/מן/עת	HR/R/Ncfsa	-	D	von einem Zeitpunkt an	למעת לעת meint eine vollständige Zeitspanne.
+31a:8.8	מִ״תְּמִימָה״	מן/תמים	HR/Aafsa	-	q	aus „vollständig“	-
+31a:9.15	שְׁנַת	שנה	HNcfsc	-	c	das Jahr des	-
+31a:9.16	מִמְכָּרוֹ״	ממכר	HNcmsc/Sp3ms	-	g	seines Verkaufs	Die Arachin-Liste gibt nur „Verkauf“. Das Suffix bezeichnet den verkauften Gegenstand.
+31a:10.13	הִתִּירַתּוּ	נתר	HVhp3fs/Sp3ms	-	p	sie hat es erlaubt	Die Tora ist Subjekt. Das Suffix greift das zuvor Genannte auf.
+31b:4.2	מוֹנִין	מנה	HVqrmpa	-	p	man zählt	-
+31b:7.8	שָׁחֵין	שחן	AVqrmsa	-	p	ich wärme mich	Bild der früheren Ankunft am Feuer.
+31b:7.10	מִקַּמֵּא	מן/קמא	AR/Aamsd	-	Vergleich	vor dem ersten	Mit דידך als Vergleich mit dem Zeitpunkt des anderen. Deutung unsicher.
+31b:9.20	נְחֵיתְנָא	נחת	AVqp1cs	-	p	ich trat ein	Mit לא verneint. Gemeint ist der Eintritt in den Schaltmonat.
+31b:12.11	לַצְּמִיתוּת״	ל/ה/צמיתות	HR/Td/Ncfsa	-	q	für immer	-
+31b:12.12	לַחֲלוּטִין	ל/חלוטין	HR/Ncmpa	-	d	endgültig	-
+31b:12.15	לַצְּמִיתוּת״	ל/ה/צמיתות	HR/Td/Ncfsa	-	q	für immer	-
+31b:12.21	צְמִית״	צמית	HAamsa	-	q	endgültig	Als kürzere Form dem Ausdruck צמיתות gegenübergestellt.
+31b:12.22	צְמִיתוּת״	צמיתות	HNcfsa	-	q	Endgültigkeit	-
+31b:13.28	לַצְּמִיתוּת״	ל/ה/צמיתות	HR/Td/Ncfsa	-	q	für immer	-
+31b:16.13	וְלַחְלְטֵיהּ	ו/חלט	AC/Vai3ms/Sp3ms	-	p	und es soll es endgültig erwerben	Subjekt ist הקדש.
+32a:6.15	וּמִגְדָּלוֹת	ו/מגדל	HC/Ncmpa	-	u	und Türme	-
+32a:7.16	וּמִגְדָּלוֹת	ו/מגדל	HC/Ncmpa	-	u	und Türme	-
+32a:11.7	אִיגָּר	איגר	ANcmsa	-	g	der Dächer	שור איגר ist eine von aneinandergrenzenden Dächern gebildete Begrenzung. Vgl. Jastrow zu איגר.
+32a:13.15	וִירוּשָׁלַיִם	ו/ירושלים	HC/Np	-	u	und Jerusalem	-
+32b:1.9	גְּדוֹד	גדוד	HNp	-	R	Gedod	Ortsname im Zusammenhang mit dem Ostjordanland.
+32b:1.14	וִירוּשָׁלַיִם	ו/ירושלים	HC/Np	-	u	und Jerusalem	-
+32b:2.9	גְּדוֹד	גדוד	HNp	-	R	Gedod	Ortsname im Zusammenhang mit dem Ostjordanland.
+32b:2.13	גְּדוֹד	גדוד	HNp	-	R	Gedod	Ortsname im Zusammenhang mit dem Ostjordanland.
+32b:2.19	דִּכְוָתַיְיהוּ	ד/כוות	ATr/R/Sp3mp	-	a	die ihnen gleichen	-
+32b:3.1	וִירוּשָׁלַיִם	ו/ירושלים	HC/Np	-	u	und Jerusalem	-
+32b:3.3	מִיחֲלַט	חלט	AVirmsa	-	p	wird endgültig erworben	-
+32b:4.23	בהן	ב	HR/Sp3fp	-	R	in ihnen	Klammerlesart vor dem Singular בה.
+32b:6.42	מְנָאוּם	מנה	HVqp3cp/Sp3mp	-	p	sie zählten sie auf	Vergleichsangabe aus Maʾagarim 17915 mit מני HVqp3ms.
+32b:10.20	בִּיאָתָן	ביאה	HNcfsc/Sp3fp	-	Thema	ihr Einzug	Zeitangabe בימי עזרא.
+32b:11.18	בְּחִידּוּשׁ	ב/חידוש	HR/Ncmsc	-	b	mit Erneuerung von	-
+32b:11.24	בְּחִידּוּשׁ	ב/חידוש	HR/Ncmsc	-	b	mit Erneuerung von	Vergleichsangabe aus Maʾagarim 308380 mit חדוש HNcmsa.
+32b:13.7	דִּבְכֹל	ד/ב/כל	ATr/R/Ncmsc	-	R	denn an jedem	-
+32b:14.12	יָרַשְׁתָּ	ירש	HVqp2ms	-	p	du hast geerbt	Das folgende את dient der Hervorhebung des Angesprochenen.
+32b:15.6	מִשֶּׁגָּלוּ	מן/ש/גלה	HR/Tr/Vqp3cp	-	D	seit sie ins Exil gingen	-
+32b:16.2	מִשֶּׁגָּלוּ	מן/ש/גלה	HR/Tr/Vqp3cp	-	D	seit sie ins Exil gingen	-
+32b:17.5	מְעוֹרָבִין	ערב	HVPrmpa	-	y	untereinander vermischt	-
+32b:17.21	כְּתִיקּוּנָן	כ/תיקון	HR/Ncmsc/Sp3fp	-	d	ihrer Ordnung gemäß	Bezogen auf die Stämme in den jeweiligen Gebieten. Vergleichsangabe aus Maʾagarim 35245 mit תֶּקֶן .
+32b:17.25	מְעוֹרָבִין	ערב	HVPrmpa	-	y	untereinander vermischt	-
+33a:6.9	הַלָּז	הלז	HPdms	-	q	dieser	-
+33a:9.17	וּבְגִרְעוֹן	ו/ב/גירעון	HC/R/Ncmsc	-	b	und mit Abzug von	Vergleichsangabe aus Maʾagarim 6399 mit ו/ב/גרעון HC/R/Ncmsa.
+33a:9.24	וּבְגִרְעוֹן	ו/ב/גירעון	HC/R/Ncmsc	-	b	und mit Abzug von	-
+33a:11.9	לְמַקְדִּישׁ	ל/קדש	HR/Vhrmsa	-	b	für jemanden, der weiht	-
+33a:12.10	אִיחֲלֵיט	חלט	AVip3ms	-	p	es fiel endgültig zu	ללוקח nennt den Käufer.
+33a:16.5	מִמְכָּריוֹ	ממכר	HNcmpc/Sp3ms	-	s	seine Verkäufe	Wortspiel mit dem vorausgehenden ממכר. Die Schreibung mit zusätzlichem Jod ist auffällig. Vergleichsangabe aus Maʾagarim 17816 mit מִמְכָּר .
+33a:20.10	אִיחֲלֵט	חלט	AVip3ms	-	p	es fiel endgültig zu	ללוקח nennt den Käufer.
+33b:14.18	בְּדִלְוִיִּם	ב/ד/לוי	AR/Tr/Np	-	b	bei dem der Leviten	Ergänzt ist der Besitz der Leviten.
+33b:18.10	לַצְּמִיתוּת״	ל/ה/צמיתות	HR/Td/Ncfsa	-	q	für immer	-
+34a:1.5	לְמִיסְתְּרִינְהוּ	ל/סתר	AR/Vqc/Sp3mp	-	I	sie niederzureißen	-
+34a:1.14	אַדְּמִסְתַּתְּרִי	עד/ד/סתר	AR/Tr/Virmpa	-	D	bis sie abgerissen werden	Die Wiederholung hebt den Zeitraum vor dem Abriss hervor.
+34a:1.15	מִסְתַּתְּרִי	סתר	AVirmpa	-	p	sie werden abgerissen	-
+34a:1.18	לִיחַלְטוּ	חלט	AVii3mp	-	p	sie sollen endgültig übergehen	-
 34a:8.1	אֶלָּא	אלא	AC	-	k	vielmehr	-
 34a:8.2	אָמַר	אמר	HVqp3ms	-	v	sagte	-
 34a:8.3	רַב	רב	HNcmsa	-	t	Rav	-

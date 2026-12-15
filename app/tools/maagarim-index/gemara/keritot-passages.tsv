@@ -61,8 +61,441 @@ ref	word	lemma	morph	subject	role	gloss	note
 2b:4.22	אַהָכִי	על/הכי	AR/D	-	d	deshalb	-
 2b:4.23	תְּנָא	תני	AVqp3ms	-	v	lehrte er	-
 2b:4.24	אַרְבָּעָה	ארבע	HAcmsa	-	z	vier	Hier grenzt die Vierzahl eine abweichende Zählung aus. Rabbi Elieser ben Jakob zählt den Proselyten als fünften Fall hinzu.
+2b:8.4	לְמִיתְנָא	ל/תני	AR/Vqc	-	I	zu lehren	Die Keritot-Liste nennt „der Verstorbene“. בעי und das Objekt סיפא verlangen hier einen Infinitiv.
 2b:9.2	תֵּאמַר	אמר	HVqi2ms	-	v	du sagst	דאי eröffnet einen hypothetischen Einwand mit Anrede in der zweiten Person.
+2b:16.29	מָסוֹר	מסור	HNcmsa	-	o	den Denunzianten	Eigene Schadenskategorie neben demjenigen, der ein Opfer durch falsche Absicht untauglich macht. Vgl. Jastrow zu מסור.
+2b:21.8	הֲדָא	הדא	APdfs	-	o	diese Lehre	Vorverweis auf die mit דתניא eingeleitete Baraita.
+3a:2.11	מֵאַזְהָרָה	מן/אזהרה	HR/Ncfsa	-	b	aus dem Verbot	Vergleichsangabe aus Maʾagarim 310636 mit הזהרה HNcfsa.
+3a:3.20	מְפַטֵּם	פטם	HVprmsa	-	s	wer die Mischung bereitet	Neben dem Salbenden als eigener Tatbestand aufgezählt.
+3a:8.24	מְפַטֵּם	פטם	HVprmsa	-	s	wer die Mischung bereitet	Neben dem Salbenden als eigener Tatbestand aufgezählt.
+3a:9.5	לְמִיתְנָא	ל/תני	AR/Vqc	-	I	zu lehren	Die Keritot-Liste nennt „der Verstorbene“. Auf בעי folgt die Absicht, die beiden Zubereitungen gemeinsam zu lehren.
+3a:9.6	פִּיטּוּמִין	פיטום	HNcmpa	-	o	die beiden Zubereitungen	Gemeint sind Räucherwerk und Salböl.
+3a:9.9	נִיתְנִהוּ	תני	AVqi3ms/Sp3mp	-	p	er soll sie lehren	איפוך verlangt die umgekehrte Reihenfolge.
+3a:14.26	מִ״וְּאֶת	מן/ו/את	HR/C/To	-	q	aus „und …“	Das Objektzeichen eröffnet das erste der beiden Zitate.
+3a:14.30	וּמִ״וְּלֹא	ו/מן/ו/לא	HC/R/C/Tn	-	q	und aus „und nicht“	-
 3a:15.7	דְּמֵחַד	ד/מן/חד	ATr/R/Acmsa	-	b	dass aus einem	חד gehört zu קרא. Der eine Schriftvers steht im Gegensatz zu den zwei Versen der Gegenposition.
+3a:18.14	לְסַיּוֹמִינְהוּ	ל/סיים	AR/Vpc/Sp3mp	-	I	um sie abzuschließen	Suffix für die aufgezählten Fälle von Karet.
+3a:22.15	כָּרֵיתוֹת	כרת	HNcfpa	-	o	Fälle von Karet	Drei weitere Tatbestände ergänzen die zuvor aufgeführten 33.
+3a:22.16	לְסַיּוֹמִינְהוּ	ל/סיים	AR/Vpc/Sp3mp	-	I	um sie abzuschließen	Suffix für die aufgezählten Fälle von Karet.
+3a:22.17	לְכָרֵיתוֹת	ל/כרת	HR/Ncfpa	-	o	die Fälle von Karet	ל markiert die Wiederaufnahme des Objektsuffixes in לסיומינהו.
+3a:23.9	הָוְויָין	הוי	AVqrfpa	-	K	es sind	Die Zahl bezieht sich auf die am Sabbat untersagten Arbeiten.
+3b:7.7	דִּילֵיהּ	דיל	AR/Sp3ms	-	o	seine eigene Aussage	Erstes Glied des Vergleichs רמי דיליה אדיליה.
+3b:7.8	אַדִּילֵיהּ	על/דיל	AR/R/Sp3ms	-	b	gegen seine eigene Aussage	רמי stellt zwei Äußerungen desselben Lehrers einander gegenüber.
+3b:9.8	אַבִּינְכֵיהוֹן	על/בינכא	AR/Ncmpc/Sp3mp	-	R	in ihren jeweiligen Gruppen	Vgl. Jastrow zu בינכא und כנהא für die Variante בכנהיהון. Der Ansatz bleibt unsicher.
+3b:9.25	בִּינְכֵיהוֹן	בינכא	ANcmpc/Sp3mp	-	R	in ihren jeweiligen Gruppen	Wiederaufnahme von אבינכיהון in der Gegenfrage. Die genaue Wortbildung ist unsicher.
+3b:21.7	הֲקָשַׁת	הקשה	HNcfsc	-	s	das Zusammenschlagen der	Die Arme sind die folgende Genitivergänzung. Gefragt ist die Einstufung als Handlung.
+3b:22.4	הֲקָשַׁת	הקשה	HNcfsc	-	s	das Zusammenschlagen der	Die Arme sind die folgende Genitivergänzung. Gefragt ist die Einstufung als Handlung.
+3b:23.36	הֲקָשַׁת	הקשה	HNcfsc	-	s	das Zusammenschlagen der	Die Arme sind die folgende Genitivergänzung. Gefragt ist die Einstufung als Handlung.
+3b:24.6	הֲקָשַׁת	הקשה	HNcfsc	-	s	das Zusammenschlagen der	Die Arme sind die folgende Genitivergänzung. Gefragt ist die Einstufung als Handlung.
+3b:28.21	דִּבְלָאו	ד/ב/לאו	ATr/R/Ncmsa	-	a	der unter ein Verbot fällt	Im Gegensatz zu dem zuvor genannten schwereren Fall.
+3b:28.22	הֵדֵין	הדין	APi	-	f	welcher	-
+3b:29.22	לְמִיצְמַד	ל/צמד	AR/Vqc	-	I	zu bannen	Von Wespe und Skorpion beim Besprechen.
+4a:1.1	שְׂפָתָיו	שפה	HNcfpc/Sp3ms	-	g	seiner Lippen	Die Frage setzt die am Segmentübergang getrennte Verbindung עקימת שפתיו fort.
+4a:1.2	נֶהֱוֵי	הוי	AVqi3ms	-	K	soll gelten als	מעשה ist das Prädikatsnomen.
+4a:5.12	דִּמְיַיתְּרִי	ד/יתר	ATr/VPrmpa	-	p	weil Schriftstellen übrig bleiben	קראי ist das nachgestellte Subjekt.
+4a:12.1	וְכִדְתָנָא	ו/כ/ד/תני	AC/R/Tr/Vqp3ms	-	v	und wie er lehrte	-
+4a:22.1	דְּ״כׇל	ד/כל	ATr/Ncmsc	-	q	von „alles“	Anfang des zitierten Verbots über Fett.
+4a:22.7	דְּ״חֻקַּת	ד/חוקה	ATr/Ncfsc	-	q	von „Satzung“	Erstes Wort der zitierten Verbindung חקת עולם.
+4a:23.3	דְּ״כׇל	ד/כל	ATr/Ncmsc	-	q	von „alles“	Anfang des zitierten Verbots über Fett.
+4a:23.6	דְּ״חֻקַּת	ד/חוקה	ATr/Ncfsc	-	q	von „Satzung“	Erstes Wort der zitierten Verbindung חקת עולם.
+4a:26.8	אַלְיָה	אליה	HNcfsa	-	o	den Fettschwanz	-
+4a:29.7	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor הֶעְלֵמוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+4a:30.11	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor הֶעְלֵמוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+4b:2.7	תּאוּטֵנִי	תאוטני	ANp	-	N	Teuteni	-
+4b:2.13	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	aus zwei	Zahlwort im Status constructus vor תַמְחוּיִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+4b:2.20	מְחַלְּקִים	חלק	HVprmpa	-	p	begründen getrennte Pflichten	Subjekt sind die einzelnen Schüsseln.
+4b:5.3	דְּ״חֻקַּת	ד/חוקה	ATr/Ncfsc	-	q	von „Satzung“	Erstes Wort der zitierten Verbindung חקת עולם.
+4b:14.12	דְּזָרוּת	ד/זרות	ATr/Ncfsa	-	g	für Nichtpriester	Bestimmt das Verbot nach dem Status des Essenden.
+4b:15.6	וְאִיתְמְעִיט	ו/מעט	AC/VPp3ms	-	p	und es wurde ausgenommen	Als reflexiv-passive Form איתמעיט zu lesen. Subjekt ist das Blut.
+4b:15.9	לִיתְמְעִיט	מעט	AVPi3ms	-	p	soll es ausgenommen sein	-
+4b:15.10	מִזָּרוּת	מן/זרות	HR/Ncfsa	-	b	vom Verbot für Nichtpriester	-
+4b:29.19	דִּמְיַיתְּרִי	ד/יתר	ATr/VPrmpa	-	p	weil Schriftstellen übrig bleiben	קראי ist das nachgestellte Subjekt.
+5a:7.13	דְּאִיתַנְהוֹן	ד/אית	ATr/T/Sp3mp	-	p	die vorhanden sind	-
+5a:7.14	בְּעֵינֵיהוֹן	ב/עין	AR/Ncmpc/Sp3mp	-	d	in ihrer ursprünglichen Gestalt	Die Körner sind anders als beim Brot noch als solche erkennbar.
+5a:9.6	אַכּוּלְּהוֹן	על/כל	AR/Ncmsc/Sp3mp	-	b	für sie alle	-
+5a:12.3	סִימַאי	סימאי	HNp	-	S	Simai	-
+5a:20.14	בְּמַתְכּוּנְתָּהּ״	ב/מתכונת	HR/Ncfsc/Sp3fs	-	q	in ihrem Mischungsverhältnis	Das Suffix bezieht sich auf das Räucherwerk.
+5a:21.8	מְפַטֵּם	פטם	HVprmsa	-	p	er die Mischung bereitet	-
+5a:21.9	לַחֲצָיִין	ל/חצי	HR/Ncmpa	-	d	in halber Menge	Die Vorschrift vergleicht die Halbierung der Mengen von Öl und Räucherwerk.
+5a:21.15	מְפַטֵּם	פטם	HVprmsa	-	p	er die Mischung bereitet	-
+5a:21.16	לַחֲצָיִין	ל/חצי	HR/Ncmpa	-	d	in halber Menge	Die Vorschrift vergleicht die Halbierung der Mengen von Öl und Räucherwerk.
+5a:21.23	לַחֲצָיִין	ל/חצי	HR/Ncmpa	-	d	in halber Menge	Die Vorschrift vergleicht die Halbierung der Mengen von Öl und Räucherwerk.
+5a:21.27	לַחֲצָיִין	ל/חצי	HR/Ncmpa	-	d	in halber Menge	Die Vorschrift vergleicht die Halbierung der Mengen von Öl und Räucherwerk.
+5a:26.32	הַכְרָעוֹת	הכרעה	HNcfpa	-	o	die Übergewichte beim Wiegen	-
+5a:27.32	מִדְּקָמַיְיתֵי	מן/ד/קא/אתי	AR/Tr/T/Varmsa	-	b	daraus, dass er anführt	-
+5a:27.45	בְּהֶכְרֵעוֹת	ב/הכרעה	HR/Ncfpa	-	b	um die Übergewichte beim Wiegen	-
+5a:29.26	וּשְׁלָקוּם	ו/שלק	HC/Vqp3cp/Sp3mp	-	p	und sie kochten sie ab	Das Suffix verweist auf die Wurzeln.
+5a:29.28	וְהֵצִיף	ו/צוף	HC/Vhp3ms	-	p	und er ließ obenauf schwimmen	Objekt ist das Salböl.
+5a:29.35	וְקִיפְּחוֹ	ו/קפח	HC/Vpp3ms/Sp3ms	-	p	und er schöpfte es ab	Das Öl hat den Duft aufgenommen.
+5b:10.11	נִמְעַל	מעל	HVqi1cp	-	p	sollen wir uns vergreifen	Rhetorische Frage nach dem unerlaubten Gebrauch des Salböls.
+5b:15.16	בַּמֶּלֶךְ	ב/ה/מלך	HR/Td/Ncmsa	-	b	gegen den König	Abhängig von מרד am Ende der Aussage.
+5b:15.17	נְבוּכַד	נבוכד	HNp	-	N	Nebukadnezar (erster Namensteil)	Mit dem Folgeglied נאצר ein einziger Königsname.
+5b:15.18	נֶאצַּר	נאצר	HNp	-	N	Nebukadnezar (zweiter Namensteil)	Zweiter Teil von נבוכד נאצר.
+5b:21.7	נֵזֶר	נזר	HNcmsa	-	g	einer Krone	-
+5b:21.14	מְנַשְּׁיָה	מנשיה	ANp	-	S	Menaschja	-
+5b:21.21	מַצִּיק	יצק	HVhrmsa	-	p	er gießt	In den beiden Überlieferungen erfolgt das Gießen des Öls in unterschiedlicher Reihenfolge.
+5b:21.44	מַצִּיק	יצק	HVhrmsa	-	p	er gießt	In den beiden Überlieferungen erfolgt das Gießen des Öls in unterschiedlicher Reihenfolge.
+5b:28.31	נִידַּע	ידע	AVqi3ms	-	p	er soll wissen	Die Folgerung aus dem jeweils genannten Zeichen.
+5b:28.33	שַׁתֵּיהּ	שתא	ANcfsc/Sp3ms	-	o	sein Jahr	-
+5b:29.6	דְּנִידַּע	ד/ידע	ATr/Vqi3ms	-	p	dass er erfährt	-
+5b:29.12	נִירַבֵּי	רבי	AVpi3ms	-	p	er soll aufziehen	Objekt ist der Hahn.
+5b:29.17	נִידַּע	ידע	AVqi3ms	-	p	er soll wissen	Die Folgerung aus dem jeweils genannten Zeichen.
+5b:30.7	דְּנִידַּע	ד/ידע	ATr/Vqi3ms	-	p	dass er erfährt	-
+5b:30.11	נִיעוֹל	עלל	AVqi3ms	-	p	er soll eintreten	-
+5b:30.14	דְּבַהֲתָא	ד/בהתא	ATr/Ncmsd	-	g	im Halbdunkel	Zum Raum für die Schattenprobe. Jastrow nennt unter הברא die Drucklesung דבהתא. Grundform und Genus unsicher.
+6a:1.4	נִידַּע	ידע	AVqi3ms	-	p	er soll wissen	Die Folgerung aus dem jeweils genannten Zeichen.
+6a:2.15	וְרוּבְּיָא	ו/רוביא	AC/Ncfsd	-	o	und Rubia	Pflanzenname in der Neujahrsliste. Die botanische Bestimmung ist unsicher.
+6a:3.8	לְמֵיזֵל	ל/אזל	AR/Vqc	-	I	zu gehen	-
+6a:3.11	רַבְּכוֹן	רב	ANcmsc/Sp2mp	-	B	eurem Lehrer	Das folgende לפומיה setzt einen einzelnen Lehrer voraus.
+6a:3.16	עוּלוּ	עלל	AVqv2mp	-	p	tretet ein	-
+6a:3.18	רַבְּכוֹן	רב	ANcmsc/Sp2mp	-	B	eurem Lehrer	Das folgende לפומיה setzt einen einzelnen Lehrer voraus.
+6a:3.22	רַבְּכוֹן	רב	ANcmsc/Sp2mp	-	B	eurem Lehrer	Das folgende לפומיה setzt einen einzelnen Lehrer voraus.
+6a:3.25	דְּרַבְּכוֹן	ד/רב	ATr/Ncmsc/Sp2mp	-	g	eures Lehrers	-
+6a:3.42	תִּמְשׁוֹךְ	משך	AVqi3fs	-	p	sie möge fließen	Subjekt ist der Lehrstoff, verglichen mit dem Wasser.
+6a:3.43	שְׁמַעְתְּכוֹן	שמעתא	ANcfsc/Sp2mp	-	s	eure Lehre	-
+6a:4.1	אַקִּילְקֵי	על/קיקלא	AR/Ncmpc	-	R	auf den Misthaufen von	Jastrow verweist für קילקי in Keritot 6a auf קיקלא.
+6a:15.3	פִּיטּוּם	פיטום	HNcmsc	-	Thema	die Zubereitung des	-
+6a:15.7	וְהַחֶלְבְּנָה	ו/ה/חלבנה	HC/Td/Ncfsa	-	u	und das Galbanum	-
+6a:15.29	קִילּוּפָה	קילופה	HNcfsa	-	Thema	Gewürzrinde	Vergleichsangabe aus Maʾagarim 28940 mit קלופה HNcfsa.
+6a:15.38	קַפְרִיסִין	קפריסין	HNp	-	g	aus Zypern	Herkunftsbezeichnung für den Wein. Auch als Kapernwein gedeutet, die Zuordnung ist unsicher.
+6a:15.47	קַפְרִיסִין	קפריסין	HNp	-	g	aus Zypern	Herkunftsbezeichnung für den Wein. Auch als Kapernwein gedeutet, die Zuordnung ist unsicher. Vergleichsangabe aus Maʾagarim 29520 mit קפריסין HNcmsa.
+6a:15.50	חִיוַּרְיָין	חיוריין	ANp	-	g	der Sorte Chiwwarjajin	Wein als Ersatz. Vgl. Jastrow zu חיוריין. Auch als Bezeichnung der hellen Farbe gelesen.
+6a:15.51	עַתִּיק	עתיק	AAamsa	-	a	alt	Bezieht sich auf den ersatzweise verwendeten Wein.
+6a:15.63	כִּיפַּת	כיפה	HNcfsc	-	Thema	Harz vom	Bestandteil des Räucherwerks. Vgl. Jastrow zu כיפה. Stoffbestimmung unsicher.
+6a:16.22	כַּרְשִׁינָה	כרשינה	HNcfsa	-	g	der Wicke	Bestimmt die Lauge zur Behandlung der Räucherklaue. Auch als Ortsname gedeutet.
+6a:16.31	קַפְרִיסִין	קפריסין	HNp	-	g	aus Zypern	Herkunftsbezeichnung für den Wein. Auch als Kapernwein gedeutet, die Zuordnung ist unsicher. Vergleichsangabe aus Maʾagarim 29520 mit קפריסין HNcmsa.
+6a:23.19	מָנִין	מנה	HNcmpa	-	s	Minen	Gewichtsangabe für die überschüssige Menge.
+6b:1.3	מוֹתַר	מותר	HNcmsc	-	Thema	der Rest des	-
+6b:2.11	בְּמַתְכּוּנְתָּהּ	ב/מתכונת	HR/Ncfsc/Sp3fs	-	d	in ihrem Mischungsverhältnis	-
+6b:3.19	דְּעָבְדַהּ	ד/עבד	ATr/Vqp3ms/Sp3fs	-	p	dass er es herstellte	Das Suffix bezeichnet das Räucherwerk.
+6b:5.2	מָנִין	מנה	HNcmpa	-	s	Minen	Gewichtsangabe für die überschüssige Menge.
+6b:7.6	סַמְמָנִין	סממן	HNcmpa	-	s	Gewürzstoffe	-
+6b:10.9	מִ״קַּח	מן/לקח	HR/Vqv2ms	-	q	aus „nimm“	-
+6b:11.3	בָּתְרָאֵי	בתרא	AAampa	-	a	die letztgenannten	Bezieht sich auf die zweite Nennung von סמים.
+6b:12.8	שְׁחֵלֶת	שחלת	HNcfsa	-	q	Räucherklaue	-
+6b:14.25	בָּתְרָאֵי	בתרא	AAampa	-	a	die letztgenannten	Bezieht sich auf die zweite Nennung von סמים.
+6b:15.17	מִשְּׁחֵלֶת	מן/שחלת	HR/Ncfsa	-	b	aus der Räucherklaue	-
+6b:15.18	וְלֵילְפִי	ו/ילף	AC/Vqi3mp	-	p	und sie sollen ableiten	-
+6b:16.9	בְּמִיצְעֵי	ב/מיצעא	AR/Ncmpa	-	R	in der Mitte	Position des Weihrauchs in der Liste.
+6b:16.10	וְתֵילַף	ו/ילף	AC/Vqi2ms	-	p	und du könntest ableiten	-
+6b:17.2	כַּתְבַיהּ	כתב	AVqp3ms/Sp3ms	-	p	er es geschrieben hätte	-
+6b:17.5	בְּמִיצְעֵי	ב/מיצעא	AR/Ncmpa	-	R	in der Mitte	Position des Weihrauchs in der Liste.
+6b:17.15	בְּמִיצְעֵי	ב/מיצעא	AR/Ncmpa	-	R	in der Mitte	Position des Weihrauchs in der Liste.
+6b:18.5	בִּזְנָא	בזנא	ANp	-	N	Bisna	-
+6b:18.19	חֶלְבְּנָה	חלבנה	HNcfsa	-	Thema	Galbanum	-
+6b:18.25	סַמְמָנֵי	סממן	HNcmpc	-	B	den Gewürzstoffen des	-
+6b:20.5	צֹאן	צאן	HNcbsc	-	q	Herde	Das Possessivsuffix steht am folgenden מרעיתי.
+6b:26.7	זָר	זר	HAamsa	-	B	einen Nichtpriester	-
+6b:26.17	זָר	זר	HAamsa	-	B	einen Nichtpriester	-
+7a:5.29	יַסִּיךְ״	סוך	HVhi3ms	-	q	er soll salben	Aktive Auslegung יַסִּיךְ zur passiven Schreibung ייסך.
+7a:7.12	אִיתַּחַיל	חלל	AVip3ms	-	p	es wurde profan	Die Verneinung beim Salböl steht gesondert.
+7a:7.19	נֵזֶר	נזר	HNcmsc	-	q	die Weihe des	Im Zitat bezeichnet נזר die Weihe durch das Salböl.
+7a:7.34	אִיתַּחַיל	חלל	AVip3ms	-	p	es wurde profan	Die Verneinung beim Salböl steht gesondert.
+7a:9.20	לַחֲטָאֵהּ	ל/חטא	AR/Ncmsc/Sp3ms	-	s	seine Sünde	Mit איתיה bzw. ליתיה wird ihr Fortbestehen erörtert.
+7a:9.28	לַחֲטָאֵהּ	ל/חטא	AR/Ncmsc/Sp3ms	-	s	seine Sünde	Mit איתיה bzw. ליתיה wird ihr Fortbestehen erörtert.
+7a:11.23	מְכַפְּרָה	כפר	AVprfsa	-	p	sie sühnt	Bezieht sich auf das Sündopfer.
+7a:11.47	תִּיקְרַב	קרב	HVqi3fs	-	p	es soll dargebracht werden	Subjekt ist חטאת. Die Opferung wird erlaubt, die Sühne abgelehnt.
+7a:15.12	וְנִשְׁתַּמֵּד	ו/שמד	HC/VDp3ms	-	p	und er fiel ab	וחזר בו bezeichnet die nachfolgende Umkehr. Vergleichsangabe aus Maʾagarim 33137 mit ו/שמד HC/Vtp3ms.
+7a:17.10	שֶׁנִּתְעַנָּה	ש/ענה	HTr/VDp3ms	-	p	der gefastet hat	-
+7a:20.25	דִּבְכֹל	ד/ב/כל	ATr/R/Ncmsc	-	D	weil zu jeder	-
+7a:22.7	חֲנַקְתֵּיהּ	חנק	AVqp3fs/Sp3ms	-	p	es erstickte ihn	אומצא ist das nachgestellte Subjekt.
+7a:22.8	אוּמְצָא	אומצא	ANcfsd	-	s	ein Bissen	Das Femininum des vorangestellten חנקתיה stimmt mit dem Subjekt überein.
+7b:4.14	גֵּירַפְתָּה	גרף	HVpp2ms	-	p	du hast ausgeschabt	Die Varianten unterscheiden sich darin, ob dabei etwas aus der Schüssel entfernt wurde.
+7b:5.9	גֵּירַפְתָּה	גרף	HVpp2ms	-	p	du hast ausgeschabt	Die Varianten unterscheiden sich darin, ob dabei etwas aus der Schüssel entfernt wurde.
+7b:13.30	לֵיתַהּ	לית	AT/Sp3fs	-	p	sie besteht nicht	-
+7b:14.7	מַייתְיָן	אתי	AVarfpa	-	p	sie bringen	Beide Frauen bzw. die Frauen bringen ein Opfer.
+7b:17.14	מַתְיָין	אתי	AVarfpa	-	p	sie bringen	Beide Frauen bzw. die Frauen bringen ein Opfer.
+7b:17.15	וּמַתְנְיָ	ו/תני	AC/Varfpa	-	p	und sie stellen eine Bedingung	Die Endung ין ist in ומתני[ין] als Klammerergänzung abgetrennt. Gemeint ist ומתניין.
+7b:17.16	ין	תני	AT	-	F	Pluralendung von ומתניין	Die Keritot-Liste bezieht ין auf אסור. Hier schließt es die Verbform der Bedingung ab.
+7b:17.20	מַתְיָין	אתי	AVarfpa	-	p	sie bringen	Beide Frauen bzw. die Frauen bringen ein Opfer.
+7b:17.21	נָשִׁים	אשה	HNcfpa	-	s	Frauen	Subjekt von מתיין, Objekt ist קרבן.
+8a:3.18	מְיַיתְּרִי	יתר	AVprmpa	-	p	lassen übrig	קראי ist das nachgestellte Subjekt. Die Verneinung steht davor.
+8a:3.19	קְרָאֵי	קרא	ANcmpa	-	s	Schriftstellen	Subjekt von מייתרי.
+8a:10.28	דְּמִצְטַרְפָא	ד/צרף	ATr/VPrfsa	-	p	dass sie hinzugerechnet wird	-
+8a:10.32	תִּצְטְרֵף	צרף	AVPi3fs	-	p	sie werde hinzugerechnet	-
+8a:14.20	תִּצְטְרֵף	צרף	AVPi3fs	-	p	sie werde hinzugerechnet	-
+8b:12.2	נַמְנִינְהוּ	מנה	AVqi1cp/Sp3mp	-	p	zählen wir sie	בתרין gibt an, wie viele Fälle unterschieden werden sollen.
+8b:13.19	דְּמִישְׁ	ד/שרי	ATr/Virmsa	-	p	der zugelassen wird	Gesamtform דמיש[ת]רי mit den folgenden beiden Wortteilen. Das Essen vom Heiligen folgt als Infinitiv.
+8b:13.20	תְּ	שרי	AT	-	F	Einschub in דמישתרי	Die Keritot-Liste nennt ein eingeklammertes Taw. Es gehört zum Itpeel der Gesamtform.
+8b:13.21	רֵי	שרי	AT	-	F	Schluss von דמישתרי	Die Keritot-Liste führt רי als Kurzform. Hier gehört es zum Verb vor למיכל.
+8b:14.14	לְמִישְׁתֵּי	ל/שתי	AR/Vqc	-	I	zu trinken	-
+8b:21.19	כָּכֶם	כ	HR/Sp2mp	-	q	wie ihr	Im dritten Beleg als „wie eure Vorfahren“ ausgelegt.
+9a:3.12	כָּכֶם	כ	HR/Sp2mp	-	q	wie ihr	Im dritten Beleg als „wie eure Vorfahren“ ausgelegt.
+9a:4.3	כָּכֶם״	כ	HR/Sp2mp	-	q	wie ihr	Im dritten Beleg als „wie eure Vorfahren“ ausgelegt.
+9a:4.13	וְהַרְצָאַת	ו/הרצאה	HC/Ncfsc	-	u	und Darbringung von	-
+9a:4.23	וְהַרְצָאַת	ו/הרצאה	HC/Ncfsc	-	u	und Darbringung von	-
+9a:20.13	וּפְתָאִים	ו/פתי	HC/Ncmpa	-	s	und die Einfältigen	-
+9a:21.10	מֵזִיד	זיד	HVhrmsa	-	Thema	vorsätzlich Handelnder	Wiederaufnahme der ersten der beiden Möglichkeiten מזיד und אונס.
+9a:29.5	טִירְנָאָה	טירנאה	ANp	-	N	aus Tirna	Beiname Chaninas. Die Ortsidentifikation ist unsicher.
+9a:30.3	מֵחֲמִשָּׁ	מן/חמש	HR/Acmsa	-	z	von fünf	Der Endbuchstabe von מחמשה steht separat in eckigen Klammern.
+9a:30.4	ה	חמש	HT	-	F	Schluss von מחמשה	Die Keritot-Liste nennt ein Merkzeichen. Hier ergänzt ה das Zahlwort.
+9b:3.16	וּמַשְׁכַּחַת	ו/שכח	AC/Varmsa	2ms	p	und du findest	Mit לה und כגון wird ein möglicher Fall konstruiert.
+9b:5.10	שֶׁרְאוּיָיה	ש/ראה	HTr/Vqsfsa	-	a	die geeignet ist	Bezogen auf שעה, die Zeit, in der ein Opfer dargebracht werden könnte. Vergleichsangabe aus Maʾagarim 30111 mit ראי HVqs.
+9b:10.9	לְקִנּוּיִין	ל/קינוי	HR/Ncmpa	-	b	für Eifersuchtswarnungen	-
+9b:11.2	שֶׁנִּתְנַגֵּעַ	ש/נגע	HTr/VDp3ms	-	p	der von Aussatz befallen wurde	-
+9b:11.3	נְגָעִים	נגע	HNcmpa	-	e	Hautmale	Inneres Objekt zum gleichstämmigen שנתנגע. הרבה bezieht sich auf die Zahl der Male.
+9b:13.12	צִיפֳּרִין	ציפור	HNcfpa	-	o	Vögel	-
+9b:13.19	וּלְאַקְבּוֹעֵי	ו/ל/קבע	AC/R/Vac	-	I	und um festzulegen	Es geht um den maßgeblichen Zeitpunkt für Armut oder Reichtum.
+9b:15.6	שְׁלָשְׁתָּן	שלוש	HAcmsc/Sp3fp	-	s	sie alle drei	Die Endung ן verweist hier auf die drei genannten Lehrer. Vergleichsangabe aus Maʾagarim 32916 mit שלושה HNcfsa.
+9b:15.36	צִיפֳּרִין	ציפור	HNcfpa	-	y	die Vögel	-
+9b:19.18	וְלָדוֹת	ולד	HNcmpa	-	B	Geburten	-
+10a:6.10	דְּוָלָד	ד/ולד	ATr/Ncmsa	-	s	dass das Kind	-
+10a:8.18	דִּילַיהּ	דיל	AR/Sp3ms	-	g	von ihm	-
+10a:11.9	מַתְנִייתָא	מתניתא	ANcfsd	-	Thema	überlieferte Lehre	-
+10a:11.21	לִיצִירַת	ל/יצירה	HR/Ncfsc	-	D	seit der Bildung eines	-
+10a:11.25	לִיצִירַת	ל/יצירה	HR/Ncfsc	-	D	seit der Bildung eines	-
+10a:16.8	דְּבָתְרָאָה	ד/בתרא	ATr/Aamsd	-	g	des späteren	Ergänzt zu den Tagen des zweiten Kindes im Gegensatz zu דקדמאה.
+10a:16.40	תאומים	תאום	HNcmpa	-	A	Zwillinge	Teil des eingeklammerten Zusatzes. Die syntaktische Einfügung von נקבה bleibt unsicher.
+10a:16.41	נקבה	נקבה	HNcfsa	-	A	Mädchen	Unpunktierter Zusatz in Klammern. Der vorausgehende Fall unterscheidet den weiblichen und den männlichen Zwilling. Vergleichsangabe aus Maʾagarim 20838 mit נְקֵבָה .
+10a:17.11	תַּפְסֵיק	פסק	AVai3fs	-	p	sie soll unterbrechen	Subjekt ist die Unreinheit nach der Geburt.
+10a:17.14	בְּמִיצְעֵי	ב/מיצעא	AR/Ncmpa	-	d	dazwischen	-
+10b:1.7	מָנְיָא	מני	AVqrfsa	-	p	sie zählt	Gezählt wird vom zweiten Kind an.
+10b:2.37	מָנְיָא	מני	AVqrfsa	-	p	sie zählt	Gezählt wird vom zweiten Kind an.
+10b:5.13	בְּדַלֵּי	ב/דל	HR/Aampc	-	F	in äußerster	Mit דלות eine Steigerung der Armut.
+10b:8.31	בְּדַלֵּי	ב/דל	HR/Aampc	-	F	in äußerster	Mit דלות eine Steigerung der Armut. Vergleichsangabe aus Maʾagarim 7131 mit דלות HNcfsa.
+10b:11.1	וּמִדְּחָס	ו/מן/ד/חוס	AC/R/Tr/Vqp3ms	-	p	und daraus, dass er Rücksicht nahm	רחמנא ist das Subjekt.
+10b:16.3	נְכֵי	נכי	AR	-	F	abzüglich	Der folgende Viertelbetrag wird abgezogen.
+10b:16.4	רִיבְעָא	ריבעא	ANcmsd	-	B	ein Viertel	Die Keritot-Liste nennt die Mengenangabe. נכי leitet den Abzug ein.
+11a:3.4	לָקְיָ	לקי	AVqrfsa	-	p	sie erhält Schläge	Schluss-Alef von לקיא steht gesondert.
+11a:3.5	א	לקי	AT	-	F	Schluss von לקיא	Die Keritot-Liste markiert einen abgetrennten Wortteil. Das Alef schließt die feminine Form ab.
+11a:4.11	בֵּקָרָאֵי״	ב/קרא	AR/Ncmpc	-	F	unter Verlesung	Wortspiel mit בקורת. Der folgende Satz nennt den vorlesenden Richter. Die Zerlegung ist unsicher.
+11a:7.7	תִּילְקֵי	לקי	AVqi3fs	-	p	sie soll Schläge erhalten	-
+11a:8.22	דְּשַׁנּוֹיֵי	ד/שני	ATr/Vpc	-	g	des Veränderns	Die Belege mit הריפות erläutern die Veränderung durch Zerstoßen.
+11a:9.7	צֹאן	צאן	HNcbsa	-	g	aus dem Kleinvieh	-
+11a:11.8	וְחֶצְיָיהּ	ו/חצי	HC/Ncmsc/Sp3fs	-	s	und zur anderen Hälfte ist sie	Parallel zu חציה שפחה.
+11a:11.10	חוֹרִין	חורין	HNcmpa	-	F	frei	בת חורין bezeichnet eine freie Frau. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
+11a:12.16	חוֹרִין	חורין	HNcmpa	-	F	frei	בת חורין bezeichnet eine freie Frau. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
+11a:12.26	חוּפָּשָׁה״	חפש	HVPp3fs	-	q	sie wurde freigelassen	Im Zitat כי לא חופשה ist das Verb verneint. Es bezieht sich auf die Sklavin.
+11a:13.22	חוּפָּשָׁה״	חפש	HVPp3fs	-	q	sie wurde freigelassen	Im Zitat כי לא חופשה ist das Verb verneint. Es bezieht sich auf die Sklavin.
+11a:14.29	חוּפָּשָׁה״	חפש	HVPp3fs	-	q	sie wurde freigelassen	Im Zitat כי לא חופשה ist das Verb verneint. Es bezieht sich auf die Sklavin.
+11a:14.43	חוֹרִין	חורין	HNcmpa	-	F	frei	בת חורין bezeichnet eine freie Frau. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
+11a:15.21	חוּפָּשָׁה״	חפש	HVPp3fs	-	q	sie wurde freigelassen	Im Zitat כי לא חופשה ist das Verb verneint. Es bezieht sich auf die Sklavin.
+11b:2.3	אִיסְמְיַיהּ	סמי	AVpi1cs/Sp3ms	-	p	soll ich es streichen	Frage nach dem Streichen des überlieferten Satzes.
+11b:10.20	קָמַכְחֵישׁ	קא/כחש	AT/Varmsa	-	p	er widerspricht	-
+11b:12.2	דְּקָמַכְחֵישׁ	ד/קא/כחש	ATr/T/Varmsa	-	p	dass er widerspricht	-
+11b:13.17	דְּקָמַכְחֵישׁ	ד/קא/כחש	ATr/T/Varmsa	-	p	dass er widerspricht	-
+12a:5.2	אָמְרַתְּ	אמר	AVqp2ms	-	v	du sagst	Mit ואי wird ein hypothetischer Einwand eingeleitet.
+12a:5.3	טַעְמֵיהוֹן	טעמא	ANcmsc/Sp3mp	-	s	ihre Begründung	Das folgende דרבנן nennt die Bezugspersonen.
+12a:6.7	דְּכִאי	ד/כ/אי	ATr/R/C	-	l	weil selbst wenn	Ungewöhnliche Verbindung דכאי. נמי verstärkt die Einräumung. Zerlegung unsicher.
+12a:9.5	קָמְתָרֵיץ	קא/תרץ	AT/Vprmsa	-	p	er stellt richtig	Objekt ist die eigene frühere Aussage.
+12a:9.6	דִּיבּוּרֵיהּ	דיבורא	ANcmsc/Sp3ms	-	o	seine Aussage	Die Keritot-Liste zerlegt die Form als ד/בר. Zu מתריץ gehört hier die Richtigstellung der Aussage.
+12a:9.20	קָמְתָרֵיץ	קא/תרץ	AT/Vprmsa	-	p	er stellt richtig	Objekt ist die eigene frühere Aussage.
+12a:9.21	דִּבּוּרֵיהּ	דיבורא	ANcmsc/Sp3ms	-	o	seine Aussage	Wiederholung des Ausdrucks mit engerer Schreibung דבוריה.
+12b:3.10	אִיתַּכְחַשׁ	כחש	AVPp3ms	-	p	wurde widerlegt	Bezieht sich auf die erste Aussage.
+12b:5.12	בָּעַלְתָּ	בעל	HVqp2ms	-	p	du hattest Verkehr mit	-
+12b:6.24	נִזְירִי	נזר	HNcmsc/Sp1cs	-	B	mein Nasiräergelübde	נשאלתי על bezeichnet die Bitte um Entbindung vom Gelübde.
+12b:9.5	מְחוּלָּקוֹת	חלק	HVPrfpa	-	a	getrennte	Bezieht sich auf die Zeiten der Unwissenheit.
+12b:12.13	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	aus zwei	Zahlwort im Status constructus vor תַמְחוּיִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+12b:12.20	מְחוּלָּקִין	חלק	HVPrmpa	-	y	gelten als getrennt	Subjekt sind die Schüsseln.
+12b:14.17	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	aus zwei	Zahlwort im Status constructus vor תַמְחוּיִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+12b:14.24	מְחוּלָּקִין	חלק	HVPrmpa	-	y	gelten als getrennt	Subjekt sind die Schüsseln.
+12b:16.13	דַּאֲכָלוֹ	ד/אכל	HTr/Vqp3ms/Sp3ms	-	p	weil er es aß	-
+12b:16.14	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	aus zwei	Zahlwort im Status constructus vor תַמְחוּיִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+12b:23.32	דִּמְשִׁיכָה	ד/משך	ATr/Vqsfsa	-	p	dass es sich hinzieht	Die Keritot-Liste nennt „Heranziehen“. אכילתיה ist Subjekt des andauernden Essens. Die genaue Form bleibt unsicher.
+12b:23.33	אֲכִילְתֵיהּ	אכילתא	ANcfsc/Sp3ms	-	s	sein Essen	Gemeint ist die Dauer des Essvorgangs.
+12b:24.12	אַיפְסֵיק	פסק	AVap3ms	-	p	er unterbrach	-
+12b:24.16	דְּאַיפְסֵיק	ד/פסק	ATr/Vap3ms	-	p	wenn er unterbrach	-
+13a:1.12	דִּשְׁהִיָּ	ד/שהייה	ATr/Ncfsa	-	s	dass die Pause	Mit dem separat gezählten ה zu דשהייה zu verbinden.
+13a:1.13	ה	שהייה	HT	-	F	Schluss von דשהייה	Die Keritot-Liste nennt ein Merkzeichen. Hier schließt das He das Nomen ab.
+13a:14.14	דִּיינַק	ד/ינק	ATr/Vqp3ms	-	p	dass er gesaugt hat	Vergleichsangabe aus Maʾagarim 13460 mit ינק HVqp.
+13a:15.18	בִּתְקִיפָה	ב/תקיפה	HR/Ncfsa	-	d	in einem Zug	אחת zählt den einzelnen Saugvorgang.
+13b:2.5	מְעַיֵּין	מעיין	HNcmsa	-	y	eine Quelle	Die Wiederaufnahme לאו מעיין הוא klärt das ungewöhnlich punktierte מעיין. Vergleichsangabe aus Maʾagarim 18223 mit מעין HNcmpa.
+13b:2.9	נְטַמֵּא	טמא	AVpi3ms	-	p	es soll verunreinigen	Subjekt ist die Milch.
+13b:4.16	קָרִיבָא	קריב	AAafsa	-	y	zugeneigt	Bezogen auf דעתיה des Säuglings.
+13b:13.23	אֲחוֹתַאי	אחותאי	ANp	-	N	Achotai	-
+13b:16.11	חֲרָמִין	חרם	HNcmpa	-	u	dem Heiligtum Verfallenes	Gegenstände eines Cherem in der Aufzählung neben הקדשות.
+13b:16.12	וְהֶקְדֵּשׁוֹת	ו/הקדש	HC/Ncmpa	-	u	und Weihgaben	Weiteres Glied der Aufzählung neben חרמין.
+13b:20.22	וְנֹיקֵם	ו/קום	AC/Vai3ms	-	p	und er soll aufstellen	Gemeint ist das Bestellen eines Sprechers. Die Punktierung וניקם ist ungewöhnlich.
+13b:20.25	לוֹרֵי	ירי	AVai3ms	-	p	er soll entscheiden	Mit ולא verneint. Es geht um Rechtsentscheidungen.
+14a:2.10	מִיגּוֹ	מיגו	AC	-	k	weil zugleich	Ein weiteres Verbot tritt durch Erweiterung des Anwendungsbereichs hinzu.
+14a:6.12	פִּיגּוּלֵיהּ	פיגול	ANcmsc/Sp3ms	-	s	sein Status als Piggul	-
+14a:7.17	מַיְירֵי	ארי	AVarmsa	-	p	er spricht davon	קא מיירי führt den behandelten Fall ein. Die lokale Formtabelle zu Siegal S. 319 nennt ארי im Afel.
+14a:7.18	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier אברים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+14a:10.16	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor זֵיתִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+14a:10.20	מַיְירֵי	ארי	AVarmsa	-	p	er spricht davon	קא מיירי führt den behandelten Fall ein. Die lokale Formtabelle zu Siegal S. 319 nennt ארי im Afel.
+14a:14.12	מַיְירֵי	ארי	AVarmsa	-	p	er spricht davon	קא מיירי führt den behandelten Fall ein. Die lokale Formtabelle zu Siegal S. 319 nennt ארי im Afel.
+14a:14.17	מַיְירֵי	ארי	AVarmsa	-	p	er spricht davon	קא מיירי führt den behandelten Fall ein. Die lokale Formtabelle zu Siegal S. 319 nennt ארי im Afel.
+15a:3.10	מִיקַּרְיָין	קרי	AVirfpa	-	p	sie heißen	Alle Fälle tragen dieselbe Verbotsbezeichnung.
+15a:5.20	שַׁאֲרָה	שארה	HNcfsa	-	q	Blutsverwandtschaft	Im Zitat שארה הנה eine gemeinsame Bezeichnung für die Verwandten.
+15a:20.9	וְאַמְּטוּל	ו/אמטול	AC/R	-	F	und deshalb	In der Verbindung mit הכי. Das weitere ל ist getrennt gezählt.
+15a:20.10	ל	אמטול	AT	-	F	Wortteil bei אמטול	Die Keritot-Liste führt ל als Präposition. Hier gehört das zusätzliche Lamed zur Verbindung mit הכי.
+15a:21.15	אַמְּטוּל	אמטול	AR	-	F	deshalb	Mit dem separat gezählten ל und הכי zu lesen.
+15a:26.2	הַמּוּדְלֵית	ה/דלה	HTd/VHrfsa	-	a	die hochgezogen ist	Bezieht sich auf die Weinrebe über dem Feigenbaum. Vergleichsangabe aus Maʾagarim 7147 mit ה/דלי HTd/VHrfsa.
+15b:3.6	הַכְּרֵישָׁה	ה/כרישה	HTd/Ncfsa	-	o	den Lauch	-
+15b:4.3	וּכְרֵישָׁה	ו/כרישה	HC/Ncfsa	-	s	und der Lauch	-
+15b:5.11	פְּרִישָׁתָן	פרישה	HNcfsc/Sp3fp	-	g	ihrer Ablösung	-
+15b:5.18	הַמְדוּלְדָּל	ה/דלדל	HTd/VPrmsa	-	a	das lose herabhängt	Bezogen auf das Glied.
+15b:5.22	נְטַמְּיֵיהּ	טמא	AVpi3ms/Sp3ms	-	p	es soll ihn verunreinigen	Das Suffix wird durch לאדם erläutert.
+15b:6.4	בְּנִיתָּזִין	ב/נתז	HR/VNrmpa	-	b	bei den wegspritzenden Tropfen	בכל כחן beschreibt die Stärke des Abspritzens.
+15b:6.9	בְּנִיתָּזִין	ב/נתז	HR/VNrmpa	-	b	bei den wegspritzenden Tropfen	בכל כחן beschreibt die Stärke des Abspritzens.
+15b:8.6	נֶחְשָׁבִין	חשב	HVNrmpa	-	p	sie werden berücksichtigt	-
+15b:8.14	בְּנִיתָּזִין	ב/נתז	HR/VNrmpa	-	b	bei den wegspritzenden Tropfen	בכל כחן beschreibt die Stärke des Abspritzens.
+15b:17.4	שְׁאֵלָן	שאל	HVqp3ms/Sp3fp	-	v	er fragte sie	Korrektur שאלן neben שאלו. Das Suffix bezieht sich auf die Befragten.
+15b:19.7	ו	שאל	HVqp3cp	-	v	Endung von „sie fragten“	Das eingeklammerte ו gehört zur Variante שאלו. Ohne Klammer steht שאל im Singular.
+15b:19.10	מזבח	מן/זבח	HR/Ncmsa	-	b	von einem Opfer	Unpunktierte Klammerlesart מזבח אחד. Die Fortsetzung nennt fünf Opfer.
+15b:19.11	אחד	אחד	HAcmsa	-	a	einem	Bestimmt זבח in der Klammerlesart näher.
+15b:22.3	בַּחֲמִשָּׁ	ב/חמש	HR/Acmsa	-	z	bei fünf	Das letzte ה steht separat in eckigen Klammern.
+15b:22.4	ה	חמש	HT	-	F	Schluss von בחמשה	Das ergänzte ה vervollständigt das Zahlwort.
+16a:19.9	דִּכְגוּפִין	ד/כ/גוף	ATr/R/Ncmpa	-	Vergleich	dass wie einzelne Körper	Die Analogie mit getrennten Körpern betrifft die Zählung der Tatbestände.
+16b:8.12	דִּכְגוּפִין	ד/כ/גוף	ATr/R/Ncmpa	-	Vergleich	dass wie einzelne Körper	Die Analogie mit getrennten Körpern betrifft die Zählung der Tatbestände.
+16b:10.12	וַלְדֵי	ולד	HNcmpc	-	s	Ableitungen der	Im Gegensatz zu den Hauptarbeiten.
+16b:11.13	דִּכְגוּפִין	ד/כ/גוף	ATr/R/Ncmpa	-	Vergleich	dass wie einzelne Körper	Die Analogie mit getrennten Körpern betrifft die Zählung der Tatbestände.
+17a:4.2	הָדְתַנְיָא	הא/ד/תני	ATm/Tr/Vqsfsa	-	q	das, was gelehrt wurde	-
+17a:21.2	לֹיה	ל	AR/Sp3ms	-	i	ihm	Ungewöhnliche Punktierung לֹיה in der Antwortformel אמר ליה.
+17b:19.3	אֹתְיוֹם	אתיום	HD	-	D	unmittelbar danach	Zeitangabe zum Auffinden der Blutspur. Griechisches Lehnwort, vgl. Jastrow unter אותיום. Vergleichsangabe aus Maʾagarim 926 mit אותיוס HNcmsa.
+17b:21.12	אִיסּוּרָן	איסור	HNcmsc/Sp3fp	-	o	ihren Verbotsstatus	Die beiden Stücke sind der Bezug des Suffixes. Vergleichsangabe aus Maʾagarim 307875 mit אסור HNcmsa.
+17b:23.8	לְבָרֵר	ל/ברר	HR/Vpc	-	I	zu klären	-
+17b:23.9	אִיסּוּרוֹ	איסור	HNcmsc/Sp3ms	-	o	seinen Verbotsstatus	Die Frage betrifft die nachträgliche Klärung, ob das Stück verboten war.
+18a:2.5	אֹתְיוֹם	אתיום	HD	-	D	unmittelbar danach	Zeitangabe zum Auffinden der Blutspur. Griechisches Lehnwort, vgl. Jastrow unter אותיום.
+18a:5.6	לְשֶׁאִי	ל/ש/אי	HR/Tr/Tn	-	b	und dem Fall, dass es nicht	Zweites Glied nach בין. אי אפשר bezeichnet die Unmöglichkeit der Klärung.
+18a:9.11	אֹתְיוֹם	אתיום	HD	-	D	unmittelbar danach	Zeitangabe zum Auffinden der Blutspur. Griechisches Lehnwort, vgl. Jastrow unter אותיום.
+18b:8.7	וּלְדִידָךְ	ו/ל/דיד	AC/R/R/Sp2ms	-	b	und deiner Ansicht nach	-
+18b:9.5	אַכְלִינּוּן	אכל	AVqp3ms/Sp3mp	-	p	er hat sie gegessen	Ein gemeinsames Vergessen für beide Fälle.
+18b:11.22	תְּרָדָא	תרדא	ANcmsd	-	t	du Tor	Anrede vor dem Verweis auf die Baraita. Vgl. Jastrow zu תרדא II.
+18b:12.26	דְּמִתְיְידַע	ד/ידע	ATr/Virmsa	-	p	dass es bekannt wird	ליה bezeichnet denjenigen, der vom Vergehen erfährt.
+18b:15.18	וּמִדְּסֵיפָא	ו/מן/ד/סיפא	AC/R/Tr/Ncfsd	-	b	und daraus, dass der Schlussteil	-
+18b:17.4	מַעַל״	מעל	HNcmsa	-	q	eine Veruntreuung	Nomen nach תמעול im wiederholenden Ausdruck.
+19a:11.4	אֲמִינָא	אמר	AVqrmsa	1cs	p	ich könnte meinen	-
+19b:10.24	תֶחֱטָא	חטא	HVqi3fs	-	q	sie sündigt	Im Zitat wird נפש als Subjekt vorausgesetzt.
+19b:13.17	בָּהּ׳״	ב	HR/Sp3fs	-	q	bei ihr	Das Suffix im zitierten אשר חטא בה trägt die Einschränkung.
+20a:5.3	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor שֵׁמוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+20a:5.14	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier שמות. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+20a:8.6	מַחְשַׁבְתֵּיהּ	מחשבתא	ANcfsc/Sp3ms	-	s	seine Absicht	-
+20b:5.16	הָדְתַנְיָא	הא/ד/תני	ATm/Tr/Vqsfsa	-	q	das, was gelehrt wurde	-
+21a:13.5	מִדִּלְכֹל	מן/ד/ל/כל	AR/Tr/R/Ncmsc	-	b	daraus, dass für alle	-
+21a:23.22	וְצֵרְפָהּ	ו/צרף	HC/Vpp3ms/Sp3fs	-	p	und er fügte es hinzu	Das Suffix bezieht sich auf das Stück Aas.
+21b:3.22	דְּקָמְחַפֵּי	ד/קא/חפי	ATr/T/Vprmsa	-	p	weil er es bedeckt	Teig verhindert die unmittelbare Berührung.
+21b:3.28	טָעֵון	טען	AVqrmsa	-	p	er trägt	-
+21b:9.5	דְּהַרְבָּעָה	ד/הרבעה	ATr/Ncfsa	-	g	der Kreuzung von Tieren	Unterschieden vom gemeinsamen Pflügen.
+21b:12.6	אֲ	אבל	HC	-	k	aber	Erster Teil von א[בל]. Das folgende בל vervollständigt das Wort.
+21b:12.7	בָל	אבל	HC	-	F	Fortsetzung von „aber“	Die Klammerergänzung ist Teil von א[בל] und hat keine eigene Verbbedeutung.
+21b:18.33	חַיָּיבִ	חייב	HAampa	-	y	haftbar	Die Pluralendung ין steht separat. אין verneint die Haftung.
+21b:18.34	ין	חייב	HT	-	F	Pluralendung von חייבין	Die Keritot-Liste nennt אסור. Die Endung gehört hier zum unmittelbar vorangehenden חייב.
+22a:2.23	שֶׁהֵקַלְתָּה	ש/קלל	HTr/Vhp2ms	-	p	bei dem du milder geurteilt hast	Die parallele Form החמרתה zeigt dieselbe Endung für die zweite Person. Vergleichsangabe aus Maʾagarim 28993 mit קלל HVhp.
+22a:2.34	בַּחֲלָבָן	ב/חלב	HR/Ncmsc/Sp3fp	-	b	bei ihrer Milch	Das nach ל stehende Qamaz gehört zur Form für Milch.
+22a:4.27	לה	ל	AR/Sp3fs	-	o	dies	In אמר לה רב ששת auf den vorgetragenen Satz bezogen. Der unpunktierte Text lässt auch eine Lesung als Empfängerangabe zu.
+22a:11.25	הַתַּמְצִית	ה/תמצית	HTd/Ncfsa	-	g	des Nachsickerns	דם התמצית bezeichnet das nach dem Blutstrom austretende Restblut.
+22a:14.10	קִילּוּחַ	קילוח	HNcmsa	-	g	des Blutstroms	Vergleichsangabe aus Maʾagarim 309846 mit קלוח HNcmsa.
+22a:15.7	הִקִּיז	נקז	HVhp3ms	-	p	er ließ ab	Die Verbindung הקיז דם bezeichnet einen Aderlass. Maʾagarim 20867 und Jastrow unter נקז. Die Keritot-Liste nennt „ableiten“ als Formvorschlag.
+22a:15.8	דָּם	דם	HNcmsa	-	o	Blut	-
+22a:15.9	לִבְהֵמָה	ל/בהמה	HR/Ncfsa	-	b	bei einem Tier	-
+22a:15.10	וְקִיבֵּל	ו/קבל	HC/Vpp3ms	-	p	und fing auf	-
+22a:15.11	דָּמָהּ	דם	HNcmsc/Sp3fs	-	o	sein Blut	Das feminine Suffix bezieht sich auf בהמה. Das Blut ist Objekt zu וקיבל. Die Keritot-Liste nennt „ihr Blut“ als Formvorschlag.
+22a:15.12	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor כוֹסוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+22a:16.9	הִקִּיז	נקז	HVhp3ms	-	p	er ließ ab	Die Verbindung הקיז דם bezeichnet einen Aderlass. Maʾagarim 20867 und Jastrow unter נקז. Die Keritot-Liste nennt „ableiten“ als Formvorschlag.
+22a:16.10	דָּם	דם	HNcmsa	-	o	Blut	-
+22a:16.11	לִבְהֵמָה	ל/בהמה	HR/Ncfsa	-	b	bei einem Tier	-
+22a:16.12	וְקִיבֵּל	ו/קבל	HC/Vpp3ms	-	p	und fing auf	-
+22a:16.13	דָּמָהּ	דם	HNcmsc/Sp3fs	-	o	sein Blut	Das feminine Suffix bezieht sich auf בהמה. Das Blut ist Objekt zu וקיבל. Die Keritot-Liste nennt „ihr Blut“ als Formvorschlag.
+22a:16.14	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	שני zählt hier כוסות. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+22a:19.21	הַתַּמְצִית	ה/תמצית	HTd/Ncfsa	-	g	des Nachsickerns	דם התמצית bezeichnet das nach dem Blutstrom austretende Restblut.
+22b:12.14	קַיְימָא	קום	AVqrfsa	-	F	es steht fest	Mit לן die Einleitung einer anerkannten Regel.
+22b:16.17	וַדָּאִין	ודאי	HAampa	-	a	sichere	Schuldopfer für feststehende Verfehlungen.
+22b:17.14	מִוַּדָּאוֹ	מן/ודאי	HR/Ncmsc/Sp3ms	-	Vergleich	als der sichere Fall	-
+22b:17.16	וַדָּאוֹ	ודאי	HNcmsc/Sp3ms	-	s	sein sicherer Fall	Vergleichsangabe aus Maʾagarim 8542 mit ודאי HNcmsa.
+23b:2.8	עֲלֵייהּו	על	AR/Sp3mp	-	b	auf ihnen	-
+23b:2.9	בְּאִיסּוּר	ב/איסור	HR/Ncmsc	-	b	unter dem Verbot mit	כרת bezeichnet die Folge der Übertretung.
+24a:1.14	דָּמָיו	דמים	HNcmpc/Sp3ms	-	s	sein Erlös	Der Erlös des Gegenstandes wird weitergeleitet. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Keritot-Liste nennt „Blut“ als Formvorschlag.
+24a:2.34	מִיכַּפַּרְנָא	כפר	AVPrmsa	1cs	p	ich erlange Sühne	-
+24a:4.33	וּמַזְּמִי	ו/זמם	AC/Varmpa	-	p	und sie überführen	Die anderen Zeugen widerlegen die Anwesenheit der ersten am Tatort.
+24a:5.29	דְּצָיְיתַ	ד/ציית	ATr/Vqrmsa	2ms	p	dass du Gehör schenkst	Die Endung ת ist als eigener Wortteil abgetrennt.
+24a:5.30	תְּ	ציית	AT	-	F	Endung von דצייתת	Die Keritot-Liste bezieht das Taw auf שרי. Hier bezeichnet es den Angesprochenen.
+24a:5.32	צִיית	ציית	AVqv2ms	-	p	schenke Gehör	Aufforderung, auch die ersten Zeugen zu hören.
+24a:6.3	בְּעֵדֵי	ב/עד	HR/Ncmpc	-	b	bei Zeugen der	עדי הזמה bezeichnet Zeugen, die ein Alibi der früheren Zeugen nachweisen. Vergleichsangabe aus Maʾagarim 23182 mit עוד HVq.
+24a:6.9	בְּעֵדֵי	ב/עד	HR/Ncmpc	-	b	bei Zeugen der	עדי הזמה bezeichnet Zeugen, die ein Alibi der früheren Zeugen nachweisen. Vergleichsangabe aus Maʾagarim 23182 mit עוד HVq.
+24a:8.6	דְּהוּכְּרָה	ד/נכר	HTr/VHp3fs	-	p	dass es erkannt wurde	Subjekt ist das Stück חתיכה.
+24a:8.7	חֲתִיכָה	חתיכה	HNcfsa	-	s	das Stück	Nachgestelltes Subjekt des Passivs הוכרה.
+24a:10.9	דָּמָיו	דמים	HNcmpc/Sp3ms	-	s	sein Erlös	Der Erlös des Gegenstandes wird weitergeleitet. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Keritot-Liste nennt „Blut“ als Formvorschlag.
+24a:10.13	נְדַמְּיֵיהּ	דמי	AVpi3ms/Sp3ms	-	p	er soll es vergleichen	-
+24a:10.22	קָאָתְיָיא	קא/אתי	AT/Vqrfsa	-	p	sie kommt	Subjekt ist מנחת קנאות.
+24a:12.19	יָדַיע	ידע	AVqrmsa	-	p	er weiß	Die vorausgestellte Infinitivform verstärkt das Wissen.
+24a:14.18	דִּבְדִידֵיהּ	ד/ב/דיד	ATr/R/R/Sp3ms	-	b	dass von ihm selbst	-
+24b:2.25	כְּאִי	כ/אי	HR/Tn	-	Vergleich	wie „ich will nicht“	אי אפשי ist als Äußerung zitiert. Die Verneinung gehört zu אפשי.
+24b:2.26	אֶפְשִׁי	אפש	HNcmsc/Sp1cs	-	F	ich will	Die Keritot-Liste gibt den Wunsch wieder. אי im vorangehenden כאי verneint ihn.
+25a:7.6	נִשְׁתְּמִיט	שמט	AVip3ms	-	p	er hätte beiläufig erwähnt	Mit לא wird das Fehlen auch nur eines solchen Lehrsatzes betont. Die Stammbestimmung ist unsicher.
+25a:7.8	דְּנַשְׁמְעִינַן	ד/שמע	ATr/Vai3ms/Sp1cp	-	p	der uns wissen ließe	-
+25a:7.9	עֶגְלָה	עגלה	HNcfsa	-	s	eine junge Kuh	Subjekt des angenommenen Lehrsatzes עגלה בשחיטה כשרה.
+25a:9.12	מִשֶּׁנִּרְאֵית	מן/ש/ראה	HR/Tr/VNrfsa	-	D	sobald sie geeignet ist	Gemeint ist der Zeitpunkt der Eignung des Tieres. Vergleichsangabe aus Maʾagarim 30114 mit ראי HVNp.
+25a:18.19	דְּמִתְיְידַע	ד/ידע	ATr/Virmsa	-	p	dass es bekannt wird	ליה bezeichnet denjenigen, der vom Vergehen erfährt.
+25b:2.6	מַתְנֵית	תני	AVarmsa	2ms	p	du lehrst	Frage an den Gesprächspartner.
+25b:2.9	תְּנֵיתַהּ	תני	AVqp1cs/Sp3fs	-	p	ich habe sie vorgetragen	Die erste Person wird durch ואמר לי im Anschluss deutlich.
+25b:9.10	וַדָּאִין	ודאי	HAampa	-	a	sichere	Schuldopfer für feststehende Verfehlungen.
+25b:10.16	מִטּוּמְאֹת	מן/טומאה	HR/Ncfpc	-	q	von den Unreinheiten der	-
+25b:12.37	וּמַיעֲטֵיהּ	ו/מעט	AC/Vpp3ms/Sp3ms	-	p	und er nahm ihn aus	קרא ist das Subjekt.
+26a:1.1	לְמִפְשְׁטַהּ	ל/פשט	AR/Vqc/Sp3fs	-	I	sie zu entscheiden	Bezieht sich auf die offene Rechtsfrage.
+26a:3.22	וַדָּאִין	ודאי	HAampa	-	a	sichere	Schuldopfer für feststehende Verfehlungen.
+26a:12.16	גג״ג	גגג	HT	-	x	Merkhilfe גג״ג	Erste Buchstabengruppe nach סימן, keine Auflösung der einzelnen Buchstaben angesetzt.
+26a:12.17	ששל״ץ	ששלץ	HT	-	x	Merkhilfe ששל״ץ	Zweite Buchstabengruppe nach סימן, keine Auflösung der einzelnen Buchstaben angesetzt.
+26a:16.11	לְבָרֵר	ל/ברר	HR/Vpc	-	I	zu klären	-
+26a:20.12	אָתְאָן	אתי	AVqrfpa	-	p	sie ergeben sich	Die Ableitung aus dem Fall des Einzelnen wird verneint.
+26a:27.18	בְּקׇרְבָּ	ב/קרבן	HR/Ncmsc/Sp3mp	-	b	bei ihrem Opfer	Gesamtform בקרב[נָ]ן mit zwei separat gezählten Wortteilen. Das Suffix ן bezieht sich auf die Opfernden.
+26a:27.19	נָ	קרבן	HT	-	F	Ergänzung zu „Opfer“	Das eingeklammerte נָ gehört zu בקרב[נָ]ן und ist kein eigenes Wort.
+26a:27.20	ן	קרבן	HT	-	F	Suffix von בקרבנן	Schluss der durch die Klammerergänzung aufgeteilten Form.
+26a:27.25	בְּקׇרְבָּ	ב/קרבן	HR/Ncmsc/Sp3mp	-	b	bei ihrem Opfer	Gesamtform בקרב[נָ]ן mit zwei separat gezählten Wortteilen. Das Suffix ן bezieht sich auf die Opfernden.
+26a:27.26	נָ	קרבן	HT	-	F	Ergänzung zu „Opfer“	Das eingeklammerte נָ gehört zu בקרב[נָ]ן und ist kein eigenes Wort.
+26a:27.27	ן	קרבן	HT	-	F	Suffix von בקרבנן	Schluss der durch die Klammerergänzung aufgeteilten Form.
+26a:30.12	דְּמִתְיְידַע	ד/ידע	ATr/Virmsa	-	p	dass es bekannt wird	ליה bezeichnet denjenigen, der vom Vergehen erfährt.
+26b:3.17	עִנְיָן	ענין	HNcmsa	-	y	von Belang	In der Auslegungsformel אם אינו ענין.
+26b:3.18	לְגוּפֵיהֶן	ל/גוף	HR/Ncmpc/Sp3fp	-	b	für sie selbst	-
+26b:3.27	דְּמִתְיְידַע	ד/ידע	ATr/Virmsa	-	p	dass es bekannt wird	ליה bezeichnet denjenigen, der vom Vergehen erfährt.
+26b:7.13	קָמְנַטַּר	קא/נטר	AT/Vprmsa	-	p	er wartet ab	-
+26b:10.2	מִשֶּׁנִּמְלְקָה	מן/ש/מלק	HR/Tr/VNp3fs	-	D	nachdem die Melika vollzogen wurde	Bezogen auf das Vogelopfer.
+26b:11.11	מִשֶּׁנִּמְלְקָה	מן/ש/מלק	HR/Tr/VNp3fs	-	D	nachdem die Melika vollzogen wurde	Bezogen auf das Vogelopfer. Vergleichsangabe aus Maʾagarim 17769 mit מלק HVNp3fs.
+26b:13.2	מִשֶּׁנִּמְלְקָה	מן/ש/מלק	HR/Tr/VNp3fs	-	D	nachdem die Melika vollzogen wurde	Bezogen auf das Vogelopfer.
+26b:20.9	דְּאַפְרֵישִׁנּוּ	ד/פרש	ATr/Vap3ms/Sp3mp	-	p	die er bestimmt hatte	Das abschließende ן von דאפרישנו[ן] steht separat. Bezug sind zwei Sela.
+26b:20.10	ן	פרש	AT	-	F	Schluss von דאפרישנון	Letzter Buchstabe des Objektsuffixes für die beiden Sela.
+27a:3.7	חוּמְשִׁין	חומש	HNcmpa	-	g	der Fünftelzuschläge	-
+27a:5.17	חוּמְשִׁין	חומש	HNcmpa	-	g	der Fünftelzuschläge	-
+27a:6.26	דָּמָיו	דמים	HNcmpc/Sp3ms	-	s	sein Erlös	Der Erlös des Gegenstandes wird weitergeleitet. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Keritot-Liste nennt „Blut“ als Formvorschlag.
+27a:10.10	אַחֲרִינֵא	אחרינא	AAampa	-	a	weitere	Die Zahl vier wird noch einmal hinzugerechnet. Form des Plurals unsicher.
+27a:17.11	דְּוָלָד	ד/ולד	ATr/Ncmsa	-	s	dass das Jungtier	-
+27a:21.12	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Keritot-Liste nennt „Blut“ als Formvorschlag.
+27a:22.4	הוּזְלוּ	זול	HVHp3cp	-	p	sie wurden billiger	Nachgestelltes Subjekt sind die Lämmer.
+27a:22.5	טְלָאִים	טלה	HNcmpa	-	s	Lämmer	Die Lämmer werden billiger.
+27a:23.31	יוּזְלוּ	זול	HVHi3mp	-	p	sie könnten billiger werden	-
+27a:23.32	טְלָאִים	טלה	HNcmpa	-	s	Lämmer	Nachgestelltes Subjekt von יוזלו.
+27a:23.40	לִימַּדְנוּ	למד	HVpp1cp	-	p	wir haben gelehrt	Korrektur von לא שמענו zu לא לימדנו. Vergleichsangabe aus Maʾagarim 16017 mit למד HVpp.
+27a:25.18	יוּזְלוּ	זול	HVHi3mp	-	p	sie könnten billiger werden	-
+27a:25.19	טְלָאִים	טלה	HNcmpa	-	s	Lämmer	Nachgestelltes Subjekt von יוזלו.
+27b:5.19	נְזִירוֹתָיו	נזירות	HNcfpc/Sp3ms	-	o	seine Nasiräerzeiten	Gemeint ist der Abschluss durch die Schur. Vergleichsangabe aus Maʾagarim 19999 mit נְזִירוּת .
+27b:10.19	מָעֵיל	מעל	HVqrmsa	-	p	er begeht eine Veruntreuung	-
+27b:10.20	כַּפּוֹרֵי	כפר	AVpc	-	I	Sühne erlangen	Der Infinitiv nimmt die Wurzel des folgenden מכפר vorweg.
+27b:11.6	מָעֵיל	מעל	HVqrmsa	-	p	er begeht eine Veruntreuung	-
+27b:16.4	וְלִשְׂעִירָה	ו/ל/שעירה	HC/R/Ncfsa	-	b	und für eine Ziege	-
+27b:16.8	הֶעֱנִי	עני	HVhp3ms	-	p	er wurde ärmer	Der weitere Vermögensverlust führt zur kleineren Opfergabe.
+27b:17.4	שְׂעִירָה	שעירה	HNcfsa	-	o	eine Ziege	Die Keritot-Liste enthält „Stadt“. Es geht um zwei mögliche Opfertiere.
+27b:17.5	וְנִסְתָּאֲבוּ	ו/סאב	HC/VDp3cp	-	p	und sie bekamen einen Makel	-
+27b:17.11	וְנִסְתָּאֵב	ו/סאב	HC/VDp3ms	-	p	und er wurde untauglich	Subjekt ist der Vogel.
+27b:19.28	נַחֲלִינּוּן	חלל	AVpi3ms/Sp3mp	-	p	er übertrage ihren Weihestatus	Die Gelder sind der Bezug des Suffixes, der Vogel ist das Ziel.
+27b:19.31	דְּנַיְיתֵי	ד/אתי	ATr/Vai3ms	-	p	sodass er bringt	-
+27b:21.7	וְאַדְּמַיְיתֵי	ו/עד/ד/אתי	AC/R/Tr/Varmsa	-	D	und bevor er bringt	-
+27b:21.9	נוֹסֵיף	יסף	AVai3ms	-	p	er soll hinzufügen	Dasselbe Subjekt wie העשיר und ונייתי. Das Nun gehört hier zur dritten Person.
+27b:21.14	נוֹסֵיף	יסף	AVai3ms	-	p	er soll hinzufügen	Dasselbe Subjekt wie העשיר und ונייתי. Das Nun gehört hier zur dritten Person.
+27b:22.10	כְּתַיב	כתב	AVqp3ms	-	p	er geschrieben hätte	-
+28a:2.8	מִינָה	מן	AR/Sp3fs	-	F	daraus	Schlussformel שמע מינה.
+28a:2.16	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Keritot-Liste nennt „Blut“ als Formvorschlag.
+28a:4.13	שֶׁתִּסְתָּאֵב	ש/סאב	HTr/Vti3fs	-	p	bis es einen Makel bekommt	-
+28a:12.13	שֶׁיקִּדֵּשׁ	ש/קדש	HTr/Vpp3ms	-	p	wo er geheiligt hat	Das vorangestellte ש gehört zum Relativsatz. Parallel zu קידש השם. Das zusätzliche Jod der Vorlage ist auffällig.
+28a:12.14	הַגּוֹרָל	ה/גורל	HTd/Ncmsa	-	s	das Los	Die Keritot-Liste nennt das Los. Es ist Subjekt der Heiligung, parallel zu השם.
+28a:15.31	שֶׁיקִּדֵּשׁ	ש/קדש	HTr/Vpi3ms	-	p	dass er heiligen soll	Subjekt ist השם, die ausdrückliche Bestimmung.
+28a:18.5	לְעוֹלָתִי״	ל/עולה	HR/Ncfsc/Sp1cs	-	b	für mein Brandopfer	-
+28a:21.15	הַפְרָשָׁתוֹ	הפרשה	HNcfsc/Sp3ms	-	g	seiner Aussonderung	-
+28a:31.7	עֲזָרָה	עזרה	HNcfsa	-	s	der Tempelvorhof	Der Vorhof wird als Sprecher personifiziert.
+28a:31.8	צְווֹחָה	צווחה	HNcfsa	-	Thema	Ruf	Jeweils durch eine Ordnungszahl bestimmt.
+28a:32.1	צְווֹחָה	צווחה	HNcfsa	-	Thema	Ruf	Jeweils durch eine Ordnungszahl bestimmt.
+28a:32.8	נִדְבַּאי	נדבאי	HNp	-	N	Nidbai	-
+28a:32.13	כְּרֵסוֹ	כרס	HNcfsc/Sp3ms	-	o	seinen Bauch	Vergleichsangabe aus Maʾagarim 15284 mit כָּרֵס .
+28a:32.19	נִדְבַּאי	נדבאי	HNp	-	N	Nidbai	-
+28b:2.1	צְווֹחָה	צווחה	HNcfsa	-	Thema	Ruf	Jeweils durch eine Ordnungszahl bestimmt.
+28b:2.9	פִּיכַאי	פיכאי	HNp	-	N	Pichai	-
+28b:3.1	צְווֹחָה	צווחה	HNcfsa	-	Thema	Ruf	Jeweils durch eine Ordnungszahl bestimmt.
+28b:3.12	וּמְבַזֶּה	ו/בזה	HC/Vprmsa	-	p	und er missachtet	Im Gegensatz zur Ehre, die er sich selbst erweist.
+28b:4.18	נְשַׁיְּילֵיהּ	שאל	AVpi1cp/Sp3ms	-	p	fragen wir ihn	Der Name des Befragten folgt.
+28b:5.24	קַצְיוּהּ	קצץ	AVqp3mp/Sp3ms	-	p	sie schnitten sie ab	Das Suffix greift die nachgestellte Hand vorweg.
+28b:5.26	שְׂמָאלָא	שמאל	ANcmsd	-	a	linke	Bezieht sich auf ידיה im Gegensatz zur rechten Hand.
+28b:5.30	לִיקְצְ	קצץ	AVqi3mp/Sp3ms	-	p	sie sollen sie abschneiden	Mit der folgenden Endung יוה als ליקציוה zu lesen.
+28b:5.31	יוּהּ	קצץ	AT	-	F	Endung von ליקציוה	Plural und Objektbezug der vorangehenden Verbform. Kein eigener Imperativ.
+28b:6.16	שֶׁמּוּבְחָרִין	ש/בחר	HTr/VHrmpa	-	p	weil sie bevorzugt sind	-
 28b:8.1	אָמַר	אמר	HVqp3ms	-	v	sagte	-
 28b:8.2	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
 28b:8.3	אֶלְעָזָר	אלעזר	HNp	-	S	Elasar	-

@@ -410,6 +410,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 25a:2.38	לְהוֹן	ל	AR/Sp3mp	-	i	ihnen	-
 25a:2.39	שְׁמָא	שם	ANcmsd	-	o	den Namen	-
 25a:2.40	זוּזֵי	זוז	ANcmpa	-	A	Sus	Jastrow, אִיסְקוּנְדְּרֵי zu Ned. 25a, beschreibt Spielsteine, denen der Schwörende für sich die Bezeichnung „Sus“ gibt.
+29a:2.8	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes.
+29a:2.12	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes.
+29a:5.19	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes.
+29b:1.16	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes.
+29b:2.7	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes.
 30b:6.2	מַאי	מאי	APi	-	f	was	-
 30b:6.3	טַעְמָא	טעם	ANcmsd	-	s	ist der Grund	-
 30b:6.4	מִדְּלָא	מן/ד/לא	AR/Tr/Tn	-	m	daraus, dass nicht	-
@@ -791,8 +796,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 72b:10.14	יְפֵרֶנּוּ״	פרר	HVhi3ms/Sp3ms	-	p	er hebt es auf	Im Zitat aus Num 30,14 ist אִישָׁהּ mit dem Suffix „ihr“ das Subjekt. Das Objektsuffix an beiden Verben verweist auf das Gelübde oder die eidliche Verpflichtung.
 73a:2.12	בַּעַל	בעל	HNcmsa	-	s	ein Ehemann	-
 73a:5.3	בַּעַל	בעל	HNcmsa	-	Thema	ein Ehemann	-
+74a:7.10	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor יְבָמִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 74b:1.21	שֶׁמֵּיפֵר	ש/פרר	HTr/Vhrmsa	-	p	dass er aufhebt	-
 74b:1.22	נְדָרֶיהָ	נדר	HNcmpc/Sp3fs	-	o	ihre Gelübde	-
+74b:7.7	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor יְבָמִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 76b:1.10	אִישָׁהּ	איש	HNcmsc/Sp3fs	-	s	ihr Ehemann	-
 76b:1.11	יְקִימֶנּוּ	קום	HVhi3ms/Sp3ms	-	p	er bestätigt es	Im Zitat aus Num 30,14 ist אִישָׁהּ mit dem Suffix „ihr“ das Subjekt. Das Objektsuffix an beiden Verben verweist auf das Gelübde oder die eidliche Verpflichtung.
 76b:1.12	וְאִישָׁהּ	ו/איש	HC/Ncmsc/Sp3fs	-	s	und ihr Ehemann	-
@@ -938,6 +945,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 84a:2.3	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	Die Frage ist, ob die allgemeine Bezeichnung בריות für die Menschen den eigenen Ehemann einschließt.
 84a:2.12	וְיָפֵר	ו/פרר	HC/Vhi3ms	-	p	und er hebe auf	-
 84a:2.13	לָהּ	ל	HR/Sp3fs	-	i	für sie	-
+84b:9.21	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Nedarim-Liste nennt „Blut“ als Formvorschlag.
+84b:9.33	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Nedarim-Liste nennt „Blut“ als Formvorschlag.
 85a:4.20	לְבַעַל	ל/בעל	HR/Ncmsc	-	o	den Herrn	-
 85a:4.21	הַבַּיִת	ה/בית	HTd/Ncmsa	-	g	des Hauses	-
 85b:7.8	לְבַעַל	ל/בעל	HR/Ncmsa	-	i	dem Ehemann	-

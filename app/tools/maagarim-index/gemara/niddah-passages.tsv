@@ -93,6 +93,16 @@ ref	word	lemma	morph	subject	role	gloss	note
 3a:19.18	הֶעֱמִידוּהוּ	עמד	HVhp3cp/Sp3ms	-	p	sie hielten es zurück	Subjekt sind die Wände des Mutterleibs. Das Suffix verweist auf das Blut.
 3a:22.6	לְהַאיְךְ	ל/האיך	AR/Pdms	-	b	nach jener	האיך bestimmt לישנא und verweist auf die andere Fassung der Erklärung.
 3b:1.7	לְהַאיְךְ	ל/האיך	AR/Pdms	-	b	nach jener	Die Alternative zu להני לישני ist die einzelne andere Fassung.
+5a:10.9	עֵד	עד	HNcmsa	-	s	das Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+8a:7.6	עֵד	עד	HNcmsa	-	g	eines Zeugen	על פי עד אחד bezieht sich auf eine Zeugenaussage. אחד bestimmt den einzelnen Zeugen. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+9a:7.7	דָּמֶיהָ	דם	HNcmpc/Sp3fs	-	s	ihre Blutungen	דמיה מסולקין bezeichnet das Ausbleiben der Blutungen. Die Niddah-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+9a:7.14	דָּמֶיהָ	דם	HNcmpc/Sp3fs	-	s	ihre Blutungen	דמיה מסולקין bezeichnet das Ausbleiben der Blutungen. Die Niddah-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+11b:6.21	בְּעֵדִים	ב/עד	HR/Ncmpa	-	b	mit Prüftüchern	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren.
+12a:3.15	וָעֵד	ו/עד	HC/Ncmsa	-	u	und der Prüfer	Das Gleichnis lässt das Prüftuch als „Prüfer“ auftreten. Jastrow unter עֵד zu Niddah 12a und 14b.
+12a:3.22	עֵד	עד	HNcmsa	-	s	der Prüfer	Das Gleichnis lässt das Prüftuch als „Prüfer“ auftreten. Jastrow unter עֵד zu Niddah 12a und 14b. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+12b:3.6	מְשַׁמֶּשֶׁת	שמש	HVprfsa	-	p	sie hat Verkehr	Prädikatives Partizip in der Aussage des R. Chanina ben Antigonos.
+12b:3.7	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	mit zwei	Zahlwort im Status constructus vor עִדִּים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+12b:3.8	עִדִּים	עד	HNcmpa	-	g	Prüftüchern	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren.
 13a:2.2	מַאי	מאי	APi	-	f	worin	-
 13a:2.3	שְׁנָא	שנא	AVqp3ms	-	p	liegt der Unterschied	-
 13a:2.4	נָשִׁים	אשה	HNcfpa	-	Thema	bei Frauen	-
@@ -110,7 +120,35 @@ ref	word	lemma	morph	subject	role	gloss	note
 13a:2.16	הַרְגָּשָׁה	הרגשה	HNcfsa	-	g	mit Erregung	הרגשה bezeichnet hier die von der Gemara vorausgesetzte sexuelle Erregung bei der Untersuchung. Auf 57b geht es um die Wahrnehmung eines Blutabgangs.
 13a:2.17	נִינְהוּ	נינהו	APp3mp	-	K	gehören	-
 13a:2.18	תִּקָּצֵץ	קצץ	HVNi3fs	-	q	sie soll abgehauen werden	Das feminine Verb bezieht sich auf יד in der besprochenen Mischna. Die spätere Diskussion fragt, ob die drastische Formulierung ein Urteil oder einen Fluch meint.
+14a:11.3	בְּעֵד	ב/עד	HR/Ncmsa	-	b	mit einem Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „mit einem Zeugen“ als Formvorschlag.
+14a:13.3	בְּעֵד	ב/עד	HR/Ncmsa	-	b	mit einem Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „mit einem Zeugen“ als Formvorschlag.
+14a:16.5	בְּעֵד	ב/עד	HR/Ncmsa	-	b	mit einem Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „mit einem Zeugen“ als Formvorschlag.
+14b:5.11	בְּעֵד	ב/עד	HR/Ncmsa	-	b	mit einem Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „mit einem Zeugen“ als Formvorschlag.
+14b:14.14	וָעֵד	ו/עד	HC/Ncmsa	-	u	und der Prüfer	Das Gleichnis lässt das Prüftuch als „Prüfer“ auftreten. Jastrow unter עֵד zu Niddah 12a und 14b.
+14b:14.21	עֵד	עד	HNcmsa	-	s	der Prüfer	Das Gleichnis lässt das Prüftuch als „Prüfer“ auftreten. Jastrow unter עֵד zu Niddah 12a und 14b. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+14b:18.23	עֵד	עד	HNcmsa	-	o	ein Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+14b:21.15	עֵד	עד	HNcmsa	-	o	ein Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+14b:23.9	עֵד	עד	HNcmsa	-	s	das Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Im Satz geht es darum, ob sie das Tuch bereits in der Hand hat. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+14b:23.19	עֵד	עד	HNcmsa	-	s	das Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Im Satz geht es darum, ob sie das Tuch bereits in der Hand hat. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+14b:23.30	עֵד	עד	HNcmsa	-	o	ein Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+15a:7.4	עֵד	עד	HNcmsa	-	s	das Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Im Satz geht es darum, ob sie das Tuch bereits in der Hand hat. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+15a:7.7	עֵד	עד	HNcmsa	-	s	das Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Im Satz geht es darum, ob sie das Tuch bereits in der Hand hat. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+15a:7.10	עֵד	עד	HNcmsa	-	s	das Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Im Satz geht es darum, ob sie das Tuch bereits in der Hand hat. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+16b:1.20	עֵדִים	עד	HNcmpa	-	g	Prüftücher	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren.
+16b:1.31	דַּיָּהּ	די	HD/Sp3fs	-	p	ihr genügen	דיה leitet die Aussage der Schule Hillels ein. Zwei Prüftücher genügen für die ganze Nacht. Die Niddah-Liste nennt „ihr genügt“ als Formvorschlag.
+16b:1.32	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	mit zwei	שני zählt hier עדים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+16b:1.33	עֵדִים	עד	HNcmpa	-	g	Prüftüchern	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren.
+16b:9.12	בְּעֵד	ב/עד	HR/Ncmsa	-	b	mit einem Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „mit einem Zeugen“ als Formvorschlag.
+17a:18.18	בְּעֵד	ב/עד	HR/Ncmsa	-	b	mit einem Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „mit einem Zeugen“ als Formvorschlag.
+17a:18.21	בְּעֵד	ב/עד	HR/Ncmsa	-	b	mit einem Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „mit einem Zeugen“ als Formvorschlag.
 18a:8.15	אָטוּם	אטם	HVqsmsa	-	a	unvollständig ausgebildet	Zum Ausdruck גוף אטום siehe die Definition in Niddah 23b,16. Der Umfang des fehlenden Körperteils ist strittig.
+19a:12.28	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	an zwei	Zahlwort im Status constructus vor כְּותָלִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+19a:19.6	דָּמֶיהָ״	דם	HNcmpc/Sp3fs	-	q	„ihr Blut“	Der Plural דמיה wird im Schriftbeweis zitiert. Das Suffix bezieht sich auf die Frau. Die Niddah-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+19a:19.7	דָּמֶיהָ״	דם	HNcmpc/Sp3fs	-	q	„ihr Blut“	Der Plural דמיה wird im Schriftbeweis zitiert. Das Suffix bezieht sich auf die Frau. Die Niddah-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+19a:22.11	דָּמֶיהָ״	דם	HNcmpc/Sp3fs	-	q	„ihr Blut“	Der Plural דמיה wird im Schriftbeweis zitiert. Das Suffix bezieht sich auf die Frau. Die Niddah-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+19a:22.12	דָּמֶיהָ״	דם	HNcmpc/Sp3fs	-	q	„ihr Blut“	Der Plural דמיה wird im Schriftbeweis zitiert. Das Suffix bezieht sich auf die Frau. Die Niddah-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+19b:2.9	דָּמֶיהָ״	דם	HNcmpc/Sp3fs	-	q	„ihr Blut“	Der Plural דמיה wird im Schriftbeweis zitiert. Das Suffix bezieht sich auf die Frau. Die Niddah-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+19b:2.10	דָּמֶיהָ״	דם	HNcmpc/Sp3fs	-	q	„ihr Blut“	Der Plural דמיה wird im Schriftbeweis zitiert. Das Suffix bezieht sich auf die Frau. Die Niddah-Liste nennt „ihr Gegenwert“ als Formvorschlag.
 21a:9.2	אָמַר	אמר	HVqp3ms	-	v	sagte	-
 21a:9.3	רַב	רב	HNcmsa	-	t	Rav	-
 21a:9.4	יְהוּדָה	יהודה	HNp	-	S	Jehuda	Rav Jehuda überliefert Samuels Erklärung zu Rabbi Jehuda. Die vier Blutarten werden im weiteren Verlauf nach ihrer Farbe bestimmt.
@@ -158,6 +196,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 24a:9.12	אָטוּם	אטם	HVqsmsa	-	a	unvollständig ausgebildet	Zum Ausdruck גוף אטום siehe die Definition in Niddah 23b,16. Der Umfang des fehlenden Körperteils ist strittig.
 24b:2.7	גּוּף	גוף	HNcmsa	-	g	Körper	בריית גוף wird der Bildung des Kopfes gegenübergestellt.
 28a:5.15	אָטוּם	אטם	HVqsmsa	-	a	unvollständig ausgebildet	Zum Ausdruck גוף אטום siehe die Definition in Niddah 23b,16. Der Umfang des fehlenden Körperteils ist strittig.
+31a:16.1	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor בְּנֵי. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 31b:21.2	הֵיכִי	היכי	AD	-	f	wie	In היכי דמי erfragt das Adverb die genauen Umstände des Falls.
 31b:21.3	דָּמֵי	דמי	AVqrmsa	-	p	liegt der Fall	-
 31b:21.4	אִי	אי	AC	-	l	wenn	-
@@ -172,6 +211,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 31b:21.13	דִּידְהוּ	דיד	APp3mp	-	s	die Ihrigen	Die beiden Possessivformen beziehen sich auf die in der Diskussion unterschiedenen Gruppen von Mädchen. Das Urteil über die Unreinheit ist in beiden Halbsätzen mitverstanden.
 31b:21.14	נָמֵי	נמי	AD	-	d	ebenfalls	-
 31b:21.15	לָא	לא	ATn	-	m	nicht	-
+38b:17.21	דָּמֶיהָ״	דם	HNcmpc/Sp3fs	-	g	ihres Blutes	Das Zitat ממקור דמיה führt die Blutungsquelle an. Die Niddah-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+38b:17.22	דָּמֶיהָ	דם	HNcmpc/Sp3fs	-	q	„ihr Blut“	Der Plural דמיה wird im Schriftbeweis zitiert. Das Suffix bezieht sich auf die Frau. Die Niddah-Liste nennt „ihr Gegenwert“ als Formvorschlag.
 40a:4.2	אָמַר	אמר	HVqp3ms	-	v	sagte	-
 40a:4.3	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
 40a:4.4	מָנִי	מני	HNp	-	S	Mani	-
@@ -192,6 +233,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 40a:4.19	בִּמְקוֹם	ב/מקום	HR/Ncmsc	-	R	an dem Ort	-
 40a:4.20	שֶׁהִיא	ש/היא	HTr/Pp3fs	-	s	an dem sie	-
 40a:4.21	מַזְרַעַת	זרע	HVhrfsa	-	p	Samen hervorbringt	Auf das Zitat aus Lev 12,2 folgt die Auslegung zum Geburtsweg. מזרעת nimmt dabei das Verb תזריע des Verses auf.
+47a:15.8	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Niddah-Liste nennt „Blut“ als Formvorschlag.
 48a:14.7	וַהֲלֹא	ו/ה/לא	HC/Ti/Tn	-	f	und ist denn nicht	-
 48a:14.8	בָּא	בוא	HVqp3ms	-	p	eingetreten	Das erste בא gehört zur Rückfrage über das Reifezeichen. Das zweite greift den Wortlaut auf, den die Antwort Rabbi Meir zuordnet. Die andere Wendung wird den Rabbinen zugeschrieben.
 48a:14.9	בָּא״	בוא	HVqp3ms	-	q	es ist eingetreten	Das erste בא gehört zur Rückfrage über das Reifezeichen. Das zweite greift den Wortlaut auf, den die Antwort Rabbi Meir zuordnet. Die andere Wendung wird den Rabbinen zugeschrieben.
@@ -259,6 +301,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 57b:5.15	עַד	עד	HR	-	r	erst dann	-
 57b:5.16	שֶׁתַּרְגִּישׁ	ש/רגש	HTr/Vhi3fs	-	p	wenn sie es spürt	Das erste בבשרה zitiert Lev 15,19. Samuel deutet es anschließend als körperliches Spüren des Blutabgangs.
 57b:5.17	בִּבְשָׂרָהּ	ב/בשר	HR/Ncmsc/Sp3fs	-	b	an ihrem Körper	Das erste בבשרה zitiert Lev 15,19. Samuel deutet es anschließend als körperliches Spüren des Blutabgangs.
+57b:11.3	עֵד	עד	HNcmsa	-	s	das Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+57b:13.6	עֵד	עד	HNcmsa	-	g	des Prüftuchs	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+58b:21.2	בְּעַד	ב/עד	HR/R	-	q	bei „bis“	Die Wendung עד ועד בכלל fragt, ob der Grenzwert eingeschlossen ist. Vokalisiert עַד.
+59a:13.1	עֵד	עד	HNcmsa	-	s	das Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
+59a:15.19	בְּעֵד	ב/עד	HR/Ncmsa	-	b	beim Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „mit einem Zeugen“ als Formvorschlag.
 59b:3.2	מַאי	מאי	APi	-	f	worin	-
 59b:3.3	שְׁנָא	שנא	AVqp3ms	-	p	liegt der Unterschied	-
 59b:3.4	עוֹמֶדֶת	עמד	HVqrfsa	-	Thema	wenn sie steht	-
@@ -278,6 +325,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 59b:3.18	לְמָקוֹר	ל/מקור	HR/Ncmsa	-	R	zur Gebärmutter	-
 59b:3.19	וְאַיְיתִי	ו/אתי	AC/Vap3mp	-	p	und brachte mit	-
 59b:3.20	דָּם	דם	HNcmsa	-	o	Blut	-
+60a:12.7	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	auf zwei	Zahlwort im Status constructus vor שְׁבִילִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+60a:15.13	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	auf zwei	Zahlwort im Status constructus vor שְׁבִילִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 64b:8.2	אָמַר	אמר	HVqp3ms	-	v	sagte	-
 64b:8.3	רַב	רב	HNcmsa	-	t	Rav	-
 64b:8.4	נַחְמָן	נחמן	HNp	-	S	Nachman	-
@@ -302,6 +351,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 64b:8.23	וְלָא	ו/לא	AC/Tn	-	m	und kein	-
 64b:8.24	שְׁנָא	שנא	AVqp3ms	-	p	Unterschied besteht	-
 64b:8.25	הָכִי	הכי	AD	-	d	so	-
+68b:7.22	דָּמֶיהָ	דם	HNcmpc/Sp3fs	-	s	ihre Blutungen	דמיה מסולקין bezeichnet das Ausbleiben der Blutungen. Die Niddah-Liste nennt „ihr Gegenwert“ als Formvorschlag.
 72b:10.4	מַאי	מאי	APi	-	f	wie ist das	Die ersten drei Wörter setzen noch Mischna Niddah 10,8 fort. Mit מאי לאו beginnt die Frage, ob alle dieselbe Auffassung vertreten.
 72b:10.5	לַָאו	לאו	ATn	-	m	etwa nicht	-
 72b:10.6	דִּבְרֵי	דבר	HNcmpc	-	c	die Ansicht	-

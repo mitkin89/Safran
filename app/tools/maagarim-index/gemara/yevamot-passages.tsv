@@ -63,6 +63,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 3a:1.16	עִיקָּר	עיקר	ANcmsc	-	s	der eigentliche Grund	-
 3a:1.17	אִיסּוּרָא	איסור	ANcmsd	-	g	des Verbots	-
 3a:1.18	מִדְּרָשָׁא	מן/דרש	AR/Ncmsd	-	y	aus der Auslegung	-
+4a:12.7	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	Zahlwort im Status constructus vor לָאוִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 7b:2.21	דְּאִישְׁתְּרַא	ד/שרי	ATr/Vip3ms	-	p	dass es erlaubt wurde	Die Klammern der Ausgabe teilen דאשתרא[י] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Gemeint ist das Verbot der Ehe mit der Frau des Bruders.
 7b:2.22	י	שרי	AVip3ms	-	U	Wortende	Die Klammern der Ausgabe teilen דאשתרא[י] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Gemeint ist das Verbot der Ehe mit der Frau des Bruders.
 12a:9.12	דַּעֲקַרְ	ד/עקר	ATr/Vqp3fs/Sp3mp	-	p	dass sie diese aufhob	Die Klammern der Ausgabe teilen דעקר[ת]ינהו auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Das Suffix greift dem Plural נישואין für die Ehe voraus.
@@ -72,6 +73,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 17a:5.38	א	כפל	AVPsfsa	-	U	feminine Endung	Die Klammern der Ausgabe teilen דמכפל[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Bezug auf die beiden Teile der Stadt.
 19a:1.5	וְאִיפְּטוֹרֵ	ו/פטר	AC/Vic	-	I	und befreit werden	Die Klammern der Ausgabe teilen ואיפטור[י] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 19a:1.6	י	פטר	AVic	-	U	Infinitivendung	Die Klammern der Ausgabe teilen ואיפטור[י] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
+19a:5.25	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor יְבָמִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+19a:7.11	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor יְבָמִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+19a:8.27	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier יבמים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+19a:9.1	כּוּלָּהּ	כל	ANcmsc/Sp3fs	-	s	sie insgesamt	Das Suffix verweist auf die gesamte Aussage, deren Fall im Folgenden bestimmt wird.
+19a:9.2	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor יְבָמִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 19b:7.1	מַאי	מאי	APi	-	f	was	-
 19b:7.2	טַעְמָא	טעם	ANcmsd	-	s	ist der Grund	-
 19b:7.3	דְּרַבִּי	ד/רבי	ATr/Ncmsa	-	g	von Rabbi	-
@@ -262,9 +268,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 48a:10.20	ה	אמר	HVNp3fs	-	U	feminine Endung	Die Klammern der Ausgabe teilen נאמר[ה] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Das feminine Subjekt ist עשייה.
 48a:10.23	וְנֶאֶמְרָ	ו/אמר	HC/VNp3fs	-	p	und wurde gesagt	Die Klammern der Ausgabe teilen ונאמר[ה] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Das feminine Subjekt ist עשייה.
 48a:10.24	ה	אמר	HVNp3fs	-	U	feminine Endung	Die Klammern der Ausgabe teilen ונאמר[ה] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Das feminine Subjekt ist עשייה.
+51a:9.17	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor יְבָמִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+51a:10.47	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier יבמים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+51b:1.10	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor יְבָמִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+51b:7.11	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor יְבָמִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 52a:8.5	דִּ	ד	ATr	-	l	der	Die Klammern der Ausgabe teilen ד[מ]שהי auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 52a:8.6	מְ	שהי	AVprmsa	-	U	Partizippräfix	Die Klammern der Ausgabe teilen ד[מ]שהי auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 52a:8.7	שַׁהֵי	שהי	AVprmsa	-	p	hinauszögert	Die Klammern der Ausgabe teilen ד[מ]שהי auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
+53a:6.19	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor יְבָמִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 63b:15.1	אַל	אל	HTn	-	m	nicht	-
 63b:15.2	תֵּצַר	צרר	HVqi2ms	-	p	sorge dich	-
 63b:15.3	צָרַת	צרה	HNcfsc	-	o	um die Sorge	Im Spruch über den kommenden Tag bedeutet צרת מחר „die Sorge von morgen“. Das gleiche Wort bezeichnet im Eherecht häufig die Mitfrau.
@@ -275,11 +286,16 @@ ref	word	lemma	morph	subject	role	gloss	note
 63b:15.8	מַה	מה	HPi	-	o	was	-
 63b:15.9	יֵּלֶד	ילד	HVqi3ms	-	p	hervorbringen wird	-
 63b:15.10	יוֹם	יום	HNcmsa	-	s	ein Tag	-
+66a:18.12	דָּמִים	דמים	HNcmpa	-	o	Geldersatz	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Jevamot-Liste nennt „Blut“ als Formvorschlag.
+66b:4.10	דָּמֶיהָ	דמים	HNcmpc/Sp3fs	-	g	ihres Wertes	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Jevamot-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+67a:2.20	דָּמִים	דמים	HNcmpa	-	o	Geldersatz	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Jevamot-Liste nennt „Blut“ als Formvorschlag.
 71b:6.9	שֶׁנִּקְרַע	ש/קרע	HTr/VNp3ms	-	p	der aufgeschnitten wurde	Erst nach dem Einschnitt zeigt sich das Geschlecht. ונמצא זכר schließt an das Nifal an.
 74a:9.8	דְּ	ד	ATr	-	l	von	Das eingeklammerte רבי steht zwischen dem Anschluss ד und dem Namen Josef.
 74a:9.9	רַבִּי	רבי	HNcmsa	-	t	Rabbi	Das eingeklammerte רבי steht zwischen dem Anschluss ד und dem Namen Josef.
 74a:9.10	יוֹסֵף	יוסף	HNp	-	g	Josef	-
 74a:9.11	הַבַּבְלִי	ה/בבלי	HTd/Ngmsa	-	a	dem Babylonier	-
+88a:7.5	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Jevamot-Liste nennt „Blut“ als Formvorschlag.
+88a:8.9	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Jevamot-Liste nennt „Blut“ als Formvorschlag.
 89b:14.2	הָוְיָ	הוי	AVqrfsa	-	K	ist sie	Die Klammern der Ausgabe teilen הוי[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 89b:14.3	א	הוי	AVqrfsa	-	U	feminine Endung	Die Klammern der Ausgabe teilen הוי[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 90a:2.14	קָ	קא	AT	-	x	Verlaufsmarker	קא steht jeweils in Klammern vor חזי. Das erste Vorkommen wird durch לא verneint.
@@ -289,7 +305,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 90a:2.23	קָ	קא	AT	-	x	Verlaufsmarker	קא steht jeweils in Klammern vor חזי. Das erste Vorkommen wird durch לא verneint.
 90a:2.24	חֲזֵי	חזי	AVqrmsa	-	p	geeignet ist	-
 90a:2.25	לֵיהּ	ל	AR/Sp3ms	-	i	für ihn	-
+96b:3.13	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier יבמין. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
 96b:15.17	שֶׁנִּקְרַע	ש/קרע	HTr/VNp3ms	-	p	dass zerrissen wurde	Das nachgestellte Subjekt ist ספר תורה. Die Rolle riss im Streit.
+96b:18.34	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor עוֹלָמִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+97a:21.7	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	שני zählt hier לאוין. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
 101b:1.20	צְרִיכִי	צריך	AAampa	-	y	müssen	-
 101b:1.21	דַּיָּינֵי	דיין	ANcmpc	-	s	die Richter	-
 101b:1.22	לְמִיחְזֵי	ל/חזי	AR/Vqc	-	I	sehen	-
@@ -374,9 +393,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 106b:13.32	הַנָּעַל״	ה/נעל	HTd/Ncfsa	-	g	der Schuh	-
 106b:13.33	חֲלוּץ	חלץ	HVqsmsc	-	q	der, dem abgezogen wurde	חֲלוּץ ist in der Formel aus Dtn 25,10 ein passives Partizip. Die Aufforderung zum Vollzug lautet חֲלוֹץ.
 106b:13.34	הַנָּעַל״	ה/נעל	HTd/Ncfsa	-	g	der Schuh	-
+107b:6.25	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor יְבָמִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 108b:4.30	וּ	ו	AC	-	k	und	Die Klammern der Ausgabe teilen ו[מ]בטיל auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 108b:4.31	מְ	בטל	AVprmsa	-	U	Partizippräfix	Die Klammern der Ausgabe teilen ו[מ]בטיל auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 108b:4.32	בַטֵּיל	בטל	AVprmsa	-	p	hebt auf	Die Klammern der Ausgabe teilen ו[מ]בטיל auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
+115a:11.4	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor תַּלְמִידֵי. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 116b:14.18	דְּמִירַתְתָ	ד/רתת	ATr/Virfsa	-	p	weil sie sich fürchtet	Die Klammern der Ausgabe teilen דמירתת[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 116b:14.19	א	רתת	AVirfsa	-	U	feminine Endung	Die Klammern der Ausgabe teilen דמירתת[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 116b:14.22	מִירַתְתָ	רתת	AVirfsa	-	p	sie fürchtet sich	Die Klammern der Ausgabe teilen מירתת[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
@@ -385,6 +406,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 116b:14.28	א	רתת	AVirfsa	-	U	feminine Endung	Die Klammern der Ausgabe teilen מירתת[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 121a:13.20	אַשְׁפְּלוּ	שפל	AVap3mp/Sp3ms	-	p	sie trieben ihn abwärts	Die Klammern der Ausgabe teilen אשפלו[הּ] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Die Wellen sind Subjekt.
 121a:13.21	הּ	הוא	APp3ms	-	U	ihn (Objektsuffix)	Die Klammern der Ausgabe teilen אשפלו[הּ] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Die Wellen sind Subjekt.
+121a:15.5	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor בְּנֵי. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 121b:18.10	לְחֵיוָ	ל/חיותא	AR/Ncfpc/Sp1cs	-	b	für meine Tiere	Die Klammern der Ausgabe teilen לחיו[ת]אי auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 121b:18.11	תַ	חיותא	ANcfpc	-	U	Teil der Pluralform	Die Klammern der Ausgabe teilen לחיו[ת]אי auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 121b:18.12	אי	אני	APp1cs	-	U	mein (Suffix)	Die Klammern der Ausgabe teilen לחיו[ת]אי auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.

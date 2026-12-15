@@ -1,6 +1,6 @@
 import unittest
 
-from audit_gemara import context, findings
+from audit_gemara import comparison_focus, context, findings
 from gemara_analysis import reading
 from gemara_evidence import clean
 from gemara_pesachim import Comparison
@@ -50,3 +50,26 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(status, 'bava-kamma-tentative')
         self.assertEqual(options[0][:2], ('עשייה', 'HNcfsc/Sp3ms'))
         self.assertIn('vorläufig', options[0][5])
+
+    def test_comparison_focus_keeps_independent_contrasts(self):
+        conflict = 'Verbmerkmale abweichend'
+        self.assertEqual(comparison_focus('טמא', 'HAamsa', conflict, 'טמא [קל, בינוני פָּעֵל]',
+                                          'Andere Sprachzuordnung', None),
+                         'Adjektiv und Partizip | Hebräische Analyse und aramäische Vergleichsform')
+        self.assertEqual(comparison_focus('ו/אחד', 'HC/Acfsa', 'Anderer Lemmaansatz',
+                                          'אַחַת 1 (שם המספר לנקבה)', '', None),
+                         'Grundform des Zahlworts')
+        self.assertEqual(comparison_focus('אחד', 'HAcmsa', 'Anderer Lemmaansatz',
+                                          'אַחַת | אַחֵר', '', None), 'Mehrere Akademieansätze')
+        self.assertEqual(comparison_focus('אחד', 'HAcmsa', 'Abweichende Textform',
+                                          'אַחַת', '', None), '')
+
+    def test_emphatic_form_requires_the_same_morphology(self):
+        match = ('גברא', ('ANcmsd',), '', ())
+        def focus(morph):
+            return comparison_focus('גבר', morph, '', '', 'Abweichender Lemmaansatz', match)
+        self.assertIn('Status emphaticus', focus('ANcmsd'))
+        self.assertNotIn('Status emphaticus', focus('ANcmsa'))
+        self.assertNotIn('Status emphaticus', focus('ANcmpd'))
+        self.assertIn('Status emphaticus', comparison_focus(
+            'טעם', 'ANcmsd', '', '', 'Abweichender Lemmaansatz', ('טעמא', ('ANcmsd',), '', ())))

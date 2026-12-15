@@ -516,6 +516,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 12a:1.32	מָצְיָ	מצי	AVqrfsa	-	H	sie kann	Zusammen מציא. Der feminine Bezug ergibt sich aus der Möglichkeit der Magd, den Restpreis durch Abzug zu verringern.
 12a:1.33	א	א	AT	-	U	ergänztes Alef	Zusammen מציא. Der feminine Bezug ergibt sich aus der Möglichkeit der Magd, den Restpreis durch Abzug zu verringern.
 12a:1.34	מְיגָרְעָא	גרע	AVprfsa	-	p	abziehen	-
+12a:7.13	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	שני zählt hier סלעים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
 13a:4.22	מִיקַּדְּשַׁתְּ	קדש	AVtrfsa	2fs	p	verlobst du dich	Die Frage nach der Verlobung richtet sich an die Frau. Die Endung des Partizips bezeichnet die zweite Person feminin.
 13a:4.23	לִי	ל	AR/Sp1cs	-	b	mit mir	-
 13a:9.4	דְּקִדְּשָׁהּ	ד/קדש	ATr/Vpp3ms/Sp3fs	-	p	dass er sie verlobte	-
@@ -556,6 +557,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 16a:11.11	פִּדְיוֹנָהּ	פדיון	HNcmsc/Sp3fs	-	o	ihren Auslösungspreis	-
 16b:5.11	לָהּ	ל	HR/Sp3fs	-	b	für sie	לָהּ(ם) bietet die Einzahl passend zu מיתת אדון. Der Bezug der eingeklammerten Pluralvariante bleibt offen.
 16b:5.12	ם	ם	HT	-	U	eingeklammertes Mem	לָהּ(ם) bietet die Einzahl passend zu מיתת אדון. Der Bezug der eingeklammerten Pluralvariante bleibt offen.
+18a:10.16	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier בני. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+20a:7.7	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
 21a:10.8	דִּכְתִיבָ	ד/כתב	ATr/Vqsfsa	-	y	dass sie geschrieben steht	Beide Formen von כתיבא beziehen sich auf גאולה, Auslösung. Das abschließende Alef ist jeweils ergänzt.
 21a:10.9	א	א	AT	-	U	ergänztes Alef	Beide Formen von כתיבא beziehen sich auf גאולה, Auslösung. Das abschließende Alef ist jeweils ergänzt.
 21a:10.12	כְּתִיבָ	כתב	AVqsfsa	-	y	geschrieben steht	Beide Formen von כתיבא beziehen sich auf גאולה, Auslösung. Das abschließende Alef ist jeweils ergänzt.
@@ -573,7 +576,16 @@ ref	word	lemma	morph	subject	role	gloss	note
 25a:19.9	בּוֹ	ב	HR/Sp3ms	-	R	in ihn	-
 25a:19.10	מַיִם	מים	HNcmpa	-	s	Wasser	-
 25a:19.11	בָּעֵינַן	בעי	AVqrmpa	1cp	p	wir verlangen	-
+26a:7.36	דָּמִים	דמים	HNcmpa	-	o	Geld	Hier ist die Zahlung eines Betrags gemeint. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
+27a:11.7	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
+27a:11.12	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
 27a:12.19	הֶקְדֵּשׁוֹת	הקדש	HNcmpa	-	o	geweihte Güter	Die Mehrzahl הקדשות bezeichnet Dinge, die durch Zahlung ausgelöst werden können.
+27b:1.6	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
+27b:1.12	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
+28a:10.18	דָּמִים	דמים	HNcmpa	-	y	als Zahlungsmittel	Ein Gegenstand wird als Gegenleistung für einen anderen angesetzt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
+28b:4.4	דָּמִים	דמים	HNcmpa	-	s	Geldzahlungen	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
+28b:4.9	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
+28b:4.13	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
 28b:6.2	דִשְׁכִיחָ	ד/שכח	ATr/Vqsfsa	-	a	die häufig ist	שכיחא bezieht sich jeweils auf מילתא. Beim zweiten Vorkommen wird die Häufigkeit verneint.
 28b:6.3	א	א	AT	-	U	ergänztes Alef	שכיחא bezieht sich jeweils auf מילתא. Beim zweiten Vorkommen wird die Häufigkeit verneint.
 28b:6.9	שְׁכִיחָ	שכח	AVqsfsa	-	a	häufig ist	שכיחא bezieht sich jeweils auf מילתא. Beim zweiten Vorkommen wird die Häufigkeit verneint.
@@ -681,14 +693,21 @@ ref	word	lemma	morph	subject	role	gloss	note
 52b:10.9	וּמָעֲלָה	ו/מעל	HC/Vqp3fs	-	p	und sie begeht	In Lev 5,21 folgen auf das Verb ומעלה das stammverwandte Substantiv מַעַל und die Ergänzung בה׳. Vgl. das Verb מָעַל in 42b.
 52b:10.10	מַעַל	מעל	HNcmsa	-	o	eine Veruntreuung	In Lev 5,21 folgen auf das Verb ומעלה das stammverwandte Substantiv מַעַל und die Ergänzung בה׳. Vgl. das Verb מָעַל in 42b.
 52b:10.11	בַּה׳״	ב/יהוה	HR/Np	-	b	am Herrn	-
+56a:1.5	דָּמִים	דמים	HNcmpa	-	s	die Gelder	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
+56a:1.34	דָּמִים	דמים	HNcmpa	-	s	die Gelder	Die Gelder kehren an ihren ursprünglichen Ort zurück. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
 58a:5.6	פָּלְגָאָ	פלגאה	ANcmsd	-	s	der Streitlustige	Das ergänzte He ergibt פלגאה. Levy zu פלגאה nennt Mar Jehuda. Die genaue Nuance von אוקמינכו bleibt unsicher.
 58a:5.7	ה	ה	AT	-	U	ergänztes He	Das ergänzte He ergibt פלגאה. Levy zu פלגאה nennt Mar Jehuda. Die genaue Nuance von אוקמינכו bleibt unsicher.
 58a:5.8	אוֹקְמִינְכוּ	קום	AVap3ms/Sp2mp	-	p	er brachte euch zum Stehen	Das ergänzte He ergibt פלגאה. Levy zu פלגאה nennt Mar Jehuda. Die genaue Nuance von אוקמינכו bleibt unsicher.
+58a:9.21	דָּמֶיהָ	דמים	HNcmpc/Sp3fs	-	o	ihren Gegenwert	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Kidduschin-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+58a:10.12	דָּמֶיהָ	דמים	HNcmpc/Sp3fs	-	o	ihren Gegenwert	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Kidduschin-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+58b:2.9	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
+58b:2.23	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
 58b:9.10	בִּשְׂכַר	ב/שכר	HR/Ncmsc	-	c	beim Lohn für	-
 58b:9.11	הַזָּאָה	הזאה	HNcfsa	-	g	die Besprengung	-
 58b:9.12	וְקִידּוּשׁ	ו/קידוש	HC/Ncmsa	-	g	und die Bereitung des Reinigungswassers	קידוש meint hier die Zugabe der Asche zum Wasser. Der Ausdruck steht neben הזאה, der Besprengung.
 60b:13.14	קָאָמְרָ	קא/אמר	AT/Vqrfsa	-	v	sie sagt	Das ergänzte He in קאמרה markiert die Sprecherin.
 60b:13.15	ה	ה	AT	-	U	ergänztes He	Das ergänzte He in קאמרה markiert die Sprecherin.
+60b:16.27	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Kidduschin-Liste nennt „Blut“ als Formvorschlag.
 65a:23.7	עֵדֵי	עד	HNcmpc	-	c	Zeugen	-
 65a:23.8	יִחוּד	יחוד	HNcmsa	-	g	des Alleinseins	-
 65a:23.9	וְלֵיכָּא	ו/ליכא	AC/Tn	-	m	und es gibt keine	-
@@ -717,6 +736,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 75a:14.10	יַ	י	AT	-	U	ergänzter Wortteil	Die Vorlage zerlegt למיתל[י]הּ. Es geht darum, die Schwangerschaft dem Verlobten zuzuschreiben.
 75a:14.11	הּ	ה	AT	-	U	abgetrenntes Suffix	Die Vorlage zerlegt למיתל[י]הּ. Es geht darum, die Schwangerschaft dem Verlobten zuzuschreiben.
 75a:14.12	בְּאָרוּס	ב/ארוס	HR/Ncmsa	-	b	dem Verlobten	-
+77a:8.41	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier עממים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
 77b:2.6	שָׁלֹשׁ	שלש	HAcfsa	-	z	drei	-
 77b:2.7	בִּיאוֹת	ביאה	HNcfpa	-	o	Akte des Geschlechtsverkehrs	Gemeint ist dreimaliger Verkehr mit derselben Witwe. Auf 37b bezeichnet dieselbe Form den Einzug ins Land.
 78a:2.25	בִּיאָתוֹ	ביאה	HNcfsc/Sp3ms	-	o	seinen Geschlechtsverkehr	-

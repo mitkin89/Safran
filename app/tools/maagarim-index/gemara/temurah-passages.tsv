@@ -45,11 +45,447 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:4.22	אֶת	את	HTo	-	O	Objektzeichen	-
 2a:4.23	הָאַרְבָּעִים	ה/ארבעים	HTd/Acbpa	-	o	die vierzig Hiebe	-
 2a:10.27	דְּאִיַּיתַּר	ד/יתר	ATr/Vip3ms	-	p	sodass übrig blieb	חד benennt den einen noch verfügbaren Ausdruck für den Fall der Teilhaber.
+2a:10.31	חוֹבְרִין	חובר	HNcmpa	-	g	Mitbesitzern	בעלי חוברין sind die an einem Opfer gemeinsam Beteiligten.
+2b:6.23	אֲמוֹרֵי	מור	AVac	-	I	ein Tier auszutauschen	Dem finiten ממיר vorangestellter Infinitiv. Gegenübergestellt wird die ursprüngliche Weihe.
 2b:6.24	מֵמַיר	מור	HVhrmsa	-	p	er tauscht aus	Der Satz fragt nach der Befugnis des Minderjährigen, ein anderes Tier für das geweihte einzusetzen.
+2b:7.14	מוּפְלָא	פלא	HVHrmsa	-	o	den urteilsfähigen Minderjährigen	מופלא הסמוך לאיש steht für einen noch nicht volljährigen Gelobenden.
+2b:7.15	הַסָּמוּךְ	ה/סמך	HTd/Vqsmsa	-	a	der nahe ist	הסמוך לאיש bezieht sich auf das Alter kurz vor der Volljährigkeit.
+2b:7.17	דְּקׇדְשׁוֹ	ד/קודש	ATr/Ncmsc/Sp3ms	-	s	dass seine Weihgabe	-
+2b:7.19	מִדְּאַקְדּוֹשֵׁי	מן/ד/קדש	AR/Tr/Vac	-	I	daraus, dass er weihen kann	Der Infinitiv verstärkt מקדיש.
+2b:7.21	אֲמוֹרֵי	מור	AVac	-	I	ein Tier auszutauschen	Dem finiten ממיר vorangestellter Infinitiv. Gegenübergestellt wird die ursprüngliche Weihe.
+2b:7.23	מֵמַיר	מור	AVarmsa	-	p	er tauscht aus	Ungewöhnliche Punktierung des zweiten Glieds von אמורי ממיר.
+2b:8.16	מִדְּאַקְדּוֹשֵׁי	מן/ד/קדש	AR/Tr/Vac	-	I	daraus, dass er weihen kann	Der Infinitiv verstärkt מקדיש.
+2b:8.33	אֲמוֹרֵי	מור	AVac	-	I	ein Tier auszutauschen	Dem finiten ממיר vorangestellter Infinitiv. Gegenübergestellt wird die ursprüngliche Weihe.
+2b:8.35	מֵמַיר	מור	AVarmsa	-	p	er tauscht aus	Ungewöhnliche Punktierung des zweiten Glieds von אמורי ממיר.
+3a:3.3	מוּקְדְּשֵׁי	קדש	HVHrmpc	-	Thema	Geweihtes der	Das folgende גוים nennt die Stifter.
+3a:4.7	מַעַל	מעל	HNcmsa	-	q	eine Veruntreuung	-
+3a:5.16	וְיִנָּזְרוּ	ו/נזר	HC/VNi3mp	-	q	und sie sollen sich fernhalten	-
+3a:6.12	יְחַלְּלוּוְגוֹ׳״	חלל/ו/גומר	HVpi3mp/C/Ncmsa	-	q	sie entweihen und so weiter	Das Zitatende וגו׳ ist ohne Worttrennung angeschlossen. לא steht davor.
+3a:9.8	דְּאִיתַּקַּשָׁא	ד/קשש	ATr/Vip3fs	-	p	weil verglichen wurde	Subjekt ist der Austausch des Tieres. Wurzelansatz unsicher, die geläufige Form ist איתקש.
+3a:12.22	דקדוש	ד/קדוש	ATr/Aamsa	-	a	das heilig ist	Unpunktierte Klammerlesart vor דקדושה. Das folgende קדושת הגוף präzisiert die Weihe.
+3a:12.27	בקדשי	ב/קודש	HR/Ncmpc	-	b	bei den Weihgaben für	-
+3a:12.31	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+3a:14.9	מֵימֵר	מור	HVhrmsa	-	Thema	derjenige, der austauscht	Bezeichnet den Handelnden beim Austausch des Opfertiers. Die auffällige Form מימר ist aus dem Kontrast mit המיר erschlossen.
+3a:14.24	מוּמָר	מור	HVHrmsa	-	p	es ist ausgetauscht	-
+3b:1.2	מְנַקִּין	נקה	HVprmpa	-	p	sie sprechen frei	Durch אין verneint, mit אותו als Objekt. Vergleichsangabe aus Maʾagarim 20873 mit נקי HVprmpa.
+3b:1.11	וּמְנַקִּין	ו/נקה	HC/Vprmpa	-	p	und sie sprechen frei	Vergleichsangabe aus Maʾagarim 20873 mit ו/נקי HC/Vprmpa.
+3b:2.30	מְנַקִּין	נקה	HVprmpa	-	p	sie sprechen frei	Durch אין verneint, mit אותו als Objekt. Vergleichsangabe aus Maʾagarim 20873 mit נקי HVprmpa.
+3b:2.38	וּמְנַקִּין	ו/נקה	HC/Vprmpa	-	p	und sie sprechen frei	Vergleichsangabe aus Maʾagarim 20873 mit ו/נקי HC/Vprmpa.
+3b:6.7	וְ״לֹא	ו/לא	HC/Tn	-	q	und „nicht“	Zweite der beiden zitierten Aussagen über das Essen.
+3b:7.6	וְ״לֹא	ו/לא	HC/Tn	-	q	und „nicht“	Zweite der beiden zitierten Aussagen über das Essen.
+3b:8.34	זוֹהִי	זו/היא	HPdfs/Pp3fs	-	h	dies ist	Zusammengeschriebenes Demonstrativum und Personalpronomen. Das einschränkende זוהי wird eigens ausgelegt.
+3b:9.10	וְ״לֹא	ו/לא	HC/Tn	-	q	und „nicht“	Zweite der beiden zitierten Aussagen über das Essen.
+3b:10.3	זוֹהִי	זו/היא	HPdfs/Pp3fs	-	h	dies ist	Zusammengeschriebenes Demonstrativum und Personalpronomen. Das einschränkende זוהי wird eigens ausgelegt.
+3b:10.13	זוֹהִי״	זו/היא	HPdfs/Pp3fs	-	h	dies ist	Zusammengeschriebenes Demonstrativum und Personalpronomen. Das einschränkende זוהי wird eigens ausgelegt.
+3b:10.19	וְ״לֹא	ו/לא	HC/Tn	-	q	und „nicht“	Zweite der beiden zitierten Aussagen über das Essen.
+3b:11.2	זוֹהִי	זו/היא	HPdfs/Pp3fs	-	h	dies ist	Zusammengeschriebenes Demonstrativum und Personalpronomen. Das einschränkende זוהי wird eigens ausgelegt.
+3b:11.9	וְ״לֹא	ו/לא	HC/Tn	-	q	und „nicht“	Zweite der beiden zitierten Aussagen über das Essen.
+3b:12.18	וְ״לֹא	ו/לא	HC/Tn	-	q	und „nicht“	Zweite der beiden zitierten Aussagen über das Essen.
+3b:20.26	וְקָמְצַעַר	ו/קא/צער	AC/T/Vprmsa	-	p	und er bereitet Kummer	-
+4a:1.14	אַזְהַרְתֵּיהּ	אזהרתא	ANcfsc/Sp3ms	-	s	das Verbot dafür	-
+4a:1.27	אַזְהַרְתֵּיהּ	אזהרתא	ANcfsc/Sp3ms	-	s	das Verbot dafür	-
+4a:3.19	מְלֵאָתְךָ	מלאה	HNcfsc/Sp2ms	-	q	deinen Ernteertrag	Im Zusammenhang der Vorrangfolge auf die Erstlinge bezogen.
+4a:5.21	מְעוּשֶּׂרֶת	עשר	HVPrfsa	-	p	sie ist verzehntet	Die zweite Aussage über den zweiten Korb steht unter אינה.
+4a:6.8	מְעוּשֶּׂרֶת	עשר	HVPrfsa	-	p	sie ist verzehntet	Die zweite Aussage über den zweiten Korb steht unter אינה.
+4a:6.11	מְעוּשֶּׂרֶת	עשר	HVPrfsa	-	p	sie ist verzehntet	Die zweite Aussage über den zweiten Korb steht unter אינה.
+4a:7.13	שֶׁבַּחֲבֶירְתָּהּ	ש/ב/חברה	HTr/R/Ncfsc/Sp3fs	-	a	der im anderen Korb ist	Vergleichsangabe aus Maʾagarim 9839 mit חבר HVq.
+4b:2.3	מֵימֵר	מור	HVhrmsa	-	Thema	derjenige, der austauscht	Bezeichnet den Handelnden beim Austausch des Opfertiers. Die auffällige Form מימר ist aus dem Kontrast mit המיר erschlossen.
+4b:5.2	מֵימֵר	מור	HVhrmsa	-	Thema	derjenige, der austauscht	Bezeichnet den Handelnden beim Austausch des Opfertiers. Die auffällige Form מימר ist aus dem Kontrast mit המיר erschlossen.
+4b:14.28	אַמֵּימְרָא	על/מימרא	AR/Ncmsd	-	b	gegen das Gebot	עבר על mit דרחמנא.
+5a:1.14	אַמֵּימְרָא	על/מימרא	AR/Ncmsd	-	b	gegen das Gebot	עבר על mit דרחמנא.
+5a:11.10	יִצְהָר״	יצהר	HNcmsa	-	q	Öl	-
+5a:16.10	חֶרְמֵי	חרם	HNcmpc	-	Thema	die Bannweihen für die	-
+5a:17.10	בַּהֲוָויָיתוֹ	ב/הוויה	HR/Ncfsc/Sp3ms	-	d	in seinem bisherigen Zustand	-
+5b:1.18	נִמְכָּר	מכר	HVNrmsa	-	p	es wird verkauft	-
+5b:1.23	לא	לא	HTn	-	m	weder	-
+5b:2.18	מוּמָר	מור	HVHrmsa	-	p	es ist ausgetauscht	-
+5b:5.11	וְלִתְמוּרוֹתֵיהֶן	ו/ל/תמורה	HC/R/Ncfpc/Sp3fp	-	i	und für ihre Ersatztiere	-
+5b:6.8	בַּהֲוָויָיתָן	ב/הוויה	HR/Ncfsc/Sp3fp	-	d	in ihrem bisherigen Zustand	Vergleichsangabe aus Maʾagarim 7952 mit הֲוָיָה .
+5b:9.5	דְּמֵהָהוּא	ד/מן/ההוא	ATr/R/Pdms	-	b	dass aus jenem	-
+5b:10.6	מִ״וְּלָקַח	מן/ו/לקח	HR/C/Vqq3ms	-	q	aus „und er soll nehmen“	-
+5b:12.11	וְלִתְמוּרוֹתֵיהֶן	ו/ל/תמורה	HC/R/Ncfpc/Sp3fp	-	i	und für ihre Ersatztiere	Vergleichsangabe aus Maʾagarim 34857 mit ו/ל/תמורה HC/R/Ncfsa.
+5b:14.7	מְלֵאָתְךָ	מלאה	HNcfsc/Sp2ms	-	q	deinen Ernteertrag	Im Zusammenhang der Vorrangfolge auf die Erstlinge bezogen.
+5b:18.8	הַשִּׁיבֳּלִין	ה/שיבולת	HTd/Ncfpa	-	o	die Ähren	-
+5b:18.19	הַשִּׁיבֳּלִין	ה/שיבולת	HTd/Ncfpa	-	o	die Ähren	-
+5b:23.8	וּלְנֶדֶר	ו/ל/נדר	HC/R/Ncmsa	-	q	und für ein Gelübde	-
+5b:24.6	וּלְנֶדֶר	ו/ל/נדר	HC/R/Ncmsa	-	q	und für ein Gelübde	-
+6a:8.14	נַיהְדַּר	הדר	AVai3ms	-	p	er soll zurückgeben	-
+6a:8.22	חסר	חסר	HAamsa	-	x	fehlt	Redaktioneller Hinweis vor לישנא אחרינא. Der genaue Umfang der Lücke ist unklar.
+6a:8.23	לישנא	לישנא	ANcmsd	-	Thema	Fassung	לישנא אחרינא führt eine andere Fassung ein.
+6a:8.24	אחרינא	אחרינא	AAamsd	-	a	andere	Bezogen auf לישנא.
+6a:9.9	בְּקוּצְרֶךָ״	ב/קצר	HR/Vqc/Sp2ms	-	q	bei deiner Ernte	-
+6a:12.6	עֲזִיבָה	עזיבה	HNcfsa	-	s	ein Überlassen	-
+6a:12.8	שֶׁכָּזוֹ	ש/כ/זו	HTr/R/Pdfs	-	a	wie dieses	-
+6a:15.2	קְצוּצָה	קצץ	HVqsfsa	-	a	fest vereinbarter	רבית קצוצה ist der vorab festgesetzte Zins.
+6a:15.10	קְצוּצָה	קצץ	HVqsfsa	-	a	fest vereinbarter	רבית קצוצה ist der vorab festgesetzte Zins.
+6a:15.11	יוֹצְאָה	יצא	HVqrfsa	-	p	wird zurückgefordert	בדיינין bezeichnet die gerichtliche Rückforderung des Zinses.
+6a:15.12	בְּדַיָּינִין	ב/דיין	HR/Ncmpa	-	d	durch die Richter	Gerichtliche Durchsetzung der Rückforderung des Zinses.
+6b:1.11	קְצוּצָה	קצץ	HVqsfsa	-	a	fest vereinbarter	רבית קצוצה ist der vorab festgesetzte Zins.
+6b:5.19	דְּנֵיחֵי	ד/חיי	ATr/Vqi3ms	-	p	damit er lebt	-
+6b:7.7	קְצוּצָה	קצץ	HVqsfsa	-	a	fest vereinbarter	רבית קצוצה ist der vorab festgesetzte Zins.
+6b:8.7	קְצוּצָה	קצץ	HVqsfsa	-	a	fest vereinbarter	רבית קצוצה ist der vorab festgesetzte Zins.
+6b:8.17	וִיהַביה	ו/יהב	AC/Vqp3ms/Sp3ms	-	p	und er gab es	Das Objekt גלימא folgt erst nach dem Empfänger und dem Ort.
+6b:8.20	בְּחָנוּתֵיהּ	ב/חנותא	AR/Ncfsc/Sp3ms	-	R	in seinem Laden	-
+6b:10.13	בְּ״לֹא	ב/לא	HR/Tn	-	q	bei „nicht“	-
+7a:13.28	הָוְויָין	הוי	AVqrfpa	-	K	es sind	Die Zählung betrifft die Verbote.
+7a:15.7	בַּזְיָא	בזי	AVqsfsa	-	y	verächtlich	Auf מילתא bezogen. Es geht um die Missachtung bei einer ungeeigneten Weihgabe.
+7a:16.10	דְּבַזְיָא	ד/בזי	ATr/Vqsfsa	-	y	weil es verächtlich ist	-
+7a:16.11	מִילְּתַיְיהוּ	מילתא	ANcfsc/Sp3mp	-	s	die Sache mit ihnen	Die Temura-Liste nennt „ihre Aussage“. Das Urteil über die Unwürdigkeit betrifft die Weihe der Tiere mit Makel.
+7a:16.13	למקדיש	ל/קדש	HR/Vhrmsa	-	b	für den Weihenden	Unpunktierte Zusatzlesart vor מקדיש. Anschluss unsicher.
+8a:2.22	נִמְכָּר	מכר	HVNrmsa	-	p	es wird verkauft	-
+8a:4.5	שֶׁנִּתְעָרֵבה	ש/ערב	HTr/VDp3fs	-	p	bei der es eine Verwechslung gab	Die feminine Form ist auf כהנת bezogen. Verwechselt wurden ihr Kind und das ihrer Sklavin.
+8a:8.14	מְדַחֵינַן	דחי	AVprmpa	1cp	p	wir weisen ab	Der Priester wird mit seiner Forderung abgewiesen.
+8a:8.23	סְפֵיקוֹת	ספק	HNcmpa	-	s	Personen mit ungewissem Status	כל חד וחד zeigt, dass Personen den Anspruch bestreiten.
+8a:8.24	מְדַחוּ	דחי	AVprmpa	-	p	sie weisen ab	-
+8a:14.3	מַעַל	מעל	HNcmsa	-	q	eine Veruntreuung	-
+8b:10.19	דְּמַיבְרֵי	ד/ברי	ATr/Varmsa	-	p	weil es stärkt	Aufforderung, das Fleisch zu essen.
+8b:12.17	חמשים	חמישים	HAcbpa	-	z	fünfzig	Vergleichsangabe aus Maʾagarim 10920 mit חמשים HNcmsa.
+8b:14.8	דְּמֵי	דמים	HNcmpc	-	o	Geld	Hier ist die Zahlung eines Betrags gemeint. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+8b:14.12	דְּמֵי	דמים	HNcmpc	-	o	Geld	Hier ist die Zahlung eines Betrags gemeint. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+8b:14.15	מוֹזֵיל	זול	AVarmsa	-	p	er gewährt einen Preisnachlass	-
+8b:14.16	כֹּהֵן	כהן	HNcmsa	-	s	ein Priester	Er könnte dem Käufer entgegenkommen.
+9a:4.39	הַתְּמִימִים	ה/תמים	HTd/Aampa	-	B	die fehlerlosen Tiere	-
+9a:4.41	הַתְּמִימִים	ה/תמים	HTd/Aampa	-	B	den fehlerlosen Tieren	-
+9a:7.5	יַיתּוֹרֵי	יתר	AVpc	-	I	überzählig zu sein	Der Infinitiv hebt das folgende מייתרי hervor.
+9a:7.6	מְיַיתְּרִי	יתר	AVprmpa	-	p	sie sind überzählig	Beide Nennungen von טוב sind gemeint.
+9a:11.11	דְּתִילְקֵי	ד/לקי	ATr/Vqi2ms	-	p	dass du Schläge erhältst	Gedachte Anrede an denjenigen, der die Tiere austauscht.
+9b:3.9	הוּמַם	מום	HVHp3ms	-	p	es bekam einen Makel	Die Form wird auch nach בלא als zitierte Fallbedingung aufgenommen.
+9b:7.13	הוּמַם	מום	HVHp3ms	-	p	es bekam einen Makel	Die Form wird auch nach בלא als zitierte Fallbedingung aufgenommen.
 9b:7.17	גּוּף	גוף	HNcmsa	-	s	Tier	גוף אחד אחר bezeichnet ein anderes Opfertier bei gleichbleibender Heiligkeit.
+9b:8.9	הוּמַם	מום	HVHp3ms	-	p	es bekam einen Makel	Die Form wird auch nach בלא als zitierte Fallbedingung aufgenommen.
 9b:9.5	גּוּף	גוף	HNcmsa	-	s	Tier	גוף אחד אחר bezeichnet ein anderes Opfertier bei gleichbleibender Heiligkeit.
+9b:10.28	דְּאוֹתוֹ	ד/את	ATr/To/Sp3ms	-	a	dass derselbe	אותו הגוף benennt die Identität des Tieres. Vergleichsangabe aus Maʾagarim 3305 mit את HNcmsa.
+9b:10.29	הַגּוּף	ה/גוף	HTd/Ncmsa	-	s	das Tier	אותו הגוף betont die Identität des Tieres.
+9b:15.11	הוּמַם	מום	HVHp3ms	-	p	es bekam einen Makel	Die Form wird auch nach בלא als zitierte Fallbedingung aufgenommen.
+9b:18.18	הוּמַם	מום	HVHp3ms	-	p	es bekam einen Makel	Die Form wird auch nach בלא als zitierte Fallbedingung aufgenommen.
 9b:18.20	גּוּף	גוף	HNcmsa	-	s	Tier	גוף אחד אחר bezeichnet ein anderes Opfertier bei gleichbleibender Heiligkeit.
 10a:2.5	גּוּף	גוף	HNcmsa	-	s	Tier	גוף אחד אחר bezeichnet ein anderes Opfertier bei gleichbleibender Heiligkeit.
+10a:2.37	דְּאוֹתוֹ	ד/את	ATr/To/Sp3ms	-	a	dass derselbe	אותו הגוף benennt die Identität des Tieres.
+10a:2.38	הַגּוּף	ה/גוף	HTd/Ncmsa	-	s	das Tier	אותו הגוף betont die Identität des Tieres.
+10a:3.9	מכפר	כפר	HVprmsa	-	s	der Sühne erwirkt	Klammerlesart neben dem passiven מתכפר für den Empfänger der Sühne.
+10a:5.20	בְּהֶשֵּׂג	ב/השג	HR/Ncmsc	-	b	nach dem Vermögen der	השג יד bezeichnet die finanziellen Möglichkeiten. Vergleichsangabe aus Maʾagarim 311265 mit הֶשֵּׂג .
+10a:5.21	יָד	יד	HNcfsa	-	g	der Hand	השג יד meint die verfügbaren Mittel.
+10a:7.9	יָהֲבִין	יהב	AVqrmpa	-	p	sie geben	-
+10a:12.33	בִּוְולָדָהּ	ב/ולד	HR/Ncmsc/Sp3fs	-	b	durch ihr Jungtier	Vergleichsangabe aus Maʾagarim 8652 mit וָלָד .
+10b:1.5	דְּאַקְדְּשַׁיהּ	ד/קדש	ATr/Vap3ms/Sp3ms	-	p	dass er es weihte	Das folgende לאימיה bezeichnet das Muttertier. Die Form des Suffixes ist auffällig.
+10b:7.7	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+10b:7.9	אַלִּימָא	אלים	AAafsa	-	y	stark	Bezogen auf קדושת דמים, die Weihe des Geldwerts.
+10b:7.11	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+10b:8.24	דְּאַלִּימָא	ד/אלים	ATr/Aafsa	-	y	dass sie stark ist	-
+10b:8.26	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+10b:9.21	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+10b:10.2	אַלִּימָא	אלים	AAafsa	-	y	stark	Bezogen auf קדושת דמים, die Weihe des Geldwerts.
+10b:10.4	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+10b:10.5	דְּאָסְירָא	ד/אסר	ATr/Vqrfsa	-	p	die es verbietet	Subjekt ist die Weihe, die Arbeit mit dem Tier untersagt.
+10b:10.6	לֵיהּ	ל	AR/Sp3ms	-	o	es	Gemeint ist das Tier, dessen Verwendung zur Arbeit untersagt ist.
+10b:10.26	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+10b:10.27	אָסְורִין	אסר	AVqrmpa	-	p	sie verbieten	Der Plural nach קדושת דמים ist auffällig. Möglicherweise unpersönlich gebraucht.
+10b:10.28	לֵיהּ	ל	AR/Sp3ms	-	o	es	Objekt des Verbots, das Tier arbeiten zu lassen.
+10b:12.6	דְּקַדִּישִׁי	ד/קדיש	ATr/Aampa	-	y	die heilig sind	-
+10b:15.22	בְּאֵיבָר	ב/איבר	HR/Ncmsa	-	b	bei einem Glied	-
+10b:17.7	קַדִּישִׁי	קדיש	AAampa	-	y	heilig	-
+11a:6.11	בַּעֲזָרָה	ב/ה/עזרה	HR/Td/Ncfsa	-	R	im Vorhof	-
+11b:12.7	דְּתֵיחוֹת	ד/נחת	ATr/Vqi3fs	-	p	dass sie eintritt	Nachgestelltes Subjekt ist קדושת הגוף.
+11b:12.17	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+11b:12.23	וּמִדְּאַקְדְּשֵׁיהּ	ו/מן/ד/קדש	AC/R/Tr/Vap3ms/Sp3ms	-	p	und weil er es weihte	-
+11b:12.26	אַקְדְּשַׁיהּ	קדש	AVap3ms/Sp3ms	-	p	weihte er es	-
+11b:15.21	בְּשֶׁלְּךָ	ב/של	HR/R/Sp2ms	-	b	bei deinem eigenen	Vergleichsangabe aus Maʾagarim 32844 mit של HNcmsa.
+11b:18.16	עֲבוֹדָה	עבודה	HNcfsa	-	Thema	Arbeit	Wird durch בה in גזרי בה wieder aufgenommen.
+11b:18.17	דְּמַיכְחֲשָׁא	ד/כחש	ATr/Varfsa	-	p	die abmagern lässt	Subjekt ist die Arbeit, die das Tier schwächt.
+12a:3.6	וֶהֱבִיאָם	ו/בוא	HC/Vhq3ms/Sp3mp	-	q	und er soll sie bringen	-
+12b:1.3	שֶׁהַשְּׁאִיבָה	ש/ה/שאיבה	HTr/Td/Ncfsa	-	s	dass das geschöpfte Wasser	-
+12b:1.6	וּבְהַמְשָׁכָה	ו/ב/המשכה	HC/R/Ncfsa	-	d	und durch Zuleitung über den Boden	-
+12b:2.5	וּבְהַמְשָׁכָה	ו/ב/המשכה	HC/R/Ncfsa	-	d	und durch Zuleitung über den Boden	-
+12b:2.15	שֶׁהִמְשִׁיכוּהָ	ש/משך	HTr/Vhp3cp/Sp3fs	-	a	das sie zugeleitet haben	-
+12b:2.16	כּוּלָּהּ	כל	HNcmsc/Sp3fs	-	d	in ihrer Gesamtheit	Die Aussage betrifft die Zuleitung der ganzen Wassermenge.
+12b:3.9	חוֹנִי	חוני	HNp	-	N	Choni	-
+12b:4.20	חוֹנִי	חוני	HNp	-	N	Choni	-
+12b:4.25	פוסל	פסל	HVqrmsa	-	p	macht untauglich	Singular als Klammerlesart neben פוסלין.
+13a:15.21	בְּרָעוְגוֹ׳״	ב/רע/ו/גומר	HR/Aamsa/C/Ncmsa	-	q	gegen ein schlechtes und so weiter	Das Zitatende וגו׳ ist ohne Zwischenraum angehängt.
+13b:5.9	אִיגְּרוֹעֵי	גרע	AVic	-	I	geringer werden	Verstärkung des folgenden איגרע.
+13b:5.10	אִיגְּרַע	גרע	AVip3ms	-	p	wurde es geringer	-
+13b:6.20	חִידּוּשׁוֹ	חידוש	HNcmsc/Sp3ms	-	s	seine Besonderheit	-
+13b:15.1	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor גוּפִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+14a:10.1	הָאִיכָּא	הא/איכא	AT/Ta	-	j	es gibt doch	-
+14a:11.11	הַאִיכָּא	הא/איכא	AT/Ta	-	j	es gibt doch	-
+14a:16.5	מִלְּבַד	מלבד	HR	-	q	außer	-
+14a:17.5	מִלְּבַד	מלבד	HR	-	q	außer	-
+14a:17.25	מִלְּבַד	מלבד	HR	-	q	außer	-
+14a:17.30	בלילה	ב/לילה	HR/Ncmsa	-	D	nachts	Hebräische Variante neben בליליה.
+14a:17.31	בְּלֵילְיָה	ב/ליליא	AR/Ncmsd	-	D	nachts	Aramäische Variante vor dem Gegensatz ביממא. Vergleichsangabe aus Maʾagarim 15956 mit לַיְלָה .
+14a:22.8	מִיקָּרְבִי	קרב	AVirmpa	-	p	sie werden dargebracht	-
+14b:1.2	תִּיסְמֵי	סמי	AVpi2ms	-	p	du sollst streichen	Mit ולא eine Aufforderung, den Passus in der Baraita stehen zu lassen.
+14b:2.7	לְמִישְׁלְחַהּ	ל/שלח	AR/Vqc/Sp3fs	-	I	sie zu versenden	Das Suffix verweist auf den Brief.
+14b:5.27	תִּשְׁתַּכַּח	שכח	HVti3fs	-	p	sie soll in Vergessenheit geraten	אל verneint die Befürchtung um die Tora. Vergleichsangabe aus Maʾagarim 32739 mit שׁכח HVti.
+14b:5.28	תּוֹרָה	תורה	HNcfsa	-	s	die Tora	Nachgestelltes Subjekt von תשתכח.
+14b:14.12	וְנִידָּב	ו/נדב	HC/VNrmsa	-	y	und freiwillig zu spenden	-
+14b:15.6	נִידָּב	נדב	HVNrmsa	-	y	freiwillig zu spenden	-
+14b:15.7	וְנִידָּר	ו/נדר	HC/VNrmsa	-	y	und durch Gelübde zu stiften	-
+14b:15.12	נִידָּב	נדב	HVNrmsa	-	y	freiwillig zu spenden	-
+14b:15.13	וְנִידָּר	ו/נדר	HC/VNrmsa	-	y	und durch Gelübde zu stiften	-
+14b:16.3	וְהַנְּזִירוֹת	ו/ה/נזירות	HC/Td/Ncfsa	-	s	und die Nasiräeropfer	Der abstrakte Singular bezeichnet die dazugehörigen Opfer.
+14b:17.8	וְנִידָּב	ו/נדב	HC/VNrmsa	-	y	und freiwillig zu spenden	-
+15a:4.8	מִנַּיִן	מנין	HD	-	f	woher weiß man	Frage nach dem Schriftbeleg.
+15a:4.9	לְמַקְדִּישׁ	ל/קדש	HR/Vhrmsa	-	b	für jemanden, der weiht	-
+15b:1.8	מֵהַשְּׁבִי	מן/ה/שבי	HR/Td/Ncmsa	-	q	aus der Gefangenschaft	-
+15b:6.17	מִתוּ	מות	AVqp3mp	-	p	sie starben	-
+15b:6.18	מָרַיְיהוּ	מר	ANcmpc/Sp3mp	-	s	ihre Besitzer	Das Suffix verweist voraus auf die Gelder.
+15b:7.4	אַקְרוּבִינְהוּ	קרב	AVap3mp/Sp3mp	-	p	sie brachten sie dar	Die beiden Schreibweisen beziehen sich auf dieselben Sündopfer.
+15b:7.7	אַחַיֵּי	על/חי	AR/Aampa	-	b	für die Lebenden	-
+15b:7.8	אַקְרֻבִינְהוּ	קרב	AVap3mp/Sp3mp	-	p	sie brachten sie dar	Die beiden Schreibweisen beziehen sich auf dieselben Sündopfer.
+15b:9.2	מַקְרְבִי	קרב	AVarmpa	-	p	sie bringen dar	-
+15b:11.6	יוֹעֶזֶר	יועזר	HNp	-	N	Joeser	-
+15b:12.17	יוֹעֶזֶר	יועזר	HNp	-	N	Joeser	-
+15b:13.14	דְּאִישְׁתְּכֻח	ד/שכח	ATr/Vip3ms	-	p	was vergessen wurde	Gegensatz zu den behaltenen Lehrsätzen. Die Bedeutung „gefunden“ scheidet hier aus.
+15b:13.16	אִישְׁתְּכֻח	שכח	AVip3ms	-	p	blieb vergessen	-
+15b:13.17	וְדִגְמִירָן	ו/ד/גמר	AC/Tr/Vqsfpa	-	p	und die sie gelernt hatten	Das Femininum Plural nimmt הלכות auf.
+15b:14.8	טִמֵּאוּ	טמא	HVpp3cp	-	p	sie erklärten für unrein	Vergleichsangabe aus Maʾagarim 12382 mit טמא HVpp.
+15b:16.13	יוֹעֶזֶר	יועזר	HNp	-	N	Joeser	-
+15b:20.23	יוֹעֶזֶר	יועזר	HNp	-	N	Joeser	-
+16a:2.4	יוֹעֶזֶר	יועזר	HNp	-	N	Joeser	-
+16a:9.13	פִּלְפּוּלוֹ	פלפול	HNcmsc/Sp3ms	-	B	seiner scharfsinnigen Erörterung	Vergleichsangabe aus Maʾagarim 309572 mit פִּלְפּוּל .
+16a:11.10	שֶׁמְּנוּגָּב	ש/נגב	HTr/VPrmsa	-	a	das entblößt ist	Wortspiel mit הנגב im vorausgehenden Zitat.
+16a:11.15	גּוּלּוֹת	גולה	HNcfpc	-	q	Quellen von	-
+16a:11.27	גּוּלּוֹת	גולה	HNcfpa	-	q	Quellen	-
+16a:11.30	גּוּלּוֹת	גולה	HNcfpa	-	q	Quellen	-
+16a:11.31	תַּחְתִּיּוֹת״	תחתי	HAafpa	-	q	untere	-
+16a:12.8	יְפוּנֶּה״	יפונה	HNp	-	N	Jefunne	Der Name wird im Anschluss mit פנה erklärt. Vergleichsangabe aus Maʾagarim 13624 mit יְפֻנֶּה .
+16a:12.11	יְפוּנֶּה״	יפונה	HNp	-	N	Jefunne	Der Name wird im Anschluss mit פנה erklärt.
+16a:13.17	חוֹרְגֵיהּ	חורגא	ANcmsc/Sp3ms	-	y	sein Stiefsohn	-
+16a:15.12	תְּבָרְכֵנִי	ברך	HVpi2ms/Sp1cs	-	q	du mich segnest	-
+16a:15.22	עׇצְבִּי	עצב	HVqc/Sp1cs	-	q	mir Schmerzen zu bereiten	Mit לבלתי verneint.
+16a:16.3	תְּבָרְכֵנִי	ברך	HVpi2ms/Sp1cs	-	q	du mich segnest	-
+16a:16.23	עׇצְבִּי״	עצב	HVqc/Sp1cs	-	q	mir Schmerzen zu bereiten	Mit לבלתי verneint.
+16a:16.25	יְשַׂגְּבֵנִי	שגב	HVpi3ms/Sp1cs	-	p	er mich abhält	Subjekt ist der böse Trieb, der vom Lernen abhalten könnte. Vergleichsangabe aus Maʾagarim 32027 mit שגב HVpi3ms.
+16a:16.38	לִנְסִיסִי	ל/נסיס	HR/Ncmsc/Sp1cs	-	d	zu meinem Kummer	Lesart neben בנסיסי. Jastrow zu נסיס bevorzugt an dieser Stelle die Fassung mit ב.
+16a:16.39	בִּנְסִיסִי	ב/נסיס	HR/Ncmsc/Sp1cs	-	d	in meinem Kummer	Abstieg in die Unterwelt. Vgl. Jastrow zu נסיס.
+16a:18.7	תְּבָרְכֵנִי״	ברך	HVpi2ms/Sp1cs	-	q	du mich segnest	-
+16a:18.32	עׇצְבִּי״	עצב	HVqc/Sp1cs	-	q	mir Schmerzen zu bereiten	Mit לבלתי verneint.
+16a:18.34	יְשַׂגְּבֵנִי	שגב	HVpi3ms/Sp1cs	-	p	er mich abhält	Subjekt ist der böse Trieb, der vom Lernen abhalten könnte. Vergleichsangabe aus Maʾagarim 32027 mit שגב HVpi3ms.
+16a:18.47	בִּנְסִיסִי	ב/נסיס	HR/Ncmsc/Sp1cs	-	d	in meinem Kummer	Abstieg in die Unterwelt. Vgl. Jastrow zu נסיס.
+16a:24.12	בְּשֶׁכִּיפְּרוּ	ב/ש/כפר	HR/Tr/Vpp3cp	-	b	im Fall, dass sie Sühne erlangten	Subjekt sind die Eigentümer.
+16a:24.13	בְּעָלֶיהָ	בעל	HNcmpc/Sp3fs	-	s	ihre Eigentümer	Subjekt von כיפרו.
+16b:3.7	וְהֶעֱמִידוּהָ	ו/עמד	HC/Vhp3cp/Sp3fs	-	p	und sie bezogen sie	על חמש nennt die fünf Fälle.
+17a:15.8	וְ״קָלוּט״	ו/קלט	HC/Vqsmsa	-	q	und „mit ungespaltenem Huf“	-
+17a:16.10	בְּמִינַהּ	ב/מין	AR/Ncmsc/Sp3fs	-	b	in ihrer Art	Das Suffix bezieht sich auf das betreffende Tier.
+17a:16.14	בְּמִינַהּ	ב/מין	AR/Ncmsc/Sp3fs	-	b	in ihrer Art	Das Suffix bezieht sich auf das betreffende Tier.
+17a:16.20	בְּמִינַהּ	ב/מין	AR/Ncmsc/Sp3fs	-	b	in ihrer Art	Das Suffix bezieht sich auf das betreffende Tier.
+17a:17.5	בְּמִינַהּ	ב/מין	AR/Ncmsc/Sp3fs	-	b	in ihrer Art	Das Suffix bezieht sich auf das betreffende Tier.
+17b:4.4	וְלָדָן	ולד	HNcmsc/Sp3fp	-	o	ihr Nachwuchs	-
+17b:4.6	וְלָדָן״	ולד	HNcmsc/Sp3fp	-	g	ihres Nachwuchses	-
+17b:10.6	לֵיפוֹךְ	הפך	AVqi3ms	-	p	man soll vertauschen	Gegenfrage zur Vertauschung der beiden Ausdrücke.
+17b:12.15	וְלָדוֹת	ולד	HNcmpa	-	s	Jungtiere	-
+17b:13.4	לִרְעִיָּה	ל/רעייה	HR/Ncfsa	-	b	zum Weiden	-
+17b:13.18	לִרְעִיָּה	ל/רעייה	HR/Ncfsa	-	b	zum Weiden	-
+17b:15.2	קֳדָשֶׁיךָ״	קודש	HNcmpc/Sp2ms	-	q	deine Weihgaben	-
+17b:15.4	תְּמוּרוֹת	תמורה	HNcfpa	-	y	Ersatztiere	-
+17b:16.30	בְּוַולְדֵי	ב/ולד	HR/Ncmpc	-	b	bei den Jungtieren von	Vergleichsangabe aus Maʾagarim 8652 mit וָלָד .
+17b:17.21	אָשֹׁם	אשם	HVqa	-	q	sich gewiss verschulden	Der absolute Infinitiv verstärkt das folgende Verb.
+18a:1.5	דְּלִרְעִיָּיה	ד/ל/רעייה	ATr/R/Ncfsa	-	b	dass zum Weiden	Vergleichsangabe aus Maʾagarim 310047 mit רְעִיָּה .
+18a:6.9	בַּהֲוָויָיתוֹ	ב/הוויה	HR/Ncfsc/Sp3ms	-	d	in seinem bisherigen Zustand	-
+18a:9.14	מִמִּירְעַיְיהוּ	מן/מירעא	AR/Ncmpc/Sp3mp	-	R	von ihren Weideplätzen	Erste der beiden Fassungen. Jastrow zu מרעי und Levy zu מרעי nennen Temura 18a.
+18a:9.17	מִמּוֹרִגַּיְיהוּ	מן/מוריגא	AR/Ncmpc/Sp3mp	-	R	von ihren Dreschschlitten	Alternativfassung zum Wegführen von der Weide. Vgl. Jastrow zu מוריגא.
+18b:4.5	הַמְעוּשֶּׂרֶת	ה/עשר	HTd/VPrfsa	-	g	des als Zehnt ausgesonderten Muttertiers	Vergleichsangabe aus Maʾagarim 24855 mit עשׂר HVPr.
+18b:4.7	הַמְעוּשֶּׂרֶת	ה/עשר	HTd/VPrfsa	-	g	des als Zehnt ausgesonderten Muttertiers	Vergleichsangabe aus Maʾagarim 24855 mit עשׂר HVPr.
+18b:5.4	אֲמִינָא	אמר	AVqrmsa	1cs	p	ich könnte meinen	-
+18b:8.9	שָׁבוּעוֹת	שבוע	HNcmpa	-	g	der Wochen	Festname חג שבועות. Vergleichsangabe aus Maʾagarim 31853 mit שבועות HNcfsa.
+18b:8.16	עֲצֶרֶת״	עצרת	HNcfsa	-	o	das Wochenfest	-
+18b:13.15	תְּמוּרוֹת	תמורה	HNcfpa	-	u	Ersatztiere	-
+18b:17.14	וְלָדָן	ולד	HNcmsc/Sp3fp	-	o	ihr Nachwuchs	-
+18b:17.16	וְלָדָן	ולד	HNcmsc/Sp3fp	-	g	ihres Nachwuchses	-
+18b:20.4	כַּאן	כאן	AD	-	F	hierher	In עד כאן לא קאמר wird die Reichweite der folgenden Lehrmeinung eingegrenzt.
+19a:2.19	שֶׁתִּסְתָּאֵב	ש/סאב	HTr/Vti3fs	-	p	bis es einen Makel bekommt	Bezogen auf das zum Weiden bestimmte Tier.
+19a:3.7	שֶׁתִּסְתָּאֵב	ש/סאב	HTr/Vti3fs	-	p	bis es einen Makel bekommt	Bezogen auf das zum Weiden bestimmte Tier.
+19a:7.6	אַקְדְּשַׁהּ	קדש	AVap3ms/Sp3fs	-	p	er weihte sie	Das Suffix verweist auf das Muttertier.
+19a:8.8	מִדְּאִימֵּיהּ	מן/ד/אם	AR/Tr/Ncfsc/Sp3ms	-	b	daraus, dass seine Mutter	-
+19b:1.18	כַּאן	כאן	AD	-	F	hierher	In עד כאן לא קאמר wird die Reichweite der folgenden Lehrmeinung eingegrenzt.
+19b:3.3	אַדְּמַשְׁמַע	עד/ד/שמע	AR/Tr/Varmsa	-	l	statt dass er lehrt	Mit לן und dem folgenden Gegenvorschlag.
+19b:3.9	נַישְׁמְעִינַן	שמע	AVai3ms/Sp1cp	-	p	er soll uns lehren	-
+19b:4.11	אַקְדְּשַׁהּ	קדש	AVap3ms/Sp3fs	-	p	er weihte sie	Das Suffix verweist auf das Muttertier.
+19b:7.4	תִּסְתָּאֵב	סאב	HVti3fs	-	p	es soll einen Makel bekommen	Die Frage bezweifelt die Notwendigkeit des Wartens. Vergleichsangabe aus Maʾagarim 21238 mit סאב HVti.
+19b:8.13	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+19b:9.20	לִדְרַב	ל/ד/רב	AR/Tr/Ncmsa	-	b	zur Ansicht von Rav	-
+19b:10.19	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+19b:10.20	תֵּיחוֹת	נחת	AVqi3fs	-	p	sie soll eintreten	Subjekt ist die Weihe des Tieres selbst.
+20a:3.8	לְהִסְתָּאֵב	ל/סאב	HR/Vtc	-	I	bis es einen Makel bekommt	-
+20a:6.16	דְּהָאִיכָּא	ד/הא/איכא	ATr/T/Ta	-	j	denn es gibt doch	-
+20a:7.9	דְּהָאִיכָּא	ד/הא/איכא	ATr/T/Ta	-	j	denn es gibt doch	-
+20a:8.6	דְּהָאִיכָּא	ד/הא/איכא	ATr/T/Ta	-	j	denn es gibt doch	-
+20a:16.18	מקרבן	קרב	AVirfpa	-	p	werden sie dargebracht	Unpunktierte Lesart neben קָרְבָן. Beide beziehen sich auf die weiblichen Tiere.
+20a:17.21	אַקְדְּשִׁינְהוּ	קדש	AVap3ms/Sp3mp	-	p	er weihte sie	-
+20a:17.30	רְעִיָּיה	רעייה	HNcfsa	-	o	das Weiden	-
+20a:18.27	בְּמוּם	ב/מום	HR/Ncmsa	-	b	mit einem Makel	שלא במום bedeutet hier ohne vorherigen Makel.
+20b:17.10	כַּאן	כאן	AD	-	F	hierher	In עד כאן לא קאמר wird die Reichweite der folgenden Lehrmeinung eingegrenzt.
+20b:19.2	וְלָדָן	ולד	HNcmsc/Sp3fp	-	q	ihr Nachwuchs	-
+20b:19.4	וְלָדָן	ולד	HNcmsc/Sp3fp	-	g	ihres Nachwuchses	-
+21a:1.13	אוֹלִיד	ילד	AVap3ms	-	p	er zeugte	-
+21a:1.18	מְשַׁנֵּינָא	שני	AVprmsa	1cs	p	ich antworte	שינויי דחיקי charakterisiert die Antworten als gezwungen.
+21a:6.6	עַזָּא	עזא	ANp	-	N	Assa	-
+21a:10.13	עַזָּא	עזא	ANp	-	N	Assa	-
+21a:22.5	לא	לא	ATn	-	m	nicht	Klammerlesart vor לאו. Die beiden Negationen sind Alternativen.
+22a:7.12	שֶׁתִּסְתָּאֵב״	ש/סאב	HTr/Vti3fs	-	p	bis es einen Makel bekommt	Bezogen auf das zum Weiden bestimmte Tier.
+22a:7.17	מְסָאֲבָא	סאב	AVPrfsa	-	p	es ist mit einem Makel behaftet	Mit וקיימא als bereits bestehender Zustand.
+22a:8.22	שֶׁתִּסְתָּאֵב	ש/סאב	HTr/Vti3fs	-	p	bis es einen Makel bekommt	Bezogen auf das zum Weiden bestimmte Tier.
+22a:8.23	בְּמוּם	ב/מום	HR/Ncmsa	-	b	mit einem Makel	-
+22a:10.23	שֶׁתִּסְתָּאֵב	ש/סאב	HTr/Vti3fs	-	p	bis es einen Makel bekommt	Bezogen auf das zum Weiden bestimmte Tier.
+22a:11.36	תַּהֲנֵי	הני	AVai3fs	-	p	sie wirke sich aus	Bezieht sich auf den Verlust אבדה. לא verneint die Wirkung.
+22a:12.22	תַּהֲנֵי	הני	AVai3fs	-	p	sie wirke sich aus	Bezieht sich auf den Verlust אבדה. לא verneint die Wirkung.
+22a:15.8	דָּמָיו	דמים	HNcmpc/Sp3ms	-	s	sein Erlös	Der Erlös des Gegenstandes wird weitergeleitet. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+22a:18.5	וַאֲבוּדִין	ו/אבד	HC/Vqsmpa	-	Thema	und verlorene Tiere	-
+22a:18.17	מִתְחֲזַיִין	חזי	AVirmpa	-	p	sie werden geeignet	Mit לא הדרי ist die erneute Eignung verneint.
+22b:2.18	דְּלִרְעִיָּיה	ד/ל/רעייה	ATr/R/Ncfsa	-	b	dass zum Weiden	-
+22b:3.24	אֲבֵידָתָהּ	אבדה	HNcfsc/Sp3fs	-	g	ihres Verlustes	Unterschieden wird der Beginn des Verlusts bei Tag oder Nacht. Vergleichsangabe aus Maʾagarim 65 mit אבדה HNcfsa.
+22b:3.28	דְּעִיקַּר	ד/עיקר	ATr/Ncmsc	-	c	dass der Beginn	עיקר אבידתה bestimmt den Zeitpunkt des Verlusts.
+22b:3.29	אֲבֵידָתָהּ	אבדה	HNcfsc/Sp3fs	-	g	ihres Verlustes	Unterschieden wird der Beginn des Verlusts bei Tag oder Nacht.
+22b:7.8	מֵרוֹעָהּ	מן/רעה	HR/Vqrmsc/Sp3fs	-	b	ihrem Hirten	Ob das Tier auch für den Hirten verloren ist. Vergleichsangabe aus Maʾagarim 31222 mit רעי HVqrfsa/Sp3fs.
+22b:7.15	מֵרוֹעָהּ	מן/רעה	HR/Vqrmsc/Sp3fs	-	b	ihrem Hirten	Ob das Tier auch für den Hirten verloren ist. Vergleichsangabe aus Maʾagarim 31222 mit רעי HVqrfsa/Sp3fs.
+22b:7.21	וּמֵרוֹעָהּ	ו/מן/רעה	HC/R/Vqrmsc/Sp3fs	-	b	und ihrem Hirten	Vergleichsangabe aus Maʾagarim 31222 mit ו/רעי HC/Vqrfsa/Sp3fs.
+23a:6.31	וַאֲבוּדָה	ו/אבד	HC/Vqsfsa	-	s	und das verlorene Tier	-
+23a:11.8	דָּמָיו	דמים	HNcmpc/Sp3ms	-	s	sein Erlös	Der Erlös des Gegenstandes wird weitergeleitet. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+23b:3.4	דְּהִקְרִיבָהּ	ד/קרב	HTr/Vhp3ms/Sp3fs	-	p	weil er sie dargebracht hat	-
+23b:6.15	וּמֵאֵלּוּ	ו/מן/אלה	HC/R/Pdcp	-	b	und von diesen	-
+23b:6.16	חַטָּאת	חטאת	HNcfsa	-	o	ein Sündopfer	Die Temura-Liste führt auch „Sünde“. Gemeint ist das von beiden Geldbeträgen gekaufte Opfer.
+23b:10.7	דְּיִפְּלוּ	ד/נפל	HTr/Vqi3mp	-	p	dass sie zufallen	Die Gelder fallen an den Fonds für freiwillige Opfer.
+23b:10.10	כַּאן	כאן	AD	-	F	hierher	In עד כאן לא קאמר wird die Reichweite der folgenden Lehrmeinung eingegrenzt.
+23b:11.6	דְּיִפְּלוּ	ד/נפל	HTr/Vqi3mp	-	p	dass sie zufallen	Die Gelder fallen an den Fonds für freiwillige Opfer.
+24a:10.4	חַיִּין	חיים	HNcmpa	-	F	Leben	בעלי חיין bezeichnet lebende Tiere.
+24a:25.12	פִּדְיוֹנָן	פדיון	HNcmsc/Sp3fp	-	o	ihr Lösegeld	-
+24b:4.28	מַפְקְעַתְּ	פקע	AVarmsa	2ms	p	du entziehst	Das angehängte Taw kennzeichnet die Anrede. Gemeint ist die Aufhebung der Weihe.
+24b:7.9	מִדְּאָתֵי	מן/ד/אתי	AR/Tr/Vqrmsa	-	Vergleich	als dass es dazu kommt	-
+24b:7.10	בֵּיהּ	ב	AR/Sp3ms	-	b	bei ihm	Bezieht sich auf das Tier, bei dem Schur oder Arbeit in Betracht kommen.
+24b:9.14	אִידַּךְ	אידך	APdms	-	s	das andere	Das zweite der beiden männlichen Jungtiere.
+24b:9.15	נֶהֱוֵי	הוי	AVqi3ms	-	K	es soll verbleiben	-
+24b:9.16	בִּקְדוּשְּׁתַיהּ	ב/קדושתא	AR/Ncfsc/Sp3ms	-	b	in seinem Weihestatus	Die folgende Genitivangabe benennt das Muttertier. Suffixbezug unsicher.
+25a:1.29	תְּפַסְתִּינְהוּ	תפס	AVqp3fs/Sp3mp	-	p	sie hat sie erfasst	Subjekt ist die Weihe der Muttertiere, Objekt sind die Jungen.
+25a:1.35	וַלְדֵי	ולד	HNcmpc	-	s	die Jungtiere der	-
+25a:2.23	הֶקְדֵּישׁוֹת	הקדש	HNcmpa	-	o	Weihgaben	-
+25a:2.36	הֶקְדֵּישׁוֹת	הקדש	HNcmpa	-	o	Weihgaben	-
+25a:3.8	יַקְדִּישׁוּהוּ	קדש	HVhi3mp/Sp3ms	-	p	sie sollen es weihen	אחרים ist das nachgestellte Subjekt. Vergleichsangabe aus Maʾagarim 28430 mit קדשׁ HVhi.
+25a:3.9	אֲחֵרִים	אחר	HAampa	-	s	andere	Nachgestelltes Subjekt von יקדישוהו.
+25a:4.8	יְבֻכַּר	בכר	HVPi3ms	-	q	es als Erstgeborenes bestimmt wird	-
+25a:4.10	מִשֶּׁיְּבוּכַּר	מן/ש/בכר	HR/Tr/VPi3ms	-	D	sobald es als Erstgeborenes bestimmt wird	-
+25a:9.13	נְשִׁירַת	נשירה	HNcfsc	-	B	dem Abfallen des	-
+25a:19.9	חוֹרִין״	חורין	HNcmpa	-	F	frei	Mit בן bzw. בת Bezeichnung des freien Rechtsstatus. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
+25b:3.13	חוֹרִין	חורין	HNcmpa	-	F	frei	Mit בן bzw. בת Bezeichnung des freien Rechtsstatus.
+25b:11.6	בְּשֶׁהִקְדִּישָׁהּ	ב/ש/קדש	HR/Tr/Vhp3ms/Sp3fs	-	b	im Fall, dass er sie weihte	-
+25b:12.2	בְּשֶׁנִּתְעַבְּרָה	ב/ש/עבר	HR/Tr/VDp3fs	-	b	im Fall, dass sie trächtig wurde	-
+25b:15.2	מִשֶּׁאָמַר	מן/ש/אמר	HR/Tr/Vqp3ms	-	D	nachdem er gesagt hatte	-
+25b:15.9	וְלָדָן	ולד	HNcmsc/Sp3fp	-	s	ihr Nachwuchs	-
+25b:16.18	עַיּיוֹנֵי	עיין	AVpc	-	I	überlegen	Der Infinitiv verstärkt das nachfolgende Partizip.
+25b:16.20	דְּקָמְעַיֵּין	ד/קא/עיין	ATr/T/Vprmsa	-	p	dass er nachdenkt	-
+26a:5.22	שֶׁתִּסְתָּאֵב	ש/סאב	HTr/Vti3fs	-	p	bis es einen Makel bekommt	Bezogen auf das zum Weiden bestimmte Tier.
+26a:13.6	דִּקְדוֹשָׁה	ד/קדוש	ATr/Aafsa	-	y	dass sie heilig ist	-
+26b:1.9	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+26b:1.11	מְדַחָה	דחה	HVprfsa	-	p	sie bewirkt den Ausschluss	Korrektur מדחה neben נדחה. Subjekt ist die Weihe des Geldwerts.
+26b:8.12	חֲלִיפַת	חליפה	HNcfsc	-	q	Ersatz für	-
+26b:10.5	דְּאִיתְּפוֹסֵי	ד/תפס	ATr/Vic	-	g	des Übertragens der Weihe	Zu לשון, im Gegensatz zur Auslösung.
+26b:11.7	דְּאִיתְּפוֹסֵי	ד/תפס	ATr/Vic	-	g	des Übertragens der Weihe	Zu לשון, im Gegensatz zur Auslösung.
+27a:4.12	וּמַשְׁכַּחַת	ו/שכח	AC/Varmsa	2ms	p	und du findest	-
+27a:16.10	דָּמִים	דמים	HNcmpa	-	o	einen Wertausgleich	לעשות דמים betrifft den Ausgleich des Wertunterschieds bei der Auslösung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+27a:16.18	דָּמִים	דמים	HNcmpa	-	o	einen Wertausgleich	לעשות דמים betrifft den Ausgleich des Wertunterschieds bei der Auslösung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+27a:17.13	דָּמִים	דמים	HNcmpa	-	o	einen Wertausgleich	לעשות דמים betrifft den Ausgleich des Wertunterschieds bei der Auslösung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+27a:19.10	דָּמִים	דמים	HNcmpa	-	o	einen Wertausgleich	לעשות דמים betrifft den Ausgleich des Wertunterschieds bei der Auslösung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+27b:10.6	בְּשָׁמוּי	ב/שום	HR/Vqsmsa	-	b	bei einem geschätzten Gegenstand	בתרי und בתלתא bezeichnen die Zahl der Schätzer.
+27b:10.9	בְּשָׁמוּי	ב/שום	HR/Vqsmsa	-	b	bei einem geschätzten Gegenstand	בתרי und בתלתא bezeichnen die Zahl der Schätzer.
+27b:13.5	דָּמִים	דמים	HNcmpa	-	o	einen Wertausgleich	לעשות דמים betrifft den Ausgleich des Wertunterschieds bei der Auslösung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+28a:6.7	דְּאִיסּוּרֵי	ד/איסור	ATr/Ncmpc	-	s	dass Verbote des	Vergleichsangabe aus Maʾagarim 307875 mit אסור HNcmsa.
+28a:9.12	לִיבְטְלוּ	בטל	AVqi3mp	-	p	sie sollen aufgehoben werden	Aufgehen der verbotenen Gegenstände in der Mehrheit.
+28a:12.5	דְּאִיסּוּרֵי	ד/איסור	ATr/Ncmpc	-	s	dass Verbote des	Vergleichsangabe aus Maʾagarim 307875 mit אסור HNcmsa.
+28a:12.11	לִיבְטְלִי	בטל	AVqi3mp	-	p	sie sollen aufgehoben werden	Aufgehen der verbotenen Gegenstände in der Mehrheit.
+28a:13.11	לִיבְטְלוּ	בטל	AVqi3mp	-	p	sie sollen aufgehoben werden	Aufgehen der verbotenen Gegenstände in der Mehrheit.
+28a:18.8	עֲבֵירָה	עבירה	HNcfsa	-	s	eine Übertretung	Subjekt des passiven שנעבדה.
+28a:18.9	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	durch zwei	Zahlwort im Status constructus vor עֵדִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+28b:3.12	שֶׁצִּיפּוּיָין	ש/ציפוי	HTr/Ncmpc/Sp3fp	-	s	deren Überzüge	-
+28b:3.17	שֶׁצִּיפּוּיוֹ	ש/ציפוי	HTr/Ncmsc/Sp3ms	-	s	dessen Überzug	-
+28b:4.8	צִיפּוּיֵיהֶן	ציפוי	HNcmpc/Sp3fp	-	s	ihre Überzüge	-
+28b:4.13	צִיפּוּיוֹ	ציפוי	HNcmsc/Sp3ms	-	s	sein Überzug	-
+28b:5.5	תַחְמוֹד	חמד	HVqi2ms	-	q	du sollst begehren	Im Zitat durch לא verneint.
+28b:6.4	תַּחֲמוֹד	חמד	HVqi2ms	-	q	du sollst begehren	Im Zitat durch לא verneint.
+28b:8.7	לְ״בֵית	ל/בית	HR/Ncmsc	-	b	zum „Haus von“	Erstes Glied des angeführten Namens בית גליא.
+28b:17.7	בָּשָׂרוְגוֹ׳״	בשר/ו/גומר	HNcmsa/C/Ncmsa	-	q	Fleisch und so weiter	Das Kürzel וגו׳ ist mit dem Ende des Zitats verbunden.
+28b:21.10	פַּר	פר	HNcmsc	-	q	Stier	-
+28b:21.14	וּפַר	ו/פר	HC/Ncmsa	-	q	und einen Stier	-
+28b:22.3	בִּלְחוּד	ב/לחוד	AR/D	-	d	allein	-
+29a:3.6	אייתית	אתי	AVap2ms	-	p	du hast gebracht	Unpunktierte Variante zu אייתי. Erste Person Singular ebenfalls möglich.
+29a:3.9	דְּצוֹמָא	ד/צומא	ATr/Ncmsd	-	a	das ausgehungert ist	Wörtlich ein Lamm des Fastens. Vgl. Levy zu צומא für Temura 29a.
+29a:4.22	לְכוּמְרֵי	ל/כומר	HR/Ncmpc	-	i	den Priestern des	-
+29a:5.1	בָּהָא	בהא	ANp	-	S	Baha	Der Name kehrt in der Anrede durch Rabbi Abba wieder.
+29a:5.14	לְבָהָא	ל/בהא	AR/Np	-	i	zu Baha	-
+29a:5.17	אַעוּלָּא	על/עולא	AR/Np	-	b	gegen Ulla	-
+29a:6.23	בָּהָא	בהא	ANp	-	s	Baha	Rav Jizchak spricht über Bahas Ausbildung an beiden Orten.
+29a:6.25	וּמִיכָּן	ו/מכאן	AC/D	-	R	und von hier	מיכן ומיכן meint beide Orte.
+29a:7.4	טְרִיטָאָה	טריטאה	ANp	-	N	Teritaa	Beiname Chaninas.
+29a:9.19	מעטינהו	מעט	AVpp3ms/Sp3mp	-	p	er nahm sie aus	Unpunktierte Klammerlesart vor dem Infinitiv למעטינהו.
+29a:12.4	אֲמִינָא	אמר	AVqrmsa	1cs	p	ich könnte meinen	-
+29a:12.17	דתישרי	ד/שרי	ATr/Vqi3fs	-	p	dass sie zulässig sei	Unpunktierte Variante neben דתישתרי. Die aktive Form ist hier unsicher.
+29a:16.13	אַגְרַאּ	אגר	ANcmsc/Sp3fs	-	o	ihren Lohn	Der Punkt im Schluss-Alef weist auf das Suffix für die Frau.
+29a:17.4	אַגְרַאּ	אגר	ANcmsc/Sp3fs	-	o	ihren Lohn	Der Punkt im Schluss-Alef weist auf das Suffix für die Frau.
+29b:2.12	מַקְרְבָה	קרב	AVarfsa	-	p	sie bringt dar	-
+29b:2.13	לֵיהּ	ל	AR/Sp3ms	-	o	es	Bezug auf das als Lohn überlassene Tier.
+29b:3.6	מִקַּנְיָה	קני	AVirfsa	-	p	sie wird erworben	Variante neben ניקני. Es geht um den Zeitpunkt des Eigentumsübergangs. Genus unsicher.
+29b:15.25	לְהַפְקָעָתָהּ	ל/הפקעה	HR/Ncfsc/Sp3fs	-	b	für ihre Freistellung	Der genaue rechtliche Bezug des Ausdrucks ist unsicher.
+29b:16.13	נִיתַּן	נתן	HVNp3ms	-	q	wurde gegeben	-
+29b:24.22	הֵא	הא	HTj	-	j	hier hast du	Die Temura-Liste nennt den Buchstaben He. הֵא לִךָ ist hier eine Übergabeformel.
+29b:24.23	לִךָ״	ל	HR/Sp2ms	-	i	für dich	Im Zitat הא לך. Die Punktierung und der Bezug auf die angesprochene Frau passen nicht eindeutig zusammen.
+30a:2.11	נִיתַּסְרוּ	אסר	AVii3mp	-	p	sie sollen verboten werden	Durch לא verneint.
+30a:10.3	זונה	זונה	HNcfsa	-	g	einer Prostituierten	Unpunktierte Klammerlesart nach אתנן.
+30a:10.7	לא	לא	HTn	-	m	nicht	Teil der Klammerlesart לא קרב.
+30a:10.8	קרב	קרב	HVqrmsa	-	p	wird dargebracht	Unpunktierte Klammerlesart mit vorangehendem לא.
+30a:12.7	אֶתְנַן	אתנן	HNcmsc	-	q	Lohn einer	-
+30a:12.11	אֶתְנַן	אתנן	HNcmsc	-	q	Lohn einer	-
+30a:13.8	חַדא	חד	AAcfsa	-	s	eines	Ein einzelnes Tier soll dem Wert des Hundes entsprechen.
+30a:13.19	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
+30a:13.23	והאי	ו/האי	AC/Pdms	-	h	und dieser	Variante vor וההוא. Verweist auf den Mehrbetrag.
+30a:13.25	טוּפְיָינָא	טופיינא	ANcmsd	-	s	Mehrwert	-
+30b:1.12	נִישְׁמוֹט	שמט	AVqi3ms	-	p	er möge beiläufig erwähnen	Klammerlesart neben לישתמיט. Subjekt ist der Schrifttext.
+30b:2.5	לְאֶתְנַן	ל/אתנן	HR/Ncmsc	-	b	für den Lohn eines	-
+30b:4.8	אַקְצְיַהּ	קצי	AVap3ms/Sp3fs	-	p	er bestimmte sie	Bezogen auf das Muttertier.
+30b:4.22	בְּנִיפְחֵיהּ	ב/נפחא	AR/Ncmsc/Sp3ms	-	b	an seinem Umfang	Gemeint ist die zusätzliche Körperfülle durch das ungeborene Junge.
+30b:6.10	בְּנִיפְחֵיהּ	ב/נפחא	AR/Ncmsc/Sp3ms	-	b	an seinem Umfang	Gemeint ist die zusätzliche Körperfülle durch das ungeborene Junge.
+30b:6.17	בְּנִיפְחֵיהּ	ב/נפחא	AR/Ncmsc/Sp3ms	-	b	an seinem Umfang	Gemeint ist die zusätzliche Körperfülle durch das ungeborene Junge.
+30b:7.14	מְהַיֶּה	היה	HVprmsa	-	p	du hervorbringst	Objekt ist das, was aus dem verbotenen Gegenstand entsteht.
+30b:11.27	אַסְפּוֹרַק	אספורק	ANp	-	R	Asporak	-
+30b:14.18	הָרִיקּוּעִין	ה/ריקוע	HTd/Ncmpa	-	o	die Metallbeschläge	-
+30b:15.22	רִיקּוּעִין	ריקוע	HNcmpa	-	o	Metallbeschläge	-
+30b:18.9	אֲמִינָא	אמר	AVqrmsa	1cs	p	ich könnte meinen	-
+30b:26.30	וְהִשְׁתַּנּוּ	ו/שנה	HC/Vtp3cp	-	p	und sie haben sich verändert	Die Verbindung mit הואיל begründet die Erlaubnis. Vergleichsangabe aus Maʾagarim 33358 mit ו/שני HC/Vtp3cp.
+30b:27.17	וְהִשְׁתַּנּוּ	ו/שנה	HC/Vtp3cp	-	p	und sie haben sich verändert	Die Verbindung mit הואיל begründet die Erlaubnis.
+31a:1.7	אינה	אין	HTn/Sp3fs	-	m	sie nicht	Klammerlesart. Der weitere Satz erörtert die Geburt bei einem verletzten Tier.
+31a:5.28	דְּפִירְשָׁא	ד/פירשא	ATr/Ncmsd	-	y	dass es Ausscheidung ist	-
+31a:7.9	אַסְרַחָא	סרח	AVap3fs	-	p	sie verdorben ist	Subjekt ist das Ei.
+31a:8.11	דְּמִפַּטְמָא	ד/פטם	ATr/VPrfsa	-	p	weil sie gemästet wird	-
+31a:9.5	טְרִיטָאָה	טריטאה	ANp	-	N	Teritaa	Beiname Chaninas.
+31a:10.24	פּוֹדִים	פדה	HVqrmpa	-	p	man löst aus	אין verneint die Auslösung für den folgenden Zweck.
+31a:11.11	זְבִיחָה	זביחה	HNcfsa	-	g	der Schlachtung	-
+31b:15.16	מִדִּשְׁאָר	מן/ד/שאר	AR/Tr/Ncmsc	-	b	daraus, dass die übrigen	-
+31b:18.12	שִׁפּוּיֵי	שיפוי	HNcmpa	-	o	Holzspäne	Vgl. Levy zu שיפוי für Temura 31b.
+31b:18.13	וְנִיבָא	ו/ניבא	AC/Ncmsd	-	u	und Laub	Jastrow zu נבייה nennt hier die Druckform ניבא. Die Grundform bleibt unsicher.
+32a:2.7	שֶׁהִתְפִּיסָן	ש/תפס	HTr/Vhp3ms/Sp3fp	-	a	die er zusätzlich weihte	Das Suffix ן greift die zuvor genannten Weihgaben auf. Vergleichsangabe aus Maʾagarim 35164 mit ש/תפס HTr/Vhp3ms.
+32a:3.5	שֶׁהִתְפִּיסָן	ש/תפס	HTr/Vhp3ms/Sp3fp	-	a	die er zusätzlich weihte	Das Suffix ן greift die zuvor genannten Weihgaben auf. Vergleichsangabe aus Maʾagarim 35164 mit ש/תפס HTr/Vhp3ms.
+32a:4.1	חֶרְמֵי	חרם	HNcmpc	-	Thema	die Bannweihen der	-
+32a:4.3	שֶׁהִתְפִּיסָן	ש/תפס	HTr/Vhp3ms/Sp3fp	-	a	die er zusätzlich weihte	Das Suffix ן greift die zuvor genannten Weihgaben auf. Vergleichsangabe aus Maʾagarim 35164 mit ש/תפס HTr/Vhp3ms.
+32a:5.4	שֶׁהִתְפִּיס	ש/תפס	HTr/Vhp3ms	-	a	die er zusätzlich weihte	-
+32a:6.11	שֶׁהִתְפִּיסָן	ש/תפס	HTr/Vhp3ms/Sp3fp	-	a	die er zusätzlich weihte	Das Suffix ן greift die zuvor genannten Weihgaben auf. Vergleichsangabe aus Maʾagarim 35164 mit ש/תפס HTr/Vhp3ms.
+32a:9.20	חֶרְמֵי	חרם	HNcmpc	-	q	Bannweihen	Varianten חרמי und חרם nach בלשון. Anschluss der Pluralform unsicher.
+32a:10.14	חֶרְמֵי	חרם	HNcmpc	-	o	Bannweihen für die	-
+32a:12.15	עִיכּוּב	עיכוב	HNcmsa	-	s	Verzögerung	-
+32b:4.18	מַעַל	מעל	HNcmsa	-	q	eine Veruntreuung	-
+32b:7.9	עִיכּוּב	עיכוב	HNcmsc	-	s	Hinderung durch die	-
+32b:17.12	שֶׁיִּפָּדוּ	ש/פדה	HTr/VNi3mp	-	a	die ausgelöst werden sollen	Vergleichsangabe aus Maʾagarim 25117 mit ש/פדי HTr/VNi3mp.
+33a:1.16	שֶׁיִּפָּדוּ	ש/פדה	HTr/VNi3mp	-	a	die ausgelöst werden sollen	Vergleichsangabe aus Maʾagarim 25117 mit ש/פדי HTr/VNi3mp.
+33a:10.4	יִקָּבְרוּ	קבר	HVNi3mp	-	p	sie sollen begraben werden	-
+33a:11.12	יִקָּבְרוּ	קבר	HVNi3mp	-	p	sie sollen begraben werden	-
+33a:16.7	מִמְּכִילְתָּא	מן/מכילתא	AR/Ncfsd	-	b	aus einer Lehrsammlung	אחריתי verweist auf die abweichende Überlieferung.
+33a:16.25	יִפָּדוּ	פדה	HVNi3mp	-	p	sie sollen ausgelöst werden	-
+33a:17.5	יִקָּבְרוּ	קבר	HVNi3mp	-	p	sie sollen begraben werden	-
+33b:2.4	בְּשֶׁעָבַר	ב/ש/עבר	HR/Tr/Vqp3ms	-	b	im Fall, dass er übertrat	-
+33b:3.14	יִפָּדוּ	פדה	HVNi3mp	-	p	sie sollen ausgelöst werden	-
+34a:5.4	נָזִיר	נזיר	HNcmsa	-	o	die Lehre vom Nasiräer	Dem zweiten Beleg desselben Themas gegenübergestellt.
+34a:5.5	אַנָּזִיר	על/נזיר	AR/Ncmsa	-	b	gegen die Lehre vom Nasiräer	Zwei Aussagen zum Nasiräer werden einander gegenübergestellt.
+34a:7.9	בְּצִיפּוּרְתָּא	ב/ציפורתא	AR/Ncfsd	-	b	bei einer Verzierung	Die Rückfrage zum Herausziehen spricht für ein abtrennbares Element im Gewebe. Die genaue Sachbedeutung ist unsicher.
+34a:7.10	צִיפּוּרְתָּא	ציפורתא	ANcfsd	-	f	eine Verzierung	Wiederholung als Frage. Die genaue Bedeutung ist unsicher.
+34a:7.11	לִישַׁלּוֹפִינְהוּ	ל/שלף	AR/Vpc/Sp3mp	-	I	sie herauszuziehen	Der Einwand schlägt das Herausziehen der betreffenden Fäden vor.
+34a:12.15	וּמְנַתְּחָה	ו/נתח	HC/Vprmsa/Sp3fs	-	p	und er zerlegt sie	אבר אבר bezeichnet das Vorgehen Glied für Glied.
 34a:20.1	דְּתַנְיָא	ד/תני	ATr/Vqsfsa	-	q	denn in einer Baraita wird gelehrt	-
 34a:20.2	וְשָׂמוֹ״	ו/שים	HC/Vqp3ms/Sp3ms	-	q	und er lege ihn hin	Das dreimal aufgegriffene ושמו in Lev 6,3 bezieht sich auf den Aschenrest. Die drei Auslegungen betreffen behutsames, vollständiges und verstreuungsfreies Ablegen.
 34a:20.3	בְּנַחַת	ב/נחת	HR/Ncfsa	-	d	behutsam	-

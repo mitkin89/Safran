@@ -247,7 +247,16 @@ ref	word	lemma	morph	subject	role	gloss	note
 19a:5.9	וְאַשְׁכַּח	ו/שכח	AC/Vap3ms	-	p	und fand	-
 19a:5.10	הָא	הא	APdx	-	o	dies	-
 19a:5.11	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	was wir gelernt haben	-
+24a:15.9	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	Zahlwort im Status constructus vor לָאוִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+32a:2.10	דָמִים	דמים	HNcmpa	-	B	dem Geldwert	לפי דמים nennt den Maßstab der Erstattung im Gegensatz zur Menge. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Pessachim-Liste nennt „Geldwert, Blut“ als Formvorschlag.
+32a:2.28	דָּמִים	דמים	HNcmpa	-	B	dem Geldwert	Maßstab für den Ersatz ist der Wert. Die Pessachim-Liste nennt „Blut, Geld“ als Formvorschlag.
+32a:3.23	דָמִים	דמים	HNcmpa	-	B	dem Geldwert	לפי דמים nennt den Maßstab der Erstattung im Gegensatz zur Menge. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Pessachim-Liste nennt „Geldwert, Blut“ als Formvorschlag.
+32a:4.40	דָמִים	דמים	HNcmpa	-	B	dem Geldwert	לפי דמים nennt den Maßstab der Erstattung im Gegensatz zur Menge. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Pessachim-Liste nennt „Geldwert, Blut“ als Formvorschlag.
+32a:6.21	דָמִים	דמים	HNcmpa	-	B	dem Geldwert	לפי דמים nennt den Maßstab der Erstattung im Gegensatz zur Menge. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Pessachim-Liste nennt „Geldwert, Blut“ als Formvorschlag.
+32b:1.26	דָמִים	דמים	HNcmpa	-	B	dem Geldwert	לפי דמים nennt den Maßstab der Erstattung im Gegensatz zur Menge. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Pessachim-Liste nennt „Geldwert, Blut“ als Formvorschlag.
+32b:2.15	דָמִים	דמים	HNcmpa	-	B	dem Geldwert	לפי דמים nennt den Maßstab der Erstattung im Gegensatz zur Menge. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Pessachim-Liste nennt „Geldwert, Blut“ als Formvorschlag.
 35b:15.2	דְּנִפְדּוּ	ד/פדה	HTr/VNp3cp	-	p	dass sie ausgelöst wurden	Aramäisches ד־ vor einer hebräischen Nifalform. Die Sprachangabe gilt für den Verbstamm.
+51a:8.4	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier אחין. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
 54a:12.4	דְּנִבְרָא	ד/ברא	HTr/VNp3ms	-	p	der erschaffen wurde	Aramäisches ד־ vor einer hebräischen Nifalform. Die Sprachangabe gilt für den Verbstamm.
 58b:7.22	חָל	חול	HVqp3ms	-	p	fiel er	-
 58b:7.23	לִהְיוֹת	ל/היה	HR/Vqc	-	I	zu sein	-
@@ -273,6 +282,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 76a:1.21	גָּבַר	גבר	AVqp3ms	-	p	überwiegt	גבר steht in beiden Aussagen als Verb. Umstritten ist, welcher Teil die Temperatur bestimmt.
 80b:6.3	דְּנִזְרַק	ד/זרק	HTr/VNp3ms	-	p	dass es gesprengt wurde	Aramäisches ד־ vor einer hebräischen Nifalform. Die Sprachangabe gilt für den Verbstamm.
 80b:11.9	דְּנִזְרַק	ד/זרק	HTr/VNp3ms	-	p	dass es gesprengt wurde	Aramäisches ד־ vor einer hebräischen Nifalform. Die Sprachangabe gilt für den Verbstamm.
+86b:4.10	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor מְקוֹמוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+86b:4.18	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor מְקוֹמוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+86b:12.5	דָּמִים	דמים	HNcmpa	-	g	in Geld	Es geht um die Bezahlung des Entgelts. Die Pessachim-Liste nennt „Blut, Geld“ als Formvorschlag.
+86b:12.9	דָּמִים	דמים	HNcmpa	-	o	Geld	Hier ist die Zahlung eines Betrags gemeint. Die Pessachim-Liste nennt „Blut, Geld“ als Formvorschlag.
 110a:14.23	קָרַח	קרח	AVqp3ms	-	U	wurde kahl, unsicher	Lautspiel einer Beschwörung. Die Wiederholung der Konsonanten ist deutlich, Wortbildung und Bedeutung bleiben unsicher.
 110a:14.24	קָרְחַיְיכִי	קרח	ANcmsc/Sp2fs	-	U	deine Kahlheit, unsicher	Lautspiel einer Beschwörung. Die Wiederholung der Konsonanten ist deutlich, Wortbildung und Bedeutung bleiben unsicher.
 110a:14.25	פָּרַח	פרח	AVqp3ms	-	U	flog fort, unsicher	Lautspiel einer Beschwörung. Die Wiederholung der Konsonanten ist deutlich, Wortbildung und Bedeutung bleiben unsicher.

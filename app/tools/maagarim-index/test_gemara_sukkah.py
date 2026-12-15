@@ -30,8 +30,8 @@ class SukkahTests(unittest.TestCase):
     def test_position_bound_readings(self):
         model = Model('Sukkah')
         pages = Counter(ref.split(':')[0] for ref in model.passages)
-        self.assertEqual((len(pages), pages['2a'], pages['56b']), (56, 225, 256))
-        self.assertEqual(len(model.passages), 724)
+        self.assertEqual((len(pages), pages['2a'], pages['56b']), (57, 225, 256))
+        self.assertEqual(len(model.passages), 729)
         self.assertNotIn('2a:3.4', model.passages)
         self.assertNotIn('56b:4.3', model.passages)
         for row in [*model.local.values(), *model.passages.values()]:

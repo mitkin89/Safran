@@ -13,8 +13,12 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:3.13	דְּאִפְּרַת	ד/פרת	ATr/Vip3ms	-	a	die sich abgetrennt hat	Das Ei hat sich von einer bereits zum Essen bestimmten Henne gelöst. Die genaue Wurzel von אפרת bleibt unsicher.
 2a:3.14	הוּא	הוא	APp3ms	-	K	ist es	-
 2b:4.12	בְּבֵיצָה	ב/ביצה	HR/Ncfsa	-	b	beim Ei	ביצה bezeichnet hier ein einzelnes Ei.
+6a:1.18	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	an zwei	Zahlwort im Status constructus vor יָמִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 6a:1.27	בְּבֵיצָה	ב/ביצה	HR/Ncfsa	-	b	beim Ei	ביצה bezeichnet hier ein einzelnes Ei.
 6a:2.4	בְּבֵיצָה	ב/ביצה	HR/Ncfsa	-	b	beim Ei	ביצה bezeichnet hier ein einzelnes Ei.
+6a:6.7	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	an zwei	Zahlwort im Status constructus vor יָמִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+6a:8.6	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	an zwei	Zahlwort im Status constructus vor יָמִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+6a:8.11	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	an zwei	שני zählt hier ימים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
 6b:1.2	מוּכָן	כון	HVHrmsa	-	y	zum Gebrauch bestimmt	לאדם und לכלבים unterscheiden den vorgesehenen Gebrauch für Menschen und für Hunde.
 6b:1.6	מוּכָן	כון	HVHrmsa	-	y	zum Gebrauch bestimmt	לאדם und לכלבים unterscheiden den vorgesehenen Gebrauch für Menschen und für Hunde.
 6b:1.32	מוּכָן	כון	HVHrmsa	-	y	zum Gebrauch bestimmt	לאדם und לכלבים unterscheiden den vorgesehenen Gebrauch für Menschen und für Hunde.
@@ -32,6 +36,13 @@ ref	word	lemma	morph	subject	role	gloss	note
 8a:5.7	מוּכָן	כון	HVHrmsa	-	y	vorbereitet	-
 8b:2.6	מוּכָן	כון	HVHrmsa	-	y	vorbereitet	-
 8b:2.9	מוּכָן	כון	HVHrmsa	-	y	vorbereitet	-
+10b:12.20	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor כִיסִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+10b:12.35	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	שני zählt hier כיסין. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+10b:13.4	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor כִיסִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+10b:13.23	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor כִיסִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+10b:13.38	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor כִיסִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+11a:3.6	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor קִנִּין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+22a:17.32	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	an zwei	Zahlwort im Status constructus vor יָמִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 22b:1.4	בְּבֵיצָה	ב/ביצה	HR/Ncfsa	-	b	beim Ei	ביצה bezeichnet hier ein einzelnes Ei.
 22b:2.9	בְּבֵיצָה	ב/ביצה	HR/Ncfsa	-	b	beim Ei	ביצה bezeichnet hier ein einzelnes Ei.
 26b:1.9	הַמּוּכָן	ה/כון	HTd/VHrmsa	-	B	dem Vorbereiteten	Nach מן ist das Partizip mit Artikel substantiviert.
@@ -44,10 +55,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 26b:11.9	הַמּוּכָן	ה/כון	HTd/VHrmsa	-	B	dem Vorbereiteten	Nach מן ist das Partizip mit Artikel substantiviert.
 26b:13.19	הַמּוּכָן	ה/כון	HTd/VHrmsa	-	B	dem Vorbereiteten	Nach מן ist das Partizip mit Artikel substantiviert.
 27a:7.15	הַמּוּכָן	ה/כון	HTd/VHrmsa	-	B	dem Vorbereiteten	Nach מן ist das Partizip mit Artikel substantiviert.
+27b:12.12	דָּמִים	דמים	HNcmpa	-	o	einen Preis	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Beitza-Liste nennt „Blut“ als Formvorschlag.
 31b:2.33	הַמּוּכָן	ה/כון	HTd/VHrmsa	-	B	dem Vorbereiteten	Nach מן ist das Partizip mit Artikel substantiviert.
 33b:10.13	מוּכָן	כון	HVHrmsa	-	y	vorbereitet	-
 34b:6.26	מוּכָן	כון	HVHrmsa	-	y	vorbereitet	-
 35a:8.27	מוּכָן	כון	HVHrmsa	-	y	vorbereitet	-
+37b:2.11	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor רוֹעִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+37b:4.7	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor רוֹעִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+38b:3.26	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Beitza-Liste nennt „Blut“ als Formvorschlag.
 40b:3.1	וְאִיבָּעֵית	ו/אי/בעי	AC/C/Vqp2ms	-	k	und wenn du willst	-
 40b:3.2	אֵימָא	אמר	AVqv2ms	-	v	sage	-
 40b:3.3	לְדִבְרֵיהֶם	ל/דבר	HR/Ncmpc/Sp3mp	-	b	im Sinne ihrer Worte	-

@@ -60,6 +60,17 @@ ref	word	lemma	morph	subject	role	gloss	note
 2b:6.13	אִיתְרְצַאי	רצי	AVip1cs	-	p	ich stimmte zu	Der Sprecher räumt die Zustimmung hinsichtlich des Luftraums ein.
 2b:6.18	אִיתְרְצַאי	רצי	AVip1cs	-	p	ich stimmte zu	לא verneint dieselbe Zustimmung für die Nutzung. Die Verneinung steht getrennt.
 2b:9.21	בְּקָמוֹתֶיהָ	ב/קמה	HR/Ncfpc/Sp3fs	-	b	mit ihrem stehenden Getreide	Das Suffix bezieht sich auf das Feld des Nachbarn. קמות ist der Plural von קמה.
+4b:9.15	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+4b:11.22	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+4b:12.8	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+4b:12.19	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+4b:13.14	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+4b:13.21	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+4b:15.24	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+6b:3.5	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	an zwei	Zahlwort im Status constructus vor צִדֵּי. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+7a:10.29	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+7a:10.33	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+8a:10.14	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
 10a:12.1	תַּנְיָא	תני	AVqsfsa	-	q	es wurde gelehrt	-
 10a:12.2	רַבִּי	רבי	HNp	-	t	Rabbi	-
 10a:12.3	יְהוּדָה	יהודה	HNp	-	S	Jehuda	-
@@ -140,14 +151,50 @@ ref	word	lemma	morph	subject	role	gloss	note
 10a:12.78	וּצְדָקָה	ו/צדקה	HC/Ncfsa	-	s	und Gerechtigkeit	-
 10a:12.79	תַּצִּיל	נצל	HVhi3fs	-	p	rettet	-
 10a:12.80	מִמָּוֶת״	מן/מות	HR/Ncmsa	-	b	vor dem Tod	-
+13b:4.18	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+13b:5.29	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier כריכות. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+13b:5.45	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier כריכין. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+13b:8.43	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier כריכין. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+24b:8.16	דָּמִים	דמים	HNcmpa	-	o	Geldersatz	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+24b:8.24	דָּמִים	דמים	HNcmpa	-	o	Geldersatz	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+24b:11.13	דָּמִים	דמים	HNcmpa	-	o	Geldersatz	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+24b:11.19	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+24b:13.23	דְּמֵי	דמי	ANcmpa	-	B	Geld	Aramäische Pluralform in einer Präpositionalverbindung. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+51a:7.21	דָּמֶיהָ	דמים	HNcmpc/Sp3fs	-	o	ihren Gegenwert	Das Suffix bezeichnet den Gegenstand, für den der Gegenwert gezahlt wird. Die Bava Batra-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+55b:5.21	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor הֶעְלֵמוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+58a:6.5	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	auf beide	שני bezieht sich auf עקיביו. Das Besitzverhältnis ist dort durch das Suffix bezeichnet. Maʾagarim führt שנים.
+58a:12.26	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+78a:2.3	דָּמִים	דמים	HNcmpa	-	s	der Preis	Die Höhe des Preises wird als Beweis erörtert. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+81b:1.10	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor אִילָנוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+81b:2.14	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier אילנות. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+88a:10.24	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+92a:4.2	דְּמֵי	דמי	ANcmpa	-	o	den Preis	Die Zahlung soll Aufschluss über den Kaufzweck geben. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+93b:1.3	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+93b:4.6	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+93b:8.8	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+93b:12.8	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+93b:12.30	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+94a:1.3	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+97a:7.10	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+112a:4.5	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	Zahlwort im Status constructus vor לָאוִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+126a:5.8	דְּמֵי	דמים	HNcmpc	-	c	Ersatz für	Es geht um die Entschädigung für den Schaden an den Trauben. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+126a:5.15	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+126a:6.40	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
 126b:13.4	טוּמְטוּם	טומטום	HNcmsa	-	s	Person mit verdeckten Geschlechtsmerkmalen	Subjekt von אינו נוטל. Ob die Person als Erstgeborener doppelt erbt, hängt hier vom Zeitpunkt der Feststellung ab.
 127a:4.3	טוּמְטוּם	טומטום	HNcmsa	-	o	Person mit verdeckten Geschlechtsmerkmalen	Objekt zu המפלת, gemeinsam mit dem anschließenden ואנדרוגינוס.
 127a:8.9	טוּמְטוּם	טומטום	HNcmsa	-	Vergleich	Person mit verdeckten Geschlechtsmerkmalen	בן ולא טומטום grenzt den Ausdruck „Sohn“ für das Erstgeburtsrecht ein.
 127a:9.4	טוּמְטוּם	טומטום	HNcmsa	-	Vergleich	Person mit verdeckten Geschlechtsmerkmalen	Der Einwand greift בן ולא טומטום ausdrücklich als Auslegung Rabbi Amis auf.
+129a:8.24	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor בְּנֵי. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 140b:7.10	טוּמְטוּם	טומטום	HNcmsa	-	o	Person mit verdeckten Geschlechtsmerkmalen	ילדה bezeichnet die Geburt. Erst im folgenden אינו נוטל ist das geborene Kind das mitgemeinte Subjekt.
 140b:8.15	טוּמְטוּם	טומטום	HNcmsa	-	o	Person mit verdeckten Geschlechtsmerkmalen	Das Kind ist Objekt von ילדה. Es folgt ein weiterer Fall mit ואנדרוגינוס.
 140b:9.2	טוּמְטוּם	טומטום	HNcmsa	-	s	Person mit verdeckten Geschlechtsmerkmalen	Subjekt beider Aussagen über Erben und Unterhalt.
+143a:12.23	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+143a:14.11	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor כֵלִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+143b:2.15	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor כֵלִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+146b:2.45	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
+154b:6.15	דָּמִים״	דמים	HNcmpa	-	o	Geldersatz	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
 173a:14.16	דְּנִמְצָא	ד/מצא	HTr/VNp3ms	-	p	dass gefunden wurde	Der Fund des Belegs wird mit dem Gegenfall הא לא נמצא kontrastiert.
+175b:15.22	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Batra-Liste nennt „Blut“ als Formvorschlag.
 176b:2.1	וְהִלְכְתָא	ו/הלכתא	AC/Ncfsd	-	h	und die Rechtsentscheidung	-
 176b:2.2	עָרֵב	ערב	HNcmsa	-	Thema	ein Bürge	ערב meint hier den Bürgen. Beim gerichtlich bestellten Bürgen begründet schon das ihm entgegengebrachte Vertrauen seine Verpflichtung.
 176b:2.3	בִּשְׁעַת	ב/שעה	HR/Ncfsc	-	D	zur Zeit	-
