@@ -14,11 +14,11 @@ const run = (file, window) => vm.runInNewContext(read(file), {window, URL});
 
 const orders = [
   ['Seraim', 'berakhot bikkurim challah demai kilayim maaser-sheni maasrot orlah peah sheviit terumot', [43109,3334,9]],
-  ['Moed', 'beitzah chagigah eruvin megillah moed-katan pesachim rosh-hashanah shabbat shekalim sukkah taanit yoma', [52303,0,30]],
-  ['Nashim', 'gittin ketubot kiddushin nazir nedarim sotah yevamot', [41906,1641,15]],
-  ['Nezikin', 'bava-kamma bava-metzia bava-batra sanhedrin makkot shevuot eduyot avodah-zarah horayot', [54727,1252,13]],
+  ['Moed', 'beitzah chagigah eruvin megillah moed-katan pesachim rosh-hashanah shabbat shekalim sukkah taanit yoma', [52303,0,23]],
+  ['Nashim', 'gittin ketubot kiddushin nazir nedarim sotah yevamot', [41906,1641,12]],
+  ['Nezikin', 'bava-kamma bava-metzia bava-batra sanhedrin makkot shevuot eduyot avodah-zarah horayot', [54727,1252,12]],
   ['Kodashim', 'zevachim chullin menachot bekhorot arakhin temurah meilah keritot', [43118,0,6]],
-  ['Tahorot', 'kelim-kamma kelim-metzia kelim-batra oholot negaim parah niddah mikvaot tahorot makhshirin zavim yadayim tevul-yom oktsin', [57917,2642,16]]
+  ['Tahorot', 'kelim-kamma kelim-metzia kelim-batra oholot negaim parah niddah mikvaot tahorot makhshirin zavim yadayim tevul-yom oktsin', [57917,2642,15]]
 ];
 
 test('every bundled Vienna tractate has exactly one grammar file', () => {
@@ -42,8 +42,7 @@ const openReadings = new Map([
   ['Niddah 7:3 #29','פטר'],
   ['Mikvaot 3:6 #189','VAC'],
   ['Mikvaot 5:2 #27','מאר'],
-  ['Mikvaot 5:10 #51','VAC'],
-  ['Makhshirin 1:5 #24','קורצוד']
+  ['Mikvaot 5:10 #51','VAC']
 ]);
 
 for (const [order, names, expected] of orders) test(order + ' covers each Vienna position and keeps the source witnesses separate', () => {
@@ -88,6 +87,33 @@ for (const [order, names, expected] of orders) test(order + ' covers each Vienna
     }
   }
   assert.deepEqual([count,supplied,gaps],expected);
+});
+
+test('Vienna review distinguishes split words, verb forms and uncertain readings', () => {
+  const window = {};
+  function tractate(slug) {
+    run('tosefta-morph/' + slug + '.js', window);
+    const book = Object.values(window.TOSEFTA_MORPH).at(-1);
+    return (ref, position) => Array.from(book.forms[book.units[ref][position-1]]);
+  }
+  const sheviit = tractate('sheviit');
+  assert.deepEqual(sheviit('5:19',28).slice(0,2), ['ל/אמר','HR/Vqc']);
+  for (const n of [6,7]) assert.deepEqual(sheviit('6:1',n).slice(0,2), ['ל/אכל','HR/Vqc']);
+  const pesachim = tractate('pesachim');
+  for (const n of [69,70]) {
+    const row = pesachim('3:7',n);
+    assert.deepEqual(row.slice(0,2), ['יהושע','HNp']);
+    assert.equal(row[4], 'Text prüfen');
+  }
+  assert.match(pesachim('3:7',70)[6], /73r/);
+  assert.deepEqual(tractate('gittin')('5:2',5).slice(0,2), ['מות','HVqp1cs']);
+  assert.deepEqual(tractate('kelim-metzia')('2:3',22).slice(0,2), ['חבר','HVprmsa/Sp3ms']);
+  const uncertain = tractate('makhshirin')('1:5',24);
+  assert.equal(uncertain[4], 'Unsicher');
+  assert.match(uncertain[6], /319v/);
+  const yoma = tractate('yoma')('4:11',26);
+  assert.equal(yoma[4], 'Offen');
+  assert.match(yoma[6], /87r/);
 });
 
 function setup(slug = 'berakhot', tractate = 'Berakhot') {

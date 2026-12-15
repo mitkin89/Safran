@@ -42,12 +42,35 @@ Safran zeigt die grammatischen Vorschläge und ihren Prüfstand in der Wortkarte
 | Seder | Traktate | Positionen | Davon P120724 | Mit Code | Ohne Code |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Seraʿim | 11 | 43.109 | 3.334 | 43.100 | 9 |
-| Moʿed | 12 | 52.303 | 0 | 52.273 | 30 |
-| Naschim | 7 | 41.906 | 1.641 | 41.891 | 15 |
-| Nesikin | 9 | 54.727 | 1.252 | 54.714 | 13 |
+| Moʿed | 12 | 52.303 | 0 | 52.280 | 23 |
+| Naschim | 7 | 41.906 | 1.641 | 41.894 | 12 |
+| Nesikin | 9 | 54.727 | 1.252 | 54.715 | 12 |
 | Kodaschim | 8 | 43.118 | 0 | 43.112 | 6 |
-| Taharot | 14 | 57.917 | 2.642 | 57.901 | 16 |
-| **Gesamt** | **61** | **293.080** | **8.869** | **292.991** | **89** |
+| Taharot | 14 | 57.917 | 2.642 | 57.902 | 15 |
+| **Gesamt** | **61** | **293.080** | **8.869** | **293.003** | **77** |
+
+### Zweitprüfung aller sechs Ordnungen
+
+Ausgangspunkt ist der Stand `a2a5a448`. Sechs KI-Agenten haben die 2.728 zuvor unsicheren Analysen einzeln im Kontext beurteilt. Die grammatische Deutung erschien in 2.050 Fällen plausibel. Davon bleiben 374 wegen des Textbefunds auf „Text prüfen“. 678 Deutungen blieben unsicher. Bei einer zuvor offenen Position in Machschirin 1,5 kommt ein unsicherer Vorschlag hinzu.
+
+| Seder | Zuvor unsicher | Davon plausibel | Jetzt unsicher | Text prüfen | Ohne Code |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Seraʿim | 289 | 195 | 94 | 175 | 9 |
+| Moʿed | 425 | 328 | 97 | 4.601 | 23 |
+| Naschim | 277 | 208 | 69 | 5.545 | 12 |
+| Nesikin | 551 | 440 | 111 | 6.183 | 12 |
+| Kodaschim | 427 | 346 | 81 | 4.074 | 6 |
+| Taharot | 759 | 533 | 227 | 5.367 | 15 |
+| **Gesamt** | **2.728** | **2.050** | **679** | **25.945** | **77** |
+
+Die 89 zuvor offenen Positionen wurden mit der TEI-Transkription und für Wien mit den über [Sefaria](https://www.sefaria.org/api/manuscripts/Tosefta_Pesachim_(Lieberman).3.7) zugänglichen Blattbildern verglichen. Vier Stellen aus P120724 beruhen auf der Transkription. Bei den Leerstellen belegt das Bild den angrenzenden Text. Elf Wortteile erhalten die Analyse der Gesamtform. Bei קורצוד stützen לתוכו und טמא eine maskuline Singularform. Die Vorschläge in Jastrow (קורצד) und Levy (קרצוד) weichen voneinander ab. Ohne Code bleiben 64 als gestrichen markierte Fragmente, vier Einträge VAC, zwei Zahlenreste und sieben unsichere Lesungen.
+
+Die systematische Kontrolle der 220.833 Regelvorschläge verglich unter anderem Verbformen, Suffixe, Wortverbindungen und die vokalisierten Einträge aus Maʾagarim. 7.545 dieser Vorschläge wurden bearbeitet, darunter viele Namensglossen. Die Prüfung nach Mustern kann Fehler im Einzelfall übersehen.
+
+**Hinweis zu den Textzeichen.** In `ref-t.xml` verweisen viele `spanTo`-Attribute auf `S00040.tt…`, während die zugehörigen Anker `wit.tt…` heißen. Der bisherige Import kann dadurch Markierungen bis zum Ende der Halacha fortsetzen. Ein Vergleich mit 1.014 eindeutig paarbaren Verweisen ergibt 23.945 Positionen mit abweichenden Zeichen. Der separate Prüfbericht listet diese Unterschiede. Der diplomatische Text bleibt unverändert. „Text prüfen“ ist daher kein Nachweis einer Streichung.
+
+### Frühere Durchgänge bis a2a5a448
+
 
 In Seraʿim haben KI-Agenten alle 2.122 Stellen der ersten Prüfliste einzeln im Kontext beurteilt. Die neue Prüfliste enthält 465 Positionen, einschließlich der zweiten Teile zweier möglicher Wortverbindungen in Terumot 9,10. Die neun gestrichenen Fragmente bleiben offen.
 
@@ -63,7 +86,7 @@ In Nesikin, Kodaschim und Taharot fehlte im ersten Durchlauf bei 11.065 Position
 | Kodaschim | 3.853 | 4.008 | 427 | 6 |
 | Taharot | 6.805 | 5.289 | 759 | 16 |
 
-Die Spalte „Kontextprüfung“ zählt die gezielt bearbeiteten Stellen. Die letzten drei Spalten geben den aktuellen Prüfstand aller Positionen an. Die 35 offenen Positionen umfassen 23 gestrichene Stellen, vier mit `VAC` markierte Leerräume, zwei Zahlenreste und sechs nicht sicher auflösbare Lesungen. P120724 ergänzt den Wiener Text in Bava Batra, Sanhedrin, Kelim Batra, Mikvaot und Zavim.
+Die Spalte „Kontextprüfung“ zählt die gezielt bearbeiteten Stellen. Die letzten drei Spalten geben den damaligen Prüfstand aller Positionen an. Die 35 offenen Positionen umfassen 23 gestrichene Stellen, vier mit `VAC` markierte Leerräume, zwei Zahlenreste und sechs nicht sicher auflösbare Lesungen. P120724 ergänzt den Wiener Text in Bava Batra, Sanhedrin, Kelim Batra, Mikvaot und Zavim.
 
 Die Arbeitsmappen trennen die sprachliche Beurteilung vom Textbefund. Auch grammatisch plausible Deutungen können eine Textprüfung erfordern. Es gab keinen vollständigen Abgleich mit Handschriftenbildern. Ein Code kann einzelne Merkmale offenlassen. Bei geteilter Schreibung kann derselbe gemeinsame Vorschlag an beiden Positionen erscheinen. Quellen und Grammatikverweise stehen in `app/SOURCES.de.md`.
 
@@ -73,12 +96,12 @@ Vom Projektstamm aus mit Python ab 3.10 und der jeweiligen separat bereitgestell
 
 ```bash
 python -m pip install openpyxl
-python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Seraim-Einzelpruefung.xlsx
-python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Moed-Grammatik.xlsx
-python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Naschim-Grammatik.xlsx
-python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Nesikin-Grammatik.xlsx
-python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Kodaschim-Grammatik.xlsx
-python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Taharot-Grammatik.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Seraim-Zweitpruefung.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Moed-Zweitpruefung.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Naschim-Zweitpruefung.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Nesikin-Zweitpruefung.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Kodaschim-Zweitpruefung.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Taharot-Zweitpruefung.xlsx
 cd app
 node --test tests/tosefta-morph.test.js tests/tosefta-maagarim.test.js
 ```
