@@ -82,7 +82,10 @@ test('Kaufmann word card counts each German edition at the same manuscript word'
  // Middot 2:5 quotes Ezekiel 46:22–23, with לארבעתם twice.
  const ezekiel=hits.filter(h=>h.title==='Mishnah Middot'&&h.path[0]===1&&h.label==='5');
  assert.deepEqual(ezekiel.filter(h=>[57,63].includes(h.token)).map(h=>h.token).sort(),[57,63]);
- assert.equal(hits.length,370);
+ // Menachot 3:7 contains the suffixed forms שבארבעתן and ארבעתן.
+ const tzitzit=hits.filter(h=>h.title==='Mishnah Menachot'&&h.path[0]===2&&h.label==='7');
+ assert.deepEqual(tzitzit.filter(h=>[41,47].includes(h.token)).map(h=>h.token).sort(),[41,47]);
+ assert.equal(hits.length,372);
  const kelim=hits.find(h=>h.title==='Mishnah Kelim'&&h.path[0]===4&&h.label==='7'&&h.token===28);
  assert.equal(model.mishnahWording(kelim,1),'VIER');
  assert(model.mishnahReverse(1,'vier').groups.some(g=>g.positions.has(kelim.id)));

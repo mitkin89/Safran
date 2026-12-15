@@ -14,8 +14,10 @@ test('Kaufmann review keeps counts and evidence tied to occurrences in all six o
   const files = fs.readdirSync(directory).filter(file => file.endsWith('.js'));
   assert.equal(files.length, 63);
   let tokens = 0, checked = 0;
+  const totals = {Form:0, Kontext:0, Gruppe:0};
   for (const file of files) {
     const d = require(path.join(directory, file));
+    const decisions = {};
     const counts = Array(d.forms.length).fill(0);
     const stats = {candidate:0, ambiguous:0, unresolved:0, checked:0};
     for (const id of d.sources[d.title].chapters.flat(2)) {
@@ -26,6 +28,16 @@ test('Kaufmann review keeps counts and evidence tied to occurrences in all six o
       const status = ['unresolved', 'candidate'][f.analyses.length] || 'ambiguous';
       assert.equal(f.status, status);
       stats[status]++;
+      if (f.secondReview) {
+        const method = f.secondReview;
+        assert.ok(Object.hasOwn(totals, method));
+        decisions[method] = (decisions[method] || 0) + 1;
+        totals[method]++;
+        assert.equal(f.count, 1);
+        assert.equal(f.status, method === 'Gruppe' ? 'unresolved' : 'candidate');
+        if (method === 'Gruppe') assert.ok(f.morphologyWordGroup.parts.length > 1);
+        if (method === 'Form') assert.ok(f.maagarim);
+      }
       if (f.contextReview) {
         checked++;
         stats.checked++;
@@ -38,10 +50,12 @@ test('Kaufmann review keeps counts and evidence tied to occurrences in all six o
     }
     assert.deepEqual(counts, d.forms.map(f => f.count), file);
     assert.deepEqual(stats, d.coverage.contextReview, file);
+    assert.deepEqual(decisions, d.coverage.secondReview, file);
     assert.equal(stats.unresolved, d.coverage.noAnalysis);
   }
   assert.equal(tokens, 186848);
   assert.equal(checked, 46113);
+  assert.deepEqual(totals, {Form:2506, Kontext:2172, Gruppe:236});
 });
 
 test('same spelling of מטמין retains different stems in the two contexts', () => {
@@ -66,4 +80,38 @@ test('quoted biblical analysis is attributed and marked as a candidate', () => {
   assert.match(f.contextReview, /OSHB · Leviticus 19:10/);
   assert.equal(f.status, 'candidate');
   assert.equal(f.analyses[0].lemma, 'עלל');
+});
+
+test('second review distinguishes the local subject of the same participle', () => {
+  const masculine = at('negaim', 6, 3, 23), feminine = at('negaim', 9, 3, 28);
+  for (const f of [masculine, feminine]) {
+    assert.equal(f.secondReview, 'Form');
+    assert.equal(f.analyses[0].lemma, 'פשה');
+    assert.equal(f.maagarim.scope, 'passage');
+  }
+  assert.equal(masculine.analyses[0].morph, 'HVqrmsa');
+  assert.equal(feminine.analyses[0].morph, 'HVqrfsa');
+  assert.equal(at('moed-katan', 3, 4, 39).analyses[0].morph, 'HC/Vqrmsa');
+  assert.equal(at('ketubot', 7, 6, 35).analyses[0].morph, 'HC/Vqrfsa');
+});
+
+test('second review records group readings separately and retains uncertain suffixes', () => {
+  const f = at('makhshirin', 1, 1, 22);
+  assert.deepEqual(f.morphologyWordGroup.parts, ['י','ותן']);
+  assert.match(f.hints[0], /יותן/);
+  assert.equal(f.status, 'unresolved');
+  assert.deepEqual(f.analyses, []);
+  assert.equal(at('berakhot', 1, 1, 59).status, 'ambiguous');
+  const g = at('berakhot', 1, 4, 4);
+  assert.equal(g.secondReview, 'Kontext');
+  assert.equal(g.analyses[0].morph, 'HR/Ncmpc/Sp3fs');
+  assert.ok(g.analyses[0].rules.includes('kaufmann-second-review'));
+});
+
+test('suffixed numerals agree with the feminine count in Menachot 3:7', () => {
+  for (const token of [42, 48]) {
+    const f = at('menachot', 3, 7, token);
+    assert.match(f.maagarim.analyses[0], /לנקבה/);
+    assert.match(f.analyses[0].morph, /Acfsc\/Sp3cp$/);
+  }
 });
