@@ -95,10 +95,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 3a:15.11	אַהַרְגָּשַׁת	א/הרגשה	HR/Ncfsc	-	b	beim Verspüren	Aramäische Präposition vor dem hebräischen Ausdruck für Harndrang. Vergleichsangabe aus Maʾagarim 311002 mit הרגשה HNcfsc.
 3a:19.18	הֶעֱמִידוּהוּ	עמד	HVhp3cp/Sp3ms	-	p	sie hielten es zurück	Subjekt sind die Wände des Mutterleibs. Das Suffix verweist auf das Blut.
 3a:21.7	מִכְוָיץ	כווץ	AVqc	-	I	sich zusammenzuziehen	Verstärkender Infinitiv vor כויץ.
-3a:22.6	לְהַאיְךְ	ל/האיך	AR/Pdms	-	b	nach jener	האיך bestimmt לישנא und verweist auf die andere Fassung der Erklärung.
-3b:1.7	לְהַאיְךְ	ל/האיך	AR/Pdms	-	b	nach jener	Die Alternative zu להני לישני ist die einzelne andere Fassung.
+3a:22.6	לְהַאיְךְ	ל/האיך	AR/Pdxms	-	b	nach jener	האיך bestimmt לישנא und verweist auf die andere Fassung der Erklärung.
+3b:1.7	לְהַאיְךְ	ל/האיך	AR/Pdxms	-	b	nach jener	Die Alternative zu להני לישני ist die einzelne andere Fassung.
 3b:1.10	לְמִרְמִינְהוּ	ל/רמי	AR/Vqc/Sp3mp	-	I	sie als Widerspruch entgegenzuhalten	-
-3b:2.6	לְהַאיְךְ	ל/האיך	AR/Pdxsa	-	b	zu jener	-
+3b:2.6	לְהַאיְךְ	ל/האיך	AR/Pdxms	-	b	zu jener	-
 3b:8.11	דְּקָטָעֵית	ד/קא/טעי	ATr/T/Vqrmsa	2ms	p	worin du dich irrst	-
 3b:8.13	דְּקָמַקְשֵׁית	ד/קא/קשי	ATr/T/Varmsa	2ms	p	dass du als Einwand anführst	-
 3b:11.17	דְּקָאָמֵינָא	ד/קא/אמר	ATr/T/Vqrmsa	1cs	v	dass ich sage	-
@@ -563,7 +563,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 28a:5.15	אָטוּם	אטם	HVqsmsa	-	a	unvollständig ausgebildet	Zum Ausdruck גוף אטום siehe die Definition in Niddah 23b,16. Der Umfang des fehlenden Körperteils ist strittig.
 28a:6.8	תַרְוַיְיהוּ	תרו	ANcmpc/Sp3mp	-	s	sie beide	-
 28a:15.7	אמר	אמר	AVqp3ms	-	v	er sagte	Eingeklammerte Variante vor אמרת.
-28a:16.19	מִדְּהַאי	מן/ד/האי	AR/Tr/Pdxsa	-	b	da dieser	-
+28a:16.19	מִדְּהַאי	מן/ד/האי	AR/Tr/Pdxms	-	b	da dieser	-
 28b:11.13	לְמַעְיְנוֹתָיו	ל/מעין	HR/Ncmpc/Sp3ms	-	b	hinsichtlich seiner Körperflüssigkeiten	-
 28b:14.12	מִ״כֹּל	מן/כל	HR/Ncmsc	-	q	aus dem Wort „jeder“	-
 28b:16.13	הַפּוֹרֶשֶׁת	ה/פרש	HTd/Vqrfsa	-	a	die austritt	-

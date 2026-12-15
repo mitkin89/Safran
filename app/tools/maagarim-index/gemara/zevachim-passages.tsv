@@ -326,7 +326,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 31b:1.9	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	durch zwei	Zahlwort im Status constructus vor בְּנֵי. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 31b:10.5	מִדּוּקְיָא	מן/דיוקא	AR/Ncmsd	-	b	aus dem genauen Wortlaut	-
 31b:12.18	אוֹרְחֵיהּ	אורחא	ANcfsc/Sp3ms	-	F	üblich	כי אורחיה bedeutet „wie üblich“.
-31b:12.19	וּבְהַאי	ו/ב/האי	AC/R/Pdms	-	b	und in diesem Fall	-
+31b:12.19	וּבְהַאי	ו/ב/האי	AC/R/Pdxms	-	b	und in diesem Fall	-
 31b:12.21	אוֹרְחֵיהּ	אורחא	ANcfsc/Sp3ms	-	F	üblich	Zweiter Teil des Vergleichs.
 31b:12.22	אֵימָא	אמר	AVqv2ms	-	v	nimm an	Leitet ליצטרף ein.
 31b:12.23	לִיצְטָרֵף	צרף	AVii3ms	-	p	es soll sich zusammenrechnen lassen	-
@@ -435,7 +435,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 43b:1.9	דְּמִיפְּרַת	ד/פרת	ATr/Virmsa	-	a	die auseinanderfällt	Der Gegensatz zum zusammenhängenden Glied betrifft die einzelnen Teilchen der Handvoll.
 43b:2.13	אַמַּעֲרָכָה	על/מערכה	AR/Ncfsa	-	R	auf den Holzstoß	-
 43b:2.17	מַסֵּיקְנָא	סלק	AVarmsa	1cs	p	ich bringe hinauf	-
-43b:3.20	דֵּיכִי	דיכי	APdfs	-	g	dieser Sache	Ausruf מרי דיכי vor der erstaunten Rückfrage. Bezug unsicher.
+43b:3.20	דֵּיכִי	דיכי	APdxfs	-	g	dieser Sache	Ausruf מרי דיכי vor der erstaunten Rückfrage. Bezug unsicher.
 43b:4.5	בִּיסְנָא	ביסנא	ANp	-	N	Bisna	-
 43b:10.26	מְפָרֵשׁא	פרש	AVprmsa	-	p	er erklärt	Der Vergleich mit מפרש ליה legt ein aktives Partizip mit ungewöhnlichem Schlussbuchstaben nahe.
 43b:12.10	נאמר	אמר	HVNp3ms	-	p	es wurde gesagt	Singular als Klammerlesart neben נאמרו.
@@ -670,7 +670,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 67b:13.1	פֵּרְשָׁה	פרש	HVpp3fs	-	p	sie hat näher bestimmt	Vergleichsangabe aus Maʾagarim 26811 mit פרשׁ HVpp.
 67b:13.2	נִדְרָהּ	נדר	HNcmsc/Sp3fs	-	o	ihr Gelübde	Objekt zu פרשה.
 68b:4.13	בְּאֵיבָרִים	ב/איבר	HR/Ncmpa	-	b	bei den Gliedern	-
-68b:12.2	אַ״זֹּאת	על/זאת	AR/Pdfs	-	q	auf „dies“	-
+68b:12.2	אַ״זֹּאת	על/זאת	AR/Pdxfs	-	q	auf „dies“	-
 69a:3.5	מְלָקָהּ	מלק	HVqp3ms/Sp3fs	-	p	er vollzog an ihr den Nackenschnitt	Vergleichsangabe aus Maʾagarim 17768 mit מלק HVqp3ms.
 69a:3.7	מְלָקָהּ	מלק	HVqp3ms/Sp3fs	-	p	er vollzog an ihr den Nackenschnitt	Vergleichsangabe aus Maʾagarim 17768 mit מלק HVqp3ms.
 69a:4.7	קְמִיצַת	קמיצה	HNcfsc	-	s	die Entnahme der Handvoll durch einen	-
@@ -684,7 +684,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 69a:20.12	בְּהֶיכְשֵׁרוֹ	ב/הכשר	HR/Ncmsc/Sp3ms	-	b	entsprechend seiner Vorschrift	-
 69a:20.17	בְּהֶיכְשֵׁרוֹ	ב/הכשר	HR/Ncmsc/Sp3ms	-	b	entsprechend seiner Vorschrift	-
 69a:20.19	שֶׁבְּהֶיכְשֵׁרוֹ	ש/ב/הכשר	HTr/R/Ncmsc/Sp3ms	-	a	das seiner Vorschrift entspricht	-
-69a:22.2	אַ״זֹּאת	על/זאת	AR/Pdfs	-	q	auf „dies“	-
+69a:22.2	אַ״זֹּאת	על/זאת	AR/Pdxfs	-	q	auf „dies“	-
 69b:9.15	שֶׁמַּכְשִׁירוֹ	ש/כשר	HTr/Vhrmsa/Sp3ms	-	a	das ihn zum Verzehr freigibt	-
 70a:1.5	מִ״וְּחֵלֶב	מן/ו/חלב	HR/C/Ncmsc	-	q	aus „und das Fett des“	-
 70a:7.25	בְּמִינַהּ	ב/מין	AR/Ncmsc/Sp3fs	-	b	bei ihrer Art	-
@@ -777,7 +777,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 84a:4.14	חָרָא	אחר	AAamsa	-	a	anderen	Verkürztes אחרא nach יומא.
 84b:9.5	בְּהֶכְשֵׁרוֹ	ב/הכשר	HR/Ncmsc/Sp3ms	-	b	entsprechend seiner Vorschrift	-
 84b:9.7	שֶׁבְּהֶכְשֵׁרוֹ	ש/ב/הכשר	HTr/R/Ncmsc/Sp3ms	-	a	das seiner Vorschrift entspricht	-
-84b:10.2	אַ״זֹּאת	על/זאת	AR/Pdfs	-	q	auf „dies“	-
+84b:10.2	אַ״זֹּאת	על/זאת	AR/Pdxfs	-	q	auf „dies“	-
 85a:8.4	חַיִּין	חי	HAampa	-	d	lebend	-
 85a:11.17	וִינַתֵּחַ	ו/נתח	HC/Vpi3ms	-	p	und er soll zerlegen	-
 85a:11.25	וְנִתַּח	ו/נתח	HC/Vpp3ms	-	q	und er soll zerlegen	-
@@ -1074,10 +1074,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 106b:13.11	מִכְּלָלָן	מן/כלל	HR/Ncmsc/Sp3fp	-	b	von ihrer allgemeinen Regel	-
 107a:10.18	מִ״לַּעֲשׂוֹת	מן/ל/עשה	HR/R/Vqc	-	q	aus „zu tun“	-
 107a:13.18	יִשְׁחָט״	שחט	HVqi3ms	-	q	er schlachtet	-
-107a:14.19	מִ״זֶּה	מן/זה	HR/Pdms	-	q	aus „dies“	-
+107a:14.19	מִ״זֶּה	מן/זה	HR/Pdxms	-	q	aus „dies“	-
 107a:15.17	יִשְׁחָט״	שחט	HVqi3ms	-	q	er schlachtet	-
 108a:13.3	כְּשֶׁנִּטְמָא	כ/ש/טמא	HR/Tr/VNp3ms	-	D	als es unrein wurde	-
-108b:8.3	מִדְּהַאי	מן/ד/האי	AR/Tr/Pdms	-	b	daraus, dass dieses	-
+108b:8.3	מִדְּהַאי	מן/ד/האי	AR/Tr/Pdxms	-	b	daraus, dass dieses	-
 108b:8.28	מִ״דָּם	מן/דם	HR/Ncmsa	-	q	aus „Blut“	-
 108b:11.12	והעלו	ו/עלה	HC/Vhp3cp	-	p	und sie brachten hinauf	Klammerlesart neben והעלן.
 108b:14.5	אַלִּישָּׁנָא	על/לישנא	AR/Ncmsd	-	b	hinsichtlich der Fassung	-
