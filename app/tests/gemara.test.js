@@ -532,6 +532,10 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
   ['Yevamot','yevamot',241,76582,712,8877],
   ['Ketubot','ketubot',222,66420,724,8430],
   ['Nedarim','nedarim',176,28567,1210,3708],
+  ['Nazir','nazir',129,23867,1392,3167],
+  ['Sotah','sotah',96,33922,773,3186],
+  ['Gittin','gittin',178,55667,1026,6995],
+  ['Kiddushin','kiddushin',162,55539,998,6297],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -561,7 +565,8 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
       }
     }
     const firstPage=['Yevamot','Nedarim'].includes(title)?3:2;
-    const gaps=title==='Nedarim'?[89,102,112]:[]; // 45b, 52a, 57a contain only Mishnah.
+    // Nedarim 45b, 52a and 57a contain only Mishnah. Nazir 33b is empty.
+    const gaps=({Nedarim:[89,102,112],Nazir:[65]})[title] || [];
     const expectedPages=Array.from({length:pageCount+gaps.length},(_,i)=>i+firstPage);
     assert.deepEqual(pages,new Set(expectedPages.filter(page=>!gaps.includes(page))));
     assert.deepEqual([count,individual,multiple],[words,singles,alternatives]);
@@ -663,4 +668,133 @@ test('Nedarim preserves the discussion, technical senses, split mnemonic and wor
   assert.equal(first('[151,0]',13,'יְפֵרֶנּוּ״').morph,'HVhi3ms/Sp3ms');
   assert.equal(first('[160,3]',22,'נִשְׁאַל').gloss,'wurde gestellt');
   assert.match(first('[181,3]',12,'בִּכְלָאֵי').note,/unsicher/);
+});
+
+test('Nazir distinguishes the frame of a citation and contextual readings across folios',()=>{
+  script('bavli-maagarim/nazir.js');
+  script('bavli-context/nazir.js');
+  const data=script('gemara/nazir.js');
+  const edition=window.BAVLI_BOOKS.Nazir;
+  const first=(addr,i,word)=>at(addr,i-1,word,edition).analyses.find(a=>a.gemara);
+  const completed=new Map([[2,103],[3,136],[4,188],[41,207],[42,134],
+    [52,27],[64,31],[76,153],[117,26],[131,70]]);
+  for(const [addr,ids] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    if(!completed.has(page)) continue;
+    for(const id of ids) if(id){
+      assert.equal(data.readings[id][1],'nazir-terminal');
+      completed.set(page,completed.get(page)-1);
+    }
+  }
+  for(const [page,remaining] of completed) assert.equal(remaining,0,String(page));
+  assert.equal(first('[2,7]',15,'מַדְלִיקִין'),undefined);
+  assert.equal(first('[2,7]',16,'וּמְפָרֵשׁ').gloss,'und er erläutert');
+  assert.equal(first('[2,7]',17,'אֵין'),undefined);
+  assert.equal(first('[9,6]',13,'שְׁלֵימִין״').gloss,'volle');
+  assert.equal(first('[9,7]',1,'תְּנַן').gloss,'wir haben gelernt');
+  assert.equal(first('[41,8]',4,'בַּעַל').gloss,'der Ehemann');
+  assert.equal(first('[41,8]',16,'בְּעָלֶיהָ').gloss,'seine Eigentümer');
+  assert.match(first('[64,0]',10,'אִי').note,/unsicher/);
+  assert.equal(first('[76,3]',7,'רָבֵי').gloss,'wächst es');
+  assert.match(first('[77,0]',1,'עִיקְבֵי').note,/Blattwechsel/);
+  assert.equal(first('[88,10]',8,'ב').gloss,'zwei');
+  assert.equal(first('[131,3]',2,'רַבִּי').gloss,'Rabbi');
+  assert.equal(first('[131,3]',17,'וְרַב').gloss,'und groß ist');
+});
+
+test('Sotah keeps homographs, split words and the final baraita at their source positions',()=>{
+  script('bavli-maagarim/sotah.js');
+  script('bavli-context/sotah.js');
+  const data=script('gemara/sotah.js');
+  const edition=window.BAVLI_BOOKS.Sotah;
+  const first=(addr,i,word)=>at(addr,i-1,word,edition).analyses.find(a=>a.gemara);
+  const completed=new Map([[2,186],[97,447]]);
+  for(const [addr,ids] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    if(!completed.has(page)) continue;
+    for(const id of ids) if(id){
+      assert.equal(data.readings[id][1],'sotah-terminal');
+      completed.set(page,completed.get(page)-1);
+    }
+  }
+  for(const [page,remaining] of completed) assert.equal(remaining,0,String(page));
+  assert.equal(first('[2,9]',10,'עַד').gloss,'bis');
+  assert.equal(first('[2,9]',19,'עֵד').gloss,'Zeuge');
+  assert.equal(first('[2,10]',3,'עֵד'),undefined);
+  assert.equal(first('[46,9]',8,'י').gloss,'Wortende von קנויי');
+  assert.equal(first('[46,9]',9,'מְקַנֵּי').gloss,'er verwarnt');
+  assert.equal(first('[54,2]',12,'בַּעַל״').morph,'HNcmsa');
+  assert.equal(first('[54,2]',14,'בּוֹעֵל״').morph,'HVqrmsa');
+  assert.equal(first('[97,15]',5,'הַחׇכְמָה'),undefined);
+  assert.equal(first('[97,15]',6,'תָּנוּ').gloss,'es lehrten');
+  assert.match(first('[97,16]',12,'מִשֶּׁמֵּת').note,/Baraita/);
+});
+
+test('Gittin preserves quotation boundaries, split words and rival readings of the same verse',()=>{
+  script('bavli-maagarim/gittin.js');
+  script('bavli-context/gittin.js');
+  const data=script('gemara/gittin.js');
+  const edition=window.BAVLI_BOOKS.Gittin;
+  const first=(addr,i,word)=>at(addr,i-1,word,edition).analyses.find(a=>a.gemara);
+  const completed=new Map([[2,4],[3,95],[4,315],[5,72],[178,303],[179,152]]);
+  for(const [addr,ids] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    if(!completed.has(page)) continue;
+    for(const id of ids) if(id){
+      assert.equal(data.readings[id][1],'gittin-terminal');
+      completed.set(page,completed.get(page)-1);
+    }
+  }
+  for(const [page,remaining] of completed) assert.equal(remaining,0,String(page));
+  assert.equal(first('[2,5]',4,'רַבָּה').gloss,'Rabba');
+  assert.equal(first('[3,1]',1,'רָבָא').gloss,'Rava');
+  assert.match(first('[3,1]',7,'לְקַיְּימוֹ').note,/Jastrow/);
+  assert.equal(first('[5,0]',11,'דִּתְנַן').gloss,'denn wir haben gelernt');
+  assert.equal(first('[5,0]',17,'עַל'),undefined);
+  assert.equal(first('[42,1]',8,'בַּעַל').gloss,'der Eigentümer');
+  assert.match(first('[66,6]',17,'י').note,/unsicher/);
+  assert.equal(first('[102,15]',30,'הַבַּיִת״'),undefined);
+  assert.match(first('[102,15]',31,'תְּנַן').note,/Waisen/);
+  assert.equal(first('[126,1]',3,'בַּעַל').gloss,'der Ehemann');
+  assert.equal(first('[143,0]',5,'בְּעַל').lemma,'ב/על');
+  assert.equal(first('[178,10]',10,'כִּי').gloss,'weil');
+  assert.equal(first('[178,10]',23,'כִּי').gloss,'wenn');
+  assert.match(first('[179,4]',3,'שַׁלַּח״').note,/umstritten/);
+});
+
+test('Kiddushin distinguishes grammatical gender, legal senses and the baraita following a quotation',()=>{
+  script('bavli-maagarim/kiddushin.js');
+  script('bavli-context/kiddushin.js');
+  const data=script('gemara/kiddushin.js');
+  const edition=window.BAVLI_BOOKS.Kiddushin;
+  const first=(addr,i,word)=>at(addr,i-1,word,edition).analyses.find(a=>a.gemara);
+  const completed=new Map([[2,42],[3,332],[4,110],[163,220]]);
+  for(const [addr,ids] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    if(!completed.has(page)) continue;
+    for(const id of ids) if(id){
+      assert.equal(data.readings[id][1],'kiddushin-terminal');
+      completed.set(page,completed.get(page)-1);
+    }
+  }
+  for(const [page,remaining] of completed) assert.equal(remaining,0,String(page));
+  assert.equal(first('[2,2]',3,'נִקְנֵית'),undefined);
+  assert.match(first('[2,3]',5,'קִיחָה״').note,/Efrons/);
+  assert.equal(first('[3,4]',16,'אִין').gloss,'ja');
+  assert.equal(first('[3,5]',20,'הַדֶּרֶךְ').morph,'HTd/Ncfsa');
+  assert.equal(first('[3,6]',22,'בְּדֶרֶךְ').morph,'HR/Ncmsa');
+  assert.equal(first('[4,5]',14,'מִקַּנְיָא').morph,'AVtrfsa');
+  assert.equal(first('[5,0]',2,'מַקְנְיָא').morph,'AVarfsa');
+  assert.equal(first('[26,12]',8,'קִידֵּשׁ').gloss,'weihte');
+  assert.equal(first('[154,6]',3,'קִידֵּשׁ').gloss,'er verlobte sich');
+  assert.equal(first('[154,6]',5,'בָּעַל').morph,'HVqp3ms');
+  assert.match(first('[73,4]',7,'בִּיאוֹת').note,/Einzug/);
+  assert.match(first('[153,1]',7,'בִּיאוֹת').note,/Witwe/);
+  assert.equal(first('[102,0]',15,'מִיָּדָם'),undefined);
+  assert.match(first('[114,4]',7,'ה').note,/Levy/);
+  assert.match(first('[161,10]',5,'מְכַלֵּ').note,/Pluralvariante/);
+  assert.equal(first('[163,3]',8,'מִיָּמֶיךָ'),undefined);
+  assert.match(first('[163,3]',9,'תַּנְיָא').note,/Baraita/);
+  assert.match(first('[163,3]',19,'קַיָּיץ').note,/Feigentrockner/);
+  assert.match(first('[163,4]',70,'יְנוּבוּן').note,/Schlussnun/);
 });

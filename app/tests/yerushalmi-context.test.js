@@ -7,11 +7,18 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const window = {};
-for (const file of ['library-midrash-rabbah.js', 'yerushalmi-maagarim/berakhot.js', 'yerushalmi-context/berakhot.js']) {
+for (const file of [
+  'library-midrash-rabbah.js',
+  ...['berakhot', 'peah', 'demai', 'kilayim', 'sheviit', 'terumot', 'maasrot',
+    'maaser-sheni', 'challah', 'orlah', 'bikkurim'].flatMap(slug => [
+    `yerushalmi-maagarim/${slug}.js`, `yerushalmi-context/${slug}.js`
+  ])
+]) {
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), {window, URL, URLSearchParams});
 }
 const book = window.YERUSHALMI_BOOKS['Jerusalem Talmud Berakhot'];
-const data = window.YERUSHALMI_CONTEXT[book.title];
+const peah = window.YERUSHALMI_BOOKS['Jerusalem Talmud Peah'];
+const demai = window.YERUSHALMI_BOOKS['Jerusalem Talmud Demai'];
 function at(section, pos, word, edition = book, chapter = 1, halakha = 1) {
   const address = JSON.stringify([chapter - 1, halakha - 1, section - 1]);
   const index = pos - 1;
@@ -19,11 +26,12 @@ function at(section, pos, word, edition = book, chapter = 1, halakha = 1) {
   return window.MidrashRabbah.card(edition, row, null, 'local', word, [address, index]);
 }
 
-test('Berakhot covers all nine chapters, excluding the Mishnah and headings', () => {
+function checkCoverage(book, sections, count, expected) {
+  const data = window.YERUSHALMI_CONTEXT[book.title];
   assert.equal(data.textHash, book.textHash);
   assert.deepEqual(Object.keys(data.units), Object.keys(book.units));
-  assert.equal(Object.keys(data.units).length, 597);
-  const chapters = Array(9).fill(0);
+  assert.equal(Object.keys(data.units).length, sections);
+  const chapters = Array(expected.length).fill(0);
   const halakhot = new Set();
   for (const [address, [size, , rows, start]] of Object.entries(book.units)) {
     const [ch, hal, section] = JSON.parse(address);
@@ -46,8 +54,78 @@ test('Berakhot covers all nine chapters, excluding the Mishnah and headings', ()
       chapters[ch]++;
     }
   }
-  assert.equal(halakhot.size, 58);
-  assert.deepEqual(chapters, [5794, 5639, 3887, 5208, 3359, 3129, 2354, 2632, 6143]);
+  assert.equal(halakhot.size, count);
+  assert.deepEqual(chapters, expected);
+}
+
+test('Berakhot covers all nine chapters, excluding the Mishnah and headings', () => {
+  checkCoverage(book, 597, 58, [5794, 5639, 3887, 5208, 3359, 3129, 2354, 2632, 6143]);
+});
+
+test('Peah covers all eight chapters, excluding the Mishnah and headings', () => {
+  checkCoverage(peah, 347, 55, [5502, 1442, 1992, 1655, 1337, 1788, 2330, 2014]);
+});
+
+test('Demai covers all seven chapters, excluding the Mishnah and headings', () => {
+  checkCoverage(demai, 256, 44, [2625, 2488, 1706, 1329, 1901, 2792, 1798]);
+});
+
+test('Demai uses the position and vowels to distinguish names, tithing and tenancy terms', () => {
+  for (const [ch, hal, sec, pos, word, gloss] of [
+    [1,1,3,36,'לָא','La'], [1,3,6,70,'לָא','nicht'],
+    [2,2,7,6,'עַם','Am ha-Aretz'],
+    [4,3,2,10,'טְבוּלִין','noch abgabepflichtig'], [7,4,5,50,'טְבוּל','eingetaucht'],
+    [6,1,4,1,'הַחוֹכֵר','Pächter mit fester Naturalpacht'],
+    [6,1,4,3,'הַשּׂוֹכֵר','Pächter mit Geldpacht'], [6,1,4,5,'הַמְקַבֵּל','Teilpächter']
+  ]) {
+    assert.equal(at(sec, pos, word, demai, ch, hal).analyses[0].gloss, gloss);
+  }
+  const noun = at(4, 5, 'מַעֲשֵׂר', demai, 1, 2).analyses[0];
+  const verb = at(7, 41, 'מְעַשֵּׂר', demai, 2, 1).analyses[0];
+  assert.equal(noun.lemma, 'מעשר');
+  assert.match(noun.description, /Substantiv/);
+  assert.equal(verb.lemma, 'עשר');
+  assert.match(verb.description, /Piʿel, Partizip/);
+  assert.ok(!at(4, 5, 'מְעַשֵּׂר', demai, 1, 2).analyses.some(a => a.method === 'grammar'));
+  const time = at(10, 50, 'אִיתְמֹל', demai, 4, 1).analyses[0];
+  assert.equal(time.gloss, 'gestern');
+  assert.match(time.note, /Sokoloff S. 81.*Satzbeleg/);
+});
+
+test('Demai annotates split and joined words without shifting the reader positions', () => {
+  for (const [i, word] of ['יְדֵ','י'].entries()) {
+    const card = at(10, 34 + i, word, demai, 3, 1);
+    assert.equal(card.status, 'partial');
+    assert.equal(card.analyses[0].lemma, 'יד');
+    assert.ok(card.analyses[0].note.includes('Teil ' + (i + 1) + ' von 2'));
+  }
+  const joined = at(3, 12, 'אִםמְעַשְּׂרִין', demai, 5, 6);
+  assert.equal(joined.status, 'partial');
+  assert.match(joined.analyses[0].note, /אם מעשרין/);
+});
+
+test('Peah distinguishes names, agricultural terms and inflected forms at their positions', () => {
+  for (const [ch, hal, sec, pos, word, gloss] of [
+    [1,1,2,10,'אִימִּי','Immi'], [1,1,2,32,'בִּיכּוּרִים','Erstlingsfrüchte'],
+    [1,5,4,32,'פְּרָט','ausgenommen'], [7,3,2,4,'פֶּרֶט','abgefallene Einzelbeere'],
+    [5,2,3,28,'וּשְׁכָחוֹ','und er vergaß ihn'], [6,1,8,51,'וּשָׁכְחוּ','und sie vergaßen'],
+    [6,1,5,1,'הֶבְקֵר','herrenloses Gut'], [6,2,4,70,'הַבָּקָר','das Vieh']
+  ]) {
+    assert.equal(at(sec, pos, word, peah, ch, hal).analyses[0].gloss, gloss);
+  }
+  const drivers = at(7, 23, 'וְחַמְרֵיהוּן', peah, 7, 3).analyses[0];
+  assert.equal(drivers.gloss, 'und ihre Eseltreiber');
+  assert.match(drivers.note, /Sokoloff S. 57.*Satzbeleg/);
+  for (const [i, word] of ['חֲנוּ','יוֹ','ת'].entries()) {
+    const card = at(4, 10 + i, word, peah, 1, 5);
+    assert.equal(card.status, 'partial');
+    assert.equal(card.analyses[0].lemma, 'חנות');
+    assert.ok(card.analyses[0].note.includes('Teil ' + (i + 1) + ' von 3'));
+  }
+  for (const other of [at(5, 1, 'הַבָּקָר', peah, 6, 1),
+    at(5, 1, 'הֶבְקֵר', {...peah, textHash:'wrong'}, 6, 1)]) {
+    assert.ok(!other.analyses.some(a => a.method === 'grammar'));
+  }
 });
 
 test('sentence evidence and split tokens stay at their own positions', () => {
@@ -99,4 +177,53 @@ test('preserves differing Academy analyses and rejects other addresses, readings
     at(9, 5, 'מִתְחַמְיָא'), at(1, 1, 'מִתְחַמְיָא')]) {
     assert.ok(!other.analyses.some(a => a.method === 'grammar'));
   }
+});
+
+for (const [tractate, sections, halakhot, chapters] of [
+  ['Kilayim', 266, 56, [2024, 2344, 1591, 1596, 1310, 1280, 1039, 1655, 3183]],
+  ['Sheviit', 334, 56, [1321, 1966, 1316, 1908, 1431, 2614, 1415, 2025, 1894, 1984]],
+  ['Terumot', 370, 48, [3225, 2135, 1423, 2102, 1506, 1108, 1811, 4400, 896, 1453, 2160]],
+  ['Maasrot', 166, 20, [2454, 2199, 2173, 1103, 1696]],
+  ['Maaser Sheni', 217, 24, [2305, 1745, 2003, 2978, 3469]],
+  ['Challah', 160, 19, [3496, 1817, 2209, 2230]],
+  ['Orlah', 155, 21, [3106, 2998, 2201]],
+  ['Bikkurim', 122, 21, [2564, 2183, 1644]]
+]) {
+  test(tractate + ' covers all discussion words and preserves Maagarim links', () => {
+    checkCoverage(window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + tractate], sections, halakhot, chapters);
+  });
+}
+
+test('Zeraim distinguishes names, agricultural terms and the declaration of first fruits', () => {
+  for (const [tractate, ch, hal, sec, pos, word, gloss] of [
+    ['Kilayim', 1, 1, 2, 6, 'כִּלְאַיִם', 'Mischarten'],
+    ['Sheviit', 1, 1, 2, 78, 'שְׁבִיעִית', 'Sabbatjahr'],
+    ['Terumot', 1, 1, 5, 6, 'חִיָיה', 'Chijja'],
+    ['Terumot', 4, 7, 5, 10, 'מְדוּמָּע', 'mit Hebegabe vermischtes Gut'],
+    ['Maasrot', 1, 4, 8, 37, 'טוֹבֶלֶת', 'begründet die Zehntpflicht'],
+    ['Maasrot', 1, 4, 8, 42, 'טוֹבֵל', 'begründet die Zehntpflicht'],
+    ['Maaser Sheni', 1, 1, 18, 25, 'מְחַלֵּל', 'löst aus'],
+    ['Challah', 1, 3, 7, 68, 'חַלָּה', 'Teighebe'],
+    ['Orlah', 1, 3, 6, 13, 'בְּרִיכָה', 'Absenker'],
+    ['Orlah', 1, 1, 16, 13, 'רְבָעִי', 'Ertrag des vierten Jahres'],
+    ['Bikkurim', 1, 1, 6, 81, 'קוֹרֵא', 'rezitiert']
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + tractate];
+    assert.equal(at(sec, pos, word, edition, ch, hal).analyses[0].gloss, gloss, tractate);
+  }
+});
+
+test('Bikkurim marks split titles and separates verified citations from OCR hints', () => {
+  const bikkurim = window.YERUSHALMI_BOOKS['Jerusalem Talmud Bikkurim'];
+  for (const [i, word] of ['רִבִּ', 'י'].entries()) {
+    const card = at(4, 60 + i, word, bikkurim, 1, 5);
+    assert.equal(card.status, 'partial');
+    assert.equal(card.analyses[0].lemma, 'רבי');
+    assert.ok(card.analyses[0].note.includes('Teil ' + (i + 1) + ' von 2'));
+  }
+  const son = at(13, 74, 'בְּרִי', bikkurim, 3, 3).analyses[0];
+  assert.equal(son.gloss, 'mein Sohn');
+  assert.match(son.note, /Sokoloff S. 53.*Satzbeleg/);
+  assert.doesNotMatch(son.note, /Suchhinweis/);
+  assert.ok(!at(13, 74, 'בָּרִי', bikkurim, 3, 3).analyses.some(a => a.method === 'grammar'));
 });

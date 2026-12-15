@@ -1,0 +1,999 @@
+ref	word	lemma	morph	subject	role	gloss	note
+2a:3.4	מַאי	מאי	APi	-	f	was	-
+2a:3.5	שְׁנָא	שנא	AVqp3ms	-	p	unterscheidet sich	-
+2a:3.6	הָכָא	הכא	AD	-	R	hier	הכא verweist auf den Anfang des ersten Kapitels, התם auf den des zweiten. Gefragt ist nach dem Wechsel der Formulierung.
+2a:3.7	דְּתָנֵי	ד/תני	ATr/Vqrmsa	-	v	dass er lehrt	-
+2a:3.10	וּמַאי	ו/מאי	AC/Pi	-	f	und was	-
+2a:3.11	שְׁנָא	שנא	AVqp3ms	-	p	unterscheidet sich	-
+2a:3.12	הָתָם	התם	AD	-	R	dort	הכא verweist auf den Anfang des ersten Kapitels, התם auf den des zweiten. Gefragt ist nach dem Wechsel der Formulierung.
+2a:3.13	דְּתָנֵי	ד/תני	ATr/Vqrmsa	-	v	dass er lehrt	-
+2a:3.16	מִשּׁוּם	משום	AR	-	l	weil	-
+2a:3.17	דְּקָא	ד/קא	ATr/T	-	H	gerade	-
+2a:3.18	בָּעֵי	בעי	AVqrmsa	-	p	er will	-
+2a:3.19	לְמִיתְנֵי	ל/תני	AR/Vqc	-	I	lehren	-
+2a:3.20	כֶּסֶף	כסף	HNcmsa	-	o	Geld	-
+2a:4.1	וְכֶסֶף	ו/כסף	HC/Ncmsa	-	Thema	und Geld	-
+2a:4.2	מְנָא	מנא	AD	-	f	woher	-
+2a:4.3	לַן	ל	AR/Sp1cp	-	i	wissen wir	-
+2a:4.4	גָּמַר	גמר	AVqp3ms	-	p	er leitete ab	-
+2a:4.5	קִיחָה״	קיחה	HNcfsa	-	q	Nehmen	Das zweimalige קיחה verbindet יקח beim Eheschluss mit קח beim Kauf von Efrons Feld in Gen 23,13. Vgl. Levy und Jastrow zu קיחה, Kidduschin 2a.
+2a:4.6	קִיחָה״	קיחה	HNcfsa	-	q	Nehmen	Das zweimalige קיחה verbindet יקח beim Eheschluss mit קח beim Kauf von Efrons Feld in Gen 23,13. Vgl. Levy und Jastrow zu קיחה, Kidduschin 2a.
+2a:4.7	מִשְּׂדֵה	מן/שדה	HR/Ncmsc	-	c	vom Feld	-
+2a:4.8	עֶפְרוֹן	עפרון	HNp	-	g	Efrons	-
+2a:4.9	כְּתִיב	כתב	AVqsmsa	-	v	es steht geschrieben	-
+2a:4.10	הָכָא	הכא	AD	-	R	hier	-
+2a:4.11	כִּי	כי	HC	-	l	wenn	-
+2a:4.12	יִקַּח	לקח	HVqi3ms	-	p	nimmt	Das zweimalige קיחה verbindet יקח beim Eheschluss mit קח beim Kauf von Efrons Feld in Gen 23,13. Vgl. Levy und Jastrow zu קיחה, Kidduschin 2a.
+2a:4.13	אִישׁ	איש	HNcmsa	-	s	ein Mann	-
+2a:4.14	אִשָּׁה״	אשה	HNcfsa	-	o	eine Frau	-
+2a:4.15	וּכְתִיב	ו/כתב	AC/Vqsmsa	-	v	und es steht geschrieben	-
+2a:4.16	הָתָם	התם	AD	-	R	dort	-
+2a:4.17	נָתַתִּי	נתן	HVqp1cs	-	p	ich gebe	-
+2a:4.18	כֶּסֶף	כסף	HNcmsc	-	c	das Geld	-
+2a:4.19	הַשָּׂדֶה	ה/שדה	HTd/Ncmsa	-	g	für das Feld	-
+2a:4.20	קַח	לקח	HVqv2ms	-	p	nimm	Das zweimalige קיחה verbindet יקח beim Eheschluss mit קח beim Kauf von Efrons Feld in Gen 23,13. Vgl. Levy und Jastrow zu קיחה, Kidduschin 2a.
+2a:4.21	מִמֶּנִּי״	מן	HR/Sp1cs	-	b	von mir	-
+2a:5.1	וְקִיחָה	ו/קיחה	HC/Ncfsa	-	s	und Nehmen	-
+2a:5.2	אִיקְּרִי	קרי	AVtp3ms	-	p	wird genannt	-
+2a:5.3	קִנְיָן״	קנין	HNcmsa	-	y	Erwerb	-
+2a:5.4	דִּכְתִיב	ד/כתב	ATr/Vqsmsa	-	q	denn es steht geschrieben	-
+2a:5.5	הַשָּׂדֶה	ה/שדה	HTd/Ncmsa	-	w	das Feld	-
+2a:5.6	אֲשֶׁר	אשר	HTr	-	l	das	-
+2a:5.7	קָנָה	קנה	HVqp3ms	-	p	erwarb	-
+2a:5.8	אַבְרָהָם״	אברהם	HNp	-	s	Abraham	-
+2b:1.1	אִי	אי	AC	-	k	oder	-
+2b:1.2	נָמֵי	נמי	AD	-	d	auch	-
+2b:1.3	שָׂדוֹת	שדה	HNcmpa	-	o	Felder	Jer 32,44 liefert einen weiteren Beleg für קנה. Felder sind das vorangestellte Objekt des aktiven Verbs im Plural.
+2b:1.4	בַּכֶּסֶף	ב/כסף	HRd/Ncmsa	-	b	für Geld	-
+2b:1.5	יִקְנוּ״	קנה	HVqi3mp	-	p	kauft man	Jer 32,44 liefert einen weiteren Beleg für קנה. Felder sind das vorangestellte Objekt des aktiven Verbs im Plural.
+2b:1.6	תָּנֵי	תני	AVqrmsa	-	v	er lehrt	-
+2b:2.1	וְנִיתְנֵי	ו/תני	AC/Vqi1cp	-	v	und wir könnten lehren	-
+2b:2.2	הָתָם	התם	AD	-	R	dort	-
+2b:2.3	הָאִישׁ	ה/איש	HTd/Ncmsa	-	s	der Mann	-
+2b:2.4	קוֹנֶה״	קנה	HVqrmsa	-	q	erwirbt	קונה ist ein Alternativvorschlag. Die Gemara erläutert den rabbinischen Ausdruck מקדש durch den Vergleich mit הקדש. Vgl. Jastrow zu קדש und הקדש.
+2b:2.5	מֵעִיקָּרָא	מן/עיקר	AR/Ncmsd	-	D	anfangs	-
+2b:2.6	תָּנֵי	תני	AVqrmsa	-	v	er lehrt	-
+2b:2.7	לִישָּׁנָא	לשון	ANcmsd	-	c	die Ausdrucksweise	-
+2b:2.8	דְאוֹרָיְיתָא	ד/אורייתא	ATr/Ncfsd	-	g	der Tora	-
+2b:2.9	וּלְבַסּוֹף	ו/ל/סוף	AC/R/Ncmsa	-	D	und zuletzt	-
+2b:2.10	תָּנֵי	תני	AVqrmsa	-	v	er lehrt	-
+2b:2.11	לִישָּׁנָא	לשון	ANcmsd	-	c	die Ausdrucksweise	-
+2b:2.12	דְרַבָּנַן	ד/רבנן	ATr/Ncmpa	-	g	der Rabbinen	קונה ist ein Alternativvorschlag. Die Gemara erläutert den rabbinischen Ausdruck מקדש durch den Vergleich mit הקדש. Vgl. Jastrow zu קדש und הקדש.
+2b:2.13	וּמַאי	ו/מאי	AC/Pi	-	f	und was	-
+2b:2.14	לִישָּׁנָא	לשון	ANcmsd	-	c	die Ausdrucksweise	-
+2b:2.15	דְרַבָּנַן	ד/רבנן	ATr/Ncmpa	-	g	der Rabbinen	-
+2b:2.16	דְּאָסַר	ד/אסר	ATr/Vqrmsa	-	p	dass er verbietet	-
+2b:2.17	לַהּ	ל	AR/Sp3fs	-	o	sie	-
+2b:2.18	אַכּוּלֵּי	על/כל	AR/Ncmsc	-	z	für alle	-
+2b:2.19	עָלְמָא	עלמא	ANcmsd	-	g	Welt	-
+2b:2.20	כְּהֶקְדֵּשׁ	כ/הקדש	HR/Ncmsa	-	Vergleich	wie geweihtes Gut	קונה ist ein Alternativvorschlag. Die Gemara erläutert den rabbinischen Ausdruck מקדש durch den Vergleich mit הקדש. Vgl. Jastrow zu קדש und הקדש.
+2b:3.1	וְנִיתְנֵי	ו/תני	AC/Vqi1cp	-	v	und wir könnten lehren	-
+2b:3.2	הָכָא	הכא	AD	-	R	hier	-
+2b:3.3	הָאִישׁ	ה/איש	HTd/Ncmsa	-	s	der Mann	-
+2b:3.4	קוֹנֶה״	קנה	HVqrmsa	-	q	erwirbt	-
+2b:3.5	מִשּׁוּם	משום	AR	-	l	weil	-
+2b:3.6	דְּקָא	ד/קא	ATr/T	-	H	gerade	-
+2b:3.7	בָּעֵי	בעי	AVqrmsa	-	p	er will	-
+2b:3.8	לְמִיתְנָא	ל/תני	AR/Vqc	-	I	lehren	-
+2b:3.9	סֵיפָא	סוף	ANcmsd	-	o	den Schlussteil	-
+2b:3.13	בְּדִידַהּ	ב/דיד	AR/Pp3fs	-	b	auf sie bezogen	Beide Vorkommen von בדידה bezeichnen die Frau als grammatisches Subjekt der Mischna.
+2b:3.14	תְּנָא	תני	AVqp3ms	-	v	er lehrte	-
+2b:3.15	נָמֵי	נמי	AD	-	d	auch	-
+2b:3.16	רֵישָׁא	ראש	ANcmsd	-	o	den Anfang	-
+2b:3.17	בְּדִידַהּ	ב/דיד	AR/Pp3fs	-	b	auf sie bezogen	Beide Vorkommen von בדידה bezeichnen die Frau als grammatisches Subjekt der Mischna.
+2b:4.1	וְנִיתְנֵי	ו/תני	AC/Vqi1cp	-	v	und wir könnten lehren	-
+2b:4.2	הָאִישׁ	ה/איש	HTd/Ncmsa	-	s	der Mann	-
+2b:4.3	קוֹנֶה	קנה	HVqrmsa	-	q	erwirbt	-
+2b:4.4	וּמַקְנֶה״	ו/קנה	HC/Vhrmsa	-	q	und überträgt	מקנה ist die kausative Form zu קנה. Bei Tod des Ehemanns erhält die Frau ihre Freiheit ohne Handlung des Mannes. Vgl. Levy zu אהו, Kidduschin 2b.
+2b:4.5	מִשּׁוּם	משום	AR	-	l	weil	-
+2b:4.6	דְּאִיכָּא	ד/איכא	ATr/T	-	p	es gibt	-
+2b:4.7	מִיתַת	מיתה	HNcfsc	-	c	den Tod	-
+2b:4.8	הַבַּעַל	ה/בעל	HTd/Ncmsa	-	g	des Ehemanns	-
+2b:4.9	דְּלָאו	ד/לאו	ATr/Tn	-	m	wo nicht	-
+2b:4.10	אִיהוּ	איהו	APp3ms	-	s	er selbst	-
+2b:4.11	קָא	קא	AT	-	H	gerade	-
+2b:4.12	מַקְנֵי	קני	AVarmsa	-	p	überträgt	מקנה ist die kausative Form zu קנה. Bei Tod des Ehemanns erhält die Frau ihre Freiheit ohne Handlung des Mannes. Vgl. Levy zu אהו, Kidduschin 2b.
+2b:4.13	מִן	מן	AR	-	r	vom	-
+2b:4.14	שְׁמַיָּא	שמים	ANcmpd	-	B	Himmel	-
+2b:4.15	הוּא	הוא	APp3ms	-	K	ist es	-
+2b:4.16	דְּמַקְנִי	ד/קני	ATr/Varmsa	-	p	dass übertragen wird	מקנה ist die kausative Form zu קנה. Bei Tod des Ehemanns erhält die Frau ihre Freiheit ohne Handlung des Mannes. Vgl. Levy zu אהו, Kidduschin 2b.
+2b:4.17	לָהּ	ל	AR/Sp3fs	-	i	ihr	-
+2b:5.1	וְאִי	ו/אי	AC/C	-	l	und wenn	-
+2b:5.2	בָּעֵית	בעי	AVqp2ms	-	p	du willst	-
+2b:5.3	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+2b:5.4	אִי	אי	AC	-	l	wenn	-
+2b:5.5	תְּנָא	תני	AVqp3ms	-	v	er gelehrt hätte	-
+2b:5.6	קוֹנֶה״	קנה	HVqrmsa	-	q	erwirbt	-
+2b:5.7	הֲוָה	הוי	AVqp3ms	-	H	hätte	-
+2b:5.8	אָמֵינָא	אמר	AVqrmsa	1cs	v	ich gesagt	-
+2b:5.9	אֲפִילּוּ	אפילו	HD	-	d	sogar	-
+2b:5.10	בְּעַל	ב/על	HR/R	-	r	gegen	בְּעַל ist hier ב mit על in בעל כרחה. אין bejaht auf Aramäisch den Fall mit Zustimmung.
+2b:5.11	כׇּרְחָהּ	כרח	HNcmsc/Sp3fs	-	B	ihren Willen	-
+2b:5.12	תְּנָא	תני	AVqp3ms	-	v	er lehrte	-
+2b:5.15	דְּמִדַּעְתָּהּ	ד/מן/דעת	ATr/R/Ncfsc/Sp3fs	-	d	dass mit ihrer Zustimmung	-
+2b:5.16	אִין	אין	AT	-	j	ja	בְּעַל ist hier ב mit על in בעל כרחה. אין bejaht auf Aramäisch den Fall mit Zustimmung.
+2b:5.17	שֶׁלֹּא	ש/לא	HTr/Tn	-	m	ohne	-
+2b:5.18	מִדַּעְתָּהּ	מן/דעת	HR/Ncfsc/Sp3fs	-	d	ihre Zustimmung	-
+2b:5.19	לָא	לא	ATn	-	j	nein	-
+2b:6.1	וּמַאי	ו/מאי	AC/Pi	-	f	und warum	-
+2b:6.2	אִירְיָא	איריא	ANcfsd	-	F	gerade	-
+2b:6.3	דְּתָנֵי	ד/תני	ATr/Vqrmsa	-	v	dass er lehrt	-
+2b:6.4	שָׁלֹשׁ״	שלש	HAcfsa	-	q	drei, feminin	Die Form שלש steht bei einem femininen Bezugswort. Im Zitat aus Ex 18,20 belegt das feminine Suffix in בה diese Verwendung von דרך.
+2b:6.5	לִיתְנֵי	תני	AVqi3ms	-	v	er soll lehren	-
+2b:6.6	שְׁלֹשָׁה״	שלש	HAcmsa	-	q	drei, maskulin	Die Form שלש steht bei einem femininen Bezugswort. Im Zitat aus Ex 18,20 belegt das feminine Suffix in בה diese Verwendung von דרך.
+2b:6.7	מִשּׁוּם	משום	AR	-	l	weil	-
+2b:6.8	דְּקָא	ד/קא	ATr/T	-	H	gerade	-
+2b:6.9	בָּעֵי	בעי	AVqrmsa	-	p	er will	-
+2b:6.10	לְמִיתְנֵי	ל/תני	AR/Vqc	-	I	lehren	-
+2b:6.11	דֶּרֶךְ״	דרך	HNcbsa	-	q	Weg	-
+2b:6.12	וְ״דֶרֶךְ״	ו/דרך	HC/Ncbsa	-	s	und Weg	-
+2b:6.13	לְשׁוֹן	לשון	HNcbsc	-	c	Ausdruck	-
+2b:6.14	נְקֵבָה	נקבה	HNcfsa	-	g	weiblichen Geschlechts	-
+2b:6.15	הוּא	הוא	HPp3ms	-	K	ist	-
+2b:6.16	דִּכְתִיב	ד/כתב	ATr/Vqsmsa	-	q	denn es steht geschrieben	-
+2b:6.17	וְהוֹדַעְתָּ	ו/ידע	HC/Vhp2ms	-	p	und du sollst zeigen	-
+2b:6.18	לָהֶם	ל	HR/Sp3mp	-	i	ihnen	-
+2b:6.19	אֶת	את	HTo	-	O	Objektzeichen	-
+2b:6.20	הַדֶּרֶךְ	ה/דרך	HTd/Ncfsa	-	o	den Weg	Die Form שלש steht bei einem femininen Bezugswort. Im Zitat aus Ex 18,20 belegt das feminine Suffix in בה diese Verwendung von דרך.
+2b:6.21	יֵלְכוּ	הלך	HVqi3mp	-	p	sie gehen	-
+2b:6.22	בָהּ״	ב	HR/Sp3fs	-	b	auf ihm	Die Form שלש steht bei einem femininen Bezugswort. Im Zitat aus Ex 18,20 belegt das feminine Suffix in בה diese Verwendung von דרך.
+2b:7.1	וְאֶלָּא	ו/אלא	AC/C	-	j	aber dann	-
+2b:7.2	הָא	הא	APdxfs	-	h	jener Fall	-
+2b:7.3	דְּתַנְיָא	ד/תני	ATr/Vqsfsa	-	q	der gelehrt wird	Die Einleitung דתניא führt hier den Wortlaut von Mischna Sawim 2,2 ein. Dieselben fünf Wörter stehen in Segment 14 nach דתנן.
+2b:7.9	נִיתְנֵי	תני	AVqi1cp	-	v	wir könnten lehren	-
+2b:7.10	שֶׁבַע״	שבע	HAcfsa	-	q	sieben, feminin	-
+2b:7.11	מִשּׁוּם	משום	AR	-	l	weil	-
+2b:7.12	דְּקָא	ד/קא	ATr/T	-	H	gerade	-
+2b:7.13	בָּעֵי	בעי	AVqrmsa	-	p	er will	-
+2b:7.14	לְמִיתְנֵי	ל/תני	AR/Vqc	-	I	lehren	-
+2b:7.15	דֶּרֶךְ״	דרך	HNcbsa	-	q	Weg	-
+2b:7.16	וְאַשְׁכְּחַן	ו/שכח	AC/Vqp1cp	-	p	und wir fanden	-
+2b:7.17	דֶּרֶךְ״	דרך	HNcbsa	-	o	Weg	-
+2b:7.18	דְּאִיקְּרִי	ד/קרי	ATr/Vtp3ms	-	p	das gebraucht wird	-
+2b:7.19	לְשׁוֹן	לשון	HNcbsc	-	c	Ausdruck	-
+2b:7.20	זָכָר	זכר	HNcmsa	-	g	männlichen Geschlechts	-
+2b:7.21	דִּכְתִיב	ד/כתב	ATr/Vqsmsa	-	q	denn es steht geschrieben	-
+2b:7.22	בְּדֶרֶךְ	ב/דרך	HR/Ncmsa	-	d	auf einem Weg	In Dtn 28,7 zeigen אחד und שבעה maskulinen Gebrauch von דרך. Vgl. Jastrow zu דרך und זכר.
+2b:7.23	אֶחָד	אחד	HAcmsa	-	a	einzigen	In Dtn 28,7 zeigen אחד und שבעה maskulinen Gebrauch von דרך. Vgl. Jastrow zu דרך und זכר.
+2b:7.24	יֵצְאוּ	יצא	HVqi3mp	-	p	sie ziehen aus	-
+2b:7.25	אֵלֶיךָ	אל	HR/Sp2ms	-	b	zu dir	-
+2b:7.26	וּבְשִׁבְעָה	ו/ב/שבע	HC/R/Acmsa	-	z	und auf sieben	In Dtn 28,7 zeigen אחד und שבעה maskulinen Gebrauch von דרך. Vgl. Jastrow zu דרך und זכר.
+2b:7.27	דְרָכִים	דרך	HNcmpa	-	B	Wegen	In Dtn 28,7 zeigen אחד und שבעה maskulinen Gebrauch von דרך. Vgl. Jastrow zu דרך und זכר.
+2b:7.28	יָנוּסוּ	נוס	HVqi3mp	-	p	sie fliehen	-
+2b:7.29	לְפָנֶיךָ״	ל/פנים	HR/Ncmpc/Sp2ms	-	b	vor dir	-
+2b:7.30	אִי	אי	AC	-	l	wenn	-
+2b:7.31	הָכִי	הכי	AD	-	d	so	-
+2b:7.32	קָשׁוּ	קשה	AVqp3mp	-	p	widersprechen sich	-
+2b:7.33	קְרָאֵי	קרא	ANcmpc	-	s	die Schriftstellen	-
+2b:7.34	אַהֲדָדֵי	אהדדי	AD	-	d	gegenseitig	-
+2b:7.35	וְקַשְׁיָא	ו/קשה	AC/Aafsa	-	y	und widersprüchlich	-
+2b:7.36	נָמֵי	נמי	AD	-	d	auch	-
+2b:7.37	מַתְנִיתִין	מתניתין	ANcfsa	-	s	die Mischna	-
+2b:7.38	אַהֲדָדֵי	אהדדי	AD	-	d	untereinander	-
+2b:8.1	קְרָאֵי	קרא	ANcmpc	-	s	die Schriftstellen	-
+2b:8.2	אַהֲדָדֵי	אהדדי	AD	-	d	einander	-
+2b:8.3	לָא	לא	ATn	-	m	nicht	-
+2b:8.4	קַשְׁיָין	קשה	AAafpa	-	y	widersprüchlich	-
+2b:8.5	הָכָא	הכא	AD	-	R	hier	-
+2b:8.6	דִּבְתוֹרָה	ד/ב/תורה	ATr/R/Ncfsa	-	b	wo es um die Tora	-
+2b:8.7	קָאֵי	קום	AVqrmsa	-	p	geht	-
+2b:8.8	וְתוֹרָה	ו/תורה	HC/Ncfsa	-	s	und Tora	-
+2b:8.9	אִיקְּרִי	קרי	AVtp3ms	-	p	wird genannt	-
+2b:8.10	לְשׁוֹן	לשון	HNcbsc	-	c	Ausdruck	-
+2b:8.11	נְקֵבָה	נקבה	HNcfsa	-	g	weiblichen Geschlechts	-
+2b:8.12	דִּכְתִיב	ד/כתב	ATr/Vqsmsa	-	q	denn es steht geschrieben	-
+2b:8.13	תּוֹרַת	תורה	HNcfsc	-	c	die Weisung	-
+2b:8.14	ה׳	יהוה	HNp	-	g	des Herrn	-
+2b:8.15	תְּמִימָה	תמים	HAafsa	-	y	vollkommen	Die femininen Formen תמימה und משיבת in Ps 19,8 beziehen sich auf תורת ה׳.
+2b:8.16	מְשִׁיבַת	שוב	HVhrfsc	-	P	erquickend	Die femininen Formen תמימה und משיבת in Ps 19,8 beziehen sich auf תורת ה׳.
+2b:8.17	נָפֶשׁ״	נפש	HNcfsa	-	o	die Seele	-
+2b:8.18	כָּתַב	כתב	HVqp3ms	-	v	er schrieb	-
+2b:8.19	לָהּ	ל	AR/Sp3fs	-	o	sie	-
+2b:8.20	בִּלְשׁוֹן	ב/לשון	HR/Ncbsc	-	c	in der Form	-
+2b:8.21	נְקֵבָה	נקבה	HNcfsa	-	g	des Femininums	-
+2b:8.22	הָתָם	התם	AD	-	R	dort	-
+2b:8.23	דִּבְמִלְחָמָה	ד/ב/מלחמה	ATr/R/Ncfsa	-	b	wo es um Krieg	-
+2b:8.24	קָאֵי	קום	AVqrmsa	-	p	geht	-
+2b:8.25	דְּדַרְכּוֹ	ד/דרך	ATr/Ncmsc/Sp3ms	-	s	denn es ist seine Art	-
+2b:8.26	שֶׁל	של	HR	-	r	von	-
+2b:8.27	אִישׁ	איש	HNcmsa	-	B	einem Mann	-
+2b:8.28	לַעֲשׂוֹת	ל/עשה	HR/Vqc	-	I	zu führen	-
+2b:8.29	מִלְחָמָה	מלחמה	HNcfsa	-	o	Krieg	-
+2b:8.30	וְאֵין	ו/אין	HC/Tn	-	m	und es ist nicht	-
+2b:8.31	דַּרְכָּהּ	דרך	HNcbsc/Sp3fs	-	s	ihre Art	-
+2b:8.32	שֶׁל	של	HR	-	r	von	-
+2b:8.33	אִשָּׁה	אשה	HNcfsa	-	B	einer Frau	-
+2b:8.34	לַעֲשׂוֹת	ל/עשה	HR/Vqc	-	I	zu führen	-
+2b:8.35	מִלְחָמָה	מלחמה	HNcfsa	-	o	Krieg	-
+2b:8.36	כָּתַב	כתב	HVqp3ms	-	v	er schrieb	-
+2b:8.37	לָהּ	ל	AR/Sp3fs	-	o	sie	-
+2b:8.38	בִּלְשׁוֹן	ב/לשון	HR/Ncbsc	-	c	in der Form	-
+2b:8.39	זָכָר	זכר	HNcmsa	-	g	des Maskulinums	-
+2b:9.1	מַתְנִיתִין	מתניתין	ANcfsa	-	s	die Mischna	-
+2b:9.2	אַהֲדָדֵי	אהדדי	AD	-	d	untereinander	-
+2b:9.3	לָא	לא	ATn	-	m	nicht	-
+2b:9.4	קַשְׁיָין	קשה	AAafpa	-	y	widersprüchlich	-
+2b:9.5	הָכָא	הכא	AD	-	R	hier	-
+2b:9.6	דִּלְגַבֵּי	ד/ל/גבי	ATr/R/R	-	r	wo hinsichtlich	-
+2b:9.7	אִשָּׁה	אשה	HNcfsa	-	B	einer Frau	-
+2b:9.8	קָאֵי	קום	AVqrmsa	-	p	die Rede ist	-
+2b:9.9	קָתָנֵי	קא/תני	AT/Vqrmsa	-	v	lehrt er	-
+2b:9.10	לַהּ	ל	AR/Sp3fs	-	o	es	-
+2b:9.11	בִּלְשׁוֹן	ב/לשון	HR/Ncbsc	-	c	in der Form	-
+2b:9.12	נְקֵבָה	נקבה	HNcfsa	-	g	des Femininums	-
+2b:9.13	הָתָם	התם	AD	-	R	dort	-
+2b:9.14	דִּלְגַבֵּי	ד/ל/גבי	ATr/R/R	-	r	wo hinsichtlich	-
+2b:9.15	אִישׁ	איש	HNcmsa	-	B	eines Mannes	-
+2b:9.16	קָאֵי	קום	AVqrmsa	-	p	die Rede ist	-
+2b:9.17	דְּדַרְכּוֹ	ד/דרך	ATr/Ncmsc/Sp3ms	-	s	denn es ist seine Art	-
+2b:9.18	שֶׁל	של	HR	-	r	von	-
+2b:9.19	אִישׁ	איש	HNcmsa	-	B	einem Mann	-
+2b:9.20	לִיבָּדֵק	ל/בדק	HR/VNc	-	I	untersucht zu werden	ליבדק ist ein passiver Infinitiv. Die Untersuchung dient hier der Klärung, ob der Ausfluss durch einen äußeren Umstand bedingt ist.
+2b:9.21	וְאֵין	ו/אין	HC/Tn	-	m	und es ist nicht	-
+2b:9.22	דַּרְכָּהּ	דרך	HNcbsc/Sp3fs	-	s	ihre Art	-
+2b:9.23	שֶׁל	של	HR	-	r	von	-
+2b:9.24	אִשָּׁה	אשה	HNcfsa	-	B	einer Frau	-
+2b:9.25	לִיבָּדֵק	ל/בדק	HR/VNc	-	I	untersucht zu werden	ליבדק ist ein passiver Infinitiv. Die Untersuchung dient hier der Klärung, ob der Ausfluss durch einen äußeren Umstand bedingt ist.
+2b:9.26	דְּהָא	ד/הא	ATr/T	-	l	denn	-
+2b:9.27	אִשָּׁה	אשה	HNcfsa	-	s	eine Frau	-
+2b:9.28	נָמֵי	נמי	AD	-	d	auch	-
+2b:9.29	בְּאוֹנֶס	ב/אונס	HR/Ncmsa	-	d	bei äußerer Verursachung	-
+2b:9.30	מִיטַּמְּאָהּ	טמא	HVtrfsa	-	p	wird unrein	-
+2b:9.31	תָּנֵי	תני	AVqrmsa	-	v	er lehrt	-
+2b:9.32	לְשׁוֹן	לשון	HNcbsc	-	c	die Form	-
+2b:9.33	זָכָר	זכר	HNcmsa	-	g	des Maskulinums	-
+2b:10.1	מַאי	מאי	APi	-	f	welcher	-
+2b:10.2	טַעְמָא	טעם	ANcmsd	-	s	Grund	-
+2b:10.3	תָּנֵי	תני	AVqrmsa	-	v	er lehrt	-
+2b:10.4	שָׁלֹשׁ״	שלש	HAcfsa	-	q	drei, feminin	-
+2b:10.5	מִשּׁוּם	משום	HR	-	r	wegen	-
+2b:10.6	דְּרָכִים״	דרך	HNcfpa	-	q	Wege	-
+2b:10.7	נִיתְנֵי	תני	AVqi1cp	-	v	wir könnten lehren	-
+2b:10.8	דְּבָרִים״	דבר	HNcmpa	-	q	Dinge	דברים ist der vorgeschlagene Ersatz für דרכים. Die beiden Belege für דרך stammen aus Spr 30,19–20.
+2b:10.9	וְנִיתְנֵי	ו/תני	AC/Vqi1cp	-	v	und wir könnten lehren	-
+2b:10.10	שְׁלֹשָׁה״	שלש	HAcmsa	-	q	drei, maskulin	-
+2b:10.11	מִשּׁוּם	משום	AR	-	l	weil	-
+2b:10.12	דְּקָבָעֵי	ד/קא/בעי	ATr/T/Vqrmsa	-	p	er will	-
+2b:10.13	לְמִיתְנֵי	ל/תני	AR/Vqc	-	I	lehren	-
+2b:10.14	בִּיאָה״	ביאה	HNcfsa	-	q	Geschlechtsverkehr	-
+2b:10.15	וּבִיאָה	ו/ביאה	HC/Ncfsa	-	s	und Geschlechtsverkehr	-
+2b:10.16	אִיקְּרִי	קרי	AVtp3ms	-	p	wird genannt	-
+2b:10.17	דֶּרֶךְ״	דרך	HNcbsa	-	q	Weg	דברים ist der vorgeschlagene Ersatz für דרכים. Die beiden Belege für דרך stammen aus Spr 30,19–20.
+2b:10.18	דִּכְתִיב	ד/כתב	ATr/Vqsmsa	-	q	denn es steht geschrieben	-
+2b:10.19	וְדֶרֶךְ	ו/דרך	HC/Ncbsc	-	c	und der Weg	דברים ist der vorgeschlagene Ersatz für דרכים. Die beiden Belege für דרך stammen aus Spr 30,19–20.
+2b:10.20	גֶּבֶר	גבר	HNcmsa	-	g	eines Mannes	-
+2b:10.21	בְּעַלְמָה	ב/עלמה	HR/Ncfsa	-	b	bei einer jungen Frau	-
+2b:10.22	כֵּן	כן	HD	-	Vergleich	so	-
+2b:10.23	דֶּרֶךְ	דרך	HNcbsc	-	c	der Weg	דברים ist der vorgeschlagene Ersatz für דרכים. Die beiden Belege für דרך stammen aus Spr 30,19–20.
+2b:10.24	אִשָּׁה	אשה	HNcfsa	-	g	einer Frau	-
+2b:10.25	מְנָאָפֶת״	נאף	HVprfsa	-	a	die Ehebruch begeht	-
+2b:11.1	הָא	הא	AT	-	h	dies	-
+2b:11.2	תִּינַח	נוח	AVqi3fs	-	p	leuchtet ein	-
+2b:11.3	בִּיאָה״	ביאה	HNcfsa	-	Thema	Geschlechtsverkehr	-
+2b:11.4	כֶּסֶף״	כסף	HNcmsa	-	Thema	Geld	-
+2b:11.5	וּ״שְׁטָר״	ו/שטר	HC/Ncmsa	-	Thema	und Urkunde	-
+2b:11.6	מַאי	מאי	APi	-	f	was	-
+2b:11.7	אִיכָּא	איכא	AT	-	p	gibt es	-
+2b:11.8	לְמֵימַר	ל/אמר	AR/Vqc	-	I	zu sagen	-
+2b:11.9	מִשּׁוּם	משום	HR	-	r	wegen	-
+2b:11.10	בִּיאָה״	ביאה	HNcfsa	-	B	des Geschlechtsverkehrs	-
+2b:12.1	וְתָנֵי	ו/תני	AC/Vqrmsa	-	v	und er lehrt	-
+2b:12.2	תַּרְתֵּי	תרתין	AAcfpa	-	o	zwei	Die beiden Fälle sind Geld und Urkunde, der dritte ist der Geschlechtsverkehr. אטו steht hier im Sinn von „wegen“. Vgl. Levy zu אטו.
+2b:12.3	אַטּוּ	אטו	AR	-	r	wegen	Die beiden Fälle sind Geld und Urkunde, der dritte ist der Geschlechtsverkehr. אטו steht hier im Sinn von „wegen“. Vgl. Levy zu אטו.
+2b:12.4	חֲדָא	חד	AAcfsa	-	B	einer einzigen	Die beiden Fälle sind Geld und Urkunde, der dritte ist der Geschlechtsverkehr. אטו steht hier im Sinn von „wegen“. Vgl. Levy zu אטו.
+2b:12.5	הָנָךְ	הנך	APdxcp	-	s	jene	-
+2b:12.6	נָמֵי	נמי	AD	-	d	auch	-
+2b:12.7	צוֹרֶךְ	צורך	HNcmsc	-	c	Voraussetzung	-
+2b:12.8	בִּיאָה	ביאה	HNcfsa	-	g	des Geschlechtsverkehrs	-
+2b:12.9	נִינְהוּ	נינהו	APp3mp	-	K	sind sie	-
+2b:13.1	וְאִי	ו/אי	AC/C	-	l	und wenn	-
+2b:13.2	בָּעֵית	בעי	AVqp2ms	-	p	du willst	-
+2b:13.3	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+2b:13.4	הָא	הא	APdxfs	-	h	diese	-
+2b:13.5	מַנִּי	מני	APi	-	f	von wem	-
+2b:13.6	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+2b:13.7	שִׁמְעוֹן	שמעון	HNp	-	y	Schimon	-
+2b:13.8	הִיא	היא	APp3fs	-	K	ist es	-
+2b:13.9	דְּתַנְיָא	ד/תני	ATr/Vqsfsa	-	q	denn es wird gelehrt	-
+2b:13.10	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+2b:13.11	שִׁמְעוֹן	שמעון	HNp	-	S	Schimon	-
+2b:13.12	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+2b:13.13	מִפְּנֵי	מן/פנים	HR/Ncmpc	-	r	aus	-
+2b:13.14	מָה	מה	HPi	-	f	welchem Grund	-
+2b:13.15	אָמְרָה	אמר	HVqp3fs	-	v	sagt	-
+2b:13.16	תּוֹרָה	תורה	HNcfsa	-	s	die Tora	-
+2b:13.17	כִּי	כי	HC	-	l	wenn	-
+2b:13.18	יִקַּח	לקח	HVqi3ms	-	p	nimmt	Der passiv formulierte Satz mit תלקח ist die vom Sprecher erwogene Alternative zum aktiven יקח im Toratext.
+2b:13.19	אִישׁ	איש	HNcmsa	-	s	ein Mann	-
+2b:13.20	אִשָּׁה״	אשה	HNcfsa	-	o	eine Frau	-
+2b:13.21	וְלֹא	ו/לא	HC/Tn	-	m	und nicht	-
+2b:13.22	כָּתַב	כתב	HVqp3ms	-	v	schreibt er	-
+2b:13.23	כִּי	כי	HC	-	l	wenn	-
+2b:13.24	תִּלָּקַח	לקח	HVNi3fs	-	p	genommen wird	Der passiv formulierte Satz mit תלקח ist die vom Sprecher erwogene Alternative zum aktiven יקח im Toratext.
+2b:13.25	אִשָּׁה	אשה	HNcfsa	-	s	eine Frau	-
+2b:13.26	לְאִישׁ״	ל/איש	HR/Ncmsa	-	b	für einen Mann	-
+2b:13.27	מִפְּנֵי	מן/פנים	HR/Ncmpc	-	l	deshalb	-
+2b:13.28	שֶׁדַּרְכּוֹ	ש/דרך	HTr/Ncbsc/Sp3ms	-	s	weil es seine Art ist	-
+2b:13.29	שֶׁל	של	HR	-	r	von	-
+2b:13.30	אִישׁ	איש	HNcmsa	-	B	einem Mann	-
+2b:13.31	לְחַזֵּר	ל/חזר	HR/Vpc	-	I	zu werben	חזר steht im Gleichnis zunächst im Qal und dann im Piʿel. לחזר על bezeichnet das Werben um jemanden. Vgl. Jastrow zu חזר.
+2b:13.32	עַל	על	HR	-	r	um	-
+2b:13.33	אִשָּׁה	אשה	HNcfsa	-	B	eine Frau	-
+2b:13.34	וְאֵין	ו/אין	HC/Tn	-	m	und es ist nicht	-
+2b:13.35	דַּרְכָּהּ	דרך	HNcbsc/Sp3fs	-	s	ihre Art	-
+2b:13.36	שֶׁל	של	HR	-	r	von	-
+2b:13.37	אִשָּׁה	אשה	HNcfsa	-	B	einer Frau	-
+2b:13.38	לְחַזֵּר	ל/חזר	HR/Vpc	-	I	zu werben	חזר steht im Gleichnis zunächst im Qal und dann im Piʿel. לחזר על bezeichnet das Werben um jemanden. Vgl. Jastrow zu חזר.
+2b:13.39	עַל	על	HR	-	r	um	-
+2b:13.40	אִישׁ	איש	HNcmsa	-	B	einen Mann	-
+2b:13.41	מָשָׁל	משל	HNcmsa	-	s	ein Gleichnis	-
+2b:13.42	לְאָדָם	ל/אדם	HR/Ncmsa	-	b	von einem Menschen	-
+2b:13.43	שֶׁאָבְדָה	ש/אבד	HTr/Vqp3fs	-	p	dem verloren ging	-
+2b:13.44	לוֹ	ל	HR/Sp3ms	-	i	ihm	-
+2b:13.45	אֲבֵידָה	אבדה	HNcfsa	-	s	eine Sache	-
+2b:13.46	מִי	מי	HPi	-	f	wer	-
+2b:13.47	חוֹזֵר	חזר	HVqrmsa	-	p	geht auf die Suche	חזר steht im Gleichnis zunächst im Qal und dann im Piʿel. לחזר על bezeichnet das Werben um jemanden. Vgl. Jastrow zu חזר.
+2b:13.48	עַל	על	HR	-	r	nach	-
+2b:13.49	מִי	מי	HPi	-	f	wem	-
+2b:13.50	בַּעַל	בעל	HNcmsc	-	c	der Eigentümer	בעל אבידה bezeichnet den Eigentümer des Verlorenen. Vgl. Levy zu אבידה.
+2b:13.51	אֲבֵידָה	אבדה	HNcfsa	-	g	des Verlorenen	בעל אבידה bezeichnet den Eigentümer des Verlorenen. Vgl. Levy zu אבידה.
+2b:13.52	מְחַזֵּר	חזר	HVprmsa	-	p	sucht	חזר steht im Gleichnis zunächst im Qal und dann im Piʿel. לחזר על bezeichnet das Werben um jemanden. Vgl. Jastrow zu חזר.
+2b:13.53	עַל	על	HR	-	r	nach	-
+2b:13.54	אֲבֵידָתוֹ	אבדה	HNcfsc/Sp3ms	-	B	seinem verlorenen Gut	-
+2b:14.1	וְהָא	ו/הא	AC/T	-	j	aber jener Fall	-
+2b:14.2	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	den wir gelernt haben	-
+2b:14.8	לִיתְנֵי	תני	AVqi3ms	-	v	er soll lehren	-
+2b:14.9	דְּבָרִים״	דבר	HNcmpa	-	q	Dinge	-
+2b:14.10	הָתָם	התם	AD	-	R	dort	-
+2b:14.11	הָא	הא	APdxfs	-	o	dies	-
+2b:14.12	קָא	קא	AT	-	H	gerade	-
+2b:14.13	מַשְׁמַע	שמע	AVarmsa	-	v	lehrt er	-
+2b:14.14	לַן	ל	AR/Sp1cp	-	i	uns	-
+2b:14.15	דְּדַרְכָּא	ד/דרך	ATr/Ncmsd	-	c	dass es die Art ist	דרכא meint hier den gewöhnlichen Verlauf, also eine typische Folge von übermäßigem Essen oder Trinken. Vgl. Jastrow zu דרכא.
+2b:14.16	דְּמֵיכְלָא	ד/מיכל	ATr/Ncmsd	-	g	des Essens	-
+2b:14.17	יַתִּירָא	יתיר	AAamsd	-	a	übermäßigen	-
+2b:14.18	לְאֵתוֹיֵי	ל/אתי	AR/Vac	-	I	zu führen	-
+2b:14.19	לִידֵי	ל/יד	HR/Ncfdc	-	r	zu	-
+2b:14.20	זִיבָה	זיבה	HNcfsa	-	B	einem Ausfluss	-
+2b:14.21	וְדַרְכָּא	ו/דרך	AC/Ncmsd	-	c	und die Art	דרכא meint hier den gewöhnlichen Verlauf, also eine typische Folge von übermäßigem Essen oder Trinken. Vgl. Jastrow zu דרכא.
+2b:14.22	דְּמִישְׁתְּיָא	ד/משתי	ATr/Ncmsd	-	g	des Trinkens	-
+2b:14.23	יַתִּירָא	יתיר	AAamsd	-	a	übermäßigen	-
+2b:14.24	לְאֵתוֹיֵי	ל/אתי	AR/Vac	-	I	zu führen	-
+2b:14.25	לִידֵי	ל/יד	HR/Ncfdc	-	r	zu	-
+2b:14.26	זִיבָה	זיבה	HNcfsa	-	B	einem Ausfluss	-
+2b:15.1	וְהָא	ו/הא	AC/T	-	j	aber jener Fall	-
+2b:15.2	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	den wir gelernt haben	-
+2b:15.8	לִיתְנֵי	תני	AVqi3ms	-	v	er soll lehren	-
+2b:15.9	דְּבָרִים״	דבר	HNcmpa	-	q	Dinge	-
+2b:15.10	מִשּׁוּם	משום	AR	-	l	weil	-
+2b:15.11	דְּבָעֵינַן	ד/בעי	ATr/Vqrmpa	1cp	p	wir wollen	-
+2b:15.12	מִתְנֵי	תני	AVqc	-	I	lehren	-
+2b:15.13	סֵיפָא	סוף	ANcmsd	-	o	den Schlussteil	-
+2b:15.17	סֵיפָא	סוף	ANcmsd	-	Thema	im Schlussteil	-
+2b:15.18	נָמֵי	נמי	AD	-	d	auch	-
+2b:15.19	נִיתְנֵי	תני	AVqi1cp	-	v	wir könnten lehren	-
+2b:15.20	דָּבָר״	דבר	HNcmsa	-	q	Ding	-
+3a:1.1	הָתָם	התם	AD	-	R	dort	-
+3a:1.2	הָא	הא	APdxfs	-	o	dies	-
+3a:1.3	קָמַשְׁמַע	קא/שמע	AT/Varmsa	-	v	lehrt er	-
+3a:1.4	לַן	ל	AR/Sp1cp	-	i	uns	-
+3a:1.5	דְּדַרְכֵּיהּ	ד/דרך	ATr/Ncmsc/Sp3ms	-	s	dass seine Art	-
+3a:1.6	דְּאֶתְרוֹג	ד/אתרוג	ATr/Ncmsa	-	g	des Etrogs	-
+3a:1.7	כְּיָרָק	כ/ירק	HR/Ncmsa	-	Vergleich	wie Gemüse	-
+3a:1.8	מָה	מה	HPi	-	Vergleich	wie	-
+3a:1.9	יָרָק	ירק	HNcmsa	-	Thema	Gemüse	-
+3a:1.10	דַּרְכּוֹ	דרך	HNcbsc/Sp3ms	-	s	seine Art	-
+3a:1.11	לִיגְדַּל	ל/גדל	HR/Vqc	-	I	zu wachsen	-
+3a:1.12	עַל	על	HR	-	r	mit	-
+3a:1.13	כׇּל	כל	HNcmsc	-	z	jeder Art	-
+3a:1.14	מַיִם	מים	HNcmpa	-	g	Wasser	-
+3a:1.15	וּבִשְׁעַת	ו/ב/שעה	HC/R/Ncfsc	-	D	und zur Zeit	-
+3a:1.16	לְקִיטָתוֹ	לקיטה	HNcfsc/Sp3ms	-	g	seiner Ernte	-
+3a:1.17	עִישּׂוּרוֹ	עשור	HNcmsc/Sp3ms	-	s	seine Verzehntung	Die Ernte bestimmt für Gemüse und Etrog das Jahr der Zehntpflicht. עישורו ist hier ein Substantiv mit Suffix.
+3a:1.18	אַף	אף	HD	-	Vergleich	ebenso	-
+3a:1.19	אֶתְרוֹג	אתרוג	HNcmsa	-	Thema	der Etrog	-
+3a:1.20	דַּרְכּוֹ	דרך	HNcbsc/Sp3ms	-	s	seine Art	-
+3a:1.21	לִיגְדַּל	ל/גדל	HR/Vqc	-	I	zu wachsen	-
+3a:1.22	עַל	על	HR	-	r	mit	-
+3a:1.23	כׇּל	כל	HNcmsc	-	z	jeder Art	-
+3a:1.24	מַיִם	מים	HNcmpa	-	g	Wasser	-
+3a:1.25	וּבִשְׁעַת	ו/ב/שעה	HC/R/Ncfsc	-	D	und zur Zeit	-
+3a:1.26	לְקִיטָתוֹ	לקיטה	HNcfsc/Sp3ms	-	g	seiner Ernte	-
+3a:1.27	עִישּׂוּרוֹ	עשור	HNcmsc/Sp3ms	-	s	seine Verzehntung	Die Ernte bestimmt für Gemüse und Etrog das Jahr der Zehntpflicht. עישורו ist hier ein Substantiv mit Suffix.
+3a:2.1	וְהָא	ו/הא	AC/T	-	j	aber jener Fall	-
+3a:2.2	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	den wir gelernt haben	-
+3a:2.29	נִיתְנֵי	תני	AVqi1cp	-	v	wir könnten lehren	-
+3a:2.30	דְּבָרִים״	דבר	HNcmpa	-	q	Dinge	-
+3a:2.31	וְתוּ	ו/תו	AC/D	-	d	und ferner	-
+3a:2.32	הָא	הא	AT	-	h	jener Fall	-
+3a:2.33	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	den wir gelernt haben	-
+3a:2.43	נִיתְנֵי	תני	AVqi1cp	-	v	wir könnten lehren	-
+3a:2.44	דְּבָרִים״	דבר	HNcmpa	-	q	Dinge	-
+3a:3.1	אֶלָּא	אלא	AC	-	j	vielmehr	-
+3a:3.2	כֹּל	כל	ANcmsc	-	z	überall	-
+3a:3.3	הֵיכָא	היכא	AD	-	R	wo	-
+3a:3.4	דְּאִיכָּא	ד/איכא	ATr/T	-	p	es gibt	-
+3a:3.5	פְּלוּגְתָּא	פלוגתא	ANcfsd	-	s	einen Unterschied	Die Antwort stellt דרכים bei einzelnen Vergleichspunkten dem umfassenden דבר gegenüber.
+3a:3.6	תָּנֵי	תני	AVqrmsa	-	v	lehrt er	-
+3a:3.7	דְּרָכִים״	דרך	HNcbpa	-	q	Wege	Die Antwort stellt דרכים bei einzelnen Vergleichspunkten dem umfassenden דבר gegenüber.
+3a:3.8	וְכֹל	ו/כל	AC/Ncmsc	-	z	und überall	-
+3a:3.9	הֵיכָא	היכא	AD	-	R	wo	-
+3a:3.10	דְּלֵיכָּא	ד/ליכא	ATr/Tn	-	m	es nicht gibt	-
+3a:3.11	פְּלוּגְתָּא	פלוגתא	ANcfsd	-	s	einen Unterschied	-
+3a:3.12	תָּנֵי	תני	AVqrmsa	-	v	lehrt er	-
+3a:3.13	דְּבָרִים״	דבר	HNcmpa	-	q	Dinge	Die Antwort stellt דרכים bei einzelnen Vergleichspunkten dem umfassenden דבר gegenüber.
+3a:3.14	דַּיְקָא	דייק	AVqrfsa	-	p	es passt genau	-
+3a:3.15	נָמֵי	נמי	AD	-	d	auch	-
+3a:3.16	דְּקָתָנֵי	ד/קא/תני	ATr/T/Vqrmsa	-	v	dass er lehrt	-
+3a:3.17	סֵיפָא	סוף	ANcmsd	-	o	den Schlussteil	-
+3a:3.26	שְׁמַע	שמע	AVqv2ms	-	p	schließe	-
+3a:3.27	מִינַּהּ	מן	AR/Sp3fs	-	b	daraus	-
+3a:4.1	מִנְיָינָא	מנין	ANcmsd	-	c	die Zahl	-
+3a:4.2	דְרֵישָׁא	ד/ראש	ATr/Ncmsd	-	g	des Anfangs	-
+3a:4.3	לְמַעוֹטֵי	ל/מעט	AR/Vpc	-	I	um auszuschließen	-
+3a:4.4	מַאי	מאי	APi	-	f	was	-
+3a:4.5	מִנְיָינָא	מנין	ANcmsd	-	c	die Zahl	-
+3a:4.6	דְסֵיפָא	ד/סוף	ATr/Ncmsd	-	g	des Schlussteils	-
+3a:4.7	לְמַעוֹטֵי	ל/מעט	AR/Vpc	-	I	um auszuschließen	-
+3a:4.8	מַאי	מאי	APi	-	f	was	-
+3a:5.1	מִנְיָינָא	מנין	ANcmsd	-	c	die Zahl	-
+3a:5.2	דְרֵישָׁא	ד/ראש	ATr/Ncmsd	-	g	des Anfangs	-
+3a:5.3	לְמַעוֹטֵי	ל/מעט	AR/Vpc	-	I	um auszuschließen	-
+3a:5.4	חוּפָּה	חופה	HNcfsa	-	o	die Aufnahme unter die Chuppa	-
+3a:5.5	וּלְרַב	ו/ל/רב	AC/R/Ncmsa	-	t	und nach Rav	-
+3a:5.6	הוּנָא	הונא	ANp	-	n	Huna	-
+3a:5.7	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+3a:5.8	חוּפָּה	חופה	HNcfsa	-	s	die Chuppa	-
+3a:5.9	קוֹנָה	קנה	HVqrfsa	-	p	bewirkt Erwerb	-
+3a:5.10	מִקַּל	מן/קל	HR/Aamsa	-	b	aus dem Leichteren	קל וחומר bezeichnet den Schluss vom leichteren auf den schwereren Fall.
+3a:5.11	וָחוֹמֶר	ו/חומר	HC/Ncmsa	-	e	und Schwereren	קל וחומר bezeichnet den Schluss vom leichteren auf den schwereren Fall.
+3a:5.12	לְמַעוֹטֵי	ל/מעט	AR/Vpc	-	I	um auszuschließen	-
+3a:5.13	מַאי	מאי	APi	-	f	was	-
+3a:6.1	לְמַעוֹטֵי	ל/מעט	AR/Vpc	-	I	um auszuschließen	-
+3a:6.2	חֲלִיפִין	חליפין	HNcmpa	-	o	Tausch	-
+3a:6.3	סָלְקָא	סלק	AVqrfsa	-	p	steigt auf	-
+3a:6.4	דַּעְתָּךְ	דעת	ANcfsc/Sp2ms	-	s	dein Gedanke	-
+3a:6.5	אָמֵינָא	אמר	AVqrmsa	1cs	v	ich hätte gesagt	-
+3a:6.6	הוֹאִיל	הואיל	AC	-	l	da	-
+3a:6.7	וְגָמַר	ו/גמר	AC/Vqp3ms	-	p	und er ableitete	-
+3a:6.8	קִיחָה״	קיחה	HNcfsa	-	q	Nehmen	-
+3a:6.9	קִיחָה״	קיחה	HNcfsa	-	q	Nehmen	-
+3a:6.10	מִשְּׂדֵה	מן/שדה	HR/Ncmsc	-	c	vom Feld	-
+3a:6.11	עֶפְרוֹן	עפרון	HNp	-	g	Efrons	-
+3a:6.12	מָה	מה	HPi	-	Vergleich	wie	-
+3a:6.13	שָׂדֶה	שדה	HNcbsa	-	s	ein Feld	-
+3a:6.14	מִקַּנְיָא	קני	AVtrfsa	-	p	erworben wird	Beide Formen stehen in einer erwogenen Analogie zum Feldkauf. Die Gemara verwirft den Tausch als Verlobungsakt.
+3a:6.15	בַּחֲלִיפִין	ב/חליפין	HR/Ncmpa	-	b	durch Tausch	-
+3a:6.16	אַף	אף	HD	-	Vergleich	ebenso	-
+3a:6.17	אִשָּׁה	אשה	HNcfsa	-	s	eine Frau	-
+3a:6.18	נָמֵי	נמי	AD	-	d	auch	-
+3a:6.19	מִקַּנְיָא	קני	AVtrfsa	-	p	erworben wird	Beide Formen stehen in einer erwogenen Analogie zum Feldkauf. Die Gemara verwirft den Tausch als Verlobungsakt.
+3a:6.20	בַּחֲלִיפִין	ב/חליפין	HR/Ncmpa	-	b	durch Tausch	-
+3a:6.21	קָמַשְׁמַע	קא/שמע	AT/Varmsa	-	v	er lehrt	-
+3a:6.22	לַן	ל	AR/Sp1cp	-	i	uns	-
+3a:7.1	וְאֵימָא	ו/אמר	AC/Vqv2ms	-	v	und sage	-
+3a:7.2	הָכִי	הכי	AD	-	d	so	-
+3a:7.3	נָמֵי	נמי	AD	-	d	auch	-
+3a:7.4	חֲלִיפִין	חליפין	HNcmpa	-	s	Tauschgeschäfte	-
+3a:7.5	אִיתַנְהוּ	אית	AT/Sp3mp	-	p	gibt es	-
+3a:7.6	בְּפָחוֹת	ב/פחות	HR/Aamsa	-	b	mit weniger	-
+3a:7.7	מִשָּׁוֶה	מן/שוה	HR/Aamsc	-	Vergleich	als dem Wert	-
+3a:7.8	פְּרוּטָה	פרוטה	HNcfsa	-	g	einer Peruta	-
+3a:7.9	וְאִשָּׁה	ו/אשה	HC/Ncfsa	-	s	und eine Frau	Das Subjekt אשה steht vor dem Blattwechsel. Im Gegensatz zu מיקניא auf 3a hat מקניא hier ein Objekt, נפשה.
+3a:7.10	בְּפָחוֹת	ב/פחות	HR/Aamsa	-	b	mit weniger	-
+3a:7.11	מִשָּׁוֶה	מן/שוה	HR/Aamsc	-	Vergleich	als dem Wert	-
+3a:7.12	פְּרוּטָה	פרוטה	HNcfsa	-	g	einer Peruta	-
+3b:1.1	לָא	לא	ATn	-	m	nicht	-
+3b:1.2	מַקְנְיָא	קני	AVarfsa	-	p	sie überträgt	Das Subjekt אשה steht vor dem Blattwechsel. Im Gegensatz zu מיקניא auf 3a hat מקניא hier ein Objekt, נפשה.
+3b:1.3	נַפְשַׁהּ	נפש	ANcfsc/Sp3fs	-	o	sich selbst	Das Subjekt אשה steht vor dem Blattwechsel. Im Gegensatz zu מיקניא auf 3a hat מקניא hier ein Objekt, נפשה.
+5b:1.11	הֶקְדֵּשׁוֹת	הקדש	HNcmpa	-	o	geweihte Güter	Die Mehrzahl הקדשות bezeichnet Dinge, die durch Zahlung ausgelöst werden können.
+5b:3.17	וּבִיאָה	ו/ביאה	HC/Ncfsa	-	s	und Geschlechtsverkehr	-
+8a:23.8	הִתְקַדְּשִׁי	קדש	HVtv2fs	-	p	verlobe dich	-
+8a:23.9	לִי	ל	HR/Sp1cs	-	b	mit mir	-
+8a:23.10	בְּמָנֶה״	ב/מנה	HR/Ncmsa	-	b	für eine Mine	-
+8a:23.11	וְהִנִּיחַ	ו/נוח	HC/Vhp3ms	-	p	und er hinterlegte	-
+8a:23.12	לָהּ	ל	HR/Sp3fs	-	i	ihr	-
+8a:23.13	מַשְׁכּוֹן	משכון	HNcmsa	-	o	ein Pfand	-
+8a:23.14	עֲלֵיהֶ	על	HR/Sp3mp	-	b	für sie	Die Vorlage ergänzt das Schlussmem in עליהֶ[ם]. Der Plural verweist auf den genannten Geldbetrag.
+8a:23.15	ם	ם	HT	-	U	Ende des Pluralsuffixes	Die Vorlage ergänzt das Schlussmem in עליהֶ[ם]. Der Plural verweist auf den genannten Geldbetrag.
+8a:23.16	אֵינָהּ	אין	HTn/Sp3fs	-	m	sie ist nicht	-
+8a:23.17	מְקוּדֶּשֶׁת	קדש	HVPrfsa	-	y	verlobt	-
+8b:9.17	עִילָּ	על	AR/Sp3mp	-	b	auf sie	Die drei Positionen ergeben עילוייהו. Die Frau verlässt sich auf die beiden Väter. Das Waw ist in der Vorlage ergänzt.
+8b:9.18	וַ	ו	AT	-	U	ergänzter Wortteil	Die drei Positionen ergeben עילוייהו. Die Frau verlässt sich auf die beiden Väter. Das Waw ist in der Vorlage ergänzt.
+8b:9.19	יְהוּ	יהו	AT	-	U	Rest des Suffixes	Die drei Positionen ergeben עילוייהו. Die Frau verlässt sich auf die beiden Väter. Das Waw ist in der Vorlage ergänzt.
+9a:1.17	מִיקַּדְּשַׁתְּ	קדש	AVtrfsa	2fs	p	verlobst du dich	Die Frage nach der Verlobung richtet sich an die Frau. Die Endung des Partizips bezeichnet die zweite Person feminin.
+9a:1.18	לִי״	ל	AR/Sp1cs	-	b	mit mir	-
+9a:2.22	מִיקַּדְּשַׁתְּ	קדש	AVtrfsa	2fs	p	verlobst du dich	Die Frage nach der Verlobung richtet sich an die Frau. Die Endung des Partizips bezeichnet die zweite Person feminin.
+9a:2.23	לִי״	ל	AR/Sp1cs	-	b	mit mir	-
+9a:3.21	מִיקַּדְּשַׁתְּ	קדש	AVtrfsa	2fs	p	verlobst du dich	Die Frage nach der Verlobung richtet sich an die Frau. Die Endung des Partizips bezeichnet die zweite Person feminin.
+9a:3.22	לִי״	ל	AR/Sp1cs	-	b	mit mir	-
+10b:5.5	בִּיאָתָהּ	ביאה	HNcfsc/Sp3fs	-	s	der Verkehr mit ihr	Im Vergleich mit der kanaanäischen Magd ist ביאתה jeweils Subjekt zu מאכילתה. Die Frage betrifft das Recht auf den Genuss der Hebe.
+10b:5.12	שֶׁבִּיאָתָהּ	ש/ביאה	HTr/Ncfsc/Sp3fs	-	s	bei der der Verkehr mit ihr	Im Vergleich mit der kanaanäischen Magd ist ביאתה jeweils Subjekt zu מאכילתה. Die Frage betrifft das Recht auf den Genuss der Hebe.
+10b:10.8	בִּיאָתָהּ	ביאה	HNcfsc/Sp3fs	-	s	der Verkehr mit ihr	Im Vergleich mit der kanaanäischen Magd ist ביאתה jeweils Subjekt zu מאכילתה. Die Frage betrifft das Recht auf den Genuss der Hebe.
+10b:10.20	שֶׁבִּיאָתָהּ	ש/ביאה	HTr/Ncfsc/Sp3fs	-	s	bei der der Verkehr mit ihr	Im Vergleich mit der kanaanäischen Magd ist ביאתה jeweils Subjekt zu מאכילתה. Die Frage betrifft das Recht auf den Genuss der Hebe.
+10b:15.5	בִּיאָתָהּ	ביאה	HNcfsc/Sp3fs	-	s	der Verkehr mit ihr	Im Vergleich mit der kanaanäischen Magd ist ביאתה jeweils Subjekt zu מאכילתה. Die Frage betrifft das Recht auf den Genuss der Hebe.
+10b:15.15	שֶׁבִּיאָתָהּ	ש/ביאה	HTr/Ncfsc/Sp3fs	-	s	bei der der Verkehr mit ihr	Im Vergleich mit der kanaanäischen Magd ist ביאתה jeweils Subjekt zu מאכילתה. Die Frage betrifft das Recht auf den Genuss der Hebe.
+12a:1.32	מָצְיָ	מצי	AVqrfsa	-	H	sie kann	Zusammen מציא. Der feminine Bezug ergibt sich aus der Möglichkeit der Magd, den Restpreis durch Abzug zu verringern.
+12a:1.33	א	א	AT	-	U	ergänztes Alef	Zusammen מציא. Der feminine Bezug ergibt sich aus der Möglichkeit der Magd, den Restpreis durch Abzug zu verringern.
+12a:1.34	מְיגָרְעָא	גרע	AVprfsa	-	p	abziehen	-
+13a:4.22	מִיקַּדְּשַׁתְּ	קדש	AVtrfsa	2fs	p	verlobst du dich	Die Frage nach der Verlobung richtet sich an die Frau. Die Endung des Partizips bezeichnet die zweite Person feminin.
+13a:4.23	לִי	ל	AR/Sp1cs	-	b	mit mir	-
+13a:9.4	דְּקִדְּשָׁהּ	ד/קדש	ATr/Vpp3ms/Sp3fs	-	p	dass er sie verlobte	-
+14a:12.4	הַגּוֹרָל	ה/גורל	HTd/Ncmsa	-	s	das Los	-
+14a:12.5	עוֹשֶׂה	עשה	HVqrmsa	-	p	bestimmt	-
+14a:12.6	חַטָּאת	חטאת	HNcfsa	-	y	zum Sündopfer	-
+14a:12.7	וְאֵין	ו/אין	HC/Tn	-	m	und nicht	-
+14a:12.8	הַשֵּׁם	ה/שם	HTd/Ncmsa	-	s	die Benennung	השם ist im Gegensatz zum Los die ausdrückliche Bestimmung des Opfertiers durch Worte.
+14a:12.9	עוֹשֶׂה	עשה	HVqrmsa	-	p	bestimmt	-
+14a:12.10	חַטָּאת	חטאת	HNcfsa	-	y	zum Sündopfer	-
+14a:13.1	שֶׁיָּכוֹל	ש/יכל	HTr/Vqrmsa	-	H	man könnte meinen	-
+14a:13.2	וַהֲלֹא	ו/ה/לא	HC/Ti/Tn	-	f	und ist nicht	-
+14a:13.3	דִּין	דין	HNcmsa	-	y	folgerichtig	-
+14a:13.4	הוּא	הוא	HPp3ms	-	s	es	-
+14a:13.5	וּמָה	ו/מה	HC/Pi	-	Vergleich	wenn schon	-
+14a:13.6	בִּמְקוֹם	ב/מקום	HR/Ncmsa	-	R	an einer Stelle	-
+14a:13.7	שֶׁלֹּא	ש/לא	HTr/Tn	-	m	wo nicht	-
+14a:13.8	קִידֵּשׁ	קדש	HVpp3ms	-	p	weihte	קדש meint hier die Weihe eines Opfertiers. Der Satz erwägt, ob die Benennung dieselbe Wirkung hat wie das Los.
+14a:13.9	הַגּוֹרָל	ה/גורל	HTd/Ncmsa	-	s	das Los	-
+14a:13.10	קִידֵּשׁ	קדש	HVpp3ms	-	p	weihte	קדש meint hier die Weihe eines Opfertiers. Der Satz erwägt, ob die Benennung dieselbe Wirkung hat wie das Los.
+14a:13.11	הַשֵּׁם	ה/שם	HTd/Ncmsa	-	s	die Benennung	-
+14a:13.12	מְקוֹם	מקום	HNcmsa	-	R	an einer Stelle	-
+14a:13.13	שֶׁקִּידֵּשׁ	ש/קדש	HTr/Vpp3ms	-	p	wo weihte	קדש meint hier die Weihe eines Opfertiers. Der Satz erwägt, ob die Benennung dieselbe Wirkung hat wie das Los.
+14a:13.14	הַגּוֹרָל	ה/גורל	HTd/Ncmsa	-	s	das Los	-
+14a:13.15	אֵינוֹ	אין	HTn/Sp3ms	-	f	ist es nicht	-
+14a:13.16	דִּין	דין	HNcmsa	-	y	folgerichtig	-
+14a:13.17	שֶׁיְּקַדֵּשׁ	ש/קדש	HTr/Vpi3ms	-	p	dass weiht	קדש meint hier die Weihe eines Opfertiers. Der Satz erwägt, ob die Benennung dieselbe Wirkung hat wie das Los.
+14a:13.18	הַשֵּׁם	ה/שם	HTd/Ncmsa	-	s	die Benennung	-
+14a:14.5	הַגּוֹרָל	ה/גורל	HTd/Ncmsa	-	s	das Los	-
+14a:14.6	עוֹשֶׂה	עשה	HVqrmsa	-	p	bestimmt	-
+14a:14.7	חַטָּאת	חטאת	HNcfsa	-	y	zum Sündopfer	-
+14a:14.8	וְאֵין	ו/אין	HC/Tn	-	m	und nicht	-
+14a:14.9	הַשֵּׁם	ה/שם	HTd/Ncmsa	-	s	die Benennung	השם ist im Gegensatz zum Los die ausdrückliche Bestimmung des Opfertiers durch Worte.
+14a:14.10	עוֹשֶׂה	עשה	HVqrmsa	-	p	bestimmt	-
+14a:14.11	חַטָּאת	חטאת	HNcfsa	-	y	zum Sündopfer	-
+16a:11.9	שֶׁמְּגָרַעַ	ש/גרע	HTr/Vprfsa	-	p	dass sie abzieht	Erst das ergänzte Taw vervollständigt das feminine Partizip שמגרעת.
+16a:11.10	ת	ת	HT	-	U	ergänztes Taw	Erst das ergänzte Taw vervollständigt das feminine Partizip שמגרעת.
+16a:11.11	פִּדְיוֹנָהּ	פדיון	HNcmsc/Sp3fs	-	o	ihren Auslösungspreis	-
+16b:5.11	לָהּ	ל	HR/Sp3fs	-	b	für sie	לָהּ(ם) bietet die Einzahl passend zu מיתת אדון. Der Bezug der eingeklammerten Pluralvariante bleibt offen.
+16b:5.12	ם	ם	HT	-	U	eingeklammertes Mem	לָהּ(ם) bietet die Einzahl passend zu מיתת אדון. Der Bezug der eingeklammerten Pluralvariante bleibt offen.
+21a:10.8	דִּכְתִיבָ	ד/כתב	ATr/Vqsfsa	-	y	dass sie geschrieben steht	Beide Formen von כתיבא beziehen sich auf גאולה, Auslösung. Das abschließende Alef ist jeweils ergänzt.
+21a:10.9	א	א	AT	-	U	ergänztes Alef	Beide Formen von כתיבא beziehen sich auf גאולה, Auslösung. Das abschließende Alef ist jeweils ergänzt.
+21a:10.12	כְּתִיבָ	כתב	AVqsfsa	-	y	geschrieben steht	Beide Formen von כתיבא beziehen sich auf גאולה, Auslösung. Das abschließende Alef ist jeweils ergänzt.
+21a:10.13	א	א	AT	-	U	ergänztes Alef	Beide Formen von כתיבא beziehen sich auf גאולה, Auslösung. Das abschließende Alef ist jeweils ergänzt.
+25a:11.8	וְתַנְיַ	ו/תני	AC/Vqp3ms/Sp3fs	-	v	und er lehrte sie	Das He ergänzt den Rückverweis auf die Lehre Ben Asais.
+25a:11.9	הּ	ה	AT	-	U	ergänztes Suffix	Das He ergänzt den Rückverweis auf die Lehre Ben Asais.
+25a:19.1	נְהִי	נהי	AVqi3ms	-	j	zugestanden	-
+25a:19.2	דְּבִיאַת	ד/ביאה	ATr/Ncfsc	-	c	dass das Eindringen	ביאת מים bedeutet hier das tatsächliche Eindringen von Wasser beim Untertauchen. Hinreichend ist die Zugänglichkeit für Wasser.
+25a:19.3	מַיִם	מים	HNcmpa	-	g	von Wasser	-
+25a:19.4	לָא	לא	ATn	-	m	nicht	-
+25a:19.5	בָּעֵינַן	בעי	AVqrmpa	1cp	p	wir verlangen	-
+25a:19.6	מְקוֹם	מקום	HNcmsa	-	o	einen Ort	-
+25a:19.7	הָרָאוּי	ה/ראוי	HTd/Aamsa	-	a	der geeignet ist	-
+25a:19.8	לָבוֹא	ל/בוא	HR/Vqc	-	I	einzudringen	ביאת מים bedeutet hier das tatsächliche Eindringen von Wasser beim Untertauchen. Hinreichend ist die Zugänglichkeit für Wasser.
+25a:19.9	בּוֹ	ב	HR/Sp3ms	-	R	in ihn	-
+25a:19.10	מַיִם	מים	HNcmpa	-	s	Wasser	-
+25a:19.11	בָּעֵינַן	בעי	AVqrmpa	1cp	p	wir verlangen	-
+27a:12.19	הֶקְדֵּשׁוֹת	הקדש	HNcmpa	-	o	geweihte Güter	Die Mehrzahl הקדשות bezeichnet Dinge, die durch Zahlung ausgelöst werden können.
+28b:6.2	דִשְׁכִיחָ	ד/שכח	ATr/Vqsfsa	-	a	die häufig ist	שכיחא bezieht sich jeweils auf מילתא. Beim zweiten Vorkommen wird die Häufigkeit verneint.
+28b:6.3	א	א	AT	-	U	ergänztes Alef	שכיחא bezieht sich jeweils auf מילתא. Beim zweiten Vorkommen wird die Häufigkeit verneint.
+28b:6.9	שְׁכִיחָ	שכח	AVqsfsa	-	a	häufig ist	שכיחא bezieht sich jeweils auf מילתא. Beim zweiten Vorkommen wird die Häufigkeit verneint.
+28b:6.10	א	א	AT	-	U	ergänztes Alef	שכיחא bezieht sich jeweils auf מילתא. Beim zweiten Vorkommen wird die Häufigkeit verneint.
+30b:10.14	וְ	ו	AC	-	k	und	Die Vorlage ergänzt Nun in ו[נ]לבשיה. Die Lesung der ersten Person Plural folgt der parallelen Form ונכסייה.
+30b:10.15	נַ	נ	AT	-	U	ergänztes Präfix	Die Vorlage ergänzt Nun in ו[נ]לבשיה. Die Lesung der ersten Person Plural folgt der parallelen Form ונכסייה.
+30b:10.16	לְבְּשַׁיהּ	לבש	AVai1cp/Sp3fs	-	p	wir kleiden sie	Die Vorlage ergänzt Nun in ו[נ]לבשיה. Die Lesung der ersten Person Plural folgt der parallelen Form ונכסייה.
+30b:10.17	וּנְכַסְּיַיהּ	ו/כסי	AC/Vpi1cp/Sp3fs	-	p	und wir bedecken sie	Die Vorlage ergänzt Nun in ו[נ]לבשיה. Die Lesung der ersten Person Plural folgt der parallelen Form ונכסייה.
+30b:10.18	כִּי	כי	AC	-	l	damit	-
+30b:10.19	הֵיכִי	היכי	AD	-	F	so	-
+30b:10.20	דִּ	ד	ATr	-	l	dass	ד[ל]קפצו verteilt sich auf drei Positionen. Das ergänzte Lamed kennzeichnet die angestrebte Folge.
+30b:10.21	לְ	ל	AT	-	U	ergänztes Präfix	ד[ל]קפצו verteilt sich auf drei Positionen. Das ergänzte Lamed kennzeichnet die angestrebte Folge.
+30b:10.22	קִפְצוּ	קפץ	AVqi3mp	-	p	sich bewerben	ד[ל]קפצו verteilt sich auf drei Positionen. Das ergänzte Lamed kennzeichnet die angestrebte Folge.
+30b:10.23	עֲלַהּ	על	AR/Sp3fs	-	b	um sie	-
+30b:10.24	אִינָשֵׁי	אנש	ANcmpa	-	s	Männer	-
+34a:8.9	לְמַעַן	למען	HC	-	l	damit	-
+34a:8.10	יִרְבּוּ	רבה	HVqi3mp	-	p	sich mehren	-
+34a:8.11	יְמֵיכֶם״	יום	HNcmpc/Sp2mp	-	s	eure Tage	-
+35a:5.16	לְמַעַן	למען	HC	-	l	damit	-
+35a:5.17	תִּהְיֶה	היה	HVqi3fs	-	K	sei	-
+35a:5.18	תּוֹרַת	תורה	HNcfsc	-	c	die Weisung	-
+35a:5.19	ה׳	יהוה	HNp	-	g	des Herrn	-
+35a:5.20	בְּפִיךָ״	ב/פה	HR/Ncmsc/Sp2ms	-	R	in deinem Mund	-
+37b:5.6	וְנֶאֶמְרוּ	ו/אמר	HC/VNp3cp	-	v	und erwähnt wurden	-
+37b:5.7	בִּיאוֹת	ביאה	HNcfpa	-	s	Aussagen über den Einzug	ביאות fasst die Formulierungen über den Einzug ins Land zusammen. Die Frage betrifft den Zeitpunkt nach Eroberung und Ansiedlung.
+37b:5.8	בַּתּוֹרָה	ב/תורה	HRd/Ncfsa	-	R	in der Tora	-
+37b:5.9	סְתָם	סתם	HD	-	d	ohne nähere Bestimmung	-
+37b:10.27	תִּיבְּעֵי	בעי	AVqi3fs	-	p	sie könnte erfordern	-
+37b:10.28	קִידּוּשׁ	קידוש	HNcmsa	-	o	ausdrückliche Heiligung	Es geht um die Festsetzung des heiligen Tages wie bei den Festen. Die Gemara verwirft diese Voraussetzung für den Schabbat.
+37b:10.29	כִּי	כי	AR	-	Vergleich	wie	-
+37b:10.30	מוֹעֲדוֹת	מועד	HNcmpa	-	B	Festtage	-
+39b:7.24	לְמַעַן	למען	HC	-	l	damit	-
+39b:7.25	יַאֲרִיכֻן	ארך	HVhi3mp	-	p	lange währen	-
+39b:7.26	יָמֶיךָ	יום	HNcmpc/Sp2ms	-	s	deine Tage	-
+39b:7.27	וּלְמַעַן	ו/למען	HC/C	-	l	und damit	-
+39b:7.28	יִיטַב	יטב	HVqi3ms	-	p	es gut geht	-
+39b:7.29	לָךְ״	ל	HR/Sp2ms	-	i	dir	-
+39b:7.33	לְמַעַן	למען	HC	-	l	damit	-
+39b:7.34	יִיטַב	יטב	HVqi3ms	-	p	es gut geht	-
+39b:7.35	לָךְ	ל	HR/Sp2ms	-	i	dir	-
+39b:7.36	וְהַאֲרַכְתָּ	ו/ארך	HC/Vhp2ms	-	p	und du verlängerst	-
+39b:7.37	יָמִים״	יום	HNcmpa	-	o	die Tage	-
+39b:8.32	לְמַעַן	למען	HC	-	l	damit	Die Verheißungen aus Segment 7 werden hier auf die kommende Welt bezogen.
+39b:8.33	יִיטַב	יטב	HVqi3ms	-	p	es gut geht	-
+39b:8.34	לָךְ״	ל	HR/Sp2ms	-	i	dir	-
+39b:8.35	לְעוֹלָם	ל/עולם	HR/Ncmsa	-	b	in der Welt	-
+39b:8.36	שֶׁכּוּלּוֹ	ש/כל	HTr/Ncmsc/Sp3ms	-	s	die ganz	-
+39b:8.37	טוֹב	טוב	HAamsa	-	y	gut ist	-
+39b:8.38	וּלְמַעַן	ו/למען	HC/C	-	l	und damit	Die Verheißungen aus Segment 7 werden hier auf die kommende Welt bezogen.
+39b:8.39	יַאֲרִיכֻן	ארך	HVhi3mp	-	p	lange währen	-
+39b:8.40	יָמֶיךָ״	יום	HNcmpc/Sp2ms	-	s	deine Tage	-
+39b:8.41	לְעוֹלָם	ל/עולם	HR/Ncmsa	-	b	in der Welt	-
+39b:8.42	שֶׁכּוּלּוֹ	ש/כל	HTr/Ncmsc/Sp3ms	-	s	die ganz	-
+39b:8.43	אָרוֹךְ	ארוך	HAamsa	-	y	lang ist	-
+39b:10.7	לְמַעַן	למען	HC	-	l	um	למען leitet im Zitat aus Ez 14,5 eine Infinitivkonstruktion ein.
+39b:10.8	תְּפֹשׂ	תפש	HVqc	-	I	zu ergreifen	-
+39b:10.9	אֶת	את	HTo	-	O	Objektzeichen	-
+39b:10.10	בֵּית	בית	HNcmsc	-	c	das Haus	-
+39b:10.11	יִשְׂרָאֵל	ישראל	HNp	-	g	Israel	-
+39b:10.12	בְּלִבָּם״	ב/לב	HR/Ncmsc/Sp3mp	-	b	an ihrem Herzen	-
+40a:5.5	לְמַעַן	למען	HC	-	l	damit	-
+40a:5.6	יַאֲרִיכֻן	ארך	HVhi3mp	-	p	lange währen	-
+40a:5.7	יָמֶיךָ	יום	HNcmpc/Sp2ms	-	s	deine Tage	-
+40a:5.8	וּלְמַעַן	ו/למען	HC/C	-	l	und damit	-
+40a:5.9	יִיטַב	יטב	HVqi3ms	-	p	es gut geht	-
+40a:5.10	לָךְ״	ל	HR/Sp2ms	-	i	dir	-
+40a:7.5	לְמַעַן	למען	HC	-	l	damit	-
+40a:7.6	יִיטַב	יטב	HVqi3ms	-	p	es gut geht	-
+40a:7.7	לָךְ	ל	HR/Sp2ms	-	i	dir	-
+40a:7.8	וְהַאֲרַכְתָּ	ו/ארך	HC/Vhp2ms	-	p	und du verlängerst	-
+40a:7.9	יָמִים״	יום	HNcmpa	-	o	die Tage	-
+40a:14.4	לְמַעַן	למען	HC	-	l	um	למען leitet im Zitat aus Ez 14,5 eine Infinitivkonstruktion ein.
+40a:14.5	תְּפֹשׂ	תפש	HVqc	-	I	zu ergreifen	-
+40a:14.6	אֶת	את	HTo	-	O	Objektzeichen	-
+40a:14.7	בֵּית	בית	HNcmsc	-	c	das Haus	-
+40a:14.8	יִשְׂרָאֵל	ישראל	HNp	-	g	Israel	-
+40a:14.9	בְּלִבָּם״	ב/לב	HR/Ncmsc/Sp3mp	-	b	an ihrem Herzen	-
+42b:8.6	שָׁלִיחַ	שליח	HNcmsa	-	s	der Beauftragte	-
+42b:8.7	מָעַל	מעל	HVqp3ms	-	p	vergriff sich an Heiligem	מָעַל ist hier ein Verb. Wer für das Vergehen haftet, hängt von der Ausführung des Auftrags ab.
+42b:8.10	בַּעַל	בעל	HNcmsc	-	c	der Herr	-
+42b:8.11	הַבַּיִת	ה/בית	HTd/Ncmsa	-	g	des Hauses	-
+42b:8.12	מָעַל	מעל	HVqp3ms	-	p	vergriff sich an Heiligem	מָעַל ist hier ein Verb. Wer für das Vergehen haftet, hängt von der Ausführung des Auftrags ab.
+44a:15.20	אֲנָא	אנא	APp1cs	-	s	ich	-
+44a:15.21	לָא	לא	ATn	-	m	nicht	-
+44a:15.22	עֲיַילִ	עלל	AVqp1cs	-	p	ich trat ein	Das Jod ergänzt die erste Person. אנא stützt diese Lesung.
+44a:15.23	י	י	AT	-	U	ergänztes Jod	Das Jod ergänzt die erste Person. אנא stützt diese Lesung.
+47b:10.41	וּבִמְקַדֵּשׁ	ו/ב/קדש	HC/R/Vprmsa	-	Thema	und bei dem, der sich verlobt	-
+47b:10.42	בְּמִלְוָה	ב/מלוה	HR/Ncfsa	-	b	mittels einer Darlehensforderung	-
+48a:6.18	וּבִמְקַדֵּשׁ	ו/ב/קדש	HC/R/Vprmsa	-	Thema	und bei dem, der sich verlobt	-
+48a:6.19	בְּמִלְוָה	ב/מלוה	HR/Ncfsa	-	b	mittels einer Darlehensforderung	-
+48b:2.10	וּמְקַדֵּשׁ	ו/קדש	HC/Vprmsa	-	Thema	und wer sich verlobt	-
+48b:2.11	בְּמִלְוָה	ב/מלוה	HR/Ncfsa	-	b	mittels einer Darlehensforderung	-
+48b:3.16	וּמְקַדֵּשׁ	ו/קדש	HC/Vprmsa	-	Thema	und wer sich verlobt	-
+48b:3.17	בְּמִלְוָה	ב/מלוה	HR/Ncfsa	-	b	mittels einer Darlehensforderung	-
+50a:14.14	מְמַלְּ	מלל	AVprmpa	-	v	sie reden	Die drei Positionen von ממל[ל]י bilden jeweils ein Partizip im Plural. Nur das erste Vorkommen wird verneint.
+50a:14.15	לִ	ל	AT	-	U	ergänzter Wortteil	Die drei Positionen von ממל[ל]י bilden jeweils ein Partizip im Plural. Nur das erste Vorkommen wird verneint.
+50a:14.16	י	י	AT	-	U	Pluralendung	Die drei Positionen von ממל[ל]י bilden jeweils ein Partizip im Plural. Nur das erste Vorkommen wird verneint.
+50a:14.17	מִילֵּי	מלה	ANcfpa	-	o	Worte	-
+50a:14.23	מְמַלְּ	מלל	AVprmpa	-	v	sie reden	Die drei Positionen von ממל[ל]י bilden jeweils ein Partizip im Plural. Nur das erste Vorkommen wird verneint.
+50a:14.24	לִ	ל	AT	-	U	ergänzter Wortteil	Die drei Positionen von ממל[ל]י bilden jeweils ein Partizip im Plural. Nur das erste Vorkommen wird verneint.
+50a:14.25	י	י	AT	-	U	Pluralendung	Die drei Positionen von ממל[ל]י bilden jeweils ein Partizip im Plural. Nur das erste Vorkommen wird verneint.
+50a:14.26	מִילֵּי	מלה	ANcfpa	-	o	Worte	-
+52b:2.19	מִיקַּדְּשַׁתְּ	קדש	AVtrfsa	2fs	p	du wirst verlobt	Hier folgt die Erklärung des Mannes auf die Übergabe fremden Geldes. Die Form allein entscheidet nicht über die Gültigkeit.
+52b:2.20	לִי	ל	AR/Sp1cs	-	b	mit mir	-
+52b:10.9	וּמָעֲלָה	ו/מעל	HC/Vqp3fs	-	p	und sie begeht	In Lev 5,21 folgen auf das Verb ומעלה das stammverwandte Substantiv מַעַל und die Ergänzung בה׳. Vgl. das Verb מָעַל in 42b.
+52b:10.10	מַעַל	מעל	HNcmsa	-	o	eine Veruntreuung	In Lev 5,21 folgen auf das Verb ומעלה das stammverwandte Substantiv מַעַל und die Ergänzung בה׳. Vgl. das Verb מָעַל in 42b.
+52b:10.11	בַּה׳״	ב/יהוה	HR/Np	-	b	am Herrn	-
+58a:5.6	פָּלְגָאָ	פלגאה	ANcmsd	-	s	der Streitlustige	Das ergänzte He ergibt פלגאה. Levy zu פלגאה nennt Mar Jehuda. Die genaue Nuance von אוקמינכו bleibt unsicher.
+58a:5.7	ה	ה	AT	-	U	ergänztes He	Das ergänzte He ergibt פלגאה. Levy zu פלגאה nennt Mar Jehuda. Die genaue Nuance von אוקמינכו bleibt unsicher.
+58a:5.8	אוֹקְמִינְכוּ	קום	AVap3ms/Sp2mp	-	p	er brachte euch zum Stehen	Das ergänzte He ergibt פלגאה. Levy zu פלגאה nennt Mar Jehuda. Die genaue Nuance von אוקמינכו bleibt unsicher.
+58b:9.10	בִּשְׂכַר	ב/שכר	HR/Ncmsc	-	c	beim Lohn für	-
+58b:9.11	הַזָּאָה	הזאה	HNcfsa	-	g	die Besprengung	-
+58b:9.12	וְקִידּוּשׁ	ו/קידוש	HC/Ncmsa	-	g	und die Bereitung des Reinigungswassers	קידוש meint hier die Zugabe der Asche zum Wasser. Der Ausdruck steht neben הזאה, der Besprengung.
+60b:13.14	קָאָמְרָ	קא/אמר	AT/Vqrfsa	-	v	sie sagt	Das ergänzte He in קאמרה markiert die Sprecherin.
+60b:13.15	ה	ה	AT	-	U	ergänztes He	Das ergänzte He in קאמרה markiert die Sprecherin.
+65a:23.7	עֵדֵי	עד	HNcmpc	-	c	Zeugen	-
+65a:23.8	יִחוּד	יחוד	HNcmsa	-	g	des Alleinseins	-
+65a:23.9	וְלֵיכָּא	ו/ליכא	AC/Tn	-	m	und es gibt keine	-
+65a:23.10	עֵדֵי	עד	HNcmpc	-	c	Zeugen	-
+65a:23.11	בִיאָה	ביאה	HNcfsa	-	g	des Geschlechtsverkehrs	Die Diskussion unterscheidet Zeugen des bloßen Alleinseins und Zeugen des Geschlechtsverkehrs.
+65b:1.8	עֵדֵי	עד	HNcmpc	-	c	Zeugen	-
+65b:1.9	בִיאָה	ביאה	HNcfsa	-	g	des Geschlechtsverkehrs	Die Diskussion unterscheidet Zeugen des bloßen Alleinseins und Zeugen des Geschlechtsverkehrs.
+65b:1.20	עֵדֵי	עד	HNcmpc	-	c	Zeugen	-
+65b:1.21	בִיאָה	ביאה	HNcfsa	-	g	des Geschlechtsverkehrs	Die Diskussion unterscheidet Zeugen des bloßen Alleinseins und Zeugen des Geschlechtsverkehrs.
+65b:1.35	עֵדֵי	עד	HNcmpc	-	c	Zeugen	-
+65b:1.36	בִיאָה	ביאה	HNcfsa	-	g	des Geschlechtsverkehrs	Die Diskussion unterscheidet Zeugen des bloßen Alleinseins und Zeugen des Geschlechtsverkehrs.
+65b:4.13	מָצְיָ	מצי	AVqrfsa	-	H	sie kann	מציא ist die feminine Form. Es folgt die Aussage der Frau über die beiden Männer.
+65b:4.14	א	א	AT	-	U	ergänztes Alef	מציא ist die feminine Form. Es folgt die Aussage der Frau über die beiden Männer.
+69b:15.14	יֹאכְל	אכל	HVqi3mp	-	p	sie sollen essen	Das ergänzte Waw vervollständigt die Pluralform יאכלו, die schon in Wort 7 ungeteilt steht.
+69b:15.15	וּ	ו	HT	-	U	ergänztes Waw	Das ergänzte Waw vervollständigt die Pluralform יאכלו, die schon in Wort 7 ungeteilt steht.
+70a:12.18	לְ	ל	AR	-	U	eingeklammertes Lamed	Die Vorlage setzt ל in Klammern. Ohne ל kann der Diener Rav Jehudas Subjekt von שקיל sein. Die Konstruktion bleibt offen.
+70a:12.19	שַׁמָּעֵיהּ	שמע	ANcmsc/Sp3ms	-	U	sein Diener	Die Vorlage setzt ל in Klammern. Ohne ל kann der Diener Rav Jehudas Subjekt von שקיל sein. Die Konstruktion bleibt offen.
+71b:15.20	מַעַבַּרְתָּ	מעברת	ANcfsd	-	B	die Furt	Zusammen מעברתא. Die Furt von Gizma ist hier eine geografische Grenze.
+71b:15.21	א	א	AT	-	U	ergänztes Alef	Zusammen מעברתא. Die Furt von Gizma ist hier eine geografische Grenze.
+72a:1.3	דְּ	ד	ATr	-	l	dass	Die ergänzte Partikel ד steht vor dem gleichlautenden ersten Wurzelkonsonanten von דליוהּ. Das Suffix verweist auf die Brücke.
+72a:1.4	דַלְיוּהּ	דלי	AVpp3mp/Sp3ms	-	p	sie verlegten ihn flussaufwärts	Die ergänzte Partikel ד steht vor dem gleichlautenden ersten Wurzelkonsonanten von דליוהּ. Das Suffix verweist auf die Brücke.
+72a:1.5	פָּרְסָאֵי	פרסאי	ANcmpa	-	s	die Perser	-
+75a:3.12	שֶׁבִּיאָתוֹ	ש/ביאה	HTr/Ncfsc/Sp3ms	-	s	dessen Geschlechtsverkehr	-
+75a:3.18	שֶׁבִּיאָתוֹ	ש/ביאה	HTr/Ncfsc/Sp3ms	-	s	dessen Geschlechtsverkehr	-
+75a:14.9	לְמִיתְלְ	ל/תלי	AR/Vqc/Sp3fs	-	I	sie zuzuschreiben	Die Vorlage zerlegt למיתל[י]הּ. Es geht darum, die Schwangerschaft dem Verlobten zuzuschreiben.
+75a:14.10	יַ	י	AT	-	U	ergänzter Wortteil	Die Vorlage zerlegt למיתל[י]הּ. Es geht darum, die Schwangerschaft dem Verlobten zuzuschreiben.
+75a:14.11	הּ	ה	AT	-	U	abgetrenntes Suffix	Die Vorlage zerlegt למיתל[י]הּ. Es geht darum, die Schwangerschaft dem Verlobten zuzuschreiben.
+75a:14.12	בְּאָרוּס	ב/ארוס	HR/Ncmsa	-	b	dem Verlobten	-
+77b:2.6	שָׁלֹשׁ	שלש	HAcfsa	-	z	drei	-
+77b:2.7	בִּיאוֹת	ביאה	HNcfpa	-	o	Akte des Geschlechtsverkehrs	Gemeint ist dreimaliger Verkehr mit derselben Witwe. Auf 37b bezeichnet dieselbe Form den Einzug ins Land.
+78a:2.25	בִּיאָתוֹ	ביאה	HNcfsc/Sp3ms	-	o	seinen Geschlechtsverkehr	-
+78a:7.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+78a:7.2	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+78a:7.3	קִידֵּשׁ	קדש	HVpp3ms	-	p	er verlobte sich	Abaje unterscheidet den Verlobungsakt und den Geschlechtsverkehr. בעל ist hier wie קידש ein Verb im Perfekt.
+78a:7.4	לוֹקֶה	לקה	HVqrmsa	-	p	er erhält Schläge	-
+78a:7.5	בָּעַל	בעל	HVqp3ms	-	p	er hatte Verkehr	Abaje unterscheidet den Verlobungsakt und den Geschlechtsverkehr. בעל ist hier wie קידש ein Verb im Perfekt.
+78a:7.6	לוֹקֶה	לקה	HVqrmsa	-	p	er erhält Schläge	-
+78a:7.7	קִידֵּשׁ	קדש	HVpp3ms	-	p	er verlobte sich	Abaje unterscheidet den Verlobungsakt und den Geschlechtsverkehr. בעל ist hier wie קידש ein Verb im Perfekt.
+78a:7.8	לוֹקֶה	לקה	HVqrmsa	-	p	er erhält Schläge	-
+78a:7.9	מִשּׁוּם	משום	HR	-	r	wegen	-
+78a:7.10	לֹא	לא	HTn	-	m	nicht	-
+78a:7.11	יִקָּח״	לקח	HVqi3ms	-	q	soll er nehmen	-
+78a:7.12	בָּעַל	בעל	HVqp3ms	-	p	er hatte Verkehr	Abaje unterscheidet den Verlobungsakt und den Geschlechtsverkehr. בעל ist hier wie קידש ein Verb im Perfekt.
+78a:7.13	לוֹקֶה	לקה	HVqrmsa	-	p	er erhält Schläge	-
+78a:7.14	מִשּׁוּם	משום	HR	-	r	wegen	-
+78a:7.15	לֹא	לא	HTn	-	m	nicht	-
+78a:7.16	יְחַלֵּל״	חלל	HVpi3ms	-	q	soll er entweihen	-
+78a:7.17	רָבָא	רבא	ANp	-	S	Rava	-
+78a:7.18	אָמַר	אמר	AVqp3ms	-	v	sagt	-
+78a:7.19	בָּעַל	בעל	HVqp3ms	-	p	er hatte Verkehr	Rava macht im Unterschied zu Abaje den Geschlechtsverkehr zur Voraussetzung der Strafe.
+78a:7.20	לוֹקֶה	לקה	HVqrmsa	-	p	er erhält Schläge	-
+78a:7.21	לֹא	לא	HTn	-	m	nicht	-
+78a:7.22	בָּעַל	בעל	HVqp3ms	-	p	er hatte Verkehr	Rava macht im Unterschied zu Abaje den Geschlechtsverkehr zur Voraussetzung der Strafe.
+78a:7.23	אֵינוֹ	אין	HTn/Sp3ms	-	m	er nicht	-
+78a:7.24	לוֹקֶה	לקה	HVqrmsa	-	p	erhält Schläge	-
+78a:7.25	מִשּׁוּם	משום	HR	-	l	weil	-
+78a:7.26	דִּכְתִיב	ד/כתב	ATr/Vqsmsa	-	q	geschrieben steht	-
+78a:7.27	לֹא	לא	HTn	-	m	nicht	-
+78a:7.28	יִקַּח	לקח	HVqi3ms	-	p	soll er nehmen	-
+78a:7.29	וְלֹא	ו/לא	HC/Tn	-	m	und nicht	-
+78a:7.30	יְחַלֵּל״	חלל	HVpi3ms	-	p	soll er entweihen	-
+78a:7.31	מָה	מה	HPi	-	f	was	-
+78a:7.32	טַעַם	טעם	HNcmsa	-	s	der Grund	-
+78a:7.33	לֹא	לא	HTn	-	m	nicht	-
+78a:7.34	יִקַּח״	לקח	HVqi3ms	-	q	soll er nehmen	-
+78a:7.35	מִשּׁוּם	משום	HR	-	r	wegen	-
+78a:7.36	לֹא	לא	HTn	-	m	nicht	-
+78a:7.37	יְחַלֵּל״	חלל	HVpi3ms	-	q	soll er entweihen	-
+78a:8.6	קִידֵּשׁ	קדש	HVpp3ms	-	p	er verlobte sich	Der erste Fall behandelt Verlobung ohne Verkehr, die beiden folgenden Verkehr ohne Verlobung.
+78a:8.7	וְלֹא	ו/לא	HC/Tn	-	m	und nicht	-
+78a:8.8	בָּעַל	בעל	HVqp3ms	-	p	er hatte Verkehr	-
+78a:9.7	בָּעַל	בעל	HVqp3ms	-	p	er hatte Verkehr	Der erste Fall behandelt Verlobung ohne Verkehr, die beiden folgenden Verkehr ohne Verlobung.
+78a:9.8	וְלֹא	ו/לא	HC/Tn	-	m	und nicht	-
+78a:9.9	קִידֵּשׁ	קדש	HVpp3ms	-	p	er verlobte sich	-
+78a:9.25	בָּעַל	בעל	HVqp3ms	-	p	er hatte Verkehr	Der erste Fall behandelt Verlobung ohne Verkehr, die beiden folgenden Verkehr ohne Verlobung.
+78a:9.26	וְלֹא	ו/לא	HC/Tn	-	m	und nicht	-
+78a:9.27	קִידֵּשׁ	קדש	HVpp3ms	-	p	er verlobte sich	-
+78a:12.6	בִּיאָתוֹ	ביאה	HNcfsc/Sp3ms	-	s	sein Geschlechtsverkehr	-
+80b:3.20	בָּהֶ	ב	HR/Sp3fp	-	b	in ihnen	בהן verweist auf die klaren Flüssigkeiten. Die feminine Suffixform bleibt trotz des maskulinen Bezugswortes erhalten.
+80b:3.21	ן	ן	HT	-	U	ergänztes Schlussnun	בהן verweist auf die klaren Flüssigkeiten. Die feminine Suffixform bleibt trotz des maskulinen Bezugswortes erhalten.
+81a:12.4	דְּ	ד	ATr	-	l	der	Das ergänzte ד verbindet die Hälfte mit der Leiter. Das Dalet von דרגא gehört zum Substantiv.
+81a:12.5	דַרְגָּא	דרגא	ANcmsd	-	g	Leiter	Das ergänzte ד verbindet die Hälfte mit der Leiter. Das Dalet von דרגא gehört zum Substantiv.
+81b:8.21	אַמְרִ	אמר	AVqp1cs/Sp3fs	-	v	ich sagte es	Zusammen אמר[ית]הּ. Die erste Person berichtet, dass sie die Aussage vor Schmuel wiederholte.
+81b:8.22	יתַ	ית	AT	-	U	ergänzter Wortteil	Zusammen אמר[ית]הּ. Die erste Person berichtet, dass sie die Aussage vor Schmuel wiederholte.
+81b:8.23	הּ	ה	AT	-	U	abgetrenntes Suffix	Zusammen אמר[ית]הּ. Die erste Person berichtet, dass sie die Aussage vor Schmuel wiederholte.
+81b:11.5	מְכַלֵּ	כלי	AVarmsa	-	p	hält fern	Die Vorlage hat מכל[י] ליה. Jastrow zu כלי und Levy zu כלי nennen auch die Pluralvariante מכלי להו. Das Objekt ist das Vieh.
+81b:11.6	י	י	AT	-	U	ergänztes Jod	Die Vorlage hat מכל[י] ליה. Jastrow zu כלי und Levy zu כלי nennen auch die Pluralvariante מכלי להו. Das Objekt ist das Vieh.
+81b:11.7	לֵיהּ	ל	AR/Sp3ms	-	o	es	Die Vorlage hat מכל[י] ליה. Jastrow zu כלי und Levy zu כלי nennen auch die Pluralvariante מכלי להו. Das Objekt ist das Vieh.
+82b:1.1	מַחְטָא	מחט	ANcfsd	-	s	eine Nadel	Antwort Rav Jehudas auf die Frage nach einem leichten, sauberen Handwerk am Ende von 82a. Krauss zu תלמיותא verweist auf die Nadel für ein Gewebe. Die genaue Stoffart bleibt unsicher.
+82b:1.2	דְתַלְמִיּוּתָא	ד/תלמיותא	ATr/Ncfsd	-	U	für eine besondere Stoffart	Antwort Rav Jehudas auf die Frage nach einem leichten, sauberen Handwerk am Ende von 82a. Krauss zu תלמיותא verweist auf die Nadel für ein Gewebe. Die genaue Stoffart bleibt unsicher.
+82b:2.1	תַּנְיָא	תני	AVqsfsa	-	q	es wird gelehrt	-
+82b:2.2	רַבִּי	רבי	HNp	-	S	Rabbi	-
+82b:2.3	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+82b:2.4	אֵין	אין	HTn	-	m	es gibt kein	-
+82b:2.5	לְךָ	ל	HR/Sp2ms	-	i	für dich	-
+82b:2.6	אוּמָּנוּת	אומנות	HNcfsa	-	s	Handwerk	-
+82b:2.7	שֶׁעוֹבֶרֶת	ש/עבר	HTr/Vqrfsa	-	p	das verschwindet	-
+82b:2.8	מִן	מן	HR	-	r	aus	-
+82b:2.9	הָעוֹלָם	ה/עולם	HTd/Ncmsa	-	B	der Welt	-
+82b:2.10	אַשְׁרֵי	אשר	HNcmpc	-	y	wohl dem	-
+82b:2.11	מִי	מי	HPi	-	s	der	-
+82b:2.12	שֶׁרוֹאֶה	ש/ראה	HTr/Vqrmsa	-	p	der sieht	-
+82b:2.13	אֶת	את	HTo	-	O	Objektzeichen	-
+82b:2.14	הוֹרָיו	הורה	HNcmpc/Sp3ms	-	o	seine Eltern	-
+82b:2.15	בְּאוּמָּנוּת	ב/אומנות	HR/Ncfsa	-	b	in einem Handwerk	-
+82b:2.16	מְעוּלָּה	עלה	HVPrfsa	-	a	angesehenen	Die Gegenüberstellung gilt dem Ansehen des Handwerks. Vgl. Levy zu פגום, Kidduschin 82b.
+82b:2.17	אוֹי	אוי	HTj	-	j	wehe	-
+82b:2.18	לוֹ	ל	HR/Sp3ms	-	i	ihm	-
+82b:2.19	לְמִי	ל/מי	HR/Pi	-	i	dem	-
+82b:2.20	שֶׁרוֹאֶה	ש/ראה	HTr/Vqrmsa	-	p	der sieht	-
+82b:2.21	אֶת	את	HTo	-	O	Objektzeichen	-
+82b:2.22	הוֹרָיו	הורה	HNcmpc/Sp3ms	-	o	seine Eltern	-
+82b:2.23	בְּאוּמָּנוּת	ב/אומנות	HR/Ncfsa	-	b	in einem Handwerk	-
+82b:2.24	פְּגוּמָה	פגם	HVqsfsa	-	a	verachteten	Die Gegenüberstellung gilt dem Ansehen des Handwerks. Vgl. Levy zu פגום, Kidduschin 82b.
+82b:2.25	אִי	אי	HTn	-	m	nicht	-
+82b:2.26	אֶפְשָׁר	אפשר	HAamsa	-	y	möglich	-
+82b:2.27	לָעוֹלָם	ל/עולם	HRd/Ncmsa	-	b	für die Welt	-
+82b:2.28	בְּלֹא	ב/לא	HR/Tn	-	r	ohne	-
+82b:2.29	בַּסָּם	בסם	HNcmsa	-	B	einen Gewürzhändler	Die beiden Berufsbezeichnungen beziehen sich auf die Herstellung oder den Verkauf von Duftstoffen und auf die Gerberei. Vgl. Jastrow zu בסם und בורסי.
+82b:2.30	וּבְלֹא	ו/ב/לא	HC/R/Tn	-	r	und ohne	-
+82b:2.31	בּוּרְסְקִי	בורסקי	HNcmsa	-	B	einen Gerber	Die beiden Berufsbezeichnungen beziehen sich auf die Herstellung oder den Verkauf von Duftstoffen und auf die Gerberei. Vgl. Jastrow zu בסם und בורסי.
+82b:2.32	אַשְׁרֵי	אשר	HNcmpc	-	y	wohl dem	-
+82b:2.33	מִי	מי	HPi	-	s	der	-
+82b:2.34	שֶׁאוּמָּנוּתוֹ	ש/אומנות	HTr/Ncfsc/Sp3ms	-	s	dessen Handwerk	-
+82b:2.35	בַּסָּם	בסם	HNcmsa	-	y	Gewürzhändler	Die beiden Berufsbezeichnungen beziehen sich auf die Herstellung oder den Verkauf von Duftstoffen und auf die Gerberei. Vgl. Jastrow zu בסם und בורסי.
+82b:2.36	וְאוֹי	ו/אוי	HC/Tj	-	j	und wehe	-
+82b:2.37	לוֹ	ל	HR/Sp3ms	-	i	ihm	-
+82b:2.38	לְ	ל	HR	-	r	für	Das ergänzte Präfix ל steht getrennt. Dieselbe Verbindung למי erscheint in den Wörtern 19 und 55 ungeteilt.
+82b:2.39	מִי	מי	HPi	-	B	wen	Das ergänzte Präfix ל steht getrennt. Dieselbe Verbindung למי erscheint in den Wörtern 19 und 55 ungeteilt.
+82b:2.40	שֶׁאוּמָּנוּתוֹ	ש/אומנות	HTr/Ncfsc/Sp3ms	-	s	dessen Handwerk	-
+82b:2.41	בּוּרְסְקִי	בורסקי	HNcmsa	-	y	Gerber	Die beiden Berufsbezeichnungen beziehen sich auf die Herstellung oder den Verkauf von Duftstoffen und auf die Gerberei. Vgl. Jastrow zu בסם und בורסי.
+82b:2.42	אִי	אי	HTn	-	m	nicht	-
+82b:2.43	אֶפְשָׁר	אפשר	HAamsa	-	y	möglich	-
+82b:2.44	לְעוֹלָם	ל/עולם	HR/Ncmsa	-	b	für die Welt	-
+82b:2.45	בְּלֹא	ב/לא	HR/Tn	-	r	ohne	-
+82b:2.46	זְכָרִים	זכר	HNcmpa	-	B	Männer	-
+82b:2.47	וּבְלֹא	ו/ב/לא	HC/R/Tn	-	r	und ohne	-
+82b:2.48	נְקֵבוֹת	נקבה	HNcfpa	-	B	Frauen	-
+82b:2.49	אַשְׁרֵי	אשר	HNcmpc	-	y	wohl dem	-
+82b:2.50	מִי	מי	HPi	-	s	der	-
+82b:2.51	שֶׁבָּנָיו	ש/בן	HTr/Ncmpc/Sp3ms	-	s	dessen Kinder	-
+82b:2.52	זְכָרִים	זכר	HNcmpa	-	y	männlich	-
+82b:2.53	וְאוֹי	ו/אוי	HC/Tj	-	j	und wehe	-
+82b:2.54	לוֹ	ל	HR/Sp3ms	-	i	ihm	-
+82b:2.55	לְמִי	ל/מי	HR/Pi	-	i	dem	-
+82b:2.56	שֶׁבָּנָיו	ש/בן	HTr/Ncmpc/Sp3ms	-	s	dessen Kinder	-
+82b:2.57	נְקֵיבוֹת	נקבה	HNcfpa	-	y	weiblich	-
+82b:3.1	רַבִּי	רבי	HNcmsc	-	t	Rabbi	Diese Fassung weicht von der eingebetteten Mischna ab und schließt mit Hag 2,8. Als Fortsetzung der Überlieferung aus Segment 2 behandelt. Die Abgrenzung bleibt unsicher.
+82b:3.2	מֵאִיר	מאיר	HNp	-	S	Meir	-
+82b:3.3	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+82b:3.4	לְעוֹלָם	ל/עולם	HR/Ncmsa	-	D	immer	-
+82b:3.5	יְלַמֵּד	למד	HVpi3ms	-	p	soll lehren	-
+82b:3.6	אָדָם	אדם	HNcmsa	-	s	ein Mensch	-
+82b:3.7	לִבְנוֹ	ל/בן	HR/Ncmsc/Sp3ms	-	i	seinen Sohn	-
+82b:3.8	אוּמָּנוּת	אומנות	HNcfsa	-	o	ein Handwerk	-
+82b:3.9	נְקִיָּה	נקי	HAafsa	-	a	sauberes	נקיה וקלה beschreibt das Handwerk. Vgl. Jastrow zu נקי, Kidduschin 82b.
+82b:3.10	וְקַלָּה	ו/קל	HC/Aafsa	-	a	und leichtes	נקיה וקלה beschreibt das Handwerk. Vgl. Jastrow zu נקי, Kidduschin 82b.
+82b:3.11	וִיבַקֵּשׁ	ו/בקש	HC/Vpi3ms	-	p	und er soll erbitten	-
+82b:3.12	רַחֲמִים	רחמים	HNcmpa	-	o	Erbarmen	-
+82b:3.13	לְמִי	ל/מי	HR/Pi	-	b	von dem	-
+82b:3.14	שֶׁהָעוֹשֶׁר	ש/ה/עשר	HTr/Td/Ncmsa	-	s	dem der Reichtum	-
+82b:3.15	וְהַנְּכָסִים	ו/ה/נכס	HC/Td/Ncmpa	-	s	und die Güter	-
+82b:3.16	שֶׁלּוֹ	של	HR/Sp3ms	-	y	gehören	-
+82b:3.17	שֶׁאֵין	ש/אין	HTr/Tn	-	m	denn nicht	-
+82b:3.18	עֲנִיּוּת	עניות	HNcfsa	-	s	Armut	-
+82b:3.19	מִן	מן	HR	-	r	vom	-
+82b:3.20	הָאוּמָּנוּת	ה/אומנות	HTd/Ncfsa	-	B	Handwerk	-
+82b:3.21	וְאֵין	ו/אין	HC/Tn	-	m	und nicht	-
+82b:3.22	עֲשִׁירוּת	עשירות	HNcfsa	-	s	Reichtum	-
+82b:3.23	מִן	מן	HR	-	r	vom	-
+82b:3.24	הָאוּמָּנוּת	ה/אומנות	HTd/Ncfsa	-	B	Handwerk	-
+82b:3.25	אֶלָּא	אלא	HC	-	k	sondern	-
+82b:3.26	לְמִי	ל/מי	HR/Pi	-	b	von dem	-
+82b:3.27	שֶׁהָעוֹשֶׁר	ש/ה/עשר	HTr/Td/Ncmsa	-	s	dem der Reichtum	-
+82b:3.28	שֶׁלּוֹ	של	HR/Sp3ms	-	y	gehört	-
+82b:3.29	שֶׁנֶּאֱמַר	ש/אמר	HTr/VNp3ms	-	q	denn es heißt	Diese Fassung weicht von der eingebetteten Mischna ab und schließt mit Hag 2,8. Als Fortsetzung der Überlieferung aus Segment 2 behandelt. Die Abgrenzung bleibt unsicher.
+82b:3.30	לִי	ל	HR/Sp1cs	-	y	mir gehört	-
+82b:3.31	הַכֶּסֶף	ה/כסף	HTd/Ncmsa	-	s	das Silber	-
+82b:3.32	וְלִי	ו/ל	HC/R/Sp1cs	-	y	und mir gehört	-
+82b:3.33	הַזָּהָב	ה/זהב	HTd/Ncmsa	-	s	das Gold	-
+82b:3.34	נְאֻם	נאם	HNcmsc	-	c	Ausspruch	-
+82b:3.35	ה׳	יהוה	HNp	-	g	des Herrn	-
+82b:3.36	צְבָאוֹת״	צבא	HNcmpa	-	N	der Heerscharen	-
+82b:4.9	תַּנְיָא	תני	AVqsfsa	-	q	es wird gelehrt	תניא eröffnet die Baraita nach dem kurzen Zitat. Sie beginnt mit einer Aussage in der ersten Person statt mit einer Frage an den Hörer.
+82b:4.10	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+82b:4.11	שִׁמְעוֹן	שמעון	HNp	-	S	Schimon	-
+82b:4.12	בֶּן	בן	HNcmsc	-	N	Sohn	-
+82b:4.13	אֶלְעָזָר	אלעזר	HNp	-	N	Eleasars	-
+82b:4.14	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+82b:4.15	מִיָּמַי	מן/יום	HR/Ncmpc/Sp1cs	-	D	mein Leben lang	-
+82b:4.16	לֹא	לא	HTn	-	m	nicht	-
+82b:4.17	רָאִיתִי	ראה	HVqp1cs	-	p	sah ich	-
+82b:4.18	צְבִי	צבי	HNcmsa	-	o	eine Gazelle	-
+82b:4.19	קַיָּיץ	קייץ	HNcmsa	-	y	als Obstpflücker	קייץ ist ein Beruf. Jastrow nennt den Obstpflücker, Levy speziell den Feigentrockner. Die genaue Tätigkeit bleibt offen.
+82b:4.20	וַאֲרִי	ו/ארי	HC/Ncmsa	-	o	und einen Löwen	-
+82b:4.21	סַבָּל	סבל	HNcmsa	-	y	als Lastenträger	-
+82b:4.22	וְשׁוּעָל	ו/שועל	HC/Ncmsa	-	o	und einen Fuchs	-
+82b:4.23	חֶנְוָנִי	חנוני	HNcmsa	-	y	als Ladenbesitzer	-
+82b:4.24	וְהֵם	ו/הם	HC/Pp3mp	-	s	und sie	-
+82b:4.25	מִתְפַּרְנְסִים	פרנס	HVtrmpa	-	p	ernähren sich	-
+82b:4.26	שֶׁלֹּא	ש/לא	HTr/Tn	-	m	ohne	-
+82b:4.27	בְּצַעַר	ב/צער	HR/Ncmsa	-	d	Mühe	-
+82b:4.28	וְהֵם	ו/הם	HC/Pp3mp	-	s	und sie	-
+82b:4.29	לֹא	לא	HTn	-	m	nicht	-
+82b:4.30	נִבְרְאוּ	ברא	HVNp3cp	-	p	wurden erschaffen	-
+82b:4.31	אֶלָּא	אלא	HC	-	x	außer	-
+82b:4.32	לְשַׁמְּשֵׁנִי	ל/שמש	HR/Vpc/Sp1cs	-	I	um mir zu dienen	-
+82b:4.33	וַאֲנִי	ו/אני	HC/Pp1cs	-	s	und ich	-
+82b:4.34	נִבְרֵאתִי	ברא	HVNp1cs	-	p	wurde erschaffen	-
+82b:4.35	לְשַׁמֵּשׁ	ל/שמש	HR/Vpc	-	I	um zu dienen	-
+82b:4.36	אֶת	את	HTo	-	O	Objektzeichen	-
+82b:4.37	קוֹנִי	קנה	HVqrmsc/Sp1cs	-	o	meinem Schöpfer	קוני ist ein substantiviertes Partizip mit Suffix. Im Zusammenhang mit נבראתי ist der Schöpfer gemeint.
+82b:4.38	מָה	מה	HPi	-	Vergleich	wenn schon	-
+82b:4.39	אֵלּוּ	אלו	HPdxcp	-	s	diese	-
+82b:4.40	שֶׁלֹּא	ש/לא	HTr/Tn	-	m	die nicht	-
+82b:4.41	נִבְרְאוּ	ברא	HVNp3cp	-	p	erschaffen wurden	-
+82b:4.42	אֶלָּא	אלא	HC	-	x	außer	-
+82b:4.43	לְשַׁמְּשֵׁנִי	ל/שמש	HR/Vpc/Sp1cs	-	I	um mir zu dienen	-
+82b:4.44	מִתְפַּרְנְסִים	פרנס	HVtrmpa	-	p	ernähren sich	-
+82b:4.45	שֶׁלֹּא	ש/לא	HTr/Tn	-	m	ohne	-
+82b:4.46	בְּצַעַר	ב/צער	HR/Ncmsa	-	d	Mühe	-
+82b:4.47	וַאֲנִי	ו/אני	HC/Pp1cs	-	s	und ich	-
+82b:4.48	שֶׁנִּבְרֵאתִי	ש/ברא	HTr/VNp1cs	-	p	der ich erschaffen wurde	-
+82b:4.49	לְשַׁמֵּשׁ	ל/שמש	HR/Vpc	-	I	um zu dienen	-
+82b:4.50	אֶת	את	HTo	-	O	Objektzeichen	-
+82b:4.51	קוֹנִי	קנה	HVqrmsc/Sp1cs	-	o	meinem Schöpfer	קוני ist ein substantiviertes Partizip mit Suffix. Im Zusammenhang mit נבראתי ist der Schöpfer gemeint.
+82b:4.52	אֵינוֹ	אין	HTn/Sp3ms	-	f	ist es nicht	-
+82b:4.53	דִּין	דין	HNcmsa	-	y	folgerichtig	-
+82b:4.54	שֶׁאֶתְפַּרְנֵס	ש/פרנס	HTr/Vti1cs	-	p	dass ich mich ernähre	-
+82b:4.55	שֶׁלֹּא	ש/לא	HTr/Tn	-	m	ohne	-
+82b:4.56	בְּצַעַר	ב/צער	HR/Ncmsa	-	d	Mühe	-
+82b:4.57	אֶלָּא	אלא	HC	-	k	nur	-
+82b:4.58	שֶׁהֲרֵעוֹתִי	ש/רעע	HTr/Vhp1cs	-	p	dass ich verdarb	-
+82b:4.59	אֶת	את	HTo	-	O	Objektzeichen	-
+82b:4.60	מַעֲשַׂי	מעשה	HNcmpc/Sp1cs	-	o	meine Taten	-
+82b:4.61	וְקִיפַּחְתִּי	ו/קפח	HC/Vpp1cs	-	p	und ich verwirkte	-
+82b:4.62	אֶת	את	HTo	-	O	Objektzeichen	-
+82b:4.63	פַּרְנָסָתִי	פרנסה	HNcfsc/Sp1cs	-	o	meinen Lebensunterhalt	-
+82b:4.64	שֶׁנֶּאֱמַר	ש/אמר	HTr/VNp3ms	-	q	denn es heißt	-
+82b:4.65	עֲוֹנוֹתֵיכֶם	עון	HNcmpc/Sp2mp	-	s	eure Vergehen	-
+82b:4.66	הִטּוּ״	נטה	HVhp3cp	-	p	haben abgewendet	-
+82b:5.8	וְכוּ׳	ו/כולי	HC/T	-	q	und so weiter	Die Abkürzung schließt den Rückverweis ab. Nach תניא folgt die Fassung der Baraita.
+82b:5.9	תַּנְיָא	תני	AVqsfsa	-	q	es wird gelehrt	Die Abkürzung schließt den Rückverweis ab. Nach תניא folgt die Fassung der Baraita.
+82b:5.10	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+82b:5.11	נְהוֹרַאי	נהוראי	HNp	-	S	Nehorai	-
+82b:5.12	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+82b:5.13	מַנִּיחַ	נוח	HVhrmsa	1cs	p	ich lasse beiseite	-
+82b:5.14	אֲנִי	אני	HPp1cs	-	s	ich	-
+82b:5.15	כׇּל	כל	HNcmsc	-	z	jedes	-
+82b:5.16	אוּמָּנוּת	אומנות	HNcfsa	-	o	Handwerk	-
+82b:5.17	שֶׁבָּעוֹלָם	ש/ב/עולם	HTr/Rd/Ncmsa	-	R	das es in der Welt gibt	-
+82b:5.18	וְאֵינִי	ו/אין	HC/Tn/Sp1cs	-	m	und ich nicht	-
+82b:5.19	מְלַמֵּד	למד	HVprmsa	1cs	p	lehre	-
+82b:5.20	אֶת	את	HTo	-	O	Objektzeichen	-
+82b:5.21	בְּנִי	בן	HNcmsc/Sp1cs	-	o	meinen Sohn	-
+82b:5.22	אֶלָּא	אלא	HC	-	x	außer	-
+82b:5.23	תּוֹרָה	תורה	HNcfsa	-	o	Tora	-
+82b:5.24	שֶׁכׇּל	ש/כל	HTr/Ncmsc	-	z	denn jedes	-
+82b:5.25	אוּמָּנוּת	אומנות	HNcfsa	-	s	Handwerk	-
+82b:5.26	שֶׁבָּעוֹלָם	ש/ב/עולם	HTr/Rd/Ncmsa	-	R	das es in der Welt gibt	-
+82b:5.27	אֵין	אין	HTn	-	m	nicht	-
+82b:5.28	עוֹמֶדֶת	עמד	HVqrfsa	-	p	steht bei	עומדת bezieht sich zuerst auf das Handwerk und dann auf die Tora. Jeweils folgt לו als Ergänzung.
+82b:5.29	לוֹ	ל	HR/Sp3ms	-	i	ihm	-
+82b:5.30	אֶלָּא	אלא	HC	-	x	außer	-
+82b:5.31	בִּימֵי	ב/יום	HR/Ncmpc	-	D	in den Tagen	-
+82b:5.32	יַלְדוּתוֹ	ילדות	HNcfsc/Sp3ms	-	g	seiner Jugend	-
+82b:5.33	אֲבָל	אבל	HC	-	k	aber	-
+82b:5.34	בִּימֵי	ב/יום	HR/Ncmpc	-	D	in den Tagen	-
+82b:5.35	זִקְנוּתוֹ	זקנות	HNcfsc/Sp3ms	-	g	seines Alters	-
+82b:5.36	הֲרֵי	הרי	HT	-	h	siehe	-
+82b:5.37	הוּא	הוא	HPp3ms	-	s	er	-
+82b:5.38	מוּטָּל	נטל	HVHrmsa	-	y	liegt darnieder	מוטל ברעב beschreibt die Lage des Menschen im Alter. Vgl. Jastrow zu נטל.
+82b:5.39	בָּרָעָב	ב/רעב	HR/Ncmsa	-	d	vor Hunger	מוטל ברעב beschreibt die Lage des Menschen im Alter. Vgl. Jastrow zu נטל.
+82b:5.40	אֲבָל	אבל	HC	-	k	aber	-
+82b:5.41	תּוֹרָה	תורה	HNcfsa	-	s	die Tora	-
+82b:5.42	אֵינָהּ	אין	HTn/Sp3fs	-	m	ist nicht	-
+82b:5.43	כֵּן	כן	HD	-	y	so	-
+82b:5.44	עוֹמֶדֶת	עמד	HVqrfsa	-	p	sie steht bei	עומדת bezieht sich zuerst auf das Handwerk und dann auf die Tora. Jeweils folgt לו als Ergänzung.
+82b:5.45	לוֹ	ל	HR/Sp3ms	-	i	ihm	-
+82b:5.46	לָאָדָם	ל/אדם	HRd/Ncmsa	-	A	dem Menschen	-
+82b:5.47	בְּעֵת	ב/עת	HR/Ncfsc	-	D	zur Zeit	-
+82b:5.48	יַלְדוּתוֹ	ילדות	HNcfsc/Sp3ms	-	g	seiner Jugend	-
+82b:5.49	וְנוֹתֶנֶת	ו/נתן	HC/Vqrfsa	-	p	und sie gibt	-
+82b:5.50	לוֹ	ל	HR/Sp3ms	-	i	ihm	-
+82b:5.51	אַחֲרִית	אחרית	HNcfsa	-	o	Zukunft	-
+82b:5.52	וְתִקְוָה	ו/תקוה	HC/Ncfsa	-	o	und Hoffnung	-
+82b:5.53	בְּעֵת	ב/עת	HR/Ncfsc	-	D	zur Zeit	-
+82b:5.54	זִקְנוּתוֹ	זקנות	HNcfsc/Sp3ms	-	g	seines Alters	-
+82b:5.55	בְּעֵת	ב/עת	HR/Ncfsc	-	D	zur Zeit	-
+82b:5.56	יַלְדוּתוֹ	ילדות	HNcfsc/Sp3ms	-	g	seiner Jugend	-
+82b:5.57	מַהוּ	מה/הוא	HPi/Pp3ms	-	f	was	-
+82b:5.58	אוֹמֵר	אמר	HVqrmsa	-	v	sagt er	-
+82b:5.59	וְקוֹיֵ	ו/קוה	HC/Vqrmpc	-	s	und die Hoffenden auf	Dem Zitat aus Jes 40,31 zur Jugend steht Ps 92,15 zum Alter gegenüber. Das Schlussnun in ינובון gehört zur langen Pluralform.
+82b:5.60	ה׳	יהוה	HNp	-	g	den Herrn	-
+82b:5.61	יַחֲלִיפוּ	חלף	HVhi3mp	-	p	erneuern	-
+82b:5.62	כֹחַ	כח	HNcmsa	-	o	Kraft	-
+82b:5.63	יַעֲלוּ	עלה	HVqi3mp	-	p	sie steigen auf	-
+82b:5.64	אֵבֶר	אבר	HNcmsa	-	d	mit Schwingen	-
+82b:5.65	כַּנְּשָׁרִים״	כ/נשר	HR/Ncmpa	-	Vergleich	wie Adler	-
+82b:5.66	בְּזִקְנוּתוֹ	ב/זקנות	HR/Ncfsc/Sp3ms	-	D	in seinem Alter	-
+82b:5.67	מַהוּ	מה/הוא	HPi/Pp3ms	-	f	was	-
+82b:5.68	אוֹמֵר	אמר	HVqrmsa	-	v	sagt er	-
+82b:5.69	עוֹד	עוד	HD	-	D	noch	-
+82b:5.70	יְנוּבוּן	נוב	HVqi3mp	-	p	sie tragen Frucht	Dem Zitat aus Jes 40,31 zur Jugend steht Ps 92,15 zum Alter gegenüber. Das Schlussnun in ינובון gehört zur langen Pluralform.
+82b:5.71	בְּשֵׂיבָה	ב/שיבה	HRd/Ncfsa	-	D	im Greisenalter	-
+82b:5.72	דְּשֵׁנִים	דשן	HAampa	-	y	saftvoll	-
+82b:5.73	וְרַעֲנַנִּים	ו/רענן	HC/Aampa	-	y	und frisch	-
+82b:5.74	יִהְיוּ״	היה	HVqi3mp	-	K	werden sie sein	-

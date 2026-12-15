@@ -53,6 +53,24 @@ class GemaraBoundaries(unittest.TestCase):
         self.assertEqual(positions[0, 1], {3,4})
         self.assertEqual(positions[0, 2], set(range(4)))
 
+    def test_nazir_keeps_gemara_between_related_citations(self):
+        index = defaultdict(list)
+        _index_witness(index, 'Shabbat', [['במה מדליקין ובמה אין מדליקין אין מדליקין']])
+        _index_witness(index, 'Nazir', [['הריני נזיר שלשים יום אם גילח יום שלשים לא יצא',
+                                          'מי שנזר שתי נזירות מגלח את הראשונה']])
+        text = [[] for _ in range(10)]
+        text[2] = ['גמ׳'] + ['']*6 + [
+            'ולפרוש כינויי ברישא תנא מההוא דסליק ההוא מפרש ברישא כדתנן '
+            'במה מדליקין ובמה אין מדליקין ומפרש אין מדליקין ברישא']
+        text[9] = ['']*6 + [
+            'תנן הריני נזיר שלשים יום אם גילח יום שלשים לא יצא באומר שלימין',
+            'תנן מי שנזר שתי נזירות מגלח את הראשונה בשלמא']
+        mask = ranges('Nazir', text, index)
+        # The second short echo on 2a is excluded separately by nazir-quotes.tsv.
+        self.assertEqual(mask[2, 7], set(range(10)) | {15, 16, 17, 18})
+        self.assertEqual(mask[9, 6], {0, 11, 12})
+        self.assertEqual(mask[9, 7], {0, 8})
+
     def test_berakhot_second_chapter_citations(self):
         text = [[] for _ in range(27)]
         text[24] = ['גמ׳'] + ['']*27 + ['ורבנן סברי לה כמאן דאמר לא השמיע לאזנו יצא']

@@ -146,6 +146,15 @@ def ranges(title, text, quotes=None):
             if start < len(keys) and keys[start] in ('התם', 'נמי', 'הכי'):
                 start += 1
             size = _quote_size(keys[start:start+160], quotes)
+            if title == 'Nazir':
+                # Fuzzy matching can bridge adjacent quotations. Retain the
+                # Gemara's ומפרש on 2a and its answer and next תנן on 5b.
+                if (run[j][1:] == ((2, 7), 9) and
+                        keys[start:start+8] == 'במה מדליקין ובמה אין מדליקין ומפרש אין מדליקין'.split()):
+                    size = min(size, 5)
+                if (run[j][1:] == ((9, 6), 0) and
+                        keys[start+8:start+13] == 'לא יצא באומר שלימין תנן'.split()):
+                    size = min(size, 10)
             for _, addr, i in run[start:start+size]:
                 result[addr].discard(i)
         run.clear()

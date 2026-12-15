@@ -24,6 +24,10 @@ CHAGIGAH = re.compile(r'\bb?(?:Ch|Ḥ)ag(?:igah)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(
 YEVAMOT = re.compile(r'\bb?(?:Yevamot|[YJ]eb)\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 KETUBOT = re.compile(r'\bb?Ket(?:ubot|h(?:ub)?)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 NEDARIM = re.compile(r'\bb?Ned(?:ar(?:im)?)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+NAZIR = re.compile(r'\bb?Na[zs](?:ir)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+SOTAH = re.compile(r'\bb?Sot(?:ah?)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+GITTIN = re.compile(r'\bb?Git(?:t(?:in)?)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+KIDDUSHIN = re.compile(r'\bb?Kid(?:d(?:ushin|uschin)?)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 OTHER = re.compile(r'(?:\b[YyJj]\.|\bTosef\w*\.?|\bTos\.)\s*$')
 
 
@@ -47,7 +51,8 @@ class Lexica:
             CITE: ('Er',), PESACHIM: ('Pes',), YOMA: ('Yoma', 'Jom'), SUKKAH: ('Suc', 'Suk'),
             BEITZAH: ('Bets', 'Bez', 'Beitz'), ROSH_HASHANAH: ('Hash', 'hasch'),
             TAANIT: ('Taan',), MEGILLAH: ('Meg',), MOED_KATAN: ('Kat', 'K.'), CHAGIGAH: ('Chag', 'Ḥag'),
-            YEVAMOT: ('Yevamot', 'Yeb', 'Jeb'), KETUBOT: ('Ket',), NEDARIM: ('Ned',),
+            YEVAMOT: ('Yevamot', 'Yeb', 'Jeb'), KETUBOT: ('Ket',), NEDARIM: ('Ned',), NAZIR: ('Naz', 'Nas'),
+            SOTAH: ('Sot',), GITTIN: ('Git',), KIDDUSHIN: ('Kid',),
         }[pattern]
         _, self.heads = lexica()
         self.pages = defaultdict(set)

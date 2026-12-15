@@ -274,11 +274,31 @@ Tosefta nach der Wiener Handschrift (Österreichische Nationalbibliothek, Cod. h
 
 Die Wortkarten der Wiener Tosefta in allen sechs Ordnungen (`tosefta-morph/`) zeigen eigene, kontextuell geprüfte Grammatikvorschläge und getrennt davon die Belege der Akademie für die hebräische Sprache (Maʾagarim). Grammatikverweise beziehen sich auf M. H. Segal, *A Grammar of Mishnaic Hebrew*, und Miguel Pérez Fernández, *An Introductory Grammar of Rabbinic Hebrew*. Bei Bibelparallelen sind Analysen der [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Lemma-Tabelle](https://github.com/openscriptures/HebrewLexicon)) an die belegte Wortform und Segmentierung angepasst. Zum Prüfstand siehe `tools/tosefta/README.md`.
 
-### Jeruschalmi Berakhot
+### Jeruschalmi – Seder Seraim
 
-Die Wortkarten zu Berakhot 1–9 (`yerushalmi-context/berakhot.js`) ergänzen die Angaben von Maʾagarim um eigene, maschinell und mit KI erstellte Grammatikvorschläge und deutsche Kurzglossen. Die Zuordnung gilt für die punktierte Sefaria-Textfassung mit dem im Datensatz gespeicherten SHA-256-Wert. Sie umfasst 38.145 Wortpositionen in 597 Diskussionsabschnitten. Vorangestellte Mischna-Texte und Überschriften bleiben ausgenommen.
+Die Wortkarten ergänzen die Angaben von Maʾagarim um eigene, maschinell und mit KI erstellte Grammatikvorschläge und deutsche Kurzglossen. Die Zuordnung gilt für die punktierte Sefaria-Textfassung mit dem im jeweiligen Datensatz gespeicherten SHA-256-Wert. Vorangestellte Mischna-Texte und Überschriften bleiben ausgenommen.
 
-„Formvergleich“ bezeichnet eine Zuordnung anhand einer Formenliste oder einer Parallelstelle. „Kontextvorschlag“ berücksichtigt auch das Satzumfeld, etwa einen Gebetsanfang oder eine Namensfolge. „Nachprüfen“ markiert unter anderem seltene Formen, getrennte Wortteile, unvollständige Flexionsangaben und dialektübergreifende Vergleiche. Auch die übrigen Vorschläge sind keine durchgehend philologisch geprüfte Edition. Die Maʾagarim-Angaben bleiben gesondert sichtbar.
+| Traktat | Diskussionsabschnitte | Wortpositionen | Datensatz |
+| --- | ---: | ---: | --- |
+| Berakhot 1–9 | 597 | 38.145 | `yerushalmi-context/berakhot.js` |
+| Pea 1–8 | 347 | 18.060 | `yerushalmi-context/peah.js` |
+| Demai 1–7 | 256 | 14.639 | `yerushalmi-context/demai.js` |
+| Kilajim 1–9 | 266 | 16.022 | `yerushalmi-context/kilayim.js` |
+| Schewiit 1–10 | 334 | 17.874 | `yerushalmi-context/sheviit.js` |
+| Terumot 1–11 | 370 | 22.219 | `yerushalmi-context/terumot.js` |
+| Maassrot 1–5 | 166 | 9.625 | `yerushalmi-context/maasrot.js` |
+| Maasser Scheni 1–5 | 217 | 12.500 | `yerushalmi-context/maaser-sheni.js` |
+| Challa 1–4 | 160 | 9.752 | `yerushalmi-context/challah.js` |
+| Orla 1–3 | 155 | 8.305 | `yerushalmi-context/orlah.js` |
+| Bikkurim 1–3 | 122 | 6.391 | `yerushalmi-context/bikkurim.js` |
+
+In den acht Traktaten von Kilajim bis Bikkurim sind 15.799 der 102.688 Positionen zur Nachprüfung markiert. Bei 2.042 davon bleibt die Wortart oder die Bedeutung ganz oder teilweise offen. Wenn kein Grundwort gesichert ist, kann die unpunktierte Wortform als Suchform dienen. Ein Eintrag bei Jastrow oder Levy liefert dann einen möglichen Wörterbuchansatz. Bei 17 getrennt geschriebenen Wörtern gilt die Analyse jeweils für die gesamte Folge. Alle 38 Teilpositionen bleiben erhalten.
+
+Die Bedeutung richtet sich an einzelnen Stellen nach dem Sachzusammenhang. In Maassrot 1,4,8 geht es bei טוֹבֶלֶת und טוֹבֵל um den Eintritt der Zehntpflicht. In Orla 1,3,6 ist mit בריכה ein zur Bewurzelung abgesenkter Zweig gemeint. In Bikkurim 1,1,6 trennt מביא ואינו קורא das Darbringen der Erstlingsfrüchte vom Rezitieren der Erklärung.
+
+In Demai bleibt die Wortzählung des Lesetextes auch dann erhalten, wenn ein Wort auf mehrere Positionen verteilt ist. In 5,6,3 steht אם מעשרין als eine Position. Die Wortkarte erläutert die beiden Bestandteile. Die drei Pachtformen in 6,1,4 werden nach der Art der Gegenleistung unterschieden.
+
+„Formvergleich“ bezeichnet eine Zuordnung anhand einer Formenliste oder einer Parallelstelle. „Kontextvorschlag“ berücksichtigt auch das Satzumfeld, etwa einen Gebetsanfang, eine Namensfolge oder in Pea den Unterschied zwischen פֶּרֶט (abgefallene Einzelbeere) und פְּרָט ל־ (ausgenommen). „Nachprüfen“ markiert unter anderem seltene Formen, getrennte Wortteile, unvollständige Flexionsangaben und dialektübergreifende Vergleiche. Auch die übrigen Vorschläge sind keine durchgehend philologisch geprüfte Edition. Die Maʾagarim-Angaben bleiben gesondert sichtbar.
 
 Vergleichsmaterial sind die Wiener Tosefta, andere Jeruschalmi-Stellen, einzelne Bavli-Formen und die oben dokumentierten OSHB-Daten (Open Scriptures, [morphhb](https://github.com/openscriptures/morphhb) und [HebrewLexicon](https://github.com/openscriptures/HebrewLexicon), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), für den Formenvergleich aufbereitet und ins Deutsche übertragen).
 

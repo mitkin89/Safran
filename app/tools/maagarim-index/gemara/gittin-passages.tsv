@@ -1,0 +1,1027 @@
+ref	word	lemma	morph	subject	role	gloss	note
+2a:6.2	מַאי	מאי	APi	-	f	welcher	-
+2a:6.3	טַעְמָא	טעם	ANcmsd	-	s	Grund	-
+2a:6.4	רַבָּה	רבה	ANp	-	S	Rabba	Rabbas Begründung folgt nach dem Blattwechsel. Rava gibt auf 2b eine andere Antwort.
+2a:6.5	אָמַר	אמר	AVqp3ms	-	v	sagte	Rabbas Begründung folgt nach dem Blattwechsel. Rava gibt auf 2b eine andere Antwort.
+2b:1.1	לְפִי	ל/פה	HR/Ncmsc	-	l	weil	-
+2b:1.2	שֶׁאֵין	ש/אין	HTr/Tn	-	m	sie nicht	-
+2b:1.3	בְּקִיאִין	בקי	HAampa	-	y	kundig sind	Rabba meint die Vorschrift, den Scheidebrief eigens für die bestimmte Frau zu schreiben. Das Schreiben ist hier mitgedacht.
+2b:1.4	לִשְׁמָהּ	ל/שם	HR/Ncmsc/Sp3fs	-	b	eigens für sie	Rabba meint die Vorschrift, den Scheidebrief eigens für die bestimmte Frau zu schreiben. Das Schreiben ist hier mitgedacht.
+2b:2.1	רָבָא	רבא	ANp	-	S	Rava	Rava spricht von der Beglaubigung des Scheidebriefs anhand der Unterschriften. Das Suffix in לקיימו verweist auf den Brief. Vgl. Jastrow zu קום, Piʿel, Gittin 2b.
+2b:2.2	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2b:2.3	לְפִי	ל/פה	HR/Ncmsc	-	l	weil	-
+2b:2.4	שֶׁאֵין	ש/אין	HTr/Tn	-	m	keine	-
+2b:2.5	עֵדִים	עד	HNcmpa	-	s	Zeugen	Rava spricht von der Beglaubigung des Scheidebriefs anhand der Unterschriften. Das Suffix in לקיימו verweist auf den Brief. Vgl. Jastrow zu קום, Piʿel, Gittin 2b.
+2b:2.6	מְצוּיִין	מצא	HVqsmpa	-	y	verfügbar sind	-
+2b:2.7	לְקַיְּימוֹ	ל/קיים	HR/Vpc/Sp3ms	-	I	um ihn zu beglaubigen	Rava spricht von der Beglaubigung des Scheidebriefs anhand der Unterschriften. Das Suffix in לקיימו verweist auf den Brief. Vgl. Jastrow zu קום, Piʿel, Gittin 2b.
+2b:3.1	מַאי	מאי	APi	-	f	was	-
+2b:3.2	בֵּינַיְיהוּ	בין	AR/Sp3mp	-	b	zwischen ihnen	בינייהו bezieht sich auf die beiden Begründungen. בי תרי bezeichnet zwei gemeinsam Überbringende.
+2b:3.3	אִיכָּא	איכא	AT	-	p	es gibt	-
+2b:3.4	בֵּינַיְיהוּ	בין	AR/Sp3mp	-	b	zwischen ihnen	בינייהו bezieht sich auf die beiden Begründungen. בי תרי bezeichnet zwei gemeinsam Überbringende.
+2b:3.5	דְּאַתְיוּהוּ	ד/אתא	ATr/Vap3mp/Sp3ms	-	p	dass sie ihn brachten	-
+2b:3.6	בֵּי	בית	ANcmsc	-	c	eine Gruppe von	-
+2b:3.7	תְרֵי	תרי	AAcmpa	-	z	zweien	בינייהו bezieht sich auf die beiden Begründungen. בי תרי bezeichnet zwei gemeinsam Überbringende.
+2b:3.8	אִי	אי	AC	-	k	oder	-
+2b:3.9	נָמֵי	נמי	AD	-	d	auch	-
+2b:3.10	מִמְּדִינָה	מן/מדינה	HR/Ncfsa	-	R	aus einem Gebiet	-
+2b:3.11	לִמְדִינָה	ל/מדינה	HR/Ncfsa	-	R	in ein anderes Gebiet	-
+2b:3.12	בְּאֶרֶץ	ב/ארץ	HR/Ncfsc	-	R	im Land	-
+2b:3.13	יִשְׂרָאֵל	ישראל	HNp	-	g	Israel	-
+2b:4.1	אִי	אי	AC	-	k	oder	-
+2b:4.2	נָמֵי	נמי	AD	-	d	auch	-
+2b:4.3	בְּאוֹתָהּ	ב/את	HR/To/Sp3fs	-	a	in demselben	באותה מדינה ist eine Ortsangabe. מדינת הים bezeichnet hier das Ausland.
+2b:4.4	מְדִינָה	מדינה	HNcfsa	-	R	Gebiet	-
+2b:4.5	בִּמְדִינַת	ב/מדינה	HR/Ncfsc	-	R	im Gebiet	באותה מדינה ist eine Ortsangabe. מדינת הים bezeichnet hier das Ausland.
+2b:4.6	הַיָּם	ה/ים	HTd/Ncmsa	-	g	jenseits des Meeres	-
+2b:5.1	וּלְרַבָּה	ו/ל/רבה	AC/R/Np	-	Thema	und nach Rabba	-
+2b:5.2	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+2b:5.3	לְפִי	ל/פה	HR/Ncmsc	-	l	weil	-
+2b:5.4	שֶׁאֵין	ש/אין	HTr/Tn	-	m	sie nicht	-
+2b:5.5	בְּקִיאִין	בקי	HAampa	-	y	kundig sind	-
+2b:5.6	לִשְׁמָהּ	ל/שם	HR/Ncmsc/Sp3fs	-	b	eigens für sie	-
+2b:5.7	לִיבְעֵי	בעי	AVqi3ms	-	p	man müsste verlangen	Die Forderung nach zwei Zeugen ist ein Einwand. Mit עד אחד beginnt die Antwort.
+2b:5.8	תְּרֵי	תרי	AAcmpa	-	o	zwei Zeugen	-
+2b:5.9	מִידֵּי	מידי	ANcmsa	-	Vergleich	so	-
+2b:5.10	דְּהָוֵה	ד/הוי	ATr/Vqrmsa	-	p	wie es ist	-
+2b:5.11	אַכֹּל	על/כל	AR/Ncmsc	-	z	bei allen	-
+2b:5.12	עֵדֻיוֹת	עדות	HNcfpa	-	B	Zeugenaussagen	-
+2b:5.13	שֶׁבַּתּוֹרָה	ש/ב/תורה	HTr/Rd/Ncfsa	-	a	in der Tora	-
+2b:5.14	עֵד	עד	HNcmsa	-	s	Zeuge	Die Forderung nach zwei Zeugen ist ein Einwand. Mit עד אחד beginnt die Antwort.
+2b:5.15	אֶחָד	אחד	HAcmsa	-	z	ein einzelner	-
+2b:5.16	נֶאֱמָן	אמן	HVNrmsa	-	y	ist glaubwürdig	-
+2b:5.17	בְּאִיסּוּרִין	ב/איסור	HR/Ncmpa	-	b	in Verbotsfragen	-
+2b:6.1	אֵימוֹר	אמר	AVqv2ms	-	j	nimm an	-
+2b:6.2	דְּאָמְרִינַן	ד/אמר	ATr/Vqrmpa	1cp	v	dass wir sagen	-
+2b:6.3	עֵד	עד	HNcmsa	-	s	Zeuge	-
+2b:6.4	אֶחָד	אחד	HAcmsa	-	z	ein einzelner	-
+2b:6.5	נֶאֱמָן	אמן	HVNrmsa	-	y	ist glaubwürdig	-
+2b:6.6	בְּאִיסּוּרִין	ב/איסור	HR/Ncmpa	-	b	in Verbotsfragen	-
+2b:6.7	כְּגוֹן	כגון	AR	-	Vergleich	wie bei	-
+2b:6.8	חֲתִיכָה	חתיכה	HNcfsa	-	B	einem Stück	-
+2b:6.9	סָפֵק	ספק	HNcmsa	-	y	möglicherweise	-
+2b:6.10	שֶׁל	של	HR	-	r	aus	-
+2b:6.11	חֵלֶב	חלב	HNcmsa	-	B	verbotenem Fett	חֵלֶב und שומן bezeichnen hier zwei rechtlich verschiedene Arten von Fett. Der Verbotsstatus des Stückes war zuvor offen.
+2b:6.12	סָפֵק	ספק	HNcmsa	-	y	möglicherweise	-
+2b:6.13	שֶׁל	של	HR	-	r	aus	-
+2b:6.14	שׁוּמָּן	שומן	HNcmsa	-	B	erlaubtem Fett	חֵלֶב und שומן bezeichnen hier zwei rechtlich verschiedene Arten von Fett. Der Verbotsstatus des Stückes war zuvor offen.
+2b:6.15	דְּלָא	ד/לא	ATr/Tn	-	m	wo nicht	-
+2b:6.16	אִיתַּחְזַק	חזק	AVtp3ms	-	p	festgestellt war	-
+2b:6.17	אִיסּוּרָא	איסור	ANcmsd	-	s	das Verbot	-
+2b:7.1	אֲבָל	אבל	AC	-	k	aber	-
+2b:7.2	הָכָא	הכא	AD	-	R	hier	-
+2b:7.3	דְּאִיתַּחְזַק	ד/חזק	ATr/Vtp3ms	-	p	wo feststand	-
+2b:7.4	אִיסּוּרָא	איסור	ANcmsd	-	s	das Verbot	-
+2b:7.5	דְּאֵשֶׁת	ד/אשה	ATr/Ncfsc	-	c	betreffend die Frau	אשת איש bezeichnet die verheiratete Frau. Bei משנים ist die Zahl der nötigen Zeugen gemeint.
+2b:7.6	אִישׁ	איש	HNcmsa	-	g	eines Mannes	-
+2b:7.7	הָוֵי	הוי	AVqrmsa	-	K	es ist	-
+2b:7.8	דָּבָר	דבר	HNcmsa	-	y	eine Sache	-
+2b:7.9	שֶׁבָּעֶרְוָה	ש/ב/ערוה	HTr/Rd/Ncfsa	-	a	des geschlechtlichen Verbots	-
+2b:7.10	וְאֵין	ו/אין	HC/Tn	-	m	und es gibt keine	-
+2b:7.11	דָּבָר	דבר	HNcmsa	-	s	Sache	-
+2b:7.12	שֶׁבְּעֶרְוָה	ש/ב/ערוה	HTr/R/Ncfsa	-	a	des geschlechtlichen Verbots	-
+2b:7.13	פָּחוֹת	פחות	HAamsa	-	y	mit weniger	-
+2b:7.14	מִשְּׁנַיִם	מן/שנים	HR/Acmpa	-	Vergleich	als zweien	אשת איש bezeichnet die verheiratete Frau. Bei משנים ist die Zahl der nötigen Zeugen gemeint.
+2b:8.1	רוֹב	רוב	HNcmsa	-	s	die Mehrheit	-
+2b:8.2	בְּקִיאִין	בקי	HAampa	-	y	ist kundig	-
+2b:8.3	הֵן	הן	HPp3fp	-	K	sie sind	-
+2b:8.4	וַאֲפִילּוּ	ו/אפילו	HC/D	-	d	und sogar	-
+2b:8.5	לְרַבִּי	ל/רבי	HR/Ncmsc	-	t	nach Rabbi	-
+2b:8.6	מֵאִיר	מאיר	HNp	-	B	Meir	-
+2b:8.7	דְּחָיֵישׁ	ד/חוש	ATr/Vqrmsa	-	p	der berücksichtigt	-
+2b:8.8	לְמִיעוּטָא	ל/מיעוט	AR/Ncmsd	-	b	die Minderheit	-
+2b:8.9	סְתָם	סתם	AD	-	d	gewöhnlich	-
+2b:8.10	סָפְרֵי	ספר	ANcmpc	-	c	die Schreiber	ספרי sind hier die Schreiber bei Gericht. Der Infinitiv verstärkt גמירי und unterstreicht ihre Ausbildung.
+2b:8.11	דְּדַיָּינֵי	ד/דיין	ATr/Ncmpa	-	g	der Richter	-
+2b:8.12	מִיגְמָר	גמר	AVqc	-	I	lernen	ספרי sind hier die Schreiber bei Gericht. Der Infinitiv verstärkt גמירי und unterstreicht ihre Ausbildung.
+2b:8.13	גְּמִירִי	גמר	AVqsmpa	-	p	sind geschult	ספרי sind hier die Schreiber bei Gericht. Der Infinitiv verstärkt גמירי und unterstreicht ihre Ausbildung.
+2b:8.14	וְרַבָּנַן	ו/רבנן	AC/Ncmpa	-	s	und die Weisen	-
+2b:8.15	הוּא	הוא	APp3ms	-	K	sind es	-
+2b:8.16	דְּאַצְרוּךְ	ד/צרך	ATr/Vap3mp	-	p	die es verlangten	-
+2b:8.17	וְהָכָא	ו/הכא	AC/D	-	R	und hier	Der Satz läuft über die Blattgrenze weiter. Die Erleichterung soll verhindern, dass die Frau wegen einer ungeklärten Scheidung nicht wieder heiraten kann.
+3a:1.1	מִשּׁוּם	מן/שום	AR/Ncmsc	-	r	wegen	-
+3a:1.2	עִיגּוּנָא	עיגון	ANcmsd	-	B	der Gefahr einer Bindung an die Ehe	Der Satz läuft über die Blattgrenze weiter. Die Erleichterung soll verhindern, dass die Frau wegen einer ungeklärten Scheidung nicht wieder heiraten kann.
+3a:1.3	אַקִּילוּ	קלל	AVap3mp	-	p	sie erleichterten	Der Satz läuft über die Blattgrenze weiter. Die Erleichterung soll verhindern, dass die Frau wegen einer ungeklärten Scheidung nicht wieder heiraten kann.
+3a:1.4	בַּהּ	ב	AR/Sp3fs	-	b	ihr	-
+3a:1.5	רַבָּנַן	רבנן	ANcmpa	-	s	die Weisen	-
+3a:2.1	הַאי	האי	APdxms	-	h	dies	-
+3a:2.2	קוּלָּא	קולא	ANcfsd	-	y	eine Erleichterung	Das erste Glied ist eine Rückfrage. חד bezeichnet im zweiten Fall einen einzigen Überbringer, dessen Aussage der Ehemann anfechten könnte.
+3a:2.3	הוּא	הוא	APp3ms	-	K	ist	-
+3a:2.4	חוּמְרָא	חומרא	ANcfsd	-	y	eine Erschwerung	Das erste Glied ist eine Rückfrage. חד bezeichnet im zweiten Fall einen einzigen Überbringer, dessen Aussage der Ehemann anfechten könnte.
+3a:2.5	הוּא	הוא	APp3ms	-	K	ist es	-
+3a:2.6	דְּאִי	ד/אי	ATr/C	-	l	denn wenn	-
+3a:2.7	מַצְרְכַתְּ	צרך	AVarmsa	2ms	p	du verlangst	-
+3a:2.8	לֵיהּ	ל	AR/Sp3ms	-	b	dafür	-
+3a:2.9	תְּרֵי	תרי	AAcmpa	-	o	zwei	-
+3a:2.10	לָא	לא	ATn	-	m	nicht	-
+3a:2.11	אָתֵי	אתא	AVqrmsa	-	p	kommt	-
+3a:2.12	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+3a:2.13	מְעַרְעֵר	ערער	HVprmsa	-	p	erhebt Einspruch	-
+3a:2.14	וּפָסֵיל	ו/פסל	AC/Vqrmsa	-	p	und entkräftet	-
+3a:2.15	לֵיהּ	ל	AR/Sp3ms	-	o	ihn	-
+3a:2.16	חַד	חד	AAcmsa	-	z	bei einem	Das erste Glied ist eine Rückfrage. חד bezeichnet im zweiten Fall einen einzigen Überbringer, dessen Aussage der Ehemann anfechten könnte.
+3a:2.17	אָתֵי	אתא	AVqrmsa	-	p	kommt	-
+3a:2.18	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+3a:2.19	וּמְעַרְעֵר	ו/ערער	HC/Vprmsa	-	p	und erhebt Einspruch	-
+3a:2.20	וּפָסֵיל	ו/פסל	AC/Vqrmsa	-	p	und entkräftet	-
+3a:2.21	לֵיהּ	ל	AR/Sp3ms	-	o	ihn	-
+3a:3.1	כֵּיוָן	כיון	AC	-	l	da	-
+3a:3.2	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	gesagt hat	-
+3a:3.3	מָר	מר	ANcmsa	-	S	der Meister	-
+3a:3.4	בִּפְנֵי	ב/פנים	HR/Ncmpc	-	r	vor	-
+3a:3.5	כַּמָּה	כמה	APi	-	f	wie vielen	-
+3a:3.6	נוֹתְנוֹ	נתן	HVqrmsa/Sp3ms	-	p	übergibt er ihn	Der Überbringer prüft vor der Übergabe sorgfältig, um seine eigene Glaubwürdigkeit nicht zu schädigen. Die beiden Auffassungen sind hier keinem der beiden Lehrer einzeln zugewiesen.
+3a:3.7	לָהּ	ל	HR/Sp3fs	-	i	ihr	-
+3a:3.8	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+3a:3.9	יוֹחָנָן	יוחנן	HNp	-	S	Jochanan	-
+3a:3.10	וְרַבִּי	ו/רבי	HC/Ncmsc	-	t	und Rabbi	-
+3a:3.11	חֲנִינָא	חנינא	HNp	-	S	Chanina	-
+3a:3.12	חַד	חד	AAcmsa	-	s	einer	-
+3a:3.13	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:3.14	בִּפְנֵי	ב/פנים	HR/Ncmpc	-	r	vor	-
+3a:3.15	שְׁנַיִם	שנים	HAcmpa	-	B	zweien	-
+3a:3.16	וְחַד	ו/חד	AC/Acmsa	-	s	und einer	-
+3a:3.17	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:3.18	בִּפְנֵי	ב/פנים	HR/Ncmpc	-	r	vor	-
+3a:3.19	שְׁלֹשָׁה	שלש	HAcmsa	-	B	dreien	-
+3a:3.20	מֵעִיקָּרָא	מן/עיקר	AR/Ncmsd	-	D	von Anfang an	-
+3a:3.21	מִידָּק	דקק	AVqc	-	I	genau prüfen	-
+3a:3.22	דָּיֵיק	דקק	AVqrmsa	-	p	prüft er sorgfältig	Der Überbringer prüft vor der Übergabe sorgfältig, um seine eigene Glaubwürdigkeit nicht zu schädigen. Die beiden Auffassungen sind hier keinem der beiden Lehrer einzeln zugewiesen.
+3a:3.23	וְלָא	ו/לא	AC/Tn	-	m	und nicht	-
+3a:3.24	אָתֵי	אתא	AVqrmsa	-	H	kommt er dazu	-
+3a:3.25	לְאוֹרוֹעֵי	ל/רעע	AR/Vac	-	I	zu schädigen	-
+3a:3.26	נַפְשֵׁיהּ	נפש	ANcfsc/Sp3ms	-	o	sich selbst	Der Überbringer prüft vor der Übergabe sorgfältig, um seine eigene Glaubwürdigkeit nicht zu schädigen. Die beiden Auffassungen sind hier keinem der beiden Lehrer einzeln zugewiesen.
+3a:4.1	וּלְרָבָא	ו/ל/רבא	AC/R/Np	-	Thema	und nach Rava	Der Einwand richtet sich nun an Rava. Vergleichsfall ist die übliche Beglaubigung anderer Urkunden.
+3a:4.2	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+3a:4.3	לְפִי	ל/פה	HR/Ncmsc	-	l	weil	-
+3a:4.4	שֶׁאֵין	ש/אין	HTr/Tn	-	m	keine	-
+3a:4.5	עֵדִים	עד	HNcmpa	-	s	Zeugen	-
+3a:4.6	מְצוּיִין	מצא	HVqsmpa	-	y	verfügbar sind	-
+3a:4.7	לְקַיְּימוֹ	ל/קיים	HR/Vpc/Sp3ms	-	I	um ihn zu beglaubigen	-
+3a:4.8	לִיבְעֵי	בעי	AVqi3ms	-	p	man müsste verlangen	-
+3a:4.9	תְּרֵי	תרי	AAcmpa	-	o	zwei Zeugen	-
+3a:4.10	מִידֵּי	מידי	ANcmsa	-	Vergleich	so	-
+3a:4.11	דְּהָוֵה	ד/הוי	ATr/Vqrmsa	-	p	wie es ist	-
+3a:4.12	אַקִּיּוּם	על/קיום	AR/Ncmsc	-	c	bei der Beglaubigung	Der Einwand richtet sich nun an Rava. Vergleichsfall ist die übliche Beglaubigung anderer Urkunden.
+3a:4.13	שְׁטָרוֹת	שטר	HNcmpa	-	g	von Urkunden	-
+3a:4.14	דְּעָלְמָא	ד/עלמא	ATr/Ncmsd	-	a	im Allgemeinen	-
+3a:4.15	עֵד	עד	HNcmsa	-	s	Zeuge	-
+3a:4.16	אֶחָד	אחד	HAcmsa	-	z	ein einzelner	-
+3a:4.17	נֶאֱמָן	אמן	HVNrmsa	-	y	ist glaubwürdig	-
+3a:4.18	בְּאִיסּוּרִין	ב/איסור	HR/Ncmpa	-	b	in Verbotsfragen	-
+3a:5.1	אֵימַר	אמר	AVqv2ms	-	j	nimm an	Der Einwand aus 2b wird gegen Ravas Begründung erneut vorgebracht. Hier fehlt das ד vor איתחזק.
+3a:5.2	דְּאָמְרִינַן	ד/אמר	ATr/Vqrmpa	1cp	v	dass wir sagen	-
+3a:5.3	עֵד	עד	HNcmsa	-	s	Zeuge	-
+3a:5.4	אֶחָד	אחד	HAcmsa	-	z	ein einzelner	-
+3a:5.5	נֶאֱמָן	אמן	HVNrmsa	-	y	ist glaubwürdig	-
+3a:5.6	בְּאִיסּוּרִין	ב/איסור	HR/Ncmpa	-	b	in Verbotsfragen	-
+3a:5.7	כְּגוֹן	כגון	AR	-	Vergleich	wie bei	-
+3a:5.8	חֲתִיכָה	חתיכה	HNcfsa	-	B	einem Stück	-
+3a:5.9	סָפֵק	ספק	HNcmsa	-	y	möglicherweise	-
+3a:5.10	שֶׁל	של	HR	-	r	aus	-
+3a:5.11	חֵלֶב	חלב	HNcmsa	-	B	verbotenem Fett	-
+3a:5.12	סָפֵק	ספק	HNcmsa	-	y	möglicherweise	-
+3a:5.13	שֶׁל	של	HR	-	r	aus	-
+3a:5.14	שׁוּמָּן	שומן	HNcmsa	-	B	erlaubtem Fett	-
+3a:5.15	דְּלָא	ד/לא	ATr/Tn	-	m	wo nicht	-
+3a:5.16	אִיתַּחְזַק	חזק	AVtp3ms	-	p	festgestellt war	-
+3a:5.17	אִיסּוּרָא	איסור	ANcmsd	-	s	das Verbot	-
+3a:5.18	אֲבָל	אבל	AC	-	k	aber	-
+3a:5.19	הָכָא	הכא	AD	-	R	hier	-
+3a:5.20	אִיתַּחְזַק	חזק	AVtp3ms	-	p	es stand fest	Der Einwand aus 2b wird gegen Ravas Begründung erneut vorgebracht. Hier fehlt das ד vor איתחזק.
+3a:5.21	אִיסּוּרָא	איסור	ANcmsd	-	s	das Verbot	-
+3a:5.22	דְּאֵשֶׁת	ד/אשה	ATr/Ncfsc	-	c	betreffend die Frau	-
+3a:5.23	אִישׁ	איש	HNcmsa	-	g	eines Mannes	-
+3a:5.24	הָוֵי	הוי	AVqrmsa	-	K	es ist	-
+3a:5.25	דָּבָר	דבר	HNcmsa	-	y	eine Sache	-
+3a:5.26	שֶׁבָּעֶרְוָה	ש/ב/ערוה	HTr/Rd/Ncfsa	-	a	des geschlechtlichen Verbots	-
+3a:5.27	וְאֵין	ו/אין	HC/Tn	-	m	und es gibt keine	-
+3a:5.28	דָּבָר	דבר	HNcmsa	-	s	Sache	-
+3a:5.29	שֶׁבָּעֶרְוָה	ש/ב/ערוה	HTr/R/Ncfsa	-	a	des geschlechtlichen Verbots	-
+3a:5.30	פָּחוֹת	פחות	HAamsa	-	y	mit weniger	-
+3a:5.31	מִשְּׁנַיִם	מן/שנים	HR/Acmpa	-	Vergleich	als zweien	-
+3a:6.1	בְּדִין	ב/דין	AR/Ncmsa	-	y	rechtens	-
+3a:6.2	הוּא	הוא	APp3ms	-	K	wäre es	-
+3a:6.3	דִּבְקִיּוּם	ד/ב/קיום	ATr/R/Ncmsc	-	c	dass bei der Beglaubigung	-
+3a:6.4	שְׁטָרוֹת	שטר	HNcmpa	-	g	von Urkunden	-
+3a:6.5	נָמֵי	נמי	AD	-	d	auch	-
+3a:6.6	לָא	לא	ATn	-	m	nicht	-
+3a:6.7	לִיבְעֵי	בעי	AVqi3ms	-	p	man verlangen sollte	-
+3a:6.8	כִּדְרֵישׁ	כ/ד/ריש	AR/Tr/Np	-	Vergleich	nach Resch	-
+3a:6.9	לָקִישׁ	לקיש	ANp	-	N	Lakisch	-
+3a:6.10	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	denn es sagte	-
+3a:6.11	רֵישׁ	ריש	ANp	-	S	Resch	-
+3a:6.12	לָקִישׁ	לקיש	ANp	-	N	Lakisch	-
+3a:6.13	עֵדִים	עד	HNcmpa	-	s	Zeugen	Die unterzeichnenden Zeugen gelten als bereits vor Gericht vernommen. Das feminine נחקרה bezieht sich auf עדותן.
+3a:6.14	הַחֲתוּמִים	ה/חתם	HTd/Vqsmpa	-	a	die unterzeichnet haben	-
+3a:6.15	עַל	על	HR	-	r	auf	-
+3a:6.16	הַשְּׁטָר	ה/שטר	HTd/Ncmsa	-	B	der Urkunde	-
+3a:6.17	נַעֲשׂוּ	עשה	HVNp3cp	-	p	gelten	Die unterzeichnenden Zeugen gelten als bereits vor Gericht vernommen. Das feminine נחקרה bezieht sich auf עדותן.
+3a:6.18	כְּמִי	כ/מי	HR/Pi	-	Vergleich	wie jemand	-
+3a:6.19	שֶׁנֶּחְקְרָה	ש/חקר	HTr/VNp3fs	-	p	dessen geprüft wurde	-
+3a:6.20	עֵדוּתָן	עדות	HNcfsc/Sp3mp	-	s	ihre Aussage	Die unterzeichnenden Zeugen gelten als bereits vor Gericht vernommen. Das feminine נחקרה bezieht sich auf עדותן.
+3a:6.21	בְּבֵית	ב/בית	HR/Ncmsc	-	c	vor dem Haus	-
+3a:6.22	דִּין	דין	HNcmsa	-	g	des Gerichts	-
+3a:6.23	וְרַבָּנַן	ו/רבנן	AC/Ncmpa	-	s	und die Weisen	-
+3a:6.24	הוּא	הוא	APp3ms	-	K	sind es	-
+3a:6.25	דְּאַצְרוּךְ	ד/צרך	ATr/Vap3mp	-	p	die es verlangten	-
+3a:6.26	וְהָכָא	ו/הכא	AC/D	-	R	und hier	-
+3a:6.27	מִשּׁוּם	מן/שום	AR/Ncmsc	-	r	wegen	-
+3a:6.28	עִיגּוּנָא	עיגון	ANcmsd	-	B	der Gefahr fortdauernder Ehebindung	-
+3a:6.29	אַקִּילוּ	קלל	AVap3mp	-	p	sie erleichterten	-
+3a:6.30	בַּהּ	ב	AR/Sp3fs	-	b	ihr	-
+3a:6.31	רַבָּנַן	רבנן	ANcmpa	-	s	die Weisen	-
+3a:7.1	הַאי	האי	APdxms	-	h	dies	-
+3a:7.2	קוּלָּא	קולא	ANcfsd	-	y	eine Erleichterung	Einwand und Antwort aus den Segmenten 2 und 3 kehren hier im Zusammenhang mit der Beglaubigung nach Rava wieder. Der Überbringer prüft, bevor er vor Zeugen übergibt.
+3a:7.3	הוּא	הוא	APp3ms	-	K	ist	-
+3a:7.4	חוּמְרָא	חומרא	ANcfsd	-	y	eine Erschwerung	-
+3a:7.5	הוּא	הוא	APp3ms	-	K	ist es	-
+3a:7.6	דְּאִי	ד/אי	ATr/C	-	l	denn wenn	-
+3a:7.7	מַצְרְכַתְּ	צרך	AVarmsa	2ms	p	du verlangst	-
+3a:7.8	לֵיהּ	ל	AR/Sp3ms	-	b	dafür	-
+3a:7.9	תְּרֵי	תרי	AAcmpa	-	o	zwei	-
+3a:7.10	לָא	לא	ATn	-	m	nicht	-
+3a:7.11	אָתֵי	אתא	AVqrmsa	-	p	kommt	-
+3a:7.12	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	Einwand und Antwort aus den Segmenten 2 und 3 kehren hier im Zusammenhang mit der Beglaubigung nach Rava wieder. Der Überbringer prüft, bevor er vor Zeugen übergibt.
+3a:7.13	מְעַרְעֵר	ערער	HVprmsa	-	p	erhebt Einspruch	-
+3a:7.14	וּפָסֵיל	ו/פסל	AC/Vqrmsa	-	p	und entkräftet	-
+3a:7.15	לֵיהּ	ל	AR/Sp3ms	-	o	ihn	-
+3a:7.16	חַד	חד	AAcmsa	-	z	bei einem	-
+3a:7.17	אָתֵי	אתא	AVqrmsa	-	p	kommt	-
+3a:7.18	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+3a:7.19	וּמְעַרְעֵר	ו/ערער	HC/Vprmsa	-	p	und erhebt Einspruch	-
+3a:7.20	וּפָסֵיל	ו/פסל	AC/Vqrmsa	-	p	und entkräftet	-
+3a:7.21	לֵיהּ	ל	AR/Sp3ms	-	o	ihn	-
+3a:7.22	כֵּיוָן	כיון	AC	-	l	da	-
+3a:7.23	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	gesagt hat	-
+3a:7.24	מָר	מר	ANcmsa	-	S	der Meister	-
+3a:7.25	בִּפְנֵי	ב/פנים	HR/Ncmpc	-	r	vor	-
+3a:7.26	כַּמָּה	כמה	APi	-	f	wie vielen	-
+3a:7.27	נוֹתְנוֹ	נתן	HVqrmsa/Sp3ms	-	p	übergibt er ihn	-
+3a:7.28	לָהּ	ל	HR/Sp3fs	-	i	ihr	-
+3a:7.29	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+3a:7.30	יוֹחָנָן	יוחנן	HNp	-	S	Jochanan	-
+3a:7.31	וְרַבִּי	ו/רבי	HC/Ncmsc	-	t	und Rabbi	-
+3a:7.32	חֲנִינָא	חנינא	HNp	-	S	Chanina	-
+3a:7.33	חַד	חד	AAcmsa	-	s	einer	-
+3a:7.34	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:7.35	בִּפְנֵי	ב/פנים	HR/Ncmpc	-	r	vor	-
+3a:7.36	שְׁנַיִם	שנים	HAcmpa	-	B	zweien	-
+3a:7.37	וְחַד	ו/חד	AC/Acmsa	-	s	und einer	-
+3a:7.38	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3a:7.39	בִּפְנֵי	ב/פנים	HR/Ncmpc	-	r	vor	-
+3a:7.40	שְׁלֹשָׁה	שלש	HAcmsa	-	B	dreien	-
+3a:7.41	מֵעִיקָּרָא	מן/עיקר	AR/Ncmsd	-	D	von Anfang an	-
+3a:7.42	מִידָּק	דקק	AVqc	-	I	genau prüfen	-
+3a:7.43	דָּיֵיק	דקק	AVqrmsa	-	p	prüft er sorgfältig	Einwand und Antwort aus den Segmenten 2 und 3 kehren hier im Zusammenhang mit der Beglaubigung nach Rava wieder. Der Überbringer prüft, bevor er vor Zeugen übergibt.
+3a:7.44	וְלָא	ו/לא	AC/Tn	-	m	und nicht	-
+3a:7.45	אָתֵי	אתא	AVqrmsa	-	H	kommt er dazu	-
+3a:7.46	לְאוֹרוֹעֵי	ל/רעע	AR/Vac	-	I	zu schädigen	-
+3a:7.47	נַפְשֵׁיהּ	נפש	ANcfsc/Sp3ms	-	o	sich selbst	-
+3a:8.1	וְרָבָא	ו/רבא	AC/Np	-	Thema	und Rava	-
+3a:8.2	מַאי	מאי	APi	-	f	welcher	-
+3a:8.3	טַעְמָא	טעם	ANcmsd	-	s	Grund	-
+3a:8.4	לָא	לא	ATn	-	m	nicht	-
+3a:8.5	אָמַר	אמר	AVqp3ms	-	v	er sagte	-
+3a:8.6	כְּרַבָּה	כ/רבה	AR/Np	-	Vergleich	wie Rabba	-
+3a:8.7	אָמַר	אמר	AVqp3ms	-	v	er könnte sagen	-
+3a:8.8	לָךְ	ל	AR/Sp2ms	-	i	dir	-
+3a:8.9	מִי	מי	ATi	-	f	etwa	-
+3a:8.10	קָתָנֵי	קא/תני	AT/Vqrmsa	-	v	lehrt er	Rava fragt nach einem hypothetischen Wortlaut. Gerade der Zusatz לשמה steht nicht in der Formel der Mischna.
+3a:8.11	בְּפָנַי	ב/פנים	HR/Ncmpc/Sp1cs	-	d	in meiner Gegenwart	-
+3a:8.12	נִכְתַּב	כתב	HVNp3ms	-	p	wurde geschrieben	-
+3a:8.13	לִשְׁמָהּ	ל/שם	HR/Ncmsc/Sp3fs	-	d	eigens für sie	Rava fragt nach einem hypothetischen Wortlaut. Gerade der Zusatz לשמה steht nicht in der Formel der Mischna.
+3a:8.14	בְּפָנַי	ב/פנים	HR/Ncmpc/Sp1cs	-	d	in meiner Gegenwart	-
+3a:8.15	נֶחְתַּם	חתם	HVNp3ms	-	p	wurde unterschrieben	-
+3a:8.16	לִשְׁמָהּ״	ל/שם	HR/Ncmsc/Sp3fs	-	d	eigens für sie	Rava fragt nach einem hypothetischen Wortlaut. Gerade der Zusatz לשמה steht nicht in der Formel der Mischna.
+3a:9.1	וְרַבָּה	ו/רבה	AC/Np	-	Thema	und Rabba	-
+3a:9.2	בְּדִין	ב/דין	AR/Ncmsa	-	y	rechtens	-
+3a:9.3	הוּא	הוא	APp3ms	-	K	wäre es	-
+3a:9.4	דְּלִיתְנֵי	ד/תני	ATr/Vqi3ms	-	v	dass er lehrte	-
+3a:9.5	הָכִי	הכי	AD	-	d	so	-
+3a:9.6	אֶלָּא	אלא	AC	-	k	nur	-
+3a:9.7	דְּאִי	ד/אי	ATr/C	-	l	dass wenn	-
+3a:9.8	מַפְּשַׁתְּ	פוש	AVarmsa	2ms	p	du verlängerst	-
+3a:9.9	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+3a:9.10	דִּיבּוּרָא	דיבור	ANcmsd	-	o	die Formel	-
+3a:9.11	אָתֵי	אתא	AVqrmsa	-	H	er kommt dazu	-
+3a:9.12	לְמִגְזְּיֵיהּ	ל/גזז	AR/Vqc/Sp3ms	-	I	sie zu kürzen	-
+3a:10.1	הַשְׁתָּא	השתא	AD	-	D	jetzt	-
+3a:10.2	נָמֵי	נמי	AD	-	d	auch	-
+3a:10.3	אָתֵי	אתא	AVqrmsa	-	H	er kommt dazu	-
+3a:10.4	לְמִגְזְּיֵיהּ	ל/גזז	AR/Vqc/Sp3ms	-	I	sie zu kürzen	-
+3a:10.5	חֲדָא	חד	AAcfsa	-	o	eines	Gezählt werden die Wörter der längeren und der kürzeren Formel, keine Zeugen.
+3a:10.6	מִתְּלָת	מן/תלת	AR/Acfsa	-	b	von dreien	-
+3a:10.7	גָּאֵיז	גזז	AVqrmsa	-	p	lässt er aus	-
+3a:10.8	חֲדָא	חד	AAcfsa	-	o	eines	-
+3a:10.9	מִתַּרְתֵּי	מן/תרתין	AR/Acfsa	-	b	von zweien	Gezählt werden die Wörter der längeren und der kürzeren Formel, keine Zeugen.
+3a:10.10	לָא	לא	ATn	-	m	nicht	-
+3a:10.11	גָּאֵיז	גזז	AVqrmsa	-	p	lässt er aus	-
+3a:11.1	וְרַבָּה	ו/רבה	AC/Np	-	Thema	und Rabba	-
+3a:11.2	מַאי	מאי	APi	-	f	welcher	-
+3a:11.3	טַעְמָא	טעם	ANcmsd	-	s	Grund	-
+3a:11.4	לָא	לא	ATn	-	m	nicht	-
+3a:11.5	אָמַר	אמר	AVqp3ms	-	v	er sagte	-
+3a:11.6	כְּרָבָא	כ/רבא	AR/Np	-	Vergleich	wie Rava	-
+3a:11.7	אָמַר	אמר	AVqp3ms	-	v	er könnte sagen	-
+3a:11.8	לָךְ	ל	AR/Sp2ms	-	i	dir	-
+3a:11.9	אִם	אם	HC	-	l	wenn	-
+3a:11.10	כֵּן	כן	HD	-	d	so	-
+3a:11.11	נִיתְנֵי	תני	AVqi3ms	-	v	er soll lehren	-
+3a:11.12	בְּפָנַי	ב/פנים	HR/Ncmpc/Sp1cs	-	d	in meiner Gegenwart	-
+3a:11.13	נֶחְתַּם״	חתם	HVNp3ms	-	p	wurde unterschrieben	Rabba unterscheidet Unterschrift und Niederschrift. Gerade die Nennung des Schreibens begründet für ihn die Zweckbestimmung.
+3a:11.14	וְתוּ	ו/תו	AC/D	-	d	und weiter	-
+3a:11.15	לָא	לא	ATn	-	m	nichts	-
+3a:11.16	בְּפָנַי	ב/פנים	HR/Ncmpc/Sp1cs	-	d	in meiner Gegenwart	-
+3a:11.17	נִכְתַּב״	כתב	HVNp3ms	-	p	wurde geschrieben	Rabba unterscheidet Unterschrift und Niederschrift. Gerade die Nennung des Schreibens begründet für ihn die Zweckbestimmung.
+3a:11.18	לְמָה	ל/מה	HR/Pi	-	f	wozu	-
+3a:11.19	לִי	ל	AR/Sp1cs	-	i	mir	-
+3a:11.20	שְׁמַע	שמע	AVqv2ms	-	p	schließe	-
+3a:11.21	מִינַּהּ	מן	AR/Sp3fs	-	b	daraus	-
+3a:11.22	בָּעֵינַן	בעי	AVqrmpa	1cp	p	wir verlangen	-
+3a:11.23	לִשְׁמָהּ	ל/שם	HR/Ncmsc/Sp3fs	-	d	eigens für sie	Rabba unterscheidet Unterschrift und Niederschrift. Gerade die Nennung des Schreibens begründet für ihn die Zweckbestimmung.
+3a:12.1	וְרָבָא	ו/רבא	AC/Np	-	Thema	und Rava	-
+3a:12.2	בְּדִין	ב/דין	AR/Ncmsa	-	y	rechtens	-
+3a:12.3	הוּא	הוא	APp3ms	-	K	wäre es	-
+3a:12.4	דְּלִיתְנֵי	ד/תני	ATr/Vqi3ms	-	v	dass er lehrte	-
+3a:12.5	הָכִי	הכי	AD	-	d	so	-
+3a:12.6	אֶלָּא	אלא	AC	-	k	nur	-
+3a:12.7	דְּאִם	ד/אם	ATr/C	-	l	dass wenn	-
+3a:12.8	כֵּן	כן	HD	-	d	so	-
+3a:12.9	אָתֵי	אתא	AVqrmsa	-	H	es kommt dazu	-
+3a:12.10	לְאִיחַלּוֹפֵי	ל/חלף	AR/Vtc	-	I	verwechselt zu werden	-
+3a:12.11	בְּקִיּוּם	ב/קיום	HR/Ncmsc	-	c	mit der Beglaubigung	-
+3a:12.12	שְׁטָרוֹת	שטר	HNcmpa	-	g	von Urkunden	-
+3a:12.13	דְּעָלְמָא	ד/עלמא	ATr/Ncmsd	-	a	im Allgemeinen	-
+3a:12.14	בְּעֵד	ב/עד	HR/Ncmsa	-	b	durch einen Zeugen	-
+3a:12.15	אֶחָד	אחד	HAcmsa	-	z	einzigen	-
+3a:13.1	וְרַבָּה	ו/רבה	AC/Np	-	Thema	und Rabba	-
+3a:13.2	מִי	מי	ATi	-	f	etwa	-
+3a:13.3	דָּמֵי	דמי	AVqrmsa	-	p	ist es vergleichbar	-
+3a:13.4	הָתָם	התם	AD	-	R	dort	-
+3a:13.5	יָדְעִינַן״	ידע	AVqrmpa	1cp	q	wir kennen	-
+3a:13.6	הָכָא	הכא	AD	-	R	hier	-
+3a:13.7	בְּפָנַי״	ב/פנים	HR/Ncmpc/Sp1cs	-	q	in meiner Gegenwart	-
+3a:14.1	הָתָם	התם	AD	-	R	dort	-
+3a:14.2	אִשָּׁה	אשה	HNcfsa	-	s	eine Frau	-
+3a:14.3	לָא	לא	ATn	-	m	nicht	-
+3a:14.4	מְהֵימְנָא	הימן	AVarfsa	-	y	glaubwürdig	-
+3a:14.5	הָכָא	הכא	AD	-	R	hier	-
+3a:14.6	אִשָּׁה	אשה	HNcfsa	-	s	eine Frau	-
+3a:14.7	מְהֵימְנָא	הימן	AVarfsa	-	y	glaubwürdig	-
+3a:14.8	הָתָם	התם	AD	-	R	dort	-
+3a:14.9	בַּעַל	בעל	HNcmsc	-	c	Beteiligter	בעל דבר bezeichnet eine beteiligte Partei. In 3a, Segment 2, verweist בעל dagegen auf den Ehemann.
+3a:14.10	דָּבָר	דבר	HNcmsa	-	g	an der Sache	-
+3a:14.11	לָא	לא	ATn	-	m	nicht	-
+3a:14.12	מְהֵימַן	הימן	AVarmsa	-	y	glaubwürdig	-
+3a:14.13	הָכָא	הכא	AD	-	R	hier	-
+3a:14.14	בַּעַל	בעל	HNcmsc	-	c	Beteiligter	בעל דבר bezeichnet eine beteiligte Partei. In 3a, Segment 2, verweist בעל dagegen auf den Ehemann.
+3a:14.15	דָּבָר	דבר	HNcmsa	-	g	an der Sache	-
+3a:14.16	מְהֵימַן	הימן	AVarmsa	-	y	glaubwürdig	-
+3a:15.1	וְרָבָא	ו/רבא	AC/Np	-	Thema	und Rava	-
+3a:15.2	אָמַר	אמר	AVqp3ms	-	v	er könnte sagen	-
+3a:15.3	לָךְ	ל	AR/Sp2ms	-	i	dir	-
+3a:15.4	אַטּוּ	אטו	ATi	-	f	etwa	-
+3a:15.5	הָכָא	הכא	AD	-	R	hier	-
+3a:15.6	כִּי	כי	AC	-	l	wenn	-
+3a:15.7	אָמְרִי	אמר	AVqrmpa	-	v	sie sagen	-
+3a:15.8	יָדְעִינַן״	ידע	AVqrmpa	1cp	q	wir kennen	-
+3a:15.9	מִי	מי	ATi	-	f	etwa	-
+3a:15.10	לָא	לא	ATn	-	m	nicht	-
+3a:15.11	מְהֵימְנִי	הימן	AVarmpa	-	y	glaubwürdig	-
+3a:15.12	וְכֵיוָן	ו/כיון	AC/C	-	l	und da	-
+3a:15.13	דְּכִי	ד/כי	ATr/C	-	l	dass wenn	-
+3a:15.14	אָמְרִי	אמר	AVqrmpa	-	v	sie sagen	-
+3a:15.15	יָדְעִינַן״	ידע	AVqrmpa	1cp	q	wir kennen	-
+3a:15.16	מְהֵימְנִי	הימן	AVarmpa	-	y	glaubwürdig	-
+3a:15.17	אָתֵי	אתא	AVqrmsa	-	H	es kommt dazu	-
+3a:15.18	לְאִיחַלּוֹפֵי	ל/חלף	AR/Vtc	-	I	verwechselt zu werden	-
+3a:15.19	בְּקִיּוּם	ב/קיום	HR/Ncmsc	-	c	mit der Beglaubigung	-
+3a:15.20	שְׁטָרוֹת	שטר	HNcmpa	-	g	von Urkunden	-
+3a:15.21	דְּעָלְמָא	ד/עלמא	ATr/Ncmsd	-	a	im Allgemeinen	-
+3a:15.22	בְּעֵד	ב/עד	HR/Ncmsa	-	b	durch einen Zeugen	-
+3a:15.23	אֶחָד	אחד	HAcmsa	-	z	einzigen	-
+3a:16.1	וּלְרַבָּה	ו/ל/רבה	AC/R/Np	-	Thema	und nach Rabba	-
+3a:16.2	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+3a:16.3	לְפִי	ל/פה	HR/Ncmsc	-	l	weil	-
+3a:16.4	שֶׁאֵין	ש/אין	HTr/Tn	-	m	sie nicht	-
+3a:16.5	בְּקִיאִין	בקי	HAampa	-	y	kundig sind	-
+3a:16.6	לִשְׁמָהּ	ל/שם	HR/Ncmsc/Sp3fs	-	b	eigens für sie	-
+3a:16.7	מַאן	מאן	APi	-	f	wer	-
+3a:16.8	הַאי	האי	APdxms	-	h	dieser	-
+3a:16.9	תַּנָּא	תנא	ANcmsd	-	s	Tanna	-
+3a:16.10	דְּבָעֵי	ד/בעי	ATr/Vqrmsa	-	p	der verlangt	-
+3a:16.11	כְּתִיבָה	כתיבה	HNcfsa	-	o	Niederschrift	-
+3a:16.12	לִשְׁמָהּ	ל/שם	HR/Ncmsc/Sp3fs	-	d	eigens für sie	-
+3a:16.13	וּבָעֵי	ו/בעי	AC/Vqrmsa	-	p	und verlangt	חתימה ergänzt das zweite בעי vor dem Blattwechsel. Die Frage gilt dem Erfordernis der Zweckbestimmung bei beiden Vorgängen.
+3b:1.1	חֲתִימָה	חתימה	HNcfsa	-	o	Unterzeichnung	חתימה ergänzt das zweite בעי vor dem Blattwechsel. Die Frage gilt dem Erfordernis der Zweckbestimmung bei beiden Vorgängen.
+3b:1.2	לִשְׁמָהּ	ל/שם	HR/Ncmsc/Sp3fs	-	d	eigens für sie	חתימה ergänzt das zweite בעי vor dem Blattwechsel. Die Frage gilt dem Erfordernis der Zweckbestimmung bei beiden Vorgängen.
+3b:1.3	אִי	אי	AC	-	l	wenn	-
+3b:1.4	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+3b:1.5	מֵאִיר	מאיר	HNp	-	s	Meir	-
+3b:1.6	חֲתִימָה	חתימה	HNcfsa	-	o	Unterzeichnung	-
+3b:1.7	בָּעֵי	בעי	AVqrmsa	-	p	verlangt er	-
+3b:1.8	כְּתִיבָה	כתיבה	HNcfsa	-	o	Niederschrift	-
+3b:1.9	לָא	לא	ATn	-	m	nicht	-
+3b:1.10	בָּעֵי	בעי	AVqrmsa	-	p	verlangt er	-
+3b:1.11	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	denn wir haben gelernt	-
+3b:2.1	אִי	אי	AC	-	l	wenn	-
+3b:2.2	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+3b:2.3	אֶלְעָזָר	אלעזר	HNp	-	s	Eleasar	-
+3b:2.4	כְּתִיבָה	כתיבה	HNcfsa	-	o	Niederschrift	-
+3b:2.5	בָּעֵי	בעי	AVqrmsa	-	p	verlangt er	-
+3b:2.6	חֲתִימָה	חתימה	HNcfsa	-	o	Unterschrift	-
+3b:2.7	לָא	לא	ATn	-	m	nicht	-
+3b:2.8	בָּעֵי	בעי	AVqrmsa	-	p	verlangt er	-
+3b:2.9	וְכִי	ו/כי	AC/C	-	l	und wenn	-
+3b:2.10	תֵּימָא	אמר	AVqi2ms	-	v	du sagst	-
+3b:2.11	לְעוֹלָם	ל/עולם	AR/Ncmsa	-	d	tatsächlich	-
+3b:2.12	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+3b:2.13	אֶלְעָזָר	אלעזר	HNp	-	y	Eleasar	-
+3b:2.14	הִיא	היא	APp3fs	-	K	ist es	-
+3b:2.15	וְכִי	ו/כי	AC/C	-	l	und wenn	-
+3b:2.16	לָא	לא	ATn	-	m	nicht	-
+3b:2.17	בָּעֵי	בעי	AVqrmsa	-	p	verlangt	-
+3b:2.18	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+3b:2.19	אֶלְעָזָר	אלעזר	HNp	-	s	Eleasar	-
+3b:2.20	חֲתִימָה	חתימה	HNcfsa	-	o	Unterzeichnung	-
+3b:2.21	לִשְׁמָהּ	ל/שם	HR/Ncmsc/Sp3fs	-	d	eigens für sie	-
+3b:2.22	מִדְּאוֹרָיְיתָא	מן/ד/אורייתא	AR/Tr/Ncfsd	-	d	nach Torarecht	Die Unterscheidung zwischen Torarecht und rabbinischer Anordnung ist ein Lösungsvorschlag. והא leitet den Einwand ein.
+3b:2.23	מִדְּרַבָּנַן	מן/ד/רבנן	AR/Tr/Ncmpa	-	d	nach rabbinischem Recht	Die Unterscheidung zwischen Torarecht und rabbinischer Anordnung ist ein Lösungsvorschlag. והא leitet den Einwand ein.
+3b:2.24	בָּעֵי	בעי	AVqrmsa	-	p	verlangt er	-
+3b:2.25	וְהָא	ו/הא	AC/T	-	j	aber doch	-
+3b:2.26	שְׁלֹשָׁה	שלש	HAcmsa	-	z	drei	-
+3b:2.27	גִּיטִּין	גט	HNcmpa	-	s	Scheidebriefe	-
+3b:2.28	פְּסוּלִין	פסול	HAampa	-	a	ungültige	-
+3b:2.29	דְּרַבָּנַן	ד/רבנן	ATr/Ncmpa	-	y	nach rabbinischem Recht	-
+3b:2.30	וְלָא	ו/לא	AC/Tn	-	m	und nicht	-
+3b:2.31	בָּעֵי	בעי	AVqrmsa	-	p	verlangt	-
+3b:2.32	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+3b:2.33	אֶלְעָזָר	אלעזר	HNp	-	s	Eleasar	-
+3b:2.34	חֲתִימָה	חתימה	HNcfsa	-	o	Unterzeichnung	-
+3b:2.35	לִשְׁמָהּ	ל/שם	HR/Ncmsc/Sp3fs	-	d	eigens für sie	-
+3b:3.1	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	denn wir haben gelernt	-
+3b:5.1	וְאֶלָּא	ו/אלא	AC/C	-	j	dann vielmehr	-
+3b:5.2	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+3b:5.3	מֵאִיר	מאיר	HNp	-	y	Meir	-
+3b:5.4	הִיא	היא	APp3fs	-	K	ist es	-
+3b:5.5	וְכִי	ו/כי	AC/C	-	l	und wenn	-
+3b:5.6	לָא	לא	ATn	-	m	nicht	-
+3b:5.7	בָּעֵי	בעי	AVqrmsa	-	p	verlangt	-
+3b:5.8	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+3b:5.9	מֵאִיר	מאיר	HNp	-	s	Meir	-
+3b:5.10	כְּתִיבָה	כתיבה	HNcfsa	-	o	Niederschrift	-
+3b:5.11	לִשְׁמָהּ	ל/שם	HR/Ncmsc/Sp3fs	-	d	eigens für sie	-
+3b:5.12	מִדְּאוֹרָיְיתָא	מן/ד/אורייתא	AR/Tr/Ncfsd	-	d	nach Torarecht	-
+3b:5.13	מִדְּרַבָּנַן	מן/ד/רבנן	AR/Tr/Ncmpa	-	d	nach rabbinischem Recht	-
+3b:5.14	בָּעֵי	בעי	AVqrmsa	-	p	verlangt er	-
+3b:5.15	וְהָא	ו/הא	AC/T	-	j	aber doch	-
+3b:5.16	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+3b:5.17	רַב	רב	ANcmsa	-	t	Rav	-
+3b:5.18	נַחְמָן	נחמן	ANp	-	S	Nachman	-
+3b:5.19	אוֹמֵר	אמר	HVqrmsa	-	v	sagen	-
+3b:5.20	הָיָה	היה	HVqp3ms	-	H	pflegte	-
+3b:5.21	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+3b:5.22	מֵאִיר	מאיר	HNp	-	S	Meir	-
+3b:5.23	אֲפִילּוּ	אפילו	HD	-	d	selbst wenn	-
+3b:5.24	מְצָאוֹ	מצא	HVqp3ms/Sp3ms	-	p	er ihn fand	Die Aussage Rav Nachmans über die Ansicht Rabbi Meirs reicht bis כשר auf 4a. Die Suffixe beziehen sich auf den gefundenen Scheidebrief.
+3b:5.25	בְּאַשְׁפָּה	ב/אשפה	HR/Ncfsa	-	R	auf einem Abfallhaufen	-
+4a:1.1	וַחֲתָמוֹ	ו/חתם	HC/Vqp3ms/Sp3ms	-	p	und er ihn unterschrieb	Die Aussage Rav Nachmans über die Ansicht Rabbi Meirs reicht bis כשר auf 4a. Die Suffixe beziehen sich auf den gefundenen Scheidebrief.
+4a:1.2	וּנְתָנוֹ	ו/נתן	HC/Vqp3ms/Sp3ms	-	p	und ihn gab	-
+4a:1.3	לָהּ	ל	HR/Sp3fs	-	i	ihr	-
+4a:1.4	כָּשֵׁר	כשר	HAamsa	-	y	gültig	Die Aussage Rav Nachmans über die Ansicht Rabbi Meirs reicht bis כשר auf 4a. Die Suffixe beziehen sich auf den gefundenen Scheidebrief.
+16a:7.6	בַּעַל	בעל	HNcmsc	-	c	Mann mit	-
+16a:7.7	קֶרִי	קרי	HNcmsa	-	g	Samenerguss	-
+22a:2.8	בַּעַל	בעל	HNcmsc	-	c	der Eigentümer	בעל bezeichnet den Eigentümer. Käufer und Verkäufer tauschen im zweiten Fall die Rollen.
+22a:2.9	עָצִיץ	עציץ	HNcmsa	-	g	eines Pflanzgefäßes	-
+22a:2.10	לְבַעַל	ל/בעל	HR/Ncmsc	-	c	dem Eigentümer	בעל bezeichnet den Eigentümer. Käufer und Verkäufer tauschen im zweiten Fall die Rollen.
+22a:2.11	זְרָעִים	זרע	HNcmpa	-	g	der Pflanzen	-
+22a:2.16	בַּעַל	בעל	HNcmsc	-	c	der Eigentümer	בעל bezeichnet den Eigentümer. Käufer und Verkäufer tauschen im zweiten Fall die Rollen.
+22a:2.17	זְרָעִים	זרע	HNcmpa	-	g	der Pflanzen	-
+22a:2.18	לְבַעַל	ל/בעל	HR/Ncmsc	-	c	dem Eigentümer	בעל bezeichnet den Eigentümer. Käufer und Verkäufer tauschen im zweiten Fall die Rollen.
+22a:2.19	עָצִיץ	עציץ	HNcmsa	-	g	des Pflanzgefäßes	-
+30a:3.6	מְ	מ	AT	-	U	abgetrenntes Präfix	Zusammen מפייסנא, „ich versöhne sie“. Das abgetrennte מ gehört zum Partizip. לה bezeichnet die Frau.
+30a:3.7	פַיֵּיסְנָא	פייס	AVprmsa	1cs	p	ich versöhne	Zusammen מפייסנא, „ich versöhne sie“. Das abgetrennte מ gehört zum Partizip. לה bezeichnet die Frau.
+30a:17.12	בַּעַל	בעל	HNcmsc	-	c	der Herr	-
+30a:17.13	הַבַּיִת	ה/בית	HTd/Ncmsa	-	g	des Hauses	-
+30a:17.17	בְּבַעַל	ב/בעל	HR/Ncmsc	-	c	gegenüber dem Herrn	-
+30a:17.18	הַבַּיִת	ה/בית	HTd/Ncmsa	-	g	des Hauses	-
+30b:12.33	בַּעַל	בעל	HNcmsc	-	c	der Herr	-
+30b:12.34	הַבַּיִת	ה/בית	HTd/Ncmsa	-	g	des Hauses	-
+30b:12.53	בַּעַל	בעל	HNcmsc	-	c	der Herr	-
+30b:12.54	הַבַּיִת	ה/בית	HTd/Ncmsa	-	g	des Hauses	-
+34a:7.16	דָּפְנוֹיֵ	דפנוי	ANcmsa	-	U	möglicherweise Ausweichen	Die Vorlage setzt das zweite Jod in eckige Klammern. Lesung und Deutung von דפנויי bleiben unsicher. Levy zu דפן zitiert hier eine abweichende Form.
+34a:7.17	י	י	AT	-	U	ergänztes Jod	Die Vorlage setzt das zweite Jod in eckige Klammern. Lesung und Deutung von דפנויי bleiben unsicher. Levy zu דפן zitiert hier eine abweichende Form.
+35a:3.3	בַּעַל	בעל	HNcmsc	-	c	der Eigentümer	-
+35a:3.4	הַדִּינָר	ה/דינר	HTd/Ncmsa	-	g	des Denars	-
+35b:3.6	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+35b:3.15	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+35b:3.17	הַבַּעַל	ה/בעל	HTd/Ncmsa	-	s	der Ehemann	-
+35b:5.10	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+40b:5.32	בַּעַל	בעל	HNcmsc	-	c	der Partei	-
+40b:5.33	דִּין	דין	HNcmsa	-	g	im Rechtsstreit	-
+40b:6.29	בַּעַל	בעל	HNcmsc	-	c	der Partei	-
+40b:6.30	דִּין	דין	HNcmsa	-	g	im Rechtsstreit	-
+45a:10.10	אַ	א	AT	-	U	abgetrenntes Präfix	Zusammen אהדרוהּ. Rav Chisda fordert mehrere Adressaten zur Rückgabe des Entlaufenen auf. Das Alef gehört zum Afel.
+45a:10.11	הְדְּרוּהּ	הדר	AVav2mp/Sp3ms	-	p	gebt ihn zurück	Zusammen אהדרוהּ. Rav Chisda fordert mehrere Adressaten zur Rückgabe des Entlaufenen auf. Das Alef gehört zum Afel.
+48b:3.4	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+48b:3.5	בְּנִכְסֵי	ב/נכס	HR/Ncmpc	-	c	hinsichtlich des Vermögens	-
+48b:3.6	אִשְׁתּוֹ	אשה	HNcfsc/Sp3ms	-	g	seiner Frau	-
+49b:4.4	בַּעַל	בעל	HNcmsc	-	c	der Inhaber	בעל חוב meint hier den Gläubiger, der seine Forderung aus dem Grundbesitz des Schuldners einzieht.
+49b:4.5	חוֹב	חוב	HNcmsa	-	g	einer Forderung	-
+49b:4.24	בַּעַל	בעל	HNcmsc	-	c	der Inhaber	בעל חוב meint hier den Gläubiger, der seine Forderung aus dem Grundbesitz des Schuldners einzieht.
+49b:4.25	חוֹב	חוב	HNcmsa	-	g	einer Forderung	-
+50a:7.6	בַּעַל	בעל	HNcmsc	-	c	der Inhaber	בעל חוב meint hier den Gläubiger, der seine Forderung aus dem Grundbesitz des Schuldners einzieht.
+50a:7.7	חוֹב	חוב	HNcmsa	-	g	einer Forderung	-
+50a:7.16	בַּעַל	בעל	HNcmsc	-	c	der Inhaber	בעל חוב meint hier den Gläubiger, der seine Forderung aus dem Grundbesitz des Schuldners einzieht.
+50a:7.17	חוֹב	חוב	HNcmsa	-	g	einer Forderung	-
+50a:7.34	בַּעַל	בעל	HNcmsc	-	c	der Inhaber	בעל חוב meint hier den Gläubiger, der seine Forderung aus dem Grundbesitz des Schuldners einzieht.
+50a:7.35	חוֹב	חוב	HNcmsa	-	g	einer Forderung	-
+52a:16.31	תְּנַן	תני	AVqp1cp	-	q	wir haben gelernt	תנן steht nach dem Zitat über die Waisen, die sich einem Hausherrn anvertraut haben.
+57a:5.8	גָּדוֹל	גדול	HAamsa	-	y	groß	Die Vorlage hat גדול(ה). Die maskuline Lesung passt zu כח in כחה. Die Klammer bleibt als eigene Position erhalten.
+57a:5.9	ה	ה	HT	-	U	eingeklammertes He	Die Vorlage hat גדול(ה). Die maskuline Lesung passt zu כח in כחה. Die Klammer bleibt als eigene Position erhalten.
+64a:2.3	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	Der Streit betrifft den Zweck der Übergabe des Scheidebriefs. שליש ist hier die Vertrauensperson, der er übergeben wurde.
+64a:2.4	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+64a:2.5	לְפִקָּדוֹן	ל/פקדון	HR/Ncmsa	-	b	zur Verwahrung	-
+64a:2.6	וְשָׁלִישׁ	ו/שליש	HC/Ncmsa	-	s	und der Treuhänder	Der Streit betrifft den Zweck der Übergabe des Scheidebriefs. שליש ist hier die Vertrauensperson, der er übergeben wurde.
+64a:2.7	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+64a:2.8	לְגֵירוּשִׁין	ל/גירושין	HR/Ncmpa	-	b	zur Scheidung	-
+64a:2.14	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	Der Streit betrifft den Zweck der Übergabe des Scheidebriefs. שליש ist hier die Vertrauensperson, der er übergeben wurde.
+64a:2.15	נֶאֱמָן	אמן	HVNrmsa	-	y	ist glaubwürdig	-
+64a:2.19	שָׁלִישׁ	שליש	HNcmsa	-	s	der Treuhänder	Der Streit betrifft den Zweck der Übergabe des Scheidebriefs. שליש ist hier die Vertrauensperson, der er übergeben wurde.
+64a:2.20	נֶאֱמָן	אמן	HVNrmsa	-	y	ist glaubwürdig	-
+64a:3.4	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+64a:3.19	שָׁלִישׁ	שליש	HNcmsa	-	s	der Treuhänder	-
+64a:4.5	בַּעַל	בעל	HNcmsc	-	c	der Partei	-
+64a:4.6	דִּין	דין	HNcmsa	-	g	im Rechtsstreit	-
+64a:4.10	וְשָׁלִישׁ	ו/שליש	HC/Ncmsa	-	s	und der Treuhänder	-
+64a:14.1	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+64a:14.4	וְשָׁלִישׁ	ו/שליש	HC/Ncmsa	-	s	und der Treuhänder	-
+69b:9.10	רַטִּיבְ	רטיב	AAafsd	-	a	frisch	Die drei Positionen ergeben zusammen רטיבתא. Das Adjektiv bezieht sich in der Eselsbrücke auf איצא. Die Endung ist auf zwei Positionen verteilt.
+69b:9.11	תָּ	ת	AT	-	U	Teil der Femininendung	Die drei Positionen ergeben zusammen רטיבתא. Das Adjektiv bezieht sich in der Eselsbrücke auf איצא. Die Endung ist auf zwei Positionen verteilt.
+69b:9.12	א	א	AT	-	U	Teil der determinierten Endung	Die drei Positionen ergeben zusammen רטיבתא. Das Adjektiv bezieht sich in der Eselsbrücke auf איצא. Die Endung ist auf zwei Positionen verteilt.
+72b:1.5	בְּעַל	ב/על	HR/R	-	r	bei	בְּעַל ist hier ב mit על in der Verbindung בעל פה. Es liegt kein Substantiv בַּעַל vor.
+72b:1.6	פֶּה	פה	HNcmsa	-	B	mündlicher Erklärung	-
+72b:4.8	בְּעַל	ב/על	HR/R	-	r	bei	בְּעַל ist hier ב mit על in der Verbindung בעל פה. Es liegt kein Substantiv בַּעַל vor.
+72b:4.9	פֶּה	פה	HNcmsa	-	B	mündlicher Erklärung	-
+77b:4.19	מִי	מי	ATi	-	f	etwa	-
+77b:4.20	קַנְיָ	קני	AVqsfsa	-	y	erworben	Zusammen קניא, auf ידה גופה bezogen. Gefragt ist, ob ihm die Hand selbst gehört. Die passive Deutung bleibt vorläufig.
+77b:4.21	א	א	AT	-	U	abgetrennte Endung	Zusammen קניא, auf ידה גופה bezogen. Gefragt ist, ob ihm die Hand selbst gehört. Die passive Deutung bleibt vorläufig.
+85a:13.8	אִיתְיְלִיד	ילד	AVtp3mp	-	p	sie wurden geboren	Zusammen איתילידו. Der Plural verweist auf הנולדים. Das Waw gehört zum Verb.
+85a:13.9	וּ	ו	AT	-	U	abgetrennte Pluralendung	Zusammen איתילידו. Der Plural verweist auf הנולדים. Das Waw gehört zum Verb.
+88b:9.10	דְּ	ד	ATr	-	l	von	Dieselbe Genitivverbindung steht in Wort 5 als דישראל. Hier ist ד getrennt.
+88b:9.11	יִשְׂרָאֵל	ישראל	ANp	-	g	Israel	Dieselbe Genitivverbindung steht in Wort 5 als דישראל. Hier ist ד getrennt.
+90a:1.1	וְהִלְכְתָא	ו/הלכתא	AC/Ncfsd	-	Thema	und die Entscheidung	-
+90a:1.2	מוּתֶּרֶת	נתר	HVHrfsa	-	y	sie ist erlaubt	-
+90a:1.3	לִשְׁנֵיהֶם	ל/שנים	HR/Acmpc/Sp3mp	-	b	für beide	-
+90a:5.2	תַּנְיָא	תני	AVqsfsa	-	q	es wird gelehrt	-
+90a:5.3	אָמְרוּ	אמר	HVqp3cp	-	v	sagten	-
+90a:5.4	בֵּית	בית	HNcmsc	-	c	die Schule	-
+90a:5.5	הִלֵּל	הלל	HNp	-	g	Hillels	-
+90a:5.6	לְבֵית	ל/בית	HR/Ncmsc	-	c	zur Schule	-
+90a:5.7	שַׁמַּאי	שמאי	HNp	-	g	Schammais	-
+90a:5.8	וַהֲלֹא	ו/ה/לא	HC/Ti/Tn	-	f	steht nicht	-
+90a:5.9	כְּבָר	כבר	HD	-	D	schon	-
+90a:5.10	נֶאֱמַר	אמר	HVNp3ms	-	v	geschrieben	-
+90a:5.11	דָּבָר״	דבר	HNcmsa	-	q	Sache	Die Schulen zitieren je ein anderes Wort aus ערות דבר in Dtn 24,1. Die Form ערות steht auch isoliert im Status constructus.
+90a:5.12	אָמְרוּ	אמר	HVqp3cp	-	v	sagten	-
+90a:5.13	לָהֶם	ל	HR/Sp3mp	-	i	ihnen	-
+90a:5.14	בֵּית	בית	HNcmsc	-	c	die Schule	-
+90a:5.15	שַׁמַּאי	שמאי	HNp	-	g	Schammais	-
+90a:5.16	וַהֲלֹא	ו/ה/לא	HC/Ti/Tn	-	f	steht nicht	-
+90a:5.17	כְּבָר	כבר	HD	-	D	schon	-
+90a:5.18	נֶאֱמַר	אמר	HVNp3ms	-	v	geschrieben	-
+90a:5.19	עֶרְוַת״	ערוה	HNcfsc	-	q	Schändlichkeit	Die Schulen zitieren je ein anderes Wort aus ערות דבר in Dtn 24,1. Die Form ערות steht auch isoliert im Status constructus.
+90a:6.1	אָמְרוּ	אמר	HVqp3cp	-	v	sagten	-
+90a:6.2	לָהֶם	ל	HR/Sp3mp	-	i	ihnen	-
+90a:6.3	בֵּית	בית	HNcmsc	-	c	die Schule	-
+90a:6.4	הִלֵּל	הלל	HNp	-	g	Hillels	-
+90a:6.5	אִם	אם	HC	-	l	wenn	-
+90a:6.6	נֶאֱמַר	אמר	HVNp3ms	-	v	geschrieben stünde	-
+90a:6.7	עֶרְוַת״	ערוה	HNcfsc	-	q	Schändlichkeit	-
+90a:6.8	וְלֹא	ו/לא	HC/Tn	-	m	und nicht	-
+90a:6.9	נֶאֱמַר	אמר	HVNp3ms	-	v	geschrieben stünde	-
+90a:6.10	דָּבָר״	דבר	HNcmsa	-	q	Sache	-
+90a:6.11	הָיִיתִי	היה	HVqp1cs	-	H	ich würde	-
+90a:6.12	אוֹמֵר	אמר	HVqrmsa	1cs	v	sagen	-
+90a:6.13	מִשּׁוּם	משום	HR	-	r	wegen	-
+90a:6.14	עֶרְוָה״	ערוה	HNcfsa	-	B	einer Schändlichkeit	-
+90a:6.15	תֵּצֵא	יצא	HVqi3fs	-	p	wird sie entlassen	Der erste hypothetische Fall betrifft die Entlassung aus der Ehe, der zweite die Erlaubnis zur Wiederheirat.
+90a:6.16	מִשּׁוּם	משום	HR	-	r	wegen	-
+90a:6.17	דָּבָר״	דבר	HNcmsa	-	B	einer anderen Sache	-
+90a:6.18	לֹא	לא	HTn	-	m	nicht	-
+90a:6.19	תֵּצֵא	יצא	HVqi3fs	-	p	wird sie entlassen	-
+90a:6.20	לְכָךְ	ל/כך	HR/D	-	d	darum	-
+90a:6.21	נֶאֱמַר	אמר	HVNp3ms	-	v	steht geschrieben	-
+90a:6.22	דָּבָר״	דבר	HNcmsa	-	q	Sache	-
+90a:6.23	וְאִילּוּ	ו/אילו	HC/C	-	l	und wenn	-
+90a:6.24	נֶאֱמַר	אמר	HVNp3ms	-	v	geschrieben stünde	-
+90a:6.25	דָּבָר״	דבר	HNcmsa	-	q	Sache	-
+90a:6.26	וְלֹא	ו/לא	HC/Tn	-	m	und nicht	-
+90a:6.27	נֶאֱמַר	אמר	HVNp3ms	-	v	geschrieben stünde	-
+90a:6.28	עֶרְוַת״	ערוה	HNcfsc	-	q	Schändlichkeit	-
+90a:6.29	הָיִיתִי	היה	HVqp1cs	-	H	ich würde	-
+90a:6.30	אוֹמֵר	אמר	HVqrmsa	1cs	v	sagen	-
+90a:6.31	מִשּׁוּם	משום	HR	-	r	wegen	-
+90a:6.32	דָּבָר״	דבר	HNcmsa	-	B	einer anderen Sache	-
+90a:6.33	תִּנָּשֵׂא	נשא	HVNi3fs	-	p	darf sie heiraten	Der erste hypothetische Fall betrifft die Entlassung aus der Ehe, der zweite die Erlaubnis zur Wiederheirat.
+90a:6.34	לְאַחֵר	ל/אחר	HR/Aamsa	-	b	einen anderen	-
+90a:6.35	וּמִשּׁוּם	ו/משום	HC/R	-	r	und wegen	-
+90a:6.36	עֶרְוָה״	ערוה	HNcfsa	-	B	einer Schändlichkeit	-
+90a:6.37	לֹא	לא	HTn	-	m	nicht	-
+90a:6.38	תִּנָּשֵׂא	נשא	HVNi3fs	-	p	darf sie heiraten	Der erste hypothetische Fall betrifft die Entlassung aus der Ehe, der zweite die Erlaubnis zur Wiederheirat.
+90a:6.39	לְאַחֵר	ל/אחר	HR/Aamsa	-	b	einen anderen	-
+90a:6.40	לְכָךְ	ל/כך	HR/D	-	d	darum	-
+90a:6.41	נֶאֱמַר	אמר	HVNp3ms	-	v	steht geschrieben	-
+90a:6.42	עֶרְוַת״	ערוה	HNcfsc	-	q	Schändlichkeit	-
+90a:7.1	וּבֵית	ו/בית	HC/Ncmsc	-	Thema	und die Schule	-
+90a:7.2	שַׁמַּאי	שמאי	HNp	-	g	Schammais	-
+90a:7.3	הַאי	האי	APdxms	-	h	dieses	-
+90a:7.4	דָּבָר״	דבר	HNcmsa	-	q	Sache	-
+90a:7.5	מַאי	מאי	APi	-	f	was	-
+90a:7.6	עָבְדִי	עבד	AVqrmpa	-	p	machen sie	-
+90a:7.7	לֵיהּ	ל	AR/Sp3ms	-	b	damit	-
+90a:7.8	נֶאֱמַר	אמר	HVNp3ms	-	v	es heißt	-
+90a:7.9	כָּאן	כאן	HD	-	R	hier	-
+90a:7.10	דָּבָר״	דבר	HNcmsa	-	q	Sache	דבר verbindet Dtn 24,1 mit der Zeugenregel aus Dtn 19,15. Im zweiten Vers ist דבר Subjekt von יקום.
+90a:7.11	וְנֶאֱמַר	ו/אמר	HC/VNp3ms	-	v	und es heißt	-
+90a:7.12	לְהַלָּן	להלן	HD	-	R	dort	-
+90a:7.13	דָּבָר״	דבר	HNcmsa	-	q	Sache	דבר verbindet Dtn 24,1 mit der Zeugenregel aus Dtn 19,15. Im zweiten Vers ist דבר Subjekt von יקום.
+90a:7.14	עַל	על	HR	-	r	auf	-
+90a:7.15	פִּי	פה	HNcmsc	-	c	Aussage	-
+90a:7.16	שְׁנֵי	שנים	HAcmpc	-	z	zweier	-
+90a:7.17	עֵדִים	עד	HNcmpa	-	g	Zeugen	-
+90a:7.18	אוֹ	או	HC	-	k	oder	-
+90a:7.19	עַל	על	HR	-	r	auf	-
+90a:7.20	פִּי	פה	HNcmsc	-	c	Aussage	-
+90a:7.21	שְׁלֹשָׁה	שלש	HAcmsa	-	z	dreier	-
+90a:7.22	עֵדִים	עד	HNcmpa	-	g	Zeugen	-
+90a:7.23	יָקוּם	קום	HVqi3ms	-	p	soll feststehen	-
+90a:7.24	דָּבָר״	דבר	HNcmsa	-	s	eine Sache	דבר verbindet Dtn 24,1 mit der Zeugenregel aus Dtn 19,15. Im zweiten Vers ist דבר Subjekt von יקום.
+90a:7.25	מָה	מה	HPi	-	Vergleich	so wie	-
+90a:7.26	לְהַלָּן	להלן	HD	-	R	dort	-
+90a:7.27	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	durch zwei	-
+90a:7.28	עֵדִים	עד	HNcmpa	-	g	Zeugen	-
+90a:7.29	אַף	אף	HD	-	d	ebenso	-
+90a:7.30	כָּאן	כאן	HD	-	R	hier	-
+90a:7.31	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	durch zwei	-
+90a:7.32	עֵדִים	עד	HNcmpa	-	g	Zeugen	-
+90a:8.1	וּבֵית	ו/בית	HC/Ncmsc	-	Thema	und die Schule	-
+90a:8.2	הִלֵּל	הלל	HNp	-	g	Hillels	-
+90a:8.3	מִי	מי	ATi	-	f	etwa	-
+90a:8.4	כְּתִיב	כתב	AVqsmsa	-	p	steht geschrieben	-
+90a:8.5	עֶרְוָה	ערוה	HNcfsa	-	q	Schändlichkeit	-
+90a:8.6	בְּדָבָר״	ב/דבר	HR/Ncmsa	-	q	in einer Sache	Die beiden Formulierungen in Segment 8 sind hypothetische Gegenfragen. Erst Segment 9 nennt den tatsächlichen Wortlaut.
+90a:8.7	וּבֵית	ו/בית	HC/Ncmsc	-	Thema	und die Schule	-
+90a:8.8	שַׁמַּאי	שמאי	HNp	-	g	Schammais	-
+90a:8.9	מִי	מי	ATi	-	f	etwa	-
+90a:8.10	כְּתִיב	כתב	AVqsmsa	-	p	steht geschrieben	-
+90a:8.11	אוֹ	או	HC	-	k	entweder	Die beiden Formulierungen in Segment 8 sind hypothetische Gegenfragen. Erst Segment 9 nennt den tatsächlichen Wortlaut.
+90a:8.12	עֶרְוָה	ערוה	HNcfsa	-	q	Schändlichkeit	-
+90a:8.13	אוֹ	או	HC	-	k	oder	-
+90a:8.14	דָּבָר״	דבר	HNcmsa	-	q	eine Sache	-
+90a:9.1	וּבֵית	ו/בית	HC/Ncmsc	-	Thema	und die Schule	-
+90a:9.2	הִלֵּל	הלל	HNp	-	g	Hillels	-
+90a:9.3	לְהָכִי	ל/הכי	AR/D	-	d	deshalb	-
+90a:9.4	כְּתִיב	כתב	AVqsmsa	-	p	steht geschrieben	-
+90a:9.5	עֶרְוַת	ערוה	HNcfsc	-	c	Schändlichkeit	Die beiden Formulierungen in Segment 8 sind hypothetische Gegenfragen. Erst Segment 9 nennt den tatsächlichen Wortlaut.
+90a:9.6	דָּבָר״	דבר	HNcmsa	-	g	einer Sache	-
+90a:9.7	דְּמַשְׁמַע	ד/שמע	ATr/Varmsa	-	p	dass es bedeutet	-
+90a:9.8	הָכִי	הכי	AD	-	d	so	-
+90a:9.9	וּמַשְׁמַע	ו/שמע	AC/Varmsa	-	p	und bedeutet	-
+90a:9.10	הָכִי	הכי	AD	-	d	so	-
+90a:10.7	בְּמַאי	ב/מאי	AR/Pi	-	f	worüber	-
+90a:10.8	קָא	קא	AT	-	H	gerade	-
+90a:10.9	מִיפַּלְגִי	פלג	AVtrmpa	-	p	streiten sie	-
+90a:10.10	בִּדְרֵישׁ	ב/ד/ריש	AR/Tr/Np	-	b	über die Aussage von Resch	-
+90a:10.11	לָקִישׁ	לקיש	ANp	-	N	Lakisch	-
+90a:10.12	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	denn es sagte	-
+90a:10.13	רֵישׁ	ריש	ANp	-	S	Resch	-
+90a:10.14	לָקִישׁ	לקיש	ANp	-	N	Lakisch	-
+90a:10.15	כִּי״	כי	HC	-	q	das Wort ki	-
+90a:10.16	מְשַׁמֵּשׁ	שמש	HVprmsa	-	p	dient	-
+90a:10.17	בְּאַרְבָּעָה	ב/ארבע	HR/Acmsa	-	z	in vier	-
+90a:10.18	לְשׁוֹנוֹת	לשון	HNcmpa	-	B	Bedeutungen	-
+90a:10.19	אִי	אי	AC	-	q	wenn	-
+90a:10.20	דִּלְמָא	דלמא	AC	-	q	vielleicht	-
+90a:10.21	אֶלָּא	אלא	AC	-	q	sondern	-
+90a:10.22	דְּהָא	ד/הא	ATr/T	-	q	denn	-
+90a:11.1	בֵּית	בית	HNcmsc	-	c	die Schule	-
+90a:11.2	שַׁמַּאי	שמאי	HNp	-	g	Schammais	-
+90a:11.3	סָבְרִי	סבר	AVqrmpa	-	v	meint	-
+90a:11.4	וְהָיָה	ו/היה	HC/Vqp3ms	-	p	und es geschieht	-
+90a:11.5	אִם	אם	HC	-	l	wenn	-
+90a:11.6	לֹא	לא	HTn	-	m	nicht	-
+90a:11.7	תִמְצָא	מצא	HVqi3fs	-	p	sie findet	-
+90a:11.8	חֵן	חן	HNcmsa	-	o	Gunst	-
+90a:11.9	בְּעֵינָיו	ב/עין	HR/Ncfdc/Sp3ms	-	b	in seinen Augen	-
+90a:11.10	כִּי	כי	HC	-	l	weil	Die Schule Schammais erklärt כי in Dtn 24,1 durch דהא und liest den zweiten Satz als Begründung.
+90a:11.11	מָצָא	מצא	HVqp3ms	-	p	er fand	-
+90a:11.12	בָהּ	ב	HR/Sp3fs	-	b	an ihr	-
+90a:11.13	עֶרְוַת	ערוה	HNcfsc	-	c	Schändlichkeit	-
+90a:11.14	דָּבָר״	דבר	HNcmsa	-	g	einer Sache	-
+90a:11.15	דְּהָא	ד/הא	ATr/T	-	l	weil nämlich	Die Schule Schammais erklärt כי in Dtn 24,1 durch דהא und liest den zweiten Satz als Begründung.
+90a:11.16	מָצָא	מצא	HVqp3ms	-	p	er fand	-
+90a:11.17	בָהּ	ב	HR/Sp3fs	-	b	an ihr	-
+90a:11.18	עֶרְוַת	ערוה	HNcfsc	-	c	Schändlichkeit	-
+90a:11.19	דָּבָר	דבר	HNcmsa	-	g	einer Sache	-
+90a:11.20	וְרַבִּי	ו/רבי	HC/Ncmsc	-	t	und Rabbi	-
+90a:11.21	עֲקִיבָא	עקיבא	HNp	-	S	Akiva	-
+90a:11.22	סָבַר	סבר	AVqp3ms	-	v	meint	-
+90a:11.23	כִּי	כי	HC	-	l	wenn	Rabbi Akiva versteht dasselbe כי als Einleitung einer weiteren Bedingung, erläutert durch אי נמי.
+90a:11.24	מָצָא	מצא	HVqp3ms	-	p	er fand	-
+90a:11.25	בָהּ	ב	HR/Sp3fs	-	b	an ihr	-
+90a:11.26	עֶרְוַת	ערוה	HNcfsc	-	c	Schändlichkeit	-
+90a:11.27	דָּבָר״	דבר	HNcmsa	-	g	einer Sache	-
+90a:11.28	אִי	אי	AC	-	l	oder wenn	Rabbi Akiva versteht dasselbe כי als Einleitung einer weiteren Bedingung, erläutert durch אי נמי.
+90a:11.29	נָמֵי	נמי	AD	-	d	auch	Rabbi Akiva versteht dasselbe כי als Einleitung einer weiteren Bedingung, erläutert durch אי נמי.
+90a:11.30	מָצָא	מצא	HVqp3ms	-	p	er fand	-
+90a:11.31	בָהּ	ב	HR/Sp3fs	-	b	an ihr	-
+90a:11.32	עֶרְוַת	ערוה	HNcfsc	-	c	Schändlichkeit	-
+90a:11.33	דָּבָר	דבר	HNcmsa	-	g	einer Sache	-
+90a:12.1	אֲמַר	אמר	AVqp3ms	-	v	sagte	-
+90a:12.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+90a:12.3	רַב	רב	ANcmsa	-	t	Rav	-
+90a:12.4	פָּפָּא	פפא	ANp	-	S	Pappa	-
+90a:12.5	לְרָבָא	ל/רבא	AR/Np	-	i	zu Rava	-
+90a:12.6	לֹא	לא	HTn	-	m	nicht	-
+90a:12.7	מָצָא	מצא	HVqp3ms	-	p	er fand	-
+90a:12.8	בָּהּ	ב	HR/Sp3fs	-	b	an ihr	-
+90a:12.9	לֹא	לא	HTn	-	m	weder	-
+90a:12.10	עֶרְוָה	ערוה	HNcfsa	-	o	Schändlichkeit	-
+90a:12.11	וְלֹא	ו/לא	HC/Tn	-	m	noch	-
+90a:12.12	דָּבָר	דבר	HNcmsa	-	o	eine andere Sache	-
+90a:12.13	מַהוּ	מה/הוא	HPi/Pp3ms	-	f	wie ist es dann	-
+90a:13.1	אֲמַר	אמר	AVqp3ms	-	v	sagte	-
+90a:13.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+90a:13.3	מִדְּגַלִּי	מן/ד/גלי	AR/Tr/Vpp3ms	-	v	daraus dass ausdrücklich sagte	-
+90a:13.4	רַחֲמָנָא	רחמנא	ANp	-	s	der Barmherzige	-
+90a:13.5	גַּבֵּי	גבי	AR	-	r	im Fall	-
+90a:13.6	אוֹנֶס	אונס	HNcmsa	-	B	des Vergewaltigers	-
+90a:13.7	לֹא	לא	HTn	-	m	nicht	-
+90a:13.8	יוּכַל	יכל	HVqi3ms	-	H	darf er	-
+90a:13.9	לְשַׁלְּחָהּ	ל/שלח	HR/Vpc/Sp3fs	-	I	sie entlassen	-
+90a:13.10	כׇּל	כל	HNcmsc	-	z	alle	-
+90a:13.11	יָמָיו״	יום	HNcmpc/Sp3ms	-	D	seine Tage	Nach dem Zitat aus Dtn 22,29 wird כל ימיו wiederholt und als fortdauernde Pflicht zur Rücknahme ausgelegt. Die Aufforderung ist die Auslegung.
+90a:13.12	כׇּל	כל	HNcmsc	-	z	alle	Nach dem Zitat aus Dtn 22,29 wird כל ימיו wiederholt und als fortdauernde Pflicht zur Rücknahme ausgelegt. Die Aufforderung ist die Auslegung.
+90a:13.13	יָמָיו	יום	HNcmpc/Sp3ms	-	D	seine Tage	-
+90a:13.14	בַּ״עֲמוֹד	ב/עמד	HR/Vqv2ms	-	q	unter dem Gebot stehe auf	Nach dem Zitat aus Dtn 22,29 wird כל ימיו wiederholt und als fortdauernde Pflicht zur Rücknahme ausgelegt. Die Aufforderung ist die Auslegung.
+90a:13.15	וְהַחְזֵיר״	ו/חזר	HC/Vhv2ms	-	q	und nimm zurück	Nach dem Zitat aus Dtn 22,29 wird כל ימיו wiederholt und als fortdauernde Pflicht zur Rücknahme ausgelegt. Die Aufforderung ist die Auslegung.
+90a:13.16	קָאֵי	קום	AVqrmsa	-	p	steht er	-
+90a:13.17	הָתָם	התם	AD	-	R	dort	-
+90a:13.18	הוּא	הוא	APp3ms	-	K	ist es	-
+90a:13.19	דְּגַלִּי	ד/גלי	ATr/Vpp3ms	-	v	dass ausdrücklich sagte	-
+90a:13.20	רַחֲמָנָא	רחמנא	ANp	-	s	der Barmherzige	-
+90a:13.21	אֲבָל	אבל	AC	-	k	aber	-
+90a:13.22	הָכָא	הכא	AD	-	R	hier	-
+90a:13.23	מַאי	מאי	APi	-	o	was	-
+90a:13.24	דַּעֲבַד	ד/עבד	ATr/Vqp3ms	-	p	er getan hat	-
+90a:13.25	עֲבַד	עבד	AVqp3ms	-	p	ist getan	-
+90a:14.1	אֲמַר	אמר	AVqp3ms	-	v	sagte	-
+90a:14.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+90a:14.3	רַב	רב	ANcmsa	-	t	Rav	-
+90a:14.4	מְשַׁרְשְׁיָא	משרשיא	ANp	-	S	Mescharschija	-
+90a:14.5	לְרָבָא	ל/רבא	AR/Np	-	i	zu Rava	-
+90a:14.6	אִם	אם	HC	-	l	wenn	-
+90a:14.7	לִבּוֹ	לב	HNcmsc/Sp3ms	-	s	seine Absicht	-
+90a:14.8	לְגָרְשָׁהּ	ל/גרש	HR/Vpc/Sp3fs	-	I	sie zu entlassen	-
+90a:14.9	וְהִיא	ו/היא	HC/Pp3fs	-	s	und sie	-
+90a:14.10	יוֹשֶׁבֶת	ישב	HVqrfsa	-	p	lebt	-
+90a:14.11	תַּחְתָּיו	תחת	HR/Sp3ms	-	b	als seine Frau	-
+90a:14.12	וּמְשַׁמַּשְׁתּוֹ	ו/שמש	HC/Vprfsa/Sp3ms	-	p	und ihm dient	-
+90a:14.13	מַהוּ	מה/הוא	HPi/Pp3ms	-	f	wie ist es dann	-
+90a:14.14	קָרֵי	קרא	AVqrmsa	-	v	er wendet den Vers an	-
+90a:14.15	עֲלֵיהּ	על	AR/Sp3ms	-	b	auf ihn	עליהּ bezieht sich auf den Mann. אתך in Spr 3,29 ist die Präposition mit Personalsuffix.
+90a:14.16	אַל	אל	HTn	-	m	nicht	-
+90a:14.17	תַּחֲרֹשׁ	חרש	HVqi2ms	-	p	sollst du ersinnen	-
+90a:14.18	עַל	על	HR	-	r	gegen	-
+90a:14.19	רֵעֲךָ	רע	HNcmsc/Sp2ms	-	B	deinen Nächsten	-
+90a:14.20	רָעָה	רעה	HNcfsa	-	o	Böses	-
+90a:14.21	וְהוּא	ו/הוא	HC/Pp3ms	-	s	während er	-
+90a:14.22	יוֹשֵׁב	ישב	HVqrmsa	-	p	wohnt	-
+90a:14.23	לָבֶטַח	ל/בטח	HR/Ncmsa	-	d	in Sicherheit	-
+90a:14.24	אִתָּךְ״	את	HR/Sp2ms	-	b	bei dir	עליהּ bezieht sich auf den Mann. אתך in Spr 3,29 ist die Präposition mit Personalsuffix.
+90a:15.1	תַּנְיָא	תני	AVqsfsa	-	q	es wird gelehrt	-
+90a:15.2	הָיָה	היה	HVqp3ms	-	H	pflegte	-
+90a:15.3	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+90a:15.4	מֵאִיר	מאיר	HNp	-	S	Meir	-
+90a:15.5	אוֹמֵר	אמר	HVqrmsa	-	v	zu sagen	-
+90a:15.6	כְּשֵׁם	כשם	HC	-	Vergleich	so wie	-
+90a:15.7	שֶׁהַדֵּעוֹת	ש/ה/דעה	HTr/Td/Ncfpa	-	s	die Ansichten	-
+90a:15.8	בְּמַאֲכָל	ב/מאכל	HR/Ncmsa	-	b	über Speisen	-
+90a:15.9	כָּךְ	כך	HD	-	Vergleich	so	-
+90a:15.10	דֵּעוֹת	דעה	HNcfpa	-	s	die Ansichten	-
+90a:15.11	בְּנָשִׁים	ב/אשה	HR/Ncfpa	-	b	über Frauen	-
+90a:15.12	יֵשׁ	יש	HTm	-	p	es gibt	-
+90a:15.13	לְךָ	ל	HR/Sp2ms	-	i	dir	-
+90a:15.14	אָדָם	אדם	HNcmsa	-	s	einen Menschen	-
+90a:15.15	שֶׁזְּבוּב	ש/זבוב	HTr/Ncmsa	-	s	dem eine Fliege	-
+90a:15.16	נוֹפֵל	נפל	HVqrmsa	-	p	fällt	-
+90a:15.17	לְתוֹךְ	ל/תוך	HR/Ncmsc	-	R	hinein in	-
+90a:15.18	כּוֹסוֹ	כוס	HNcbsc/Sp3ms	-	g	seinen Becher	-
+90a:15.19	וְזוֹרְקוֹ	ו/זרק	HC/Vqrmsa/Sp3ms	-	p	und er wirft sie weg	Das erste Suffix kann sich auf die Fliege oder den Becher beziehen. Das zweite bezeichnet den Becher samt Inhalt. Die Parallelstelle in Segment 16 unterscheidet beides.
+90a:15.20	וְאֵינוֹ	ו/אין	HC/Tn/Sp3ms	-	m	und er nicht	-
+90a:15.21	שׁוֹתֵהוּ	שתה	HVqrmsa/Sp3ms	-	p	trinkt ihn	Das erste Suffix kann sich auf die Fliege oder den Becher beziehen. Das zweite bezeichnet den Becher samt Inhalt. Die Parallelstelle in Segment 16 unterscheidet beides.
+90a:15.22	וְזוֹ	ו/זו	HC/Pdxfs	-	h	und dies	-
+90a:15.23	הִיא	היא	HPp3fs	-	K	ist	-
+90a:15.24	מִדַּת	מדה	HNcfsc	-	c	die Art	-
+90a:15.25	פַּפּוּס	פפוס	HNp	-	g	des Pappos	-
+90a:15.26	בֶּן	בן	HNcmsc	-	N	Sohn	-
+90a:15.27	יְהוּדָה	יהודה	HNp	-	N	Judas	-
+90a:15.28	שֶׁהָיָה	ש/היה	HTr/Vqp3ms	-	H	der zu tun pflegte	-
+90a:15.29	נוֹעֵל	נעל	HVqrmsa	-	p	schloss ab	-
+90a:15.30	בִּפְנֵי	ב/פנים	HR/Ncmpc	-	r	vor	-
+90a:15.31	אִשְׁתּוֹ	אשה	HNcfsc/Sp3ms	-	B	seiner Frau	-
+90a:15.32	וְיוֹצֵא	ו/יצא	HC/Vqrmsa	-	p	und ging hinaus	-
+90a:16.1	וְיֵשׁ	ו/יש	HC/Tm	-	p	und es gibt	-
+90a:16.2	לְךָ	ל	HR/Sp2ms	-	i	dir	-
+90a:16.3	אָדָם	אדם	HNcmsa	-	s	einen Menschen	-
+90a:16.4	שֶׁזְּבוּב	ש/זבוב	HTr/Ncmsa	-	s	dem eine Fliege	-
+90a:16.5	נוֹפֵל	נפל	HVqrmsa	-	p	fällt	-
+90a:16.6	לְתוֹךְ	ל/תוך	HR/Ncmsc	-	R	hinein in	-
+90a:16.7	כּוֹסוֹ	כוס	HNcbsc/Sp3ms	-	g	seinen Becher	-
+90a:16.8	וְזוֹרְקוֹ	ו/זרק	HC/Vqrmsa/Sp3ms	-	p	und er wirft sie weg	-
+90a:16.9	וְשׁוֹתֵהוּ	ו/שתה	HC/Vqrmsa/Sp3ms	-	p	und trinkt ihn	-
+90a:16.10	וְזוֹ	ו/זו	HC/Pdxfs	-	h	und dies	-
+90a:16.11	הִיא	היא	HPp3fs	-	K	ist	-
+90a:16.12	מִדַּת	מדה	HNcfsc	-	c	die Art	-
+90a:16.13	כׇּל	כל	HNcmsc	-	z	jedes	-
+90a:16.14	אָדָם	אדם	HNcmsa	-	g	Menschen	-
+90a:16.15	שֶׁמְּדַבֶּרֶת	ש/דבר	HTr/Vprfsa	-	p	dass sie spricht	Subjekt von מדברת ist die Frau, Subjekt von מניחהּ der Mann. Das Suffix verweist auf sie.
+90a:16.16	עִם	עם	HR	-	r	mit	-
+90a:16.17	אַחֶיהָ	אח	HNcmpc/Sp3fs	-	B	ihren Brüdern	-
+90a:16.18	וּקְרוֹבֶיהָ	ו/קרוב	HC/Ncmpc/Sp3fs	-	B	und ihren Verwandten	-
+90a:16.19	וּמַנִּיחָהּ	ו/נוח	HC/Vhrmsa/Sp3fs	-	p	und er lässt sie gewähren	Subjekt von מדברת ist die Frau, Subjekt von מניחהּ der Mann. Das Suffix verweist auf sie.
+90a:17.1	וְיֵשׁ	ו/יש	HC/Tm	-	p	und es gibt	-
+90a:17.2	לְךָ	ל	HR/Sp2ms	-	i	dir	-
+90a:17.3	אָדָם	אדם	HNcmsa	-	s	einen Menschen	-
+90a:17.4	שֶׁזְּבוּב	ש/זבוב	HTr/Ncmsa	-	s	dem eine Fliege	-
+90a:17.5	נוֹפֵל	נפל	HVqrmsa	-	p	fällt	-
+90a:17.6	לְתוֹךְ	ל/תוך	HR/Ncmsc	-	R	hinein in	-
+90a:17.7	תַּמְחוּי	תמחוי	HNcmsa	-	g	eine Schüssel	-
+90a:17.8	מוֹצְצוֹ	מצץ	HVqrmsa/Sp3ms	-	p	er saugt sie aus	-
+90a:17.9	וְאוֹכְלוֹ	ו/אכל	HC/Vqrmsa/Sp3ms	-	p	und isst sie	-
+90a:17.10	זוֹ	זו	HPdxfs	-	h	dies	-
+90a:17.11	הִיא	היא	HPp3fs	-	K	ist	-
+90a:17.12	מִדַּת	מדה	HNcfsc	-	c	die Art	-
+90a:17.13	אָדָם	אדם	HNcmsa	-	g	eines Menschen	-
+90a:17.14	רַע	רע	HAamsa	-	a	schlechten	-
+90a:17.15	שֶׁרוֹאֶה	ש/ראה	HTr/Vqrmsa	-	p	der sieht	-
+90a:17.16	אֶת	את	HTo	-	O	Objektzeichen	-
+90a:17.17	אִשְׁתּוֹ	אשה	HNcfsc/Sp3ms	-	o	seine Frau	-
+90a:17.18	יוֹצְאָה	יצא	HVqrfsa	-	P	ausgehen	-
+90a:17.19	וְרֹאשָׁהּ	ו/ראש	HC/Ncmsc/Sp3fs	-	s	und ihr Kopf	-
+90a:17.20	פָּרוּעַ	פרע	HVqsmsa	-	y	unbedeckt	-
+90a:17.21	וְטוֹוָה	ו/טוה	HC/Vqrfsa	-	p	und sie spinnt	-
+90a:17.22	בַּשּׁוּק	ב/שוק	HRd/Ncmsa	-	R	auf dem Markt	-
+90b:1.1	וּפְרוּמָה	ו/פרם	HC/Vqsfsa	-	y	und mit offenem Gewand	Fortsetzung der Beschreibung der Frau auf 90a. Jastrow zu פרם deutet die beiden Seiten hier auf die entblößten Schultern.
+90b:1.2	מִשְּׁנֵי	מן/שנים	HR/Acmpc	-	z	an beiden	-
+90b:1.3	צְדָדֶיהָ	צד	HNcmpc/Sp3fs	-	g	ihren Seiten	Fortsetzung der Beschreibung der Frau auf 90a. Jastrow zu פרם deutet die beiden Seiten hier auf die entblößten Schultern.
+90b:1.4	וְרוֹחֶצֶת	ו/רחץ	HC/Vqrfsa	-	p	und sie badet	-
+90b:1.5	עִם	עם	HR	-	r	mit	-
+90b:1.6	בְּנֵי	בן	HNcmpc	-	c	den Söhnen	-
+90b:1.7	אָדָם	אדם	HNcmsa	-	g	Adams	-
+90b:2.1	עִם	עם	HR	-	r	mit	Der Einwand wiederholt עם בני אדם, „mit Männern“. Die Antwort bezieht die Aussage auf den Ort, an dem Männer baden.
+90b:2.2	בְּנֵי	בן	HNcmpc	-	c	den Söhnen	-
+90b:2.3	אָדָם״	אדם	HNcmsa	-	g	Adams	-
+90b:2.4	סָלְקָא	סלק	AVqrfsa	-	p	steigt auf	-
+90b:2.5	דַּעְתָּךְ	דעת	ANcfsc/Sp2ms	-	s	dein Gedanke	-
+90b:2.6	אֶלָּא	אלא	AC	-	j	vielmehr	-
+90b:2.7	בִּמְקוֹם	ב/מקום	HR/Ncmsa	-	R	an einem Ort	Der Einwand wiederholt עם בני אדם, „mit Männern“. Die Antwort bezieht die Aussage auf den Ort, an dem Männer baden.
+90b:2.8	שֶׁבְּנֵי	ש/בן	HTr/Ncmpc	-	c	wo die Söhne	-
+90b:2.9	אָדָם	אדם	HNcmsa	-	g	Adams	-
+90b:2.10	רוֹחֲצִין	רחץ	HVqrmpa	-	p	baden	-
+90b:3.1	זוֹ	זו	HPdxfs	-	Thema	diese Frau	-
+90b:3.2	מִצְוָה	מצוה	HNcfsa	-	y	ein Gebot	-
+90b:3.3	מִן	מן	HR	-	r	aus	-
+90b:3.4	הַתּוֹרָה	ה/תורה	HTd/Ncfsa	-	B	der Tora	-
+90b:3.5	לְגָרְשָׁהּ	ל/גרש	HR/Vpc/Sp3fs	-	I	sie zu entlassen	-
+90b:3.6	שֶׁנֶּאֱמַר	ש/אמר	HTr/VNp3ms	-	q	denn es heißt	-
+90b:3.7	כִּי	כי	HC	-	l	weil	-
+90b:3.8	מָצָא	מצא	HVqp3ms	-	p	er fand	-
+90b:3.9	בָהּ	ב	HR/Sp3fs	-	b	an ihr	-
+90b:3.10	עֶרְוַת	ערוה	HNcfsc	-	q	Schändlichkeit	-
+90b:3.11	וְגוֹ׳	ו/גומר	HC/Vqrmsa	-	q	und so weiter	-
+90b:3.12	וְשִׁלְּחָהּ	ו/שלח	HC/Vpp3ms/Sp3fs	-	p	und er entlässt sie	-
+90b:3.13	מִבֵּיתוֹ״	מן/בית	HR/Ncmsc/Sp3ms	-	R	aus seinem Haus	-
+90b:3.14	וְהָלְכָה	ו/הלך	HC/Vqp3fs	-	p	und sie geht	-
+90b:3.15	וְהָיְתָה	ו/היה	HC/Vqp3fs	-	p	und sie wird zur Frau	-
+90b:3.16	לְאִישׁ	ל/איש	HR/Ncmsa	-	b	eines Mannes	-
+90b:3.17	אַחֵר״	אחר	HAamsa	-	a	anderen	אחר steht zunächst im Zitat aus Dtn 24,2. Anschließend wird die Bezeichnung des zweiten Mannes ausgelegt.
+90b:3.18	הַכָּתוּב	ה/כתוב	HTd/Ncmsa	-	s	die Schrift	-
+90b:3.19	קְרָאוֹ	קרא	HVqp3ms/Sp3ms	-	v	nennt ihn	-
+90b:3.20	אַחֵר״	אחר	HAamsa	-	q	einen anderen	אחר steht zunächst im Zitat aus Dtn 24,2. Anschließend wird die Bezeichnung des zweiten Mannes ausgelegt.
+90b:3.21	לוֹמַר	ל/אמר	HR/Vqc	-	I	um zu sagen	-
+90b:3.22	שֶׁאֵין	ש/אין	HTr/Tn	-	m	dass nicht	-
+90b:3.23	זֶה	זה	HPdxms	-	s	dieser	-
+90b:3.24	בֶּן	בן	HNcmsc	-	c	ein Ebenbürtiger	בן זוגו meint hier den Gleichwertigen, verglichen werden die beiden Männer. Vgl. Jastrow zu זוג, Gittin 90b.
+90b:3.25	זוּגוֹ	זוג	HNcmsc/Sp3ms	-	g	seines Paares	בן זוגו meint hier den Gleichwertigen, verglichen werden die beiden Männer. Vgl. Jastrow zu זוג, Gittin 90b.
+90b:3.26	לָרִאשׁוֹן	ל/ראשון	HRd/Aomsa	-	b	dem ersten	-
+90b:3.27	זֶה	זה	HPdxms	-	s	dieser	-
+90b:3.28	הוֹצִיא	יצא	HVhp3ms	-	p	brachte hinaus	-
+90b:3.29	רְשָׁעָה	רשע	HAafsa	-	o	eine Frevlerin	-
+90b:3.30	מִבֵּיתוֹ	מן/בית	HR/Ncmsc/Sp3ms	-	R	aus seinem Haus	-
+90b:3.31	וְזֶה	ו/זה	HC/Pdxms	-	s	und dieser	-
+90b:3.32	הִכְנִיס	כנס	HVhp3ms	-	p	brachte hinein	-
+90b:3.33	רְשָׁעָה	רשע	HAafsa	-	o	eine Frevlerin	-
+90b:3.34	לְתוֹךְ	ל/תוך	HR/Ncmsc	-	R	ins Innere	-
+90b:3.35	בֵּיתוֹ	בית	HNcmsc/Sp3ms	-	g	seines Hauses	-
+90b:4.1	זָכָה	זכה	HVqp3ms	-	p	hat er Verdienst	-
+90b:4.2	שֵׁנִי	שני	HAomsa	-	s	der zweite Mann	-
+90b:4.3	שִׁלְּחָהּ	שלח	HVpp3ms/Sp3fs	-	p	so entlässt er sie	Die Suffixe wechseln mit der handelnden Person. Er entlässt sie oder sie begräbt ihn.
+90b:4.4	שֶׁנֶּאֱמַר	ש/אמר	HTr/VNp3ms	-	q	denn es heißt	-
+90b:4.5	וּשְׂנֵאָהּ	ו/שנא	HC/Vqp3ms/Sp3fs	-	p	und er hasst sie	-
+90b:4.6	הָאִישׁ	ה/איש	HTd/Ncmsa	-	s	der Mann	-
+90b:4.7	הָאַחֲרוֹן״	ה/אחרון	HTd/Aamsa	-	a	der letzte	-
+90b:4.8	וְאִם	ו/אם	HC/C	-	l	und wenn	-
+90b:4.9	לָאו	לאו	HTn	-	m	nicht	-
+90b:4.10	קוֹבַרְתּוֹ	קבר	HVqrfsa/Sp3ms	-	p	begräbt sie ihn	Die Suffixe wechseln mit der handelnden Person. Er entlässt sie oder sie begräbt ihn.
+90b:4.11	שֶׁנֶּאֱמַר	ש/אמר	HTr/VNp3ms	-	q	denn es heißt	-
+90b:4.12	אוֹ	או	HC	-	k	oder	-
+90b:4.13	כִי	כי	HC	-	l	wenn	-
+90b:4.14	יָמוּת	מות	HVqi3ms	-	p	stirbt	-
+90b:4.15	הָאִישׁ	ה/איש	HTd/Ncmsa	-	s	der Mann	-
+90b:4.16	הָאַחֲרוֹן״	ה/אחרון	HTd/Aamsa	-	a	der letzte	-
+90b:4.17	כְּדַאי	כדאי	HAamsa	-	y	verdient	כדאי mit ב bezeichnet hier das Verdienen der Strafe. Vgl. Jastrow zu כדאי, Gittin 90b.
+90b:4.18	הוּא	הוא	HPp3ms	-	s	er	-
+90b:4.19	בְּמִיתָה	ב/מיתה	HR/Ncfsa	-	b	den Tod	-
+90b:4.20	שֶׁזֶּה	ש/זה	HTr/Pdxms	-	s	denn dieser	-
+90b:4.21	הוֹצִיא	יצא	HVhp3ms	-	p	brachte hinaus	-
+90b:4.22	רְשָׁעָה	רשע	HAafsa	-	o	eine Frevlerin	-
+90b:4.23	מִבֵּיתוֹ	מן/בית	HR/Ncmsc/Sp3ms	-	R	aus seinem Haus	-
+90b:4.24	וְזֶה	ו/זה	HC/Pdxms	-	s	und dieser	-
+90b:4.25	הִכְנִיס	כנס	HVhp3ms	-	p	brachte hinein	-
+90b:4.26	רְשָׁעָה	רשע	HAafsa	-	o	eine Frevlerin	-
+90b:4.27	לְתוֹךְ	ל/תוך	HR/Ncmsc	-	R	ins Innere	-
+90b:4.28	בֵּיתוֹ	בית	HNcmsc/Sp3ms	-	g	seines Hauses	-
+90b:5.1	כִּי	כי	HC	-	l	wenn	Mal 2,16 ist umstritten. Der Imperativ folgt der Deutung Rabbi Jehudas. Im Zitat ist auch eine infinitivische Lesung möglich.
+90b:5.2	שָׂנֵא	שנא	HVqp3ms	-	p	er hasst	-
+90b:5.3	שַׁלַּח״	שלח	HVpv2ms	-	U	entlasse	Mal 2,16 ist umstritten. Der Imperativ folgt der Deutung Rabbi Jehudas. Im Zitat ist auch eine infinitivische Lesung möglich.
+90b:5.4	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+90b:5.5	יְהוּדָה	יהודה	HNp	-	S	Jehuda	-
+90b:5.6	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+90b:5.7	אִם	אם	HC	-	l	wenn	-
+90b:5.8	שְׂנֵאתָהּ	שנא	HVqp2ms/Sp3fs	-	p	du sie hasst	-
+90b:5.9	שַׁלַּח	שלח	HVpv2ms	-	p	entlasse	Mal 2,16 ist umstritten. Der Imperativ folgt der Deutung Rabbi Jehudas. Im Zitat ist auch eine infinitivische Lesung möglich.
+90b:5.10	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+90b:5.11	יוֹחָנָן	יוחנן	HNp	-	S	Jochanan	-
+90b:5.12	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+90b:5.13	שָׂנאוּי	שנא	HVqsmsa	-	y	verhasst	Rabbi Jochanan bezieht das Verhasstsein auf den Entlassenden. שנאוי ist passiv, המשלח aktiv.
+90b:5.14	הַמְשַׁלֵּחַ	ה/שלח	HTd/Vprmsa	-	s	wer entlässt	Rabbi Jochanan bezieht das Verhasstsein auf den Entlassenden. שנאוי ist passiv, המשלח aktiv.
+90b:6.1	וְלָא	ו/לא	AC/Tn	-	m	und nicht	-
+90b:6.2	פְּלִיגִי	פלג	AVqrmpa	-	p	sie widersprechen einander	-
+90b:6.3	הָא	הא	APdxfs	-	h	dies	-
+90b:6.4	בְּזוּג	ב/זוג	HR/Ncmsa	-	b	bei der Ehe	זוג bezeichnet die jeweilige Ehe. Der Folgesatz spricht von der ersten Frau. Vgl. Jastrow zu זוג.
+90b:6.5	רִאשׁוֹן	ראשון	HAomsa	-	a	ersten	-
+90b:6.6	הָא	הא	APdxfs	-	h	dies	-
+90b:6.7	בְּזוּג	ב/זוג	HR/Ncmsa	-	b	bei der Ehe	זוג bezeichnet die jeweilige Ehe. Der Folgesatz spricht von der ersten Frau. Vgl. Jastrow zu זוג.
+90b:6.8	שֵׁנִי	שני	HAomsa	-	a	zweiten	-
+90b:7.1	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	denn es sagte	-
+90b:7.2	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+90b:7.3	אֶלְעָזָר	אלעזר	HNp	-	S	Eleasar	-
+90b:7.4	כׇּל	כל	HNcmsc	-	z	jeder	-
+90b:7.5	הַמְגָרֵשׁ	ה/גרש	HTd/Vprmsa	-	s	der entlässt	-
+90b:7.6	אִשְׁתּוֹ	אשה	HNcfsc/Sp3ms	-	o	seine Frau	-
+90b:7.7	רִאשׁוֹנָה	ראשון	HAofsa	-	a	erste	-
+90b:7.8	אֲפִילּוּ	אפילו	HD	-	d	sogar	-
+90b:7.9	מִזְבֵּחַ	מזבח	HNcmsa	-	s	der Altar	Im Ausspruch ist der Altar Subjekt von מוריד. Im anschließenden Zitat aus Mal 2,13 ist er Objekt zu כסות.
+90b:7.10	מוֹרִיד	ירד	HVhrmsa	-	p	vergießt	-
+90b:7.11	עָלָיו	על	HR/Sp3ms	-	b	über ihn	-
+90b:7.12	דְּמָעוֹת	דמעה	HNcfpa	-	o	Tränen	-
+90b:7.13	שֶׁנֶּאֱמַר	ש/אמר	HTr/VNp3ms	-	q	denn es heißt	-
+90b:7.14	וְזֹאת	ו/זאת	HC/Pdxfs	-	o	und dies	-
+90b:7.15	שֵׁנִית	שני	HAofsa	-	d	zum zweiten Mal	-
+90b:7.16	תַּעֲשׂוּ	עשה	HVqi2mp	-	p	tut ihr	-
+90b:7.17	כַּסּוֹת	כסה	HVpc	-	I	zu bedecken	-
+90b:7.18	דִּמְעָה	דמעה	HNcfsa	-	d	mit Tränen	-
+90b:7.19	אֶת	את	HTo	-	O	Objektzeichen	-
+90b:7.20	מִזְבַּח	מזבח	HNcmsc	-	c	den Altar	Im Ausspruch ist der Altar Subjekt von מוריד. Im anschließenden Zitat aus Mal 2,13 ist er Objekt zu כסות.
+90b:7.21	ה׳	יהוה	HNp	-	g	des Herrn	-
+90b:7.22	בְּכִי	בכי	HNcmsa	-	d	mit Weinen	-
+90b:7.23	וַאֲנָקָה	ו/אנקה	HC/Ncfsa	-	d	und Stöhnen	-
+90b:7.24	מֵאֵין	מן/אין	HR/Tn	-	l	sodass nicht	-
+90b:7.25	עוֹד	עוד	HD	-	D	mehr	-
+90b:7.26	פְּנוֹת	פנה	HVqc	-	I	sich zu wenden	-
+90b:7.27	אֶל	אל	HR	-	r	zu	-
+90b:7.28	הַמִּנְחָה	ה/מנחה	HTd/Ncfsa	-	B	der Opfergabe	-
+90b:7.29	וְלָקַחַת	ו/לקח	HC/Vqc	-	I	und anzunehmen	-
+90b:7.30	רָצוֹן	רצון	HNcmsa	-	o	Wohlgefallen	-
+90b:7.31	מִיֶּדְכֶם	מן/יד	HR/Ncfsc/Sp2mp	-	b	aus eurer Hand	-
+90b:7.32	וַאֲמַרְתֶּם	ו/אמר	HC/Vqp2mp	-	v	und ihr fragt	-
+90b:7.33	עַל	על	HR	-	r	wegen	-
+90b:7.34	מָה	מה	HPi	-	f	was	-
+90b:7.35	עַל	על	HR	-	r	darum	-
+90b:7.36	כִּי	כי	HC	-	l	weil	-
+90b:7.37	ה׳	יהוה	HNp	-	s	der Herr	-
+90b:7.38	הֵעִיד	עוד	HVhp3ms	-	p	Zeugnis abgelegt hat	-
+90b:7.39	בֵּינְךָ	בין	HR/Sp2ms	-	b	zwischen dir	-
+90b:7.40	וּבֵין	ו/בין	HC/R	-	r	und zwischen	-
+90b:7.41	אֵשֶׁת	אשה	HNcfsc	-	c	der Frau	-
+90b:7.42	נְעוּרֶיךָ	נעורים	HNcmpc/Sp2ms	-	g	deiner Jugend	-
+90b:7.43	אֲשֶׁר	אשר	HTr	-	l	der	-
+90b:7.44	אַתָּה	אתה	HPp2ms	-	s	du	-
+90b:7.45	בָּגַדְתָּה	בגד	HVqp2ms	-	p	die Treue gebrochen hast	Die Endung ה in בגדתה gehört zur längeren Form der zweiten Person Singular. Das vorausgehende אתה sichert den Bezug.
+90b:7.46	בָּהּ	ב	HR/Sp3fs	-	b	ihr	-
+90b:7.47	וְהִיא	ו/היא	HC/Pp3fs	-	s	und sie	-
+90b:7.48	חֲבֶרְתְּךָ	חברה	HNcfsc/Sp2ms	-	y	deine Gefährtin	-
+90b:7.49	וְאֵשֶׁת	ו/אשה	HC/Ncfsc	-	c	und die Frau	-
+90b:7.50	בְּרִיתֶךָ״	ברית	HNcfsc/Sp2ms	-	g	deines Bundes	-
