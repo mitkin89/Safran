@@ -260,7 +260,7 @@ test('Shabbat displays the reviewed Gemara and skips the embedded Mishnah',()=>{
     }
   }
   assert.equal(total,105810);
-  assert.equal(singles,156);
+  assert.equal(singles,175);
   assert.equal(pages.size,312);
   assert.equal(count,1685);
 });
@@ -359,7 +359,7 @@ test('Eruvin has source-aware suggestions through 105a, distinct from individual
   }
   assert.equal(pages.size,207);
   assert.equal(total,62054);
-  assert.equal(singles,2268);
+  assert.equal(singles,2301);
   const first=(addr,i)=>data.readings[data.units[addr][i-1]]?.[2][0];
   assert.match(first('[2,2]',14)[5],/Sokoloff 634–635.*Siegal 95–96/);
   assert.equal(first('[7,2]',14)[1],'APdxcp');
@@ -437,6 +437,7 @@ test('Yoma preserves gaps, the earlier readings and the new individual decisions
   const yoma=window.BAVLI_BOOKS.Yoma;
   assert.equal(data.textHash,yoma.textHash);
   const numbers=new Set(['[25,0].10','[25,2].47','[43,3].26','[44,10].11','[45,8].16','[51,5].16','[137,19].9','[137,20].7']);
+  const secondReadings=new Set(['[17,17].22','[50,2].5','[142,11].27','[143,19].28','[171,11].16','[171,11].25','[172,15].10']);
   let count=0,missing=0,earlier=0,priority=0;
   for(const [addr,ids] of Object.entries(data.units)){
     assert.equal(ids.length,yoma.units[addr][0]);
@@ -444,9 +445,10 @@ test('Yoma preserves gaps, the earlier readings and the new individual decisions
       const [word,status,options]=data.readings[id];
       assert.ok(word && data.labels[status] && status.startsWith('yoma-'));
       const number=numbers.delete(addr+'.'+(i+1));
-      assert.equal(status==='yoma-terminal',number || [2,174].includes(JSON.parse(addr)[0]));
+      const second=secondReadings.delete(addr+'.'+(i+1));
+      assert.equal(status==='yoma-terminal',number || second || [2,174].includes(JSON.parse(addr)[0]));
       if(number) assert.deepEqual(Array.from(options[0].slice(0,2)),['ב/שנים','HR/Acmpc']);
-      else if(status==='yoma-terminal') earlier++;
+      else if(!second && status==='yoma-terminal') earlier++;
       assert.ok(status!=='yoma-tentative' && status!=='yoma-extra');
       if(status==='yoma-reviewed' || status==='yoma-review-uncertain') priority++;
       const [lemma,morph,,gloss,role]=options[0];
@@ -456,6 +458,7 @@ test('Yoma preserves gaps, the earlier readings and the new individual decisions
     }
   }
   assert.equal(numbers.size,0);
+  assert.equal(secondReadings.size,0);
   assert.deepEqual([count,missing,earlier,priority],[51770,0,421,7962]);
   const start=data.units['[2,2]'];
   assert.ok(start[1] && start[2] && start.slice(3,26).every(id=>!id) && start[26]);
@@ -1114,4 +1117,32 @@ test('Ketubot preserves all four instances of the Nitpael in נסתחפה שדה
     assert.equal(row[1],'HVDp3fs');
     assert.match(row[5],/Nitpael/);
   }
+});
+
+test('Second readings distinguish narrative verbs from lookalike nouns',()=>{
+  const read=(data,addr,n)=>data.readings[data.units[addr][n-1]][2][0];
+  const shabbat=script('gemara/shabbat.js');
+  const eruvin=script('gemara/eruvin.js');
+  const yoma=script('gemara/yoma.js');
+  assert.equal(read(shabbat,'[60,7]',16)[3],'und er las');
+  assert.equal(read(shabbat,'[66,7]',7)[1],'HC/Vpv2ms');
+  assert.equal(read(eruvin,'[182,12]',9)[3],'er säte');
+  for(const [addr,n] of [['[83,0]',3],['[83,2]',6],['[83,5]',9],['[119,8]',13]]){
+    assert.equal(read(eruvin,addr,n)[1],'HC/Vqrmsa');
+    assert.equal(read(eruvin,addr,n)[3],'und er geht weiter');
+  }
+  for(const n of [16,25]) assert.equal(read(yoma,'[171,11]',n)[3],'er wiederholte sie');
+});
+
+test('Berakhot keeps the relative clause, prayer posture and the perfect after כאילו apart',()=>{
+  const data=script('gemara/berakhot.js');
+  const read=(addr,n)=>data.readings[data.units[addr][n-1]][2][0];
+  assert.equal(read('[55,10]',14)[3],'der kommt');
+  for(const [addr,n] of [['[58,1]',28],['[58,4]',3],['[58,13]',6]]){
+    assert.equal(read(addr,n)[1],'HD');
+    assert.equal(read(addr,n)[3],'im Stehen');
+  }
+  assert.equal(read('[68,20]',14)[1],'HVNp3ms');
+  assert.match(read('[68,20]',14)[5],/Partizip/);
+  assert.match(read('[7,21]',10)[5],/femininen Anrede/);
 });
