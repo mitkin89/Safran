@@ -18,25 +18,31 @@ word	lemma	morph	gloss	role	subject
 אֲחוּזַּתְכֶם	אחוזה	HNcfsc/Sp2mp	euer Besitz	e	-
 אֲכַלְנוּם	אכל	HVqp1cp/Sp3mp	wir aßen sie	e	-
 אֲלִיתָא	-	-	Anzündholz	e	-
+אֲלֶכְּסַנְדְּרִיִּים	-	-	und Verwarnung	e	-
 אֲסִיפַת	-	-	Einsammeln von	e	-
-אֲרִיסֵיהּ	אריס	ANcmsc3ms	sein Pächter	e	-
+אֲרִיסֵיהּ	אריס	ANcmsc/Sp3ms	sein Pächter	e	-
 אֲרוּבָּה	-	-	Luke	e	-
 אֲרוּבּוֹת	-	-	Schleusen	e	-
 אֲרוּסָה	-	-	Verlobte	e	-
 אֲשִׁיבֶנּוּ	שוב	HVhi1cs/Sp3ms	ich bringe ihn zurück	e	-
 אֲשַׁם	-	-	Schuldopfer von	e	-
+אֳנִי	-	-	dem Schwimmer	e	-
 אִטְּרוֹדֵי	טרד	AVic	beschäftigt sein	e	-
 אִיבְרָא	-	-	gewiss	e	-
 אִיזִי	-	-	Isi	e	-
+אִילְּחִישָׁא	ו/לחש	AC/Vip3fs	und sie ließ sich zuflüstern	e	-
 אִימָּא	-	-	Mutter	e	-
 אִינְּתִיק	נתק	AVip3ms	es wurde abgetrennt	e	-
 אִינְּתִיקָה	נתק	AVip3fs	sie wurde abgetrennt	e	-
 אִינְיָא	-	-	Inja	e	-
 אִיעֲנוּשׁ	ענש	AVip3ms	er wurde bestraft	e	-
+אִיפְּצוֹלֵי	-	-	aus Leinen	e	-
 אִיפְּרַעוּ	פרע	AVip3mp	sie forderten Sühne	e	-
+אִיפַּיַּיס	פיס	AVip3ms	er ließ sich versöhnen	e	-
 אִיצְטְבָא	-	-	Podest	e	-
 אִישְׁתְּבַע	שבע	AVip3ms	er schwor	e	-
 אִישְׁתְּמִיט	שמט	AVip3ms	er entwich	e	-
+אִישִׁים	-	-	und hergerichtet	e	-
 אִישָּׁתָא	-	-	Fieber	e	-
 אִיתְּגַרְתְּ	אגר	AVip2ms	du hast dich verdingt	e	-
 אִיתְחֲזִי	חזי	AVip3ms	er erschien	e	-
@@ -45,12 +51,14 @@ word	lemma	morph	gloss	role	subject
 אִיתִּיב	-	-	setzte sich	e	-
 אִיתַּסַּאי	אסי	AVip1cs	ich wurde geheilt	e	-
 אִלֵּם	אלם	HNp	Illem	e	-
+אִמְרַת	-	-	und Tor	e	-
 אִסְקוּפָּתָא	-	-	Schwelle	e	-
 אִסְתַּלַּק	סלק	AVPp3ms	er zog sich zurück	e	-
 אִפְּנוֹיֵי	-	-	freistellen	e	-
 אִפְּרַעוּ	פרע	AVip3mp	sie forderten Sühne	e	-
 אִשְׁתְּמִיט	שמט	AVip3ms	er entwich	e	-
 אִשְׁתְּמִיטְתֵּיהּ	שמט	AVip3fs/Sp3ms	es entging ihm	e	-
+אִתְּשִׁיל	יעבץ	HNp	Jabez	e	-
 אִתְחֲזִי	חזי	AVip3ms	er erschien	e	-
 אִתְחֲזַי	חזי	AVip3ms	es wurde geeignet	e	-
 אִתַּבּוּר	תבר	AVip3mp	sie zerbrachen	e	-
@@ -64,38 +72,45 @@ word	lemma	morph	gloss	role	subject
 אֵימוּרֵי	-	-	Opferteile von	e	-
 אֵירַע	ארע	HVpp3ms	es ereignete sich	e	-
 אֵמוּרֵי	אימורים	HNcmpc	Opferteile von	e	-
+אֵפוֹא	-	-	also	e	-
+אֵפוֹד	-	-	Vorhang	e	-
 אֵרָאֶה	ראה	HVNi1cs	ich werde erscheinen	e	-
 אֵתוֹיֵי	אתי	AVac	herbeibringen	e	-
+אֶבְיָתָר	-	-	Zadi	e	-
 אֶמְצָעִי	-	-	mittlerer	e	-
 אֶצְבְּעוֹתָיו	אצבע	HNcfpc/Sp3ms	seine Finger	e	-
 אֶצְלָהּ	-	-	bei ihr	e	-
-אֶצְלָם	אצל	HR3mp	bei ihnen	e	-
+אֶצְלָם	אצל	HR/Sp3mp	bei ihnen	e	-
 אֶצָּרְךָ	יצר	HVqi1cs/Sp2ms	ich forme dich	e	-
 אֶרְדּוֹף	רדף	HVqi1cs	ich verfolge	e	-
 אֶרְפָּא	-	-	ich heile	e	-
 אֶשְׁכְּרוֹעַ	-	-	Buchsbaum	e	-
 אֶתְהַלֵּךְ	הלך	HVti1cs	ich werde wandeln	e	-
+אֶתְפָּאָר	פאר	HVti1cs	ich verherrliche mich	e	-
 אַאִיגָּרָא	-	-	auf dem Dach	e	-
 אַבְטִינָס	אבטינס	HNp	Avtinas	e	-
 אַבְטַלְיוֹן	אבטליון	HNp	Avtaljon	e	-
 אַבְנֵט	-	-	Gürtel	e	-
 אַבְנֵטוֹ	-	-	sein Gürtel	e	-
 אַבְרָם	אברם	HNp	Abram	e	-
+אַבִּירִים	-	-	schuppig	e	-
 אַבֵּית	-	-	beim Haus	e	-
 אַבּוּב	-	-	Flöte	e	-
 אַגַּבָּא	-	-	auf dem Rücken	e	-
+אַגּוּדָּא	-	-	zum Lehrvortrag	e	-
 אַגּוּפֵיהּ	א/גוף	AR/Ncmsc/Sp3ms	an ihm selbst	e	-
 אַדְּיָחִיד	-	-	gegenüber dem Einzelnen	e	-
 אַדְּמוֹקֵים	-	-	statt es zu erklären	e	-
 אַדְּשָׂעִיר	-	-	auf den Bock bezogen	e	-
 אַדַּעְתִּין	-	-	nach unserer Auffassung	e	-
-אַדַּעְתָּךְ	א/דעת	AR/Ncfsc2ms	nach deiner Meinung	e	-
+אַדַּעְתָּךְ	א/דעת	AR/Ncfsc/Sp2ms	nach deiner Meinung	e	-
 אַהְנְיָא	-	-	es half	e	-
 אַהַעֲמָדָה	-	-	auf das Aufstellen	e	-
 אַהַקְטָרָה	-	-	zum Räuchern	e	-
 אַזְהָרָה	-	-	Verbot	e	-
 אַחְאָב	-	-	Ahab	e	-
 אַחְוִיאוּ	חוי	AVap3mp	sie zeigten	e	-
+אַחְזֵיה	-	-	Heißhungeranfall	e	-
 אַחֲרוֹן	-	-	letzter	e	-
 אַטְרְחוּנְהוּ	טרח	AVap3mp/Sp3mp	sie bemühten sie	e	-
 אַטּוֹטֶפְתָּא	-	-	auf die Stirnkapsel	e	-
@@ -104,20 +119,27 @@ word	lemma	morph	gloss	role	subject
 אַיֶּלֶת	-	-	Hindin von	e	-
 אַיָּלָה	-	-	Hindin	e	-
 אַיּוֹ	-	-	Ajo	e	-
+אַכְּסִיגְרוֹן	-	-	und „Sabbat von“	e	-
 אַכְסְנַאי	-	-	Gast	e	-
 אַכְשַׁרִי	כשר	AVap3mp	sie ließen zu	e	-
+אַכְשׁוֹרֵי	-	-	Körper	e	-
 אַכַּזַּיִת	א/כ/זית	HR/R/Ncmsa	bei Olivengröße	e	-
-אַכּוּלֵּהּ	א/כול	AR/Ncmsc3ms	auf das Ganze	e	-
+אַכּוּלֵּהּ	א/כול	AR/Ncmsc/Sp3ms	auf das Ganze	e	-
 אַלְּבִישָׁה	-	-	auf das Anziehen	e	-
+אַלְּמָא	אביתר	HNp	Abjatar	e	-
 אַלְיָה	-	-	Fettschwanz	e	-
 אַלְפָּא	-	-	tausend	e	-
 אַלֶּחֶם	א/לחם	AR/Ncmsa	zum Brot	e	-
+אַמְּתֵיהּ	אמה	ANcfsc/Sp3ms	seine Magd	e	-
 אַמְּתָא	-	-	Elle	e	-
+אַמְבּוּהָא	-	-	Menschenmenge	e	-
 אַמְגּוּשָׁא	-	-	Magier	e	-
 אַמְנוֹן	אמנון	HNp	Amnon	e	-
 אַמְרִיתַהּ	אמר	AVqp1cs/Sp3fs	ich sagte sie	e	-
+אַמַּבָּרָא	ל/אזל	AR/Vqc	zu gehen	e	-
 אַמַּעֲשֶׂה	א/מעשה	AR/Ncmsa	zur Tat	e	-
 אַמַּשְׁכָּא	-	-	auf der Haut	e	-
+אַמָּרָא	-	-	auf einer Schaufel	e	-
 אַנְגַּרְיָא	-	-	Frondienst	e	-
 אַסֵּדֶר	א/סדר	AR/Ncmsc	gegen die Reihenfolge von	e	-
 אַסַּח	סח	AVap3ms	er wandte ab	e	-
@@ -130,6 +152,7 @@ word	lemma	morph	gloss	role	subject
 אַפְקַשְׁיוֹן	אפקשיון	HNp	Afkaschjon	e	-
 אַפֵּיק	נפק	AVav2ms	nimm heraus	e	-
 אַפַּלְגֵיהּ	-	-	über die Hälfte	e	-
+אַפַּלְגָא	בעי	AVqi1cp	wir wollen bitten	e	-
 אַצְדּוֹדֵי	צדד	AVac	seitwärts wenden	e	-
 אַצִּילֵי	-	-	Gelenke von	e	-
 אַקְּשִׁירָה	-	-	auf das Anbinden	e	-
@@ -139,17 +162,24 @@ word	lemma	morph	gloss	role	subject
 אַרְבַּעְתָּיִם	-	-	vierfach	e	-
 אַשְּׁפִיכוּת	-	-	wegen des Vergießens	e	-
 אַשְּׁרוּ	אשר	HVpv2mp	verhelft zum Recht	e	-
+אַשְּׂפָמֵיהּ	-	-	an seinem Schnurrbart	e	-
 אַשְׁכַּחְתֵּיהּ	-	-	sie traf ihn	e	-
 אַשְׁרֵיהֶם	אשר	HNcmpc/Sp3mp	wohl ihnen	e	-
+אַשִּׁיעוּרָא	-	-	Naschwerk	e	-
 אַשֵּׁנִי	א/שני	HR/Aomsa	auf den zweiten	e	-
 אַתְּלֵיסַר	א/תליסר	AR/Acmsa	auf dreizehn	e	-
 אַתְרֵיהּ	-	-	sein Ort	e	-
+אַתַּרְתֵּי	-	-	auf beide	e	-
 אָבִיא	בוא	HVhi1cs	ich schließe ein	e	-
+אָיִן	-	-	und verdorben	e	-
 אָלוּשׁ	אלוש	HNp	Alusch	e	-
 אָנָּא	-	-	bitte	e	-
 אָנָא	-	-	ich	e	-
+אָצַר	לחש	AVip3fs	sie ließ sich zuflüstern	e	-
 אָרוּר	-	-	verflucht	e	-
 אָתוּ	-	-	sie kamen	e	-
+אׇפְסַיִים	-	-	und an Werktagen	e	-
+אׇפְסָיִם	-	-	Saum von	e	-
 אׇשְׁרוֹ	אשר	HVpv2mp	verhelft zum Recht	e	-
 אבב״י	אבבי	HT	Merkkürzel	e	-
 אב״ג	אבג	HT	Merkkürzel	e	-
@@ -171,9 +201,11 @@ word	lemma	morph	gloss	role	subject
 אוֹרוּ	אור	HVqp3cp	sie leuchteten	e	-
 אוֹתְבַהּ	יתב	AVap3ms/Sp3fs	er wandte sie ein	e	-
 אוֹתִיבוּ	יתב	AVap3mp	sie stellten auf	e	-
-אוֹתָךְ	את	HTo2fs	dich	e	-
+אוֹתָךְ	את	HTo/Sp2fs	dich	e	-
+אוּמְדָּנָא	-	-	und hundert	e	-
 אוּמְלָל	-	-	verdorrt	e	-
 אוּנַיְיקִי	אונייקי	ANp	Unaiki	e	-
+אוּשְׁלָא	-	-	Ähre	e	-
 אוּשְׁפִּיזְכָן	-	-	Gastgeber	e	-
 אוּשְׁפִּיזְכָנִין	-	-	Gastgeber	e	-
 אוּשְׁפִּיזְכָנֵיהּ	אושפיזכן	ANcmsc/Sp3ms	sein Gastgeber	e	-
@@ -188,13 +220,18 @@ word	lemma	morph	gloss	role	subject
 בְּאַזְהָרָה	-	-	unter einem Verbot	e	-
 בְּאַחַר	-	-	bei einem anderen	e	-
 בְּאַחוֹלֵי	-	-	bei der Entweihung des	e	-
+בְּאַכְּרָגָא	ו/פרוותא	AC/Ncfsd	und Bezirk	e	-
+בְּאַמְגּוֹזֵי	-	-	bei Nüssen	e	-
 בְּאַפֶּךָ	ב/אף	HR/Ncmsc/Sp2ms	vor deine Nase	e	-
 בְּאַרְטָבִין	ב/ארטבין	HR/Np	mit Artabin	e	-
 בְּאַרְעִיתֵיהּ	-	-	an seinem Boden	e	-
+בְּאַרְצוֹת	-	-	dein Auftrag	e	-
 בְּאוֹתָן	-	-	bei jenen	e	-
+בְּאוֹתוֹ	-	-	bei demselben	e	-
 בְּבֶזֶק	ב/בזק	HR/Np	in Besek	e	-
 בְּבַל	-	-	unter dem Verbot	e	-
 בְּבוֹאוֹ	ב/בוא	HR/Vqc/Sp3ms	bei seinem Eintritt	e	-
+בְּבוּרְנִי	-	-	Schwimmen	e	-
 בְּגִבְעוֹן	ב/גבעון	HR/Np	in Gibeon	e	-
 בְּגִימַטְרִיָּא	-	-	nach dem Zahlenwert	e	-
 בְּגִמַטְרִיָּא	-	-	nach dem Zahlenwert	e	-
@@ -204,24 +241,26 @@ word	lemma	morph	gloss	role	subject
 בְּגַרְעִינָתָהּ	ב/גרעינה	HR/Ncfsc/Sp3fs	mit ihrem Kern	e	-
 בְּגוּדָלוֹ	-	-	mit seinem Daumen	e	-
 בְּדִידֵיהּ	-	-	bei ihm selbst	e	-
-בְּדִכְווֹתֵיהּ	ב/ד/כוות	AR/Tr/R3ms	bei seinesgleichen	e	-
+בְּדִכְווֹתֵיהּ	ב/ד/כוות	AR/Tr/R/Sp3ms	bei seinesgleichen	e	-
 בְּדִנְבִיאֵי	ב/ד/נביא	AR/Tr/Ncmpc	in dem der Propheten	e	-
 בְּדָמִים	-	-	durch Blut	e	-
 בְּדָנִיֵּאל	ב/דניאל	HR/Np	bei Daniel	e	-
 בְּדָרוֹם	-	-	im Süden	e	-
 בְּדוֹאֵג	ב/דואג	HR/Np	bei Doeg	e	-
+בְּדוּדָא	-	-	die Bosheit	e	-
 בְּדוּכָנָן	-	-	auf ihrem Podium	e	-
-בְּדוּפְנֵיהּ	ב/דופן	AR/Ncfsc3ms	an seiner Wand	e	-
+בְּדוּפְנֵיהּ	ב/דופן	AR/Ncfsc/Sp3ms	an seiner Wand	e	-
 בְּהִדְרוֹקָן	-	-	mit Wassersucht	e	-
 בְּהֵיטִיבוֹ	ב/יטב	HR/Vhc/Sp3ms	wenn er herrichtet	e	-
 בְּהֶיקֵּשׁ	-	-	durch Analogie	e	-
 בְּהַגְרָלָה	-	-	bei der Auslosung	e	-
+בְּהַצָּעָה	-	-	beim Tragen	e	-
 בְּהַקְטָרָה	-	-	beim Räuchern	e	-
 בְּהָהוּא	-	-	bei jenem	e	-
 בְּהָרֵי	-	-	in den Bergen von	e	-
 בְּהוֹנוֹת	-	-	Daumen, große Zehen	e	-
 בְּהוֹרָאָה	-	-	bei einem Lehrentscheid	e	-
-בְּהוּ	ב	AR3mp	in ihnen	e	-
+בְּהוּ	ב	AR/Sp3mp	in ihnen	e	-
 בְּוִידּוּי	-	-	durch Bekenntnis	e	-
 בְּזֶה	-	-	bei diesem	e	-
 בְּזָר	-	-	durch einen Laien	e	-
@@ -233,63 +272,95 @@ word	lemma	morph	gloss	role	subject
 בְּחוֹפְנָיו	ב/חופן	HR/Ncmpc/Sp3ms	in seinen hohlen Händen	e	-
 בְּחוּלִּין	-	-	bei Profanem	e	-
 בְּטֵבֵת	ב/טבת	HR/Np	im Tevet	e	-
+בְּטַבְּעוֹת	חדק	AVqv2ms/Sp3mp	befestige sie	e	-
+בְּטוּלָּא	ו/חמם	AC/Vqrmsa	und es ist warm	e	-
 בְּיִחוּד	-	-	besonders	e	-
+בְּיַבִּישְׁתָּא	-	-	er warnte	e	-
 בְּיַרְדְּנָא	ב/ירדנא	AR/Np	im Jordan	e	-
 בְּךָ	-	-	in dir	e	-
 בְּכִיהוּנּוֹ	-	-	in seinem Priesteramt	e	-
 בְּכִנּוּפְיָא	ב/כנופיא	AR/Ncfsd	in Versammlung	e	-
+בְּכַדֵּיהֶן	שאב	HVqrmpa	sie schöpfen	e	-
 בְּכַזַּיִת	ב/כ/זית	HR/R/Ncmsa	bei Olivengröße	e	-
 בְּכַכֵּי	-	-	mit den Zähnen	e	-
+בְּכַכֵּיהּ	-	-	an seinem Zahn	e	-
 בְּכַכּוֹתֶבֶת	ב/כ/כותבת	HR/R/Ncfsa	bei Dattelgröße	e	-
 בְּכָעוּס	-	-	wie im Zorn	e	-
 בְּכֻתּוֹנֶת	ב/כתנת	HR/Ncfsa	im Leibrock	e	-
 בְּכוֹי	-	-	beim Koj	e	-
 בְּכוֹתֶבֶת	ב/כותבת	HR/Ncfsa	bei einer Dattel	e	-
-בְּלִיבֵּיהּ	ב/לב	AR/Ncmsc3ms	in seinem Herzen	e	-
+בְּכוּתָּחָא	סום	AVqi3ms	er ziehe an	e	-
+בְּלִיבֵּיהּ	ב/לב	AR/Ncmsc/Sp3ms	in seinem Herzen	e	-
 בְּלִשְׁכַּת	-	-	in der Kammer	e	-
+בְּלָגֵי	-	-	Krüge	e	-
+בְּלוּיִים	-	-	vom Pferd	e	-
 בְּמִזְגָּא	-	-	in Glas	e	-
 בְּמִילּוּאוֹ	-	-	in seiner Fülle	e	-
 בְּמִלּוּאִים	-	-	bei der Einsetzung	e	-
 בְּמִצְרַיִם	-	-	in Ägypten	e	-
+בְּמִשְׁפַּט	נשג	HVha	gewiss einholen	e	-
 בְּמִתְקַשְּׁטוֹת	ב/קשט	HR/Vtrfpa	bei sich schmückenden Frauen	e	-
+בְּמֵישָׁרִים	-	-	meine Töchter	e	-
 בְּמֵעֵיהֶם	ב/מעים	HR/Ncmpc/Sp3mp	in ihren Eingeweiden	e	-
 בְּמַה	-	-	wodurch	e	-
 בְּמַחְלוֹקֶת	-	-	im Streit	e	-
 בְּמַחְתָּה	-	-	in einer Kohlenpfanne	e	-
+בְּמַעֲלֵי	-	-	am Vorabend	e	-
 בְּמַעֲמָדָן	-	-	an ihrem Stand	e	-
 בְּמַעֲרָבָהּ	-	-	in ihrem Westen	e	-
 בְּמַעֲרָכָה	ב/מערכה	HR/Ncfsa	im Holzstoß	e	-
+בְּמַפָּה	-	-	und ein Eimer	e	-
 בְּמַפּוּחָא	-	-	mit dem Blasebalg	e	-
+בְּמַשְׁמָעָן	שבע	AVprfsa	sie sättigt	e	-
+בְּמַשְׁמָעוֹ	ו/שנה	HC/Vpp3cp	und sie änderten	e	-
 בְּמַשֶּׁהוּ	-	-	bei geringster Menge	e	-
+בְּמָאתַיִם	-	-	dünn	e	-
+בְּמָשׁוּחַ	-	-	und gewarnt	e	-
 בְּמׇלְכוֹ	ב/מלך	HR/Vqc/Sp3ms	als er König wurde	e	-
 בְּמוֹעֲדוֹ	ב/מועד	HR/Ncmsc/Sp3ms	zu seiner Zeit	e	-
+בְּנִאוּפִים	-	-	durch Ehebruch	e	-
 בְּנִכְפֶּפֶת	-	-	bei geneigter Flamme	e	-
 בְּנֵבֶל	-	-	mit der Harfe	e	-
+בְּנוֹתַי	-	-	bei verbotenen Beziehungen	e	-
 בְּסִדּוּר	-	-	beim Anordnen	e	-
 בְּסִידּוּר	-	-	beim Anordnen	e	-
+בְּסִיחוּי	-	-	Knöchel	e	-
 בְּסִיכְּתָא	-	-	an einem Pflock	e	-
+בְּסִיכָה	נגד	HVhi3ms	er sage aus	e	-
 בְּסֵירוּגִין	-	-	mit Unterbrechungen	e	-
 בְּסוּמָּקָן	-	-	bei roten	e	-
+בְּעִינּוּי	ו/קיא	HC/Vhp3ms/Sp3fp	und er erbrach sie	e	-
 בְּעִנְיָנָא	-	-	im Zusammenhang	e	-
+בְּעִקְבֵיהֶם	נצח	HVprfsa	sie siegt	e	-
+בְּעֶזְרַת	-	-	die Dornen	e	-
 בְּעַרְסָן	-	-	mit Grütze	e	-
+בְּעׇבְיוֹ	ו/שרד	HC/Vprmpa	und übrig lassen	e	-
 בְּעוֹקֵם	-	-	mit Drehung	e	-
+בְּפִיו	-	-	in seinem Mund	e	-
 בְּפִירְקָא	-	-	im Lehrvortrag	e	-
 בְּפִקּוּחַ	ב/פיקוח	HR/Ncmsc	bei Rettung von	e	-
+בְּפֶלֶךְ	ל/סוד	HR/Vqc	zu verputzen	e	-
 בְּפַר	-	-	mit einem Stier	e	-
 בְּפוּמְבְּדִיתָא	-	-	in Pumbedita	e	-
 בְּצִינּוֹרָא	-	-	mit dem Haken	e	-
 בְּצִיפּוֹרִי	-	-	in Sepphoris	e	-
+בְּצִיצִת	-	-	seine Räucherpfanne	e	-
 בְּצַדּוּקִי	-	-	bei einem Sadduzäer	e	-
+בְּצַוָּארָהּ	-	-	an ihrem Hals	e	-
 בְּצַוּוֹאָה	ב/צוואה	HR/Ncfsa	bei der Anordnung	e	-
+בְּצַפְדִּינָא	-	-	bei Zahnfleischerkrankung	e	-
 בְּקִיחוֹת	-	-	bei Entnahmen	e	-
 בְּקַלְנְבוֹ	ב/קלנבו	AR/Np	in Kalnevo	e	-
 בְּקַלְפִּי	-	-	in der Losurne	e	-
 בְּקַרְדּוּמּוֹ	-	-	mit seiner Axt	e	-
 בְּקַתָּתָא	-	-	bei Griffen	e	-
-בְּקָרִיבְתֵּהּ	ב/קריבה	AR/Ncfsc3ms	bei seiner Verwandten	e	-
+בְּקָרִיבְתֵּהּ	ב/קריבה	AR/Ncfsc/Sp3ms	bei seiner Verwandten	e	-
+בְּקָרָא	-	-	und im Schlamm	e	-
 בְּקוֹלַחַת	-	-	bei lodernder Flamme	e	-
 בְּקוֹמֶץ	-	-	bei einer Handvoll	e	-
 בְּקוֹמָתָן	-	-	mit ihrer Größe	e	-
+בְּקוֹעֵיהּ	-	-	an seinem Hals	e	-
+בְּקוּבְיָא	-	-	vereidigt	e	-
 בְּקוּמְצוֹ	ב/קמץ	HR/Ncmsc/Sp3ms	mit seiner Handvoll	e	-
 בְּקוּפְיָא	-	-	mittelbar	e	-
 בְּקוּפְסָא	-	-	in einer Schachtel	e	-
@@ -300,11 +371,14 @@ word	lemma	morph	gloss	role	subject
 בְּרָגֶשׁ	-	-	in der Menge	e	-
 בְּרֹאשָׁם	ב/ראש	HR/Ncmsc/Sp3mp	an ihrer Spitze	e	-
 בְּרׇחְבָּהּ	-	-	in ihrer Breite	e	-
+בְּרוֹטֶב	תחב	HVqrmpa	sie stecken hinein	e	-
 בְּרוֹתִים	-	-	Zypressen	e	-
+בְּשִׁימְשָׁא	ענה	HVpi2mp	ihr sollt kasteien	e	-
 בְּשִׁינָּיו	ב/שן	HR/Ncfdc/Sp3ms	mit seinen Zähnen	e	-
 בְּשִׁיעוּרִין	-	-	bei Maßen	e	-
-בְּשִׁיעוּרֵיהּ	ב/שיעור	AR/Ncmsc3ms	in seinem Maß	e	-
+בְּשִׁיעוּרֵיהּ	ב/שיעור	AR/Ncmsc/Sp3ms	in seinem Maß	e	-
 בְּשִׁיעוּרָן	ב/שיעור	HR/Ncmsc/Sp3fp	in ihrem Maß	e	-
+בְּשִׁיפֵי	-	-	in Späne	e	-
 בְּשִׁכְבַת	-	-	beim Erguss von	e	-
 בְּשֶׁאֵינָהּ	-	-	wenn sie nicht	e	-
 בְּשֶׁאֵינוֹ	-	-	wenn er nicht	e	-
@@ -317,7 +391,9 @@ word	lemma	morph	gloss	role	subject
 בְּתַנּוּרָא	ב/תנורא	AR/Ncmsd	im Ofen	e	-
 בְּתוּלָתָא	-	-	Jungfrauen	e	-
 בְּתוּלוֹת	-	-	Jungfrauen	e	-
+בְּ״אַתָּה	-	-	bei „du“	e	-
 בְּ״אָנָּא	-	-	mit „bitte“	e	-
+בְּ״מָה	-	-	bei „was“	e	-
 בְּ״תַעֲזוֹב	ב/עזב	HR/Vqi2ms	bei „du sollst lassen“	e	-
 בְאׇזְנָי	ב/אזן	HR/Ncfpc/Sp1cs	in meinen Ohren	e	-
 בְגִשְׁתָּם	ב/נגש	HR/Vqc/Sp3mp	bei ihrem Herantreten	e	-
@@ -326,6 +402,7 @@ word	lemma	morph	gloss	role	subject
 בְלוֹתִי	בלה	HVqc/Sp1cs	mein Altern	e	-
 בְנֵיהֶם	בן	HNcmpc/Sp3mp	ihre Söhne	e	-
 בְעָלֶיהָ	בעל	HNcmpc/Sp3fs	ihre Besitzer	e	-
+בִּגְבוּלִים	-	-	im Vorhof von	e	-
 בִּגְבוּרָתוֹ	ב/גבורה	HR/Ncfsc/Sp3ms	in seiner Kraft	e	-
 בִּגְנוּתָן	-	-	zu ihrem Tadel	e	-
 בִּדְאִית	-	-	wenn vorhanden	e	-
@@ -335,17 +412,22 @@ word	lemma	morph	gloss	role	subject
 בִּדְהֶדְיוֹט	ב/ד/הדיוט	AR/Tr/Ncmsa	bei dem des gewöhnlichen Priesters	e	-
 בִּדְהוּצֵי	ב/ד/הוץ	AR/Tr/Ncmpc	in solchen aus Palmblättern	e	-
 בִּדְזוּטַר	ב/ד/זוטר	AR/Tr/Aamsa	bei dem Kleineren	e	-
-בִּדְחַבְרֵיהּ	ב/ד/חבר	AR/Tr/Ncmsc3ms	bei dem seines Gefährten	e	-
+בִּדְחַבְרֵיהּ	ב/ד/חבר	AR/Tr/Ncmsc/Sp3ms	bei dem seines Gefährten	e	-
+בִּדְיַבְלֵי	-	-	Kork	e	-
 בִּדְרַבָּה	ב/ד/רבה	AR/Tr/Np	bei Rabbas Aussage	e	-
 בִּדְרָמֵי	ב/ד/רמי	AR/Tr/Vqrmsa	wenn er hineingibt	e	-
 בִּזְמַנֵּיהֶן	ב/זמן	HR/Ncmpc/Sp3fp	zu ihren Zeiten	e	-
 בִּטְחוֹנָם	-	-	ihr Vertrauen	e	-
+בִּטְנִי	-	-	Holzscheite	e	-
+בִּטְפֵי	שאל	AVip3ms	es wurde gefragt	e	-
 בִּטְרֵיפָה	-	-	bei einem tödlich verletzten Tier	e	-
 בִּטְרַפָּעִיק	ב/טרפעיק	HR/Ncmsa	mit einem Tarpaik	e	-
 בִּי	-	-	gegen mich	e	-
+בִּיָּיא	-	-	außerhalb des Heiligtums	e	-
 בִּיבֵשָׁה	ב/יבש	HR/Aafsa	bei einer trockenen	e	-
 בִּידֵיהֶן	ב/יד	HR/Ncfpc/Sp3fp	in ihren Händen	e	-
 בִּידֵיכֶם	ב/יד	HR/Ncfpc/Sp2mp	in euren Händen	e	-
+בִּיזְנָא	ו/זרק	HC/Vqv2ms	und wirf	e	-
 בִּיחֲנוּ	בחן	HVpp3cp	sie prüften	e	-
 בִּינִיתָא	-	-	Fisch	e	-
 בִּיסְנָא	-	-	Bissna	e	-
@@ -353,25 +435,30 @@ word	lemma	morph	gloss	role	subject
 בִּירוּשָׁלִַם	ב/ירושלם	HR/Np	in Jerusalem	e	-
 בִּכְחוּשָׁה	-	-	bei einem mageren Tier	e	-
 בִּכְכוֹתֶבֶת	ב/כ/כותבת	HR/R/Ncfsa	bei Dattelgröße	e	-
+בִּלְבִישָׁה	ו/קפל	HC/Vprmpa	und sie falten	e	-
 בִּלְקִיחַת	-	-	beim Kauf von	e	-
 בִּלְקִיחָה	-	-	beim Nehmen	e	-
 בִּמְדִינָה	-	-	im Land	e	-
 בִּמְזוֹנוֹתַי	ב/מזון	HR/Ncfpc/Sp1cs	mit meinem Unterhalt	e	-
 בִּמְחִיר	-	-	gegen Bezahlung	e	-
+בִּמְשׁוּחַ	-	-	der Totschläger	e	-
+בִּנְעִילָה	-	-	beim Schlussgebet	e	-
 בִּנְעִימָה	-	-	melodisch	e	-
 בִּסְפִינַת	ב/ספינה	HR/Ncfsc	im Schiff von	e	-
 בִּסְתָם	-	-	im Regelfall	e	-
 בִּצְבוּ	ב/צבו	AR/Ncmsc	nach dem Willen von	e	-
 בִּקְבִיעָא	-	-	bei festgelegtem Termin	e	-
-בִּקְדוּשְּׁתֵיהּ	ב/קדושה	AR/Ncfsc3ms	in seiner Heiligkeit	e	-
+בִּקְדוּשְּׁתֵיהּ	ב/קדושה	AR/Ncfsc/Sp3ms	in seiner Heiligkeit	e	-
 בִּקְטוֹרֶת	ב/קטורת	HR/Ncfsa	beim Räucherwerk	e	-
+בִּקְלִיפָּתָהּ	-	-	Zerbrechen	e	-
 בִּרְבִיעִי	-	-	am vierten	e	-
+בִּרְקִיעָא	ו/מסר	AC/Vip3ms	und er wurde übergeben	e	-
 בִּרְתֵת	-	-	mit Zittern	e	-
 בִּשְׁבִיעִי	-	-	am siebten	e	-
 בִּשְׁגָגָה	-	-	versehentlich	e	-
 בִּשְׁיָרֵי	-	-	bei den Resten von	e	-
 בִּשְׁמֵי	-	-	in den Himmeln von	e	-
-בִּשְׁמַיְיהוּ	ב/שם	AR/Ncmpc3mp	mit ihren Namen	e	-
+בִּשְׁמַיְיהוּ	ב/שם	AR/Ncmpc/Sp3mp	mit ihren Namen	e	-
 בִּשְׁמוֹתָן	-	-	mit ihren Namen	e	-
 בִּשְׁעָרֶיךָ	ב/שער	HR/Ncmpc/Sp2ms	in deinen Toren	e	-
 בִּשְׁתִיָּה	ב/שתייה	HR/Ncfsa	beim Trinken	e	-
@@ -380,8 +467,10 @@ word	lemma	morph	gloss	role	subject
 בִנְיָמִין	בנימין	HNp	Benjamin	e	-
 בִשְׁגָגָה	-	-	aus Versehen	e	-
 בֵּהּ	ב	AR/Sp3ms	bei ihm	e	-
+בֵּינַן	-	-	das Heiligtum	e	-
 בֶּאֱמוֹר	ב/אמר	HR/Vqc	beim Sagen	e	-
 בֶּאֱמוּנָה	ב/אמונה	HR/Ncfsa	in Treue	e	-
+בֶּהָרִים	-	-	Modait	e	-
 בֶּזֶק	-	-	Besek, Scherbe	e	-
 בֶּעָשׂוֹר	ב/ה/עשור	HR/Td/Ncmsa	am zehnten Tag	e	-
 בֶזֶק	בזק	HNcmsa	Kiesel	e	-
@@ -392,6 +481,7 @@ word	lemma	morph	gloss	role	subject
 בַּבְלָאֵי	-	-	Babylonier	e	-
 בַּבִּירָה	-	-	in der Burg	e	-
 בַּבַּד	-	-	in Leinen	e	-
+בַּגִּבְעוֹלִין	-	-	ihre Substanz	e	-
 בַּגּוֹרָלוֹת	-	-	bei den Losen	e	-
 בַּדְּבִיר	-	-	im Allerheiligsten	e	-
 בַּדֶּשֶׁן	ב/ה/דשן	HR/Td/Ncmsa	in der Asche	e	-
@@ -404,23 +494,26 @@ word	lemma	morph	gloss	role	subject
 בַּחֲזִירָתוֹ	-	-	bei seiner Rückkehr	e	-
 בַּחֲפִינַת	ב/חפינה	HR/Ncfsc	beim Schöpfen von	e	-
 בַּחֲפִינָתוֹ	ב/חפינה	HR/Ncfsc/Sp3ms	mit seinem Schöpfen	e	-
-בַּחֲרִיקֵיהּ	ב/חריק	AR/Ncmsc3ms	an seiner Stelle	e	-
+בַּחֲרִיקֵיהּ	ב/חריק	AR/Ncmsc/Sp3ms	an seiner Stelle	e	-
 בַּחֲתִיַּית	-	-	beim Schaufeln von	e	-
 בַּחוֹדֶשׁ	ב/ה/חדש	HR/Td/Ncmsa	im Monat	e	-
 בַּטְּלָאִים	-	-	mit den Lämmern	e	-
 בַּטַּבְלָא	-	-	auf der Tafel	e	-
+בַּטַּבָּעוֹת	-	-	in Ringen	e	-
 בַּיְיתּוֹס	בייתוס	HNp	Boethus	e	-
 בַּיִּשּׁוּב	-	-	im besiedelten Gebiet	e	-
 בַּיּוֹבֵל	-	-	im Jubeljahr	e	-
 בַּכּוֹתָלִים	-	-	an den Wänden	e	-
 בַּלְּוָיָיה	ב/ה/לויה	HR/Td/Ncfsa	in Umarmung	e	-
 בַּלּוּגִּין	-	-	bei den Log-Maßen	e	-
+בַּמַּחְתֶּרֶת	-	-	beim Einbruch	e	-
 בַּמַּחְתָּה	-	-	mit der Kohlenpfanne	e	-
 בַּמַּעֲרָכָה	ב/ה/מערכה	HR/Td/Ncfsa	im Holzstoß	e	-
 בַּמּוּכָן	-	-	am Vorbereiteten	e	-
 בַּעֲדוֹ	-	-	für ihn	e	-
 בַּעֲוֹנֶךָ	ב/עון	HR/Ncmsc/Sp2ms	durch deine Schuld	e	-
 בַּעֲזָרָה	-	-	im Vorhof	e	-
+בַּעֲרָיוֹת	-	-	im Schatten	e	-
 בַּעֲשִׂיַּית	-	-	beim Vollzug von	e	-
 בַּעֲשִׂיָּה	ב/ה/עשיה	HR/Td/Ncfsa	bei der Ausführung	e	-
 בַּעֲשִׂיָּיה	-	-	beim Vollzug	e	-
@@ -443,12 +536,15 @@ word	lemma	morph	gloss	role	subject
 בָּאַבְנֵט	ב/ה/אבנט	HR/Td/Ncmsa	mit dem Gürtel	e	-
 בָּאוֹת	-	-	kommen	e	-
 בָּאתָ	-	-	du kamst	e	-
+בָּבְלִיִּים	ו/נשק	HC/Vpp3ms	und er küsste	e	-
+בָּבוּאָה	-	-	Spiegelbild	e	-
 בָּהֶם	-	-	in ihnen	e	-
 בָּהּ	-	-	in ihr	e	-
 בָּהוּל	-	-	aufgeregt	e	-
 בָּזִיכִין	-	-	Schalen	e	-
 בָּזֹאת	ב/זאת	HR/Pdxfs	damit	e	-
 בָּלְווֹטֵי	בלווט	ANcmpc	Ratsherren	e	-
+בָּלָה	בלה	ANp	Bala	e	-
 בָּם	-	-	in ihnen	e	-
 בָּנוֹיֵי	-	-	Erbauer	e	-
 בָּסִילְקֵי	-	-	Basilika	e	-
@@ -456,6 +552,7 @@ word	lemma	morph	gloss	role	subject
 בָּעִינַן	-	-	wir benötigen	e	-
 בָּעֵמֶק	ב/ה/עמק	HR/Td/Ncmsa	im Tal	e	-
 בָּרִי	-	-	sicher	e	-
+בָּרֵיחַיִם	שוט	HVqp3cp	sie streiften umher	e	-
 בָּרֵיקָן	-	-	im leeren Gefäß	e	-
 בָּרֵךְ	ברך	HVpv2ms	segne	e	-
 בָּרֶגֶל	ב/ה/רגל	HR/Td/Ncfsa	zu Fuß	e	-
@@ -469,6 +566,9 @@ word	lemma	morph	gloss	role	subject
 בָם	-	-	in ihnen	e	-
 בּוֹ	-	-	in ihm	e	-
 בּוֹהֶן	-	-	Daumen	e	-
+בּוֹלְטוֹת	ל/נצח	HR/Vpc	zu siegen	e	-
+בּוּלְמוֹס	חסר	AVirfsa	sie ist unvollständig	e	-
+בּוּלְמוּס	ו/אכל	HC/Vhrmpa	und sie speisen	e	-
 בּוּץ	-	-	Leinen	e	-
 בוֹ	-	-	in ihm	e	-
 בוּץ	-	-	Leinen	e	-
@@ -477,27 +577,36 @@ word	lemma	morph	gloss	role	subject
 גְּבוּרַת	גבורה	HNcfsc	Stärke von	e	-
 גְּבוּרָתוֹ	גבורה	HNcfsc/Sp3ms	seine Macht	e	-
 גְּבוּרוֹתָיו	גבורה	HNcfpc/Sp3ms	seine Machttaten	e	-
+גְּדִילָתָן	-	-	in den Ringen	e	-
 גְּדוּשָׁה	-	-	gehäuft	e	-
 גְּדוּשׁוֹת	-	-	gehäuft	e	-
+גְּוִויָּה	-	-	daraus	e	-
 גְּווֹנִין	-	-	Farben	e	-
 גְּזִירִי	-	-	Holzscheite	e	-
 גְּזִירֵי	-	-	Scheite von	e	-
 גְּזַרְתִּיו	גזר	HVqp1cs/Sp3ms	ich bestimmte es	e	-
+גְּרִזִים	-	-	ins Land	e	-
+גְּרִיזִים	-	-	an ihren Fersen	e	-
+גְּרוֹנֵךְ	-	-	Barfußgehen	e	-
+גְּרוֹנָם	-	-	in den Ländern	e	-
 גְּשׁוּמָה	-	-	regenreich	e	-
 גְדוּשׁוֹת	-	-	gehäuft	e	-
 גְזִירִין	-	-	Holzscheite	e	-
+גְמִיעָה	כתב	AVqc	geschrieben sein	e	-
 גְרִיסִין	-	-	Spalterbsen	e	-
 גִּבְעוֹן	גבעון	HNp	Gibeon	e	-
 גִּזְעוֹ	-	-	sein Stamm	e	-
 גִּיטֵּיךְ	גט	HNcmsc/Sp2fs	dein Scheidebrief	e	-
 גִּיטָּא	-	-	Scheidebrief	e	-
 גִּילְגְּלָא	-	-	Rad	e	-
+גִּילּוּי	-	-	und Aufdeckung von	e	-
 גִּימֶל	-	-	Gimel	e	-
 גִּישָׁה	-	-	Herantreten	e	-
 גִּלְדָּהּ	-	-	ihre Wandstärke	e	-
 גִּלְעָד	-	-	Gilead	e	-
 גִּלּוּי	-	-	offen	e	-
-גִּלּוּיֵהּ	גילוי	ANcmsc3ms	seine Freilegung	e	-
+גִּלּוּיֵהּ	גילוי	ANcmsc/Sp3ms	seine Freilegung	e	-
+גִּפֵּף	-	-	mit der Spindel	e	-
 גֶּרְמַמְיָא	גרממיא	ANp	Germamja	e	-
 גַּבָּא	-	-	Rückseite	e	-
 גַּד	-	-	Glück	e	-
@@ -511,9 +620,12 @@ word	lemma	morph	gloss	role	subject
 גַּרְעִינָתָן	גרעינה	HNcfsc/Sp3fp	ihr Kern	e	-
 גַוְונָא	גוון	ANcmsd	Art	e	-
 גַזָּא	-	-	Schatz	e	-
+גַחֲלֵי	-	-	für die Guten	e	-
 גָּחֵין	-	-	er beugt sich	e	-
 גָּלָה	-	-	er ging ins Exil	e	-
 גָּרוֹן	-	-	Hals	e	-
+גָאוּ	-	-	Knöchel	e	-
+גּוֹאֵל	-	-	Erlöser	e	-
 גּוֹזְלֵי	-	-	Jungvögel von	e	-
 גּוֹמֶר	גומר	HNp	Gomer	e	-
 גּוֹרָל	-	-	Los	e	-
@@ -523,11 +635,13 @@ word	lemma	morph	gloss	role	subject
 גּוּדָל	-	-	große Zehe	e	-
 גּוּדָלוֹ	-	-	sein Daumen	e	-
 גּוּלְפָּא	-	-	Krug	e	-
-גּוּפֵהּ	גוף	ANcmsc3ms	er selbst	e	-
+גּוּפֵהּ	גוף	ANcmsc/Sp3ms	er selbst	e	-
 גׇּזִּי	גזז	HVqv2fs	schere ab	e	-
 גׇּפְרִית	-	-	Schwefel	e	-
 גב״ם	גבם	HT	Merkkürzel	e	-
 גוֹדֶל	גדל	HNcmsa	Größe	e	-
+גוֹזִי	-	-	der mich herauszog	e	-
+גוּרְיָא	-	-	sein Siegel	e	-
 דְּאִיכַּסִּי	ד/כסי	ATr/Vip3ms	dass es verdeckt wurde	e	-
 דְּאִיצְטַגְנִינוּת	-	-	der Sternkunde	e	-
 דְּאִיתְחֲזַאי	ד/חזי	ATr/Vip3fs	dass sie geeignet wurde	e	-
@@ -536,9 +650,14 @@ word	lemma	morph	gloss	role	subject
 דְּאִתְחֲזַי	ד/חזי	ATr/Vip3ms	dass es geeignet wurde	e	-
 דְּאַבְנֵטוֹ	ד/אבנט	ATr/Ncmsc/Sp3ms	dass sein Gürtel	e	-
 דְּאַדְּהָכִי	ד/עד/הכי	ATr/R/D	dass inzwischen	e	-
+דְּאַחְרְבֵיהּ	-	-	Turm von	e	-
 דְּאַחֲתַיהּ	ד/נחת	ATr/Vap3ms/Sp3ms	dass er ihn absetzte	e	-
 דְּאַכְשַׁרִי	ד/כשר	ATr/Vap3mp	die sie zuließen	e	-
+דְּאַמְדוּהּ	ד/אמד	ATr/Vqp3mp/Sp3ms	dass sie ihn einschätzten	e	-
 דְּאַסַּח	ד/סח	ATr/Vap3ms	der abwandte	e	-
+דְּאַפָּא	-	-	der Stirn	e	-
+דְּאָגָה	-	-	in Geradheit	e	-
+דְּאָרַחָא	קטל	AVqi1cp/Sp2ms	wir töten dich	e	-
 דְּאוֹקְמֵיהּ	-	-	dass er es erklärte	e	-
 דְּאוֹקֵימְנָא	-	-	dass wir angesetzt haben	e	-
 דְּאוֹתְבַהּ	ד/יתב	ATr/Vap3ms/Sp3fs	dass er sie einwandte	e	-
@@ -548,7 +667,9 @@ word	lemma	morph	gloss	role	subject
 דְּבוֹרְסִיף	ד/בורסיף	ATr/Np	von Borsippa	e	-
 דְּגִיזָּה	-	-	der Schur	e	-
 דְּגִיטָּא	-	-	des Scheidebriefs	e	-
+דְּגַדְפָּא	-	-	des Flügels	e	-
 דְּגַוַּאי	ד/גואי	ATr/Aampa	die inneren	e	-
+דְּגָמֵישׁ	ו/לבן	HC/Vhrmsa	und es wird weiß	e	-
 דְּגָנְךָ	דגן	HNcmsc/Sp2ms	dein Getreide	e	-
 דְּדָא	ד/דא	ATr/Pdxfs	von dieser	e	-
 דְּדָיֵישׁ	-	-	der vertraut ist	e	-
@@ -562,10 +683,14 @@ word	lemma	morph	gloss	role	subject
 דְּחִיצוֹן	ד/חיצון	HTr/Aamsa	dass der äußere	e	-
 דְּחִיתוֹ	דחה	HVqp2ms/Sp3ms	du hast es verschoben	e	-
 דְּחַזְיוּנְהוּ	ד/חזי	ATr/Vqp3mp/Sp3mp	als sie sie sahen	e	-
+דְּחָיֵיף	ד/חיף	ATr/Vqrmsa	der sich reibt	e	-
 דְּחָמְסִי	ד/חמס	ATr/Vqrmpa	die rauben	e	-
 דְּחָפוֹ	דחף	HVqp3ms/Sp3ms	er stieß ihn	e	-
 דְּחוֹלִין	-	-	des Profanen	e	-
 דְּיָלֵיפְנָא	ד/ילף	ATr/Vqrmsa	dass ich ableite	e	1cs
+דְּיוֹקְנוֹ	חוה	HVti3ms	er verneigt sich	e	-
+דְּכִיתָּנָא	-	-	der Kopfbund	e	-
+דְּכִפּוּרֵי	-	-	des Versöhnungstages	e	-
 דְּכֵן	-	-	dass so	e	-
 דְּלִיקְדְּמֵיהּ	ד/קדם	ATr/Vpi3ms/Sp3ms	dass er ihm vorausgehe	e	-
 דְּלִפְנַי	-	-	dass vor mir	e	-
@@ -575,19 +700,23 @@ word	lemma	morph	gloss	role	subject
 דְּמִיֶּפֶת	ד/מן/יפת	ATr/R/Np	dass von Jafet	e	-
 דְּמִיבְזַק	ד/בזק	ATr/Vqc	des Zerstückelns	e	-
 דְּמִיחַיְּיבָא	ד/חייב	ATr/Virfsa	dass sie verpflichtet ist	e	-
+דְּמִישְׁחָל	-	-	in der Kälte	e	-
 דְּמִיתַּסִּי	ד/אסי	ATr/Virmsa	der geheilt wird	e	-
 דְּמִלּוּאִים	-	-	der Einsetzung	e	-
 דְּמִנַּגְּפָן	ד/נגף	ATr/Virfpa	die gestoßen werden	e	-
 דְּמִשֶּׁלְּךָ	-	-	dass aus deinem Besitz	e	-
 דְּמִתַּכְשְׁרָא	ד/כשר	ATr/Virfsa	dass sie gültig wird	e	-
 דְּמֵאֶתְמוֹל	ד/מן/אתמול	HTr/R/D	von gestern	e	-
+דְּמֵי	-	-	Brustbeeren	e	-
 דְּמֵיהֶם	דמים	HNcmpc/Sp3mp	ihr Erlös	e	-
 דְּמֵיהֶן	-	-	ihr Erlös	e	-
 דְּמֵישָׁן	ד/מישן	ATr/Np	von Meschan	e	-
+דְּמַחְתֶּרֶת	-	-	des Einbruchs	e	-
 דְּמַסֵּיק	-	-	der hinaufführt	e	-
 דְּמַעֲרָכָה	-	-	des Holzstoßes	e	-
 דְּמַפְרְשִׁינַן	ד/פרש	ATr/Varmpa	dass wir absondern	e	1cp
 דְּמַצְדֵּד	ד/צדד	ATr/Vprmsa	der sich seitlich wendet	e	-
+דְּמַשְׁהִיג	פרס	HNp	Persien	e	-
 דְּמָרָא	-	-	des Herrn	e	-
 דְּמוֹרֵי	ד/ירי	ATr/Varmsa	der lehrt	e	-
 דְּמוּת	-	-	Gestalt	e	-
@@ -595,17 +724,21 @@ word	lemma	morph	gloss	role	subject
 דְּנִיתְרְמֵי	ד/רמי	ATr/Vii3ms	dass sich ereignet	e	-
 דְּנִרְאֵית	ד/ראה	HTr/VNrfsa	die sichtbar ist	e	-
 דְּנֵיתוֹ	ד/אתי	ATr/Vqi3mp	dass sie kommen	e	-
+דְּנַגְחֵיהּ	ד/נגח	ATr/Vqp3ms/Sp3ms	dass er ihn stieß	e	-
 דְּנַעְבֵּיד	ד/עבד	ATr/Vqi1cp	dass wir tun	e	-
 דְּנַרֶשׁ	ד/נרש	ATr/Np	aus Naresch	e	-
 דְּנַתְּקַהּ	ד/נתק	ATr/Vpp3ms/Sp3fs	dass er sie ablöste	e	-
+דְּנָכֵית	ד/נכת	ATr/Vqrmsa	der beißt	e	-
 דְּנוֹב	ד/נוב	ATr/Np	von Nob	e	-
 דְּסִיוָן	-	-	des Siwan	e	-
 דְּעַיֵּיל	ד/עלל	ATr/Vqp3ms	der eintrat	e	-
 דְּעָלָיו	ד/על	ATr/R/Sp3ms	dass auf ihm	e	-
+דְּפַחְרָא	ל/צנן	HR/Vtc	sich abzukühlen	e	-
 דְּפַסְלוּהוּ	ד/פסל	ATr/Vqp3mp/Sp3ms	dass sie ihn verwarfen	e	-
 דְּפַר	-	-	des Stiers	e	-
 דְּפָסְעִי	-	-	die schreiten	e	-
-דְּפָרוֹ	ד/פר	ATr/Ncmsc3ms	dass sein Stier	e	-
+דְּפָרוֹ	ד/פר	ATr/Ncmsc/Sp3ms	dass sein Stier	e	-
+דְּצִיפַּורְתָּא	שנה	HVpp3cp	sie änderten	e	-
 דְּצוֹרֶךְ	ד/צורך	ATr/Ncmsc	dass der Bedarf von	e	-
 דְּצוּרְתָּא	-	-	der Abbildung	e	-
 דְּקֵיסָרִי	ד/קיסרי	ATr/Np	von Caesarea	e	-
@@ -617,6 +750,7 @@ word	lemma	morph	gloss	role	subject
 דְּרִיסַת	-	-	Betreten von	e	-
 דְּרַבְיָא	ד/רביא	ATr/Np	von Ravja	e	-
 דְּרָעָא	-	-	Arm	e	-
+דְּשֵׁידָא	-	-	des Dämons	e	-
 דְּשֵׁישָׁא	-	-	dass aus Marmor	e	-
 דְּשֶׁלֹּא	-	-	dass nicht	e	-
 דְּשֶׂה	-	-	des Lammes	e	-
@@ -625,20 +759,26 @@ word	lemma	morph	gloss	role	subject
 דְּשׁוּתָּפִין	-	-	von Teilhabern	e	-
 דְּתַמּוּז	-	-	des Tammus	e	-
 דְּתַפְסוּהּ	ד/תפס	ATr/Vqp3mp/Sp3ms	als sie ihn fassten	e	-
+דְּתוֹסֶפְתָּא	-	-	zurechtgemacht	e	-
+דְּ״אִם	-	-	deine Kehle	e	-
 דְּ״אִשֶּׁה	ד/אשה	HTr/Ncmsa	von „Feueropfer“	e	-
 דְּ״אֶל	ד/אל	HTr/R	von „zu“	e	-
 דְּ״יַפְתְּ	ד/פתה	HTr/Vhj3ms	dass „er erweitere“	e	-
 דְּ״עֶצֶם	ד/עצם	ATr/Ncfsa	dass „Knochen“	e	-
+דְּ״שָׁבֵי	ד/שוב	HTr/Vqrmpc	von „Umkehrenden“	e	-
 דְאַמְּתָא	-	-	einer Elle	e	-
 דְבִישְׂרָא	-	-	des Fleisches	e	-
 דְבָרַאי	ד/בראי	ATr/Aampa	die äußeren	e	-
 דְגַוַּאי	ד/גואי	ATr/Aampa	die inneren	e	-
+דְהַרְסָנָא	-	-	des Fischgerichts	e	-
 דְזֵיתָא	-	-	aus Oliven	e	-
 דְחַצְדַּד	ד/חצדד	ATr/Np	von Chatzdad	e	-
 דְטַיָּיעֵי	ד/טייע	ATr/Ncmpa	der Araber	e	-
 דְכִיפּוּרֵי	ד/כיפורא	ATr/Ncmpa	von Jom Kippur	e	-
 דְכַסְפָּא	-	-	aus Silber	e	-
 דְכוּבֵי	-	-	von Kuwe	e	-
+דְמִיתוּתָא	-	-	Annahme	e	-
+דְמָמוֹנָא	-	-	Einschätzung	e	-
 דְמוֹתָא	-	-	des Todes	e	-
 דְנַרֶשׁ	ד/נרש	ATr/Np	aus Naresch	e	-
 דְנוּרָא	-	-	aus Feuer	e	-
@@ -646,23 +786,28 @@ word	lemma	morph	gloss	role	subject
 דְפַר	-	-	des Stiers	e	-
 דְפָנוֹת	-	-	Flanken	e	-
 דְקַיְיטָא	-	-	des Sommers	e	-
+דְרִיגְלָא	-	-	des Festes	e	-
 דְשִׁימְשָׁא	-	-	der Sonne	e	-
 דִּבְדִידַן	-	-	bei unserem	e	-
+דִּבְהָכִי	קרי	AVirmsa	es heißt	e	-
 דִּבְמַעֲרָבִית	ד/ב/מערבית	ATr/R/Aafsa	dass in der westlichen	e	-
 דִּיבְחָא	-	-	Schlachtopfer	e	-
 דִּיכְרָא	-	-	männlich	e	-
 דִּילְפָּא	-	-	Tropfen	e	-
 דִּיר	-	-	Stall	e	-
 דִּכְוָתֵיהּ	-	-	seinesgleichen	e	-
+דִּכְנֶגֶד	-	-	sie ziehen aus	e	-
 דִּכְסִדְרָא	-	-	dass der Reihe nach	e	-
 דִּכְפָרִים	-	-	der Dörfer	e	-
 דִּכְרַכִּים	-	-	der Großstädte	e	-
 דִּכְרָכִים	-	-	der Großstädte	e	-
 דִּלְאַחַר	-	-	danach	e	-
+דִּלְגַבֵּי	-	-	außer	e	-
 דִּמְגָרֵשׁ	ד/גרש	ATr/Vprmsa	dass er scheidet	e	-
 דִּמְחַלְחֵל	ד/חלחל	ATr/Vprmsa	das eindringt	e	-
 דִּמְחַשְּׁכָן	ד/חשך	ATr/Varfpa	die dunkel werden	e	-
 דִּמְחוּסָּר	-	-	dem fehlt	e	-
+דִּמְסַגֵּינָא	ד/סגי	ATr/Varmsa	dass ich gehe	e	1cs
 דִּמְפַיְּיסוּ	ד/פיס	ATr/Vprmpa	dass sie besänftigen	e	-
 דִּמְשַׁבְּשַׁתְּ	ד/שבש	ATr/Vprmsa	dass du für fehlerhaft erklärst	e	2ms
 דִּמְשַׁכַּר	-	-	der betrunken macht	e	-
@@ -670,31 +815,47 @@ word	lemma	morph	gloss	role	subject
 דִּנְבֵילָה	ד/נבלה	ATr/Ncfsa	des Aases	e	-
 דִּסְגָן	-	-	des Stellvertreters	e	-
 דִּפְרִישַׁת	-	-	der Absonderung von	e	-
-דִּרְבִיתַיְיהוּ	ד/רבית	ATr/Ncfsc3mp	dass ihr Wachstum	e	-
+דִּפְרוּשׁ	ד/פרש	ATr/Vqp3ms	der sich absonderte	e	-
+דִּרְבִיתַיְיהוּ	ד/רבית	ATr/Ncfsc/Sp3mp	dass ihr Wachstum	e	-
 דִּשְׁנֵי	ד/שני	ATr/Acmc	von zwei	e	-
 דִּשְׁפִיכוּת	-	-	des Vergießens	e	-
 דִּתְחִילַּת	ד/תחילה	ATr/Ncfsc	dass der Anfang von	e	-
-דִּתְחִילָּתוֹ	ד/תחילה	ATr/Ncfsc3ms	dass sein Anfang	e	-
+דִּתְחִילָּתוֹ	ד/תחילה	ATr/Ncfsc/Sp3ms	dass sein Anfang	e	-
 דִימָמָא	ד/יממא	ATr/Ncmsd	des Tages	e	-
 דִנְחָשָׁא	-	-	aus Kupfer	e	-
 דִפְרִישָׁה	-	-	der Absonderung	e	-
 דֶּשֶׁן	-	-	Asche	e	-
+דַּאֲבָרָא	-	-	im Kessel	e	-
 דַּאֲגָג	ד/אגג	ATr/Np	wegen Agag	e	-
 דַּאֲחוֹהִי	ד/אח	ATr/Ncmsc/Sp3ms	seines Bruders	e	-
 דַּאֲנַן	-	-	dass wir	e	-
+דַּאֲסִירִין	-	-	in ihren Krügen	e	-
 דַּיְיקָא	-	-	genau	e	-
+דַּיָּהּ	-	-	ihr genügt	e	-
+דַּיָּינָא	-	-	ganz	e	-
+דַּכְיָיתָא	שמם	HVprmsa/Sp3ms	er betäubt ihn	e	-
+דַּלִּי	דלי	AVqp3ms	er erhob	e	-
 דַּמֶּשֶׂק	דמשק	HNp	Damaskus	e	-
 דַּעְתֵּינוּ	דעת	HNcfsc/Sp1cp	unsere Absicht	e	-
 דַּעְתָּא	-	-	Meinung	e	-
+דַּעְתָּהּ	-	-	in Brühe	e	-
+דַּק	-	-	der Tau	e	-
 דַּקָּה	-	-	fein	e	-
 דַּ״אֲשֶׁר	ד/אשר	HTr/Tr	von „welcher“	e	-
+דַאֲבָרָא	-	-	von den Haaren	e	-
+דַאֲווֹזָא	-	-	der Gans	e	-
 דַחֲשׁוֹכָא	-	-	der Dunkelheit	e	-
 דָּיְיקִיתוּ	דייק	AVqrmpa	ihr achtet darauf	e	2mp
 דָּיְירֵי	דור	AVqrmpa	sie wohnen	e	-
 דָּיְישִׁי	דוש	AVqrmpa	sie sind vertraut	e	-
 דָּיֵישׁ	-	-	er ist vertraut	e	-
 דָּמָה	דם	HNcmsc/Sp3fs	ihr Blut	e	-
+דָּרְתָּא	-	-	Preis	e	-
 דָּרוֹמָה	דרום	HD	südwärts	e	-
+דָכוּ	-	-	Kuchen	e	-
+דָנִיֵּאל	ו/סוך	HC/Vqa	und sich salben	e	-
+דָרֵיה	-	-	Reihe	e	-
+דָרָא	-	-	Ziegenbock	e	-
 דָרוֹם	-	-	Süden	e	-
 דּוֹחֶה	-	-	verdrängt	e	-
 דּוֹפְנֵי	-	-	Seitenwände von	e	-
@@ -716,6 +877,7 @@ word	lemma	morph	gloss	role	subject
 הֲרֵינִי	-	-	hier bin ich	e	-
 הֲשֵׁיבוֹתֶם	שוב	HVhp2mp	ihr habt zurückgegeben	e	-
 הִגְרִיל	גרל	HVhp3ms	er loste	e	-
+הִזְהִיר	-	-	und zu folgern	e	-
 הִזִּילוּהָ	זלל	HVhp3cp/Sp3fs	sie verachteten sie	e	-
 הִזִּילוּם	זלל	HVhp3cp/Sp3mp	sie verachteten sie	e	-
 הִזָּה	נזה	HVhp3ms	er sprengte	e	-
@@ -727,6 +889,7 @@ word	lemma	morph	gloss	role	subject
 הִרְהוּרֵי	הרהור	HNcmpc	Gedanken an	e	-
 הִרְשָׁעְנוּ	רשע	HVhp1cp	wir haben gefrevelt	e	-
 הִתְוַדָּה	ידה	HVtp3ms	er bekannte	e	-
+הִתְרַפֵּס	רפס	HVtv2ms	demütige dich	e	-
 הֵא	הא	HNcmsa	Buchstabe He	e	-
 הֵזִיד	-	-	er handelte vorsätzlich	e	-
 הֵיטֵב	-	-	gut	e	-
@@ -744,6 +907,7 @@ word	lemma	morph	gloss	role	subject
 הֶכְרֵעַ	-	-	Entscheidung	e	-
 הֶסַּח	-	-	Ablenkung	e	-
 הֶעֱוִינוּ	עוה	HVhp1cp	wir haben gefehlt	e	-
+הֶעֱוֵיתִי	עוה	HVhp1cs	ich habe gefehlt	e	-
 הֶפְשֵׁט	-	-	Abhäuten	e	-
 הֶפְשֵׁטוֹ	הפשט	HNcmsc/Sp3ms	sein Abhäuten	e	-
 הֶפְשֵׁיטָן	הפשט	HNcmsc/Sp3fp	ihr Abhäuten	e	-
@@ -755,11 +919,14 @@ word	lemma	morph	gloss	role	subject
 הַבֵּינַיִם	-	-	die Zwischenräume	e	-
 הַבַּבְלִי	-	-	der Babylonier	e	-
 הַבַּרְקָנִים	-	-	die Disteln	e	-
+הַבָּבְלִיִּים	-	-	Babylonier	e	-
 הַבָּזִיכִין	-	-	die Schalen	e	-
 הַבָּזֵךְ	-	-	die Schale	e	-
 הַבּוֹקֶר	ה/בקר	HTd/Ncmsa	der Morgen	e	-
 הַבּוּרְסְקִי	ה/בורסקי	HTd/Ncmsa	die Gerberei	e	-
+הַגְּדוּד	-	-	beim Gesalbten	e	-
 הַגְרָלָה	-	-	Verlosung	e	-
+הַגַּנָּב	-	-	der Dieb	e	-
 הַגָּדָה	-	-	Erzählung	e	-
 הַגָּזִית	-	-	der Quaderstein	e	-
 הַגָּפַת	-	-	Schließen von	e	-
@@ -768,12 +935,14 @@ word	lemma	morph	gloss	role	subject
 הַדְּפָנוֹת	-	-	die Flanken	e	-
 הַדִּבְּרוֹת	-	-	die Gebote	e	-
 הַדֶּשֶׁן	-	-	die Asche	e	-
+הַדָּגָה	קנט	HVhrmsa	er ärgert	e	-
 הַהִוא	-	-	jener	e	-
 הַהִין	-	-	das Hin	e	-
 הַזְּדוֹנוֹת	-	-	die Vorsatztaten	e	-
 הַזָּר	-	-	der Laie	e	-
 הַחֲלִיפוֹת	-	-	die Messer	e	-
 הַחֲלָבִים	-	-	die Fettstücke	e	-
+הַחֲנֵפִין	-	-	die Heuchler	e	-
 הַחֲנוּיוֹת	-	-	die Läden	e	-
 הַחִיּוּב	-	-	die Verpflichtung	e	-
 הַחִיצוֹן	-	-	der äußere	e	-
@@ -784,6 +953,7 @@ word	lemma	morph	gloss	role	subject
 הַחוּלִּין	-	-	das Profane	e	-
 הַחוּצָה	-	-	nach draußen	e	-
 הַטָּהוֹר	-	-	der Reine	e	-
+הַטָּל	עלה	HVqw3fs	und sie stieg auf	e	-
 הַטָּפִיחַ	-	-	das Gefäß	e	-
 הַי	-	-	welcher	e	-
 הַיְבוּסִי	ה/יבוסי	HTd/Ngmsa	der Jebusiter	e	-
@@ -801,26 +971,39 @@ word	lemma	morph	gloss	role	subject
 הַמְּבִינִים	-	-	die Verständigen	e	-
 הַמְּדוּרָה	-	-	das Feuer	e	-
 הַמְּחוּקֶּה	-	-	das Eingravierte	e	-
+הַמְּעִיל	-	-	Flachs	e	-
 הַמְּרָדִים	-	-	die Auflehnungen	e	-
 הַמְאַזְּרֵנִי	ה/אזר	HTd/Vprmsa/Sp1cs	der mich gürtet	e	-
+הַמְדּוּדֵי	המדודי	ANp	Hamdudi	e	-
+הַמְזַכֶּה	-	-	der zu Verdienst verhilft	e	-
 הַמְמוּנֶּה	-	-	der Aufseher	e	-
 הַמְנַסֵּר	ה/נסר	HTd/Vprmsa	der Sägende	e	-
+הַמְסַיֵּיעַ	-	-	abschüssig	e	-
 הַמְעוֹרִין	-	-	die Umschlungenen	e	-
 הַמְעוֹרֶה	ה/ערה	HTd/VPrmsa	der Verbundene	e	-
+הַמְקָרֵעַ	-	-	Efod	e	-
 הַמְשַׁלֵּחַ	ה/שלח	HTd/Vprmsa	der Fortsendende	e	-
+הַמִּגְבָּעֹת	-	-	und Efod	e	-
 הַמִּדְבָּרָה	ה/מדבר	HTd/Ncmsa	in die Wüste	e	-
 הַמִּזְרָק	-	-	die Sprengschale	e	-
 הַמִּכְנָסַיִם	-	-	die Beinkleider	e	-
+הַמִּצְנֶפֶת	-	-	Brustschild	e	-
 הַמִּצְפָּה	ה/מצפה	HTd/Np	Mizpa	e	-
 הַמִּשְׁחָה	-	-	die Salbung	e	-
+הַמִּתְגָּרֶה	-	-	der Most	e	-
 הַמִּתְעַכֵּב	ה/עכב	HTd/Vtrmsa	der Verweilende	e	-
 הַמַּאֲכִילְךָ	ה/אכל	HTd/Vhrmsa/Sp2ms	der dich speist	e	-
+הַמַּזִּיחַ	-	-	der Purpur	e	-
 הַמַּחְתָּה	-	-	die Kohlenpfanne	e	-
 הַמַּעֲרָכָה	-	-	der Holzstoß	e	-
+הַמַּצִּית	-	-	und außerhalb	e	-
 הַמַּצָּע	-	-	das Lager	e	-
+הַמַּקְנִיט	ה/קנט	HTd/Vhrmsa	der Kränkende	e	-
 הַמָּדִי	-	-	der medische	e	-
+הַמּוֹדָעִי	-	-	aus „Mann“	e	-
 הַמּוֹנֶה	ה/מנה	HTd/Vqrmsa	der Zählende	e	-
 הַמּוֹצֵיא	ה/יצא	HTd/Vhrmsa	der herausbringt	e	-
+הַמּוּחְלָטִין	-	-	die endgültig für unrein Erklärten	e	-
 הַמּוּתָּרִים	-	-	die erlaubten	e	-
 הַנְּפָשׁוֹת	-	-	die Menschen	e	-
 הַנְּתָחִים	-	-	die Stücke	e	-
@@ -854,36 +1037,56 @@ word	lemma	morph	gloss	role	subject
 הַקְטָרוֹת	-	-	Räucherungen	e	-
 הַקְרָבָה	-	-	Darbringung	e	-
 הַקִּישָׁן	נקש	HVhp3ms/Sp3fp	er verglich sie	e	-
+הַקִּשּׁוּאִים	-	-	die Ausschweifenden von	e	-
+הַקֶּסֶת	-	-	Bisna	e	-
 הַקָּיִץ	ה/קיץ	HTd/Ncmsa	der Sommer	e	-
 הַקָּפָה	-	-	Umrundung	e	-
+הַקּוֹצִים	תעה	HVhi3mp/Sp2ms	sie verleiten dich	e	-
 הַרְאֵהוּ	ראה	HVhv2ms/Sp3ms	zeige ihm	e	-
 הַשְּׁבִיעִי	-	-	der siebte	e	-
 הַשְּׁגָגוֹת	-	-	die Versehen	e	-
 הַשְּׁחָקִים	-	-	die abgetragenen Kleider	e	-
 הַשְּׁחָקִין	-	-	die abgetragenen Kleider	e	-
 הַשְּׁמִינִי	-	-	der achte	e	-
+הַשְּׂרָד	-	-	ihre Aussicht	e	-
 הַשְׁלָכַת	-	-	Hineinwerfen von	e	-
+הַשְׁלָמָה	מן/בירי	AR/Np	aus Bire	e	-
+הַשִּׁטִּים	-	-	dass Händler von	e	-
 הַשֵּׁנִי	-	-	der zweite	e	-
+הַשֵּׂג	-	-	die Schar	e	-
 הַשָּׁרֵת	-	-	der Dienst	e	-
 הַשָּׂעִיר	-	-	der Ziegenbock	e	-
+הַשֹּׁהַם	דוך	HVqp3cp	sie zerstießen	e	-
 הַשּׁוֹכֵן	ה/שכן	HTd/Vqrmsa	der wohnt	e	-
+הַתְּשׁוּבָה	-	-	die Umkehr	e	-
 הַתְרָאָה	-	-	Verwarnung	e	-
+הַתִּירוֹשׁ	-	-	Gewürzbrühe	e	-
 הַתַּחְתּוֹן	-	-	der untere	e	-
 הַתַּחְתּוֹנִים	-	-	die unteren	e	-
 הַתַּמְצִית	-	-	das Restblut	e	-
+הַתּוּרְגְּמָן	-	-	dass wahrhaftig	e	-
+הָאֲבַטִּיחִים	-	-	die verboten sind	e	-
 הָאֲרוּסָה	-	-	die Verlobte	e	-
 הָאֵיפָה	-	-	das Efa	e	-
+הָאֵפוֹד	-	-	vom Brustschild	e	-
+הָאַרְגָּמָן	-	-	Richter	e	-
 הָלוֹךְ	הלך	HVqa	gehend	e	-
 הָעֲזָרָה	-	-	der Vorhof	e	-
 הָעֲזָרוֹת	-	-	die Vorhöfe	e	-
 הָעֲנָק	ה/ענק	HTd/Np	der Anak	e	-
 הָעֲרוּפָה	ה/ערף	HTd/Vqsfsa	die mit gebrochenem Genick	e	-
 הָעֲשִׁירִים	-	-	die Reichen	e	-
+הָעִינּוּי	-	-	Wert von	e	-
 הָעֵדָה	-	-	die Gemeinde	e	-
 הָעַמּוֹנִי	-	-	der Ammoniter	e	-
+הָעוֹפֶרֶת	-	-	aus Blei	e	-
 הָעוֹקֶץ	-	-	das Schwanzstück	e	-
 הָרְבִיעִי	-	-	der vierte	e	-
+הָרְחוֹב	גריזים	HNp	Garizim	e	-
+הָרִשְׁעָה	-	-	Nächte	e	-
 הָרַמָּאִים	-	-	die Betrüger	e	-
+הָרוֹעֶה	קפח	HVpp2ms	du hast beraubt	e	-
+הָרוֹצֵחַ	-	-	und verpflichtet	e	-
 הׇטְבָּעוּ	טבע	HVHp3cp	sie wurden eingesenkt	e	-
 הוֹלָכַת	-	-	Hinbringen von	e	-
 הוֹלָכָה	-	-	Hinbringen	e	-
@@ -900,12 +1103,15 @@ word	lemma	morph	gloss	role	subject
 הוּשְׁתַּת	שתת	HVHp3ms	es wurde gegründet	e	-
 וְאִבְּעוּל	ו/בעל	AC/Vip3mp	und sie hatten Verkehr	e	-
 וְאִבַּדּוֹרֵי	ו/בדר	AC/Vic	und zerstreut werden	e	-
+וְאִילְּחִישָׁא	ד/ארח	ATr/Vqp3fs	die roch	e	-
 וְאִיסְתַּפַּקָא	ו/ספק	AC/Vip3fs	und es war zweifelhaft	e	-
 וְאִיתַּסִּי	ו/אסי	AC/Vip3ms	und er wurde geheilt	e	-
 וְאִיתַּסַּאי	ו/אסי	AC/Vip1cs	und ich wurde geheilt	e	-
+וְאִמְּסַר	-	-	das Blei	e	-
 וְאֵזוֹב	-	-	und Ysop	e	-
 וְאֵי	-	-	und wenn	e	-
 וְאֵימוּרֵי	-	-	und Opferteile von	e	-
+וְאֵפוֹד	-	-	Obergewand	e	-
 וְאֶכָּבְדָה	ו/כבד	HC/VNi1cs	und ich will verherrlicht werden	e	-
 וְאֶכָּבֵד	ו/כבד	HC/VNi1cs	und ich werde verherrlicht	e	-
 וְאֶמְאָסְךָ	ו/מאס	HC/Vqi1cs/Sp2ms	und ich verwerfe dich	e	-
@@ -914,6 +1120,8 @@ word	lemma	morph	gloss	role	subject
 וְאַבְטַלְיוֹן	-	-	und Avtaljon	e	-
 וְאַבְנֵט	-	-	und Gürtel	e	-
 וְאַבְשָׁלוֹם	ו/אבשלום	HC/Np	und Abschalom	e	-
+וְאַגְלִינְהוּ	-	-	der es zerstörte	e	-
+וְאַדְבֵּיק	ו/דבק	AC/Vav2ms	und hefte an	e	-
 וְאַהְנִי	-	-	und es bewirkte	e	-
 וְאַיְּיתְיֵהּ	ו/אתי	AC/Vap3ms/Sp3ms	und er brachte ihn	e	-
 וְאַכַּד	ו/אכד	HC/Np	und Akkad	e	-
@@ -922,10 +1130,12 @@ word	lemma	morph	gloss	role	subject
 וְאַסְמְכַהּ	ו/סמך	AC/Vap3ms/Sp3fs	und er stützte sie	e	-
 וְאַקְרָא	-	-	und Festung	e	-
 וְאַרְגַּז	-	-	und Kiste	e	-
+וְאַרְגָּמָן	-	-	Säume von	e	-
 וְאָהַבְתָּ	ו/אהב	HC/Vqp2ms	und du sollst lieben	e	-
 וְאָזְדוּ	ו/אזל	AC/Vqp3mp	und sie gehen	e	-
 וְאָסִיר	ו/סור	HC/Vhi1cs	und ich beseitige	e	-
 וְאָשֵׁם	-	-	und wird schuldig	e	-
+וְאָתֵא	-	-	und er kommt	e	-
 וְאוֹגְנֵי	-	-	und Ränder von	e	-
 וְאוֹהֲבָיו	ו/אהב	HC/Vqrmpc/Sp3ms	und die ihn lieben	e	-
 וְאוֹנֵן	-	-	und Trauernder	e	-
@@ -933,6 +1143,7 @@ word	lemma	morph	gloss	role	subject
 וְאוֹקְמוּהּ	ו/קום	AC/Vap3mp/Sp3ms	und sie stellten ihn auf	e	-
 וְאוֹתֵיבְנָךְ	ו/יתב	AC/Vap1cp/Sp2ms	und wir setzten dich	e	-
 וְגִבְעוֹן	-	-	und Gibeon	e	-
+וְגִילּוּי	-	-	ihr Gemüt	e	-
 וְגִישָׁה	-	-	und Herantreten	e	-
 וְגִלּוּי	ו/גילוי	HC/Ncmsc	und Aufdeckung von	e	-
 וְגַרְעִינָתָהּ	ו/גרעינה	HC/Ncfsc/Sp3fs	und ihr Kern	e	-
@@ -943,6 +1154,7 @@ word	lemma	morph	gloss	role	subject
 וְדִכְרַכִּים	-	-	und der Großstädte	e	-
 וְדַהֲסָתָה	-	-	und der Anstiftung	e	-
 וְדָנִיֵּאל	-	-	und Daniel	e	-
+וְדָנִין	-	-	und Karmesin	e	-
 וְדוֹקְרִין	ו/דקר	HC/Vqrmpa	und sie stechen	e	-
 וְהִזָּה	ו/נזה	HC/Vhp3ms	und er sprengt	e	-
 וְהִכִּיתָ	ו/נכה	HC/Vhp2ms	und du sollst schlagen	e	-
@@ -982,36 +1194,49 @@ word	lemma	morph	gloss	role	subject
 וְהַמַּזֶּה	ו/ה/נזה	HC/Td/Vhrmsa	und der Sprengende	e	-
 וְהַמַּסֵּכָה	ו/ה/מסכה	HC/Td/Ncfsa	und die Decke	e	-
 וְהַמָּן	-	-	und das Manna	e	-
+וְהַנּוֹרָא	-	-	im Himmel	e	-
 וְהַנּוֹתֶרֶת	ו/ה/יתר	HC/Td/VNrfsa	und die übrig bleibende	e	-
+וְהַעֲלָאָה	-	-	dass gegenüber	e	-
 וְהַצָּפִיר	-	-	und der Ziegenbock	e	-
 וְהַקְּטוֹרֶת	ו/ה/קטורת	HC/Td/Ncfsa	und das Räucherwerk	e	-
 וְהַקְטָרָה	-	-	und Verbrennen	e	-
 וְהַשְּׁנִיָּה	-	-	und die zweite	e	-
+וְהַשְׁלִיכִי	ו/שלך	HC/Vhv2fs	und wirf weg	e	-
 וְהַשְׁלָכַת	-	-	und Hineinwerfen von	e	-
 וְהַשַּׁחֲלַיִם	-	-	und die Kresse	e	-
 וְהַשּׂוֹרֵף	ו/ה/שרף	HC/Td/Vqrmsa	und der Verbrennende	e	-
+וְהַתְרָאָה	גפף	HVpp3ms	er umarmte	e	-
 וְהָךְ	ו/הך	AC/Pdxfs	und diese	e	-
 וְהָלָךְ	ו/הלך	HC/Vqp3ms	und er ging	e	-
 וְהָעֲזָרוֹת	-	-	und die Vorhöfe	e	-
 וְהָעוֹקֶץ	-	-	und das Schwanzstück	e	-
 וְהוֹדִיעַ	ו/ידע	HC/Vhp3ms	und er verkündete	e	-
 וְהוֹצִיא	-	-	und er brachte heraus	e	-
+וְהוּבָא	-	-	und „damit nicht“	e	-
 וְהוּטַל	ו/טול	HC/VHp3ms	und er wurde hingeworfen	e	-
 וְזֵרַזְתַּנִי	ו/זרז	HC/Vpp2ms/Sp1cs	und du stärktest mich	e	-
 וְזֶרֶד	-	-	und die Spanne	e	-
 וְזָבַחְתָּ	ו/זבח	HC/Vqp2ms	und du sollst opfern	e	-
 וְזָר	-	-	und ein Fremder	e	-
+וְזוֹכוֹת	-	-	seinem Geliebten	e	-
 וְחִיוָּרָן	-	-	und weißen	e	-
 וְחִילְּלוֹ	ו/חלל	HC/Vpp3ms/Sp3ms	und er entweihte es	e	-
 וְחִשֵּׁב	ו/חשב	HC/Vpp3ms	und er beabsichtigte	e	-
 וְחֶצְיָין	-	-	und ihre Hälfte	e	-
+וְחַי	-	-	und er lebe	e	-
+וְחַנָּה	-	-	beim Gesalbten	e	-
 וְחַפְיוּהוּ	ו/חפי	AC/Vpp3mp/Sp3ms	und sie bedeckten ihn	e	-
 וְחָגַרְתָּ	ו/חגר	HC/Vqp2ms	und du sollst gürten	e	-
+וְחָיֵים	-	-	Kasteiung	e	-
+וְחָמֵץ	-	-	Kab	e	-
+וְחוֹבֵי	-	-	die Babylonier	e	-
 וְחוֹמֵץ	-	-	und Unterdrücker	e	-
 וְחוֹפְנָהּ	ו/חפן	HC/Vqp3ms/Sp3fs	und er schöpfte sie	e	-
 וְחוֹפֵן	-	-	und er schöpft	e	-
 וְחוֹתֶה	-	-	und er schaufelt	e	-
+וְחוּץ	-	-	Zerlegung	e	-
 וְטִהֲרוֹ	ו/טהר	HC/Vpp3ms/Sp3ms	und er reinigt ihn	e	-
+וְטַל	-	-	Schicht von	e	-
 וְטָחֲנוּ	ו/טחן	HC/Vqp3cp	und sie mahlten	e	-
 וְטָפֵי	-	-	und mehr	e	-
 וְטָפוֹף	ו/טפף	HC/Vqa	und trippelnd	e	-
@@ -1020,6 +1245,7 @@ word	lemma	morph	gloss	role	subject
 וְיִצְהָרֶךָ	ו/יצהר	HC/Ncmsc/Sp2ms	und dein Öl	e	-
 וְיִצְטַעֵר	ו/צער	HC/Vti3ms	und er leide	e	-
 וְיִתְעַנֶּה	ו/ענה	HC/Vti3ms	und er faste	e	-
+וְיַאֲזַנְיָהוּ	-	-	wie Kasteiung	e	-
 וְיַחְפּוֹן	ו/חפן	HC/Vqi3ms	und er schöpfe	e	-
 וְיַכְנִיס	ו/כנס	HC/Vhi3ms	und er bringe hinein	e	-
 וְיַעֲבוֹד	-	-	und er verrichte	e	-
@@ -1028,6 +1254,7 @@ word	lemma	morph	gloss	role	subject
 וְיָחֵף	-	-	und barfuß	e	-
 וְיָפָה	-	-	und günstig	e	-
 וְיָרׇבְעָם	ו/ירבעם	HC/Np	und Jerobeam	e	-
+וְיָתֵד	-	-	bei zweihundert	e	-
 וְיוֹדְעֵי	-	-	und Kenner von	e	-
 וְכִבֶּס	ו/כבס	HC/Vpp3ms	und er wasche	e	-
 וְכִפֵּר	ו/כפר	HC/Vpp3ms	und er entsühnt	e	-
@@ -1035,6 +1262,7 @@ word	lemma	morph	gloss	role	subject
 וְכַד	-	-	und wenn	e	-
 וְכַלְנֵה	ו/כלנה	HC/Np	und Kalne	e	-
 וְכָלִיל	-	-	und vollständig	e	-
+וְלִיגְנֵי	ד/מיתותא	ATr/Ncfsd	des Todes	e	-
 וְלִיטַעְמָיךְ	ו/ל/טעם	AC/R/Ncmsc/Sp2ms	und nach deiner Begründung	e	-
 וְלִיכְתְּבֵיהּ	ו/כתב	AC/Vqi3ms/Sp3ms	und er schreibe es	e	-
 וְלִיסְפּוֹ	ו/ספי	AC/Vai3mp	und sie sollen speisen	e	-
@@ -1042,18 +1270,23 @@ word	lemma	morph	gloss	role	subject
 וְלִיסוֹד	ו/ל/יסוד	HC/R/Ncmsc	und zum Sockel von	e	-
 וְלִיתְנִינְהוּ	ו/תני	AC/Vqi3ms/Sp3mp	und er lehre sie	e	-
 וְלִיתֵּן	-	-	zu geben	e	-
+וְלִפְלוֹנִי	-	-	und für Soundso	e	-
 וְלִשְׁכַּת	-	-	und die Kammer von	e	-
 וְלִשְׁכָּה	-	-	und Kammer	e	-
 וְלִשְׁמוּאֵל	ו/ל/שמואל	HC/R/Np	und nach Samuel	e	-
 וְלֶב	ו/לב	HC/Ncmsa	und Herz	e	-
+וְלַטּוֹבִים	ל/מיכאל	HR/Np	zu Michael	e	-
 וְלַכּוֹתֶל	-	-	und zur Mauer	e	-
 וְלַמְנַסֵּךְ	ו/ל/ה/נסך	HC/R/Td/Vprmsa	und für den Ausgießenden	e	-
 וְלַמַּזִּין	ו/ל/ה/נזה	HC/R/Td/Vhrmpa	und den Sprengenden	e	-
 וְלַעֲנָוִים	-	-	und den Demütigen	e	-
+וְלָדוּן	-	-	zur Kasteiung	e	-
 וְלוֹיוֹת	-	-	und Verzierungen	e	-
 וְלוּלְבֵי	ו/לולב	HC/Ncmpc	und Triebe von	e	-
 וְלוּלִין	-	-	und Verschläge	e	-
 וְנִבְרוֹר	ו/ברר	HC/Vqi1cp	und wir wählen aus	e	-
+וְנִגְלָה	-	-	und er offenbarte sich	e	-
+וְנִדְבֶּקֶת	ש/גרד	HTr/Vqrmpa	die abschaben	e	-
 וְנִטְמֵאתֶם	ו/טמא	HC/VNp2mp	und ihr werdet unrein	e	-
 וְנִטַּמְטֵם	ו/טמטם	HC/Vtp3ms	und er wird stumpf	e	-
 וְנִיגְמַר	ו/גמר	AC/Vqi3ms	und er möge lernen	e	-
@@ -1063,6 +1296,7 @@ word	lemma	morph	gloss	role	subject
 וְנִיפַיְּיסוֹ	ו/פיס	AC/Vpi3mp	und losen	e	-
 וְנִיפּוֹק	ו/נפק	AC/Vqi1cp	und wir gehen hinaus	e	-
 וְנִירְהַיט	ו/רהט	AC/Vai1cp	und wir lassen laufen	e	-
+וְנִישֵּׁק	טוה	HVqp3cp	sie spannen	e	-
 וְנִיתֵּיב	ו/יתב	AC/Vqi1cp	und wir wollen sitzen	e	-
 וְנִיתּוּחַ	-	-	und Zerlegung	e	-
 וְנִיתּוּחָן	-	-	und ihre Zerlegung	e	-
@@ -1078,10 +1312,12 @@ word	lemma	morph	gloss	role	subject
 וְנִקְמְצַהּ	ו/קמץ	AC/Vqi1cp/Sp3fs	und entnehmen ihr eine Handvoll	e	-
 וְנִרְצָה	-	-	und werde angenommen	e	-
 וְנִשְׁפַּךְ	-	-	und es wurde vergossen	e	-
+וְנִשְׁקוֹל	ו/שקל	AC/Vqi3ms	und er nehme	e	-
 וְנִתְּזָה	ו/נתז	HC/VNp3fs	und sie spritzte	e	-
 וְנִתְכַּסָּה	ו/כסה	HC/Vtp3ms	und er wurde bedeckt	e	-
 וְנִתְפַּיְּיסָה	ו/פיס	HC/Vtp3fs	und sie willigte ein	e	-
 וְנֵיכְלוּהּ	ו/אכל	AC/Vqi3mp/Sp3ms	und es essen	e	-
+וְנֶאֱלָח	-	-	und von außen	e	-
 וְנֶהְדַּר	ו/הדר	AC/Vqi1cp	und wir wiederholen	e	-
 וְנֶעְבְּדַהּ	ו/עבד	AC/Vqi1cp/Sp3fs	und wir vollziehen sie	e	-
 וְנֶעְבֵּיד	ו/עבד	AC/Vqi1cp	und wir tun	e	-
@@ -1097,16 +1333,23 @@ word	lemma	morph	gloss	role	subject
 וְסַבְתְּכָא	ו/סבתכא	HC/Np	und Sabtecha	e	-
 וְסַקִּיסְתָּן	ו/סקיסתן	AC/Np	und Sakistan	e	-
 וְסָמַךְ	ו/סמך	HC/Vqp3ms	und er stützte sich	e	-
+וְסוֹךְ	סוך	HVqp1cs	ich salbte mich	e	-
 וְסוּכָּה	-	-	und Hütte	e	-
 וְעֵלִי	ו/עלי	HC/Np	und Eli	e	-
+וְעַבְרוּהּ	-	-	ihr Hals	e	-
+וְעַזָּאֵל	-	-	am Felsen	e	-
 וְעַיֵּיל	ו/עלל	AC/Vav2ms	und füge ein	e	-
 וְעָוִיתִי	ו/עוה	HC/Vqp1cs	und ich habe gefehlt	e	-
 וְעָרַךְ	ו/ערך	HC/Vqp3ms	und er ordne an	e	-
+וְעָרוֹם	-	-	und nackt	e	-
 וְעָשָׂהוּ	ו/עשה	HC/Vqp3ms/Sp3ms	und er mache ihn	e	-
 וְעוֹמְדִים	-	-	und sie stehen	e	-
 וְעוֹנֶשׁ	ו/עונש	HC/Ncmsa	und Strafe	e	-
 וְעוּזִּיאֵל	ו/עזיאל	HC/Np	und Usiel	e	-
+וְצִי	-	-	Schiff	e	-
 וְצִיבָא	-	-	und Ziba	e	-
+וְצָמֵא	ו/ל/אביתר	HC/R/Np	und zu Abjatar	e	-
+וְצָעֵי	-	-	und Schalen	e	-
 וְצוֹבְרָהּ	ו/צבר	HC/Vqrmsa/Sp3fs	und er häuft sie auf	e	-
 וְקִדְּשׁוֹ	ו/קדש	HC/Vpp3ms/Sp3ms	und er heiligt ihn	e	-
 וְקִיבְלִי	ו/קיבלי	AC/Ncmsa	und Wachtelart	e	-
@@ -1119,14 +1362,19 @@ word	lemma	morph	gloss	role	subject
 וְקַלְיֵהּ	ו/קלי	AC/Vqp3ms/Sp3ms	und er verbrannte es	e	-
 וְקָאָתוּ	ו/קא/אתי	AC/T/Vqrmpa	und sie kommen	e	-
 וְקָרְבַּן	ו/קרבן	HC/Ncmsc	und das Opfer von	e	-
+וְקָרֵיר	יתב	AVqv2ms	setze dich	e	-
 וְקוֹמֵץ	-	-	und er nimmt eine Handvoll	e	-
+וְרִירוֹ	-	-	und sein Speichel	e	-
 וְרִמּוֹנָיו	ו/רמון	HC/Ncmpc/Sp3ms	und seine Granatäpfel	e	-
+וְרֵיקָן	-	-	wie beim Hinausgehen	e	-
 וְרֶפֶת	-	-	und Stall	e	-
 וְרַגְלֵיהֶן	ו/רגל	HC/Ncfpc/Sp3fp	und ihre Füße	e	-
 וְרַעְמָה	ו/רעמה	HC/Np	und Raama	e	-
 וְרָצִין	-	-	und sie laufen	e	-
 וְרָצוּ	-	-	und sie wollten	e	-
 וְרוֹעָה	-	-	und weidet	e	-
+וְרוֹצֵחַ	-	-	Mörder	e	-
+וְשִׁינּוּ	ש/שנה	HTr/Vpp3ms	der änderte	e	-
 וְשִׁיתְּסַר	-	-	und sechzehn	e	-
 וְשֵׁירוּת	-	-	und Dienst	e	-
 וְשֵׁשׁ	-	-	und sechs	e	-
@@ -1137,6 +1385,7 @@ word	lemma	morph	gloss	role	subject
 וְשָׁחַקְתָּ	ו/שחק	HC/Vqp2ms	und du zermahlst	e	-
 וְשָׂמוֹ	ו/שים	HC/Vqp3ms/Sp3ms	und er lege es	e	-
 וְשׁוֹפְטֶיךָ	ו/שפט	HC/Vqrmpc/Sp2ms	und deine Richter	e	-
+וְשׁוֹרֶה	-	-	und er weicht ein	e	-
 וְתִיפְּסֵל	ו/פסל	HC/VNi3fs	und sie wird ungültig	e	-
 וְתִירָס	ו/תירס	HC/Np	und Tiras	e	-
 וְתִירוֹשׁ	ו/תירוש	HC/Ncmsa	und Most	e	-
@@ -1145,22 +1394,34 @@ word	lemma	morph	gloss	role	subject
 וְתַבְרִינְהוּ	ו/תבר	AC/Vqp3ms/Sp3mp	und er zerbrach sie	e	-
 וְתַחְתּוֹנִים	-	-	und untere	e	-
 וְתַלְמַי	ו/תלמי	HC/Np	und Talmai	e	-
+וְתַרְעָא	אין	HTn	fehlt	e	-
+וְתָפַח	שלו	HNcmsa	Wachtel	e	-
+וְתוֹלַעַת	-	-	das Obergewand	e	-
 וְתוֹרוֹתָי	ו/תורה	HC/Ncfpc/Sp1cs	und meine Lehren	e	-
 וְתוּבָל	ו/תובל	HC/Np	und Tubal	e	-
+וְ״אַךְ	ל/קום	HR/Vtc	zu bestehen	e	-
 וְ״חוּקָּה	-	-	und „Satzung“	e	-
 וְ״לַה׳	-	-	und für den Ewigen	e	-
+וְ״לָא	ה/קרע	HTd/Vprmsa	der Zerreißende	e	-
+וְ״שֶׁלֹּא	-	-	und „nicht“	e	-
+וְ״שַׁבַּת	-	-	Überfluss	e	-
 וִידּוּי	-	-	Bekenntnis	e	-
+וִידּוּיָא	-	-	Bekenntnis	e	-
 וִיהַבוּ	ו/יהב	AC/Vqp3mp	und sie gaben	e	-
 וִיהוֹשֻׁעַ	ו/יהושע	HC/Np	und Josua	e	-
 וִירוּשָׁלִַים	-	-	und Jerusalem	e	-
 וִירוּשָׁלַיִם	-	-	und Jerusalem	e	-
 וֶהֱקִיאַתָּה	ו/קיא	HC/Vhp3fs/Sp3fs	und sie spie sie aus	e	-
+וֶהֱקִיאָן	כשר	AVac	empfänglich machen	e	-
+וַאֲבִיהוּא	ו/אביהוא	HC/Np	und Abihu	e	-
+וַאֲרוּבּוֹת	-	-	Reihen	e	-
 וַהֲטָבַת	ו/הטבה	HC/Ncfsc	und das Herrichten von	e	-
-וַהֲרֵינִי	ו/הרי	HC/T1cs	und siehe ich	e	-
+וַהֲרֵינִי	ו/הרי	HC/T/Sp1cs	und siehe ich	e	-
 וַחֲבִיתִּין	-	-	und Pfannenkuchen	e	-
 וַחֲבִיתֵּי	-	-	und Pfannenkuchen von	e	-
 וַחֲבָטוֹ	ו/חבט	HC/Vqp3ms/Sp3ms	und er schlug ihn	e	-
 וַחֲגִיגָה	-	-	und Festopfer	e	-
+וַחֲלִיצַת	-	-	und Anziehen von	e	-
 וַחֲלָלָא	-	-	und Innenraum	e	-
 וַחֲלֹגְלוֹגוֹת	-	-	und Portulak	e	-
 וַחֲצִינֵי	-	-	und Äxte	e	-
@@ -1174,6 +1435,7 @@ word	lemma	morph	gloss	role	subject
 וַיִּקַּח	לקח	HVqw3ms	und er nahm	e	-
 וַיִּשְׁטְחוּ	שטח	HVqw3mp	und sie breiteten aus	e	-
 וַיִּשְׁכּוֹן	שכן	HVqw3ms	und er ruhte	e	-
+וַיִּשָּׂא	-	-	zu den Keruben	e	-
 וַיִּתְּנוּ	נתן	HVqw3mp	und sie gaben	e	-
 וַיֵּרָאוּ	ראה	HVNw3mp	und sie wurden sichtbar	e	-
 וַיֶּאֱהַל	אהל	HVqw3ms	und er zeltete	e	-
@@ -1182,12 +1444,14 @@ word	lemma	morph	gloss	role	subject
 וַיַּחֲבוֹשׁ	חבש	HVqw3ms	und er sattelte	e	-
 וַיַּחֲנוּ	ו/חנה	HC/Vqw3mp	und sie lagerten	e	-
 וַיַּכּוּ	נכה	HVhw3mp	und sie schlugen	e	-
+וַיַּמְטֵר	-	-	ihre Feinde	e	-
 וַיַּעֲבִירֵנִי	עבר	HVhw3ms/Sp1cs	und er führte mich hindurch	e	-
 וַיַּעֲמוֹד	עמד	HVqw3ms	und er stand	e	-
 וַיַּעֲשׂוּ	עשה	HVqw3mp	und sie machten	e	-
 וַיַּעַל	-	-	und er zog hinauf	e	-
 וַיַּעַשׂ	עשה	HVqw3ms	und er tat	e	-
 וַיַּשְׁקוּהוּ	שקה	HVhw3mp/Sp3ms	und sie gaben ihm zu trinken	e	-
+וַיָּבֵא	-	-	an der Haarlocke	e	-
 וַיָּמׇד	מדד	HVqw3ms	und er maß	e	-
 וַיָּרֶב	ריב	HVqw3ms	und er stritt	e	-
 וַנַּקְרֵב	ו/קרב	HC/Vhw1cp	und wir brachten dar	e	-
@@ -1198,8 +1462,10 @@ word	lemma	morph	gloss	role	subject
 וַעֲשִׂיּוֹת	-	-	und Ausführungen	e	-
 וַעֲשִׂירִית	ו/עשירי	HC/Aofsa	und ein Zehntel	e	-
 וַעֲשַׁן	-	-	und Rauch von	e	-
+וַעֲתַר	ו/יאזניהו	HC/Np	und Jaasanjahu	e	-
 וַעֲתוּדוֹתֵיהֶם	ו/עתודה	HC/Ncfpc/Sp3mp	und ihre Schätze	e	-
 וַתַּזְרֵנִי	אזר	HVpw2ms/Sp1cs	und du gürtetest mich	e	-
+וַתַּעַל	-	-	aufs Dach	e	-
 וַ״עֲשֵׂה	ו/עשה	HC/Vqv2ms	und mache	e	-
 וָאֹמַר	אמר	HVqw1cs	und ich sagte	e	-
 וָנֶהִי	-	-	und wir wurden	e	-
@@ -1209,7 +1475,10 @@ word	lemma	morph	gloss	role	subject
 וּבְהַעֲלוֹת	-	-	und beim Anzünden	e	-
 וּבְהָנָךְ	-	-	und bei jenen	e	-
 וּבְהוֹלָכָה	-	-	und beim Hintragen	e	-
+וּבְחוֹל	-	-	an der Furt	e	-
+וּבְטִינָא	-	-	Sandale	e	-
 וּבְטוֹפֵחַ	ו/ב/טפח	HC/R/Vqrmsa	und bei Befeuchtendem	e	-
+וּבְלָא	-	-	und ohne	e	-
 וּבְמִצְנֶפֶת	-	-	und mit Kopfbund	e	-
 וּבְמַרְחֶשֶׁת	-	-	und in der tiefen Pfanne	e	-
 וּבְסִדּוּר	-	-	und beim Anordnen	e	-
@@ -1223,27 +1492,38 @@ word	lemma	morph	gloss	role	subject
 וּבִדְאוֹרָיְיתָא	-	-	und in der Tora	e	-
 וּבִלְבֵּל	-	-	und brachte durcheinander	e	-
 וּבִנְיָמִין	ו/בנימין	HC/Np	und Benjamin	e	-
+וּבִנְעִילַת	-	-	Bücher von	e	-
 וּבִעֵר	ו/בער	HC/Vpp3ms	und er verbrannte	e	-
 וּבִרְגָלִים	-	-	und an den Wallfahrtsfesten	e	-
 וּבִשְּׁלוּ	ו/בשל	HC/Vpp3cp	und sie kochten	e	-
 וּבֶעָשׂוֹר	ו/ב/עשור	HC/R/Ncmsa	und am zehnten	e	-
 וּבַטְּלוּהּ	ו/בטל	AC/Vpp3mp/Sp3ms	und sie beseitigten ihn	e	-
+וּבַמְּדִינָה	-	-	Filz	e	-
+וּבַצֹּאן	-	-	Most	e	-
 וּבַשָּׂעִיר	-	-	und beim Bock	e	-
 וּבָאַחֲרוֹנָה	ו/ב/ה/אחרון	HC/R/Td/Aafsa	und zuletzt	e	-
 וּבָהּ	-	-	und in ihr	e	-
 וּבָזִיכִין	-	-	und Schalen	e	-
 וּבוֹהֶן	-	-	und Daumen	e	-
 וּבוֹלְטִין	-	-	und sie ragen hervor	e	-
+וּבוּרְנִי	-	-	Rudern	e	-
 וּגְרוֹנֵךְ	ו/גרון	HC/Ncmsc/Sp2fs	und deine Kehle	e	-
 וּדְבִיר	-	-	und innerer Tempelraum	e	-
+וּדְלִי	-	-	enthülstes Korn	e	-
 וּדְקָאָרֵי	ו/ד/קא/קרי	AC/Tr/T/Vqrmsa	und wer anführt	e	-
+וּדְרַב	-	-	und von Rav	e	-
+וּזְנָבוֹ	-	-	und sein Schwanz	e	-
+וּזְרוֹק	-	-	Kohlen von	e	-
 וּכְנֶגְדָּן	-	-	und ihnen gegenüber	e	-
 וּכְנֶגֶד	-	-	und gegenüber	e	-
 וּכְעֶצֶם	ו/כ/עצם	HC/R/Ncfsc	und wie das Wesen von	e	-
+וּכְרָעַיִם	נתח	HVprmsa/Sp3fp	er zerlegt sie	e	-
 וּכְרָעָיו	ו/כרע	HC/Ncfpc/Sp3ms	und seine Beine	e	-
 וּכְשֵׁרִין	-	-	und geeignet	e	-
 וּכְשֶׁגָּבַר	ו/כ/ש/גבר	HC/R/Tr/Vqp3ms	und als er siegte	e	-
 וּלְאֵתוֹיֵי	ו/ל/אתי	AC/R/Vac	und einzuschließen	e	-
+וּלְאֶבְיָתָר	-	-	Kopfsteuer	e	-
+וּלְבִישַׁת	עוזא	HNp	Usa	e	-
 וּלְבֵית	-	-	und zum Haus	e	-
 וּלְבֵשָׁם	ו/לבש	HC/Vqp3ms/Sp3mp	und er ziehe sie an	e	-
 וּלְבֶן	ו/ל/בן	HC/R/Ncmsc	und für den Sohn von	e	-
@@ -1252,8 +1532,10 @@ word	lemma	morph	gloss	role	subject
 וּלְהֵיטִיב	-	-	und Gutes zu tun	e	-
 וּלְכָאן	-	-	und hierher	e	-
 וּלְמִבֵּית	-	-	und für „von innen“	e	-
+וּלְעוֹלָמִים	-	-	ihre Hoffnung	e	-
 וּלְפַנְיָא	-	-	und gegen Abend	e	-
 וּלְשֵׁם	-	-	und im Namen von	e	-
+וּמְאָה	-	-	er hortete	e	-
 וּמְגִילַת	-	-	und Schriftrolle von	e	-
 וּמְהַפֵּךְ	ו/הפך	HC/Vprmsa	und er wendet	e	-
 וּמְזַוֵּוג	ו/זוג	HC/Vprmsa	und er paart	e	-
@@ -1265,16 +1547,26 @@ word	lemma	morph	gloss	role	subject
 וּמְפַיְּסִין	ו/פיס	HC/Vprmpa	und sie losen	e	-
 וּמְפָרֵישְׁנָא	ו/פרש	AC/Vprmsa	und ich erkläre	e	1cs
 וּמְצִיעֲתָא	-	-	und die mittlere	e	-
+וּמְצֻוֶּוה	-	-	gesalbt	e	-
+וּמְקַפְּלִין	אכל	AVqc	essen	e	-
+וּמְקָרְעִין	ש/נשך	HTr/Vqp3ms/Sp3ms	der ihn biss	e	-
 וּמְקָרֵץ	ו/קרץ	HC/Vprmsa	und er gibt Zeichen	e	-
 וּמְרַצֶּה	-	-	und erwirkt Annahme	e	-
+וּמְשַׁבֵּישׁ	-	-	und er schlägt ab	e	-
 וּמְשַׁנֵּי	-	-	und antwortet	e	-
 וּמְשַׂקְּרוֹת	-	-	und blinzeln	e	-
+וּמְשָׂרְדִין	ל/שרת	HR/Vpc	zu dienen	e	-
+וּמְתַבְּרִי	-	-	in der Kutach-Soße	e	-
+וּמְתוּקָּנִין	שבש	AVpv2ms	erkläre für fehlerhaft	e	-
 וּמִבֵּין	-	-	und zwischen hervor	e	-
 וּמִדְּלִינָה	-	-	und weil Übernachten	e	-
 וּמִדְּסִדְרָא	-	-	und daraus, dass die Reihenfolge	e	-
 וּמִדְּרַבָּנַן	ו/מן/ד/רבנן	AC/R/Tr/Ncmpa	und nach rabbinischem Recht	e	-
+וּמִחוּץ	-	-	Kranz	e	-
 וּמִיִּשְׂרָאֵל	ו/מן/ישראל	HC/R/Np	und von Israel	e	-
 וּמִיֶּתֶר	ו/מן/יתר	HC/R/Ncmsc	und vom Rest von	e	-
+וּמִיַּקִּירֵי	מוקדון	HNp	Makedonien	e	-
+וּמִיַּתְּבָא	-	-	Generation	e	-
 וּמִיָּמָיו	ו/מן/יום	HC/R/Ncmpc/Sp3ms	und seit seinen Tagen	e	-
 וּמִיחַיְּיבָא	ו/חייב	AC/Virfsa	und sie ist verpflichtet	e	-
 וּמִילּוּי	-	-	und Schöpfen	e	-
@@ -1287,17 +1579,22 @@ word	lemma	morph	gloss	role	subject
 וּמִצְנֶפֶת	ו/מצנפת	HC/Ncfsa	und Kopfbund	e	-
 וּמִרְפֶּסֶת	-	-	und ein Laubengang	e	-
 וּמִשְׂתַּכֵּר	ו/שכר	HC/Vtrmsa	und er verdient	e	-
+וּמִשִּׁיּוּרֵי	-	-	und von den Resten von	e	-
 וּמִשֶּׁלְּךָ	-	-	und aus deinem Besitz	e	-
+וּמִתְבַּיְּישִׁין	ו/יתב	AC/Virfsa	und sie beruhigt sich	e	-
 וּמִתְוַדֶּה	-	-	und er bekennt	e	-
 וּמִתַּוְּוסָן	ו/תוס	AC/Virfpa	und schmutzig werden	e	-
 וּמֵאַחַר	-	-	und da	e	-
+וּמֵאַרְצוֹ	-	-	und aus seinem Land	e	-
 וּמֵהַאי	ו/מן/האי	AC/R/Pdxms	und von diesem	e	-
 וּמֵיזַל	ו/אזל	AC/Vqc	und gehen	e	-
 וּמֵינַח	ו/נוח	AC/Vqc	und ruhen	e	-
 וּמֵיסֵךְ	ו/סכך	AC/Varmsa	und er bedeckt	e	-
+וּמֵיפֵר	ו/פרר	HC/Vhrmsa	und er bricht	e	-
 וּמֵעִיקָּרָא	-	-	und anfangs	e	-
 וּמֵרַק	ו/מרק	HC/Vpp3ms	und er vollendete	e	-
 וּמֶשֶׁךְ	ו/משך	HC/Np	und Meschech	e	-
+וּמַאֲכִילִין	ו/קרע	HC/Vprmpa	und sie zerreißen	e	-
 וּמַגְרִיל	ו/גרל	HC/Vhrmsa	und er lost	e	-
 וּמַזֵּה	ו/נזה	HC/Vhrmsa	und er sprengt	e	-
 וּמַזֶּה	ו/נזה	HC/Vhrmsa	und er besprengt	e	-
@@ -1305,12 +1602,16 @@ word	lemma	morph	gloss	role	subject
 וּמַחְשְׁבוֹתָיו	-	-	und seine Pläne	e	-
 וּמַחְתָּה	-	-	und Kohlenpfanne	e	-
 וּמַלְאָכִי	ו/מלאכי	HC/Np	und Maleachi	e	-
+וּמַלְבִּין	-	-	und Sünden von	e	-
+וּמַמָּשָׁן	-	-	die Gurken	e	-
 וּמַסְּקִינַן	ו/סלק	AC/Varmpa	und wir bringen hinauf	e	1cp
 וּמַסְפִּינַן	ו/ספי	AC/Varmpa	und wir speisen	e	1cp
 וּמַפְּקָא	ו/נפק	AC/Varfsa	und sie schließt aus	e	-
 וּמַפְסְקָא	ו/פסק	AC/Varfsa	und sie trennt	e	-
 וּמַקְלוֹ	-	-	und sein Stab	e	-
 וּמַרְאִין	ו/ראה	HC/Vhrmpa	und sie zeigen	e	-
+וּמַרְגָּלִיּוֹת	-	-	in der Mühle	e	-
+וּמַרְטְקָא	-	-	barfuß	e	-
 וּמַשְׁכָּא	-	-	und Fell	e	-
 וּמַשְׁמָע	-	-	und Bedeutung	e	-
 וּמַשְׁקֶה	-	-	und er tränkt	e	-
@@ -1318,35 +1619,43 @@ word	lemma	morph	gloss	role	subject
 וּמַתְבֵּן	-	-	und Strohlager	e	-
 וּמַתִּיזוֹת	-	-	und verspritzen	e	-
 וּמָדַי	ו/מדי	HC/Np	und Madai	e	-
+וּמָחֲתָה	-	-	er verfluchte	e	-
 וּמָחַץ	-	-	und er presste	e	-
 וּמָיְיתָא	-	-	und sie stirbt	e	-
+וּמָנַיְיהוּ	-	-	der Tosefta	e	-
 וּמָרָדְנוּ	ו/מרד	HC/Vqp1cp	und wir rebellierten	e	-
 וּמֻרְיָיס	ו/מורייס	HC/Ncmsa	und Fischlake	e	-
 וּמוֹתֵיב	ו/יתב	AC/Varmsa	und er wendet ein	e	-
+וּמוּזְהָר	-	-	er zerreißt	e	-
 וּנְבַדְּרִינְהוּ	ו/בדר	AC/Vpi1cp/Sp3mp	und wir verstreuen sie	e	-
 וּנְהִי	-	-	und zugegeben	e	-
 וּנְעִילַת	ו/נעילה	HC/Ncfsc	und Anziehen von	e	-
 וּנְעַרְיָה	ו/נעריה	HC/Np	und Nearja	e	-
+וּנְשַׁלְּמָה	ו/שלם	HC/Vpi1cp	und wir wollen entrichten	e	-
 וּנְתַתֶּם	ו/נתן	HC/Vqp2mp	und ihr gebt	e	-
 וּפְטוּרֵי	-	-	und offene Blüten von	e	-
 וּפְלַטְיָה	ו/פלטיה	HC/Np	und Pelatja	e	-
 וּפְסוּלָה	-	-	und ungültig	e	-
 וּפִזֵּר	ו/פזר	HC/Vpp3ms	und er verstreute	e	-
+וּפִלְלוֹ	ו/פלל	HC/Vpp3ms/Sp3ms	und er richte ihn	e	-
 וּפִנְחָס	-	-	und Pinchas	e	-
 וּפִרְשׁוֹ	ו/פרש	HC/Ncmsc/Sp3ms	und sein Mist	e	-
 וּפֶדֶר	-	-	und Fett	e	-
 וּפֶרַח	ו/פרח	HC/Ncmsa	und Blüte	e	-
 וּפַסְיוֹנִי	ו/פסיוני	AC/Ncmsa	und Fasan	e	-
 וּפַר	-	-	und Stier	e	-
+וּפַרְווֹתָא	-	-	Fürst	e	-
 וּפָרוֹ	-	-	und sein Stier	e	-
 וּצְבוּ	ו/צבו	AC/Ncmsc	und den Bedarf von	e	-
 וּקְטוֹרֶת	ו/קטורת	HC/Ncfsa	und Räucherwerk	e	-
+וּקְלִינְהוּ	ו/קלי	AC/Vqv2ms/Sp3mp	und röste sie	e	-
 וּקְמִיצַת	ו/קמיצה	HC/Ncfsc	und die Entnahme einer Handvoll	e	-
 וּרְאוּיִן	-	-	und geeignet	e	-
 וּרְבָבָה	-	-	und zehntausend	e	-
 וּרְבוּצָה	-	-	und lagernd	e	-
 וּרְגָבִים	-	-	und Erdschollen	e	-
 וּרְגָמוּהוּ	ו/רגם	HC/Vqp3cp/Sp3ms	und sie bewarfen ihn	e	-
+וּרְהַב	ו/רהב	HC/Vqv2ms	und bedränge	e	-
 וּרְפָאֵל	ו/רפאל	HC/Np	und Rafael	e	-
 וּרְפָיָה	ו/רפיה	HC/Np	und Refaja	e	-
 וּרְצָחוֹ	-	-	und er ermordete ihn	e	-
@@ -1357,9 +1666,11 @@ word	lemma	morph	gloss	role	subject
 וּשְׁמַרְתֶּם	ו/שמר	HC/Vqp2mp	und ihr sollt hüten	e	-
 וּשְׁנִי	-	-	und Karmesin	e	-
 וּשְׁנוֹת	-	-	und Jahre von	e	-
+וּשְׁפִיכַת	-	-	Aufdeckung von	e	-
 וּשְׁפִיכוּת	-	-	und Vergießen	e	-
 וּשְׁקֵדֶיהָ	ו/שקד	HC/Ncmpc/Sp3fs	und ihre Mandeln	e	-
 וּשְׁתָלָן	ו/שתל	HC/Vqp3ms/Sp3fp	und er pflanzte sie	e	-
+וּשְׂלָיו	סליו	HNcmsa	Wachtel	e	-
 וּשְׂמֵחִין	-	-	und froh	e	-
 וּשְׂרֵיפָתָהּ	-	-	und ihre Verbrennung	e	-
 וּתְמוּרַת	-	-	und Ersatz von	e	-
@@ -1367,15 +1678,19 @@ word	lemma	morph	gloss	role	subject
 וּ״בִירָה	-	-	und Burg	e	-
 זְדוֹנוֹת	-	-	Vorsatztaten	e	-
 זְהוֹרִית	-	-	Scharlachwolle	e	-
+זְנוּת	-	-	und beim Kleinvieh	e	-
 זְקֵנֶיךָ	זקן	HNcmpc/Sp2ms	deine Ältesten	e	-
 זִיבֵּחַ	זבח	HVpp3ms	er opferte	e	-
 זִילוּ	אזל	AVqv2mp	geht	e	-
 זִימְרָא	-	-	Simra	e	-
 זִמְנֵיהּ	זמנא	ANcmsc/Sp3ms	seine Zeit	e	-
 זִמָּה	-	-	Unzucht	e	-
+זֵיר	ו/דבק	HC/VNrfsa	und sie haftet	e	-
+זֵירִים	-	-	in seiner Dicke	e	-
 זֵרִיתַנִי	זרה	HVpp2ms/Sp1cs	du hast mich ausgesondert	e	-
 זֶרֶד	-	-	Spanne	e	-
 זַעֲקַת	זעקה	HNcfsc	Klageschrei von	e	-
+זַרְזִיפֵי	-	-	Spritzer von	e	-
 זָזִין	-	-	sie bewegen sich	e	-
 זָמַר	זמר	HVpp3ms	er spielte	e	-
 זָר	-	-	Laie	e	-
@@ -1391,34 +1706,43 @@ word	lemma	morph	gloss	role	subject
 חֲדוֹדוֹ	חדודו	HNp	Chadudo	e	-
 חֲזֵיתֵיהּ	חזי	AVqp1cs/Sp3ms	ich sah ihn	e	-
 חֲזָקָה	-	-	Rechtsvermutung, Besitzstand	e	-
+חֲטָטִין	-	-	Durst	e	-
 חֲלוּקָּה	-	-	Teilung	e	-
 חֲמֵיסַר	-	-	fünfzehn	e	-
+חֲמוּדוֹת	שמח	HVpi3ms	er erfreut	e	-
 חֲסִידָיו	חסיד	HNcmpc/Sp3ms	seine Frommen	e	-
 חֲפִינָה	-	-	Schöpfen mit beiden Händen	e	-
 חֲצֵירוֹת	-	-	Höfe	e	-
 חֲצוֹצְרוֹת	-	-	Trompeten	e	-
 חֲקַקְתִּיו	חקק	HVqp1cs/Sp3ms	ich setzte es fest	e	-
+חֲרִיפָא	-	-	scharf	e	-
 חֲרוֹכָא	-	-	versengt	e	-
 חֲשִׁיבִין	-	-	angesehen	e	-
 חֲשִׁיבָא	-	-	wichtig	e	-
 חֲשַׁאי	-	-	Stille	e	-
+חֲשָׁשָׁא	-	-	Verdacht	e	-
+חֲתִימָא	-	-	Waage	e	-
 חִבַּתְכֶם	חיבה	HNcfsc/Sp2mp	eure Liebe	e	-
 חִטּוּי	-	-	Entsühnung	e	-
 חִטּוּיִין	-	-	Entsühnungen	e	-
 חִיבַּתְכֶם	-	-	eure Liebe	e	-
 חִיוָּר	-	-	weiß	e	-
 חִימּוּם	-	-	Erwärmung	e	-
+חִינּוּךְ	-	-	Vollendung	e	-
 חִיצוֹן	-	-	äußerer	e	-
 חִירְגָּא	-	-	Staubkorn	e	-
 חִלְּקוּהָ	חלק	HVpp3cp/Sp3fs	sie teilten sie auf	e	-
 חִלְקִיָּה	חלקיה	HNp	Chilkija	e	-
+חִנּוּכֵי	-	-	zur Einübung	e	-
 חֵילוֹ	חיל	HNcmsc/Sp3ms	seine Kraft	e	-
 חֵן	-	-	Gunst	e	-
+חֵפֶת	-	-	am Ufer	e	-
 חֶרְפָּתָן	-	-	ihre Schmach	e	-
 חַבְשׁוּהוּ	חבש	HVqp3cp/Sp3ms	sie sperrten ihn ein	e	-
-חַבִּיבוּתֵיהּ	חביבות	ANcfsc3ms	seine Beliebtheit	e	-
+חַבִּיבוּתֵיהּ	חביבות	ANcfsc/Sp3ms	seine Beliebtheit	e	-
 חַגַּי	-	-	Haggai	e	-
 חַגָּא	-	-	Chagga	e	-
+חַדְּקִינְהוּ	ה/זוח	HTd/Vhrmsa	der Verschiebende	e	-
 חַדְרָהּ	-	-	ihr Zimmer	e	-
 חַדְתִּין	-	-	neue	e	-
 חַדְתָּא	-	-	neu	e	-
@@ -1427,12 +1751,16 @@ word	lemma	morph	gloss	role	subject
 חַטֹּאתָם	חטאת	HNcfsc/Sp3mp	ihre Sünde	e	-
 חַיֵּינוּ	חיים	HNcmpc/Sp1cp	unser Leben	e	-
 חַיָּיבֵי	-	-	Verpflichtete	e	-
+חַיּוּתָא	-	-	Leben	e	-
 חַמְצָן	-	-	Gewalttäter	e	-
 חַמְשִׁין	חמשין	AAcbpa	fünfzig	e	-
 חַסָּמָא	-	-	Chasma	e	-
+חַף	חף	AVqp3ms	er rieb sich	e	-
 חַרְסוֹם	חרסום	HNp	Charsom	e	-
 חָבוּ	-	-	Chawu	e	-
+חָזוּתוֹ	-	-	die benötigen	e	-
 חָיְילָא	חול	AVqrfsa	sie tritt ein	e	-
+חָיֵיל	אלמא	AD	weshalb also	e	-
 חָיֵיץ	חצץ	AVqrmsa	er bildet eine Trennung	e	-
 חָיֹה	חיה	HVqa	leben	e	-
 חָיוֹ	חיה	HVqa	leben	e	-
@@ -1440,8 +1768,12 @@ word	lemma	morph	gloss	role	subject
 חָמִיהָ	-	-	ihr Schwiegervater	e	-
 חָמוֹץ	חמוץ	HNcmsa	Bedrückter	e	-
 חָמוּר	חמור	HAamsa	strenger	e	-
+חָנוֹף	חנף	HVqa	verunreinigen	e	-
 חָפַן	-	-	er schöpfte	e	-
+חָפוּי	-	-	vom Anziehen von	e	-
+חָקוֹלָא	-	-	abgetrocknet	e	-
 חָתוּם	חתם	HVqsmsa	versiegelt	e	-
+חֹסֶן	-	-	Bestand	e	-
 חֹשֶׁן	חשן	HNcmsa	Brustschild	e	-
 חֻקַּת	חוקה	HNcfsc	Satzung von	e	-
 חׇפְנֵי	חופן	HNcmpc	hohle Hände von	e	-
@@ -1458,7 +1790,10 @@ word	lemma	morph	gloss	role	subject
 חוֹפֵף	חפף	HVqrmsa	er überdeckt	e	-
 חוֹפֶה	-	-	er bedeckt	e	-
 חוֹרֶף	-	-	Winter	e	-
+חוֹשֶׁן	אתי	AVqi3ms	er komme	e	-
+חוֹשֶׁשֶׁת	-	-	Hautausschläge	e	-
 חוֹתֶה	-	-	er schaufelt	e	-
+חוֹתָמוֹ	-	-	zwischen uns	e	-
 חוּלְשָׁא	-	-	Schwäche	e	-
 חוּלִּין	-	-	Profanes	e	-
 חוּצָה	-	-	nach außen	e	-
@@ -1477,15 +1812,19 @@ word	lemma	morph	gloss	role	subject
 טִירַת	-	-	Mauer von	e	-
 טִפּוּחִים	-	-	verhätschelte Kinder	e	-
 טֵבֵת	-	-	Tewet	e	-
+טֵית	-	-	sie treten hervor	e	-
 טַבְלַאי	טבלאי	HNp	Tavlai	e	-
 טַבַּעַת	-	-	Ring	e	-
 טַבָּחָא	-	-	Schlachter	e	-
+טָווּ	שוה	HAafsa	gleich	e	-
 טָחֲנוּ	טחן	HVqp3cp	sie mahlten	e	-
 טָעִיתָ	טעה	HVqp2ms	du irrtest	e	-
+טוֹבְלוֹת	טבל	HVqrfpa	sie tauchen unter	e	-
 טוֹבִיָּה	-	-	Tobija	e	-
 טוּמְאָתָהּ	-	-	ihre Unreinheit	e	-
 יְבִיאֶנּוּ	בוא	HVhi3ms/Sp3ms	er bringe ihn	e	-
 יְבִמְתּוֹ	-	-	seine Schwägerin	e	-
+יְבָמָה	-	-	Mischgewebe	e	-
 יְבָמוֹת	-	-	Schwägerinnen	e	-
 יְגֵעִים	-	-	müde	e	-
 יְדַעְתִּיךָ	ידע	HVqp1cs/Sp2ms	ich kannte dich	e	-
@@ -1493,6 +1832,7 @@ word	lemma	morph	gloss	role	subject
 יְהַבְתֵּיהּ	יהב	AVqp2ms/Sp3ms	du gabst ihn	e	-
 יְהוֹצָדָק	יהוצדק	HNp	Jehozadak	e	-
 יְהוֹשֻׁעַ	יהושע	HNp	Josua	e	-
+יְהוּדִים	ל/חרב	HR/Vhc/Sp3ms	ihn zu zerstören	e	-
 יְחִיאֵל	יחיאל	HNp	Jechiel	e	-
 יְכַבֵּס	כבס	HVpi3ms	er wasche	e	-
 יְכַפֵּר	כפר	HVpi3ms	er entsühnt	e	-
@@ -1504,6 +1844,7 @@ word	lemma	morph	gloss	role	subject
 יְסַלְּקֶנּוּ	סלק	HVpi3ms/Sp3ms	er schiebe es	e	-
 יְפֵהפִיָּה	יפהפיה	HAafsa	wunderschön	e	-
 יְפַיְּיסוּ	פיס	HVpi3mp	sie losen	e	-
+יְצִירָה	-	-	Bildung	e	-
 יְקָבֶיךָ	יקב	HNcmpc/Sp2ms	deine Keltern	e	-
 יְרִידָתוֹ	-	-	sein Abstieg	e	-
 יְרֵאֶיךָ	ירא	HAampc/Sp2ms	die dich fürchten	e	-
@@ -1514,12 +1855,14 @@ word	lemma	morph	gloss	role	subject
 יְרוּשָׁלַיְמָה	ירושלם	HNp	nach Jerusalem	e	-
 יְשִׂיחֶנָּה	שיח	HVhi3ms/Sp3fs	er bespreche sie	e	-
 יְשֵׁבָב	ישבב	HNp	Jeschawaw	e	-
+יְשַׁמַּח	-	-	arm	e	-
 יְשַׁפְשֵׁף	-	-	reibe	e	-
 יְשָׁנִים	-	-	alte	e	-
 יְתַקֵּן	תקן	HVpi3ms	er richte her	e	-
 יִוָּתֵר	יתר	HVNi3ms	er wird übrig bleiben	e	-
 יִזְדַּוְּוגוּ	זוג	HVti3mp	sie verbinden sich	e	-
 יִזַּח	זוח	HVNi3ms	es verrücke	e	-
+יִחוּף	-	-	von „barfuß“	e	-
 יִלְבָּשׁ	לבש	HVqi3ms	er ziehe an	e	-
 יִמְלוֹכוּ	מלך	HVqi3mp	sie regieren	e	-
 יִמְשַׁח	משח	HVqi3ms	er salbt	e	-
@@ -1542,24 +1885,31 @@ word	lemma	morph	gloss	role	subject
 יִשְׁעֶךָ	-	-	dein Heil	e	-
 יִשְׁפּוֹטוּ	שפט	HVqi3mp	sie richten	e	-
 יִשְׁפּוֹךְ	שפך	HVqi3ms	er gieße aus	e	-
+יִשְׁתַּחֲוֶה	ש/מרד	HTr/Vqp3cp	die sich auflehnten	e	-
 יִשָּׁעֵנוּ	שען	HVNi3mp	sie stützen sich	e	-
 יִשָּׁפֵךְ	-	-	es werde vergossen	e	-
 יִשָּׂשכָר	יששכר	HNp	Issachar	e	-
 יִתְוַדֶּה	ידה	HVti3ms	er bekenne	e	-
 יִתְיַיבְּמוּ	יבם	HVti3mp	sie gehen die Schwagerehe ein	e	-
+יִתְמְכוּ	תמך	HVqi3mp	sie stützen	e	-
 יִתְעָרֵב	ערב	HVti3ms	er wird verwechselt	e	-
 יִתֶּן	נתן	HVqi3ms	er gibt	e	-
 יֵאָכֵל	אכל	HVNi3ms	gegessen wird	e	-
 יֵהָרֵג	הרג	HVNi3ms	er werde getötet	e	-
 יֵחָשֵׁב	חשב	HVNi3ms	wird angesehen	e	-
 יֵיטִיב	יטב	HVhi3ms	er richtet her	e	-
+יֵיתֵי	-	-	Zweig	e	-
 יֵיתוֹן	אתי	AVqi3mp	sie kommen	e	-
 יֵרָאוּ	ראה	HVNi3mp	sie werden sichtbar	e	-
 יֵרָצֶה	-	-	werde angenommen	e	-
 יֵרָצוּ	רצה	HVNi3mp	sie finden Annahme	e	-
 יֵרָקְבוּ	רקב	HVNi3mp	sie verfaulen	e	-
+יַבְרִיא	ברא	HVhi3ms	er erhole sich	e	-
+יַגִּיד	חול	AVqrmsa	es wird wirksam	e	-
+יַזְקִין	איש	HNcmpa	Männer	e	-
 יַחְדָּיו	יחדו	HD	zusammen	e	-
 יַסִּיחַ	-	-	er lenkt ab	e	-
+יַעְבֵּץ	-	-	sein Versehen	e	-
 יַעֲשׂוּן	עשה	HVqi3mp	sie tun	e	-
 יַעַר	-	-	Wald	e	-
 יַפְתְּ	-	-	er erweitere	e	-
@@ -1568,8 +1918,10 @@ word	lemma	morph	gloss	role	subject
 יַקְטִירֶנָּה	קטר	HVhi3ms/Sp3fs	er lasse sie in Rauch aufgehen	e	-
 יַרְבִּיץ	רבץ	HVhi3ms	er lasse sich lagern	e	-
 יַרְכוֹתָיו	ירך	HNcfpc/Sp3ms	seine Hüften	e	-
+יַשְׁחֶנָּה	-	-	wie eine Ebene	e	-
 יַשִּׁים	שימ	HVhi3ms	er verwüstet	e	-
 יַשִּׂחֶנָּה	שחח	HVhi3ms/Sp3fs	er dränge sie nieder	e	-
+יַתְעוּךָ	-	-	sein Abbild	e	-
 יַתִּירְתָּא	-	-	zusätzlich	e	-
 יַתִּירָה	-	-	zusätzlich	e	-
 יָאֲיָא	-	-	schön	e	-
@@ -1579,18 +1931,23 @@ word	lemma	morph	gloss	role	subject
 יָהֲבוּ	יהב	AVqp3mp	sie gaben	e	-
 יָהֵיבְנָא	-	-	ich gebe	e	-
 יָוָן	-	-	Griechenland	e	-
+יָזִיד	זיד	HVhi3ms	er handelt vorsätzlich	e	-
+יָחֵף	-	-	kalt	e	-
 יָכוֹלְנִי	יכול/אני	HAamsa/Pp1cs	ich kann	e	-
 יָלִיץ	לוץ	HVhi3ms	er spottet	e	-
 יָמָּה	-	-	westwärts	e	-
+יָנוּס	נוס	HVqi3ms	er flieht	e	-
 יָסוּרוּ	סור	HVqi3mp	sie weichen	e	-
 יָעַר	-	-	Wald	e	-
 יָצָאוּ	יצא	HVqp3cp	sie gingen aus	e	-
 יָצָאת	יצא	HVqp3fs	sie ging aus	e	-
 יָקוֹץ	-	-	er soll abschneiden	e	-
+יָרִים	-	-	er erhebt	e	-
 יָרֵךְ	-	-	Hüfte	e	-
 יָרָה	-	-	er legte	e	-
 יָרוֹק	-	-	grünlich	e	-
 יָשִׂימוּ	שים	HVqi3mp	sie legen	e	-
+יָשׁוֹר	שור	HVqi3ms	er blickt	e	-
 יָשׁוּבוּ	שוב	HVqi3mp	sie kehren zurück	e	-
 יֹאבֵד	אבד	HVqi3ms	er geht zugrunde	e	-
 יֹאשִׁיָּהוּ	-	-	Joschija	e	-
@@ -1598,6 +1955,7 @@ word	lemma	morph	gloss	role	subject
 יׇעֳמַד	עמד	HVHi3ms	er wird hingestellt	e	-
 יׇפְיוֹ	-	-	seine Schönheit	e	-
 יוֹחַאי	-	-	Jochai	e	-
+יוֹכָנִי	-	-	in seinem Wortsinn	e	-
 יוֹפְיוֹ	-	-	seine Schönheit	e	-
 יוֹפִי	יופי	HNcmsa	Schönheit	e	-
 יוֹרֶה	-	-	er soll entscheiden	e	-
@@ -1611,16 +1969,20 @@ word	lemma	morph	gloss	role	subject
 כְּבֶן	כ/בן	HR/Ncmsc	wie ein Sohn von	e	-
 כְּבַלַּע	-	-	beim Verhüllen	e	-
 כְּבוֹדָם	-	-	ihre Ehre	e	-
+כְּגִידָּא	-	-	und ihre Substanz	e	-
 כְּגֶלֲלוֹ	כ/גלל	HR/Ncmsc/Sp3ms	wie sein Kot	e	-
 כְּדִי	כדי	AD	ohne Namensangabe	e	-
 כְּדִיקְלֵי	-	-	wie Palmen	e	-
 כְּהִתְכַּנֵּס	כ/כנס	HR/Vtc	beim Sich-Einhüllen	e	-
 כְּהוּנַּתְכֶם	כהונה	HNcfsc/Sp2mp	euer Priesteramt	e	-
+כְּווֹרֵי	-	-	Fische	e	-
 כְּותָלִים	-	-	Wände	e	-
 כְּותָלֶיהָ	כותל	HNcmpc/Sp3fs	ihre Wände	e	-
 כְּחִבַּת	-	-	wie die Liebe von	e	-
+כְּלִיל	-	-	und sie folgern	e	-
 כְּלָךְ	-	-	geh hin	e	-
 כְּלָלָא	-	-	Regel	e	-
+כְּמִישׁוֹר	-	-	Enthaltsamkeit	e	-
 כְּמִנְיָן	-	-	nach der Zahl	e	-
 כְּמַאי	-	-	wie was	e	-
 כְּמַחְלוֹקֶת	-	-	wie der Streit	e	-
@@ -1635,14 +1997,19 @@ word	lemma	morph	gloss	role	subject
 כְּמוֹתָן	-	-	wie sie	e	-
 כְּנֶגְדִּי	-	-	mir gegenüber	e	-
 כְּנַעַן	-	-	Kanaan, Händler	e	-
+כְּנָדָב	כ/נדב	HR/Np	wie Nadab	e	-
 כְּסִדּוּרוֹ	-	-	wie sein Auflegen	e	-
 כְּסִיל	-	-	Tor	e	-
+כְּסִילְוִין	שלו	HNcmsa	Wachtel	e	-
 כְּסָבִיב	-	-	wie ringsum	e	-
+כְּעִינּוּי	-	-	Kostbarkeiten	e	-
 כְּעָרוֹם	-	-	wie nackt	e	-
 כְּפַרְהֶדְרִין	-	-	wie Beamte	e	-
+כְּצִיפַּורְתָּא	שיכלי	ANcmsa	Wachtelart	e	-
 כְּצֵאת	כ/יצא	HR/Vqc	beim Aufgehen	e	-
 כְּצַוַּאר	כ/צואר	HR/Ncmsc	wie der Hals von	e	-
 כְּרִיתוּת	-	-	Trennung	e	-
+כְּרָגָא	-	-	versiegelt	e	-
 כְּשִׁנּוּיַין	-	-	wie unsere Antwort	e	-
 כְּשֵׁירִין	-	-	gültig	e	-
 כְּשֵׁירוֹת	-	-	geeignet	e	-
@@ -1651,10 +2018,13 @@ word	lemma	morph	gloss	role	subject
 כְּשֶׁאוֹמְרִים	-	-	wenn sie sagen	e	-
 כְּשֶׁהָיִינוּ	-	-	als wir waren	e	-
 כְּשֶׁהָיוּ	-	-	als sie waren	e	-
+כְּשֶׁהוֹרְגִין	-	-	wenn sie töten	e	-
 כְּשֶׁכְּבָר	כ/ש/כבר	HR/Tr/D	wenn schon	e	-
 כְּשֶׁל	-	-	wie die von	e	-
 כְּשֶׁמְּפַנֶּה	כ/ש/פנה	HR/Tr/Vprmsa	wenn er räumt	e	-
+כְּשֶׁנִּפְנִין	פוג	HVhrmsa/Sp3fp	er beseitigt sie	e	-
 כְּשֶׁשָּׁמְעוּ	כ/ש/שמע	HR/Tr/Vqp3cp	als sie hörten	e	-
+כְּתִיקְנָהּ	ש/ברך	HTr/Vprmpa	die segnen	e	-
 כְּתִיתִין	-	-	Lappen	e	-
 כְּתִקְנוֹ	-	-	vorschriftsgemäß	e	-
 כְּתֵפָיו	כתף	HNcfdc/Sp3ms	seinen Schultern	e	-
@@ -1664,6 +2034,7 @@ word	lemma	morph	gloss	role	subject
 כִּבְיָכוֹל	-	-	sozusagen	e	-
 כִּבְצִבּוּר	כ/ב/ציבור	HR/R/Ncmsa	wie bei der Gemeinschaft	e	-
 כִּבְרִיָּיתָן	כ/בריה	HR/Ncfsc/Sp3fp	wie bei ihrer Erschaffung	e	-
+כִּבְשָׂה	כבשה	HNcfsa	Schaf	e	-
 כִּבּוּס	-	-	Waschen	e	-
 כִּדְאִית	-	-	wie es ist	e	-
 כִּדְאַבָּיֵי	כ/ד/אביי	AR/Tr/Np	wie Abajje	e	-
@@ -1682,11 +2053,15 @@ word	lemma	morph	gloss	role	subject
 כִּדְשָׁקֵיל	כ/ד/שקל	AR/Tr/Vqrmsa	wie er nimmt	e	-
 כִּדְתָנֵי	כ/ד/תני	AR/Tr/Vqrmsa	wie er lehrt	e	-
 כִּדְתָנָא	-	-	wie er lehrte	e	-
+כִּדְתוֹסֶפְתָּא	-	-	sein Aussehen	e	-
 כִּיבֵשִׁין	כ/יבש	HR/Aampa	wie Trockene	e	-
 כִּיבּוּס	-	-	Waschen	e	-
+כִּידוֹר	כידור	ANp	Kidor	e	-
 כִּיזְּבוּ	כזב	HVpp3cp	sie logen	e	-
-כִּיסַיְיהוּ	כיס	ANcmpc3mp	ihre Geldbeutel	e	-
+כִּיסַיְיהוּ	כיס	ANcmpc/Sp3mp	ihre Geldbeutel	e	-
+כִּיסַן	כיס	ANcmsc/Sp1cp	unser Geldbeutel	e	-
 כִּיפָּה	-	-	Gewölbe	e	-
+כִּיצִיאָה	-	-	und leer	e	-
 כִּיתָּנָא	-	-	Flachs	e	-
 כִּכְרוּת	כ/כרת	HR/Vqsmsc	wie ein Versehrter am	e	-
 כִּמְנַגְּדָנָא	-	-	wie ein Peitscher	e	-
@@ -1697,21 +2072,26 @@ word	lemma	morph	gloss	role	subject
 כִדְשַׁנִּינַן	כ/ד/שני	AR/Tr/Vpp1cp	wie wir geantwortet haben	e	-
 כֶשֶׂב	-	-	Schaf	e	-
 כַּאֲשֶׁר	כ/אשר	HR/Tr	wie	e	-
+כַּהוֹגֶן	-	-	Saft von	e	-
 כַּלְנֵה	כלנה	HNp	Kalne	e	-
 כַּן	-	-	Gestell	e	-
+כַּנְתִּי	כנתי	AT	Teil einer Beschwörung	e	-
 כַּנֵּד	כ/ה/נד	HR/Td/Ncmsa	wie den Damm	e	-
 כַּנֵּי	-	-	Gestelle von	e	-
 כַּפָּרַתְכֶם	כפרה	HNcfsc/Sp2mp	eure Sühne	e	-
 כַּפּוֹרֶת	-	-	Deckplatte	e	-
-כַּרְעַיְהוּ	כרע	ANcfpc3mp	ihre Beine	e	-
+כַּרְעַיְהוּ	כרע	ANcfpc/Sp3mp	ihre Beine	e	-
 כַּשְׁפָנִיּוֹת	-	-	Zauberinnen	e	-
 כַּשְׂדִּיִּים	-	-	Chaldäer	e	-
 כַּשֶּׁלֶג	-	-	wie Schnee	e	-
+כַּשָּׁנִים	ו/בוש	HC/Vtrmpa	und sie schämen sich	e	-
 כָּכָה	-	-	so	e	-
 כָּלַח	כלח	HNp	Kelach	e	-
 כָּרוֹז	-	-	Ausrufer	e	-
+כָּתֵיבְנָא	כתב	AVqrmsa	ich schreibe	e	1cs
 כָשַׁלְתָּ	כשל	HVqp2ms	du straucheltest	e	-
 כֹהֲנִים	-	-	Priester	e	-
+כּוֹי	-	-	bei der Salbung	e	-
 כּוֹסִי	כוס	HNcfsc/Sp1cs	mein Becher	e	-
 כּוֹתֶבֶת	כותבת	HNcfsa	Dattel	e	-
 כּוּחְלָא	-	-	Augenschminke	e	-
@@ -1719,12 +2099,14 @@ word	lemma	morph	gloss	role	subject
 כּוּפַּר	כפר	HVPp3ms	es wurde gesühnt	e	-
 כּוּשׁ	-	-	Kusch	e	-
 כּוּתְלֵי	כותל	ANcmpc	Wände von	e	-
+כּוּתִיִּים	-	-	und im Land	e	-
 כׇּרְחָהּ	-	-	ihr Zwang	e	-
 כׇּרְחָן	-	-	ihr Zwang	e	-
 לְאִיבּוּד	-	-	zum Wegschütten	e	-
-לְאִיגַּרְתֵּיהּ	ל/אגרת	AR/Ncfsc3ms	zu seinem Brief	e	-
+לְאִיגַּרְתֵּיהּ	ל/אגרת	AR/Ncfsc/Sp3ms	zu seinem Brief	e	-
+לְאִיגָּרָא	ריפא	ANcmpc	Brote	e	-
 לְאִיסִי	ל/איסי	HR/Np	für Issi	e	-
-לְאִיתְּתֵיהּ	ל/אשה	AR/Ncfsc3ms	seiner Frau	e	-
+לְאִיתְּתֵיהּ	ל/אשה	AR/Ncfsc/Sp3ms	seiner Frau	e	-
 לְאֵיבָרִים	-	-	zu den Gliedern	e	-
 לְאַבְטַלְיוֹן	ל/אבטליון	HR/Np	zu Avtaljon	e	-
 לְאַהֲדוֹרֵיהּ	ל/הדר	AR/Vac/Sp3ms	es zurückzubringen	e	-
@@ -1732,9 +2114,10 @@ word	lemma	morph	gloss	role	subject
 לְאַחְרָיוּת	-	-	zur Sicherheit	e	-
 לְאַיֵּים	ל/אים	HR/Vpc	einzuschüchtern	e	-
 לְאַיָּלָה	-	-	mit einer Hirschkuh	e	-
+לְאַנְטִיפַּטְרֵס	-	-	Juden	e	-
 לְאַסְטוֹנֵי	ל/שטן	AR/Vac	anzuklagen	e	-
 לְאַפְנוֹיֵי	-	-	freizustellen	e	-
-לְאַפַּאי	ל/אף	AR/Ncmpc1cs	vor mich	e	-
+לְאַפַּאי	ל/אף	AR/Ncmpc/Sp1cs	vor mich	e	-
 לְאַקְרָא	-	-	zur Festung	e	-
 לְאַקּוֹשֵׁי	ל/נקש	AR/Vac	zu vergleichen	e	-
 לְאָמוֹרֵיהּ	ל/אמר	AR/Vqc/Sp3ms	es zu sagen	e	-
@@ -1751,7 +2134,8 @@ word	lemma	morph	gloss	role	subject
 לְבׇקְרוֹ	ל/בקר	HR/Vpc/Sp3ms	ihn zu untersuchen	e	-
 לְגִבְעוֹן	ל/גבעון	HR/Np	nach Gibeon	e	-
 לְגִיטָּא	-	-	für den Scheidebrief	e	-
-לְגַבַּיְיכוּ	ל/גב	AR/R2mp	zu euch	e	-
+לְגַבְרִיאֵל	צנן	HVtp3cp	sie kühlten ab	e	-
+לְגַבַּיְיכוּ	ל/גב	AR/R/Sp2mp	zu euch	e	-
 לְגַוַּאי	ל/גואי	AR/D	nach innen	e	-
 לְגַרְדָּאֵי	ל/גרדאי	AR/Ncmpa	den Webern	e	-
 לְדִבְרֵיהֶן	ל/דבר	HR/Ncmpc/Sp3fp	nach ihren Worten	e	-
@@ -1761,30 +2145,43 @@ word	lemma	morph	gloss	role	subject
 לְדַלְתוֹתָיו	ל/דלת	HR/Ncfpc/Sp3ms	zu seinen Türen	e	-
 לְדַרְשִׁישׁ	ל/דרשיש	AR/Np	nach Darschisch	e	-
 לְדָמִים	-	-	zum Wert	e	-
-לְדָרְתֵּיהּ	ל/דרתה	AR/Ncfsc3ms	zu seinem Hof	e	-
+לְדָרְתֵּיהּ	ל/דרתה	AR/Ncfsc/Sp3ms	zu seinem Hof	e	-
 לְדוֹאֵג	ל/דואג	HR/Np	zu Doeg	e	-
 לְדוּבִּיאֵל	ל/דוביאל	AR/Np	Dubiel	e	-
 לְדוּכַנְכֶם	-	-	zu eurem Podium	e	-
+לְהִוָּשַׁע	-	-	Flehen	e	-
 לְהִכָּנֵס	ל/כנס	HR/VNc	einzutreten	e	-
+לְהִנָּצֵחַ	-	-	Tummim	e	-
 לְהִנָּשֵׂא	ל/נשא	HR/VNc	zu heiraten	e	-
+לְהִצְטַנֵּן	-	-	Knöchel	e	-
 לְהִשְׂתַּכֵּר	ל/שכר	HR/Vtc	zu verdienen	e	-
 לְהִתְבַּשֵּׂם	ל/בשם	HR/Vtc	sich zu parfümieren	e	-
-לְהֵיכְלֵיהּ	ל/היכל	AR/Ncmsc3ms	sein Heiligtum	e	-
+לְהִתְוַדּוֹת	ל/ידה	HR/Vtc	zu bekennen	e	-
+לְהִתְקַיֵּים	-	-	furchtbar	e	-
+לְהֵיכְלֵיהּ	ל/היכל	AR/Ncmsc/Sp3ms	sein Heiligtum	e	-
 לְהֵיכָא	-	-	wohin	e	-
 לְהֶפְשֵׁט	-	-	zum Abhäuten	e	-
 לְהַבְעִית	ל/בעת	HR/Vhc	zu erschrecken	e	-
+לְהַבְרוֹתוֹ	ל/ברה	HR/Vhc/Sp3ms	ihn zu stärken	e	-
 לְהַגְרִיל	ל/גרל	HR/Vhc	auszulosen	e	-
+לְהַגְרוֹנְיָא	-	-	Knöchel	e	-
+לְהַגָּדָה	-	-	wie ein Faden	e	-
 לְהַזּוֹת	ל/נזה	HR/Vhc	zu sprengen	e	-
 לְהַחְזִירָהּ	ל/חזר	HR/Vhc/Sp3fs	sie zurückzugeben	e	-
 לְהַחְיוֹתוֹ	-	-	ihn am Leben zu erhalten	e	-
+לְהַחְרִיבוֹ	מן/אלכסנדרוס	HR/Np	von Alexander	e	-
+לְהַטּוֹת	ל/נטה	HR/Vhc	abzulenken	e	-
 לְהַצִּילָהּ	-	-	sie zu retten	e	-
+לְהַצִּיעוֹ	-	-	und Auflegen	e	-
 לְהַצָּתַת	-	-	zum Anzünden von	e	-
 לְהַקְטָרָה	-	-	zum Verbrennen	e	-
 לְהַרְגִּישׁ	ל/רגש	HR/Vhc	Aufsehen zu erregen	e	-
 לְהַשְׁלִימָהּ	-	-	sie zu ergänzen	e	-
+לְהַשְׁקוֹתוֹ	ל/שקה	HR/Vhc/Sp3ms	ihm zu trinken zu geben	e	-
 לְהָךְ	ל/הך	AR/Pdxfs	für jene	e	-
 לְהָפִיס	ל/פיס	HR/Vhc	zu losen	e	-
 לְחִיבָּתָהּ	-	-	zu ihrer Liebe	e	-
+לְחִינּוּךְ	-	-	Einübung	e	-
 לְחַזַּן	-	-	dem Synagogendiener	e	-
 לְחַטָּאתוֹ	ל/חטאת	HR/Ncfsc/Sp3ms	für sein Sündopfer	e	-
 לְחַנְּכוֹ	ל/חנך	HR/Vpc/Sp3ms	ihn einzuweihen	e	-
@@ -1802,11 +2199,12 @@ word	lemma	morph	gloss	role	subject
 לְכִדְדָרֵשׁ	ל/כ/ד/דרש	AR/R/Tr/Vqrmsa	zu dem, was er auslegt	e	-
 לְכִדְתָנֵי	ל/כ/ד/תני	AR/R/Tr/Vqrmsa	für das, was er lehrt	e	-
 לְכִדְתָנָא	-	-	für die Lehre des Tanna	e	-
-לְכִיסַיְיהוּ	ל/כיס	AR/Ncmpc3mp	ihre Geldbeutel	e	-
+לְכִיסַיְיהוּ	ל/כיס	AR/Ncmpc/Sp3mp	ihre Geldbeutel	e	-
 לְכַהֵן	ל/כהן	HR/Vpc	als Priester zu dienen	e	-
 לְכַפּוֹרֶת	-	-	zur Deckplatte	e	-
 לְלִשְׁכַּת	-	-	zur Kammer von	e	-
 לְמִיכְתַּב	ל/כתב	AR/Vqc	zu schreiben	e	-
+לְמִיכָאֵל	חוה	HVtrmpa	sie werfen sich nieder	e	-
 לְמִיסְבַּר	ל/סבר	AR/Vqc	zu verstehen	e	-
 לְמִיתְּבַהּ	ל/יתב	AR/Vqc/Sp3fs	sie zu geben	e	-
 לְמִנְיָן	-	-	zur Zählung	e	-
@@ -1816,11 +2214,14 @@ word	lemma	morph	gloss	role	subject
 לְמִצְנֶפֶת	-	-	zum Kopfbund	e	-
 לְמִקְטְלֵיהּ	ל/קטל	AR/Vqc/Sp3ms	ihn zu töten	e	-
 לְמִרְמֵא	ל/רמי	AR/Vqc	entgegenzuhalten	e	-
+לְמִרְמַא	-	-	und sie erwerben	e	-
 לְמִשְׁמֶרֶת	ל/משמרת	HR/Ncfsa	zur Aufbewahrung	e	-
 לְמִשְׁפְּחוֹתָיו	ל/משפחה	HR/Ncfpc/Sp3ms	nach seinen Familien	e	-
 לְמֵדִין	-	-	wir lernen	e	-
 לְמֵי	-	-	zum Wasser von	e	-
+לְמֵיזַל	שיבתא	ANp	Schiwta	e	-
 לְמֵימַת	ל/מות	AR/Vqc	zu sterben	e	-
+לְמֵיסַם	ו/עבר	AC/Vqp3mp/Sp3ms	und sie überquerten ihn	e	-
 לְמֵיתֵי	-	-	zu kommen	e	-
 לְמֵיתַב	-	-	sitzen	e	-
 לְמֶעְבְּרֵיהּ	ל/עבר	AR/Vqc/Sp3ms	ihn zu überqueren	e	-
@@ -1832,24 +2233,31 @@ word	lemma	morph	gloss	role	subject
 לְמַעֲרָכָה	-	-	zum Holzstoß	e	-
 לְמַעַן	-	-	damit	e	-
 לְמַעוֹטַהּ	ל/מעט	AR/Vpc/Sp3fs	sie auszuschließen	e	-
+לְמַקְדְּשָׁא	בייא	AT	Wehe	e	-
 לְמַתְנִיתִין	-	-	für unsere Mischna	e	-
 לְמָאנֵיהּ	-	-	seine Kleider	e	-
 לְמׇשְׁחָה	-	-	zur Salbung	e	-
 לְנַטּוֹרֵי	-	-	zu bewachen	e	-
 לְנַסֵּךְ	-	-	als Trankopfer auszugießen	e	-
+לְנַצֵּחַ	-	-	durch das Urteil	e	-
 לְנַרְתֵּק	-	-	zur Hülle	e	-
 לְסִידּוּר	-	-	zum Anordnen	e	-
 לְסַיּוֹעֵיהּ	ל/סייע	AR/Vpc/Sp3ms	ihn zu unterstützen	e	-
 לְסוֹמִין	-	-	für Blinde	e	-
+לְעִינּוּי	-	-	gewarnt	e	-
 לְעֵינָיו	ל/עין	HR/Ncfpc/Sp3ms	vor seinen Augen	e	-
 לְעַכֵּב	ל/עכב	HR/Vpc	unerlässlich zu sein	e	-
 לְעׇזְרֵנִי	ל/עזר	HR/Vqc/Sp1cs	mir zu helfen	e	-
+לְפִירְקָא	חשש	HVqrfsa	sie befürchtet	e	-
 לְפִקּוּחַ	ל/פיקוח	HR/Ncmsc	zur Rettung von	e	-
 לְפַטֵּם	ל/פטם	HR/Vpc	zu mischen	e	-
+לְפַיְּיסוֹ	ל/פיס	HR/Vpc/Sp3ms	ihn zu versöhnen	e	-
+לְפַיּוֹסֵי	ל/פיס	AR/Vpc	zu versöhnen	e	-
 לְפָז	-	-	zu Feingold	e	-
+לְצִדְדֵיהֶן	-	-	die Akazien	e	-
 לְצִיּוֹן	-	-	nach Zion	e	-
 לְצֵירוּף	ל/צירוף	HR/Ncmsa	zum Härten	e	-
-לְקִטְמֵיהּ	ל/קטם	AR/Ncmsc3ms	zu seiner Asche	e	-
+לְקִטְמֵיהּ	ל/קטם	AR/Ncmsc/Sp3ms	zu seiner Asche	e	-
 לְקִיּוּם	-	-	zur Aufbewahrung	e	-
 לְקִיחָה	-	-	Nehmen	e	-
 לְקִמְחִית	ל/קמחית	HR/Np	der Kimchit	e	-
@@ -1861,10 +2269,14 @@ word	lemma	morph	gloss	role	subject
 לְרִיבּוּי	-	-	zur Einkleidung	e	-
 לְשִׁילֹה	ל/שילה	HR/Np	nach Schilo	e	-
 לְשֶׁאֵינָן	-	-	für solche, die nicht	e	-
+לְשַׁד	-	-	und Perlen	e	-
 לְשַׁטּוֹחֵי	ל/שטח	AR/Vpc	auszubreiten	e	-
+לְשַׁיָּיטָא	שחה	HVqp3cp	sie schwammen	e	-
 לְשַׁכְנְצִיב	ל/שכנציב	AR/Np	nach Schechanziv	e	-
 לְשַׁפְשֵׁף	ל/שפשף	HR/Vpc	abzureiben	e	-
 לְשָׁכוֹת	-	-	Kammern	e	-
+לְשָׁרֵת	-	-	und für immer	e	-
+לְשׁוֹנֵךְ	-	-	vor Durst	e	-
 לְשׁוּם	-	-	zum Zweck	e	-
 לְשׂוֹנְאֵיהֶן	ל/שונא	HR/Ncmpc/Sp3fp	ihren Feinden	e	-
 לְתִימּוּר	-	-	zur Lichtsäule	e	-
@@ -1875,24 +2287,31 @@ word	lemma	morph	gloss	role	subject
 לִחֵכָה	לחך	HVpp3fs	sie leckte auf	e	-
 לִטְבִילָתָן	-	-	zu ihrem Tauchbad	e	-
 לִיגְמְרַהּ	גמר	AVqi3ms/Sp3fs	er vollende sie	e	-
+לִידִידוֹ	ד/משהיג	ATr/Np	von Maschhig	e	-
+לִיהוּדִי	ל/אנטיפטרס	HR/Np	bis Antipatris	e	-
 לִיזַלְזְלוּ	זלזל	AVpi3mp	sie sollen geringschätzen	e	-
 לִיכַּוֵּין	כוון	AVpi3ms	er ziele	e	-
 לִימְּדָה	למד	HVpp3fs	sie lehrte	e	-
 לִינָה	-	-	Übernachten	e	-
+לִיסְיַים	-	-	Anziehen von	e	-
 לִיעָרְבִינְהוּ	ערב	AVpi3ms/Sp3mp	er möge sie zusammenfassen	e	-
 לִיפָּסֵל	ל/פסל	HR/VNc	ungültig zu werden	e	-
 לִיקַבְּלוּ	קבל	AVpi3mp	sie sollen empfangen	e	-
 לִירִיחוֹ	ל/יריחו	HR/Np	nach Jericho	e	-
 לִירוּשָׁלַיִם	-	-	nach Jerusalem	e	-
+לִכְנַעַן	ל/כנען	HR/Np	nach Kanaan	e	-
 לִכְשֶׁיָּבוֹאוּ	ל/כ/ש/בוא	HR/R/Tr/Vqi3mp	wenn sie kommen	e	-
 לִלְבִישָׁה	-	-	zum Anziehen	e	-
 לִמְפִיבוֹשֶׁת	-	-	für Mefiboschet	e	-
+לִנְזָקִין	-	-	für Schäden	e	-
 לִנְמֵלָהּ	-	-	zu ihrem Hafen	e	-
 לִסְרוֹנְכֵי	ל/סרונכי	AR/Ncmsa	gegen Halsentzündung	e	-
+לִפְגָמָא	-	-	und „doch“	e	-
 לִפְלָנְיָא	-	-	dem und dem	e	-
 לִפְלוֹנִי	-	-	für Soundso	e	-
 לִפְנַי	-	-	vor mir	e	-
 לִפְנָי	-	-	vor mir	e	-
+לִפְרוֹט	ל/פרט	HR/Vqc	einzeln zu nennen	e	-
 לִקְטוֹרֶת	ל/קטורת	HR/Ncfsa	zum Räucherwerk	e	-
 לִקְרָנוֹת	-	-	zu den Hörnern	e	-
 לִרְדּוֹת	ל/רדה	HR/Vqc	herauszunehmen	e	-
@@ -1903,36 +2322,45 @@ word	lemma	morph	gloss	role	subject
 לִשְׁכָּה	-	-	Kammer	e	-
 לִשְׁכָּתוֹ	-	-	seine Kammer	e	-
 לִשְׁלָם	-	-	zum Frieden	e	-
+לִשְׁמַעְיָה	זקן	HVhi3ms	er wird alt	e	-
 לִשְׂבּוֹעַ	ל/שבע	HR/Vqc	satt zu werden	e	-
 לִשְׂכּוֹר	-	-	mieten	e	-
+לִתְמָנְיָא	-	-	für acht	e	-
 לִתְנוּפָה	-	-	zum Schwingen	e	-
 לֵאכְלַיהּ	ל/אכל	HR/Vqrmpc/Sp3ms	für seine Esser	e	-
+לֵאלָהָא	-	-	Gott	e	-
 לֵידָה	-	-	Geburt	e	-
 לֵיחָרֵב	ל/חרב	HR/VNc	zerstört zu werden	e	-
 לֵיכְלַהּ	אכל	AVqi3ms/Sp3fs	er esse sie	e	-
+לֵילָוָאתָא	-	-	Zettel	e	-
 לֶיעְבֵּיד	עבד	AVqi3ms	er soll machen	e	-
 לַאֲחוֹרֵיהֶם	ל/אחור	HR/Ncmpc/Sp3mp	hinter sie	e	-
 לַאֲחוֹרֵיהֶן	ל/אחור	HR/Ncmpc/Sp3fp	hinter ihnen	e	-
 לַאֲחוֹרֶיךָ	ל/אחור	HR/Ncmpc/Sp2ms	hinter dir	e	-
 לַאֲחוּזָּה	ל/אחוזה	HR/Ncfsa	zum Besitz	e	-
+לַבָּלָה	-	-	der Gealterten	e	-
 לַבֹּקֶר	ל/ה/בוקר	HR/Td/Ncmsa	bis zum Morgen	e	-
 לַבּוֹקֶר	ל/ה/בקר	HR/Td/Ncmsa	am Morgen	e	-
 לַדִּין	-	-	zum Gericht	e	-
 לַהֲדֵי	-	-	gegenüber	e	-
-לַהֲדַיְיהוּ	ל/הדי	AR/R3mp	neben ihnen	e	-
+לַהֲדַיְיהוּ	ל/הדי	AR/R/Sp3mp	neben ihnen	e	-
 לַהֲטָבַת	-	-	zum Herrichten von	e	-
 לַהֲרָמַת	ל/הרמה	HR/Ncfsc	zum Abheben von	e	-
 לַהֲרָמָה	-	-	zum Abheben	e	-
 לַחֲבִיתִּין	-	-	zu den Pfannenkuchen	e	-
 לַחֲבֶרְתַּהּ	ל/חברתא	AR/Ncfsc/Sp3fs	zu ihrer Gefährtin	e	-
 לַחֲדָא	-	-	zu einer	e	-
+לַחֲנוּתָא	-	-	zum Laden	e	-
 לַחֲפִינָה	-	-	zum Schöpfen	e	-
 לַחוֹדֶשׁ	ל/ה/חדש	HR/Td/Ncmsa	des Monats	e	-
 לַחוֹל	-	-	zum profanen Bereich	e	-
+לַטּוֹבִים	תרז	HVhrmpa	sie entleeren sich	e	-
+לַכְּרוּבִים	-	-	und für die Guten	e	-
 לַכֶּבֶשׂ	ל/ה/כבש	HR/Td/Ncmsa	zum Lamm	e	-
 לַלְוִיִּם	-	-	zu den Leviten	e	-
 לַלִּשְׁכָּה	-	-	zur Kammer	e	-
 לַלֵּצִים	-	-	den Spöttern	e	-
+לַמְּדִינָה	-	-	Decken	e	-
 לַמְנַצֵּחַ	-	-	dem Chorleiter	e	-
 לַמִּכְנָסַיִם	-	-	zu den Beinkleidern	e	-
 לַמֵּצַח	ל/ה/מצח	HR/Td/Ncmsa	an die Stirn	e	-
@@ -1955,6 +2383,7 @@ word	lemma	morph	gloss	role	subject
 לַשֵּׁם	ל/ה/שם	HR/Td/Ncmsa	für den Namen	e	-
 לַשֶּׁלֶג	-	-	zum Schnee	e	-
 לַשָּׁמֶשׁ	ל/ה/שמש	HR/Td/Ncmsa	zur Sonne	e	-
+לָאַחֲרוֹן	-	-	zur Erzählung	e	-
 לָאיֵי	לאיי	AT	doch gewiss	e	-
 לָהֶם	-	-	ihnen	e	-
 לָהּ	-	-	ihr	e	-
@@ -1962,8 +2391,11 @@ word	lemma	morph	gloss	role	subject
 לָךְ	-	-	dir	e	-
 לָמוֹ	-	-	ihnen	e	-
 לָנֶצַח	ל/נצח	HR/Ncmsa	für immer	e	-
+לָסוּד	-	-	der Hirte	e	-
 לָעֲזָרָה	-	-	zum Vorhof	e	-
+לָעָב	-	-	bis zur Wolke	e	-
 לָפֶה	ל/ה/פה	HR/Td/Ncmsa	zum Mund	e	-
+לָקוּתֵיהּ	פצל	AVirfsa	sie spaltet sich	e	-
 לוֹג	-	-	Log, Hohlmaß	e	-
 לוֹגָא	לוגא	HNp	Loga	e	-
 לוֹט	לוט	HNp	Lot	e	-
@@ -1979,20 +2411,28 @@ word	lemma	morph	gloss	role	subject
 מְבוֹרָץ	-	-	überstehend	e	-
 מְבוּשֶּׂמֶת	בשם	HVPrfsa	parfümiert	e	-
 מְגִילַּת	מגילה	HNcfsc	Schriftrolle von	e	-
+מְגַבֵּב	-	-	der Modait	e	-
 מְגַלְּלִין	גלל	HVprmpa	sie rollen	e	-
+מְגַלֵּינָא	גלי	AVprmsa	ich offenbare	e	1cs
+מְגַלֵּית	גלי	AVpp2fs	du offenbarst	e	-
 מְגָדִים	-	-	köstliche Früchte	e	-
 מְגָרֵשׁ	גרש	HVprmsa	er scheidet	e	-
 מְגוּרֵי	מגור	HNcmpc	der Gewalt Preisgegebene	e	-
+מְדִיחָה	-	-	von „wenn“	e	-
 מְדִינוֹת	-	-	Provinzen	e	-
 מְדַמֵּינַן	דמי	AVprmpa	wir vergleichen	e	1cp
 מְהַדְּרִינַן	הדר	AVprmpa	wir suchen	e	1cp
 מְהוּגָּן	-	-	würdig	e	-
+מְחִילַת	-	-	Makel	e	-
+מְחִיר	-	-	verabscheut	e	-
+מְחֵיק	ל/רמי	AR/Vqc	aufzuerlegen	e	-
 מְחַמִּין	-	-	erwärmen	e	-
 מְחַנְּכִין	חנך	HVprmpa	sie weihen ein	e	-
 מְחַנַּכְתָּן	חנך	HVprfsa/Sp3fp	sie weiht sie ein	e	-
 מְחַנַּכְתּוֹ	חנך	HVprfsa/Sp3ms	sie weiht ihn ein	e	-
 מְחֻסְפָּס	חספס	HVPrmsa	schuppig	e	-
 מְחוֹקְקִי	חוקק	HNcmsc/Sp1cs	mein Gesetzgeber	e	-
+מְחוּסְפָּס	-	-	und Tau	e	-
 מְחוּקוֹת	-	-	abgestrichen	e	-
 מְטִיבִין	יטב	HVhrmpa	sie richten her	e	-
 מְטַמְטֶמֶת	טמטם	HVprfsa	sie stumpft ab	e	-
@@ -2002,6 +2442,7 @@ word	lemma	morph	gloss	role	subject
 מְיֻשָּׁר	-	-	ausgerichtet	e	-
 מְיוּמָּן	-	-	der Tüchtigste	e	-
 מְכַוְּונִי	כוון	AVprmpa	sie richten aus	e	-
+מְכַוְּונִים	-	-	aus dem Gebiet von	e	-
 מְכַפְּרִי	כפר	AVprmpa	sie sühnen	e	-
 מְלִיקַת	-	-	Abkneifen des Genicks von	e	-
 מְלִיקָה	-	-	Abkneifen des Nackens	e	-
@@ -2012,7 +2453,10 @@ word	lemma	morph	gloss	role	subject
 מְמוּצָּע	מצע	HVPrmsa	in der Mitte	e	-
 מְנַָא	-	-	woher	e	-
 מְנַסְּכִין	נסך	HVprmpa	sie gießen aus	e	-
+מְנַצַּחַת	-	-	einem Juden	e	-
+מְנַקֶּה	נקה	HVprmsa	er spricht frei	e	-
 מְנַשֶּׁבֶת	נשב	HVprfsa	sie weht	e	-
+מְנַתְּחָן	-	-	Schwägerin	e	-
 מְסַיְּימָא	סיים	AVprfsa	sie endet	e	-
 מְסַיְּיעִין	סייע	HVprmpa	sie helfen	e	-
 מְסַיְּיעֵנִי	סייע	HVprmsa/Sp1cs	er hilft mir	e	-
@@ -2021,44 +2465,61 @@ word	lemma	morph	gloss	role	subject
 מְסַמָּא	סמא	HVprfsa	ich blende	e	-
 מְסָאנֵי	מסנא	ANcmpa	Schuhe	e	-
 מְסָרוֹ	מסר	HVqp3ms/Sp3ms	er übergab ihn	e	-
+מְעִיל	ל/שמעיה	HR/Np	zu Schemaja	e	-
 מְעַוֵּל	עול	HVprmsa	der Unrecht tut	e	-
 מְעַיֵּיל	-	-	bringt hinein	e	-
 מְעַכְּבִי	עכב	AVprmpa	sie hindern	e	-
 מְעוֹרִים	-	-	umschlungen	e	-
 מְעוֹרָבִין	-	-	vermischt	e	-
+מְפִיגָן	-	-	und ein Pflock	e	-
 מְפַזְּרָהּ	פזר	HVprmsa/Sp3fs	er verstreut sie	e	-
 מְפַיְּיסִין	פיס	HVprmpa	sie losen	e	-
 מְפַיְּסִין	פיס	HVprmpa	sie losen	e	-
+מְפַכִּין	-	-	vom Rudern	e	-
 מְפַרְסְמוֹ	פרסם	HVprmsa/Sp3ms	er macht es bekannt	e	-
 מְפַרְפֵּר	פרפר	HVprmsa	er zuckt	e	-
+מְפוּרְסָם	-	-	bekannt	e	-
 מְצִיעֲתָא	-	-	die mittlere	e	-
+מְצִיצִין	-	-	der senkt	e	-
 מְצַדְּדִין	צדד	HVprmpa	sie wenden sich seitwärts	e	-
 מְצַדֵּד	צדד	HVprmsa	er wendet sich seitwärts	e	-
 מְצָאוּהוּ	מצא	HVqp3cp/Sp3ms	sie fanden ihn	e	-
 מְצָרֵף	-	-	hält unmittelbar daran	e	-
 מְצֻוִּוין	-	-	verpflichtet	e	-
 מְצוֹרָע	-	-	Aussätziger	e	-
+מְצוּדָה	-	-	Fangnetz	e	-
 מְצוּקֵי	-	-	Pfeiler von	e	-
 מְקַבְּלוּהּ	קבל	AVpp3mp/Sp3ms	sie nahmen ihn an	e	-
+מְקַבֶּרֶת	קבר	HVprfsa	sie begräbt	e	-
+מְקַרְקְרִין	-	-	und der Furchtbare	e	-
 מְקָרְעִין	קרע	HVprmpa	sie zerreißen	e	-
 מְקוּלְקָלִין	-	-	in Unordnung	e	-
 מְרַחֲמִי	רחם	AVprmpa	sie erbarmen sich	e	-
 מְרַצֶּה	-	-	erwirkt Annahme	e	-
+מְרוֹק	-	-	tilge	e	-
 מְשַׁדַּלְתּוֹ	שדל	HVprfsa/Sp3ms	sie umwirbt ihn	e	-
 מְשַׁוֵּית	-	-	du machst	e	-
 מְשַׁלְּחוֹ	שלח	HVprmsa/Sp3ms	er schickt ihn fort	e	-
+מְשַׁמְּמוֹ	-	-	du wirst arm	e	-
 מְשַׁנֶּה	שנה	HVprmsa	er ändert	e	-
 מְשַׁקְּעָא	שקע	AVarfsa	sie versenkt	e	-
+מְשַׂבְּעָא	-	-	auf das Maß	e	-
 מְשַׂמְּחֵי	שמח	HVprmpc	erfreuend	e	-
 מְשׁוּבָתָם	משובה	HNcfsc/Sp3mp	ihre Abkehr	e	-
 מְשׁוּבוֹתֵיכֶם	משובה	HNcfpc/Sp2mp	eure Abkehr	e	-
+מְשׁוּחַ	-	-	geläutert	e	-
 מְשׁוּנָּה	-	-	ungewöhnlich	e	-
+מְשׁוּפָּךְ	-	-	und Beine	e	-
 מְשׁוּקָּדִים	-	-	mandelförmig	e	-
 מְתִיקָה	-	-	Süßigkeit	e	-
+מְתַקַּנְתָּא	ל/ישע	HR/VNc	gerettet zu werden	e	-
 מִבְּזֶבַח	מן/ב/זבח	HR/R/Ncmsa	aus „beim Schlachtopfer“	e	-
 מִבְּלִי	-	-	ohne	e	-
 מִבִּתְמוּרָה	-	-	aus „bei Ersatz“	e	-
+מִבֵּירֵי	-	-	Fischlake	e	-
 מִגְדְּלָאָה	מגדלאה	ANp	Migdala'a	e	-
+מִגְדַּל	-	-	der Platz	e	-
+מִגְרָר	אחז	AVqp3ms/Sp3ms	er packte ihn	e	-
 מִגִּבְעוֹן	מן/גבעון	HR/Np	aus Gibeon	e	-
 מִדְּאִיצְטְרִיךְ	מן/ד/צרך	AR/Tr/Vip3ms	daraus, dass es nötig war	e	-
 מִדְּאַפְּקֵיהּ	מן/ד/נפק	AR/Tr/Vap3ms/Sp3ms	daraus, dass er ihn ausnahm	e	-
@@ -2075,7 +2536,7 @@ word	lemma	morph	gloss	role	subject
 מִדְּתָנֵי	מן/ד/תני	AR/Tr/Vqrmsa	daraus, dass er lehrt	e	-
 מִדְבָּרִית	-	-	aus der Wüstenzeit	e	-
 מִדְיָן	מדין	HNp	Midian	e	-
-מִדִּידְהוּ	מן/דיד	AR/R3mp	von ihrem eigenen	e	-
+מִדִּידְהוּ	מן/דיד	AR/R/Sp3mp	von ihrem eigenen	e	-
 מִדִּשְׁמוּאֵל	מן/ד/שמואל	AR/Tr/Np	aus Samuels Aussage	e	-
 מִדָּרוֹם	-	-	von Süden	e	-
 מִדּוֹ	מד	HNcmsc/Sp3ms	sein Gewand	e	-
@@ -2089,22 +2550,27 @@ word	lemma	morph	gloss	role	subject
 מִזּוֹקֶן	מן/זקן	HR/Ncmsa	vom Alter	e	-
 מִחוּץ	-	-	außerhalb	e	-
 מִטְרוֹת	-	-	Regengüsse	e	-
+מִטִּיבּוּרוֹ	-	-	von seinem Nabel	e	-
+מִטַּבָּחָא	-	-	vom Fleischer	e	-
 מִטַּמְּאִין	טמא	HVtrmpa	sie werden unrein	e	-
 מִטּוּמְטוּם	-	-	vom Tumtum	e	-
 מִיַּקִּירֵי	-	-	von den Vornehmen	e	-
+מִיָּחֵף	-	-	und Gerte	e	-
 מִיבְּעִית	בעת	AVirmsa	er erschrickt	e	-
 מִיבַּדַּר	בדר	AVirmsa	er wird zerstreut	e	-
 מִיגְנֵא	גני	AVqc	schlafen	e	-
 מִיגָּרְשָׁא	גרש	AVirfsa	sie wird geschieden	e	-
+מִיגָּרֵי	-	-	um die Hälfte	e	-
 מִידְחֵא	-	-	verdrängt werden	e	-
 מִידָּתָהּ	-	-	ihr Maß	e	-
 מִיחְזֵא	-	-	erscheinen	e	-
 מִיחֲזֵי	חזי	AVic	erscheinen	e	-
 מִיחַיְּיבָא	-	-	ist verpflichtet	e	-
+מִיחַסְּרָא	-	-	in Geldsachen	e	-
 מִיטְּרִיד	טרד	AVirmsa	er ist beschäftigt	e	-
 מִיכַּסֵּי	כסי	AVirmsa	er entschwindet	e	-
 מִיכָאֵל	מיכאל	HNp	Michael	e	-
-מִינַּיהּ	מן	AR3fs	von ihr	e	-
+מִינַּיהּ	מן	AR/Sp3fs	von ihr	e	-
 מִינַּכְרָא	נכר	AVirfsa	sie ist erkennbar	e	-
 מִיעֵט	מעט	HVpp3ms	er schränkte ein	e	-
 מִיעָרַב	ערב	AVirmsa	er wird verwechselt	e	-
@@ -2112,10 +2578,13 @@ word	lemma	morph	gloss	role	subject
 מִיעוּטֵי	מעט	AVpc	ausschließen	e	-
 מִיפְּטַר	פטר	AVic	befreit werden	e	-
 מִיפְלַג	פלג	AVqc	teilen	e	-
+מִיפַּצְלָא	-	-	gezwirnt	e	-
+מִיקְּרֵי	-	-	mit ihrer Schale	e	-
 מִיקְּרוּ	קרי	AVirmpa	sie kommen zufällig dazu	e	-
 מִירְצוּ	רצי	AVarmpa	sie bewirken Annahme	e	-
 מִירוּשָׁלַיִם	-	-	aus Jerusalem	e	-
 מִישְׁתַּעֵי	שעי	AVirmsa	er spricht	e	-
+מִיתְּצַר	יצר	AVirmsa	er wird gebildet	e	-
 מִכְּלֵיהֶן	מן/כלי	HR/Ncmpc/Sp3fp	von ihren Geräten	e	-
 מִכְּלָלָהּ	-	-	aus ihrer allgemeinen Regel	e	-
 מִכְּרֵיסוֹ	מן/כרס	HR/Ncfsc/Sp3ms	aus seinem Bauch	e	-
@@ -2124,41 +2593,57 @@ word	lemma	morph	gloss	role	subject
 מִכְנְסֵי	-	-	Beinkleider von	e	-
 מִכְנָסַיִם	-	-	Beinkleider	e	-
 מִכְרוּ	מכר	HVqv2mp	verkauft	e	-
+מִכְתָּב	-	-	des Vogels	e	-
 מִכִּלְאַיִם	-	-	vom Mischverbot	e	-
 מִכַּהֵן	-	-	vom Priesterdienst	e	-
 מִכַּפֵּר	מן/כפר	HR/Vpc	vom Entsühnen	e	-
+מִלְּבַד	-	-	wie die Tosefta	e	-
 מִלְמַעְלָה	-	-	von oben	e	-
 מִלְמָעְלָה	מן/ל/מעלה	HR/R/D	von oben	e	-
+מִלִּמְנוֹת	-	-	vom Zählen	e	-
 מִלִּשְׁכַּת	-	-	von der Kammer	e	-
 מִלּוּאִים	-	-	Einsetzung	e	-
+מִמְּדִינַת	-	-	zu ihren Seiten	e	-
 מִמְּלוֹא	-	-	von der Fülle	e	-
-מִמְּצִיעֲתֵיהּ	מן/מציעה	AR/Ncfsc3ms	aus seiner Mitte	e	-
+מִמְּצִיעֲתֵיהּ	מן/מציעה	AR/Ncfsc/Sp3ms	aus seiner Mitte	e	-
 מִמִּלּוּאִים	-	-	von der Einsetzung	e	-
+מִמִּשְׁפָּחָה	-	-	aus einer Familie	e	-
 מִמֵּיקַם	מן/קום	AR/Vqc	als aufzustehen	e	-
 מִמֶּרְכַּבְתּוֹ	מן/מרכבה	HR/Ncfsc/Sp3ms	von seinem Wagen	e	-
+מִמַּזְּיֵיא	-	-	Jungtier	e	-
 מִמַּעֲמַקֵּי	מן/מעמק	HR/Ncmpc	aus den Tiefen von	e	-
 מִמַּעֲרָכָה	-	-	vom Holzstoß	e	-
 מִמַּעֲשֵׂיהֶם	מן/מעשה	HR/Ncmpc/Sp3mp	von ihren Taten	e	-
 מִמָּאתַיִם	-	-	von zweihundert	e	-
+מִמָּעַל	-	-	und Schleusen von	e	-
+מִנְּעִילַת	ענתות	HNp	Anatot	e	-
 מִנְיָינָא	-	-	Anzahl	e	-
 מִנְיָן	-	-	Anzahl	e	-
 מִסְתַּבֵּר	סבר	AVirmsa	es leuchtet ein	e	-
+מִסְתַּכַּן	סכן	HVtrmsa	er gerät in Gefahr	e	-
+מִסּוּסְיָא	-	-	verhüllt	e	-
 מִפְּנִימָה	-	-	von innen	e	-
+מִפְּצִיל	פצל	AVic	sich spalten	e	-
 מִפְּרִישַׁת	מן/פרישה	HR/Ncfsc	von der Absonderung	e	-
+מִפְתַּן	-	-	aus Sepphoris	e	-
 מִפִּיגּוּל	-	-	vom verworfenen Opfer	e	-
 מִפַּר	-	-	vom Stier	e	-
 מִפָּר	-	-	vom Stier	e	-
 מִפָּרוֹכֶת	מן/פרכת	HR/Ncfsa	vom Vorhang	e	-
-מִצְוְתֵיהּ	מצוה	ANcfsc3ms	sein Gebot	e	-
+מִצְוְתֵיהּ	מצוה	ANcfsc/Sp3ms	sein Gebot	e	-
 מִצְוֹתַי	מצוה	HNcfpc/Sp1cs	meine Gebote	e	-
 מִצְחוֹ	-	-	seine Stirn	e	-
+מִצְטְרִיכְנָא	צרך	AVirmsa	ich benötige	e	1cs
 מִצְטַנֵּן	צנן	HVtrmsa	er kühlt sich	e	-
+מִצְטַעֲרִין	-	-	es wurde gegeben	e	-
 מִצְנֶפֶת	-	-	Kopfbund	e	-
 מִצְרָיִם	-	-	Ägypten	e	-
 מִצִּיפּוּנָא	-	-	von Norden	e	-
+מִצִּמְאָה	-	-	abgetragen	e	-
 מִצָּפוֹן	מן/צפון	HR/Ncmsa	von Norden	e	-
 מִקְּטַר	קטר	AVqc	räuchern	e	-
-מִקְצָתַיְיהוּ	מקצת	ANcfsc3mp	ein Teil von ihnen	e	-
+מִקְטַרְתּוֹ	דניאל	HNp	Daniel	e	-
+מִקְצָתַיְיהוּ	מקצת	ANcfsc/Sp3mp	ein Teil von ihnen	e	-
 מִקַּיְיטָא	-	-	als der Sommer	e	-
 מִקַּיְימָא	קום	AVirfsa	sie wird erfüllt	e	-
 מִקּוּמְצוֹ	מן/קמץ	HR/Ncmsc/Sp3ms	von seiner Handvoll	e	-
@@ -2172,7 +2657,9 @@ word	lemma	morph	gloss	role	subject
 מִשְׁרָא	-	-	erlauben	e	-
 מִשְׁתְּכַח	שכח	AVirmsa	findet sich	e	-
 מִשְׁתְּפִיךְ	שפך	AVirmsa	wird vergossen	e	-
+מִשְׁתַּחֲוִים	-	-	Bild	e	-
 מִשְׁתַּחֲוִין	חוה	HVtrmpa	sie werfen sich nieder	e	-
+מִשְׁתַּעְבְּדִים	קרקר	HVprmpa	sie lärmen	e	-
 מִשִּׁימְשָׁא	-	-	als die Sonne	e	-
 מִשֶּׁהִגְרִיל	-	-	seit er loste	e	-
 מִשֶּׁלְּךָ	-	-	aus deinem Besitz	e	-
@@ -2181,8 +2668,11 @@ word	lemma	morph	gloss	role	subject
 מִשֶּׁתֶּחְשַׁךְ	מ/ש/חשך	HR/Tr/Vqi3fs	ab Einbruch der Dunkelheit	e	-
 מִשֶּׂה	מן/שה	HR/Ncmsa	vom Lamm	e	-
 מִשָּׁמַיִם	-	-	vom Himmel	e	-
+מִשּׁוּט	-	-	und Schiff	e	-
 מִשּׁוּלָיו	מן/שול	HR/Ncmpc/Sp3ms	von seinem Saum	e	-
 מִשּׂוֹנְאֵיהֶן	מן/שונא	HR/Ncmpc/Sp3fp	von ihren Feinden	e	-
+מִתְאַהֵב	אהב	HVtrmsa	er wird geliebt	e	-
+מִתְבַּיְּישִׁין	בוש	HVtrmpa	sie schämen sich	e	-
 מִתְבַּסְּמִין	בשם	HVtrmpa	sie parfümieren sich	e	-
 מִתְוַדֶּה	ידה	HVtrmsa	er bekennt	e	-
 מִתְחַדְּשׁוֹת	חדש	HVtrfpa	sie erneuern sich	e	-
@@ -2191,6 +2681,8 @@ word	lemma	morph	gloss	role	subject
 מִתְכַּפְּרִים	כפר	HVtrmpa	sie werden entsühnt	e	-
 מִתְעַיֵּיל	עלל	AVirmsa	er wird hineingebracht	e	-
 מִתְעַפֶּשֶׁת	עפש	HVtrfsa	sie schimmelt	e	-
+מִתְפַּיֵּיס	פיס	HVtrmsa	er lässt sich versöhnen	e	-
+מִתְפָּרְקִין	ו/בוא	HC/VHp3ms	und er werde gebracht	e	-
 מִתַּמֵּר	תמר	HVtrmsa	es steigt auf	e	-
 מִתּוֹקַם	קום	AVirmsa	wird bezogen	e	-
 מִ״בִּגְדֵי	-	-	aus „Kleider von“	e	-
@@ -2202,9 +2694,11 @@ word	lemma	morph	gloss	role	subject
 מִ״וְּכֵן	מן/ו/כן	HR/C/D	aus „und ebenso“	e	-
 מִ״וְּשָׂרַף	מן/ו/שרף	HR/C/Vqp3ms	aus „und er verbrenne“	e	-
 מִ״ומִּבְחַר	מן/ו/מבחר	HR/C/Ncmsc	aus „und das Beste von“	e	-
+מִ״מִּבְחַר	ו/מן	AC/R/Sp3mp	und von ihnen	e	-
 מִ״מֵּצַח	מן/מצח	HR/Ncmsa	von Stirn	e	-
 מִ״צִּוָּה	מן/צוה	HR/Vpp3ms	aus „gebot“	e	-
 מֵאֲלֶכְּסַנְדְּרִיָּא	מן/אלכסנדריא	HR/Np	aus Alexandria	e	-
+מֵאֲלֶכְּסַנְדְּרוֹס	גרזים	HNp	Garizim	e	-
 מֵאֶמְצָעִיתוֹ	-	-	von seiner Mitte	e	-
 מֵאֶתְמוֹל	מ/אתמול	HR/D	vom Vortag	e	-
 מֵאַבְנֵט	מן/אבנט	HR/Ncmsa	vom Gürtel	e	-
@@ -2212,7 +2706,8 @@ word	lemma	morph	gloss	role	subject
 מֵאַבָּרַאי	מן/בראי	AR/D	von außen	e	-
 מֵאַחֲרוֹן	מן/אחרון	HR/Aamsa	vom letzten	e	-
 מֵאַיִן	-	-	woher	e	-
-מֵאַרְעֲהוֹן	מן/ארע	AR/Ncfsc3mp	aus ihrem Land	e	-
+מֵאַרְעֲהוֹן	מן/ארע	AR/Ncfsc/Sp3mp	aus ihrem Land	e	-
+מֵאַשְׁפּוֹת	-	-	vom Misthaufen	e	-
 מֵאוֹפִיר	מן/אופיר	HR/Np	aus Ofir	e	-
 מֵאוֹתָהּ	-	-	von derselben	e	-
 מֵהֲכִי	-	-	daraus	e	-
@@ -2222,17 +2717,24 @@ word	lemma	morph	gloss	role	subject
 מֵהֶפְקֵירָא	-	-	aus herrenlosem Gut	e	-
 מֵהַפָּר	-	-	vom Stier	e	-
 מֵהָךְ	מן/הך	AR/Pdxfs	von dieser	e	-
+מֵהָכִי	-	-	Schluck	e	-
+מֵזִיד	-	-	er handelt vorsätzlich	e	-
 מֵחֲבִיתִּין	-	-	als die Pfannenkuchen	e	-
 מֵחַדְתָּא	-	-	als Neues	e	-
-מֵחַיּוּתֵהּ	מן/חיות	AR/Ncfsc3ms	von seiner Lebenszeit	e	-
+מֵחַיּוּתֵהּ	מן/חיות	AR/Ncfsc/Sp3ms	von seiner Lebenszeit	e	-
+מֵחֹשֶׁן	-	-	und Purpur	e	-
 מֵחוֹל	-	-	vom Profanen	e	-
 מֵחוֹרֵב	מן/חורב	HR/Np	vom Horeb	e	-
 מֵטִיב	יטב	HVhrmsa	er richtet her	e	-
+מֵיכָל	-	-	der Helfer	e	-
 מֵינַם	-	-	schlafen	e	-
 מֵיסָר	-	-	verbieten	e	-
+מֵיקָם	-	-	aufstehen	e	-
 מֵסַב	-	-	ringsum	e	-
 מֵעֲנִיּוּתוֹ	מן/עניות	HR/Ncfsc/Sp3ms	aus seiner Armut	e	-
 מֵעֲפַר	-	-	vom Staub von	e	-
+מֵעִינּוּי	-	-	die gilt	e	-
+מֵעִם	-	-	von bei	e	-
 מֵעִמּוֹ	-	-	von ihm	e	-
 מֵעִנְיָנָא	-	-	aus dem Zusammenhang	e	-
 מֵעִנּוּי	מן/עינוי	HR/Ncmsa	von der Kasteiung	e	-
@@ -2242,6 +2744,7 @@ word	lemma	morph	gloss	role	subject
 מֵרִשְׁעָתוֹ	מן/רשעה	HR/Ncfsc/Sp3ms	von seiner Bosheit	e	-
 מֵרָחֶם	מן/רחם	HR/Ncmsa	vom Mutterleib	e	-
 מֵרוֹצֵחַ	-	-	vom Mörder	e	-
+מֵ״אִישׁ	ש/תפח	HTr/Vqi3fs	dass sie aufschwillt	e	-
 מֵ״אִם	מן/אם	HR/C	aus „wenn“	e	-
 מֵ״עַל	-	-	aus „auf“	e	-
 מֶה	-	-	was	e	-
@@ -2255,6 +2758,7 @@ word	lemma	morph	gloss	role	subject
 מַהְדְּרִינַן	הדר	AVprmpa	wir bringen zurück	e	1cp
 מַהֲלַךְ	-	-	Wegstrecke	e	-
 מַהֲלַלְאֵל	-	-	Mahalalel	e	-
+מַזְמִין	אתי	AVarmpa	sie bringen	e	-
 מַזִּין	-	-	sprengen	e	-
 מַחְלוֹקֶת	-	-	Meinungsverschiedenheit	e	-
 מַחְרִימִין	-	-	bannen	e	-
@@ -2265,12 +2769,16 @@ word	lemma	morph	gloss	role	subject
 מַטְרְקָא	-	-	Geißel	e	-
 מַטְרִיחַ	טרח	HVhrmsa	er belästigt	e	-
 מַיְירֵי	-	-	handelt davon	e	-
+מַיְיתִין	ו/מחה	HC/Vqp3fs	und sie wischte ab	e	-
 מַיְיתִינַן	אתי	AVarmpa	bringen wir	e	1cp
 מַכְשִׁילָן	כשל	HVhrmsa/Sp3fp	er bringt sie zu Fall	e	-
+מַכּוֹכֵי	-	-	niedrig machen	e	-
 מַלְבּוּשׁ	-	-	Kleidungsstück	e	-
 מַלְכוּ	-	-	Königreich	e	-
 מַמְזֵרוּת	-	-	unzulässige Abstammung	e	-
 מַמְלַכְתּוֹ	-	-	sein Reich	e	-
+מַמָּשָׁא	-	-	Substanz	e	-
+מַמָּשָׁן	-	-	die Melonen	e	-
 מַסְּיָא	-	-	heilend	e	-
 מַסְּקִי	-	-	erzeugen	e	-
 מַסְּקִינַן	סלק	AVarmpa	wir führen an	e	1cp
@@ -2279,6 +2787,7 @@ word	lemma	morph	gloss	role	subject
 מַסְרוּהוּ	מסר	HVqp3cp/Sp3ms	sie übergaben ihn	e	-
 מַסִּיקִין	-	-	heizen	e	-
 מַסֵּכָה	-	-	Gussbild	e	-
+מַעְיְנוֹת	-	-	in Bergen	e	-
 מַעְיָן	-	-	Quelle	e	-
 מַעֲדַנֵּי	מעדן	HNcmpc	Delikatessen von	e	-
 מַעֲזִיבָה	-	-	Estrich	e	-
@@ -2297,16 +2806,21 @@ word	lemma	morph	gloss	role	subject
 מַפְרְשִׁינַן	פרש	AVarmpa	wir sondern ab	e	1cp
 מַפְשִׁיטִים	פשט	HVhrmpa	sie entkleiden	e	-
 מַפְשִׁיטִין	פשט	HVhrmpa	sie entkleiden	e	-
+מַפֵּישׁ	פוש	AVarmsa	er vermehrt	e	-
 מַצְרָנְאָה	מצרנא	ANcmsd	Nachbar	e	-
 מַצָּע	-	-	Lager	e	-
+מַצָּעוֹת	-	-	beim Ausbreiten	e	-
 מַקְּשִׁינַן	נקש	AVarmpa	wir vergleichen	e	1cp
 מַקְדְּמִינַן	קדם	AVprmpa	wir ziehen vor	e	1cp
+מַקְנִיט	-	-	Sorge	e	-
 מַקִּיזִין	-	-	lassen zur Ader	e	-
 מַקֵּישׁ	-	-	setzt gleich	e	-
 מַקֵדוֹנְיָא	מקדוניא	ANp	Makedonien	e	-
 מַרְגֵּישׁ	רגש	HVhrmsa	er spürt	e	-
 מַרְקִיבִין	-	-	verfaulen	e	-
 מַשְׁחֲרִי	שחר	AVarmpa	sie werden dunkel	e	-
+מַשְׁטִיחִין	מטר	HVhw3ms	und er ließ regnen	e	-
+מַשְׁכָּא	-	-	Haut	e	-
 מַשְׁכוּהּ	משך	AVqp3mp/Sp3ms	sie zogen ihn	e	-
 מַשְׁכוּהוּ	משך	HVqp3cp/Sp3ms	sie zogen ihn	e	-
 מַשְׁמָע	-	-	Bedeutung	e	-
@@ -2317,18 +2831,24 @@ word	lemma	morph	gloss	role	subject
 מַתְנִין	תנה	HVhrmpa	sie vereinbaren	e	-
 מַתְנֶה	-	-	stellt eine Bedingung	e	-
 מַתְקִינִין	תקן	HVhrmpa	sie stellen bereit	e	-
+מַתְרִיזִין	בוא	HVhw3ms	und er brachte	e	-
 מָאנֵיהּ	מאנא	ANcmpc/Sp3ms	seine Gefäße	e	-
 מָאתַן	מאה	AAcfda	zweihundert	e	-
 מָגוֹג	מגוג	HNp	Magog	e	-
 מָדַי	-	-	Medien	e	-
+מָטְיָיא	גרי	AVirmsa	er wird gereizt	e	-
 מָטָר	-	-	Regen	e	-
+מָטוּ	מטו	ANcmsa	Verzeihung	e	-
 מָיְיתָא	מות	AVqrfsa	sie stirbt	e	-
 מָיְתָה	מות	AVqp3fs	sie starb	e	-
 מָנִי	-	-	Mani	e	-
 מָסוֹרֶת	-	-	Überlieferung	e	-
 מָצֵינַן	מצי	AVqrmpa	wir können	e	1cp
+מָקוֹר	פכה	HVprmpa	sie sprudeln	e	-
 מָרְדֳּכַי	-	-	Mordechai	e	-
+מָרֵי	-	-	und Mörder	e	-
 מָשִׁיחַ	-	-	Messias	e	-
+מֹאזְנַיִם	ש/נדד	HTr/Vprfpa	die vertreiben	e	-
 מׇרַּת	מרה	HNcfsc	Bitterkeit von	e	-
 מׇשְׁזָר	שזר	HVHrmsa	gezwirnt	e	-
 מׇשְׁחָתָם	משחת	HNcmsc/Sp3mp	ihr Schaden	e	-
@@ -2339,16 +2859,19 @@ word	lemma	morph	gloss	role	subject
 מוֹדִין	-	-	stimmen zu	e	-
 מוֹדֵי	ידי	AVarmsa	stimmt zu	e	-
 מוֹדֵינָא	ידי	AVarmsa	ich gebe zu	e	1cs
+מוֹדָעִי	כוון	HVprmpa	sie richten aus	e	-
 מוֹחֵק	-	-	er streicht ab	e	-
 מוֹנִין	-	-	zählen	e	-
 מוֹעֲלִין	מעל	HVqrmpa	sie veruntreuen Heiliges	e	-
 מוֹקְדָה	-	-	Feuerstelle	e	-
+מוֹקְדוֹן	-	-	Samaritaner	e	-
 מוֹקְמִינַן	קום	AVarmpa	wir setzen an	e	1cp
 מוֹקֵים	קום	AVarmsa	er erklärt	e	-
 מוֹרֵי	ירי	AVarmsa	er weist an	e	-
 מוֹרָאוֹ	מורא	HNcmsc/Sp3ms	seine Furchtbarkeit	e	-
 מוֹתֵיב	יתב	AVarmsa	er wendet ein	e	-
 מוּבְחָר	-	-	auserlesen	e	-
+מוּזְהָר	-	-	bei der Kasteiung	e	-
 מוּכְלָל	-	-	eingeschlossen	e	-
 מוּכְנִי	-	-	Untergestell	e	-
 מוּם	-	-	Makel	e	-
@@ -2358,10 +2881,13 @@ word	lemma	morph	gloss	role	subject
 מוּסְיָא	מוסיא	HNp	Musja	e	-
 מוּפָז	-	-	geläutert	e	-
 מוּצְהֶבֶת	צהב	HVPrfsa	gelb glänzend	e	-
+מוּרְיָיס	-	-	bei trockenem Ingwer	e	-
+מוּשְׁבָּע	-	-	Vollständigkeit	e	-
 נְאוֹת	-	-	Weiden von	e	-
 נְאוֹתוֹת	נאה	HVNrfpa	sie benutzen	e	-
 נְבוּכַדְנֶאצַּר	נבוכדנאצר	HNp	Nebukadnezar	e	-
 נְגַהּ	-	-	es wurde spät	e	-
+נְגוּבִין	ד/שחל	ATr/Vqc	dass es durchsickert	e	-
 נְדָרֶיךָ	נדר	HNcmpc/Sp2ms	deine Gelübde	e	-
 נְהִילַאי	נהילאי	ANp	Nehilai	e	-
 נְהַרְדְּעָא	-	-	Nehardea	e	-
@@ -2371,11 +2897,15 @@ word	lemma	morph	gloss	role	subject
 נְחוּמָא	נחומא	HNp	Nachuma	e	-
 נְטִירָה	-	-	Nachtragen	e	-
 נְטוּיוֹת	-	-	ausgestreckt	e	-
+נְעִילַת	-	-	mit geflochtenen Fasern	e	-
+נְעִילָה	-	-	Schlussgebet	e	-
 נְעַיֵּיל	עלל	AVai1cp	wir bringen hinein	e	-
 נְקִימָה	-	-	Rache	e	-
 נְשִׂיאֵי	-	-	Fürsten von	e	-
 נִאֲצוּ	נאץ	HVpp3cp	sie verachteten	e	-
+נִאוּפִים	-	-	Ehebruch	e	-
 נִבְדֶּקֶת	-	-	wird untersucht	e	-
+נִבְעֵי	-	-	aus Blei	e	-
 נִבְקְעוּ	בקע	HVNp3cp	sie brachen auf	e	-
 נִגְנְזָה	גנז	HVNp3fs	sie wurde verborgen	e	-
 נִגְנַז	גנז	HVNp3ms	er wurde verborgen	e	-
@@ -2388,7 +2918,7 @@ word	lemma	morph	gloss	role	subject
 נִיגַּף	נגף	HVNp3ms	er wurde getroffen	e	-
 נִידְחִין	-	-	werden zurückgestellt	e	-
 נִיהְווֹ	הוי	AVqi3mp	sie seien	e	-
-נִיהֲלַיְהוּ	ניהל	AR3mp	ihnen	e	-
+נִיהֲלַיְהוּ	ניהל	AR/Sp3mp	ihnen	e	-
 נִיחַיַּיב	חייב	AVii3ms	er sei verpflichtet	e	-
 נִיחוֹחַ	-	-	Wohlgeruch	e	-
 נִיכַּוֵּין	כוון	AVpi3ms	er richte aus	e	-
@@ -2399,22 +2929,29 @@ word	lemma	morph	gloss	role	subject
 נִיקָנוֹר	ניקנור	HNp	Nikanor	e	-
 נִישְׁתְּרוֹ	שרי	AVii3mp	sie seien erlaubt	e	-
 נִישַׁלַּח	שלח	AVpi1cp	wir schicken	e	-
+נִיתְּנוּ	ה/יצת	HTd/Vhrmsa	der Anzündende	e	-
 נִיתֵּיב	יתב	AVqi3ms	er möge sitzen bleiben	e	-
 נִיתַּוְּוסָן	תוס	AVii3fp	sie werden beschmutzt	e	-
 נִיתַּךְ	נתך	HVNp3ms	es zerschmolz	e	-
+נִיתַּן	-	-	Karcha	e	-
 נִיתָּן	-	-	ist gegeben	e	-
+נִיתּוּחַ	-	-	Flechten	e	-
 נִיתּוּחוֹ	-	-	seine Zerlegung	e	-
+נִכְנַע	-	-	er demütigte sich	e	-
 נִמְנִין	-	-	melden sich an	e	-
 נִמְנָעִין	מנע	HVNrmpa	sie enthalten sich	e	-
 נִמְשְׁלָה	משל	HVNp3fs	sie wurde verglichen	e	-
 נִמְשְׁלוּ	משל	HVNp3cp	sie wurden verglichen	e	-
 נִמְשַׁלְתֶּם	משל	HVNp2mp	ihr wurdet verglichen	e	-
+נִנְוֵה	חקולא	ANp	Chakula	e	-
 נִפְטָרִין	-	-	sie verabschieden sich	e	-
 נִפְרְשׁוּ	פרש	AVqi3mp	sie sollen zurücktreten	e	-
 נִפְתָּחוּ	פתח	HVNp3cp	sie öffneten sich	e	-
 נִצְּתוּ	נצת	HVNp3cp	sie verbrannten	e	-
+נִצְטַנְּנוּ	נשא	HVqw3ms	und er hob	e	-
 נִצְטָרַע	צרע	HVtp3ms	er bekam Aussatz	e	-
 נִקְדְּמוּ	-	-	sollen vorangehen	e	-
+נִקְטְלָךְ	קטל	AVqrmsa	ich töte	e	1cs
 נִשְׁפַּךְ	-	-	wurde vergossen	e	-
 נִשְׁפָּךְ	שפך	HVNp3ms	es wurde vergossen	e	-
 נִשְׁפָּכִין	שפך	HVNrmpa	sie werden vergossen	e	-
@@ -2426,11 +2963,13 @@ word	lemma	morph	gloss	role	subject
 נִתְהַבְהֵב	הבהב	HVtp3ms	er wurde angesengt	e	-
 נִתְיַישְּׁבָה	ישב	HVtp3fs	sie beruhigte sich	e	-
 נִתְנַבֵּא	נבא	HVtp3ms	er weissagte	e	-
+נִתְעָב	-	-	Kränze	e	-
 נִתְעָרְבוּ	-	-	wurden vermischt	e	-
 נִתְפַּזְּרוּ	פזר	HVtp3cp	sie zerstreuten sich	e	-
 נִתְפַּזֵּר	פזר	HVtp3ms	es verstreute sich	e	-
 נִתְקַיְּימָה	קום	HVtp3fs	sie erfüllte sich	e	-
 נִתְרְמָה	תרם	HVNp3fs	es wurde entnommen	e	-
+נֵזֶר	-	-	Krone	e	-
 נֵימְרוּ	אמר	AVqi3mp	sie sollen sagen	e	-
 נֵיעוּל	עלל	AVqi1cp	wir treten ein	e	-
 נֵתַח	-	-	Stück	e	-
@@ -2442,6 +2981,7 @@ word	lemma	morph	gloss	role	subject
 נַחְשׁוֹל	-	-	Woge	e	-
 נַחַל	-	-	Bach	e	-
 נַיְיתֵי	אתי	AVai1cp	wir bringen	e	-
+נַמְטָא	ל/יצע	HR/Vhc/Sp3ms	es auszubreiten	e	-
 נַמְתִּיק	-	-	wir versüßen	e	-
 נַעְבְּדִינְהוּ	עבד	AVqi1cp/Sp3mp	wir machen sie	e	-
 נַפְרְשׁוּ	פרש	AVai3mp	sie sollen absondern	e	-
@@ -2456,17 +2996,22 @@ word	lemma	morph	gloss	role	subject
 נָקוֹסָא	נקוסא	HNp	Nakosa	e	-
 נֹאד	-	-	Schlauch	e	-
 נֹכַח	נכח	HR	gegenüber	e	-
+נוֹב	צוץ	HVhrmpa	sie spähen	e	-
+נוֹבֵחַ	-	-	er bellt	e	-
 נוֹקֵם	-	-	rächt	e	-
 נוֹקַשְׁתָּ	יקש	HVNp2ms	du bist verstrickt	e	-
 נוֹרְאוֹתָיו	נוראה	HNcfpc/Sp3ms	seine Wundertaten	e	-
+נוֹרָא	מטי	AVqrfsa	sie erreicht	e	-
 נוּן	-	-	Nun	e	-
 נוּפַר	נופר	ANp	Nippur	e	-
 סְגַן	-	-	Stellvertreter	e	-
 סְגָן	-	-	Stellvertreter	e	-
+סְלָיו	שטח	HVhrmpa	sie breiten aus	e	-
 סְלָתוֹת	-	-	Feinmehle	e	-
 סְמִיכָה	-	-	Handauflegung	e	-
 סְפִינוֹת	-	-	Schiffe	e	-
 סְתָם	-	-	gewöhnlich	e	-
+סִבְרָן	-	-	ihr Wachstum	e	-
 סִדּוּר	-	-	Anordnung	e	-
 סִיּוּטָא	-	-	Traum	e	-
 סִיב	-	-	Faser	e	-
@@ -2477,10 +3022,13 @@ word	lemma	morph	gloss	role	subject
 סִילַק	סילק	ANp	Seleukia	e	-
 סִילּוּק	-	-	Entfernung	e	-
 סִימַאי	-	-	Simai	e	-
-סִימָנֵיהּ	סימן	ANcmsc3ms	sein Zeichen	e	-
+סִימָנֵיהּ	סימן	ANcmsc/Sp3ms	sein Zeichen	e	-
 סִימוֹן	-	-	Simon	e	-
 סִינַי	-	-	Sinai	e	-
+סִיפְרֵי	-	-	beim Würfelspiel	e	-
+סִכּוּיָין	-	-	ihr Überzug	e	-
 סִלּוּקוֹ	-	-	seine Entfernung	e	-
+סֵמֶל	-	-	und eine Wolke von	e	-
 סֶרֶךְ	-	-	Anknüpfung	e	-
 סַבְתָּה	סבתה	HNp	Sabta	e	-
 סַגִּיָא	סגי	AVqrfsa	sie bewegt sich	e	-
@@ -2491,17 +3039,21 @@ word	lemma	morph	gloss	role	subject
 סַלָּא	-	-	Korb	e	-
 סַמְמָנִין	-	-	Arzneien	e	-
 סַמָּנֶיהָ	סממן	HNcmpc/Sp3fs	ihre Bestandteile	e	-
+סַנְדָּלָא	ל/הגרוניא	AR/Np	nach Hagronja	e	-
 סַנְחֵרִיב	-	-	Sanherib	e	-
 סַסְמָגוֹר	ססמגור	ANcmsa	Holzschädling	e	-
 סַקִּיסְתָּן	סקיסתן	ANp	Sakistan	e	-
 סָחֵי	סחי	AVqrmsa	er badet	e	-
+סָכְתִּי	-	-	reine	e	-
 סָנֵינָא	סני	AVqrmsa	ich hasse	e	1cs
 סוֹב	סבב	HVqv2ms	wende dich	e	-
 סוֹד	-	-	Geheimnis	e	-
+סוֹפָהּ	-	-	ihr Ende	e	-
 סוֹרְמַקִי	סורמקי	ANp	Surmaki	e	-
 סוּכַּת	-	-	Hütte von	e	-
 סוּמָּק	-	-	rot	e	-
 סוּסֵיהֶם	סוס	HNcmpc/Sp3mp	ihre Pferde	e	-
+סוּרְחָנִי	-	-	mein Vergehen	e	-
 עֲבִידְתַּיְיהוּ	עבידתא	ANcfsc/Sp3mp	ihre Tätigkeit	e	-
 עֲבֵיד	עבד	AVqv2ms	vollziehe	e	-
 עֲדַת	-	-	Gemeinde von	e	-
@@ -2519,8 +3071,9 @@ word	lemma	morph	gloss	role	subject
 עֲיַיל	עלל	AVqp3ms	er trat ein	e	-
 עֲיַילוּ	עלל	AVqp3mp	sie traten ein	e	-
 עֲיָירוֹת	-	-	Städte	e	-
-עֲלַיהּ	על	AR3fs	auf ihr	e	-
+עֲלַיהּ	על	AR/Sp3fs	auf ihr	e	-
 עֲנָת	ענת	HNp	Anat	e	-
+עֲנָתוֹת	עוי	AVqv2ms	heule	e	-
 עֲצֵבִין	-	-	traurig	e	-
 עֲצֶרֶת	-	-	Schlussfest	e	-
 עֲצַת	-	-	Rat von	e	-
@@ -2548,13 +3101,17 @@ word	lemma	morph	gloss	role	subject
 עִיקּוּר	-	-	Entwurzelung	e	-
 עִכּוּבָא	-	-	Hindernis	e	-
 עִנְיָנָא	-	-	Zusammenhang	e	-
+עִנּוּי	-	-	Koj	e	-
+עִנּוּיִין	צרר	HVqrmpc/Sp1cs	meine Bedränger	e	-
 עִתִּי	עתי	HAamsa	bereitstehend	e	-
 עֵדוֹתֶיךָ	עדות	HNcfpc/Sp2ms	deine Zeugnisse	e	-
 עֵיטָם	-	-	Etam	e	-
 עֵירָה	ערה	HVpp3ms	er goss um	e	-
 עֵקֶב	-	-	weil	e	-
+עֶדְנָה	-	-	Lust	e	-
 עֶדְרוֹ	-	-	seine Herde	e	-
 עֶלְיוֹנִים	-	-	obere	e	-
+עַוִּי	מחק	AVqrmsa	er löscht	e	-
 עַיִּילָא	עלל	AVap3fs	sie brachte hinein	e	-
 עַיֵּיל	-	-	steckt hinein	e	-
 עַמְמִין	-	-	Völker	e	-
@@ -2569,24 +3126,32 @@ word	lemma	morph	gloss	role	subject
 עָשָׁן	-	-	Rauch	e	-
 עׇנְיֵנוּ	עני	HNcmsc/Sp1cp	unser Elend	e	-
 עוֹבְיָהּ	-	-	ihre Dicke	e	-
-עוֹדֶנּוּ	עוד	HD3ms	es ist noch	e	-
+עוֹדֶנּוּ	עוד	HD/Sp3ms	es ist noch	e	-
 עוֹלְבִין	-	-	kränken	e	-
 עוֹלָמִית	-	-	für immer	e	-
 עוֹמֶדֶת	-	-	sie steht	e	-
+עוּגוֹת	-	-	in Löchern	e	-
+עוּזָּא	נוב	HNp	Nob	e	-
 עוּזָּאָה	עוזאה	HNp	Usa'a	e	-
+עוּרְקְמָא	-	-	anzulegen	e	-
+עוּרְקוּמָא	-	-	Quelle	e	-
+פְּגָמָא	-	-	der Dolmetscher	e	-
 פְּחוּתִים	-	-	geringere	e	-
 פְּיָיסוֹת	-	-	Auslosungen	e	-
 פְּלִיגְנָא	פלג	AVqrmsa	ich widerspreche	e	1cs
 פְּלִשְׁתִּים	-	-	Philister	e	-
+פְּלָנְיָא	-	-	Soundso	e	-
 פְּנִים	-	-	nach innen	e	-
 פְּנִימִי	-	-	innerer	e	-
 פְּנֵיהֶן	פנים	HNcmpc/Sp3fp	ihre Gesichter	e	-
 פְּסוּל	-	-	Untauglichkeit	e	-
 פְּסוּלָא	-	-	Ungültigkeit	e	-
 פְּקִיעַ	-	-	Peitsche	e	-
+פְּרִיצִי	זמן	HVhrmsa	er stellt bereit	e	-
 פְּרִישַׁת	-	-	Absonderung von	e	-
 פְּרִישָׁה	-	-	Enthaltsamkeit	e	-
 פְּרִישָׁתוֹ	-	-	seine Absonderung	e	-
+פְּרִישׁוּת	-	-	Hunger	e	-
 פְּרֵידָה	-	-	Mauleselin	e	-
 פְּשִׁיטָה	-	-	Ausziehen	e	-
 פְּתִילָתָא	-	-	Docht	e	-
@@ -2599,11 +3164,17 @@ word	lemma	morph	gloss	role	subject
 פִּינּוֹת	-	-	Ecken	e	-
 פִּיסַּת	-	-	Fläche von	e	-
 פִּירְכָא	-	-	Einwand	e	-
+פִּיתְקָא	ו/גלי	AC/Vap3ms/Sp3mp	und er verbannte sie	e	-
 פִּיתָּן	-	-	ihr Brot	e	-
 פִּלְפְּלִין	-	-	Pfefferkörner	e	-
+פִּלְפַּלְתָּא	-	-	Pfefferkorn	e	-
+פִּסַּת	-	-	Handfläche	e	-
+פִּקּוּדֵי	-	-	Hof	e	-
 פִּקּוּחַ	פיקוח	HNcmsc	Rettung von	e	-
 פִּרְדָּה	-	-	Maultierstute	e	-
 פִּשְׁעֵיהֶם	פשע	HNcmpc/Sp3mp	ihre Vergehen	e	-
+פִיהָ	-	-	die Fische	e	-
+פִשְׁתִּים	פצל	AVirmsa	er spaltet sich	e	-
 פֵּירְשַׁהּ	פרש	AVpp3ms/Sp3fs	er erklärte sie	e	-
 פֵּרְקוּהוּ	פרק	HVpp3cp/Sp3ms	sie befreiten ihn	e	-
 פֶלַח	פלח	HNcmsc	Stück von	e	-
@@ -2626,13 +3197,19 @@ word	lemma	morph	gloss	role	subject
 פָּרֵי	-	-	Frucht	e	-
 פָּרַט	-	-	er führte einzeln auf	e	-
 פָּרַס	פרס	HNp	Persien	e	-
+פָּרֹכֶת	-	-	das Efod	e	-
 פָּרוֹ	-	-	sein Stier	e	-
 פָּרוֹכֶת	פרכת	HNcfsa	Vorhang	e	-
 פָּרוֹכֹת	פרכת	HNcfpa	Vorhänge	e	-
 פָּרוֹכוֹת	-	-	Vorhänge	e	-
 פָּרוֹשֵׁי	פרש	AVpc	erklären	e	-
+פָלֵי	-	-	er spaltet	e	-
+פָרָס	-	-	Schläge von	e	-
 פּוֹדִין	-	-	lösen aus	e	-
 פּוֹנֶה	-	-	er wendet sich	e	-
+פּוֹרֵם	ש/רקם	HTr/Vqrmpa	die sticken	e	-
+פּוֹשְׁטִין	נתן	HVNp3cp	sie wurden gegeben	e	-
+פּוּלְסֵי	-	-	das Schreibzeug	e	-
 פּוּץ	פוץ	AVqv2ms	zupfe	e	-
 פּוּרְסֵי	-	-	Amtsträger	e	-
 פוֹנִים	-	-	sie wenden sich	e	-
@@ -2640,35 +3217,48 @@ word	lemma	morph	gloss	role	subject
 צְפוּפִין	-	-	gedrängt	e	-
 צְרִיכְנָא	-	-	ich brauche	e	-
 צְרָדָא	-	-	Zerada, Baumart	e	-
+צְרוּפָה	-	-	Weisungen von	e	-
 צִוִּיתִיךְ	צוה	HVpp1cs/Sp2fs	ich befahl dir	e	-
 צִוִּיתָנִי	צוה	HVpp2ms/Sp1cs	du befahlst mir	e	-
 צִיּוֹן	-	-	Zion	e	-
+צִיבֵי	ו/תפח	HC/Vqp3ms	und er schwoll an	e	-
 צִינָּתָן	צינה	HNcfsc/Sp3fp	ihre Kälte	e	-
 צִינּוֹרָא	-	-	Speicheltropfen	e	-
 צִיקֵי	-	-	Würzstücke von	e	-
 צִיר	-	-	Türangel	e	-
+צִמְאָה	-	-	deine Zunge	e	-
+צִמּוּקִים	גרר	AVqc	anregen	e	-
 צִנְצֶנֶת	-	-	Krug	e	-
 צִפּוֹרְנָן	צפורן	HNcfsc/Sp3fp	ihr Nagel	e	-
+צִפּוֹרָאָה	-	-	groß	e	-
+צִפּוּיָין	פרק	HVtrmpa	sie lösen sich	e	-
 צֵאתוֹ	יצא	HVqc/Sp3ms	sein Hinausgehen	e	-
 צֵירוּף	-	-	Verbindung	e	-
 צַדּוּקִי	-	-	Sadduzäer	e	-
 צַדּוּקִין	-	-	Sadduzäer	e	-
+צַוָּארָהּ	-	-	Schwelle	e	-
 צַוָּארָן	צואר	HNcmsc/Sp3fp	ihr Hals	e	-
 צַוֹּתוֹ	צוה	HVpc/Sp3ms	sein Gebieten	e	-
 צַיָּידִין	-	-	Jäger	e	-
+צַפְדִּינָא	-	-	Zahnfleischerkrankung	e	-
+צָדִי	ל/נצח	HR/VNc	besiegt zu werden	e	-
+צָיֵיד	-	-	er fängt	e	-
 צָיֵית	-	-	er hört zu	e	-
+צָפִירָא	-	-	Alexandriner	e	-
 צָרָתַהּ	צרה	HNcfsc/Sp3fs	ihre Nebenfrau	e	-
 צֻוֵּיתִי	צוה	HVPp1cs	mir wurde geboten	e	-
 צוֹבְרָהּ	צבר	HVqrmsa/Sp3fs	er häuft sie auf	e	-
 צוֹנֶנֶת	-	-	kalt	e	-
 צוֹפִין	-	-	sie schauen	e	-
+צוֹרְרָי	-	-	Himmel	e	-
 צוֹרַפְתּוֹ	צרף	HVqrfsa/Sp3ms	sie läutert ihn	e	-
 קְדֵירָה	-	-	Kochtopf	e	-
 קְדוֹשֶׁךָ	קדש	HNcmsc/Sp2ms	dein Heiligtum	e	-
-קְדוּשְּׁתֵיהּ	קדושה	ANcfsc3ms	seine Heiligkeit	e	-
+קְדוּשְּׁתֵיהּ	קדושה	ANcfsc/Sp3ms	seine Heiligkeit	e	-
 קְהַל	-	-	Versammlung von	e	-
 קְטִיר	-	-	angebunden	e	-
 קְטוֹרָה	-	-	Räucherwerk	e	-
+קְלִיעָה	-	-	und Schuhabziehen bei	e	-
 קְלִיפָּתָהּ	-	-	ihre Schale	e	-
 קְלֵירוֹס	קלירוס	ANcmsa	Zauberformel	e	-
 קְלוֹנִיתָא	-	-	Bronzeart	e	-
@@ -2680,36 +3270,47 @@ word	lemma	morph	gloss	role	subject
 קְרֵבִין	-	-	sie werden dargebracht	e	-
 קְרֵיבוֹת	קרב	HVqrfpa	sie werden dargebracht	e	-
 קְרָצוֹ	קרץ	HVqp3ms/Sp3ms	er schnitt ihn an	e	-
+קִבּוּל	ננוה	HNp	Ninive	e	-
 קִיּוּם	-	-	Aufbewahrung	e	-
 קִיאוֹ	קיא	HNcmsc/Sp3ms	sein Erbrochenes	e	-
-קִיבְרֵיהּ	קבר	ANcmsc3ms	sein Grab	e	-
+קִיבְרֵיהּ	קבר	ANcmsc/Sp3ms	sein Grab	e	-
 קִידּוּשָׁא	-	-	Kiddusch	e	-
 קִיחוֹת	-	-	Entnahmen	e	-
 קִיסִי	קיסי	ANp	Kisi	e	-
 קִישׁ	קיש	HNp	Kisch	e	-
+קִלֵּל	-	-	er drücke sie nieder	e	-
 קִמְחִית	קמחית	HNp	Kimchit	e	-
+קִפַּחְתִּי	קפח	HVpp1cs	ich habe beraubt	e	-
+קִפַּחְתָּ	קפח	AVpp3ms/Sp3ms	er beraubte ihn	e	-
 קִצָּם	-	-	ihr Ende	e	-
 קֵדְמָה	קדם	HD	ostwärts	e	-
 קֶמַח	-	-	Mehl	e	-
 קֶרֶץ	-	-	Schnitt	e	-
 קֶשֶׁ״ב	קשב	HT	Merkkürzel	e	-
 קַבִּילוּ	קבל	AVpp3mp	sie empfingen	e	-
+קַבֵּי	-	-	die wollten	e	-
 קַבָּא	-	-	ein Kab	e	-
 קַיְימָא	קום	AVqrfsa	sie steht	e	-
 קַיִץ	-	-	Sommer	e	-
 קַלְפִּי	-	-	Losurne	e	-
 קַמְצָר	קמצר	HNp	Kamzar	e	-
+קַנְדִּי	קנדי	AT	Teil einer Beschwörung	e	-
 קַנְדִּיָּא	קנדיא	ANp	Kandia	e	-
 קַסְדּוֹר	-	-	Soldat	e	-
+קַפְּחֵיהּ	-	-	Erträge	e	-
 קַרְדּוּמְּךָ	קרדום	HNcmsc/Sp2ms	deine Axt	e	-
 קַרְדּוּמּוֹ	-	-	seine Axt	e	-
 קָאָרֵי	-	-	er liest	e	-
 קָאָתוּ	קא/אתי	AT/Vqrmpa	sie kommen	e	-
 קָדִים	-	-	er geht voraus	e	-
+קָטֵילְנָא	מר	ANcmsc	Herr von	e	-
 קָטוֹלִין	-	-	Mörder	e	-
 קָלֵיהּ	-	-	seine Stimme	e	-
 קָמַץ	-	-	er nahm eine Handvoll	e	-
+קָצִיר	-	-	ihre Kehle	e	-
 קָרְבָא	קרב	HVqrfsa	sie wird dargebracht	e	-
+קָרְחָה	-	-	der Onyx	e	-
+קָרִים	-	-	und durstig	e	-
 קָרָאתָ	קרא	HVqp2ms	du riefst	e	-
 קָשׁוֹת	-	-	schwer	e	-
 קָשׁוּ	קשי	AVqp3mp	sie sind härter	e	-
@@ -2721,35 +3322,43 @@ word	lemma	morph	gloss	role	subject
 קוֹרֵהוּ	קרא	HVqrmsa/Sp3ms	er ruft ihn	e	-
 קוּמְצוֹ	קמץ	HNcmsc/Sp3ms	seine Handvoll	e	-
 קוּשְׁיַין	-	-	unsere Schwierigkeit	e	-
-קוּשְׁיָיתִין	קושיא	ANcfsc1cp	unser Einwand	e	-
-רְבִיתֵיהּ	רבית	ANcfsc3ms	sein Wachstum	e	-
-רְבִיתַיְיהוּ	רבית	ANcfsc3mp	ihr Wachstum	e	-
+קוּשְׁיָיתִין	קושיא	ANcfsc/Sp1cp	unser Einwand	e	-
+רְבִיתֵיהּ	רבית	ANcfsc/Sp3ms	sein Wachstum	e	-
+רְבִיתַיְיהוּ	רבית	ANcfsc/Sp3mp	ihr Wachstum	e	-
 רְבוּתָא	-	-	Besonderheit	e	-
+רְוָיָה	-	-	von oben	e	-
 רְווֹחִים	-	-	mit Platz	e	-
 רְחַבְעָם	-	-	Rehabeam	e	-
 רְחוֹבוֹת	רחובות	HNp	Rechowot	e	-
 רְחוֹקָה	-	-	entfernt	e	-
+רְעָבוֹן	-	-	und kühl	e	-
 רִבּוֹנוֹ	-	-	Herr von	e	-
 רִיבּוֹא	-	-	zehntausend	e	-
 רִיבּוּי	-	-	Einkleidung	e	-
 רִידְיָיא	רידייא	ANp	Ridja	e	-
 רִיחוּמִי	ריחומי	ANp	Rechumi	e	-
+רִיפֵי	-	-	wie ein Vogel	e	-
 רִפְאוּת	-	-	Heilung	e	-
 רִצְפָּה	-	-	Bodenplatte	e	-
+רֵיעִים	-	-	Freunde	e	-
 רֵיקָנִית	-	-	leer	e	-
-רֵישָׁךְ	ראש	ANcmsc2ms	dein Kopf	e	-
+רֵישָׁךְ	ראש	ANcmsc/Sp2ms	dein Kopf	e	-
 רֶסֶן	רסן	HNp	Resen	e	-
 רֶפֶת	-	-	Stall	e	-
+רַבְּתִי	-	-	und Schiff	e	-
 רַגְלֵךְ	רגל	HNcfsc/Sp2fs	dein Fuß	e	-
 רַגְלֶךָ	רגל	HNcfsc/Sp2ms	dein Fuß	e	-
 רַהִיטֵנוּ	רהיט	HNcmpc/Sp1cp	unsere Sparren	e	-
 רַקְבִּיבוּת	-	-	Fäulnis	e	-
 רָאשֵׁיהֶם	ראש	HNcmpc/Sp3mp	ihre Köpfe	e	-
+רָזֵי	-	-	Geheimnisse von	e	-
 רָקָב	-	-	Fäulnis	e	-
+רָשׁ	-	-	Unzucht	e	-
 רוֹאָיו	ראה	HVqrmpc/Sp3ms	die ihn sehen	e	-
 רוֹטֶב	-	-	Bratensaft	e	-
 רוֹמִיִּים	-	-	Römer	e	-
 רוֹעֶה	רעה	HVqrmsa	weidet	e	-
+רוֹצֵחַ	-	-	und Vergießen von	e	-
 רוֹקֵם	רקם	HVqrmsa	Sticker	e	-
 שְׁאִילָתוֹ	-	-	seine Frage	e	-
 שְׁאֵלַת	-	-	Frage von	e	-
@@ -2759,8 +3368,11 @@ word	lemma	morph	gloss	role	subject
 שְׁבִיעִי	-	-	siebter	e	-
 שְׁדִינְהוּ	שדי	AVqv2ms/Sp3mp	ordne sie zu	e	-
 שְׁדָא	-	-	warf hinein	e	-
+שְׁזוּרִין	-	-	die Kopfbedeckungen	e	-
+שְׁחָקִים	-	-	Quellen	e	-
 שְׁחוּנָה	-	-	heiß	e	-
 שְׁיָרֵי	-	-	Reste von	e	-
+שְׁלִיחוּתְךָ	-	-	aus „das Beste“	e	-
 שְׁלִיחוּתוֹ	-	-	sein Auftrag	e	-
 שְׁלִישׁ	-	-	Drittel	e	-
 שְׁלֵימוֹת	-	-	vollständige	e	-
@@ -2772,27 +3384,41 @@ word	lemma	morph	gloss	role	subject
 שְׁרוּיָה	-	-	eingetaucht	e	-
 שְׁתֵּיהֶן	-	-	beide	e	-
 שְׂאֵת	נשא	HVqc	erheben	e	-
+שְׂלָיו	ו/שלו	HC/Ncmsa	und Wachtel	e	-
 שְׂמֵחִין	-	-	froh	e	-
 שְׂעִירֵי	-	-	Böcke von	e	-
 שְׂפָתֵינוּ	שפה	HNcfpc/Sp1cp	unsere Lippen	e	-
 שְׂרֵיפַת	-	-	Verbrennen von	e	-
 שְׂרֵיפָה	-	-	Verbrennung	e	-
+שִׁבּוֹלֶת	ו/תבר	AC/Vprmpa	und sie zerbrechen	e	-
+שִׁגְגָתוֹ	יוכני	ANp	Jochani	e	-
 שִׁדְיֵיהּ	שדי	AVqv2ms/Sp3ms	setze ihn	e	-
+שִׁזְפִין	-	-	dass die Unreinheit von	e	-
 שִׁטִּים	-	-	Akazien	e	-
+שִׁיּוּטָא	גאה	HVqp3cp	sie stiegen	e	-
+שִׁיבְתָּא	דוח	HVhrfsa	sie wäscht ab	e	-
 שִׁיבָה	-	-	Rückkehr	e	-
 שִׁיכְלִי	שיכלי	ANcmsa	Wachtelart	e	-
 שִׁיכּוֹר	-	-	betrunken	e	-
 שִׁילֹה	שילה	HNp	Schilo	e	-
 שִׁילּוּחוֹ	-	-	seine Fortsendung	e	-
 שִׁינֵּיהֶם	שן	HNcfpc/Sp3mp	ihre Zähne	e	-
+שִׁינָּה	-	-	in ihrem Wortsinn	e	-
+שִׁינּוּ	שנה	HVpp3ms	er änderte	e	-
 שִׁירַיִים	-	-	Reste	e	-
 שִׁירַיִם	-	-	Reste	e	-
+שִׁכְבַת	-	-	mein Bauch	e	-
+שִׂיאוֹ	-	-	seine Höhe	e	-
+שִׂיכְלִי	-	-	wie Dornen	e	-
 שֵׁירוּת	-	-	Dienst	e	-
 שֵׁרֵבְיָה	שרביה	ANp	Scherevja	e	-
 שֵׁשַׁי	ששי	HNp	Scheschai	e	-
 שֵׂעִיר	-	-	Seïr	e	-
+שֶּׁבְּחוֹרִין	-	-	dem Letzten	e	-
+שֶּׁזּוֹ	-	-	dass diese	e	-
 שֶׁ	ש	HTr	dass	e	-
 שֶׁאֲחוֹרֵיהֶם	ש/אחור	HTr/Ncmpc/Sp3mp	dass ihre Rücken	e	-
+שֶׁאֲמִתִּי	שעבד	HVtrmpa	sie unterwerfen	e	-
 שֶׁאֵירַע	ש/ארע	HTr/Vpp3ms	dem zustieß	e	-
 שֶׁבְּחֶבְרוֹן	ש/ב/חברון	HTr/R/Np	das in Hebron	e	-
 שֶׁבְּמֵעָיו	-	-	in seinen Eingeweiden	e	-
@@ -2800,6 +3426,7 @@ word	lemma	morph	gloss	role	subject
 שֶׁבְּעֶדְרוֹ	-	-	in seiner Herde	e	-
 שֶׁבְּעַל	-	-	mündlich überliefert	e	-
 שֶׁבְּצַוַּאר	-	-	am Hals	e	-
+שֶׁבְּצוּק	-	-	wie Scharlach	e	-
 שֶׁבְּ״אָנָּא	-	-	dass mit „bitte“	e	-
 שֶׁבִּיחֲנוּ	ש/בחן	HTr/Vpp3cp	dass sie prüften	e	-
 שֶׁבִּירִיחוֹ	ש/ב/יריחו	HTr/R/Np	in Jericho	e	-
@@ -2809,99 +3436,143 @@ word	lemma	morph	gloss	role	subject
 שֶׁבַּבְּהוֹנוֹת	-	-	die an den Daumen	e	-
 שֶׁבַּחֲשַׁאי	-	-	was im Stillen	e	-
 שֶׁבַּ״שֵּׁם	-	-	dass mit dem Namen	e	-
+שֶׁבָּאת	-	-	dass du kamst	e	-
 שֶׁבָּנָה	-	-	der baute	e	-
 שֶׁגִּידְּלוֹ	ש/גדל	HTr/Vpp3ms/Sp3ms	der ihn aufzog	e	-
+שֶׁגּוֹרְדִין	-	-	der Dienst	e	-
 שֶׁהִפֵּךְ	ש/הפך	HTr/Vpp3ms	der wendete	e	-
 שֶׁהִרְבֵּיתָ	ש/רבה	HTr/Vhp2ms	dass du vermehrtest	e	-
 שֶׁהִתְוַדָּה	ש/ידה	HTr/Vtp3ms	der bekannte	e	-
+שֶׁהַנָּבִיא	ש/נגד	HTr/Vhrmsa	der mitteilt	e	-
 שֶׁהַצַּדּוּקִין	-	-	dass die Sadduzäer	e	-
 שֶׁהַתְּמוּרָה	-	-	dass der Ersatz	e	-
 שֶׁהָרָקָב	-	-	dass die Fäulnis	e	-
 שֶׁהוּמַם	ש/מום	HTr/VHp3ms	der einen Makel bekam	e	-
 שֶׁוִּידּוּי	-	-	dass Bekenntnis	e	-
+שֶׁזְּדוֹנוֹת	-	-	dass Vorsatztaten	e	-
 שֶׁזָּר	-	-	dass ein Laie	e	-
 שֶׁחֲפָנָהּ	ש/חפן	HTr/Vqp3ms/Sp3fs	die er schöpfte	e	-
 שֶׁחִיסַּר	ש/חסר	HTr/Vpp3ms	der ausließ	e	-
 שֶׁחֶצְיָין	-	-	deren Hälfte	e	-
+שֶׁטּוּמְאַת	-	-	bei mehr	e	-
 שֶׁיִּהְיוּ	-	-	dass sie seien	e	-
 שֶׁיִּכְבְּשׁוּ	ש/כבש	HTr/Vqi3mp	dass sie erobern	e	-
 שֶׁיִּסְתָּאֲבוּ	ש/סאב	HTr/Vti3mp	bis sie einen Makel bekommen	e	-
 שֶׁיִּפְּלוּ	ש/נפל	HTr/Vqi3mp	dass sie fallen	e	-
 שֶׁיַּרְכִּיבֵהוּ	ש/רכב	HTr/Vhi3ms/Sp3ms	dass er ihn aufsetzt	e	-
 שֶׁיּוֹצְאָה	ש/יצא	HTr/Vqrfsa	die ausgeht	e	-
+שֶׁכַּמָּה	-	-	dass so viele	e	-
 שֶׁלִּבְלְבוּ	ש/לבלב	HTr/Vpp3cp	die austrieben	e	-
 שֶׁלִּפְנַי	-	-	das vor mir	e	-
 שֶׁלֶג	-	-	Schnee	e	-
 שֶׁלָּהֶם	-	-	ihnen gehörig	e	-
 שֶׁלָּכֶם	-	-	euer	e	-
 שֶׁמְּאִירוֹת	ש/אור	HTr/Vhrfpa	die aufhellen	e	-
+שֶׁמְּבָרְכִים	-	-	zur Beeinträchtigung	e	-
 שֶׁמְּחַיְּיבִים	ש/חייב	HTr/Vprmpa	die verpflichten	e	-
 שֶׁמְּיַיחֵד	ש/יחד	HTr/Vprmsa	der zuweist	e	-
 שֶׁמְּלוּכְלָךְ	ש/לכלך	HTr/VPrmsa	der beschmutzt ist	e	-
+שֶׁמְּנַדְּדוֹת	-	-	bei der Kopfsteuer	e	-
 שֶׁמְּנַסֵּר	ש/נסר	HTr/Vprmsa	der sägt	e	-
+שֶׁמְּנַקְּרִין	כ/הוגן	HR/Aamsa	angemessen	e	-
 שֶׁמְּפַיְּיסִין	ש/פיס	HTr/Vprmpa	dass sie losen	e	-
 שֶׁמִּדָּתָהּ	-	-	dass ihr Maß	e	-
 שֶׁמֵּשִׂים	-	-	der macht	e	-
+שֶׁמַּגִּיד	-	-	an den Stängeln	e	-
 שֶׁמַּגַּעַת	ש/נגע	HTr/Vhrfsa	die reicht	e	-
 שֶׁמַּזֶּה	ש/נזה	HTr/Vhrmsa	der sprengt	e	-
 שֶׁמַּעֲנִיקִין	ש/ענק	HTr/Vhrmpa	die überragen	e	-
 שֶׁמַּעֲשֶׁרֶת	ש/עשר	HTr/Vprfsa	die reich macht	e	-
+שֶׁמָּרְדוּ	-	-	und von den Vornehmen von	e	-
 שֶׁמּוֹלִיכוֹ	ש/הלך	HTr/Vhrmsa/Sp3ms	der ihn führt	e	-
 שֶׁנְּחוֹשְׁתָּן	ש/נחושת	HTr/Ncfsc/Sp3fp	deren Bronze	e	-
+שֶׁנְּשָׁכוֹ	-	-	Heißhungeranfall	e	-
 שֶׁנִּטְוֶה	ש/טוה	HTr/VNp3ms	das gesponnen wurde	e	-
 שֶׁנִּידּוֹךְ	ש/דוך	HTr/VNp3ms	das zerstoßen wurde	e	-
 שֶׁנִּימּוֹחַ	ש/מוח	HTr/VNp3ms	das schmolz	e	-
 שֶׁנִּיתַּק	-	-	das ausgesondert wurde	e	-
 שֶׁנִּנְעֲלָה	ש/נעל	HTr/VNp3fs	die verschlossen wurde	e	-
+שֶׁנִּצְטַוָּה	-	-	ausgebreitet	e	-
 שֶׁנִּשְׁתַּמַּשְׁתָּ	ש/שמש	HTr/Vtp2ms	die du benutzt hast	e	-
 שֶׁנִּשְׁתַּמַּשְׁתָּה	ש/שמש	HTr/Vtp3fs	die sich bediente	e	-
 שֶׁנִּתְבַּסֵּם	ש/בשם	HTr/Vtp3ms	der parfümiert wurde	e	-
 שֶׁנִּתְמַנָּה	ש/מנה	HTr/Vtp3ms	der ernannt wurde	e	-
 שֶׁנֶּחְתַּם	ש/חתם	HTr/VNp3ms	der besiegelt wurde	e	-
+שֶׁנּוֹהֶגֶת	-	-	die Kasteiung	e	-
 שֶׁסִּילּוּקוֹ	-	-	dass seine Entfernung	e	-
 שֶׁעֲבוֹדַת	ש/עבודה	HTr/Ncfsc	dass der Dienst von	e	-
 שֶׁפֶךְ	שפך	HNcmsc	Schüttplatz von	e	-
 שֶׁפַּרְהֶדְרִין	-	-	dass Beamte	e	-
 שֶׁפָּסַע	ש/פסע	HTr/Vqp3ms	der schritt	e	-
+שֶׁצְּרִיכִין	-	-	vorschriftsgemäß	e	-
 שֶׁצַּדּוּקִין	-	-	dass Sadduzäer	e	-
 שֶׁקְּלָטָתַן	ש/קלט	HTr/Vqp3fs/Sp3fp	die sie aufnahm	e	-
 שֶׁקָּשָׁה	-	-	dass schwer	e	-
+שֶׁרָצוּ	-	-	dass damit	e	-
+שֶׁרוֹקְמִין	-	-	Wort von	e	-
 שֶׁשְּׁנֵיהֶן	ש/שנים	HTr/Acmdc/Sp3fp	dass beide	e	-
 שֶׁשִּׁהוּ	ש/שהה	HTr/Vpp3cp	die verzögerten	e	-
+שֶׁשִּׁינָּה	שבע	AVpc	sättigen	e	-
 שֶׁשָּׁב	ש/שוב	HTr/Vqp3ms	der zurückkehrte	e	-
 שֶׁשָּׁגַג	ש/שגג	HTr/Vqp3ms	der sich irrte	e	-
 שֶׁשָּׁוֶה	-	-	der gleich ist	e	-
+שֶׁתִּיפַּח	כ/ש/פנה	HR/Tr/VNrmpa	wenn sie austreten	e	-
+שֶׁתַּגָּרֵי	-	-	Starke	e	-
 שֶׁתָּמוּתִי	ש/מות	HTr/Vqi2fs	dass du stirbst	e	-
 שֶׁתָּפִיג	ש/פוג	HTr/Vhi3fs	damit sie mildere	e	-
 שֶׂה	-	-	Stück Kleinvieh	e	-
+שַׁבְּתוֹתַי	-	-	meine Sabbate	e	-
 שַׁבְקוּהוּ	שבק	AVqp3mp/Sp3ms	sie ließen ihn	e	-
 שַׁבְרִירֵי	-	-	Schawrire, Dämon	e	-
+שַׁבֵּישׁ	-	-	dass hinsichtlich	e	-
 שַׁבַּתְּכֶם	שבת	HNcfsc/Sp2mp	eure Sabbatruhe	e	-
 שַׁדְיוּהוּ	שדי	AVqp3mp/Sp3ms	sie warfen ihn	e	-
 שַׁחֲלַיִים	-	-	Kresse	e	-
+שַׁיִט	-	-	in einem Schiff	e	-
 שַׁמִּינֵי	-	-	fette	e	-
 שַׁמּוּעַ	-	-	Schammua	e	-
+שַׁעַטְנֵז	ו/עזאל	HC/Np	und Asael	e	-
+שַׁעַם	-	-	er weicht ein	e	-
 שַׁרְיַיהּ	שרי	AVqp3ms/Sp3ms	er erlaubte es	e	-
+שַׂבּוֹעֵי	-	-	und Gesäuertes	e	-
 שָׁאוּל	-	-	Saul	e	-
 שָׁבוּעַ	-	-	Woche	e	-
 שָׁוִים	-	-	gleich	e	-
+שָׁוָה	-	-	von der Kasteiung	e	-
+שָׁחֵיל	-	-	aus Ton	e	-
+שָׁטוֹחַ	צער	HVtrmpa	sie leiden	e	-
+שָׁטוּ	-	-	dass der Prophet	e	-
 שָׁלִישׁ	שליש	HNcmsa	Mittelfinger	e	-
+שָׁלֵיו	ש/צוה	HTr/Vtp3ms	dem befohlen wurde	e	-
 שָׁנִי	-	-	Scharlach	e	-
 שָׁפָן	-	-	Schafan, Formelwort	e	-
+שָׁקֵילְנָא	שקל	AVqrmsa	ich nehme	e	1cs
 שָׁרְיָא	-	-	löst	e	-
+שָׂא	נשא	HVqv2ms	vergib	e	-
+שָׂחוּ	-	-	schwimmend	e	-
 שָׂטִית	שטה	HVqp2fs	du wichst ab	e	-
+שָׂרָא	ל/גבריאל	HR/Np	zu Gabriel	e	-
 שֻׁמְנָא	-	-	Fett	e	-
+שׁוֹאֲבִין	-	-	ihr Mund	e	-
+שׁוֹבָבִים	-	-	Abtrünnige	e	-
 שׁוֹמְעַנִי	שמע	HVqrmsa	ich höre	e	1cs
+שׁוֹרֶה	שחל	AVqrmsa	es sickert durch	e	-
 שׁוֹשֵׂתִי	שסס	HVqp1cs	ich plünderte	e	-
+שׁוּבָה	שוב	HVqv2ms	kehre um	e	-
 שׁוּבוּ	שוב	HVqv2mp	kehrt um	e	-
 שׁוּלְחָנוֹת	-	-	Tische	e	-
 שׁוּלְטָן	-	-	Herrschaft	e	-
+שׁוּלֵי	לקות	ANcfsc/Sp3ms	seine Beschädigung	e	-
+שׁוּרֵי	גבב	HVprmsa	er häuft auf	e	-
+שׂוֹנְאֵיהֶן	ש/נקר	HTr/Vprmpa	die aufpicken	e	-
 שׇׁפְכָה	-	-	Harnorgan	e	-
 שׇׁרְשׁוֹ	שרש	HNcmsc/Sp3ms	seine Wurzel	e	-
 שׇׁרָשָׁיו	-	-	seine Wurzeln	e	-
 תְּאַוֶּה	-	-	du begehrst	e	-
 תְּבָעוּהָ	תבע	HVqp3cp/Sp3fs	sie warben um sie	e	-
+תְּבוּאוֹת	-	-	Rosinen	e	-
 תְּגוּזִינֵּהּ	גוז	AVqi3fs/Sp3ms	sie durchquert ihn	e	-
+תְּחִינָּה	-	-	Vergebung von	e	-
 תְּחַיֶּה	חיה	HVpi3fs	sie erhält am Leben	e	-
 תְּלָמִים	-	-	Furchen	e	-
 תְּמִימָה	-	-	vollständig	e	-
@@ -2914,17 +3585,21 @@ word	lemma	morph	gloss	role	subject
 תְּנוּפָה	-	-	Schwingung	e	-
 תְּעַכַּסְנָה	עכס	HVpi3fp	sie klirren	e	-
 תְּעַנֶּה	ענה	HVpi2ms	du bedrückst	e	-
+תְּעַנּוּ	-	-	und beim Anziehen von	e	-
 תְּצַפֶּנּוּ	צפה	HVpi2ms/Sp3ms	du überziehst ihn	e	-
 תְּרַדְיוֹן	-	-	Teradjon	e	-
 תְּרַיְיקִי	תרייקי	ANp	Thrakien	e	-
 תְעוּנֶּה	ענה	HVPi3fs	sie wird kasteit	e	-
+תִּטָּרֵף	טרף	HVNi3fs	sie wird verwirrt	e	-
 תִּיכָּרֵךְ	כרך	HVNi3fs	sie werde gerollt	e	-
 תִּימּוּר	-	-	Lichtsäule	e	-
 תִּיפּוֹק	נפק	AVqi3fs	es ließe sich ableiten	e	-
 תִּיקְּנוּם	תקן	HVpp3cp/Sp3mp	sie legten sie fest	e	-
 תִּירְתוּן	ירת	AVqi2mp	ihr erbt	e	-
 תִּירָס	תירס	HNp	Tiras	e	-
+תִּירָשׁ	-	-	der sich einlässt	e	-
 תִּירוֹשְׁךָ	תירוש	HNcmsc/Sp2ms	dein Most	e	-
+תִּירוֹשׁ	-	-	Kasteiungen	e	-
 תִּכָּנְסִי	כנס	HVNi2fs	du trittst ein	e	-
 תִּכָּנֵס	כנס	HVNi3fs	sie trete ein	e	-
 תִּכָּרֵת	כרת	HVNi3fs	sie wird ausgerottet	e	-
@@ -2950,7 +3625,10 @@ word	lemma	morph	gloss	role	subject
 תֵּלַכְנָה	הלך	HVqi3fp	sie gehen	e	-
 תֵימָן	תימן	HNp	Teman	e	-
 תֶּחֱזֶינָה	חזה	HVqi3fp	sie erblicken	e	-
+תֶּחֱנַף	חנף	HVqi3fs	sie wird unrein	e	-
 תַּאַשְׁרוּ	אשר	HVpi2mp	ihr verhelft zum Recht	e	-
+תַּבּוֹרֵי	ו/גני	AC/Vqi3ms	und schlafe	e	-
+תַּהְפּוּכוֹת	-	-	Verkehrtheiten	e	-
 תַּחְלֵיף	חלף	HVhi3fs	sie wechsle	e	-
 תַּלְבּוּשׁ	תלבוש	HNp	Talbusch	e	-
 תַּלְמִידָיךָ	תלמיד	HNcmpc/Sp2ms	deine Schüler	e	-
@@ -2967,20 +3645,26 @@ word	lemma	morph	gloss	role	subject
 תַּרְגּוּמָא	-	-	Erklärung	e	-
 תַּרְקַבָּא	-	-	Maß von drei Kab	e	-
 תַּשְׁלוּמִין	-	-	Ersatzleistungen	e	-
+תַּשִּׂיג	ו/חנה	HC/Np	und Hanna	e	-
 תַעֲשׂוּ	עשה	HVqi2mp	ihr sollt tun	e	-
 תַרְבּוּ	רבה	HVhi2mp	ihr vermehrt	e	-
+תַרְגִּימָא	-	-	mit einem Tuch	e	-
 תָּזוּחַ	זוח	HVqi3fs	sie weiche	e	-
 תָּלוּשׁ	-	-	sie knete	e	-
 תָּמָר	תמר	HNp	Tamar	e	-
+תּוֹחֲבִין	-	-	Einübungen	e	-
 תּוֹלְדוֹת	-	-	Entstehung von	e	-
 תּוֹלַעַת	-	-	Wurm	e	-
 תּוֹלָעִין	-	-	Würmer	e	-
+תּוֹם	-	-	Tet	e	-
 תּוֹסֶפֶת	-	-	Zusatz	e	-
 תּוֹרְתָּא	-	-	Kuh	e	-
 תּוֹרִין	-	-	Turteltauben	e	-
 תּוֹרוֹתָי	תורה	HNcfpc/Sp1cs	meine Lehren	e	-
 תּוֹתִירוּ	יתר	HVhi2mp	ihr sollt übrig lassen	e	-
+תּוּב	-	-	in der Sonne	e	-
 תּוּבָל	תובל	HNp	Tubal	e	-
+תּוּמִּים	נשג	HVhi2ms	du holst ein	e	-
 תּוּנְבָּא	-	-	Benommenheit	e	-
 תּוּקַד	יקד	HVHi3fs	sie werde angezündet	e	-
 תוֹהוּ	תהו	HNcmsa	Nichtigkeit	e	-
