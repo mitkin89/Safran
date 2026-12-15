@@ -93,7 +93,7 @@ class Comparison(er.Comparison):
         self.table = {'Pesachim': 'pesachim_abgleich', 'Yoma': 'yoma_abgleich'}[title]
 
     def check(self, daf, n, i, word, record, status, options, original):
-        required = (0, 1, 4) if self.title == 'Yoma' else (0, 1, 3, 4)
+        required = (0, 1, 3, 4)
         if not options or not all(options[0][j] for j in required) or incomplete(options[0][1]):
             raise ValueError(f'Incomplete {self.title} proposal at {daf}:{n}.{i} {word}')
         return super().check(daf, n, i, word, record, status, options, original)

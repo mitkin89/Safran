@@ -250,7 +250,13 @@ Die 76.846 verbleibenden Stellen auf 240 Blattseiten haben je eine erste Analyse
 
 Von 57.024 Positionen verbleiben nach der allgemeinen Abgrenzung 53.739 und nach 179 zusätzlichen Zitatbereichen 51.770. Auf 56a besteht das einzige Segment aus der Fortsetzung des Zitats von 55b. Die Wortnummern bleiben erhalten. Die Zitatabgrenzung kann noch Lücken enthalten.
 
-Alle Analysen sind Vorschläge. Die Tabelle `yoma-passages.tsv` enthält noch keine Einzellesungen. Die Formenliste ergänzt auch einzelne Glossen bei sonst unveränderter Analyse. An 938 Positionen (684 punktierte Formen) fehlt die deutsche Bedeutung noch. Die Abgleiche mit den lokalen Tabellen stehen in `yoma_abgleich`. Joma bleibt beim zweiten Vergleich vom Training ausgeschlossen.
+Die Quelldaten enthalten 421 KI-Einzellesungen im Satz, davon 183 auf 2a und 238 auf 88a. Sie decken die erhaltenen Gemara-Wortstellen dieser beiden Seiten ab. Auf 2a, Segment 8, stehen לעשות und לכפר zuerst im Vers und anschließend als Stichwörter der Auslegung. Auf 88a, Segment 10, bezeichnet תני das Vortragen und תנא den Vortragenden. Die übrigen 51.349 Stellen bleiben Vorschläge. Eine menschliche Prüfung steht aus.
+
+Die Liste `yoma-forms.tsv` umfasst 1.759 Einträge mit Grundform und Code und 1.911 reine Glossen. Für die zuvor offenen 938 Stellen liegen Glossen zu allen 684 punktierten Formen vor. Ein isolierter Formvergleich sichert die Bedeutung im Satz nicht. Die Abgleiche mit den lokalen Tabellen stehen in `yoma_abgleich`. Joma bleibt beim zweiten Vergleich vom Training ausgeschlossen.
+
+`python app/tools/maagarim-index/export_pesachim.py --yoma Joma.sqlite Joma-Pruefung.xlsx`
+
+Im Arbeitszweig steht der Neuaufbau von `app/gemara/yoma.js` aus diesen Quelldaten noch aus. Danach sind die Erwartungen im Joma-Test unter `app/tests/gemara.test.js` auf die Einzellesungen und vollständigen Glossen umzustellen. Die bisherige Kartendatei zeigt den früheren Zwischenstand.
 
 ## Abgrenzung
 
