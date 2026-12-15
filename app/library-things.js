@@ -99,15 +99,28 @@ window.LibraryThings = (() => {
       for (const [chap, words] of Object.entries(D.ch)) for (const [vi, list] of Object.entries(words)) {
         const cs = list.slice(0, -1).filter(i => hit.has(i)).map(i => D.codes[i]); if (!cs.length) continue;
         const [verse, index] = vi.split(':').map(Number), strong = list[list.length - 1];
-        out.push({ book, chap: +chap, verse, index, strong, key: lemmaKey(strong), code: finest(cs) });
+        out.push({ book, chap: +chap, verse, index, strong, key: lemmaKey(strong), code: finest(cs), codes: cs });
       }
     }
-    return out.sort((a, b) => BOOKS.indexOf(a.book) - BOOKS.indexOf(b.book) || a.chap - b.chap || a.verse - b.verse || a.index - b.index);
+    out.sort((a, b) => BOOKS.indexOf(a.book) - BOOKS.indexOf(b.book) || a.chap - b.chap || a.verse - b.verse || a.index - b.index);
+    return out;
   }
+  // Namen aufräumen: Reste aus BDB („Kadesch. Vergleiche“, „Najot (vom Rand)“) und offensichtliche Fehler der Glossen
+  const NAME_FIX = { '1835': ['Dan', 'Dan'], '5804': ['Gaza', 'Gaza'], '8169': ['Schaalabbin', 'Shaalabbin'] };
+  const PLACE_FIX = { '1223': ['Bozra', 'Bozrah'], '1389': ['Gibea', 'Gibeah'] }; // als Ortsname gezählt, sonst „Hürde“ bzw. „Hügel“
+  const cleanName = g => String(g || '').replace(/\.\s+(Vergleiche|Siehe( auch)?|Compare|See also)\b.*$/, '').replace(/\s*\((vom|am) Rand\).*$/, '').replace(/\s*\(-([^)]+)\)/, '-$1').trim();
+  function lemmaName(key, place = false, lang = 'de') { // [hebräisch, Name] einer OSHB-Grundform
+    const l = (window.OSHB_LEMMAS || {})[key] || [], n = String(key || '').split(' ')[0], fix = (place && PLACE_FIX[n]) || NAME_FIX[n];
+    return [l[0] || '', fix ? fix[lang === 'de' ? 0 : 1] : cleanName((lang === 'de' && l[2]) || l[1] || '')];
+  }
+  // Gleicher Name in gleicher Schreibung (hebräisches und aramäisches Lemma, Schreibvarianten): ein Eintrag
+  const cons = h => String(h || '').replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
+  const mergeKey = (key, place = false) => { if (!key) return ''; const [he, nm] = lemmaName(key, place); return cons(he) + '|' + nm.toLowerCase(); };
   // Wörter einer Kategorie in einem Kapitel (für die Markierung nach einem Sprung)
   async function positions(book, chap, code, strong) { // mit strong: nur dieses Wort
     const D = await load(book); if (!D) return [];
-    const m = matcher(code), out = []; for (const [vi, list] of Object.entries(D.ch[String(chap)] || {})) if (list.slice(0, -1).some(i => m(D.codes[i])) && (!strong || list[list.length - 1] === strong)) { const [v, i] = vi.split(':').map(Number); out.push([v, i, 'n']); }
+    const want = strong ? new Set(String(strong).split(',')) : null; // auch mehrere Lexikonnummern (zusammengeführte Namen)
+    const m = matcher(code), out = []; for (const [vi, list] of Object.entries(D.ch[String(chap)] || {})) if (list.slice(0, -1).some(i => m(D.codes[i])) && (!want || want.has(list[list.length - 1]))) { const [v, i] = vi.split(':').map(Number); out.push([v, i, 'n']); }
     return out;
   }
   // Kategorien eines Wortes (OSHB-Schlüssel „5158 a“, „929“) nach domains/lexicon.js: häufigste zuerst, weitere ab einem Fünftel der Belege
@@ -155,6 +168,6 @@ window.LibraryThings = (() => {
     });
   }
   const codes = () => Object.keys(window.SDBH_LABELS || DE).filter(c => !isPeople(c) && !['001', '001001', '003', '003001'].includes(c));
-  return { load, loadLabels, loadLexicon, categoriesOf, describeList, describeCode, LB, rabbinicSdbh, rabbinicMain, plantCode, name, inChapter, overview, finest, search, positions, lemmaKey, codes, BOOKS, DE, GROUPS };
+  return { load, loadLabels, loadLexicon, categoriesOf, describeList, describeCode, LB, rabbinicSdbh, rabbinicMain, plantCode, name, inChapter, overview, finest, search, positions, lemmaKey, lemmaName, cleanName, mergeKey, codes, BOOKS, DE, GROUPS };
 })();
 if (typeof module !== 'undefined') module.exports = window.LibraryThings;

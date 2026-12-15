@@ -4104,20 +4104,36 @@
     if (!box.isConnected) return;
     // Treffer gliedern: Unterkategorien (falls mehrere), darin die Wörter mit Anzahl; Stellen erst nach Wahl eines Wortes
     // (bei wenigen Treffern gleich alle); so bleibt z. B. „Körper“ (über 5000 Wörter ohne SDBH-Unterkategorie) lesbar
-    const LEM = window.OSHB_LEMMAS || {}, word = k => { const l = LEM[k] || []; return { he: l[0] || '', de: (I18N.lang === 'de' && l[2]) || l[1] || '' }; };
+    // Namen zusammenführen: gleiche Schreibung und gleicher Name (hebräisches und aramäisches Lemma, Schreibvarianten) = ein Eintrag
+    const place = /^003001(00[8]|01[01]|015)$/.test(code), groups = new Map();
+    for (const h of hits) { const g = TH.mergeKey(h.key, place) || '#' + h.strong; h.g = g; if (!groups.has(g)) groups.set(g, { key: h.key, strongs: new Set(), people: false }); const G = groups.get(g); G.strongs.add(h.strong); if ((h.codes || []).some(c => c.startsWith('003001006'))) G.people = true; }
+    const word = g => { const [he, de] = TH.lemmaName(groups.get(g)?.key, place, I18N.lang === 'de' ? 'de' : 'en'); return { he, de: de || (g.startsWith('#') ? I18N.t('ohne Lexikonnummer') : '') }; };
+    // Art des Ortes (nur Ortsnamen): Stämme fest, sonst nach dem Kartenort gleicher Schreibung (OpenBible), sonst „Volk“, wenn SDBH das Wort auch dort führt
+    const TRIBES = new Set(['7205', '8095', '3878', '3063', '1835', '5321', '1410', '836', '3485', '2074', '3130', '1144', '669', '4519']);
+    const mapIdx = new Map(); if (code === '003001010') (window.BMAP?.places || []).forEach((p, i) => { const k = apCons(String(p[5] || '').split(/[,;/]/)[0]); if (k && !mapIdx.has(k)) mapIdx.set(k, i); });
+    const KIND = { settlement: 'town', campsite: 'town', 'district in settlement': 'town', structure: 'town', gate: 'town', fortification: 'town', region: 'region', island: 'region', 'people group': 'people',
+      mountain: 'nature', 'mountain range': 'nature', 'mountain pass': 'nature', hill: 'nature', valley: 'nature', cliff: 'nature', rock: 'nature', 'natural area': 'nature', field: 'nature', forest: 'nature', garden: 'nature',
+      river: 'water', 'body of water': 'water', spring: 'water', well: 'water', pool: 'water', wadi: 'water', ford: 'water', canal: 'water' };
+    const KINDS = [['town', 'Städte und Orte'], ['region', 'Länder und Gebiete'], ['tribe', 'Stämme'], ['people', 'auch Volk'], ['nature', 'Berge und Landschaft'], ['water', 'Gewässer'], ['other', 'ohne Kartenort']];
+    const placeOf = g => { const G = groups.get(g); return G && mapIdx.get(apCons(TH.lemmaName(G.key)[0])); };
+    const kindOf = g => { const G = groups.get(g); if (!G) return 'other'; if (TRIBES.has(String(G.key || '').split(' ')[0])) return 'tribe'; const i = placeOf(g); if (i != null) return KIND[window.BMAP.places[i][1]] || 'other'; return G.people ? 'people' : 'other'; };
     const bookName = b => I18N.lang === 'de' ? (deNames(b).split(' / ')[0] || b) : b;
     const count = (xs, f) => { const m = new Map(); for (const x of xs) { const k = f(x); m.set(k, (m.get(k) || 0) + 1); } return [...m].sort((a, b) => b[1] - a[1]); };
-    const subs = count(hits, h => h.code), st = { sub: '', strong: '', more: false };
+    const subs = count(hits, h => h.code), st = { sub: '', strong: '', more: false, kind: '' };
     const nVerses = xs => new Set(xs.map(h => h.book + ' ' + h.chap + ':' + h.verse)).size;
     const refs = xs => { const by = new Map(); for (const h of xs) { if (!by.has(h.book)) by.set(h.book, new Map()); const m = by.get(h.book), k = h.chap + ':' + h.verse; m.set(k, (m.get(k) || 0) + 1); }
-      return [...by].map(([book, m]) => `<div class="apThBook"><span class="muted">${esc(bookName(book))}</span> ${[...m].map(([cv, k]) => `<a href="#" data-th-book="${esc(book)}" data-th-ref="${esc(cv)}" data-th-code="${esc(code)}"${st.strong ? ` data-th-strong="${esc(st.strong)}"` : ''}>${esc(cv.replace(':', ','))}</a>${k > 1 ? `<small class="muted">×${k}</small>` : ''}`).join(' ')}</div>`).join(''); };
+      return [...by].map(([book, m]) => `<div class="apThBook"><span class="muted">${esc(bookName(book))}</span> ${[...m].map(([cv, k]) => `<a href="#" data-th-book="${esc(book)}" data-th-ref="${esc(cv)}" data-th-code="${esc(code)}"${st.strong ? ` data-th-strong="${esc([...(groups.get(st.strong)?.strongs || [])].join(','))}"` : ''}>${esc(cv.replace(':', ','))}</a>${k > 1 ? `<small class="muted">×${k}</small>` : ''}`).join(' ')}</div>`).join(''); };
     const render = () => {
-      const inSub = st.sub ? hits.filter(h => h.code === st.sub) : hits, words = count(inSub, h => h.strong), sel = st.strong ? inSub.filter(h => h.strong === st.strong) : null;
+      const inSub0 = st.sub ? hits.filter(h => h.code === st.sub) : hits, inSub = st.kind ? inSub0.filter(h => kindOf(h.g) === st.kind) : inSub0;
+      const words = count(inSub, h => h.g), sel = st.strong ? inSub.filter(h => h.g === st.strong) : null;
+      const kinds = mapIdx.size ? count(inSub0, h => kindOf(h.g)) : [], kindN = new Map(kinds.map(([k]) => [k, new Set(inSub0.filter(h => kindOf(h.g) === k).map(h => h.g)).size]));
+      const selPlace = st.strong ? placeOf(st.strong) : null;
       const CAP = 40, shown = st.more ? words : words.slice(0, CAP);
-      box.innerHTML = `<div class="apThRes"><button type="button" class="apThBack">← ${esc(I18N.t('Zurück'))}</button> <b title="${esc('SDBH: ' + nm.en)}">${esc(nm.de)}</b> <small class="muted">${esc(I18N.t('{} Wörter in {} Versen', hits.length.toLocaleString(I18N.loc), nVerses(hits).toLocaleString(I18N.loc)))}</small>`
+      box.innerHTML = `<div class="apThRes"><button type="button" class="apThBack">← ${esc(I18N.t('Zurück'))}</button> <b title="${esc('SDBH: ' + nm.en)}">${esc(nm.de)}</b> <small class="muted">${esc(I18N.t('{} Namen', groups.size.toLocaleString(I18N.loc)))} · ${esc(I18N.t('{} Wörter in {} Versen', hits.length.toLocaleString(I18N.loc), nVerses(hits).toLocaleString(I18N.loc)))}</small>`
+        + (kinds.length > 1 ? `<div class="apThSubs apThKinds"><button type="button" class="apThKind" aria-pressed="${!st.kind}" data-kind="">${esc(I18N.t('Alle'))}</button>${KINDS.filter(([k]) => kindN.get(k)).map(([k, l]) => `<button type="button" class="apThKind" aria-pressed="${st.kind === k}" data-kind="${k}">${esc(I18N.t(l))} <small>${kindN.get(k).toLocaleString(I18N.loc)}</small></button>`).join('')}</div>` : '')
         + (subs.length > 1 ? `<div class="apThSubs"><button type="button" class="apThSub" aria-pressed="${!st.sub}" data-sub="">${esc(I18N.t('Alle'))}</button>${subs.map(([c, n]) => `<button type="button" class="apThSub" aria-pressed="${st.sub === c}" data-sub="${esc(c)}" title="${esc('SDBH: ' + TH.name(c).en)}">${esc(TH.name(c).de)} <small>${n.toLocaleString(I18N.loc)}</small></button>`).join('')}</div>` : '')
-        + `<div class="apThWords">${shown.map(([k, n]) => { const w = word(TH.lemmaKey(k)); return `<button type="button" class="apChip apThWord" aria-pressed="${st.strong === k}" data-strong="${esc(k)}"><bdi lang="he" dir="rtl">${esc(w.he)}</bdi> ${esc(w.de)} <small class="muted">${n.toLocaleString(I18N.loc)}</small></button>`; }).join('')}${words.length > shown.length ? `<button type="button" class="apThMore">${esc(I18N.t('+{} weitere', words.length - shown.length))}</button>` : ''}</div>`
-        + (sel ? `<div class="apThSel2"><b>${esc(word(TH.lemmaKey(st.strong)).de)}</b> <small class="muted">${esc(I18N.t('{} Wörter in {} Versen', sel.length.toLocaleString(I18N.loc), nVerses(sel).toLocaleString(I18N.loc)))}</small></div>${refs(sel)}`
+        + `<div class="apThWords">${shown.map(([k, n]) => { const w = word(k), G = groups.get(k); return `<button type="button" class="apChip apThWord" aria-pressed="${st.strong === k}" data-strong="${esc(k)}"${G && G.strongs.size > 1 ? ` title="${esc(I18N.t('zusammengeführt: {}', [...G.strongs].join(', ')))}"` : ''}><bdi lang="he" dir="rtl">${esc(w.he)}</bdi> ${esc(w.de)} <small class="muted">${n.toLocaleString(I18N.loc)}</small></button>`; }).join('')}${words.length > shown.length ? `<button type="button" class="apThMore">${esc(I18N.t('+{} weitere', words.length - shown.length))}</button>` : ''}</div>`
+        + (sel ? `<div class="apThSel2"><b>${esc(word(st.strong).de)}</b>${selPlace != null ? ` <button type="button" class="apThMap" data-i="${selPlace}" title="${esc(I18N.t('Ort auf der Karte zeigen'))}">${esc(I18N.t('Auf Karte zeigen'))}</button>` : ''} <small class="muted">${esc(I18N.t('{} Wörter in {} Versen', sel.length.toLocaleString(I18N.loc), nVerses(sel).toLocaleString(I18N.loc)))}</small></div>${refs(sel)}`
           : inSub.length <= 150 ? refs(inSub) : `<p class="muted apThHint">${esc(I18N.t('Wähle ein Wort, um seine Stellen zu sehen.'))}</p>`)
         + '</div>';
     };
@@ -4126,6 +4142,8 @@
       const f = box._thState; if (!f) return;
       const sb = e.target.closest('.apThSub'); if (sb) { f.st.sub = sb.dataset.sub; f.st.strong = ''; f.st.more = false; f.render(); return; }
       const w = e.target.closest('.apThWord'); if (w) { f.st.strong = f.st.strong === w.dataset.strong ? '' : w.dataset.strong; f.render(); return; }
+      const kd = e.target.closest('.apThKind'); if (kd) { f.st.kind = kd.dataset.kind; f.st.strong = ''; f.st.more = false; f.render(); return; }
+      const mp = e.target.closest('.apThMap'); if (mp) { if (!mapUI.BM) return; if ($('#mapPanel').hidden) mapUI.mapOpen(); const i = +mp.dataset.i; requestAnimationFrame(() => requestAnimationFrame(() => mapUI.mapSelect(i, true))); return; }
       const mo = e.target.closest('.apThMore'); if (mo) { f.st.more = true; f.render(); }
     }); }
     box._thState = { st, render };
