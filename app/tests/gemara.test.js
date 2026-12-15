@@ -532,6 +532,7 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
   ['Yevamot','yevamot',241,76582,712,8877],
   ['Ketubot','ketubot',222,66420,724,8430],
   ['Nedarim','nedarim',176,28567,1210,3708],
+  ['Nazir','nazir',129,23867,1392,3167],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -561,7 +562,8 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
       }
     }
     const firstPage=['Yevamot','Nedarim'].includes(title)?3:2;
-    const gaps=title==='Nedarim'?[89,102,112]:[]; // 45b, 52a, 57a contain only Mishnah.
+    // Nedarim 45b, 52a and 57a contain only Mishnah. Nazir 33b is empty.
+    const gaps=({Nedarim:[89,102,112],Nazir:[65]})[title] || [];
     const expectedPages=Array.from({length:pageCount+gaps.length},(_,i)=>i+firstPage);
     assert.deepEqual(pages,new Set(expectedPages.filter(page=>!gaps.includes(page))));
     assert.deepEqual([count,individual,multiple],[words,singles,alternatives]);
@@ -663,4 +665,36 @@ test('Nedarim preserves the discussion, technical senses, split mnemonic and wor
   assert.equal(first('[151,0]',13,'יְפֵרֶנּוּ״').morph,'HVhi3ms/Sp3ms');
   assert.equal(first('[160,3]',22,'נִשְׁאַל').gloss,'wurde gestellt');
   assert.match(first('[181,3]',12,'בִּכְלָאֵי').note,/unsicher/);
+});
+
+test('Nazir distinguishes the frame of a citation and contextual readings across folios',()=>{
+  script('bavli-maagarim/nazir.js');
+  script('bavli-context/nazir.js');
+  const data=script('gemara/nazir.js');
+  const edition=window.BAVLI_BOOKS.Nazir;
+  const first=(addr,i,word)=>at(addr,i-1,word,edition).analyses.find(a=>a.gemara);
+  const completed=new Map([[2,103],[3,136],[4,188],[41,207],[42,134],
+    [52,27],[64,31],[76,153],[117,26],[131,70]]);
+  for(const [addr,ids] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    if(!completed.has(page)) continue;
+    for(const id of ids) if(id){
+      assert.equal(data.readings[id][1],'nazir-terminal');
+      completed.set(page,completed.get(page)-1);
+    }
+  }
+  for(const [page,remaining] of completed) assert.equal(remaining,0,String(page));
+  assert.equal(first('[2,7]',15,'מַדְלִיקִין'),undefined);
+  assert.equal(first('[2,7]',16,'וּמְפָרֵשׁ').gloss,'und er erläutert');
+  assert.equal(first('[2,7]',17,'אֵין'),undefined);
+  assert.equal(first('[9,6]',13,'שְׁלֵימִין״').gloss,'volle');
+  assert.equal(first('[9,7]',1,'תְּנַן').gloss,'wir haben gelernt');
+  assert.equal(first('[41,8]',4,'בַּעַל').gloss,'der Ehemann');
+  assert.equal(first('[41,8]',16,'בְּעָלֶיהָ').gloss,'seine Eigentümer');
+  assert.match(first('[64,0]',10,'אִי').note,/unsicher/);
+  assert.equal(first('[76,3]',7,'רָבֵי').gloss,'wächst es');
+  assert.match(first('[77,0]',1,'עִיקְבֵי').note,/Blattwechsel/);
+  assert.equal(first('[88,10]',8,'ב').gloss,'zwei');
+  assert.equal(first('[131,3]',2,'רַבִּי').gloss,'Rabbi');
+  assert.equal(first('[131,3]',17,'וְרַב').gloss,'und groß ist');
 });
