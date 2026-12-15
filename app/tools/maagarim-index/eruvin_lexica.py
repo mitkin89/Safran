@@ -13,6 +13,7 @@ from gemara_shabbat_context import plain
 AUTHORS = ('Jastrow', 'Levy', 'Krauss')
 CITE = re.compile(r'\bb?Er(?:ub|uw|uv)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 PESACHIM = re.compile(r'\bb?Pes(?:ach)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+YOMA = re.compile(r'\bb?(?:Yoma|Jom(?:a)?)\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 OTHER = re.compile(r'(?:\b[YyJj]\.|\bTosef\w*\.?|\bTos\.)\s*$')
 
 
@@ -32,7 +33,7 @@ def triples(words):
 
 class Lexica:
     def __init__(self, pattern=CITE):
-        marker = {CITE: 'Er', PESACHIM: 'Pes'}[pattern]
+        markers = {CITE: ('Er',), PESACHIM: ('Pes',), YOMA: ('Yoma', 'Jom')}[pattern]
         _, self.heads = lexica()
         self.pages = defaultdict(set)
         self.phrases = defaultdict(set)
@@ -40,7 +41,7 @@ class Lexica:
             with gzip.open(APP / 'bundled' / 'dict' / (key + '.json.gz')) as stream:
                 doc = json.load(stream)
             for i, entry in enumerate(doc['html']):
-                if marker not in entry or not doc['heads'][i]:
+                if not any(marker in entry for marker in markers) or not doc['heads'][i]:
                     continue
                 for page, snippet in citations(entry, pattern):
                     self.pages[d, i].add(page)
