@@ -137,7 +137,9 @@ window.MidrashRabbah = (() => {
         .catch(() => { pending.delete(title); return null; }));
     }
     const book = await pending.get(title);
-    if (book?.title !== title || book.textHash !== doc.textHash) return;
+    // Kein Vergleich über den ganzen Text: Hat Sefaria irgendwo im Traktat etwas korrigiert, bleiben die übrigen
+    // Abschnitte anklickbar. Jeder Abschnitt wird beim Anzeigen einzeln geprüft (Wortzahl und Prüfsumme, checkedTokens).
+    if (book?.title !== title) return;
     resources ??= Promise.all([
       loadLexicon(lazy),
       lazy('mishnah-morph.js', () => window.MishnahMorph),
