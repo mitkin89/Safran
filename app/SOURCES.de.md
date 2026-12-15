@@ -274,9 +274,17 @@ Tosefta nach der Wiener Handschrift (Österreichische Nationalbibliothek, Cod. h
 
 Die Wortkarten der Wiener Tosefta in allen sechs Ordnungen (`tosefta-morph/`) zeigen eigene, kontextuell geprüfte Grammatikvorschläge und getrennt davon die Belege der Akademie für die hebräische Sprache (Maʾagarim). Grammatikverweise beziehen sich auf M. H. Segal, *A Grammar of Mishnaic Hebrew*, und Miguel Pérez Fernández, *An Introductory Grammar of Rabbinic Hebrew*. Bei Bibelparallelen sind Analysen der [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Lemma-Tabelle](https://github.com/openscriptures/HebrewLexicon)) an die belegte Wortform und Segmentierung angepasst. Zum Prüfstand siehe `tools/tosefta/README.md`.
 
-### Jeruschalmi Berakhot und Pea
+### Jeruschalmi Berakhot, Pea und Demai
 
-Die Wortkarten zu Berakhot 1–9 (`yerushalmi-context/berakhot.js`) und Pea 1–8 (`yerushalmi-context/peah.js`) ergänzen die Angaben von Maʾagarim um eigene, maschinell und mit KI erstellte Grammatikvorschläge und deutsche Kurzglossen. Die Zuordnung gilt für die punktierte Sefaria-Textfassung mit dem im Datensatz gespeicherten SHA-256-Wert. Sie umfasst in Berakhot 38.145 Wortpositionen in 597 Diskussionsabschnitten und in Pea 18.060 Wortpositionen in 347 Diskussionsabschnitten. Vorangestellte Mischna-Texte und Überschriften bleiben ausgenommen.
+Die Wortkarten ergänzen die Angaben von Maʾagarim um eigene, maschinell und mit KI erstellte Grammatikvorschläge und deutsche Kurzglossen. Die Zuordnung gilt für die punktierte Sefaria-Textfassung mit dem im jeweiligen Datensatz gespeicherten SHA-256-Wert. Vorangestellte Mischna-Texte und Überschriften bleiben ausgenommen.
+
+| Traktat | Diskussionsabschnitte | Wortpositionen | Datensatz |
+| --- | ---: | ---: | --- |
+| Berakhot 1–9 | 597 | 38.145 | `yerushalmi-context/berakhot.js` |
+| Pea 1–8 | 347 | 18.060 | `yerushalmi-context/peah.js` |
+| Demai 1–7 | 256 | 14.639 | `yerushalmi-context/demai.js` |
+
+In Demai bleibt die Wortzählung des Lesetextes auch dann erhalten, wenn ein Wort auf mehrere Positionen verteilt ist. In 5,6,3 steht אם מעשרין als eine Position. Die Wortkarte erläutert die beiden Bestandteile. Die drei Pachtformen in 6,1,4 werden nach der Art der Gegenleistung unterschieden.
 
 „Formvergleich“ bezeichnet eine Zuordnung anhand einer Formenliste oder einer Parallelstelle. „Kontextvorschlag“ berücksichtigt auch das Satzumfeld, etwa einen Gebetsanfang, eine Namensfolge oder in Pea den Unterschied zwischen פֶּרֶט (abgefallene Einzelbeere) und פְּרָט ל־ (ausgenommen). „Nachprüfen“ markiert unter anderem seltene Formen, getrennte Wortteile, unvollständige Flexionsangaben und dialektübergreifende Vergleiche. Auch die übrigen Vorschläge sind keine durchgehend philologisch geprüfte Edition. Die Maʾagarim-Angaben bleiben gesondert sichtbar.
 
