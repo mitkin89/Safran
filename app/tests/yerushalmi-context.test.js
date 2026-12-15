@@ -406,3 +406,54 @@ test('Niddah distinguishes similar forms and preserves checked sentence evidence
   const addresses = Object.keys(nid.units).map(a => JSON.parse(a));
   assert.deepEqual(addresses.filter(([ch]) => ch === 3), [[3, 0, 1]]);
 });
+
+test('Jerusalem Talmud distinguishes the functions of בעי and the place name Ai', () => {
+  for (const [name, ch, hal, sec, pos, word, gloss] of [
+    ['Avodah Zarah', 5, 10, 4, 39, 'בָּעֵי', 'fragt'],
+    ['Berakhot', 1, 1, 8, 5, 'בָּעֵי', 'bringt vor'],
+    ['Bava Metzia', 2, 4, 2, 39, 'בְּעֵי', 'sucht'],
+    ['Moed Katan', 3, 7, 18, 140, 'בָּעֵי', 'möchte'],
+    ['Sukkah', 5, 2, 4, 18, 'בָּעֵי', 'benötigt']
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name];
+    const reading = at(sec, pos, word, edition, ch, hal).analyses[0];
+    assert.match(reading.description, /Peʿal, aktives Partizip/);
+    assert.equal(reading.gloss, gloss, name);
+    if (name === 'Sukkah') assert.match(reading.note, /Sokoloff S. 108.*Satzbeleg/);
+  }
+  const sotah = window.YERUSHALMI_BOOKS['Jerusalem Talmud Sotah'];
+  const ai = at(6, 41, 'בָּעַי', sotah, 7, 5).analyses[0];
+  assert.equal(ai.lemma, 'עי');
+  assert.equal(ai.description, 'Ortsname');
+});
+
+test('Jerusalem Talmud distinguishes תני in quotations, commands and nouns', () => {
+  for (const [name, ch, hal, sec, pos, word, gloss, grammar] of [
+    ['Bava Metzia', 4, 1, 2, 31, 'וְתַנִּי', 'und trage vor', /Imperativ/],
+    ['Berakhot', 1, 1, 12, 27, 'וְתַנִּי', 'und er lehrte', /Perfekt/],
+    ['Avodah Zarah', 5, 4, 4, 44, 'דְתַנֵּי', 'wie gelehrt wird', /passives Partizip/],
+    ['Nazir', 8, 1, 3, 94, 'תְּנַי', 'Bedingung', /Hebr.*Substantiv/],
+    ['Shabbat', 7, 2, 17, 31, 'תַּנָּיֵ', 'ein Tradent', /Aram.*Substantiv/],
+    ['Shabbat', 7, 2, 17, 32, 'תַנֵּי', 'lehrt', /aktives Partizip/]
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name];
+    const reading = at(sec, pos, word, edition, ch, hal).analyses[0];
+    assert.equal(reading.gloss, gloss, name);
+    assert.match(reading.description, grammar);
+  }
+});
+
+test('Textual variants retain both the original tokens and a qualified reading', () => {
+  const eruvin = window.YERUSHALMI_BOOKS['Jerusalem Talmud Eruvin'];
+  for (const [i, word] of ['בְּקַרְ', 'תָּנִי'].entries()) {
+    const card = at(3, 42 + i, word, eruvin, 3, 2);
+    assert.equal(card.status, 'partial');
+    assert.equal(card.analyses[0].lemma, 'קרתני');
+    assert.ok(card.analyses[0].note.includes('Teil ' + (i + 1) + ' von 2'));
+  }
+  const yevamot = window.YERUSHALMI_BOOKS['Jerusalem Talmud Yevamot'];
+  const variant = at(3, 46, 'תני', yevamot, 10, 5);
+  assert.equal(variant.status, 'partial');
+  assert.match(variant.analyses[0].description, /Lesungsvorschlag/);
+  assert.match(variant.analyses[0].note, /Guggenheimer.*Anm. 129.*15,4,4/);
+});
