@@ -765,7 +765,7 @@ def analyze_segment(model, ref, raw, words, stops, initial_data):
                 'terminal',
                 case['lemma'],
                 case['morph'],
-                '',
+                case.get('subject', '-').strip('-'),
                 case['gloss'],
                 f'{model.label} · KI-Einzellesung am Beleg',
                 case['note'].strip('-'),
@@ -786,7 +786,7 @@ def analyze_segment(model, ref, raw, words, stops, initial_data):
         key = contextual_role(model.roles, w, m, '' if i in stops else prev, '' if i + 1 in stops else nxt)
         if i in individual:
             key = individual[i]
-        elif category == 'extra' and model.title == 'Eruvin' and model.local[w]['role'] != 'e':
+        elif category == 'extra' and model.title in ('Eruvin', 'Pesachim') and model.local[w]['role'] != 'e':
             key = model.local[w]['role']
         elif w in model.manual and category == 'rule' and model.manual[w][3] != 'e':
             key = model.manual[w][3]
@@ -804,7 +804,7 @@ def analyze_segment(model, ref, raw, words, stops, initial_data):
             main(m).startswith('Nc')
             and key in ('v', 'p', 'H', 'j', 'k', 'f', 't', 'm', 'x', 'O', 'l', 'u')
             and plain(w) not in TITLES
-            and (category == 'tentative' or (model.title == 'Eruvin' and category == 'extra'))
+            and (category == 'tentative' or (model.title in ('Eruvin', 'Pesachim') and category == 'extra'))
         ):
             key = 'U'
         if category == 'rule' and plain(w) == 'מנא' and m == 'ANp':
@@ -833,6 +833,8 @@ def analyze_segment(model, ref, raw, words, stops, initial_data):
             if meaning:
                 g = meaning
                 note = (note + ' ' if note else '') + 'Glosse zur Grundform.'
+        if model.title == 'Pesachim':
+            key, g, note = model.finalize(category, w, l, m, key, g, note)
         if not plain(l):
             raise ValueError((ref, i, w, l))
         answers[i] = (model.title.lower() + '-' + category, (reading(l, m, source, g, ROLES[key], note, sub),))

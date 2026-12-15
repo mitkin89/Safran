@@ -1,0 +1,148 @@
+"""Filterable first readings with position-bound evidence for Pesachim."""
+import argparse
+from collections import Counter, defaultdict
+from contextlib import closing
+import json
+from pathlib import Path
+import sqlite3
+
+import xlsxwriter
+
+from compare_gemara import Comparison, segments
+from eruvin_lexica import Lexica, PESACHIM
+from export_berakhot_check import context
+from export_gemara import APP, QUERY, descriptions, details
+from gemara_comparison import skeleton
+from gemara_evidence import clean
+
+
+def export(db, path):
+    tid, expected = db.execute("SELECT id,woerter-ausgeschlossen FROM traktat WHERE titel='Pesachim'").fetchone()
+    model = Comparison()
+    model.train(APP / 'gemara')
+    predictions = {}
+    sections = defaultdict(dict)
+    for span in segments(db, 'Pesachim'):
+        result = model.predict([clean(r[3]) for r in span])
+        for (daf, seg, i, word), prediction in zip(span, result, strict=True):
+            sections[daf, seg][i] = word
+            predictions[daf, seg, i] = prediction
+    audit = {r[:3]: r[3:] for r in db.execute(
+        'SELECT blatt,segment,wort_nr,maagarim,beleg,formvergleich,formquelle,paradigma,'
+        'ausgangsstatus,vorher FROM pesachim_abgleich'
+    )}
+    if len(audit) != expected or predictions.keys() != audit.keys():
+        raise ValueError('Missing Pesachim comparisons')
+    lexica = Lexica(PESACHIM)
+    codes = descriptions(db)
+    pages = defaultdict(Counter)
+    with xlsxwriter.Workbook(path, {'constant_memory': True, 'strings_to_urls': False,
+                                    'strings_to_formulas': False}) as wb:
+        header = wb.add_format(dict(bold=True, bg_color='#143A4D', font_color='white',
+                                    valign='vcenter', text_wrap=True))
+        wrap = wb.add_format(dict(text_wrap=True, valign='vcenter'))
+        rtl = wb.add_format(dict(font_size=13, reading_order=2, align='right', valign='vcenter', text_wrap=True))
+        intro = wb.add_worksheet('Prüfung')
+        index = wb.add_worksheet('Blätter')
+        ws = wb.add_worksheet('Wortstellen')
+        ws.set_default_row(56)
+        ws.freeze_panes(1, 4)
+        ws.write_row(0, 0, ['Blatt', 'Segment', 'Wort Nr.', 'Wort', 'Grundform', 'Bedeutung', 'Grammatik',
+                            'Subjektklitikon', 'Funktion', 'Kontext', 'Prüfstand', 'Hinweis', 'Quelle',
+                            'Sprache', 'Code', 'Formvergleich', 'Formquelle', 'Siegal S. · Paradigma',
+                            'Maʾagarim', 'Akademiebeleg', 'Maʾagarim-ID', 'Vergleichstreffer',
+                            'Zweiter Vergleich', 'Vergleichslemma', 'Vergleichscode', 'Vergleichsbasis',
+                            'Punktiertes Stichwort', 'Lemma und Blatt', 'Wortfolge auf dem Blatt',
+                            'Ausgangsstatus', 'Erste Ausgangslesart', 'Ausgangscode'], header)
+        widths = [10, 11, 11, 19, 22, 30, 43, 15, 23, 54, 28, 67, 38, 16, 24, 30, 35, 17, 32,
+                  35, 17, 18, 24, 19, 22, 18, 33, 34, 47, 20, 22, 22]
+        for j, width in enumerate(widths):
+            ws.set_column(j, j, width, rtl if j in (3, 4, 9, 19, 23, 30) else wrap)
+        count = 0
+        for row in db.execute(QUERY, (tid,)):
+            if row[5] != 1:
+                continue
+            key = row[:3]
+            d = details(row, codes)
+            ma, evidence, status, refs, paradigm, previous, old = audit.pop(key)
+            prior = json.loads(old)
+            lemma, code, mode = predictions.pop(key)
+            match = ('offen' if not code else 'Code weicht ab' if code != row[7] else
+                     'nur Code gleich' if not lemma else 'Lemma weicht ab' if lemma != skeleton(row[6])
+                     else 'Lemma und Code gleich')
+            segment = sections[row[:2]]
+            hints = lexica.lookup(row[0], segment, row[2], row[6])
+            found = bool(refs or paradigm or ma.startswith('Grundform'))
+            page = pages[row[0]]
+            page['count'] += 1
+            page['single'] += row[4] == 'pesachim-terminal'
+            page['uncertain'] += row[4] in ('pesachim-extra', 'pesachim-tentative')
+            page['table'] += bool(refs or paradigm)
+            page['academy'] += ma.startswith('Grundform')
+            page['none'] += not found
+            page['hint'] += not found and any(hints)
+            page['same'] += match == 'Lemma und Code gleich'
+            page['different'] += match == 'Code weicht ab'
+            count += 1
+            ws.write_row(count, 0, [*d[:4], d[6], d[11], d[9], d[10], d[12], context(segment, row[2]),
+                                    d[4], d[13], d[14], d[7], d[8], status, refs, paradigm,
+                                    ma or 'Kein Stellenbeleg', evidence, d[16], 'ja' if found else 'nein',
+                                    match, lemma, code, mode, *hints, previous, *(prior[0][:2] if prior else ('', ''))])
+        if count != expected or predictions or audit or len(pages) != 240:
+            raise ValueError('Incomplete Pesachim export')
+        ws.autofilter(0, 0, count, len(widths) - 1)
+        fields = ['count', 'single', 'uncertain', 'table', 'academy', 'none', 'hint', 'same', 'different']
+        index.freeze_panes(1, 1)
+        index.set_column(0, len(fields), 19)
+        index.set_row(0, 54)
+        index.write_row(0, 0, ['Blatt', 'Wortstellen', 'KI-Einzellesung', 'Unsicher oder vorläufig',
+                               'Form oder Paradigma', 'Maʾagarim vergleichbar', 'Kein Vergleichstreffer',
+                               'Davon mit Wörterbuchhinweis', 'Zweiter Vergleich · Lemma und Code gleich',
+                               'Zweiter Vergleich · Code weicht ab'], header)
+        line = 2
+        for i, (daf, page) in enumerate(pages.items(), 1):
+            index.write_url(i, 0, f'internal:Wortstellen!A{line}', string=daf)
+            index.write_row(i, 1, [page[k] for k in fields])
+            line += page['count']
+        totals = sum(pages.values(), Counter())
+        intro.set_column(0, 0, 30)
+        intro.set_column(1, 1, 95, wrap)
+        intro.set_default_row(64)
+        intro.write_row(0, 0, ['Pessachim 2a–121b', 'Gemara · 240 Blattseiten'], header)
+        notes = [
+            ('Lesen', f"{count} Wortstellen. Unter „Blätter“ führt ein Klick zur ersten Zeile der Seite. "
+             "Das Blatt „Wortstellen“ zeigt die erste Lesart je Position. Alternativen stehen in Safran."),
+            ('Prüfstand', f"{totals['single']} KI-Einzellesungen im Satz. Die übrigen Einträge sind Vorschläge. "
+             f"Besonders prüfbedürftig sind {totals['uncertain']} unsichere oder vorläufige Formanalysen. "
+             "Die menschliche Prüfung steht aus."),
+            ('Vergleichstreffer', f"{totals['table']} Treffer in lokalen Formtabellen oder Paradigmen und "
+             f"{totals['academy']} vergleichbare Grundformen am Ort in Maʾagarim. Die Gruppen überschneiden sich. "
+             f"{totals['none']} Stellen haben in keinem der beiden Vergleiche einen Treffer."),
+            ('Grammatik', 'Die Seitenangaben stammen aus lokalen Tabellen zu Bar-Asher Siegal (2013) und '
+             'Sokoloff, DJBA (2002). Die Bücher wurden nicht erneut durchgesehen. Ein übereinstimmendes '
+             'Konsonantenmuster allein sichert die Analyse im Satz nicht.'),
+            ('Zweiter Vergleich', f"Ein Algorithmus vergleicht mit 33 anderen Traktaten anhand der punktierten "
+             f"Wörter und Positionslücken. Bei {totals['same']} Stellen stimmen Lemma und Code überein. "
+             f"Bei {totals['different']} weicht der Code ab. Die Quellen überschneiden sich."),
+            ('Wörterbücher', f"Für {totals['hint']} Stellen ohne Vergleichstreffer gibt es Suchhinweise in "
+             "Jastrow, Levy oder Krauss. Punktierung, Blattverweis beim Lemma und Dreierfolge im Zitat "
+             "werden getrennt ausgewiesen. Die Hinweise bestätigen die Lesart nicht."),
+            ('Quellen', 'Sefaria, Pesachim (merged), Safran, Maʾagarim, Berakhot, Eruvin 2a–5b und die '
+             'gemeinsamen Schabbat-Regeln. Bibelvergleiche mit Open Scriptures Hebrew Bible und '
+             'HebrewLexicon (CC BY 4.0).'),
+            ('Nummerierung', 'Das Segment und die Wortnummer zählen ab 1. Mischna und erkannte Zitate '
+             'sind ausgespart. Lücken bleiben erhalten. ⟦…⟧ markiert das Wort im Kontext.'),
+        ]
+        for n, (heading, text) in enumerate(notes, 1):
+            intro.write(n, 0, heading, header)
+            intro.write(n, 1, text)
+    return totals
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('database', type=Path)
+    parser.add_argument('output', type=Path)
+    args = parser.parse_args()
+    with closing(sqlite3.connect(args.database.resolve().as_uri() + '?mode=ro', uri=True)) as db:
+        print(export(db, args.output))

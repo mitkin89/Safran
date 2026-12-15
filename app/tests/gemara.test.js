@@ -386,3 +386,45 @@ test('Eruvin has source-aware suggestions through 105a, distinct from individual
   assert.equal(first('[208,9]',19)[1],'HVqrmsa/Sp3fs');
   assert.equal(first('[208,10]',18)[0],'רבנן');
 });
+
+test('Pesachim 2a–121b keeps source positions and separates proposals from individual readings',()=>{
+  script('bavli-maagarim/pesachim.js');
+  script('bavli-context/pesachim.js');
+  const data=script('gemara/pesachim.js');
+  const pesachim=window.BAVLI_BOOKS.Pesachim;
+  assert.equal(data.textHash,pesachim.textHash);
+  let count=0,singles=0,alternatives=0;
+  const pages=new Set();
+  for(const [addr,ids] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    pages.add(page);
+    assert.equal(ids.length,pesachim.units[addr][0]);
+    for(const id of ids) if(id){
+      const [word,status,options]=data.readings[id];
+      assert.ok(word && data.labels[status] && status.startsWith('pesachim-'));
+      const [lemma,morph,,gloss,role]=options[0];
+      assert.ok(lemma && morph && gloss.trim() && role);
+      if(status==='pesachim-terminal') singles++;
+      else assert.ok(page!==2 && page!==241);
+      if(options.length>1) alternatives++;
+      count++;
+    }
+  }
+  assert.deepEqual([Math.min(...pages),Math.max(...pages),pages.size],[2,241,240]);
+  assert.deepEqual([count,singles,alternatives],[76846,366,8822]);
+  const first=(addr,i,word)=>cards.card(pesachim,pesachim.units[addr][2].find(r=>r[0]===i-1),
+    null,'local',word,[addr,i-1]).analyses.find(a=>a.gemara);
+  assert.equal(first('[2,2]',3,'אוֹר').morph,'HVqp3ms');
+  assert.equal(first('[2,2]',7,'אוֹר״').morph,'HNcbsa');
+  assert.equal(first('[2,2]',20,'נְהַר').gloss,'wurde hell');
+  assert.equal(first('[2,3]',5,'שָׁמֶשׁ').gloss,'die Sonne');
+  assert.match(first('[4,8]',25,'נַגְהֵי״').note,/Vorabend/);
+  assert.match(first('[5,9]',23,'קָאָכֵילְנָא').description,/Subjektklitikon.*1\. Pers/);
+  assert.equal(data.readings[data.units['[5,9]'][22]][2][0][4],'Prädikat');
+  assert.ok(data.units['[22,4]'].slice(1,20).every(id=>!id));
+  assert.match(first('[22,4]',21,'וְתַנְיָא').note,/Nebenfragen/);
+  assert.match(first('[69,14]',2,'דְּנִפְדּוּ').description,/Nif‘al/);
+  assert.equal(first('[241,1]',17,'שְׁאֵיל').gloss,'fragte');
+  assert.equal(first('[241,1]',17,'שָׁאַל'),undefined);
+  assert.match(first('[241,1]',30,'שְׁתַּיִם').note,/Segenssprüche/);
+});

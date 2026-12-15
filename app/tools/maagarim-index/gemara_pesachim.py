@@ -1,0 +1,94 @@
+"""Pesachim. Keep source readings distinct from morphological suggestions."""
+from collections import defaultdict
+import re
+
+from gemara_berakhot import incomplete
+import gemara_eruvin as er
+import gemara_shabbat_context as sc
+from gemara_evidence import clean, table
+from gemara_analysis import reading
+
+LABELS = {k.replace('eruvin-', 'pesachim-'): v.replace('Eruvin', 'Pessachim') for k, v in er.LABELS.items()}
+
+
+def training_segments():
+    # Only the address-bound Eruvin opening. Never join context across a masked position.
+    segments = defaultdict(list)
+    for r in table('eruvin'):
+        ref, i = r['ref'].split('.')
+        seq = segments[ref]
+        if len(seq) >= int(i):
+            raise ValueError(f'Unordered Eruvin training row {r["ref"]}')
+        while len(seq) < int(i) - 1:
+            seq.append(('', None))
+        if r['lemma'] == '-':
+            seq.append(('', None))
+        else:
+            seq.append((clean(r['word']), reading(r['lemma'], r['morph'], 'Eruvin', r['gloss'],
+                        sc.ROLES[r['role']], '', r['subject'].strip('-'))))
+    return segments
+
+
+# The shared role model sees many reported sayings. Outside speech formulas,
+# keep the broader predicate label instead of calling any frequent verb a speech verb.
+SPEECH = {'אמר', 'תני', 'שאל', 'דרש', 'קרא', 'קרי', 'ענה', 'עני', 'תוב', 'הגיד'}
+
+
+def proposal_role(lemma, morph, key):
+    base = sc.plain(lemma.split('/')[-1])
+    if key == 'v' and base not in SPEECH:
+        return 'p'
+    if key == 'H' and sc.main(morph).startswith('Pp'):
+        return 'K'
+    if key == 'H' and base not in ('הוי', 'היה', 'יכול', 'יכל', 'בעי', 'צריך'):
+        return 'p'
+    return key
+
+
+class Model(sc.Model):
+    def __init__(self):
+        super().__init__(training_segments(), 'Pesachim')
+        self.label = 'Pessachim'
+        for ref, r in self.passages.items():
+            if (not r['lemma'] or not r['gloss'] or r['role'] not in sc.ROLES
+                    or not re.fullmatch(r'[HA][a-zA-Z0-9/]+', r['morph']) or incomplete(r['morph'])):
+                raise ValueError(f'Invalid individual reading at {ref}')
+        self.local = {}
+        for r in table('pesachim-forms'):
+            w = clean(r['word'])
+            if (not w or w in self.local or not r['gloss'] or r['role'] not in sc.ROLES
+                    or (r['lemma'] == '-') != (r['morph'] == '-')
+                    or not re.fullmatch(r'-|[HA][a-zA-Z0-9/]+', r['morph'])
+                    or not re.fullmatch(r'-|[123][mfc][sp]', r['subject'])):
+                raise ValueError(r)
+            self.local[w] = r
+
+    def finalize(self, category, w, l, m, key, g, note):
+        if category != 'terminal':
+            key = proposal_role(l, m, key)
+            if not g and w in self.local:
+                g = self.local[w]['gloss']
+                note = (note + ' Vorschlag zur Wortform aus der Pessachim-Liste.').strip()
+        return key, g, note
+
+    def choose(self, w, left, right, lang, status, options):
+        result = super().choose(w, left, right, lang, status, options)
+        r = self.local.get(w)
+        if r and r['lemma'] != '-' and status != 'verse' and (
+                not result or incomplete(result[2]) or result[0] in ('tentative', 'form')):
+            return ('extra', r['lemma'], r['morph'], r['subject'].strip('-'), r['gloss'],
+                    'Pessachim · Formenliste', 'Vorläufige Formanalyse. Satzfunktion und Bedeutung können abweichen.')
+        if result and result[0] == 'match':
+            return (*result[:5], 'Vergleich mit Berakhot und Eruvin 2a–5b', result[6])
+        return result
+
+
+class Comparison(er.Comparison):
+    def check(self, daf, n, i, word, record, status, options, original):
+        if not options or not all(options[0][j] for j in (0, 1, 3, 4)) or incomplete(options[0][1]):
+            raise ValueError(f'Incomplete Pesachim proposal at {daf}:{n}.{i} {word}')
+        return super().check(daf, n, i, word, record, status, options, original)
+
+    def save(self, db):
+        db.execute(er.SCHEMA.replace('eruvin_abgleich', 'pesachim_abgleich'))
+        db.executemany('INSERT INTO pesachim_abgleich VALUES(?,?,?,?,?,?,?,?,?,?)', self.rows)
