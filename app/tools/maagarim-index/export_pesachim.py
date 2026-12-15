@@ -1,4 +1,4 @@
-"""Filterable first readings with position-bound evidence for Pesachim and Yoma."""
+"""Filterable first readings with position-bound evidence for Pesachim, Yoma and Sukkah."""
 import argparse
 from collections import Counter, defaultdict
 from contextlib import closing
@@ -9,7 +9,7 @@ import sqlite3
 import xlsxwriter
 
 from compare_gemara import Comparison, segments
-from eruvin_lexica import Lexica, PESACHIM, YOMA
+from eruvin_lexica import Lexica, PESACHIM, SUKKAH, YOMA
 from export_berakhot_check import context
 from export_gemara import APP, QUERY, descriptions, details
 from gemara_comparison import skeleton
@@ -21,6 +21,7 @@ def export(db, path, title='Pesachim'):
     heading, pattern, page_count = {
         'Pesachim': ('Pessachim 2a–121b', PESACHIM, 240),
         'Yoma': ('Joma 2a–88a', YOMA, 172),
+        'Sukkah': ('Sukka 2a–56b', SUKKAH, 110),
     }[title]
     slug = title.lower()
     tid, expected = db.execute("SELECT id,woerter-ausgeschlossen FROM traktat WHERE titel=?", (title,)).fetchone()
@@ -142,7 +143,7 @@ def export(db, path, title='Pesachim'):
             ('Grammatik', 'Die Seitenangaben stammen aus lokalen Tabellen zu Bar-Asher Siegal (2013) und '
              'Sokoloff, DJBA (2002). Die Bücher wurden nicht erneut durchgesehen. Ein übereinstimmendes '
              'Konsonantenmuster allein sichert die Analyse im Satz nicht.'),
-            ('Zweiter Vergleich', f"Ein Algorithmus vergleicht mit 32 anderen Traktaten anhand der punktierten "
+            ('Zweiter Vergleich', f"Ein Algorithmus vergleicht mit {len(model.books)} anderen Traktaten anhand der punktierten "
              f"Wörter und Positionslücken. Bei {totals['same']} Stellen stimmen Lemma und Code überein. "
              f"Bei {totals['different']} weicht der Code ab. Die Quellen überschneiden sich."),
             ('Wörterbücher', f"Für {totals['hint']} Stellen ohne Vergleichstreffer gibt es Suchhinweise in "
@@ -166,7 +167,9 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('database', type=Path)
     parser.add_argument('output', type=Path)
-    parser.add_argument('--yoma', action='store_true', help='Export Yoma instead of Pesachim.')
+    target = parser.add_mutually_exclusive_group()
+    for title in ('Yoma', 'Sukkah'):
+        target.add_argument('--' + title.lower(), dest='title', action='store_const', const=title)
     args = parser.parse_args()
     with closing(sqlite3.connect(args.database.resolve().as_uri() + '?mode=ro', uri=True)) as db:
-        print(export(db, args.output, 'Yoma' if args.yoma else 'Pesachim'))
+        print(export(db, args.output, args.title or 'Pesachim'))

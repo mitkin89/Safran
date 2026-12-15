@@ -44,10 +44,10 @@ LABELS = {
 }
 LABELS.update({'ber-'+k:v+' · Vorschlag' for k,v in METHODS.items() if k not in ('double','prior')})
 LABELS.update(gemara_review.LABELS)
-LABELS.update(sc.LABELS)
-LABELS.update(er.CARD_LABELS)
-LABELS.update(ps.LABELS)
-LABELS.update(ps.YOMA_LABELS)
+BASE_LABELS = LABELS.copy()
+CARD_LABELS = {'Shabbat': sc.LABELS, 'Eruvin': er.CARD_LABELS, **ps.CARD_LABELS}
+for labels in CARD_LABELS.values():
+    LABELS.update(labels)
 CHECKED = {'agree','resolved','ambiguous','partial'}
 SUPPLEMENT = CHECKED | {'formula','corroborated','additional','phrase','form','multiple','verse','syntax','compare','prefix'}
 SCHEMA = """
@@ -112,7 +112,7 @@ class Output:
             model = er.model(rows,opening)
             amendments = ()
             comparison = er.Comparison(Followup())
-        elif title in ('Pesachim', 'Yoma'):
+        elif title in ps.TITLES:
             early_pages = set()
             rows = sc.outside_quotes(rows, title, early_pages)
             model = ps.Model(title)
@@ -128,10 +128,10 @@ class Output:
         eligible = sum(sum(bool(w) for w in raw) for raw,_,_ in rows.values())
         tid = self.db.execute('INSERT INTO traktat(titel,text_hash,woerter,ausgeschlossen) VALUES(?,?,?,?)',
                               (title,book['textHash'],total,total-eligible)).lastrowid
-        labels = {k:v for k,v in LABELS.items() if k not in (gemara_shabbat.STATUS,'eruvin-context') and k not in sc.LABELS and k not in er.CARD_LABELS and k not in ps.LABELS and k not in ps.YOMA_LABELS and
+        labels = {k:v for k,v in BASE_LABELS.items() if k not in (gemara_shabbat.STATUS,'eruvin-context') and
                   (review or k in SUPPLEMENT or k.startswith('pilot-'))}
         if model:
-            labels.update({'Yoma': ps.YOMA_LABELS, 'Pesachim': ps.LABELS, 'Eruvin': er.CARD_LABELS, 'Shabbat': sc.LABELS}[title])
+            labels.update(CARD_LABELS[title])
         if opening_status:
             labels[opening_status] = LABELS[opening_status]
         observations, db_index, cards, units, stats = [], {}, {}, {}, Counter()
@@ -234,7 +234,7 @@ class Output:
                 raise ValueError(f'Expected only {self.only}')
         elif expected != self.db.execute('SELECT count(*) FROM gegenpruefung').fetchone():
             raise ValueError('Missing Berakhot reviews')
-        for title in ('Eruvin', 'Pesachim', 'Yoma'):
+        for title in ('Eruvin', *ps.TITLES):
             expected = self.db.execute('SELECT woerter-ausgeschlossen FROM traktat WHERE titel=?', (title,)).fetchone()
             if expected:
                 found = self.db.execute(f'''SELECT count(*) FROM stelle s JOIN {title.lower()}_abgleich e
@@ -266,7 +266,7 @@ if __name__ == '__main__':
     parser.add_argument('cache',type=Path)
     parser.add_argument('output',type=Path)
     selected = parser.add_mutually_exclusive_group()
-    for title in ('Berakhot', 'Eruvin', 'Pesachim', 'Yoma'):
+    for title in ('Berakhot', 'Eruvin', *ps.TITLES):
         selected.add_argument('--' + title.lower(), dest='target', action='store_const', const=title,
                               help=f'Use all books as evidence but emit only {title} and its card data.')
     args = parser.parse_args()

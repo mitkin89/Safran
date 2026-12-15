@@ -482,3 +482,42 @@ test('Yoma cards distinguish similar words by their immediate context',()=>{
   assert.equal(first('[174,9]',1).analyses[0].gloss,'trägt vor');
   assert.equal(first('[174,9]',2).analyses[0].gloss,'ein Tradent');
 });
+
+test('Sukkah 2a–56b retains quotation gaps and identifies readings by address and word',()=>{
+  script('bavli-maagarim/sukkah.js');
+  script('bavli-context/sukkah.js');
+  const data=script('gemara/sukkah.js');
+  const sukkah=window.BAVLI_BOOKS.Sukkah;
+  assert.equal(data.textHash,sukkah.textHash);
+  const pages=new Set();
+  let count=0,singles=0,alternatives=0;
+  for(const [addr,ids] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    pages.add(page);
+    assert.equal(ids.length,sukkah.units[addr][0]);
+    for(const id of ids) if(id){
+      const [word,status,options]=data.readings[id];
+      assert.ok(word && data.labels[status] && status.startsWith('sukkah-'));
+      const [lemma,morph,,gloss,role]=options[0];
+      assert.ok(lemma && morph && gloss.trim() && role);
+      if(status==='sukkah-terminal') singles++;
+      else assert.ok(page!==2 && page!==111);
+      if(options.length>1) alternatives++;
+      count++;
+    }
+  }
+  assert.deepEqual([Math.min(...pages),Math.max(...pages),pages.size],[2,111,110]);
+  assert.deepEqual([count,singles,alternatives],[29386,724,3390]);
+  const start=data.units['[2,2]'];
+  assert.ok(start[1] && start[2] && start.slice(3).every(id=>!id));
+  assert.equal(data.units['[11,5]'],undefined);
+  const first=(addr,i,word)=>cards.card(sukkah,sukkah.units[addr][2].find(r=>r[0]===i-1),
+    null,'local',word,[addr,i-1]).analyses.find(a=>a.gemara);
+  assert.match(first('[2,2]',2,'תְּנַן').note,/Eruvin/);
+  assert.equal(first('[3,4]',13,'לַסְּכָךְ').morph,'HR/Td/Ncmsa');
+  assert.equal(first('[22,2]',14,'לְסַכֵּךְ').morph,'HR/Vpc');
+  assert.equal(first('[22,2]',14,'לַסְּכָךְ'),undefined);
+  assert.match(first('[90,5]',19,'דִּמְ').note,/דממשמשי/);
+  assert.equal(first('[111,6]',26,'אִין').gloss,'ja');
+  assert.equal(first('[111,7]',25,'יֹאכֵלוּ״').gloss,'sie werden essen');
+});

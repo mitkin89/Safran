@@ -14,6 +14,7 @@ AUTHORS = ('Jastrow', 'Levy', 'Krauss')
 CITE = re.compile(r'\bb?Er(?:ub|uw|uv)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 PESACHIM = re.compile(r'\bb?Pes(?:ach)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 YOMA = re.compile(r'\bb?(?:Yoma|Jom(?:a)?)\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+SUKKAH = re.compile(r'\bb?Su(?:cc?|kk?)(?:ah?)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 OTHER = re.compile(r'(?:\b[YyJj]\.|\bTosef\w*\.?|\bTos\.)\s*$')
 
 
@@ -33,7 +34,7 @@ def triples(words):
 
 class Lexica:
     def __init__(self, pattern=CITE):
-        markers = {CITE: ('Er',), PESACHIM: ('Pes',), YOMA: ('Yoma', 'Jom')}[pattern]
+        markers = {CITE: ('Er',), PESACHIM: ('Pes',), YOMA: ('Yoma', 'Jom'), SUKKAH: ('Suc', 'Suk')}[pattern]
         _, self.heads = lexica()
         self.pages = defaultdict(set)
         self.phrases = defaultdict(set)

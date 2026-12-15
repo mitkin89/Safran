@@ -49,7 +49,7 @@ class YomaTests(unittest.TestCase):
         import json
         import sqlite3
         from gemara_eruvin_review import YomaReview, fingerprint
-        from gemara_pesachim import YOMA_LABELS, LABELS
+        from gemara_pesachim import CARD_LABELS
 
         key = '79b', 1, 57
         row = YomaReview().pending['79b:1.57']
@@ -63,8 +63,9 @@ class YomaTests(unittest.TestCase):
                 YomaReview([row]).apply(key, word, status, options)
         review = YomaReview([row])
         status, new = review.apply(key, row['word'], old, opts)
-        self.assertIn(status, YOMA_LABELS)
-        self.assertNotIn(status, LABELS)
+        self.assertIn(status, CARD_LABELS['Yoma'])
+        self.assertNotIn(status, CARD_LABELS['Pesachim'])
+        self.assertNotIn(status, CARD_LABELS['Sukkah'])
         self.assertEqual(new[0][3], 'und noch etwas darüber')
         self.assertEqual(new[1:], opts[1:])
         with sqlite3.connect(':memory:') as db:

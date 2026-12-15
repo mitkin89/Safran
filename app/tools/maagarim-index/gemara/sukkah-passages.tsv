@@ -1,0 +1,725 @@
+ref	word	lemma	morph	subject	role	gloss	note
+2a:3.2	תְּנַן	תני	AVqp1cp	-	q	wir haben gelernt	Der Verweis führt zu Mischna Eruvin 1,1. Die Frage nach dem unterschiedlichen Wortlaut beginnt mit מאי שנא im nächsten Segment.
+2a:3.3	הָתָם	התם	AD	-	R	dort	Der Verweis führt zu Mischna Eruvin 1,1. Die Frage nach dem unterschiedlichen Wortlaut beginnt mit מאי שנא im nächsten Segment.
+2a:4.1	מַאי	מאי	APi	-	f	was	-
+2a:4.2	שְׁנָא	שנא	AVqp3ms	-	p	unterscheidet sich	-
+2a:4.3	גַּבֵּי	גבי	AR	-	r	hinsichtlich	-
+2a:4.4	סוּכָּה	סוכה	HNcfsa	-	B	der Laubhütte	-
+2a:4.5	דְּתָנֵי	ד/תני	ATr/Vqrmsa	-	v	dass er lehrt	-
+2a:4.6	פְּסוּלָה	פסול	HAafsa	-	q	ungültig	פסולה gibt das Urteil der Mischna über die Hütte wieder. תקנתא meint die Anweisung, die Höhe des Durchgangs zu verringern.
+2a:4.7	וּמַאי	ו/מאי	AC/Pi	-	f	und was	-
+2a:4.8	שְׁנָא	שנא	AVqp3ms	-	p	unterscheidet sich	-
+2a:4.9	גַּבֵּי	גבי	AR	-	r	hinsichtlich	-
+2a:4.10	מָבוֹי	מבוי	HNcmsa	-	B	der Gasse	-
+2a:4.11	דְּתָנֵי	ד/תני	ATr/Vqrmsa	-	v	dass er lehrt	-
+2a:4.12	תַּקַּנְתָּא	תקנתא	ANcfsd	-	o	die Abhilfe	פסולה gibt das Urteil der Mischna über die Hütte wieder. תקנתא meint die Anweisung, die Höhe des Durchgangs zu verringern.
+2a:5.1	סוּכָּה	סוכה	HNcfsa	-	Thema	die Laubhütte	-
+2a:5.2	דְּאוֹרָיְיתָא	ד/אורייתא	ATr/Ncfsd	-	a	die auf der Tora beruht	-
+2a:5.3	תָּנֵי	תני	AVqrmsa	-	v	er lehrt	-
+2a:5.4	פְּסוּלָה	פסול	HAafsa	-	q	ungültig	-
+2a:5.5	מָבוֹי	מבוי	HNcmsa	-	Thema	die Gasse	-
+2a:5.6	דְּרַבָּנַן	ד/רבנן	ATr/Ncmpa	-	a	deren Regel von den Rabbinen stammt	-
+2a:5.7	תָּנֵי	תני	AVqrmsa	-	v	er lehrt	-
+2a:5.8	תַּקַּנְתָּא	תקנתא	ANcfsd	-	o	die Abhilfe	-
+2a:6.1	וְאִיבָּעֵית	ו/אי/בעי	AC/C/Vqp2ms	-	l	und wenn du willst	-
+2a:6.2	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+2a:6.3	בִּדְאוֹרָיְיתָא	ב/ד/אורייתא	AR/Tr/Ncfsd	-	b	bei einer Vorschrift der Tora	-
+2a:6.4	נָמֵי	נמי	AD	-	d	auch	-
+2a:6.5	תָּנֵי	תני	AVqrmsa	-	v	er lehrt	-
+2a:6.6	תַּקַּנְתָּא	תקנתא	ANcfsd	-	o	die Abhilfe	-
+2a:6.7	מִיהוּ	מיהו	AC	-	k	jedoch	-
+2a:6.8	סוּכָּה	סוכה	HNcfsa	-	Thema	die Laubhütte	-
+2a:6.9	דִּנְפִישִׁי	ד/נפיש	ATr/Aampa	-	y	bei der zahlreich sind	נפישי legt eine Mehrzahl von Bestimmungen nahe. Die überlieferte Form מילתה lässt die genaue Numerusbestimmung offen.
+2a:6.10	מִילָּתַהּ	מלה	ANcfpc/Sp3fs	-	s	ihre Einzelbestimmungen	נפישי legt eine Mehrzahl von Bestimmungen nahe. Die überlieferte Form מילתה lässt die genaue Numerusbestimmung offen.
+2a:6.11	פָּסֵיק	פסק	AVqrmsa	-	p	er entscheidet kurz	-
+2a:6.12	וְתָנֵי	ו/תני	AC/Vqrmsa	-	v	und lehrt	-
+2a:6.13	פְּסוּלָה	פסול	HAafsa	-	q	ungültig	-
+2a:6.14	מָבוֹי	מבוי	HNcmsa	-	Thema	die Gasse	-
+2a:6.15	דְּלָא	ד/לא	ATr/Tn	-	m	bei der nicht	-
+2a:6.16	נְפִישׁ	נפיש	AAamsa	-	y	umfangreich ist	-
+2a:6.17	מִילֵּיהּ	מלה	ANcfsc/Sp3ms	-	s	ihre Regelung	Gegenüber den mehreren Mängeln der Hütte ist hier der eine Fall der zu hohen Gasse im Blick.
+2a:6.18	תָּנֵי	תני	AVqrmsa	-	v	er lehrt	-
+2a:6.19	תַּקַּנְתָּא	תקנתא	ANcfsd	-	o	die Abhilfe	-
+2a:7.1	מְנָא	מנא	AD	-	f	woher	-
+2a:7.2	הָנֵי	הני	APdxcp	-	h	diese	-
+2a:7.3	מִילֵּי	מלתא	ANcfpa	-	s	Aussagen	-
+2a:8.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:8.2	רַבָּה	רבה	ANp	-	S	Rabba	-
+2a:8.3	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	q	denn es sagt	-
+2a:8.4	קְרָא	קרא	ANcmsd	-	s	die Schrift	-
+2a:8.5	לְמַעַן	למען	HC	-	l	damit	-
+2a:8.6	יֵדְעוּ	ידע	HVqi3mp	-	p	sie wissen	Rabba knüpft das Wissen des Bewohners an ידעו in Lev 23,43. Im Vers steht ein Imperfekt im Plural, in der Auslegung ein Partizip im Singular.
+2a:8.7	דוֹרוֹתֵיכֶם	דור	HNcmpc/Sp2mp	-	s	eure Generationen	-
+2a:8.8	כִּי	כי	HC	-	l	dass	-
+2a:8.9	בַסּוּכּוֹת	ב/ה/סוכה	HR/Td/Ncfpa	-	R	in den Hütten	-
+2a:8.10	הוֹשַׁבְתִּי	ישב	HVhp1cs	-	p	ich wohnen ließ	-
+2a:8.11	אֶת	את	HTo	-	O	Objektzeichen	-
+2a:8.12	בְּנֵי	בן	HNcmpc	-	o	die Kinder	-
+2a:8.13	יִשְׂרָאֵל״	ישראל	HNp	-	g	Israels	-
+2a:8.14	עַד	עד	HR	-	r	bis zu	-
+2a:8.15	עֶשְׂרִים	עשרים	HAcbpa	-	z	zwanzig	-
+2a:8.16	אַמָּה	אמה	HNcfsa	-	B	Ellen	-
+2a:8.17	אָדָם	אדם	HNcmsa	-	s	ein Mensch	-
+2a:8.18	יוֹדֵעַ	ידע	HVqrmsa	-	p	weiß	Rabba knüpft das Wissen des Bewohners an ידעו in Lev 23,43. Im Vers steht ein Imperfekt im Plural, in der Auslegung ein Partizip im Singular.
+2a:8.19	שֶׁהוּא	ש/הוא	HTr/Pp3ms	-	s	dass er	-
+2a:8.20	דָּר	דור	HVqrmsa	-	p	wohnt	-
+2a:8.21	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Hütte	-
+2a:8.22	לְמַעְלָה	ל/מעלה	HR/D	-	R	oberhalb	-
+2a:8.23	מֵעֶשְׂרִים	מן/עשרים	HR/Acbpa	-	z	von zwanzig	-
+2a:8.24	אַמָּה	אמה	HNcfsa	-	B	Ellen	-
+2a:8.25	אֵין	אין	HTn	-	m	nicht	-
+2a:8.26	אָדָם	אדם	HNcmsa	-	s	ein Mensch	-
+2a:8.27	יוֹדֵעַ	ידע	HVqrmsa	-	p	weiß	-
+2a:8.28	שֶׁדָּר	ש/דור	HTr/Vqrmsa	-	p	dass er wohnt	-
+2a:8.29	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Hütte	-
+2a:8.30	מִשּׁוּם	משום	AR	-	r	weil	-
+2a:8.31	דְּלָא	ד/לא	ATr/Tn	-	m	dass nicht	-
+2a:8.32	שָׁלְטָא	שלט	AVqrfsa	-	p	sie erfasst	עינא ist das nachgestellte Subjekt. Gemeint ist, dass das Auge die hoch gelegene Bedachung nicht mehr wahrnimmt.
+2a:8.33	בַּהּ	ב	AR/Sp3fs	-	b	sie	-
+2a:8.34	עֵינָא	עין	ANcfsd	-	s	das Auge	עינא ist das nachgestellte Subjekt. Gemeint ist, dass das Auge die hoch gelegene Bedachung nicht mehr wahrnimmt.
+2a:9.1	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+2a:9.2	זֵירָא	זירא	ANp	-	S	Zera	-
+2a:9.3	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:9.4	מֵהָכָא	מן/הכא	AR/D	-	q	von hier	-
+2a:9.5	וְסוּכָּה	ו/סוכה	HC/Ncfsa	-	s	und eine Hütte	-
+2a:9.6	תִּהְיֶה	היה	HVqi3fs	-	K	wird sein	-
+2a:9.7	לְצֵל	ל/צל	HR/Ncmsa	-	b	zum Schatten	-
+2a:9.8	יוֹמָם	יומם	HD	-	D	bei Tag	-
+2a:9.9	מֵחוֹרֶב״	מן/חורב	HR/Ncmsa	-	b	vor der Hitze	Aus Jes 4,6 leitet Zera die Bedeutung des Schattens ab. Er unterscheidet den Schatten der Bedachung von dem der Seitenwände.
+2a:9.10	עַד	עד	HR	-	r	bis zu	-
+2a:9.11	עֶשְׂרִים	עשרים	HAcbpa	-	z	zwanzig	-
+2a:9.12	אַמָּה	אמה	HNcfsa	-	B	Ellen	-
+2a:9.13	אָדָם	אדם	HNcmsa	-	s	ein Mensch	-
+2a:9.14	יוֹשֵׁב	ישב	HVqrmsa	-	p	sitzt	-
+2a:9.15	בְּצֵל	ב/צל	HR/Ncmsc	-	R	im Schatten der	Aus Jes 4,6 leitet Zera die Bedeutung des Schattens ab. Er unterscheidet den Schatten der Bedachung von dem der Seitenwände.
+2a:9.16	סוּכָּה	סוכה	HNcfsa	-	g	Hütte	-
+2a:9.17	לְמַעְלָה	ל/מעלה	HR/D	-	R	oberhalb	-
+2a:9.18	מֵעֶשְׂרִים	מן/עשרים	HR/Acbpa	-	z	von zwanzig	-
+2a:9.19	אַמָּה	אמה	HNcfsa	-	B	Ellen	-
+2a:9.20	אֵין	אין	HTn	-	m	nicht	-
+2a:9.21	אָדָם	אדם	HNcmsa	-	s	ein Mensch	-
+2a:9.22	יוֹשֵׁב	ישב	HVqrmsa	-	p	sitzt	-
+2a:9.23	בְּצֵל	ב/צל	HR/Ncmsc	-	R	im Schatten der	-
+2a:9.24	סוּכָּה	סוכה	HNcfsa	-	g	Hütte	-
+2a:9.25	אֶלָּא	אלא	HC	-	k	sondern	-
+2a:9.26	בְּצֵל	ב/צל	HR/Ncmsc	-	R	im Schatten der	Aus Jes 4,6 leitet Zera die Bedeutung des Schattens ab. Er unterscheidet den Schatten der Bedachung von dem der Seitenwände.
+2a:9.27	דְּפָנוֹת	דופן	HNcfpa	-	g	Wände	-
+2a:10.1	אֲמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:10.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+2a:10.3	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+2a:10.4	אֶלָּא	אלא	AC	-	k	dann aber	-
+2a:10.5	מֵעַתָּה	מן/עתה	HR/D	-	d	demnach	-
+2a:10.6	הָעוֹשֶׂה	ה/עשה	HTd/Vqrmsa	-	s	wer errichtet	-
+2a:10.7	סוּכָּתוֹ	סוכה	HNcfsc/Sp3ms	-	o	seine Hütte	-
+2a:10.8	בְּעַשְׁתְּרוֹת	ב/עשתרות	HR/Np	-	R	in Aschtarot	עשתרות קרנים ist ein Ortsname. Abaje fragt nach einer Hütte, die ohnehin im Schatten liegt.
+2a:10.9	קַרְנַיִם	קרנים	HNp	-	N	Karnajim	עשתרות קרנים ist ein Ortsname. Abaje fragt nach einer Hütte, die ohnehin im Schatten liegt.
+2a:10.10	הָכִי	הכי	AD	-	f	so	-
+2a:10.11	נָמֵי	נמי	AD	-	d	ebenfalls	-
+2a:10.12	דְּלָא	ד/לא	ATr/Tn	-	m	dass nicht	-
+2a:10.13	הָוֵי	הוי	AVqrmsa	-	K	es ist	-
+2a:10.14	סוּכָּה	סוכה	HNcfsa	-	y	eine Hütte	-
+2a:11.1	אֲמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:11.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+2a:11.3	הָתָם	התם	AD	-	R	dort	-
+2a:11.4	דַּל	דל	AVqv2ms	-	p	denke weg	דל fordert zweimal dazu auf, die jeweils andere Schattenquelle gedanklich zu entfernen.
+2a:11.5	עַשְׁתְּרוֹת	עשתרות	HNp	-	o	Aschtarot	-
+2a:11.6	קַרְנַיִם	קרנים	HNp	-	N	Karnajim	-
+2a:11.7	אִיכָּא	איכא	AT	-	p	es gibt	-
+2a:11.8	צֵל	צל	HNcmsc	-	s	Schatten der	-
+2a:11.9	סוּכָּה	סוכה	HNcfsa	-	g	Hütte	-
+2a:11.10	הָכָא	הכא	AD	-	R	hier	-
+2a:11.11	דַּל	דל	AVqv2ms	-	p	denke weg	דל fordert zweimal dazu auf, die jeweils andere Schattenquelle gedanklich zu entfernen.
+2a:11.12	דְּפָנוֹת	דופן	HNcfpa	-	o	die Wände	-
+2a:11.13	לֵיכָּא	ליכא	ATn	-	p	es gibt keinen	-
+2a:11.14	צֵל	צל	HNcmsc	-	s	Schatten der	-
+2a:11.15	סוּכָּה	סוכה	HNcfsa	-	g	Hütte	-
+2a:12.1	וְרָבָא	ו/רבא	AC/Np	-	S	und Rava	-
+2a:12.2	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:12.3	מֵהָכָא	מן/הכא	AR/D	-	q	von hier	-
+2a:12.4	בַּסּוּכּוֹת	ב/ה/סוכה	HR/Td/Ncfpa	-	R	in den Hütten	-
+2a:12.5	תֵּשְׁבוּ	ישב	HVqi2mp	-	p	sollt ihr wohnen	Rava erläutert תשבו aus Lev 23,42 mit dem Imperativ ושב. Beide Formen bezeichnen hier das Wohnen.
+2a:12.6	שִׁבְעַת	שבע	HAcmpc	-	z	sieben	-
+2a:12.7	יָמִים״	יום	HNcmpa	-	D	Tage	-
+2a:12.8	אָמְרָה	אמר	HVqp3fs	-	v	sagte	-
+2a:12.9	תּוֹרָה	תורה	HNcfsa	-	s	die Tora	-
+2a:12.10	כׇּל	כל	HNcmsc	-	z	alle	-
+2a:12.11	שִׁבְעַת	שבע	HAcmpc	-	z	sieben	-
+2a:12.12	הַיָּמִים	ה/יום	HTd/Ncmpa	-	D	Tage	-
+2a:12.13	צֵא	יצא	HVqv2ms	-	p	geh hinaus	-
+2a:12.14	מִדִּירַת	מן/דירה	HR/Ncfsc	-	R	aus einer Wohnung von	-
+2a:12.15	קֶבַע	קבע	HNcmsa	-	g	Dauer	-
+2a:12.16	וְשֵׁב	ו/ישב	HC/Vqv2ms	-	p	und wohne	Rava erläutert תשבו aus Lev 23,42 mit dem Imperativ ושב. Beide Formen bezeichnen hier das Wohnen.
+2a:12.17	בְּדִירַת	ב/דירה	HR/Ncfsc	-	R	in einer Wohnung auf	-
+2a:12.18	עֲרַאי	עראי	HNcmsa	-	g	Zeit	-
+2a:12.19	עַד	עד	HR	-	r	bis zu	-
+2a:12.20	עֶשְׂרִים	עשרים	HAcbpa	-	z	zwanzig	-
+2a:12.21	אַמָּה	אמה	HNcfsa	-	B	Ellen	-
+2a:12.22	אָדָם	אדם	HNcmsa	-	s	ein Mensch	-
+2a:12.23	עוֹשֶׂה	עשה	HVqrmsa	-	p	macht	-
+2a:12.24	דִּירָתוֹ	דירה	HNcfsc/Sp3ms	-	o	seine Wohnung	-
+2a:12.25	דִּירַת	דירה	HNcfsc	-	y	zu einer Wohnung auf	-
+2a:12.26	עֲרַאי	עראי	HNcmsa	-	g	Zeit	-
+2a:12.27	לְמַעְלָה	ל/מעלה	HR/D	-	R	oberhalb	-
+2a:12.28	מֵעֶשְׂרִים	מן/עשרים	HR/Acbpa	-	z	von zwanzig	-
+2a:12.29	אַמָּה	אמה	HNcfsa	-	B	Ellen	-
+2a:12.30	אֵין	אין	HTn	-	m	nicht	-
+2a:12.31	אָדָם	אדם	HNcmsa	-	s	ein Mensch	-
+2a:12.32	עוֹשֶׂה	עשה	HVqrmsa	-	p	macht	-
+2a:12.33	דִּירָתוֹ	דירה	HNcfsc/Sp3ms	-	o	seine Wohnung	-
+2a:12.34	דִּירַת	דירה	HNcfsc	-	y	zu einer Wohnung auf	-
+2a:12.35	עֲרַאי	עראי	HNcmsa	-	g	Zeit	-
+2a:12.36	אֶלָּא	אלא	HC	-	k	sondern	-
+2a:12.37	דִּירַת	דירה	HNcfsc	-	y	zu einer Wohnung von	-
+2a:12.38	קֶבַע	קבע	HNcmsa	-	g	Dauer	-
+2a:13.1	אֲמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:13.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+2a:13.3	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+2a:13.4	אֶלָּא	אלא	AC	-	k	dann aber	-
+2a:13.5	מֵעַתָּה	מן/עתה	HR/D	-	d	demnach	-
+2a:13.6	עָשָׂה	עשה	HVqp3ms	-	p	er errichtete	-
+2a:13.7	מְחִיצוֹת	מחיצה	HNcfpa	-	o	Trennwände	-
+2a:13.8	שֶׁל	של	HR	-	r	aus	-
+2a:13.9	בַּרְזֶל	ברזל	HNcmsa	-	B	Eisen	-
+2a:13.10	וְסִיכֵּךְ	ו/סכך	HC/Vpp3ms	-	p	und legte ein Dach	-
+2a:13.11	עַל	על	HR	-	r	auf	-
+2a:13.12	גַּבָּן	גב	HNcmpc/Sp3fp	-	B	ihre Oberseite	-
+2a:13.13	הָכִי	הכי	AD	-	f	so	-
+2a:13.14	נָמֵי	נמי	AD	-	d	ebenfalls	-
+2a:13.15	דְּלָא	ד/לא	ATr/Tn	-	m	dass nicht	-
+2a:13.16	הָוֵי	הוי	AVqrmsa	-	K	es ist	-
+2a:13.17	סוּכָּה	סוכה	HNcfsa	-	y	eine Hütte	-
+2a:14.1	אֲמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:14.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+2a:14.3	הָכִי	הכי	AD	-	d	so	-
+2a:14.4	קָאָמֵינָא	קא/אמר	AT/Vqrmsa	1cs	v	sage ich	-
+2a:14.5	לָךְ	ל	AR/Sp2ms	-	i	dir	-
+2a:14.6	עַד	עד	HR	-	r	bis zu	-
+2a:14.7	עֶשְׂרִים	עשרים	HAcbpa	-	z	zwanzig	-
+2a:14.8	אַמָּה	אמה	HNcfsa	-	B	Ellen	-
+2a:14.9	דְּאָדָם	ד/אדם	ATr/Ncmsa	-	s	wo ein Mensch	-
+2a:14.10	עוֹשֶׂה	עשה	HVqrmsa	-	p	macht	-
+2a:14.11	דִּירָתוֹ	דירה	HNcfsc/Sp3ms	-	o	seine Wohnung	-
+2a:14.12	דִּירַת	דירה	HNcfsc	-	y	zu einer Wohnung auf	-
+2a:14.13	עֲרַאי	עראי	HNcmsa	-	g	Zeit	-
+2a:14.14	כִּי	כי	AC	-	l	wenn	-
+2a:14.15	עָבֵיד	עבד	AVqrmsa	-	p	er macht	-
+2a:14.16	לֵיהּ	ל	AR/Sp3ms	-	i	sich	-
+2a:14.17	דִּירַת	דירה	HNcfsc	-	o	eine Wohnung von	-
+2a:14.18	קֶבַע	קבע	HNcmsa	-	g	Dauer	-
+2a:14.19	נָמֵי	נמי	AD	-	d	auch	-
+2a:14.20	נָפֵיק	נפק	AVqrmsa	-	p	erfüllt er die Pflicht	נפיק bezeichnet das Erfüllen der religiösen Pflicht. Entscheidend ist, ob eine vorläufige Bauweise in dieser Höhe möglich wäre.
+2a:14.21	לְמַעְלָה	ל/מעלה	HR/D	-	R	oberhalb	-
+2a:14.22	מֵעֶשְׂרִים	מן/עשרים	HR/Acbpa	-	z	von zwanzig	-
+2a:14.23	אַמָּה	אמה	HNcfsa	-	B	Ellen	-
+2a:14.24	דְּאָדָם	ד/אדם	ATr/Ncmsa	-	s	wo ein Mensch	-
+2a:14.25	עוֹשֶׂה	עשה	HVqrmsa	-	p	macht	-
+2a:14.26	דִּירָתוֹ	דירה	HNcfsc/Sp3ms	-	o	seine Wohnung	-
+2a:14.27	דִּירַת	דירה	HNcfsc	-	y	zu einer Wohnung von	-
+2a:14.28	קֶבַע	קבע	HNcmsa	-	g	Dauer	-
+2a:14.29	כִּי	כי	AC	-	l	wenn	-
+2a:14.30	עָבֵיד	עבד	AVqrmsa	-	p	er macht	-
+2a:14.31	לֵיהּ	ל	AR/Sp3ms	-	i	sich	-
+2a:14.32	דִּירַת	דירה	HNcfsc	-	o	eine Wohnung auf	-
+2a:14.33	עֲרַאי	עראי	HNcmsa	-	g	Zeit	-
+2a:14.34	נָמֵי	נמי	AD	-	d	auch	-
+2a:14.35	לָא	לא	ATn	-	m	nicht	-
+2a:14.36	נָפֵיק	נפק	AVqrmsa	-	p	erfüllt er die Pflicht	נפיק bezeichnet das Erfüllen der religiösen Pflicht. Entscheidend ist, ob eine vorläufige Bauweise in dieser Höhe möglich wäre.
+2b:5.11	דְּפָנוֹת	דופן	HNcfpa	-	s	Wände	מגיעות steht im Femininum Plural und bezieht sich auf die Wände.
+2b:5.13	לַסְּכָךְ	ל/ה/סכך	HR/Td/Ncmsa	-	R	bis zum Laubdach	Die Wände reichen bis zum Dach. לַסְּכָךְ bezeichnet hier das Ziel.
+2b:5.15	דְּפָנוֹת	דופן	HNcfpa	-	s	Wände	מגיעות steht im Femininum Plural und bezieht sich auf die Wände.
+2b:5.17	לַסְּכָךְ	ל/ה/סכך	HR/Td/Ncmsa	-	R	bis zum Laubdach	Die Wände reichen bis zum Dach. לַסְּכָךְ bezeichnet hier das Ziel.
+2b:6.11	לַסְּכָךְ	ל/ה/סכך	HR/Td/Ncmsa	-	R	bis zum Laubdach	Die Wände reichen bis zum Dach. לַסְּכָךְ bezeichnet hier das Ziel.
+2b:15.30	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Hüttenpflicht	פטור מן הסוכה bezeichnet die Befreiung von der Pflicht, in der Laubhütte zu wohnen.
+2b:17.12	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Hüttenpflicht	פטור מן הסוכה bezeichnet die Befreiung von der Pflicht, in der Laubhütte zu wohnen.
+2b:19.5	דְּפָנוֹת	דופן	HNcfpa	-	s	Wände	מגיעות steht im Femininum Plural und bezieht sich auf die Wände.
+2b:19.7	לַסְּכָךְ	ל/ה/סכך	HR/Td/Ncmsa	-	R	bis zum Laubdach	Die Wände reichen bis zum Dach. לַסְּכָךְ bezeichnet hier das Ziel.
+2b:19.13	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+2b:19.15	דְּפָנוֹת	דופן	HNcfpa	-	s	Wände	מגיעות steht im Femininum Plural und bezieht sich auf die Wände.
+2b:19.17	לַסְּכָךְ	ל/ה/סכך	HR/Td/Ncmsa	-	R	bis zum Laubdach	Die Wände reichen bis zum Dach. לַסְּכָךְ bezeichnet hier das Ziel.
+3a:1.6	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+3a:1.14	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+3a:2.6	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+3a:3.4	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+3a:6.12	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+3a:6.16	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+3a:12.5	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+3a:12.8	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+3a:12.18	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+3b:1.11	חוֹלְקִין	חלק	HVqrmpa	-	p	teilen sie auf	Gemeint ist die Aufteilung von Grundbesitz zwischen Miteigentümern.
+3b:9.4	חוֹלְקִין	חלק	HVqrmpa	-	p	teilen sie auf	Gemeint ist die Aufteilung von Grundbesitz zwischen Miteigentümern.
+3b:9.16	חוֹלְקִין	חלק	HVqrmpa	-	p	teilen sie auf	Gemeint ist die Aufteilung von Grundbesitz zwischen Miteigentümern.
+3b:11.25	חוֹלְקִין	חלק	HVqrmpa	-	p	teilen sie auf	Gemeint ist die Aufteilung von Grundbesitz zwischen Miteigentümern.
+4a:8.9	דּוֹפֶן	דופן	HNcmsa	-	B	Wand	Das Adjektiv אמצעי steht hier im Maskulinum.
+4a:10.6	דּוֹפֶן	דופן	HNcfsa	-	F	Wand	דופן עקומה bezeichnet eine gedanklich bis zur Bedachung umgebogene Wand. Das Adjektiv ist feminin.
+4a:11.6	לְדוֹפֶן	ל/דופן	HR/Ncfsa	-	b	als Wand	-
+4a:11.11	לְדוֹפֶן	ל/דופן	HR/Ncfsa	-	b	als Wand	-
+4a:13.6	דּוֹפֶן	דופן	HNcfsa	-	F	Wand	דופן עקומה bezeichnet eine gedanklich bis zur Bedachung umgebogene Wand. Das Adjektiv ist feminin.
+4a:14.3	דּוֹפֶן	דופן	HNcfsa	-	F	Wand	דופן עקומה bezeichnet eine gedanklich bis zur Bedachung umgebogene Wand. Das Adjektiv ist feminin.
+4b:3.3	לְדוֹפֶן	ל/דופן	HR/Ncfsa	-	b	für die Wand	-
+4b:3.10	לְדוֹפֶן	ל/דופן	HR/Ncfsa	-	b	als Wand	-
+7a:3.18	לַדּוֹפֶן	ל/ה/דופן	HR/Td/Ncfsa	-	R	an der Wand	Mit סמוך bezeichnet die Präposition ל die Nähe zur Wand.
+7a:3.23	לַדּוֹפֶן	ל/ה/דופן	HR/Td/Ncfsa	-	R	an der Wand	Mit סמוך bezeichnet die Präposition ל die Nähe zur Wand.
+7a:5.18	לַדּוֹפֶן	ל/ה/דופן	HR/Td/Ncfsa	-	R	an der Wand	Mit סמוך bezeichnet die Präposition ל die Nähe zur Wand.
+7a:5.23	לַדּוֹפֶן	ל/ה/דופן	HR/Td/Ncfsa	-	R	an der Wand	Mit סמוך bezeichnet die Präposition ל die Nähe zur Wand.
+7a:6.18	דְפָנוֹת	דופן	HNcfpa	-	s	Wände	Das Zahlwort vor דפנות weist auf die feminine Verwendung.
+7a:6.27	דְפָנוֹת	דופן	HNcfpa	-	s	Wände	Das Zahlwort vor דפנות weist auf die feminine Verwendung.
+7a:11.10	דּוֹפֶן	דופן	HNcfsa	-	y	eine Wand	-
+7a:11.14	דּוֹפֶן	דופן	HNcfsa	-	y	eine Wand	-
+7a:12.7	דּוֹפֶן	דופן	HNcfsc	-	c	Wand einer	-
+7a:13.16	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+7b:3.8	דְפָנוֹת	דופן	HNcfpa	-	s	Wände	Das Zahlwort vor דפנות weist auf die feminine Verwendung.
+7b:3.16	דְפָנוֹת	דופן	HNcfpa	-	s	Wände	Das Zahlwort vor דפנות weist auf die feminine Verwendung.
+7b:4.9	דְפָנוֹת	דופן	HNcfpa	-	s	Wände	Das Zahlwort vor דפנות weist auf die feminine Verwendung.
+7b:4.18	דְפָנוֹת	דופן	HNcfpa	-	s	Wände	Das Zahlwort vor דפנות weist auf die feminine Verwendung.
+7b:7.8	דְּפָנוֹת	דופן	HNcfpa	-	B	Wände	-
+7b:7.14	דְּפָנוֹת	דופן	HNcfpa	-	B	Wände	-
+7b:8.5	שֶׁלֶמְיָה	שלמיה	HNp	-	N	Schelemja	Nach בר steht der Name des Vaters von Rav Jemar.
+7b:15.5	סוּכָּתוֹ	סוכה	HNcfsc/Sp3ms	-	o	seine Hütte	Das Suffix an סוכתו bezeichnet den Besitzer der Hütte.
+8b:4.3	גַּנְבַּ״	גנב	HT	-	F	Hütten von Nichtjuden, Frauen, Vieh	גנב״ך steht für גוים, נשים, בהמה und כותים. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:4.4	ךְ	כ	HT	-	F	und Samaritanern	גנב״ך steht für גוים, נשים, בהמה und כותים. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:6.7	רַקְבַּ״	רקב	HT	-	F	Hirten, Feigentrockner, Wachleute	רקב״ש steht für רועים, קייצים, בורגנין und שומרי פירות. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:6.8	שׁ	ש	HT	-	F	und Obstwächter	רקב״ש steht für רועים, קייצים, בורגנין und שומרי פירות. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:6.12	רַקְבַּ״	רקב	HT	-	F	Hirten, Feigentrockner, Wachleute	רקב״ש steht für רועים, קייצים, בורגנין und שומרי פירות. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:6.13	שׁ	ש	HT	-	F	und Obstwächter	רקב״ש steht für רועים, קייצים, בורגנין und שומרי פירות. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:8.7	גַּנְבַּ״	גנב	HT	-	F	Hütten von Nichtjuden, Frauen, Vieh	גנב״ך steht für גוים, נשים, בהמה und כותים. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:8.8	ךְ	כ	HT	-	F	und Samaritanern	גנב״ך steht für גוים, נשים, בהמה und כותים. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:9.3	דְּגַנְבַּ״	ד/גנב	ATr/T	-	F	des Merkworts GANBAK	גנב״ך steht für גוים, נשים, בהמה und כותים. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:9.4	ךְ	כ	HT	-	F	letzter Buchstabe von GANBAK	גנב״ך steht für גוים, נשים, בהמה und כותים. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:9.7	גַּנְבַּ״	גנב	HT	-	F	Merkwort GANBAK	גנב״ך steht für גוים, נשים, בהמה und כותים. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:9.8	ךְ	כ	HT	-	F	letzter Buchstabe von GANBAK	גנב״ך steht für גוים, נשים, בהמה und כותים. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:9.16	רַקְבַּ״	רקב	HT	-	F	Merkwort RAKBASCH	רקב״ש steht für רועים, קייצים, בורגנין und שומרי פירות. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:9.17	שׁ	ש	HT	-	F	letzter Buchstabe von RAKBASCH	רקב״ש steht für רועים, קייצים, בורגנין und שומרי פירות. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:10.3	דְּרַקְבַּ״	ד/רקב	ATr/T	-	F	des Merkworts RAKBASCH	רקב״ש steht für רועים, קייצים, בורגנין und שומרי פירות. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:10.4	שׁ	ש	HT	-	F	letzter Buchstabe von RAKBASCH	רקב״ש steht für רועים, קייצים, בורגנין und שומרי פירות. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:10.7	רַקְבַּ״	רקב	HT	-	F	Merkwort RAKBASCH	רקב״ש steht für רועים, קייצים, בורגנין und שומרי פירות. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:10.8	שׁ	ש	HT	-	F	letzter Buchstabe von RAKBASCH	רקב״ש steht für רועים, קייצים, בורגנין und שומרי פירות. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:10.16	גַּנְבַּ״	גנב	HT	-	F	Merkwort GANBAK	גנב״ך steht für גוים, נשים, בהמה und כותים. Der letzte Buchstabe steht in der Vorlage gesondert.
+8b:10.17	ךְ	כ	HT	-	F	letzter Buchstabe von GANBAK	גנב״ך steht für גוים, נשים, בהמה und כותים. Der letzte Buchstabe steht in der Vorlage gesondert.
+9a:4.18	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Laubhütte	-
+9b:8.11	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+9b:8.13	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Laubhütte	-
+9b:8.15	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+9b:8.19	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+10a:4.5	לְסוּכָּה	ל/סוכה	HR/Ncfsa	-	b	und der anderen Hütte	-
+10b:2.6	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+10b:5.14	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+10b:5.40	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Hüttenpflicht	פטור מן הסוכה bezeichnet die Befreiung von der Pflicht, in der Laubhütte zu wohnen.
+10b:6.9	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+10b:7.5	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+11a:2.14	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+11a:3.4	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+11b:8.9	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
+11b:10.15	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
+11b:10.23	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
+11b:10.29	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
+11b:11.16	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
+11b:12.12	וּלְקַחְתֶּם	ו/לקח	HC/Vqq2mp	-	q	und ihr sollt nehmen	Die Endung תם richtet die Anweisung an mehrere Personen.
+11b:12.17	וּלְקַחְתֶּם	ו/לקח	HC/Vqq2mp	-	q	und ihr sollt nehmen	Die Endung תם richtet die Anweisung an mehrere Personen.
+11b:15.10	סוּכּוֹת	סוכה	HNcfpa	-	o	Hütten	ממש hebt die Deutung als tatsächlich gebaute Hütten hervor.
+11b:15.19	בַסּוּכּוֹת	ב/ה/סוכה	HR/Td/Ncfpa	-	R	in den Hütten	Zitat aus Lev 23,43. Die weitere Auslegung diskutiert Wolken oder wirkliche Hütten.
+11b:15.33	סוּכּוֹת	סוכה	HNcfpa	-	o	Hütten	ממש hebt die Deutung als tatsächlich gebaute Hütten hervor.
+12a:3.14	לְסַכֵּךְ	ל/סכך	HR/Vpc	-	I	die Hütte zu decken	Nach אי אפשר bezeichnet der Pi‘el-Infinitiv die Tätigkeit des Deckens.
+12a:7.11	לְסוּכָּה	ל/סוכה	HR/Ncfsa	-	b	für eine Hütte	-
+12a:11.39	סוּכָּתוֹ	סוכה	HNcfsc/Sp3ms	-	g	seiner Hütte	-
+13b:5.23	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+13b:7.9	לִסְכָךְ	ל/סכך	HR/Ncmsa	-	b	für die Bedachung	-
+13b:11.22	לִסְכָךְ	ל/סכך	HR/Ncmsa	-	b	für die Bedachung	-
+14b:15.28	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Laubhütte	-
+14b:15.33	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Laubhütte	-
+16b:5.16	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+16b:9.10	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+16b:9.12	דּוֹפֶן	דופן	HNcfsa	-	B	Wand	-
+16b:11.6	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+16b:11.8	דּוֹפֶן	דופן	HNcfsa	-	B	Wand	-
+16b:11.12	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+16b:11.19	דְּפָנוֹת	דופן	HNcfpa	-	o	Wände	-
+16b:12.8	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+16b:12.10	דּוֹפֶן	דופן	HNcfsa	-	B	Wand	-
+16b:12.17	דּוֹפֶן	דופן	HNcfsa	-	R	Wand	-
+16b:12.22	לַדּוֹפֶן	ל/ה/דופן	HR/Td/Ncfsa	-	R	an der Wand	Mit סמוך bezeichnet die Präposition ל die Nähe zur Wand.
+17a:8.11	דּוֹפֶן	דופן	HNcfsa	-	F	Wand	דופן עקומה bezeichnet eine gedanklich bis zur Bedachung umgebogene Wand. Das Adjektiv ist feminin.
+17b:3.10	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+17b:3.12	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+18a:3.8	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+18a:5.5	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+18a:5.14	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+18b:2.13	דּוֹפֶן	דופן	HNcmsa	-	o	Wand	Das Adjektiv אמצעי steht hier im Maskulinum.
+19a:8.5	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Laubhütte	-
+19a:8.12	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Laubhütte	-
+19a:9.4	דְּפָנוֹת	דופן	HNcfpa	-	o	Wände	-
+19a:11.11	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Laubhütte	-
+19a:11.15	דּוֹפֶן	דופן	HNcfsa	-	s	Wand	-
+19a:12.11	לְסוּכָּה	ל/סוכה	HR/Ncfsa	-	b	für eine Hütte	-
+19a:13.7	לִסְכָךְ	ל/סכך	HR/Ncmsa	-	b	von einer Bedachung	פסול bestimmt das Substantiv סכך näher.
+19a:13.11	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+19a:14.13	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+19b:5.9	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+19b:7.8	סוּכָּתוֹ	סוכה	HNcfsc/Sp3ms	-	o	seine Hütte	Das Suffix an סוכתו bezeichnet den Besitzer der Hütte.
+21b:8.22	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Hüttenpflicht	פטור מן הסוכה bezeichnet die Befreiung von der Pflicht, in der Laubhütte zu wohnen.
+23a:2.9	סוּכָּתוֹ	סוכה	HNcfsc/Sp3ms	-	o	seine Hütte	Das Suffix an סוכתו bezeichnet den Besitzer der Hütte.
+23a:5.13	סוּכָּתוֹ	סוכה	HNcfsc/Sp3ms	-	o	seine Hütte	Das Suffix an סוכתו bezeichnet den Besitzer der Hütte.
+23a:7.3	דּוֹפֶן	דופן	HNcfsa	-	y	eine Wand	-
+23a:7.4	לְסוּכָּה	ל/סוכה	HR/Ncfsa	-	b	für eine Hütte	-
+23a:7.25	דּוֹפֶן	דופן	HNcfsa	-	y	eine Wand	-
+23a:7.26	לְסוּכָּה	ל/סוכה	HR/Ncfsa	-	b	für eine Hütte	-
+23a:11.21	לַסְּכָךְ	ל/ה/סכך	HR/Td/Ncmsa	-	b	zum Laubdach	-
+24a:2.14	דּוֹפֶן	דופן	HNcfsa	-	y	eine Wand	-
+24a:2.15	לַסּוּכָּה	ל/ה/סוכה	HR/Td/Ncfsa	-	b	für die Hütte	-
+25b:6.10	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	b	zur Hüttenpflicht	-
+25b:6.25	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Hüttenpflicht	פטור מן הסוכה bezeichnet die Befreiung von der Pflicht, in der Laubhütte zu wohnen.
+25b:7.15	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Hüttenpflicht	פטור מן הסוכה bezeichnet die Befreiung von der Pflicht, in der Laubhütte zu wohnen.
+25b:7.24	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+25b:7.26	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+25b:7.32	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+25b:8.3	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+25b:9.6	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+26a:3.8	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Hüttenpflicht	פטור מן הסוכה bezeichnet die Befreiung von der Pflicht, in der Laubhütte zu wohnen.
+26a:3.17	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Hüttenpflicht	פטור מן הסוכה bezeichnet die Befreiung von der Pflicht, in der Laubhütte zu wohnen.
+26a:3.27	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Hüttenpflicht	פטור מן הסוכה bezeichnet die Befreiung von der Pflicht, in der Laubhütte zu wohnen.
+26a:4.8	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Hüttenpflicht	פטור מן הסוכה bezeichnet die Befreiung von der Pflicht, in der Laubhütte zu wohnen.
+26a:4.17	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Hüttenpflicht	פטור מן הסוכה bezeichnet die Befreiung von der Pflicht, in der Laubhütte zu wohnen.
+26a:4.29	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Hüttenpflicht	פטור מן הסוכה bezeichnet die Befreiung von der Pflicht, in der Laubhütte zu wohnen.
+26a:7.42	לַסּוּכָּה	ל/ה/סוכה	HR/Td/Ncfsa	-	R	der Hütte	חוץ לסוכה bezeichnet den Ort außerhalb der Hütte.
+26a:8.8	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+26a:9.8	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Hüttenpflicht	פטור מן הסוכה bezeichnet die Befreiung von der Pflicht, in der Laubhütte zu wohnen.
+26a:10.5	לַסּוּכָּה	ל/ה/סוכה	HR/Td/Ncfsa	-	R	der Hütte	חוץ לסוכה bezeichnet den Ort außerhalb der Hütte.
+26a:11.7	לַסּוּכָּה	ל/ה/סוכה	HR/Td/Ncfsa	-	R	der Hütte	חוץ לסוכה bezeichnet den Ort außerhalb der Hütte.
+26a:11.13	לַסּוּכָּה	ל/ה/סוכה	HR/Td/Ncfsa	-	R	der Hütte	חוץ לסוכה bezeichnet den Ort außerhalb der Hütte.
+27a:13.23	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	R	von einer Laubhütte	-
+27a:13.24	לְסוּכָּה	ל/סוכה	HR/Ncfsa	-	R	zur anderen Laubhütte	מסוכה לסוכה beschreibt den Wechsel von einer Hütte in die andere.
+27a:13.33	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	R	von einer Laubhütte	-
+27a:13.34	לְסוּכָּה	ל/סוכה	HR/Ncfsa	-	R	zur anderen Laubhütte	מסוכה לסוכה beschreibt den Wechsel von einer Hütte in die andere.
+27b:1.3	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	R	von einer Laubhütte	-
+27b:1.4	לְסוּכָּה	ל/סוכה	HR/Ncfsa	-	R	zur anderen Laubhütte	מסוכה לסוכה beschreibt den Wechsel von einer Hütte in die andere.
+27b:1.14	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	R	von einer Laubhütte	-
+27b:1.15	לְסוּכָּה	ל/סוכה	HR/Ncfsa	-	R	zur anderen Laubhütte	מסוכה לסוכה beschreibt den Wechsel von einer Hütte in die andere.
+27b:4.20	וּלְקַחְתֶּם	ו/לקח	HC/Vqq2mp	-	q	und ihr sollt nehmen	Die Endung תם richtet die Anweisung an mehrere Personen.
+27b:5.36	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+27b:10.20	לַסּוּכָּה	ל/ה/סוכה	HR/Td/Ncfsa	-	R	zur Hütte	-
+27b:11.4	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	g	der Laubhütte	-
+27b:12.9	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	R	von einer Laubhütte	-
+27b:12.10	לְסוּכָּה	ל/סוכה	HR/Ncfsa	-	R	zur anderen Laubhütte	מסוכה לסוכה beschreibt den Wechsel von einer Hütte in die andere.
+28b:9.9	סוּכָּתוֹ	סוכה	HNcfsc/Sp3ms	-	o	seine Hütte	Das Suffix an סוכתו bezeichnet den Besitzer der Hütte.
+28b:9.19	לַסּוּכָּה	ל/ה/סוכה	HR/Td/Ncfsa	-	R	in die Hütte	-
+28b:9.23	לַסּוּכָּה	ל/ה/סוכה	HR/Td/Ncfsa	-	R	in die Hütte	-
+28b:9.27	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+28b:9.43	סוּכָּתוֹ	סוכה	HNcfsc/Sp3ms	-	o	seine Hütte	Das Suffix an סוכתו bezeichnet den Besitzer der Hütte.
+28b:9.53	לַסּוּכָּה	ל/ה/סוכה	HR/Td/Ncfsa	-	R	in die Hütte	-
+28b:9.57	לַסּוּכָּה	ל/ה/סוכה	HR/Td/Ncfsa	-	R	in die Hütte	-
+28b:9.61	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+28b:9.63	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+29a:2.23	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+29a:2.26	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
+29a:5.5	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+29a:5.19	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Laubhütte	-
+31a:8.16	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+33a:10.28	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
+33a:12.13	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
+33a:12.20	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
+33a:12.26	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
+33a:13.13	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
+33a:14.12	וּלְקַחְתֶּם	ו/לקח	HC/Vqq2mp	-	q	und ihr sollt nehmen	Die Endung תם richtet die Anweisung an mehrere Personen.
+33a:14.18	וּלְקַחְתֶּם	ו/לקח	HC/Vqq2mp	-	q	und ihr sollt nehmen	Die Endung תם richtet die Anweisung an mehrere Personen.
+33b:16.4	עַרְבֵי	ערבה	HNcfpc	-	c	Weiden des	ערבי נחל in Lev 23,40 bezeichnet die Weiden des Bachs. ערבי steht im Status constructus Plural.
+33b:16.11	עַרְבֵי	ערבה	HNcfpc	-	c	Weiden des	ערבי נחל in Lev 23,40 bezeichnet die Weiden des Bachs. ערבי steht im Status constructus Plural.
+33b:17.3	עַרְבֵי	ערבה	HNcfpc	-	c	Weiden des	ערבי נחל in Lev 23,40 bezeichnet die Weiden des Bachs. ערבי steht im Status constructus Plural.
+33b:17.8	עַרְבֵי	ערבה	HNcfpc	-	c	Weiden des	ערבי נחל in Lev 23,40 bezeichnet die Weiden des Bachs. ערבי steht im Status constructus Plural.
+33b:17.17	עַרְבֵי	ערבה	HNcfpc	-	c	Weiden des	ערבי נחל in Lev 23,40 bezeichnet die Weiden des Bachs. ערבי steht im Status constructus Plural.
+34a:1.4	עַרְבֵי״	ערבה	HNcfpc	-	q	Weiden des	Abba Schaul leitet aus dem zitierten Plural zwei Verwendungen der Weide ab.
+34a:3.3	עַרְבֵי	ערבה	HNcfpc	-	c	Weiden des	ערבי נחל in Lev 23,40 bezeichnet die Weiden des Bachs. ערבי steht im Status constructus Plural.
+34a:4.37	עֲרָבָה	ערבה	HNcfsa	-	y	Weide	-
+34a:5.50	עֲרָבָה	ערבה	HNcfsa	-	y	Weide	-
+34a:8.4	עַרְבֵי	ערבה	HNcfpc	-	c	Weiden des	ערבי נחל in Lev 23,40 bezeichnet die Weiden des Bachs. ערבי steht im Status constructus Plural.
+34b:3.17	עַרְבֵי	ערבה	HNcfpc	-	c	Weiden des	ערבי נחל in Lev 23,40 bezeichnet die Weiden des Bachs. ערבי steht im Status constructus Plural.
+34b:4.31	וּלְקַחְתֶּם״	ו/לקח	HC/Vqq2mp	-	q	und ihr sollt nehmen	Die Endung תם richtet die Anweisung an mehrere Personen.
+37a:2.13	לִסְכָךְ	ל/סכך	HR/Ncmsa	-	b	für die Bedachung	-
+41b:5.7	וּלְקַחְתֶּם״	ו/לקח	HC/Vqq2mp	-	q	und ihr sollt nehmen	Die Endung תם richtet die Anweisung an mehrere Personen.
+42a:12.28	חוֹלְקִין	חלק	HVqrmpa	-	p	man teilt zu	תרומה ist das zugeteilte Gut, לו bezeichnet den Empfänger.
+43a:6.8	וּלְקַחְתֶּם״	ו/לקח	HC/Vqq2mp	-	q	und ihr sollt nehmen	Die Endung תם richtet die Anweisung an mehrere Personen.
+43a:9.49	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
+44a:3.15	עֲרָבָה	ערבה	HNcfsa	-	Thema	Weidenritus	-
+44a:5.6	עַרְבֵי	ערבה	HNcfpc	-	c	Weiden des	ערבי נחל in Lev 23,40 bezeichnet die Weiden des Bachs. ערבי steht im Status constructus Plural.
+44a:7.40	עֲרָבָה	ערבה	HNcfsa	-	Thema	Weidenritus	-
+44b:5.13	עֲרָבָה	ערבה	HNcfsa	-	o	einen Weidenzweig	-
+45b:12.25	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	hinsichtlich der Laubhütte	-
+46a:1.51	בַּסּוּכָּה״	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+46a:6.19	דִּמְ	דמ	AT	-	F	wenn sie …	Die drei Positionen ergeben zusammen דממשמשי. Die Schüler berühren die Gebetsriemen. Vermutlich liegt ein aramäisches Partizip im Plural zu משמש mit vorangestelltem ד vor. Die Teile haben keine eigene Flexion.
+46a:6.20	מַ	מ	AT	-	F	Wortfortsetzung	Die drei Positionen ergeben zusammen דממשמשי. Die Schüler berühren die Gebetsriemen. Vermutlich liegt ein aramäisches Partizip im Plural zu משמש mit vorangestelltem ד vor. Die Teile haben keine eigene Flexion.
+46a:6.21	שְׁמְשִׁי	שמשי	AT	-	F	… befühlen	Die drei Positionen ergeben zusammen דממשמשי. Die Schüler berühren die Gebetsriemen. Vermutlich liegt ein aramäisches Partizip im Plural zu משמש mit vorangestelltem ד vor. Die Teile haben keine eigene Flexion.
+46b:14.15	לְסוּכָּה	ל/סוכה	HR/Ncfsa	-	b	hinsichtlich der Hüttenpflicht	-
+47a:1.5	לְסוּכָּה	ל/סוכה	HR/Ncfsa	-	b	hinsichtlich der Hüttenpflicht	-
+47a:1.32	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
+47a:3.16	לְסוּכָּה	ל/סוכה	HR/Ncfsa	-	b	hinsichtlich der Hüttenpflicht	-
+47a:3.49	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	R	der Laubhütte	לבר מסוכה bedeutet außerhalb der Laubhütte.
+47a:5.16	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	hinsichtlich der Laubhütte	-
+48a:1.5	פָּזֵ״	פז	HT	-	F	Los und Zeitsegen	פז״ר קש״ב fasst die sechs folgenden Besonderheiten des achten Tages zusammen. Die vier Textpositionen bilden zwei Merkwörter.
+48a:1.6	ר	ר	HT	-	F	eigenes Fest	פז״ר קש״ב fasst die sechs folgenden Besonderheiten des achten Tages zusammen. Die vier Textpositionen bilden zwei Merkwörter.
+48a:1.7	קֶשֶׁ״	קש	HT	-	F	Opfer und Gesang	פז״ר קש״ב fasst die sechs folgenden Besonderheiten des achten Tages zusammen. Die vier Textpositionen bilden zwei Merkwörter.
+48a:1.8	ב	ב	HT	-	F	Segen	פז״ר קש״ב fasst die sechs folgenden Besonderheiten des achten Tages zusammen. Die vier Textpositionen bilden zwei Merkwörter.
+49b:8.23	לֶכֶת	הלך	HVqc	-	I	zu gehen	לכת ist in der Wendung aus Mi 6,8 der Infinitiv von הלך.
+49b:8.36	לֶכֶת	הלך	HVqc	-	I	zu gehen	לכת ist in der Wendung aus Mi 6,8 der Infinitiv von הלך.
+49b:8.57	לֶכֶת״	הלך	HVqc	-	I	zu gehen	לכת ist in der Wendung aus Mi 6,8 der Infinitiv von הלך.
+51b:5.6	שֵׁישָׁא	שישא	ANcmsd	-	g	Marmor	Nach אבני steht die Materialangabe zum Bau des Tempels.
+52b:3.27	בְּאַטְבַּ״	ב/אטב	HR/T	-	F	im Schlüssel ATBACH	אטב״ח nennt ein Verfahren zum Austausch von Buchstaben, mit dem מנון als Zeuge gedeutet wird.
+52b:3.28	ח	ח	HT	-	F	Schlussbuchstabe von ATBACH	אטב״ח nennt ein Verfahren zum Austausch von Buchstaben, mit dem מנון als Zeuge gedeutet wird.
+53a:5.11	שִׁישָׁא	שישא	ANp	-	g	Schischa	Nach בני bezeichnet Schischa den Vater der beiden Schreiber Salomos.
+55a:6.6	הוּמְבָּהֵ״	הומבה	HT	-	F	erste Liedfolge	Die Anfangsbuchstaben der sechs Psalmstellen bilden zwei Merkfolgen. Bei Rav Pappa tauschen הסירותי und בינו die Plätze. י steht für ימוטו.
+55a:6.7	י״	י	HT	-	F	letzter Liedanfang	Die Anfangsbuchstaben der sechs Psalmstellen bilden zwei Merkfolgen. Bei Rav Pappa tauschen הסירותי und בינו die Plätze. י steht für ימוטו.
+55a:6.13	הוּמְהָבֵּ״	הומהב	HT	-	F	zweite Liedfolge	Die Anfangsbuchstaben der sechs Psalmstellen bilden zwei Merkfolgen. Bei Rav Pappa tauschen הסירותי und בינו die Plätze. י steht für ימוטו.
+55a:6.14	י״	י	HT	-	F	letzter Liedanfang	Die Anfangsbuchstaben der sechs Psalmstellen bilden zwei Merkfolgen. Bei Rav Pappa tauschen הסירותי und בינו die Plätze. י steht für ימוטו.
+56b:1.1	וְהָנֵי	ו/הני	AC/Pdxcp	-	h	und diese	-
+56b:1.2	תַּרְתֵּי	תרתי	AAcfpa	-	s	zwei	Gemeint sind zwei zusätzliche Schaubrote für die antretende Abteilung.
+56b:1.3	מַאי	מאי	APi	-	f	was	-
+56b:1.4	עֲבִידְתַּיְיהוּ	עבידתא	ANcfsc/Sp3mp	-	y	ihr Zweck	-
+56b:1.5	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+56b:1.6	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+56b:1.7	יִצְחָק	יצחק	HNp	-	S	Jizchak	-
+56b:1.8	בִּשְׂכַר	ב/שכר	HR/Ncmsc	-	b	als Lohn für	-
+56b:1.9	הַגָּפַת	ה/הגפה	HTd/Ncfsc	-	g	das Schließen der	-
+56b:1.10	דְּלָתוֹת	דלת	HNcfpa	-	g	Türen	-
+56b:1.11	וְנֵימָא	ו/אמר	AC/Vqi3ms	-	v	und er könnte sagen	-
+56b:1.12	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+56b:1.13	דַּל	דל	AVqv2ms	-	p	verrechne	דל בדל fordert die Verrechnung der wechselseitigen Dienste. Die zweite Imperativform wird in der Wendung wie ein Nomen gebraucht.
+56b:1.14	בְּדַל	ב/דל	AR/Vqv2ms	-	F	mit der Gegenleistung	דל בדל fordert die Verrechnung der wechselseitigen Dienste. Die zweite Imperativform wird in der Wendung wie ein Nomen gebraucht.
+56b:1.15	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+56b:1.16	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+56b:1.17	בּוּצִינָא	בוצינא	ANcmsd	-	s	ein kleiner Kürbis	Das Sprichwort zieht die kleine sofortige Gabe der größeren späteren vor. קרא bezeichnet hier einen Kürbis.
+56b:1.18	טָבָא	טב	AAamsd	-	y	ist besser	-
+56b:1.19	מִקָּרָא	מן/קרא	AR/Ncmsd	-	Vergleich	als ein großer Kürbis	Das Sprichwort zieht die kleine sofortige Gabe der größeren späteren vor. קרא bezeichnet hier einen Kürbis.
+56b:2.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+56b:2.2	רַב	רב	ANcmsc	-	t	Rav	-
+56b:2.3	יְהוּדָה	יהודה	HNp	-	S	Jehuda	-
+56b:2.4	וּבַמּוּסָפִין	ו/ב/ה/מוסף	HC/R/Td/Ncmpa	-	b	und bei den Zusatzopfern	-
+56b:2.5	חוֹלְקִין	חלק	HVqrmpa	-	p	teilen sie	-
+56b:2.6	מֵיתִיבִי	תוב	AVarmpa	-	j	sie wenden ein	-
+56b:2.7	מִשְׁמָרָה	משמרה	HNcfsa	-	s	die Dienstabteilung	-
+56b:2.8	הַיּוֹצֵאת	ה/יצא	HTd/Vqrfsa	-	a	die abtritt	-
+56b:2.9	עוֹשָׂה	עשה	HVqrfsa	-	p	bringt dar	-
+56b:2.10	תָּמִיד	תמיד	HNcmsa	-	o	das tägliche Opfer	-
+56b:2.11	שֶׁל	של	HR	-	r	des	-
+56b:2.12	שַׁחַר	שחר	HNcmsa	-	B	Morgens	-
+56b:2.13	וּמוּסָפִין	ו/מוסף	HC/Ncmpa	-	o	und Zusatzopfer	-
+56b:2.14	מִשְׁמָרָה	משמרה	HNcfsa	-	s	die Dienstabteilung	-
+56b:2.15	הַנִּכְנֶסֶת	ה/כנס	HTd/VNrfsa	-	a	die antritt	-
+56b:2.16	עוֹשָׂה	עשה	HVqrfsa	-	p	bringt dar	-
+56b:2.17	תָּמִיד	תמיד	HNcmsa	-	o	das tägliche Opfer	-
+56b:2.18	שֶׁל	של	HR	-	r	für	-
+56b:2.19	בֵּין	בין	HR	-	r	zwischen	-
+56b:2.20	הָעַרְבַּיִם	ה/ערב	HTd/Ncmda	-	B	die beiden Abende	-
+56b:2.21	וּבָזִיכִין	ו/בזיך	HC/Ncmpa	-	o	und die Weihrauchschalen	-
+56b:2.22	וְאִילּוּ	ו/אילו	AC/C	-	k	hingegen	-
+56b:2.23	מוּסָפִין	מוסף	HNcmpa	-	q	die Zusatzopfer	Die Wendung wird als erwarteter, aber fehlender Wortlaut angeführt. לא קתני verneint, dass die Quelle sie enthält.
+56b:2.24	חוֹלְקִין״	חלק	HVqrmpa	-	q	teilen sie	Die Wendung wird als erwarteter, aber fehlender Wortlaut angeführt. לא קתני verneint, dass die Quelle sie enthält.
+56b:2.25	לָא	לא	ATn	-	m	nicht	-
+56b:2.26	קָתָנֵי	קא/תני	AT/Vqrmsa	-	v	lehrt er	-
+56b:2.27	הַאי	האי	APdxms	-	h	dieser	-
+56b:2.28	תַּנָּא	תנא	ANcmsd	-	s	Lehrer	-
+56b:2.29	בַּחֲלוּקָּה	ב/ה/חלוקה	HR/Td/Ncfsa	-	b	von der Aufteilung	-
+56b:2.30	לָא	לא	ATn	-	m	nicht	-
+56b:2.31	קָא	קא	AT	-	x	Verlaufsmarker	-
+56b:2.32	מַיְירֵי	איירי	AVprmsa	-	p	handelt	-
+56b:3.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+56b:3.2	רָבָא	רבא	ANp	-	S	Rava	-
+56b:3.3	וְהָא	ו/הא	AC/T	-	j	aber siehe	-
+56b:3.4	תָּנָא	תנא	ANcmsa	-	s	der Lehrer	-
+56b:3.5	דְּבֵי	ד/בית	ATr/Ncmsc	-	g	aus dem Lehrhaus	-
+56b:3.6	שְׁמוּאֵל	שמואל	HNp	-	g	Samuels	-
+56b:3.7	דְּמַיְירִי	ד/איירי	ATr/Vprmsa	-	p	der behandelt	-
+56b:3.8	בַּחֲלוּקָּה	ב/ה/חלוקה	HR/Td/Ncfsa	-	b	die Verteilung	-
+56b:3.9	וּ״בַמּוּסָפִין	ו/ב/ה/מוסף	HC/R/Td/Ncmpa	-	q	und bei den Zusatzopfern	-
+56b:3.10	חוֹלְקִין״	חלק	HVqrmpa	-	q	teilen sie	-
+56b:3.11	לָא	לא	ATn	-	m	nicht	-
+56b:3.12	קָתָנֵי	קא/תני	AT/Vqrmsa	-	v	lehrt er	-
+56b:3.13	דְּתָנָא	ד/תני	ATr/Vqp3ms	-	q	denn es lehrte	-
+56b:3.14	דְּבֵי	ד/בית	ATr/Ncmsc	-	s	das Lehrhaus	-
+56b:3.15	שְׁמוּאֵל	שמואל	HNp	-	g	Samuels	-
+56b:3.16	מִשְׁמָרָה	משמרה	HNcfsa	-	s	die Dienstabteilung	-
+56b:3.17	הַיּוֹצֵאת	ה/יצא	HTd/Vqrfsa	-	a	die abtritt	-
+56b:3.18	עוֹשָׂה	עשה	HVqrfsa	-	p	bringt dar	-
+56b:3.19	תָּמִיד	תמיד	HNcmsa	-	o	das tägliche Opfer	-
+56b:3.20	שֶׁל	של	HR	-	r	des	-
+56b:3.21	שַׁחַר	שחר	HNcmsa	-	B	Morgens	-
+56b:3.22	וּמוּסָפִין	ו/מוסף	HC/Ncmpa	-	o	und Zusatzopfer	-
+56b:3.23	מִשְׁמָרָה	משמרה	HNcfsa	-	s	die Dienstabteilung	-
+56b:3.24	הַנִּכְנֶסֶת	ה/כנס	HTd/VNrfsa	-	a	die antritt	-
+56b:3.25	עוֹשָׂה	עשה	HVqrfsa	-	p	bringt dar	-
+56b:3.26	תָּמִיד	תמיד	HNcmsa	-	o	das tägliche Opfer	-
+56b:3.27	שֶׁל	של	HR	-	r	für	-
+56b:3.28	בֵּין	בין	HR	-	r	zwischen	-
+56b:3.29	הָעַרְבַּיִם	ה/ערב	HTd/Ncmda	-	B	die beiden Abende	-
+56b:3.30	וּבָזִיכִין	ו/בזיך	HC/Ncmpa	-	o	und die Weihrauchschalen	-
+56b:3.31	אַרְבָּעָה	ארבע	HAcmsa	-	z	vier	-
+56b:3.32	כֹּהֲנִים	כהן	HNcmpa	-	s	Priester	-
+56b:3.33	הָיוּ	היה	HVqp3cp	-	H	pflegten	-
+56b:3.34	נִכְנָסִין	כנס	HVNrmpa	-	p	einzutreten	-
+56b:3.35	שָׁם	שם	HD	-	R	dort	-
+56b:3.36	שְׁנַיִם	שנים	HAcmda	-	z	zwei	-
+56b:3.37	מִמִּשְׁמָרָה	מן/משמרה	HR/Ncfsa	-	b	aus der Dienstabteilung	-
+56b:3.38	זוֹ	זו	HPdxfs	-	h	dieser	-
+56b:3.39	וּשְׁנַיִם	ו/שנים	HC/Acmda	-	z	und zwei	-
+56b:3.40	מִמִּשְׁמָרָה	מן/משמרה	HR/Ncfsa	-	b	aus der Dienstabteilung	-
+56b:3.41	זוֹ	זו	HPdxfs	-	h	jener	-
+56b:3.42	וְחוֹלְקִין	ו/חלק	HC/Vqrmpa	-	p	und teilen	חולקין bezieht sich zunächst auf die Schaubrote. Die anschließende Frage betrifft das Fehlen dieser Formulierung bei den Zusatzopfern.
+56b:3.43	לֶחֶם	לחם	HNcmsc	-	o	das Brot	-
+56b:3.44	הַפָּנִים	ה/פנים	HTd/Ncmpa	-	g	des Angesichts	-
+56b:3.45	וְאִילּוּ	ו/אילו	AC/C	-	k	hingegen	-
+56b:3.46	בַּמּוּסָפִין	ב/ה/מוסף	HR/Td/Ncmpa	-	q	bei den Zusatzopfern	-
+56b:3.47	חוֹלְקִין״	חלק	HVqrmpa	-	q	teilen sie	חולקין bezieht sich zunächst auf die Schaubrote. Die anschließende Frage betrifft das Fehlen dieser Formulierung bei den Zusatzopfern.
+56b:3.48	לָא	לא	ATn	-	m	nicht	-
+56b:3.49	קָתָנֵי	קא/תני	AT/Vqrmsa	-	v	lehrt er	-
+56b:3.50	תְּיוּבְתָּא	תיובתא	ANcfsd	-	j	Widerlegung	-
+56b:3.51	דְרַב	ד/רב	ATr/Ncmsc	-	t	von Rav	-
+56b:3.52	יְהוּדָה	יהודה	HNp	-	g	Jehuda	-
+56b:3.53	תְּיוּבְתָּא	תיובתא	ANcfsd	-	j	die Widerlegung steht	-
+56b:4.4	תָּנוּ	תני	AVqp3mp	-	q	es lehrten	-
+56b:4.5	רַבָּנַן	רבנן	ANcmpa	-	S	die Rabbinen	-
+56b:4.6	הַנִּכְנָסִין	ה/כנס	HTd/VNrmpa	-	s	die Antretenden	-
+56b:4.7	חוֹלְקִין	חלק	HVqrmpa	-	p	teilen	-
+56b:4.8	בַּצָּפוֹן	ב/ה/צפון	HR/Td/Ncmsa	-	R	im Norden	-
+56b:4.9	כְּדֵי	כדי	HC	-	l	damit	-
+56b:4.10	שֶׁיֵּרָאוּ	ש/ראה	HTr/VNi3mp	-	p	sie gesehen werden	Die Punktierung יֵרָאוּ weist auf den Nif‘al. Die Richtung lässt erkennen, welche Gruppe antritt und welche abtritt.
+56b:4.11	שֶׁהֵן	ש/הן	HTr/Pp3cp	-	s	dass sie	-
+56b:4.12	נִכְנָסִין	כנס	HVNrmpa	-	p	antreten	-
+56b:4.13	וְהַיּוֹצְאִין	ו/ה/יצא	HC/Td/Vqrmpa	-	s	und die Abtretenden	-
+56b:4.14	חוֹלְקִין	חלק	HVqrmpa	-	p	teilen	-
+56b:4.15	בַּדָּרוֹם	ב/ה/דרום	HR/Td/Ncmsa	-	R	im Süden	-
+56b:4.16	כְּדֵי	כדי	HC	-	l	damit	-
+56b:4.17	שֶׁיֵּרָאוּ	ש/ראה	HTr/VNi3mp	-	p	sie gesehen werden	Die Punktierung יֵרָאוּ weist auf den Nif‘al. Die Richtung lässt erkennen, welche Gruppe antritt und welche abtritt.
+56b:4.18	שֶׁהֵן	ש/הן	HTr/Pp3cp	-	s	dass sie	-
+56b:4.19	יוֹצְאִין	יצא	HVqrmpa	-	p	abtreten	-
+56b:5.5	תָּנוּ	תני	AVqp3mp	-	q	es lehrten	-
+56b:5.6	רַבָּנַן	רבנן	ANcmpa	-	S	die Rabbinen	-
+56b:5.7	מַעֲשֶׂה	מעשה	HNcmsa	-	Thema	eine Begebenheit	-
+56b:5.8	בְּמִרְיָם	ב/מרים	HR/Np	-	b	mit Mirjam	-
+56b:5.9	בַּת	בת	HNcfsc	-	A	Tochter von	-
+56b:5.10	בִּילְגָּה	בילגה	HNp	-	g	Bilga	-
+56b:5.11	שֶׁהֵמִירָה	ש/מור	HTr/Vhp3fs	-	p	die wechselte	-
+56b:5.12	דָּתָהּ	דת	HNcfsc/Sp3fs	-	o	ihren Glauben	-
+56b:5.13	וְהָלְכָה	ו/הלך	HC/Vqp3fs	-	p	und ging	-
+56b:5.14	וְנִשֵּׂאת	ו/נשא	HC/VNp3fs	-	p	und heiratete	-
+56b:5.15	לְסַרְדְּיוֹט	ל/סרדיוט	HR/Ncmsa	-	b	einen Soldaten	-
+56b:5.16	אֶחָד	אחד	HAcmsa	-	a	einen	-
+56b:5.17	מִמַּלְכֵי	מן/מלך	HR/Ncmpc	-	b	aus dem Dienst der Könige	-
+56b:5.18	יְווֹנִים	יווני	HNgmpa	-	g	der Griechen	-
+56b:5.19	כְּשֶׁנִּכְנְסוּ	כ/ש/כנס	HR/Tr/VNp3cp	-	D	als eintraten	-
+56b:5.20	יְווֹנִים	יווני	HNgmpa	-	s	Griechen	-
+56b:5.21	לַהֵיכָל	ל/ה/היכל	HR/Td/Ncmsa	-	R	in das Heiligtum	-
+56b:5.22	הָיְתָה	היה	HVqp3fs	-	H	sie war	-
+56b:5.23	מְבַעֶטֶת	בעט	HVprfsa	-	p	trat	-
+56b:5.24	בְּסַנְדָּלָהּ	ב/סנדל	HR/Ncmsc/Sp3fs	-	b	mit ihrer Sandale	-
+56b:5.25	עַל	על	HR	-	r	gegen	-
+56b:5.26	גַּבֵּי	גב	HNcmpc	-	c	die Oberfläche	-
+56b:5.27	הַמִּזְבֵּחַ	ה/מזבח	HTd/Ncmsa	-	g	des Altars	-
+56b:5.28	וְאָמְרָה	ו/אמר	HC/Vqp3fs	-	v	und sagte	-
+56b:5.29	לוֹקוּס	לוקוס	HNcmsa	-	t	Wolf	Griechisch λύκος, „Wolf“, dient als zweimalige Anrede an den Altar.
+56b:5.30	לוֹקוּס	לוקוס	HNcmsa	-	t	Wolf	Griechisch λύκος, „Wolf“, dient als zweimalige Anrede an den Altar.
+56b:5.31	עַד	עד	HR	-	r	bis	-
+56b:5.32	מָתַי	מתי	HD	-	f	wann	-
+56b:5.33	אַתָּה	אתה	HPp2ms	-	s	du	-
+56b:5.34	מְכַלֶּה	כלה	HVprmsa	-	p	verzehrst	-
+56b:5.35	מָמוֹנָן	ממון	HNcmsc/Sp3fp	-	o	ihr Vermögen	-
+56b:5.36	שֶׁל	של	HR	-	r	von	-
+56b:5.37	יִשְׂרָאֵל	ישראל	HNp	-	B	Israel	-
+56b:5.38	וְאִי	ו/אי	HC/Tn	-	m	und nicht	-
+56b:5.39	אַתָּה	אתה	HPp2ms	-	s	du	-
+56b:5.40	עוֹמֵד	עמד	HVqrmsa	-	p	stehst ein	-
+56b:5.41	עֲלֵיהֶם	על	HR/Sp3mp	-	b	für sie	-
+56b:5.42	בִּשְׁעַת	ב/שעה	HR/Ncfsc	-	D	in der Stunde	-
+56b:5.43	הַדְּחָק	ה/דחק	HTd/Ncmsa	-	g	der Not	-
+56b:5.44	וּכְשֶׁשָּׁמְעוּ	ו/כ/ש/שמע	HC/R/Tr/Vqp3cp	-	D	und als es hörten	-
+56b:5.45	חֲכָמִים	חכם	HNcmpa	-	s	die Weisen	-
+56b:5.46	בַּדָּבָר	ב/ה/דבר	HR/Td/Ncmsa	-	b	von der Sache	-
+56b:5.47	קָבְעוּ	קבע	HVqp3cp	-	p	befestigten sie	-
+56b:5.48	אֶת	את	HTo	-	O	Objektzeichen	-
+56b:5.49	טַבַּעְתָּהּ	טבעת	HNcfsc/Sp3fs	-	o	ihren Ring	Beide Suffixe beziehen sich auf die Dienstabteilung Bilga. Ring und Nische gehören zur Ausstattung im Tempel.
+56b:5.50	וְסָתְמוּ	ו/סתם	HC/Vqp3cp	-	p	und verschlossen	-
+56b:5.51	אֶת	את	HTo	-	O	Objektzeichen	-
+56b:5.52	חַלּוֹנָהּ	חלון	HNcmsc/Sp3fs	-	o	ihre Nische	Beide Suffixe beziehen sich auf die Dienstabteilung Bilga. Ring und Nische gehören zur Ausstattung im Tempel.
+56b:6.1	וְיֵשׁ	ו/יש	HC/T	-	p	und es gibt	-
+56b:6.2	אוֹמְרִים	אמר	HVqrmpa	-	S	die sagen	-
+56b:6.3	מִשְׁמַרְתּוֹ	משמרת	HNcfsc/Sp3ms	-	s	seine Dienstabteilung	-
+56b:6.4	שׁוֹהָה	שהה	HVqrfsa	-	p	verzögerte sich	-
+56b:6.5	לָבֹא	ל/בוא	HR/Vqc	-	I	zu kommen	-
+56b:6.6	וְנִכְנַס	ו/כנס	HC/VNp3ms	-	p	und es trat ein	-
+56b:6.7	יֶשֶׁבָב	ישבב	HNp	-	s	Jeschebab	-
+56b:6.8	אָחִיו	אח	HNcmsc/Sp3ms	-	A	sein Bruder	-
+56b:6.9	עִמּוֹ	עם	HR/Sp3ms	-	b	mit ihm	-
+56b:6.10	וְשִׁימֵּשׁ	ו/שמש	HC/Vpp3ms	-	p	und verrichtete den Dienst	-
+56b:6.11	תַּחְתָּיו	תחת	HR/Sp3ms	-	b	an seiner Stelle	-
+56b:6.12	אַף	אף	HT	-	x	obwohl	אף על פי ש leitet gemeinsam den Einräumungssatz ein.
+56b:6.13	עַל	על	HR	-	r	auf	אף על פי ש leitet gemeinsam den Einräumungssatz ein.
+56b:6.14	פִּי	פה	HNcmsc	-	F	nach Maßgabe	אף על פי ש leitet gemeinsam den Einräumungssatz ein.
+56b:6.15	שֶׁשְּׁכֵינֵי	ש/שכן	HTr/Ncmpc	-	s	dass die Nachbarn	אף על פי ש leitet gemeinsam den Einräumungssatz ein.
+56b:6.16	הָרְשָׁעִים	ה/רשע	HTd/Aampa	-	g	der Frevler	-
+56b:6.17	לֹא	לא	HTn	-	m	nicht	-
+56b:6.18	נִשְׂתַּכְּרוּ	שכר	HVDp3cp	-	p	profitierten	Der Gegensatz zu לא zeigt, dass es um einen Vorteil aus der Zuteilung geht. Die Form ist hier zu שכר im Sinne von Gewinn zu lesen.
+56b:6.19	שְׁכֵינֵי	שכן	HNcmpc	-	s	die Nachbarn von	-
+56b:6.20	בִילְגָּה	בילגה	HNp	-	g	Bilga	-
+56b:6.21	נִשְׂתַּכְּרוּ	שכר	HVDp3cp	-	p	profitierten	Der Gegensatz zu לא zeigt, dass es um einen Vorteil aus der Zuteilung geht. Die Form ist hier zu שכר im Sinne von Gewinn zu lesen.
+56b:6.22	שֶׁבִּילְגָּה	ש/בילגה	HTr/Np	-	s	da Bilga	-
+56b:6.23	לְעוֹלָם	ל/עולם	HR/Ncmsa	-	D	immer	-
+56b:6.24	חוֹלֶקֶת	חלק	HVqrfsa	-	p	teilt	-
+56b:6.25	בַּדָּרוֹם	ב/ה/דרום	HR/Td/Ncmsa	-	R	im Süden	-
+56b:6.26	וְיֶשֶׁבָב	ו/ישבב	HC/Np	-	s	und Jeschebab	-
+56b:6.27	אָחִיו	אח	HNcmsc/Sp3ms	-	A	sein Bruder	-
+56b:6.28	בַּצָּפוֹן	ב/ה/צפון	HR/Td/Ncmsa	-	R	im Norden	-
+56b:7.1	בִּשְׁלָמָא	בשלמא	AD	-	j	einleuchtend	-
+56b:7.2	לְמַאן	ל/מאן	AR/Pi	-	b	für denjenigen	-
+56b:7.3	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+56b:7.4	מִשְׁמַרְתּוֹ	משמרת	HNcfsc/Sp3ms	-	s	seine Dienstabteilung	-
+56b:7.5	שׁוֹהָה	שהה	HVqrfsa	-	p	verzögerte sich	-
+56b:7.6	לָבֹא	ל/בוא	HR/Vqc	-	I	zu kommen	-
+56b:7.7	הַיְינוּ	היינו	AT	-	h	das erklärt	-
+56b:7.8	דְּקָנְסִינַן	ד/קנס	ATr/Vqrmpa	1cp	p	dass wir bestrafen	-
+56b:7.9	לְכוּלַּהּ	ל/כל	AR/Ncmsc/Sp3fs	-	o	die ganze	-
+56b:7.10	מִשְׁמָרָה	משמרה	HNcfsa	-	A	Dienstabteilung	-
+56b:7.11	אֶלָּא	אלא	AC	-	k	aber	-
+56b:7.12	לְמַאן	ל/מאן	AR/Pi	-	b	für denjenigen	-
+56b:7.13	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+56b:7.14	מִרְיָם	מרים	HNp	-	s	Mirjam	-
+56b:7.15	בַּת	בת	HNcfsc	-	A	Tochter von	-
+56b:7.16	בִּילְגָּה	בילגה	HNp	-	g	Bilga	-
+56b:7.17	שֶׁהֵמִירָה	ש/מור	HTr/Vhp3fs	-	p	die wechselte	-
+56b:7.18	דָתָה	דת	HNcfsc/Sp3fs	-	o	ihren Glauben	-
+56b:7.19	מִשּׁוּם	משום	AR	-	r	wegen	-
+56b:7.20	בְּרַתֵּיה	ברת	ANcfsc/Sp3ms	-	B	seiner Tochter	-
+56b:7.21	קָנְסִינַן	קנס	AVqrmpa	1cp	p	bestrafen wir	-
+56b:7.22	לֵיהּ	ל	AR/Sp3ms	-	o	ihn	-
+56b:7.23	לְדִידֵיהּ	ל/דיד	AR/Pp3ms	-	A	ihn selbst	-
+56b:7.24	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+56b:7.25	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+56b:7.26	אִין	אין	ATa	-	j	ja	אין antwortet hier bejahend auf die Frage nach der Bestrafung des Vaters.
+56b:7.27	כִּדְאָמְרִי	כ/ד/אמר	AR/Tr/Vqrmpa	-	q	wie sagen	-
+56b:7.28	אִינָשֵׁי	אנש	ANcmpa	-	s	die Leute	-
+56b:7.29	שׁוּתָא	שותא	ANcfsd	-	s	das Gerede	-
+56b:7.30	דְיָנוֹקָא	ד/ינוקא	ATr/Ncmsd	-	g	eines Kindes	-
+56b:7.31	בְּשׁוּקָא	ב/שוקא	AR/Ncmsd	-	R	auf dem Markt	-
+56b:7.32	אוֹ	או	AC	-	k	entweder	-
+56b:7.33	דַאֲבוּהַּ	ד/אב	ATr/Ncmsc/Sp3fs	-	y	von ihrem Vater	Das Sprichwort bezieht sich auf ein Kind und wird auf Mirjam angewandt. Die Punktierung אבוהַּ legt ein feminines Suffix nahe, אימיהּ ein maskulines. Der Wechsel bleibt offen.
+56b:7.34	אוֹ	או	AC	-	k	oder	-
+56b:7.35	דְאִימֵּיהּ	ד/אם	ATr/Ncfsc/Sp3ms	-	y	von seiner Mutter	Das Sprichwort bezieht sich auf ein Kind und wird auf Mirjam angewandt. Die Punktierung אבוהַּ legt ein feminines Suffix nahe, אימיהּ ein maskulines. Der Wechsel bleibt offen.
+56b:8.1	וּמִשּׁוּם	ו/משום	AC/R	-	r	und wegen	-
+56b:8.2	אֲבוּהּ	אב	ANcmsc/Sp3ms	-	B	seines Vaters	-
+56b:8.3	וְאִימֵּיהּ	ו/אם	AC/Ncfsc/Sp3ms	-	B	und seiner Mutter	-
+56b:8.4	קָנְסִינַן	קנס	AVqrmpa	1cp	p	bestrafen wir	-
+56b:8.5	לְכוּלַּהּ	ל/כל	AR/Ncmsc/Sp3fs	-	o	die ganze	-
+56b:8.6	מִשְׁמָרָה	משמרה	HNcfsa	-	A	Dienstabteilung	-
+56b:8.7	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+56b:8.8	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
+56b:8.9	אוֹי	אוי	HTj	-	j	wehe	-
+56b:8.10	לָרָשָׁע	ל/ה/רשע	HR/Td/Aamsa	-	b	dem Frevler	-
+56b:8.11	אוֹי	אוי	HTj	-	j	wehe	-
+56b:8.12	לִשְׁכֵינוֹ	ל/שכן	HR/Ncmsc/Sp3ms	-	b	seinem Nachbarn	-
+56b:8.13	טוֹב	טוב	HAamsa	-	y	gut	-
+56b:8.14	לַצַּדִּיק	ל/ה/צדיק	HR/Td/Aamsa	-	b	für den Gerechten	-
+56b:8.15	טוֹב	טוב	HAamsa	-	y	gut	-
+56b:8.16	לִשְׁכֵינוֹ	ל/שכן	HR/Ncmsc/Sp3ms	-	b	für seinen Nachbarn	-
+56b:8.17	שֶׁנֶּאֱמַר	ש/אמר	HTr/VNp3ms	-	q	wie gesagt ist	-
+56b:8.18	אִמְרוּ	אמר	HVqv2mp	-	v	sagt	-
+56b:8.19	צַדִּיק	צדיק	HAamsa	-	s	der Gerechte	Jes 3,10 wechselt vom Singular צדיק zum Plural im Suffix von מעלליהם und im Verb יאכלו.
+56b:8.20	כִּי	כי	HC	-	l	dass	-
+56b:8.21	טוֹב	טוב	HAamsa	-	y	gut	-
+56b:8.22	כִּי	כי	HC	-	l	denn	-
+56b:8.23	פְרִי	פרי	HNcmsc	-	o	die Frucht	-
+56b:8.24	מַעַלְלֵיהֶם	מעלל	HNcmpc/Sp3mp	-	g	ihrer Taten	Jes 3,10 wechselt vom Singular צדיק zum Plural im Suffix von מעלליהם und im Verb יאכלו.
+56b:8.25	יֹאכֵלוּ״	אכל	HVqi3mp	-	p	sie werden essen	Jes 3,10 wechselt vom Singular צדיק zum Plural im Suffix von מעלליהם und im Verb יאכלו.
