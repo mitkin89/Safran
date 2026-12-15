@@ -13928,6 +13928,818 @@
    ],
    "kind": "he",
    "hash": "92e1dbb6b97687fe1c844674ed3d4dc28f5997c7"
+  },
+  {
+   "rel": "own/Tosefta Arakhin/en/Sefaria Community Translation.json",
+   "title": "Tosefta Arakhin",
+   "heTitle": "תוספתא ערכין",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "en",
+   "hash": "3d026fc5886047f64563e64cc22caa1f06f7e8ba"
+  },
+  {
+   "rel": "own/Tosefta Avodah Zarah/en/Sefaria Community Translation.json",
+   "title": "Tosefta Avodah Zarah",
+   "heTitle": "תוספתא עבודה זרה",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "en",
+   "hash": "f01d5cdf879c99906a2ce23d1a5b34b7dda0b958"
+  },
+  {
+   "rel": "own/Tosefta Bava Batra (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Bava Batra (Lieberman)",
+   "heTitle": "תוספתא בבא בתרא (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "en",
+   "hash": "2bfd864ee8a3bc366a0f946acc2981fa70419c99"
+  },
+  {
+   "rel": "own/Tosefta Bava Kamma (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Bava Kamma (Lieberman)",
+   "heTitle": "תוספתא בבא קמא (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "en",
+   "hash": "a1ac20e3e7ea2111ef97b96070986e04975f2fd5"
+  },
+  {
+   "rel": "own/Tosefta Beitzah (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Beitzah (Lieberman)",
+   "heTitle": "תוספתא ביצה (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "en",
+   "hash": "0700fe102ef98aa964b9a836b68357bee5453c81"
+  },
+  {
+   "rel": "own/Tosefta Bekhorot/en/Sefaria Community Translation.json",
+   "title": "Tosefta Bekhorot",
+   "heTitle": "תוספתא בכורות",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "en",
+   "hash": "2c7d4d09f929c04128ca9dca1a70826944e6e785"
+  },
+  {
+   "rel": "own/Tosefta Berakhot (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Berakhot (Lieberman)",
+   "heTitle": "תוספתא ברכות (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "en",
+   "hash": "3663f8f86413c8421d8412ed614f3dac6709a9a5"
+  },
+  {
+   "rel": "own/Tosefta Berakhot (Lieberman)/en/Rabbi Mike Feuer, Jerusalem Anthology.json",
+   "title": "Tosefta Berakhot (Lieberman)",
+   "heTitle": "תוספתא ברכות (ליברמן)",
+   "language": "English",
+   "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "en",
+   "hash": "6897f085df1abfe8fa2688b814e1744dcf785bc1"
+  },
+  {
+   "rel": "own/Tosefta Bikkurim (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Bikkurim (Lieberman)",
+   "heTitle": "תוספתא ביכורים (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "en",
+   "hash": "6af7b97217ec5fda7cd5d6100b401fb3d4788927"
+  },
+  {
+   "rel": "own/Tosefta Chagigah (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Chagigah (Lieberman)",
+   "heTitle": "תוספתא חגיגה (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "en",
+   "hash": "7f667855bd96e0c691f5e2452ddc65077ed5aaea"
+  },
+  {
+   "rel": "own/Tosefta Challah (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Challah (Lieberman)",
+   "heTitle": "תוספתא חלה (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "en",
+   "hash": "6fd9c3461205ecf0de036c90c5af5bc37034748b"
+  },
+  {
+   "rel": "own/Tosefta Chullin/en/Sefaria Community Translation.json",
+   "title": "Tosefta Chullin",
+   "heTitle": "תוספתא חולין",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "en",
+   "hash": "b7142efc76b51b8c88fa86bbc9da3744981c2e1d"
+  },
+  {
+   "rel": "own/Tosefta Demai (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Demai (Lieberman)",
+   "heTitle": "תוספתא דמאי (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "en",
+   "hash": "624dfd3605883ad885d72c24cd2b8797771960c9"
+  },
+  {
+   "rel": "own/Tosefta Eduyot/en/Sefaria Community Translation.json",
+   "title": "Tosefta Eduyot",
+   "heTitle": "תוספתא עדויות",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "en",
+   "hash": "9655c0e790363720a89287bbff30ec5a5af29bbe"
+  },
+  {
+   "rel": "own/Tosefta Eruvin (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Eruvin (Lieberman)",
+   "heTitle": "תוספתא עירובין (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "en",
+   "hash": "67dabeb2b6a49117117213cf1d651218343902ba"
+  },
+  {
+   "rel": "own/Tosefta Gittin (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Gittin (Lieberman)",
+   "heTitle": "תוספתא גיטין (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nashim"
+   ],
+   "kind": "en",
+   "hash": "1db76212a1301514306d9f0e20b8159d95e61f7e"
+  },
+  {
+   "rel": "own/Tosefta Horayot/en/Sefaria Community Translation.json",
+   "title": "Tosefta Horayot",
+   "heTitle": "תוספתא הוריות",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "en",
+   "hash": "eca9c1316c85bea326559dc4deb309686cd518a3"
+  },
+  {
+   "rel": "own/Tosefta Kelim Batra/en/Sefaria Community Translation.json",
+   "title": "Tosefta Kelim Batra",
+   "heTitle": "תוספתא כלים בתרא",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "en",
+   "hash": "ea212e058d9f65781df0d7156dbbb832aa5e93a8"
+  },
+  {
+   "rel": "own/Tosefta Kelim Kamma/en/Sefaria Community Translation.json",
+   "title": "Tosefta Kelim Kamma",
+   "heTitle": "תוספתא כלים קמא",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "en",
+   "hash": "a69297bd3e2fb7778ec4f59c68b7913c80020a7b"
+  },
+  {
+   "rel": "own/Tosefta Kelim Metzia/en/Sefaria Community Translation.json",
+   "title": "Tosefta Kelim Metzia",
+   "heTitle": "תוספתא כלים מציעא",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "en",
+   "hash": "2c59ec3b4beacffd26d0ae0e22f35dbc2a53b609"
+  },
+  {
+   "rel": "own/Tosefta Keritot/en/Sefaria Community Translation.json",
+   "title": "Tosefta Keritot",
+   "heTitle": "תוספתא כריתות",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "en",
+   "hash": "38a410a7949e5b5f6100a720b72695cb34424b90"
+  },
+  {
+   "rel": "own/Tosefta Ketubot (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Ketubot (Lieberman)",
+   "heTitle": "תוספתא כתובות (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nashim"
+   ],
+   "kind": "en",
+   "hash": "021b084635b76bd3f296dd1294e288bbc11074e5"
+  },
+  {
+   "rel": "own/Tosefta Kiddushin (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Kiddushin (Lieberman)",
+   "heTitle": "תוספתא קידושין (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nashim"
+   ],
+   "kind": "en",
+   "hash": "56775bcf90ee6e36fc3f749df46096cd3460f820"
+  },
+  {
+   "rel": "own/Tosefta Kilayim (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Kilayim (Lieberman)",
+   "heTitle": "תוספתא כלאים (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "en",
+   "hash": "2767c0f333d4a205977a2400c9f7bceaa3841d9b"
+  },
+  {
+   "rel": "own/Tosefta Maaser Sheni (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Maaser Sheni (Lieberman)",
+   "heTitle": "תוספתא מעשר שני (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "en",
+   "hash": "d3c02a755fa3933e203e358eb88775f3a06861c8"
+  },
+  {
+   "rel": "own/Tosefta Maasrot (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Maasrot (Lieberman)",
+   "heTitle": "תוספתא מעשרות (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "en",
+   "hash": "3cd18ee56f74c59d290bf8aab46f7aafef7f6a23"
+  },
+  {
+   "rel": "own/Tosefta Makhshirin/en/Sefaria Community Translation.json",
+   "title": "Tosefta Makhshirin",
+   "heTitle": "תוספתא מכשירין",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "en",
+   "hash": "06c1676b166d9787e9192d0362fd5febf887d768"
+  },
+  {
+   "rel": "own/Tosefta Makkot/en/Sefaria Community Translation.json",
+   "title": "Tosefta Makkot",
+   "heTitle": "תוספתא מכות",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "en",
+   "hash": "74bd11c2ae543cc4f7f3b5fbfa63e07029dd70b4"
+  },
+  {
+   "rel": "own/Tosefta Megillah (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Megillah (Lieberman)",
+   "heTitle": "תוספתא מגילה (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "en",
+   "hash": "9e35750c759904dcf96dd90004b4ed735f120f25"
+  },
+  {
+   "rel": "own/Tosefta Menachot/en/Sefaria Community Translation.json",
+   "title": "Tosefta Menachot",
+   "heTitle": "תוספתא מנחות",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "en",
+   "hash": "f8449dd1296636ca99f117235d604b38f5096fa4"
+  },
+  {
+   "rel": "own/Tosefta Mikvaot/en/Sefaria Community Translation.json",
+   "title": "Tosefta Mikvaot",
+   "heTitle": "תוספתא מקוואות",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "en",
+   "hash": "eeba8985bd9345eb949d162aa6a264cccc11ed22"
+  },
+  {
+   "rel": "own/Tosefta Moed Katan (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Moed Katan (Lieberman)",
+   "heTitle": "תוספתא מועד קטן (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "en",
+   "hash": "1972681c7bce4c59cfc7854b4ce99e14199e9a72"
+  },
+  {
+   "rel": "own/Tosefta Nedarim (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Nedarim (Lieberman)",
+   "heTitle": "תוספתא נדרים (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nashim"
+   ],
+   "kind": "en",
+   "hash": "262bec048293a267cde3f3498648770254c4e982"
+  },
+  {
+   "rel": "own/Tosefta Negaim/en/Sefaria Community Translation.json",
+   "title": "Tosefta Negaim",
+   "heTitle": "תוספתא נגעים",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "en",
+   "hash": "6cab5738f630fb74b88933bf4e9f295f1e3a215f"
+  },
+  {
+   "rel": "own/Tosefta Niddah/en/Sefaria Community Translation.json",
+   "title": "Tosefta Niddah",
+   "heTitle": "תוספתא נדה",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "en",
+   "hash": "280eadbd6f654fa29652210e54c5c710be173370"
+  },
+  {
+   "rel": "own/Tosefta Oholot/en/Sefaria Community Translation.json",
+   "title": "Tosefta Oholot",
+   "heTitle": "תוספתא אהלות",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "en",
+   "hash": "637d5929036c10df8b4f0f87a64e613161bb88e6"
+  },
+  {
+   "rel": "own/Tosefta Orlah (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Orlah (Lieberman)",
+   "heTitle": "תוספתא ערלה (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "en",
+   "hash": "09eec7d23e121e553ce9c5b7d462e18251c14756"
+  },
+  {
+   "rel": "own/Tosefta Parah/en/Sefaria Community Translation.json",
+   "title": "Tosefta Parah",
+   "heTitle": "תוספתא פרה",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "en",
+   "hash": "3952704e7e5fad06f98913d69a0dc5e44588a17c"
+  },
+  {
+   "rel": "own/Tosefta Peah (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Peah (Lieberman)",
+   "heTitle": "תוספתא פאה (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "en",
+   "hash": "c3e84e89eba81ee1334d4797e8a2b693d2560e9e"
+  },
+  {
+   "rel": "own/Tosefta Pesachim (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Pesachim (Lieberman)",
+   "heTitle": "תוספתא פסחים (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "en",
+   "hash": "c7a8d4c819832c5a57c3570fec6d426a04266149"
+  },
+  {
+   "rel": "own/Tosefta Rosh Hashanah (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Rosh Hashanah (Lieberman)",
+   "heTitle": "תוספתא ראש השנה (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "en",
+   "hash": "8d9a5c4063dfbbf8f8305a8b1c50ded30e0e6551"
+  },
+  {
+   "rel": "own/Tosefta Sanhedrin/en/Sefaria Community Translation.json",
+   "title": "Tosefta Sanhedrin",
+   "heTitle": "תוספתא סנהדרין",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "en",
+   "hash": "9e1442f332f4fd45f87dbc9b3c89b1dfa96d7703"
+  },
+  {
+   "rel": "own/Tosefta Shabbat (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Shabbat (Lieberman)",
+   "heTitle": "תוספתא שבת (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "en",
+   "hash": "712e846c01c6b219d4078e8fc921b6667aa2b9be"
+  },
+  {
+   "rel": "own/Tosefta Shekalim (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Shekalim (Lieberman)",
+   "heTitle": "תוספתא שקלים (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "en",
+   "hash": "b004a0b886104f3a5bee48e27ee26d435fd3a4de"
+  },
+  {
+   "rel": "own/Tosefta Sheviit (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Sheviit (Lieberman)",
+   "heTitle": "תוספתא שביעית (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "en",
+   "hash": "7a2c0dc5cc3f0195f8e9cadfde082c0ed0716132"
+  },
+  {
+   "rel": "own/Tosefta Shevuot/en/Sefaria Community Translation.json",
+   "title": "Tosefta Shevuot",
+   "heTitle": "תוספתא שבועות",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "en",
+   "hash": "39b85ed11a476c4f626b1a5b48f760e4b9d55227"
+  },
+  {
+   "rel": "own/Tosefta Sotah (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Sotah (Lieberman)",
+   "heTitle": "תוספתא סוטה (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nashim"
+   ],
+   "kind": "en",
+   "hash": "d2e9d71556d0c09a9d3650dd89ca1ef011cbd121"
+  },
+  {
+   "rel": "own/Tosefta Sukkah (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Sukkah (Lieberman)",
+   "heTitle": "תוספתא סוכה (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "en",
+   "hash": "64e9ad96f6572ddc877c392c9dbf44237f217b00"
+  },
+  {
+   "rel": "own/Tosefta Taanit (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Taanit (Lieberman)",
+   "heTitle": "תוספתא תענית (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "en",
+   "hash": "db3dfae4dcc06e4ebe7c1a2228e8e4616ba6058c"
+  },
+  {
+   "rel": "own/Tosefta Tahorot/en/Sefaria Community Translation.json",
+   "title": "Tosefta Tahorot",
+   "heTitle": "תוספתא טהרות",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "en",
+   "hash": "34c7c4e2e01e2b4db40d9ddd5b86925aeef85250"
+  },
+  {
+   "rel": "own/Tosefta Temurah/en/Sefaria Community Translation.json",
+   "title": "Tosefta Temurah",
+   "heTitle": "תוספתא תמורה",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "en",
+   "hash": "e6f6a44b925d7c0b6ae0e0d8684b450df3969eb1"
+  },
+  {
+   "rel": "own/Tosefta Terumot (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Terumot (Lieberman)",
+   "heTitle": "תוספתא תרומות (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "en",
+   "hash": "b2575da3e226fbcd3ddf92c601f07b5319040159"
+  },
+  {
+   "rel": "own/Tosefta Yadayim/en/Sefaria Community Translation.json",
+   "title": "Tosefta Yadayim",
+   "heTitle": "תוספתא ידים",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "en",
+   "hash": "27b57a2d00d55483c2edda5c42ce08cb6d655d3f"
+  },
+  {
+   "rel": "own/Tosefta Yevamot (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Yevamot (Lieberman)",
+   "heTitle": "תוספתא יבמות (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nashim"
+   ],
+   "kind": "en",
+   "hash": "c3865040c566ce126796ebbbd1486b8b70fb964f"
+  },
+  {
+   "rel": "own/Tosefta Yoma (Lieberman)/en/Sefaria Community Translation.json",
+   "title": "Tosefta Yoma (Lieberman)",
+   "heTitle": "תוספתא יומא (ליברמן)",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "en",
+   "hash": "278be9710fe8aece5ef96f4a961627b96bd28f92"
+  },
+  {
+   "rel": "own/Tosefta Yoma (Lieberman)/en/Rabbi Mike Feuer, Jerusalem Anthology.json",
+   "title": "Tosefta Yoma (Lieberman)",
+   "heTitle": "תוספתא יומא (ליברמן)",
+   "language": "English",
+   "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "en",
+   "hash": "ed59185cb4b7a4e6a5c196d96374b52a5b1727ef"
+  },
+  {
+   "rel": "own/Tosefta Zavim/en/Sefaria Community Translation.json",
+   "title": "Tosefta Zavim",
+   "heTitle": "תוספתא זבים",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "en",
+   "hash": "a5f6377f28485dca346b04923f9e61bf268ab466"
+  },
+  {
+   "rel": "own/Tosefta Zevachim/en/Sefaria Community Translation.json",
+   "title": "Tosefta Zevachim",
+   "heTitle": "תוספתא זבחים",
+   "language": "English",
+   "versionTitle": "Sefaria Community Translation",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "en",
+   "hash": "402558e55200a7eb197b9c0d3090dc1397363ae6"
   }
  ]
 }

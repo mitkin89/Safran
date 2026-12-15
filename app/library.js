@@ -1495,7 +1495,17 @@
     const top = Math.max(0, ($('body > header')?.getBoundingClientRect().bottom || 0));
     window.scrollBy(0, (bounds.top + bounds.bottom - top - window.innerHeight) / 2);
   }
+  // Tosefta nach Vilna/Zuckermandel („Tosefta Berakhot 3:4“): Safran hat nur die Lieberman-Ausgabe → auf deren Halacha umrechnen
+  async function toseftaVilnaRef(q) {
+    const m = String(q).trim().match(/^(Tosefta [^\d]+?)\s+(\d+)(?::(\d+))?(\s*[-–].*)?$/);
+    if (!m || groups.some(g => g.title === m[1]) || !groups.some(g => g.title === m[1] + ' (Lieberman)')) return q;
+    if (!window.TOSEFTA_VL) await window.loadScript('tosefta-vilna-lieberman.js', () => window.TOSEFTA_VL).catch(() => null);
+    const map = (window.TOSEFTA_VL || {})[m[1]] || {};
+    const to = m[3] ? map[m[2] + ':' + m[3]] : null;
+    return m[1] + ' (Lieberman) ' + (to || (m[3] ? m[2] + ':' + m[3] : m[2]));
+  }
   async function jumpToRef(q, inNewTab = false) {
+    q = await toseftaVilnaRef(q);
     const q0 = q;
     // dreistufige Stelle „Titel 1:2:5“ (Band:Kapitel:Absatz, Buch:Kapitel:Abschnitt): Abschnitt [1, 2] öffnen, Zeile 5
     let tri = null;

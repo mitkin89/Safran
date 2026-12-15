@@ -39,8 +39,11 @@ function relPathOf(e) {
 const BLOCKED_VERSIONS = [/William Grayson/i];
 // Talmud Bavli: die Sefaria-Fassung mit dem bloßen Titel „German [de]“ enthält keinen Text (leere Spalte neben Goldschmidt)
 const BLOCKED_BAVLI = /^German(?:\s*\[de\])?$/i;
+// Tosefta: Safran bringt alle Traktate selbst mit (Codex Wien, morphologisiert, mit Sefarias freien englischen Übersetzungen
+// in Liebermans Zählung, tools/tosefta-en); Sefarias Tosefta-Texte (Vilna/Machon Mamre, Lieberman JTS) werden nicht geladen
+const isSefariaTosefta = e => (e.categories || [])[0] === 'Tosefta' && /^Tosefta /.test(String(e.title || ''));
 const isBlocked = e => !!e && !e.own && (BLOCKED_VERSIONS.some(r => r.test(String(e.versionTitle || ''))) ||
-  (BLOCKED_BAVLI.test(String(e.versionTitle || '').trim()) && (e.categories || []).includes('Bavli')));
+  (BLOCKED_BAVLI.test(String(e.versionTitle || '').trim()) && (e.categories || []).includes('Bavli')) || isSefariaTosefta(e));
 
 function buildGroups(catalog) {
   const map = new Map();
