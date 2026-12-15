@@ -236,16 +236,23 @@ window.MidrashRabbah = (() => {
   function rabbahCard(form, entry) {
     const [, lemma, morph, role, gloss, , note, source, subject] = entry;
     const language = morph.startsWith('A') ? 'Aramäisch' : 'Hebräisch';
-    const grammar = window.Morph?.decode(morph, lemma).segs.map(s =>
-      [s.pos, s.stem, s.tense, s.info].filter(Boolean).join(' · ')).join(' + ');
+    // The TSV lists prefixes before the head. Pronominal suffixes have no lemma slot.
+    const head = lemma.split('/').at(-1);
+    const grammar = window.Morph?.decode(morph, lemma).segs.map(s => {
+      if (s.pos === 'Bejahungspartikel' && (head === 'יש' || head === 'אית')) return 'Existenzpartikel';
+      return [s.pos, s.stem, s.tense, s.info].filter(Boolean).join(' · ');
+    }).join(' + ');
     const clitic = subject !== '-' && 'Subjektklitikon · ' + (window.Morph?.segment('Sp' + subject, 'A').info || subject);
     const description = [language, grammar || morph, clitic, role].filter(Boolean).join(' · ');
     const analysis = {lemma, morph, gloss, description, method:'grammar', corpus:'midrash-rabbah',
-      head:window.MishnahMorph?.headLemma({lemma, morph}) || lemma.split('/').at(-1),
+      head,
       note:source === '-' ? note : note + ' · ' + source, dictionaries:[]};
     // A contextual reading never inherits an Academy code or a comparison link.
+    const label = form.maagarim?.scope === 'form' ? 'Maʾagarim · Formvergleich' : 'Maʾagarim · Stellenzuordnung';
+    const alternatives = form.analyses.map(a => ({...a,
+      description:[a.academy ? label : 'Formvorschlag', a.description].filter(Boolean).join(' · ')}));
     return {...form, status:entry[5] === 'unsicher' ? 'partial' : 'candidate',
-      badge:rabbahBadge(entry), analyses:[analysis, ...form.analyses]};
+      badge:rabbahBadge(entry), analyses:[analysis, ...alternatives]};
   }
 
   function jerusalemEntry(book, address, index, word) {

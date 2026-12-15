@@ -58,6 +58,10 @@ test('Bereshit Rabbah 1 preserves all positions and local Academy links', () => 
 
 test('identical pointed words keep different senses, roles and languages', () => {
   assert.equal(at(1,7).status,'partial');
+  assert.match(at(1,14).analyses[1].description,/Stellenzuordnung/);
+  assert.equal(at(1,19).analyses[0].head,'אית');
+  assert.equal(at(4,12).analyses[0].head,'יש');
+  assert.match(at(4,12).analyses[0].description,/Konjunktion.*Existenzpartikel/);
   assert.equal(at(1,60).analyses[0].morph,'HNp');
   assert.match(at(1,61).analyses[0].description,/Subjektklitikon.*1\. Pers\./);
   assert.equal(at(1,117).analyses[0].gloss,'kleine Türen');
