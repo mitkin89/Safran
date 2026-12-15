@@ -23,6 +23,7 @@ MOED_KATAN = re.compile(r'\bb?M(?:oed|\.)\s*K(?:at(?:an)?)?\.?\s*(\d{1,3})\s*([�
 CHAGIGAH = re.compile(r'\bb?(?:Ch|Ḥ)ag(?:igah)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 YEVAMOT = re.compile(r'\bb?(?:Yevamot|[YJ]eb)\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 KETUBOT = re.compile(r'\bb?Ket(?:ubot|h(?:ub)?)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+NEDARIM = re.compile(r'\bb?Ned(?:ar(?:im)?)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 OTHER = re.compile(r'(?:\b[YyJj]\.|\bTosef\w*\.?|\bTos\.)\s*$')
 
 
@@ -46,7 +47,7 @@ class Lexica:
             CITE: ('Er',), PESACHIM: ('Pes',), YOMA: ('Yoma', 'Jom'), SUKKAH: ('Suc', 'Suk'),
             BEITZAH: ('Bets', 'Bez', 'Beitz'), ROSH_HASHANAH: ('Hash', 'hasch'),
             TAANIT: ('Taan',), MEGILLAH: ('Meg',), MOED_KATAN: ('Kat', 'K.'), CHAGIGAH: ('Chag', 'Ḥag'),
-            YEVAMOT: ('Yevamot', 'Yeb', 'Jeb'), KETUBOT: ('Ket',),
+            YEVAMOT: ('Yevamot', 'Yeb', 'Jeb'), KETUBOT: ('Ket',), NEDARIM: ('Ned',),
         }[pattern]
         _, self.heads = lexica()
         self.pages = defaultdict(set)

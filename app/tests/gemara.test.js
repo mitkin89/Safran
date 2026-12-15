@@ -531,6 +531,7 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
   ['Chagigah','chagigah',51,17194,110,1628],
   ['Yevamot','yevamot',241,76582,712,8877],
   ['Ketubot','ketubot',222,66420,724,8430],
+  ['Nedarim','nedarim',176,28567,1210,3708],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -559,8 +560,10 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
         count++;
       }
     }
-    const firstPage=title==='Yevamot'?3:2;
-    assert.deepEqual([Math.min(...pages),Math.max(...pages),pages.size],[firstPage,firstPage+pageCount-1,pageCount]);
+    const firstPage=['Yevamot','Nedarim'].includes(title)?3:2;
+    const gaps=title==='Nedarim'?[89,102,112]:[]; // 45b, 52a, 57a contain only Mishnah.
+    const expectedPages=Array.from({length:pageCount+gaps.length},(_,i)=>i+firstPage);
+    assert.deepEqual(pages,new Set(expectedPages.filter(page=>!gaps.includes(page))));
     assert.deepEqual([count,individual,multiple],[words,singles,alternatives]);
     const readings=rows('passages');
     assert.equal(readings.length,singles);
@@ -628,4 +631,36 @@ test('Ketubot separates quoted words from discussion and distinguishes uses of t
   assert.equal(first('[189,15]',4,'נִיזּוֹנֶת״').morph,'HVNrfsa');
   assert.equal(first('[189,15]',7,'הַנִּיזּוֹנֶת״').morph,'HTd/VNrfsa');
   assert.match(first('[207,6]',13,'ן').note,/Jastrow.*unsicher/);
+});
+
+test('Nedarim preserves the discussion, technical senses, split mnemonic and wordplay',()=>{
+  script('bavli-maagarim/nedarim.js');
+  script('bavli-context/nedarim.js');
+  const data=script('gemara/nedarim.js');
+  const edition=window.BAVLI_BOOKS.Nedarim;
+  const first=(addr,i,word)=>at(addr,i-1,word,edition).analyses.find(a=>a.gemara);
+  const individual=[0,0];
+  for(const [addr,ids] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    if(page===3 || page===181){
+      for(const id of ids) if(id){
+        assert.equal(data.readings[id][1],'nedarim-terminal');
+        individual[page===3?0:1]++;
+      }
+    }
+  }
+  assert.deepEqual(individual,[97,181]);
+  assert.equal(first('[3,3]',8,'הָאוֹמֵר'),undefined);
+  assert.match(first('[3,3]',7,'יָדוֹת').note,/Jastrow/);
+  assert.equal(first('[9,4]',2,'יָדַיִם').gloss,'unvollständige Erklärungen');
+  assert.match(first('[39,7]',15,'ת').note,/Merkhilfe/);
+  assert.match(first('[39,7]',17,'ח').note,/Merkhilfe/);
+  assert.equal(first('[65,5]',20,'בַּעַל').gloss,'Eigentümer');
+  assert.equal(first('[181,5]',13,'בַּעַל').gloss,'der Ehemann');
+  assert.equal(first('[131,7]',11,'בָּבָא').gloss,'Bava');
+  assert.equal(first('[131,7]',14,'אַבָּבָא').gloss,'am Tor');
+  assert.equal(first('[136,2]',4,'שְׁאֵלָה').gloss,'die Bitte um Entbindung');
+  assert.equal(first('[151,0]',13,'יְפֵרֶנּוּ״').morph,'HVhi3ms/Sp3ms');
+  assert.equal(first('[160,3]',22,'נִשְׁאַל').gloss,'wurde gestellt');
+  assert.match(first('[181,3]',12,'בִּכְלָאֵי').note,/unsicher/);
 });
