@@ -148,7 +148,7 @@ def apply(cards, book, rows):
                 or comparison_kind(record, word, options[0]) != kind):
             raise ValueError(f'Changed {kind} comparison at {title} {ref}')
         prefix = 'verb' if kind == 'verb' else 'source'
-        alternatives = list(options[1:])
+        alternatives = [tuple(a) for a in options[1:]]
         lemma, morph, source, gloss, role, note, subject = options[0]
         decision, reason = row['decision'], row['reason']
         if decision == 'fix':
@@ -159,7 +159,7 @@ def apply(cards, book, rows):
                       else prefix + '-fix')
             # A promoted alternative keeps its own evidence without appearing twice.
             if kind != 'verb':
-                for alt in options[1:]:
+                for alt in alternatives.copy():
                     if (alt[0], alt[1], alt[6]) == (lemma, morph, subject):
                         alternatives.remove(alt)
                         source = ' · '.join(filter(None, (source, alt[2], alt[5])))
