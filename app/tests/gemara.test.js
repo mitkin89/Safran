@@ -429,28 +429,67 @@ test('Pesachim 2a–121b keeps source positions and separates proposals from ind
   assert.match(first('[241,1]',30,'שְׁתַּיִם').note,/Segenssprüche/);
 });
 
-test('Yoma keeps the original gaps and marks the interim readings as proposals',()=>{
+test('Yoma keeps quotation gaps and records individual readings on 2a and 88a',()=>{
   script('bavli-maagarim/yoma.js');
   script('bavli-context/yoma.js');
   const data=script('gemara/yoma.js');
   const yoma=window.BAVLI_BOOKS.Yoma;
   assert.equal(data.textHash,yoma.textHash);
-  let count=0,missing=0;
+  let count=0,singles=0;
   for(const [addr,ids] of Object.entries(data.units)){
     assert.equal(ids.length,yoma.units[addr][0]);
     for(const id of ids) if(id){
       const [word,status,options]=data.readings[id];
       assert.ok(word && data.labels[status] && status.startsWith('yoma-'));
-      assert.notEqual(status,'yoma-terminal');
+      assert.equal(status==='yoma-terminal',[2,174].includes(JSON.parse(addr)[0]));
+      if(status==='yoma-terminal') singles++;
       const [lemma,morph,,gloss,role]=options[0];
-      assert.ok(lemma && morph && role);
-      if(!gloss) missing++;
+      assert.ok(lemma && morph && role && gloss.trim());
       count++;
     }
   }
-  assert.deepEqual([count,missing],[51770,938]);
+  assert.deepEqual([count,singles],[51770,421]);
   const start=data.units['[2,2]'];
   assert.ok(start[1] && start[2] && start.slice(3,26).every(id=>!id) && start[26]);
   assert.equal(data.units['[110,0]'],undefined);
   assert.equal(at('[27,2]',9,'הַמִּצְפָּה',yoma).analyses.find(a=>a.gemara).gloss,'Mizpa');
+});
+
+test('Sukkah 2a–56b retains quotation gaps and identifies readings by address and word',()=>{
+  script('bavli-maagarim/sukkah.js');
+  script('bavli-context/sukkah.js');
+  const data=script('gemara/sukkah.js');
+  const sukkah=window.BAVLI_BOOKS.Sukkah;
+  assert.equal(data.textHash,sukkah.textHash);
+  const pages=new Set();
+  let count=0,singles=0,alternatives=0;
+  for(const [addr,ids] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    pages.add(page);
+    assert.equal(ids.length,sukkah.units[addr][0]);
+    for(const id of ids) if(id){
+      const [word,status,options]=data.readings[id];
+      assert.ok(word && data.labels[status] && status.startsWith('sukkah-'));
+      const [lemma,morph,,gloss,role]=options[0];
+      assert.ok(lemma && morph && gloss.trim() && role);
+      if(status==='sukkah-terminal') singles++;
+      else assert.ok(page!==2 && page!==111);
+      if(options.length>1) alternatives++;
+      count++;
+    }
+  }
+  assert.deepEqual([Math.min(...pages),Math.max(...pages),pages.size],[2,111,110]);
+  assert.deepEqual([count,singles,alternatives],[29386,724,3390]);
+  const start=data.units['[2,2]'];
+  assert.ok(start[1] && start[2] && start.slice(3).every(id=>!id));
+  assert.equal(data.units['[11,5]'],undefined);
+  const first=(addr,i,word)=>cards.card(sukkah,sukkah.units[addr][2].find(r=>r[0]===i-1),
+    null,'local',word,[addr,i-1]).analyses.find(a=>a.gemara);
+  assert.match(first('[2,2]',2,'תְּנַן').note,/Eruvin/);
+  assert.equal(first('[3,4]',13,'לַסְּכָךְ').morph,'HR/Td/Ncmsa');
+  assert.equal(first('[22,2]',14,'לְסַכֵּךְ').morph,'HR/Vpc');
+  assert.equal(first('[22,2]',14,'לַסְּכָךְ'),undefined);
+  assert.match(first('[90,5]',19,'דִּמְ').note,/דממשמשי/);
+  assert.equal(first('[111,6]',26,'אִין').gloss,'ja');
+  assert.equal(first('[111,7]',25,'יֹאכֵלוּ״').gloss,'sie werden essen');
 });

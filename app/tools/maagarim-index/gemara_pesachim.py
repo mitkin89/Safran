@@ -1,4 +1,4 @@
-"""Pesachim and Yoma. Keep source readings distinct from morphological suggestions."""
+"""Shared proposals for Pesachim, Yoma and Sukkah. Keep source readings distinct from morphological suggestions."""
 from collections import defaultdict
 import re
 
@@ -8,10 +8,12 @@ import gemara_shabbat_context as sc
 from gemara_evidence import clean, table
 from gemara_analysis import reading
 
-LABELS = {k.replace('eruvin-', 'pesachim-'): v.replace('Eruvin', 'Pessachim') for k, v in er.LABELS.items()}
-
-
-YOMA_LABELS = {k.replace('eruvin-', 'yoma-'): v.replace('Eruvin', 'Joma') for k, v in er.LABELS.items()}
+TITLES = {'Pesachim': 'Pessachim', 'Yoma': 'Joma', 'Sukkah': 'Sukka'}
+CARD_LABELS = {
+    title: {k.replace('eruvin-', title.lower() + '-'): v.replace('Eruvin', label)
+            for k, v in er.LABELS.items()}
+    for title, label in TITLES.items()
+}
 
 
 def training_segments():
@@ -51,7 +53,7 @@ def proposal_role(lemma, morph, key):
 class Model(sc.Model):
     def __init__(self, title='Pesachim'):
         super().__init__(training_segments(), title)
-        self.label = {'Pesachim': 'Pessachim', 'Yoma': 'Joma'}[title]
+        self.label = TITLES[title]
         for ref, r in self.passages.items():
             if (not r['lemma'] or not r['gloss'] or r['role'] not in sc.ROLES
                     or not re.fullmatch(r'[HA][a-zA-Z0-9/]+', r['morph']) or incomplete(r['morph'])):
@@ -90,7 +92,9 @@ class Comparison(er.Comparison):
     def __init__(self, title='Pesachim'):
         super().__init__()
         self.title = title
-        self.table = {'Pesachim': 'pesachim_abgleich', 'Yoma': 'yoma_abgleich'}[title]
+        if title not in TITLES:
+            raise ValueError(title)
+        self.table = title.lower() + '_abgleich'
 
     def check(self, daf, n, i, word, record, status, options, original):
         required = (0, 1, 3, 4)

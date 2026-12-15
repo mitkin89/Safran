@@ -21,6 +21,10 @@ from zipfile import ZipFile, ZIP_DEFLATED
 from gemara_berakhot import incomplete
 from gemara_comparison import skeleton
 from gemara_evidence import APP, clean, js_value
+from gemara_pesachim import TITLES
+
+TARGETS = ('Shabbat', 'Eruvin', *TITLES)
+EXCLUDED = {title.lower() for title in ('Berakhot', *TARGETS)}
 
 
 @lru_cache(maxsize=90000)
@@ -50,11 +54,13 @@ class Comparison:
         self.patterns = defaultdict(Counter)
         self.transitions = defaultdict(Counter)
         self.prior = Counter()
+        self.books = set()
 
     def train(self, folder):
         for path in sorted(folder.glob('*.js')):
-            if path.stem in ('berakhot', 'shabbat', 'eruvin', 'pesachim', 'yoma'):
+            if path.stem in EXCLUDED:
                 continue
+            self.books.add(path.stem)
             data = js_value(path, '{"title":')
             for ids in data['units'].values():
                 prev = None
@@ -199,7 +205,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('database', type=Path)
     parser.add_argument('output', type=Path)
-    parser.add_argument('--title', choices=['Shabbat', 'Eruvin', 'Pesachim', 'Yoma'], default='Shabbat')
+    parser.add_argument('--title', choices=TARGETS, default='Shabbat')
     args = parser.parse_args()
     model = Comparison()
     model.train(APP / 'gemara')
