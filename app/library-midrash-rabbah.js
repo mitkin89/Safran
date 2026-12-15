@@ -177,7 +177,10 @@ window.MidrashRabbah = (() => {
     const jerusalemContext = jerusalemGrammar.has(title)
       ? lazy('yerushalmi-context/' + slug + '.js', () => window.YERUSHALMI_CONTEXT?.[title]).catch(() => null)
       : null;
-    await Promise.all([resources, context, gemara, jerusalemContext]);
+    const rabbahContext = title === 'Bereshit Rabbah'
+      ? lazy('midrash-rabbah-context/' + slug + '.js', () => window.MIDRASH_RABBAH_CONTEXT?.[title]).catch(() => null)
+      : null;
+    await Promise.all([resources, context, gemara, jerusalemContext, rabbahContext]);
     if (window.MishnahMorph) editions.set(doc, book);
   }
   function el(tag, text) {
@@ -215,6 +218,32 @@ window.MidrashRabbah = (() => {
     if (!data || data.title !== book.title || data.textHash !== book.textHash) return;
     const hit = data.readings[data.units[address]?.[index]];
     if (hit && hit[0] === pointed(word).replace(/[״"]+$/u, '')) return hit;
+  }
+
+  function rabbahEntry(book, address, index, word) {
+    const data = window.MIDRASH_RABBAH_CONTEXT?.[book.title];
+    if (!word || !data || data.title !== book.title || data.textHash !== book.textHash) return;
+    const entry = data.units[address]?.[index];
+    if (entry && entry[0].normalize('NFD') === word.normalize('NFD')) return entry;
+  }
+
+  function rabbahBadge(entry) {
+    return 'Midrasch Rabba · KI-Einzelprüfung' + (entry[5] === 'unsicher' ? ' · unsicher' : ' im Satz');
+  }
+
+  function rabbahCard(form, entry) {
+    const [, lemma, morph, role, gloss, , note, source, subject] = entry;
+    const language = morph.startsWith('A') ? 'Aramäisch' : 'Hebräisch';
+    const grammar = window.Morph?.decode(morph, lemma).segs.map(s =>
+      [s.pos, s.stem, s.tense, s.info].filter(Boolean).join(' · ')).join(' + ');
+    const clitic = subject !== '-' && 'Subjektklitikon · ' + (window.Morph?.segment('Sp' + subject, 'A').info || subject);
+    const description = [language, grammar || morph, clitic, role].filter(Boolean).join(' · ');
+    const analysis = {lemma, morph, gloss, description, method:'grammar', corpus:'midrash-rabbah',
+      head:window.MishnahMorph?.headLemma({lemma, morph}) || lemma.split('/').at(-1),
+      note:source === '-' ? note : note + ' · ' + source, dictionaries:[]};
+    // A contextual reading never inherits an Academy code or a comparison link.
+    return {...form, status:entry[5] === 'unsicher' ? 'partial' : 'candidate',
+      badge:rabbahBadge(entry), analyses:[analysis, ...form.analyses]};
   }
 
   function jerusalemEntry(book, address, index, word) {
@@ -268,6 +297,10 @@ window.MidrashRabbah = (() => {
   // on the basis of an unpointed word or a parallel edition.
   function card(book, record, example, rel, word, location) {
     const form = baseCard(book, record, example, rel, word, location);
+    if (location && titles.has(book.title)) {
+      const entry = rabbahEntry(book, location[0], location[1], word);
+      if (entry) return rabbahCard(form, entry);
+    }
     if (location && jerusalem.test(book.title)) {
       const entry = jerusalemEntry(book, location[0], location[1], word);
       if (!entry) return form;
@@ -503,6 +536,8 @@ window.MidrashRabbah = (() => {
           button.title = book.readings[record[1]][3] === 'pronoun' ? 'Ma’agarim-Lesart' : 'Ma’agarim-Zuordnungsvorschlag';
         }
         const supplement = window.GEMARA_CARDS?.[book.title]?.units[address]?.[i];
+        const rabbah = window.MIDRASH_RABBAH_CONTEXT?.[book.title]?.units[address]?.[i];
+        if (rabbah && rabbahEntry(book, address, i, sourceWord(i, word))) button.title = rabbahBadge(rabbah);
         const jerusalemId = window.YERUSHALMI_CONTEXT?.[book.title]?.units[address]?.[i];
         if (jerusalemId) {
           const entry = jerusalemEntry(book, address, i, sourceWord(i, word));
@@ -513,7 +548,7 @@ window.MidrashRabbah = (() => {
           if (hit) button.title = window.GEMARA_CARDS[book.title].labels[hit[1]];
         }
         cards.bindAcademy(button, () => {
-          if (!supplement && !jerusalemId && (example || record && !notes[book.readings[record[1]][3]])) {
+          if (!supplement && !jerusalemId && !rabbah && (example || record && !notes[book.readings[record[1]][3]])) {
             return card(book, record, example, cell.dataset.rel);
           }
           const source = sourceWord(i, word);
