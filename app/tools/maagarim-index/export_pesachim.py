@@ -1,4 +1,4 @@
-"""Filterable first readings with position-bound evidence for Pesachim."""
+"""Filterable first readings with position-bound evidence for Pesachim and Yoma."""
 import argparse
 from collections import Counter, defaultdict
 from contextlib import closing
@@ -9,31 +9,36 @@ import sqlite3
 import xlsxwriter
 
 from compare_gemara import Comparison, segments
-from eruvin_lexica import Lexica, PESACHIM
+from eruvin_lexica import Lexica, PESACHIM, YOMA
 from export_berakhot_check import context
 from export_gemara import APP, QUERY, descriptions, details
 from gemara_comparison import skeleton
 from gemara_evidence import clean
 
 
-def export(db, path):
-    tid, expected = db.execute("SELECT id,woerter-ausgeschlossen FROM traktat WHERE titel='Pesachim'").fetchone()
+def export(db, path, title='Pesachim'):
+    heading, pattern, page_count = {
+        'Pesachim': ('Pessachim 2a–121b', PESACHIM, 240),
+        'Yoma': ('Joma 2a–88a', YOMA, 172),
+    }[title]
+    slug = title.lower()
+    tid, expected = db.execute("SELECT id,woerter-ausgeschlossen FROM traktat WHERE titel=?", (title,)).fetchone()
     model = Comparison()
     model.train(APP / 'gemara')
     predictions = {}
     sections = defaultdict(dict)
-    for span in segments(db, 'Pesachim'):
+    for span in segments(db, title):
         result = model.predict([clean(r[3]) for r in span])
         for (daf, seg, i, word), prediction in zip(span, result, strict=True):
             sections[daf, seg][i] = word
             predictions[daf, seg, i] = prediction
     audit = {r[:3]: r[3:] for r in db.execute(
         'SELECT blatt,segment,wort_nr,maagarim,beleg,formvergleich,formquelle,paradigma,'
-        'ausgangsstatus,vorher FROM pesachim_abgleich'
+        f'ausgangsstatus,vorher FROM {slug}_abgleich'
     )}
     if len(audit) != expected or predictions.keys() != audit.keys():
-        raise ValueError('Missing Pesachim comparisons')
-    lexica = Lexica(PESACHIM)
+        raise ValueError(f'Missing {title} comparisons')
+    lexica = Lexica(pattern)
     codes = descriptions(db)
     pages = defaultdict(Counter)
     with xlsxwriter.Workbook(path, {'constant_memory': True, 'strings_to_urls': False,
@@ -75,8 +80,8 @@ def export(db, path):
             found = bool(refs or paradigm or ma.startswith('Grundform'))
             page = pages[row[0]]
             page['count'] += 1
-            page['single'] += row[4] == 'pesachim-terminal'
-            page['uncertain'] += row[4] in ('pesachim-extra', 'pesachim-tentative')
+            page['single'] += row[4] == f'{slug}-terminal'
+            page['uncertain'] += row[4] in (f'{slug}-extra', f'{slug}-tentative')
             page['table'] += bool(refs or paradigm)
             page['academy'] += ma.startswith('Grundform')
             page['none'] += not found
@@ -88,8 +93,8 @@ def export(db, path):
                                     d[4], d[13], d[14], d[7], d[8], status, refs, paradigm,
                                     ma or 'Kein Stellenbeleg', evidence, d[16], 'ja' if found else 'nein',
                                     match, lemma, code, mode, *hints, previous, *(prior[0][:2] if prior else ('', ''))])
-        if count != expected or predictions or audit or len(pages) != 240:
-            raise ValueError('Incomplete Pesachim export')
+        if count != expected or predictions or audit or len(pages) != page_count:
+            raise ValueError(f'Incomplete {title} export')
         ws.autofilter(0, 0, count, len(widths) - 1)
         fields = ['count', 'single', 'uncertain', 'table', 'academy', 'none', 'hint', 'same', 'different']
         index.freeze_panes(1, 1)
@@ -108,7 +113,7 @@ def export(db, path):
         intro.set_column(0, 0, 30)
         intro.set_column(1, 1, 95, wrap)
         intro.set_default_row(64)
-        intro.write_row(0, 0, ['Pessachim 2a–121b', 'Gemara · 240 Blattseiten'], header)
+        intro.write_row(0, 0, [heading, f'Gemara · {page_count} Blattseiten mit Belegen'], header)
         notes = [
             ('Lesen', f"{count} Wortstellen. Unter „Blätter“ führt ein Klick zur ersten Zeile der Seite. "
              "Das Blatt „Wortstellen“ zeigt die erste Lesart je Position. Alternativen stehen in Safran."),
@@ -127,12 +132,14 @@ def export(db, path):
             ('Wörterbücher', f"Für {totals['hint']} Stellen ohne Vergleichstreffer gibt es Suchhinweise in "
              "Jastrow, Levy oder Krauss. Punktierung, Blattverweis beim Lemma und Dreierfolge im Zitat "
              "werden getrennt ausgewiesen. Die Hinweise bestätigen die Lesart nicht."),
-            ('Quellen', 'Sefaria, Pesachim (merged), Safran, Maʾagarim, Berakhot, Eruvin 2a–5b und die '
+            ('Quellen', f'Sefaria, {title} (merged), Safran, Maʾagarim, Berakhot, Eruvin 2a–5b und die '
              'gemeinsamen Schabbat-Regeln. Bibelvergleiche mit Open Scriptures Hebrew Bible und '
              'HebrewLexicon (CC BY 4.0).'),
             ('Nummerierung', 'Das Segment und die Wortnummer zählen ab 1. Mischna und erkannte Zitate '
              'sind ausgespart. Lücken bleiben erhalten. ⟦…⟧ markiert das Wort im Kontext.'),
         ]
+        if title == 'Yoma':
+            notes.append(('56a', 'Das einzige Segment setzt das Zitat von 55b fort. Es enthält keine gesonderten Gemara-Wortstellen.'))
         for n, (heading, text) in enumerate(notes, 1):
             intro.write(n, 0, heading, header)
             intro.write(n, 1, text)
@@ -143,6 +150,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('database', type=Path)
     parser.add_argument('output', type=Path)
+    parser.add_argument('--yoma', action='store_true', help='Export Yoma instead of Pesachim.')
     args = parser.parse_args()
     with closing(sqlite3.connect(args.database.resolve().as_uri() + '?mode=ro', uri=True)) as db:
-        print(export(db, args.output))
+        print(export(db, args.output, 'Yoma' if args.yoma else 'Pesachim'))
