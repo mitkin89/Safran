@@ -535,6 +535,7 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
   ['Nazir','nazir',129,23867,1392,3167],
   ['Sotah','sotah',96,33922,773,3186],
   ['Gittin','gittin',178,55667,1026,6995],
+  ['Kiddushin','kiddushin',162,55539,998,6297],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -759,4 +760,41 @@ test('Gittin preserves quotation boundaries, split words and rival readings of t
   assert.equal(first('[178,10]',10,'כִּי').gloss,'weil');
   assert.equal(first('[178,10]',23,'כִּי').gloss,'wenn');
   assert.match(first('[179,4]',3,'שַׁלַּח״').note,/umstritten/);
+});
+
+test('Kiddushin distinguishes grammatical gender, legal senses and the baraita following a quotation',()=>{
+  script('bavli-maagarim/kiddushin.js');
+  script('bavli-context/kiddushin.js');
+  const data=script('gemara/kiddushin.js');
+  const edition=window.BAVLI_BOOKS.Kiddushin;
+  const first=(addr,i,word)=>at(addr,i-1,word,edition).analyses.find(a=>a.gemara);
+  const completed=new Map([[2,42],[3,332],[4,110],[163,220]]);
+  for(const [addr,ids] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    if(!completed.has(page)) continue;
+    for(const id of ids) if(id){
+      assert.equal(data.readings[id][1],'kiddushin-terminal');
+      completed.set(page,completed.get(page)-1);
+    }
+  }
+  for(const [page,remaining] of completed) assert.equal(remaining,0,String(page));
+  assert.equal(first('[2,2]',3,'נִקְנֵית'),undefined);
+  assert.match(first('[2,3]',5,'קִיחָה״').note,/Efrons/);
+  assert.equal(first('[3,4]',16,'אִין').gloss,'ja');
+  assert.equal(first('[3,5]',20,'הַדֶּרֶךְ').morph,'HTd/Ncfsa');
+  assert.equal(first('[3,6]',22,'בְּדֶרֶךְ').morph,'HR/Ncmsa');
+  assert.equal(first('[4,5]',14,'מִקַּנְיָא').morph,'AVtrfsa');
+  assert.equal(first('[5,0]',2,'מַקְנְיָא').morph,'AVarfsa');
+  assert.equal(first('[26,12]',8,'קִידֵּשׁ').gloss,'weihte');
+  assert.equal(first('[154,6]',3,'קִידֵּשׁ').gloss,'er verlobte sich');
+  assert.equal(first('[154,6]',5,'בָּעַל').morph,'HVqp3ms');
+  assert.match(first('[73,4]',7,'בִּיאוֹת').note,/Einzug/);
+  assert.match(first('[153,1]',7,'בִּיאוֹת').note,/Witwe/);
+  assert.equal(first('[102,0]',15,'מִיָּדָם'),undefined);
+  assert.match(first('[114,4]',7,'ה').note,/Levy/);
+  assert.match(first('[161,10]',5,'מְכַלֵּ').note,/Pluralvariante/);
+  assert.equal(first('[163,3]',8,'מִיָּמֶיךָ'),undefined);
+  assert.match(first('[163,3]',9,'תַּנְיָא').note,/Baraita/);
+  assert.match(first('[163,3]',19,'קַיָּיץ').note,/Feigentrockner/);
+  assert.match(first('[163,4]',70,'יְנוּבוּן').note,/Schlussnun/);
 });

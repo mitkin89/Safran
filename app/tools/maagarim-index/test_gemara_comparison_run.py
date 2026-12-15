@@ -86,7 +86,8 @@ class FollowupTests(unittest.TestCase):
         folder.glob.return_value = [
             Path(f'{name}.js') for name in ('shabbat', 'berakhot', 'eruvin', 'pesachim', 'yoma', 'sukkah',
                                              'beitzah', 'rosh-hashanah', 'taanit', 'megillah',
-                                             'moed-katan', 'chagigah', 'yevamot', 'ketubot', 'nedarim', 'nazir', 'sotah', 'gittin', 'kiddushin')
+                                             'moed-katan', 'chagigah', 'yevamot', 'ketubot', 'nedarim', 'nazir', 'sotah',
+                                             'gittin', 'kiddushin', 'bava-kamma')
         ]
         mock = dict(
             units={'[2,0]': [1, 2, 0, 1]},
@@ -99,7 +100,7 @@ class FollowupTests(unittest.TestCase):
         model = Comparison()
         with patch('compare_gemara.js_value', return_value=mock) as load:
             model.train(folder)
-            load.assert_called_once_with(Path('kiddushin.js'), '{"title":')
+            load.assert_called_once_with(Path('bava-kamma.js'), '{"title":')
         self.assertEqual(model.forms, {'א': Counter({'HNcmsa': 2})})
         self.assertFalse(model.transitions)
         self.assertEqual(model.predict(['א'])[0], ('א', 'HNcmsa', 'Wortform'))

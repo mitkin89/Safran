@@ -1,4 +1,4 @@
-"""Filterable first readings with position-bound evidence for Bavli tractates from Pesachim through Gittin."""
+"""Filterable first readings with position-bound evidence for Bavli tractates from Pesachim through Kiddushin."""
 import argparse
 from collections import Counter, defaultdict
 from contextlib import closing
@@ -10,7 +10,8 @@ import xlsxwriter
 
 from compare_gemara import Comparison, segments
 from eruvin_lexica import (Lexica, PESACHIM, SUKKAH, YOMA, BEITZAH, ROSH_HASHANAH,
-                           TAANIT, MEGILLAH, MOED_KATAN, CHAGIGAH, YEVAMOT, KETUBOT, NEDARIM, NAZIR, SOTAH, GITTIN)
+                           TAANIT, MEGILLAH, MOED_KATAN, CHAGIGAH, YEVAMOT, KETUBOT, NEDARIM, NAZIR, SOTAH, GITTIN,
+                           KIDDUSHIN)
 from gemara_pesachim import TITLES, comparison_table
 from export_berakhot_check import context
 from export_gemara import APP, QUERY, descriptions, details
@@ -36,6 +37,7 @@ def export(db, path, title='Pesachim'):
         'Nazir': ('Nazir 2a–66b', NAZIR, 129),
         'Sotah': ('Sota 2a–49b', SOTAH, 96),
         'Gittin': ('Gittin 2a–90b', GITTIN, 178),
+        'Kiddushin': ('Kidduschin 2a–82b', KIDDUSHIN, 162),
     }[title]
     slug = book_slug(title)
     tid, expected = db.execute("SELECT id,woerter-ausgeschlossen FROM traktat WHERE titel=?", (title,)).fetchone()
