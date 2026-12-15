@@ -153,7 +153,10 @@ window.MidrashRabbah = (() => {
     const gemara = corpus === 'bavli'
       ? lazy('gemara/' + slug + '.js', () => window.GEMARA_CARDS?.[title]).catch(() => null)
       : null;
-    await Promise.all([resources, context, gemara]);
+    const jerusalemContext = title === 'Jerusalem Talmud Berakhot'
+      ? lazy('yerushalmi-context/' + slug + '.js', () => window.YERUSHALMI_CONTEXT?.[title]).catch(() => null)
+      : null;
+    await Promise.all([resources, context, gemara, jerusalemContext]);
     if (window.MishnahMorph) editions.set(doc, book);
   }
   function el(tag, text) {
@@ -193,10 +196,40 @@ window.MidrashRabbah = (() => {
     if (hit && hit[0] === pointed(word).replace(/[״"]+$/u, '')) return hit;
   }
 
+  function jerusalemEntry(book, address, index, word) {
+    const data = window.YERUSHALMI_CONTEXT?.[book.title];
+    if (!data || data.title !== book.title || data.textHash !== book.textHash || !word) return;
+    const hit = data.readings[data.units[address]?.[index]];
+    if (hit && hit[0] === pointed(word)) return hit;
+  }
+
+  function jerusalemBadge(status) {
+    return 'Jeruschalmi · ' + (status === 'Formbeleg' ? 'Vorschlag mit Formbeleg' :
+      status === 'Formvergleich' ? 'Formvergleich' :
+      status === 'Nachprüfen' ? 'Vorschlag zur Nachprüfung' : 'Kontextvorschlag');
+  }
+
   // The reader has already fingerprinted the segment. Never transfer evidence
   // on the basis of an unpointed word or a parallel edition.
   function card(book, record, example, rel, word, location) {
     const form = baseCard(book, record, example, rel, word, location);
+    if (location && jerusalem.test(book.title)) {
+      const entry = jerusalemEntry(book, location[0], location[1], word);
+      if (!entry) return form;
+      const [, lemma, description, gloss, status, explanation, source] = entry;
+      const dictionaries = form.analyses.find(a => a.lemma === lemma)?.dictionaries || [];
+      const proposal = {lemma, description, gloss, method:'grammar', dictionaries,
+        note:[explanation, source].filter(Boolean).join(' · ')};
+      const hints = new Set([...(form.hints || []), form.unknown].filter(Boolean));
+      const existing = form.analyses.filter(a => a.academy);
+      // Share one card action only for a unique matching Academy head. Keep
+      // the proposed grammar separate from the Academy's own analysis.
+      const matches = existing.filter(a => a.lemma === lemma);
+      if (matches.length === 1) proposal.cardEntry = matches[0];
+      if (existing.length) hints.add('Der Maʾagarim-Eintrag ist separat aufgeführt.');
+      return {...form, status:status === 'Nachprüfen' ? 'partial' : 'candidate',
+        badge:jerusalemBadge(status), hints:[...hints], analyses:[proposal, ...existing]};
+    }
     if (!location || !word || !bavli.has(book.title)) return form;
     const hit = gemaraEntry(book,location[0],location[1],word);
     if (!hit) return form;
@@ -404,12 +437,17 @@ window.MidrashRabbah = (() => {
           button.title = book.readings[record[1]][3] === 'pronoun' ? 'Ma’agarim-Lesart' : 'Ma’agarim-Zuordnungsvorschlag';
         }
         const supplement = window.GEMARA_CARDS?.[book.title]?.units[address]?.[i];
+        const jerusalemId = window.YERUSHALMI_CONTEXT?.[book.title]?.units[address]?.[i];
+        if (jerusalemId) {
+          const entry = jerusalemEntry(book, address, i, sourceWord(i, word));
+          if (entry) button.title = jerusalemBadge(entry[4]);
+        }
         if (supplement) {
           const hit = gemaraEntry(book,address,i,sourceWord(i,word) || '');
           if (hit) button.title = window.GEMARA_CARDS[book.title].labels[hit[1]];
         }
         cards.bindAcademy(button, () => {
-          if (!supplement && (example || record && !notes[book.readings[record[1]][3]])) {
+          if (!supplement && !jerusalemId && (example || record && !notes[book.readings[record[1]][3]])) {
             return card(book, record, example, cell.dataset.rel);
           }
           const source = sourceWord(i, word);
