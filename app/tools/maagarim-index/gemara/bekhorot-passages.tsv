@@ -73,11 +73,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 3b:10.15	דְּחַשׁ	ד/חוש	ATr/Vqp3ms	-	p	der sich kümmert	לית דחש verneint, dass jemand die Ansicht berücksichtigt.
 4a:4.8	נִפַּטְרוּ	פטר	AVii3mp	-	p	sie sollten befreit sein	Die Frage erwartet eine Befreiung. Jastrow zu פטר liest ניפטרו in Bechorot 4a. Abweichende Punktierung gegenüber dem folgenden hebräischen Perfekt.
 4a:9.3	תַּיפְקַע	פקע	AVai3fs	-	p	sie soll befreien	Die Frage betrifft die Befreiung ihres Sohnes von der Auslösung.
-4b:1.9	בַּהֲוָויָיתָן	ב/הויה	HR/Ncfsc/Sp3fp	-	d	in ihrem bisherigen Stand	Wortspiel mit והיו und יהו. Das Suffix auf ן verweist auf die Leviten. Vergleichsangabe aus Maʾagarim 7952 mit הֲוָיָה .
+4b:1.9	בַּהֲוָויָיתָן	ב/הויה	HR/Ncfsc/Sp3fp	-	d	in ihrem bisherigen Stand	Wortspiel mit והיו und יהו. Das Suffix auf ן verweist auf die Leviten. Vergleichsangabe aus Maʾagarim 7952 mit הֲוָיָה.
 4b:2.2	דִּבְשֶׂה	ד/ב/שה	ATr/R/Ncbsa	-	b	dass es mit einem Lamm geschieht	Vergleichsangabe aus Maʾagarim 32151 mit ד/ב/שה ATr/R/Ncfsa.
 4b:22.32	בִּכְנִיסָתָם	ב/כניסה	HR/Ncfsc/Sp3mp	-	D	bei ihrem Einzug	-
 5a:6.3	וְאָפְכִית	ו/הפך	AC/Vqp2ms	-	p	und du hast umgekehrt	Die folgende Form ואפכיתו wendet sich an mehrere.
-5a:8.2	קוּנְטְרוּקוּס	קונטרוקוס	HNp	-	s	Kontrokos	Eigenname vor השר. Die Schreibung weicht vom Vergleichsansatz ab. Vergleichsangabe aus Maʾagarim 29258 mit קנטרקוס .
+5a:8.2	קוּנְטְרוּקוּס	קונטרוקוס	HNp	-	s	Kontrokos	Eigenname vor השר. Die Schreibung weicht vom Vergleichsansatz ab. Vergleichsangabe aus Maʾagarim 29258 mit קנטרקוס.
 5a:15.18	מְנָאָן	מנה	HVqp3ms/Sp3fp	-	p	er zählte sie	Subjekt ist הכתוב. Das Suffix nimmt die einzeln gezählten Beträge auf. Vergleichsangabe aus Maʾagarim 17915 mit מני HVqp3ms.
 5a:15.21	בִּפְרוֹטְרוֹט	ב/פרוטרוט	HR/Ncmsa	-	d	im Einzelnen	-
 5a:16.3	מְנָאָן	מנה	HVqp3ms/Sp3fp	-	p	er zählte sie	Subjekt ist הכתוב. Das Suffix nimmt die einzeln gezählten Beträge auf. Vergleichsangabe aus Maʾagarim 17915 mit מני HVqp3ms.
@@ -288,7 +288,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 16b:12.13	וַלְדֵי	ולד	HNcmpc	-	g	Jungen der	-
 16b:12.14	וְלָדוֹת	ולד	HNcmpa	-	g	Jungen	Das ו ist der erste Stammkonsonant.
 17a:1.35	אַ״הֶעֱמִיד״	א/עמד	HR/Vhp3ms	-	q	auf „er stellte“	Aramäische Präposition vor dem zitierten hebräischen Mischna-Wort. Der Verbcode bezieht sich auf das Zitat.
-17a:2.10	וַולְדֵי	ו/ולד	HC/Ncmpc	-	c	und die Jungen der	Vergleichsangabe aus Maʾagarim 8652 mit וָלָד .
+17a:2.10	וַולְדֵי	ו/ולד	HC/Ncmpc	-	c	und die Jungen der	Vergleichsangabe aus Maʾagarim 8652 mit וָלָד.
 17a:3.17	וַולְדֵי	ו/ולד	HC/Ncmpc	-	c	und die Jungen der	-
 17a:6.12	שֶׁצַּמְרָן	ש/צמר	HTr/Ncmsc/Sp3fp	-	s	deren Wolle	-
 17a:10.5	אִימַּיהּ	אמא	ANcfsc/Sp3ms	-	B	seiner Mutter	אימיה דאימיה führt zur Mutter der Mutter.
@@ -314,7 +314,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 19a:1.4	שְׁבִיחַ	שביח	AAamsa	-	p	besser ist	-
 19b:2.28	מִ״בְּכוֹר״	מן/בכור	HR/Ncmsa	-	q	aus „Erstgeborener“	-
 19b:8.19	מֵילָד	ילד	AVqc	-	I	das Gebären	Verstärkender Infinitiv vor אוליד.
-20a:4.15	בְּוָולָד	ב/ולד	HR/Ncmsa	-	b	durch ein Junges	Vergleichsangabe aus Maʾagarim 8652 mit וָלָד .
+20a:4.15	בְּוָולָד	ב/ולד	HR/Ncmsa	-	b	durch ein Junges	Vergleichsangabe aus Maʾagarim 8652 mit וָלָד.
 20a:4.23	הַוָּולָד	ה/ולד	HTd/Ncmsa	-	g	des Jungen	-
 20a:5.33	שֶׁבִּיכְּרָה	ש/בכר	HTr/Vpp3fs	-	p	dass sie schon geworfen hat	Vergleichsangabe aus Maʾagarim 4159 mit בכר HVpp.
 20a:7.3	דְּטַינִּוף	ד/טינוף	ATr/Ncmsa	-	e	dass ein Abgang vorliegt	Gemeint ist der als Anzeichen einer früheren Trächtigkeit gedeutete Ausfluss. Die Punktierung weicht von טינוף im Folgesatz ab.
@@ -376,7 +376,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 23a:7.29	דִּנְהִי	ד/נהי	ATr/C	-	k	denn selbst wenn	Konzessive Einleitung vor dem Gegensatz von Berühren und Tragen.
 23b:6.45	בְּטִיל	בטיל	AAamsa	-	p	aufgehoben	-
 23b:9.26	מפליגי	פלג	AVarmpa	-	p	sie unterscheiden	Unpunktierte Klammerlesart מפליגי. Die Alternative מיפלג פליגי betont den tatsächlichen Dissens. Stamm unsicher.
-23b:11.27	אַשְּׂעַר	א/שער	AR/Ncmsc	-	b	über das Haar	Vergleichsangabe aus Maʾagarim 33552 mit שֵׂעָר .
+23b:11.27	אַשְּׂעַר	א/שער	AR/Ncmsc	-	b	über das Haar	Vergleichsangabe aus Maʾagarim 33552 mit שֵׂעָר.
 24a:3.6	דְּאַדְּרַבָּן	ד/א/רבן	ATr/R/Ncmsc	-	t	dass es um Rabban	Einleitung des Namens Rabban Schimon ben Gamliel.
 24a:3.7	שִׁמְעוֹן	שמעון	HNp	-	n	Schimon	Personenname nach רבן.
 24a:5.16	מַבְכִּירוֹת	בכר	HVhrfpa	-	s	erstmals werfende Tiere	-
@@ -427,7 +427,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 28a:2.9	הֲוָיָה	הוויה	HNcfsa	-	o	eine Bestandszeit	-
 28a:6.17	וּמִשֶּׁנִּרְאָה	ו/מן/ש/ראה	HC/R/Tr/VNp3ms	-	D	und seit er geeignet war	Mit להראותו bezeichnet die Stelle die Möglichkeit der Vorführung beim Gelehrten. Vergleichsangabe aus Maʾagarim 30114 mit ראי HVNp.
 28a:11.19	מֵיהֲבָא	יהב	AVqc	-	Thema	eine Gewährung	Gegensatz zwischen dem Ergänzen einer Frist und der Gewährung einer neuen Frist. Die Form auf א ist ungewöhnlich.
-28a:14.9	מוּמָיו	מום	HNcmpc/Sp3ms	-	o	seine Makel	Vergleichsangabe aus Maʾagarim 16854 mit מוּם .
+28a:14.9	מוּמָיו	מום	HNcmpc/Sp3ms	-	o	seine Makel	Vergleichsangabe aus Maʾagarim 16854 mit מוּם.
 28b:4.8	שָׂח	שיח	HVqp3ms	-	v	erzählte	-
 28b:4.18	מִשְׁתַּנִּים	שנה	HVtrmpa	-	p	sich verändern	-
 28b:11.4	דְּאַגַּע	ד/נגע	ATr/Vap3ms	-	p	dass er in Berührung brachte	-
@@ -464,7 +464,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 31b:9.23	לִיעְקְצֵיהּ	עקץ	AVqi3ms/Sp3ms	-	p	ihn soll stechen	עקרבא ist Subjekt. Wortspiel mit דעקיץ.
 31b:9.45	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor עוֹלָמִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 31b:12.16	וּבְגִידוֹ	ו/ב/גיד	HC/R/Ncmsc/Sp3ms	-	u	und in seiner Sehne	-
-31b:15.14	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
+31b:15.14	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Der Verkäufer rechnet den Preis des Etrogs in den Preis des Palmzweigs ein. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 32a:1.3	נִישּׁוֹם	שום	HVNrmsa	-	p	geschätzt wird	-
 32a:7.13	נִמְכָּר	מכר	HVNrmsa	-	p	verkauft wird	-
 32b:6.15	דְּאַלִּימָא	ד/אלים	ATr/Aafsa	-	p	weil sie stark ist	קדושתיה ist Subjekt.
@@ -703,7 +703,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 44a:13.34	גַּרְדּוּמֵי	גרדומא	ANcmpa	-	s	Haarstümpfe	-
 44a:13.38	גַּרְדּוּמֵי	גרדומא	ANcmpa	-	s	Haarstümpfe	-
 44a:17.3	וכו׳	ו/כולי	HC/T	-	x	und so weiter	-
-44a:18.5	הַצִּימֵּחַ	ה/צימח	HTd/Ncmsa	-	q	der mit zottigen Hängeohren	Die Erklärung vergleicht ihn mit dem Zicklein des Händlers. Vgl. Jastrow unter צימח und חזיזא. Vergleichsangabe aus Maʾagarim 27714 mit צִמֵּעַ .
+44a:18.5	הַצִּימֵּחַ	ה/צימח	HTd/Ncmsa	-	q	der mit zottigen Hängeohren	Die Erklärung vergleicht ihn mit dem Zicklein des Händlers. Vgl. Jastrow unter צימח und חזיזא. Vergleichsangabe aus Maʾagarim 27714 mit צִמֵּעַ.
 44a:18.22	חֲזִיזָא	חזיזא	AAamsd	-	a	zottig	-
 44a:20.29	וְהַצִּימֵּם	ו/ה/צימם	HC/Td/Ncmsa	-	s	und der mit schwammigen Ohren	Levy unter צימם.
 44a:20.30	וְהַצִּימֵּעַ	ו/ה/צימע	HC/Td/Ncmsa	-	s	und der mit Hängeohren	Levy unter צימע.
@@ -866,7 +866,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 52b:14.13	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	-
 52b:15.29	דָּמִים	דמים	HNcmpa	-	Thema	das Geld	Gefragt wird nach dem Grund für die Rückzahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 52b:16.20	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
-52b:17.25	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
+52b:17.25	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Der Ehemann zieht den Wert der Grabstätte seiner Frau vom Gesamtbetrag ab. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 53a:11.15	לִיקְנִינְהוּ	קני	AVai3ms/Sp3mp	-	p	er soll sie übereignen	Das Suffix nimmt die Ohren der Tiere vorweg.
 53b:5.14	דְּפָסְילִי	ד/פסל	ATr/Vqrmpa	-	p	die untauglich machen	-
 53b:7.15	מַעַל	מעל	HNcmsa	-	q	eine Untreue	Inneres Objekt zu ומעלה im Zitat.
@@ -892,7 +892,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 55a:6.16	אַבְטִילָאוֹת	אבטליא	HNcfpa	-	B	Ortsbezirke	Levy unter אבטניא nennt die Lesart אבטילאות. Vergleichsangabe aus Maʾagarim 131 mit אוטונומיה HNcfpa.
 55a:6.20	וְנָמוֹרִי	ו/נמורי	HC/Np	-	n	und Namori	Zweiter Ortsname neben נמר. Vergleichsangabe aus Maʾagarim 20423 mit נמרי HNcmsa.
 55a:9.3	וְתָאַר	ו/תאר	HC/Vqp3ms	-	q	und sie bog ab	Subjekt ist die Grenze.
-55a:16.11	סִיבְכִי	סיבכי	HNp	-	n	Sibchi	Name des Sees im Lauf des Jordan. Vergleichsangabe aus Maʾagarim 22154 mit סמכו .
+55a:16.11	סִיבְכִי	סיבכי	HNp	-	n	Sibchi	Name des Sees im Lauf des Jordan. Vergleichsangabe aus Maʾagarim 22154 mit סמכו.
 55a:17.32	דָּן	דן	HNp	-	n	Dan	Neuer Ortsname von Leschem.
 55a:17.34	דָּן	דן	HNp	-	g	Dans	Name des Stammvaters.
 55a:18.4	זַכְרוּתֵיהּ	זכרותא	ANcfsc/Sp3ms	-	s	sein Hauptzufluss	Bezieht sich auf den Jordan. Vgl. Jastrow und Levy unter זכרותא.
@@ -917,7 +917,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 56b:11.14	בַּקָּלְבּוֹן	ב/קלבון	HRd/Ncmsa	-	b	zur Wechselgebühr	-
 56b:11.24	הַקָּלְבּוֹן	ה/קלבון	HTd/Ncmsa	-	B	der Wechselgebühr	-
 56b:13.2	בַּקָּלְבּוֹן	ב/קלבון	HRd/Ncmsa	-	b	zur Wechselgebühr	-
-56b:14.6	הַקָּלְבּוֹן	ה/קלבון	HTd/Ncmsa	-	B	der Wechselgebühr	Vergleichsangabe aus Maʾagarim 28915 mit קלבון .
+56b:14.6	הַקָּלְבּוֹן	ה/קלבון	HTd/Ncmsa	-	B	der Wechselgebühr	Vergleichsangabe aus Maʾagarim 28915 mit קלבון.
 56b:15.20	בְּקָלְבּוֹן	ב/קלבון	HR/Ncmsa	-	b	zur Wechselgebühr	-
 56b:17.6	וּתְיָישִׁים	ו/תיש	HC/Ncmpa	-	o	und Ziegenböcke	-
 56b:17.8	תְּיָישִׁים	תיש	HNcmpa	-	B	Ziegenböcke	-
@@ -937,7 +937,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 57b:4.1	חֲזֵירִין	חזיר	HNcmpa	-	s	Schweine	Bezug des Relativsatzes שבמקומנו.
 57b:4.2	שֶׁבִּמְקוֹמֵנוּ	ש/ב/מקום	HTr/R/Ncmsc/Sp1cp	-	a	die an unserem Ort sind	-
 57b:4.9	הֶמְסֵס	המסס	HNcmsa	-	g	des Blättermagens	Teil der anatomischen Bezeichnung בית המסס.
-57b:4.16	שֶׁבִּמְקוֹמֵנוּ	ש/ב/מקום	HTr/R/Ncmsc/Sp1cp	-	a	der an unserem Ort war	Vergleichsangabe aus Maʾagarim 18576 mit מָקוֹם .
+57b:4.16	שֶׁבִּמְקוֹמֵנוּ	ש/ב/מקום	HTr/R/Ncmsc/Sp1cp	-	a	der an unserem Ort war	Vergleichsangabe aus Maʾagarim 18576 mit מָקוֹם.
 57b:5.7	וְטִבְּעָה	ו/טבע	HC/Vpp3fs	-	p	und es überschwemmte	Subjekt ist das herabgefallene Ei.
 57b:5.26	מוּזַרְתָּא	מוזרתא	AAafsd	-	y	unbefruchtet	Bezieht sich auf das Ei.
 57b:10.12	וְקַיְיטֵי	ו/קייטא	AC/Ncmpa	-	B	und die im Sommer geborenen Tiere	-
@@ -983,8 +983,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 60a:15.3	מְנָאָן	מנה	HVqp3ms/Sp3fp	-	p	er zählte sie	Vergleichsangabe aus Maʾagarim 17915 mit מני HVqp3ms.
 60b:15.18	אִיעָרוּב	ערב	AVip3mp	-	p	sie vermischten sich	Es geht um zwei Tiere, die sich nach dem Vorstrecken eines Kopfes wieder vermischen.
 60b:16.9	אִיעָרוּב	ערב	AVip3mp	-	p	sie vermischten sich	Es geht um zwei Tiere, die sich nach dem Vorstrecken eines Kopfes wieder vermischen.
-60b:20.9	יִקְרְיבוּ	קרב	HVqi3mp	-	q	sie sollen als Opfer dargebracht werden	Die Punktierung יִקְרְיבוּ ist ungewöhnlich. Der Satz stellt das Opfern neben Weidenlassen und Sterben. Vergleichsangabe aus Maʾagarim 29676 mit קרב .
-61a:1.3	יִקְרְיבוּ	קרב	HVqi3mp	-	q	sie sollen als Opfer dargebracht werden	Die Punktierung יִקְרְיבוּ ist ungewöhnlich. Der Satz stellt das Opfern neben Weidenlassen und Sterben. Vergleichsangabe aus Maʾagarim 29676 mit קרב .
+60b:20.9	יִקְרְיבוּ	קרב	HVqi3mp	-	q	sie sollen als Opfer dargebracht werden	Die Punktierung יִקְרְיבוּ ist ungewöhnlich. Der Satz stellt das Opfern neben Weidenlassen und Sterben. Vergleichsangabe aus Maʾagarim 29676 mit קרב.
+61a:1.3	יִקְרְיבוּ	קרב	HVqi3mp	-	q	sie sollen als Opfer dargebracht werden	Die Punktierung יִקְרְיבוּ ist ungewöhnlich. Der Satz stellt das Opfern neben Weidenlassen und Sterben. Vergleichsangabe aus Maʾagarim 29676 mit קרב.
 61a:9.23	לִישַׁהִינְהוּ	שהי	AVpi3ms/Sp3mp	-	p	er soll sie zurückbehalten	-
 61a:9.25	דְּנִיפּוֹל	ד/נפל	ATr/Vqi3ms	-	p	bis eintritt	Subjekt ist מומא, ein körperlicher Fehler.
 61a:9.26	בְּהוּ	ב	AR/Sp3mp	-	b	bei ihnen	Bezieht sich auf die Tiere, an denen ein Fehler auftreten kann.

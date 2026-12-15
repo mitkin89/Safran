@@ -1066,3 +1066,18 @@ test('Avodah Zarah distinguishes the besiegers from the site of the siege',()=>{
   }
   assert.equal(read('[140,0]',5)[3],'ein Belagerungsheer');
 });
+
+test('Monetary readings explain the actual complement of דמי',()=>{
+  const read=(slug,addr,n)=>{
+    const data=script('gemara/'+slug+'.js');
+    return data.readings[data.units[addr][n-1]][2][0];
+  };
+  assert.match(read('bava-kamma','[84,3]',6)[5],/Leibesfrüchte|Föten|Kinder/);
+  const ket=read('ketubot','[166,9]',6);
+  const bek=read('bekhorot','[103,16]',25);
+  for(const entry of [ket,bek]){
+    assert.equal(entry[3],'den Gegenwert von');
+    assert.match(entry[5],/Grabstätte/);
+    assert.match(entry[5],/Maʾagarim/);
+  }
+});
