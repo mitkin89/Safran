@@ -9,7 +9,13 @@ window.MidrashRabbah = (() => {
     'Jerusalem Talmud Kilayim', 'Jerusalem Talmud Sheviit',
     'Jerusalem Talmud Terumot', 'Jerusalem Talmud Maasrot',
     'Jerusalem Talmud Maaser Sheni', 'Jerusalem Talmud Challah',
-    'Jerusalem Talmud Orlah', 'Jerusalem Talmud Bikkurim'
+    'Jerusalem Talmud Orlah', 'Jerusalem Talmud Bikkurim',
+    'Jerusalem Talmud Shabbat', 'Jerusalem Talmud Eruvin',
+    'Jerusalem Talmud Pesachim', 'Jerusalem Talmud Shekalim',
+    'Jerusalem Talmud Yoma', 'Jerusalem Talmud Sukkah',
+    'Jerusalem Talmud Beitzah', 'Jerusalem Talmud Rosh Hashanah',
+    'Jerusalem Talmud Taanit', 'Jerusalem Talmud Megillah',
+    'Jerusalem Talmud Moed Katan', 'Jerusalem Talmud Chagigah'
   ]);
   const rambam = /^Mishneh Torah, ([A-Za-z][A-Za-z ,']*)$/;
   const halakhic = new Set(['Mekhilta DeRabbi Yishmael', 'Sifra', 'Sifrei Bamidbar', 'Sifrei Devarim',

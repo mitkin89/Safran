@@ -10,7 +10,9 @@ const window = {};
 for (const file of [
   'library-midrash-rabbah.js',
   ...['berakhot', 'peah', 'demai', 'kilayim', 'sheviit', 'terumot', 'maasrot',
-    'maaser-sheni', 'challah', 'orlah', 'bikkurim'].flatMap(slug => [
+    'maaser-sheni', 'challah', 'orlah', 'bikkurim',
+    'shabbat', 'eruvin', 'pesachim', 'shekalim', 'yoma', 'sukkah', 'beitzah',
+    'rosh-hashanah', 'taanit', 'megillah', 'moed-katan', 'chagigah'].flatMap(slug => [
     `yerushalmi-maagarim/${slug}.js`, `yerushalmi-context/${slug}.js`
   ])
 ]) {
@@ -187,7 +189,19 @@ for (const [tractate, sections, halakhot, chapters] of [
   ['Maaser Sheni', 217, 24, [2305, 1745, 2003, 2978, 3469]],
   ['Challah', 160, 19, [3496, 1817, 2209, 2230]],
   ['Orlah', 155, 21, [3106, 2998, 2201]],
-  ['Bikkurim', 122, 21, [2564, 2183, 1644]]
+  ['Bikkurim', 122, 21, [2564, 2183, 1644]],
+  ['Shabbat', 631, 122, [6783, 3148, 3525, 1201, 1065, 3666, 6592, 1804, 1939, 1030, 1397, 1405, 864, 2069, 686, 1650, 1156, 635, 2127, 667, 0, 0, 0, 0]],
+  ['Eruvin', 321, 94, [4933, 1637, 3099, 1311, 2648, 2711, 1681, 1382, 1069, 2393]],
+  ['Pesachim', 429, 86, [3961, 3998, 1972, 2875, 3588, 3110, 5151, 2458, 1898, 1979]],
+  ['Shekalim', 194, 32, [1992, 1959, 1525, 2099, 2327, 2889, 1241, 930]],
+  ['Yoma', 311, 51, [3852, 2371, 3149, 2109, 3301, 2191, 1331, 3037]],
+  ['Sukkah', 156, 49, [3230, 1531, 2140, 1771, 2342]],
+  ['Beitzah', 149, 46, [3746, 2099, 1243, 1193, 1848]],
+  ['Rosh Hashanah', 124, 36, [4963, 2106, 1839, 1740]],
+  ['Taanit', 205, 40, [4112, 3958, 2530, 7465]],
+  ['Megillah', 194, 38, [10039, 1991, 2647, 3459]],
+  ['Moed Katan', 137, 24, [2970, 1019, 7661]],
+  ['Chagigah', 126, 23, [3530, 5329, 3777]]
 ]) {
   test(tractate + ' covers all discussion words and preserves Maagarim links', () => {
     checkCoverage(window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + tractate], sections, halakhot, chapters);
@@ -226,4 +240,42 @@ test('Bikkurim marks split titles and separates verified citations from OCR hint
   assert.match(son.note, /Sokoloff S. 53.*Satzbeleg/);
   assert.doesNotMatch(son.note, /Suchhinweis/);
   assert.ok(!at(13, 74, 'בָּרִי', bikkurim, 3, 3).analyses.some(a => a.method === 'grammar'));
+});
+
+test('Moed distinguishes context, vowel patterns and inflection in each tractate', () => {
+  for (const [tractate, ch, hal, sec, pos, word, gloss] of [
+    ['Shabbat', 1, 1, 3, 54, 'הוֹצָאה', 'Hinaustragen'],
+    ['Eruvin', 2, 4, 2, 2, 'פיס׳', 'Abschnitt'],
+    ['Pesachim', 5, 1, 4, 12, 'שְׁחָטוֹ', 'er schlachtete es'],
+    ['Pesachim', 7, 5, 4, 6, 'שָׁחֲטוּ', 'sie schlachteten'],
+    ['Shekalim', 1, 1, 2, 16, 'תְּרוּמַת', 'Entnahme aus'],
+    ['Yoma', 3, 6, 2, 19, 'לְבִישָׁה', 'Anziehen der Kleider'],
+    ['Sukkah', 5, 1, 2, 162, 'הֵי', 'hier hast du'],
+    ['Beitzah', 1, 1, 2, 3, 'שֶׁנּוֹלְדָה', 'das gelegt wurde'],
+    ['Rosh Hashanah', 1, 2, 3, 36, 'תְּרוּעָה', 'unterbrochener Schofarton'],
+    ['Taanit', 1, 1, 2, 5, 'גְּשָׁמִים', 'Regenfälle'],
+    ['Megillah', 1, 9, 10, 66, 'קוֹרֵא', 'liest vor'],
+    ['Moed Katan', 1, 1, 3, 91, 'הָרֶגֶל', 'das Wallfahrtsfest'],
+    ['Moed Katan', 1, 10, 3, 9, 'בָּרֶגֶל', 'mit dem Fuß'],
+    ['Chagigah', 1, 1, 2, 4, 'בָּרְאִיָיה', 'Erscheinen im Tempel'],
+    ['Chagigah', 2, 3, 3, 110, 'רְאָיָיה', 'Beweis']
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + tractate];
+    assert.equal(at(sec, pos, word, edition, ch, hal).analyses[0].gloss, gloss, tractate);
+  }
+});
+
+test('Rosh Hashanah keeps the two reader positions of a word divided by a zero-width joiner', () => {
+  const rh = window.YERUSHALMI_BOOKS['Jerusalem Talmud Rosh Hashanah'];
+  for (const [i, word] of ['נָ', 'תְנוּ'].entries()) {
+    const card = at(2, 56 + i, word, rh, 2, 1);
+    assert.equal(card.status, 'partial');
+    assert.equal(card.analyses[0].lemma, 'נתן');
+    assert.ok(card.analyses[0].note.includes('Teil ' + (i + 1) + ' von 2'));
+  }
+  const month = at(3, 9, 'יַרְחָא', rh, 1, 4).analyses[0];
+  assert.equal(month.gloss, 'der Neumond');
+  assert.match(month.note, /Sokoloff S. 84.*Satzbeleg/);
+  assert.doesNotMatch(month.note, /Suchhinweis/);
+  assert.ok(!at(3, 9, 'יָרְחָא', rh, 1, 4).analyses.some(a => a.method === 'grammar'));
 });
