@@ -1,4 +1,4 @@
-"""Filterable first readings with position-bound evidence for Pesachim, Yoma and Sukkah."""
+"""Filterable first readings with position-bound evidence for Bavli Moed from Pesachim through Chagigah."""
 import argparse
 from collections import Counter, defaultdict
 from contextlib import closing
@@ -9,11 +9,13 @@ import sqlite3
 import xlsxwriter
 
 from compare_gemara import Comparison, segments
-from eruvin_lexica import Lexica, PESACHIM, SUKKAH, YOMA
+from eruvin_lexica import (Lexica, PESACHIM, SUKKAH, YOMA, BEITZAH, ROSH_HASHANAH,
+                           TAANIT, MEGILLAH, MOED_KATAN, CHAGIGAH)
+from gemara_pesachim import TITLES, comparison_table
 from export_berakhot_check import context
 from export_gemara import APP, QUERY, descriptions, details
 from gemara_comparison import skeleton
-from gemara_evidence import clean
+from gemara_evidence import book_slug, clean
 from gemara_eruvin_review import YomaReview
 
 
@@ -22,8 +24,14 @@ def export(db, path, title='Pesachim'):
         'Pesachim': ('Pessachim 2a–121b', PESACHIM, 240),
         'Yoma': ('Joma 2a–88a', YOMA, 172),
         'Sukkah': ('Sukka 2a–56b', SUKKAH, 110),
+        'Beitzah': ('Beitza 2a–40b', BEITZAH, 78),
+        'Rosh Hashanah': ('Rosch Haschana 2a–35a', ROSH_HASHANAH, 67),
+        'Taanit': ('Taanit 2a–31a', TAANIT, 59),
+        'Megillah': ('Megilla 2a–32a', MEGILLAH, 61),
+        'Moed Katan': ('Moed Katan 2a–29a', MOED_KATAN, 55),
+        'Chagigah': ('Chagiga 2a–27a', CHAGIGAH, 51),
     }[title]
-    slug = title.lower()
+    slug = book_slug(title)
     tid, expected = db.execute("SELECT id,woerter-ausgeschlossen FROM traktat WHERE titel=?", (title,)).fetchone()
     model = Comparison()
     model.train(APP / 'gemara')
@@ -36,7 +44,7 @@ def export(db, path, title='Pesachim'):
             predictions[daf, seg, i] = prediction
     audit = {r[:3]: r[3:] for r in db.execute(
         'SELECT blatt,segment,wort_nr,maagarim,beleg,formvergleich,formquelle,paradigma,'
-        f'ausgangsstatus,vorher FROM {slug}_abgleich'
+        f'ausgangsstatus,vorher FROM {comparison_table(title)}'
     )}
     if len(audit) != expected or predictions.keys() != audit.keys():
         raise ValueError(f'Missing {title} comparisons')
@@ -168,8 +176,8 @@ if __name__ == '__main__':
     parser.add_argument('database', type=Path)
     parser.add_argument('output', type=Path)
     target = parser.add_mutually_exclusive_group()
-    for title in ('Yoma', 'Sukkah'):
-        target.add_argument('--' + title.lower(), dest='title', action='store_const', const=title)
+    for title in TITLES:
+        target.add_argument('--' + book_slug(title), dest='title', action='store_const', const=title)
     args = parser.parse_args()
     with closing(sqlite3.connect(args.database.resolve().as_uri() + '?mode=ro', uri=True)) as db:
         print(export(db, args.output, args.title or 'Pesachim'))

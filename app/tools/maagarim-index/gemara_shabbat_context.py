@@ -13,7 +13,7 @@ from build_lexicon import APP, reference
 from gemara_analysis import reading
 from gemara_berakhot import incomplete, specific
 from gemara_comparison import skeleton, verbal_code
-from gemara_evidence import clean, js_value, table
+from gemara_evidence import book_slug, clean, js_value, table
 from gemara_shabbat import PAGES
 
 LABELS = {
@@ -72,7 +72,7 @@ ENDINGS = str.maketrans('כמנפצ', 'ךםןףץ')
 
 def outside_quotes(rows, title='Shabbat', pages=PAGES):
     pending = defaultdict(list)
-    for r in table(title.lower() + '-quotes'):
+    for r in table(book_slug(title) + '-quotes'):
         pending[r['ref']].append((int(r['start']) - 1, r['words'].split()))
     units = rows.copy()
     for addr, (raw, stops, bible) in rows.items():
@@ -299,7 +299,7 @@ class Model:
                 raise ValueError(r)
             self.extra[r['word']] = r
         self.passages = {}
-        for r in table(title.lower() + '-passages'):
+        for r in table(book_slug(title) + '-passages'):
             if r['ref'] in self.passages:
                 raise ValueError(r)
             self.passages[r['ref']] = r
@@ -841,5 +841,5 @@ def analyze_segment(model, ref, raw, words, stops, initial_data):
         key, g, note = model.finalize(category, w, l, m, key, g, note)
         if not plain(l):
             raise ValueError((ref, i, w, l))
-        answers[i] = (model.title.lower() + '-' + category, (reading(l, m, source, g, ROLES[key], note, sub),))
+        answers[i] = (book_slug(model.title) + '-' + category, (reading(l, m, source, g, ROLES[key], note, sub),))
     return answers

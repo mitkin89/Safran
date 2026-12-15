@@ -8,7 +8,6 @@ import argparse
 from collections import Counter
 import json
 from pathlib import Path
-import re
 import pickle
 from tempfile import TemporaryDirectory
 import sqlite3
@@ -23,7 +22,7 @@ import gemara_eruvin as er
 import gemara_pesachim as ps
 from gemara_eruvin_followup import Followup
 import gemara_shabbat_context as sc
-from gemara_evidence import clean, evidence, js_value, neighborhoods, prepare, table
+from gemara_evidence import book_slug, clean, evidence, js_value, neighborhoods, prepare, table
 
 LABELS = {
     gemara_shabbat.STATUS:gemara_opening.LABELS['Shabbat'],
@@ -120,7 +119,7 @@ class Output:
             comparison = ps.Comparison(title)
         review = Review() if title=='Berakhot' else None
         sentences = gemara_review.SentenceReview() if review else None
-        slug = re.sub('[^a-z0-9]+','-',title.lower()).strip('-')
+        slug = book_slug(title)
         ctx = js_value(APP/'bavli-context'/(slug+'.js'), '{"title":')
         if ctx['title'] != title or ctx['textHash'] != book['textHash']:
             raise ValueError(title)
@@ -237,7 +236,7 @@ class Output:
         for title in ('Eruvin', *ps.TITLES):
             expected = self.db.execute('SELECT woerter-ausgeschlossen FROM traktat WHERE titel=?', (title,)).fetchone()
             if expected:
-                found = self.db.execute(f'''SELECT count(*) FROM stelle s JOIN {title.lower()}_abgleich e
+                found = self.db.execute(f'''SELECT count(*) FROM stelle s JOIN {ps.comparison_table(title)} e
                     USING(blatt,segment,wort_nr) JOIN traktat t ON s.traktat_id=t.id WHERE t.titel=?
                 ''', (title,)).fetchone()
                 if found != expected:
@@ -267,7 +266,7 @@ if __name__ == '__main__':
     parser.add_argument('output',type=Path)
     selected = parser.add_mutually_exclusive_group()
     for title in ('Berakhot', 'Eruvin', *ps.TITLES):
-        selected.add_argument('--' + title.lower(), dest='target', action='store_const', const=title,
+        selected.add_argument('--' + book_slug(title), dest='target', action='store_const', const=title,
                               help=f'Use all books as evidence but emit only {title} and its card data.')
     args = parser.parse_args()
     target = args.target

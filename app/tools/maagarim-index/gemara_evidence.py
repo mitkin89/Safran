@@ -14,6 +14,10 @@ from gemara_bible import matches
 HERE = Path(__file__).parent / 'gemara'
 
 
+def book_slug(title):
+    return re.sub('[^a-z0-9]+', '-', title.lower()).strip('-')
+
+
 def table(name):
     with (HERE / (name+'.tsv')).open(encoding='utf-8') as file:
         yield from csv.DictReader(file, delimiter='\t')

@@ -1,4 +1,4 @@
-"""Shared proposals for Pesachim, Yoma and Sukkah. Keep source readings distinct from morphological suggestions."""
+"""Shared proposals for Bavli Moed from Pesachim through Chagigah. Keep source readings distinct from morphological suggestions."""
 from collections import defaultdict
 import re
 
@@ -6,15 +6,25 @@ from gemara_berakhot import incomplete
 import gemara_eruvin as er
 from gemara_eruvin_review import YomaReview
 import gemara_shabbat_context as sc
-from gemara_evidence import clean, table
+from gemara_evidence import book_slug, clean, table
 from gemara_analysis import reading
 
-TITLES = {'Pesachim': 'Pessachim', 'Yoma': 'Joma', 'Sukkah': 'Sukka'}
+TITLES = {
+    'Pesachim': 'Pessachim', 'Yoma': 'Joma', 'Sukkah': 'Sukka',
+    'Beitzah': 'Beitza', 'Rosh Hashanah': 'Rosch Haschana', 'Taanit': 'Taanit',
+    'Megillah': 'Megilla', 'Moed Katan': 'Moed Katan', 'Chagigah': 'Chagiga',
+}
 CARD_LABELS = {
-    title: {k.replace('eruvin-', title.lower() + '-'): v.replace('Eruvin', label)
+    title: {k.replace('eruvin-', book_slug(title) + '-'): v.replace('Eruvin', label)
             for k, v in (er.CARD_LABELS if title == 'Yoma' else er.LABELS).items()}
     for title, label in TITLES.items()
 }
+
+
+def comparison_table(title):
+    if title not in ('Eruvin', *TITLES):
+        raise ValueError(title)
+    return book_slug(title).replace('-', '_') + '_abgleich'
 
 
 def training_segments():
@@ -60,7 +70,7 @@ class Model(sc.Model):
                     or not re.fullmatch(r'[HA][a-zA-Z0-9/]+', r['morph']) or incomplete(r['morph'])):
                 raise ValueError(f'Invalid individual reading at {ref}')
         self.local = {}
-        for r in table(title.lower() + '-forms'):
+        for r in table(book_slug(title) + '-forms'):
             w = clean(r['word'])
             if (not w or w in self.local or not r['gloss'] or r['role'] not in sc.ROLES
                     or (r['lemma'] == '-') != (r['morph'] == '-')
@@ -97,7 +107,7 @@ class Comparison(er.Comparison):
             raise ValueError(title)
         if title == 'Yoma':
             self.review = YomaReview()
-        self.table = title.lower() + '_abgleich'
+        self.table = comparison_table(title)
 
     def check(self, daf, n, i, word, record, status, options, original):
         required = (0, 1, 3, 4)

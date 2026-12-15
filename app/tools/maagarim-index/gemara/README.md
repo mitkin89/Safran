@@ -132,7 +132,7 @@ In `Schabbat-2a-157b.xlsx` führt das Blatt „Blätter“ zur jeweils ersten Wo
 python app/tools/maagarim-index/compare_gemara.py Gemara.sqlite Schabbat-Vergleich.zip
 ```
 
-Der Vergleich verwendet die Wortkarten der 31 übrigen Traktate unter `app/gemara` ohne Berakhot, Schabbat, Eruvin, Pessachim, Joma und Sukka. Bei mehreren unterschiedlichen vollständigen Analysen derselben Stelle wird kein Trainingsbeispiel übernommen. Für die Vorhersage auf Schabbat verwendet das Verfahren nur die vokalisierten Wörter und die Grenzen der erhaltenen Wortfolgen. Es bewertet zuerst identische Wortformen oder ersatzweise Vokal- und Randmuster. Der Viterbi-Algorithmus berücksichtigt die Abfolge von Sprache und Wortart. Die erste Zuordnung wird erst danach zum Abgleich herangezogen. Die zugrunde liegenden Quellen überschneiden sich. Das Ergebnis ist keine unabhängige philologische Zweitlesung.
+Der Vergleich verwendet die Wortkarten der 25 übrigen Traktate unter `app/gemara` ohne Berakhot und die bearbeiteten Bavli-Traktate von Schabbat bis Chagiga. Bei mehreren unterschiedlichen vollständigen Analysen derselben Stelle wird kein Trainingsbeispiel übernommen. Für die Vorhersage auf Schabbat verwendet das Verfahren nur die vokalisierten Wörter und die Grenzen der erhaltenen Wortfolgen. Es bewertet zuerst identische Wortformen oder ersatzweise Vokal- und Randmuster. Der Viterbi-Algorithmus berücksichtigt die Abfolge von Sprache und Wortart. Die erste Zuordnung wird erst danach zum Abgleich herangezogen. Die zugrunde liegenden Quellen überschneiden sich. Das Ergebnis ist keine unabhängige philologische Zweitlesung.
 
 Die CSV im ZIP enthält den Vergleich je Stelle. Im damaligen Vergleich mit 34 Traktaten vor der Pessachim-Erweiterung stimmen nach den Korrekturen 72.264 Codes überein, 18.947 weichen bei Sprache oder Wortart ab, 14.439 bei anderen Merkmalen. An 160 Stellen hat der Vergleich keinen Vorschlag, darunter zahlreiche Kürzel. Ein Vergleichslemma erscheint nur bei eindeutigem Befund für dieselbe vokalisierte Form und den ausgewählten Code. Ein abweichender Code zeigt Prüfbedarf an. Der Vergleich ändert keine Wortkarten.
 
@@ -180,7 +180,7 @@ Der Einzelaufbau verwendet die 37 Quelldateien und schreibt nur die Wortkarten v
 - `eruvin-glosses.tsv` liefert deutsche Vorschläge zu 2.305 punktierten Formen mit 3.558 fehlenden Glossen. Eine Zeile gilt nur bei leerer erster Glosse. Ein Strich bei Lemma und Code behält die bisherige Analyse bei. `eruvin-plurals.tsv` korrigiert sechs wiederkehrende Formen mit Singularübersetzung oder fehlender Präposition. Beide Dateien prüfen die erwartete Häufigkeit. Ein Formvorschlag erhält dadurch keinen Einzelprüfstatus.
 - Eine Einzelentscheidung hat Vorrang. `eruvin-revisions.tsv` bindet sie an Blatt, Segment, Wortnummer und Wortform. Auf 53b steht חמר vor למירכב für einen Esel, vor למישתי für Wein. Bei עלת weicht die Punktierung vom Wörterbucheintrag ab. Die Wortkarte nennt die Begründung und gegebenenfalls die andere Lesart.
 - Die Spalten AE bis AG des Eruvin-Exports unterscheiden in den lokalen Wörterbüchern von Jastrow, Levy und Krauss die Übereinstimmung mit einem punktierten Stichwort, eine Blattangabe beim gleich geschriebenen Lemma und eine Folge von drei unpunktiert übereinstimmenden Wörtern im Umfeld der Blattangabe. Diese Suchhinweise sind weder eine unabhängige Bestätigung der Grammatik noch eine vollständige Erfassung der Zitate. Sie zählen separat.
-- Der zweite Algorithmus im Export vergleicht mit den 31 übrigen Traktaten ohne Berakhot, Schabbat, Eruvin, Pessachim, Joma und Sukka. Eingaben sind die punktierten Wörter und die Lücken im Segment. Die Ergebnisse ändern keine Wortkarte und sind keine unabhängige fachliche Prüfung.
+- Der zweite Algorithmus im Export vergleicht mit den 25 übrigen Traktaten ohne Berakhot und die bearbeiteten Bavli-Traktate von Schabbat bis Chagiga. Eingaben sind die punktierten Wörter und die Lücken im Segment. Die Ergebnisse ändern keine Wortkarte und sind keine unabhängige fachliche Prüfung.
 - In 11b, Segment 13, ist שדינהו in Wort 19 ein Imperativ und in Wort 22 eine erzählende Verbform. Bei בשני regiert das Zahlwort in 8b, Segment 16, die beiden Wände. In 51b, Segment 8, ist von den Jahren der Hungersnot die Rede. In 105a, Segment 10, bezieht sich das Suffix in קושרה und עונבה auf die Saite.
 
 ### Einzelprüfung der 8.691 priorisierten Wortstellen
@@ -242,7 +242,7 @@ Die 76.846 verbleibenden Stellen auf 240 Blattseiten haben je eine erste Analyse
 - Für die übrigen 76.480 Stellen gibt es Vorschläge. Die Vergleichsgrundlage bilden Berakhot, die adressierten Lesungen aus Eruvin 2a–5b und gemeinsame Schabbat-Regeln. Eine Lücke unterbricht den Kontext. `pesachim-forms.tsv` enthält 1.816 Formen mit Lemma und Code sowie 2.749 reine Glossen. Ein Strich bei Lemma und Code ergänzt nur eine fehlende Glosse. Bibelvergleiche, spezifische Kontextregeln und Einzellesungen haben Vorrang vor regulären Formvorschlägen.
 - 7.235 Stellen mit `pesachim-tentative` und 4.227 mit `pesachim-extra` sind besonders prüfbedürftig. An 201 Stellen ist die Satzfunktion ausdrücklich unsicher. Das betrifft auch einzelne Bestandteile der Beschwörung auf 110a–b. Die Gruppen können sich überschneiden.
 - `pesachim_abgleich` speichert die Eingangslesarten und den Abgleich am Ort. Die gemeinsamen Formentabellen zu Sokoloff und Bar-Asher Siegal sowie die Paradigmen ergeben 12.479 Treffer. 22.876 Grundformen sind am Ort mit Maʾagarim vergleichbar. Die Gruppen überschneiden sich. 41.536 Stellen haben in beiden Vergleichen keinen Treffer. Es wurden die lokalen Tabellen ausgewertet. Eine erneute Durchsicht der Bücher steht aus.
-- Im Prüfexport verlinkt das Blatt „Blätter“ die erste Wortstelle jeder Seite. Die Worttabelle zeigt die erste Lesart und den Kontext. Jastrow, Levy und Krauss liefern getrennte Suchhinweise. Der zweite Algorithmus vergleicht mit den 31 übrigen Traktaten. Um Rückschlüsse aus den eigenen Vorschlägen zu vermeiden, bleibt Pessachim auch bei neuen Vergleichsläufen zu Schabbat und Eruvin aus dem Trainingsbestand ausgeschlossen.
+- Im Prüfexport verlinkt das Blatt „Blätter“ die erste Wortstelle jeder Seite. Die Worttabelle zeigt die erste Lesart und den Kontext. Jastrow, Levy und Krauss liefern getrennte Suchhinweise. Der zweite Algorithmus vergleicht mit den 25 übrigen Traktaten. Um Rückschlüsse aus den eigenen Vorschlägen zu vermeiden, bleibt Pessachim auch bei neuen Vergleichsläufen zu Schabbat und Eruvin aus dem Trainingsbestand ausgeschlossen.
 
 ## Joma 2a–88a
 
@@ -299,6 +299,33 @@ Alle 29.386 erfassten Wortstellen auf 110 Blattseiten haben eine Grundform, eine
 - Für die übrigen 28.662 Positionen gibt es Vorschläge. Die Datei `sukkah-forms.tsv` enthält 655 Formen mit Lemma und Code sowie 1.261 reine Glossen. Zu den Vergleichsgrundlagen gehören die früheren Formlisten zu Schabbat, Eruvin, Pessachim und Joma. Nur `sukkah-terminal` bezeichnet eine Einzelentscheidung am Beleg. Besonders prüfbedürftig sind 3.291 Stellen mit `sukkah-tentative` und 1.026 mit `sukkah-extra`. Bei 83 Stellen ist die Satzfunktion ausdrücklich unsicher.
 - `sukkah_abgleich` hält Eingangslesarten und Vergleichsergebnisse fest. Die lokalen Tabellen zu Bar-Asher Siegal und Sokoloff sowie die Paradigmen liefern an 4.831 Stellen einen Treffer. Bei 7.853 Stellen liegt eine vergleichbare Grundform am Ort in Maʾagarim vor. Die Gruppen überschneiden sich. 16.723 Stellen bleiben ohne Treffer in beiden Vergleichen. Die Bücher wurden nicht erneut durchgesehen.
 - Die Excel-Datei enthält die erste Lesart, den Kontext und separate Suchhinweise auf Jastrow, Levy und Krauss. Der zweite Algorithmus lässt Sukka wie die anderen bearbeiteten Traktate beim Training aus. Übereinstimmungen sind keine unabhängige fachliche Bestätigung.
+
+## Beitza bis Chagiga
+
+Die sechs Traktate enthalten 146.563 Wortpositionen in der verwendeten Sefaria-Ausgabe. Nach der allgemeinen Abgrenzung bleiben 137.437 Positionen. Weitere 2.686 Wörter in wiederaufgenommenen Mischna-Zitaten sind über die sechs Dateien `*-quotes.tsv` ausgespart. Die Texte und Wortnummern bleiben erhalten.
+
+| Traktat | Option für Aufbau und Excel | Blattseiten | Gemara-Wortstellen | KI-Einzellesungen | Unsicher oder vorläufig | Mit weiteren Lesarten |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Beitza 2a–40b | `--beitzah` | 78 | 22.892 | 78 | 3.160 | 2.701 |
+| Rosch Haschana 2a–35a | `--rosh-hashanah` | 67 | 21.440 | 66 | 3.457 | 2.168 |
+| Taanit 2a–31a | `--taanit` | 59 | 24.469 | 77 | 3.944 | 2.592 |
+| Megilla 2a–32a | `--megillah` | 61 | 27.164 | 75 | 4.497 | 2.951 |
+| Moed Katan 2a–29a | `--moed-katan` | 55 | 21.592 | 61 | 3.596 | 2.336 |
+| Chagiga 2a–27a | `--chagigah` | 51 | 17.194 | 110 | 2.580 | 1.628 |
+| Gesamt | | 371 | 134.751 | 467 | 21.234 | 14.376 |
+
+Für jede erfasste Position liegen Grundform, Morphologie, deutsche Kurzglosse und eine Angabe zur Satzfunktion vor. Die menschliche Prüfung steht aus. Die Spalten zu Prüfstand und weiteren Lesarten können sich überschneiden.
+
+- Die 467 Einträge in `*-passages.tsv` sind an Blatt, Segment, Wortnummer und genaue Wortform gebunden. Nur diese tragen die Kennzeichnung `-terminal`. In Moed Katan 2a, Segment 12, bezeichnet משקין das Bewässern, in 27a, Segment 23, das Ausschenken im Trauerhaus. In Taanit 23a, Segment 16, gehören die Wortpositionen 44–46 zu לחמרתיה. Die Karten erklären die Teilung.
+- Die übrigen 134.284 Einträge sind Vorschläge. Die Formenlisten enthalten 7.188 Einträge mit Grundform und Code und 3.691 ergänzende Glossen. Als Vergleich dienen auch frühere Bavli-Wortkarten, punktierte und orthographisch vereinheitlichte Formen, mögliche Präfixabtrennungen, Safrans Kurzglossen nach Levy und Jastrow sowie für Hebräisch die unten genannten Bibelvergleiche. Eine übernommene Glosse kann im Satz eine andere Bedeutung haben. 10.819 Analysen haben den Status `-tentative`, 10.415 den Status `-extra`. Die Satzfunktion ist an 370 Stellen ausdrücklich unsicher.
+- Die Tabellen `*_abgleich` bewahren die Eingangslesarten. Mehrteilige Namen verwenden Unterstriche, etwa `rosh_hashanah_abgleich`. Die lokalen Formtabellen und Paradigmen liefern an 19.587 Positionen einen Treffer, die Grundformen in Maʾagarim sind an 43.441 Positionen vergleichbar. Die Gruppen überschneiden sich. An 71.827 Positionen fehlt beides. Die Grammatiken wurden für diesen Durchgang nicht neu durchgesehen.
+- Im Excel-Export stehen die erste Lesart, der Kontext und getrennte Suchhinweise auf Jastrow, Levy und Krauss. Der algorithmische Zweitvergleich trainiert auf 25 anderen Traktaten. Die sechs neuen Traktate sind dabei auch unter ihren mehrteiligen Dateinamen ausgeschlossen.
+
+```sh
+python app/tools/maagarim-index/build_gemara.py --moed-katan CACHE_DIR Moed-Katan.sqlite
+python app/tools/maagarim-index/export_pesachim.py --moed-katan Moed-Katan.sqlite Moed-Katan-Pruefung.xlsx
+python app/tools/maagarim-index/compare_gemara.py --title "Moed Katan" Moed-Katan.sqlite Moed-Katan-Vergleich.zip
+```
 
 ## Abgrenzung
 

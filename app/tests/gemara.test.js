@@ -521,3 +521,59 @@ test('Sukkah 2a–56b retains quotation gaps and identifies readings by address 
   assert.equal(first('[111,6]',26,'אִין').gloss,'ja');
   assert.equal(first('[111,7]',25,'יֹאכֵלוּ״').gloss,'sie werden essen');
 });
+
+for(const [title,slug,pageCount,words,singles,alternatives] of [
+  ['Beitzah','beitzah',78,22892,78,2701],
+  ['Rosh Hashanah','rosh-hashanah',67,21440,66,2168],
+  ['Taanit','taanit',59,24469,77,2592],
+  ['Megillah','megillah',61,27164,75,2951],
+  ['Moed Katan','moed-katan',55,21592,61,2336],
+  ['Chagigah','chagigah',51,17194,110,1628],
+]){
+  test(title+' cards match the individual readings and leave citation positions empty',()=>{
+    script('bavli-maagarim/'+slug+'.js');
+    script('bavli-context/'+slug+'.js');
+    const data=script('gemara/'+slug+'.js');
+    const edition=window.BAVLI_BOOKS[title];
+    assert.equal(data.textHash,edition.textHash);
+    const rows=name=>fs.readFileSync(path.join(app,'tools/maagarim-index/gemara',slug+'-'+name+'.tsv'),'utf8')
+      .trimEnd().split('\n').slice(1).map(line=>line.split('\t'));
+    const address=ref=>{
+      const [,daf,side,segment]=ref.match(/^(\d+)([ab]):(\d+)$/);
+      return JSON.stringify([2*Number(daf)-2+(side==='b'?1:0),Number(segment)-1]);
+    };
+    const pages=new Set();
+    let count=0,individual=0,multiple=0;
+    for(const [addr,ids] of Object.entries(data.units)){
+      pages.add(JSON.parse(addr)[0]);
+      assert.equal(ids.length,edition.units[addr][0]);
+      for(const id of ids) if(id){
+        const [word,status,options]=data.readings[id];
+        const [lemma,morph,,gloss,role]=options[0];
+        assert.ok(word && lemma && morph && gloss.trim() && role);
+        assert.ok(data.labels[status] && status.startsWith(slug+'-'));
+        if(status===slug+'-terminal') individual++;
+        if(options.length>1) multiple++;
+        count++;
+      }
+    }
+    assert.deepEqual([Math.min(...pages),Math.max(...pages),pages.size],[2,pageCount+1,pageCount]);
+    assert.deepEqual([count,individual,multiple],[words,singles,alternatives]);
+    const readings=rows('passages');
+    assert.equal(readings.length,singles);
+    for(const [ref,word,lemma,morph,,,gloss,note] of readings){
+      const [segment,n]=ref.split('.');
+      const hit=at(address(segment),n-1,word,edition).analyses.find(a=>a.gemara);
+      assert.ok(hit,ref);
+      assert.match(hit.gemara,/KI-Einzellesung/);
+      assert.deepEqual([hit.lemma,hit.morph,hit.gloss],[lemma,morph,gloss],ref);
+      if(note!=='-') assert.ok(hit.note.includes(note),ref);
+    }
+    for(const [ref,start,quote] of rows('quotes')){
+      const addr=address(ref);
+      const end=Number(start)-1+quote.split(' ').length;
+      assert.ok(start>=1 && end<=edition.units[addr][0],ref);
+      for(let i=start-1;i<end;i++) assert.ok(!data.units[addr]?.[i],ref);
+    }
+  });
+}

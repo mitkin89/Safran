@@ -15,6 +15,12 @@ CITE = re.compile(r'\bb?Er(?:ub|uw|uv)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z]
 PESACHIM = re.compile(r'\bb?Pes(?:ach)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 YOMA = re.compile(r'\bb?(?:Yoma|Jom(?:a)?)\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 SUKKAH = re.compile(r'\bb?Su(?:cc?|kk?)(?:ah?)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+BEITZAH = re.compile(r'\bb?Be(?:ts|za?|itzah)\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+ROSH_HASHANAH = re.compile(r'\bb?R(?:osh|\.)\s*(?:Hash(?:anah)?|hasch)\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+TAANIT = re.compile(r'\bb?Taan(?:it)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+MEGILLAH = re.compile(r'\bb?Meg(?:illah)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+MOED_KATAN = re.compile(r'\bb?M(?:oed|\.)\s*K(?:at(?:an)?)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+CHAGIGAH = re.compile(r'\bb?(?:Ch|Ḥ)ag(?:igah)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 OTHER = re.compile(r'(?:\b[YyJj]\.|\bTosef\w*\.?|\bTos\.)\s*$')
 
 
@@ -34,7 +40,11 @@ def triples(words):
 
 class Lexica:
     def __init__(self, pattern=CITE):
-        markers = {CITE: ('Er',), PESACHIM: ('Pes',), YOMA: ('Yoma', 'Jom'), SUKKAH: ('Suc', 'Suk')}[pattern]
+        markers = {
+            CITE: ('Er',), PESACHIM: ('Pes',), YOMA: ('Yoma', 'Jom'), SUKKAH: ('Suc', 'Suk'),
+            BEITZAH: ('Bets', 'Bez', 'Beitz'), ROSH_HASHANAH: ('Hash', 'hasch'),
+            TAANIT: ('Taan',), MEGILLAH: ('Meg',), MOED_KATAN: ('Kat', 'K.'), CHAGIGAH: ('Chag', 'Ḥag'),
+        }[pattern]
         _, self.heads = lexica()
         self.pages = defaultdict(set)
         self.phrases = defaultdict(set)

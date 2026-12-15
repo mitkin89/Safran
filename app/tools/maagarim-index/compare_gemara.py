@@ -20,11 +20,11 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 from gemara_berakhot import incomplete
 from gemara_comparison import skeleton
-from gemara_evidence import APP, clean, js_value
+from gemara_evidence import book_slug, APP, clean, js_value
 from gemara_pesachim import TITLES
 
 TARGETS = ('Shabbat', 'Eruvin', *TITLES)
-EXCLUDED = {title.lower() for title in ('Berakhot', *TARGETS)}
+EXCLUDED = {book_slug(title) for title in ('Berakhot', *TARGETS)}
 
 
 @lru_cache(maxsize=90000)
