@@ -2,6 +2,7 @@
 // Ausgabe talmud-index/: catalog.js (Werke, Segmente mit Tokenzahl und Prüfwert, Grundformen, Codes, Formen),
 // l<n>.js (Grundform → Formen mit Code und Stellen), c<n>.js (Code → Grundform → Stellen). Eine Stelle ist eine Zahl:
 // Formen stehen in den Grundform-Stücken. ((Segment · 1024 + Wort) · 4 + Stufe), je Liste aufsteigend, als Abstände in Basis 36.
+// Ein Code kann „~1cs“ tragen: Subjektklitikon des Bavli (Person, Genus, Numerus des Subjekts).
 // Stufe: 0 Grundform von Maʾagarim an derselben Stelle bestätigt · 1 KI im Satz · 2 maschinell übertragen · 3 unsicher.
 // Aufruf: node tools/talmud-index/build.cjs
 'use strict';
@@ -33,14 +34,17 @@ function maagarim(dir, key) {
 const tierOf = label => /KI|Pilot/.test(label) ? 1 : /unsicher|mehrdeutig|mehrere|teilweise|Nachprüf|offen|Offen/i.test(label) ? 3 : 2;
 // Bavli
 const MB = maagarim('bavli-maagarim', 'BAVLI_BOOKS'), G = load('gemara', 'GEMARA_CARDS');
+const HARM = (() => { const f = path.join(ROOT, 'talmud-index', 'harmonize.js'); if (!fs.existsSync(f)) return {}; const c = { window: {} }; vm.runInNewContext(fs.readFileSync(f, 'utf8'), c); return c.window.TALMUD_HARMONIZE || {}; })();
 for (const title of Object.keys(G).sort()) {
   const g = G[title], bi = books.push({ title, corpus: 'bavli', hash: g.textHash }) - 1, mb = MB[title];
   for (const [addr, list] of Object.entries(g.units)) {
     const ck = mb?.check.get(addr) || [list.length, null], si = segs.push([bi, JSON.parse(addr), ck[0], ck[1]]) - 1;
-    list.forEach((r, tok) => { const rd = r ? g.readings[r] : null, o = rd?.[2]?.[0]; if (!o || !o[0]) return;
+    list.forEach((r, tok) => { const rd = r ? g.readings[r] : null; let o = rd?.[2]?.[0]; if (!o || !o[0]) return;
+      const hz = HARM[title]?.[addr + '#' + tok]; if (hz) o = [hz[0], hz[1], ...o.slice(2)]; // Formabgleich (harmonize.cjs)
       const morph = o[1] || '', head = BM.headLemma({ lemma: o[0], morph }) || o[0].split('/').at(-1), lang = morph[0] === 'A' ? 'A' : 'H';
       let tier = tierOf(g.labels[rd[1]] || rd[1]); if (tier !== 3 && mb?.lem.get(addr + '#' + tok)?.includes(fold(head))) tier = 0;
-      post(head, lang, rd[0], morph, si, tok, tier); });
+      const subj = /^[123][mfc][sp]$/.test(o[6] || '') ? '~' + o[6] : ''; // Subjektklitikon (מְפַלֵּיגְנָא „ich bin uneins“)
+      post(head, lang, rd[0], morph + subj, si, tok, tier); });
   }
 }
 // Jeruschalmi
@@ -58,7 +62,7 @@ for (const title of Object.keys(Y).sort()) {
 }
 // Schreiben
 const pack = a => { a.sort((x, y) => x - y); let prev = 0; return a.map(v => { const d = (v - prev).toString(36); prev = v; return d; }).join(','); };
-fs.rmSync(OUT, { recursive: true, force: true }); fs.mkdirSync(OUT);
+for (const f of fs.existsSync(OUT) ? fs.readdirSync(OUT) : []) if (/^(?:l|c)\d+\.js$|^catalog\.js$/.test(f)) fs.rmSync(path.join(OUT, f)); fs.mkdirSync(OUT, { recursive: true }); // harmonize.js bleibt
 const lch = Array.from({ length: LCH }, () => ({})), counts = new Map();
 for (const [k, ps] of byLemma) { const [li, fi, ci] = k.split(':').map(Number); (lch[li % LCH][li] ||= []).push([forms[fi], ci, pack(ps)]); counts.set(li, (counts.get(li) || 0) + ps.length); }
 const cch = Array.from({ length: CCH }, () => ({})); for (const [k, ps] of byCode) { const [ci, li] = k.split(':').map(Number); (cch[ci % CCH][ci] ||= []).push([li, pack(ps)]); }

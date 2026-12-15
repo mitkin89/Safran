@@ -27,7 +27,7 @@ test('Stichprobe: Grundform und Form an der Stelle wie in den Wortkarten (Berakh
     for (const [li, rows] of Object.entries(ctx.window.TALMUD_INDEX['l' + n])) for (const [form, ci, packed] of rows) for (const p of unpack(packed).slice(0, 3)) {
       const seg = cat.segs[(p >> 2) >> 10], b = cat.books[seg[0]], tok = (p >> 2) & 1023, addr = JSON.stringify(seg[1]);
       if (b.title === 'Berakhot') { const g = c.window.GEMARA_CARDS.Berakhot, rd = g.readings[g.units[addr][tok]], o = rd[2][0];
-        assert.strictEqual(rd[0], form); assert.strictEqual(cat.codes[ci], o[1] || ''); assert.strictEqual(cat.lemmas[li][0], BM.headLemma({ lemma: o[0], morph: o[1] || '' }) || o[0].split('/').at(-1)); checked++; }
+        assert.strictEqual(rd[0], form); assert.strictEqual(cat.codes[ci].split('~')[0], o[1] || ''); assert.strictEqual(cat.lemmas[li][0], BM.headLemma({ lemma: o[0], morph: o[1] || '' }) || o[0].split('/').at(-1)); checked++; }
       if (b.title === 'Jerusalem Talmud Berakhot') { const y = c.window.YERUSHALMI_CONTEXT[b.title], rd = y.readings[y.units[addr][tok]];
         assert.strictEqual(rd[0], form); assert.strictEqual(cat.lemmas[li][0], rd[1]); checked++; }
     }

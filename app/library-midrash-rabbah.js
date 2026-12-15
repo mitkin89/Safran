@@ -172,7 +172,7 @@ window.MidrashRabbah = (() => {
       ? lazy('bavli-context/' + slug + '.js', () => window.BAVLI_CONTEXT?.[title]).catch(() => null)
       : null;
     const gemara = corpus === 'bavli'
-      ? lazy('gemara/' + slug + '.js', () => window.GEMARA_CARDS?.[title]).catch(() => null)
+      ? Promise.all([lazy('gemara/' + slug + '.js', () => window.GEMARA_CARDS?.[title]), lazy('talmud-index/harmonize.js', () => window.TALMUD_HARMONIZE).catch(() => null)]).then(([g]) => g).catch(() => null)
       : null;
     const jerusalemContext = jerusalemGrammar.has(title)
       ? lazy('yerushalmi-context/' + slug + '.js', () => window.YERUSHALMI_CONTEXT?.[title]).catch(() => null)
@@ -340,7 +340,10 @@ window.MidrashRabbah = (() => {
     if (!location || !word || !bavli.has(book.title)) return form;
     const hit = gemaraEntry(book,location[0],location[1],word);
     if (!hit) return form;
-    const [, status, options, pages] = hit;
+    const [, status, options0, pages] = hit;
+    // Safran-Formabgleich (tools/talmud-index/harmonize.cjs): eindeutige Abweichung bei gleicher punktierter Form vereinheitlicht
+    const hz = window.TALMUD_HARMONIZE?.[book.title]?.[location[0] + '#' + location[1]];
+    const options = hz && options0[0] ? [[hz[0], hz[1], ...options0[0].slice(2, 5), [options0[0][5], hz[2]].filter(Boolean).join(' · '), options0[0][6]], ...options0.slice(1)] : options0;
     const badge = window.GEMARA_CARDS[book.title].labels[status];
     if (!options.length) return {...form, badge};
 
@@ -647,10 +650,11 @@ window.MidrashRabbah = (() => {
     for (const li of ids) {
       const [lemma, lang] = cat.lemmas[li];
       for (const [form, ci, packed] of C.get(li % cat.lch)?.[li] || []) {
-        const code = cat.codes[ci], f = {lemma:[lemma + (lang === 'A' ? ' (aram.)' : '')]};
+        const [code, subj] = String(cat.codes[ci]).split('~'), f = {lemma:[lemma + (lang === 'A' ? ' (aram.)' : '')]};
         if (code && Morph) { const d = Morph.decode(code, '1'), sg = d.segs[BM ? BM.mainIndex(code) : d.main] || d.segs[d.main] || {};
           if (sg.pos) f.pos = [sg.pos]; if (sg.stem) f.stem = [sg.stem]; if (sg.tense) f.tense = [sg.tense];
           const info = sg.info || ''; for (const [k, re] of [['person', /[123]\. Pers\./], ['gender', /m\.|f\.|c\./], ['number', /Sg\.|Pl\.|Du\./], ['state', /absolut|constructus|bestimmt/]]) { const m = info.match(re); if (m) f[k] = [m[0]]; } }
+        if (subj) { f.person = [subj[0] + '. Pers.']; f.gender = [{m:'m.', f:'f.', c:'c.'}[subj[1]]]; f.number = [{s:'Sg.', p:'Pl.'}[subj[2]]]; } // Subjektklitikon bestimmt die Person
         const byTier = new Map();
         for (const p of unpack(packed)) { const tier = p & 3, pos = p >> 2, seg = pos >> 10, token = pos & 1023, s0 = cat.segs[seg], b = cat.books[s0[0]];
           const address = s0[1], first = address.findIndex(Number.isInteger), split = Math.min(address.length - 1, first + 1);

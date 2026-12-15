@@ -3,8 +3,8 @@
 window.LibraryTalmudSearch = (() => {
   'use strict';
   // wie gramOf/gramTest in searchcore.js (Hauptsegment eines OSHB-Codes)
-  function gramOf(m, mainIndex) {
-    m = String(m || ''); if (!m) return null;
+  function gramOf(m0, mainIndex) {
+    const [m, subj] = String(m0 || '').split('~'); if (!m) return null;
     const ms = m.slice(1).split('/'), main = mainIndex ? mainIndex(m) : Math.max(0, ms.findIndex(c => c[0] !== 'S'));
     const code = ms[main] || '', r = code.slice(1), g = {code, pos:code[0]};
     if (code[0] === 'V') {
@@ -14,6 +14,7 @@ window.LibraryTalmudSearch = (() => {
     } else if (code[0] === 'N' || code[0] === 'A') { g.gender = r[1]; g.number = r[2]; g.state = r[3]; }
     else if (code[0] === 'P') { g.person = r[1]; g.gender = r[2]; g.number = r[3]; }
     g.suffix = ms.some(c => c[0] === 'S'); g.article = ms.includes('Td');
+    if (subj) { g.person = subj[0]; g.gender = subj[1]; g.number = subj[2]; } // Subjektklitikon (Bavli)
     return g;
   }
   function gramTest(G, g) {
