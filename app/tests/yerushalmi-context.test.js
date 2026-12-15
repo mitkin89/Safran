@@ -9,9 +9,10 @@ const vm = require('node:vm');
 const window = {};
 for (const file of [
   'library-midrash-rabbah.js',
-  'yerushalmi-maagarim/berakhot.js', 'yerushalmi-context/berakhot.js',
-  'yerushalmi-maagarim/peah.js', 'yerushalmi-context/peah.js',
-  'yerushalmi-maagarim/demai.js', 'yerushalmi-context/demai.js'
+  ...['berakhot', 'peah', 'demai', 'kilayim', 'sheviit', 'terumot', 'maasrot',
+    'maaser-sheni', 'challah', 'orlah', 'bikkurim'].flatMap(slug => [
+    `yerushalmi-maagarim/${slug}.js`, `yerushalmi-context/${slug}.js`
+  ])
 ]) {
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), {window, URL, URLSearchParams});
 }
@@ -176,4 +177,53 @@ test('preserves differing Academy analyses and rejects other addresses, readings
     at(9, 5, 'מִתְחַמְיָא'), at(1, 1, 'מִתְחַמְיָא')]) {
     assert.ok(!other.analyses.some(a => a.method === 'grammar'));
   }
+});
+
+for (const [tractate, sections, halakhot, chapters] of [
+  ['Kilayim', 266, 56, [2024, 2344, 1591, 1596, 1310, 1280, 1039, 1655, 3183]],
+  ['Sheviit', 334, 56, [1321, 1966, 1316, 1908, 1431, 2614, 1415, 2025, 1894, 1984]],
+  ['Terumot', 370, 48, [3225, 2135, 1423, 2102, 1506, 1108, 1811, 4400, 896, 1453, 2160]],
+  ['Maasrot', 166, 20, [2454, 2199, 2173, 1103, 1696]],
+  ['Maaser Sheni', 217, 24, [2305, 1745, 2003, 2978, 3469]],
+  ['Challah', 160, 19, [3496, 1817, 2209, 2230]],
+  ['Orlah', 155, 21, [3106, 2998, 2201]],
+  ['Bikkurim', 122, 21, [2564, 2183, 1644]]
+]) {
+  test(tractate + ' covers all discussion words and preserves Maagarim links', () => {
+    checkCoverage(window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + tractate], sections, halakhot, chapters);
+  });
+}
+
+test('Zeraim distinguishes names, agricultural terms and the declaration of first fruits', () => {
+  for (const [tractate, ch, hal, sec, pos, word, gloss] of [
+    ['Kilayim', 1, 1, 2, 6, 'כִּלְאַיִם', 'Mischarten'],
+    ['Sheviit', 1, 1, 2, 78, 'שְׁבִיעִית', 'Sabbatjahr'],
+    ['Terumot', 1, 1, 5, 6, 'חִיָיה', 'Chijja'],
+    ['Terumot', 4, 7, 5, 10, 'מְדוּמָּע', 'mit Hebegabe vermischtes Gut'],
+    ['Maasrot', 1, 4, 8, 37, 'טוֹבֶלֶת', 'begründet die Zehntpflicht'],
+    ['Maasrot', 1, 4, 8, 42, 'טוֹבֵל', 'begründet die Zehntpflicht'],
+    ['Maaser Sheni', 1, 1, 18, 25, 'מְחַלֵּל', 'löst aus'],
+    ['Challah', 1, 3, 7, 68, 'חַלָּה', 'Teighebe'],
+    ['Orlah', 1, 3, 6, 13, 'בְּרִיכָה', 'Absenker'],
+    ['Orlah', 1, 1, 16, 13, 'רְבָעִי', 'Ertrag des vierten Jahres'],
+    ['Bikkurim', 1, 1, 6, 81, 'קוֹרֵא', 'rezitiert']
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + tractate];
+    assert.equal(at(sec, pos, word, edition, ch, hal).analyses[0].gloss, gloss, tractate);
+  }
+});
+
+test('Bikkurim marks split titles and separates verified citations from OCR hints', () => {
+  const bikkurim = window.YERUSHALMI_BOOKS['Jerusalem Talmud Bikkurim'];
+  for (const [i, word] of ['רִבִּ', 'י'].entries()) {
+    const card = at(4, 60 + i, word, bikkurim, 1, 5);
+    assert.equal(card.status, 'partial');
+    assert.equal(card.analyses[0].lemma, 'רבי');
+    assert.ok(card.analyses[0].note.includes('Teil ' + (i + 1) + ' von 2'));
+  }
+  const son = at(13, 74, 'בְּרִי', bikkurim, 3, 3).analyses[0];
+  assert.equal(son.gloss, 'mein Sohn');
+  assert.match(son.note, /Sokoloff S. 53.*Satzbeleg/);
+  assert.doesNotMatch(son.note, /Suchhinweis/);
+  assert.ok(!at(13, 74, 'בָּרִי', bikkurim, 3, 3).analyses.some(a => a.method === 'grammar'));
 });

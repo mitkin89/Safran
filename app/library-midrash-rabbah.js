@@ -5,7 +5,11 @@ window.MidrashRabbah = (() => {
   const pending = new Map(), editions = new WeakMap();
   const jerusalem = /^Jerusalem Talmud ([A-Za-z]+(?: [A-Za-z]+)*)$/;
   const jerusalemGrammar = new Set([
-    'Jerusalem Talmud Berakhot', 'Jerusalem Talmud Peah', 'Jerusalem Talmud Demai'
+    'Jerusalem Talmud Berakhot', 'Jerusalem Talmud Peah', 'Jerusalem Talmud Demai',
+    'Jerusalem Talmud Kilayim', 'Jerusalem Talmud Sheviit',
+    'Jerusalem Talmud Terumot', 'Jerusalem Talmud Maasrot',
+    'Jerusalem Talmud Maaser Sheni', 'Jerusalem Talmud Challah',
+    'Jerusalem Talmud Orlah', 'Jerusalem Talmud Bikkurim'
   ]);
   const rambam = /^Mishneh Torah, ([A-Za-z][A-Za-z ,']*)$/;
   const halakhic = new Set(['Mekhilta DeRabbi Yishmael', 'Sifra', 'Sifrei Bamidbar', 'Sifrei Devarim',
