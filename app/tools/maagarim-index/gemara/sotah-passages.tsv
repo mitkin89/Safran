@@ -1,0 +1,774 @@
+ref	word	lemma	morph	subject	role	gloss	note
+2a:4.2	מִכְּדֵי	מכדי	AD	-	j	doch wohl	-
+2a:4.3	תַּנָּא	תנא	ANcmsd	-	s	der Tanna	תַּנָּא bezeichnet den Lehrer. תְּנָא und תָּנֵא sind das Verb im Perfekt und als Partizip. Gefragt ist nach dem Übergang zwischen den Traktaten.
+2a:4.4	מִנָּזִיר	מן/נזיר	AR/Np	-	b	vom Traktat Nasir	-
+2a:4.5	סָלֵיק	סלק	AVqrmsa	-	p	kommt	-
+2a:4.6	מַאי	מאי	APi	-	f	was	-
+2a:4.7	תְּנָא	תני	AVqp3ms	-	v	lehrte er	תַּנָּא bezeichnet den Lehrer. תְּנָא und תָּנֵא sind das Verb im Perfekt und als Partizip. Gefragt ist nach dem Übergang zwischen den Traktaten.
+2a:4.8	דְּקָא	ד/קא	ATr/T	-	l	dass er nun	-
+2a:4.9	תָּנֵא	תני	AVqrmsa	-	v	lehrt	תַּנָּא bezeichnet den Lehrer. תְּנָא und תָּנֵא sind das Verb im Perfekt und als Partizip. Gefragt ist nach dem Übergang zwischen den Traktaten.
+2a:4.10	סוֹטָה	סוטה	HNp	-	o	Sota	-
+2a:5.1	כִּדְרַבִּי	כ/ד/רבי	AR/Tr/Ncmsc	-	b	nach der Lehre Rabbis	-
+2a:5.2	דְּתַנְיָא	ד/תני	ATr/Vqsfsa	-	q	denn es wird gelehrt	-
+2a:5.3	רַבִּי	רבי	HNp	-	S	Rabbi	-
+2a:5.4	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+2a:5.5	לָמָּה	למה	HD	-	f	warum	-
+2a:5.6	נִסְמְכָה	סמך	HVNp3fs	-	p	wurde angeschlossen	-
+2a:5.7	פָּרָשַׁת	פרשה	HNcfsc	-	c	der Abschnitt über	-
+2a:5.8	נָזִיר	נזיר	HNcmsa	-	g	den Nasiräer	Die Baraita verknüpft die Abschnitte Num 5 und 6. יזיר hat das Objekt עצמו. Vgl. Nasir 2a.
+2a:5.9	לְפָרָשַׁת	ל/פרשה	HR/Ncfsc	-	b	an den Abschnitt über	-
+2a:5.10	סוֹטָה	סוטה	HNcfsa	-	g	die des Ehebruchs Verdächtigte	Die Baraita verknüpft die Abschnitte Num 5 und 6. יזיר hat das Objekt עצמו. Vgl. Nasir 2a.
+2a:5.11	לוֹמַר	ל/אמר	HR/Vqc	-	I	um zu sagen	-
+2a:5.12	לָךְ	ל	HR/Sp2ms	-	i	dir	-
+2a:5.13	שֶׁכׇּל	ש/כל	HTr/Ncmsc	-	z	dass jeder	-
+2a:5.14	הָרוֹאֶה	ה/ראה	HTd/Vqrmsa	-	s	der sieht	-
+2a:5.15	סוֹטָה	סוטה	HNcfsa	-	o	eine des Ehebruchs Verdächtigte	-
+2a:5.16	בְּקִלְקוּלָהּ	ב/קלקול	HR/Ncmsc/Sp3fs	-	d	in ihrer Schande	-
+2a:5.17	יַזִּיר	נזר	HVhi3ms	-	p	sich fernhalten soll	Die Baraita verknüpft die Abschnitte Num 5 und 6. יזיר hat das Objekt עצמו. Vgl. Nasir 2a.
+2a:5.18	עַצְמוֹ	עצם	HNcmsc/Sp3ms	-	o	sich selbst	-
+2a:5.19	מִן	מן	HR	-	r	vom	-
+2a:5.20	הַיַּיִן	ה/יין	HTd/Ncmsa	-	B	Wein	-
+2a:6.1	וְלִיתְנֵי	ו/תני	AC/Vqi3ms	-	v	dann lehre er doch	-
+2a:6.2	סוֹטָה	סוטה	HNp	-	o	Sota	-
+2a:6.3	וַהֲדַר	ו/הדר	AC/D	-	D	und danach	-
+2a:6.4	לִיתְנֵי	תני	AVqi3ms	-	v	lehre er	-
+2a:6.5	נָזִיר	נזיר	HNp	-	o	Nasir	-
+2a:6.6	אַיְּידֵי	איידי	AC	-	l	da	-
+2a:6.7	דִּתְנָא	ד/תני	ATr/Vqp3ms	-	v	er gelehrt hatte	-
+2a:6.8	כְּתוּבּוֹת	כתובות	HNp	-	o	Ketubot	-
+2a:6.9	וּתְנָא	ו/תני	AC/Vqp3ms	-	v	und er lehrte	-
+2a:6.10	הַמַּדִּיר״	ה/נדר	HTd/Vhrmsa	-	o	„Wer durch Gelübde verbietet“	המדיר ist hier der Kapiteltitel in Ketubot. Die folgenden Namen sind Traktate. Das Thema Gelübde vermittelt zwischen ihnen.
+2a:6.11	תְּנָא	תני	AVqp3ms	-	v	lehrte er	-
+2a:6.12	נְדָרִים	נדרים	HNp	-	o	Nedarim	המדיר ist hier der Kapiteltitel in Ketubot. Die folgenden Namen sind Traktate. Das Thema Gelübde vermittelt zwischen ihnen.
+2a:6.13	וְאַיְּידֵי	ו/איידי	AC/C	-	l	und da	-
+2a:6.14	דִּתְנָא	ד/תני	ATr/Vqp3ms	-	v	er gelehrt hatte	-
+2a:6.15	נְדָרִים	נדרים	HNp	-	o	Nedarim	-
+2a:6.16	תְּנָא	תני	AVqp3ms	-	v	lehrte er	-
+2a:6.17	נָזִיר	נזיר	HNp	-	o	Nasir	המדיר ist hier der Kapiteltitel in Ketubot. Die folgenden Namen sind Traktate. Das Thema Gelübde vermittelt zwischen ihnen.
+2a:6.18	דְּדָמֵי	ד/דמי	ATr/Vqrmsa	-	p	der ähnelt	-
+2a:6.19	לִנְדָרִים	ל/נדרים	AR/Np	-	b	Nedarim	-
+2a:6.20	וְקָתָנֵי	ו/קא/תני	AC/T/Vqrmsa	-	v	und er lehrt	-
+2a:6.21	סוֹטָה	סוטה	HNp	-	o	Sota	-
+2a:6.22	כִּדְרַבִּי	כ/ד/רבי	AR/Tr/Ncmsc	-	b	entsprechend der Lehre Rabbis	-
+2a:7.1	הַמְקַנֵּא״	ה/קנא	HTd/Vprmsa	-	q	„wer seine Frau verwarnt“	Die Gemara zitiert ein einzelnes Stichwort und schließt aus dem Partizip auf einen schon eingetretenen Fall. Aramäisch אין bejaht hier.
+2a:7.2	דִּיעֲבַד	ד/עבד	ATr/Vqp3ms	-	d	wenn er es schon getan hat	-
+2a:7.3	אִין	אין	ATa	-	j	ja	Die Gemara zitiert ein einzelnes Stichwort und schließt aus dem Partizip auf einen schon eingetretenen Fall. Aramäisch אין bejaht hier.
+2a:7.4	לְכַתְּחִילָּה	ל/כתחילה	AR/D	-	d	von vornherein	-
+2a:7.5	לָא	לא	ATn	-	m	nein	-
+2a:7.6	קָסָבַר	קא/סבר	AT/Vqrmsa	-	p	meint	-
+2a:7.7	תַּנָּא	תנא	ANcmsd	-	s	der Tanna	-
+2a:7.8	דִּידַן	דיד	APp1cp	-	a	unserer Mischna	-
+2a:7.9	אָסוּר	אסר	HVqsmsa	-	y	es ist verboten	-
+2a:7.10	לְקַנּאוֹת	ל/קנא	HR/Vpc	-	I	zu verwarnen	Die Gemara zitiert ein einzelnes Stichwort und schließt aus dem Partizip auf einen schon eingetretenen Fall. Aramäisch אין bejaht hier.
+2a:8.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:8.2	רַב	רב	ANcmsa	-	t	Rav	-
+2a:8.3	שְׁמוּאֵל	שמואל	ANp	-	S	Samuel	-
+2a:8.4	בַּר	בר	ANcmsc	-	c	Sohn des	-
+2a:8.5	רַב	רב	ANcmsa	-	t	Rav	-
+2a:8.6	יִצְחָק	יצחק	ANp	-	g	Isaak	-
+2a:8.7	כִּי	כי	AC	-	D	wenn	-
+2a:8.8	הֲוָה	הוי	AVqp3ms	-	H	er pflegte	-
+2a:8.9	פָּתַח	פתח	AVqp3ms	-	v	zu beginnen	-
+2a:8.10	רֵישׁ	ריש	ANp	-	s	Resch	-
+2a:8.11	לָקִישׁ	לקיש	ANp	-	N	Lakisch	-
+2a:8.12	בְּסוֹטָה	ב/סוטה	AR/Np	-	b	mit dem Traktat Sota	בסוטה nennt das Thema der Eröffnung. Mit אין מזווגין beginnt der hebräische Lehrsatz. Die Verneinung wird durch אלא eingeschränkt.
+2a:8.13	אָמַר	אמר	AVqp3ms	-	v	sagte er	-
+2a:8.14	הָכִי	הכי	AD	-	d	so	-
+2a:8.15	אֵין	אין	HTn	-	m	nicht	בסוטה nennt das Thema der Eröffnung. Mit אין מזווגין beginnt der hebräische Lehrsatz. Die Verneinung wird durch אלא eingeschränkt.
+2a:8.16	מְזַוְּוגִין	זווג	HVprmpa	-	p	man vermählt	בסוטה nennt das Thema der Eröffnung. Mit אין מזווגין beginnt der hebräische Lehrsatz. Die Verneinung wird durch אלא eingeschränkt.
+2a:8.17	לוֹ	ל	HR/Sp3ms	-	i	ihm	-
+2a:8.18	לְאָדָם	ל/אדם	HR/Ncmsa	-	A	einem Menschen	-
+2a:8.19	אִשָּׁה	אשה	HNcfsa	-	o	eine Frau	-
+2a:8.20	אֶלָּא	אלא	HC	-	k	außer	-
+2a:8.21	לְפִי	ל/פה	HR/Ncmsc	-	r	entsprechend	-
+2a:8.22	מַעֲשָׂיו	מעשה	HNcmpc/Sp3ms	-	B	seinen Taten	-
+2a:8.23	שֶׁנֶּאֱמַר	ש/אמר	HTr/VNp3ms	-	q	wie gesagt ist	-
+2a:8.24	כִּי	כי	HC	-	l	denn	-
+2a:8.25	לֹא	לא	HTn	-	m	nicht	-
+2a:8.26	יָנוּחַ	נוח	HVqi3ms	-	p	wird ruhen	-
+2a:8.27	שֵׁבֶט	שבט	HNcmsc	-	c	das Zepter	-
+2a:8.28	הָרֶשַׁע	ה/רשע	HTd/Ncmsa	-	g	des Frevels	-
+2a:8.29	עַל	על	HR	-	r	auf	-
+2a:8.30	גּוֹרַל	גורל	HNcmsc	-	c	dem Los	-
+2a:8.31	הַצַּדִּיקִים״	ה/צדיק	HTd/Aampa	-	g	der Gerechten	-
+2a:8.32	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:8.33	רַבָּה	רבה	ANp	-	S	Rabba	-
+2a:8.34	בַּר	בר	ANcmsc	-	N	bar	-
+2a:8.35	בַּר	בר	ANcmsc	-	N	bar	-
+2a:8.36	חָנָה	חנה	ANp	-	N	Chana	-
+2a:8.37	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:8.38	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+2a:8.39	יוֹחָנָן	יוחנן	HNp	-	S	Jochanan	-
+2a:8.40	וְקָשִׁין	ו/קשה	HC/Aampa	-	y	und schwierig ist es	Das Adjektiv steht im Plural. Das Suffix am Infinitiv bezeichnet die beiden Menschen, die zusammengeführt werden.
+2a:8.41	לְזַוְּוגָן	ל/זווג	HR/Vpc/Sp3mp	-	I	sie zusammenzubringen	Das Adjektiv steht im Plural. Das Suffix am Infinitiv bezeichnet die beiden Menschen, die zusammengeführt werden.
+2a:8.42	כִּקְרִיעַת	כ/קריעה	HR/Ncfsc	-	Vergleich	wie die Spaltung	-
+2a:8.43	יַם	ים	HNcmsc	-	c	des Meeres	-
+2a:8.44	סוּף	סוף	HNcmsa	-	g	von Schilf	-
+2a:8.45	שֶׁנֶּאֱמַר	ש/אמר	HTr/VNp3ms	-	q	wie gesagt ist	-
+2a:8.46	אֱלֹהִים	אלהים	HNcmpa	-	s	Gott	-
+2a:8.47	מוֹשִׁיב	ישב	HVhrmsa	-	p	lässt wohnen	-
+2a:8.48	יְחִידִים	יחיד	HAampa	-	o	Einsame	-
+2a:8.49	בַּיְתָה	בית	HNcmsa/Sd	-	R	im Haus	ביתה hat eine Richtungsendung. בכושרות in Ps 68,7 ist schwierig. „Zu glücklicher Zeit“ ist eine mögliche Deutung.
+2a:8.50	מוֹצִיא	יצא	HVhrmsa	-	p	führt heraus	-
+2a:8.51	אֲסִירִים	אסיר	HNcmpa	-	o	Gefangene	-
+2a:8.52	בַּכּוֹשָׁרוֹת״	ב/כושרה	HRd/Ncfpa	-	d	zu glücklicher Zeit	ביתה hat eine Richtungsendung. בכושרות in Ps 68,7 ist schwierig. „Zu glücklicher Zeit“ ist eine mögliche Deutung.
+2a:9.1	אִינִי	איני	ATi	-	f	ist es so	-
+2a:9.2	וְהָא	ו/הא	AC/T	-	j	aber doch	-
+2a:9.3	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:9.4	רַב	רב	ANcmsa	-	t	Rav	-
+2a:9.5	יְהוּדָה	יהודה	ANp	-	S	Jehuda	-
+2a:9.6	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:9.7	רַב	רב	ANp	-	S	Rav	-
+2a:9.8	אַרְבָּעִים	ארבעים	HAcbpa	-	z	vierzig	-
+2a:9.9	יוֹם	יום	HNcmsa	-	D	Tage	-
+2a:9.10	קוֹדֶם	קודם	HR	-	r	vor	-
+2a:9.11	יְצִירַת	יצירה	HNcfsc	-	c	der Bildung	-
+2a:9.12	הַוָּלָד	ה/ולד	HTd/Ncmsa	-	g	des Kindes	-
+2a:9.13	בַּת	בת	HNcfsc	-	c	eine Tochter der	בת קול bezeichnet eine Himmelsstimme. Beim zweiten בת geht es um die Tochter eines Menschen.
+2a:9.14	קוֹל	קול	HNcmsa	-	g	Stimme	בת קול bezeichnet eine Himmelsstimme. Beim zweiten בת geht es um die Tochter eines Menschen.
+2a:9.15	יוֹצֵאת	יצא	HVqrfsa	-	p	geht aus	-
+2a:9.16	וְאוֹמֶרֶת	ו/אמר	HC/Vqrfsa	-	v	und spricht	-
+2a:9.17	בַּת	בת	HNcfsc	-	c	die Tochter	בת קול bezeichnet eine Himmelsstimme. Beim zweiten בת geht es um die Tochter eines Menschen.
+2a:9.18	פְּלוֹנִי	פלוני	HNcmsa	-	g	eines bestimmten Mannes	-
+2a:9.19	לִפְלוֹנִי	ל/פלוני	HR/Ncmsa	-	y	für den und den	-
+2a:9.20	בֵּית	בית	HNcmsc	-	c	das Haus	-
+2a:9.21	פְּלוֹנִי	פלוני	HNcmsa	-	g	eines bestimmten Mannes	-
+2a:9.22	לִפְלוֹנִי	ל/פלוני	HR/Ncmsa	-	y	für den und den	-
+2a:9.23	שְׂדֵה	שדה	HNcmsc	-	c	das Feld	-
+2a:9.24	פְלוֹנִי	פלוני	HNcmsa	-	g	eines bestimmten Mannes	-
+2a:9.25	לִפְלוֹנִי	ל/פלוני	HR/Ncmsa	-	y	für den und den	-
+2a:9.26	לָא	לא	ATn	-	m	kein	-
+2a:9.27	קַשְׁיָא	קשי	AAafsa	-	y	Widerspruch	-
+2a:9.28	הָא	הא	APdxfs	-	h	dies	-
+2a:9.29	בְּזוּג	ב/זוג	AR/Ncmsa	-	b	bei der Verbindung	Die Antwort unterscheidet die erste und die zweite Verbindung eines Paares.
+2a:9.30	רִאשׁוֹן	ראשון	HAomsa	-	a	ersten	-
+2a:9.31	הָא	הא	APdxfs	-	h	jenes	-
+2a:9.32	בְּזוּג	ב/זוג	AR/Ncmsa	-	b	bei der Verbindung	Die Antwort unterscheidet die erste und die zweite Verbindung eines Paares.
+2a:9.33	שֵׁנִי	שני	HAomsa	-	a	zweiten	-
+2a:10.9	וְכוּ׳	ו/כולי	AC/Ncmsc	-	q	und so weiter	-
+2a:10.10	עַד	עד	AR	-	r	bis	עַד ist die Präposition in עד כאן. עֵד bezeichnet den Zeugen. Strittig ist der Nachweis von קינוי und סתירה.
+2a:10.11	כָּאן	כאן	AD	-	B	hierher	-
+2a:10.12	לָא	לא	ATn	-	m	nicht	-
+2a:10.13	פְּלִיגִי	פלג	AVqrmpa	-	p	sie streiten	-
+2a:10.14	אֶלָּא	אלא	AC	-	k	außer	-
+2a:10.15	בְּקִינּוּי	ב/קינוי	HR/Ncmsa	-	b	über die Verwarnung	-
+2a:10.16	וּסְתִירָה	ו/סתירה	HC/Ncfsa	-	b	und das Alleinsein mit einem anderen Mann	-
+2a:10.17	אֲבָל	אבל	HC	-	k	aber	-
+2a:10.18	בְּטוּמְאָה	ב/טומאה	HR/Ncfsa	-	b	beim Nachweis der Verunreinigung	-
+2a:10.19	עֵד	עד	HNcmsa	-	s	Zeuge	עַד ist die Präposition in עד כאן. עֵד bezeichnet den Zeugen. Strittig ist der Nachweis von קינוי und סתירה.
+2a:10.20	אֶחָד	אחד	HAcmsa	-	z	ein einziger	-
+2a:10.21	מְהֵימַן	הימן	AVhrmsa	-	y	ist glaubwürdig	-
+2a:11.1	וּתְנַן	ו/תני	AC/Vqp1cp	-	q	und wir haben gelernt	-
+2a:11.2	נָמֵי	נמי	AD	-	d	auch	-
+2a:12.1	מִדְּאוֹרָיְיתָא	מן/ד/אורייתא	AR/Tr/Ncfsd	-	b	aus der Tora	-
+2a:12.2	מְנָלַן	מן/ל	AR/R/Sp1cp	-	f	woher wissen wir	-
+2a:12.3	דִּמְהֵימַן	ד/הימן	ATr/Vhrmsa	-	p	dass glaubwürdig ist	-
+2a:12.4	עֵד	עד	HNcmsa	-	s	Zeuge	-
+2a:12.5	אֶחָד	אחד	HAcmsa	-	z	ein einzelner	-
+2a:12.6	דְּתָנוּ	ד/תני	ATr/Vqp3mp	-	q	denn es lehrten	-
+2a:12.7	רַבָּנַן	רבנן	ANcmpa	-	S	die Weisen	-
+2a:12.8	וְעֵד	ו/עד	HC/Ncmsa	-	s	und ein Zeuge	Im Zitat Num 5,13 verneint אין das Vorhandensein eines Zeugen. Die Baraita bezieht den Singular auf die übliche Zweizahl.
+2a:12.9	אֵין	אין	HTn	-	p	ist nicht vorhanden	Im Zitat Num 5,13 verneint אין das Vorhandensein eines Zeugen. Die Baraita bezieht den Singular auf die übliche Zweizahl.
+2a:12.10	בָּהּ״	ב	HR/Sp3fs	-	b	gegen sie	-
+2a:12.11	בִּשְׁנַיִם	ב/שנים	HR/Acmpa	-	b	von zweien	Im Zitat Num 5,13 verneint אין das Vorhandensein eines Zeugen. Die Baraita bezieht den Singular auf die übliche Zweizahl.
+2a:12.12	הַכָּתוּב	ה/כתוב	HTd/Ncmsa	-	s	die Schrift	-
+2a:12.13	מְדַבֵּר	דבר	HVprmsa	-	v	spricht	-
+2a:13.1	אוֹ	או	HC	-	k	oder	-
+2a:13.2	אֵינוֹ	אין	HTn/Sp3ms	-	m	ist es nicht	-
+2a:13.3	אֶלָּא	אלא	HC	-	k	vielmehr	-
+2a:13.4	אֲפִילּוּ	אפילו	HD	-	d	sogar	-
+2a:13.5	בְּאֶחָד	ב/אחד	HR/Acmsa	-	b	von einem	-
+2a:13.6	תַּלְמוּד	תלמוד	HNcmsa	-	q	die Schrift lehrt	-
+2a:13.7	לוֹמַר	ל/אמר	HR/Vqc	-	I	zu sagen	-
+2a:13.8	לֹא	לא	HTn	-	m	nicht	-
+2a:13.9	יָקוּם	קום	HVqi3ms	-	p	soll auftreten	-
+2a:13.10	עֵד	עד	HNcmsa	-	s	ein Zeuge	In Dtn 19,15 ist אחד ausdrücklich hinzugesetzt. Die Folgerung dazu wird auf 2b entfaltet.
+2a:13.11	אֶחָד	אחד	HAcmsa	-	z	allein	In Dtn 19,15 ist אחד ausdrücklich hinzugesetzt. Die Folgerung dazu wird auf 2b entfaltet.
+2a:13.12	בְּאִישׁ״	ב/איש	HR/Ncmsa	-	b	gegen jemanden	-
+8a:8.1	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	denn wir haben gelernt	דתנן leitet eine Aufzählung ein. Eine genaue Entsprechung in der eingebetteten Mischna ist unklar. Der Abschnitt bleibt in der Analyse.
+9a:8.4	שָׁלֹשׁ	שלוש	HAcfsa	-	z	drei	In der Vorlage steht ה isoliert zwischen שלש und כוסות. Die Funktion ist unsicher. Der Code für den Artikel ist behelfsmäßig, da der Fortgang mit אחת feminin zählt.
+9a:8.5	ה	ה	HTd	-	U	abgetrenntes He	In der Vorlage steht ה isoliert zwischen שלש und כוסות. Die Funktion ist unsicher. Der Code für den Artikel ist behelfsmäßig, da der Fortgang mit אחת feminin zählt.
+9a:8.6	כּוֹסוֹת	כוס	HNcfpa	-	s	Becher	In der Vorlage steht ה isoliert zwischen שלש und כוסות. Die Funktion ist unsicher. Der Code für den Artikel ist behelfsmäßig, da der Fortgang mit אחת feminin zählt.
+12b:9.27	בַּעַל	בעל	HNcmsc	-	c	Träger eines	-
+12b:9.28	מוּם	מום	HNcmsa	-	g	Makels	-
+17a:12.1	הֵי	הא	ANcfsa	-	q	der Buchstabe He	Die Auslegung bespricht das He beim erweiternden und beim einschränkenden Ausdruck. Die isolierten Zeichen ה und ד bleiben erhalten. Ihre genaue Abgrenzung ist unsicher.
+17a:12.2	דְּגַבֵּי	ד/גבי	ATr/R	-	r	der bei	-
+17a:12.3	ה	ה	HTd	-	q	He	Die Auslegung bespricht das He beim erweiternden und beim einschränkenden Ausdruck. Die isolierten Zeichen ה und ד bleiben erhalten. Ihre genaue Abgrenzung ist unsicher.
+17a:12.4	ד	ד	ATr	-	l	der	Die Auslegung bespricht das He beim erweiternden und beim einschränkenden Ausdruck. Die isolierten Zeichen ה und ד bleiben erhalten. Ihre genaue Abgrenzung ist unsicher.
+17a:12.5	רִיבּוּיָא	ריבוי	ANcmsd	-	g	Erweiterung	-
+17a:12.6	רִיבּוּיָא	ריבוי	ANcmsd	-	y	eine Erweiterung	-
+17a:12.7	הִיא	היא	APp3fs	-	K	ist	-
+17a:12.8	הֵי	הא	ANcfsa	-	q	der Buchstabe He	Die Auslegung bespricht das He beim erweiternden und beim einschränkenden Ausdruck. Die isolierten Zeichen ה und ד bleiben erhalten. Ihre genaue Abgrenzung ist unsicher.
+17a:12.9	דְּגַבֵּי	ד/גבי	ATr/R	-	r	der bei	-
+17a:12.10	ה	ה	HTd	-	q	He	Die Auslegung bespricht das He beim erweiternden und beim einschränkenden Ausdruck. Die isolierten Zeichen ה und ד bleiben erhalten. Ihre genaue Abgrenzung ist unsicher.
+17a:12.11	ד	ד	ATr	-	l	der	Die Auslegung bespricht das He beim erweiternden und beim einschränkenden Ausdruck. Die isolierten Zeichen ה und ד bleiben erhalten. Ihre genaue Abgrenzung ist unsicher.
+17a:12.12	מִיעוּטָא	מיעוט	ANcmsd	-	g	Einschränkung	-
+17a:12.13	מִיעוּטָא	מיעוט	ANcmsd	-	y	eine Einschränkung	-
+18a:10.12	מַשְׁבִּיעַנִי	שבע	HVhrmsa	1cs	v	ich beschwöre	משביעני ist hier als משביע אני gelesen. Der Sprecher verpflichtet die angeredete Frau. Die Endung wird deshalb als Subjekt ausgewiesen.
+18a:10.13	עָלַיִךְ	על	HR/Sp2fs	-	b	dich	-
+18a:10.14	שֶׁלֹּא	ש/לא	HTr/Tn	-	m	dass nicht	-
+18a:10.15	נִטְמֵאת	טמא	HVNp2fs	-	p	du dich verunreinigt hast	Die Anrede עליך und ביך zeigt, dass נטמאת in der Eidesformel die zweite Person feminin meint.
+18a:10.16	שֶׁאִם	ש/אם	HTr/C	-	l	dass falls	-
+18a:10.17	נִטְמֵאת	טמא	HVNp2fs	-	p	du dich verunreinigt hast	Die Anrede עליך und ביך zeigt, dass נטמאת in der Eidesformel die zweite Person feminin meint.
+18a:10.18	יָבוֹאוּ	בוא	HVqi3mp	-	p	sie eindringen	-
+18a:10.19	בִּיךְ״	ב	HR/Sp2fs	-	b	in dich	-
+18a:11.12	מַשְׁבִּיעַנִי	שבע	HVhrmsa	1cs	v	ich beschwöre	משביעני ist hier als משביע אני gelesen. Der Sprecher verpflichtet die angeredete Frau. Die Endung wird deshalb als Subjekt ausgewiesen.
+18a:11.13	עָלַיִךְ	על	HR/Sp2fs	-	b	dich	-
+18a:11.14	שֶׁאִם	ש/אם	HTr/C	-	l	dass falls	-
+18a:11.15	נִטְמֵאת	טמא	HVNp2fs	-	p	du dich verunreinigt hast	Die Anrede עליך und ביך zeigt, dass נטמאת in der Eidesformel die zweite Person feminin meint.
+18a:11.16	יָבוֹאוּ	בוא	HVqi3mp	-	p	sie eindringen	-
+18a:11.17	בִּיךְ״	ב	HR/Sp2fs	-	b	in dich	-
+18a:12.12	מַשְׁבִּיעַנִי	שבע	HVhrmsa	1cs	v	ich beschwöre	משביעני ist hier als משביע אני gelesen. Der Sprecher verpflichtet die angeredete Frau. Die Endung wird deshalb als Subjekt ausgewiesen.
+18a:12.13	עָלַיִךְ	על	HR/Sp2fs	-	b	dich	-
+18a:12.14	שֶׁלֹּא	ש/לא	HTr/Tn	-	m	dass nicht	-
+18a:12.15	נִטְמֵאת	טמא	HVNp2fs	-	p	du dich verunreinigt hast	Die Anrede עליך und ביך zeigt, dass נטמאת in der Eidesformel die zweite Person feminin meint.
+18a:12.16	וְאִם	ו/אם	HC/C	-	l	und wenn	-
+18a:12.17	נִטְמֵאת	טמא	HVNp2fs	-	p	du dich verunreinigt hast	Die Anrede עליך und ביך zeigt, dass נטמאת in der Eidesformel die zweite Person feminin meint.
+18a:12.18	יָבוֹאוּ	בוא	HVqi3mp	-	p	sie eindringen	-
+18a:12.19	בִּיךְ״	ב	HR/Sp2fs	-	b	in dich	-
+19b:13.28	דְּמַחֲקִי	ד/מחק	ATr/Vqrmpa	-	p	die tilgen	-
+19b:13.29	מָצְיָ	מצי	AVqrfsa	-	H	sie kann	מציא ist auf zwei Positionen verteilt. א hat keine eigene Satzfunktion. הדרה בה meint hier den Widerruf, vgl. die Verneinung am Ende des Segments.
+19b:13.30	א	א	AT	-	U	Wortende von מציא	מציא ist auf zwei Positionen verteilt. א hat keine eigene Satzfunktion. הדרה בה meint hier den Widerruf, vgl. die Verneinung am Ende des Segments.
+19b:13.31	הָדְרָא	הדר	AVqrfsa	-	p	sie kommt zurück	מציא ist auf zwei Positionen verteilt. א hat keine eigene Satzfunktion. הדרה בה meint hier den Widerruf, vgl. die Verneinung am Ende des Segments.
+19b:13.32	בָּהּ	ב	AR/Sp3fs	-	b	darauf	-
+21b:6.14	בַּעַל	בעל	HNcmsc	-	c	Beteiligter an einem	-
+21b:6.15	דִּין	דין	HNcmsa	-	g	Rechtsstreit	-
+24a:10.2	מִישְׁתָּא	שתי	AVqc	-	I	was das Trinken betrifft	Der Infinitiv קנויי betont wie מישתא die nachfolgende Handlung. Das abgetrennte י ist sein letzter Buchstabe. Die Verwarnung bleibt möglich, auch wenn die Frau nicht trinkt.
+24a:10.3	הוּא	הוא	APp3ms	-	K	ist es	-
+24a:10.4	דְּלָא	ד/לא	ATr/Tn	-	m	dass nicht	-
+24a:10.5	שָׁתְיָיא	שתי	AVqrfsa	-	p	sie trinkt	-
+24a:10.6	הָא	הא	AT	-	h	daraus folgt	-
+24a:10.7	קַנּוֹיֵ	קני	AVpc	-	I	was die Verwarnung betrifft	Der Infinitiv קנויי betont wie מישתא die nachfolgende Handlung. Das abgetrennte י ist sein letzter Buchstabe. Die Verwarnung bleibt möglich, auch wenn die Frau nicht trinkt.
+24a:10.8	י	י	AT	-	U	Wortende von קנויי	Der Infinitiv קנויי betont wie מישתא die nachfolgende Handlung. Das abgetrennte י ist sein letzter Buchstabe. Die Verwarnung bleibt möglich, auch wenn die Frau nicht trinkt.
+24a:10.9	מְקַנֵּי	קני	AVprmsa	-	p	er verwarnt	Der Infinitiv קנויי betont wie מישתא die nachfolgende Handlung. Das abgetrennte י ist sein letzter Buchstabe. Die Verwarnung bleibt möglich, auch wenn die Frau nicht trinkt.
+24a:10.10	לַהּ	ל	AR/Sp3fs	-	i	sie	-
+24a:10.11	מְנָא	מן	AR	-	f	woher	-
+24a:10.12	הָנֵי	הני	APdxcp	-	h	diese	-
+24a:10.13	מִילֵּי	מלה	ANcfpa	-	s	Aussagen	-
+24a:10.14	דְּתָנוּ	ד/תני	ATr/Vqp3mp	-	q	denn es lehrten	-
+24a:10.15	רַבָּנַן	רבנן	ANcmpa	-	S	die Weisen	-
+24b:2.28	שְׁכִיבַת	שכיבה	HNcfsc	-	c	Beischlaf des	-
+24b:2.29	בַּעַל	בעל	HNcmsa	-	g	Ehemanns	-
+24b:2.30	לַבּוֹעֵל	ל/בעל	HRd/Vqrmsa	-	b	dem des anderen Mannes	-
+25a:10.7	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+25a:11.21	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+25a:12.1	אִיבַּעְיָא	בעי	AVtp3fs	-	p	es wurde gefragt	-
+25a:12.2	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	-
+25a:12.3	בַּעַל	בעל	HNcmsa	-	Thema	ein Ehemann	בעל ist der Ehemann, der die Verwarnung zurücknimmt. Das erste קינויו folgt auf על. Das zweite ist Subjekt der Frage nach ihrer Wirksamkeit.
+25a:12.4	שֶׁמָּחַל	ש/מחל	HTr/Vqp3ms	-	p	der verzichtet	-
+25a:12.5	עַל	על	HR	-	r	auf	-
+25a:12.6	קִינּוּיוֹ	קינוי	HNcmsc/Sp3ms	-	B	seine Verwarnung	בעל ist der Ehemann, der die Verwarnung zurücknimmt. Das erste קינויו folgt auf על. Das zweite ist Subjekt der Frage nach ihrer Wirksamkeit.
+25a:12.7	קִינּוּיוֹ	קינוי	HNcmsc/Sp3ms	-	s	seine Verwarnung	בעל ist der Ehemann, der die Verwarnung zurücknimmt. Das erste קינויו folgt auf על. Das zweite ist Subjekt der Frage nach ihrer Wirksamkeit.
+25a:12.8	מָחוּל	מחל	HVqsmsa	-	y	ist aufgehoben	-
+25a:12.9	אוֹ	או	HC	-	k	oder	-
+25a:12.10	אֵינוֹ	אין	HTn/Sp3ms	-	m	ist sie nicht	-
+25a:12.11	מָחוּל	מחל	HVqsmsa	-	y	aufgehoben	-
+25a:12.12	מִי	מי	ATi	-	f	etwa	-
+25a:12.13	אָמְרִינַן	אמר	AVqrmpa	1cp	v	sagen wir	-
+25a:12.14	בְּקִינּוּי	ב/קינוי	HR/Ncmsa	-	b	von der Verwarnung	-
+25a:12.15	דְּבַעַל	ד/בעל	ATr/Ncmsa	-	g	des Ehemanns	-
+25a:12.16	תְּלָא	תלי	AVqp3ms	-	p	machte abhängig	-
+25a:12.17	רַחֲמָנָא	רחמנא	ANcmsd	-	s	der Barmherzige	-
+25a:12.18	וּבַעַל	ו/בעל	AC/Ncmsa	-	s	und der Ehemann	בעל ist der Ehemann, der die Verwarnung zurücknimmt. Das erste קינויו folgt auf על. Das zweite ist Subjekt der Frage nach ihrer Wirksamkeit.
+25a:12.19	הָא	הא	AT	-	h	doch	-
+25a:12.20	מָחֵיל	מחל	AVqrmsa	-	p	verzichtet	-
+25a:12.21	לֵיהּ	ל	AR/Sp3ms	-	b	darauf	-
+25a:12.22	לְקִינּוּיוֹ	ל/קינוי	AR/Ncmsc/Sp3ms	-	A	auf seine Verwarnung	-
+25a:12.23	אוֹ	או	AC	-	k	oder	-
+25a:12.24	דִלְמָא	דילמא	AD	-	f	vielleicht	-
+25a:12.25	כֵּיוָן	כיון	AC	-	l	sobald	-
+25a:12.26	דְּקַנִּי	ד/קני	ATr/Vpp3ms	-	p	er verwarnt hat	-
+25a:12.27	לַיהּ	ל	AR/Sp3ms	-	i	ihn	Die Punktierung לַיהּ ist auffällig. Der Bezug des Suffixes ist unsicher. Inhaltlich geht es um die zuvor ausgesprochene Verwarnung.
+25a:12.28	מֵעִיקָּרָא	מן/עיקר	AR/Ncmsd	-	D	zu Beginn	-
+25a:12.29	לָא	לא	ATn	-	m	nicht	-
+25a:12.30	מָצֵי	מצי	AVqrmsa	-	H	kann er	-
+25a:12.31	מָחֵיל	מחל	AVqrmsa	-	p	verzichten	-
+25a:12.32	לֵיהּ	ל	AR/Sp3ms	-	b	darauf	-
+25a:13.20	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+25a:13.29	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+25a:14.14	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+25a:16.13	בַּעַל	בעל	HNcmsa	-	Thema	ein Ehemann	-
+25a:17.21	בַּעַל	בעל	HNcmsa	-	Thema	ein Ehemann	-
+26a:14.11	בַּדְקוּהָ	בדק	AVqp3mp/Sp3fs	-	p	sie prüften sie	-
+26a:14.12	מַיָּא	מים	ANcmpd	-	s	die Wasser	-
+26a:14.13	כִּי	כי	AR	-	r	nach	-
+26a:14.14	אוֹרְחַיְה	אורח	ANcmsc/Sp3mp	-	B	ihrer üblichen Weise	Das ו gehört zum Suffix der dritten Person Plural und verweist auf מיא. Die Vorlage trennt es ab. Der Wortartcode des Fragments ist behelfsmäßig.
+26a:14.15	וּ	ו	AT	-	U	Wortende von אורחייהו	Das ו gehört zum Suffix der dritten Person Plural und verweist auf מיא. Die Vorlage trennt es ab. Der Wortartcode des Fragments ist behelfsmäßig.
+27b:15.6	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+28a:3.9	סֵיפָא	סיפא	ANcfsd	-	Thema	der Schlussteil	-
+28a:3.10	אַיְּידֵי	איידי	AC	-	l	weil	-
+28a:3.11	דִּתְנָא	ד/תני	ATr/Vqp3ms	-	v	er lehrte	-
+28a:3.12	בַּעַל״	בעל	HNcmsa	-	q	„Ehemann“	Die Gemara erläutert die Wortwahl selbst. בעל ist ein Substantiv, בועל ein substantiviertes aktives Partizip derselben Wurzel.
+28a:3.13	תְּנָא	תני	AVqp3ms	-	v	lehrte er	-
+28a:3.14	בּוֹעֵל״	בעל	HVqrmsa	-	q	„der mit ihr verkehrt“	Die Gemara erläutert die Wortwahl selbst. בעל ist ein Substantiv, בועל ein substantiviertes aktives Partizip derselben Wurzel.
+29a:5.8	בַּעַל	בעל	HNcmsa	-	s	der Ehemann	-
+29a:5.9	וּבוֹעֵל	ו/בעל	HC/Vqrmsa	-	s	und der Mann, der mit ihr verkehrt	-
+35a:7.31	בַּעַל	בעל	HNcmsc	-	c	der Herr	-
+35a:7.32	הַבַּיִת	ה/בית	HTd/Ncmsa	-	g	des Hauses	-
+38b:11.19	בַּעַל	בעל	HNcmsc	-	c	Träger von	-
+38b:11.20	כָּנָף״	כנף	HNcfsa	-	g	Flügeln	-
+42a:1.6	בַּעַל	בעל	HNcmsc	-	c	Inhaber eines	In Jer 37,13 bezeichnet בעל פקדת den Wachhabenden am Tor.
+42a:1.7	פְּקִדֻת	פקודה	HNcfsa	-	g	Aufsichtsamts	-
+46a:6.24	מוּם	מום	HNcmsa	-	s	ein Makel	-
+46a:6.25	פּוֹסֵל	פסל	HVqrmsa	-	p	macht untauglich	-
+46a:6.26	בָּהּ	ב	HR/Sp3fs	-	b	sie	-
+46a:6.27	עֲבוֹדָה	עבודה	HNcfsa	-	s	Arbeit	-
+46a:6.28	פּוֹסֶלֶת	פסל	HVqrfsa	-	p	macht untauglich	-
+46a:6.29	בָּהּ	ב	HR/Sp3fs	-	b	sie	-
+46a:6.30	קֳדָשִׁים	קודש	HNcmpa	-	Thema	Opfergaben	-
+46a:6.31	שֶׁמּוּם	ש/מום	HTr/Ncmsa	-	s	die ein Makel	-
+46a:6.32	פּוֹסֵל	פסל	HVqrmsa	-	p	untauglich macht	Nach dem maskulinen מום steht פוסל, danach ein isoliertes ת. Die Zuordnung ist unsicher. Bei עבודה steht zweimal das vollständige feminine פוסלת.
+46a:6.33	ת	ת	HT	-	U	isoliertes Taw	Nach dem maskulinen מום steht פוסל, danach ein isoliertes ת. Die Zuordnung ist unsicher. Bei עבודה steht zweimal das vollständige feminine פוסלת.
+46a:6.34	בָּהֶן	ב	HR/Sp3fp	-	b	sie	-
+46a:6.35	אֵינוֹ	אין	HTn/Sp3ms	-	m	ist es nicht	-
+46a:6.36	דִּין	דין	HNcmsa	-	y	folgerichtig	-
+46a:6.37	שֶׁעֲבוֹדָה	ש/עבודה	HTr/Ncfsa	-	s	dass Arbeit	-
+46a:6.38	פּוֹסֶלֶת	פסל	HVqrfsa	-	p	untauglich macht	Nach dem maskulinen מום steht פוסל, danach ein isoliertes ת. Die Zuordnung ist unsicher. Bei עבודה steht zweimal das vollständige feminine פוסלת.
+46a:6.39	בָּהֶן	ב	HR/Sp3fp	-	b	sie	-
+49b:4.2	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+49b:4.3	רַב	רב	ANp	-	S	Rav	-
+49b:4.4	לֹא	לא	HTn	-	m	nicht	-
+49b:4.5	שָׁנוּ	שנה	HVqp3cp	-	v	sie lehrten	-
+49b:4.6	אֶלָּא	אלא	HC	-	k	außer	-
+49b:4.7	שֶׁל	של	HR	-	r	aus	Der Gegenstand, der Kranz des Bräutigams, bleibt unausgesprochen. של führt das Material ein.
+49b:4.8	מֶלַח	מלח	HNcmsa	-	B	Salz	-
+49b:4.9	וְגׇפְרִית	ו/גפרית	HC/Ncfsa	-	B	und Schwefel	-
+49b:4.10	אֲבָל	אבל	HC	-	k	aber	-
+49b:4.11	שֶׁל	של	HR	-	r	aus	Der Gegenstand, der Kranz des Bräutigams, bleibt unausgesprochen. של führt das Material ein.
+49b:4.12	הֲדַס	הדס	HNcmsa	-	B	Myrte	-
+49b:4.13	וְשֶׁל	ו/של	HC/R	-	r	und aus	-
+49b:4.14	וֶורֶד	ורד	HNcmsa	-	B	Rosen	-
+49b:4.15	מוּתָּר	נתר	HVHrmsa	-	y	ist erlaubt	-
+49b:4.16	וּשְׁמוּאֵל	ו/שמואל	HC/Np	-	S	und Samuel	-
+49b:4.17	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+49b:4.18	אַף	אף	HD	-	d	auch	-
+49b:4.19	שֶׁל	של	HR	-	r	aus	-
+49b:4.20	הֲדַס	הדס	HNcmsa	-	B	Myrte	-
+49b:4.21	וְשֶׁל	ו/של	HC/R	-	r	und aus	-
+49b:4.22	וֶורֶד	ורד	HNcmsa	-	B	Rosen	-
+49b:4.23	אָסוּר	אסר	HVqsmsa	-	y	ist verboten	-
+49b:4.24	שֶׁל	של	HR	-	r	aus	Der Gegenstand, der Kranz des Bräutigams, bleibt unausgesprochen. של führt das Material ein.
+49b:4.25	קָנִים	קנה	HNcmpa	-	B	Schilfrohr	-
+49b:4.26	וְשֶׁל	ו/של	HC/R	-	r	und aus	-
+49b:4.27	חִילָת	חילת	HNcmsa	-	B	Binsen	Die Pflanzenbezeichnung חילת ist unsicher. Jastrow nennt zu Sota 49b unter חילף die Lesart חילת des Drucks. Die Grundform bleibt hier textnah.
+49b:4.28	מוּתָּר	נתר	HVHrmsa	-	y	ist erlaubt	-
+49b:4.29	וְלֵוִי	ו/לוי	HC/Np	-	S	und Levi	-
+49b:4.30	אָמַר	אמר	HVqp3ms	-	v	sagte	-
+49b:4.31	אַף	אף	HD	-	d	auch	-
+49b:4.32	שֶׁל	של	HR	-	r	aus	Der Gegenstand, der Kranz des Bräutigams, bleibt unausgesprochen. של führt das Material ein.
+49b:4.33	קָנִים	קנה	HNcmpa	-	B	Schilfrohr	-
+49b:4.34	וְשֶׁל	ו/של	HC/R	-	r	und aus	-
+49b:4.35	חִילָת	חילת	HNcmsa	-	B	Binsen	Die Pflanzenbezeichnung חילת ist unsicher. Jastrow nennt zu Sota 49b unter חילף die Lesart חילת des Drucks. Die Grundform bleibt hier textnah.
+49b:4.36	אָסוּר	אסר	HVqsmsa	-	y	ist verboten	-
+49b:4.37	וְכֵן	ו/כן	AC/D	-	d	und so	-
+49b:4.38	תָּנֵי	תני	AVqrmsa	-	v	lehrt	-
+49b:4.39	לֵוִי	לוי	ANp	-	S	Levi	-
+49b:4.40	בְּמַתְנִיתֵיהּ	ב/מתניתא	AR/Ncfsc/Sp3ms	-	b	in seiner Überlieferung	-
+49b:4.41	אַף	אף	HD	-	d	auch	-
+49b:4.42	שֶׁל	של	HR	-	r	aus	-
+49b:4.43	קָנִים	קנה	HNcmpa	-	B	Schilfrohr	-
+49b:4.44	וְשֶׁל	ו/של	HC/R	-	r	und aus	-
+49b:4.45	חִילָת	חילת	HNcmsa	-	B	Binsen	Die Pflanzenbezeichnung חילת ist unsicher. Jastrow nennt zu Sota 49b unter חילף die Lesart חילת des Drucks. Die Grundform bleibt hier textnah.
+49b:4.46	אָסוּר	אסר	HVqsmsa	-	y	ist verboten	-
+49b:5.3	מַאי	מאי	APi	-	f	was ist	-
+49b:5.4	אִירוּס״	אירוס	HNcmsa	-	s	das Instrument Erus	אירוס bezeichnet hier ein Instrument. Jastrow unterscheidet zu Sota 49b טבלא mit einer Öffnung und טנבורא, das Tamburin. Die genaue Bauart ist unklar.
+49b:5.5	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+49b:5.6	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+49b:5.7	אֶלְעָזָר	אלעזר	HNp	-	S	Eleasar	-
+49b:5.8	טַבְלָא	טבלא	ANcfsd	-	y	ein Schlaginstrument	אירוס bezeichnet hier ein Instrument. Jastrow unterscheidet zu Sota 49b טבלא mit einer Öffnung und טנבורא, das Tamburin. Die genaue Bauart ist unklar.
+49b:5.9	דְּחַד	ד/חד	ATr/Acmsa	-	a	mit einer	-
+49b:5.10	פּוּמָּא	פום	ANcmsd	-	g	Öffnung	-
+49b:5.11	רַבָּה	רבה	ANp	-	s	Rabba	-
+49b:5.12	בַּר	בר	ANcmsc	-	c	Sohn des	-
+49b:5.13	רַב	רב	ANcmsa	-	t	Rav	-
+49b:5.14	הוּנָא	הונא	ANp	-	g	Huna	-
+49b:5.15	עֲבַד	עבד	AVqp3ms	-	p	machte	-
+49b:5.16	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+49b:5.17	לִבְרֵיהּ	ל/בר	AR/Ncmsc/Sp3ms	-	A	seinem Sohn	-
+49b:5.18	טַנְבּוּרָא	טנבורא	ANcmsd	-	o	ein Tamburin	אירוס bezeichnet hier ein Instrument. Jastrow unterscheidet zu Sota 49b טבלא mit einer Öffnung und טנבורא, das Tamburin. Die genaue Bauart ist unklar.
+49b:5.19	אֲתָא	אתא	AVqp3ms	-	p	kam	-
+49b:5.20	אֲבוּהּ	אב	ANcmsc/Sp3ms	-	s	sein Vater	-
+49b:5.21	תַּבְרֵיהּ	תבר	AVqp3ms/Sp3ms	-	p	er zerbrach es	-
+49b:5.22	אֲמַר	אמר	AVqp3ms	-	v	er sagte	-
+49b:5.23	לֵיהּ	ל	AR/Sp3ms	-	i	zu ihm	-
+49b:5.24	מִיחַלַּף	חלף	AVtrmsa	-	p	es wird verwechselt	-
+49b:5.25	בְּטַבְלָא	ב/טבלא	AR/Ncfsd	-	b	mit dem Schlaginstrument	-
+49b:5.26	דְּחַד	ד/חד	ATr/Acmsa	-	a	mit einer	-
+49b:5.27	פּוּמָּא	פום	ANcmsd	-	g	Öffnung	-
+49b:5.28	זִיל	אזל	AVqv2ms	-	p	geh	-
+49b:5.29	עֲבֵיד	עבד	AVqv2ms	-	p	mach	-
+49b:5.30	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+49b:5.31	אַפּוּמָּא	על/פום	AR/Ncmsd	-	R	auf der Öffnung	-
+49b:5.32	דְחַצְבָּא	ד/חצבא	ATr/Ncmsd	-	g	eines Krugs	-
+49b:5.33	אוֹ	או	AC	-	k	oder	-
+49b:5.34	אַפּוּמָּא	על/פום	AR/Ncmsd	-	R	auf der Öffnung	-
+49b:5.35	דִקְפִיזָא	ד/קפיזא	ATr/Ncmsd	-	g	eines Maßgefäßes	-
+49b:6.8	וְכוּ׳	ו/כולי	AC/Ncmsc	-	q	und so weiter	-
+49b:6.9	מַאי	מאי	APi	-	f	was bedeutet	-
+49b:6.12	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+49b:6.13	רַבָּה	רבה	ANp	-	S	Rabba	-
+49b:6.14	בַּר	בר	ANcmsc	-	N	bar	-
+49b:6.15	בַּר	בר	ANcmsc	-	N	bar	-
+49b:6.16	חָנָה	חנה	ANp	-	N	Chana	-
+49b:6.17	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+49b:6.18	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+49b:6.19	יוֹחָנָן	יוחנן	HNp	-	S	Jochanan	-
+49b:6.20	עִיר	עיר	HNcfsa	-	y	eine Stadt	עיר של זהב ist ein Kopfschmuck mit einem Stadtbild. Die zweite Erklärung steht in der Baraita.
+49b:6.21	שֶׁל	של	HR	-	r	aus	-
+49b:6.22	זָהָב	זהב	HNcmsa	-	B	Gold	-
+49b:6.23	תַּנְיָא	תני	AVqsfsa	-	q	es wird gelehrt	-
+49b:6.24	נָמֵי	נמי	AD	-	d	auch	-
+49b:6.25	הָכִי	הכי	AD	-	d	so	-
+49b:6.26	אֵיזֶהוּ	אי/זה/הוא	HTi/Pdxms/Pp3ms	-	f	was sind	-
+49b:6.27	עַטְרוֹת	עטרה	HNcfpc	-	c	die Kränze	-
+49b:6.28	כַּלּוֹת	כלה	HNcfpa	-	g	der Bräute	-
+49b:6.29	עִיר	עיר	HNcfsa	-	y	eine Stadt	עיר של זהב ist ein Kopfschmuck mit einem Stadtbild. Die zweite Erklärung steht in der Baraita.
+49b:6.30	שֶׁל	של	HR	-	r	aus	-
+49b:6.31	זָהָב	זהב	HNcmsa	-	B	Gold	-
+49b:6.32	אֲבָל	אבל	HC	-	k	aber	-
+49b:6.33	עוֹשֶׂה	עשה	HVqrfsa	-	p	sie macht	-
+49b:6.34	אוֹתָהּ	את	HTo/Sp3fs	-	o	sie	-
+49b:6.35	כִּיפָּה	כיפה	HNcfsa	-	e	als Haube	-
+49b:6.36	שֶׁל	של	HR	-	r	aus	-
+49b:6.37	מֵילָת	מילת	HNcfsa	-	B	feiner Wolle	-
+49b:7.1	תָּנָא	תני	AVqp3ms	-	q	er lehrte	-
+49b:7.2	אַף	אף	HD	-	d	auch	-
+49b:7.3	עַל	על	HR	-	r	gegen	-
+49b:7.4	חוּפַּת	חופה	HNcfsc	-	c	den Baldachin	-
+49b:7.5	חֲתָנִים	חתן	HNcmpa	-	g	der Bräutigame	-
+49b:7.6	גָּזְרוּ	גזר	HVqp3cp	-	p	sie erließen ein Verbot	-
+49b:7.7	מַאי	מאי	APi	-	f	was ist	-
+49b:7.8	חוּפַּת	חופה	HNcfsc	-	c	der Baldachin	-
+49b:7.9	חֲתָנִים״	חתן	HNcmpa	-	g	der Bräutigame	-
+49b:7.10	זְהוֹרִיֹּת	זהורית	HNcfpa	-	y	Scharlachstoffe	Die Konsonanten זהורית sind hier pluralisch vokalisiert. Dazu passt das folgende המוזהבות. Vgl. Jastrow unter זהורית.
+49b:7.11	הַמּוּזְהָבוֹת	ה/זהב	HTd/VHrfpa	-	a	mit Gold verziert	-
+49b:7.12	תַּנְיָא	תני	AVqsfsa	-	q	es wird gelehrt	-
+49b:7.13	נָמֵי	נמי	AD	-	d	auch	-
+49b:7.14	הָכִי	הכי	AD	-	d	so	-
+49b:7.15	אֵלּוּ	אלה	HPdxcp	-	f	welche	-
+49b:7.16	הֵן	הן	HPp3fp	-	K	sind	-
+49b:7.17	חוּפַּת	חופה	HNcfsc	-	c	die Baldachine	-
+49b:7.18	חֲתָנִים	חתן	HNcmpa	-	g	der Bräutigame	-
+49b:7.19	זְהוֹרִיֹּת	זהורית	HNcfpa	-	y	Scharlachstoffe	Die Konsonanten זהורית sind hier pluralisch vokalisiert. Dazu passt das folgende המוזהבות. Vgl. Jastrow unter זהורית.
+49b:7.20	הַמּוּזְהָבוֹת	ה/זהב	HTd/VHrfpa	-	a	mit Gold verziert	-
+49b:7.21	אֲבָל	אבל	HC	-	k	aber	-
+49b:7.22	עוֹשֶׂה	עשה	HVqrmsa	-	p	man macht	-
+49b:7.23	פַּפִּירִית	פפירית	HNcfsa	-	o	ein Papyrusgeflecht	-
+49b:7.24	וְתוֹלֶה	ו/תלה	HC/Vqrmsa	-	p	und hängt auf	-
+49b:7.25	בָּהּ	ב	HR/Sp3fs	-	R	daran	-
+49b:7.26	כֹּל	כל	HNcmsc	-	z	alles	-
+49b:7.27	מַה	מה	HPr	-	o	was	-
+49b:7.28	שֶּׁיִּרְצֶה	ש/רצה	HTr/Vqi3ms	-	p	man möchte	-
+49b:8.6	תָּנוּ	תני	AVqp3mp	-	q	es lehrten	תנו רבנן eröffnet den Bericht. Die Handelnden wechseln zwischen den Belagerten, die Geld hinablassen, und denen, die Opfertiere heraufgeben.
+49b:8.7	רַבָּנַן	רבנן	ANcmpa	-	S	die Weisen	-
+49b:8.8	כְּשֶׁצָּרוּ	כ/ש/צור	HR/Tr/Vqp3cp	-	D	als sie belagerten	-
+49b:8.9	מַלְכֵי	מלך	HNcmpc	-	c	die Könige	-
+49b:8.10	בֵּית	בית	HNcmsc	-	c	des Hauses	-
+49b:8.11	חַשְׁמוֹנַאי	חשמונאי	HNp	-	g	Hasmonai	-
+49b:8.12	זֶה	זה	HPdxms	-	s	der eine	-
+49b:8.13	עַל	על	HR	-	r	gegen	-
+49b:8.14	זֶה	זה	HPdxms	-	B	den anderen	-
+49b:8.15	הָיָה	היה	HVqp3ms	-	K	war	-
+49b:8.16	הוּרְקָנוֹס	הורקנוס	HNp	-	s	Hyrkanos	-
+49b:8.17	מִבַּחוּץ	מן/ב/חוץ	HR/R/Ncmsa	-	R	draußen	-
+49b:8.18	וְאַרִיסְטוֹבֻּלוּס	ו/אריסטובולוס	HC/Np	-	s	und Aristobulos	-
+49b:8.19	מִבִּפְנִים	מן/ב/פנים	HR/R/Ncmpa	-	R	drinnen	-
+49b:8.20	בְּכׇל	ב/כל	HR/Ncmsc	-	z	an jedem	-
+49b:8.21	יוֹם	יום	HNcmsa	-	D	Tag	-
+49b:8.22	וָיוֹם	ו/יום	HC/Ncmsa	-	D	und Tag	-
+49b:8.23	הָיוּ	היה	HVqp3cp	-	H	sie pflegten	-
+49b:8.24	מְשַׁלְשְׁלִין	שלשל	HVprmpa	-	p	hinabzulassen	תנו רבנן eröffnet den Bericht. Die Handelnden wechseln zwischen den Belagerten, die Geld hinablassen, und denen, die Opfertiere heraufgeben.
+49b:8.25	דִּינָרִים	דינר	HNcmpa	-	o	Denare	-
+49b:8.26	בְּקוּפָּה	ב/קופה	HR/Ncfsa	-	b	in einem Korb	-
+49b:8.27	וּמַעֲלִין	ו/עלה	HC/Vhrmpa	-	p	und man brachte hinauf	תנו רבנן eröffnet den Bericht. Die Handelnden wechseln zwischen den Belagerten, die Geld hinablassen, und denen, die Opfertiere heraufgeben.
+49b:8.28	לָהֶן	ל	HR/Sp3fp	-	i	für sie	-
+49b:8.29	תְּמִידִים	תמיד	HNcmpa	-	o	tägliche Opfer	-
+49b:9.1	הָיָה	היה	HVqp3ms	-	p	es war	-
+49b:9.2	שָׁם	שם	HD	-	R	dort	-
+49b:9.3	זָקֵן	זקן	HNcmsa	-	s	ein Älterer	-
+49b:9.4	אֶחָד	אחד	HAcmsa	-	a	ein gewisser	-
+49b:9.5	שֶׁהָיָה	ש/היה	HTr/Vqp3ms	-	H	der war	-
+49b:9.6	מַכִּיר	נכר	HVhrmsa	-	p	bewandert	-
+49b:9.7	בְּחׇכְמַת	ב/חכמה	HR/Ncfsc	-	b	in der Bildung	-
+49b:9.8	יְווֹנִית	יוונית	HNcfsa	-	g	der Griechen	-
+49b:9.9	לָעַז	לעז	HVqp3ms	-	v	er sprach fremdsprachig	לעז ist nach der Punktierung ein Verb. אמר führt die anschließende direkte Rede ein.
+49b:9.10	לָהֶם	ל	HR/Sp3mp	-	i	zu ihnen	-
+49b:9.11	בְּחׇכְמַת	ב/חכמה	HR/Ncfsc	-	d	in der gelehrten Rede	-
+49b:9.12	יְווֹנִית	יוונית	HNcfsa	-	g	der Griechen	-
+49b:9.13	אָמַר	אמר	HVqp3ms	-	v	er sagte	לעז ist nach der Punktierung ein Verb. אמר führt die anschließende direkte Rede ein.
+49b:9.14	לָהֶן	ל	HR/Sp3fp	-	i	zu ihnen	-
+49b:9.15	כׇּל	כל	HNcmsc	-	z	die ganze	-
+49b:9.16	זְמַן	זמן	HNcmsa	-	D	Zeit	-
+49b:9.17	שֶׁעוֹסְקִים	ש/עסק	HTr/Vqrmpa	-	p	da sie beschäftigt sind	-
+49b:9.18	בַּעֲבוֹדָה	ב/עבודה	HR/Ncfsa	-	b	mit dem Tempeldienst	-
+49b:9.19	אֵין	אין	HTn	-	m	nicht	-
+49b:9.20	נִמְסָרִין	מסר	HVNrmpa	-	p	werden sie ausgeliefert	-
+49b:9.21	בְּיֶדְכֶם	ב/יד	HR/Ncfsc/Sp2mp	-	b	in eure Hand	-
+49b:9.22	לְמָחָר	ל/מחר	HR/D	-	D	am nächsten Tag	-
+49b:9.23	שִׁלְשְׁלוּ	שלשל	HVpp3cp	-	p	sie ließen hinab	-
+49b:9.24	לָהֶם	ל	HR/Sp3mp	-	i	für sie	-
+49b:9.25	דִּינָרִים	דינר	HNcmpa	-	o	Denare	-
+49b:9.26	בְּקוּפָּה	ב/קופה	HR/Ncfsa	-	b	in einem Korb	-
+49b:9.27	וְהֶעֱלוּ	ו/עלה	HC/Vhp3cp	-	p	und sie brachten hinauf	-
+49b:9.28	לָהֶם	ל	HR/Sp3mp	-	i	für sie	-
+49b:9.29	חֲזִיר	חזיר	HNcmsa	-	o	ein Schwein	-
+49b:9.30	כֵּיוָן	כיון	HC	-	D	sobald	-
+49b:9.31	שֶׁהִגִּיעַ	ש/נגע	HTr/Vhp3ms	-	p	es gelangte	-
+49b:9.32	לַחֲצִי	ל/חצי	HR/Ncmsc	-	b	bis zur Mitte	-
+49b:9.33	חוֹמָה	חומה	HNcfsa	-	g	der Mauer	-
+49b:9.34	נָעַץ	נעץ	HVqp3ms	-	p	es bohrte ein	Das Schwein ist Subjekt von נעץ. Mit dem femininen נזדעזעה wechselt das Subjekt zu ארץ ישראל.
+49b:9.35	צִפׇּרְנָיו	צפורן	HNcfpc/Sp3ms	-	o	seine Klauen	-
+49b:9.36	נִזְדַּעְזְעָה	זעזע	HVtp3fs	-	p	es erbebte	Das Schwein ist Subjekt von נעץ. Mit dem femininen נזדעזעה wechselt das Subjekt zu ארץ ישראל.
+49b:9.37	אֶרֶץ	ארץ	HNcfsc	-	c	das Land	-
+49b:9.38	יִשְׂרָאֵל	ישראל	HNp	-	g	Israel	-
+49b:9.39	אַרְבַּע	ארבע	HAcfsa	-	z	vier	-
+49b:9.40	מֵאוֹת	מאה	HNcfpa	-	z	hundert	-
+49b:9.41	פַּרְסָה	פרסה	HNcfsa	-	d	Parasangen weit	-
+49b:10.1	אוֹתָהּ	את	HTo/Sp3fs	-	a	zu jener	-
+49b:10.2	שָׁעָה	שעה	HNcfsa	-	D	Stunde	-
+49b:10.3	אָמְרוּ	אמר	HVqp3cp	-	v	sagte man	-
+49b:10.4	אָרוּר	ארר	HVqsmsa	-	y	verflucht sei	-
+49b:10.5	אָדָם	אדם	HNcmsa	-	s	ein Mensch	-
+49b:10.6	שֶׁיְּגַדֵּל	ש/גדל	HTr/Vpi3ms	-	p	der aufzieht	-
+49b:10.7	חֲזִירִים	חזיר	HNcmpa	-	o	Schweine	-
+49b:10.8	וְאָרוּר	ו/ארר	HC/Vqsmsa	-	y	und verflucht sei	-
+49b:10.9	אָדָם	אדם	HNcmsa	-	s	ein Mensch	-
+49b:10.10	שֶׁיְּלַמֵּד	ש/למד	HTr/Vpi3ms	-	p	der lehrt	-
+49b:10.11	לִבְנוֹ	ל/בן	HR/Ncmsc/Sp3ms	-	i	seinen Sohn	-
+49b:10.12	חׇכְמַת	חכמה	HNcfsc	-	c	die Bildung	-
+49b:10.13	יְווֹנִית	יוונית	HNcfsa	-	g	der Griechen	-
+49b:10.14	וְעַל	ו/על	HC/R	-	r	und über	-
+49b:10.15	אוֹתָהּ	את	HTo/Sp3fs	-	a	jenes	-
+49b:10.16	שָׁנָה	שנה	HNcfsa	-	B	Jahr	שנה bezeichnet das Jahr. שנינו ist die Zitateinleitung zur Mischna Menachot 10,2.
+49b:10.17	שָׁנִינוּ	שנה	HVqp1cp	-	q	haben wir gelernt	שנה bezeichnet das Jahr. שנינו ist die Zitateinleitung zur Mischna Menachot 10,2.
+49b:11.1	אִינִי	איני	ATi	-	f	ist es so	-
+49b:11.2	וְהָאָמַר	ו/הא/אמר	AC/T/Vqp3ms	-	v	aber es sagte doch	-
+49b:11.3	רַבִּי	רבי	HNp	-	S	Rabbi	-
+49b:11.4	בְּאֶרֶץ	ב/ארץ	HR/Ncfsc	-	R	im Land	-
+49b:11.5	יִשְׂרָאֵל	ישראל	HNp	-	g	Israel	-
+49b:11.6	לָשׁוֹן	לשון	HNcbsa	-	s	Sprache	-
+49b:11.7	סוּרְסִי	סורסי	HAamsa	-	a	Syrisch-Aramäisch	Jastrow nennt zu Sota 49b unter סורסי die syrisch-aramäische Sprache. לשון הקודש meint Hebräisch. Die zweite Frage betrifft den Sprachgebrauch in Babylonien.
+49b:11.8	לָמָּה	למה	HD	-	f	wozu	-
+49b:11.9	אֶלָּא	אלא	HC	-	k	vielmehr	-
+49b:11.10	אִי	אי	AC	-	k	entweder	-
+49b:11.11	לְשׁוֹן	לשון	HNcbsc	-	c	die Sprache	-
+49b:11.12	הַקּוֹדֶשׁ	ה/קודש	HTd/Ncmsa	-	g	des Heiligtums	Jastrow nennt zu Sota 49b unter סורסי die syrisch-aramäische Sprache. לשון הקודש meint Hebräisch. Die zweite Frage betrifft den Sprachgebrauch in Babylonien.
+49b:11.13	אִי	אי	AC	-	k	oder	-
+49b:11.14	לְשׁוֹן	לשון	HNcbsc	-	c	die Sprache	-
+49b:11.15	יְווֹנִית	יוונית	HNcfsa	-	g	der Griechen	-
+49b:11.16	וְאָמַר	ו/אמר	AC/Vqp3ms	-	v	und es sagte	-
+49b:11.17	רַב	רב	ANcmsa	-	t	Rav	-
+49b:11.18	יוֹסֵף	יוסף	ANp	-	S	Josef	-
+49b:11.19	בְּבָבֶל	ב/בבל	HR/Np	-	R	in Babylonien	-
+49b:11.20	לְשׁוֹן	לשון	HNcbsc	-	c	Sprache	-
+49b:11.21	אֲרַמִּי	ארמי	HAamsa	-	a	Aramäisch	Jastrow nennt zu Sota 49b unter סורסי die syrisch-aramäische Sprache. לשון הקודש meint Hebräisch. Die zweite Frage betrifft den Sprachgebrauch in Babylonien.
+49b:11.22	לָמָּה	למה	HD	-	f	wozu	-
+49b:11.23	אֶלָּא	אלא	HC	-	k	vielmehr	-
+49b:11.24	אוֹ	או	HC	-	k	entweder	-
+49b:11.25	לְשׁוֹן	לשון	HNcbsc	-	c	die Sprache	-
+49b:11.26	הַקּוֹדֶשׁ	ה/קודש	HTd/Ncmsa	-	g	des Heiligtums	-
+49b:11.27	אוֹ	או	HC	-	k	oder	-
+49b:11.28	לָשׁוֹן	לשון	HNcbsa	-	s	Sprache	-
+49b:11.29	פָּרְסִי	פרסי	HAamsa	-	a	Persisch	-
+49b:12.1	לְשׁוֹן	לשון	HNcbsc	-	c	Sprache	Die Antwort unterscheidet griechische Sprachkenntnisse und griechische Bildung. Beide Glieder enden mit לחוד.
+49b:12.2	יְווֹנִית	יוונית	HNcfsa	-	g	der Griechen	-
+49b:12.3	לְחוּד	ל/חוד	AR/Ncmsa	-	y	ist eine Sache	-
+49b:12.4	וְחׇכְמַת	ו/חכמה	HC/Ncfsc	-	c	und die Bildung	Die Antwort unterscheidet griechische Sprachkenntnisse und griechische Bildung. Beide Glieder enden mit לחוד.
+49b:12.5	יְווֹנִית	יוונית	HNcfsa	-	g	der Griechen	-
+49b:12.6	לְחוּד	ל/חוד	AR/Ncmsa	-	y	eine andere	-
+49b:13.1	וְחׇכְמַת	ו/חכמה	HC/Ncfsc	-	c	und die Bildung	-
+49b:13.2	יְווֹנִית	יוונית	HNcfsa	-	g	der Griechen	-
+49b:13.3	מִי	מי	ATi	-	f	etwa	מי leitet die Entscheidungsfrage ein. Das feminine אסירא bezieht sich auf חכמת יוונית.
+49b:13.4	אֲסִירָא	אסר	AVqsfsa	-	y	verboten	מי leitet die Entscheidungsfrage ein. Das feminine אסירא bezieht sich auf חכמת יוונית.
+49b:13.5	וְהָאָמַר	ו/הא/אמר	AC/T/Vqp3ms	-	v	aber es sagte doch	-
+49b:13.6	רַב	רב	ANcmsa	-	t	Rav	-
+49b:13.7	יְהוּדָה	יהודה	ANp	-	S	Jehuda	-
+49b:13.8	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+49b:13.9	שְׁמוּאֵל	שמואל	ANp	-	S	Samuel	-
+49b:13.10	מִשּׁוּם	מן/שום	AR/Ncmsc	-	r	im Namen von	-
+49b:13.11	רַבָּן	רבן	HNcmsc	-	t	Rabban	-
+49b:13.12	שִׁמְעוֹן	שמעון	HNp	-	S	Schimon	-
+49b:13.13	בֶּן	בן	HNcmsc	-	c	Sohn des	-
+49b:13.14	גַּמְלִיאֵל	גמליאל	HNp	-	g	Gamliel	-
+49b:13.15	מַאי	מאי	APi	-	f	was bedeutet	-
+49b:13.16	דִּכְתִיב	ד/כתב	ATr/Vqsmsa	-	q	dass geschrieben steht	-
+49b:13.17	עֵינִי	עין	HNcfsc/Sp1cs	-	s	mein Auge	Das Zitat aus Klgl 3,51 endet mit עירי. Das feminine עוללה hat עיני als Subjekt.
+49b:13.18	עוֹלְלָה	עלל	HVpp3fs	-	p	hat Leid angetan	Das Zitat aus Klgl 3,51 endet mit עירי. Das feminine עוללה hat עיני als Subjekt.
+49b:13.19	לְנַפְשִׁי	ל/נפש	HR/Ncfsc/Sp1cs	-	i	meiner Seele	-
+49b:13.20	מִכֹּל	מן/כל	HR/Ncmsc	-	b	wegen aller	-
+49b:13.21	בְּנוֹת	בת	HNcfpc	-	c	Töchter	-
+49b:13.22	עִירִי״	עיר	HNcfsc/Sp1cs	-	g	meiner Stadt	Das Zitat aus Klgl 3,51 endet mit עירי. Das feminine עוללה hat עיני als Subjekt.
+49b:13.23	אֶלֶף	אלף	HNcmsa	-	z	tausend	-
+49b:13.24	יְלָדִים	ילד	HNcmpa	-	s	Kinder	-
+49b:13.25	הָיוּ	היה	HVqp3cp	-	p	waren	-
+49b:13.26	בְּבֵית	ב/בית	HR/Ncmsc	-	R	im Haus	-
+49b:13.27	אַבָּא	אבא	ANcmsd	-	g	meines Vaters	-
+49b:13.28	חֲמֵשׁ	חמש	HAcfsa	-	z	fünf	-
+49b:13.29	מֵאוֹת	מאה	HNcfpa	-	s	hundert	-
+49b:13.30	לָמְדוּ	למד	HVqp3cp	-	p	lernten	-
+49b:13.31	תּוֹרָה	תורה	HNcfsa	-	o	Tora	-
+49b:13.32	וַחֲמֵשׁ	ו/חמש	HC/Acfsa	-	z	und fünf	-
+49b:13.33	מֵאוֹת	מאה	HNcfpa	-	s	hundert	-
+49b:13.34	לָמְדוּ	למד	HVqp3cp	-	p	lernten	-
+49b:13.35	חׇכְמַת	חכמה	HNcfsc	-	c	die Bildung	-
+49b:13.36	יְווֹנִית	יוונית	HNcfsa	-	g	der Griechen	-
+49b:13.37	וְלֹא	ו/לא	HC/Tn	-	m	und keiner	-
+49b:13.38	נִשְׁתַּיֵּיר	שאר	HVtp3ms	-	p	blieb übrig	-
+49b:13.39	מֵהֶן	מן	HR/Sp3fp	-	b	von ihnen	-
+49b:13.40	אֶלָּא	אלא	HC	-	k	außer	-
+49b:13.41	אֲנִי	אני	HPp1cs	-	s	ich	-
+49b:13.42	כָּאן	כאן	HD	-	R	hier	-
+49b:13.43	וּבֶן	ו/בן	HC/Ncmsc	-	c	und der Sohn	-
+49b:13.44	אֲחִי	אח	HNcmsc	-	c	des Bruders	-
+49b:13.45	אַבָּא	אבא	ANcmsd	-	g	meines Vaters	-
+49b:13.46	בְּעַסְיָא	ב/עסיא	HR/Np	-	R	in Asia	-
+49b:14.1	שָׁאנֵי	שני	AVqrmsa	-	p	anders verhält es sich	-
+49b:14.2	שֶׁל	של	HR	-	r	mit denen von	-
+49b:14.3	בֵּית	בית	HNcmsc	-	c	dem Haus	-
+49b:14.4	רַבָּן	רבן	HNcmsc	-	t	Rabban	-
+49b:14.5	גַּמְלִיאֵל	גמליאל	HNp	-	g	Gamliel	-
+49b:14.6	דִּקְרוֹבִין	ד/קרוב	ATr/Aampa	-	y	da sie nahe	-
+49b:14.7	לַמַּלְכוּת	ל/מלכות	HRd/Ncfsa	-	b	dem Herrscherhaus	-
+49b:14.8	הֲווֹ	הוי	AVqp3mp	-	K	standen	-
+49b:14.9	דְּתַנְיָא	ד/תני	ATr/Vqsfsa	-	q	denn es wird gelehrt	-
+49b:14.10	מְסַפֵּר	ספר	HVprmsa	-	s	wer sich die Haare schneidet	ספר im Piʿel bezeichnet hier das Haareschneiden. Die Verbindung mit קומי ist bei Jastrow unter ספר für Sota 49b belegt.
+49b:14.11	קוֹמֵי	קומי	HD	-	d	nach fremder Mode	ספר im Piʿel bezeichnet hier das Haareschneiden. Die Verbindung mit קומי ist bei Jastrow unter ספר für Sota 49b belegt.
+49b:14.12	הֲרֵי	הרי	HT	-	h	siehe	-
+49b:14.13	זֶה	זה	HPdxms	-	s	dies	-
+49b:14.14	מִדַּרְכֵי	מן/דרך	HR/Ncfpc	-	y	gehört zu den Bräuchen	-
+49b:14.15	הָאֱמוֹרִי	ה/אמורי	HTd/Ngmsa	-	g	des Amoriters	-
+49b:14.16	אַבְטוֹלוֹס	אבטולוס	HNp	-	Thema	Abtolos	-
+49b:14.17	בֶּן	בן	HNcmsc	-	c	Sohn des	-
+49b:14.18	רְאוּבֵן	ראובן	HNp	-	g	Ruben	-
+49b:14.19	הִתִּירוּ	נתר	HVhp3cp	-	p	man erlaubte	-
+49b:14.20	לוֹ	ל	HR/Sp3ms	-	i	ihm	-
+49b:14.21	לְסַפֵּר	ל/ספר	HR/Vpc	-	I	die Haare zu schneiden	ספר im Piʿel bezeichnet hier das Haareschneiden. Die Verbindung mit קומי ist bei Jastrow unter ספר für Sota 49b belegt.
+49b:14.22	קוֹמֵי	קומי	HD	-	d	nach fremder Mode	ספר im Piʿel bezeichnet hier das Haareschneiden. Die Verbindung mit קומי ist bei Jastrow unter ספר für Sota 49b belegt.
+49b:14.23	שֶׁהוּא	ש/הוא	HTr/Pp3ms	-	s	weil er	-
+49b:14.24	קָרוֹב	קרוב	HAamsa	-	y	nahe stand	-
+49b:14.25	לַמַּלְכוּת	ל/מלכות	HRd/Ncfsa	-	b	dem Herrscherhaus	-
+49b:14.26	שֶׁל	של	HR	-	r	denen von	-
+49b:14.27	בֵּית	בית	HNcmsc	-	c	dem Haus	-
+49b:14.28	רַבָּן	רבן	HNcmsc	-	t	Rabban	-
+49b:14.29	גַּמְלִיאֵל	גמליאל	HNp	-	g	Gamliel	-
+49b:14.30	הִתִּירוּ	נתר	HVhp3cp	-	p	man erlaubte	-
+49b:14.31	לָהֶן	ל	HR/Sp3fp	-	i	ihnen	-
+49b:14.32	חׇכְמַת	חכמה	HNcfsc	-	c	die Bildung	-
+49b:14.33	יְווֹנִית	יוונית	HNcfsa	-	g	der Griechen	-
+49b:14.34	מִפְּנֵי	מן/פנים	HR/Ncmpc	-	l	deshalb	-
+49b:14.35	שֶׁקְּרוֹבִין	ש/קרוב	HTr/Aampa	-	y	weil sie nahe stehen	-
+49b:14.36	לַמַּלְכוּת	ל/מלכות	HRd/Ncfsa	-	b	dem Herrscherhaus	-
+49b:15.8	וְכוּ׳	ו/כולי	AC/Ncmsc	-	q	und so weiter	-
+49b:15.9	מַאי	מאי	APi	-	f	welcher	-
+49b:15.10	טַעְמָא	טעם	ANcmsd	-	s	Grund	-
+49b:15.11	מִשּׁוּם	מן/שום	AR/Ncmsc	-	r	wegen	-
+49b:15.12	צְנִיעוּתָא	צניעותא	ANcfsd	-	B	der Schicklichkeit	-
+49b:16.6	תָּנוּ	תני	AVqp3mp	-	q	es lehrten	תנו רבנן leitet die Baraita ein. ספר ist nun ein Substantiv. Jastrow erklärt זרועי תורה an dieser Stelle bildlich als Stützen der Tora.
+49b:16.7	רַבָּנַן	רבנן	ANcmpa	-	S	die Weisen	-
+49b:16.8	מִשֶּׁמֵּת	מן/ש/מות	HR/Tr/Vqp3ms	-	D	seit dem Tod von	-
+49b:16.9	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+49b:16.10	אֱלִיעֶזֶר	אליעזר	HNp	-	s	Elieser	-
+49b:16.11	נִגְנַז	גנז	HVNp3ms	-	p	wurde verborgen	-
+49b:16.12	סֵפֶר	ספר	HNcmsc	-	c	eine Rolle	תנו רבנן leitet die Baraita ein. ספר ist nun ein Substantiv. Jastrow erklärt זרועי תורה an dieser Stelle bildlich als Stützen der Tora.
+49b:16.13	תּוֹרָה	תורה	HNcfsa	-	g	der Tora	-
+49b:16.14	מִשֶּׁמֵּת	מן/ש/מות	HR/Tr/Vqp3ms	-	D	seit dem Tod von	-
+49b:16.15	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+49b:16.16	יְהוֹשֻׁעַ	יהושע	HNp	-	s	Jehoschua	-
+49b:16.17	בָּטְלָה	בטל	HVqp3fs	-	p	schwand	-
+49b:16.18	עֵצָה	עצה	HNcfsa	-	s	Rat	-
+49b:16.19	וּמַחְשָׁבָה	ו/מחשבה	HC/Ncfsa	-	s	und Überlegung	-
+49b:16.20	מִשֶּׁמֵּת	מן/ש/מות	HR/Tr/Vqp3ms	-	D	seit dem Tod von	-
+49b:16.21	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+49b:16.22	עֲקִיבָא	עקיבא	HNp	-	s	Akiva	-
+49b:16.23	בָּטְלוּ	בטל	HVqp3cp	-	p	es verschwanden	-
+49b:16.24	זְרוֹעֵי	זרוע	HNcfpc	-	c	die Stützen	תנו רבנן leitet die Baraita ein. ספר ist nun ein Substantiv. Jastrow erklärt זרועי תורה an dieser Stelle bildlich als Stützen der Tora.
+49b:16.25	תוֹרָה	תורה	HNcfsa	-	g	der Tora	-
+49b:16.26	וְנִסְתַּתְּמוּ	ו/סתם	HC/Vtp3cp	-	p	und es versiegten	-
+49b:16.27	מַעְיְינוֹת	מעיין	HNcmpc	-	c	die Quellen	-
+49b:16.28	הַחׇכְמָה	ה/חכמה	HTd/Ncfsa	-	g	der Weisheit	-
+49b:17.1	מִשֶּׁמֵּת	מן/ש/מות	HR/Tr/Vqp3ms	-	D	seit dem Tod von	-
+49b:17.2	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+49b:17.3	אֶלְעָזָר	אלעזר	HNp	-	s	Eleasar	-
+49b:17.4	בֶּן	בן	HNcmsc	-	c	Sohn des	-
+49b:17.5	עֲזַרְיָה	עזריה	HNp	-	g	Asarja	-
+49b:17.6	בָּטְלוּ	בטל	HVqp3cp	-	p	es verschwanden	-
+49b:17.7	עַטְרוֹת	עטרה	HNcfpc	-	c	die Kronen	-
+49b:17.8	חׇכְמָה	חכמה	HNcfsa	-	g	der Weisheit	-
+49b:17.9	שֶׁ״עֲטֶרֶת	ש/עטרה	HTr/Ncfsc	-	c	denn die Krone	Das Zitat nach Spr 14,24 endet mit עשרם. Obwohl die Formel משמת auch in der Mischna steht, setzt sich hier die Baraita fort.
+49b:17.10	חֲכָמִים	חכם	HAampa	-	g	der Weisen	-
+49b:17.11	עׇשְׁרָם״	עושר	HNcmsc/Sp3mp	-	y	ist ihr Reichtum	Das Zitat nach Spr 14,24 endet mit עשרם. Obwohl die Formel משמת auch in der Mischna steht, setzt sich hier die Baraita fort.
+49b:17.12	מִשֶּׁמֵּת	מן/ש/מות	HR/Tr/Vqp3ms	-	D	seit dem Tod von	Das Zitat nach Spr 14,24 endet mit עשרם. Obwohl die Formel משמת auch in der Mischna steht, setzt sich hier die Baraita fort.
+49b:17.13	רַבִּי	רבי	HNcmsc	-	t	Rabbi	-
+49b:17.14	חֲנִינָא	חנינא	HNp	-	s	Chanina	-
+49b:17.15	בֶּן	בן	HNcmsc	-	c	Sohn des	-
+49b:17.16	דּוֹסָא	דוסא	HNp	-	g	Dosa	-
+49b:17.17	בָּטְלוּ	בטל	HVqp3cp	-	p	es verschwanden	-
+49b:17.18	אַנְשֵׁי	איש	HNcmpc	-	c	die Männer	-
+49b:17.19	מַעֲשֶׂה	מעשה	HNcmsa	-	g	der Tat	-
+49b:17.20	מִשֶּׁמֵּת	מן/ש/מות	HR/Tr/Vqp3ms	-	D	seit dem Tod von	-
+49b:17.21	אַבָּא	אבא	HNcmsa	-	t	Abba	-
+49b:17.22	יוֹסֵי	יוסי	HNp	-	s	Josi	-
+49b:17.23	בֶּן	בן	HNcmsc	-	c	Sohn des	-
+49b:17.24	קְטוֹנְתָּא	קטונתא	ANp	-	g	Katonta	Das Wortspiel mit קטני erklärt den Namen קטונתא in der Erzählung. Es ist keine gesicherte Etymologie.
+49b:17.25	בָּטְלוּ	בטל	HVqp3cp	-	p	es verschwanden	-
+49b:17.26	חֲסִידִים	חסיד	HAampa	-	s	die Frommen	-
+49b:17.27	וְלָמָּה	ו/למה	HC/D	-	f	und warum	-
+49b:17.28	נִקְרָא	קרא	HVNp3ms	-	p	wurde genannt	-
+49b:17.29	שְׁמוֹ	שם	HNcmsc/Sp3ms	-	s	sein Name	-
+49b:17.30	אַבָּא	אבא	HNcmsa	-	t	Abba	-
+49b:17.31	יוֹסֵי	יוסי	HNp	-	y	Josi	-
+49b:17.32	בֶּן	בן	HNcmsc	-	c	Sohn des	-
+49b:17.33	קְטוֹנְתָּא	קטונתא	ANp	-	g	Katonta	Das Wortspiel mit קטני erklärt den Namen קטונתא in der Erzählung. Es ist keine gesicherte Etymologie.
+49b:17.34	שֶׁהָיָה	ש/היה	HTr/Vqp3ms	-	K	weil er war	-
+49b:17.35	מִקְּטַנֵּי	מן/קטן	HR/Aampc	-	y	einer der Kleinsten	Das Wortspiel mit קטני erklärt den Namen קטונתא in der Erzählung. Es ist keine gesicherte Etymologie.
+49b:17.36	חֲסִידִים	חסיד	HAampa	-	g	unter den Frommen	-
+49b:18.1	מִשֶּׁמֵּת	מן/ש/מות	HR/Tr/Vqp3ms	-	D	seit dem Tod von	-
+49b:18.2	בֶּן	בן	HNcmsc	-	N	Ben	-
+49b:18.3	עַזַּאי	עזאי	HNp	-	s	Assai	-
+49b:18.4	בָּטְלוּ	בטל	HVqp3cp	-	p	es verschwanden	-
+49b:18.5	הַשַּׁקְדָנִין	ה/שקדן	HTd/Ncmpa	-	s	die unermüdlich Lernenden	-
+49b:18.6	מִשֶּׁמֵּת	מן/ש/מות	HR/Tr/Vqp3ms	-	D	seit dem Tod von	-
+49b:18.7	בֶּן	בן	HNcmsc	-	N	Ben	-
+49b:18.8	זוֹמָא	זומא	HNp	-	s	Soma	-
+49b:18.9	בָּטְלוּ	בטל	HVqp3cp	-	p	es verschwanden	-
+49b:18.10	הַדַּרְשָׁנִין	ה/דרשן	HTd/Ncmpa	-	s	die Ausleger	-
+49b:18.11	מִשֶּׁמֵּת	מן/ש/מות	HR/Tr/Vqp3ms	-	D	seit dem Tod von	-
+49b:18.12	רַבָּן	רבן	HNcmsc	-	t	Rabban	-
+49b:18.13	שִׁמְעוֹן	שמעון	HNp	-	s	Schimon	-
+49b:18.14	בֶּן	בן	HNcmsc	-	c	Sohn des	-
+49b:18.15	גַּמְלִיאֵל	גמליאל	HNp	-	g	Gamliel	-
+49b:18.16	עָלָה	עלה	HVqp3ms	-	p	es kam herauf	-
+49b:18.17	גּוֹבַאי	גובאי	HNcmsa	-	s	ein Heuschreckenschwarm	-
+49b:18.18	וְרַבּוּ	ו/רבב	HC/Vqp3cp	-	p	und zahlreicher wurden	-
+49b:18.19	צָרוֹת	צרה	HNcfpa	-	s	die Nöte	-
+49b:18.20	מִשֶּׁמֵּת	מן/ש/מות	HR/Tr/Vqp3ms	-	D	seit dem Tod von	-
+49b:18.21	רַבִּי	רבי	HNp	-	s	Rabbi	-
+49b:18.22	הוּכְפְּלוּ	כפל	HVHp3cp	-	p	es verdoppelten sich	-
+49b:18.23	צָרוֹת	צרה	HNcfpa	-	s	die Nöte	-
+49b:19.1	מִשֶּׁמֵּת	מן/ש/מות	HR/Tr/Vqp3ms	-	D	seit dem Tod von	-
+49b:19.2	רַבִּי	רבי	HNp	-	s	Rabbi	-
+49b:19.3	בָּטְלָה	בטל	HVqp3fs	-	p	es schwand	-
+49b:19.4	עֲנָוָה	ענוה	HNcfsa	-	s	die Demut	Zunächst ist ענוה Subjekt von בטלה. Rav Josef und Rav Nachman greifen die Begriffe als Objekte von תיתני wieder auf.
+49b:19.5	וְיִרְאַת	ו/יראה	HC/Ncfsc	-	c	und die Furcht	-
+49b:19.6	חֵטְא	חטא	HNcmsa	-	g	vor Sünde	-
+49b:19.7	אֲמַר	אמר	AVqp3ms	-	v	sagte	-
+49b:19.8	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+49b:19.9	רַב	רב	ANcmsa	-	t	Rav	-
+49b:19.10	יוֹסֵף	יוסף	ANp	-	S	Josef	-
+49b:19.11	לְתַנָּא	ל/תנא	AR/Ncmsd	-	A	dem Rezitator	-
+49b:19.12	לָא	לא	ATn	-	m	nicht	-
+49b:19.13	תִּיתְנֵי	תני	AVqi2ms	-	v	lehre	-
+49b:19.14	עֲנָוָה	ענוה	HNcfsa	-	o	die Demut	Zunächst ist ענוה Subjekt von בטלה. Rav Josef und Rav Nachman greifen die Begriffe als Objekte von תיתני wieder auf.
+49b:19.15	דְּאִיכָּא	ד/איכא	ATr/T	-	p	denn es gibt	-
+49b:19.16	אֲנָא	אנא	APp1cs	-	s	mich	-
+49b:19.17	אֲמַר	אמר	AVqp3ms	-	v	sagte	-
+49b:19.18	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+49b:19.19	רַב	רב	ANcmsa	-	t	Rav	-
+49b:19.20	נַחְמָן	נחמן	ANp	-	S	Nachman	-
+49b:19.21	לְתַנָּא	ל/תנא	AR/Ncmsd	-	A	dem Rezitator	-
+49b:19.22	לָא	לא	ATn	-	m	nicht	-
+49b:19.23	תִּיתְנֵי	תני	AVqi2ms	-	v	lehre	-
+49b:19.24	יִרְאַת	יראה	HNcfsc	-	c	die Furcht	Zunächst ist ענוה Subjekt von בטלה. Rav Josef und Rav Nachman greifen die Begriffe als Objekte von תיתני wieder auf.
+49b:19.25	חֵטְא	חטא	HNcmsa	-	g	vor Sünde	-
+49b:19.26	דְּאִיכָּא	ד/איכא	ATr/T	-	p	denn es gibt	-
+49b:19.27	אֲנָא	אנא	APp1cs	-	s	mich	-

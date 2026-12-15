@@ -533,6 +533,7 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
   ['Ketubot','ketubot',222,66420,724,8430],
   ['Nedarim','nedarim',176,28567,1210,3708],
   ['Nazir','nazir',129,23867,1392,3167],
+  ['Sotah','sotah',96,33922,773,3186],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -697,4 +698,32 @@ test('Nazir distinguishes the frame of a citation and contextual readings across
   assert.equal(first('[88,10]',8,'ב').gloss,'zwei');
   assert.equal(first('[131,3]',2,'רַבִּי').gloss,'Rabbi');
   assert.equal(first('[131,3]',17,'וְרַב').gloss,'und groß ist');
+});
+
+test('Sotah keeps homographs, split words and the final baraita at their source positions',()=>{
+  script('bavli-maagarim/sotah.js');
+  script('bavli-context/sotah.js');
+  const data=script('gemara/sotah.js');
+  const edition=window.BAVLI_BOOKS.Sotah;
+  const first=(addr,i,word)=>at(addr,i-1,word,edition).analyses.find(a=>a.gemara);
+  const completed=new Map([[2,186],[97,447]]);
+  for(const [addr,ids] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    if(!completed.has(page)) continue;
+    for(const id of ids) if(id){
+      assert.equal(data.readings[id][1],'sotah-terminal');
+      completed.set(page,completed.get(page)-1);
+    }
+  }
+  for(const [page,remaining] of completed) assert.equal(remaining,0,String(page));
+  assert.equal(first('[2,9]',10,'עַד').gloss,'bis');
+  assert.equal(first('[2,9]',19,'עֵד').gloss,'Zeuge');
+  assert.equal(first('[2,10]',3,'עֵד'),undefined);
+  assert.equal(first('[46,9]',8,'י').gloss,'Wortende von קנויי');
+  assert.equal(first('[46,9]',9,'מְקַנֵּי').gloss,'er verwarnt');
+  assert.equal(first('[54,2]',12,'בַּעַל״').morph,'HNcmsa');
+  assert.equal(first('[54,2]',14,'בּוֹעֵל״').morph,'HVqrmsa');
+  assert.equal(first('[97,15]',5,'הַחׇכְמָה'),undefined);
+  assert.equal(first('[97,15]',6,'תָּנוּ').gloss,'es lehrten');
+  assert.match(first('[97,16]',12,'מִשֶּׁמֵּת').note,/Baraita/);
 });

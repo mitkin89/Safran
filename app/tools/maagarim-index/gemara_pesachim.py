@@ -1,4 +1,4 @@
-"""Shared proposals for Bavli tractates from Pesachim through Nazir. Keep source readings distinct from morphological suggestions."""
+"""Shared proposals for Bavli tractates from Pesachim through Sotah. Keep source readings distinct from morphological suggestions."""
 from collections import defaultdict
 import re
 
@@ -13,7 +13,7 @@ TITLES = {
     'Pesachim': 'Pessachim', 'Yoma': 'Joma', 'Sukkah': 'Sukka',
     'Beitzah': 'Beitza', 'Rosh Hashanah': 'Rosch Haschana', 'Taanit': 'Taanit',
     'Megillah': 'Megilla', 'Moed Katan': 'Moed Katan', 'Chagigah': 'Chagiga',
-    'Yevamot': 'Jevamot', 'Ketubot': 'Ketubot', 'Nedarim': 'Nedarim', 'Nazir': 'Nazir',
+    'Yevamot': 'Jevamot', 'Ketubot': 'Ketubot', 'Nedarim': 'Nedarim', 'Nazir': 'Nazir', 'Sotah': 'Sota',
 }
 CARD_LABELS = {
     title: {k.replace('eruvin-', book_slug(title) + '-'): v.replace('Eruvin', label)
