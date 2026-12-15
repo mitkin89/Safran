@@ -332,6 +332,7 @@ window.MidrashRabbah = (() => {
       else range.setEnd(endNode,end);
       const button = document.createElement('span');
       button.className = 'mhw rabbah-word';
+      button.dataset.ti = row[0];
       button.tabIndex = 0;
       button.setAttribute('role','button');
       button.setAttribute('aria-haspopup','dialog');
@@ -389,6 +390,7 @@ window.MidrashRabbah = (() => {
         }
         const button = el('span', word);
         button.className = 'mhw rabbah-word';
+        button.dataset.ti = i;
         button.tabIndex = 0;
         button.setAttribute('role','button');
         button.setAttribute('aria-haspopup', 'dialog');
@@ -474,5 +476,5 @@ window.MidrashRabbah = (() => {
     }
     return {rows,rootRows,root:source.root,books,names,context:readSource && contextReader(catalog, readSource)};
   }
-  return {load, decorate, card, analysis, concordance, loadLexicon, suggestion};
+  return {load, decorate, card, analysis, concordance, loadLexicon, suggestion, collection};
 })();

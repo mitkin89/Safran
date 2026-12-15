@@ -4037,7 +4037,8 @@
   // Fach mit Werkgruppen: je Gruppe eine Überschrift mit Zähler, die ersten zwei Einträge sichtbar, der Rest klappt mit „weitere“ auf
   const apGrouped = items => (items.grpOrder || window.Passage.RGROUPS).map(g => { const xs = items.filter((_, i) => items.grp[i] === g); return xs.length ? `<h5 class="apGrp">${esc(I18N.t(g))} <small>${xs.length.toLocaleString(I18N.loc)}</small></h5>${apList(xs, 2)}` : ''; }).join('');
   // ein Markierer für Bezüge, Personen und Dinge (library-referents.js)
-  const refShared = () => window.LibraryReferents.shared({ root: $('#rOut'), context: () => { const vw = view, c = apChap(vw?.sections?.[vw.idx]); return vw?.group && /^\d+$/.test(c || '') ? { book: vw.group.title, chap: c } : null; }, westminsterWords: row => { const tan = [...row.querySelectorAll('.cell[data-mt="1"]')].map(c => [...c.querySelectorAll('.w[data-m]')]); if (tan.length) return tan; // Mischna (Kaufmann) und Tosefta (Wien): Wörter in Reihenfolge der Handschrift
+  const refShared = () => window.LibraryReferents.shared({ root: $('#rOut'), context: () => { const vw = view, c = apChap(vw?.sections?.[vw.idx]); return vw?.group && /^\d+(?:[ab]|:\d+)?$/.test(c || '') ? { book: vw.group.title, chap: c } : null; }, westminsterWords: row => { const tan = [...row.querySelectorAll('.cell[data-mt="1"]')].map(c => [...c.querySelectorAll('.w[data-m]')]); if (tan.length) return tan; // Mischna (Kaufmann) und Tosefta (Wien): Wörter in Reihenfolge der Handschrift
+    const tal = [...row.querySelectorAll('.cell')].filter(c => c.querySelector('.rabbah-word[data-ti]')).map(c => { const a = []; for (const w of c.querySelectorAll('.rabbah-word[data-ti]')) a[+w.dataset.ti] = w; return a; }); if (tal.length) return tal; // Talmud: Ma'agarim-Wörter nach Tokennummer
     return [...row.querySelectorAll('.cell[data-mishnah-morph-ready="1"]')].filter(c => /pointing read from the manuscript images/.test(c.dataset.rel || '')).map(c => [...c.querySelectorAll('.mhw')]).concat([...row.querySelectorAll('.cell')].filter(c => c.querySelector('.tosefta-word')).map(c => [...c.querySelectorAll('.tosefta-word')])); } });
   // Suche nach Bedeutungskategorie im ganzen Tanach: Stellen je Buch; Klick springt hin und markiert die Wörter der Kategorie
   // Dinge in Mischna und Tosefta: Grundformen des Kapitels mit Sachkategorie (word-card-categories), gruppiert wie im Tanach
@@ -4046,17 +4047,22 @@
   const rcFold = x => String(x || '').normalize('NFD').replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
   const rcLoad = () => Promise.all([wordCardsUI.lazyScript('word-card-categories.js', () => window.WORD_CARD_CATEGORIES),
     wordCardsUI.lazyScript('mishnah-meanings.js', () => window.MishnahMeanings).catch(() => null), window.LibraryThings.loadLabels()]);
-  const rcPlaces = title => wordCardsUI.lazyScript('word-card-categories/' + title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.js', () => window.WORD_CARD_CATEGORY_PLACES?.[title]).then(() => window.WORD_CARD_CATEGORY_PLACES?.[title]);
+  // Korpus eines Werkes für die Sachregister: Mischna, Tosefta, Bavli, Yerushalmi (sonst null)
+  const rcCorpusOf = title => /^Mishnah /.test(title) ? 'Mishnah' : /^Tosefta /.test(title) ? 'Tosefta' : /^Jerusalem Talmud /.test(title) ? 'Yerushalmi' : window.MidrashRabbah?.collection?.(title)?.[0] === 'bavli' ? 'Bavli' : null;
+  const RC_CORPORA = ['Mishnah', 'Tosefta', 'Bavli', 'Yerushalmi'], RC_NAME = { Mishnah: 'Mischna', Tosefta: 'Tosefta', Bavli: 'Bavli', Yerushalmi: 'Yerushalmi' };
+  // Texte mit „in der Mischna“ für die anderen Korpora: „in der Tosefta“, „im Bavli“, „im Yerushalmi“
+  const rcT = (corpus, s) => I18N.t(corpus === 'Tosefta' ? s.replace(/in der (ganzen )?Mischna/, 'in der $1Tosefta') : corpus === 'Bavli' ? s.replace(/in der (ganzen )?Mischna/, 'im $1Bavli') : corpus === 'Yerushalmi' ? s.replace(/in der (ganzen )?Mischna/, 'im $1Yerushalmi') : s);
+  const rcPlaces = title => wordCardsUI.lazyScript('word-card-categories/' + (rcCorpusOf(title) === 'Bavli' ? 'bavli-' : '') + title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.js', () => window.WORD_CARD_CATEGORY_PLACES?.[title]).then(() => window.WORD_CARD_CATEGORY_PLACES?.[title]);
   const rcGloss = (M, W, head) => { for (const m of ['HNcmsa', 'HNcfsa']) { const r = M?.lookup({ lemma: head, morph: m }, I18N.lang === 'de' ? 'de' : 'en'); if (r?.text) return r.text.split(';')[0]; } return I18N.lang === 'de' ? (W?.[rcFold(head)]?.dg || '').split(/[,;]/)[0] : ''; };
   // Wie oft ein Wort (Konsonanten) in Mischna und Tosefta vorkommt – aus den Registern aller Traktate, einmal geladen
   const apCorpIdx = () => AP.corpIdx || (AP.corpIdx = Promise.all([rcLoad(), wordCardsUI.lazyScript('word-card-categories/index.js', () => window.WORD_CARD_CATEGORY_INDEX)]).then(async ([, index]) => {
     const m = new Map();
-    for (const corpus of ['Mishnah', 'Tosefta']) await Promise.all((index[corpus] || []).map(x => rcPlaces(x[0]).then(P => { if (!P) return;
-      for (const list of Object.values(P.ch)) for (const r of list) { const k = rcFold(P.heads[r[2]]), e = m.get(k) || { Mishnah: 0, Tosefta: 0 }; e[corpus]++; m.set(k, e); } }).catch(() => {})));
+    for (const corpus of RC_CORPORA) await Promise.all((index[corpus] || []).map(x => rcPlaces(x[0]).then(P => { if (!P) return;
+      for (const list of Object.values(P.ch)) for (const r of list) { const k = rcFold(P.heads[r[2]]), e = m.get(k) || { Mishnah: 0, Tosefta: 0, Bavli: 0, Yerushalmi: 0 }; e[corpus]++; m.set(k, e); } }).catch(() => {})));
     AP.corpIdxV = m; return m; }));
   // Tanach-Lemma → Anzahl in Mischna/Tosefta; bei punktierten Registern nur, wenn die Punktierung passt (kein Homograph)
-  const apCorpCount = he => { const m = AP.corpIdxV; if (!m) return null; const k = rcFold(he), e = m.get(k); if (!e) return { Mishnah: 0, Tosefta: 0 };
-    const w = window.WORD_CARD_CATEGORIES?.[k], TH = window.LibraryThings; return w && w.sp && TH.pointing && !w.sp[TH.pointing(he)] ? { Mishnah: 0, Tosefta: 0 } : e; };
+  const apCorpCount = he => { const m = AP.corpIdxV; if (!m) return null; const k = rcFold(he), e = m.get(k); if (!e) return {};
+    const w = window.WORD_CARD_CATEGORIES?.[k], TH = window.LibraryThings; return w && w.sp && TH.pointing && !w.sp[TH.pointing(he)] ? {} : e; };
   // → {key, label, fine, main, loew, lbHere, c} oder null (kein Ding)
   function rcClassify(W, title, chap, head, codes) {
     const TH = window.LibraryThings, c = W?.[rcFold(head)]; if (c?.gn && !c.lb) return null;
@@ -4072,7 +4078,7 @@
   }
   async function apRabbinicThings(title, chap, verse, token) {
     try {
-      const TH = window.LibraryThings, slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      const TH = window.LibraryThings, corpus = rcCorpusOf(title), slug = (corpus === 'Bavli' ? 'bavli-' : '') + title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
       const [W, P, M] = await Promise.all([wordCardsUI.lazyScript('word-card-categories.js', () => window.WORD_CARD_CATEGORIES),
         wordCardsUI.lazyScript('word-card-categories/' + slug + '.js', () => window.WORD_CARD_CATEGORY_PLACES?.[title]).then(() => window.WORD_CARD_CATEGORY_PLACES?.[title]),
         wordCardsUI.lazyScript('mishnah-meanings.js', () => window.MishnahMeanings).catch(() => null), TH.loadLabels()]);
@@ -4092,22 +4098,21 @@
         w.fine = k.fine; put(k.key, k.label, w, tip, k.key === 'krauss' ? null : k.key);
       }
       const order = [...TH.GROUPS.map(g => g[0]).slice(0, -1), ...Object.keys(TH.LB)], keys = [...groups.keys()].sort((a, b) => { const x = order.indexOf(a), y = order.indexOf(b); return (x < 0 ? 99 : x) - (y < 0 ? 99 : y); });
-      const corpus = /^Tosefta /.test(title) ? 'Tosefta' : 'Mishnah';
       let n = 0;
       const chip = it => { n++; const gl = gloss(it.head);
         return `<button type="button" class="apChip" data-th-pos="${esc(JSON.stringify(it.pos))}" data-rc-head="${esc(it.head)}" data-rc-corpus="${corpus}" data-th-title="${esc(it.head + (gl ? ' ' + gl : ''))}" title="${esc(it.tip + '\n' + I18N.t('Im Kapitel markieren'))}"><bdi lang="he" dir="rtl">${esc(it.head)}</bdi>${gl ? ' ' + esc(gl) : ''}${it.pos.length > 1 ? ` <small class="muted">×${it.pos.length}</small>` : ''}</button>`; };
       // innerhalb einer Gruppe nach der feineren Kategorie (Gefäße, Einrichtung, Leuchter …), wenn es mehrere gibt
       const html = `<div class="apThGrid">` + keys.map(k => { const g = groups.get(k); g.items.sort((a, b) => b.pos.length - a.pos.length || a.head.localeCompare(b.head, 'he'));
         const subs = new Map(); for (const it of g.items) { const f = it.fine || ''; if (!subs.has(f)) subs.set(f, []); subs.get(f).push(it); }
-        const label = g.search ? `<button type="button" class="apThG apRcSearch" data-rc-code="${esc(g.search)}" data-rc-corpus="${corpus}" title="${esc(I18N.t(corpus === 'Tosefta' ? 'Alle Stellen dieser Gruppe in der Tosefta' : 'Alle Stellen dieser Gruppe in der Mischna'))}">${esc(I18N.t(g.label))}</button>` : `<span class="apThG muted">${esc(I18N.t(g.label))}</span>`;
+        const label = g.search ? `<button type="button" class="apThG apRcSearch" data-rc-code="${esc(g.search)}" data-rc-corpus="${corpus}" title="${esc(rcT(corpus, 'Alle Stellen dieser Gruppe in der Mischna'))}">${esc(I18N.t(g.label))}</button>` : `<span class="apThG muted">${esc(I18N.t(g.label))}</span>`;
         const body = subs.size > 1 ? [...subs].sort((a, b) => (a[0] ? 0 : 1) - (b[0] ? 0 : 1) || b[1].length - a[1].length).map(([f, its]) => `<div class="apThSub2">${f ? `<span class="apThSubL muted">${esc(f)}</span>` : ''}${its.map(chip).join('')}</div>`).join('') : g.items.map(chip).join('');
         return label + '<div class="apThChips">' + apMkBtn(g.items.flatMap(it => it.pos), I18N.t(g.label)) + body + '</div>'; }).join('') + '</div>';
-      const src = `<p class="apSrcLine muted">${esc(I18N.t(corpus === 'Tosefta' ? 'Klick auf ein Wort markiert es im Kapitel, Klick auf die Gruppe sucht sie in der Tosefta' : 'Klick auf ein Wort markiert es im Kapitel, Klick auf die Gruppe sucht sie in der Mischna'))} · ${esc(I18N.t('Kategorien nach den deutschen Übersetzungen (Mischnajot, Goldschmidt), Levy und dem Tanach'))} (SDBH/MACULA) · Löw · Krauss${/^Tosefta /.test(title) ? ' · Lieberman, Tosefta Kifschuta' : ''}</p>`;
+      const src = `<p class="apSrcLine muted">${esc(rcT(corpus, 'Klick auf ein Wort markiert es im Kapitel, Klick auf die Gruppe sucht sie in der Mischna'))} · ${esc(I18N.t('Kategorien nach den deutschen Übersetzungen (Mischnajot, Goldschmidt), Levy und dem Tanach'))} (SDBH/MACULA) · Löw · Krauss${/^Tosefta /.test(title) ? ' · Lieberman, Tosefta Kifschuta' : ''}</p>`;
       apSet('things', n, n ? apRcPick(TH, corpus) + apMkAll([...groups.values()].flatMap(g => g.items.flatMap(it => it.pos))) + html + src : ''); apRestore();
     } catch { if (token === AP.token) apSet('things', 0, ''); }
   }
   // Auswahl einer feineren Kategorie für die Suche in Mischna bzw. Tosefta: Gruppen, SDBH-Kategorien, Liebermans Gruppen
-  const apRcPick = (TH, corpus) => `<div class="apThPick"><select class="apRcSel" data-rc-corpus="${corpus}" aria-label="${esc(I18N.t(corpus === 'Tosefta' ? 'Kategorie in der ganzen Tosefta suchen' : 'Kategorie in der ganzen Mischna suchen'))}"><option value="">${esc(I18N.t(corpus === 'Tosefta' ? 'Feinere Kategorie in der Tosefta suchen …' : 'Feinere Kategorie in der Mischna suchen …'))}</option>`
+  const apRcPick = (TH, corpus) => `<div class="apThPick"><select class="apRcSel" data-rc-corpus="${corpus}" aria-label="${esc(rcT(corpus, 'Kategorie in der ganzen Mischna suchen'))}"><option value="">${esc(rcT(corpus, 'Feinere Kategorie in der Mischna suchen …'))}</option>`
     + TH.GROUPS.filter(g => g[0] !== 'other').map(g => `<option value="${g[0]}">${esc(I18N.t(g[1]))}</option>`).join('')
     + Object.entries(TH.LB).map(([k, v]) => `<option value="${k}">${esc(I18N.t(v))}</option>`).join('')
     + `<option disabled>──────</option>` + TH.codes().filter(c => !c.startsWith('003') && !c.startsWith('001001001') && !c.startsWith('001001002003')).map(c => `<option value="${esc(c)}">${'\u2003'.repeat(Math.max(0, c.length / 3 - 2))}${esc(TH.name(c).de)}</option>`).join('') + `</select> ${apIdxBtn()}</div>`;
@@ -4135,14 +4140,14 @@
       return ks.length ? `<details${c.length <= 6 ? ' open' : ''}><summary>${b}</summary><div class="apIdxK">${ks.map(node).join('')}</div></details>` : `<div class="apIdxL">${b}</div>`; };
     const roots = cs.filter(c => !cs.includes(c.slice(0, -3)));
     box.innerHTML = `<p class="muted">${esc(I18N.t('Klick auf eine Kategorie zeigt alle ihre Wörter; im Kopf der Liste wechselst du zwischen Tanach, Mischna und Tosefta.'))}</p>`
-      + `<h4>${esc(I18N.t('Gruppen in Mischna und Tosefta'))}</h4><div class="apThChips">${[...TH.GROUPS.filter(g => g[0] !== 'other').map(g => [g[0], g[1]]), ...Object.entries(TH.LB)].map(([k, l]) => `<button type="button" class="apChip apIdxR" data-code="${esc(k)}">${esc(I18N.t(l))}</button>`).join('')}</div>`
+      + `<h4>${esc(I18N.t('Gruppen in Mischna, Tosefta und Talmud'))}</h4><div class="apThChips">${[...TH.GROUPS.filter(g => g[0] !== 'other').map(g => [g[0], g[1]]), ...Object.entries(TH.LB)].map(([k, l]) => `<button type="button" class="apChip apIdxR" data-code="${esc(k)}">${esc(I18N.t(l))}</button>`).join('')}</div>`
       + `<h4>${esc(I18N.t('Kategorien im Tanach (SDBH)'))}</h4><div class="apIdxTree">${roots.map(node).join('')}</div>`;
     box.onclick = e => { const t = e.target.closest('.apIdxT'), r = e.target.closest('.apIdxR'); if (t) { e.preventDefault(); apThingsOpen(t.dataset.code); } else if (r) apRcOpen(r.dataset.code, 'Mishnah'); };
   }
   // Kategoriesuche über alle Traktate der Mischna bzw. Tosefta: Unterkategorien, Wörter mit Anzahl, Stellen nach Wahl eines Wortes
   async function apRabbinicSearch(box, code, corpus, pre) {
     const TH = window.LibraryThings, isGroup = TH.GROUPS.some(g => g[0] === code) || code === 'plants', label = TH.LB[code] || (TH.GROUPS.find(g => g[0] === code)?.[1]) || TH.name(code).de;
-    const where = I18N.t(corpus === 'Tosefta' ? 'in der Tosefta' : 'in der Mischna');
+    const where = rcT(corpus, 'in der Mischna');
     box.innerHTML = `<p class="muted">${esc(I18N.t(label) + ' ' + where + ' …')}</p>`;
     const [[W, M], index] = await Promise.all([rcLoad(), wordCardsUI.lazyScript('word-card-categories/index.js', () => window.WORD_CARD_CATEGORY_INDEX)]);
     const titles = (index[corpus] || []).map(x => x[0]), books = []; let done = 0;
@@ -4154,9 +4159,9 @@
         for (const [vv, tk, hi, cd] of list) { const h = P.heads[hi], x = by.get(h) || { pos: [], codes: [] }; x.pos.push([vv, tk]); if (cd) x.codes.push(cd); by.set(h, x); }
         for (const [head, x] of by) { const k = rcClassify(W, title, chap, head, x.codes); if (!k) continue;
           const ok = isGroup ? k.key === code : TH.LB[code] ? k.key === code : k.main && String(k.main.code).startsWith(code);
-          if (ok) hits.push({ title, chap: +chap, head, pos: x.pos, fine: k.fine, code: k.main && k.main.code }); } } });
+          if (ok) hits.push({ title, chap: /^\d+$/.test(chap) ? +chap : chap, head, pos: x.pos, fine: k.fine, code: k.main && k.main.code }); } } });
     const st = { sub: '', head: (pre && hits.find(h => rcFold(h.head) === pre)?.head) || '', q: '', sort: 'n' }, count = (xs, f) => { const m = new Map(); for (const x of xs) { const k = f(x); m.set(k, (m.get(k) || 0) + x.pos.length); } return [...m].sort((a, b) => b[1] - a[1]); };
-    const book = t => t.replace(/^(Mishnah|Tosefta) | \(Lieberman\)$/g, '');
+    const book = t => t.replace(/^(Mishnah|Tosefta|Jerusalem Talmud) | \(Lieberman\)$/g, '');
     const render = () => {
       const q = rcFold(st.q), gl0 = new Map(), glOf = h => { if (!gl0.has(h)) gl0.set(h, rcGloss(M, W, h) || ''); return gl0.get(h); };
       const firstAt = new Map(); hits.forEach((h, n) => { if (!firstAt.has(h.head)) firstAt.set(h.head, n); });
@@ -4169,9 +4174,9 @@
         + (subs.length > 1 ? `<div class="apThSubs"><button type="button" class="apThSub" aria-pressed="${!st.sub}" data-sub="">${esc(I18N.t('Alle'))}</button>${subs.map(([f, n]) => `<button type="button" class="apThSub" aria-pressed="${st.sub === f}" data-sub="${esc(f)}">${esc(f)} <small class="muted">${n}</small></button>`).join('')}</div>` : '')
         + `<div class="apThTools"><input type="search" class="apThQ" placeholder="${esc(I18N.t('Wörter filtern …'))}" value="${esc(st.q)}" aria-label="${esc(I18N.t('Wörter filtern …'))}"> <select class="apThSort" aria-label="${esc(I18N.t('Sortierung'))}">${[['n', 'nach Häufigkeit'], ['he', 'nach Alef-Bet'], ['de', 'nach Bedeutung (A–Z)'], ['first', 'nach erstem Vorkommen']].map(([k, l]) => `<option value="${k}"${st.sort === k ? ' selected' : ''}>${esc(I18N.t(l))}</option>`).join('')}</select></div>`
         + `<div class="apThWords">${words.length ? '' : `<span class="muted">${esc(I18N.t('Keine Treffer.'))}</span>`}${words.map(([h, n]) => { const gl = glOf(h); return `<button type="button" class="apChip apRcWord" aria-pressed="${st.head === h}" data-head="${esc(h)}"><bdi lang="he" dir="rtl">${esc(h)}</bdi>${gl ? ' ' + esc(gl) : ''} <small class="muted">${n.toLocaleString(I18N.loc)}</small></button>`; }).join('')}</div>`
-        + (sel ? (() => { const tc = sel.map(h => h.code).find(c => /^001/.test(c || '')), other = corpus === 'Tosefta' ? 'Mishnah' : 'Tosefta', e = AP.corpIdxV?.get(rcFold(st.head));
+        + (sel ? (() => { const tc = sel.map(h => h.code).find(c => /^001/.test(c || '')), e = AP.corpIdxV?.get(rcFold(st.head));
             if (!AP.corpIdxV) apCorpIdx().then(() => box.isConnected && render());
-            const links = [tc ? `<button type="button" class="apChip apRcTan" data-code="${esc(tc)}" data-he="${esc(rcFold(st.head))}">${esc(I18N.t('im Tanach'))}</button>` : '', e && e[other] ? `<button type="button" class="apChip apCorp" data-corp="${other}" data-code="${esc(code)}" data-he="${esc(rcFold(st.head))}">${esc(I18N.t(other === 'Tosefta' ? 'Tosefta' : 'Mischna'))} <small>${e[other]}</small></button>` : ''].filter(Boolean);
+            const links = [tc ? `<button type="button" class="apChip apRcTan" data-code="${esc(tc)}" data-he="${esc(rcFold(st.head))}">${esc(I18N.t('im Tanach'))}</button>` : '', ...RC_CORPORA.filter(o => o !== corpus && e && e[o]).map(o => `<button type="button" class="apChip apCorp" data-corp="${o}" data-code="${esc(code)}" data-he="${esc(rcFold(st.head))}">${esc(I18N.t(RC_NAME[o]))} <small>${e[o]}</small></button>`)].filter(Boolean);
             return (links.length ? `<div class="apThActs"><small class="muted">${esc(I18N.t('auch'))}:</small> ${links.join('')}</div>` : '') + apDescLine(st.head, null) + refs(sel); })() : inSub.length <= 60 ? refs(inSub) : `<p class="muted apThHint">${esc(I18N.t('Wähle ein Wort, um seine Stellen zu sehen.'))}</p>`) + '</div>';
     };
     render();
@@ -4182,11 +4187,11 @@
     box.onchange = e => { const so = e.target.closest('.apThSort'); if (so) { st.sort = so.value; render(); } };
   }
   // Umschalter Tanach | Mischna | Tosefta im Kopf einer Kategorieliste (nur SDBH-Kategorien gibt es in allen drei)
-  const apCorpSwitch = (code, cur) => /^001\d*$/.test(code) ? ` <span class="apCorpSw">${[['Tanach', 'Tanach'], ['Mishnah', 'Mischna'], ['Tosefta', 'Tosefta']].map(([k, l]) => `<button type="button" class="apCorp" data-corp="${k}" data-code="${esc(code)}" aria-pressed="${k === cur}">${esc(I18N.t(l))}</button>`).join('')}</span>` : '';
+  const apCorpSwitch = (code, cur) => /^001\d*$/.test(code) ? ` <span class="apCorpSw">${[['Tanach', 'Tanach'], ...RC_CORPORA.map(k => [k, RC_NAME[k]])].map(([k, l]) => `<button type="button" class="apCorp" data-corp="${k}" data-code="${esc(code)}" aria-pressed="${k === cur}">${esc(I18N.t(l))}</button>`).join('')}</span>` : '';
   const apCorpGo = b => { if (b.dataset.corp === 'Tanach') apThingsOpen(b.dataset.code, b.dataset.he); else apRcOpen(b.dataset.code, b.dataset.corp, b.dataset.he); };
   function apRcOpen(code, corpus, pre) {
     apToggle(true); ++AP.token; AP.key = '';
-    $('#apTitle').textContent = I18N.t(corpus === 'Tosefta' ? 'Kategorie in der Tosefta' : 'Kategorie in der Mischna'); $('#apNav').innerHTML = '';
+    $('#apTitle').textContent = rcT(corpus, 'Kategorie in der Mischna'); $('#apNav').innerHTML = '';
     const box = document.createElement('div'); box.className = 'apC'; $('#apBody').replaceChildren(box); $('#allPanel').scrollTop = 0;
     apRabbinicSearch(box, code, corpus, pre);
   }
@@ -4247,7 +4252,7 @@
         acts.push(btn('apThDict', `data-q="${esc(w.he)}"`, I18N.t('Wörterbuch'), I18N.t('Im Wörterbuch nachschlagen')));
         // auch in Mischna und Tosefta (Register aller Traktate; Punktierung geprüft) – Klick öffnet dieselbe Kategorie dort mit dem Wort
         const cc = apCorpCount(w.he); if (!cc) apCorpIdx().then(() => { if (box.isConnected && box._thState) box._thState.render(); }).catch(() => {});
-        else for (const [k, l] of [['Mishnah', 'Mischna'], ['Tosefta', 'Tosefta']]) if (cc[k]) acts.push(/^001/.test(code) ? `<button type="button" class="apChip apCorp" data-corp="${k}" data-code="${esc(code)}" data-he="${esc(apCons(w.he))}" title="${esc(I18N.t('Dieselbe Kategorie in der Mischna bzw. Tosefta, mit diesem Wort'))}">${esc(I18N.t(l))} <small>${cc[k]}</small></button>` : `<span class="apChip muted">${esc(I18N.t(l))} <small>${cc[k]}</small></span>`);
+        else for (const [k, l] of RC_CORPORA.map(k => [k, RC_NAME[k]])) if (cc[k]) acts.push(/^001/.test(code) ? `<button type="button" class="apChip apCorp" data-corp="${k}" data-code="${esc(code)}" data-he="${esc(apCons(w.he))}" title="${esc(I18N.t('Dieselbe Kategorie in Mischna, Tosefta oder Talmud, mit diesem Wort'))}">${esc(I18N.t(l))} <small>${cc[k]}</small></button>` : `<span class="apChip muted">${esc(I18N.t(l))} <small>${cc[k]}</small></span>`);
         let finds = '';
         if (selPlace != null) {
           const P = window.PLACE_TEXTS;
@@ -4405,8 +4410,8 @@
     { const ns = whole ? (notesUI.notesAll || []).filter(n => n.key === g.key && n.sk === s.k) : P.notesAt(notesUI.notesAll, g.key, s.k, label, v);
       boxes.notes = ns.map(n => `<div class="apNote" data-id="${esc(n.id)}" title="${esc(I18N.t('Klicken: Notiz bearbeiten'))}"><span class="st">★</span> ${n.note ? esc(n.note) : `<span class="muted">${esc(I18N.t(notesUI.kindOf(n) === 'block' ? 'Favorit (Versauswahl)' : 'Lesezeichen'))}</span>`}${notesUI.noteTags(n).length ? ` <small class="muted">${notesUI.noteTags(n).map(t => '#' + esc(t)).join(' ')}</small>` : ''}</div>`); }
     // ----- Gerüst: alle Fächer in fester Reihenfolge; Wörter und Gliederung kommen nach -----
-    const rabbinic = /^(Mishnah|Tosefta) /.test(title);
-    const wait = { sages: /^(Talmud|Midrash)$/.test((g.cats && g.cats[0]) || ''), things: !!window.LibraryThings && (linksUI.TANAKH_BOOKS.has(title) || rabbinic) && /^\d+$/.test(chap || '') && (v != null || whole), persons: !!window.LibraryPersons && linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), stats: linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), dicts: (v != null || whole) && !!chap, outline: v != null || /:/.test(label) || (whole && secVs.length > 0) };
+    const rabbinic = !!rcCorpusOf(title), talmud = /^(Bavli|Yerushalmi)$/.test(rcCorpusOf(title) || '');
+    const wait = { sages: /^(Talmud|Midrash)$/.test((g.cats && g.cats[0]) || ''), things: !!window.LibraryThings && (linksUI.TANAKH_BOOKS.has(title) || rabbinic) && (talmud ? /^\d+(?:[ab]|:\d+)$/.test(chap || '') : /^\d+$/.test(chap || '')) && (v != null || whole), persons: !!window.LibraryPersons && linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), stats: linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), dicts: (v != null || whole) && !!chap, outline: v != null || /:/.test(label) || (whole && secVs.length > 0) };
     nav.hidden = true; nav.replaceChildren();
     // Kommentare und Parallelstellen haben eigene Fenster (Kommentar-Bereich, Verknüpfungen) und stehen hier nicht mehr;
     // Personen und Orte zuerst, dann die Statistik
@@ -4624,7 +4629,7 @@
     const rc = e.target.closest('[data-rc-head]'); if (rc) { wordCardsUI.openCorpusForms(rc.dataset.rcHead, false, 'card', rc.dataset.rcCorpus === 'Tosefta' ? { corpus: { scope: 'Tosefta' } } : null, rc.dataset.rcCorpus === 'Mishnah' ? { dictionaries: window.LibraryMishnahMorph?.dictionaries?.() } : undefined); return; }
     if (e.target.closest('.apThIdx')) { apThingsIndex(); return; }
     const rcs = e.target.closest('.apRcSearch'); if (rcs) { apRcOpen(rcs.dataset.rcCode, rcs.dataset.rcCorpus); return; }
-    const rcr = e.target.closest('[data-rc-ref]'); if (rcr) { e.preventDefault(); const book = rcr.dataset.rcBook, [ch] = rcr.dataset.rcRef.split(':'), head = rcr.dataset.rcMark;
+    const rcr = e.target.closest('[data-rc-ref]'); if (rcr) { e.preventDefault(); const book = rcr.dataset.rcBook, ch = rcr.dataset.rcRef.replace(/:[^:]+$/, ''), head = rcr.dataset.rcMark;
       const ok = await jumpTo(book + ' ' + rcr.dataset.rcRef); if (ok !== false) { const P = await rcPlaces(book), pos = (P?.ch?.[ch] || []).filter(x => P.heads[x[2]] === head).map(x => [x[0], x[1], 'n']); refShared().markList(book, ch, head, pos); } return; }
     const ths = e.target.closest('.apThSearch'); if (ths) { apThingsSearch(ths.closest('.apC'), ths.dataset.thCode); return; }
     const thb = e.target.closest('.apThBack'); if (thb) { apRender(); return; }
