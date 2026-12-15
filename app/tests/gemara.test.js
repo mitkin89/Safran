@@ -633,9 +633,15 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
     assert.equal(readings.length,singles);
     for(const [ref,word,lemma,morph,,,gloss,note] of readings){
       const [segment,n]=ref.split('.');
-      const hit=at(address(segment),n-1,word,edition).analyses.find(a=>a.gemara);
+      const addr=address(segment);
+      const original=data.readings[data.units[addr][n-1]];
+      assert.match(data.labels[original[1]],/KI-Einzellesung/,ref);
+      assert.deepEqual([original[2][0][0],original[2][0][1],original[2][0][3]],[lemma,morph,gloss],ref);
+      const hit=at(addr,n-1,word,edition).analyses.find(a=>a.gemara);
       assert.ok(hit,ref);
-      assert.match(hit.gemara,/KI-Einzellesung/);
+      const review=data.verbReviews?.[addr]?.[n-1];
+      assert.equal(hit.gemara,data.labels[review?.[1] || original[1]],ref);
+      if(review?.[1]==='verb-open') assert.match(hit.gemara,/Deutung offen/,ref);
       assert.deepEqual([hit.lemma,hit.morph,hit.gloss],[lemma,morph,gloss],ref);
       if(note!=='-') assert.ok(hit.note.includes(note),ref);
     }
@@ -1145,4 +1151,30 @@ test('Berakhot keeps the relative clause, prayer posture and the perfect after �
   assert.equal(read('[68,20]',14)[1],'HVNp3ms');
   assert.match(read('[68,20]',14)[5],/Partizip/);
   assert.match(read('[7,21]',10)[5],/femininen Anrede/);
+});
+
+test('Bavli verb comparisons apply to the pointed position and retain the academy record',()=>{
+  const data = window.GEMARA_CARDS.Berakhot;
+  const addr = '[18,24]';
+  const base = data.readings[data.units[addr][9]];
+  const hit = at(addr,9,'מְלֵאָה');
+  assert.match(hit.badge,/KI-Einzellesung · Quellenvergleich/);
+  assert.ok(hit.maagarim.links.length);
+  assert.equal(hit.analyses[0].gloss,'sie erfüllt');
+  assert.equal(hit.analyses[0].morph,'HVqrfsa');
+  assert.match(hit.analyses[0].note,/direktes Objekt/);
+  assert.notEqual(base[2][0][1],hit.analyses[0].morph);
+  assert.ok(!at(addr,9,'מלאה').analyses.some(a=>a.gemara));
+  const kept = at('[3,7]',21,'שֶׁהַכֹּהֲנִים');
+  assert.match(kept.analyses[0].note,/Priesteramts/);
+  assert.match(kept.badge,/KI-Gegenprüfung/);
+});
+
+test('open Bavli comparisons explain the uncertainty without changing the prior analysis',()=>{
+  script('bavli-maagarim/sukkah.js');
+  script('gemara/sukkah.js');
+  const hit = at('[69,14]',8,'כְּשֵׁרָה',window.BAVLI_BOOKS.Sukkah);
+  assert.match(hit.badge,/Deutung offen/);
+  assert.match(hit.analyses[0].note,/Etrog/);
+  assert.ok(hit.maagarim.links.length);
 });

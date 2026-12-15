@@ -212,8 +212,23 @@ def patterns(word):
 
 def training(early):
     source = js_value(APP / 'gemara/berakhot.js', '{"title":')
-    for ids in source['units'].values():
-        yield [(source['readings'][i][0], source['readings'][i][2][0]) if i else ('', None) for i in ids]
+    # Reproduce the training sample used before the seven Berakhot revisions.
+    # These inputs are never used as readings on the corrected Berakhot cards.
+    frozen = {r['ref']: r for r in table('training-berakhot')}
+    for addr, ids in source['units'].items():
+        seq = [(source['readings'][i][0], source['readings'][i][2][0]) if i else ('', None) for i in ids]
+        if frozen:
+            prefix = reference('bavli', addr) + '.'
+            for i, (word, _) in enumerate(seq):
+                row = frozen.pop(prefix + str(i+1), None)
+                if row:
+                    if word != row['word']:
+                        raise ValueError(f'Changed Berakhot training word at {row["ref"]}')
+                    seq[i] = word, reading(row['lemma'], row['morph'], '', row['gloss'],
+                                           row['role'], '', row['subject'].strip('-'))
+        yield seq
+    if frozen:
+        raise ValueError(f'Missing Berakhot training position {next(iter(frozen))}')
     for segment in early.values():
         yield segment
 

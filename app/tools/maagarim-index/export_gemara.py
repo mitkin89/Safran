@@ -18,7 +18,8 @@ DETAIL = ['Blatt','Segment','Wort Nr.','Wort','Prüfstand','Lesart Nr.','Grundfo
           'Siegal S. · Formvergleich','Maʾagarim-ID','Verbalansatz']
 QUERY = """SELECT s.blatt, s.segment, s.wort_nr, s.wort, a.status, l.alternative,
 l.lemma,l.morph,l.subjekt,l.bedeutung,l.funktion,l.hinweis,l.beleg,a.siegal_vergleich,s.maagarim_id,l.verbalansatz
-FROM stelle s JOIN analyse a ON a.id=s.analyse_id
+FROM stelle s LEFT JOIN verbpruefung v USING(traktat_id,blatt,segment,wort_nr)
+JOIN analyse a ON a.id=COALESCE(v.analyse_id,s.analyse_id)
 LEFT JOIN lesart l ON l.analyse_id=a.id WHERE s.traktat_id=? ORDER BY s.id,l.alternative"""
 INFO = [
  'Alle 37 Traktate. Die Wortnummer zählt ab 1 im ursprünglichen Segment der Sefaria-Ausgabe in Safran. Die Zählung behält ausgelassene Positionen bei.',
@@ -28,6 +29,7 @@ INFO = [
  'In Berakhot wurden außerhalb von 11a–17b die Satzsprachen von zwei KI-Lesern verglichen. Das ist eine eigene Prüfung. Details enthält der separate Berakhot-Export.',
  'Schabbat 2a–157b umfasst 1.827 einzelne KI-Lesungen. Die übrigen Wortstellen beruhen auf Formvergleichen, Regeln und ergänzenden Vorschlägen. Die regelgestützte Zweitbewertung mit verdeckter Herkunft der Vorschläge ersetzt keine vollständige Einzelprüfung.',
  'In Eruvin 2a–105a kommen zu 2.268 KI-Einzellesungen 8.691 Einzelprüfungen mit gesonderter Kennzeichnung verbleibender Unsicherheit hinzu. Alle ersten Lesarten durchlaufen den automatischen Abgleich mit den erfassten Formen und Paradigmen sowie Maʾagarim. Die Bücher wurden nicht erneut durchgesehen.',
+ 'Der KI-Verbvergleich ergänzt 6.037 Stellen. Die Detailtabellen zeigen die aktuelle Lesung. Bei unveränderter Lesung bleibt der bisherige Prüfstand erhalten. Die Gegenprüfung und die Blattstatistik dokumentieren den ursprünglichen Berakhot-Abgleich.',
  'Weitere Stellen beruhen auf maschinellen Vorschlägen oder vorhandenen Belegen. Ein Wörterbucheintrag belegt allein keine Satzfunktion.',
  'Bei Maʾagarim mit ergänzendem Formvorschlag ist das Lemma lokal belegt. Die Flexion ist anhand der Vokalisation ergänzt. Vergleiche belegen keine Satzbedeutung.',
  'Die gedruckte Seitenzahl bei Formvergleich verweist auf ein passendes Konsonantenmuster. Sie belegt keine eindeutige Flexion an dieser Stelle.',
@@ -58,7 +60,9 @@ def export(db, directory):
     codes = descriptions(db)
     counts = {}
     for tid, title, size, excluded in db.execute('SELECT id,titel,woerter,ausgeschlossen FROM traktat ORDER BY id'):
-        c = Counter(dict(db.execute("""SELECT status, count(*) FROM stelle s JOIN analyse a ON s.analyse_id=a.id
+        c = Counter(dict(db.execute("""SELECT status, count(*) FROM stelle s
+                                      LEFT JOIN verbpruefung v USING(traktat_id,blatt,segment,wort_nr)
+                                      JOIN analyse a ON a.id=COALESCE(v.analyse_id,s.analyse_id)
                                       WHERE traktat_id=? GROUP BY status""",(tid,))))
         assert c.total()+excluded == size
         c['excluded'] = excluded
@@ -90,7 +94,7 @@ def export(db, directory):
             found = c['academy']+c['variant']+c['corroborated']
             unknown = c['open'] + c['pilot-unresolved'] + sum(n for k, n in c.items() if k.endswith('-open'))
             singles = sum(n for k, n in c.items() if k.endswith('-terminal') or k in (
-                SHABBAT, 'eruvin-context', 'eruvin-reviewed', 'eruvin-review-uncertain',
+                SHABBAT, 'verb-fix', 'eruvin-context', 'eruvin-reviewed', 'eruvin-review-uncertain',
                 'yoma-reviewed', 'yoma-review-uncertain'))
             other = size-c['excluded']-checked-pilot-found-unknown-singles
             start.write_row(nr,0,[title,size,c['excluded'],size-c['excluded'],checked,pilot,found,other,unknown,singles],
@@ -108,8 +112,9 @@ def export(db, directory):
             SELECT analyse_id, max(lemma<>'') AS head, max(morph<>'') AS grammar,
                 max(bedeutung<>'') AS gloss, count(*)>1 AS alternatives FROM lesart GROUP BY analyse_id)
             SELECT t.titel, count(*),sum(head),sum(grammar),sum(gloss),sum(alternatives),count(*)-sum(head)
-            FROM stelle s JOIN traktat t ON t.id=s.traktat_id
-            LEFT JOIN flags f ON f.analyse_id=s.analyse_id GROUP BY t.id ORDER BY t.id""")
+            FROM stelle s LEFT JOIN verbpruefung v USING(traktat_id,blatt,segment,wort_nr)
+            JOIN traktat t ON t.id=s.traktat_id
+            LEFT JOIN flags f ON f.analyse_id=COALESCE(v.analyse_id,s.analyse_id) GROUP BY t.id ORDER BY t.id""")
         for nr,r in enumerate(rows,1):
             coverage.write_row(nr,0,r)
             sums = [x+y for x,y in zip(sums,r[1:])]
@@ -154,7 +159,7 @@ def export(db, directory):
                         if title == 'Berakhot':
                             b+=1
                             ber.write_row(b,0,row)
-                            if raw[4] in CHECKED:
+                            if 11 <= int(raw[0][:-1]) <= 17:
                                 a+=1
                                 checked_sheet.write_row(a,0,row)
         ber.autofilter(0,0,b,len(DETAIL)-1)

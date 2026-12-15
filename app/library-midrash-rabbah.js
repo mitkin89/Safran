@@ -214,7 +214,9 @@ window.MidrashRabbah = (() => {
     const data = window.GEMARA_CARDS?.[book.title];
     if (!data || data.title !== book.title || data.textHash !== book.textHash) return;
     const hit = data.readings[data.units[address]?.[index]];
-    if (hit && hit[0] === pointed(word).replace(/[״"]+$/u, '')) return hit;
+    if (!hit || hit[0] !== pointed(word).replace(/[״"]+$/u, '')) return;
+    const review = data.verbReviews?.[address]?.[index];
+    return review && review[0] === hit[0] ? review : hit;
   }
 
   function jerusalemEntry(book, address, index, word) {
