@@ -534,6 +534,7 @@ for(const [title,slug,pageCount,words,singles,alternatives] of [
   ['Nedarim','nedarim',176,28567,1210,3708],
   ['Nazir','nazir',129,23867,1392,3167],
   ['Sotah','sotah',96,33922,773,3186],
+  ['Gittin','gittin',178,55667,1026,6995],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -726,4 +727,36 @@ test('Sotah keeps homographs, split words and the final baraita at their source 
   assert.equal(first('[97,15]',5,'הַחׇכְמָה'),undefined);
   assert.equal(first('[97,15]',6,'תָּנוּ').gloss,'es lehrten');
   assert.match(first('[97,16]',12,'מִשֶּׁמֵּת').note,/Baraita/);
+});
+
+test('Gittin preserves quotation boundaries, split words and rival readings of the same verse',()=>{
+  script('bavli-maagarim/gittin.js');
+  script('bavli-context/gittin.js');
+  const data=script('gemara/gittin.js');
+  const edition=window.BAVLI_BOOKS.Gittin;
+  const first=(addr,i,word)=>at(addr,i-1,word,edition).analyses.find(a=>a.gemara);
+  const completed=new Map([[2,4],[3,95],[4,315],[5,72],[178,303],[179,152]]);
+  for(const [addr,ids] of Object.entries(data.units)){
+    const [page]=JSON.parse(addr);
+    if(!completed.has(page)) continue;
+    for(const id of ids) if(id){
+      assert.equal(data.readings[id][1],'gittin-terminal');
+      completed.set(page,completed.get(page)-1);
+    }
+  }
+  for(const [page,remaining] of completed) assert.equal(remaining,0,String(page));
+  assert.equal(first('[2,5]',4,'רַבָּה').gloss,'Rabba');
+  assert.equal(first('[3,1]',1,'רָבָא').gloss,'Rava');
+  assert.match(first('[3,1]',7,'לְקַיְּימוֹ').note,/Jastrow/);
+  assert.equal(first('[5,0]',11,'דִּתְנַן').gloss,'denn wir haben gelernt');
+  assert.equal(first('[5,0]',17,'עַל'),undefined);
+  assert.equal(first('[42,1]',8,'בַּעַל').gloss,'der Eigentümer');
+  assert.match(first('[66,6]',17,'י').note,/unsicher/);
+  assert.equal(first('[102,15]',30,'הַבַּיִת״'),undefined);
+  assert.match(first('[102,15]',31,'תְּנַן').note,/Waisen/);
+  assert.equal(first('[126,1]',3,'בַּעַל').gloss,'der Ehemann');
+  assert.equal(first('[143,0]',5,'בְּעַל').lemma,'ב/על');
+  assert.equal(first('[178,10]',10,'כִּי').gloss,'weil');
+  assert.equal(first('[178,10]',23,'כִּי').gloss,'wenn');
+  assert.match(first('[179,4]',3,'שַׁלַּח״').note,/umstritten/);
 });
