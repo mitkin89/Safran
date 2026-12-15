@@ -176,7 +176,7 @@ class Output:
                 key = (status,options,pages)
                 ident = db_index.setdefault(key,self.last+1+len(db_index))
                 observations.append((tid,daf,int(number),i+1,word,ident,witness))
-                # Preserve explicitly open positions in Nesikin, including those without a reading.
+                # Preserve explicitly open positions, including those without a reading.
                 if status == slug + '-open' or (options and (comparison or review or status in SUPPLEMENT
                                                           or status == opening_status or status in sc.LABELS)):
                     entry = (words[i],status,options,pages)

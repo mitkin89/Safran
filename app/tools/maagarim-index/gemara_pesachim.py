@@ -1,4 +1,4 @@
-"""Shared proposals for Bavli tractates from Pesachim through Horayot. Keep source readings distinct from morphological suggestions."""
+"""Shared proposals for Bavli tractates from Pesachim through Tamid. Keep source readings distinct from morphological suggestions."""
 from collections import defaultdict
 import re
 
@@ -14,20 +14,26 @@ NESIKIN = {
     'Sanhedrin': 'Sanhedrin', 'Makkot': 'Makkot', 'Shevuot': 'Schewuot',
     'Avodah Zarah': 'Avoda Sara', 'Horayot': 'Horajot',
 }
+KODASCHIM = {
+    'Zevachim': 'Sewachim', 'Menachot': 'Menachot', 'Chullin': 'Chullin',
+    'Bekhorot': 'Bechorot', 'Arakhin': 'Arachin', 'Temurah': 'Temura',
+    'Keritot': 'Keritot', 'Meilah': 'Meila', 'Tamid': 'Tamid',
+}
+WITH_PENDING = {**NESIKIN, **KODASCHIM}
 TITLES = {
     'Pesachim': 'Pessachim', 'Yoma': 'Joma', 'Sukkah': 'Sukka',
     'Beitzah': 'Beitza', 'Rosh Hashanah': 'Rosch Haschana', 'Taanit': 'Taanit',
     'Megillah': 'Megilla', 'Moed Katan': 'Moed Katan', 'Chagigah': 'Chagiga',
     'Yevamot': 'Jevamot', 'Ketubot': 'Ketubot', 'Nedarim': 'Nedarim', 'Nazir': 'Nazir', 'Sotah': 'Sota', 'Gittin': 'Gittin',
     'Kiddushin': 'Kidduschin',
-    **NESIKIN,
+    **WITH_PENDING,
 }
 CARD_LABELS = {
     title: {k.replace('eruvin-', book_slug(title) + '-'): v.replace('Eruvin', label)
             for k, v in (er.CARD_LABELS if title == 'Yoma' else er.LABELS).items()}
     for title, label in TITLES.items()
 }
-for title, label in NESIKIN.items():
+for title, label in WITH_PENDING.items():
     CARD_LABELS[title].update({
         book_slug(title) + '-open': label + ' · Analyse offen',
         book_slug(title) + '-partial': label + ' · unvollständiger Vorschlag',
@@ -128,7 +134,7 @@ class Comparison(er.Comparison):
             self.review = YomaReview()
         self.table = comparison_table(title)
         self.pending = {}
-        if title in NESIKIN:
+        if title in WITH_PENDING:
             for row in table(book_slug(title) + '-pending'):
                 ref = row['ref']
                 if ref in self.pending or row['status'] not in ('open', 'partial'):

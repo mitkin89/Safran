@@ -1,4 +1,4 @@
-"""Filterable first readings with position-bound evidence for Bavli tractates from Pesachim through Horayot."""
+"""Filterable first readings with position-bound evidence for Bavli tractates from Pesachim through Tamid."""
 import argparse
 from collections import Counter, defaultdict
 from contextlib import closing
@@ -12,8 +12,9 @@ from compare_gemara import Comparison, segments
 from eruvin_lexica import (Lexica, PESACHIM, SUKKAH, YOMA, BEITZAH, ROSH_HASHANAH,
                            TAANIT, MEGILLAH, MOED_KATAN, CHAGIGAH, YEVAMOT, KETUBOT, NEDARIM, NAZIR, SOTAH, GITTIN,
                            KIDDUSHIN, BAVA_KAMMA, BAVA_METZIA, BAVA_BATRA, SANHEDRIN,
-                           MAKKOT, SHEVUOT, AVODAH_ZARAH, HORAYOT)
-from gemara_pesachim import NESIKIN, TITLES, comparison_table
+                           MAKKOT, SHEVUOT, AVODAH_ZARAH, HORAYOT,
+                           ZEVACHIM, MENACHOT, CHULLIN, BEKHOROT, ARAKHIN, TEMURAH, KERITOT, MEILAH, TAMID)
+from gemara_pesachim import WITH_PENDING, TITLES, comparison_table
 from export_berakhot_check import context
 from export_gemara import APP, QUERY, descriptions, details
 from gemara_comparison import skeleton
@@ -47,6 +48,15 @@ def export(db, path, title='Pesachim'):
         'Shevuot': ('Schewuot 2b–49b', SHEVUOT, 95),
         'Avodah Zarah': ('Avoda Sara 2a–76b', AVODAH_ZARAH, 150),
         'Horayot': ('Horajot 2a–14a', HORAYOT, 25),
+        'Zevachim': ('Sewachim 2a–120b', ZEVACHIM, 236),
+        'Menachot': ('Menachot 2a–110a', MENACHOT, 217),
+        'Chullin': ('Chullin 2a–142a', CHULLIN, 281),
+        'Bekhorot': ('Bechorot 2a–61a', BEKHOROT, 119),
+        'Arakhin': ('Arachin 2a–34a', ARAKHIN, 65),
+        'Temurah': ('Temura 2a–34a', TEMURAH, 65),
+        'Keritot': ('Keritot 2b–28b', KERITOT, 53),
+        'Meilah': ('Meila 2a–22a', MEILAH, 41),
+        'Tamid': ('Tamid 26a–32b', TAMID, 12),
     }[title]
     slug = book_slug(title)
     tid, expected = db.execute("SELECT id,woerter-ausgeschlossen FROM traktat WHERE titel=?", (title,)).fetchone()
@@ -141,7 +151,7 @@ def export(db, path, title='Pesachim'):
             raise ValueError(f'Incomplete {title} export')
         ws.autofilter(0, 0, count, len(widths) - 1)
         fields = ['count', 'single', 'uncertain', 'table', 'academy', 'none', 'hint', 'same', 'different']
-        if title in NESIKIN:
+        if title in WITH_PENDING:
             fields.extend(['open', 'partial'])
         index.freeze_panes(1, 1)
         index.set_column(0, len(fields), 19)
@@ -150,7 +160,7 @@ def export(db, path, title='Pesachim'):
                                'Form oder Paradigma', 'Maʾagarim vergleichbar', 'Kein Vergleichstreffer',
                                'Davon mit Wörterbuchhinweis', 'Zweiter Vergleich · Lemma und Code gleich',
                                'Zweiter Vergleich · Code weicht ab'], header)
-        if title in NESIKIN:
+        if title in WITH_PENDING:
             index.write_row(0, len(fields) - 1, ['Analyse offen', 'Unvollständiger Vorschlag'], header)
         line = 2
         for i, (daf, page) in enumerate(pages.items(), 1):
@@ -163,7 +173,7 @@ def export(db, path, title='Pesachim'):
         intro.set_default_row(64)
         intro.write_row(0, 0, [heading, f'Gemara · {page_count} Blattseiten mit Belegen'], header)
         pending = (f"{totals['open']} Stellen ohne Analyse, {totals['partial']} unvollständige Vorschläge. "
-                   if title in NESIKIN else '')
+                   if title in WITH_PENDING else '')
         notes = [
             ('Lesen', f"{count} Wortstellen. Unter „Blätter“ führt ein Klick zur ersten Zeile der Seite. "
              "Das Blatt „Wortstellen“ zeigt die erste Lesart je Position. Alternativen stehen in Safran."),
@@ -176,7 +186,7 @@ def export(db, path, title='Pesachim'):
             ('Grammatik', 'Die Seitenangaben stammen aus lokalen Tabellen zu Bar-Asher Siegal (2013) und '
              'Sokoloff, DJBA (2002). Die Bücher wurden nicht erneut durchgesehen. Ein übereinstimmendes '
              'Konsonantenmuster allein sichert die Analyse im Satz nicht.'),
-            ('Zweiter Vergleich', f"Ein Algorithmus vergleicht mit {len(model.books)} anderen Traktaten anhand der punktierten "
+            ('Zweiter Vergleich', f"Ein Algorithmus vergleicht mit {model.training_description()} anhand der punktierten "
              f"Wörter und Positionslücken. Bei {totals['same']} Stellen stimmen Lemma und Code überein. "
              f"Bei {totals['different']} weicht der Code ab. Die Quellen überschneiden sich."),
             ('Wörterbücher', f"Für {totals['hint']} Stellen ohne Vergleichstreffer gibt es Suchhinweise in "

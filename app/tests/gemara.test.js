@@ -545,6 +545,15 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
   ['Shevuot','shevuot',95,29130,60,3467,513],
   ['Avodah Zarah','avodah-zarah',150,48585,78,5723,1526],
   ['Horayot','horayot',25,11675,86,1411,159],
+  ['Zevachim','zevachim',236,63998,68,6843,1585],
+  ['Menachot','menachot',217,66743,68,6918,1735],
+  ['Chullin','chullin',281,85644,88,10426,2902],
+  ['Bekhorot','bekhorot',119,36655,65,4047,1050],
+  ['Arakhin','arakhin',65,21836,62,2373,509],
+  ['Temurah','temurah',65,21349,53,2562,477],
+  ['Keritot','keritot',53,23739,86,2554,452],
+  ['Meilah','meilah',41,6287,72,761,135],
+  ['Tamid','tamid',12,2496,141,282,96],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -588,9 +597,10 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
       }
     }
     assert.equal(pending.size,0);
-    const firstPage=['Yevamot','Nedarim','Sanhedrin','Shevuot'].includes(title)?3:2;
+    const firstPage=title==='Tamid'?50:['Yevamot','Nedarim','Sanhedrin','Shevuot','Keritot'].includes(title)?3:2;
     // Nedarim 45b, 52a and 57a contain only Mishnah. Nazir 33b is empty. Bava Batra 158a is Mishnah.
-    const gaps=({Nedarim:[89,102,112],Nazir:[65],'Bava Batra':[314]})[title] || [];
+    // Zevachim 71a and 112b and Tamid 30b and 31a contain only Mishnah.
+    const gaps=({Nedarim:[89,102,112],Nazir:[65],'Bava Batra':[314],Zevachim:[140,223],Tamid:[59,60]})[title] || [];
     const expectedPages=Array.from({length:pageCount+gaps.length},(_,i)=>i+firstPage);
     assert.deepEqual(pages,new Set(expectedPages.filter(page=>!gaps.includes(page))));
     assert.deepEqual([count,individual,multiple],[words,singles,alternatives]);
@@ -837,4 +847,22 @@ test('Nesikin preserves citation gaps, textual variants and unresolved readings'
   assert.match(open.badge,/Analyse offen/);
   assert.ok(!open.analyses.some(a=>a.gemara));
   assert.match(first('[26,5]',23,'תֵּיקוּ',hor).note,/Schlussformel/);
+});
+
+test('Kodaschim preserves the different suffixes in Keritot and the page boundary in Tamid',()=>{
+  const load=(title,slug)=>{
+    script('bavli-maagarim/'+slug+'.js');
+    script('bavli-context/'+slug+'.js');
+    script('gemara/'+slug+'.js');
+    const book=window.BAVLI_BOOKS[title];
+    return (addr,n,w)=>at(addr,n-1,w,book).analyses.find(a=>a.gemara);
+  };
+  const keritot=load('Keritot','keritot');
+  assert.equal(keritot('[55,7]',19,'בָּנָיִךְ״').morph,'HNcmpc/Sp2fs');
+  assert.equal(keritot('[55,7]',22,'בָּנֶיךָ').morph,'HNcmpc/Sp2ms');
+  assert.equal(keritot('[55,7]',24,'בּוֹנָיִךְ').lemma,'בנה');
+  const tamid=load('Tamid','tamid');
+  assert.equal(tamid('[53,17]',3,'אִישׁ'),undefined);
+  assert.match(tamid('[54,1]',11,'מַתְנִיתָא').note,/Middot/);
+  assert.equal(tamid('[61,10]',8,'דְּשַׁיִשׁ').gloss,'aus Marmor');
 });

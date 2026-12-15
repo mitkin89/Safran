@@ -42,6 +42,15 @@ MAKKOT = tractate(r'Ma(?:cc?|kk?(?:ot)?)')
 SHEVUOT = tractate(r'Shevuot|Sc?heb(?:u(?:oth)?)?')
 AVODAH_ZARAH = tractate(r'Ab\.?\s*(?:Zar|sar)a?|Avodah Zarah|Az')
 HORAYOT = tractate(r'Hor(?:aj(?:ot)?|ayot)?')
+ZEVACHIM = tractate(r'(?:Zeb|Seb|Zev)(?:ach(?:im)?)?')
+MENACHOT = tractate(r'Men(?:ach(?:oth?)?)?')
+CHULLIN = tractate(r'(?:Ch|Ḥ)ull?(?:in)?')
+BEKHOROT = tractate(r'Be(?:kh|ch)(?:or(?:oth?)?)?')
+ARAKHIN = tractate(r'Ara(?:kh|ch)(?:in)?')
+TEMURAH = tractate(r'Tem(?:urah?)?')
+KERITOT = tractate(r'Ker(?:ith?|itot)?')
+MEILAH = tractate(r'Me[iï]l(?:ah?)?')
+TAMID = tractate(r'Tam(?:id)?')
 OTHER = re.compile(r'(?:\b[YyJj]\.|\bTosef\w*\.?|\bTos\.)\s*$')
 
 
@@ -69,6 +78,9 @@ class Lexica:
             BAVA_KAMMA: ('Kam', 'kam', 'Bk', 'BK'), BAVA_METZIA: ('Met', 'met', 'Mez', 'mez', 'Bm', 'BM'),
             BAVA_BATRA: ('Bat', 'bat', 'Bb', 'BB'), SANHEDRIN: ('Snh', 'Sanh'), MAKKOT: ('Mac', 'Mak'),
             SHEVUOT: ('Sheb', 'Scheb', 'Shev'), AVODAH_ZARAH: ('Zar', 'sar', 'Az'), HORAYOT: ('Hor',),
+            ZEVACHIM: ('Zeb', 'Seb', 'Zev'), MENACHOT: ('Men',), CHULLIN: ('Chul', 'Ḥul'),
+            BEKHOROT: ('Bekh', 'Bech'), ARAKHIN: ('Arakh', 'Arach'), TEMURAH: ('Tem',),
+            KERITOT: ('Ker',), MEILAH: ('Meïl', 'Meil'), TAMID: ('Tam',),
             SOTAH: ('Sot',), GITTIN: ('Git',), KIDDUSHIN: ('Kid',),
         }[pattern]
         _, self.heads = lexica()

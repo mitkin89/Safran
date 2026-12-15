@@ -56,6 +56,11 @@ class Comparison:
         self.prior = Counter()
         self.books = set()
 
+    def training_description(self):
+        if self.books == {'niddah'}:
+            return 'dem Traktat Niddah'
+        return f'{len(self.books)} anderen Traktaten'
+
     def train(self, folder):
         for path in sorted(folder.glob('*.js')):
             if path.stem in EXCLUDED:

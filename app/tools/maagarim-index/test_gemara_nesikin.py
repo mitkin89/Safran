@@ -3,10 +3,10 @@ import unittest
 import eruvin_lexica as lex
 from gemara_analysis import reading
 from gemara_evidence import APP, book_slug, clean, js_value, table
-from gemara_pesachim import Comparison, Model, NESIKIN
+from gemara_pesachim import Comparison, Model, WITH_PENDING
 
 
-class NesikinTests(unittest.TestCase):
+class NesikinAndKodaschimTests(unittest.TestCase):
     def test_dictionary_abbreviations_keep_parallel_sources_separate(self):
         for pattern, first, second, third in (
             (lex.BAVA_KAMMA, 'B. Kam.', 'B. kam.', 'bBk'),
@@ -17,6 +17,15 @@ class NesikinTests(unittest.TestCase):
             (lex.SHEVUOT, 'Shebu.', 'Schebu.', 'bSchebuoth'),
             (lex.AVODAH_ZARAH, 'Ab. Zar.', 'Ab. sar.', 'bAz'),
             (lex.HORAYOT, 'Hor.', 'Horaj.', 'bHoraj'),
+            (lex.ZEVACHIM, 'Zeb.', 'Seb.', 'bZebach'),
+            (lex.MENACHOT, 'Men.', 'Menachot', 'bMenach'),
+            (lex.CHULLIN, 'Ḥull.', 'Chull.', 'bChull'),
+            (lex.BEKHOROT, 'Bekh.', 'Bech.', 'bBechor'),
+            (lex.ARAKHIN, 'Arakh.', 'Arach.', 'bArach'),
+            (lex.TEMURAH, 'Tem.', 'Temurah', 'bTemura'),
+            (lex.KERITOT, 'Ker.', 'Kerith.', 'bKerith'),
+            (lex.MEILAH, 'Meïl.', 'Meïla', 'bMeila'),
+            (lex.TAMID, 'Tam.', 'Tamid', 'bTamid'),
         ):
             with self.subTest(first=first):
                 text = f'{first} 2ᵃ. {second} 3ᵇ. {third} 4a. Y. {first} 5b. Tosef. {second} 6a.'
@@ -44,8 +53,15 @@ class NesikinTests(unittest.TestCase):
         original = reading('שבע', 'HVhrmsa', 'Test', 'Vers')
         self.assertEqual(model.choose(word, [], [], 'H', 'verse', (original,))[4], 'Vers')
 
+    def test_menachot_domain_gloss_respects_verse_priority(self):
+        model = Model('Menachot')
+        word = clean('הַמִּנְחָה')
+        self.assertEqual(model.choose(word, [], [], 'H', 'open', ())[4], 'das Speiseopfer')
+        original = reading('ה/מנחה', 'HTd/Ncfsa', 'Test', 'Vers')
+        self.assertEqual(model.choose(word, [], [], 'H', 'verse', (original,))[4], 'Vers')
+
     def test_contributions_and_morpheme_boundaries(self):
-        for title, label in NESIKIN.items():
+        for title, label in WITH_PENDING.items():
             with self.subTest(title=title):
                 slug = book_slug(title)
                 cards = js_value(APP / 'gemara' / (slug + '.js'), '{"title":')
