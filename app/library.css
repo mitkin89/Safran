@@ -3903,3 +3903,4 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #sOut .tsRes:hover, #sOut .tsRes:focus { background: var(--hover, #8881); }
 #sOut .tsRes .t { font-weight: 600; }
 #sOut .tsCtx { font-size: 1.15em; margin-top: 2px; }
+#sOut .tsCtx .tsHit { background: var(--hl, #f2c94c55); color: inherit; font-weight: 700; border-radius: 3px; padding: 0 2px; }

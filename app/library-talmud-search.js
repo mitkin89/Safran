@@ -28,7 +28,7 @@ window.LibraryTalmudSearch = (() => {
   const IDS = {pos:'gPos', stem:'gStem', tense:'gTense', person:'gPerson', gender:'gGender', number:'gNumber', state:'gState', suffix:'gSuffix', article:'gArticle'};
 
   function create({$, esc, load, readSource, openRef, showResults}) {
-    const t = s => window.I18N ? I18N.t(s) : s, MR = () => window.MidrashRabbah;
+    const t = (s, ...a) => window.I18N ? I18N.t(s, ...a) : s, MR = () => window.MidrashRabbah;
     const form = $('#gForm'), book = $('#gBook'), tanachOptions = book.innerHTML;
     // Korpus- und Herkunftsauswahl vor dem Buch
     const corpusSel = document.createElement('label'); corpusSel.innerHTML = `${esc(t('Korpus'))} <select id="gCorpus"><option value="">${esc(t('Tanach (Westminster)'))}</option><option value="bavli">${esc(t('Bavli'))}</option><option value="yerushalmi">${esc(t('Jeruschalmi'))}</option><option value="talmud">${esc(t('Bavli und Jeruschalmi'))}</option></select>`;
@@ -95,7 +95,7 @@ window.LibraryTalmudSearch = (() => {
       // Kontext der gezeigten Treffer nachladen (Wörter um das Treffwort, aus dem Lesetext)
       if (K.context) for (const [i, h] of shown.slice(0, 200).entries()) {
         const s = cat.segs[(h[0] >> 2) >> 10], hit = {unit:(h[0] >> 2) >> 10, token:(h[0] >> 2) & 1023, title:cat.books[s[0]].title, version:'merged', targetForms:null};
-        K.context({...hit, targetForms:{includes:() => true}}).then(part => { if (my !== token || !part) return; const el = out.querySelector(`.tsRes[data-ti="${i}"] .tsCtx`); if (el) el.innerHTML = (part.before ? '… ' : '') + part.he.map(w => w.on ? `<b>${esc(w.t)}</b>` : esc(w.t)).join(' ') + (part.after ? ' …' : ''); }).catch(() => {});
+        K.context({...hit, targetForms:{includes:() => true}}).then(part => { if (my !== token || !part) return; const el = out.querySelector(`.tsRes[data-ti="${i}"] .tsCtx`); if (el) el.innerHTML = (part.before ? '… ' : '') + part.he.map(w => w.on ? `<mark class="tsHit">${esc(w.t)}</mark>` : esc(w.t)).join(' ') + (part.after ? ' …' : ''); }).catch(() => {});
       }
     }
     form.addEventListener('submit', e => { if (!corpus()) return; e.preventDefault(); e.stopImmediatePropagation(); run().catch(() => { $('#sInfo').textContent = t('Die Suche ist fehlgeschlagen.'); }); }, true);
