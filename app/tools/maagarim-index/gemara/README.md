@@ -196,6 +196,21 @@ Die Datei [eruvin-review.tsv](eruvin-review.tsv) enthält je Position eine KI-Ei
 - Verwendet wurden die lokalen digitalen Artikel von Jastrow, Levy und Krauss unter `app/bundled/dict` sowie stellenweise Raschi zu Eruvin in der hebräischen Sefaria-Ausgabe. Die Maʾagarim-Stellendaten, OSHB, die Formtabellen und die in Safran erfassten Verweise auf Bar-Asher Siegal und Sokoloff dienen dem Abgleich. Für die beiden letztgenannten Bücher lagen keine vollständigen Originalausgaben zur direkten Prüfung vor. Automatisch ergänzte Treffer und Seitenverweise zählen nicht als direkte Lektüre.
 - Auf 29b, Segment 9, stehen bei zwei Vorkommen von גריוא unterschiedliche Kongruenzsignale. Auf 103a, Segmente 20 und 22, unterscheidet der Satz die Antwort auf einen Einwand von der geänderten Ausführung einer Handlung. Auf 104b, Segmente 2–5, bleiben die konkurrierenden Herleitungen des Brunnennamens sichtbar.
 
+**Hinweise außerhalb der Prüfliste.** In den Nachbarsätzen fallen weitere Vorschläge auf. Auf 19b:22.8 folgt ברוקה als Name auf בן, während die bisherige Karte „mit ihrem Speichel“ anzeigt. Auf 19b:9.15 verlangt כשיעור bei פשוטין einen Maßbezug zu den geraden Pfosten. Auf 34b:8.12 passt „Geheimnissen“ bei כבשי schwer zu Raschis Erklärung über das Niederdrücken von Schilf. Diese drei Karten gehören zu anderen Statusgruppen und bleiben außerhalb der Zählung unverändert.
+
+| Bereich | Geprüft | Lemma geändert | Morphologie geändert | Glosse geändert | Wörterbuch | Raschi | Unsicher |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 6a–19b | 1308 | 370 | 495 | 731 | 745 | 0 | 118 |
+| 20a–33b | 1416 | 319 | 480 | 815 | 736 | 0 | 118 |
+| 34a–48b | 1002 | 190 | 332 | 623 | 175 | 546 | 48 |
+| 49a–63b | 1414 | 258 | 558 | 778 | 607 | 0 | 136 |
+| 64a–77b | 1272 | 222 | 421 | 878 | 354 | 0 | 148 |
+| 78a–91b | 1148 | 302 | 379 | 669 | 504 | 0 | 58 |
+| 92a–105a | 1131 | 253 | 396 | 703 | 530 | 0 | 98 |
+| Gesamt | 8691 | 1914 | 3061 | 5197 | 3651 | 546 | 724 |
+
+Pro Position zählt jede Änderungskategorie höchstens einmal. Für das Lemma gilt die gegliederte Grundform einschließlich der Präfixe. Die Morphologie umfasst 3053 geänderte Codes und 15 geänderte Subjektklitika mit Überschneidungen. Die Glossenzahl umfasst auch Präzisierungen. Die Satzfunktion änderte sich an 4403 Stellen. Bei den Wörterbüchern entfallen 2892 Erstbelege auf Jastrow, 677 auf Levy und 82 auf Krauss. Weitere 1675 Stellen haben einen Vergleichsverweis und 2819 stützen sich auf den Satz ohne gesonderten Einzelbeleg.
+
 Der oben beschriebene Aufbau mit `--eruvin` wendet die Einzelprüfung nach den älteren Durchläufen an. `eruvin_einzelpruefung.vorher` bewahrt alle damaligen Lesarten als JSON. Der Maʾagarim- und Formenabgleich wird für die neue Erstlesart wiederholt. Im Gesamtexport von Eruvin stehen ab Spalte AH die unmittelbare Vorgeschichte der Einzelprüfung, der Beleg und die Begründung. Die Daten lassen sich auch direkt abfragen.
 
 ```sql
