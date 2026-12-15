@@ -29,7 +29,7 @@ window.LibraryWordCards = (() => {
       line.textContent=mishnah.reading;
       host.$('#fmHead').append(line);
     }
-    if(!greek)corpusCategories(head,token);
+    if(!greek)corpusCategories(head,token,/tosefta/i.test(String(mishnah?.corpus||''))?'Tosefta':'Mishnah');
     {const mo=mishnah?.morph;if(!greek&&mo&&((typeof mo==='string'?/^H?Np/.test(mo):[].concat(mo.pos||[]).includes('Eigenname'))))corpusBacher(head,token);}
     if(!greek&&!mishnah?.gloss&&!mishnah?.reading)corpusGloss(head,mishnah?.morph,token);
     await corpora.attach({head,greek,only:true,academy:mishnah?.academy,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:mishnah.lexical?'all':mishnah.corpus||mishnah.academy?.corpus||'Mishnah',edition:mishnah.edition}:null)},()=>token===wcToken);
@@ -46,21 +46,21 @@ window.LibraryWordCards = (() => {
   }
   // Sachkategorien einer Mischna-/Tosefta-Grundform (word-card-categories.js): SDBH über das gleich geschriebene Tanach-Wort,
   // Löw (Pflanzen) und Krauss (Talmudische Archäologie) nach ihren Registern; Klick öffnet die Kategoriesuche bzw. die Stelle im Buch
-  async function corpusCategories(head,token){
+  async function corpusCategories(head,token,corpus='Mishnah'){
     const fold=s=>String(s||'').normalize('NFD').replace(/[^\u05d0-\u05ea]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]);
     const [W]=await Promise.all([lazyScript('word-card-categories.js',()=>window.WORD_CARD_CATEGORIES),window.LibraryThings?.loadLabels()]).catch(()=>[]);
     const w=W?.[fold(head)],head_=host.$('#fmHead');if(!w||token!==wcToken||!head_||head_.querySelector('.fmCats'))return;
     const e=host.esc,t=I18N.t,parts=[],more=(xs,n)=>xs.length>n?` <small class="muted">${e(I18N.t('+{} weitere',xs.length-n))}</small>`:'';
     const ref=(x,cls)=>`<button type="button" class="fmCat ${cls}" data-sref="${e(x[1])}" title="${e(x[1])}">${e(x[0])}</button>`;
     const TH=window.LibraryThings,main=TH?.rabbinicMain(w,head),sd=main?.src==='tanach'?TH.rabbinicSdbh(w,head):null;
-    if(main?.src==='lieberman'){parts.push(`<span class="fmCatSrc" title="${e(t('Bestimmung in Saul Liebermans Tosefta Kifschuta (zusammengefasst)'))}">${e(t('nach Lieberman'))}:</span> `+w.lb.slice(0,2).map(x=>{const d=TH.describeCode(x[2]);return `<button type="button" class="fmCat" ${TH.LB[x[2]]?'':`data-code="${e(x[2])}" `}title="${e(x[0]+(x[1]?' · '+x[1]:''))}">${e(d.top)}${d.fine?' › '+e(d.fine):''}</button> <a class="fmLbRef" href="https://www.sefaria.org/${encodeURIComponent(x[3].replace(/ (\d+):(\d+)$/,'.$1.$2').replace(/ /g,'_'))}" title="${e(t('Stelle bei Sefaria öffnen'))}">${e(x[0])}${x[1]?' · <i>'+e(x[1])+'</i>':''}</a>`;}).join(' / '));}
-    else if(main?.src==='editorial'){const d=TH.describeCode(main.code);parts.push(`<span class="fmCatSrc" title="${e(t('Redaktionell eingeordnet (Safran) nach der Kurzbedeutung und der Worterklärung im Kommentar'))}">${e(t('redaktionell'))}:</span> <button type="button" class="fmCat" ${TH.LB[main.code]?'':`data-code="${e(main.code)}" `}title="${e(d.en||'')}">${e(d.top)}${d.fine?' › '+e(d.fine):''}</button> `+ref([t('Erklärung'),w.ed[1]],'fmCatBook'));}
+    if(main?.src==='lieberman'){parts.push(`<span class="fmCatSrc" title="${e(t('Bestimmung in Saul Liebermans Tosefta Kifschuta (zusammengefasst)'))}">${e(t('nach Lieberman'))}:</span> `+w.lb.slice(0,2).map(x=>{const d=TH.describeCode(x[2]);return `<button type="button" class="fmCat" data-code="${e(x[2])}" title="${e(x[0]+(x[1]?' · '+x[1]:''))}">${e(d.top)}${d.fine?' › '+e(d.fine):''}</button> <a class="fmLbRef" href="https://www.sefaria.org/${encodeURIComponent(x[3].replace(/ (\d+):(\d+)$/,'.$1.$2').replace(/ /g,'_'))}" title="${e(t('Stelle bei Sefaria öffnen'))}">${e(x[0])}${x[1]?' · <i>'+e(x[1])+'</i>':''}</a>`;}).join(' / '));}
+    else if(main?.src==='editorial'){const d=TH.describeCode(main.code);parts.push(`<span class="fmCatSrc" title="${e(t('Redaktionell eingeordnet (Safran) nach der Kurzbedeutung und der Worterklärung im Kommentar'))}">${e(t('redaktionell'))}:</span> <button type="button" class="fmCat" data-code="${e(main.code)}" title="${e(d.en||'')}">${e(d.top)}${d.fine?' › '+e(d.fine):''}</button> `+ref([t('Erklärung'),w.ed[1]],'fmCatBook'));}
     else if(main){const cats=sd?TH.describeList(sd):TH.describeList([[main.code,1]]);parts.push(`<span class="fmCatSrc" title="${e(t(main.src==='de'?'Kategorie nach den deutschen Wiedergaben dieses Wortes in der Mischna (Mischnajot, Goldschmidt), eingeordnet über die Tanach-Interlinearen':main.src==='levy'?'Kategorie nach Levys Bedeutungsangabe, eingeordnet über die Tanach-Interlinearen':main.src==='jastrow'?'Kategorie nach Jastrows Bedeutungsangabe, eingeordnet über die englische Tanach-Interlineare (JPS 1985)':'SDBH-Kategorie des gleich geschriebenen Tanach-Wortes'))}">${e(t(main.src==='de'?'nach den Übersetzungen':main.src==='levy'?'nach Levy':main.src==='jastrow'?'nach Jastrow':'wie im Tanach'))}:</span> `+cats.map(c=>`<button type="button" class="fmCat" data-code="${e(c.code)}" title="${e(t('Alle Wörter dieser Kategorie im Tanach')+' · SDBH: '+c.en)}">${e(c.top)}${c.fine?' › '+e(c.fine):''}</button>`).join(' / '));}
     if(w.l&&!w.gu&&!w.gn&&(!main||TH.plantCode(main.code)))parts.push(`<span class="fmCatSrc">Löw:</span> `+w.l.slice(0,2).map(x=>ref(x,'fmCatBook')).join(' / ')+more(w.l,2));
     // Krauss' Wortregister nennt Fundstellen, keine Kategorie: nur der Paragraph, klar als „besprochen bei“ bezeichnet
     if(w.k)parts.push(`<span class="fmCatSrc" title="${e(t('Stellen, an denen Krauss das Wort in der Talmudischen Archäologie bespricht (Wortregister) – keine Sachkategorie'))}">${e(t('besprochen bei Krauss'))}:</span> `+w.k.slice(0,2).map(x=>ref([x[0].split(' › ').pop(),x[1]],'fmCatBook')).join(' / ')+more(w.k,2));
     head_.insertAdjacentHTML('beforeend',`<span class="fmCats">${parts.join(' · ')}</span>`);
-    for(const b of head_.querySelectorAll('.fmCats .fmCat'))b.addEventListener('click',()=>b.dataset.code?host.openThings?.(b.dataset.code):b.dataset.sref&&host.jumpTo(b.dataset.sref));
+    for(const b of head_.querySelectorAll('.fmCats .fmCat'))b.addEventListener('click',()=>b.dataset.code?host.openThings?.(b.dataset.code,corpus):b.dataset.sref&&host.jumpTo(b.dataset.sref)); // Kategoriesuche im Korpus der Wortkarte (Mischna bzw. Tosefta)
     for(const a of head_.querySelectorAll('.fmLbRef'))a.addEventListener('click',ev=>{if(window.api?.openExternal){ev.preventDefault();window.api.openExternal(a.href);}});
   }
   function levyGlossFor(W,head){ // Levys erste Bedeutung nur, wenn die Punktierung zum Stichwort passt (כֹּפֶר Lösegeld ≠ כָּפָר Dorf)
@@ -76,6 +76,7 @@ window.LibraryWordCards = (() => {
   const RB_VOL = { 'Ag. d. Tann. I': 2.5, 'Ag. d. Tann. II': 4.5, 'Ag. d. pal. Am. I': 8, 'Ag. d. bab. Am.': 9.5, 'Ag. d. pal. Am. II': 9.6, 'Ag. d. pal. Am. III': 11 };
   const rbGenLabel = g => { if (!g) return ''; const t = I18N.t; if (g === 'TA') return t('Übergang Tannaiten/Amoräer');
     return g.split('/').map(x => { const m = /^([ZTA])(\d)/.exec(x); return m ? t(m[1] === 'Z' ? '{}. Paar (Zugot)' : m[1] === 'T' ? '{}. Gen. Tannaiten' : '{}. Gen. Amoräer', m[2]) : x; }).join(' / '); };
+  window.__rbGenLabel = rbGenLabel;
   async function corpusBacher(head,token){
     const fold=s=>String(s||'').normalize('NFD').replace(/[^א-ת ]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]).replace(/[אה](?= |$)/g,'א').replace(/ בר /g,' בן ').trim(); // עקיבה = עקיבא
     const [B,S]=await Promise.all([lazyScript('bacher-rabbis-data.js',()=>window.BACHER_RABBIS).catch(()=>null),lazyScript('rabbis-data.js',()=>window.RABBIS).catch(()=>null)]);
@@ -369,6 +370,15 @@ window.LibraryWordCards = (() => {
       const pos = cnt.querySelector('.fmPos'); if (pos) pos.insertAdjacentHTML('afterend', ' · ' + html); else cnt.insertAdjacentHTML('afterbegin', html + ' · ');
       for (const b of cnt.querySelectorAll('.fmCat')) b.addEventListener('click', () => host.openThings?.(b.dataset.code));
     }).catch(() => {});
+    // Löw (nur bei Pflanzen) und Krauss auch an der Tanach-Wortkarte, nach den Registern zur Mischna (gleiche Punktierung)
+    if (!family && window.LibraryThings?.sachInfo) window.LibraryThings.sachInfo(lemma).then(info => {
+      const hd = host.$('#fmHead'); if (token !== wcToken || !info || !hd || hd.querySelector('.fmCats') || (!info.loew && !info.krauss)) return;
+      const e = host.esc, ref = (x, label) => `<button type="button" class="fmCat fmCatBook" data-sref="${e(x[1])}" title="${e(x[0])}">${e(label || x[0])}</button>`, parts = [];
+      if (info.loew) parts.push(`<span class="fmCatSrc">Löw:</span> ` + info.loew.slice(0, 2).map(x => ref(x)).join(' / '));
+      if (info.krauss) parts.push(`<span class="fmCatSrc" title="${e(I18N.t('Stellen, an denen Krauss das Wort in der Talmudischen Archäologie bespricht (Wortregister) – keine Sachkategorie'))}">${e(I18N.t('besprochen bei Krauss'))}:</span> ` + info.krauss.slice(0, 2).map(x => ref(x, x[0].split(' › ').pop())).join(' / '));
+      hd.insertAdjacentHTML('beforeend', `<span class="fmCats">${parts.join(' · ')}</span>`);
+      for (const b of hd.querySelectorAll('.fmCats .fmCat')) b.addEventListener('click', () => host.jumpTo(b.dataset.sref));
+    }).catch(() => {});
     const ST = await loadStems(); if (token !== wcToken) return;
     const gloss = (sk, id = lemma) => { const g = ST && ST[id] && ST[id][sk]; return g ? { text: I18N.lang === 'de' ? g[0] : g[1], u: !!g[2] } : null; };
     body.innerHTML = window.Forms.render(mdl, { esc: host.esc, t: s => I18N.t(s), current: family && cur ? { ...cur, lemma } : cur, gloss, lemmaLabel: wcLemmaLabel });
@@ -384,12 +394,14 @@ window.LibraryWordCards = (() => {
           sec.innerHTML = places.map(i => {
             const P = window.__mapPlace(i), near = window.__mapNearby(i, 8);
             return `<h4>📍 ${host.esc(I18N.t('Ort'))}: ${host.esc(P.name)} <small>${host.esc([P.type, ...wcPlaceCounts(P)].filter(Boolean).join(' · '))}</small> <button type="button" class="plMap" data-pl="${i}">🗺 ${host.esc(I18N.t('Auf der Karte zeigen'))}</button></h4>`
+              + ((acts => acts.length ? `<div class="sub plActs">${acts.map((a, n) => `<button type="button" class="plAct" data-pa="${i}:${n}" title="${host.esc(a.title)}">${host.esc(a.label)}</button>`).join(' ')}</div>` : '')(window.__placeActs ? window.__placeActs(i, { card: false }) : []))
               + `<div class="plEv">${window.__mapEvents(i, () => { if (sec.isConnected) render(); }) || ''}</div>`
               + (near.length ? `<div class="sub"><b>${host.esc(I18N.t('In der Nähe'))}</b></div><div class="plNear">${near.map(q => `<button type="button" class="plNb" data-pl="${q.i}" title="${host.esc([q.type, I18N.t(q.n === 1 ? '1 Stelle' : '{} Stellen', q.n)].filter(Boolean).join(' · '))}">${host.esc(q.name)}${q.he ? ` <bdi lang="he" dir="rtl">${host.esc(q.he.split(/[,;(]/)[0])}</bdi>` : ''} <small class="muted">${Math.round(q.km)} km</small></button>`).join('')}</div>` : '');
           }).join('');
         };
         render();
         sec.addEventListener('click', e => {
+          const pa = e.target.closest('[data-pa]'); if (pa) { const [pi, n] = pa.dataset.pa.split(':').map(Number); window.__placeActs(pi, { card: false })[n]?.run(); return; }
           const m = e.target.closest('[data-pl]'); if (m) { (window.__mapShowPlace || window.__mapQGo)(+m.dataset.pl); return; }
           const all = e.target.closest('.evall[data-refs]'); if (all) { e.preventDefault(); host.jumpTo(all.dataset.refs, false); return; }
           const ev = e.target.closest('.olr.ev[data-ref]'); if (ev) host.jumpTo(ev.dataset.ref, false);

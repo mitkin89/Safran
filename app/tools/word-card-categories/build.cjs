@@ -278,3 +278,4 @@ for (const [k, r] of rHead) { const w = out[k] || (out[k] = {}); w.r = [...r].so
 fs.writeFileSync(path.join(ROOT, 'word-card-categories.js'), '// Erzeugt von tools/word-card-categories/build.cjs. SDBH-Kategorien aus MACULA Hebrew (CC BY-SA 4.0); Löw und Krauss nach ihren Registern in Safran.\nwindow.WORD_CARD_CATEGORIES=' + JSON.stringify(out) + ';\n');
 const count = f => Object.values(out).filter(w => w[f]).length;
 console.log({editorial: edN, krauss_cat: krN, gloss: glossN, lieberman: lbN, levy: levyN, jastrow: jaN, enStems: enCat.size, rendering: rHead.size, deStems: deCat.size, heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});
+require('./talmud.cjs'); // Bavli und Yerushalmi (überschreibt index.js um die Talmud-Korpora ergänzt)

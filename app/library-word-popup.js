@@ -2,7 +2,7 @@
 window.LibraryWordPopup = (() => {
   'use strict';
   function create({ $, $$, esc, O, reader, lazyScript, apChap, verseOf, loadIL,
-    openDict, lemIdsFor, matchSyriacAnalysis, canOpenCard, loadForms, openSForms, openForms, openGForms, openTForms, gSearchAll, jumpTo, getHover, jumpSyntax }) {
+    openDict, lemIdsFor, matchSyriacAnalysis, canOpenCard, loadForms, openSForms, openForms, openGForms, openTForms, gSearchAll, jumpTo, getHover, jumpSyntax, openThings, showPlace }) {
   // OSHB-Texte: Klick auf ein Wort zeigt Lemma, Stamm, Zeit und Form; „Im Wörterbuch“ schlägt das Lemma nach
   let wpop = null;
   const closeWpop = () => { gTok++; if (wpop) { getHover?.()?.hideWithin(wpop); wpop.remove(); wpop = null; } $$('.tc-ps-word.sel, #rOut .syw.sel, #rOut .w.sel, #rOut .rabbah-word.sel, #rOut .wt.sel, #rOut .wq.sel, #rOut .wa.sel, #rOut .wg.sel, #bavliInterlinear .bil-heword.sel').forEach(x => x.classList.remove('sel')); gSel = null; clearSyntaxMarks(); try { CSS.highlights.delete('gsel'); } catch { /* ältere Engine */ } };
@@ -594,6 +594,21 @@ window.LibraryWordPopup = (() => {
       markSyntax(context, context.roles.flatMap(role => role.group.filter(item => item.ref === context.ref)));
       place();
     });
+    // Sache: Kategorie (SDBH), bei Pflanzen Löw, Krauss' Fundstellen, Ort auf der Karte – Klick öffnet Liste, Steckbrief bzw. Karte
+    if (wInfo.lemma && window.LibraryThings?.sachInfo) window.LibraryThings.sachInfo(wInfo.lemma).then(info => {
+      if (!info || wpop !== pop || !w.isConnected) return;
+      const lemN = (window.OSHB_LEMMAS || {})[wInfo.lemma] || [], places = /^[A-ZÄÖÜ]/.test(lemN[1] || '') && window.__mapPlacesForHe ? window.__mapPlacesForHe(info.he).slice(0, 1) : [];
+      const parts = [];
+      if (info.cats.length) parts.push(info.cats.slice(0, 2).map(c => `<button type="button" class="wthing" data-code="${esc(c.code)}" title="${esc(I18N.t('Alle Wörter dieser Kategorie im Tanach'))}">${esc(c.top)}${c.fine ? ' › ' + esc(c.fine) : ''}</button>`).join(' '));
+      if (info.loew) parts.push(`<button type="button" class="wthref" data-sref="${esc(info.loew[0][1])}" title="${esc(info.loew[0][0])}">Löw</button>`);
+      if (info.krauss) parts.push(`<button type="button" class="wthref" data-sref="${esc(info.krauss[0][1])}" title="${esc(I18N.t('besprochen bei Krauss') + ': ' + info.krauss[0][0])}">Krauss</button>`);
+      if (places.length) parts.push(`<button type="button" class="wthpl" data-pl="${places[0]}">🗺 ${esc(I18N.t('Auf Karte zeigen'))}</button>`);
+      if (!parts.length) return;
+      const div = document.createElement('div'); div.className = 'wsach'; div.innerHTML = `<span class="muted">${esc(I18N.t('Sache'))}:</span> ` + parts.join(' · ');
+      div.addEventListener('click', ev => { const c = ev.target.closest('.wthing'), r = ev.target.closest('.wthref'), m = ev.target.closest('.wthpl');
+        if (c) { closeWpop(); openThings?.(c.dataset.code); } else if (r) { closeWpop(); jumpTo(r.dataset.sref); } else if (m) { closeWpop(); showPlace?.(+m.dataset.pl); } });
+      const after = pop.querySelector('.wseg:last-of-type') || pop.querySelector('.wtop'); after.after(div); place();
+    }).catch(() => {});
     referentSection(w).then(section => {
       if (!section || wpop !== pop || !w.isConnected) return;
       (pop.querySelector('.macula-roles') || pop.querySelector('.wtop')).after(section); place();

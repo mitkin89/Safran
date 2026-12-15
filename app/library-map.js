@@ -439,7 +439,8 @@ window.LibraryMap = (() => {
     }
     const p = BM.places[MP.sel], n = MPER.size === 4 ? p[4].length : p[4].filter(mapPerOk).length;
     const me = MP.lay.find(o => o.i === MP.sel), nb = me ? MP.lay.filter(o => !o.bub && o.i !== MP.sel && Math.hypot(o.x - me.x, o.y - me.y) < 26 * (window.devicePixelRatio || 1)).slice(0, 8) : [];
-    el.innerHTML = `<h4>${mapName(MP.sel)}</h4>${mapForeign(MP.sel) && p[4].length ? `<div class="sub">${host.esc(t('Stellen zum Ort in der Nähe'))}: ${host.esc(p[0])}${mapHe(p) ? ` <span class="he" dir="rtl">${host.esc(mapHe(p))}</span>` : ''}</div>` : ''}<div class="sub">${[host.esc(mapTypeT(p[1])), n + ' ' + host.esc(t(n === 1 ? 'Stelle' : 'Stellen')), ELV && mapInMap(p) ? host.esc(t('Höhe')) + ' ≈ ' + mapM(mapElev(...mapLL(...mapPx(p)))) : '', mapInMap(p) ? '' : host.esc(t('liegt außerhalb des Kartenausschnitts'))].filter(Boolean).join(' · ')} · <span class="chip" data-i="-1">← ${host.esc(t('Liste'))}</span></div>` +
+    MP.pacts = window.__placeActs ? window.__placeActs(MP.sel) : [];
+    el.innerHTML = `<h4>${mapName(MP.sel)}</h4>${MP.pacts.length ? `<div class="sub pacts">${MP.pacts.map((a, n) => `<span class="chip" data-pa="${n}" title="${host.esc(a.title)}">${host.esc(a.label)}</span>`).join(' ')}</div>` : ''}${mapForeign(MP.sel) && p[4].length ? `<div class="sub">${host.esc(t('Stellen zum Ort in der Nähe'))}: ${host.esc(p[0])}${mapHe(p) ? ` <span class="he" dir="rtl">${host.esc(mapHe(p))}</span>` : ''}</div>` : ''}<div class="sub">${[host.esc(mapTypeT(p[1])), n + ' ' + host.esc(t(n === 1 ? 'Stelle' : 'Stellen')), ELV && mapInMap(p) ? host.esc(t('Höhe')) + ' ≈ ' + mapM(mapElev(...mapLL(...mapPx(p)))) : '', mapInMap(p) ? '' : host.esc(t('liegt außerhalb des Kartenausschnitts'))].filter(Boolean).join(' · ')} · <span class="chip" data-i="-1">← ${host.esc(t('Liste'))}</span></div>` +
       (p[9] ? `<div class="sub">${host.esc(t('Weitere Namen'))}: ${host.esc(p[9])}</div>` : '') +
       (nb.length ? `<div class="sub">${host.esc(t('Daneben'))}: ${nb.map(o => `<span class="chip" data-i="${o.i}">${mapName(o.i)}</span>`).join(' ')}</div>` : '') +
       mapOverTexts(MP.sel) + mapAlts(p) + mapEvents(MP.sel) + mapNoteRows(p) + mapRefs(p, here);
@@ -888,6 +889,7 @@ window.LibraryMap = (() => {
     host.$('#rOut').addEventListener('click', e => { if (host.$('#mapPanel').hidden || MP.over) return; const rw = e.target.closest('.row[data-l]'); if (!rw || (window.getSelection() + '').trim()) return; const v = +String(rw.dataset.l).split(':').pop(); if (v) mapVerseSet(v); });
     cv.addEventListener('dblclick', e => { const [mx, my] = mc(e); mapZoom(2, mx, my); });
     host.$('#mapInfo').addEventListener('click', e => {
+      const pa = e.target.closest('[data-pa]'); if (pa) { MP.pacts?.[+pa.dataset.pa]?.run(); return; }
       const rt = e.target.closest('[data-rt]'); if (rt) { mapRouteSet(rt.dataset.rt); return; }
       const rl = e.target.closest('[data-rl]'); if (rl && MP.route) { const ln = MP.route.lines[+rl.dataset.rl]; mapElevLoad(); MP.rul = { on: true, pts: ln.map(c => [c[0], c[1], null]), cur: null, fromRoute: true }; host.$('#mapRulB').classList.add('on'); host.$('#mapCv').style.cursor = 'crosshair'; mapRulInfo(); mapDraw(); return; }
       const xr = e.target.closest('.mapText[data-xref]'); if (xr) { window.Xref?.show(xr.dataset.xref); return; }

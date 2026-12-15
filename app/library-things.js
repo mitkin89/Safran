@@ -4,6 +4,7 @@
 // für die englischen SDBH-Namen; der englische Name steht jeweils als Hinweis daneben.
 window.LibraryThings = (() => {
   'use strict';
+  const HE = {"001": "דברים", "001001": "יצורים", "001001001": "אלילים", "001001002": "בעלי חיים ואדם", "001001002001": "בעלי חיים", "001001002001001": "חיות בר", "001001002001002": "בהמות בית", "001001002001003": "בעלי חיים קטנים", "001001002001004": "בעלי חיים ימיים", "001001002001005": "עופות", "001001002001006": "שרצים", "001001002002": "רוחות", "001001002003": "בני אדם", "001002": "חלקים", "001003": "עולם הצומח", "001003001": "צמחים", "001003002": "עצים", "001004": "תוצרים", "001004001": "חפצים", "001004001001": "דגלים", "001004001002": "לבוש", "001004001003": "כלים", "001004001004": "חבלים", "001004001005": "כיסויים", "001004001006": "כלי פולחן", "001004001007": "תנורים", "001004001008": "ריהוט", "001004001009": "אבנים טובות", "001004001010": "צלמים", "001004001011": "תכשיטים", "001004001012": "מנורות", "001004001013": "כלי נגינה", "001004001014": "מגילות", "001004001015": "ספינות", "001004001016": "סימנים", "001004001017": "כלי עבודה", "001004001018": "מלכודות", "001004001019": "כלי רכב", "001004001020": "כלי נשק", "001004002": "הפרשות", "001004003": "מזון", "001004003001": "לחם", "001004003002": "תבואה", "001004003003": "מוצרי חלב", "001004003004": "פירות", "001004003005": "יין", "001005": "סביבה", "001005001": "מבנים", "001005001001": "בניינים", "001005001002": "מקומות פולחן", "001005001003": "ביצורים", "001005001004": "מצבות", "001005001005": "נמלים", "001005001006": "בתי סוהר", "001005001007": "דירים", "001005001008": "אוהלים", "001005001009": "קברים", "001005001010": "ערים", "001005001011": "חומות", "001005001012": "בארות ובורות", "001005002": "קרקע", "001005003": "תבליטי שטח", "001005004": "נופים", "001005005": "דרכים", "001005006": "היקום", "001005007": "מים", "001006": "חומרים", "001006001": "אוויר", "001006002": "זפת", "001006003": "אריגים", "001006004": "עננים", "001006005": "עפר", "001006006": "אש", "001006007": "נוזלים", "001006008": "מתכות", "001006009": "מינרלים", "001006010": "צבע", "001006011": "גשם", "001006012": "בורית", "001006013": "תבלינים", "001006014": "רוח", "001006015": "אבן", "001006016": "עץ", "003": "שמות", "003001": "שמות", "003001001": "שמות ספרים", "003001002": "מזלות", "003001003": "שמות מבנים", "003001005": "שמות כתבים", "003001006": "עמים וקבוצות", "003001008": "הרים ותבליטי שטח", "003001009": "לשונות", "003001010": "שמות מקומות", "003001011": "שמות דרכים", "003001013": "שמות זמנים", "003001014": "שמות עצים", "003001015": "שמות מקווי מים"}; // hebräische Namen der Kategorien (Safran)
   const DE = {
     '001': 'Dinge', '001001': 'Wesen', '001001001': 'Gottheiten', '001001002': 'Lebewesen', '001001002001': 'Tiere', '001001002001001': 'Wildtiere',
     '001001002001002': 'Haustiere', '001001002001003': 'Kleintiere', '001001002001004': 'Wassertiere', '001001002001005': 'Vögel', '001001002001006': 'Gewimmel',
@@ -34,7 +35,7 @@ window.LibraryThings = (() => {
     if (!loading.has(book)) loading.set(book, window.loadScript('domains/' + book + '.js', () => window.SDBH_DOM && window.SDBH_DOM[book]).then(() => (window.SDBH_DOM && window.SDBH_DOM[book]) || null, () => null));
     return loading.get(book);
   }
-  const name = code => { if (String(code).startsWith('grp:')) { const g = GROUPS.find(x => x[0] === code.slice(4)); const de = g ? g[1] : code; return { de: window.I18N ? I18N.t(de) : de, en: de }; } const L = window.SDBH_LABELS || {}; return { de: (window.I18N && window.I18N.lang === 'de' && DE[code]) || L[code] || code, en: L[code] || code }; };
+  const name = code => { if (String(code).startsWith('grp:')) { const g = GROUPS.find(x => x[0] === code.slice(4)); const de = g ? g[1] : code; return { de: window.I18N ? I18N.t(de) : de, en: de }; } const L = window.SDBH_LABELS || {}; const lang = window.I18N && window.I18N.lang; return { de: (lang === 'de' && DE[code]) || (lang === 'he' && HE[code]) || L[code] || code, en: L[code] || code }; };
   const isPeople = code => PEOPLE.some(p => code.startsWith(p));
   // OSHB-Schlüssel aus MACULAs Strong-Nummer („0929“ -> „929“, „2416c“ -> „2416 c“)
   const lemmaKey = strong => { const m = /^0*(\d+)([a-z]?)$/.exec(String(strong || '')); if (!m) return null; const L = window.OSHB_LEMMAS || {}; const k = m[1] + (m[2] ? ' ' + m[2] : ''); return L[k] ? k : L[m[1]] ? m[1] : L[m[1] + ' a'] ? m[1] + ' a' : null; }; // ohne Buchstaben: nicht raten (der Bau schreibt den passenden Buchstaben dazu)
@@ -158,16 +159,26 @@ window.LibraryThings = (() => {
     const sd = rabbinicSdbh(w, head); return sd ? { code: describeList(sd)[0].code, src: 'tanach' } : null;
   }
   const plantCode = c => String(c).startsWith('001003') || String(c).startsWith('001004003');
+  // Sache zu einem Tanach-Lemma (Wort-Popup, Tanach-Wortkarte): SDBH-Kategorien und, aus den Registern zur Mischna/Tosefta
+  // (word-card-categories.js), Löws Steckbrief nur bei Pflanzen und Krauss' Fundstellen nur bei gleicher Punktierung
+  async function sachInfo(lemma) {
+    const lem = (window.OSHB_LEMMAS || {})[lemma]; if (!lem) return null;
+    const cats = await categoriesOf(lemma).catch(() => []);
+    let W = window.WORD_CARD_CATEGORIES; if (!W && window.loadScript) W = await window.loadScript('word-card-categories.js', () => window.WORD_CARD_CATEGORIES).catch(() => null);
+    const k = String(lem[0]).normalize('NFD').replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
+    const w = W && W[k], pointOk = !!w && (w.sp ? !!w.sp[pointing(lem[0])] : !!(w.s && cats[0] && String(w.s[0][0]).slice(0, 6) === String(cats[0].code).slice(0, 6))), plant = cats[0] && plantCode(cats[0].code);
+    return { he: lem[0], cats, loew: plant && pointOk && w.l && !w.gu && !w.gn ? w.l : null, krauss: pointOk && w.k ? w.k : null };
+  }
   // [[code, Anzahl], …] → [{code, n, total, top, fine, en}]: häufigste zuerst, weitere ab einem Fünftel der Belege
   function describeList(list) {
-    const total = list.reduce((s, x) => s + x[1], 0), de = !!window.I18N && window.I18N.lang === 'de', t = x => window.I18N ? window.I18N.t(x) : x;
+    const total = list.reduce((s, x) => s + x[1], 0), lang = window.I18N && window.I18N.lang, T = lang === 'he' ? HE : DE, de = lang === 'de' || lang === 'he', t = x => window.I18N ? window.I18N.t(x) : x;
     return list.filter(([, c], i) => i === 0 || c * 5 >= total).slice(0, 3).map(([code, count]) => {
-      let k = code; while (de && k.length > 3 && !DE[k]) k = k.slice(0, -3);
-      const fine = de ? DE[k] : name(code).en, g = group(code), top = g ? t(g[1]) : t(DE[code.slice(0, 6)] || '');
+      let k = code; while (de && k.length > 3 && !T[k]) k = k.slice(0, -3);
+      const fine = de ? T[k] : name(code).en, g = group(code), top = g ? t(g[1]) : lang === 'he' ? (HE[code.slice(0, 6)] || '') : t(DE[code.slice(0, 6)] || '');
       return { code, n: count, total, top, fine: fine === top ? '' : fine, en: name(code).en };
     });
   }
   const codes = () => Object.keys(window.SDBH_LABELS || DE).filter(c => !isPeople(c) && !['001', '001001', '003', '003001'].includes(c));
-  return { load, loadLabels, loadLexicon, categoriesOf, describeList, describeCode, LB, rabbinicSdbh, rabbinicMain, plantCode, name, inChapter, overview, finest, search, positions, lemmaKey, lemmaName, cleanName, mergeKey, codes, BOOKS, DE, GROUPS };
+  return { load, loadLabels, loadLexicon, categoriesOf, describeList, describeCode, LB, rabbinicSdbh, rabbinicMain, plantCode, name, inChapter, overview, finest, search, positions, sachInfo, lemmaKey, lemmaName, cleanName, mergeKey, codes, BOOKS, DE, HE, GROUPS, pointing };
 })();
 if (typeof module !== 'undefined') module.exports = window.LibraryThings;
