@@ -274,7 +274,7 @@ window.LibraryMishnahMorph=(()=>{
        .map(a=>[a.description,a.gloss,a.note].filter(Boolean).join(' · ')).join(' / ')
       : action.method==='grammar' ? [t(action.contextual?'Bavli · Kontextvorschlag':'Formvorschlag'),action.description,action.gloss,action.note].filter(Boolean).join(' · ')
       : t('Mögliche Grundform')+' · '+action.dictionaries.map(d=>d.label).join(' / ');
-     close();openWordCard(head,{lexical:true,gloss,dictionaries:rabbinicScope()});return;
+     close();openWordCard(head,{lexical:true,gloss,description:action.description||'',dictionaries:rabbinicScope()});return;
     }
     const meanings=analyses.filter(a=>action.academy?a.code===action.code:headLemma(a)===head).map(a=>window.MishnahMeanings?.lookup(a,window.I18N?.lang||'de')?.text).filter(Boolean);
     close();openWordCard(head,{gloss:[...new Set(meanings)].join(' / '),morph:action.morph||'',academy:action.academy,jerusalem:action.jerusalem,dictionaries:rabbinicScope()});return;

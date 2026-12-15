@@ -57,7 +57,7 @@ window.LibraryWordCards = (() => {
     if(!m)return false;const mo=m.morph;
     if(typeof mo==='string'&&/^[HA][A-Z]/.test(mo)){const parts=mo.slice(1).split('/'),i=window.BavliMorph?window.BavliMorph.mainIndex(mo):parts.findIndex(x=>x[0]!=='S');return (parts[i]||'')[0]==='V';}
     if(mo&&typeof mo==='object'&&[].concat(mo.pos||[]).some(x=>/Verb/.test(x)))return true;
-    const text=[m.description,m.reading].filter(Boolean).join(' · ');
+    const text=[m.description,m.reading,m.lexical?m.gloss:''].filter(Boolean).join(' · ');
     return /(?:^|[·+]\s*)Verb\b/.test(text)&&!/(?:^|[·+]\s*)(?:Nomen|Substantiv|Adjektiv|Eigenname)\b/.test(text);
   }
   async function corpusCategories(head,token,corpus='Mishnah'){
