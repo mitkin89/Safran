@@ -1668,13 +1668,27 @@
     if (ids.length > 1) { try { const D = await wordCardsUI.loadForms(); let best = -1, pick = ids[0]; for (const id of ids) { const m = window.Forms.model(D, id), n = m ? m.total : 0; if (n > best) { best = n; pick = id; } } ids = [pick]; } catch { ids = [ids[0]]; } }
     wordCardsUI.openForms(ids[0], null, 'card');
   }
+  function jumpPersons(ids, out, again, input) { // Personen dieses Namens (TIPNR mit DAHPN-Kennzeichnung): bei mehreren Trägern sieht man gleich, welcher gemeint ist
+    const PS = window.LibraryPersons;
+    if (!PS || !ids.length) return;
+    if (!window.TIPNR || !window.PERSONS_DAHPN) { if (!jumpPsLoading) jumpPsLoading = PS.load(); jumpLater(jumpPsLoading, again, input); return; }
+    const seen = new Set(); let k = 0;
+    for (const id of ids) for (const { i } of PS.personsFor(window.TIPNR, id)) {
+      if (seen.has(i) || k >= 4) continue; seen.add(i); k++;
+      const p = window.TIPNR.p[i], f = p[0].find(x => x[2] === parseInt(id, 10)) || p[0][0], who = PS.labels(i, f[0]).map(x => x[0]).join(' · '), rs = PS.refs(i);
+      const m = /^(.*) (\d+):(\d+)$/.exec(rs[0] || ''), place = m ? { book: m[1], chap: m[2], verse: +m[3] } : null;
+      out.push({ act: 'person', html: `👤 <bdi lang="he" dir="rtl">${esc(f[0])}</bdi> ${esc(f[1])}${who ? ` <small class="muted">${esc(who)}</small>` : ''}`, sub: I18N.t(rs.length === 1 ? '1 Stelle' : '{} Stellen', rs.length), run: () => wordCardsUI.openForms(PS.lemmaKey(f[2], f[0], f[3]) || id, { lemma: id, place }, 'card') });
+    }
+  }
   function jumpTargets(q, again, input) {
     const out = [], f = jumpFold(q).trim(), he = /[\u05D0-\u05EA]/.test(q);
     if (!window.OSHB_LEMMAS) { if (!jumpLemLoading) jumpLemLoading = window.loadScript('oshb-lemmas.js', () => window.OSHB_LEMMAS).catch(() => null); jumpLater(jumpLemLoading, again, input); }
     const LEM = window.OSHB_LEMMAS, gl = l => I18N.lang === 'de' && l[2] ? l[2] : l[1];
     if (LEM && he) { // hebräisches Wort: Wortkarte des Lexikoneintrags mit gleichen Konsonanten
       const ids = lemIdsFor(q);
-      if (ids) { const l = LEM[ids[0]]; out.push({ act: 'card', html: `📇 ${esc(I18N.t('Wortkarte'))}: <span lang="he" dir="rtl">${esc(l[0])}</span> ${esc(gl(l))}`, run: () => openCardFor(ids) }); }
+      if (ids) { const l = LEM[ids[0]], gs = [...new Set(ids.map(id => gl(LEM[id])).filter(Boolean))].slice(0, 3); out.push({ act: 'card', html: `📇 ${esc(I18N.t('Wortkarte'))}: <span lang="he" dir="rtl">${esc(l[0])}</span> ${esc(gs.join(' · '))}`, run: () => openCardFor(ids) }); }
+      // Eigennamen unter diesen Konsonanten (z. B. משה → Mose): Personen wie bei lateinischer Eingabe
+      if (ids) jumpPersons(ids.filter(id => /^[A-ZÄÖÜ]/.test(LEM[id][1] || '')).slice(0, 2), out, again, input);
     } else if (LEM && f.length >= 3) { // biblischer Name (Person, Ort, Volk): Wortkarte mit Onomastikon
       const hits = [];
       for (const [id, l] of Object.entries(LEM)) {
@@ -1683,21 +1697,9 @@
         if (ws.includes(f)) hits.push([0, id, l]); else if (ws.some(w => w.startsWith(f))) hits.push([1, id, l]);
       }
       hits.sort((a, b) => a[0] - b[0]);
-      for (const [, id, l] of hits.slice(0, 3)) out.push({ act: 'card', html: `📇 ${esc(I18N.t('Wortkarte'))}: ${esc(gl(l))} <span lang="he" dir="rtl">${esc(l[0])}</span>`, run: () => openCardFor([id]) });
-      // Personen dieses Namens (TIPNR mit DAHPN-Kennzeichnung): bei mehreren Trägern sieht man gleich, welcher gemeint ist
-      const PS = window.LibraryPersons;
-      if (PS && hits.length) {
-        if (!window.TIPNR || !window.PERSONS_DAHPN) { if (!jumpPsLoading) jumpPsLoading = PS.load(); jumpLater(jumpPsLoading, again, input); }
-        else {
-          const seen = new Set(); let k = 0;
-          for (const [, id] of hits.slice(0, 2)) for (const { i } of PS.personsFor(window.TIPNR, id)) {
-            if (seen.has(i) || k >= 4) continue; seen.add(i); k++;
-            const p = window.TIPNR.p[i], f = p[0].find(x => x[2] === parseInt(id, 10)) || p[0][0], who = PS.labels(i, f[0]).map(x => x[0]).join(' · '), rs = PS.refs(i);
-            const m = /^(.*) (\d+):(\d+)$/.exec(rs[0] || ''), place = m ? { book: m[1], chap: m[2], verse: +m[3] } : null;
-            out.push({ act: 'person', html: `👤 <bdi lang="he" dir="rtl">${esc(f[0])}</bdi> ${esc(f[1])}${who ? ` <small class="muted">${esc(who)}</small>` : ''}`, sub: I18N.t(rs.length === 1 ? '1 Stelle' : '{} Stellen', rs.length), run: () => wordCardsUI.openForms(PS.lemmaKey(f[2], f[0], f[3]) || id, { lemma: id, place }, 'card') });
-          }
-        }
-      }
+      const shown = new Set();
+      for (const [, id, l] of hits.slice(0, 3)) if (!shown.has(gl(l) + l[0]) && shown.add(gl(l) + l[0])) out.push({ act: 'card', html: `📇 ${esc(I18N.t('Wortkarte'))}: ${esc(gl(l))} <span lang="he" dir="rtl">${esc(l[0])}</span>`, run: () => openCardFor([id]) });
+      jumpPersons(hits.slice(0, 2).map(h => h[1]), out, again, input);
     }
     if (window.__mapQFindStrict) for (const i of window.__mapQFindStrict(q).slice(0, 3)) { // Orte
       const p = window.__mapPlace(i); if (!p) continue;
@@ -1741,9 +1743,12 @@
       const extra = opts.extra ? opts.extra(q).slice(0, 6) : [];
       hits.sort((a, b) => (normT(a.title).startsWith(q) ? 0 : 1) - (normT(b.title).startsWith(q) ? 0 : 1));
       const first = hits.filter(g => normT(g.title).startsWith(q)), other = hits.filter(g => !normT(g.title).startsWith(q));
-      list = [...pars, ...SefOrder.sortTitles(first), ...SefOrder.sortTitles(other)].slice(0, 8 + pars.length).concat(extra, byAuthor);
-      if (input.id === 'jump' && /\p{L}/u.test(book)) list.push(...jumpTargets(book, show, input), { search: book }); // Wortkarte, Orte, ANET; immer wählbar: das Wort im Tanach suchen
-      if (input.id === 'jump' && /\p{L}/u.test(book)) list.push(...jumpSearches(book));
+      list = [...pars, ...SefOrder.sortTitles(first), ...SefOrder.sortTitles(other)].slice(0, 8 + pars.length).concat(extra);
+      if (input.id === 'jump' && /\p{L}/u.test(book)) { // Wortkarte, Personen, Orte, ANET; immer wählbar: das Wort im Tanach suchen
+        const tg = jumpTargets(book, show, input);
+        if (tg.length && list.length > 5) list = list.slice(0, 5 + pars.length); // bei vielen Titeln sonst unten außer Sicht
+        list.push(...tg, { search: book }, ...jumpSearches(book), ...byAuthor.slice(0, tg.length ? 3 : 6));
+      } else list.push(...byAuthor);
       if (!list.length) { hide(); return; }
       sel = -1;
       suggEl.innerHTML = list.map((g, i) => g.act ? `<div class="si" data-i="${i}">${g.html}${g.sub ? `<span class="muted">${esc(g.sub)}</span>` : ''}</div>` : g.search ? `<div class="si" data-i="${i}">🔍 ${esc(I18N.t('Suche nach'))} „<span dir="auto">${esc(g.search)}</span>“ ${esc(I18N.t('im Tanach'))}</div>` : g.parasha ? `<div class="si" data-i="${i}">${esc(I18N.t('Parascha'))} ${esc(g.parasha.name)} <small dir="rtl">${esc(g.parasha.he)}</small><span class="muted">${esc(window.Parashot.label(g.parasha))}</span></div>` : g.x ? `<div class="si" data-i="${i}">${esc(g.x)}<span class="muted">${esc(g.sub || '')}</span></div>` : `<div class="si" data-i="${i}">${esc(g.title)}${g.by ? ` <small>(${esc(g.by)})</small>` : ''}${deNames(g.title) ? ` <small>(${esc(deNames(g.title))})</small>` : ''}${g.heTitle ? ` <small dir="rtl">${esc(g.heTitle)}</small>` : ''}<span class="muted">${esc(g.cats.slice(-1)[0] || '')}</span></div>`).join('');
