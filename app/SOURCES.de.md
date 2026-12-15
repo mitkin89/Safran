@@ -274,7 +274,7 @@ Tosefta nach der Wiener Handschrift (Österreichische Nationalbibliothek, Cod. h
 
 Die Wortkarten der Wiener Tosefta in allen sechs Ordnungen (`tosefta-morph/`) zeigen eigene, kontextuell geprüfte Grammatikvorschläge und getrennt davon die Belege der Akademie für die hebräische Sprache (Maʾagarim). Grammatikverweise beziehen sich auf M. H. Segal, *A Grammar of Mishnaic Hebrew*, und Miguel Pérez Fernández, *An Introductory Grammar of Rabbinic Hebrew*. Bei Bibelparallelen sind Analysen der [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Lemma-Tabelle](https://github.com/openscriptures/HebrewLexicon)) an die belegte Wortform und Segmentierung angepasst. Zum Prüfstand siehe `tools/tosefta/README.md`.
 
-### Jeruschalmi – Seraim, Moed und Naschim
+### Jeruschalmi – Seraim, Moed, Naschim und Nesikin
 
 Die Wortkarten ergänzen die Angaben von Maʾagarim um eigene, maschinell und mit KI erstellte Grammatikvorschläge und deutsche Kurzglossen. Die Zuordnung gilt für die punktierte Sefaria-Textfassung mit dem im jeweiligen Datensatz gespeicherten SHA-256-Wert. Vorangestellte Mischna-Texte und Überschriften bleiben ausgenommen.
 
@@ -310,6 +310,20 @@ Die Wortkarten ergänzen die Angaben von Maʾagarim um eigene, maschinell und mi
 | Sota 1–9 | 308 | 22.906 | `yerushalmi-context/sotah.js` |
 | Gittin 1–9 | 274 | 21.317 | `yerushalmi-context/gittin.js` |
 | Kidduschin 1–4 | 286 | 25.773 | `yerushalmi-context/kiddushin.js` |
+| Bava Kamma 1–10 | 190 | 12.505 | `yerushalmi-context/bava-kamma.js` |
+| Bava Metzia 1–10 | 189 | 10.690 | `yerushalmi-context/bava-metzia.js` |
+| Bava Batra 1–10 | 184 | 11.068 | `yerushalmi-context/bava-batra.js` |
+| Sanhedrin 1–11 | 498 | 35.679 | `yerushalmi-context/sanhedrin.js` |
+| Makkot 1–3 | 47 | 3.054 | `yerushalmi-context/makkot.js` |
+| Schewuot 1–8 | 233 | 17.046 | `yerushalmi-context/shevuot.js` |
+| Avoda Sara 1–5 | 292 | 18.659 | `yerushalmi-context/avodah-zarah.js` |
+| Horajot 1–3 | 102 | 9.228 | `yerushalmi-context/horayot.js` |
+
+Nesikin umfasst die acht Traktate mit Jeruschalmi-Diskussionen in dieser Ausgabe. Edujot und Pirke Avot haben hier keine eigene Gemara. In Makkot 3 enthalten die Halachot 1–12 nur Mischna. Die 151 Wortpositionen in den Diskussionsabschnitten von Halacha 13 sind enthalten.
+
+Von 117.929 Wortpositionen in Nesikin verweisen 101.404 auf Maʾagarim, davon 63.126 auf einen lexikalischen Eintrag. 19.107 Positionen tragen die Markierung „Nachprüfen“, davon 3.536 mit offenen Angaben zu Grammatik oder Bedeutung. Bei 54 Positionen wurde der Satzzusammenhang im Scan von Sokoloffs Wörterbuch geprüft. Ein solcher Beleg stützt den Zusammenhang, die grammatische Bestimmung bleibt ein Vorschlag.
+
+In Bava Batra steht גט in 10,1,2 für eine Urkunde und in 10,4,2 für einen Scheidebrief. In Sanhedrin 1,2,47 ist זכאי Teil des Namens Jochanan ben Sakkai, in 3,10,2 bezeichnet es das Urteil. In Makkot 2,6,11 verteilt sich המילה im Lesetext auf drei Positionen. Alle drei Karten nennen das gemeinsame Lemma und die Nummer des jeweiligen Wortteils.
 
 Naschim umfasst 176.126 Wortpositionen in den Diskussionen der sieben Traktate. Zehn Halachot in Jewamot enthalten in dieser Fassung nur Mischna-Text. Ketubbot 4,5 ist leer. An 150.211 Positionen gibt es einen Verweis auf Maʾagarim, davon 99.781 auf einen lexikalischen Eintrag.
 
