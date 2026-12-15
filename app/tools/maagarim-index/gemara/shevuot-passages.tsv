@@ -1,0 +1,61 @@
+ref	word	lemma	morph	subject	role	gloss	note
+2b:12.2	מִכְּדֵי	מכדי	AD	-	j	nun doch	-
+2b:12.3	תַּנָּא	תנא	ANcmsd	-	s	der Lehrer	-
+2b:12.4	מִמַּכּוֹת	מן/מכות	HR/Np	-	b	vom Traktat Makkot	Die Frage betrifft die Abfolge der Traktate. מכות bezeichnet den vorausgehenden Traktat, שבועות das Thema des neuen.
+2b:12.5	סָלֵיק	סלק	AVqrmsa	-	p	kommt gerade	-
+2b:12.6	מַאי	מאי	APi	-	f	was	-
+2b:12.7	שְׁנָא	שנא	AVqp3ms	-	p	ist der Grund	-
+2b:12.8	דְּתָנֵי	ד/תני	ATr/Vqrmsa	-	v	dass er lehrt	-
+2b:12.9	שְׁבוּעוֹת	שבועה	HNcfpa	-	o	Eide	Die Frage betrifft die Abfolge der Traktate. מכות bezeichnet den vorausgehenden Traktat, שבועות das Thema des neuen.
+2b:12.10	מִשּׁוּם	משום	AR	-	l	weil	-
+2b:12.11	דְּתָנֵי	ד/תני	ATr/Vqrmsa	-	q	er gelehrt hat	Hier beginnt der Verweis auf Mischna Makkot 3,5. Der zitierte Satz reicht bis ans Ende des ersten Segments auf 3a.
+3a:2.1	חֲדָא	חד	AAcfsa	-	Thema	ein Fall	-
+3a:2.2	דְּמִיחַיַּיב	ד/חיב	ATr/Vtrmsa	-	p	in dem man haftet	-
+3a:2.3	עֲלַהּ	על	AR/Sp3fs	-	b	dafür	-
+3a:2.4	תַּרְתֵּי	תרי	AAcfpa	-	z	zweimal	-
+3a:2.5	תָּנֵא	תני	AVqp3ms	-	v	er lehrte	-
+3a:3.1	מַאי	מאי	APi	-	f	was	-
+3a:3.2	שְׁנָא	שנא	AVqp3ms	-	p	ist der Grund	-
+3a:3.3	הָכָא	הכא	AD	-	R	hier	-
+3a:3.4	דְּתָנֵי	ד/תני	ATr/Vqrmsa	-	v	dass er lehrt	-
+3a:3.5	לְהוּ	ל	AR/Sp3mp	-	o	sie	-
+3a:3.6	לְכוּלְּהוּ	ל/כל	AR/Ncmsc/Sp3mp	-	A	sie alle	-
+3a:3.7	וּמַאי	ו/מאי	AC/Pi	-	f	und was	-
+3a:3.8	שְׁנָא	שנא	AVqp3ms	-	p	ist der Grund	-
+3a:3.9	גַּבֵּי	גבי	AR	-	r	bei	-
+3a:3.10	יְצִיאוֹת	יציאה	HNcfpc	-	c	den Ausgängen	Die Gemara fragt, warum die anderen Mischna-Anfänge mit einer ähnlichen Zählformel nicht ebenfalls die ganze Reihe aufzählen.
+3a:3.11	שַׁבָּת	שבת	HNcfsa	-	g	des Schabbats	-
+3a:3.12	וּמַרְאוֹת	ו/מראה	HC/Ncmpc	-	c	und den Erscheinungsformen	Die Gemara fragt, warum die anderen Mischna-Anfänge mit einer ähnlichen Zählformel nicht ebenfalls die ganze Reihe aufzählen.
+3a:3.13	נְגָעִים	נגע	HNcmpa	-	g	der Aussatzmale	-
+3a:3.14	דְּלָא	ד/לא	ATr/Tn	-	m	dass nicht	-
+3a:3.15	קָתָנֵי	קא/תני	AT/Vqrmsa	-	v	er lehrt	-
+3a:3.16	לְהוּ	ל	AR/Sp3mp	-	o	sie	-
+3a:3.17	לְכוּלְּהוּ	ל/כל	AR/Ncmsc/Sp3mp	-	A	sie alle	-
+49b:15.1	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+49b:15.2	אֶלְעָזָר	אלעזר	HNp	-	S	Elasar	-
+49b:15.3	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+49b:15.4	כּוּלָּן	כל	HNcmsc/Sp3mp	-	s	sie alle	-
+49b:15.5	פְּטוּרִין	פטור	HAampa	-	y	sind befreit	-
+49b:15.6	מִשְּׁבוּעַת	מן/שבועה	HR/Ncfsc	-	b	vom Eid	Die erste Genitivverbindung bezeichnet den Eid des Verwahrers, die zweite den Eid über eine eigene Aussage.
+49b:15.7	שׁוֹמְרִין	שמר	HVqrmpa	-	g	der Verwahrer	-
+49b:15.8	וְחַיָּיבִין	ו/חייב	HC/Aampa	-	y	und sind verpflichtet	-
+49b:15.9	מִשּׁוּם	משום	HR	-	r	wegen	-
+49b:15.10	שְׁבוּעַת	שבועה	HNcfsc	-	c	des Eids	Die erste Genitivverbindung bezeichnet den Eid des Verwahrers, die zweite den Eid über eine eigene Aussage.
+49b:15.11	בִּיטּוּי	ביטוי	HNcmsa	-	g	der Äußerung	-
+49b:15.12	חוּץ	חוץ	HD	-	x	ausgenommen	-
+49b:15.13	מֵ״אֵינִי	מן/אין	HR/Tn/Sp1cs	-	m	ich nicht	-
+49b:15.14	יוֹדֵעַ	ידע	HVqrmsa	-	p	weiß	-
+49b:15.15	מָה	מה	HPi	-	o	was	-
+49b:15.16	אַתָּה	אתה	HPp2ms	-	s	du	-
+49b:15.17	סָח״	שיח	HVqrmsa	-	v	sagst	-
+49b:15.18	דְּשׁוֹאֵל	ד/שאל	ATr/Vqrmsa	-	g	beim Entleiher	-
+49b:15.19	וּגְנֵיבָה	ו/גנבה	HC/Ncfsa	-	u	und Diebstahl	-
+49b:15.20	וַאֲבֵידָה	ו/אבדה	HC/Ncfsa	-	u	und Verlust	-
+49b:15.21	דְּנוֹשֵׂא	ד/נשא	ATr/Vqrmsc	-	c	bei einem Empfänger	-
+49b:15.22	שָׂכָר	שכר	HNcmsa	-	g	von Lohn	-
+49b:15.23	וְשֶׁבְּשׂוֹכֵר	ו/ש/ב/שכר	HC/Tr/R/Vqrmsa	-	u	und beim Mieter	-
+49b:15.24	שֶׁהוּא	ש/הוא	HTr/Pp3ms	-	l	der	-
+49b:15.25	חַיָּיב	חייב	HAamsa	-	y	haftet	-
+49b:15.26	שֶׁהֲרֵי	ש/הרי	HTr/Tm	-	l	da ja	-
+49b:15.27	כְּפָרוֹ	כפר	HVqp3ms/Sp3ms	-	p	er ihm bestritt	-
+49b:15.28	מָמוֹן	ממון	HNcmsa	-	o	einen Geldanspruch	-

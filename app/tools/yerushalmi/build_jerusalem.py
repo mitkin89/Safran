@@ -185,6 +185,9 @@ def build_edition(doc, work, rows, export, *, separate_mishnah=False, witnesses=
         # Separate full prefixed Mishnah sections from the often identical
         # opening quotation of the discussion in the Leiden manuscript.
         heading = separate_mishnah and re.match(r'^\s*<strong><big>(משנה|הלכה):</big></strong>', text)
+        # Niddah 4:2–7 uses a plain bold heading, sometimes after a page marker.
+        if separate_mishnah and not heading:
+            heading = re.match(r'^\s*(?:<i data-overlay="[^"]+"[^>]*></i>\s*)*<b>(משנה)</b>', text)
         preface = heading and heading[1] == 'משנה'
         start = 1 if heading else 0
         if not preface:

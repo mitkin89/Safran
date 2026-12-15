@@ -1,0 +1,72 @@
+ref	word	lemma	morph	subject	role	gloss	note
+2a:3.2	הָא	הא	ATm	-	j	doch	-
+2a:3.3	כֵּיצַד	כיצד	HD	-	f	wie	-
+2a:3.4	אֵין	אין	HTn	-	m	nicht	Die Verneinung אין ist der Formulierungsvorschlag der Gemara. In der einleitenden Frage der Mischna fehlt sie.
+2a:3.5	הָעֵדִים	ה/עד	HTd/Ncmpa	-	s	die Zeugen	-
+2a:3.6	נַעֲשִׂים	עשה	HVNrmpa	-	p	werden	-
+2a:3.7	זוֹמְמִין״	זמם	HVqrmpa	-	y	als falsche Zeugen überführt	Die Verneinung אין ist der Formulierungsvorschlag der Gemara. In der einleitenden Frage der Mischna fehlt sie.
+2a:3.8	מִיבְּעֵי	בעי	AVirmsa	-	p	hätte sagen müssen	-
+2a:3.9	לֵיהּ	ל	AR/Sp3ms	-	i	er	-
+2a:3.10	וְעוֹד	ו/עוד	HC/D	-	u	und ferner	-
+2a:3.11	מִדְּקָתָנֵי	מן/ד/קא/תני	AR/Tr/T/Vqrmsa	-	v	daraus, dass er lehrt	-
+2a:3.12	לְקַמַּן	ל/קמן	AR/D	-	R	weiter unten	-
+2a:3.30	מִכְּלָל	מן/כלל	HR/Ncmsc	-	j	folgt	-
+2a:3.31	דְּאֵלּוּ	ד/אלה	ATr/Pdxcp	-	s	dass diese	אלו verweist auf die Zeugen des ersten Beispiels im Gegensatz zum gerade zitierten Fall.
+2a:3.32	אֵין	אין	HTn	-	m	keine	-
+2a:3.33	זוֹמְמִין	זמם	HVqrmpa	-	y	überführten Falschzeugen sind	-
+2a:4.1	תַּנָּא	תנא	ANcmsd	-	s	der Lehrer	-
+2a:4.2	הָתָם	התם	AD	-	R	dort	Dort verweist auf den Schluss der Mischna über falsche Zeugen in Sanhedrin 89a. Nach ובועלה erläutert die Gemara die Ausnahme.
+2a:4.3	קָאֵי	קום	AVqrmsa	-	p	knüpft an	-
+2a:4.14	שֶׁאֵין	ש/אין	HTr/Tn	-	m	die nicht	Dort verweist auf den Schluss der Mischna über falsche Zeugen in Sanhedrin 89a. Nach ובועלה erläutert die Gemara die Ausnahme.
+2a:4.15	מַקְדִּימִין	קדם	HVhrmpa	-	p	gelangen	-
+2a:4.16	לְאוֹתָהּ	ל/אותו	HR/Pdxfs	-	a	zu jener	-
+2a:4.17	מִיתָה	מיתה	HNcfsa	-	B	Todesart	-
+2a:4.18	אֶלָּא	אלא	HC	-	k	sondern	-
+2a:4.19	לְמִיתָה	ל/מיתה	HR/Ncfsa	-	b	zu einer Todesart	-
+2a:4.20	אַחֶרֶת	אחר	HAafsa	-	a	anderer Art	-
+24b:4.1	בְּאוּרִיָּה	ב/אוריה	HR/Np	-	b	bei Urija	Die Gemara ordnet den Ausspruch Urija zu. Der Wortlaut steht in Mi 3,12 und wird in Jer 26,18 zitiert.
+24b:4.2	כְּתִיב	כתב	AVqsmsa	-	q	steht geschrieben	-
+24b:4.3	לָכֵן	לכן	HD	-	d	darum	-
+24b:4.4	בִּגְלַלְכֶם	בגלל	HR/Sp2mp	-	b	euretwegen	-
+24b:4.5	צִיּוֹן	ציון	HNp	-	s	Zion	-
+24b:4.6	שָׂדֶה	שדה	HNcmsa	-	y	zum Feld	-
+24b:4.7	תֵחָרֵשׁ״	חרש	HVNi3fs	-	p	wird umgepflügt	-
+24b:4.8	בִּזְכַרְיָה	ב/זכריה	HR/Np	-	b	bei Sacharja	-
+24b:4.9	כְּתִיב	כתב	AVqsmsa	-	q	steht geschrieben	-
+24b:4.10	עוֹד	עוד	HD	-	D	wieder	-
+24b:4.11	יֵשְׁבוּ	ישב	HVqi3mp	-	p	werden sitzen	-
+24b:4.12	זְקֵנִים	זקן	HAampa	-	s	alte Männer	-
+24b:4.13	וּזְקֵנוֹת	ו/זקן	HC/Aafpa	-	s	und alte Frauen	-
+24b:4.14	בִּרְחֹבוֹת	ב/רחוב	HR/Ncfpc	-	R	auf den Plätzen	-
+24b:4.15	יְרוּשָׁלִָם״	ירושלם	HNp	-	g	Jerusalems	-
+24b:4.16	עַד	עד	HR	-	D	solange	-
+24b:4.17	שֶׁלֹּא	ש/לא	HTr/Tn	-	m	noch nicht	-
+24b:4.18	נִתְקַיְּימָה	קום	HVtp3fs	-	p	eingetroffen war	-
+24b:4.19	נְבוּאָתוֹ	נבואה	HNcfsc/Sp3ms	-	s	seine Prophezeiung	-
+24b:4.20	שֶׁל	של	HR	-	r	von	-
+24b:4.21	אוּרִיָּה	אוריה	HNp	-	B	Urija	-
+24b:4.22	הָיִיתִי	היה	HVqp1cs	-	H	ich war	-
+24b:4.23	מִתְיָירֵא	ירא	HVtrmsa	-	p	in Sorge	-
+24b:4.24	שֶׁלֹּא	ש/לא	HTr/Tn	-	m	dass nicht	-
+24b:4.25	תִּתְקַיֵּים	קום	HVti3fs	-	p	eintreffen würde	-
+24b:4.26	נְבוּאָתוֹ	נבואה	HNcfsc/Sp3ms	-	s	seine Prophezeiung	-
+24b:4.27	שֶׁל	של	HR	-	r	von	-
+24b:4.28	זְכַרְיָה	זכריה	HNp	-	B	Sacharja	-
+24b:4.29	עַכְשָׁיו	עכשיו	HD	-	D	jetzt	-
+24b:4.30	שֶׁנִּתְקַיְּימָה	ש/קום	HTr/Vtp3fs	-	p	da eingetroffen ist	-
+24b:4.31	נְבוּאָתוֹ	נבואה	HNcfsc/Sp3ms	-	s	seine Prophezeiung	-
+24b:4.32	שֶׁל	של	HR	-	r	von	-
+24b:4.33	אוּרִיָּה	אוריה	HNp	-	B	Urija	-
+24b:4.34	בְּיָדוּעַ	ב/ידע	HR/Vqsmsa	-	y	steht fest	-
+24b:4.35	שֶׁנְּבוּאָתוֹ	ש/נבואה	HTr/Ncfsc/Sp3ms	-	s	dass seine Prophezeiung	-
+24b:4.36	שֶׁל	של	HR	-	r	von	-
+24b:4.37	זְכַרְיָה	זכריה	HNp	-	B	Sacharja	-
+24b:4.38	מִתְקַיֶּימֶת	קום	HVtrfsa	-	p	sich erfüllt	-
+24b:4.39	בַּלָּשׁוֹן	ב/לשון	HRd/Ncmsa	-	b	mit dem Wortlaut	-
+24b:4.40	הַזֶּה	ה/זה	HTd/Pdxms	-	a	diesem	-
+24b:4.41	אָמְרוּ	אמר	HVqp3cp	-	v	sie sagten	-
+24b:4.42	לוֹ	ל	HR/Sp3ms	-	i	ihm	-
+24b:4.43	עֲקִיבָא	עקיבא	HNp	-	t	Akiva	-
+24b:4.44	נִיחַמְתָּנוּ	נחם	HVpp2ms/Sp1cp	-	p	du hast uns getröstet	Zweimal dieselbe Anrede. Das Verb steht in der zweiten Person Singular, das Objektsuffix bezeichnet die sprechende Gruppe.
+24b:4.45	עֲקִיבָא	עקיבא	HNp	-	t	Akiva	-
+24b:4.46	נִיחַמְתָּנוּ	נחם	HVpp2ms/Sp1cp	-	p	du hast uns getröstet	Zweimal dieselbe Anrede. Das Verb steht in der zweiten Person Singular, das Objektsuffix bezeichnet die sprechende Gruppe.

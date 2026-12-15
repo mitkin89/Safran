@@ -79,31 +79,34 @@ class FollowupTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, '2a:7.2'):
             review(rows, 'Eruvin', ERUVIN_PAGES)
 
-    def test_no_training_from_target_or_ambiguous_label(self):
-        from pathlib import Path
+    def test_training_excludes_target_proposals_gaps_and_other_segments(self):
+        def row(ref, word='א', code='HNcmsa'):
+            return dict(ref=ref, word=word, lemma=word, morph=code)
 
-        folder = unittest.mock.Mock()
-        folder.glob.return_value = [
-            Path(f'{name}.js') for name in ('shabbat', 'berakhot', 'eruvin', 'pesachim', 'yoma', 'sukkah',
-                                             'beitzah', 'rosh-hashanah', 'taanit', 'megillah',
-                                             'moed-katan', 'chagigah', 'yevamot', 'ketubot', 'nedarim', 'nazir', 'sotah',
-                                             'gittin', 'kiddushin', 'bava-kamma')
-        ]
-        mock = dict(
-            units={'[2,0]': [1, 2, 0, 1]},
-            readings=[
-                None,
-                ['א', 'form', [['א', 'HNcmsa']], ''],
-                ['ב', 'multiple', [['ב', 'HR'], ['ב', 'ANp']], ''],
-            ],
-        )
+        samples = {
+            'eruvin-passages': [row('2a:1.1'), row('2a:1.3'), row('2a:2.4'), row('2a:2.5', 'ב', 'AR')],
+            'tamid-passages': [row('2a:2.6'), row('2a:2.7', 'ג', '-'), row('2a:2.8')],
+        }
         model = Comparison()
-        with patch('compare_gemara.js_value', return_value=mock) as load:
-            model.train(folder)
-            load.assert_called_once_with(Path('bava-kamma.js'), '{"title":')
-        self.assertEqual(model.forms, {'א': Counter({'HNcmsa': 2})})
-        self.assertFalse(model.transitions)
+        with patch('compare_gemara.table', side_effect=lambda name: samples.get(name, [])) as load:
+            model.train('Niddah')
+            self.assertNotIn('niddah-passages', [call.args[0] for call in load.call_args_list])
+        self.assertEqual(model.books, {'eruvin', 'tamid'})
+        self.assertEqual(model.forms, {'א': Counter({'HNcmsa': 5}), 'ב': Counter({'AR': 1})})
+        self.assertEqual(model.transitions, {'HN': Counter({'AR': 1})})
         self.assertEqual(model.predict(['א'])[0], ('א', 'HNcmsa', 'Wortform'))
+        with self.assertRaises(ValueError):
+            model.train('Tamid')
+
+    def test_real_comparison_has_other_books_for_every_target(self):
+        from compare_gemara import TARGETS
+        from gemara_evidence import book_slug
+
+        self.assertEqual(len(TARGETS), 36)
+        for target in ('Eruvin', 'Niddah'):
+            model = Comparison()
+            model.train(target)
+            self.assertEqual(model.books, {book_slug(t) for t in TARGETS if t != target})
 
     def test_comparison_respects_omissions_and_segment_breaks(self):
         db = sqlite3.connect(':memory:')

@@ -10,7 +10,12 @@ const window = {};
 for (const file of [
   'library-midrash-rabbah.js',
   ...['berakhot', 'peah', 'demai', 'kilayim', 'sheviit', 'terumot', 'maasrot',
-    'maaser-sheni', 'challah', 'orlah', 'bikkurim'].flatMap(slug => [
+    'maaser-sheni', 'challah', 'orlah', 'bikkurim',
+    'shabbat', 'eruvin', 'pesachim', 'shekalim', 'yoma', 'sukkah', 'beitzah',
+    'rosh-hashanah', 'taanit', 'megillah', 'moed-katan', 'chagigah',
+    'yevamot', 'ketubot', 'nedarim', 'nazir', 'sotah', 'gittin', 'kiddushin',
+    'bava-kamma', 'bava-metzia', 'bava-batra', 'sanhedrin', 'makkot', 'shevuot',
+    'avodah-zarah', 'horayot', 'niddah'].flatMap(slug => [
     `yerushalmi-maagarim/${slug}.js`, `yerushalmi-context/${slug}.js`
   ])
 ]) {
@@ -187,7 +192,35 @@ for (const [tractate, sections, halakhot, chapters] of [
   ['Maaser Sheni', 217, 24, [2305, 1745, 2003, 2978, 3469]],
   ['Challah', 160, 19, [3496, 1817, 2209, 2230]],
   ['Orlah', 155, 21, [3106, 2998, 2201]],
-  ['Bikkurim', 122, 21, [2564, 2183, 1644]]
+  ['Bikkurim', 122, 21, [2564, 2183, 1644]],
+  ['Shabbat', 631, 122, [6783, 3148, 3525, 1201, 1065, 3666, 6592, 1804, 1939, 1030, 1397, 1405, 864, 2069, 686, 1650, 1156, 635, 2127, 667, 0, 0, 0, 0]],
+  ['Eruvin', 321, 94, [4933, 1637, 3099, 1311, 2648, 2711, 1681, 1382, 1069, 2393]],
+  ['Pesachim', 429, 86, [3961, 3998, 1972, 2875, 3588, 3110, 5151, 2458, 1898, 1979]],
+  ['Shekalim', 194, 32, [1992, 1959, 1525, 2099, 2327, 2889, 1241, 930]],
+  ['Yoma', 311, 51, [3852, 2371, 3149, 2109, 3301, 2191, 1331, 3037]],
+  ['Sukkah', 156, 49, [3230, 1531, 2140, 1771, 2342]],
+  ['Beitzah', 149, 46, [3746, 2099, 1243, 1193, 1848]],
+  ['Rosh Hashanah', 124, 36, [4963, 2106, 1839, 1740]],
+  ['Taanit', 205, 40, [4112, 3958, 2530, 7465]],
+  ['Megillah', 194, 38, [10039, 1991, 2647, 3459]],
+  ['Moed Katan', 137, 24, [2970, 1019, 7661]],
+  ['Chagigah', 126, 23, [3530, 5329, 3777]],
+  ['Yevamot', 495, 133, [3700, 2611, 2337, 3855, 1523, 1848, 1852, 4561, 1025, 2977, 2148, 2366, 2697, 512, 2274, 1809]],
+  ['Ketubot', 396, 120, [3906, 2936, 3029, 3833, 3061, 1401, 2060, 1581, 2754, 1142, 1866, 2198, 2314]],
+  ['Nedarim', 252, 94, [1894, 807, 1965, 1497, 1024, 2165, 840, 1218, 1264, 1702, 1765]],
+  ['Nazir', 250, 55, [1808, 2028, 1663, 1747, 1939, 3872, 3301, 1412, 2043]],
+  ['Sotah', 308, 73, [4245, 2323, 2676, 943, 2755, 915, 2364, 2640, 4045]],
+  ['Gittin', 274, 75, [3006, 1592, 2126, 2745, 3794, 1821, 1990, 2000, 2243]],
+  ['Kiddushin', 286, 43, [12454, 4041, 4932, 4346]],
+  ['Bava Kamma', 190, 85, [1516, 1134, 1768, 1779, 1010, 1143, 866, 1089, 1298, 902]],
+  ['Bava Metzia', 189, 84, [1146, 1677, 848, 1413, 2134, 847, 561, 512, 929, 623]],
+  ['Bava Batra', 184, 76, [618, 1210, 1721, 819, 812, 613, 312, 2220, 1536, 1207]],
+  ['Sanhedrin', 498, 89, [5812, 2935, 3267, 1251, 1343, 2414, 5645, 1618, 1812, 7437, 2145]],
+  ['Makkot', 47, 16, [1254, 1649, 151]],
+  ['Shevuot', 233, 58, [3105, 1281, 2669, 2218, 1693, 2170, 1954, 1956]],
+  ['Avodah Zarah', 292, 60, [3873, 5887, 3694, 2652, 2553]],
+  ['Horayot', 102, 20, [2459, 1496, 5273]],
+  ['Niddah', 79, 19, [2696, 1850, 2106, 31]]
 ]) {
   test(tractate + ' covers all discussion words and preserves Maagarim links', () => {
     checkCoverage(window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + tractate], sections, halakhot, chapters);
@@ -226,4 +259,150 @@ test('Bikkurim marks split titles and separates verified citations from OCR hint
   assert.match(son.note, /Sokoloff S. 53.*Satzbeleg/);
   assert.doesNotMatch(son.note, /Suchhinweis/);
   assert.ok(!at(13, 74, 'בָּרִי', bikkurim, 3, 3).analyses.some(a => a.method === 'grammar'));
+});
+
+test('Moed distinguishes context, vowel patterns and inflection in each tractate', () => {
+  for (const [tractate, ch, hal, sec, pos, word, gloss] of [
+    ['Shabbat', 1, 1, 3, 54, 'הוֹצָאה', 'Hinaustragen'],
+    ['Eruvin', 2, 4, 2, 2, 'פיס׳', 'Abschnitt'],
+    ['Pesachim', 5, 1, 4, 12, 'שְׁחָטוֹ', 'er schlachtete es'],
+    ['Pesachim', 7, 5, 4, 6, 'שָׁחֲטוּ', 'sie schlachteten'],
+    ['Shekalim', 1, 1, 2, 16, 'תְּרוּמַת', 'Entnahme aus'],
+    ['Yoma', 3, 6, 2, 19, 'לְבִישָׁה', 'Anziehen der Kleider'],
+    ['Sukkah', 5, 1, 2, 162, 'הֵי', 'hier hast du'],
+    ['Beitzah', 1, 1, 2, 3, 'שֶׁנּוֹלְדָה', 'das gelegt wurde'],
+    ['Rosh Hashanah', 1, 2, 3, 36, 'תְּרוּעָה', 'unterbrochener Schofarton'],
+    ['Taanit', 1, 1, 2, 5, 'גְּשָׁמִים', 'Regenfälle'],
+    ['Megillah', 1, 9, 10, 66, 'קוֹרֵא', 'liest vor'],
+    ['Moed Katan', 1, 1, 3, 91, 'הָרֶגֶל', 'das Wallfahrtsfest'],
+    ['Moed Katan', 1, 10, 3, 9, 'בָּרֶגֶל', 'mit dem Fuß'],
+    ['Chagigah', 1, 1, 2, 4, 'בָּרְאִיָיה', 'Erscheinen im Tempel'],
+    ['Chagigah', 2, 3, 3, 110, 'רְאָיָיה', 'Beweis']
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + tractate];
+    assert.equal(at(sec, pos, word, edition, ch, hal).analyses[0].gloss, gloss, tractate);
+  }
+});
+
+test('Rosh Hashanah keeps the two reader positions of a word divided by a zero-width joiner', () => {
+  const rh = window.YERUSHALMI_BOOKS['Jerusalem Talmud Rosh Hashanah'];
+  for (const [i, word] of ['נָ', 'תְנוּ'].entries()) {
+    const card = at(2, 56 + i, word, rh, 2, 1);
+    assert.equal(card.status, 'partial');
+    assert.equal(card.analyses[0].lemma, 'נתן');
+    assert.ok(card.analyses[0].note.includes('Teil ' + (i + 1) + ' von 2'));
+  }
+  const month = at(3, 9, 'יַרְחָא', rh, 1, 4).analyses[0];
+  assert.equal(month.gloss, 'der Neumond');
+  assert.match(month.note, /Sokoloff S. 84.*Satzbeleg/);
+  assert.doesNotMatch(month.note, /Suchhinweis/);
+  assert.ok(!at(3, 9, 'יָרְחָא', rh, 1, 4).analyses.some(a => a.method === 'grammar'));
+});
+
+test('Nashim uses both the pointing and the sentence to distinguish readings', () => {
+  for (const [tractate, ch, hal, sec, pos, word, gloss] of [
+    ['Yevamot', 1, 1, 2, 29, 'יְבָמָהּ', 'ihr Schwager'],
+    ['Yevamot', 1, 1, 10, 29, 'יְבָמָה', 'Schwägerin in Leviratsbindung'],
+    ['Ketubot', 1, 1, 9, 87, 'מְנָה', 'Mine (100 Dinar)'],
+    ['Ketubot', 5, 6, 5, 150, 'מָנָה', 'Mana'],
+    ['Ketubot', 3, 1, 7, 79, 'הַמּוֹצִיא', 'verleumdet'],
+    ['Ketubot', 8, 8, 2, 2, 'הַמּוֹצִיא', 'tätigt'],
+    ['Ketubot', 8, 8, 2, 3, 'יְצִיאוֹת', 'Aufwendungen'],
+    ['Ketubot', 13, 8, 2, 2, 'הַמּוֹצִיא', 'legt vor'],
+    ['Nedarim', 1, 1, 2, 14, 'נֶדֶר', 'Gelübde'],
+    ['Nedarim', 1, 1, 12, 3, 'נָדַר', 'er legte ein Gelübde ab'],
+    ['Nazir', 3, 5, 2, 8, 'נָזַר', 'er gelobte das Nasiräat'],
+    ['Nazir', 9, 1, 4, 31, 'נֵזֶר', 'Weihe'],
+    ['Sotah', 1, 1, 6, 60, 'מַשְׁקֶה', 'lässt trinken'],
+    ['Sotah', 3, 2, 2, 3, 'מַשְׁקָהּ', 'lässt sie trinken'],
+    ['Sotah', 5, 2, 6, 12, 'מַשְׁקֶה', 'Flüssigkeit'],
+    ['Gittin', 1, 1, 2, 17, 'בְּפָנַיי', 'in meiner Gegenwart'],
+    ['Gittin', 1, 1, 3, 68, 'כָּתַב', 'er schrieb'],
+    ['Gittin', 2, 3, 2, 109, 'כְּתָב', 'Schrift'],
+    ['Kiddushin', 1, 1, 32, 33, 'עֶבֶד', 'Sklave'],
+    ['Kiddushin', 1, 2, 3, 17, 'עֲבַד', 'er tat, handelte']
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + tractate];
+    assert.equal(at(sec, pos, word, edition, ch, hal).analyses[0].gloss, gloss, tractate);
+  }
+});
+
+test('Nashim preserves split numbers and distinguishes dictionary evidence from OCR hints', () => {
+  const nazir = window.YERUSHALMI_BOOKS['Jerusalem Talmud Nazir'];
+  for (const [i, word] of ['ש', 'ס', 'ה'].entries()) {
+    const card = at(2, 16 + i, word, nazir, 1, 5);
+    assert.equal(card.status, 'partial');
+    assert.equal(card.analyses[0].gloss, '365');
+    assert.ok(card.analyses[0].note.includes('Teil ' + (i + 1) + ' von 3'));
+  }
+  const yevamot = window.YERUSHALMI_BOOKS['Jerusalem Talmud Yevamot'];
+  const needles = at(2, 31, 'מַחֲטִין', yevamot, 12, 5).analyses[0];
+  assert.equal(needles.gloss, 'Nadeln');
+  assert.match(needles.note, /Sokoloff S. 107.*Satzbeleg/);
+  assert.doesNotMatch(needles.note, /Suchhinweis/);
+  assert.ok(!at(2, 29, 'יְבָמָה', yevamot).analyses.some(a => a.method === 'grammar'));
+});
+
+test('Nezikin distinguishes legal meanings, names and inflection in all eight tractates', () => {
+  for (const [tractate, ch, hal, sec, pos, word, gloss] of [
+    ['Bava Kamma', 2, 6, 2, 7, 'מוּעָד', 'als gefährlich eingestuft'],
+    ['Bava Kamma', 2, 8, 2, 3, 'מוּעָד', 'voll haftbar'],
+    ['Bava Metzia', 4, 2, 3, 43, 'שֶׁפָּרַע', 'der Vergeltung übte'],
+    ['Bava Metzia', 9, 1, 2, 2, 'הַמְקַבֵּל', 'wer zur Bewirtschaftung übernimmt'],
+    ['Bava Batra', 4, 3, 2, 8, 'מָכַר', 'er verkaufte'],
+    ['Bava Batra', 8, 4, 4, 8, 'מֶכֶר', 'Verkauf'],
+    ['Bava Batra', 10, 1, 2, 2, 'גֵּט', 'Urkunde'],
+    ['Bava Batra', 10, 4, 2, 3, 'גֵּט', 'Scheidebrief'],
+    ['Sanhedrin', 1, 2, 47, 7, 'זַכַּאי', 'Sakkai'],
+    ['Sanhedrin', 3, 10, 2, 13, 'זַכַּאי', 'unschuldig, im Recht'],
+    ['Makkot', 2, 4, 2, 18, 'גּוֹלֶה', 'geht ins Exil'],
+    ['Shevuot', 3, 1, 2, 10, 'אוֹכַל', 'ich werde essen'],
+    ['Shevuot', 3, 2, 2, 41, 'אוֹכֶל', 'Nahrung'],
+    ['Avodah Zarah', 1, 7, 2, 44, 'בִיטּוּל', 'Vernachlässigung'],
+    ['Avodah Zarah', 3, 7, 2, 48, 'בִיטּוּל', 'Aufhebung'],
+    ['Horayot', 3, 2, 3, 20, 'מִשֶׁנִּתְמַנֶּה', 'seit er ernannt wurde'],
+    ['Horayot', 3, 4, 2, 88, 'קוֹדֵם', 'hat Vorrang']
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + tractate];
+    assert.equal(at(sec, pos, word, edition, ch, hal).analyses[0].gloss, gloss, tractate);
+  }
+});
+
+test('Nezikin preserves split positions, checked dictionary citations and the text boundary in Makkot', () => {
+  const makkot = window.YERUSHALMI_BOOKS['Jerusalem Talmud Makkot'];
+  for (const [i, word] of ['הַ', 'מִּי', 'לָּה'].entries()) {
+    const card = at(11, 71 + i, word, makkot, 2, 6);
+    assert.equal(card.status, 'partial');
+    assert.equal(card.analyses[0].lemma, 'מילה');
+    assert.ok(card.analyses[0].note.includes('Teil ' + (i + 1) + ' von 3'));
+  }
+  const reading = at(13, 28, 'מְיַיקְרִין', makkot, 2, 6).analyses[0];
+  assert.equal(reading.gloss, 'ehren');
+  assert.match(reading.note, /Sokoloff S. 244.*Satzbeleg/);
+  assert.doesNotMatch(reading.note, /Suchhinweis/);
+  const addresses = Object.keys(window.YERUSHALMI_CONTEXT[makkot.title].units).map(a => JSON.parse(a));
+  assert.deepEqual([...new Set(addresses.filter(([ch]) => ch === 2).map(([, hal]) => hal))], [12]);
+  const shevuot = window.YERUSHALMI_BOOKS['Jerusalem Talmud Shevuot'];
+  assert.ok(!at(2, 10, 'אוֹכֶל', shevuot, 3, 1).analyses.some(a => a.method === 'grammar'));
+});
+
+test('Niddah distinguishes similar forms and preserves checked sentence evidence', () => {
+  const nid = window.YERUSHALMI_BOOKS['Jerusalem Talmud Niddah'];
+  for (const [ch, hal, sec, pos, word, gloss] of [
+    [1, 1, 2, 6, 'דַּיָין', 'ihnen genügt'],
+    [1, 1, 2, 68, 'עַד', 'bis'],
+    [1, 1, 9, 12, 'בְּעִד', 'mit einem Prüftuch'],
+    [1, 5, 5, 79, 'שְׁתֵּי', 'zwei'],
+    [2, 7, 6, 107, 'שָׁתֵי', 'trinkt'],
+    [3, 4, 2, 3, 'סַנְדָּל', 'abgeflachter Fötus'],
+    [4, 1, 2, 16, 'אָדוֹם', 'rot']
+  ]) {
+    assert.equal(at(sec, pos, word, nid, ch, hal).analyses[0].gloss, gloss, word);
+  }
+  assert.ok(!at(6, 107, 'שְׁתֵּי', nid, 2, 7).analyses.some(a => a.method === 'grammar'));
+  const glasses = at(6, 17, 'כַּסָּיָיא', nid, 2, 7).analyses[0];
+  assert.equal(glasses.gloss, 'Trinkgläser');
+  assert.match(glasses.note, /Sokoloff S. 250.*Satzbeleg/);
+  const addresses = Object.keys(nid.units).map(a => JSON.parse(a));
+  assert.deepEqual(addresses.filter(([ch]) => ch === 3), [[3, 0, 1]]);
 });

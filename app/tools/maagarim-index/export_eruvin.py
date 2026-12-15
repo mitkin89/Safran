@@ -10,7 +10,7 @@ import xlsxwriter
 
 from compare_gemara import Comparison, segments
 from export_berakhot_check import context
-from export_gemara import APP, LABELS, QUERY, descriptions, details
+from export_gemara import LABELS, QUERY, descriptions, details
 from eruvin_lexica import Lexica
 from gemara_eruvin_followup import UNCERTAIN
 from gemara_eruvin_review import REVIEWED, UNRESOLVED
@@ -21,7 +21,7 @@ from gemara_evidence import clean
 def export(db, path):
     tid, expected = db.execute("SELECT id,woerter-ausgeschlossen FROM traktat WHERE titel='Eruvin'").fetchone()
     model = Comparison()
-    model.train(APP / 'gemara')
+    model.train('Eruvin')
     predictions = {}
     sections = defaultdict(dict)
     for span in segments(db, 'Eruvin'):
@@ -145,7 +145,7 @@ def export(db, path):
             ('Ohne passenden Beleg', f"{totals['none']} Stellen ohne Übereinstimmung in beiden Vergleichen. "
              "Dazu zählen hebräische Formen außerhalb der aramäischen Tabellen sowie abweichende Lesarten."),
             ('Zweiter Vergleich', 'Der zweite Algorithmus erhält nur Wortformen und Positionslücken. '
-             f'Er nutzt {len(model.books)} andere Traktate. Gemeinsame Quellen begrenzen die Aussagekraft einer Übereinstimmung.'),
+             f'Er vergleicht mit {model.training_description()}. Gemeinsame Quellen begrenzen die Aussagekraft einer Übereinstimmung.'),
             ('Nachprüfung', f"{totals['filled']} fehlende Glossen ergänzt. Von ursprünglich "
              f"{totals['old_uncertain']} unsicheren oder vorläufigen Vorschlägen wurden "
              f"{totals['old_changed']} geändert. Der zweite Algorithmus stimmt bei {totals['old_match']} "

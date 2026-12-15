@@ -20,11 +20,10 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 from gemara_berakhot import incomplete
 from gemara_comparison import skeleton
-from gemara_evidence import book_slug, APP, clean, js_value
+from gemara_evidence import book_slug, clean, table
 from gemara_pesachim import TITLES
 
 TARGETS = ('Shabbat', 'Eruvin', *TITLES)
-EXCLUDED = {book_slug(title) for title in ('Berakhot', *TARGETS)}
 
 
 @lru_cache(maxsize=90000)
@@ -56,31 +55,37 @@ class Comparison:
         self.prior = Counter()
         self.books = set()
 
-    def train(self, folder):
-        for path in sorted(folder.glob('*.js')):
-            if path.stem in EXCLUDED:
+    def training_description(self):
+        return f'KI-Einzellesungen aus {len(self.books)} anderen Traktaten'
+
+    def train(self, target):
+        # No unprocessed book remains. Learn only from address-bound individual
+        # readings in other tractates, never from the generated JS proposals.
+        if target not in TARGETS or self.books:
+            raise ValueError(f'Invalid target or already trained: {target}')
+        for title in TARGETS:
+            if title == target:
                 continue
-            self.books.add(path.stem)
-            data = js_value(path, '{"title":')
-            for ids in data['units'].values():
-                prev = None
-                for idx in ids:
-                    if not idx:
-                        prev = None
-                        continue
-                    w, _, opts, _ = data['readings'][idx]
-                    candidates = {(skeleton(a[0]), a[1]) for a in opts if a[0] and not incomplete(a[1])}
-                    if len(candidates) != 1:
-                        prev = None
-                        continue
-                    lemma, code = candidates.pop()
-                    self.forms[w][code] += 1
-                    self.heads[w, code][lemma] += 1
-                    tag = pos(code)
-                    if prev:
-                        self.transitions[prev][tag] += 1
-                    self.prior[tag] += 1
-                    prev = tag
+            slug = book_slug(title)
+            previous = None
+            for row in table(slug + '-passages'):
+                segment, index = row['ref'].split('.')
+                i = int(index)
+                code = row['morph']
+                if not row['lemma'] or row['lemma'] == '-' or code == '-' or incomplete(code):
+                    previous = None
+                    continue
+                self.books.add(slug)
+                w = clean(row['word'])
+                self.forms[w][code] += 1
+                self.heads[w, code][skeleton(row['lemma'])] += 1
+                tag = pos(code)
+                if previous and previous[:2] == (segment, i - 1):
+                    self.transitions[previous[2]][tag] += 1
+                self.prior[tag] += 1
+                previous = segment, i, tag
+        if not self.books:
+            raise ValueError('No individual readings available for comparison')
         # Each distinct surface form gets one vote, so frequent function words
         # cannot swamp a productive morphological pattern.
         for w, counts in self.forms.items():
@@ -208,7 +213,7 @@ if __name__ == '__main__':
     parser.add_argument('--title', choices=TARGETS, default='Shabbat')
     args = parser.parse_args()
     model = Comparison()
-    model.train(APP / 'gemara')
+    model.train(args.title)
     with closing(sqlite3.connect(args.database.resolve().as_uri() + '?mode=ro', uri=True)) as db:
         with ZipFile(args.output, 'w', compression=ZIP_DEFLATED) as z:
             with z.open(args.title + '.csv', 'w') as stream, io.TextIOWrapper(
