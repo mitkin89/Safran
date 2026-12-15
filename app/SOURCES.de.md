@@ -322,6 +322,12 @@ Die Wortkarten ergänzen die Angaben von Maʾagarim um eigene, maschinell und mi
 
 Alle 39 Traktate zusammen umfassen 700.114 Wortpositionen in den Diskussionen. Davon sind 596.349 mit Maʾagarim verknüpft. 105.970 Positionen sind zur Nachprüfung markiert, darunter 1.361 mit ausdrücklich offenen Angaben zur Grammatik oder Bedeutung. Die technische Zuordnung ist für jedes Wort überprüfbar. Die sprachlichen Vorschläge sind nur teilweise von Hand geprüft.
 
+#### Gemeinsame Wortkarten
+
+Bei einem eindeutigen Stellenbeleg zeigt Safran den lokalen Grammatikvorschlag zusammen mit der Grundform und der gegebenenfalls belegten Wurzel von Maʾagarim an. In Bava Kamma 1,1,3, Wort 13, gehört so die vorgeschlagene Bedeutung „Behandlung“ zum Stichwort רִפּוּי mit der Wurzel רפא und dem Wortbeleg 3830568. Die Bedeutung und die grammatische Bestimmung bleiben Vorschläge von Safran. Die originale Angabe von Maʾagarim steht unter dem Vorschlag.
+
+Der Vergleich betrifft nur die Grundformen an derselben Wortposition. Eine lokal fehlende Punktierung ist zulässig. Die Buchstabenfolge muss übereinstimmen. Bei mehreren Einträgen, abweichenden Lesarten, Vergleichsbelegen aus anderen Stellen oder erkennbaren grammatischen Widersprüchen bleiben die Angaben getrennt. So sind zu הָעַיִן in Ketubbot 1,2,7, Wort 35, zwei Einträge mit gleicher Grundform und unterschiedlichen Kennungen überliefert. Die Anzeigeregel verändert weder die Zuordnung zum Lesetext noch den Prüfstatus.
+
 #### Kontextprüfung von תני, דתני, ותני und בעי
 
 Für die 4.402 Vorkommen dieser vier Schreibungen wurden Punktierung, Interpunktion und benachbarte Wörter regelbasiert ausgewertet und ausgewählte Fälle mit Wörterbuchbelegen und Parallelstellen verglichen. Alle 2.228 zuvor offenen Positionen haben jetzt einen Vorschlag. Davon sind 1.923 weiterhin zur Nachprüfung markiert. Zu den vier Schreibungen kommen insgesamt 33 neu am Scan geprüfte Satzbelege auf Wortebene hinzu.

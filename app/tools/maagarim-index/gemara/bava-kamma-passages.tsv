@@ -69,30 +69,562 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:8.30	מִחַיַּיב	חיב	AVtrmsa	-	p	wird er verpflichtet	-
 2a:8.31	אֶלָּא	אלא	AC	-	x	außer für	-
 2a:8.32	חֲדָא	חד	AAcfsa	-	z	eine	-
+2b:4.38	יְנַגַּח״	נגח	HVpi3ms	-	p	er stößt nieder	-
+2b:6.2	מֵילָף	ילף	AVqc	-	y	eine Ableitung	-
+2b:6.8	דִּנְגִיחָה	ד/נגיחה	HTr/Ncfsa	-	s	dass das Stoßen	Vergleichsangabe aus Maʾagarim 309006 mit ד/נגיחה ATr/Ncfsa.
+2b:10.21	בִּ״נְגִיפָה״	ב/נגיפה	HR/Ncfsa	-	b	mit „Anstoßen“	-
+2b:10.23	בִּ״נְגִיחָה״	ב/נגיחה	HR/Ncfsa	-	b	mit „Hornstoß“	-
+2b:14.9	לְהֶזֵּיקָהּ	ל/היזק	HR/Ncmsc/Sp3fs	-	b	bei ihrer Schädigung	-
+2b:14.13	לְהֶזֵּיקָהּ	ל/היזק	HR/Ncmsc/Sp3fs	-	b	bei ihrer Schädigung	-
+2b:15.8	הֶזֵּיקָהּ	היזק	HNcmsc/Sp3fs	-	s	der von ihr verursachte Schaden	-
+2b:17.13	כַּוּוֹנָתָן	כוונה	HNcfsc/Sp3fp	-	s	ihre Absicht	Vergleichsangabe aus Maʾagarim 14366 mit כונה HNcfsa.
+3a:12.4	יַתִּירָה	יתיר	AAamsd	-	a	zusätzlicher	-
 3a:12.13	דְּהֶזֵּיקוֹ	ד/היזק	ATr/Ncmsc/Sp3ms	-	s	dessen Schaden	מצוי prädiziert die Häufigkeit des durch den Fuß verursachten Schadens.
+3a:13.6	דְּהֵי	ד/הי	ATr/Pi	-	f	denn welchen	-
+3a:14.5	נִתְחַכְּכָה	חכך	HVDp3fs	-	p	sie rieb sich	Vergleichsangabe aus Maʾagarim 10452 mit חכך HVtp3fs.
+3a:14.8	וְטִינְּפָה	ו/טנף	HC/Vpp3fs	-	p	und beschmutzte	-
 3a:17.4	דְּהֶזֵּיקוֹ	ד/היזק	ATr/Ncmsc/Sp3ms	-	s	dessen Schaden	Das Suffix verweist auf רגל. Die anschließende Parallele wechselt zum Plural הזיקן.
 3a:21.2	אַאַבְנוֹ	על/אבן	AR/Ncfsc/Sp3ms	-	b	auf seinen Stein	Die Präposition führt die Reihe mit Messer und Last im öffentlichen Raum ein.
+3b:2.28	דְמַבְעֶה	ד/מבעה	HTr/Ncmsa	-	g	des Mawe	Hier steht מבעה als Name einer Schadenskategorie. Ihre Deutung ist umstritten. Vergleichsangabe aus Maʾagarim 4454 mit בעי HVhrmsa.
+3b:5.2	אַכִּיחוֹ	על/כיח	AR/Ncmsc/Sp3ms	-	b	auf seinen Auswurf	Das anlautende א steht für die Präposition. Vergleichsangabe aus Maʾagarim 14510 mit כיח HNcmsa.
+3b:5.9	קָמַזְּקִי	קא/נזק	AT/Varmpa	-	p	sie richten Schaden an	-
+3b:5.23	דְמַבְעֶה	ד/מבעה	HTr/Ncmsa	-	g	des Mawe	Hier steht מבעה als Name einer Schadenskategorie. Ihre Deutung ist umstritten. Vergleichsangabe aus Maʾagarim 4454 mit בעי HVhrmsa.
+3b:5.24	כְּמַבְעֶה	כ/מבעה	HR/Ncmsa	-	Vergleich	wie das Mawe	Vergleichsangabe aus Maʾagarim 4454 mit כ/בעי HR/Vhrmsa.
+3b:13.1	הַמַּבְעֶה	ה/מבעה	HTd/Ncmsa	-	q	das Mawe	Als Bezeichnung einer Schadenskategorie zitiert.
+3b:13.2	וְהַהֶבְעֵר	ו/ה/הבער	HC/Td/Ncmsa	-	q	und das Entzünden	-
+3b:15.8	נֶחְפְּשׂוּ	חפש	HVNp3cp	-	p	sie wurden durchwühlt	-
+3b:15.17	אֵיכְדֵין	איכדין	AD	-	f	wie	-
+3b:15.18	אִיתְבְּלֵישׁ	בלש	AVip3ms	-	p	er wurde durchsucht	-
+3b:15.20	אִתְגַּלִּין	גלי	AVip3mp	-	p	sie wurden aufgedeckt	-
+3b:15.21	מַטְמֹרוֹהִי	מטמור	ANcmpc/Sp3ms	-	s	seine Verstecke	-
+3b:19.13	וּמַבְעֶה	ו/מבעה	HC/Ncmsa	-	o	und „Mawe“	In dieser Auslegung bezeichnet מבעה den Zahn. Vergleichsangabe aus Maʾagarim 4454 mit ו/בעי HC/Vhrmsa.
+3b:19.27	לְהֶזֵּיקָהּ	ל/היזק	HR/Ncmsc/Sp3fs	-	b	bei ihrer Schädigung	-
+4a:2.31	דְּכַוּוֹנָתָן	ד/כוונה	HTr/Ncfsc/Sp3fp	-	s	dass ihre Absicht	-
+4a:3.13	יַקְנִיטֶנּוּ	קנט	HVhi3ms/Sp3ms	-	p	er verärgert ihn	Vergleichsangabe aus Maʾagarim 29242 mit קנט HVhi.
+4a:3.14	רַבּוֹ	רב	HNcmsc/Sp3ms	-	s	sein Herr	Der Herr des Sklaven ist das Subjekt von יקניטנו.
+4a:3.17	גְּדִישׁוֹ	גדיש	HNcmsc/Sp3ms	-	o	seinen Getreidehaufen	-
+4a:7.7	וּמַבְעֶה	ו/מבעה	HC/Ncmsa	-	o	und „Mawe“	In dieser Auslegung bezeichnet מבעה den Zahn. Vergleichsangabe aus Maʾagarim 4454 mit ו/בעי HC/Vhrmsa.
+4a:7.14	שֶׁהֶזֵּיקָהּ	ש/היזק	HTr/Ncmsc/Sp3fs	-	s	dessen Schaden	-
+4a:7.19	הֶזֵּיקָהּ	היזק	HNcmsc/Sp3fs	-	s	der von ihr verursachte Schaden	-
+4a:12.11	לְמֶחְשְׁבֵיהּ	ל/חשב	AR/Vqc/Sp3ms	-	I	um ihn mitzuzählen	-
+4b:3.18	הַמַּבְעֶה	ה/מבעה	HTd/Ncmsa	-	q	das Mawe	Als Bezeichnung einer Schadenskategorie zitiert. Vergleichsangabe aus Maʾagarim 4454 mit ה/בעי HTd/Vhrmsa.
+4b:3.19	וְהַהֶבְעֵר״	ו/ה/הבער	HC/Td/Ncmsa	-	q	und das Entzünden	-
+4b:5.16	וְרִיפּוּי	ו/ריפוי	HC/Ncmsa	-	e	und Heilungskosten	-
+5a:4.5	לִגְזִיזֵיהּ	ל/גזיזא	AR/Ncmsc/Sp3ms	-	o	seine Keule	Nach Jastrow zu גזיזא bildlich für die Kraft seiner These, auch „Faust“.
+5a:12.16	וּבְדִיבּוּרָא	ו/ב/דיבורא	AC/R/Ncmsd	-	b	und mit Rede	-
+5b:2.5	שָׁדֵית	שדי	AVqp2ms	-	p	du einfügst	-
+6b:5.14	דְּהֶזֵּיקוֹ	ד/היזק	HTr/Ncmsc/Sp3ms	-	s	deren Schaden	-
+6b:11.17	יְרוּשַׁלְמִי	ירושלמי	HAamsa	-	y	aus Jerusalem	-
+6b:21.11	כִּדְקָאָמֵינָא	כ/ד/קא/אמר	AR/Tr/T/Vqrmsa	1cs	Vergleich	wie ich sage	-
+6b:23.7	גְּבִי	גבי	AVqv2ms	-	p	treib ein	-
+6b:23.10	גְּבִי	גבי	AVqv2ms	-	p	treib ein	-
+7a:16.7	הוּזַל	זול	HVHp3ms	-	p	er fiel im Preis	-
+7a:16.19	לִיסְפֵּי	ספי	AVqi3ms	-	p	er soll geben	-
+7b:5.14	כְּדִינָךְ	כ/דין	AR/Ncmsc/Sp2ms	-	d	gemäß deinem Anspruch	-
+7b:5.22	דִּלְקַמֵּיהּ	ד/ל/קדם	ATr/R/Ncmsc/Sp3ms	-	a	der später gilt	Zeitliche Verwendung von לקמיה.
+7b:7.9	לְדַמּוֹיֵי	ל/דמי	AR/Vpc	-	I	zu vergleichen	-
+7b:7.30	כְּדִינָךְ	כ/דין	AR/Ncmsc/Sp2ms	-	d	gemäß deinem Anspruch	-
+7b:7.38	דִּלְקַמֵּיהּ	ד/ל/קדם	ATr/R/Ncmsc/Sp3ms	-	a	der später gilt	Zeitliche Verwendung von לקמיה.
+7b:8.28	דִּלְקַמֵּיהּ	ד/ל/קדם	ATr/R/Ncmsc/Sp3ms	-	a	der später gilt	Zeitliche Verwendung von לקמיה.
+7b:9.10	לְדַמּוֹיֵי	ל/דמי	AR/Vpc	-	I	zu vergleichen	-
+7b:9.32	כְּדִינִךְ	כ/דין	AR/Ncmsc/Sp2fs	-	d	gemäß deinem Anspruch	-
+7b:9.38	שְׁקֻלִי	שקל	AVqv2fs	-	p	nimm	-
+7b:9.40	דִּלְקַמֵּיהּ	ד/ל/קדם	ATr/R/Ncmsc/Sp3ms	-	a	der später gilt	Zeitliche Verwendung von לקמיה.
+7b:13.13	פָּרְשׁוּהָ	פרש	HVpp3cp/Sp3fs	-	p	sie erklärten sie	-
+7b:13.34	זָבוֹנָא	זבונא	ANcmsd	-	s	ein Käufer	-
+7b:14.7	מֵאַקְרוֹנְיָא	מ/אקרוניא	HR/Np	-	R	aus Akronja	-
+8a:9.3	בִּדְעוּלָּא	ב/ד/עולא	AR/Tr/Np	-	b	über Ullas Lehre	-
+8a:19.5	וְלִיגְבּוֹ	ו/גבי	AC/Vqi3mp	-	p	und sie sollen eintreiben	-
+8a:20.7	כְּדִינַיְיכוּ	כ/דין	AR/Ncmpc/Sp2mp	-	d	gemäß euren Ansprüchen	-
+8b:4.11	מִנְּכָסִין	מ/נכס	HR/Ncmpa	-	b	aus Vermögenswerten	-
+8b:8.11	וְלִיגְבּוֹ	ו/גבי	AC/Vqi3mp	-	p	und sie sollen eintreiben	-
+8b:9.11	גְּבוֹ	גבי	AVqv2mp	-	p	treibt ein	-
+8b:12.21	לְאַגְבּוֹיִינְהוּ	ל/גבי	AR/Vac/Sp3mp	-	I	um sie zu befriedigen	-
+8b:13.7	גְּבֵי	גבי	AVqv2ms	-	p	treib ein	Trotz להו steht hier offenbar die Anrede im Singular.
+8b:15.9	דְּיַיקִי	דייק	AVqp1cs	-	p	ich wählte sorgfältig aus	Die erste Person ergibt sich aus der Rede des Käufers.
+8b:16.11	דִּכְוָותַיהּ	ד/כוות	ATr/R/Sp3fs	-	a	von gleicher Qualität	-
+8b:16.24	דִּכְוָותַיהּ	ד/כוות	ATr/R/Sp3fs	-	a	von gleicher Qualität	-
+9a:12.14	מִשְׁתַּלַּמְנָא	שלם	AVPrmsa	1cs	p	ich erhalte Ersatz	Verneint durch לא.
+9a:14.24	וִיתֵּר	ויתר	HVpp3ms	-	p	er hat darauf verzichtet	-
+9a:16.3	וִיתֵּר	ויתר	HVpp3ms	-	p	er hat darauf verzichtet	-
+9b:13.6	וְדִכְווֹתַהּ	ו/ד/כוות	AC/Tr/R/Sp3fs	-	s	und der entsprechende Fall	-
+9b:14.3	לְנַתּוֹקֵי	ל/נתק	AR/Vpc	-	I	sich loszureißen	-
+9b:14.11	מִעְמָיא	עמי	AVqc	-	I	an Glut verlieren	-
+9b:14.12	עָמְיָא	עמי	AVqrfsa	-	p	sie erlischt	-
+9b:18.25	מִבְּשׁוֹר	מ/ב/שור	HR/R/Ncmsa	-	Vergleich	als beim Rind	-
+10a:4.18	מִבְּבוֹר	מ/ב/בור	HR/R/Ncmsa	-	Vergleich	als bei der Grube	-
+10a:4.23	וּמוּעֶדֶת	ו/עוד	HC/VHrfsa	-	p	und es gilt als gefährlich	-
+10a:7.13	וּמוּעֶדֶ	ו/עוד	HC/VHrfsa	-	p	und es gilt als gefährlich	Die Endung ת von ומועדת steht als eigene Ergänzung.
+10a:12.11	דְּהָ	ד/הא	ATr/T	-	k	denn es heißt doch	Vor der Ergänzung ק in דה[ק]תנא.
+10a:14.6	חַבְתִּי	חוב	HVqp1cs	-	p	ich wurde ersatzpflichtig	-
+10a:19.4	דִּבְלָאו	ד/בלאו	ATr/R	-	b	dass ohne	-
+10a:19.13	דִּבְלָאו	ד/בלאו	ATr/R	-	b	dass ohne	-
+10b:1.2	דִּבְלָאו	ד/בלאו	ATr/R	-	b	dass ohne	-
+10b:1.8	דִּבְלָאו	ד/בלאו	ATr/R	-	b	dass ohne	-
+10b:2.20	וּשְׁבָרוֹ	ו/שבר	HC/Vqp3ms/Sp3ms	-	p	und er zerbrach ihn	-
+10b:3.4	דִּבְלָאו	ד/בלאו	ATr/R	-	b	dass ohne	-
+10b:3.10	דִּבְלָאו	ד/בלאו	ATr/R	-	b	dass ohne	-
+10b:4.5	מִתָּרְצָא	תרץ	AVPrfsa	-	p	sie wird erklärt	-
+10b:5.3	דִּבְלָאו	ד/בלאו	ATr/R	-	b	dass ohne	-
+10b:5.6	מִיתְּבַר	תבר	AVirmsa	-	p	er zerbricht	-
+10b:6.9	מִיתְּבַר	תבר	AVirmsa	-	p	er zerbricht	-
+10b:12.8	אוֹקֵימְנַן	קום	AVap1cp	-	p	wir haben erklärt	-
+10b:16.7	יִטָּרֵף	טרף	HVNi3ms	-	p	es wird gerissen	-
+10b:28.9	יִטָּרֵף	טרף	HVNi3ms	-	p	es wird gerissen	-
+11a:1.10	עֲדוּדָה	עדודה	HNcfsa	-	o	das gerissene Tier	Anspielung auf עד. Die genaue Wortbildung ist unsicher.
+11a:6.10	בִּדְנַפְשֵׁיהּ	ב/ד/נפש	AR/Tr/Ncfsc/Sp3ms	-	b	für seine eigene Sache	-
+11a:16.7	מְטַהֲרַתְּ	טהר	AVprmsa	2ms	p	du erklärst für rein	-
+11a:17.6	מִימְנָא	מני	AVqc	-	I	was das Zählen angeht	-
+11a:17.9	מָנְיָא	מני	AVqrfsa	-	p	sie zählt	Die Vorlage hat vor מניא noch ein eingeklammertes מ.
+11b:2.7	שֶׁנִּטְרַף	ש/טרף	HTr/VNp3ms	-	p	der tödlich verletzt wurde	-
+11b:3.12	נִטְרַף	טרף	HVNp3ms	-	p	er wurde tödlich verletzt	-
+11b:6.9	שֶּׁעֲלֵיהֶן	ש/על	HTr/R/Sp3mp	-	b	was sie an sich tragen	Vergleichsangabe aus Maʾagarim 23666 mit על HNcmsa.
+11b:7.7	שֶּׁעֲלֵיהֶן	ש/על	HTr/R/Sp3mp	-	b	was sie an sich tragen	Vergleichsangabe aus Maʾagarim 23666 mit על HNcmsa.
+11b:7.16	דְּלִשְׁתַּמְעוּן	ד/שמע	ATr/Vii3mp	-	p	damit sie Gehör finden	-
+11b:8.29	גָּרְעַיהּ	גרע	AVqp3ms/Sp3ms	-	p	er minderte sie	Das Suffix greift לשמירתו voraus.
+11b:9.15	גָּרְעַיהּ	גרע	AVqp3ms/Sp3ms	-	p	er minderte sie	Das Suffix greift לשמירתו voraus.
+11b:10.4	מְהֵימְנַתְּ	הימן	AVprmsa	2ms	p	du bist glaubwürdig	-
+12a:1.15	אִשְׁתְּמִיטַן	שמט	AVip3ms/Sp1cp	-	p	er ist uns entwischt	-
+12a:2.4	וְאַגְבּוֹ	ו/גבי	AC/Vap3mp	-	p	und sie ließen eintreiben	-
+12a:2.10	וְאַגְבְּיֵהּ	ו/גבי	AC/Vap3ms/Sp3ms	-	p	und er ließ ihn eintreiben	-
+12a:2.20	אַהֲדוּרוּ	הדר	AVav2mp	-	p	gebt zurück	-
+12a:8.13	כְּמִטַּלְטְלִין	כ/מיטלטלין	HR/Ncmpa	-	Vergleich	wie bewegliche Sachen	-
+12a:9.22	מְצוּרוֹת	צור	HVqsfpa	-	a	befestigte	-
+12a:11.12	כְּמִטַּלְטְלִין	כ/מיטלטלין	HR/Ncmpa	-	Vergleich	wie bewegliche Sachen	-
+12a:19.6	כְּמִטַּלְטְלִין	כ/מיטלטלין	HR/Ncmpa	-	Vergleich	wie bewegliche Sachen	-
+12b:11.22	בְּגַוֵּייהּו	ב/גו	AR/Ncmsc/Sp3mp	-	b	an ihnen	-
+13a:17.3	לְגוֹבֶה	ל/גבה	HR/Vqrmsa	-	b	für den, der eintreibt	-
+13a:22.17	מִשְׁתַּלַּמְנָא״	שלם	AVPrmsa	1cs	p	ich erhalte Ersatz	-
+13a:23.14	תּוֹרַאי	תורא	ANcmsc/Sp1cs	-	o	mein Rind	-
+13a:23.15	בְּבֵירָךְ	ב/בירא	AR/Ncmsc/Sp2ms	-	R	in deiner Grube	-
+13a:23.22	מִשְׁתַּלַּימְנָא	שלם	AVPrmsa	1cs	p	ich erhalte Ersatz	-
+13b:1.7	אַזֵּיק	נזק	AVap3ms	-	p	es richtete Schaden an	-
+13b:1.10	אַזִּיק״	נזק	AVap3ms	-	p	es richtete Schaden an	-
+13b:5.8	הֶכְשֵׁירָא	הכשירא	ANcmsd	-	y	notwendige Voraussetzung	-
+13b:5.24	דִּבְעָלִים	ד/בעל	HTr/Ncmpa	-	g	der Eigentümer	-
+13b:11.2	וְלַיְתֵיהּ	ו/אתי	AC/Vai3ms/Sp3ms	-	p	und er soll es holen	-
+13b:16.7	תּוֹרָךְ	תורא	ANcmsc/Sp2ms	-	s	dein Rind	-
+13b:23.2	דְּאַזְּקֵיהּ	ד/נזק	ATr/Vap3ms/Sp3ms	-	p	dass es ihm Schaden zufügte	-
+13b:23.3	תּוֹרָא	תורא	ANcmsd	-	s	das Rind	Das Rind des Verleihers schädigt das des Entleihers.
+13b:23.10	אַזֵּיק	נזק	AVap3ms	-	p	es richtete Schaden an	-
+13b:23.16	דְּאַזְּקֵיהּ	ד/נזק	ATr/Vap3ms/Sp3ms	-	p	dass es ihm Schaden zufügte	-
+13b:24.2	דְּאַזְּקֵיהּ	ד/נזק	ATr/Vap3ms/Sp3ms	-	p	dass es ihm Schaden zufügte	-
+13b:24.10	אִיתַּזַּק	נזק	AVip3ms	-	p	es wurde geschädigt	-
+13b:24.17	דְּאַזְּקֵיהּ	ד/נזק	ATr/Vap3ms/Sp3ms	-	p	dass es ihm Schaden zufügte	-
+13b:24.18	תּוֹרָא	תורא	ANcmsd	-	s	das Rind	Subjekt ist תורא דידך, das Rind des Angeredeten.
+13b:24.23	דִּמְשַׁלְּמַתְּ	ד/שלם	ATr/Vprmsa	2ms	p	den du zahlst	-
+13b:25.2	דְּאַזְּקֵיהּ	ד/נזק	ATr/Vap3ms/Sp3ms	-	p	dass es ihm Schaden zufügte	-
+13b:25.3	תּוֹרָא	תורא	ANcmsd	-	s	das Rind	Erneut ist das Rind des Verleihers der Schädiger.
+14a:6.16	הַנְּגִיפָה	ה/נגיפה	HTd/Ncfsa	-	B	das Anstoßen	-
+14a:6.20	הָרְבִיצָה	ה/רביצה	HTd/Ncfsa	-	B	das Niederlegen	-
+14a:6.22	הַבְּעִיטָה	ה/בעיטה	HTd/Ncfsa	-	B	das Ausschlagen	-
+14a:7.21	הַנְּגִיפָה	ה/נגיפה	HTd/Ncfsa	-	B	das Anstoßen	-
+14a:7.23	הָרְבִיצָה	ה/רביצה	HTd/Ncfsa	-	B	das Niederlegen	-
+14a:7.25	הַבְּעִיטָה	ה/בעיטה	HTd/Ncfsa	-	B	das Ausschlagen	-
+14a:24.12	אַבַּתְרַאי	על/בתר	AR/R/Sp1cs	-	R	hinter mir her	-
+14b:1.3	בְּאַרְבָּעָ	ב/ארבע	HR/Acmsa	-	z	an vier	Der ergänzte Buchstabe ה von בארבעה ist abgetrennt.
+15a:14.24	דְּלִנְטְרֵיהּ	ד/נטר	ATr/Vqi3ms/Sp3ms	-	p	damit er es bewacht	-
+15b:13.10	וְשׁוּנָּרָא	ו/שונרא	AC/Ncfsd	-	s	und eine Katze	Das folgende דאכלה hat eine feminine Form.
+15b:13.11	דַּאֲכַלה	ד/אכל	ATr/Vqp3fs	-	p	die fraß	-
+15b:16.3	קִבְעוּ	קבע	HVqv2mp	-	p	setzt fest	-
+15b:18.24	תָשִׂים	שים	HVqi2ms	-	p	du sollst bringen	Durch לא verneint.
+15b:18.25	דָּמִים	דם	HNcmpa	-	o	Blutschuld	Das Verbot im Zitat richtet sich gegen eine Gefährdung im eigenen Haus. Die Bava Kamma-Liste nennt „Blut“.
+15b:27.11	אַבַּתְרַאי	על/בתר	AR/R/Sp1cs	-	R	hinter mir her	-
+16a:2.19	הָקָתָנֵי	הא/קא/תני	AT/T/Vqrmsa	-	q	er lehrt doch	-
+16a:5.6	הֶעָדָתָן	העדה	HNcfsc/Sp3fp	-	s	ihre Einstufung als gefährlich	-
+16a:19.9	נַפְרְזָא	נפרזא	ANcmsd	-	y	Leopard	Nach Jastrow zu נפרזא. Die Tierbestimmung ist unsicher.
+16a:19.11	נַפְרְזָא	נפרזא	ANcmsd	-	s	Nafrasa	-
+16a:19.15	אַפָּא	אפא	ANcmsd	-	y	gestreiftes Raubtier	Jastrow zu אפא nennt Leopard und Streifenhyäne.
+16a:20.6	הַצָּבוֹעַ	ה/צבוע	HTd/Ncmsa	-	s	die Hyäne	-
+16a:20.15	צָבוֹעַ	צבוע	HNcmsa	-	Thema	Hyäne	-
+16a:20.17	אַפָּא	אפא	ANcmsd	-	y	gestreiftes Raubtier	Jastrow zu אפא nennt Leopard und Streifenhyäne.
+16a:21.4	בְּצָבוֹעַ	ב/צבוע	HR/Ncmsa	-	b	bei einer Hyäne	-
+16a:21.7	בְּצָבוֹעַ	ב/צבוע	HR/Ncmsa	-	b	bei einer Hyäne	-
+16a:21.8	נְקִיבָה	נקבה	HNcfsa	-	a	weiblichen Geschlechts	-
+16a:22.2	צָבוֹעַ	צבוע	HNcmsa	-	s	eine Hyäne	-
+16a:22.14	עַרְפָּד	ערפד	HNcmsa	-	y	eine Fledermaus	-
+16a:22.15	עַרְפָּד	ערפד	HNcmsa	-	s	eine Fledermaus	-
+16a:23.7	הַצָּבוֹעַ	ה/צבוע	HTd/Ncmsa	-	s	die Hyäne	-
+16b:4.12	וִירָקוֹת	ו/ירק	HC/Ncmpa	-	o	und Gemüse	-
+16b:5.2	דִּטְרֵיפָה	ד/טריפה	HTr/Ncfsa	-	s	dass das Reißen	-
+16b:5.16	לִבְאוֹתָיו	לביאה	HNcfpc/Sp3ms	-	B	seiner Löwinnen	Vergleichsangabe aus Maʾagarim 15565 mit לביאה HNcfsa.
+16b:5.25	מְעוֹנוֹתָיו	מעון	HNcmpc/Sp3ms	-	B	seiner Lagerstätten	-
+16b:7.9	בְּשֶׁנִּמְלְכָה	ב/ש/מלך	HR/Tr/VNp3fs	-	b	wenn sie es sich anders überlegte	-
+16b:12.4	אַשְּׁמוּאֵל	על/שמואל	AR/Np	-	b	auf Schmuel bezogen	-
+16b:18.18	מְעוּלִּים	עלה	HVPrmpa	-	B	die Vornehmsten	-
+16b:18.19	שֶׁבַּמִּשְׁפָּחָה	ש/ב/ה/משפחה	HTr/R/Td/Ncfsa	-	a	der Familie	Nähere Bestimmung zu מעולים. Die Bava Kamma-Liste nennt „Sippe“.
+16b:19.20	זְינֵי	זין	ANcmpa	-	y	verschiedene Arten	-
+16b:19.21	זְינֵי	זין	ANcmpa	-	F	aller Art	Die Verdoppelung bezeichnet die Vielfalt der Düfte.
+17a:5.9	מַנְּחִינַן	נוח	AVarmpa	1cp	p	wir legen nieder	-
+17a:5.14	מַנְּחִינַן	נוח	AVarmpa	1cp	p	wir legen nieder	-
+17a:11.10	יְנַגַּח	נגח	HVpi3ms	-	p	er stößt nieder	-
+17b:2.17	בִּבְדִיחוּתָא	ב/בדיחותא	AR/Ncfsd	-	d	im Scherz	-
+17b:7.24	וּבִפְרוּמְבְּיָא	ו/ב/פרומביא	HC/R/Ncfsa	-	b	und mit dem Zaum	-
+17b:7.38	נוֹבֵר	נבר	HVqrmsa	-	p	wühlte	-
+17b:9.4	שְׁמַיְהוּ	שם	ANcmsc/Sp3mp	-	o	ihren Namen	-
+17b:9.16	נוֹבֵר	נבר	HVqrmsa	-	p	wühlte	-
+17b:9.18	וְהִתִּיז	ו/נתז	HC/Vhp3ms	-	p	und er schleuderte Steinchen fort	-
+17b:9.28	נוֹבֵר	נבר	HVqrmsa	-	p	wühlte	-
+17b:9.30	וְהִתִּיז	ו/נתז	HC/Vhp3ms	-	p	und er schleuderte Steinchen fort	-
+17b:10.27	מְהַדְּסִין	הדס	HVprmpa	-	p	herumtraten	-
+17b:10.34	וְטִינְּפוּ	ו/טנף	HC/Vpp3cp	-	p	und sie beschmutzten	-
+17b:11.12	וְשִׁיבְּרָה	ו/שבר	HC/Vpp3fs	-	p	und sie zerbrach	Vergleichsangabe aus Maʾagarim 31976 mit שׁבר.
+17b:16.25	וּבִפְרוּמְבְּיָא	ו/ב/פרומביא	HC/R/Ncfsa	-	b	und mit dem Zaum	-
+17b:17.5	מְחַטְּטִין	חטט	HVprmpa	-	p	herumpickten	-
+17b:18.7	שְׁבָרַתּוּ	שבר	HVqp3fs/Sp3ms	-	p	sie zerbrach es	-
+17b:21.7	וְהִתִּיז	ו/נתז	HC/Vhp3ms	-	p	und er schleuderte Steinchen fort	-
+18a:2.5	מְחַטְּטִין	חטט	HVprmpa	-	p	herumpickten	-
+18a:10.17	וְהִתִּיז	ו/נתז	HC/Vhp3ms	-	p	und er schleuderte Steinchen fort	-
+18b:10.6	דְּמִפְּרִיךְ	ד/פרך	ATr/Virmsa	-	p	wo er entkräftet wird	-
+18b:10.11	מִפְּרִיךְ	פרך	AVirmsa	-	p	er entkräftet wird	-
+18b:12.16	וְהִתִּיז	ו/נתז	HC/Vhp3ms	-	p	und er schleuderte Steinchen fort	Vergleichsangabe aus Maʾagarim 311268 mit התז HNcmsa.
+18b:16.20	גְּרִירִין	גרר	AVqsmpa	-	p	sie werden mitgeschleift	-
+19a:9.4	בְּבִיעוּטָהּ	ב/ביעוט	HR/Ncmsc/Sp3fs	-	d	durch ihr Ausschlagen	Vergleichsangabe aus Maʾagarim 307973 mit בעוט HNcmsa.
+19a:9.18	בְּבִיעוּטָהּ	ב/ביעוט	HR/Ncmsc/Sp3fs	-	d	durch ihr Ausschlagen	Vergleichsangabe aus Maʾagarim 307973 mit בעוט HNcmsa.
+19a:9.22	בִּיעוּט	ביעוט	HNcmsa	-	B	Ausschlagen	-
+19a:11.5	לְהַתָּזָה	ל/התזה	HR/Ncfsa	-	b	beim Wegschleudern	-
+19a:11.8	לְהַתָּזָה	ל/התזה	HR/Ncfsa	-	b	beim Wegschleudern	-
+19a:13.12	בְּבִיעוּטָהּ	ב/ביעוט	HR/Ncmsc/Sp3fs	-	d	durch ihr Ausschlagen	Vergleichsangabe aus Maʾagarim 307973 mit בעוט HNcmsa.
+19a:13.20	בִּיעוּט	ביעוט	HNcmsa	-	B	Ausschlagen	-
+19a:14.6	בְּבִיעוּטָהּ	ב/ביעוט	HR/Ncmsc/Sp3fs	-	d	durch ihr Ausschlagen	Vergleichsangabe aus Maʾagarim 307973 mit בִּעוּט.
+19a:14.10	בִּיעוּט	ביעוט	HNcmsa	-	B	Ausschlagen	-
+19a:15.24	מְנַתֶּזֶת	נתז	HVprfsa	-	p	sie schleudert Steinchen weg	-
+19a:15.25	וּבִעֲטָה	ו/בעט	HC/Vqp3fs	-	p	und sie schlug aus	Vergleichsangabe aus Maʾagarim 4446 mit בעט HVpp.
+19a:15.33	אוֹרְחַיהּ	אורח	ANcmsc/Sp3fs	-	y	ihre gewöhnliche Art	-
+19a:15.40	בִּיעוּט	ביעוט	HNcmsa	-	B	Ausschlagen	-
+19a:15.41	קָמְנַתְּזָה	קא/נתז	AT/Vprfsa	-	p	sie schleudert weg	-
+19a:15.42	צְרוֹרוֹת	צרור	HNcmpa	-	o	Steinchen	Das Tier schleudert mehrere Steinchen fort.
+19a:16.11	וּבִעֲטָה	ו/בעט	HC/Vqp3fs	-	p	und sie schlug aus	-
+19b:4.7	אוֹרְחַיהּ	אורח	ANcmsc/Sp3fs	-	y	ihre gewöhnliche Art	-
+19b:5.3	דְּאוֹרְחַיהּ	ד/אורח	ATr/Ncmsc/Sp3fs	-	y	dass es ihre gewöhnliche Art ist	-
+19b:5.7	כִּשְׁכּוּשׁ	כשכוש	HNcmsa	-	o	das Wedeln	-
+19b:5.8	יַתִּירָא	יתיר	AAamsd	-	a	übermäßig	Gefragt wird nach ungewöhnlich starkem Wedeln.
+19b:6.15	קָתָקֵיף	קא/תקף	AT/Vqrmsa	-	p	er überwältigt	-
+19b:6.28	כַּוּוֹנָתָהּ	כוונה	HNcfsc/Sp3fs	-	s	ihre Absicht	Vergleichsangabe aus Maʾagarim 14366 mit כונה HNcfsa.
+19b:8.7	הַדְּלִיל	ה/דליל	HTd/Ncmsa	-	g	der Schnur	-
+19b:10.3	בִּדְאַדְּיֵיהּ	ב/ד/ידי	AR/Tr/Vap3ms/Sp3ms	-	b	wenn es sie wegschleuderte	Der Ansatz des Verbs ist unsicher.
+19b:10.11	דְּלִיל	דליל	HNcmsc	-	Thema	eine Schnur	-
+19b:16.8	שֶׁלִּיקֵּק	ש/לקק	HTr/Vpp3ms	-	p	der aufleckte	-
+19b:16.40	דַּאֲכַיל	ד/אכל	ATr/Vqp3ms	-	p	der fraß	-
+19b:17.5	וּפַלְּסֵיהּ	ו/פלס	AC/Vpp3ms/Sp3ms	-	p	und er durchlöcherte ihn	-
+19b:17.13	אַנַּהֲמָא	על/נהמא	AR/Ncmsd	-	b	für das Brot	-
+19b:17.14	וְאַסַּלָּא	ו/על/סלא	AC/R/Ncmsd	-	b	und für den Korb	-
+19b:17.24	לְפַלּוֹסֵי	ל/פלס	AR/Vpc	-	I	zu durchlöchern	-
+20a:1.15	אַלִּיפְתָּא	על/ליפתא	AR/Ncfsd	-	b	für die Rübe	-
+20a:1.16	וְאַדַּנָּא	ו/על/דנא	AC/R/Ncmsd	-	b	und für den Krug	-
+20a:5.14	מִתְגַּלְגַּל	גלגל	HVtrmsa	-	p	es rollt	-
+20a:6.19	מִתְגַּלְגַּל	גלגל	HVtrmsa	-	p	es rollt	-
 20a:14.8	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 20a:14.12	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 20a:15.18	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-27a:2.18	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-27a:2.29	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+20b:1.2	אִיתְהֲנִית	הני	AVip2ms	-	p	du hattest einen Nutzen	-
+20b:6.16	הֶקֵּיפָא	היקפא	ANcmsd	-	o	eine Umzäunung	-
+20b:7.18	נִיקָּף	נקף	HVNrmsa	-	s	der Eingeschlossene	-
+20b:8.16	בִּנְטִירָא	ב/נטירא	AR/Ncmsd	-	b	mit einer Bewachung	-
+20b:11.28	שַׁחְרוּרִיתָא	שחרוריתא	ANcfsd	-	B	der Schwärzung	-
+20b:11.29	דְאַשְׁיָיתָא	ד/אשיתא	ATr/Ncfpd	-	g	der Wände	-
+20b:12.11	חִסְּרוֹ	חסר	HVpp3ms/Sp3ms	-	p	er hat ihm entzogen	-
+20b:12.39	שָׁלַחְנָא	שלח	AVqrmsa	1cs	p	ich hätte geschickt	Rhetorische Frage mit לא.
+21a:7.21	וּשְׁאִיָּה	ו/שאיה	HC/Ncfsa	-	s	und der Verfall	In der Auslegung wird שאיה als schädigendes Wesen verstanden. Die Syntax des Verses ist mehrdeutig. Die Bava Kamma-Liste nennt „Trümmer“.
+21a:7.22	יוּכַּת	כתת	HVHi3ms	-	p	es wird zerschlagen	-
+21a:9.5	אַקִּילְקַלְתָּא	על/קלקלתא	AR/Ncfsd	-	R	auf dem Schuttplatz	-
+21a:9.7	אַגְבְּיֵהּ	גבי	AVap3ms/Sp3ms	-	p	er ließ es einziehen	-
+21a:9.10	לְאַפַּדְנֵיהּ	ל/אפדנא	AR/Ncmsc/Sp3ms	-	o	seinen Palast	-
+21a:9.27	קַרְמְנָאֵי	קרמנאי	ANcmpa	-	s	Leute aus Karmanien	Jastrow zu קרמנאי nennt auch die Deutung als Leinenhändler.
+21a:9.43	אַגְבְּיֵהּ	גבי	AVap3ms/Sp3ms	-	p	er ließ es einziehen	-
+21a:9.46	לְאַפַּדְנֵיהּ	ל/אפדנא	AR/Ncmsc/Sp3ms	-	o	seinen Palast	-
+21a:11.7	דִּשְׁבַקְתַּהּ	ד/שבק	ATr/Vqp3fs/Sp3fs	-	p	dass sie sie verließ	Das Suffix bezieht sich auf רחבה.
+21b:1.11	דִּמְקָרְבַתְּ	ד/קרב	ATr/Vprmsa	2ms	p	dass du näher heranbringst	-
+21b:1.13	לְפֵירוֹתָךְ	ל/פרי	HR/Ncmpc/Sp2ms	-	o	deine Früchte	-
+21b:1.18	לְתוֹרַאי	ל/תורא	AR/Ncmsc/Sp1cs	-	o	mein Rind	-
+21b:6.4	פֵּירָךְ	פירא	ANcmsc/Sp2ms	-	s	deine Frucht	-
+21b:11.21	דְּנָפְילִ	ד/נפל	ATr/Vqrmpa	-	p	dass sie herunterfallen	Die Endung י von דנפלי ist abgetrennt.
+21b:11.27	נְפֻל	נפל	AVqp3mp	-	p	sie fielen	-
+22a:1.12	תַּרְגְּמַאּ	תרגם	AVpp3ms/Sp3fs	-	v	er erklärte sie	-
+22a:1.18	בִּזְקִירָא	ב/זקירא	AR/Ncmsd	-	d	im Sprung	-
+22a:1.20	בִּסְרִיכָא	ב/סריכא	AR/Ncmsd	-	d	kletternd	-
+22b:1.9	בִּטְעִינָה	ב/טעינה	HR/Ncfsa	-	b	bei der Beladung	-
+22b:4.10	כְּשֶׁהִצִּית	כ/ש/יצת	HR/Tr/Vhp3ms	-	b	als er Feuer legte	-
+22b:8.12	כְּשֶׁמָּסַר	כ/ש/מסר	HR/Tr/Vqp3ms	-	b	als er übergab	-
+23a:3.19	כְּלוּ	כלה	HVqp3cp	-	p	sie waren am Ende	-
+23a:4.6	כְּלוּ	כלה	HVqp3cp	-	p	sie waren am Ende	-
+23a:8.13	בְּשֶׁשִּׁימֵּר	ב/ש/שמר	HR/Tr/Vpp3ms	-	b	wenn er bewachte	Vergleichsangabe aus Maʾagarim 33280 mit שׁמר HVqp.
+23a:8.14	גַּחַלְתּוֹ	גחלת	HNcfsc/Sp3ms	-	o	seine glühende Kohle	Objekt von שימר. Die Bava Kamma-Liste nennt „Kohlen“.
+23a:9.2	כְּשֶׁשִּׁימֵּר	כ/ש/שמר	HR/Tr/Vpp3ms	-	b	als er bewachte	-
+23a:9.3	גַּחַלְתּוֹ	גחלת	HNcfsc/Sp3ms	-	o	seine glühende Kohle	Das Suffix bezeichnet den Besitzer der Kohle. Die Bava Kamma-Liste nennt „Kohlen“.
+23b:1.12	רִפְתָּךְ	ריפתא	ANcfsc/Sp2ms	-	s	dein Brot	-
+23b:4.8	שֶׁנִּתְחַכְּכָה	ש/חכך	HTr/VDp3fs	-	p	dass sie sich rieb	Vergleichsangabe aus Maʾagarim 10452 mit ש/חכך HTr/Vtp3fs.
+23b:4.11	וְטִנְּפָה	ו/טנף	HC/Vpp3fs	-	p	und sie beschmutzte	-
+23b:5.15	דְּשָׁף	ד/שוף	ATr/Vqp3ms	-	p	dass es abrieb	Die Figuren an der Wand werden nach Jastrow zu שוף abgerieben.
+23b:5.20	דְּפַסַּעי	ד/פסע	ATr/Vpp3mp	-	p	dass sie zertraten	Mit פסועי wohl das Zertreten der Früchte. Lesung und Stamm bleiben unsicher.
+23b:6.3	שִׁיסָּה	שסה	HVpp3ms	-	p	er hetzte	Vergleichsangabe aus Maʾagarim 33429 mit שסי HVpp3ms.
+23b:6.7	שִׁיסָּה	שסה	HVpp3ms	-	p	er hetzte	Vergleichsangabe aus Maʾagarim 33429 mit שסי HVpp3ms.
+23b:6.14	מְשַׁסֶּה	שסה	HVprmsa	-	s	der Aufhetzer	-
+23b:7.4	מְשַׁסֶּה	שסה	HVprmsa	-	s	der Aufhetzer	Vergleichsangabe aus Maʾagarim 33429 mit שסי HVprfsa.
+23b:7.9	וְסַרְטֵיהּ	ו/סרט	AC/Vqp3ms/Sp3ms	-	p	und er kratzte ihn	-
+23b:9.18	מַכִּישׁ	נכש	HVhrmsa	-	s	wer beißen lässt	-
+23b:9.31	וּמַכִּישׁ	ו/נכש	HC/Vhrmsa	-	s	und wer beißen lässt	-
+23b:10.14	דְחִיוַּואי	ד/חויא	ATr/Ncmsc/Sp1cs	-	g	meiner Schlange	-
+23b:13.17	דְּלַיצְנְעִינְהוּ	ד/צנע	ATr/Vai3mp/Sp3mp	-	p	dass sie sie einschließen	-
+23b:13.28	גְּדֵירָא	גדירא	ANcmsd	-	o	einen Zaun	-
+23b:14.9	כְּשֶׁחָתְרָה	כ/ש/חתר	HR/Tr/Vqp3fs	-	b	als sie sich durchgrub	-
+23b:15.8	וּדְנָחֲתִין	ו/ד/נחת	AC/Tr/Vqrmpa	-	s	und die hinabziehen	-
+23b:15.9	לְתַחְתָּאה	ל/תחתאה	AR/Aamsd	-	R	ins untere Gebiet	-
+23b:15.14	מַתְרֵינַן	תרי	AVarmpa	1cp	p	wir verwarnen	-
+23b:15.15	בְּמָרַיְיהוּ	ב/מר	AR/Ncmpc/Sp3mp	-	b	ihre Besitzer	-
+23b:15.27	אַמְּסַחְתָּא	על/מסחתא	AR/Ncfsd	-	R	am Fleischstand	-
+23b:17.12	שִׁלְשֹׁם״	שלשום	HD	-	q	vorgestern	-
+23b:18.6	שִׁלְשֹׁם״	שלשום	HD	-	q	vorgestern	-
+24a:1.13	שֶׁרִיחֲקָה	ש/רחק	HTr/Vpp3fs	-	p	bei der die Abstände groß waren	Gemeint sind die zeitlichen Abstände der Blutungen.
+24a:1.14	רְאִיּוֹתֶיהָ	ראייה	HNcfpc/Sp3fs	-	o	ihre Blutungen	Bei der Zava geht es um zeitlich getrennte Blutungen.
+24a:1.16	קֵירְבָה	קרב	HVpp3fs	-	p	sie ließ kurz aufeinander folgen	Die Blutungen fielen in einen kurzen Zeitraum. Vergleichsangabe aus Maʾagarim 29679 mit קרב HVpp.
+24a:1.17	רְאִיּוֹתֶיהָ	ראייה	HNcfpc/Sp3fs	-	o	ihre Blutungen	Im zweiten Fall liegen die Blutungen zeitlich nah beieinander.
+24a:4.1	וְלַקֵּישׁ	ו/נקש	AC/Vai3ms	-	p	und man vergleiche	Zur Analogie zwischen weiblichem und männlichem Fall.
+24a:10.14	מִיַּיעַד	יעד	AVPrmsa	-	p	es gilt als gewarnt	-
+24a:10.20	מִיַּיעַד	יעד	AVPrmsa	-	p	es gilt als gewarnt	-
+24a:10.25	דְּקָמַסְהֲדוּ	ד/קא/סהד	ATr/T/Varmpa	-	p	dass sie aussagen	-
+24b:1.18	וּמְיַיעֲדִי	ו/יעד	AC/Vprmpa	-	p	und sie verwarnen	-
+24b:2.11	וּלְיַיעוֹדֵי	ו/ל/יעד	AC/R/Vpc	-	I	und zur Verwarnung	-
+24b:3.1	דְּקָמְרַמְּזִי	ד/קא/רמז	ATr/T/Vprmpa	-	p	dass sie Zeichen geben	-
+24b:5.3	מְיַיעֲדִי	יעד	AVprmpa	-	p	sie verwarnen	-
+24b:5.7	נַגְּחָנָא	נגחנא	AAamsd	-	a	stößig	-
+24b:6.3	הַמְשַׁסֶּה	ה/שסה	HTd/Vprmsa	-	Thema	wer aufhetzt	Vergleichsangabe aus Maʾagarim 33429 mit ה/שסי HTd/Vprfsa.
+24b:6.9	מְשַׁסֶּה	שסה	HVprmsa	-	s	der Aufhetzer	Vergleichsangabe aus Maʾagarim 33429 mit שסי HVprfsa.
+24b:6.31	דִּמְשַׁסֵּי	ד/שסי	ATr/Vprmpa	-	p	dass man aufhetzt	-
+24b:6.33	וּמִשְׁתַּסֵּי	ו/שסי	AC/VPrmsa	-	p	und er lässt sich aufhetzen	-
+24b:6.37	לְאַשְׁהוֹיֵיהּ	ל/שהי	AR/Vac/Sp3ms	-	I	ihn zu behalten	-
+24b:7.28	וּבְהָהִיא	ו/ב/ההיא	AC/R/Pdxfs	-	b	und wegen jenes	-
+24b:7.29	נְגִיחָה	נגיחה	HNcfsa	-	B	Hornstoß	Mit ובההיא als Angabe des Anlasses. Die Bava Kamma-Liste nennt „seine Stöße“.
+24b:8.3	שִׁיסָּה	שסה	HVpp3ms	-	p	er hetzte	Vergleichsangabe aus Maʾagarim 33429 mit שסי HVpp3ms.
+24b:8.7	שִׁיסָּה	שסה	HVpp3ms	-	p	er hetzte	Vergleichsangabe aus Maʾagarim 33429 mit שסי HVpp3ms.
+24b:8.14	מְשַׁסֶּה	שסה	HVprmsa	-	s	der Aufhetzer	Vergleichsangabe aus Maʾagarim 33429 mit שסי HVprfsa.
+24b:8.22	מְשַׁסֶּה	שסה	HVprmsa	-	s	der Aufhetzer	Vergleichsangabe aus Maʾagarim 33429 mit שסי HVprfsa.
+24b:9.6	הַמְשַׁסֶּה	ה/שסה	HTd/Vprmsa	-	Thema	wer aufhetzt	Vergleichsangabe aus Maʾagarim 33429 mit ה/שסי HTd/Vprfsa.
+24b:9.12	שִׁיסָּהוּ	שסה	HVpp3ms/Sp3ms	-	p	er hetzte ihn auf	Vergleichsangabe aus Maʾagarim 33429 mit שׁסי HVpp.
+24b:9.22	וְשִׁינָּה	ו/שנה	HC/Vpp3ms	-	p	und er verhielt sich ungewöhnlich	-
+24b:10.22	וּבִעֲטָה	ו/בעט	HC/Vqp3fs	-	p	und sie schlug aus	-
+25a:4.6	דְּמִפְּרִיךְ	ד/פרך	ATr/Virmsa	-	p	wo er entkräftet wird	-
+25a:4.11	מִפְּרִיךְ	פרך	AVirmsa	-	p	er entkräftet wird	-
+25a:5.19	אִפְּרִיךְ	פרך	AVip3ms	-	p	er wäre entkräftet	-
+25a:9.16	מִפְּרִיךְ	פרך	AVirmsa	-	p	er entkräftet wird	-
+25b:3.17	מִפְּרִיךְ	פרך	AVirmsa	-	p	er entkräftet wird	-
+25b:4.1	וְקָמַיְיתֵי	ו/קא/אתי	AC/T/Varmsa	-	p	und er leitet ab	-
+25b:12.7	בְּאַתְרַאּ	ב/אתרא	AR/Ncmsc/Sp3fs	-	R	an ihrem Ort	Gemeint ist der eigene Regelbereich der abgeleiteten Bestimmung.
+25b:13.12	מִטַּמְּאִין	טמא	HVtrmpa	-	p	ihr werdet unrein	-
+25b:13.13	בְּמֵת	ב/ה/מת	HR/Td/Ncmsa	-	b	durch einen Toten	Es geht um die Verunreinigung durch einen Leichnam.
+26a:20.24	לִפְרוֹךְ	פרך	AVqi3ms	-	p	man wende ein	-
+26a:23.8	דְּ״שִׁיבֵּר	ד/שבר	HTr/Vpp3ms	-	q	von „er zerbrach“	-
+26b:10.26	גִּירֵיהּ	גירא	ANcmpc/Sp3ms	-	s	seine Pfeile	-
+27a:2.18	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	דמי ניזק bemisst das Sühnegeld nach dem Wert des Geschädigten. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+27a:2.29	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Nach Rabbi Jischmael ist mit דמי מזיק der Wert des Schädigers maßgebend. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+27b:9.5	דְּעַצְרָא	ד/עצרא	ATr/Ncmsd	-	g	der Presse	-
+27b:10.9	לִרְכוּבָּה	ל/רכובה	HR/Ncfsa	-	b	für einen Kniestoß	-
+27b:10.11	וְלִבְעִיטָה	ו/ל/בעיטה	HC/R/Ncfsa	-	b	und für einen Tritt	-
+27b:10.13	וְלִסְנוֹקֶרֶת	ו/ל/סנוקרת	HC/R/Ncfsa	-	b	und für einen Schlag ins Gesicht	Jastrow zu סנוקרת verzeichnet mehrere Deutungen der Schlagart.
+27b:10.18	וּלְקוֹפִינָא	ו/ל/קופינא	AC/R/Ncmsd	-	b	und für den Stiel	Gemeint ist ein Schlag mit der Hacke. Die Zuordnung von Stiel und Blatt ist nach Jastrow zu קופינא umstritten.
+27b:11.7	מַגְבֵּית	גבי	AVarmsa	2ms	p	du lässt eintreiben	-
+27b:13.4	פַּנְדֵי	פנדא	ANcmpa	-	o	Schläge	Wortspiel mit בפנדא, nach Jastrow zu פדא.
+27b:13.6	לִמְחֲיֵיהּ	מחי	AVqi3ms/Sp3ms	-	p	er hätte ihn schlagen sollen	-
+28a:11.4	תִקְּחוּ	לקח	HVqi2mp	-	p	ihr sollt annehmen	Im Verbot mit לא.
+28a:15.10	וְנִתְקַל	ו/תקל	HC/VNp3ms	-	p	und er stolperte	-
+28a:15.18	שְׁבָרָהּ	שבר	HVqp3ms/Sp3fs	-	p	er zerbrach sie	-
+28a:16.9	שְׁבָרָהּ	שבר	HVqp3ms/Sp3fs	-	p	er zerbrach sie	-
+28a:16.29	אַזֵּיק	נזק	AVap3ms	-	p	er schädigte	-
+28a:21.8	פַּזְרָא	פזרא	ANcmsd	-	o	einen Stock	-
+28a:26.7	מֵיצַר	מיצר	HNcmsa	-	Thema	ein Grenzstreifen	-
+28a:27.28	פַּזְרָא	פזרא	ANcmsd	-	o	einen Stock	-
+28a:31.10	שֶׁטִּינְּפוּ	ש/טנף	HTr/Vpp3cp	-	p	dass sie beschmutzten	-
+28b:1.7	הִזִּיקַתּוּ	נזק	HVhp3fs/Sp3ms	-	p	sie schädigte ihn	-
+28b:11.7	כְּשֶׁהִפְקִירָן	כ/ש/פקר	HR/Tr/Vhp3ms/Sp3fp	-	b	wenn er sie herrenlos machte	-
+28b:15.7	תֵּימָא	אמר	AVqi2ms	-	v	du sollst sagen	Mit לא wird eine Auslegung zurückgewiesen.
+28b:15.8	בְּנִתְקַל	ב/תקל	HR/VNrmsa	-	b	bei einem, der stolpert	-
+28b:17.6	מִכְּתֵיפוֹ	מ/כתף	HR/Ncfsc/Sp3ms	-	R	von seiner Schulter	Vergleichsangabe aus Maʾagarim 15443 mit כָּתֵף.
+28b:17.15	נִפְשְׁרָה	פשר	HVNp3fs	-	p	sie löste sich	-
+29a:6.16	הוּחְלַק	חלק	HVHp3ms	-	p	er rutschte aus	-
+29a:7.1	וּמִדְּמַתְנִיתִין	ו/מ/ד/מתניתין	AC/R/Tr/Ncfsa	-	k	und da unsere Mischna	-
+29a:9.8	שְׂרַעְתָּא	שרעתא	ANcfsd	-	B	das rutschige Ufer	Nach Jastrow zu שרעתא ist der abschüssige Grund am Fluss gemeint.
+29a:11.5	וְאִתְּקִילָה	ו/תקל	AC/Vip3fs	-	p	und es stolperte	-
+29a:11.6	בֵּיהּ	ב	AR/Sp3ms	-	b	über ihn	Das Kamel stolpert über den zuvor Gestürzten. Die Bava Kamma-Liste nennt „in ihm“.
+29b:10.23	וְגִילָּהוּ	ו/גלה	HC/Vpp3ms/Sp3ms	-	p	und er deckte sie auf	Vergleichsangabe aus Maʾagarim 5788 mit גלי HVpp.
+29b:11.13	אִסְתַּלֻּק	סלק	AVip3mp	-	p	sie waren aufgehoben	Die Pluralform steht hier bei מעשה ראשון.
+29b:11.18	אִסְתַּלֻּק	סלק	AVip3mp	-	p	sie waren aufgehoben	Die Pluralform steht hier bei מעשה ראשון.
+29b:12.11	דְּאִסְתַּלִּקוּ	ד/סלק	ATr/Vip3mp	-	p	dass sie aufgehoben waren	-
+29b:13.5	כְּשֶׁהֲפָכָהּ	כ/ש/הפך	HR/Tr/Vqp3ms/Sp3fs	-	b	als er sie umwendete	-
+29b:13.6	לְפָחוֹת	ל/פחות	HR/D	-	d	auf weniger	Die Angabe לפחות משלשה bezeichnet die Höhe von weniger als drei Handbreiten.
+29b:19.27	לְהִתְחַכֵּךְ	ל/חכך	HR/Vtc	-	I	sich zu reiben	Vergleichsangabe aus Maʾagarim 10452 mit חכך HVtc.
+30a:4.7	דְּנִטְנְפוּ	ד/טנף	HTr/VNp3cp	-	p	dass sie beschmutzt wurden	-
+30a:4.8	כֵּלָיו	כלי	HNcmpc/Sp3ms	-	s	seine Sachen	Sie wurden im Wasser schmutzig.
+30a:4.16	הִזִּיקַתּוּ	נזק	HVhp3fs/Sp3ms	-	p	sie schädigte ihn	-
+30a:5.9	כְּרִפְשׁוֹ	כ/רפש	HR/Ncmsc/Sp3ms	-	Vergleich	wie sein Schlamm	-
+30a:6.6	בִּדְתַמּוּ	ב/ד/תמם	AR/Tr/Vqp3mp	-	b	wenn sie verschwunden sind	-
+30a:10.30	לְהִתְחַכֵּךְ	ל/חכך	HR/Vtc	-	I	sich zu reiben	Vergleichsangabe aus Maʾagarim 10452 mit חכך HVtc.
+30a:11.4	קוֹצוֹתָיו	קוץ	HNcmpc/Sp3ms	-	o	seine Dornen	Vergleichsangabe aus Maʾagarim 28622 mit קוצה HNcfsa.
+30a:16.7	קוֹצוֹתֵיהֶם	קוץ	HNcmpc/Sp3mp	-	o	ihre Dornen	-
+30a:16.8	וּזְכוּכִיּוֹתֵיהֶם	ו/זכוכית	HC/Ncfpc/Sp3mp	-	o	und ihre Glasscherben	-
+30a:18.7	לְמֶהֱוֵי	ל/הוי	AR/Vqc	-	I	zu sein	-
+30a:18.8	חֲסִידָא	חסיד	AAamsd	-	y	fromm	Prädikatsnomen zu למהוי.
+30b:1.5	דְּמַשְׁרְקִי	ד/שרק	ATr/Varmpa	-	p	weil sie zum Ausrutschen bringen	-
+30b:11.3	מִדְּקָאָיְירִינַן	מ/ד/קא/אייר	AR/Tr/T/Vprmpa	1cp	b	daraus, dass wir erörtern	-
+30b:12.3	אַיְירִינַן	אייר	AVprmpa	1cp	p	wir erörtern	-
+30b:12.6	דִּלְשַׁנֵּי	ד/שני	ATr/Vpi3ms	-	p	dass er antwortet	-
+30b:14.21	קָמַזֵּיק	קא/נזק	AT/Varmsa	-	p	es schädigt	-
+31a:3.2	מוּתְרִין	תרה	HVHrmpa	-	y	verwarnt	Vergleichsangabe aus Maʾagarim 35361 mit תרי HVHrmpa.
+31a:13.4	וְהַזַּגָּגִין	ו/ה/זגג	HC/Td/Ncmpa	-	s	und die Glaser	-
+31a:13.13	וְנִתְקַל	ו/תקל	HC/VNp3ms	-	p	und er stolperte	-
+31b:1.5	שְׁנִי	שני	HAomsa	-	s	der Zweite	Vergleichsangabe aus Maʾagarim 33372 · Formvergleich OSHB · Leviticus 14:6 mit שני HNcmsc.
+31b:1.21	כְּרִיתֵיהּ	כרי	AVqp1cs/Sp3ms	-	p	ich habe sie gegraben	-
+31b:8.20	כְּשִׁלְדָּא	כ/שלדא	AR/Ncmsd	-	Vergleich	wie ein Kadaver	Nach Jastrow zu שלדא versperrt er den Weg.
+31b:8.25	דְסַמְיוּתָא	ד/סמיותא	ATr/Ncfsd	-	g	eines Blinden	-
+32a:5.20	שֶׁלִּרְשׁוּת	ש/ל/רשות	HTr/R/Ncfsc	-	b	der in das Gebiet	-
+32a:12.3	סַיֹּיעֵי	סייע	AVpc	-	I	Unterstützung zu finden	Mit בעיא als fragliche Stütze für die Aussage.
+32a:13.4	כְּשִׁלְדָּא	כ/שלדא	AR/Ncmsd	-	Vergleich	wie ein Kadaver	Nach Jastrow zu שלדא versperrt er den Weg.
+32b:23.5	דְנַפָּחֵי	ד/נפח	ATr/Ncmpa	-	g	der Schmiede	-
+32b:23.6	שְׁוַלְיָא	שוליא	ANcmsd	-	s	ein Lehrling	-
+32b:23.7	דְנַפָּחֵי	ד/נפח	ATr/Ncmpa	-	g	der Schmiede	-
+32b:23.8	לְמִקְטְלֵאּ	ל/קטל	AR/Vqc/Sp3ms	-	I	ihn zu töten	-
+33a:4.14	וּנְשָׁכָן	ו/נשך	HC/Vqp3ms/Sp3mp	-	p	und er biss sie	-
+33a:4.15	כַּלְבּוֹ	כלב	HNcmsc/Sp3ms	-	s	sein Hund	Der Hund des Hausherrn beißt die Eingetretenen.
+33a:6.22	אַדּוּכְתָּךְ״	על/דוכתא	AR/Ncfsc/Sp2ms	-	R	auf deinem Platz	-
+33a:7.6	אַדּוּכְתָּךְ״	על/דוכתא	AR/Ncfsc/Sp2ms	-	R	auf deinem Platz	-
+33a:7.42	אַדּוּכְתָּךְ״	על/דוכתא	AR/Ncfsc/Sp2ms	-	R	auf deinem Platz	-
+33a:19.8	יוּשַׁם	שום	HVHi3ms	-	p	es soll geschätzt werden	-
+33b:2.5	וְגוֹבֵהוּ	ו/גבה	HC/Vqrmsa/Sp3ms	-	p	und er treibt es ein	Vergleichsangabe aus Maʾagarim 5104 mit ו/גבי HC/Vqrmsa.
+33b:5.16	נַגְחָנָא״	נגחנא	AAamsd	-	a	stößig	-
+33b:7.15	וְ״הִקְדִּישׁוֹ	ו/קדש	HC/Vhp3ms/Sp3ms	-	q	und er weihte es	-
+33b:7.16	מוּקְדָּשׁ״	קדש	HVHrmsa	-	p	es ist geweiht	Ergebnis der Weihe des Rindes.
+33b:7.21	יוּשַׁם	שום	HVHi3ms	-	p	es soll geschätzt werden	-
+33b:12.5	וְגָבוּהוּ	ו/גבה	HC/Vqp3cp/Sp3ms	-	p	und sie zogen es ein	Vergleichsangabe aus Maʾagarim 5104 mit ו/גבי HC/Vqp3cp.
+33b:13.24	וְגָבוּהוּ	ו/גבה	HC/Vqp3cp/Sp3ms	-	p	und sie zogen es ein	Vergleichsangabe aus Maʾagarim 5104 mit ו/גבי HC/Vqp3cp.
+33b:23.5	וְגָבוּהוּ	ו/גבה	HC/Vqp3cp/Sp3ms	-	p	und sie zogen es ein	Vergleichsangabe aus Maʾagarim 5104 mit ו/גבי HC/Vqp3cp.
+34a:2.18	גְּבַי	גבי	AVqp1cs	-	p	ich hätte eingetrieben	Der Geschädigte spricht in der ersten Person.
+34a:2.24	מִשְׁתַּלֵּמְנָא	שלם	AVPrmsa	1cs	p	ich erhalte Ersatz	-
+34a:8.9	כְּשֶׁפִּיטְּמוֹ	כ/ש/פטם	HR/Tr/Vpp3ms/Sp3ms	-	b	wenn er es mästete	-
+34a:9.2	כְּשֶׁפִּיטְּמוֹ	כ/ש/פטם	HR/Tr/Vpp3ms/Sp3ms	-	b	wenn er es mästete	-
+34a:9.16	כְּשֶׁפִּיטְּמו	כ/ש/פטם	HR/Tr/Vpp3ms/Sp3ms	-	b	wenn er es mästete	Vergleichsangabe aus Maʾagarim 25456 mit פטם HVpp.
+34a:10.8	דְּפַטְּמַהּ	ד/פטם	ATr/Vpp3ms/Sp3fs	-	p	dass er sie mästete	-
+34a:10.9	פַּטּוֹמֵי	פטם	AVpc	-	I	durch Mästen	-
+34a:10.11	דִּשְׁבַחָא	ד/שבח	ATr/Vqp3fs	-	p	dass sie an Wert gewann	-
+34a:10.16	דִּשְׁבַחָא	ד/שבח	ATr/Vqp3fs	-	p	dass sie an Wert gewann	-
+34a:11.15	מַכְחֲשַׁתְּ	כחש	AVarmsa	2ms	p	du lässt abmagern	-
+34a:12.10	דְּתוֹרָךְ	ד/תורא	ATr/Ncmsc/Sp2ms	-	g	deines Rindes	-
+34a:12.11	קְבִירָא	קבר	AVqsfsa	-	p	es steckt noch darin	Subjekt ist קרנא, das Horn des angreifenden Rindes.
+34a:16.42	מַחֲצִין	חצי	HVhrmpa	-	p	man halbiert	Die Hälfte des Wertverlustes wird aus dem lebenden Rind gedeckt.
+34b:11.8	מַחֲצִין	חצי	HVhrmpa	-	p	man halbiert	Die Hälfte des Wertverlustes wird aus dem lebenden Rind gedeckt.
+34b:12.3	מִ״וְּגַם	מ/ו/גם	HR/C/Ta	-	q	aus „und auch“	-
+35a:3.21	וְאִיגַּנְדַּר	ו/גנדר	AC/Vip3ms	-	p	und es wälzte sich	-
+35a:3.22	בְּקִוטְמָא	ב/קוטמא	AR/Ncmsd	-	R	in der Asche	-
+35a:4.5	קָמִגַּנְדַּר	קא/גנדר	AT/Virmsa	-	p	es wälzt sich	-
+35a:4.6	בְּקִוטְמָא	ב/קוטמא	AR/Ncmsd	-	R	in der Asche	-
+35a:5.14	כָּיְבִין	כאב	AVqrmpa	-	p	sie schmerzten	-
+35a:5.16	חִינְכֵיהּ	חינכי	ANcmpc/Sp3ms	-	s	seine Kiefer	Nach Jastrow zu חינכי hat das Rind Kieferschmerzen.
+35a:9.1	וְכִדְתָנָא	ו/כ/ד/תני	AC/R/Tr/Vqp3ms	-	q	und wie er lehrte	-
+35b:13.1	וּמִדְּסֵיפָא	ו/מ/ד/סיפא	AC/R/Tr/Ncfsd	-	k	und da im Schlussteil	-
+36a:2.11	מִפַּרְזִיקָא	מ/פרזיקא	AR/Np	-	R	aus Parsika	-
 36a:4.33	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-40a:7.17	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-40a:7.28	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+36a:7.28	אַזְּקָךְ	נזק	AVap3ms/Sp2ms	-	p	es schädigte dich	-
+36b:5.9	פְּשִׁיעַת	פשיעה	HNcfsc	-	B	Fahrlässigkeit	-
+36b:16.11	נִתְּבֵיהּ	יהב	AVqi3ms/Sp3ms	-	p	man gebe es	Aramäische Aufforderung, den Betrag den Armen zu geben.
+36b:16.16	נִתְּבֵיהּ	יהב	AVqi3ms/Sp3ms	-	p	man gebe es	Nun fordert der Sprecher den Betrag für sich selbst. ניהלי nennt den Empfänger.
+36b:16.19	וְאַבְרֵי	ו/ברי	AC/Vai1cs	-	p	und ich werde stärken	-
+37b:4.15	דְּשָׁדֵינַן	ד/שדי	ATr/Vqrmpa	1cp	p	dass wir zurechnen	-
+37b:5.30	דְּשָׁדֵינַן	ד/שדי	ATr/Vqrmpa	1cp	p	dass wir zurechnen	-
+37b:8.27	בְּדִילּוּג	ב/דילוג	HR/Ncmsa	-	d	im wechselnden Abstand	-
+38a:8.6	דְּאִגַּלּוֹיֵי	ד/גלי	ATr/VPc	-	g	des Aufdeckens	Die Herleitung verknüpft ויתר mit dem Hervortreten.
+38a:8.14	לְנַתֵּר	ל/נתר	HR/Vpc	-	I	um zu springen	-
+38a:8.19	לְקַפָּצָא	ל/קפץ	AR/Vpc	-	I	um zu springen	-
+38a:10.2	אִתְּגוּר	אגר	AVip3mp	-	p	sie hatten einen Gewinn	-
+38a:13.8	סְרַדְיוֹטוֹת	סרדיוט	HNcmpa	-	o	Soldaten	Vergleichsangabe aus Maʾagarim 2285 mit אסטרטיוט HNcfpa.
+38a:15.13	נֵיזִל	אזל	AVqi1cp	-	p	wir wollen gehen	-
+38a:15.14	נִינַחֲמֵיהּ	נחם	AVpi1cp/Sp3ms	-	p	wir wollen ihn trösten	-
+38a:15.21	נֶחָמְתָּא	נחמתא	ANcfsd	-	B	der Trost	-
+38a:15.23	דְּגִידּוּפָא	ד/גידופא	ATr/Ncmsd	-	y	der eine Lästerung ist	-
+38b:1.1	מוֹאָבִים	מואבי	HNcmpa	-	Thema	die Moabiter	-
+38b:3.19	הֶחֱרִיבָן	חרב	HVhp3ms/Sp3fp	-	p	er vernichtete sie	Vergleichsangabe aus Maʾagarim 11432 mit חרב HVhp3ms.
+38b:11.5	מֵרְקָם	מ/רקם	HR/Np	-	R	aus Rekem	-
+38b:14.11	יִטָּמְעוּ	טמע	HVNi3mp	-	p	sie sich vermischen	Vergleichsangabe aus Maʾagarim 12423 mit טמע HVti3mp.
+38b:15.25	נִקְנוֹס	קנס	HVqi1cp	-	p	wir sollten eine Buße auferlegen	-
+38b:15.28	יִטָּמְעוּ	טמע	HVNi3mp	-	p	sie sich vermischen	Vergleichsangabe aus Maʾagarim 12423 mit טמע HVti3mp.
+39a:8.7	נַגְחָנִין	נגחן	HAampa	-	y	stößig	-
+39a:13.24	לְעוּמְקֵיהּ	ל/עומקא	AR/Ncmsc/Sp3ms	-	b	bis auf seinen Grund	-
+39b:3.5	וְשֶׁנִּשְׁתַּטּוּ	ו/ש/שטה	HC/Tr/VDp3cp	-	p	und dessen Besitzer den Verstand verloren	-
+39b:3.6	בְּעָלָיו	בעל	HNcmpc/Sp3ms	-	s	seine Besitzer	Subjekt zu שנשתטו.
+39b:3.13	נְקוֹסָא	נקוסא	HNp	-	N	Nekosa	-
+39b:3.18	בְּתַמּוּתוֹ	ב/תמות	HR/Ncfsc/Sp3ms	-	y	in seinem Status als Tam	Das Rind gilt noch nicht als gewarnt.
+39b:4.3	נִשְׁתַּפָּה	שפה	HVDp3ms	-	p	er kam wieder zu Verstand	-
+39b:4.13	נְקוֹסָא	נקוסא	HNp	-	N	Nekosa	-
+39b:5.5	בְּתַמּוּתוֹ״	ב/תמות	HR/Ncfsc/Sp3ms	-	y	in seinem Status als Tam	Das Rind gilt noch nicht als gewarnt.
+39b:5.10	מִיַּיעַד	יעד	AVPrmsa	-	p	es wird als gefährlich eingestuft	-
+39b:5.11	כְּלָל	כלל	HD	-	d	überhaupt	לא ... כלל verstärkt die Verneinung.
+39b:6.5	בְּתַמּוּתוֹ״	ב/תמות	HR/Ncfsc/Sp3ms	-	y	in seinem Status als Tam	Das Rind gilt noch nicht als gewarnt.
+39b:6.8	בִּתְמִימוּתוֹ	ב/תמימות	HR/Ncfsc/Sp3ms	-	y	in seiner Unversehrtheit	Wortspiel mit בתמותו. Der Wert des Rindes bleibt ungeschmälert.
+39b:6.10	מְחַסְּרִינַן	חסר	AVprmpa	1cp	p	wir mindern	-
+40a:5.3	אַפּוֹטְרוֹפְּסִים	אפוטרופוס	HNcmpa	-	s	Vormünder	-
+40a:7.17	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Für das Sühnegeld wird hier der Wert des Geschädigten angesetzt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+40a:7.28	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Rabbi Jischmael legt der Berechnung den Wert des Schädigers zugrunde. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+40a:15.12	כוּפְרִין	כופר	HNcmpa	-	o	Sühnegelder	-
+40a:16.19	כוּפְרִין	כופר	HNcmpa	-	g	von Sühnegeldern	-
+40a:17.12	מַשְׁכּוֹנֵיהּ	משכן	AVpc/Sp3ms	-	I	ihn zu pfänden	-
+40a:17.19	מִיתְּבָא	יהב	AVqc	-	I	zu geben	-
+40a:17.30	מַשְׁכּוֹנֵיהּ	משכן	AVpc/Sp3ms	-	I	ihn zu pfänden	-
+40a:18.15	מַשְׁכּוֹנֵיהּ	משכן	AVpc/Sp3ms	-	I	ihn zu pfänden	-
+40a:19.4	אֶסְתַּגַּר	סגר	AVPi1cs	-	p	ich will mich weiter befassen	Mit בקמייתא auf die erste Frage bezogen. Jastrow nennt auch Ratlosigkeit.
+40a:23.9	נַגְחָן	נגחן	HAamsa	-	y	stößig	-
+40b:1.5	וּמִפְּטַרְינָא	ו/פטר	AC/Virmsa	1cs	p	und ich wäre befreit	-
+40b:2.13	מַעֲרֵיקְנָא	ערק	AVarmsa	1cs	p	ich hätte fortgeschafft	-
+40b:2.14	לֵיהּ	ל	AR/Sp3ms	-	o	es	Der Eigentümer hätte das Rind ins Sumpfland gebracht. Die Bava Kamma-Liste nennt „ihm“.
+40b:4.10	אַתְפַּסְתֵּיהּ	תפס	AVap2ms/Sp3ms	-	p	du hast es ausgeliefert	-
+40b:4.11	לְתוֹרַאי	ל/תורא	AR/Ncmsc/Sp1cs	-	o	mein Rind	-
+40b:4.24	אַהְדַּרְתֵּיהּ	הדר	AVap1cs/Sp3ms	-	p	ich hätte es zurückgegeben	ניהלך bezeichnet den Empfänger. Der Entleiher spricht.
+40b:4.25	נִיהֲלָךְ	ניהל	AR/Sp2ms	-	i	dir	Empfänger des zurückgegebenen Rindes. Die Bava Kamma-Liste nennt „dir“.
+40b:5.4	אַהְדַּרְתֵּיהּ	הדר	AVap2ms/Sp3ms	-	p	du hättest es zurückgegeben	ניהלי bezeichnet den Sprecher als Empfänger.
+40b:5.7	מַעֲרֵיקְנָא	ערק	AVarmsa	1cs	p	ich hätte fortgeschafft	-
+40b:5.8	לֵיהּ	ל	AR/Sp3ms	-	o	es	Das Rind ist das Objekt zum Wegbringen. Die Bava Kamma-Liste nennt „ihm“.
+40b:5.18	מִשְׁתַּלְּמִי	שלם	AVPrmpa	-	p	sie erhalten Ersatz	-
+40b:7.11	לְהַאיְךְ	ל/האיך	AR/Pdxms	-	b	jenem	-
+40b:12.21	דִּמְיַיעֲדַתְּ	ד/יעד	ATr/Vprmsa	2ms	p	dass du als gefährlich einstufen lässt	-
+40b:12.23	לְתוֹרַאי	ל/תורא	AR/Ncmsc/Sp1cs	-	o	mein Rind	-
+40b:15.16	נֶעֶבְדָ	עבד	HVNp3fs	-	p	sie wurde begangen	Die Endung ה von נעבדה steht abgetrennt.
+41a:4.5	הָאִיצְטָדִין	ה/איצטדין	HTd/Ncmsa	-	g	der Arena	-
+41a:7.7	שֶׁאֲמָדוּהוּ	ש/אמד	HTr/Vqp3cp/Sp3ms	-	p	dass man ihn einschätzte	Vergleichsangabe aus Maʾagarim 1778 mit ש/אמד HTr/Vqp3cp.
+41a:9.6	שָׁלֹשׁה	שלוש	HAcmsa	-	z	drei	Die Form steht hier vor בהמות. Die Genuszuordnung bleibt auffällig.
+41a:13.8	שֶׁהוּזְמוּ	ש/זמם	HTr/VHp3cp	-	p	dass sie als Falschzeugen überführt wurden	-
+41a:16.9	נַגְחָנָא	נגחנא	AAamsd	-	a	stößig	-
+41a:20.7	דִּשְׁחָטוֹ	ד/שחט	HTr/Vqp3ms/Sp3ms	-	p	dass er es schlachtete	-
+41a:20.15	דִּשְׁחָטוֹ	ד/שחט	HTr/Vqp3ms/Sp3ms	-	p	dass er es schlachtete	-
+41a:23.16	דְּאִיסּוּר	ד/איסור	HTr/Ncmsc	-	s	dass das Verbot	Vergleichsangabe aus Maʾagarim 307875 mit אסור HNcmsa.
+41b:3.27	נִשְׁתְּרֵי	שרי	AVii3ms	-	p	es sei erlaubt	-
+41b:11.15	כְּשֶׁהֵמִית	כ/ש/מות	HR/Tr/Vhp3ms	-	b	wenn es tötete	-
+41b:14.18	בְּמִתְכַּוֵּון	ב/כוון	HR/Vtrmsa	-	b	bei einem, der beabsichtigt	-
+41b:16.12	שֶׁשּׁוֹלֶה	ש/שלה	HTr/Vqrmsa	-	p	der herauszieht	Vergleichsangabe aus Maʾagarim 32977 mit שלי HVqrmsa.
+42a:2.12	שֶׁשּׁוֹלֶה	ש/שלה	HTr/Vqrmsa	-	p	der herauszieht	Vergleichsangabe aus Maʾagarim 32977 mit שלי HVqrmsa.
+42b:2.7	כְּשֶׁקָּדַם	כ/ש/קדם	HR/Tr/Vqp3ms	-	b	wenn er zuvorkam	-
+42b:2.12	לִישְׁתַּלַּם	שלם	AVPi3ms	-	p	er soll Ersatz erhalten	-
+42b:2.26	לִישְׁתַּלַּם	שלם	AVPi3ms	-	p	er soll Ersatz erhalten	-
+42b:3.6	כְּשֶׁקָּדַם	כ/ש/קדם	HR/Tr/Vqp3ms	-	b	wenn er zuvorkam	-
 42b:7.34	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+42b:8.11	לִגְזִיזֵיהּ	ל/גזיזא	AR/Ncmsc/Sp3ms	-	o	seine Keule	Wie auf 5a ein Bild für die Einschränkung seiner These.
+42b:9.9	וּמַחְמִירַנִי	ו/חמר	HC/Vhrmsa	1cs	p	und ich urteile strenger	Die Endung steht hier für אני.
 42b:9.30	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-43a:4.6	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+42b:12.9	שׇׁוְויוֹ	שווי	HNcmsc/Sp3ms	-	o	seinen Wert	Vergleichsangabe aus Maʾagarim 32253 mit שֹׁוִי.
+42b:13.2	מַחְמִירַנִי	חמר	HVhrmsa	1cs	p	ich urteile strenger	-
+42b:20.11	וּדְמֵי	ו/דמים	HC/Ncmpc	-	o	und die Entschädigung für	Die Zahlung für die Leibesfrüchte steht der Zahlung für Schaden und Schmerz gegenüber. Die Bava Kamma-Liste nennt „Blut“.
+43a:4.6	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Hier geht es um den Anspruch des Mannes auf Entschädigung für die verlorenen Leibesfrüchte. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 43a:12.2	דָּמִים	דמים	HNcmpa	-	Thema	Wertersatz	Die Diskussion betrifft den Ersatz des Wertes. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 43a:13.2	דָּמִים	דמים	HNcmpa	-	Thema	Wertersatz	Die Diskussion betrifft den Ersatz des Wertes. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 43a:13.17	דָּמִים	דמים	HNcmpa	-	Thema	Wertersatz	Die Diskussion betrifft den Ersatz des Wertes. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 43a:14.7	דָּמִים	דמים	HNcmpa	-	Thema	Wertersatz	Die Diskussion betrifft den Ersatz des Wertes. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+43a:14.11	שִׁנּוּיָיא	שינויא	ANcmsd	-	o	eine Antwort	-
+43a:14.14	מְשַׁנֵּינָא	שני	AVprmsa	1cs	v	ich antworte	-
 43a:14.18	דָּמִים	דמים	HNcmpa	-	Thema	Wertersatz	Die Diskussion betrifft den Ersatz des Wertes. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+43b:1.14	וְאַסְהִידוּ	ו/סהד	AC/Vap3mp	-	p	und sie bezeugten	-
 43b:1.38	דָּמִים	דמים	HNcmpa	-	o	Wertersatz	משלם bzw. die entsprechende Verbform bezeichnet die Zahlung von Ersatz. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+43b:2.14	וְאַסְהִידוּ	ו/סהד	AC/Vap3mp	-	p	und sie bezeugten	-
+43b:2.30	מִשְׁתַּלַּם	שלם	AVPrmsa	-	p	es wird gezahlt	-
 43b:2.40	דָּמִים	דמים	HNcmpa	-	o	Wertersatz	משלם bzw. die entsprechende Verbform bezeichnet die Zahlung von Ersatz. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 43b:4.7	דָּמִים	דמים	HNcmpa	-	Thema	Wertersatz	Die Diskussion betrifft den Ersatz des Wertes. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 43b:5.37	דָּמִים	דמים	HNcmpa	-	Thema	Wertersatz	Die Diskussion betrifft den Ersatz des Wertes. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 43b:5.45	דָּמִים	דמים	HNcmpa	-	Thema	Wertersatz	Die Diskussion betrifft den Ersatz des Wertes. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+43b:6.12	נְשַׁלֵּם	שלם	AVpi3ms	-	p	er soll zahlen	Aramäische dritte Person mit נ.
 43b:6.13	דָּמִים	דמים	HNcmpa	-	o	Wertersatz	משלם bzw. die entsprechende Verbform bezeichnet die Zahlung von Ersatz. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 43b:10.28	דָּמִים	דמים	HNcmpa	-	o	Wertersatz	משלם bzw. die entsprechende Verbform bezeichnet die Zahlung von Ersatz. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 43b:12.12	דָּמִים	דמים	HNcmpa	-	o	Wertersatz	משלם bzw. die entsprechende Verbform bezeichnet die Zahlung von Ersatz. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
@@ -100,103 +632,1340 @@ ref	word	lemma	morph	subject	role	gloss	note
 43b:13.24	דָּמִים	דמים	HNcmpa	-	o	Wertersatz	משלם bzw. die entsprechende Verbform bezeichnet die Zahlung von Ersatz. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 43b:13.38	דָּמִים	דמים	HNcmpa	-	o	Wertersatz	משלם bzw. die entsprechende Verbform bezeichnet die Zahlung von Ersatz. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 43b:13.53	דָּמִים	דמים	HNcmpa	-	o	Wertersatz	משלם bzw. die entsprechende Verbform bezeichnet die Zahlung von Ersatz. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-45a:9.33	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+43b:19.5	מִדְּ״עֶבֶד״	מ/ד/עבד	HR/Tr/Ncmsa	-	b	aus dem Wort „Sklave“	-
+44a:6.12	תַּחְמִיר	חמר	HVhi2ms	-	p	du entscheidest strenger	-
+44a:11.16	לְהִתְחַכֵּךְ	ל/חכך	HR/Vtc	-	I	sich zu reiben	Vergleichsangabe aus Maʾagarim 10452 mit חכך HVtc.
+44a:13.3	בְּמִתְחַכֵּךְ	ב/חכך	HR/Vtrmsa	-	b	bei einem, das sich reibt	-
+44a:13.11	מִתְחַכַּךְ	חכך	HVtrmsa	-	p	es reibt sich	-
+44b:5.13	הַנְּזָקִין	ה/נזק	HTd/Ncmpa	-	s	die Schäden	-
+44b:8.8	דְּשׁוֹר	ד/שור	HTr/Ncmsa	-	g	des Rindes	Nimmt das Suffix des ersten חיוביה auf.
+44b:8.9	מֵחִיּוּבֵיהּ	מ/חיובא	AR/Ncmsc/Sp3ms	-	b	aus seiner Haftung	-
+44b:8.10	דְּשׁוֹר	ד/שור	HTr/Ncmsa	-	g	des Rindes	Abgrenzung gegen die Haftung des Eigentümers.
+44b:8.13	דְּחִיּוּבֵיהּ	ד/חיובא	ATr/Ncmsc/Sp3ms	-	s	das seine Verpflichtung ist	-
+44b:8.14	דִּבְעָלִים	ד/בעל	HTr/Ncmpa	-	g	der Besitzer	-
+44b:14.16	חֲדא	חד	AAcfsa	-	z	ein	Die überlieferte Form חדא steht vor dem maskulinen גוי.
+45a:5.22	אַהְדַּרְתֵּיהּ	הדר	AVap2ms/Sp3ms	-	p	du hättest es zurückgegeben	ניהלי bezeichnet den Sprecher als Empfänger.
+45a:5.25	מַעְרֵקְנָא	ערק	AVarmsa	1cs	p	ich hätte fortgeschafft	-
+45a:5.26	לֵיהּ	ל	AR/Sp3ms	-	o	es	Das Rind wäre ins Sumpfland gebracht worden. Die Bava Kamma-Liste nennt „ihm“.
+45a:5.29	אַתְפַּשְׂתֵּיהּ	תפש	AVap2ms/Sp3ms	-	p	du hast es ausgeliefert	-
+45a:5.30	לְתוֹרַאי	ל/תורא	AR/Ncmsc/Sp1cs	-	o	mein Rind	-
+45a:9.33	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verwahrer müssen dem Eigentümer den Wert des Rindes ersetzen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+45b:4.6	וְכִדְמַחְלִיף	ו/כ/ד/חלף	AC/R/Tr/Varmsa	-	Vergleich	und wie er vertauscht	-
+45b:7.15	נַגְחָן	נגחן	HAamsa	-	y	stößig	-
+45b:12.11	תָּם	תם	HAamsa	-	Thema	ein noch nicht gewarntes Rind	תם wird dem folgenden מועד gegenübergestellt.
+45b:12.12	נְשַׁלֵּם	שלם	AVpi3ms	-	p	er soll zahlen	Aramäische dritte Person mit נ.
+45b:16.16	וּנְגִיחָה	ו/נגיחה	HC/Ncfsa	-	o	und „Hornstoß“	-
+45b:19.34	מוּעָדֻת	מועדות	HNcfsa	-	g	des Status als gefährliches Tier	Vergleichsangabe aus Maʾagarim 16879 mit מוּעָדוּת.
+45b:20.22	וּמוּעָדֻת	ו/מועדות	HC/Ncfsa	-	g	und des Status als gefährliches Tier	-
+46a:11.10	נַגְחָן	נגחן	HAamsa	-	y	stößig	-
+46a:12.10	לְנִכְסְתָא	ל/נכסתא	AR/Ncfsd	-	b	zum Schlachten	-
 46a:13.3	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 46a:13.7	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+46a:13.8	נִכְסְתָא	נכסתא	ANcfsd	-	g	eines Schlachttiers	-
+46a:13.9	לְנִכְסְתָא	ל/נכסתא	AR/Ncfsd	-	b	zum Schlachten	-
+46a:14.3	דְּאִיַּקַּיר	ד/יקר	ATr/Vip3ms	-	p	dass es teurer wurde	-
+46b:1.9	אֱנָשֵׁי	אנש	ANcmpa	-	s	die Leute	-
+46b:1.10	מִמָּרֵי	מ/מר	AR/Ncmsc	-	b	vom Inhaber	-
+46b:1.11	רַשְׁווֹתָךְ	רשותא	ANcfpc/Sp2ms	-	g	deiner Forderungen	Nach Jastrow zu רשותא bezeichnet מרי רשוותך den Schuldner.
+46b:1.12	פָּארֵי	פארי	ANcmpa	-	o	Kleie	Nach Jastrow zu פארי soll man vom Schuldner selbst Kleie als Zahlung annehmen. Die Bava Kamma-Liste nennt „Schlitze“.
+46b:1.13	אִפְּרַע	פרע	AViv2ms	-	p	lass dich bezahlen	-
+46b:5.15	יִגַּשׁ	נגש	HVqi3ms	-	p	er trete heran	-
+46b:6.13	כְּאֵיבָא	כאיבא	ANcmsd	-	s	ein Schmerz	-
+46b:7.26	יִגַּשׁ	נגש	HVqi3ms	-	p	er trete heran	-
+46b:12.15	אַזֵּיקְתַּן	נזק	AVap3fs/Sp1cs	-	p	sie schädigte mich	-
+47a:3.20	פִּירְשָׁא	פירשא	ANcmsd	-	y	eine Ausscheidung	Bezogen auf das Ei.
+47a:7.6	אַזֵּיקְתָּךְ	נזק	AVap3fs/Sp2ms	-	p	sie schädigte dich	-
+47a:7.8	מְעַבַּרְתָּא	מעבר	AAafsd	-	a	trächtig	Das Adjektiv beschreibt die Kuh, deren Wert zu schätzen ist. Die Bava Kamma-Liste nennt „Schaltjahr“.
+47a:7.9	שָׁיֵימְנָא	שום	AVqrmsa	1cs	p	ich schätze	-
+47a:8.6	פִּיטְמָא	פיטמא	ANcmsd	-	s	der Mehrwert durch Fett	-
+47a:8.9	נִפְחָא	נפחא	ANcmsd	-	Thema	der Mehrwert durch den Leibesumfang	-
+47b:3.10	קְדֵירוֹת	קדרה	HNcfpa	-	g	der Töpfe	-
+47b:3.20	קְדֵירוֹת	קדרה	HNcfpa	-	g	der Töpfe	-
+47b:7.18	קְדֵירוֹת	קדרה	HNcfpa	-	g	der Töpfe	-
+47b:11.6	בְּאַפְרַזְתָּא	ב/אפרזתא	AR/Ncfsd	-	b	bei einer Giftpflanze	Jastrow zu ארזפתא schlägt eine Johanniskrautart vor.
+47b:17.4	אַשֶּׁלֹּא	על/ש/לא	AR/Tr/Tn	-	b	mit dem Fall ohne	שלא ברשות bedeutet „ohne Erlaubnis“. Vergleichsangabe aus Maʾagarim 15476 mit לא HNcmsa.
+48a:5.32	מְשַׁלְּמָא	שלם	AVprfsa	-	p	sie zahlt	-
+48a:6.3	דְּעַלַּא	ד/עלל	ATr/Vqp3fs	-	p	die eintrat	-
+48a:6.15	חַיְּיבַהּ	חייב	AVpp3ms/Sp3fs	-	p	er verpflichtete sie	-
 48a:6.18	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-49a:3.9	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-49a:5.11	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+48a:9.26	פְּטוּרָ	פטור	HAafsa	-	y	befreit	Die Endung ה ist abgetrennt.
+48a:10.12	מָרָווֹתָא	מר	ANcmpd	-	s	die Eigentümer	-
+48a:10.25	מָרָווֹתָא	מר	ANcmpd	-	s	die Eigentümer	-
+48a:12.17	לְהַאיְךְ	ל/האיך	AR/Pdxms	-	b	jenem	-
+48a:12.23	דְּכַרְיֵיהּ	ד/כרי	ATr/Vqp3ms/Sp3ms	-	p	der sie gegraben hat	-
+48a:14.9	שֶׁהִרְבִּיץ	ש/רבץ	HTr/Vhp3ms	-	p	dass es absetzte	Objekt ist גללים, Kot.
+48a:16.5	מַפְקַיר	פקר	AVarmsa	-	p	er gibt auf	-
+48a:18.29	לְאַזּוֹקֵי	ל/נזק	AR/Vac	-	I	zu schädigen	-
+49a:3.9	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Gefragt wird nach der Entschädigung für die verlorenen Leibesfrüchte, wenn der Täter die Frau treffen wollte. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+49a:5.11	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	דמי ולדות bezeichnet hier die Entschädigung für die verlorenen Leibesfrüchte der Sklavin. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 49a:6.5	דְּמֵי	דמים	HNcmpc	-	c	Entschädigung für	Die Verbindung mit וְלָדוֹת bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-49a:6.16	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-49b:2.14	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+49a:6.16	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Entschädigung für die Leibesfrüchte wird neben dem Mehrwert durch die Schwangerschaft genannt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+49a:7.8	מִשֶּׁהָאִשֶּׁה	מ/ש/ה/אשה	HR/Tr/Td/Ncfsa	-	D	sobald die Frau	-
+49a:7.23	מִלְּאַחַר	מ/ל/אחר	HR/R/R	-	Vergleich	als nach dem Zeitpunkt	Vergleichsangabe aus Maʾagarim 1112 mit אחר HNcmsa.
+49a:8.10	מִלְּאַחַר	מ/ל/אחר	HR/R/R	-	Vergleich	als nach dem Zeitpunkt	Vergleichsangabe aus Maʾagarim 1112 mit אחר HNcmsa.
+49a:14.40	שִׁיחְמָא	שיחמא	ANcmsd	-	s	ein Bluterguss	Nach Jastrow zu שחמא geht es um die Auswirkung des Schlags auf die Leibesfrucht.
+49a:16.5	דֵּיכִי	דך	APdxfs	-	g	dieser Sache	מרי דיכי ist ein Ausruf. Der Bezug des Demonstrativums bleibt unsicher.
+49a:17.11	וּדְמֵי	ו/דמים	HC/Ncmpc	-	o	und die Entschädigung für	ולדות bezeichnet den Gegenstand der Entschädigung. Die Bava Kamma-Liste nennt „Blut“.
+49b:2.14	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Entschädigung für die Leibesfrüchte steht hier dem zum Judentum übergetretenen Ehemann zu. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+49b:6.4	לִישְׁמַע	שמע	AVqi3ms	-	p	er leite ab	-
 49b:6.5	דְּמֵי	דמים	HNcmpc	-	c	Entschädigung für	Die Verbindung mit וְלָדוֹת bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 49b:7.11	דְּמֵי	דמים	HNcmpc	-	c	Entschädigung für	Die Verbindung mit וְלָדוֹת bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+49b:17.17	וְ״כִי	ו/כי	HC/C	-	q	und „wenn“	-
+49b:17.34	כְּרִיָּיה	כרייה	HNcfsa	-	g	des Grabens	Vergleichsangabe aus Maʾagarim 308777 mit כריה HNcfsa.
+50a:5.17	וְ״כִי	ו/כי	HC/C	-	q	und „wenn“	-
+50a:5.34	כְרִיָּיה	כרייה	HNcfsa	-	g	des Grabens	Vergleichsangabe aus Maʾagarim 308777 mit כריה HNcfsa.
+50a:6.24	דְּטָאֵים	ד/טאם	ATr/Vqrmsa	-	p	bis er zuschüttet	-
+50a:16.9	דִּלְאוּשִּׁין	ד/ל/אוש	ATr/R/Ncmpa	-	b	weil es für Fundamente geschah	-
+50a:21.4	הֶעֱלִךְ	עלה	HVhp3ms/Sp2fs	-	p	er holte dich herauf	Vergleichsangabe aus Maʾagarim 23733 mit עלי HVhp.
+50a:23.9	וַתְּרָן	ותרן	HAamsa	-	y	nachsichtig	-
+50b:6.20	סְפוֹגִין	ספוג	HNcmpa	-	e	Wollflocken	-
+50b:7.10	אַגּוֹבַהּ	על/גובה	AR/Ncmsa	-	b	für eine Erhöhung	-
+50b:7.14	אַגּוֹבַהּ	על/גובה	AR/Ncmsa	-	b	für eine Erhöhung	-
+50b:10.3	וּנְעִיצִין	ו/נעיץ	HC/Ncmpa	-	o	und trichterförmige Gruben	-
+50b:10.5	וּנְעִיצִין	ו/נעיץ	HC/Ncmpa	-	Thema	und trichterförmige Gruben	-
+50b:14.20	נְעִיצִין	נעיץ	HNcmpa	-	Thema	trichterförmige Gruben	Oben weiter als unten.
+50b:15.30	חַבְטָה	חבטה	HNcfsa	-	s	ein Aufprall	-
+50b:17.4	לַאֲרִיתָּא	ל/אריתא	AR/Ncfsd	-	R	in eine Rinne	-
+50b:19.22	חַבְטָה	חבטה	HNcfsa	-	s	ein Aufprall	-
+51a:4.3	נַגְבַּהּ	גבה	AVqi3ms	-	p	sie sollte höher sein	-
+51a:4.6	דְּמִינַּוַּול	ד/נוול	ATr/VPrmsa	-	p	weil er entstellt würde	-
+51a:10.13	אֲרִיתָּא	אריתא	ANcfsd	-	Thema	die Rinne	-
+51a:10.14	דְּדַלָּאֵי	ד/דלאי	ATr/Ncmpa	-	g	der Wasserschöpfer	אריתא דדלאי ist nach Jastrow ein Bewässerungsgraben. Die Bava Kamma-Liste nennt „der ermüdete“.
+51a:12.3	דְּאִיגַּנְדַּר	ד/גנדר	ATr/Vip3ms	-	p	dass es hineinrollte	-
+51a:14.31	הִפְקִירוּ	פקר	HVhp3cp	-	p	sie machten herrenlos	-
+51a:16.18	דִּכְרָה	ד/כרה	HTr/Vqp3ms	-	p	wenn er grub	-
+51a:17.3	וְלִנְזָקִין	ו/ל/נזק	HC/R/Ncmpa	-	b	und für Schäden	-
+51a:20.8	וְ״כִי	ו/כי	HC/C	-	q	und „wenn“	-
+51a:30.24	וְסִיֵּיד	ו/סוד	HC/Vpp3ms	-	p	und er kalkte	-
+51a:30.25	וְכִיֵּיד	ו/כיד	HC/Vpp3ms	-	p	und er verputzte	-
+51b:3.2	סִיֵּיד	סוד	HVpp3ms	-	p	er kalkte	-
+51b:3.3	וְכִיֵּיד	ו/כיד	HC/Vpp3ms	-	p	und er verputzte	-
+51b:7.3	טָם	טמם	HVqp3ms	-	p	er füllte auf	-
+51b:8.8	כּוּלַּיהּ	כל	ANcmsc/Sp3ms	-	s	die ganze Grube	-
+51b:10.22	דְּעַמִּיק	ד/עמיק	ATr/Aamsa	-	y	dass sie tief ist	-
+51b:11.21	עַמִּקָא	עמיק	AAamsd	-	y	tief	-
+51b:13.14	בְּחַבְטָה	ב/חבטה	HR/Ncfsa	-	d	durch den Aufprall	-
+51b:15.25	מִשֶּׁמַּנִּיחוֹ	מ/ש/נוח	HR/Tr/Vhrmsa/Sp3ms	-	D	sobald er ihn lässt	-
+51b:16.2	הַמְדַלֶּה	ה/דלה	HTd/Vprmsa	-	s	wer schöpft	-
+51b:20.11	לִדְנַפְשֵׁיהּ	ל/ד/נפש	AR/Tr/Ncfsc/Sp3ms	-	R	auf seinen eigenen Anteil	-
+51b:20.14	לִדְנַפְשֵׁיהּ	ל/ד/נפש	AR/Tr/Ncfsc/Sp3ms	-	R	auf seinen eigenen Anteil	-
+52a:3.13	מַשְׁכּוּכִית	משכוכית	HNcfsa	-	o	das Mittel zur Führung der Herde	-
+52a:4.22	מַשְׁכּוּכִית	משכוכית	HNcfsa	-	o	das Mittel zur Führung der Herde	-
+52a:5.2	מַשְׁכּוּכִית	משכוכית	HNcfsa	-	s	Maschkhochit	Im Folgenden als Glocke oder Leittier erklärt.
+52a:5.5	קַרְקַשְׁתָּא	קרקשתא	ANcfsd	-	y	eine Glocke	-
+52a:5.23	עָנָא	ענא	ANcmsd	-	B	die Herde	-
+52a:5.25	לְנַגָּדָא	ל/נגדא	AR/Ncmsd	-	i	dem Leittier	-
+52a:5.26	סַמְוָתָא	סמוותא	ANcfsd	-	o	Blindheit	Der Hirte macht das Leittier blind.
+52a:10.21	וְיִכְרוֹת	ו/כרת	HC/Vqi3ms	-	p	und er wird fällen	-
+52a:12.15	גְּמַלִּים	גמל	HNcmpa	-	s	Kamele	Sie beschädigten die Abdeckung der Grube.
+52a:12.16	וְאָרְעוּהּ	ו/רעע	AC/Vap3mp/Sp3ms	-	p	und sie schwächten ihn	Die Kamele beschädigten den Deckel.
+52b:1.23	גְּמַלִּים	גמל	HNcmpa	-	s	Kamele	Die Kamele kamen vor den Rindern.
+52b:1.24	וְאָרְעוּהּ	ו/רעע	AC/Vap3mp/Sp3ms	-	p	und sie schwächten ihn	Die Kamele beschädigten den Deckel.
+52b:4.6	גְּמַלִּים	גמל	HNcmpa	-	s	Kamele	Sie schwächten die Abdeckung.
+52b:4.7	וְאָרְעוּהּ	ו/רעע	AC/Vap3mp/Sp3ms	-	p	und sie schwächten ihn	Die Kamele beschädigten den Deckel.
+52b:7.35	הַתְלָעָה	התלעה	HNcfsa	-	g	des Wurmbefalls	-
+52b:9.25	הַתְלָעָה	התלעה	HNcfsa	-	g	des Wurmbefalls	-
+52b:10.13	הִתְלִיעַ	תלע	HVhp3ms	-	p	er wurde wurmstichig	-
+52b:12.37	הַתְלָעָה	התלעה	HNcfsa	-	g	des Wurmbefalls	-
+52b:13.12	גְּמַלִּים	גמל	HNcmpa	-	s	Kamele	Die Kamele bereiteten den Sturz der Rinder durch die Schwächung der Abdeckung vor.
+52b:13.13	וְאָרְעוּהּ	ו/רעע	AC/Vap3mp/Sp3ms	-	p	und sie schwächten ihn	Die Kamele beschädigten den Deckel.
+52b:14.19	מִדְּהָוֵי	מ/ד/הוי	AR/Tr/Vqrmsa	-	b	da er ist	-
+53a:3.7	מִלְּאַחֲרָיו	מ/ל/אחר	HR/R/R/Sp3ms	-	d	nach hinten	-
+53a:4.12	מִקּוֹל	מ/קול	HR/Ncmsc	-	d	vom Geräusch	-
+53a:4.13	הַכְּרִיָּיה	ה/כרייה	HTd/Ncfsa	-	g	des Grabens	Vergleichsangabe aus Maʾagarim 308777 mit ה/כריה HTd/Ncfsa.
+53a:6.21	בְּחַבְטָא	ב/חבטא	AR/Ncmsd	-	d	durch den Aufprall	-
+53a:6.23	חַבְטָא	חבטא	ANcmsd	-	s	der Aufprall	-
+53a:7.8	אַאַפֵּיהּ	על/אפא	AR/Ncmpc/Sp3ms	-	R	auf sein Gesicht	-
+53a:7.9	וְאִתְהֲפִיךְ	ו/הפך	AC/Vip3ms	-	p	und es drehte sich um	-
+53a:9.15	מִקּוֹל	מ/קול	HR/Ncmsc	-	d	vom Geräusch	-
+53a:9.16	הַכְּרִיָּיה	ה/כרייה	HTd/Ncfsa	-	g	des Grabens	-
+53a:9.19	מִקּוֹל	מ/קול	HR/Ncmsc	-	d	vom Geräusch	-
+53a:9.20	הַכְּרִיָּיה	ה/כרייה	HTd/Ncfsa	-	g	des Grabens	Vergleichsangabe aus Maʾagarim 308777 mit ה/כריה HTd/Ncfsa.
+53a:10.5	מִקּוֹל	מ/קול	HR/Ncmsc	-	d	vom Geräusch	-
+53a:10.6	הַכְּרִיָּיה	ה/כרייה	HTd/Ncfsa	-	g	des Grabens	Vergleichsangabe aus Maʾagarim 308777 mit ה/כריה HTd/Ncfsa.
+53a:15.8	לְעוּמְקָא	ל/עומקא	AR/Ncmsd	-	b	bis auf den Grund	-
+53a:15.35	שׁוּתָּפוּתַאי	שותפות	ANcfsc/Sp1cs	-	s	meine Beteiligung	-
+53a:16.26	נַפְסֵיד	פסד	AVai3ms	-	p	er soll verlieren	-
+53a:16.35	תּוֹרַאי	תורא	ANcmsc/Sp1cs	-	o	mein Rind	-
+53a:16.36	בְּבֵירָךְ	ב/בירא	AR/Ncmsc/Sp2ms	-	R	in deiner Grube	-
+53a:16.39	קְטַלְתֵּיהּ	קטל	AVqp2ms/Sp3ms	-	p	du hast es getötet	-
+53a:16.45	מִשְׁתַּלַּמְנָא	שלם	AVPrmsa	1cs	p	ich erhalte Ersatz	-
+53a:16.51	מִשְׁתַּלַּמְנָא	שלם	AVPrmsa	1cs	p	ich erhalte Ersatz	-
+53a:17.10	וְנִתְקַל	ו/תקל	HC/VNp3ms	-	p	und es stolperte	-
+53a:18.32	אַבְנָא	אבנא	ANcfsd	-	s	mein Stein	דידי kennzeichnet den Besitzer.
+53a:18.39	מִיתְּקֵל	תקל	AVirmsa	-	p	es stolperte	-
+53b:6.14	וּדְמֵי	ו/דמים	HC/Ncmpc	-	g	und die Entschädigung für	Weitere Schadensposition neben den vier zuvor erwähnten Ansprüchen. Die Bava Kamma-Liste nennt „Blut“.
+53b:9.24	שֶׁלּו	של	HR/Sp3ms	-	y	ihm gehörig	Vergleichsangabe aus Maʾagarim 32844 mit של HNcmsc/Sp3ms.
+53b:11.16	דִּ״וְהַמֵּת	ד/ו/ה/מת	HTr/C/Td/Ncmsa	-	q	dass „und das tote Tier“	-
+54a:1.8	מִ״וְּנָפַל״	מ/ו/נפל	HR/C/Vqp3ms	-	q	aus „und es fällt“	-
+54a:12.9	דַּאֲבֵידָה	ד/אבידה	HTr/Ncfsa	-	g	beim Fundgut	Vergleichsangabe aus Maʾagarim 65 mit אֲבֵדָה.
+54b:2.19	חֵרְשׁוּתוֹ	חרשות	HNcfsc/Sp3ms	-	s	seine Taubheit	-
+54b:2.22	קַטְנוּתוֹ	קטנות	HNcfsc/Sp3ms	-	s	seine Minderjährigkeit	-
+54b:8.2	לִנְפִילַת	ל/נפילה	HR/Ncfsc	-	b	beim Sturz in	-
+54b:8.13	לְהַפְרָשַׁת	ל/הפרשה	HR/Ncfsc	-	b	für die Absperrung	-
+54b:9.11	פְּשִׁיעָה	פשיעה	HNcfsa	-	g	der Pflichtverletzung	-
+54b:10.1	לַחֲסִימָה	ל/חסימה	HR/Ncfsa	-	b	für das Anlegen eines Maulkorbs	-
+54b:12.3	דְּהַרְבָּעָה	ד/הרבעה	HTr/Ncfsa	-	g	bei der Paarung	Vergleichsangabe aus Maʾagarim 310997 mit ד/הרבעה ATr/Ncfsa.
+54b:14.3	דְּדִבְּרוֹת	ד/דיברה	HTr/Ncfpa	-	g	in den Geboten	-
+54b:14.8	דְּדִבְּרוֹת	ד/דיברה	HTr/Ncfpa	-	g	in den Geboten	-
+54b:15.4	דְּדִבְּרוֹת	ד/דיברה	HTr/Ncfpa	-	g	in den Geboten	-
+54b:23.7	דְּדִבְּרוֹת	ד/דיברה	HTr/Ncfpa	-	g	in den Geboten	-
+54b:23.11	דְּדִבְּרוֹת	ד/דיברה	HTr/Ncfpa	-	g	in den Geboten	-
+54b:24.6	לַחֲסִימָה	ל/חסימה	HR/Ncfsa	-	b	für das Anlegen eines Maulkorbs	-
+55a:1.13	שְׁאָלֵנִי	שאל	HVqv2ms/Sp1cs	-	v	frag mich	-
+55a:6.8	שֶׁמִּ״בְּרֵאשִׁית״	ש/מ/ב/ראשית	HTr/R/R/Ncfsc	-	q	dass von „Im Anfang“ an	-
+55a:8.14	טַוּוֹס	טווס	HNcmsa	-	s	Pfau	-
+55a:10.35	קַטִּין	קטין	AAamsa	-	y	dünn	-
+55b:18.3	דְכָאן	ד/כאן	HTr/D	-	R	dass hier	-
+55b:18.18	דְּמוּעָדִין	ד/מועד	HTr/Aampa	-	y	die als gefährlich gelten	-
+56a:13.9	דִּלְמִסְתְּרֵיהּ	ד/ל/סתר	ATr/R/Vqc/Sp3ms	-	I	dass man ihn abreißen soll	-
+56a:15.11	כַּסִּיתֵיהּ	כסי	AVpp1cs/Sp3ms	-	p	ich habe es zugedeckt	-
+56a:15.12	נִיהֲלָךְ״	ניהל	AR/Sp2ms	-	i	für dich	Das Suffix von כסיתיה bezeichnet das zugedeckte Objekt. Die Bava Kamma-Liste nennt „dir“.
+56a:17.15	מַסְהֵדְינָא	סהד	AVarmsa	1cs	p	ich hätte ausgesagt	-
+56a:23.8	דִּשְׁבַקְתַּהּ	ד/שבק	ATr/Vqp2ms/Sp3fs	-	p	dass du sie zurückließest	-
+56a:23.11	טַצְדְּקָא	טצדקא	ANcmsd	-	o	Beschädigung	Nach Jastrow zu טצדקא kann das Tier beim Ausbruch Schaden anrichten.
+56b:1.3	דְּאַפְּקוּהָ	ד/נפק	ATr/Vap3mp/Sp3fs	-	p	dass sie sie hinausführten	-
+56b:2.3	דְּקָמוּ	ד/קום	ATr/Vqp3mp	-	p	dass sie sich hinstellten	-
+56b:3.6	הִכִּישָׁהּ	נכש	HVhp3ms/Sp3fs	-	p	er trieb sie durch einen Schlag an	Vergleichsangabe aus Maʾagarim 20369 mit נכש HVhp3ms.
+56b:3.11	דְּהִכִּישׁוּהָ	ד/נכש	HTr/Vhp3cp/Sp3fs	-	p	dass sie sie durch Schläge antrieben	-
+56b:6.7	לְבַרְזִילֵיהּ	ל/ברזילא	AR/Ncmsc/Sp3ms	-	i	seinem Gehilfen	Zum Gehilfen des Hirten vergleiche Jastrow unter כרזילא mit abweichender Schreibung.
+56b:6.9	דְּרוֹעֶה	ד/רעה	HTr/Vqrmsa	-	g	des Hirten	Vergleichsangabe aus Maʾagarim 31222 mit רעי HVqrmsa.
+56b:6.11	לְבַרְזִילֵיהּ	ל/ברזילא	AR/Ncmsc/Sp3ms	-	i	seinem Gehilfen	Zum Gehilfen des Hirten vergleiche Jastrow unter כרזילא mit abweichender Schreibung.
+56b:7.17	לְבַרְזִילֵיהּ	ל/ברזילא	AR/Ncmsc/Sp3ms	-	i	seinem Gehilfen	Zum Gehilfen des Hirten vergleiche Jastrow unter כרזילא mit abweichender Schreibung.
+56b:7.19	דְּרוֹעֶה	ד/רעה	HTr/Vqrmsa	-	g	des Hirten	Vergleichsangabe aus Maʾagarim 31222 mit רעי HVqrmsa.
+56b:7.21	לְבַרְזִילֵיה	ל/ברזילא	AR/Ncmsc/Sp3ms	-	i	seinem Gehilfen	Zum Gehilfen des Hirten vergleiche Jastrow unter כרזילא mit abweichender Schreibung.
+56b:10.21	לְמִיתַּבי	ל/יהב	AR/Vqc	-	I	zu geben	-
+56b:11.12	שַׁעְבְּדֵיהּ	שעבד	AVpp3ms/Sp3ms	-	p	er verpflichtete ihn	-
+57a:1.6	לִטַּפֵּל	ל/טפל	HR/VNc	-	I	sich zu kümmern	Vergleichsangabe aus Maʾagarim 12561 mit טפל HVtc.
+57a:4.5	לִיטַּפֵּל	ל/טפל	HR/VNc	-	I	sich zu kümmern	Vergleichsangabe aus Maʾagarim 12561 mit טפל HVtc.
+57a:6.16	לִיטַּפֵּל	ל/טפל	HR/VNc	-	I	sich zu kümmern	Vergleichsangabe aus Maʾagarim 12561 mit טפל HVtc.
+57a:8.10	נִיגְרֵא	ניגרא	ANcmsd	-	o	den Weg	ניגרא ברייתא meint die Gewohnheit, ins Freie zu laufen. Auch Plural möglich.
+57a:8.11	בָּרָיָיתָא	ברייתא	ANcfsd	-	g	des freien Feldes	In ניגרא ברייתא ist vom Weg der Tiere ins Freie die Rede.
+57b:3.15	טַעֲנוֹתָיו	טענה	HNcfpc/Sp3ms	-	B	seinen Behauptungen	Vergleichsangabe aus Maʾagarim 12515 mit טענה HNcfsa.
+57b:8.9	וּמִדְּקָתָנֵי	ו/מ/ד/קא/תני	AC/R/Tr/T/Vqrmsa	-	q	und daraus, dass er lehrt	-
+57b:11.3	כִּדְמַחְלֵיף	כ/ד/חלף	AR/Tr/Varmsa	-	Vergleich	wie er vertauscht	-
+57b:13.9	בְּנֶחְבְּטָה	ב/חבט	HR/VNp3fs	-	b	wenn sie aufprallte	-
+57b:15.13	דְּאִיתַּזְקָא	ד/נזק	ATr/Vip3fs	-	p	dass sie geschädigt wurde	-
+57b:15.21	מְשַׁלַּמְנָא	שלם	AVprmsa	1cs	p	ich zahle	-
+57b:15.26	לְאַזּוֹקֵי	ל/נזק	AR/Vac	-	I	zu schädigen	-
+57b:15.29	דִּפְטִירָה	ד/פטיר	ATr/Aafsa	-	y	dass sie befreit ist	-
+58a:1.7	דִּמְשַׁלֶּמֶת	ד/שלם	HTr/Vprfsa	-	p	dass sie zahlt	-
+58a:1.11	נֶחְבְּטָה	חבט	HVNp3fs	-	p	sie prallte auf	-
+58a:4.11	שֶׁדְּחָפַתָּה	ש/דחף	HTr/Vqp3fs/Sp3fs	-	p	dass sie sie stieß	-
+58a:5.3	שֶׁדְּחָפַתָּה	ש/דחף	HTr/Vqp3fs/Sp3fs	-	p	dass sie sie stieß	-
+58a:5.16	דְּחָפַתָּה	דחף	HVqp3fs/Sp3fs	-	p	sie stieß sie	-
+58a:7.29	דְּמִשְׁתַּמְטָא	ד/שמט	ATr/Virfsa	-	p	wenn sie entwischt	-
+58a:10.20	לְמֵילַד	ל/ילד	AR/Vqc	-	I	zu gebären	-
+58a:10.23	לְנָטוֹרַהּ	ל/נטר	AR/Vqc/Sp3fs	-	I	sie zu bewachen	-
+58b:1.1	וּלְאִסְתַּמּוֹרֵי	ו/ל/שמר	AC/R/VPc	-	I	und sich vorzusehen	-
+58b:8.16	תַּרְקַבִּים	תרקב	HNcmpa	-	B	Tarkab	Hohlmaß von drei Kab.
+58b:8.21	קְלָחִים	קלח	HNcmpa	-	B	Stängeln	-
+58b:11.7	שֶׁמַּשְׁבִּיחוֹ	ש/שבח	HTr/Vhrmsa/Sp3ms	-	p	weil er seinen Wert erhöht	-
+58b:15.4	קַשְׁבָּא	קשבא	ANcmsd	-	o	eine Dattelpalme	-
+58b:18.38	בַּמְשׁוּיָּיר	ב/ה/שייר	HR/Td/VPrmsa	-	b	nach dem Übriggebliebenen	-
+59a:1.41	פַּגִּים	פג	HNcmpa	-	o	unreife Feigen	-
+59a:8.9	דִּלְקַמֵּיהּ	ד/ל/קדם	ATr/R/Ncmsc/Sp3ms	-	a	das künftig zu erwarten ist	-
+59a:9.30	פַּגִּים	פג	HNcmpa	-	o	unreife Feigen	-
+59a:19.11	דַ	ד	ATr	-	l	von	Das eingeklammerte ד vor ארמאה wird getrennt gezählt. Ohne ד ist ארמאה ein direktes Attribut.
+59b:1.22	אַיְּרוּשָׁלַיִם	על/ירושלים	AR/Np	-	b	um Jerusalem	-
+59b:1.26	חֲשִׁיבַתְּ	חשיב	AAamsa	2ms	y	du bist angesehen	-
+59b:1.27	לְאִיתְאֲבוֹלֵי	ל/אבל	AR/VPc	-	I	zu trauern	-
+59b:1.28	אַיְּרוּשָׁלַיִם	על/ירושלים	AR/Np	-	b	um Jerusalem	-
+59b:2.19	אִיבְעֵי	בעי	AVqi1cs	-	v	ich werde fragen	-
+59b:2.20	מִינַּיְיכוּ	מן	AR/Sp2mp	-	b	von euch	Mit איבעי ist die Gruppe der Befragten gemeint.
 59b:3.12	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 59b:3.20	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-62a:2.15	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-62a:2.34	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-62a:4.24	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+59b:10.27	וּגְדוֹשׁ״	ו/גדש	AC/Vqv2ms	-	p	und schichte auf	-
+60a:2.19	נִיבָּה״	נבה	HVpp3ms	-	q	er fachte an	Variante zu ליבה. Vergleichsangabe aus Maʾagarim 19445 mit נבי HVpp3ms.
+60a:3.7	בְּלַבַּת	ב/לבה	HR/Ncfsc	-	b	in einer Flamme	-
+60a:3.11	נִיבָּה״	נבה	HVpp3ms	-	q	er fachte an	Variante zu ליבה. Vergleichsangabe aus Maʾagarim 19445 mit נבי HVpp3ms.
+60a:4.1	לִבְּתָה	לבה	HVpp3fs	-	p	er fachte an	Das Subjekt רוח ist hier feminin.
+60a:4.2	הָרוּחַ	ה/רוח	HTd/Ncfsa	-	s	der Wind	Subjekt des femininen Verbs לבתה.
+60a:4.7	לִיבָּה	לבה	HVpp3ms	-	p	er fachte an	Zuerst facht ein Mensch das Feuer an, danach der Wind. Die Bava Kamma-Liste nennt „ihr Herz“.
+60a:4.8	וְלִבְּתָה	ו/לבה	HC/Vpp3fs	-	p	und er fachte an	-
+60a:4.9	הָרוּחַ	ה/רוח	HTd/Ncfsa	-	s	der Wind	Subjekt zu ולבתה.
+60a:4.12	בְּלִבּוּיוֹ	ב/ליבוי	HR/Ncmsc/Sp3ms	-	b	in seinem Anfachen	-
+60a:4.14	לְלַבּוֹתָהּ	ל/לבה	HR/Vpc/Sp3fs	-	I	um es anzufachen	Vergleichsangabe aus Maʾagarim 15559 mit לבי HVpc.
+60a:6.10	וְלִבַּתּוּ	ו/לבה	HC/Vpp3fs/Sp3ms	-	p	und er fachte es an	Subjekt ist der Wind. Vergleichsangabe aus Maʾagarim 15559 mit ו/לבי HC/Vpp3cp.
+60a:6.20	וְלִבַּתּוּ	ו/לבה	HC/Vpp3fs/Sp3ms	-	p	und er fachte es an	Subjekt ist der Wind.
+60a:9.11	וְ״שָׂדֶה״	ו/שדה	HC/Ncmsa	-	q	und „Feld“	-
+60a:10.10	דְּחַיַּיב	ד/חייב	HTr/Vpp3ms	-	p	dass er haftbar machte	-
+60a:12.4	אַנִּזְקֵי	על/נזק	AR/Ncmpc	-	b	für Schäden an	-
+60a:15.5	לִחֲכָה	לחך	HVpp3fs	-	p	es versengte	Vergleichsangabe aus Maʾagarim 15871 mit לחך HVpp.
+60a:15.6	נִירוֹ	ניר	HNcmsc/Sp3ms	-	o	sein frisch gepflügtes Feld	Objekt von לחכה.
+60b:2.22	דְּלָתְךָ	דלת	HNcfsc/Sp2ms	-	o	deine Tür	-
+60b:3.18	דְּלָתְךָ״	דלת	HNcfsc/Sp2ms	-	o	deine Tür	-
+60b:8.17	דִּיהִיבָא	ד/יהב	ATr/Vqsfsa	-	p	dass sie gegeben ist	-
+60b:8.32	מִחַבֵּי	חבי	AVPrmsa	-	p	er verbirgt sich	-
+60b:8.33	חַבּוֹיֵי	חבי	AVpc	-	I	im Verborgenen	-
+60b:14.2	הִצַּיתִּי	יצת	HVhp1cs	-	p	ich entzündete	Vergleichsangabe aus Maʾagarim 13712 mit יצת HVhp.
+60b:20.13	דִּפְלִשְׁתִּים	ד/פלשתי	HTr/Np	-	g	der Philister	-
+60b:20.31	עֲדָשִׁים	עדשה	HNcfpa	-	B	Linsen	Das Erntegut in גדישין של עדשים. Die Bava Kamma-Liste nennt „Linse“.
+60b:20.32	דִּפְלִשְׁתִּים	ד/פלשתי	HTr/Np	-	g	der Philister	-
+60b:22.4	לְאַחְלוֹפֵי	ל/חלף	AR/Vac	-	I	zu tauschen	-
+60b:23.19	מִיטַּמְּרוּ	טמר	AVirmpa	-	p	sie versteckten sich	-
+60b:24.14	לְאַחְלוֹפֵי	ל/חלף	AR/Vac	-	I	zu tauschen	-
+60b:25.4	לְאַחְלוֹפֵי	ל/חלף	AR/Vac	-	I	zu tauschen	-
+61a:4.23	מִשְּׁמָא	מ/שמא	AR/Ncmsd	-	b	im Namen	-
+61a:10.21	שְׁלוּלִית	שלולית	HNcfsa	-	o	ein Wasserlauf	-
+61a:12.9	אֲרִיתָּא	אריתא	ANcfsd	-	y	eine Bewässerungsrinne	-
+61a:13.12	אֲרִיתָּא	אריתא	ANcfsd	-	y	eine Bewässerungsrinne	-
+61a:14.7	וְהַשְּׁלוּלִית	ו/ה/שלולית	HC/Td/Ncfsa	-	s	und der Wasserlauf	-
+61a:15.2	שְׁלוּלִית	שלולית	HNcfsa	-	s	ein Wasserlauf	-
+61b:1.1	בָּאגָנֵי	באגנא	ANcmpa	-	y	Bodenmulden	Nach Jastrow zu באגנא ist das ב Teil des Nomens.
+61b:11.17	אַנִּזְקֵי	על/נזק	AR/Ncmpc	-	b	für Schäden an	-
+61b:13.45	מוֹרִיגִּין	מוריג	HNcmpa	-	e	Dreschschlitten	Vergleichsangabe aus Maʾagarim 16918 mit מורג HNcmpa.
+62a:2.8	לְהַגְדִּישׁ	ל/גדש	HR/Vhc	-	I	aufzuschichten	Vergleichsangabe aus Maʾagarim 5354 mit גדשׁ HVhc.
+62a:2.10	וְהִגְדִּישׁ	ו/גדש	HC/Vhp3ms	-	p	und er schichtete auf	-
+62a:2.15	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Gemeint ist der Wert des Getreidehaufens ohne die darin versteckten Sachen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+62a:2.18	לְהַגְדִּישׁ	ל/גדש	HR/Vhc	-	I	aufzuschichten	Vergleichsangabe aus Maʾagarim 5354 mit גדשׁ HVhc.
+62a:2.20	וְהִגְדִּישׁ	ו/גדש	HC/Vhp3ms	-	p	und er schichtete auf	-
+62a:2.23	וְהִגְדִּישׁ	ו/גדש	HC/Vhp3ms	-	p	und er schichtete auf	-
+62a:2.34	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Auch bei Weizen und Gerste im selben Haufen wird nur der Wert der Gerste ersetzt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+62a:3.14	הִזִּיקַתּוּ	נזק	HVhp3fs/Sp3ms	-	p	sie beschädigte ihn	-
+62a:3.25	דְּאַזַּקְתֵּיהּ	ד/נזק	ATr/Vap2fs/Sp3ms	-	p	dass du ihn beschädigt hast	Angeredet ist die Verwahrerin des Goldstücks.
+62a:4.8	בִּדְרָבָא	ב/ד/רבא	AR/Tr/Np	-	b	im Zusammenhang mit Ravas Aussage	-
+62a:4.24	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Der Ersatz ist auf den Wert der Gerste begrenzt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+62a:6.6	בְּמָסוֹר	ב/מסור	HR/Ncmsa	-	b	bei einem Denunzianten	-
+62a:6.19	דְּמָסוֹרוֹת	ד/מסור	HTr/Ncmpa	-	o	dass Fälle von Denunziation	Vergleichsangabe aus Maʾagarim 18012 mit ד/מסור ATr/Ncfpa.
+62a:7.14	בְּמָסוֹר	ב/מסור	HR/Ncmsa	-	b	bei einem Denunzianten	-
+62a:8.4	בְּכַסְפְּתָא	ב/כספתא	AR/Ncfsd	-	b	in eine Geldtruhe	-
+62a:10.20	בְּכַסְפְּתָא	ב/כספתא	AR/Ncfsd	-	b	in eine Geldtruhe	-
+62a:12.13	לְחַמְסָן	ל/חמסן	HR/Ncmsa	-	b	und einem gewaltsamen Käufer	-
+62a:12.16	חַמְסָן	חמסן	HNcmsa	-	s	ein gewaltsamer Käufer	-
 62a:12.18	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 62a:12.22	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 62a:13.5	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+62a:13.6	חַמְסָן	חמסן	HNcmsa	-	y	gewaltsamer Käufer	-
+62b:3.32	לְאַנּוֹחַהּ	ל/נוח	AR/Vac/Sp3fs	-	I	sie aufzustellen	-
+62b:4.13	לְאַנּוֹחַהּ	ל/נוח	AR/Vac/Sp3fs	-	I	sie aufzustellen	-
+62b:15.14	שֶׁמִּטַּלְטְלִין	ש/טלטל	HTr/Vtrmpa	-	p	dass sie beweglich sind	-
+63b:20.3	מִדְּתָנָא	מ/ד/תני	AR/Tr/Vqp3ms	-	q	aus dem, was er lehrte	-
+64a:6.11	וָ״שׁוֹר״	ו/שור	HC/Ncmsa	-	q	und „Rind“	-
+64a:11.13	וְ״חַיִּים״	ו/חי	HC/Aampa	-	q	und „lebend“	-
+64a:13.4	וָ״שֶׂה״	ו/שה	HC/Ncbsa	-	q	und „Schaf“	-
+64a:15.4	וָ״שֶׂה״	ו/שה	HC/Ncbsa	-	q	und „Schaf“	-
+64a:15.6	וְ״חַיִּים״	ו/חי	HC/Aampa	-	q	und „lebend“	-
+64b:4.24	וְדוּנֵם	ו/דין	HC/Vqv2ms/Sp3mp	-	p	und beurteile sie	-
+64b:5.12	מֵ״חַיִּים״	מ/חי	HR/Aampa	-	q	aus „lebend“	-
+64b:9.23	וְ״חַיִּים״	ו/חי	HC/Aampa	-	q	und „lebend“	-
+64b:9.26	אַחֲיַיהּ	חיי	AVav2ms/Sp3ms	-	p	stelle ihn wieder her	Wörtlich „belebe ihn“. Gemeint ist der ursprüngliche Wert des Diebesguts.
+64b:11.29	בְּדַיָּינִים	ב/דיין	HR/Ncmpa	-	b	durch Richter	-
+64b:11.31	לְמַרְשִׁיעַ	ל/רשע	HR/Vhrmsa	-	b	für den, der schuldig spricht	-
+64b:12.15	מַרְשִׁיעַ	רשע	HVhrmsa	-	Thema	wer schuldig spricht	-
+64b:12.22	הַמַּרְשִׁיעַ	ה/רשע	HTd/Vhrmsa	-	s	wer schuldig spricht	-
+64b:13.13	לְמַרְשִׁיעַ	ל/רשע	HR/Vhrmsa	-	b	für den, der schuldig spricht	-
+65a:4.7	וְ״חַיִּים״	ו/חי	HC/Aampa	-	q	und „lebend“	-
+65a:4.13	אַחֲיַיהּ	חיי	AVav2ms/Sp3ms	-	p	stelle ihn wieder her	Wörtlich „belebe ihn“. Gemeint ist der ursprüngliche Wert des Diebesguts.
+65a:6.6	פַּטֵּימְנָא	פטם	AVpp1cs	-	p	ich habe gemästet	-
+65a:8.18	וְזוּלָא	ו/זולא	AC/Ncmsd	-	B	und Preisverfall	-
+65a:9.37	אַרְבְּעָ	ארבע	HAcmsa	-	z	vier	Die Ergänzung ה von ארבעה zählt als eigenes Wort. Gemeint sind Sus.
+65a:10.8	אַרְבְּעָ	ארבע	HAcmsa	-	z	vier	Die Ergänzung ה von ארבעה zählt als eigenes Wort. Gemeint sind Sus.
+65b:3.15	וְחוּמְשֵׁיהּ	ו/חומש	HC/Ncmsc/Sp3ms	-	s	und sein Fünftel	-
+65b:3.16	זוּזָא	זוזא	ANcmsd	-	y	ein Sus	Wertangabe zum Fünftel.
+65b:5.15	וְחוּמְשֵׁיהּ	ו/חומש	HC/Ncmsc/Sp3ms	-	s	und sein Fünftel	-
+65b:5.16	זוּזָא	זוזא	ANcmsd	-	y	ein Sus	Der Zuschlag beträgt einen Sus.
+65b:6.3	חֲמִישִׁיּוֹת	חמישית	HNcfpa	-	o	Fünftel	-
+65b:20.25	דְּמֵאַסְפּוֹרַק	ד/מ/אספורק	ATr/R/Np	-	R	der aus Asporak stammt	-
+66a:1.3	וַלְדוֹתֵיהֶם	ולד	HNcmpc/Sp3mp	-	s	ihre Jungen	-
+66a:1.13	שִׁינּוּיֵהֶם	שינוי	HNcmpc/Sp3mp	-	s	die aus ihnen entstandenen Produkte	-
+66a:1.16	וַלְדוֹתֵיהֶם	ולד	HNcmpc/Sp3mp	-	s	ihre Jungen	-
 66a:3.23	דָּמִים	דמים	HNcmpa	-	Thema	Wertersatz	Die Diskussion betrifft den Ersatz des Wertes. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 66a:4.24	דָּמִים	דמים	HNcmpa	-	o	Geld	Hier ist die Zahlung eines Betrags gemeint. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+66a:8.22	דִּמְיָיאֵשׁ	ד/יאש	ATr/Vprmsa	-	p	dass er die Hoffnung aufgibt	-
 66b:1.24	דְּמֵי	דמי	ANcmpa	-	o	den Geldwert	Es geht um die Höhe des Geldbetrags. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 66b:1.25	מְעַלְּיָא	מעלי	AAamsd	-	a	in voller Höhe	דמי מעליא bezeichnet hier den vollen Wertersatz im Gegensatz zur Rückgabe der Sache.
+66b:8.2	עַבְּדָן	עבדן	HNcmsa	-	B	eines Gerbers	-
+66b:12.8	עִיצְבָּא	עיצבא	HNcfsa	-	o	eine Felldecke	-
+66b:12.11	וְעִיצְבָּא	ו/עיצבא	HC/Ncfsa	-	s	und eine Felldecke	-
+66b:12.14	קִיצּוּעַ	קיצוע	HNcmsa	-	o	das Beschneiden der Ränder	-
+66b:13.17	הָעֵיצְבָא	ה/עיצבא	HTd/Ncfsa	-	B	der Felldecke	-
+66b:14.15	אִיפַּרְקָה	פרק	AVip3fs	-	p	sie wurde gelöst	-
+66b:15.18	אַבַּרְזִין״	אברזין	ANcmpa	-	y	Felldecke	Nach Jastrow zu אברזין eine Pluralform. Der Name wechselt von Haut zu Decke.
+67a:1.16	הַמַּלְטְטִין	ה/מלטט	HTd/Ncmpa	-	y	die Einfassungen der Balkenlager	Nach Jastrow zu מלטט, genaue Bauteile unsicher.
+67a:1.19	הַמְּרִישׁוֹת	ה/מריש	HTd/Ncmpa	-	y	die Balken	-
+67a:3.12	קְצִיצְתָּא״	קציצתא	ANcfsd	-	y	ein Brett	-
+67a:6.2	שְׁאִיבָה	שאיבה	HNcfsa	-	s	das Schöpfen von Wasser	-
 67a:9.26	דָּמִים	דמים	HNcmpa	-	o	Geldersatz	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+67b:18.27	שֶׁנִּשְׁתָּרֵשׁ	ש/שרש	HTr/VDp3ms	-	p	dass er sich verstrickte	Bildlich für das Verwurzeltsein in der Sünde. Vergleichsangabe aus Maʾagarim 34024 mit שרש HVtp3ms.
+68a:1.3	נִשְׁתָּרֵשׁ	שרש	HVDp3ms	-	q	er hat Wurzel geschlagen	Vergleichsangabe aus Maʾagarim 34024 mit שרש HVtp3ms.
+68a:23.21	שֶׁנִּשְׁתָּרֵשׁ	ש/שרש	HTr/VDp3ms	-	p	dass er sich verstrickte	Bildlich für das Verwurzeltsein in der Sünde. Vergleichsangabe aus Maʾagarim 34024 mit שרש HVtp3ms.
+68a:24.7	נִשְׁתָּרֵשׁ	שרש	HVDp3ms	-	q	er hat Wurzel geschlagen	Vergleichsangabe aus Maʾagarim 34024 mit שרש HVtp3ms.
+68b:2.12	אִיָּיאַשׁ	יאש	AVip3ms	-	p	er gab die Hoffnung auf	-
+68b:3.6	אִיָּיאַשׁ	יאש	AVip3ms	-	p	er gab die Hoffnung auf	-
+68b:5.2	דְּשַׁמְעִינֵיהּ	ד/שמע	ATr/Vqp1cp/Sp3ms	-	p	dass wir ihn hörten	-
+68b:5.3	דְּאִיָּיאַשׁ	ד/יאש	ATr/Vip3ms	-	p	dass er die Hoffnung aufgab	-
+68b:11.6	דְּהִקְדִּישׁ	ד/קדש	HTr/Vhp3ms	-	p	dass er weihte	Vergleichsangabe aus Maʾagarim 28430 mit קדשׁ HVhp.
+68b:17.16	לִיחַיְּיבֵיהּ	חייב	AVpi3ms/Sp3ms	-	p	man soll ihn haftbar machen	-
+69a:1.15	פְּסִקָה	פסיק	AAafsa	-	y	entschieden	-
+69a:4.5	מְצַיְּינִין	ציין	HVprmpa	-	p	man kennzeichnete	-
+69a:4.7	בִּקְזוּזוֹת	ב/קזוזה	HR/Ncfpc	-	b	mit Klumpen	-
+69a:5.5	כְּחַרְסִית	כ/חרסית	HR/Ncfsa	-	Vergleich	wie Tonscherben	-
+69a:6.5	דְּחִיוָּר	ד/חיוור	ATr/Aamsa	-	y	weil er weiß ist	-
+69a:6.11	דְּנִיחַוַּור	ד/חור	ATr/Vii3ms	-	p	damit er weißer werde	Die Stammzuordnung bleibt unsicher.
+69a:13.17	נִלְקָט״	לקט	HVNp3ms	-	q	es wurde gepflückt	-
+69a:16.13	אִפְכַהּ	הפך	AVqv2ms/Sp3fs	-	p	kehre sie um	-
+69a:17.5	מִתְהַפְכָא	הפך	AVirfsa	-	p	sie wird umgekehrt	-
+69b:7.28	נְשַׁלֵּם	שלם	AVpi3ms	-	p	er soll zahlen	-
+69b:14.22	חֲמִשִׁתוֹ	חמישית	HNcfsc/Sp3ms	-	o	sein Fünftel	Der Aufschlag ist das vorangestellte Objekt zu יסף. Die Bava Kamma-Liste nennt „fünfter“.
+69b:14.23	יֹסֵף	יסף	HVhi3ms	-	p	er füge hinzu	-
+70a:2.5	אוֹרָכְתָּא	אורכתא	ANcfsd	-	o	eine Prozessvollmacht	-
+70a:4.7	אוֹרָכְתָּא	אורכתא	ANcfsd	-	o	eine Prozessvollmacht	-
+70a:5.3	אוֹרָכְתָּא	אורכתא	ANcfsd	-	Thema	eine Prozessvollmacht	-
+70b:11.11	עֲקוֹץ	עקץ	HVqv2ms	-	p	pflücke	-
+70b:11.17	גְּנֵיבוּתָיךְ״	גניבותא	ANcfsc/Sp2ms	-	s	dein Diebesgut	-
+70b:13.8	גְּנֵיבוּתָיךְ	גניבותא	ANcfsc/Sp2ms	-	o	dein Diebesgut	-
+70b:13.12	גְּנֵיבוּתָיךְ״	גניבותא	ANcfsc/Sp2ms	-	s	dein Diebesgut	-
+70b:16.3	תִּיקְּנֵי	קני	AVqi3fs	-	p	es soll in mein Eigentum übergehen	-
+70b:16.5	גְּנֵיבוּתָיךְ	גניבותא	ANcfsc/Sp2ms	-	s	dein Diebesgut	-
 71b:11.25	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in beiden	שני אלו fasst zwei zuvor genannte Fälle zusammen. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
-73b:8.24	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-73b:9.9	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+72a:6.17	תִּידְחֲיַ	דחי	AVqi2ms/Sp3fs	-	p	du sollst sie zurückweisen	Verneint durch לא. Der ergänzte Schluss יהּ ist abgetrennt.
+72b:2.18	תִּידְחֲיַהּ	דחי	AVqi2ms/Sp3fs	-	p	du sollst sie zurückweisen	Verneint durch לא.
+72b:10.17	דְּצָיְיתַ	ד/ציית	ATr/Vqrmsa	2ms	p	dass du Gehör schenkst	Die Ergänzung ת ist abgetrennt.
+72b:10.20	צְיֵית	ציית	AVqv2ms	-	p	schenk Gehör	-
+73a:2.3	דְּאַסְהִידוּ	ד/סהד	ATr/Vap3mp	-	p	dass sie aussagten	-
+73a:2.12	בְּגַזְלָנוּתָא	ב/גזלנותא	AR/Ncfsd	-	b	wegen Raubes	-
+73a:4.20	בְּיע״ל	ב/יעל	HR/T	-	F	in den Fällen der Merkhilfe יע״ל	Erster Teil der Merkhilfe für Entscheidungen nach Abaje.
+73a:4.21	קג״ם	קגם	HT	-	F	zweiter Teil der Merkhilfe	Fortsetzung von יע״ל.
+73a:7.9	דְּאִיתַּזַּמוּ	ד/זמם	ATr/Vip3mp	-	p	dass sie als Falschzeugen überführt wurden	-
+73a:7.11	אַגְּנֵיבָה	על/גניבה	AR/Ncfsa	-	b	hinsichtlich des Diebstahls	-
+73a:7.16	אַסְהִדוּ	סהד	AVap3mp	-	p	sie aussagten	-
+73a:7.17	אַטְּבִיחָה	על/טביחה	AR/Ncfsa	-	b	über die Schlachtung	Der Inhalt der Zeugenaussage folgt auf א als Kurzform von על. Die Bava Kamma-Liste nennt „Schlachten“.
+73a:8.6	שֶׁהוּזַּמּוּ	ש/זמם	HTr/VHp3cp	-	p	dass sie als Falschzeugen überführt wurden	-
+73a:9.6	מִיתַּזְּמִי	זמם	AVirmpa	-	p	sie werden als Falschzeugen überführt	-
+73a:9.11	אַסְהִדוּ	סהד	AVap3mp	-	p	sie aussagten	-
+73a:9.12	אַטְּבִיחָה	על/טביחה	AR/Ncfsa	-	b	über die Schlachtung	Gegenstand der Zeugenaussage. Die Bava Kamma-Liste nennt „Schlachten“.
+73a:12.1	הוּזַּמּוּ	זמם	HVHp3cp	-	p	sie wurden als Falschzeugen überführt	-
+73a:15.18	מִתַּזְּמִי	זמם	AVirmpa	-	p	sie werden als Falschzeugen überführt	-
+73a:15.25	וְאִיתַּזַּמוּ	ו/זמם	AC/Vip3mp	-	p	und sie wurden als Falschzeugen überführt	-
+73a:15.27	אַגְּנֵיבָה	על/גניבה	AR/Ncfsa	-	b	hinsichtlich des Diebstahls	Vergleichsangabe aus Maʾagarim 6031 mit גנבה HNcfsa.
+73a:18.15	מִיתַּזְּמִי	זמם	AVirmpa	-	p	sie werden als Falschzeugen überführt	-
+73a:18.18	מִיתַּזְּמִי	זמם	AVirmpa	-	p	sie werden als Falschzeugen überführt	-
+73a:18.19	אִיתַּזּוּם	זמם	AVip3mp	-	p	sie wurden als Falschzeugen überführt	-
+73a:18.22	מִיתַּזְּמִי	זמם	AVirmpa	-	p	sie werden als Falschzeugen überführt	-
+73a:18.24	אִיתַּזּוּם	זמם	AVip3mp	-	p	sie wurden als Falschzeugen überführt	-
+73a:19.12	דְּמִיפַּסְלִי	ד/פסל	ATr/Virmpa	-	p	dass sie untauglich werden	-
+73a:19.14	אִיתַּזַּמוּ	זמם	AVip3mp	-	p	sie wurden als Falschzeugen überführt	-
+73a:19.17	אִיתַּזַּמוּ	זמם	AVip3mp	-	p	sie wurden als Falschzeugen überführt	-
+73b:7.6	הוּזַּמּוּ	זמם	HVHp3cp	-	p	sie wurden als Falschzeugen überführt	-
+73b:8.7	מְעִידַנִי	עוד	HVhrmsa	1cs	v	ich bezeuge	-
+73b:8.24	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die überführten Zeugen zahlen dem Sklaven die Entschädigung für den Verlust des Auges. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+73b:9.9	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Gefragt wird, weshalb dem Sklaven der Wert des Auges gezahlt werden sollte. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 73b:9.16	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 73b:10.2	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 73b:11.18	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-73b:11.33	דְּמֵי	דמים	HNcmpc	-	c	Entschädigung für	Die Verbindung mit וְלָדוֹת bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-73b:13.6	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-74a:2.21	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+73b:11.33	דְּמֵי	דמים	HNcmpc	-	c	Entschädigung für	Nach der Aussage der zweiten Zeugengruppe wäre nur der Verlust des Zahns zu entschädigen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+73b:13.6	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Zeugen der mittleren Gruppe schulden dem Sklaven den Gegenwert des Auges. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+73b:16.1	דְּאַפְכִינְהוּ	ד/הפך	ATr/Vqp3mp/Sp3mp	-	p	dass sie ihre Angaben umkehrten	-
+73b:16.2	וְאַזְּמִינְהוּ	ו/זמם	AC/Vap3mp/Sp3mp	-	p	und sie überführten sie als Falschzeugen	-
+74a:2.3	מֵעִידַנוּ	עוד	HVhrmsa	1cp	v	wir bezeugen	Die Form מעידנו verbindet den singularischen Partizipialansatz mit der ersten Person Plural. Die Segmentierung ist unsicher.
+74a:2.21	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Hier zahlen die Zeugen dem Herrn den Gegenwert des Auges. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 74a:3.11	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-74a:6.10	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+74a:5.3	וּדְאַפְכִינְהוּ	ו/ד/הפך	AC/Tr/Vqp3mp/Sp3mp	-	p	und dass sie ihre Angaben umkehrten	-
+74a:5.4	וְאַזְּמִינְהוּ	ו/זמם	AC/Vap3mp/Sp3mp	-	p	und sie überführten sie als Falschzeugen	-
+74a:6.10	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	In diesem Fall stünde dem Herrn noch der Gegenwert des Sklaven zu. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 74a:8.6	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-74a:15.21	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+74a:10.10	דּוּקְיָא	דוקיא	ANcfsd	-	s	die Schlussfolgerung	-
+74a:10.18	מִתַּכְחֲשִׁי	כחש	AVPrmpa	-	p	ihnen wird widersprochen	-
+74a:10.19	מְצִיעָאֵי	מציעאי	AAampa	-	s	die mittleren Zeugen	Gemeint ist die zweite Zeugengruppe. Die Bava Kamma-Liste nennt „mittlere“.
+74a:11.4	מִתַּזְּמִי	זמם	AVirmpa	-	p	sie werden als Falschzeugen überführt	-
+74a:12.5	מִתַּכְחֲשִׁי	כחש	AVPrmpa	-	p	ihnen wird widersprochen	-
+74a:12.8	מִתַּכְחֲשִׁי	כחש	AVPrmpa	-	p	ihnen wird widersprochen	-
+74a:14.11	וּפַסְקִינֵיהּ	ו/פסק	AC/Vqp3mp/Sp3ms	-	p	und sie entschieden ihn	Das Suffix verweist auf den Rechtsfall.
+74a:15.21	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die ersten Zeugen zahlen dem Herrn den Gegenwert des Auges. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+74a:16.12	אִתַּכְחַשׁוּ	כחש	AVPp3mp	-	p	ihnen wurde widersprochen	-
+74b:5.3	שֶׁהוּזַּמּוּ	ש/זמם	HTr/VHp3cp	-	p	dass sie als Falschzeugen überführt wurden	-
+74b:5.10	מוּכְחָשִׁין	כחש	HVHrmpa	-	y	durch Gegenzeugen widerlegt	-
+74b:6.6	שֶׁהוּזַּמּוּ	ש/זמם	HTr/VHp3cp	-	p	dass sie als Falschzeugen überführt wurden	-
+74b:7.5	הוּזַּמּוּ	זמם	HVHp3cp	-	p	sie wurden als Falschzeugen überführt	-
+75a:2.8	הוֹדִיתָ	ידה	HVhp2ms	-	p	du hast gestanden	Vergleichsangabe aus Maʾagarim 12962 mit ידי HVhp3ms.
+75a:3.24	הוֹדִיתָ״	ידה	HVhp2ms	-	p	du hast gestanden	Vergleichsangabe aus Maʾagarim 12962 mit ידי HVhp3ms.
+75a:4.29	הוֹדִיתָ״	ידה	HVhp2ms	-	p	du hast gestanden	Vergleichsangabe aus Maʾagarim 12962 mit ידי HVhp3ms.
+75a:6.14	לְמַרְשִׁיעַ	ל/רשע	HR/Vhrmsa	-	b	für den, der schuldig spricht	-
+75a:16.3	קַפַּחְתִּינְהוּ	קפח	AVpp1cs/Sp3mp	-	v	ich habe sie widerlegt	-
+75a:17.23	גָּנַבְ	גנב	HVqp1cs	-	p	ich habe gestohlen	Die Endung תי von גנבתי wird getrennt gezählt.
+75b:8.13	הוּזַּמּוּ	זמם	HVHp3cp	-	p	sie wurden als Falschzeugen überführt	-
+75b:9.1	הוּזַּמּוּ	זמם	HVHp3cp	-	p	sie wurden als Falschzeugen überführt	-
+75b:12.25	וְאַזְּמִינְהוּ	ו/זמם	AC/Vap3ms/Sp3mp	-	p	und er überführte sie als Falschzeugen	Durch die von ihm beigebrachten Zeugen.
+75b:12.33	וְאַסְהִידוּ	ו/סהד	AC/Vap3mp	-	p	und sie sagten aus	-
+75b:16.3	קַמָּאֵי	קמא	AAampa	-	a	die ersten	Bezieht sich auf die überführten Zeugen.
+75b:16.4	דְּאַזְּמִינְהוּ	ד/זמם	ATr/Vap3ms/Sp3mp	-	p	die er als Falschzeugen überführte	-
+75b:18.29	וְאַזְּמִינְהוּ	ו/זמם	AC/Vap3ms/Sp3mp	-	p	und er überführte sie als Falschzeugen	Durch die von ihm beigebrachten Zeugen.
+75b:18.36	וְאַסְהִידוּ	ו/סהד	AC/Vap3mp	-	p	und sie sagten aus	-
+76a:3.2	אַהֶקְדֵּשׁ	על/הקדש	AR/Ncmsa	-	b	für die Weihe	Vergleichsangabe aus Maʾagarim 28430 mit קדשׁ HVhp.
+76a:6.17	וּבִרְשׁוּתֵיהּ	ו/ב/רשות	AC/R/Ncfsc/Sp3ms	-	b	und in seinem Verfügungsbereich	-
+76b:8.11	לְמִזְרְקֵיהּ	ל/זרק	AR/Vqc/Sp3ms	-	I	um es zu sprengen	Gemeint ist das Blut.
+76b:9.8	לְמִזְרְקֵיהּ	ל/זרק	AR/Vqc/Sp3ms	-	I	um es zu sprengen	Gemeint ist das Blut.
+77b:12.10	טְבָחָן	טבח	HVqp3ms/Sp3fp	-	p	er schlachtete sie	-
+78a:2.27	כִּלְאַיִם	כלאים	HNcmda	-	s	ein Mischling	Es geht um ein Tier aus einer Kreuzung.
+78a:2.28	אִירַבִּי	רבי	AVPp3ms	-	p	es wurde einbezogen	-
+78a:9.21	מִ״שֵּׂה	מ/שה	HR/Ncbsc	-	q	aus „ein Stück Kleinvieh“	-
+78a:9.22	כְשָׂבִים	כשב	HNcmpa	-	g	der Schafe	Erstes Glied des Gegensatzes zwischen כשבים und עזים. Die Bava Kamma-Liste nennt „Lamm“.
+78b:7.22	מִגִּיזּוֹתֶיהָ	מ/גיזה	HR/Ncfpc/Sp3fs	-	b	von ihrem Vlies	-
+78b:8.8	מִקַּרְנָהּ	מ/קרן	HR/Ncfsc/Sp3fs	-	b	von ihrem Horn	-
+78b:8.10	מִגִּיזּוֹתֶיהָ	מ/גיזה	HR/Ncfpc/Sp3fs	-	b	von ihrem Vlies	Vergleichsangabe aus Maʾagarim 5538 mit גזה HNcfsa.
+78b:10.7	מִקַּרְנָהּ	מ/קרן	HR/Ncfsc/Sp3fs	-	b	von ihrem Horn	-
+78b:10.14	מִגִּיזּוֹתֶיהָ	מ/גיזה	HR/Ncfpc/Sp3fs	-	b	von ihrem Vlies	Vergleichsangabe aus Maʾagarim 5538 mit גזה HNcfsa.
+78b:12.24	מִקַּרְנָהּ	מ/קרן	HR/Ncfsc/Sp3fs	-	b	von ihrem Horn	-
+78b:15.8	לְמִגַּז	ל/גזז	AR/Vqc	-	I	abgeschoren zu werden	-
+78b:15.17	גִּיזּוֹתֶיהָ	גיזה	HNcfpc/Sp3fs	-	Thema	ihre Wolle	Vergleichsangabe aus Maʾagarim 5538 mit גזה HNcfsa.
+78b:16.20	קַרְנֶיהָ	קרן	HNcfdc/Sp3fs	-	Thema	ihre Hörner	Vergleichsangabe aus Maʾagarim 29857 mit קֶרֶן.
+78b:18.14	וְשׁוּתָּפִים	ו/שותף	HC/Ncmpa	-	s	und Teilhaber	-
+79a:8.6	בְּשׁוֹמְרִים	ב/שומר	HR/Ncmpa	-	b	bei Verwahrern	-
+79a:12.6	תְּדַחֲיֵיהּ	דחי	AVqi2ms/Sp3ms	-	p	du sollst ihn zurückweisen	Verneint durch לא.
+79b:1.2	דְּמִטַּלְטְלִין	ד/מיטלטלין	HTr/Ncmpa	-	g	beweglicher Sachen	-
+79b:3.8	מִטַּמַּרי	טמר	AVirmpa	-	p	sie verstecken sich	-
+79b:3.9	מִנַּיְיהוּ	מן	AR/Sp3mp	-	b	vor ihnen	Die Täter halten sich verborgen.
+79b:5.12	מְאָרְבִים	ארב	HVprmpa	-	o	Männer im Hinterhalt	-
+79b:6.22	נִיחְזִינְהוּ	חזי	AVqi3mp/Sp3mp	-	p	sie sollen sie sehen	Verneint durch דלא.
+79b:6.24	וְנִיעְרְקוּ	ו/ערק	AC/Vqi3mp	-	p	und sie fliehen	-
+79b:10.12	שֶׁבִּיטְּלוֹ	ש/בטל	HTr/Vpp3ms/Sp3ms	-	p	das er abhielt	Vergleichsangabe aus Maʾagarim 3918 mit בטל HVpp.
+80a:8.22	וַחֲזִירִים	ו/חזיר	HC/Ncmpa	-	s	und Schweine	Teil der geerbten Tiere.
+80a:8.23	בִּירוּשָּׁתוֹ	ב/ירושה	HR/Ncfsc/Sp3ms	-	b	in seiner Erbschaft	-
+80a:11.17	כְּלָבִים	כלב	HNcmpa	-	o	Hunde	Objekt von מגדלין.
+80a:11.18	כּוּפְרִין	כופרי	HAampa	-	a	vom Land	Bei כלבים eine Artbezeichnung. Auch „wild“ ist möglich.
+80a:11.19	וַחֲתוּלִים	ו/חתול	HC/Ncmpa	-	o	und Katzen	-
+80a:11.20	וְקוֹפִין	ו/קוף	HC/Ncmpa	-	o	und Affen	-
+80a:11.21	וְחוּלְדּוֹת	ו/חולדה	HC/Ncfpc	-	o	und Wiesel	-
+80a:11.22	סְנָאִים	סנה	HNcmpa	-	g	der Dornsträucher	Tierbezeichnung חולדות סנאים, die genaue Art und die Herleitung des zweiten Glieds sind unsicher.
+80a:12.2	חוּלְדּוֹת	חולדה	HNcfpc	-	s	Wiesel	-
+80a:12.3	סְנָאִים	סנה	HNcmpa	-	g	der Dornsträucher	Tierbezeichnung חולדות סנאים, die genaue Art und die Herleitung des zweiten Glieds sind unsicher.
+80a:12.7	שִׁרְצָא	שרצא	ANcmsd	-	y	ein Kriechtier	-
+80a:12.8	חַרְצָא	חרצא	ANcmsd	-	a	ein grabendes	Nach Jastrow zu חרצא. Die Überlieferung der Tiernamen schwankt.
+80a:12.11	חַרְזָא	חרזא	ANcmsd	-	y	ein stacheliges Tier	Jastrow zu חרזא nennt eine abweichende Textfassung.
+80a:12.13	שָׁקַיהּ	שוק	ANcfpc/Sp3fs	-	s	seine Beine	Das Suffix folgt dem femininen Tiernamen.
+80a:12.16	וַורְדִּינֵי	ורדא	ANcmpa	-	B	Rosensträuchern	-
+80a:12.18	שִׁרְצָא	שרצא	ANcmsd	-	q	Kriechtier	-
+80a:12.19	דְּמִתַּתִּאי	ד/תתאי	ATr/Aampa	-	y	dessen Beine niedrig sind	Die Wortgliederung ist unsicher.
+80a:12.20	שָׁקַיהּ	שוק	ANcfpc/Sp3fs	-	s	seine Beine	Das Suffix folgt dem femininen Tiernamen.
+80a:14.5	מְינַטְּרָא	נטר	AVprfsa	-	p	sie bewacht	-
+80a:14.6	לְהוּ	ל	AR/Sp3mp	-	o	sie	Chova beaufsichtigt die Tiere.
+80a:14.11	תִּקְבְּרִינְהוּ	קבר	AVqi3fs/Sp3mp	-	p	sie möge sie begraben	-
+80a:15.12	יְשׁוּעַ	ישוע	HNcmsc	-	g	der Auslösung	ישוע הבן bezeichnet nach Jastrow die Auslösung des Sohnes. Vergleichsangabe aus Maʾagarim 13939 mit ישוע HNcmsa.
+80b:1.15	נִתָּרַח	טרח	AVqi3ms	-	p	er soll sich bemühen	-
+80b:1.16	נִתָּרַח	טרח	AVqi3ms	-	p	er soll sich bemühen	-
+80b:2.1	וְנִתָּרַח	ו/טרח	AC/Vqi3ms	-	p	und er soll sich bemühen	-
+80b:6.8	כְּלָבִים	כלב	HNcmpa	-	o	Hunde	Objekt des Haltens und Aufziehens.
+80b:6.9	כּוּפְרִין	כופרי	HAampa	-	a	vom Land	Bei כלבים eine Artbezeichnung. Auch „wild“ ist möglich.
+80b:6.10	וַחֲתוּלִין	ו/חתול	HC/Ncmpa	-	o	und Katzen	-
+80b:6.11	וְקוֹפִין	ו/קוף	HC/Ncmpa	-	o	und Affen	-
+80b:6.12	וְחוּלְדּוֹת	ו/חולדה	HC/Ncfpc	-	o	und Wiesel	-
+80b:6.13	סְנָאִים	סנה	HNcmpa	-	g	der Dornsträucher	Tierbezeichnung חולדות סנאים, die genaue Art und die Herleitung des zweiten Glieds sind unsicher.
+80b:7.12	מִבְעָיא	בעי	AVqc	-	I	als offene Frage	-
+80b:9.1	חב״ד	חבד	HT	-	F	erster Teil der Merkhilfe	-
+80b:9.2	בי״ח	ביח	HT	-	F	zweiter Teil der Merkhilfe	-
+80b:9.3	בח״ן	בחן	HT	-	F	dritter Teil der Merkhilfe	-
+80b:17.5	הִתְנָה	תנה	HVhp3ms	-	p	er legte fest	Vergleichsangabe aus Maʾagarim 34983 mit תני HVhp3fs.
+81a:1.6	בִּשְׂדוֹתֵיהֶם	ב/שדה	HR/Ncmpc/Sp3mp	-	R	auf ihren Feldern	-
+81a:1.18	מִגְּרוֹפִיּוֹת	מ/גרופית	HR/Ncfpa	-	b	von den Schösslingen	-
+81a:1.28	וּמְחַכִּין	ו/חכה	HC/Vprmpa	-	p	und man angelt	Vergleichsangabe aus Maʾagarim 10444 mit ו/חכי HC/Vprmpa.
+81a:2.7	כַּרְכּוֹם	כרכום	HNcmsa	-	e	Safran	Vergleichsangabe aus Maʾagarim 15253 mit כרכם HNcmsa.
+81a:4.3	מִשְּׂדוֹתֵיהֶם	מ/שדה	HR/Ncmpc/Sp3mp	-	R	von ihren Feldern	-
+81a:7.23	מִירַכְּבָא	רכב	AVirfsa	-	p	sie wird gestützt	Wohl vom Bockshornklee, der sich am übrigen Bewuchs emporrankt. Die genaue Deutung bleibt unsicher.
+81a:8.20	שָׁארְיָה	שרי	AVqsfsa	-	p	sie ist in Beete eingeteilt	Die Verbindung mit משארי beschreibt die Anlage der Pflanzung. Die Wortbildung ist unsicher.
+81a:8.24	שָׁארְיָה	שרי	AVqsfsa	-	p	sie ist in Beete eingeteilt	Die Verbindung mit משארי beschreibt die Anlage der Pflanzung. Die Wortbildung ist unsicher.
+81a:9.6	מִגְּרוֹפִיּוֹת	מ/גרופית	HR/Ncfpa	-	b	von den Schösslingen	-
+81a:9.12	וְרַבִּי	ו/רבי	HC/Ncmsa	-	t	und Rabbi	Titel vor ברייס.
+81a:9.13	בִּרְיָיס	ברייס	HNp	-	n	Birjais	-
 81b:2.15	דָּמִים	דמים	HNcmpa	-	o	Geldersatz	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-81b:22.40	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-81b:23.14	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-81b:23.34	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+81b:3.1	וּמְחַכִּין	ו/חכה	HC/Vprmpa	-	p	und man angelt	Vergleichsangabe aus Maʾagarim 10444 mit ו/חכי HC/Vprmpa.
+81b:3.16	וּבְמִכְמָרוֹת	ו/ב/מכמרת	HC/R/Ncfpa	-	b	und mit Fangnetzen	-
+81b:3.35	וּבְמִכְמָרוֹת	ו/ב/מכמרת	HC/R/Ncfpa	-	b	und mit Fangnetzen	-
+81b:6.34	וּבַפְּרִיזִּים	ו/ב/ה/פריזי	HC/R/Td/Np	-	b	und bei den Perisitern	-
+81b:6.35	וּבָאֱמוֹרִיִּים	ו/ב/ה/אמורי	HC/R/Td/Np	-	b	und bei den Amoritern	-
+81b:6.36	שֶׁלִּפְנֵיהֶם	ש/ל/פנים	HTr/R/Ncmpc/Sp3mp	-	a	die vor ihnen waren	Relativische Angabe zu den zuvor genannten Völkern. Die Bava Kamma-Liste nennt „Gesicht“.
+81b:7.8	כַּרְכּוֹם	כרכום	HNcmsa	-	e	Safran	-
+81b:7.35	שִׁירְקֵיהּ	שרק	AVqv2ms/Sp3ms	-	p	streich ihn wieder fest	Wohl der Stein, der aus der Mauer genommen wurde.
+81b:10.13	מְפַסַּיע	פסע	AVprmsa	-	p	er machte große Schritte	-
+81b:10.18	קְנוֹסָא	קנוסא	HNp	-	N	Kenosa	Eingeklammerte Namensvariante vor נקוסא.
+81b:10.19	נְקוֹסָא	נקוסא	HNp	-	N	Nekosa	Ergänzte Namensvariante zu קנוסא.
+81b:11.9	קְנוֹסָא	קנוסא	HNp	-	N	Kenosa	Eingeklammerte Namensvariante vor נקוסא.
+81b:11.10	נְקוֹסָא	נקוסא	HNp	-	N	Nekosa	Ergänzte Namensvariante zu קנוסא.
+81b:11.11	תַּלְמִידִי	תלמיד	HNcmsc/Sp1cs	-	y	mein Schüler	-
+81b:11.27	קְנוֹסָא	קנוסא	HNp	-	N	Kenosa	Eingeklammerte Namensvariante vor נקוסא.
+81b:11.28	נְקוֹסָא	נקוסא	HNp	-	N	Nekosa	Ergänzte Namensvariante zu קנוסא.
+81b:11.30	גְּזַרְתִּינְהוּ	גזר	AVqp1cs/Sp3mp	-	p	ich hätte sie abgeschnitten	-
+81b:11.32	בְּגִיזְרָא	ב/גיזרא	AR/Ncmsd	-	b	mit einem Schneidewerkzeug	-
+81b:13.10	דְּנִיפְסוֹג	ד/פסג	ATr/Vqi3ms	-	p	dass er einen Weg bahnt	-
+81b:13.19	נִיפְסוֹג	פסג	AVqi3ms	-	p	er soll einen Weg bahnen	-
+81b:13.24	מִיצְרֵי	מיצרא	ANcmpa	-	B	Feldgrenzen	-
+81b:15.5	מִיצְרֵי	מיצרא	ANcmpa	-	B	Feldgrenzen	-
+81b:20.23	הַבְּרִיּוֹת	ה/בריה	HTd/Ncfpa	-	s	die Leute	Subjekt von מזיקות.
+81b:20.24	מַזִּיקוֹת	נזק	HVhrfpa	-	p	sie schaden	-
+81b:22.40	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Ersetzt wird der Wert des Astes, der zur Rettung des Bienenschwarms abgeschnitten wurde. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+81b:23.14	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Wer seinen Wein ausgießt, um fremden Honig zu retten, erhält den Wert des Weins. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+81b:23.34	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Wer sein Holz ablädt, um fremden Flachs zu befördern, erhält den Wert des Holzes. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+81b:24.1	בִּיחִידָאֵי	ב/יחידאי	AR/Ncmpa	-	b	bei Einzelmeinungen	-
+82a:2.22	וְרַבִּי	ו/רבי	HC/Ncmsa	-	t	und Rabbi	Titel vor ברייס.
+82a:2.23	בִּרְיָיס	ברייס	HNp	-	n	Birjais	-
+82a:2.35	הִתְנָה	תנה	HVhp3ms	-	p	er legte fest	Vergleichsangabe aus Maʾagarim 34983 mit תני HVhp3fs.
+82a:3.31	חוֹפֶפֶת	חפף	HVqrfsa	-	p	sie wäscht sich das Haar	-
+82a:3.33	וְשֶׁיְּהוּ	ו/ש/היה	HC/Tr/Vqi3mp	-	H	und dass sie sollen	Vergleichsangabe aus Maʾagarim 8059 mit ו/ש/היי HC/Tr/Vqi3mp.
+82a:5.1	וְשֶׁיְּהוּ	ו/ש/היה	HC/Tr/Vqi3mp	-	H	und dass sie sollen	Vergleichsangabe aus Maʾagarim 8059 mit ו/ש/היי HC/Tr/Vqi3mp.
+82a:6.7	נִלְאוּ	לאה	HVNp3cp	-	p	sie ermatteten	-
+82a:9.1	וְשֶׁיְּהוּ	ו/ש/היה	HC/Tr/Vqi3mp	-	H	und dass sie sollen	Vergleichsangabe aus Maʾagarim 8059 mit ו/ש/היי HC/Tr/Vqi3mp.
+82a:10.1	וְשֶׁיְּהוּ	ו/ש/היה	HC/Tr/Vqi3mp	-	H	und dass sie sollen	Vergleichsangabe aus Maʾagarim 8059 mit ו/ש/היי HC/Tr/Vqi3mp.
+82a:11.9	וּמַצְהִיל	ו/צהל	HC/Vhrmsa	-	p	und er lässt strahlen	-
+82a:14.3	חוֹפֶפֶת	חפף	HVqrfsa	-	p	sie wäscht sich das Haar	-
+82a:16.8	מְאַוַּס	מאס	AVprmsa	-	p	es beschmutzt	Wohl von einem Schmutzrest, der das Wasser beim Tauchbad abhält. Stamm unsicher.
+82b:1.4	חֲפִיפָה	חפיפה	HNcfsa	-	o	die Haarwäsche	-
+82b:2.1	וְשֶׁיְּהוּ	ו/ש/היה	HC/Tr/Vqi3mp	-	H	und dass sie sollen	Vergleichsangabe aus Maʾagarim 8059 mit ו/ש/היי HC/Tr/Vqi3mp.
+82b:5.21	וּפַרְדֵּסוֹת	ו/פרדס	HC/Ncmpa	-	o	und Obstgärten	-
+82b:5.24	וְורָדִין	ורד	HNcmpa	-	g	von Rosen	-
+82b:8.6	עָרֶיךָ״	עיר	HNcfpc/Sp2ms	-	q	deine Städte	-
+82b:10.11	לִיתַּזְקוּ	נזק	AVii3mp	-	p	sie sollen Schaden nehmen	Verneint durch דלא.
+82b:10.12	עוֹלֵי	עלה	HVqrmpc	-	s	die Pilger zu den Festen	עולי רגלים bezeichnet die Festpilger.
+82b:16.17	וַאֲרִיסְטוֹבְּלוּס	ו/אריסטובלוס	HC/Np	-	s	und Aristobulos	-
+82b:16.22	מְשַׁלְשְׁלִים	שלשל	HVprmpa	-	p	sie ließen hinab	-
+82b:17.19	שִׁילְשְׁלוּ	שלשל	HVpp3cp	-	p	sie ließen hinab	Vergleichsangabe aus Maʾagarim 33098 mit שׁלשׁל HVpp.
+82b:17.20	דִּינָרִין	דינר	HNcmpa	-	o	Dinare	Im Korb wurden Münzen hinuntergelassen.
+82b:18.28	סוֹכֵר	סוכר	HNp	-	N	Socher	-
+83a:1.23	פָּרְסִי	פרסי	HAamsa	-	a	persisch	Vergleichsangabe aus Maʾagarim 26682 mit פרסי HNcmsa.
+83a:4.32	וּמַתִּירוֹ	ו/נתר	HC/Vhrmsa/Sp3ms	-	p	und er bindet ihn los	-
+83a:7.5	בֵּירֵי	בירי	ANp	-	R	aus Biri	-
+83a:8.14	תִּיסְתְּפַי	ספי	AVii2fs	-	p	du sollst dich fürchten	Mit לא als Beruhigung der Frau. Die Grundform bleibt unsicher.
+83a:8.15	מִינֵּיהּ	מן	AR/Sp3ms	-	b	vor ihm	Die Frau soll sich vor dem Hund nicht fürchten.
+83a:8.20	שְׁקִילָה	שקל	AVqsfsa	-	p	zurückgenommen sei	Auf טיבותיך bezogen. Die Frau weist den Trost zurück.
+83a:9.20	מֵישָׁט	שוט	AVqc	-	I	was das Umherfliegen betrifft	-
+83a:9.21	שָׁיְיטִי	שוט	AVqrmpa	-	p	sie fliegen umher	-
+83a:10.1	וּמֵישָׁט	ו/שוט	AC/Vqc	-	I	und das Umherfliegen	-
+83a:11.8	בִּדְגוֹי	ב/ד/גוי	AR/Tr/Ncmsa	-	b	bei dem eines Nichtjuden	-
+83a:11.11	בִּדְהֶפְקֵר	ב/ד/הפקר	AR/Tr/Ncmsa	-	b	bei einem herrenlosen	-
+83b:15.3	נְיזָקִין	נזק	HNcmpa	-	o	Schäden	-
+83b:15.4	מִנְּיזָקִין	מ/נזק	HR/Ncmpa	-	b	aus Schäden	-
+83b:15.7	נְיזָקִין	נזק	HNcmpa	-	o	Schäden	-
+83b:17.24	מָמוֹן	ממון	HNcmsa	-	o	Geld	Objekt des Einziehens.
+83b:17.25	וְתִקְטְלֵיהּ	ו/קטל	AC/Vqi2ms/Sp3ms	-	p	und du tötest ihn	-
+83b:17.27	מִ״כְּדֵי	מ/כ/די	HR/R/Ncmsc	-	q	aus „entsprechend dem Maß“	-
+83b:17.28	רִשְׁעָתוֹ״	רשעה	HNcfsc/Sp3ms	-	g	seiner Schuld	Im Schriftzitat geht es um das Strafmaß. Die Bava Kamma-Liste nennt „Bosheit“.
+83b:19.5	תִקְּחוּ	לקח	HVqi2mp	-	p	ihr sollt annehmen	Verbot mit לא.
 83b:19.22	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-85a:8.20	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-85a:8.32	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-85a:9.13	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-85b:9.8	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-85b:10.8	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-85b:10.22	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-85b:11.6	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-85b:11.18	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+83b:22.6	שְׁקַיל	שקל	AVqp3ms	-	p	er nahm	-
+84a:1.23	שְׁקַיל	שקל	AVqp3ms	-	p	er nahm	-
+84a:1.33	שְׁקַיל	שקל	AVqp3ms	-	p	er nahm	-
+84a:2.22	סוֹמֵא	סומא	HAamsa	-	s	ein Blinder	Erstes Glied des Beispiels, gefolgt vom gleichlautenden Verb.
+84a:2.23	וְסִימֵּא	ו/סמא	HC/Vpp3ms	-	p	und er blendete einen anderen	Das Verb folgt auf das gleichlautende Adjektiv סומא. Die Bava Kamma-Liste nennt „blenden“.
+84a:2.24	קִיטֵּעַ	קיטע	HAamsa	-	s	einer, dem eine Gliedmaße fehlt	Das folgende Verb benennt die Handlung gegenüber einem anderen. Die Bava Kamma-Liste nennt „verstümmelt“.
+84a:2.25	וְקִיטַּע	ו/קטע	HC/Vpp3ms	-	p	und er trennte einem anderen eine Gliedmaße ab	Aktives Piel parallel zu וסימא und וחיגר.
+84a:2.26	חִיגֵּר	חיגר	HAamsa	-	s	ein Lahmer	Adjektiv vor dem gleichlautenden Verb וחיגר. Die Bava Kamma-Liste nennt „Lahmer“.
+84a:2.27	וְחִיגֵּר	ו/חגר	HC/Vpp3ms	-	p	und er machte einen anderen lahm	Nach dem Adjektiv חיגר steht das gleichlautende Verb.
+84a:9.33	דְּעַוַּיר	ד/עור	ATr/Vpp3ms	-	p	wenn er blendet	-
+84a:10.4	מֵימָד	אמד	AVqc	-	I	durch Einschätzung	-
+84a:10.24	רוּחֵיהּ	רוח	ANcfsc/Sp3ms	-	s	sein Lebensgeist	-
+84a:12.21	לְמִתַּבי	ל/יהב	AR/Vqc	-	I	zu geben	-
+84a:13.22	אָסְיָיא	אסיא	ANcmsd	-	o	einen Arzt	-
+84a:13.26	אָסְיָיא	אסיא	ANcmsd	-	o	einen Arzt	-
+84a:21.15	שׁוּמוּ	שום	AVqv2mp	-	p	schätzt	-
+84a:21.45	שׁוּמוּ	שום	AVqv2mp	-	p	schätzt	-
+84a:21.47	נִזְקֵיהּ	נזקא	ANcmsc/Sp3ms	-	o	seinen Schaden	-
+84a:21.51	לְמִשְׁיְימֵיהּ	ל/שום	AR/Vqc/Sp3ms	-	I	ihn zu schätzen	-
+84a:21.55	שַׁיְימוּהּו	שום	AVqv2mp/Sp3ms	-	p	schätzt ihn	-
+84a:22.22	לֵיהּ	ל	AR/Sp3ms	-	o	ihn	Der Sprecher will ihn aus eigener Tasche abfinden. Die Bava Kamma-Liste nennt „ihm“.
+84a:22.23	מִדִּידִי	מן/דיד	AR/R/Sp1cs	-	b	aus meinem eigenen Vermögen	-
+84a:23.12	שַׁיְימוּהּו	שום	AVqv2mp/Sp3ms	-	p	schätzt ihn	-
+84b:8.13	אַגְבִּי	גבי	AVap3ms	-	p	er ließ eintreiben	-
+84b:8.34	מַגְבֵּית	גבי	AVarmsa	2ms	p	du lässt eintreiben	-
+84b:11.14	וְאַיְּיתוּהּ	ו/אתי	AC/Vap3mp/Sp3ms	-	p	und sie brachten es	-
+84b:12.17	וְיַיעֲדוּהּ	ו/יעד	AC/Vpp3mp/Sp3ms	-	p	und sie stuften es als gefährlich ein	-
+84b:14.2	כְּווֹאוֹ	כוה	HVqp3ms/Sp3ms	-	p	er verbrannte ihn	-
+84b:15.16	דִּכְוִיָּה	ד/כוויה	HTr/Ncfsa	-	s	dass eine Brandverletzung	Vergleichsangabe aus Maʾagarim 308716 mit ד/כויה ATr/Ncfsa.
+84b:16.14	דִּכְוִיָּה	ד/כוויה	HTr/Ncfsa	-	s	dass eine Brandverletzung	Vergleichsangabe aus Maʾagarim 308716 mit ד/כויה ATr/Ncfsa.
+84b:17.24	דִּכְוִיָּה	ד/כוויה	HTr/Ncfsa	-	s	dass eine Brandverletzung	-
+84b:18.18	דִּכְוִיָּה	ד/כוויה	HTr/Ncfsa	-	s	dass eine Brandverletzung	Vergleichsangabe aus Maʾagarim 308716 mit ד/כויה ATr/Ncfsa.
+84b:18.26	וְאַמַּסְּקָנָא	ו/על/מסקנא	AC/R/Ncfsd	-	b	und auf das Ergebnis	-
+85a:4.25	בְּשׁוּפְטָנֵי	ב/שופטנא	AR/Ncmpa	-	b	mit Narren	-
+85a:4.30	הַקְּטוּעָה	ה/קטע	HTd/Vqsfsa	-	a	die abgetrennte	-
+85a:4.32	הַקְּטוּעָה	ה/קטע	HTd/Vqsfsa	-	a	die abgetrennte	-
+85a:8.1	רִפּוּי	ריפוי	HNcmsa	-	Thema	Heilungskosten	-
+85a:8.20	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	דמי שבתו bezeichnet die Entschädigung für den Verdienstausfall infolge der Verletzung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+85a:8.32	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Bei einer anderen Ursache entfällt nach dieser Auffassung der Ersatz für den Verdienstausfall. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+85a:9.13	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Rabbi Jehuda verneint hier die Pflicht zum Ersatz des Verdienstausfalls trotz der Pflicht zur Behandlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+85a:13.32	לְרִיפּוּי	ל/ריפוי	HR/Ncmsa	-	b	mit den Heilungskosten	-
+85a:19.39	נָאתָא	נאתא	ANcfsd	-	y	eine Wundnarbe	Nach Jastrow zu נאתא.
+85a:19.40	כְּרִיכְתָּא	כריך	AAafsd	-	a	schorfig	Jastrow zu כריכתא nennt auch flechtenartigen Belag.
+85a:20.4	אָסְיָיךְ	אסיא	ANcmsc/Sp2ms	-	y	dein Arzt	-
+85a:20.11	אָרְבָא״	ארבא	ANcmsd	-	a	auf der Lauer	-
+85a:20.17	דְּמַגָּן	ד/מגן	ATr/D	-	a	der umsonst behandelt	-
+85a:20.18	בְּמַגָּן	ב/מגן	AR/D	-	d	unentgeltlich	Eingeklammerte Alternative zu דמגן.
+85a:20.22	דְּמַגָּן	ד/מגן	ATr/D	-	a	der umsonst behandelt	-
+85a:20.23	בְּמַגָּן	ב/מגן	AR/D	-	d	unentgeltlich	Eingeklammerte Alternative zu דמגן.
+85a:20.24	מַגָּן	מגן	AD	-	e	nichts	-
+85a:21.12	עָוַירא״	עויר	AAafsd	-	a	blind	-
+85a:22.23	מִקָּץ״	קצץ	AVqc	-	I	als festen Betrag	-
+85b:6.4	כְּווֹאוֹ	כוה	HVqp3ms/Sp3ms	-	p	er verbrannte ihn	-
+85b:6.10	צִפּוֹרְנוֹ	ציפורן	HNcfsc/Sp3ms	-	B	seinem Fingernagel	Vergleichsangabe aus Maʾagarim 28012 mit צִפֹּרֶן.
+85b:6.25	וְאַחְוְורֵיהּ	ו/חור	AC/Vap3ms/Sp3ms	-	p	und er ließ es erbleichen	-
+85b:6.31	לְאַנְקוֹטֵיהּ	ל/נקט	AR/Vac/Sp3ms	-	I	um es wieder annehmen zu lassen	Gemeint ist die ursprüngliche Hautfarbe.
+85b:6.32	גַּוְונָא	גוונא	ANcmsd	-	o	die Farbe	Gemeint ist die Hautfarbe. Die Bava Kamma-Liste nennt „Art und Weise“.
+85b:7.3	בְּאִינְדְּרוֹנָא	ב/אינדרונא	AR/Ncmsd	-	R	in einem Zimmer	-
+85b:9.8	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Entschädigung für den Verlust der Hand wurde bereits gezahlt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+85b:9.10	וּדְמֵי	ו/דמים	HC/Ncmpc	-	o	und die Entschädigung für	Parallel zu דמי ידו geht es hier um die Entschädigung für den Fuß. Die Bava Kamma-Liste nennt „Blut“.
+85b:10.8	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Entschädigung für den Verlust der Hand wird getrennt vom Verdienstausfall berechnet. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+85b:10.22	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	דמי רגלו bezeichnet den Ersatz für die Verletzung des Beins. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+85b:11.6	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Entschädigt wird hier der Verlust des Augenlichts auf einem Auge. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+85b:11.18	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Bei Ertaubung wird der volle Schätzwert des Verletzten angesetzt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 85b:12.32	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+85b:13.13	וְרִיפּוּי	ו/ריפוי	HC/Ncmsa	-	s	und Heilungskosten	-
 85b:13.25	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 85b:13.33	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 85b:14.10	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 85b:14.32	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-86a:7.34	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-86a:15.15	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-86a:15.29	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Verbindung mit קִרְעוֹ bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-92a:7.7	דְּמֵי	דמים	HNcmpc	-	c	Entschädigung für	Die Verbindung mit וְלָדוֹת bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-95a:1.15	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-95a:9.16	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-95a:9.18	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+85b:15.30	אַפְחֲתֵיהּ	פחת	AVap3ms/Sp3ms	-	p	er hat seinen Wert gemindert	-
+86a:3.24	טִיפְּתָא	טיפתא	ANcfsd	-	s	ein Tropfen	-
+86a:6.6	וְצָוַוחי	ו/צוח	AC/Vqrmpa	-	p	und sie verursachen ihm Schmerzen	Die Zuordnung der Pluralform zu den Hautveränderungen ist unsicher.
+86a:7.34	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Rava bemisst die Entschädigung nach dem täglichen Verdienstausfall. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+86a:8.23	וְיִלָּקַח	ו/לקח	HC/VNi3ms	-	p	und es soll gekauft werden	-
+86a:15.15	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Maßstab ist die Entschädigung für die Beschämung des Minderjährigen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+86a:15.29	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Maßstab ist die Entschädigung für die Beschämung des Sklaven. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+86a:17.7	דְּמִתְכַּוֵּון	ד/כוון	HTr/Vtrmsa	-	p	dass er es beabsichtigt	-
+86a:20.9	דְּמַיכְלְמוּ	ד/כלם	ATr/Varmpa	-	p	wenn man ihn beschämt	-
+86a:20.11	וּמִיכְּלַם	ו/כלם	AC/Virmsa	-	p	und er schämt sich	-
+86b:1.1	דְּמַיכְלְמוּ	ד/כלם	ATr/Varmpa	-	p	wenn man ihn beschämt	-
+86b:1.3	וּמִיכְּלַם	ו/כלם	AC/Virmsa	-	p	und er schämt sich	-
+86b:4.23	וּבַיְּישֵׁיהּ	ו/בייש	AC/Vpp3ms/Sp3ms	-	p	und er beschämte ihn	-
+86b:6.34	אוֹזְלֵיהּ	זלל	AVap3ms/Sp3ms	-	p	er würdigte ihn herab	-
+86b:9.18	דְּמַיכְלְמוּ	ד/כלם	ATr/Varmpa	-	p	wenn man ihn beschämt	-
+86b:9.20	וּמִיכְּלַם	ו/כלם	AC/Virmsa	-	p	und er schämt sich	-
+86b:9.23	דְּמַיכְלְמוּ	ד/כלם	ATr/Varmpa	-	p	wenn man ihn beschämt	-
+86b:9.25	וּמִיכְּלַם	ו/כלם	AC/Virmsa	-	p	und er schämt sich	-
+86b:13.19	דְּמַיכְלְמוּ	ד/כלם	ATr/Varmpa	-	p	wenn man ihn beschämt	-
+86b:13.21	וּמִיכְּלַם	ו/כלם	AC/Virmsa	-	p	und er schämt sich	-
+86b:14.20	דְּמַיכְלְמוּ	ד/כלם	ATr/Varmpa	-	p	wenn man ihn beschämt	-
+86b:14.22	וּמִיכְּלַם	ו/כלם	AC/Virmsa	-	p	und er schämt sich	-
+86b:14.24	דְּמַיכְלְמוּ	ד/כלם	ATr/Varmpa	-	p	wenn man ihn beschämt	-
+86b:14.27	מִיכְּלַם	כלם	AVirmsa	-	p	er schämt sich	-
+86b:16.6	עֵינֶךָ״	עין	HNcfsc/Sp2ms	-	q	dein Auge	-
+86b:16.7	עֵינֶךָ״	עין	HNcfsc/Sp2ms	-	q	dein Auge	-
+87a:3.18	עָבֵדְינָא	עבד	AVqrmsa	1cs	p	ich veranstalte	-
+87a:3.25	מִפַּקַּדְנָא	פקד	AVPrmsa	1cs	p	ich bin verpflichtet	-
+87a:3.27	עָבֵדְינָא	עבד	AVqrmsa	1cs	p	ich erfülle	-
+87a:4.30	מִפַּקַּדְינָא	פקד	AVPrmsa	1cs	p	ich bin verpflichtet	-
+87a:13.17	אַפְחֲתַהּ	פחת	AVap3ms/Sp3fs	-	p	er minderte ihren Wert	-
+87a:13.40	מִ	חבל	AVqc	-	I	zu verletzen	Anlaut des durch die Klammer getrennten מִ(ת)חְבַּל. Die Lesung ohne ת entspricht dem aktiven Sinn des Satzes.
+87b:2.12	סְגוּלָּה	סגולה	HNcfsa	-	o	eine Vermögensanlage	-
+87b:4.5	כְּשֶׁסְּמוּכִים	כ/ש/סמך	HR/Tr/Vqsmpa	-	b	wenn sie unterhalten werden	-
+87b:6.24	סְחַר	סחר	AVqv2ms	-	p	zieh umher und bettle	-
+87b:12.4	קַפְדָנָא	קפדנא	AAamsd	-	a	streng	-
+87b:12.20	קַפְדָנָא	קפדנא	AAamsd	-	a	streng	-
+88a:1.1	דְּאַפְחֲתַהּ	ד/פחת	ATr/Vap3ms/Sp3fs	-	p	dass er ihren Wert minderte	-
+88a:1.6	אַפְחֲתַהּ	פחת	AVap3ms/Sp3fs	-	p	er minderte ihren Wert	-
+88a:2.8	וְאַפְחֲתַהּ	ו/פחת	AC/Vap3ms/Sp3fs	-	p	und er minderte ihren Wert	-
+88a:14.1	מָר	מר	ANp	-	S	Mar	-
+88a:17.14	לְכִדְאָמְרִינַן	ל/כ/ד/אמר	AR/R/Tr/Vqrmpa	1cp	b	für das, was wir sagen	-
+88a:19.2	מִדִּכְתַב	מ/ד/כתב	AR/Tr/Vqp3ms	-	b	daraus, dass er schrieb	-
+88b:2.26	וְהָאָב	ו/ה/אב	HC/Td/Ncmsa	-	s	und der Vater	-
+88b:15.13	לְאַבְרוֹחִינְהוּ	ל/ברח	AR/Vac/Sp3mp	-	I	um sie zu entziehen	Das Suffix bezieht sich auf die Vermögenswerte.
+88b:15.20	לְאַבְרוֹחִינְהוּ	ל/ברח	AR/Vac/Sp3mp	-	I	um sie zu entziehen	Das Suffix bezieht sich auf die Vermögenswerte.
+89a:4.7	לְיָדַן	ל/יד	AR/Ncfsc/Sp1cp	-	b	in unsere Hand	-
+89a:4.24	אַפְסֵדְינִּךְ	פסד	AVap1cp/Sp2fs	-	p	wir haben dich geschädigt	-
+89a:4.27	מְזַבְּנַתְּ	זבן	AVprfsa	2fs	p	du würdest verkaufen	-
+89a:8.1	וּתְזַבֵּין	ו/זבן	AC/Vpi3fs	-	p	und sie soll verkaufen	-
+89a:8.2	כְּתוּבְּתַהּ	כתובה	HNcfsc/Sp3fs	-	o	ihre Ketubba	Die Frau soll ihre Forderung verkaufen. Die Bava Kamma-Liste nennt „ihre Ketubba“.
+89a:11.4	דְּמִזְדַּבְּנִי	ד/זבן	ATr/VPrmpa	-	p	die verkauft werden	-
+89a:12.12	תִּמְחֲלַהּ	מחל	AVqi3fs/Sp3fs	-	p	sie wird sie erlassen	-
+89a:13.8	וְאַפְסְדִינֵּיהּ	ו/פסד	AC/Vap1cp/Sp3ms	-	p	und wir hätten ihn geschädigt	Gemeint ist der Käufer. Die gesamte Wendung steht in Klammern.
+89a:13.13	אַפְסְדִינְהוּ	פסד	AVap1cp/Sp3mp	-	p	wir schädigen sie	Die überlieferte Pluralendung passt nur bedingt zum einzelnen Käufer.
+89a:14.4	תְּזַבְּנַיהּ	זבן	AVpi3fs/Sp3ms	-	p	sie soll ihn verkaufen	Das Suffix verweist wohl auf den zuvor genannten Kaufgegenstand.
+89b:2.12	תְּזַבְּנִינַּהּ	זבן	AVpi3fs/Sp3fs	-	p	sie soll sie verkaufen	-
+89b:2.15	לְבַעְלַהּ	ל/בעל	AR/Ncmsc/Sp3fs	-	i	ihrem Mann	-
+89b:2.16	בְּטוֹבַת	ב/טובה	HR/Ncfsc	-	b	zum Gegenwert	בטובת הנאה bezeichnet hier den erzielbaren Preis der bedingten Forderung. Die Bava Kamma-Liste nennt „beim Vorteil“.
+89b:6.10	תְּזַבְּנַהּ	זבן	AVpi3fs/Sp3fs	-	p	sie soll sie verkaufen	-
+89b:7.3	נְפִישָׁא	נפיש	AAafsa	-	y	größer	-
+89b:7.4	כְּתוּבְּתַהּ	כתובה	HNcfsc/Sp3fs	-	s	ihre Ketubba	Verglichen wird die Höhe der Forderung. Die Bava Kamma-Liste nennt „ihre Ketubba“.
+89b:8.18	דְּמַפְסְדָא	ד/פסד	ATr/Varfsa	-	p	dass sie verliert	-
+90a:1.4	מַפְקִיעִים	פקע	HVhrmpa	-	p	sie lösen heraus	-
+90b:8.14	דַּחֲזֵיתָךְ	ד/חזי	ATr/Vqp1cs/Sp2ms	-	p	der ich dich sah	-
+90b:11.10	מֶעְבַּד	עבד	AVqc	-	I	zu vollziehen	-
+90b:14.23	פְּרָט	פרט	HR	-	r	ausgenommen	Leitet den Ausnahmefall mit ל ein.
+90b:14.24	לְשֶׁיָּצְתָה	ל/ש/יצא	HR/Tr/Vqp3fs	-	b	für den Fall, dass sie entglitt	-
+90b:17.7	לָעֵדִים	ל/ה/עד	HR/Td/Ncmpa	-	i	den Zeugen	-
+90b:18.1	פְּרָט	פרט	HR	-	r	ausgenommen	Leitet den Ausnahmefall mit ל ein.
+90b:18.2	לִכְשֶׁיָּצְתָה	ל/כ/ש/יצא	HR/R/Tr/Vqp3fs	-	b	für den Fall, dass er entglitt	-
+91a:1.18	מְעַנֵּינַן	עני	AVprmpa	1cp	p	wir verzögern	-
+91a:3.5	דָּנוּהוּ	דין	HVqp3cp/Sp3ms	-	p	sie richteten über ihn	-
+91a:4.9	נְדַיְינֵיהּ	דין	AVpi1cp/Sp3ms	-	p	wir wollen über ihn richten	-
+91a:4.13	וְנִשְׁתַּלַּם	ו/שלם	AC/VPi3ms	-	p	und er soll Ersatz erhalten	-
+91a:4.16	נְדַיְינֵיהּ	דין	AVpi1cp/Sp3ms	-	p	wir wollen über ihn richten	-
+91a:10.29	דְּמִיתַּזְקָה	ד/נזק	ATr/Virfsa	-	p	dass sie geschädigt wird	-
+91a:10.30	בֵּיהּ	ב	AR/Sp3ms	-	b	dadurch	Gefragt wird nach der Eignung des Gegenstandes zur Schädigung. Die Bava Kamma-Liste nennt „in ihm“.
+91a:11.6	וְסִימְּאוֹ	ו/סמא	HC/Vpp3ms/Sp3ms	-	p	und er blendete ihn	-
+91a:11.34	מִינַּה	מן	AR/Sp3fs	-	b	daraus	-
+91a:12.5	דְּאַבְעֵית	ד/בעת	ATr/Vap3ms	-	p	dass er erschreckte	Mit נפשיה reflexiv gemeint.
+91a:13.16	מִתְנַוְנֶה	נוני	HVtrmsa	-	p	er wird immer schwächer	Nach Jastrow zu נוני bezeichnet die Verbindung mit הולך fortschreitenden Verfall.
+91a:13.23	שֶׁאֲמָדוּהוּ	ש/אמד	HTr/Vqp3cp/Sp3ms	-	p	dass sie ihn einschätzten	Vergleichsangabe aus Maʾagarim 1778 mit ש/אמד HTr/Vqp3cp.
+91a:14.17	מֵיהָא	מ/הא	AR/Pdxfs	-	b	von dieser	-
+91a:14.18	מַכָּה	מכה	HNcfsa	-	B	Verletzung	Bezug zu מהא in der Frage nach der Dauer der Krankheit.
+91b:4.5	לְהֹשִׁיבָם	ל/ישב	HR/Vhc/Sp3mp	-	I	um sie anzuhalten	-
+91b:5.4	בְּאִנְדְּרוֹנָא	ב/אינדרונא	AR/Ncmsd	-	R	in einem Zimmer	-
+91b:11.24	וְהִגֵּא	ו/הגא	AC/Ncmsd	-	B	und Dornengestrüpp	Eingeklammerte Lesung neben והגי.
+91b:13.2	נְטִיעוֹתָיו	נטיעה	HNcfpc/Sp3ms	-	o	seine Pflanzungen	-
+91b:14.3	אֶיסְמְיַיהּ	סמי	AVpi1cs/Sp3fs	-	p	soll ich sie streichen	-
+91b:14.7	תִּתַּרְגַּם	תרגם	AVPi3fs	-	p	sie soll ausgelegt werden	לא beantwortet die vorherige Frage und verneint dieses Verb nicht.
+91b:14.8	מַתְנִיתָךְ	מתניתא	ANcfsc/Sp2ms	-	s	deine Überlieferung	-
+91b:17.7	לְמִקְצְצֵיהּ	ל/קצץ	AR/Vqc/Sp3ms	-	I	ihn zu fällen	-
+91b:18.6	יִקְצְצֶ	קצץ	HVqi3ms/Sp3ms	-	p	er soll ihn fällen	Mit לא verneint. Der Schluss נו ist abgetrennt.
+91b:19.6	שִׁיבְחַת	שבחת	ANp	-	s	Schivchat	-
+91b:21.3	שֶׁסּוֹפֵ	ש/סוף	HTr/Ncmsc/Sp1cp	-	s	dass wir letztlich	Die abgetrennte Endung נו steht hier für die erste Person Plural.
+92a:2.28	מִקּוֹרַיְיהוּ	מ/קורא	AR/Ncmpc/Sp3mp	-	b	von ihren Palmherzen	-
+92a:3.4	תָּאלֵי	תאלא	ANcmpa	-	o	junge Palmen	-
+92a:7.7	דְּמֵי	דמים	HNcmpc	-	c	Entschädigung für	Die genannten Beträge entschädigen für die Beschämung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+92a:20.4	מִיכְּפַל	כפל	AVirmsa	-	p	er befasste sich damit	Die genaue Bedeutung der emphatischen Wendung איכפולי מיכפל ist unsicher.
+92b:2.23	רָהוֹטֵי	רהוטא	ANcmpa	-	s	Läufer	-
+92b:2.32	יִרְעָבוּ	רעב	HVqi3mp	-	p	sie hungern	-
+92b:5.16	לְגַבָּיךְ	ל/גב	AR/Ncmsc/Sp2ms	-	R	auf deinen Rücken	-
+92b:5.28	וְאָנָה	ו/אנה	HC/D	-	f	und wohin	-
+92b:6.13	גְּנָאָה	גנאי	AAafsa	-	a	beschämend	-
+92b:7.17	מְטַיְּיפִי	טיף	AVprmpa	-	p	sie schauen umher	Im Sprichwort von den Augen der Gans.
+92b:8.14	מַטְיוּהּ	מטי	AVqp3mp/Sp3ms	-	p	sie trafen ihn	Bezug auf den Zahn im Sprichwort.
+92b:10.15	לְשָׁקְיֵיהּ	ל/שקיא	AR/Ncmsc/Sp3ms	-	i	seinem Mundschenk	-
+92b:12.18	דִשְׁרָכֵי	ד/שרכא	ATr/Ncmpa	-	g	von kümmerlichen Bäumen	Nach Jastrow zu שרכא schließt sich die schlechte Palme ihresgleichen an.
+92b:14.15	עֲנָךְ	עני	AVqp3ms/Sp2ms	-	p	er antwortete dir	-
+92b:15.16	תִּשְׁדֵּי	שדי	AVqi2ms	-	p	du sollst werfen	-
+92b:15.17	בֵּיהּ	ב	AR/Sp3ms	-	R	hinein	Gemeint ist der Brunnen im Sprichwort. Die Bava Kamma-Liste nennt „in ihm“.
+92b:16.15	דָּלֵינָא	דלי	AVqrmsa	1cs	p	ich hebe mit an	Das Sprichwort handelt vom gemeinsamen Tragen einer Last.
+92b:16.19	דָּלֵינָא	דלי	AVqrmsa	1cs	p	ich hebe mit an	Das Sprichwort handelt vom gemeinsamen Tragen einer Last.
+92b:17.17	דְּקַשִּׁישְׁנָא	ד/קשיש	ATr/Aamsa	1cs	y	da ich alt bin	-
+93a:4.9	הַנִּצְעָק	ה/צעק	HTd/VNrmsa	-	B	dem Beschuldigten	-
+93a:4.16	הַנִּצְעָק	ה/צעק	HTd/VNrmsa	-	s	der Beschuldigte	-
+93a:4.23	הַנִּצְעָק	ה/צעק	HTd/VNrmsa	-	B	dem Beschuldigten	-
+93a:5.27	וְכִסִּית	ו/כסה	HC/Vpp2fs	-	p	und du hast verborgen	-
+93a:5.33	וְגָרַמְתְּ	ו/גרם	HC/Vqp2fs	-	p	und du hast verursacht	-
+93a:5.42	כְּסוּיֵי	כסה	HVqsmpc	-	a	mit verhüllten	-
+93a:6.8	הַנִּרְדָּפִין	ה/רדף	HTd/VNrmpa	-	B	den Verfolgten	-
+93a:6.11	הָרוֹדְפִין	ה/רדף	HTd/Vqrmpa	-	B	den Verfolgern	-
+93a:6.14	נִרְדׇּף	רדף	HVNrmsa	-	s	ein Verfolgter	-
+93a:9.10	פְּצָעֵנִי	פצע	HVqv2ms/Sp1cs	-	p	verwunde mich	-
+93a:12.7	כְּ״לָאו״	כ/לאו	HR/Tn	-	Vergleich	wie ein Nein	-
+93a:12.11	כְּ״הֵן״	כ/הן	HR/Ta	-	Vergleich	wie ein Ja	-
+93a:13.5	פְּצָעֵנִי״	פצע	HVqv2ms/Sp1cs	-	p	verwunde mich	-
+93a:13.16	כְּ״לָאו״	כ/לאו	HR/Tn	-	Vergleich	wie ein Nein	-
+93a:13.19	כְּסוּתִי״	כסות	HNcfsc/Sp1cs	-	o	mein Gewand	-
+93a:13.29	כְּ״הֵן״	כ/הן	HR/Ta	-	Vergleich	wie ein Ja	-
+93a:18.6	אַפְקְדַהּ	פקד	AVap3ms/Sp3fs	-	p	er hinterlegte sie	-
+93a:19.5	מִיקָּץ	קצץ	AVqc	-	I	fest bestimmt	-
+93b:4.7	שִׁיפָּן	שפי	HVpp3ms/Sp3mp	-	p	er glättete sie	-
+93b:4.13	לִיבְּנָן	לבן	HVpp3ms/Sp3mp	-	p	er bleichte sie	-
+93b:5.4	וְשִׁיפָּן	ו/שפי	HC/Vpp3ms/Sp3mp	-	p	und er glättete sie	Vergleichsangabe aus Maʾagarim 33615 mit ו/שפי HC/Vpp3ms.
+93b:5.6	וְסִיתְּתָן	ו/סתת	HC/Vpp3ms/Sp3fp	-	p	und er behaute sie	Vergleichsangabe aus Maʾagarim 22834 mit סתת HVpp.
+93b:5.8	וְלִיבְּנָן	ו/לבן	HC/Vpp3ms/Sp3mp	-	p	und er bleichte sie	Eingeklammerte Pluralform neben וליבנו mit Singularsuffix zu צמר.
+93b:5.11	וְנִקָּהוּ	ו/נקה	HC/Vpp3ms/Sp3ms	-	p	und er reinigte ihn	Vergleichsangabe aus Maʾagarim 20873 mit ו/נקי HC/Vpp3cp.
+93b:7.11	לִבְרִיָּיתֵיהּ	ל/ברייתא	AR/Ncfsc/Sp3ms	-	b	in seinen ursprünglichen Zustand	-
+93b:7.24	לִבְרִיָּיתֵיהּ	ל/ברייתא	AR/Ncfsc/Sp3ms	-	b	in seinen ursprünglichen Zustand	-
+93b:9.13	בּוּכָאנֵי	בוכנא	ANcmpa	-	y	Stößel	-
+93b:9.15	שִׁיפָּן	שפי	HVpp3ms/Sp3mp	-	p	er glättete sie	Vergleichsangabe aus Maʾagarim 33615 mit שפי HVpp3ms.
+93b:9.19	נַמְטֵי	נמטא	ANcmpa	-	y	Filze	-
+93b:11.12	טְווֹאוֹ	טוה	HVqp3ms/Sp3ms	-	p	er spann ihn	-
+93b:13.7	דְּחַוְּורֵיהּ	ד/חור	ATr/Vpp3ms/Sp3ms	-	p	dass er ihn weiß machte	-
+93b:13.8	חַוּוֹרֵי	חור	AVpc	-	I	durch Weißwaschen	-
+93b:13.11	כַּבְרוֹיֵי	כבר	AVpc	-	I	durch Schwefeln	Nach Jastrow zu כבר dient der Schwefel dem Bleichen der Wolle.
+93b:14.20	וּטְווֹאוֹ	ו/טוה	HC/Vqp3ms/Sp3ms	-	p	und er spann ihn	-
+94a:1.1	דְּמֵאַסְפּוֹרַק	ד/מ/אספורק	ATr/R/Np	-	R	der aus Asporak stammt	-
+94a:2.11	וַלְדוֹתֵיהֶם	ולד	HNcmpc/Sp3mp	-	s	ihre Jungen	-
+94a:2.22	וַלְדוֹתֵיהֶם	ולד	HNcmpc/Sp3mp	-	s	ihre Jungen	-
+94a:5.30	נִאֵץ	נאץ	HVpp3ms	-	p	er lästerte	-
+94a:9.17	הָעוֹמָרִים	ה/עומר	HTd/Ncmpa	-	B	den Garben	-
+94a:9.21	הָעוֹמָרִים	ה/עומר	HTd/Ncmpa	-	B	den Garben	-
+94a:11.6	אִיכְּפוּל	כפל	AVip3mp	-	p	sie bemühten sich	-
+94b:2.12	הַנִּשְׁתַּנֵּית	ה/שנה	HTd/VDrfsa	-	a	die sich verändert hat	-
+94b:9.6	אֶקְרֵי	קרא	AVqi1cs	-	v	ich will lesen	-
+95a:1.15	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	אבנט wird hier als Gegenwert des Gürtels verstanden. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+95a:2.33	כִּדְלֵיתַהּ	כ/ד/לית	AR/Tr/Tn/Sp3fs	-	Vergleich	als wäre sie nicht da	-
+95a:9.16	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Nach Rabbi Meir muss der Färber den Wert der Wolle ersetzen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+95a:9.18	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Der Wert der Wolle selbst wird als geschuldeter Betrag bestätigt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 95a:9.21	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-95a:9.34	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-95b:3.16	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-95b:3.18	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-95b:3.21	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-95b:4.7	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+95a:9.34	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Gefragt wird, ob zum Wert der Wolle auch der Wertzuwachs hinzukommen müsste. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+95a:9.38	לְמִיתַּב	ל/יהב	AR/Vqc	-	I	zu geben	-
+95a:11.7	מִדְּאָפֵיךְ	מ/ד/הפך	AR/Tr/Vqrmsa	-	b	daraus, dass er umkehrt	-
+95b:2.19	וּשְׁבָחַהּ	ו/שבח	AC/Ncmsc/Sp3fs	-	o	und ihren Mehrwert	-
+95b:3.16	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Der Färber schuldet nach Rabbi Meir den Gegenwert der Wolle. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+95b:3.18	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Der Wert der Wolle selbst wird als geschuldeter Betrag bestätigt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+95b:3.21	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Hier wird die Zahlung des Wollwerts einschließlich des Wertzuwachses verneint. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+95b:4.7	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Erörtert wird, ob bei einem Versehen zum Wollwert noch der Wertzuwachs hinzukäme. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+95b:6.12	דְּנִגְזָל	ד/גזל	HTr/VNrmsa	-	g	des Beraubten	-
+95b:9.9	דְּנִגְזָל	ד/גזל	HTr/VNrmsa	-	g	des Beraubten	-
+95b:13.1	וּפְשַׁטְנָא	ו/פשט	AC/Vqp1cp	-	p	und wir klärten	-
+96a:2.38	מְסַלֵּיקְנָא	סלק	AVprmsa	1cs	p	ich würde ablösen	-
+96a:2.45	גְּרִיוָא	גריוא	ANcmsd	-	o	eine Griva	Hier ein Flächenmaß für Land.
+96a:2.48	שְׁבָחַאי	שבחא	ANcmsc/Sp1cs	-	g	meines Wertzuwachses	-
+96a:7.4	דְּגַזְלַ	ד/גזל	ATr/Vqp3ms/Sp3fs	-	p	dass er sie raubte	Das Suffix ה steht abgetrennt.
+96a:8.13	דְּשַׁדְיֵאּ	ד/שדי	ATr/Vqp3ms/Sp3ms	-	p	dass er sie versetzte	Das ungewöhnliche Schlusszeichen bezeichnet wohl das Objekt, die Palme.
+96a:9.13	קְצוּצְיָיתָא	קציצתא	ANcfpa	-	y	Bretter	-
+96a:10.8	הוּצֵי	הוצא	ANcmpa	-	y	Palmblätter	-
+96a:10.14	הוּצֵי״	הוצא	ANcmpa	-	q	Palmblätter	-
+96a:10.15	הוּצֵי	הוצא	ANcmpa	-	o	Palmblätter	-
+96a:10.20	הוּצֵי״	הוצא	ANcmpa	-	q	Palmblätter	-
+96a:10.25	שַׁרְשׁוּרָא	שרשורא	ANcmsd	-	y	ein Seil	Nach Jastrow zu שישורא aus Palmfasern geflochten.
+96b:3.19	לְבֵינְתָּא	לבינתא	ANcfsd	-	Thema	ein Ziegel	Der Ziegel wird wieder zu Erde verarbeitet.
+96b:3.20	וְעַבְדַיהּ	ו/עבד	AC/Vqp3ms/Sp3fs	-	p	und er machte sie zu	-
+96b:5.1	שְׁחִימֵי	שחימ	AAampa	-	o	geschwärzte	-
+96b:5.8	שְׁחִימֵי	שחימ	AAampa	-	y	geschwärzt	-
+96b:5.18	שִׁיחְמַיְיהוּ	שיחמא	ANcmsc/Sp3mp	-	s	ihre Schwärzung	-
+96b:7.4	פַּדָּנָא	פדנא	ANcmsd	-	o	ein Gespann	-
+96b:7.5	דְּתוֹרֵי	ד/תורא	ATr/Ncmpa	-	g	von Rindern	-
+96b:7.24	שׁוּמוּ	שום	AVqv2mp	-	p	schätzt	-
+96b:8.5	אַשְׁבֻּח	שבח	AVap3mp	-	p	sie brachten den Ertrag	-
+96b:8.12	נְשַׁיְּימוּ	שום	AVpi3mp	-	p	sie sollen schätzen	-
+96b:8.24	בְּעֵינַאּ	ב/עין	AR/Ncfsc/Sp3fs	-	d	in unveränderter Gestalt	-
+96b:9.28	דְּאֶיקְנְסֵיהּ	ד/קנס	ATr/Vqi1cs/Sp3ms	-	p	dass ich ihn bestrafe	-
+96b:13.20	הָדְרָ	הדר	AVqrfsa	-	p	sie kehrt zurück	Die Endung א von הדרא ist als eigene Position abgetrennt.
+96b:16.9	נֵיפוֹךְ	הפך	AVqi1cp	-	p	wir wollen umkehren	-
+96b:16.18	אַתְנוּיָהּ	תני	AVap3mp/Sp3fs	-	p	sie überlieferten sie	Die Gliederung der Form אתנויהּ ist unsicher.
+96b:21.13	וְתָנֵיתוּ	ו/תני	AC/Vqp2mp	-	v	und ihr lehrtet	-
+97a:4.14	לִיסְתְּרֵי	סרי	AVii3ms	-	p	er soll auf Abwege geraten	Mit דלא verneint. Nach Jastrow zu סרי ist die Folge von Untätigkeit gemeint.
+97a:4.15	עַבְדֵּיהּ	עבדא	ANcmsc/Sp3ms	-	s	sein Sklave	Subjekt von ליסתרי.
+97a:5.43	דָּארוּ	דארו	ANp	-	n	Daru	Name des Sklaven Rav Nachmans nach Jastrow zu דארו.
+97a:5.44	עַבְדֵּיהּ	עבדא	ANcmsc/Sp3ms	-	A	sein Sklave	Apposition zum Namen Daru.
+97a:5.50	מֶעְבָּד	עבד	AVqc	-	I	arbeiten	-
+97a:6.28	לִיסְתְּרֵי	סרי	AVii3ms	-	p	er soll auf Abwege geraten	Mit דלא verneint. Nach Jastrow zu סרי ist die Folge von Untätigkeit gemeint.
+97a:6.29	עַבְדֵּיהּ	עבדא	ANcmsc/Sp3ms	-	s	sein Sklave	Subjekt von ליסתרי.
+97a:15.6	הֶיזֵּיקַהּ	היזק	HNcmsc/Sp3fs	-	s	ihr Schaden	-
+97a:15.9	הֶיזֵּיקַהּ	היזק	HNcmsc/Sp3fs	-	s	ihr Schaden	-
+97b:2.15	כּוֹזְבִיּוֹת	כוזבי	HAafpa	-	a	aus der Zeit Bar Kosivas	Vergleichsangabe aus Maʾagarim 14419 mit כזבי HNcfpa.
+97b:4.5	כְּשֶׁמַּלְכִיּוֹת	כ/ש/מלכות	HR/Tr/Ncfpa	-	s	wenn die Reiche	-
+97b:4.21	בָּחֲשִׁי	בחש	AVqrmpa	-	p	sie durchsuchen	-
+97b:9.34	תְּרִטָיא	תרטא	ANcmsd	-	B	eine flache Steinscheibe	Jastrow zu תרטא nennt תרטיא als Variante im Größenvergleich der Münze.
+97b:10.3	זָיְילִין	זול	AVqrmpa	-	p	sie werden billiger	-
+97b:10.13	מְנַכֵּינַן	נכה	AVprmpa	1cp	p	wir ziehen ab	-
+98a:1.6	מְנַכֵּינַן	נכה	AVprmpa	1cp	p	wir ziehen ab	-
+98a:2.19	דַּאֲגַרְדְּמִיס	ד/אגרדמיס	ATr/Ncmsa	-	g	des Marktaufsehers	Nach Jastrow zu אגרדמיס ein Amt. Vergleichsangabe aus Maʾagarim 446 mit אגורנומוס HNcmsa.
+98a:4.12	מָעוֹת	מעה	HNcfpa	-	s	Geldstücke	Mit היו לו wird der Besitz ausgedrückt.
+98a:4.13	בְּקַסְטְרָא	ב/קסטרא	HR/Ncmsa	-	R	in einer Festung	Auch als Ortsname denkbar.
+98a:5.19	וְטַרְשֵׁיהּ	ו/טרש	AC/Vpp3ms/Sp3ms	-	p	und er prägte ihn flach	Das Münzbild wurde unkenntlich.
+98a:5.21	שַׁיְיפֵהּ	שוף	AVpp3ms/Sp3ms	-	p	er schliff ihn ab	-
+98a:5.22	בְּשׁוֹפִינָא	ב/שופינא	AR/Ncmsd	-	b	mit einer Feile	-
+98a:7.13	דְּטִפְּתָא	ד/טיפתא	ATr/Ncfsd	-	s	dass ein Tropfen	-
+98a:9.19	הֶיזֵּיקַהּ	היזק	HNcmsc/Sp3fs	-	s	ihr Schaden	-
+98a:9.21	צוֹרֵם	צרם	HVqrmsa	-	s	wer eine Kerbe schneidet	-
+98a:9.23	הֶיזֵּיקַהּ	היזק	HNcmsc/Sp3fs	-	s	ihr Schaden	-
+98a:10.5	צוֹרֵם	צרם	HVqrmsa	-	s	wer eine Kerbe schneidet	-
+98a:10.15	הֶיזֵּיקַהּ	היזק	HNcmsc/Sp3fs	-	s	ihr Schaden	-
 98b:5.9	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 98b:5.19	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-99a:1.5	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-99a:1.7	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-99a:1.10	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-99a:2.19	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-99a:4.5	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+98b:10.16	מַעְרֵיקְנָא	ערק	AVarmsa	1cs	p	ich hätte fortgeschafft	-
+98b:10.17	לֵיהּ	ל	AR/Sp3ms	-	o	es	Objekt des Wegbringens. Die Bava Kamma-Liste nennt „ihm“.
+98b:10.20	מְסַרְתֵּיהּ	מסר	AVqp2ms/Sp3ms	-	p	du hast es übergeben	-
+98b:14.18	שֶׁהִרְקִיבוּ	ש/רקב	HTr/Vhp3cp	-	p	dass sie verfaulten	-
+98b:14.21	שֶׁהִרְקִיבוּ	ש/רקב	HTr/Vhp3cp	-	p	dass sie verfaulten	-
+98b:16.13	לִנְעֹץ	ל/נעץ	HR/Vqc	-	I	einzuschlagen	Vergleichsangabe aus Maʾagarim 20593 mit נעץ HVqc.
+98b:20.4	דְּ״כֵיצַד״	ד/כיצד	HTr/D	-	q	dass er „wie“ sagt	-
+99a:1.1	וְהִקְדִּיחוֹ	ו/קדח	HC/Vhp3ms/Sp3ms	-	p	und er verbrannte ihn	-
+99a:1.2	יוֹרָה	יורה	HNcfsa	-	s	der Färbekessel	Der Kessel verbrannte die Wolle. Die Form והקדיחו ist maskulin. Die Bava Kamma-Liste nennt „Kessel“.
+99a:1.5	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Für die im Färbekessel verbrannte Wolle ist ihr Wert zu ersetzen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+99a:1.7	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Auslegung bestätigt den Ersatz des Wollwerts. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+99a:1.10	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Hier wird die Zahlung des Wollwerts einschließlich des Wertzuwachses verneint. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+99a:1.15	שֶׁהִקְדִּיחוֹ	ש/קדח	HTr/Vhp3ms/Sp3ms	-	p	dass er ihn verbrannte	-
+99a:2.7	שֶׁהִקְדִּיחוֹ	ש/קדח	HTr/Vhp3ms/Sp3ms	-	p	dass er ihn verbrannte	-
+99a:2.19	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Gefragt wird, ob bei späterem Verbrennen der Wolle auch der Wertzuwachs zu ersetzen wäre. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+99a:3.9	וְסַמָּנִין	ו/סמן	HC/Ncmpa	-	s	und Farbstoffe	Vergleichsangabe aus Maʾagarim 22172 mit סמן HNcmpa.
+99a:4.5	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die vorgeschlagene Formulierung nennt den Wert der Wolle und der Farbstoffe. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+99a:4.7	וְסַמָּנִין״	ו/סמן	HC/Ncmpa	-	o	und Farbstoffe	Vergleichsangabe aus Maʾagarim 22172 mit סמן HNcmpa.
+99a:8.8	דְּרַכְּכֵיהּ	ד/רכך	ATr/Vpp3ms/Sp3ms	-	p	dass er ihn weich machte	-
+99a:8.14	לְבִיטְשֵׁי	ל/ביטשא	AR/Ncmpa	-	b	nach einzelnen Schlägen	-
+99a:8.15	בִּיטְשָׁא	ביטשא	ANcmsd	-	s	ein Schlag	-
+99a:8.16	בִּיטְשָׁא	ביטשא	ANcmsd	-	F	je Schlag	Die Verdoppelung gibt den Stücklohn an.
+99a:8.17	בְּמָעֲתָא	ב/מעתא	AR/Ncfsd	-	b	für eine Maʿa	-
+99a:9.7	לְבִיטְשֵׁי	ל/ביטשא	AR/Ncmpa	-	b	nach einzelnen Schlägen	-
+99a:11.6	נְזָמִין	נזם	HNcmpa	-	o	Schmuckringe	-
+99b:2.15	דַּעְתַּהּ	דעת	HNcfsc/Sp3fs	-	s	ihr Augenmerk	-
+99b:2.16	אַפְּרוּטָה	על/פרוטה	AR/Ncfsa	-	b	auf die Peruta	Gegenstand ihrer Aufmerksamkeit. Die Bava Kamma-Liste nennt „auf eine Peruta“.
+99b:2.21	דַּעְתַּהּ	דעת	HNcfsc/Sp3fs	-	s	ihr Augenmerk	-
+99b:2.22	אַמִּלְוָה	על/מלוה	AR/Ncfsa	-	b	auf das Darlehen	Gegenstück zur Peruta. Die Bava Kamma-Liste nennt „Gläubiger“.
+99b:8.26	מוֹחָךְ	מוח	HNcmsc/Sp2ms	-	s	dein Verstand	-
+99b:9.19	וְקָאָמְרִיתוּ	ו/קא/אמר	AC/T/Vqp2mp	-	v	und ihr sagt	-
+99b:10.8	קל״ן	קלן	HT	-	F	Merkhilfe	-
+99b:13.23	קְלָאו	קלה	HVqp3ms/Sp3ms	-	p	er verbrannte es	Bildlich für die eigenhändige Schädigung. Die Verblesung ist unsicher.
+99b:14.18	בְּנִזְקָן	ב/נזק	HR/Ncmsc/Sp3fp	-	b	für ihren Schaden	-
+99b:14.29	דִּבְנִתְקַל	ד/ב/תקל	HTr/R/VNrmsa	-	b	dass bei einem, der stolpert	-
+99b:15.40	דְּמַמְחֵית	ד/מחי	ATr/Varmsa	2ms	p	dass du sachkundig bist	-
+99b:15.42	וְאֶפְטְרָךְ	ו/פטר	AC/Vqi1cs/Sp2ms	-	p	und ich werde dich freisprechen	-
+99b:17.15	נִיפּוּלִין	ניפול	HNcmpa	-	g	aus zerfallenen Stücken	פת ניפולין meint wohl missratenes Brot. Die genaue Bezeichnung ist unsicher.
+99b:18.2	מַגְרוּמְתָּא	מגרומתא	ANcfsd	-	s	ein Fall fehlerhafter Schlachtung	-
+99b:18.9	מִלְּשַׁלּוֹמֵי	מ/ל/שלם	AR/R/Vpc	-	I	vom Bezahlen	-
 99b:18.10	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-101a:2.21	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+99b:20.6	מְזַכֶּה	זכה	HVprmsa	-	p	ich spreche frei	Vergleichsangabe aus Maʾagarim 9213 mit זכי HVprfsa.
+99b:21.5	אוֹכְלָךְ	אכל	AVap3ms/Sp2ms	-	p	er ließ dich essen	-
+99b:23.9	דַּנְכּוּ	דנכו	ANp	-	n	Dankhu	Name eines sachkundigen Geldwechslers neben Issur.
+99b:24.3	דְּאַחְזְיָא	ד/חזי	ATr/Vap3fs	-	p	die zeigte	-
+99b:24.4	דִּינָרָא	דינרא	ANcmsd	-	o	einen Dinar	Die Frau zeigt die Münze Rabbi Chijja.
+99b:24.16	אַחֲזִיתֵיהּ	חזי	AVap1cs/Sp3ms	-	p	ich habe ihn gezeigt	-
+99b:24.32	אַפִּנְקָסִי	על/פנקס	HR/Ncmsc/Sp1cs	-	R	auf meine Schreibtafel	-
+99b:25.3	דַּנְכּוּ	דנכו	ANp	-	n	Dankhu	Name eines sachkundigen Geldwechslers neben Issur.
+100a:2.16	סָמַכְינָא	סמך	AVqrmsa	1cs	p	ich verlasse mich	-
+100a:2.28	לְאַיחְלוֹפֵי	ל/חלף	AR/Vac	-	I	zu ersetzen	-
+100a:4.7	ד׳	ד	HT	-	F	erster Buchstabe der Merkhilfe	-
+100a:4.8	ל׳	ל	HT	-	F	zweiter Buchstabe der Merkhilfe	-
+100a:4.9	מ׳	מ	HT	-	F	dritter Buchstabe der Merkhilfe	-
+100b:1.8	נִתְיָיאֵשׁ	יאש	HVDp3ms	-	p	er gab sie auf	Vergleichsangabe aus Maʾagarim 12819 mit יאשׁ HVtp.
+100b:4.3	כָּאוּר״	כאור	HAamsa	-	q	hässlich	-
+101a:1.1	כַּפְרָא	כפרא	ANcmsd	-	y	Farbrückstand	Nach Jastrow zu כפרא der Bodensatz in den Kesseln.
+101a:2.21	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Rabbi Meir setzt den Gegenwert des zur Verarbeitung übergebenen Holzes an. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 101a:3.28	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 101a:3.37	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-102a:13.17	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+101a:5.5	סַמָּנִין	סמן	HNcmpa	-	o	Farbstoffe	Das gestohlene Gut wird anschließend zerrieben. Die Bava Kamma-Liste nennt „Farbstoffe“.
+101a:5.6	וְדַקִּינְהוּ	ו/דקק	AC/Vqp3ms/Sp3mp	-	p	und er zerrieb sie	-
+101a:5.7	וּתְרָנְהוּ	ו/תרי	AC/Vqp3ms/Sp3mp	-	p	und er weichte sie ein	-
+101a:5.14	דִּקְנָנְהוּ	ד/קני	ATr/Vqp3ms/Sp3mp	-	p	dass er sie erwarb	-
+101a:6.19	סַמָּנַאי	סמן	ANcmpc/Sp1cs	-	o	meine Farbstoffe	-
+101a:7.22	סַמָּנַאי	סמן	ANcmpc/Sp1cs	-	o	meine Farbstoffe	-
+101a:7.23	דְּאַפְסֵדְתִּינְהוּ״	ד/פסד	ATr/Vap2ms/Sp3mp	-	p	die du vernichtet hast	-
+101a:8.26	שִׁקְלִינְהוּ״	שקל	AVqv2ms/Sp3mp	-	p	nimm sie	-
+101a:8.27	שִׁקְלִינְהוּ״	שקל	AVqv2ms/Sp3mp	-	p	nimm sie	-
+101a:8.29	שָׁקְלֵיהּ	שקל	AVqrmsa/Sp3ms	-	p	er nimmt ihn	Eingeklammerte Form neben שקיל להו. Die Zahl des Objekts wechselt.
+101a:8.35	מְיעַבַּר	עבר	AVarmsa	-	p	es entfernt	-
+101a:9.8	וְסַמָּנִין	ו/סמן	HC/Ncmpa	-	o	und Farbstoffe	Vergleichsangabe aus Maʾagarim 22172 mit סמן HNcmpa.
+101a:10.10	דְּזַל	ד/זול	ATr/Vqp3ms	-	p	dass sie billiger wurde	-
+101a:10.11	צִיבְעָא	צבעא	ANcmsd	-	s	die Farbe	-
+101a:11.9	וְסַמָּנִין	ו/סמן	HC/Ncmpa	-	s	und Farbstoffe	Vergleichsangabe aus Maʾagarim 22172 mit סמן HNcmpa.
+101a:11.28	סַמָּנַאי	סמן	ANcmpc/Sp1cs	-	o	meine Farbstoffe	-
+101a:11.29	דְּגַבָּךְ	ד/גב	ATr/R/Sp2ms	-	b	die bei dir sind	-
+101b:2.5	מִתְכַּבֶּסֶת	כבס	HVtrfsa	-	p	sie wird gewaschen	-
+101b:3.9	תְּבוּסָה	תבוסה	HNcfsa	-	g	der Vermischung	דם תבוסה ist Blut, das vor und nach dem Tod ausgetreten sein kann.
+101b:4.6	סְפִיחֵי	ספיח	HNcmpc	-	s	Nachtriebe	-
+101b:5.6	שֶׁגִּיבְּבָן	ש/גבב	HTr/Vpp3ms/Sp3mp	-	p	die er anhäufte	Vergleichsangabe aus Maʾagarim 5065 mit גבב HVpp.
+101b:5.7	בְּחֵבֶא	ב/חבה	HR/Ncfsa	-	d	zur Lagerung	Jastrow zu חבה verzeichnet die Schreibung בחבא.
+101b:7.4	דְּמִשְׁחָן	ד/משחן	ATr/Ncmsa	-	g	der Kiefer	Nach Jastrow zu משחן als Fackelholz verwendet.
+102a:8.8	סב״ן	סבן	HT	-	F	Merkhilfe	-
+102a:13.2	בְּבָבָא	ב/בבא	AR/Ncfsd	-	b	im Traktat Bava	-
+102a:13.17	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Bei der abweichenden Färbung ist nach Rabbi Meir der Gegenwert der Wolle zu ersetzen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+102a:13.41	בְּבָבָא	ב/בבא	AR/Ncfsd	-	b	im Traktat Bava	-
+102a:15.13	מַסֶּכְתּוֹת	מסכת	HNcfpa	-	B	Traktaten	-
+102b:6.14	שֶׁיַּקְנֶה	ש/קנה	HTr/Vhi3ms	-	p	dass er übereignen soll	Vergleichsangabe aus Maʾagarim 29263 mit ש/קני HTr/Vhi3ms.
+102b:6.23	סַסְרָטִי	ססרטי	ANp	-	N	Sasrati	-
+102b:9.8	שֶׁיַּקְנֶה	ש/קנה	HTr/Vhi3ms	-	p	dass er übereignen soll	Vergleichsangabe aus Maʾagarim 29263 mit ש/קני HTr/Vhi3ms.
+102b:9.18	וּכְיַד	ו/כ/יד	HC/R/Ncfsc	-	Vergleich	und wie die Hand	-
+102b:9.19	אִשְׁתּוֹ	אשה	HNcfsc/Sp3ms	-	g	seiner Frau	Genitiv zu יד.
+102b:9.26	וּכְיַד	ו/כ/יד	HC/R/Ncfsc	-	Vergleich	und wie die Hand	-
+102b:17.28	שֶׁיַּקְנֶה	ש/קנה	HTr/Vhi3ms	-	p	dass er übereignen soll	Vergleichsangabe aus Maʾagarim 29263 mit ש/קני HTr/Vhi3ms.
+102b:18.7	דְּאוֹדְעֵיהּ	ד/ידע	ATr/Vap3ms/Sp3ms	-	p	dass er ihn unterrichtete	-
+102b:19.16	יְקָרַיְיכוּ	יקר	ANcmsc/Sp2mp	-	o	eure Ehre	-
+102b:19.19	זִילוּתַיְיכוּ	זילותא	ANcfsc/Sp2mp	-	o	eure Erniedrigung	-
+103a:2.25	וּפַנְחַיָּא	ו/פנחיא	AC/Ncmsd	-	o	und Schutz	Jastrow zu פנחיא bezieht das Wort auf den Schutz durch den Namen eines Dritten beim Kauf.
+103a:3.46	דְּמִינָּךְ	ד/מן	ATr/R/Sp2ms	-	b	dass von dir	-
+103a:4.5	אַכִּיתָּנָא	על/כיתנא	AR/Ncmsd	-	b	für Flachs	-
+103a:4.10	מָרָווֹתֵיהּ	מר	ANcmpc/Sp3ms	-	s	seine Eigentümer	-
+103a:4.18	אֶעְבֵּיד	עבד	AVqi1cs	-	p	ich soll tun	-
+103a:4.20	אֶישְׁקֹיל	שקל	AVqi1cs	-	p	ich soll nehmen	-
+103a:4.21	זוּזַאי	זוז	ANcmpc/Sp1cs	-	o	mein Geld	-
+103a:5.9	שֶׁיַּקְנֶה	ש/קנה	HTr/Vhi3ms	-	p	dass er übereignen soll	Vergleichsangabe aus Maʾagarim 29263 mit ש/קני HTr/Vhi3ms.
+103a:6.14	גַּזְלוּהּ	גזל	AVqp3mp/Sp3ms	-	p	sie raubten ihn	-
 103b:8.27	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 103b:8.48	דְּמֵי	דמים	HNcmpc	-	c	Wert von	Der folgende Ausdruck bestimmt, wessen Wert veranschlagt wird. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-103b:10.24	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Die Verbindung mit עָמִיר bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+103b:10.24	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Rabbi Tarfon nennt den Kaufpreis, den der Käufer bei den möglichen Verkäufern hinterlegen soll. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+103b:10.25	מִקָּחֲךָ	מקח	HNcmsc/Sp2ms	-	g	deines Kaufs	-
+104a:4.27	לְשַׁדּוֹרֵיה	ל/שדר	AR/Vpc/Sp3ms	-	I	ihn zu schicken	-
+104a:5.5	וְשִׁילְּחָהּ	ו/שלח	HC/Vpp3ms/Sp3fs	-	p	und er schickte sie	Vergleichsangabe aus Maʾagarim 32928 mit שׁלח HVpp.
+104b:3.13	אַדְּאָתֵית	עד/ד/אתי	AR/Tr/Vqp2ms	-	D	bis du kommst	-
+104b:3.33	נַקְנִינְהוּ	קני	AVai3ms/Sp3mp	-	p	er soll sie übereignen	-
+104b:4.12	אַקְנִינְהוּ	קני	AVap3ms/Sp3mp	-	p	er übereignete sie	-
+104b:4.26	תְּוָאךְ	תואך	ANp	-	R	Tawach	Ortsname nach Jastrow zu תואך.
+104b:9.15	עָשָׁק״	עשק	HVqp3ms	-	q	er enthielt vor	-
+104b:12.31	וָעוֹשֶׁק	ו/עושק	HC/Ncmsa	-	e	und Vorenthaltung	-
+104b:13.16	יִשְׁתַּלְמוּ״	שלם	HVti3mp	-	q	sie sollen bezahlt werden	Lautliche Alternative zu יש תלמוד, die der Sprecher anschließend verwirft.
+105a:2.8	דִּיסַקַּיָּיא	דיסקייא	HNcfsa	-	s	eine Doppeltasche	Vergleichsangabe aus Maʾagarim 7353 mit דסקיא.
+105a:2.11	מוּפְקֶדֶת	פקד	HVHrfsa	-	p	sie war hinterlegt	-
+105a:3.24	תִּיַּיקֵּר	יקר	HVqi3fs	-	p	sie wird teurer	Vergleichsangabe aus Maʾagarim 13767 mit יקר HVqi.
+105a:4.20	תִּיַּיקֵּר	יקר	HVqi3fs	-	p	sie wird teurer	Vergleichsangabe aus Maʾagarim 13767 mit יקר HVqi.
+105a:5.8	וְהוּזְלוּ	ו/זול	HC/VHp3cp	-	p	und sie wurden billiger	-
+105a:7.21	אַ	הדר	AVap3ms	-	p	er gab zurück	Das ergänzte א ist vom Rest des Verbs [א]הדר abgetrennt.
+105a:10.6	שֶׁנָּשְׁרָ	ש/נשר	HTr/Vqp3fs	-	p	dass sie abfiel	Das abschließende ה steht abgetrennt.
+105a:12.12	אָגַף	אגף	HVqp3ms	-	p	er verschloss	-
+105a:13.20	שֶׁיְּמָרַח	ש/מרח	HTr/Vpi3ms	-	p	bis er abdichtet	Nach der Punktierung aktive Form mit ש. Gemeint ist das Verschmieren der undichten Stelle. Vergleichsangabe aus Maʾagarim 18783 mit ש/מרח HTr/VNi3ms.
+105a:13.25	שֶׁיְּמָרַח	ש/מרח	HTr/Vpi3ms	-	p	bis er abdichtet	Nach der Punktierung aktive Form mit ש. Gemeint ist das Verschmieren der undichten Stelle. Vergleichsangabe aus Maʾagarim 18783 mit ש/מרח HTr/VNi3ms.
+105a:14.2	דְּמָרַח	ד/מרח	HTr/Vqp3ms	-	p	dass er verstrich	-
+105a:14.5	מָרַח	מרח	HVqp3ms	-	p	er verstrich	-
+105a:14.10	אָגַף	אגף	HVqp3ms	-	p	er verschloss	-
+105a:15.7	מָרַח	מרח	HVqp3ms	-	p	er verstrich	-
+105a:15.10	אָגַף	אגף	HVqp3ms	-	p	er verschloss	-
+105b:6.28	מִיגְּנִיב	גנב	AVirmsa	-	p	es wird gestohlen	-
+105b:10.3	תְּדוֹרָא	תדורא	ANcmsd	-	t	du Narr	Scheltwort in stark schwankender Überlieferung. Jastrow verzeichnet תדורא neben תרדא.
 105b:11.15	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+105b:11.17	תּוֹרָךְ	תורא	ANcmsc/Sp2ms	-	o	dein Rind	-
+105b:12.17	נְיָיח	נייח	ANcmsa	-	o	Befriedigung	-
+105b:12.18	דְּנַפְשָׁא	ד/נפשא	ATr/Ncfsd	-	g	der Seele	-
+105b:12.23	תּוֹרָךְ	תורא	ANcmsc/Sp2ms	-	o	dein Rind	-
+105b:13.20	שֶׁלְּךָ	של	HR/Sp2ms	-	y	dir gehört	Prädikative Besitzangabe. Die Bava Kamma-Liste nennt „dein“.
+105b:13.21	שֶׁאַחְזִירֶנָּה	ש/חזר	HTr/Vhi1cs/Sp3fs	-	p	dass ich sie zurückgebe	-
+105b:20.25	וּמִדְּסֵיפָא	ו/מ/ד/סיפא	AC/R/Tr/Ncfsd	-	k	und da im Schlussteil	-
+105b:24.11	אִשְׁתְּמִיטְנָא	שמט	AVirmsa	1cs	p	ich weiche aus	-
+105b:24.13	אַדְּאָזֵילְנָא	עד/ד/אזל	AR/Tr/Vqrmsa	1cs	D	bis ich gehe	-
 106a:7.9	דְּנִשְׁבַּע	ד/שבע	HTr/VNp3ms	-	p	dass er schwor	חוץ לבית דין bestimmt den Ort des Schwurs.
+106a:8.17	מְשַׁנֵּינָא	שני	AVprmsa	1cs	v	ich antworte	-
+106a:9.13	מַשְׁכּוֹנֵי	משכן	AVpc	-	I	zu verpfänden	Mit נפשך im Sinne von „dich festlegen“.
+106a:9.20	לְפָרוֹשַׁהּ	ל/פרש	AR/Vpc/Sp3fs	-	I	um sie zu erklären	-
+106b:1.11	מְחַיְּיבִינַן	חייב	AVprmpa	1cp	p	wir verpflichten	-
+106b:2.19	נִיחַיְּיבֵיהּ	חייב	AVpi1cp/Sp3ms	-	p	wir sollen ihn verpflichten	-
+107a:3.18	אֶישְׁתְּמֵיט	שמט	AVii1cs	-	p	ich will ausweichen	-
+107a:3.19	לֵי	ל	AR/Sp3ms	-	i	ihm	Die Ergänzung ה von ליה wird getrennt gezählt.
+107a:3.23	אַדְּהָווּ	עד/ד/הוי	AR/Tr/Vqp3mp	-	D	bis sie vorhanden sind	-
+107b:11.10	דְּ״שֶׁלֹּא	ד/ש/לא	HTr/Tr/Tn	-	q	wie „dass ich nicht“	-
+108a:1.5	אַבָּתְרָיְיתָא	על/בתרייתא	AR/Aafsd	-	b	beim letzten Eid	-
+108a:2.29	תְּחַיְּיבֵיהּ	חייב	AVpi3fs/Sp3ms	-	p	sie soll ihn verpflichten	Subjekt ist der letzte Eid.
+108a:5.23	תְּחַיְּיבֵיהּ	חייב	AVpi3fs/Sp3ms	-	p	sie soll ihn verpflichten	Subjekt ist der letzte Eid.
+108a:6.8	פּוֹטְר	פטר	HVqrmsa/Sp3ms	-	p	es befreit ihn	Die Stellung von ממון spricht für die maskuline Lesung ohne das eingeklammerte ת.
+108a:6.9	תּ	ת	HT	-	x	feminine Endung	In פוטר(ת)ו ist das eingeklammerte ת eine Variante zur maskulinen Form. Der Code für den Einzelbuchstaben ist behelfsmäßig.
+108a:8.12	נְשַׁלֵּם	שלם	AVpi3ms	-	p	er soll zahlen	-
+108a:8.15	נְשַׁלֵּם	שלם	AVpi3ms	-	p	er soll zahlen	-
+108a:8.25	נְשַׁלֵּם	שלם	AVpi3ms	-	p	er soll zahlen	-
+108a:9.8	כְפֵילֵי	כפילא	ANcmpa	-	e	doppelte Zahlungen	-
+108a:10.9	נִשְׁתַּלְּמוּ	שלם	AVPi3mp	-	p	sie sollen gezahlt werden	-
+108a:10.20	מָמוֹנֵי	ממונא	ANcmpa	-	e	Geldbeträge	-
+108a:10.24	לִשְׁתַּלְּמוּ	שלם	AVPi3mp	-	p	sie sollen gezahlt werden	-
+108a:10.31	מָמוֹנֵי	ממונא	ANcmpa	-	e	Geldbeträge	-
+108a:11.6	יֹסֵף	יסף	HVhi3ms	-	p	er füge hinzu	-
+108a:11.10	חֲמִישִׁיּוֹת	חמישית	HNcfpa	-	o	Fünftel	-
 108b:8.12	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-112a:8.24	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+108b:8.13	אִסְתְּלִיקְתּוּ	סלק	AVip2mp	-	p	ihr seid ausgeschieden	-
+108b:12.26	דְּ	ד	ATr	-	l	dass	Vor dem geteilten Verb ד[א]הדרה. Die Bava Kamma-Liste nennt „von“.
+108b:12.27	אַ	הדר	AVap3ms/Sp3fs	-	p	er gab sie zurück	Das ergänzte א ist vom Rest des Verbs ד[א]הדרה getrennt.
+108b:12.28	הְדְּרַהּ	הדר	AVap3ms/Sp3fs	-	p	er gab sie zurück	Fortsetzung nach dem abgetrennten Afel-Präfix א. Das folgende הדרה hat das Tier als Subjekt.
+108b:12.29	הֲדַרָה	הדר	AVqp3fs	-	p	sie kehrte zurück	Das Tier ist Subjekt. Zuvor bezeichnet das Afel die Rückgabe des Tieres.
+109a:2.16	אָבִי״	אב	HNcmsc/Sp1cs	-	s	mein Vater	-
+109b:2.6	כְּשֶׁגָּזַל	כ/ש/גזל	HR/Tr/Vqp3ms	-	b	als er beraubte	-
+109b:8.15	כְּשֶׁיִּכָּנֵס	כ/ש/כנס	HR/Tr/VNi3ms	-	D	sobald es eintritt	-
+110a:17.19	וּבִגְנֵיבַת	ו/ב/גניבה	HC/R/Ncfsc	-	b	und vom Diebstahl an	-
+110b:3.6	דִּיהוֹיָרִיב	ד/יהויריב	ATr/Np	-	g	der Priestergruppe Jehojariv	-
+110b:13.2	הַמְקַיְּימָן	ה/קיים	HTd/Vprmsa/Sp3fp	-	s	wer sie einhält	-
+110b:14.8	בַּגְּבוּלִים	ב/ה/גבול	HR/Td/Ncmpa	-	R	außerhalb Jerusalems	-
+110b:19.11	אַפְרְשַׁהּ	פרש	AVap3ms/Sp3fs	-	p	er sonderte sie aus	-
+111a:3.9	דִיהוֹיָרִיב	ד/יהויריב	ATr/Np	-	g	der Priestergruppe Jehojariv	-
+111a:3.13	דִידַעְיָה	ד/ידעיה	ATr/Np	-	g	der Priestergruppe Jedaja	-
+111a:4.10	דִיהוֹיָרִיב	ד/יהויריב	ATr/Np	-	g	der Priestergruppe Jehojariv	Vergleichsangabe aus Maʾagarim 13048 mit יְהוֹיָרִיב.
+111a:4.14	דִיהוֹיָרִיב	ד/יהויריב	ATr/Np	-	g	der Priestergruppe Jehojariv	-
+111a:4.20	מִשְׁמַרְתּ	משמרת	HNcfsc/Sp3ms	-	s	seine Dienstzeit	Die Suffixposition ו ist abgetrennt.
+111a:4.22	דִּידַעְיָה	ד/ידעיה	ATr/Np	-	g	der Priestergruppe Jedaja	-
+111a:4.40	דְּקַיבִּלוּ	ד/קבל	HTr/Vpp3cp	-	p	dass sie annahmen	-
+111a:8.16	דִיהוֹיָרִיב	ד/יהויריב	ATr/Np	-	g	der Priestergruppe Jehojariv	-
+111a:8.24	אַחִילוּ	מחל	AVap3mp	-	p	sie verzichteten	-
+111a:8.25	גַּבַּיְיהוּ	גבי	AR/Sp3mp	-	b	ihnen gegenüber	Die Priester verzichten auf ihre Ansprüche.
+111a:10.6	מִשְׁמַרְתָּם	משמרת	HNcfsc/Sp3mp	-	s	ihre Dienstzeit	-
+111b:5.12	כְּשֶׁאֲכָלוּם	כ/ש/אכל	HR/Tr/Vqp3cp/Sp3mp	-	b	wenn sie sie gegessen haben	-
+111b:8.9	לְווֹתִי	לות	AR/Sp1cs	-	R	mir entgegen	-
+111b:8.10	דְּתָרֵיצְנָא	ד/תרץ	ATr/Vprmsa	1cs	p	weil ich erkläre	-
+112a:3.25	דְּנֵחֵי	ד/חיי	ATr/Vqi3ms	-	p	damit er lebe	-
+112a:3.26	בַּהֲדָךְ	בהד	AR/Sp2ms	-	b	mit dir	Das Schriftwort wird auf die Pflicht zur Rückgabe bezogen. Die Bava Kamma-Liste nennt „mit dir“.
+112a:7.23	אַזּוֹקֵי	נזק	AVac	-	I	Schaden anzurichten	-
+112a:8.24	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Für das verzehrte Fleisch wird ein ermäßigter Preis angesetzt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+112a:11.26	שֶׁאִיסּוּר	ש/איסור	HTr/Ncmsc	-	s	dass das Verbot	-
+112a:15.10	דְּאַחְזַקִי	ד/חזק	ATr/Vap1cs	-	p	dass ich Besitz erlangt habe	-
+112b:1.18	בְּצִידָּךְ	ב/צד	HR/Ncmsc/Sp2ms	-	R	neben dir	-
+112b:1.25	לְאַפְקוֹעַן	ל/פקע	AR/Vac/Sp1cs	-	I	um mich um mein Recht zu bringen	-
+112b:2.49	וְלִכְשֶׁיַּגְדִּיל	ו/ל/כ/ש/גדל	HC/R/R/Tr/Vhi3ms	-	D	und sobald er volljährig wird	-
+112b:10.29	לְמֵיזַף	ל/יזף	AR/Vqc	-	I	zu entleihen	-
+112b:13.3	אַמְּקַרְקְעֵי	על/מקרקעי	AR/Ncmpa	-	b	über Grundstücke	-
+112b:13.12	לְמִטַּלְטְלֵי	ל/מיטלטלי	AR/Ncmpa	-	o	die beweglichen Sachen	-
+112b:13.24	לְמִיגְבֵּה	ל/גבי	AR/Vqc	-	I	einzutreiben	-
+112b:16.32	וְאָתְיָיא	ו/אתי	AC/Vqrfsa	-	p	und sie kommt	-
+112b:16.33	שְׁיָירָא	שיירא	ANcfsd	-	s	eine Karawane	Die Dauer der Reise aus Bei Chosai bestimmt die Frist.
+112b:17.5	אַלִּימָא	אלים	AAamsd	-	a	mächtig	-
+112b:18.6	מְהֵימְנִינַן	הימן	AVprmpa	1cp	p	wir glauben	-
+112b:19.7	וְאִפּוּמָא	ו/על/פומא	AC/R/Ncmsd	-	b	und durch den Mund	-
+113a:4.16	מְקָרְעִינַן	קרע	AVprmpa	1cp	p	wir zerreißen	-
+113a:4.25	מְקָרְעִינַן	קרע	AVprmpa	1cp	p	wir zerreißen	-
+113a:6.10	דְּאַזְמְנַהּ	ד/זמן	ATr/Vap3ms/Sp3fs	-	p	die er vorlud	-
+113a:6.14	כְּתֻיב	כתב	AVqsmsa	-	p	es war geschrieben	Die Punktierung legt eine passive Lesung nahe.
+113a:9.24	לְדִידְכוּ	ל/דיד	AR/R/Sp2mp	-	b	für euch selbst	Die Frage betrifft den Zweck der Versammlung.
+113a:9.25	כִּנּוּפַיְיכוּ	כינופא	ANcmsc/Sp2mp	-	s	eure Versammlung	-
+113a:19.5	לֶהָרָגִין	ל/הרג	HR/Ncmpa	-	b	gegenüber Gewalttätern	-
+113a:19.6	וְלֶחָרָמִין	ו/ל/חרם	HC/R/Ncmpa	-	b	und gegenüber Räubern	-
+113a:21.14	לְזַכּוֹתוֹ	ל/זכה	HR/Vpc/Sp3ms	-	I	ihm recht zu geben	Vergleichsangabe aus Maʾagarim 9213 mit זכי HVpc.
+113a:21.17	זַכֵּהוּ	זכה	HVpv2ms/Sp3ms	-	p	gib ihm recht	Vergleichsangabe aus Maʾagarim 9213 mit זכי HVpv2mp.
+113a:21.24	זַכֵּהוּ	זכה	HVpv2ms/Sp3ms	-	p	gib ihm recht	Vergleichsangabe aus Maʾagarim 9213 mit זכי HVpv2mp.
+113a:21.32	עָלָיו	על	HR/Sp3ms	-	b	gegen ihn	באים עליו meint hier das Vorgehen gegen den Prozessgegner.
+113a:21.33	בַּעֲקִיפִין	ב/עקיפין	HR/Ncmpa	-	d	auf Umwegen	-
+113a:21.42	עָלָיו	על	HR/Sp3ms	-	b	gegen ihn	Wiederaufnahme der Rechtsformel.
+113a:21.43	בַּעֲקִיפִין	ב/עקיפין	HR/Ncmpa	-	d	auf Umwegen	-
+113a:23.15	מִזְּפִירִין	מ/זפירין	HR/Np	-	R	aus Sefirin	-
+113b:1.5	יִגְלוֹם	גלם	HVqi3ms	-	p	er rechne pauschal ab	Die Frage betrifft eine für den Vertragspartner nachteilige Berechnung.
+113b:5.9	בְּהַפְקָעַת	ב/הפקעה	HR/Ncfsc	-	b	beim Entzug	-
+113b:5.10	הַלְווֹאָתוֹ	הלוואה	HNcfsc/Sp3ms	-	g	seiner Darlehensforderung	Vergleichsangabe aus Maʾagarim 310747 mit הַלְוָיָה.
+113b:6.6	הַפְקָעַת	הפקעה	HNcfsc	-	y	die Vereitelung	-
+113b:6.7	הַלְווֹאָתוֹ	הלוואה	HNcfsc/Sp3ms	-	g	seiner Darlehensforderung	Vergleichsangabe aus Maʾagarim 310747 mit הַלְוָיָה.
+113b:7.13	אֲבֵידָתוֹ	אבידה	HNcfsc/Sp3ms	-	s	seine verlorene Sache	Vergleichsangabe aus Maʾagarim 65 mit אֲבֵדָה.
+113b:8.1	אֲבֵידָתוֹ	אבידה	HNcfsc/Sp3ms	-	s	seine verlorene Sache	-
+113b:9.16	אֵימָא	אמר	AVqv2ms	-	v	sag	Leitet eine hypothetische Auslegung ein.
+113b:9.17	לַיהְדְּרַהּ	הדר	AVai3ms/Sp3fs	-	p	er soll sie zurückgeben	-
+113b:9.35	אֲבֵידָתוֹ	אבידה	HNcfsc/Sp3ms	-	s	seine verlorene Sache	-
+113b:10.12	בְּמַר	ב/מר	AR/Ncmsc	-	b	als Hacke	-
+113b:10.16	וְאַבְלַע	ו/בלע	AC/Vap3ms	-	p	und er ließ untergehen	In der Abrechnung blieb ein Sus unberücksichtigt. Die Richtung der Differenz ist umstritten.
+113b:11.9	וְאַבְלַע	ו/בלע	AC/Vap3ms	-	p	und er ließ untergehen	In der Abrechnung blieb ein Sus unberücksichtigt. Die Richtung der Differenz ist umstritten.
+113b:11.24	לְצַלָּחָא	ל/צלח	AR/Vqc	-	I	zum Spalten	-
+113b:11.28	קְדֵם	קדם	AVqv2ms	-	p	komm zuvor	-
+113b:12.7	שִׁיבְשָׁא	שיבשא	ANcmsd	-	o	eine Ranke	-
 113b:12.43	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 113b:12.47	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+113b:13.12	וְגָשְׁרִי	ו/גשר	AC/Vqrmpa	-	p	und sie bauen	-
+113b:13.13	גִּישְׁרֵי	גישרא	ANcmpa	-	o	Brücken	-
+113b:14.6	דְּאִיַּיאוּשׁ	ד/יאש	ATr/Vip3mp	-	p	dass sie die Hoffnung aufgaben	-
+113b:14.9	מָרַיְיהוּ	מר	ANcmpc/Sp3mp	-	s	ihre Eigentümer	-
+113b:14.18	מִיָּיאֲשִׁי	יאש	AVprmpa	-	p	sie geben die Hoffnung auf	-
+113b:15.10	וּקְטֻלוּ	ו/קטל	AC/Vqv2mp	-	p	und fällt	-
 113b:16.16	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-114b:26.35	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-114b:27.14	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
-114b:27.33	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Verbindung mit חִטִּים bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+113b:17.15	אֲרִיסוּתֵיהּ	אריסות	ANcfsc/Sp3ms	-	o	seinen Pächteranteil	-
+113b:18.7	מִיעֲבָט	עבט	AVirmsa	-	p	er kann gepfändet werden	-
+113b:18.10	דְּבֹרָלָא	ד/בורלא	ATr/Ncmsd	-	g	der Grundsteuer	Jastrow zu בולרא verzeichnet mehrere Lesarten. Die genaue Textgestalt ist unsicher.
+113b:19.14	דִּמְעָרְבָא	ד/ערב	ATr/VPrfsa	-	p	weil es vermischt ist	-
+113b:19.15	חֵיוְתָא	חיותא	ANcfsd	-	s	das Vieh	Das Vieh der Stadt mischt sich unter die anderen Tiere. Die Bava Kamma-Liste nennt „Lebensunterhalt“.
+113b:20.11	מְרַדְּפִים	רדף	HVprmpa	-	p	sie verfolgen	-
+113b:21.8	וּדְנָחֲתִין	ו/ד/נחת	AC/Tr/Vqrmpa	-	s	und die hinabziehen	-
+114a:1.16	דְמָגִיסְתָּא	ד/מגיסתא	ATr/Ncfsd	-	g	der Willkür	Jastrow zu מגיסתא deutet den Ausdruck als Willkürgericht.
+114a:1.23	אַמּוֹמְתָא	על/מומתא	AR/Ncfsd	-	b	zum Eid	-
+114a:4.4	אַרְבַּעְתְּ	רבע	AVap2ms	-	p	du hast sich lagern lassen	-
+114a:4.7	אַמִּצְרַאי	על/מצרא	AR/Ncmsc/Sp1cs	-	R	an meiner Grenze	-
+114a:10.10	בְּגֵיתֵי	ב/גיתי	AR/Ncmpa	-	d	mit Zwang	Nach Jastrow zu גיתי eine Form willkürlicher Rechtsprechung.
+114a:12.7	בְּגֵיתֵי	ב/גיתי	AR/Ncmpa	-	d	mit Zwang	Nach Jastrow zu גיתי eine Form willkürlicher Rechtsprechung.
+114a:14.2	עַבְּדָן	עבדן	HNcmsa	-	B	eines Gerbers	-
+114a:25.6	הֶקְדֵּשָׁן	הקדש	HNcmsc/Sp3mp	-	s	ihre Weihe	-
+114b:1.1	וְקַיְמָא	ו/קום	AC/Vqrfsa	-	p	und es steht fest	-
+114b:8.6	הֶקְדֵּשָׁן	הקדש	HNcmsc/Sp3mp	-	s	ihre Weihe	-
+114b:17.17	מְרַדְּפִין	רדף	HVprmpa	-	p	sie verfolgten	-
+114b:17.23	תּוּמָּם	תום	HNcmsc/Sp3mp	-	B	ihrer Unbefangenheit	-
+114b:23.12	קַרְטִיגָנָא	קרטיגנא	ANp	-	N	Kartigana	Beiname in zwei verschiedenen Namensüberlieferungen.
+114b:23.17	קַרְטִיגָנָא	קרטיגנא	ANp	-	N	Kartigana	Beiname in zwei verschiedenen Namensüberlieferungen.
+114b:26.33	נְחִילוֹ	נחיל	HNcmsc/Sp3ms	-	o	seinen Bienenschwarm	-
+114b:26.35	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Aus dem Wert des geretteten Bienenschwarms wird der abgeschnittene Ast ersetzt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+114b:26.38	נְחִילוֹ	נחיל	HNcmsc/Sp3ms	-	B	seinem Bienenschwarm	-
+114b:27.14	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Der Wert des ausgegossenen Weins wird aus dem geretteten Honig ersetzt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+114b:27.33	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Wer das Holz für den Transport des Flachses ablädt, erhält den Wert des Holzes. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+114b:30.13	וְהִפְגִּין	ו/פגן	HC/Vhp3ms	-	p	und er rief laut	-
+114b:30.17	כֵלַיִי	כלי	HNcmpc/Sp1cs	-	s	meine Sachen	-
+114b:31.19	וְאַנְבּוּרְקְרָאוֹת	ו/אנבורקרא	HC/Ncfpa	-	s	und Bündel	Nach Jastrow zu אמבורקלון hier Bündel von Gegenständen.
+114b:36.3	דִּקְנָנְהוּ	ד/קני	ATr/Vqp3ms/Sp3mp	-	p	dass er sie erwarb	-
+115a:14.29	עֲבִיטָךְ	עביט	ANcmsc/Sp2ms	-	o	dein Pfand	-
+115a:16.23	לְבִישׁוּתָא	ל/בישותא	AR/Ncfsd	-	b	für Schlechtigkeit	-
+115a:16.24	לִגְנִיבוּתָא	ל/גניבותא	AR/Ncfsd	-	b	für Diebstahl	-
+115a:22.3	נָאזִי	נאזי	ANp	-	N	Nasi	-
+115a:22.16	אוֹזְפֵיהּ	יזף	AVap3ms/Sp3ms	-	p	er lieh ihm	-
+115a:22.17	אַרְבְּעָה	ארבע	HAcmsa	-	z	vier	Zahl der zusätzlich geliehenen Sus.
+115a:23.19	אַ	הדר	AVav2ms	-	p	gib zurück	Das ergänzte א in ו[א]הדר wird getrennt gezählt.
+115a:25.5	לְפַפּוּנָאָה	ל/פפונאה	AR/Np	-	i	einem Mann aus Papuna	-
+115a:25.9	פַּפּוּנָאָה	פפונאה	ANp	-	s	der Mann aus Papuna	-
+115a:25.28	תְּמָנַן	תמנן	AAcbpa	-	z	achtzig	-
+115a:25.37	מִפַּפּוּנָאָה	מ/פפונאה	AR/Np	-	b	vom Mann aus Papuna	-
+115a:27.22	מִפַּפּוּנָאָה	מ/פפונאה	AR/Np	-	b	vom Mann aus Papuna	-
+115a:27.23	וּתְמָנַן	ו/תמנן	AC/Acbpa	-	z	und achtzig	-
+115b:3.7	זָכֵינָא	זכי	AVqrmsa	1cs	p	ich erwerbe	-
+115b:4.4	כְּשֶׁעֵקֶל	כ/ש/עקל	HR/Tr/Ncmsc	-	s	wenn das Flechtwerk	-
+115b:4.11	כְּשֶׁעֵקֶל	כ/ש/עקל	HR/Tr/Ncmsc	-	s	wenn das Flechtwerk	-
+115b:8.4	כְּשֶׁעֵקֶל	כ/ש/עקל	HR/Tr/Ncmsc	-	s	wenn das Flechtwerk	-
+115b:10.38	וְצָף	ו/צוף	HC/Vqrmsa	-	p	und es schwimmt oben	-
+115b:13.4	אַטָּמֵא	על/טמא	AR/Aamsa	-	b	mit Unreinem	-
+116a:1.18	וּבַשָּׂדֶה	ו/ב/ה/שדה	HC/R/Td/Ncmsa	-	R	und auf dem Feld	-
+116a:6.18	אַפְסֵדְתַּנִי	פסד	AVap2ms/Sp1cs	-	p	du hast mich geschädigt	-
 116a:7.20	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 116a:8.21	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+116a:11.9	לְמִיזְכֵּי	ל/זכי	AR/Vqc	-	I	zu erwerben	-
+116b:1.3	וְדוּרְמַסְקָנִין	ו/דרמסקנא	HC/Ncmpa	-	o	und Damaszenerpflaumen	Nach Jastrow zu דרמסקינא. Vergleichsangabe aus Maʾagarim 7565 mit דרמסקנא HNcmpa.
+116b:4.3	תַּיָּיר	תייר	HNcmsa	-	o	einen Wegführer	-
+116b:4.11	יְשַׁנּוּ	שנה	HVpi3mp	-	p	sie sollen abweichen	Durch לא verneint. Vergleichsangabe aus Maʾagarim 33356 mit שני HVpi3mp.
+116b:5.13	בְּכוּסְיָא	ב/כוסיא	HR/Ncmsa	-	d	durch Fahrlässigkeit	Jastrow zu בסיא führt auch die Variante mit כ an.
+116b:5.17	בְּכוּסְיָא	ב/כוסיא	HR/Ncmsa	-	d	durch Fahrlässigkeit	Jastrow zu בסיא führt auch die Variante mit כ an.
+116b:6.12	מְינַטַּר	נטר	AVprmsa	-	p	er passt auf	-
+116b:7.21	יְשַׁנּוּ	שנה	HVpi3mp	-	p	sie sollen abweichen	Durch לא verneint. Vergleichsangabe aus Maʾagarim 33356 mit שני HVpi3mp.
+116b:7.23	הַסַּפָּנִים	ה/ספן	HTd/Ncmpa	-	g	der Schiffer	-
+116b:8.2	הַסַּפָּנִים	ה/ספן	HTd/Ncmpa	-	s	die Schiffer	-
+116b:8.15	בְּכוּסְיָא	ב/כוסיא	HR/Ncmsa	-	d	durch Fahrlässigkeit	Jastrow zu בסיא führt auch die Variante mit כ an.
+116b:8.19	בְּכוּסְיָא	ב/כוסיא	HR/Ncmsa	-	d	durch Fahrlässigkeit	Jastrow zu בסיא führt auch die Variante mit כ an.
+116b:9.4	דִּבְנִיסָן	ד/ב/ניסן	ATr/R/Np	-	D	dass im Nisan	Zeitangabe zum gewöhnlichen Abstand vom Ufer. Die Bava Kamma-Liste nennt „Nisan“.
+116b:9.5	מְרַחֲקִי	רחק	AVprmpa	-	p	sie halten Abstand	-
+116b:9.8	וּבְתִשְׁרִי	ו/ב/תשרי	HC/R/Np	-	D	und im Tischri	Die Fahrt im Herbst wird mit der im Frühjahr verglichen. Die Bava Kamma-Liste nennt „Tischri“.
+116b:9.9	מְרַחֲקִי	רחק	AVprmpa	-	p	sie halten Abstand	-
+116b:9.20	דַּוְושֵׁיהּ	דוושא	ANcmsc/Sp3ms	-	o	seinen gewohnten Kurs	Der Schiffer folgt nach Jastrow zu דוושא der gewohnten Strecke.
+116b:13.4	בְּפוֹעֲלִין	ב/פועל	HR/Ncmpa	-	b	mit Arbeitern	-
+116b:14.5	כְּבִרְשׁוּתֵיהּ	כ/ב/רשות	AR/R/Ncfsc/Sp3ms	-	Vergleich	wie in seiner Verfügungsgewalt	-
+116b:15.4	כְּשֶׁיָּכוֹל	כ/ש/יכל	HR/Tr/Vqrmsa	-	b	wenn er imstande ist	-
+116b:18.10	יַחְסְנִינֵּיהּ	חסן	AVqi3ms/Sp3ms	-	p	sie wird es in Besitz nehmen	-
+116b:18.11	סַקָּאָה	סקאה	ANcmsd	-	s	die Heuschrecke	Die Insektenart bleibt unsicher. Jastrow verweist von סקאה auf סקי.
+116b:19.12	אֲנַסוּה	אנס	AVqp3mp/Sp3fs	-	p	sie beschlagnahmten es	-
+116b:20.11	דְּאַנְסוּהּ	ד/אנס	ATr/Vqp3mp/Sp3ms	-	p	dass sie ihn zwangen	-
+116b:20.16	אַחְוֹיֵי	חוי	AVac	-	I	zu zeigen	-
+116b:20.17	אַרְעָתֵיהּ	ארעא	ANcfpc/Sp3ms	-	o	seine Grundstücke	-
+117a:2.3	דְּמִקְּנָסָא	ד/מ/קנסא	ATr/R/Ncmsd	-	b	dass aus einer Geldbuße	Vergleichsangabe aus Maʾagarim 29301 mit ד/מן/קנס ATr/R/Ncmsa.
+117a:10.16	לִידָךְ	ל/יד	HR/Ncfsc/Sp2ms	-	b	in deine Hand	-
+117a:13.27	פַּטְרִינֵּיהּ	פטר	AVqp3mp/Sp3ms	-	p	sie sprachen ihn frei	Die Pluralform steht wohl für das Gericht Rav Aschis.
+117a:15.9	הוֹשֵׁיט	ישט	HVhv2ms	-	p	reiche	Vergleichsangabe aus Maʾagarim 13949 mit ישׁט HVhv.
+117a:16.4	הוֹשֵׁיט״	ישט	HVhv2ms	-	q	„reiche“	Vergleichsangabe aus Maʾagarim 13949 mit ישׁט HVhv.
+117a:17.19	וּמַסְרַהּ	ו/מסר	AC/Vqp3ms/Sp3fs	-	p	und er übergab sie	-
+117a:17.20	לְפַרְהַגְ	ל/פרהגבנא	AR/Ncmsd	-	i	dem Steuerbeamten	Das Wort לפרהג[ב]נא ist auf drei Positionen verteilt. Zum Titel siehe Jastrow unter פרהגבנא.
+117a:17.21	בָּ	ב	AT	-	x	ergänztes Bet	Einzelbuchstabe im Amtstitel לפרהג[ב]נא. Der Code ist behelfsmäßig.
+117a:17.22	נָא	פרהגבנא	ANcmsd	-	e	Ende des Amtstitels	נא schließt לפרהג[ב]נא ab und hat hier keine eigene Bedeutung als Bitte.
+117a:18.6	אַתִּיבְנָא	על/תיבנא	AR/Ncmsd	-	b	auf das Stroh	-
+117a:18.14	תַּחְוֵי	חוי	AVai2ms	-	p	du sollst zeigen	Durch לא verneint.
+117a:18.16	תַּחְוֵי	חוי	AVai2ms	-	p	du sollst zeigen	Durch לא verneint.
+117a:19.13	תּוֹא	תוא	HNcmsa	-	s	eine Wildantilope	Die Tierart ist unsicher.
+117a:20.15	יַוְונָאֵי	יוונאי	ANcmpa	-	s	Griechen	Die Herrschaftsfolge wechselt in der Überlieferung. Die Lesung folgt dem vorliegenden Text.
+117a:20.20	מַרְדִּין	מרדין	ANcmpa	-	q	Aufruhr	Wiederholter Ausruf. Jastrow zu מרדין versteht ihn als Vorwurf eigenmächtiger Gerichtsbarkeit.
+117a:20.21	מַרְדִּין׳	מרדין	ANcmpa	-	q	Aufruhr	Wiederholter Ausruf. Jastrow zu מרדין versteht ihn als Vorwurf eigenmächtiger Gerichtsbarkeit.
+117a:20.29	תַּקְשֵׁי	קשי	AVai2ms	-	p	du sollst Einwände erheben	-
+117a:22.15	אַנְחֲתֵיהּ	נחת	AVap3ms/Sp3ms	-	p	er ließ ihn hinabsteigen	-
+117a:24.5	אַשְּׁבַע	על/שבע	AR/Acfsa	-	z	auf sieben	-
+117a:24.6	בִּסְתַּרְקֵי	בסתרקא	ANcfpa	-	B	Sitzpolstern	Rabbi Jochanan saß auf sieben Polstern. Die Bava Kamma-Liste nennt „Polster“.
+117a:24.10	בִּסְתַּרְקָא	בסתרקא	ANcfsd	-	o	ein Sitzpolster	-
+117a:24.32	גְּבִינֵיהּ	גבינא	ANcmpc/Sp3ms	-	s	seine Augenbrauen	-
+117a:24.38	וְאֶחְזְיֵיהּ	ו/חזי	AC/Vqi1cs/Sp3ms	-	p	und ich werde ihn sehen	-
+117a:24.41	בְּמַכְחַלְתָּא	ב/מכחלתא	AR/Ncfsd	-	b	mit einem Schminkstäbchen	-
+117a:25.2	דִּפְרִיטָה	ד/פרט	ATr/Vqsfsa	-	p	dass sie gespalten war	Das scheinbare Lächeln erklärt sich aus der Lippenform. Das feminine Singularprädikat vor שפוותיה ist auffällig.
+117a:25.3	שִׂפְווֹתֵיהּ	שפוותא	ANcfpc/Sp3ms	-	s	seine Lippen	Die Lippenstellung erklärt das vermeintliche Lachen. Die Bava Kamma-Liste nennt „seine Lippen“.
+117a:25.6	קָמְחַיֵּיךְ	קא/חייך	AT/Vprmsa	-	p	er lacht	-
+117a:25.28	מְעָרְתָּא	מערתא	ANcfsd	-	B	die Grabhöhle	-
+117b:1.3	עַכְנָא	עכנא	ANcmsd	-	s	eine Schlange	Vergleichsangabe aus Maʾagarim 23645 mit עכן HNcmsa.
+117b:1.6	עַכְנָא	עכנא	ANcmsd	-	t	Schlange	Vergleichsangabe aus Maʾagarim 23645 mit עכן HNcmsa.
+117b:1.7	עַכְנָא	עכנא	ANcmsd	-	t	Schlange	Vergleichsangabe aus Maʾagarim 23645 mit עכן HNcmsa.
+117b:2.21	רַחֲמֵי	רחמין	ANcmpa	-	o	Erbarmen	Objekt der Bitte.
+117b:2.22	דְּתוּ	ד/תו	ATr/D	-	d	dass nochmals	-
+117b:3.1	תַּיְּירֵיהּ	תייר	AVpp3ms/Sp3ms	-	p	er weckte ihn	Im Kontext das Erwecken des Verstorbenen. Der Verbalansatz bleibt unsicher.
+117b:3.2	אוֹקְמֵיהּ	קום	AVap3ms/Sp3ms	-	p	er richtete ihn auf	Der Verstorbene ist gerade wieder erwacht. Die Bava Kamma-Liste nennt „er stellte es auf“.
+117b:5.2	לְחַיּוֹבֵיהּ	ל/חייב	AR/Vpc/Sp3ms	-	I	ihn haftbar zu machen	-
+117b:9.7	דְּפִדְיוֹן	ד/פדיון	HTr/Ncmsc	-	g	zur Auslösung	Vergleichsangabe aus Maʾagarim 25124 mit ד/פדיון ATr/Ncmsa.
+117b:9.8	שְׁבוּיִים	שבה	HVqsmpa	-	g	der Gefangenen	פדיון שבויים bezeichnet den Freikauf Gefangener. Die Bava Kamma-Liste nennt „Gefangene“.
+117b:10.12	לְאַטְבּוֹעֵי	ל/טבע	AR/Vac	-	I	zum Sinken zu bringen	-
+117b:11.16	נִרְדׇּף	רדף	HVNrmsa	-	B	des Verfolgten	-
+117b:12.1	וְנִרְדׇּף	ו/רדף	HC/VNrmsa	-	s	und ein Verfolgter	-
+117b:13.11	נִרְדׇּף	רדף	HVNrmsa	-	B	des Verfolgten	-
+117b:20.26	שֶׁמִּטַּלְטְלִין	ש/טלטל	HTr/Vtrmpa	-	p	dass sie beweglich sind	-
+118a:3.10	מִשְׁתַּלְּמִין	שלם	HVtrmpa	-	p	sie werden erstattet	-
+118a:4.27	לְאַהְדֹּרִינְהוּ	ל/הדר	AR/Vac/Sp3mp	-	I	sie zurückzugeben	-
+118b:1.6	וְאַנְקְטַהּ	ו/נקט	AC/Vap3ms/Sp3fs	-	p	und er gewöhnte sie an	Gemeint sind die Wege aus der Herde.
+118b:2.11	דְּאַגְבַּהּ	ד/גבה	ATr/Vap3ms	-	p	dass er aufhob	-
+118b:3.6	דִּמְנִי	ד/מני	ATr/Vqp3ms	-	p	dass er zählte	-
+118b:3.9	מְנִי	מני	AVqp3ms	-	p	er zählte	-
+118b:4.17	רַב	רב	HNp	-	S	Rav	Hier ist Rav selbst der Gelehrte, der eine Ausnahme zugesteht.
+118b:4.18	בִּרְקוֹעָתָא	ב/רקוע	AR/Aafsd	-	b	bei einem gefleckten Schaf	Nach Jastrow zu רקוע ist das Tier leicht zu erkennen.
+118b:12.13	דִּמְנִי	ד/מני	ATr/Vqp3ms	-	p	dass er zählte	-
+118b:12.18	דִּמְנִי	ד/מני	ATr/Vqp3ms	-	p	dass er zählte	-
+118b:13.5	דִּמְנִי	ד/מני	ATr/Vqp3ms	-	p	dass er zählte	-
+118b:21.6	בִּכְחִישָׁתָא	ב/כחיש	AR/Aafsd	-	b	bei einem mageren Tier	-
+119a:3.16	הַטְמֵן״	טמן	HVhv2ms	-	q	verstecke	-
+119a:6.2	מָסוֹר	מסור	HNcmsa	-	g	eines Denunzianten	-
+119a:8.8	תָּקֵיל	תקל	AVqrmsa	-	p	er wiegt	-
+119a:8.10	תָּקֵיל	תקל	AVqrmsa	-	p	er wiegt	-
+119a:9.17	נַפְשׁוֹ	נפש	HNcfsc/Sp3ms	-	o	sein Leben	Das folgende דנגזל ordnet das Leben dem Beraubten zu.
+119a:9.18	דְּנִגְזָל	ד/גזל	HTr/VNrmsa	-	g	des Beraubten	-
+119a:10.29	תְּדַכֵּא	דכא	HVpi2ms	-	p	du sollst bedrücken	Verbot durch אל.
+119a:14.2	מֵחֲמַס	מ/חמס	HR/Ncmsc	-	d	wegen der Gewalttat an	-
 119a:16.8	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 119a:16.12	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+119a:16.16	מֵחֲמַס	מ/חמס	HR/Ncmsc	-	d	wegen der Gewalttat an	-
+119a:20.11	בְּמוּעָט	ב/מועט	HR/Aamsa	-	d	in kleiner Menge	-
+119a:20.22	בְּמוּעָט	ב/מועט	HR/Aamsa	-	d	in kleiner Menge	-
+119a:21.11	כַּבְלֵי	כבלא	ANcmpa	-	o	Fußketten	-
+119b:1.6	חוּבִּין	חוב	HNcmpa	-	o	Stiche	Wohl beim Heften des Stoffs. Die genaue Bedeutung des Fachworts bleibt unsicher.
+119b:4.6	חוּבִּין	חוב	HNcmpa	-	o	Stiche	Wohl beim Heften des Stoffs. Die genaue Bedeutung des Fachworts bleibt unsicher.
+119b:5.13	בְּהֶמְיוֹנֵי	ב/המיון	AR/Ncmpa	-	b	bei Gürteln	-
+119b:7.11	פּוּנְקָלִין	פונקלין	HNcmpa	-	o	Spulenfäden	Nach Jastrow zu פונקלין beim Weber.
+119b:7.14	פַּקְיעִיּוֹת	פקיעית	HNcfpa	-	g	von Garnknäueln	-
+119b:10.10	דּוּגְמוֹת	דוגמה	HNcfpa	-	o	Muster	-
+119b:10.29	נַמְטֵי	נמטא	ANcmpa	-	y	Filzdecken	-
+119b:11.5	לְעַבְּדָן	ל/עבדן	HR/Ncmsa	-	i	einem Gerber	-
+119b:11.6	הַקִּיצּוּעִין	ה/קיצוע	HTd/Ncmpa	-	s	die abgeschnittenen Ränder	-
+119b:12.10	וְקַצְרָא	ו/קצרא	AC/Ncmsd	-	s	und der Walker	Wortspiel mit dem Kürzen des Stoffs.
+119b:15.13	לְסִיכְּתָא	ל/סיכתא	AR/Ncfsd	-	b	zum Anheften	Wohl eine Verwendung des kurzen Fadenrests. Die Deutung ist unsicher.
+119b:18.8	חֲצִינֵי	חצינא	ANcmpa	-	s	Zimmermannsbeile	-
+119b:18.12	כַּשִּׁיל״	כשיל	HNcmsa	-	y	großes Beil	-
+119b:19.8	מְסַתְּתֵי	סתת	HVprmpc	-	s	Bearbeiter von	-
+119b:19.9	אֲבָנִים	אבן	HNcfpa	-	o	Steine	Gegenstand der Bearbeitung durch die Steinmetze.
+119b:19.19	הִיגֵי	היגא	ANcmpa	-	o	Dornen	-
+119b:19.20	מְנַכְּשִׁי	נכש	HVprmpc	-	s	die Jäter von	-
+119b:19.21	זְרָעִים	זרע	HNcmpa	-	o	Saaten	Die Jäter entfernen das Unkraut aus den Saaten.
 119b:20.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
 119b:20.2	רַב	רב	HNcmsa	-	t	Rav	-
 119b:20.3	יְהוּדָה	יהודה	HNp	-	S	Jehuda	-

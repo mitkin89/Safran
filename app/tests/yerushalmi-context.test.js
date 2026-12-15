@@ -52,7 +52,16 @@ function checkCoverage(book, sections, count, expected) {
       const proposal = card.analyses[0];
       assert.equal(proposal.lemma, lemma);
       assert.equal(proposal.description, grammar);
+      assert.equal(proposal.gloss, gloss);
       assert.equal(proposal.method, 'grammar');
+      if (proposal.cardEntry) {
+        assert.equal(card.analyses.length, 1);
+        assert.equal(card.maagarim.scope, 'place');
+        assert.equal(card.maagarim.analyses.length, 1);
+        assert.equal(proposal.head, proposal.cardEntry.lemma);
+        assert.equal(proposal.root, proposal.cardEntry.root);
+        assert.equal(proposal.academy.code, proposal.cardEntry.code);
+      }
       if (status === 'Formvergleich') assert.match(card.badge, /Formvergleich/);
       if (status === 'Nachprüfen') assert.equal(card.status, 'partial');
       if (rows.some(r => r[0] === i)) assert.ok(card.maagarim.links.length);
@@ -174,13 +183,58 @@ test('preserves differing Academy analyses and rejects other addresses, readings
   assert.match(card.analyses[0].description, /Piʿel oder Qal/);
   assert.equal(card.analyses[0].cardEntry, undefined);
   const same = at(2, 11, 'נִכְנָסִין');
-  assert.equal(same.analyses[0].cardEntry, same.analyses[1]);
-  assert.ok(same.analyses[1].academy.code);
+  assert.equal(same.analyses.length, 1);
+  assert.equal(same.analyses[0].cardEntry.academy.code, '14812');
+  assert.equal(same.analyses[0].cardEntry.description, 'Nifal · Partizip');
+  assert.equal(same.analyses[0].gloss, 'treten ein');
   assert.match(card.analyses[1].description, /Qal/);
   assert.equal(card.analyses[1].academy.corpus, 'yerushalmi');
   for (const other of [at(9, 6, 'מתחמיא'), at(9, 6, 'מִתְחַמְיָא', {...book, textHash:'wrong'}),
     at(9, 5, 'מִתְחַמְיָא'), at(1, 1, 'מִתְחַמְיָא')]) {
     assert.ok(!other.analyses.some(a => a.method === 'grammar'));
+  }
+});
+
+test('Jerusalem keeps alternative Academy entries and conflicting readings separate', () => {
+  for (const [name, ch, hal, section, pos, word, codes] of [
+    ['Ketubot', 1, 2, 7, 35, 'הָעַיִן', ['23544', '23546']],
+    ['Ketubot', 8, 1, 4, 17, 'מִכְרָהּ', ['17523', '17529']],
+    ['Berakhot', 3, 5, 10, 16, 'נָתַן', ['21163', '21163']],
+    ['Berakhot', 1, 1, 23, 133, 'יְחַזֵּק', ['10222']],
+    ['Avodah Zarah', 1, 6, 6, 62, 'עוּבַּר', ['22960']],
+    ['Avodah Zarah', 2, 3, 2, 20, 'חַד', ['9928']]
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name];
+    const card = at(section, pos, word, edition, ch, hal);
+    const [proposal, ...others] = card.analyses;
+    assert.equal(proposal.cardEntry, undefined, word);
+    assert.equal(proposal.academy, undefined, word);
+    assert.deepEqual(others.map(a => a.academy.code), codes, word);
+    assert.match(card.hints.join(' '), /separat/, word);
+  }
+});
+
+test('Only a matching positional head can supply the pointed form and root', () => {
+  const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud Avodah Zarah'];
+  const address = '[4,11,10]', index = 24;
+  const record = edition.units[address][2].find(r => r[0] === index);
+  const card = at(11, 25, 'שֵׂיעָר', edition, 5, 12);
+  assert.equal(card.analyses.length, 1);
+  assert.equal(card.analyses[0].head, 'שֵׂעָר');
+  assert.equal(card.analyses[0].lemma, 'שׂער');
+  assert.doesNotMatch(card.hints.join(' '), /separat/);
+
+  const example = [...record.slice(1), 2];
+  const comparison = window.MidrashRabbah.card(edition, null, example, 'local', 'שֵׂיעָר', [address, index]);
+  assert.equal(comparison.maagarim.scope, 'form');
+  assert.equal(comparison.analyses[0].cardEntry, undefined);
+  assert.equal(comparison.analyses.length, 2);
+
+  for (const label of ['שֵׁעָר', 'שִׂיעָר']) {
+    const readings = edition.readings.slice();
+    readings[record[1]] = ['שיער', [[label, '33552', '']], null, null];
+    const distinct = at(11, 25, 'שֵׂיעָר', {...edition, readings}, 5, 12);
+    assert.equal(distinct.analyses.length, 2, label);
   }
 });
 

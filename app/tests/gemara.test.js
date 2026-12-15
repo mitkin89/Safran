@@ -544,13 +544,13 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
   ['Sotah','sotah',96,33922,786,3186],
   ['Gittin','gittin',178,55667,1053,6995],
   ['Kiddushin','kiddushin',162,55539,1019,6297],
-  ['Bava Kamma','bava-kamma',236,80213,220,9297,1643],
-  ['Bava Metzia','bava-metzia',235,79378,120,9981,2071],
+  ['Bava Kamma','bava-kamma',236,80213,1989,9297,0],
+  ['Bava Metzia','bava-metzia',235,79378,2328,9982,0],
   ['Bava Batra','bava-batra',349,83583,222,9915,2254],
   ['Sanhedrin','sanhedrin',223,96146,151,9335,2313],
   ['Makkot','makkot',46,15191,308,1605,0],
   ['Shevuot','shevuot',95,29130,589,3467,0],
-  ['Avodah Zarah','avodah-zarah',150,48585,99,5723,1464],
+  ['Avodah Zarah','avodah-zarah',150,48585,1639,5723,0],
   ['Horayot','horayot',25,11675,306,1411,0],
   ['Zevachim','zevachim',236,63998,1273,6843,0],
   ['Menachot','menachot',217,66743,1392,6918,0],
@@ -1035,4 +1035,49 @@ test('Zevachim distinguishes the crop as subject from the prepositional phrase',
   assert.equal(read(16)[4],'Subjekt');
   assert.equal(read(17)[0],'ב/מוראה');
   assert.equal(read(17)[4],'Präpositionale Ergänzung');
+});
+
+test('Bava Kamma 84a pairs three personal descriptions with their corresponding verbs',()=>{
+  const data=script('gemara/bava-kamma.js');
+  const read=n=>data.readings[data.units['[166,1]'][n-1]][2][0];
+  for(const n of [22,24,26]){
+    assert.equal(read(n)[1],'HAamsa');
+    assert.equal(read(n+1)[1],'HC/Vpp3ms');
+  }
+  assert.equal(read(26)[0],'חיגר');
+  assert.equal(read(27)[0],'ו/חגר');
+});
+
+test('Bava Metzia distinguishes the value of samples from the speaker’s blood',()=>{
+  const data=script('gemara/bava-metzia.js');
+  const read=(addr,n)=>data.readings[data.units[addr][n-1]][2][0];
+  assert.equal(read('[79,2]',12)[0],'ו/דמי');
+  assert.match(read('[79,2]',12)[5],/ברזניתא/);
+  assert.equal(read('[197,10]',5)[0],'ו/דמי');
+  assert.equal(read('[116,0]',46)[1],'HNcmsc/Sp1cs');
+  assert.equal(read('[116,0]',46)[3],'mein Blut');
+});
+
+test('Avodah Zarah distinguishes the besiegers from the site of the siege',()=>{
+  const data=script('gemara/avodah-zarah.js');
+  const read=(addr,n)=>data.readings[data.units[addr][n-1]][2][0];
+  for(const [segment,n] of [[4,5],[5,7],[5,24],[5,25],[6,2],[6,3]]){
+    assert.match(read('[35,'+segment+']',n)[3],/Belagerungslager/);
+  }
+  assert.equal(read('[140,0]',5)[3],'ein Belagerungsheer');
+});
+
+test('Monetary readings explain the actual complement of דמי',()=>{
+  const read=(slug,addr,n)=>{
+    const data=script('gemara/'+slug+'.js');
+    return data.readings[data.units[addr][n-1]][2][0];
+  };
+  assert.match(read('bava-kamma','[84,3]',6)[5],/Leibesfrüchte|Föten|Kinder/);
+  const ket=read('ketubot','[166,9]',6);
+  const bek=read('bekhorot','[103,16]',25);
+  for(const entry of [ket,bek]){
+    assert.equal(entry[3],'den Gegenwert von');
+    assert.match(entry[5],/Grabstätte/);
+    assert.match(entry[5],/Maʾagarim/);
+  }
 });

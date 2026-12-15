@@ -230,6 +230,40 @@ window.MidrashRabbah = (() => {
       status === 'Nachprüfen' ? 'Vorschlag zur Nachprüfung' : 'Kontextvorschlag');
   }
 
+  // Compare heads only after the pointed token and its position have matched.
+  // A local head may omit all pointing or retain just the shin/sin dot.
+  function sameJerusalemHead(local, academy) {
+    const head = pointed(local), other = pointed(academy);
+    if (head === other) return true;
+    const bare = other.replace(/[\u05b0-\u05bc\u05c7]/gu, '');
+    return head === bare || head === bare.replace(/[\u05c1\u05c2]/gu, '');
+  }
+
+  // The local descriptions use both traditional and modern German verb labels.
+  const jerusalemTenses = {
+    Vergangenheit:/\bPerfekt\b/, Zukunft:/\bImperfekt\b/, Imperativ:/\bImperativ\b/,
+    Infinitiv:/\bInfinitiv(?:us)?\b/, Partizip:/\bPartizip\b/, Passivpartizip:/Passivpartizip|Partizip passiv|passives Partizip/i
+  };
+  function compatibleJerusalemGrammar(entry, description, label) {
+    if (/\boder\b|\?/.test(description)) return false;
+    if (description.includes('Aram.') && !label.includes('[ארמית]')) return false;
+    const grammar = description.replace(/[‘ʿ]/gu, '').replace('Grundstamm', 'Qal');
+    const stem = grammar.match(/\b(Qal|Nifal|Piel|Pual|Hifil|Hofal|Hitpael)\b/)?.[1];
+    const {features} = entry;
+    if (features.stem) {
+      const tense = features.tense?.[0];
+      return stem === features.stem[0] && (!tense || jerusalemTenses[tense]?.test(grammar));
+    }
+    if (stem || /\b(Verb|Infinitiv(?:us)?|Imperativ|Partizip|Perfekt|Imperfekt)\b/.test(grammar)) return false;
+    if (features.pos) {
+      const category = features.pos[0];
+      if (category === 'Herkunftsbezeichnung') return /Gentilizium|Herkunftsbezeichnung/.test(grammar);
+      if (category === 'Ortsname') return /Ortsname|Eigenname/.test(grammar);
+      return grammar.includes(category);
+    }
+    return !entry.description;
+  }
+
   // The reader has already fingerprinted the segment. Never transfer evidence
   // on the basis of an unpointed word or a parallel edition.
   function card(book, record, example, rel, word, location) {
@@ -243,13 +277,21 @@ window.MidrashRabbah = (() => {
         note:[explanation, source].filter(Boolean).join(' · ')};
       const hints = new Set([...(form.hints || []), form.unknown].filter(Boolean));
       const existing = form.analyses.filter(a => a.academy);
-      // Share one card action only for a unique matching Academy head. Keep
-      // the proposed grammar separate from the Academy's own analysis.
-      const matches = existing.filter(a => a.lemma === lemma);
-      if (matches.length === 1) proposal.cardEntry = matches[0];
-      if (existing.length) hints.add('Der Maʾagarim-Eintrag ist separat aufgeführt.');
+      const [academy] = existing;
+      const reading = record && book.readings[record[1]];
+      // Only a single direct reading qualifies. A comparison from another
+      // passage or one component of a compound must not acquire this gloss.
+      const merge = existing.length === 1 && !example && reading && record[0] === location[1] &&
+        book.units[location[0]]?.[2].some(row => row[0] === record[0] && row[4] === record[4]) &&
+        reading[1].length === 1 && !reading[2] && !reading[3] &&
+        sameJerusalemHead(lemma, academy.lemma) &&
+        compatibleJerusalemGrammar(academy, description, reading[1][0][0]);
+      const analyses = merge
+        ? [{...academy, ...proposal, head:academy.lemma, cardEntry:academy}]
+        : [proposal, ...existing];
+      if (!merge && existing.length) hints.add('Der Maʾagarim-Eintrag ist separat aufgeführt.');
       return {...form, status:status === 'Nachprüfen' ? 'partial' : 'candidate',
-        badge:jerusalemBadge(status), hints:[...hints], analyses:[proposal, ...existing]};
+        badge:jerusalemBadge(status), hints:[...hints], analyses};
     }
     if (!location || !word || !bavli.has(book.title)) return form;
     const hit = gemaraEntry(book,location[0],location[1],word);
