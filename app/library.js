@@ -4125,7 +4125,7 @@
     const word = g => { const [he, de] = TH.lemmaName(groups.get(g)?.key, place, I18N.lang === 'de' ? 'de' : 'en'); return { he, de: de || (g.startsWith('#') ? I18N.t('ohne Lexikonnummer') : '') }; };
     // Art des Ortes (nur Ortsnamen): Stämme fest, sonst nach dem Kartenort gleicher Schreibung (OpenBible), sonst „Volk“, wenn SDBH das Wort auch dort führt
     const TRIBES = new Set(['7205', '8095', '3878', '3063', '1835', '5321', '1410', '836', '3485', '2074', '3130', '1144', '669', '4519']);
-    const mapIdx = new Map(); if (code === '003001010') (window.BMAP?.places || []).forEach((p, i) => { const k = apCons(String(p[5] || '').split(/[,;/]/)[0]); if (k && !mapIdx.has(k)) mapIdx.set(k, i); });
+    const mapIdx = new Map(); if (['003001010', '003001008', '003001015'].includes(code)) (window.BMAP?.places || []).forEach((p, i) => { const k = apCons(String(p[5] || '').split(/[,;/]/)[0]); if (k && !mapIdx.has(k)) mapIdx.set(k, i); });
     const KIND = { settlement: 'town', campsite: 'town', 'district in settlement': 'town', structure: 'town', gate: 'town', fortification: 'town', region: 'region', island: 'region', 'people group': 'people',
       mountain: 'nature', 'mountain range': 'nature', 'mountain pass': 'nature', hill: 'nature', valley: 'nature', cliff: 'nature', rock: 'nature', 'natural area': 'nature', field: 'nature', forest: 'nature', garden: 'nature',
       river: 'water', 'body of water': 'water', spring: 'water', well: 'water', pool: 'water', wadi: 'water', ford: 'water', canal: 'water' };

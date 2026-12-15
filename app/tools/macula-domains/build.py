@@ -78,6 +78,9 @@ def build(book, code, chapters, number, src):
         if ol and strong.isdigit():
             m = re.match(r'^(\d+)(?: ([a-z]))?$', ol[0].split('/')[-1].strip())
             if m and m.group(2) and int(m.group(1)) == int(strong): strong = strong + m.group(2)
+        elif ol and not strong:  # MACULA ohne Nummer (oft zweiter Teil mehrteiliger Namen): Lemma des Westminster-Worts (siehe fill_strong.py)
+            m = re.match(r'^(\d+)(?: ([a-z]))?$', ol[0].split('/')[-1].strip())
+            if m: strong = m.group(1) + (m.group(2) or '')
         ch[cc][f'{vv}:{i}'] = [index(x) for x in cs] + [strong]
     payload = dict(source=SOURCE, codes=codes, ch=ch)
     text = HEAD + 'window.SDBH_DOM=window.SDBH_DOM||{};window.SDBH_DOM[' + json.dumps(book) + ']=' + json.dumps(payload, ensure_ascii=False, separators=(',', ':')) + ';\n'

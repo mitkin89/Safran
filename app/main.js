@@ -316,7 +316,26 @@ async function request(method, apiPath, body) {
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const winOf = e => BrowserWindow.fromWebContents(e.sender) || toolsWin || undefined;
 
-ipcMain.handle('api:get', (_e, p) => request('GET', p));
+// Ohne Sefaria-API: Inhaltsverzeichnis aus dem Export (bzw. dessen Kopie) und Namensvorschläge aus dem Katalog
+async function requestOffline(apiPath) {
+  if (apiPath === '/api/index') {
+    const toc = JSON.parse((await fetchBuffer('https://storage.googleapis.com/sefaria-export/table_of_contents.json')).toString('utf8'));
+    return { ok: true, status: 200, data: toc, error: null, offline: true };
+  }
+  const m = /^\/api\/name\/([^?]+)/.exec(apiPath);
+  if (m) {
+    const q = decodeURIComponent(m[1]).trim().toLowerCase(), cat = await loadCatalog();
+    const titles = [...new Set((cat && cat.catalog.books || []).map(b => b.title).filter(Boolean))];
+    const hits = titles.filter(t => t.toLowerCase().startsWith(q)).concat(titles.filter(t => !t.toLowerCase().startsWith(q) && t.toLowerCase().includes(q)));
+    return { ok: true, status: 200, data: { completions: hits.slice(0, 10) }, error: null, offline: true };
+  }
+  return null;
+}
+ipcMain.handle('api:get', async (_e, p) => {
+  const r = await request('GET', p);
+  if (r.ok || (r.status >= 400 && r.status < 500 && r.status !== 403 && r.status !== 429)) return r; // echte Antwort (auch „nicht gefunden“) bleibt
+  try { return (await requestOffline(p)) || r; } catch { return r; }
+});
 ipcMain.handle('api:post', (_e, p, b) => request('POST', p, b));
 ipcMain.handle('open:external', (_e, url) => {
   if (isSefaria(url) || isEdition(url) || isMaagarim(url)) return shell.openExternal(url);

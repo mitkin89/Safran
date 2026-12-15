@@ -113,6 +113,13 @@
   ["Yevamot", "12:10", "אַנְפִּילָה", "Filzschuhe", "inpilia", "001004001002"],
   ["Yoma", "2:2", "קלפי", "Urne, Kasten für die Lose", "κάλπη", "001004001003"],
   ["Yoma", "2:3", "נברשת", "Leuchter", "", "001004001012"],
-  ["Yoma", "4:1", "אַנְפִּילָה", "Filzschuhe", "inpilia", "001004001002"]
+  ["Yoma", "4:1", "אַנְפִּילָה", "Filzschuhe", "inpilia", "001004001002"],
+  ["Bava Metzia", "9:32", "אִיסָטִיס", "Färberwaid, eine Färbepflanze", "Isatis tinctoria", "001003001"],
+  ["Demai", "7:15", "אִיסָטִיס", "Färberwaid", "Isatis tinctoria", "001003001"],
+  ["Eruvin", "2:9", "בּוּרְגָּן", "Wachturm im Feld", "πύργος, burgus", "001005001003"],
+  ["Maasrot", "1:1", "אִצְטְרֻבָּל", "Zapfen der Zeder bzw. Pinie", "στρόβιλοι", "001004003004"],
+  ["Sheviit", "5:7", "אִיסָטִיס", "Färberwaid", "Isatis tinctoria", "001003001"],
+  ["Sukkah", "4:6", "סְטָו", "Säulenhalle", "στοά", "001005001001"],
+  ["Terumot", "4:5", "טרקסמון", "Zichorie, Endivie", "τρωξίμον, chicorium", "001003001"]
  ]
 }
