@@ -275,7 +275,15 @@ for (const [title, b] of books) {
 }
 // je Grundform die Kategorien ihrer deutschen Wiedergaben in der Mischna (r), häufigste zuerst
 for (const [k, r] of rHead) { const w = out[k] || (out[k] = {}); w.r = [...r].sort((a, b) => b[1] - a[1]); }
+// Kurzbedeutung eines gleich geschriebenen anderen Wortes (Levy: שָׁמֵן „fett“ statt שֶׁמֶן „Öl“, בִּצָּה „Sumpf“ statt בֵּיצָה „Ei“):
+// geben die Mischna-Übersetzungen eindeutig eine Sache wieder (≥ 70 %, ≥ 3 Belege) und hat die Punktierung der Kurzbedeutung
+// keine eigene Tanach-Kategorie, sperrt sie die Kategorie nicht
+let unblockN = 0; for (const w of Object.values(out)) { if (!(w.gu || w.gn) || !w.r || !w.dp || (w.sp && w.sp[w.dp])) continue;
+  const tot = w.r.reduce((t, x) => t + x[1], 0), top = w.r[0]; if (top[1] >= 3 && top[1] >= 0.7 * tot) { delete w.gu; delete w.gn; unblockN++; } }
+// 5h. geprüfte häufigste Sachwörter (sach-review.json): berichtigte Kategorie als redaktionelle Einordnung, null = kein Ding
+const SR = JSON.parse(fs.readFileSync(path.join(__dirname, 'sach-review.json'), 'utf8'));
+let srN = 0; for (const [k, [, code]] of Object.entries(SR.entries)) { const w = out[k] || (out[k] = {}); if (code) { w.ed = [code, '']; delete w.gn; delete w.gu; } else { w.gn = 1; delete w.ed; delete w.gc; } srN++; }
 fs.writeFileSync(path.join(ROOT, 'word-card-categories.js'), '// Erzeugt von tools/word-card-categories/build.cjs. SDBH-Kategorien aus MACULA Hebrew (CC BY-SA 4.0); Löw und Krauss nach ihren Registern in Safran.\nwindow.WORD_CARD_CATEGORIES=' + JSON.stringify(out) + ';\n');
 const count = f => Object.values(out).filter(w => w[f]).length;
-console.log({editorial: edN, krauss_cat: krN, gloss: glossN, lieberman: lbN, levy: levyN, jastrow: jaN, enStems: enCat.size, rendering: rHead.size, deStems: deCat.size, heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});
+console.log({reviewed: srN, unblocked: unblockN, editorial: edN, krauss_cat: krN, gloss: glossN, lieberman: lbN, levy: levyN, jastrow: jaN, enStems: enCat.size, rendering: rHead.size, deStems: deCat.size, heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});
 require('./talmud.cjs'); // Bavli und Yerushalmi (überschreibt index.js um die Talmud-Korpora ergänzt)

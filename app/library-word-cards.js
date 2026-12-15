@@ -22,7 +22,7 @@ window.LibraryWordCards = (() => {
     const lemma=(mishnah?.academy?'academy:'+mishnah.academy.code+':':mishnah?.corpus?mishnah.corpus+':':mishnah?'mishnah:':'corpus:')+head,info={corpus:true,head,greek,mishnah};fmHistOpen(greek,lemma,info,tab,rest);corpora.reset();
     const token=++wcToken;fmTrData=null;fmCur={lemma,greek,lem:[head],corpusOnly:true,dictionaryScope:mishnah?.dictionaries};host.$('#formsPanel').hidden=false;
     host.$('#fmHead').innerHTML='<span class="fmLem" dir="auto">'+host.esc(head)+'</span>'+(mishnah?.gloss?'<span class="fmGloss">'+host.esc(mishnah.gloss)+'</span>':'')+'<button type="button" class="wdict" data-q="'+host.esc(head)+'">'+host.esc(I18N.t('Im Wörterbuch nachschlagen'))+'</button>';
-    host.$('#wcBody').replaceChildren();host.$('#fmBody').replaceChildren();host.$('#fmConcordanceBody').replaceChildren();fmShowTab(tab);
+    host.$('#wcBody').replaceChildren();host.$('#fmBody').replaceChildren();host.$('#fmConcordanceBody').replaceChildren();fmShowTab(tab);glossCase(token);
     if(mishnah?.reading){
       const line=document.createElement('div');
       line.className='muted';
@@ -37,12 +37,18 @@ window.LibraryWordCards = (() => {
   }
   // Kurzbedeutung, wenn die Wortkarte ohne sie geöffnet wurde (z. B. aus dem Überblick): Safrans Mischna-Bedeutungen
   // (mishnah-meanings.js), sonst Levys erste Bedeutungsangabe (word-card-categories.js, dg)
+  // Kurzbedeutung der Mischna-/Tosefta-Karte: Substantive groß („Öl“ statt „öl“) nach Goldschmidts Großschreibung (mishnah-german-case.js)
+  async function glossCase(token){
+    if(I18N.lang!=='de')return;const L=await lazyScript('mishnah-german-case.js',()=>window.MISHNAH_GERMAN_CAPITALISED).catch(()=>null);if(!L||token!==wcToken)return;
+    const N=glossCase.set||(glossCase.set=new Set(L));
+    for(const g of host.$$('#fmHead .fmGloss')){const t=g.textContent,u=t.replace(/[\p{L}]+/gu,w=>w[0]===w[0].toLowerCase()&&N.has(w.toLowerCase())?w[0].toUpperCase()+w.slice(1):w);if(u!==t)g.textContent=u;}
+  }
   async function corpusGloss(head,morph,token){
     const [M,W]=await Promise.all([lazyScript('mishnah-meanings.js',()=>window.MishnahMeanings),lazyScript('word-card-categories.js',()=>window.WORD_CARD_CATEGORIES)]).catch(()=>[]);
     if(token!==wcToken||host.$('#fmHead .fmGloss'))return;
     let text='',src='';for(const m of [morph,'HNcmsa','HNcfsa'].filter(Boolean)){const r=M?.lookup({lemma:head,morph:m},I18N.lang==='de'?'de':'en');if(r?.text){text=r.text;break;}}
     if(!text&&I18N.lang==='de'){const k=String(head).normalize('NFD').replace(/[^\u05d0-\u05ea]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]);text=levyGlossFor(W,head);src=text?' title="'+host.esc(I18N.t('Erste Bedeutungsangabe bei Levy'))+'"':'';}
-    if(text)host.$('#fmHead .fmLem')?.insertAdjacentHTML('afterend','<span class="fmGloss"'+src+'>'+host.esc(text)+'</span>');
+    if(text){host.$('#fmHead .fmLem')?.insertAdjacentHTML('afterend','<span class="fmGloss"'+src+'>'+host.esc(text)+'</span>');glossCase(token);}
   }
   // Sachkategorien einer Mischna-/Tosefta-Grundform (word-card-categories.js): SDBH über das gleich geschriebene Tanach-Wort,
   // Löw (Pflanzen) und Krauss (Talmudische Archäologie) nach ihren Registern; Klick öffnet die Kategoriesuche bzw. die Stelle im Buch
@@ -54,7 +60,7 @@ window.LibraryWordCards = (() => {
     const ref=(x,cls)=>`<button type="button" class="fmCat ${cls}" data-sref="${e(x[1])}" title="${e(x[1])}">${e(x[0])}</button>`;
     const TH=window.LibraryThings,main=TH?.rabbinicMain(w,head),sd=main?.src==='tanach'?TH.rabbinicSdbh(w,head):null;
     if(main?.src==='lieberman'){parts.push(`<span class="fmCatSrc" title="${e(t('Bestimmung in Saul Liebermans Tosefta Kifschuta (zusammengefasst)'))}">${e(t('nach Lieberman'))}:</span> `+w.lb.slice(0,2).map(x=>{const d=TH.describeCode(x[2]);return `<button type="button" class="fmCat" data-code="${e(x[2])}" title="${e(x[0]+(x[1]?' · '+x[1]:''))}">${e(d.top)}${d.fine?' › '+e(d.fine):''}</button> <a class="fmLbRef" href="https://www.sefaria.org/${encodeURIComponent(x[3].replace(/ (\d+):(\d+)$/,'.$1.$2').replace(/ /g,'_'))}" title="${e(t('Stelle bei Sefaria öffnen'))}">${e(x[0])}${x[1]?' · <i>'+e(x[1])+'</i>':''}</a>`;}).join(' / '));}
-    else if(main?.src==='editorial'){const d=TH.describeCode(main.code);parts.push(`<span class="fmCatSrc" title="${e(t('Redaktionell eingeordnet (Safran) nach der Kurzbedeutung und der Worterklärung im Kommentar'))}">${e(t('redaktionell'))}:</span> <button type="button" class="fmCat" data-code="${e(main.code)}" title="${e(d.en||'')}">${e(d.top)}${d.fine?' › '+e(d.fine):''}</button> `+ref([t('Erklärung'),w.ed[1]],'fmCatBook'));}
+    else if(main?.src==='editorial'){const d=TH.describeCode(main.code);parts.push(`<span class="fmCatSrc" title="${e(t('Redaktionell eingeordnet (Safran) nach der Kurzbedeutung und der Worterklärung im Kommentar'))}">${e(t('redaktionell'))}:</span> <button type="button" class="fmCat" data-code="${e(main.code)}" title="${e(d.en||'')}">${e(d.top)}${d.fine?' › '+e(d.fine):''}</button> `+(w.ed[1]?ref([t('Erklärung'),w.ed[1]],'fmCatBook'):''));}
     else if(main){const cats=sd?TH.describeList(sd):TH.describeList([[main.code,1]]);parts.push(`<span class="fmCatSrc" title="${e(t(main.src==='de'?'Kategorie nach den deutschen Wiedergaben dieses Wortes in der Mischna (Mischnajot, Goldschmidt), eingeordnet über die Tanach-Interlinearen':main.src==='levy'?'Kategorie nach Levys Bedeutungsangabe, eingeordnet über die Tanach-Interlinearen':main.src==='jastrow'?'Kategorie nach Jastrows Bedeutungsangabe, eingeordnet über die englische Tanach-Interlineare (JPS 1985)':'SDBH-Kategorie des gleich geschriebenen Tanach-Wortes'))}">${e(t(main.src==='de'?'nach den Übersetzungen':main.src==='levy'?'nach Levy':main.src==='jastrow'?'nach Jastrow':'wie im Tanach'))}:</span> `+cats.map(c=>`<button type="button" class="fmCat" data-code="${e(c.code)}" title="${e(t('Alle Wörter dieser Kategorie im Tanach')+' · SDBH: '+c.en)}">${e(c.top)}${c.fine?' › '+e(c.fine):''}</button>`).join(' / '));}
     if(w.l&&!w.gu&&!w.gn&&(!main||TH.plantCode(main.code)))parts.push(`<span class="fmCatSrc">Löw:</span> `+w.l.slice(0,2).map(x=>ref(x,'fmCatBook')).join(' / ')+more(w.l,2));
     // Krauss' Wortregister nennt Fundstellen, keine Kategorie: nur der Paragraph, klar als „besprochen bei“ bezeichnet
