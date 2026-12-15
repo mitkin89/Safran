@@ -438,7 +438,6 @@ word	lemma	morph	gloss	role	subject
 גּוֹמֶר	גומר	HNp	Gomer	e	-
 גּוּבְרִין	-	-	Männer	e	-
 גּוּלְפָּא	גלפא	HNcfsa	Krug	e	-
-גּוּף	גוף	HVqc	verschließen	e	-
 גּוּצָא	-	-	klein	e	-
 גוֹבָר	-	-	überwiegt	e	-
 גוֹג	גוג	HNp	Gogs	e	-
@@ -499,7 +498,7 @@ word	lemma	morph	gloss	role	subject
 דְּמוֹתְבִי	ד/יתב	ATr/Varmpa	sie legen ab	e	-
 דְּמוֹתֵיב	ד/יתב	ATr/Varmsa	der das Wort ergreift	e	-
 דְּמוּת	דמות	HNcfsa	Gleichnis	e	-
-דְּנִדְחוּ	ד/דחה	ATr/VNp3cp	sie wurden zurückgewiesen	e	-
+דְּנִדְחוּ	ד/דחה	HTr/VNp3cp	dass sie verschoben wurden	e	-
 דְּעִיגְלָא	ד/עגלא	ATr/Ncmsd	eines Kalbes	e	-
 דְּעַמְיָה	-	-	die bei ihm sind	e	-
 דְּעָיְילִינַן	ד/עלל	ATr/Vqrmpa	dass wir eintreten	e	1cp
@@ -1324,8 +1323,8 @@ word	lemma	morph	gloss	role	subject
 יְהִירָן	-	-	hochmütig	e	-
 יְהִירוּתָא	-	-	Hochmut	e	-
 יְהָבְךָ	יהב	HNcmsc/Sp2ms	deine Last	e	-
-יְהוֹיָכִין	יהויכין	HNp	Jojachin. Vergleiche	e	-
-יְהוֹיָקִים	יהויקים	HNp	Jojakim. Vergleiche	e	-
+יְהוֹיָכִין	יהויכין	HNp	Jojachin	e	-
+יְהוֹיָקִים	יהויקים	HNp	Jojakim	e	-
 יְהוֹנָתָן	יהונתן	HNp	Jonathan	e	-
 יְהוֹשָׁפָט	יהושפט	HNp	Joschafat	e	-
 יְהוֹשֻׁעַ	יהושוע	HNp	Joschua	e	-

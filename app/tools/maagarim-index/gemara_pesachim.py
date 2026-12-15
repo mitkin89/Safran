@@ -134,18 +134,57 @@ class Comparison(er.Comparison):
             self.review = YomaReview()
         self.table = comparison_table(title)
         self.pending = {}
+        self.proposals = {}
         if title in WITH_PENDING:
             for row in table(book_slug(title) + '-pending'):
                 ref = row['ref']
                 if ref in self.pending or row['status'] not in ('open', 'partial'):
                     raise ValueError(row)
                 self.pending[ref] = (row['word'], row['status'])
+            for row in table('gap-proposals'):
+                if row['title'] not in WITH_PENDING:
+                    raise ValueError(row)
+                if row['title'] != title:
+                    continue
+                morph = row['morph']
+                if (not all(row.values()) or row['role'] not in sc.ROLES
+                        or not re.fullmatch(r'[HA][a-zA-Z0-9/]+', morph) or incomplete(morph)
+                        or not re.fullmatch(r'[א-ת]+(?:/[א-ת]+)*', row['lemma'])
+                        or not re.fullmatch(r'-|[123][mfc][sp]', row['subject'])
+                        or len(row['lemma'].split('/')) != sum(
+                            not part.startswith('S') for part in morph[1:].split('/'))):
+                    raise ValueError(row)
+                for ref in row['refs'].split():
+                    if ref in self.proposals or ref in self.pending:
+                        raise ValueError(f'Duplicate {title} proposal at {ref}')
+                    self.proposals[ref] = row
+
+    def fill_gap(self, ref, word, status, options):
+        # Apply after contextual analysis so proposals cannot influence their neighbours.
+        row = self.proposals.pop(ref)
+        prior = options[0] if options else ('',) * 7
+        if (row['word'] != word or status.endswith('-terminal') or prior[3] or prior[6]
+                or (row['prior_lemma'], row['prior_morph']) != (prior[0] or '-', prior[1] or '-')):
+            raise ValueError(f'Changed {self.title} gap at {ref} {word}')
+        lemma, morph = row['lemma'], row['morph']
+        role = sc.ROLES[row['role']]
+        note = 'Vorschlag nach der punktierten Wortform. Bedeutung und Satzfunktion bleiben vorläufig.'
+        if prior[0]:
+            if (lemma, morph) != prior[:2]:
+                note += f' Früherer Ansatz {prior[0]} {prior[1]} ({prior[2]}).'
+            elif row['role'] == 'e' and prior[4]:
+                role = prior[4]
+        first = reading(lemma, morph, WITH_PENDING[self.title] + ' · ergänzender Formvorschlag',
+                        row['gloss'], role, note, row['subject'].strip('-'))
+        return book_slug(self.title) + '-tentative', (first, *options[1:])
 
     def check(self, daf, n, i, word, record, status, options, original):
         required = (0, 1, 3, 4)
         # A missing reading is a real Gemara position. Never treat it as a
         # quotation or silently allow a formerly complete position to regress.
         ref = f'{daf}:{n}.{i}'
+        if ref in self.proposals:
+            status, options = self.fill_gap(ref, word, status, options)
         pending = self.pending.pop(ref, None)
         if not options or not all(options[0][j] for j in required) or incomplete(options[0][1]):
             kind = 'partial' if options else 'open'
@@ -159,6 +198,8 @@ class Comparison(er.Comparison):
     def save(self, db):
         if self.pending:
             raise ValueError(f'Unused {self.title} pending entry at {next(iter(self.pending))}')
+        if self.proposals:
+            raise ValueError(f'Unused {self.title} proposal at {next(iter(self.proposals))}')
         if self.review:
             self.review.save(db)
         db.execute(er.SCHEMA.replace('eruvin_abgleich', self.table))

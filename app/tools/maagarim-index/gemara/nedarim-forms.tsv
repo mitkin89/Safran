@@ -381,7 +381,6 @@ word	lemma	morph	gloss	role	subject	usage
 גֹאֵל	גאל	HVqrmsa	erlöst	e	-	-
 גֻּולְגָּלְתָּא	גולגלתא	ANcfsd	Kopfsteuer	e	-	-
 גּוּלְפָּא	-	-	Krug	e	-	-
-גּוּף	גוף	HVqc	verschließen	e	-	-
 גּוּצָּא	גוצא	ANcmsd	klein	e	-	-
 גּוּשׁ	גוש	HNcmsa	Erdklumpen, Gusch	e	-	-
 גוֹלָה	גולה	HNcfsa	Exil	e	-	-
@@ -472,7 +471,7 @@ word	lemma	morph	gloss	role	subject	usage
 דְּמַתְיָא	ד/אתי	ATr/Varfsa	bis sie bringt	e	-	-
 דְּנִגְנַב	ד/גנב	ATr/Ncmsa	Dieb	e	-	-
 דְּנִדְרָא	ד/נדר	ATr/Ncmsd	des Gelübdes	e	-	term
-דְּנִסְתַּחֲפָה	ד/סחף	ATr/VNp3fs	wurde weggeschwemmt	e	-	-
+דְּנִסְתַּחֲפָה	ד/סחף	HTr/VNp3fs	wurde weggeschwemmt	e	-	-
 דְּנִשּׂוּאִין	נשוא	HNcmpa	verheiratet	e	-	-
 דְּנוֹדֵר	-	-	geloben	e	-	-
 דְּנוֹלָד	-	-	eines neuen Umstands	e	-	-
@@ -499,7 +498,7 @@ word	lemma	morph	gloss	role	subject	usage
 דְּ״יָנִיא	-	-	dass er hindert	e	-	-
 דְּ״כִי	-	-	bei „denn“	e	-	-
 דְּ״כַאֲשֶׁר	ד/כ/אשר	ATr/R/Tr	der, die, das	e	-	-
-דְּ״נִבְנְתָה	ד/בנה	ATr/VNp3fs	bauen	e	-	-
+דְּ״נִבְנְתָה	ד/בנה	HTr/VNp3fs	dass „sie wurde erbaut“	e	-	-
 דְּ״נוֹלָדִים	-	-	der künftig Geborenen	e	-	-
 דְאִיתְיַילְדָן	ד/ילד	ATr/Vip3fp	die geboren wurden	e	-	-
 דְאִמִּךְ	ד/אם	ATr/Ncfsc/Sp2ms	deiner Mutter	e	-	-

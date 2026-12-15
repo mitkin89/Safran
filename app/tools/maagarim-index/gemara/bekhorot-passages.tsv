@@ -1,6 +1,6 @@
 ref	word	lemma	morph	subject	role	gloss	note
 2a:2.2	כׇּל	כל	HNcmsc	-	z	alle	-
-2a:2.3	הָנֵי	הני	APd	-	h	diese Fälle	-
+2a:2.3	הָנֵי	הני	APdxcp	-	h	diese Fälle	Demonstrativ im Plural. Die Wendung verweist auf mehrere Fälle oder Aussagen.
 2a:2.4	לְמָה	ל/מה	HR/Pi	-	f	wozu	-
 2a:2.5	לִי	ל	AR/Sp1cs	-	i	mir	-
 2a:3.1	צְרִיכִי	צריך	AAampa	-	y	sie sind nötig	-
@@ -42,6 +42,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:4.15	דִּפְטוּרָה	ד/פטור	ATr/Aafsa	-	y	dass sie befreit ist	Das Femininum פטורה nimmt שותפות wieder auf. Die Antwort grenzt die Mischna gegen Rabbi Jehudas Auffassung ab.
 2a:4.16	מִן	מן	HR	-	r	von	-
 2a:4.17	הַבְּכוֹרָה	ה/בכורה	HTd/Ncfsa	-	B	der Erstgeburtsabgabe	-
+2a:12.13	בְּשׇׁוְויוֹ	ב/שווי	HR/Ncmsc/Sp3ms	-	b	nach seinem Wert	Die Schätzung bestimmt die Hälfte des Wertes, die der Priester bekommt.
+2b:2.25	לְפַטּוֹמַהּ	ל/פטם	AR/Vpc/Sp3fs	-	I	um sie zu mästen	Das feminine Objekt des Infinitivs ist die trächtige בהמה.
+2b:7.24	לְפַטּוֹמַהּ	ל/פטם	AR/Vpc/Sp3fs	-	I	um sie zu mästen	Das Suffix bezeichnet wiederum das trächtige Tier im Gegensatz zum Fötus.
+36a:8.16	דְּנִיכָּר	ד/נכר	HTr/VNrmsa	-	a	der erkennbar ist	Der Relativsatz bestimmt den Makel מומא.
 61a:13.1	אָמְרִי	אמר	AVqrmpa	-	v	sie antworten	-
 61a:13.2	הָתָם	התם	AD	-	R	dort	-
 61a:13.3	כֵּיוָן	כיון	AC	-	l	da	-

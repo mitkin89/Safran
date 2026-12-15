@@ -523,38 +523,41 @@ test('Sukkah 2a–56b retains quotation gaps and identifies readings by address 
   assert.equal(first('[111,7]',25,'יֹאכֵלוּ״').gloss,'sie werden essen');
 });
 
+const gapProposals=fs.readFileSync(path.join(app,'tools/maagarim-index/gemara/gap-proposals.tsv'),'utf8')
+  .trimEnd().split('\n').slice(1).map(line=>line.split('\t'));
+
 for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
   ['Beitzah','beitzah',78,22892,78,2701],
   ['Rosh Hashanah','rosh-hashanah',67,21440,66,2168],
   ['Taanit','taanit',59,24469,77,2592],
-  ['Megillah','megillah',61,27164,75,2951],
+  ['Megillah','megillah',61,27164,76,2951],
   ['Moed Katan','moed-katan',55,21592,61,2336],
   ['Chagigah','chagigah',51,17194,110,1628],
-  ['Yevamot','yevamot',241,76582,712,8877],
+  ['Yevamot','yevamot',241,76582,714,8877],
   ['Ketubot','ketubot',222,66420,724,8430],
-  ['Nedarim','nedarim',176,28567,1210,3708],
+  ['Nedarim','nedarim',176,28567,1215,3708],
   ['Nazir','nazir',129,23867,1392,3167],
-  ['Sotah','sotah',96,33922,773,3186],
-  ['Gittin','gittin',178,55667,1026,6995],
-  ['Kiddushin','kiddushin',162,55539,998,6297],
-  ['Bava Kamma','bava-kamma',236,80213,92,9297,1832],
-  ['Bava Metzia','bava-metzia',235,79378,67,9981,2223],
-  ['Bava Batra','bava-batra',349,83583,84,9915,2387],
-  ['Sanhedrin','sanhedrin',223,96146,127,9335,2385],
-  ['Makkot','makkot',46,15191,71,1605,230],
-  ['Shevuot','shevuot',95,29130,60,3467,513],
-  ['Avodah Zarah','avodah-zarah',150,48585,78,5723,1526],
-  ['Horayot','horayot',25,11675,86,1411,159],
-  ['Zevachim','zevachim',236,63998,68,6843,1585],
-  ['Menachot','menachot',217,66743,68,6918,1735],
-  ['Chullin','chullin',281,85644,88,10426,2902],
-  ['Bekhorot','bekhorot',119,36655,65,4047,1050],
-  ['Arakhin','arakhin',65,21836,62,2373,509],
-  ['Temurah','temurah',65,21349,53,2562,477],
-  ['Keritot','keritot',53,23739,86,2554,452],
-  ['Meilah','meilah',41,6287,72,761,135],
-  ['Tamid','tamid',12,2496,141,282,96],
-  ['Niddah','niddah',143,47077,332,5533,1063],
+  ['Sotah','sotah',96,33922,774,3186],
+  ['Gittin','gittin',178,55667,1028,6995],
+  ['Kiddushin','kiddushin',162,55539,999,6297],
+  ['Bava Kamma','bava-kamma',236,80213,96,9297,1643],
+  ['Bava Metzia','bava-metzia',235,79378,71,9981,2071],
+  ['Bava Batra','bava-batra',349,83583,175,9915,2254],
+  ['Sanhedrin','sanhedrin',223,96146,134,9335,2313],
+  ['Makkot','makkot',46,15191,75,1605,208],
+  ['Shevuot','shevuot',95,29130,62,3467,487],
+  ['Avodah Zarah','avodah-zarah',150,48585,82,5723,1464],
+  ['Horayot','horayot',25,11675,112,1411,151],
+  ['Zevachim','zevachim',236,63998,70,6843,1120],
+  ['Menachot','menachot',217,66743,73,6918,1229],
+  ['Chullin','chullin',281,85644,92,10426,2458],
+  ['Bekhorot','bekhorot',119,36655,69,4047,846],
+  ['Arakhin','arakhin',65,21836,64,2373,446],
+  ['Temurah','temurah',65,21349,59,2562,387],
+  ['Keritot','keritot',53,23739,88,2554,363],
+  ['Meilah','meilah',41,6287,76,761,114],
+  ['Tamid','tamid',12,2496,144,282,88],
+  ['Niddah','niddah',143,47077,362,5533,976],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -598,6 +601,20 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
       }
     }
     assert.equal(pending.size,0);
+    for(const [book,word,,,lemma,morph,,,gloss,refs] of gapProposals){
+      if(book!==title) continue;
+      for(const ref of refs.split(' ')){
+        const [segment,n]=ref.split('.');
+        const addr=address(segment);
+        const id=data.units[addr][n-1];
+        const [surface,status,options]=data.readings[id];
+        assert.deepEqual([surface,status],[word,slug+'-tentative'],ref);
+        assert.deepEqual([options[0][0],options[0][1],options[0][3]],[lemma,morph,gloss],ref);
+        const card=at(addr,n-1,word,edition).analyses.find(a=>a.gemara);
+        assert.match(card.gemara,/unsichere Analyse/,ref);
+        assert.match(card.note,/vorläufig/,ref);
+      }
+    }
     const firstPage=title==='Tamid'?50:['Yevamot','Nedarim','Sanhedrin','Shevuot','Keritot'].includes(title)?3:2;
     // Nedarim 45b, 52a and 57a contain only Mishnah. Nazir 33b is empty. Bava Batra 158a is Mishnah.
     // Zevachim 71a and 112b and Tamid 30b and 31a contain only Mishnah.

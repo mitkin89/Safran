@@ -1753,7 +1753,7 @@ ref	word	prior_lemma	prior_morph	lemma	morph	role	subject	gloss	note
 122b:7.4	נִיטָּלִין	נטל	HNcmpa	נטל	HVNrmpa	p	-	dürfen bewegt werden	Das Nifalpartizip im Plural bezeichnet die Zulässigkeit des Bewegens von Gegenständen.
 122b:9.7	נִיטָּלִין	נטל	HVNrmpa	נטל	HVNrmpa	p	-	dürfen bewegt werden	Das Nifalpartizip im Plural bezeichnet die Zulässigkeit des Bewegens von Gegenständen.
 122b:9.16	נִיטָּלִין	נטל	HNcmpa	נטל	HVNrmpa	p	-	dürfen bewegt werden	Das Nifalpartizip im Plural bezeichnet die Zulässigkeit des Bewegens von Gegenständen.
-122b:14.8	דְּ״נִיטָּלִין״	דניטל	ANcxpa	ד/נטל	ATr/VNrmpa	q	-	dass es heißt „sie dürfen bewegt werden“	קתני verweist auf den Wortlaut mit dem passiven hebräischen Partizip.
+122b:14.8	דְּ״נִיטָּלִין״	דניטל	ANcxpa	ד/נטל	HTr/VNrmpa	q	-	dass es heißt „sie dürfen bewegt werden“	קתני verweist auf den Wortlaut mit dem passiven hebräischen Partizip.
 123a:4.21	לְטַלְטְלוֹ	טלטל	HVpc	ל/טלטל	HR/Vpc/Sp3ms	I	-	ihn zu bewegen	Auf die Erlaubnis oder das Verbot folgt ein Infinitiv mit ל und maskulinem Objektsuffix.
 123b:8.8	נִיטָּלִין	נטל	HVNrmpa	נטל	HVNrmpa	p	-	dürfen bewegt werden	Das Nifalpartizip im Plural bezeichnet die Zulässigkeit des Bewegens von Gegenständen.
 123b:8.31	נִיטָּלִין	נטל	HVNrmpa	נטל	HVNrmpa	p	-	dürfen bewegt werden	Das Nifalpartizip im Plural bezeichnet die Zulässigkeit des Bewegens von Gegenständen.
@@ -2445,3 +2445,28 @@ ref	word	prior_lemma	prior_morph	lemma	morph	role	subject	gloss	note
 157a:9.21	אַשְּׁאֵלָה	שאלה	HNcfsa	א/שאלה	AR/Ncfsa	b	-	auf die Bitte um Aufhebung	Die Stelle bezieht die Lehre auf die Aufhebung eines Gelübdes.
 157a:12.1	וְנִשְׁאָלִים	ונשאל	ANcxpa	ו/שאל	HC/VNrmpa	p	-	und man bittet um Entbindung	Das Nifal mit לנדרים bezeichnet das Ersuchen um Aufhebung von Gelübden.
 157a:12.5	כְּשֶׁלֹּא	לא	HNcmsa	כ/ש/לא	HR/Tr/Tn	l	-	wenn nicht	Temporale Einleitung mit Negation vor היה לו פנאי.
+48b:10.3	מַסְפּוֹרֶת	מספרת	HNcmsa	מספרת	HNcfsa	c	-	Schere	של פרקים beschreibt die zerlegbare Schere neben dem Messer.
+58b:11.14	מַסְפּוֹרֶת	מספרת	HNcmsa	מספרת	HNcfsa	c	-	Schere	של פרקים beschreibt die zerlegbare Schere neben dem Messer.
+75b:8.18	אֲשֵׁרָה	אשרה	HNcfsa	אשרה	HNcfsa	g	-	eines Kultbaums	In עצי אשרה bestimmt der Kultbaum die Herkunft des Holzes.
+75b:8.26	אֲשֵׁרָה	אשרה	HNcfsa	אשרה	HNcfsa	g	-	eines Kultbaums	In עצי אשרה bestimmt der Kultbaum die Herkunft des Holzes.
+75b:8.30	אֲשֵׁרָה	אשרה	HNcfsa	אשרה	HNcfsa	g	-	eines Kultbaums	In עצי אשרה bestimmt der Kultbaum die Herkunft des Holzes.
+48a:9.18	הַצַּוָּאר	ה/צואר	HTd/Ncmsa	ה/צואר	HTd/Ncmsa	g	-	des Halses	בית הצואר bezeichnet die Halsöffnung eines Gewands.
+48a:12.8	הַצַּוָּאר	ה/צואר	HTd/Ncmsa	ה/צואר	HTd/Ncmsa	g	-	des Halses	בית הצואר bezeichnet die Halsöffnung eines Gewands.
+53a:13.18	בְּצַוָּארָהּ	ב/צואר	HR/Ncmsc/Sp3fs	ב/צואר	HR/Ncmsc/Sp3fs	b	-	an ihrem Hals	Die Glocke hängt am Hals des Tiers.
+57a:16.10	שֶׁבְּצַוְּארֵיהֶן	ש/ב/צואר	HTr/R/Ncmpc/Sp3fp	ש/ב/צואר	HTr/R/Ncmpc/Sp3fp	a	-	an ihren Hälsen	Das Suffix verweist auf die Trägerinnen der Bänder.
+57a:16.18	שֶׁבְּצַוְּארֵיהֶן	ש/ב/צואר	HTr/R/Ncmpc/Sp3fp	ש/ב/צואר	HTr/R/Ncmpc/Sp3fp	a	-	an ihren Hälsen	Das Suffix verweist auf die Trägerinnen der Bänder.
+58a:9.6	שֶׁבְּצַוָּארָהּ	ש/ב/צואר	HTr/R/Ncmsc/Sp3fs	ש/ב/צואר	HTr/R/Ncmsc/Sp3fs	a	-	an ihrem Hals	ש bestimmt den Gegenstand am Hals des Tiers näher. Gegenstück ist שבכסותה.
+58a:9.15	שֶׁבְּצַוָּארָהּ	ש/ב/צואר	HTr/R/Ncmsc/Sp3fs	ש/ב/צואר	HTr/R/Ncmsc/Sp3fs	a	-	an ihrem Hals	ש bestimmt den Gegenstand am Hals des Tiers näher. Gegenstück ist שבכסותה.
+58a:18.8	שֶׁבְּצַוָּארָהּ	ש/ב/צואר	HTr/R/Ncmsc/Sp3fs	ש/ב/צואר	HTr/R/Ncmsc/Sp3fs	a	-	an ihrem Hals	ש bestimmt den Gegenstand am Hals des Tiers näher. Gegenstück ist שבכסותה.
+58a:18.14	שֶׁבְּצַוָּארָהּ	ש/ב/צואר	HTr/R/Ncmsc/Sp3fs	ש/ב/צואר	HTr/R/Ncmsc/Sp3fs	a	-	an ihrem Hals	ש bestimmt den Gegenstand am Hals des Tiers näher. Gegenstück ist שבכסותה.
+64a:2.36	בְּצַוַּאר	ב/צואר	HR/Ncmsa	ב/צואר	HR/Ncmsc	b	-	am Hals	Die folgende Bezeichnung gibt an, an wessen Hals etwas hängt.
+64b:17.13	בְּצַוָּארָהּ	ב/צואר	HR/Ncmsc/Sp3fs	ב/צואר	HR/Ncmsc/Sp3fs	b	-	an ihrem Hals	Die Glocke hängt am Hals des Tiers.
+66b:21.20	צַוָּאר	צואר	HNcmsa	צואר	HNcmsa	g	-	des Halses	Im Ausdruck דבי צואר ist der Bereich am Hals gemeint.
+125a:10.25	בְּצַוַּאר	ב/צואר	HR/Ncmsa	ב/צואר	HR/Ncmsc	b	-	am Hals	Die folgende Bezeichnung gibt an, an wessen Hals etwas hängt.
+125a:11.8	בְּצַוַּאר	ב/צואר	HR/Ncmsa	ב/צואר	HR/Ncmsc	b	-	am Hals	Die folgende Bezeichnung gibt an, an wessen Hals etwas hängt.
+141b:21.9	בְּצַוָּארוֹ	ב/צואר	HR/Ncmsc/Sp3ms	ב/צואר	HR/Ncmsc/Sp3ms	b	-	an seinem Hals	Das Suffix bezieht sich auf das Kind, an dessen Hals der Beutel hängt.
+141b:21.18	בְּצַוָּארוֹ	ב/צואר	HR/Ncmsc/Sp3ms	ב/צואר	HR/Ncmsc/Sp3ms	b	-	an seinem Hals	Das Suffix bezieht sich auf das Kind, an dessen Hals der Beutel hängt.
+141b:22.6	בְּצַוָּארוֹ	ב/צואר	HR/Ncmsc/Sp3ms	ב/צואר	HR/Ncmsc/Sp3ms	b	-	an seinem Hals	Das Suffix bezieht sich auf das Kind, an dessen Hals der Beutel hängt.
+141b:26.6	בְּצַוָּארוֹ	ב/צואר	HR/Ncmsc/Sp3ms	ב/צואר	HR/Ncmsc/Sp3ms	b	-	an seinem Hals	Das Suffix bezieht sich auf das Kind, an dessen Hals der Beutel hängt.
+49a:6.7	גּוּף	גוף	HVqc	גוף	HNcmsa	o	-	einen Körper	תפילין צריכין גוף נקי verlangt einen reinen Körper. נקי ist dessen Attribut.
+130a:15.6	גּוּף	גוף	HVqc	גוף	HNcmsa	o	-	einen Körper	Die Aussage über den reinen Körper beim Tragen der Tefillin wird aus 49a wieder aufgenommen.

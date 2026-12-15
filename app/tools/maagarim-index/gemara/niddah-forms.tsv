@@ -102,7 +102,6 @@ word	lemma	morph	gloss	role	subject	usage
 אַשְׁמוֹעִינַן	שמע	AVap3ms/Sp1cp	er lehrte uns	e	-	-
 אַתְקֵין	תקן	AVap3ms	richtete ein	e	-	-
 אָדוֹם	אדום	HAamsa	rot	e	-	term
-אָטוּם	אטם	HVqsmsa	verschließen	e	-	-
 אׇהֳלִי	אהל	HNcmsc/Sp1cs	Zelt	e	-	-
 אוֹדְךָ	ידה	HVhi1cs/Sp2ms	ich danke dir	e	-	-
 אוֹלוֹדֵי	ילד	AVac	das Erzeugen von	e	-	-
@@ -390,7 +389,6 @@ word	lemma	morph	gloss	role	subject	usage
 גּוֹיָה	-	-	Volk	e	-	-
 גּוּבְרֵיהּ	גבר	ANcmsc/Sp3ms	sein Mann	e	-	-
 גּוּלְגּוֹלֶת	גולגולת	HNcfsa	Schädel	e	-	-
-גּוּף	גוף	HVqc	verschließen	e	-	-
 גּוּפַיְיהוּ	גוף	ANcmpc/Sp3mp	ihre Körper	e	-	-
 גּוּשׁ	גוש	HNcmsa	Erdklumpen, Gusch	e	-	-
 גׇּזִּי	גזז	HVqv2fs	schere ab	e	-	-
@@ -451,7 +449,7 @@ word	lemma	morph	gloss	role	subject	usage
 דְּמָרָא	ד/מרא	ATr/Ncfsd	Hacke	e	-	-
 דְּמוּת	-	-	Gestalt	e	-	-
 דְּנִטְמָא	ד/נטמא	ATr/Ncmsd	der unrein wurde	e	-	-
-דְּנֶעֱקַר	ד/עקר	ATr/VNp3ms	entfernen	e	-	-
+דְּנֶעֱקַר	ד/עקר	HTr/VNp3ms	dass es sich ablöste	e	-	-
 דְּנָח	ד/נוח	ATr/Vqp3ms	dass es zur Ruhe kam	e	-	-
 דְּנָסְיבִי	ד/נסב	ATr/Vqrmpa	sie heiraten	e	-	-
 דְּעַמְרָא	ד/עמר	ATr/Ncmsd	aus Wolle	e	-	-

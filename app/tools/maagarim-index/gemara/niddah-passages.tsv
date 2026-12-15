@@ -2,7 +2,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:6.2	מַאי	מאי	APi	-	f	was ist	-
 2a:6.3	טַעְמֵיהּ	טעם	ANcmsc/Sp3ms	-	s	sein Grund	-
 2a:6.4	דְּשַׁמַּאי	ד/שמאי	ATr/Np	-	g	der Schammais	-
-2a:6.5	קָסָבַר	קא/סבר	AT/Vqp3ms	-	v	er vertritt die Auffassung	-
+2a:6.5	קָסָבַר	קא/סבר	AT/Vqrmsa	-	p	er vertritt die Auffassung	קא mit aktivem Partizip drückt die Auffassung Schammais aus.
 2a:6.6	הַעֲמֵד	עמד	HVhv2ms	-	p	belasse	-
 2a:6.7	אִשָּׁה	אשה	HNcfsa	-	o	eine Frau	-
 2a:6.8	עַל	על	HR	-	r	bei	-
@@ -90,6 +90,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 2b:6.11	הַשְׁתָּא	השתא	AD	-	D	erst jetzt	-
 2b:6.12	הוּא	הוא	APp3ms	-	K	ist es	-
 2b:6.13	דַּחֲסַר	ד/חסר	ATr/Vqp3ms	-	p	dass es an Wasser verlor	Die parallelen Einwände beziehen השתא erst auf den Zeitpunkt der Blutung, dann auf das Absinken des Wasserstands.
+3a:19.18	הֶעֱמִידוּהוּ	עמד	HVhp3cp/Sp3ms	-	p	sie hielten es zurück	Subjekt sind die Wände des Mutterleibs. Das Suffix verweist auf das Blut.
+3a:22.6	לְהַאיְךְ	ל/האיך	AR/Pdms	-	b	nach jener	האיך bestimmt לישנא und verweist auf die andere Fassung der Erklärung.
+3b:1.7	לְהַאיְךְ	ל/האיך	AR/Pdms	-	b	nach jener	Die Alternative zu להני לישני ist die einzelne andere Fassung.
 13a:2.2	מַאי	מאי	APi	-	f	worin	-
 13a:2.3	שְׁנָא	שנא	AVqp3ms	-	p	liegt der Unterschied	-
 13a:2.4	נָשִׁים	אשה	HNcfpa	-	Thema	bei Frauen	-
@@ -107,6 +110,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 13a:2.16	הַרְגָּשָׁה	הרגשה	HNcfsa	-	g	mit Erregung	הרגשה bezeichnet hier die von der Gemara vorausgesetzte sexuelle Erregung bei der Untersuchung. Auf 57b geht es um die Wahrnehmung eines Blutabgangs.
 13a:2.17	נִינְהוּ	נינהו	APp3mp	-	K	gehören	-
 13a:2.18	תִּקָּצֵץ	קצץ	HVNi3fs	-	q	sie soll abgehauen werden	Das feminine Verb bezieht sich auf יד in der besprochenen Mischna. Die spätere Diskussion fragt, ob die drastische Formulierung ein Urteil oder einen Fluch meint.
+18a:8.15	אָטוּם	אטם	HVqsmsa	-	a	unvollständig ausgebildet	Zum Ausdruck גוף אטום siehe die Definition in Niddah 23b,16. Der Umfang des fehlenden Körperteils ist strittig.
 21a:9.2	אָמַר	אמר	HVqp3ms	-	v	sagte	-
 21a:9.3	רַב	רב	HNcmsa	-	t	Rav	-
 21a:9.4	יְהוּדָה	יהודה	HNp	-	S	Jehuda	Rav Jehuda überliefert Samuels Erklärung zu Rabbi Jehuda. Die vier Blutarten werden im weiteren Verlauf nach ihrer Farbe bestimmt.
@@ -128,7 +132,33 @@ ref	word	lemma	morph	subject	role	gloss	note
 21a:9.20	מִינֵי	מין	HNcmpc	-	c	Arten	-
 21a:9.21	דָמִים	דם	HNcmpa	-	g	von Blut	-
 21a:9.22	טְהוֹרָה	טהור	HAafsa	-	y	ist sie rein	-
-31b:21.2	הֵיכִי	היכי	APi	-	f	wie	-
+23b:15.8	אָטוּם	אטם	HVqsmsa	-	y	ist verschlossen	Das Prädikat betrifft die Speiseröhre.
+23b:16.1	תָּנוּ	תני	AVqp3mp	-	v	es lehrten	-
+23b:16.2	רַבָּנַן	רבנן	ANcmpa	-	S	die Rabbinen	-
+23b:16.3	הַמַּפֶּלֶת	ה/נפל	HTd/Vhrfsa	-	Thema	eine Frau, die eine Fehlgeburt hat	-
+23b:16.4	גּוּף	גוף	HNcmsa	-	o	Körper	אטום beschreibt die Gestalt des abgegangenen Körpers.
+23b:16.5	אָטוּם	אטם	HVqsmsa	-	a	unvollständig ausgebildet	Zum Ausdruck גוף אטום siehe die Definition in Niddah 23b,16. Der Umfang des fehlenden Körperteils ist strittig.
+23b:16.6	אֵין	אין	HTn	-	m	ist nicht	-
+23b:16.7	אִמּוֹ	אם	HNcfsc/Sp3ms	-	s	seine Mutter	-
+23b:16.8	טְמֵאָה	טמא	HAafsa	-	y	unrein	-
+23b:16.9	לֵידָה	לידה	HNcfsa	-	e	wegen der Geburt	-
+23b:16.10	וְאֵיזֶהוּ	ו/איזה/הוא	HC/Pi/Pp3ms	-	f	und was ist	איזהו führt die Frage nach der Definition von גוף אטום ein.
+23b:16.11	גּוּף	גוף	HNcmsa	-	s	Körper	אטום beschreibt die Gestalt des abgegangenen Körpers.
+23b:16.12	אָטוּם	אטם	HVqsmsa	-	a	unvollständig ausgebildet	Zum Ausdruck גוף אטום siehe die Definition in Niddah 23b,16. Der Umfang des fehlenden Körperteils ist strittig.
+23b:16.13	רַבִּי	רבי	HNp	-	S	Rabbi	-
+23b:16.14	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+23b:16.15	כְּדֵי	כדי	HR	-	z	in dem Maße	Rabbi bestimmt den Umfang des fehlenden Körperteils danach, ob sein Verlust beim Lebenden tödlich wäre.
+23b:16.16	שֶׁיִּנָּטֵל	ש/נטל	HTr/VNi3ms	-	p	dass weggenommen wird	-
+23b:16.17	מִן	מן	HR	-	r	von	-
+23b:16.18	הַחַי	ה/חי	HTd/Aamsa	-	B	einem Lebenden	-
+23b:16.19	וְיָמוּת	ו/מות	HC/Vqi3ms	-	p	und er stirbt	-
+24a:7.18	אָטוּם	אטם	HVqsmsa	-	a	unvollständig ausgebildet	Zum Ausdruck גוף אטום siehe die Definition in Niddah 23b,16. Der Umfang des fehlenden Körperteils ist strittig.
+24a:7.25	אָטוּם	אטם	HVqsmsa	-	a	unvollständig ausgebildet	Zum Ausdruck גוף אטום siehe die Definition in Niddah 23b,16. Der Umfang des fehlenden Körperteils ist strittig.
+24a:9.11	גּוּף	גוף	HNcmsa	-	y	Körper	אטום beschreibt die Gestalt des abgegangenen Körpers.
+24a:9.12	אָטוּם	אטם	HVqsmsa	-	a	unvollständig ausgebildet	Zum Ausdruck גוף אטום siehe die Definition in Niddah 23b,16. Der Umfang des fehlenden Körperteils ist strittig.
+24b:2.7	גּוּף	גוף	HNcmsa	-	g	Körper	בריית גוף wird der Bildung des Kopfes gegenübergestellt.
+28a:5.15	אָטוּם	אטם	HVqsmsa	-	a	unvollständig ausgebildet	Zum Ausdruck גוף אטום siehe die Definition in Niddah 23b,16. Der Umfang des fehlenden Körperteils ist strittig.
+31b:21.2	הֵיכִי	היכי	AD	-	f	wie	In היכי דמי erfragt das Adverb die genauen Umstände des Falls.
 31b:21.3	דָּמֵי	דמי	AVqrmsa	-	p	liegt der Fall	-
 31b:21.4	אִי	אי	AC	-	l	wenn	-
 31b:21.5	דְּקָא	ד/קא	ATr/T	-	l	es darum geht, dass	-
@@ -197,7 +227,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 51b:7.22	עֲשׂוּיָה	עשה	HVqsfsa	-	y	ist bestimmt	-
 51b:7.23	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	denn wir haben gelernt	-
 54b:12.2	מְנָא	מנא	APi	-	f	woher	-
-54b:12.3	הָנֵי	הני	APd	-	h	diese	-
+54b:12.3	הָנֵי	הני	APdxcp	-	h	diese	Demonstrativ im Plural. Die Wendung verweist auf mehrere Fälle oder Aussagen.
 54b:12.4	מִילֵּי	מלה	ANcfpa	-	s	Aussagen	-
 54b:12.5	אָמַר	אמר	HVqp3ms	-	v	sagte	-
 54b:12.6	חִזְקִיָּה	חזקיה	HNp	-	S	Chiskija	-

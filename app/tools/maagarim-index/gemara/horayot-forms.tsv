@@ -65,7 +65,6 @@ word	lemma	morph	gloss	role	subject	usage
 בִּמְשׁוּחַ	ב/משח	HR/Vqsmsa	beim Gesalbten	e	-	-
 בִּסְפִינְתָּא	ב/ספינתא	AR/Ncfsd	Schiff	e	-	-
 בִּפְרִיעָה	ב/פריעה	HR/Ncfsa	Auflösen des Haars	e	-	-
-בִּשְׁבִיעִית	ב/שביעי	HR/Aofsa	siebtes Jahr	e	-	-
 בִּשְׁגָגָה	ב/שגגה	HR/Ncfsa	aus Versehen	e	-	term
 בִּשְׁמִיעַת	-	-	Hören	e	-	-
 בִבְתוּלֶיהָ	ב/בתולים	HR/Ncbpc/Sp3fs	Jungfräulichkeit	e	-	-
@@ -99,7 +98,6 @@ word	lemma	morph	gloss	role	subject	usage
 גּוֹלָה	גולה	HNcfsa	Exil	e	-	-
 גּוֹרְמִין	גרם	HVqrmpa	bewirkt	e	-	-
 גּוּדְגְּדָא	גודגדא	ANcmsd	Gudgada	e	-	-
-גּוּף	גוף	HVqc	verschließen	e	-	-
 דְּ	ד	ATr	von	e	-	-
 דְּאִידֵּי	דאידא	ANcmpc	von Idi	e	-	-
 דְּאִינּוּן	ד/אינון	ATr/Pp3mp	sie	e	-	-
@@ -299,7 +297,7 @@ word	lemma	morph	gloss	role	subject	usage
 טָב	טוב	AVqp3ms	besser	e	-	-
 טוֹעִין	טעי	HVqrmpa	irrt sich	e	-	-
 יְהוֹאָחָז	יהואחז	HNp	Joahas	e	-	-
-יְהוֹיָקִים	יהויקים	HNp	Jojakim. Vergleiche	e	-	-
+יְהוֹיָקִים	יהויקים	HNp	Jojakim	e	-	-
 יְהוֹרָם	יהורם	HNp	Joram	e	-	-
 יְהוֹשָׁפָט	יהושפט	HNp	Joschafat	e	-	-
 יְהוֹשֻׁעַ	יהושוע	HNp	Joschua	e	-	-
@@ -349,7 +347,6 @@ word	lemma	morph	gloss	role	subject	usage
 כַּאֲשֶׁר	כ/כאשר	HR/Tr	wie	e	-	-
 כַּיְיפִי	כפי	AVav2ms	beugen sich	e	-	-
 כַּיְיפִינַן	כוף	AVqsmpa	wir sind untergeordnet	e	1cp	-
-כַּעֲקִירַת	כ/עקירה	HR/Ncfsc	wie das Anheben	e	-	-
 כַּרָּתֵי	כרתא	ANcmpa	Lauch	e	-	-
 כַּשֶּׁמֶן	כ/שמן	HRd/Ncmsa	Öl	e	-	-
 כֻלָּהּ	כל	HNcmsc/Sp3fs	jeder, alle	e	-	-
@@ -398,7 +395,6 @@ word	lemma	morph	gloss	role	subject	usage
 לֵיתַנְהוּ	לית	ATn/Sp3mp	sie gelten nicht	e	-	-
 לַאֲמַרְכָּל	-	-	Verwalter	e	-	-
 לַדְּגָלִים	ל/דגל	HR/Ncmpa	die Lagerabteilungen der	e	-	-
-לַחֲרִישָׁהּ	ל/חרישה	HR/Ncfsa	Pflügen	e	-	-
 לַלְוִיִּם	ל/לוי	HRd/Ngmpa	Leviten	e	-	-
 לַסְּגָן	-	-	Stellvertreter (des Hohepriesters)	e	-	-
 לַעֲרָיוֹת	ל/עריה	HR/Ncfpa	Scham	e	-	-

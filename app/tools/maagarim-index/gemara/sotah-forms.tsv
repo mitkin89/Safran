@@ -401,7 +401,7 @@ word	lemma	morph	gloss	role	subject	usage
 בַּחוּלִּין	חל	HNcmpa	Profanes	e	-	-
 בַּחוּץ	ב/חוץ	HRd/Ncmsa	draußen	e	-	-
 בַּטִּלוּ	בטל	AVpv2mp	verzichtet	e	-	-
-בַּיְּעָרִים	ב/יערים	HR/Np	Jearim. Vergleiche	e	-	-
+בַּיְּעָרִים	ב/ה/יער	HR/Td/Ncmpa	in den Wäldern	e	-	-
 בַּיִּשּׁוּב	-	-	im besiedelten Gebiet	e	-	-
 בַּיַּרְדֵּן	ב/ירדן	HRd/Np	Jordan	e	-	-
 בַּיהּ	ב	AR/Sp3ms	darin	e	-	-
@@ -1119,7 +1119,7 @@ word	lemma	morph	gloss	role	subject	usage
 וַאֲסִירָא	ו/אסר	AC/Vqsfsa	und sie bleibt gebunden	e	-	-
 וַאֲפֵילָה	ו/אפלה	HC/Ncfsa	und Dunkelheit	e	-	-
 וַאֲרָם	ו/ארם	HC/Np	Aram	e	-	-
-וַאֲשֵׁירֵיהֶם	ו/אשרה	HC/Np/Sp3mp	Hain. Vergleiche	e	-	-
+וַאֲשֵׁירֵיהֶם	ו/אשרה	HC/Ncfpc/Sp3mp	und ihre Ascheren	e	-	-
 וַהֲמוֹנוֹ	ו/המון	HC/Ncmsc/Sp3ms	Getöse	e	-	-
 וַהֲקִיצוֹתָ	ו/קיץ	HC/Vhq2ms	sie erwachen	e	-	-
 וַחֲבָטָן	ו/חבט	HC/Vqp3ms/Sp3fp	er bog sie herab	e	-	-
@@ -1657,7 +1657,7 @@ word	lemma	morph	gloss	role	subject	usage
 כִיתּוֹת	-	-	Gruppen	e	-	-
 כִתְמוֹל	כ/תמול	HR/D	gestern	e	-	-
 כֶּלִי	כלי	HNcmsa	Gerät	e	-	-
-כַּאֲשֵׁירָה	כ/אשרה	HR/Np	Hain. Vergleiche	e	-	-
+כַּאֲשֵׁירָה	כ/אשרה	HR/Ncfsa	wie eine Aschera	e	-	-
 כַּאֲשֶׁר	כ/כאשר	HR/Tr	wie	e	-	-
 כַּחֲגָבִים	כ/חגב	HR/Ncmpa	Heuschrecke	e	-	-
 כַּחֲנִיָּיתָן	כ/חנייה	HR/Ncfsc/Sp3mp	wie ihr Lagern	e	-	-
@@ -2229,7 +2229,7 @@ word	lemma	morph	gloss	role	subject	usage
 מָשִׁיחַ	משיח	HNcmsa	Gesalbter	e	-	-
 מֹסְדֵי	מוסדא	ANcmpa	Grundfesten von	e	-	-
 מֹרֶה	מרה	HNp	More	e	-	-
-מֻפִּים	מפים	HNp	Muppim. Vergleiche	e	-	-
+מֻפִּים	מפים	HNp	Muppim	e	-	-
 מׇעֳמָד	עמד	HVHrmsa	aufrecht gehalten	e	-	-
 מוֹאָב	מואב	HNp	Moab	e	-	-
 מוֹדְדִין	מדד	HVqrmpa	er soll sich einschätzen	e	-	-

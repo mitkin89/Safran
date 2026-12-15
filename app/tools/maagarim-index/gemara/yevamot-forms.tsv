@@ -898,7 +898,7 @@ word	lemma	morph	gloss	role	subject	usage
 דְּלִיפּוֹק	ד/נפק	ATr/Vqi3ms	hinausgehen	e	-	-
 דְּלִישְׁרְיֻהָ	ד/שרי	ATr/Vqi3mp/Sp3fs	dass sie sie freigeben	e	-	-
 דְּלִיתְבְּעוּהָ	ד/תבע	ATr/Vqi3mp/Sp3fs	dass sie sie belangen	e	-	-
-דְּלֵיאָרֵס	ד/ארס	ATr/VNc	sich verloben	e	-	-
+דְּלֵיאָרֵס	ד/ל/ארס	HTr/R/VNc	dass „sich zu verloben“	e	-	-
 דְּלֵיתָא	ד/לית	ATr/Tn	es gilt nicht	e	-	-
 דְּלַיקְדְּמַהּ	ד/קדם	ATr/Vpi3ms/Sp3fs	dass er sie voranstelle	e	-	-
 דְּמִדְּאוֹרָיְיתָא	ד/מן/ד/אורייתא	ATr/R/Tr/Ncfsd	dass nach der Tora	e	-	-
@@ -948,7 +948,7 @@ word	lemma	morph	gloss	role	subject	usage
 דְּמוּגְלָא	-	-	mit Eiter	e	-	-
 דְּמוּפְנֵי	-	-	frei zur Auslegung	e	-	-
 דְּמוּת	-	-	Gestalt	e	-	-
-דְּנִיסֵּת	ד/נשא	ATr/VNp3fs	dass sie heiratete	e	-	-
+דְּנִיסֵּת	ד/נשא	HTr/VNp3fs	dass sie heiratete	e	-	-
 דְּנִישּׂוּאֵי	ד/נישואין	ATr/Ncmpc	dass die Ehe von	e	-	-
 דְּנִשֵּׂאת	-	-	erhoben werden	e	-	-
 דְּנִתְאַרְמְלָה	-	-	die verwitwete	e	-	-
@@ -1017,7 +1017,7 @@ word	lemma	morph	gloss	role	subject	usage
 דְּתָפְשָׂה	-	-	die ergriff	e	-	-
 דְּ״אוֹ	-	-	sie mögen davonfliegen	e	-	-
 דְּ״הָאֵל	-	-	dass „diese“	e	-	-
-דְּ״נִישְּׂאוּ	ד/נשא	ATr/VNp3cp	dass sie heirateten	e	-	-
+דְּ״נִישְּׂאוּ	ד/נשא	HTr/VNp3cp	dass sie heirateten	e	-	-
 דְאִימָּא	ד/אם	ATr/Ncfsa	der Mutter	e	-	-
 דְאִישׁוּת	ד/אישות	ATr/Ncfsa	Ehe	e	-	-
 דְאִמָּא	ד/אם	ATr/Ncfsa	der Mutter	e	-	-
@@ -4185,7 +4185,6 @@ word	lemma	morph	gloss	role	subject	usage
 שֶׁנִּכְרְתוּ	ש/כרת	HTr/VNp3cp	abschneiden	e	-	-
 שֶׁנִּכְרַת	ש/כרת	HTr/VNp3ms	ausgerottet werden	e	-	-
 שֶׁנִּמְצָא	-	-	das gefunden wurde	e	-	-
-שֶׁנִּקְרַע	ש/קרע	HTr/Vii3ms	es reiße	e	-	-
 שֶׁנִּשְׁבֵּית	-	-	gefangen werden	e	-	-
 שֶׁנִּשֵּׂאת	ש/נשא	HTr/VNp3fs	die heiratete	e	-	-
 שֶׁנִּתְאַרְמְלוּ	-	-	die verwitwet sind	e	-	-

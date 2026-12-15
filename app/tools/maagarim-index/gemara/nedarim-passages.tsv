@@ -832,7 +832,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 77b:8.12	לָא	לא	HTn	-	m	nicht	-
 77b:8.13	אָמַר	אמר	HVqp3ms	-	v	er sagte	-
 77b:8.14	כְּלוּם	כלום	HPf	-	o	etwas Verbindliches	-
-77b:9.1	דְּתַנְיָא	ד/תני	ATr/Vqsmsa	-	q	wie gelehrt wurde	-
+77b:9.1	דְּתַנְיָא	ד/תני	ATr/Vqsfsa	-	q	wie gelehrt wurde	Die Baraita wird mit dem femininen passiven Partizip nach ד eingeleitet.
 77b:9.2	זֶה	זה	HPdxms	-	h	dies	-
 77b:9.3	הַדָּבָר״	ה/דבר	HTd/Ncmsa	-	y	das Wort	-
 77b:9.4	הֶחָכָם	ה/חכם	HTd/Ncmsa	-	s	der Gelehrte	-
@@ -860,7 +860,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 78a:1.5	וְאֵין	ו/אין	HC/Tn	-	m	und nicht	-
 78a:1.6	בַּעַל	בעל	HNcmsa	-	s	ein Ehemann	-
 78a:1.7	מַתִּיר	נתר	HVhrmsa	-	p	entbindet	-
-78a:1.8	תַּנְיָא	תני	AVqsmsa	-	q	gelehrt wurde	-
+78a:1.8	תַּנְיָא	תני	AVqsfsa	-	q	gelehrt wurde	תניא אידך leitet eine weitere Baraita ein. Das passive Partizip steht im Femininum.
 78a:1.9	אִידַּךְ	אידך	APdxms	-	s	eine weitere Lehre	-
 78a:1.10	זֶה	זה	HPdxms	-	h	dies	-
 78a:1.11	הַדָּבָר״	ה/דבר	HTd/Ncmsa	-	y	das Wort	-
@@ -915,6 +915,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 79a:3.17	עַל	על	HR	-	r	hinsichtlich	-
 79a:3.18	הֶהָפֵר	ה/פרר	HTd/Vha	-	B	der Aufhebung	-
 79b:2.6	דְּמֵפֵר	ד/פרר	HTr/Vhrmsa	-	p	die er aufhebt	-
+81a:1.1	גּוּף	גוף	HNcmsa	-	s	Körper	כולו bezieht sich auf den ganzen Körper.
+81a:1.2	כּוּלּוֹ	כל	HNcmsc/Sp3ms	-	a	als Ganzer	כולו bezieht sich auf גוף. לא כל שכן fragt nach dem Schluss vom geringeren auf den stärkeren Fall.
+81a:1.3	לֹא	לא	HTn	-	m	nicht	-
+81a:1.4	כׇּל	כל	HNcmsc	-	F	umso	-
+81a:1.5	שֶׁכֵּן	ש/כן	HTr/D	-	F	mehr	-
 81a:4.20	דָּבָר	דבר	HNcmsa	-	s	die Frage	-
 81a:4.21	זֶה	זה	HPdxms	-	h	diese	-
 81a:4.22	נִשְׁאַל	שאל	HVNp3ms	-	p	wurde gestellt	נשאל leitet hier eine Frage an die Weisen und Propheten ein. Es geht um den Grund für den Untergang des Landes.

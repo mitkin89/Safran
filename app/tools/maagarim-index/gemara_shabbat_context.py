@@ -108,9 +108,14 @@ def prefix_analysis(lemma, morph, pre):
     if not pre:
         return lemma, morph
     tags = [PREFIX[c] for c in pre]
+    # As in Pesachim 35b:15.2, Aramaic ד־ can introduce a Hebrew Nifal.
+    # A tag has only one language slot. Preserve the language of that stem.
+    language = 'A' if 'ד' in pre else 'H' if 'ש' in pre else morph[0]
+    if morph.startswith('HVN'):
+        language = 'H'
     return (
         '/'.join(['מן' if c == 'מ' else c for c in pre] + [lemma]),
-        ('A' if 'ד' in pre else 'H' if 'ש' in pre else morph[0]) + '/'.join(tags + [morph[1:]]),
+        language + '/'.join(tags + [morph[1:]]),
     )
 
 

@@ -66,8 +66,8 @@ word	lemma	morph	gloss	role	subject	usage
 אֲרוּסָה	-	-	Verlobte	e	-	-
 אֲשִׁיבֶנּוּ	שוב	HVhi1cs/Sp3ms	ich werde es zurücknehmen	e	-	-
 אֲשִׁימָא	אשימא	HNp	Aschima	e	-	-
-אֲשֵׁירָה	אשרה	HNp	Hain. Vergleiche	e	-	-
-אֲשֵׁרָה	אשרה	HNcfsa	Hain. Vergleiche	e	-	-
+אֲשֵׁירָה	אשרה	HNcfsa	Aschera (Kultbaum)	e	-	-
+אֲשֵׁרָה	אשרה	HNcfsa	Aschera (Kultbaum)	e	-	-
 אֲשַׂגְּבֵהוּ	שגב	HVpi1cs/Sp3ms	hoch sein	e	-	-
 אֲתֹא	-	-	kam	e	-	-
 אֲתֹנְךָ	אתון	HNcfsc/Sp2ms	Eselinnen	e	-	-
@@ -1047,7 +1047,6 @@ word	lemma	morph	gloss	role	subject	usage
 גּוּלְגֻּלְתָּא	-	-	Kopfsteuer	e	-	-
 גּוּלְמֵישׁ	גולמיש	ANcmsa	Gulmisch	e	-	-
 גּוּנְדּוֹ	גונד	HNcmsc/Sp3ms	sein Gewand	e	-	-
-גּוּף	גוף	HVqc	verschließen	e	-	-
 גּוּפַיְיהוּ	גוף	ANcmpc/Sp3mp	ihre Körper	e	-	-
 גׇּלְמִי	גלם	HNcmsc/Sp1cs	Rohform	e	-	-
 גׇּפְרִית	גפרית	HNcfsa	Schwefel	e	-	-
@@ -1121,7 +1120,7 @@ word	lemma	morph	gloss	role	subject	usage
 דְּחָמָס	ד/חמס	ATr/Vqp3ms	Gewalt	e	-	-
 דְּחָפוֹ	-	-	er stieß ihn	e	-	-
 דְּטַרְקֵיהּ	ד/טרק	ATr/Vqp3ms/Sp3ms	schließt	e	-	-
-דְּיֵעָנֵשׁ	ד/ענש	ATr/VNi3ms	bestrafen	e	-	-
+דְּיֵעָנֵשׁ	ד/ענש	HTr/VNi3ms	dass er bestraft wird	e	-	-
 דְּיֵשׁ	ד/יש	ATr/Tm	dass es gibt	e	-	term
 דְּיָתֵיבְנָא	ד/יתב	ATr/Vqrmsa	ich faste	e	1cs	-
 דְּיוֹקְנוֹ	דיוקן	HNcfsc/Sp3ms	seines Abbilds	e	-	-
@@ -1142,7 +1141,7 @@ word	lemma	morph	gloss	role	subject	usage
 דְּמִיגּוֹ	ד/מן/גו	ATr/R/Ncmsc	weil schon	e	-	-
 דְּמִיחֲזֵי	ד/חזי	ATr/Virmsa	das erscheint	e	-	-
 דְּמִיכַל	ד/מיכל	ATr/Np	Michal	e	-	-
-דְּמִיכָה	ד/מכה	ATr/VNrmsa	Micha	e	-	-
+דְּמִיכָה	ד/מיכה	ATr/Np	des Micha	g	-	-
 דְּמִיתְּפַח	ד/תפח	ATr/Virmsa	genest	e	-	-
 דְּמִכֹּחַ	ד/מ/כח	ATr/R/Ncmsc	weil es aus dem Bereich des	e	-	-
 דְּמִסְתַּכְּלִי	ד/סכל	ATr/Virmpa	die schauen	e	-	-
@@ -1167,8 +1166,8 @@ word	lemma	morph	gloss	role	subject	usage
 דְּמוּחְזָק	ד/מוחזק	ATr/Ncmsd	dass vorausgesetzt wird	e	-	-
 דְּמוּת	-	-	Gestalt	e	-	-
 דְּנִגְמַר	ד/גמר	ATr/Ncmsa	Abschluss der	e	-	-
-דְּנֶאֶסְרוּ	ד/אסר	ATr/VNp3cp	verbieten	e	-	-
-דְּנֶהֱרָגִין	ד/הרג	ATr/VNrmpa	werden getötet	e	-	-
+דְּנֶאֶסְרוּ	ד/אסר	HTr/VNp3cp	dass sie verboten wurden	e	-	-
+דְּנֶהֱרָגִין	ד/הרג	HTr/VNrmpa	werden getötet	e	-	-
 דְּנָפַח	-	-	sie hauchte aus	e	-	-
 דְּנוּרָא	ד/נור	ATr/Ncmsd	aus Feuer	e	-	-
 דְּסוּרָא	ד/סור	ATr/Ncmsd	von Sura	e	-	-
@@ -1670,7 +1669,7 @@ word	lemma	morph	gloss	role	subject	usage
 הָאֱמֹרִי	ה/אמורי	HTd/Agmsa	des Amoriters	e	-	-
 הָאֲדָמָה	ה/אדמה	HTd/Ncfsa	Erdbodens	e	-	-
 הָאֲרַמִּי	ה/ארמי	HTd/Ngmsa	Aramäer	e	-	-
-הָאֲשֵׁרָה	ה/אשרה	HTd/Np	Hain. Vergleiche	e	-	-
+הָאֲשֵׁרָה	ה/אשרה	HTd/Ncfsa	die Aschera	e	-	-
 הָאִיטַלְקִי	ה/איטלקי	HTd/Aamsa	der italische	e	-	-
 הָאִיכָּא	-	-	es gibt doch	e	-	-
 הָאִמּוּם	-	-	Leisten (Schuh)	e	-	-
@@ -2874,7 +2873,7 @@ word	lemma	morph	gloss	role	subject	usage
 יְהַיב	יהב	AVqrmsa	gibt	e	-	-
 יְהַלְלוּךָ	הלל	HVpi3mp/Sp2ms	sie sollen dich loben	e	-	-
 יְהוֹיָדָע	יהוידע	HNp	Jehojada	e	-	-
-יְהוֹיָקִים	יהויקים	HNp	Jojakim. Vergleiche	e	-	-
+יְהוֹיָקִים	יהויקים	HNp	Jojakim	e	-	-
 יְהוֹנָתָן	יהונתן	HNp	Jonathan	e	-	-
 יְהוֹצָדָק	יהוצדק	HNp	Jehozadak	e	-	-
 יְהוֹשָׁפָט	יהושפט	HNp	Joschafat	e	-	-
@@ -3167,7 +3166,7 @@ word	lemma	morph	gloss	role	subject	usage
 כְּרִיבְדָּא	כ/ריבדא	AR/Ncmsd	Strieme	e	-	-
 כְּרִית	כרית	HNp	Krit	e	-	-
 כְּרִיתוּת	כריתות	HNcfsc	Scheidung	e	-	-
-כְּרֵיחַיִים	כ/רחה	HR/Ncmda	Hand-	e	-	-
+כְּרֵיחַיִים	כ/רחה	HR/Ncmda	wie Mühlsteine	e	-	-
 כְּרֵיסוֹ	-	-	sein Bauch	e	-	-
 כְּרַבּוֹתֵינוּ	כ/רב	HR/Ncmpc/Sp1cp	unsere Lehrer	e	-	-
 כְּרָגָא	כרגא	ANcmsd	Kopfsteuer	e	-	-
@@ -5213,7 +5212,7 @@ word	lemma	morph	gloss	role	subject	usage
 רִשְׁעָה	רשעה	HNcfsa	Bosheit	e	-	-
 רִשְׁעָיוֹת	רשעי	HNcmpa	Vergehen	e	-	-
 רִשְׁעוֹ	רשע	HNcmsc/Sp3ms	Frevler	e	-	-
-רֵחַיִם	רחה	HNcmda	Hand-	e	-	-
+רֵחַיִם	רחה	HNcmda	Mühlsteine	e	-	-
 רֵיחָן	ריח	HNcmsc/Sp3fp	Geruch	e	-	-
 רֵיעִים	רע	HNcmpa	Nächster	e	-	-
 רֵיקָה	ריק	HAafsa	leer	e	-	-

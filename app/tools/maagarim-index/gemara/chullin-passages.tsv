@@ -34,6 +34,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:4.1	הָתָם	התם	AD	-	R	dort	-
 2a:4.2	כִּדְקָתָנֵי	כ/ד/קא/תני	AR/Tr/T/Vqrmsa	-	v	wie er lehrt	-
 2a:4.3	טַעְמָא	טעם	ANcmsd	-	o	den Grund	-
+2b:5.13	דְּ״הַכֹּל״	ד/ה/כל	ATr/Td/Ncmsa	-	q	dass „alle“	Der zitierte Ausdruck הכל wird auf die Zulässigkeit von vornherein bezogen.
+2b:11.9	דִּנְשַׁיְּילֵיהּ	ד/שאל	ATr/Vpi1cp/Sp3ms	-	p	dass wir ihn fragen könnten	Der Schlachtende ist abwesend. Das Suffix bezeichnet den zu Befragenden.
+3a:3.12	כְּשֶׁיִּשְׂרָאֵל	כ/ש/ישראל	HR/Tr/Np	-	l	wenn ein Israelit	Der Israelit ist das Subjekt von עומד und beaufsichtigt den Schlachtenden.
+114b:8.20	גּוּף	גוף	HNcmsa	-	y	Einheit	אחד verbindet Frucht und Mutter zu einer körperlichen Einheit.
 142a:9.1	אָמַר	אמר	HVqp3ms	-	v	sagte	-
 142a:9.2	רַב	רב	HNcmsa	-	t	Rav	-
 142a:9.3	יוֹסֵף	יוסף	HNp	-	S	Josef	-
@@ -53,7 +57,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 142a:9.17	אִיכָּא	איכא	ATa	-	p	es gibt welche	-
 142a:9.18	דְּאָמְרִי	ד/אמר	ATr/Vqrmpa	-	v	die sagen	-
 142a:9.19	כִּי	כי	AR	-	Vergleich	wie	-
-142a:9.20	הַאי	האי	APd	-	h	diesen	-
+142a:9.20	הַאי	האי	APdxms	-	h	solchen	Der Singular bestimmt מעשה. כי האי מעשה bedeutet hier „einen solchen Vorfall“.
 142a:9.21	מַעֲשֶׂה	מעשה	HNcmsa	-	o	Vorfall	-
 142a:9.22	חֲזָא	חזי	AVqp3ms	-	p	sah er	-
 142a:9.23	וְאִיכָּא	ו/איכא	AC/Ta	-	p	und es gibt welche	-

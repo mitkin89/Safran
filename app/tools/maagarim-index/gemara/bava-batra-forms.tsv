@@ -789,7 +789,6 @@ word	lemma	morph	gloss	role	subject	usage
 גּוֹרָל	גורל	HNcmsa	Los	e	-	-
 גּוּבְיָינָא	גוביינא	ANcmsd	Einziehung	e	-	-
 גּוּלְפֵי	גלפא	HNcmsa	Krüge	e	-	-
-גּוּף	גוף	HVqc	verschließen	e	-	-
 גּוּפַיְיהוּ	גוף	ANcmpc/Sp3mp	ihre Körper	e	-	-
 גוֹיִים	גוי	HNcmpa	Nichtjuden	e	-	-
 גוֹלָה	גולה	HNcfsa	Exil	e	-	-
@@ -1009,7 +1008,7 @@ word	lemma	morph	gloss	role	subject	usage
 דְקַרְנָתָא	ד/קרנתא	ATr/Ncmsd	Ecken	e	-	-
 דְקֹרַח	ד/קרח	ATr/Np	Korach	e	-	-
 דְרִישְׁקָא	ד/רישקא	ATr/Ncmsd	Gartengewürz	e	-	-
-דְרֵיחַיִים	ד/רחה	ATr/Ncmda	Hand-	e	-	-
+דְרֵיחַיִים	ד/רחה	ATr/Ncmda	der Mühle	e	-	-
 דְרָעֲוָתָא	ד/רעוותא	ATr/Np	der Hirten	e	-	-
 דִּבְגָזִית	ד/ב/גזית	ATr/R/Ncfsa	Quaderstein	e	-	-
 דִּבְהַעֲמָדָה	ד/ב/העמדה	ATr/R/Ncfsa	auf das Aufstellen	e	-	-
@@ -1369,7 +1368,7 @@ word	lemma	morph	gloss	role	subject	usage
 הָעוֹרֵר	-	-	Einspruch erheben	e	-	-
 הָרְבִיעִית	ה/רביעי	HTd/Aofsa	Viertel eines Log	e	-	-
 הָרִבִּית	-	-	Zins	e	-	-
-הָרֵיחַיִם	ה/רחה	HTd/Ncmda	Hand-	e	-	-
+הָרֵיחַיִם	ה/רחה	HTd/Ncmda	die Mühle	e	-	-
 הָרֶכֶב	ה/רכב	HTd/Ncmsa	reiten	e	-	-
 הָרַמַּאי	ה/רמאי	HTd/Ncmsa	der Betrüger	e	-	-
 הָרַמָּאִין	ה/רמאי	HTd/Ncmpa	die Betrüger	e	-	-
@@ -2187,7 +2186,6 @@ word	lemma	morph	gloss	role	subject	usage
 טוֹבִיָּה	טוביה	ANp	Tovija	e	-	-
 טוֹעֵן	טען	HVqrmsa	macht geltend	e	-	term
 טוֹרָנוּסְרוּפוּס	טורנוסרופוס	HNp	Turnus Rufus	e	-	-
-טוּמְטוּם	טומטום	HNcmsa	Person mit verdeckten Geschlechtsmerkmalen	e	-	term
 טוּרְטָנִי	-	-	Waagen	e	-	-
 י	יוד	HNcmsa	Buchstabe Jod	e	-	-
 יְבָמִין	יבם	HNcmpa	zur Schwagerehe berufene Brüder	e	-	-
@@ -3256,7 +3254,7 @@ word	lemma	morph	gloss	role	subject	usage
 מֵפֵר	פרר	HVhrmsa	hebt auf	e	-	-
 מֵצִיץ	מן/ציץ	HR/Ncmsa	Stirnblatt	e	-	-
 מֵרֵיחַ	מן/ריח	HR/Ncmsc	Geruch	e	-	-
-מֵרֵיחַיִם	מן/רחה	HR/Ncmda	Hand-	e	-	-
+מֵרֵיחַיִם	מן/רחה	HR/Ncmda	von der Mühle	e	-	-
 מֵשִׂים	שום	HVhrmsa	macht	e	-	-
 מֵתָה	מות	HVqp3fs	sie starb	e	-	-
 מֵ״אֲחֻזַּת	מן/אחזה	HR/Ncfsc	Besitz	e	-	-
@@ -3597,7 +3595,6 @@ word	lemma	morph	gloss	role	subject	usage
 סָרִיס	סריס	HNcmsa	Eunuch	e	-	-
 סָתוּם	סתם	HVqsmsa	versperrte	e	-	-
 סֹחֲרֶיהָ	סחר	HVqrmpc/Sp3fs	ihre Händler	e	-	-
-סוֹבְלִים	סבל	HVqrmpa	tragen	e	-	-
 סוֹפְרִים	ספר	HNcmpa	Buch	e	-	-
 סוֹפֵר	-	-	Schreiber	e	-	-
 סוֹרֵר	סרר	HVqrmsa	widerspenstig sein	e	-	-
@@ -3672,7 +3669,6 @@ word	lemma	morph	gloss	role	subject	usage
 עַתִּיר	עתיר	AAamsc	reich	e	-	-
 עָב	-	-	Dicke	e	-	-
 עָבִיט	עביט	HNcmsa	Kamelsattel	e	-	-
-עָבִים	עב	HNcbpa	Wolken	e	-	-
 עָיְפָה	עיף	HVqp3fs	müde	e	-	-
 עָיֵף	-	-	müde	e	-	-
 עָמֹק	עמק	HAamsa	tief	e	-	-
@@ -3835,7 +3831,6 @@ word	lemma	morph	gloss	role	subject	usage
 קְצוֹת	קצה	HNcbpc	Enden von	e	-	-
 קְצוּבִין	קצב	HVqsmpa	festgesetzt	e	-	-
 קְרוֹבֵיהּ	קרובא	ANcfsc/Sp3ms	ihre Verwandten	e	-	-
-קְרוֹבָה	קרוב	HAafsa	nahe	e	-	-
 קְרוּיִן	קרא	HVqsmpa	werden genannt	e	-	-
 קְשִׁיתֵיהּ	קשי	AVqp3fs/Sp3ms	sie bereitete ihm Schwierigkeiten	e	-	-
 קְשׁוֹט	-	-	Schmuck	e	-	-
@@ -3894,7 +3889,6 @@ word	lemma	morph	gloss	role	subject	usage
 קָרְחָה	קרחה	HNcfsa	kahle Stelle	e	-	-
 קָרֵינָא	קרינא	ANcxsd	ich lese	e	-	-
 קָרַח	קרח	AVqp3ms	wurde kahl, unsicher	e	-	-
-קָשִׁים	-	-	schwer	e	-	-
 קֹהֶלֶת	קהלת	HNcmsa	Prediger	e	-	-
 קֹלוֹת	קול	HNcmpa	der Rufe	e	-	-
 קֹנֶה	קנה	HVqrmsa	erwirbt	e	-	-
@@ -4142,7 +4136,7 @@ word	lemma	morph	gloss	role	subject	usage
 שֶׁנִּילֹשׁ	-	-	geknetet werden	e	-	-
 שֶׁנִּיצּוֹל	ש/נצל	HTr/VNrmsa	retten	e	-	-
 שֶׁנִּפְרְצָה	ש/פרץ	HTr/VNp3fs	die durchbrochen wurde	e	-	-
-שֶׁנִּקְרַע	ש/קרע	HTr/Vii3ms	es reiße	e	-	-
+שֶׁנִּקְרַע	ש/קרע	HTr/VNp3ms	der aufgeschnitten wurde	e	-	-
 שֶׁנִּשְׁבָּה	ש/שבה	HTr/VNp3ms	gefangen werden	e	-	-
 שֶׁנִּשְׁתַּהָא	ש/שהי	HTr/Vtp3ms	verweilen, stehen lassen	e	-	-
 שֶׁנִּתְאַלְמְנָה	-	-	verwitwet werden	e	-	-
@@ -4307,7 +4301,6 @@ word	lemma	morph	gloss	role	subject	usage
 תַּיְתֵי	תיתא	ANcmpa	sie komme	e	-	-
 תַּכְרִיכִין	תכריך	HNcmpa	Leichentücher	e	-	-
 תַּנְחוּמִין	תנחום	HNcmpa	Trost	e	-	-
-תַּצִּיל	-	-	rettet	e	-	-
 תַּרְבִּיצָא	תרביצא	ANcmsd	Hausgarten	e	-	-
 תַּרְבּוּ	תרבו	ANp	Tarbu	e	-	-
 תַּרְגִּימוּ	תרגם	AVpp3mp	sie erklärten	e	-	-

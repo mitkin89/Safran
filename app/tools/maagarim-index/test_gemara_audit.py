@@ -1,0 +1,52 @@
+import unittest
+
+from audit_gemara import context, findings
+from gemara_analysis import reading
+from gemara_evidence import clean
+from gemara_pesachim import Comparison
+from gemara_shabbat_context import prefix_analysis
+
+
+class AuditTests(unittest.TestCase):
+    def test_context_is_bound_to_the_position_and_does_not_cross_a_quote(self):
+        words = ['א', '', 'ב', 'ג', 'ב', 'ד', '', 'ה']
+        self.assertEqual(context(words, 4), 'ב ג ⟦ב⟧ ד')
+        self.assertEqual(context(words, 2, 1), '⟦ב⟧ ג')
+
+    def test_form_disagreement_is_independent_of_completeness(self):
+        self.assertEqual(findings(None, '', ''), ['Ohne Analyse'])
+        first = reading('אמר', 'ANcmsa', 'Test', '„amar“', 'Zitat')
+        self.assertEqual(findings(first, '', 'Abweichende Merkmale'),
+                         ['Formtabelle · Abweichende Merkmale'])
+        self.assertFalse(findings(first, 'Grundform vergleichbar', 'Kein Formbeleg'))
+
+    def test_nifal_keeps_its_stem_language_after_aramaic_particle(self):
+        self.assertEqual(prefix_analysis('נתן', 'HVNp3fs', 'ד'), ('ד/נתן', 'HTr/VNp3fs'))
+        self.assertEqual(prefix_analysis('אמר', 'AVqp3ms', 'ד'), ('ד/אמר', 'ATr/Vqp3ms'))
+        first = reading('ד/נתן', 'ATr/VNp3fs', 'Test', 'wurde gegeben', 'Prädikat')
+        self.assertEqual(findings(first, '', ''), ['Hebräisches Nifal mit aramäischer Sprachkennung'])
+
+    def test_gap_requires_the_same_pointing_and_prior_proposal(self):
+        word = clean('אוֹקֵימְנָא')
+        previous = reading('אוקימנא', 'ANcxsd', 'Test')
+        for surface, first in [
+            ('אוקימנא', previous), (word, reading('קום', 'AVap1cp', 'Test')),
+            (word, reading('אוקימנא', 'ANcxsd', 'Test', 'bereits bestimmt')),
+        ]:
+            with self.assertRaisesRegex(ValueError, 'Changed Bava Kamma gap'):
+                Comparison('Bava Kamma').check('3a', 7, 26, surface, None,
+                                               'bava-kamma-tentative', (first,), ('open', ()))
+        other = reading('קום', 'AVap1cs', 'Test', 'ich erklärte')
+        status, opts, _ = Comparison('Bava Kamma').check(
+            '3a', 7, 26, word, None, 'bava-kamma-tentative', (previous, other), ('open', ()))
+        self.assertEqual(status, 'bava-kamma-tentative')
+        self.assertEqual(opts[0][:2], ('קום', 'AVap1cp'))
+        self.assertIn('אוקימנא', opts[0][5])
+        self.assertEqual(opts[1:], (other,))
+
+    def test_new_proposal_is_not_a_context_review(self):
+        status, options, _ = Comparison('Bava Kamma').check(
+            '3b', 2, 6, clean('עֲשִׂיָּיתוֹ'), None, 'open', (), ('open', ()))
+        self.assertEqual(status, 'bava-kamma-tentative')
+        self.assertEqual(options[0][:2], ('עשייה', 'HNcfsc/Sp3ms'))
+        self.assertIn('vorläufig', options[0][5])

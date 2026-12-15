@@ -18,11 +18,11 @@ word	lemma	morph	gloss	role	subject	usage
 אֲרַוְנָה	ארונה	HNp	Arauna	e	-	-
 אֲרַמָּאָה	ארמאה	ANcfsa	Nichtjude	e	-	-
 אֲרוּבָּה	-	-	Luke	e	-	-
-אֲשֵׁירָה	אשרה	HNp	Hain. Vergleiche	e	-	-
-אֲשֵׁרִים	אשרה	HNp	Hain. Vergleiche	e	-	-
-אֲשֵׁרֵיהֶם	אשרה	HNp/Sp3mp	Hain. Vergleiche	e	-	-
-אֲשֵׁרָה	אשרה	HNcfsa	Hain. Vergleiche	e	-	-
-אֲשֵׁרוֹת	אשרה	HNp	Hain. Vergleiche	e	-	-
+אֲשֵׁירָה	אשרה	HNcfsa	Aschera (Kultbaum)	e	-	-
+אֲשֵׁרִים	אשרה	HNcfpa	Ascheren	e	-	-
+אֲשֵׁרֵיהֶם	אשרה	HNcfpc/Sp3mp	ihre Ascheren	e	-	-
+אֲשֵׁרָה	אשרה	HNcfsa	Aschera (Kultbaum)	e	-	-
+אֲשֵׁרוֹת	אשרה	HNcfpa	Ascheren	e	-	-
 אֲתֹנְךָ	אתון	HNcfsc/Sp2ms	Eselinnen	e	-	-
 אִזְדְּהַר	זהר	AViv2ms	hüte dich	e	-	-
 אִיַּיתַּר	יתר	AVip3ms	blieb übrig	e	-	-
@@ -330,7 +330,7 @@ word	lemma	morph	gloss	role	subject	usage
 בְּרִירֵי	ברירא	ANcmpc	Berire, Kurzform im Spruch	e	-	-
 בְּרִיתְחֵיהּ	ב/רתח	AR/Ncmsc/Sp3ms	sein Zorn	e	-	-
 בְּרִיתִי	ברית	HNcfsc/Sp1cs	Bund	e	-	-
-בְּרֵחַיִים	ב/רחה	HR/Ncmda	Hand-	e	-	-
+בְּרֵחַיִים	ב/רחה	HR/Ncmda	an der Mühle	e	-	-
 בְּרַם	-	-	jedoch	e	-	-
 בְּרַתֵּיה	-	-	Tochter von	e	-	-
 בְּשִׁיל	-	-	gekocht	e	-	-
@@ -406,7 +406,7 @@ word	lemma	morph	gloss	role	subject	usage
 בֵּל	בל	HNp	Bel	e	-	-
 בֶּכִי	בכי	HNcmsa	Weinen	e	-	-
 בַּאֲגַם	ב/אגם	HR/Ncmsa	im Sumpf	e	-	-
-בַּאֲשֵׁירָה	ב/אשרה	HR/Np	Hain. Vergleiche	e	-	-
+בַּאֲשֵׁירָה	ב/אשרה	HR/Ncfsa	bei einer Aschera	e	-	-
 בַּג	בג	HNp	Bag	e	-	-
 בַּגּוֹלָה	ב/גולה	HRd/Ncfsa	im Exil	e	-	-
 בַּהֲדַהּ	-	-	bei ihr	e	-	-
@@ -600,7 +600,7 @@ word	lemma	morph	gloss	role	subject	usage
 דְּמוֹקְמִי	ד/קום	ATr/Varmpa	aufstehen	e	-	-
 דְּמוּרְיָיס	ד/מוריס	ATr/Ncmsa	Fischsauce	e	-	-
 דְּמוּת	-	-	Gestalt	e	-	-
-דְּנִצּוֹק	ד/צוק	ATr/VNrmsa	gegossen werden	e	-	-
+דְּנִצּוֹק	ד/ניצוק	HTr/Ncmsa	dass ein Flüssigkeitsstrahl	e	-	-
 דְּנַזְיָיתָא	ד/נזייתא	ATr/Ncfpd	Krüge	e	-	-
 דְּנׇכְרִי	ד/נכרי	ATr/Ncmsa	nichtjüdischer Zugehörigkeit	e	-	-
 דְּנוּרָא	ד/נור	ATr/Ncmsd	aus Feuer	e	-	-
@@ -966,7 +966,6 @@ word	lemma	morph	gloss	role	subject	usage
 וְחֶלְבּוֹן	ו/חלבון	HC/Np	Helbon	e	-	-
 וְחַזְיֵאּ	ו/חזיא	AC/Ncxsd	geeignet	e	-	-
 וְחַי	ו/חיה	HC/Vqq3ms	und er soll leben	e	-	-
-וְחַמָּנִים	ו/חמן	HC/Ncmpa	Sonnensäule	e	-	-
 וְחָזֶה	ו/חזה	HC/Ncmsa	Brust	e	-	-
 וְחָיְישִׁינַן	ו/חשש	AC/Vqrmpa	und wir befürchten	e	1cp	-
 וְחָלוּ	ו/חול	HC/Vqq3cp	eintreten	e	-	-
@@ -1096,7 +1095,7 @@ word	lemma	morph	gloss	role	subject	usage
 וַאֲלוּנְתִּית	-	-	Gewürzwein	e	-	-
 וַאֲפָה	ו/אפה	HC/Vqp3ms	er backte	e	-	-
 וַאֲרוּ	ו/ארו	AC/T	und siehe	e	-	-
-וַאֲשֵׁירֵהֶם	ו/אשרה	HC/Np/Sp3mp	Hain. Vergleiche	e	-	-
+וַאֲשֵׁירֵהֶם	ו/אשרה	HC/Ncfpc/Sp3mp	und ihre Ascheren	e	-	-
 וַאֲשֵׁרֵיהֶם	ו/אשרה	HC/Ncfpc/Sp3mp	und ihre Kultbäume	e	-	-
 וַוי	וי	ATj	wehe	e	-	-
 וַחֲמִירָא	ו/חמיר	AC/Ncmsd	streng	e	-	-

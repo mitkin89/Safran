@@ -1,0 +1,105 @@
+"""List gaps and conflicting evidence for first readings, without adjudicating them."""
+
+import argparse
+from collections import Counter
+import csv
+import json
+from pathlib import Path
+
+from build_bavli import TRACTATES
+from build_lexicon import APP, reference
+from gemara_berakhot import incomplete
+from gemara_eruvin import Comparison
+from gemara_evidence import book_slug, js_value
+from gemara_sources import academy_check
+
+
+def findings(first, academy, grammar):
+    if not first:
+        return ['Ohne Analyse']
+    lemma, morph, _, gloss, role, *_ = first
+    issues = []
+    if not lemma or incomplete(morph):
+        issues.append('Formanalyse unvollständig')
+    elif not gloss or not role:
+        issues.append('Glosse oder Funktion fehlt')
+    if morph.startswith('A') and any(part.startswith('VN') for part in morph[1:].split('/')):
+        issues.append('Hebräisches Nifal mit aramäischer Sprachkennung')
+    if gloss.endswith(('. Vergleiche', '-')):
+        issues.append('Glosse möglicherweise abgeschnitten')
+    if academy in ('Anderer Lemmaansatz', 'Verbmerkmale abweichend'):
+        issues.append('Maʾagarim · ' + academy)
+    if grammar in ('Abweichende Merkmale', 'Abweichender Lemmaansatz', 'Andere Sprachzuordnung'):
+        issues.append('Formtabelle · ' + grammar)
+    return issues
+
+
+def context(words, i, size=5):
+    """Stop at excluded words and segment boundaries, even for repeated forms."""
+    start = end = i
+    while start > max(0, i - size) and words[start - 1]:
+        start -= 1
+    while end < min(len(words) - 1, i + size) and words[end + 1]:
+        end += 1
+    return ' '.join([*words[start:i], '⟦' + words[i] + '⟧', *words[i + 1:end + 1]])
+
+
+def scan(title, comparison, writer):
+    slug = book_slug(title)
+    cards = js_value(APP / 'gemara' / (slug + '.js'), '{"title":')
+    book = js_value(APP / 'bavli-maagarim' / (slug + '.js'), '{"title":')
+    if cards['title'] != title or book['title'] != title or cards['textHash'] != book['textHash']:
+        raise ValueError(f'Source mismatch in {title}')
+    stats = Counter()
+    for addr in sorted(cards['units'], key=json.loads):
+        ids = cards['units'][addr]
+        data = book['units'][addr]
+        if len(ids) != data[0]:
+            raise ValueError(f'Length mismatch in {title} {addr}')
+        records = {row[0]: book['readings'][row[1]] for row in data[2]}
+        words = [cards['readings'][idx][0] if idx else '' for idx in ids]
+        for i, idx in enumerate(ids):
+            if not idx:
+                continue
+            word, status, options, _ = cards['readings'][idx]
+            first = options[0] if options else None
+            lemma, morph, _, gloss, role, _, subject = first or ('',) * 7
+            academy, evidence = academy_check(records.get(i), lemma, morph) if lemma else ('', '')
+            grammar, refs, pages = comparison.compare_form(word, lemma, morph, subject)
+            issues = findings(first, academy, grammar)
+            stats['Stellen'] += 1
+            stats['Lokaler Form- oder Paradigmentreffer'] += bool(refs or pages)
+            stats['Maʾagarim · Grundform vergleichbar'] += academy.startswith('Grundform')
+            if not issues:
+                continue
+            stats['Stellen mit Hinweis'] += 1
+            stats.update(issues)
+            ref = reference('bavli', addr) + '.' + str(i + 1)
+            match = comparison.grammar.get(word)
+            expected = ' '.join([match[0], ', '.join(match[1]), match[2], *match[3]]) if match else ''
+            writer.writerow([title, ref, word, context(words, i), lemma, morph, subject, gloss,
+                             role, cards['labels'][status], len(options), ' | '.join(issues),
+                             evidence, expected, refs, pages])
+    return stats
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('output', type=Path)
+    args = parser.parse_args()
+    comparison = Comparison()
+    total = Counter()
+    with args.output.open('w', encoding='utf-8', newline='') as out:
+        writer = csv.writer(out, delimiter='\t', lineterminator='\n')
+        writer.writerow(['Traktat', 'Stelle', 'Wort', 'Kontext', 'Grundform', 'Code', 'Subjekt',
+                         'Glosse', 'Funktion', 'Status', 'Lesarten', 'Hinweise', 'Maʾagarim',
+                         'Aramäische Formtabelle', 'Formbeleg', 'Paradigma (Siegal S.)'])
+        for title in TRACTATES.values():
+            stats = scan(title, comparison, writer)
+            total.update(stats)
+            print(title, dict(stats), flush=True)
+    print('Gesamt', dict(total))
+
+
+if __name__ == '__main__':
+    main()

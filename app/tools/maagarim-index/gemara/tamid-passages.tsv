@@ -1,6 +1,6 @@
 ref	word	lemma	morph	subject	role	gloss	note
 26a:5.2	מְנָא	מנא	APi	-	f	woher	-
-26a:5.3	הָנֵי	הני	APd	-	h	diese	-
+26a:5.3	הָנֵי	הני	APdxcp	-	h	diese	Demonstrativ im Plural. Die Wendung verweist auf mehrere Fälle oder Aussagen.
 26a:5.4	מִילֵּי	מלה	ANcfpa	-	s	Aussagen	-
 26a:5.5	אָמַר	אמר	HVqp3ms	-	v	sagte	-
 26a:5.6	אַבָּיֵי	אביי	HNp	-	S	Abaje	-
@@ -42,6 +42,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 26a:6.27	בַּהֲדֵי	ב/הדי	AR/R	-	r	zusammen mit	אין bejaht zunächst den allgemeinen Wachdienst. Die Frage gilt der gemeinsamen Nennung von Priestern und Leviten im Vers.
 26a:6.28	הֲדָדֵי	הדדי	APp3mp	-	B	einander	-
 26a:6.29	כְּתִיב	כתב	AVqsmsa	-	p	geschrieben stehen	-
+26b:3.6	וְיִלָּווּ	ו/לוה	HC/VNi3mp	-	p	und sie sollen sich anschließen	Das Nifal führt mit עליך die Zuordnung der Leviten zum Dienst des Priesters ein.
+26b:4.12	וְנִלְווּ	ו/לוה	HC/VNq3cp	-	p	und sie sollen sich anschließen	Der zweite Schriftbeleg hat eine Suffixkonjugation mit ו. Die Auslegung bezieht ihn auf den eigenen Dienst der Leviten.
+26b:4.26	וְיִלָּווּ	ו/לוה	HC/VNi3mp	-	p	und sie sollen sich anschließen	Die erneute Frage zitiert dieselbe Präfixkonjugation wie im ersten Beleg.
 28a:2.1	אָמַר	אמר	HVqp3ms	-	v	sagte	-
 28a:2.2	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
 28a:2.3	חִיָּיא	חייא	HNp	-	S	Chijja	-

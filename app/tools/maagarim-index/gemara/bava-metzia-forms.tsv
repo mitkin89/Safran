@@ -708,7 +708,6 @@ word	lemma	morph	gloss	role	subject	usage
 גּוֹזְלוֹ	גזל	HVqrmsa/Sp3ms	beraubt	e	-	-
 גּוּבְיָינָא	גוביינא	ANcmsd	Einziehung	e	-	-
 גּוּלְפֵי	גלפא	HNcmsa	Krüge	e	-	-
-גּוּף	גוף	HVqc	verschließen	e	-	-
 גּוּפַיְיהוּ	גוף	ANcmpc/Sp3mp	ihre Körper	e	-	-
 גּוּצָא	גוצא	ANcmsd	klein	e	-	-
 גּוּרְיוֹן	גוריון	HNp	Gurjon	e	-	-
@@ -845,10 +844,10 @@ word	lemma	morph	gloss	role	subject	usage
 דְּמוֹרֵי	ד/ירי	ATr/Varmsa	der Rechtsentscheidungen trifft	e	-	-
 דְּמוֹתֵיב	ד/יתב	ATr/Varmsa	der das Wort ergreift	e	-	-
 דְּנִיפּוֹק	ד/נפק	ATr/Vqi1cp	wir gehen hinaus	e	-	-
-דְּנִיקְנִין	ד/קנה	ATr/VNrmpa	werden erworben	e	-	-
+דְּנִיקְנִין	ד/קנה	HTr/VNrmpa	werden erworben	e	-	-
 דְּנִמְלַךְ	ד/מלך	HTr/VNp3ms	dass er es sich anders überlegte	e	-	-
 דְּנִקְנֵי	ד/קני	ATr/Vqi3ms	du hast erworben	e	-	-
-דְּנִקְצַץ	ד/קצץ	ATr/VNp3ms	abgeschnitten werden	e	-	-
+דְּנִקְצַץ	ד/קצץ	HTr/VNp3ms	dass er gefällt wurde	e	-	-
 דְּנַהְדַּר	ד/הדר	ATr/Vqi1cp	wir kehren zurück	e	-	-
 דְּנַן	דנן	AVqp3ms	wir	e	-	-
 דְּנָח	ד/נוח	ATr/Vqp3ms	dass es zur Ruhe kam	e	-	-

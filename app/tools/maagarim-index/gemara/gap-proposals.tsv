@@ -1,0 +1,649 @@
+title	word	prior_lemma	prior_morph	lemma	morph	subject	role	gloss	refs
+Bava Kamma	אוֹקֵימְנָא	אוקימנא	ANcxsd	קום	AVap1cp	-	p	wir haben es erklärt	3a:7.26 3b:3.10 3b:8.3
+Bava Kamma	עֲשִׂיָּיתוֹ	-	-	עשייה	HNcfsc/Sp3ms	-	e	seine Ausführung	3b:2.6 6a:6.6 6a:14.6 6a:22.18 6b:7.10 9b:18.28 10a:4.5
+Bava Kamma	שַׁיְּירֵיהּ	-	-	שייר	AVpp3ms/Sp3ms	-	p	er ließ ihn aus	4a:5.3 4a:8.3
+Bava Kamma	דְּאִיַּיעַד	-	-	ד/יעד	ATr/Vip3ms	-	p	dass er als gefährlich eingestuft wurde	4a:15.15 16b:13.7 18b:2.9 37b:2.11 37b:3.28 37b:4.20 37b:5.34 39b:5.18 84b:11.12
+Bava Kamma	דְּמִינַּכְרָא	דמינכרא	ANcxsd	ד/נכר	ATr/Virfsa	-	P	die erkennbar ist	5a:9.20
+Bava Kamma	מִינַּכְרָא	מינכרא	ANcxsd	נכר	AVirfsa	-	P	ist erkennbar	5a:9.24
+Bava Kamma	כִּדְהַשְׁתָּא	כדהשתא	ANcxsd	כ/ד/השתא	AR/Tr/D	-	d	wie jetzt	7b:3.13 7b:5.16 7b:7.32 7b:8.22 7b:9.35
+Bava Kamma	מִבְּבוֹר	מבבור	HNcmsa	מן/ב/בור	HR/R/Ncmsa	-	b	als bei der Grube	9b:18.3 10a:3.3 10a:5.4 10a:7.8 10a:10.8 43b:10.6
+Bava Kamma	קַיְימָא	קיימא	ANcmsd	קום	AVqrfsa	-	p	steht fest	12b:1.2 75b:21.2
+Bava Kamma	דְּחָס	ד/חס	ATr/Ncmsa	ד/חס	ATr/Vqp3ms	-	p	dass er schonte	15a:7.7 15a:13.19
+Bava Kamma	אִיַּיעַד	-	-	יעד	AVip3ms	-	p	wurde als gefährlich eingestuft	15a:13.23 15a:19.8 18b:5.9 37b:2.15 37b:3.32 37b:4.24
+Bava Kamma	מֶמֶל	ממל	ANcmsa	ממל	ANp	-	N	Memel	19a:15.6 35b:5.6 86b:6.5 106b:17.5
+Bava Kamma	אַפּוּמָּא	אפומא	ANcfsd	על/פומא	AR/Ncmsd	-	b	an der Öffnung	20a:1.5 112b:19.5 114a:1.1 115b:12.6
+Bava Kamma	וְשִׁינָּה	ו/שני	HC/Vpp3ms	ו/שנה	HC/Vpp3ms	-	p	und er änderte	20a:9.11
+Bava Kamma	תֵּימְרָא	תימרא	ANcxsd	אמר	AVqi2ms	-	v	du sagst	23b:11.2 117a:2.2
+Bava Kamma	זוּזָךְ	-	-	זוזא	ANcmsc/Sp2ms	-	e	dein Geld	23b:15.29 115a:23.17
+Bava Kamma	לְיַיעוֹדֵי	-	-	ל/יעד	AR/Vpc	-	I	um zu verwarnen	24a:9.6 24a:9.9 24a:10.12 24a:10.17 24a:15.3 24b:1.4 41a:14.3 41a:14.9
+Bava Kamma	בְּהָהִיא	ב/ההיא	AR/Aamsa	ב/ההיא	AR/Pdfs	-	b	bei jener	24b:11.4
+Bava Kamma	יֶשְׁנָן	יש	HNcmsa	יש	HTa/Sp3fp	-	p	sie sind vorhanden	26a:16.6 26a:20.29 90a:7.5
+Bava Kamma	בְּשֶׁאֵינָהּ	אין	HNcmsa	ב/ש/אין	HR/Tr/Tn/Sp3fs	-	l	wenn sie nicht	28a:17.9 49a:12.6
+Bava Kamma	לְאוֹדוֹעֵיהּ	-	-	ל/ידע	AR/Vac/Sp3ms	-	I	um ihn zu benachrichtigen	30a:15.16
+Bava Kamma	מָנֵי	מני	AVqrmsa	מני	AVqrmsa	-	P	zählt	32b:12.9
+Bava Kamma	דְּאִיתַנְהוּ	-	-	ד/אית	ATr/Ta/Sp3mp	-	p	dass sie vorhanden sind	36a:7.11
+Bava Kamma	דְּקָאָמְרַתְּ	-	-	ד/קא/אמר	ATr/T/Vqrmsa	2ms	v	was du sagst	37a:18.13
+Bava Kamma	וְאִיַּיעַד	-	-	ו/יעד	AC/Vip3ms	-	p	und er wurde als gefährlich eingestuft	37b:2.26 37b:3.15 37b:4.34 37b:5.19
+Bava Kamma	וָחַי	וחי	AVqp3ms	ו/חיה	HC/Vqq3ms	-	p	und er soll leben	38a:11.20
+Bava Kamma	חִיּוּבֵיהּ	-	-	חיובא	ANcmsc/Sp3ms	-	e	seine Verpflichtung	44b:8.7 68a:22.22 68a:26.5 68b:8.5 68b:8.16
+Bava Kamma	נִתְכַּוְּונוּ	כון	HVtp	כון	HVtp3cp	-	p	sie beabsichtigten	49a:4.10
+Bava Kamma	כְּרִיָּיה	-	-	כרייה	HNcfsa	-	e	Graben	49b:17.24 50a:5.24 50a:7.8 51a:20.15
+Bava Kamma	לַחֲבָטוֹ	ל/חבט	HR/Ncmsc/Sp3ms	ל/חבט	HR/Ncmsc/Sp3ms	-	b	für den Aufprall darin	50b:5.10 50b:6.6 50b:6.9 53a:2.11 53a:4.7 54a:8.9
+Bava Kamma	חֲרִיצִין	חריץ	HAampa	חריץ	HNcmpa	-	e	Gräben	50b:10.2 50b:10.4 50b:13.15 50b:14.3 50b:14.6
+Bava Kamma	גָּלִילָאָה	-	-	גלילאה	ANp	-	n	Galiläer	52a:5.15
+Bava Kamma	וְ״שֶׂה	-	-	ו/שה	HC/Ncbsa	-	q	und „Schaf oder Ziege“	54a:12.8 67b:16.4 67b:16.25
+Bava Kamma	קוֹעֵיהּ	-	-	קועא	ANcmsc/Sp3ms	-	e	sein Hals	55a:10.21 55a:10.24 55a:10.33 55a:10.36
+Bava Kamma	בֵּיצָיו	בֵּיצָה	-	ביצה	HNcfpc/Sp3ms	-	s	seine Eier	55a:11.5 55a:11.8
+Bava Kamma	פְּשִׁיעָה	פשיעה	HNcfsa	פשיעה	HNcfsa	-	e	Fahrlässigkeit	56a:22.25
+Bava Kamma	קַבֵּילִי	-	-	קבל	AVpp1cs	-	p	ich übernahm	62a:3.35 62a:3.40 62a:4.32 62a:4.41
+Bava Kamma	סַגִּיא	סגיא	AAamsc	סגי	AVqrmsa	-	p	genügt	65b:11.9 69a:17.3 103b:13.7
+Bava Kamma	שִׁינּוּיֵיהֶם	-	-	שינוי	HNcmpc/Sp3mp	-	e	ihre Veränderungen	65b:21.8 65b:21.13 94a:1.17 94a:1.24 94a:2.19
+Bava Kamma	מִתְיָיאֵשׁ	יאשׁ	HVtr	יאש	HVtrmsa	-	P	gibt die Hoffnung auf	66b:2.7 66b:2.13
+Bava Kamma	קָיְימִינַן	-	-	קום	AVqrmpa	1cp	p	wir stehen	68a:12.4
+Bava Kamma	לְעִיתּוֹתֵי	עֵת	-	ל/עת	HR/Ncfpc	-	D	zur Zeit von	69a:15.4
+Bava Kamma	וְגֻנַּב	-	-	ו/גנב	HC/VPp3ms	-	p	und es wurde gestohlen	69b:7.20 76a:15.3 76a:16.12 76a:16.22
+Bava Kamma	אַמִּטַּלְטְלִי	-	-	על/מטלטלי	AR/Ncmpa	-	b	über bewegliche Güter	70a:2.6 70a:4.8 112b:13.5 112b:14.10
+Bava Kamma	יֶשְׁנָהּ	יש	HNcmsa	יש	HTa/Sp3fs	-	p	sie ist vorhanden	72a:5.2 72a:8.19 99a:13.4 99a:17.6 99b:1.5
+Bava Kamma	חִידּוּשׁ	חדוש	HNcmsa	חידוש	HNcmsa	-	e	Neuerung	72b:10.9 72b:11.7 73a:3.5
+Bava Kamma	אַגְּנֵיבָה	גְּנֵבָה	-	על/גניבה	AR/Ncfsa	-	b	hinsichtlich des Diebstahls	73a:9.7 73a:15.13 73a:18.20 73a:19.20
+Bava Kamma	אַסְהִידוּ	סהד	AVap3mp	סהד	AVap3mp	-	p	sie bezeugten	73a:19.10
+Bava Kamma	מִגִּיזּוֹתֶיהָ	גִּזָּה	-	מן/גיזה	HR/Ncfpc/Sp3fs	-	b	von ihrer Schur	78b:7.17 78b:12.26
+Bava Kamma	מִזְדַּבְּנִי	-	-	זבן	AVPrmpa	-	P	sie werden verkauft	84b:4.16 84b:4.28
+Bava Kamma	סְגוּלָּה	סגלה	HNcfsa	סגולה	HNcfsa	-	e	zurückgelegtes Vermögen	87b:3.19 87b:8.14 87b:13.2
+Bava Kamma	אַהְדְּרוּהָ	-	-	הדר	AVap3mp/Sp3fs	-	p	sie brachten sie zurück	88b:12.1
+Bava Kamma	מְגָרֵשׁ	גרש	AVprmsa	גרש	HVprmsa	-	P	entlässt seine Frau	89a:9.11 89a:9.14 89b:4.10 89b:4.20
+Bava Kamma	גִּיזּוֹתֶיהָ	גִּזָּה	-	גיזה	HNcfpc/Sp3fs	-	e	ihre Schur	95a:3.16
+Bava Kamma	אוֹדוֹ	-	-	ידי	AVav2mp	-	v	räumt ein	95a:8.20
+Bava Kamma	תַּרְעָא	תרעא	ANcmsd	תרעא	ANcmsd	-	e	Marktpreis, Tor	98a:1.3
+Bava Kamma	וְשִׁיבְּרָן	שׁבר	-	ו/שבר	HC/Vpp3ms/Sp3fp	-	p	und er zerbrach sie	98b:16.19 98b:16.33
+Bava Kamma	קַבְּלָנוּת	קבלנות	HNcfsa	קבלנות	HNcfsa	-	e	Übernahme einer Verpflichtung	99a:9.16
+Bava Kamma	וְנִיבְּלָהּ	נבל	HVpp	ו/נבל	HC/Vpp3ms/Sp3fs	-	p	und er machte es durch Fehlschlachtung zum Aas	99b:8.10 99b:17.18
+Bava Kamma	בִּיעוּרָן	בִּעוּר	-	ביעור	HNcmsc/Sp3fp	-	e	ihre Beseitigung	101b:6.13 102a:4.17
+Bava Kamma	דְּאִישְׁתְּבַע	-	-	ד/שבע	ATr/Vip3ms	-	p	dass er geschworen hat	103b:4.8 103b:5.16 103b:6.6 103b:9.4 103b:12.10 105b:20.26 105b:21.4
+Bava Kamma	הִצִּילוּהָ	נצל	HVhp	נצל	HVhp3cp/Sp3fs	-	p	sie retteten sie	105a:12.9 105a:13.16
+Bava Kamma	מוֹדְעִינַן	-	-	ידע	AVarmpa	1cp	p	wir benachrichtigen	112b:15.4
+Bava Kamma	בָּאגֵי	בגי	AVqrmsa	באגא	ANcmpa	-	e	Felder, Fluren	113b:15.12 113b:16.14
+Bava Kamma	מֵחַד	מן/חד	AR/Ncmsa	מן/חד	AR/Acmsa	-	b	von einem	113b:15.16
+Bava Kamma	קְנָנְהוּ	-	-	קנה	HVqp3ms/Sp3mp	-	p	er erwarb sie	114b:35.16 119b:6.28
+Bava Metzia	מֵחַד	מן/חד	AR/Ncmsa	מן/חד	AR/Acmsa	-	b	von einem	2b:3.11 56a:10.13
+Bava Metzia	חֵיוָתָא	חיותא	ANcxsd	חיותא	ANcfsd	-	e	Tier	5a:14.8 5b:3.12 93a:20.6 93b:11.8
+Bava Metzia	אַסְהִידוּ	סהד	AVap3mp	סהד	AVap3mp	-	p	sie bezeugten	5a:14.25
+Bava Metzia	אַמָּמוֹנָא	אממונא	ANcxsd	על/ממונא	AR/Ncmsd	-	b	in Geldangelegenheiten	5b:9.4 5b:10.5 5b:10.22 5b:13.23 5b:17.14 6a:1.13 6a:2.14 6a:3.25 6a:4.6 24a:2.25
+Bava Metzia	בְּשֶׁאֵינוֹ	אין	HNcmsa	ב/ש/אין	HR/Tr/Tn/Sp3ms	-	l	wenn er nicht	7a:19.12
+Bava Metzia	אוֹדוֹ	-	-	ידי	AVav2mp	-	v	räumt ein	7b:10.11
+Bava Metzia	אוֹקֵימְנָא	אוקימנא	ANcxsd	קום	AVap1cp	-	p	wir haben es erklärt	8a:16.2 110a:2.5
+Bava Metzia	בְּרוּתָא	ב/רותא	AR/Ncmsd	ברותא	ANcfsd	-	e	unbegründete Behauptung	9a:15.4 9a:15.53 71b:10.4 71b:11.12 71b:12.24 71b:13.13
+Bava Metzia	מִשְׁנָתֵינוּ	מִשְׁנָה	-	משנה	HNcfsc/Sp1cp	-	e	unsere Mischna	10a:12.16 17b:2.10
+Bava Metzia	תֵּימְרָא	תימרא	ANcxsd	אמר	AVqi2ms	-	v	du sagst	11a:9.2
+Bava Metzia	תַּלְמוּדָא	תלמודא	ANcfsd	תלמודא	ANcmsd	-	e	Lehre, Studium	11a:11.14 33b:1.12 85a:21.11
+Bava Metzia	בְּהֵמָנוּתֵיהּ	-	-	ב/הימנותא	AR/Ncfsc/Sp3ms	-	b	bei seiner Glaubwürdigkeit	15b:18.17 16a:1.9 16a:1.16 16a:3.22 16a:3.32 16a:5.11 16a:5.17 16a:10.36 16a:11.6
+Bava Metzia	בְּהָהִיא	ב/ההיא	AR/Aamsa	ב/ההיא	AR/Pdfs	-	b	bei jener	16a:14.6 47a:13.17 96a:14.13
+Bava Metzia	אַהְדְּרוּהָ	-	-	הדר	AVap3mp/Sp3fs	-	p	sie brachten sie zurück	17a:10.24 26a:13.42 26a:13.46 40a:3.1 40a:4.1
+Bava Metzia	גּוֹבָה	גבי	HVqrfsa	גבה	HVqrfsa	-	P	sie zieht eine Forderung ein	17b:2.18 17b:10.4 18a:1.2 18a:2.26
+Bava Metzia	מֶמֶל	ממל	ANcmsa	ממל	ANp	-	N	Memel	19a:19.5 36a:13.12 36b:8.20 56b:4.5 98b:6.5 116b:21.5
+Bava Metzia	הִינּוּחַ	-	-	הינוח	HNcmsa	-	e	Niederlegen	21a:12.11 25b:8.12 25b:8.22
+Bava Metzia	מִיָּאַשׁ	מן/יאש	AR/Vqp3ms	יאש	AVirmsa	-	p	gibt die Hoffnung auf	21b:2.33 21b:4.25 21b:12.20 22a:4.36 23a:14.14 24b:5.30 24b:5.67 26a:13.16 26b:1.11 26b:2.11 26b:8.22
+Bava Metzia	אִשְׁתְּיַיר	-	-	שייר	AVPp3ms	-	p	blieb übrig	25a:5.16 25a:6.6
+Bava Metzia	וְ״שֶׂה	-	-	ו/שה	HC/Ncbsa	-	q	und „Schaf oder Ziege“	27a:7.11 27a:8.8
+Bava Metzia	מִשְׁתַּכְחִי	-	-	שכח	AVirmpa	-	P	sie finden sich	28a:19.37 38a:10.2
+Bava Metzia	גִּיזּוֹתֶיהָ	גִּזָּה	-	גיזה	HNcfpc/Sp3fs	-	e	ihre Schur	34a:2.8
+Bava Metzia	מִגִּיזּוֹתֶיהָ	גִּזָּה	-	מן/גיזה	HR/Ncfpc/Sp3fs	-	b	von ihrer Schur	34a:2.14 34a:2.24
+Bava Metzia	מוֹדְעִינַן	-	-	ידע	AVarmpa	1cp	p	wir benachrichtigen	42b:9.12 48b:2.10 48b:3.4 48b:4.35
+Bava Metzia	וְאַיְּידֵי	-	-	ו/איידי	AC/R	-	k	und weil	43a:8.10 62a:4.8 90a:15.25 92a:20.4
+Bava Metzia	זוּזָךְ	-	-	זוזא	ANcmsc/Sp2ms	-	e	dein Geld	49a:15.17 49a:15.31 65b:5.11
+Bava Metzia	שַׁיְּירֵיהּ	-	-	שייר	AVpp3ms/Sp3ms	-	p	er ließ ihn aus	51a:19.49
+Bava Metzia	דְּאוֹזְפֵיהּ	דאוזפא	ANcfsc/Sp3ms	ד/יזף	ATr/Vap3ms/Sp3ms	-	p	dass er ihm lieh	57b:5.6 60b:14.2 77b:18.5 82a:5.14
+Bava Metzia	וְגֻנַּב	-	-	ו/גנב	HC/VPp3ms	-	p	und es wurde gestohlen	57b:12.20
+Bava Metzia	חִידּוּשׁ	חדוש	HNcmsa	חידוש	HNcmsa	-	e	Neuerung	61a:13.14
+Bava Metzia	קְנָנְהוּ	-	-	קנה	HVqp3ms/Sp3mp	-	p	er erwarb sie	67b:8.19 67b:8.33
+Bava Metzia	פְּלָנְיָא	פלניא	ANcxsd	פלניא	ANp	-	n	ein gewisser Mann	68a:9.7 78b:9.9 93b:21.42
+Bava Metzia	לְאוֹדוֹעֵיהּ	-	-	ל/ידע	AR/Vac/Sp3ms	-	I	um ihn zu benachrichtigen	69b:1.5 101b:12.7
+Bava Metzia	דְּכַמָּה	ד/כמה	ATr/Ncmsa	ד/כמה	ATr/Pi	-	l	dass, je nachdem wie viel	70a:4.15
+Bava Metzia	וְזוֹלָא	וזולא	ANcmsd	ו/זולא	AC/Ncmsd	-	e	und Preisverfall	70b:4.9 70b:4.15 70b:5.9 70b:6.19 70b:6.24 70b:7.11
+Bava Metzia	תַּרְעָא	תרעא	ANcmsd	תרעא	ANcmsd	-	e	Marktpreis, Tor	73a:3.10 74b:7.8 74b:9.21
+Bava Metzia	בָּאגֵי	בגי	AVqrmsa	באגא	ANcmpa	-	e	Felder, Fluren	73a:10.6
+Bava Metzia	כִּדְהַשְׁתָּא	כדהשתא	ANcxsd	כ/ד/השתא	AR/Tr/D	-	d	wie jetzt	74b:5.24
+Bava Metzia	וּדְקָאָמְרַתְּ	-	-	ו/ד/קא/אמר	AC/Tr/T/Vqrmsa	2ms	v	und was du sagst	76a:9.14
+Bava Metzia	פְּשִׁיעָה	פשיעה	HNcfsa	פשיעה	HNcfsa	-	e	Fahrlässigkeit	81a:15.7 81a:16.4 95a:18.2 97a:11.23 97a:12.4
+Bava Metzia	לִפְשִׁיעָה	ל/פשיעה	HR/Ncfsa	ל/פשיעה	HR/Ncfsa	-	b	hinsichtlich Fahrlässigkeit	83a:9.22 94b:15.12
+Bava Metzia	חֲסִימָתוֹ	חסימה	HNcfsc/Sp3ms	חסימה	HNcfsc/Sp3ms	-	e	das Verbinden seines Mauls	88b:9.24 88b:9.31 88b:10.5 88b:10.18 88b:10.28 88b:15.13 88b:15.21
+Bava Metzia	לַהֲדֵי	להדא	ANcmpc	להדי	AR	-	r	gegenüber	93b:20.8 93b:21.12
+Bava Metzia	הַמֶּיצֶר	מֶצֶר	-	ה/מצר	HTd/Ncmsa	-	e	die Grundstücksgrenze	107a:8.5 107a:9.5 107a:9.15
+Bava Metzia	קַבְּלָנוּת	קבלנות	HNcfsa	קבלנות	HNcfsa	-	e	Übernahme einer Verpflichtung	109a:6.5 112a:9.5
+Bava Metzia	קַיְימָא	קיימא	ANcmsd	קום	AVqrfsa	-	p	steht fest	110a:4.11
+Bava Metzia	יֶשְׁנָן	יש	HNcmsa	יש	HTa/Sp3fp	-	p	sie sind vorhanden	111b:13.25
+Bava Metzia	חִיּוּבֵיהּ	-	-	חיובא	ANcmsc/Sp3ms	-	e	seine Verpflichtung	112b:9.13 113a:1.4
+Bava Metzia	קַבֵּילִי	-	-	קבל	AVpp1cs	-	p	ich übernahm	117a:2.33 117a:2.38 117a:3.10
+Bava Batra	וְעַיֵּיל	ו/עיל	AC/Vpp3ms	ו/עיל	AC/Vpp3ms	-	p	und er brachte hinein	3b:12.25 4a:6.27 36a:7.10
+Bava Batra	סַגִּיא	סגיא	AAamsc	סגי	AVqrmsa	-	p	genügt	4b:6.35 6b:9.14
+Bava Batra	אַפּוּמָּא	אפומא	ANcfsd	על/פומא	AR/Ncmsd	-	b	an der Öffnung	7a:8.21 57a:3.13 57a:3.20 175b:18.12
+Bava Batra	וּדְקָאָמְרַתְּ	-	-	ו/ד/קא/אמר	AC/Tr/T/Vqrmsa	2ms	v	und was du sagst	13b:4.4
+Bava Batra	נִתְכַּוְּונוּ	כון	HVtp	כון	HVtp3cp	-	p	sie beabsichtigten	16a:9.8
+Bava Batra	מֵאֲלֵיהֶן	אֵל	-	מן/אל	HR/R/Sp3fp	-	d	von selbst	20a:2.8 20a:4.3
+Bava Batra	תֵּימְרָא	תימרא	ANcxsd	אמר	AVqi2ms	-	v	du sagst	24b:6.2 166a:5.2 172b:6.7
+Bava Batra	בָּאגֵי	בגי	AVqrmsa	באגא	ANcmpa	-	e	Felder, Fluren	29a:10.9 54b:4.7 68a:7.22 68a:7.29 68a:7.32 68a:8.9 68a:8.24 68a:8.44 68a:9.5 68a:9.15 68a:9.25 68a:10.10 68a:10.16 68a:10.26
+Bava Batra	חֵיוָתָא	חיותא	ANcxsd	חיותא	ANcfsd	-	e	Tier	29b:8.15 29b:8.25 58a:9.36
+Bava Batra	זְבֵינְתַּהּ	-	-	זבן	AVqp1cs/Sp3fs	-	p	ich kaufte sie	30a:6.12 30b:1.7 30b:2.12 30b:6.12 30b:7.12 32a:7.11 33b:3.12 36a:2.21 41b:5.21 50b:9.22 159b:12.12
+Bava Batra	פְּלָנְיָא	פלניא	ANcxsd	פלניא	ANp	-	n	ein gewisser Mann	30b:2.18 30b:6.18 38b:8.7 38b:8.13 69b:4.29
+Bava Batra	תַנָּאֵי	תנאא	ANcmpa	תנא	ANcmpa	-	e	Tannaiten	32a:5.31
+Bava Batra	מֶמֶל	ממל	ANcmsa	ממל	ANp	-	N	Memel	38a:6.5 59a:10.26 67b:3.9 88b:4.37 105a:2.6 137b:11.5
+Bava Batra	אוֹקֵימְנָא	אוקימנא	ANcxsd	קום	AVap1cp	-	p	wir haben es erklärt	41b:5.42 143a:9.16
+Bava Batra	דְּאִיתַנְהוּ	-	-	ד/אית	ATr/Ta/Sp3mp	-	p	dass sie vorhanden sind	44b:1.24 149a:2.28
+Bava Batra	וְכִדְרָבָא	ו/כ/דרבא	AC/R/Ncmsd	ו/כ/ד/רבא	AC/R/Tr/Np	-	b	und wie bei Rawa	49b:1.12
+Bava Batra	יֶשְׁנָן	יש	HNcmsa	יש	HTa/Sp3fp	-	p	sie sind vorhanden	50b:1.2
+Bava Batra	סְגוּלָּה	סגלה	HNcfsa	סגולה	HNcfsa	-	e	zurückgelegtes Vermögen	52a:1.6 52a:5.5 52a:5.7
+Bava Batra	מֵחַד	מן/חד	AR/Ncmsa	מן/חד	AR/Acmsa	-	b	von einem	54a:2.24 73b:4.37
+Bava Batra	אַדַּעְתַּיְיהוּ	-	-	על/דעת	AR/Ncfsc/Sp3mp	-	b	nach ihrer Vorstellung	56b:8.29
+Bava Batra	נִכְסַי	-	-	נכס	HNcmpc/Sp1cs	-	e	mein Vermögen	58a:10.28 125b:1.1 141b:3.5 142b:8.4 150b:10.2
+Bava Batra	אִצְטְנוֹעֵי	-	-	צנע	AVic	-	I	sich verbergen	59b:9.19 59b:9.32 59b:9.39 60a:6.44 60a:7.40 60a:7.45 60a:8.15
+Bava Batra	שַׁיְּירֵיהּ	-	-	שייר	AVpp3ms/Sp3ms	-	p	er ließ ihn aus	63a:6.18 69b:4.36
+Bava Batra	בְּהָהִיא	ב/ההיא	AR/Aamsa	ב/ההיא	AR/Pdfs	-	b	bei jener	65a:5.4 65a:5.5 170a:18.4
+Bava Batra	קַיְימָא	קיימא	ANcmsd	קום	AVqrfsa	-	p	steht fest	66b:1.2 109a:2.8 110b:6.26 170a:17.39
+Bava Batra	מִיזְדַּבְּנִי	-	-	זבן	AVPrmpa	-	P	sie werden verkauft	68a:8.25 68a:9.17 68a:10.18 68a:10.27
+Bava Batra	מִזְדַּבְּנִי	-	-	זבן	AVPrmpa	-	P	sie werden verkauft	68a:9.27 68b:3.40 68b:3.44
+Bava Batra	תַּרְעָא	תרעא	ANcmsd	תרעא	ANcmsd	-	e	Marktpreis, Tor	90a:5.30 90b:6.27
+Bava Batra	וְנִיבְּלָהּ	נבל	HVpp	ו/נבל	HC/Vpp3ms/Sp3fs	-	p	und er machte es durch Fehlschlachtung zum Aas	93b:11.24
+Bava Batra	לְבָרַאי	-	-	ל/בראי	AR/D	-	R	nach draußen	101a:6.8
+Bava Batra	בְּרוּתָא	ב/רותא	AR/Ncmsd	ברותא	ANcfsd	-	e	unbegründete Behauptung	101b:6.7 101b:6.41
+Bava Batra	מוֹרִישֶׁיהָ	ירשׁ	HVhr	ירש	HVhrmpc/Sp3fs	-	e	ihre Erblasser	113a:6.50 113a:6.52 113a:7.20 113a:7.22
+Bava Batra	גּוֹבָה	גבי	HVqrfsa	גבה	HVqrfsa	-	P	sie zieht eine Forderung ein	132a:2.7 132a:2.14 145a:3.14 145a:5.9 145a:9.9 145a:9.20
+Bava Batra	מִשְׁנָתֵינוּ	מִשְׁנָה	-	משנה	HNcfsc/Sp1cp	-	e	unsere Mischna	142b:6.13
+Bava Batra	לְאוֹדוֹעֵיהּ	-	-	ל/ידע	AR/Vac/Sp3ms	-	I	um ihn zu benachrichtigen	145b:4.23
+Bava Batra	וְאַיְּידֵי	-	-	ו/איידי	AC/R	-	k	und weil	150a:4.8
+Bava Batra	מְצָרְפִינַן	-	-	צרף	AVprmpa	1cp	p	wir verbinden	165b:5.43 165b:11.9 165b:11.24 165b:11.27
+Bava Batra	בְּשֶׁאֵינוֹ	אין	HNcmsa	ב/ש/אין	HR/Tr/Tn/Sp3ms	-	l	wenn er nicht	170a:13.14
+Bava Batra	זוּזָךְ	-	-	זוזא	ANcmsc/Sp2ms	-	e	dein Geld	171b:6.30
+Bava Batra	קַבְּלָנוּת	קבלנות	HNcfsa	קבלנות	HNcfsa	-	e	Übernahme einer Verpflichtung	173b:10.6 174a:4.19 174a:6.8 174a:6.9 174a:7.6
+Bava Batra	מְגָרֵשׁ	גרש	AVprmsa	גרש	HVprmsa	-	P	entlässt seine Frau	174b:10.16
+Sanhedrin	תַנָּאֵי	תנאא	ANcmpa	תנא	ANcmpa	-	e	Tannaiten	6a:5.10
+Sanhedrin	עִילָּאָה	עילאה	ANcmsd	עילאה	AAamsd	-	a	oberer	11b:3.10
+Sanhedrin	וְאַיְּידֵי	-	-	ו/איידי	AC/R	-	k	und weil	13a:10.6 52a:5.14
+Sanhedrin	תַּלְמוּדָא	תלמודא	ANcfsd	תלמודא	ANcmsd	-	e	Lehre, Studium	19b:5.2 59b:15.2
+Sanhedrin	אַסְהִידוּ	סהד	AVap3mp	סהד	AVap3mp	-	p	sie bezeugten	25a:7.3 27a:21.26 27a:21.35 39a:16.28
+Sanhedrin	דִּירוּשְׁלֶם	-	-	ד/ירושלם	ATr/Np	-	g	von Jerusalem	26a:22.6 95a:4.25 96a:11.60 96a:12.38 96b:2.19 96b:6.11 96b:10.7 96b:10.15
+Sanhedrin	דְּכַמָּה	ד/כמה	ATr/Ncmsa	ד/כמה	ATr/Pi	-	l	dass, je nachdem wie viel	26b:23.15 106b:3.14
+Sanhedrin	חִידּוּשׁ	חדוש	HNcmsa	חידוש	HNcmsa	-	e	Neuerung	27a:3.9
+Sanhedrin	גּוֹבָה	גבי	HVqrfsa	גבה	HVqrfsa	-	P	sie zieht eine Forderung ein	28b:11.29
+Sanhedrin	פְּלָנְיָא	פלניא	ANcxsd	פלניא	ANp	-	n	ein gewisser Mann	29b:8.12
+Sanhedrin	מְצָרְפִינַן	-	-	צרף	AVprmpa	1cp	p	wir verbinden	30a:32.12
+Sanhedrin	דְּאִיתַּחְזַק	-	-	ד/חזק	ATr/Vip3ms	-	p	dass es feststand	31b:2.2
+Sanhedrin	הַוַּועַד	וַעַד	-	ה/ועד	HTd/Ncmsa	-	g	der Versammlung	31b:9.20 31b:9.25 31b:11.20 31b:16.8 97a:4.19
+Sanhedrin	בְּשֶׁאֵינוֹ	אין	HNcmsa	ב/ש/אין	HR/Tr/Tn/Sp3ms	-	l	wenn er nicht	33a:3.9
+Sanhedrin	דִּכְוָותַהּ	-	-	ד/כוות	ATr/R/Sp3fs	-	b	entsprechend ihrem Fall	33a:17.9 62b:2.15 62b:3.14
+Sanhedrin	מָנֵי	מני	AVqrmsa	מני	AVqrmsa	-	P	zählt	39a:6.21
+Sanhedrin	סַגִּיא	סגיא	AAamsc	סגי	AVqrmsa	-	p	genügt	42a:16.21 69a:10.13
+Sanhedrin	דְּחָס	ד/חס	ATr/Ncmsa	ד/חס	ATr/Vqp3ms	-	p	dass er schonte	55a:16.14 55a:18.14 55b:8.9 55b:12.9
+Sanhedrin	אַפּוּמָּא	אפומא	ANcfsd	על/פומא	AR/Ncmsd	-	b	an der Öffnung	56a:9.16
+Sanhedrin	וָחַי	וחי	AVqp3ms	ו/חיה	HC/Vqq3ms	-	p	und er soll leben	59a:4.19 74a:13.25
+Sanhedrin	אַהְדְּרוּהָ	-	-	הדר	AVap3mp/Sp3fs	-	p	sie brachten sie zurück	69a:13.1
+Sanhedrin	גָּלִילָאָה	-	-	גלילאה	ANp	-	n	Galiläer	70a:17.3 113a:15.3
+Sanhedrin	קְנָנְהוּ	-	-	קנה	HVqp3ms/Sp3mp	-	p	er erwarb sie	72a:5.12
+Sanhedrin	לְהִתְרַפְּאוֹת	להתרפא	ANcxpa	ל/רפא	HR/Vtc	-	I	um sich heilen zu lassen	77b:5.20
+Sanhedrin	וְהֵקֵל	קלל	HVhp	ו/קלל	HC/Vhp3ms	-	p	und sein Zustand besserte sich	78b:1.18 78b:8.15 78b:11.13 78b:12.15
+Sanhedrin	וְולָדָהּ	וָלָד	-	ו/ולד	HC/Ncmsc/Sp3fs	-	s	und ihr Junges	80a:4.13 80a:4.19 80a:5.9 80a:6.9 80a:6.16
+Sanhedrin	וְהַמְוַותֵּר	ותר	HVpr	ו/ה/ותר	HC/Td/Vprmsa	-	s	und wer sich hinwegsetzt	89a:12.30 89a:14.4 89a:23.8
+Sanhedrin	אִשְׁתְּיַיר	-	-	שייר	AVPp3ms	-	p	blieb übrig	95b:4.20 95b:4.25
+Sanhedrin	מוֹדְעִינַן	-	-	ידע	AVarmpa	1cp	p	wir benachrichtigen	96a:6.33
+Sanhedrin	מֵאֲלֵיהֶן	אֵל	-	מן/אל	HR/R/Sp3fp	-	d	von selbst	112a:2.4 112a:2.11 112a:3.9
+Sanhedrin	דְּאִיתַנְהוּ	-	-	ד/אית	ATr/Ta/Sp3mp	-	p	dass sie vorhanden sind	112b:6.31
+Sanhedrin	וְכִדְרָבָא	ו/כ/דרבא	AC/R/Ncmsd	ו/כ/ד/רבא	AC/R/Tr/Np	-	b	und wie bei Rawa	113a:2.7
+Makkot	מִזְדַּבְּנִי	-	-	זבן	AVPrmpa	-	P	sie werden verkauft	2b:15.39
+Makkot	סַגִּיא	סגיא	AAamsc	סגי	AVqrmsa	-	p	genügt	8a:15.27
+Makkot	וּדְקָאָמְרַתְּ	-	-	ו/ד/קא/אמר	AC/Tr/T/Vqrmsa	2ms	v	und was du sagst	9b:2.24
+Makkot	וָחַי	וחי	AVqp3ms	ו/חיה	HC/Vqq3ms	-	p	und er soll leben	10a:10.8
+Makkot	יֶשְׁנָן	יש	HNcmsa	יש	HTa/Sp3fp	-	p	sie sind vorhanden	13b:1.1 13b:2.7
+Makkot	מִ״לְּעֵינֶיךָ	-	-	מן/ל/עין	HR/R/Ncfdc/Sp2ms	-	q	aus „vor deinen Augen“	13b:12.12 13b:12.28 13b:13.3 13b:13.7 13b:15.8
+Makkot	מֶמֶל	ממל	ANcmsa	ממל	ANp	-	N	Memel	13b:12.18
+Makkot	כִּבְרִיָּיתָהּ	בְּרִיאָה	-	כ/בריאה	HR/Ncfsc/Sp3fs	-	b	wie in ihrem ursprünglichen Zustand	17a:5.20 17a:5.26 17a:6.15
+Makkot	אוֹדוֹ	-	-	ידי	AVav2mp	-	v	räumt ein	17a:6.10
+Makkot	וְעַיֵּיל	ו/עיל	AC/Vpp3ms	ו/עיל	AC/Vpp3ms	-	p	und er brachte hinein	22a:1.16 22a:2.21
+Makkot	גָּלִילָאָה	-	-	גלילאה	ANp	-	n	Galiläer	23a:6.9
+Shevuot	וְכִדְרָבָא	ו/כ/דרבא	AC/R/Ncmsd	ו/כ/ד/רבא	AC/R/Tr/Np	-	b	und wie bei Rawa	3b:3.1 38b:23.1
+Shevuot	דְּאִיתַנְהוּ	-	-	ד/אית	ATr/Ta/Sp3mp	-	p	dass sie vorhanden sind	14b:12.19
+Shevuot	וְאַיְּידֵי	-	-	ו/איידי	AC/R	-	k	und weil	18a:6.34
+Shevuot	אוֹדוֹ	-	-	ידי	AVav2mp	-	v	räumt ein	21b:9.14 22b:4.11
+Shevuot	דִּכְוָותַהּ	-	-	ד/כוות	ATr/R/Sp3fs	-	b	entsprechend ihrem Fall	22a:12.1
+Shevuot	חִידּוּשׁ	חדוש	HNcmsa	חידוש	HNcmsa	-	e	Neuerung	26b:4.16
+Shevuot	מָנֵי	מני	AVqrmsa	מני	AVqrmsa	-	P	zählt	27b:17.8
+Shevuot	אִישְׁתַּבַּשְׁתְּ	-	-	שבש	AVPp2ms	-	p	du hast dich geirrt	28b:9.27 28b:10.14 28b:11.13
+Shevuot	אַדַּעְתַּיְיהוּ	-	-	על/דעת	AR/Ncfsc/Sp3mp	-	b	nach ihrer Vorstellung	29a:12.34
+Shevuot	אַמִּטַּלְטְלִי	-	-	על/מטלטלי	AR/Ncmpa	-	b	über bewegliche Güter	33b:8.10
+Shevuot	תַּלְמוּדָא	תלמודא	ANcfsd	תלמודא	ANcmsd	-	e	Lehre, Studium	35a:16.2 41b:12.28
+Shevuot	מֵחַד	מן/חד	AR/Ncmsa	מן/חד	AR/Acmsa	-	b	von einem	37a:13.38
+Shevuot	מֶמֶל	ממל	ANcmsa	ממל	ANp	-	N	Memel	40b:11.5 43a:16.6
+Shevuot	דְּאוֹזְפֵיהּ	דאוזפא	ANcfsc/Sp3ms	ד/יזף	ATr/Vap3ms/Sp3ms	-	p	dass er ihm lieh	41a:14.22 41b:13.19 43b:5.5
+Shevuot	זוּזָךְ	-	-	זוזא	ANcmsc/Sp2ms	-	e	dein Geld	42a:3.27
+Shevuot	דְּכַמָּה	ד/כמה	ATr/Ncmsa	ד/כמה	ATr/Pi	-	l	dass, je nachdem wie viel	42a:9.21
+Avodah Zarah	וָחַי	וחי	AVqp3ms	ו/חיה	HC/Vqq3ms	-	p	und er soll leben	3a:2.21 54a:4.12
+Avodah Zarah	סַגִּיא	סגיא	AAamsc	סגי	AVqrmsa	-	p	genügt	5b:8.3
+Avodah Zarah	בְּהָהִיא	ב/ההיא	AR/Aamsa	ב/ההיא	AR/Pdfs	-	b	bei jener	9a:7.9
+Avodah Zarah	דִּכְוָותַהּ	-	-	ד/כוות	ATr/R/Sp3fs	-	b	entsprechend ihrem Fall	12a:2.17 12a:4.1 12a:6.1 25a:18.9 25b:1.3
+Avodah Zarah	פְּלָנְיָא	פלניא	ANcxsd	פלניא	ANp	-	n	ein gewisser Mann	12b:5.39
+Avodah Zarah	תֵּימְרָא	תימרא	ANcxsd	אמר	AVqi2ms	-	v	du sagst	15b:1.2 23a:2.2 72a:5.8
+Avodah Zarah	יֶשְׁנָהּ	יש	HNcmsa	יש	HTa/Sp3fs	-	p	sie ist vorhanden	19b:14.3
+Avodah Zarah	כְּשֶׁנִּרְבְּעוּ	-	-	כ/ש/רבע	HR/Tr/VNp3cp	-	l	als sie begattet wurden	24a:9.9 24a:10.10 46b:12.12 47a:2.4
+Avodah Zarah	לַהֲדֵי	להדא	ANcmpc	להדי	AR	-	r	gegenüber	28b:1.41 28b:7.12 30b:3.40 39a:9.30
+Avodah Zarah	עִילָּאָה	עילאה	ANcmsd	עילאה	AAamsd	-	a	oberer	28b:2.4
+Avodah Zarah	וַיִּצָּמְדוּ	-	-	ו/צמד	HC/VNw3mp	-	p	und sie schlossen sich an	29b:11.5 32b:6.14 48b:6.20 50a:10.28
+Avodah Zarah	כִּבְרִיָּיתָהּ	בְּרִיאָה	-	כ/בריאה	HR/Ncfsc/Sp3fs	-	b	wie in ihrem ursprünglichen Zustand	30a:2.10
+Avodah Zarah	זִיהֲרֵיהּ	-	-	זיהרא	ANcmsc/Sp3ms	-	e	sein Gift	30b:5.44 31b:10.11
+Avodah Zarah	חִילְתִּית	חִלְתִּית	-	חלתית	HNcfsa	-	e	Asant	39b:1.4 39b:5.18 39b:6.18
+Avodah Zarah	וְעַיֵּיל	ו/עיל	AC/Vpp3ms	ו/עיל	AC/Vpp3ms	-	p	und er brachte hinein	39b:3.18
+Avodah Zarah	שִׁילְשׁוּל	שִׁלְשׁוּל	-	שלשול	HNcmsa	-	e	Wurm	42b:12.30 43b:8.4 43b:8.23
+Avodah Zarah	תַּלְמוּדָא	תלמודא	ANcfsd	תלמודא	ANcmsd	-	e	Lehre, Studium	45b:8.8 46b:9.7
+Avodah Zarah	שֶׁנִּדַּלְדְּלוּ	דלדל	HVtp	ש/דלדל	HTr/Vtp3cp	-	p	die sich gelockert haben	46a:7.4 59a:3.5
+Avodah Zarah	דְּמִינַּכְרָא	דמינכרא	ANcxsd	ד/נכר	ATr/Virfsa	-	P	die erkennbar ist	46a:20.23
+Avodah Zarah	תָּלוּשׁ	-	-	תלש	HVqsmsa	-	P	abgetrennt	47b:10.9
+Avodah Zarah	אַחְרִינָא	על/חרינא	AR/Ncfsa	אחרינא	AAamsd	-	a	anderer	48b:9.24
+Avodah Zarah	אוֹדוֹ	-	-	ידי	AVav2mp	-	v	räumt ein	49a:17.7
+Avodah Zarah	אוֹקֵימְנָא	אוקימנא	ANcxsd	קום	AVap1cp	-	p	wir haben es erklärt	52a:2.3
+Avodah Zarah	אַדַּעְתַּיְיהוּ	-	-	על/דעת	AR/Ncfsc/Sp3mp	-	b	nach ihrer Vorstellung	53b:9.6
+Avodah Zarah	וּדְקָאָמְרַתְּ	-	-	ו/ד/קא/אמר	AC/Tr/T/Vqrmsa	2ms	v	und was du sagst	64b:6.8
+Avodah Zarah	לְעִיתּוֹתֵי	עֵת	-	ל/עת	HR/Ncfpc	-	D	zur Zeit von	65a:6.12 65a:8.8
+Avodah Zarah	בְּשֶׁאֵינוֹ	אין	HNcmsa	ב/ש/אין	HR/Tr/Tn/Sp3ms	-	l	wenn er nicht	66a:3.17 66a:3.20 66a:7.25 66a:7.28 66b:2.13 66b:2.17
+Avodah Zarah	חִידּוּשׁ	חדוש	HNcmsa	חידוש	HNcmsa	-	e	Neuerung	68b:12.13
+Avodah Zarah	מִשְׁתַּכְחִי	-	-	שכח	AVirmpa	-	P	sie finden sich	70a:8.24
+Avodah Zarah	לְבָרַאי	-	-	ל/בראי	AR/D	-	R	nach draußen	72b:7.16
+Avodah Zarah	קָיְימִינַן	-	-	קום	AVqrmpa	1cp	p	wir stehen	75a:10.4
+Horayot	קַיְימָא	קיימא	ANcmsd	קום	AVqrfsa	-	p	steht fest	2b:15.13
+Zevachim	זְבִיחָה	זביחה	HNcfsa	זביחה	HNcfsa	-	e	Schlachtung	4a:1.3 4a:1.12 4a:3.19 4a:4.2 4a:18.14 4a:23.2 4a:25.2 4a:25.6 4a:25.10 4a:25.17 4a:25.21 4a:25.29 4b:8.2 4b:11.20 7b:13.7 7b:18.2 7b:22.5 7b:22.19
+Zevachim	מַחְשָׁבָה	מחשבה	ANcmsd	מחשבה	HNcfsa	-	e	Absicht, Gedanke	4b:2.9 13b:2.13 26b:8.8 26b:10.6 31a:15.12 105b:4.5
+Zevachim	מַחְשָׁבָה	מחשבה	HNcfsa	מחשבה	HNcfsa	-	e	Absicht, Gedanke	4b:2.14 13a:14.10 13a:14.15 13a:19.5 13b:3.5 14a:14.17 14a:15.13 14a:16.11 14a:17.8 14a:18.12 15a:11.9 15b:6.10 26b:8.12 26b:11.9 35b:3.12 36b:5.6 39a:2.8 39a:4.14 47a:4.21 82a:17.22 82a:19.10 82a:21.2 82a:21.15 82a:21.28 82b:2.3 82b:2.16 82b:2.31 104b:8.2 105b:2.13
+Zevachim	עֲשִׂיָּיתוֹ	-	-	עשייה	HNcfsc/Sp3ms	-	e	seine Ausführung	4b:10.15
+Zevachim	סְמִיכָה	סמיכה	HNcfsa	סמיכה	HNcfsa	-	e	Handauflegung	4b:24.9 6a:15.6 9a:21.17 11a:19.12 11a:19.16 32a:9.9 32a:10.3 32a:11.1 32a:12.11 32b:1.1 33a:9.5 44a:14.5 48b:11.14 49a:5.6 49a:5.15
+Zevachim	מְרַצֶּה	רצי	HVprfsa	רצה	HVprmsa	-	p	bewirkt Sühne	5a:11.22 5a:15.37 5b:2.38 16b:13.13 22b:7.17 22b:8.18 22b:13.12 22b:13.26 23a:3.26 23a:4.8 23a:4.14 42b:5.10 46b:17.17 103b:15.27 103b:16.21 104a:2.12 104a:3.8 104a:13.13 104a:16.6
+Zevachim	עֲצֶרֶת	עצרת	HNcfsa	עצרת	HNcfsa	-	e	Festversammlung, Wochenfest	6b:5.7 6b:6.2 6b:6.7 7a:2.10
+Zevachim	אַלְיָה	אליה	HNcmsa	אליה	HNcfsa	-	e	Fettschwanz	9a:21.33 28a:6.5 28a:8.17 28a:9.12
+Zevachim	הָאִיכָּא	הא/איכא	ATm/Aafsa	הא/איכא	ATm/Ta	-	p	es gibt doch	10b:17.2 10b:17.4 10b:17.6 94b:12.2 94b:12.4 113b:20.12
+Zevachim	קִצְבָה	קצבה	HNcmsa	קצבה	HNcfsa	-	e	feste Grenze	10b:24.15 10b:24.20 11a:7.15 11a:7.20
+Zevachim	כְּשֵׁרִין	כשר	HNcmpa	כשר	HAampa	-	a	geeignet, gültig	11a:6.24 11b:10.4 18b:2.12 18b:4.18 18b:6.12
+Zevachim	שְׁמִינִי	שמיני	HAamsa	שמיני	HAamsa	-	a	achter	12a:13.16 32b:4.7 101b:6.15
+Zevachim	יֶשְׁנָן	יש	HNcmsa	יש	HTa/Sp3fp	-	p	sie sind vorhanden	13a:3.8 50a:7.9 89b:20.9 90a:6.8
+Zevachim	שִׁירַיִם	שירים	HNcmda	שירים	HNcmda	-	e	Reste	13b:1.21 13b:2.7 13b:3.13 13b:4.10 13b:4.16 34b:2.13 34b:3.5 34b:4.15 34b:4.26 34b:4.31 34b:4.36 34b:4.42 34b:5.18 34b:9.35 38b:2.2 38b:2.3 38b:3.2 39a:4.6 44b:12.31 44b:13.9 52a:14.9 52b:16.16 81a:6.19 81a:7.20 81a:8.24 81b:4.11 81b:10.25 110a:19.19
+Zevachim	עֲזָרָה	עזרה	HNcfsa	עזרה	HNcfsa	-	e	Tempelvorhof	14a:15.10 20a:9.9 86b:6.31
+Zevachim	סִילּוּק	סלוק	HNcmsa	סילוק	HNcmsa	-	e	Entfernung	14a:15.16 60b:13.25
+Zevachim	בָּזִיכִין	בזך	HNcmpa	בזך	HNcmpa	-	e	Schalen	14a:15.17
+Zevachim	הוֹלָכָה	הולכה	HNcfsa	הולכה	HNcfsa	-	e	Hinbringen zum Altar	14a:18.5 14a:18.10 14a:19.11 14b:4.6 14b:13.8 14b:14.3 14b:14.7 14b:14.11 14b:21.7 14b:21.12 15a:5.7 15a:10.2 25b:18.9
+Zevachim	זָר	זור	HVqrmsa	זור	HVqrmsa	-	e	Außenstehender, Nichtpriester	14a:21.4 15a:4.4 15a:4.8 15a:16.2 15a:17.6 16a:1.1 16a:10.14 16b:3.1 18a:2.15 23b:10.14 68b:3.10 68b:4.15 68b:13.4 68b:14.12 68b:16.19 69a:3.6 69a:4.8 101b:19.10 102a:1.2 102a:2.4 102a:2.6 107a:20.6 109b:8.7 118a:3.1
+Zevachim	לְתַקּוֹנַהּ	-	-	ל/תקן	AR/Vpc/Sp3fs	-	I	um sie in Ordnung zu bringen	15a:1.2 15a:1.6 15a:3.11 15a:5.14 15a:16.23 15a:16.28
+Zevachim	לְבָרַאי	-	-	ל/בראי	AR/D	-	R	nach draußen	15a:8.1 52a:1.4
+Zevachim	הוּרְצָה	רצי	HVHp3fs	רצה	HVHp3ms	-	p	wurde angenommen	15b:12.16 45a:17.7 45b:1.3 45b:1.14 45b:1.21 104a:3.27 104a:6.10 104a:8.4 104a:9.27
+Zevachim	חוּקָּה	חקה	HNcfsa	חוקה	HNcfsa	-	e	Satzung	18a:1.3 18a:1.4 18a:3.8 18a:3.9 19b:3.6 19b:3.7
+Zevachim	לִינָה	לינה	HNcfsa	לינה	HNcfsa	-	e	Übernachten, Liegenbleiben über Nacht	19b:16.20 19b:16.31 20a:2.13 20a:2.36 20a:15.15 20b:4.12 87a:2.12 87a:2.18 87a:7.5 87a:9.4 104b:6.4 104b:6.15 104b:7.25 104b:8.7 104b:12.11 104b:16.17
+Zevachim	מִיכָּן	מיכן	ANcmsd	מן/כאן	HR/D	-	d	von hier	20a:14.17 20b:2.31 44b:3.10 58b:12.34 58b:12.38
+Zevachim	הַתַּמְצִית	ה/תמצית	HTd/Ncmsa	ה/תמצית	HTd/Ncfsa	-	g	des Nachfließens	25a:6.16 35a:2.3 35a:2.11 35a:3.3 79b:8.3 79b:9.13
+Zevachim	פַּר	פר	HNcmsa	פר	HNcmsa	-	e	Stier	25a:7.25 25a:9.14 25b:13.18 26a:3.22 39a:14.3 40a:10.3 40b:5.13 40b:7.7 40b:7.14 40b:9.2 40b:10.2 40b:11.2 40b:11.20 40b:11.34 40b:11.36 41a:2.3 41a:4.3 41a:4.18 41a:8.17 41a:10.5 41a:10.12 41b:2.12 42a:1.16 42a:1.22 44b:15.3 44b:15.21 52a:8.15 52b:15.20 82b:16.3 82b:18.7 83a:5.10 83a:9.7 90b:2.3 90b:2.12 90b:4.3
+Zevachim	שֶׂה	שה	HNcbsa	שה	HNcbsa	-	e	Schaf oder Ziege	25b:15.4
+Zevachim	אֲבִימִי	אבים	AAampa	אבימי	ANp	-	n	Awimi	26a:4.5 27b:2.4
+Zevachim	אִישְׁתַּבַּשְׁתְּ	-	-	שבש	AVPp2ms	-	p	du hast dich geirrt	26a:14.9 26a:15.9 26a:16.9 26a:17.9
+Zevachim	כְּשֵׁרוֹת	כשרה	HNcfpa	כשר	HAafpa	-	a	geeignet, gültig	26a:18.13
+Zevachim	כְּשֵׁרוֹת	כשר	ANcxpa	כשר	HAafpa	-	a	geeignet, gültig	26a:20.10
+Zevachim	הִינּוּחַ	-	-	הינוח	HNcmsa	-	e	Niederlegen	27a:7.9 27a:9.14 36a:3.36
+Zevachim	דּוֹפֶן	דפן	HVqrmsa	דופן	HNcfsa	-	e	Wand, Körperwand	27b:6.14 84a:14.13 114a:5.5
+Zevachim	דְּרַכִּיךְ	-	-	ד/רכיך	ATr/Aamsa	-	a	das weich ist	28a:10.11
+Zevachim	מְפַגְּלִין	פגל	HVprmpa	פגל	HVprmpa	-	P	machen durch falsche Zeitabsicht ungültig	28b:11.6 28b:11.10 35b:5.6 35b:6.3 35b:7.4 35b:8.3 35b:8.17 35b:10.13 41b:7.12 41b:9.8 47a:3.20 110a:23.8 110a:24.6
+Zevachim	זִיבְחָא	זיבחא	ANcmsd	זבחא	ANcmsd	-	e	Schlachtopfer	29a:13.23 36a:10.9 36a:11.7 36a:11.15
+Zevachim	הַקְטָרָה	הקטרה	HNcfsa	הקטרה	HNcfsa	-	e	Verbrennen auf dem Altar	31a:14.12 31a:14.17 31b:3.24 65a:10.12 65a:12.17 65a:16.19 85b:14.14 102b:8.10 109b:8.9 109b:10.23 110a:19.5 110a:19.8
+Zevachim	מְעַיֵּיל	עייל	AVprmsa	עיל	AVprmsa	-	P	bringt hinein	32b:7.8 77a:3.7
+Zevachim	פִּיגֵּל	פגל	HVpp3ms	פגל	HVpp3ms	-	p	machte das Opfer durch falsche Zeitabsicht ungültig	35a:16.5 35a:16.13 35a:17.1 35b:11.16 35b:11.24 42a:1.27 42a:2.3 44b:11.9 44b:11.13 44b:11.18 44b:12.12 44b:12.19 44b:12.34 44b:13.15
+Zevachim	שְׁפִיכָה	שפיכה	HNcfsa	שפיכה	HNcfsa	-	e	Ausgießen	37a:4.9 37a:4.11 88a:2.10
+Zevachim	פַּר	פר	ANcmsc	פר	HNcmsa	-	e	Stier	39b:1.5 89b:3.2 90b:3.1 98a:8.32
+Zevachim	שִׁירַיִם	שירים	HNcmsa	שירים	HNcmda	-	e	Reste	39b:3.13 51b:2.10 52a:6.8 52a:7.6 52b:2.8 58b:3.9 80b:4.7 80b:6.17 81b:10.12 81b:12.17 110a:18.5 110a:19.21
+Zevachim	לְבָרֵר	ברר	HVpc	ל/ברר	HR/Vpc	-	I	um zu klären	44b:6.22 90a:8.25
+Zevachim	שֶׁלְּךָ	של	HNcmsa	של	HR/Sp2ms	-	b	dir gehörig	44b:10.8
+Zevachim	שַׁיְּירֵיהּ	-	-	שייר	AVpp3ms/Sp3ms	-	p	er ließ ihn aus	47b:2.17 47b:4.7
+Zevachim	צֹאן	צאן	HNcmsc	צאן	HNcbsa	-	e	Kleinvieh	48a:5.3 48b:15.19 48b:16.3 65a:7.14
+Zevachim	אַחְרִינָא	על/חרינא	AR/Ncfsa	אחרינא	AAamsd	-	a	anderer	48a:23.6
+Zevachim	סֹלֶת	סלת	HNcmsa	סולת	HNcfsa	-	e	Feinmehl	50a:12.14 88a:6.14
+Zevachim	מִינַּכְרָא	מינכרא	ANcxsd	נכר	AVirfsa	-	P	ist erkennbar	62a:4.3 74b:5.12
+Zevachim	וּמַפְרֶקֶת	ו/מפרקת	HC/Ncmsa	ו/מפרקת	HC/Ncfsa	-	e	und Nacken	65b:9.14
+Zevachim	וְשִׁינָּה	ו/שני	HC/Vpp3ms	ו/שנה	HC/Vpp3ms	-	p	und er änderte	67a:4.22 67a:5.14 67a:5.31 67a:6.12 67a:6.26 67a:7.15 67a:7.18
+Zevachim	מִדְּלָא	דלא	AVqc	מן/ד/לא	AR/Tr/Tn	-	l	daraus, dass nicht	67a:8.1 118b:18.3
+Zevachim	יָצָאת	יצא	HNcmsa	יצא	HVqp3fs	-	p	sie trat heraus	69a:11.2 70a:3.15 101a:14.4
+Zevachim	הַכּוֹשֶׁר	ה/כשר	HTd/Ncmsa	ה/כושר	HTd/Ncmsa	-	g	der Eignung	70a:7.12 70a:7.17 83b:9.11 83b:9.18 83b:10.12 83b:10.19 85a:13.18 92b:20.27 93a:1.27 93a:12.18 93a:12.27 93a:13.25 108a:6.15 108a:6.25
+Zevachim	דְּמִינַּכְרָא	דמינכרא	ANcxsd	ד/נכר	ATr/Virfsa	-	P	die erkennbar ist	74b:5.7 74b:6.9
+Zevachim	סְמִיכָה	סמיכה	ANcmsd	סמיכה	HNcfsa	-	e	Handauflegung	74b:17.8 119b:13.4
+Zevachim	הַקְטָרָה	הקטרה	ANcmsd	הקטרה	HNcfsa	-	e	Verbrennen auf dem Altar	76b:6.3 110a:6.8
+Zevachim	אוֹדוֹ	-	-	ידי	AVav2mp	-	v	räumt ein	77b:5.14
+Zevachim	בְּשֶׁאֵינוֹ	אין	HNcmsa	ב/ש/אין	HR/Tr/Tn/Sp3ms	-	l	wenn er nicht	78b:1.3 78b:2.5 79a:4.13
+Zevachim	שֶׂה	שה	HNcfsa	שה	HNcbsa	-	e	Schaf oder Ziege	81b:8.7
+Zevachim	בְּשִׁירַיִם	ב/שירים	HR/Ncmsa	ב/שירים	HR/Ncmda	-	b	unter den Resten	81b:11.17 81b:12.8 91b:4.5
+Zevachim	בְּצוֹנֵן	ב/צנן	HR/Vqrmsa	ב/צנן	HR/Vqrmsa	-	b	mit kaltem Wasser	82a:2.36 82a:5.11 96b:17.6 96b:17.13 97a:8.11 97a:8.19 97a:10.20
+Zevachim	מֵזִיד	זוד	HVhrmsa	זוד	HVhrmsa	-	P	vorsätzlich handelnd	83a:8.6
+Zevachim	וְכִדְרָבָא	ו/כ/דרבא	AC/R/Ncmsd	ו/כ/ד/רבא	AC/R/Tr/Np	-	b	und wie bei Rawa	84a:3.8
+Zevachim	מוּפְנֵי	פני	HVHr	פנה	HVHrmsa	-	P	zur Auslegung frei	86a:8.1 86a:8.4 103b:12.1 103b:12.4
+Zevachim	בַּעֲזָרָה	ב/עזרה	HR/Ncfsa	ב/ה/עזרה	HR/Td/Ncfsa	-	b	im Tempelvorhof	87a:7.23 91b:2.15 104b:3.16
+Zevachim	לוּגִּין	לג	HNcmpa	לוג	HNcmpa	-	z	Log (Hohlmaß)	91b:7.12 91b:9.15 91b:9.20 91b:11.22 91b:11.28 109a:4.13 109a:4.16 109b:17.15 109b:17.19 109b:18.4 110b:5.11 110b:5.15 110b:7.5 111a:3.5
+Zevachim	יֹאכְלֶנָּה	-	-	אכל	HVqi3ms/Sp3fs	-	p	er soll sie essen	92b:3.6 92b:4.10 99a:1.13 99a:3.9 99a:7.6 99a:7.12 102b:16.7
+Zevachim	תֵּימְרָא	תימרא	ANcxsd	אמר	AVqi2ms	-	v	du sagst	100a:5.2
+Zevachim	נָשַׁיי	אִשָּׁה	-	אשה	HNcfpc/Sp1cs	-	e	meine Frauen	102b:19.9 102b:19.18 102b:23.10
+Zevachim	מֶמֶל	ממל	ANcmsa	ממל	ANp	-	N	Memel	105a:4.5
+Zevachim	מוֹנִין	מני	HVqrmpa	מנה	HVqrmpa	-	P	man zählt	105b:8.20 105b:8.26 105b:9.8 105b:9.19 105b:11.1 105b:11.7 105b:12.7 105b:12.15
+Zevachim	מִיגּוֹ	מיגו	ANcmsa	מיגו	AC	-	k	da schon, aufgrund dessen	108a:14.4 108a:14.11
+Zevachim	אֶתְנַן	אתנן	HNcmsa	אתנן	HNcmsa	-	e	Dirnenlohn	114a:5.1
+Zevachim	וַלְדֵי	ולד	HNcmpc	ולד	HNcmpc	-	c	die Jungen von	114a:6.2
+Menachot	מְרַצֶּה	רצי	HVprfsa	רצה	HVprmsa	-	p	bewirkt Sühne	2b:13.6 14b:22.9 15a:1.4 15a:1.12 15a:2.13 15a:4.28 15a:6.6 25b:2.5 25b:4.28 25b:5.7 25b:5.14 25b:14.20
+Menachot	מַחְשָׁבָה	מחשבה	HNcfsa	מחשבה	HNcfsa	-	e	Absicht, Gedanke	2b:15.5 2b:17.1 2b:17.6 3b:11.20 3b:13.21 3b:17.6 4a:1.15 5b:5.18 13b:17.6 17a:12.20 49a:15.13 49a:15.18 79a:5.7 79a:5.9 79a:5.13 79a:6.27
+Menachot	מִינַּכְרָא	מינכרא	ANcxsd	נכר	AVirfsa	-	P	ist erkennbar	2b:17.3 3b:4.15 49a:15.15
+Menachot	אַדַּעְתַּיְיהוּ	-	-	על/דעת	AR/Ncfsc/Sp3mp	-	b	nach ihrer Vorstellung	3a:15.15 3a:18.10
+Menachot	מַחְשָׁבָה	מחשבה	ANcmsd	מחשבה	HNcfsa	-	e	Absicht, Gedanke	4a:1.10
+Menachot	דְּמִינַּכְרָא	דמינכרא	ANcxsd	ד/נכר	ATr/Virfsa	-	P	die erkennbar ist	4a:1.11 4a:1.16 49a:15.19
+Menachot	דּוֹפֶן	דפן	HVqrmsa	דופן	HNcfsa	-	e	Wand, Körperwand	6a:7.9 6a:8.3 6a:9.13
+Menachot	הַכּוֹשֶׁר	ה/כשר	HTd/Ncmsa	ה/כושר	HTd/Ncmsa	-	g	der Eignung	6a:17.13 6a:17.22 25b:13.21 25b:13.30 101b:2.21 101b:7.17 101b:11.7 101b:11.13 101b:12.7 101b:17.13 102a:4.23
+Menachot	זָר	זור	HVqrmsa	זור	HVqrmsa	-	e	Außenstehender, Nichtpriester	6a:22.15 6b:2.14 6b:5.3 6b:9.9 9a:6.21 18a:12.17 18a:12.27 18b:3.13 20a:2.29 20a:2.36
+Menachot	אֲבִימִי	אבים	AAampa	אבימי	ANp	-	n	Awimi	7a:9.1 77b:18.4 77b:18.9
+Menachot	בָּזִיכִין	בזך	HNcmpa	בזך	HNcmpa	-	e	Schalen	7a:15.28 7a:15.39 7b:4.13 7b:4.23 8a:1.24 8b:9.12 11b:10.9 11b:10.15 11b:10.20 19a:20.17 27a:17.5 94b:2.10 94b:2.20 96a:22.2 97a:6.6
+Menachot	שִׁירַיִם	שירים	HNcmda	שירים	HNcmda	-	e	Reste	7b:14.9 7b:14.16 8a:7.22 9a:10.2 9b:14.28 9b:15.5 9b:15.14 12a:8.6 12a:8.17 12a:14.10 13b:6.21 16b:8.14 17a:11.28 17a:11.42 17a:13.11 23b:7.31 23b:7.35 23b:9.15 23b:10.7 23b:12.15 23b:17.24 23b:19.24 26b:10.5 106a:21.17 106a:22.3
+Menachot	מִדְּלָא	דלא	AVqc	מן/ד/לא	AR/Tr/Tn	-	l	daraus, dass nicht	7b:20.34
+Menachot	נִפְרַס	פרס	HVNp3ms	פרס	HVNp3ms	-	p	wurde zerteilt	8a:3.9 8a:3.19 9b:5.9 9b:5.19 9b:7.6 46a:8.8 46a:9.2
+Menachot	חוּקָּה	חקה	HNcfsa	חוקה	HNcfsa	-	e	Satzung	8a:10.11 19a:12.22 19a:14.27 19a:15.8 19a:15.22 19a:16.11 19a:17.15 19a:18.5 19a:19.5 19a:20.6 27a:15.10 27a:17.3 27a:17.6 27a:17.9 27a:18.9 27a:29.8 27a:30.18 36b:4.29 51b:12.9
+Menachot	סֹלֶת	סלת	HNcmsa	סולת	HNcfsa	-	e	Feinmehl	8b:5.17 19b:6.13 50b:22.5 51a:10.10 51a:19.17 52a:17.10 74b:13.7 75a:3.3 76b:11.10 91a:25.15
+Menachot	עֲזָרָה	עזרה	HNcfsa	עזרה	HNcfsa	-	e	Tempelvorhof	8b:12.27 9a:4.5 28b:11.14 97b:17.15
+Menachot	כְּשֵׁרִין	כשרה	HNcfpa	כשר	HAampa	-	a	geeignet, gültig	8b:17.8 17a:8.27 38b:10.7 38b:10.10 38b:14.26 48b:5.9 48b:7.13 49a:2.13 79b:5.11 89b:7.25
+Menachot	שְׂמָאלִית	שמאלי	HNcmsa	שמאלי	HAafsa	-	a	linke	9b:17.34 9b:18.5 9b:19.8 9b:19.12 9b:19.15 9b:20.5 9b:20.9 9b:20.11 10a:9.1 10a:10.2
+Menachot	לוּגִּין	לג	HNcmpa	לוג	HNcmpa	-	z	Log (Hohlmaß)	11a:19.13 11a:22.15 11a:23.30 51a:4.14 51a:4.19 51a:10.22 51a:10.27 51a:11.14 51a:11.19 51a:12.16 51a:12.21 52b:5.36 104a:10.11 105b:7.15 106a:10.9 106b:8.28 107a:11.10 107a:13.9 107a:16.20 107a:16.25 107a:18.21 107a:18.27
+Menachot	סִילּוּק	סלוק	HNcmsa	סילוק	HNcmsa	-	e	Entfernung	11b:10.14 11b:10.19 95a:13.3 95a:16.6 95a:16.13
+Menachot	הַקְטָרָה	הקטרה	HNcfsa	הקטרה	HNcfsa	-	e	Verbrennen auf dem Altar	12a:8.23 12a:12.24 12b:1.21 12b:11.22 12b:11.35 16b:21.19 16b:29.25 17a:1.3 17a:1.5 17a:3.13 17a:4.7 17a:5.15 17a:5.17 17a:7.19 17a:7.21 17a:11.6 17a:11.8 17a:12.9 17a:12.11 17b:1.13 17b:2.7 23b:11.8 23b:11.11 23b:12.2 23b:12.11 23b:19.5 23b:19.11 23b:19.20 26b:8.12 26b:9.12 26b:9.24 26b:18.22 26b:18.27 57a:14.4 58b:1.2 58b:2.9
+Menachot	הַקְטָרָה	הקטרה	ANcmsd	הקטרה	HNcfsa	-	e	Verbrennen auf dem Altar	12a:11.16 16b:29.11 16b:29.39 17a:3.3 23b:19.8
+Menachot	שִׁירַיִם	שירים	HNcmsa	שירים	HNcmda	-	e	Reste	12b:1.7 16b:8.9 17a:10.20
+Menachot	כְּשֵׁרוֹת	כשרה	HNcfpa	כשר	HAafpa	-	a	geeignet, gültig	12b:8.6 27b:3.8 27b:4.9 28a:2.10 28a:2.18 49a:9.12 76a:22.11 76b:8.22 83b:19.17 96a:2.15
+Menachot	יָצָאת	יצא	HNcmsa	יצא	HVqp3fs	-	p	sie trat heraus	12b:9.7 12b:11.7 55b:12.4
+Menachot	כְּשֵׁרוֹת	כשר	ANcxpa	כשר	HAafpa	-	a	geeignet, gültig	12b:9.12 28b:1.8 76b:1.15 83b:13.18
+Menachot	מְפַגְּלִין	פגל	HVprmpa	פגל	HVprmpa	-	P	machen durch falsche Zeitabsicht ungültig	13a:11.9 14a:6.5 15a:11.5 17a:1.10 17a:5.22 17a:11.18 17a:12.13 83a:7.4 83a:7.8
+Menachot	דְּכַמָּה	ד/כמה	ATr/Ncmsa	ד/כמה	ATr/Pi	-	l	dass, je nachdem wie viel	13b:6.15 45a:9.8 72a:3.9
+Menachot	הוֹלָכָה	הולכה	HNcfsa	הולכה	HNcfsa	-	e	Hinbringen zum Altar	13b:8.14 13b:8.18 13b:8.22 16b:10.4 16b:10.9 16b:11.6
+Menachot	פִּיגֵּל	פגל	HVpp3ms	פגל	HVpp3ms	-	p	machte das Opfer durch falsche Zeitabsicht ungültig	13b:16.9 14a:9.13 14a:9.17 14a:9.22 14a:10.14 14a:10.35 14a:11.15 14b:4.4 14b:18.20 15a:15.22 15b:5.21 16a:13.27 16a:14.3 16b:9.3 101a:17.5 101b:4.2 101b:10.13 101b:24.2 102a:3.2
+Menachot	פַּר	פר	ANcmsc	פר	HNcmsa	-	e	Stier	16a:13.16 45a:5.13 45a:6.14 83a:11.12
+Menachot	פַּר	פר	HNcmsa	פר	HNcmsa	-	e	Stier	16a:13.22 16a:15.14 16a:15.22 16b:6.5 22a:9.17 45a:5.4 45a:11.9 45a:22.11 45b:13.11 52a:4.3 52a:9.21 92a:16.11 92a:17.4 92b:3.5 107b:9.13 107b:18.4 108b:15.4
+Menachot	בְּשִׁירַיִם	ב/שירים	HR/Ncmsa	ב/שירים	HR/Ncmda	-	b	unter den Resten	17a:1.18 17a:6.6 23b:11.12 23b:17.5
+Menachot	סְמִיכָה	סמיכה	HNcfsa	סמיכה	HNcfsa	-	e	Handauflegung	19a:7.8 19a:8.3 55b:19.7 56a:4.12 62b:5.16 62b:5.25 62b:7.6 62b:7.18 62b:7.28 83b:4.17 92a:5.9 92a:5.30 92a:7.7 92a:16.13 92a:16.19 92a:17.6 92a:17.13 92a:18.5 92a:18.20 92b:1.6 92b:2.13 92b:3.7 92b:3.13 92b:3.23 92b:3.30 92b:4.13 92b:7.34 92b:17.16 92b:17.23 92b:18.15 92b:18.23 92b:19.14 92b:19.22 93a:15.10 93a:15.11 93a:16.4 93a:16.5 93b:2.15 93b:2.20 93b:3.21 93b:7.9 93b:18.9 94a:3.11 94a:4.7
+Menachot	תַּקְרִיב	תקריב	ANcfsa	קרב	HVhi2ms	-	p	du sollst darbringen	20a:12.6 21a:16.23 21a:16.24 21a:16.27 21a:16.30 21a:16.33 63a:15.12 72a:4.32 72a:5.3 72a:5.20 72a:5.23 72a:5.35 72a:6.6 72a:6.7 72a:6.10 72a:6.13 72a:6.16 84a:8.7 84a:9.6 104b:7.9
+Menachot	מִיכָּן	מיכן	ANcmsd	מן/כאן	HR/D	-	d	von hier	20b:5.2 26b:17.48
+Menachot	וְעַיֵּיל	ו/עיל	AC/Vpp3ms	ו/עיל	AC/Vpp3ms	-	p	und er brachte hinein	21a:1.3
+Menachot	בְּשֶׁאֵינוֹ	אין	HNcmsa	ב/ש/אין	HR/Tr/Tn/Sp3ms	-	l	wenn er nicht	22b:6.5 84b:20.8
+Menachot	הוּרְצָה	רצי	HVHp3fs	רצה	HVHp3ms	-	p	wurde angenommen	25a:11.7 25a:11.10 25a:11.21 25b:1.2 25b:20.8 25b:20.11 25b:20.14 25b:21.12 25b:21.15 26a:1.7 26a:1.10 26a:1.25 48a:16.8
+Menachot	כְּשֵׁרִין	כשר	HNcmpa	כשר	HAampa	-	a	geeignet, gültig	26a:16.15 26a:16.28
+Menachot	שְׁלִישׁ	שליש	HNcmsa	שליש	HNcmsa	-	z	Drittel	33a:7.12 33b:1.3 39a:8.35 44a:9.5 69b:7.8 71a:3.5 71b:5.20 71b:7.7 71b:8.7 71b:9.15 86a:3.23 86a:4.12
+Menachot	לַהֲדֵי	להדא	ANcmpc	להדי	AR	-	r	gegenüber	37b:4.11 41a:8.24 93b:10.19
+Menachot	בְּהָהִיא	ב/ההיא	AR/Aamsa	ב/ההיא	AR/Pdfs	-	b	bei jener	41a:18.1 106b:12.3
+Menachot	מִיכָּן	כאן	HNcmsa	מן/כאן	HR/D	-	d	von hier	44a:12.12 54a:9.15 54a:14.14
+Menachot	עֲצֶרֶת	עצרת	HNcfsa	עצרת	HNcfsa	-	e	Festversammlung, Wochenfest	47a:1.4 47a:12.13 47b:14.8 48a:15.8 48b:3.7 49a:2.9 65a:11.14 65b:6.13 65b:6.20 72b:14.7
+Menachot	מְעַיֵּיל	עייל	AVprmsa	עיל	AVprmsa	-	P	bringt hinein	48a:3.15 81a:5.14 88a:13.10 92a:6.4
+Menachot	לִפְשִׁיעָה	ל/פשיעה	HR/Ncfsa	ל/פשיעה	HR/Ncfsa	-	b	hinsichtlich Fahrlässigkeit	52a:6.14 52a:7.14 52a:7.29
+Menachot	שְׁמִינִי	שמיני	HAamsa	שמיני	HAamsa	-	a	achter	52a:11.5 59a:11.4 59a:25.4
+Menachot	שְׁבִיעִי	שביעי	HAamsa	שביעי	HAamsa	-	a	siebter	52a:13.3
+Menachot	אַהְדְּרוּהָ	-	-	הדר	AVap3mp/Sp3fs	-	p	sie brachten sie zurück	52a:16.1
+Menachot	צֹאן	צאן	HNcmsc	צאן	HNcbsa	-	e	Kleinvieh	56a:8.15 56a:8.18 56a:9.3 92a:1.10
+Menachot	לְבָרֵר	ברר	HVpc	ל/ברר	HR/Vpc	-	I	um zu klären	60b:13.15 73a:11.24
+Menachot	סְמִיכָה	סמיכה	ANcmsd	סמיכה	HNcfsa	-	e	Handauflegung	62b:4.22 62b:4.26 92a:18.11 92b:4.19 92b:6.7 92b:14.9 92b:14.20 92b:16.5 93b:7.1
+Menachot	מָנֵי	מני	AVqrmsa	מני	AVqrmsa	-	P	zählt	66a:16.19 66a:16.22
+Menachot	בְּרוּתָא	ב/רותא	AR/Ncmsd	ברותא	ANcfsd	-	e	unbegründete Behauptung	68a:9.4 68a:10.20 95b:9.4 95b:9.31
+Menachot	דְּרַכִּיךְ	-	-	ד/רכיך	ATr/Aamsa	-	a	das weich ist	69b:3.3
+Menachot	תָּלוּשׁ	-	-	תלש	HVqsmsa	-	P	abgetrennt	70a:11.13 70a:13.1
+Menachot	שְׁלִישׁ	שליש	AAamsa	שליש	HNcmsa	-	z	Drittel	71b:7.15 71b:9.21
+Menachot	שֶׁלְּךָ	של	HNcmsa	של	HR/Sp2ms	-	b	dir gehörig	73a:15.9
+Menachot	תַּרְעָא	תרעא	ANcmsd	תרעא	ANcmsd	-	e	Marktpreis, Tor	77a:7.6
+Menachot	בַּעֲזָרָה	ב/עזרה	HR/Ncfsa	ב/ה/עזרה	HR/Td/Ncfsa	-	b	im Tempelvorhof	78b:6.41 96a:2.16
+Menachot	כּוֹפִין	כפי	HVqrmpa	כפה	HVqrmpa	-	P	man zwingt	81b:7.12 81b:12.22 81b:13.27
+Menachot	אַלְיָה	אליה	HNcmsa	אליה	HNcfsa	-	e	Fettschwanz	83b:5.12
+Menachot	מֵאֲלֵיהֶן	אֵל	-	מן/אל	HR/R/Sp3fp	-	d	von selbst	84b:5.6
+Menachot	בְּשֶׁאֵינָהּ	אין	HNcmsa	ב/ש/אין	HR/Tr/Tn/Sp3fs	-	l	wenn sie nicht	85b:2.7
+Menachot	נְחַלֵּק	חלק	HVqi	חלק	HVpi1cp	-	p	wir unterscheiden	91b:20.28 91b:21.18 91b:22.17 91b:23.16
+Menachot	מֵימֵר	מור	HVhrmsa	מור	HVhrmsa	-	P	tauscht aus	93a:3.11 93a:4.16 93a:4.25 93a:5.25 93a:6.16
+Menachot	מֵחַד	מן/חד	AR/Ncmsa	מן/חד	AR/Acmsa	-	b	von einem	93a:8.16 104b:1.22 104b:1.25
+Menachot	מֶמֶל	ממל	ANcmsa	ממל	ANp	-	N	Memel	94b:6.30
+Menachot	יִפָּדוּ	פדי	HVNi3mp	פדה	HVNi3mp	-	p	sie sollen ausgelöst werden	101a:4.2
+Menachot	לְמִיזְרְקֵיהּ	-	-	ל/זרק	AR/Vqc/Sp3ms	-	I	um es zu sprengen	101b:19.6 101b:20.8 101b:24.10
+Menachot	דְּפַיגֵּל	-	-	ד/פגל	ATr/Vpp3ms	-	p	dass er das Opfer ungültig machte	102a:1.11 102a:1.14 102a:3.12 102a:4.8 102a:5.15
+Menachot	מוֹנִין	מני	HVqrmpa	מנה	HVqrmpa	-	P	man zählt	102b:8.8 102b:8.14
+Menachot	תַנָּאֵי	תנאא	ANcmpa	תנא	ANcmpa	-	e	Tannaiten	108b:14.2
+Menachot	מֵזִיד	זוד	HVhrmsa	זוד	HVhrmsa	-	P	vorsätzlich handelnd	109a:18.22 109a:21.8
+Chullin	כְּשֶׁיִּשְׂרָאֵל	-	-	כ/ש/ישראל	HR/Tr/Np	-	l	wenn ein Israelit	3a:7.5 3a:10.13 3b:20.9 6a:1.10
+Chullin	וְכִדְרָבָא	ו/כ/דרבא	AC/R/Ncmsd	ו/כ/ד/רבא	AC/R/Tr/Np	-	b	und wie bei Rawa	3a:13.16 4b:6.22 5a:9.5
+Chullin	מְרַצֶּה	רצי	HVprfsa	רצה	HVprmsa	-	p	bewirkt Sühne	7b:15.29
+Chullin	בְּצוֹנֵן	ב/צנן	HR/Vqrmsa	ב/צנן	HR/Vqrmsa	-	b	mit kaltem Wasser	8b:6.16 105a:17.12 105a:17.28 105b:2.9 107b:16.9
+Chullin	חוּלְדָּה	חלדה	HNcfsa	חולדה	HNcfsa	-	e	Wiesel	9b:5.6 9b:8.8 52b:13.13 70a:16.2 126b:18.20 126b:19.10 127a:3.8 127a:3.11 127a:4.6
+Chullin	הַגַּרְגֶּרֶת	ה/גרגרת	HTd/Ncfsa	ה/גרגרת	HTd/Ncfsa	-	e	die Luftröhre	10a:13.8 10a:13.11 10a:14.6 28a:8.8 28a:8.11 32b:1.4 32b:3.12 32b:3.15 44a:16.6
+Chullin	חֵיוָתָא	חיותא	ANcxsd	חיותא	ANcfsd	-	e	Tier	10b:3.8
+Chullin	דְּקָאָמְרַתְּ	-	-	ד/קא/אמר	ATr/T/Vqrmsa	2ms	v	was du sagst	10b:11.4 126a:10.16
+Chullin	דְּאִיתַּחְזַק	-	-	ד/חזק	ATr/Vip3ms	-	p	dass es feststand	10b:11.42 95a:5.22 95b:14.5
+Chullin	קְרוּם	קרום	HNcfsa	קרום	HNcmsa	-	e	Haut, Membran	11a:6.18 11a:8.18 43a:13.3 43a:13.9 47b:9.4 47b:9.10 48a:10.3 48a:10.9 49b:2.15 49b:2.19 49b:2.30 49b:2.35 56a:8.9 56a:9.29 56a:10.24 56a:10.39 56a:10.42 56a:11.38 56a:11.50 56a:11.53 56a:12.15 56a:12.40 57a:4.52 93a:12.6 93a:13.6
+Chullin	מַחְשָׁבָה	מחשבה	HNcfsa	מחשבה	HNcfsa	-	e	Absicht, Gedanke	12b:6.12 12b:6.16 12b:7.19 12b:7.27 13a:1.3 13a:2.3 13a:5.19 13a:9.7 13a:9.10 13a:9.18 13a:10.16 39a:9.23 39a:10.3 39a:11.22 39b:1.3 102b:7.11 121a:16.10 121a:19.12 128a:10.14 129a:11.12
+Chullin	וַיִּצָּמְדוּ	-	-	ו/צמד	HC/VNw3mp	-	p	und sie schlossen sich an	13b:10.15
+Chullin	לוּגִּין	לג	HNcmpa	לוג	HNcmpa	-	z	Log (Hohlmaß)	14a:7.7 26a:4.12 26a:5.2
+Chullin	תֵּימְרָא	תימרא	ANcxsd	אמר	AVqi2ms	-	v	du sagst	15b:16.2 31a:20.11 31b:4.2 69b:4.2 104a:9.2 125b:14.2 135a:18.2
+Chullin	תָּלוּשׁ	-	-	תלש	HVqsmsa	-	P	abgetrennt	16a:6.5 16b:1.1
+Chullin	דְּרַכִּיךְ	-	-	ד/רכיך	ATr/Aamsa	-	a	das weich ist	16b:11.19 76b:20.29 136b:6.10
+Chullin	הָאִיכָּא	הא/איכא	ATm/Aafsa	הא/איכא	ATm/Ta	-	p	es gibt doch	17b:12.29 19a:19.47 76b:2.31 76b:2.36 76b:6.18
+Chullin	שְׁלִישׁ	שליש	HNcmsa	שליש	HNcmsa	-	z	Drittel	19a:8.10 19a:9.3 19a:9.6 20a:8.26 20a:8.29 69b:11.4 69b:11.9 69b:14.5 77a:8.10
+Chullin	וְהִגְרִים	והגר	ANcxpa	ו/גרם	HC/Vhp3ms	-	p	und er schnitt außerhalb der vorgeschriebenen Stelle	19a:8.11 19a:12.5 19a:16.5 19a:18.5 19a:19.3 19b:2.9 19b:5.17 19b:6.5 20a:8.9
+Chullin	שְׁלִישׁ	שליש	AAamsa	שליש	HNcmsa	-	z	Drittel	19a:8.12 19a:10.11 19a:10.14 19a:12.4 19a:12.6 19a:15.13 19a:15.16 19a:16.4 19a:16.6 19a:18.2 19a:18.4 19a:18.6 19a:19.2 19a:19.4 19a:19.6 19b:2.8 19b:2.10 19b:2.12 19b:5.16 19b:5.18 19b:5.20 19b:6.2 19b:6.4 19b:6.6 136a:27.13 136a:27.16
+Chullin	לַהֲדֵי	להדא	ANcmpc	להדי	AR	-	r	gegenüber	19b:14.47 48b:9.8 60a:1.5
+Chullin	וּמַפְרֶקֶת	ו/מפרקת	HC/Ncmsa	ו/מפרקת	HC/Ncfsa	-	e	und Nacken	21a:1.12 21a:2.30 21a:3.10 28a:2.22 28a:13.9 28a:14.13
+Chullin	הַקְטָרָה	הקטרה	HNcfsa	הקטרה	HNcfsa	-	e	Verbrennen auf dem Altar	21b:2.15 22a:6.8
+Chullin	פַּר	פר	ANcmsc	פר	HNcmsa	-	e	Stier	22a:8.17
+Chullin	חוּקָּה	חקה	HNcfsa	חוקה	HNcfsa	-	e	Satzung	24a:2.5 24a:2.16
+Chullin	גָּלִילָאָה	-	-	גלילאה	ANp	-	n	Galiläer	27b:10.3
+Chullin	כִּסּוּי	כסוי	HNcmsa	כיסוי	HNcmsa	-	e	Bedecken	27b:18.21 80a:2.6 84a:11.14 84a:11.20 84b:6.13 84b:10.3 84b:12.7 86a:1.22 86a:3.28 86b:8.41 87b:5.5 88b:11.4 132a:8.5
+Chullin	קוֹעֵיהּ	-	-	קועא	ANcmsc/Sp3ms	-	e	sein Hals	28a:15.13 53b:8.15
+Chullin	כְּשֵׁרוֹת	כשרה	HNcfpa	כשר	HAafpa	-	a	geeignet, gültig	29b:1.13 80a:13.13
+Chullin	זִיבְחָא	זיבחא	ANcmsd	זבחא	ANcmsd	-	e	Schlachtopfer	29b:14.7
+Chullin	מוֹנִין	מני	HVqrmpa	מנה	HVqrmpa	-	P	man zählt	36a:12.9 36a:12.15 74b:17.4 74b:17.14
+Chullin	דּוֹפֶן	דפן	HVqrmsa	דופן	HNcfsa	-	e	Wand, Körperwand	38b:1.13 48a:3.22 48a:11.9 51b:2.7 51b:3.16 51b:4.20 69b:14.7
+Chullin	מְפַגְּלִין	פגל	HVprmpa	פגל	HVprmpa	-	P	machen durch falsche Zeitabsicht ungültig	38b:9.18
+Chullin	זְבִיחָה	זביחה	HNcfsa	זביחה	HNcfsa	-	e	Schlachtung	39a:10.11 40b:3.4
+Chullin	קְנָנְהוּ	-	-	קנה	HVqp3ms/Sp3mp	-	p	er erwarb sie	39b:15.15
+Chullin	וְעַיֵּיל	ו/עיל	AC/Vpp3ms	ו/עיל	AC/Vpp3ms	-	p	und er brachte hinein	42b:4.12 42b:6.14 42b:9.8 79a:13.15
+Chullin	שֶׁנִּדַּלְדְּלוּ	דלדל	HVtp	ש/דלדל	HTr/Vtp3cp	-	p	die sich gelockert haben	44a:15.9
+Chullin	עִילָּאָה	עילאה	ANcmsd	עילאה	AAamsd	-	a	oberer	45a:14.10 46a:12.9 46a:13.4 46b:1.8 46b:3.20 47b:10.19 56a:4.12 56a:4.21 56a:4.29 112a:10.8
+Chullin	דּוֹפֶן	דפן	HNcmsa	דופן	HNcfsa	-	e	Wand, Körperwand	51b:4.18
+Chullin	זִיהֲרֵיהּ	-	-	זיהרא	ANcmsc/Sp3ms	-	e	sein Gift	52b:17.13 53a:9.20 53a:9.27 54a:1.22
+Chullin	כְּשֵׁרוֹת	כשר	ANcxpa	כשר	HAafpa	-	a	geeignet, gültig	54a:15.15 54b:2.7 54b:2.35
+Chullin	כְּשֵׁרִין	כשר	HNcmpa	כשר	HAampa	-	a	geeignet, gültig	56b:7.14
+Chullin	שְׁמוּטַת	שמוטה	HNcfsc	שמט	HVqsfsc	-	a	mit ausgerenktem	57a:3.18 57a:7.28 57a:10.15 57b:2.24 57b:4.12 57b:5.22 57b:7.11
+Chullin	מָנֵי	מני	AVqrmsa	מני	AVqrmsa	-	P	zählt	58b:3.38 127a:15.8
+Chullin	וְעׇזְנִיָּה	-	-	ו/עזניה	HC/Ncfsa	-	e	und der Geier	61b:3.13 61b:3.17 62a:4.34 63a:5.29 63a:5.35
+Chullin	אֲבִימִי	אבים	AAampa	אבימי	ANp	-	n	Awimi	63b:8.16 68b:6.5 107b:3.7
+Chullin	מְעוֹרָבִין	ערב	HVPrmpa	ערב	HVPrmpa	-	P	vermischt	64a:2.38 64a:7.5
+Chullin	סׇלְעָם	סלעם	HNcfsa	סלעם	HNcmsa	-	e	Salʿam (Heuschreckenart)	65b:2.15 65b:5.22 65b:5.25 65b:10.5 65b:10.11 65b:10.37 66a:2.10 66a:3.11 66a:7.4 66a:7.8 66a:8.5 66a:8.15
+Chullin	חַרְגֹּל	חַרְגּוֹל	-	חרגול	HNcmsa	-	e	Chargol (Heuschreckenart)	65b:3.23 66a:8.8 66a:8.18
+Chullin	חֲרִיצִין	חריץ	HAampa	חריץ	HNcmpa	-	e	Gräben	67a:7.30
+Chullin	מִדְּלָא	דלא	AVqc	מן/ד/לא	AR/Tr/Tn	-	l	daraus, dass nicht	67b:13.10 80a:14.2 93b:1.1 93b:1.11 140b:15.17
+Chullin	קָלוּט	קלט	HVqsmsa	קלט	HVqsmsa	-	a	mit ungespaltenem Huf	68b:9.7 69a:2.3 69a:2.15 69b:2.3 70b:5.3 70b:7.1
+Chullin	הַנָּשֶׁה	ה/נשה	HTd/Ncmsa	ה/נשה	HTd/Ncmsa	-	g	des Ischiasnervs (in גיד הנשה)	69a:15.3 74b:3.10 74b:4.8 90b:1.9 90b:4.5 90b:6.3 90b:8.6 90b:19.8 91a:19.10 91a:20.18 91a:21.18 91a:21.23 92b:7.10 92b:10.6 94a:19.12 94a:19.18 94a:19.29 94b:2.13 94b:2.26 100b:7.11 100b:14.12 100b:15.4 101a:3.21 101a:4.8 101a:5.7 138b:7.11
+Chullin	הַכּוֹשֶׁר	ה/כשר	HTd/Ncmsa	ה/כושר	HTd/Ncmsa	-	g	der Eignung	74a:14.18 81b:13.19 115b:9.8 115b:10.7 116a:3.10 116a:3.25 120a:24.15 120a:28.14
+Chullin	הַתַּמְצִית	ה/תמצית	HTd/Ncmsa	ה/תמצית	HTd/Ncfsa	-	g	des Nachfließens	74b:8.9 74b:8.12 74b:9.25 74b:9.35
+Chullin	שֶׂה	שה	HNcbsa	שה	HNcbsa	-	e	Schaf oder Ziege	74b:10.17 74b:11.26 74b:13.10 74b:15.11 78a:15.23 78b:2.13 79b:6.9 79b:6.20 79b:8.13 79b:15.17 79b:16.8 80a:1.4 80a:1.10 80a:1.17 80a:4.6 80a:6.15 80a:8.16 80a:9.9 80a:10.4 132a:9.4 132a:9.11 132a:9.17 132a:10.9 132a:10.18
+Chullin	פּוֹדִין	פדי	HVqrmpa	פדה	HVqrmpa	-	P	man löst aus	74b:12.5
+Chullin	שֶׂה	שה	HNcfsa	שה	HNcbsa	-	e	Schaf oder Ziege	74b:13.11 74b:15.12 78a:19.2 78b:1.7 78b:3.21 79b:3.23 79b:4.21 80a:1.7 80a:1.14 80a:7.9 80a:7.12 132a:9.8 132a:9.14 132a:10.6 132a:10.15 132a:14.22 132a:14.27
+Chullin	רְכוּבָּה	רכבה	HNcfsa	רכובה	HNcfsa	-	e	Kniegelenk	76a:6.3 76a:6.10 122b:9.15
+Chullin	צוֹמֶת	צמת	HNcmsa	צומת	HNcmsc	-	c	Verbindung von	76a:6.5 76a:12.3 76a:14.37 76a:15.13 76a:15.18 76a:16.3 76a:16.8 76a:16.12 76a:16.17 76a:16.21 76a:16.27 76b:4.6 76b:5.14 76b:6.30
+Chullin	הַצְּבִיָּיה	ה/צביה	HTd/Ncfsa	ה/צביה	HTd/Ncfsa	-	e	die Gazelle	79b:2.45 79b:3.7 79b:5.5 79b:10.7 79b:15.7 80a:5.11 80a:6.4 80a:12.13 132a:7.23
+Chullin	הַתְּיָישָׁה	תישה	HNcfsa	ה/תיישה	HTd/Ncfsa	-	e	die Ziege	79b:4.5 79b:11.5 79b:17.5 79b:18.5 80a:2.15 80a:5.16 80a:8.4 132a:8.15
+Chullin	וְ״שֶׂה	-	-	ו/שה	HC/Ncbsa	-	q	und „Schaf oder Ziege“	79b:6.17 80a:10.1
+Chullin	בְּהָהִיא	ב/ההיא	AR/Aamsa	ב/ההיא	AR/Pdfs	-	b	bei jener	79b:8.3 129b:6.5
+Chullin	דְּכַמָּה	ד/כמה	ATr/Ncmsa	ד/כמה	ATr/Pi	-	l	dass, je nachdem wie viel	80b:4.20 81a:13.2 141a:15.4
+Chullin	שְׁפִיכָה	שפיכה	HNcfsa	שפיכה	HNcfsa	-	e	Ausgießen	84a:5.17 84a:5.22 84a:6.12 84a:6.17 85a:18.13 85a:18.14
+Chullin	מֵאֲלֵיהֶן	אֵל	-	מן/אל	HR/R/Sp3fp	-	d	von selbst	84a:17.12 87b:8.11
+Chullin	מִיכָּן	כאן	HNcmsa	מן/כאן	HR/D	-	d	von hier	84a:24.19
+Chullin	בַּעֲזָרָה	ב/עזרה	HR/Ncfsa	ב/ה/עזרה	HR/Td/Ncfsa	-	b	im Tempelvorhof	85b:8.8 85b:8.20
+Chullin	נַעֲשֵׂת	עשׂי	HVNr	עשה	HVNrfsa	-	P	wird gemacht, wird zu	90b:15.36 100a:7.12 108b:9.18
+Chullin	לִינָה	לינה	HNcfsa	לינה	HNcfsa	-	e	Übernachten, Liegenbleiben über Nacht	91b:7.16
+Chullin	מִשְׁתַּכְחִי	-	-	שכח	AVirmpa	-	P	sie finden sich	92a:20.4
+Chullin	פְּלָנְיָא	פלניא	ANcxsd	פלניא	ANp	-	n	ein gewisser Mann	96a:3.12
+Chullin	בְּשֶׁאֵינוֹ	אין	HNcmsa	ב/ש/אין	HR/Tr/Tn/Sp3ms	-	l	wenn er nicht	97b:1.6 97b:2.9
+Chullin	מַחְשָׁבָה	מחשבה	ANcmsd	מחשבה	HNcfsa	-	e	Absicht, Gedanke	102b:9.15 128a:9.6 142a:5.13
+Chullin	מֵחַד	מן/חד	AR/Ncmsa	מן/חד	AR/Acmsa	-	b	von einem	113b:8.17
+Chullin	פַּר	פר	HNcmsa	פר	HNcmsa	-	e	Stier	117a:4.15
+Chullin	אַלְיָה	אליה	HNcmsa	אליה	HNcfsa	-	e	Fettschwanz	117a:7.9 117a:8.8
+Chullin	פְּלָטַתּוּ	פלט	HVqp3cp	פלט	HVqp3fs/Sp3ms	-	p	sie stieß ihn aus	121a:10.4 121a:10.7 122a:3.17 122a:5.4 122a:6.4 122a:7.3 122a:8.10 122a:8.13 122a:9.13 122a:9.18 124a:20.10 124a:20.13 124a:24.10
+Chullin	מֶמֶל	ממל	ANcmsa	ממל	ANp	-	N	Memel	129a:2.11 141a:17.6
+Chullin	דְּאִיתַנְהוּ	-	-	ד/אית	ATr/Ta/Sp3mp	-	p	dass sie vorhanden sind	131a:5.10 139a:18.13
+Chullin	קַיְימָא	קיימא	ANcmsd	קום	AVqrfsa	-	p	steht fest	132a:8.2
+Chullin	שֶׁלְּךָ	של	HNcmsa	של	HR/Sp2ms	-	b	dir gehörig	133b:18.4
+Chullin	גּוֹבֶה	גבי	HVqrmsa	גבה	HVqrmsa	-	P	zieht eine Forderung ein	134a:5.18 134a:5.21
+Chullin	צֹאן	צאן	HNcmsc	צאן	HNcbsa	-	e	Kleinvieh	135a:14.26 136a:28.8 136b:17.7 136b:18.14 136b:18.15 137a:17.10
+Chullin	יֶשְׁנָן	יש	HNcmsa	יש	HTa/Sp3fp	-	p	sie sind vorhanden	141a:19.5 141b:2.14
+Bekhorot	לְהִתְרַפְּאוֹת	להתרפא	ANcxpa	ל/רפא	HR/Vtc	-	I	um sich heilen zu lassen	2b:3.13 2b:3.16 2b:3.22 2b:8.13 2b:8.16 2b:8.21 2b:15.18
+Bekhorot	קַבְּלָנוּת	קבלנות	HNcfsa	קבלנות	HNcfsa	-	e	Übernahme einer Verpflichtung	3a:6.4
+Bekhorot	חֵיוָתָא	חיותא	ANcxsd	חיותא	ANcfsd	-	e	Tier	3b:11.8 3b:11.21 3b:12.25
+Bekhorot	שֶׂה	שה	HNcbsa	שה	HNcbsa	-	e	Schaf oder Ziege	4a:7.13 4b:2.10 4b:3.13 4b:6.4 7a:18.24 11a:7.14 12a:2.15 12a:4.11 12a:5.21 12a:6.11 12a:9.11 12a:14.14 12a:14.16 12a:14.34 39b:2.8
+Bekhorot	שֶׂה	שה	HNcfsa	שה	HNcbsa	-	e	Schaf oder Ziege	4a:7.19 12a:2.18 12a:4.12 12a:9.12
+Bekhorot	פּוֹדִין	פדי	HVqrmpa	פדה	HVqrmpa	-	P	man löst aus	4b:4.4 12a:7.5 12a:12.8 12a:12.14 12a:13.15 12a:24.18 12a:24.23 12b:6.9 12b:6.14 15a:3.14 15a:20.20 15b:1.15 51a:9.9 51b:2.26
+Bekhorot	מִיכָּן	מיכן	ANcmsd	מן/כאן	HR/D	-	d	von hier	4b:19.26 4b:20.24 19b:8.2 27a:7.21 39a:5.15 39a:7.2 42a:1.8 42a:2.21 42a:3.15 42a:4.20 42a:7.15 42a:9.11 42a:10.24 42a:12.4
+Bekhorot	חִידּוּשׁ	חדוש	HNcmsa	חידוש	HNcmsa	-	e	Neuerung	6b:8.9
+Bekhorot	מַחְשָׁבָה	מחשבה	HNcfsa	מחשבה	HNcfsa	-	e	Absicht, Gedanke	7b:10.4 10a:7.20 10a:9.24 10a:10.15 10a:10.21 10a:11.30 10b:4.10 10b:5.14
+Bekhorot	בֵּיצָיו	בֵּיצָה	-	ביצה	HNcfpc/Sp3ms	-	s	seine Eier	8a:3.17 8a:3.20
+Bekhorot	לְבָרַאי	-	-	ל/בראי	AR/D	-	R	nach draußen	8b:8.12
+Bekhorot	בִּיכְּרָה	בכר	HVpp	בכר	HVpp3fs	-	p	sie hatte erstmals geworfen	9a:12.5 18b:19.13 18b:19.16 20a:5.40
+Bekhorot	שֶׁלְּךָ	של	HNcmsa	של	HR/Sp2ms	-	b	dir gehörig	9b:13.28 9b:15.14
+Bekhorot	הַכּוֹשֶׁר	ה/כשר	HTd/Ncmsa	ה/כושר	HTd/Ncmsa	-	g	der Eignung	9b:22.21 10a:1.10 10a:3.18
+Bekhorot	מַחְשָׁבָה	מחשבה	ANcmsd	מחשבה	HNcfsa	-	e	Absicht, Gedanke	10a:8.6 10a:9.14
+Bekhorot	בְּהָהִיא	ב/ההיא	AR/Aamsa	ב/ההיא	AR/Pdfs	-	b	bei jener	10b:14.23 25a:3.1
+Bekhorot	וְגֻנַּב	-	-	ו/גנב	HC/VPp3ms	-	p	und es wurde gestohlen	11a:16.7
+Bekhorot	דְּכַמָּה	ד/כמה	ATr/Ncmsa	ד/כמה	ATr/Pi	-	l	dass, je nachdem wie viel	12b:5.13
+Bekhorot	פִּדְיוֹנָן	פדיון	HNcmsa	פדיון	HNcmsc/Sp3fp	-	e	ihre Auslösung	14a:8.11 14a:8.18 14a:8.21 14a:9.3 15b:2.5 15b:2.12 15b:2.21 15b:2.24 15b:2.27 15b:5.4 15b:6.24 15b:9.16 15b:9.19 15b:9.32 15b:10.2 15b:10.6 15b:11.23 15b:11.26 15b:11.35 15b:11.38 15b:12.6 33b:20.6
+Bekhorot	זְבִיחָה	זביחה	HNcfsa	זביחה	HNcfsa	-	e	Schlachtung	15b:1.12
+Bekhorot	וְלָדוֹת	ולד	HNcmpa	ולד	HNcmpa	-	e	Nachkommen	15b:5.2 16b:9.11 16b:9.15 16b:9.21 16b:9.26 16b:10.3 16b:10.7 16b:12.10 17a:2.8 17a:2.11 17a:3.18
+Bekhorot	צֹאן	צאן	HNcmsc	צאן	HNcbsa	-	e	Kleinvieh	16b:4.4 16b:6.8 16b:7.6 17a:2.4 54a:5.19 54b:1.24 54b:3.19
+Bekhorot	וְזוֹלָא	וזולא	ANcmsd	ו/זולא	AC/Ncmsd	-	e	und Preisverfall	16b:5.9 16b:5.15 16b:6.7 16b:7.20 16b:7.25 16b:8.10
+Bekhorot	וַלְדֵי	ולד	HNcmpc	ולד	HNcmpc	-	c	die Jungen von	16b:9.20 16b:9.25 16b:10.6 16b:12.9
+Bekhorot	דּוֹפֶן	דפן	HVqrmsa	דופן	HNcfsa	-	e	Wand, Körperwand	19a:5.20 19a:7.18 19a:8.18 19b:1.19 19b:2.20 19b:3.6 42a:8.9 42a:10.16 47b:15.16 57a:17.31 57b:1.7
+Bekhorot	מִיכָּן	כאן	HNcmsa	מן/כאן	HR/D	-	d	von hier	20a:3.8 20a:3.16 20a:3.24 25a:13.25
+Bekhorot	שֶׁטִּינְּפָה	טנף	HVpp	ש/טנף	HTr/Vpp3fs	-	p	die eine Fehlgeburt hatte	20a:5.8 20a:5.15 20a:10.7 20a:10.14
+Bekhorot	מִיגּוֹ	מיגו	ANcmsa	מיגו	AC	-	k	da schon, aufgrund dessen	30a:9.20
+Bekhorot	דְּאִיתַנְהוּ	-	-	ד/אית	ATr/Ta/Sp3mp	-	p	dass sie vorhanden sind	32a:24.8 44a:6.24 49b:3.25 49b:4.12
+Bekhorot	זָר	זור	HVqrmsa	זור	HVqrmsa	-	e	Außenstehender, Nichtpriester	33a:1.22 33a:3.9
+Bekhorot	יִפָּדוּ	פדי	HVNi3mp	פדה	HVNi3mp	-	p	sie sollen ausgelöst werden	37b:4.2
+Bekhorot	תְּבַלּוּל	תבלול	HNcmsa	תבלול	HNcmsa	-	e	Trübung des Auges	38b:1.11 38b:8.2 38b:9.24 43a:6.11 43a:7.14 44a:6.10 44a:7.27 44a:8.4
+Bekhorot	חֲוַרְוָור	חֲוַרְוַר	-	חורור	HNcmsa	-	e	weißer Augenfleck	38b:12.8 44a:5.12 44a:6.21
+Bekhorot	קָלוּט	קלט	HVqsmsa	קלט	HVqsmsa	-	a	mit ungespaltenem Huf	40a:14.30
+Bekhorot	מִינַּכְרָא	מינכרא	ANcxsd	נכר	AVirfsa	-	P	ist erkennbar	41a:23.8
+Bekhorot	מֵחַד	מן/חד	AR/Ncmsa	מן/חד	AR/Acmsa	-	b	von einem	41b:6.4
+Bekhorot	מֵאֲלֵיהֶן	אֵל	-	מן/אל	HR/R/Sp3fp	-	d	von selbst	43a:20.8
+Bekhorot	רְכוּבָּה	רכבה	HNcfsa	רכובה	HNcfsa	-	e	Kniegelenk	44b:13.7 44b:13.15 44b:13.19 44b:13.24
+Bekhorot	דִּכְוָותַהּ	-	-	ד/כוות	ATr/R/Sp3fs	-	b	entsprechend ihrem Fall	45b:14.21 45b:15.4
+Bekhorot	גּוֹבֶה	גבי	HVqrmsa	גבה	HVqrmsa	-	P	zieht eine Forderung ein	48a:5.18 48b:1.17 48b:1.21 48b:9.20 52a:4.9
+Bekhorot	אַמִּטַּלְטְלִי	-	-	על/מטלטלי	AR/Ncmpa	-	b	über bewegliche Güter	49a:2.6
+Bekhorot	תֵּימְרָא	תימרא	ANcxsd	אמר	AVqi2ms	-	v	du sagst	53a:9.7
+Bekhorot	אֶתְנַן	אתנן	HNcmsa	אתנן	HNcmsa	-	e	Dirnenlohn	56a:11.6 56b:2.13
+Bekhorot	דּוֹפֶן	דפן	HNcmsa	דופן	HNcfsa	-	e	Wand, Körperwand	57a:19.4
+Bekhorot	שְׁמִינִי	שמיני	HAamsa	שמיני	HAamsa	-	a	achter	60b:2.19
+Bekhorot	מֵימֵר	מור	HVhrmsa	מור	HVhrmsa	-	P	tauscht aus	60b:6.15
+Bekhorot	מְעוֹרָבִין	ערב	HVPrmpa	ערב	HVPrmpa	-	P	vermischt	60b:7.10 60b:8.5 60b:9.9 60b:9.17 60b:14.21
+Arakhin	מֵחַד	מן/חד	AR/Ncmsa	מן/חד	AR/Acmsa	-	b	von einem	2b:1.3 12a:8.7
+Arakhin	כּוֹפִין	כפי	HVqrmpa	כפה	HVqrmpa	-	P	man zwingt	2b:16.5 21a:12.24 27a:9.8 27a:9.12 27a:9.22
+Arakhin	כְּשֵׁרִין	כשר	HNcmpa	כשר	HAampa	-	a	geeignet, gültig	2b:18.6 3a:12.6
+Arakhin	זָר	זור	HVqrmsa	זור	HVqrmsa	-	e	Außenstehender, Nichtpriester	4a:6.29 11b:4.24 11b:4.31
+Arakhin	מְעַיֵּיל	עייל	AVprmsa	עיל	AVprmsa	-	P	bringt hinein	4a:10.15
+Arakhin	אֲבִימִי	אבים	AAampa	אבימי	ANp	-	n	Awimi	5b:17.14 22a:1.37
+Arakhin	דְּכַמָּה	ד/כמה	ATr/Ncmsa	ד/כמה	ATr/Pi	-	l	dass, je nachdem wie viel	6b:1.13
+Arakhin	גּוֹבֶה	גבי	HVqrmsa	גבה	HVqrmsa	-	P	zieht eine Forderung ein	6b:16.9 6b:16.20 6b:16.29 6b:17.9 7a:2.7 7a:2.17 7a:3.9 20a:13.12
+Arakhin	אַפּוּמָּא	אפומא	ANcfsd	על/פומא	AR/Ncmsd	-	b	an der Öffnung	7a:6.11
+Arakhin	קַיְימָא	קיימא	ANcmsd	קום	AVqrfsa	-	p	steht fest	7a:16.29 27a:13.2
+Arakhin	לְתַקּוֹנַהּ	-	-	ל/תקן	AR/Vpc/Sp3fs	-	I	um sie in Ordnung zu bringen	8b:5.3
+Arakhin	אַדַּעְתַּיְיהוּ	-	-	על/דעת	AR/Ncfsc/Sp3mp	-	b	nach ihrer Vorstellung	9a:2.28
+Arakhin	עֲצֶרֶת	עצרת	HNcfsa	עצרת	HNcfsa	-	e	Festversammlung, Wochenfest	9b:2.3 9b:7.11 10a:13.32 10a:13.51 25b:21.7 25b:22.6
+Arakhin	שְׁנַת	שנת	AVqp3ms	שנה	HNcfsc	-	c	Jahr von	13a:3.19 29a:15.12 31a:6.20 31a:7.5 31a:7.9 31a:7.22 31b:11.8
+Arakhin	מִדְּלָא	דלא	AVqc	מן/ד/לא	AR/Tr/Tn	-	l	daraus, dass nicht	13a:8.12
+Arakhin	נִתְכַּוְּונוּ	כון	HVtp	כון	HVtp3cp	-	p	sie beabsichtigten	16b:21.29
+Arakhin	בְּצוֹנֵן	ב/צנן	HR/Vqrmsa	ב/צנן	HR/Vqrmsa	-	b	mit kaltem Wasser	16b:21.34 16b:21.35
+Arakhin	שְׁבִיעִי	שביעי	HAamsa	שביעי	HAamsa	-	a	siebter	18a:18.12 18a:18.14 24b:7.15
+Arakhin	דּוֹפֶן	דפן	HNcmsa	דופן	HNcfsa	-	e	Wand, Körperwand	18b:12.19 18b:13.30 18b:14.10
+Arakhin	דִּכְוָותַהּ	-	-	ד/כוות	ATr/R/Sp3fs	-	b	entsprechend ihrem Fall	20a:15.1
+Arakhin	שֶׁלְּךָ	של	HNcmsa	של	HR/Sp2ms	-	b	dir gehörig	20b:10.17
+Arakhin	מְגָרֵשׁ	גרש	AVprmsa	גרש	HVprmsa	-	P	entlässt seine Frau	23a:12.14
+Arakhin	מִיכָּן	כאן	HNcmsa	מן/כאן	HR/D	-	d	von hier	30b:19.10
+Arakhin	מֶמֶל	ממל	ANcmsa	ממל	ANp	-	N	Memel	31b:5.28 31b:6.5 31b:8.5
+Arakhin	מָנֵי	מני	AVqrmsa	מני	AVqrmsa	-	P	zählt	32b:15.29
+Arakhin	מִיזְדַּבְּנִי	-	-	זבן	AVPrmpa	-	P	sie werden verkauft	34a:1.17
+Temurah	מֵחַד	מן/חד	AR/Ncmsa	מן/חד	AR/Acmsa	-	b	von einem	2a:10.24 30a:13.21
+Temurah	אַחְרִינָא	על/חרינא	AR/Ncfsa	אחרינא	AAamsd	-	a	anderer	4b:8.5 9a:6.18 17a:7.2 18a:9.16 20a:17.2 25a:8.2 29b:26.2 31b:14.2
+Temurah	מִיכָּן	כאן	HNcmsa	מן/כאן	HR/D	-	d	von hier	5a:9.34 5b:10.17 7b:4.19
+Temurah	שֶׂה	שה	HNcfsa	שה	HNcbsa	-	e	Schaf oder Ziege	5b:8.9
+Temurah	מְעוֹרָבִין	ערב	HVPrmpa	ערב	HVPrmpa	-	P	vermischt	5b:10.31
+Temurah	וְעַיֵּיל	ו/עיל	AC/Vpp3ms	ו/עיל	AC/Vpp3ms	-	p	und er brachte hinein	7b:10.6
+Temurah	מֵימֵר	מור	HVhrmsa	מור	HVhrmsa	-	P	tauscht aus	8b:2.12
+Temurah	וַלְדֵי	ולד	HNcmpc	ולד	HNcmpc	-	c	die Jungen von	11a:7.16 11b:19.15 25a:2.4 25a:5.3 25a:5.14 25b:10.16 25b:10.23
+Temurah	דּוֹפֶן	דפן	HVqrmsa	דופן	HNcfsa	-	e	Wand, Körperwand	11a:9.8 11a:10.23 17a:11.24
+Temurah	בַּעֲזָרָה	ב/עזרה	HR/Ncfsa	ב/ה/עזרה	HR/Td/Ncfsa	-	b	im Tempelvorhof	11b:19.23 28a:11.13
+Temurah	לוּגִּין	לג	HNcmpa	לוג	HNcmpa	-	z	Log (Hohlmaß)	12b:4.3
+Temurah	זִיבְחָא	זיבחא	ANcmsd	זבחא	ANcmsd	-	e	Schlachtopfer	14a:7.14 14a:8.8 31b:5.14 31b:6.10
+Temurah	סְמִיכָה	סמיכה	HNcfsa	סמיכה	HNcfsa	-	e	Handauflegung	16a:1.6
+Temurah	פּוֹדִין	פדי	HVqrmpa	פדה	HVqrmpa	-	P	man löst aus	17a:18.13 17a:20.20 31a:11.14 33b:1.12
+Temurah	וְלָדוֹת	ולד	HNcmpa	ולד	HNcmpa	-	e	Nachkommen	18b:13.14
+Temurah	אוֹדוֹ	-	-	ידי	AVav2mp	-	v	räumt ein	18b:19.21
+Temurah	מִיגּוֹ	מיגו	ANcmsa	מיגו	AC	-	k	da schon, aufgrund dessen	19b:8.9 19b:10.15
+Temurah	דְּאִיתַנְהוּ	-	-	ד/אית	ATr/Ta/Sp3mp	-	p	dass sie vorhanden sind	22b:13.4
+Temurah	וּמֵאֵלּוּ	אֵלּוּ	-	ו/מן/אלו	HC/R/Pdbp	-	b	und von diesen	22b:23.12 22b:23.18 23b:7.4
+Temurah	בְּשֶׁאֵינָהּ	אין	HNcmsa	ב/ש/אין	HR/Tr/Tn/Sp3fs	-	l	wenn sie nicht	23a:2.10 23a:6.29 23a:10.8 23b:3.16 23b:8.8
+Temurah	דְּאִיתַּחְזַק	-	-	ד/חזק	ATr/Vip3ms	-	p	dass es feststand	27a:13.4 27a:14.6
+Temurah	אֶתְנַן	אתנן	HNcmsa	אתנן	HNcmsa	-	e	Dirnenlohn	28b:3.10 28b:4.4 29a:17.11 29a:19.20 29b:11.4 29b:11.7 29b:15.8 29b:15.12 29b:15.19 29b:21.28 29b:21.33 30a:10.2 30a:11.4 30a:11.6 30a:14.1 30b:1.16 30b:17.3 30b:17.15 30b:18.16
+Temurah	מִיכָּן	מיכן	ANcmsd	מן/כאן	HR/D	-	d	von hier	29a:6.24
+Temurah	הַכּוֹשֶׁר	ה/כשר	HTd/Ncmsa	ה/כושר	HTd/Ncmsa	-	g	der Eignung	29a:14.14 29a:14.24
+Temurah	לַהֲדֵי	להדא	ANcmpc	להדי	AR	-	r	gegenüber	30a:13.9
+Temurah	כְּשֶׁנִּרְבְּעוּ	-	-	כ/ש/רבע	HR/Tr/VNp3cp	-	l	als sie begattet wurden	30b:27.6
+Temurah	יִפָּדוּ	פדי	HVNi3mp	פדה	HVNi3mp	-	p	sie sollen ausgelöst werden	32b:14.9 32b:14.32 32b:15.10 32b:16.27 33a:2.2 33a:10.7 33a:11.15 33a:17.8 33b:1.3 33b:13.5
+Keritot	שְׁבִיעִי	שביעי	HAamsa	שביעי	HAamsa	-	a	siebter	2b:8.29
+Keritot	שְׁמִינִי	שמיני	HAamsa	שמיני	HAamsa	-	a	achter	2b:9.9 8a:2.24 8a:3.15 8a:5.8 8a:7.14 9b:4.9
+Keritot	אַלְיָה	אליה	HNcmsa	אליה	HNcfsa	-	e	Fettschwanz	4a:25.14
+Keritot	הַתַּמְצִית	ה/תמצית	HTd/Ncmsa	ה/תמצית	HTd/Ncfsa	-	g	des Nachfließens	4b:22.16 4b:23.6 4b:26.12 4b:28.22 22a:11.13
+Keritot	לוּגִּין	לג	HNcmpa	לוג	HNcmpa	-	z	Log (Hohlmaß)	5b:2.13 5b:3.33
+Keritot	שְׁלִישׁ	שליש	HNcmsa	שליש	HNcmsa	-	z	Drittel	6b:2.2
+Keritot	זָר	זור	HVqrmsa	זור	HVqrmsa	-	e	Außenstehender, Nichtpriester	6b:27.33
+Keritot	מֵזִיד	זוד	HVhrmsa	זוד	HVhrmsa	-	P	vorsätzlich handelnd	7a:14.10 9a:20.5 9a:21.7 9a:22.8 9a:27.27 12a:3.22 12a:9.11 12b:1.13
+Keritot	מִיגּוֹ	מיגו	ANcmsa	מיגו	AC	-	k	da schon, aufgrund dessen	7b:1.16 12a:3.18 12a:5.7 12a:5.22 12a:8.9 14a:3.8 14a:4.11 14a:4.24 14b:2.15 14b:3.4 14b:3.18 14b:3.30 14b:13.9
+Keritot	דּוֹפֶן	דפן	HNcmsa	דופן	HNcfsa	-	e	Wand, Körperwand	7b:19.9
+Keritot	דּוֹפֶן	דפן	HVqrmsa	דופן	HNcfsa	-	e	Wand, Körperwand	7b:19.28
+Keritot	לִפְשִׁיעָה	ל/פשיעה	HR/Ncfsa	ל/פשיעה	HR/Ncfsa	-	b	hinsichtlich Fahrlässigkeit	8b:2.8 8b:2.16 8b:2.22
+Keritot	מָנֵי	מני	AVqrmsa	מני	AVqrmsa	-	P	zählt	10a:1.57
+Keritot	מַכְחִישָׁן	כחשׁ	HVhr	כחש	HVhrmsa/Sp3fp	-	P	widerspricht ihnen	11b:20.19 11b:21.7 12a:1.7
+Keritot	לְבָרַאי	-	-	ל/בראי	AR/D	-	R	nach draußen	14a:9.12
+Keritot	בְּרוּתָא	ב/רותא	AR/Ncmsd	ברותא	ANcfsd	-	e	unbegründete Behauptung	14a:19.11
+Keritot	וַלְדֵי	ולד	HNcmpc	ולד	HNcmpc	-	c	die Jungen von	15a:23.8 16a:15.2 16a:16.16 16b:6.24 16b:8.14 23b:10.6
+Keritot	לְבָרֵר	ברר	HVpc	ל/ברר	HR/Vpc	-	I	um zu klären	17b:21.11 17b:21.17 17b:24.22 18a:5.8 18a:6.34 24a:10.24
+Keritot	יָצָאת	יצא	HNcmsa	יצא	HVqp3fs	-	p	sie trat heraus	20b:1.14
+Keritot	הַנָּשֶׁה	ה/נשה	HTd/Ncmsa	ה/נשה	HTd/Ncmsa	-	g	des Ischiasnervs (in גיד הנשה)	21a:12.2 21b:6.28 21b:6.35
+Keritot	מַחְשָׁבָה	מחשבה	HNcfsa	מחשבה	HNcfsa	-	e	Absicht, Gedanke	21a:14.20 21a:15.3 21a:15.9 21a:15.18 21a:18.4 21a:21.16 21a:23.6
+Keritot	מַחְשָׁבָה	מחשבה	ANcmsd	מחשבה	HNcfsa	-	e	Absicht, Gedanke	21a:22.14
+Keritot	בַּעֲזָרָה	ב/עזרה	HR/Ncfsa	ב/ה/עזרה	HR/Td/Ncfsa	-	b	im Tempelvorhof	24b:9.13 28b:1.9
+Keritot	מִתְיְידַע	-	-	ידע	AVirmsa	-	P	wird bekannt	25a:17.12 25b:8.12 25b:8.21 26a:19.14 26b:4.3 26b:4.32 26b:5.13
+Keritot	קִצְבָה	קצבה	HNcmsa	קצבה	HNcfsa	-	e	feste Grenze	27a:23.27 27a:25.14 27a:26.10 27a:26.27
+Keritot	מִיכָּן	כאן	HNcmsa	מן/כאן	HR/D	-	d	von hier	28a:31.11
+Meilah	מַחְשָׁבָה	מחשבה	HNcfsa	מחשבה	HNcfsa	-	e	Absicht, Gedanke	4b:6.1
+Meilah	מְרַצֶּה	רצי	HVprfsa	רצה	HVprmsa	-	p	bewirkt Sühne	5b:9.7 7a:11.35
+Meilah	לְמִיזְרְקֵיהּ	-	-	ל/זרק	AR/Vqc/Sp3ms	-	I	um es zu sprengen	6a:3.8 6a:11.10 6a:12.5 6a:12.9
+Meilah	מַחְשָׁבָה	מחשבה	ANcmsd	מחשבה	HNcfsa	-	e	Absicht, Gedanke	7a:5.8
+Meilah	תַנָּאֵי	תנאא	ANcmpa	תנא	ANcmpa	-	e	Tannaiten	9a:6.18
+Meilah	שֶׁלְּךָ	של	HNcmsa	של	HR/Sp2ms	-	b	dir gehörig	13a:12.19
+Meilah	לוּגִּין	לג	HNcmpa	לוג	HNcmpa	-	z	Log (Hohlmaß)	13b:4.11 13b:5.11 13b:6.15 13b:9.8 13b:9.12
+Meilah	תֵּימְרָא	תימרא	ANcxsd	אמר	AVqi2ms	-	v	du sagst	17a:7.2
+Meilah	זָר	זור	HVqrmsa	זור	HVqrmsa	-	e	Außenstehender, Nichtpriester	19a:5.12
+Meilah	יִפָּדוּ	פדי	HVNi3mp	פדה	HVNi3mp	-	p	sie sollen ausgelöst werden	19b:11.3
+Tamid	עֲזָרָה	עזרה	HNcfsa	עזרה	HNcfsa	-	e	Tempelvorhof	27a:3.20 27a:10.30 27a:11.11 27a:12.7
+Tamid	בַּעֲזָרָה	ב/עזרה	HR/Ncfsa	ב/ה/עזרה	HR/Td/Ncfsa	-	b	im Tempelvorhof	27a:12.12
+Niddah	סְפֵקָא	ספקא	ANcmsd	ספקא	ANcmsd	-	e	Zweifel	2b:16.14 53a:11.7 59b:8.6 59b:10.7 59b:10.10 59b:10.18 59b:11.10 59b:12.9 59b:13.4 59b:13.7 59b:17.24
+Niddah	שׁוּלַיִם	שול	HNcmpa	שול	HNcmda	-	e	Boden, unterer Rand	3b:5.9 3b:5.13 3b:8.18 3b:8.22 3b:13.1 3b:14.17 3b:15.3 3b:15.10
+Niddah	סִילּוּק	סלוק	HNcmsa	סילוק	HNcmsa	-	e	Entfernung	4a:1.16
+Niddah	מִדְּלָא	דלא	AVqc	מן/ד/לא	AR/Tr/Tn	-	l	daraus, dass nicht	6b:11.17 59b:9.7
+Niddah	שְׁבִיעִי	שביעי	HAamsa	שביעי	HAamsa	-	a	siebter	7b:11.11 7b:12.8 68b:11.18
+Niddah	אוֹדוֹ	-	-	ידי	AVav2mp	-	v	räumt ein	8b:8.31 52b:19.14
+Niddah	תַנָּאֵי	תנאא	ANcmpa	תנא	ANcmpa	-	e	Tannaiten	16a:13.6 21a:19.15 21b:8.13
+Niddah	וְאַיְּידֵי	-	-	ו/איידי	AC/R	-	k	und weil	21a:2.42 30a:6.7 59b:12.26
+Niddah	אַחְרִינָא	על/חרינא	AR/Ncfsa	אחרינא	AAamsd	-	a	anderer	21b:3.2 43a:12.2 43a:15.2
+Niddah	דְּרַכִּיךְ	-	-	ד/רכיך	ATr/Aamsa	-	a	das weich ist	22b:7.9
+Niddah	דּוֹפֶן	דפן	HVqrmsa	דופן	HNcfsa	-	e	Wand, Körperwand	26a:4.5 26a:5.6 26a:13.15 26a:15.19 40a:6.13 40a:15.8 40a:15.12 40b:5.14 41a:2.4 41a:2.9 41a:2.19 41a:5.16 41a:6.6 41a:11.9 41a:12.18 41b:3.10
+Niddah	וּדְקָאָמְרַתְּ	-	-	ו/ד/קא/אמר	AC/Tr/T/Vqrmsa	2ms	v	und was du sagst	35a:3.14
+Niddah	סַגִּיא	סגיא	AAamsc	סגי	AVqrmsa	-	p	genügt	36a:1.11 70b:12.9
+Niddah	קָיְימִינַן	-	-	קום	AVqrmpa	1cp	p	wir stehen	36b:15.12 65b:4.4
+Niddah	שְׁמִינִי	שמיני	HAamsa	שמיני	HAamsa	-	a	achter	38a:16.5 38a:17.6 54a:2.9 54a:3.14 68b:22.10 69a:3.10 69a:3.16
+Niddah	וְלָדוֹת	ולד	HNcmpa	ולד	HNcmpa	-	e	Nachkommen	40a:10.18
+Niddah	אִשְׁתְּיַיר	-	-	שייר	AVPp3ms	-	p	blieb übrig	42a:1.4
+Niddah	לְבָרַאי	-	-	ל/בראי	AR/D	-	R	nach draußen	42b:1.9
+Niddah	דּוֹפֶן	דפן	HNcmsa	דופן	HNcfsa	-	e	Wand, Körperwand	48a:3.17 48a:5.14 48a:6.10
+Niddah	מִשְׁתַּכְחִי	-	-	שכח	AVirmpa	-	P	sie finden sich	48b:12.19 48b:16.18
+Niddah	מַחְשָׁבָה	מחשבה	ANcmsd	מחשבה	HNcfsa	-	e	Absicht, Gedanke	50b:1.2 50b:1.9 50b:2.18 50b:2.34 50b:12.7 50b:13.9 51a:10.11
+Niddah	מַחְשָׁבָה	מחשבה	HNcfsa	מחשבה	HNcfsa	-	e	Absicht, Gedanke	50b:2.27
+Niddah	בְּשֶׁאֵינוֹ	אין	HNcmsa	ב/ש/אין	HR/Tr/Tn/Sp3ms	-	l	wenn er nicht	56a:13.13
+Niddah	תֵּימְרָא	תימרא	ANcxsd	אמר	AVqi2ms	-	v	du sagst	69a:15.2
+Niddah	דְּקָאָמְרַתְּ	-	-	ד/קא/אמר	ATr/T/Vqrmsa	2ms	v	was du sagst	69a:20.29
