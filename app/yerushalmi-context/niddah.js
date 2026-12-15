@@ -2083,7 +2083,7 @@ window.YERUSHALMI_CONTEXT["Jerusalem Talmud Niddah"] = {
     ["בֵּיבַי","ביבי","Eigenname","Bibi","Kontextvorschlag","",""],
     ["בִצְלוּלִין","צלל","Hebr. · Qal, passives Partizip","klar","Nachprüfen","","Maʾagarim · Parallelform"],
     ["בָּרְיָיתָא","ברייה","Aram. · Substantiv f. Sg. determiniert","die Leute","Formvergleich","",""],
-    ["בָּעֲכוּרִין","בעכורין","Wortart offen","Bedeutung offen","Nachprüfen","Keine eindeutige Analyse. Als Suchform steht hier der unpunktierte Wortlaut.",""],
+    ["בָּעֲכוּרִין","עכור","Hebr. · ב־ + Adjektiv m. Pl.","bei trüben","Nachprüfen","Die Zuordnung ist nach dem Vergleich zweier Lesungen vorläufig.","Zwei KI-Kontextprüfungen"],
     ["סִימוֹן","סימון","Eigenname","Simon","Kontextvorschlag","",""],
     ["צְלוּלִין","צלל","Hebr. · Verb · Qal · Partizip passiv · m., Pl., absolut","klar","Formvergleich","","Tosefta Wien · Terumot 6:10 · Wort 47"],
     ["בָאָדָם","אדם","Hebr. · Präposition + Nomen · m., Sg., absolut","Mensch","Formvergleich","","Tosefta Wien · Shabbat 3:18 #4"],

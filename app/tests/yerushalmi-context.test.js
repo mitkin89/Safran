@@ -684,3 +684,42 @@ test('Context distinguishes a drop in prices and an occupation from alternative 
     assert.match(card.analyses[0].note, /Guggenheimer/);
   }
 });
+
+test('Second readings keep the local review status and both parts of a plant name', () => {
+  const kilayim = window.YERUSHALMI_BOOKS['Jerusalem Talmud Kilayim'];
+  for (const [pos, word, part] of [[57, 'פֵיטְרָה', 'erster'], [58, 'סֵילִינוֹן', 'zweiter']]) {
+    const card = at(6, pos, word, kilayim, 1, 4);
+    assert.equal(card.status, 'partial');
+    const reading = card.analyses[0];
+    assert.equal(reading.lemma, 'פיטרה סילינון');
+    assert.equal(reading.gloss, 'Petersilie');
+    assert.ok(reading.description.includes(part + ' Wortteil'));
+    assert.match(reading.note, /Zwei KI-Kontextprüfungen/);
+  }
+  const parallel = at(4, 21, 'נִבְהָת', kilayim, 9, 3).analyses[0];
+  assert.equal(parallel.lemma, 'בהת');
+  assert.match(parallel.note, /Ketubbot 12,3,4/);
+});
+
+test('Dictionary citations distinguish contextual readings from unresolved meanings', () => {
+  for (const [name, ch, hal, sec, pos, word, gloss, grammar, page] of [
+    ['Maaser Sheni', 4, 6, 9, 211, 'בַּסִּים', 'Essig', /Substantiv/, 106],
+    ['Nedarim', 7, 2, 2, 8, 'דְּגָנָה', 'ihr Getreide', /Suffix 3\. f\. Sg\./, 139],
+    ['Nedarim', 7, 2, 2, 13, 'דְּגָנָה', 'ihr Getreide', /Suffix 3\. f\. Sg\./, 139],
+    ['Terumot', 8, 3, 16, 15, 'קָטָא', 'er gewann', /Lehnverb/, 485],
+    ['Avodah Zarah', 2, 3, 14, 6, 'קָטָה', 'er gewann', /Lehnverb/, 485],
+    ['Pesachim', 3, 1, 12, 77, 'צְרָף', 'Bedeutung offen', /Substantiv m\. Sg\./, 471],
+    ['Yevamot', 4, 15, 3, 70, 'דְּעַיְימָךְ', 'Bedeutung offen', /Wortart offen/, 403],
+    ['Kiddushin', 3, 12, 8, 72, 'דְּעַיְמָךְ', 'Bedeutung offen', /Wortart offen/, 403]
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name];
+    const card = at(sec, pos, word, edition, ch, hal);
+    assert.equal(card.status, 'partial', name);
+    const reading = card.analyses[0];
+    assert.equal(reading.gloss, gloss, name);
+    assert.match(reading.description, grammar);
+    assert.ok(reading.note.includes('Sokoloff S. ' + page));
+    assert.match(reading.note, /Satzbeleg/);
+    assert.doesNotMatch(reading.note, /Suchhinweis/);
+  }
+});
