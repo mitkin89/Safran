@@ -121,7 +121,7 @@ def export(db, path):
             ('Grammatik', 'Die Seitenangaben stammen aus lokalen Tabellen zu Bar-Asher Siegal (2013) und '
              'Sokoloff, DJBA (2002). Die Bücher wurden nicht erneut durchgesehen. Ein übereinstimmendes '
              'Konsonantenmuster allein sichert die Analyse im Satz nicht.'),
-            ('Zweiter Vergleich', f"Ein Algorithmus vergleicht mit 33 anderen Traktaten anhand der punktierten "
+            ('Zweiter Vergleich', f"Ein Algorithmus vergleicht mit 32 anderen Traktaten anhand der punktierten "
              f"Wörter und Positionslücken. Bei {totals['same']} Stellen stimmen Lemma und Code überein. "
              f"Bei {totals['different']} weicht der Code ab. Die Quellen überschneiden sich."),
             ('Wörterbücher', f"Für {totals['hint']} Stellen ohne Vergleichstreffer gibt es Suchhinweise in "

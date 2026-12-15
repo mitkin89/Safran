@@ -1,4 +1,4 @@
-"""Pesachim. Keep source readings distinct from morphological suggestions."""
+"""Pesachim and Yoma. Keep source readings distinct from morphological suggestions."""
 from collections import defaultdict
 import re
 
@@ -9,6 +9,9 @@ from gemara_evidence import clean, table
 from gemara_analysis import reading
 
 LABELS = {k.replace('eruvin-', 'pesachim-'): v.replace('Eruvin', 'Pessachim') for k, v in er.LABELS.items()}
+
+
+YOMA_LABELS = {k.replace('eruvin-', 'yoma-'): v.replace('Eruvin', 'Joma') for k, v in er.LABELS.items()}
 
 
 def training_segments():
@@ -46,15 +49,15 @@ def proposal_role(lemma, morph, key):
 
 
 class Model(sc.Model):
-    def __init__(self):
-        super().__init__(training_segments(), 'Pesachim')
-        self.label = 'Pessachim'
+    def __init__(self, title='Pesachim'):
+        super().__init__(training_segments(), title)
+        self.label = {'Pesachim': 'Pessachim', 'Yoma': 'Joma'}[title]
         for ref, r in self.passages.items():
             if (not r['lemma'] or not r['gloss'] or r['role'] not in sc.ROLES
                     or not re.fullmatch(r'[HA][a-zA-Z0-9/]+', r['morph']) or incomplete(r['morph'])):
                 raise ValueError(f'Invalid individual reading at {ref}')
         self.local = {}
-        for r in table('pesachim-forms'):
+        for r in table(title.lower() + '-forms'):
             w = clean(r['word'])
             if (not w or w in self.local or not r['gloss'] or r['role'] not in sc.ROLES
                     or (r['lemma'] == '-') != (r['morph'] == '-')
@@ -68,7 +71,7 @@ class Model(sc.Model):
             key = proposal_role(l, m, key)
             if not g and w in self.local:
                 g = self.local[w]['gloss']
-                note = (note + ' Vorschlag zur Wortform aus der Pessachim-Liste.').strip()
+                note = (note + f' Vorschlag zur Wortform aus der {self.label}-Liste.').strip()
         return key, g, note
 
     def choose(self, w, left, right, lang, status, options):
@@ -77,18 +80,24 @@ class Model(sc.Model):
         if r and r['lemma'] != '-' and status != 'verse' and (
                 not result or incomplete(result[2]) or result[0] in ('tentative', 'form')):
             return ('extra', r['lemma'], r['morph'], r['subject'].strip('-'), r['gloss'],
-                    'Pessachim · Formenliste', 'Vorläufige Formanalyse. Satzfunktion und Bedeutung können abweichen.')
+                    f'{self.label} · Formenliste', 'Vorläufige Formanalyse. Satzfunktion und Bedeutung können abweichen.')
         if result and result[0] == 'match':
             return (*result[:5], 'Vergleich mit Berakhot und Eruvin 2a–5b', result[6])
         return result
 
 
 class Comparison(er.Comparison):
+    def __init__(self, title='Pesachim'):
+        super().__init__()
+        self.title = title
+        self.table = {'Pesachim': 'pesachim_abgleich', 'Yoma': 'yoma_abgleich'}[title]
+
     def check(self, daf, n, i, word, record, status, options, original):
-        if not options or not all(options[0][j] for j in (0, 1, 3, 4)) or incomplete(options[0][1]):
-            raise ValueError(f'Incomplete Pesachim proposal at {daf}:{n}.{i} {word}')
+        required = (0, 1, 4) if self.title == 'Yoma' else (0, 1, 3, 4)
+        if not options or not all(options[0][j] for j in required) or incomplete(options[0][1]):
+            raise ValueError(f'Incomplete {self.title} proposal at {daf}:{n}.{i} {word}')
         return super().check(daf, n, i, word, record, status, options, original)
 
     def save(self, db):
-        db.execute(er.SCHEMA.replace('eruvin_abgleich', 'pesachim_abgleich'))
-        db.executemany('INSERT INTO pesachim_abgleich VALUES(?,?,?,?,?,?,?,?,?,?)', self.rows)
+        db.execute(er.SCHEMA.replace('eruvin_abgleich', self.table))
+        db.executemany(f'INSERT INTO {self.table} VALUES(?,?,?,?,?,?,?,?,?,?)', self.rows)

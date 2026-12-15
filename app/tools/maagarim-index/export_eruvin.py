@@ -145,7 +145,7 @@ def export(db, path):
             ('Ohne passenden Beleg', f"{totals['none']} Stellen ohne Übereinstimmung in beiden Vergleichen. "
              "Dazu zählen hebräische Formen außerhalb der aramäischen Tabellen sowie abweichende Lesarten."),
             ('Zweiter Vergleich', 'Der zweite Algorithmus erhält nur Wortformen und Positionslücken. '
-             'Er nutzt 33 andere Traktate. Gemeinsame Quellen begrenzen die Aussagekraft einer Übereinstimmung.'),
+             'Er nutzt 32 andere Traktate. Gemeinsame Quellen begrenzen die Aussagekraft einer Übereinstimmung.'),
             ('Nachprüfung', f"{totals['filled']} fehlende Glossen ergänzt. Von ursprünglich "
              f"{totals['old_uncertain']} unsicheren oder vorläufigen Vorschlägen wurden "
              f"{totals['old_changed']} geändert. Der zweite Algorithmus stimmt bei {totals['old_match']} "

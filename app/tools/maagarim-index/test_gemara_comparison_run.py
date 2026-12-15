@@ -84,7 +84,7 @@ class FollowupTests(unittest.TestCase):
 
         folder = unittest.mock.Mock()
         folder.glob.return_value = [
-            Path(f'{name}.js') for name in ('shabbat', 'berakhot', 'eruvin', 'pesachim', 'sukkah')
+            Path(f'{name}.js') for name in ('shabbat', 'berakhot', 'eruvin', 'pesachim', 'yoma', 'sukkah')
         ]
         mock = dict(
             units={'[2,0]': [1, 2, 0, 1]},

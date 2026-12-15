@@ -428,3 +428,29 @@ test('Pesachim 2a–121b keeps source positions and separates proposals from ind
   assert.equal(first('[241,1]',17,'שָׁאַל'),undefined);
   assert.match(first('[241,1]',30,'שְׁתַּיִם').note,/Segenssprüche/);
 });
+
+test('Yoma keeps the original gaps and marks the interim readings as proposals',()=>{
+  script('bavli-maagarim/yoma.js');
+  script('bavli-context/yoma.js');
+  const data=script('gemara/yoma.js');
+  const yoma=window.BAVLI_BOOKS.Yoma;
+  assert.equal(data.textHash,yoma.textHash);
+  let count=0,missing=0;
+  for(const [addr,ids] of Object.entries(data.units)){
+    assert.equal(ids.length,yoma.units[addr][0]);
+    for(const id of ids) if(id){
+      const [word,status,options]=data.readings[id];
+      assert.ok(word && data.labels[status] && status.startsWith('yoma-'));
+      assert.notEqual(status,'yoma-terminal');
+      const [lemma,morph,,gloss,role]=options[0];
+      assert.ok(lemma && morph && role);
+      if(!gloss) missing++;
+      count++;
+    }
+  }
+  assert.deepEqual([count,missing],[51770,938]);
+  const start=data.units['[2,2]'];
+  assert.ok(start[1] && start[2] && start.slice(3,26).every(id=>!id) && start[26]);
+  assert.equal(data.units['[110,0]'],undefined);
+  assert.equal(at('[27,2]',9,'הַמִּצְפָּה',yoma).analyses.find(a=>a.gemara).gloss,'Mizpa');
+});
