@@ -280,10 +280,14 @@ window.LibraryInterlinear = (() => {
       if(!data)return;
       const html=window.SamaritanInterlinear.openHtml(data,ref,esc);if(html)cell.insertAdjacentHTML('beforeend',html);
     }
+    // Ein späterer Aufbau bricht einen laufenden ab (ilTok): das zurückgegebene Versprechen wartet bis zum letzten,
+    // damit „Layout fertig“ (Sprung zum Vers) nicht zu früh meldet
+    let ilLatest = null;
     async function ilRefresh() {
-      try {
-        await refreshContent();
-      } finally { afterRefresh?.(); }
+      const p = (async () => { try { await refreshContent(); } finally { afterRefresh?.(); } })();
+      ilLatest = p;
+      let q = p; await q.catch(() => {}); while (ilLatest !== q) { q = ilLatest; await q.catch(() => {}); }
+      return p;
     }
     async function refreshContent() {
       const b = $('#ilBtn'); if (!b) return;
