@@ -5,9 +5,6 @@ window.ToseftaMaagarim = (() => {
   const editions = new WeakMap();
   const loading = new Map();
   const morphology = new WeakMap();
-  const zeraim = new Set(['Berakhot','Peah','Demai','Kilayim','Sheviit','Terumot','Maasrot','Maaser Sheni','Challah','Orlah','Bikkurim']);
-  const moed = new Set(['Shabbat','Eruvin','Pesachim','Shekalim','Yoma','Sukkah','Beitzah','Rosh Hashanah','Taanit','Megillah','Moed Katan','Chagigah']);
-  const nashim = new Set(['Yevamot','Ketubot','Nedarim','Nazir','Sotah','Gittin','Kiddushin']);
   const statuses = {
     0: 'Für dieses Wort ist die Zuordnung zum Wiener Maʾagarim-Beleg offen.',
     '-1': 'Digital Mishnah ergänzt hier eine Lücke der Wiener Handschrift aus P120724.',
@@ -113,17 +110,15 @@ window.ToseftaMaagarim = (() => {
     const book = await loading.get(title);
     if (book?.title === title && book.versionTitle === version && book.textHash === doc.textHash) {
       await window.MidrashRabbah?.loadLexicon(lazyScript);
-      if (zeraim.has(match[1]) || moed.has(match[1]) || nashim.has(match[1])) {
-        const file = 'tosefta-morph/' + match[1].toLowerCase().replaceAll(' ', '-') + '.js';
-        // A missing supplement must not hide the original Academy dialog.
-        const pair = await Promise.all([
-          lazyScript(file, () => window.TOSEFTA_MORPH?.[title]),
-          lazyScript('mishnah-morph.js', () => window.MishnahMorph)
-        ]).catch(() => null);
-        const data = pair?.[0];
-        if (pair?.[1] && data?.title === title && data.versionTitle === version && data.textHash === doc.textHash) {
-          morphology.set(book, data);
-        }
+      const file = 'tosefta-morph/' + match[1].toLowerCase().replaceAll(' ', '-') + '.js';
+      // A missing supplement must not hide the original Academy dialog.
+      const pair = await Promise.all([
+        lazyScript(file, () => window.TOSEFTA_MORPH?.[title]),
+        lazyScript('mishnah-morph.js', () => window.MishnahMorph)
+      ]).catch(() => null);
+      const data = pair?.[0];
+      if (pair?.[1] && data?.title === title && data.versionTitle === version && data.textHash === doc.textHash) {
+        morphology.set(book, data);
       }
       editions.set(doc, book);
     }
@@ -266,31 +261,43 @@ window.ToseftaMaagarim = (() => {
       const data = morphology.get(book);
       const ids = data?.units[ref];
       const readyCards = cards && ids?.length === words.length && ids.every(id => data.forms[id]);
-      for (let i = tokens.length - 1; i >= 0; i--) {
-        const {node, offset, word} = tokens[i];
-        if (node.parentElement.closest('a,button')) continue;
-        const range = document.createRange();
-        range.setStart(node, offset);
-        range.setEnd(node, offset + word.length);
-        const button = element('button', word);
-        button.type = 'button';
-        button.className = 'tosefta-word';
-        button.setAttribute('aria-haspopup', 'dialog');
-        const details = () => show(button, book, ref, i);
-        if (readyCards) {
-          button.classList.add('mhw');
-          button.title = 'Wortbestimmung · ' + book.title.replace(' (Lieberman)', '');
-          cards.bindAcademy(button, () => card(book, ref, i, data.forms[ids[i]], details));
-        } else {
-          button.title = 'Wortbestimmung in Maʾagarim';
-          button.addEventListener('click', e => {
-            if (String(window.getSelection()).trim()) return;
-            e.stopPropagation();
-            details();
-          });
+      // Build off the live DOM. A single Vienna text node can span thousands of words.
+      for (let i = 0; i < tokens.length;) {
+        const {node} = tokens[i];
+        let end = i + 1;
+        while (end < tokens.length && tokens[end].node === node) end++;
+        if (node.parentElement.closest('a,button')) {
+          i = end;
+          continue;
         }
-        range.deleteContents();
-        range.insertNode(button);
+        const fragment = document.createDocumentFragment();
+        let cursor = 0;
+        for (; i < end; i++) {
+          const index = i;
+          const {offset, word} = tokens[index];
+          if (offset > cursor) fragment.append(node.data.slice(cursor, offset));
+          const button = element('button', word);
+          button.type = 'button';
+          button.className = 'tosefta-word';
+          button.setAttribute('aria-haspopup', 'dialog');
+          const details = () => show(button, book, ref, index);
+          if (readyCards) {
+            button.classList.add('mhw');
+            button.title = 'Wortbestimmung · ' + book.title.replace(' (Lieberman)', '');
+            cards.bindAcademy(button, () => card(book, ref, index, data.forms[ids[index]], details));
+          } else {
+            button.title = 'Wortbestimmung in Maʾagarim';
+            button.addEventListener('click', e => {
+              if (String(window.getSelection()).trim()) return;
+              e.stopPropagation();
+              details();
+            });
+          }
+          fragment.append(button);
+          cursor = offset + word.length;
+        }
+        if (cursor < node.length) fragment.append(node.data.slice(cursor));
+        node.replaceWith(fragment);
       }
     }
   }

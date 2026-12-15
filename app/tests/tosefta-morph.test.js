@@ -15,8 +15,36 @@ const run = (file, window) => vm.runInNewContext(read(file), {window, URL});
 const orders = [
   ['Seraim', 'berakhot bikkurim challah demai kilayim maaser-sheni maasrot orlah peah sheviit terumot', [43109,3334,9]],
   ['Moed', 'beitzah chagigah eruvin megillah moed-katan pesachim rosh-hashanah shabbat shekalim sukkah taanit yoma', [52303,0,30]],
-  ['Nashim', 'gittin ketubot kiddushin nazir nedarim sotah yevamot', [41906,1641,15]]
+  ['Nashim', 'gittin ketubot kiddushin nazir nedarim sotah yevamot', [41906,1641,15]],
+  ['Nezikin', 'bava-kamma bava-metzia bava-batra sanhedrin makkot shevuot eduyot avodah-zarah horayot', [54727,1252,13]],
+  ['Kodashim', 'zevachim chullin menachot bekhorot arakhin temurah meilah keritot', [43118,0,6]],
+  ['Tahorot', 'kelim-kamma kelim-metzia kelim-batra oholot negaim parah niddah mikvaot tahorot makhshirin zavim yadayim tevul-yom oktsin', [57917,2642,16]]
 ];
+
+test('every bundled Vienna tractate has exactly one grammar file', () => {
+  const files = orders.flatMap(([, names]) => names.split(' ').map(name => name + '.js')).sort();
+  for (const dir of ['tosefta-maagarim','tosefta-morph']) {
+    assert.deepEqual(fs.readdirSync(path.join(app,dir)).filter(f => f.endsWith('.js')).sort(), files);
+  }
+});
+
+// Open positions outside deletions are recorded explicitly, including non-word markers.
+const openReadings = new Map([
+  ['Yoma 4:11 #26','צום'],
+  ['Nazir 3:18 #137','ד'],
+  ['Makkot 2:3 #108','⸢האה⸣'],
+  ['Shevuot 3:6 #87','⸂לשורין⸃'],
+  ['Eduyot 2:3 #210','מ⸢ש⸣'],
+  ['Kelim Batra 2:4 #207','00,'],
+  ['Kelim Batra 2:4 #208','0⟩'],
+  ['Oholot 5:2 #93','VAC'],
+  ['Oholot 5:2 #94','VAC'],
+  ['Niddah 7:3 #29','פטר'],
+  ['Mikvaot 3:6 #189','VAC'],
+  ['Mikvaot 5:2 #27','מאר'],
+  ['Mikvaot 5:10 #51','VAC'],
+  ['Makhshirin 1:5 #24','קורצוד']
+]);
 
 for (const [order, names, expected] of orders) test(order + ' covers each Vienna position and keeps the source witnesses separate', () => {
   const window = {};
@@ -47,12 +75,9 @@ for (const [order, names, expected] of orders) test(order + ' covers each Vienna
           gaps++;
           assert.equal(status,'Offen');
           assert.ok(!lemma && !gloss && note);
-          // Only the divergent quotation in Yoma and the isolated dalet in Nazir lack a deletion mark.
           if (!words[i].includes('⟦')) {
-            const exception = order === 'Nashim'
-              ? ['Tosefta Nazir (Lieberman)','3:18',137,'ד']
-              : ['Tosefta Yoma (Lieberman)','4:11',26,'צום'];
-            assert.deepEqual([book.title,ref,i+1,words[i]], exception);
+            const name = book.title.replace('Tosefta ', '').replace(' (Lieberman)', '');
+            assert.equal(openReadings.get(name + ' ' + ref + ' #' + (i+1)), words[i]);
           }
           return;
         }
@@ -68,7 +93,8 @@ for (const [order, names, expected] of orders) test(order + ' covers each Vienna
 function setup(slug = 'berakhot', tractate = 'Berakhot') {
   const window = {MishnahMorph};
   for (const path of ['tosefta-maagarim/'+slug+'.js','tosefta-morph/'+slug+'.js']) run(path, window);
-  const title = 'Tosefta ' + tractate + ' (Lieberman)';
+  const [title] = Object.keys(window.TOSEFTA_MAAGARIM_BOOKS);
+  assert.equal(title.replace(' (Lieberman)', ''), 'Tosefta ' + tractate);
   const {versionTitle,textHash} = window.TOSEFTA_MAAGARIM_BOOKS[title];
   const {text} = JSON.parse(read(path.join('bundled','own',title,'he',versionTitle+'.json')));
   const doc = {entry:{title,rel:'doc'},text,versionTitle,textHash};
@@ -85,11 +111,15 @@ function createView(window, doc) {
   const buttons = [];
   const document = {
     createTreeWalker:() => {
-      let node = {data:raw,parentElement:{closest:()=>null}};
+      let node = {data:raw,length:raw.length,parentElement:{closest:()=>null},
+        replaceWith({parts}) {
+          assert.equal(parts.map(p => typeof p === 'string' ? p : p.textContent).join(''), raw);
+          buttons.push(...parts.filter(p => typeof p !== 'string'));
+        }};
       return {nextNode(){const n=node;node=null;return n;}};
     },
     createElement:()=>({classList:{add(){}},setAttribute(){},addEventListener(){}}),
-    createRange:()=>({setStart(){},setEnd(){},deleteContents(){},insertNode(button){buttons.unshift(button);}})
+    createDocumentFragment:()=>({parts:[],append(part){this.parts.push(part);}})
   };
   const ctx = {window,document,NodeFilter:{SHOW_TEXT:4},URL};
   return {buttons,root,ctx,cards:{bindAcademy(button,resolve){button.resolve=resolve;}}};
@@ -151,4 +181,19 @@ test('Nashim displays the possessive form and Academy evidence for co-wives', as
   assert.match(reading.analyses[0].gloss, /ihre Mitfrauen/);
   assert.match(reading.hints[0], /Yevamot 1:1/);
   assert.ok(reading.maagarim.links.length);
+});
+
+test('later Vienna tractates open grammar cards with and without the Lieberman title suffix', async () => {
+  for (const [slug, tractate, word, gloss] of [
+    ['bava-kamma','Bava Kamma','בשמירתו',/Bewachung/],
+    ['sanhedrin','Sanhedrin','דיני',/Rechtssachen/],
+    ['zevachim','Zevachim','הזבחים',/Opfer/],
+    ['oktsin','Oktsin','עוקץ',/Stiel/]
+  ]) {
+    const buttons = await bind(setup(slug, tractate));
+    const reading = buttons.find(button => button.textContent === word).resolve();
+    assert.match(reading.analyses[0].gloss, gloss);
+    assert.ok(reading.hints[0].includes(tractate + ' 1:1'));
+    assert.equal(reading.sourceAction.label, 'Wiener Text und Quellen');
+  }
 });
