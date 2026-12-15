@@ -283,6 +283,7 @@ window.I18N_HE = {
 "Im Verknüpfungs-Fenster zeigen": "הצגה בחלונית הקישורים",
 "Scan dieser Seite auf archive.org öffnen": "פתיחת הסריקה של עמוד זה ב־archive.org",
 "Gelehrte in diesem Abschnitt": "חכמים הנזכרים בקטע זה",
+"„{}“ in {}": "„{}“ ב־{}",
 "Namen filtern …": "סינון שמות …",
 "Sortierung": "מיון",
 "nach Häufigkeit": "לפי שכיחות",

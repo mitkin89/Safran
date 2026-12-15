@@ -4141,6 +4141,25 @@
       const words = count(inSub, h => h.g).filter(([g]) => match(g)).sort((a, b) => a[0].startsWith('#') - b[0].startsWith('#') || (SORT[st.sort] || SORT.n)(a, b)), sel = st.strong ? inSub.filter(h => h.g === st.strong) : null;
       const kinds = mapIdx.size ? count(inSub0, h => kindOf(h.g)) : [], kindN = new Map(kinds.map(([k]) => [k, new Set(inSub0.filter(h => kindOf(h.g) === k).map(h => h.g)).size]));
       const selPlace = st.strong ? placeOf(st.strong) : null;
+      // Zum gewählten Namen: Wortkarte, Artikel in den Nachschlagewerken (Hamburger und Encyclopaedia Judaica nach dem deutschen Namen,
+      // sonst das hebräische Wort im Wörterbuch) und was laut Ortsregister an diesem Ort gefunden wurde (COS, TUAT, Inschriften)
+      const selInfo = () => {
+        const G = groups.get(st.strong); if (!G || !G.key) return '';
+        const w = word(st.strong), de = w.de.split(/[,;(]/)[0].trim(), btn = (cls, data, label, title) => `<button type="button" class="apChip ${cls}" ${data} title="${esc(title)}">${esc(label)}</button>`;
+        const acts = [btn('apThCard', `data-key="${esc(G.key)}"`, I18N.t('Wortkarte'), I18N.t('Wortkarte öffnen'))];
+        for (const src of ['Hamburger', 'Encyclopaedia']) { const d = de && linksUI.localDictFor(src); if (d) acts.push(btn('apThDict', `data-did="${esc(d.id)}" data-dn="${esc(d.name)}" data-q="${esc(de)}"`, d.name.split(/[,(]/)[0].trim(), I18N.t('„{}“ in {}', de, d.name))); }
+        acts.push(btn('apThDict', `data-q="${esc(w.he)}"`, I18N.t('Wörterbuch'), I18N.t('Im Wörterbuch nachschlagen')));
+        let finds = '';
+        if (selPlace != null) {
+          const P = window.PLACE_TEXTS;
+          if (!P) { if (!AP.placeTexts) AP.placeTexts = window.loadScript('place-texts.js', () => window.PLACE_TEXTS).then(() => { if (box.isConnected && box._thState) box._thState.render(); }).catch(() => {}); }
+          else {
+            const e = P[selPlace], X = window.Xref, items = e ? [...e[0].map(k => 'cos:' + k), ...e[1].map(k => 'tuat:' + k), ...e[2].filter(k => !/ Einl\./.test(k)).map(k => 'inscr:' + k)] : [];
+            if (items.length) finds = `<div class="apThFinds"><small class="muted">${esc(I18N.t('Hier gefunden'))} (${items.length}):</small> ${items.slice(0, 20).map(tg => { const l = X ? X.label(tg) : tg.split(':')[1]; return `<a href="#" class="apThX" data-xref="${esc(tg)}" title="${esc(l)}">${esc(l.split(' · ')[0])}</a>`; }).join(' ')}${items.length > 20 ? ` <small class="muted">… ${items.length - 20}</small>` : ''}</div>`;
+          }
+        }
+        return `<div class="apThActs">${acts.join('')}</div>${finds}`;
+      };
       const CAP = st.q ? 200 : 40, shown = st.more ? words : words.slice(0, CAP);
       const booksIn = TH.BOOKS.filter(b => (!st.part || partOf(b) === st.part) && hits.some(h => h.book === b));
       const tools = `<div class="apThTools"><input type="search" class="apThQ" placeholder="${esc(I18N.t('Namen filtern …'))}" value="${esc(st.q)}" aria-label="${esc(I18N.t('Namen filtern …'))}">`
@@ -4152,7 +4171,7 @@
         + (kinds.length > 1 ? `<div class="apThSubs apThKinds"><button type="button" class="apThKind" aria-pressed="${!st.kind}" data-kind="">${esc(I18N.t('Alle'))}</button>${KINDS.filter(([k]) => kindN.get(k)).map(([k, l]) => `<button type="button" class="apThKind" aria-pressed="${st.kind === k}" data-kind="${k}">${esc(I18N.t(l))} <small>${kindN.get(k).toLocaleString(I18N.loc)}</small></button>`).join('')}</div>` : '')
         + (subs.length > 1 ? `<div class="apThSubs"><button type="button" class="apThSub" aria-pressed="${!st.sub}" data-sub="">${esc(I18N.t('Alle'))}</button>${subs.map(([c, n]) => `<button type="button" class="apThSub" aria-pressed="${st.sub === c}" data-sub="${esc(c)}" title="${esc('SDBH: ' + TH.name(c).en)}">${esc(TH.name(c).de)} <small>${n.toLocaleString(I18N.loc)}</small></button>`).join('')}</div>` : '')
         + `<div class="apThWords">${words.length ? '' : `<span class="muted">${esc(I18N.t('Keine Treffer.'))}</span>`}${shown.map(([k, n]) => { const w = word(k), G = groups.get(k); return `<button type="button" class="apChip apThWord" aria-pressed="${st.strong === k}" data-strong="${esc(k)}"${G && G.strongs.size > 1 ? ` title="${esc(I18N.t('zusammengeführt: {}', [...G.strongs].join(', ')))}"` : ''}><bdi lang="he" dir="rtl">${esc(w.he)}</bdi> ${esc(w.de)} <small class="muted">${n.toLocaleString(I18N.loc)}</small></button>`; }).join('')}${words.length > shown.length ? `<button type="button" class="apThMore">${esc(I18N.t('+{} weitere', words.length - shown.length))}</button>` : ''}</div>`
-        + (sel ? `<div class="apThSel2"><b>${esc(word(st.strong).de)}</b>${selPlace != null ? ` <button type="button" class="apThMap" data-i="${selPlace}" title="${esc(I18N.t('Ort auf der Karte zeigen'))}">${esc(I18N.t('Auf Karte zeigen'))}</button>` : ''} <small class="muted">${esc(I18N.t('{} Wörter in {} Versen', sel.length.toLocaleString(I18N.loc), nVerses(sel).toLocaleString(I18N.loc)))}</small></div>${refs(sel)}`
+        + (sel ? `<div class="apThSel2"><b>${esc(word(st.strong).de)}</b>${selPlace != null ? ` <button type="button" class="apThMap" data-i="${selPlace}" title="${esc(I18N.t('Ort auf der Karte zeigen'))}">${esc(I18N.t('Auf Karte zeigen'))}</button>` : ''}${selInfo()} <small class="muted">${esc(I18N.t('{} Wörter in {} Versen', sel.length.toLocaleString(I18N.loc), nVerses(sel).toLocaleString(I18N.loc)))}</small></div>${refs(sel)}`
           : inSub.length <= 150 ? refs(inSub) : `<p class="muted apThHint">${esc(I18N.t('Wähle ein Wort, um seine Stellen zu sehen.'))}</p>`)
         + '</div>';
     };
@@ -4161,6 +4180,9 @@
       const f = box._thState; if (!f) return;
       const sb = e.target.closest('.apThSub'); if (sb) { f.st.sub = sb.dataset.sub; f.st.strong = ''; f.st.more = false; f.render(); return; }
       const w = e.target.closest('.apThWord'); if (w) { f.st.strong = f.st.strong === w.dataset.strong ? '' : w.dataset.strong; f.render(); return; }
+      const cd = e.target.closest('.apThCard'); if (cd) { apRemember(); wordCardsUI.openForms(cd.dataset.key, { lemma: cd.dataset.key }, 'card'); return; }
+      const dc = e.target.closest('.apThDict'); if (dc) { openDict(dc.dataset.q, dc.dataset.did ? { id: dc.dataset.did, name: dc.dataset.dn } : null); return; }
+      const xr = e.target.closest('.apThX'); if (xr) { e.preventDefault(); window.Xref?.show(xr.dataset.xref); return; }
       const pt = e.target.closest('.apThPart'); if (pt) { f.st.part = pt.dataset.part; f.st.book = ''; f.st.strong = ''; f.st.more = false; f.render(); return; }
       const kd = e.target.closest('.apThKind'); if (kd) { f.st.kind = kd.dataset.kind; f.st.strong = ''; f.st.more = false; f.render(); return; }
       const mp = e.target.closest('.apThMap'); if (mp) { if (!mapUI.BM) return; if ($('#mapPanel').hidden) mapUI.mapOpen(); const i = +mp.dataset.i; requestAnimationFrame(() => requestAnimationFrame(() => mapUI.mapSelect(i, true))); return; }

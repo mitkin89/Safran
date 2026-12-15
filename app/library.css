@@ -3883,3 +3883,6 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #apBody .apThSort, #apBody .apThBookSel { font: inherit; font-size: 12px; }
 #apBody .apThPart, #apBody .apThKind { font: inherit; font-size: 12px; padding: 1px 9px; border-radius: 999px; }
 #apBody details.apThBook > summary { cursor: pointer; }
+#apBody .apThActs { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0; }
+#apBody .apThFinds { margin: 4px 0; line-height: 1.8; }
+#apBody .apThFinds a { margin-right: 6px; }

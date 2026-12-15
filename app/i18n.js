@@ -1719,6 +1719,7 @@
     'Im Verknüpfungs-Fenster zeigen': 'Show in the links panel',
     'Scan dieser Seite auf archive.org öffnen': 'Open the scan of this page on archive.org',
     'Gelehrte in diesem Abschnitt': 'Sages named in this passage',
+    '„{}“ in {}': '“{}” in {}',
     'Namen filtern …': 'Filter names …',
     'nach Häufigkeit': 'by frequency',
     'nach Alef-Bet': 'by Alef-Bet',
