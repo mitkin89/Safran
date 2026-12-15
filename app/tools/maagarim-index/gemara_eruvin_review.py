@@ -22,14 +22,15 @@ class Review:
         self.audit = []
         for r in table('eruvin-review') if rows is None else rows:
             ref = r['ref']
-            if (ref in self.pending or not re.fullmatch(r'[1-9]\d*[ab]:[1-9]\d*\.[1-9]\d*', ref)
+            if (None in r or None in r.values() or not r['word']
+                    or not re.fullmatch('[0-9a-f]{64}', r['sha256'])
+                    or ref in self.pending or not re.fullmatch(r'[1-9]\d*[ab]:[1-9]\d*\.[1-9]\d*', ref)
                     or r['certainty'] not in ('klar', 'unsicher')
                     or r['role'] != '-' and r['role'] not in ROLES
                     or not re.fullmatch(r'-|[HA][a-zA-Z0-9]+(?:/[a-zA-Z0-9]+)*', r['morph'])
                     or not re.fullmatch(r'-|0|[123][fmcb][sp]', r['subject'])
-                    or not (r['source'] == '-' or r['source'].startswith(('direkt: ', 'Vergleich: ')))
-                    or not r['note'].strip() or not r['gloss'].strip() or not r['lemma'].strip()
-                    or None in r):
+                    or not re.fullmatch(r'-|(?:direkt|Vergleich): \S.*', r['source'])
+                    or not r['note'].strip() or not r['gloss'].strip() or not r['lemma'].strip()):
                 raise ValueError(r)
             self.pending[ref] = r
 
@@ -49,10 +50,8 @@ class Review:
                 first[i] = '' if column == 'subject' and r[column] == '0' else r[column]
         if r['role'] != '-':
             first[4] = ROLES[r['role']]
-        first[2] = 'Eruvin · KI-Einzelprüfung im Satz'
+        first[2] = 'Satzkontext' if r['source'] == '-' else r['source']
         first[5] = r['note']
-        if r['source'] != '-':
-            first[5] += ' · ' + r['source']
         result = UNRESOLVED if r['certainty'] == 'unsicher' else REVIEWED
         return result, (tuple(first), *options[1:])
 

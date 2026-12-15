@@ -40,3 +40,26 @@ test('Eruvin 92a shows competing stem assignments and the agricultural context',
   assert.equal(seeds.gloss, 'die Saaten');
   assert.match(seeds.description, /Hebräisch.*Pl\..*Subjekt/);
 });
+
+test('Eruvin keeps the Academy alternative and the original witness at 33b', () => {
+  const card = at('[65,3]', 20, 'עֵירוּב');
+  assert.equal(card.status, 'ambiguous');
+  assert.equal(card.analyses[0].gloss, 'gültiger Eruv');
+  assert.match(card.analyses[1].note, /Maʾagarim 309483/);
+  assert.ok(card.analyses.some(a => a.academy));
+});
+
+test('Eruvin distinguishes replies from changing an action in the same discussion', () => {
+  const reply = at('[204,19]', 19, 'תְּשַׁנֵּי').analyses[0];
+  const change = at('[204,21]', 18, 'מְשַׁנִּינַן').analyses[0];
+  assert.equal(reply.gloss, 'du antwortest');
+  assert.equal(change.gloss, 'wir ändern die Vorgehensweise');
+  assert.match(change.description, /Subjektklitikon.*1\. Pers.*Pl\./);
+  assert.doesNotMatch(at('[91,8]', 6, 'לוֹמֵד').analyses[0].description, /Subjektklitikon/);
+});
+
+test('Eruvin retains the Hebrew quotation on the final page', () => {
+  const found = at('[208,0]', 19, 'מָצְאוּ').analyses[0];
+  assert.equal(found.gloss, 'sie fanden');
+  assert.match(found.description, /Hebräisch.*Qal.*Perfekt.*3\. Pers.*Pl\./);
+});

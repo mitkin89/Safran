@@ -157,12 +157,15 @@ class EruvinTests(unittest.TestCase):
         import json
         data = js_value(APP / 'gemara' / 'eruvin.js', '{"title":')
         pending = Review().pending
+        self.assertEqual(len(pending), 8691)
         priority = 0
+        visited = 0
         for address, line in data['units'].items():
             page, segment = json.loads(address)
             for i, rid in enumerate(line, 1):
                 if not rid:
                     continue
+                visited += 1
                 word, status, options, _ = data['readings'][rid]
                 if status in UNCERTAIN:
                     priority += 1
@@ -181,6 +184,7 @@ class EruvinTests(unittest.TestCase):
                     self.assertEqual(first[4], ROLES[row['role']], ref)
                 self.assertIn(row['note'], first[5], ref)
                 if row['source'] != '-':
-                    self.assertIn(row['source'], first[5], ref)
+                    self.assertEqual(row['source'], first[2], ref)
         self.assertEqual(len(pending), 0)
         self.assertEqual(priority, 8691)
+        self.assertEqual(visited, 62054)

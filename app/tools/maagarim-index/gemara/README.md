@@ -172,16 +172,44 @@ Der Einzelaufbau verwendet die 37 Quelldateien und schreibt nur die Wortkarten v
 - Das Kontextmodell vergleicht mit den ersten Lesarten in Berakhot und den Einzelanalysen von Eruvin 2a–5b. Es verwendet auch die gemeinsamen Formregeln und Glossen aus Schabbat. Die Einzelfälle und die Buchstabenauslegung auf Schabbat 104a werden nicht übertragen. `eruvin-forms.tsv` ergänzt 1.014 punktierte Formen. Die Zuordnung zu einer Form belegt keine bestimmte Satzfunktion.
 - `eruvin-grammar.tsv` ordnet den 111 Einträgen aus `bavli_grammar.py` zulässige Analysen zu. Der Abgleich berücksichtigt Punktierung, gegliedertes Lemma, Sprache, Morphologie und Subjektklitikon. Hinzu kommen `frequent.tsv` und der Vergleich der Konsonanten mit den Paradigmen in `strong.tsv`, `weak.tsv` und `suffix.tsv`. Die Seitenangaben stammen aus den vorliegenden Tabellen zu Bar-Asher Siegal (2013) und Sokoloff (DJBA, 2002). Eine erneute Durchsicht der Bücher fand nicht statt. Die Kriterien prüfen die erste Lesart. Die Hinweise gelten nur für diese.
 - 10.695 Wortstellen passen zu einer erfassten Form, 2.669 zu einem Paradigma, zusammen 11.131 verschiedene Stellen. Bei 21.164 Stellen ist die Grundform im lokalen Maʾagarim-Beleg vergleichbar. Die Gruppen überschneiden sich. 29.799 Stellen bleiben ohne einen dieser Treffer. Eine andere Schreibung, Lemmakonvention oder Sprachzuordnung ist für sich genommen kein Fehlernachweis.
-- 5.583 Stellen sind als unsicher und 3.108 als vorläufige Formanalysen ausgewiesen. Alle ersten Lesarten haben eine deutsche Glosse. 7.171 Stellen enthalten mehr als eine Analyse.
+- Vor der Einzelprüfung waren 5.583 Stellen als unsicher und 3.108 als vorläufige Formanalysen ausgewiesen. Alle ersten Lesarten haben eine deutsche Glosse. 7.171 Stellen enthalten mehr als eine Analyse.
 
 ### Nachprüfung
 
 - `eruvin_nachpruefung` bewahrt für jede Position den Status und die Lesarten vor dieser Runde. Die Exportspalten ab Y erlauben den Vergleich. Vorher hatten 29.796 Stellen keinen passenden Eintrag in den Formtabellen, Paradigmen oder Maʾagarim. Der Vergleich läuft nach einem Wechsel der Lesart erneut. Ein Treffer kann dabei hinzukommen oder wegfallen.
 - `eruvin-glosses.tsv` liefert deutsche Vorschläge zu 2.305 punktierten Formen mit 3.558 fehlenden Glossen. Eine Zeile gilt nur bei leerer erster Glosse. Ein Strich bei Lemma und Code behält die bisherige Analyse bei. `eruvin-plurals.tsv` korrigiert sechs wiederkehrende Formen mit Singularübersetzung oder fehlender Präposition. Beide Dateien prüfen die erwartete Häufigkeit. Ein Formvorschlag erhält dadurch keinen Einzelprüfstatus.
 - Eine Einzelentscheidung hat Vorrang. `eruvin-revisions.tsv` bindet sie an Blatt, Segment, Wortnummer und Wortform. Auf 53b steht חמר vor למירכב für einen Esel, vor למישתי für Wein. Bei עלת weicht die Punktierung vom Wörterbucheintrag ab. Die Wortkarte nennt die Begründung und gegebenenfalls die andere Lesart.
-- Die letzten drei Spalten des Exports unterscheiden in den lokalen Wörterbüchern von Jastrow, Levy und Krauss die Übereinstimmung mit einem punktierten Stichwort, eine Blattangabe beim gleich geschriebenen Lemma und eine Folge von drei unpunktiert übereinstimmenden Wörtern im Umfeld der Blattangabe. Diese Suchhinweise sind weder eine unabhängige Bestätigung der Grammatik noch eine vollständige Erfassung der Zitate. Sie zählen separat.
+- Die Spalten AE bis AG des Eruvin-Exports unterscheiden in den lokalen Wörterbüchern von Jastrow, Levy und Krauss die Übereinstimmung mit einem punktierten Stichwort, eine Blattangabe beim gleich geschriebenen Lemma und eine Folge von drei unpunktiert übereinstimmenden Wörtern im Umfeld der Blattangabe. Diese Suchhinweise sind weder eine unabhängige Bestätigung der Grammatik noch eine vollständige Erfassung der Zitate. Sie zählen separat.
 - Der zweite Algorithmus im Export vergleicht mit den 34 übrigen Traktaten ohne Berakhot, Schabbat und Eruvin. Eingaben sind die punktierten Wörter und die Lücken im Segment. Die Ergebnisse ändern keine Wortkarte und sind keine unabhängige fachliche Prüfung.
 - In 11b, Segment 13, ist שדינהו in Wort 19 ein Imperativ und in Wort 22 eine erzählende Verbform. Bei בשני regiert das Zahlwort in 8b, Segment 16, die beiden Wände. In 51b, Segment 8, ist von den Jahren der Hungersnot die Rede. In 105a, Segment 10, bezieht sich das Suffix in קושרה und עונבה auf die Saite.
+
+### Einzelprüfung der 8.691 priorisierten Wortstellen
+
+Die Bestandszahlen der beiden vorigen Abschnitte beschreiben die früheren Durchläufe. Grundlage dieser Runde ist die Erstlesart einschließlich der Glossenprüfung aus `02c6648b`. Auf 2a–5b gab es keine weiteren Einträge in den beiden Prioritätsgruppen. Die bisherigen 2.268 Einzellesungen bleiben separat erfasst.
+
+Die Datei [eruvin-review.tsv](eruvin-review.tsv) enthält je Position eine KI-Einzelentscheidung anhand des Satzes. Die Arbeitsbereiche waren 6a–19b, 20a–33b, 34a–48b, 49a–63b, 64a–77b, 78a–91b und 92a–105a. Bei geteilten Sätzen gehören auch die angrenzenden Segmente zur Lesung. Die Sprachzuordnung gilt für die konkrete Form. Bei gemischten Bildungen kann der einzelne Sprachcode nur einen Teil der Analyse abbilden. Der Kommentar erläutert solche Grenzfälle.
+
+- `ref` enthält Blatt, Segment und Wortnummer ab 1, etwa `33b:4.20`. Die Lücken ausgesparter Wörter zählen mit. `word` enthält den punktierten Vergleichsschlüssel der Wortkarte. Das Textfeld in `stelle` behält die Schreibweise der Sefaria-Ausgabe.
+- `sha256` bindet die Entscheidung an den alten Status und die gesamte geordnete Liste der Lesarten. Der Aufbau bricht bei abweichender Grundlage, mehrfachen Adressen oder unverbrauchten Einträgen ab. Nur die erste Lesart wird bearbeitet.
+- Ein Strich lässt das jeweilige Analysefeld unverändert. Bei `subject` löscht eine Null den angesetzten Klitikonwert. `role` verweist auf [roles.tsv](roles.tsv). `klar` steht für die bevorzugte KI-Lesung. `unsicher` behält auf der Wortkarte den ausdrücklichen Vorbehalt.
+- `direkt` kennzeichnet einen gelesenen Wörterbuchartikel oder Kommentar, der einen konkreten Teil der Lesung stützt. Gezählt wird die zuerst genannte direkte Quelle je Wortstelle. Ein Artikel kann die Bedeutung stützen, während etwa der genaue Verbalstamm offenbleibt. `Vergleich` bezeichnet unter anderem Parallelstellen, Textvarianten und Formenlisten. Ein Strich in `source` bedeutet, dass kein gesonderter Einzelbeleg geltend gemacht wird.
+- Verwendet wurden die lokalen digitalen Artikel von Jastrow, Levy und Krauss unter `app/bundled/dict` sowie stellenweise Raschi zu Eruvin in der hebräischen Sefaria-Ausgabe. Die Maʾagarim-Stellendaten, OSHB, die Formtabellen und die in Safran erfassten Verweise auf Bar-Asher Siegal und Sokoloff dienen dem Abgleich. Für die beiden letztgenannten Bücher lagen keine vollständigen Originalausgaben zur direkten Prüfung vor. Automatisch ergänzte Treffer und Seitenverweise zählen nicht als direkte Lektüre.
+- Auf 29b, Segment 9, stehen bei zwei Vorkommen von גריוא unterschiedliche Kongruenzsignale. Auf 103a, Segmente 20 und 22, unterscheidet der Satz die Antwort auf einen Einwand von der geänderten Ausführung einer Handlung. Auf 104b, Segmente 2–5, bleiben die konkurrierenden Herleitungen des Brunnennamens sichtbar.
+
+Der oben beschriebene Aufbau mit `--eruvin` wendet die Einzelprüfung nach den älteren Durchläufen an. `eruvin_einzelpruefung.vorher` bewahrt alle damaligen Lesarten als JSON. Der Maʾagarim- und Formenabgleich wird für die neue Erstlesart wiederholt. Im Gesamtexport von Eruvin stehen ab Spalte AH die unmittelbare Vorgeschichte der Einzelprüfung, der Beleg und die Begründung. Die Daten lassen sich auch direkt abfragen.
+
+```sql
+SELECT e.blatt, e.segment, e.wort_nr, w.wort,
+       json_extract(e.vorher, '$[0][0]') AS lemma_alt, w.lemma,
+       json_extract(e.vorher, '$[0][1]') AS morph_alt, w.morph,
+       json_extract(e.vorher, '$[0][6]') AS subjekt_alt, w.subjekt,
+       json_extract(e.vorher, '$[0][3]') AS glosse_alt, w.bedeutung,
+       e.sicherheit, e.quelle, e.begruendung
+FROM eruvin_einzelpruefung e
+JOIN wortkarten w USING (blatt, segment, wort_nr)
+WHERE w.titel = 'Eruvin' AND w.alternative = 1
+ORDER BY CAST(e.blatt AS INTEGER), e.blatt, e.segment, e.wort_nr;
+```
 
 ## Abgrenzung
 

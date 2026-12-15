@@ -35,6 +35,9 @@ def export(db, path):
     before = {r[:3]: r[3:] for r in db.execute(
         'SELECT blatt,segment,wort_nr,status,vorher,bisheriger_treffer,aenderung FROM eruvin_nachpruefung'
     )}
+    review = {r[:3]: r[3:] for r in db.execute(
+        'SELECT blatt,segment,wort_nr,status,vorher,sicherheit,quelle,begruendung FROM eruvin_einzelpruefung'
+    )}
     dictionaries = Lexica()
     codes = descriptions(db)
     if len(predictions) != expected or not predictions.keys() == audit.keys() == before.keys():
@@ -57,11 +60,14 @@ def export(db, path):
                             'Code', 'Zweiter Vergleich', 'Vergleichslemma', 'Vergleichscode', 'Vergleichsbasis',
                             'Hinweis', 'Quelle des Vorschlags', 'Maʾagarim-ID', 'Bisheriger Status',
                             'Bisheriges Lemma', 'Bisheriger Code', 'Bisherige Glosse', 'Bisheriger Treffer',
-                            'Nachprüfung', 'Punktiertes Stichwort', 'Lemma und Blatt', 'Wortfolge auf dem Blatt'], header)
+                            'Nachprüfung', 'Punktiertes Stichwort', 'Lemma und Blatt', 'Wortfolge auf dem Blatt',
+                            'Vor Einzelprüfung · Status', 'Lemma vorher', 'Code vorher', 'Subjektklitikon vorher',
+                            'Bedeutung vorher', 'Funktion vorher', 'Hinweis vorher', 'Einzelprüfung',
+                            'Einzelbeleg', 'Begründung'], header)
         widths = [9, 10, 9, 17, 18, 30, 42, 13, 23, 53, 26, 27, 38, 17, 32, 38, 22, 23, 18, 22, 18, 65, 36, 16,
-                  30, 18, 19, 28, 17, 26, 34, 36, 45]
+                  30, 18, 19, 28, 17, 26, 34, 36, 45, 30, 18, 19, 15, 28, 23, 50, 15, 44, 65]
         for j, width in enumerate(widths):
-            ws.set_column(j, j, width, rtl if j in (3, 4, 9, 15, 18, 25) else wrap)
+            ws.set_column(j, j, width, rtl if j in (3, 4, 9, 15, 18, 25, 34) else wrap)
         count = 0
         for row in db.execute(QUERY, (tid,)):
             if row[5] != 1:
@@ -92,12 +98,18 @@ def export(db, path):
             page['uncertain'] += row[4] in (*UNCERTAIN, UNRESOLVED)
             page['missing'] += not row[9]
             count += 1
+            extra = []
+            if row[4] in (REVIEWED, UNRESOLVED):
+                state, history, certainty, source, why = review.pop(key)
+                first = json.loads(history)[0]
+                extra = [LABELS[state], first[0], first[1], first[6], first[3], first[4],
+                         first[5], certainty, source if source != '-' else 'Satzkontext', why]
             ws.write_row(count, 0, [*d[:4], d[6], d[11], d[9], d[10], d[12],
                                     context(sections[row[:2]], row[2]), d[4], status, refs, pages_ref,
                                     ma or 'Kein Stellenbeleg', evidence, d[8], match, lemma, code, mode,
                                     d[13], d[14], d[16], LABELS[previous], prior[0], prior[1], prior[3],
-                                    'ja' if found else 'nein', change, *hints])
-        if count != expected or predictions or audit or len(pages) != 207:
+                                    'ja' if found else 'nein', change, *hints, *extra])
+        if count != expected or predictions or audit or review or len(pages) != 207:
             raise ValueError('Incomplete Eruvin export')
         ws.autofilter(0, 0, count, len(widths) - 1)
         fields = ['count', 'single', 'table', 'academy', 'none', 'uncertain', 'missing']
@@ -122,6 +134,9 @@ def export(db, path):
              "Die Tabelle zeigt jeweils den ersten Vorschlag. Alternativen stehen in Safran."),
             ('Status', f"{totals['single']} KI-Einzellesungen. Die übrigen Einträge sind Form- oder Kontextvorschläge. "
              "Direkte Belege sind in der Einzelprüfung ausdrücklich gekennzeichnet. Die menschliche Prüfung steht aus."),
+            ('Einzelprüfung', 'Ab Spalte AH stehen Erstlesart und Hinweis unmittelbar vor der Einzelprüfung '
+             'sowie das Ergebnis mit Begründung. Die früheren Vergleichsspalten ab Y beziehen sich auf den Stand '
+             'vor der Glossenprüfung.'),
             ('Formvergleich', f"{totals['table']} Treffer in den erfassten Formentabellen oder Paradigmen. "
              "Seitenangaben stammen aus lokalen Auszügen zu Bar-Asher Siegal (2013) und Sokoloff, DJBA (2002). "
              "Ein passendes Konsonantenmuster sichert keine Satzbedeutung."),

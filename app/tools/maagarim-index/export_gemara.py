@@ -27,7 +27,7 @@ INFO = [
  'In Berakhot liegen zwei KI-Lesungen je Stelle vor. Außerhalb von 11a–17b wurden dieselben Vorschläge in unabhängiger Reihenfolge beurteilt und bei Bedarf ergänzt.',
  'In Berakhot wurden außerhalb von 11a–17b die Satzsprachen von zwei KI-Lesern verglichen. Das ist eine eigene Prüfung. Details enthält der separate Berakhot-Export.',
  'Schabbat 2a–157b umfasst 1.827 einzelne KI-Lesungen. Die übrigen Wortstellen beruhen auf Formvergleichen, Regeln und ergänzenden Vorschlägen. Die regelgestützte Zweitbewertung mit verdeckter Herkunft der Vorschläge ersetzt keine vollständige Einzelprüfung.',
- 'In Eruvin 2a–105a gibt es 2.268 KI-Einzellesungen. Alle ersten Lesarten durchlaufen den automatischen Abgleich mit den erfassten Formen und Paradigmen sowie Maʾagarim. Die Bücher wurden nicht erneut durchgesehen.',
+ 'In Eruvin 2a–105a kommen zu 2.268 KI-Einzellesungen 8.691 Einzelprüfungen mit gesonderter Kennzeichnung verbleibender Unsicherheit hinzu. Alle ersten Lesarten durchlaufen den automatischen Abgleich mit den erfassten Formen und Paradigmen sowie Maʾagarim. Die Bücher wurden nicht erneut durchgesehen.',
  'Weitere Stellen beruhen auf maschinellen Vorschlägen oder vorhandenen Belegen. Ein Wörterbucheintrag belegt allein keine Satzfunktion.',
  'Bei Maʾagarim mit ergänzendem Formvorschlag ist das Lemma lokal belegt. Die Flexion ist anhand der Vokalisation ergänzt. Vergleiche belegen keine Satzbedeutung.',
  'Die gedruckte Seitenzahl bei Formvergleich verweist auf ein passendes Konsonantenmuster. Sie belegt keine eindeutige Flexion an dieser Stelle.',
@@ -89,7 +89,8 @@ def export(db, directory):
             pilot = sum(n for k,n in c.items() if k.startswith('pilot-') and k!='pilot-unresolved')
             found = c['academy']+c['variant']+c['corroborated']
             unknown = c['open']+c['pilot-unresolved']
-            singles = c[SHABBAT]+c['shabbat-terminal']+c['eruvin-context']
+            singles = sum(c[k] for k in (SHABBAT, 'shabbat-terminal', 'eruvin-context', 'eruvin-terminal',
+                                         'eruvin-reviewed', 'eruvin-review-uncertain'))
             other = size-c['excluded']-checked-pilot-found-unknown-singles
             start.write_row(nr,0,[title,size,c['excluded'],size-c['excluded'],checked,pilot,found,other,unknown,singles],
                             emphasis if title=='Gesamt' else None)
