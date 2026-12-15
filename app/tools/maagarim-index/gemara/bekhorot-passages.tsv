@@ -67,9 +67,12 @@ ref	word	lemma	morph	subject	role	gloss	note
 2b:21.32	דָּמָיו	דמים	HNcmpc/Sp3ms	-	o	seinen Gegenwert	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 3a:12.22	אׇזְנָךְ	אוזן	HNcfsc/Sp2ms	-	o	dein Ohr	Der Anteil am Tier wird als Eigentum am Ohr bezeichnet.
 3a:16.16	מִקְנְךָ	מקנה	HNcmsc/Sp2ms	-	g	deines Viehs	-
+3b:4.4	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	es wich ab	התם bezeichnet die Abweichung in einem Merkmal einer von der Erstgeburtsheiligkeit ausgenommenen Art. Form mit נ im Nitpael. Die Bechorot-Liste nennt „hat sich geändert“.
+3b:4.11	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	es wich ab	הכא betrifft dagegen eine Art mit Erstgeburtsheiligkeit. Das נ kennzeichnet Nitpael. Die Bechorot-Liste nennt „hat sich geändert“.
 3b:5.9	אַוָּוז	אווז	HNcmsa	-	B	einer Gans	-
 3b:5.13	אַוָּוז	אווז	HNcmsa	-	B	einer Gans	-
 3b:10.8	לְפַטּוֹמַהּ	ל/פטם	AR/Vpc/Sp3fs	-	I	um es zu mästen	-
+3b:10.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frau wendet sich an Rava. Das Suffix an קמי bezeichnet ihn. Die Bechorot-Liste nennt „vor ihn“.
 3b:10.15	דְּחַשׁ	ד/חוש	ATr/Vqp3ms	-	p	der sich kümmert	לית דחש verneint, dass jemand die Ansicht berücksichtigt.
 4a:4.8	נִפַּטְרוּ	פטר	AVii3mp	-	p	sie sollten befreit sein	Die Frage erwartet eine Befreiung. Jastrow zu פטר liest ניפטרו in Bechorot 4a. Abweichende Punktierung gegenüber dem folgenden hebräischen Perfekt.
 4a:9.3	תַּיפְקַע	פקע	AVai3fs	-	p	sie soll befreien	Die Frage betrifft die Befreiung ihres Sohnes von der Auslösung.
@@ -236,6 +239,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 11b:9.11	מְמוֹרָחִין	מרח	HVPrmpa	-	a	deren Haufen geglättet sind	Die abschließende Glättung des Getreidehaufens ist für die Zehntpflicht maßgeblich.
 11b:10.3	נֶהֱנִים	הנה	HVNrmpa	-	p	man zieht Nutzen	-
 12a:7.9	פּוֹדִין	פדה	HVqrmpa	-	p	man löst aus	-
+12a:10.5	בְּנִדְמָה	ב/דמה	HR/VNrmsa	-	b	mit einem artfremd aussehenden Tier	Nach ב steht ein substantiviertes Nifalpartizip. Es bezeichnet das zur Auslösung angebotene Tier. Die Bechorot-Liste nennt „er erschien“.
+12a:10.15	בְּנִדְמָה	ב/דמה	HR/VNrmsa	-	b	mit einem artfremd aussehenden Tier	Der Vergleich mit der Kreuzung בכלאים setzt ein nominal gebrauchtes Partizip voraus. Die Bechorot-Liste nennt „er erschien“.
+12a:11.10	בְּנִדְמָה	ב/דמה	HR/VNrmsa	-	b	mit einem artfremd aussehenden Tier	Das Nifalpartizip bezeichnet hier wieder das Tier, dessen Verwendung zur Auslösung fraglich ist. Die Bechorot-Liste nennt „er erschien“.
 12b:22.10	הִקַּשְׁיתִּיו	נקש	HVhp1cs/Sp3ms	-	p	ich habe es gleichgesetzt	הקיש leitet eine Analogie ein, hier allein hinsichtlich der Auslösung. Vergleichsangabe aus Maʾagarim 20952 mit נקשׁ HVhp.
 12b:24.10	וּבִנְזִירוּת	ו/ב/נזירות	HC/R/Ncfsa	-	u	und beim Nasiräat	-
 13a:3.20	דְּמַקֵּשׁי	ד/נקש	ATr/Varmsa	-	p	der eine Analogie zieht	-
@@ -290,11 +296,20 @@ ref	word	lemma	morph	subject	role	gloss	note
 17a:1.35	אַ״הֶעֱמִיד״	א/עמד	HR/Vhp3ms	-	q	auf „er stellte“	Aramäische Präposition vor dem zitierten hebräischen Mischna-Wort. Der Verbcode bezieht sich auf das Zitat.
 17a:2.10	וַולְדֵי	ו/ולד	HC/Ncmpc	-	c	und die Jungen der	Vergleichsangabe aus Maʾagarim 8652 mit וָלָד.
 17a:3.17	וַולְדֵי	ו/ולד	HC/Ncmpc	-	c	und die Jungen der	-
+17a:5.8	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rav Huna ist Ziel des Eintretens. ל steht vor קמי. Die Bechorot-Liste nennt „vor ihn“.
 17a:6.12	שֶׁצַּמְרָן	ש/צמר	HTr/Ncmsc/Sp3fp	-	s	deren Wolle	-
 17a:10.5	אִימַּיהּ	אמא	ANcfsc/Sp3ms	-	B	seiner Mutter	אימיה דאימיה führt zur Mutter der Mutter.
 17a:10.6	דְּאִימֵּיהּ	ד/אמא	ATr/Ncfsc/Sp3ms	-	g	seiner Mutter	Das erste אימיה bezeichnet hier die Mutter dieser Mutter.
+17a:13.20	וּבָא	ו/בוא	HC/Vqrmsa	-	F	und von jeher so beschaffen	Die Verbindung המיוחד ובא beschreibt die seit den Schöpfungstagen fortbestehende Eigenart.
+17a:16.21	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	hat sich verändert	שלא verneint die Veränderung des Flachses. Die Form mit נ steht im Nitpael. Die Bechorot-Liste nennt „hat sich geändert“.
+17a:16.25	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	hat sich verändert	Die auf den Flachs bezogene Bedingung wird auf die Wolle übertragen. Das נ kennzeichnet Nitpael. Die Bechorot-Liste nennt „hat sich geändert“.
+17a:17.19	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	hat sich verändert	שלא verneint die Veränderung des Flachses. Die Form mit נ steht im Nitpael. Die Bechorot-Liste nennt „hat sich geändert“.
+17a:17.23	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	hat sich verändert	Die auf den Flachs bezogene Bedingung wird auf die Wolle übertragen. Das נ kennzeichnet Nitpael. Die Bechorot-Liste nennt „hat sich geändert“.
+17a:18.21	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	hat sich verändert	Der Vergleich geht vom unveränderten Flachs aus. Trotz פשתים steht das Verb im Singular des Nitpael. Die Bechorot-Liste nennt „hat sich geändert“.
+17a:18.25	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	hat sich verändert	Die auf den Flachs bezogene Bedingung wird auf die Wolle übertragen. Das נ kennzeichnet Nitpael. Die Bechorot-Liste nennt „hat sich geändert“.
 17a:19.7	הִדְלָה	דלה	HVhp3ms	-	p	er ließ emporranken	-
 17a:19.8	הַגֶּפֶן	ה/גפן	HTd/Ncbsa	-	o	den Weinstock	Objekt zu הדלה.
+17a:19.22	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	hat sich verändert	Das Opfer זבח steht im Singular, die folgenden Trankopfer stehen im Plural. Die Form mit נ ist Nitpael. Die Bechorot-Liste nennt „hat sich geändert“.
 17a:20.4	הִדְלָה	דלה	HVhp3ms	-	p	er ließ emporranken	-
 17a:20.5	פִּשְׁתָּן	פשתן	HNcmsa	-	o	Flachs	Hier geht es um die Pflanze, die man emporzieht.
 17a:20.8	הִיגָא	היגא	ANcmsd	-	B	einen Dornstrauch	Vergleichsangabe aus Maʾagarim 9897 mit חגה HNcfsa.
@@ -305,6 +320,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 18a:5.31	וְיַתְנוּ	ו/תנה	HC/Vhi3mp	-	p	und sie sollen eine Bedingung stellen	Die beiden Städte bringen gemeinsam eine Färse unter Vorbehalt. Vergleichsangabe aus Maʾagarim 34983 mit ו/תני HC/Vhi3mp.
 18b:1.2	שֶׁחֲלִיפָיו	ש/חליפין	HTr/Ncmpc/Sp3ms	-	s	dessen Ersatz	-
 18b:3.20	קָמְחַיֵּיב	קא/חייב	AT/Vprmsa	-	p	er verpflichtet	-
+18b:3.28	וּבָא	ו/בוא	HC/Vqrmsa	-	p	und er erhebt Anspruch	Subjekt ist der Priester. משני צדדין beschreibt die zwei möglichen Begründungen des Anspruchs.
 18b:5.12	שֶׁחֲלִיפָיו	ש/חליפין	HTr/Ncmpc/Sp3ms	-	s	dessen Ersatz	-
 18b:18.4	בִּיכְּרוּ	בכר	HVpp3cp	-	p	sie hatten schon geworfen	Vergleichsangabe aus Maʾagarim 4159 mit בכר HVpp.
 18b:18.15	דִּילִידָא	ד/ילד	ATr/Vqrfsa	-	a	die eines zur Welt bringt	-
@@ -395,12 +411,15 @@ ref	word	lemma	morph	subject	role	gloss	note
 24b:4.13	דְּמִינַהּ	ד/מין	ATr/Ncmsc/Sp3fs	-	o	eines von ihrer Art	מינה ist hier מין mit femininem Suffix. Gegensatz zu nicht zur eigenen Art gehörenden Jungen.
 24b:8.14	אֶיפְשׁוֹט	פשט	AVqi1cs	-	p	ich will entscheiden	-
 25a:2.16	לְהַדּוֹקַיהּ	ל/הדק	AR/Vpc/Sp3ms	-	I	ihn festzudrücken	-
+25a:8.7	מַשְׁחִיר	שחר	HVhrmsa	-	p	wird schwarz	Die Spitze der Haare ist Subjekt. מַשְׁחִיר ist hier ein intransitives hebräisches Hifilpartizip. Die Bechorot-Liste nennt „schwärzt“.
 25a:11.4	וְלִיגֻזַּהּ	ו/גזז	AC/Vqi3ms/Sp3fs	-	p	und er soll sie scheren	-
 25a:11.6	לַיקְדְּשַׁהּ	קדש	AVpi3ms/Sp3fs	-	p	er soll sie weihen	-
 25a:11.7	דָּמֶיהָ	דמים	HNcmpc/Sp3fs	-	s	ihr Preis	יקרין beschreibt die Höhe des Preises. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „ihr Gegenwert“ als Formvorschlag.
 25a:13.26	וּמִיכָּן	ו/מן/כאן	HC/R/D	-	R	und von hier	מיכן ומיכן bezeichnet die beiden Seiten. Vergleichsangabe aus Maʾagarim 14100 mit כאן HNcmsa.
 25a:15.19	יָזִיזוּ	זוז	HVhi3mp	-	p	sie sollen bewegen	Eingeklammerte Plurallesart יזיזו את gegenüber יזיזנו מִמְּקוֹמוֹ mit Singular und Suffix.
 25a:15.22	מִ	מן	HR	-	r	von	Isoliertes Präfix der Alternativlesung. Mit dem folgenden מקומו zu lesen.
+25b:3.5	בְּמֵת	ב/מות	HR/Vqp3ms	-	b	im Fall, dass es verendet ist	ב leitet den Fall ein. Die Parallele שחטו spricht dafür, מת als abgeschlossene Handlung zu lesen.
+25b:4.14	בְּמֵת	ב/מות	HR/Vqp3ms	-	b	im Fall, dass es verendet ist	ב leitet den Fall ein. Die Parallele שחטו spricht dafür, מת als abgeschlossene Handlung zu lesen.
 25b:9.2	יְבוּקַּר״	בקר	HVPi3ms	-	q	er soll untersucht werden	Die Frage ist, ob der Makel oder die frühere Zulassung durch einen Sachkundigen geprüft wird.
 25b:9.4	יְבוּקַּר״	בקר	HVPi3ms	-	q	er soll untersucht werden	Die Frage ist, ob der Makel oder die frühere Zulassung durch einen Sachkundigen geprüft wird.
 25b:10.4	יְבוּקַּר	בקר	HVPi3ms	-	q	er soll untersucht werden	Die Frage ist, ob der Makel oder die frühere Zulassung durch einen Sachkundigen geprüft wird.
@@ -410,7 +429,13 @@ ref	word	lemma	morph	subject	role	gloss	note
 25b:17.29	דִּבְדִקִי	ד/בדק	ATr/Vqsmpa	-	p	die geprüft sind	-
 25b:17.32	דִּרְכַּיְיהוּ	דרך	ANcmpc/Sp3mp	-	s	ihre Gewohnheit	Plural mit Suffix in idiomatischer Verwendung vor dem Infinitiv.
 25b:17.33	לְמִיפַּל	ל/נפל	AR/Vqc	-	I	aufzutreten	Subjekt ist der Makel.
+26a:6.21	בְּמֵת	ב/מות	HR/Vqp3ms	-	b	im Fall, dass es verendet ist	Im Bericht über den ersten Lehrer entspricht מת dem verbal formulierten Fall שחטו.
+26a:6.27	בְּמֵת	ב/מות	HR/Vqp3ms	-	b	im Fall, dass es verendet ist	Im Bericht über den ersten Lehrer entspricht מת dem verbal formulierten Fall שחטו.
 26a:6.30	דַּעֲקַבְיָא	ד/עקביא	ATr/Np	-	g	des Akawja	-
+26a:7.4	בְּמֵת	ב/מות	HR/Vqp3ms	-	b	im Fall, dass es verendet ist	Rabbi Jehuda lässt den Streit erst beim Schlachten beginnen. מת bezeichnet den eingetretenen Tod.
+26a:7.21	בְּמֵת	ב/מות	HR/Vqp3ms	-	b	im Fall, dass es verendet ist	Rabbi Jose bezieht den Streit gerade auf das Verenden. Wie bei שחטו führt ב einen Fall ein.
+26a:11.2	בְּמֵת	ב/מות	HR/Vqp3ms	-	b	im Fall, dass es verendet ist	Die Prüfung der möglichen Fälle setzt den Gegensatz zwischen Verenden und Schlachten fort. Partizip und Perfekt sind formgleich.
+26a:12.7	בְּמֵת	ב/מות	HR/Vqp3ms	-	b	im Fall, dass es verendet ist	Die Prüfung der möglichen Fälle setzt den Gegensatz zwischen Verenden und Schlachten fort. Partizip und Perfekt sind formgleich.
 26a:12.9	לַעֲקַבְיָא	ל/עקביא	AR/Np	-	b	nach Akawja	-
 26b:3.12	דַּעֲקַבְיָא	ד/עקביא	ATr/Np	-	g	des Akawja	-
 26b:3.16	בְּתוֹלֵשׁ	ב/תלש	HR/Vqrmsa	-	b	beim Ausreißen	-
@@ -430,6 +455,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 28a:14.9	מוּמָיו	מום	HNcmpc/Sp3ms	-	o	seine Makel	Vergleichsangabe aus Maʾagarim 16854 mit מוּם.
 28b:4.8	שָׂח	שיח	HVqp3ms	-	v	erzählte	-
 28b:4.18	מִשְׁתַּנִּים	שנה	HVtrmpa	-	p	sich verändern	-
+28b:10.10	זִיכָּה	זכה	HVpp3ms	-	p	er sprach frei	את החייב nennt die vom Richter zu Unrecht freigesprochene Partei. Die Punktierung stützt Piel. Die Bechorot-Liste nennt „er übereignete“.
 28b:11.4	דְּאַגַּע	ד/נגע	ATr/Vap3ms	-	p	dass er in Berührung brachte	-
 29a:3.19	לְמִיחְשְׁדֵיהּ	ל/חשד	AR/Vqc/Sp3ms	-	I	ihn zu verdächtigen	-
 29b:5.5	בִּדְעֶגְלָה	ב/ד/עגלה	AR/Tr/Ncfsa	-	b	mit dem einer jungen Kuh	Elliptisch für das Fleisch der Färse.
@@ -467,6 +493,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 31b:15.14	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Der Verkäufer rechnet den Preis des Etrogs in den Preis des Palmzweigs ein. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 32a:1.3	נִישּׁוֹם	שום	HVNrmsa	-	p	geschätzt wird	-
 32a:7.13	נִמְכָּר	מכר	HVNrmsa	-	p	verkauft wird	-
+32a:9.12	מַפְנֵי	פנה	AVarmsa	-	p	es steht frei	מַפְנֵי ist aramäisch punktiert. Gemeint ist die freie Verfügbarkeit eines Ausdrucks für die Analogie, entsprechend hebräischem מופנה. Die Bechorot-Liste nennt „zur freien Verwendung“.
+32a:9.15	מַפְנֵי	פנה	AVarmsa	-	p	es steht frei	דאי לא מפני prüft den Fall, dass der Ausdruck für den Analogieschluss fehlt. Die Form ist aramäisch punktiert. Die Bechorot-Liste nennt „zur freien Verwendung“.
 32b:6.15	דְּאַלִּימָא	ד/אלים	ATr/Aafsa	-	p	weil sie stark ist	קדושתיה ist Subjekt.
 32b:7.16	לְמִיתְפָּס	ל/תפס	AR/Vqc	-	I	zu erfassen	-
 32b:8.12	אִיזְדַּבּוֹנֵי	זבן	AVPc	-	I	verkauft zu werden	Der Infinitiv wird vom folgenden finiten Verb wieder aufgenommen.
@@ -493,11 +521,13 @@ ref	word	lemma	morph	subject	role	gloss	note
 36a:8.16	דְּנִיכָּר	ד/נכר	HTr/VNrmsa	-	a	der erkennbar ist	Der Relativsatz bestimmt den Makel מומא.
 36a:12.12	אִיבְּזַע	בזע	AVip3ms	-	p	wurde aufgerissen	-
 36a:12.13	שִׂיפְתֵּיהּ	שפתא	ANcfsc/Sp3ms	-	s	seine Lippe	-
+36a:13.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Vorsprache gilt Rabban Gamliel. ל bezeichnet das Ziel. Die Bechorot-Liste nennt „vor ihn“.
 36a:13.19	והא	ו/הא	AC/T	-	j	aber doch	Unpunktierte Klammerlesart vor der hebräischen Variante והלא.
 36b:4.12	קְבַעְתָּיהּ	קבע	AVqp1cs/Sp3fs	-	p	ich habe sie festgelegt	-
 36b:7.19	אַיְיתְיֵהּ	אתי	AVap3ms/Sp3ms	-	p	er brachte es	-
 36b:7.29	אַרְפְּסִינֵיהּ	רפס	AVap3ms/Sp3ms	-	p	er hob es an	לעיניה bezieht sich auf das Auge. Wie Rafram die Augen öffnete, ist sprachlich unsicher.
 36b:7.37	דִּיהֵיבְתֵּיהּ	ד/יהב	ATr/Vqp1cs/Sp3ms	-	p	der ich es gab	Das Suffix ist das Erstgeborene, לך bezeichnet den Empfänger.
+36b:9.4	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Fall gelangt vor Rav Aschi. Das Suffix an קמי nimmt ihn vorweg. Die Bechorot-Liste nennt „vor ihn“.
 36b:11.11	אַמָּמוֹנֵיהּ	א/ממון	AR/Ncmsc/Sp3ms	-	b	hinsichtlich seines Vermögens	דכהן benennt den Besitzer.
 36b:18.11	וְשֶׁנִּשְׁתַּבְּרָה	ו/ש/שבר	HC/Tr/VDp3fs	-	u	und gebrochen wurde	רגלו ist das nachgestellte Subjekt. Nitpael.
 36b:18.12	רַגְלוֹ	רגל	HNcfsc/Sp3ms	-	s	sein Bein	Subjekt zu שנשתברה.
@@ -528,6 +558,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 38a:2.13	לְהִתָּלוֹת	ל/תלה	HR/VNc	-	I	sich zu stützen	Vergleichsangabe aus Maʾagarim 34742 mit תלי HVNc.
 38a:3.26	לַחֲלִיקָה	ל/חליקה	HR/Ncfsa	-	b	zur getrennten Behandlung	Es geht um die Unterscheidung von Außen- und Innenseite bei Unreinheit.
 38a:5.20	לַחֲלִיקָה	ל/חליקה	HR/Ncfsa	-	b	zur getrennten Behandlung	Es geht um die Unterscheidung von Außen- und Innenseite bei Unreinheit.
+38a:5.23	נִטְמָא	טמא	HVNp3ms	-	p	wurde unrein	Dies ist die Folge der Unreinheit auf der Innenseite. גבו bezeichnet die Außenseite. Die Punktierung stützt Nifal. Die Bechorot-Liste nennt „wurde unrein“.
+38a:5.25	נִטְמָא	טמא	HVNp3ms	-	p	wurde unrein	Im umgekehrten Fall ist die Unreinheit der Außenseite die Bedingung. Die Punktierung stützt Nifal. Die Bechorot-Liste nennt „wurde unrein“.
+38a:5.27	נִטְמָא	טמא	HVNp3ms	-	p	wurde unrein	Die Folge betrifft nun die Innenseite תוכו. Die Punktierung stützt Nifal. Die Bechorot-Liste nennt „wurde unrein“.
 38a:6.16	לַחֲלִיקָה	ל/חליקה	HR/Ncfsa	-	b	zur getrennten Behandlung	Es geht um die Unterscheidung von Außen- und Innenseite bei Unreinheit.
 38a:12.3	הֶיכֵּירָא	היכרא	ANcmsd	-	o	ein Erkennungszeichen	-
 38a:12.19	הֶיכֵּירָא	היכרא	ANcmsd	-	o	ein Erkennungszeichen	-
@@ -542,6 +575,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 38b:3.20	דַּק	דק	HNcmsa	-	s	ein Augenfleck	-
 38b:3.22	מְשׁוּקָּע	שקע	HVPrmsa	-	a	vertieft liegend	-
 38b:5.22	לָקוֹנְיָא	לקוניא	HNp	-	N	Lakonia	-
+38b:7.12	וּבָא	ו/בוא	HC/Vqrmsa	-	F	und schon bisher so lehrt	מורה הלכה ובא bezeichnet die Fortdauer einer Lehre. Das zweite Partizip schließt sich an מורה an.
+38b:7.27	וּבָא	ו/בוא	HC/Vqrmsa	-	F	und schon bisher so lehrte	הוה מעיקרא verweist auf die früher vertretene Auffassung. ובא gehört zur Partizipialverbindung mit מורה.
 38b:9.9	מֵחֵלֶב	מן/חלב	HR/Ncmsa	-	q	aus Fett	-
 38b:9.10	עֵינֵימוֹ״	עין	HNcfdc/Sp3mp	-	s	ihre Augen	Die Bechorot-Liste nennt „Auge“. Im Zitat ist עינימו Subjekt zu יצא, מחלב bezeichnet die Herkunft.
 38b:12.22	חֲוַרְוָור	חורוור	HNcmsa	-	s	weiße Augentrübung	Levy unter חורור verzeichnet die abweichenden Schreibungen.
@@ -725,6 +760,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 44a:22.17	אִיגּוֹמֵי	גמם	AVic	-	I	bündig abschneiden	Verstärkender Infinitiv zu איגום.
 44a:23.1	וּדְאִיגּוּם	ו/ד/גמם	AC/Tr/Vip3ms	-	s	und was bündig abgeschnitten wurde	-
 44a:23.2	אִיגּוֹמֵי	גמם	AVic	-	I	bündig abschneiden	Verstärkender Infinitiv zu איגום.
+44b:3.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי nimmt den Vater vorweg. ל kennzeichnet die Richtung. Die Bechorot-Liste nennt „vor ihn“.
 44b:4.8	אַשְׁתֵּין	שתן	AVap3ms	-	p	er ließ Wasser	-
 44b:4.11	חֲמָתָךְ	חמה	ANcfsc/Sp2ms	-	s	deine Schwiegermutter	-
 44b:4.12	קָאָתְיָא	קא/אתי	AT/Vqrfsa	-	p	sie kommt	Die Bechorot-Liste nennt „kommt“ mit nominalem Code. Die Schwiegermutter ist das Subjekt des femininen Partizips.
@@ -766,6 +802,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 45a:15.6	מִנְיָנוֹ	מניין	HNcmsc/Sp3ms	-	g	seiner Anzahl	Gemeint ist die Zahl der Knochen.
 45a:15.31	מִנְיָנוֹ	מניין	HNcmsc/Sp3ms	-	g	seiner Anzahl	Gemeint ist die Zahl der Knochen.
 45a:19.24	מִתְּמַח	מחי	AVirmsa	-	p	es löst sich auf	Der Infinitiv אתמוחי verstärkt die Aussage. Der Wurzelansatz ist unsicher.
+45b:3.12	יָתֵר	יתר	HVqrmsa	-	a	mit überzähligen Fingern und Zehen	Das stative Partizip beschreibt den Mann. Die nachfolgende Zählung präzisiert den Befund an Händen und Füßen.
 45b:4.6	אִיטֵּר	איטר	HAamsa	-	s	jemand, der die linke Seite bevorzugt	Hier auf Hand und Fuß bezogen.
 45b:4.22	אַתְחִלָא	תחל	AVap3fs	-	p	sie setzte ein	Einmal ist כחישותא, einmal בריותא Subjekt. Der Verbalansatz ist unsicher.
 45b:4.27	אַתְחִלָא	תחל	AVap3fs	-	p	sie setzte ein	Einmal ist כחישותא, einmal בריותא Subjekt. Der Verbalansatz ist unsicher.
@@ -794,7 +831,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 47a:14.19	מְזַהֲמִין	זהם	HVprmpa	-	p	man erklärt für untauglich	Zur Abstammung des Kindes, vgl. Jastrow unter זהם.
 47a:15.19	תְּלָא	תלא	AVqp3ms	-	p	er machte es abhängig	רחמנא ist Subjekt. בפטר רחם nennt das Kriterium.
 47a:15.20	רַחְמָנָא	רחמנא	ANcmsd	-	s	der Barmherzige	Subjekt zu תלא.
+47a:20.11	שֶׁנִּשְׁבֵּית	ש/שבה	HTr/VNp3fs	-	p	die gefangen genommen wurde	Die Form auf ית ist hier ein feminines Perfekt. Die Alternative שנבעלה steht ebenfalls im Perfekt. Die Bechorot-Liste nennt „gefangen werden“.
 47a:22.13	בִּדְאִיעַבַּר	ב/ד/עבר	AR/Tr/Vip3ms	-	b	wenn er gezeugt wurde	מישראל bezeichnet die Herkunft des Kindes.
+47b:1.27	דְּמֵת	ד/מות	HTr/Vqp3ms	-	p	dass er starb	Der Vater ist das nachgestellte Subjekt. לאחר שלשים datiert seinen Tod.
 47b:2.21	לְפִדְיוֹנוֹ	ל/פדיון	HR/Ncmsc/Sp3ms	-	b	zu seiner Auslösung	Eingeklammerte Fassung mit ל neben בפדיונו.
 47b:4.4	יָאסִינְיָא	יאסיניא	ANp	-	N	Jasina	-
 47b:6.13	וְלִידְחֲיֵיהּ	ו/דחי	AC/Vqi3ms/Sp3ms	-	p	und er soll ihn abweisen	Der jeweils Angesprochene kann den Anspruch zurückweisen.
@@ -816,6 +855,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 48b:10.4	נִכְסוֹהִי	נכס	ANcmpc/Sp3ms	-	s	sein Vermögen	-
 48b:19.7	וְלִידַחֲיֵיהּ	ו/דחי	AC/Vqi3ms/Sp3ms	-	p	und er soll ihn abweisen	Der jeweils Angesprochene kann den Anspruch zurückweisen.
 48b:19.11	וְלִידַחֲיֵיהּ	ו/דחי	AC/Vqi3ms/Sp3ms	-	p	und er soll ihn abweisen	Der jeweils Angesprochene kann den Anspruch zurückweisen.
+49b:3.16	דְּמֵת	ד/מות	HTr/Vqp3ms	-	p	dass er starb	Es geht um den Tod des Sohnes binnen dreißig Tagen, im Gegensatz zu לא מת.
+49b:4.5	נִפְדָּה	פדה	HVNp3ms	-	p	er wurde ausgelöst	שלא verneint die vollzogene Auslösung des Sohnes. Die Punktierung נִפְדָּה stützt das männliche Perfekt. Die Bechorot-Liste nennt „wird erlöst“.
+49b:4.9	שֶׁנִּפְדָּה	ש/פדה	HTr/VNp3ms	-	p	dass er ausgelöst wurde	Die Auskunft bestätigt die zuvor verneinte Auslösung. Das Subjekt ist der Sohn. Die Bechorot-Liste nennt „wird erlöst“.
 49b:7.27	חוֹרִין	חור	HNcmpa	-	g	Freie	בני חורין bezeichnet hier unbelastetes Vermögen. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
 49b:8.17	חוֹרִין	חור	HNcmpa	-	g	Freie	בני חורין bezeichnet hier unbelastetes Vermögen. Vergleichsangabe aus Maʾagarim 11422 mit חר HNcmpa.
 49b:12.14	ערבא	ערבא	AAamsd	-	a	arabisch	Eingeklammerte Schreibung neben ערביא. Bezieht sich auf den Dinar.
@@ -848,6 +890,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 50a:10.13	שְׁיָיאפָא	שייף	AVqsmsd	-	a	abgerieben	Zustand der Münze, vgl. Jastrow unter טריינא.
 50a:10.15	טִבְעָהּ	טבע	HNcmsc/Sp3fs	-	B	ihre Münzprägung	Das Suffix weist auf Jerusalem voraus.
 50a:10.28	בָהּ	ב	HR/Sp3fs	-	q	in sie	-
+50b:11.8	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Fall wird Rav Huna vorgetragen. ל bezeichnet das Ziel der Vorsprache. Die Bechorot-Liste nennt „vor ihn“.
 51a:1.2	מָאכָא	מאכא	AAamsd	-	a	beschädigt	Jastrow unter מכא nennt den nicht mehr umlauffähigen Sus dieser Stelle.
 51a:3.20	דְּמֵילָף	ד/ילף	ATr/Vqc	-	I	dass sie ableiten	Verstärkender Infinitiv vor קא ילפי.
 51a:5.5	לְדַרְבּוֹנוֹת	ל/דרבון	HR/Ncmpa	-	b	in Dareiken	Umtausch der Schekel für den Transport.
@@ -867,6 +910,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 52b:15.29	דָּמִים	דמים	HNcmpa	-	Thema	das Geld	Gefragt wird nach dem Grund für die Rückzahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 52b:16.20	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
 52b:17.25	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Der Ehemann zieht den Wert der Grabstätte seiner Frau vom Gesamtbetrag ab. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bechorot-Liste nennt „Blut“ als Formvorschlag.
+53a:10.10	יֵרָקְבוּ	רקב	HVNi3mp	-	p	sie sollen verrotten	Die Punktierung יֵרָקְבוּ spricht für Nifal. Subjekt ist die Reihe aus Früchten, Kleidung und Geräten. Die Bechorot-Liste nennt „sie sollen verrotten“.
 53a:11.15	לִיקְנִינְהוּ	קני	AVai3ms/Sp3mp	-	p	er soll sie übereignen	Das Suffix nimmt die Ohren der Tiere vorweg.
 53b:5.14	דְּפָסְילִי	ד/פסל	ATr/Vqrmpa	-	p	die untauglich machen	-
 53b:7.15	מַעַל	מעל	HNcmsa	-	q	eine Untreue	Inneres Objekt zu ומעלה im Zitat.
@@ -963,6 +1007,12 @@ ref	word	lemma	morph	subject	role	gloss	note
 58b:9.14	לִמְנוֹתָן	ל/מנה	HR/Vqc/Sp3fp	-	I	sie zu zählen	-
 58b:9.17	מְנָאָן	מנה	HVqp3ms/Sp3fp	-	p	er zählte sie	Vergleichsangabe aus Maʾagarim 17915 mit מני HVqp3ms.
 58b:9.20	שֶׁמְּנָאָן	ש/מנה	HTr/Vqp3ms/Sp3fp	-	p	dass er sie zählte	Vergleichsangabe aus Maʾagarim 17915 mit ש/מני HTr/Vqp3ms.
+58b:10.4	שֶׁקְּרָא	ש/קרא	HTr/Vqp3ms	-	p	dass er nannte	Der Zählende benennt das Tier. Die Punktierung weicht von der üblichen Perfektform ab. Maʾagarim 29658.
+58b:10.5	שְׁמוֹ	שם	HNcmsc/Sp3ms	-	o	seinen Namen	Objekt von קרא ist der Name des Tieres.
+58b:10.6	עֲשִׂירִי״	עשירי	HAomsa	-	y	„Zehnter“	Die Benennung des Tieres wird wörtlich angeführt.
+58b:10.8	קְרָא	קרא	HVqp3ms	-	p	er nannte	שמו עשירי bezeichnet die Benennung als zehntes Tier. לא verneint die Handlung.
+58b:10.9	שְׁמוֹ	שם	HNcmsc/Sp3ms	-	o	seinen Namen	Auch im verneinten Fall ist שמו Objekt von קרא.
+58b:10.10	עֲשִׂירִי״	עשירי	HAomsa	-	y	„Zehnter“	Die Frage betrifft den Fall, dass das Tier diese Benennung nicht erhielt.
 59a:4.4	דְּאִיבָּרַר	ד/ברר	ATr/Vip3ms	-	p	dass es feststand	Subjekt ist das zehnte Tier.
 59b:4.5	דְּאִיבָּרַר	ד/ברר	ATr/Vip3ms	-	p	dass es feststand	Subjekt ist das zehnte Tier.
 59b:5.4	אִיבָּרַר	ברר	AVip3ms	-	p	es stand fest	Mit לא verneint.
@@ -988,6 +1038,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 61a:9.23	לִישַׁהִינְהוּ	שהי	AVpi3ms/Sp3mp	-	p	er soll sie zurückbehalten	-
 61a:9.25	דְּנִיפּוֹל	ד/נפל	ATr/Vqi3ms	-	p	bis eintritt	Subjekt ist מומא, ein körperlicher Fehler.
 61a:9.26	בְּהוּ	ב	AR/Sp3mp	-	b	bei ihnen	Bezieht sich auf die Tiere, an denen ein Fehler auftreten kann.
+61a:12.12	פִּיחֵת	פחת	HVpp3ms	-	p	er verringerte	Pielperfekt im Gegensatz zu הוסיף. Die Zahl עשרה gibt das Maß der Abweichung an. Die Bechorot-Liste nennt „Statthalter“.
 61a:13.1	אָמְרִי	אמר	AVqrmpa	-	v	sie antworten	-
 61a:13.2	הָתָם	התם	AD	-	R	dort	-
 61a:13.3	כֵּיוָן	כיון	AC	-	l	da	-

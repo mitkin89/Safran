@@ -185,13 +185,21 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:13.10	עֵד	עד	HNcmsa	-	s	ein Zeuge	In Dtn 19,15 ist אחד ausdrücklich hinzugesetzt. Die Folgerung dazu wird auf 2b entfaltet.
 2a:13.11	אֶחָד	אחד	HAcmsa	-	z	allein	In Dtn 19,15 ist אחד ausdrücklich hinzugesetzt. Die Folgerung dazu wird auf 2b entfaltet.
 2a:13.12	בְּאִישׁ״	ב/איש	HR/Ncmsa	-	b	gegen jemanden	-
+2b:1.26	שֶׁיִּפְרוֹט	ש/פרט	HTr/Vqi3ms	-	p	dass er ausdrücklich nennt	הכתוב ist das Subjekt. Das Cholam in יִפְרוֹט spricht für Qal. Die Schrift nennt ausdrücklich einen einzelnen Zeugen. Die Sota-Liste nennt „dass er ausdrücklich nennt“.
+3b:5.14	לִקְנוֹתוֹ	ל/קנה	HR/Vqc/Sp3ms	-	I	ihn zu erwerben	רשאי regiert den Infinitiv mit ל. Das Suffix bezeichnet den Sohn, dessen Erwerb als Sklave erörtert wird. Die Sota-Liste nennt „ihn zu erwerben“.
+3b:6.14	לִקְנוֹתוֹ	ל/קנה	HR/Vqc/Sp3ms	-	I	ihn zu erwerben	רשאי regiert den Infinitiv mit ל. Das Suffix bezeichnet den Sohn, dessen Erwerb als Sklave erörtert wird. Die Sota-Liste nennt „ihn zu erwerben“.
+8a:1.23	שֶׁתִּטָּרֵף	ש/טרף	HTr/VNi3fs	-	p	dass sie verwirrt werde	דעתן ist das feminine Subjekt. Die Vokalisierung תִּטָּרֵף spricht für das Nifal. Die Sota-Liste nennt „sie könnte verwirrt werden“.
 8a:8.1	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	denn wir haben gelernt	דתנן leitet eine Aufzählung ein. Eine genaue Entsprechung in der eingebetteten Mischna ist unklar. Der Abschnitt bleibt in der Analyse.
 8a:9.12	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor כֹּהֲנִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 9a:8.4	שָׁלֹשׁ	שלוש	HAcfsa	-	z	drei	In der Vorlage steht ה isoliert zwischen שלש und כוסות. Die Funktion ist unsicher. Der Code für den Artikel ist behelfsmäßig, da der Fortgang mit אחת feminin zählt.
 9a:8.5	ה	ה	HTd	-	U	abgetrenntes He	In der Vorlage steht ה isoliert zwischen שלש und כוסות. Die Funktion ist unsicher. Der Code für den Artikel ist behelfsmäßig, da der Fortgang mit אחת feminin zählt.
 9a:8.6	כּוֹסוֹת	כוס	HNcfpa	-	s	Becher	In der Vorlage steht ה isoliert zwischen שלש und כוסות. Die Funktion ist unsicher. Der Code für den Artikel ist behelfsmäßig, da der Fortgang mit אחת feminin zählt.
+12a:13.21	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bezeichnet die dienenden Engel. Der Artikel und die Stellung nach מלאכי sprechen für den substantivischen Gebrauch des Verbalnomens.
 12b:9.27	בַּעַל	בעל	HNcmsc	-	c	Träger eines	-
 12b:9.28	מוּם	מום	HNcmsa	-	g	Makels	-
+12b:15.14	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bezeichnet die dienenden Engel. Der Artikel und die Stellung nach מלאכי sprechen für den substantivischen Gebrauch des Verbalnomens.
+12b:16.13	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bezeichnet die dienenden Engel. Der Artikel und die Stellung nach מלאכי sprechen für den substantivischen Gebrauch des Verbalnomens.
+13b:23.8	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bezeichnet die dienenden Engel. Der Artikel und die Stellung nach מלאכי sprechen für den substantivischen Gebrauch des Verbalnomens.
 17a:12.1	הֵי	הא	ANcfsa	-	q	der Buchstabe He	Die Auslegung bespricht das He beim erweiternden und beim einschränkenden Ausdruck. Die isolierten Zeichen ה und ד bleiben erhalten. Ihre genaue Abgrenzung ist unsicher.
 17a:12.2	דְּגַבֵּי	ד/גבי	ATr/R	-	r	der bei	-
 17a:12.3	ה	ה	HTd	-	q	He	Die Auslegung bespricht das He beim erweiternden und beim einschränkenden Ausdruck. Die isolierten Zeichen ה und ד bleiben erhalten. Ihre genaue Abgrenzung ist unsicher.
@@ -236,8 +244,12 @@ ref	word	lemma	morph	subject	role	gloss	note
 19b:13.30	א	א	AT	-	U	Wortende von מציא	מציא ist auf zwei Positionen verteilt. א hat keine eigene Satzfunktion. הדרה בה meint hier den Widerruf, vgl. die Verneinung am Ende des Segments.
 19b:13.31	הָדְרָא	הדר	AVqrfsa	-	p	sie kommt zurück	מציא ist auf zwei Positionen verteilt. א hat keine eigene Satzfunktion. הדרה בה meint hier den Widerruf, vgl. die Verneinung am Ende des Segments.
 19b:13.32	בָּהּ	ב	AR/Sp3fs	-	b	darauf	-
+20a:15.8	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי weist auf Rabbi Akiva voraus, den ersten Lehrer in dieser Darstellung.
+20a:15.18	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rabbi Jischmael, bei dem er die Überlieferung lernt.
+20a:15.25	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	הדר bezeichnet die Rückkehr. Das Suffix an קמי verweist erneut auf Rabbi Akiva.
 21b:6.14	בַּעַל	בעל	HNcmsc	-	c	Beteiligter an einem	-
 21b:6.15	דִּין	דין	HNcmsa	-	g	Rechtsstreit	-
+22a:5.10	שָׁנָה	שנה	HVqp3ms	-	p	er studierte die Mischna	לא קרא ולא שנה verneint die Beschäftigung mit der Schrift und mit der mündlichen Lehre. Die beiden Verben stehen parallel.
 24a:10.2	מִישְׁתָּא	שתי	AVqc	-	I	was das Trinken betrifft	Der Infinitiv קנויי betont wie מישתא die nachfolgende Handlung. Das abgetrennte י ist sein letzter Buchstabe. Die Verwarnung bleibt möglich, auch wenn die Frau nicht trinkt.
 24a:10.3	הוּא	הוא	APp3ms	-	K	ist es	-
 24a:10.4	דְּלָא	ד/לא	ATr/Tn	-	m	dass nicht	-
@@ -310,9 +322,13 @@ ref	word	lemma	morph	subject	role	gloss	note
 29a:5.9	וּבוֹעֵל	ו/בעל	HC/Vqrmsa	-	s	und der Mann, der mit ihr verkehrt	-
 31b:8.20	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	durch zwei	Zahlwort im Status constructus vor עֵדִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 31b:8.24	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	durch zwei	Zahlwort im Status constructus vor עֵדִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+33a:6.24	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bezeichnet die dienenden Engel. Der Artikel und die Stellung nach מלאכי sprechen für den substantivischen Gebrauch des Verbalnomens.
+33a:8.3	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bezeichnet die dienenden Engel. Der Artikel und die Stellung nach מלאכי sprechen für den substantivischen Gebrauch des Verbalnomens.
+34a:3.11	יָתֵר	יתר	HD	-	d	mehr	יתר מן leitet den Vergleich mit einer Höhenangabe ein. Die Form bezieht sich adverbial auf das Ansteigen des Wassers.
 34a:9.19	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	mit zwei	Zahlwort im Status constructus vor מוֹטוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 35a:7.31	בַּעַל	בעל	HNcmsc	-	c	der Herr	-
 35a:7.32	הַבַּיִת	ה/בית	HTd/Ncmsa	-	g	des Hauses	-
+38b:4.16	אָמוֹר	אמר	HVqa	-	q	sagt	Der zitierte Infinitivus absolutus אָמוֹר hat im Gebot an die Priester die Funktion einer Aufforderung. Die Sota-Liste nennt „sagen“.
 38b:11.19	בַּעַל	בעל	HNcmsc	-	c	Träger von	-
 38b:11.20	כָּנָף״	כנף	HNcfsa	-	g	Flügeln	-
 38b:12.37	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	Zahlwort im Status constructus vor לָאוִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
@@ -338,6 +354,13 @@ ref	word	lemma	morph	subject	role	gloss	note
 46a:6.37	שֶׁעֲבוֹדָה	ש/עבודה	HTr/Ncfsa	-	s	dass Arbeit	-
 46a:6.38	פּוֹסֶלֶת	פסל	HVqrfsa	-	p	untauglich macht	Nach dem maskulinen מום steht פוסל, danach ein isoliertes ת. Die Zuordnung ist unsicher. Bei עבודה steht zweimal das vollständige feminine פוסלת.
 46a:6.39	בָּהֶן	ב	HR/Sp3fp	-	b	sie	-
+46b:17.39	נִתְיַשְּׁבָה	ישב	HVDp3fs	-	p	sie wurde besiedelt	Das feminine Subjekt ist ארץ. נִתְיַשְּׁבָה zeigt die für das rabbinische Hebräisch typische Nitpaelform. Die Sota-Liste nennt „wurde besiedelt“.
+46b:17.47	נִתְיַשְּׁבָה	ישב	HVDp3fs	-	p	sie wurde besiedelt	Das feminine Subjekt ist ארץ. נִתְיַשְּׁבָה zeigt die für das rabbinische Hebräisch typische Nitpaelform. Die Sota-Liste nennt „wurde besiedelt“.
+47a:5.8	שֶׁגֵּירָה	ש/גרה	HTr/Vpp3ms	-	p	dass er hetzte	Elischa hetzte Bären auf Kinder. דובים bezeichnet das Objekt und בתינוקות das Ziel der Handlung. Die Sota-Liste nennt „Wiederkäuen“.
+47a:5.9	דּוּבִּים	דב	HNcmpa	-	o	Bären	Die Bären sind das Objekt von שגירה. Parallel in Sanhedrin 107b. Die Sota-Liste nennt „Bär“.
+47a:13.42	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי bezeichnet den Lehrer, bei dem der Schüler täglich vergebens vorspricht.
+47a:14.8	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי bezeichnet den Lehrer, der gerade das Schma spricht.
+48b:9.33	שֶׁנִּטְרְפָה	ש/טרף	HTr/VNp3fs	-	p	dass sie in Unordnung geriet	שעה bezeichnet hier die Zeitumstände, die eine Trauerrede verhinderten. נִטְרְפָה ist als Nifal vokalisiert. Die Sota-Liste nennt „sie wird verwirrt“.
 49b:4.2	אָמַר	אמר	AVqp3ms	-	v	sagte	-
 49b:4.3	רַב	רב	ANp	-	S	Rav	-
 49b:4.4	לֹא	לא	HTn	-	m	nicht	-

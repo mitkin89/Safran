@@ -62,11 +62,19 @@ ref	word	lemma	morph	subject	role	gloss	note
 2b:4.23	תְּנָא	תני	AVqp3ms	-	v	lehrte er	-
 2b:4.24	אַרְבָּעָה	ארבע	HAcmsa	-	z	vier	Hier grenzt die Vierzahl eine abweichende Zählung aus. Rabbi Elieser ben Jakob zählt den Proselyten als fünften Fall hinzu.
 2b:8.4	לְמִיתְנָא	ל/תני	AR/Vqc	-	I	zu lehren	Die Keritot-Liste nennt „der Verstorbene“. בעי und das Objekt סיפא verlangen hier einen Infinitiv.
+2b:8.8	נִטְמָא	טמא	HVNp3ms	-	p	er wurde unrein	Subjekt ist der Nasiräer. Die Punktierung נִטְמָא entspricht Nifal. Die Fortsetzung nennt weitere Verunreinigungen. Die Keritot-Liste nennt „wurde unrein“.
 2b:9.2	תֵּאמַר	אמר	HVqi2ms	-	v	du sagst	דאי eröffnet einen hypothetischen Einwand mit Anrede in der zweiten Person.
 2b:16.29	מָסוֹר	מסור	HNcmsa	-	o	den Denunzianten	Eigene Schadenskategorie neben demjenigen, der ein Opfer durch falsche Absicht untauglich macht. Vgl. Jastrow zu מסור.
+2b:19.8	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu ahnden	Das ausdrückliche Karet bei der Schwester begründet die gesonderte Behandlung einzelner Verbote. Die Keritot-Liste nennt „teilen“.
 2b:21.8	הֲדָא	הדא	APdfs	-	o	diese Lehre	Vorverweis auf die mit דתניא eingeleitete Baraita.
+2b:28.1	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	getrennt zu ahnden	מנא ליה fragt nach der Grundlage für die gesonderte Ahndung. ל leitet den Pielinfinitiv ein. Die Keritot-Liste nennt „teilen“.
+2b:29.19	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu ahnden	Die folgenden Verwandtschaftsgrade bezeichnen gesondert zu wertende Fälle. Die Keritot-Liste nennt „teilen“.
+2b:30.4	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu ahnden	Die Frage bestreitet die Notwendigkeit einer weiteren Unterscheidung bei verschiedenen Verboten und Personen. Die Keritot-Liste nennt „teilen“.
+2b:30.13	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu ahnden	Nach אלא אימא geht es um mehrere Verwandtschaftsverhältnisse mit derselben Frau. Die Keritot-Liste nennt „teilen“.
 3a:2.11	מֵאַזְהָרָה	מן/אזהרה	HR/Ncfsa	-	b	aus dem Verbot	Vergleichsangabe aus Maʾagarim 310636 mit הזהרה HNcfsa.
 3a:3.20	מְפַטֵּם	פטם	HVprmsa	-	s	wer die Mischung bereitet	Neben dem Salbenden als eigener Tatbestand aufgezählt.
+3a:6.16	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	getrennt zu ahnden	מפיק bezeichnet die Ableitung aus dem zweiten Vorkommen von אחותו. Die Keritot-Liste nennt „teilen“.
+3a:6.20	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu ahnden	Der wiederaufgenommene Infinitiv gilt der Frau, die zugleich Schwester des Mannes und seiner Eltern ist. Die Keritot-Liste nennt „teilen“.
 3a:8.24	מְפַטֵּם	פטם	HVprmsa	-	s	wer die Mischung bereitet	Neben dem Salbenden als eigener Tatbestand aufgezählt.
 3a:9.5	לְמִיתְנָא	ל/תני	AR/Vqc	-	I	zu lehren	Die Keritot-Liste nennt „der Verstorbene“. Auf בעי folgt die Absicht, die beiden Zubereitungen gemeinsam zu lehren.
 3a:9.6	פִּיטּוּמִין	פיטום	HNcmpa	-	o	die beiden Zubereitungen	Gemeint sind Räucherwerk und Salböl.
@@ -85,6 +93,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 3b:9.25	בִּינְכֵיהוֹן	בינכא	ANcmpc/Sp3mp	-	R	in ihren jeweiligen Gruppen	Wiederaufnahme von אבינכיהון in der Gegenfrage. Die genaue Wortbildung ist unsicher.
 3b:21.7	הֲקָשַׁת	הקשה	HNcfsc	-	s	das Zusammenschlagen der	Die Arme sind die folgende Genitivergänzung. Gefragt ist die Einstufung als Handlung.
 3b:22.4	הֲקָשַׁת	הקשה	HNcfsc	-	s	das Zusammenschlagen der	Die Arme sind die folgende Genitivergänzung. Gefragt ist die Einstufung als Handlung.
+3b:22.25	וְנִיסֵּךְ	ו/נסך	HC/Vpp3ms	-	p	und er goss ein Trankopfer aus	Das Pielperfekt reiht sich zwischen Räucheropfer und Niederwerfung ein. Die Keritot-Liste nennt „Trankopfer“.
 3b:23.36	הֲקָשַׁת	הקשה	HNcfsc	-	s	das Zusammenschlagen der	Die Arme sind die folgende Genitivergänzung. Gefragt ist die Einstufung als Handlung.
 3b:24.6	הֲקָשַׁת	הקשה	HNcfsc	-	s	das Zusammenschlagen der	Die Arme sind die folgende Genitivergänzung. Gefragt ist die Einstufung als Handlung.
 3b:28.21	דִּבְלָאו	ד/ב/לאו	ATr/R/Ncmsa	-	a	der unter ein Verbot fällt	Im Gegensatz zu dem zuvor genannten schwereren Fall.
@@ -93,6 +102,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 4a:1.1	שְׂפָתָיו	שפה	HNcfpc/Sp3ms	-	g	seiner Lippen	Die Frage setzt die am Segmentübergang getrennte Verbindung עקימת שפתיו fort.
 4a:1.2	נֶהֱוֵי	הוי	AVqi3ms	-	K	soll gelten als	מעשה ist das Prädikatsnomen.
 4a:5.12	דִּמְיַיתְּרִי	ד/יתר	ATr/VPrmpa	-	p	weil Schriftstellen übrig bleiben	קראי ist das nachgestellte Subjekt.
+4a:7.24	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu ahnden	Die ausdrückliche Nennung von Schaf und Ziege begründet die Unterscheidung nach Tierarten. Die Keritot-Liste nennt „teilen“.
 4a:12.1	וְכִדְתָנָא	ו/כ/ד/תני	AC/R/Tr/Vqp3ms	-	v	und wie er lehrte	-
 4a:22.1	דְּ״כׇל	ד/כל	ATr/Ncmsc	-	q	von „alles“	Anfang des zitierten Verbots über Fett.
 4a:22.7	דְּ״חֻקַּת	ד/חוקה	ATr/Ncfsc	-	q	von „Satzung“	Erstes Wort der zitierten Verbindung חקת עולם.
@@ -110,8 +120,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 4b:15.9	לִיתְמְעִיט	מעט	AVPi3ms	-	p	soll es ausgenommen sein	-
 4b:15.10	מִזָּרוּת	מן/זרות	HR/Ncfsa	-	b	vom Verbot für Nichtpriester	-
 4b:29.19	דִּמְיַיתְּרִי	ד/יתר	ATr/VPrmpa	-	p	weil Schriftstellen übrig bleiben	קראי ist das nachgestellte Subjekt.
+4b:30.28	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu ahnden	Die wiederholte Aufzählung trennt die Verbote für den Zehnten von Getreide, Wein und Öl. Die Keritot-Liste nennt „teilen“.
+5a:6.13	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	hat sich verändert	לא verneint die Veränderung des frischen Korns gegenüber seinem ursprünglichen Zustand. Die Form ist Nitpael. Die Keritot-Liste nennt „hat sich geändert“.
 5a:7.13	דְּאִיתַנְהוֹן	ד/אית	ATr/T/Sp3mp	-	p	die vorhanden sind	-
 5a:7.14	בְּעֵינֵיהוֹן	ב/עין	AR/Ncmpc/Sp3mp	-	d	in ihrer ursprünglichen Gestalt	Die Körner sind anders als beim Brot noch als solche erkennbar.
+5a:8.28	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	hat sich verändert	Die unveränderte Beschaffenheit des Korns wird erneut als Einwand angeführt. Das Brot dient als Gegenbeispiel. Die Keritot-Liste nennt „hat sich geändert“.
 5a:9.6	אַכּוּלְּהוֹן	על/כל	AR/Ncmsc/Sp3mp	-	b	für sie alle	-
 5a:12.3	סִימַאי	סימאי	HNp	-	S	Simai	-
 5a:20.14	בְּמַתְכּוּנְתָּהּ״	ב/מתכונת	HR/Ncfsc/Sp3fs	-	q	in ihrem Mischungsverhältnis	Das Suffix bezieht sich auf das Räucherwerk.
@@ -168,11 +181,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 6b:1.3	מוֹתַר	מותר	HNcmsc	-	Thema	der Rest des	-
 6b:2.11	בְּמַתְכּוּנְתָּהּ	ב/מתכונת	HR/Ncfsc/Sp3fs	-	d	in ihrem Mischungsverhältnis	-
 6b:3.19	דְּעָבְדַהּ	ד/עבד	ATr/Vqp3ms/Sp3fs	-	p	dass er es herstellte	Das Suffix bezeichnet das Räucherwerk.
+6b:4.27	הָדֵק	דקק	HVhv2ms	-	p	zerstoße fein	Der Zuruf beim Zerstoßen des Räucherwerks wiederholt den Hifilimperativ in umgekehrter Wortfolge. Die Keritot-Liste nennt „ganz fein“.
 6b:5.2	מָנִין	מנה	HNcmpa	-	s	Minen	Gewichtsangabe für die überschüssige Menge.
+6b:6.11	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	Das Suffix in מסייע ליה weist auf Rabbi Jochanan voraus. Die Keritot-Liste nennt „ihm“.
 6b:7.6	סַמְמָנִין	סממן	HNcmpa	-	s	Gewürzstoffe	-
 6b:10.9	מִ״קַּח	מן/לקח	HR/Vqv2ms	-	q	aus „nimm“	-
 6b:11.3	בָּתְרָאֵי	בתרא	AAampa	-	a	die letztgenannten	Bezieht sich auf die zweite Nennung von סמים.
 6b:12.8	שְׁחֵלֶת	שחלת	HNcfsa	-	q	Räucherklaue	-
+6b:13.16	לָדוּן	ל/דון	HR/Vqc	-	I	zu urteilen	עליך bezeichnet die Verpflichtung. Der folgende Infinitiv betrifft die Auslegung nach der ersten oder letzten Formulierung. Die Keritot-Liste nennt „entscheide“.
 6b:14.25	בָּתְרָאֵי	בתרא	AAampa	-	a	die letztgenannten	Bezieht sich auf die zweite Nennung von סמים.
 6b:15.17	מִשְּׁחֵלֶת	מן/שחלת	HR/Ncfsa	-	b	aus der Räucherklaue	-
 6b:15.18	וְלֵילְפִי	ו/ילף	AC/Vqi3mp	-	p	und sie sollen ableiten	-
@@ -213,7 +229,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 8a:3.19	קְרָאֵי	קרא	ANcmpa	-	s	Schriftstellen	Subjekt von מייתרי.
 8a:10.28	דְּמִצְטַרְפָא	ד/צרף	ATr/VPrfsa	-	p	dass sie hinzugerechnet wird	-
 8a:10.32	תִּצְטְרֵף	צרף	AVPi3fs	-	p	sie werde hinzugerechnet	-
+8a:12.3	נִטְמָא	טמא	HVNp3ms	-	p	er wurde unrein	נִטְמָא ist als Nifal punktiert. Die Zeitangaben unterscheiden Tag und Nacht. Die Keritot-Liste nennt „wurde unrein“.
 8a:14.20	תִּצְטְרֵף	צרף	AVPi3fs	-	p	sie werde hinzugerechnet	-
+8b:11.7	נִתְּקוֹ	נתק	HVpp3ms/Sp3ms	-	p	er löste ihn heraus	הכתוב ist Subjekt. Das Suffix bezieht sich auf איש. Der verdoppelte mittlere Radikal in נִתְּקוֹ spricht für Piel. Die Keritot-Liste nennt „löste es heraus“.
 8b:12.2	נַמְנִינְהוּ	מנה	AVqi1cp/Sp3mp	-	p	zählen wir sie	בתרין gibt an, wie viele Fälle unterschieden werden sollen.
 8b:13.19	דְּמִישְׁ	ד/שרי	ATr/Virmsa	-	p	der zugelassen wird	Gesamtform דמיש[ת]רי mit den folgenden beiden Wortteilen. Das Essen vom Heiligen folgt als Infinitiv.
 8b:13.20	תְּ	שרי	AT	-	F	Einschub in דמישתרי	Die Keritot-Liste nennt ein eingeklammertes Taw. Es gehört zum Itpeel der Gesamtform.
@@ -229,6 +247,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 9a:29.5	טִירְנָאָה	טירנאה	ANp	-	N	aus Tirna	Beiname Chaninas. Die Ortsidentifikation ist unsicher.
 9a:30.3	מֵחֲמִשָּׁ	מן/חמש	HR/Acmsa	-	z	von fünf	Der Endbuchstabe von מחמשה steht separat in eckigen Klammern.
 9a:30.4	ה	חמש	HT	-	F	Schluss von מחמשה	Die Keritot-Liste nennt ein Merkzeichen. Hier ergänzt ה das Zahlwort.
+9a:31.13	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu ahnden	על כל אשה ואשה verlangt die gesonderte Wertung für jede Frau. Die Keritot-Liste nennt „teilen“.
+9b:1.3	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu ahnden	Hier gilt die Einzelwertung für jede Sklavin. ל steht vor dem Pielinfinitiv. Die Keritot-Liste nennt „teilen“.
 9b:3.16	וּמַשְׁכַּחַת	ו/שכח	AC/Varmsa	2ms	p	und du findest	Mit לה und כגון wird ein möglicher Fall konstruiert.
 9b:5.10	שֶׁרְאוּיָיה	ש/ראה	HTr/Vqsfsa	-	a	die geeignet ist	Bezogen auf שעה, die Zeit, in der ein Opfer dargebracht werden könnte. Vergleichsangabe aus Maʾagarim 30111 mit ראי HVqs.
 9b:10.9	לְקִנּוּיִין	ל/קינוי	HR/Ncmpa	-	b	für Eifersuchtswarnungen	-
@@ -302,7 +322,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 13b:2.5	מְעַיֵּין	מעיין	HNcmsa	-	y	eine Quelle	Die Wiederaufnahme לאו מעיין הוא klärt das ungewöhnlich punktierte מעיין. Vergleichsangabe aus Maʾagarim 18223 mit מעין HNcmpa.
 13b:2.9	נְטַמֵּא	טמא	AVpi3ms	-	p	es soll verunreinigen	Subjekt ist die Milch.
 13b:4.16	קָרִיבָא	קריב	AAafsa	-	y	zugeneigt	Bezogen auf דעתיה des Säuglings.
+13b:7.8	לְשַׁכֵּר	ל/שכר	HR/Vpc	-	I	um zu berauschen	כדי mit Infinitiv gibt die zum Rausch ausreichende Menge an. Die Keritot-Liste nennt „macht betrunken“.
+13b:7.11	לְשַׁכֵּר	ל/שכר	HR/Vpc	-	I	um zu berauschen	וכמה fragt nach dem zuvor genannten Mindestmaß für die berauschende Wirkung. Die Keritot-Liste nennt „macht betrunken“.
 13b:13.23	אֲחוֹתַאי	אחותאי	ANp	-	N	Achotai	-
+13b:14.9	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Mann kommt wegen des Gelübdes zu Rav Aschi. Das Suffix an קמי weist auf ihn voraus.
 13b:16.11	חֲרָמִין	חרם	HNcmpa	-	u	dem Heiligtum Verfallenes	Gegenstände eines Cherem in der Aufzählung neben הקדשות.
 13b:16.12	וְהֶקְדֵּשׁוֹת	ו/הקדש	HC/Ncmpa	-	u	und Weihgaben	Weiteres Glied der Aufzählung neben חרמין.
 13b:20.22	וְנֹיקֵם	ו/קום	AC/Vai3ms	-	p	und er soll aufstellen	Gemeint ist das Bestellen eines Sprechers. Die Punktierung וניקם ist ungewöhnlich.
@@ -336,11 +359,21 @@ ref	word	lemma	morph	subject	role	gloss	note
 15b:19.11	אחד	אחד	HAcmsa	-	a	einem	Bestimmt זבח in der Klammerlesart näher.
 15b:22.3	בַּחֲמִשָּׁ	ב/חמש	HR/Acmsa	-	z	bei fünf	Das letzte ה steht separat in eckigen Klammern.
 15b:22.4	ה	חמש	HT	-	F	Schluss von בחמשה	Das ergänzte ה vervollständigt das Zahlwort.
+16a:17.15	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu zählen	Die Tage zwischen den Sabbaten gelten hier als Kenntnis, durch die mehrere Opferpflichten entstehen. Die Keritot-Liste nennt „teilen“.
 16a:19.9	דִּכְגוּפִין	ד/כ/גוף	ATr/R/Ncmpa	-	Vergleich	dass wie einzelne Körper	Die Analogie mit getrennten Körpern betrifft die Zählung der Tatbestände.
+16a:19.23	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu zählen	אי und אי לא rahmen die Frage ein, ob die Tage dazwischen eine Trennung der Fälle bewirken. Die Keritot-Liste nennt „teilen“.
+16b:1.12	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu zählen	Der Infinitiv bezeichnet die Wirkung der Kenntnis zwischen den Sabbaten auf die Zahl der Opfer. Die Keritot-Liste nennt „teilen“.
+16b:7.18	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu zählen	ידיעה לחלק meint eine Kenntnis, die für die gesonderte Berechnung der Opfer ausreicht. Die Keritot-Liste nennt „teilen“.
 16b:8.12	דִּכְגוּפִין	ד/כ/גוף	ATr/R/Ncmpa	-	Vergleich	dass wie einzelne Körper	Die Analogie mit getrennten Körpern betrifft die Zählung der Tatbestände.
+16b:9.31	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu zählen	מי und או לא stellen die trennende Wirkung der dazwischenliegenden Tage zur Frage. Die Keritot-Liste nennt „teilen“.
+16b:10.7	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu zählen	וקביל מיניה berichtet die Annahme der Auskunft. Die Tage dazwischen begründen gesonderte Opferpflichten. Die Keritot-Liste nennt „teilen“.
 16b:10.12	וַלְדֵי	ולד	HNcmpc	-	s	Ableitungen der	Im Gegensatz zu den Hauptarbeiten.
 16b:11.13	דִּכְגוּפִין	ד/כ/גוף	ATr/R/Ncmpa	-	Vergleich	dass wie einzelne Körper	Die Analogie mit getrennten Körpern betrifft die Zählung der Tatbestände.
+16b:12.7	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu zählen	וקביל מיניה berichtet die Annahme der Auskunft. Die Tage dazwischen begründen gesonderte Opferpflichten. Die Keritot-Liste nennt „teilen“.
 17a:4.2	הָדְתַנְיָא	הא/ד/תני	ATm/Tr/Vqsfsa	-	q	das, was gelehrt wurde	-
+17a:13.16	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu zählen	Die Frage nach der trennenden Wirkung der Tage dazwischen wird vor היינו דקאמר ליה wiederholt. Die Keritot-Liste nennt „teilen“.
+17a:16.16	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu zählen	Rav Chisdas Deutung bezieht die Frage auf die versehentliche Verletzung der Sabbatruhe. Die Keritot-Liste nennt „teilen“.
+17a:16.25	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu zählen	Die Gegenfrage prüft, ob die Regel über die Tage dazwischen auch auf die Menstruierende zutrifft. Die Keritot-Liste nennt „teilen“.
 17a:21.2	לֹיה	ל	AR/Sp3ms	-	i	ihm	Ungewöhnliche Punktierung לֹיה in der Antwortformel אמר ליה.
 17b:19.3	אֹתְיוֹם	אתיום	HD	-	D	unmittelbar danach	Zeitangabe zum Auffinden der Blutspur. Griechisches Lehnwort, vgl. Jastrow unter אותיום. Vergleichsangabe aus Maʾagarim 926 mit אותיוס HNcmsa.
 17b:21.12	אִיסּוּרָן	איסור	HNcmsc/Sp3fp	-	o	ihren Verbotsstatus	Die beiden Stücke sind der Bezug des Suffixes. Vergleichsangabe aus Maʾagarim 307875 mit אסור HNcmsa.
@@ -349,18 +382,24 @@ ref	word	lemma	morph	subject	role	gloss	note
 18a:2.5	אֹתְיוֹם	אתיום	HD	-	D	unmittelbar danach	Zeitangabe zum Auffinden der Blutspur. Griechisches Lehnwort, vgl. Jastrow unter אותיום.
 18a:5.6	לְשֶׁאִי	ל/ש/אי	HR/Tr/Tn	-	b	und dem Fall, dass es nicht	Zweites Glied nach בין. אי אפשר bezeichnet die Unmöglichkeit der Klärung.
 18a:9.11	אֹתְיוֹם	אתיום	HD	-	D	unmittelbar danach	Zeitangabe zum Auffinden der Blutspur. Griechisches Lehnwort, vgl. Jastrow unter אותיום.
+18b:4.5	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	רבי ist nachgestelltes Subjekt. Es folgt der Lehrsatz über die Folgen einer unsicheren Erkenntnis für die Zahl der Sündopfer.
 18b:8.7	וּלְדִידָךְ	ו/ל/דיד	AC/R/R/Sp2ms	-	b	und deiner Ansicht nach	-
 18b:9.5	אַכְלִינּוּן	אכל	AVqp3ms/Sp3mp	-	p	er hat sie gegessen	Ein gemeinsames Vergessen für beide Fälle.
 18b:11.22	תְּרָדָא	תרדא	ANcmsd	-	t	du Tor	Anrede vor dem Verweis auf die Baraita. Vgl. Jastrow zu תרדא II.
 18b:12.26	דְּמִתְיְידַע	ד/ידע	ATr/Virmsa	-	p	dass es bekannt wird	ליה bezeichnet denjenigen, der vom Vergehen erfährt.
 18b:15.18	וּמִדְּסֵיפָא	ו/מן/ד/סיפא	AC/R/Tr/Ncfsd	-	b	und daraus, dass der Schlussteil	-
 18b:17.4	מַעַל״	מעל	HNcmsa	-	q	eine Veruntreuung	Nomen nach תמעול im wiederholenden Ausdruck.
+18b:20.6	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	רבי ist nachgestelltes Subjekt. Es folgt der Lehrsatz über die Folgen einer unsicheren Erkenntnis für die Zahl der Sündopfer.
+18b:24.14	וְהָלַךְ	ו/הלך	HC/Vqp3ms	-	p	und er ging	Nach dem Eintauchen geht er den zweiten Weg. Die Punktierung הָלַךְ entspricht Qal.
+19a:2.9	שֶׁהָלַךְ	ש/הלך	HTr/Vqp3ms	-	p	dass er ging	Der Nebensatz benennt das Gehen auf dem ersten Weg, das beim zweiten vergessen wurde. Die Punktierung entspricht Qal.
+19a:3.8	וְהָלַךְ	ו/הלך	HC/Vqp3ms	-	p	und er ging	Das Qalperfekt nimmt nach dem Reinigungsritus den Gang auf dem zweiten Weg wieder auf.
 19a:11.4	אֲמִינָא	אמר	AVqrmsa	1cs	p	ich könnte meinen	-
 19b:10.24	תֶחֱטָא	חטא	HVqi3fs	-	q	sie sündigt	Im Zitat wird נפש als Subjekt vorausgesetzt.
 19b:13.17	בָּהּ׳״	ב	HR/Sp3fs	-	q	bei ihr	Das Suffix im zitierten אשר חטא בה trägt die Einschränkung.
 20a:5.3	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor שֵׁמוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 20a:5.14	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier שמות. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
 20a:8.6	מַחְשַׁבְתֵּיהּ	מחשבתא	ANcfsc/Sp3ms	-	s	seine Absicht	-
+20b:2.11	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um getrennt zu ahnden	Die gesonderte Erwähnung des Feueranzündens begründet die Trennung der einzelnen Sabbatarbeiten. Die Keritot-Liste nennt „teilen“.
 20b:5.16	הָדְתַנְיָא	הא/ד/תני	ATm/Tr/Vqsfsa	-	q	das, was gelehrt wurde	-
 21a:13.5	מִדִּלְכֹל	מן/ד/ל/כל	AR/Tr/R/Ncmsc	-	b	daraus, dass für alle	-
 21a:23.22	וְצֵרְפָהּ	ו/צרף	HC/Vpp3ms/Sp3fs	-	p	und er fügte es hinzu	Das Suffix bezieht sich auf das Stück Aas.
@@ -375,6 +414,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 22a:2.34	בַּחֲלָבָן	ב/חלב	HR/Ncmsc/Sp3fp	-	b	bei ihrer Milch	Das nach ל stehende Qamaz gehört zur Form für Milch.
 22a:4.27	לה	ל	AR/Sp3fs	-	o	dies	In אמר לה רב ששת auf den vorgetragenen Satz bezogen. Der unpunktierte Text lässt auch eine Lesung als Empfängerangabe zu.
 22a:11.25	הַתַּמְצִית	ה/תמצית	HTd/Ncfsa	-	g	des Nachsickerns	דם התמצית bezeichnet das nach dem Blutstrom austretende Restblut.
+22a:12.4	הַמַּשְׁחִיר	ה/שחר	HTd/Vhrmsa	-	a	das dunkel wird	Das hebräische Hifilpartizip beschreibt die Farbe des Blutes im Unterschied zum ersten und letzten Blut. Die Keritot-Liste nennt „schwärzt“.
 22a:14.10	קִילּוּחַ	קילוח	HNcmsa	-	g	des Blutstroms	Vergleichsangabe aus Maʾagarim 309846 mit קלוח HNcmsa.
 22a:15.7	הִקִּיז	נקז	HVhp3ms	-	p	er ließ ab	Die Verbindung הקיז דם bezeichnet einen Aderlass. Maʾagarim 20867 und Jastrow unter נקז. Die Keritot-Liste nennt „ableiten“ als Formvorschlag.
 22a:15.8	דָּם	דם	HNcmsa	-	o	Blut	-
@@ -412,6 +452,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 24a:14.18	דִּבְדִידֵיהּ	ד/ב/דיד	ATr/R/R/Sp3ms	-	b	dass von ihm selbst	-
 24b:2.25	כְּאִי	כ/אי	HR/Tn	-	Vergleich	wie „ich will nicht“	אי אפשי ist als Äußerung zitiert. Die Verneinung gehört zu אפשי.
 24b:2.26	אֶפְשִׁי	אפש	HNcmsc/Sp1cs	-	F	ich will	Die Keritot-Liste gibt den Wunsch wieder. אי im vorangehenden כאי verneint ihn.
+24b:10.25	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	In מי ששנה זו לא שנה זו bezeichnet das zweite Verb mit לא die andere Lehre. Die Aussage unterscheidet zwei Lehrer.
+24b:12.27	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	In מי ששנה זו לא שנה זו bezeichnet das zweite Verb mit לא die andere Lehre. Die Aussage unterscheidet zwei Lehrer.
 25a:7.6	נִשְׁתְּמִיט	שמט	AVip3ms	-	p	er hätte beiläufig erwähnt	Mit לא wird das Fehlen auch nur eines solchen Lehrsatzes betont. Die Stammbestimmung ist unsicher.
 25a:7.8	דְּנַשְׁמְעִינַן	ד/שמע	ATr/Vai3ms/Sp1cp	-	p	der uns wissen ließe	-
 25a:7.9	עֶגְלָה	עגלה	HNcfsa	-	s	eine junge Kuh	Subjekt des angenommenen Lehrsatzes עגלה בשחיטה כשרה.
@@ -444,8 +486,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 26b:13.2	מִשֶּׁנִּמְלְקָה	מן/ש/מלק	HR/Tr/VNp3fs	-	D	nachdem die Melika vollzogen wurde	Bezogen auf das Vogelopfer.
 26b:20.9	דְּאַפְרֵישִׁנּוּ	ד/פרש	ATr/Vap3ms/Sp3mp	-	p	die er bestimmt hatte	Das abschließende ן von דאפרישנו[ן] steht separat. Bezug sind zwei Sela.
 26b:20.10	ן	פרש	AT	-	F	Schluss von דאפרישנון	Letzter Buchstabe des Objektsuffixes für die beiden Sela.
+26b:21.19	יִקְרַב	קרב	HVqi3ms	-	p	er soll dargebracht werden	Das zwei Sela werte Tier wird als Schuldopfer bestimmt. יִקְרַב ist als Qal mit passiver Bedeutung punktiert. Die Keritot-Liste nennt „er kommt nahe“.
 27a:3.7	חוּמְשִׁין	חומש	HNcmpa	-	g	der Fünftelzuschläge	-
 27a:5.17	חוּמְשִׁין	חומש	HNcmpa	-	g	der Fünftelzuschläge	-
+27a:6.18	יִקְרַב	קרב	HVqi3ms	-	p	er soll dargebracht werden	Einer der beiden Widder dient als Schuldopfer. Die Punktierung entspricht Qal mit passivem Sinn. Die Keritot-Liste nennt „er kommt nahe“.
 27a:6.26	דָּמָיו	דמים	HNcmpc/Sp3ms	-	s	sein Erlös	Der Erlös des Gegenstandes wird weitergeleitet. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Keritot-Liste nennt „Blut“ als Formvorschlag.
 27a:10.10	אַחֲרִינֵא	אחרינא	AAampa	-	a	weitere	Die Zahl vier wird noch einmal hinzugerechnet. Form des Plurals unsicher.
 27a:17.11	דְּוָלָד	ד/ולד	ATr/Ncmsa	-	s	dass das Jungtier	-
@@ -475,6 +519,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 28a:2.8	מִינָה	מן	AR/Sp3fs	-	F	daraus	Schlussformel שמע מינה.
 28a:2.16	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Keritot-Liste nennt „Blut“ als Formvorschlag.
 28a:4.13	שֶׁתִּסְתָּאֵב	ש/סאב	HTr/Vti3fs	-	p	bis es einen Makel bekommt	-
+28a:5.6	יִקְרַב	קרב	HVqi3ms	-	p	es soll dargebracht werden	הוא עצמו bezeichnet das Tier, das selbst zum Pessachopfer wird. יִקְרַב ist als Qal punktiert. Die Keritot-Liste nennt „er kommt nahe“.
 28a:12.13	שֶׁיקִּדֵּשׁ	ש/קדש	HTr/Vpp3ms	-	p	wo er geheiligt hat	Das vorangestellte ש gehört zum Relativsatz. Parallel zu קידש השם. Das zusätzliche Jod der Vorlage ist auffällig.
 28a:12.14	הַגּוֹרָל	ה/גורל	HTd/Ncmsa	-	s	das Los	Die Keritot-Liste nennt das Los. Es ist Subjekt der Heiligung, parallel zu השם.
 28a:15.31	שֶׁיקִּדֵּשׁ	ש/קדש	HTr/Vpi3ms	-	p	dass er heiligen soll	Subjekt ist השם, die ausdrückliche Bestimmung.

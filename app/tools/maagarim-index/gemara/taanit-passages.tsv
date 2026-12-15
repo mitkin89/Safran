@@ -9,6 +9,17 @@ ref	word	lemma	morph	subject	role	gloss	note
 2b:16.11	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	von zwei	Zahlwort im Status constructus vor נִיסּוּכִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 3a:2.10	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	von zwei	שני zählt hier ניסוכין. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
 3b:4.2	הַגְּשָׁמִים	ה/גשם	HTd/Ncmpa	-	g	der Regenzeit	-
+5a:4.8	יוֹרֶה	יורה	HNcmsa	-	s	der Frühregen	Die Frage betrifft den ungewöhnlichen Termin im Nisan. Jastrow zu יורה führt für diese Stelle ein Substantiv an. Maʾagarim nennt ein Qal-Partizip. Die Taanit-Liste nennt „er soll entscheiden“.
+5a:4.10	יוֹרֶה	יורה	HNcmsa	-	s	der Frühregen	Der Regen wird dem Monat Marcheschwan zugeordnet. Jastrow führt יורה als Substantiv, Maʾagarim als Qal-Partizip. Die Taanit-Liste nennt „er soll entscheiden“.
+5a:4.14	יוֹרֶה	יורה	HNcmsa	-	s	der Frühregen	Der Regen wird dem Monat Marcheschwan zugeordnet. Jastrow führt יורה als Substantiv, Maʾagarim als Qal-Partizip. Die Taanit-Liste nennt „er soll entscheiden“.
+6a:2.3	יוֹרֶה״	יורה	HNcmsa	-	Thema	der Frühregen	Die Worterklärung verbindet den Namen des Regens mit מורה. Jastrow führt יורה als Substantiv, Maʾagarim als Qal-Partizip. Die Taanit-Liste nennt „er soll entscheiden“.
+6a:3.3	יוֹרֶה״	יורה	HNcmsa	-	Thema	der Frühregen	Die Gegenfrage erwägt eine Deutung des Regennamens anhand der Schäden an den Früchten. Jastrow führt יורה als Substantiv, Maʾagarim als Qal-Partizip. Die Taanit-Liste nennt „er soll entscheiden“.
+6a:3.21	יוֹרֶה	יורה	HNcmsa	-	s	der Frühregen	Der Segen des Frühregens wird mit dem des Spätregens verglichen. Jastrow führt יורה als Substantiv, Maʾagarim als Qal-Partizip. Die Taanit-Liste nennt „er soll entscheiden“.
+6a:3.40	יוֹרֶה	יורה	HNcmsa	-	s	der Frühregen	Der Segen des Frühregens wird mit dem des Spätregens verglichen. Jastrow führt יורה als Substantiv, Maʾagarim als Qal-Partizip. Die Taanit-Liste nennt „er soll entscheiden“.
+6a:7.8	אוֹמֵר	אמר	HVqrmsa	-	v	sagst	אתה gibt die angesprochene Person an. Es folgt die Aussage über den Frühregen.
+6a:7.9	יוֹרֶה	יורה	HNcmsa	-	s	der Frühregen	Der Regen wird dem Monat Marcheschwan zugeordnet. Jastrow führt יורה als Substantiv, Maʾagarim als Qal-Partizip. Die Taanit-Liste nennt „er soll entscheiden“.
+6a:8.3	יוֹרֶה	יורה	HNcmsa	-	s	der Frühregen	Der Regen wird dem Monat Marcheschwan zugeordnet. Jastrow führt יורה als Substantiv, Maʾagarim als Qal-Partizip. Die Taanit-Liste nennt „er soll entscheiden“.
+6a:8.12	יוֹרֶה	יורה	HNcmsa	-	s	der Frühregen	Die Weisen ordnen den Frühregen dem Kislew zu. Jastrow führt יורה als Substantiv, Maʾagarim als Qal-Partizip. Die Taanit-Liste nennt „er soll entscheiden“.
 7a:2.6	הַגְּשָׁמִים	ה/גשם	HTd/Ncmpa	-	g	des Regens	-
 7a:3.6	הַגְּשָׁמִים	ה/גשם	HTd/Ncmpa	-	g	des Regens	-
 7b:2.8	הַגְּשָׁמִים	ה/גשם	HTd/Ncmpa	-	g	des Regens	-
@@ -21,24 +32,31 @@ ref	word	lemma	morph	subject	role	gloss	note
 7b:8.8	הַגְּשָׁמִים	ה/גשם	HTd/Ncmpa	-	s	der Regen	Der hebräische Plural steht mit einem Prädikat im Plural. Im Deutschen ist der Kollektivsingular üblich.
 7b:10.5	הַגְּשָׁמִים	ה/גשם	HTd/Ncmpa	-	s	der Regen	Der hebräische Plural steht mit einem Prädikat im Plural. Im Deutschen ist der Kollektivsingular üblich.
 7b:12.5	הַגְּשָׁמִים	ה/גשם	HTd/Ncmpa	-	s	der Regen	Der hebräische Plural steht mit einem Prädikat im Plural. Im Deutschen ist der Kollektivsingular üblich.
+8a:3.33	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	ל bezeichnet das Ziel des Eintretens. Das Suffix an קמי weist auf Rawa voraus.
 8b:12.21	הַגְּשָׁמִים	ה/גשם	HTd/Ncmpa	-	g	des Regens	-
 8b:15.12	הַגְּשָׁמִים	ה/גשם	HTd/Ncmpa	-	g	des Regens	-
 8b:16.6	הַגְּשָׁמִים	ה/גשם	HTd/Ncmpa	-	g	des Regens	-
 8b:16.20	הַגְּשָׁמִים	ה/גשם	HTd/Ncmpa	-	s	der Regen	Der hebräische Plural steht mit einem Prädikat im Plural. Im Deutschen ist der Kollektivsingular üblich.
+9a:2.23	עַשֵּׂר	עשר	HVpv2ms	-	p	gib den Zehnten	Die Auslegung des Schriftworts macht aus dem absoluten Infinitiv eine Aufforderung. שתתעשר spielt auf den erhofften Reichtum an. Die Taanit-Liste nennt „unbedingt verzehnten“.
 9b:12.25	הַגְּשָׁמִים	ה/גשם	HTd/Ncmpa	-	g	des Regens	-
 12b:4.5	מְ	סיים	AVprmpa	-	U	Partizippräfix	Die Vorlage trennt hier die Wortform מסיימי. Die Analyse bezieht sich auf die zusammengehörigen Teile.
 12b:4.6	סָיְימִי	סיים	AVprmpa	-	p	sie ziehen an	Die Vorlage trennt hier die Wortform מסיימי. Die Analyse bezieht sich auf die zusammengehörigen Teile.
 16a:5.20	תֵּיבָה	תיבה	HNcfsa	-	g	des Toraschreins	-
 16a:5.51	תֵּיבָה	תיבה	HNcfsa	-	g	des Toraschreins	-
+18b:7.29	וְנִצְּחוּם	ו/נצח	HC/Vpp3cp/Sp3mp	-	p	und sie besiegten sie	Das Verb steht im Plural für die Hasmonäer. Das Suffix bezeichnet ihre Gegner. Das verdoppelte צ spricht für Piel, Maʾagarim nennt Qal. Die Taanit-Liste nennt „und besiegten sie“.
+19b:13.8	שֶׁנָּתַן	ש/נתן	HTr/Vqp3ms	-	a	dem er gab	רבו ist Subjekt und פרנסתו das Objekt. Der Herr gab dem Knecht seinen Unterhalt in kleinen Portionen. Die Punktierung und der Satzbau sprechen für Qal, Maʾagarim nennt Nifal.
 20a:3.19	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Nakdimon verlangt den Gegenwert des überschüssigen Wassers. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Taanit-Liste nennt „Blut“ als Formvorschlag.
+20a:14.38	וּבָא	ו/בוא	HC/Vqrmsa	-	p	und es schwingt zurück	הולך ובא beschreibt das Hin und Her des Schilfrohrs im Wind. Beide Verben stehen als Partizipien nebeneinander.
 23a:8.49	הַגְּשָׁמִים	ה/גשם	HTd/Ncmpa	-	s	der Regen	Der hebräische Plural steht mit einem Prädikat im Plural. Im Deutschen ist der Kollektivsingular üblich.
 23a:16.44	לַחֲמָרְ	ל/חמרתא	AR/Ncfsc	-	o	seine Eselin (Wortanfang)	Die Vorlage trennt hier die Wortform לחמרתיה. Die Analyse bezieht sich auf die zusammengehörigen Teile.
 23a:16.45	תֵּ	חמרתא	ANcfsc	-	U	Fortsetzung von „Eselin“	Die Vorlage trennt hier die Wortform לחמרתיה. Die Analyse bezieht sich auf die zusammengehörigen Teile.
 23a:16.46	יהּ	הוא	APp3ms	-	U	sein (Suffix)	Die Vorlage trennt hier die Wortform לחמרתיה. Die Analyse bezieht sich auf die zusammengehörigen Teile.
+23b:15.14	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Beim Kommen vor einen Gelehrten gibt ל die Richtung an. Das Suffix an קמי weist auf den folgenden Namen voraus.
 25b:6.6	הַגְּשָׁמִים	ה/גשם	HTd/Ncmpa	-	s	der Regen	Der hebräische Plural steht mit einem Prädikat im Plural. Im Deutschen ist der Kollektivsingular üblich.
 29a:1.3	לְ	ל	AR	-	r	zu	Die Vorlage trennt hier die Wortform לאחרובי. Die Analyse bezieht sich auf die zusammengehörigen Teile.
 29a:1.4	אַ	חרב	AVac	-	U	Infinitivpräfix	Die Vorlage trennt hier die Wortform לאחרובי. Die Analyse bezieht sich auf die zusammengehörigen Teile.
 29a:1.5	חְרוֹבֵי	חרב	AVac	-	I	zerstören	Die Vorlage trennt hier die Wortform לאחרובי. Die Analyse bezieht sich auf die zusammengehörigen Teile.
+30b:8.21	בֵּיהּ	ב	AR/Sp3ms	-	D	an ihm	Das Suffix an ב verweist auf den Versöhnungstag, an dem Vergebung gewährt wird. Die Taanit-Liste nennt „in ihm“.
 31a:9.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
 31a:9.2	עוּלָּא	עולא	ANp	-	S	Ulla	-
 31a:9.3	בִּירָאָה	ביראה	ANp	-	N	Biraa	-

@@ -88,6 +88,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 4a:5.21	מְעוּשֶּׂרֶת	עשר	HVPrfsa	-	p	sie ist verzehntet	Die zweite Aussage über den zweiten Korb steht unter אינה.
 4a:6.8	מְעוּשֶּׂרֶת	עשר	HVPrfsa	-	p	sie ist verzehntet	Die zweite Aussage über den zweiten Korb steht unter אינה.
 4a:6.11	מְעוּשֶּׂרֶת	עשר	HVPrfsa	-	p	sie ist verzehntet	Die zweite Aussage über den zweiten Korb steht unter אינה.
+4a:6.16	קְרָא	קרא	HVqv2ms	-	p	bestimme	קרא את השם meint die ausdrückliche Bestimmung des Zehnten. Die Punktierung קְרָא legt einen Imperativ nahe. Als Ergebnis der Erklärung ist auch das im Vergleich belegte Perfekt „er hat bestimmt“ möglich.
 4a:7.13	שֶׁבַּחֲבֶירְתָּהּ	ש/ב/חברה	HTr/R/Ncfsc/Sp3fs	-	a	der im anderen Korb ist	Vergleichsangabe aus Maʾagarim 9839 mit חבר HVq.
 4b:2.3	מֵימֵר	מור	HVhrmsa	-	Thema	derjenige, der austauscht	Bezeichnet den Handelnden beim Austausch des Opfertiers. Die auffällige Form מימר ist aus dem Kontrast mit המיר erschlossen.
 4b:5.2	מֵימֵר	מור	HVhrmsa	-	Thema	derjenige, der austauscht	Bezeichnet den Handelnden beim Austausch des Opfertiers. Die auffällige Form מימר ist aus dem Kontrast mit המיר erschlossen.
@@ -149,14 +150,18 @@ ref	word	lemma	morph	subject	role	gloss	note
 9a:7.5	יַיתּוֹרֵי	יתר	AVpc	-	I	überzählig zu sein	Der Infinitiv hebt das folgende מייתרי hervor.
 9a:7.6	מְיַיתְּרִי	יתר	AVprmpa	-	p	sie sind überzählig	Beide Nennungen von טוב sind gemeint.
 9a:11.11	דְּתִילְקֵי	ד/לקי	ATr/Vqi2ms	-	p	dass du Schläge erhältst	Gedachte Anrede an denjenigen, der die Tiere austauscht.
+9b:1.1	וְהוּמַם	ו/מום	HC/VHp3ms	-	p	und es bekam einen Makel	Das Opfer ist Subjekt der Hofalform. Die Übertragung seiner Weihe auf ein anderes Tier folgt erst danach. Die Temura-Liste nennt „Fehler“.
 9b:3.9	הוּמַם	מום	HVHp3ms	-	p	es bekam einen Makel	Die Form wird auch nach בלא als zitierte Fallbedingung aufgenommen.
+9b:5.19	וְהוּמַם	ו/מום	HC/VHp3ms	-	p	und es bekam einen Makel	Der Makel tritt nach der ersten Vertauschung des Schuldopfers auf. Die Frage gilt einer weiteren Vertauschung. Die Temura-Liste nennt „Fehler“.
 9b:7.13	הוּמַם	מום	HVHp3ms	-	p	es bekam einen Makel	Die Form wird auch nach בלא als zitierte Fallbedingung aufgenommen.
 9b:7.17	גּוּף	גוף	HNcmsa	-	s	Tier	גוף אחד אחר bezeichnet ein anderes Opfertier bei gleichbleibender Heiligkeit.
 9b:8.9	הוּמַם	מום	HVHp3ms	-	p	es bekam einen Makel	Die Form wird auch nach בלא als zitierte Fallbedingung aufgenommen.
 9b:9.5	גּוּף	גוף	HNcmsa	-	s	Tier	גוף אחד אחר bezeichnet ein anderes Opfertier bei gleichbleibender Heiligkeit.
 9b:10.28	דְּאוֹתוֹ	ד/את	ATr/To/Sp3ms	-	a	dass derselbe	אותו הגוף benennt die Identität des Tieres. Vergleichsangabe aus Maʾagarim 3305 mit את HNcmsa.
 9b:10.29	הַגּוּף	ה/גוף	HTd/Ncmsa	-	s	das Tier	אותו הגוף betont die Identität des Tieres.
+9b:13.8	וְהוּמַם	ו/מום	HC/VHp3ms	-	p	und es bekam einen Makel	Nach dem Auftreten des Makels kommt der Zuschlag eines Fünftels zur Sprache. Die Temura-Liste nennt „Fehler“.
 9b:15.11	הוּמַם	מום	HVHp3ms	-	p	es bekam einen Makel	Die Form wird auch nach בלא als zitierte Fallbedingung aufgenommen.
+9b:17.10	וְהוּמַם	ו/מום	HC/VHp3ms	-	p	und es bekam einen Makel	Diese Fassung nennt nach dem Makel die Auslösung und dann den Zuschlag. Die Temura-Liste nennt „Fehler“.
 9b:18.18	הוּמַם	מום	HVHp3ms	-	p	es bekam einen Makel	Die Form wird auch nach בלא als zitierte Fallbedingung aufgenommen.
 9b:18.20	גּוּף	גוף	HNcmsa	-	s	Tier	גוף אחד אחר bezeichnet ein anderes Opfertier bei gleichbleibender Heiligkeit.
 10a:2.5	גּוּף	גוף	HNcmsa	-	s	Tier	גוף אחד אחר bezeichnet ein anderes Opfertier bei gleichbleibender Heiligkeit.
@@ -202,6 +207,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 12b:4.20	חוֹנִי	חוני	HNp	-	N	Choni	-
 12b:4.25	פוסל	פסל	HVqrmsa	-	p	macht untauglich	Singular als Klammerlesart neben פוסלין.
 13a:15.21	בְּרָעוְגוֹ׳״	ב/רע/ו/גומר	HR/Aamsa/C/Ncmsa	-	q	gegen ein schlechtes und so weiter	Das Zitatende וגו׳ ist ohne Zwischenraum angehängt.
+13a:17.19	שֶׁבָּא	ש/בוא	HTr/Vqrmsa	-	p	das dargebracht wird	שבא בחובה kennzeichnet den Tierzehnten als Pflichtopfer. Die Aussage gilt allgemein.
+13a:17.31	שֶׁבָּא	ש/בוא	HTr/Vqrmsa	-	p	das dargebracht wird	Nach אף כל wird die Eigenschaft des Pflichtopfers auf die ganze Gruppe übertragen.
 13b:5.9	אִיגְּרוֹעֵי	גרע	AVic	-	I	geringer werden	Verstärkung des folgenden איגרע.
 13b:5.10	אִיגְּרַע	גרע	AVip3ms	-	p	wurde es geringer	-
 13b:6.20	חִידּוּשׁוֹ	חידוש	HNcmsc/Sp3ms	-	s	seine Besonderheit	-
@@ -311,7 +318,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 20a:6.16	דְּהָאִיכָּא	ד/הא/איכא	ATr/T/Ta	-	j	denn es gibt doch	-
 20a:7.9	דְּהָאִיכָּא	ד/הא/איכא	ATr/T/Ta	-	j	denn es gibt doch	-
 20a:8.6	דְּהָאִיכָּא	ד/הא/איכא	ATr/T/Ta	-	j	denn es gibt doch	-
+20a:15.6	יִקְרְבוּ	קרב	HVqi3mp	-	p	sie sollen dargebracht werden	זכרים ist das Subjekt. Die Punktierung יִקְרְבוּ spricht für Qal mit passivem Sinn. Der Vergleich setzt Nifal an. Die Temura-Liste nennt „wird dargebracht“.
+20a:16.14	יִקְרְבוּ	קרב	HVqi3mp	-	p	sie sollen dargebracht werden	Die Frage zitiert die Vorschrift über männliche Tiere als Brandopfer. Die vorliegende Punktierung entspricht Qal mit passivem Sinn. Die Temura-Liste nennt „wird dargebracht“.
 20a:16.18	מקרבן	קרב	AVirfpa	-	p	werden sie dargebracht	Unpunktierte Lesart neben קָרְבָן. Beide beziehen sich auf die weiblichen Tiere.
+20a:17.16	יִקְרְבוּ	קרב	HVqi3mp	-	p	sie sollen dargebracht werden	Aus der Darbringung der männlichen Tiere wird auf deren Weihe geschlossen. יִקְרְבוּ ist als Qal punktiert. Die Temura-Liste nennt „wird dargebracht“.
 20a:17.21	אַקְדְּשִׁינְהוּ	קדש	AVap3ms/Sp3mp	-	p	er weihte sie	-
 20a:17.30	רְעִיָּיה	רעייה	HNcfsa	-	o	das Weiden	-
 20a:18.27	בְּמוּם	ב/מום	HR/Ncmsa	-	b	mit einem Makel	שלא במום bedeutet hier ohne vorherigen Makel.
@@ -381,6 +391,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 26b:10.5	דְּאִיתְּפוֹסֵי	ד/תפס	ATr/Vic	-	g	des Übertragens der Weihe	Zu לשון, im Gegensatz zur Auslösung.
 26b:11.7	דְּאִיתְּפוֹסֵי	ד/תפס	ATr/Vic	-	g	des Übertragens der Weihe	Zu לשון, im Gegensatz zur Auslösung.
 27a:4.12	וּמַשְׁכַּחַת	ו/שכח	AC/Varmsa	2ms	p	und du findest	-
+27a:16.4	יֹצֵא	יצא	HVqrmsa	-	p	es wird profan	יֹצֵא ist als Partizip punktiert. יצא לחולין bezeichnet das Ausscheiden aus dem geweihten Bestand. Die Temura-Liste nennt „er erfüllte seine Pflicht“.
 27a:16.10	דָּמִים	דמים	HNcmpa	-	o	einen Wertausgleich	לעשות דמים betrifft den Ausgleich des Wertunterschieds bei der Auslösung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
 27a:16.18	דָּמִים	דמים	HNcmpa	-	o	einen Wertausgleich	לעשות דמים betrifft den Ausgleich des Wertunterschieds bei der Auslösung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
 27a:17.13	דָּמִים	דמים	HNcmpa	-	o	einen Wertausgleich	לעשות דמים betrifft den Ausgleich des Wertunterschieds bei der Auslösung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Temura-Liste nennt „Blut“ als Formvorschlag.
@@ -425,6 +436,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 29b:3.6	מִקַּנְיָה	קני	AVirfsa	-	p	sie wird erworben	Variante neben ניקני. Es geht um den Zeitpunkt des Eigentumsübergangs. Genus unsicher.
 29b:15.25	לְהַפְקָעָתָהּ	ל/הפקעה	HR/Ncfsc/Sp3fs	-	b	für ihre Freistellung	Der genaue rechtliche Bezug des Ausdrucks ist unsicher.
 29b:16.13	נִיתַּן	נתן	HVNp3ms	-	q	wurde gegeben	-
+29b:23.3	לַן	ל	AR/Sp1cp	-	i	uns	קמשמע לן führt die Folgerung ein. Das Personalsuffix gehört unmittelbar zu ל. Die Temura-Liste nennt „uns“.
 29b:24.22	הֵא	הא	HTj	-	j	hier hast du	Die Temura-Liste nennt den Buchstaben He. הֵא לִךָ ist hier eine Übergabeformel.
 29b:24.23	לִךָ״	ל	HR/Sp2ms	-	i	für dich	Im Zitat הא לך. Die Punktierung und der Bezug auf die angesprochene Frau passen nicht eindeutig zusammen.
 30a:2.11	נִיתַּסְרוּ	אסר	AVii3mp	-	p	sie sollen verboten werden	Durch לא verneint.
@@ -447,6 +459,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 30b:11.27	אַסְפּוֹרַק	אספורק	ANp	-	R	Asporak	-
 30b:14.18	הָרִיקּוּעִין	ה/ריקוע	HTd/Ncmpa	-	o	die Metallbeschläge	-
 30b:15.22	רִיקּוּעִין	ריקוע	HNcmpa	-	o	Metallbeschläge	-
+30b:17.35	הַנָּדוּר	ה/נדר	HTd/Vqsmsa	-	o	das bereits durch Gelübde Geweihte	את markiert das Objekt zu להוציא. Die Punktierung הַנָּדוּר spricht für ein passives Qalpartizip. Die Temura-Liste nennt „geloben“.
 30b:18.9	אֲמִינָא	אמר	AVqrmsa	1cs	p	ich könnte meinen	-
 30b:26.30	וְהִשְׁתַּנּוּ	ו/שנה	HC/Vtp3cp	-	p	und sie haben sich verändert	Die Verbindung mit הואיל begründet die Erlaubnis. Vergleichsangabe aus Maʾagarim 33358 mit ו/שני HC/Vtp3cp.
 30b:27.17	וְהִשְׁתַּנּוּ	ו/שנה	HC/Vtp3cp	-	p	und sie haben sich verändert	Die Verbindung mit הואיל begründet die Erlaubnis.
@@ -466,6 +479,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 32a:4.3	שֶׁהִתְפִּיסָן	ש/תפס	HTr/Vhp3ms/Sp3fp	-	a	die er zusätzlich weihte	Das Suffix ן greift die zuvor genannten Weihgaben auf. Vergleichsangabe aus Maʾagarim 35164 mit ש/תפס HTr/Vhp3ms.
 32a:5.4	שֶׁהִתְפִּיס	ש/תפס	HTr/Vhp3ms	-	a	die er zusätzlich weihte	-
 32a:6.11	שֶׁהִתְפִּיסָן	ש/תפס	HTr/Vhp3ms/Sp3fp	-	a	die er zusätzlich weihte	Das Suffix ן greift die zuvor genannten Weihgaben auf. Vergleichsangabe aus Maʾagarim 35164 mit ש/תפס HTr/Vhp3ms.
+32a:7.6	בֵּיהּ	ב	AR/Sp3ms	-	b	bei ihm	דאית ביה תרתי bezeichnet einen Fall, bei dem zwei Merkmale vorliegen. Das Suffix gehört zu ב. Die Temura-Liste nennt „in ihm“.
 32a:9.20	חֶרְמֵי	חרם	HNcmpc	-	q	Bannweihen	Varianten חרמי und חרם nach בלשון. Anschluss der Pluralform unsicher.
 32a:10.14	חֶרְמֵי	חרם	HNcmpc	-	o	Bannweihen für die	-
 32a:12.15	עִיכּוּב	עיכוב	HNcmsa	-	s	Verzögerung	-

@@ -308,6 +308,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 10b:7.5	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
 11a:2.14	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
 11a:3.4	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
+11a:13.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Beim Kommen vor einen Gelehrten gibt ל die Richtung an. Das Suffix an קמי weist auf den folgenden Namen voraus.
 11b:8.9	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
 11b:10.15	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
 11b:10.23	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
@@ -326,6 +327,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 13b:11.22	לִסְכָךְ	ל/סכך	HR/Ncmsa	-	b	für die Bedachung	-
 14b:15.28	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Laubhütte	-
 14b:15.33	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Laubhütte	-
+16a:1.1	מִטָּה	מטה	HNcfsa	-	s	ein Bett	Subjekt der beiden femininen Formen מטמאת und מטהרת.
+16a:1.2	מְטַמֵּאת	טמא	HVtrfsa	-	p	es wird unrein	Nach Maʾagarim als Hitpael gelesen. Jastrow zu חבילה belegt מיטמאת für das zusammengefügte Bett. Die Punktierung מְטַמֵּאת legt Piel nahe. Die Sukka-Liste nennt „macht unrein“.
+16a:1.4	וּמְטַהֶרֶת	ו/טהר	HC/Vtrfsa	-	p	und es wird rein	Das Bett erlangt als Ganzes seine Reinheit zurück. Wie bei מטמאת folgt die Lesung dem Hitpael bei Maʾagarim. Die Punktierung legt Piel nahe. Die Sukka-Liste nennt „und macht rein“.
 16b:5.16	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
 16b:9.10	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
 16b:9.12	דּוֹפֶן	דופן	HNcfsa	-	B	Wand	-
@@ -399,6 +403,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 27b:11.4	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	g	der Laubhütte	-
 27b:12.9	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	R	von einer Laubhütte	-
 27b:12.10	לְסוּכָּה	ל/סוכה	HR/Ncfsa	-	R	zur anderen Laubhütte	מסוכה לסוכה beschreibt den Wechsel von einer Hütte in die andere.
+28b:6.17	שֶׁנִּפְנֶה	ש/פנה	HTr/VNrmsa	-	a	das seine Notdurft verrichtet	Ob die Mutter das Kind danach noch säubert, ist das Kriterium. נִפְנֶה mit Segol ist ein Nifal-Partizip. Die Sukka-Liste nennt „der seine Notdurft verrichtete“.
 28b:9.9	סוּכָּתוֹ	סוכה	HNcfsc/Sp3ms	-	o	seine Hütte	Das Suffix an סוכתו bezeichnet den Besitzer der Hütte.
 28b:9.19	לַסּוּכָּה	ל/ה/סוכה	HR/Td/Ncfsa	-	R	in die Hütte	-
 28b:9.23	לַסּוּכָּה	ל/ה/סוכה	HR/Td/Ncfsa	-	R	in die Hütte	-
@@ -412,6 +417,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 29a:2.26	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	bei einer Laubhütte	-
 29a:5.5	בַּסּוּכָּה	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
 29a:5.19	הַסּוּכָּה	ה/סוכה	HTd/Ncfsa	-	B	der Laubhütte	-
+31a:8.4	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Beim Kommen vor einen Gelehrten gibt ל die Richtung an. Das Suffix an קמי weist auf den folgenden Namen voraus.
 31a:8.16	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	R	in einer Laubhütte	-
 33a:10.28	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
 33a:12.13	מִסּוּכָּה	מן/סוכה	HR/Ncfsa	-	b	aus der Regel zur Laubhütte	Die Präposition מן bezeichnet hier den Ausgangspunkt einer Ableitung.
@@ -445,6 +451,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 44a:5.6	עַרְבֵי	ערבה	HNcfpc	-	c	Weiden des	ערבי נחל in Lev 23,40 bezeichnet die Weiden des Bachs. ערבי steht im Status constructus Plural.
 44a:7.40	עֲרָבָה	ערבה	HNcfsa	-	Thema	Weidenritus	-
 44b:5.13	עֲרָבָה	ערבה	HNcfsa	-	o	einen Weidenzweig	-
+44b:5.31	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Enkel bringen die Weidenzweige vor Raw. Das Suffix an קמי weist auf seinen Namen voraus.
+44b:6.11	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rabbi Elasar ben Zadok, vor den der Mann tritt.
 45b:12.25	בְּסוּכָּה	ב/סוכה	HR/Ncfsa	-	b	hinsichtlich der Laubhütte	-
 46a:1.51	בַּסּוּכָּה״	ב/ה/סוכה	HR/Td/Ncfsa	-	R	in der Laubhütte	-
 46a:6.19	דִּמְ	דמ	AT	-	F	wenn sie …	Die drei Positionen ergeben zusammen דממשמשי. Die Schüler berühren die Gebetsriemen. Vermutlich liegt ein aramäisches Partizip im Plural zu משמש mit vorangestelltem ד vor. Die Teile haben keine eigene Flexion.

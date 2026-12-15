@@ -64,11 +64,18 @@ ref	word	lemma	morph	subject	role	gloss	note
 3a:1.17	אִיסּוּרָא	איסור	ANcmsd	-	g	des Verbots	-
 3a:1.18	מִדְּרָשָׁא	מן/דרש	AR/Ncmsd	-	y	aus der Auslegung	-
 4a:12.7	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	Zahlwort im Status constructus vor לָאוִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+6b:5.11	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um die Fälle zu unterscheiden	Nach Rabbi Natan bezeichnet der Infinitiv den Zweck der gesonderten Erwähnung. Die Jevamot-Liste nennt „teilen“.
 7b:2.21	דְּאִישְׁתְּרַא	ד/שרי	ATr/Vip3ms	-	p	dass es erlaubt wurde	Die Klammern der Ausgabe teilen דאשתרא[י] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Gemeint ist das Verbot der Ehe mit der Frau des Bruders.
 7b:2.22	י	שרי	AVip3ms	-	U	Wortende	Die Klammern der Ausgabe teilen דאשתרא[י] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Gemeint ist das Verbot der Ehe mit der Frau des Bruders.
+8b:5.7	נִתְגָּרְשָׁה	גרש	HVDp3fs	-	p	sie wurde geschieden	Die Scheidung ist Bedingung der erwogenen Erlaubnis. Das נ kennzeichnet Nitpael. Die Jevamot-Liste nennt „sie wurde geschieden“.
+11b:16.5	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	כאן שנה רבי leitet den von Rabbi überlieferten Lehrsatz ein. רבי ist das nachgestellte Subjekt.
+12a:3.21	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	כאן שנה רבי leitet den von Rabbi überlieferten Lehrsatz ein. רבי ist das nachgestellte Subjekt.
 12a:9.12	דַּעֲקַרְ	ד/עקר	ATr/Vqp3fs/Sp3mp	-	p	dass sie diese aufhob	Die Klammern der Ausgabe teilen דעקר[ת]ינהו auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Das Suffix greift dem Plural נישואין für die Ehe voraus.
 12a:9.13	תִּ	עקר	AVqp3fs	-	U	feminine Endung	Die Klammern der Ausgabe teilen דעקר[ת]ינהו auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Das Suffix greift dem Plural נישואין für die Ehe voraus.
 12a:9.14	ינְהוּ	הם	APp3mp	-	U	sie (Objektsuffix)	Die Klammern der Ausgabe teilen דעקר[ת]ינהו auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Das Suffix greift dem Plural נישואין für die Ehe voraus.
+13b:15.15	נִתְיַיבְּמוּ	יבם	HVDp3cp	-	q	sie gingen die Schwagerehe ein	תנא נמי zitiert die Form parallel zu חלצו. Das נ kennzeichnet Nitpael. Die Jevamot-Liste nennt „sie gingen die Schwagerehe ein“.
+15a:1.11	שֶׁנִּטְרְפָה	ש/טרף	HTr/VNp3fs	-	p	dass die Zeitumstände sich verwirrten	השעה ist das nachgestellte Subjekt. Das Verb bezeichnet die Störung der Beratungen und ist als Nifal punktiert. Die Jevamot-Liste nennt „sie wird verwirrt“.
+15a:6.6	תְּאֵבַנִי	תאב	HVqrmsa	1cs	p	ich sehne mich danach	תאב אני ist zusammengezogen. Der Sprecher ist Subjekt des stativen Partizips, das auch adjektivisch verstanden werden kann. Die Jevamot-Liste nennt „ich wünsche“.
 17a:5.37	דְּמִכַּפְלָ	ד/כפל	ATr/VPsfsa	-	p	dass sie doppelt angelegt ist	Die Klammern der Ausgabe teilen דמכפל[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Bezug auf die beiden Teile der Stadt.
 17a:5.38	א	כפל	AVPsfsa	-	U	feminine Endung	Die Klammern der Ausgabe teilen דמכפל[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Bezug auf die beiden Teile der Stadt.
 19a:1.5	וְאִיפְּטוֹרֵ	ו/פטר	AC/Vic	-	I	und befreit werden	Die Klammern der Ausgabe teilen ואיפטור[י] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
@@ -126,6 +133,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 19b:8.18	הֲוָה	הוי	AVqp3ms	-	H	es oblag	-
 19b:8.19	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
 19b:8.20	לְמֵילַף	ל/ילף	AR/Vqc	-	I	abzuleiten	-
+24b:10.20	וְנִתְגָּרְשָׁה	ו/גרש	HC/VDp3fs	-	p	und sie wurde geschieden	מתחת ידי אחר bezieht die Scheidung auf den anderen Mann. Form mit נ im Nitpael. Die Jevamot-Liste nennt „sie wurde geschieden“.
+27a:14.22	שֶׁנִּטְרְפָה	ש/טרף	HTr/VNp3fs	-	p	dass die Zeitumstände sich verwirrten	השעה ist das nachgestellte Subjekt. Das Verb bezeichnet die Störung der Beratungen und ist als Nifal punktiert. Die Jevamot-Liste nennt „sie wird verwirrt“.
 31a:6.7	מוֹכְחָ	יכח	AVarfsa	-	p	sie zeigt es an	Die Klammern der Ausgabe teilen מוכח[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 31a:6.8	א	יכח	AVarfsa	-	U	feminine Endung	Die Klammern der Ausgabe teilen מוכח[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 31a:6.9	וְצָרָתָהּ	ו/צרה	HC/Ncfsc/Sp3fs	-	Thema	und ihre Mitfrau	-
@@ -133,6 +142,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 31a:6.11	לַהּ	ל	AR/Sp3fs	-	i	von ihr	-
 31a:6.12	חֲלִיצָה	חליצה	HNcfsa	-	o	die Chaliza	-
 33b:1.8	לְ	ל	AR	-	r	für	Die Präposition ist vor dem Namen Bar Kappara eingeklammert. Ihre syntaktische Einordnung bleibt unsicher.
+34b:8.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frau wendet sich an Rav Josef. ל markiert das Ziel, das Suffix an קמי nimmt den Namen vorweg.
 37a:1.13	דְּתִשְׁ	ד/שרי	ATr/Vqi2mp	-	p	dass ihr erlaubt	Die Klammern der Ausgabe teilen דתש(ת)רו auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Unsicherer Wortlaut. Ohne das zweite Taw nimmt der Vorwurf das vorangehende שריתוה auf.
 37a:1.14	תְּ	שרי	AVii2mp	-	U	eingeklammertes Taw	Die Klammern der Ausgabe teilen דתש(ת)רו auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Unsicherer Wortlaut. Ohne das zweite Taw nimmt der Vorwurf das vorangehende שריתוה auf.
 37a:1.15	רוֹ	שרי	AVqi2mp	-	U	Pluralendung	Die Klammern der Ausgabe teilen דתש(ת)רו auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Unsicherer Wortlaut. Ohne das zweite Taw nimmt der Vorwurf das vorangehende שריתוה auf.
@@ -239,6 +249,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 39b:13.22	קָרוֹב	קרוב	HAamsa	-	s	ein Verwandter	-
 39b:13.23	וַאֲפִילּוּ	ו/אפילו	HC/D	-	d	und sogar	-
 39b:13.24	אִשָּׁה	אשה	HNcfsa	-	s	eine Frau	-
+40a:8.12	תֵאָפֶה	אפה	HVNi3fs	-	p	sie darf gebacken werden	לא verneint die Erlaubnis, die Gabe gesäuert zu backen. תֵאָפֶה ist als Nifal punktiert. Die Jevamot-Liste nennt „werde gebacken“.
+40a:8.13	חָמֵץ	חמץ	HNcmsa	-	y	gesäuert	חמץ beschreibt den Zustand der Gabe beim Backen.
+40b:31.13	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	כאן שנה רבי führt die Lehre über die Schwester einer geschiedenen Frau an.
 41b:14.10	מַשְׁגְּחִ	שגח	AVarmpa	1cp	p	wir beachten	Die Klammern der Ausgabe teilen משגח[ינן] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 41b:14.11	ינַן	שגח	AVarmpa	-	U	wir (Subjektendung)	Die Klammern der Ausgabe teilen משגח[ינן] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 41b:14.13	וּ	ו	AC	-	k	und	Die Klammern der Ausgabe teilen ו[מ]יבמינן auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
@@ -259,15 +272,27 @@ ref	word	lemma	morph	subject	role	gloss	note
 44a:7.10	בֵּית	בית	HNcmsc	-	c	das Haus	-
 44a:7.11	חֲלוּץ	חלץ	HVqsmsc	-	g	dessen, dem abgezogen wurde	חֲלוּץ ist in der Formel aus Dtn 25,10 ein passives Partizip. Die Aufforderung zum Vollzug lautet חֲלוֹץ.
 44a:7.12	הַנַּעַל״	ה/נעל	HTd/Ncfsa	-	g	der Schuh	-
+44a:14.8	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	כאן שנה רבי leitet den von Rabbi überlieferten Lehrsatz ein. רבי ist das nachgestellte Subjekt.
+44a:17.14	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	כאן שנה רבי führt die Lehre über die Schwester einer geschiedenen Frau an.
 44a:22.22	בֵּית	בית	HNcmsc	-	c	das Haus	-
 44a:22.23	חֲלוּץ	חלץ	HVqsmsc	-	g	dessen, dem abgezogen wurde	חֲלוּץ ist in der Formel aus Dtn 25,10 ein passives Partizip. Die Aufforderung zum Vollzug lautet חֲלוֹץ.
 44a:22.24	הַנַּעַל״	ה/נעל	HTd/Ncfsa	-	g	der Schuh	-
 45a:12.5	לְ	ל	AR	-	r	zugunsten	Die Ausgabe ergänzt ל in eckigen Klammern vor היתירא.
 45a:12.6	הֶיתֵּירָא	היתירא	ANcmsd	-	B	der Erlaubnis	-
+45a:12.9	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Fragende wendet sich an Rav. ל steht vor der Präposition קמי.
+45a:17.15	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die erste Vorsprache gilt Rav Jehuda. Das Suffix an קמי nimmt ihn vorweg.
+45a:17.28	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Bei der zweiten Vorsprache ist Rava der Ansprechpartner. ל gibt die Richtung an.
+45b:2.9	דְּנִמְצָא	ד/מצא	HTr/VNrmsa	-	p	sodass sich ergibt	נמצא führt die allgemeine Folge der Verlobung ein. Das formgleiche Perfekt ist ebenfalls denkbar.
+46a:15.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rabbi Jochanan ist Ziel der Vorsprache. ל steht vor קמי.
+47b:9.16	מִיתוֹת	מיתה	HNcfpa	-	s	Todesstrafen	Zusammen mit ארבע Subjekt zu נמסרו. Dem stehen die beiden Grabstätten gegenüber.
+47b:9.17	נִמְסְרוּ	מסר	HVNp3cp	-	p	sie wurden anvertraut	Die vier Todesstrafen sind Subjekt. לבית דין bezeichnet den Empfänger der Zuständigkeit. Die Jevamot-Liste nennt „Säge“.
+47b:9.24	קְבָרִים	קבר	HNcmpa	-	s	Grabstätten	שני קברים ist Subjekt des zweiten נמסרו.
+47b:9.25	נִמְסְרוּ	מסר	HVNp3cp	-	p	sie wurden zugewiesen	Das zweite Nifalperfekt hat die beiden Grabstätten als Subjekt. Die Jevamot-Liste nennt „Säge“.
 48a:10.19	נֶאֶמְרָ	אמר	HVNp3fs	-	p	wurde gesagt	Die Klammern der Ausgabe teilen נאמר[ה] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Das feminine Subjekt ist עשייה.
 48a:10.20	ה	אמר	HVNp3fs	-	U	feminine Endung	Die Klammern der Ausgabe teilen נאמר[ה] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Das feminine Subjekt ist עשייה.
 48a:10.23	וְנֶאֶמְרָ	ו/אמר	HC/VNp3fs	-	p	und wurde gesagt	Die Klammern der Ausgabe teilen ונאמר[ה] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Das feminine Subjekt ist עשייה.
 48a:10.24	ה	אמר	HVNp3fs	-	U	feminine Endung	Die Klammern der Ausgabe teilen ונאמר[ה] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form. Das feminine Subjekt ist עשייה.
+50a:4.11	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	רבי ist Subjekt, משנה שאינה צריכה bezeichnet den überlieferten Lehrsatz.
 51a:9.17	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor יְבָמִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 51a:10.47	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier יבמים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
 51b:1.10	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor יְבָמִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
@@ -275,7 +300,12 @@ ref	word	lemma	morph	subject	role	gloss	note
 52a:8.5	דִּ	ד	ATr	-	l	der	Die Klammern der Ausgabe teilen ד[מ]שהי auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 52a:8.6	מְ	שהי	AVprmsa	-	U	Partizippräfix	Die Klammern der Ausgabe teilen ד[מ]שהי auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 52a:8.7	שַׁהֵי	שהי	AVprmsa	-	p	hinauszögert	Die Klammern der Ausgabe teilen ד[מ]שהי auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
+52a:15.9	נִתְגָּרְשָׁה	גרש	HVDp3fs	-	p	sie wurde geschieden	לא und אלא schränken den Umfang der Scheidung ein. Das anlautende נ weist auf Nitpael. Die Jevamot-Liste nennt „sie wurde geschieden“.
 53a:6.19	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor יְבָמִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+56a:6.22	יָפֶה	יפה	HAamsa	-	y	stärker ist	Der Vergleich betrifft die Rechtsstellung des Schwagers und des Ehemanns. יָפֶה ist als Adjektiv punktiert.
+56a:13.22	יָפֶה	יפה	HAamsa	-	y	stärker ist	Der Vergleich betrifft die Rechtsstellung des Schwagers und des Ehemanns. יָפֶה ist als Adjektiv punktiert.
+60a:16.24	שֶׁנִּתְגָּרְשָׁה	ש/גרש	HTr/VDp3fs	-	a	die geschieden wurde	Der Relativsatz bestimmt die Verlobte näher. נתגרשה ist eine Nitpaelbildung. Die Jevamot-Liste nennt „sie wurde geschieden“.
+60a:16.32	שֶׁנִּתְגָּרְשָׁה	ש/גרש	HTr/VDp3fs	-	a	die geschieden wurde	Der Relativsatz bestimmt die Verlobte näher. נתגרשה ist eine Nitpaelbildung. Die Jevamot-Liste nennt „sie wurde geschieden“.
 63b:15.1	אַל	אל	HTn	-	m	nicht	-
 63b:15.2	תֵּצַר	צרר	HVqi2ms	-	p	sorge dich	-
 63b:15.3	צָרַת	צרה	HNcfsc	-	o	um die Sorge	Im Spruch über den kommenden Tag bedeutet צרת מחר „die Sorge von morgen“. Das gleiche Wort bezeichnet im Eherecht häufig die Mitfrau.
@@ -286,16 +316,30 @@ ref	word	lemma	morph	subject	role	gloss	note
 63b:15.8	מַה	מה	HPi	-	o	was	-
 63b:15.9	יֵּלֶד	ילד	HVqi3ms	-	p	hervorbringen wird	-
 63b:15.10	יוֹם	יום	HNcmsa	-	s	ein Tag	-
+65b:5.23	פְּרוּ	פרה	HVqv2mp	-	q	seid fruchtbar	Als mögliche Anrede an mehrere wird der Pluralimperativ dem zuvor zitierten Singular gegenübergestellt. Die Jevamot-Liste nennt „Kuh“.
+65b:5.24	וּרְבוּ״	ו/רבה	HC/Vqv2mp	-	q	und vermehrt euch	Zweiter Pluralimperativ der ausdrücklich verworfenen Zitatform. Die Jevamot-Liste nennt „Rabba“.
+65b:16.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frau tritt vor Rav Nachman. ל gibt die Richtung an.
+66a:2.20	וְכָפוּ	ו/כפה	HC/Vqp3cp	-	p	und sie zwangen	את רבה bezeichnet den betroffenen Herrn. Die anschließende Freilassung erklärt den Sinn von כפה. Die Jevamot-Liste nennt „sie stülpten um“.
 66a:18.12	דָּמִים	דמים	HNcmpa	-	o	Geldersatz	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Jevamot-Liste nennt „Blut“ als Formvorschlag.
 66b:4.10	דָּמֶיהָ	דמים	HNcmpc/Sp3fs	-	g	ihres Wertes	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Jevamot-Liste nennt „ihr Gegenwert“ als Formvorschlag.
 67a:2.20	דָּמִים	דמים	HNcmpa	-	o	Geldersatz	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Jevamot-Liste nennt „Blut“ als Formvorschlag.
+70a:20.1	וְיֵאָמֵר	ו/אמר	HC/VNi3ms	-	p	und es soll gesagt werden	Die Punktierung יֵאָמֵר zeigt Nifal. Gefragt ist nach dem Wortlaut der Vorschrift.
 71b:6.9	שֶׁנִּקְרַע	ש/קרע	HTr/VNp3ms	-	p	der aufgeschnitten wurde	Erst nach dem Einschnitt zeigt sich das Geschlecht. ונמצא זכר schließt an das Nifal an.
+72a:19.12	שֶׁעָבַר	ש/עבר	HTr/Vqp3ms	-	p	dessen Termin verstrichen ist	זמנו ist Subjekt. Die Vokale von עָבַר sprechen für Qal.
 74a:9.8	דְּ	ד	ATr	-	l	von	Das eingeklammerte רבי steht zwischen dem Anschluss ד und dem Namen Josef.
 74a:9.9	רַבִּי	רבי	HNcmsa	-	t	Rabbi	Das eingeklammerte רבי steht zwischen dem Anschluss ד und dem Namen Josef.
 74a:9.10	יוֹסֵף	יוסף	HNp	-	g	Josef	-
 74a:9.11	הַבַּבְלִי	ה/בבלי	HTd/Ngmsa	-	a	dem Babylonier	-
+75b:1.12	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	zu ihm	Schmuel richtet die Anfrage an Rav. ל bezeichnet das Ziel der Sendung.
+75b:1.17	וְחָזַר	ו/חזר	HC/Vpv2ms	-	p	und forsche nach	צא und die Parallele חַזֵּר על בניו in 83b sprechen trotz der Punktierung וְחָזַר für einen Pielimperativ.
+77a:2.13	וּבָא	ו/בוא	HC/Vqrmsa	-	F	und schon bisher so lehrt	מורה הלכה ובא bezeichnet die Fortdauer einer Lehre. Das zweite Partizip schließt sich an מורה an.
+79a:3.43	לְהִדָּבֵק	ל/דבק	HR/VNc	-	I	sich anzuschließen	Der Infinitiv hängt von ראוי ab. Das verdoppelte ד in הִדָּבֵק spricht für Nifal. Die Jevamot-Liste nennt „sich anzuschließen“.
+83b:6.11	לֵיהּ	ל	AR/Sp3ms	-	b	mit ihm	מאי עביד ליה fragt, wie Rabbi Jehuda den Fall erklärt. Das Suffix an ל verweist auf לטומטום. Die Jevamot-Liste nennt „ihm“.
+87a:7.15	נִתְגָּרְשָׁה	גרש	HVDp3fs	-	p	sie wurde geschieden	Die Scheidung unterwegs wird als Alternative zum Tod des Mannes genannt. Form mit נ im Nitpael. Die Jevamot-Liste nennt „sie wurde geschieden“.
 88a:7.5	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Jevamot-Liste nennt „Blut“ als Formvorschlag.
 88a:8.9	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Jevamot-Liste nennt „Blut“ als Formvorschlag.
+88b:3.11	נִתְגָּרְשָׁה״	גרש	HVDp3fs	-	p	sie wurde geschieden	Zwei Zeugen bestätigen die Scheidung. Die Form mit נ steht im Nitpael. Die Jevamot-Liste nennt „sie wurde geschieden“.
+88b:3.15	נִתְגָּרְשָׁה״	גרש	HVDp3fs	-	p	sie wurde geschieden	Die Gegenzeugen verneinen mit לא denselben Vorgang. Die Verbform bleibt Nitpael. Die Jevamot-Liste nennt „sie wurde geschieden“.
 89b:14.2	הָוְיָ	הוי	AVqrfsa	-	K	ist sie	Die Klammern der Ausgabe teilen הוי[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 89b:14.3	א	הוי	AVqrfsa	-	U	feminine Endung	Die Klammern der Ausgabe teilen הוי[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 90a:2.14	קָ	קא	AT	-	x	Verlaufsmarker	קא steht jeweils in Klammern vor חזי. Das erste Vorkommen wird durch לא verneint.
@@ -305,10 +349,17 @@ ref	word	lemma	morph	subject	role	gloss	note
 90a:2.23	קָ	קא	AT	-	x	Verlaufsmarker	קא steht jeweils in Klammern vor חזי. Das erste Vorkommen wird durch לא verneint.
 90a:2.24	חֲזֵי	חזי	AVqrmsa	-	p	geeignet ist	-
 90a:2.25	לֵיהּ	ל	AR/Sp3ms	-	i	für ihn	-
+90b:5.21	שְׁמַע	שמע	HVqv2ms	-	p	höre	לו gibt an, wem man gehorchen soll. שְׁמַע ist eine direkte Aufforderung.
+93a:8.30	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frage zur Verzehntung gelangt vor Rabbi Chijja. ל steht vor קמי.
+94a:11.9	נִתְגָּרְשָׁה	גרש	HVDp3fs	-	p	sie wurde geschieden	לא und אלא schränken den Umfang der Scheidung ein. Das anlautende נ weist auf Nitpael. Die Jevamot-Liste nennt „sie wurde geschieden“.
 96b:3.13	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier יבמין. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
 96b:15.17	שֶׁנִּקְרַע	ש/קרע	HTr/VNp3ms	-	p	dass zerrissen wurde	Das nachgestellte Subjekt ist ספר תורה. Die Rolle riss im Streit.
 96b:18.34	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor עוֹלָמִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+97a:21.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	ותיפוק ליה nennt als weiteren Grund die Verwandtschaft mit der Tante. Die Personenangabe ist ein Suffix an ל. Die Jevamot-Liste nennt „ihm“.
 97a:21.7	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	שני zählt hier לאוין. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+97a:22.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	Die zweite Frage mit ותיפוק ליה nennt den Fall der zur Schwagerehe verpflichteten Witwe. Das Suffix gehört zu ל. Die Jevamot-Liste nennt „ihm“.
+98a:8.16	וּבָא	ו/בוא	HC/Vqrmsa	-	F	und schon bisher so lehrt	מורה הלכה ובא bezeichnet die Fortdauer einer Lehre. Das zweite Partizip schließt sich an מורה an.
+98a:9.4	וּבָא	ו/בוא	HC/Vqrmsa	-	F	und schon bisher so lehrte	היה stützt die Verbindung der beiden Partizipien מורה ובא für eine bereits bestehende Lehrpraxis.
 101b:1.20	צְרִיכִי	צריך	AAampa	-	y	müssen	-
 101b:1.21	דַּיָּינֵי	דיין	ANcmpc	-	s	die Richter	-
 101b:1.22	לְמִיחְזֵי	ל/חזי	AR/Vqc	-	I	sehen	-
@@ -345,6 +396,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 106a:6.26	לַהּ	ל	HR/Sp3fs	-	i	für sie	-
 106a:6.27	חֲלִיצָה	חליצה	HNcfsa	-	o	eine Chaliza	-
 106a:6.28	מְעַלַּיְיתָא	מעלי	AAafsd	-	a	die rechtsgültig ist	-
+106a:7.12	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Vorsprache gilt Abaje. Das ל kennzeichnet die Richtung.
 106a:7.16	חֲלוֹץ	חלץ	HVqv2ms	-	p	vollziehe die Chaliza	-
 106a:7.17	לָהּ	ל	HR/Sp3fs	-	i	für sie	-
 106a:8.3	חֲלוֹץ	חלץ	HVqv2ms	-	p	vollziehe die Chaliza	-
@@ -397,6 +449,19 @@ ref	word	lemma	morph	subject	role	gloss	note
 108b:4.30	וּ	ו	AC	-	k	und	Die Klammern der Ausgabe teilen ו[מ]בטיל auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 108b:4.31	מְ	בטל	AVprmsa	-	U	Partizippräfix	Die Klammern der Ausgabe teilen ו[מ]בטיל auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 108b:4.32	בַטֵּיל	בטל	AVprmsa	-	p	hebt auf	Die Klammern der Ausgabe teilen ו[מ]בטיל auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
+108b:5.11	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	מי ששנה זו לא שנה זו weist die beiden Aussagen verschiedenen Lehrern zu.
+108b:8.17	נִתְגָּרְשָׁה	גרש	HVDp3fs	-	p	sie wurde geschieden	Der zweite Mann ist gemeint. Das נ kennzeichnet Nitpael. Die Jevamot-Liste nennt „sie wurde geschieden“.
+108b:8.24	נִתְגָּרְשָׁה	גרש	HVDp3fs	-	p	sie wurde geschieden	Die Folgerung wiederholt die Scheidung als Alternative zur Verwitwung. Form mit נ im Nitpael. Die Jevamot-Liste nennt „sie wurde geschieden“.
+108b:10.9	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	מי ששנה זו לא שנה זו weist die beiden Aussagen verschiedenen Lehrern zu.
+109a:7.23	וְנִתְגָּרְשָׁה	ו/גרש	HC/VDp3fs	-	p	und sie wurde geschieden	Subjekt ist die Minderjährige, die ihr Vater verheiratet hatte. Das נ kennzeichnet Nitpael. Die Jevamot-Liste nennt „sie wurde geschieden“.
+109a:9.12	וְנִתְגָּרְשָׁה	ו/גרש	HC/VDp3fs	-	p	und sie wurde geschieden	Subjekt ist die Minderjährige, die ihr Vater verheiratet hatte. Das נ kennzeichnet Nitpael. Die Jevamot-Liste nennt „sie wurde geschieden“.
+109a:17.8	יִדְבַּק	דבק	HVqi3ms	-	p	er soll sich halten	Die Empfehlung an jeden Menschen steht im Qal. בשלשה דברים führt die drei empfohlenen Dinge ein. Die Jevamot-Liste nennt „festklebend“.
+109a:17.15	יִדְבַּק	דבק	HVqi3ms	-	p	er soll sich halten	Die wiederholte Aufforderung leitet die Aufzählung ein. Die Punktierung יִדְבַּק zeigt Qal. Die Jevamot-Liste nennt „festklebend“.
+109a:18.6	יִדְבַּק	דבק	HVqi3ms	-	p	er soll sich halten	Die Empfehlung an jeden Menschen steht im Qal. בשלשה דברים führt die drei empfohlenen Dinge ein. Die Jevamot-Liste nennt „festklebend“.
+110b:8.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rav Josef ist Ziel der Vorsprache. ל steht vor קמי.
+112a:6.5	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Beide Beteiligten wenden sich an Rava. Das Singularsuffix an קמי bezeichnet ihn.
+113b:16.14	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי nimmt Rabbi Pedat vorweg. ל gibt die Richtung an.
+114b:15.19	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frau meldet Rava den Tod ihres Mannes. ל bezeichnet das Ziel ihres Kommens.
 115a:11.4	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor תַּלְמִידֵי. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 116b:14.18	דְּמִירַתְתָ	ד/רתת	ATr/Virfsa	-	p	weil sie sich fürchtet	Die Klammern der Ausgabe teilen דמירתת[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 116b:14.19	א	רתת	AVirfsa	-	U	feminine Endung	Die Klammern der Ausgabe teilen דמירתת[א] auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
@@ -410,6 +475,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 121b:18.10	לְחֵיוָ	ל/חיותא	AR/Ncfpc/Sp1cs	-	b	für meine Tiere	Die Klammern der Ausgabe teilen לחיו[ת]אי auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 121b:18.11	תַ	חיותא	ANcfpc	-	U	Teil der Pluralform	Die Klammern der Ausgabe teilen לחיו[ת]אי auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
 121b:18.12	אי	אני	APp1cs	-	U	mein (Suffix)	Die Klammern der Ausgabe teilen לחיו[ת]אי auf mehrere Wortpositionen auf. Die Analyse gilt der zusammengehörigen Form.
+122a:1.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	zu ihm	זיל fordert zum Gang zu Rav Josef auf. ל steht vor קמי.
 122b:1.2	מַאי	מאי	APi	-	f	was	-
 122b:1.3	גְּרִיעוּתָא	גריעותא	ANcfsd	-	s	ist der Nachteil	-
 122b:1.4	דְּפוּנְדָּקִית	ד/פונדקית	ATr/Ncfsa	-	g	der Wirtin	-

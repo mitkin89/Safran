@@ -109,6 +109,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 4a:12.11	לְמֶחְשְׁבֵיהּ	ל/חשב	AR/Vqc/Sp3ms	-	I	um ihn mitzuzählen	-
 4b:3.18	הַמַּבְעֶה	ה/מבעה	HTd/Ncmsa	-	q	das Mawe	Als Bezeichnung einer Schadenskategorie zitiert. Vergleichsangabe aus Maʾagarim 4454 mit ה/בעי HTd/Vhrmsa.
 4b:3.19	וְהַהֶבְעֵר״	ו/ה/הבער	HC/Td/Ncmsa	-	q	und das Entzünden	-
+4b:4.6	בֵּיהּ	ב	AR/Sp3ms	-	b	darin	Bei שור umfasst der eine Ausdruck zwei Fälle. Das Suffix gehört unmittelbar zu ב. Die Bava Kamma-Liste nennt „in ihm“.
 4b:5.16	וְרִיפּוּי	ו/ריפוי	HC/Ncmsa	-	e	und Heilungskosten	-
 5a:4.5	לִגְזִיזֵיהּ	ל/גזיזא	AR/Ncmsc/Sp3ms	-	o	seine Keule	Nach Jastrow zu גזיזא bildlich für die Kraft seiner These, auch „Faust“.
 5a:12.16	וּבְדִיבּוּרָא	ו/ב/דיבורא	AC/R/Ncmsd	-	b	und mit Rede	-
@@ -118,6 +119,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 6b:21.11	כִּדְקָאָמֵינָא	כ/ד/קא/אמר	AR/Tr/T/Vqrmsa	1cs	Vergleich	wie ich sage	-
 6b:23.7	גְּבִי	גבי	AVqv2ms	-	p	treib ein	-
 6b:23.10	גְּבִי	גבי	AVqv2ms	-	p	treib ein	-
+7a:2.21	שֶׁהוֹרַע	ש/רעע	HTr/VHp3ms	-	p	dessen Stellung geschwächt wurde	Der Gegensatz zu יפה כחו betrifft die rechtliche Stellung des Heiligtums bei Schäden. Die Bava Kamma-Liste nennt „baufällig“.
 7a:16.7	הוּזַל	זול	HVHp3ms	-	p	er fiel im Preis	-
 7a:16.19	לִיסְפֵּי	ספי	AVqi3ms	-	p	er soll geben	-
 7b:5.14	כְּדִינָךְ	כ/דין	AR/Ncmsc/Sp2ms	-	d	gemäß deinem Anspruch	-
@@ -151,12 +153,19 @@ ref	word	lemma	morph	subject	role	gloss	note
 9b:14.3	לְנַתּוֹקֵי	ל/נתק	AR/Vpc	-	I	sich loszureißen	-
 9b:14.11	מִעְמָיא	עמי	AVqc	-	I	an Glut verlieren	-
 9b:14.12	עָמְיָא	עמי	AVqrfsa	-	p	sie erlischt	-
+9b:18.12	נִגְמַר	גמר	HVNp3ms	-	p	es wurde gefällt	דינו ist Subjekt. Nach dem Urteil darf das Rind nicht mehr genutzt werden. Die Bava Kamma-Liste nennt „Abschluss der“.
+9b:18.13	דִּינוֹ	דין	HNcmsc/Sp3ms	-	s	das Urteil über ihn	Das Suffix verweist auf den Ochsen. דינו ist Subjekt des passiven נגמר.
 9b:18.25	מִבְּשׁוֹר	מ/ב/שור	HR/R/Ncmsa	-	Vergleich	als beim Rind	-
+10a:2.11	נִגְמַר	גמר	HVNp3ms	-	p	es wurde gefällt	דינו ist Subjekt. Nach dem Urteil darf das Rind nicht mehr genutzt werden. Die Bava Kamma-Liste nennt „Abschluss der“.
+10a:2.12	דִּינוֹ	דין	HNcmsc/Sp3ms	-	s	das Urteil über ihn	Das Suffix verweist auf den Ochsen. דינו ist Subjekt des passiven נגמר.
 10a:4.18	מִבְּבוֹר	מ/ב/בור	HR/R/Ncmsa	-	Vergleich	als bei der Grube	-
 10a:4.23	וּמוּעֶדֶת	ו/עוד	HC/VHrfsa	-	p	und es gilt als gefährlich	-
 10a:7.13	וּמוּעֶדֶ	ו/עוד	HC/VHrfsa	-	p	und es gilt als gefährlich	Die Endung ת von ומועדת steht als eigene Ergänzung.
+10a:12.2	דָּשׁ	דוש	HVqp3ms	-	p	es zertrat	דש בנירו bezeichnet den Fall, dass das Rind die Pflugfurchen eines anderen zertrat. Die Form könnte auch ein Partizip sein. Die Bava Kamma-Liste nennt „dreschen“.
+10a:12.6	דָּשׁ	דוש	HVqp3ms	-	p	es zertrat	דש בנירו bezeichnet den Fall, dass das Rind die Pflugfurchen eines anderen zertrat. Die Form könnte auch ein Partizip sein. Die Bava Kamma-Liste nennt „dreschen“.
 10a:12.11	דְּהָ	ד/הא	ATr/T	-	k	denn es heißt doch	Vor der Ergänzung ק in דה[ק]תנא.
 10a:14.6	חַבְתִּי	חוב	HVqp1cs	-	p	ich wurde ersatzpflichtig	-
+10a:18.14	וּפָשַׁע	ו/פשע	HC/Vqp3ms	-	p	und er handelte fahrlässig	אחד מהן bezeichnet den einen der fünf Verwahrer, der seine Pflicht verletzte.
 10a:19.4	דִּבְלָאו	ד/בלאו	ATr/R	-	b	dass ohne	-
 10a:19.13	דִּבְלָאו	ד/בלאו	ATr/R	-	b	dass ohne	-
 10b:1.2	דִּבְלָאו	ד/בלאו	ATr/R	-	b	dass ohne	-
@@ -173,6 +182,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 10b:28.9	יִטָּרֵף	טרף	HVNi3ms	-	p	es wird gerissen	-
 11a:1.10	עֲדוּדָה	עדודה	HNcfsa	-	o	das gerissene Tier	Anspielung auf עד. Die genaue Wortbildung ist unsicher.
 11a:6.10	בִּדְנַפְשֵׁיהּ	ב/ד/נפש	AR/Tr/Ncfsc/Sp3ms	-	b	für seine eigene Sache	-
+11a:11.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Entleiher trat vor Rav. Das Suffix von קמי weist auf דרב voraus.
 11a:16.7	מְטַהֲרַתְּ	טהר	AVprmsa	2ms	p	du erklärst für rein	-
 11a:17.6	מִימְנָא	מני	AVqc	-	I	was das Zählen angeht	-
 11a:17.9	מָנְיָא	מני	AVqrfsa	-	p	sie zählt	Die Vorlage hat vor מניא noch ein eingeklammertes מ.
@@ -346,6 +356,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 22b:1.9	בִּטְעִינָה	ב/טעינה	HR/Ncfsa	-	b	bei der Beladung	-
 22b:4.10	כְּשֶׁהִצִּית	כ/ש/יצת	HR/Tr/Vhp3ms	-	b	als er Feuer legte	-
 22b:8.12	כְּשֶׁמָּסַר	כ/ש/מסר	HR/Tr/Vqp3ms	-	b	als er übergab	-
+22b:10.6	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	Das Suffix an ל verweist auf Rabbi Jochanan, dessen Ansicht gestützt wird. Die Bava Kamma-Liste nennt „ihm“.
 23a:3.19	כְּלוּ	כלה	HVqp3cp	-	p	sie waren am Ende	-
 23a:4.6	כְּלוּ	כלה	HVqp3cp	-	p	sie waren am Ende	-
 23a:8.13	בְּשֶׁשִּׁימֵּר	ב/ש/שמר	HR/Tr/Vpp3ms	-	b	wenn er bewachte	Vergleichsangabe aus Maʾagarim 33280 mit שׁמר HVqp.
@@ -427,6 +438,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 27b:13.6	לִמְחֲיֵיהּ	מחי	AVqi3ms/Sp3ms	-	p	er hätte ihn schlagen sollen	-
 28a:11.4	תִקְּחוּ	לקח	HVqi2mp	-	p	ihr sollt annehmen	Im Verbot mit לא.
 28a:15.10	וְנִתְקַל	ו/תקל	HC/VNp3ms	-	p	und er stolperte	-
+28a:15.12	וּשְׁבָרָהּ	ו/שבר	HC/Vqp3ms/Sp3fs	-	p	und er zerbrach sie	Die Punktierung spricht für Qal. Das Suffix bezieht sich auf כד, den Krug. Die Bava Kamma-Liste nennt „brechen“.
 28a:15.18	שְׁבָרָהּ	שבר	HVqp3ms/Sp3fs	-	p	er zerbrach sie	-
 28a:16.9	שְׁבָרָהּ	שבר	HVqp3ms/Sp3fs	-	p	er zerbrach sie	-
 28a:16.29	אַזֵּיק	נזק	AVap3ms	-	p	er schädigte	-
@@ -435,6 +447,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 28a:27.28	פַּזְרָא	פזרא	ANcmsd	-	o	einen Stock	-
 28a:31.10	שֶׁטִּינְּפוּ	ש/טנף	HTr/Vpp3cp	-	p	dass sie beschmutzten	-
 28b:1.7	הִזִּיקַתּוּ	נזק	HVhp3fs/Sp3ms	-	p	sie schädigte ihn	-
+28b:5.21	וְנִשְׁתַּבְּרוּ	ו/שבר	HC/VDp3cp	-	p	und sie zerbrachen	Die Geräte des Rindes zerbrechen. Das anlautende נ von נשתברו spricht für Nitpael, Maʾagarim ordnet die Form dem Hitpael zu. Die Bava Kamma-Liste nennt „zerbrachen“.
 28b:11.7	כְּשֶׁהִפְקִירָן	כ/ש/פקר	HR/Tr/Vhp3ms/Sp3fp	-	b	wenn er sie herrenlos machte	-
 28b:15.7	תֵּימָא	אמר	AVqi2ms	-	v	du sollst sagen	Mit לא wird eine Auslegung zurückgewiesen.
 28b:15.8	בְּנִתְקַל	ב/תקל	HR/VNrmsa	-	b	bei einem, der stolpert	-
@@ -489,6 +502,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 33a:7.42	אַדּוּכְתָּךְ״	על/דוכתא	AR/Ncfsc/Sp2ms	-	R	auf deinem Platz	-
 33a:19.8	יוּשַׁם	שום	HVHi3ms	-	p	es soll geschätzt werden	-
 33b:2.5	וְגוֹבֵהוּ	ו/גבה	HC/Vqrmsa/Sp3ms	-	p	und er treibt es ein	Vergleichsangabe aus Maʾagarim 5104 mit ו/גבי HC/Vqrmsa.
+33b:3.3	לֹוֶה	לוה	HVqrmsa	-	p	er nimmt ein Darlehen auf	Die Punktierung לֹוֶה und das anschließende ומוכר sprechen für zwei Partizipien. Die Bava Kamma-Liste nennt „er leiht“.
 33b:5.16	נַגְחָנָא״	נגחנא	AAamsd	-	a	stößig	-
 33b:7.15	וְ״הִקְדִּישׁוֹ	ו/קדש	HC/Vhp3ms/Sp3ms	-	q	und er weihte es	-
 33b:7.16	מוּקְדָּשׁ״	קדש	HVHrmsa	-	p	es ist geweiht	Ergebnis der Weihe des Rindes.
@@ -523,9 +537,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 36a:4.33	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 36a:7.28	אַזְּקָךְ	נזק	AVap3ms/Sp2ms	-	p	es schädigte dich	-
 36b:5.9	פְּשִׁיעַת	פשיעה	HNcfsc	-	B	Fahrlässigkeit	-
+36b:12.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frage nach dem Sela wird Rav Josef vorgelegt. Das Suffix an קמי weist auf ihn voraus.
 36b:16.11	נִתְּבֵיהּ	יהב	AVqi3ms/Sp3ms	-	p	man gebe es	Aramäische Aufforderung, den Betrag den Armen zu geben.
 36b:16.16	נִתְּבֵיהּ	יהב	AVqi3ms/Sp3ms	-	p	man gebe es	Nun fordert der Sprecher den Betrag für sich selbst. ניהלי nennt den Empfänger.
 36b:16.19	וְאַבְרֵי	ו/ברי	AC/Vai1cs	-	p	und ich werde stärken	-
+37a:3.8	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי weist auf Rav Huna als Richter voraus.
 37b:4.15	דְּשָׁדֵינַן	ד/שדי	ATr/Vqrmpa	1cp	p	dass wir zurechnen	-
 37b:5.30	דְּשָׁדֵינַן	ד/שדי	ATr/Vqrmpa	1cp	p	dass wir zurechnen	-
 37b:8.27	בְּדִילּוּג	ב/דילוג	HR/Ncmsa	-	d	im wechselnden Abstand	-
@@ -558,6 +574,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 39b:6.5	בְּתַמּוּתוֹ״	ב/תמות	HR/Ncfsc/Sp3ms	-	y	in seinem Status als Tam	Das Rind gilt noch nicht als gewarnt.
 39b:6.8	בִּתְמִימוּתוֹ	ב/תמימות	HR/Ncfsc/Sp3ms	-	y	in seiner Unversehrtheit	Wortspiel mit בתמותו. Der Wert des Rindes bleibt ungeschmälert.
 39b:6.10	מְחַסְּרִינַן	חסר	AVprmpa	1cp	p	wir mindern	-
+40a:3.7	בֵּיהּ	ב	AR/Sp3ms	-	b	darin	Der eine Fall hat zwei Begründungen. Das Suffix ist an ב angefügt. Die Bava Kamma-Liste nennt „in ihm“.
 40a:5.3	אַפּוֹטְרוֹפְּסִים	אפוטרופוס	HNcmpa	-	s	Vormünder	-
 40a:7.17	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Für das Sühnegeld wird hier der Wert des Geschädigten angesetzt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 40a:7.28	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Rabbi Jischmael legt der Berechnung den Wert des Schädigers zugrunde. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
@@ -581,6 +598,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 40b:5.8	לֵיהּ	ל	AR/Sp3ms	-	o	es	Das Rind ist das Objekt zum Wegbringen. Die Bava Kamma-Liste nennt „ihm“.
 40b:5.18	מִשְׁתַּלְּמִי	שלם	AVPrmpa	-	p	sie erhalten Ersatz	-
 40b:7.11	לְהַאיְךְ	ל/האיך	AR/Pdxms	-	b	jenem	-
+40b:11.9	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	מי ששנה זו לא שנה זו weist die beiden Aussagen verschiedenen Lehrern zu. Das zweite שנה hat dasselbe Objektmuster wie das erste.
 40b:12.21	דִּמְיַיעֲדַתְּ	ד/יעד	ATr/Vprmsa	2ms	p	dass du als gefährlich einstufen lässt	-
 40b:12.23	לְתוֹרַאי	ל/תורא	AR/Ncmsc/Sp1cs	-	o	mein Rind	-
 40b:15.16	נֶעֶבְדָ	עבד	HVNp3fs	-	p	sie wurde begangen	Die Endung ה von נעבדה steht abgetrennt.
@@ -591,6 +609,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 41a:16.9	נַגְחָנָא	נגחנא	AAamsd	-	a	stößig	-
 41a:20.7	דִּשְׁחָטוֹ	ד/שחט	HTr/Vqp3ms/Sp3ms	-	p	dass er es schlachtete	-
 41a:20.15	דִּשְׁחָטוֹ	ד/שחט	HTr/Vqp3ms/Sp3ms	-	p	dass er es schlachtete	-
+41a:22.2	שֶׁיִּפְרֹט	ש/פרט	HTr/Vqi3ms	-	p	bis er ausdrücklich nennt	Der Schrifttext ist Subjekt. Die Vokale von יפרט sprechen für Qal. Die Bava Kamma-Liste nennt „dass er ausdrücklich nennt“.
 41a:23.16	דְּאִיסּוּר	ד/איסור	HTr/Ncmsc	-	s	dass das Verbot	Vergleichsangabe aus Maʾagarim 307875 mit אסור HNcmsa.
 41b:3.27	נִשְׁתְּרֵי	שרי	AVii3ms	-	p	es sei erlaubt	-
 41b:11.15	כְּשֶׁהֵמִית	כ/ש/מות	HR/Tr/Vhp3ms	-	b	wenn es tötete	-
@@ -608,6 +627,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 42b:12.9	שׇׁוְויוֹ	שווי	HNcmsc/Sp3ms	-	o	seinen Wert	Vergleichsangabe aus Maʾagarim 32253 mit שֹׁוִי.
 42b:13.2	מַחְמִירַנִי	חמר	HVhrmsa	1cs	p	ich urteile strenger	-
 42b:20.11	וּדְמֵי	ו/דמים	HC/Ncmpc	-	o	und die Entschädigung für	Die Zahlung für die Leibesfrüchte steht der Zahlung für Schaden und Schmerz gegenüber. Die Bava Kamma-Liste nennt „Blut“.
+42b:20.23	שִׁפְחָה	שפחה	HNcfsa	-	y	eine Sklavin	היתה שפחה nennt ihren Stand vor der Freilassung. Die Bava Kamma-Liste nennt „Magd“.
+42b:20.24	וְנִשְׁתַּחְרְרָה	ו/שחרר	HC/VDp3fs	-	p	und sie wurde freigelassen	Das Subjekt ist die zuvor genannte Sklavin. Die Form mit נ wird hier als Nitpael bestimmt. Die Bava Kamma-Liste nennt „und wurde freigelassen“.
 43a:4.6	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Hier geht es um den Anspruch des Mannes auf Entschädigung für die verlorenen Leibesfrüchte. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 43a:12.2	דָּמִים	דמים	HNcmpa	-	Thema	Wertersatz	Die Diskussion betrifft den Ersatz des Wertes. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 43a:13.2	דָּמִים	דמים	HNcmpa	-	Thema	Wertersatz	Die Diskussion betrifft den Ersatz des Wertes. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
@@ -644,6 +665,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 44b:8.13	דְּחִיּוּבֵיהּ	ד/חיובא	ATr/Ncmsc/Sp3ms	-	s	das seine Verpflichtung ist	-
 44b:8.14	דִּבְעָלִים	ד/בעל	HTr/Ncmpa	-	g	der Besitzer	-
 44b:14.16	חֲדא	חד	AAcfsa	-	z	ein	Die überlieferte Form חדא steht vor dem maskulinen גוי.
+44b:23.8	נִגְמַר	גמר	HVNp3ms	-	p	es wurde gefällt	עד שלא נגמר דינו bezeichnet die Zeit vor dem Urteil über das Rind. דינו ist Subjekt des Nifal. Die Bava Kamma-Liste nennt „Abschluss der“.
+44b:23.9	דִּינוֹ	דין	HNcmsc/Sp3ms	-	s	das Urteil über ihn	Das Suffix verweist auf den Ochsen. דינו ist Subjekt des passiven נגמר.
 45a:5.22	אַהְדַּרְתֵּיהּ	הדר	AVap2ms/Sp3ms	-	p	du hättest es zurückgegeben	ניהלי bezeichnet den Sprecher als Empfänger.
 45a:5.25	מַעְרֵקְנָא	ערק	AVarmsa	1cs	p	ich hätte fortgeschafft	-
 45a:5.26	לֵיהּ	ל	AR/Sp3ms	-	o	es	Das Rind wäre ins Sumpfland gebracht worden. Die Bava Kamma-Liste nennt „ihm“.
@@ -674,6 +697,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 46b:7.26	יִגַּשׁ	נגש	HVqi3ms	-	p	er trete heran	-
 46b:12.15	אַזֵּיקְתַּן	נזק	AVap3fs/Sp1cs	-	p	sie schädigte mich	-
 47a:3.20	פִּירְשָׁא	פירשא	ANcmsd	-	y	eine Ausscheidung	Bezogen auf das Ei.
+47a:4.24	מַכְחִישׁ	כחש	HVhrmsa	-	p	du benachteiligst	Das hebräische Hifil steht nach אתה und hat את המזיק als Objekt. Es geht um die Schadensberechnung. Die Bava Kamma-Liste nennt „schwächt“.
 47a:7.6	אַזֵּיקְתָּךְ	נזק	AVap3fs/Sp2ms	-	p	sie schädigte dich	-
 47a:7.8	מְעַבַּרְתָּא	מעבר	AAafsd	-	a	trächtig	Das Adjektiv beschreibt die Kuh, deren Wert zu schätzen ist. Die Bava Kamma-Liste nennt „Schaltjahr“.
 47a:7.9	שָׁיֵימְנָא	שום	AVqrmsa	1cs	p	ich schätze	-
@@ -681,6 +705,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 47a:8.9	נִפְחָא	נפחא	ANcmsd	-	Thema	der Mehrwert durch den Leibesumfang	-
 47b:3.10	קְדֵירוֹת	קדרה	HNcfpa	-	g	der Töpfe	-
 47b:3.20	קְדֵירוֹת	קדרה	HNcfpa	-	g	der Töpfe	-
+47b:7.9	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	מי ששנה זו לא שנה זו weist die beiden Aussagen verschiedenen Lehrern zu. Das zweite שנה hat dasselbe Objektmuster wie das erste.
 47b:7.18	קְדֵירוֹת	קדרה	HNcfpa	-	g	der Töpfe	-
 47b:11.6	בְּאַפְרַזְתָּא	ב/אפרזתא	AR/Ncfsd	-	b	bei einer Giftpflanze	Jastrow zu ארזפתא schlägt eine Johanniskrautart vor.
 47b:17.4	אַשֶּׁלֹּא	על/ש/לא	AR/Tr/Tn	-	b	mit dem Fall ohne	שלא ברשות bedeutet „ohne Erlaubnis“. Vergleichsangabe aus Maʾagarim 15476 mit לא HNcmsa.
@@ -696,6 +721,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 48a:14.9	שֶׁהִרְבִּיץ	ש/רבץ	HTr/Vhp3ms	-	p	dass es absetzte	Objekt ist גללים, Kot.
 48a:16.5	מַפְקַיר	פקר	AVarmsa	-	p	er gibt auf	-
 48a:18.29	לְאַזּוֹקֵי	ל/נזק	AR/Vac	-	I	zu schädigen	-
+48b:18.9	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	מי ששנה זו לא שנה זו weist die beiden Aussagen verschiedenen Lehrern zu. Das zweite שנה hat dasselbe Objektmuster wie das erste.
 49a:3.9	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Gefragt wird nach der Entschädigung für die verlorenen Leibesfrüchte, wenn der Täter die Frau treffen wollte. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 49a:5.11	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	דמי ולדות bezeichnet hier die Entschädigung für die verlorenen Leibesfrüchte der Sklavin. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 49a:6.5	דְּמֵי	דמים	HNcmpc	-	c	Entschädigung für	Die Verbindung mit וְלָדוֹת bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
@@ -704,8 +730,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 49a:7.23	מִלְּאַחַר	מ/ל/אחר	HR/R/R	-	Vergleich	als nach dem Zeitpunkt	Vergleichsangabe aus Maʾagarim 1112 mit אחר HNcmsa.
 49a:8.10	מִלְּאַחַר	מ/ל/אחר	HR/R/R	-	Vergleich	als nach dem Zeitpunkt	Vergleichsangabe aus Maʾagarim 1112 mit אחר HNcmsa.
 49a:14.40	שִׁיחְמָא	שיחמא	ANcmsd	-	s	ein Bluterguss	Nach Jastrow zu שחמא geht es um die Auswirkung des Schlags auf die Leibesfrucht.
+49a:15.27	דְּמֵת	ד/מות	HTr/Vqp3ms	-	p	als er starb	Der Tod des Konvertiten verändert den Anspruch. כיון דמת bezeichnet das eingetretene Ereignis.
 49a:16.5	דֵּיכִי	דך	APdxfs	-	g	dieser Sache	מרי דיכי ist ein Ausruf. Der Bezug des Demonstrativums bleibt unsicher.
 49a:17.11	וּדְמֵי	ו/דמים	HC/Ncmpc	-	o	und die Entschädigung für	ולדות bezeichnet den Gegenstand der Entschädigung. Die Bava Kamma-Liste nennt „Blut“.
+49a:17.23	שִׁפְחָה	שפחה	HNcfsa	-	y	eine Sklavin	היתה שפחה nennt ihren Stand vor der Freilassung. Die Bava Kamma-Liste nennt „Magd“.
+49a:17.24	וְנִשְׁתַּחְרְרָה	ו/שחרר	HC/VDp3fs	-	p	und sie wurde freigelassen	Das Subjekt ist die zuvor genannte Sklavin. Die Form mit נ wird hier als Nitpael bestimmt. Die Bava Kamma-Liste nennt „und wurde freigelassen“.
 49b:2.14	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Die Entschädigung für die Leibesfrüchte steht hier dem zum Judentum übergetretenen Ehemann zu. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 49b:6.4	לִישְׁמַע	שמע	AVqi3ms	-	p	er leite ab	-
 49b:6.5	דְּמֵי	דמים	HNcmpc	-	c	Entschädigung für	Die Verbindung mit וְלָדוֹת bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
@@ -750,6 +779,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 51b:20.11	לִדְנַפְשֵׁיהּ	ל/ד/נפש	AR/Tr/Ncfsc/Sp3ms	-	R	auf seinen eigenen Anteil	-
 51b:20.14	לִדְנַפְשֵׁיהּ	ל/ד/נפש	AR/Tr/Ncfsc/Sp3ms	-	R	auf seinen eigenen Anteil	-
 52a:3.13	מַשְׁכּוּכִית	משכוכית	HNcfsa	-	o	das Mittel zur Führung der Herde	-
+52a:4.18	וּקְנֵי״	ו/קני	AC/Vqv2ms	-	p	und erwirb	Nach משוך folgt ein weiterer Imperativ. Die Form auf י ist aramäisch. Die Bava Kamma-Liste nennt „Rohr“.
 52a:4.22	מַשְׁכּוּכִית	משכוכית	HNcfsa	-	o	das Mittel zur Führung der Herde	-
 52a:5.2	מַשְׁכּוּכִית	משכוכית	HNcfsa	-	s	Maschkhochit	Im Folgenden als Glocke oder Leittier erklärt.
 52a:5.5	קַרְקַשְׁתָּא	קרקשתא	ANcfsd	-	y	eine Glocke	-
@@ -814,6 +844,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 54b:24.6	לַחֲסִימָה	ל/חסימה	HR/Ncfsa	-	b	für das Anlegen eines Maulkorbs	-
 55a:1.13	שְׁאָלֵנִי	שאל	HVqv2ms/Sp1cs	-	v	frag mich	-
 55a:6.8	שֶׁמִּ״בְּרֵאשִׁית״	ש/מ/ב/ראשית	HTr/R/R/Ncfsc	-	q	dass von „Im Anfang“ an	-
+55a:8.11	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	רבי ist Subjekt. כאן שנה führt die Lehre über verschiedene Vogelarten ein.
 55a:8.14	טַוּוֹס	טווס	HNcmsa	-	s	Pfau	-
 55a:10.35	קַטִּין	קטין	AAamsa	-	y	dünn	-
 55b:18.3	דְכָאן	ד/כאן	HTr/D	-	R	dass hier	-
@@ -837,11 +868,15 @@ ref	word	lemma	morph	subject	role	gloss	note
 56b:10.21	לְמִיתַּבי	ל/יהב	AR/Vqc	-	I	zu geben	-
 56b:11.12	שַׁעְבְּדֵיהּ	שעבד	AVpp3ms/Sp3ms	-	p	er verpflichtete ihn	-
 57a:1.6	לִטַּפֵּל	ל/טפל	HR/VNc	-	I	sich zu kümmern	Vergleichsangabe aus Maʾagarim 12561 mit טפל HVtc.
+57a:1.8	נִגְנְבָה	גנב	HVNp3fs	-	p	sie wurde gestohlen	Die Fundsache ist Subjekt, wie auch im anschließenden או אבדה. Die Bava Kamma-Liste nennt „Dieb“.
+57a:2.6	נִגְנְבָה	גנב	HVNp3fs	-	p	sie wurde gestohlen	מביתו bezeichnet den Ort des Diebstahls. Das Verb bezieht sich auf die Fundsache. Die Bava Kamma-Liste nennt „Dieb“.
 57a:4.5	לִיטַּפֵּל	ל/טפל	HR/VNc	-	I	sich zu kümmern	Vergleichsangabe aus Maʾagarim 12561 mit טפל HVtc.
 57a:6.16	לִיטַּפֵּל	ל/טפל	HR/VNc	-	I	sich zu kümmern	Vergleichsangabe aus Maʾagarim 12561 mit טפל HVtc.
+57a:6.29	וְנִגְנְבָה	ו/גנב	HC/VNp3fs	-	p	und sie wurde gestohlen	Der Diebstahl der Fundsache steht neben dem Fall ihres Verlusts. Die Bava Kamma-Liste nennt „Dieb“.
 57a:8.10	נִיגְרֵא	ניגרא	ANcmsd	-	o	den Weg	ניגרא ברייתא meint die Gewohnheit, ins Freie zu laufen. Auch Plural möglich.
 57a:8.11	בָּרָיָיתָא	ברייתא	ANcfsd	-	g	des freien Feldes	In ניגרא ברייתא ist vom Weg der Tiere ins Freie die Rede.
 57b:3.15	טַעֲנוֹתָיו	טענה	HNcfpc/Sp3ms	-	B	seinen Behauptungen	Vergleichsangabe aus Maʾagarim 12515 mit טענה HNcfsa.
+57b:7.7	וְנִגְנְבָה	ו/גנב	HC/VNp3fs	-	p	und sie wurde gestohlen	Die gemietete Kuh ist Subjekt des Nifal. Die Bava Kamma-Liste nennt „Dieb“.
 57b:8.9	וּמִדְּקָתָנֵי	ו/מ/ד/קא/תני	AC/R/Tr/T/Vqrmsa	-	q	und daraus, dass er lehrt	-
 57b:11.3	כִּדְמַחְלֵיף	כ/ד/חלף	AR/Tr/Varmsa	-	Vergleich	wie er vertauscht	-
 57b:13.9	בְּנֶחְבְּטָה	ב/חבט	HR/VNp3fs	-	b	wenn sie aufprallte	-
@@ -862,6 +897,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 58b:8.21	קְלָחִים	קלח	HNcmpa	-	B	Stängeln	-
 58b:11.7	שֶׁמַּשְׁבִּיחוֹ	ש/שבח	HTr/Vhrmsa/Sp3ms	-	p	weil er seinen Wert erhöht	-
 58b:15.4	קַשְׁבָּא	קשבא	ANcmsd	-	o	eine Dattelpalme	-
+58b:15.7	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי weist auf den Exilarchen voraus. Ihm wird der Streit um die Palme vorgetragen.
+58b:15.40	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Beim zweiten Gang zum Richter verweist das Suffix auf Rav Nachman.
 58b:18.38	בַּמְשׁוּיָּיר	ב/ה/שייר	HR/Td/VPrmsa	-	b	nach dem Übriggebliebenen	-
 59a:1.41	פַּגִּים	פג	HNcmpa	-	o	unreife Feigen	-
 59a:8.9	דִּלְקַמֵּיהּ	ד/ל/קדם	ATr/R/Ncmsc/Sp3ms	-	a	das künftig zu erwarten ist	-
@@ -940,6 +977,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 62b:3.32	לְאַנּוֹחַהּ	ל/נוח	AR/Vac/Sp3fs	-	I	sie aufzustellen	-
 62b:4.13	לְאַנּוֹחַהּ	ל/נוח	AR/Vac/Sp3fs	-	I	sie aufzustellen	-
 62b:15.14	שֶׁמִּטַּלְטְלִין	ש/טלטל	HTr/Vtrmpa	-	p	dass sie beweglich sind	-
+63b:3.5	נִגְנַב״	גנב	HVNp3ms	-	p	es wurde gestohlen	Der Verwahrer beantwortet die Frage nach dem hinterlegten Gut. פקדון ist das erschlossene Subjekt. Die Bava Kamma-Liste nennt „Dieb“.
 63b:20.3	מִדְּתָנָא	מ/ד/תני	AR/Tr/Vqp3ms	-	q	aus dem, was er lehrte	-
 64a:6.11	וָ״שׁוֹר״	ו/שור	HC/Ncmsa	-	q	und „Rind“	-
 64a:11.13	וְ״חַיִּים״	ו/חי	HC/Aampa	-	q	und „lebend“	-
@@ -955,6 +993,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 64b:12.15	מַרְשִׁיעַ	רשע	HVhrmsa	-	Thema	wer schuldig spricht	-
 64b:12.22	הַמַּרְשִׁיעַ	ה/רשע	HTd/Vhrmsa	-	s	wer schuldig spricht	-
 64b:13.13	לְמַרְשִׁיעַ	ל/רשע	HR/Vhrmsa	-	b	für den, der schuldig spricht	-
+65a:2.6	הִמָּצֵא	מצא	HVNa	-	q	gefunden werden	Erstes Glied der vorgeschlagenen Wiederholung המצא המצא. Im Vers steht der absolute Infinitiv vor תמצא. Die Bava Kamma-Liste nennt „gefunden werden“.
+65a:2.7	הִמָּצֵא״	מצא	HVNa	-	q	gefunden werden	Zweites Glied der hypothetischen Wiederholung המצא המצא, die den Unterschied der beiden Versformen verdeutlicht. Die Bava Kamma-Liste nennt „gefunden werden“.
 65a:4.7	וְ״חַיִּים״	ו/חי	HC/Aampa	-	q	und „lebend“	-
 65a:4.13	אַחֲיַיהּ	חיי	AVav2ms/Sp3ms	-	p	stelle ihn wieder her	Wörtlich „belebe ihn“. Gemeint ist der ursprüngliche Wert des Diebesguts.
 65a:6.6	פַּטֵּימְנָא	פטם	AVpp1cs	-	p	ich habe gemästet	-
@@ -982,6 +1022,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 66b:13.17	הָעֵיצְבָא	ה/עיצבא	HTd/Ncfsa	-	B	der Felldecke	-
 66b:14.15	אִיפַּרְקָה	פרק	AVip3fs	-	p	sie wurde gelöst	-
 66b:15.18	אַבַּרְזִין״	אברזין	ANcmpa	-	y	Felldecke	Nach Jastrow zu אברזין eine Pluralform. Der Name wechselt von Haut zu Decke.
+66b:16.14	שֶׁבְּנָאוֹ	ש/בנה	HTr/Vqp3ms/Sp3ms	-	p	den er einbaute	Das Suffix verweist auf den geraubten Balken, בבירה bezeichnet das Gebäude. Die Bava Kamma-Liste nennt „Bäder“.
 67a:1.16	הַמַּלְטְטִין	ה/מלטט	HTd/Ncmpa	-	y	die Einfassungen der Balkenlager	Nach Jastrow zu מלטט, genaue Bauteile unsicher.
 67a:1.19	הַמְּרִישׁוֹת	ה/מריש	HTd/Ncmpa	-	y	die Balken	-
 67a:3.12	קְצִיצְתָּא״	קציצתא	ANcfsd	-	y	ein Brett	-
@@ -1018,7 +1059,12 @@ ref	word	lemma	morph	subject	role	gloss	note
 70b:13.12	גְּנֵיבוּתָיךְ״	גניבותא	ANcfsc/Sp2ms	-	s	dein Diebesgut	-
 70b:16.3	תִּיקְּנֵי	קני	AVqi3fs	-	p	es soll in mein Eigentum übergehen	-
 70b:16.5	גְּנֵיבוּתָיךְ	גניבותא	ANcfsc/Sp2ms	-	s	dein Diebesgut	-
+71a:16.5	יֵאָכֵל	אכל	HVNi3ms	-	p	es darf gegessen werden	Die Punktierung יֵאָכֵל legt das Nifal nahe. Es geht um die versehentlich gekochte Speise. Die Bava Kamma-Liste nennt „gegessen werden“.
+71a:16.8	יֵאָכֵל	אכל	HVNi3ms	-	p	es darf gegessen werden	Im Fall absichtlichen Kochens verneint לא die Erlaubnis. Die Punktierung ist passiv. Die Bava Kamma-Liste nennt „gegessen werden“.
+71a:16.16	יֵאָכֵל	אכל	HVNi3ms	-	p	es darf gegessen werden	Nach Rabbi Jehuda gilt die Erlaubnis erst nach dem Schabbat. Die Form ist als Nifal punktiert. Die Bava Kamma-Liste nennt „gegessen werden“.
+71a:16.21	יֵאָכֵל	אכל	HVNi3ms	-	p	es darf gegessen werden	In לא יאכל עולמית ist das Essen der Speise dauerhaft untersagt. Die Punktierung ist passiv. Die Bava Kamma-Liste nennt „gegessen werden“.
 71b:11.25	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in beiden	שני אלו fasst zwei zuvor genannte Fälle zusammen. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+71b:15.18	דְּמֵת	ד/מות	HTr/Vqp3ms	-	p	als er starb	אביו ist Subjekt. כיון דמת führt die Rechtsfolge des Todes ein.
 72a:6.17	תִּידְחֲיַ	דחי	AVqi2ms/Sp3fs	-	p	du sollst sie zurückweisen	Verneint durch לא. Der ergänzte Schluss יהּ ist abgetrennt.
 72b:2.18	תִּידְחֲיַהּ	דחי	AVqi2ms/Sp3fs	-	p	du sollst sie zurückweisen	Verneint durch לא.
 72b:10.17	דְּצָיְיתַ	ד/ציית	ATr/Vqrmsa	2ms	p	dass du Gehör schenkst	Die Ergänzung ת ist abgetrennt.
@@ -1113,6 +1159,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 78b:18.14	וְשׁוּתָּפִים	ו/שותף	HC/Ncmpa	-	s	und Teilhaber	-
 79a:8.6	בְּשׁוֹמְרִים	ב/שומר	HR/Ncmpa	-	b	bei Verwahrern	-
 79a:12.6	תְּדַחֲיֵיהּ	דחי	AVqi2ms/Sp3ms	-	p	du sollst ihn zurückweisen	Verneint durch לא.
+79a:12.9	גַּנָּב	גנב	HNcmsa	-	s	ein Dieb	Der Relativsatz שגנב beschreibt den Täter. Die Punktierung גַּנָּב bestätigt das Nomen. Die Bava Kamma-Liste nennt „Dieb“.
 79b:1.2	דְּמִטַּלְטְלִין	ד/מיטלטלין	HTr/Ncmpa	-	g	beweglicher Sachen	-
 79b:3.8	מִטַּמַּרי	טמר	AVirmpa	-	p	sie verstecken sich	-
 79b:3.9	מִנַּיְיהוּ	מן	AR/Sp3mp	-	b	vor ihnen	Die Täter halten sich verborgen.
@@ -1122,6 +1169,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 79b:10.12	שֶׁבִּיטְּלוֹ	ש/בטל	HTr/Vpp3ms/Sp3ms	-	p	das er abhielt	Vergleichsangabe aus Maʾagarim 3918 mit בטל HVpp.
 80a:8.22	וַחֲזִירִים	ו/חזיר	HC/Ncmpa	-	s	und Schweine	Teil der geerbten Tiere.
 80a:8.23	בִּירוּשָּׁתוֹ	ב/ירושה	HR/Ncfsc/Sp3ms	-	b	in seiner Erbschaft	-
+80a:9.3	שֶׁנָּדַר	ש/נדר	HTr/Vqp3ms	-	p	der gelobte	מי שנדר bezeichnet jemanden, der ein Gelübde abgelegt hat. Das Partizip wäre נודר. Die Bava Kamma-Liste nennt „er legt das Gelübde ab“.
 80a:11.17	כְּלָבִים	כלב	HNcmpa	-	o	Hunde	Objekt von מגדלין.
 80a:11.18	כּוּפְרִין	כופרי	HAampa	-	a	vom Land	Bei כלבים eine Artbezeichnung. Auch „wild“ ist möglich.
 80a:11.19	וַחֲתוּלִים	ו/חתול	HC/Ncmpa	-	o	und Katzen	-
@@ -1229,6 +1277,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 83a:9.20	מֵישָׁט	שוט	AVqc	-	I	was das Umherfliegen betrifft	-
 83a:9.21	שָׁיְיטִי	שוט	AVqrmpa	-	p	sie fliegen umher	-
 83a:10.1	וּמֵישָׁט	ו/שוט	AC/Vqc	-	I	und das Umherfliegen	-
+83a:11.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	In ותיפוק ליה bezeichnet das Suffix an ל denjenigen, dem sich die Folgerung ergeben sollte. Die Bava Kamma-Liste nennt „ihm“.
 83a:11.8	בִּדְגוֹי	ב/ד/גוי	AR/Tr/Ncmsa	-	b	bei dem eines Nichtjuden	-
 83a:11.11	בִּדְהֶפְקֵר	ב/ד/הפקר	AR/Tr/Ncmsa	-	b	bei einem herrenlosen	-
 83b:15.3	נְיזָקִין	נזק	HNcmpa	-	o	Schäden	-
@@ -1255,6 +1304,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 84a:12.21	לְמִתַּבי	ל/יהב	AR/Vqc	-	I	zu geben	-
 84a:13.22	אָסְיָיא	אסיא	ANcmsd	-	o	einen Arzt	-
 84a:13.26	אָסְיָיא	אסיא	ANcmsd	-	o	einen Arzt	-
+84a:21.7	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Fall mit dem Esel gelangt vor Rav Pappa bar Schmuel. Das Suffix an קמי verweist auf ihn.
 84a:21.15	שׁוּמוּ	שום	AVqv2mp	-	p	schätzt	-
 84a:21.45	שׁוּמוּ	שום	AVqv2mp	-	p	schätzt	-
 84a:21.47	נִזְקֵיהּ	נזקא	ANcmsc/Sp3ms	-	o	seinen Schaden	-
@@ -1262,6 +1312,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 84a:21.55	שַׁיְימוּהּו	שום	AVqv2mp/Sp3ms	-	p	schätzt ihn	-
 84a:22.22	לֵיהּ	ל	AR/Sp3ms	-	o	ihn	Der Sprecher will ihn aus eigener Tasche abfinden. Die Bava Kamma-Liste nennt „ihm“.
 84a:22.23	מִדִּידִי	מן/דיד	AR/R/Sp1cs	-	b	aus meinem eigenen Vermögen	-
+84a:23.7	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Fall mit dem Rind gelangt vor Rava. Das Suffix an קמי verweist auf ihn.
 84a:23.12	שַׁיְימוּהּו	שום	AVqv2mp/Sp3ms	-	p	schätzt ihn	-
 84b:8.13	אַגְבִּי	גבי	AVap3ms	-	p	er ließ eintreiben	-
 84b:8.34	מַגְבֵּית	גבי	AVarmsa	2ms	p	du lässt eintreiben	-
@@ -1311,6 +1362,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 85b:14.10	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 85b:14.32	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 85b:15.30	אַפְחֲתֵיהּ	פחת	AVap3ms/Sp3ms	-	p	er hat seinen Wert gemindert	-
+86a:3.14	חֵרֵשׁ	חרש	HVpp3ms	-	p	er machte taub	Die Ergänzung חֵרֵשׁ neben החורש hat את אביו als Objekt. Jastrow nennt zu חרש dieselbe Variante für Bava Kamma 86a.
 86a:3.24	טִיפְּתָא	טיפתא	ANcfsd	-	s	ein Tropfen	-
 86a:6.6	וְצָוַוחי	ו/צוח	AC/Vqrmpa	-	p	und sie verursachen ihm Schmerzen	Die Zuordnung der Pluralform zu den Hautveränderungen ist unsicher.
 86a:7.34	דְּמֵי	דמים	HNcmpc	-	c	die Entschädigung für	Rava bemisst die Entschädigung nach dem täglichen Verdienstausfall. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
@@ -1354,6 +1406,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 88a:17.14	לְכִדְאָמְרִינַן	ל/כ/ד/אמר	AR/R/Tr/Vqrmpa	1cp	b	für das, was wir sagen	-
 88a:19.2	מִדִּכְתַב	מ/ד/כתב	AR/Tr/Vqp3ms	-	b	daraus, dass er schrieb	-
 88b:2.26	וְהָאָב	ו/ה/אב	HC/Td/Ncmsa	-	s	und der Vater	-
+88b:3.11	דְּמֵת	ד/מות	HTr/Vqp3ms	-	p	dass er starb	Der Sohn starb noch zu Lebzeiten des Vaters. Das Ereignis wird im Perfekt vorausgesetzt.
+88b:12.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix verweist auf Rav Jehuda, dem die Aussage vorgelegt wird.
 88b:15.13	לְאַבְרוֹחִינְהוּ	ל/ברח	AR/Vac/Sp3mp	-	I	um sie zu entziehen	Das Suffix bezieht sich auf die Vermögenswerte.
 88b:15.20	לְאַבְרוֹחִינְהוּ	ל/ברח	AR/Vac/Sp3mp	-	I	um sie zu entziehen	Das Suffix bezieht sich auf die Vermögenswerte.
 89a:4.7	לְיָדַן	ל/יד	AR/Ncfsc/Sp1cp	-	b	in unsere Hand	-
@@ -1369,11 +1423,13 @@ ref	word	lemma	morph	subject	role	gloss	note
 89b:2.12	תְּזַבְּנִינַּהּ	זבן	AVpi3fs/Sp3fs	-	p	sie soll sie verkaufen	-
 89b:2.15	לְבַעְלַהּ	ל/בעל	AR/Ncmsc/Sp3fs	-	i	ihrem Mann	-
 89b:2.16	בְּטוֹבַת	ב/טובה	HR/Ncfsc	-	b	zum Gegenwert	בטובת הנאה bezeichnet hier den erzielbaren Preis der bedingten Forderung. Die Bava Kamma-Liste nennt „beim Vorteil“.
+89b:4.8	לְהוֹצִיאָהּ	ל/יצא	HR/Vhc/Sp3fs	-	I	sich von ihr scheiden zu lassen	Das Suffix bezeichnet die Ehefrau. ל leitet den Infinitiv des Hifil ein. Die Bava Kamma-Liste nennt „sie brachte heraus“.
 89b:6.10	תְּזַבְּנַהּ	זבן	AVpi3fs/Sp3fs	-	p	sie soll sie verkaufen	-
 89b:7.3	נְפִישָׁא	נפיש	AAafsa	-	y	größer	-
 89b:7.4	כְּתוּבְּתַהּ	כתובה	HNcfsc/Sp3fs	-	s	ihre Ketubba	Verglichen wird die Höhe der Forderung. Die Bava Kamma-Liste nennt „ihre Ketubba“.
 89b:8.18	דְּמַפְסְדָא	ד/פסד	ATr/Varfsa	-	p	dass sie verliert	-
 90a:1.4	מַפְקִיעִים	פקע	HVhrmpa	-	p	sie lösen heraus	-
+90b:7.9	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rabbi Jehuda Nesia als Richter.
 90b:8.14	דַּחֲזֵיתָךְ	ד/חזי	ATr/Vqp1cs/Sp2ms	-	p	der ich dich sah	-
 90b:11.10	מֶעְבַּד	עבד	AVqc	-	I	zu vollziehen	-
 90b:14.23	פְּרָט	פרט	HR	-	r	ausgenommen	Leitet den Ausnahmefall mit ל ein.
@@ -1469,6 +1525,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 94b:2.12	הַנִּשְׁתַּנֵּית	ה/שנה	HTd/VDrfsa	-	a	die sich verändert hat	-
 94b:9.6	אֶקְרֵי	קרא	AVqi1cs	-	v	ich will lesen	-
 95a:1.15	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	אבנט wird hier als Gegenwert des Gürtels verstanden. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+95a:2.18	שֶׁבְּנָאוֹ	ש/בנה	HTr/Vqp3ms/Sp3ms	-	p	den er einbaute	Das Suffix verweist auf den geraubten Balken, בבירה bezeichnet das Gebäude. Die Bava Kamma-Liste nennt „Bäder“.
 95a:2.33	כִּדְלֵיתַהּ	כ/ד/לית	AR/Tr/Tn/Sp3fs	-	Vergleich	als wäre sie nicht da	-
 95a:9.16	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Nach Rabbi Meir muss der Färber den Wert der Wolle ersetzen. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 95a:9.18	דְּמֵי	דמים	HNcmpc	-	c	der Geldwert von	Der Wert der Wolle selbst wird als geschuldeter Betrag bestätigt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
@@ -1502,6 +1559,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 96b:5.18	שִׁיחְמַיְיהוּ	שיחמא	ANcmsc/Sp3mp	-	s	ihre Schwärzung	-
 96b:7.4	פַּדָּנָא	פדנא	ANcmsd	-	o	ein Gespann	-
 96b:7.5	דְּתוֹרֵי	ד/תורא	ATr/Ncmpa	-	g	von Rindern	-
+96b:7.18	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי kündigt Rav Nachman an, der den Ertrag schätzen lässt.
 96b:7.24	שׁוּמוּ	שום	AVqv2mp	-	p	schätzt	-
 96b:8.5	אַשְׁבֻּח	שבח	AVap3mp	-	p	sie brachten den Ertrag	-
 96b:8.12	נְשַׁיְּימוּ	שום	AVpi3mp	-	p	sie sollen schätzen	-
@@ -1541,9 +1599,17 @@ ref	word	lemma	morph	subject	role	gloss	note
 98a:10.15	הֶיזֵּיקַהּ	היזק	HNcmsc/Sp3fs	-	s	ihr Schaden	-
 98b:5.9	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 98b:5.19	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
+98b:6.29	נִגְמַר	גמר	HVNp3ms	-	p	es wurde gefällt	עד שלא נגמר דינו bezeichnet die Zeit vor dem Urteil über das Rind. דינו ist Subjekt des Nifal. Die Bava Kamma-Liste nennt „Abschluss der“.
+98b:6.30	דִּינוֹ	דין	HNcmsc/Sp3ms	-	s	das Urteil über ihn	Das Suffix verweist auf den Ochsen. דינו ist Subjekt des passiven נגמר.
 98b:10.16	מַעְרֵיקְנָא	ערק	AVarmsa	1cs	p	ich hätte fortgeschafft	-
 98b:10.17	לֵיהּ	ל	AR/Sp3ms	-	o	es	Objekt des Wegbringens. Die Bava Kamma-Liste nennt „ihm“.
 98b:10.20	מְסַרְתֵּיהּ	מסר	AVqp2ms/Sp3ms	-	p	du hast es übergeben	-
+98b:12.23	נִגְמַר	גמר	HVNp3ms	-	p	es wurde gefällt	עד שלא נגמר דינו bezeichnet die Zeit vor dem Urteil über das Rind. דינו ist Subjekt des Nifal. Die Bava Kamma-Liste nennt „Abschluss der“.
+98b:12.24	דִּינוֹ	דין	HNcmsc/Sp3ms	-	s	das Urteil über ihn	Das Suffix verweist auf den Ochsen. דינו ist Subjekt des passiven נגמר.
+98b:13.7	נִגְמַר	גמר	HVNp3ms	-	p	es wurde gefällt	עד שלא נגמר דינו bezeichnet die Zeit vor dem Urteil über das Rind. דינו ist Subjekt des Nifal. Die Bava Kamma-Liste nennt „Abschluss der“.
+98b:13.8	דִּינוֹ	דין	HNcmsc/Sp3ms	-	s	das Urteil über ihn	Das Suffix verweist auf den Ochsen. דינו ist Subjekt des passiven נגמר.
+98b:13.10	מִשֶּׁנִּגְמַר	מן/ש/גמר	HR/Tr/VNp3ms	-	p	nachdem gefällt worden war	מש־ leitet den Gegenfall nach dem Urteil ein. Die Bava Kamma-Liste nennt „vollendet werden“.
+98b:13.11	דִּינוֹ	דין	HNcmsc/Sp3ms	-	s	das Urteil über ihn	Wie im ersten Fall ist das Urteil über den Ochsen gemeint.
 98b:14.18	שֶׁהִרְקִיבוּ	ש/רקב	HTr/Vhp3cp	-	p	dass sie verfaulten	-
 98b:14.21	שֶׁהִרְקִיבוּ	ש/רקב	HTr/Vhp3cp	-	p	dass sie verfaulten	-
 98b:16.13	לִנְעֹץ	ל/נעץ	HR/Vqc	-	I	einzuschlagen	Vergleichsangabe aus Maʾagarim 20593 mit נעץ HVqc.
@@ -1570,6 +1636,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 99b:2.16	אַפְּרוּטָה	על/פרוטה	AR/Ncfsa	-	b	auf die Peruta	Gegenstand ihrer Aufmerksamkeit. Die Bava Kamma-Liste nennt „auf eine Peruta“.
 99b:2.21	דַּעְתַּהּ	דעת	HNcfsc/Sp3fs	-	s	ihr Augenmerk	-
 99b:2.22	אַמִּלְוָה	על/מלוה	AR/Ncfsa	-	b	auf das Darlehen	Gegenstück zur Peruta. Die Bava Kamma-Liste nennt „Gläubiger“.
+99b:7.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	למה ליה למימר fragt, warum er das sagen muss. Das Suffix steht direkt an ל. Die Bava Kamma-Liste nennt „ihm“.
 99b:8.26	מוֹחָךְ	מוח	HNcmsc/Sp2ms	-	s	dein Verstand	-
 99b:9.19	וְקָאָמְרִיתוּ	ו/קא/אמר	AC/T/Vqp2mp	-	v	und ihr sagt	-
 99b:10.8	קל״ן	קלן	HT	-	F	Merkhilfe	-
@@ -1580,6 +1647,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 99b:15.42	וְאֶפְטְרָךְ	ו/פטר	AC/Vqi1cs/Sp2ms	-	p	und ich werde dich freisprechen	-
 99b:17.15	נִיפּוּלִין	ניפול	HNcmpa	-	g	aus zerfallenen Stücken	פת ניפולין meint wohl missratenes Brot. Die genaue Bezeichnung ist unsicher.
 99b:18.2	מַגְרוּמְתָּא	מגרומתא	ANcfsd	-	s	ein Fall fehlerhafter Schlachtung	-
+99b:18.4	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Fall der fehlerhaften Schlachtung wird Rav vorgelegt. Das Suffix an קמי verweist auf ihn.
 99b:18.9	מִלְּשַׁלּוֹמֵי	מ/ל/שלם	AR/R/Vpc	-	I	vom Bezahlen	-
 99b:18.10	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 99b:20.6	מְזַכֶּה	זכה	HVprmsa	-	p	ich spreche frei	Vergleichsangabe aus Maʾagarim 9213 mit זכי HVprfsa.
@@ -1643,6 +1711,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 103a:3.46	דְּמִינָּךְ	ד/מן	ATr/R/Sp2ms	-	b	dass von dir	-
 103a:4.5	אַכִּיתָּנָא	על/כיתנא	AR/Ncmsd	-	b	für Flachs	-
 103a:4.10	מָרָווֹתֵיהּ	מר	ANcmpc/Sp3ms	-	s	seine Eigentümer	-
+103a:4.13	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rav Kahana wendet sich wegen des Flachses an Rav. Ihn nimmt das Suffix vorweg.
 103a:4.18	אֶעְבֵּיד	עבד	AVqi1cs	-	p	ich soll tun	-
 103a:4.20	אֶישְׁקֹיל	שקל	AVqi1cs	-	p	ich soll nehmen	-
 103a:4.21	זוּזַאי	זוז	ANcmpc/Sp1cs	-	o	mein Geld	-
@@ -1689,6 +1758,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 105b:24.11	אִשְׁתְּמִיטְנָא	שמט	AVirmsa	1cs	p	ich weiche aus	-
 105b:24.13	אַדְּאָזֵילְנָא	עד/ד/אזל	AR/Tr/Vqrmsa	1cs	D	bis ich gehe	-
 106a:7.9	דְּנִשְׁבַּע	ד/שבע	HTr/VNp3ms	-	p	dass er schwor	חוץ לבית דין bestimmt den Ort des Schwurs.
+106a:7.23	נִגְנַב״	גנב	HVNp3ms	-	p	es wurde gestohlen	Der Verwahrer beantwortet die Frage nach dem hinterlegten Gut. פקדון ist das erschlossene Subjekt. Die Bava Kamma-Liste nennt „Dieb“.
 106a:8.17	מְשַׁנֵּינָא	שני	AVprmsa	1cs	v	ich antworte	-
 106a:9.13	מַשְׁכּוֹנֵי	משכן	AVpc	-	I	zu verpfänden	Mit נפשך im Sinne von „dich festlegen“.
 106a:9.20	לְפָרוֹשַׁהּ	ל/פרש	AR/Vpc/Sp3fs	-	I	um sie zu erklären	-
@@ -1715,6 +1785,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 108a:11.10	חֲמִישִׁיּוֹת	חמישית	HNcfpa	-	o	Fünftel	-
 108b:8.12	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 108b:8.13	אִסְתְּלִיקְתּוּ	סלק	AVip2mp	-	p	ihr seid ausgeschieden	-
+108b:9.2	נִגְנְבָה	גנב	HVNp3fs	-	p	sie wurde gestohlen	נגנבה באונס bezeichnet den Diebstahl des anvertrauten Tiers unter unabwendbaren Umständen. Die Bava Kamma-Liste nennt „Dieb“.
+108b:12.6	נִגְנְבָה	גנב	HVNp3fs	-	p	sie wurde gestohlen	נגנבה באונס bezeichnet den Diebstahl des anvertrauten Tiers unter unabwendbaren Umständen. Die Bava Kamma-Liste nennt „Dieb“.
 108b:12.26	דְּ	ד	ATr	-	l	dass	Vor dem geteilten Verb ד[א]הדרה. Die Bava Kamma-Liste nennt „von“.
 108b:12.27	אַ	הדר	AVap3ms/Sp3fs	-	p	er gab sie zurück	Das ergänzte א ist vom Rest des Verbs ד[א]הדרה getrennt.
 108b:12.28	הְדְּרַהּ	הדר	AVap3ms/Sp3fs	-	p	er gab sie zurück	Fortsetzung nach dem abgetrennten Afel-Präfix א. Das folgende הדרה hat das Tier als Subjekt.
@@ -1722,6 +1794,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 109a:2.16	אָבִי״	אב	HNcmsc/Sp1cs	-	s	mein Vater	-
 109b:2.6	כְּשֶׁגָּזַל	כ/ש/גזל	HR/Tr/Vqp3ms	-	b	als er beraubte	-
 109b:8.15	כְּשֶׁיִּכָּנֵס	כ/ש/כנס	HR/Tr/VNi3ms	-	D	sobald es eintritt	-
+109b:15.5	שֶׁבָּא	ש/בוא	HTr/Vqrmsa	-	p	der kommt	ומקריב und die wiederholbare Handlung בכל עת sprechen für ein Partizip.
 110a:17.19	וּבִגְנֵיבַת	ו/ב/גניבה	HC/R/Ncfsc	-	b	und vom Diebstahl an	-
 110b:3.6	דִּיהוֹיָרִיב	ד/יהויריב	ATr/Np	-	g	der Priestergruppe Jehojariv	-
 110b:13.2	הַמְקַיְּימָן	ה/קיים	HTd/Vprmsa/Sp3fp	-	s	wer sie einhält	-
@@ -1746,6 +1819,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 112a:7.23	אַזּוֹקֵי	נזק	AVac	-	I	Schaden anzurichten	-
 112a:8.24	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Für das verzehrte Fleisch wird ein ermäßigter Preis angesetzt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Bava Kamma-Liste nennt „Blut“ als Formvorschlag.
 112a:11.26	שֶׁאִיסּוּר	ש/איסור	HTr/Ncmsc	-	s	dass das Verbot	-
+112a:14.11	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rabbi Avin, dem der Streit vorgetragen wird.
 112a:15.10	דְּאַחְזַקִי	ד/חזק	ATr/Vap1cs	-	p	dass ich Besitz erlangt habe	-
 112b:1.18	בְּצִידָּךְ	ב/צד	HR/Ncmsc/Sp2ms	-	R	neben dir	-
 112b:1.25	לְאַפְקוֹעַן	ל/פקע	AR/Vac/Sp1cs	-	I	um mich um mein Recht zu bringen	-
@@ -1763,6 +1837,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 113a:4.25	מְקָרְעִינַן	קרע	AVprmpa	1cp	p	wir zerreißen	-
 113a:6.10	דְּאַזְמְנַהּ	ד/זמן	ATr/Vap3ms/Sp3fs	-	p	die er vorlud	-
 113a:6.14	כְּתֻיב	כתב	AVqsmsa	-	p	es war geschrieben	Die Punktierung legt eine passive Lesung nahe.
+113a:9.18	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Ankommenden stehen im Plural. Das Singularsuffix verweist auf Rav Nachman.
 113a:9.24	לְדִידְכוּ	ל/דיד	AR/R/Sp2mp	-	b	für euch selbst	Die Frage betrifft den Zweck der Versammlung.
 113a:9.25	כִּנּוּפַיְיכוּ	כינופא	ANcmsc/Sp2mp	-	s	eure Versammlung	-
 113a:19.5	לֶהָרָגִין	ל/הרג	HR/Ncmpa	-	b	gegenüber Gewalttätern	-
@@ -1830,12 +1905,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 114b:30.17	כֵלַיִי	כלי	HNcmpc/Sp1cs	-	s	meine Sachen	-
 114b:31.19	וְאַנְבּוּרְקְרָאוֹת	ו/אנבורקרא	HC/Ncfpa	-	s	und Bündel	Nach Jastrow zu אמבורקלון hier Bündel von Gegenständen.
 114b:36.3	דִּקְנָנְהוּ	ד/קני	ATr/Vqp3ms/Sp3mp	-	p	dass er sie erwarb	-
+115a:14.20	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Sache mit dem gestohlenen Mantel kommt vor Rav Huna. Das Suffix bezeichnet den Richter.
 115a:14.29	עֲבִיטָךְ	עביט	ANcmsc/Sp2ms	-	o	dein Pfand	-
 115a:16.23	לְבִישׁוּתָא	ל/בישותא	AR/Ncfsd	-	b	für Schlechtigkeit	-
 115a:16.24	לִגְנִיבוּתָא	ל/גניבותא	AR/Ncfsd	-	b	für Diebstahl	-
 115a:22.3	נָאזִי	נאזי	ANp	-	N	Nasi	-
 115a:22.16	אוֹזְפֵיהּ	יזף	AVap3ms/Sp3ms	-	p	er lieh ihm	-
 115a:22.17	אַרְבְּעָה	ארבע	HAcmsa	-	z	vier	Zahl der zusätzlich geliehenen Sus.
+115a:22.24	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי weist auf Ravina voraus, zu dem man nach Ermittlung des Diebes geht.
 115a:23.19	אַ	הדר	AVav2ms	-	p	gib zurück	Das ergänzte א in ו[א]הדר wird getrennt gezählt.
 115a:25.5	לְפַפּוּנָאָה	ל/פפונאה	AR/Np	-	i	einem Mann aus Papuna	-
 115a:25.9	פַּפּוּנָאָה	פפונאה	ANp	-	s	der Mann aus Papuna	-
@@ -1879,8 +1956,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 116b:20.11	דְּאַנְסוּהּ	ד/אנס	ATr/Vqp3mp/Sp3ms	-	p	dass sie ihn zwangen	-
 116b:20.16	אַחְוֹיֵי	חוי	AVac	-	I	zu zeigen	-
 116b:20.17	אַרְעָתֵיהּ	ארעא	ANcfpc/Sp3ms	-	o	seine Grundstücke	-
+116b:21.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי nennt vorweg den Richter Rav Nachman.
 117a:2.3	דְּמִקְּנָסָא	ד/מ/קנסא	ATr/R/Ncmsd	-	b	dass aus einer Geldbuße	Vergleichsangabe aus Maʾagarim 29301 mit ד/מן/קנס ATr/R/Ncmsa.
+117a:10.9	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי weist auf Rava voraus, der nach dem konkreten Fall fragt.
 117a:10.16	לִידָךְ	ל/יד	HR/Ncfsc/Sp2ms	-	b	in deine Hand	-
+117a:13.24	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rav Aschi, vor dem der Fall verhandelt wird.
 117a:13.27	פַּטְרִינֵּיהּ	פטר	AVqp3mp/Sp3ms	-	p	sie sprachen ihn frei	Die Pluralform steht wohl für das Gericht Rav Aschis.
 117a:15.9	הוֹשֵׁיט	ישט	HVhv2ms	-	p	reiche	Vergleichsangabe aus Maʾagarim 13949 mit ישׁט HVhv.
 117a:16.4	הוֹשֵׁיט״	ישט	HVhv2ms	-	q	„reiche“	Vergleichsangabe aus Maʾagarim 13949 mit ישׁט HVhv.
@@ -1889,6 +1969,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 117a:17.21	בָּ	ב	AT	-	x	ergänztes Bet	Einzelbuchstabe im Amtstitel לפרהג[ב]נא. Der Code ist behelfsmäßig.
 117a:17.22	נָא	פרהגבנא	ANcmsd	-	e	Ende des Amtstitels	נא schließt לפרהג[ב]נא ab und hat hier keine eigene Bedeutung als Bitte.
 117a:18.6	אַתִּיבְנָא	על/תיבנא	AR/Ncmsd	-	b	auf das Stroh	-
+117a:18.9	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rav, der das Anzeigen des Strohs untersagt.
 117a:18.14	תַּחְוֵי	חוי	AVai2ms	-	p	du sollst zeigen	Durch לא verneint.
 117a:18.16	תַּחְוֵי	חוי	AVai2ms	-	p	du sollst zeigen	Durch לא verneint.
 117a:19.13	תּוֹא	תוא	HNcmsa	-	s	eine Wildantilope	Die Tierart ist unsicher.
@@ -1915,9 +1996,12 @@ ref	word	lemma	morph	subject	role	gloss	note
 117b:3.1	תַּיְּירֵיהּ	תייר	AVpp3ms/Sp3ms	-	p	er weckte ihn	Im Kontext das Erwecken des Verstorbenen. Der Verbalansatz bleibt unsicher.
 117b:3.2	אוֹקְמֵיהּ	קום	AVap3ms/Sp3ms	-	p	er richtete ihn auf	Der Verstorbene ist gerade wieder erwacht. Die Bava Kamma-Liste nennt „er stellte es auf“.
 117b:5.2	לְחַיּוֹבֵיהּ	ל/חייב	AR/Vpc/Sp3ms	-	I	ihn haftbar zu machen	-
+117b:8.15	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	דרבה nennt Rabba als den Richter, den das Suffix an קמי vorwegnimmt.
 117b:9.7	דְּפִדְיוֹן	ד/פדיון	HTr/Ncmsc	-	g	zur Auslösung	Vergleichsangabe aus Maʾagarim 25124 mit ד/פדיון ATr/Ncmsa.
 117b:9.8	שְׁבוּיִים	שבה	HVqsmpa	-	g	der Gefangenen	פדיון שבויים bezeichnet den Freikauf Gefangener. Die Bava Kamma-Liste nennt „Gefangene“.
+117b:9.16	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	דרבא nennt hier Rava als den Richter, den das Suffix an קמי vorwegnimmt.
 117b:10.12	לְאַטְבּוֹעֵי	ל/טבע	AR/Vac	-	I	zum Sinken zu bringen	-
+117b:10.25	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	דרבה nennt Rabba als den Richter, den das Suffix an קמי vorwegnimmt.
 117b:11.16	נִרְדׇּף	רדף	HVNrmsa	-	B	des Verfolgten	-
 117b:12.1	וְנִרְדׇּף	ו/רדף	HC/VNrmsa	-	s	und ein Verfolgter	-
 117b:13.11	נִרְדׇּף	רדף	HVNrmsa	-	B	des Verfolgten	-
@@ -1926,6 +2010,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 118a:4.27	לְאַהְדֹּרִינְהוּ	ל/הדר	AR/Vac/Sp3mp	-	I	sie zurückzugeben	-
 118b:1.6	וְאַנְקְטַהּ	ו/נקט	AC/Vap3ms/Sp3fs	-	p	und er gewöhnte sie an	Gemeint sind die Wege aus der Herde.
 118b:2.11	דְּאַגְבַּהּ	ד/גבה	ATr/Vap3ms	-	p	dass er aufhob	-
+118b:2.28	נִגְנַב	גנב	HVNp3ms	-	p	es wurde gestohlen	Das Lamm ist Subjekt der beiden Alternativen מת und נגנב. Die Bava Kamma-Liste nennt „Dieb“.
 118b:3.6	דִּמְנִי	ד/מני	ATr/Vqp3ms	-	p	dass er zählte	-
 118b:3.9	מְנִי	מני	AVqp3ms	-	p	er zählte	-
 118b:4.17	רַב	רב	HNp	-	S	Rav	Hier ist Rav selbst der Gelehrte, der eine Ausnahme zugesteht.
@@ -1954,6 +2039,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 119b:7.11	פּוּנְקָלִין	פונקלין	HNcmpa	-	o	Spulenfäden	Nach Jastrow zu פונקלין beim Weber.
 119b:7.14	פַּקְיעִיּוֹת	פקיעית	HNcfpa	-	g	von Garnknäueln	-
 119b:10.10	דּוּגְמוֹת	דוגמה	HNcfpa	-	o	Muster	-
+119b:10.23	טְוִוי	טוה	HVqsmsa	-	o	Gesponnenes	Das Partizip bezeichnet Garn im Vergleich zu fertigen Stoffen. Es ist Objekt zu שקיל. Die Bava Kamma-Liste nennt „brate“.
 119b:10.29	נַמְטֵי	נמטא	ANcmpa	-	y	Filzdecken	-
 119b:11.5	לְעַבְּדָן	ל/עבדן	HR/Ncmsa	-	i	einem Gerber	-
 119b:11.6	הַקִּיצּוּעִין	ה/קיצוע	HTd/Ncmpa	-	s	die abgeschnittenen Ränder	-

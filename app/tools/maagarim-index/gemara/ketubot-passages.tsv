@@ -163,14 +163,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:9.20	מָצְיָא	מצי	AVqrfsa	-	H	kann sie	-
 2a:9.21	אָמְרָה	אמר	AVqp3fs	-	v	sagen	-
 2a:9.22	לֵיהּ	ל	AR/Sp3ms	-	i	zu ihm	-
-2a:9.23	נִסְתַּחֲפָה	סחף	HVNp3fs	-	p	wurde weggeschwemmt	Das Bild „Sein Feld wurde weggeschwemmt“ weist das Risiko der verhinderten Eheschließung dem Mann zu. נסתחפה ist der Form nach feminin.
+2a:9.23	נִסְתַּחֲפָה	סחף	HVDp3fs	-	p	wurde weggeschwemmt	Das Bild „Sein Feld wurde weggeschwemmt“ weist das Risiko der verhinderten Eheschließung dem Mann zu. נסתחפה ist der Form nach feminin. Das ת nach ס kennzeichnet das Nitpael. Der frühere Ansatz als Nifal erklärt dieses ת nicht.
 2a:9.24	שָׂדֵהוּ״	שדה	HNcmsc/Sp3ms	-	s	sein Feld	Das Bild „Sein Feld wurde weggeschwemmt“ weist das Risiko der verhinderten Eheschließung dem Mann zu. נסתחפה ist der Form nach feminin.
 2a:10.1	וְאִם	ו/אם	HC/C	-	k	und wenn	-
 2a:10.2	תִּמְצֵי	מצא	AVqi2ms	-	F	du dazu kommst	-
 2a:10.3	לוֹמַר	ל/אמר	HR/Vqc	-	I	zu sagen	-
 2a:10.4	אָמְרָה	אמר	AVqp3fs	-	v	sie sagt	-
 2a:10.5	לֵיהּ	ל	AR/Sp3ms	-	i	zu ihm	-
-2a:10.6	נִסְתַּחֲפָה	סחף	HVNp3fs	-	p	wurde weggeschwemmt	Das Bild „Sein Feld wurde weggeschwemmt“ weist das Risiko der verhinderten Eheschließung dem Mann zu. נסתחפה ist der Form nach feminin.
+2a:10.6	נִסְתַּחֲפָה	סחף	HVDp3fs	-	p	wurde weggeschwemmt	Das Bild „Sein Feld wurde weggeschwemmt“ weist das Risiko der verhinderten Eheschließung dem Mann zu. נסתחפה ist der Form nach feminin. Das ת nach ס kennzeichnet das Nitpael. Der frühere Ansatz als Nifal erklärt dieses ת nicht.
 2a:10.7	שָׂדֵהוּ״	שדה	HNcmsc/Sp3ms	-	s	sein Feld	Das Bild „Sein Feld wurde weggeschwemmt“ weist das Risiko der verhinderten Eheschließung dem Mann zu. נסתחפה ist der Form nach feminin.
 2a:10.8	פֵּירְסָה	פרס	HVpp3fs	-	p	bei ihr setzte ein	-
 2a:10.9	נִדָּה	נדה	HNcfsa	-	F	die Menstruation	-
@@ -184,7 +184,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 2b:1.2	מָצְיָא	מצי	AVqrfsa	-	H	sie kann	-
 2b:1.3	אָמְרָה	אמר	AVqp3fs	-	v	sagen	-
 2b:1.4	לֵיהּ	ל	AR/Sp3ms	-	i	zu ihm	-
-2b:1.5	נִסְתַּחֲפָה	סחף	HVNp3fs	-	p	wurde weggeschwemmt	Die Wendung aus 2a wird hier unter zwei verschiedenen Voraussetzungen wiederholt.
+2b:1.5	נִסְתַּחֲפָה	סחף	HVDp3fs	-	p	wurde weggeschwemmt	Die Wendung aus 2a wird hier unter zwei verschiedenen Voraussetzungen wiederholt. Das ת nach ס kennzeichnet das Nitpael. Der frühere Ansatz als Nifal erklärt dieses ת nicht.
 2b:1.6	שָׂדֵהוּ״	שדה	HNcmsc/Sp3ms	-	s	sein Feld	-
 2b:1.7	כִּי	כי	AC	-	k	wenn	-
 2b:1.8	תִּיבְּעֵי	בעי	AVii3fs	-	p	sich die Frage stellt	-
@@ -201,7 +201,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 2b:1.19	מָצְיָא	מצי	AVqrfsa	-	H	kann sie	-
 2b:1.20	אָמְרָה	אמר	AVqp3fs	-	v	sagen	-
 2b:1.21	לֵיהּ	ל	AR/Sp3ms	-	i	zu ihm	-
-2b:1.22	נִסְתַּחֲפָה	סחף	HVNp3fs	-	p	wurde weggeschwemmt	Die Wendung aus 2a wird hier unter zwei verschiedenen Voraussetzungen wiederholt.
+2b:1.22	נִסְתַּחֲפָה	סחף	HVDp3fs	-	p	wurde weggeschwemmt	Die Wendung aus 2a wird hier unter zwei verschiedenen Voraussetzungen wiederholt. Das ת nach ס kennzeichnet das Nitpael. Der frühere Ansatz als Nifal erklärt dieses ת nicht.
 2b:1.23	שָׂדֵהוּ״	שדה	HNcmsc/Sp3ms	-	s	sein Feld	-
 2b:1.24	אוֹ	או	HC	-	k	oder	-
 2b:1.25	דִלְמָא	דלמא	AD	-	f	vielleicht	-
@@ -286,6 +286,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 3b:3.8	הָרְבִיעִי	ה/רביעי	HTd/Aomsa	-	a	dem vierten	Der vierte Tag der Woche ist Mittwoch. Voraus gehen drei Tage für die Vorbereitung der Hochzeitsmahlzeit.
 3b:4.6	בְּיוֹם	ב/יום	HR/Ncmsc	-	D	am Tag	-
 3b:4.7	הָרְבִיעִי	ה/רביעי	HTd/Aomsa	-	a	dem vierten	Der vierte Tag der Woche ist Mittwoch. Voraus gehen drei Tage für die Vorbereitung der Hochzeitsmahlzeit.
+4a:7.12	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	מסייע ליה bezieht die Unterstützung auf Rabbi Jochanan. Die Person ist als Suffix an ל ausgedrückt. Die Ketubot-Liste nennt „ihm“.
 5a:6.1	אִיבַּעְיָא	בעי	AVip3fs	-	p	es stellte sich die Frage	-
 5a:6.2	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	-
 5a:6.3	בְּתוּלָה	בתולה	HNcfsa	-	s	eine Jungfrau	-
@@ -343,6 +344,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 5a:7.34	חָיְישִׁינַן	חיש	AVqrmpa	1cp	p	fürchten wir	-
 7a:7.29	הַ	ה	HTd	-	x	der	Der Artikel steht in runden Klammern vor צורך.
 7a:7.30	צוֹרֶךְ	צורך	HNcmsa	-	g	Bedarf	-
+8b:5.61	נֶחְתַּם	חתם	HVNp3ms	-	p	wurde besiegelt	Das nachgestellte גזר דינו bezeichnet das Urteil als Subjekt des Nifalperfekts. Die Ketubot-Liste nennt „wurde besiegelt“.
 9a:10.12	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	durch zwei	Zahlwort im Status constructus vor עֵדִים. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 9b:2.1	אָמַר	אמר	AVqp3ms	-	v	sagte	-
 9b:2.2	אַבָּיֵי	אביי	ANp	-	S	Abaje	-
@@ -361,6 +363,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 9b:2.19	מִשּׁוּם	משום	AR	-	r	wegen	-
 9b:2.20	אִיקָּרוֹרֵי	קרר	AVPc	-	I	des Abkühlens	Gemeint ist die Sorge, der Mann könnte sich bis zum nächsten Gerichtstag beruhigen und die Klage unterlassen.
 9b:2.21	דַעְתָּא	דעת	ANcfsd	-	g	seiner Erregung	Gemeint ist die Sorge, der Mann könnte sich bis zum nächsten Gerichtstag beruhigen und die Klage unterlassen.
+10a:8.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rav Nachman ist Ziel der Vorsprache. ל steht vor קמי. Die Ketubot-Liste nennt „vor ihn“.
 10b:6.7	זְכֵה	זכה	HVqv2ms	-	p	freue dich	-
 10b:6.8	בְּמִקָּחֶךָ״	ב/מקח	HR/Ncmsc/Sp2ms	-	b	an deinem Erwerb	-
 10b:6.16	נִתְחַיַּיבְ	חייב	HVDp2ms	-	p	du bist verpflichtet	נתחייב[ת] ist durch Klammern geteilt. Die ergänzte Endung markiert die Anrede. Diese Überlieferung unterscheidet sich von זכה.
@@ -368,25 +371,52 @@ ref	word	lemma	morph	subject	role	gloss	note
 10b:6.18	בְּמִקָּחֶךָ״	ב/מקח	HR/Ncmsc/Sp2ms	-	b	durch deinen Erwerb	-
 10b:6.24	נִתְחַיַּיבְ	חייב	HVDp2ms	-	q	du bist verpflichtet	נתחייב[ת] ist durch Klammern geteilt. Die ergänzte Endung markiert die Anrede. Diese Überlieferung unterscheidet sich von זכה.
 10b:6.25	תָּ	חייב	HVDp2ms	-	U	Endung der zweiten Person	נתחייב[ת] ist durch Klammern geteilt. Die ergänzte Endung markiert die Anrede. Diese Überlieferung unterscheidet sich von זכה.
+13b:17.5	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Verlobten treten vor Rav Josef. Das Singularsuffix an קמי bezeichnet ihn. Die Ketubot-Liste nennt „vor ihn“.
 17b:12.13	מְ	מחי	AVprmsa	-	U	Partizippräfix	Das erste Mem von [מ]מחי steht in Klammern. Die Form bezeichnet den Einspruch des Abwesenden.
 17b:12.14	מַחֵי	מחי	AVprmsa	-	p	Einspruch erheben	Das erste Mem von [מ]מחי steht in Klammern. Die Form bezeichnet den Einspruch des Abwesenden.
 20a:2.16	דְּהָוְיָ	ד/הוי	ATr/Vqrfsa	-	K	dass sie ist	Das eingeklammerte Alef gehört zu דהוי[א]. Bezug auf die Zeugenaussage.
 20a:2.17	א	הוי	AVqrfsa	-	U	feminine Endung	Das eingeklammerte Alef gehört zu דהוי[א]. Bezug auf die Zeugenaussage.
+21b:10.14	וְקָרָא	ו/קרא	HC/Vqp3ms	-	p	und jemand erhob	ערער bezeichnet den Einwand gegen einen der drei Männer. Die Verbindung קרא ערער ist hebräisch.
+22b:2.12	נִתְגָּרְשָׁה״	גרש	HVDp3fs	-	p	sie wurde geschieden	Die erste Zeugengruppe bestätigt die Scheidung. Das נ kennzeichnet Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
+22b:2.16	נִתְגָּרְשָׁה״	גרש	HVDp3fs	-	p	sie wurde geschieden	Die zweite Zeugengruppe verneint mit לא die Scheidung. Die Form bleibt Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
+22b:4.21	נִתְגָּרְשָׁה״	גרש	HVDp3fs	-	p	sie wurde geschieden	Die erste Zeugengruppe bestätigt die Scheidung. Das נ kennzeichnet Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
+22b:4.25	נִתְגָּרְשָׁה״	גרש	HVDp3fs	-	p	sie wurde geschieden	Die zweite Zeugengruppe verneint mit לא die Scheidung. Die Form bleibt Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
+22b:7.5	נִתְגָּרְשָׁה״	גרש	HVDp3fs	-	p	sie wurde geschieden	Ein einzelner Zeuge bestätigt die Scheidung. נתגרשה ist eine Nitpaelbildung. Die Ketubot-Liste nennt „sie wurde geschieden“.
+22b:7.17	נִתְגָּרְשָׁה	גרש	HVDp3fs	-	p	sie wurde geschieden	האי דקאמר greift die Aussage des einzelnen Zeugen wieder auf. Die Form mit נ steht im Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
+22b:10.10	גֵּירְשָׁהּ״	גרש	HVpp3ms/Sp3fs	-	p	er hat sich von ihr scheiden lassen	Die Zeugen datieren die Scheidung mit עכשיו. Die Frau ist Objekt des aktiven Pielverbs. Die Ketubot-Liste nennt „er schied sich von ihr“.
+22b:11.20	נִתְגָּרְשָׁה״	גרש	HVDp3fs	-	p	sie wurde geschieden	Die erste Zeugengruppe bestätigt die Scheidung. Das נ kennzeichnet Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
+22b:11.24	נִתְגָּרְשָׁה״	גרש	HVDp3fs	-	p	sie wurde geschieden	Die zweite Zeugengruppe verneint mit לא die Scheidung. Die Form bleibt Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
+23a:3.5	נִתְגָּרְשָׁה״	גרש	HVDp3fs	-	p	sie wurde geschieden	Ein einzelner Zeuge bestätigt die Scheidung. נתגרשה ist eine Nitpaelbildung. Die Ketubot-Liste nennt „sie wurde geschieden“.
+23a:3.10	נִתְגָּרְשָׁה״	גרש	HVDp3fs	-	p	sie wurde geschieden	Der zweite Einzelzeuge widerspricht mit לא. Das נ gehört zur Nitpaelbildung. Die Ketubot-Liste nennt „sie wurde geschieden“.
+23a:6.10	שֶׁנִּתְגָּרְשָׁה״	ש/גרש	HTr/VDp3fs	-	p	dass sie geschieden wurde	Die Zeugen sagen, sie hätten den Vorgang nicht gesehen. ש leitet den Inhalt zu ראינוה ein, gefolgt von Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
+27a:14.9	וְהָלַךְ	ו/הלך	HC/Vqp3ms	-	p	und er ging	Der erste Mann nimmt einen der beiden Wege. הָלַךְ ist als Qal punktiert.
+27a:14.16	וְהָלַךְ	ו/הלך	HC/Vqp3ms	-	p	und er ging	Nun nimmt der andere Mann den zweiten Weg. Die Punktierung bleibt Qal.
+27b:3.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Vorsprache gilt Rava. ל markiert das Ziel. Die Ketubot-Liste nennt „vor ihn“.
+27b:11.28	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי nimmt Rav Chisda vorweg. ל bezeichnet die Richtung. Die Ketubot-Liste nennt „vor ihn“.
+28a:5.48	שֶׁנִּתְגָּרְשָׁה	ש/גרש	HTr/VDp3fs	-	p	dass sie geschieden wurde	מן הנשואין präzisiert, dass die Ehe bereits geschlossen war. Form mit נ im Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
+28a:6.5	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Verlobten kommen vor Rava. ל bezeichnet das Ziel. Die Ketubot-Liste nennt „vor ihn“.
 28a:6.34	דְּ	ד	ATr	-	l	dass	-
 28a:6.35	קָא	קא	AT	-	x	gerade	Die Aspektpartikel ist eingeklammert.
 28a:6.36	גָּיְיסִי	גיס	AVqrmpa	-	p	sie vertraut sind	-
 28a:6.37	בַּהֲדָדֵי	ב/הדדי	AR/Pp3mp	-	b	miteinander	-
+31b:10.19	דְּמֵת	ד/מות	HTr/Vqp3ms	-	p	dass es verendete	Entscheidend ist der Ort, an dem das Tier starb. Das Verb nimmt ומת aus dem zitierten Fall auf.
 34b:6.24	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Die Erben ersetzen den Wert des verzehrten Fleisches zum ermäßigten Preis. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
 36b:4.18	דִּשְׁטָרָא	ד/שטרא	ATr/Ncmsd	-	s	dass die Urkunde	-
 36b:4.19	דְּ	ד	ATr	-	l	die	Das zweite ד steht in Klammern vor זייפא. Die syntaktische Anbindung bleibt unsicher.
 36b:4.20	זַיְיפָא	זייפא	AAamsd	-	y	gefälscht	-
 36b:4.21	הוּא	הוא	APp3ms	-	K	ist	-
+38a:9.17	וְנִתְגָּרְשָׁה	ו/גרש	HC/VDp3fs	-	p	und sie wurde geschieden	Die Scheidung folgt auf die Verlobung der jungen Frau. Beide Verben stehen im Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
+38a:9.51	וְנִתְגָּרְשָׁה	ו/גרש	HC/VDp3fs	-	p	und sie wurde geschieden	Die Scheidung folgt auf die Verlobung der jungen Frau. Beide Verben stehen im Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
+38b:1.11	וְנִתְגָּרְשָׁה	ו/גרש	HC/VDp3fs	-	p	und sie wurde geschieden	Die Scheidung folgt auf die Verlobung der jungen Frau. Beide Verben stehen im Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
+40a:6.10	וְנִתְגָּרְשָׁה	ו/גרש	HC/VDp3fs	-	p	und sie wurde geschieden	Der Vergleich mit der Waise betrifft die nach der Verlobung geschiedene Frau. Die Verbform mit נ ist Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
+40a:6.18	וְנִתְגָּרְשָׁה	ו/גרש	HC/VDp3fs	-	p	und sie wurde geschieden	Der Vergleich mit der Waise betrifft die nach der Verlobung geschiedene Frau. Die Verbform mit נ ist Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
 42b:2.29	מִנַּיִן	מנין	HPi	-	f	woher	-
 42b:2.30	תַּלְמוּד	תלמוד	HNcmsa	-	q	die Schrift lehrt	-
 42b:2.31	לוֹמַר	ל/אמר	HR/Vqc	-	q	indem sie sagt	-
 42b:2.32	וּמָעֲלָה	ו/מעל	HC/Vqp3fs	-	q	und sie beging	Im Zitat aus Lev 5,21 steht מַעַל als Objekt zum Verb derselben Wurzel. Die feminine Verbform bezieht sich auf נפש im Vers.
 42b:2.33	מַעַל״	מעל	HNcmsa	-	o	einen Treubruch	Im Zitat aus Lev 5,21 steht מַעַל als Objekt zum Verb derselben Wurzel. Die feminine Verbform bezieht sich auf נפש im Vers.
 42b:2.34	רִיבָּה	רבה	HVpp3ms	-	p	er schloss weitere Fälle ein	-
+46a:14.4	שְׂכָרָן	שכר	HVqp3ms/Sp3fp	-	p	er warb sie an	Gefragt ist nach der Anwerbung der Zeugen gegen Land. Das Objektsuffix auf ן verweist auf die beiden Männer.
 46a:19.1	נִמְצָא	מצא	HVNp3ms	-	p	es stellte sich heraus	-
 46a:19.2	שֶׁ	ש	HTr	-	l	dass	Die Ausgabe setzt die erste Partikel in runde, die zweite in eckige Klammern. Der Satz verneint die Berechtigung der Anschuldigung.
 46a:19.3	שֵּׁם	שם	HNcmsa	-	s	der Ruf	-
@@ -395,6 +425,15 @@ ref	word	lemma	morph	subject	role	gloss	note
 46a:19.6	אֵינוֹ	אין	HTn/Sp3ms	-	m	er ist kein	-
 46a:19.7	שֵׁם	שם	HNcmsa	-	y	Ruf	-
 46a:19.8	רַע	רע	HAamsa	-	a	schlechter	-
+49b:4.36	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die erste Vorsprache gilt Rav Jehuda. ל bezeichnet das Ziel. Die Ketubot-Liste nennt „vor ihn“.
+49b:5.4	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Hier kommen die Leute vor Rav Chisda. Das Suffix an קמי bezeichnet ihn. Die Ketubot-Liste nennt „vor ihn“.
+49b:6.4	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Einzelne tritt vor Rava. ל gibt die Richtung an. Die Ketubot-Liste nennt „vor ihn“.
+50b:10.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rav Josef ist Ziel der Vorsprache. ל steht vor קמי. Die Ketubot-Liste nennt „vor ihn“.
+51a:2.5	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die beiden Waisen wenden sich an Rava. Das Singularsuffix an קמי nimmt ihn vorweg. Die Ketubot-Liste nennt „vor ihn“.
+53a:14.2	דְּמֵת	ד/מות	HTr/Vqp3ms	-	p	dass er starb	Dem Tod des Mannes steht מתה היא gegenüber. הוא ist Subjekt des Perfekts.
+59b:10.26	נִתְגָּרְשָׁה	גרש	HVDp3fs	-	p	sie wurde geschieden	Für den Scheidungsfall entfällt der Zwang zum Stillen. Das נ kennzeichnet Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
+60b:3.21	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Abajes Pächter wendet sich an Abaje. ל bezeichnet das Ziel. Die Ketubot-Liste nennt „vor ihn“.
+60b:4.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rav Josef ist Ziel der folgenden Vorsprache. ל steht vor קמי. Die Ketubot-Liste nennt „vor ihn“.
 60b:12.12	דְּחָיְיסָ	ד/חוס	ATr/Vqrfsa	-	p	weil sie Rücksicht nimmt	Das eingeklammerte Alef gehört zum Partizip דחייס[א].
 60b:12.13	א	חוס	AVqrfsa	-	U	feminine Endung	Das eingeklammerte Alef gehört zum Partizip דחייס[א].
 60b:12.14	עִילָּוֵיהּ	על	AR/Sp3ms	-	b	auf ihn	-
@@ -407,6 +446,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 62b:13.22	בֵּ	בית	ANcmsc	-	R	im Haus	בֵּ[י] bildet mit מדרשא die Bezeichnung für das Lehrhaus.
 62b:13.23	י	בית	ANcmsc	-	U	Wortende	בֵּ[י] bildet mit מדרשא die Bezeichnung für das Lehrhaus.
 62b:13.24	מִדְרְשָׁא	מדרש	ANcmsd	-	g	des Studiums	-
+63a:3.9	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	zu ihm	Der Vater schickt den Sohn zum Studium bei Rav Josef. ל markiert das Ziel. Die Ketubot-Liste nennt „vor ihn“.
+65a:9.5	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Choma trägt Rava ihre Bitte vor. Das Suffix an קמי nimmt ihn vorweg. Die Ketubot-Liste nennt „vor ihn“.
+65a:11.7	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frau wendet sich an Rav Nechemja. ל bezeichnet die Richtung. Die Ketubot-Liste nennt „vor ihn“.
+65a:12.9	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Bitte gilt Rav Josef. Das Suffix an קמי nimmt ihn vorweg. Die Ketubot-Liste nennt „vor ihn“.
+67b:3.47	וְרָץ	ו/רוץ	HC/Vqp3ms	-	p	und er lief	Hillel lief selbst drei Meilen voraus. Die Erzählung setzt מצא mit einem weiteren Perfekt fort.
+67b:6.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Mann kommt zu Rava, der ihn nach seiner Nahrung fragt. ל gibt die Richtung an. Die Ketubot-Liste nennt „vor ihn“.
+69a:16.4	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rav Scheschet geht zu Rav Anan. ל markiert das Ziel. Die Ketubot-Liste nennt „vor ihn“.
+70b:16.29	וּבָא	ו/בוא	HC/Vqrmsa	-	p	und er kommt	Der Händler ist Subjekt der drei Partizipien נותן, בא und נוטל. Im Parallelfall folgt der Plural באין.
 71b:3.6	דִּתְלָ	ד/תלא	ATr/Vqp3fs/Sp3mp	-	p	dass sie diese abhängig machte	דתל[ת]נהו enthält ein vorangestelltes Objektsuffix mit Bezug auf קישוטיה.
 71b:3.7	תַ	תלא	AVqp3fs	-	U	feminine Endung	דתל[ת]נהו enthält ein vorangestelltes Objektsuffix mit Bezug auf קישוטיה.
 71b:3.8	נְהוּ	הם	APp3mp	-	U	sie (Objektsuffix)	דתל[ת]נהו enthält ein vorangestelltes Objektsuffix mit Bezug auf קישוטיה.
@@ -432,18 +479,31 @@ ref	word	lemma	morph	subject	role	gloss	note
 72a:2.49	יִ	טען	AVqi3ms	-	U	Personenpräfix	Die Klammern trennen das Jod der Verbform ab. Auf „wer …“ folgt jeweils die entsprechende Handlung für den Betreffenden.
 72a:2.50	טְעֹן	טען	AVqi3ms	-	p	trägt	Die Klammern trennen das Jod der Verbform ab. Auf „wer …“ folgt jeweils die entsprechende Handlung für den Betreffenden.
 72a:2.51	יִטְעֲנוּנֵיהּ	טען	AVqi3mp/Sp3ms	-	p	den wird man tragen	-
+73b:15.9	וְנִתְגָּרְשָׁה	ו/גרש	HC/VDp3fs	-	p	und sie wurde geschieden	Die Minderjährige war von ihrem Vater verheiratet worden. Das נ in נתגרשה kennzeichnet Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
 75b:2.11	הַ	ה	HTd	-	x	der	Der eingeklammerte Artikel steht jeweils vor dem Namen der Partei, deren Aussage Glauben findet.
 75b:2.12	בַּעַל	בעל	HNcmsa	-	s	Ehemann	-
 75b:2.13	מְהֵימַן	הימן	AVarmsa	-	y	ist glaubwürdig	-
 75b:3.19	הָ	ה	HTd	-	x	der	Der eingeklammerte Artikel steht jeweils vor dem Namen der Partei, deren Aussage Glauben findet.
 75b:3.20	אָב	אב	HNcmsa	-	s	Vater	-
 75b:3.21	מְהֵימַן	הימן	AVarmsa	-	y	ist glaubwürdig	-
+75b:3.35	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	מי ששנה זו לא שנה זו weist die beiden Aussagen verschiedenen Lehrern zu.
 76b:6.20	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
 76b:11.3	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
+79a:1.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frau tritt vor Rav Nachman. ל bezeichnet das Ziel. Die Ketubot-Liste nennt „vor ihn“.
+79b:7.25	נִתְגָּרְשָׁה	גרש	HVDp3fs	-	p	sie wurde geschieden	אם nennt die Scheidung als Voraussetzung für den Rückkauf. Die Form mit נ steht im Nitpael. Die Ketubot-Liste nennt „sie wurde geschieden“.
 79b:7.27	דָּמִים	דמים	HNcmpa	-	o	Geldersatz	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
+80a:5.27	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Mann wendet sich an Rabbi Ammi. ל steht vor קמי. Die Ketubot-Liste nennt „vor ihn“.
+80b:3.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frau bringt ihre Klage vor Rava. Das Suffix an קמי nimmt ihn vorweg. Die Ketubot-Liste nennt „vor ihn“.
+81b:8.12	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	zu ihm	Die Anfrage geht an Rav Minjomi. ל kennzeichnet das Ziel der Sendung. Die Ketubot-Liste nennt „vor ihn“.
+82b:7.6	גֵּרְשָׁהּ	גרש	HVpp3ms/Sp3fs	-	p	er ließ sich von ihr scheiden	אין bestätigt den Scheidungsfall. Das Suffix am aktiven Pielverb bezeichnet die Frau. Die Ketubot-Liste nennt „er schied sich von ihr“.
+82b:7.9	גֵּרְשָׁהּ	גרש	HVpp3ms/Sp3fs	-	p	er ließ sich von ihr scheiden	Das vorangestellte לא verneint die Scheidung. Die Frau bleibt Objekt des Pielverbs. Die Ketubot-Liste nennt „er schied sich von ihr“.
 84a:8.14	דָּמִים	דמים	HNcmpa	-	Thema	das Geld	Gefragt wird nach dem Grund für die Rückzahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
+84a:9.14	פְּגַם	פגם	HNcmsc	-	c	Schande	משום führt den Grund an. פְּגַם משפחה bezeichnet die Schande für die Familie und ist als Genitivverbindung punktiert. Die Ketubot-Liste nennt „Makel“.
 84a:9.19	דְּמֵי	דמי	ANcmpa	-	o	Geld	Aramäische Pluralform für die Zahlung. Die Form steht hier ohne folgenden Genitiv. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
 84a:10.6	דְּמֵי	דמים	HNcmpc	-	c	den Gegenwert von	Der Ehemann zieht den Wert der Grabstätte seiner Frau vom Gesamtbetrag ab. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
+85a:5.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rabbi Abbahu ist Ziel der Vorsprache. ל steht vor קמי. Die Ketubot-Liste nennt „vor ihn“.
+85a:8.20	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frau tritt vor Rav Nachman. Das Suffix an קמי bezeichnet ihn. Die Ketubot-Liste nennt „vor ihn“.
+85b:5.16	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Vorsprache gilt Rabbi Abba. ל bezeichnet das Ziel. Die Ketubot-Liste nennt „vor ihn“.
 86a:4.9	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
 86a:4.19	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
 88a:2.29	וּמוֹקֵים	ו/קום	AC/Varmsa	-	p	und er behandelt	-
@@ -452,6 +512,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 88a:2.32	לְהָנָךְ	ל/הנך	AR/Pdxmp	-	A	jene	-
 88a:2.33	קַמָּאֵי	קמא	AAampa	-	a	ersten	-
 88a:2.34	בְּהַלְוָאָה	ב/הלואה	HR/Ncfsa	-	b	als Darlehen	-
+89b:5.22	גֵּירְשָׁהּ	גרש	HVpp3ms/Sp3fs	-	p	er ließ sich von ihr scheiden	דלמא erwägt eine frühere Scheidung, für die die Frau einen Scheidebrief vorlegen könnte. Sie ist Objekt des Pielverbs. Die Ketubot-Liste nennt „er schied sich von ihr“.
+89b:6.4	גֵּירְשָׁהּ	גרש	HVpp3ms/Sp3fs	-	p	er ließ sich von ihr scheiden	סמוך למיתה datiert die vermutete Scheidung kurz vor den Tod. Das Suffix am Pielverb bezeichnet die Frau. Die Ketubot-Liste nennt „er schied sich von ihr“.
 89b:21.1	תָּנוּ	תני	AVqp3mp	-	v	lehrten	-
 89b:21.2	רַבָּנַן	רבנן	ANcmpa	-	S	die Gelehrten	-
 89b:21.3	הוֹצִיאָה	יצא	HVhp3fs	-	p	sie legte vor	-
@@ -482,8 +544,17 @@ ref	word	lemma	morph	subject	role	gloss	note
 90a:1.22	כְּתוּבָּה	כתובה	HNcfsa	-	g	der Ketubba	-
 90a:1.23	הָרִאשׁוֹנָה	ה/ראשון	HTd/Aofsa	-	a	ursprünglichen	-
 90a:1.24	הֶחְזִירָהּ	חזר	HVhp3ms/Sp3fs	-	p	nimmt sie zurück	-
+90a:4.5	שֶּׁחִידְּשׁוּ	ש/חדש	HTr/Vpp3cp	-	a	was sie neu vereinbart haben	מה leitet die Bestimmung des zusätzlich vereinbarten Betrags ein. Das Pielperfekt stimmt mit חידשו im Vordersatz überein. Die Ketubot-Liste nennt „die einführten“.
+90a:5.4	שֶּׁחִידְּשׁוּ	ש/חדש	HTr/Vpp3cp	-	a	was sie neu vereinbart haben	Der Deutungsvorschlag ergänzt אף vor מה. Der Relativsatz behält das Pielperfekt im Plural. Die Ketubot-Liste nennt „die einführten“.
+90a:5.12	שֶּׁחִידְּשׁוּ	ש/חדש	HTr/Vpp3cp	-	a	was sie neu vereinbart haben	מה leitet die Bestimmung des zusätzlich vereinbarten Betrags ein. Das Pielperfekt stimmt mit חידשו im Vordersatz überein. Die Ketubot-Liste nennt „die einführten“.
+91a:20.11	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Beteiligten kommen vor Rav Amram. ל bezeichnet das Ziel. Die Ketubot-Liste nennt „vor ihn“.
+91a:21.14	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	zu ihm	Die Beteiligten werden zu Rav Nachman geschickt. ל steht vor קמי. Die Ketubot-Liste nennt „vor ihn“.
 91b:15.9	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
 91b:15.18	דְּמֵי	דמי	ANcmpc	-	c	den Wert von	Aramäische Wertangabe mit nachfolgender Bestimmung. Die Ketubot-Liste nennt „Blut“ als Formvorschlag.
+94b:8.5	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rami bar Chama tritt vor Rav Scheschet. Das Suffix an קמי nimmt ihn vorweg. Die Ketubot-Liste nennt „vor ihn“.
+94b:8.13	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Mar Ukva wendet sich an Rav Nachman. ל kennzeichnet die Richtung. Die Ketubot-Liste nennt „vor ihn“.
+94b:8.21	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Nun kommt Rav Scheschet vor Rav Nachman. ל bezeichnet das Ziel. Die Ketubot-Liste nennt „vor ihn“.
+94b:11.5	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die beiden Urkunden gelangen vor Rav Josef. Das Singularsuffix an קמי bezeichnet ihn. Die Ketubot-Liste nennt „vor ihn“.
 95a:11.16	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor לָקוֹחוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 95b:16.2	אִיבַּעְיָא	בעי	AVip3fs	-	p	es stellte sich die Frage	-
 95b:16.3	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	-
@@ -545,6 +616,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 96a:1.31	מְצִיאַת	מציאה	HNcfsc	-	s	der Fund	-
 96a:1.32	אִשָּׁה	אשה	HNcfsa	-	g	einer Frau	-
 96a:1.33	לַיּוֹרְשִׁים	ל/ה/ירש	HR/Td/Vqrmpa	-	y	den Erben zugesprochen werden	-
+98a:2.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frau trägt Rava ihre Unterhaltsforderung vor. ל steht vor קמי. Die Ketubot-Liste nennt „vor ihn“.
+98a:8.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Mann kommt vor Rabbi Ammi. ל gibt die Richtung an. Die Ketubot-Liste nennt „vor ihn“.
+98b:1.2	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	רבי ist Subjekt. הכל לבעל המעות gibt den Inhalt der Lehre wieder.
+100b:19.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frage wird Rav Aschi vorgetragen. Das Suffix an קמי nimmt ihn vorweg. Die Ketubot-Liste nennt „vor ihn“.
 102a:8.12	וּמְצָא	ו/מצא	HC/Vqp3ms/Sp3ms	-	p	und ihn traf	Das Waw in ומצא[ו] verweist auf den zuvor Genannten. Das Subjekt folgt erst danach.
 102a:8.13	וֹ	הוא	HPp3ms	-	U	ihn (Objektsuffix)	Das Waw in ומצא[ו] verweist auf den zuvor Genannten. Das Subjekt folgt erst danach.
 102a:8.14	חֲבֵירוֹ	חבר	HNcmsc/Sp3ms	-	s	sein Gefährte	-
@@ -628,6 +703,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 104b:7.20	אִישְׁתִּיק	שתק	AVai1cs/Sp3mp	-	q	ich bringe sie zum Schweigen	Jastrow, שְׁתֵק zu Keth. 104b, versteht Schweigenlassen als Ablehnung und das Anbieten eines Getränks als Zustimmung. Er liest אַשְׁתִּיקָן und vermerkt eine Variante mit אִישׁ. Die Analyse von אִישְׁתִּיק(ן) bleibt wegen Punktierung und geklammertem Nun unsicher.
 104b:7.21	ן	הם	APp3mp	-	U	mögliches Suffixende	Jastrow, שְׁתֵק zu Keth. 104b, versteht Schweigenlassen als Ablehnung und das Anbieten eines Getränks als Zustimmung. Er liest אַשְׁתִּיקָן und vermerkt eine Variante mit אִישׁ. Die Analyse von אִישְׁתִּיק(ן) bleibt wegen Punktierung und geklammertem Nun unsicher.
 104b:7.22	קָאָמֵינָא	קא/אמר	AT/Vqrmsa	1cs	v	meine ich	-
+104b:12.8	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Mann tritt vor Rava und redet ihn mit מר an. ל bezeichnet die Richtung. Die Ketubot-Liste nennt „vor ihn“.
+105b:17.13	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	zu ihm	Der Mann wird zum Urteil an Rav Nachman verwiesen. ל markiert das Ziel. Die Ketubot-Liste nennt „vor ihn“.
 110b:10.8	מִנָּוֶה	מן/נוה	HR/Ncmsa	-	R	aus einem Wohnort	-
 110b:10.9	הַיָּפֶה	ה/יפה	HTd/Aamsa	-	a	guten	-
 110b:10.10	לְנָוֶה	ל/נוה	HR/Ncmsa	-	R	an einen Wohnort	-
@@ -643,6 +720,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 110b:13.10	ה	רע	HAafsa	-	U	mögliche feminine Endung	Die Ausgabe schreibt הרע(ה). Zum maskulinen נוה passt הרע. Das eingeklammerte He lässt die Endung unsicher.
 110b:13.11	לְנָוֶה	ל/נוה	HR/Ncmsa	-	R	an einen Wohnort	-
 110b:13.12	הַיָּפֶה	ה/יפה	HTd/Aamsa	-	a	guten	-
+111a:11.9	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frage zur Schwagerehe richtet sich an Rabbi Chanina. ל steht vor קמי. Die Ketubot-Liste nennt „vor ihn“.
+111b:19.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	מסייע ליה bezieht die Unterstützung auf Rabbi Jochanan. Die Person ist als Suffix an ל ausgedrückt. Die Ketubot-Liste nennt „ihm“.
 112a:18.1	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
 112a:18.2	אַבָּא	אבא	HNp	-	s	Abba	-
 112a:18.3	מְנַשֵּׁק	נשק	HVprmsa	-	p	küsst	-

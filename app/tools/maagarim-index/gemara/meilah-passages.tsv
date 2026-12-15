@@ -66,10 +66,12 @@ ref	word	lemma	morph	subject	role	gloss	note
 3b:3.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	Der Fragende ist Rabbi Elasar.
 3b:7.13	קָלְטָה	קלט	HVqp3fs	-	p	sie nahm auf	מחיצה ist das Subjekt. Beim zweiten Vorkommen wird die Wirkung verneint.
 3b:7.17	קָלְטָה	קלט	HVqp3fs	-	p	sie nahm auf	מחיצה ist das Subjekt. Beim zweiten Vorkommen wird die Wirkung verneint.
+3b:12.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rabbi Abba. ל bezeichnet das Ziel des Kommens.
 3b:13.11	שֶׁהֶעֱלוֹ	ש/עלה	HTr/Vhp3ms/Sp3ms	-	p	den er hinaufbrachte	Das Suffix steht für den zuvor erwähnten Komets. Der Altar ist das Ziel.
 4b:12.9	וְשֶׁיָּצָאת	ו/ש/יצא	HC/Tr/Vqp3fs	-	p	und die hinausgelangt ist	Drittes Glied der Reihe שלנה ושנטמאת ושיצאת. Die Endung ת steht hier für die dritte Person feminin.
 5a:8.3	דְּקִבְּלוּהוּ	ד/קבל	HTr/Vpp3cp/Sp3ms	-	p	dass sie es auffingen	פסולין ist Subjekt. Das Suffix bezeichnet das Blut.
 5a:8.4	פְּסוּלִין	פסול	HAampa	-	s	Personen ohne Befugnis	Das Adjektiv „ungültig“ der Meila-Liste bezeichnet hier Personen, die das Blut auffangen, im Gegensatz zu den dazu befugten Personen bei der Sprengung.
+5a:12.10	וְשֶׁנִּטְמֵאת	ו/ש/טמא	HC/Tr/VNp3fs	-	p	und die unrein wurde	Die Form auf ת steht parallel zu שלנה und שיצאה in der dritten Person feminin. Die Punktierung spricht für Nifal. Die Meila-Liste nennt „unrein werden“.
 5a:13.6	הַכּוֹשֶׁר	ה/כושר	HTd/Ncmsa	-	g	der Eignung	שעת הכושר ist der Zeitpunkt, zu dem die Opfergabe zulässig war.
 5a:14.4	דְּקִבְּלוּהוּ	ד/קבל	ATr/Vpp3mp/Sp3ms	-	p	dass sie es auffingen	פסולין bezeichnet die ungeeigneten Ausführenden, das Suffix das aufgefangene Blut.
 5a:15.8	הוּזָּה	נזה	HVHp3ms	-	p	wurde gesprengt	Gemeint ist das Blut. Die abweichende Grundform נזי gehört zur gleichen schwachen Wurzel. Früherer Safran-Vorschlag zu Maʾagarim 19987 war נזי (HVHp3ms).
@@ -122,6 +124,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 13b:9.21	דִּמְנַחֵם	ד/מנחם	ATr/Np	-	g	von Menachem	Der Personenname bestimmt לטעמא näher.
 13b:9.22	יוֹדָאפָה	יודאפה	HNp	-	N	Jodafa	Herkunftsbezeichnung bei Menachem.
 14b:3.2	לַיחֲלַיהּ	חלל	AVpi3ms/Sp3fs	-	p	er soll sie auslösen	אבנין nennt das Bauwerk, auf das die Heiligkeit übertragen werden soll.
+14b:6.12	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bezeichnet die diensttuenden Engel. Der Artikel und die Stellung nach מלאכי stützen die substantivische Lesung.
 14b:7.11	בַּשִּׁיפּוּיי	ב/ה/שיפוי	HR/Td/Ncmsa	-	b	am Holzabfall	Beim Bearbeiten fallen Späne an. Daneben wird das Laub genannt.
 14b:7.13	בַּנְּבִיָּיה	ב/ה/נבייה	HR/Td/Ncfsa	-	b	am Laub	Holzreste und Blätter werden unterschieden. Vgl. Jastrow zu נבייה.
 14b:9.6	דְּמִכָּאן	ד/מ/כאן	ATr/R/D	-	d	die von jetzt an	Zusammen mit ואילך zeitliche Eingrenzung der Hölzer.
@@ -149,6 +152,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 17a:13.26	וּבִטְּלוּהָ	ו/בטל	HC/Vpp3cp/Sp3fs	-	p	und sie hoben sie auf	Das feminine Objektsuffix bezieht sich auf die jeweilige Verordnung.
 17a:14.22	וּבִטְּלוּהָ	ו/בטל	HC/Vpp3cp/Sp3fs	-	p	und sie hoben sie auf	Das feminine Objektsuffix bezieht sich auf die jeweilige Verordnung.
 17b:3.17	לִיעְנְשֵׁיהּ	ענש	AVqi3ms/Sp3ms	-	p	er werde ihn bestrafen	Nach דלא verneint. Im nächsten Satz wird dieselbe Handlung mit ענשיה als eingetreten berichtet.
+17b:4.13	עִקֵּם	עקם	HVpp3ms	-	p	er verzog	פיו ist das Objekt. Die Verdoppelung des ק in עִקֵּם stützt Piel. Später wird die Lippenbewegung ausdrücklich erwähnt. Die Meila-Liste nennt „er bog um“.
 17b:5.4	תְּמַלְיוֹן	תמליון	HNp	-	N	Tamljón	Zweiter Teil des Namens Ben Tamljón. In den letzten beiden Fällen wird er direkt angesprochen.
 17b:6.4	בִּבְרַתֵּיהּ	ב/ברתא	AR/Ncfsc/Sp3ms	-	b	in seine Tochter	דקיסר verdeutlicht, wessen Tochter gemeint ist.
 17b:6.11	תְּמַלְיוֹן	תמליון	HNp	-	N	Tamljón	Zweiter Teil des Namens Ben Tamljón. In den letzten beiden Fällen wird er direkt angesprochen.
@@ -165,6 +169,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 18b:5.14	וּפְגִימָתוֹ	ו/פגימה	HC/Ncfsc/Sp3ms	-	s	und seine Schädigung	Schädigung und Nutzen treten gleichzeitig ein.
 18b:6.14	וּפְגִימָתוֹ	ו/פגימה	HC/Ncfsc/Sp3ms	-	s	und seine Schädigung	Schädigung und Nutzen treten gleichzeitig ein.
 18b:9.4	מַעַל״	מעל	HNcmsa	-	o	einen Treubruch	Inneres Objekt zu תמעל in der zitierten Wendung. Die substantivische Form ist vom vorangehenden Verb zu unterscheiden.
+18b:10.7	צֵירַף	צרף	HVpp3ms	-	p	er rechnete zusammen	לא verneint die Zusammenrechnung zweier Verzehrhandlungen bei der Hebe. Die Punktierung weist auf hebräisches Piel. Die Meila-Liste nennt „er fügte an“.
+18b:10.16	צֵירַף	צרף	HVpp3ms	-	p	er rechnete zusammen	Die Frage überträgt das Beispiel der Hebe auf die Veruntreuung von Geweihtem. Auch hier steht das Pielperfekt nach לא. Die Meila-Liste nennt „er fügte an“.
 18b:10.31	מַעַל״	מעל	HNcmsa	-	o	einen Treubruch	Inneres Objekt zu תמעל in der zitierten Wendung. Die substantivische Form ist vom vorangehenden Verb zu unterscheiden.
 18b:11.6	פְּגִימָתוֹ	פגימה	HNcfsc/Sp3ms	-	s	seine Schädigung	Erstes der beiden Subjekte vor כאחד.
 18b:11.22	מַעַל״	מעל	HNcmsa	-	o	einen Treubruch	Inneres Objekt zu תמעל in der zitierten Wendung. Die substantivische Form ist vom vorangehenden Verb zu unterscheiden.
@@ -181,6 +187,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 20a:8.16	בְּשֶׁהִקְדִּישׁוֹ	ב/ש/קדש	HR/Tr/Vhp3ms/Sp3ms	-	b	wenn er es weihte	Die Weihe ging dem Einbau voraus. Das Suffix wird in בנאו wiederholt.
 20a:8.18	בְּנָאוֹ	בנה	HVqp3ms/Sp3ms	-	p	er verbaute es	Das Suffix bezeichnet das Baumaterial. Die zwei Fälle unterscheiden die Reihenfolge von Weihe und Einbau. Früherer Safran-Vorschlag zu Maʾagarim 4353 war בני (HVqp3ms).
 20a:9.2	בְּנָאוֹ	בנה	HVqp3ms/Sp3ms	-	p	er verbaute es	Das Suffix bezeichnet das Baumaterial. Die zwei Fälle unterscheiden die Reihenfolge von Weihe und Einbau. Früherer Safran-Vorschlag zu Maʾagarim 4353 war בני (HVqp3ms).
+20a:9.23	שֶׁבְּנָאוֹ	ש/בנה	HTr/Vqp3ms/Sp3ms	-	p	das er baute	Das Suffix bezeichnet das steinerne Haus. Seine Weihe erfolgte erst nach dem Bau. Die Meila-Liste nennt „Bäder“.
 21a:12.6	כְּשֶׁנִּזְכְּרוּ	כ/ש/זכר	HR/Tr/VNp3cp	-	D	als sie sich erinnerten	שניהם benennt beide Beteiligten.
 21b:13.6	אַשְּׁווֹרִים	על/שור	AR/Ncmpa	-	Vergleich	dem Fall der Rinder gegenüber	Die Fälle der Geldbeutel und der Rinder werden einander gegenübergestellt.
 21b:13.12	מִשְּׁווֹרַיי	מ/שור	HR/Ncmpc/Sp1cs	-	b	von meinen Rindern	אחד wählt ein Tier aus dem Besitz des Sprechers aus.

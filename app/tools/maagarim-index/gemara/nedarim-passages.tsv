@@ -281,12 +281,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 7a:8.22	יָד	יד	HNcfsa	-	s	wirksame Andeutung	-
 7a:8.23	תִּיבְּעֵי	בעי	AVii3fs	-	p	die Frage bleibe offen	-
 7a:8.24	לֵיהּ	ל	AR/Sp3ms	-	i	für ihn	-
+7b:2.15	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Vorsprache gilt Rav Chisda. ל gibt die Richtung an.
 7b:7.6	תַּלְמִיד	תלמיד	HNcmsc	-	s	Schüler eines	-
 7b:7.7	חָכָם	חכם	HNcmsa	-	g	Weisen	-
 7b:7.8	מְנַדֶּה	נדה	HVprmsa	-	p	verhängt den Bann	-
 7b:7.9	לְעַצְמוֹ	ל/עצם	HR/Ncmsc/Sp3ms	-	b	über sich selbst	-
 7b:7.10	וּמֵיפֵר	ו/פרר	HC/Vhrmsa	-	p	und hebt ihn auf	Hier wird der zuvor genannte Bann aufgehoben.
 7b:7.11	לְעַצְמוֹ	ל/עצם	HR/Ncmsc/Sp3ms	-	b	für sich selbst	-
+8b:2.7	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Wegen des Gelübdes seiner Frau wendet er sich an Rav Aschi. Das Suffix an קמי bezeichnet ihn.
 8b:2.12	בַּעַל	בעל	HNcmsa	-	Thema	ein Ehemann	Der Ehemann möchte im Namen seiner Frau vor den versammelten Gelehrten ihre Reue über das Gelübde vorbringen.
 8b:2.13	מַהוּ	מה/הוא	HPi/Pp3ms	-	f	wie ist es	-
 8b:2.14	שֶׁיֵּעָשֶׂה	ש/עשה	HTr/VNi3ms	-	p	dass er wird	-
@@ -383,6 +385,16 @@ ref	word	lemma	morph	subject	role	gloss	note
 10b:10.31	לֹא	לא	HTn	-	m	nicht	-
 10b:10.32	אָמַר	אמר	HVqp3ms	-	v	sagte er	-
 10b:10.33	כְּלוּם	כלום	HPf	-	o	etwas Verbindliches	-
+12a:6.25	מַתְפֵּיס	תפס	HVhrmsa	-	p	er bezieht das Gelübde	בעיקר bezeichnet den ursprünglichen Bezugspunkt des Gelübdes. Die Punktierung und der Fachgebrauch sprechen für ein hebräisches Hifilpartizip. Die Nedarim-Liste nennt „händigt aus“.
+12a:7.8	וּבָא	ו/בוא	HC/Vqrmsa	-	F	und seither fortlaufend	נדור ובא beschreibt zusammen mit מאותו היום ואילך die fortgesetzte Bindung durch ein Gelübde. בא schließt als Partizip an.
+14a:5.13	הַנָּדוּר	ה/נדר	HTd/Vqsmsa	-	a	das durch ein Gelübde verboten ist	Das Attribut zu דבר bezeichnet die Wirkung des Gelübdes. Die Punktierung נָדוּר entspricht dem passiven Qalpartizip. Die Nedarim-Liste nennt „geloben“.
+19b:8.16	דְּנִגְנַב	ד/גנב	HTr/VNp3ms	-	p	dass er gestohlen wurde	Nach אף על גב folgt der Fall des gestohlenen Getreidehaufens. נִגְנַב ist als Nifalperfekt punktiert. Die Nedarim-Liste nennt „Dieb“.
+20a:13.11	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bezeichnet die diensttuenden Engel. שרת ist als zweites Glied der Genitivverbindung nominal gebraucht und lässt sich auch als substantivierter Pielinfinitiv verstehen.
+20b:5.5	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	Amemar bezieht מלאכי השרת auf die Gelehrten. Der mögliche Pielinfinitiv שרת hat in der Genitivverbindung die Funktion eines Nomens.
+20b:5.10	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	ממש verweist auf die wörtliche Deutung als diensttuende Engel. שרת ist hier ein Nomen, der Form nach auch als Pielinfinitiv deutbar.
+20b:5.31	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	Gefragt wird nach der Bezeichnung מלאכי השרת für die Gelehrten. Der mögliche Pielinfinitiv שרת dient als Nomen in der Genitivverbindung.
+20b:5.34	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	Der Vergleich gilt den diensttuenden Engeln. שרת ist nominal gebraucht und kann als substantivierter Pielinfinitiv gelten.
+20b:6.23	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frau wendet sich an Rav. ל steht vor קמי.
 20b:8.6	אָמַר	אמר	HVqp3ms	-	v	sagte	-
 20b:8.7	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
 20b:8.8	לֵוִי	לוי	HNp	-	S	Levi	-
@@ -395,10 +407,17 @@ ref	word	lemma	morph	subject	role	gloss	note
 20b:8.15	ת	אסנת	HNp	-	U	Schlussbuchstabe Taw	Die Merkhilfe אסנ״ת משגע״ח fasst Anfangsbuchstaben der folgenden Aufzählung zusammen. Die Vorlage trennt jeweils den letzten Buchstaben ab. Die vier Wortnummern bleiben erhalten. Die Namen-Codes dienen nur als Behelf.
 20b:8.16	משגע״	משגעח	HNp	-	U	zweiter Teil der Merkhilfe	Die Merkhilfe אסנ״ת משגע״ח fasst Anfangsbuchstaben der folgenden Aufzählung zusammen. Die Vorlage trennt jeweils den letzten Buchstaben ab. Die vier Wortnummern bleiben erhalten. Die Namen-Codes dienen nur als Behelf.
 20b:8.17	ח	משגעח	HNp	-	U	Schlussbuchstabe Chet	Die Merkhilfe אסנ״ת משגע״ח fasst Anfangsbuchstaben der folgenden Aufzählung zusammen. Die Vorlage trennt jeweils den letzten Buchstaben ab. Die vier Wortnummern bleiben erhalten. Die Namen-Codes dienen nur als Behelf.
+21b:5.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Mann tritt vor Rav Huna. ל bezeichnet das Ziel.
+22a:2.7	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Vorsprache gilt Rabbi Jannai dem Älteren. Das Suffix an קמי nimmt ihn vorweg.
+22a:11.29	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rabbi Jochanan ist Ziel der Vorsprache. ל steht vor קמי.
 22b:2.51	וּבַעַל	ו/בעל	HC/Ncmsc	-	s	und ein Mann voller	In Spr 29,22 beschreibt בעל חמה einen jähzornigen Menschen.
 22b:2.52	חֵמָה	חמה	HNcfsa	-	g	Zorn	-
 22b:2.53	רַב	רב	HAamsc	-	y	reich an	-
 22b:2.54	פָּשַׁע״	פשע	HNcmsa	-	g	Vergehen	-
+22b:5.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frau tritt vor Rav Assi. ל bezeichnet das Ziel.
+22b:8.22	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Mann wendet sich zur Lösung seines Gelübdes an Rav Nachman. ל gibt die Richtung an.
+23a:6.31	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Nach der Heirat mit dem Verwandten kommt der Mann vor Rav Josef. Das Suffix an קמי bezeichnet Rav Josef.
+24a:8.26	וְנָדַר	ו/נדר	HC/Vqp3ms	-	p	und er legte das Gelübde ab	Auf das Gelübde folgt mit וחלה die Erkrankung. Beide Verben stehen im hebräischen Qalperfekt. Die Nedarim-Liste nennt „er legt das Gelübde ab“.
 25a:2.30	לְאַפּוֹקֵי	ל/נפק	AR/Vac	-	I	um auszuschließen	-
 25a:2.31	מַאי	מאי	APi	-	f	was	-
 25a:2.32	לָאו	לאו	ATn	-	f	etwa nicht	-
@@ -410,6 +429,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 25a:2.38	לְהוֹן	ל	AR/Sp3mp	-	i	ihnen	-
 25a:2.39	שְׁמָא	שם	ANcmsd	-	o	den Namen	-
 25a:2.40	זוּזֵי	זוז	ANcmpa	-	A	Sus	Jastrow, אִיסְקוּנְדְּרֵי zu Ned. 25a, beschreibt Spielsteine, denen der Schwörende für sich die Bezeichnung „Sus“ gibt.
+25a:4.12	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Streit um die Schuld gelangt vor Rava. ל bezeichnet das Ziel.
 29a:2.8	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes.
 29a:2.12	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes.
 29a:5.19	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet die Weihe des Wertes.
@@ -530,8 +550,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 47b:2.21	בַּעְלֵי	בעל	HNcmpc	-	s	die Inhaber	בעלי חובין meint in der Wendung mit נפרעין die Gläubiger, die ihre Forderung einziehen.
 47b:2.22	חוֹבִין	חוב	HNcmpa	-	g	der Forderungen	-
 47b:2.23	נִפְרָעִין	פרע	HVNrmpa	-	p	werden bezahlt	-
+50b:5.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frau tritt vor Rav Jehuda aus Nehardea. Das Suffix an קמי nimmt ihn vorweg.
 54a:6.42	בַּעַל	בעל	HNcmsc	-	s	der Herr	-
 54a:6.43	הַבַּיִת	ה/בית	HTd/Ncmsa	-	g	des Hauses	-
+55a:5.16	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	zu ihm	Rava schickt Rav Josef die Frage nach der Bedeutung von עללתא. ל markiert das Ziel.
+55a:6.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	zu ihm	Die Antwort gelangt zurück zu Rava. ל steht vor קמי.
+57b:2.57	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Fragende wendet sich zunächst an Rabbi Ammi. ל bezeichnet das Ziel.
+57b:3.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Nun kommt der Fragende vor Rabbi Jizchak Nappacha. Das Suffix an קמי nimmt ihn vorweg.
+57b:6.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	הדר zeigt die erneute Vorsprache bei Rabbi Ammi an. ל bezeichnet die Richtung.
 65b:7.5	לְבַעַל	ל/בעל	HR/Ncmsc	-	i	für einen Schuldner	בעל חוב meint hier im Zusammenhang mit der Pfändung den Schuldner. Gefragt ist, ob ihm ein Mindestbestand belassen wird.
 65b:7.6	חוֹב	חוב	HNcmsa	-	g	einer Schuld	בעל חוב meint hier im Zusammenhang mit der Pfändung den Schuldner. Gefragt ist, ob ihm ein Mindestbestand belassen wird.
 66b:7.1	הָהוּא	ההוא	APdxms	-	h	jener	-
@@ -786,6 +812,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 72a:8.13	מֵיפֵר	פרר	HVhrmsa	-	p	aufhebt	-
 72a:8.14	בְּקוֹדְמִין	ב/קודם	HR/Aampa	-	b	bei früheren Gelübden	קודמין meint schon vorher abgelegte Gelübde. Die Gemara unterscheidet die Befugnisse des Ehemanns und des Verlobten.
 72b:2.6	בַּעַל	בעל	HNcmsa	-	Thema	ein Ehemann	-
+72b:4.11	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	למה ליה למימר fragt, warum er es sagen muss. Das Suffix an ל nennt den Betroffenen. Die Nedarim-Liste nennt „ihm“.
 72b:8.22	אִישָׁהּ	איש	HNcmsc/Sp3fs	-	s	ihr Ehemann	-
 72b:8.23	יְקִימֶנּוּ	קום	HVhi3ms/Sp3ms	-	p	er bestätigt es	Im Zitat aus Num 30,14 ist אִישָׁהּ mit dem Suffix „ihr“ das Subjekt. Das Objektsuffix an beiden Verben verweist auf das Gelübde oder die eidliche Verpflichtung.
 72b:8.24	וְאִישָׁהּ	ו/איש	HC/Ncmsc/Sp3fs	-	s	und ihr Ehemann	-
@@ -913,7 +940,13 @@ ref	word	lemma	morph	subject	role	gloss	note
 78a:6.15	וְאֵין	ו/אין	HC/Tn	-	m	und nicht	-
 78a:6.16	חָכָם	חכם	HNcmsa	-	s	ein Gelehrter	-
 78a:6.17	מֵפֵר	פרר	HVhrmsa	-	p	hebt auf	-
+78a:10.11	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	zu ihm	Rav Assi bar Natan sucht Rav Scheschet in Nehardea auf, findet ihn dort aber nicht. ל bezeichnet das beabsichtigte Ziel.
+78b:6.5	בְּהָקֵם	ב/קום	HR/Vha	-	b	beim Bestätigen	Der Vergleich betrifft die Bestätigung eines Gelübdes. Nach ב steht hier die substantivierte Infinitivform הָקֵם mit Zere. Die Nedarim-Liste nennt „beim Bestätigen“.
+78b:6.6	מִבְּהָפֵר	מן/ב/פרר	HR/R/Vha	-	Vergleich	als beim Aufheben	מן führt den Vergleich mit der Aufhebung des Gelübdes ein. Auf ב folgt die substantivierte Infinitivform הָפֵר mit Zere. Die Nedarim-Liste nennt „als beim Aufheben“.
 78b:6.7	וּבְהָפֵר	ו/ב/פרר	HC/R/Vha	-	b	und beim Aufheben	-
+78b:6.8	מִבְּהָקֵם	מן/ב/קום	HR/R/Vha	-	Vergleich	als beim Bestätigen	Im umgekehrten Vergleich bezeichnet מן die Bestätigung als Vergleichsgröße. Auf ב folgt die substantivierte Infinitivform הָקֵם mit Zere. Die Nedarim-Liste nennt „als beim Bestätigen“.
+78b:6.10	בְּהָקֵם	ב/קום	HR/Vha	-	b	beim Bestätigen	Die Ausführung des ersten Vergleichs beginnt mit der Bestätigung. Nach ב steht die substantivierte Infinitivform הָקֵם mit Zere. Die Nedarim-Liste nennt „beim Bestätigen“.
+79a:3.3	בְּהָקֵם	ב/קום	HR/Vha	-	b	beim Bestätigen	אשכחן greift die strengere Regel für die Bestätigung auf. Nach ב steht die substantivierte Infinitivform הָקֵם mit Zere. Die Nedarim-Liste nennt „beim Bestätigen“.
 79a:3.12	נִשְׁאָלִין	שאל	HVNrmpa	-	p	man kann um Entbindung bitten	-
 79a:3.13	עַל	על	HR	-	r	hinsichtlich	-
 79a:3.14	הֶהָקֵם	ה/קום	HTd/Vha	-	B	der Bestätigung	-
@@ -985,6 +1018,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 89a:7.19	הַבַּעַל	ה/בעל	HTd/Ncmsa	-	s	der Ehemann	-
 89a:7.20	מֵיפֵר	פרר	HVhrmsa	-	p	aufhebt	-
 89a:7.21	בַּקּוֹדְמִין	ב/ה/קודם	HR/Td/Aampa	-	b	bei den früheren Gelübden	קודמין meint schon vorher abgelegte Gelübde. Die Gemara unterscheidet die Befugnisse des Ehemanns und des Verlobten.
+90a:1.4	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	ואתייה bezeichnet das Hinbringen zu Rav Chisda. ל markiert das Ziel.
 90a:2.22	בַּעַל	בעל	HNcmsa	-	s	ein Ehemann	-
 90b:7.2	אִיבַּעְיָא	בעי	AVip3fs	-	p	es stellte sich die Frage	-
 90b:7.3	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	-
@@ -995,6 +1029,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 90b:7.8	מַהוּ	מה/הוא	HPi/Pp3ms	-	f	wie ist es	-
 90b:7.9	שֶׁתֹּאכַל	ש/אכל	HTr/Vqi3fs	-	p	darf sie essen	-
 90b:7.10	בִּתְרוּמָה	ב/תרומה	HR/Ncfsa	-	b	von der Hebegabe	-
+90b:8.19	נִתְאַרְמְלָה	ארמל	HVDp3fs	-	p	sie wurde Witwe	Verwitwung und Scheidung sind die beiden genannten Möglichkeiten. Beide Verben stehen im Nitpael. Die Nedarim-Liste nennt „wurde Witwe“.
 91a:3.1	אִיבַּעְיָא	בעי	AVip3fs	-	p	es stellte sich die Frage	-
 91a:3.2	לְהוּ	ל	AR/Sp3mp	-	i	ihnen	-
 91a:3.3	אָמְרָה	אמר	HVqp3fs	-	v	sie sagte	-

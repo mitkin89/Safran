@@ -159,6 +159,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 5a:7.6	הֲווֹ	הוי	AVqp3mp	-	H	sie hätten	Hilfsverb im verneinten Bedingungsgefüge.
 5a:7.7	מוֹלְדוּ	ילד	AVarmpa	-	p	sie würden Kinder zeugen	Nach הוו als verkürzte Mehrzahl gelesen.
 5a:9.42	וְנִתְעַצֵּב	ו/עצב	HC/Vtp3ms	-	p	und er wurde traurig	-
+5a:15.11	קִיבְּלוּ	קבל	HVpp3cp	-	p	sie nahmen an	ישראל bezeichnet das Volk als Kollektiv. את התורה ist das Objekt des Verbs im Plural. Die Avoda Sara-Liste nennt „annehmen“.
 5a:20.14	לוּ	לו	HC	-	k	wenn doch	-
 5a:20.23	לוּ	לו	HC	-	k	wenn doch	-
 5a:21.13	כְּפוּיֵי	כפה	HVqsmpc	-	t	Undankbare	כפויי טובה bezeichnet Menschen, die empfangene Wohltaten verleugnen. Vergleichsangabe aus Maʾagarim 14997 mit כפי HVqsmsa.
@@ -191,6 +192,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 7a:4.2	בְּבָבָא	ב/בבא	AR/Ncfsd	-	b	in Bava	-
 7a:4.5	בְּבָבָא	ב/בבא	AR/Ncfsd	-	b	in Bava	-
 7a:6.11	מַסְּכָתֵי	מסכתא	ANcfpa	-	B	Traktaten	-
+7a:8.7	הֲנִרְאֶה	ה/ראה	HTi/VNrmsa	-	f	scheint es möglich	Die mit ה eingeleitete Frage zielt auf die Bereitschaft des Gesprächspartners. שתעמוד ergänzt das unpersönlich gebrauchte Nifal. Die Avoda Sara-Liste nennt „scheint es möglich“.
+7a:8.19	הֲנִרְאֶה	ה/ראה	HTi/VNrmsa	-	f	scheint es möglich	Die mit ה eingeleitete Frage zielt auf die Bereitschaft des Gesprächspartners. שתעמוד ergänzt das unpersönlich gebrauchte Nifal. Die Avoda Sara-Liste nennt „scheint es möglich“.
 7b:3.9	נוֹצְרִי	נוצרי	HNcmsa	-	Thema	ein Christ	-
 7b:11.32	בִּדְגִנּוּנִיתָא	ב/ד/גנוניתא	AR/Tr/Ncfsd	-	b	beim Gartendill	Die Bestimmung דגנוניתא bezieht sich auf השבת.
 8a:6.12	סְטַרְנוּרָא	סטרונייא	HNp	-	n	Saturnalien	Festname in unterschiedlichen Überlieferungsformen.
@@ -334,6 +337,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 12b:5.33	נְקַרְקֵשׁ	קרקש	AVpi3ms	-	p	er soll klappern	-
 12b:7.11	בְּוֶורֶד	ב/ורד	HR/Ncmsa	-	b	mit Rosen	Vergleichsangabe aus Maʾagarim 8728 mit וֶרֶד.
 12b:7.12	וַהֲדַס	ו/הדס	HC/Ncmsa	-	B	und Myrte	Dem Rosenbeispiel unter derselben Präposition beigeordnet.
+13a:4.14	יֵרָקְבוּ	רקב	HVNi3mp	-	p	sie sollen verrotten	Die Vokalisierung weist auf das Nifal. Früchte, Kleider und Geräte sollen dem Verfall überlassen werden. Die Avoda Sara-Liste nennt „sie sollen verrotten“.
+13b:1.1	יֵרָקְבוּ	רקב	HVNi3mp	-	p	sie sollen verrotten	Die Anweisung gilt den zuvor aufgezählten Früchten, Kleidern und Geräten. יֵרָקְבוּ ist als Nifal vokalisiert. Die Avoda Sara-Liste nennt „sie sollen verrotten“.
 13b:6.37	והרועי	ו/ה/רעה	HC/Td/Vqrmpc	-	o	und die Hirten	Variante mit Konstruktendung vor בהמה דקה.
 13b:7.43	שֶׁמַּכְנִיסוֹ	ש/כנס	HTr/Vhrmsa/Sp3ms	-	p	weil er ihn aufnimmt	-
 13b:8.14	מִעוּטַיְיהוּ	מיעוטא	ANcmsc/Sp3mp	-	B	der Verringerung ihres Bestands	-
@@ -406,6 +411,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 17a:2.10	קֻבָּצָה	קבץ	HVPp3fs	-	p	sie wurde zusammengebracht	-
 17a:3.6	נִתְפַּסְתִּי	תפס	HVNp1cs	-	p	ich wurde verhaftet	-
 17a:4.15	שֶׁנִּשְׂכֶּרֶת	ש/שכר	HTr/VNrfsa	-	p	die bezahlt wird	Vergleichsangabe aus Maʾagarim 32830 mit שכר HVNrfsa.
+17a:9.9	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי weist auf Rav Chisda voraus, dem die Frau ihr Anliegen vorträgt. Die Avoda Sara-Liste nennt „vor ihn“.
 17a:9.27	בִּזְוָודְתָּא	ב/זוודתא	AR/Ncfsd	-	b	mit dem Totengewand	-
 17a:10.1	מִדְּקָאָמְרָה	מן/ד/קא/אמר	AR/Tr/T/Vqrfsa	-	v	daraus, dass sie sagt	-
 17a:10.3	שֶׁבַּקַּלּוֹת	ש/ב/ה/קל	HTr/R/Td/Aafpa	-	a	unter den leichtesten	-
@@ -539,6 +545,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 20b:17.18	דְּגוֹי	ד/גוי	ATr/Ncmsa	-	g	des Nichtjuden	Bezug auf den Verfügungsberechtigten.
 21a:3.13	חֲנָיַית	חניה	HNcfsc	-	c	Niederlassung auf	-
 21a:4.8	חֲנָיַית	חניה	HNcfsc	-	c	Niederlassung auf	-
+21a:7.3	בֵּיהּ	ב	AR/Sp3ms	-	b	darin	Das Suffix an ב verweist auf das Feld, bei dem zwei Gründe für das Verbot vorliegen. Die Avoda Sara-Liste nennt „in ihm“.
+21a:8.6	בֵּיהּ	ב	AR/Sp3ms	-	b	darin	Das Suffix an ב verweist auf das Feld, bei dem zwei Gründe für das Verbot vorliegen. Die Avoda Sara-Liste nennt „in ihm“.
 21a:14.9	מוֹגְרִי	אגר	AVarmpa	-	p	sie vermieten	-
 21b:1.9	מוֹגְרִי	אגר	AVarmpa	-	p	sie vermieten	-
 21b:4.9	אֲרִיסוּתֵיהּ	אריסותא	ANcfsc/Sp3ms	-	o	seine Arbeit als Teilpächter	-
@@ -607,6 +615,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 25a:17.24	וְשׁוֹפִי	ו/שופי	HC/Ncmsa	-	o	und das Hüftstück	Vergleichsangabe aus Maʾagarim 33628 mit שפי HNcmsa.
 25a:17.27	שׁוֹפִי	שופי	HNcmsa	-	s	das Hüftstück	-
 25a:18.16	יִתְיַיחֵד	יחד	HVti3ms	-	p	er soll sich allein aufhalten	Vergleichsangabe aus Maʾagarim 13221 mit יחד HVti.
+25b:3.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	ותיפוק ליה fragt, ob sich die Entscheidung für ihn schon aus der Gefahr des Blutvergießens ergibt. Das Suffix steht direkt an ל. Die Avoda Sara-Liste nennt „ihm“.
 25b:3.12	דְּמִירַתְתִי	ד/רתת	ATr/Virmpa	-	p	vor der sie sich fürchten	-
 25b:6.2	יִתְיַיחֵד	יחד	HVti3ms	-	p	er soll sich allein aufhalten	-
 25b:7.22	יָרוֹץ	רצץ	HVqi3ms	-	p	er zerschmettert	-
@@ -899,6 +908,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 36a:5.8	לוּדָּאֵי	לודאה	AAampa	-	s	die Leute von Lod	-
 36a:5.9	דִּמְזַלְזְלוּ	ד/זלזל	ATr/Vprmpa	-	p	die es leicht nehmen	-
 36a:6.17	יִתְגָּאַל	גאל	HVti3ms	-	p	er sich verunreinige	-
+36a:8.3	גְּזַר	גזר	AVqp3ms	-	p	er verbot	Die Frage ist, ob Daniel das Verbot des Öls erließ. גְּזַר ist hier die aramäische Verbform.
 36a:8.7	נִוְתָאָה	נותאה	ANp	-	N	Niwta’a	-
 36a:9.7	קַיבֻּל	קבל	AVpp3mp	-	p	man nahm es an	Die Vokalfolge vertritt eine Pluralendung wie bei וגזור.
 36a:9.13	וְקַיבֻּל	ו/קבל	AC/Vpp3mp	-	p	und man nahm es an	-
@@ -931,6 +941,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 38a:2.39	לְלַפֵּת	ל/לפת	HR/Vpc	-	I	als Beilage zu essen	-
 38a:3.7	וְאַרְדֵי	ו/ארדא	AC/Ncmpa	-	s	und Pilze	-
 38a:7.34	אַגְמָא	אגמא	ANcmsd	-	o	das Schilfdickicht	-
+38a:14.10	וּבָא	ו/בוא	HC/Vqrmsa	-	p	und er kommt	גוי ist das Subjekt. Das Partizip steht parallel zu ומהפך und schildert den Ablauf beim Braten.
 38b:1.1	וּמְגִיסָה	ו/גוס	HC/Vhrfsa	-	p	und sie rührt um	-
 38b:4.6	דִּשְׁגַר	ד/שגר	ATr/Vqp3ms	-	p	wofür er den Ofen anheizte	-
 38b:4.24	וְחַתִּה	ו/חתה	HC/Vqp3ms	-	p	und er schürte	-
@@ -986,11 +997,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 39a:12.22	מְחַלְּיָא	חלי	AVprfsa	-	p	sie macht schmackhaft	-
 39a:12.24	שַׁמְנוּנִיתָא	שמנוניתא	ANcfsd	-	o	das Fett	-
 39a:14.7	מֵאֱנָשֵׁי	מן/אנש	AR/Ncmpc	-	b	von den Angehörigen	-
+39a:14.13	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rav Josef, der zunächst keine Antwort weiß. Die Avoda Sara-Liste nennt „vor ihn“.
 39a:15.4	חַיָּיטָא	חייטא	ANcmsd	-	A	der Schneider	-
 39a:15.14	דִּזְבֵינִי	ד/זבן	ATr/Vqp1cs	-	p	dass ich kaufte	Ungewöhnliche Endung, die Erzählung steht in der ersten Person.
 39a:15.15	תְּכֵילְתָּא	תכלתא	ANcfsd	-	o	blau gefärbte Wolle	Objekt des Kaufs. Die Avoda Sara-Liste nennt „der blaue Schaufaden“.
 39a:15.16	מֵאֱנָשֵׁי	מן/אנש	AR/Ncmpc	-	b	von den Angehörigen	-
 39a:15.18	דְּרַבְנָאָה	ד/רבנאה	ATr/Np	-	g	von Rabbana’a	-
+39a:15.25	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rav Matna. Der Erzähler spricht von sich in der ersten Person. Die Avoda Sara-Liste nennt „vor ihn“.
+39a:15.32	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי weist auf Rav Jehuda aus Hagronja voraus, der dem Erzähler antwortet. Die Avoda Sara-Liste nennt „vor ihn“.
 39a:19.3	חבי״ת	חבית	HT	-	s	Kürzel für Milch, Fleisch, Wein und blaue Wolle	Die Auflösung folgt der Aufzählung im Segment. Rav Kahana ersetzt später Milch durch ein Fischstück.
 39a:19.7	חמפ״ג	חמפג	HT	-	s	Kürzel für Asant, Fischlake, Brot und Käse	-
 39b:5.3	בי״ת	בית	HT	-	s	Kürzel für Fleisch, Wein und blaue Wolle	-
@@ -1059,7 +1073,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 42a:11.3	דְּפַחֲסַהּ	ד/פחס	ATr/Vqp3ms/Sp3fs	-	p	dass er sie eingedrückt hat	Vergleichsangabe aus Maʾagarim 25405 mit פחס HVqp3ms.
 42a:11.6	פַּחֲסַהּ	פחס	AVqp3ms/Sp3fs	-	p	er hat sie eingedrückt	-
 42a:12.5	פַחֲסַהּ	פחס	AVqp3ms/Sp3fs	-	p	er hat sie eingedrückt	Vergleichsangabe aus Maʾagarim 25405 mit פחס HVqp3ms.
+42a:13.7	וְחִיפָּה	ו/חפה	HC/Vpp3ms	-	p	und er pflasterte	בהן bezeichnet die als Pflaster verwendeten Steine des Merkolis. דרכים ist das Objekt des Verbs. Die Avoda Sara-Liste nennt „und gesalzenes Leder“.
 42a:13.10	וּטְרַטְיָאוֹת	ו/טרטיא	HC/Ncfpa	-	o	und Straßen	-
+42a:13.17	וְחִיפָּה	ו/חפה	HC/Vpp3ms	-	p	und er pflasterte	בהן bezeichnet die als Pflaster verwendeten Steine des Merkolis. דרכים ist das Objekt des Verbs. Die Avoda Sara-Liste nennt „und gesalzenes Leder“.
 42a:13.20	וּטְרַטְיָאוֹת	ו/טרטיא	HC/Ncfpa	-	o	und Straßen	-
 42a:15.8	וְשִׁיפּוּיֶיהָ	ו/שיפוי	HC/Ncmpc/Sp3fs	-	s	und ihre Späne	-
 42a:15.10	לְצׇרְכָּהּ	ל/צורך	HR/Ncmsc/Sp3fs	-	d	für ihren eigenen Bedarf	-
@@ -1093,6 +1109,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 43a:9.44	מִתְיָיאֲשִׁין	יאש	HVtrmpa	-	p	sie geben die Hoffnung auf	-
 43a:10.3	נְהִי	נהי	AT	-	x	zugegeben	Leitet zusammen mit ד ein Zugeständnis ein.
 43a:10.4	דְּמִינַּהּ	ד/מן	ATr/R/Sp3fs	-	b	dass in Bezug auf sie	-
+43b:4.22	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bezeichnet die dienenden Engel. Der Artikel und die Stellung nach מלאכי sprechen für den substantivischen Gebrauch des Verbalnomens.
+43b:6.16	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	מלאכי השרת bezeichnet die dienenden Engel. Der Artikel und die Stellung nach מלאכי sprechen für den substantivischen Gebrauch des Verbalnomens.
 43b:13.10	דְּאוֹקְמִי	ד/קום	ATr/Vap3mp	-	p	wo sie aufstellten	Eingeklammerte Form neben דאוקימו.
 43b:13.11	דְּאוֹקִימוּ	ד/קום	ATr/Vap3mp	-	p	wo sie aufstellten	-
 43b:16.12	מְבוּזִּין	בזה	HVPrmpa	-	y	gering geachtet	Vergleichsangabe aus Maʾagarim 3805 mit בזי HVPrmpa.
@@ -1136,10 +1154,13 @@ ref	word	lemma	morph	subject	role	gloss	note
 45b:13.16	תְּאַבֵּדוּן״	אבד	HVpi2mp	-	q	ihr sollt vernichten	-
 45b:15.11	מִ״וְּאִבַּדְתֶּם	מן/ו/אבד	HR/C/Vpp2mp	-	q	aus „und ihr sollt vernichten“	-
 46a:14.16	תֵּתְיַאּ	אתא	AVqi3fs	-	p	sie soll sich ergeben	Mit לא wird die Herleitung der Erlaubnis verworfen.
+46a:15.10	לְהִשְׁתַּחֲווֹת	ל/שחה	HR/Vtc	-	I	um sich niederzuwerfen	Der Infinitiv gibt an, zu welchem Zweck jemand ein Ei aufrecht hinstellt. לה bezeichnet das Ziel der Verehrung. Die Avoda Sara-Liste nennt „sich niederzuwerfen“.
+46a:16.4	לְהִשְׁתַּחֲווֹת	ל/שחה	HR/Vtc	-	I	um sich niederzuwerfen	Der Infinitiv bezeichnet die Absicht. והשתחוה bezeichnet in der ersten Deutung die Ausführung. Die Avoda Sara-Liste nennt „sich niederzuwerfen“.
 46a:16.12	זְקִיפָתָהּ	זקיפה	HNcfsc/Sp3fs	-	s	ihr Aufstellen	-
 46a:17.9	דְּהִשְׁתַּחֲוָה	ד/שחה	HTr/Vtp3ms	-	p	dass er sich niedergeworfen hat	-
 46a:17.10	לָהּ	ל	HR/Sp3fs	-	b	vor ihr	Gibt das Ziel der Verbeugung an.
 46a:17.15	זְקָפָהּ	זקף	HVqp3ms/Sp3fs	-	p	er stellte sie auf	-
+46a:17.23	לְהִשְׁתַּחֲווֹת	ל/שחה	HR/Vtc	-	I	um sich niederzuwerfen	Der Infinitiv bezeichnet die Absicht. ולא השתחוה schließt die Ausführung ausdrücklich aus. Die Avoda Sara-Liste nennt „sich niederzuwerfen“.
 46a:17.26	הִשְׁתַּחֲוָה	שחה	HVtp3ms	-	p	er warf sich nieder	Vergleichsangabe aus Maʾagarim 32408 mit שחוי HVtp3fs.
 46a:19.9	הִשְׁתַּחֲוָה	שחה	HVtp3ms	-	p	er warf sich nieder	-
 46a:20.24	זְקִיפָתָהּ	זקיפה	HNcfsc/Sp3fs	-	s	ihr Aufstellen	-
@@ -1153,6 +1174,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 47a:17.10	בַּסּוֹמֵי	בסם	AVpc	-	I	zum Verschönern	-
 47a:19.17	לְדַבְרוּנָא	ל/דברונא	AR/Ncmsd	-	o	die Strömung	-
 47a:20.20	נָבְעִי	נבע	AVqrmpa	-	p	sie quellen hervor	-
+47b:6.9	שֶׁנִּפְנָה	ש/פנה	HTr/VNp3ms	-	p	wo er sich erleichtert hat	Das Qamatz am Ende von נִּפְנָה spricht für das Perfekt im Relativsatz. Das vorangehende הנפנה ist ein Partizip. Die Avoda Sara-Liste nennt „wo er sich erleichtert hat“.
 47b:8.3	דְּגָדַיר	ד/גדר	ATr/Vqp3ms	-	p	dass er umzäunte	-
 47b:10.15	בְּנָאוֹ״	בנה	HVqp3ms/Sp3ms	-	q	er baute es	-
 47b:11.1	בְּנָאוֹ	בנה	HVqp3ms/Sp3ms	-	p	er baute es	-
@@ -1167,12 +1189,17 @@ ref	word	lemma	morph	subject	role	gloss	note
 47b:18.4	שֶׁסִּיֵּיד	ש/סוד	HTr/Vpp3ms	-	p	dass er mit Kalk bestrich	-
 47b:18.5	וְכִיֵּיד	ו/כייד	HC/Vpp3ms	-	p	und er verzierte	-
 47b:18.10	שֶׁחֲצָבָהּ	ש/חצב	HTr/Vqp3ms/Sp3fs	-	p	den er ausgehauen hat	Vergleichsangabe aus Maʾagarim 11279 mit ש/חצב HTr/Vqp3ms.
+48a:3.3	וּפִיסְּלוֹ״	ו/פסל	HC/Vpp3ms/Sp3ms	-	q	und er beschnitt ihn	Im zitierten Wortlaut sind גידעו und פיסלו zwei Verben. Beide Objektsuffixe beziehen sich auf den Baum. Die Avoda Sara-Liste nennt „Meißel“.
 48a:4.12	דְּהִבְרִיךְ	ד/ברך	HTr/Vhp3ms	-	p	dass er einen Ableger senkte	-
 48a:4.26	דְּהִבְרִיךְ	ד/ברך	HTr/Vhp3ms	-	p	dass er einen Ableger senkte	-
 48a:5.5	תּוֹסֶפְתֵּיהּ	תוספתא	ANcfsc/Sp3ms	-	s	sein neuer Wuchs	Aramäische Variante neben תוספתו.
+48a:5.12	וּפִיסְּלוֹ	ו/פסל	HC/Vpp3ms/Sp3ms	-	p	und er beschnitt ihn	והחליף beschreibt den neuen Austrieb des Baums, der zuvor gekappt und beschnitten wurde. Das Suffix bezeichnet den Baum. Die Avoda Sara-Liste nennt „Meißel“.
 48a:7.18	וּבְעִיקָּרוֹ	ו/ב/עיקר	HC/R/Ncmsc/Sp3ms	-	b	und über seinen Stamm	-
 48a:8.23	שֶׁגִּידּוּעוֹ	ש/גידוע	HTr/Ncmsc/Sp3ms	-	s	dessen abgeschnittenes Holz	Vergleichsangabe aus Maʾagarim 308045 mit גדוע HNcmsa.
 48a:9.5	מְתָרְצִינַן	תרץ	AVprmpa	1cp	p	wir lösen den Widerspruch	-
+48a:10.4	וּפִיסְּלוֹ	ו/פסל	HC/Vpp3ms/Sp3ms	-	q	und er beschnitt ihn	Im zitierten Wortlaut sind גידעו und פיסלו zwei Verben. Beide Objektsuffixe beziehen sich auf den Baum. Die Avoda Sara-Liste nennt „Meißel“.
+48a:10.19	וּפִיסְּלוֹ	ו/פסל	HC/Vpp3ms/Sp3ms	-	q	und er beschnitt ihn	Im zitierten Wortlaut sind גידעו und פיסלו zwei Verben. Beide Objektsuffixe beziehen sich auf den Baum. Die Avoda Sara-Liste nennt „Meißel“.
+48a:11.34	וּפִיסְּלוֹ	ו/פסל	HC/Vpp3ms/Sp3ms	-	p	und er beschnitt ihn	Das Beschneiden lässt erkennen, dass der neue Austrieb erwünscht ist. Das Objektsuffix bezeichnet den Baum. Die Avoda Sara-Liste nennt „Meißel“.
 48a:11.37	דִּבְתוֹסֶפֶת	ד/ב/תוספת	ATr/R/Ncfsa	-	b	dass am Zuwachs	-
 48b:2.18	צִילָּהּ	צל	HNcmsc/Sp3fs	-	g	ihres Schattens	צל צילה bezeichnet den über die Baumhöhe hinausreichenden Schatten.
 48b:3.21	צִילָּהּ	צל	HNcmsc/Sp3fs	-	g	ihres Schattens	צל צילה bezeichnet den über die Baumhöhe hinausreichenden Schatten.
@@ -1194,6 +1221,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 49b:4.19	כַּרְכֵּור	כרכור	HNcmsa	-	Thema	Webgerät	Levy liest כרכד und versteht eine Weberlade. Vergleichsangabe aus Maʾagarim 15244 mit כִּרְכָּד.
 49b:5.3	כַּרְכֵּור	כרכור	HNcmsa	-	Thema	Webgerät	Levy liest כרכד und versteht eine Weberlade.
 49b:8.3	דְּאִיתְעָרַב	ד/ערב	ATr/Vip3ms	-	p	dem untergemischt wurde	-
+49b:8.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rav Chisda, dem der Fall des Weinfasses vorgetragen wird. Die Avoda Sara-Liste nennt „vor ihn“.
 49b:10.3	שְׁפָאִין	שפא	HNcmpa	-	Thema	Späne	-
 49b:11.12	וּשְׁפָאֶיהָ	ו/שפא	HC/Ncmpc/Sp3fs	-	s	und ihre Späne	-
 49b:11.17	וּשְׁפָאֶיהָ	ו/שפא	HC/Ncmpc/Sp3fs	-	s	und ihre Späne	-
@@ -1207,7 +1235,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 50a:8.8	בֵּיהּ	ב	AR/Sp3ms	-	R	darin	Ort der Aufstellung. Die Avoda Sara-Liste nennt „in ihm“.
 50a:8.20	וּסְטָרְטָאוֹת	ו/סטרטא	HC/Ncfpa	-	o	und Straßen	-
 50a:9.31	מִיסְתַּכַּל	סכל	AVPrmsa	-	p	er schaut hin	-
+50a:12.20	וְחִיפָּה	ו/חפה	HC/Vpp3ms	-	p	und er pflasterte	בהן bezeichnet die als Pflaster verwendeten Steine des Merkolis. דרכים ist das Objekt des Verbs. Die Avoda Sara-Liste nennt „und gesalzenes Leder“.
 50a:12.23	וּסְרַטְיָאוֹת	ו/סרטיא	HC/Ncfpa	-	o	und Straßen	-
+50b:1.7	וְחִיפָּה	ו/חפה	HC/Vpp3ms	-	p	und er pflasterte	בהן bezeichnet die als Pflaster verwendeten Steine des Merkolis. דרכים ist das Objekt des Verbs. Die Avoda Sara-Liste nennt „und gesalzenes Leder“.
 50b:1.10	וּסְרַטְיָאוֹת	ו/סרטיא	HC/Ncfpa	-	o	und Straßen	-
 50b:1.17	דְּיִפְרְקִינַּהּ	ד/פרק	ATr/Vqi3ms/Sp3fs	-	p	der sie lösen könnte	-
 50b:2.12	וּפָרֵיקְנָא	ו/פרק	AC/Vqrmsa	1cs	p	und ich löse	-
@@ -1336,10 +1366,13 @@ ref	word	lemma	morph	subject	role	gloss	note
 54b:17.22	כׇּרְחִי	כורח	HNcmsc/Sp1cs	-	F	gegen meinen Willen	-
 54b:18.2	פִלוֹסֹפוּס	פילוסופוס	HNcmsa	-	s	ein Philosoph	-
 54b:18.16	קַנָּא״	קנא	HAamsa	-	a	eifersüchtig	-
+54b:18.19	מִתְקַנֵּא	קנא	HVtrmsa	-	p	er ist eifersüchtig	Die Frage richtet sich auf die Eifersucht Gottes gegenüber den Verehrern des Götzen. מ gehört zum Hitpaelpartizip. Die Avoda Sara-Liste nennt „beneide“.
+54b:18.22	מִתְקַנֵּא	קנא	HVtrmsa	-	p	er ist eifersüchtig	אין verneint das Partizip. בה verweist auf den Gegenstand der Verehrung. Die Avoda Sara-Liste nennt „beneide“.
 55a:1.2	אָסֵף	סוף	HVhi1cs	-	p	ich werde wegraffen	Die Wiederholung spielt mit dem vorangestellten אסף.
 55a:1.9	אָסֵף	סוף	HVhi1cs	-	p	ich werde wegraffen	Die Wiederholung spielt mit dem vorangestellten אסף.
 55a:1.12	אָסֵף	סוף	HVhi1cs	-	p	ich werde wegraffen	Die Wiederholung spielt mit dem vorangestellten אסף.
 55a:2.17	קַנָּא״	קנא	HAamsa	-	a	eifersüchtig	-
+55a:2.19	מִתְקַנֵּא	קנא	HVtrmsa	-	p	er ist eifersüchtig	Das Partizip hat allgemeine Bedeutung. חכם בחכם veranschaulicht Eifersucht unter Gleichgestellten. Die Avoda Sara-Liste nennt „beneide“.
 55a:4.22	מְצַמְּדִי	צמד	AVpsmpa	-	y	geheilt	-
 55a:5.49	נְאַבֵּד	אבד	HVpi1cp	-	p	sollen wir preisgeben	-
 55a:5.51	אֱמוּנָתֵינוּ	אמונה	HNcfsc/Sp1cp	-	o	unsere Treue	Vergleichsangabe aus Maʾagarim 1809 mit אֱמוּנָה.
@@ -1348,8 +1381,11 @@ ref	word	lemma	morph	subject	role	gloss	note
 55a:8.13	בְּאַתְרִין	ב/אתרא	AR/Ncmsc/Sp1cp	-	R	an unserem Ort	-
 55b:6.5	בד״ד	בדד	HT	-	q	Merkzeichen für Lesen, Keltern und Keltern	Anfangsbuchstaben von בוצרין, דורכין, דורכין.
 55b:7.3	דב״ב	דבב	HT	-	q	Merkzeichen für Keltern, Lesen und Lesen	Anfangsbuchstaben von דורכין, בוצרין, בוצרין.
+56a:2.10	מִשֶּׁיְּקַפֶּה	מ/ש/קפה	HR/Tr/Vpi3ms	-	D	sobald man abschöpft	מש־ gibt den Zeitpunkt an. Das Piʿel bezeichnet das Abschöpfen der oben auf dem Wein schwimmenden Rückstände. Die Avoda Sara-Liste nennt „Balken“.
+56a:3.17	מִשֶּׁיְּקַפֶּה	מ/ש/קפה	HR/Tr/Vpi3ms	-	D	sobald man abschöpft	מש־ gibt den Zeitpunkt an. Das Piʿel bezeichnet das Abschöpfen der oben auf dem Wein schwimmenden Rückstände. Die Avoda Sara-Liste nennt „Balken“.
 56a:4.3	קִיפּוּי	קיפוי	HNcmsa	-	Thema	Schaumbildung	-
 56a:4.6	קִיפּוּי	קיפוי	HNcmsa	-	Thema	Schaumbildung	-
+56a:5.5	מִשֶּׁיְּקַפֶּה	מ/ש/קפה	HR/Tr/Vpi3ms	-	D	sobald man abschöpft	Der zeitliche Nebensatz bezieht sich auf das Abschöpfen des Weins im Sammelbecken, wie die anschließende Erörterung des קיפוי zeigt. Die Avoda Sara-Liste nennt „Balken“.
 56a:5.9	שֶׁקִּפָּה	ש/קפה	HTr/Vpp3ms	-	p	dass er Schaum gebildet hat	-
 56a:5.19	קִיפּוּי	קיפוי	HNcmsa	-	Thema	Schaumbildung	-
 56a:6.10	וִיקַפֶּה	ו/קפה	HC/Vpi3ms	-	p	und er Schaum bildet	Vergleichsangabe aus Maʾagarim 29404 mit ו/קפא HC/Vpi3ms.
@@ -1382,8 +1418,10 @@ ref	word	lemma	morph	subject	role	gloss	note
 58b:6.4	לְסִבְּתָא	ל/סבתא	AR/Np	-	R	nach Sibta	-
 58b:7.4	לְבׇצְרָה	ל/בצרה	HR/Np	-	R	nach Bozra	-
 58b:7.15	דְּסָגְדִי	ד/סגד	ATr/Vqrmpa	-	p	die sie verehren	-
+58b:8.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rabbi Jochanan, der zur Rückkehr und zur Berichtigung der Entscheidung auffordert. Die Avoda Sara-Liste nennt „vor ihn“.
 58b:8.11	בֶּצֶר	בצר	HNp	-	n	Bezer	-
 59a:5.10	דְּמִיעַבְּרָן	ד/עבר	ATr/VPrfpa	-	p	die schwanger geworden waren	-
+59a:6.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rabbi Jochanan, der anschließend einen öffentlichen Aufruf anordnet. Die Avoda Sara-Liste nennt „vor ihn“.
 59a:11.32	בְּסַלִּין	ב/סל	HR/Ncmpa	-	b	in Körben	-
 59b:1.1	וּבְדוּדוֹרִין	ו/ב/דודור	HC/R/Ncmpa	-	b	und in Fässern	-
 59b:2.6	אִידְּרִי	דרי	AVip3ms	-	p	er sprang auf	Spontanes Eingreifen nach Jastrow zu דרי.
@@ -1421,10 +1459,13 @@ ref	word	lemma	morph	subject	role	gloss	note
 61b:15.17	נִתְפָּס	תפס	HVNp3ms	-	p	er wird ertappt	-
 62a:3.10	דְּתוֹפֶסֶת	ד/תפס	HTr/Vqrfsa	-	p	die erfasst	-
 62a:3.12	דָּמֶיהָ	דמים	HNcmpc/Sp3fs	-	o	ihren Gegenwert	Hier geht es um den Geldwert oder die Zahlung. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Avoda Sara-Liste nennt „ihr Gegenwert“ als Formvorschlag.
+62a:3.16	הֵילָךְ	הא/ל	HTj/R/Sp2ms	-	q	hier hast du	Der Auftraggeber reicht dem Arbeiter einen Dinar. Die Übergabeformel verbindet die Partikel הא mit לך. Die Avoda Sara-Liste nennt „hier hast du“.
+62a:3.17	דִּינָר	דינר	HNcmsa	-	o	einen Dinar	Der Dinar ist der überreichte Gegenstand in der Formel הילך דינר זה.
 62b:3.12	כִּדְיֵין	כ/ד/יין	AR/Tr/Ncmsc	-	Vergleich	wie das des Weins	-
 62b:3.21	קיל	קיל	AAamsa	-	y	gering	Eingeklammerte männliche Form neben קילא.
 62b:3.22	קִילָא	קיל	AAafsa	-	y	gering	-
 62b:4.6	אַרְבֵּיהּ	ארבא	ANcfsc/Sp3ms	-	o	sein Schiff	-
+62b:4.14	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי verweist auf Rav Chisda, der über den als Mietzins erhaltenen Weizen entscheidet. Die Avoda Sara-Liste nennt „vor ihn“.
 62b:4.20	קְלִינְהוּ	קלי	AVqv2ms/Sp3mp	-	p	verbrenne sie	-
 62b:4.21	וְקִבְרִינְהוּ	ו/קבר	AC/Vqv2ms/Sp3mp	-	p	und begrabe sie	-
 62b:4.22	בקברי	ב/קברא	AR/Ncmpa	-	R	bei den Gräbern	Variante neben בי קברי.
@@ -1444,6 +1485,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 63b:7.17	נְכָסַאי	נכס	HNcmpc/Sp1cs	-	s	mein Besitz	-
 63b:8.19	שִׁיעְבּוּדֵיהּ	שיעבודא	ANcmsc/Sp3ms	-	o	seine Verpflichtung	-
 63b:9.10	שִׁיעְבּוּדֵיהּ	שיעבודא	ANcmsc/Sp3ms	-	o	seine Verpflichtung	-
+63b:12.18	שְׂכָרוֹ	שכר	HVqp3ms/Sp3ms	-	p	er stellte ihn an	לשבור bezeichnet die Aufgabe, für die der Arbeiter angestellt wurde. Das Suffix bezeichnet den Arbeiter. Die Avoda Sara-Liste nennt „Lohn von“.
 64a:1.5	לְמַעֵוטי	ל/מעט	AR/Vpc	-	I	um zu vermindern	-
 64a:6.7	קַיּוֹמֵי	קיים	AVpc	-	I	bestehen lassen	-
 64a:8.5	דְּמֵי	דמים	HNcmpc	-	c	der Erlös aus	Die Verbindung mit עֲבוֹדָה bezeichnet einen Geldbetrag. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Avoda Sara-Liste nennt „Blut“ als Formvorschlag.
@@ -1457,6 +1499,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 64a:16.5	יִגָּנֵובוּ	גנב	HVNi3mp	-	p	sie gestohlen werden	-
 64a:16.7	יֵאָבֵדוּ	אבד	HVNi3mp	-	p	sie verloren gehen	-
 64b:4.14	מִשֶּׁבָּאתָה	מן/ש/בוא	HR/Tr/Vqp3fs	-	D	nachdem sie gekommen ist	-
+64b:15.16	לִזְכּוֹת	ל/זכה	HR/Vqc	-	I	zu erwerben	קנה zeigt, dass der Erwerb bereits erfolgt ist. לִזְכּוֹת ist als Qal vokalisiert und bezeichnet einen weiteren Erwerbsakt. Die Avoda Sara-Liste nennt „erwerben Verdienste“.
 65a:1.1	לַאֲבִידַרְנָא	ל/אבידרנא	AR/Np	-	i	an Abidarna	-
 65a:3.6	שֵׁישַׁךְ	שישך	ANp	-	N	Scheschach	-
 65a:3.21	בְּוַורְדָּא	ב/ורדא	AR/Ncmsd	-	R	in Rosen	-

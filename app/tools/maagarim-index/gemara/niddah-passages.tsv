@@ -107,6 +107,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 4a:6.10	וְטִלְטְלוּהָ	ו/טלטל	HC/Vpp3cp/Sp3fs	-	p	und man versetzte sie	-
 4a:11.23	חֲלוּדָּה	חלודה	HNcfsa	-	o	Rost	Vergleichsangabe aus Maʾagarim 10516 mit חלדה HNcfsa.
 4a:13.18	מִתְלֵא	תלא	AVqc	-	I	in der Schwebe zu lassen	Verstärkender Infinitiv vor תלינן.
+4b:7.26	תְּטַמֵּא	טמא	HVpi3fs	-	p	sie mache unrein	Subjekt ist die untersuchte Frau. Die Punktierung תְּטַמֵּא stützt Piel. אין אומרים verwirft die längere Rückwirkung. Die Niddah-Liste nennt „verunreinigen“.
+4b:8.27	תְּטַמֵּא	טמא	HVpi3fs	-	p	sie mache unrein	Die Frau ist Subjekt des als Piel punktierten Verbs. Hier begrenzt die letzte Untersuchung die Rückwirkung. Die Niddah-Liste nennt „verunreinigen“.
 4b:9.10	מְטַמֵּינַן	טמא	AVprmpa	1cp	p	wir erklären für unrein	-
 4b:10.7	מַרְגֶּשֶׁת	רגש	HVhrfsa	-	p	sie spürt es	-
 4b:13.14	הִשְׁווּ	שוה	HVhp3cp	-	p	sie vereinheitlichten	-
@@ -177,6 +179,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 9b:7.15	שֶׁפִּיחֲתָה	ש/פחת	HTr/Vpp3fs	-	p	dass sie unter der Frist blieb	Vergleichsangabe aus Maʾagarim 25412 mit פחת HVqp.
 9b:9.18	אַפֵּישׁ	אפש	AVap3ms	-	d	in großer Menge	Adverbialer Gebrauch zu ועבדא. Die Form und die eingeklammerte Alternative erschweren die Zuordnung.
 9b:14.1	וּכְשֶׁהִגִּיעַ	ו/כ/ש/נגע	HC/R/Tr/Vhp3ms	-	D	und als ihre Zeit kam	-
+10a:7.22	מְטַמְּאָה	טמא	HVprfsa	-	p	sie würde unrein machen	Das feminine Partizip bezieht sich auf die Frau im hypothetischen Fall einer Blutung. Das Schriftbild stützt Piel. Die Niddah-Liste nennt „sie macht unrein“.
 10a:7.23	כִּתְמַהּ	כתם	HNcmsc/Sp3fs	-	s	ihr Blutfleck	-
 10a:7.32	אִתַּחְזַקָה	חזק	AVip3fs	-	p	bei ihr hat sich eine regelmäßige Blutung eingestellt	-
 10a:7.34	כִּתְמַהּ	כתם	HNcmsc/Sp3fs	-	Thema	was ihren Blutfleck angeht	Vergleichsangabe aus Maʾagarim 15431 mit כתם HNcmsa.
@@ -256,6 +259,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 13b:11.10	מִטַּבּוּרוֹ	מן/טבור	HR/Ncmsc/Sp3ms	-	R	von seinem Nabel an	Vergleichsangabe aus Maʾagarim 11950 mit טַבּוּר.
 13b:15.5	וְתַיחְזֵי	ו/חזי	AC/Vai3fs	-	p	und sie soll es zeigen	-
 13b:15.6	לַחֲבִירְתַּהּ	ל/חברה	AR/Ncfsc/Sp3fs	-	i	ihrer Gefährtin	-
+13b:16.5	שֶׁנִּטְרְפָה	ש/טרף	HTr/VNp3fs	-	p	deren Verstand verwirrt wurde	דעתה ist Subjekt. Die Punktierung נִטְרְפָה stützt Nifal. Als Ursache folgt eine Krankheit. Die Niddah-Liste nennt „sie wird verwirrt“.
 14a:1.13	הַסַּפָּנִים	ה/ספן	HTd/Ncmpa	-	Thema	die Seeleute	-
 14a:2.9	דְּמִכַּף	ד/אכף	ATr/Varmsa	-	p	der mit Sattel reitet	Nach Jastrow zu אכף. Die genaue Stammbildung ist unsicher.
 14a:2.16	דִּמְטַרְטֵין	ד/טרטין	ATr/Vprmsa	-	p	der rittlings sitzt	Nach Jastrow zu טרטין hat der Reiter auf jeder Seite des Tieres ein Bein.
@@ -278,14 +282,19 @@ ref	word	lemma	morph	subject	role	gloss	note
 14b:23.19	עֵד	עד	HNcmsa	-	s	das Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Im Satz geht es darum, ob sie das Tuch bereits in der Hand hat. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
 14b:23.30	עֵד	עד	HNcmsa	-	o	ein Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
 15a:4.2	כְּשֶׁשָּׁהֲתָה	כ/ש/שהה	HR/Tr/Vqp3fs	-	D	wenn sie gewartet hat	-
+15a:4.8	מְטַמֵּא	טמא	HVprmsa	-	p	er überträgt Unreinheit	Der Mann gilt hier aufgrund der Berührung als unrein. Die Punktierung zeigt ein Pielpartizip. Die Niddah-Liste nennt „macht unrein“.
+15a:4.12	מְטַמֵּא	טמא	HVprmsa	-	p	er überträgt Unreinheit	אינו verneint die weitergehende Unreinheit aufgrund des Beischlafs. Die Punktierung zeigt Piel. Die Niddah-Liste nennt „macht unrein“.
+15a:4.19	מְטַמֵּא	טמא	HVprmsa	-	p	er überträgt Unreinheit	Rabbi Akiva bejaht mit אף auch die Unreinheit aufgrund des Beischlafs. Pielpartizip wie im vorangehenden Satz. Die Niddah-Liste nennt „macht unrein“.
 15a:7.4	עֵד	עד	HNcmsa	-	s	das Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Im Satz geht es darum, ob sie das Tuch bereits in der Hand hat. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
 15a:7.7	עֵד	עד	HNcmsa	-	s	das Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Im Satz geht es darum, ob sie das Tuch bereits in der Hand hat. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
 15a:7.10	עֵד	עד	HNcmsa	-	s	das Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Im Satz geht es darum, ob sie das Tuch bereits in der Hand hat. Die Niddah-Liste nennt „Zeuge“ als Formvorschlag.
 15a:21.14	שעת	שעה	HNcfsc	-	s	die Zeit	Eingeklammerte Variante zu עת.
 15a:21.19	שעת	שעה	HNcfsc	-	s	die Zeit	Eingeklammerte Variante zu עת.
+15b:4.15	וּבָא	ו/בוא	HC/Vqrmsa	-	p	und er verkehrt mit ihr	ובא עליה bezeichnet den ehelichen Verkehr. Das Verb steht als Partizip parallel zu מחשב.
 15b:9.7	חוֹזָאָה	חוזאה	ANcmsd	-	N	aus Chusistan	-
 15b:9.11	חוֹזָאָה	חוזאה	ANcmsd	-	N	aus Chusistan	-
 15b:12.5	וְטִהֲרוּהוּ	ו/טהר	HC/Vpp3cp/Sp3ms	-	p	und sie erklärten ihn für rein	-
+16a:1.2	נֵפֶל	נפל	HNcmsa	-	B	einer Fehlgeburt	כמין verlangt hier eine nominale Ergänzung. Die Punktierung נֵפֶל bestätigt den Substantivansatz.
 16b:1.20	עֵדִים	עד	HNcmpa	-	g	Prüftücher	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren.
 16b:1.31	דַּיָּהּ	די	HD/Sp3fs	-	p	ihr genügen	דיה leitet die Aussage der Schule Hillels ein. Zwei Prüftücher genügen für die ganze Nacht. Die Niddah-Liste nennt „ihr genügt“ als Formvorschlag.
 16b:1.32	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	mit zwei	שני zählt hier עדים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
@@ -323,6 +332,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 17a:18.18	בְּעֵד	ב/עד	HR/Ncmsa	-	b	mit einem Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „mit einem Zeugen“ als Formvorschlag.
 17a:18.21	בְּעֵד	ב/עד	HR/Ncmsa	-	b	mit einem Prüftuch	Jastrow unter עֵד nennt das Tuch zur Prüfung auf Blutspuren. Die Niddah-Liste nennt „mit einem Zeugen“ als Formvorschlag.
 17a:18.26	בְּפָקוֹלִין	ב/פקולין	HR/Ncmpa	-	d	mit Baumwollbäuschen	Vergleichsangabe aus Maʾagarim 26368 mit פקרין HNcmpa.
+17a:20.17	מְטַמֵּא	טמא	HVprmsa	-	p	er überträgt Unreinheit	אינו verneint beim Schnee die Unreinheit von Speisen. Die Form מְטַמֵּא ist als Piel punktiert. Die Niddah-Liste nennt „macht unrein“.
+17a:20.21	מְטַמֵּא	טמא	HVprmsa	-	p	er überträgt Unreinheit	Für Schnee, der als Getränk bestimmt ist, gilt die Unreinheit von Flüssigkeiten. Piel nach der Punktierung. Die Niddah-Liste nennt „macht unrein“.
 17b:4.27	בְּנוּיָה	בנה	HVqsfsa	-	p	ist gebaut	Vergleichsangabe aus Maʾagarim 4353 mit בני HVqsfsa.
 17b:4.30	וְלוּל	ו/לול	HC/Ncmsa	-	s	und eine Öffnung	-
 17b:8.19	אִזְדְּקַרָה	דקר	AVip3fs	-	p	sie stellte sich auf den Kopf	-
@@ -339,6 +350,8 @@ ref	word	lemma	morph	subject	role	gloss	note
 19a:21.5	כְּחֶרֶת	כ/חרת	HR/Ncmsa	-	Vergleich	wie Tintenschwärze	-
 19a:21.11	כִּכְחוֹל	כ/כחול	HR/Ncmsa	-	Vergleich	wie Augenschminke	-
 19a:21.20	כְּשֶׁנֶּעֱקָר	כ/ש/עקר	HR/Tr/VNp3ms	-	D	wenn es sich gelöst hat	-
+19a:21.22	מַשְׁחִיר	שחר	HVhrmsa	-	p	es wird schwarz	Das Blut verfärbt sich beim Austreten. Die Punktierung מַשְׁחִיר zeigt das hebräische Hifil. Die Niddah-Liste nennt „schwärzt“.
+19a:21.28	מַשְׁחִיר	שחר	HVhrmsa	-	p	es wird schwarz	Im Vergleich ist das Wundblut Subjekt. Das hebräische Hifil ist hier intransitiv gebraucht. Die Niddah-Liste nennt „schwärzt“.
 19a:22.11	דָּמֶיהָ״	דם	HNcmpc/Sp3fs	-	q	„ihr Blut“	Der Plural דמיה wird im Schriftbeweis zitiert. Das Suffix bezieht sich auf die Frau. Die Niddah-Liste nennt „ihr Gegenwert“ als Formvorschlag.
 19a:22.12	דָּמֶיהָ״	דם	HNcmpc/Sp3fs	-	q	„ihr Blut“	Der Plural דמיה wird im Schriftbeweis zitiert. Das Suffix bezieht sich auf die Frau. Die Niddah-Liste nennt „ihr Gegenwert“ als Formvorschlag.
 19b:2.8	לַעֲקַבְיָא	ל/עקביה	AR/Np	-	i	für Akawja	-
@@ -385,6 +398,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 20b:6.10	דְּאַיְיתַאי	ד/אתי	ATr/Vap3fs	-	p	die brachte	-
 20b:6.25	חִימּוּד	חימוד	HNcmsa	-	g	des Verlangens	-
 20b:6.38	וַחֲמַדְתִּיו	ו/חמד	HC/Vqp1cs/Sp3ms	-	p	und ich sehnte mich nach ihm	Vergleichsangabe aus Maʾagarim 10769 mit ו/חמד HC/Vpp3ms.
+20b:7.8	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	zu ihm	Das Suffix an קמי nimmt Rava vorweg. ל markiert das Ziel der Sendung. Die Niddah-Liste nennt „vor ihn“.
 20b:7.20	חִימּוּד	חימוד	HNcmsa	-	g	des Verlangens	-
 20b:8.20	סְרִיקוּתָא	סריקותא	ANcfsd	-	o	einen Kamm	-
 20b:8.21	דִּמְקַטְּלָא	ד/קטל	ATr/Vprfsa	-	p	der tötet	Die feminine Form bezieht sich auf סריקותא.
@@ -396,6 +410,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 20b:11.10	וְטַמִּי	ו/טמי	AC/Vpp3ms	-	p	und er erklärte es für unrein	-
 20b:11.13	אייתא	אתי	AVap3fs	-	p	sie brachte	Eingeklammerte Variante zu אייתאי.
 20b:11.14	אַיְיתַאי	אתי	AVap3fs	-	p	sie brachte	-
+20b:11.15	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die zweite Vorlage gilt Rav Jizchak, dem Sohn Rav Jehudas. ל steht vor קמי. Die Niddah-Liste nennt „vor ihn“.
 20b:11.21	וְדַכִּי	ו/דכי	AC/Vpp3ms	-	p	und er erklärte es für rein	-
 20b:13.12	מְדַכֵּי	דכי	AVprmsa	-	p	er erklärt für rein	-
 20b:13.19	דְּחַשׁ	ד/חוש	ATr/Vqp3ms	-	p	dass er Schmerzen hatte	-
@@ -406,6 +421,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 20b:17.4	אייתא	אתי	AVap3fs	-	p	sie brachte	Eingeklammerte Variante zu אייתאי.
 20b:17.5	אַיְיתַאי	אתי	AVap3fs	-	p	sie brachte	-
 20b:17.12	וְטַמִּי	ו/טמי	AC/Vpp3ms	-	p	und er erklärte es für unrein	-
+20b:17.14	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das zweite Ziel ist wieder Rav Jizchak. Das Verb des Bringens ist aus dem ersten Satzteil zu ergänzen. Die Niddah-Liste nennt „vor ihn“.
 20b:17.20	וְדַכִּי	ו/דכי	AC/Vpp3ms	-	p	und er erklärte es für rein	-
 20b:18.11	מְדַכֵּי	דכי	AVprmsa	-	p	er erklärt für rein	-
 20b:18.18	דְּחַשׁ	ד/חוש	ATr/Vqp3ms	-	p	dass er Schmerzen hatte	-
@@ -448,6 +464,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 21b:23.17	פַּלַּי	פלי	AVpp3ms	-	p	es hat sich gespalten	-
 21b:23.18	פַּלּוֹיֵי	פלי	AVpc	-	I	aufzuspalten	Verstärkung des vorangehenden Verbs. Gemeint sind Risse im Gewebestück.
 21b:24.8	פַּלּוֹיֵי	פלי	AVpc	-	I	aufzuspalten	Verstärkung des vorangehenden Verbs. Gemeint sind Risse im Gewebestück.
+22a:5.8	מְטַמֵּא	טמא	HVprmsa	-	p	er macht unrein	אינו und אלא begrenzen die Übertragung der Unreinheit auf den beschriebenen Fall. Die Punktierung zeigt Piel. Die Niddah-Liste nennt „macht unrein“.
 22a:9.3	תִּסְתּוֹר	סתר	HVqi3fs	-	p	sie soll die Zählung hinfällig machen	-
 22a:11.9	עֲרִבָה	ערב	AVqp3fs	-	p	sich beigemischt hat	-
 22a:11.13	סָתְרָא	סתר	AVqrfsa	-	p	sie macht die Zählung hinfällig	-
@@ -547,11 +564,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 26a:15.1	שִׁדְרָה	שדרה	HNcfsa	-	Thema	der Mittelstiel des Palmzweigs	-
 26b:5.4	בְּדִכְתִיבָן	ב/ד/כתב	AR/Tr/Vqsfpa	-	b	von den schriftlich genannten Dingen	-
 26b:6.11	בְּדִכְתִיבָן	ב/ד/כתב	AR/Tr/Vqsfpa	-	b	von den schriftlich genannten Dingen	-
+26b:8.11	מִתְעַכֵּב	עכב	HVtrmsa	-	p	es verzögert sich	Das Kind ist Subjekt des unmittelbar von אין abhängigen Hitpaelpartizips. Das מ gehört zur Verbform. Die Niddah-Liste nennt „sie hindert“.
 26b:10.17	בָּאלַי	בלי	AVqrmsa	-	p	er eilt	Nach Jastrow zu באלי hier mit ואתי.
 27a:1.3	וְלָדוֹת	ולד	HNcmpa	-	g	Kinder	-
+27a:12.23	בְּטֵלָה	בטל	HAafsa	-	y	gilt als aufgehoben	Die Punktierung בְּטֵלָה stützt das feminine Adjektiv als Prädikat zu טומאה. Es geht um die Wirkung der Beimischung.
 27a:16.25	וְחָסַיר	ו/חסר	AC/Vqrmsa	-	p	und es fehlt	-
 27b:2.16	גַּנְגִּילוֹן	גנגילון	ANcmsa	-	y	eine hindernde Beimischung	Die Beimischung verhindert die Einstufung als Leichenstaub. Vgl. Jastrow unter גלגלין.
 27b:2.23	גַּנְגִּילוֹן	גנגילון	ANcmsa	-	y	eine hindernde Beimischung	Die Beimischung verhindert die Einstufung als Leichenstaub. Vgl. Jastrow unter גלגלין.
+27b:5.17	שֶׁנִּתְפַּזֵּר	ש/פזר	HTr/VDp3ms	-	p	der verstreut wurde	Das נ kennzeichnet die Nitpaelform. Der Relativsatz bezieht sich auf den im Haus verstreuten Grabstaub. Die Niddah-Liste nennt „es wurde verstreut“.
 27b:6.9	דְּמִכְּנִיף	ד/כנף	ATr/Virmsa	-	p	weil er zusammenliegt	-
 27b:10.32	חֲרָרַת	חררה	HNcfsc	-	o	einen Klumpen	-
 27b:15.5	שֶׁטְּרָפוּהוּ	ש/טרף	HTr/Vqp3cp/Sp3ms	-	p	den man durchgeschüttelt hat	-
@@ -657,6 +677,9 @@ ref	word	lemma	morph	subject	role	gloss	note
 32b:15.11	עֶלְיוֹנוֹ	עליון	HNcmsc/Sp3ms	-	Thema	was auf ihm liegt	Das Suffix verweist auf den Mann mit Ausfluss. Vergleichsangabe aus Maʾagarim 23743 mit עליון HNcmsa.
 32b:16.1	עֶלְיוֹנוֹ	עליון	HNcmsc/Sp3ms	-	Thema	was auf ihm liegt	Das Suffix verweist auf den Mann mit Ausfluss.
 33a:1.4	מִ״וְּאִישׁ	מן/ו/איש	HR/C/Ncmsa	-	q	aus „und ein Mann“	-
+33a:4.2	נִתְּקוֹ	נתק	HVpp3ms/Sp3ms	-	p	er nahm ihn aus	הכתוב ist Subjekt, das Objektsuffix bezeichnet den aus der schweren Unreinheit ausgenommenen Gegenstand. Die Punktierung spricht für Piel. Die Niddah-Liste nennt „löste es heraus“.
+33a:9.17	נִתְּקוֹ	נתק	HVpp3ms/Sp3ms	-	p	er nahm ihn aus	Das Pielperfekt mit Suffix beginnt die Gegenüberstellung von נתקו und והביאו. Subjekt ist הכתוב. Die Niddah-Liste nennt „löste es heraus“.
+33a:10.5	נִתְּקוֹ	נתק	HVpp3ms/Sp3ms	-	p	er nahm ihn aus	Rav Achai nimmt die Wendung mit הכתוב als Subjekt erneut auf. נִתְּקוֹ ist als Piel mit Objektsuffix punktiert. Die Niddah-Liste nennt „löste es heraus“.
 33a:20.9	נִיסְפְּרֵיהּ	ספר	AVqi1cp/Sp3ms	-	p	wir sollten ihn mitzählen	-
 33a:21.7	דסתר	ד/סתר	ATr/Vqrmsa	-	p	der die Zählung unterbricht	Eingeklammerte maskuline Variante zu דסתרה.
 33b:6.11	לִתְוָאךְ	ל/תואך	AR/Np	-	R	nach Tawach	-
@@ -664,11 +687,14 @@ ref	word	lemma	morph	subject	role	gloss	note
 33b:6.24	סַבְתָּא	סבתא	ANcfsd	-	s	eine alte Frau	-
 33b:7.2	מִדְּקָמְבָרְכִי	מן/ד/קא/ברך	AR/Tr/T/Vprmpa	-	b	daraus, dass man mir Glück wünscht	-
 33b:9.6	דְּלִתְאֲכִיל	ד/אכל	ATr/Vii3ms	-	p	dass er gegessen werde	Subjekt ist der Ochse.
+33b:11.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי nimmt Rav Schimi bar Aschi vorweg. ל bezeichnet die Richtung. Die Niddah-Liste nennt „vor ihn“.
 33b:11.25	וּנְגַעוּ	ו/נגע	HC/Vqp3cp	-	p	und sie berührten	-
 33b:13.15	וְאַסְּפֵק	ו/א/ספק	HC/R/Ncmsc	-	b	und bei einem Zweifel	-
+33b:14.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	Der Einwand ותיפוק ליה betrifft hier die Kleidung. Das Suffix gehört unmittelbar zu ל. Die Niddah-Liste nennt „ihm“.
 33b:16.17	כְּכוּתִיּוֹת	כ/כותית	HR/Ncfpa	-	Vergleich	wie Samaritanerinnen	Vergleichsangabe aus Maʾagarim 14401 mit כ/כותי HR/Ncfpa.
 33b:16.32	כְּכוּתִיּוֹת	כ/כותית	HR/Ncfpa	-	Vergleich	wie Samaritanerinnen	-
 33b:17.20	כְּכוּתִיּוֹת	כ/כותית	HR/Ncfpa	-	Vergleich	wie Samaritanerinnen	-
+33b:21.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	ותיפוק ליה eröffnet einen weiteren Einwand. Die Endung an ל bezeichnet die betreffende Person. Die Niddah-Liste nennt „ihm“.
 34a:7.10	בְּדָמָהּ	ב/דם	HR/Ncmsc/Sp3fs	-	b	bei ihrem Blut	-
 34a:8.7	לְדָמָהּ	ל/דם	HR/Ncmsc/Sp3fs	-	o	ihr Blut	-
 34b:6.18	לְמַעְיְנוֹתָיו	ל/מעין	HR/Ncmpc/Sp3ms	-	b	hinsichtlich seiner Körperflüssigkeiten	-
@@ -680,6 +706,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 35a:9.4	כִּדְאִיתַאּ	כ/ד/אית	AR/Tr/T/Sp3fs	-	F	wie es sich damit verhält	-
 35a:9.6	כִּדְאִיתַאּ	כ/ד/אית	AR/Tr/T/Sp3fs	-	F	wie es sich damit verhält	-
 35a:13.11	בָּרְבִיעִי	ב/ה/רביעי	HR/Td/Aomsa	-	D	beim vierten Mal	-
+35a:14.21	מְטַמֵּא	טמא	HVprmsa	-	p	er überträgt Unreinheit	שאין verneint die Übertragung bei einem unfreiwilligen Ausfluss. Die Punktierung stützt Piel. Die Niddah-Liste nennt „macht unrein“.
 35b:5.23	בֵּיצָה	ביצה	HNcfsa	-	g	eines Eies	לובן bezeichnet das Eiweiß.
 35b:5.24	הַמּוּזֶרֶת	ה/מזר	HTd/VHrfsa	-	a	unbefruchtet	Vergleichsangabe aus Maʾagarim 17029 mit ה/מזר HTd/Vqrfsa.
 35b:5.32	מוּזֶרֶת	מזר	HVHrfsa	-	y	unbefruchtet	Vergleichsangabe aus Maʾagarim 17029 mit מזר HVqrfsa.
@@ -759,15 +786,21 @@ ref	word	lemma	morph	subject	role	gloss	note
 41a:5.14	דְּאוֹלִיד	ד/ילד	ATr/Vap3ms	-	p	das er zur Welt brachte	Gemeint ist die Entbindung des Tieres durch die Bauchwand.
 41a:5.17	וְאַקְדְּשַׁהּ	ו/קדש	AC/Vap3ms/Sp3fs	-	p	und er weihte es	-
 41a:6.4	דְּאוֹלִיד	ד/ילד	ATr/Vap3ms	-	p	das er zur Welt brachte	Gemeint ist die Entbindung des Tieres durch die Bauchwand.
+41b:15.16	מְטַמֵּא	טמא	HVprmsa	-	p	er überträgt Unreinheit	Der Mann ist Subjekt des als Piel punktierten Partizips. אינו verneint die Übertragung vor dem Austritt. Die Niddah-Liste nennt „macht unrein“.
 41b:19.6	בְּשֶׁטָּבְלָה	ב/ש/טבל	HR/Tr/Vqp3fs	-	b	wenn sie untergetaucht ist	-
 41b:21.16	דְּקָאָזְלָה	ד/קא/אזל	ATr/T/Vqrfsa	-	D	während sie geht	-
 41b:21.17	שְׁדֵיתֵאּ	שדי	AVqp3fs/Sp3fs	-	p	sie stieß sie aus	Das Suffix bezieht sich wohl auf die Samenflüssigkeit.
+42a:5.6	וּלְטַמֵּא	ו/ל/טמא	HC/R/Vpc	-	I	und unrein zu machen	Der Pielinfinitiv setzt die Reihe der Folgen fort. בפנים כבחוץ vergleicht die Wirkung innen und außen. Die Niddah-Liste nennt „und für unrein zu erklären“.
+42a:9.1	וּלְטַמֵּא	ו/ל/טמא	HC/R/Vpc	-	I	und unrein zu machen	Derselbe Infinitiv wird wieder aufgegriffen. Die Punktierung לְטַמֵּא stützt Piel. Die Niddah-Liste nennt „und für unrein zu erklären“.
 42a:11.11	מִדְּאַחְמַיר	מן/ד/חמר	AR/Tr/Vap3ms	-	b	daraus, dass er strenger verfuhr	-
 42a:12.6	דְּחִדּוּשׁ	ד/חידוש	HTr/Ncmsa	-	y	weil es eine Sonderregel ist	Vergleichsangabe aus Maʾagarim 308380 mit חִדּוּשׁ.
 42a:12.13	אַחְמַיר	חמר	AVap3ms	-	p	er verfuhr strenger	-
+42a:13.13	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Vorsprache gilt Rav Josef. ל steht vor der Präposition קמי. Die Niddah-Liste nennt „vor ihn“.
+42a:13.22	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	הדר אתא bezeichnet eine erneute Vorsprache, nun bei Abaje. ל markiert die Richtung. Die Niddah-Liste nennt „vor ihn“.
 42a:19.19	דְּאַסְבַּרִית	ד/סבר	ATr/Vap1cs	-	p	dem ich erklärt habe	-
 42b:2.14	תַּהֲנֵי	הני	AVai3fs	-	p	sie soll wirksam sein	-
 42b:3.1	שְׁמַעְתִּין	שמעתא	ANcfsc/Sp1cp	-	s	unsere Lehrfrage	-
+42b:6.4	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי nimmt Rava vorweg. ל kennzeichnet das Ziel des Kommens. Die Niddah-Liste nennt „vor ihn“.
 42b:7.5	דְּצָוֵיץ	ד/צוץ	ATr/Vqrmsa	-	p	das schrie	-
 42b:15.22	אַבֵּית	א/בית	HR/Ncmsc	-	R	am Ort	בית הבליעה bezeichnet den Rachen. Vergleichsangabe aus Maʾagarim 36035 mit ב HNcmsa.
 43a:2.5	בְּקוּמְטוֹ	ב/קמט	HR/Ncmsc/Sp3ms	-	R	in seiner Hautfalte	Vergleichsangabe aus Maʾagarim 29122 mit קמט HNcmsa.
@@ -815,6 +848,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 45a:9.4	בְּיוֹסְטָנִי	ב/יוסטני	HR/Np	-	b	mit Justina	Vergleichsangabe aus Maʾagarim 13163 mit יוסטני.
 45a:17.21	מֹצְצָהּ	מצץ	HVqrmsa/Sp3fs	-	p	es saugt an ihm	Das Kind saugt am Finger, אצבע ist feminin. Vergleichsangabe aus Maʾagarim 18525 mit מצץ HVqr.
 45a:18.3	מִסְתַּכְּלִים	סכל	HVtrmpa	-	P	sie blicken einander an	-
+45a:18.36	לְחַדֵּד	ל/חדד	HR/Vpc	-	I	um zu schärfen	Der Infinitiv bezeichnet den Zweck der Äußerung. Die Schüler sollen daran ihren Verstand schärfen. Die Niddah-Liste nennt „schärfe“.
 45a:22.2	וְלִכְשֶׁיַּגְדִּיל	ו/ל/כ/ש/גדל	HC/R/R/Tr/Vhi3ms	-	D	und sobald er volljährig wird	-
 45b:1.1	לִכְשֶׁיַּגְדִּיל	ל/כ/ש/גדל	HR/R/Tr/Vhi3ms	-	D	sobald er volljährig wird	Vergleichsangabe aus Maʾagarim 5283 mit גדל HVqi.
 45b:5.11	נִבְדָּקִין״	בדק	HVNrmpa	-	p	sie werden geprüft	-
@@ -1021,6 +1055,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 55b:3.4	מֵ״הַזָּב	מן/ה/זוב	HR/Td/Vqrmsa	-	q	aus „der an Ausfluss leidet“	-
 55b:16.2	נַחְשׁוֹב	חשב	AVqi3ms	-	p	er soll aufzählen	-
 55b:21.26	נֹאוֹד	נאד	HNcmsc	-	q	den Schlauch	-
+56a:1.12	שֶׁבָּא	ש/בוא	HTr/Vqrmsa	-	p	das kommt	Der Relativsatz bezeichnet allgemein die Herkunft des Blutes. Das Perfekt ist formgleich.
 56a:10.4	זְבוּגֵי	זבוגא	ANcmpa	-	s	Eidechsen	Nach Jastrow zu זבוגא sind die Tiere aus Machosa gemeint.
 56a:10.7	שִׁלְדָּן	שלד	HNcfsc/Sp3fp	-	s	ihr Körpergerüst	Das Suffix auf ן verweist auf זבוגי.
 56a:11.10	הַמְּהוּהָא	ה/מהה	HTd/VPrfsa	-	a	abgenutzt	Die Schreibung mit א ist ungewöhnlich.
@@ -1047,6 +1082,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 56b:10.14	אִימַּרְטַט	מרטט	AVPp3ms	-	p	es wäre zerfallen	-
 56b:19.13	הַנִּמְצָאִין	ה/מצא	HTd/VNrmpa	-	s	die gefundenen Stücke	-
 57a:5.9	בִּיצִירָה	ב/יצירה	HR/Ncfsa	-	b	in der Entwicklung des Embryos	-
+57a:14.5	וּבָא	ו/בוא	HC/Vqrmsa	-	p	und er geht weiter	Das Partizip schließt an מהלך an. על פני כולה bezeichnet die gesamte zurückgelegte Strecke.
 57b:5.2	אָמַר	אמר	HVqp3ms	-	v	sagte	-
 57b:5.3	שְׁמוּאֵל	שמואל	HNp	-	S	Samuel	-
 57b:5.4	בָּדְקָה	בדק	HVqp3fs	-	p	sie untersuchte	-
@@ -1366,6 +1402,7 @@ ref	word	lemma	morph	subject	role	gloss	note
 71a:18.27	תְּבוּסָה	תבוסה	HNcfsa	-	g	der Vermischung	דם תבוסה bezeichnet Blut, das vor und nach dem Tod ausgetreten sein kann.
 71a:19.14	לְגוּמָּא	ל/גומא	HR/Ncfsa	-	R	in eine Vertiefung	-
 71b:3.17	דִּמְחַלְחֲלָה	ד/חלחל	ATr/Vprfsa	-	p	weil es durchlässig ist	Das Blut kann durch das Bett hindurchtropfen.
+72a:11.10	וְשִׁמְּשָׁה	ו/שמש	HC/Vpp3fs	-	p	und sie hatte Verkehr	Die Frau ist Subjekt der Folge טבלה, שימשה, ראתה. Das Pielperfekt bezeichnet den Geschlechtsverkehr. Die Niddah-Liste nennt „Sonne“.
 72a:17.20	דְּזָבָה	ד/זבה	HTr/Ncfsa	-	g	einer Frau mit unregelmäßiger Blutung	-
 72b:1.2	הַמֵּסִיט	ה/סוט	HTd/Vhrmsa	-	s	wer verschiebt	-
 72b:2.6	לִרְאִיָּיה	ל/ראייה	HR/Ncfsa	-	b	und einer Blutung	בין ... ל verbindet hier die erste und zweite Beobachtung.

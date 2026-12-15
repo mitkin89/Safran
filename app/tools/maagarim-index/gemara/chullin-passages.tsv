@@ -35,10 +35,479 @@ ref	word	lemma	morph	subject	role	gloss	note
 2a:4.2	כִּדְקָתָנֵי	כ/ד/קא/תני	AR/Tr/T/Vqrmsa	-	v	wie er lehrt	-
 2a:4.3	טַעְמָא	טעם	ANcmsd	-	o	den Grund	-
 2b:5.13	דְּ״הַכֹּל״	ד/ה/כל	ATr/Td/Ncmsa	-	q	dass „alle“	Der zitierte Ausdruck הכל wird auf die Zulässigkeit von vornherein bezogen.
+2b:9.7	גְּרֵידֵי	גריד	AAampa	-	a	gewöhnliche	-
+2b:9.16	יַחֲלִידוּ	חלד	HVhi3mp	-	p	sie verdeckt schneiden	-
+2b:11.2	אַטָּמֵא	א/טמא	AR/Aamsa	-	b	auf einen Unreinen	-
+2b:11.3	בְּמוּקְדָּשִׁים	ב/קדש	HR/VHrmpa	-	b	bei geweihten Tieren	Die Chullin-Liste nennt „bei Geweihtem“.
+2b:11.4	בְּ״בָרִי	ב/ברי	HR/Aamsa	-	q	mit „mir ist gewiss“	-
+2b:11.5	לִי״	ל	HR/Sp1cs	-	i	mir	ברי לי bedeutet „mir ist gewiss“.
 2b:11.9	דִּנְשַׁיְּילֵיהּ	ד/שאל	ATr/Vpi1cp/Sp3ms	-	p	dass wir ihn fragen könnten	Der Schlachtende ist abwesend. Das Suffix bezeichnet den zu Befragenden.
+2b:12.18	וּבִטְמֵאִים	ו/ב/טמא	HC/R/Aampa	-	b	und bei Unreinen	-
+2b:14.3	דְּאִיטַּמָּא	ד/טמא	ATr/Vip3ms	-	p	der unrein wurde	-
+3a:1.8	לְטַמְּיֵיהּ	טמא	AVpi3ms/Sp3ms	-	p	er müsste es verunreinigen	-
+3a:1.12	וְטַמִּיתֵיהּ	ו/טמא	AC/Vpp3fs/Sp3ms	-	p	und es verunreinigte es	Das Messer gilt als feminin, das Fleisch als maskulin.
 3a:3.12	כְּשֶׁיִּשְׂרָאֵל	כ/ש/ישראל	HR/Tr/Np	-	l	wenn ein Israelit	Der Israelit ist das Subjekt von עומד und beaufsichtigt den Schlachtenden.
+3a:5.14	יַחֲלִידוּ	חלד	HVhi3mp	-	p	sie verdeckt schneiden	-
+3a:7.2	אַכּוּתִי	א/כותי	AR/Agmsa	-	b	auf einen Samaritaner	-
+3a:11.14	יַחֲלִידוּ	חלד	HVhi3mp	-	p	sie verdeckt schneiden	-
+3a:12.2	אַכּוּתִי	א/כותי	AR/Agmsa	-	b	auf einen Samaritaner	-
+3b:2.14	יַחֲלִידוּ	חלד	HVhi3mp	-	p	sie verdeckt schneiden	-
+3b:3.2	אַיִּשְׂרָאֵל	א/ישראל	AR/Np	-	b	auf einen Israeliten	-
+3b:3.19	לִיבְדְּקֵיהּ	בדק	AVqi3ms/Sp3ms	-	p	er soll es prüfen	-
+3b:6.14	יַחֲלִידוּ	חלד	HVhi3mp	-	p	sie verdeckt schneiden	-
+3b:7.4	בְּבוֹדְקִין	ב/בדק	HR/Vqrmpa	-	b	dadurch, dass man prüft	-
+3b:7.9	דְּלִיבְדְּקֵיהּ	ד/בדק	ATr/Vqi3ms/Sp3ms	-	p	dass man ihn prüfe	-
+3b:8.27	נִתְעַלֵּף	עלף	HVDp3ms	-	p	er wurde ohnmächtig	-
+3b:8.38	יִתְעַלֵּף	עלף	HVti3ms	-	p	er könnte ohnmächtig werden	-
+3b:8.45	נִתְעַלַּפְתִּי״	עלף	HVDp1cs	-	p	ich wurde ohnmächtig	Vergleichsangabe aus Maʾagarim 23824 mit עלף HVtp1cs.
+3b:9.14	יַחֲלִידוּ	חלד	HVhi3mp	-	p	sie verdeckt schneiden	-
+3b:10.5	בְּ״בָרִי	ב/ברי	HR/Aamsa	-	q	mit „mir ist gewiss“	-
+3b:10.6	לִי״	ל	HR/Sp1cs	-	i	mir	ברי לי bedeutet „mir ist gewiss“.
+3b:15.9	לְעִלּוֹפֵי	ל/עלף	AR/Vpc	-	b	hinsichtlich einer Ohnmacht	-
+4a:1.1	דְּקוּרְיָא	דקוריא	ANcfsd	-	o	eine Anzahl	Nach Levy zu דקוריא eine Sammlung von Vögeln. Auch ein Korb oder eine Schnur mit Vögeln ist möglich.
+4a:5.5	דְּקוּרְיָא	דקוריא	ANcfsd	-	o	eine Anzahl	Nach Levy zu דקוריא eine Sammlung von Vögeln. Auch ein Korb oder eine Schnur mit Vögeln ist möglich.
+4a:6.8	בְּמַכְנִיסָן	ב/כנס	HR/Vhrmsa/Sp3fp	-	d	indem er sie steckt	-
+4a:7.10	דִּמְמַסְמֵס	ד/מסמס	ATr/Vprmsa	-	p	dass er ihn drückt	Jastrow zu מסמס bezieht dies auf den Vogelkopf.
+4a:9.4	חֲלָדָה	חלדה	HNcfsa	-	s	verdecktes Schneiden	-
+4a:9.5	הַגְרָמָה	הגרמה	HNcfsa	-	s	Abweichen von der vorgeschriebenen Stelle	-
+4a:21.8	חֲמֵצָן	חמץ	HNcmsc/Sp3fp	-	s	ihr Gesäuertes	Vergleichsangabe aus Maʾagarim 10856 mit חָמֵץ.
+4b:3.12	מְקִילִּינַן	קלל	AVarmpa	1cp	p	wir entscheiden milde	-
+4b:3.16	מְקִילִּינַן	קלל	AVarmpa	1cp	p	wir entscheiden milde	-
+4b:7.12	דְּדָשׁ	ד/דוש	ATr/Vqp3ms	-	p	dass er daran gewöhnt ist	-
+4b:8.26	צֹאן	צאן	HNcbsa	-	o	Kleinvieh	-
+4b:9.12	הֲסָתָה	הסתה	HNcfsa	-	s	Verleitung	-
+4b:15.6	וְהִשְׁאַרְתִּי	ו/שאר	HC/Vhp1cs	-	p	und ich werde übrig lassen	-
+4b:15.17	טַמּוֹרֵי	טמר	AVpc	-	I	sich verbergen	-
+4b:17.3	דִּיהוֹשָׁפָט	ד/יהושפט	ATr/Np	-	g	Joschafats	-
+4b:17.13	דִּיהוֹשָׁפָט	ד/יהושפט	ATr/Np	-	g	Joschafats	-
+4b:18.4	מִדְּ״מוֹשֵׁל	מן/ד/משל	HR/Tr/Vqrmsa	-	q	aus „ein Herrscher“	-
+4b:19.10	דִּיהוֹשָׁפָט	ד/יהושפט	ATr/Np	-	g	Joschafats	-
+5a:1.24	אַסּוּסַי	א/סוס	AR/Ncmpc/Sp1cs	-	b	über meine Pferde	Vergleichsangabe aus Maʾagarim 21585 mit סוּס.
+5a:1.31	עַמָּךְ	עמא	ANcmsc/Sp2ms	-	B	dein Volk	Ergänzung zu ועילוי.
+5a:1.32	תֶּיהֱוֵי	הוי	AVqi3fs	-	p	sie soll sein	-
+5a:4.32	אִיתְרְמַאי	רמי	AVip3ms	-	p	es traf sich	-
+5a:5.32	עוֹרְבִיִּים״	עורבי	HAgmpa	-	q	Leute aus Orew	-
+5a:10.9	בָּכֶם	ב	HR/Sp2mp	-	b	unter euch	-
+5b:5.21	עֲרוּמִין	ערום	HAampa	-	y	klug	-
+5b:6.24	לְחוֹד	לחוד	AD	-	d	für sich	Die Chullin-Liste nennt „allein“.
+5b:6.25	וְ״זֶרַע	ו/זרע	HC/Ncmsc	-	q	und „Same“	-
+5b:7.2	נִקְלָ״ף	נקלף	HT	-	x	Merkhilfe נקל״ף	-
+6a:3.8	דְּמוּת	דמות	HNcfsc	-	o	das Bild	-
+6a:14.4	דַּק	דקק	AVqp3ms	-	p	er untersuchte	-
+6a:14.18	טְחִינִין	טחין	HNcmpa	-	o	Schrot	-
+6b:3.13	שֶׁחֲבֶירְתָּהּ	ש/חברה	HTr/Ncfsc/Sp3fs	-	s	dass ihre Freundin	Vergleichsangabe aus Maʾagarim 9839 mit חבר HVq.
+6b:4.14	מִדְּיָשֵׁיהּ	מן/דייש	AR/Ncmsc/Sp3ms	-	b	von seinem Dreschgut	-
+6b:5.5	זֵרוּז	זרוז	HNp	-	N	Serus	-
+6b:7.27	בִּיעֲרוֹ	בער	HVpp3ms/Sp3ms	-	p	er beseitigte ihn	Vergleichsangabe aus Maʾagarim 4490 mit בער HVpp.
+6b:7.31	בִּיעֲרוֹ	בער	HVpp3ms/Sp3ms	-	p	er beseitigte ihn	Vergleichsangabe aus Maʾagarim 4490 mit בער HVpp.
+7a:2.8	מְזִיחִין	זוח	HVhrmpa	-	p	man weist zurück	Vergleichsangabe aus Maʾagarim 9092 mit זחח HVhrmpa.
+7a:2.18	מַזְחִיחִין	זחח	HVhrmpa	-	p	man bezichtigt des Hochmuts	Der folgende Verweis auf זחוחי erklärt diese Lesart.
+7a:3.3	מְזִיחִין״	זוח	HVhrmpa	-	q	„man weist zurück“	-
+7a:3.15	יִזְנַח	זנח	HVqi3ms	-	p	er verwirft	-
+7a:3.20	מַזְחִיחִין״	זחח	HVhrmpa	-	q	„man bezichtigt des Hochmuts“	-
+7a:10.14	בֵּיהּ	ב	AR/Sp3ms	-	b	auf ihn	Der Fluss wird anschließend genannt.
+7a:10.15	בְּגִינַּאי	ב/גינאי	AR/Np	-	b	auf den Ginnai	-
+7a:11.3	גִּינַּאי	גינאי	ANp	-	t	Ginnai	-
+7a:12.21	דִּלְוָוה	ד/לוי	ATr/Vqp3ms	-	p	der sich angeschlossen hatte	-
+7a:13.9	רִבְּוָון	ריבוא	ANcfpa	-	z	Zehntausende	-
+7a:13.25	רִבְּוָון	ריבוא	ANcfpa	-	z	Zehntausende	-
+7b:1.4	נַקְּרִינְהוּ	נקר	AVpp3ms/Sp3mp	-	p	er las sie aus	-
+7b:1.12	עַשְּׂרִינְהוּ	עשר	AVpp3ms/Sp3mp	-	p	er verzehntete sie	-
+7b:3.15	לְקָחָן	לקח	HVqp3ms/Sp3fp	-	p	er kaufte sie	-
+7b:3.29	וְנִמְלַךְ	ו/מלך	HC/VNp3ms	-	p	und er überlegte es sich anders	Vergleichsangabe aus Maʾagarim 17687 mit מלך HVNp.
+7b:4.7	רְצוֹנְךָ	רצון	HNcmsc/Sp2ms	-	s	dein Wunsch	-
+7b:4.8	סְעוֹד	סעד	HVqv2ms	-	p	iss	-
+7b:6.3	מְסַרְהֵיבְנָא	סרהב	AVprmsa	1cs	p	ich habe es eilig	-
+7b:7.5	בְּהָהוּא	ב/ההוא	AR/Pdxms	-	b	durch jene	-
+7b:7.10	כּוּדַנְיָיתָא	כודניא	ANcfpd	-	s	Maultierstuten	-
+7b:7.11	חִוָּורָתָא	חיוור	AAafpd	-	a	weiße	-
+7b:8.7	מְזַבֵּנְינָא	זבן	AVprmsa	1cs	p	ich verkaufe	-
+7b:8.8	לְהוּ	ל	AR/Sp3mp	-	o	sie	Bezeichnet die Maultiere als Objekt.
+7b:9.1	מַפְקַרְנָא	פקר	AVarmsa	1cs	p	ich gebe frei	-
+7b:9.2	לְהוּ	ל	AR/Sp3mp	-	o	sie	Bezeichnet die Maultiere als Objekt.
+7b:9.5	עָקַרְנָא	עקר	AVqrmsa	1cs	p	ich mache lahm	-
+7b:9.6	לְהוּ	ל	AR/Sp3mp	-	o	sie	Bezeichnet die Maultiere als Objekt.
+7b:10.3	מְבַתֵּשׁ	בתש	AVprmsa	-	p	er drängte	Nach Jastrow zu בתש drängt er ihn, die Einladung anzunehmen.
+7b:13.9	יֵמִים״	ימים	HNcmpa	-	q	Jemim	Biblische Bezeichnung für die hier als Maultiere verstandenen Tiere.
+7b:13.10	שֶׁאֵימָתָם	ש/אימה	HTr/Ncfsc/Sp3mp	-	s	dass die Furcht vor ihnen	-
+7b:13.34	דְּחִיוָּורָן	ד/חיור	ATr/Aafpa	-	y	bei denen weiß sind	-
+7b:14.25	מִילְּתִיךְ	מילתא	ANcfsc/Sp2ms	-	s	dein Vorhaben	-
+7b:15.19	כּוֹנָנוּ	כון	HVPp3cp	-	p	wurden gefestigt	-
+7b:15.28	נִיקּוּף	ניקוף	HNcmsa	-	g	eines Anstoßens	-
+7b:15.34	בְּגוּדָל	ב/גודל	HR/Ncmsa	-	b	am großen Zeh	-
+7b:15.36	וּבְנִיקּוּף	ו/ב/ניקוף	HC/R/Ncmsa	-	d	und beim Anstoßen	-
+8a:1.12	חִידּוּדָהּ	חידוד	HNcmsc/Sp3fs	-	s	ihre Schärfe	Vergleichsangabe aus Maʾagarim 308376 mit חדוד HNcmsa.
+8a:1.14	לְלִיבּוּנָהּ	ל/ליבון	HR/Ncmsc/Sp3fs	-	b	ihrem Glühen	Vergleichsangabe aus Maʾagarim 308816 mit לבון HNcmsa.
+8a:1.19	מִירְוָוח	רוח	AVqc	-	I	sich weiten	-
+8a:1.20	רָוַוח	רווח	AVqp3ms	-	p	er weitet sich	Verstärkt durch den vorangestellten Infinitiv.
+8a:2.12	מִכְוָה	מכווה	HNcfsa	-	B	einer Brandwunde	-
 8a:3.10	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor סִימָנִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+8a:3.14	וּבְפִסְיוֹן	ו/ב/פסיון	HC/R/Ncmsa	-	b	und an der Ausbreitung	-
+8a:4.5	מִכְוָה	מכווה	HNcfsa	-	y	eine Brandwunde	-
+8a:4.24	מִכְוָה	מכווה	HNcfsa	-	y	eine Brandwunde	-
+8a:4.42	מִכְוָה	מכווה	HNcfsa	-	y	eine Brandwunde	-
+8a:5.9	מִכְוָה	מכווה	HNcfsa	-	s	eine Brandwunde	-
+8a:5.13	מִכְוָה	מכווה	HNcfsa	-	s	eine Brandwunde	-
+8a:7.2	חַבְטָא	חבטא	ANcmsd	-	s	der Schlag	-
+8a:7.8	לְחַבְטָא	ל/חבטא	AR/Ncmsd	-	o	den Schlag	-
+8a:7.20	חַבְטָא	חבטא	ANcmsd	-	s	der Schlag	-
+8a:8.14	חִידּוּדָהּ	חידוד	HNcmsc/Sp3fs	-	s	ihre Schärfe	-
+8a:8.16	לְלִיבּוּנָהּ	ל/ליבון	HR/Ncmsc/Sp3fs	-	b	ihrem Glühen	Vergleichsangabe aus Maʾagarim 308816 mit לבון HNcmsa.
+8a:8.18	חַבְטָא	חבטא	ANcmsd	-	s	der Schlag	-
+8a:8.20	חִדּוּד	חידוד	HNcmsa	-	s	die Schärfe	-
+8a:9.12	חַבְטָא	חבטא	ANcmsd	-	s	der Schlag	-
+8a:9.16	דְּבַרְזֵייהּ	ד/ברז	ATr/Vqp3ms/Sp3ms	-	p	dass er ihn durchbohrte	-
+8a:9.17	מִיבְרָז	ברז	AVqc	-	I	durchbohren	-
+8a:9.19	חִדּוּד	חידוד	HNcmsa	-	s	die Schärfe	-
+8a:12.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	ותיפוק ליה eröffnet einen Einwand. Das Suffix gehört zur Präposition ל. Die Chullin-Liste nennt „ihm“.
+8b:6.13	בְּצוֹנֵן	ב/צונן	HR/Aamsa	-	b	mit kaltem Wasser	-
+8b:7.19	חָיְימָא	חמם	AVqrfsa	-	p	sie wird warm	-
+8b:7.22	חָיְימָא	חמם	AVqrfsa	-	p	sie wird warm	-
+8b:9.4	וְלִיחְתּוֹךְ	ו/חתך	AC/Vqi3ms	-	p	und er soll schneiden	-
+8b:9.8	לִיחְתּוֹךְ	חתך	AVqi3ms	-	p	er soll schneiden	-
+8b:10.20	וְנִיתַקֵּן	ו/תקן	AC/Vpi1cp	-	p	und wir könnten bereitstellen	-
+8b:10.23	וּנְדִיחַ	ו/דוח	HC/Vhi1cp	-	p	und wir spülen ab	-
+8b:10.27	נְדִיחַ	דוח	HVhi1cp	-	p	wir spülen ab	-
+8b:10.42	דְּאַצְרְכִינֵּיהּ	ד/צרך	ATr/Vap1cp/Sp3ms	-	p	dass wir ihm vorgeschrieben haben	-
+8b:11.9	כַּפְלֵי	כפלא	ANcmpa	-	o	die Flankenstücke	-
+8b:12.10	קְרָמָא	קרמא	ANcmsd	-	s	eine Haut	-
+9a:1.3	קְרָמָא	קרמא	ANcmsd	-	s	eine Haut	-
+9a:1.9	מִפַּתַּת	פתת	AVPrmsa	-	p	sie zerreißt	-
+9a:3.21	חֲלָדָה	חלדה	HNcfsa	-	s	verdecktes Schneiden	-
+9a:3.22	הַגְרָמָה	הגרמה	HNcfsa	-	s	Abweichen von der vorgeschriebenen Stelle	-
+9a:4.5	כּוּלְּהוּ	כל	ANcmsc/Sp3mp	-	o	sie alle	Vorweggenommenes Objekt zu תנינהו.
+9a:4.6	תְּנִינְהוּ	תני	AVqp1cp/Sp3mp	-	p	wir haben sie gelernt	-
+9a:4.18	מִדְּאִידַּךְ	מן/ד/אידך	AR/Tr/Pdxms	-	b	daraus, dass der andere	-
+9a:14.4	הַמְנַקֵּר	ה/נקר	HTd/Vprmsa	-	a	der pickt	-
+9a:14.7	הַמְנַקֵּר	ה/נקר	HTd/Vprmsa	-	a	die nagt	-
+9a:14.8	בָּאֲבַטִּיחִים	ב/ה/אבטיח	HR/Td/Ncmpa	-	b	an den Melonen	-
+9b:2.7	לְסַכַּנְתָּא	ל/סכנתא	AR/Ncfsd	-	b	mit einer Gefahr	-
+9b:3.8	לְסַכַּנְתָּא	ל/סכנתא	AR/Ncfsd	-	b	mit einer Gefahr	-
+10a:2.4	דְּהִנִּיחָהּ	ד/נוח	HTr/Vhp3ms/Sp3fs	-	p	dass er sie stehen ließ	-
+10a:2.5	מְגוּלָּה	גלה	HVPrfsa	-	y	unbedeckt	-
+10a:4.17	הָרַחַשׁ	ה/רחש	HTd/Ncmsa	-	s	das Kriechtier	-
+10a:11.7	אִיתְיְלִידָא	ילד	AVip3fs	-	p	es entstand	-
+10a:11.8	בֵּיהּ	ב	AR/Sp3ms	-	b	bei ihm	-
+10a:12.3	אִיתְיְלִידָא	ילד	AVip3fs	-	p	es entstand	-
+10a:12.7	אִיתְרְעַאי	רעע	AVip3ms	-	p	es wurde mangelhaft	Die Endung könnte auch eine feminine Form anzeigen.
+10a:12.10	אִיתְרְעַאי	רעע	AVip3ms	-	p	es wurde mangelhaft	Die Endung könnte auch eine feminine Form anzeigen.
+10a:14.4	ונמצא	ו/מצא	HC/VNp3ms	-	p	und es wurde festgestellt	Variante neben ונמצאת.
+10a:14.7	שְׁמוּטָה	שמט	HVqsfsa	-	y	gelöst	-
+10b:1.4	אִיתְיְלִידָא	ילד	AVip3fs	-	p	es entstand	-
+10b:1.10	אִיתְרְעַאי	רעע	AVip3ms	-	p	es wurde mangelhaft	Die Endung könnte auch eine feminine Form anzeigen.
+10b:1.13	אִיתְרְעַאי	רעע	AVip3ms	-	p	es wurde mangelhaft	Die Endung könnte auch eine feminine Form anzeigen.
+10b:2.28	אִיפְּגִים	פגם	AVip3ms	-	p	es bekam eine Kerbe	-
+10b:2.31	דְּמַפְרֶקֶת	ד/מפרקת	ATr/Ncfsa	-	g	des Genicks	-
+10b:2.32	אִיפְּגִים	פגם	AVip3ms	-	p	es bekam eine Kerbe	-
+10b:4.14	דְּמַפְרֶקֶת	ד/מפרקת	ATr/Ncfsa	-	g	des Genicks	-
+10b:4.16	אִיפְּגִים	פגם	AVip3ms	-	p	es bekam eine Kerbe	-
+10b:4.19	דְּמַפְרֶקֶת	ד/מפרקת	ATr/Ncfsa	-	g	des Genicks	-
+10b:4.20	דְּבָתְרָיְיתָא	ד/בתרייתא	ATr/Aafsd	-	g	des letzten Tieres	-
+10b:4.21	אִיפְּגִים	פגם	AVip3ms	-	p	es bekam eine Kerbe	-
+10b:5.12	בְּדִיקוּתָא	בדיקותא	ANcfsd	-	o	eine Prüfung	-
+10b:7.8	אַחֶזְקֵיהּ	א/חזקה	AR/Ncfsc/Sp3ms	-	b	bei seinem bisherigen Status	-
+10b:8.24	אַדְּנָפֵיק	א/ד/נפק	AR/Tr/Vqrmsa	-	D	während er hinausgeht	-
+10b:8.34	אַחֶזְקֵיהּ	א/חזקה	AR/Ncfsc/Sp3ms	-	b	bei seinem bisherigen Status	-
+11a:6.7	וְנִתַּח	ו/נתח	HC/Vpp3ms	-	p	und er zerlegt	-
+11a:7.22	דְּלַיִיף	ד/לוף	ATr/Vqrmsa	-	p	wo es verbunden bleibt	-
+11a:11.6	לְעֻמַּת	לעומת	HR	-	r	gegenüber	-
+11a:11.7	הֶעָצֶה״	ה/עצה	HTd/Ncfsa	-	B	dem Rückgrat	Das Wortspiel mit יועצות stellt eine Beziehung zu den Nieren her. Die Chullin-Liste nennt „Rat“.
+11a:12.17	דְּלַיִיף	ד/לוף	ATr/Vqrmsa	-	p	wo es verbunden bleibt	-
+11a:15.18	שְׂרֵיפָתָהּ	שריפה	HNcfsc/Sp3fs	-	s	ihre Verbrennung	-
+11b:6.7	מִינַּוַּול	נוול	AVPrmsa	-	p	er wird entstellt	-
+11b:6.14	נִינַוְּולֵיהּ	נוול	AVpi1cp/Sp3ms	-	p	sollen wir ihn entstellen	-
+11b:7.16	דְּאַסְהִידוּ	ד/סהד	ATr/Vap3mp	-	p	über den sie aussagten	-
+12a:7.13	מִדְּהַאי	מן/ד/האי	AR/Tr/Pdxms	-	b	daraus, dass dieses	-
+12b:2.10	קִלְקְלוּ״	קלקל	HVpp3cp	-	p	sie haben es verdorben	Vergleichsangabe aus Maʾagarim 29075 mit קלקל HVpp.
+12b:4.13	לְנוֹעֳצָהּ	ל/נעץ	HR/Vqc/Sp3fs	-	I	um es hineinzustecken	Vergleichsangabe aus Maʾagarim 20593 mit נעץ HVqc.
+12b:8.11	שֶׁהִתְקִינוּם	ש/תקן	HTr/Vhp3cp/Sp3mp	-	p	dass sie diese vorbereiteten	Vergleichsangabe aus Maʾagarim 35243 mit תקן HVhp.
+13a:3.10	מִדְּאַתְיַיהּ	מן/ד/אתי	AR/Tr/Vap3ms/Sp3fs	-	b	daraus, dass er sie brachte	-
+13a:4.13	הַכְּנִימָה	ה/כנימה	HTd/Ncfsa	-	B	des Ungeziefers	-
+13a:14.29	קוֹסְמִין	קסם	HVqrmpa	-	g	der Wahrsager	-
+13b:6.17	בָּכֶם	ב	HR/Sp2mp	-	b	unter euch	-
+13b:7.8	מֵרַשִּׁיעֵי	מן/רשיע	AR/Aampa	-	b	von Frevlern	-
+14a:3.38	אִיתְּכַן	תכן	AVip3ms	-	p	es wurde vorbereitet	-
+14a:3.45	אִיתְּכַן	תכן	AVip3ms	-	p	es wurde vorbereitet	-
+14b:8.11	אִיתְּכַן	תכן	AVip3ms	-	p	es wurde vorbereitet	-
+14b:8.20	אִיתְּכַן	תכן	AVip3ms	-	p	es wurde vorbereitet	-
+14b:15.10	דְּנֵרוֹת	ד/נר	HTr/Ncmpa	-	a	zur Frage der Lampen	-
+15a:3.13	יֵאָכֵל	אכל	HVNi3ms	-	p	es darf gegessen werden	Die Punktierung יֵאָכֵל bezeichnet das Gekochte als Subjekt. Bei Vorsatz wird die Erlaubnis mit לא verneint. Die Chullin-Liste nennt „gegessen werden“.
+15a:3.16	יֵאָכֵל	אכל	HVNi3ms	-	p	es darf gegessen werden	Die Punktierung יֵאָכֵל bezeichnet das Gekochte als Subjekt. Bei Vorsatz wird die Erlaubnis mit לא verneint. Die Chullin-Liste nennt „gegessen werden“.
+15a:4.5	יֵאָכֵל	אכל	HVNi3ms	-	p	es darf gegessen werden	Die Punktierung יֵאָכֵל bezeichnet das Gekochte als Subjekt. Bei Vorsatz wird die Erlaubnis mit לא verneint. Die Chullin-Liste nennt „gegessen werden“.
+15a:4.10	יֵאָכֵל	אכל	HVNi3ms	-	p	es darf gegessen werden	Die Punktierung יֵאָכֵל bezeichnet das Gekochte als Subjekt. Bei Vorsatz wird die Erlaubnis mit לא verneint. Die Chullin-Liste nennt „gegessen werden“.
+15a:7.5	דֻּמְיָא	דומיא	ANcfsd	-	Vergleich	ähnlich wie	-
+15a:10.8	יֵאָכֵל	אכל	HVNi3ms	-	p	es darf gegessen werden	Die Punktierung יֵאָכֵל bezeichnet das Gekochte als Subjekt. Bei Vorsatz wird die Erlaubnis mit לא verneint. Die Chullin-Liste nennt „gegessen werden“.
+15a:10.11	יֵאָכֵל	אכל	HVNi3ms	-	p	es darf gegessen werden	Die Punktierung יֵאָכֵל bezeichnet das Gekochte als Subjekt. Bei Vorsatz wird die Erlaubnis mit לא verneint. Die Chullin-Liste nennt „gegessen werden“.
+15a:14.14	יֵאָכֵל	אכל	HVNi3ms	-	p	es darf gegessen werden	Beim Schlachten ist das Tier Subjekt der Nifalform. לא verneint die Erlaubnis im zweiten Fall. Die Chullin-Liste nennt „gegessen werden“.
+15a:14.17	יֵאָכֵל	אכל	HVNi3ms	-	p	es darf gegessen werden	Beim Schlachten ist das Tier Subjekt der Nifalform. לא verneint die Erlaubnis im zweiten Fall. Die Chullin-Liste nennt „gegessen werden“.
+15a:15.19	לְמֵימֵר	ל/אמר	AR/Vqc	-	I	zu sagen	-
+16a:2.13	בְּסַרְנָא	ב/סרנא	AR/Ncmsd	-	b	bei einem Rad	-
+16a:2.16	בְּסַרְנָא	ב/סרנא	AR/Ncmsd	-	b	bei einem Rad	-
+16a:3.5	בְּסַרְנָא	ב/סרנא	AR/Ncmsd	-	b	bei einem Rad	-
+16a:5.33	אַאוּפְתָּא	א/אופתא	AR/Ncfsd	-	R	auf einem Holzblock	-
+16a:5.39	זְרִיזוּתֵיהּ	זריזותא	ANcfsc/Sp3ms	-	o	seinen Eifer	-
+16a:7.12	שֶׁתּוּדַח	ש/דוח	HTr/VHi3fs	-	p	dass sie abgespült werde	-
+16a:8.6	שֶׁתּוּדַח	ש/דוח	HTr/VHi3fs	-	p	dass sie abgespült werde	-
+16a:8.13	שֶׁיּוּדַח	ש/דוח	HTr/VHi3ms	-	p	dass er abgespült werde	-
+16a:9.12	שֶׁיּוּדַח	ש/דוח	HTr/VHi3ms	-	p	dass er abgespült werde	-
+16a:10.9	שָׁנָה	שנה	HVqp3ms	-	v	er lehrte	מי ששנה זו לא שנה זו bestreitet einen gemeinsamen Überlieferer der beiden Aussagen.
+16a:11.8	שֶׁתּוּדַח	ש/דוח	HTr/VHi3fs	-	p	dass sie abgespült werde	-
+16a:11.15	שֶׁיּוּדַח	ש/דוח	HTr/VHi3ms	-	p	dass er abgespült werde	-
+16a:12.19	שֶׁיּוּדַח	ש/דוח	HTr/VHi3ms	-	p	dass er abgespült werde	-
+16b:8.21	בְּעוֹפָא	ב/עופא	AR/Ncmsd	-	b	bei einem Vogel	-
+16b:8.22	דְּקַלִּיל	ד/קליל	ATr/Aamsa	-	a	der leicht ist	Die Chullin-Liste nennt „geringfügig“.
+16b:9.28	מְחַצְּצִין	חצץ	HVprmpa	-	p	man reinigt die Zwischenräume	-
+16b:10.18	בְּסִימוֹנָא	ב/סימונא	AR/Ncmsd	-	b	bei einer Schilfart	-
+16b:11.11	דְּזִיגִי	ד/זיג	ATr/Aampa	-	a	die glatt sind	Die Beschaffenheit der Fischeingeweide ist gemeint. Der genaue Sinn ist unsicher.
+16b:11.18	עוֹפָא	עופא	ANcmsd	-	o	Geflügel	-
+16b:17.25	אִישְׁתְּרוֹ	שרי	AVip3mp	-	p	sie wurden zugelassen	-
+16b:17.26	דַּהֲווֹ	ד/הוי	ATr/Vqp3mp	-	H	weil sie waren	Mit מרחקי „weil sie weit entfernt waren“.
+16b:17.27	מְרַחֲקִי	רחק	AVprmpa	-	p	sie sind entfernt	-
+17a:1.4	דְּאַרְחִיקוּ	ד/רחק	ATr/Vap3mp	-	p	dass sie sich entfernt haben	-
+17a:2.33	נְחִירָה	נחירה	HNcfsa	-	g	der Tötung ohne rituelle Schlachtung	-
+17a:2.38	נְחִירָה	נחירה	HNcfsa	-	g	der Tötung ohne rituelle Schlachtung	-
+17a:2.44	נְחִירָה	נחירה	HNcfsa	-	g	der Tötung ohne rituelle Schlachtung	-
+17a:4.15	נְחִירָה	נחירה	HNcfsa	-	g	der Tötung ohne rituelle Schlachtung	-
+17a:6.18	יִנָּחֵר	נחר	HVNi3ms	-	p	es soll ohne rituelle Schlachtung getötet werden	-
+17a:6.22	נְחִירָה	נחירה	HNcfsa	-	s	die Tötung ohne rituelle Schlachtung	-
+17a:11.6	נְחִירָה	נחירה	HNcfsa	-	g	der Tötung ohne rituelle Schlachtung	-
+17a:12.14	טוּב״	טוב	HNcmsa	-	g	Gutem	-
+17a:12.25	נְחִירָה	נחירה	HNcfsa	-	g	der Tötung ohne rituelle Schlachtung	-
+17a:15.17	בְּשׁוֹחֲטִין	ב/שחט	HR/Vqrmpa	-	b	bei den Schlachtenden	-
+17a:15.20	בְּשׁוֹחֲטִין	ב/שחט	HR/Vqrmpa	-	b	bei den Schlachtenden	-
+17a:17.13	כִּמְגֵירָה	כ/מגירה	HR/Ncfsa	-	Vergleich	wie eine Säge	Vergleichsangabe aus Maʾagarim 16580 mit מגרה HNcfsa.
+17b:1.4	פְּגִימוֹת	פגימה	HNcfpa	-	s	Kerben	-
+17b:1.7	כִּמְגֵירָה	כ/מגירה	HR/Ncfsa	-	Vergleich	wie eine Säge	-
+17b:1.11	פְּגִימָה	פגימה	HNcfsa	-	s	eine Kerbe	-
+17b:1.15	מְסוּכְסֶכֶת	סכסך	HVPrfsa	-	s	eine einseitige Kerbe	-
+17b:1.22	מְסוּכְסֶכֶת	סכסך	HVPrfsa	-	s	eine einseitige Kerbe	-
+17b:1.29	מְסוּכְסֶכֶת	סכסך	HVPrfsa	-	s	eine einseitige Kerbe	-
+17b:2.7	מַחְלֵישׁ	חלש	AVarmsa	-	p	er schwächt	-
+17b:2.10	בָּזַע	בזע	AVqp3ms	-	p	er riss auf	-
+17b:2.16	מַחְלֵישׁ	חלש	AVarmsa	-	p	er schwächt	-
+17b:2.18	בָּזַע	בזע	AVqp3ms	-	p	er riss auf	-
+17b:2.26	מַחְלְשָׁא	חלש	AVarfsa	-	p	sie schwächt	-
+17b:2.28	אתא	אתי	AVqp3ms	-	p	er kommt zurück	Variante neben אתיא. Die Chullin-Liste nennt „kam“.
+17b:2.29	בזע	בזע	AVqp3ms	-	p	er riss auf	-
+17b:2.31	בָּזְעָה	בזע	AVqp3fs	-	p	sie riss auf	-
+17b:3.13	מְסוּכְסֶכֶת	סכסך	HVPrfsa	-	s	eine einseitige Kerbe	-
+17b:4.14	מְסוּכְסֶכֶת	סכסך	HVPrfsa	-	s	eine einseitige Kerbe	-
+17b:4.15	פְּסוּלָה	פסול	HAafsa	-	y	ungültig	-
+17b:4.19	מְסוּכְסֶכֶת	סכסך	HVPrfsa	-	s	eine einseitige Kerbe	-
+17b:4.20	כְּשֵׁרָה	כשר	HAafsa	-	y	gültig	-
+17b:6.5	לִבְדִיקַת	ל/בדיקה	HR/Ncfsc	-	b	für die Prüfung	-
+17b:8.14	לִישָּׁנֵיהּ	לישנא	ANcmsc/Sp3ms	-	g	seiner Zunge	-
+17b:9.13	וְאַטּוּפְרָא	ו/א/טופרא	AC/R/Ncmsd	-	b	und am Fingernagel	-
+17b:9.14	וְאַתְּלָתָא	ו/א/תלתא	AC/R/Acmpa	-	b	und an drei	-
+17b:9.15	רוּחָתָא	רוחא	ANcfpd	-	B	Seiten	Gemeint sind die drei Seiten der Klinge.
+17b:10.21	וְאַטּוּפְרָא	ו/א/טופרא	AC/R/Ncmsd	-	b	und am Fingernagel	-
+17b:10.22	וְאַתְּלָתָא	ו/א/תלתא	AC/R/Acmpa	-	b	und an drei	-
+17b:10.23	רוּחָתָא	רוחא	ANcfpd	-	B	Seiten	Gemeint sind die drei Seiten der Klinge.
+17b:10.27	וְאַטּוּפְרָא	ו/א/טופרא	AC/R/Ncmsd	-	b	und am Fingernagel	-
+17b:10.29	וְאַתְּלָתָא	ו/א/תלתא	AC/R/Acmpa	-	b	und an drei	-
+17b:10.30	רוּחָתָא	רוחא	ANcfpd	-	B	Seiten	Gemeint sind die drei Seiten der Klinge.
+17b:10.36	וְאַטּוּפְרָא	ו/א/טופרא	AC/R/Ncmsd	-	b	und am Fingernagel	-
+17b:10.37	וְאַתְּלָתָא	ו/א/תלתא	AC/R/Acmpa	-	b	und an drei	-
+17b:10.38	רוּחָתָא	רוחא	ANcfpd	-	B	Seiten	Gemeint sind die drei Seiten der Klinge.
+17b:11.13	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Richtungsangabe mit ל und קמי bezieht sich auf Rav Aschi. Die Chullin-Liste nennt „vor ihn“.
+17b:11.26	וְאַבִּישְׂרָא	ו/א/בשרא	AC/R/Ncmsd	-	b	und am Fleisch	-
+17b:11.27	וְאַתְּלָתָא	ו/א/תלתא	AC/R/Acmpa	-	b	und an drei	-
+17b:11.28	רוּחָתָא	רוחא	ANcfpd	-	B	Seiten	Gemeint sind die drei Seiten der Klinge.
+17b:12.5	וְאַבִּישְׂרָא	ו/א/בשרא	AC/R/Ncmsd	-	b	und am Fleisch	-
+17b:12.7	אַתְּלָתָא	א/תלתא	AR/Acmpa	-	b	an drei	-
+17b:12.8	רוּחָתָא	רוחא	ANcfpd	-	B	Seiten	Gemeint sind die drei Seiten der Klinge.
+17b:12.26	לְלִיבּוּנָהּ	ל/ליבון	HR/Ncmsc/Sp3fs	-	b	ihrem Glühen	-
+17b:13.13	פְּגִימוֹת	פגימה	HNcfpa	-	s	Beschädigungen	-
+17b:13.15	פְּגִימַת	פגימה	HNcfsc	-	s	die Beschädigung	-
+17b:13.18	פְּגִימַת	פגימה	HNcfsc	-	s	die Beschädigung	-
+17b:13.21	פְּגִימַת	פגימה	HNcfsc	-	s	die Beschädigung	-
+17b:14.5	פְּגִימַת	פגימה	HNcfsc	-	s	die Beschädigung	-
+17b:14.11	מַיְירֵי	אירי	AVprmsa	-	p	er behandelt	Feste Wendung מיירי. Die Stammzuordnung bleibt unsicher.
+17b:15.2	פְּגִימָתָן	פגימה	HNcfsc/Sp3fp	-	s	ihre Beschädigung	-
+17b:15.4	פְּגִימַת	פגימה	HNcfsc	-	g	der Beschädigung	-
+18a:1.2	פְּגִימַת	פגימה	HNcfsc	-	s	die Beschädigung	-
+18a:2.3	פְּגִימַת	פגימה	HNcfsc	-	s	die Beschädigung	-
+18a:3.17	וּמַכְרְזִינַן	ו/כרז	AC/Varmpa	1cp	v	und wir geben bekannt	-
+18a:3.18	אַבִּשְׂרֵיהּ	א/בשרא	AR/Ncmsc/Sp3ms	-	b	über sein Fleisch	-
+18a:3.19	דִּטְרֵפָה	ד/טרפה	ATr/Ncfsa	-	y	dass es eine Trefa ist	Die Chullin-Liste nennt „dass es eine Trefa ist“.
+18a:4.4	בְּשֶׁנִּמְצֵאת	ב/ש/מצא	HR/Tr/VNrfsa	-	d	wenn sie sich erweist	-
+18a:4.19	מְמַסְמֵס	מסמס	AVprmsa	-	p	er beschmutzt	-
+18a:5.13	אַבִּשְׂרֵיהּ	א/בשרא	AR/Ncmsc/Sp3ms	-	b	über sein Fleisch	-
+18a:5.14	דִּטְרֵפָה	ד/טרפה	ATr/Ncfsa	-	y	dass es eine Trefa ist	Die Chullin-Liste nennt „dass es eine Trefa ist“.
+18a:5.24	לִיעַיְּינוּ	עיין	AVpi3mp	-	p	sie mögen prüfen	-
+18a:6.4	לְסַכִּינֵיהּ	ל/סכינא	AR/Ncmsc/Sp3ms	-	o	sein Messer	-
+18a:7.6	תְּלוּשָׁה	תלש	HVqsfsa	-	a	abgelöst	-
+18a:7.7	וְצִפּוֹרֶן	ו/צפרן	HC/Ncfsa	-	s	und ein Nagel	Das folgende תלושה steht im Femininum. Die Chullin-Liste nennt „Nagel“.
+18a:7.8	תְּלוּשָׁה	תלש	HVqsfsa	-	a	abgelöst	-
+18a:8.9	צִפּוֹרֶן	צפרן	HNcfsa	-	Thema	ein Nagel	Die Chullin-Liste nennt „Nagel“.
+18a:8.10	אַצִּפּוֹרֶן	א/ציפורן	AR/Ncfsa	-	b	gegen die Aussage über den Nagel	-
+18a:10.11	כְּשֶׁהִכְשִׁירוּ	כ/ש/כשר	HR/Tr/Vhp3cp	-	D	als sie für gültig erklärten	-
+18a:10.53	וּמַכְשִׁירִין	ו/כשר	HC/Vhrmpa	-	p	und sie erklären für gültig	-
+18a:10.54	וְאוֹסְרִין	ו/אסר	HC/Vqrmpa	-	q	und sie verbieten	Die Chullin-Liste nennt „verbieten“.
+18b:1.13	וּמַקִּיפוֹת	ו/נקף	HC/Vhrfpa	-	p	und sie umschließen	-
+18b:1.19	וּמוּגְרֶמֶת	ו/גרם	HC/VHrfsa	-	s	und ein außerhalb des zulässigen Bereichs geschlachtetes Tier	-
+18b:1.20	פְּסוּלָה	פסול	HAafsa	-	y	ungültig	-
+18b:1.27	מוּגְרֶמֶת	גרם	HVHrfsa	-	B	ein außerhalb des zulässigen Bereichs geschlachtetes Tier	-
+18b:4.6	מוּגְרֶמֶת	גרם	HVHrfsa	-	o	ein außerhalb des zulässigen Bereichs geschlachtetes Tier	-
+18b:7.25	כְּוָותַיְיהוּ	כוות	AR/Sp3mp	-	Vergleich	wie sie	-
+18b:9.17	מוּגְרֶמֶת	גרם	HVHrfsa	-	s	ein außerhalb des zulässigen Bereichs geschlachtetes Tier	-
+18b:9.18	כְּשֵׁרָה	כשר	HAafsa	-	y	gültig	-
+18b:10.6	בְּחוּדָּא	ב/חודא	AR/Ncmsd	-	R	an der Spitze	-
+18b:10.7	דְּכוֹבָעָא	ד/כובעא	ATr/Ncmsd	-	g	des Schildknorpels	-
+18b:12.38	מִסּוּבְרָא	מן/סוברא	AR/Np	-	R	aus Suwra	Ortsname bei Raw Schemen. Auch סוכרא überliefert.
+19a:1.2	מִשִּׁיפּוּי	מן/שיפוי	HR/Ncmsc	-	R	von der Wölbung	Vergleichsangabe aus Maʾagarim 310279 mit שפוי HNcmsa.
+19a:1.3	כּוֹבַע	כובע	HNcmsa	-	g	des Schildknorpels	-
+19a:2.4	מִשִּׁיפּוּי	מן/שיפוי	HR/Ncmsc	-	R	von der Wölbung	Vergleichsangabe aus Maʾagarim 310279 mit שפוי HNcmsa.
+19a:2.5	כּוֹבַע	כובע	HNcmsa	-	g	des Schildknorpels	-
+19a:3.5	חִילָק	חילק	ANp	-	o	Chilek	In der abweisenden Paarformel חילק ובילק wohl ein beliebiger Name.
+19a:3.8	בִּילָק	בילק	ANp	-	o	Bilek	Zweiter Name der Paarformel.
+19a:3.43	מִשִּׁיפּוּי	מן/שיפוי	HR/Ncmsc	-	R	von der Wölbung	-
+19a:3.44	כּוֹבַע	כובע	HNcmsa	-	g	des Schildknorpels	-
+19a:4.6	מוּגְרֶמֶת	גרם	HVHrfsa	-	s	ein außerhalb des zulässigen Bereichs geschlachtetes Tier	-
+19a:4.7	דְּרַבָּנַן	ד/רבנן	ATr/Ncmpa	-	g	nach Ansicht der Gelehrten	-
+19a:8.7	מַחְלוֹקֶת	מחלוקת	HNcfsa	-	s	der Meinungsstreit	Die Chullin-Liste nennt „Meinungsverschiedenheit“.
+19a:8.8	בְּשֶׁשָּׁחַט	ב/ש/שחט	HR/Tr/Vqp3ms	-	d	wenn er schlachtete	-
+19a:9.2	הִגְרִים	גרם	HVhp3ms	-	p	er wich vom zulässigen Bereich ab	-
+19a:10.10	כְּשֶׁהִגְרִים	כ/ש/גרם	HR/Tr/Vhp3ms	-	d	wenn er vom zulässigen Bereich abwich	-
+19a:10.22	אַחֲצִי	א/חצי	AR/Ncmsc	-	b	auf die Hälfte	-
+19a:15.12	שֶׁהִגְרִים	ש/גרם	HTr/Vhp3ms	-	p	dass er vom zulässigen Bereich abwich	-
+19a:15.25	אַחֲצִי	א/חצי	AR/Ncmsc	-	b	auf die Hälfte	-
+19a:18.1	הִגְרִים	גרם	HVhp3ms	-	p	er wich vom zulässigen Bereich ab	-
+19a:19.24	טָרֵיפְנָא	טרף	AVqrmsa	1cs	p	ich erkläre für untauglich	-
+19a:19.25	ומכשר	ו/כשר	AC/Varmsa	-	p	und er erklärt für tauglich	-
+19a:19.27	ומכשרנא	ו/כשר	AC/Varmsa	1cs	p	und ich erkläre für tauglich	-
+19a:19.28	מַכְשַׁרְנָא	כשר	AVarmsa	1cs	p	ich erkläre für tauglich	-
+19b:1.3	מַפְסְדַתְּ	פסד	AVarmsa	2ms	p	du entkräftest	-
+19b:1.10	מַכְשְׁרַתְּ	כשר	AVarmsa	2ms	p	du erklärst für tauglich	-
+19b:1.14	בְּהֶכְשֵׁירַהּ	ב/הכשר	AR/Ncmsc/Sp3fs	-	d	in ihrem gültigen Zustand	-
+19b:1.22	בְּהַגְרָמָה	ב/הגרמה	HR/Ncfsa	-	d	beim Abweichen vom zulässigen Bereich	-
+19b:3.12	מְפוֹרַעַת	פרע	HVPrfsa	-	a	freiliegend	-
+19b:4.2	בַּכַּ״ד	בכד	HT	-	x	Merkhilfe בכ״ד	-
+19b:6.1	הִגְרִים	גרם	HVhp3ms	-	p	er wich vom zulässigen Bereich ab	-
+19b:14.33	דְּנִדַּע	ד/ידע	ATr/Vqi1cp	-	p	dass wir wissen	-
+19b:15.11	וּמוֹלֵק	ו/מלק	HC/Vqrmsa	-	p	und er vollzieht die Melika	-
+19b:16.16	מְלִיקָתוֹ	מליקה	HNcfsc/Sp3ms	-	s	seine Melika	-
+19b:16.17	כְּשֵׁרָה	כשר	HAafsa	-	y	gültig	-
+20a:2.5	הָרוֹבִין	ה/רובה	HTd/Ncmpa	-	s	die jungen Leute	Nach Jastrow zu רובא die Söhne Rabbi Chijjas. Vergleichsangabe aus Maʾagarim 30577 mit ה/רובה HTd/Ncfpa.
+20a:8.3	שִׁיפּוּי	שיפוי	HNcmsc	-	y	die Wölbung	-
+20a:8.7	מִשִּׁיפּוּי	מן/שיפוי	HR/Ncmsc	-	R	von der Wölbung	-
+20a:8.25	הִגְרִים	גרם	HVhp3ms	-	p	er wich vom zulässigen Bereich ab	-
+20b:5.4	מַפְרֶקֶת	מפרקת	HNcfsa	-	s	das Genick	-
+20b:6.8	מָלַק	מלק	HVqp3ms	-	p	er vollzog die Melika	-
+20b:6.18	מְלִיקָתָהּ	מליקה	HNcfsc/Sp3fs	-	s	ihre Melika	-
+20b:6.22	תַּהֲנֵי	הני	AVai3fs	-	p	sie soll wirksam sein	-
+20b:7.15	מַחְלִיד	חלד	HVhrmsa	-	p	er schneidet verdeckt	-
+20b:8.5	מַחְלִיד	חלד	HVhrmsa	-	p	er schneidet verdeckt	-
+20b:8.29	מַחְלִיד	חלד	HVhrmsa	-	p	er schneidet verdeckt	-
+20b:8.32	חֲלָדָה	חלדה	HNcfsa	-	s	verdecktes Schneiden	-
+20b:9.12	וּמוֹלֵק	ו/מלק	HC/Vqrmsa	-	p	und er vollzieht die Melika	-
+20b:10.14	וּמוֹלֵק	ו/מלק	HC/Vqrmsa	-	p	und er vollzieht die Melika	-
+21a:2.18	וּמוֹלֵק	ו/מלק	HC/Vqrmsa	-	p	und er vollzieht die Melika	-
+21a:6.7	מַפְרֶקֶת	מפרקת	HNcfsa	-	s	das Genick	-
+21a:7.6	מַפְרֶקֶת	מפרקת	HNcfsa	-	s	das Genick	-
+21a:10.3	הוּתְּזוּ	נתז	HVHp3cp	-	p	sie wurden abgetrennt	-
+21a:10.8	שֶׁמְּפַרְכְּסִין	ש/פרכס	HTr/Vprmpa	-	p	dass sie zucken	-
+21a:10.12	שֶׁמְּפַרְכֶּסֶת	ש/פרכס	HTr/Vprfsa	-	p	die zuckt	-
+21a:11.2	הוּתְּזוּ	נתז	HVHp3cp	-	p	sie wurden abgetrennt	-
+21a:11.6	הוּתְּזוּ	נתז	HVHp3cp	-	p	sie wurden abgetrennt	-
+21a:12.22	וּפְלִגִיתוּ	ו/פלג	AC/Vqp2mp	-	p	und ihr seid uneins	-
+21a:14.8	הוּתְּזוּ	נתז	HVHp3cp	-	p	sie wurden abgetrennt	-
+22a:4.7	מִ״וּמָלַק	מן/ו/מלק	HR/C/Vqp3ms	-	q	aus „und er vollziehe die Melika“	-
+22b:4.21	דֻּמְיָא	דומיא	ANcfsd	-	Vergleich	ähnlich wie	-
+22b:5.27	הַצִּיהוּב	ה/ציהוב	HTd/Ncmsa	-	g	des Gelbwerdens	Vergleichsangabe aus Maʾagarim 309728 mit צהוב HNcmsa.
+22b:5.39	מִשֶּׁיַּצְהִיבוּ	מן/ש/צהב	HR/Tr/Vhi3mp	-	D	sobald sie gelb werden	Vergleichsangabe aus Maʾagarim 27251 mit צהב HVhi3mp.
+22b:6.8	מִשֶּׁיְּעַלְעוּ	מן/ש/עלע	HR/Tr/Vpi3mp	-	D	sobald sie schlürfen	Verkürzte Bildung neben עלעל. Die Auslegung verweist auf das Blut der jungen Vögel.
+22b:6.15	אֶפְרוֹחָיו	אפרוח	HNcmpc/Sp3ms	-	s	seine Jungen	-
+22b:6.16	יְעַלְעוּ	עלע	HVpi3mp	-	p	sie schlürfen	-
+22b:7.16	הַצִּיהוּב	ה/ציהוב	HTd/Ncmsa	-	g	des Gelbwerdens	-
+22b:7.17	שֶׁבָּזֶה	ש/ב/זה	HTr/R/Pdxms	-	a	das bei dieser Art auftritt	Die Chullin-Liste nennt „diese“.
+22b:7.18	וְשֶׁבָּזֶה	ו/ש/ב/זה	HC/Tr/R/Pdxms	-	a	und das bei jener Art auftritt	Die beiden gleichlautenden Demonstrativa beziehen sich auf die beiden Vogelarten. Die Chullin-Liste nennt „diese“.
+22b:8.7	הַצִּיהוּב	ה/ציהוב	HTd/Ncmsa	-	g	des Gelbwerdens	Vergleichsangabe aus Maʾagarim 309728 mit צהוב HNcmsa.
+23a:2.18	הַשְׁחָתָה	השחתה	HNcfsa	-	q	Verderben	-
+23a:4.15	פַּלְגָּס	פלגס	HNcmsa	-	o	ein Schaf im dreizehnten Monat	-
+23a:5.11	הִקְרִיבוֹ	קרב	HVhp3ms/Sp3ms	-	p	er brachte es dar	-
+23b:2.6	בִּבְרִיָּה	ב/ברייה	HR/Ncfsa	-	b	für eine eigene Art	-
+23b:2.11	בִּבְרִיָּה	ב/ברייה	HR/Ncfsa	-	b	für eine eigene Art	-
+23b:6.6	מִדְּלָקֵי	מן/ד/לקי	AR/Tr/Vqrmsa	-	b	daraus, dass man Schläge erhält	-
+23b:7.10	מִמָּה	מן/מה	HR/Ti	-	F	wie auch immer	Mit נפשך als feste Wendung.
+23b:7.11	נַפְשָׁךְ	נפש	HNcfsc/Sp2ms	-	F	du es betrachtest	Zweiter Teil von ממה נפשך.
+23b:12.14	נמצאת	מצא	HVNrfsa	-	p	sie erweist sich	Variante neben נמצא.
+24a:1.4	וְחוּקָּה	ו/חוקה	HC/Ncfsa	-	q	und „Satzung“	-
+24a:13.6	יָפֶה	יפה	HAamsa	-	a	gutes	-
+24a:13.7	בְּמִשְׁנָתוֹ	ב/משנה	HR/Ncfsc/Sp3ms	-	b	bei seinem Lernen	-
+24a:15.4	מִשֶּׁיָּבִיא	מן/ש/בוא	HR/Tr/Vhi3ms	-	D	sobald er hervorbringt	-
+24b:3.9	לִכְשֶׁיָּטִיל	ל/כ/ש/טול	HR/R/Tr/Vhi3ms	-	D	sobald er Wasser lässt	-
+24b:4.42	שֶׁסָּכַתְנִי	ש/סוך	HTr/Vqp3fs/Sp1cs	-	p	womit sie mich einrieb	-
+24b:4.49	זִקְנוּתִי	זקנה	HNcfsc/Sp1cs	-	g	meines Alters	-
+24b:5.18	מִשֶּׁיָּבִיא	מן/ש/בוא	HR/Tr/Vhi3ms	-	D	sobald er hervorbringt	-
+24b:8.18	מִשֶּׁיָּבִיא	מן/ש/בוא	HR/Tr/Vhi3ms	-	D	sobald er hervorbringt	-
+25a:12.4	גּוֹלְמֵי	גולם	HNcmpc	-	s	die Rohformen	-
+25a:12.5	כְּלִי	כלי	HNcmsc	-	g	eines Geräts	Hier steht כְּלִי im Singular. כלי עץ bedeutet „Holzgerät“.
+25a:12.10	גּוֹלְמֵי	גולם	HNcmpc	-	s	die Rohformen	-
+25a:13.3	גּוֹלְמֵי	גולם	HNcmpc	-	s	die Rohformen	-
+25a:13.9	לְשַׁבֵּץ	ל/שבץ	HR/Vpc	-	I	zu verzieren	Vergleichsangabe aus Maʾagarim 31966 mit שׁבץ HVpc.
+25a:13.11	לְכַרְכֵּב	ל/כרכב	HR/Vpc	-	I	auszudrehen	Vergleichsangabe aus Maʾagarim 15242 mit כרכב HVpc.
+25a:13.13	בְּטוּנָס	ב/טונס	HR/Ncmsa	-	b	mit Thunfischhaut	Nach Levy zu טונס ein Mittel zum Glätten.
+25a:13.17	אוֹגֶן	אוגן	HNcmsa	-	g	ein Rand	-
+25a:13.22	חֲטִיטָה	חטיטה	HNcfsa	-	g	die Aushöhlung	-
+25a:14.2	חֲטִיטָה	חטיטה	HNcfsa	-	g	die Aushöhlung	-
+25a:15.3	גּוֹלְמֵי	גולם	HNcmpc	-	s	die Rohformen	-
+25b:1.2	לְשַׁבֵּץ	ל/שבץ	HR/Vpc	-	I	zu verzieren	-
+25b:1.4	לְכַרְכֵּר	ל/כרכר	HR/Vpc	-	I	mit Kreisen zu verzieren	-
+25b:1.10	אוֹגֶן	אוגן	HNcmsa	-	g	ein Rand	-
+25b:4.32	הַטְּלָפַיִם	ה/טלף	HTd/Ncmda	-	B	den Hufen	-
+25b:11.10	הַמְתַמֵּד	ה/תמד	HTd/Vprmsa	-	s	wer Tresterwein ansetzt	-
+26a:1.1	בְּשֶׁהֶחְמִיץ	ב/ש/חמץ	HR/Tr/Vhp3ms	-	d	wenn er gegoren hat	-
+26a:1.2	מַחְלוֹקֶת	מחלוקת	HNcfsa	-	s	der Meinungsstreit	Die Chullin-Liste nennt „Meinungsverschiedenheit“.
+26a:1.12	בְּשֶׁהֶחְמִיץ	ב/ש/חמץ	HR/Tr/Vhp3ms	-	d	wenn er gegoren hat	-
+26a:1.13	מַחְלוֹקֶת	מחלוקת	HNcfsa	-	s	der Meinungsstreit	Die Chullin-Liste nennt „Meinungsverschiedenheit“.
+26a:3.16	כְּשֶׁשִּׁיֵּיר	כ/ש/שייר	HR/Tr/Vpp3ms	-	d	wenn er übrig ließ	-
+26b:1.12	שֶׁתִּמְּדוֹ	ש/תמד	HTr/Vpp3ms/Sp3ms	-	p	dass er ihn als Tresterwein ansetzte	Vergleichsangabe aus Maʾagarim 34830 mit ש/תמד HTr/Vpp3ms.
+26b:2.20	שׇׁכְנִי	שכן	AVqrmpa	-	p	sie setzen sich ab	-
+26b:2.23	קָפֵי	קפי	AVqrmsa	-	p	sie schwimmt	-
+26b:3.2	מְבַלְבְּלִי	בלבל	AVprmpa	-	p	sie sind vermischt	-
+26b:3.5	מְבַלְבְּלִי	בלבל	AVprmpa	-	p	sie sind vermischt	-
+26b:5.15	קְנָס	קנס	HNcmsa	-	s	eine Geldbuße	-
+26b:5.32	קְנָס	קנס	HNcmsa	-	s	eine Geldbuße	-
+26b:5.40	קְנָס	קנס	HNcmsa	-	s	eine Geldbuße	-
+26b:5.56	קְנָס	קנס	HNcmsa	-	s	eine Geldbuße	-
+26b:5.60	קְנָס	קנס	HNcmsa	-	s	eine Geldbuße	-
+26b:6.13	קְנָס	קנס	HNcmsa	-	s	eine Geldbuße	-
+26b:7.1	קְנָס	קנס	HNcmsa	-	s	eine Geldbuße	-
+26b:7.7	קְנָס	קנס	HNcmsa	-	s	eine Geldbuße	-
+26b:14.43	נְשִׁימוֹת	נשימה	HNcfpa	-	B	Atemzügen	-
+26b:15.10	בַּחֲתִימָתָהּ	ב/חתימה	HR/Ncfsc/Sp3fs	-	D	bei ihrem Abschluss	-
+26b:15.15	בַּחֲתִימָתָהּ	ב/חתימה	HR/Ncfsc/Sp3fs	-	D	bei ihrem Abschluss	-
+26b:16.8	בִּפְתִיחָתָהּ	ב/פתיחה	HR/Ncfsc/Sp3fs	-	D	bei ihrem Beginn	-
+27a:2.17	אַאֶחָד	א/אחד	AR/Acmsa	-	b	auf einen	Vergleichsangabe aus Maʾagarim 1013 mit אחד HNcmsa.
+27a:2.18	בָּעוֹף	ב/ה/עוף	HR/Td/Ncmsa	-	b	beim Vogel	-
+27a:3.1	כמ״ש	כמש	HT	-	x	Merkhilfe כמ״ש	-
+27a:4.16	חַטֵּהוּ	חטא	HVpv2ms/Sp3ms	-	q	reinige ihn	Wortzerlegung im Rahmen der Schriftauslegung.
+27a:4.19	חַטֵּהוּ	חטא	HVpv2ms/Sp3ms	-	q	reinige ihn	Wortzerlegung im Rahmen der Schriftauslegung.
+27a:4.20	לִישָּׁנָא	לישנא	ANcmsd	-	y	ein Ausdruck	-
+27a:4.21	דְּדַכּוֹיֵי	ד/דכי	ATr/Vpc	-	g	des Reinigens	-
+27a:5.3	שָׁח	שחח	HVqrmsa	-	p	er beugt sich	-
+27a:5.8	שָׁח	שחח	HVqrmsa	-	p	er beugt sich	-
+27a:6.10	חֲלָדָה	חלדה	HNcfsa	-	s	verdecktes Schneiden	-
+27a:6.11	הַגְרָמָה	הגרמה	HNcfsa	-	s	Abweichen von der vorgeschriebenen Stelle	-
+27a:8.9	חַתֵּהוּ	חתת	HVpv2ms/Sp3ms	-	q	zerbrich ihn	Wortspiel mit וזבחת. Die Stammbildung ist unsicher. Vergleichsangabe aus Maʾagarim 11854 mit חתי HVpv.
+27a:8.13	חַתֵּהוּ	חתת	HVpv2ms/Sp3ms	-	q	zerbrich ihn	Wortspiel mit וזבחת. Die Stammbildung ist unsicher.
+27a:8.14	לִישָּׁנָא	לישנא	ANcmsd	-	y	ein Ausdruck	-
+27a:9.6	חִתּוּי	חיתוי	HNcmsa	-	B	Zerbrechen	-
+27a:9.17	חֲלָדָה	חלדה	HNcfsa	-	s	verdecktes Schneiden	-
+27a:9.18	הַגְרָמָה	הגרמה	HNcfsa	-	s	Abweichen von der vorgeschriebenen Stelle	-
+27a:11.13	חַטֵּהוּ	חטא	HVpv2ms/Sp3ms	-	q	reinige ihn	Wortzerlegung im Rahmen der Schriftauslegung. Vergleichsangabe aus Maʾagarim 10272 mit חטא HVpv.
+27a:12.16	חֲלָדָה	חלדה	HNcfsa	-	s	verdecktes Schneiden	-
+27a:12.17	הַגְרָמָה	הגרמה	HNcfsa	-	s	Abweichen von der vorgeschriebenen Stelle	-
+27a:15.29	וְנִתַּח״	ו/נתח	HC/Vpp3ms	-	p	und er zerlegt	-
+27a:15.42	הוּתַּז	נתז	HVHp3ms	-	p	er wurde abgetrennt	-
+27a:16.5	הוּתַּז״	נתז	HVHp3ms	-	p	er wurde abgetrennt	-
+27a:17.3	בְּ״רֹאשׁ	ב/ראש	HR/Ncmsa	-	q	mit „Kopf“	-
+27a:17.4	וּפֶדֶר״	ו/פדר	HC/Ncmsa	-	q	und Fett	Die Chullin-Liste nennt „und Fett“.
+27a:17.15	הוּתַּז	נתז	HVHp3ms	-	p	er wurde abgetrennt	-
+27b:4.15	הֶכְשֵׁרוֹ	הכשר	HNcmsc/Sp3ms	-	s	seine Zulassung	Vergleichsangabe aus Maʾagarim 310742 mit הֶכְשֵׁר.
 27b:7.15	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	mit zwei	Zahlwort im Status constructus vor סִימָנִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+27b:7.32	הֶכְשֵׁרוֹ	הכשר	HNcmsc/Sp3ms	-	s	seine Zulassung	-
 27b:10.2	עוֹבֵר	עבר	HVqrmsa	-	S	ein Reisender	Levy zu עובר גלילאה in Chullin 27b. Das Partizip bezeichnet den Sprecher.
 27b:10.3	גָּלִילָאָה	גלילאה	AAamsd	-	a	aus Galiläa	Der frühere Formvorschlag „Galiläer“ (ANp) wird nach Levy als Herkunftsattribut zu עובר gelesen.
 27b:10.5	שֶׁנִּבְרֵאת	ש/ברא	HTr/VNp3fs	-	a	das erschaffen wurde	Das feminine Verb bezieht sich auf בהמה. Die Chullin-Liste nennt „erschaffen werden“ als Formvorschlag.
@@ -57,21 +526,2239 @@ ref	word	lemma	morph	subject	role	gloss	note
 27b:10.34	קַשְׂקֶשֶׂת	קשקשת	HNcfsa	-	s	Schuppenhaut	Kollektiv im Singular. Jastrow unter קשקשת nennt zu Chullin 27b die schuppige Haut an den Füßen von Vögeln.
 27b:10.35	בְּרַגְלֵיהֶם	ב/רגל	HR/Ncfdc/Sp3mp	-	R	an ihren Füßen	-
 27b:10.36	כַּדָּגִים	כ/דג	HRd/Ncmpa	-	Vergleich	wie die Fische	-
+27b:12.8	מִסְתַּכְּלִים	סכל	HVtrmpa	-	p	sie schauen	-
+27b:14.16	בִּשְׁפִיכָה	ב/שפיכה	HR/Ncfsa	-	b	durch Vergießen	-
+27b:16.3	דְּשָׁדֵית	ד/שדי	ATr/Vqp2ms	-	p	dass du beziehst	-
+27b:17.2	נִתְנַבֵּל	נבל	HVDp3ms	-	x	wurde zum Aas	Stichwort der Merkhilfe.
+27b:18.3	וְנִתְנַבְּלָה	ו/נבל	HC/VDp3fs	-	p	und sie wurde zum Aas	Vergleichsangabe aus Maʾagarim 19475 mit ו/נבל HC/Vtp3fs.
+27b:18.16	נְחִירָתוֹ	נחירה	HNcfsc/Sp3ms	-	s	seine Tötung ohne rituelle Schlachtung	-
+28a:1.8	לְיָנִיכָא	ל/יניכא	AR/Ncmsd	-	b	gegen den Flachsschädling	Nach Jastrow zu יניבא. Die Form יניכא ist dort als Variante verzeichnet.
+28a:1.15	לְלַכָּא	ל/לכא	AR/Ncmsd	-	b	für den Farbstoff	-
+28a:2.3	מָלַק	מלק	HVqp3ms	-	p	er vollzog die Melika	-
+28a:2.26	תַּהְנֵי	הני	AVai3fs	-	p	sie soll wirksam sein	-
+28a:7.4	גַּרְגֶּרֶת	גרגרת	HNcfsa	-	x	Luftröhre	Stichwort der Merkhilfe.
+28a:7.5	פְּגִימָה	פגימה	HNcfsa	-	x	Kerbe	Stichwort der Merkhilfe.
+28a:7.6	דְּחַטַּאת	ד/חטאת	HTr/Ncfsc	-	x	des Sündopfers	Stichwort der Merkhilfe.
+28a:8.22	גַּרְגֶּרֶת	גרגרת	HNcfsa	-	s	die Luftröhre	-
+28a:8.23	שְׁמוּטָה	שמט	HVqsfsa	-	y	gelöst	-
+28a:9.2	דְּגַרְגֶּרֶת	ד/גרגרת	ATr/Ncfsa	-	s	dass die Luftröhre	-
+28a:10.22	הַוְּרִידִין	ה/וריד	HTd/Ncmpa	-	o	die Adern	-
+28a:10.26	לִוְרִידִין	ל/וריד	HR/Ncmpa	-	b	an den Adern	-
+28a:15.12	מְמַסְמַס	מסמס	AVprmsa	-	p	er war blutverschmiert	Der Hals der Gans ist gemeint.
+28b:2.10	וְלַכְשְׁרֵיהּ	ו/כשר	AC/Vai3ms/Sp3ms	-	p	und er soll ihn für tauglich erklären	-
+28b:2.12	לֵפְכֵוהּ	הפך	AVqi3ms/Sp3ms	-	p	er soll sie umwenden	-
+28b:2.14	וְלִבְדְּקֵיהּ	ו/בדק	AC/Vqi3ms/Sp3ms	-	p	und er soll sie prüfen	-
+28b:3.22	דִּמְנַתְּחַהּ	ד/נתח	ATr/Vprmsa/Sp3fs	-	p	dass er sie zerlegt	-
+28b:5.5	הַוְּורִידִין	ה/וריד	HTd/Ncmpa	-	o	die Adern	-
+28b:6.3	וְורִידִין	וריד	HNcmpa	-	s	Adern	Das doppelte Waw bezeichnet den Wortanlaut.
+28b:6.9	וְורִידִין	וריד	HNcmpa	-	s	Adern	Das doppelte Waw bezeichnet den Wortanlaut. Vergleichsangabe aus Maʾagarim 8734 mit ו/וריד HC/Ncmpa.
+28b:7.10	וְורִידִין	וריד	HNcmpa	-	s	Adern	Das doppelte Waw bezeichnet den Wortanlaut. Vergleichsangabe aus Maʾagarim 8734 mit ו/וריד HC/Ncmpa.
+28b:9.4	וְורִידִין	וריד	HNcmpa	-	Thema	Adern	-
+28b:11.24	הַוְּורִידִין	ה/וריד	HTd/Ncmpa	-	o	die Adern	-
+28b:13.13	תְּשַׁיַּיר	שייר	AVpi2ms	-	p	du sollst übrig lassen	-
+28b:13.14	רוּבָּא״	רובא	ANcmsd	-	o	den größeren Teil	-
+28b:14.4	גַּרְגֶּרֶת	גרגרת	HNcfsa	-	x	Luftröhre	Stichwort der Merkhilfe.
+28b:14.5	פְּגִימָה	פגימה	HNcfsa	-	x	Kerbe	Stichwort der Merkhilfe.
+29a:1.13	אִיטָּרְפָא	טרף	AVip3fs	-	p	sie wurde untauglich	-
+29a:2.6	מִמָּה	מן/מה	HR/Ti	-	F	wie auch immer	Mit נפשך als feste Wendung.
+29a:2.7	נַפְשָׁךְ	נפש	HNcfsc/Sp2ms	-	F	du es betrachtest	Zweiter Teil von ממה נפשך.
+29a:5.11	מִיטָּרְפָא	טרף	AVirfsa	-	p	sie wird untauglich	-
+29a:10.1	הכ״ש	הכש	HT	-	x	Merkhilfe הכ״ש	-
+29a:10.2	פש״ח	פשח	HT	-	x	Merkhilfe פש״ח	-
+29a:12.10	דִּלְדָם	ד/ל/דם	ATr/R/Ncmsa	-	b	dass für Blut	-
+29a:15.7	מְלִיקָתוֹ	מליקה	HNcfsc/Sp3ms	-	s	seine Melika	-
+29a:15.8	כְּשֵׁרָה״	כשר	HAafsa	-	y	gültig	-
+29a:18.14	הַוְּרִידִין	ה/וריד	HTd/Ncmpa	-	o	die Adern	-
+29a:21.4	תִּזְבָּחֵהוּ״	זבח	HVqi2ms/Sp3ms	-	q	du sollst es schlachten	-
+29b:5.5	דְּמָלַק	ד/מלק	HTr/Vqp3ms	-	p	dass er die Melika vollzog	-
+29b:8.9	וּגְמָרוֹ	ו/גמר	HC/Vqp3ms/Sp3ms	-	p	und er beendete es	-
+29b:10.10	פְּסוּלָהּ	פסול	HNcmsc/Sp3fs	-	g	ihrer Ungültigkeit	-
+29b:15.4	תִּזְבָּחֵהוּ״	זבח	HVqi2ms/Sp3ms	-	q	du sollst es schlachten	-
 30a:2.11	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	mit zwei	שני zählt hier סודרים. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+30a:2.12	סוּדָרִים	סודר	HNcmpa	-	B	Tüchern	-
+30a:2.24	מַיְירֵי	אירי	AVprmsa	-	p	er behandelt	Die Stammzuordnung der Formel מיירי ist unsicher.
+30a:2.28	מַיְירֵי	אירי	AVprmsa	-	p	er behandelt	Die Stammzuordnung der Formel מיירי ist unsicher.
+30a:6.18	דְּנִדְחִין	ד/דחה	HTr/VNrmpa	-	p	die verschoben werden	-
+30a:9.15	מְפַרְכֶּסֶת	פרכס	HVprfsa	-	p	sie zuckt	-
+30a:10.20	מְפוֹרַעַת	פרע	HVPrfsa	-	a	freiliegend	-
+30a:11.9	מְפוֹרַעַת	פרע	HVPrfsa	-	a	freiliegend	-
+30a:11.18	מְפוֹרַעַת	פרע	HVPrfsa	-	a	freiliegend	-
+30a:12.19	מְפוֹרַעַת	פרע	HVPrfsa	-	a	freiliegend	-
+30b:2.24	מְפוֹרַעַת	פרע	HVPrfsa	-	a	freiliegend	-
 30b:4.23	מִשְׁנָתֵינוּ	משנה	HNcfsc/Sp1cp	-	o	unsere Mischna	Singular mit Suffix der ersten Person Plural. Objekt zu לימדתנו.
 30b:4.24	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	mit zwei	Zahlwort im Status constructus vor סַכִּינִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+30b:5.6	הֶחְלִיד	חלד	HVhp3ms	-	p	er schnitt verdeckt	-
+30b:6.7	שֶׁהֶחְלִיד	ש/חלד	HTr/Vhp3ms	-	p	dass er verdeckt führte	-
+30b:9.15	מְסוּבָּךְ	סבך	HVPrmsa	-	a	verfilzt	-
+30b:10.4	הֶחְלִיד	חלד	HVhp3ms	-	p	er schnitt verdeckt	-
+30b:15.7	שֶׁנִּטְוֶוה	ש/טוה	HTr/VNp3ms	-	p	das gesponnen wurde	-
+30b:16.12	עוֹפָא	עופא	ANcmsd	-	o	einen Vogel	-
+30b:16.16	עָבִיד	עבד	AVqrmsa	-	p	er vollzieht	-
+30b:16.17	חֲלָדָה	חלדה	HNcfsa	-	o	verdecktes Schneiden	-
+30b:16.18	חֲזִינַן	חזי	AVqrmpa	1cp	p	wir sehen	-
+31a:1.1	גִּידְפֵי	גידפא	ANcmpa	-	o	Federn	-
+31a:1.2	דְּמִיפַּרְמִי	ד/פרם	ATr/Virmpa	-	p	die zerrissen sind	-
+31a:2.3	כִּסּוּי	כיסוי	HNcmsa	-	o	Bedeckung	-
+31a:5.12	צַוָּארֵי	צוואר	ANcmpa	-	s	Hälse	-
+31a:9.15	מִבְזָע	בזע	AVqc	-	I	durchbohren	-
+31a:9.16	בָּזַע	בזע	AVqp3ms	-	p	er durchbohrte	-
+31a:14.19	לְנוֹעֳצָהּ	ל/נעץ	HR/Vqc/Sp3fs	-	I	um es hineinzustecken	Vergleichsangabe aus Maʾagarim 20593 mit נעץ HVqc.
+31a:14.22	וְשָׁחֲטָה	ו/שחט	HC/Vqp3fs	-	p	und es schlachtete	-
+31a:14.23	כְּדַרְכָּהּ	כ/דרך	HR/Ncbsc/Sp3fs	-	d	auf ihre übliche Weise	-
+31a:20.32	מִיכַּוְּונִי	כוון	AVprmpa	-	p	sie haben eine Absicht	-
+31b:3.5	חַרְדָּלִית	חרדלית	HNcfsa	-	B	eines Sturzbachs	-
+31b:4.5	בְּכִיפִּין	ב/כיפה	HR/Ncfpa	-	R	in den Wellenkämmen	-
+31b:4.11	בְּכִיפִּין	ב/כיפה	HR/Ncfpa	-	R	in den Wellenkämmen	-
+31b:10.11	דַּיחוֹיֵי	דחי	AVpc	-	I	abweisen	-
+31b:13.7	וְכוּבַּס״	ו/כבס	HC/VPp3ms	-	q	und es werde gewaschen	-
+31b:13.13	תִּכְבּוֹסֶת	תכבוסת	HNcfsa	-	o	das Waschen	Vergleichsangabe aus Maʾagarim 34653 mit תכבסת HNcmsa.
+31b:13.15	לְתִכְבּוֹסֶת	ל/תכבוסת	HR/Ncfsa	-	b	dem Waschen	Vergleichsangabe aus Maʾagarim 34653 mit ל/תכבסת HR/Ncmsa.
+31b:13.18	תִּכְבּוֹסֶת	תכבוסת	HNcfsa	-	s	das Waschen	Vergleichsangabe aus Maʾagarim 34653 mit תכבסת HNcmsa.
+31b:13.22	תִּכְבּוֹסֶת	תכבוסת	HNcfsa	-	s	das Waschen	Vergleichsangabe aus Maʾagarim 34653 mit תכבסת HNcmsa.
+31b:20.8	חֲבִירְתַּהּ	חברתא	ANcfsc/Sp3fs	-	s	ihre Gefährtin	-
+31b:20.10	כַּוָּונָה	כוונה	HNcfsa	-	s	die Absicht	-
+31b:20.11	דַּחֲבִרְתַּהּ	ד/חברתא	ATr/Ncfsc/Sp3fs	-	g	ihrer Gefährtin	-
+31b:20.12	כַּוָּונָה	כוונה	HNcfsa	-	y	eine Absicht	-
+32a:7.5	בְּדִיחְנָא	בדח	AVqsmsa	1cs	p	ich war vertraut	-
+32a:7.6	בֵּיהּ	ב	AR/Sp3ms	-	b	mit ihm	-
+32a:7.8	דֶּאֱישַׁיְּילֵיהּ	ד/שאל	ATr/Vpi1cs/Sp3ms	-	p	dass ich ihn hätte fragen können	-
+32a:11.10	וְיַרְבִּיצֶנָּה	ו/רבץ	HC/Vhi3ms/Sp3fs	-	p	und er legt sie nieder	Vergleichsangabe aus Maʾagarim 30310 mit ו/רבץ HC/Vhi3ms.
+32a:13.3	שְׁהִיּוֹת	שהייה	HNcfpa	-	Thema	Unterbrechungen	-
+32a:16.15	בִּיקֻּרוֹ	ביקור	HNcmsc/Sp3ms	-	g	seiner Prüfung	-
+32b:7.7	גִּיסְטְרָא	גיסטרא	ANcfsd	-	y	in zwei Teile	-
+32b:7.16	נִטְּלָה	נטל	HVNp3fs	-	p	sie wurde entfernt	-
+33a:5.14	דְּבִנְחִירָה	ד/ב/נחירה	ATr/R/Ncfsa	-	b	denen die Tötung ohne rituelle Schlachtung	-
+33a:13.11	לִיתַּכְשְׁרִי	כשר	AVii3mp	-	p	sie sollten empfänglich für Unreinheit werden	Zwei Lesarten mit unterschiedlichem Ausgang.
+33a:13.12	לִיתַּכְשְׁרוּ	כשר	AVii3mp	-	p	sie sollten empfänglich für Unreinheit werden	Zwei Lesarten mit unterschiedlichem Ausgang.
+33b:10.6	תְּחִלּוֹת	תחילה	HNcfpa	-	y	von erstem Unreinheitsgrad	-
+33b:11.1	וְלִיהֶוְיָין	ו/הוי	AC/Vqi3fp	-	p	und sie sollten sein	-
+34a:7.8	דְּחִידּוּשׁ	ד/חידוש	HTr/Ncmsa	-	y	dass es eine Sonderregel ist	Vergleichsangabe aus Maʾagarim 308380 mit חדוש HNcmsa.
+34b:10.7	סָפֵינַן	ספי	AVqrmpa	1cp	p	wir geben zu essen	-
+35a:3.7	מִדְּעוּלָּא	מן/ד/עולא	AR/Tr/Np	-	b	aus Ullas Aussage	-
+35a:7.2	תֵּימְרַאּ	אמר	AVqi2ms	-	v	du sagst	Formel מנא תימרא „woher weißt du das“.
+35b:2.18	מטמא	טמא	AVprmsa	-	p	er verunreinigt	Variante neben מטמיא.
+35b:3.4	בְּחִבּוּרִין	ב/חיבור	HR/Ncmpa	-	d	bei fortdauernder Berührung	-
+35b:3.7	בְּחִבּוּרִין	ב/חיבור	HR/Ncmpa	-	d	bei fortdauernder Berührung	-
+36a:2.10	קִילּוּחַ	קילוח	HNcmsa	-	g	des Ausströmens	Vergleichsangabe aus Maʾagarim 309846 mit קלוח HNcmsa.
+36a:5.19	בְּנִתְקַנֵּחַ	ב/קנח	HR/VDp3ms	-	b	im Fall, dass es abgewischt wurde	-
+36a:5.20	הַדָּם	ה/דם	HTd/Ncmsa	-	s	das Blut	Subjekt zu נתקנח.
+36a:8.1	בְּנִתְקַנֵּחַ	ב/קנח	HR/VDp3ms	-	b	im Fall, dass es abgewischt wurde	-
+36a:9.7	וְנִתְקַנֵּחַ	ו/קנח	HC/VDp3ms	-	p	und es wurde abgewischt	-
+36a:10.20	ומר	ו/מר	AC/Ncmsa	-	s	und der Meister	Variante neben ולמר.
+36a:10.24	ומר	ו/מר	AC/Ncmsa	-	s	und der Meister	Variante neben ולמר.
+36a:15.4	מִיִּתּוּרֵי	מן/יתורא	AR/Ncmpc	-	b	aus den überzähligen Wörtern	-
+36b:4.11	לְמִימְנֵי	ל/מני	AR/Vqc	-	I	zu zählen	-
+36b:11.12	מַשְׁקֵי	משקה	HNcmpc	-	s	die Flüssigkeiten	-
+36b:11.27	מַשְׁקֵי״	משקה	HNcmpc	-	q	„Flüssigkeiten von“	-
+36b:13.15	מַכְשְׁרָא	כשר	AVarfsa	-	p	sie macht empfänglich für Unreinheit	-
+37a:4.6	תִּיסַּק	סלק	AVqi3fs	-	p	es sollte in den Sinn kommen	-
 37a:10.10	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	gegen zwei	Zahlwort im Status constructus vor לָאוִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+37b:2.2	מִדִּכְתַב	מן/ד/כתב	AR/Tr/Vqp3ms	-	b	daraus, dass er schrieb	-
+37b:3.30	גִּיסְטְרָא	גיסטרא	ANcfsd	-	y	in zwei Teile	-
+37b:3.40	דְּלִיפְסֹק	ד/פסק	ATr/Vqi3ms	-	p	bevor er trennt	-
+37b:7.7	דִּיחֶזְקֵאל	ד/יחזקאל	ATr/Np	-	g	Ezechiels	-
+37b:7.14	דִּיחֶזְקֵאל	ד/יחזקאל	ATr/Np	-	g	Ezechiels	-
+37b:8.23	בְּקָעִיּוֹת	בקעת	HNcfpa	-	o	Holzscheite	-
+37b:9.22	בְּקָעִיּוֹת	בקעת	HNcfpa	-	o	Holzscheite	-
+37b:10.3	לְתַלְמִידִי	ל/תלמיד	AR/Ncmpa	-	o	die Schüler	-
+38a:1.1	גּוֹעָה	געה	HVqrfsa	-	p	sie brüllt	Vergleichsangabe aus Maʾagarim 6143 mit געי HVqrfsa.
+38a:1.14	לְאֹזוֹזֵי	ל/זוז	AR/Vac	-	I	zu bewegen	-
+38a:1.15	אוּנֵּי	אונא	ANcfpa	-	o	die Ohren	Bewegung des Ohres als Lebenszeichen. Die Chullin-Liste nennt „Stränge“.
+38a:1.22	שֶׁהַמֵּתָה	ש/ה/מות	HTr/Td/Vqrfsa	-	s	die das sterbende Tier	-
+38a:1.23	עוֹשָׂה	עשה	HVqrfsa	-	p	sie macht	-
+38a:2.4	שֶׁהַמֵּתָה	ש/ה/מות	HTr/Td/Vqrfsa	-	s	die das sterbende Tier	-
+38a:2.5	עוֹשָׂה	עשה	HVqrfsa	-	p	sie macht	-
+38a:2.18	וּפְשָׁטַתָּה	ו/פשט	HC/Vqp3fs/Sp3fs	-	p	und sie streckte sie aus	-
+38a:2.19	דָּבָר	דבר	HNcmsa	-	y	eine Bewegung	-
+38a:2.20	שֶׁהַמֵּתָה	ש/ה/מות	HTr/Td/Vqrfsa	-	s	die das sterbende Tier	-
+38a:4.6	דְּכַיְיפָה	ד/כיף	ATr/Vqsfsa	-	p	dass sie gebeugt ist	-
+38a:4.9	כָּיְיפָה	כיף	AVqrfsa	-	p	sie beugt	-
+38a:5.9	גּוֹעָה	געה	HVqrfsa	-	p	sie brüllt	Vergleichsangabe aus Maʾagarim 6143 mit געי HVqrfsa.
+38a:5.30	גּוֹעָה	געה	HVqrfsa	-	q	„sie brüllt“	Vergleichsangabe aus Maʾagarim 6143 mit געי HVqrfsa.
+38a:5.31	אַגּוֹעָה	א/געה	HR/Vqrfsa	-	q	gegen „sie brüllt“	Vergleichsangabe aus Maʾagarim 6143 mit געי HVqrfsa.
+38a:6.1	גּוֹעָה	געה	HVqrfsa	-	q	„sie brüllt“	Vergleichsangabe aus Maʾagarim 6143 mit געי HVqrfsa.
+38a:6.2	אַגּוֹעָה	א/געה	HR/Vqrfsa	-	q	gegen „sie brüllt“	Vergleichsangabe aus Maʾagarim 6143 mit געי HVqrfsa.
+38a:6.9	דְּעָמֵי	ד/עמי	ATr/Vqrmsa	-	p	wo sie schwach wird	Von der Stimme des Tieres.
+38a:8.21	תֵּיחֵי	חיי	AVqi3fs	-	p	sie soll leben	-
+38a:11.46	זִינְּקָה	זנק	HVpp3fs	-	p	ihr Blut spritzte hervor	-
+38a:12.3	זִינּוּק	זינוק	HNcmsa	-	s	das Hervorspritzen	-
+38a:13.9	זִינְּקָה	זנק	HVpp3fs	-	p	ihr Blut spritzte hervor	-
+38a:14.12	אַבּוּבְרָם	אבוברם	ANp	-	N	Awuwram	-
+38a:14.17	אַבּוּבְרָם	אבוברם	ANp	-	N	Awuwram	-
+38a:15.2	אַהֵי	א/הי	AR/Pi	-	f	auf welche Aussage	-
+38b:2.6	דִּילִידְתֵּיהּ	ד/ילד	ATr/Vqp3fs/Sp3ms	-	p	dass sie ihn gebar	-
+38b:2.11	תֵּיחֵי	חיי	AVqi3fs	-	p	sie soll leben	-
+38b:2.16	יְלִידְתֵּיהּ	ילד	AVqp3fs/Sp3ms	-	p	sie gebar ihn	-
+38b:5.38	רִפְרֵף	רפרף	HVpp3ms	-	p	er flatterte	-
+38b:10.6	שַׁמְעִינֵיהּ	שמע	AVqp1cp/Sp3ms	-	p	wir hörten ihn	-
+38b:10.26	שַׁמְעִינֵיהּ	שמע	AVqp1cp/Sp3ms	-	p	wir hörten ihn	-
+38b:10.41	דְּשַׁמְעִינֵיהּ	ד/שמע	ATr/Vqp1cp/Sp3ms	-	p	dass wir ihn hörten	-
+38b:11.3	בִּדְשַׁמְעִינֵיהּ	ב/ד/שמע	AR/Tr/Vqp1cp/Sp3ms	-	b	wenn wir ihn hörten	-
+39a:7.12	דְּחוּץ	ד/חוץ	ATr/Ncmsa	-	o	dass den Fall außerhalb	-
+39b:4.11	שְׁמַעְנֵאּ	שמע	AVqp1cp	-	p	wir hörten	Ungewöhnliche Endung neben שמעיניה im vorherigen Abschnitt.
+39b:4.15	דִּשְׁמַעְנֵאּ	ד/שמע	ATr/Vqp1cp	-	p	dass wir hörten	-
+39b:16.18	לִידִי	ל/יד	HR/Ncfsc/Sp1cs	-	b	in meine Hand	-
+39b:16.20	אֶצְוַוח	צווח	AVqi1cs	-	p	soll ich Einspruch erheben	-
+39b:18.2	טַיָּיעֵי	טייעא	ANcmpa	-	s	Araber	-
+39b:18.4	לְצִיקוֹנְיָא	ל/ציקוניא	AR/Np	-	R	nach Zikonja	-
+39b:18.23	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihm	Das Suffix an קמי nimmt Rav Josef vorweg. Die Chullin-Liste nennt „vor ihn“.
+41a:4.39	הֵימֶנָּךְ	הימן	HR/Sp2ms	-	F	in deiner Macht	לא כל הימנך bestreitet die Befugnis.
+41b:5.31	יְחַקֶּה	חקה	HVpi3ms	-	p	er ahme nach	Vergleichsangabe aus Maʾagarim 11380 mit חקי HVpi3ms.
+41b:7.22	וּבְחֻקֹּתֵיהֶם	ו/ב/חוק	HC/R/Ncmpc/Sp3mp	-	b	und nach ihren Satzungen	-
+41b:11.9	וְנִידָּב	ו/נדב	HC/VNrmsa	-	p	und es wird freiwillig gestiftet	-
+41b:12.3	נִידָּב	נדב	HVNrmsa	-	p	es wird freiwillig gestiftet	-
+41b:12.4	וְנִידָּר	ו/נדר	HC/VNrmsa	-	p	und es wird gelobt	-
+41b:13.24	אַמּוּמָא	א/מומא	AR/Ncmsd	-	R	auf den Makel	-
+41b:15.21	אֲמוֹרֵי	מור	AVac	-	I	austauschen	-
+41b:15.22	אֲמַיר	מור	AVap3ms	-	p	er hat ausgetauscht	Mit תמורה auf den Tausch eines Opfertiers bezogen.
+41b:17.3	וְנִידָּב	ו/נדב	HC/VNrmsa	-	p	und es wird freiwillig gestiftet	-
+42a:11.5	בסג״ר	בסגר	HT	-	x	Merkhilfe בסג״ר	-
+42b:1.39	לִיכּוֹוֹת	ל/כוה	HR/VNc	-	I	gebrannt zu werden	Vergleichsangabe aus Maʾagarim 14316 mit כוי HVNc.
+42b:2.5	לִיכּוֹוֹת	ל/כוה	HR/VNc	-	I	gebrannt zu werden	-
+42b:3.3	בַּשִּׁדְרָה	ב/ה/שדרה	HR/Td/Ncfsa	-	b	an der Wirbelsäule	-
+42b:3.7	בַּשִּׁדְרָה	ב/ה/שדרה	HR/Td/Ncfsa	-	b	an der Wirbelsäule	-
+42b:4.1	הֶמְסֵס	המסס	HNcmsa	-	s	der Blättermagen	-
+42b:5.2	גְּלוּדָה	גלד	HVqsfsa	-	s	ein gehäutetes Tier	-
+42b:7.8	בּוּקָא	בוקא	ANcmsd	-	s	der Gelenkkopf	-
+42b:7.14	רָכִישׁ	רכיש	ANp	-	n	Rachisch	-
+42b:8.8	סִימָנִים	סימן	HNcmpa	-	s	Luft- und Speiseröhre	סימנים bezeichnet beide bei der Schlachtung betroffenen Röhren.
+42b:8.9	שֶׁנִּדַּלְדְּלוּ	ש/דלדל	HTr/VDp3cp	-	p	die sich gelockert haben	-
+42b:8.27	שֶׁנֶּחְבְּסָה	ש/חבס	HTr/VNp3fs	-	p	der eingedrückt wurde	-
+42b:9.1	נְקוּבֵי	נקוב	AAampa	-	s	durchlöcherte Organe	-
+43a:2.14	קְרוּעָה	קרע	HVqsfsa	-	s	ein Tier mit einem Riss	-
+43a:2.15	וּדְרוּסָה	ו/דרס	HC/Vqsfsa	-	s	und ein von einem Raubtier verletztes Tier	-
+43a:2.16	נְפוּלָה	נפל	HVqsfsa	-	s	ein gestürztes Tier	-
+43a:2.20	דְּרָכִישׁ	ד/רכיש	ATr/Np	-	g	Rachischs	-
+43a:3.8	בִּנְקוּבָה	ב/נקב	HR/Vqsfsa	-	b	beim Fall einer Durchlöcherung	-
+43a:6.19	מֵרָרָתִי״	מררה	HNcfsc/Sp1cs	-	o	meine Galle	-
+43a:6.33	יְפַלַּח	פלח	HVpi3ms	-	p	er spaltet	-
+43a:12.28	וּפָעְיָא	ו/פעי	AC/Vqrfsa	-	p	und sie schreit	-
+43a:12.36	דְּמִיהַנְדְּזִין	ד/הנדז	ATr/Virmpa	-	p	dass sie zur Deckung kommen	Gemeint sind die Öffnungen in den beiden Häuten. Der Verbalstamm ist unsicher.
+43a:12.62	כְּוָותָיךְ	כוות	AR/Sp2ms	-	Vergleich	wie du	-
+43b:2.33	קוּרְטֵי	קורטא	ANcmpc	-	o	Tropfen	-
+43b:9.30	חֵיוֵי	חיותא	ANcfpa	-	s	die Tiere	-
+43b:10.2	תּוּרְבַּץ	תורבץ	HNcmsc	-	Thema	der obere Teil	-
+43b:11.3	תּוּרְבַּץ	תורבץ	HNcmsc	-	y	der obere Teil	-
+43b:11.4	הַוֶּושֶׁט	ה/ושט	HTd/Ncmsa	-	g	der Speiseröhre	-
+43b:11.17	תּוּרְבַּץ	תורבץ	HNcmsc	-	y	der obere Teil	-
+43b:11.44	תּוּרְבַּץ	תורבץ	HNcmsc	-	y	der obere Teil	-
+43b:11.45	הַוֶּושֶׁט	ה/ושט	HTd/Ncmsa	-	g	der Speiseröhre	-
+43b:11.52	וְכָוֵיץ	ו/כוץ	HC/Vqrmsa	-	p	und er zieht sich zusammen	-
+43b:11.56	מַבְלַעְתָּא	מבלעתא	ANcfsd	-	y	der obere Schlund	-
+43b:11.64	מֵחִיטְּתָא	מן/חיטתא	AR/Ncfsd	-	Vergleich	als ein Weizenkorn	-
+43b:12.10	בְּתוּרְבַּץ	ב/תורבץ	HR/Ncmsc	-	R	im oberen Teil	-
+43b:12.13	בְּוֶושֶׁט	ב/ושט	HR/Ncmsa	-	R	in der Speiseröhre	-
+43b:12.18	חוּמְרֵי	חומרא	ANcmpa	-	o	die strengen Entscheidungen	-
+43b:12.22	וְטָרֵיפְנָא	ו/טרף	AC/Vqrmsa	1cs	p	und ich erkläre für untauglich	-
+43b:12.23	לֵיהּ	ל	AR/Sp3ms	-	o	ihn	Die Chullin-Liste nennt „ihm“.
+43b:13.1	חוּמְרֵי	חומרא	ANcmpa	-	o	die strengen Entscheidungen	-
+43b:15.5	מוֹתְבִינָא	יתב	AVarmsa	1cs	v	ich erhebe	-
+43b:15.8	סָנְאֵיהּ	שנא	AVqrmsc/Sp3ms	-	B	seinen Feind	Euphemistisch für Rawa selbst.
+44a:1.17	כְּקוּלֵּיהֶן	כ/קולא	HR/Ncfpc/Sp3fp	-	d	nach ihren Erleichterungen	-
+44a:1.18	וּכְחוּמְרֵיהֶן	ו/כ/חומרא	HC/R/Ncfpc/Sp3fp	-	d	und nach ihren Verschärfungen	-
+44a:1.22	כְּקוּלֵּיהֶן	כ/קולא	HR/Ncfpc/Sp3fp	-	d	nach ihren Erleichterungen	-
+44a:1.23	וּכְחוּמְרֵיהֶן	ו/כ/חומרא	HC/R/Ncfpc/Sp3fp	-	d	und nach ihren Verschärfungen	-
+44a:6.32	דְּתוּרְבַּץ	ד/תורבץ	HTr/Ncmsc	-	s	dass der obere Teil	-
+44a:6.33	הַוֶּושֶׁט	ה/ושט	HTd/Ncmsa	-	g	der Speiseröhre	-
+44a:10.6	תּוּרְבַּץ	תורבץ	HNcmsc	-	Thema	der obere Teil	-
+44a:13.9	אִיעֲקוֹרֵי	עקר	AVic	-	I	ausgerissen werden	-
+44a:13.11	דְּאִיגּוּם	ד/גמם	ATr/Vip3ms	-	p	dass er abgeschnitten wurde	-
+44a:13.12	אִיגּוֹמֵי	גמם	AVic	-	I	abgeschnitten werden	-
+44b:2.3	הַגַּרְגֶּרֶת	ה/גרגרת	HTd/Ncfsa	-	g	der Luftröhre	-
+44b:2.5	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Sache gelangt vor Rav. ל steht vor קמי. Die Chullin-Liste nennt „vor ihn“.
+44b:2.33	וְאַכְשְׁרַהּ	ו/כשר	AC/Vap3ms/Sp3fs	-	p	und er erklärte sie für tauglich	-
+44b:7.2	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	ותיפוק ליה nennt als weiteren Grund den Verdacht. Die Personenangabe ist ein Suffix an ל. Die Chullin-Liste nennt „ihm“.
+44b:7.26	הַכִּיעוּר	ה/כיעור	HTd/Ncmsa	-	B	dem Anstößigen	-
+44b:8.7	מַתְקְלָא	מתקלא	ANcmsd	-	s	das Gewicht	-
+44b:9.6	דְּאַשּׁוּמָא	ד/א/שומא	ATr/R/Ncfsd	-	d	das nach Schätzung	-
+44b:9.7	מִזְדְּבַן	זבן	AVPrmsa	-	p	wird verkauft	-
+44b:9.9	מַתְקְלָא	מתקלא	ANcmsd	-	s	das Gewicht	-
+44b:9.20	זַבִּנוּ	זבן	AVpv2mp	-	p	verkauft	-
+44b:12.23	דְּאֵיחֵי	ד/חיי	ATr/Vqi1cs	-	p	dass ich lebe	-
+44b:12.37	מַזְמְנִין	זמן	AVprmpa	-	p	sie laden ein	-
+44b:12.38	לֵיהּ	ל	AR/Sp3ms	-	o	ihn	Die Chullin-Liste nennt „ihm“.
+45a:1.3	דְּמִתְיַיקְּרוּ	ד/יקר	ATr/VPrmpa	-	p	dass sie sich geehrt fühlen	-
+45a:2.8	מִצְטָרְפִים	צרף	HVtrmpa	-	p	sie werden zusammengerechnet	-
+45a:3.15	מִצְטָרְפִים	צרף	HVtrmpa	-	p	sie werden zusammengerechnet	-
+45a:6.1	בְּעוֹפָא	ב/עופא	AR/Ncmsd	-	b	bei einem Vogel	-
+45a:11.1	תָּנֵא	תני	AVqp3ms	-	v	er lehrte	-
+45a:14.9	קְרָמָא	קרמא	ANcmsd	-	s	die Haut	-
+45a:14.29	דְּמִתְּנַח	ד/נוח	ATr/Virmsa	-	p	in dem ruht	-
+45a:14.31	מוֹחָא	מוחא	ANcmsd	-	s	das Gehirn	-
+45b:2.4	בְּעוֹפָא	ב/עופא	AR/Ncmsd	-	b	bei einem Vogel	-
+45b:4.5	הַסִּמְפּוֹנוֹת	ה/סמפון	HTd/Ncmpa	-	g	der Kanäle	-
+45b:4.9	סִמְפּוֹנוֹת	סמפון	HNcmpa	-	s	Kanäle	-
+45b:7.20	דְּכַבְדָּא	ד/כבדא	ATr/Ncfsd	-	g	der Leber	-
+45b:7.21	כְּכַבְדָּא	כ/כבדא	AR/Ncfsd	-	Vergleich	wie die Leber	-
+45b:8.7	כְּכַבְדָּא	כ/כבדא	AR/Ncfsd	-	Vergleich	wie die Leber	-
+45b:8.8	דְּכַבְדָּא	ד/כבדא	ATr/Ncfsd	-	g	der Leber	-
+45b:10.1	נשבר	שבר	HVNp3ms	-	p	er wurde gebrochen	Maskuline Variante neben נשברה.
+45b:14.4	נִיוְלִי	ניולי	ANp	-	n	Niwli	Schreibung ניולי nach Jastrow und Levy.
+45b:16.11	נִתְמָרֵךְ	מרך	HVDp3ms	-	p	es wurde flüssig	-
+45b:16.13	נִתְמַסְמֵס	מסמס	HVDp3ms	-	p	es wurde breiig	-
+45b:16.16	הַמְרָכָה	המרכה	HNcfsa	-	s	Verflüssigung	-
+45b:16.18	הֲמַסְמָסָה	המסמסה	HNcfsa	-	s	Auflösung zu Brei	-
+45b:16.19	הַמְרָכָה	המרכה	HNcfsa	-	s	Verflüssigung	-
+45b:16.23	מסמסה	מסמסה	HNcfsa	-	s	Auflösung zu Brei	Kürzere Lesart neben המסמסה.
+45b:16.24	הֲמַסְמָסָה	המסמסה	HNcfsa	-	s	Auflösung zu Brei	-
+45b:17.14	נִתְמַסְמֵס	מסמס	HVDp3ms	-	p	es wurde breiig	Vergleichsangabe aus Maʾagarim 18070 mit מסמס HVtp.
+45b:17.16	נִתְמַזְמֵז	מזמז	HVDp3ms	-	p	es wurde weich	Vergleichsangabe aus Maʾagarim 17019 mit מזמז HVtp3ms.
+45b:17.25	שֶׁנִּתְמַזְמֵז	ש/מזמז	HTr/VDp3ms	-	p	dessen Hirn weich wurde	Vergleichsangabe aus Maʾagarim 17019 mit ש/מזמז HTr/Vtp3ms.
+45b:17.26	מוֹחָה	מוח	HNcmsc/Sp3fs	-	s	ihr Gehirn	-
+45b:17.29	נִתְמַסְמֵס	מסמס	HVDp3ms	-	p	es wurde breiig	-
+45b:18.11	דְּטַרְיֵיהּ	ד/טרי	ATr/Vqp3ms/Sp3ms	-	p	der ihn schlug	Bezogen auf den Kopf.
+45b:18.14	נִתְמַזְמֵז	מזמז	HVDp3ms	-	p	es wurde weich	Vergleichsangabe aus Maʾagarim 17019 mit מזמז HVtp3ms.
+45b:18.15	מוֹחֵיהּ	מוחא	ANcmsc/Sp3ms	-	s	sein Gehirn	Vergleichsangabe aus Maʾagarim 16819 mit מוחא HNcmsa.
+45b:20.12	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Vor der Reise spricht er bei Rabbi Jehuda vor. ל gibt die Richtung an. Die Chullin-Liste nennt „vor ihn“.
+45b:20.17	לַיחְוֵי	חוי	AVai3ms	-	p	er möge zeigen	-
+45b:20.46	בְּלִיטָן	בלט	AVqsfpa	-	p	sie treten hervor	-
+46a:5.1	בְּעוֹפָא	ב/עופא	AR/Ncmsd	-	b	bei einem Vogel	-
+46a:6.10	עוֹפָא	עופא	ANcmsd	-	o	einen Vogel	-
+46a:9.15	עָרוֹקָאֵי	ערוקא	ANcmpa	-	t	ihr Flüchtlinge	-
+46a:11.7	נִדַּלְדְּלָה	דלדל	HVDp3fs	-	p	sie löste sich	Vergleichsangabe aus Maʾagarim 7124 mit דלדל HVtp.
+46a:11.8	כָּבֵד	כבד	HNcfsa	-	s	die Leber	Das Verb נדלדלה steht im Femininum.
+46a:11.9	וּמְעוֹרָה	ו/ערה	HC/VPrfsa	-	p	und sie hängt zusammen	-
+46a:11.10	בְּטַרְפְּשֶׁיהָ	ב/טרפש	HR/Ncmsc/Sp3fs	-	b	an ihrem Zwerchfell	-
+46a:12.8	קְרָמָא	קרמא	ANcmsd	-	s	die Haut	-
+46a:12.12	קְרָמָא	קרמא	ANcmsd	-	s	die Haut	-
+46a:13.15	דְּאִגְּלִיד	ד/גלד	ATr/Vip3ms	-	p	die sich gehäutet hat	-
+46b:2.35	מְבַצְבְּצָא	בצבץ	AVprfsa	-	p	sie wirft Bläschen	-
+46b:2.48	פָּשׁוֹרֵי	פשור	AAampa	-	a	lauwarm	-
+46b:3.3	דְּכָוְוצִי	ד/כוץ	ATr/Vqrmpa	-	p	weil sie zusammenziehen	-
+46b:3.6	דִּמְטָרְשִׁי	ד/טרש	ATr/Vprmpa	-	p	weil sie verhärten	-
+46b:3.9	בְּפָשׁוֹרֵי	ב/פשור	AR/Aampa	-	b	in lauwarmem Wasser	-
+46b:3.13	מְבַצְבְּצָא	בצבץ	AVprfsa	-	p	sie wirft Bläschen	-
+46b:4.1	אֲהִינֵי	אהינא	ANcmpa	-	x	Datteln	Stichwort der Merkhilfe.
+46b:4.2	סוּמָּקָא	סומקא	ANcmsd	-	x	Röte	Eintrag in der Merkhilfe. Die Chullin-Liste nennt „rot“.
+46b:4.3	דִּיבַשׁ	ד/יבש	ATr/Vqp3ms	-	x	der trocknete	Stichwort der Merkhilfe.
+46b:5.6	דְּאִיגְּלִיד	ד/גלד	ATr/Vip3ms	-	p	die sich gehäutet hat	-
+46b:8.14	שֶׁתִּפָּרֵךְ	ש/פרך	HTr/VNi3fs	-	p	dass sie zerbröckelt	-
+46b:8.15	בְּצִפּוֹרֶן	ב/צפרן	HR/Ncfsa	-	b	mit dem Fingernagel	Die Chullin-Liste nennt „Nagel“.
+46b:10.32	חֶזְוָותָא	חזותא	ANcfpa	-	s	Flecken unterschiedlicher Farbe	-
+46b:10.33	חֶזְוָותָא	חזותא	ANcfpa	-	s	Flecken unterschiedlicher Farbe	-
+46b:11.7	בְּבוּעֵי	ב/בועא	AR/Ncfpa	-	b	bei Blasen	Vergleichsangabe aus Maʾagarim 3724 mit ב/בועא HR/Ncmsa.
+46b:12.6	דִּסְרִיכָן	ד/סרך	ATr/Vqsfpa	-	a	die zusammenhaften	-
+47a:1.5	בּוּעֵי	בועא	ANcfpa	-	s	Blasen	-
+47a:1.6	דִּסְמִיכָן	ד/סמך	ATr/Vqsfpa	-	a	die aneinandergrenzen	-
+47a:1.10	בְּדִיקוּתָא	בדיקותא	ANcfsd	-	s	eine Prüfung	-
+47a:1.16	וּבָזְעִינַן	ו/בזע	AC/Vqrmpa	1cp	p	und wir öffnen	-
+47a:2.14	מִשְּׂמָאלָא	מן/שמאלא	AR/Ncmsd	-	R	links	-
+47a:3.18	אַכְשְׁרַהּ	כשר	AVap3ms/Sp3fs	-	p	er erklärte sie für tauglich	-
+47a:3.23	עַיְּילַהּ	עלל	AVpv2ms/Sp3fs	-	p	bring sie hinein	-
+47a:3.37	בִּיתֶרֶת	ב/יתרת	HR/Ncfsa	-	b	beim zusätzlichen Lungenlappen	-
+47a:5.5	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Fall gelangt vor Rav Aschi. Das Suffix an קמי nimmt ihn vorweg. Die Chullin-Liste nennt „vor ihn“.
+47a:5.11	לְמִיטְרְפַהּ	ל/טרף	AR/Vqc/Sp3fs	-	I	sie für untauglich zu erklären	-
+47a:5.21	חֵיוֵי	חיותא	ANcfpa	-	s	die Tiere	-
+47a:5.29	עֵינוּנִיתָא	עינוניתא	ANcfsd	-	y	Läppchen	עינוניתא דוורדא ist nach Levy das rosenfarbene Lungenläppchen.
+47b:1.4	כְּטַרְפָּא	כ/טרפא	AR/Ncmsd	-	Vergleich	wie ein Blatt	-
+47b:2.16	דִּנְפִיחָה	ד/נפח	ATr/Vqsfsa	-	a	die aufgebläht ist	-
+47b:2.19	דִּפְחִיזָא	ד/פחז	ATr/Vqsfsa	-	a	die aufgedunsen ist	Die Abgrenzung von נפיחה ist unsicher.
+47b:2.25	חִיתּוּכָא	חיתוכא	ANcmsd	-	s	die Unterteilung	-
+47b:3.3	כְּכוּחְלָא	כ/כוחלא	AR/Ncmsd	-	Vergleich	wie Augenschminke	-
+47b:6.4	כְּכַבְדָּא	כ/כבדא	AR/Ncfsd	-	Vergleich	wie die Leber	-
+47b:8.12	מוּגְלָא	מוגלא	ANcfsd	-	s	Eiter	-
+47b:8.15	מוּגְלָא	מוגלא	ANcfsd	-	B	Eiter	-
+47b:8.26	מְבַצְבְּצָא	בצבץ	AVprfsa	-	p	sie wirft Bläschen	-
+47b:9.21	מַנְּחִינַן	נוח	AVarmpa	1cp	p	wir legen	-
+47b:9.29	מְבַצְבְּצָא	בצבץ	AVprfsa	-	p	sie wirft Bläschen	-
+47b:9.41	פָּשׁוֹרֵי	פשור	AAampa	-	a	lauwarm	-
+47b:10.3	דְּכָוְוצִי	ד/כוץ	ATr/Vqrmpa	-	p	weil sie zusammenziehen	-
+47b:10.6	דִּמְטָרְשִׁי	ד/טרש	ATr/Vprmpa	-	p	weil sie verhärten	-
+47b:10.10	בְּפָשׁוֹרֵי	ב/פשור	AR/Aampa	-	b	in lauwarmem Wasser	-
+47b:10.12	מְבַצְבְּצָא	בצבץ	AVprfsa	-	p	sie wirft Bläschen	-
+47b:13.16	הַסִּמְפּוֹנוֹת	ה/סמפון	HTd/Ncmpa	-	g	der Kanäle	-
+47b:14.16	וְאַכְשְׁרַהּ	ו/כשר	AC/Vap3ms/Sp3fs	-	p	und er erklärte sie für tauglich	-
+47b:15.5	סִמְפּוֹנוֹת	סמפון	HNcmpa	-	s	Bronchien	Vergleichsangabe aus Maʾagarim 22185 mit סמפון HNcfpa.
+48a:1.1	שַׁלְפּוּחִית	שלפוחית	HNcfsa	-	s	die Blase	-
+48a:1.4	הִתְלִיעַ	תלע	HVhp3ms	-	p	wurde wurmstichig	-
+48a:1.5	כָּבֵד	כבד	HNcmsa	-	s	die Leber	Hier mit dem männlichen Verb התליע.
+48a:1.6	שֶׁלָּהּ	של	HR/Sp3fs	-	a	ihr	Das Possessivsuffix verweist auf das Tier, dessen Leber betroffen ist.
+48a:3.14	וּמְפָרְקִינַן	ו/פרק	AC/Vprmpa	1cp	p	und wir lösen ab	-
+48a:4.8	בְּפָשׁוֹרֵי	ב/פשור	AR/Aampa	-	b	in lauwarmem Wasser	-
+48a:4.40	דִּסְרִיכָן	ד/סרך	ATr/Vqsfpa	-	a	die zusammenhaften	-
+48a:4.41	לַהֲדָדֵי	ל/הדדי	AR/D	-	b	aneinander	-
+48a:4.44	בְּדִיקוּתָא	בדיקותא	ANcfsd	-	s	eine Prüfung	-
+48a:4.53	בְּפָשׁוֹרֵי	ב/פשור	AR/Aampa	-	b	in lauwarmem Wasser	-
+48a:7.4	חִיתּוּכֵי	חיתוכא	ANcmpa	-	y	die Einschnitte	-
+48a:7.5	דְּאוּנֵּי	ד/אונא	ATr/Ncfpa	-	g	der Lungenlappen	Die Chullin-Liste nennt „Stränge“.
+48a:8.18	דִּסְבִיךְ	ד/סבך	ATr/Vqsmsa	-	p	dass es verwachsen ist	-
+48a:8.27	סְבִיךְ	סבך	AVqsmsa	-	p	es ist verwachsen	-
+48a:8.37	סְבִיךְ	סבך	AVqsmsa	-	p	es ist verwachsen	-
+48a:14.22	מִזְדַּנְּזִין	זנז	HVtrmpa	-	p	sie äußern Bedenken	Nach Levy zu זדנן. Die genaue Wurzel ist unsicher.
+48a:14.28	מוּגְלָא	מוגלא	ANcfsd	-	e	Eiter	-
+48a:15.15	צִמְחֵי	צמחא	ANcmpa	-	s	Geschwüre	-
+48a:15.16	צִמְחֵי	צמחא	ANcmpa	-	s	Geschwüre	-
+48a:15.30	אַקְּפַן	נקף	AVarmsa	1cs	p	ich lasse anschreiben	Das fehlende Geld legt Kauf auf Kredit nahe. Die Form bleibt unsicher.
+48a:16.5	מְסַגֵּינַן	סגי	AVprmpa	1cp	p	wir gingen	-
+48b:2.13	טִינָּרֵי	טינרא	ANcmpa	-	s	harte Knoten	-
+48b:2.14	טִינָּרֵי	טינרא	ANcmpa	-	s	harte Knoten	-
+48b:4.28	סִמְפּוֹנָא	סמפונא	ANcmsd	-	o	einen Bronchialgang	-
+48b:5.4	בְּחִיתּוּכָא	ב/חיתוכא	AR/Ncmsd	-	R	im Einschnitt	-
+48b:5.6	אַיְיתוּהָ	אתי	AVap3mp/Sp3fs	-	p	sie brachten sie	-
+48b:7.29	מִינַּקְבָה	נקב	AVirfsa	-	p	sie ist durchlöchert	-
+48b:8.6	מִינַּקְבָה	נקב	AVirfsa	-	p	sie ist durchlöchert	-
+48b:8.12	סִמְפּוֹנָא	סמפונא	ANcmsd	-	s	der Bronchialgang	-
+48b:9.5	הֲדוֹרָא	הדורא	ANcmsd	-	s	die Darmschlinge	-
+48b:10.4	בְּסִמְפּוֹנָא	ב/סמפונא	AR/Ncmsd	-	R	im Bronchialgang	-
+48b:10.8	לְקַמֵּיה	ל/קם	AR/Ncmsc/Sp3ms	-	R	vor ihn	-
+48b:10.10	טָרוֹפָאֵי	טרופאה	ANcmpa	-	a	die auf Untauglichkeit entschieden	-
+48b:10.29	דִּבְסִמְפּוֹנָא	ד/ב/סמפונא	ATr/R/Ncmsd	-	R	dass im Bronchialgang	Vergleichsangabe aus Maʾagarim 22185 mit סִמְפּוֹן.
+48b:10.33	סִמְפּוֹנָא	סמפונא	ANcmsd	-	o	den Bronchialgang	-
+48b:11.5	דְּכַבְדָּא	ד/כבדא	ATr/Ncfsd	-	g	der Leber	-
+48b:11.11	לְמִיטְרְפַהּ	ל/טרף	AR/Vqc/Sp3fs	-	I	sie für untauglich zu erklären	-
+48b:11.38	סִמְפּוֹנָא	סמפונא	ANcmsd	-	o	einen Gang	-
+48b:12.3	בְּאַלִּימְתָּא	ב/אלים	AR/Aafsd	-	b	bei einer dicken Nadel	-
+48b:12.5	קַטִּינְתָּא	קטין	AAafsd	-	Thema	eine dünne Nadel	-
+49a:3.4	בְּסִמְפּוֹנָא	ב/סמפונא	AR/Ncmsd	-	R	im Gang	-
+49a:3.6	דְּכַבְדָּא	ד/כבדא	ATr/Ncfsd	-	g	der Leber	-
+49a:3.25	דְּטָרוֹפָאֵי	ד/טרופאה	ATr/Ncmpa	-	g	der auf Untauglichkeit Entscheidenden	-
+49a:4.1	הָהִיא	ההיא	APdxfs	-	h	jener	Bezieht sich auf den Kern in der Gallenblase.
+49a:4.2	קְשִׁיתָא	קשיתא	ANcfsd	-	s	ein Dattelkern	-
+49a:4.16	סִימְפּוֹנָא	סמפונא	ANcmsd	-	o	einen Gang	-
+49a:4.25	מִירְבָּל	רבל	AVqc	-	I	schütteln	-
+49a:4.27	דְּרָבֵיל	ד/רבל	ATr/Vqrmsa	-	p	dass er schüttelt	-
+49a:4.34	מִיבְזָע	בזע	AVqc	-	I	durchbohren	-
+49a:4.35	בָּזַע	בזע	AVqp3ms	-	p	er durchbohrte	-
+49a:7.1	אִינַּקְבָה	נקב	AVip3fs	-	p	sie wurde durchlöchert	-
+49a:8.9	כַּלֵּי	כלה	ANcfpc	-	g	der Lehrversammlungen	-
+49a:10.1	מוּרְנָא	מורנא	ANcmsd	-	Thema	ein Wurm	-
+49a:12.25	עַרְבָאָה	ערבאה	AAgmsd	-	N	der Araber	-
+49a:13.32	אִיקַּלְעִינַן	קלע	AVip1cp	-	p	wir gelangten	-
+49a:18.13	מִ״וַאֲבָרְכָה	מן/ו/ברך	HR/C/Vpi1cs	-	q	aus „und ich will segnen“	-
+49a:18.14	מְבָרְכֶיךָ״	ברך	HVprmpc/Sp2ms	-	o	die dich segnen	-
+49b:2.29	תּוֹתָב	תותב	HNcmsa	-	y	eine zusammenhängende Schicht	Nach Jastrow zu תותב ist das Fett flächig ausgebreitet.
+49b:2.34	תּוֹתָב	תותב	HNcmsa	-	y	eine zusammenhängende Schicht	Nach Jastrow zu תותב ist das Fett flächig ausgebreitet.
+49b:3.8	הַצָּעָה	הצעה	HNcfsa	-	s	der Wortlaut	-
+49b:9.2	נֶקֶב	נקב	HNcmsa	-	s	Loch	-
+49b:9.3	דְּסַתְמֵהּ	ד/סתם	ATr/Vqp3ms/Sp3ms	-	p	das er verschlossen hat	-
+49b:9.7	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rava erhält den Fall der verschlossenen Öffnung zur Entscheidung. ל bezeichnet die Richtung. Die Chullin-Liste nennt „vor ihn“.
+49b:10.1	מִנְיוֹמִין	מניומין	ANp	-	n	Minjomin	-
+49b:10.2	כַּנְדּוּקָא	כנדוקא	ANp	-	N	Kandoka	Nach Jastrow Beiname, laut Levy Krugverkäufer.
+49b:10.5	בֻּסְתְּקָא	בוסתקא	ANcmsd	-	s	ein Krug	-
+49b:10.8	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frage zum Honig wird Rava vorgelegt. Das Suffix an קמי nimmt ihn vorweg. Die Chullin-Liste nennt „vor ihn“.
+49b:13.13	דְּכַרְכְּשָׁא	ד/כרכשא	ATr/Ncmsd	-	g	des Dickdarms	-
+49b:13.16	טַרְפְּשָׁא	טרפשא	ANcmsd	-	s	die Hülle	Mit דליבא der Herzbeutel.
+49b:14.40	יָפֶה	יפה	HAamsa	-	y	stärker ist	Der Merkspruch vergleicht die Kraft des Sohnes mit der des Vaters. Die Punktierung יָפֶה spricht für ein Adjektiv.
+50a:1.1	וּלְדִידַן	ו/ל/דיד	AC/R/Pp1cp	-	b	und für uns	-
+50a:2.1	דְּאַקַּשְׁתָּא	ד/א/קשתא	ATr/R/Ncfsd	-	a	das am Bogen liegt	-
+50a:3.11	דְּאַקַּשְׁתָּא	ד/א/קשתא	ATr/R/Ncfsd	-	a	das am Bogen liegt	-
+50a:5.22	גּוֹם	גמם	AVqv2ms	-	p	schäle ab	-
+50a:14.5	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Eingeweide werden Rava vorgelegt. ל steht vor קמי. Die Chullin-Liste nennt „vor ihn“.
+50a:14.7	אַקְּפִינְהוּ	נקף	AVap3ms/Sp3mp	-	p	er verglich sie	-
+50a:14.26	מַשְׁמִשׁוּ	משמש	HVpp3cp	-	p	sie betasteten	-
+50a:17.3	חַלְחוֹלֶת	חלחולת	HNcfsa	-	s	der Mastdarm	-
+50a:17.7	וִירֵיכַיִם	ו/ירך	HC/Ncfda	-	s	und die Schenkel	-
+50b:1.1	בּוּקֵי	בוקא	ANcmpa	-	F	leere Worte	Mit סריקי als Zurückweisung einer Behauptung.
+50b:1.22	בַּטְדָּא	בטרא	ANcmsd	-	g	eines Handgriffs	Variante בטדא nach Jastrow zu בטרא. Die Größe des Maßes ist unsicher.
+50b:2.13	טַבָּחַיָּא	טבחא	ANcmpd	-	g	der Schlachter	-
+50b:2.25	סַנְיָא	סניא	ANcmsd	-	y	der Blinddarm	סניא דיבי bezeichnet einen Darmabschnitt. Die wörtliche Deutung ist umstritten.
+50b:2.26	דֵּיבֵי	דיבא	ANcmpa	-	F	der Wölfe	Eine Deutung von סניא דיבי lautet „den Wölfen verhasst“.
+50b:2.33	סַנְיָא	סניא	ANcmsd	-	y	der Blinddarm	סניא דיבי bezeichnet einen Darmabschnitt. Die wörtliche Deutung ist umstritten.
+50b:2.34	דֵּיבֵי	דיבא	ANcmpa	-	F	der Wölfe	Eine Deutung von סניא דיבי lautet „den Wölfen verhasst“.
+50b:2.38	אִיסְתּוּמְכָא	איסתומכא	ANcmsd	-	y	der dicke Abschnitt	Nach Jastrow zu אסתומכא wohl der dicke Teil des Pansens.
+50b:5.28	מַפְרַעְתָּה	מפרעתא	ANcfsd	-	y	die freigelegte Stelle	-
+50b:5.30	מַפְרַעְתָּה	מפרעתא	ANcfsd	-	y	die freigelegte Stelle	-
+50b:6.19	שָׁיְיכָן	שייך	AAafpa	-	p	sie gehören dazu	-
+50b:10.10	תִּמָּתַח	מתח	HVNi3fs	-	p	sie gedehnt wird	-
+50b:10.38	דְּעָיְילָן	ד/עלל	ATr/Vqrfpa	-	p	dass hineingehen	-
+50b:10.41	בְּצִיפָּא	ב/ציפא	AR/Ncmsd	-	d	mit der Hülle	-
+50b:11.1	הֶמְסֵס	המסס	HNcmsa	-	s	der Blättermagen	-
+51a:2.1	הִגְלִיד	גלד	HVhp3ms	-	p	er vernarbte	-
+51a:2.10	הִגְלִיד	גלד	HVhp3ms	-	p	er vernarbte	-
+51a:3.4	נְקוּבֵי	נקב	ANcmpa	-	B	Durchlöcherungen	-
+51a:3.26	מִיסְרָךְ	סרך	AVqc	-	I	haften	-
+51a:4.42	נֵיחוֹת	נחת	AVqi3ms	-	p	er möge herabsteigen	-
+51a:5.45	טְרָא	טרא	ANcmsa	-	s	Mühe	Unsichere Variante zu טרח טריח nach Jastrow.
+51a:5.46	טַרְיֵיהּ	טרי	AVqp3ms/Sp3ms	-	p	er hat ihn bemüht	Die Verbindung טרא טרייה ist textlich unsicher.
+51a:5.51	הֶמְסֵס	המסס	HNcmsa	-	s	der Blättermagen	-
+51a:6.16	רִיסּוּקֵי	ריסוק	HNcmpc	-	B	Quetschungen	Vergleichsangabe aus Maʾagarim 310043 mit רסוק HNcmsa.
+51a:7.9	דְּגַר	דגר	AVqp3ms	-	p	es sprang	-
+51a:7.14	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rav Aschi ist Ziel des Bringens. Das Suffix an קמי nimmt den Namen vorweg. Die Chullin-Liste nennt „vor ihn“.
+51a:7.32	רִיסּוּקֵי	ריסוק	HNcmpc	-	B	Quetschungen	Vergleichsangabe aus Maʾagarim 310043 mit רסוק HNcmsa.
+51a:7.51	אָמֵדה	אמד	HVqp3fs	-	p	es schätzte ein	-
+51a:7.52	נַפְשֵׁהּ	נפש	ANcfsc/Sp3ms	-	o	seine eigene Kraft	-
+51a:8.8	אָמֵדה	אמד	HVqp3fs	-	p	es schätzte ein	-
+51a:8.9	נַפְשֵׁהּ	נפש	ANcfsc/Sp3ms	-	o	seine eigene Kraft	-
+51a:9.2	אִימַּרְתָּא	אימרתא	ANcfsd	-	s	ein weibliches Lamm	-
+51a:9.8	שָׁדְרָן	שדר	AVqrfpa	-	p	sie schleiften	Jastrow zu שדר liest שגרן. Subjekt sind die Hinterbeine.
+51a:9.9	כַּרְעַיהּ	כרע	ANcfpc/Sp3fs	-	s	ihre Beine	-
+51a:9.15	שִׁיגְרוֹנָא	שגרונא	ANcmsd	-	s	ein Hüftleiden	-
+51a:9.16	נַקְטַיהּ	נקט	AVqp3ms/Sp3ms	-	p	es hat ihn erfasst	-
+51a:9.32	שִׁגְרוֹנָא	שגרונא	ANcmsd	-	s	ein Hüftleiden	-
+51a:10.12	רִיסּוּקֵי	ריסוק	HNcmpc	-	B	Quetschungen	Vergleichsangabe aus Maʾagarim 310043 mit רסוק HNcmsa.
+51a:10.17	דְּמִידְּווּ	ד/דוי	ATr/Vqrmpa	-	p	obwohl sie Schmerzen haben	-
+51a:11.3	מְנַשֵּׁי	מנשה	ANp	-	n	Menasche	-
+51a:11.11	רִיסּוּק	ריסוק	HNcmsc	-	B	Quetschung	-
+51a:11.18	אַמׇּתְנַיְיהוּ	א/מתן	AR/Ncmdc/Sp3mp	-	R	auf ihre Lenden	-
+51a:11.23	דְּלִירְהֲטוּ	ד/רהט	ATr/Vqi3mp	-	p	damit sie laufen	-
+51a:12.12	זְנָבָהּ	זנב	HNcmsc/Sp3fs	-	B	ihren Schwanz	-
+51a:12.14	זְנָבָהּ	זנב	HNcmsc/Sp3fs	-	B	ihren Schwanz	-
+51a:12.26	רִיסּוּקֵי	ריסוק	HNcmpc	-	B	Quetschungen	-
+51a:12.29	שְׁלֵים	שלם	AVqp3ms	-	p	er endete	-
+51a:12.31	אַפַּלְגֵי	א/פלגא	AR/Ncmsc	-	R	in der Mitte	-
+51a:12.41	אַפַּסְקִית	א/פסקית	AR/D	-	d	quer	Nach Jastrow zu פסקית adverbial.
+51a:13.9	רִיסּוּקֵי	ריסוק	HNcmpc	-	B	Quetschungen	-
+51b:1.9	רִיסּוּקֵי	ריסוק	HNcmpc	-	B	Quetschungen	-
+51b:6.9	רִיסּוּקֵי	ריסוק	HNcmpc	-	B	Quetschungen	-
+51b:7.5	קָל	קל	ANcmsc	-	s	der Laut	קל גניחותיה meint den Laut seines Stöhnens.
+51b:7.6	גְּנִיחוֹתֵיהּ	גניחה	HNcfpc/Sp3ms	-	g	seiner Seufzer	-
+51b:9.27	נִנְעֲרָה	נער	HVNp3fs	-	p	sie raffte sich auf	Vergleichsangabe aus Maʾagarim 20601 mit נער HVNp.
+51b:11.7	נְפוּלָה	נפל	HVqsfsa	-	Thema	ein gestürztes Tier	-
+51b:13.7	שֶׁנֶּחְבַּט	ש/חבט	HTr/VNp3ms	-	p	der aufprallte	-
+51b:13.12	שֶׁשָּׁט	ש/שוט	HTr/Vqp3ms	-	p	dass er schwamm	Vergleichsangabe aus Maʾagarim 32229 mit שוט HVqp3ms.
+51b:13.26	דְּאַשְׁפִּלוּ	ד/שפל	ATr/Vap3mp	-	p	die hinabtrugen	-
+51b:14.2	מְתִיחַ	מתח	AVqsmsa	-	p	es ist gespannt	-
+51b:14.5	מְתִיחַ	מתח	AVqsmsa	-	p	es ist gespannt	-
+51b:14.9	וּמְעוּפָּף	ו/עיף	AC/VPrmsa	-	p	und mehrfach gefaltet	Nach Jastrow zu עיף auf das Gewand bezogen. Die Schreibung lässt auch an Fliegen denken.
+51b:14.12	אִיזְלָא	איזלא	ANcfsd	-	Thema	ein Netz	-
+51b:15.3	בְּטוּנֵי	בטונא	ANcmpa	-	y	Bündel	Das ב gehört nach Jastrow zu בטונא zum Wortstamm.
+51b:15.29	דַּקְתָּא	דקתא	ANcfsd	-	Thema	Werg	-
+51b:15.31	דַּקְדַּקְתָּא	דקדקתא	ANcfsd	-	Thema	feines Werg	-
+51b:16.1	נַבְרָא	נברא	ANcmsd	-	Thema	trockene Rinde	-
+51b:16.3	תִּימַחְתָא	תימחתא	ANcfsd	-	Thema	Baststreifen	Nach Levy zu תמחא.
+52a:1.13	בִּזְגָּא	בזגא	ANcmsd	-	y	ein Bündel	-
+52a:1.17	בִּזְגָּא	בזגא	ANcmsd	-	y	ein Bündel	-
+52a:2.3	דְּמִינַיְיהוּ	ד/מין	ATr/Ncmsc/Sp3mp	-	a	was zu ihrer Art gehört	-
+52a:2.7	דְּמִינַיְיהוּ	ד/מין	ATr/Ncmsc/Sp3mp	-	a	was zu ihrer Art gehört	-
+52a:2.15	רִיסּוּקֵי	ריסוק	HNcmpc	-	B	Quetschungen	-
+52a:2.19	רוּבְּיָא	רוביא	ANcmsd	-	B	Bockshornklee	Die Pflanzenbestimmung ist unsicher.
+52a:2.24	רִיסּוּק	ריסוק	HNcmsc	-	B	Quetschung	-
+52a:2.26	חִפְצֵי	חפצא	ANcmpa	-	Thema	eine Erbsensorte	Nach Jastrow zu חפצא. Auch Galläpfel sind vorgeschlagen.
+52a:2.30	רִיסּוּק	ריסוק	HNcmsc	-	B	Quetschung	-
+52a:2.36	דְּמַשְׁרֵיק	ד/שרק	ATr/Varmsa	-	p	das wegrutscht	-
+52a:2.40	רִיסּוּק	ריסוק	HNcmsc	-	B	Quetschung	-
+52a:2.43	מַשְׁרֵיק	שרק	AVarmsa	-	p	es rutscht weg	-
+52a:2.47	רִיסּוּק	ריסוק	HNcmsc	-	B	Quetschung	-
+52a:3.1	דָּבוֹק	דבק	HVqsmsa	-	Thema	ein am Leim haftender Vogel	-
+52a:3.30	אַעִיקְבֵי	א/עקב	AR/Ncmpc	-	R	auf den Ansätzen	-
+52a:13.14	חד	חד	AAcmsa	-	s	einer	Variante neben חדא.
+52a:14.7	וַאֲסִיתָא	ו/אסיתא	AC/Ncfsd	-	s	und ein Mörser	-
+52a:20.15	שֶׁנֶּחְבְּסָה	ש/חבס	HTr/VNp3fs	-	p	der eingedrückt wurde	-
+52b:1.3	בְּשִׁדְרָה	ב/שדרה	HR/Ncfsa	-	b	an der Wirbelsäule	-
+52b:3.15	כַּפְלֵי	כפלא	ANcmpa	-	g	der Flanken	-
+52b:5.2	שֶׁנֶּחְבְּסָה	ש/חבס	HTr/VNp3fs	-	p	der eingedrückt wurde	-
+52b:5.11	הֶיקֵּיפָהּ	היקף	HNcmsc/Sp3fs	-	g	ihres Umfangs	-
+52b:7.25	וְאֵי	ו/אי	HC/Ti	-	f	und welche	-
+52b:13.9	וּנְמִיָּיה	ו/נמייה	HC/Ncfsa	-	g	und eines Mungos	Vergleichsangabe aus Maʾagarim 20391 mit נְמִיָּה.
+52b:13.18	נֵץ	נץ	HNcmsa	-	g	eines Habichts	Die Chullin-Liste nennt „Habicht“.
+52b:13.19	וּנְמִיָּיה	ו/נמייה	HC/Ncfsa	-	g	und eines Mungos	Vergleichsangabe aus Maʾagarim 20391 mit נְמִיָּה.
+52b:16.8	תרנגולת	תרנגולת	HNcfsa	-	s	eine Henne	Hebräische Variante neben תרנגולתא.
+52b:16.17	וְעָל	ו/עלל	AC/Vqp3ms	-	p	und er ging hinein	-
+52b:16.19	וְאִיתְּחִיד	ו/אחד	AC/Vip3ms	-	p	und sie schloss sich	-
+52b:16.24	בְּסִיחוּפֵיהּ	ב/סיחופא	AR/Ncmsc/Sp3ms	-	d	mit seinem Anprall	Vgl. Levy zu סיחופא.
+52b:16.28	קוּרְטֵי	קורטא	ANcmpc	-	o	Tropfen	-
+52b:17.1	הַצָּלַת	הצלה	HNcfsc	-	s	die Rettung	-
+52b:17.2	עַצְמָהּ	עצם	HNcbsc/Sp3fs	-	g	ihrer selbst	-
+52b:17.4	כְּהַצָּלַת	כ/הצלה	HR/Ncfsc	-	Vergleich	wie die Rettung	-
+52b:19.8	תרנגולת	תרנגולת	HNcfsa	-	s	eine Henne	Hebräische Variante neben תרנגולתא.
+52b:19.19	וְאִיתְּחִיד	ו/אחד	AC/Vip3ms	-	p	und sie schloss sich	-
+52b:19.24	בְּסִיחוּפֵיהּ	ב/סיחופא	AR/Ncmsc/Sp3ms	-	d	mit seinem Anprall	Vgl. Levy zu סיחופא.
+52b:19.28	קוּרְטֵי	קורטא	ANcmpc	-	o	Tropfen	-
+52b:19.30	הַצָּלַת	הצלה	HNcfsc	-	s	die Rettung	-
+52b:19.31	עַצְמָהּ	עצם	HNcbsc/Sp3fs	-	g	ihrer selbst	-
+52b:19.33	כְּהַצָּלַת	כ/הצלה	HR/Ncfsc	-	Vergleich	wie die Rettung	-
+53a:1.11	לְחוּלְדָּה	ל/חולדה	HR/Ncfsa	-	b	beim Wiesel	Vergleichsangabe aus Maʾagarim 10517 mit חלדה HNcfsa.
+53a:1.16	לְחוּלְדָּה	ל/חולדה	HR/Ncfsa	-	b	beim Wiesel	-
+53a:1.20	לְחוּלְדָּה	ל/חולדה	HR/Ncfsa	-	b	beim Wiesel	-
+53a:2.15	לְחוּלְדָּה	ל/חולדה	HR/Ncfsa	-	b	beim Wiesel	-
+53a:3.7	לְחוּלְדָּה	ל/חולדה	HR/Ncfsa	-	b	beim Wiesel	-
+53a:3.26	לְחוּלְדָּה	ל/חולדה	HR/Ncfsa	-	b	beim Wiesel	-
+53a:5.9	בְּדִכְוָותֵיהּ	ב/ד/כוות	AR/Tr/R/Sp3ms	-	b	bei einem von seiner Größe	-
+53a:5.11	בִּדְזוּטְרָא	ב/ד/זוטר	AR/Tr/Aafsa	-	b	bei einem kleineren Tier	-
+53a:5.12	מִינַּיְיהוּ	מן	AR/Sp3mp	-	Vergleich	als sie	-
+53a:5.20	בְּדִכְוָותַיְיהוּ	ב/ד/כוות	AR/Tr/R/Sp3mp	-	b	bei Tieren ihrer Größe	-
+53a:10.30	דּוֹרְסִין	דרס	HVqrmpa	-	p	sie schlagen mit den Krallen	-
+53a:10.34	צִפׇּרְנוֹ	ציפורן	HNcfsc/Sp3ms	-	s	seine Kralle	-
+53a:10.43	בַּכּוֹתֶל	ב/ה/כותל	HR/Td/Ncmsa	-	b	an der Wand	-
+53a:10.44	נִתְחַכֵּךְ	חכך	HVDp3ms	-	p	er scheuerte sich	Vergleichsangabe aus Maʾagarim 10452 mit חכך HVtp3ms.
+53a:11.4	מִתְחַכְּכִין	חכך	HVtrmpa	-	p	sie scheuern sich	-
+53a:11.7	מִתְחַכְּכִין	חכך	HVtrmpa	-	p	sie scheuern sich	-
+53a:11.9	הַמִּתְחַכֵּךְ	ה/חכך	HTd/Vtrmsa	-	s	der sich scheuert	-
+53a:12.10	אַחֶזְקֵיהּ	א/חזקה	AR/Ncfsc/Sp3ms	-	b	bei seinem bisherigen Status	-
+53a:13.20	דְּמִשְׁתַּמְטָא	ד/שמט	ATr/Virfsa	-	p	dass sie sich löst	-
+53a:14.14	דְּסִיחוּפֵיהּ	ד/סיחופא	ATr/Ncmsc/Sp3ms	-	g	seines Prankenschlags	Die Stellung der Krallen in einer Reihe ist gemeint.
+53a:16.32	מְעַוֵּאי	עוי	AVprmsa	-	p	er heult	-
+53a:16.34	קָמְקַרְקְרָן	קא/קרקר	AT/Vprfpa	-	p	sie gackern	-
+53a:16.37	מְבַעֲתִי	בעת	AVprmpa	-	p	sie erschrecken einander	-
+53b:1.8	קָמְקַרְקְרָן	קא/קרקר	AT/Vprfpa	-	p	sie gackern	-
+53b:3.10	שַׁרְקָפָא	שרקפא	ANcmsd	-	s	ein Korb	-
+53b:3.14	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die erste Vorsprache gilt Rav. Erst danach wird der Fall an Schmuel weitergeleitet. Die Chullin-Liste nennt „vor ihn“.
+53b:3.20	וּשְׁדָנְהוּ	ו/שדי	AC/Vqp3ms/Sp3mp	-	p	und er warf sie	-
+53b:3.28	לִישְׁרִינְהוּ	שרי	AVqi3ms/Sp3mp	-	p	er soll sie erlauben	-
+53b:5.3	לְמִיחְנְקִינְהוּ	ל/חנק	AR/Vqc/Sp3mp	-	I	sie zu erwürgen	-
+53b:6.1	וּלְשַׁהִינְהוּ	ו/שהי	AC/Vpi3ms/Sp3mp	-	p	und er soll sie behalten	-
+53b:6.9	וְלִיזַבְּנִינְהוּ	ו/זבן	AC/Vpi3ms/Sp3mp	-	p	und er soll sie verkaufen	-
+53b:7.1	וְלִיחְנְקִינְהוּ	ו/חנק	AC/Vqi3ms/Sp3mp	-	p	und er soll sie erwürgen	-
+53b:8.14	מְמַסְמַס	מסמס	AVprmsa	-	p	er war blutverschmiert	-
+53b:12.3	סִימָנִין	סימן	HNcmpa	-	s	Luft- und Speiseröhre	סימנים bezeichnet beide bei der Schlachtung betroffenen Röhren.
+53b:12.4	שֶׁנִּדַּלְדְּלוּ	ש/דלדל	HTr/VDp3cp	-	p	die sich gelockert haben	-
+53b:12.25	סִימָנִים	סימן	HNcmpa	-	s	Luft- und Speiseröhre	סימנים bezeichnet beide bei der Schlachtung betroffenen Röhren.
+53b:12.26	שֶׁנִּדַּלְדְּלוּ	ש/דלדל	HTr/VDp3cp	-	p	die sich gelockert haben	-
+53b:13.4	הֲמַסְמָסָה	המסמסה	HNcfsa	-	Thema	Auflösung zu Brei	-
+53b:13.22	בִּדְרוּסָה	ב/דרס	HR/Vqsfsa	-	b	bei einem von einem Raubtier verletzten Tier	-
+53b:13.24	שֶׁיַּאֲדִים	ש/אדם	HTr/Vhi3ms	-	p	dass es rot wird	-
+53b:13.25	בָּשָׂר	בשר	HNcmsa	-	s	das Fleisch	Subjekt zum intransitiven יאדים „wird rot“.
+53b:13.29	נִתְמַסְמֵס	מסמס	HVDp3ms	-	p	es wurde breiig	Vergleichsangabe aus Maʾagarim 18070 mit מסמס HVtp3ms.
+53b:14.3	נִתְמַסְמֵס	מסמס	HVDp3ms	-	p	es wurde breiig	Vergleichsangabe aus Maʾagarim 18070 mit מסמס HVtp3ms.
+53b:14.12	גּוֹרְדוֹ	גרד	HVqrmsa/Sp3ms	-	p	er schabt es ab	-
+53b:14.40	תָּלְחָה	תלח	AVqp3fs	-	p	sie zerfiel	-
+53b:14.42	תִּילְחֵי	תילחא	ANcmpa	-	d	Stück für Stück	-
+53b:14.43	תִּילְחֵי	תילחא	ANcmpa	-	d	Stück für Stück	-
+53b:14.44	וְטָרֵיפְנָא	ו/טרף	AC/Vqrmsa	1cs	p	und ich erkläre für untauglich	-
+53b:15.8	בִּדְרוּסָה	ב/דרס	HR/Vqsfsa	-	b	bei einem von einem Raubtier verletzten Tier	-
+53b:15.9	מִשֶּׁיַּאֲדִים	מן/ש/אדם	HR/Tr/Vhi3ms	-	D	sobald es rot wird	-
+53b:15.10	בָּשָׂר	בשר	HNcmsa	-	s	das Fleisch	Subjekt zum intransitiven יאדים „wird rot“.
+53b:15.18	בִּדְרוּסָה	ב/דרס	HR/Vqsfsa	-	b	bei einem von einem Raubtier verletzten Tier	-
+53b:15.19	מִשֶּׁיַּאֲדִים	מן/ש/אדם	HR/Tr/Vhi3ms	-	D	sobald es rot wird	-
+53b:15.20	בָּשָׂר	בשר	HNcmsa	-	s	das Fleisch	Subjekt zum intransitiven יאדים „wird rot“.
+53b:15.24	בְּסִימָנִים	ב/סימן	HR/Ncmpa	-	b	an Luft- und Speiseröhre	-
+54a:3.12	דְּמוֹחָא	ד/מוחא	ATr/Ncmsd	-	g	des Gehirns	-
+54a:5.5	נְהִירָא	נהיר	AAafsa	-	y	klar	-
+54a:5.24	שִׁמַּשְׁתִּי	שמש	HVpp1cs	-	p	ich diente	-
+54a:6.6	בְּרַם	ברם	AC	-	k	allerdings	-
+54a:6.14	שְׁמוּטָה	שמט	HVqsfsa	-	s	eine gelöste Luftröhre	-
+54a:6.19	לַשְּׁמוּטָה	ל/ה/שמט	HR/Td/Vqsfsa	-	b	für die gelöste Luftröhre	-
+54a:6.20	שֶׁתֵּיעָשֶׂה	ש/עשה	HTr/VNi3fs	-	p	dass sie wird	שחוטה ergänzt das Prädikat. Die Chullin-Liste nennt „gemacht werden“.
+54a:7.5	וְיַקִּיף	ו/נקף	HC/Vhi3ms	-	p	und er soll vergleichen	-
+54a:8.9	בְּסִימָנִים	ב/סימן	HR/Ncmpa	-	b	an Luft- und Speiseröhre	-
+54a:8.12	בְּסִימָנִים	ב/סימן	HR/Ncmpa	-	b	an Luft- und Speiseröhre	-
+54a:8.15	לַשְּׁמוּטָה	ל/ה/שמט	HR/Td/Vqsfsa	-	b	für die gelöste Luftröhre	-
+54a:8.16	שֶׁתֵּיעָשֶׂה	ש/עשה	HTr/VNi3fs	-	p	dass sie wird	שחוטה ergänzt das Prädikat. Die Chullin-Liste nennt „gemacht werden“.
+54a:16.10	בּוּקָא	בוקא	ANcmsd	-	s	der Gelenkkopf	-
+54a:16.12	דְּשָׁף	ד/שוף	ATr/Vqp3ms	-	p	der verrutscht ist	-
+54b:1.2	לִדְרַב	ל/ד/רב	AR/Tr/Ncmsa	-	o	die Aussage von Raw	-
+54b:2.15	לִדְרַב	ל/ד/רב	AR/Tr/Ncmsa	-	o	die Aussage von Raw	-
+54b:2.19	בְּ״זֶה	ב/זה	HR/Pdxms	-	q	unter „dies“	-
+54b:2.38	דִּכְשֵׁרוֹת	ד/כשר	HTr/Aafpa	-	y	die gültig sind	-
+54b:3.6	בּוּקָא	בוקא	ANcmsd	-	s	der Gelenkkopf	-
+54b:3.8	דְּשָׁף	ד/שוף	ATr/Vqp3ms	-	p	der verrutscht ist	-
+54b:3.23	דְּמִתְעַכְלָא	ד/עכל	ATr/VPrfsa	-	p	dass sie sich auflöst	-
+54b:3.24	אִתְעֲכוֹלֵי	עכל	AVPc	-	I	sich ganz auflösen	-
+54b:4.8	מִיתְחֲמֵי	חמי	AVirmsa	-	p	es ist sichtbar	-
+54b:4.13	קוּרְדִּינָאָה	קורדינאה	AAamsd	-	a	gordianisch	Nach Levy zu קורדיינא Bezeichnung des Denars.
+54b:5.4	פָּתוּרָאָה	פתוראה	ANcmsd	-	A	der Geldwechsler	-
+54b:5.14	קוּרְדִּינָאָה	קורדינאה	AAamsd	-	a	gordianisch	Nach Levy zu קורדיינא Bezeichnung des Denars. Vergleichsangabe aus Maʾagarim 6276 mit גרדין HNcmsa.
+54b:5.22	שְׁבַקְנִי	שבק	AVqp3ms/Sp1cs	-	p	er ließ mich	-
+54b:13.8	וְדוֹפְנוֹתֵיהֶם	ו/דופן	HC/Ncfpc/Sp3mp	-	s	und ihre Wände	-
+54b:13.11	מְסוּמָּכִין	סמך	HVPrmpa	-	a	abgestützt	-
+55a:5.14	מִכִּגְרִיס	מן/כ/גריס	HR/R/Ncmsa	-	Vergleich	außer dem Maß einer halben Bohne	-
+55a:10.4	רָכִישׁ	רכיש	ANp	-	n	Rachisch	-
+55b:1.2	חָרִיץ	חריץ	HNcmsa	-	g	der Furche	-
+55b:1.5	חָרִיץ	חריץ	HNcmsa	-	g	der Furche	-
+55b:1.14	טָרוֹפָאֵי	טרופאה	ANcmpa	-	o	die Fleischbeschauer	-
+55b:1.19	כְּרָכִישׁ	כ/רכיש	AR/Np	-	Vergleich	wie Rachisch	-
+55b:2.7	בְּקוּלְשֵׁיהּ	ב/קולש	AR/Ncmsc/Sp3ms	-	R	an seinem dünnen Teil	-
+55b:2.9	בְּסוּמְכֵיהּ	ב/סומך	AR/Ncmsc/Sp3ms	-	R	an seinem dicken Teil	-
+55b:2.12	אִישְׁתְּיַיר	שייר	AVip3ms	-	p	es blieb übrig	-
+55b:2.13	בֵּיהּ	ב	AR/Sp3ms	-	b	darin	-
+55b:4.4	תַּנְחוּמָא	תנחומא	ANp	-	n	Tanchuma	-
+55b:4.8	מוּגְלָא	מוגלא	ANcfsd	-	s	Eiter	-
+55b:4.15	זַכִּין	זך	HAampa	-	a	klar	-
+55b:5.2	זַכִּין	זך	HAampa	-	a	klar	-
+55b:5.9	עֲכִירִי	עכיר	AAampa	-	y	trüb	-
+55b:5.12	צִילִּי	צליל	AAampa	-	y	klar	-
+55b:5.18	סְרִיחַ	סרח	AVqsmsa	-	p	es riecht faulig	-
+55b:5.20	סְרִיחַ	סרח	AVqsmsa	-	p	es riecht faulig	-
+55b:7.14	לְעִיטָה	לעיטה	HNcfsa	-	B	Fütterung von Hand	-
+55b:7.22	לְעִיטָה	לעיטה	HNcfsa	-	B	Fütterung von Hand	-
+55b:8.8	טַרְפַּחַת	טרפחת	HNcfsa	-	y	der Muttermund	In der Aufzählung mit אם und שלפוחית gleichgesetzt. Vergleichsangabe aus Maʾagarim 12734 mit טרפחת HNcmsa.
+55b:8.10	שַׁלְפּוּחִית	שלפוחית	HNcfsa	-	y	die Blase	-
+55b:9.1	וַחֲרוּתָה	ו/חרות	HC/Aafsa	-	s	und ein Tier mit geschrumpfter Lunge	-
+55b:9.10	שֶׁצָּמְקָה	ש/צמק	HTr/Vqp3fs	-	p	deren Lunge schrumpfte	-
+55b:12.11	דִּצְמִיק	ד/צמק	ATr/Vqsmsa	-	p	deren Lunge geschrumpft ist	-
+55b:12.12	רֵיאָה	ריאה	HNcfsa	-	s	die Lunge	-
+55b:12.24	וּמַלִּינְהוּ	ו/מלי	AC/Vpv2ms/Sp3mp	-	p	und fülle sie	-
+55b:12.43	שִׁיחוּמֵי	שחום	AAampa	-	a	dunkle	-
+55b:12.44	וּמַלִּינְהוּ	ו/מלי	AC/Vpv2ms/Sp3mp	-	p	und fülle sie	-
+55b:12.46	פָּשׁוֹרֵי	פשור	AAampa	-	a	lauwarm	-
+55b:13.1	הַגְּלוּדָה	ה/גלד	HTd/Vqsfsa	-	Thema	das gehäutete Tier	-
+55b:13.4	הַגְּלוּדָה	ה/גלד	HTd/Vqsfsa	-	Thema	das gehäutete Tier	-
+55b:13.18	הַגְּלוּדָה	ה/גלד	HTd/Vqsfsa	-	B	das gehäutete Tier	-
+55b:14.9	בִּגְלוּדָה	ב/גלד	HR/Vqsfsa	-	b	bei einem gehäuteten Tier	-
+55b:14.22	הַגְּלוּדָה	ה/גלד	HTd/Vqsfsa	-	B	das gehäutete Tier	-
+55b:14.23	שֶׁפְּסוּלָה	ש/פסול	HTr/Aafsa	-	y	dass sie untauglich ist	Bezieht sich auf das gehäutete Tier.
+55b:14.40	הַגְּלוּדָה	ה/גלד	HTd/Vqsfsa	-	B	das gehäutete Tier	-
+55b:14.41	שֶׁפְּסוּלָה	ש/פסול	HTr/Aafsa	-	y	dass sie untauglich ist	Bezieht sich auf das gehäutete Tier.
+55b:14.59	בְּמַחֲלוֹקְתּוֹ	ב/מחלוקת	HR/Ncfsc/Sp3ms	-	b	bei seinem Widerspruch	Vergleichsangabe aus Maʾagarim 17175 mit מַחֲלֹקֶת.
+55b:19.7	בִּגְלוּדָה	ב/גלד	HR/Vqsfsa	-	b	bei einem gehäuteten Tier	-
+55b:20.12	בִּגְלוּדָה	ב/גלד	HR/Vqsfsa	-	b	bei einem gehäuteten Tier	-
+55b:22.4	אִישׁ	איש	HNcmsc	-	N	ein Mann aus	-
+55b:22.5	אֶיבְלַיִם	איבלים	HNp	-	g	aus Iwlajim	-
+55b:22.18	עִיכּוּס	עיכוס	HNp	-	N	Ichus	-
+55b:22.19	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+56a:4.6	קְרָמָא	קרמא	ANcmsd	-	s	die Haut	-
+56a:4.32	רוּכְּכֵיהּ	רוככא	ANcmsc/Sp3ms	-	B	seiner Weichheit	-
+56a:5.5	לְחוּלְדָּה	ל/חולדה	HR/Ncfsa	-	b	beim Biss eines Wiesels	-
+56a:6.12	בְּרַם	ברם	AC	-	k	jedoch	-
+56a:6.21	לְחוּלְדָּה	ל/חולדה	HR/Ncfsa	-	b	beim Biss eines Wiesels	Vergleichsangabe aus Maʾagarim 10517 mit חלדה HNcfsa.
+56a:9.17	לְחוּלְדָּה	ל/חולדה	HR/Ncfsa	-	b	beim Biss eines Wiesels	-
+56a:10.6	לְחוּלְדָּה	ל/חולדה	HR/Ncfsa	-	b	beim Biss eines Wiesels	-
+56a:10.14	בְּדִיקוּתָא	בדיקותא	ANcfsd	-	s	eine Prüfung	-
+56a:10.30	בְּדִיקוּתָא	בדיקותא	ANcfsd	-	s	eine Prüfung	-
+56a:10.47	וּקְרוּמוֹ	ו/קרום	HC/Ncmsc/Sp3ms	-	s	und seine Haut	Vergleichsangabe aus Maʾagarim 29733 mit ו/קרום HC/Ncmsa.
+56a:11.28	יָתֵר	יתר	HVqrmsa	-	p	hat einen zusätzlichen Fall	עוף ist Subjekt. Das stative Partizip bezeichnet die zusätzliche Bestimmung für den Vogel.
+56a:11.58	וּקְרוּמוֹ	ו/קרום	HC/Ncmsc/Sp3ms	-	s	und seine Haut	Vergleichsangabe aus Maʾagarim 29733 mit ו/קרום HC/Ncmsa.
+56a:12.7	שַׁדְּרַהּ	שדר	AVpp3ms/Sp3fs	-	p	er schickte sie	-
+56a:12.8	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי bezieht sich auf Rav Matna. ל kennzeichnet das Ziel des Sendens. Die Chullin-Liste nennt „vor ihn“.
+56a:12.19	וְאַכְשְׁרַהּ	ו/כשר	AC/Vap3ms/Sp3fs	-	p	und er erklärte sie für tauglich	-
+56a:12.30	יָתֵר	יתר	HVqrmsa	-	p	hat einen zusätzlichen Fall	עוף ist Subjekt. Das stative Partizip bezeichnet die zusätzliche Bestimmung für den Vogel.
+56a:12.52	קְרוּם	קרום	HNcmsa	-	s	eine Haut	-
+56a:12.55	קְרוּם	קרום	HNcmsa	-	s	eine Haut	-
+56a:12.61	וּקְרוּמוֹ	ו/קרום	HC/Ncmsc/Sp3ms	-	s	und seine Haut	-
+56a:12.62	רַךְ	רך	HAamsa	-	y	weich	Prädikat zum Häutchen des Gehirns.
+56b:2.5	אֲוָוזֵי	אווזא	ANcmpa	-	s	Gänse	-
+56b:5.19	וְאַכְשְׁרַהּ	ו/כשר	AC/Vap3ms/Sp3fs	-	p	und er erklärte sie für tauglich	-
+56b:6.9	שַׁדְּרַהּ	שדר	AVpp3ms/Sp3fs	-	p	er schickte sie	-
+56b:6.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Chullin-Liste nennt „vor ihn“.
+56b:6.26	וִירוּקִּין	ו/ירוק	HC/Aampa	-	s	und grüne Teile	-
+56b:7.11	וּשְׁלָקָן	ו/שלק	HC/Vqp3ms/Sp3fp	-	p	und er kochte sie	-
+56b:7.13	וְהֶאֱדִימוּ	ו/אדם	HC/Vhp3cp	-	p	und sie wurden rot	-
+56b:7.31	וּשְׁלָקָן	ו/שלק	HC/Vqp3ms/Sp3fp	-	p	und er kochte sie	-
+56b:7.37	בַּהְתַּיְיהוּ	בהתא	ANcfsc/Sp3mp	-	s	ihr Schaden	Wörtlich „ihre Schande“, nach Jastrow und Levy hier ein verborgener Befund.
+56b:10.6	סִימַאי	סימאי	HNp	-	n	Simai	-
+56b:10.7	וְרַבִּי	ו/רבי	HC/Ncmsa	-	t	und Rabbi	-
+56b:10.14	בְּאוֹנוֹ	ב/אונו	HR/Np	-	R	in Ono	-
+56b:10.16	בְּטַרְפַּחַת	ב/טרפחת	HR/Ncfsa	-	b	hinsichtlich des Muttermunds	-
+56b:10.18	בְּזֶפֶק	ב/זפק	HR/Ncmsa	-	b	hinsichtlich des Kropfes	-
+56b:11.4	בְּטַרְפַּחַת	ב/טרפחת	HR/Ncfsa	-	b	hinsichtlich des Muttermunds	Vergleichsangabe aus Maʾagarim 12734 mit ב/טרפחת HR/Ncmsa.
+56b:11.7	בְּזֶפֶק	ב/זפק	HR/Ncmsa	-	b	hinsichtlich des Kropfes	-
+56b:11.11	הוֹרוּ	ירה	HVhp3cp	-	v	sie entschieden	-
+56b:11.12	בְּטַרְפַּחַת	ב/טרפחת	HR/Ncfsa	-	b	hinsichtlich des Muttermunds	-
+56b:11.15	בְּזֶפֶק	ב/זפק	HR/Ncmsa	-	b	hinsichtlich des Kropfes	-
+56b:11.18	בְּזֶפֶק	ב/זפק	HR/Ncmsa	-	b	hinsichtlich des Kropfes	-
+56b:12.10	זֶפֶק	זפק	HNcmsa	-	g	des Kropfes	-
+56b:13.23	וַיְכֹנְנֶךָ״	ו/כון	HC/Vpw3ms/Sp2ms	-	p	und er fügte dich zusammen	-
+56b:13.29	כּוֹנָנִיּוֹת	כוננית	HNcfpa	-	o	geordnete Abteilungen	Nach Jastrow zu כוננית von der Anordnung der Eingeweide.
+56b:14.8	וַיְכֹנְנֶךָ״	ו/כון	HC/Vpw3ms/Sp2ms	-	p	und er fügte dich zusammen	-
+56b:14.19	מְלָכָיו	מלך	HNcmpc/Sp3ms	-	s	seine Könige	-
+56b:15.9	פְּקַעיה	פקע	AVqp3ms/Sp3ms	-	p	ihm platzte	Die Funktion des Suffixes ist unsicher. Subjekt ist der Bauch.
+56b:15.12	מַעְיָינֵיהּ	מעי	ANcmpc/Sp3ms	-	s	seine Eingeweide	-
+57a:1.6	למעייניה	ל/מעי	AR/Ncmpc/Sp3ms	-	o	seine Eingeweide	Variante mit ל.
+57a:1.7	מַעְיָינֵיהּ	מעי	ANcmpc/Sp3ms	-	o	seine Eingeweide	-
+57a:2.5	דְּאִינְקוֹרֵי	ד/אנקורא	ATr/Ncmpa	-	g	mit Vögeln	Nach Levy zu אנקורא bezeichnet צנא דאינקורי einen Korb mit Geflügel.
+57a:2.7	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rava nimmt die anschließende Prüfung vor. ל steht vor קמי. Die Chullin-Liste nennt „vor ihn“.
+57a:3.6	שְׁמוּטַת	שמט	HVqsfsc	-	s	ein Tier mit ausgerenktem	-
+57a:3.7	יָד	יד	HNcfsa	-	g	des Vorderbeins	-
+57a:3.10	שְׁמוּטַת	שמט	HVqsfsc	-	s	ein Tier mit ausgerenktem	-
+57a:3.11	יָרֵךְ	ירך	HNcfsa	-	g	des Schenkels	Ergänzt שמוטת. Die Chullin-Liste nennt „Hüfte“.
+57a:3.14	שְׁמוּטַת	שמט	HVqsfsc	-	s	ein Tier mit ausgerenktem	-
+57a:3.15	יָרֵךְ	ירך	HNcfsa	-	g	des Schenkels	Ergänzt שמוטת. Die Chullin-Liste nennt „Hüfte“.
+57a:4.32	מִיטְּרִיף	טרף	AVirmsa	-	p	er wird untauglich	-
+57a:4.33	בֵּיהּ	ב	AR/Sp3ms	-	b	dadurch	-
+57a:4.42	יָתֵר	יתר	HVqrmsa	-	p	hat einen zusätzlichen Fall	עוף ist Subjekt. Das stative Partizip bezeichnet die zusätzliche Bestimmung für den Vogel.
+57a:5.5	לִינָּפֵל	ל/נפל	HR/VNc	-	I	zu fallen	Hier auf Verletzungen durch Sturz bezogen.
+57a:5.7	לֵיחָמֵר	ל/חמר	HR/VNc	-	I	versengt zu werden	-
+57a:5.15	צַלְעוֹתֶיהָ	צלע	HNcfpc/Sp3fs	-	g	ihrer Rippen	Vergleichsangabe aus Maʾagarim 27626 mit צלע HNcmsa.
+57a:6.32	בְּתַרְנְגוֹלִין	ב/תרנגול	HR/Ncmpa	-	b	in Fragen zu Hühnern	-
+57a:7.6	שְׁמוּטַת	שמט	HVqsfsc	-	s	ein Tier mit ausgerenktem	Vergleichsangabe aus Maʾagarim 33172 mit שמט HVqsfsa.
+57a:8.25	שְׁמוּטַת	שמט	HVqsfsc	-	s	ein Tier mit ausgerenktem	Vergleichsangabe aus Maʾagarim 33172 mit שמט HVqsfsa.
+57a:8.47	צוֹמֶת	צומת	HNcmsc	-	s	das Bündel	-
+57a:9.13	שְׁמוּטָה	שמט	HVqsfsa	-	B	einer ausgerenkten Gliedmaße	-
+57a:9.24	שְׁמוּטָה	שמט	HVqsfsa	-	s	ein Tier mit ausgerenkter Gliedmaße	-
+57b:1.8	וּשְׁאֵילְנֵיהּ	ו/שאל	AC/Vqp1cp/Sp3ms	-	v	und wir fragten ihn	-
+57b:1.11	שְׁמוּטַת	שמט	HVqsfsc	-	s	ein Tier mit ausgerenktem	-
+57b:1.12	יָרֵךְ	ירך	HNcfsa	-	g	des Schenkels	Ergänzt שמוטת. Die Chullin-Liste nennt „Hüfte“.
+57b:2.46	צוֹמֶת	צומת	HNcmsc	-	s	das Bündel	-
+57b:3.16	שְׁמוּטָה	שמט	HVqsfsa	-	B	einer ausgerenkten Gliedmaße	-
+57b:3.27	שְׁמוּטָה	שמט	HVqsfsa	-	s	ein Tier mit ausgerenkter Gliedmaße	-
+57b:4.25	שְׁמוּטַת	שמט	HVqsfsc	-	s	ein Tier mit ausgerenktem	-
+57b:4.26	יָרֵךְ	ירך	HNcfsa	-	g	des Schenkels	Ergänzt שמוטת. Die Chullin-Liste nennt „Hüfte“.
+57b:5.13	חַבְרָוָותָא	חברא	ANcmpd	-	s	die Kollegen	-
+57b:6.19	קְדִירַת	קדירה	HNcfsc	-	s	die Durchlöcherung	-
+57b:8.39	וְטָלָה	ו/טלה	HC/Vqp3ms	-	p	und er flickte	Vergleichsangabe aus Maʾagarim 12329 mit ו/טלא HC/Vqp3fs.
+57b:11.3	תַּמּוּז	תמוז	HNp	-	g	des Tammus	-
+57b:11.6	אַקִּינָּא	א/קינא	AR/Ncmsd	-	R	über ein Nest	-
+57b:12.37	אַהֵימָנוּתָא	א/הימנותא	AR/Ncfsd	-	b	auf die Glaubwürdigkeit	-
+57b:14.14	מִצְטָרְפִים	צרף	HVtrmpa	-	p	sie werden zusammengerechnet	-
+57b:14.23	בְּעִנְבּוּל	ב/ענבול	HR/Np	-	R	in En Bul	Ortsname nach Jastrow zu עינבול.
+57b:14.29	חִידּוּק	חידוק	HNcmsa	-	o	eine Befestigung	-
+57b:14.31	קֵרוּיָה	קרויה	HNcfsa	-	g	aus einem Kürbis	-
+58a:4.20	בְּשֶׁנִּטְרְפָה	ב/ש/טרף	HR/Tr/VNp3fs	-	d	wenn sie untauglich wurde	-
+58a:6.10	אָסַור	אסר	HVqsmsa	-	y	verboten	-
+58a:8.11	לִדְאַמֵּימָר	ל/ד/אמימר	AR/Tr/Np	-	o	die Aussage Amemars	-
+58a:9.11	לִדְאַמֵּימָר	ל/ד/אמימר	AR/Tr/Np	-	o	die Aussage Amemars	-
+58a:10.15	בִּדְשִׁיחְלָא	ב/ד/שיחלא	AR/Tr/Ncmsd	-	b	beim ersten Gelege	Die Gliederung mit ד ist unsicher.
+58a:11.20	כְּשֶׁעִיבְּרָה	כ/ש/עבר	HR/Tr/Vpp3fs	-	D	als sie trächtig wurde	-
+58a:13.6	בִּדְשִׁיחְלָא	ב/ד/שיחלא	AR/Tr/Ncmsd	-	b	beim ersten Gelege	Die Gliederung mit ד ist unsicher.
+58a:15.25	שהתליע	ש/תלע	HTr/Vhp3ms	-	p	der wurmstichig wurde	Maskuline Variante neben שהתליעה.
+58b:3.11	אִימְּרַאי	מרי	AVip3fs	-	p	sie war verärgert	Jastrow zu מרי und Levy zu אמר deuten den Streit der Mücken unterschiedlich.
+58b:3.12	בָּקְתָּא	בקתא	ANcfsd	-	s	die weibliche Mücke	-
+58b:3.22	וְאִיכְּרֵךְ	ו/כרך	AC/Vip3ms	-	p	und er hüllte sich ein	-
+58b:3.24	וְאִיתֵּיבְתְּ	ו/יתב	AC/Vqp2ms	-	p	und du setztest dich	-
+58b:3.25	עֲלֵיהּ	על	AR/Sp3ms	-	R	auf ihn	-
+58b:3.26	וּמְצֵת	ו/מצץ	AC/Vqp2ms	-	p	und du saugtest	-
+58b:3.29	הוֹדַעְתְּ	ידע	HVhp2ms	-	p	du hast mitgeteilt	-
+58b:3.42	לְבָקָא	ל/בקא	AR/Ncmsd	-	i	der Mücke	-
+58b:5.6	סַנְיָא	סניא	ANcmsd	-	s	Blinddärme	Teil der Bezeichnung סניא דיבי. Nach תרתי in pluralischem Sinn.
+58b:5.7	דֵּיבֵי	דיבא	ANcmpa	-	F	der Wölfe	Teil der Bezeichnung סניא דיבי.
+58b:5.8	אַיְיתוּהָ	אתי	AVap3mp/Sp3fs	-	p	sie brachten sie	-
+58b:6.11	לְמִיטְרְפַהּ	ל/טרף	AR/Vqc/Sp3fs	-	I	sie für untauglich zu erklären	-
+58b:6.23	חֵיוֵי	חיותא	ANcfpa	-	s	die Tiere	-
+58b:7.21	מְחִיתָא	מחיתא	ANcfsd	-	B	Gewebe	Bild für die gemeinsame Behandlung verschiedener Fälle. Vgl. Jastrow zu מחיתא. Die Chullin-Liste nennt „Schlag“.
+58b:7.22	מַחֵתִינְהוּ	נחת	AVarmsa/Sp3mp	-	p	man fasst sie zusammen	Mit בחדא מחיתא geht es um Gleichbehandlung. Form unsicher.
+58b:8.6	טַבָּחַיָּא	טבחא	ANcmpd	-	g	der Schlachter	-
 58b:8.27	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	in zwei	Zahlwort im Status constructus vor מְקוֹמוֹת. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+58b:12.22	אִיפַּגּוֹלֵי	פגל	AVPc	-	I	zu Piggul werden	-
+58b:12.35	אִיפַּגּוֹלֵי	פגל	AVPc	-	I	zu Piggul werden	-
+58b:14.4	הִלְעִיטָהּ	לעט	HVhp3ms/Sp3fs	-	p	er gab ihr ein	Vergleichsangabe aus Maʾagarim 16109 mit לעט HVhp3ms.
+58b:14.5	חִלְתִּית	חלתית	HNcfsa	-	o	Asant	-
+58b:14.9	דִּמְינַקְּבָה	ד/נקב	ATr/Vprfsa	-	p	weil sie durchlöchert	-
+58b:15.6	וְהַמְעוּשֶּׁנֶת	ו/ה/עשן	HC/Td/VPrfsa	-	s	und das dem Rauch ausgesetzte Tier	-
+58b:15.8	הַרְדּוּפְנֵי	הרדופני	HNcmsa	-	o	Oleander	-
+58b:15.15	הִלְעִיטָהּ	לעט	HVhp3ms/Sp3fs	-	p	er gab ihr ein	-
+58b:15.16	תִּיעָה	תיעה	HNcfsa	-	o	Hahnenfuß	Pflanzenname nach Jastrow zu תיאה. Die genaue Art ist unsicher.
+58b:15.17	חִלְתִּית	חלתית	HNcfsa	-	o	Asant	-
+58b:15.18	וּפִלְפְּלִין	ו/פלפל	HC/Ncmpa	-	o	und Pfefferkörner	Die Chullin-Liste nennt „und Pfeffer“.
+58b:15.23	הִכִּישָׁהּ	נכש	HVhp3ms/Sp3fs	-	p	sie biss sie	Die Schlange ist Subjekt. Vergleichsangabe aus Maʾagarim 20369 mit נכש HVhp3ms.
+58b:15.37	חִלְתִּית	חלתית	HNcfsa	-	q	Asant	-
+58b:15.38	אַחִלְתִּית	א/חלתית	AR/Ncfsa	-	b	gegen die Aussage über Asant	-
+58b:16.1	חִלְתִּית	חלתית	HNcfsa	-	q	Asant	-
+58b:16.2	אַחִלְתִּית	א/חלתית	AR/Ncfsa	-	b	gegen die Aussage über Asant	-
+58b:16.23	הַרְדּוּפְנֵי	הרדופני	HNcmsa	-	y	Oleander	Vergleichsangabe aus Maʾagarim 8418 mit הרדוף HNcmsa.
+58b:17.2	תִּיעָה	תיעה	HNcfsa	-	q	Teʿa	Name einer bitteren Pflanze.
+59a:1.2	דְּמָרִירְתָּא	ד/מרירתא	ATr/Ncfsd	-	g	der Bitterpflanze	-
+59a:2.9	חִלְתִּית	חלתית	HNcfsa	-	g	Asant	-
+59a:2.12	מִישְׁתְּלַח	שלח	AVirmsa	-	p	sie löst sich ab	-
+59a:2.26	דִּיתַבִי	ד/יתב	ATr/Vqp1cs	-	p	dass ich mich setzte	-
+59a:2.28	מִישְׁתְּלַח	שלח	AVirmsa	-	p	sie löst sich ab	-
+59a:3.9	וְאַרְבְּעֵי	ו/ארבע	AC/Acmpa	-	z	und vier	Levy zu אמגוזא liest ארבעה „vier“. Bei וארבעי ist auch „vierzig“ denkbar. Die Chullin-Liste nennt „und vierzig“.
+59a:3.10	אַמְגּוֹזֵי	אמגוזא	ANcmpa	-	o	Nüsse	-
+59a:3.12	בּוּטְיָתָא	בוטיתא	ANcfpa	-	o	Kapernkelche	Nach Levy zu בוטיתא. Auch Kapernkerne werden erwogen.
+59a:3.13	דְּפִרְחֵי	ד/פרחא	ATr/Ncmpa	-	g	von Blüten	-
+59a:3.18	תַּמּוּז	תמוז	HNp	-	g	des Tammus	-
+59a:3.21	מִתְעֲקַר	עקר	AVirmsa	-	p	er wird losgerissen	-
+59a:4.9	מפסק	פסק	AVPrmsa	-	p	abgetrennt	Variante neben מפסקן.
+59a:4.11	כַּרְעִן	כרע	ANcfpa	-	s	Beine	-
+59a:4.28	לְנִיקּוּרֵי	ל/ניקור	AR/Ncmpa	-	b	auf Bissspuren	-
+59a:5.5	נוֹתְבֵיהּ	יתב	AVai1cp/Sp3ms	-	p	wir setzen es	-
+59a:5.12	תִּילְחֵי	תילחא	ANcmpa	-	d	Stück für Stück	-
+59a:5.13	תִּילְחֵי	תילחא	ANcmpa	-	d	Stück für Stück	-
+59a:8.10	מַפְרֶסֶת	פרס	HVhrfsa	-	a	die den Huf spaltet	-
+59a:8.11	פַּרְסָה	פרסה	HNcfsa	-	o	den Huf	-
+59a:9.14	נִיבֵי	ניבא	ANcmpa	-	s	Eckzähne	-
+59a:10.4	דְּנִיבֵי	ד/ניבא	ATr/Ncmpa	-	s	das Eckzähne	-
+59a:11.1	וְלִיבְדּוֹק	ו/בדק	AC/Vqi3ms	-	p	und er soll prüfen	-
+59a:11.38	נִיבֵי	ניבא	ANcmpa	-	s	Eckzähne	-
+59a:13.10	גָּמוּם	גמם	HVqsmsa	-	y	verstümmelt	-
+59a:15.10	גָּמוּם	גמם	HVqsmsa	-	y	verstümmelt	-
+59a:16.9	דְּדָמֵיא	ד/דמי	ATr/Vqrmsa	-	p	die ähnelt	-
+59b:1.15	וּטְלָפַיִם	ו/טלף	HC/Ncmda	-	s	und Hufe	Vergleichsangabe aus Maʾagarim 12374 mit טלף HNcmpa.
+59b:3.8	וּטְלָפַיִם	ו/טלף	HC/Ncmda	-	s	und Hufe	-
+59b:3.18	חֲרוּקוֹת	חרק	HVqsfpa	-	o	eingekerbte Hörner	-
+59b:4.3	דַּחֲרוּקוֹת	ד/חרק	HTr/Vqsfpa	-	a	deren Hörner eingekerbt sind	Vergleichsangabe aus Maʾagarim 11652 mit חרק HVqsfpa.
+59b:4.6	מְפוּצָּלוֹת	פצל	HVPrfpa	-	o	verzweigte Hörner	-
+59b:4.11	מְפוּצָּלוֹת	פצל	HVPrfpa	-	y	verzweigt	-
+59b:5.13	חֲדוּרוֹת	חדר	HVqsfpa	-	a	gerundet	Nach Jastrow zu הדר, der auch die Lesart הדורות nennt.
+59b:5.14	וַחֲרוּקוֹת	ו/חרק	HC/Vqsfpa	-	a	und eingekerbt	-
+59b:5.17	חִירְקַיְיהוּ	חירקא	ANcmpc/Sp3mp	-	s	ihre Kerben	-
+59b:6.4	כַּרְכּוּז	כרכוז	ANp	-	N	Karkus	Bezeichnung einer ziegenartigen Tierart nach Jastrow. Die Bestimmung bleibt unsicher.
+59b:6.7	כַּרְכּוּז	כרכוז	ANp	-	N	Karkus	Bezeichnung einer ziegenartigen Tierart nach Jastrow. Die Bestimmung bleibt unsicher.
+59b:8.18	טִגְרִיס	טגריס	ANcmsa	-	s	der Tiger	-
+59b:9.10	מְתִיל	מתל	AVqsmsa	-	p	wird verglichen	-
+59b:9.27	מְתִיל	מתל	AVqsmsa	-	p	wird verglichen	-
+59b:9.31	מְתִיל	מתל	AVqsmsa	-	p	wird verglichen	-
+59b:9.35	דְּמַיחֲזֵית	ד/חזי	ATr/Varmsa	2ms	p	dass du zeigst	-
+59b:10.3	מְרַחַיק	רחק	AVprmsa	-	p	er war entfernt	-
+59b:10.7	נַיהֵם	נהם	AVpp3ms	-	v	er brüllte	-
+59b:10.10	אַפִּילוּ	נפל	AVap3mp	-	p	sie erlitten eine Fehlgeburt	-
+59b:10.11	כֹּל	כל	ANcmsc	-	z	jede	-
+59b:10.16	אַדִּמְרַחַק	א/ד/רחק	AR/Tr/Vprmsa	-	D	während er entfernt war	-
+59b:10.20	נַיהֵם	נהם	AVpp3ms	-	v	er brüllte	-
+59b:10.25	וְשִׁינֵּי	ו/שינא	AC/Ncmpa	-	s	und die Zähne	-
+59b:11.10	לֵאלָהַיְכוּ	ל/אלהא	AR/Ncmsc/Sp2mp	-	o	euren Gott	-
+60a:1.8	תַּמּוּז	תמוז	HNp	-	g	des Tammus	-
+60a:1.30	לְאִיסְתַּכָּלָא	ל/סכל	AR/VPc	-	I	anzuschauen	-
+60a:2.9	דְּאִיצְבֵּית	ד/צבת	ATr/Vqi1cs	-	p	dass ich ein Mahl bereite	Nach Jastrow zu צבת.
+60a:2.12	לֵאלָהַיְכוּ	ל/אלהא	AR/Ncmsc/Sp2mp	-	i	eurem Gott	-
+60a:2.19	חֵילְוָותֵיהּ	חילא	ANcmpc/Sp3ms	-	s	seine Heerscharen	-
+60a:2.27	לְגֻידָּא	ל/גידא	AR/Ncmsd	-	R	zum Ufer	Es folgt der Flussname רביתא.
+60a:2.34	קַיְיטָא	קייטא	ANcmsd	-	g	des Sommers	-
+60a:3.16	כָּנוֹשָׁאֵי	כנושא	ANcmpa	-	y	die Kehrer	-
+60a:3.17	זָלוֹחָאֵי	זלוחא	ANcmpa	-	y	die Wassersprenger	-
+60a:4.9	אֱלָהֵיכוֹן	אלהא	ANcmsc/Sp2mp	-	s	euer Gott	-
+60a:4.10	נַגָּרָא	נגרא	ANcmsd	-	y	ein Zimmermann	Die Chullin-Liste nennt „Zimmermann“.
+60a:4.18	דְּנֶעְבֵּיד	ד/עבד	ATr/Vqi3ms	-	p	dass er anfertige	-
+60a:4.21	מַסְתּוּרִיתָא	מסתוריתא	ANcfsd	-	o	eine Haspel	-
+60a:4.27	וְאִינַּגְעָה	ו/נגע	AC/Vip3fs	-	p	und sie erkrankte an Aussatz	-
+60a:4.33	מַסְתּוּרִיתָא	מסתוריתא	ANcfsd	-	o	eine Haspel	-
+60a:4.41	מַסְתּוּרִיתָא	מסתוריתא	ANcfsd	-	o	eine Haspel	-
+60a:4.45	דּוּלְלֵי	דוללא	ANcmpa	-	o	Garnstränge	-
+60a:5.8	יָתְבָא	יתב	AVqrfsa	-	p	sie saß	-
+60a:5.10	דּוּלְלֵי	דוללא	ANcmpa	-	o	Garnstränge	-
+60a:5.15	שַׁפִּירְתָּא	שפיר	AAafsd	-	y	schön	-
+60a:5.16	מַסְתּוּרִיתָא	מסתוריתא	ANcfsd	-	s	die Haspel	-
+60a:5.19	אֱלָהַי	אלהא	ANcmsc/Sp1cs	-	s	mein Gott	-
+60a:5.24	לֵאלָהָיךְ	ל/אלהא	AR/Ncmsc/Sp2ms	-	i	deinem Gott	-
+60a:5.33	מֵיהָב	יהב	AVqc	-	I	geben	-
+60a:6.5	כְּרַסְתָּן	כרסתן	HAamsa	-	a	dickbäuchig	Vergleichsangabe aus Maʾagarim 15293 mit כרסתן HNcmsa.
+60a:6.6	וּפַרְסְתָן	ו/פרסתן	HC/Aamsa	-	a	und mit großen Hufen	Vergleichsangabe aus Maʾagarim 26692 mit ו/פרסתן HC/Ncmsa.
+60a:7.17	פָּר	פר	HNcmsa	-	A	ein Stier	-
+60a:8.15	פָּר	פר	HNcmsa	-	A	ein Stier	-
+60b:1.17	אַיְּדַיְהוּ	א/יד	AR/Ncfpc/Sp3mp	-	F	ihnen	Mit הסכים „er stimmte ihnen zu“.
+60b:2.40	עַצְמֵךְ	עצם	HNcfsc/Sp2fs	-	o	dich selbst	Vergleichsangabe aus Maʾagarim 24294 mit עֶצֶם.
+60b:3.45	תְּקוּפָתָא	תקופתא	ANcfpa	-	o	die Jahreszeiten	-
+60b:4.23	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	unterscheidet sich	מה נשתנה fragt nach der Besonderheit des Neumondbocks. Die Form mit נ ist Nitpael. Die Chullin-Liste nennt „hat sich geändert“.
+60b:5.8	בתלת	ב/תלת	AR/Acmsa	-	D	am dritten Tag	Variante neben בתלתא.
+60b:7.6	הַשְּׁסוּעָה״	ה/שסע	HTd/Vqsfsa	-	q	das gespaltene Tier	-
+60b:7.16	שִׁדְרָאוֹת	שדרה	HNcfpa	-	s	Wirbelsäulen	-
+60b:7.20	קְנִיגִי	קניגי	HNcmsa	-	y	ein Jäger	-
+60b:7.23	בַּלִּיסְטָרִי	בליסטרי	HNcmsa	-	y	ein Bogenschütze	-
+60b:8.11	קְנִיגִי	קניגי	HNcmsa	-	q	Jäger	-
+60b:8.12	וּבַלִּיסְטָרִי״	ו/בליסטרי	HC/Ncmsa	-	q	und Bogenschütze	-
+60b:8.13	בְּאַגַּדְתָּיךְ	ב/אגדתא	AR/Ncfsc/Sp2ms	-	R	in deine Aggada	-
+60b:9.3	סַרְנֵי	סרן	HNcmpc	-	o	die Fürsten	-
+60b:9.10	וְהָעַוִּים״	ו/ה/עוי	HC/Td/Agmpa	-	q	und die Awiter	-
+60b:9.18	אֲרוּנְקֵי	ארונקי	ANcmpa	-	s	ihre Oberhäupter	Gemeint sind fünf Hauptvertreter der sechs aufgezählten Gruppen. Der genaue Wortsinn bleibt unsicher.
+60b:9.30	אֲרוּנְקֵי״	ארונקי	ANcmpa	-	q	„Oberhäupter“	Die Bedeutung von ארונקי ist unsicher.
+60b:9.31	בְּאַגַּדְתָּיךְ	ב/אגדתא	AR/Ncfsc/Sp2ms	-	R	in deine Aggada	-
+60b:9.37	עַוִּים	עוי	HAgmpa	-	s	Awiter	Vergleichsangabe aus Maʾagarim 23217 mit עוי HNcmpa.
+60b:10.4	עַוִּים	עוי	HAgmpa	-	s	Awiter	Vergleichsangabe aus Maʾagarim 23217 mit עוי HNcmpa.
+60b:10.10	עַוִּים	עוי	HAgmpa	-	q	Awiter	-
+60b:10.11	שֶׁעִיוְּתוּ	ש/עות	HTr/Vpp3cp	-	p	weil sie verkehrten	-
+60b:10.16	עַוִּים	עוי	HAgmpa	-	q	Awiter	Vergleichsangabe aus Maʾagarim 23217 mit עוי HNcmpa.
+60b:10.17	שֶׁאִיוּוּ	ש/אוה	HTr/Vpp3cp	-	p	weil sie verlangten	Vergleichsangabe aus Maʾagarim 753 mit ש/אוי HTr/Vpp3cp.
+60b:10.22	עַוִּים	עוי	HAgmpa	-	q	Awiter	Vergleichsangabe aus Maʾagarim 23217 mit עוי HNcmpa.
+60b:11.16	וְהָעַוִּים	ו/ה/עוי	HC/Td/Agmpa	-	q	und die Awiter	-
+60b:11.17	הַיֹּשְׁבִים	ה/ישב	HTd/Vqrmpa	-	a	die wohnen	-
+60b:12.1	מִדְּאַשְׁבְּעֵיהּ	מן/ד/שבע	AR/Tr/Vap3ms/Sp3ms	-	b	weil er ihn schwören ließ	-
+60b:12.16	מֵעַוִּים	מן/עוי	HR/Agmpa	-	b	von den Awitern	-
+60b:14.37	אוּמוֹת	אומה	HNcfpc	-	B	den Völkern	-
+60b:15.14	גָּלְוָותָא	גלותא	ANcfpd	-	y	Verbannte	-
+61a:1.8	וְזֶפֶק	ו/זפק	HC/Ncmsa	-	s	und einen Kropf	-
+61a:1.10	קוּרְקְבָנוֹ	קורקבן	HNcmsc/Sp3ms	-	s	sein Muskelmagen	Vergleichsangabe aus Maʾagarim 29927 mit קֻרְקְבָן.
+61a:1.25	וְזֶפֶק	ו/זפק	HC/Ncmsa	-	s	und einen Kropf	-
+61a:1.41	פֵּירוּשָׁן	פירוש	HNcmsc/Sp3fp	-	s	ihre Erklärung	-
+61b:1.13	פֶּרֶס	פרס	HNcmsa	-	Thema	der Peres	Name eines unreinen Vogels. Die Chullin-Liste nennt „Belohnung“.
+61b:1.14	וְעׇזְנִיָּה	ו/עזנייה	HC/Ncfsa	-	s	und der Osnija genannte Greifvogel	Die genaue Art ist unsicher. Vergleichsangabe aus Maʾagarim 23395 mit עָזְנִיָּה.
+61b:2.3	וְעׇזְנִיָּה	ו/עזנייה	HC/Ncfsa	-	B	und dem Greifvogel Osnija	Vergleichsangabe aus Maʾagarim 23395 mit עָזְנִיָּה.
+61b:4.6	וּדְאִיכָּא	ו/ד/איכא	AC/Tr/T	-	s	und was vorhanden ist	-
+61b:6.21	בְּעׇזְנִיָּה	ב/עזנייה	HR/Ncfsa	-	b	beim Greifvogel Osnija	-
+61b:6.28	לֵילַיף	ילף	AVqi3ms	-	p	er soll ableiten	-
 62a:1.18	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier סימנין. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+62a:2.30	זֶפֶק	זפק	HNcmsa	-	s	ein Kropf	-
+62a:6.12	בְּדִירוּקָּא	ב/ד/ירוק	AR/Tr/Aafsa	-	b	bei einem Tier mit grünlichem Bauch	-
+62a:7.5	בְּדִירוּקָּא	ב/ד/ירוק	AR/Tr/Aafsa	-	b	bei einem Tier mit grünlichem Bauch	-
+62a:7.14	בִּדְחִיוָּרָא	ב/ד/חיור	AR/Tr/Aafsa	-	b	bei einem Tier mit weißem Bauch	-
+62a:8.16	בְּדִירוּקָּא	ב/ד/ירוק	AR/Tr/Aafsa	-	b	bei einem Tier mit grünlichem Bauch	-
+62a:9.6	תָּסִיל	תסיל	HNcmsa	-	s	eine kleine Taubenart	-
+62a:9.14	דָּאצִיפִי	דאציפי	HNcmpa	-	s	eine Turteltaubenart	-
+62a:9.15	וְתוֹרִין	ו/תור	HC/Ncmpa	-	s	und die Turteltauben	Die Chullin-Liste nennt „Turteltauben“.
+62b:1.14	וְתָסִיל	ו/תסיל	HC/Ncmsa	-	B	und der Tasiltaube	-
+62b:2.5	כּוּפְשָׁנֵי	כופשנא	ANcmpa	-	s	Haustauben	-
+62b:2.6	צוּצְיָינֵי	צוציינא	AAampa	-	a	mit einer Haube	Nach Levy zu צוציינא. Auch eine Herkunftsbezeichnung ist möglich.
+62b:3.19	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	hat sich geändert	Subjekt ist der Name, שמן. לא verneint die Änderung vor der Gabe der Tora. Das נ kennzeichnet Nitpael. Die Chullin-Liste nennt „hat sich geändert“.
+62b:3.27	כּוּפְשָׁנֵי	כופשנא	ANcmpa	-	s	Haustauben	-
+62b:3.28	צוּצְיָינֵי	צוציינא	AAampa	-	a	mit einer Haube	Nach Levy zu צוציינא. Auch eine Herkunftsbezeichnung ist möglich.
+62b:4.14	וּמַלְקִינַן	ו/לקי	AC/Varmpa	1cp	p	und wir verhängen Schläge	-
+62b:4.29	מַרְדָּא	מרדא	ANcmsd	-	x	der Vogel Marda	Stichwort der Merkhilfe.
+62b:5.7	חוֹבָא	חובא	ANcmsd	-	s	der Vogel Chowa	-
+62b:5.8	חוּגָא	חוגא	ANcmsd	-	s	der Vogel Chuga	-
+62b:5.9	סוּגָא	סוגא	ANcmsd	-	s	der Vogel Suga	-
+62b:5.10	וְהַרְנוּגָא	ו/הרנוגא	AC/Ncmsd	-	s	und der Vogel Harnuga	-
+62b:5.11	תּוּשְׁלְמִי	תושלמי	ANcmsa	-	s	der Vogel Tuschalmi	-
+62b:5.12	וּמַרְדָּא	ו/מרדא	AC/Ncmsd	-	s	und der Vogel Marda	-
+62b:5.13	כּוֹחִילְנָא	כוחילנא	ANcmsd	-	s	der Vogel Kuchilna	-
+62b:5.17	סְפֵיקַיְיהוּ	ספק	ANcmpc/Sp3mp	-	s	die Zweifel hinsichtlich ihrer	-
+62b:5.20	קוּרְקְבָנָן	קורקבן	HNcmsc/Sp3fp	-	s	ihr Muskelmagen	Vergleichsangabe aus Maʾagarim 29927 mit קֻרְקְבָן.
+62b:5.24	קוּרְקְבָנָן	קורקבן	HNcmsc/Sp3fp	-	s	ihr Muskelmagen	Vergleichsangabe aus Maʾagarim 29927 mit קֻרְקְבָן.
+62b:5.27	קוּרְקְבָנָן	קורקבן	HNcmsc/Sp3fp	-	s	ihr Muskelmagen	-
+62b:5.28	נִקְלָף	קלף	HVNrmsa	-	p	er lässt sich abschälen	Bezieht sich auf die Innenhaut des Muskelmagens.
+62b:5.29	בְּסַכִּינָא	ב/סכין	AR/Ncmsd	-	d	mit dem Messer	Die Präposition ב bezeichnet das Werkzeug zum Ablösen der Haut. Die Chullin-Liste nennt „Messer“.
+62b:6.13	קוּרְקְבָנֵיהּ	קורקבן	ANcmsc/Sp3ms	-	o	seinen Muskelmagen	-
+62b:6.18	אִיקְּלֵיף	קלף	AVip3ms	-	p	er ließ sich abziehen	-
+62b:6.22	אִיקְּלֵיף	קלף	AVip3ms	-	p	er ließ sich abziehen	-
+62b:7.10	מַרְדּוּ	מרדו	ANcmsa	-	y	der Vogel Mardu	-
+62b:7.33	גֵּירוּתָא	גירותא	ANcfsd	-	y	der Vogel Giruta	Möglicherweise ein Sumpfhuhn nach Jastrow.
+62b:8.4	אַנַדַּרְפַּטָּא	אנדרפטא	ANcmsd	-	s	der Vogel Andarpata	-
+62b:8.6	פֵּירוּז	פירוז	ANp	-	N	Perus	Bestandteil eines Vogelnamens.
+62b:8.7	אַנַדַּרְפַּטָּא	אנדרפטא	ANcmsd	-	s	der Vogel Andarpata	-
+62b:8.10	פֵּירוּז	פירוז	ANp	-	x	Perus	Personenname in der Merkhilfe.
+62b:8.11	רַשִּׁיעָא	רשיעא	AAamsd	-	a	der Böse	Die Chullin-Liste nennt „Bösewicht“.
+62b:8.15	בּוּנְיָא	בוניא	ANcmsd	-	s	der Vogel Bunja	-
+62b:8.17	פַּרְוָא	פרוא	ANcmsd	-	s	der Vogel Parwa	-
+62b:8.20	פַּרְוָאָה	פרואה	ANp	-	x	Parwa	Name eines Magiers in der Merkhilfe.
+62b:8.21	אַמְגּוּשָׁא	אמגושא	ANcmsd	-	A	der Magier	Die Chullin-Liste nennt „Magier“.
+62b:9.4	מַרְדּוּ	מרדו	ANcmsa	-	s	der Vogel Mardu	-
+62b:9.5	זָגֵיד	זגד	AVqrmsa	-	p	er steht aufrecht	Nach Levy zu זגד. Jastrow versteht eine kauernde Haltung.
+62b:9.28	מָזְגָא	מזגא	AVqrfsa	-	s	die Weinmischerin	מזגא חמרא ist ein Vogelname.
+63a:1.2	מָזְגָא	מזגא	AVqrfsa	-	g	der Weinmischerin	Vogelname im Ausdruck בת מזגא חמרא.
+63a:1.6	יָפֶה	יפה	HAamsa	-	y	stärker ist	Der Merkspruch vergleicht die Kraft des Sohnes mit der des Vaters. Die Punktierung יָפֶה spricht für ein Adjektiv.
+63a:2.4	שְׁקִיטָנָא	שקיטנא	ANcmsd	-	Thema	der Vogel Schekitna	Nach Jastrow möglicherweise ein Flamingo.
+63a:2.10	מוּרְזְמָא	מורזמא	ANcmsd	-	x	Mursma	Die Bedeutung der Merkhilfe ist nach Jastrow zu מורזמה unklar.
+63a:2.18	שָׁקֵי	שקא	ANcmpa	-	g	der Beine	אריכי שקי bezeichnet langbeinige Vögel.
+63a:2.19	וִירוּקֵּי	ו/ירוק	AC/Aampa	-	a	und grünlich	-
+63a:3.4	שָׁלָךְ״	שלך	HNcmsa	-	q	der fischfangende Vogel Schalach	-
+63a:3.10	דּוּכִיפַת״	דוכיפת	HNcfsa	-	q	Wiedehopf	Vergleichsangabe aus Maʾagarim 6800 mit דוכיפת HNcmsa.
+63a:3.16	דּוּכִיפַת	דוכיפת	HNcfsa	-	q	Wiedehopf	Vergleichsangabe aus Maʾagarim 6800 mit דוכיפת HNcmsa.
+63a:4.6	שָׁלָךְ	שלך	HNcmsa	-	o	den Wasservogel Schalach	-
+63a:5.3	לַקְנִי	לקני	ANcmsa	-	s	der Vogel Lakni	-
+63a:5.4	וּבָטְנִי	ו/בטני	AC/Ncmsa	-	s	und der Vogel Batni	-
+63a:5.6	שַׁקְנַאי	שקנאי	ANcmsa	-	Thema	der Vogel Schaknai	-
+63a:5.7	וּבָטְנַאי	ו/בטנאי	AC/Ncmsa	-	Thema	und der Vogel Batnai	-
+63a:6.3	קוּאֵי	קואי	ANcmsa	-	s	der Vogel Kuai	-
+63a:6.4	וְקָקוֹאֵי	ו/קקואי	AC/Ncmsa	-	s	und der Vogel Kakuai	-
+63a:6.6	קָקוֹאֲתָא	קקואתא	ANcfsd	-	s	der Vogel Kakuata	-
+63a:6.13	תַּחְוָותָא	תחוותא	ANcfsd	-	y	der Vogel Tachwata	-
+63a:7.3	תִּנְשֶׁמֶת״	תנשמת	HNcfsa	-	q	Tinschemet	Hier unter den Vögeln aufgeführt.
+63a:7.4	בָּאוָת	באות	HNcfsa	-	y	das lichtscheue Tier	Hier nach Jastrow zu באות als Eulenvogel gedeutet.
+63a:7.8	בָּאוָת	באות	HNcfsa	-	y	das lichtscheue Tier	Hier nach Jastrow zu באות als Eulenvogel gedeutet.
+63a:7.13	בָּאוָת	באות	HNcfsa	-	y	das lichtscheue Tier	Auf ein Kriechtier bezogen. Die genaue Art ist unsicher.
+63a:8.7	תִּנְשֶׁמֶת״	תנשמת	HNcfsa	-	q	Tinschemet	Hier unter den Kriechtieren aufgeführt.
+63a:8.8	בָּאוָת	באות	HNcfsa	-	y	das lichtscheue Tier	Auf ein Kriechtier bezogen. Die genaue Art ist unsicher.
+63a:8.12	בָּאוָת	באות	HNcfsa	-	y	das lichtscheue Tier	Auf ein Kriechtier bezogen. Die genaue Art ist unsicher.
+63a:8.17	בָּאוָת	באות	HNcfsa	-	y	das lichtscheue Tier	Hier nach Jastrow zu באות als Eulenvogel gedeutet.
+63a:9.3	בָּאוָת	באות	HNcfsa	-	y	das lichtscheue Tier	Hier nach Jastrow zu באות als Eulenvogel gedeutet.
+63a:9.6	בָּאוָת	באות	HNcfsa	-	y	das lichtscheue Tier	Auf ein Kriechtier bezogen. Die genaue Art ist unsicher.
+63a:9.8	קוּרְפְּדַאי	קורפדאי	ANcmsa	-	y	ein Maulwurf	Nach Jastrow zu קורפדאי. Die zoologische Bestimmung ist unsicher.
+63a:9.14	הַקּוּק	ה/קוק	HTd/Ncmsa	-	y	der Vogel Kuk	-
+63a:9.17	שְׁרַקְרַק	שרקרק	HNcmsa	-	y	der Vogel Schrakerak	-
+63a:10.7	רָחָם	רחם	HNcmsa	-	y	Racham	-
+63a:10.21	אַמִּידֵּי	א/מידי	AR/Pi	-	R	auf etwas	-
+63a:10.23	שְׁרַקְרַק״	שרקרק	HT	-	q	„schrakrak“	Lautmalerei zum Vogelnamen.
+63a:11.10	אִידַאי	אידאי	ANp	-	N	Idai	-
+63a:11.24	בַּיָּידָא	בדאה	ANcmsd	-	y	ein Lügner	Jastrow und Levy behandeln die abweichende Schreibung unter בדאה.
+63a:12.11	הָעִמְקִי	ה/עמקי	HTd/Aamsa	-	a	aus dem Tal	Vergleichsangabe aus Maʾagarim 23969 mit ה/עמקי HTd/Ncmsa.
+63a:13.23	חִיוָּורָא	חיור	AAamsd	-	y	weiß	Vergleichsangabe aus Maʾagarim 10134 mit חִוָּרָא.
+63a:14.16	לִדְיוֹנָה	ל/ד/יונה	AR/Tr/Ncfsa	-	b	dem einer Taube	-
+63a:15.10	חִירְיָא	חיריא	ANcmsd	-	F	Chirja	בר חיריא bezeichnet hier einen Greifvogel.
+63a:15.13	חִירְיָא	חיריא	ANcmsd	-	F	Chirja	בר חיריא bezeichnet hier einen Greifvogel.
+63a:15.16	שׁוּרִינְקָא	שורינקא	ANcmsd	-	y	eine Sperberart	-
+63a:16.19	רַגְזָנִית	רגזני	HAafsa	-	a	zornig	-
+63a:16.23	אֲנָפָה	אנפה	HNcfsa	-	q	Anafa	-
+63a:17.33	דְּוַיִּקְרָא	ד/ויקרא	ATr/Np	-	g	aus Levitikus	Vergleichsangabe aus Maʾagarim 8634 mit ד/ויקרא ATr/Ncmsa.
+63a:17.44	דָּאָה	דאה	HNcfsa	-	s	der Greifvogel Daʾa	-
+63a:17.46	בְּוַיִּקְרָא	ב/ויקרא	HR/Np	-	R	in Levitikus	-
+63a:18.9	לְמִינָהּ״	ל/מין	HR/Ncmsc/Sp3fs	-	q	nach ihrer Art	-
+63a:18.10	לְמִינָהּ״	ל/מין	HR/Ncmsc/Sp3fs	-	q	nach ihrer Art	-
+63a:18.23	דָּאָה	דאה	HNcfsa	-	s	der Greifvogel Daʾa	-
+63b:1.11	דָּאָה״	דאה	HNcfsa	-	q	„Daʾa“	-
+63b:1.19	דָּאָה״	דאה	HNcfsa	-	q	„Daʾa“	-
+63b:2.13	אַיָּה	איה	HNcfsa	-	s	der Greifvogel Ajja	-
+63b:2.32	לְמִינָהּ״	ל/מין	HR/Ncmsc/Sp3fs	-	q	nach ihrer Art	-
+63b:2.33	אַאַיָּה	א/איה	AR/Ncfsa	-	b	beim Vogelnamen Ajja	Vergleichsangabe aus Maʾagarim 1241 mit איה HNcfsa.
+63b:2.38	לְמִינָהּ״	ל/מין	HR/Ncmsc/Sp3fs	-	q	nach ihrer Art	-
+63b:2.39	אַדַּיָּה	א/דיה	AR/Ncfsa	-	b	beim Vogelnamen Dajja	Vergleichsangabe aus Maʾagarim 6961 mit דיה HNcfsa.
+63b:2.43	אַיָּה	איה	HNcfsa	-	s	der Greifvogel Ajja	-
+63b:3.10	אַיָּה	איה	HNcfsa	-	q	„Ajja“	-
+63b:3.17	אַיָּה	איה	HNcfsa	-	q	„Ajja“	-
+63b:3.33	אַיָּה	איה	HNcfsa	-	q	„Ajja“	-
+63b:3.42	אַיָּה	איה	HNcfsa	-	q	„Ajja“	-
+63b:4.6	הַשְּׁסוּעָה	ה/שסע	HTd/Vqsfsa	-	B	des gespaltenen Tiers	-
+63b:4.12	מִדִּבְהֵמָה	מן/ד/בהמה	AR/Tr/Ncfsa	-	b	daraus, dass das Vieh	-
+63b:5.9	אַיָּה	איה	HNcfsa	-	y	der Greifvogel Ajja	-
+63b:5.22	עָיִט	עיט	HNcmsa	-	s	ein Raubvogel	-
+63b:5.26	אַיָּה״	איה	HNcfsa	-	g	des Greifvogels Ajja	-
+63b:6.3	אַיָּה	איה	HNcfsa	-	y	der Greifvogel Ajja	-
+63b:6.5	דְּדָאָה	ד/דאה	ATr/Ncfsa	-	s	dass der Greifvogel Daʾa	-
+63b:6.19	דָּאָה״	דאה	HNcfsa	-	q	„Daʾa“	-
+63b:6.25	דָּאָה״	דאה	HNcfsa	-	q	„Daʾa“	-
+63b:6.30	דָּאָה	דאה	HNcfsa	-	s	der Greifvogel Daʾa	-
+63b:7.3	אַיָּה	איה	HNcfsa	-	y	der Greifvogel Ajja	-
+63b:7.8	אַיָּה	איה	HNcfsa	-	y	der Greifvogel Ajja	-
+63b:7.14	אַאַיָּה	א/איה	AR/Ncfsa	-	b	beim Vogelnamen Ajja	-
+63b:7.21	אַאַיָּה	א/איה	AR/Ncfsa	-	b	beim Vogelnamen Ajja	-
+63b:7.23	אַדַּיָּה	א/דיה	AR/Ncfsa	-	b	beim Vogelnamen Dajja	-
+63b:7.27	דָּאָה	דאה	HNcfsa	-	s	der Greifvogel Daʾa	-
+63b:8.13	אַיָּה״	איה	HNcfsa	-	g	des Greifvogels Ajja	-
+64a:2.9	שֶׁכּוֹדֶרֶת	ש/כדר	HTr/Vqrfsa	-	p	die gewölbt ist	-
+64a:2.10	וַעֲגוּלְגּוֹלֶת	ו/עגלגל	HC/Aafsa	-	a	und rundlich	Vergleichsangabe aus Maʾagarim 23019 mit עגלגל HNcmsa.
+64a:2.28	וְחֶלְמוֹן	ו/חלמון	HC/Ncmsa	-	s	und das Eigelb	-
+64a:2.31	חֶלְמוֹן	חלמון	HNcmsa	-	s	das Eigelb	-
+64a:2.34	מִבְּפָנִים	מן/ב/פנים	HR/R/Ncmpa	-	R	innen	-
+64a:2.36	חֶלְמוֹן	חלמון	HNcmsa	-	s	das Eigelb	-
+64a:3.5	בְּחֶלְמוֹן	ב/חלמון	HR/Ncmsa	-	b	anhand des Eigelbs	-
+64a:6.16	חֶלְמוֹן	חלמון	HNcmsa	-	s	das Eigelb	-
+64a:6.30	וְחֶלְמוֹן	ו/חלמון	HC/Ncmsa	-	s	und das Eigelb	-
+64a:6.43	תִּסְמוֹךְ	סמך	AVqi2ms	-	p	du sollst dich verlassen	-
+64a:6.48	לִדְיוֹנָה	ל/ד/יונה	AR/Tr/Ncfsa	-	b	dem der Taube	-
+64a:7.4	וְחֶלְמוֹן	ו/חלמון	HC/Ncmsa	-	s	und das Eigelb	-
+64a:7.20	שֶׁאִם	ש/אם	HTr/C	-	l	dass, falls	ש schließt an לומר an. אם eröffnet die Bedingung.
+64a:7.21	רִיקְּמָה	רקם	HVpp3fs	-	p	sie hat Gestalt angenommen	Bezieht sich auf das Ei mit einem Embryo. Die Chullin-Liste nennt „Buntgewebe“.
+64a:7.22	וְנִיקְּבָה	ו/נקב	HC/VNp3fs	-	p	und es wurde durchlöchert	-
+64b:2.7	מוּזָרוֹת	מוזר	HAafpa	-	a	unbefruchtet	-
+64b:3.12	דְּרַבִּי	ד/רבי	ATr/Ncmsa	-	t	von Rabbi	-
+64b:3.13	אַפְטוֹרִיקִי	אפטוריקי	HNp	-	n	Aftoriki	-
+64b:3.24	חֶלְמוֹן	חלמון	HNcmsa	-	B	ihrem Eigelb	-
+64b:3.49	דְּתָרְצַהּ	ד/תרץ	ATr/Vpp3ms/Sp3fs	-	p	der sie erklärte	-
+64b:4.34	כַּיְעֵנִים	כ/יען	HR/Ncmpa	-	Vergleich	wie Strauße	-
+64b:5.6	כַּתַּנִּים	כ/תן	HR/Ncmpa	-	Vergleich	wie Schakale	-
+64b:6.5	תַּנִּים	תן	HNcmpa	-	A	Schakale	-
+64b:7.7	וּמִדְּפָסֵיק	ו/מן/ד/פסק	AC/R/Tr/Vqrmsa	-	b	und daraus, dass er trennt	-
+65a:2.4	כְּדׇר	כדר	HNp	-	N	Kedor	Erster Bestandteil von Kedorlaomer. Gegenstand ist gerade die Schreibung als zwei Wörter.
+65a:2.5	לָעֹמֶר״	לעמר	HNp	-	N	Laomer	Zweiter Bestandteil des Namens Kedorlaomer.
 65a:2.21	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	auf zwei	שני zählt hier שיטין. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+65a:2.22	שִׁיטִין	שיטה	HNcfpa	-	B	Zeilen	-
 65a:2.29	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	auf zwei	שני zählt hier שיטין. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+65a:2.30	שִׁיטִין	שיטה	HNcfpa	-	B	Zeilen	-
+65a:3.19	וְזֶפֶק	ו/זפק	HC/Ncmsa	-	s	und ein Kropf	-
+65a:4.1	צִיפַּרְתָּא	ציפרתא	ANcfsd	-	s	ein kleiner Vogel	-
+65a:4.4	קָלְטָה	קלט	AVqp3fs	-	p	sie fing auf	-
+65a:7.18	הֶקֵּיפוֹ	היקף	HNcmsc/Sp3ms	-	g	seines Umfangs	-
+65a:7.28	הֶקֵּיפוֹ	היקף	HNcmsc/Sp3ms	-	g	seines Umfangs	-
+65a:8.32	זַחַל	זחל	HNcmsa	-	q	Zachal	Bezeichnung einer noch nicht springenden Heuschrecke.
+65a:8.35	אַסְקְרָא	אסקרא	ANcmsd	-	y	eine kriechende Heuschrecke	-
+65a:9.15	רָשׁוֹן	רשון	HNcmsa	-	y	die Heuschreckenart Raschon	-
+65a:9.16	חַרְגּוֹל	חרגול	HNcmsa	-	q	die Heuschreckenart Chargol	-
+65a:9.18	נִיפּוּל	ניפול	HNcmsa	-	y	die Heuschreckenart Nippul	-
+65a:9.21	נַדְיָאן	נדיאן	HNcmsa	-	y	die Heuschreckenart Nadjan	-
+65a:9.34	וְיוֹחָנָא	ו/יוחנא	HC/Ncfsa	-	o	und die Heuschreckenart Jochana	-
+65a:9.36	וְהָעַרְצוּבְיָא	ו/ה/ערצוביא	HC/Td/Ncfsa	-	o	und die Heuschreckenart Arzuwja	-
+65a:9.37	וְהָרַזְבָּנִית	ו/ה/רזבנית	HC/Td/Ncfsa	-	o	und die Heuschreckenart Rasbanit	-
+65b:2.17	נִיפּוּל	ניפול	HNcmsa	-	y	die Heuschreckenart Nippul	-
+65b:2.21	הָאוּשְׁכָּף	ה/אושכף	HTd/Ncmsa	-	o	die Heuschreckenart Uschkaf	-
+65b:3.25	רָשׁוֹן	רשון	HNcmsa	-	y	die Heuschreckenart Raschon	-
+65b:3.29	הַכַּרְסֶפֶת	ה/כרספת	HTd/Ncfsa	-	o	die Heuschreckenart Karsefet	-
+65b:3.31	הַשַּׁחֲלָנִית	ה/שחלנית	HTd/Ncfsa	-	o	die Heuschreckenart Schachlanit	-
+65b:5.12	חַרְגּוֹל	חרגול	HNcmsa	-	g	der Heuschreckenart Chargol	-
+65b:5.15	חַרְגּוֹל	חרגול	HNcmsa	-	g	der Heuschreckenart Chargol	-
+65b:5.37	וְקַרְצוּלַּיִם	ו/קרצול	HC/Ncmda	-	s	und zwei Sprungbeine	-
+65b:5.50	וְקַרְצוּלַּיִם	ו/קרצול	HC/Ncmda	-	s	und zwei Sprungbeine	-
+65b:6.10	וְקַרְצוּלַּיִם	ו/קרצול	HC/Ncmda	-	s	und zwei Sprungbeine	-
+65b:8.21	חַרְגּוֹל	חרגול	HNcmsa	-	s	die Heuschreckenart Chargol	-
+65b:10.14	וּמֵחַרְגּוֹל	ו/מן/חרגול	HC/R/Ncmsa	-	b	und von der Heuschreckenart Chargol	-
+65b:10.23	חַרְגּוֹל	חרגול	HNcmsa	-	s	die Heuschreckenart Chargol	-
+65b:10.28	לְחַרְגּוֹל	ל/חרגול	HR/Ncmsa	-	b	an der Heuschreckenart Chargol	-
+66a:2.11	חַרְגֹּל״	חרגול	HNcmsa	-	q	die Heuschreckenart Chargol	-
+66a:2.22	דְּמִינֵיהּ	ד/מין	ATr/Ncmsc/Sp3ms	-	a	das seiner Art angehört	-
+66a:2.25	דמיניה	ד/מין	ATr/Ncmsc/Sp3ms	-	a	das seiner Art angehört	-
+66a:3.12	חַרְגֹּל״	חרגול	HNcmsa	-	q	die Heuschreckenart Chargol	-
+66a:6.29	וְ״חַרְגּוֹל״	ו/חרגול	HC/Ncmsa	-	q	und „Chargol“	-
+66a:8.7	רָשׁוֹן״	רשון	HNcmsa	-	q	Raschon	-
+66a:8.10	נִיפּוּל״	ניפול	HNcmsa	-	q	Nippul	-
+66a:8.17	נִיפּוּל״	ניפול	HNcmsa	-	q	Nippul	-
+66a:8.20	רָשׁוֹן״	רשון	HNcmsa	-	q	Raschon	-
+66a:9.17	הַסּוּלְתָּנִית	ה/סולתנית	HTd/Ncfsa	-	Vergleich	der Fisch Soltanit	Vergleichsangabe aus Maʾagarim 22114 mit סלתנית HNcfsa.
+66a:9.18	וְהָעַפְיָאן	ו/ה/עפיאן	HC/Td/Ncmsa	-	Vergleich	und der Fisch Afjan	-
+66a:9.26	לְהַשִּׁירָן	ל/נשר	HR/Vhc/Sp3fp	-	I	sie abzuwerfen	-
+66b:1.1	אֲקוּנָס	אקונס	HNcmsa	-	s	der Fisch Akunas	-
+66b:1.2	וַאֲפוּנָס	ו/אפונס	HC/Ncmsa	-	s	und der Fisch Afunas	-
+66b:1.3	כְּסֶפַּתְיָאס	כספתיאס	HNcmsa	-	s	der Fisch Kesefatjas	-
+66b:1.4	וְאֶכְּסְפַּטְיָאס	ו/אכספטיאס	HC/Ncmsa	-	s	und der Fisch Echsepatjas	-
+66b:1.5	וַאֲטוּנָס	ו/אטונס	HC/Ncmsa	-	s	und der Thunfisch	-
+66b:2.19	קַשְׂקֶשֶׂת	קשקשת	HNcfsa	-	s	Schuppen	-
+66b:2.30	קַשְׂקֶשֶׂת	קשקשת	HNcfsa	-	s	Schuppen	-
+66b:3.2	אַקַּשְׂקֶשֶׂת	א/קשקשת	AR/Ncfsa	-	b	auf Schuppen	-
+66b:3.7	קַשְׂקֶשֶׂת	קשקשת	HNcfsa	-	q	„Schuppen“	-
+66b:3.14	קַשְׂקֶשֶׂת	קשקשת	HNcfsa	-	q	„Schuppen“	-
+66b:3.21	קַשְׂקֶשֶׂת	קשקשת	HNcfsa	-	q	„Schuppen“	-
+66b:4.7	דְּקַשְׂקֶשֶׂת	ד/קשקשת	ATr/Ncfsa	-	s	dass Schuppen	-
+66b:4.8	לְבוּשָׁא	לבושא	ANcmsd	-	y	ein Kleid	Die Chullin-Liste nennt „Kleid“.
+66b:4.17	קַשְׂקֶשֶׂת	קשקשת	HNcfsa	-	q	„Schuppen“	-
+66b:7.13	בִּסְתָם	ב/סתם	HR/Ncmsa	-	d	ohne nähere Bestimmung	-
+66b:7.23	בִּסְתָם	ב/סתם	HR/Ncmsa	-	d	ohne nähere Bestimmung	-
+66b:10.17	נְעִיצִין	נעיץ	HNcmpa	-	Thema	Wassergräben	-
+66b:10.18	וַחֲרִיצִין	ו/חריץ	HC/Ncmpa	-	Thema	und Rinnen	-
+67a:2.14	נוֹבְעִים	נבע	HVqrmpa	-	a	fließend	-
+67a:2.18	נוֹבְעִים	נבע	HVqrmpa	-	a	fließend	-
+67a:2.21	חֲרִיצִין	חריץ	HNcmpa	-	o	Rinnen	-
+67a:2.22	וּנְעִיצִין	ו/נעיץ	HC/Ncmpa	-	o	und Wassergräben	-
+67a:5.31	חֲרִיצִין	חריץ	HNcmpa	-	o	Rinnen	-
+67a:5.32	וּנְעִיצִין	ו/נעיץ	HC/Ncmpa	-	o	und Wassergräben	-
+67a:7.17	חֲרִיצִין	חריץ	HNcmpa	-	o	Rinnen	-
+67a:7.18	וּנְעִיצִין	ו/נעיץ	HC/Ncmpa	-	o	und Wassergräben	-
+67a:7.26	עֲצוּרִים	עצר	HVqsmpa	-	p	sie sind abgeschlossen	-
+67a:7.31	וּנְעִיצִין	ו/נעיץ	HC/Ncmpa	-	o	und Wassergräben	-
+67a:10.10	דְּקָמוֹכַח	ד/קא/יכח	ATr/T/Vhrmsa	-	p	das Aufschluss gibt	-
+67a:10.11	אַהַאיְךְ	א/האיך	AR/Pdxms	-	b	über das andere	-
+67a:10.13	מֵהַאיְךְ	מן/האיך	AR/Pdxms	-	b	aus dem anderen	-
+67a:11.8	בְּצִבְיָיתָא	ב/צבייתא	AR/Ncfsd	-	b	mit einem Sieb	-
+67a:11.12	לְעֵיל	ל/עיל	AR/D	-	R	nach oben	-
+67a:11.13	מִצִּבְיָיתָא	מן/צבייתא	AR/Ncfsd	-	R	über das Sieb hinaus	Die Chullin-Liste nennt „Stoff“.
+67a:12.7	לְדַפְנָא	ל/דפנא	AR/Ncfsd	-	R	an die Wand	-
+67a:13.2	תֵּימְרַאּ	אמר	AVqi2ms	-	v	du sagst	-
+67a:13.23	לְדַפְנָא	ל/דפנא	AR/Ncfsd	-	R	an die Wand	-
+67a:14.16	יַבְחוּשִׁין	יבחוש	HNcmpa	-	o	Mücken	-
+67a:14.22	סִינְּנָן	סנן	HVpp3ms/Sp3fp	-	p	er siebte sie aus	Vergleichsangabe aus Maʾagarim 22262 mit סנן HVpp.
+67b:2.13	הַיַּתּוּשִׁים	ה/יתוש	HTd/Ncmpa	-	o	die Mücken	-
+67b:2.14	שֶׁבַּכַּלִּיסִים	ש/ב/ה/כליס	HTr/R/Td/Ncmpa	-	a	die in den Hülsenfrüchten sind	Nach Raschi eine Hülsenfrucht, bei Levy auch Eicheln.
+67b:2.15	וְתוֹלַעַת	ו/תולעת	HC/Ncfsa	-	o	und einen Wurm	-
+67b:2.16	שֶׁבַּתְּמָרִים	ש/ב/ה/תמר	HTr/R/Td/Ncmpa	-	a	der in den Datteln ist	-
+67b:3.9	שֶׁלָּא	ש/לא	HTr/Tn	-	m	der nicht	-
+67b:8.7	קוּקְיָאנֵי	קוקיאנא	ANcmpa	-	s	Eingeweidewürmer	Jastrow und Levy behandeln die Stelle unter den Fischwürmern.
+67b:9.8	לִישְׁתַּכְחוּ	שכח	AVii3mp	-	p	sie sollten sich finden	-
+67b:10.9	קוּקְיָאנֵי	קוקיאנא	ANcmpa	-	s	Eingeweidewürmer	Jastrow und Levy behandeln die Stelle unter den Fischwürmern.
+67b:10.23	לִישְׁתַּכְחוּ	שכח	AVii3mp	-	p	sie sollten sich finden	-
+67b:11.2	קוּקְיָאנֵי	קוקיאנא	ANcmpa	-	s	Eingeweidewürmer	Jastrow und Levy behandeln die Stelle unter den Fischwürmern.
+67b:11.10	בְּאוּסְיֵיהּ	ב/אוסיא	AR/Ncmpc/Sp3ms	-	R	durch seine Nasenlöcher	-
+67b:12.5	אַבְלַע	בלע	AVav2ms	-	p	lass darin verschwinden	An die Mutter gerichtet. Die Form zeigt keine deutliche Femininendung.
+67b:14.22	הַחִיפּוּשִׁית	ה/חיפושית	HTd/Ncfsa	-	o	den Käfer	Vergleichsangabe aus Maʾagarim 11176 mit חפושית HNcfsa.
+67b:14.25	לְחִיפּוּשִׁית	ל/חיפושית	HR/Ncfsa	-	b	einem Käfer	-
+67b:14.29	נָדָל	נדל	HNcmsa	-	y	ein Hundertfüßer	-
+67b:15.27	סְנַפִּירִין	סנפיר	HNcmpa	-	y	Flossen	-
+68a:15.4	הַמְקַשָּׁה	ה/קשה	HTd/Vhrfsa	-	a	das schwer gebiert	Vergleichsangabe aus Maʾagarim 30019 mit ה/קשי HTd/Vprfsa.
+69a:1.16	גַּוְנָא	גוונא	ANcmsd	-	Vergleich	Art	-
+69a:6.7	לְטַהוֹרֵיהּ	ל/טהר	AR/Vpc/Sp3ms	-	I	um ihn rein zu machen	-
+69a:6.28	לְטַהוֹרֵיהּ	ל/טהר	AR/Vpc/Sp3ms	-	I	um ihn rein zu machen	-
+69a:10.4	אַבֶּן	א/בן	AR/Ncmsc	-	b	zu einem Jungen	בן פקועה bezeichnet ein im geschlachteten Muttertier gefundenes Jungtier. Vergleichsangabe aus Maʾagarim 4337 mit בן HNp.
+69a:10.16	מִבַּלְבַּל	בלבל	AVPrmsa	-	p	es wird vermischt	-
+69a:11.4	דְּמִבַּלְבַּל	ד/בלבל	ATr/VPrmsa	-	p	dass es vermischt wird	-
+69a:12.3	דְּמִבַּלְבַּל	ד/בלבל	ATr/VPrmsa	-	p	dass es vermischt wird	-
+69a:19.8	מַפְרֶסֶת	פרס	HVhrfsa	-	a	die den Huf spaltet	-
+69a:19.9	פַּרְסָה	פרסה	HNcfsa	-	o	den Huf	-
+69a:24.8	דְּמוּת	דמות	HNcfsc	-	o	die Gestalt	-
+69a:24.20	דְּמוּת	דמות	HNcfsc	-	o	die Gestalt	-
+69a:24.22	אסור	אסר	HVqsmsa	-	y	verboten	Maskuline Variante neben אסורה.
+70a:14.1	בְּשִׁלְיָתוֹ	ב/שליה	HR/Ncfsc/Sp3ms	-	b	in seiner Fruchthülle	-
+70a:14.3	בְּשִׁלְיָתוֹ	ב/שליה	HR/Ncfsc/Sp3ms	-	b	in seiner Fruchthülle	-
+70a:15.1	כְּרָכַתּוּ	כרך	HVqp3fs/Sp3ms	-	p	sie umwickelte ihn	-
+70a:15.11	פְּטַרְתֵּיהּ	פטר	AVqp3fs/Sp3ms	-	p	sie befreite ihn	-
+70a:16.5	הוֹצִיאַתּוּ	יצא	HVhp3fs/Sp3ms	-	p	sie brachte ihn hinaus	-
+70a:16.9	בְּלָעַתּוּ	בלע	HVqp3fs/Sp3ms	-	p	sie verschluckte ihn	-
+70a:16.12	וֶהֱקִיאַתּוּ	ו/קיא	HC/Vhp3fs/Sp3ms	-	p	und sie spie ihn aus	-
+70a:20.7	נִגְמְמוּ	גמם	HVNp3cp	-	p	sie wurden verkürzt	-
+70a:21.15	נִגְמְמוּ	גמם	HVNp3cp	-	p	sie wurden verkürzt	-
+70b:2.19	לְטַהוֹרֵיהּ	ל/טהר	AR/Vpc/Sp3ms	-	I	um ihn rein zu machen	-
+70b:8.9	חֲזִירְתָּא	חזירתא	ANcfsd	-	g	einer Sau	-
+70b:12.5	נַמְתִּי	נום	HVqp1cs	-	v	ich sagte	Rabbinische Redeformel נמתי לו.
+70b:14.1	נַמְתִּי	נום	HVqp1cs	-	v	ich sagte	Rabbinische Redeformel נמתי לו.
+70b:15.1	נַמְתִּי	נום	HVqp1cs	-	v	ich sagte	Rabbinische Redeformel נמתי לו.
+71a:2.11	שֵׂה	שה	HNcbsc	-	o	ein Stück Kleinvieh	-
+71a:3.16	מַפְרֶסֶת	פרס	HVhrfsa	-	a	die den Huf spaltet	-
+71a:5.6	לְהַרְבָּעָה	ל/הרבעה	HR/Ncfsa	-	b	hinsichtlich der Paarung	-
+71a:22.7	מִיחַזְיָא	חזי	AVirfsa	-	p	sie ist geeignet	-
+72a:5.6	מַרְגֶּשֶׁת	רגש	HVhrfsa	-	p	sie bemerkt	-
+72b:9.5	שֶׁנֶּחְלַק	ש/חלק	HTr/VNp3ms	-	p	das geteilt wurde	Das Stoffstück ist Gegenstand der Teilung. Die Punktierung entspricht dem Nifalperfekt. Die Chullin-Liste nennt „teilen“.
+72b:13.9	פְּרִישָׁתָן	פרישה	HNcfsc/Sp3fp	-	g	ihrer Ablösung	-
+72b:13.17	פְּרִישָׁתָן	פרישה	HNcfsc/Sp3fp	-	g	ihrer Ablösung	-
+73a:5.9	חֲתָכָהּ״	חתך	HVqp3ms/Sp3fs	-	q	„er schnitt sie ab“	-
+73a:5.13	חֲתָכָהּ״	חתך	HVqp3ms/Sp3fs	-	q	„er schnitt sie ab“	-
+73a:5.17	חֲתָכָהּ״	חתך	HVqp3ms/Sp3fs	-	q	„er schnitt sie ab“	-
+73a:6.11	כְּדַאֲבוּהּ	כ/ד/אב	AR/Tr/Ncmsc/Sp3ms	-	Vergleich	wie nach der Aussage seines Vaters	-
+73a:6.12	דִּשְׁמוּאֵל	ד/שמואל	ATr/Np	-	g	Samuels	-
+73a:13.10	הַמְדוּלְדָּל	ה/דלדל	HTd/VPrmsa	-	a	das lose herabhängt	-
+73a:16.14	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+73a:18.14	הַמְדוּלְדָּל	ה/דלדל	HTd/VPrmsa	-	a	das lose herabhängt	-
+73b:3.30	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+73b:5.13	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+73b:5.17	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+74a:3.20	דְּעוֹשָׂה	ד/עשה	HTr/Vqrfsa	-	p	der bewirkt	-
+74a:3.21	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+74a:3.28	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+74a:4.10	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+74a:4.14	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+74a:4.35	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+74a:4.39	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+74a:7.16	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+74b:2.20	וְגִידוֹ	ו/גיד	HC/Ncmsc/Sp3ms	-	o	und seine Sehne	-
+74b:3.5	דִּשְׁלִיל	ד/שליל	ATr/Ncmsa	-	g	des Fötus	-
+74b:4.9	מְחַטֵּט	חטט	HVprmsa	-	p	er sucht gründlich	-
+74b:4.23	גּוֹמְמוֹ	גמם	HVqrmsa/Sp3ms	-	p	er schneidet ihn bündig ab	-
+74b:4.25	הַשּׁוֹפִי	ה/שופי	HTd/Ncmsa	-	B	der Wölbung des Hüftknochens	Vergleichsangabe aus Maʾagarim 33628 mit שפי HNcmsa.
+74b:12.9	פּוֹדִין	פדה	HVqrmpa	-	p	man löst aus	-
+74b:17.20	הַמִּתְקַשְׁקֵשׁ	ה/קשקש	HTd/Vtrmsa	-	a	die in der Schale klappert	-
+74b:22.14	נִטְמָא	טמא	HVNp3ms	-	p	es wurde unrein	Nach dem Gang auf den Friedhof tritt Unreinheit ein. Die Punktierung stützt Nifal. Die Chullin-Liste nennt „wurde unrein“.
+75a:5.7	מְקַרְטֵעַ	קרטע	HVprmsa	-	a	der zappelt	-
+75a:7.8	דִּנְפִישָׁא	ד/נפיש	ATr/Aafsa	-	y	dass sie groß ist	Bezieht sich auf die Lebenskraft. Die Chullin-Liste nennt „dass groß ist“.
+75a:7.9	חַיּוּתַהּ	חיותא	ANcfsc/Sp3fs	-	s	ihre Lebenskraft	-
+75a:7.13	נְפִישָׁא	נפיש	AAafsa	-	y	groß	-
+75a:7.14	חַיּוּתַיְיהוּ	חיותא	ANcfsc/Sp3mp	-	s	ihre Lebenskraft	-
+75a:14.5	מַיעֲטֵיהּ	מעט	AVpp3ms/Sp3ms	-	p	er schloss ihn aus	-
+75b:10.33	תְּמִיהֵי	תמיהא	ANcmpa	-	o	ungewöhnliche Umstände	-
+75b:12.9	דֵּיבָא	דיבא	ANcmsd	-	s	ein Wolf	-
+75b:12.12	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Vorsprache gilt Rav Aschi. ל gibt die Richtung an. Die Chullin-Liste nennt „vor ihn“.
+76a:3.19	אַרְכּוּבָּה	ארכובה	HNcfsa	-	B	Gelenk	-
+76a:3.21	בְּאַרְכּוּבָּה	ב/ארכובה	HR/Ncfsa	-	b	beim Gelenk	-
+76a:3.22	הַנִּמְכֶּרֶת	ה/מכר	HTd/VNrfsa	-	a	das verkauft wird	Die Chullin-Liste nennt „verkauft werden“.
+76a:5.16	צוֹמֶת	צומת	HNcmsc	-	s	das Bündel	-
+76a:5.23	צוֹמֶת	צומת	HNcmsc	-	s	das Bündel	-
+76a:6.7	וְצוֹמֶת	ו/צומת	HC/Ncmsc	-	s	und das Bündel	-
+76a:6.8	הַגִּידִים	ה/גיד	HTd/Ncmpa	-	g	der Sehnen	Die Chullin-Liste nennt „Sehne“.
+76a:7.15	מִצּוֹמֶת	מן/צומת	HR/Ncmsc	-	R	vom Bündel	-
+76a:9.17	וּמִצּוֹמֶת	ו/מן/צומת	HC/R/Ncmsc	-	R	und vom Bündel	-
+76a:9.23	וּמִצּוֹמֶת	ו/מן/צומת	HC/R/Ncmsc	-	R	und vom Bündel	-
+76a:9.27	צוֹמֶת	צומת	HNcmsc	-	s	das Bündel	-
+76a:9.29	וְאַרְכּוּבָּה	ו/ארכובה	HC/Ncfsa	-	Thema	und das Gelenk	-
+76a:10.9	מְתַתֵּי	תתי	AVprmsa	-	p	er setzt tiefer an	-
+76a:12.9	דְּאַגַּרְמָא	ד/א/גרמא	ATr/R/Ncmsd	-	a	der am Knochen liegt	-
+76a:12.18	דְּאַגַּרְמָא	ד/א/גרמא	ATr/R/Ncmsd	-	a	der am Knochen liegt	-
+76a:12.19	וּלְגָיו	ו/ל/גיו	AC/R/D	-	R	und nach innen	-
+76a:14.6	צוֹמֶת	צומת	HNcmsc	-	s	das Bündel	-
+76a:14.7	הַגִּידִים	ה/גיד	HTd/Ncmpa	-	g	der Sehnen	Die Chullin-Liste nennt „Sehne“.
+76a:14.11	צוֹמְתִין	צמת	HVqrmpa	-	p	sie laufen zusammen	-
+76a:14.42	צוֹמְתִין	צמת	HVqrmpa	-	p	sie laufen zusammen	-
+76a:15.5	בַּטְדֵי	בטרא	ANcmpa	-	z	Handgriffe	Schreibung בטדי nach Jastrow zu בטרא. Der Maßwert ist unsicher.
+76a:15.11	בְּלִיטִי	בלט	AVqsmpa	-	p	sie treten hervor	-
+76a:16.1	אַשּׁוּנֵי	אשון	AAampa	-	y	fest	-
+76b:1.7	דְּזִיגִי	ד/זיג	ATr/Aampa	-	y	dass sie durchscheinend sind	-
+76b:2.10	אַלִּימָא	אלים	AAamsd	-	a	dick	-
+76b:2.14	אַלִּימָא	אלים	AAamsd	-	s	der dicke	-
+76b:2.15	אַזְדָּא	אזל	AVqp3fs	-	p	sie ging verloren	-
+76b:2.20	אַזְדָּא	אזל	AVqp3fs	-	p	sie ging verloren	-
+76b:2.30	אַלִּימָא	אלים	AAamsd	-	s	der dicke	-
+76b:3.20	עוֹפָא	עופא	ANcmsd	-	o	einen Vogel	-
+76b:13.12	הַמְדוּלְדָּל	ה/דלדל	HTd/VPrmsa	-	a	das lose herabhängt	-
+76b:14.5	אַפִּירְכֵי	א/פירכא	AR/Ncfpa	-	b	nach Einwänden	-
+76b:15.6	כִּדְדָחֵינַן	כ/ד/דחי	AR/Tr/Vqrmpa	1cp	Vergleich	wie wir widerlegen	-
+76b:17.31	הֶקֵּיפוֹ	היקף	HNcmsc/Sp3ms	-	g	seines Umfangs	-
+76b:17.41	הֶקֵּיפוֹ	היקף	HNcmsc/Sp3ms	-	g	seines Umfangs	-
+76b:21.3	רַכִּין	רך	HAampa	-	a	weiche	-
+77a:5.7	קוּרְטִיתָא	קורטיתא	ANcfsd	-	s	ein Splitter	-
+77a:5.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי nimmt Abaje vorweg. ל gibt die Richtung an. Die Chullin-Liste nennt „vor ihn“.
+77a:6.16	סַכִּינֵיהּ	סכינא	ANcmsc/Sp3ms	-	s	sein Messer	-
+77a:6.18	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Hier bezieht sich das Suffix auf den zuvor genannten Rava. Das Ziel ist bereits aus der Aufforderung bekannt. Die Chullin-Liste nennt „vor ihn“.
+77a:7.9	מִתְמַסְמֵס	מסמס	HVtrmsa	-	p	es wird breiig	-
+77a:7.13	מִתְמַסְמֵס	מסמס	HVtrmsa	-	p	es wird breiig	-
+77a:10.11	נִקְדַּר	קדר	HVNp3ms	-	p	es wurde ausgeschnitten	-
+77a:10.15	וּפְשַׁטְנָא	ו/פשט	AC/Vqp1cp	-	p	und wir klärten	-
+77a:10.28	מְסָרְטוֹ	שרט	HVprmsa/Sp3ms	-	p	man ritzt es	-
+77a:14.8	בהמה	בהמה	HNcfsa	-	q	Vieh	Variante ohne Präposition.
+77b:3.15	בַּטְּלָפַיִם	ב/ה/טלף	HR/Td/Ncmda	-	b	an den Hufen	-
+77b:10.27	וְלָדוֹת	ולד	HNcmpa	-	g	Jungtiere	-
+78a:1.11	וְלִיבְעֻי	ו/בעי	AC/Vqi3mp	-	p	und sie sollen erbitten	-
+78b:2.5	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um die Fälle zu trennen	Der Infinitiv gibt an, wozu das Wort או benötigt wird. Die Chullin-Liste nennt „teilen“.
+78b:4.12	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	die Fälle zu unterscheiden	מנא ליה fragt nach der Grundlage der Unterscheidung. Auf ל folgt der Infinitiv. Die Chullin-Liste nennt „teilen“.
+79a:9.20	וְצַד	ו/צד	HC/Ncmsc	-	s	und der Anteil	-
+79a:11.28	צְנִיף	צניף	AAamsa	-	y	schrill	-
+79a:11.35	רַבְרְבָן	רברב	AAafpa	-	y	groß	-
+79a:11.41	זוּטְרָן	זוטר	AAafpa	-	y	klein	-
+79a:13.7	מְעַיְּילַתְּ	עלל	AVarmsa	2ms	p	du führst hinein	-
+79a:13.9	כּוּדַנְיָיתָא	כודניא	ANcfpd	-	o	die Maultierstuten	-
+79a:13.10	בְּרִיסְפַּק	ב/ריספק	AR/Ncmsa	-	b	ins Gespann	-
+79b:3.19	צְבִיָּיה	צבייה	HNcfsa	-	y	eine Gazelle	Vergleichsangabe aus Maʾagarim 27140 mit צביה HNcfsa.
+79b:4.17	תְּיָישָׁה	תיישה	HNcfsa	-	y	eine Ziege	Vergleichsangabe aus Maʾagarim 34644 mit תישה HNcfsa.
+79b:8.10	דְּ״שֶׂה	ד/שה	HTr/Ncbsa	-	q	dass „Stück Kleinvieh“	-
+79b:12.5	הַתְּיָישָׁה	ה/תיישה	HTd/Ncfsa	-	B	die Ziege	Vergleichsangabe aus Maʾagarim 34644 mit תְּיָשָׁה.
+79b:13.1	וּמִדִּלְרַבָּנַן	ו/מן/ד/ל/רבנן	AC/R/Tr/R/Ncmpa	-	b	und daraus, dass für die Gelehrten	-
+79b:15.14	שֶׂה	שה	HNcbsa	-	q	„Stück Kleinvieh“	-
+79b:16.5	שֶׂה	שה	HNcbsa	-	q	„Stück Kleinvieh“	-
+80a:4.3	בְּ״שֶׂה	ב/שה	HR/Ncbsa	-	q	über „Stück Kleinvieh“	-
+80a:6.12	שֶׂה	שה	HNcbsa	-	q	„Stück Kleinvieh“	-
+80a:8.13	שֶׂה	שה	HNcbsa	-	q	„Stück Kleinvieh“	-
+80a:8.18	וּמַלְקֵינַן	ו/לקי	AC/Varmpa	1cp	p	und wir verhängen Schläge	-
+80a:12.42	דּוּשַׁאי	דושאי	HNp	-	N	Duschai	-
+80a:13.12	דְּבָאלָא	ד/באלא	ATr/Ncmsd	-	a	aus der Wildnis	עזי דבאלא sind nach Jastrow Wildziegen.
+80a:16.17	דְּאַקּוֹ	ד/אקו	ATr/Ncmsa	-	g	des Steinbocks	-
+80a:17.20	דִּתְאוֹ	ד/תאו	ATr/Ncmsa	-	g	des Wildrinds	-
+80a:18.15	דְּבָאלָא	ד/באלא	ATr/Ncmsd	-	a	aus der Wildnis	עזי דבאלא sind nach Jastrow Wildziegen.
+80a:19.14	מִדִּמְתַרְגְּמִינַן	מן/ד/תרגם	AR/Tr/Vprmpa	1cp	b	daraus, dass wir übersetzen	-
+80a:19.15	תּוֹרְבָּלָא״	תורבלא	ANcmsd	-	q	„Wildrind“	-
+80a:19.35	דְּעֵז	ד/עז	ATr/Ncfsa	-	g	der Ziege	-
+80a:20.10	דְּאַקּוֹ	ד/אקו	ATr/Ncmsa	-	g	des Steinbocks	-
+80a:20.19	דְּתָאוֹ	ד/תאו	ATr/Ncmsa	-	g	des Wildrinds	-
+80b:6.14	בְּ״לֹא	ב/לא	HR/Tn	-	q	unter „nicht“	-
+80b:7.14	בְּ״לֹא	ב/לא	HR/Tn	-	q	unter „nicht“	-
+80b:8.5	דְּ״אוֹתוֹ	ד/את	HTr/To/Sp3ms	-	q	von „ihn“	Verweis auf das Verbot אותו ואת בנו.
+80b:8.9	נוּכְרָאֵי	נוכראה	AAampa	-	a	andere	-
+80b:9.6	נוּכְרָאֵי	נוכראה	AAampa	-	a	andere	-
+80b:10.5	דְּ״אוֹתוֹ	ד/את	HTr/To/Sp3ms	-	q	von „ihn“	Verweis auf das Verbot אותו ואת בנו.
+80b:11.5	דְּ״אוֹתוֹ	ד/את	HTr/To/Sp3ms	-	q	von „ihn“	Verweis auf das Verbot אותו ואת בנו.
+80b:11.10	נוּכְרָאֵי	נוכראה	AAampa	-	a	andere	-
+80b:11.15	דְּ״אוֹתוֹ	ד/את	HTr/To/Sp3ms	-	q	von „ihn“	Verweis auf das Verbot אותו ואת בנו.
+80b:11.21	נוּכְרָאֵי	נוכראה	AAampa	-	a	andere	-
+81a:1.1	נִתְּקוֹ	נתק	HVpp3ms/Sp3ms	-	p	er verwies es auf ein Gebot	Die Punktierung נִתְּקוֹ spricht für Piel mit Objektsuffix. Gemeint ist die Zuordnung zur positiven Vorschrift. Die Chullin-Liste nennt „löste es heraus“.
+81a:2.5	אַפְטוֹרִיקִי	אפטוריקי	HNp	-	n	Aftoriki	-
+81a:2.7	אַפְטוֹרִיקִי	אפטוריקי	HNp	-	n	Aftoriki	-
+82a:7.2	קִיחָה״	קיחה	HNcfsa	-	q	das Wort „Nehmen“	-
+82a:7.3	קִיחָה״	קיחה	HNcfsa	-	q	das Wort „Nehmen“	-
+82b:1.9	תִשְׁחוֹט״	שחט	HVqi2ms	-	q	du sollst schlachten	-
+82b:2.8	תִשְׁחוֹט״	שחט	HVqi2ms	-	q	du sollst schlachten	-
+82b:10.8	הַתְרָאוֹת	התראה	HNcfpa	-	B	Verwarnungen	Vergleichsangabe aus Maʾagarim 311099 mit התריה HNcfpa.
+82b:10.39	וּבְהַתְרָאָה	ו/ב/התראה	HC/R/Ncfsa	-	b	und bei einer Verwarnung	Vergleichsangabe aus Maʾagarim 311099 mit ו/ב/התריה HC/R/Ncfsa.
+82b:14.24	הַתְרָאוֹת	התראה	HNcfpa	-	B	Verwarnungen	Vergleichsangabe aus Maʾagarim 311099 mit התריה HNcfpa.
+82b:16.15	וּבְהַתְרָאָה	ו/ב/התראה	HC/R/Ncfsa	-	b	und bei einer Verwarnung	Vergleichsangabe aus Maʾagarim 311099 mit ו/ב/התריה HC/R/Ncfsa.
+83a:3.26	הַתְרָאוֹת	התראה	HNcfpa	-	B	Verwarnungen	Vergleichsangabe aus Maʾagarim 311099 mit התריה HNcfpa.
+83a:10.18	לַן	ל	AR/Sp1cp	-	i	uns	In קמשמע לן gehört die Personenangabe unmittelbar zur Präposition ל. Die Chullin-Liste nennt „uns“.
+83a:11.12	כְּשֶׁמָּשַׁךְ	כ/ש/משך	HR/Tr/Vqp3ms	-	d	wenn er durch Ziehen erworben hat	-
+83b:6.7	וְלִיבַטְּלֵיהּ	ו/בטל	AC/Vpi3ms/Sp3ms	-	p	und er soll es dauerhaft belassen	-
+83b:6.8	קָמוֹסֵיף	קא/יסף	HT/Vhrmsa	-	p	er fügt hinzu	-
+83b:7.2	לִיבַטְּלֵיהּ	בטל	AVpi3ms/Sp3ms	-	p	er soll es dauerhaft belassen	-
+83b:8.8	כִּסּוּי	כיסוי	HNcmsa	-	o	die Bedeckung	-
+83b:11.1	וְלִיגְרְרֵיהּ	ו/גרר	AC/Vqi3ms/Sp3ms	-	p	und er soll es abschaben	-
+83b:11.2	וְלִיכַסְּיֵהּ	ו/כסי	AC/Vpi3ms/Sp3ms	-	p	und er soll es bedecken	-
+84a:1.2	וְלִיכַסִּינְהוּ	ו/כסי	AC/Vpi3ms/Sp3mp	-	p	und er soll sie bedecken	-
+84a:5.18	וְכִסּוּי	ו/כיסוי	HC/Ncmsa	-	e	und Bedeckung	-
+84a:5.24	וְכִסּוּי	ו/כיסוי	HC/Ncmsa	-	e	und Bedeckung	-
+84a:6.13	וְכִסּוּי	ו/כיסוי	HC/Ncmsa	-	e	und Bedeckung	-
+84a:6.19	וְכִסּוּי	ו/כיסוי	HC/Ncmsa	-	e	und Bedeckung	-
+84a:10.6	קַיְימָא	קום	AVqrfsa	-	p	es steht fest	-
+84a:10.17	לְכִסּוּי	ל/כיסוי	HR/Ncmsa	-	b	hinsichtlich der Bedeckung	-
+84a:17.10	נִצּוֹדִין	צוד	HVNrmpa	-	p	sie sind gefangen	-
+84a:17.15	אֲוָוזִין	אווז	HNcmpa	-	Vergleich	Gänse	Vergleichsangabe aus Maʾagarim 737 mit אוז HNcmpa.
+84a:22.25	לַחֶנְוָונִי	ל/ה/חנווני	HR/Td/Ncmsa	-	i	dem Händler	Vergleichsangabe aus Maʾagarim 10949 mit חֶנְוָנִי.
+84a:23.6	מַלְבּוּשֶׁךָ	מלבוש	HNcmsc/Sp2ms	-	s	deine Kleidung	-
+84a:23.9	עַתּוּדִים״	עתוד	HNcmpa	-	q	Böcke	-
+84a:23.15	עַתּוּדִים	עתוד	HNcmpa	-	o	Böcke	-
+84a:23.19	עַתּוּדִים	עתוד	HNcmpa	-	o	Böcke	-
+84b:2.8	דְּפוֹשְׁרִין	ד/פושר	ATr/Aampa	-	g	mit lauwarmem Wasser	-
+84b:2.28	צִיבַיָּא	ציביא	ANcmpa	-	o	Gewürzhölzer	Nach Jastrow zu ציביא.
+84b:2.32	צִיבַיָּא	ציביא	ANcmpa	-	o	Gewürzhölzer	Nach Jastrow zu ציביא.
+84b:2.40	צִיבַיָּא	ציביא	ANcmpa	-	o	Gewürzhölzer	Nach Jastrow zu ציביא.
+84b:3.39	פְּסֵידַיְיהוּ	פסידא	ANcmsc/Sp3mp	-	s	der Verlust an ihnen	-
+84b:5.16	אֶשְׁתּוֹמָא	אשתומא	ANcmsd	-	o	Unsinn	Nach Jastrow zu אשתומא Zurückweisung einer Lehraussage.
+84b:5.18	לִישְׁמְטוּהּ	שמט	AVqi3mp/Sp3ms	-	p	sie sollen ihn abziehen	-
+84b:6.15	וַדָּאוֹ	ודאי	HNcmsc/Sp3ms	-	s	sein eindeutiger Fall	-
+84b:10.5	וַדָּאוֹ	ודאי	HNcmsc/Sp3ms	-	s	sein eindeutiger Fall	Vergleichsangabe aus Maʾagarim 8542 mit וַדַּאי.
+84b:10.9	וַדָּאוֹ	ודאי	HNcmsc/Sp3ms	-	s	sein eindeutiger Fall	-
+85a:12.12	טֶבַח	טבח	HNcmsa	-	q	Schlachtung	-
+85b:3.23	תַּהֲנֵי	הני	AVai3fs	-	p	sie möge wirksam sein	-
+85b:6.7	תַּהֲנֵי	הני	AVai3fs	-	p	sie möge wirksam sein	-
+85b:7.39	וְאֵי	ו/אי	HC/Ti	-	f	und welche	-
+85b:9.20	מְטַהֲרָה	טהר	HVprfsa	-	p	sie macht rein	-
+85b:10.10	בַּעֲזָרָה	ב/ה/עזרה	HR/Td/Ncfsa	-	R	im Tempelhof	-
+85b:12.5	יָאנִיבָא	יאניבא	ANcmsd	-	s	ein Flachsschädling	-
+85b:12.8	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי nimmt Rabbi vorweg. ל gibt das Ziel der Vorsprache an. Die Chullin-Liste nennt „vor ihn“.
+85b:12.13	עוֹפָא	עופא	ANcmsd	-	o	einen Vogel	-
+85b:12.16	בּוּבִיתָא	בוביתא	ANcfsd	-	B	einem Wasserablauf	Vgl. Jastrow zu בביתא.
+85b:16.9	וּנְחִירָתוֹ	ו/נחירה	HC/Ncfsc/Sp3ms	-	s	und seine Tötung ohne rituelle Schlachtung	-
+86a:3.23	וּנְחִירָתוֹ	ו/נחירה	HC/Ncfsc/Sp3ms	-	s	und seine Tötung ohne rituelle Schlachtung	-
+86a:4.4	יָאנִיבָא	יאניבא	ANcmsd	-	s	ein Flachsschädling	-
+86a:4.17	מִשֶּׁעָלוּ	מן/ש/עלה	HR/Tr/Vqp3cp	-	D	seit sie hinaufzogen	Vergleichsangabe aus Maʾagarim 17852 mit מִן.
+86a:5.5	אַדִּידְהוּ	א/דיד	AR/Pp3mp	-	b	für sie selbst	-
+86b:3.10	דְּאַחֲרִיתָא	ד/אחריתא	ATr/Aafsd	-	a	die aus dem letzten Fall	-
+86b:4.37	דְּמִיצְטַרְכָא	ד/צרך	ATr/Virfsa	-	p	dem sie nötig ist	-
+86b:5.22	דֶּאֱישַׁיְּילֵיהּ	ד/שאל	ATr/Vpi1cs/Sp3ms	-	p	dass ich ihn hätte fragen können	-
+86b:6.23	דְּאַחֲרִיתָא	ד/אחריתא	ATr/Aafsd	-	a	die aus dem letzten Fall	-
+86b:8.27	כִּסּוּי	כיסוי	HNcmsa	-	s	eine Bedeckung	-
+86b:8.34	כִּסּוּי	כיסוי	HNcmsa	-	s	eine Bedeckung	-
+86b:10.25	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um die Fälle zu trennen	Der Infinitiv bezeichnet die Funktion des zitierten או. Die Chullin-Liste nennt „teilen“.
+86b:13.45	לְכִסּוּי	ל/כיסוי	HR/Ncmsa	-	b	für die Bedeckung	-
+87a:9.15	לוּיָאנוּס	לויאנוס	HNp	-	N	Lujanus	-
+87a:13.12	כְּשֶׁרִשּׁוּמוֹ	כ/ש/רישום	HR/Tr/Ncmsc/Sp3ms	-	d	wenn seine Spur	-
+87b:6.8	אַדְּמוּמִית	אדמומית	HNcfsa	-	g	von Rötung	-
+87b:7.16	שֶׁתִּמְּדוֹ	ש/תמד	HTr/Vpp3ms/Sp3ms	-	p	dass er es mit Wasser versetzte	-
+87b:8.10	שֶׁנִּתְמְדוּ	ש/תמד	HTr/VNp3cp	-	p	dass sie mit Wasser vermischt wurden	-
+87b:9.3	מִנְּהַרְבִּיל	מן/נהרביל	HR/Np	-	R	aus Neharbil	-
+87b:9.5	בִּצְלַלְתָּא	ב/צללתא	AR/Ncfsd	-	b	beim klaren Anteil	-
+87b:10.11	אַדְּמוּמִית	אדמומית	HNcfsa	-	g	von Rötung	-
+87b:10.15	וּמַשְׁקֵה	ו/משקה	HC/Ncmsc	-	s	und die Flüssigkeit	-
+88a:4.1	דָּם	דם	HNcmsa	-	Thema	Blut	-
+88a:4.2	הַנִּיתָּז	ה/נתז	HTd/VNrmsa	-	a	das verspritzte	-
+88a:4.9	שֶׁדַּם	ש/דם	HTr/Ncmsa	-	o	dass man das Blut	Objekt zum folgenden לכסות.
+88a:4.10	הַנִּיתָּז	ה/נתז	HTd/VNrmsa	-	a	das verspritzte	-
+88a:4.11	וְשֶׁעַל	ו/ש/על	HC/Tr/R	-	a	und das auf	Die Chullin-Liste nennt „und das auf“.
+88a:5.12	הַנִּיתָּז	ה/נתז	HTd/VNrmsa	-	a	das verspritzte	-
+88a:9.8	דְּמִיפְּרִיךְ	ד/פרך	ATr/Virmsa	-	p	das zerbröckelt	-
+88a:10.25	וּשְׁחִיקַת	ו/שחיקה	HC/Ncfsc	-	s	und der Abrieb	-
+88a:10.27	וּשְׁחִיקַת	ו/שחיקה	HC/Ncfsc	-	s	und der Abrieb	-
+88b:1.1	וּנְסוֹרֶת	ו/נסורת	HC/Ncfsa	-	s	und Sägemehl	Vergleichsangabe aus Maʾagarim 20539 mit נסרת HNcmsa.
+88b:1.21	וּשְׁחִיקַת	ו/שחיקה	HC/Ncfsc	-	s	und der Abrieb	-
+88b:6.13	וּמֵהָא	ו/מן/הא	AC/R/Pdxfs	-	b	und aus dieser	-
+88b:6.14	מַתְנִיתָא	מתניתא	ANcfsd	-	B	Baraita	Ergänzung zu ומהא.
+88b:9.5	וְהַכְּחוֹל	ו/ה/כחול	HC/Td/Ncmsa	-	o	und die Augenschminke	-
+88b:9.6	וְנִקְרַת	ו/נקרה	HC/Ncfsc	-	o	und der Staub	-
+88b:9.7	פִּיסּוּלִין	פיסול	HNcmpa	-	g	behauener Mühlsteine	Nach Jastrow zu נקרה und פיסול.
+88b:9.11	הַזַּרְנִיךְ	ה/זרניך	HTd/Ncmsa	-	o	das Auripigment	Vergleichsangabe aus Maʾagarim 9671 mit זַרְנִיךְ.
+89a:3.6	נִשְׁתַּנָּה	שנה	HVDp3ms	-	p	unterscheidet sich	Die Frage vergleicht die blaue Farbe mit anderen Farben. Das נ kennzeichnet Nitpael. Die Chullin-Liste nennt „hat sich geändert“.
+89a:3.38	דְּמוּת	דמות	HNcfsc	-	s	die Gestalt	-
+89a:5.32	בָּכֶם	ב	HR/Sp2mp	-	b	an euch	-
+89a:5.40	חוֹשְׁקַנִי	חשק	HVqrmsa	1cs	p	ich habe Gefallen	-
+89a:5.41	בָּכֶם	ב	HR/Sp2mp	-	b	an euch	-
+89a:7.30	עָב״	עב	HNcbsa	-	g	einer Wolke	-
+89a:8.47	בְּלִימָה״	בלימה	HNcfsa	-	B	dem Nichts	Die Auslegung verbindet das Wort mit בלם „sich zurückhalten“.
+89a:9.10	שֶׁבּוֹלֵם	ש/בלם	HTr/Vqrmsa	-	p	der zurückhält	-
+89a:9.19	בְּלִימָה״	בלימה	HNcfsa	-	B	dem Nichts	Die Auslegung verbindet das Wort mit בלם „sich zurückhalten“.
+89a:12.21	קְבִיצָה	קביצה	HNcfsa	-	e	Einsammeln	-
+89a:12.27	קְבִיצָה	קביצה	HNcfsa	-	e	Einsammeln	-
+89b:1.13	לְכִסּוּי	ל/כיסוי	HR/Ncmsa	-	b	für die Bedeckung	-
+89b:12.21	נקשרו	קשר	HVNp3cp	-	p	sie wurden verbunden	Variante neben נתקשרו.
+90a:7.6	בַּהֲוָויָיתָן	ב/הוויה	HR/Ncfsc/Sp3fp	-	D	bei ihrer Entstehung	-
+90a:11.18	וְהַטְּלָפַיִם	ו/ה/טלף	HC/Td/Ncmda	-	s	und die Hufe	-
+90a:14.19	וְהַטְּלָפַיִם	ו/ה/טלף	HC/Td/Ncmda	-	s	und die Hufe	-
+90a:15.9	בְּפוֹקְעִין	ב/פקע	HR/Vqrmpa	-	b	bei den abgesprungenen Teilen	-
+90a:17.9	אַרֹאשָׁהּ	א/ראש	AR/Ncmsc/Sp3fs	-	b	auf ihren Kopf	-
+90b:4.14	דֵּיכִי	דיכי	APdxms	-	h	dieser	Mit מרי als Ausruf über den Urheber der Lehre. Die Form bleibt unsicher.
+90b:10.1	הִשְׁקוּ	שקה	HVhp3cp	-	p	sie tränkten	Vergleichsangabe aus Maʾagarim 33787 mit שקי HVhp3cp.
+90b:15.22	נִימָה	נימה	HNcfsa	-	B	Faden	-
+90b:15.23	וְנִימָה	ו/נימה	HC/Ncfsa	-	F	und jeden einzelnen Faden	-
+90b:20.15	לֵיכְלֵיהּ	אכל	AVqi3ms/Sp3ms	-	p	er soll ihn essen	-
+91a:14.8	בְּהֵאָבְקוֹ	ב/אבק	HR/VNc/Sp3ms	-	D	als er rang	-
+91a:14.11	שֶׁחוֹבֵק	ש/חבק	HTr/Vqrmsa	-	p	der umarmt	-
+91a:15.7	נִדְמָה	דמה	HVNp3ms	-	p	er erschien	כגוי bezeichnet die Gestalt, in der er erschien. Die Punktierung entspricht dem Nifalperfekt. Die Chullin-Liste nennt „er erschien“.
+91a:17.4	וְנַשְּׁיֵיהּ	ו/נשי	AC/Vpp3ms/Sp3ms	-	p	und er verrenkte ihm das Gelenk	Wortspiel mit גיד הנשה.
+91a:18.3	בְּהֵאָבְקוֹ	ב/אבק	HR/VNc/Sp3ms	-	D	als er rang	-
+91a:18.10	לִכְאִידַּךְ	ל/כ/אידך	AR/R/Pdxms	-	b	für einen Fall wie den anderen	-
+91a:18.23	מַרְגְּלוֹתָם	מרגלה	HNcfpc/Sp3mp	-	R	von ihren Füßen	-
+91a:18.29	בְּהֵאָבְקוֹ	ב/אבק	HR/VNc/Sp3ms	-	D	als er rang	-
+91a:21.9	טֶבַח	טבח	HNcmsa	-	o	ein Schlachttier	-
+91a:23.1	וַיֵּאָבֵק	ו/אבק	HC/VNw3ms	-	p	und er rang	-
+91b:5.13	אִימָאוּם	אימאום	HNp	-	g	von Emmaus	-
+91b:6.12	מִבְּאֵר	מן/באר	HR/Np	-	R	aus Beʾer	Erster Bestandteil von Beʾer Schewa.
+91b:9.4	מֻצָּב	נצב	HVHrmsa	-	a	aufgestellt	-
+91b:9.10	סוּלָּם	סולם	HNcmsa	-	g	der Leiter	-
+91b:15.17	הַשָּׁרֵת	ה/שרת	HTd/Ncmsa	-	g	des Dienstes	In der festen Bezeichnung מלאכי השרת ist der zweite Teil nominal gebraucht. Auch ein substantivierter Infinitiv ist denkbar.
+91b:17.12	בְּרׇן	ב/רנן	HR/Vqc	-	D	beim Jubeln	-
+92a:2.6	וַיִּתְחַנֶּן	ו/חנן	HC/Vtw3ms	-	p	und er flehte	-
+92a:3.2	וַיִּתְחַנֶּן	ו/חנן	HC/Vtw3ms	-	p	und er flehte	-
+92a:7.9	שְׂרִיגִים״	שריג	HNcmpa	-	q	Reben	-
+92a:12.2	נִצָּה״	נץ	HNcmsc/Sp3fs	-	s	ihre Blüte	Zitat aus Gen 40,10. Die Punktierung lässt auch נצה als Nomen zu.
+92a:12.17	אֶגְאָלְתִּי״	גאל	HVhp1cs	-	p	ich befleckte	Unregelmäßiger Anlaut im Zitat aus Jes 63,3. Stammbildung unsicher.
+92a:14.16	כְּוָותָךְ	כוות	AR/Sp2ms	-	Vergleich	wie du	-
+92a:15.25	קְנוֹקָנוֹת	קנוקנת	HNcfpa	-	s	Ranken	-
+92a:16.8	עָלַיָּא	עלה	ANcmpd	-	B	die Blätter	-
+92a:16.9	דְּאִילְמָלֵא	ד/אילמלא	ATr/C	-	k	denn wären nicht	-
+92a:16.10	עָלַיָּא	עלה	ANcmpd	-	s	die Blätter	-
+92a:16.12	מִתְקַיְּימָן	קיים	AVPrfpa	-	p	sie bestehen	-
+92a:20.3	וְרוּבַּיְיהוּ	ו/רוב	AC/Ncmsc/Sp3mp	-	s	und die meisten von ihnen	-
+92a:20.8	אַפְּתָא	אפתא	ANcfsd	-	B	dem Vorbau	Bezeichnung einer Synagoge nach Jastrow zu אפתא.
+92b:1.10	בְּמָקוֹלִין	ב/מקולין	HR/Ncmpa	-	R	auf dem Fleischmarkt	-
+92b:5.4	דִּשְׁלִיל	ד/שליל	ATr/Ncmsa	-	g	des Fötus	-
+92b:7.11	מְחַטֵּט	חטט	HVprmsa	-	p	er sucht gründlich	-
+92b:7.25	גּוֹמְמוֹ	גמם	HVqrmsa/Sp3ms	-	p	er schneidet ihn bündig ab	-
+92b:7.27	הַשּׁוֹפִי	ה/שופי	HTd/Ncmsa	-	B	der Wölbung des Hüftknochens	Vergleichsangabe aus Maʾagarim 33628 mit שפי HNcmsa.
+92b:10.7	מְחַטֵּט	חטט	HVprmsa	-	p	er sucht gründlich	-
+92b:10.19	חֲטִיטָה	חטיטה	HNcfsa	-	s	gründliches Auslösen	-
+92b:11.14	קְנוֹקָנוֹת	קנוקנת	HNcfpa	-	o	die Verästelungen	-
+92b:12.30	קְנוֹקָנוֹת	קנוקנת	HNcfpa	-	o	die Verästelungen	-
+92b:14.2	מְמַרְטֵט	מרטט	AVprmsa	-	p	er zupfte heraus	-
+92b:14.6	מְמַרְטֵט	מרטט	AVprmsa	-	p	er zupfte heraus	-
+92b:14.10	גָּאֵים	גמם	AVqrmsa	-	p	er schnitt bündig ab	-
+93a:4.11	הֶמְסֵס	המסס	HNcmsa	-	B	dem Blättermagen	-
+93a:4.14	אסורין	אסר	HVqsmpa	-	y	verboten	Pluralvariante neben אסור.
+93a:4.32	דִּקְלִיבוּסְתָּא	ד/קליבוסתא	ATr/Ncfsd	-	g	am Steißbein	Nach Jastrow zu קליבוסתא. Levy nennt das Hüftbein. Vergleichsangabe aus Maʾagarim 28919 mit קלבסת HNcmsa.
+93a:6.7	מְעַיָּא	מעי	ANcmpd	-	g	der Därme	-
+93a:7.5	שֶׁבָּעוֹקֶץ	ש/ב/ה/עוקץ	HTr/R/Td/Ncmsa	-	a	am Schwanzansatz	-
+93a:7.15	מִשְּׂמָאלָא	מן/שמאלא	AR/Ncmsd	-	R	links	-
+93a:7.17	מִפַּצְלִי	פצל	AVPrmpa	-	p	sie verzweigen sich	-
+93a:7.21	מִפַּצְלִי	פצל	AVPrmpa	-	p	sie verzweigen sich	-
+93a:8.16	וּדְכַפְלֵי	ו/ד/כפלא	AC/Tr/Ncmpa	-	g	und der Flanken	-
+93a:8.17	וּדְכוּלְיָתָא	ו/ד/כוליא	AC/Tr/Ncfpd	-	g	und der Nieren	-
+93a:10.8	קְרָמֵי	קרמא	ANcmpa	-	s	Häute	-
+93a:10.17	דְּכַפְלֵי	ד/כפלא	ATr/Ncmpa	-	g	der Flanken	-
+93a:10.18	וּדְכוּלְיָתָא	ו/ד/כוליא	AC/Tr/Ncfpd	-	g	und der Nieren	-
+93a:11.18	גָאֵים	גמם	AVqrmsa	-	p	er schnitt bündig ab	-
+93a:11.23	חוֹת	נחת	AVqv2ms	-	p	geh hinunter	-
+93a:11.24	בֵּיהּ	ב	AR/Sp3ms	-	R	hinein	-
+93a:13.13	קְרוּם	קרום	HNcmsa	-	s	die Haut	-
+93a:15.1	כּוּלְיָא	כוליא	ANcfsd	-	Thema	die Niere	-
+93a:15.2	אַכּוּלְיָא	א/כוליא	AR/Ncfsd	-	b	gegen die Aussage über die Niere	Vergleichsangabe aus Maʾagarim 14633 mit כִּלְיָה.
+93a:15.7	בְּעִילָּאָה	ב/עילאה	AR/Aamsd	-	b	bei der oberen Haut	-
+93b:1.13	מַסְרְחָן	סרח	AVarfpa	-	p	sie verwesen	-
+93b:2.5	מַסְרְחָן	סרח	AVarfpa	-	p	sie verwesen	-
+93b:4.18	אזַרְעָן	זרע	AVap3fp	-	p	sie bildeten Samen	-
+93b:4.22	אזַרְעָן	זרע	AVap3fp	-	p	sie bildeten Samen	-
+93b:5.2	בֵּיעֵי	ביעא	ANcfpa	-	Thema	Hoden	Hier neben Fleischstücken und Blutgefäßen genannt.
+93b:5.3	וּמְזִירְקֵי	ו/מזירקא	AC/Ncmpa	-	Thema	und Blutgefäße	-
+93b:6.24	שָׁאיְבִי	שאב	AVqrmpa	-	p	sie saugen auf	-
+93b:6.29	צָמְתִי	צמת	AVqrmpa	-	p	sie ziehen zusammen	-
+93b:6.34	מְזִירְקֵי	מזירקא	ANcmpa	-	Thema	Blutgefäße	-
+93b:7.9	אַצְּדָדִין	א/צד	AR/Ncmpa	-	R	auf den Seiten	-
+93b:7.10	מִיקְפָּא	קפי	AVqc	-	I	gerinnen	-
+93b:7.11	קָפֵי	קפי	AVqrmsa	-	p	es gerinnt	-
+93b:7.14	אַנְּחִירֵיהּ	א/נחירא	AR/Ncmpc/Sp3ms	-	R	auf seine Nasenlöcher	-
+93b:7.15	דָּץ	דוץ	AVqp3ms	-	p	er steckte hinein	-
+93b:7.16	בֵּיהּ	ב	AR/Sp3ms	-	R	hinein	-
+93b:8.3	אַנְּחִירֵיהּ	א/נחירא	AR/Ncmpc/Sp3ms	-	R	auf seine Nasenlöcher	-
+93b:8.4	וְאַבֵּית	ו/א/בית	AC/R/Ncmsc	-	R	und auf die Stelle	Vergleichsangabe aus Maʾagarim 36035 mit ב HNcmsa.
+93b:8.9	דָּץ	דוץ	AVqp3ms	-	p	er steckte hinein	-
+93b:8.10	בֵּיהּ	ב	AR/Sp3ms	-	R	hinein	-
+93b:10.11	אִיקְּלוֹדֵי	קלד	AVic	-	I	eingeschlossen sein	-
+93b:10.12	מִיקְּלִיד	קלד	AVirmsa	-	p	er ist eingeschlossen	Nach Levy zu קלד ist die Ader vom Fleisch umschlossen.
+93b:12.9	בְּכִשְׂעוֹרָה	ב/כ/שעורה	HR/R/Ncfsa	-	z	bei der Größe eines Gerstenkorns	-
+93b:14.16	בְּכִשְׂעוֹרָה	ב/כ/שעורה	HR/R/Ncfsa	-	z	bei der Größe eines Gerstenkorns	-
+93b:15.2	הַטַּבָּחִין	ה/טבח	HTd/Ncmpa	-	s	die Schlachter	-
+93b:19.10	דְּאִנַּשְׁיוּהָ	ד/נשי	ATr/Vap3mp/Sp3fs	-	p	dass sie sie in Vergessenheit geraten ließen	-
+94a:3.5	חִיתּוּכָא	חיתוכא	ANcmsd	-	s	die Schnittweise	-
+94a:6.18	לְמַבּוֹרֹיָה״	ל/מבורא	AR/Ncmsc/Sp3ms	-	o	seinen Fährmann	Nach Levy zu מבורא. Jastrow schlägt die Lesart „unseren Fährmann“ vor.
+94a:7.18	לאשקויי	ל/שקי	AR/Vac	-	I	zu trinken zu geben	Variante ohne Suffix.
+94a:7.19	לְאַשְׁקוֹיֵיהּ	ל/שקי	AR/Vac/Sp3ms	-	I	ihm zu trinken zu geben	-
+94a:8.11	תְּשַׁהֵא	שהי	AVpi2ms	-	p	du behältst	-
+94a:8.12	אִיסּוּרָא	איסורא	ANcmsd	-	o	Verbotenes	-
+94a:12.14	אוֹדְעֵיהּ	ידע	AVap3ms/Sp3ms	-	v	er teilte es ihm mit	-
+94a:12.23	דִּבְלָאו	ד/ב/לאו	ATr/R/Tn	-	d	dass auch ohne	בלאו הכי bedeutet „ohnehin“.
+94a:13.10	הַמִּתְקַשְׁקֵשׁ	ה/קשקש	HTd/Vtrmsa	-	a	der klappert	-
+94a:13.15	שֶׁמַּתְעֵהוּ	ש/תעה	HTr/Vhrmsa/Sp3ms	-	p	weil er ihn irreführt	-
+94a:14.19	שֶׁמַּתְעֵהוּ	ש/תעה	HTr/Vhrmsa/Sp3ms	-	p	weil er ihn irreführt	-
+94a:17.36	שֶׁעוֹזֵק	ש/עזק	HTr/Vqrmsa	-	p	dass er festhält	-
+94a:20.12	שֶׁמַּתְעֵהוּ	ש/תעה	HTr/Vhrmsa/Sp3ms	-	p	weil er ihn irreführt	Vergleichsangabe aus Maʾagarim 35061 mit ש/תעי HTr/Vhrmsa.
+94b:1.3	הָאַנָּסִין	ה/אנס	HTd/Ncmpa	-	B	der Gewalttäter	-
+94b:3.19	שֶׁמַּטְעֵהוּ	ש/טעה	HTr/Vhrmsa/Sp3ms	-	p	weil er ihn irreführt	-
+94b:5.17	הָאַנָּסִין	ה/אנס	HTd/Ncmpa	-	B	der Gewalttäter	-
+94b:10.2	מַכְרְזִינַן	כרז	AVarmpa	1cp	v	wir rufen aus	-
+94b:10.11	חֵילָא	חילא	ANcmsd	-	g	des Heeres	-
+94b:11.5	חֵילָא	חילא	ANcmsd	-	g	des Heeres	-
+94b:12.2	קָמַטְעֵי	קא/טעי	AT/Varmsa	-	p	er täuscht	-
+94b:12.6	דְּקָמַטְעוּ	ד/קא/טעי	ATr/T/Varmpa	-	p	die täuschen	-
+94b:13.32	דִּטְרוּחַ	ד/טרח	ATr/Vqp3mp	-	p	dass sie sich bemühten	-
+94b:14.9	דְּאַחְלֵישְׁתֵּיהּ	ד/חלש	ATr/Vap2ms/Sp3ms	-	p	dass du ihn entmutigt hast	-
+94b:14.15	מַטְעֵינַן	טעי	AVarmpa	1cp	p	wir täuschen	-
+94b:14.20	מַטְעֵי	טעי	AVarmsa	-	p	er täuscht	-
+95a:1.3	פָּיְיסַתְּ	פיס	AVqp2ms	-	p	du hättest gebeten	-
+95a:1.7	סְפַיִי	ספי	AVqp1cs	-	p	ich hätte zu essen gegeben	-
+95a:1.21	מְנָלָךְ	מנא/ל	ATi/R/Sp2ms	-	f	woher hast du das	-
+95a:1.27	וּסְפָא	ו/ספי	AC/Vqp3ms	-	p	und er gab zu essen	-
+95a:2.10	נֶאֱסוֹר	אסר	HVqi1cp	-	p	wir sollen verbieten	Vergleichsangabe aus Maʾagarim 2412 mit אסר HVqi.
+95a:2.12	הַמָּקוֹלִין	ה/מקולין	HTd/Ncmpa	-	o	die Fleischmärkte	-
+95a:3.4	מָקוֹלִין	מקולין	HNcmpa	-	Thema	Fleischmärkte	-
+95a:4.12	נֶאֱסוֹר	אסר	HVqi1cp	-	p	wir sollen verbieten	-
+95a:4.14	הַמָּקוֹלִין	ה/מקולין	HTd/Ncmpa	-	o	die Fleischmärkte	-
+95a:5.12	מָקוֹלִין	מקולין	HNcmpa	-	Thema	Fleischmärkte	-
+95a:6.12	מָקוֹלִין	מקולין	HNcmpa	-	Thema	Fleischmärkte	-
+95a:12.13	דְּאִישְׁתַּטְיָא	ד/אישתטיא	ATr/Np	-	g	von Ischtatja	Ortsname. Jastrow und Levy haben die Variante אישתטית.
+95b:4.8	עלים	עלם	AVqp3ms	-	p	er wandte ab	Lesart neben מעלים.
+95b:4.14	בְּצַיְירָא	ב/צייר	AR/Aafsa	-	b	bei einem verschnürten Stück	-
+95b:4.15	וַחֲתִימָא	ו/חתם	AC/Vqsfsa	-	a	und versiegelt	Die Chullin-Liste nennt „besiegelt“.
+95b:6.4	אוֹדֵיק	דוק	AVap3ms	-	p	er spähte	-
+95b:6.5	בְּבִזְעָא	ב/בזעא	AR/Ncmsd	-	R	durch einen Spalt	-
+95b:6.29	סְפִיתוּ	ספי	AVqp2mp	-	p	ihr hättet zu essen gegeben	-
+95b:7.5	אִיעַלּוֹמֵי	עלם	AVic	-	I	aus dem Blick geraten	-
+95b:7.8	אִיעַלַּים	עלם	AVip3ms	-	p	es geriet aus dem Blick	-
+95b:10.9	לָקֳדָם	ל/קדם	AR/R	-	r	vor	Höflichkeitsformel am Briefanfang.
+95b:10.18	לָקֳדָם	ל/קדם	AR/R	-	r	vor	Höflichkeitsformel am Briefanfang. Vergleichsangabe aus Maʾagarim 28369 mit ל/קדם HR/Ncmsa.
+95b:11.14	אִיחְזְיֵיהּ	חזי	AVqi1cs/Sp3ms	-	p	ich will ihn sehen	-
+95b:15.6	בַּחֲרוּזִין	ב/חרז	HR/Vqsmpa	-	b	bei aufgereihten Stücken	-
+95b:15.13	בַּחֲרוּזִין	ב/חרז	HR/Vqsmpa	-	b	bei aufgereihten Stücken	-
+95b:15.24	בַּחֲרוּזִין	ב/חרז	HR/Vqsmpa	-	b	bei aufgereihten Stücken	-
+95b:16.16	כַּבְדֵי	כבדא	ANcmpa	-	o	Lebern	-
+95b:16.17	וְכוּלְיָתָא	ו/כוליא	AC/Ncfpd	-	o	und Nieren	-
+95b:17.5	אִיתְּבַד	אבד	AVip3ms	-	p	es ging verloren	-
+95b:17.7	כַּרְכְּשָׁא	כרכשא	ANcmsd	-	s	ein Dickdarm	-
+95b:17.11	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rav Huna ist Ziel der Vorsprache. Das Suffix an קמי nimmt seinen Namen vorweg. Die Chullin-Liste nennt „vor ihn“.
+95b:18.3	חוֹזָאָה	חוזאה	AAgmsd	-	N	aus Chusistan	-
+95b:18.4	אִיתְּבַד	אבד	AVip3ms	-	p	es ging verloren	-
+95b:18.9	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Fall des verlorenen Fleischstücks gelangt vor Rav Nachman. ל steht vor קמי. Die Chullin-Liste nennt „vor ihn“.
+95b:19.5	אִיתְּבַד	אבד	AVip3ms	-	p	es ging verloren	-
+95b:19.7	קִיבּוּרָא	קיבורא	ANcmsd	-	s	ein Knäuel	-
+95b:19.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Der Fall des verlorenen Wollknäuels gelangt vor Rav Chisda. ל gibt die Richtung an. Die Chullin-Liste nennt „vor ihn“.
+95b:20.8	מִטְּבִיעוּת	מן/טביעות	AR/Ncfsc	-	Vergleich	als das Wiedererkennen	-
+96a:7.3	פָּיוֹלֵי	פיולי	ANp	-	N	Pajole	-
+96a:7.13	גָאֵים	גמם	AVqrmsa	-	p	er schneidet bündig ab	-
+96a:7.17	חוֹת	נחת	AVqv2ms	-	p	geh hinunter	-
+96a:7.18	בֵּיהּ	ב	AR/Sp3ms	-	R	hinein	-
+96a:7.22	חֲזֵיתָךְ	חזי	AVqp1cs/Sp2ms	-	p	ich hätte dich gesehen	-
+96a:7.23	סְפֵית	ספי	AVqp2ms	-	p	du hättest zu essen gegeben	-
+96a:8.1	אִירְתַת	רתת	AVip3ms	-	p	er zitterte	-
+96a:8.8	תִּירְתַת	רתת	AVqi2ms	-	p	du sollst zittern	Mit לא als beruhigende Aufforderung.
+96a:9.7	פָּיוֹלֵי	פיולי	ANp	-	N	Pajole	-
+96a:10.8	פָּיוֹלֵי	פיולי	ANp	-	N	Pajole	-
+96b:4.5	בְּכוּלַּיהּ	ב/כול	AR/Ncmsc/Sp3ms	-	R	im ganzen	-
+97a:1.3	דִּמְפַעְפַּע	ד/פעפע	ATr/Vprmsa	-	p	das sich ausbreitet	-
+97a:2.1	וּבְחֵלֶב	ו/ב/חלב	HC/R/Ncmsa	-	b	und bei Fett	-
+97a:3.15	כִּילְכִּית	כילכית	HNcfsa	-	s	ein kleiner Fisch	Vergleichsangabe aus Maʾagarim 14653 mit כלכית HNcfsa.
+97a:3.24	לִיטְעֲמֵיהּ	טעם	AVqi3ms/Sp3ms	-	p	er soll es kosten	-
+97a:5.17	אַקַּפִּילָא	א/קפילא	AR/Ncmsd	-	b	auf einen Koch	-
+97a:5.22	אַקַּפִּילָא	א/קפילא	AR/Ncmsd	-	b	auf einen Koch	Vergleichsangabe aus Maʾagarim 29465 mit קפילא HNcmsa.
+97b:3.2	אַטְמָהָתָא	אטמא	ANcfpd	-	s	Schenkel	Die Schenkel wurden mit dem Hüftnerv eingesalzen. Die Chullin-Liste nennt „Mauervorsprünge“.
+97b:3.3	דְּאִימְּלִיחוּ	ד/מלח	ATr/Vip3mp	-	p	die gesalzen wurden	-
+97b:9.6	וּלְשַׁעֲרִינְהוּ	ו/שער	AC/Vpi3ms/Sp3mp	-	p	und er soll sie bemessen	-
+97b:9.7	בְּפִלְפְּלִין	ב/פלפל	HR/Ncmpa	-	b	nach Pfefferkörnern	-
+97b:10.12	וּכְחָל	ו/כחל	HC/Ncmsa	-	s	und das Euter	-
+97b:11.7	וּכְחָל	ו/כחל	HC/Ncmsa	-	s	und das Euter	-
+97b:13.2	דִּבְדִידֵיהּ	ד/ב/דיד	ATr/R/Pp3ms	-	b	dass nach ihm selbst	-
+97b:14.8	וּכְחָל	ו/כחל	HC/Ncmsa	-	s	und das Euter	-
+98a:7.10	לְשַׁעוֹרֵיהּ	ל/שער	AR/Vpc/Sp3ms	-	I	es zu bemessen	-
+98a:8.13	לְשַׁעוֹרֵיהּ	ל/שער	AR/Vpc/Sp3ms	-	I	es zu bemessen	-
+98a:9.22	בִּירְיָים	ביריים	HNp	-	n	Birjajim	-
+98a:18.5	מִ״זְּרוֹעַ	מן/זרוע	HR/Ncfsa	-	q	aus „Vorderbein“	-
+98a:18.15	בְּשֵׁלָה״	בשל	HAafsa	-	q	„gekocht“	-
+98b:1.2	בְּשֵׁלָה״	בשל	HAafsa	-	q	„gekocht“	-
+98b:1.11	בְּשֵׁלָה״	בשל	HAafsa	-	q	„gekocht“	-
+98b:9.4	מֵהַאיְךְ	מן/האיך	AR/Pdxms	-	b	von jenem	-
+98b:9.7	חִדּוּשׁ	חידוש	HNcmsa	-	y	eine Sonderregel	-
+98b:9.9	וּמֵחִדּוּשׁ	ו/מן/חידוש	HC/R/Ncmsa	-	b	und aus einer Sonderregel	-
+99a:2.4	מֵהַאיְךְ	מן/האיך	AR/Pdxms	-	b	von jenem	-
+99a:2.7	חִדּוּשׁ	חידוש	HNcmsa	-	y	eine Sonderregel	-
+99a:2.9	וּמֵחִדּוּשׁ	ו/מן/חידוש	HC/R/Ncmsa	-	b	und aus einer Sonderregel	-
+99b:2.17	לְעִיסַּת	ל/עיסה	HR/Ncfsc	-	R	in einen Teig aus	-
+99b:5.10	בְּטִיל	בטל	AVqsmsa	-	p	es wird aufgehoben	-
+99b:10.4	עַיְּילַיהּ	עלל	AVpv2ms/Sp3ms	-	p	bring ihn hinein	-
+100b:5.8	בָהּ״	ב	HR/Sp3fs	-	b	durch sie	-
+101a:9.11	טִמְּאָהוּ	טמא	HVpp3ms/Sp3ms	-	p	er verunreinigte ihn	Vergleichsangabe aus Maʾagarim 12382 mit טמא HVpp.
+101a:11.7	נִטְמָא	טמא	HVNp3ms	-	p	wurde unrein	Nach ואחר כך ist der Körper Subjekt. נִטְמָא ist als Nifal punktiert. Die Chullin-Liste nennt „wurde unrein“.
+101b:3.9	הַצָּעָה	הצעה	HNcfsa	-	s	der Wortlaut	-
+101b:4.16	דַּאֲפַכַן	ד/הפך	ATr/Vqp1cp	-	p	was wir vertauschten	-
+101b:10.9	מֵהָהִיא	מן/ההיא	AR/Pdxfs	-	D	von jener	-
+102a:3.9	לֵיחוּל	חול	AVqi3ms	-	p	es soll in Kraft treten	-
+102b:5.21	בִּקְלָנִיתָא	ב/קלניתא	AR/Ncfsd	-	b	beim Vogel Kalanita	-
+102b:6.9	קְלָנִיתָא	קלניתא	ANcfsd	-	s	der Vogel Kalanita	-
+102b:6.23	קְלָנִיתָא	קלניתא	ANcfsd	-	B	des Vogels Kalanita	-
+103b:5.7	גְּרוֹנוֹ	גרון	HNcmsc/Sp3ms	-	s	seine Kehle	-
+103b:6.13	בִּגְרוֹמִיתָא	ב/גרומיתא	AR/Ncfsd	-	b	bei einem Knöchelchen	Jastrow zu גרמיתא erwägt auch eine Sehne.
+103b:6.14	זְעֵירְתָּא	זעיר	AAafsd	-	a	winzig	-
+103b:9.14	הַחֲנִיכַיִים	ה/חניכיים	HTd/Ncmda	-	B	dem Zahnfleisch	-
+103b:9.19	גְּרוֹנוֹ	גרון	HNcmsc/Sp3ms	-	s	seine Kehle	-
+103b:10.21	גְּרוֹנוֹ	גרון	HNcmsc/Sp3ms	-	s	seine Kehle	-
+103b:12.4	גְּרוֹנוֹ	גרון	HNcmsc/Sp3ms	-	B	seiner Kehle	-
+103b:13.9	לְאַדְכּוֹרֵיהּ	ל/דכר	AR/Vac/Sp3ms	-	I	ihn zu erinnern	-
+103b:13.32	דַּהֲרֵי	ד/הרי	ATr/T	-	h	dass doch	-
+103b:13.34	גְּרוֹנוֹ	גרון	HNcmsc/Sp3ms	-	s	seine Kehle	-
+103b:14.22	גְּרוֹנוֹ	גרון	HNcmsc/Sp3ms	-	s	seine Kehle	-
+104b:4.8	בְּצוֹנֵן	ב/צונן	HR/Aamsa	-	b	mit Kaltem	-
+104b:11.9	בְּאַפִּיקוֹרַן	ב/אפיקורן	HR/Ncmsa	-	d	ohne Einschränkung	Die folgende Erläuterung nennt Händewaschen und Mundreinigung.
+104b:12.12	גְּבִינָה	גבינה	HNcfsa	-	o	Käse	-
+104b:12.32	בְּאֶפִּיקוֹרֶן	ב/אפיקורן	HR/Ncmsa	-	d	ohne Einschränkung	Die folgende Erläuterung nennt Händewaschen und Mundreinigung.
+105a:5.1	וּדְחִיטֵּי	ו/ד/חיטא	AC/Tr/Ncmpa	-	a	und das aus Weizen	-
+105a:5.6	בִּקְרִירָא	ב/קריר	AR/Aamsd	-	b	bei kaltem Brot	-
+105a:6.25	גְּבִינָה	גבינה	HNcfsa	-	o	Käse	-
+105a:6.26	גְּבִינָה	גבינה	HNcfsa	-	Thema	Käse	-
+105a:6.34	גְּבִינָה	גבינה	HNcfsa	-	B	Käse	-
+105a:7.9	גְּבִינָה	גבינה	HNcfsa	-	o	Käse	-
+105a:7.10	גְּבִינָה	גבינה	HNcfsa	-	Thema	Käse	-
+105a:9.22	גְּבִינָה	גבינה	HNcfsa	-	o	Käse	-
+105a:10.21	סָיַירְנָא	סייר	AVqrmsa	1cs	p	ich sehe nach dem Rechten	-
+105a:11.13	פִּתְכָּא	פתכא	ANcmsd	-	o	ein Bündel	-
+105a:11.26	קַדְמוּךְ	קדם	HVpp3cp/Sp2ms	-	p	sie kamen dir zuvor	-
+105a:12.31	סַכְרוּהּ	סכר	AVqp3mp/Sp3ms	-	p	sie dämmten ihn ab	-
+105a:17.15	מְפַעְפְּעִין	פעפע	HVprmpa	-	p	sie weichen auf	-
+105b:4.23	קוּרְטָא	קורטא	ANcmsd	-	Vergleich	ein Körnchen	-
+105b:5.10	בָּתְרָאֵי	בתרא	AAampa	-	a	die letzten	-
+105b:8.7	אַאֲסִיתָא	א/אסיתא	AR/Ncfsd	-	b	bei einem Mörser	-
+105b:9.7	דְּכָנְשִׁי	ד/כנש	ATr/Vqrmpa	-	p	dass man zusammenkehrt	-
+105b:9.8	נִשְׁוָורָאָה	נשוורא	ANcmsd	-	o	Krümel	-
+105b:9.10	מְנַקֵּירוּתָא	מנקירותא	ANcfsd	-	B	der Sauberkeit	-
+105b:10.14	אַנִּשְׁוָורָא	א/נשוורא	AR/Ncmsd	-	b	auf Krümel	-
+105b:10.20	אַיַּבְלֵי	א/יבלא	AR/Ncmpa	-	R	auf Gräsern	-
+105b:10.31	לְיַבְלֵי	ל/יבלא	AR/Ncmpa	-	o	die Gräser	-
+105b:11.9	אוּפְיָא	אופיא	ANcmsd	-	o	den Schaum	-
+105b:11.17	לְכַרְסָם	ל/כרסם	AR/Ncmsa	-	b	hinsichtlich des Katarrhs	Nach Jastrow zu ברסם. Levy erwähnt eine Deutung als Brustfellentzündung.
+105b:11.18	מִישְׁתְּיֵהּ	שתי	AVqc/Sp3ms	-	I	ihn zu trinken	-
+105b:11.20	לְכַרְסָם	ל/כרסם	AR/Ncmsa	-	b	hinsichtlich des Katarrhs	Nach Jastrow zu ברסם. Levy erwähnt eine Deutung als Brustfellentzündung.
+105b:11.21	מִינְפַּח	נפח	AVqc	-	I	blasen	-
+105b:11.25	מִדְחֲיֵיהּ	דחי	AVqc/Sp3ms	-	I	ihn wegzuschieben	-
+105b:11.31	שַׁקּוֹעֵי	שקע	AVpc	-	I	untertauchen	-
+105b:12.1	לְכַרְסָם	ל/כרסם	AR/Ncmsa	-	b	gegen den Katarrh	-
+105b:14.38	כִּינָּה	כינה	HNcfsa	-	o	eine Laus	-
+105b:15.31	מַרְזֵיבָא	מרזיבא	ANcmsd	-	B	einer Dachrinne	-
+105b:16.2	שָׁקוֹלָאֵי	שקולא	ANcmpa	-	s	Lastträger	-
+105b:16.11	מַרְזֵיבָא	מרזיבא	ANcmsd	-	B	einer Dachrinne	-
+105b:16.23	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי bezieht sich auf den zuvor genannten Rav Aschi. Die Chullin-Liste nennt „vor ihn“.
+105b:16.35	בְּאוּנַּאי	ב/אודנא	AR/Ncfpc/Sp1cs	-	R	auf meine Ohren	-
+105b:17.45	וּמְנֵי	ו/מני	AC/Vqsmsa	-	a	und gezählt	-
+105b:18.12	צִיבְתָּא	ציבתא	ANcfsd	-	B	kleiner Holzspäne	-
+105b:19.18	אִיעַכַּבְתְּ	עכב	AVip2ms	-	p	du hast dich verspätet	-
+106a:6.7	נוֹטְלִים	נטל	HVqrmpa	-	p	man schöpft Wasser	-
+107a:1.1	פַּקְתָּא	פקתא	ANcfsd	-	R	die Ebene	-
+107a:1.9	מְשׁוּ	משי	AVqv2mp	-	p	wascht	-
+107a:1.10	יְדַיְיכוּ	יד	ANcfdc/Sp2mp	-	o	eure Hände	Die Chullin-Liste nennt „eure Hände“.
+107a:2.5	אֲרִיתָּא	אריתא	ANcfsd	-	Thema	die Rinne	-
+107a:2.18	דַּוְלָא	דולא	ANcmsd	-	B	dem Schöpfeimer	-
+107a:3.2	בְּזִיעַ	בזע	AVqsmsa	-	y	durchlöchert	-
+107a:3.3	דַּוְלָא	דולא	ANcmsd	-	s	der Schöpfeimer	-
+107a:3.6	מֵילָף	לוף	AVqc	-	I	verbunden sein	-
+107a:3.7	לָיְיפִי	לוף	AVqrmpa	-	p	sie stehen in Verbindung	-
+107a:3.8	וּמְטַבֵּיל	ו/טבל	HC/Vprmsa	-	p	und er taucht ein	-
+107a:6.11	אַחֲזוּתָא	א/חזותא	AR/Ncfsd	-	b	auf das Aussehen	-
+107a:7.7	וְאַחֲזוּתָא	ו/א/חזותא	AC/R/Ncfsd	-	b	und auf das Aussehen	-
+107a:10.19	וּכְפִישָׁה	ו/כפישה	HC/Ncfsa	-	s	und ein Behälter	-
+107a:10.20	שֶׁתִּקְּנָן	ש/תקן	HTr/Vpp3ms/Sp3fp	-	p	die er hergerichtet hat	-
+107b:2.12	חֲמָתוֹת	חמת	HNcfpa	-	g	alter Lederschläuche	Die Lederreste werden um die Hände gewickelt.
+107b:2.17	כְּוָותַיְיכוּ	כוות	AR/Sp2mp	-	Vergleich	wie ihr	-
+107b:4.22	בְּלַם	בלם	AVqp3ms	-	p	er wickelte ein	Nach Jastrow zu בלם das Fleischstück in Brot. Levy deutet es als Eingeben.
+107b:4.34	סָפֵינָא	ספי	AVqrmsa	1cs	p	ich gebe zu essen	-
+107b:13.20	סָפֵית	ספי	AVqrmsa	2ms	p	du gibst zu essen	-
+107b:13.23	מְשֵׁית	משי	AVqp2ms	-	p	du wuschst	-
+107b:13.24	יְדָיךְ	יד	HNcfdc/Sp2ms	-	o	deine Hände	-
+107b:13.27	מְשֵׁית	משי	AVqp2ms	-	p	du wuschst	-
+107b:13.33	מָשֵׁינָא	משי	AVqrmsa	1cs	p	ich wasche	-
+107b:14.7	מִימְחָא	מחי	AVqc	-	I	schlagen	-
+107b:17.7	אַכְסְנָאִין	אכסנאי	HNcmpa	-	s	Gäste	-
+107b:18.10	אַכְסְנָאִים	אכסנאי	HNcmpa	-	s	Gäste	-
+107b:18.11	שֶׁנִּתְאָרְחוּ	ש/ארח	HTr/VDp3cp	-	p	die eingekehrt sind	-
+107b:18.35	גְּבִינָה	גבינה	HNcfsa	-	o	Käse	-
+108a:3.6	מַמָּשׁוֹ	ממש	HNcmsc/Sp3ms	-	s	seine Substanz	-
+108a:4.11	דְּחִדּוּשׁ	ד/חידוש	HTr/Ncmsa	-	y	dass es eine Sonderregel ist	Vergleichsangabe aus Maʾagarim 308380 mit חִדּוּשׁ.
+108a:4.14	חִדּוּשׁ	חידוש	HNcmsa	-	y	eine Sonderregel	-
+108b:3.16	שֶׁבִּשְּׁלָן	ש/בשל	HTr/Vpp3ms/Sp3fp	-	p	die er kochte	-
+108b:5.7	כְּשֶׁקָּדַם	כ/ש/קדם	HR/Tr/Vqp3ms	-	d	wenn er zuvorkam	-
+108b:6.8	שֶׁבִּשְּׁלָן	ש/בשל	HTr/Vpp3ms/Sp3fp	-	p	die er kochte	-
+108b:7.4	וּבְבָא	ו/ב/בוא	HC/R/Vqrmsa	-	b	und bei dem, was kommt	-
+108b:8.19	וּבְאֵי	ו/ב/אי	HC/R/Ti	-	f	und bei welchem	-
+108b:11.13	בְּשֶׁנִּיעֵר	ב/ש/נער	HR/Tr/Vpp3ms	-	d	wenn er umrührte	-
+109a:3.5	כְּשֶׁנִּיעֵר	כ/ש/נער	HR/Tr/Vpp3ms	-	d	wenn er umrührte	-
+109a:6.8	דִּבְאֶפְשָׁר	ד/ב/אפשר	ATr/R/T	-	b	dass es um die Möglichkeit geht	-
+109b:13.6	מוֹחָא	מוחא	ANcmsd	-	s	das Gehirn	-
+109b:13.8	גֵּירוּתָא	גירותא	ANcfsd	-	s	der Vogel Giruta	-
+109b:13.10	דִּכְוָורָא	ד/כוורא	ATr/Ncmsd	-	g	des Fisches	-
+109b:15.6	זַוִּיקוּ	זוק	AVpv2mp	-	p	bereitet zum Braten vor	Nach Jastrow zu זוק wörtlich „blast auf“, nach Raschi zum Braten aufspießen.
+109b:15.8	כַּחְלֵי	כחלא	ANcmpa	-	o	Euter	-
+110a:3.3	לְטַטְלְפוּשׁ	ל/טטלפוש	AR/Np	-	R	nach Tatelfusch	-
+110a:3.8	לַחֲבִירְתַּהּ	ל/חברתא	AR/Ncfsc/Sp3fs	-	i	ihrer Gefährtin	-
+110a:3.25	כַּחְלֵי	כחלא	ANcmpa	-	o	Euter	-
+110a:4.16	וּמִפִּלְפּוּלוֹ	ו/מן/פלפול	HC/R/Ncmsc/Sp3ms	-	b	und aus seiner scharfsinnigen Auslegung	-
+110a:5.13	דִּכְחָל	ד/כחל	ATr/Ncmsa	-	g	aus Euter	-
+110a:6.4	כַּחְלֵי	כחלא	ANcmpa	-	o	Euter	-
+110a:6.7	כַּחְלֵי	כחלא	ANcmpa	-	o	Euter	-
+110a:7.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Sie bringen den Mann vor Rav Chisda. ל bezeichnet das Ziel. Die Chullin-Liste nennt „vor ihn“.
+110a:7.35	אֲכַלְתִּינְהוּ	אכל	AVqp1cs/Sp3mp	-	p	ich aß sie	-
+110a:8.1	וּבְמָה	ו/ב/מה	AC/R/Ti	-	f	und womit	Frage nach dem Brennmaterial.
+110a:8.2	טְוִיתִינְהוּ	טוי	AVqp2ms/Sp3mp	-	p	du brietest sie	-
+110a:8.5	בְּפוּרְצָנֵי	ב/פורצנא	AR/Ncmpa	-	b	mit Traubentrester	-
+110a:9.6	יֵאוּשׁ	ייאוש	HNcmsc	-	s	der Verzicht	-
+110a:10.11	מַנְּחַתְּ	נוח	AVarmsa	2ms	p	du legst an	-
+110b:2.10	כַּפְתוּהּ	כפת	AVqp3mp/Sp3ms	-	p	sie fesselten ihn	-
+110b:3.21	דְּחָרִיפַתְּ	ד/חריף	ATr/Aamsa	2ms	p	dass du scharfsinnig bist	-
+110b:3.32	חוּרְפַּאי	חורפא	ANcmsc/Sp1cs	-	o	meinen Scharfsinn	-
+110b:5.16	חֲבִירְתַּהּ	חברתא	ANcfsc/Sp3fs	-	o	das andere Stück	-
+110b:6.12	חֲבִירְתַּהּ	חברתא	ANcfsc/Sp3fs	-	o	das andere Stück	-
+111a:1.2	שַׁמְנוּנִיתָא	שמנוניתא	ANcfsd	-	B	des Fettes	-
+111a:2.19	אִיקַּלְעַן	קלע	AVip1cp	-	p	wir gelangten	-
+111a:2.30	בְּקוֹפֵיהּ	ב/קופא	AR/Ncmsc/Sp3ms	-	b	mit dem daran Hängenden	Jastrow zu קופא bezieht die Wendung auf die Luftröhre mit den zugehörigen Organen.
+111a:2.31	וַאֲכַלְנָא	ו/אכל	AC/Vqp1cp	-	p	und wir aßen	-
+111a:3.8	מִזְּרוּקִינְיָא	מן/זרוקיניא	AR/Np	-	R	aus Serukinja	-
+111a:3.17	מִיחְלָט	חלט	AVqc	-	I	abbrühen	-
+111a:3.26	חָלְטִי	חלט	AVqrmpa	-	p	man brüht ab	-
+111a:3.31	חָלְטִי	חלט	AVqrmpa	-	p	man brüht ab	-
+111a:5.19	דִּלְגָיו	ד/ל/גיו	ATr/R/D	-	a	der drinnen ist	-
+111a:5.30	גַּאמוּ	גאם	AVpv2mp	-	p	gebt zu essen	Nach Jastrow zu גאם „lasst ihn schlucken“.
+111a:6.25	שְׁלוּקָה	שלק	HVqsfsa	-	a	durchgekocht	-
+111a:7.15	טַחְאֵי	טחאה	ANcmpa	-	g	bestrichener Fladen	-
+111a:8.7	סִמְפּוֹנָא	סמפונא	ANcmsd	-	s	ein Gang	-
+111a:8.25	וְחִיתּוּכָא	ו/חיתוכא	AC/Ncmsd	-	s	und die Schnittfläche	-
+111a:10.9	כַּחְלָא	כחלא	ANcmsd	-	Thema	das Euter	-
+111a:11.6	כַּחְלָא	כחלא	ANcmsd	-	Thema	das Euter	-
+111a:12.7	כַּחְלָא	כחלא	ANcmsd	-	Thema	das Euter	-
+111b:1.1	שָׁפֵיד	שפד	AVqrmsa	-	p	er spießt auf	-
+111b:2.4	דוּגֵי	דוגי	ANcmpa	-	F	für Bratensaft	בי דוגי ist das Auffanggefäß für den Bratensaft.
+111b:3.9	דְּכַבְדָּא	ד/כבדא	ATr/Ncfsd	-	g	der Leber	-
+111b:3.10	קָפֵי	קפי	AVqrmsa	-	p	es schwimmt oben	-
+111b:6.17	לֵיתַהּ	לית	ATn/Sp3fs	-	p	sie trifft nicht zu	-
+111b:10.6	וְלִיטְעֲמֵיהּ	ו/טעם	AC/Vqi3ms/Sp3ms	-	p	und er soll es kosten	-
+111b:11.15	לִיטְעֲמֵיהּ	טעם	AVqi3ms/Sp3ms	-	p	er soll es kosten	-
+111b:11.16	קַפִּילָא	קפילא	ANcmsd	-	s	ein Koch	Subjekt von ליטעמיה. Die Chullin-Liste nennt „Koch“.
+111b:11.19	לִיטְעֲמֵיהּ	טעם	AVqi3ms/Sp3ms	-	p	er soll es kosten	-
+111b:11.20	קַפִּילָא	קפילא	ANcmsd	-	s	ein Koch	Subjekt von ליטעמיה. Die Chullin-Liste nennt „Koch“.
+111b:14.23	שְׁיָיפָא	שייפא	ANcmsd	-	o	eine Salbe	-
+111b:14.34	דִּשְׁיָיפָא	ד/שייפא	ATr/Ncmsd	-	g	der Salbe	-
+111b:14.45	מְרָרֵהּ	מררא	ANcmsc/Sp3ms	-	s	seine Bitterkeit	-
+111b:15.30	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי nimmt Rav vorweg, an den sich der Sprecher wendet. Die Chullin-Liste nennt „vor ihn“.
+111b:15.46	דְּלִיסְפֵּי	ד/ספי	ATr/Vqi3ms	-	p	dass er zu essen gebe	-
+112a:2.5	אֲסִירי	אסר	AVqsmpa	-	y	verboten	-
+112a:6.15	מְתַבַּל	תבל	AVprmsa	-	p	er würzt	-
+112a:7.17	דְּאַבְרְיֵהּ	ד/ברי	ATr/Vap3ms/Sp3ms	-	p	dass es ganz durchdrungen wurde	Gemeint ist das Brot. Die Stammzuordnung bleibt unsicher.
+112a:9.15	אַדְמוּמִית	אדמומית	HNcfsa	-	g	von Rötung	-
+112a:10.22	גַּלְלֵי	גללא	ANcmpc	-	o	Körnchen	-
+112b:1.1	וּמִשְׁפְּיֵיהּ	ו/שפי	AC/Vqc/Sp3ms	-	I	und es abzugießen	-
+112b:3.6	שֶׁמְּלָחָן	ש/מלח	HTr/Vqp3ms/Sp3fp	-	p	die er salzte	-
+112b:4.6	דִּרְפוּ	ד/רפי	ATr/Vqp3mp	-	p	weil sie weich sind	-
+112b:4.7	קְרָמַיְיהוּ	קרמא	ANcmpc/Sp3mp	-	s	ihre Häute	-
+112b:4.9	וּפָלְטִי	ו/פלט	AC/Vqrmpa	-	p	und sie geben ab	-
+112b:4.15	פָּלְיטִי	פלט	AVqrmpa	-	p	sie geben ab	-
+112b:5.13	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frage zu den beiden Fleischsorten gelangt vor Rava. ל bezeichnet die Richtung. Die Chullin-Liste nennt „vor ihn“.
+113a:9.4	נַפְקוּתָא	נפקותא	ANcfsd	-	x	Folgerung	Stichwort der Merkhilfe.
+113a:11.9	תַּרְגְּמַאּ	תרגם	AVpv2ms/Sp3fs	-	v	beziehe sie	-
+113a:11.10	אַכַּרְכְּשָׁא	א/כרכשא	AR/Ncmsd	-	b	auf den Dickdarm	-
+113a:11.11	וּמְעַיָּיא	ו/מעי	AC/Ncmpd	-	B	und die Därme	-
+113a:14.7	מַפְרַקְתָּהּ	מפרקת	HNcfsc/Sp3fs	-	o	ihr Genick	Vergleichsangabe aus Maʾagarim 18404 mit מפרקת HNcmsc/Sp3fs.
+113b:5.14	הַשְּׁלִיל	ה/שליל	HTd/Ncmsa	-	o	den Fötus	-
+113b:8.27	פִּירְשָׁא	פירשא	ANcmsd	-	y	bloßer Ausscheidungsstoff	-
+113b:8.36	הַשְּׁלִיל	ה/שליל	HTd/Ncmsa	-	o	den Fötus	-
+113b:12.16	מִדְּאִיצְטְרִיכָא	מן/ד/צרך	AR/Tr/Vip3fs	-	b	daraus, dass es nötig war	-
+114a:4.13	וְהַטְּלָפַיִם	ו/ה/טלף	HC/Td/Ncmda	-	s	und die Hufe	-
+114a:4.14	שֶׁבִּשְּׁלָן	ש/בשל	HTr/Vpp3ms/Sp3fp	-	p	die er kochte	-
+114a:5.4	שֶׁבִּשְּׁלָן	ש/בשל	HTr/Vpp3ms/Sp3fp	-	p	die er kochte	-
+114b:7.35	מִיתַּסְרוּ	אסר	AVirmpa	-	p	sie werden verboten	-
 114b:8.20	גּוּף	גוף	HNcmsa	-	y	Einheit	אחד verbindet Frucht und Mutter zu einer körperlichen Einheit.
+115a:7.6	מִדַּאֲסַר	מן/ד/אסר	AR/Tr/Vqp3ms	-	b	daraus, dass er untersagte	-
+115a:8.5	מִדַּאֲסַר	מן/ד/אסר	AR/Tr/Vqp3ms	-	b	daraus, dass er untersagte	-
+115a:10.32	וְאֵי	ו/אי	HC/Ti	-	f	und welches	-
+115b:2.12	הָאִיסּוּרִין	ה/איסור	HTd/Ncmpa	-	g	der Verbote	-
 115b:2.29	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	von zwei	Zahlwort im Status constructus vor מִינִין. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
 115b:2.33	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	von zwei	שני zählt hier מינין. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+115b:13.15	עֲבֵירָה	עבירה	HNcfsa	-	s	eine Übertretung	Subjekt zum passiven שנעבדה.
+115b:13.16	וּשְׁרוּ	ו/שרי	AC/Vqsmpa	-	p	und sie sind erlaubt	-
+116a:6.7	וּבָא	ו/בוא	HC/Vqrmsa	-	F	und schon vorhanden	זרוע ובא beschreibt eine bereits bestehende Aussaat. Das Partizip setzt den Zustand fort.
+116a:15.9	דְּטַוָּוסָא	ד/טווסא	ATr/Ncmsd	-	g	eines Pfaus	Vergleichsangabe aus Maʾagarim 12149 mit טוס HNcmsa.
+116a:15.18	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die zeitlich eingeordnete Vorsprache gilt Rabbi. ל steht vor קמי. Die Chullin-Liste nennt „vor ihn“.
+116b:11.14	קֵבָתָהּ	קיבה	HNcfsc/Sp3fs	-	o	ihren Labmagen	-
+116b:16.29	הַמְכוּנָּס	ה/כנס	HTd/VPrmsa	-	a	die angesammelt ist	-
+116b:16.31	פִּירְשָׁא	פירשא	ANcmsd	-	y	bloßer Ausscheidungsstoff	-
+117a:8.9	אִיקְּרַאי	קרי	AVip3ms	-	p	wurde genannt	-
+117a:9.6	אִיקְּרַאי	קרי	AVip3ms	-	p	wurde genannt	-
+117a:9.10	אִיקְּרַאי	קרי	AVip3ms	-	p	wurde genannt	-
+118b:2.6	אַהַכְנָסָה	א/הכנסה	AR/Ncfsa	-	b	hinsichtlich der Übertragung nach innen	Vergleichsangabe aus Maʾagarim 310731 mit הכנסה HNcfsa.
+118b:8.9	הַפִּיטְמָא	ה/פיטמא	HTd/Ncfsa	-	s	der Blütenrest	Vergleichsangabe aus Maʾagarim 25434 mit פִּטּוֹמָה.
+118b:13.7	וּלְהֶכְשֵׁר	ו/ל/הכשר	HC/R/Ncmsa	-	b	und für die Empfänglichkeit für Unreinheit	-
+118b:21.10	שנים	שנים	HAcmpa	-	a	die zweiten	Variante ohne Artikel neben השנים.
+119a:15.15	בְּמִשְׁמֻישָׁן	ב/משמוש	HR/Ncmsc/Sp3fp	-	b	an ihrer Handhabung	Die Gemara erklärt במשמישן durch בתשמישן „an ihrer Benutzung“.
+119a:17.7	בְּמִשְׁמֻישָׁן״	ב/משמוש	HR/Ncmsc/Sp3fp	-	b	an ihrer Handhabung	Die Gemara erklärt במשמישן durch בתשמישן „an ihrer Benutzung“.
+119b:3.12	קְדוּרָה	קדר	HVqsfsa	-	a	durchlöchert	-
+119b:3.17	קְדוּרָה	קדר	HVqsfsa	-	a	durchlöchert	-
+119b:7.15	בְּמִשְׁמֻישָׁן	ב/משמוש	HR/Ncmsc/Sp3fp	-	b	an ihrer Handhabung	Die Gemara erklärt במשמישן durch בתשמישן „an ihrer Benutzung“.
+119b:8.10	בְּמִשְׁמֻישָׁן״	ב/משמוש	HR/Ncmsc/Sp3fp	-	b	an ihrer Handhabung	Die Gemara erklärt במשמישן durch בתשמישן „an ihrer Benutzung“.
+119b:11.3	בְּשִׁדְרָה	ב/שדרה	HR/Ncfsa	-	b	bei der Mittelachse	-
+119b:12.4	לְתַתָּיָתָא	ל/תתאה	AR/Aafpd	-	b	die unteren	-
+119b:12.6	תְּתַּיָּתָא	תתאה	AAafpd	-	s	die unteren	-
+119b:18.12	בְּצִיב	ב/ציב	HR/Ncmsa	-	b	an einem Zipfel	-
+119b:19.10	חַלְחוּלֵי	חלחל	AVpc	-	I	durchdringen	-
+119b:22.9	בִּמְלַאי	ב/מלאי	HR/Ncmsa	-	b	bei einer Spelze	Jastrow zu מלאי nennt die Spelze. Levy versteht die Ähre.
+119b:24.9	וּמְטַמְּאִין	ו/טמא	HC/Vprmpa	-	p	und sie übertragen Unreinheit	-
+119b:24.18	בִּמְלַאי	ב/מלאי	HR/Ncmsa	-	b	bei einer Spelze	Jastrow zu מלאי nennt die Spelze. Levy versteht die Ähre.
+119b:24.20	הַמְּלָאִים	ה/מלאי	HTd/Ncmpa	-	B	den Spelzen	-
+119b:27.4	בִּמְלַאי	ב/מלאי	HR/Ncmsa	-	b	bei einer Spelze	Jastrow zu מלאי nennt die Spelze. Levy versteht die Ähre.
+119b:27.6	הַמְּלָאִין	ה/מלאי	HTd/Ncmpa	-	B	den Spelzen	-
+119b:28.7	הַמְּלַאי	ה/מלאי	HTd/Ncmsa	-	s	die Spelzen	Kollektiv mit Prädikat im Plural.
+119b:28.13	מְלַאי	מלאי	HNcmsa	-	s	eine Spelze	-
+119b:28.19	בִּמְלַאי	ב/מלאי	HR/Ncmsa	-	b	bei einer Spelze	Jastrow zu מלאי nennt die Spelze. Levy versteht die Ähre.
+120a:3.13	חַלְחוּלֵי	חלחל	AVpc	-	I	durchdringen	-
+120a:6.12	בְּצִיב	ב/ציב	HR/Ncmsa	-	b	an einem Zipfel	-
+120a:7.8	בִּמְלַאי	ב/מלאי	HR/Ncmsa	-	b	bei einer Spelze	Jastrow zu מלאי nennt die Spelze. Levy versteht die Ähre.
+120a:7.10	הַמְּלָאִין	ה/מלאי	HTd/Ncmpa	-	B	den Spelzen	-
+120a:8.7	הַמְּלַאי	ה/מלאי	HTd/Ncmsa	-	s	die Spelzen	Kollektiv mit Prädikat im Plural.
+120a:8.8	שֶׁבַּשִּׁבֳּלִין	ש/ב/ה/שבלת	HTr/R/Td/Ncfpa	-	a	die an den Ähren sitzen	-
+120a:8.13	מְלַאי	מלאי	HNcmsa	-	s	eine Spelze	-
+120a:8.19	בִּמְלַאי	ב/מלאי	HR/Ncmsa	-	b	bei einer Spelze	Jastrow zu מלאי nennt die Spelze. Levy versteht die Ähre.
+120a:8.21	הַמְּלָאִין	ה/מלאי	HTd/Ncmpa	-	B	den Spelzen	-
+120a:14.3	קֵיפֶה	קיפה	HNcfsa	-	s	die Fleischstückchen	Rabba erklärt den Ausdruck mit פירמא „Gehacktes“.
+120a:16.3	הִקְפָּה	קפא	HVhp3ms	-	p	er ließ gerinnen	-
+120a:17.2	הִקְפָּה	קפא	HVhp3ms	-	p	er ließ gerinnen	-
+120a:17.7	דְּאַקְפְּיֵהּ	ד/קפי	ATr/Vap3ms/Sp3ms	-	p	dass er es gerinnen ließ	-
+120a:17.11	הִמְחָה	מחה	HVhp3ms	-	p	er schmolz	-
+120a:19.6	גַּוְנָא	גונא	ANcmsd	-	B	Art	כהאי גונא bedeutet „in einem solchen Fall“.
+120a:22.8	גַּוְנָא	גונא	ANcmsd	-	B	Art	כהאי גונא bedeutet „in einem solchen Fall“.
+120a:23.15	אַיסְרוֹחֵי	סרח	AVac	-	I	verderben	-
+120a:29.12	מִכְּלָלָן	מן/כלל	HR/Ncmsc/Sp3fp	-	b	von ihrem allgemeinen Verbot	-
+120a:30.9	אִשְׁתְּרַאי	שרי	AVip3ms	-	p	es wurde erlaubt	-
+120a:31.7	אִשְׁתְּרַאי	שרי	AVip3ms	-	p	es wurde erlaubt	-
+120a:31.9	דְּחַטַּאת	ד/חטאת	ATr/Ncfsc	-	g	des Sündopfers	-
+120a:31.10	הָעוֹף	ה/עוף	HTd/Ncmsa	-	g	des Vogels	-
+120b:14.8	סִיתְוָונִיּוֹת	סיתוונית	HNcfpa	-	g	aus spät reifenden Trauben	-
+121a:2.1	וְהָאָלָל	ו/ה/אלל	HC/Td/Ncmsa	-	Thema	und der Fleischabfall	-
+121a:2.3	אָלָל	אלל	HNcmsa	-	s	Fleischabfall	-
+121a:2.7	מַרְטְקָא	מרטקא	ANcmsd	-	y	abgestorbenes Fleisch	-
+121a:3.12	מַרְטְקָא	מרטקא	ANcmsd	-	y	abgestorbenes Fleisch	-
+121a:4.1	בָּאָלָל	ב/ה/אלל	HR/Td/Ncmsa	-	b	über das Wort „Alal“	Gemeint ist der Ausdruck aus Ijob 13,4, hier als unheilbares Gewebe erklärt.
+121a:4.9	בָּאָלָל	ב/ה/אלל	HR/Td/Ncmsa	-	b	über den Fleischabfall	-
+121a:5.6	הָאָלָל	ה/אלל	HTd/Ncmsa	-	Thema	der Fleischabfall	-
+121a:5.7	הַמְכוּנָּס	ה/כנס	HTd/VPrmsa	-	a	der zusammengetragen wurde	-
+121a:6.15	מַרְטְקָא	מרטקא	ANcmsd	-	y	abgestorbenes Fleisch	-
+121a:7.13	מַרְטְקָא	מרטקא	ANcmsd	-	s	abgestorbenes Fleisch	-
+121a:7.24	מַרְטְקָא	מרטקא	ANcmsd	-	s	abgestorbenes Fleisch	-
+121a:8.18	בַּטּוֹלֵיה	בטל	AVpc/Sp3ms	-	I	es für belanglos erklären	-
+121a:11.4	וְהַצִּפׇּרְנַיִם	ו/ה/צפרן	HC/Td/Ncfda	-	s	und die Krallen	-
+121a:13.6	המובלעים	ה/בלע	HTd/VHrmpa	-	g	der eingebetteten Teile	Pluralvariante neben המובלע.
+121b:3.21	מְפַרְכֶּסֶת	פרכס	HVprfsa	-	p	sie zuckt	-
+121b:6.10	מְפַרְכֶּסֶת	פרכס	HVprfsa	-	p	sie zuckt	-
+121b:7.15	וּמְפַרְכֶּסֶת	ו/פרכס	HC/Vprfsa	-	p	und sie zuckt	-
+121b:9.11	נְחָרָהּ	נחר	HVqp3ms/Sp3fs	-	p	er tötete sie ohne rituelle Schlachtung	-
+121b:10.6	וּמְפַרְכֶּסֶת	ו/פרכס	HC/Vprfsa	-	p	und sie zuckt	-
+121b:12.11	נְחָרָהּ	נחר	HVqp3ms/Sp3fs	-	p	er tötete sie ohne rituelle Schlachtung	-
+121b:20.6	וּמַצֶּלֶת	ו/נצל	HC/Vhrfsa	-	p	und sie schützt	-
+122a:4.6	הָאָלָל	ה/אלל	HTd/Ncmsa	-	Thema	der Fleischabfall	-
+122a:4.7	הַמְכוּנָּס	ה/כנס	HTd/VPrmsa	-	a	der zusammengetragen wurde	-
+122a:9.12	פלט	פלט	HVqp3ms	-	p	er löste ab	Variante neben פלטתו mit weiblichem Subjekt und Objektsuffix.
+122a:9.17	פלט	פלט	HVqp3ms	-	p	er löste ab	Variante neben פלטתו mit weiblichem Subjekt und Objektsuffix.
+122a:16.9	אַשּׁוּן	אשון	AAamsa	-	y	hart	-
+122a:16.11	רַכִּיךְ	רכיך	AAamsa	-	y	weich	-
+122a:16.16	רַכִּיךְ	רכיך	AAamsa	-	y	weich	-
+122a:17.2	חֲטֶרֶת	חטרת	HNcfsa	-	g	des Höckers	-
+122a:19.24	טָעֲנָה	טען	HVqp3fs	-	p	sie trug eine Last	Gefragt ist, bis wann eine Kamelstute als jung gilt. Die Punktierung טָעֲנָה stützt Qal im Sinn des Lasttragens. Die Chullin-Liste nennt „sie behauptete“.
+122b:7.18	עִיכּוּם	עיכום	HNp	-	N	Ikkum	-
+122b:9.1	וְעוֹר	ו/עור	HC/Ncmsc	-	Thema	und die Haut	-
+122b:10.2	הָאֲנָקָה	ה/אנקה	HTd/Ncfsa	-	g	der Anaka	Bezeichnung eines Kriechtiers.
+122b:13.3	תִּנְשֶׁמֶת	תנשמת	HNcfsa	-	o	die Tinschemet	Hier unter den Kriechtieren aufgeführt.
+122b:13.13	תִּנְשֶׁמֶת	תנשמת	HNcfsa	-	o	die Tinschemet	Hier unter den Kriechtieren aufgeführt.
+122b:14.6	תִּנְשֶׁמֶת	תנשמת	HNcfsa	-	o	die Tinschemet	Hier unter den Kriechtieren aufgeführt.
+122b:16.2	דְּהַלְּטָאָה	ד/ה/לטאה	ATr/Td/Ncfsa	-	g	der Eidechse	-
+122b:17.15	שֶׁטְּלָאָהּ	ש/טלא	HTr/Vqp3ms/Sp3fs	-	p	das er als Flicken anbrachte	Vergleichsangabe aus Maʾagarim 12329 mit ש/טלא HTr/Vqp3ms.
+122b:17.18	טְלָאָהּ	טלא	HVqp3ms/Sp3fs	-	p	er brachte es als Flicken an	-
+122b:18.2	טְלָאָהּ	טלא	HVqp3ms/Sp3fs	-	p	er brachte es als Flicken an	Vergleichsangabe aus Maʾagarim 12329 mit טלא HVqp3ms.
+123a:3.19	קַרְקִפְלִין	קרקפל	HNcmpa	-	s	Kopfhäute	-
+123a:3.23	קַרְקִפְלוֹ	קרקפל	HNcmsc/Sp3ms	-	s	seine Kopfhaut	-
+123a:9.4	הַמּוּפְשָׁט	ה/פשט	HTd/VHrmsa	-	s	das abgezogene Stück	-
+123a:12.7	וּבַטְּמֵאָה	ו/ב/ה/טמא	HC/R/Td/Aafsa	-	b	und beim unreinen Tier	-
+123a:18.22	לְמִיקְרְעַהּ	ל/קרע	AR/Vqc/Sp3fs	-	I	es zu zerreißen	-
+123a:18.23	רוּבַּהּ	רוב	HNcmsc/Sp3fs	-	o	ihren größeren Teil	Bezieht sich auf das Zerreißen der Haut.
+123b:2.14	קִרְעָהּ	קרע	HNcmsc/Sp3fs	-	s	sein Riss	-
+123b:5.19	מְטַהֲרִינַן	טהר	AVprmpa	1cp	p	wir erklären ihn für rein	-
+123b:8.6	כְּדַאֲבוּהּ	כ/ד/אב	AR/Tr/Ncmsc/Sp3ms	-	Vergleich	wie nach der Aussage seines Vaters	-
+123b:8.7	דִּשְׁמוּאֵל	ד/שמואל	ATr/Np	-	g	Samuels	-
+123b:13.10	חֲלִים	חלים	AAamsa	-	y	wieder zusammenfügbar	Es geht um das Ausbessern der zerrissenen Haut.
+123b:13.18	חֲלִים	חלים	AAamsa	-	y	wieder zusammenfügbar	Es geht um das Ausbessern der zerrissenen Haut.
+123b:14.34	חֲלִים	חלים	AAamsa	-	y	wieder zusammenfügbar	Es geht um das Ausbessern der zerrissenen Haut.
+123b:15.13	וּבָא	ו/בוא	HC/Vqrmsa	-	p	und er arbeitet sich weiter	Das Partizip setzt מקצע fort. דרך סביבותיו beschreibt den Weg ringsherum.
+123b:16.8	וּבַטְּמֵאָה	ו/ב/ה/טמא	HC/R/Td/Aafsa	-	b	und beim unreinen Tier	-
+123b:16.21	חֲלִים	חלים	AAamsa	-	y	wieder zusammenfügbar	Es geht um das Ausbessern der zerrissenen Haut.
+123b:16.28	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	-
+123b:17.16	חֲלִים	חלים	AAamsa	-	y	fest verbunden	-
+123b:19.6	לִנָּתֵק	ל/נתק	HR/VNc	-	I	sich abzulösen	-
+124a:2.11	חֲלִים	חלים	AAamsa	-	y	fest verbunden	-
+124a:8.12	מִשֶּׁתִּגָּמֵר	מן/ש/גמר	HR/Tr/VNi3fs	-	D	sobald sie vollendet ist	Vergleichsangabe aus Maʾagarim 5985 mit גמר HVNi.
+124a:11.3	דְּצַלְקֵיהּ	ד/צלק	ATr/Vqp3ms/Sp3ms	-	p	dass er es quer aufschlitzte	-
+124a:11.4	מִצְלָק	צלק	AVqc	-	I	aufschlitzen	-
+124a:21.15	כְּנַפְיָא	כ/נפיא	AR/Ncfsd	-	Vergleich	so groß wie ein Sieb	Nach Jastrow zu נפיא. Levy versteht es als so fein, dass es durch ein Sieb fällt.
+124a:22.10	לִשְׁמַעְתָּיה	ל/שמעתא	AR/Ncfsc/Sp3ms	-	o	seinen Lehrsatz	-
+124a:24.7	פְּלָטַתּוּ	פלט	HVqp3fs/Sp3ms	-	p	sie löste es ab	-
+124a:25.14	נִיהֲלַיְכוּ	ניהל	AR/Sp2mp	-	i	euch	-
+124b:4.20	הַרְכִּינָס	הרכינס	HNp	-	N	Harkinas	-
+124b:5.8	הַרְכִּינָס	הרכינס	HNp	-	N	Harkinas	-
+124b:5.20	הַרְכִּינָס	הרכינס	HNp	-	N	Harkinas	-
+124b:6.6	הַרְכִּינָס	הרכינס	HNp	-	N	Harkinas	-
+124b:7.4	הַרְכִּינָס	הרכינס	HNp	-	N	Harkinas	-
 124b:8.18	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	Zahlwort im Status constructus vor חֲצָאֵי. Maʾagarim führt שנים. Der frühere Ansatz שנה ergäbe eine Jahresangabe.
+124b:8.21	שֶׁתְּחָבָן	ש/תחב	HTr/Vqp3ms/Sp3fp	-	p	die er aufspießte	-
+124b:8.23	וֶהֱסִיטָן	ו/סוט	HC/Vhp3ms/Sp3fp	-	p	und er bewegte sie	Vergleichsangabe aus Maʾagarim 21558 mit ו/סוט HC/Vhp3ms.
+124b:18.6	שֶׁתְּחָבָן	ש/תחב	HTr/Vqp3ms/Sp3fp	-	p	die er aufspießte	-
 124b:22.6	בִּשְׁנֵי	ב/שנים	HR/Acmpc	-	z	bei zwei	שני zählt hier חצאי. Die gleich geschriebene Zeitangabe „in den Jahren“ passt nicht zum Zusammenhang.
+124b:22.9	שֶׁתְּחָבָן	ש/תחב	HTr/Vqp3ms/Sp3fp	-	p	die er aufspießte	-
+124b:22.11	וֶהֱסִיטָן	ו/סוט	HC/Vhp3ms/Sp3fp	-	p	und er bewegte sie	-
+124b:23.5	הַמֵּסִיט	ה/סוט	HTd/Vhrmsa	-	s	wer es bewegt	-
+124b:23.14	מֵסִיט	סוט	HVhrmsa	-	y	einer, der es bewegt	-
+124b:24.8	הַמֵּסִיט	ה/סוט	HTd/Vhrmsa	-	s	wer es bewegt	-
+125a:12.12	בְּשֶׁשִּׁפָּהּ	ב/ש/שפה	HR/Tr/Vpp3ms/Sp3fs	-	d	wenn er ihn der Länge nach abgeschabt hat	Gemeint ist der Knochen.
+125a:16.16	הַמִּתְקַשְׁקֵשׁ	ה/קשקש	HTd/Vtrmsa	-	a	das sich lose hin und her bewegt	-
+125a:16.24	דְּמִתְקַשְׁקֵשׁ	ד/קשקש	ATr/Vtrmsa	-	p	dass es sich lose hin und her bewegt	Vergleichsangabe aus Maʾagarim 30033 mit קשקש HVtrmsa.
+125b:4.14	תַרְוָוד	תרוד	HNcmsa	-	g	eines großen Löffels	-
+125b:5.11	מַאֲהֵיל	אהל	HVhrmsa	-	p	er überspannt	-
+125b:7.14	בְּהַמְשָׁכָה	ב/המשכה	HR/Ncfsa	-	b	bei seitlicher Ausdehnung	Das gemeinsame Dach erstreckt sich über die Unreinheit hinaus.
+126a:5.11	הַשְּׁקוֹף	ה/שקוף	HTd/Ncmsa	-	B	dem Türsturz	-
+126a:8.3	אַאֵין	א/אין	AR/Tn	-	b	auf die Aussage „es gibt keinen“	-
+126a:10.27	חֲלָלַהּ	חלל	HNcmsc/Sp3fs	-	B	ihrem Hohlraum	-
+126a:11.7	הַשְּׁקוֹף	ה/שקוף	HTd/Ncmsa	-	B	dem Türsturz	-
+126a:11.12	הַשְּׁקוֹף	ה/שקוף	HTd/Ncmsa	-	B	dem Türsturz	-
+126b:1.15	תַרְוָוד	תרוד	HNcmsa	-	g	eines großen Löffels	-
+126b:2.1	מְלֹא	מלוא	HNcmsc	-	s	eine volle Menge	מלא תרווד bedeutet „ein Löffel voll“. Die Chullin-Liste nennt „die volle Größe von“.
+126b:2.2	תַרְוָוד	תרוד	HNcmsa	-	g	eines großen Löffels	Vergleichsangabe aus Maʾagarim 35328 mit תַּרְוָד.
+126b:9.11	נְקִיבָה	נקיבה	HNcfsa	-	g	des Durchbohrens	-
+126b:10.4	נְקִיבָה	נקיבה	HNcfsa	-	g	des Durchbohrens	-
+126b:13.10	שֶׁרִקֵּם	ש/רקם	HTr/Vpp3ms	-	p	das bereits Gestalt angenommen hat	-
+126b:15.2	נְקִיבָתָהּ	נקיבה	HNcfsc/Sp3fs	-	s	ihre Öffnung	-
+126b:19.13	חוּלְדָּה״	חולדה	HNcfsa	-	y	Wiesel	-
+127a:12.19	חָלֶד״	חלד	HNcmsa	-	g	der Welt	-
+127a:14.6	תַּרְבֵּיהּ	תרבא	ANcmsc/Sp3ms	-	A	sein Fett	-
+127a:14.8	וְאַלְיְתֵיהּ	ו/אליתא	AC/Ncfsc/Sp3ms	-	A	und sein Fettschwanz	-
+127a:14.21	שְׁמוֹעַ	שמע	HVqa	-	V	zu hören	-
+127a:15.7	נַשְּׁקָיךְ	נשק	AVpp3ms/Sp2ms	-	p	er küsst dich	-
+127a:15.11	פְּקוֹדָאָה	פקודאה	AAgmsd	-	N	aus Nehar Pekod	-
+127a:15.12	לַוְיָיךְ	לוי	AVpp3ms/Sp2ms	-	p	er begleitet dich	-
+127a:15.18	לַוְיָיךְ	לוי	AVpp3ms/Sp2ms	-	p	er begleitet dich	-
+127a:15.19	אַשְׁנִי	שני	AVav2ms	-	p	wechsle	-
+127a:16.9	לַוַּועַד	ל/ה/ועד	HR/Td/Ncmsa	-	R	zu den öffentlichen Spielen	Vgl. Jastrow zu ועד.
+127a:18.5	וְעִיבּוּרָן	ו/עיבור	HC/Ncmsc/Sp3fp	-	s	und ihre Tragzeit	Vergleichsangabe aus Maʾagarim 307496 mit עבור HNcmsa.
+127a:18.14	וְעִיבּוּרָן	ו/עיבור	HC/Ncmsc/Sp3fp	-	s	und ihre Tragzeit	-
+127a:18.15	שָׁוֶה	שוה	HAamsa	-	y	gleich	-
+127b:6.8	וּמְעוֹרִין	ו/ערה	HC/VPrmpa	-	p	und sie hängen noch zusammen	-
+127b:7.15	שֶׁצָּמְקוּ	ש/צמק	HTr/Vqp3cp	-	p	die schrumpften	-
+127b:7.16	בְּאִיבֵּיהֶן	ב/אב	HR/Ncmsc/Sp3fp	-	d	noch an der Pflanze	Vergleichsangabe aus Maʾagarim 30 mit אֵב.
+127b:8.5	שֶׁצָּמְקוּ	ש/צמק	HTr/Vqp3cp	-	p	die schrumpften	-
+127b:8.6	בְּאִיבֵּיהֶן	ב/אב	HR/Ncmsc/Sp3fp	-	d	noch an der Pflanze	Vergleichsangabe aus Maʾagarim 30 mit אֵב.
+127b:9.13	לְיַבְּשָׁן	ל/יבש	HR/Vpc/Sp3fp	-	I	sie zu trocknen	Vergleichsangabe aus Maʾagarim 12874 mit יבשׁ HVpc.
+127b:10.6	דְּיִבְּשָׁן	ד/יבש	ATr/Vqp3fp	-	p	dass sie verdorrt sind	-
+127b:11.4	דְּיִבְּשָׁן	ד/יבש	ATr/Vqp3fp	-	p	dass sie verdorrt sind	-
+127b:11.11	עוּקְצֵיהֶן	עוקץ	HNcmpc/Sp3fp	-	B	ihre Stiele	Vergleichsangabe aus Maʾagarim 24428 mit עֹקֶץ.
+127b:12.7	לְיַבְּשָׁן	ל/יבש	HR/Vpc/Sp3fp	-	I	sie zu trocknen	Vergleichsangabe aus Maʾagarim 12874 mit יבשׁ HVpc.
+127b:13.4	שֶׁנִּפְשַׁח	ש/פשח	HTr/VNp3ms	-	p	der abbrach	-
+127b:21.3	שֶׁנִּפְרַס	ש/פרס	HTr/VNp3ms	-	p	das zerteilt wurde	-
+127b:21.4	וּמְעוֹרֶה	ו/ערה	HC/VPrmsa	-	p	und noch zusammenhängt	Vergleichsangabe aus Maʾagarim 24615 mit ו/ערי HC/VPrmsa.
+128a:8.14	וּלְהֶכְשֵׁר	ו/ל/הכשר	HC/R/Ncmsa	-	b	und für die Empfänglichkeit für Unreinheit	-
+128a:11.7	וְהִדִּיחָן	ו/נדח	HC/Vhp3ms/Sp3fp	-	p	und er spülte sie ab	-
+128a:12.4	כְּמֵעִיקָּרָא	כ/מן/עיקרא	AR/R/Ncmsd	-	Vergleich	wie ursprünglich	-
+128a:13.7	בְּנִתְקַנֵּחַ	ב/קנח	HR/VDp3ms	-	d	wenn es abgewischt wurde	Vergleichsangabe aus Maʾagarim 29238 mit קנח HVtp3ms.
+128a:13.8	הַדָּם	ה/דם	HTd/Ncmsa	-	s	das Blut	Das Blut ist das Subjekt von נתקנח.
+128b:2.9	שֶׁנִּפְשַׁח	ש/פשח	HTr/VNp3ms	-	p	der abbrach	-
+128b:2.10	וּמְעוֹרֶה	ו/ערה	HC/VPrmsa	-	p	und noch zusammenhängt	Vergleichsangabe aus Maʾagarim 24615 mit ו/ערי HC/VPrmsa.
+128b:4.14	נוֹתֵץ	נתץ	HVqrmsa	-	p	er reißt nieder	-
+128b:4.15	נוֹתֵץ	נתץ	HVqrmsa	-	p	er reißt nieder	-
+128b:9.4	לִכְאִידַּךְ	ל/כ/אידך	AR/R/Pdxms	-	b	für eine weitere derartige Aussage	-
+128b:13.9	אַרְכוּבָּה	ארכובה	HNcfsa	-	s	das Gelenk	-
+128b:17.7	אַרְכוּבָּה	ארכובה	HNcfsa	-	s	das Gelenk	-
+129a:4.6	בְּשֶׁהוּכְשַׁר	ב/ש/כשר	HR/Tr/VHp3ms	-	d	wenn es für Unreinheit empfänglich gemacht wurde	-
+129a:8.9	לָאֳכָלִין	ל/אוכל	HR/Ncmpa	-	o	Lebensmittel	-
+129a:9.11	בְּאוֹהֶל	ב/אוהל	HR/Ncmsa	-	b	unter einem gemeinsamen Dach	-
+129a:9.20	לָאֳכָלִין	ל/אוכל	HR/Ncmpa	-	o	Lebensmittel	-
+129a:15.6	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+129a:15.16	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+129b:2.13	וּמְעוֹרֶה	ו/ערה	HC/VPrmsa	-	p	es noch zusammenhängt	הואיל ו leitet hier eine Begründung ein. Vergleichsangabe aus Maʾagarim 24615 mit ו/ערי HC/VPrmsa.
+129b:3.5	שֶׁנִּפְשַׁח	ש/פשח	HTr/VNp3ms	-	p	der abbrach	-
+129b:3.6	וּמְעוֹרֶה	ו/ערה	HC/VPrmsa	-	p	und noch zusammenhängt	-
+129b:3.29	וּמְעוֹרֶה	ו/ערה	HC/VPrmsa	-	p	es noch zusammenhängt	הואיל ו leitet hier eine Begründung ein. Vergleichsangabe aus Maʾagarim 24615 mit ו/ערי HC/VPrmsa.
+129b:11.9	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+129b:11.19	נִיפּוּל	ניפול	HNcmsa	-	o	das Abfallen	Gemeint ist die rechtliche Ablösung des noch anhängenden Gliedes.
+129b:14.5	זְעִירָא	זעיר	AAamsd	-	a	das kleine	-
+130a:11.1	מִתְּיָישִׁים	מן/תיש	HR/Ncmpa	-	b	von Ziegenböcken	-
+130a:11.3	לִתְיָישִׁים	ל/תיש	HR/Ncmpa	-	b	bei Ziegenböcken	-
+130a:17.19	לִינוּפִינְהוּ	נוף	AVai3ms/Sp3mp	-	p	er soll sie schwingen	-
+130b:1.2	אַגַּוַּאי	א/גואי	AR/D	-	R	drinnen	-
+130b:1.4	מְעַיֵּיל	עלל	AVarmsa	-	p	er bringt hinein	-
+130b:4.15	לְחוֹלְקָן	ל/חלק	HR/Vqc/Sp3fp	-	I	sie zu verteilen	-
+130b:4.16	בְּדַיָּינִין	ב/דיין	HR/Ncmpa	-	b	durch Richter	-
+130b:5.28	וְלַלְוִיִּם	ו/ל/ה/לוי	HC/R/Td/Ngmpa	-	i	und den Leviten	-
+130b:7.10	מִיחַלְּקוּ	חלק	AVPrmpa	-	p	sie werden verteilt	-
+130b:7.13	להוציא	ל/יצא	HR/Vhc	-	I	einzufordern	Variante ohne Suffix neben להוציאו.
+130b:9.17	וְלִכְשֶׁיַּחְזוֹר	ו/ל/כ/ש/חזר	HC/R/R/Tr/Vqi3ms	-	D	und sobald er zurückkehrt	-
+130b:10.23	וְלֹיתֵוב	ו/יהב	AC/Vqi3ms	-	p	und er soll geben	-
+131a:5.3	כְּמַזִּיק	כ/נזק	HR/Vhrmsa	-	Vergleich	wie jemand, der beschädigt	-
+131a:5.4	מַתְּנוֹת	מתנה	HNcfpc	-	o	Gaben	מתנות כהונה sind Priestergaben.
+131a:6.13	וְהַדְּמַאי	ו/ה/דמאי	HC/Td/Ncmsa	-	s	und Erzeugnisse mit ungewisser Verzehntung	-
+131a:8.2	לֵיוָאָה	ליואה	ANcmsd	-	s	Levit	-
+131a:11.19	הַפֶּרֶט	ה/פרט	HTd/Ncmsa	-	A	die abgefallenen Beeren	-
+131a:14.4	הַפֶּרֶט	ה/פרט	HTd/Ncmsa	-	A	die abgefallenen Beeren	-
+131a:16.11	תְפָאֵר	פאר	HVpi2ms	-	p	du sollst die Zweige nachlesen	-
+131b:2.10	תְפָאֵר	פאר	HVpi2ms	-	p	du sollst die Zweige nachlesen	-
+131b:3.9	עֲזִיבָה״	עזיבה	HNcfsa	-	s	das Überlassen	-
+131b:21.5	לְכָהַנְתָּא	ל/כהנתא	AR/Ncfsd	-	i	einer Priestertochter	-
+132a:7.21	הַתַּיִישׁ	ה/תיש	HTd/Ncmsa	-	B	dem Ziegenbock	-
+132a:9.1	וּבְשֶׂה	ו/ב/שה	HC/R/Ncmsa	-	b	und bei einem Stück Kleinvieh	-
+132a:12.16	וְגִידוֹ	ו/גיד	HC/Ncmsc/Sp3ms	-	s	und sein Hüftnerv	-
+132a:15.9	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	um die Fälle zu trennen	Der Infinitiv erläutert die Funktion von אם. Die Chullin-Liste nennt „teilen“.
+132a:15.11	לְחַלֵּק	ל/חלק	HR/Vpc	-	I	die Fälle zu trennen	מנא להו fragt nach der Grundlage derselben Unterscheidung bei den Weisen. Die Chullin-Liste nennt „teilen“.
+132a:20.22	מַתְּנָתַאי	מתנה	HNcfpc/Sp1cs	-	o	meine Gaben	-
+132b:4.11	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Vorsprache gilt Rabbi Tewla. Das Suffix an קמי nimmt ihn vorweg. Die Chullin-Liste nennt „vor ihn“.
+132b:4.17	אִישְׁתַּתַּף	שתף	AVPv2ms	-	p	schließe dich zusammen	-
+132b:4.24	מִשְׁתַּתְּפִי	שתף	AVPrmpa	-	p	sie schließen sich zusammen	-
+132b:4.25	בַּהֲדָךְ	בהד	AR/Sp2ms	-	b	mit dir	Die Chullin-Liste nennt „mit dir“.
+132b:5.9	פַּטְרַן	פטר	AVqp3ms/Sp1cp	-	p	er hat uns befreit	-
+132b:7.17	מְסַחְתָּא	מסחתא	ANcfsd	-	o	einen Fleischstand	-
+132b:7.22	מְסַחְתָּא	מסחתא	ANcfsd	-	o	einen Fleischstand	-
+132b:8.11	דֶּאֱלָהֵי	ד/אלהים	ATr/Ncmpc	-	g	des Gottes	-
+132b:9.4	דְּתוּ	ד/תו	ATr/D	-	d	dass weiterhin	-
+132b:10.5	אַתְרַיְיתָא	אתרייתא	ANcfsd	-	B	Verwarnung	-
+132b:12.2	בִּדְתוֹרָא	ב/ד/תורא	AR/Tr/Ncmsd	-	b	bei denen eines Rindes	-
+132b:16.12	הַיְּצִיקוֹת	ה/יציקה	HTd/Ncfpa	-	B	das Aufgießen	-
+132b:16.13	וְהַבְּלִילוֹת	ו/ה/בלילה	HC/Td/Ncfpa	-	B	und das Vermengen	-
+132b:16.14	וְהַפְּתִיתוֹת	ו/ה/פתיתה	HC/Td/Ncfpa	-	B	und das Zerteilen	-
+132b:16.15	וְהַמְּלִיחוֹת	ו/ה/מליחה	HC/Td/Ncfpa	-	B	und das Salzen	-
+132b:16.20	וְהַמְּצִיּוֹת	ו/ה/מציה	HC/Td/Ncfpa	-	B	und das Auspressen des Blutes	-
+133a:1.3	וְהַשְׁקָאַת	ו/השקאה	HC/Ncfsc	-	B	und das Tränken	-
+133a:1.5	וַעֲרִיפַת	ו/עריפה	HC/Ncfsc	-	B	und das Brechen des Genicks	-
+133a:4.10	דִּמְיחַתֵּךְ	ד/חתך	ATr/Vprmsa	-	p	dass er zerschneidet	-
+133a:5.20	וּפְשַׁטְנָא	ו/פשט	AC/Vqp1cs	-	v	und ich beantwortete die Frage	-
+133a:6.5	חָטֵיפְנָא	חטף	AVqrmsa	1cs	p	ich greife zu	-
+133a:6.6	מַתְּנָתָא	מתנתא	ANcfsd	-	o	die Priestergabe	Die Chullin-Liste nennt „Geschenk“.
+133a:6.10	מְחַבֵּיבְנָא	חבב	AVprmsa	1cs	p	ich schätze besonders	-
+133a:6.21	חָטֵיפְנָא	חטף	AVqrmsa	1cs	p	ich greife zu	-
+133a:8.5	עִידָּנֵיהּ	עידנא	ANcmsc/Sp3ms	-	s	seine Unterrichtszeit	Nach Jastrow und Levy zu עידנא.
+133a:10.7	יוֹחָנָא	יוחנא	ANp	-	n	Jochana	-
+133a:10.17	יוֹחָנָא	יוחנא	ANp	-	n	Jochana	-
+133a:11.13	מַעֲדֶה	עדה	HVhrmsa	-	s	wer ein Kleid ablegt	-
+133a:11.16	קָרָה	קרה	HNcfsa	-	g	der Kälte	-
+133a:12.2	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Rav Josef ist Ziel des Kommens. ל steht vor קמי. Die Chullin-Liste nennt „vor ihn“.
+133a:13.8	וְלַקְרְיוּהּ	ו/קרי	AC/Vai3mp/Sp3ms	-	p	und sie hätten ihn lesen lassen sollen	Es geht um den im Traum vorgelesenen Vers.
+133a:13.11	נָזוּף	נזף	HVqsmsa	-	y	gescholten	-
+133a:15.21	נֻפָּח	נפח	HVPp3ms	-	p	es wurde angefacht	-
+133a:16.13	לְמֶרְקוּלִיס	ל/מרקוליס	HR/Np	-	R	auf Merkulis	-
+133a:17.4	לִרְשׁוֹם	ל/רשם	HR/Vqc	-	I	zu kennzeichnen	-
+133a:17.13	לִרְשׁוֹם	ל/רשם	HR/Vqc	-	I	zu kennzeichnen	Vergleichsangabe aus Maʾagarim 31644 mit רשׁם HVqc.
+133a:17.21	לִרְשׁוֹם	ל/רשם	HR/Vqc	-	I	zu kennzeichnen	Vergleichsangabe aus Maʾagarim 31644 mit רשׁם HVqc.
+133b:1.6	אַמְּסַחְתָּא	א/מסחתא	AR/Ncfsd	-	R	am Fleischstand	-
+133b:2.1	דִּכְוָתַהּ	ד/כוות	ATr/R/Sp3fs	-	Vergleich	im entsprechenden Fall	-
+133b:2.5	אַמְּסַחְתָּא	א/מסחתא	AR/Ncfsd	-	R	am Fleischstand	-
+133b:2.8	לִרְשׁוֹם	ל/רשם	HR/Vqc	-	I	zu kennzeichnen	Vergleichsangabe aus Maʾagarim 31644 mit רשׁם HVqc.
+133b:3.7	אַכַּסְפְּתָא	א/כספתא	AR/Ncfsd	-	R	an der Geldkiste	-
+133b:3.8	דִּכְוָתַהּ	ד/כוות	ATr/R/Sp3fs	-	Vergleich	im entsprechenden Fall	-
+133b:3.12	אַכַּסְפְּתָא	א/כספתא	AR/Ncfsd	-	R	an der Geldkiste	-
+133b:3.15	לִרְשׁוֹם	ל/רשם	HR/Vqc	-	I	zu kennzeichnen	Vergleichsangabe aus Maʾagarim 31644 mit רשׁם HVqc.
+133b:5.7	לִרְשׁוֹם	ל/רשם	HR/Vqc	-	I	zu kennzeichnen	Vergleichsangabe aus Maʾagarim 31644 mit רשׁם HVqc.
+133b:5.18	וְנִשְׁחָטִים	ו/שחט	HC/VNrmpa	-	p	und sie werden geschlachtet	-
+133b:5.20	וְנִשְׁקָלִים	ו/שקל	HC/VNrmpa	-	p	und sie werden gewogen	-
+133b:12.2	הַמְקַיְּימָן	ה/קום	HTd/Vprmsa/Sp3fp	-	s	wer sie erfüllt	Vergleichsangabe aus Maʾagarim 28542 mit קום HVpr.
+133b:13.8	בַּגְּבוּלִים	ב/ה/גבול	HR/Td/Ncmpa	-	R	außerhalb Jerusalems	-
+133b:15.2	בַּגְּבוּלִים	ב/ה/גבול	HR/Td/Ncmpa	-	R	außerhalb Jerusalems	-
+133b:19.11	גֵּז	גז	HNcmsc	-	o	die Schur	-
+134a:2.3	אַ״חוּץ״	א/חוץ	AR/D	-	b	gegen den Ausdruck „ausgenommen“	-
+134a:13.9	תַּדָּל	תדל	HNp	-	N	Taddal	-
+134a:14.10	צַדֵּק	צדק	HVpv2ms	-	p	übe Gerechtigkeit	-
+134b:3.3	בְּכִישָׁר	ב/כישר	AR/Np	-	R	in Kischar	-
+134b:3.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Die Frage zur Nachlese gelangt vor Rav Scheschet. ל bezeichnet die Richtung. Die Chullin-Liste nennt „vor ihn“.
+134b:17.10	תְּיָישִׁים	תיש	HNcmpa	-	g	von Ziegenböcken	-
+134b:19.1	וּלְחָיַיִם	ו/לחי	HC/Ncfda	-	s	und die Kinnbacken	-
+134b:19.11	כְּמִשְׁמָעָהּ	כ/משמע	HR/Ncmsc/Sp3fs	-	d	gemäß ihrem Wortsinn	-
+134b:21.8	פִּיקָּה	פיקה	HNcfsa	-	B	dem Knorpel	-
+134b:21.10	גַּרְגֶּרֶת	גרגרת	HNcfsa	-	g	der Luftröhre	-
+134b:23.2	מוּגְרֶמֶת	גרם	HVHrfsa	-	s	ein außerhalb des zulässigen Bereichs geschlachtetes Tier	-
+134b:23.3	פְּסוּלָה	פסול	HAafsa	-	y	ungültig	-
+134b:23.10	מוּגְרֶמֶת	גרם	HVHrfsa	-	B	ein außerhalb des zulässigen Bereichs geschlachtetes Tier	-
+135a:8.10	צֹאן	צאן	HNcbsc	-	q	das Kleinvieh	-
+135a:14.15	מִגִּיזּוֹתֶיהָ	מן/גיזה	HR/Ncfpc/Sp3fs	-	b	von ihren Wollschuren	-
+135a:16.9	וּכְחִישָׁה	ו/כחישה	HC/Ncfsa	-	B	und der Gewichtsabnahme	-
+135a:17.7	וּכְחִישָׁה	ו/כחישה	HC/Ncfsa	-	B	und der Gewichtsabnahme	-
+135a:20.3	גֵּז	גז	HNcmsc	-	g	der Schur	-
 135b:2.6	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Chullin-Liste nennt „Blut“ als Formvorschlag.
+135b:6.6	מְיַיחֲדָא	יחד	AVpsfsa	-	p	sie ist ausschließlich zugeordnet	-
+135b:6.11	מְיַיחֲדָא	יחד	AVpsfsa	-	p	sie ist ausschließlich zugeordnet	-
+136a:12.8	גַּגֶּךָ״	גג	HNcmsc/Sp2ms	-	q	dein Dach	-
+136a:17.19	מִנְּהַרְבִּיל	מן/נהרביל	HR/Np	-	a	aus Neharbil	-
+136a:19.17	גֵּז	גז	HNcmsc	-	g	der Schur	-
+136a:28.7	גֵּז	גז	HNcmsc	-	o	die Schur	-
+136b:6.12	דְּאַשּׁוּן	ד/אשון	ATr/Aamsa	-	a	die grob ist	-
+136b:9.14	גִּזַּיי	גז	HNcmpc/Sp1cs	-	s	meine Wollschuren	-
+136b:17.8	צֹאן״	צאן	HNcbsa	-	q	Kleinvieh	-
+136b:20.1	בִּמְרוּבִּין	ב/רבה	HR/VPrmpa	-	b	bei vielen Tieren	-
+137a:3.19	גֵּז	גז	HNcmsc	-	g	der Schur	-
+137a:15.8	בְּקוּצְרֶךָ״	ב/קצר	HR/Vqc/Sp2ms	-	D	wenn du erntest	-
+137a:20.13	צֹאן	צאן	HNcbsa	-	B	Schafe	-
+137b:2.16	מְחוּמָּשׁוֹת	חמש	HVPrfpa	-	y	zu gleichen Fünfteln verteilt	-
+137b:13.24	שׁוּרָן	שורה	ANcfpa	-	B	Reihen	-
+137b:13.30	זִיקּוּקִין	זיקוקא	ANcmpa	-	s	Funken	-
+137b:13.31	דְּנוּר	ד/נור	ATr/Ncfsa	-	g	aus Feuer	-
+137b:15.23	אַנַּחְתְּ	נוח	AVap2ms	-	p	du hast geklärt	-
+137b:15.26	וְאַקְשֵׁת	ו/קשי	AC/Vap2ms	-	p	und du hast erschwert	-
+138a:5.2	מְעִיל	מעיל	HNcmsa	-	o	einen Mantel	-
+138a:13.1	תַּרְגְּמַאּ	תרגם	AVpp3ms/Sp3fs	-	v	er erklärte sie	-
+138a:13.10	שֶׁהִקְנָן	ש/קנה	HTr/Vhp3ms/Sp3fp	-	p	dass er sie übereignete	-
+138b:7.19	הַנָּשֶׁה	ה/נשה	HTd/Ncmsa	-	g	der Hüfte	גיד הנשה bezeichnet den Hüftnerv.
+139a:1.12	וְקַיּוֹמֵי	ו/קים	AC/Vpc	-	I	und zu erfüllen	-
+139a:5.2	דְּאַגְבְּהַהּ	ד/גבה	ATr/Vap3ms/Sp3fs	-	p	dass er sie aufhob	-
+139a:5.4	וְאַקְדְּשַׁהּ	ו/קדש	AC/Vap3ms/Sp3fs	-	p	und sie weihte	-
 139a:8.30	דָּמִים	דמים	HNcmpa	-	g	des Geldwerts	קדושת דמים bezeichnet eine Weihe, die auf dem Wert des Gegenstands liegt. Maʾagarim setzt דמים an. Der bisherige Vorschlag ging von דם aus. Die Chullin-Liste nennt „Blut“ als Formvorschlag.
+139a:15.24	נִגְנְבָה	גנב	HVNp3fs	-	p	es wurde gestohlen	Das gelobte Tier ist das betroffene Subjekt. Nifalperfekt in der Reihe mit Tod und Verlust. Die Chullin-Liste nennt „Dieb“.
+139a:15.32	נִגְנְבָה	גנב	HVNp3fs	-	p	es wurde gestohlen	Hier betrifft derselbe Fall das als freiwillige Gabe bestimmte Tier. Die feminine Verbform steht im Nifal. Die Chullin-Liste nennt „Dieb“.
+139a:19.17	מִיתְּמַר	אמר	AVirmsa	-	p	es lässt sich sagen	-
+139b:6.31	וּבְבִירוֹת	ו/ב/בירה	HC/R/Ncfpa	-	R	und in Gebäudekomplexen	-
+139b:6.32	וַאֲוָוזִין	ו/אווז	HC/Ncmpa	-	s	und Gänse	-
+139b:12.13	מׇר	מר	HNcmsc	-	o	Myrrhe	-
+139b:12.14	דְּרוֹר״	דרור	HNcmsa	-	g	freien Ausflusses	מר דרור ist frei ausfließende Myrrhe. Im Targum folgt דכיא „rein“. Die Chullin-Liste nennt „Sperling“.
+139b:12.16	מֵירָא	מירא	ANcmsd	-	o	Myrrhe	-
+139b:13.11	הַדְּרָסִיָּאוֹת״	הדרסיאה	HAafpa	-	q	hadrasische Tauben	Die Gemara erklärt diese Variante durch einen Ortsnamen.
+139b:13.23	הַדְּרָסִיָּאוֹת״	הדרסיאה	HAafpa	-	q	hadrasische Tauben	Die Gemara erklärt diese Variante durch einen Ortsnamen.
+139b:14.10	בִּפְתֵי	ב/פתי	AR/Ncmsc	-	d	über eine Breite von	-
+139b:14.15	קִירִי	קירי	ANcmsa	-	t	o Herr	Griechischer Anruf im nachgeahmten Taubenruf.
+139b:14.16	קִירִי״	קירי	ANcmsa	-	t	o Herr	Griechischer Anruf im nachgeahmten Taubenruf.
+139b:14.23	קִירִי	קירי	ANcmsa	-	t	o Herr	Griechischer Anruf im nachgeahmten Taubenruf. Vergleichsangabe aus Maʾagarim 28880 mit קירי HNcmsa.
+139b:14.24	קִירִי	קירי	ANcmsa	-	t	o Herr	Griechischer Anruf im nachgeahmten Taubenruf. Vergleichsangabe aus Maʾagarim 28880 mit קירי HNcmsa.
+139b:14.25	הֲוָות	הוי	AVqp3fs	-	p	es gab	-
+139b:14.28	הֲוָות	הוי	AVqp3fs	-	H	sie war	-
+139b:14.33	חֲבֶרְתַּהּ	חברה	ANcfsc/Sp3fs	-	s	ihre Gefährtin	-
+139b:14.35	אֱמַרִי	אמר	AVqv2fs	-	v	sag	-
+139b:14.36	קִירִי	קירי	ANcmsa	-	t	o Herr	Griechischer Anruf im nachgeahmten Taubenruf. Vergleichsangabe aus Maʾagarim 28880 mit קירי HNcmsa.
+139b:14.37	קִירִי״	קירי	ANcmsa	-	t	o Herr	Griechischer Anruf im nachgeahmten Taubenruf. Vergleichsangabe aus Maʾagarim 28880 mit קירי HNcmsa.
+139b:14.40	אֱמַרִי	אמר	AVqv2fs	-	v	sag	-
+139b:14.41	קִירִי	קירי	ANcmsa	-	t	o Herr	Griechischer Anruf im nachgeahmten Taubenruf.
+139b:19.9	כִּדְמַקְשִׁינַן	כ/ד/קשי	AR/Tr/Varmpa	1cp	Vergleich	wie wir einwenden	-
+139b:19.11	כְּדִמְשַׁנֵּינַן	כ/ד/שני	AR/Tr/Vprmpa	1cp	Vergleich	wie wir erwidern	-
+139b:20.12	כִּדְאַקְשִׁינַן	כ/ד/קשי	AR/Tr/Vap1cp	-	Vergleich	wie wir einwandten	-
+140a:1.1	וּבְעַנְפוֹהִי	ו/ב/ענפא	AC/R/Ncmpc/Sp3ms	-	R	und in seinen Zweigen	Die Chullin-Liste nennt „und mit seinen Zweigen“.
+140a:1.2	יְדוּרָן	דור	AVqi3fp	-	p	sie werden wohnen	-
+140a:3.19	שְׁחוּטַת	שחט	HVqsfsc	-	o	den geschlachteten Vogel	-
+140a:7.29	מִדְּתָנָא	מן/ד/תני	AR/Tr/Vqp3ms	-	b	aus dem, was gelehrt wurde	-
+140a:11.5	לְזַוֵּוג	ל/זוג	HR/Vpc	-	I	beizugesellen	-
+140a:12.5	שֶׁהֶחְלִיפוּ	ש/חלף	HTr/Vhp3cp	-	p	die man eintauschte	Pluralvariante neben שהחליפן.
+140a:12.6	שֶׁהֶחְלִיפָן	ש/חלף	HTr/Vhp3ms/Sp3fp	-	p	die er eintauschte	-
+140a:12.7	בְּצִפֳּרֵי	ב/צפור	HR/Ncfpc	-	b	gegen Vögel	-
+140a:12.8	עֲבוֹדָה	עבודה	HNcfsa	-	g	des Dienstes	עבודה זרה bezeichnet den Götzendienst.
+140a:13.29	וְקַיּוֹמֵי	ו/קים	AC/Vpc	-	I	und zu erfüllen	-
+140b:6.2	מוּזָרוֹת	מוזר	HAafpa	-	a	unbefruchtete	Vergleichsangabe aus Maʾagarim 17029 mit מזר HVqrfpa.
+140b:7.7	תָסִיל	תסיל	HNcmsa	-	g	einer Tasiltaube	-
+140b:7.9	תָּסִיל	תסיל	HNcmsa	-	s	eine Tasiltaube	-
+140b:9.16	דְּגִירָה״	דגירה	HNcfsa	-	q	Brüten	-
+140b:9.17	דְּגִירָה״	דגירה	HNcfsa	-	q	Brüten	-
+140b:16.10	רוֹבְדֵי	רובד	HNcmpc	-	B	ineinandergreifenden Zweigen	Vgl. Levy zu רובד.
+140b:18.6	דְּבֵינֵיהֶן	ד/בין	ATr/R/Sp3fp	-	g	des Ausdrucks „zwischen ihnen“	-
+140b:18.17	רוֹבְדֵי	רובד	HNcmpc	-	Thema	ineinandergreifende Zweige	Vgl. Levy zu רובד.
+140b:19.5	דְּבֵינֵיהֶן	ד/בין	ATr/R/Sp3fp	-	g	des Ausdrucks „zwischen ihnen“	Vergleichsangabe aus Maʾagarim 3983 mit בין HNcmsa.
+140b:19.18	רוֹבְדֵי	רובד	HNcmpc	-	Thema	ineinandergreifende Zweige	Vgl. Levy zu רובד.
+140b:20.7	רוֹבְדֵי	רובד	HNcmpc	-	Thema	ineinandergreifende Zweige	Vgl. Levy zu רובד.
+140b:20.20	רוֹבְדֵי	רובד	HNcmpc	-	o	ineinandergreifende Zweige	-
+140b:24.6	דְּבֵינֵיהֶן	ד/בין	ATr/R/Sp3fp	-	g	des Ausdrucks „zwischen ihnen“	-
+140b:24.19	רוֹבְדֵי	רובד	HNcmpc	-	Thema	ineinandergreifende Zweige	Vgl. Levy zu רובד.
+140b:25.5	דְּבֵינֵיהֶן	ד/בין	ATr/R/Sp3fp	-	g	des Ausdrucks „zwischen ihnen“	Vergleichsangabe aus Maʾagarim 3983 mit בֵּין.
+140b:25.16	רוֹבְדֵי	רובד	HNcmpc	-	Thema	ineinandergreifende Zweige	Vgl. Levy zu רובד.
+140b:25.21	אַדְּקָתָנֵי	א/ד/קא/תני	AR/Tr/T/Vqrmsa	-	d	statt dass er lehrt	-
+141a:1.2	רוֹבְדֵי	רובד	HNcmpc	-	o	ineinandergreifende Zweige	-
+141a:4.7	מוּזָרוֹת	מוזר	HAafpa	-	a	unbefruchtete	-
+141b:1.9	תּוֹתְבוּ	תוב	AVai2mp	-	p	ihr sollt einen Einwand erheben	-
+141b:2.9	תָשׁוּב״	שוב	HVqi2ms	-	p	du sollst zurückkehren	-
+141b:8.8	דְּמַלְקִין	ד/לקי	ATr/Varmpa	-	p	dass sie auspeitschen	-
+141b:8.9	לֵיהּ	ל	AR/Sp3ms	-	o	ihn	Die Chullin-Liste nennt „ihm“.
+141b:10.2	דְּגַזִּינְהוּ	ד/גזז	ATr/Vqp3ms/Sp3mp	-	p	der sie beschnitt	-
+141b:10.3	לְגַפַּהּ	ל/גף	AR/Ncmsc/Sp3fs	-	o	ihren Flügel	-
+141b:10.7	תַּפְשַׂהּ	תפש	AVqp3ms/Sp3fs	-	p	er fing sie	-
+141b:10.16	גַּדְפַיהּ	גדפא	ANcmpc/Sp3fs	-	o	ihre Federn	-
+141b:12.3	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Das Suffix an קמי nimmt Rava vorweg. ל gibt die Richtung an. Die Chullin-Liste nennt „vor ihn“.
+141b:16.2	רב	רב	ANp	-	S	Rav	Namensvariante neben רבה.
+141b:17.7	אַאִמָּם	א/אם	AR/Ncfsc/Sp3mp	-	b	auf ihre Mutter	-
+141b:21.10	לְקַמֵּיהּ	ל/קמי	AR/R/Sp3ms	-	R	vor ihn	Schmuel ist das Ziel der Vorsprache, Rav Jehuda wurde zuvor beim Verkauf genannt. Die Chullin-Liste nennt „vor ihn“.
+141b:21.17	דְּלִיתְגַּבְהוּ	ד/גבה	ATr/Vii3mp	-	p	damit sie sich erheben	-
+141b:21.18	וּקְנִינְהוּ	ו/קני	AC/Vqv2ms/Sp3mp	-	p	und erwirb sie	-
+141b:22.4	לַקְנִינְהוּ	קני	AVai3ms/Sp3mp	-	p	er soll sie übereignen	-
+142a:1.26	דְּלִיתְגַּבְהוּ	ד/גבה	ATr/Vii3mp	-	p	damit sie sich erheben	-
+142a:1.32	לַיקְנִינְהוּ	קני	AVai3ms/Sp3mp	-	p	er soll sie übereignen	-
+142a:1.33	נִיהֲלָךְ	ניהל	AR/Sp2ms	-	i	dir	Die Chullin-Liste nennt „dir“.
+142a:7.10	תַּהֲנֵי	הני	AVai3fs	-	p	sie soll nützen	-
+142a:7.12	וְתַגֵּן	ו/גנן	AC/Vai3fs	-	p	und sie soll schützen	-
+142a:7.13	עֲלֵיהּ	על	AR/Sp3ms	-	b	über ihn	-
+142a:7.31	נִזּוֹקִים	נזק	HVNrmpa	-	p	sie erleiden Schaden	-
+142a:7.32	בַּחֲזָרָתָם	ב/חזרה	HR/Ncfsc/Sp3mp	-	D	bei ihrer Rückkehr	-
+142a:8.7	נִזּוֹקִים	נזק	HVNrmpa	-	p	sie erleiden Schaden	-
+142a:8.12	סוּלָּם	סולם	HNcmsa	-	s	eine Leiter	-
 142a:9.1	אָמַר	אמר	HVqp3ms	-	v	sagte	-
 142a:9.2	רַב	רב	HNcmsa	-	t	Rav	-
 142a:9.3	יוֹסֵף	יוסף	HNp	-	S	Josef	-
