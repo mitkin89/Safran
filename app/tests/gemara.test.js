@@ -19,7 +19,7 @@ script('gemara/berakhot.js');
 const book = window.BAVLI_BOOKS.Berakhot;
 const cards = window.MidrashRabbah;
 function at(addr, index, word, edition = book) {
-  const record = book.units[addr][2].find(r=>r[0]===index);
+  const record = edition.units[addr][2].find(r=>r[0]===index);
   return cards.card(edition,record,null,'local',word,[addr,index]);
 }
 
@@ -429,28 +429,48 @@ test('Pesachim 2a–121b keeps source positions and separates proposals from ind
   assert.match(first('[241,1]',30,'שְׁתַּיִם').note,/Segenssprüche/);
 });
 
-test('Yoma keeps the original gaps and marks the interim readings as proposals',()=>{
+test('Yoma preserves gaps, the earlier readings and the new individual decisions',()=>{
   script('bavli-maagarim/yoma.js');
   script('bavli-context/yoma.js');
   const data=script('gemara/yoma.js');
   const yoma=window.BAVLI_BOOKS.Yoma;
   assert.equal(data.textHash,yoma.textHash);
-  let count=0,missing=0;
+  let count=0,missing=0,earlier=0,priority=0;
   for(const [addr,ids] of Object.entries(data.units)){
     assert.equal(ids.length,yoma.units[addr][0]);
     for(const id of ids) if(id){
       const [word,status,options]=data.readings[id];
       assert.ok(word && data.labels[status] && status.startsWith('yoma-'));
-      assert.notEqual(status,'yoma-terminal');
+      if(status==='yoma-terminal') earlier++;
+      if(['yoma-tentative','yoma-extra','yoma-reviewed','yoma-review-uncertain'].includes(status)) priority++;
       const [lemma,morph,,gloss,role]=options[0];
       assert.ok(lemma && morph && role);
       if(!gloss) missing++;
       count++;
     }
   }
-  assert.deepEqual([count,missing],[51770,938]);
+  assert.deepEqual([count,missing,earlier,priority],[51770,0,421,7962]);
   const start=data.units['[2,2]'];
   assert.ok(start[1] && start[2] && start.slice(3,26).every(id=>!id) && start[26]);
   assert.equal(data.units['[110,0]'],undefined);
   assert.equal(at('[27,2]',9,'הַמִּצְפָּה',yoma).analyses.find(a=>a.gemara).gloss,'Mizpa');
+});
+
+test('Yoma distinguishes excess volume, food quantity and elapsed time',()=>{
+  script('bavli-maagarim/yoma.js');
+  script('bavli-context/yoma.js');
+  const data=script('gemara/yoma.js');
+  const first=(addr,n)=>{
+    const word=data.readings[data.units[addr][n-1]][0];
+    return at(addr,n-1,word,window.BAVLI_BOOKS.Yoma);
+  };
+  const more=first('[157,0]',57);
+  assert.match(more.badge,/KI-Einzelprüfung im Satz/);
+  assert.equal(more.analyses[0].gloss,'und noch etwas darüber');
+  assert.match(more.analyses[0].note,/Raschi.*79b/);
+  assert.equal(first('[159,1]',26).analyses[0].gloss,'dass bei dieser Menge');
+  assert.equal(first('[159,4]',18).analyses[0].gloss,'dass in dieser Zeit');
+  assert.match(first('[159,1]',27).badge,/weiterhin unsicher/);
+  assert.equal(first('[174,9]',1).analyses[0].gloss,'trägt vor');
+  assert.equal(first('[174,9]',2).analyses[0].gloss,'ein Tradent');
 });

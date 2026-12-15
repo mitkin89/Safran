@@ -90,7 +90,8 @@ def export(db, directory):
             found = c['academy']+c['variant']+c['corroborated']
             unknown = c['open']+c['pilot-unresolved']
             singles = sum(c[k] for k in (SHABBAT, 'shabbat-terminal', 'eruvin-context', 'eruvin-terminal',
-                                         'eruvin-reviewed', 'eruvin-review-uncertain'))
+                                         'eruvin-reviewed', 'eruvin-review-uncertain', 'yoma-terminal',
+                                         'yoma-reviewed', 'yoma-review-uncertain'))
             other = size-c['excluded']-checked-pilot-found-unknown-singles
             start.write_row(nr,0,[title,size,c['excluded'],size-c['excluded'],checked,pilot,found,other,unknown,singles],
                             emphasis if title=='Gesamt' else None)

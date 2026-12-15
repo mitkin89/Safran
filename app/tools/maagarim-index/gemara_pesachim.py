@@ -4,6 +4,7 @@ import re
 
 from gemara_berakhot import incomplete
 import gemara_eruvin as er
+from gemara_eruvin_review import YomaReview
 import gemara_shabbat_context as sc
 from gemara_evidence import clean, table
 from gemara_analysis import reading
@@ -11,7 +12,7 @@ from gemara_analysis import reading
 LABELS = {k.replace('eruvin-', 'pesachim-'): v.replace('Eruvin', 'Pessachim') for k, v in er.LABELS.items()}
 
 
-YOMA_LABELS = {k.replace('eruvin-', 'yoma-'): v.replace('Eruvin', 'Joma') for k, v in er.LABELS.items()}
+YOMA_LABELS = {k.replace('eruvin-', 'yoma-'): v.replace('Eruvin', 'Joma') for k, v in er.CARD_LABELS.items()}
 
 
 def training_segments():
@@ -90,6 +91,8 @@ class Comparison(er.Comparison):
     def __init__(self, title='Pesachim'):
         super().__init__()
         self.title = title
+        if title == 'Yoma':
+            self.review = YomaReview()
         self.table = {'Pesachim': 'pesachim_abgleich', 'Yoma': 'yoma_abgleich'}[title]
 
     def check(self, daf, n, i, word, record, status, options, original):
@@ -99,5 +102,7 @@ class Comparison(er.Comparison):
         return super().check(daf, n, i, word, record, status, options, original)
 
     def save(self, db):
+        if self.review:
+            self.review.save(db)
         db.execute(er.SCHEMA.replace('eruvin_abgleich', self.table))
         db.executemany(f'INSERT INTO {self.table} VALUES(?,?,?,?,?,?,?,?,?,?)', self.rows)

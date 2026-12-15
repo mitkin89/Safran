@@ -1,4 +1,4 @@
-"""Position-bound readings after the Eruvin form and gloss passes."""
+"""Position-bound readings after the form and gloss passes in Eruvin and Yoma."""
 import hashlib
 import json
 import re
@@ -17,10 +17,15 @@ def fingerprint(status, options):
 
 
 class Review:
+    slug = 'eruvin'
+    eligible = UNCERTAIN
+    reviewed = REVIEWED
+    unresolved = UNRESOLVED
+
     def __init__(self, rows=None):
         self.pending = {}
         self.audit = []
-        for r in table('eruvin-review') if rows is None else rows:
+        for r in table(self.slug + '-review') if rows is None else rows:
             ref = r['ref']
             if (None in r or None in r.values() or not r['word']
                     or not re.fullmatch('[0-9a-f]{64}', r['sha256'])
@@ -39,9 +44,9 @@ class Review:
         r = self.pending.pop(ref, None)
         if r is None:
             return status, options
-        if (status not in UNCERTAIN or word != r['word']
+        if (status not in self.eligible or word != r['word']
                 or fingerprint(status, options) != r['sha256']):
-            raise ValueError(f'Changed Eruvin reading at {ref}')
+            raise ValueError(f'Changed {self.slug.title()} reading at {ref}')
         self.audit.append((*key, word, status, json.dumps(options, ensure_ascii=False),
                            r['certainty'], r['source'], r['note']))
         first = list(options[0])
@@ -52,13 +57,20 @@ class Review:
             first[4] = ROLES[r['role']]
         first[2] = 'Satzkontext' if r['source'] == '-' else r['source']
         first[5] = r['note']
-        result = UNRESOLVED if r['certainty'] == 'unsicher' else REVIEWED
+        result = self.unresolved if r['certainty'] == 'unsicher' else self.reviewed
         return result, (tuple(first), *options[1:])
 
     def save(self, db):
         if self.pending:
-            raise ValueError(f'Unused Eruvin review at {next(iter(self.pending))}')
-        db.execute("""CREATE TABLE eruvin_einzelpruefung(
+            raise ValueError(f'Unused {self.slug.title()} review at {next(iter(self.pending))}')
+        db.execute(f"""CREATE TABLE {self.slug}_einzelpruefung(
           blatt TEXT, segment INTEGER, wort_nr INTEGER, wort TEXT, status TEXT, vorher TEXT,
           sicherheit TEXT, quelle TEXT, begruendung TEXT, PRIMARY KEY(blatt,segment,wort_nr))""")
-        db.executemany('INSERT INTO eruvin_einzelpruefung VALUES(?,?,?,?,?,?,?,?,?)', self.audit)
+        db.executemany(f'INSERT INTO {self.slug}_einzelpruefung VALUES(?,?,?,?,?,?,?,?,?)', self.audit)
+
+
+class YomaReview(Review):
+    slug = 'yoma'
+    eligible = ('yoma-tentative', 'yoma-extra')
+    reviewed = 'yoma-reviewed'
+    unresolved = 'yoma-review-uncertain'

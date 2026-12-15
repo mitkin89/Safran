@@ -14,6 +14,7 @@ from export_berakhot_check import context
 from export_gemara import APP, QUERY, descriptions, details
 from gemara_comparison import skeleton
 from gemara_evidence import clean
+from gemara_eruvin_review import YomaReview
 
 
 def export(db, path, title='Pesachim'):
@@ -38,6 +39,14 @@ def export(db, path, title='Pesachim'):
     )}
     if len(audit) != expected or predictions.keys() != audit.keys():
         raise ValueError(f'Missing {title} comparisons')
+    review = {}
+    additional = []
+    if title == 'Yoma':
+        review = {r[:3]: r[3:] for r in db.execute(
+            'SELECT blatt,segment,wort_nr,status,vorher,sicherheit,quelle,begruendung FROM yoma_einzelpruefung'
+        )}
+        additional = ['Status vor Einzelprüfung', 'Grundform zuvor', 'Code zuvor', 'Subjektklitikon zuvor',
+                      'Bedeutung zuvor', 'Funktion zuvor', 'Sicherheit', 'Einzelbeleg', 'Begründung']
     lexica = Lexica(pattern)
     codes = descriptions(db)
     pages = defaultdict(Counter)
@@ -58,9 +67,11 @@ def export(db, path, title='Pesachim'):
                             'Maʾagarim', 'Akademiebeleg', 'Maʾagarim-ID', 'Vergleichstreffer',
                             'Zweiter Vergleich', 'Vergleichslemma', 'Vergleichscode', 'Vergleichsbasis',
                             'Punktiertes Stichwort', 'Lemma und Blatt', 'Wortfolge auf dem Blatt',
-                            'Ausgangsstatus', 'Erste Ausgangslesart', 'Ausgangscode'], header)
+                            'Ausgangsstatus', 'Erste Ausgangslesart', 'Ausgangscode', *additional], header)
         widths = [10, 11, 11, 19, 22, 30, 43, 15, 23, 54, 28, 67, 38, 16, 24, 30, 35, 17, 32,
                   35, 17, 18, 24, 19, 22, 18, 33, 34, 47, 20, 22, 22]
+        if additional:
+            widths.extend([23, 22, 20, 17, 29, 24, 16, 40, 64])
         for j, width in enumerate(widths):
             ws.set_column(j, j, width, rtl if j in (3, 4, 9, 19, 23, 30) else wrap)
         count = 0
@@ -80,8 +91,13 @@ def export(db, path, title='Pesachim'):
             found = bool(refs or paradigm or ma.startswith('Grundform'))
             page = pages[row[0]]
             page['count'] += 1
-            page['single'] += row[4] == f'{slug}-terminal'
-            page['uncertain'] += row[4] in (f'{slug}-extra', f'{slug}-tentative')
+            extra = []
+            if row[4] in (YomaReview.reviewed, YomaReview.unresolved):
+                state, history, certainty, source, why = review.pop(key)
+                first = json.loads(history)[0]
+                extra = [state, first[0], first[1], first[6], first[3], first[4], certainty, source, why]
+            page['single'] += row[4] == f'{slug}-terminal' or bool(extra)
+            page['uncertain'] += row[4] in (f'{slug}-extra', f'{slug}-tentative', YomaReview.unresolved)
             page['table'] += bool(refs or paradigm)
             page['academy'] += ma.startswith('Grundform')
             page['none'] += not found
@@ -92,8 +108,8 @@ def export(db, path, title='Pesachim'):
             ws.write_row(count, 0, [*d[:4], d[6], d[11], d[9], d[10], d[12], context(segment, row[2]),
                                     d[4], d[13], d[14], d[7], d[8], status, refs, paradigm,
                                     ma or 'Kein Stellenbeleg', evidence, d[16], 'ja' if found else 'nein',
-                                    match, lemma, code, mode, *hints, previous, *(prior[0][:2] if prior else ('', ''))])
-        if count != expected or predictions or audit or len(pages) != page_count:
+                                    match, lemma, code, mode, *hints, previous, *(prior[0][:2] if prior else ('', '')), *extra])
+        if count != expected or predictions or audit or review or len(pages) != page_count:
             raise ValueError(f'Incomplete {title} export')
         ws.autofilter(0, 0, count, len(widths) - 1)
         fields = ['count', 'single', 'uncertain', 'table', 'academy', 'none', 'hint', 'same', 'different']
