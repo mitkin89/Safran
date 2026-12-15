@@ -322,6 +322,10 @@ Die Wortkarten ergänzen die Angaben von Maʾagarim um eigene, maschinell und mi
 
 Alle 39 Traktate zusammen umfassen 700.114 Wortpositionen in den Diskussionen. Davon sind 596.349 mit Maʾagarim verknüpft. 105.972 Positionen sind zur Nachprüfung markiert, darunter 314 mit ausdrücklich offenen Angaben zur Grammatik oder Bedeutung. Die technische Zuordnung ist für jedes Wort überprüfbar. Die sprachlichen Vorschläge sind nur teilweise von Hand geprüft.
 
+#### Talmud-Index für Wortkarte und Grammatiksuche
+
+`talmud-index/` (erzeugt mit `tools/talmud-index/build.cjs`) fasst die Wortbestimmungen von Bavli (`gemara/`) und Jeruschalmi (`yerushalmi-context/`) nach Grundform und nach grammatischem Code zusammen. Die Jeruschalmi-Beschreibungen werden dafür in OSHB-Codes umgesetzt (`tools/talmud-index/describe.cjs`). Jede Stelle trägt eine Herkunftsstufe: von Maʾagarim an derselben Stelle bestätigte Grundform, KI-Lesung im Satz, maschinell übertragen oder unsicher. Wortkarte (Reiter Bavli und Jeruschalmi) und Wortmerkmal-Suche (Korpus Bavli/Jeruschalmi) nutzen diesen Index; alle Bestimmungen bleiben Vorschläge.
+
 #### Gemeinsame Wortkarten
 
 Bei einem eindeutigen Stellenbeleg zeigt Safran den lokalen Grammatikvorschlag zusammen mit der Grundform und der gegebenenfalls belegten Wurzel von Maʾagarim an. In Bava Kamma 1,1,3, Wort 13, gehört so die vorgeschlagene Bedeutung „Behandlung“ zum Stichwort רִפּוּי mit der Wurzel רפא und dem Wortbeleg 3830568. Die Bedeutung und die grammatische Bestimmung bleiben Vorschläge von Safran. Die originale Angabe von Maʾagarim steht unter dem Vorschlag.

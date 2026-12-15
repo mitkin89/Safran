@@ -3085,6 +3085,11 @@
     $, $$, esc, KIND_LABEL, shortVer, plainSnip, lsGet, lsSet, outlineSearch, concordanceCoverageHtml,
     getGroups: () => groups, getPreferredVersions: () => biblePreferredVersions(), loadRootFamilies:()=>loadPassageStats(),
   });
+  // Grammatiksuche im Talmud (Korpus „Bavli“/„Jeruschalmi“ in der Wortmerkmal-Suche): eigener Index, Treffer öffnen die Stelle
+  if (window.LibraryTalmudSearch) window.LibraryTalmudSearch.create({ $, esc, load: (f, g) => wordCardsUI.lazyScript(f, g),
+    readSource: hit => { const entry = entries.find(e => e.kind === 'he' && e.title === hit.title && e.versionTitle === hit.version); if (entry) return cache.get(entry.rel) || O.read(entry.rel); },
+    openRef: hit => { const entry = entries.find(e => e.title === hit.title && e.versionTitle === hit.version) || entries.find(e => e.title === hit.title && e.kind === 'he'); if (entry) openGroup(groupsByKey.get(keyOf(entry)), { rel: entry.rel, sectionPath: hit.path, rowLabel: hit.label }); },
+    showResults: () => { $('#sSum').innerHTML = ''; $('#sSumPanel').hidden = true; $('#sChart').hidden = true; $('#sExport').hidden = true; $('#sReadBtn').hidden = true; $('#sGroupBtn').hidden = true; $('#sLemmaCoverage').innerHTML = ''; $('#sSyntaxCoverage').innerHTML = ''; } });
   window.LibraryLinkSearch.init({ $, esc, jumpTo, openDict, getGroups: () => groups, attachSuggest, selectedTitles: () => searchUI.selectedTitles(), selectedDicts: () => searchUI.selectedDicts(), clearSelection: () => searchUI.clearSelection() });
   attachSuggest($('#sCatFilter')); // Vorschau beim Tippen auch im Filter der Bücherspalte
   window.ConcordancePreview.attach($('#sOut'),{

@@ -401,6 +401,7 @@ window.MidrashRabbah = (() => {
       }
     }
     if (tokens.length !== unit[0]) return null;
+    if (unit[1] == null) return tokens; // Talmud-Index: Segment ohne Maʾagarim-Prüfwert, nur Wortzahl geprüft
     let hash = 2166136261;
     for (const ch of tokens.map(t => t.key).join(' ')) hash = Math.imul(hash ^ ch.charCodeAt(0), 16777619);
     return (hash >>> 0) === unit[1] ? tokens : null;
@@ -629,39 +630,59 @@ window.MidrashRabbah = (() => {
     }
     return books;
   }
-  // Grundform-Vorschläge im Jeruschalmi (yerushalmi-context): alle Stellen derselben vorgeschlagenen Grundform in allen
-  // Traktaten, als Jeruschalmi-Belege der Wortkarte. Stellen und Kontext über den Maʾagarim-Katalog (gleiche Adressen und Tokens).
-  let jerusalemIndex = null;
-  async function jerusalemConcordance(source, lazy, readSource) {
-    const get = key => lazy('maagarim-index/' + key + '.js', () => window.MAAGARIM_INDEX?.[key]);
-    const catalog = await get('catalog');
-    if (!jerusalemIndex) jerusalemIndex = (async () => {
-      const unitOf = new Map(), byLemma = new Map(), titles = [];
-      catalog.books.forEach((b, i) => { if (b.corpus === 'yerushalmi') titles.push([i, b.title]); });
-      const bookOf = new Map(titles.map(([i, t]) => [i, t]));
-      catalog.units.forEach((u, n) => { if (bookOf.has(u[0])) unitOf.set(u[0] + '|' + JSON.stringify(u.slice(1)), n); });
-      await Promise.all(titles.map(async ([bi, title]) => {
-        const slug = title.replace(/^Jerusalem Talmud /, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-        const data = await lazy('yerushalmi-context/' + slug + '.js', () => window.YERUSHALMI_CONTEXT?.[title]).catch(() => null);
-        if (!data) return;
-        for (const [addr, list] of Object.entries(data.units)) {
-          const unit = unitOf.get(bi + '|' + addr); if (unit == null) continue;
-          list.forEach((r, token) => { const rd = r == null ? null : data.readings[r]; if (!rd || !rd[1]) return;
-            const a = byLemma.get(rd[1]) || []; a.push({unit, token, title, form:rd[0], desc:rd[2]}); byLemma.set(rd[1], a); });
+  // Talmud-Index (tools/talmud-index): alle bestimmten Wortstellen in Bavli und Jeruschalmi zu einer Grundform,
+  // mit Code, Form und Herkunftsstufe; ersetzt in der Wortkarte die Maʾagarim-Belege dieser beiden Korpora.
+  const tokenKey = w => String(w || '').normalize('NFD').replace(/[\u0591-\u05c7]/gu, '').replace(/[׳’]/gu, "'").replace(/״/gu, '"'); // wie checkedTokens
+  const foldKey = h => String(h || '').normalize('NFD').replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
+  const TIERS = ['Maʾagarim bestätigt', 'KI im Satz', 'maschinell übertragen', 'unsicher'];
+  let talmudCat = null;
+  const unpack = str => { let v = 0; return str ? str.split(',').map(d => (v += parseInt(d, 36))) : []; };
+  async function talmudConcordance(heads, lazy, readSource) {
+    const get = key => lazy('talmud-index/' + key + '.js', () => window.TALMUD_INDEX?.[key]);
+    const [cat, acat] = await Promise.all([get('catalog'), lazy('maagarim-index/catalog.js', () => window.MAAGARIM_INDEX?.catalog)]);
+    ensureTalmud(cat); const byFold = new Map(); cat.lemmas.forEach(([l], i) => { const k = foldKey(l); if (!byFold.has(k)) byFold.set(k, []); byFold.get(k).push(i); });
+    const ids = [...new Set(heads.flatMap(h => talmudCat.byFold.get(foldKey(h)) || []))];
+    const chunks = await Promise.all([...new Set(ids.map(i => i % cat.lch))].map(n => get('l' + n).then(c => [n, c])));
+    const C = new Map(chunks), rows = [], Morph = window.Morph, BM = window.BavliMorph;
+    for (const li of ids) {
+      const [lemma, lang] = cat.lemmas[li];
+      for (const [form, ci, packed] of C.get(li % cat.lch)?.[li] || []) {
+        const code = cat.codes[ci], f = {lemma:[lemma + (lang === 'A' ? ' (aram.)' : '')]};
+        if (code && Morph) { const d = Morph.decode(code, '1'), sg = d.segs[BM ? BM.mainIndex(code) : d.main] || d.segs[d.main] || {};
+          if (sg.pos) f.pos = [sg.pos]; if (sg.stem) f.stem = [sg.stem]; if (sg.tense) f.tense = [sg.tense];
+          const info = sg.info || ''; for (const [k, re] of [['person', /[123]\. Pers\./], ['gender', /m\.|f\.|c\./], ['number', /Sg\.|Pl\.|Du\./], ['state', /absolut|constructus|bestimmt/]]) { const m = info.match(re); if (m) f[k] = [m[0]]; } }
+        const byTier = new Map();
+        for (const p of unpack(packed)) { const tier = p & 3, pos = p >> 2, seg = pos >> 10, token = pos & 1023, s0 = cat.segs[seg], b = cat.books[s0[0]];
+          const address = s0[1], first = address.findIndex(Number.isInteger), split = Math.min(address.length - 1, first + 1);
+          if (!byTier.has(tier)) byTier.set(tier, []);
+          byTier.get(tier).push({id:'tal-' + p, unit:seg, token, corpus:b.corpus, title:b.title, version:'merged', n:1, targetForms:[tokenKey(form)], path:address.slice(0, split), label:address.slice(split).map(x => x + 1).join(':')}); }
+        for (const [tier, hits] of byTier) {
+          const byCorpus = new Map(); for (const h of hits) { if (!byCorpus.has(h.corpus)) byCorpus.set(h.corpus, []); byCorpus.get(h.corpus).push(h); }
+          for (const [corpus, hs] of byCorpus) rows.push({head:lemma, corpus, features:{...f, source:[TIERS[tier]]}, form, hits:hs, morph:code});
         }
-      }));
-      return byLemma;
-    })();
-    const byLemma = await jerusalemIndex, groups = new Map();
-    for (const h of byLemma.get(source.lemma) || []) {
-      const [, ...address] = catalog.units[h.unit], first = address.findIndex(Number.isInteger), split = Math.min(address.length-1, first+1);
-      const hit = {id:'yer-'+h.unit+'-'+h.token, unit:h.unit, token:h.token, corpus:'yerushalmi', title:h.title, version:'merged',
-        rel:source.title===h.title ? source.rel : undefined, n:1, targetForms:[h.form], path:address.slice(0,split), label:address.slice(split).map(x=>x+1).join(':')};
-      const key = h.form + '|' + (h.desc || ''); if (!groups.has(key)) groups.set(key, {head:source.lemma, corpus:'yerushalmi', features:{lemma:[source.lemma]}, form:h.form, hits:[]});
-      groups.get(key).hits.push(hit);
+      }
     }
-    const rows = [...groups.values()];
-    return {rows, rootRows:rows, root:null, books:booksOf(catalog), names, context:readSource && contextReader(catalog, readSource)};
+    const all = booksOf(acat), books = {bavli:all.bavli, yerushalmi:all.yerushalmi};
+    return {rows, rootRows:rows, root:null, books, names:{bavli:names.bavli, yerushalmi:names.yerushalmi}, talmud:true,
+      context:readSource && contextReader(talmudCat.ctx, readSource)};
   }
-  return {load, decorate, card, analysis, concordance, jerusalemConcordance, loadLexicon, suggestion, collection};
+  function ensureTalmud(cat) {
+    if (talmudCat) return talmudCat;
+    const byFold = new Map(); cat.lemmas.forEach(([l], i) => { const k = foldKey(l); if (!byFold.has(k)) byFold.set(k, []); byFold.get(k).push(i); });
+    return (talmudCat = {byFold, ctx:{units:cat.segs.map(s => [s[0], ...s[1]]), checks:cat.segs.map(s => [s[2], s[3]]), books:cat.books}});
+  }
+  // für die Grammatiksuche: Katalog, Grundformen nach Konsonanten, Kontextleser
+  async function talmudSearchKit(lazy, readSource) {
+    const cat = await lazy('talmud-index/catalog.js', () => window.TALMUD_INDEX?.catalog), T = ensureTalmud(cat);
+    return {cat, byFold:T.byFold, fold:foldKey, tokenKey, unpack, tiers:TIERS, context:readSource ? contextReader(T.ctx, readSource) : null,
+      chunk:key => lazy('talmud-index/' + key + '.js', () => window.TALMUD_INDEX?.[key])};
+  }
+  // Maʾagarim-Konkordanz und Talmud-Index zusammen: Bavli und Jeruschalmi aus dem Talmud-Index, alles andere aus Maʾagarim
+  function mergeTalmud(a, t) {
+    if (!t || !t.rows.length) return a; if (!a) return t;
+    const keep = r => r.corpus !== 'bavli' && r.corpus !== 'yerushalmi';
+    return {...a, talmud:true, rows:[...a.rows.filter(keep), ...t.rows], rootRows:a.rootRows.filter(keep), books:{...a.books, ...t.books}, names:{...a.names, ...t.names},
+      context:hit => String(hit.id).startsWith('tal-') ? t.context?.(hit) : a.context?.(hit)};
+  }
+  return {load, decorate, card, analysis, concordance, talmudConcordance, mergeTalmud, talmudSearchKit, loadLexicon, suggestion, collection};
 })();

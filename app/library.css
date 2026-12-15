@@ -3897,3 +3897,9 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #apBody .apIdxTree summary { cursor: pointer; }
 #apBody .apIdxL { display: inline-block; margin: 1px 2px; }
 #apBody .apThIndex h4 { margin: 10px 0 4px; font-size: 13px; }
+/* Grammatiksuche im Talmud */
+#sOut .tsBooks { margin: 4px 0 8px; display: flex; flex-wrap: wrap; gap: 4px; }
+#sOut .tsRes { padding: 6px 4px; border-bottom: 1px solid var(--line, #ddd3); cursor: pointer; }
+#sOut .tsRes:hover, #sOut .tsRes:focus { background: var(--hover, #8881); }
+#sOut .tsRes .t { font-weight: 600; }
+#sOut .tsCtx { font-size: 1.15em; margin-top: 2px; }
