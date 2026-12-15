@@ -12,12 +12,13 @@ from gemara_shabbat_context import plain
 
 AUTHORS = ('Jastrow', 'Levy', 'Krauss')
 CITE = re.compile(r'\bb?Er(?:ub|uw|uv)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
+PESACHIM = re.compile(r'\bb?Pes(?:ach)?\.?\s*(\d{1,3})\s*([ᵃᵇab])(?![A-Za-z])')
 OTHER = re.compile(r'(?:\b[YyJj]\.|\bTosef\w*\.?|\bTos\.)\s*$')
 
 
-def citations(entry):
+def citations(entry, pattern=CITE):
     text = html.unescape(re.sub('<[^>]*>', '', entry)).replace('\u200e', '')
-    for m in CITE.finditer(text):
+    for m in pattern.finditer(text):
         if OTHER.search(text[max(0, m.start()-20):m.start()]):
             continue
         page = m[1] + {'ᵃ': 'a', 'ᵇ': 'b'}.get(m[2], m[2])
@@ -30,7 +31,8 @@ def triples(words):
 
 
 class Lexica:
-    def __init__(self):
+    def __init__(self, pattern=CITE):
+        marker = {CITE: 'Er', PESACHIM: 'Pes'}[pattern]
         _, self.heads = lexica()
         self.pages = defaultdict(set)
         self.phrases = defaultdict(set)
@@ -38,9 +40,9 @@ class Lexica:
             with gzip.open(APP / 'bundled' / 'dict' / (key + '.json.gz')) as stream:
                 doc = json.load(stream)
             for i, entry in enumerate(doc['html']):
-                if 'Er' not in entry or not doc['heads'][i]:
+                if marker not in entry or not doc['heads'][i]:
                     continue
-                for page, snippet in citations(entry):
+                for page, snippet in citations(entry, pattern):
                     self.pages[d, i].add(page)
                     # No skipping English or German words, punctuation or abbreviations.
                     for group in triples(snippet.split()):

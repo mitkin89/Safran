@@ -1,0 +1,367 @@
+ref	word	lemma	morph	subject	role	gloss	note
+2a:2.2	מַאי	מאי	APi	-	f	was bedeutet	-
+2a:2.3	אוֹר״	אור	HNcbsa	-	q	„Or“	Gefragt wird nach der Zeitangabe am Anfang der Mischna. Die Klärung folgt auf 3a.
+2a:2.4	רַב	רב	ANcmsa	-	t	Rav	-
+2a:2.5	הוּנָא	הונא	ANp	-	S	Huna	-
+2a:2.6	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:2.7	נַגְהֵי	נגהי	ANcmpc	-	q	„Naghe“	Zunächst als Helligkeit verstanden. Auf 3a erklärt die Gemara נגהי als örtliche Bezeichnung für den Vorabend.
+2a:2.8	וְרַב	ו/רב	AC/Ncmsa	-	t	und Rav	-
+2a:2.9	יְהוּדָה	יהודה	HNp	-	S	Jehuda	-
+2a:2.10	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:2.11	לֵילֵי	ליל	ANcmpc	-	q	„Lele“, Nacht	Die pluralische Verbindungsform bezeichnet hier die Nacht vor einem bestimmten Tag.
+2a:2.12	קָא	קא	AT	-	x	Aspektpartikel	-
+2a:2.13	סָלְקָא	סלק	AVqrfsa	-	p	steigt auf	Das feminine Partizip richtet sich nach דעתך. Die Formel führt eine vorläufige Annahme ein.
+2a:2.14	דַּעְתָּךְ	דעה	ANcfsc/Sp2ms	-	s	dein Gedanke	-
+2a:2.15	דְּמַאן	ד/מאן	ATr/Pr	-	s	dass derjenige	-
+2a:2.16	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+2a:2.17	נַגְהֵי	נגהי	ANcmpc	-	q	„Naghe“	Zunächst als Helligkeit verstanden. Auf 3a erklärt die Gemara נגהי als örtliche Bezeichnung für den Vorabend.
+2a:2.18	נַגְהֵי	נגהי	ANcmpc	-	y	Tagesanbruch	Zunächst als Helligkeit verstanden. Auf 3a erklärt die Gemara נגהי als örtliche Bezeichnung für den Vorabend.
+2a:2.19	מַמָּשׁ	ממש	HD	-	d	im Wortsinn	-
+2a:2.20	וּמַאן	ו/מאן	AC/Pr	-	s	und derjenige	-
+2a:2.21	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagte	-
+2a:2.22	לֵילֵי	ליל	ANcmpc	-	q	„Lele“	Die pluralische Verbindungsform bezeichnet hier die Nacht vor einem bestimmten Tag.
+2a:2.23	לֵילֵי	ליל	ANcmpc	-	y	Nacht	Die pluralische Verbindungsform bezeichnet hier die Nacht vor einem bestimmten Tag.
+2a:2.24	מַמָּשׁ	ממש	HD	-	d	im Wortsinn	-
+2a:3.1	מֵיתִיבִי	תוב	AVarmpa	-	v	sie wenden ein	-
+2a:3.2	הַבֹּקֶר	ה/בקר	HTd/Ncmsa	-	s	der Morgen	-
+2a:3.3	אוֹר	אור	HVqp3ms	-	p	wurde hell	Gen 44,3. Der Morgen ist Subjekt. Die Gemara erläutert אור durch das aramäische Verb נהר.
+2a:3.4	וְהָאֲנָשִׁים	ו/ה/איש	HC/Td/Ncmpa	-	s	und die Männer	-
+2a:3.5	שֻׁלְּחוּ״	שלח	HVPp3cp	-	p	wurden entlassen	-
+2a:3.6	אַלְמָא	אלמא	AD	-	d	folglich	-
+2a:3.7	אוֹר״	אור	HNcbsa	-	q	„Or“	-
+2a:3.8	יְמָמָא	יממא	ANcmsd	-	y	Tag	-
+2a:3.9	הוּא	הוא	APp3ms	-	K	ist	-
+2a:3.10	מִי	מי	ATi	-	f	etwa	-
+2a:3.11	כְּתִיב	כתב	AVqsmsa	-	p	steht geschrieben	-
+2a:3.12	הָאוֹר	ה/אור	HTd/Ncbsa	-	s	das Licht	Die Frage setzt versuchsweise den Artikel vor אור. Der zitierte Vers hat ihn vor בקר.
+2a:3.13	בֹּקֶר״	בקר	HNcmsa	-	y	Morgen	-
+2a:3.14	הַבֹּקֶר	ה/בקר	HTd/Ncmsa	-	s	der Morgen	-
+2a:3.15	אוֹר״	אור	HVqp3ms	-	p	wurde hell	Gen 44,3. Der Morgen ist Subjekt. Die Gemara erläutert אור durch das aramäische Verb נהר.
+2a:3.16	כְּתִיב	כתב	AVqsmsa	-	p	steht geschrieben	-
+2a:3.17	כְּמַאן	כ/מאן	AR/Pr	-	Vergleich	wie jemand	-
+2a:3.18	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	der sagt	-
+2a:3.19	צַפְרָא	צפר	ANcmsd	-	s	der Morgen	-
+2a:3.20	נְהַר	נהר	AVqp3ms	-	p	wurde hell	נהר ist das Prädikat zu צפרא und erklärt das hebräische אור.
+2a:3.21	וְכִדְרַב	ו/כ/ד/רב	AC/R/Tr/Ncmsa	-	t	und wie bei Rav	-
+2a:3.22	יְהוּדָה	יהודה	HNp	-	n	Jehuda	-
+2a:3.23	אָמַר	אמר	AVqp3ms	-	v	im Namen von	-
+2a:3.24	רַב	רב	ANp	-	S	Rav	-
+2a:3.25	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	denn es sagte	-
+2a:3.26	רַב	רב	ANcmsa	-	t	Rav	-
+2a:3.27	יְהוּדָה	יהודה	HNp	-	S	Jehuda	-
+2a:3.28	אָמַר	אמר	AVqp3ms	-	v	im Namen von	-
+2a:3.29	רַב	רב	ANp	-	S	Rav	-
+2a:3.30	לְעוֹלָם	ל/עולם	HR/Ncmsa	-	d	stets	-
+2a:3.31	יִכָּנֵס	כנס	HVNi3ms	-	p	soll eintreten	-
+2a:3.32	אָדָם	אדם	HNcmsa	-	s	ein Mensch	-
+2a:3.33	בְּכִי	ב/כי	HR/C	-	q	bei „dass“	Die Wendung בכי טוב spielt auf das Licht in Gen 1,4 an und meint hier „bei Tageslicht“.
+2a:3.34	טוֹב	טוב	HAamsa	-	q	gut	-
+2a:3.35	וְיֵצֵא	ו/יצא	HC/Vqi3ms	-	p	und soll hinausgehen	-
+2a:3.36	בְּכִי	ב/כי	HR/C	-	q	bei „dass“	Die Wendung בכי טוב spielt auf das Licht in Gen 1,4 an und meint hier „bei Tageslicht“.
+2a:3.37	טוֹב	טוב	HAamsa	-	q	gut	-
+2a:4.1	מֵיתִיבִי	תוב	AVarmpa	-	v	sie wenden ein	-
+2a:4.2	וּכְאוֹר	ו/כ/אור	HC/R/Ncbsc	-	c	und wie das Licht	Der Einwand zu 2 Sam 23,4 hängt an כ־. Das Licht des Morgens dient als Vergleich.
+2a:4.3	בֹּקֶר	בקר	HNcmsa	-	g	des Morgens	-
+2a:4.4	יִזְרַח	זרח	HVqi3ms	-	p	geht auf	-
+2a:4.5	שָׁמֶשׁ״	שמש	HNcbsa	-	s	die Sonne	Das Aufgehen und die Wiederaufnahme in זריחת שמש bestimmen den Sinn.
+2a:4.6	אַלְמָא	אלמא	AD	-	d	folglich	-
+2a:4.7	אוֹר״	אור	HNcbsa	-	q	„Or“	-
+2a:4.8	יְמָמָא	יממא	ANcmsd	-	y	Tag	-
+2a:4.9	הוּא	הוא	APp3ms	-	K	ist	-
+2a:4.10	מִי	מי	ATi	-	f	etwa	-
+2a:4.11	כְּתִיב	כתב	AVqsmsa	-	p	steht geschrieben	-
+2a:4.12	אוֹר	אור	HNcbsc	-	c	Licht	-
+2a:4.13	בֹּקֶר״	בקר	HNcmsa	-	g	des Morgens	-
+2a:4.14	וּכְאוֹר	ו/כ/אור	HC/R/Ncbsc	-	c	und wie das Licht	Der Einwand zu 2 Sam 23,4 hängt an כ־. Das Licht des Morgens dient als Vergleich.
+2a:4.15	בֹּקֶר״	בקר	HNcmsa	-	g	des Morgens	-
+2a:4.16	כְּתִיב	כתב	AVqsmsa	-	p	steht geschrieben	-
+2a:4.17	וְהָכִי	ו/הכי	AC/D	-	d	und so	-
+2a:4.18	קָאָמַר	קא/אמר	AT/Vqrmsa	-	v	meint er	-
+2a:4.19	וּכְאוֹר	ו/כ/אור	HC/R/Ncbsc	-	c	und wie das Licht	Der Einwand zu 2 Sam 23,4 hängt an כ־. Das Licht des Morgens dient als Vergleich.
+2a:4.20	בֹּקֶר	בקר	HNcmsa	-	g	des Morgens	-
+2a:4.21	בָּעוֹלָם	ב/עולם	HRd/Ncmsa	-	b	in der Welt	-
+2a:4.22	הַזֶּה	ה/זה	HTd/Pdxms	-	a	dieser	-
+2a:4.23	כְּעֵין	כ/עין	HR/Ncbsc	-	Vergleich	gleich dem	-
+2a:4.24	זְרִיחַת	זריחה	HNcfsc	-	c	Aufgang	-
+2a:4.25	שֶׁמֶשׁ	שמש	HNcbsa	-	g	der Sonne	-
+2a:4.26	לַצַּדִּיקִים	ל/צדיק	HRd/Aampa	-	i	für die Gerechten	-
+2a:4.27	לָעוֹלָם	ל/עולם	HRd/Ncmsa	-	b	in der Welt	-
+2a:4.28	הַבָּא	ה/בוא	HTd/Vqrmsa	-	a	kommenden	-
+2a:5.1	מֵיתִיבִי	תוב	AVarmpa	-	v	sie wenden ein	-
+2a:5.2	וַיִּקְרָא	ו/קרא	HC/Vqw3ms	-	p	und nannte	In Gen 1,5 bezeichnet קרא die Namengebung. יום und לילה sind die vergebenen Namen.
+2a:5.3	אֱלֹהִים	אלהים	HNcmpa	-	s	Gott	-
+2a:5.4	לָאוֹר	ל/אור	HRd/Ncbsa	-	o	das Licht	-
+2a:5.5	יוֹם״	יום	HNcmsa	-	y	Tag	-
+2a:5.6	אַלְמָא	אלמא	AD	-	d	folglich	-
+2a:5.7	אוֹר״	אור	HNcbsa	-	q	„Or“	-
+2a:5.8	יְמָמָא	יממא	ANcmsd	-	y	Tag	-
+2a:5.9	הוּא	הוא	APp3ms	-	K	ist	-
+2a:5.10	הָכִי	הכי	AD	-	d	so	-
+2a:5.11	קָאָמַר	קא/אמר	AT/Vqrmsa	-	v	meint er	-
+2a:5.12	לַמֵּאִיר	ל/אור	HRd/Vhrmsa	-	o	das Hellerwerdende	-
+2a:5.13	וּבָא	ו/בוא	HC/Vqrmsa	-	P	und Herankommende	ובא bildet mit dem vorigen Partizip eine Wendung für den allmählichen Eintritt von Helligkeit bzw. Dunkelheit.
+2a:5.14	קְרָאוֹ	קרא	HVqp3ms/Sp3ms	-	p	er nannte es	-
+2a:5.15	יוֹם	יום	HNcmsa	-	y	Tag	-
+2a:5.16	אֶלָּא	אלא	AC	-	k	dann aber	-
+2a:5.17	מֵעַתָּה	מן/עתה	HR/D	-	d	demnach	-
+2a:5.18	וְלַחֹשֶׁךְ	ו/ל/חשך	HC/Rd/Ncmsa	-	o	und die Finsternis	-
+2a:5.19	קָרָא	קרא	HVqp3ms	-	p	nannte er	In Gen 1,5 bezeichnet קרא die Namengebung. יום und לילה sind die vergebenen Namen.
+2a:5.20	לָיְלָה״	לילה	HNcmsa	-	y	Nacht	-
+2a:5.21	לַמַּחְשִׁיךְ	ל/חשך	HRd/Vhrmsa	-	o	das Dunklerwerdende	-
+2a:5.22	וּבָא	ו/בוא	HC/Vqrmsa	-	P	und Herankommende	ובא bildet mit dem vorigen Partizip eine Wendung für den allmählichen Eintritt von Helligkeit bzw. Dunkelheit.
+2a:5.23	קָרָא	קרא	HVqp3ms	-	p	nannte er	-
+2a:5.24	לַיְלָה	לילה	HNcmsa	-	y	Nacht	-
+2a:5.25	וְהָא	ו/הא	AC/Tm	-	j	aber doch	-
+2a:5.26	קַיְימָא	קום	AVqrfsa	-	p	steht fest	קיימא לן leitet den Einwand ein, dass der Tag bis zum Erscheinen der Sterne reicht.
+2a:5.27	לַן	ל	AR/Sp1cp	-	i	für uns	-
+2a:5.28	דְּעַד	ד/עד	ATr/R	-	l	dass bis zum	-
+2a:5.29	צֵאת	יצא	HVqc	-	I	Erscheinen	-
+2a:5.30	הַכּוֹכָבִים	ה/כוכב	HTd/Ncmpa	-	g	der Sterne	-
+2a:5.31	יְמָמָא	יממא	ANcmsd	-	y	Tag	-
+2a:5.32	הוּא	הוא	APp3ms	-	K	ist	-
+2a:6.1	אֶלָּא	אלא	AC	-	k	vielmehr	-
+2a:6.2	הָכִי	הכי	AD	-	d	so	-
+2a:6.3	קָאָמַר	קא/אמר	AT/Vqrmsa	-	v	meint er	-
+2a:6.4	קַרְיֵיהּ	קרי	AVqp3ms/Sp3ms	-	p	er rief es	Die zweite Deutung versteht das Rufen als Auftrag. Das Objektsuffix greift dem mit ל־ bezeichneten Objekt vor.
+2a:6.5	רַחֲמָנָא	רחמנא	ANcmsd	-	s	der Barmherzige	-
+2a:6.6	לִנְהוֹרָא	ל/נהורא	AR/Ncmsd	-	o	das Licht	-
+2a:6.7	וּפַקְּדֵיהּ	ו/פקד	AC/Vqp3ms/Sp3ms	-	p	und er beauftragte es	-
+2a:6.8	אַמִּצְוְתָא	על/מצוה	AR/Ncfsd	-	b	mit der Aufgabe	-
+2a:6.9	דִימָמָא	ד/יממא	ATr/Ncmsd	-	g	des Tages	-
+2a:6.10	וְקַרְיֵיהּ	ו/קרי	AC/Vqp3ms/Sp3ms	-	p	und er rief sie	Die zweite Deutung versteht das Rufen als Auftrag. Das Objektsuffix greift dem mit ל־ bezeichneten Objekt vor.
+2a:6.11	רַחֲמָנָא	רחמנא	ANcmsd	-	s	der Barmherzige	-
+2a:6.12	לַחֲשׁוֹכָא	ל/חשוכא	AR/Ncmsd	-	o	die Finsternis	-
+2a:6.13	וּפַקְּדֵיהּ	ו/פקד	AC/Vqp3ms/Sp3ms	-	p	und er beauftragte sie	-
+2a:6.14	אַמִּצְוְתָא	על/מצוה	AR/Ncfsd	-	b	mit der Aufgabe	-
+2a:6.15	דְלֵילָה	ד/לילה	ATr/Ncmsa	-	g	der Nacht	-
+2a:7.1	מֵיתִיבִי	תוב	AVarmpa	-	v	sie wenden ein	-
+2a:7.2	הַלְלוּהוּ	הלל	HVpv2mp/Sp3ms	-	p	lobt ihn	Das erste ה gehört zum Stamm הלל. Der Imperativ richtet sich an mehrere, das Suffix bezeichnet Gott.
+2a:7.3	כׇּל	כל	HNcmsc	-	z	alle	-
+2a:7.4	כּוֹכְבֵי	כוכב	HNcmpc	-	c	Sterne	-
+2a:7.5	אוֹר״	אור	HNcbsa	-	g	des Lichts	-
+2a:7.6	אַלְמָא	אלמא	AD	-	d	folglich	-
+2a:7.7	אוֹר״	אור	HNcbsa	-	q	„Or“	-
+2a:7.8	אוּרְתָּא	אורתא	ANcfsd	-	y	Abend	-
+2a:7.9	הוּא	הוא	APp3ms	-	K	ist	-
+2a:7.10	הָכִי	הכי	AD	-	d	so	-
+2a:7.11	קָאָמַר	קא/אמר	AT/Vqrmsa	-	v	meint er	-
+2a:7.12	הַלְלוּהוּ	הלל	HVpv2mp/Sp3ms	-	p	lobt ihn	Das erste ה gehört zum Stamm הלל. Der Imperativ richtet sich an mehrere, das Suffix bezeichnet Gott.
+2a:7.13	כׇּל	כל	HNcmsc	-	z	alle	-
+2a:7.14	כּוֹכָבִים	כוכב	HNcmpa	-	t	Sterne	-
+2a:7.15	הַמְּאִירִים	ה/אור	HTd/Vhrmpa	-	a	die leuchten	Das Partizip erläutert כוכבי אור in Ps 148,3. Der folgende Einwand bezieht auch die übrigen Sterne ein.
+2a:7.16	אֶלָּא	אלא	AC	-	k	dann aber	-
+2a:7.17	מֵעַתָּה	מן/עתה	HR/D	-	d	demnach	-
+2a:7.18	כּוֹכָבִים	כוכב	HNcmpa	-	s	Sterne	-
+2a:7.19	הַמְּאִירִים	ה/אור	HTd/Vhrmpa	-	a	die leuchten	Das Partizip erläutert כוכבי אור in Ps 148,3. Der folgende Einwand bezieht auch die übrigen Sterne ein.
+2a:7.20	הוּא	הוא	APp3ms	-	K	sind es	-
+2a:7.21	דְּבָעוּ	ד/בעי	ATr/Vqrmpa	-	p	die müssen	-
+2a:7.22	שַׁבּוֹחֵי	שבח	AVpc	-	I	loben	-
+2a:7.23	שֶׁאֵינָן	ש/אין	HTr/Tn/Sp3fp	-	l	die nicht	-
+2a:7.24	מְאִירִין	אור	HVhrmpa	-	P	leuchten	-
+2a:7.25	לָא	לא	ATn	-	m	nicht	-
+2a:7.26	בָּעוּ	בעי	AVqrmpa	-	p	müssen sie	-
+2a:7.27	שַׁבּוֹחֵי	שבח	AVpc	-	I	loben	-
+2a:7.28	וְהָא	ו/הא	AC/Tm	-	j	aber doch	-
+2a:7.29	כְּתִיב	כתב	AVqsmsa	-	p	steht geschrieben	-
+2a:7.30	הַלְלוּהוּ	הלל	HVpv2mp/Sp3ms	-	p	lobt ihn	Das erste ה gehört zum Stamm הלל. Der Imperativ richtet sich an mehrere, das Suffix bezeichnet Gott.
+2a:7.31	כָּל	כל	HNcmsc	-	z	alle	-
+2a:7.32	צְבָאָיו״	צבא	HNcmpc/Sp3ms	-	t	seine Heerscharen	-
+2a:8.1	אֶלָּא	אלא	AC	-	k	vielmehr	-
+2a:8.2	הָא	הא	APdx	-	o	dies	-
+2a:8.3	קָא	קא	AT	-	x	Aspektpartikel	-
+2a:8.4	מַשְׁמַע	שמע	AVarmsa	-	p	lehrt er	-
+2a:8.5	לַן	ל	AR/Sp1cp	-	i	uns	-
+2a:8.6	דְּאוֹר	ד/אור	ATr/Ncbsa	-	s	dass das Licht	-
+2a:8.7	דְּכוֹכָבִים	ד/כוכב	ATr/Ncmpa	-	g	der Sterne	-
+2a:8.8	נָמֵי	נמי	AD	-	d	auch	-
+2a:8.9	אוֹר	אור	HNcbsa	-	y	Licht	-
+2a:8.10	הוּא	הוא	APp3ms	-	K	ist	-
+2a:8.11	לְמַאי	ל/מאי	AR/Pi	-	f	wofür	-
+2a:8.12	נָפְקָא	נפק	AVqrfsa	-	p	ergibt sich	למאי נפקא מינה fragt nach der praktischen Rechtsfolge.
+2a:8.13	מִינַּהּ	מן	AR/Sp3fs	-	b	daraus	-
+2a:8.14	לְנוֹדֵר	ל/נדר	HR/Vqrmsa	-	b	für den, der gelobt	-
+2a:8.15	מִן	מן	HR	-	r	sich zu enthalten von	-
+2a:8.16	הָאוֹר	ה/אור	HTd/Ncbsa	-	B	dem Licht	-
+2a:8.17	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	denn wir haben gelernt	-
+2a:8.18	הַנּוֹדֵר	ה/נדר	HTd/Vqrmsa	-	s	wer gelobt	-
+2a:8.19	מִן	מן	HR	-	r	sich zu enthalten von	-
+2a:8.20	הָאוֹר	ה/אור	HTd/Ncbsa	-	B	dem Licht	-
+2a:8.21	אָסוּר	אסר	HVqsmsa	-	p	ist gebunden	-
+2a:8.22	בְּאוֹרָן	ב/אור	HR/Ncbsc/Sp3fp	-	b	auch hinsichtlich ihres Lichts	Das Suffix greift auf של כוכבים voraus. Gemeint ist das Sternenlicht.
+2a:8.23	שֶׁל	של	HR	-	r	von	-
+2a:8.24	כּוֹכָבִים	כוכב	HNcmpa	-	g	Sternen	-
+2a:9.1	מֵיתִיבִי	תוב	AVarmpa	-	v	sie wenden ein	-
+2a:9.2	לָאוֹר	ל/אור	HRd/Ncbsa	-	D	bei Licht	Ijob 24,14. Aus dem Gegensatz zur Nacht wird auf 2b zunächst auf Tageslicht geschlossen.
+2a:9.3	יָקוּם	קום	HVqi3ms	-	p	steht auf	-
+2a:9.4	רוֹצֵחַ	רצח	HVqrmsa	-	s	ein Mörder	-
+2a:9.5	יִקְטׇל	קטל	HVqi3ms	-	p	er tötet	-
+2a:9.6	עָנִי	עני	HAamsa	-	o	einen Armen	-
+2a:9.7	וְאֶבְיוֹן	ו/אביון	HC/Aamsa	-	o	und Bedürftigen	-
+2a:9.8	וּבַלַּיְלָה	ו/ב/לילה	HC/Rd/Ncmsa	-	D	und in der Nacht	-
+2a:9.9	יְהִי	היה	HVqj3ms	-	K	ist er	-
+2a:9.10	כַגַּנָּב״	כ/גנב	HRd/Ncmsa	-	Vergleich	wie der Dieb	-
+3a:9.1	אֶלָּא	אלא	AC	-	k	vielmehr	-
+3a:9.2	בֵּין	בין	HR	-	k	sowohl	-
+3a:9.3	רַב	רב	ANcmsa	-	t	Rav	-
+3a:9.4	הוּנָא	הונא	ANp	-	n	Huna	-
+3a:9.5	וּבֵין	ו/בין	AC/R	-	k	als auch	-
+3a:9.6	רַב	רב	ANcmsa	-	t	Rav	-
+3a:9.7	יְהוּדָה	יהודה	HNp	-	n	Jehuda	-
+3a:9.8	דְּכוּלֵּי	ד/כול	ATr/Ncmsc	-	c	nach Ansicht aller	-
+3a:9.9	עָלְמָא	עלמא	ANcmsd	-	g	Welt	-
+3a:9.10	אוֹר״	אור	HNcbsa	-	q	„Or“	Beide Ausdrücke meinen hier den Vorabend des 14. Nisan. Die Gemara erklärt den Unterschied durch örtlichen Sprachgebrauch.
+3a:9.11	אוּרְתָּא	אורתא	ANcfsd	-	y	Abend	Beide Ausdrücke meinen hier den Vorabend des 14. Nisan. Die Gemara erklärt den Unterschied durch örtlichen Sprachgebrauch.
+3a:9.12	הוּא	הוא	APp3ms	-	K	ist	-
+3a:9.13	וְלָא	ו/לא	AC/Tn	-	m	und nicht	-
+3a:9.14	פְּלִיגִי	פלג	AVqrmpa	-	p	streiten sie	-
+3a:9.15	מָר	מר	ANcmsa	-	s	der eine Meister	-
+3a:9.16	כִּי	כי	AR	-	r	nach	-
+3a:9.17	אַתְרֵיהּ	אתר	ANcmsc/Sp3ms	-	B	seinem Ort	-
+3a:9.18	וּמָר	ו/מר	AC/Ncmsa	-	s	und der andere Meister	-
+3a:9.19	כִּי	כי	AR	-	r	nach	-
+3a:9.20	אַתְרֵיהּ	אתר	ANcmsc/Sp3ms	-	B	seinem Ort	-
+3a:9.21	בְּאַתְרֵיהּ	ב/אתר	AR/Ncmsc/Sp3ms	-	R	am Ort	-
+3a:9.22	דְּרַב	ד/רב	ATr/Ncmsa	-	t	von Rav	-
+3a:9.23	הוּנָא	הונא	ANp	-	n	Huna	-
+3a:9.24	קָרוּ	קרי	AVqrmpa	-	v	nennt man es	-
+3a:9.25	נַגְהֵי״	נגהי	ANcmpc	-	q	„Naghe“	Beide Ausdrücke meinen hier den Vorabend des 14. Nisan. Die Gemara erklärt den Unterschied durch örtlichen Sprachgebrauch.
+3a:9.26	וּבְאַתְרֵיהּ	ו/ב/אתר	AC/R/Ncmsc/Sp3ms	-	R	und am Ort	-
+3a:9.27	דְּרַב	ד/רב	ATr/Ncmsa	-	t	von Rav	-
+3a:9.28	יְהוּדָה	יהודה	HNp	-	n	Jehuda	-
+3a:9.29	קָרוּ	קרי	AVqrmpa	-	v	nennt man es	-
+3a:9.30	לֵילֵי״	ליל	ANcmpc	-	q	„Lele“	Beide Ausdrücke meinen hier den Vorabend des 14. Nisan. Die Gemara erklärt den Unterschied durch örtlichen Sprachgebrauch.
+12a:5.1	תְּנַן	תני	AVqp1cp	-	q	wir haben gelernt	Es folgt die Liste der sieben Fragen aus Sanhedrin 5,1.
+12a:5.21	וְתַנְיָא	ו/תני	AC/Vqsfsa	-	q	und es wurde gelehrt	ותניא leitet die gesondert überlieferte Unterscheidung zwischen Hauptfragen und Nebenfragen ein.
+12a:5.22	מָה	מה	HPi	-	f	was	-
+12a:5.23	בֵּין	בין	HR	-	r	zwischen	-
+12a:5.24	חֲקִירוֹת	חקירה	HNcfpa	-	B	Hauptfragen	-
+12a:5.25	לִבְדִיקוֹת	ל/בדיקה	HR/Ncfpa	-	b	und Nebenfragen	-
+19a:5.1	נְפַק	נפק	AVqp3ms	-	p	ging hinaus	-
+19a:5.2	רַב	רב	ANcmsa	-	t	Rav	-
+19a:5.3	אָשֵׁי	אשי	ANp	-	s	Aschi	-
+19a:5.4	וְאִי	ו/אי	AC/C	-	k	oder wenn	-
+19a:5.5	תֵּימָא	אמר	AVqi2ms	-	v	du sagst	-
+19a:5.6	רַב	רב	ANcmsa	-	t	Rav	-
+19a:5.7	כָּהֲנָא	כהנא	ANp	-	s	Kahana	-
+19a:5.8	דַּק	דוק	AVqp3ms	-	p	untersuchte genau	Parallel zu ואשכח steht דק als Verb. Die Überlieferung nennt Rav Aschi oder Rav Kahana als Handelnden.
+19a:5.9	וְאַשְׁכַּח	ו/שכח	AC/Vap3ms	-	p	und fand	-
+19a:5.10	הָא	הא	APdx	-	o	dies	-
+19a:5.11	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	was wir gelernt haben	-
+35b:15.2	דְּנִפְדּוּ	ד/פדה	HTr/VNp3cp	-	p	dass sie ausgelöst wurden	Aramäisches ד־ vor einer hebräischen Nifalform. Die Sprachangabe gilt für den Verbstamm.
+54a:12.4	דְּנִבְרָא	ד/ברא	HTr/VNp3ms	-	p	der erschaffen wurde	Aramäisches ד־ vor einer hebräischen Nifalform. Die Sprachangabe gilt für den Verbstamm.
+58b:7.22	חָל	חול	HVqp3ms	-	p	fiel er	-
+58b:7.23	לִהְיוֹת	ל/היה	HR/Vqc	-	I	zu sein	-
+58b:7.24	בַּשַּׁבָּת	ב/שבת	HRd/Ncbsa	-	D	auf den Schabbat	-
+58b:7.25	כְּחָל	כ/חול	HR/Vqp3ms	-	Vergleich	wie wenn er fiel	כ־ vergleicht zwei Wochentage. חל להיות bezeichnet hier das Fallen eines Termins auf einen bestimmten Tag.
+58b:7.26	לִהְיוֹת	ל/היה	HR/Vqc	-	I	zu sein	-
+58b:7.27	בְּשֵׁנִי	ב/שני	HR/Aomsa	-	D	am zweiten Tag	-
+58b:7.28	בַּשַּׁבָּת	ב/שבת	HRd/Ncbsa	-	g	der Woche	-
+67a:5.11	דְּנִדְחֶה	ד/דחה	HTr/VNrmsa	-	p	der zurückgestellt wird	Aramäisches ד־ vor einer hebräischen Nifalform. Die Sprachangabe gilt für den Verbstamm.
+76a:1.8	חַם	חם	HAamsa	-	s	Heißes	-
+76a:1.9	לְתוֹךְ	ל/תוך	HR/Ncmsc	-	r	in	-
+76a:1.10	צוֹנֵן	צנן	HVqrmsa	-	B	Kaltes	-
+76a:1.11	וְצוֹנֵן	ו/צנן	HC/Vqrmsa	-	s	und Kaltes	-
+76a:1.12	לְתוֹךְ	ל/תוך	HR/Ncmsc	-	r	in	-
+76a:1.13	חַם	חם	HAamsa	-	B	Heißes	-
+76a:1.14	רַב	רב	ANp	-	S	Rav	-
+76a:1.15	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+76a:1.16	עִילָּאָה	עילאה	AAamsd	-	s	das Obere	-
+76a:1.17	גָּבַר	גבר	AVqp3ms	-	p	überwiegt	גבר steht in beiden Aussagen als Verb. Umstritten ist, welcher Teil die Temperatur bestimmt.
+76a:1.18	וּשְׁמוּאֵל	ו/שמואל	AC/Np	-	S	und Schmuel	-
+76a:1.19	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+76a:1.20	תַּתָּאָה	תתאה	AAamsd	-	s	das Untere	-
+76a:1.21	גָּבַר	גבר	AVqp3ms	-	p	überwiegt	גבר steht in beiden Aussagen als Verb. Umstritten ist, welcher Teil die Temperatur bestimmt.
+80b:6.3	דְּנִזְרַק	ד/זרק	HTr/VNp3ms	-	p	dass es gesprengt wurde	Aramäisches ד־ vor einer hebräischen Nifalform. Die Sprachangabe gilt für den Verbstamm.
+80b:11.9	דְּנִזְרַק	ד/זרק	HTr/VNp3ms	-	p	dass es gesprengt wurde	Aramäisches ד־ vor einer hebräischen Nifalform. Die Sprachangabe gilt für den Verbstamm.
+110a:14.23	קָרַח	קרח	AVqp3ms	-	U	wurde kahl, unsicher	Lautspiel einer Beschwörung. Die Wiederholung der Konsonanten ist deutlich, Wortbildung und Bedeutung bleiben unsicher.
+110a:14.24	קָרְחַיְיכִי	קרח	ANcmsc/Sp2fs	-	U	deine Kahlheit, unsicher	Lautspiel einer Beschwörung. Die Wiederholung der Konsonanten ist deutlich, Wortbildung und Bedeutung bleiben unsicher.
+110a:14.25	פָּרַח	פרח	AVqp3ms	-	U	flog fort, unsicher	Lautspiel einer Beschwörung. Die Wiederholung der Konsonanten ist deutlich, Wortbildung und Bedeutung bleiben unsicher.
+110a:14.26	פָּרְחַיְיכִי	פרח	ANcmsc/Sp2fs	-	U	dein Flug, unsicher	Lautspiel einer Beschwörung. Die Wiederholung der Konsonanten ist deutlich, Wortbildung und Bedeutung bleiben unsicher.
+110b:1.10	אַדְּחַנַּנִּי	עד/ד/חנן	AR/Tr/Vqp3ms/Sp1cs	-	U	bis er mir gnädig war, unsicher	Die Klangfolge חנני / חננכי kehrt verändert wieder. Eine Zerlegung der Beschwörungsformel ist unsicher.
+110b:1.11	וְחַנַּנְכִי	ו/חנן	AC/Vqp3ms/Sp2fs	-	U	und dir gnädig war, unsicher	Die Klangfolge חנני / חננכי kehrt verändert wieder. Eine Zerlegung der Beschwörungsformel ist unsicher.
+110b:1.18	קַרְחַנְנִי	קרחנני	AT	-	U	Lautfolge im Spruch	Die Klangfolge חנני / חננכי kehrt verändert wieder. Eine Zerlegung der Beschwörungsformel ist unsicher.
+110b:1.19	וַחֲנַנְכִי״	ו/חנן	AC/Vqp3ms/Sp2fs	-	U	und dir gnädig war, unsicher	Die Klangfolge חנני / חננכי kehrt verändert wieder. Eine Zerlegung der Beschwörungsformel ist unsicher.
+111a:6.51	רְכִיב	רכב	AVqsmsa	-	p	sitzt auf	-
+111a:6.52	חֲמָרָא	חמרא	ANcmsd	-	o	einem Esel	רכיב und die Alternative „Schuhe tragen“ zeigen, dass hier das Reittier gemeint ist.
+111a:6.57	רְכִיב	רכב	AVqsmsa	-	p	sitzt auf	-
+111a:6.58	חֲמָרָא	חמרא	ANcmsd	-	o	einem Esel	רכיב und die Alternative „Schuhe tragen“ zeigen, dass hier das Reittier gemeint ist.
+112b:8.29	הֵילֵנִי	הילני	ATj	-	j	Hileni	Überlieferter Zuruf der Bootsleute. Der Wortlaut bleibt stehen, die lexikalische Deutung ist offen.
+112b:8.30	הַיָּיא	הייא	ATj	-	j	Hajja	Überlieferter Zuruf der Bootsleute. Der Wortlaut bleibt stehen, die lexikalische Deutung ist offen.
+112b:8.31	הִילָא	הילא	ATj	-	j	Hila	Überlieferter Zuruf der Bootsleute. Der Wortlaut bleibt stehen, die lexikalische Deutung ist offen.
+112b:8.32	וְהִילּוּק	ו/הילוק	AC/Tj	-	j	und Hiluk	Überlieferter Zuruf der Bootsleute. Der Wortlaut bleibt stehen, die lexikalische Deutung ist offen.
+112b:8.33	הוּלְיָא״	הוליא	ATj	-	j	Hulja	Überlieferter Zuruf der Bootsleute. Der Wortlaut bleibt stehen, die lexikalische Deutung ist offen.
+120b:2.10	הֵיכִי	היכי	AD	-	f	wie	-
+120b:2.11	דָּמֵי	דמי	AVqrmsa	-	p	ist es beschaffen	-
+120b:2.12	נִתְנַמְנֵם	נמנם	HVDp3ms	-	q	er döste	-
+120b:2.13	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+120b:2.14	רַב	רב	ANcmsa	-	t	Rav	-
+120b:2.15	אָשֵׁי	אשי	ANp	-	S	Aschi	-
+120b:2.16	נִים	נים	AVqrmsa	-	p	schläft	Rav Aschi beschreibt das Dösen als Zwischenzustand zwischen Schlafen und Wachen.
+120b:2.17	וְלָא	ו/לא	AC/Tn	-	m	und nicht	-
+120b:2.18	נִים	נים	AVqrmsa	-	p	schläft	-
+120b:2.19	תִּיר	תיר	AAamsa	-	y	wach	Rav Aschi beschreibt das Dösen als Zwischenzustand zwischen Schlafen und Wachen.
+120b:2.20	וְלָא	ו/לא	AC/Tn	-	m	und nicht	-
+120b:2.21	תִּיר	תיר	AAamsa	-	y	wach	-
+121b:1.1	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+121b:1.2	שִׂמְלַאי	שמלאי	HNp	-	s	Simlai	-
+121b:1.3	אִיקְּלַע	קלע	AVip3ms	-	p	kam zufällig	-
+121b:1.4	לְפִדְיוֹן	ל/פדיון	HR/Ncmsc	-	b	zur Auslösung	-
+121b:1.5	הַבֵּן	ה/בן	HTd/Ncmsa	-	g	des Sohnes	-
+121b:1.6	בְּעוֹ	בעי	AVqp3mp	-	v	sie fragten	-
+121b:1.7	מִינֵּיהּ	מן	AR/Sp3ms	-	b	ihn	-
+121b:1.8	פְּשִׁיטָא	פשיט	AAafs	-	y	klar ist	-
+121b:1.9	עַל	על	HR	-	r	über	-
+121b:1.10	פִּדְיוֹן	פדיון	HNcmsc	-	c	die Auslösung	-
+121b:1.11	הַבֵּן	ה/בן	HTd/Ncmsa	-	g	des Sohnes	-
+121b:1.12	אֲשֶׁר	אשר	HTr	-	l	der	-
+121b:1.13	קִדְּשָׁנוּ	קדש	HVpp3ms/Sp1cp	-	p	uns geheiligt hat	-
+121b:1.14	בְּמִצְוֹתָיו	ב/מצוה	HR/Ncfpc/Sp3ms	-	b	durch seine Gebote	-
+121b:1.15	וְצִוָּנוּ	ו/צוה	HC/Vpp3ms/Sp1cp	-	p	und uns geboten hat	-
+121b:1.16	עַל	על	HR	-	r	über	-
+121b:1.17	פִּדְיוֹן	פדיון	HNcmsc	-	c	die Auslösung	-
+121b:1.18	הַבֵּן״	ה/בן	HTd/Ncmsa	-	g	des Sohnes	-
+121b:1.19	אֲבִי	אב	HNcmsc	-	s	der Vater	Der Vater spricht den Segen über die Auslösung. Die Rückfrage betrifft nur den folgenden Zeitsegen.
+121b:1.20	הַבֵּן	ה/בן	HTd/Ncmsa	-	g	des Sohnes	-
+121b:1.21	מְבָרֵךְ	ברך	HVprmsa	-	p	spricht den Segen	Der Vater spricht den Segen über die Auslösung. Die Rückfrage betrifft nur den folgenden Zeitsegen.
+121b:1.22	בָּרוּךְ	ברך	HVqsmsa	-	y	gepriesen	-
+121b:1.23	שֶׁהֶחֱיָינוּ	ש/חיה	HTr/Vhp3ms/Sp1cp	-	p	der uns am Leben erhalten hat	-
+121b:1.24	וְקִיְּימָנוּ	ו/קיים	HC/Vpp3ms/Sp1cp	-	p	und uns erhalten hat	Wie bei שהחיינו und והגיענו verweist ־נו auf die Empfänger des Segens. Gott ist das Subjekt.
+121b:1.25	וְהִגִּיעָנוּ	ו/נגע	HC/Vhp3ms/Sp1cp	-	p	und uns gelangen ließ	-
+121b:1.26	לַזְּמַן	ל/זמן	HRd/Ncmsa	-	b	zu dem Zeitpunkt	-
+121b:1.27	הַזֶּה״	ה/זה	HTd/Pdxms	-	a	diesem	-
+121b:1.28	כֹּהֵן	כהן	HNcmsa	-	s	der Priester	-
+121b:1.29	מְבָרֵךְ	ברך	HVprmsa	-	p	spricht den Segen	-
+121b:1.30	אוֹ	או	HC	-	k	oder	-
+121b:1.31	אֲבִי	אב	HNcmsc	-	s	der Vater	-
+121b:1.32	הַבֵּן	ה/בן	HTd/Ncmsa	-	g	des Sohnes	-
+121b:1.33	מְבָרֵךְ	ברך	HVprmsa	-	p	spricht den Segen	-
+121b:2.1	כֹּהֵן	כהן	HNcmsa	-	s	der Priester	-
+121b:2.2	מְבָרַךְ	ברך	HVprmsa	-	p	spricht den Segen	Abweichende Punktierung gegenüber מברך in der Parallelfrage. Der Satzbau spricht für dieselbe Partizipialform.
+121b:2.3	דְּקָמָטֵי	ד/קא/מטי	ATr/T/Vqrmsa	-	p	weil zugutekommt	-
+121b:2.4	הֲנָאָה	הנאה	HNcfsa	-	s	ein Vorteil	-
+121b:2.5	לִידֵיהּ	ל/ידא	AR/Ncfsc/Sp3ms	-	i	ihm, in seine Hand	Dem Priester fällt ein Vorteil zu. Später bedeutet לא הוה בידיה, dass Simlai die Antwort nicht wusste.
+121b:2.6	אוֹ	או	HC	-	k	oder	-
+121b:2.7	אֲבִי	אב	HNcmsc	-	s	der Vater	-
+121b:2.8	הַבֵּן	ה/בן	HTd/Ncmsa	-	g	des Sohnes	-
+121b:2.9	מְבָרֵךְ	ברך	HVprmsa	-	p	spricht den Segen	-
+121b:2.10	דְּקָא	ד/קא	ATr/T	-	l	weil	-
+121b:2.11	עָבֵיד	עבד	AVqrmsa	-	p	er erfüllt	-
+121b:2.12	מִצְוָה	מצוה	HNcfsa	-	o	ein Gebot	-
+121b:2.13	לָא	לא	ATn	-	m	nicht	-
+121b:2.14	הֲוָה	הוי	AVqp3ms	-	H	war	-
+121b:2.15	בִּידֵיהּ	ב/ידא	AR/Ncfsc/Sp3ms	-	b	in seiner Hand	Dem Priester fällt ein Vorteil zu. Später bedeutet לא הוה בידיה, dass Simlai die Antwort nicht wusste.
+121b:2.16	אֲתָא	אתי	AVqp3ms	-	p	er kam	-
+121b:2.17	שְׁאֵיל	שאל	AVqp3ms	-	v	fragte	Die Erzählfolge אתא שאיל und die Antwort אמרו ליה sprechen für eine Frage Simlais im Lehrhaus.
+121b:2.18	בֵּיהּ	בי	ANcmsc	-	R	im Haus	Die Schreibung ביה vor מדרשא ist auffällig. Als Teil der Wendung „Lehrhaus“ verstanden, die genaue Zerlegung bleibt unsicher.
+121b:2.19	מִדְרְשָׁא	מדרשא	ANcmsd	-	g	des Studiums	-
+121b:2.20	אֲמַרוּ	אמר	AVqp3mp	-	v	sie sagten	-
+121b:2.21	לֵיהּ	ל	AR/Sp3ms	-	i	ihm	-
+121b:2.22	אֲבִי	אב	HNcmsc	-	s	der Vater	-
+121b:2.23	הַבֵּן	ה/בן	HTd/Ncmsa	-	g	des Sohnes	-
+121b:2.24	מְבָרֵךְ	ברך	HVprmsa	-	p	spricht die Segenssprüche	-
+121b:2.25	שְׁתַּיִם	שנים	HAcfda	-	z	zwei	Die feminine Zahl bezieht sich auf die beiden Segenssprüche, ברכות.
+121b:2.26	וְהִלְכְתָא	ו/הלכתא	AC/Ncfsd	-	Thema	und die Rechtsentscheidung	-
+121b:2.27	אֲבִי	אב	HNcmsc	-	s	der Vater	-
+121b:2.28	הַבֵּן	ה/בן	HTd/Ncmsa	-	g	des Sohnes	-
+121b:2.29	מְבָרֵךְ	ברך	HVprmsa	-	p	spricht die Segenssprüche	-
+121b:2.30	שְׁתַּיִם	שנים	HAcfda	-	z	zwei	Die feminine Zahl bezieht sich auf die beiden Segenssprüche, ברכות.

@@ -20,6 +20,7 @@ import gemara_review
 import gemara_shabbat
 import gemara_opening
 import gemara_eruvin as er
+import gemara_pesachim as ps
 from gemara_eruvin_followup import Followup
 import gemara_shabbat_context as sc
 from gemara_evidence import clean, evidence, js_value, neighborhoods, prepare, table
@@ -45,6 +46,7 @@ LABELS.update({'ber-'+k:v+' · Vorschlag' for k,v in METHODS.items() if k not in
 LABELS.update(gemara_review.LABELS)
 LABELS.update(sc.LABELS)
 LABELS.update(er.LABELS)
+LABELS.update(ps.LABELS)
 CHECKED = {'agree','resolved','ambiguous','partial'}
 SUPPLEMENT = CHECKED | {'formula','corroborated','additional','phrase','form','multiple','verse','syntax','compare','prefix'}
 SCHEMA = """
@@ -73,7 +75,7 @@ CREATE VIEW wortkarten AS
 
 
 class Output:
-    def __init__(self, path, eruvin_only=False):
+    def __init__(self, path, eruvin_only=False, pesachim_only=False):
         if path.exists():
             raise FileExistsError(path)
         self.db = sqlite3.connect(path)
@@ -82,8 +84,8 @@ class Output:
         for name in ('strong','weak','suffix'):
             self.db.executemany('INSERT INTO paradigma VALUES(?,?,?,?,?,?,?,?,?)',
                                 (tuple(r.values()) for r in table(name)))
-        self.eruvin_only = eruvin_only
-        if not eruvin_only:
+        self.only = 'Pesachim' if pesachim_only else 'Eruvin' if eruvin_only else None
+        if not self.only:
             self.db.executemany('INSERT INTO gegenpruefung VALUES(?,?,?,?,?,?,?,?,?,?,?)',
                                 (tuple(r.values()) for r in table('audit')))
         self.last = 0
@@ -109,6 +111,12 @@ class Output:
             model = er.model(rows,opening)
             amendments = ()
             comparison = er.Comparison(Followup())
+        elif title=='Pesachim':
+            early_pages = set()
+            rows = sc.outside_quotes(rows, title, early_pages)
+            model = ps.Model()
+            amendments = ()
+            comparison = ps.Comparison()
         review = Review() if title=='Berakhot' else None
         sentences = gemara_review.SentenceReview() if review else None
         slug = re.sub('[^a-z0-9]+','-',title.lower()).strip('-')
@@ -119,10 +127,10 @@ class Output:
         eligible = sum(sum(bool(w) for w in raw) for raw,_,_ in rows.values())
         tid = self.db.execute('INSERT INTO traktat(titel,text_hash,woerter,ausgeschlossen) VALUES(?,?,?,?)',
                               (title,book['textHash'],total,total-eligible)).lastrowid
-        labels = {k:v for k,v in LABELS.items() if k not in (gemara_shabbat.STATUS,'eruvin-context') and k not in sc.LABELS and k not in er.LABELS and
+        labels = {k:v for k,v in LABELS.items() if k not in (gemara_shabbat.STATUS,'eruvin-context') and k not in sc.LABELS and k not in er.LABELS and k not in ps.LABELS and
                   (review or k in SUPPLEMENT or k.startswith('pilot-'))}
         if model:
-            labels.update(er.LABELS if comparison else sc.LABELS)
+            labels.update({'Pesachim': ps.LABELS, 'Eruvin': er.LABELS, 'Shabbat': sc.LABELS}[title])
         if opening_status:
             labels[opening_status] = LABELS[opening_status]
         observations, db_index, cards, units, stats = [], {}, {}, {}, Counter()
@@ -220,17 +228,19 @@ class Output:
             WHERE s.wort IS NOT g.wort OR a.status IS NOT g.entscheidung
         ''').fetchone()[0]
         expected = self.db.execute("SELECT woerter-ausgeschlossen FROM traktat WHERE titel='Berakhot'").fetchone()
-        if self.eruvin_only:
-            if expected or self.db.execute('SELECT titel FROM traktat').fetchall() != [('Eruvin',)]:
-                raise ValueError('Expected only Eruvin')
+        if self.only:
+            if expected or self.db.execute('SELECT titel FROM traktat').fetchall() != [(self.only,)]:
+                raise ValueError(f'Expected only {self.only}')
         elif expected != self.db.execute('SELECT count(*) FROM gegenpruefung').fetchone():
             raise ValueError('Missing Berakhot reviews')
-        if self.db.execute("SELECT id FROM traktat WHERE titel='Eruvin'").fetchone():
-            n = self.db.execute('''SELECT count(*) FROM stelle s JOIN eruvin_abgleich e
-                USING(blatt,segment,wort_nr) JOIN traktat t ON s.traktat_id=t.id WHERE t.titel='Eruvin'
-            ''').fetchone()[0]
-            if n != self.db.execute("SELECT woerter-ausgeschlossen FROM traktat WHERE titel='Eruvin'").fetchone()[0]:
-                raise ValueError('Missing Eruvin source comparisons')
+        for title in ('Eruvin', 'Pesachim'):
+            expected = self.db.execute('SELECT woerter-ausgeschlossen FROM traktat WHERE titel=?', (title,)).fetchone()
+            if expected:
+                found = self.db.execute(f'''SELECT count(*) FROM stelle s JOIN {title.lower()}_abgleich e
+                    USING(blatt,segment,wort_nr) JOIN traktat t ON s.traktat_id=t.id WHERE t.titel=?
+                ''', (title,)).fetchone()
+                if found != expected:
+                    raise ValueError(f'Missing {title} source comparisons')
         if inconsistent:
             raise ValueError(f'{inconsistent} audit entries differ from the text or decision')
         if self.db.execute('PRAGMA quick_check').fetchone()!=('ok',):
@@ -238,9 +248,9 @@ class Output:
         self.db.close()
 
 
-def generate(source, ev, output, eruvin_only=False):
+def generate(source, ev, output, eruvin_only=False, pesachim_only=False):
     analyzer = Analyzer(ev)
-    results = Output(output, eruvin_only)
+    results = Output(output, eruvin_only, pesachim_only)
     counts = Counter()
     for book, rows in source:
         tally = results.write(book,analyzer,rows)
@@ -259,8 +269,10 @@ if __name__ == '__main__':
                           help='Use all books as evidence but only emit Eruvin and its card data.')
     selected.add_argument('--berakhot', action='store_true',
                         help='Use all books as evidence but only emit Berakhot and its card data.')
+    selected.add_argument('--pesachim', action='store_true',
+                          help='Use all books as evidence but emit only Pesachim and its card data.')
     args = parser.parse_args()
-    target = 'Eruvin' if args.eruvin else 'Berakhot' if args.berakhot else None
+    target = 'Pesachim' if args.pesachim else 'Eruvin' if args.eruvin else 'Berakhot' if args.berakhot else None
     # Cache only this run's authenticated, masked inputs inside a private directory.
     with TemporaryDirectory() as tmp:
         def collect():
@@ -276,4 +288,4 @@ if __name__ == '__main__':
                     yield pickle.load(stream)
 
         ev = evidence(collect())
-        generate(replay(),ev,args.output,args.eruvin)
+        generate(replay(),ev,args.output,args.eruvin,args.pesachim)

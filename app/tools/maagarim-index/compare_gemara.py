@@ -53,7 +53,7 @@ class Comparison:
 
     def train(self, folder):
         for path in sorted(folder.glob('*.js')):
-            if path.stem in ('berakhot', 'shabbat', 'eruvin'):
+            if path.stem in ('berakhot', 'shabbat', 'eruvin', 'pesachim'):
                 continue
             data = js_value(path, '{"title":')
             for ids in data['units'].values():
@@ -199,7 +199,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('database', type=Path)
     parser.add_argument('output', type=Path)
-    parser.add_argument('--title', choices=['Shabbat', 'Eruvin'], default='Shabbat')
+    parser.add_argument('--title', choices=['Shabbat', 'Eruvin', 'Pesachim'], default='Shabbat')
     args = parser.parse_args()
     model = Comparison()
     model.train(APP / 'gemara')
