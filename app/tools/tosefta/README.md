@@ -35,7 +35,7 @@ Dieselbe Datei nennt unter `elsewhere` die Maʾagarim-Bestimmungen der gleich ge
 node app/tools/tosefta/dictionary_lookup.cjs
 ```
 
-## Grammatische Vorschläge zur Wiener Tosefta in Seraʿim, Moʿed und Naschim
+## Grammatische Vorschläge zur Wiener Tosefta in allen sechs Ordnungen
 
 Safran zeigt die grammatischen Vorschläge und ihren Prüfstand in der Wortkarte an. Der diplomatische Text, die Zuordnung zu Maʾagarim und die Konkordanz bleiben unverändert. „Wiener Text und Quellen“ öffnet den ursprünglichen Beleg. Die Einträge unterscheiden zwischen dem Wiener Zeugen und den Ergänzungen aus P120724.
 
@@ -44,12 +44,26 @@ Safran zeigt die grammatischen Vorschläge und ihren Prüfstand in der Wortkarte
 | Seraʿim | 11 | 43.109 | 3.334 | 43.100 | 9 |
 | Moʿed | 12 | 52.303 | 0 | 52.273 | 30 |
 | Naschim | 7 | 41.906 | 1.641 | 41.891 | 15 |
+| Nesikin | 9 | 54.727 | 1.252 | 54.714 | 13 |
+| Kodaschim | 8 | 43.118 | 0 | 43.112 | 6 |
+| Taharot | 14 | 57.917 | 2.642 | 57.901 | 16 |
+| **Gesamt** | **61** | **293.080** | **8.869** | **292.991** | **89** |
 
 In Seraʿim haben KI-Agenten alle 2.122 Stellen der ersten Prüfliste einzeln im Kontext beurteilt. Die neue Prüfliste enthält 465 Positionen, einschließlich der zweiten Teile zweier möglicher Wortverbindungen in Terumot 9,10. Die neun gestrichenen Fragmente bleiben offen.
 
 Für Moʿed wurden die Formen mit den Einträgen aus Maʾagarim, ihren Parallelen, den Grammatikmustern und bei markierten Zitaten mit der Open Scriptures Hebrew Bible verglichen. Die Einzelprüfung umfasst 2.774 Positionen mit zunächst fehlendem Code oder fehlender Glosse sowie 1.296 weitere Zweifelsfälle. Hinzu kommen gruppenweise Prüfungen. Die Prüfliste enthält 4.976 Positionen. Davon betreffen 4.521 den Textbefund und 425 unsichere Analysen. Bei 29 gestrichenen Positionen und der abweichenden Lesung צום im Zitat von Sprüche 28,17 in Joma 4,11 bleibt der Code offen.
 
 In Naschim haben sechs KI-Agenten 2.783 Positionen mit zunächst fehlendem Code oder fehlender Glosse und 1.971 weitere Zweifelsfälle einzeln im Kontext geprüft. Die übrigen Vorschläge beruhen überwiegend auf Formvergleichen und gruppenweisen Prüfungen. Die Prüfliste enthält 5.488 Positionen mit zu prüfendem Textbefund, 277 unsichere Analysen und 15 Positionen ohne Code. Die Ergänzungen aus P120724 entfallen auf Nazir (572) und Sotah (1.069). Für 14 gestrichene Fragmente und das einzelne ד in Nazir 3,18 (Wort 137) bleibt die Grammatik offen.
+
+In Nesikin, Kodaschim und Taharot fehlte im ersten Durchlauf bei 11.065 Positionen eine Glosse oder ein Code. Für diese Stellen und 5.100 weitere Zweifelsfälle gibt es in den Arbeitsmappen eine Kontextprüfung. KI-Agenten haben Einzelbelege und Gruppen wiederkehrender Formen bearbeitet. Bei Fachbegriffen wurden die vokalisierten Einträge der Akademie und der jeweilige Gebrauch verglichen, etwa חֵלֶב (Fett) und חָלָב (Milch).
+
+| Seder | Kontextprüfung | Text prüfen | Grammatik unsicher | Ohne Code |
+| --- | ---: | ---: | ---: | ---: |
+| Nesikin | 5.507 | 6.087 | 551 | 13 |
+| Kodaschim | 3.853 | 4.008 | 427 | 6 |
+| Taharot | 6.805 | 5.289 | 759 | 16 |
+
+Die Spalte „Kontextprüfung“ zählt die gezielt bearbeiteten Stellen. Die letzten drei Spalten geben den aktuellen Prüfstand aller Positionen an. Die 35 offenen Positionen umfassen 23 gestrichene Stellen, vier mit `VAC` markierte Leerräume, zwei Zahlenreste und sechs nicht sicher auflösbare Lesungen. P120724 ergänzt den Wiener Text in Bava Batra, Sanhedrin, Kelim Batra, Mikvaot und Zavim.
 
 Die Arbeitsmappen trennen die sprachliche Beurteilung vom Textbefund. Auch grammatisch plausible Deutungen können eine Textprüfung erfordern. Es gab keinen vollständigen Abgleich mit Handschriftenbildern. Ein Code kann einzelne Merkmale offenlassen. Bei geteilter Schreibung kann derselbe gemeinsame Vorschlag an beiden Positionen erscheinen. Quellen und Grammatikverweise stehen in `app/SOURCES.de.md`.
 
@@ -62,6 +76,9 @@ python -m pip install openpyxl
 python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Seraim-Einzelpruefung.xlsx
 python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Moed-Grammatik.xlsx
 python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Naschim-Grammatik.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Nesikin-Grammatik.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Kodaschim-Grammatik.xlsx
+python app/tools/tosefta/import_morph.py /Pfad/Tosefta-Taharot-Grammatik.xlsx
 cd app
 node --test tests/tosefta-morph.test.js tests/tosefta-maagarim.test.js
 ```

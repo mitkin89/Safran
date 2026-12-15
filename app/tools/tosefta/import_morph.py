@@ -14,6 +14,13 @@ SERAIM = ('Berakhot', 'Peah', 'Demai', 'Kilayim', 'Sheviit', 'Terumot',
 MOED = ('Shabbat', 'Eruvin', 'Pesachim', 'Shekalim', 'Yoma', 'Sukkah',
         'Beitzah', 'Rosh Hashanah', 'Taanit', 'Megillah', 'Moed Katan', 'Chagigah')
 NASHIM = ('Yevamot', 'Ketubot', 'Nedarim', 'Nazir', 'Sotah', 'Gittin', 'Kiddushin')
+NEZIKIN = ('Bava Kamma', 'Bava Metzia', 'Bava Batra', 'Sanhedrin', 'Makkot', 'Shevuot',
+           'Eduyot', 'Avodah Zarah', 'Horayot')
+KODASHIM = ('Zevachim', 'Chullin', 'Menachot', 'Bekhorot', 'Arakhin', 'Temurah', 'Meilah', 'Keritot')
+TAHOROT = ('Kelim Kamma', 'Kelim Metzia', 'Kelim Batra', 'Oholot', 'Negaim', 'Parah', 'Niddah',
+           'Mikvaot', 'Tahorot', 'Makhshirin', 'Zavim', 'Yadayim', 'Tevul Yom', 'Oktsin')
+ORDERS = (SERAIM, MOED, NASHIM, NEZIKIN, KODASHIM, TAHOROT)
+LIEBERMAN = frozenset(SERAIM + MOED + NASHIM + NEZIKIN[:3])
 FIELDS = ('Grundform', 'Code', 'Glossenvorschlag', 'Satzfunktion / Gebrauch', 'Prüfstand',
           'Analysegrundlage', 'Anmerkung', 'Segal', 'Pérez Fernández · S.', 'Textzeichen')
 
@@ -29,7 +36,8 @@ def pack(sheet):
     title, version = source['title'], source['versionTitle']
     text = json.loads((APP / 'bundled' / 'own' / title / 'he' / (version + '.json'))
                       .read_text(encoding='utf8'))['text']
-    if title != f'Tosefta {sheet.title} (Lieberman)' or sha256(compact(text).encode()).hexdigest() != source['textHash']:
+    expected = 'Tosefta ' + sheet.title + (' (Lieberman)' if sheet.title in LIEBERMAN else '')
+    if title != expected or sha256(compact(text).encode()).hexdigest() != source['textHash']:
         raise ValueError(f'Wrong title or text hash for {title}')
     units = defaultdict(list)
     ids = {}
@@ -70,9 +78,9 @@ def main():
     args = parser.parse_args()
     book = load_workbook(args.workbook, read_only=True)
     try:
-        orders = [order for order in (SERAIM, MOED, NASHIM) if set(order) <= set(book.sheetnames)]
+        orders = [order for order in ORDERS if set(order) <= set(book.sheetnames)]
         if len(orders) != 1:
-            raise ValueError('Expected exactly one complete order (Seraim, Moed or Nashim)')
+            raise ValueError('Expected exactly one complete Tosefta order')
         files = [pack(book[t]) for t in orders[0]]
     finally:
         book.close()
