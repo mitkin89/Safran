@@ -45,7 +45,7 @@ LABELS = {
 LABELS.update({'ber-'+k:v+' · Vorschlag' for k,v in METHODS.items() if k not in ('double','prior')})
 LABELS.update(gemara_review.LABELS)
 LABELS.update(sc.LABELS)
-LABELS.update(er.LABELS)
+LABELS.update(er.CARD_LABELS)
 LABELS.update(ps.LABELS)
 CHECKED = {'agree','resolved','ambiguous','partial'}
 SUPPLEMENT = CHECKED | {'formula','corroborated','additional','phrase','form','multiple','verse','syntax','compare','prefix'}
@@ -127,10 +127,10 @@ class Output:
         eligible = sum(sum(bool(w) for w in raw) for raw,_,_ in rows.values())
         tid = self.db.execute('INSERT INTO traktat(titel,text_hash,woerter,ausgeschlossen) VALUES(?,?,?,?)',
                               (title,book['textHash'],total,total-eligible)).lastrowid
-        labels = {k:v for k,v in LABELS.items() if k not in (gemara_shabbat.STATUS,'eruvin-context') and k not in sc.LABELS and k not in er.LABELS and k not in ps.LABELS and
+        labels = {k:v for k,v in LABELS.items() if k not in (gemara_shabbat.STATUS,'eruvin-context') and k not in sc.LABELS and k not in er.CARD_LABELS and k not in ps.LABELS and
                   (review or k in SUPPLEMENT or k.startswith('pilot-'))}
         if model:
-            labels.update({'Pesachim': ps.LABELS, 'Eruvin': er.LABELS, 'Shabbat': sc.LABELS}[title])
+            labels.update({'Pesachim': ps.LABELS, 'Eruvin': er.CARD_LABELS, 'Shabbat': sc.LABELS}[title])
         if opening_status:
             labels[opening_status] = LABELS[opening_status]
         observations, db_index, cards, units, stats = [], {}, {}, {}, Counter()

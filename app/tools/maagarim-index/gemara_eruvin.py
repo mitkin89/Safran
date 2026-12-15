@@ -12,15 +12,20 @@ from gemara_opening import ERUVIN_PAGES
 import gemara_shabbat_context as sc
 from gemara_sources import Sources, academy_check
 
+# Other tractates reuse the suggestion labels only.
 LABELS = {
-    REVIEWED: 'Eruvin · KI-Einzelprüfung im Satz',
-    UNRESOLVED: 'Eruvin · KI-Einzelprüfung · weiterhin unsicher',
     'eruvin-rule': 'Eruvin · Kontextregel',
     'eruvin-match': 'Eruvin · Kontextvergleich',
     'eruvin-form': 'Eruvin · Formvorschlag',
     'eruvin-tentative': 'Eruvin · unsichere Analyse',
     'eruvin-extra': 'Eruvin · vorläufige Formanalyse',
     'eruvin-terminal': 'Eruvin · KI-Einzellesung am Beleg',
+}
+
+CARD_LABELS = {
+    **LABELS,
+    REVIEWED: 'Eruvin · KI-Einzelprüfung im Satz',
+    UNRESOLVED: 'Eruvin · KI-Einzelprüfung · weiterhin unsicher',
 }
 
 

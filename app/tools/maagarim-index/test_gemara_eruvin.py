@@ -119,6 +119,12 @@ class EruvinTests(unittest.TestCase):
         self.assertFalse(lex.lookup('53b', words, 11, 'עלת')[2])
         self.assertEqual(list(citations('bErub 53ᵇ תפלא.')), [('53b', ' תפלא')])
 
+    def test_review_statuses_are_specific_to_eruvin(self):
+        from gemara_eruvin import CARD_LABELS, LABELS, REVIEWED, UNRESOLVED
+        self.assertEqual(CARD_LABELS.keys() - LABELS.keys(), {REVIEWED, UNRESOLVED})
+        self.assertIn('weiterhin unsicher', CARD_LABELS[UNRESOLVED])
+        self.assertIsNone(self.audit.review)
+
     def test_individual_review_binding_and_history(self):
         import json
         from gemara_eruvin_review import Review, fingerprint, UNRESOLVED
