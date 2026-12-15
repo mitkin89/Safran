@@ -7,11 +7,15 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const window = {};
-for (const file of ['library-midrash-rabbah.js', 'yerushalmi-maagarim/berakhot.js', 'yerushalmi-context/berakhot.js']) {
+for (const file of [
+  'library-midrash-rabbah.js',
+  'yerushalmi-maagarim/berakhot.js', 'yerushalmi-context/berakhot.js',
+  'yerushalmi-maagarim/peah.js', 'yerushalmi-context/peah.js'
+]) {
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), {window, URL, URLSearchParams});
 }
 const book = window.YERUSHALMI_BOOKS['Jerusalem Talmud Berakhot'];
-const data = window.YERUSHALMI_CONTEXT[book.title];
+const peah = window.YERUSHALMI_BOOKS['Jerusalem Talmud Peah'];
 function at(section, pos, word, edition = book, chapter = 1, halakha = 1) {
   const address = JSON.stringify([chapter - 1, halakha - 1, section - 1]);
   const index = pos - 1;
@@ -19,11 +23,12 @@ function at(section, pos, word, edition = book, chapter = 1, halakha = 1) {
   return window.MidrashRabbah.card(edition, row, null, 'local', word, [address, index]);
 }
 
-test('Berakhot covers all nine chapters, excluding the Mishnah and headings', () => {
+function checkCoverage(book, sections, count, expected) {
+  const data = window.YERUSHALMI_CONTEXT[book.title];
   assert.equal(data.textHash, book.textHash);
   assert.deepEqual(Object.keys(data.units), Object.keys(book.units));
-  assert.equal(Object.keys(data.units).length, 597);
-  const chapters = Array(9).fill(0);
+  assert.equal(Object.keys(data.units).length, sections);
+  const chapters = Array(expected.length).fill(0);
   const halakhot = new Set();
   for (const [address, [size, , rows, start]] of Object.entries(book.units)) {
     const [ch, hal, section] = JSON.parse(address);
@@ -46,8 +51,40 @@ test('Berakhot covers all nine chapters, excluding the Mishnah and headings', ()
       chapters[ch]++;
     }
   }
-  assert.equal(halakhot.size, 58);
-  assert.deepEqual(chapters, [5794, 5639, 3887, 5208, 3359, 3129, 2354, 2632, 6143]);
+  assert.equal(halakhot.size, count);
+  assert.deepEqual(chapters, expected);
+}
+
+test('Berakhot covers all nine chapters, excluding the Mishnah and headings', () => {
+  checkCoverage(book, 597, 58, [5794, 5639, 3887, 5208, 3359, 3129, 2354, 2632, 6143]);
+});
+
+test('Peah covers all eight chapters, excluding the Mishnah and headings', () => {
+  checkCoverage(peah, 347, 55, [5502, 1442, 1992, 1655, 1337, 1788, 2330, 2014]);
+});
+
+test('Peah distinguishes names, agricultural terms and inflected forms at their positions', () => {
+  for (const [ch, hal, sec, pos, word, gloss] of [
+    [1,1,2,10,'אִימִּי','Immi'], [1,1,2,32,'בִּיכּוּרִים','Erstlingsfrüchte'],
+    [1,5,4,32,'פְּרָט','ausgenommen'], [7,3,2,4,'פֶּרֶט','abgefallene Einzelbeere'],
+    [5,2,3,28,'וּשְׁכָחוֹ','und er vergaß ihn'], [6,1,8,51,'וּשָׁכְחוּ','und sie vergaßen'],
+    [6,1,5,1,'הֶבְקֵר','herrenloses Gut'], [6,2,4,70,'הַבָּקָר','das Vieh']
+  ]) {
+    assert.equal(at(sec, pos, word, peah, ch, hal).analyses[0].gloss, gloss);
+  }
+  const drivers = at(7, 23, 'וְחַמְרֵיהוּן', peah, 7, 3).analyses[0];
+  assert.equal(drivers.gloss, 'und ihre Eseltreiber');
+  assert.match(drivers.note, /Sokoloff S. 57.*Satzbeleg/);
+  for (const [i, word] of ['חֲנוּ','יוֹ','ת'].entries()) {
+    const card = at(4, 10 + i, word, peah, 1, 5);
+    assert.equal(card.status, 'partial');
+    assert.equal(card.analyses[0].lemma, 'חנות');
+    assert.ok(card.analyses[0].note.includes('Teil ' + (i + 1) + ' von 3'));
+  }
+  for (const other of [at(5, 1, 'הַבָּקָר', peah, 6, 1),
+    at(5, 1, 'הֶבְקֵר', {...peah, textHash:'wrong'}, 6, 1)]) {
+    assert.ok(!other.analyses.some(a => a.method === 'grammar'));
+  }
 });
 
 test('sentence evidence and split tokens stay at their own positions', () => {

@@ -153,7 +153,7 @@ window.MidrashRabbah = (() => {
     const gemara = corpus === 'bavli'
       ? lazy('gemara/' + slug + '.js', () => window.GEMARA_CARDS?.[title]).catch(() => null)
       : null;
-    const jerusalemContext = title === 'Jerusalem Talmud Berakhot'
+    const jerusalemContext = title === 'Jerusalem Talmud Berakhot' || title === 'Jerusalem Talmud Peah'
       ? lazy('yerushalmi-context/' + slug + '.js', () => window.YERUSHALMI_CONTEXT?.[title]).catch(() => null)
       : null;
     await Promise.all([resources, context, gemara, jerusalemContext]);
