@@ -29,7 +29,7 @@ window.LibraryWordCards = (() => {
       line.textContent=mishnah.reading;
       host.$('#fmHead').append(line);
     }
-    if(!greek)corpusCategories(head,token,/tosefta/i.test(String(mishnah?.corpus||''))?'Tosefta':'Mishnah');
+    if(!greek&&!verbal(mishnah))corpusCategories(head,token,/tosefta/i.test(String(mishnah?.corpus||''))?'Tosefta':'Mishnah'); // Sachkategorie, Löw, Krauss nur für Nomina (הִידְּסוּ „zertraten“ ist nicht הֲדַס „Myrte“)
     {const mo=mishnah?.morph;if(!greek&&mo&&((typeof mo==='string'?/^H?Np/.test(mo):[].concat(mo.pos||[]).includes('Eigenname'))))corpusBacher(head,token);}
     if(!greek&&!mishnah?.gloss&&!mishnah?.reading)corpusGloss(head,mishnah?.morph,token);
     await corpora.attach({head,greek,only:true,academy:mishnah?.academy,jerusalem:mishnah?.jerusalem,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:mishnah.lexical?'all':mishnah.corpus||mishnah.academy?.corpus||(mishnah.jerusalem?'yerushalmi':'')||'Mishnah',edition:mishnah.edition}:null)},()=>token===wcToken);
@@ -52,6 +52,14 @@ window.LibraryWordCards = (() => {
   }
   // Sachkategorien einer Mischna-/Tosefta-Grundform (word-card-categories.js): SDBH über das gleich geschriebene Tanach-Wort,
   // Löw (Pflanzen) und Krauss (Talmudische Archäologie) nach ihren Registern; Klick öffnet die Kategoriesuche bzw. die Stelle im Buch
+  // Ist die angeklickte Form ein Verb? Code (OSHB, Hauptsegment), Mischna-Morphologie oder Beschreibung der Lesung
+  function verbal(m){
+    if(!m)return false;const mo=m.morph;
+    if(typeof mo==='string'&&/^[HA][A-Z]/.test(mo)){const parts=mo.slice(1).split('/'),i=window.BavliMorph?window.BavliMorph.mainIndex(mo):parts.findIndex(x=>x[0]!=='S');return (parts[i]||'')[0]==='V';}
+    if(mo&&typeof mo==='object'&&[].concat(mo.pos||[]).some(x=>/Verb/.test(x)))return true;
+    const text=[m.description,m.reading].filter(Boolean).join(' · ');
+    return /(?:^|[·+]\s*)Verb\b/.test(text)&&!/(?:^|[·+]\s*)(?:Nomen|Substantiv|Adjektiv|Eigenname)\b/.test(text);
+  }
   async function corpusCategories(head,token,corpus='Mishnah'){
     const fold=s=>String(s||'').normalize('NFD').replace(/[^\u05d0-\u05ea]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]);
     const [W]=await Promise.all([lazyScript('word-card-categories.js',()=>window.WORD_CARD_CATEGORIES),window.LibraryThings?.loadLabels()]).catch(()=>[]);
