@@ -29,8 +29,9 @@ test('all supplemental editions load from the reader and have unique source posi
     let loaded;
     await cards.load({entry:{kind:'he',title}, textHash:'invalid'}, async (file,get) => {
       script(file);
-      loaded = get();
-      return loaded;
+      const value = get();
+      if (/-maagarim\//.test(file)) loaded = value; // nur die Ausgabe selbst, nicht die nachgeladenen Wörterbücher
+      return value;
     });
     assert.equal(loaded?.textHash,b.textHash);
     assert.equal(!!b.scroll, title in scrolls);
