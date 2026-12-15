@@ -1,0 +1,13 @@
+{
+  "_": "Von Hand geprüfte deutsche Kurzbedeutungen für oshb-lemmas.js (die übrigen sind maschinell übersetzt). Anwenden: python3 tools/oshb/apply_de_fixes.py",
+  "8081": "Öl, Fett", "5030": "Prophet", "2320": "Monat, Neumond", "4294": "Stab, Stamm", "7965": "Frieden, Wohlergehen",
+  "5612 a": "Schrift, Buch", "4503": "Gabe, Speiseopfer", "3519": "Herrlichkeit, Ehre", "5158 a": "Bach, Tal", "2691 a": "Hof",
+  "5387 a": "Fürst", "1755": "Generation, Geschlecht", "3709": "Handfläche", "2617 a": "Güte, Gnade", "5104": "Fluss, Strom",
+  "8267": "Lüge", "2233": "Same, Nachkommen", "6471": "Mal, Schritt", "2416 c": "Tier, Lebewesen", "5061": "Plage, Schlag",
+  "8002": "Heilsopfer", "1964": "Palast, Tempel", "3603": "Kreis, Brotlaib, Talent", "7794": "Rind", "6924 a": "Osten, Vorzeit",
+  "7381": "Duft, Geruch", "5608 b": "Schreiber", "6588": "Frevel, Vergehen", "5331": "Ewigkeit, Dauer", "817": "Schuld, Schuldopfer",
+  "4306": "Regen", "2796": "Handwerker", "998": "Einsicht", "7339": "Platz, Straße", "5643 a": "Versteck, Schutz", "2919": "Tau",
+  "3104": "Widderhorn, Jobeljahr", "2764 a": "Bann, Gebanntes", "2428": "Kraft, Heer", "3820 a": "Herz", "3824": "Herz",
+  "5404": "Adler, Geier", "6510": "Kuh, Färse", "2789": "Tongefäß, Scherbe", "2860": "Schwiegersohn, Bräutigam",
+  "3618": "Schwiegertochter, Braut", "6677 a": "Hals, Nacken", "1926": "Pracht, Schmuck", "2154": "Schandtat"
+}

@@ -39,7 +39,7 @@ test('Überblick Gen 41: Obergruppen, jedes Wort einmal, Namen getrennt, Homonym
   assert.deepEqual(o.groups.map(g => g.label).slice(0, 4), ['Körper', 'Tiere und Wesen', 'Pflanzen', 'Nahrung']);
   const all = o.groups.flatMap(g => g.items);
   assert.equal(new Set(all.map(x => x.strong)).size, all.length, 'jedes Wort nur einmal');
-  for (const w of ['Nacken', 'Haus', 'Stadt', 'Byssus', 'Gewand']) assert(all.some(x => de(x) === w), w);
+  for (const w of ['Hals, Nacken', 'Haus', 'Stadt', 'Byssus', 'Gewand']) assert(all.some(x => de(x) === w), w);
   for (const w of ['Halskette', 'zwischen', 'Erregung', 'Alabaster', 'Treulosigkeit']) assert(!all.some(x => de(x) === w), w);
   assert(o.peoples.some(x => de(x) === 'Hebräer') && o.places.some(x => /Nil/.test(de(x))), 'Völker und Ortsnamen getrennt');
   assert(!all.some(x => x.code.startsWith('003')), 'keine Namen unter „Dinge“');
