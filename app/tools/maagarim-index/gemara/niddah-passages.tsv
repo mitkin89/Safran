@@ -1,0 +1,333 @@
+ref	word	lemma	morph	subject	role	gloss	note
+2a:6.2	מַאי	מאי	APi	-	f	was ist	-
+2a:6.3	טַעְמֵיהּ	טעם	ANcmsc/Sp3ms	-	s	sein Grund	-
+2a:6.4	דְּשַׁמַּאי	ד/שמאי	ATr/Np	-	g	der Schammais	-
+2a:6.5	קָסָבַר	קא/סבר	AT/Vqp3ms	-	v	er vertritt die Auffassung	-
+2a:6.6	הַעֲמֵד	עמד	HVhv2ms	-	p	belasse	-
+2a:6.7	אִשָּׁה	אשה	HNcfsa	-	o	eine Frau	-
+2a:6.8	עַל	על	HR	-	r	bei	-
+2a:6.9	חֶזְקָתָהּ	חזקה	HNcfsc/Sp3fs	-	B	ihrem bisherigen Rechtsstatus	חזקה ist hier die rechtliche Vermutung, dass der bisherige Zustand fortbesteht. Schammai setzt die rituelle Reinheit der Frau voraus.
+2a:6.10	וְאִשָּׁה	ו/אשה	HC/Ncfsa	-	s	und eine Frau	-
+2a:6.11	בְּחֶזְקַת	ב/חזקה	HR/Ncfsc	-	b	unter der Vermutung	-
+2a:6.12	טְהוֹרָה	טהור	HAafsa	-	g	rein zu sein	חזקה ist hier die rechtliche Vermutung, dass der bisherige Zustand fortbesteht. Schammai setzt die rituelle Reinheit der Frau voraus.
+2a:6.13	עוֹמֶדֶת	עמד	HVqrfsa	-	p	steht	-
+2a:6.14	וְהִלֵּל	ו/הלל	HC/Np	-	Thema	und Hillel	-
+2a:6.15	כִּי	כי	AC	-	l	wenn	-
+2a:6.16	אָמַר	אמר	AVqp3ms	-	v	er sagt	-
+2a:6.17	הַעֲמֵד	עמד	HVhv2ms	-	p	belasse	-
+2a:6.18	דָּבָר	דבר	HNcmsa	-	o	eine Sache	-
+2a:6.19	עַל	על	HR	-	r	bei	-
+2a:6.20	חֶזְקָתוֹ	חזקה	HNcfsc/Sp3ms	-	B	ihrem bisherigen Rechtsstatus	חזקה ist hier die rechtliche Vermutung, dass der bisherige Zustand fortbesteht. Schammai setzt die rituelle Reinheit der Frau voraus.
+2a:6.21	הֵיכָא	היכא	AD	-	R	dort, wo	-
+2a:6.22	דְּלֵית	ד/לית	ATr/Tn	-	m	wo nicht vorhanden ist	-
+2a:6.23	לֵיהּ	ל	AR/Sp3ms	-	i	bei ihm	-
+2a:6.24	רֵיעוּתָא	ריעותא	ANcfsd	-	s	ein Gegenindiz	Hillel schränkt die Regel ein. Die Antwort über das Gegenindiz aus dem eigenen Körper geht auf 2b weiter.
+2a:6.25	מִגּוּפֵיהּ	מן/גוף	AR/Ncmsc/Sp3ms	-	b	aus ihm selbst	-
+2a:6.26	אֲבָל	אבל	HC	-	k	aber	-
+2a:6.27	אִיתְּתָא	אתתא	ANcfsd	-	Thema	eine Frau	Hillel schränkt die Regel ein. Die Antwort über das Gegenindiz aus dem eigenen Körper geht auf 2b weiter.
+2b:1.1	כֵּיוָן	כיון	AC	-	l	weil	-
+2b:1.2	דְּמִגּוּפַהּ	ד/מן/גוף	ATr/R/Ncmsc/Sp3fs	-	b	aus ihrem eigenen Körper	Das Subjekt ist איתתא am Ende von 2a. Bei חזיא ist das wahrgenommene Blut mitverstanden.
+2b:1.3	קָחָזְיָא	קא/חזי	AT/Vqrfsa	-	p	sie Blut wahrnimmt	Das Subjekt ist איתתא am Ende von 2a. Bei חזיא ist das wahrgenommene Blut mitverstanden.
+2b:1.4	לָא	לא	ATn	-	m	nicht	-
+2b:1.5	אָמְרִינַן	אמר	AVqrmpa	1cp	v	sagen wir	-
+2b:1.6	אוֹקְמַהּ	קום	AVav2ms/Sp3fs	-	p	belasse sie	-
+2b:1.7	אַחֶזְקָתַהּ	על/חזקה	AR/Ncfsc/Sp3fs	-	b	bei ihrem bisherigen Rechtsstatus	-
+2b:2.1	וּמַאי	ו/מאי	AC/Pi	-	f	und worin	-
+2b:2.2	שְׁנָא	שנא	AVqp3ms	-	p	unterscheidet sich das	-
+2b:2.3	מִמִּקְוֶה	מן/מקוה	HR/Ncmsa	-	Vergleich	von einem Tauchbad	-
+2b:2.4	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	denn wir haben gelernt	Die Einleitung gehört zur Frage. Das folgende Zitat aus Mischna Mikwaot 2,2 beschreibt ein Tauchbad mit zu wenig Wasser.
+2b:3.1	לְשַׁמַּאי	ל/שמאי	AR/Np	-	b	für Schammai	-
+2b:3.2	קַשְׁיָא	קשי	AAafsa	-	y	ist schwierig	-
+2b:3.3	לְמַפְרֵעַ	למפרע	HD	-	Thema	die rückwirkende Geltung	Für Schammai ist die Rückwirkung problematisch, für Hillel die Gewissheit. תולין lässt den Status berührter Gaben in der Schwebe.
+2b:4.1	לְהִלֵּל	ל/הלל	AR/Np	-	b	für Hillel	-
+2b:4.2	קַשְׁיָא	קשי	AAafsa	-	y	ist schwierig	-
+2b:4.3	וַדַּאי	ודאי	HNcmsa	-	Thema	die Gewissheit	Für Schammai ist die Rückwirkung problematisch, für Hillel die Gewissheit. תולין lässt den Status berührter Gaben in der Schwebe.
+2b:4.4	דְּאִילּוּ	ד/אילו	ATr/C	-	l	denn während	-
+2b:4.5	מֵעֵת	מן/עת	HR/Ncfsa	-	D	vom Zeitpunkt	-
+2b:4.6	לְעֵת	ל/עת	HR/Ncfsa	-	D	zum gleichen Zeitpunkt am Vortag	-
+2b:4.7	שֶׁבְּנִדָּה	ש/ב/נדה	HTr/R/Ncfsa	-	a	bei der Menstruierenden	-
+2b:4.8	תּוֹלִין	תלה	HVqrmpa	-	p	lässt man die Entscheidung offen	Für Schammai ist die Rückwirkung problematisch, für Hillel die Gewissheit. תולין lässt den Status berührter Gaben in der Schwebe.
+2b:4.9	לֹא	לא	HTn	-	m	nicht	-
+2b:4.10	אוֹכְלִין	אכל	HVqrmpa	-	p	isst man	-
+2b:4.11	וְלֹא	ו/לא	HC/Tn	-	m	und nicht	-
+2b:4.12	שׂוֹרְפִין	שרף	HVqrmpa	-	p	verbrennt man	-
+2b:4.13	וְאִילּוּ	ו/אילו	AC/C	-	k	während aber	-
+2b:4.14	הָכָא	הכא	AD	-	R	hier	-
+2b:4.15	טוּמְאָה	טומאה	HNcfsa	-	s	die Unreinheit	-
+2b:4.16	וַדַּאי	ודאי	HD	-	y	gewiss ist	-
+2b:5.1	הָתָם	התם	AD	-	R	dort	-
+2b:5.2	מִשּׁוּם	משום	AR	-	r	aus dem Grund	-
+2b:5.3	דְּאִיכָּא	ד/איכא	ATr/Ta	-	p	dass man kann	-
+2b:5.4	לְמֵימַר	ל/אמר	AR/Vqc	-	I	sagen	-
+2b:5.5	הַעֲמֵד	עמד	HVhv2ms	-	p	belasse	-
+2b:5.6	טָמֵא	טמא	HAamsa	-	o	den Unreinen	-
+2b:5.7	עַל	על	HR	-	r	bei	-
+2b:5.8	חֶזְקָתוֹ	חזקה	HNcfsc/Sp3ms	-	B	seinem bisherigen Status	Die erste Vermutung betrifft die Person, die zweite das Wasserbad. חָסַר bezeichnet die Veränderung, חָסֵר den gegenwärtigen Mangel.
+2b:5.9	וְאֵימָא	ו/אמר	AC/Vqv2ms	-	v	und sage	-
+2b:5.10	לֹא	לא	HTn	-	m	nicht	-
+2b:5.11	טָבַל	טבל	HVqp3ms	-	p	hat er sich wirksam untergetaucht	-
+2b:5.12	אַדְּרַבָּה	אדרבה	AD	-	j	im Gegenteil	-
+2b:5.13	הַעֲמֵד	עמד	HVhv2ms	-	p	belasse	-
+2b:5.14	מִקְוֶה	מקוה	HNcmsa	-	o	das Tauchbad	-
+2b:5.15	עַל	על	HR	-	r	bei	-
+2b:5.16	חֶזְקָתוֹ	חזקה	HNcfsc/Sp3ms	-	B	seinem bisherigen Status	Die erste Vermutung betrifft die Person, die zweite das Wasserbad. חָסַר bezeichnet die Veränderung, חָסֵר den gegenwärtigen Mangel.
+2b:5.17	וְאֵימָא	ו/אמר	AC/Vqv2ms	-	v	und sage	-
+2b:5.18	לֹא	לא	HTn	-	m	nicht	-
+2b:5.19	חָסַר	חסר	HVqp3ms	-	p	hat es an Wasser verloren	Die erste Vermutung betrifft die Person, die zweite das Wasserbad. חָסַר bezeichnet die Veränderung, חָסֵר den gegenwärtigen Mangel.
+2b:5.20	הֲרֵי	הרי	HTm	-	h	siehe	-
+2b:5.21	חָסֵר	חסר	HAamsa	-	y	zu wenig Wasser enthaltend	Die erste Vermutung betrifft die Person, die zweite das Wasserbad. חָסַר bezeichnet die Veränderung, חָסֵר den gegenwärtigen Mangel.
+2b:5.22	לְפָנֶיךָ	ל/פנים	HR/Ncmpc/Sp2ms	-	R	vor dir	-
+2b:6.1	הָכָא	הכא	AD	-	R	hier	-
+2b:6.2	נָמֵי	נמי	AD	-	d	ebenso	-
+2b:6.3	הֲרֵי	הרי	HTm	-	h	siehe	-
+2b:6.4	דָּם	דם	HNcmsa	-	s	Blut	-
+2b:6.5	לְפָנֶיךָ	ל/פנים	HR/Ncmpc/Sp2ms	-	R	vor dir	-
+2b:6.6	הַשְׁתָּא	השתא	AD	-	D	erst jetzt	-
+2b:6.7	הוּא	הוא	APp3ms	-	K	ist es	-
+2b:6.8	דַּחֲזַאי	ד/חזי	ATr/Vqp3fs	-	p	dass sie es sah	Die parallelen Einwände beziehen השתא erst auf den Zeitpunkt der Blutung, dann auf das Absinken des Wasserstands.
+2b:6.9	הָכָא	הכא	AD	-	R	hier	-
+2b:6.10	נָמֵי	נמי	AD	-	d	ebenso	-
+2b:6.11	הַשְׁתָּא	השתא	AD	-	D	erst jetzt	-
+2b:6.12	הוּא	הוא	APp3ms	-	K	ist es	-
+2b:6.13	דַּחֲסַר	ד/חסר	ATr/Vqp3ms	-	p	dass es an Wasser verlor	Die parallelen Einwände beziehen השתא erst auf den Zeitpunkt der Blutung, dann auf das Absinken des Wasserstands.
+13a:2.2	מַאי	מאי	APi	-	f	worin	-
+13a:2.3	שְׁנָא	שנא	AVqp3ms	-	p	liegt der Unterschied	-
+13a:2.4	נָשִׁים	אשה	HNcfpa	-	Thema	bei Frauen	-
+13a:2.5	וּמַאי	ו/מאי	AC/Pi	-	f	und worin	-
+13a:2.6	שְׁנָא	שנא	AVqp3ms	-	p	liegt der Unterschied	-
+13a:2.7	אֲנָשִׁים	איש	HNcmpa	-	Thema	bei Männern	-
+13a:2.8	נָשִׁים	אשה	HNcfpa	-	s	Frauen	-
+13a:2.9	לָאו	לאו	ATn	-	m	nicht	-
+13a:2.10	בְּנוֹת	בת	HNcfpc	-	c	zu denen	-
+13a:2.11	הַרְגָּשָׁה	הרגשה	HNcfsa	-	g	mit Erregung	הרגשה bezeichnet hier die von der Gemara vorausgesetzte sexuelle Erregung bei der Untersuchung. Auf 57b geht es um die Wahrnehmung eines Blutabgangs.
+13a:2.12	נִינְהוּ	נינהו	APp3mp	-	K	gehören sie	-
+13a:2.13	מְשׁוּבָּחוֹת	שבח	HVPsfpa	-	y	sind zu loben	-
+13a:2.14	אֲנָשִׁים	איש	HNcmpa	-	s	Männer	-
+13a:2.15	דִּבְנֵי	ד/בן	ATr/Ncmpc	-	c	die zu denen	-
+13a:2.16	הַרְגָּשָׁה	הרגשה	HNcfsa	-	g	mit Erregung	הרגשה bezeichnet hier die von der Gemara vorausgesetzte sexuelle Erregung bei der Untersuchung. Auf 57b geht es um die Wahrnehmung eines Blutabgangs.
+13a:2.17	נִינְהוּ	נינהו	APp3mp	-	K	gehören	-
+13a:2.18	תִּקָּצֵץ	קצץ	HVNi3fs	-	q	sie soll abgehauen werden	Das feminine Verb bezieht sich auf יד in der besprochenen Mischna. Die spätere Diskussion fragt, ob die drastische Formulierung ein Urteil oder einen Fluch meint.
+21a:9.2	אָמַר	אמר	HVqp3ms	-	v	sagte	-
+21a:9.3	רַב	רב	HNcmsa	-	t	Rav	-
+21a:9.4	יְהוּדָה	יהודה	HNp	-	S	Jehuda	Rav Jehuda überliefert Samuels Erklärung zu Rabbi Jehuda. Die vier Blutarten werden im weiteren Verlauf nach ihrer Farbe bestimmt.
+21a:9.5	אָמַר	אמר	HVqp3ms	-	v	es sagte	-
+21a:9.6	שְׁמוּאֵל	שמואל	HNp	-	S	Samuel	-
+21a:9.7	לֹא	לא	HTn	-	m	nicht	-
+21a:9.8	טִימֵּא	טמא	HVpp3ms	-	p	erklärte für unrein	-
+21a:9.9	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+21a:9.10	יְהוּדָה	יהודה	HNp	-	s	Jehuda	Rav Jehuda überliefert Samuels Erklärung zu Rabbi Jehuda. Die vier Blutarten werden im weiteren Verlauf nach ihrer Farbe bestimmt.
+21a:9.11	אֶלָּא	אלא	HC	-	x	außer	-
+21a:9.12	בַּחֲתִיכָה	ב/ה/חתיכה	HR/Td/Ncfsa	-	b	bei einem Gewebestück	-
+21a:9.13	שֶׁל	של	HR	-	r	von	-
+21a:9.14	אַרְבַּעַת	ארבע	HAcmsc	-	z	vier	-
+21a:9.15	מִינֵי	מין	HNcmpc	-	c	Arten	-
+21a:9.16	דָמִים	דם	HNcmpa	-	g	von Blut	Rav Jehuda überliefert Samuels Erklärung zu Rabbi Jehuda. Die vier Blutarten werden im weiteren Verlauf nach ihrer Farbe bestimmt.
+21a:9.17	אֲבָל	אבל	HC	-	k	aber	-
+21a:9.18	שֶׁל	של	HR	-	r	bei einem von	-
+21a:9.19	שְׁאָר	שאר	HNcmsc	-	c	den übrigen	-
+21a:9.20	מִינֵי	מין	HNcmpc	-	c	Arten	-
+21a:9.21	דָמִים	דם	HNcmpa	-	g	von Blut	-
+21a:9.22	טְהוֹרָה	טהור	HAafsa	-	y	ist sie rein	-
+31b:21.2	הֵיכִי	היכי	APi	-	f	wie	-
+31b:21.3	דָּמֵי	דמי	AVqrmsa	-	p	liegt der Fall	-
+31b:21.4	אִי	אי	AC	-	l	wenn	-
+31b:21.5	דְּקָא	ד/קא	ATr/T	-	l	es darum geht, dass	-
+31b:21.6	חָזְיָין	חזי	AVqrfpa	-	p	sie Blut sehen	-
+31b:21.7	אֲפִילּוּ	אפילו	HD	-	d	sogar	-
+31b:21.8	דִּידַן	דיד	APp1cp	-	s	die Unsrigen	Die beiden Possessivformen beziehen sich auf die in der Diskussion unterschiedenen Gruppen von Mädchen. Das Urteil über die Unreinheit ist in beiden Halbsätzen mitverstanden.
+31b:21.9	נָמֵי	נמי	AD	-	d	ebenfalls	-
+31b:21.10	וְאִי	ו/אי	AC/C	-	l	und wenn	-
+31b:21.11	דְּלָא	ד/לא	ATr/Tn	-	m	sie nicht	-
+31b:21.12	קָחָזְיָין	קא/חזי	AT/Vqrfpa	-	p	Blut sehen	-
+31b:21.13	דִּידְהוּ	דיד	APp3mp	-	s	die Ihrigen	Die beiden Possessivformen beziehen sich auf die in der Diskussion unterschiedenen Gruppen von Mädchen. Das Urteil über die Unreinheit ist in beiden Halbsätzen mitverstanden.
+31b:21.14	נָמֵי	נמי	AD	-	d	ebenfalls	-
+31b:21.15	לָא	לא	ATn	-	m	nicht	-
+40a:4.2	אָמַר	אמר	HVqp3ms	-	v	sagte	-
+40a:4.3	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+40a:4.4	מָנִי	מני	HNp	-	S	Mani	-
+40a:4.5	בַּר	בר	ANcmsc	-	N	Sohn	-
+40a:4.6	פַּטִּישׁ	פטיש	HNp	-	g	Patischs	-
+40a:4.7	מַאי	מאי	APi	-	f	was ist	-
+40a:4.8	טַעְמַיְיהוּ	טעם	ANcmsc/Sp3mp	-	s	ihr Grund	-
+40a:4.9	דְּרַבָּנַן	ד/רבנן	ATr/Ncmpa	-	g	der Rabbinen	-
+40a:4.10	אָמַר	אמר	AVqp3ms	-	v	es sagt	-
+40a:4.11	קְרָא	קרא	ANcmsd	-	s	der Schriftvers	-
+40a:4.12	אִשָּׁה	אשה	HNcfsa	-	s	eine Frau	-
+40a:4.13	כִּי	כי	HC	-	l	wenn	-
+40a:4.14	תַזְרִיעַ	זרע	HVhi3fs	-	p	sie Samen hervorbringt	Auf das Zitat aus Lev 12,2 folgt die Auslegung zum Geburtsweg. מזרעת nimmt dabei das Verb תזריע des Verses auf.
+40a:4.15	וְיָלְדָה	ו/ילד	HC/Vqq3fs	-	p	und gebiert	-
+40a:4.16	זָכָר״	זכר	HNcmsa	-	o	ein männliches Kind	-
+40a:4.17	עַד	עד	HR	-	r	nur dann	Auf das Zitat aus Lev 12,2 folgt die Auslegung zum Geburtsweg. מזרעת nimmt dabei das Verb תזריע des Verses auf.
+40a:4.18	שֶׁתֵּלֵד	ש/ילד	HTr/Vqi3fs	-	p	wenn sie gebiert	-
+40a:4.19	בִּמְקוֹם	ב/מקום	HR/Ncmsc	-	R	an dem Ort	-
+40a:4.20	שֶׁהִיא	ש/היא	HTr/Pp3fs	-	s	an dem sie	-
+40a:4.21	מַזְרַעַת	זרע	HVhrfsa	-	p	Samen hervorbringt	Auf das Zitat aus Lev 12,2 folgt die Auslegung zum Geburtsweg. מזרעת nimmt dabei das Verb תזריע des Verses auf.
+48a:14.7	וַהֲלֹא	ו/ה/לא	HC/Ti/Tn	-	f	und ist denn nicht	-
+48a:14.8	בָּא	בוא	HVqp3ms	-	p	eingetreten	Das erste בא gehört zur Rückfrage über das Reifezeichen. Das zweite greift den Wortlaut auf, den die Antwort Rabbi Meir zuordnet. Die andere Wendung wird den Rabbinen zugeschrieben.
+48a:14.9	בָּא״	בוא	HVqp3ms	-	q	es ist eingetreten	Das erste בא gehört zur Rückfrage über das Reifezeichen. Das zweite greift den Wortlaut auf, den die Antwort Rabbi Meir zuordnet. Die andere Wendung wird den Rabbinen zugeschrieben.
+48a:14.10	לְרַבִּי	ל/רבי	HR/Ncmsa	-	i	nach Rabbi	-
+48a:14.11	מֵאִיר	מאיר	HNp	-	n	Meir	-
+48a:14.12	אַף	אף	HD	-	F	selbst	-
+48a:14.13	עַל	על	HR	-	r	auf	-
+48a:14.14	פִּי	פה	HNcmsc	-	F	Grund dessen	-
+48a:14.15	שֶׁאִי	ש/אי	HTr/Tn	-	m	dass es nicht	-
+48a:14.16	אֶפְשָׁר״	אפשר	HAamsa	-	y	möglich ist	-
+48a:14.17	לְרַבָּנַן	ל/רבנן	AR/Ncmpa	-	i	nach den Rabbinen	Das erste בא gehört zur Rückfrage über das Reifezeichen. Das zweite greift den Wortlaut auf, den die Antwort Rabbi Meir zuordnet. Die andere Wendung wird den Rabbinen zugeschrieben.
+51b:7.1	אָמַר	אמר	HVqp3ms	-	v	sagte	-
+51b:7.2	רַב	רב	HNcmsa	-	t	Rav	-
+51b:7.3	אָשֵׁי	אשי	HNp	-	S	Aschi	-
+51b:7.4	אַמְרִיתַהּ	אמר	AVqp1cs/Sp3fs	-	v	ich trug sie vor	-
+51b:7.5	לִשְׁמַעְתָּיה	ל/שמעתא	AR/Ncfsc/Sp3ms	-	o	seine Lehre	-
+51b:7.6	קַמֵּיהּ	קדם	AR/Sp3ms	-	b	vor ihm	-
+51b:7.7	דְּרַב	ד/רב	ATr/Ncmsa	-	t	vor Rav	-
+51b:7.8	כָּהֲנָא	כהנא	ANp	-	n	Kahana	-
+51b:7.9	אֲמַר	אמר	AVqp3ms	-	v	er sagte	-
+51b:7.10	לָא	לא	ATn	-	m	nicht	-
+51b:7.11	תֵּימָא	אמר	AVqi2ms	-	v	sollst du sagen	-
+51b:7.12	בְּשֶׁבֶת	ב/שבת	HR/Ncfsa	-	b	bei Dill	Im Zusammenhang von Würzsoße und Kochtopf bezeichnet שֶׁבֶת das Kraut Dill. Das anschließende Mischna-Zitat beginnt mit הַשֶּׁבֶת.
+51b:7.13	הָעֲשׂוּיָה	ה/עשה	HTd/Vqsfsa	-	a	der bestimmt ist	-
+51b:7.14	לְכָמָךְ	ל/כמך	AR/Ncmsa	-	b	für Würzsoße	-
+51b:7.15	הָא	הא	ATm	-	h	dagegen	-
+51b:7.16	סְתָמָא	סתם	ANcmsd	-	d	gewöhnlich	-
+51b:7.17	לִקְדֵרָה	ל/קדרה	HR/Ncfsa	-	b	für den Kochtopf	-
+51b:7.18	אֶלָּא	אלא	AC	-	k	vielmehr	-
+51b:7.19	סְתָם	סתם	HNcmsc	-	c	gewöhnlicher	-
+51b:7.20	שֶׁבֶת	שבת	HNcfsa	-	g	Dill	Im Zusammenhang von Würzsoße und Kochtopf bezeichnet שֶׁבֶת das Kraut Dill. Das anschließende Mischna-Zitat beginnt mit הַשֶּׁבֶת.
+51b:7.21	לְכָמָךְ	ל/כמך	AR/Ncmsa	-	b	für Würzsoße	-
+51b:7.22	עֲשׂוּיָה	עשה	HVqsfsa	-	y	ist bestimmt	-
+51b:7.23	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	denn wir haben gelernt	-
+54b:12.2	מְנָא	מנא	APi	-	f	woher	-
+54b:12.3	הָנֵי	הני	APd	-	h	diese	-
+54b:12.4	מִילֵּי	מלה	ANcfpa	-	s	Aussagen	-
+54b:12.5	אָמַר	אמר	HVqp3ms	-	v	sagte	-
+54b:12.6	חִזְקִיָּה	חזקיה	HNp	-	S	Chiskija	-
+54b:12.7	דְּאָמַר	ד/אמר	ATr/Vqp3ms	-	v	denn es sagt	-
+54b:12.8	קְרָא	קרא	ANcmsd	-	s	der Schriftvers	-
+54b:12.9	וְהַדָּוָה	ו/ה/דוה	HC/Td/Aafsa	-	q	und die Blutende	Die Auslegung von Lev 15,33 bezieht הדוה auf die Frau und מדוה auf ihren Blutfluss. Sie überträgt die Fähigkeit, Unreinheit weiterzugeben.
+54b:12.10	בְּנִדָּתָהּ״	ב/נדה	HR/Ncfsc/Sp3fs	-	b	während ihrer Menstruation	-
+54b:12.11	מַדְוֶהָ	מדוה	HNcmsc/Sp3fs	-	s	ihr Blutfluss	Die Auslegung von Lev 15,33 bezieht הדוה auf die Frau und מדוה auf ihren Blutfluss. Sie überträgt die Fähigkeit, Unreinheit weiterzugeben.
+54b:12.12	כְּמוֹתָהּ	כמו	HR/Sp3fs	-	y	ist wie sie	-
+54b:12.13	מָה	מה	HPi	-	Vergleich	so wie	-
+54b:12.14	הִיא	היא	HPp3fs	-	s	sie	-
+54b:12.15	מְטַמְּאָה	טמא	HVprfsa	-	p	unrein macht	-
+54b:12.16	אַף	אף	HD	-	d	ebenso	-
+54b:12.17	מַדְוֶהָ	מדוה	HNcmsc/Sp3fs	-	s	ihr Blutfluss	-
+54b:12.18	מְטַמְּאָה	טמא	HVprfsa	-	p	macht unrein	Die Auslegung von Lev 15,33 bezieht הדוה auf die Frau und מדוה auf ihren Blutfluss. Sie überträgt die Fähigkeit, Unreinheit weiterzugeben.
+57b:5.2	אָמַר	אמר	HVqp3ms	-	v	sagte	-
+57b:5.3	שְׁמוּאֵל	שמואל	HNp	-	S	Samuel	-
+57b:5.4	בָּדְקָה	בדק	HVqp3fs	-	p	sie untersuchte	-
+57b:5.5	קַרְקַע	קרקע	HNcfsc	-	c	den Boden	קרקע עולם meint den natürlichen Erdboden. Beide Vorkommen von עליה beziehen sich auf diesen Boden.
+57b:5.6	עוֹלָם	עולם	HNcmsa	-	g	der Erde	-
+57b:5.7	וְיָשְׁבָה	ו/ישב	HC/Vqp3fs	-	p	und setzte sich	-
+57b:5.8	עָלֶיהָ	על	HR/Sp3fs	-	b	darauf	קרקע עולם meint den natürlichen Erdboden. Beide Vorkommen von עליה beziehen sich auf diesen Boden.
+57b:5.9	וּמָצְאָה	ו/מצא	HC/Vqp3fs	-	p	und fand	-
+57b:5.10	דָּם	דם	HNcmsa	-	o	Blut	-
+57b:5.11	עָלֶיהָ	על	HR/Sp3fs	-	R	darauf	קרקע עולם meint den natürlichen Erdboden. Beide Vorkommen von עליה beziehen sich auf diesen Boden.
+57b:5.12	טְהוֹרָה	טהור	HAafsa	-	y	sie ist rein	-
+57b:5.13	שֶׁנֶּאֱמַר	ש/אמר	HTr/VNp3ms	-	q	wie gesagt ist	-
+57b:5.14	בִּבְשָׂרָהּ״	ב/בשר	HR/Ncmsc/Sp3fs	-	q	an ihrem Körper	Das erste בבשרה zitiert Lev 15,19. Samuel deutet es anschließend als körperliches Spüren des Blutabgangs.
+57b:5.15	עַד	עד	HR	-	r	erst dann	-
+57b:5.16	שֶׁתַּרְגִּישׁ	ש/רגש	HTr/Vhi3fs	-	p	wenn sie es spürt	Das erste בבשרה zitiert Lev 15,19. Samuel deutet es anschließend als körperliches Spüren des Blutabgangs.
+57b:5.17	בִּבְשָׂרָהּ	ב/בשר	HR/Ncmsc/Sp3fs	-	b	an ihrem Körper	Das erste בבשרה zitiert Lev 15,19. Samuel deutet es anschließend als körperliches Spüren des Blutabgangs.
+59b:3.2	מַאי	מאי	APi	-	f	worin	-
+59b:3.3	שְׁנָא	שנא	AVqp3ms	-	p	liegt der Unterschied	-
+59b:3.4	עוֹמֶדֶת	עמד	HVqrfsa	-	Thema	wenn sie steht	-
+59b:3.5	דְּאָמְרִינַן	ד/אמר	ATr/Vqrmpa	1cp	v	dass wir sagen	-
+59b:3.6	מֵי	מים	HNcmpc	-	c	der Harn	מי רגלים bezeichnet zusammen den Harn. Die Frage überträgt die im Text angenommene Erklärung vom Stehen auf das Sitzen.
+59b:3.7	רַגְלַיִם	רגל	HNcfda	-	F	wörtlich der Füße	-
+59b:3.8	הֲדוּר	הדר	AVqp3cp	-	p	floss zurück	-
+59b:3.9	לְמָקוֹר	ל/מקור	HR/Ncmsa	-	R	zur Gebärmutter	-
+59b:3.10	וְאַיְיתִי	ו/אתי	AC/Vap3mp	-	p	und brachte mit	-
+59b:3.11	דָּם	דם	HNcmsa	-	o	Blut	-
+59b:3.12	יוֹשֶׁבֶת	ישב	HVqrfsa	-	Thema	wenn sie sitzt	-
+59b:3.13	נָמֵי	נמי	AD	-	d	ebenso	-
+59b:3.14	נֵימָא	אמר	AVqj1cp	-	v	könnten wir sagen	-
+59b:3.15	מֵי	מים	HNcmpc	-	c	der Harn	מי רגלים bezeichnet zusammen den Harn. Die Frage überträgt die im Text angenommene Erklärung vom Stehen auf das Sitzen.
+59b:3.16	רַגְלַיִם	רגל	HNcfda	-	F	wörtlich der Füße	-
+59b:3.17	הֲדוּר	הדר	AVqp3cp	-	p	floss zurück	-
+59b:3.18	לְמָקוֹר	ל/מקור	HR/Ncmsa	-	R	zur Gebärmutter	-
+59b:3.19	וְאַיְיתִי	ו/אתי	AC/Vap3mp	-	p	und brachte mit	-
+59b:3.20	דָּם	דם	HNcmsa	-	o	Blut	-
+64b:8.2	אָמַר	אמר	HVqp3ms	-	v	sagte	-
+64b:8.3	רַב	רב	HNcmsa	-	t	Rav	-
+64b:8.4	נַחְמָן	נחמן	HNp	-	S	Nachman	-
+64b:8.5	בַּר	בר	ANcmsc	-	N	Sohn	-
+64b:8.6	יִצְחָק	יצחק	HNp	-	g	Isaaks	-
+64b:8.7	וַאֲפִילּוּ	ו/אפילו	HC/D	-	d	und selbst wenn	-
+64b:8.8	רָאֲתָה	ראה	HVqp3fs	-	p	sie Blut gesehen hat	ראתה meint die bereits vor der Heirat beobachtete Blutung. Aus der ausdrücklichen Unterscheidung im Schlussteil wird auf den Geltungsbereich des Anfangs geschlossen.
+64b:8.9	מִמַּאי	מן/מאי	AR/Pi	-	f	woher folgt das	-
+64b:8.10	מִדְּקָא	מן/ד/קא	AR/Tr/T	-	l	daraus, dass	-
+64b:8.11	מְפַלֵּיג	פלג	AVprmsa	-	p	er unterscheidet	-
+64b:8.12	בְּסֵיפָא	ב/סוף	AR/Ncmsd	-	R	im Schlussteil	ראתה meint die bereits vor der Heirat beobachtete Blutung. Aus der ausdrücklichen Unterscheidung im Schlussteil wird auf den Geltungsbereich des Anfangs geschlossen.
+64b:8.13	בֵּין	בין	HR	-	r	zwischen	-
+64b:8.14	רָאֲתָה	ראה	HVqp3fs	-	p	sie hat Blut gesehen	-
+64b:8.15	בֵּין	בין	HR	-	k	und	-
+64b:8.16	בְּשֶׁלֹּא	ב/ש/לא	HR/Tr/Tn	-	m	wenn sie nicht	-
+64b:8.17	רָאֲתָה	ראה	HVqp3fs	-	p	Blut gesehen hat	-
+64b:8.18	מִכְּלָל	מן/כלל	HR/Ncmsc	-	j	daraus folgt	-
+64b:8.19	דְּרֵישָׁא	ד/ראש	ATr/Ncmsd	-	Thema	dass im Anfangsteil	ראתה meint die bereits vor der Heirat beobachtete Blutung. Aus der ausdrücklichen Unterscheidung im Schlussteil wird auf den Geltungsbereich des Anfangs geschlossen.
+64b:8.20	לָא	לא	ATn	-	m	kein	-
+64b:8.21	שְׁנָא	שנא	AVqp3ms	-	p	Unterschied besteht	-
+64b:8.22	הָכִי	הכי	AD	-	d	so	-
+64b:8.23	וְלָא	ו/לא	AC/Tn	-	m	und kein	-
+64b:8.24	שְׁנָא	שנא	AVqp3ms	-	p	Unterschied besteht	-
+64b:8.25	הָכִי	הכי	AD	-	d	so	-
+72b:10.4	מַאי	מאי	APi	-	f	wie ist das	Die ersten drei Wörter setzen noch Mischna Niddah 10,8 fort. Mit מאי לאו beginnt die Frage, ob alle dieselbe Auffassung vertreten.
+72b:10.5	לַָאו	לאו	ATn	-	m	etwa nicht	-
+72b:10.6	דִּבְרֵי	דבר	HNcmpc	-	c	die Ansicht	-
+72b:10.7	הַכֹּל	ה/כל	HTd/Ncmsa	-	g	aller	-
+72b:10.8	הִיא	היא	HPp3fs	-	K	ist sie	-
+73a:14.1	אֲמַר	אמר	AVqp3ms	-	v	sagte	-
+73a:14.2	לֵיהּ	ל	AR/Sp3ms	-	i	zu ihm	-
+73a:14.3	רַב	רב	ANcmsa	-	t	Rav	-
+73a:14.4	שְׁמַעְיָה	שמעיה	ANp	-	S	Schemaja	-
+73a:14.5	לְרַבִּי	ל/רבי	AR/Ncmsa	-	i	zu Rabbi	-
+73a:14.6	אַבָּא	אבא	ANp	-	n	Abba	-
+73a:14.7	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+73a:14.8	בִּימָמָא	ב/ימם	AR/Ncmsd	-	D	am Tag	-
+73a:14.9	תִּהְוֵי	הוי	AVqi3fs	-	K	soll sie sein	-
+73a:14.10	זָבָה	זבה	HNcfsa	-	y	eine Frau mit außerhalb der Regel auftretender Blutung	Die Frage erwägt unterschiedliche Kategorien für Tag und Nacht. Die Antwort versteht על נדתה aus Lev 15,25 zeitlich und bezieht den unmittelbaren Anschluss auf die Nacht.
+73a:14.11	בְּלֵילְיָא	ב/ליל	AR/Ncmsd	-	D	in der Nacht	-
+73a:14.12	תִּהְוֵי	הוי	AVqi3fs	-	K	soll sie sein	-
+73a:14.13	נִדָּה	נדה	HNcfsa	-	y	eine Menstruierende	Die Frage erwägt unterschiedliche Kategorien für Tag und Nacht. Die Antwort versteht על נדתה aus Lev 15,25 zeitlich und bezieht den unmittelbaren Anschluss auf die Nacht.
+73a:14.14	אֲמַר	אמר	AVqp3ms	-	v	er sagte	-
+73a:14.15	לֵיהּ	ל	AR/Sp3ms	-	i	zu ihm	-
+73a:14.16	עֲלָךְ	על	AR/Sp2ms	-	b	für deinen Einwand	-
+73a:14.17	אָמַר	אמר	AVqp3ms	-	v	sagt	-
+73a:14.18	קְרָא	קרא	ANcmsd	-	s	der Schriftvers	-
+73a:14.19	עַל	על	HR	-	r	im Anschluss an	Die Frage erwägt unterschiedliche Kategorien für Tag und Nacht. Die Antwort versteht על נדתה aus Lev 15,25 zeitlich und bezieht den unmittelbaren Anschluss auf die Nacht.
+73a:14.20	נִדָּתָהּ״	נדה	HNcfsc/Sp3fs	-	B	ihre Menstruation	-
+73a:14.21	סָמוּךְ	סמך	HVqsmsa	-	y	unmittelbar anschließend	-
+73a:14.22	לְנִדָּתָהּ	ל/נדה	HR/Ncfsc/Sp3fs	-	b	an ihre Menstruation	-
+73a:14.23	סָמוּךְ	סמך	HVqsmsa	-	y	unmittelbar anschließend	-
+73a:14.24	לְנִדָּתָהּ	ל/נדה	HR/Ncfsc/Sp3fs	-	b	an ihre Menstruation	-
+73a:14.25	אֵימַת	אימת	APi	-	f	wann	-
+73a:14.26	הָוֵי	הוי	AVqrmsa	-	K	ist es	-
+73a:14.27	בְּלֵילְיָא	ב/ליל	AR/Ncmsd	-	D	in der Nacht	-
+73a:14.28	וְקָא	ו/קא	AC/T	-	x	und doch	-
+73a:14.29	קָרֵי	קרי	AVqrmsa	-	v	nennt er	-
+73a:14.30	לַהּ	ל	AR/Sp3fs	-	o	sie	-
+73a:14.31	זָבָה	זבה	HNcfsa	-	y	eine Frau mit außerhalb der Regel auftretender Blutung	Die Frage erwägt unterschiedliche Kategorien für Tag und Nacht. Die Antwort versteht על נדתה aus Lev 15,25 zeitlich und bezieht den unmittelbaren Anschluss auf die Nacht.
+73a:15.1	תָּנָא	תני	AVqp3ms	-	v	lehrte	תנא דבי אליהו führt eine Lehre aus dem Lehrhaus Elijas ein. תנא wird hier als Verb gelesen.
+73a:15.2	דְּבֵי	ד/בית	ATr/Ncmsc	-	c	aus dem Lehrhaus	תנא דבי אליהו führt eine Lehre aus dem Lehrhaus Elijas ein. תנא wird hier als Verb gelesen.
+73a:15.3	אֵלִיָּהוּ	אליהו	HNp	-	g	Elijas	-
+73a:15.4	כׇּל	כל	HNcmsc	-	z	jeder	-
+73a:15.5	הַשּׁוֹנֶה	ה/שנה	HTd/Vqrmsa	-	s	der wiederholt studiert	-
+73a:15.6	הֲלָכוֹת	הלכה	HNcfpa	-	o	Rechtslehren	Die Auslegung zu Hab 3,6 spielt mit הֲלִיכוֹת (Wege) und הֲלָכוֹת (Rechtslehren). Das zweite הליכות wiederholt das Verswort vor dem Lesungsvorschlag.
+73a:15.7	בְּכׇל	ב/כל	HR/Ncmsc	-	D	an jedem	-
+73a:15.8	יוֹם	יום	HNcmsa	-	g	Tag	-
+73a:15.9	מוּבְטָח	בטח	HVHsmsa	-	y	ist zugesichert	-
+73a:15.10	לוֹ	ל	HR/Sp3ms	-	i	ihm	-
+73a:15.11	שֶׁהוּא	ש/הוא	HTr/Pp3ms	-	s	dass er	-
+73a:15.12	בֶּן	בן	HNcmsc	-	c	ein Angehöriger	-
+73a:15.13	הָעוֹלָם	ה/עולם	HTd/Ncmsa	-	g	der Welt	-
+73a:15.14	הַבָּא	ה/בוא	HTd/Vqrmsa	-	a	die kommt	-
+73a:15.15	שֶׁנֶּאֱמַר	ש/אמר	HTr/VNp3ms	-	q	wie gesagt ist	-
+73a:15.16	הֲלִיכוֹת	הליכה	HNcfpc	-	c	Wege	Die Auslegung zu Hab 3,6 spielt mit הֲלִיכוֹת (Wege) und הֲלָכוֹת (Rechtslehren). Das zweite הליכות wiederholt das Verswort vor dem Lesungsvorschlag.
+73a:15.17	עוֹלָם	עולם	HNcmsa	-	g	der Welt	-
+73a:15.18	לוֹ״	ל	HR/Sp3ms	-	i	gehören ihm	-
+73a:15.19	אַל	אל	HTn	-	m	nicht	-
+73a:15.20	תִּקְרֵי	קרא	HVqi2ms	-	p	lies	-
+73a:15.21	הֲלִיכוֹת״	הליכה	HNcfpc	-	q	Wege	Die Auslegung zu Hab 3,6 spielt mit הֲלִיכוֹת (Wege) und הֲלָכוֹת (Rechtslehren). Das zweite הליכות wiederholt das Verswort vor dem Lesungsvorschlag.
+73a:15.22	אֶלָּא	אלא	HC	-	k	sondern	-
+73a:15.23	הֲלָכוֹת	הלכה	HNcfpa	-	q	Rechtslehren	Die Auslegung zu Hab 3,6 spielt mit הֲלִיכוֹת (Wege) und הֲלָכוֹת (Rechtslehren). Das zweite הליכות wiederholt das Verswort vor dem Lesungsvorschlag.

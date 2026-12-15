@@ -51,6 +51,7 @@ TEMURAH = tractate(r'Tem(?:urah?)?')
 KERITOT = tractate(r'Ker(?:ith?|itot)?')
 MEILAH = tractate(r'Me[iï]l(?:ah?)?')
 TAMID = tractate(r'Tam(?:id)?')
+NIDDAH = tractate(r'Nidd?(?:ah?)?')
 OTHER = re.compile(r'(?:\b[YyJj]\.|\bTosef\w*\.?|\bTos\.)\s*$')
 
 
@@ -80,7 +81,7 @@ class Lexica:
             SHEVUOT: ('Sheb', 'Scheb', 'Shev'), AVODAH_ZARAH: ('Zar', 'sar', 'Az'), HORAYOT: ('Hor',),
             ZEVACHIM: ('Zeb', 'Seb', 'Zev'), MENACHOT: ('Men',), CHULLIN: ('Chul', 'Ḥul'),
             BEKHOROT: ('Bekh', 'Bech'), ARAKHIN: ('Arakh', 'Arach'), TEMURAH: ('Tem',),
-            KERITOT: ('Ker',), MEILAH: ('Meïl', 'Meil'), TAMID: ('Tam',),
+            KERITOT: ('Ker',), MEILAH: ('Meïl', 'Meil'), TAMID: ('Tam',), NIDDAH: ('Nid',),
             SOTAH: ('Sot',), GITTIN: ('Git',), KIDDUSHIN: ('Kid',),
         }[pattern]
         _, self.heads = lexica()

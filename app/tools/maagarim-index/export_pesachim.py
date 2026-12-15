@@ -1,4 +1,4 @@
-"""Filterable first readings with position-bound evidence for Bavli tractates from Pesachim through Tamid."""
+"""Filterable first readings with position-bound evidence for Bavli tractates from Pesachim through Niddah."""
 import argparse
 from collections import Counter, defaultdict
 from contextlib import closing
@@ -13,10 +13,10 @@ from eruvin_lexica import (Lexica, PESACHIM, SUKKAH, YOMA, BEITZAH, ROSH_HASHANA
                            TAANIT, MEGILLAH, MOED_KATAN, CHAGIGAH, YEVAMOT, KETUBOT, NEDARIM, NAZIR, SOTAH, GITTIN,
                            KIDDUSHIN, BAVA_KAMMA, BAVA_METZIA, BAVA_BATRA, SANHEDRIN,
                            MAKKOT, SHEVUOT, AVODAH_ZARAH, HORAYOT,
-                           ZEVACHIM, MENACHOT, CHULLIN, BEKHOROT, ARAKHIN, TEMURAH, KERITOT, MEILAH, TAMID)
+                           ZEVACHIM, MENACHOT, CHULLIN, BEKHOROT, ARAKHIN, TEMURAH, KERITOT, MEILAH, TAMID, NIDDAH)
 from gemara_pesachim import WITH_PENDING, TITLES, comparison_table
 from export_berakhot_check import context
-from export_gemara import APP, QUERY, descriptions, details
+from export_gemara import QUERY, descriptions, details
 from gemara_comparison import skeleton
 from gemara_evidence import book_slug, clean
 from gemara_eruvin_review import YomaReview
@@ -57,11 +57,12 @@ def export(db, path, title='Pesachim'):
         'Keritot': ('Keritot 2b–28b', KERITOT, 53),
         'Meilah': ('Meila 2a–22a', MEILAH, 41),
         'Tamid': ('Tamid 26a–32b', TAMID, 12),
+        'Niddah': ('Niddah 2a–73a', NIDDAH, 143),
     }[title]
     slug = book_slug(title)
     tid, expected = db.execute("SELECT id,woerter-ausgeschlossen FROM traktat WHERE titel=?", (title,)).fetchone()
     model = Comparison()
-    model.train(APP / 'gemara')
+    model.train(title)
     predictions = {}
     sections = defaultdict(dict)
     for span in segments(db, title):

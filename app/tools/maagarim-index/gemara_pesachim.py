@@ -1,4 +1,4 @@
-"""Shared proposals for Bavli tractates from Pesachim through Tamid. Keep source readings distinct from morphological suggestions."""
+"""Shared proposals for Bavli tractates from Pesachim through Niddah. Keep source readings distinct from morphological suggestions."""
 from collections import defaultdict
 import re
 
@@ -19,7 +19,7 @@ KODASCHIM = {
     'Bekhorot': 'Bechorot', 'Arakhin': 'Arachin', 'Temurah': 'Temura',
     'Keritot': 'Keritot', 'Meilah': 'Meila', 'Tamid': 'Tamid',
 }
-WITH_PENDING = {**NESIKIN, **KODASCHIM}
+WITH_PENDING = {**NESIKIN, **KODASCHIM, 'Niddah': 'Niddah'}
 TITLES = {
     'Pesachim': 'Pessachim', 'Yoma': 'Joma', 'Sukkah': 'Sukka',
     'Beitzah': 'Beitza', 'Rosh Hashanah': 'Rosch Haschana', 'Taanit': 'Taanit',

@@ -6,7 +6,7 @@ from gemara_evidence import APP, book_slug, clean, js_value, table
 from gemara_pesachim import Comparison, Model, WITH_PENDING
 
 
-class NesikinAndKodaschimTests(unittest.TestCase):
+class PendingTractateTests(unittest.TestCase):
     def test_dictionary_abbreviations_keep_parallel_sources_separate(self):
         for pattern, first, second, third in (
             (lex.BAVA_KAMMA, 'B. Kam.', 'B. kam.', 'bBk'),
@@ -26,6 +26,7 @@ class NesikinAndKodaschimTests(unittest.TestCase):
             (lex.KERITOT, 'Ker.', 'Kerith.', 'bKerith'),
             (lex.MEILAH, 'Meïl.', 'Meïla', 'bMeila'),
             (lex.TAMID, 'Tam.', 'Tamid', 'bTamid'),
+            (lex.NIDDAH, 'Nidd.', 'Nid.', 'bNidda'),
         ):
             with self.subTest(first=first):
                 text = f'{first} 2ᵃ. {second} 3ᵇ. {third} 4a. Y. {first} 5b. Tosef. {second} 6a.'

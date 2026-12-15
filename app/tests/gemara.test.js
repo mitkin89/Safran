@@ -554,6 +554,7 @@ for(const [title,slug,pageCount,words,singles,alternatives,pendingCount=0] of [
   ['Keritot','keritot',53,23739,86,2554,452],
   ['Meilah','meilah',41,6287,72,761,135],
   ['Tamid','tamid',12,2496,141,282,96],
+  ['Niddah','niddah',143,47077,332,5533,1063],
 ]){
   test(title+' cards match the individual readings and leave citation positions empty',()=>{
     script('bavli-maagarim/'+slug+'.js');
@@ -865,4 +866,21 @@ test('Kodaschim preserves the different suffixes in Keritot and the page boundar
   assert.equal(tamid('[53,17]',3,'אִישׁ'),undefined);
   assert.match(tamid('[54,1]',11,'מַתְנִיתָא').note,/Middot/);
   assert.equal(tamid('[61,10]',8,'דְּשַׁיִשׁ').gloss,'aus Marmor');
+});
+
+test('Niddah keeps the discussion around Mishnah citations and distinguishes the closing wordplay',()=>{
+  script('bavli-maagarim/niddah.js');
+  script('bavli-context/niddah.js');
+  script('gemara/niddah.js');
+  const first=(addr,n,w)=>at(addr,n-1,w,window.BAVLI_BOOKS.Niddah).analyses.find(a=>a.gemara);
+  assert.match(first('[3,1]',4,'דִּתְנַן').note,/Mikwaot/);
+  assert.equal(first('[3,1]',5,'מִקְוֶה'),undefined);
+  assert.equal(first('[3,4]',19,'חָסַר').morph,'HVqp3ms');
+  assert.equal(first('[3,4]',21,'חָסֵר').morph,'HAamsa');
+  assert.equal(first('[101,6]',20,'שֶׁבֶת').gloss,'Dill');
+  assert.equal(first('[143,9]',3,'תְּלוּיִין'),undefined);
+  assert.match(first('[143,9]',4,'מַאי').note,/10,8/);
+  assert.equal(first('[144,14]',16,'הֲלִיכוֹת').lemma,'הליכה');
+  assert.equal(first('[144,14]',23,'הֲלָכוֹת').lemma,'הלכה');
+  assert.equal(first('[144,14]',23,'הֲלִיכוֹת'),undefined);
 });

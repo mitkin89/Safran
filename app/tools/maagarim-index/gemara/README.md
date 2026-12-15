@@ -2,6 +2,10 @@
 
 Die Daten ergänzen Safrans Wortkarten der 37 Bavli-Traktate. Die separate Mischna-Ausgabe und die älteren Zuordnungen bleiben unverändert. Die neuen Datensätze betreffen ausschließlich die nach der Abschnitts- und Zitatprüfung verbliebenen Wortstellen.
 
+## Gesamtstand nach Niddah
+
+Die 37 Traktate enthalten nach der Abgrenzung der Gemara 1.687.493 Wortstellen. Gezählt wird pro Position die erste Lesart aus `app/gemara`. An 1.666.234 Stellen sind Grundform, morphologischer Code, Glosse und Funktion belegt. Bei 14.089 Stellen fehlen Angaben, davon bei 484 eine vollständige Formanalyse und bei den übrigen 13.605 eine Glosse oder Funktion. 7.170 Stellen haben keine Lesart. An 173.652 Positionen sind Alternativen hinterlegt. Die Feldbelegung umfasst maschinelle Vorschläge. Sie gibt keine Auskunft über die sprachliche Richtigkeit oder den Umfang menschlicher Prüfung.
+
 ## Reproduktion
 
 Vom Repository aus mit Python 3.11 oder neuer und Node.js ausführen. Für die Excel-Ausgabe wird xlsxwriter benötigt. Der Quellordner enthält die 37 hebräischen Sefaria-Dateien der Ausgabe merged, jeweils unter dem Traktatnamen mit Endung .json. Die SHA-256-Prüfsumme der Textfassung muss mit dem jeweiligen Maʾagarim-Index übereinstimmen. Zusätzlich werden alle 39 in Safran enthaltenen Westminster-Dateien benötigt. Für die Datenbank einen neuen Dateinamen wählen.
@@ -132,7 +136,9 @@ In `Schabbat-2a-157b.xlsx` führt das Blatt „Blätter“ zur jeweils ersten Wo
 python app/tools/maagarim-index/compare_gemara.py Gemara.sqlite Schabbat-Vergleich.zip
 ```
 
-Der Vergleich verwendet derzeit nur die Wortkarten von Niddah unter `app/gemara`. Berakhot und die bearbeiteten Bavli-Traktate von Schabbat bis Tamid bleiben ausgeschlossen. Bei mehreren unterschiedlichen vollständigen Analysen derselben Stelle wird kein Trainingsbeispiel übernommen. Für die Vorhersage auf Schabbat verwendet das Verfahren nur die vokalisierten Wörter und die Grenzen der erhaltenen Wortfolgen. Es bewertet zuerst identische Wortformen oder ersatzweise Vokal- und Randmuster. Der Viterbi-Algorithmus berücksichtigt die Abfolge von Sprache und Wortart. Die erste Zuordnung wird erst danach zum Abgleich herangezogen. Die zugrunde liegenden Quellen überschneiden sich. Das Ergebnis ist keine unabhängige philologische Zweitlesung.
+Mit Niddah ist der letzte zuvor unbearbeitete Traktat in die Wortkarten aufgenommen worden. Für den zweiten Durchlauf bliebe beim bisherigen Ausschluss aller bearbeiteten Traktate kein Trainingsmaterial übrig. Der Vergleich verwendet daher die einzelnen KI-Lesungen aus den `*-passages.tsv` der jeweils 35 anderen Traktate von Schabbat bis Niddah. Der Zieltraktat, Berakhot mit seinem eigenen Prüfverfahren und alle generierten Kartenvorschläge bleiben ausgeschlossen. Nur unmittelbar benachbarte Wortpositionen desselben Segments bilden Übergänge. Bei einem neuen Export können Vergleichswerte von früheren Exporten abweichen. Die nachfolgenden historischen Vergleichszahlen beziehen sich auf die damals verfügbare Datenbasis.
+
+Für die Vorhersage auf Schabbat verwendet das Verfahren nur die vokalisierten Wörter und die Grenzen der erhaltenen Wortfolgen. Es bewertet zuerst identische Wortformen oder ersatzweise Vokal- und Randmuster. Der Viterbi-Algorithmus berücksichtigt die Abfolge von Sprache und Wortart. Die erste Zuordnung wird erst danach zum Abgleich herangezogen. Die zugrunde liegenden Quellen überschneiden sich. Das Ergebnis ist keine unabhängige philologische Zweitlesung.
 
 Die CSV im ZIP enthält den Vergleich je Stelle. Im damaligen Vergleich mit 34 Traktaten vor der Pessachim-Erweiterung stimmen nach den Korrekturen 72.264 Codes überein, 18.947 weichen bei Sprache oder Wortart ab, 14.439 bei anderen Merkmalen. An 160 Stellen hat der Vergleich keinen Vorschlag, darunter zahlreiche Kürzel. Ein Vergleichslemma erscheint nur bei eindeutigem Befund für dieselbe vokalisierte Form und den ausgewählten Code. Ein abweichender Code zeigt Prüfbedarf an. Der Vergleich ändert keine Wortkarten.
 
@@ -180,7 +186,7 @@ Der Einzelaufbau verwendet die 37 Quelldateien und schreibt nur die Wortkarten v
 - `eruvin-glosses.tsv` liefert deutsche Vorschläge zu 2.305 punktierten Formen mit 3.558 fehlenden Glossen. Eine Zeile gilt nur bei leerer erster Glosse. Ein Strich bei Lemma und Code behält die bisherige Analyse bei. `eruvin-plurals.tsv` korrigiert sechs wiederkehrende Formen mit Singularübersetzung oder fehlender Präposition. Beide Dateien prüfen die erwartete Häufigkeit. Ein Formvorschlag erhält dadurch keinen Einzelprüfstatus.
 - Eine Einzelentscheidung hat Vorrang. `eruvin-revisions.tsv` bindet sie an Blatt, Segment, Wortnummer und Wortform. Auf 53b steht חמר vor למירכב für einen Esel, vor למישתי für Wein. Bei עלת weicht die Punktierung vom Wörterbucheintrag ab. Die Wortkarte nennt die Begründung und gegebenenfalls die andere Lesart.
 - Die Spalten AE bis AG des Eruvin-Exports unterscheiden in den lokalen Wörterbüchern von Jastrow, Levy und Krauss die Übereinstimmung mit einem punktierten Stichwort, eine Blattangabe beim gleich geschriebenen Lemma und eine Folge von drei unpunktiert übereinstimmenden Wörtern im Umfeld der Blattangabe. Diese Suchhinweise sind weder eine unabhängige Bestätigung der Grammatik noch eine vollständige Erfassung der Zitate. Sie zählen separat.
-- Der zweite Algorithmus im Export vergleicht aktuell nur mit Niddah. Eingaben sind die punktierten Wörter und die Lücken im Segment. Die Ergebnisse ändern keine Wortkarte und sind keine unabhängige fachliche Prüfung.
+- Der zweite Algorithmus im Export lässt die Einzellesungen aus Eruvin aus. Eingaben sind die punktierten Wörter und die Lücken im Segment. Die Ergebnisse ändern keine Wortkarte und sind keine unabhängige fachliche Prüfung.
 - In 11b, Segment 13, ist שדינהו in Wort 19 ein Imperativ und in Wort 22 eine erzählende Verbform. Bei בשני regiert das Zahlwort in 8b, Segment 16, die beiden Wände. In 51b, Segment 8, ist von den Jahren der Hungersnot die Rede. In 105a, Segment 10, bezieht sich das Suffix in קושרה und עונבה auf die Saite.
 
 ### Einzelprüfung der 8.691 priorisierten Wortstellen
@@ -242,7 +248,7 @@ Die 76.846 verbleibenden Stellen auf 240 Blattseiten haben je eine erste Analyse
 - Für die übrigen 76.480 Stellen gibt es Vorschläge. Die Vergleichsgrundlage bilden Berakhot, die adressierten Lesungen aus Eruvin 2a–5b und gemeinsame Schabbat-Regeln. Eine Lücke unterbricht den Kontext. `pesachim-forms.tsv` enthält 1.816 Formen mit Lemma und Code sowie 2.749 reine Glossen. Ein Strich bei Lemma und Code ergänzt nur eine fehlende Glosse. Bibelvergleiche, spezifische Kontextregeln und Einzellesungen haben Vorrang vor regulären Formvorschlägen.
 - 7.235 Stellen mit `pesachim-tentative` und 4.227 mit `pesachim-extra` sind besonders prüfbedürftig. An 201 Stellen ist die Satzfunktion ausdrücklich unsicher. Das betrifft auch einzelne Bestandteile der Beschwörung auf 110a–b. Die Gruppen können sich überschneiden.
 - `pesachim_abgleich` speichert die Eingangslesarten und den Abgleich am Ort. Die gemeinsamen Formentabellen zu Sokoloff und Bar-Asher Siegal sowie die Paradigmen ergeben 12.479 Treffer. 22.876 Grundformen sind am Ort mit Maʾagarim vergleichbar. Die Gruppen überschneiden sich. 41.536 Stellen haben in beiden Vergleichen keinen Treffer. Es wurden die lokalen Tabellen ausgewertet. Eine erneute Durchsicht der Bücher steht aus.
-- Im Prüfexport verlinkt das Blatt „Blätter“ die erste Wortstelle jeder Seite. Die Worttabelle zeigt die erste Lesart und den Kontext. Jastrow, Levy und Krauss liefern getrennte Suchhinweise. Der zweite Algorithmus vergleicht bei einem neuen Export nur mit Niddah. Um Rückschlüsse aus den eigenen Vorschlägen zu vermeiden, bleibt Pessachim auch bei neuen Vergleichsläufen zu Schabbat und Eruvin aus dem Trainingsbestand ausgeschlossen.
+- Im Prüfexport verlinkt das Blatt „Blätter“ die erste Wortstelle jeder Seite. Die Worttabelle zeigt die erste Lesart und den Kontext. Jastrow, Levy und Krauss liefern getrennte Suchhinweise. Für den Zweitvergleich zu Pessachim bleiben die Einzellesungen aus Pessachim ausgeschlossen.
 
 ## Joma 2a–88a
 
@@ -298,7 +304,7 @@ Alle 29.386 erfassten Wortstellen auf 110 Blattseiten haben eine Grundform, eine
 - `sukkah-passages.tsv` enthält 724 KI-Einzellesungen mit Blatt, Segment, Wortnummer und genauer Wortform. Das umfasst sämtliche 225 verbliebenen Stellen auf 2a und 256 auf 56b sowie 243 ausgewählte Stellen auf 54 weiteren Blattseiten. Auf 2b bezeichnet לַסְּכָךְ das Dach, bis zu dem die Wände reichen. Auf 12a ist לְסַכֵּךְ ein Infinitiv. Auf 46a, Segment 6, ergeben die Positionen 19–21 zusammen דממשמשי. Die Karten erklären die Teilung. Die Analyse des Gesamtworts bleibt vorläufig.
 - Für die übrigen 28.662 Positionen gibt es Vorschläge. Die Datei `sukkah-forms.tsv` enthält 655 Formen mit Lemma und Code sowie 1.261 reine Glossen. Zu den Vergleichsgrundlagen gehören die früheren Formlisten zu Schabbat, Eruvin, Pessachim und Joma. Nur `sukkah-terminal` bezeichnet eine Einzelentscheidung am Beleg. Besonders prüfbedürftig sind 3.291 Stellen mit `sukkah-tentative` und 1.026 mit `sukkah-extra`. Bei 83 Stellen ist die Satzfunktion ausdrücklich unsicher.
 - `sukkah_abgleich` hält Eingangslesarten und Vergleichsergebnisse fest. Die lokalen Tabellen zu Bar-Asher Siegal und Sokoloff sowie die Paradigmen liefern an 4.831 Stellen einen Treffer. Bei 7.853 Stellen liegt eine vergleichbare Grundform am Ort in Maʾagarim vor. Die Gruppen überschneiden sich. 16.723 Stellen bleiben ohne Treffer in beiden Vergleichen. Die Bücher wurden nicht erneut durchgesehen.
-- Die Excel-Datei enthält die erste Lesart, den Kontext und separate Suchhinweise auf Jastrow, Levy und Krauss. Der zweite Algorithmus lässt Sukka wie die anderen bearbeiteten Traktate beim Training aus. Übereinstimmungen sind keine unabhängige fachliche Bestätigung.
+- Die Excel-Datei enthält die erste Lesart, den Kontext und separate Suchhinweise auf Jastrow, Levy und Krauss. Der zweite Algorithmus lässt die Einzellesungen aus Sukka beim Training aus. Übereinstimmungen sind keine unabhängige fachliche Bestätigung.
 
 ## Beitza bis Chagiga
 
@@ -319,7 +325,7 @@ Für jede erfasste Position liegen Grundform, Morphologie, deutsche Kurzglosse u
 - Die 467 Einträge in `*-passages.tsv` sind an Blatt, Segment, Wortnummer und genaue Wortform gebunden. Nur diese tragen die Kennzeichnung `-terminal`. In Moed Katan 2a, Segment 12, bezeichnet משקין das Bewässern, in 27a, Segment 23, das Ausschenken im Trauerhaus. In Taanit 23a, Segment 16, gehören die Wortpositionen 44–46 zu לחמרתיה. Die Karten erklären die Teilung.
 - Die übrigen 134.284 Einträge sind Vorschläge. Die Formenlisten enthalten 7.188 Einträge mit Grundform und Code und 3.691 ergänzende Glossen. Als Vergleich dienen auch frühere Bavli-Wortkarten, punktierte und orthographisch vereinheitlichte Formen, mögliche Präfixabtrennungen, Safrans Kurzglossen nach Levy und Jastrow sowie für Hebräisch die unten genannten Bibelvergleiche. Eine übernommene Glosse kann im Satz eine andere Bedeutung haben. 10.819 Analysen haben den Status `-tentative`, 10.415 den Status `-extra`. Die Satzfunktion ist an 370 Stellen ausdrücklich unsicher.
 - Die Tabellen `*_abgleich` bewahren die Eingangslesarten. Mehrteilige Namen verwenden Unterstriche, etwa `rosh_hashanah_abgleich`. Die lokalen Formtabellen und Paradigmen liefern an 19.587 Positionen einen Treffer, die Grundformen in Maʾagarim sind an 43.441 Positionen vergleichbar. Die Gruppen überschneiden sich. An 71.827 Positionen fehlt beides. Die Grammatiken wurden für diesen Durchgang nicht neu durchgesehen.
-- Im Excel-Export stehen die erste Lesart, der Kontext und getrennte Suchhinweise auf Jastrow, Levy und Krauss. Beim Export bis Chagiga trainierte der algorithmische Zweitvergleich auf 25 anderen Traktaten. Mit Jevamot blieben 24, mit Ketubot 23, mit Nedarim 22, mit Nazir 21, mit Sota 20, mit Gittin 19 und mit Kidduschin 18. Nach Nesikin blieben zehn, nach Kodaschim nur noch Niddah. Die sechs neuen Traktate sind dabei auch unter ihren mehrteiligen Dateinamen ausgeschlossen.
+- Im Excel-Export stehen die erste Lesart, der Kontext und getrennte Suchhinweise auf Jastrow, Levy und Krauss. Beim Export bis Chagiga trainierte der algorithmische Zweitvergleich auf 25 anderen Traktaten. Mit Jevamot blieben 24, mit Ketubot 23, mit Nedarim 22, mit Nazir 21, mit Sota 20, mit Gittin 19 und mit Kidduschin 18. Nach Nesikin blieben zehn, nach Kodaschim nur noch Niddah. Seit der Bearbeitung von Niddah gilt das oben beschriebene Verfahren mit Einzellesungen.
 
 ```sh
 python app/tools/maagarim-index/build_gemara.py --moed-katan CACHE_DIR Moed-Katan.sqlite
@@ -425,7 +431,7 @@ Die Sefaria-Ausgabe von Kiddushin enthält 59.854 Wortpositionen. Nach der allge
 - Die Karten erläutern auch getrennte Wortteile und Klammerzusätze. Auf 30b, Segment 10, steht das ergänzte Nun in ו[נ]לבשיה auf einer eigenen Position. Auf 81b, Segment 11, hat die Vorlage מכל[י] ליה, daneben ist מכלי להו belegt. Die Codes für einzelne Fragmente sind behelfsmäßig.
 - 54.541 Positionen sind maschinelle Vorschläge. Eine menschliche Prüfung steht aus. 3.876 Analysen sind als unsicher (`-tentative`) und 5.932 als vorläufige Formanalyse (`-extra`) markiert. 245 Satzfunktionen sind ausdrücklich unsicher. Bei 6.297 Stellen zeigt die Wortkarte weitere Lesarten. Die Gruppen überschneiden sich.
 - `kiddushin-forms.tsv` enthält 2.784 Vorschläge mit Grundform und Code und 921 ergänzende Glossen. Grundlage sind frühere Bavli-Karten, Schreibvarianten, Präfixvergleiche, Kurzglossen nach Levy und Jastrow sowie die unten genannten Bibelvergleiche für hebräische Formen. Bei 72 punktierten Formen bevorzugt `usage=term` eine Fachbedeutung, etwa „Verlobung“ für קידושין. Einzelentscheidungen und Versbelege haben Vorrang.
-- `kiddushin_abgleich` bewahrt die Eingangslesarten. Lokale Formtabellen oder Paradigmen liefern an 9.648 Stellen einen Treffer. Bei 17.594 Stellen ist die Grundform mit Maʾagarim vergleichbar. Die Gruppen überschneiden sich. An 28.384 Stellen fehlt beides. Die Grammatiken wurden für diesen Durchgang nicht neu durchgesehen. Der zweite Algorithmus im Excel-Export vergleicht bei einem neuen Export nur mit Niddah. Die Wörterbuchhinweise werden getrennt ausgewiesen.
+- `kiddushin_abgleich` bewahrt die Eingangslesarten. Lokale Formtabellen oder Paradigmen liefern an 9.648 Stellen einen Treffer. Bei 17.594 Stellen ist die Grundform mit Maʾagarim vergleichbar. Die Gruppen überschneiden sich. An 28.384 Stellen fehlt beides. Die Grammatiken wurden für diesen Durchgang nicht neu durchgesehen. Der zweite Algorithmus lässt die Einzellesungen aus Kidduschin beim Training aus. Die Wörterbuchhinweise werden getrennt ausgewiesen.
 
 ```sh
 python app/tools/maagarim-index/build_gemara.py --kiddushin CACHE_DIR Kiddushin.sqlite
@@ -453,7 +459,7 @@ Die acht Bavli-Traktate umfassen 479.505 Wortpositionen in der verwendeten Sefar
 - Bava Batra 158a enthält nur Mischna. In Schewuot reicht das Zitat aus Makkot von 2b bis einschließlich 3a, Segment 1. Die zusätzlichen Zitatlisten beruhen überwiegend auf dem Abgleich satzinitialer Wiederaufnahmen mit der vorangehenden Mischna und ergänzenden Einzelentscheidungen. Die Abgrenzung ist vorläufig. Kurze Übereinstimmungen können zufällig sein, freie und abschnittsübergreifende Zitate unerkannt bleiben.
 - Die Formenlisten enthalten 19.369 Vorschläge mit Grundform und Code, darunter 337 mit `usage=term`, sowie 3.505 ergänzende Glossen. Grundlage sind frühere Bavli-Karten, Vokal- und Schreibvarianten, Präfixvergleiche, Kurzglossen nach Levy und Jastrow sowie hebräische Bibelvergleiche. Gleiche Wortformen können im Satz eine andere Bedeutung oder Funktion haben. 50.734 Stellen enthalten weitere Lesarten.
 - Die Listen `*-pending.tsv` binden offene Fälle an Blatt, Segment, Wortnummer und normalisierte punktierte Form. `partial` bedeutet, dass ein Teil der Angaben fehlt, vor allem die Glosse. Bei `open` liegt keine Gemara-Lesart vor. Die Position bleibt in der Wortkarte und im Prüfexport erhalten. Der Aufbau meldet neue Lücken, veraltete Einträge und Abweichungen. Bei der Nacharbeit den Eintrag erst zusammen mit der passenden Analyse entfernen.
-- Die Tabellen `*_abgleich` bewahren die Eingangslesarten. An 78.315 Positionen liefern lokale Formtabellen oder Paradigmen einen Treffer, an 139.175 ist die Grundform mit Maʾagarim vergleichbar. Die Gruppen überschneiden sich. An 227.022 Positionen fehlt beides. Die Grammatiken wurden für diesen Durchgang nicht neu durchgesehen. Für den damaligen Excel-Export verwendete der zweite Algorithmus zehn andere Traktate. Bei einer erneuten Ausführung bleibt Niddah. Hinweise aus Jastrow, Levy und Krauss bleiben getrennt.
+- Die Tabellen `*_abgleich` bewahren die Eingangslesarten. An 78.315 Positionen liefern lokale Formtabellen oder Paradigmen einen Treffer, an 139.175 ist die Grundform mit Maʾagarim vergleichbar. Die Gruppen überschneiden sich. An 227.022 Positionen fehlt beides. Die Grammatiken wurden für diesen Durchgang nicht neu durchgesehen. Für den damaligen Excel-Export verwendete der zweite Algorithmus zehn andere Traktate. Hinweise aus Jastrow, Levy und Krauss bleiben getrennt.
 
 Die Optionen lauten `--bava-kamma`, `--bava-metzia`, `--bava-batra`, `--sanhedrin`, `--makkot`, `--shevuot`, `--avodah-zarah` und `--horayot`. Beispiel für Bava Kamma
 
@@ -484,13 +490,37 @@ Die neun Bavli-Traktate umfassen 363.926 Wortpositionen in der verwendeten Sefar
 - Sewachim 71a und 112b sowie Tamid 30b und 31a enthalten nur Mischna. Die `*-quotes.tsv` beruhen auf dem Abgleich von Segmentanfängen mit der vorausgehenden Mischna und ergänzenden Entscheidungen am Text. In Tamid reicht das Zitat aus Middot 1,2 bis einschließlich 28a,1. Die Abgrenzung ist vorläufig. Kurze Übereinstimmungen können zufällig sein und freie Zitate unerkannt bleiben.
 - Die Formenlisten enthalten 13.005 Vorschläge mit Grundform und Code, darunter 622 mit `usage=term`, sowie 2.136 ergänzende Glossen. Grundlage sind frühere Bavli-Karten, Vokal- und Schreibvarianten, Präfixvergleiche, Kurzglossen nach Levy und Jastrow sowie hebräische Bibelvergleiche. Der Fachwortschatz bevorzugt bei מנחה die Bedeutung „Speiseopfer“. Auch punktgleiche Formen können im Satz eine andere Bedeutung haben. An 36.766 Stellen sind weitere Lesarten erfasst.
 - Die `*-pending.tsv` unterscheiden fehlende Analysen (`open`) und unvollständige Vorschläge (`partial`). Wortlaut und Adresse werden beim Aufbau gegen die Quelle geprüft. Ein aufgelöster Eintrag muss zusammen mit der neuen Analyse aus der Liste entfernt werden. Die Tabellen `*_abgleich` bewahren die Eingangslesarten.
-- An 53.500 Positionen findet sich ein Treffer in lokalen Formtabellen oder Paradigmen, an 112.161 eine vergleichbare Grundform in Maʾagarim. Die Gruppen überschneiden sich. An 163.466 Positionen fehlt beides. Die Grammatiken wurden für diesen Durchgang nicht neu durchgesehen. Der zweite Algorithmus im Excel-Export kann nur noch auf Niddah trainieren. Seine Aussagekraft ist entsprechend begrenzt. Jastrow, Levy und Krauss liefern getrennte Suchhinweise.
+- An 53.500 Positionen findet sich ein Treffer in lokalen Formtabellen oder Paradigmen, an 112.161 eine vergleichbare Grundform in Maʾagarim. Die Gruppen überschneiden sich. An 163.466 Positionen fehlt beides. Die Grammatiken wurden für diesen Durchgang nicht neu durchgesehen. Der damalige Excel-Export nutzte für den zweiten Algorithmus nur noch Niddah. Jastrow, Levy und Krauss liefern getrennte Suchhinweise.
 
 Die Optionen lauten `--zevachim`, `--menachot`, `--chullin`, `--bekhorot`, `--arakhin`, `--temurah`, `--keritot`, `--meilah` und `--tamid`. So lässt sich Tamid erzeugen und exportieren.
 
 ```sh
 python app/tools/maagarim-index/build_gemara.py --tamid CACHE_DIR Tamid.sqlite
 python app/tools/maagarim-index/export_pesachim.py --tamid Tamid.sqlite Tamid-Pruefung.xlsx
+```
+
+## Toharot · Niddah 2a–73a
+
+Niddah ist der einzige Traktat dieses Seders mit Gemara im Bavli. Die verwendete Sefaria-Ausgabe enthält 51.636 Wortpositionen. Die allgemeine Abgrenzung lässt 48.047 übrig. Weitere 970 stehen in `niddah-quotes.tsv`. Die vier Gruppen in der Tabelle schließen sich gegenseitig aus.
+
+| Prüfstand auf 143 Blattseiten | Wortstellen |
+| --- | ---: |
+| KI-Einzellesungen im Satz | 332 |
+| Maschinelle Vorschläge mit allen Feldern | 45.682 |
+| Unvollständige Vorschläge | 687 |
+| Ohne Analyse | 376 |
+| Gesamt | 47.077 |
+
+- `niddah-passages.tsv` erfasst den ersten Diskussionsabschnitt aller zehn Kapitel auf 2a, 13a, 21a, 31b, 40a, 48a, 54b, 57b, 59b und 64b, die Fortsetzung auf 2b, weitere Einzelstellen auf 51b und 72b sowie die beiden letzten Segmente auf 73a. Die menschliche Prüfung steht aus.
+- Auf 2b,5 bezeichnet חָסַר die Veränderung des Wasserstands und חָסֵר den gegenwärtigen Mangel. Auf 51b,7 geht es bei שֶׁבֶת um Dill. Auf 73a,15 bleiben die Lesung הֲלִיכוֹת in Hab 3,6 und der Auslegungsvorschlag הֲלָכוֹת getrennt.
+- Die Zitatliste verbindet den Abgleich von Segmentanfängen mit Entscheidungen am Text. Auf 2b,2 folgt nach דתנן ein Zitat aus Mikwaot 2,2. Der Text aus Niddah 10,8 auf 72b,9 setzt sich bis 72b,10 Wort 3 fort. Mit מאי לאו beginnt die Rückfrage. Zitatgrenzen sind vorläufig, besonders bei verkürzten oder abweichend überlieferten Fassungen.
+- `niddah-forms.tsv` enthält 1.902 Formvorschläge einschließlich 119 Einträgen mit `usage=term` sowie 284 ergänzende Glossen. Grundlage sind frühere Bavli-Karten, Vokal- und Schreibvarianten, Präfixvergleiche, Kurzglossen nach Levy und Jastrow sowie hebräische Bibelvergleiche. Gleiche Wortformen können im Satz andere Bedeutungen haben. 5.533 Stellen haben weitere Lesarten.
+- `niddah-pending.tsv` bindet `partial` und `open` an die ursprünglichen Adressen und punktierten Wörter. `niddah_abgleich` bewahrt die Eingangslesarten. An 7.362 Positionen liefern lokale Formtabellen oder Paradigmen einen Treffer, an 14.382 ist die Grundform mit Maʾagarim vergleichbar. Die Gruppen überschneiden sich. An 25.369 Stellen fehlt beides. Die Grammatiken wurden für diesen Durchgang nicht neu durchgesehen.
+- Der Zweitvergleich für Niddah verwendet 10.395 Einzellesungen aus den anderen 35 Traktaten mit Passagenlisten. Bei 22.685 Positionen stimmen Grundform und Code überein. Das ist ein maschineller Vergleich mit teilweise gemeinsamen Quellen.
+
+```sh
+python app/tools/maagarim-index/build_gemara.py --niddah CACHE_DIR Niddah.sqlite
+python app/tools/maagarim-index/export_pesachim.py --niddah Niddah.sqlite Niddah-Pruefung.xlsx
 ```
 
 ## Abgrenzung
