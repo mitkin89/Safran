@@ -4036,7 +4036,7 @@ window.YERUSHALMI_CONTEXT["Jerusalem Talmud Demai"] = {
     ["הָ","היה","Hebr. · Qal, Perfekt 3. Pl.","sie waren","Nachprüfen","Im Lesetext getrennt. Teil 1 von 2. Die Analyse gilt für die Folge היו.",""],
     ["יוּ","היה","Hebr. · Qal, Perfekt 3. Pl.","sie waren","Nachprüfen","Im Lesetext getrennt. Teil 2 von 2. Die Analyse gilt für die Folge היו.",""],
     ["בֵין","בין","Hebr. · Präposition","zwischen","Formvergleich","","Tosefta Wien · Berakhot 2:5 #18"],
-    ["תְּנַאי","תנאי","Aram. · Titel oder Name · Lesung offen","Tannai","Nachprüfen","Mehrdeutige Form oder unsichere Lesung.",""],
+    ["תְּנַאי","תנאי","Hebr. · Substantiv m. Sg.","Bedingung","Kontextvorschlag","",""],
     ["רוּבָּה","רב","Aram. · Substantiv","Mehrheit","Nachprüfen","Seltene Form. Lesung und grammatische Zuordnung prüfen.",""],
     ["בְּשׁוּבְתָא","שבת","Präposition ב + Aram. · Substantiv f. Sg. determiniert","der Sabbat","Nachprüfen","Präfix und Restform getrennt verglichen.",""],
     ["לְמַעַן","מען","Hebr. · Präposition","Zweck","Formvergleich","","OSHB · Vergleich Deuteronomy 14,23"],

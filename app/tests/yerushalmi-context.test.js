@@ -457,3 +457,35 @@ test('Textual variants retain both the original tokens and a qualified reading',
   assert.match(variant.analyses[0].description, /Lesungsvorschlag/);
   assert.match(variant.analyses[0].note, /Guggenheimer.*Anm. 129.*15,4,4/);
 });
+
+test('Jerusalem Talmud resolves homographs at the individual word position', () => {
+  for (const [name, ch, hal, sec, pos, word, gloss, grammar] of [
+    ['Kilayim', 5, 2, 3, 19, 'דַמְיָיא', 'gleicht, ist vergleichbar', /Partizip/],
+    ['Orlah', 2, 1, 5, 11, 'דְּמַייא', 'Demai', /Hebr.*Substantiv/],
+    ['Bava Metzia', 2, 5, 5, 12, 'דְמַיָיא', 'des Wassers', /Substantiv Pl/],
+    ['Kilayim', 9, 2, 4, 6, 'מָנוֹי', 'seine Kleider', /Suffix/],
+    ['Bava Kamma', 9, 5, 3, 21, 'מָנוֹי', 'Minen', /Geldeinheit/],
+    ['Nazir', 5, 3, 4, 177, 'יָבוּן', 'sie gaben', /Perfekt/],
+    ['Gittin', 6, 5, 5, 6, 'יָבוּן', 'sie sollen geben', /Imperfekt/],
+    ['Gittin', 4, 6, 3, 33, 'עַבְדֵּיהּ', 'seine Sklaven', /Substantiv.*Pl/],
+    ['Kiddushin', 3, 12, 7, 200, 'עַבְדֵּיהּ', 'er erklärte ihn', /Peʿal.*Suffix/]
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name];
+    const reading = at(sec, pos, word, edition, ch, hal).analyses[0];
+    assert.equal(reading.gloss, gloss, name);
+    assert.match(reading.description, grammar);
+  }
+});
+
+test('An attested Yerushalmi passage can still have unresolved morphology', () => {
+  const batra = window.YERUSHALMI_BOOKS['Jerusalem Talmud Bava Batra'];
+  const card = at(3, 42, 'מַפְקָה', batra, 9, 3);
+  assert.equal(card.status, 'partial');
+  assert.match(card.analyses[0].description, /Flexion offen/);
+  assert.match(card.analyses[0].note, /Sokoloff S. 205.*Satzbeleg/);
+
+  const sheni = window.YERUSHALMI_BOOKS['Jerusalem Talmud Maaser Sheni'];
+  const fragment = at(8, 20, 'נו', sheni, 2, 2);
+  assert.equal(fragment.status, 'partial');
+  assert.equal(fragment.analyses[0].gloss, 'Bedeutung offen');
+});

@@ -320,7 +320,7 @@ Die Wortkarten ergänzen die Angaben von Maʾagarim um eigene, maschinell und mi
 | Horajot 1–3 | 102 | 9.228 | `yerushalmi-context/horayot.js` |
 | Nidda 1–4 | 79 | 6.683 | `yerushalmi-context/niddah.js` |
 
-Alle 39 Traktate zusammen umfassen 700.114 Wortpositionen in den Diskussionen. Davon sind 596.349 mit Maʾagarim verknüpft. 108.224 Positionen sind zur Nachprüfung markiert, darunter 13.849 mit ausdrücklich offenen Angaben zur Grammatik oder Bedeutung. Die technische Zuordnung ist für jedes Wort überprüfbar. Die sprachlichen Vorschläge sind nur teilweise von Hand geprüft.
+Alle 39 Traktate zusammen umfassen 700.114 Wortpositionen in den Diskussionen. Davon sind 596.349 mit Maʾagarim verknüpft. 107.319 Positionen sind zur Nachprüfung markiert, darunter 12.830 mit ausdrücklich offenen Angaben zur Grammatik oder Bedeutung. Die technische Zuordnung ist für jedes Wort überprüfbar. Die sprachlichen Vorschläge sind nur teilweise von Hand geprüft.
 
 #### Kontextprüfung von תני, דתני, ותני und בעי
 
@@ -332,21 +332,31 @@ Bei תני ist die Funktion im Satz oft klarer als die Flexion. Sokoloff führt 
 
 Zwei Lesungsvorschläge folgen Heinrich W. Guggenheimer, *The Jerusalem Talmud*. In [Eruwin 3,2,3, Anm. 81](https://www.sefaria.org/Jerusalem_Talmud_Eruvin.3.2.3?lang=bi) beziehen sich beide Teile von (בקר)תני auf einen Dorfbewohner. In [Jewamot 10,5,3, Anm. 129](https://www.sefaria.org/Jerusalem_Talmud_Yevamot.10.5.3?lang=bi) erklärt er לית תני nach [Jewamot 15,4,4](https://www.sefaria.org/Jerusalem_Talmud_Yevamot.15.4.4?lang=bi) als „Du bist es nicht“. Wortlaut und Wortpositionen im Lesetext bleiben unverändert.
 
+#### Kontextprüfung der 100 häufigsten offenen Schreibungen
+
+Nach dem Durchgang zu תני, דתני, ותני und בעי waren 13.805 Positionen ausdrücklich offen. Die frühere Zählung erfasste zusätzlich 44 Stellen mit Wortbestandteilen wie „offen“ in „hoffentlich“. Für die Rangfolge wurden nur Vorkommen des eigenständigen Wortes „offen“ in Grammatik oder Kurzbedeutung berücksichtigt. Die Gruppierung folgt den hebräischen Buchstaben ohne Punktierung. Bei gleicher Häufigkeit entscheidet die erste offene Stelle in der Reihenfolge der obigen Tabelle.
+
+Die 100 Schreibungen betreffen 985 zuvor offene Positionen in 39 Traktaten. Die Zuordnung berücksichtigt die Punktierung und das Satzumfeld. 905 Stellen tragen jetzt einen Kontextvorschlag. Bei 70 weiteren ist die vorgeschlagene Bestimmung unsicher. Bei zehn bleiben Angaben ausdrücklich offen, darunter die Wortteile נו in Maasser Scheni 2,2,8. Diese 80 Stellen tragen „Nachprüfen“.
+
+Bei 71 Positionen wurde der Satzzusammenhang im Scan von Sokoloffs Wörterbuch abgeglichen. In Bava Batra 9,3,3 bezeichnet Sokoloff die Wendung mit מפקה ausdrücklich als unklar (S. 205). Die Wortkarte nennt die Deutung nach Guggenheimer und lässt die Flexion offen. Übersetzungsvergleiche beziehen sich auf Heinrich W. Guggenheimer, *The Jerusalem Talmud*, über Sefaria.
+
+Die Schreibung מָנוֹי bezeichnet in Kilajim 9,2,4 Kleidung, in Bava Kamma 9,5,3 einen Betrag in Minen. Bei יָבוּן unterscheidet die Wortkarte die erzählte Übergabe in Nasir 5,3,4 von der Anweisung in Gittin 6,5,5.
+
 #### Besonderheiten der Traktate
 
-Nidda enthält Diskussionen zu 19 Halachot. In Kapitel 4 stehen in dieser Ausgabe nur zu Halacha 1 Worte der Diskussion. Die Abschnitte 4,2–7 enthalten ausschließlich Mischna. Für 5.578 Wortpositionen gibt es einen Verweis auf Maʾagarim, davon für 3.624 einen lexikalischen Eintrag. 873 Positionen sind zur Nachprüfung markiert, davon 73 mit offenen Angaben. Für 28 Positionen wurde der Zusammenhang in neun Zitaten im Wörterbuch von Sokoloff am Scan geprüft.
+Nidda enthält Diskussionen zu 19 Halachot. In Kapitel 4 stehen in dieser Ausgabe nur zu Halacha 1 Worte der Diskussion. Die Abschnitte 4,2–7 enthalten ausschließlich Mischna. Für 5.578 Wortpositionen gibt es einen Verweis auf Maʾagarim, davon für 3.624 einen lexikalischen Eintrag. 869 Positionen sind zur Nachprüfung markiert, davon 69 mit offenen Angaben. Für 28 Positionen wurde der Zusammenhang in neun Zitaten im Wörterbuch von Sokoloff am Scan geprüft.
 
 In Nidda 1,5,5 steht שְׁתֵּי vor einem Substantiv und bedeutet „zwei“. In 2,7,6 ist שָׁתֵי ein aramäisches Partizip und bedeutet „trinkt“. Die Karten unterscheiden auch עַד „bis“ und בְּעִד „mit einem Prüftuch“ in 1,1.
 
 Nesikin umfasst die acht Traktate mit Jeruschalmi-Diskussionen in dieser Ausgabe. Edujot und Pirke Avot haben hier keine eigene Gemara. In Makkot 3 enthalten die Halachot 1–12 nur Mischna. Die 151 Wortpositionen in den Diskussionsabschnitten von Halacha 13 sind enthalten.
 
-Von 117.929 Wortpositionen in Nesikin verweisen 101.404 auf Maʾagarim, davon 63.126 auf einen lexikalischen Eintrag. 18.981 Positionen tragen die Markierung „Nachprüfen“, davon 3.508 mit offenen Angaben zu Grammatik oder Bedeutung. Bei 60 Positionen wurde der Satzzusammenhang im Scan von Sokoloffs Wörterbuch geprüft. Ein solcher Beleg stützt den Zusammenhang, die grammatische Bestimmung bleibt ein Vorschlag.
+Von 117.929 Wortpositionen in Nesikin verweisen 101.404 auf Maʾagarim, davon 63.126 auf einen lexikalischen Eintrag. 18.722 Positionen tragen die Markierung „Nachprüfen“, davon 3.210 mit offenen Angaben zu Grammatik oder Bedeutung. Bei 74 Positionen wurde der Satzzusammenhang im Scan von Sokoloffs Wörterbuch geprüft. Ein solcher Beleg stützt den Zusammenhang, die grammatische Bestimmung bleibt ein Vorschlag.
 
 In Bava Batra steht גט in 10,1,2 für eine Urkunde und in 10,4,2 für einen Scheidebrief. In Sanhedrin 1,2,47 ist זכאי Teil des Namens Jochanan ben Sakkai, in 3,10,2 bezeichnet es das Urteil. In Makkot 2,6,11 verteilt sich המילה im Lesetext auf drei Positionen. Alle drei Karten nennen das gemeinsame Lemma und die Nummer des jeweiligen Wortteils.
 
 Naschim umfasst 176.126 Wortpositionen in den Diskussionen der sieben Traktate. Zehn Halachot in Jewamot enthalten in dieser Fassung nur Mischna-Text. Ketubbot 4,5 ist leer. An 150.211 Positionen gibt es einen Verweis auf Maʾagarim, davon 99.781 auf einen lexikalischen Eintrag.
 
-Von den 26.411 zur Nachprüfung markierten Positionen in Naschim haben 3.449 ausdrücklich offene Angaben zur Grammatik oder Bedeutung. 74 getrennt geschriebene Wörter und Zahlen belegen 165 Positionen. Bei 42 Wortpositionen wurde der Zusammenhang in Wörterbuchstellen bei Sokoloff am Scan geprüft. Weitere 1.169 Positionen tragen ungeprüfte OCR-Suchhinweise.
+Von den 26.161 zur Nachprüfung markierten Positionen in Naschim haben 3.176 ausdrücklich offene Angaben zur Grammatik oder Bedeutung. 74 getrennt geschriebene Wörter und Zahlen belegen 165 Positionen. Bei 62 Wortpositionen wurde der Zusammenhang in Wörterbuchstellen bei Sokoloff am Scan geprüft. Weitere 1.149 Positionen tragen ungeprüfte OCR-Suchhinweise.
 
 Die Karten unterscheiden zum Beispiel in Jewamot 1,1,2 das maskuline יְבָמָהּ mit Possessivsuffix („ihr Schwager“) vom femininen יְבָמָה in 1,1,10. In Sota steht dieselbe Form מַשְׁקֶה in 1,1,6 für „lässt trinken“ und in 5,2,6 für „Flüssigkeit“.
 
@@ -354,10 +364,10 @@ In Moed enthält die verwendete Ausgabe 225.844 Wortpositionen in den Diskussion
 
 Bei 284 Wörtern in Moed beziehen sich die Hinweise auf mehrere Positionen im Lesetext. So teilen unsichtbare Verbindungszeichen in Rosch Haschana 2,1,2 das Wort נתנו auf zwei Positionen auf. Beide Karten geben die gemeinsame Analyse an. Auch bei editorischen Ergänzungen in eckigen Klammern bleibt die Zählung des Lesetextes erhalten.
 
-35.472 Positionen in Moed sind zur Nachprüfung markiert, davon 5.289 mit ausdrücklich offenen Angaben zur Grammatik oder Bedeutung. Bei 67 Positionen wurde der Satzzusammenhang im Wörterbuch von Sokoloff am Scan geprüft. Die Form einer einzelnen Stelle kann von der Grundbedeutung abweichen. So steht ברגל in Moed Katan 1,10,3 für „mit dem Fuß“, in 3,1,16 für „am Wallfahrtsfest“.
+35.139 Positionen in Moed sind zur Nachprüfung markiert, davon 4.919 mit ausdrücklich offenen Angaben zur Grammatik oder Bedeutung. Bei 98 Positionen wurde der Satzzusammenhang im Wörterbuch von Sokoloff am Scan geprüft. Die Form einer einzelnen Stelle kann von der Grundbedeutung abweichen. So steht ברגל in Moed Katan 1,10,3 für „mit dem Fuß“, in 3,1,16 für „am Wallfahrtsfest“.
 
 
-In den acht Traktaten von Kilajim bis Bikkurim sind 15.787 der 102.688 Positionen zur Nachprüfung markiert. Bei 1.514 davon bleibt die Wortart oder die Bedeutung ganz oder teilweise offen. Wenn kein Grundwort gesichert ist, kann die unpunktierte Wortform als Suchform dienen. Ein Eintrag bei Jastrow oder Levy liefert dann einen möglichen Wörterbuchansatz. Bei 17 getrennt geschriebenen Wörtern gilt die Analyse jeweils für die gesamte Folge. Alle 38 Teilpositionen bleiben erhalten.
+In den acht Traktaten von Kilajim bis Bikkurim sind 15.734 der 102.688 Positionen zur Nachprüfung markiert. Bei 1.453 davon bleibt die Wortart oder die Bedeutung ganz oder teilweise offen. Wenn kein Grundwort gesichert ist, kann die unpunktierte Wortform als Suchform dienen. Ein Eintrag bei Jastrow oder Levy liefert dann einen möglichen Wörterbuchansatz. Bei 17 getrennt geschriebenen Wörtern gilt die Analyse jeweils für die gesamte Folge. Alle 38 Teilpositionen bleiben erhalten.
 
 Die Bedeutung richtet sich an einzelnen Stellen nach dem Sachzusammenhang. In Maassrot 1,4,8 geht es bei טוֹבֶלֶת und טוֹבֵל um den Eintritt der Zehntpflicht. In Orla 1,3,6 ist mit בריכה ein zur Bewurzelung abgesenkter Zweig gemeint. In Bikkurim 1,1,6 trennt מביא ואינו קורא das Darbringen der Erstlingsfrüchte vom Rezitieren der Erklärung.
 

@@ -5045,7 +5045,7 @@ window.YERUSHALMI_CONTEXT["Jerusalem Talmud Peah"] = {
     ["שְאָר","שאר","Hebr. · Nomen · m., Sg.","Rest","Formvergleich","","Tosefta Wien · Berakhot 6:24 · Wort 81"],
     ["לִיבָּחֵן","בחן","Hebr. · Nifʿal, Infinitiv","prüfen","Nachprüfen","Flexion nicht vollständig bestimmt.","Maʾagarim · Stelle"],
     ["כְּנוּדְיָין","נדין","Nominalform (?)","Olivenbaum vom Typ Nudjan","Nachprüfen","Wortart erschlossen. Flexion offen.","Maʾagarim · Stelle"],
-    ["תַּנָּאֵי","תנאי","Aram. · Titel oder Name · Lesung offen","Tannai","Nachprüfen","Mehrdeutige Form oder unsichere Lesung.",""],
+    ["תַּנָּאֵי","תנא","Aram. · Substantiv m. Sg.","ein Tradent","Kontextvorschlag","",""],
     ["שֶׁנִּמְצָא","מצא","Hebr. · Relativpartikel (אשר) + Verb · Nif‘al · Perfekt · 3. Pers., m., Sg.","finden","Formvergleich","","Tosefta Wien · Orlah 1:8 #41"],
     ["דְבָרִים","דבר","Hebr. · Nomen · m., Pl., absolut","Sache, Wort","Formvergleich","","Tosefta Wien · Berakhot 3:6 · Wort 93"],
     ["מַכִּירוֹ","נכר","Hebr. · Verb · Hif‘il · Partizip aktiv · m., Sg., absolut + Pronominalsuffix · 3. Pers., m., Sg.","er erkennt ihn","Formvergleich","","Tosefta Wien · Peah 3:10 #17"],

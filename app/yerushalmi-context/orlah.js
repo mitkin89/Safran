@@ -1439,7 +1439,7 @@ window.YERUSHALMI_CONTEXT["Jerusalem Talmud Orlah"] = {
     ["זוּגָא","זוג","Aram. · Nomen · m., Sg., bestimmt","Paar","Nachprüfen","","Bavli · dialektübergreifender Formvergleich"],
     ["נְהִיגִין","נהג","Aram. · Peʿal, aktives Partizip m. Pl.","pflegen","Formvergleich","","Formvergleich · Berakhot"],
     ["מַפְקִין","נפק","מ + Aram. · Peʿal, Partizip m. Pl.","gehen hinaus","Nachprüfen","Mögliche Parallelform im Seder nach Abtrennung von מ. Lesung und Anschluss prüfen.",""],
-    ["דְּמַייא","מייא","ד + Wortart offen","Bedeutung offen","Nachprüfen","Möglicher Wörterbuchansatz. Die Bedeutung im Satz ist ungeklärt.","Jastrow · מַיָיא"],
+    ["דְּמַייא","דמאי","Hebr. · Substantiv m. Sg.","Demai","Kontextvorschlag","Erzeugnisse, bei denen die Abgabe des Zehnten ungewiss ist.","Vgl. Guggenheimer, Übersetzung zur Stelle"],
     ["אַחֲוָה","אח","Aram. · Substantiv mit Suffix 3. m. Sg.","sein Bruder","Nachprüfen","Seltene Form. Lesung und grammatische Zuordnung prüfen.",""],
     ["דְרַב","רב","Aram. · ד + Titel","von Rav","Formvergleich","","Formvergleich · Berakhot"],
     ["בְּרֶכְיָה","ברכיה","Eigenname","Berechja","Kontextvorschlag","",""],

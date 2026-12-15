@@ -451,7 +451,7 @@ window.YERUSHALMI_CONTEXT["Jerusalem Talmud Makkot"] = {
     ["לֹו","ל","Hebr. · Präposition + Pronominalsuffix · 3. Pers., m., Sg.","ihm, für ihn","Formvergleich","","Tosefta Wien · Berakhot 1:4 #34"],
     ["כִּשְׁתֵּי","שתים","Hebr. · Präposition + Kardinalzahl · f., Du., Status constructus","zwei","Formvergleich","","Tosefta Wien · Sotah 13:7 #94"],
     ["עֵדִיּוֹת","עדות","Hebr. · Nomen · f., Sg.","Zeugnis","Formvergleich","","Tosefta Wien · Bava Kamma 2:2 · Wort 127"],
-    ["וְהֵיכֵי","היכי","ו + Wortart offen","Bedeutung offen","Nachprüfen","Möglicher Wörterbuchansatz. Die Bedeutung im Satz ist ungeklärt.","Levy · היכי"],
+    ["וְהֵיכֵי","היכי","Aram. · ו־ + Frageadverb","und wie","Kontextvorschlag","",""],
     ["אִמ","אמ","Wortart offen","Bedeutung offen","Nachprüfen","Keine eindeutige Analyse. Als Suchform steht hier der unpunktierte Wortlaut.",""],
     ["לֵית","לית","Aram. · Negation","es gibt nicht","Formvergleich","","Jeruschalmi · Vokalisierte Wortform"],
     ["אַתְיָיא","אתי","Aram. · Partizip f. Sg.","kommt","Nachprüfen","Seltene Form. Lesung und grammatische Zuordnung prüfen.",""],
