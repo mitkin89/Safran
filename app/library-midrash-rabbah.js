@@ -4,6 +4,9 @@ window.MidrashRabbah = (() => {
     'Ruth', 'Esther', 'Kohelet', 'Eikhah'].map(name => name + ' Rabbah'));
   const pending = new Map(), editions = new WeakMap();
   const jerusalem = /^Jerusalem Talmud ([A-Za-z]+(?: [A-Za-z]+)*)$/;
+  const jerusalemGrammar = new Set([
+    'Jerusalem Talmud Berakhot', 'Jerusalem Talmud Peah', 'Jerusalem Talmud Demai'
+  ]);
   const rambam = /^Mishneh Torah, ([A-Za-z][A-Za-z ,']*)$/;
   const halakhic = new Set(['Mekhilta DeRabbi Yishmael', 'Sifra', 'Sifrei Bamidbar', 'Sifrei Devarim',
     'Mekhilta DeRabbi Shimon Ben Yochai', 'Sifrei Zuta']);
@@ -153,7 +156,7 @@ window.MidrashRabbah = (() => {
     const gemara = corpus === 'bavli'
       ? lazy('gemara/' + slug + '.js', () => window.GEMARA_CARDS?.[title]).catch(() => null)
       : null;
-    const jerusalemContext = title === 'Jerusalem Talmud Berakhot' || title === 'Jerusalem Talmud Peah'
+    const jerusalemContext = jerusalemGrammar.has(title)
       ? lazy('yerushalmi-context/' + slug + '.js', () => window.YERUSHALMI_CONTEXT?.[title]).catch(() => null)
       : null;
     await Promise.all([resources, context, gemara, jerusalemContext]);

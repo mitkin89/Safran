@@ -10,12 +10,14 @@ const window = {};
 for (const file of [
   'library-midrash-rabbah.js',
   'yerushalmi-maagarim/berakhot.js', 'yerushalmi-context/berakhot.js',
-  'yerushalmi-maagarim/peah.js', 'yerushalmi-context/peah.js'
+  'yerushalmi-maagarim/peah.js', 'yerushalmi-context/peah.js',
+  'yerushalmi-maagarim/demai.js', 'yerushalmi-context/demai.js'
 ]) {
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), {window, URL, URLSearchParams});
 }
 const book = window.YERUSHALMI_BOOKS['Jerusalem Talmud Berakhot'];
 const peah = window.YERUSHALMI_BOOKS['Jerusalem Talmud Peah'];
+const demai = window.YERUSHALMI_BOOKS['Jerusalem Talmud Demai'];
 function at(section, pos, word, edition = book, chapter = 1, halakha = 1) {
   const address = JSON.stringify([chapter - 1, halakha - 1, section - 1]);
   const index = pos - 1;
@@ -61,6 +63,44 @@ test('Berakhot covers all nine chapters, excluding the Mishnah and headings', ()
 
 test('Peah covers all eight chapters, excluding the Mishnah and headings', () => {
   checkCoverage(peah, 347, 55, [5502, 1442, 1992, 1655, 1337, 1788, 2330, 2014]);
+});
+
+test('Demai covers all seven chapters, excluding the Mishnah and headings', () => {
+  checkCoverage(demai, 256, 44, [2625, 2488, 1706, 1329, 1901, 2792, 1798]);
+});
+
+test('Demai uses the position and vowels to distinguish names, tithing and tenancy terms', () => {
+  for (const [ch, hal, sec, pos, word, gloss] of [
+    [1,1,3,36,'לָא','La'], [1,3,6,70,'לָא','nicht'],
+    [2,2,7,6,'עַם','Am ha-Aretz'],
+    [4,3,2,10,'טְבוּלִין','noch abgabepflichtig'], [7,4,5,50,'טְבוּל','eingetaucht'],
+    [6,1,4,1,'הַחוֹכֵר','Pächter mit fester Naturalpacht'],
+    [6,1,4,3,'הַשּׂוֹכֵר','Pächter mit Geldpacht'], [6,1,4,5,'הַמְקַבֵּל','Teilpächter']
+  ]) {
+    assert.equal(at(sec, pos, word, demai, ch, hal).analyses[0].gloss, gloss);
+  }
+  const noun = at(4, 5, 'מַעֲשֵׂר', demai, 1, 2).analyses[0];
+  const verb = at(7, 41, 'מְעַשֵּׂר', demai, 2, 1).analyses[0];
+  assert.equal(noun.lemma, 'מעשר');
+  assert.match(noun.description, /Substantiv/);
+  assert.equal(verb.lemma, 'עשר');
+  assert.match(verb.description, /Piʿel, Partizip/);
+  assert.ok(!at(4, 5, 'מְעַשֵּׂר', demai, 1, 2).analyses.some(a => a.method === 'grammar'));
+  const time = at(10, 50, 'אִיתְמֹל', demai, 4, 1).analyses[0];
+  assert.equal(time.gloss, 'gestern');
+  assert.match(time.note, /Sokoloff S. 81.*Satzbeleg/);
+});
+
+test('Demai annotates split and joined words without shifting the reader positions', () => {
+  for (const [i, word] of ['יְדֵ','י'].entries()) {
+    const card = at(10, 34 + i, word, demai, 3, 1);
+    assert.equal(card.status, 'partial');
+    assert.equal(card.analyses[0].lemma, 'יד');
+    assert.ok(card.analyses[0].note.includes('Teil ' + (i + 1) + ' von 2'));
+  }
+  const joined = at(3, 12, 'אִםמְעַשְּׂרִין', demai, 5, 6);
+  assert.equal(joined.status, 'partial');
+  assert.match(joined.analyses[0].note, /אם מעשרין/);
 });
 
 test('Peah distinguishes names, agricultural terms and inflected forms at their positions', () => {
