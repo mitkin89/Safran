@@ -60,3 +60,6 @@ details > summary { cursor: pointer; padding: 2px 0; }
 .lib-item { display: block; margin-left: 14px; padding: 1px 0; color: var(--accent); cursor: pointer; }
 .lib-item small { color: var(--muted); margin-left: 8px; }
 progress { width: 220px; }
+/* Wort-Popup: Zeile „Sache“ (Kategorie, Löw, Krauss, Karte) */
+#wpop .wsach { margin: 4px 0; font-size: 12px; }
+#wpop .wsach button { font: inherit; font-size: 12px; padding: 0 6px; }
