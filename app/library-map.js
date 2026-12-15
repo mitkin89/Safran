@@ -718,6 +718,11 @@ window.LibraryMap = (() => {
     mapPush(); MP.over = { label, list }; mapOpen(); MP.over = { label, list }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null; host.$('#mapOl').hidden = false;
     requestAnimationFrame(() => { mapFit(); mapInfo(); mapDraw(); });
   }
+  function mapOpenList(label, idx) { // beliebige Orte (Kartenindizes) zeigen, z. B. alle Orte einer gefilterten Namensliste
+    if (!BM) return; const list = [...new Set(idx)].filter(i => BM.places[i]).map(i => ({ i, vs: [] })); if (!list.length) return;
+    mapPush(); MP.over = { label, list }; mapOpen(); MP.over = { label, list }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null; host.$('#mapOl').hidden = false;
+    requestAnimationFrame(() => { mapFit(); mapInfo(); mapDraw(); });
+  }
   // Orte eines Verses hervorheben (die übrigen Orte des Kapitels werden blass); v = 0 hebt die Hervorhebung auf
   function mapVerseSet(v) { const st = v ? new Set(MP.cur.filter(c => (c.vs || []).includes(v)).map(c => c.i)) : null; MP.vsel = st && st.size ? st : null; MP.vnum = MP.vsel ? v : 0; if (MP.vsel) { MP.sel = -1; MP.grp = null; } mapDraw(); mapInfo(); }
   const mapVerseN = v => (BM && !MP.over && v ? MP.cur.filter(c => (c.vs || []).includes(v)).length : 0);
@@ -905,6 +910,7 @@ window.LibraryMap = (() => {
       get mapInfo() { return mapInfo; },
       get mapName() { return mapName; },
       get mapOpen() { return mapOpen; },
+      get mapOpenList() { return mapOpenList; },
       get mapRefresh() { return mapRefresh; },
       get mapSelect() { return mapSelect; },
       get mapVerseN() { return mapVerseN; },

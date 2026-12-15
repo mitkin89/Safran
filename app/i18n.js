@@ -1719,6 +1719,8 @@
     'Im Verknüpfungs-Fenster zeigen': 'Show in the links panel',
     'Scan dieser Seite auf archive.org öffnen': 'Open the scan of this page on archive.org',
     'Gelehrte in diesem Abschnitt': 'Sages named in this passage',
+    'Alle Orte dieser Liste auf der Karte zeigen': 'Show all places of this list on the map',
+    'Alle auf der Karte': 'All on the map',
     '„{}“ in {}': '“{}” in {}',
     'Namen filtern …': 'Filter names …',
     'nach Häufigkeit': 'by frequency',

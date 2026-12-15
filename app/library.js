@@ -4165,6 +4165,7 @@
       const tools = `<div class="apThTools"><input type="search" class="apThQ" placeholder="${esc(I18N.t('Namen filtern …'))}" value="${esc(st.q)}" aria-label="${esc(I18N.t('Namen filtern …'))}">`
         + ` <select class="apThSort" aria-label="${esc(I18N.t('Sortierung'))}">${[['n', 'nach Häufigkeit'], ['he', 'nach Alef-Bet'], ['de', 'nach Name (A–Z)'], ['first', 'nach erstem Vorkommen']].map(([k, l]) => `<option value="${k}"${st.sort === k ? ' selected' : ''}>${esc(I18N.t(l))}</option>`).join('')}</select>`
         + ` <span class="apThParts">${[['', 'Tanach']].concat(PARTS).map(([k, l]) => `<button type="button" class="apThPart" aria-pressed="${st.part === k && !st.book}" data-part="${k}">${esc(I18N.t(l))}</button>`).join('')}</span>`
+        + (mapIdx.size ? (() => { const n = new Set(words.map(([g]) => placeOf(g)).filter(x => x != null)).size; return n ? ` <button type="button" class="apChip apThMapAll" title="${esc(I18N.t('Alle Orte dieser Liste auf der Karte zeigen'))}">${esc(I18N.t('Alle auf der Karte'))} <small>${n}</small></button>` : ''; })() : '')
         + ` <select class="apThBookSel" aria-label="${esc(I18N.t('Buch'))}"><option value="">${esc(I18N.t('alle Bücher'))}</option>${booksIn.map(b => `<option value="${esc(b)}"${st.book === b ? ' selected' : ''}>${esc(bookName(b))}</option>`).join('')}</select></div>`;
       box.innerHTML = `<div class="apThRes"><button type="button" class="apThBack">← ${esc(I18N.t('Zurück'))}</button> <b title="${esc('SDBH: ' + nm.en)}">${esc(nm.de)}</b> <small class="muted">${esc(I18N.t('{} Namen', groups.size.toLocaleString(I18N.loc)))} · ${esc(I18N.t('{} Wörter in {} Versen', hits.length.toLocaleString(I18N.loc), nVerses(hits).toLocaleString(I18N.loc)))}</small>`
         + tools
@@ -4180,6 +4181,7 @@
       const f = box._thState; if (!f) return;
       const sb = e.target.closest('.apThSub'); if (sb) { f.st.sub = sb.dataset.sub; f.st.strong = ''; f.st.more = false; f.render(); return; }
       const w = e.target.closest('.apThWord'); if (w) { f.st.strong = f.st.strong === w.dataset.strong ? '' : w.dataset.strong; f.render(); return; }
+      const ma = e.target.closest('.apThMapAll'); if (ma) { if (!mapUI.BM || !f.mapList) return; const { idx, label } = f.mapList(); mapUI.mapOpenList(label, idx); return; }
       const cd = e.target.closest('.apThCard'); if (cd) { apRemember(); wordCardsUI.openForms(cd.dataset.key, { lemma: cd.dataset.key }, 'card'); return; }
       const dc = e.target.closest('.apThDict'); if (dc) { openDict(dc.dataset.q, dc.dataset.did ? { id: dc.dataset.did, name: dc.dataset.dn } : null); return; }
       const xr = e.target.closest('.apThX'); if (xr) { e.preventDefault(); window.Xref?.show(xr.dataset.xref); return; }
@@ -4193,7 +4195,13 @@
         const n = box.querySelector('.apThQ'); if (n) { n.focus(); n.setSelectionRange(n.value.length, n.value.length); } });
       box.addEventListener('change', e => { const f = box._thState; if (!f) return; const so = e.target.closest('.apThSort'), bs = e.target.closest('.apThBookSel');
         if (so) { f.st.sort = so.value; f.render(); } else if (bs) { f.st.book = bs.value; f.st.strong = ''; f.st.more = false; f.render(); } }); }
-    box._thState = { st, render };
+    const mapList = () => { // die Orte der gerade gezeigten (gefilterten) Liste
+      const inPart = hits.filter(h => (!st.part || partOf(h.book) === st.part) && (!st.book || h.book === st.book) && (!st.sub || h.code === st.sub) && (!st.kind || kindOf(h.g) === st.kind));
+      const q = fold(st.q).trim(), gs = [...new Set(inPart.map(h => h.g))].filter(g => !q || fold(word(g).de).includes(q) || (q.replace(/[^א-ת]/g, '') && fold(word(g).he).replace(/[^א-ת]/g, '').includes(q.replace(/[^א-ת]/g, ''))));
+      const where = st.book ? bookName(st.book) : st.part ? I18N.t(PARTS.find(p => p[0] === st.part)[1]) : I18N.t('Tanach');
+      return { idx: gs.map(placeOf).filter(x => x != null), label: [nm.de, st.kind && I18N.t(KINDS.find(k => k[0] === st.kind)[1]), where, st.q && '„' + st.q + '“'].filter(Boolean).join(' · ') };
+    };
+    box._thState = { st, render, mapList };
   }
   function apRender() {
     if (!AP.open) return;

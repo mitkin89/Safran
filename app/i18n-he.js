@@ -283,6 +283,8 @@ window.I18N_HE = {
 "Im Verknüpfungs-Fenster zeigen": "הצגה בחלונית הקישורים",
 "Scan dieser Seite auf archive.org öffnen": "פתיחת הסריקה של עמוד זה ב־archive.org",
 "Gelehrte in diesem Abschnitt": "חכמים הנזכרים בקטע זה",
+"Alle Orte dieser Liste auf der Karte zeigen": "הצגת כל המקומות ברשימה במפה",
+"Alle auf der Karte": "הכול במפה",
 "„{}“ in {}": "„{}“ ב־{}",
 "Namen filtern …": "סינון שמות …",
 "Sortierung": "מיון",
