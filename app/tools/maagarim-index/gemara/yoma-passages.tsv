@@ -1,1 +1,422 @@
 ref	word	lemma	morph	subject	role	gloss	note
+2a:3.2	תְּנַן	תני	AVqp1cp	-	q	wir haben gelernt	Der Verweis gilt Mischna Para 3,1. Die anschließende Frage nach dem Namen der Kammer gehört wieder zur Diskussion.
+2a:3.3	הָתָם	התם	AD	-	R	dort	Der Verweis gilt Mischna Para 3,1. Die anschließende Frage nach dem Namen der Kammer gehört wieder zur Diskussion.
+2a:3.27	וְלָמָּה	ו/למה	HC/D	-	f	und warum	-
+2a:3.28	נִקְרָא	קרא	HVNp3ms	-	p	wurde genannt	-
+2a:3.29	שְׁמָהּ	שם	HNcmsc/Sp3fs	-	s	ihr Name	Das Suffix bezieht sich auf לשכה. Das maskuline נקרא richtet sich nach שם.
+2a:3.30	לִשְׁכַּת	לשכה	HNcfsc	-	y	Kammer des	-
+2a:3.31	בֵּית	בית	HNcmsc	-	g	Hauses des	-
+2a:3.32	הָאֶבֶן	ה/אבן	HTd/Ncfsa	-	g	Steins	-
+2a:3.33	שֶׁכׇּל	ש/כל	HTr/Ncmsc	-	z	weil alle	-
+2a:3.34	מַעֲשֶׂיהָ	מעשה	HNcmpc/Sp3fs	-	s	ihre Verrichtungen	-
+2a:3.35	בִּכְלֵי	ב/כלי	HR/Ncmpc	-	b	mit Gefäßen aus	-
+2a:3.36	גְלָלִים	גלל	HNcmpa	-	g	Dung	-
+2a:3.37	בִּכְלֵי	ב/כלי	HR/Ncmpc	-	b	mit Gefäßen aus	-
+2a:3.38	אֲבָנִים	אבן	HNcfpa	-	g	Steinen	-
+2a:3.39	וּבִכְלֵי	ו/ב/כלי	HC/R/Ncmpc	-	b	und mit Gefäßen aus	-
+2a:3.40	אֲדָמָה	אדמה	HNcfsa	-	g	Erde	-
+2a:4.1	מַאי	מאי	APi	-	f	was	-
+2a:4.2	טַעְמָא	טעם	ANcmsd	-	s	der Grund	-
+2a:4.3	כֵּיוָן	כיון	AC	-	l	da	-
+2a:4.4	דִּטְבוּל	ד/טבול	HTr/Ncmsc	-	s	einer nach dem Tauchbad	טבול יום bezeichnet einen Menschen nach dem rituellen Bad vor Sonnenuntergang. Aramäisches ד leitet den Satz mit hebräischem Fachausdruck ein.
+2a:4.5	יוֹם	יום	HNcmsa	-	g	am selben Tag	טבול יום bezeichnet einen Menschen nach dem rituellen Bad vor Sonnenuntergang. Aramäisches ד leitet den Satz mit hebräischem Fachausdruck ein.
+2a:4.6	כָּשֵׁר	כשר	HAamsa	-	y	tauglich	-
+2a:4.7	בַּפָּרָה	ב/ה/פרה	HR/Td/Ncfsa	-	b	für die rote Kuh	-
+2a:4.8	דִּתְנַן	ד/תני	ATr/Vqp1cp	-	q	wie wir gelernt haben	Hier folgt Mischna Para 3,7. Die Aussage über die Geräte setzt nach dem Zitat mit תקינו ein.
+2a:5.1	תַּקִּינוּ	תקן	AVap3mp	-	p	sie ordneten an	-
+2a:5.2	לַהּ	ל	AR/Sp3fs	-	i	für sie	-
+2a:5.3	רַבָּנַן	רבנן	ANcmpa	-	s	die Weisen	-
+2a:5.4	כְּלֵי	כלי	HNcmpc	-	o	Gefäße aus	-
+2a:5.5	גְלָלִים	גלל	HNcmpa	-	g	Dung	-
+2a:5.6	כְּלֵי	כלי	HNcmpc	-	o	Gefäße aus	-
+2a:5.7	אֲבָנִים	אבן	HNcfpa	-	g	Steinen	-
+2a:5.8	וּכְלֵי	ו/כלי	HC/Ncmpc	-	o	und Gefäße aus	-
+2a:5.9	אֲדָמָה	אדמה	HNcfsa	-	g	Erde	-
+2a:5.10	דְּלָא	ד/לא	ATr/Tn	-	m	die nicht	Bei ליקבלו sind die Gefäße Subjekt. Nach כי היכי sind bei ליזלזלו die Menschen gemeint, die das Verfahren ernst nehmen sollen.
+2a:5.11	לִיקַבְּלוּ	קבל	AVpi3mp	-	p	annehmen	-
+2a:5.12	טוּמְאָה	טומאה	HNcfsa	-	o	Unreinheit	-
+2a:5.13	כִּי	כי	AC	-	F	damit	-
+2a:5.14	הֵיכִי	היכי	AD	-	F	so	-
+2a:5.15	דְּלָא	ד/לא	ATr/Tn	-	m	dass sie nicht	Bei ליקבלו sind die Gefäße Subjekt. Nach כי היכי sind bei ליזלזלו die Menschen gemeint, die das Verfahren ernst nehmen sollen.
+2a:5.16	לִיזַלְזְלוּ	זלזל	AVpi3mp	-	p	geringschätzen	-
+2a:5.17	בַּהּ	ב	AR/Sp3fs	-	b	sie	-
+2a:6.1	מַאי	מאי	APi	-	f	was	-
+2a:6.2	שְׁנָא	שנא	AVqp3ms	-	p	unterscheidet	-
+2a:6.3	צָפוֹנָה	צפון	HD	-	q	nordwärts	Die Richtungsangaben aus Para 3,1 werden als Gegenstand der Frage wiederholt. Die Erklärung verbindet die Nordseite des Sündopfers mit der Ausrichtung nach Num 19,4.
+2a:6.4	מִזְרָחָה	מזרח	HD	-	q	ostwärts	Die Richtungsangaben aus Para 3,1 werden als Gegenstand der Frage wiederholt. Die Erklärung verbindet die Nordseite des Sündopfers mit der Ausrichtung nach Num 19,4.
+2a:6.5	כֵּיוָן	כיון	AC	-	l	da	-
+2a:6.6	דְּחַטָּאת	ד/חטאת	HTr/Ncfsa	-	y	dass ein Sündopfer	-
+2a:6.7	הִיא	היא	HPp3fs	-	s	sie	-
+2a:6.8	וְחַטָּאת	ו/חטאת	HC/Ncfsa	-	s	und ein Sündopfer	-
+2a:6.9	טְעוּנָה	טעון	HAafsa	-	y	gebunden an	-
+2a:6.10	צָפוֹנָה	צפון	HD	-	R	die Nordseite	-
+2a:6.11	וּכְתִיב	ו/כתב	AC/Vqsmsa	-	q	und es steht geschrieben	-
+2a:6.12	בָּהּ	ב	AR/Sp3fs	-	b	über sie	-
+2a:6.13	אֶל	אל	HR	-	r	nach	Die folgenden fünf Wörter zitieren Num 19,4.
+2a:6.14	נֹכַח	נכח	HR	-	r	gegenüber	-
+2a:6.15	פְּנֵי	פנים	HNcmpc	-	B	der Vorderseite des	-
+2a:6.16	אֹהֶל	אהל	HNcmsc	-	g	Zeltes der	-
+2a:6.17	מוֹעֵד״	מועד	HNcmsa	-	g	Begegnung	-
+2a:6.18	תַּקִּינוּ	תקן	AVap3mp	-	p	sie bestimmten	-
+2a:6.19	לַהּ	ל	AR/Sp3fs	-	i	für sie	-
+2a:6.20	רַבָּנַן	רבנן	ANcmpa	-	s	die Weisen	-
+2a:6.21	לִשְׁכָּה	לשכה	HNcfsa	-	o	eine Kammer	-
+2a:6.22	צָפוֹנָה	צפון	HD	-	R	im Norden	-
+2a:6.23	מִזְרָחָה	מזרח	HD	-	R	im Osten	-
+2a:6.24	כִּי	כי	AC	-	F	damit	-
+2a:6.25	הֵיכִי	היכי	AD	-	F	so	-
+2a:6.26	דְּלֶהֱוֵי	ד/הוי	ATr/Vqi3ms	-	p	dass es gebe	-
+2a:6.27	לַהּ	ל	AR/Sp3fs	-	i	für sie	-
+2a:6.28	הֶיכֵּירָא	היכר	ANcmsd	-	s	ein Erkennungszeichen	-
+2a:7.1	מַאי	מאי	APi	-	f	was bedeutet	-
+2a:7.2	בִּירָה״	בירה	HNcfsa	-	q	„Bira“	Rabbi Jochanan versteht בירה als Namen eines Ortes auf dem Tempelberg. Resch Lakisch bezieht die Bezeichnung auf den ganzen Tempel.
+2a:7.3	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:7.4	רַבָּה	רבה	ANp	-	S	Rabba	-
+2a:7.5	בַּר	בר	ANcmsc	-	N	Sohn von	-
+2a:7.6	בַּר	בר	ANcmsc	-	N	Bar	-
+2a:7.7	חָנָה	חנה	ANp	-	N	Chana	-
+2a:7.8	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:7.9	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+2a:7.10	יוֹחָנָן	יוחנן	HNp	-	S	Jochanan	-
+2a:7.11	מָקוֹם	מקום	HNcmsa	-	s	ein Ort	-
+2a:7.12	הָיָה	היה	HVqp3ms	-	p	war	-
+2a:7.13	בְּהַר	ב/הר	HR/Ncmsc	-	R	auf dem Berg des	-
+2a:7.14	הַבַּיִת	ה/בית	HTd/Ncmsa	-	g	Tempels	-
+2a:7.15	וּ״בִירָה״	ו/בירה	HC/Ncfsa	-	y	und „Bira“	Rabbi Jochanan versteht בירה als Namen eines Ortes auf dem Tempelberg. Resch Lakisch bezieht die Bezeichnung auf den ganzen Tempel.
+2a:7.16	שְׁמוֹ	שם	HNcmsc/Sp3ms	-	s	sein Name	-
+2a:7.17	וְרֵישׁ	ו/ריש	AC/Np	-	S	und Resch	-
+2a:7.18	לָקִישׁ	לקיש	ANp	-	N	Lakisch	-
+2a:7.19	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:7.20	כׇּל	כל	HNcmsc	-	z	der ganze	-
+2a:7.21	הַמִּקְדָּשׁ	ה/מקדש	HTd/Ncmsa	-	s	Tempel	-
+2a:7.22	כּוּלּוֹ	כל	HNcmsc/Sp3ms	-	A	insgesamt	-
+2a:7.23	קָרוּי	קרא	HVqsmsa	-	p	wird genannt	-
+2a:7.24	בִּירָה״	בירה	HNcfsa	-	y	„Bira“	Rabbi Jochanan versteht בירה als Namen eines Ortes auf dem Tempelberg. Resch Lakisch bezieht die Bezeichnung auf den ganzen Tempel.
+2a:7.25	שֶׁנֶּאֱמַר	ש/אמר	HTr/VNp3ms	-	q	wie gesagt ist	-
+2a:7.26	הַבִּירָה	ה/בירה	HTd/Ncfsa	-	q	die Burg	Hier beginnt das Zitat aus 1 Chr 29,19.
+2a:7.27	אֲשֶׁר	אשר	HTr	-	l	die	-
+2a:7.28	הֲכִינוֹתִי״	כון	HVhp1cs	-	p	ich bereitet habe	-
+2a:8.1	מְנָא	מנא	AD	-	f	woher	-
+2a:8.2	הָנֵי	הני	APdxcp	-	h	diese	-
+2a:8.3	מִילֵּי	מלה	ANcfpa	-	s	Aussagen	-
+2a:8.4	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:8.5	רַב	רב	ANcmsa	-	t	Rav	-
+2a:8.6	מִנְיוֹמֵי	מניומי	ANp	-	S	Minjomi	-
+2a:8.7	בַּר	בר	ANcmsc	-	N	Sohn des	-
+2a:8.8	חִלְקִיָּה	חלקיה	HNp	-	N	Chilkija	-
+2a:8.9	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:8.10	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+2a:8.11	מַחְסֵיָא	מחסיא	ANp	-	S	Machseja	-
+2a:8.12	בַּר	בר	ANcmsc	-	N	Sohn des	-
+2a:8.13	אִידִי	אידי	ANp	-	N	Idi	-
+2a:8.14	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+2a:8.15	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+2a:8.16	יוֹחָנָן	יוחנן	HNp	-	S	Jochanan	-
+2a:8.17	אָמַר	אמר	AVqp3ms	-	v	sagt	-
+2a:8.18	קְרָא	קרא	ANcmsd	-	s	der Schriftvers	-
+2a:8.19	כַּאֲשֶׁר	כ/אשר	HR/Tr	-	l	wie	In Lev 8,34 stehen zwei Infinitive mit ל. Die Auslegung greift sie anschließend getrennt auf.
+2a:8.20	עָשָׂה	עשה	HVqp3ms	-	p	er tat	-
+2a:8.21	בַּיּוֹם	ב/ה/יום	HR/Td/Ncmsa	-	D	an dem Tag	-
+2a:8.22	הַזֶּה	ה/זה	HTd/Pdxms	-	a	diesem	-
+2a:8.23	צִוָּה	צוה	HVpp3ms	-	p	gebot	-
+2a:8.24	ה׳	יהוה	HNp	-	s	der Ewige	-
+2a:8.25	לַעֲשׂוֹת	ל/עשה	HR/Vqc	-	I	zu tun	In Lev 8,34 stehen zwei Infinitive mit ל. Die Auslegung greift sie anschließend getrennt auf.
+2a:8.26	לְכַפֵּר	ל/כפר	HR/Vpc	-	I	zu sühnen	In Lev 8,34 stehen zwei Infinitive mit ל. Die Auslegung greift sie anschließend getrennt auf.
+2a:8.27	עֲלֵיכֶם״	על	HR/Sp2mp	-	b	für euch	-
+2a:8.28	לַעֲשׂוֹת״	ל/עשה	HR/Vqc	-	q	„zu tun“	Als Zitatstichwörter stehen לעשות für das Verfahren der roten Kuh und לכפר für den Versöhnungstag.
+2a:8.29	אֵלּוּ	אלה	HPdxcp	-	h	dies	-
+2a:8.30	מַעֲשֵׂי	מעשה	HNcmpc	-	y	die Handlungen an der	-
+2a:8.31	פָרָה	פרה	HNcfsa	-	g	Kuh	-
+2a:8.32	לְכַפֵּר״	ל/כפר	HR/Vpc	-	q	„zu sühnen“	Als Zitatstichwörter stehen לעשות für das Verfahren der roten Kuh und לכפר für den Versöhnungstag.
+2a:8.33	אֵלּוּ	אלה	HPdxcp	-	h	dies	-
+2a:8.34	מַעֲשֵׂי	מעשה	HNcmpc	-	y	die Handlungen am	-
+2a:8.35	יוֹם	יום	HNcmsc	-	g	Tag der	-
+2a:8.36	הַכִּפּוּרִים	ה/כפורים	HTd/Ncmpa	-	g	Versöhnung	-
+2a:9.1	בִּשְׁלָמָא	בשלמא	AD	-	j	zugegeben	-
+2a:9.2	כּוּלֵּיהּ	כול	ANcmsc/Sp3ms	-	z	der ganze	-
+2a:9.3	קְרָא	קרא	ANcmsd	-	s	Vers	-
+2a:9.4	בְּפָרָה	ב/פרה	HR/Ncfsa	-	b	auf die Kuh	-
+2a:9.5	לֹא	לא	HTn	-	m	nicht	-
+2a:9.6	מִתּוֹקַם	קום	AVirmsa	-	p	lässt sich beziehen	Das aramäische Passiv bezeichnet die Anwendung eines Verses auf einen bestimmten Fall.
+2a:9.7	לְכַפֵּר״	ל/כפר	HR/Vpc	-	q	„zu sühnen“	-
+2a:9.8	כְּתִיב	כתב	AVqsmsa	-	p	steht geschrieben	-
+2a:9.9	וּפָרָה	ו/פרה	HC/Ncfsa	-	s	und eine Kuh	-
+2a:9.10	לָאו	לאו	ATn	-	m	nicht	-
+2a:9.11	בַּת	בת	HNcfsc	-	y	Gegenstand einer	בת כפרה bezeichnet hier die Zugehörigkeit zur Kategorie der Sühneopfer.
+2a:9.12	כַּפָּרָה	כפרה	HNcfsa	-	g	Sühne	-
+2a:9.13	הִיא	היא	HPp3fs	-	K	ist sie	-
+2a:9.14	אֶלָּא	אלא	AC	-	j	aber	-
+2a:9.15	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+2a:9.16	כּוּלֵּיהּ	כול	ANcmsc/Sp3ms	-	z	der ganze	-
+2a:9.17	קְרָא	קרא	ANcmsd	-	s	Vers	-
+2a:9.18	בְּיוֹם	ב/יום	HR/Ncmsc	-	b	über den Tag der	-
+2a:9.19	הַכִּפּוּרִים	ה/כפורים	HTd/Ncmpa	-	g	Versöhnung	-
+2a:9.20	כְּתִיב	כתב	AVqsmsa	-	p	steht geschrieben	-
+2a:10.1	אָמְרִי	אמר	AVqrmpa	-	v	sie sagen	-
+2a:10.2	יָלֵיף	ילף	AVqrmsa	-	p	er leitet ab	-
+2a:10.3	צִוָּה״	צוה	HVpp3ms	-	q	„er gebot“	Das doppelt zitierte צוה verbindet Lev 8,34 mit Num 19,2. Der Schluss überträgt den Bezug auf die Kuh und in Gegenrichtung die Absonderung.
+2a:10.4	צִוָּה״	צוה	HVpp3ms	-	q	„er gebot“	Das doppelt zitierte צוה verbindet Lev 8,34 mit Num 19,2. Der Schluss überträgt den Bezug auf die Kuh und in Gegenrichtung die Absonderung.
+2a:10.5	כְּתִיב	כתב	AVqsmsa	-	q	es steht geschrieben	-
+2a:10.6	הָכָא	הכא	AD	-	R	hier	-
+2a:10.7	צִוָּה	צוה	HVpp3ms	-	p	gebot	-
+2a:10.8	ה׳	יהוה	HNp	-	s	der Ewige	-
+2a:10.9	לַעֲשׂוֹת״	ל/עשה	HR/Vqc	-	I	zu tun	-
+2a:10.10	וּכְתִיב	ו/כתב	AC/Vqsmsa	-	q	und es steht geschrieben	-
+2a:10.11	הָתָם	התם	AD	-	R	dort	-
+2a:10.12	זֹאת	זאת	HPdxfs	-	s	dies	-
+2a:10.13	חֻקַּת	חוקה	HNcfsc	-	y	die Satzung der	-
+2a:10.14	הַתּוֹרָה	ה/תורה	HTd/Ncfsa	-	g	Tora	-
+2a:10.15	אֲשֶׁר	אשר	HTr	-	l	die	-
+2a:10.16	צִוָּה	צוה	HVpp3ms	-	p	gebot	-
+2a:10.17	ה׳	יהוה	HNp	-	s	der Ewige	-
+2a:10.18	לֵאמֹר״	ל/אמר	HR/Vqc	-	I	zu sagen	-
+2a:10.19	מָה	מה	HPi	-	F	wie	-
+2a:10.20	לְהַלָּן	ל/הלן	HR/D	-	R	dort	-
+2a:10.21	פָּרָה	פרה	HNcfsa	-	s	die Kuh	-
+2a:10.22	אַף	אף	HD	-	F	so auch	-
+2a:10.23	כָּאן	כאן	HD	-	R	hier	-
+2a:10.24	פָּרָה	פרה	HNcfsa	-	s	die Kuh	-
+2a:10.25	וּמָה	ו/מה	HC/Pi	-	F	und wie	-
+2a:10.26	כָּאן	כאן	HD	-	R	hier	-
+2a:10.27	פְּרִישָׁה	פרישה	HNcfsa	-	s	Absonderung	-
+2a:10.28	אַף	אף	HD	-	F	so auch	-
+2a:10.29	לְהַלָּן	ל/הלן	HR/D	-	R	dort	-
+2a:10.30	פְּרִישָׁה	פרישה	HNcfsa	-	s	Absonderung	-
+88a:1.1	מִפְּנֵי	מפני	HR	-	l	weil	-
+88a:1.2	שֶׁצָּרִיךְ	ש/צריך	HTr/Aamsa	-	H	man muss	-
+88a:1.3	לוֹמַר	ל/אמר	HR/Vqc	-	I	sagen	-
+88a:1.4	הַבְדָּלָה	הבדלה	HNcfsa	-	o	die Hawdala	-
+88a:1.5	בְּחוֹנֵן	ב/חנן	HR/Vqrmsa	-	q	im Segen „der gewährt“	חונן הדעת bezeichnet den Segen des Achtzehngebets, in den die Hawdala eingefügt wird.
+88a:1.6	הַדָּעַת	ה/דעת	HTd/Ncfsa	-	o	die Erkenntnis	חונן הדעת bezeichnet den Segen des Achtzehngebets, in den die Hawdala eingefügt wird.
+88a:1.7	תַּנָּאֵי	תנא	ANcmpc	-	y	eine Frage der Tannaiten	Die Kurzform תנאי היא verweist auf eine Streitfrage unter Tannaiten. Die feminine Kopula setzt eine Streitfrage als Bezug voraus.
+88a:1.8	הִיא	היא	APp3fs	-	K	ist es	Die Kurzform תנאי היא verweist auf eine Streitfrage unter Tannaiten. Die feminine Kopula setzt eine Streitfrage als Bezug voraus.
+88a:1.9	דְּתַנְיָא	ד/תני	ATr/Vqsfsa	-	q	denn es wird gelehrt	-
+88a:1.10	כׇּל	כל	HNcmsc	-	z	alle	-
+88a:1.11	חַיָּיבֵי	חייב	HAampc	-	s	Verpflichteten zu	-
+88a:1.12	טְבִילוֹת	טבילה	HNcfpa	-	g	Tauchbädern	-
+88a:1.13	טוֹבְלִין	טבל	HVqrmpa	-	p	tauchen ein	-
+88a:1.14	כְּדַרְכָּן	כ/דרך	HR/Ncmsc/Sp3fp	-	d	wie gewohnt	-
+88a:1.15	בְּיוֹם	ב/יום	HR/Ncmsc	-	D	am Tag der	-
+88a:1.16	הַכִּפּוּרִים	ה/כפורים	HTd/Ncmpa	-	g	Versöhnung	-
+88a:1.17	נִדָּה	נדה	HNcfsa	-	s	eine Menstruierende	-
+88a:1.18	וְיוֹלֶדֶת	ו/ילד	HC/Vqrfsa	-	s	und eine Wöchnerin	-
+88a:1.19	טוֹבְלוֹת	טבל	HVqrfpa	-	p	tauchen ein	-
+88a:1.20	כְּדַרְכָּן	כ/דרך	HR/Ncmsc/Sp3fp	-	d	wie gewohnt	-
+88a:1.21	בְּלֵילֵי	ב/ליל	HR/Ncmpc	-	D	in den Nächten des	-
+88a:1.22	יוֹם	יום	HNcmsc	-	g	Tages der	-
+88a:1.23	הַכִּפּוּרִים	ה/כפורים	HTd/Ncmpa	-	g	Versöhnung	-
+88a:2.1	בַּעַל	בעל	HNcmsc	-	s	ein Mann mit	-
+88a:2.2	קֶרִי	קרי	HNcmsa	-	g	Samenerguss	-
+88a:2.3	טוֹבֵל	טבל	HVqrmsa	-	p	darf eintauchen	-
+88a:2.4	וְהוֹלֵךְ	ו/הלך	HC/Vqrmsa	-	H	und zwar weiterhin	והולך bezeichnet hier die fortdauernde Möglichkeit des Tauchbades.
+88a:2.5	עַד	עד	HR	-	r	bis	-
+88a:2.6	הַמִּנְחָה	ה/מנחה	HTd/Ncfsa	-	B	zum Nachmittagsgebet	-
+88a:2.7	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+88a:2.8	יוֹסֵי	יוסי	HNp	-	S	Jose	-
+88a:2.9	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+88a:2.10	כׇּל	כל	HNcmsc	-	z	den ganzen	-
+88a:2.11	הַיּוֹם	ה/יום	HTd/Ncmsa	-	D	Tag	-
+88a:2.12	כּוּלּוֹ	כל	HNcmsc/Sp3ms	-	A	hindurch	-
+88a:3.1	וּרְמִינְהוּ	ו/רמי	AC/Vqv2ms/Sp3mp	-	j	und halte ihnen entgegen	Die zweite Baraita kehrt die zuvor genannten Fristen um. Die aramäische Formel leitet den Einwand ein.
+88a:3.2	הַזָּב	ה/זוב	HTd/Vqrmsa	-	s	der Mann mit Ausfluss	-
+88a:3.3	וְהַזָּבָה	ו/ה/זוב	HC/Td/Vqrfsa	-	s	und die Frau mit Ausfluss	-
+88a:3.4	הַמְצוֹרָע	ה/צרע	HTd/VPrmsa	-	s	der Aussätzige	-
+88a:3.5	וְהַמְצוֹרַעַת	ו/ה/צרע	HC/Td/VPrfsa	-	s	und die Aussätzige	-
+88a:3.6	וּבוֹעֵל	ו/בעל	HC/Vqrmsc	-	s	und wer Verkehr hat mit	בועל ist ein Partizip mit Objekt. בעל ist das Bezugswort einer Nominalverbindung.
+88a:3.7	נִדָּה	נדה	HNcfsa	-	o	einer Menstruierenden	-
+88a:3.8	וּטְמֵא	ו/טמא	HC/Aamsc	-	s	und der Unreine durch	-
+88a:3.9	מֵת	מת	HNcmsa	-	g	einen Toten	-
+88a:3.10	טוֹבְלִין	טבל	HVqrmpa	-	p	tauchen ein	-
+88a:3.11	כְּדַרְכָּן	כ/דרך	HR/Ncmsc/Sp3fp	-	d	wie gewohnt	-
+88a:3.12	בְּיוֹם	ב/יום	HR/Ncmsc	-	D	am Tag der	-
+88a:3.13	הַכִּפּוּרִים	ה/כפורים	HTd/Ncmpa	-	g	Versöhnung	-
+88a:3.14	נִדָּה	נדה	HNcfsa	-	s	eine Menstruierende	-
+88a:3.15	וְיוֹלֶדֶת	ו/ילד	HC/Vqrfsa	-	s	und eine Wöchnerin	-
+88a:3.16	טוֹבְלוֹת	טבל	HVqrfpa	-	p	tauchen ein	-
+88a:3.17	כְּדַרְכָּן	כ/דרך	HR/Ncmsc/Sp3fp	-	d	wie gewohnt	-
+88a:3.18	בְּלֵילֵי	ב/ליל	HR/Ncmpc	-	D	in den Nächten des	-
+88a:3.19	יוֹם	יום	HNcmsc	-	g	Tages der	-
+88a:3.20	הַכִּפּוּרִים	ה/כפורים	HTd/Ncmpa	-	g	Versöhnung	-
+88a:3.21	בַּעַל	בעל	HNcmsc	-	s	ein Mann mit	בועל ist ein Partizip mit Objekt. בעל ist das Bezugswort einer Nominalverbindung.
+88a:3.22	קֶרִי	קרי	HNcmsa	-	g	Samenerguss	-
+88a:3.23	טוֹבֵל	טבל	HVqrmsa	-	p	darf eintauchen	-
+88a:3.24	וְהוֹלֵךְ	ו/הלך	HC/Vqrmsa	-	H	und zwar weiterhin	והולך bezeichnet hier die fortdauernde Möglichkeit des Tauchbades.
+88a:3.25	כׇּל	כל	HNcmsc	-	z	den ganzen	-
+88a:3.26	הַיּוֹם	ה/יום	HTd/Ncmsa	-	D	Tag	-
+88a:3.27	כּוּלּוֹ	כל	HNcmsc/Sp3ms	-	A	hindurch	-
+88a:3.28	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+88a:3.29	יוֹסֵי	יוסי	HNp	-	S	Jose	-
+88a:3.30	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+88a:3.31	מִן	מן	HR	-	r	von	-
+88a:3.32	הַמִּנְחָה	ה/מנחה	HTd/Ncfsa	-	B	dem Nachmittagsgebet	-
+88a:3.33	וּלְמַעְלָה	ו/ל/מעלה	HC/R/D	-	D	an	-
+88a:3.34	אֵין	אין	HTn	-	m	nicht	-
+88a:3.35	יָכוֹל	יכל	HVqp3ms	-	H	kann er	-
+88a:3.36	לִטְבּוֹל	ל/טבל	HR/Vqc	-	I	eintauchen	-
+88a:4.1	לָא	לא	ATn	-	m	kein	-
+88a:4.2	קַשְׁיָא	קשיא	ANcfsd	-	y	Widerspruch	-
+88a:4.3	הָא	הא	APdxfs	-	h	diese Aussage	הא ... הא unterscheidet den Fall nach dem Schlussgebet von dem vor dem Gebet.
+88a:4.4	דְּצַלִּי	ד/צלי	ATr/Vpp3ms	-	p	falls er gebetet hat	-
+88a:4.5	תְּפִלַּת	תפילה	HNcfsc	-	o	das Gebet zum	-
+88a:4.6	נְעִילָה	נעילה	HNcfsa	-	g	Abschluss	-
+88a:4.7	הָא	הא	APdxfs	-	h	jene Aussage	הא ... הא unterscheidet den Fall nach dem Schlussgebet von dem vor dem Gebet.
+88a:4.8	דְּלָא	ד/לא	ATr/Tn	-	m	falls er nicht	-
+88a:4.9	צַלִּי	צלי	AVpp3ms	-	p	gebetet hat	-
+88a:5.1	אִי	אי	AC	-	l	wenn	-
+88a:5.2	דְּצַלִּי	ד/צלי	ATr/Vpp3ms	-	p	er schon gebetet hat	-
+88a:5.3	מַאי	מאי	APi	-	f	was	-
+88a:5.4	טַעְמַיְיהוּ	טעם	ANcmsc/Sp3mp	-	s	ihre Begründung	-
+88a:5.5	דְּרַבָּנַן	ד/רבנן	ATr/Ncmpa	-	g	der Weisen	-
+88a:5.6	קָא	קא	AT	-	x	Aspektpartikel	-
+88a:5.7	סָבְרִי	סבר	AVqrmpa	-	p	meinen	-
+88a:5.8	רַבָּנַן	רבנן	ANcmpa	-	s	die Weisen	-
+88a:5.9	טְבִילָה	טבילה	HNcfsa	-	s	das Tauchbad	-
+88a:5.10	בִּזְמַנָּהּ	ב/זמן	HR/Ncmsc/Sp3fs	-	D	zu seiner Zeit	-
+88a:5.11	מִצְוָה	מצוה	HNcfsa	-	y	ein Gebot	-
+88a:6.1	מִכְּלָל	מן/כלל	HR/Ncmsc	-	j	folgt daraus	-
+88a:6.2	דְּרַבִּי	ד/רבי	ATr/Ncmsa	-	t	dass Rabbi	-
+88a:6.3	יוֹסֵי	יוסי	HNp	-	S	Jose	-
+88a:6.4	סָבַר	סבר	AVqp3ms	-	p	meinte	-
+88a:6.5	לָאו	לאו	ATn	-	m	kein	-
+88a:6.6	מִצְוָה	מצוה	HNcfsa	-	y	Gebot	-
+88a:6.7	וְהָתַנְיָא	ו/הא/תני	AC/T/Vqsfsa	-	j	aber es wird doch gelehrt	-
+88a:6.8	הֲרֵי	הרי	HT	-	h	angenommen	-
+88a:6.9	שֶׁהָיָה	ש/היה	HTr/Vqp3ms	-	H	es war	-
+88a:6.10	שֵׁם	שם	HNcmsa	-	s	der Gottesname	Das Suffix von עליו verweist auf den auf der Haut geschriebenen Gottesnamen.
+88a:6.11	כָּתוּב	כתב	HVqsmsa	-	p	geschrieben	-
+88a:6.12	עַל	על	HR	-	r	auf	-
+88a:6.13	בְּשָׂרוֹ	בשר	HNcmsc/Sp3ms	-	B	seiner Haut	-
+88a:6.14	הֲרֵי	הרי	HT	-	h	dann	-
+88a:6.15	זֶה	זה	HPdxms	-	s	dieser	-
+88a:6.16	לֹא	לא	HTn	-	m	nicht	-
+88a:6.17	יִרְחַץ	רחץ	HVqi3ms	-	p	soll er sich waschen	-
+88a:6.18	וְלֹא	ו/לא	HC/Tn	-	m	und nicht	-
+88a:6.19	יָסוּךְ	סוך	HVqi3ms	-	p	sich salben	-
+88a:6.20	וְלֹא	ו/לא	HC/Tn	-	m	und nicht	-
+88a:6.21	יַעֲמוֹד	עמד	HVqi3ms	-	p	stehen	-
+88a:6.22	בִּמְקוֹם	ב/מקום	HR/Ncmsc	-	R	am Ort des	-
+88a:6.23	הַטִּנּוֹפֶת	ה/טינופת	HTd/Ncfsa	-	g	Schmutzes	-
+88a:6.24	נִזְדַּמְּנָה	זמן	HVtp3fs	-	p	ergab sich	-
+88a:6.25	לוֹ	ל	HR/Sp3ms	-	i	für ihn	-
+88a:6.26	טְבִילַת	טבילה	HNcfsc	-	s	ein Tauchbad als	-
+88a:6.27	מִצְוָה	מצוה	HNcfsa	-	g	Gebot	-
+88a:6.28	כּוֹרֵךְ	כרך	HVqrmsa	-	p	wickelt er	-
+88a:6.29	עָלָיו	על	HR/Sp3ms	-	b	darüber	Das Suffix von עליו verweist auf den auf der Haut geschriebenen Gottesnamen.
+88a:6.30	גֶּמִי	גמי	HNcmsa	-	o	eine Binse	-
+88a:6.31	וְיוֹרֵד	ו/ירד	HC/Vqrmsa	-	p	und steigt hinab	-
+88a:6.32	וְטוֹבֵל	ו/טבל	HC/Vqrmsa	-	p	und taucht ein	-
+88a:6.33	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+88a:6.34	יוֹסֵי	יוסי	HNp	-	S	Jose	-
+88a:6.35	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+88a:6.36	יוֹרֵד	ירד	HVqrmsa	-	p	er steigt hinab	-
+88a:6.37	וְטוֹבֵל	ו/טבל	HC/Vqrmsa	-	p	und taucht ein	-
+88a:6.38	כְּדַרְכּוֹ	כ/דרך	HR/Ncmsc/Sp3ms	-	d	wie gewohnt	-
+88a:6.39	וּבִלְבַד	ו/בלבד	HC/D	-	l	vorausgesetzt	-
+88a:6.40	שֶׁלֹּא	ש/לא	HTr/Tn	-	m	dass er nicht	-
+88a:6.41	יְשַׁפְשֵׁף	שפשף	HVpi3ms	-	p	reibt	-
+88a:7.1	וְקַיְימָא	ו/קום	AC/Vqrfsa	-	p	und es steht fest	-
+88a:7.2	לַן	ל	AR/Sp1cp	-	i	für uns	-
+88a:7.3	דְּבִטְבִילָה	ד/ב/טבילה	HTr/R/Ncfsa	-	b	dass über das Tauchbad	Der ganze Satz טבילה בזמנה מצוה ist Gegenstand des Streits.
+88a:7.4	בִּזְמַנָּהּ	ב/זמן	HR/Ncmsc/Sp3fs	-	D	zu seiner Zeit	-
+88a:7.5	מִצְוָה	מצוה	HNcfsa	-	y	ein Gebot	Der ganze Satz טבילה בזמנה מצוה ist Gegenstand des Streits.
+88a:7.6	פְּלִיגִי	פלג	AVqrmpa	-	p	sie streiten	-
+88a:8.1	הָהִיא	ההיא	APdxfs	-	h	jene Aussage	-
+88a:8.2	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+88a:8.3	יוֹסֵי	יוסי	HNp	-	y	Jose	Die Auflösung unterscheidet Rabbi Jose bar Jehuda vom zuvor ohne Vatersnamen genannten Rabbi Jose.
+88a:8.4	בַּר	בר	ANcmsc	-	N	Sohn des	-
+88a:8.5	יְהוּדָה	יהודה	HNp	-	N	Jehuda	Die Auflösung unterscheidet Rabbi Jose bar Jehuda vom zuvor ohne Vatersnamen genannten Rabbi Jose.
+88a:8.6	הִיא	היא	APp3fs	-	K	ist es	-
+88a:8.7	דְּתַנְיָא	ד/תני	ATr/Vqsfsa	-	q	denn es wird gelehrt	-
+88a:8.8	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+88a:8.9	יוֹסֵי	יוסי	HNp	-	S	Jose	-
+88a:8.10	בַּר	בר	ANcmsc	-	N	Sohn des	-
+88a:8.11	יְהוּדָה	יהודה	HNp	-	N	Jehuda	-
+88a:8.12	אוֹמֵר	אמר	HVqrmsa	-	v	sagt	-
+88a:8.13	דַּיָּהּ	די	HNcmsc/Sp3fs	-	p	ihr genügt	-
+88a:8.14	לִטְבִילָה	ל/טבילה	HR/Ncfsa	-	i	für das Tauchbad	-
+88a:8.15	שֶׁתְּהֵא	ש/היה	HTr/Vqi3fs	-	p	dass es stattfindet	-
+88a:8.16	בָּאַחֲרוֹנָה	ב/ה/אחרון	HR/Td/Aafsa	-	D	zuletzt	-
+88a:9.1	תָּנוּ	תני	AVqp3mp	-	v	es lehrten	-
+88a:9.2	רַבָּנַן	רבנן	ANcmpa	-	S	die Weisen	-
+88a:9.3	הָרוֹאֶה	ה/ראה	HTd/Vqrmsa	-	s	wer erlebt	-
+88a:9.4	קֶרִי	קרי	HNcmsa	-	o	einen Samenerguss	-
+88a:9.5	בְּיוֹם	ב/יום	HR/Ncmsc	-	D	am Tag der	-
+88a:9.6	הַכִּפּוּרִים	ה/כפורים	HTd/Ncmpa	-	g	Versöhnung	-
+88a:9.7	יוֹרֵד	ירד	HVqrmsa	-	p	steigt hinab	-
+88a:9.8	וְטוֹבֵל	ו/טבל	HC/Vqrmsa	-	p	und taucht ein	-
+88a:9.9	וְלָעֶרֶב	ו/ל/ה/ערב	HC/R/Td/Ncmsa	-	D	und am Abend	Der Einwand wiederholt לערב. Die Korrektur מבערב verlegt das Abreiben auf den Vorabend.
+88a:9.10	יְשַׁפְשֵׁף	שפשף	HVpi3ms	-	p	soll er abreiben	-
+88a:9.11	לְעֶרֶב	ל/ערב	HR/Ncmsa	-	q	am Abend	Der Einwand wiederholt לערב. Die Korrektur מבערב verlegt das Abreiben auf den Vorabend.
+88a:9.12	מַאי	מאי	APi	-	s	was	-
+88a:9.13	דַּהֲוָה	ד/הוי	ATr/Vqp3ms	-	p	geschehen ist	-
+88a:9.14	הֲוָה	הוי	AVqp3ms	-	p	ist geschehen	-
+88a:9.15	אֶלָּא	אלא	AC	-	j	vielmehr	-
+88a:9.16	אֵימָא	אמר	AVqv2ms	-	v	sage	-
+88a:9.17	מִבָּעֶרֶב	מן/ב/ה/ערב	HR/R/Td/Ncmsa	-	D	schon am Vorabend	Der Einwand wiederholt לערב. Die Korrektur מבערב verlegt das Abreiben auf den Vorabend.
+88a:9.18	יְשַׁפְשֵׁף	שפשף	HVpi3ms	-	p	soll er abreiben	-
+88a:9.19	קָא	קא	AT	-	x	Aspektpartikel	-
+88a:9.20	סָבַר	סבר	AVqp3ms	-	p	er meint	-
+88a:9.21	מִצְוָה	מצוה	HNcfsa	-	y	ein Gebot	-
+88a:9.22	לְשַׁפְשֵׁף	ל/שפשף	HR/Vpc	-	I	abzureiben	-
+88a:10.1	תָּנֵי	תני	AVqrmsa	-	v	trägt vor	תני ist das Verb des Vortragens. תנא bezeichnet die Person, die den Lehrsatz vorträgt.
+88a:10.2	תַּנָּא	תנא	ANcmsd	-	S	ein Tradent	תני ist das Verb des Vortragens. תנא bezeichnet die Person, die den Lehrsatz vorträgt.
+88a:10.3	קַמֵּיהּ	קדם	AR/Sp3ms	-	b	vor ihm	-
+88a:10.4	דְּרַב	ד/רב	ATr/Ncmsa	-	t	Rav	-
+88a:10.5	נַחְמָן	נחמן	ANp	-	g	Nachman	-
+88a:10.6	הָרוֹאֶה	ה/ראה	HTd/Vqrmsa	-	s	wer erlebt	-
+88a:10.7	קֶרִי	קרי	HNcmsa	-	o	einen Samenerguss	-
+88a:10.8	בְּיוֹם	ב/יום	HR/Ncmsc	-	D	am Tag der	-
+88a:10.9	הַכִּפּוּרִים	ה/כפורים	HTd/Ncmpa	-	g	Versöhnung	-
+88a:10.10	עֲוֹנוֹתָיו	עון	HNcmpc/Sp3ms	-	s	seine Sünden	-
+88a:10.11	מְחוּלִין	מחל	HVqsmpa	-	p	vergeben	-
+88a:10.12	לוֹ	ל	HR/Sp3ms	-	i	ihm	-
+88a:10.13	וְהָתַנְיָא	ו/הא/תני	AC/T/Vqsfsa	-	j	aber es wird doch gelehrt	-
+88a:10.14	עֲוֹנוֹתָיו	עון	HNcmpc/Sp3ms	-	s	seine Sünden	-
+88a:10.15	סְדוּרִין	סדר	HVqsmpa	-	p	aufgereiht	Die Frage nimmt סדורין aus der zweiten Überlieferung auf. Erst der Infinitiv לימחל gibt der Antwort die Richtung „zur Vergebung bereit“.
+88a:10.16	מַאי	מאי	APi	-	f	was bedeutet	-
+88a:10.17	סְדוּרִין	סדר	HVqsmpa	-	q	„aufgereiht“	Die Frage nimmt סדורין aus der zweiten Überlieferung auf. Erst der Infinitiv לימחל gibt der Antwort die Richtung „zur Vergebung bereit“.
+88a:10.18	סְדוּרִין	סדר	HVqsmpa	-	p	bereit	Die Frage nimmt סדורין aus der zweiten Überlieferung auf. Erst der Infinitiv לימחל gibt der Antwort die Richtung „zur Vergebung bereit“.
+88a:10.19	לִימָּחֵל	ל/מחל	HR/VNc	-	I	vergeben zu werden	-
+88a:11.1	תָּנָא	תנא	ANcmsd	-	s	ein Lehrer	-
+88a:11.2	דְּבֵי	ד/בית	ATr/Ncmsc	-	g	aus der Schule von	-
+88a:11.3	רַבִּי	רבי	HNcmsa	-	t	Rabbi	-
+88a:11.4	יִשְׁמָעֵאל	ישמעאל	HNp	-	g	Jischmael	-
+88a:11.5	הָרוֹאֶה	ה/ראה	HTd/Vqrmsa	-	s	wer erlebt	-
+88a:11.6	קֶרִי	קרי	HNcmsa	-	o	einen Samenerguss	-
+88a:11.7	בְּיוֹם	ב/יום	HR/Ncmsc	-	D	am Tag der	-
+88a:11.8	הַכִּפּוּרִים	ה/כפורים	HTd/Ncmpa	-	g	Versöhnung	-
+88a:11.9	יִדְאַג	דאג	HVqi3ms	-	p	soll besorgt sein	-
+88a:11.10	כׇּל	כל	HNcmsc	-	z	das ganze	-
+88a:11.11	הַשָּׁנָה	ה/שנה	HTd/Ncfsa	-	D	Jahr	-
+88a:11.12	כּוּלָּהּ	כל	HNcmsc/Sp3fs	-	A	hindurch	-
+88a:11.13	וְאִם	ו/אם	HC/C	-	l	und wenn	-
+88a:11.14	עָלְתָה	עלה	HVqp3fs	-	p	verstrichen ist	-
+88a:11.15	לוֹ	ל	HR/Sp3ms	-	i	für ihn	-
+88a:11.16	שָׁנָה	שנה	HNcfsa	-	s	ein Jahr	-
+88a:11.17	מוּבְטָח	בטח	HVHrmsa	-	p	ist zugesichert	-
+88a:11.18	לוֹ	ל	HR/Sp3ms	-	i	ihm	-
+88a:11.19	שֶׁהוּא	ש/הוא	HTr/Pp3ms	-	s	dass er	-
+88a:11.20	בֶּן	בן	HNcmsc	-	y	Angehöriger der	-
+88a:11.21	הָעוֹלָם	ה/עולם	HTd/Ncmsa	-	g	Welt	-
+88a:11.22	הַבָּא	ה/בוא	HTd/Vqrmsa	-	a	der kommenden	-
+88a:11.23	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+88a:11.24	רַב	רב	ANcmsa	-	t	Rav	-
+88a:11.25	נַחְמָן	נחמן	ANp	-	S	Nachman	-
+88a:11.26	בַּר	בר	ANcmsc	-	N	Sohn des	-
+88a:11.27	יִצְחָק	יצחק	HNp	-	N	Isaak	-
+88a:11.28	תֵּדַע	ידע	HVqi2ms	-	p	daran erkennst du	-
+88a:11.29	שֶׁכׇּל	ש/כל	HTr/Ncmsc	-	z	dass die ganze	-
+88a:11.30	הָעוֹלָם	ה/עולם	HTd/Ncmsa	-	s	Welt	-
+88a:11.31	כּוּלּוֹ	כל	HNcmsc/Sp3ms	-	A	insgesamt	-
+88a:11.32	רָעֵב	רעב	HAamsa	-	y	hungrig	-
+88a:11.33	וְהוּא	ו/הוא	HC/Pp3ms	-	s	und er	-
+88a:11.34	שָׂבֵעַ	שבע	HAamsa	-	y	satt	-
+88a:11.35	כִּי	כי	AC	-	l	als	-
+88a:11.36	אֲתָא	אתי	AVqp3ms	-	p	er kam	-
+88a:11.37	רַב	רב	ANcmsa	-	t	Rav	-
+88a:11.38	דִּימִי	דימי	ANp	-	s	Dimi	-
+88a:11.39	אָמַר	אמר	AVqp3ms	-	v	sagte	-
+88a:11.40	מַפֵּישׁ	פוש	AVarmsa	-	p	er mehrt	Rav Dimi verbindet langes Leben mit Vermehrung. Die letzte Wendung wird auf Nachkommenschaft bezogen. Das Objekt ist nicht ausdrücklich genannt.
+88a:11.41	חַיֵּי	חיים	ANcmpa	-	o	Leben	Rav Dimi verbindet langes Leben mit Vermehrung. Die letzte Wendung wird auf Nachkommenschaft bezogen. Das Objekt ist nicht ausdrücklich genannt.
+88a:11.42	סָגֵי	סגי	AVqrmsa	-	p	er wächst	Rav Dimi verbindet langes Leben mit Vermehrung. Die letzte Wendung wird auf Nachkommenschaft bezogen. Das Objekt ist nicht ausdrücklich genannt.
+88a:11.43	וּמַסְגֵּי	ו/סגי	AC/Varmsa	-	p	und vermehrt	Rav Dimi verbindet langes Leben mit Vermehrung. Die letzte Wendung wird auf Nachkommenschaft bezogen. Das Objekt ist nicht ausdrücklich genannt.
