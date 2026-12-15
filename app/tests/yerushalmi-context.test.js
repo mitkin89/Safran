@@ -406,3 +406,86 @@ test('Niddah distinguishes similar forms and preserves checked sentence evidence
   const addresses = Object.keys(nid.units).map(a => JSON.parse(a));
   assert.deepEqual(addresses.filter(([ch]) => ch === 3), [[3, 0, 1]]);
 });
+
+test('Jerusalem Talmud distinguishes the functions of בעי and the place name Ai', () => {
+  for (const [name, ch, hal, sec, pos, word, gloss] of [
+    ['Avodah Zarah', 5, 10, 4, 39, 'בָּעֵי', 'fragt'],
+    ['Berakhot', 1, 1, 8, 5, 'בָּעֵי', 'bringt vor'],
+    ['Bava Metzia', 2, 4, 2, 39, 'בְּעֵי', 'sucht'],
+    ['Moed Katan', 3, 7, 18, 140, 'בָּעֵי', 'möchte'],
+    ['Sukkah', 5, 2, 4, 18, 'בָּעֵי', 'benötigt']
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name];
+    const reading = at(sec, pos, word, edition, ch, hal).analyses[0];
+    assert.match(reading.description, /Peʿal, aktives Partizip/);
+    assert.equal(reading.gloss, gloss, name);
+    if (name === 'Sukkah') assert.match(reading.note, /Sokoloff S. 108.*Satzbeleg/);
+  }
+  const sotah = window.YERUSHALMI_BOOKS['Jerusalem Talmud Sotah'];
+  const ai = at(6, 41, 'בָּעַי', sotah, 7, 5).analyses[0];
+  assert.equal(ai.lemma, 'עי');
+  assert.equal(ai.description, 'Ortsname');
+});
+
+test('Jerusalem Talmud distinguishes תני in quotations, commands and nouns', () => {
+  for (const [name, ch, hal, sec, pos, word, gloss, grammar] of [
+    ['Bava Metzia', 4, 1, 2, 31, 'וְתַנִּי', 'und trage vor', /Imperativ/],
+    ['Berakhot', 1, 1, 12, 27, 'וְתַנִּי', 'und er lehrte', /Perfekt/],
+    ['Avodah Zarah', 5, 4, 4, 44, 'דְתַנֵּי', 'wie gelehrt wird', /passives Partizip/],
+    ['Nazir', 8, 1, 3, 94, 'תְּנַי', 'Bedingung', /Hebr.*Substantiv/],
+    ['Shabbat', 7, 2, 17, 31, 'תַּנָּיֵ', 'ein Tradent', /Aram.*Substantiv/],
+    ['Shabbat', 7, 2, 17, 32, 'תַנֵּי', 'lehrt', /aktives Partizip/]
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name];
+    const reading = at(sec, pos, word, edition, ch, hal).analyses[0];
+    assert.equal(reading.gloss, gloss, name);
+    assert.match(reading.description, grammar);
+  }
+});
+
+test('Textual variants retain both the original tokens and a qualified reading', () => {
+  const eruvin = window.YERUSHALMI_BOOKS['Jerusalem Talmud Eruvin'];
+  for (const [i, word] of ['בְּקַרְ', 'תָּנִי'].entries()) {
+    const card = at(3, 42 + i, word, eruvin, 3, 2);
+    assert.equal(card.status, 'partial');
+    assert.equal(card.analyses[0].lemma, 'קרתני');
+    assert.ok(card.analyses[0].note.includes('Teil ' + (i + 1) + ' von 2'));
+  }
+  const yevamot = window.YERUSHALMI_BOOKS['Jerusalem Talmud Yevamot'];
+  const variant = at(3, 46, 'תני', yevamot, 10, 5);
+  assert.equal(variant.status, 'partial');
+  assert.match(variant.analyses[0].description, /Lesungsvorschlag/);
+  assert.match(variant.analyses[0].note, /Guggenheimer.*Anm. 129.*15,4,4/);
+});
+
+test('Jerusalem Talmud resolves homographs at the individual word position', () => {
+  for (const [name, ch, hal, sec, pos, word, gloss, grammar] of [
+    ['Kilayim', 5, 2, 3, 19, 'דַמְיָיא', 'gleicht, ist vergleichbar', /Partizip/],
+    ['Orlah', 2, 1, 5, 11, 'דְּמַייא', 'Demai', /Hebr.*Substantiv/],
+    ['Bava Metzia', 2, 5, 5, 12, 'דְמַיָיא', 'des Wassers', /Substantiv Pl/],
+    ['Kilayim', 9, 2, 4, 6, 'מָנוֹי', 'seine Kleider', /Suffix/],
+    ['Bava Kamma', 9, 5, 3, 21, 'מָנוֹי', 'Minen', /Geldeinheit/],
+    ['Nazir', 5, 3, 4, 177, 'יָבוּן', 'sie gaben', /Perfekt/],
+    ['Gittin', 6, 5, 5, 6, 'יָבוּן', 'sie sollen geben', /Imperfekt/],
+    ['Gittin', 4, 6, 3, 33, 'עַבְדֵּיהּ', 'seine Sklaven', /Substantiv.*Pl/],
+    ['Kiddushin', 3, 12, 7, 200, 'עַבְדֵּיהּ', 'er erklärte ihn', /Peʿal.*Suffix/]
+  ]) {
+    const edition = window.YERUSHALMI_BOOKS['Jerusalem Talmud ' + name];
+    const reading = at(sec, pos, word, edition, ch, hal).analyses[0];
+    assert.equal(reading.gloss, gloss, name);
+    assert.match(reading.description, grammar);
+  }
+});
+
+test('An attested Yerushalmi passage can still have unresolved morphology', () => {
+  const batra = window.YERUSHALMI_BOOKS['Jerusalem Talmud Bava Batra'];
+  const card = at(3, 42, 'מַפְקָה', batra, 9, 3);
+  assert.equal(card.status, 'partial');
+  assert.match(card.analyses[0].description, /Flexion offen/);
+  assert.match(card.analyses[0].note, /Sokoloff S. 205.*Satzbeleg/);
+
+  const sheni = window.YERUSHALMI_BOOKS['Jerusalem Talmud Maaser Sheni'];
+  const fragment = at(8, 20, 'נו', sheni, 2, 2);
+  assert.equal(fragment.status, 'partial');
+  assert.equal(fragment.analyses[0].gloss, 'Bedeutung offen');
+});
