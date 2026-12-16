@@ -121,8 +121,16 @@ window.LibrarySearch = (() => {
     let dictNamesP = null;
     const dictNames = () => (dictNamesP ??= Promise.resolve(O.dictList ? O.dictList() : []).then(d => ((d && d.list) || (Array.isArray(d) ? d : [])).map(x => x.name).filter(Boolean)).catch(() => []));
     let dictNamesV = []; dictNames().then(v => { dictNamesV = v; if (searchMode === 'links') renderSCats(true); });
+    // Korpusleiste der Textsuche: setzt die Kategorienauswahl; gleicher Korpus wie im Reiter „Wortmerkmale“
+    const CORPUS_CAT = {mishnah:'Mishnah', tosefta:'Tosefta', bavli:'Talmud/Bavli', yerushalmi:'Talmud/Yerushalmi', talmud:'Talmud/Bavli|Talmud/Yerushalmi'};
+    const syncCorpora = () => { const cur = sTitles.size ? null : [...sCats].sort().join('|'); for (const b of document.querySelectorAll('#sCorpora [data-sc-corpus]')) b.setAttribute('aria-pressed', String(b.dataset.scCorpus.split('|').sort().join('|') === cur)); };
+    const setTextCorpus = v => { sCats.clear(); sTitles.clear(); for (const c of v.split('|').filter(Boolean)) sCats.add(c); renderSCats(); };
+    $('#sCorpora')?.addEventListener('click', e => { const b = e.target.closest('[data-sc-corpus]'); if (!b) return; const v = b.dataset.scCorpus; setTextCorpus(v);
+      const g = v === 'Tanakh' ? '' : Object.entries(CORPUS_CAT).find(([k, c]) => k && c === v)?.[0]; if (v && g != null) window.LibraryTalmudSearch?.setCorpus?.(g); });
+    window.addEventListener('safran-word-corpus', e => { const v = e.detail === '' ? 'Tanakh' : CORPUS_CAT[e.detail]; if (v != null) setTextCorpus(v); });
     function renderSCats(filterOnly) {
       if (!filterOnly) renderSyntaxBooks();
+      syncCorpora();
       const f = $('#sCatFilter').value.trim().toLowerCase();
       const root = { name: '', path: '', children: new Map(), count: 0, titles: [] };
       for (const g of getGroups()) {
@@ -197,7 +205,7 @@ window.LibrarySearch = (() => {
       for (const [k, id] of Object.entries(GRAM_IDS)) { const el = $('#' + prefix + id); const v = el ? el.value : ''; g[k] = v; if (v) any = true; }
       return any ? g : null;
     }
-    $('#gClear').onclick = () => { for (const id of Object.values(GRAM_IDS)) $('#' + id).value = ''; $('#gError').hidden=true; };
+    $('#gClear').onclick = () => { for (const id of Object.values(GRAM_IDS)) $('#' + id).value = ''; if ($('#gRole')) $('#gRole').value = ''; $('#gError').hidden=true; };
     $('#gramBox').addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.tagName === 'SELECT') { e.preventDefault(); $('#gForm').requestSubmit(); } });
     // Verteilung des Suchworts auf die Bücher (Balkendiagramm, je Fassung eine Farbe)
     const DIST_COLORS = ['#4c78db', '#e8863a', '#e0b84a', '#5fb3a8', '#8a93a6', '#b86bc4', '#d9534f', '#6aa84f'];

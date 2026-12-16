@@ -44,6 +44,7 @@ window.LibraryTalmudSearch = (() => {
       if (stem.selectedOptions[0]?.disabled) stem.value = '';
       for (const o of tense.options) { const off = !!c && ['w', 'q', 'h'].includes(o.value); o.hidden = off; o.disabled = off; }
       if (tense.selectedOptions[0]?.disabled) tense.value = '';
+      const roleOn = c === 'bavli' || c === 'talmud'; $('#gRoleL').hidden = !roleOn; if (!roleOn) $('#gRole').value = ''; // Satzfunktion gibt es nur im Bavli
       for (const b of form.querySelectorAll('[data-gc]')) b.setAttribute('aria-pressed', String(b.dataset.gc === c));
     }
     // Mischna (Kaufmann, eigene Morphologie) und Tosefta (Wiener Handschrift, eigene Bestimmung) aus den Wortkarten-Daten
@@ -80,7 +81,7 @@ window.LibraryTalmudSearch = (() => {
       book.innerHTML += cat.books.map((b, i) => [b, i]).filter(([b]) => c === 'talmud' ? b.corpus !== 'tosefta' : b.corpus === c)
         .map(([b, i]) => `<option value="${i}">${esc((b.corpus === 'yerushalmi' ? t('Jeruschalmi') + ' ' : '') + b.title.replace(/^Jerusalem Talmud /, ''))}</option>`).join('');
     }
-    form.addEventListener('click', e => { const b = e.target.closest('[data-gc]'); if (!b) return; $('#gCorpus').value = b.dataset.gc; fillBooks().catch(() => {}); });
+    form.addEventListener('click', e => { const b = e.target.closest('[data-gc]'); if (!b) return; $('#gCorpus').value = b.dataset.gc; fillBooks().catch(() => {}); window.dispatchEvent(new CustomEvent('safran-word-corpus', {detail:b.dataset.gc})); });
     tierBar.addEventListener('click', e => { const b = e.target.closest('[data-tier]'); if (!b) return; const k = +b.dataset.tier; if (tiersOn.has(k)) tiersOn.delete(k); else tiersOn.add(k); if (!tiersOn.size) tiersOn.add(k); run(); });
     const params = () => { const g = {}; for (const [k, id] of Object.entries(IDS)) { const v = $('#' + id)?.value; if (v) g[k] = v; } return g; };
     const Morph = () => window.Morph, BMi = () => window.BavliMorph ? m => window.BavliMorph.mainIndex(m) : null;
@@ -108,8 +109,8 @@ window.LibraryTalmudSearch = (() => {
       results.slice(0, 300).forEach((r, i) => { Promise.resolve(r.ctx?.()).then(sn => { if (my === token && sn) ui.setSnippet(i, sn); }).catch(() => {}); });
     }
     async function run() {
-      const my = ++token, G = params(), q = $('#gQuery').value.trim(), c = corpus(), onlyBook = book.value === '' ? null : +book.value;
-      if (!Object.keys(G).length && !q) { $('#gError').hidden = false; $('#gError').textContent = t('Wähle Wortmerkmale oder gib ein Wort bzw. Lemma ein.'); return; }
+      const my = ++token, G = params(), q = $('#gQuery').value.trim(), c = corpus(), onlyBook = book.value === '' ? null : +book.value, role = $('#gRoleL').hidden ? '' : $('#gRole').value;
+      if (!Object.keys(G).length && !q && !role) { $('#gError').hidden = false; $('#gError').textContent = t('Wähle Wortmerkmale oder gib ein Wort bzw. Lemma ein.'); return; }
       $('#gError').hidden = true; $('#sInfo').textContent = t('Suche läuft …'); $('#sOut').innerHTML = '';
       const mi = BMi(), has = Object.keys(G).length, cache = new Map(), ok = code => { if (!has) return true; if (!cache.has(code)) cache.set(code, gramTest(G, gramOf(code, mi))); return cache.get(code); }, qf = fold(q);
       // Platzhalter: * beliebig viele, ? genau ein Buchstabe (auf Konsonanten)
@@ -126,7 +127,7 @@ window.LibraryTalmudSearch = (() => {
       }
       const K = await getKit(); if (my !== token) return;
       const {cat} = K, okCode = new Set(); cat.codes.forEach((code, i) => { if (i && ok(code)) okCode.add(i); });
-      const okBook = b => (onlyBook == null || b === onlyBook) && (c === 'talmud' ? cat.books[b].corpus !== 'tosefta' : cat.books[b].corpus === c);
+      const okBook = b => (onlyBook == null || b === onlyBook) && (role ? cat.books[b].corpus === 'bavli' : c === 'talmud' ? cat.books[b].corpus !== 'tosefta' : cat.books[b].corpus === c);
       const raw = [];
       if (q) { const ids = wild ? [...K.byFold].filter(([k]) => wild.test(fold(k))).flatMap(([, v]) => v) : K.byFold.get(K.fold(q)) || [], chunks = new Map(await Promise.all([...new Set(ids.map(i => i % cat.lch))].map(n => K.chunk('l' + n).then(x => [n, x]))));
         for (const li of ids) for (const [form, ci, packed] of chunks.get(li % cat.lch)?.[li] || []) if (okCode.has(ci) || !has) for (const p of K.unpack(packed)) raw.push([p, li, ci, form]); }
@@ -137,10 +138,18 @@ window.LibraryTalmudSearch = (() => {
         const seg = (p >> 2) >> 12, tok = (p >> 2) & 4095, s = cat.segs[seg], b = cat.books[s[0]], a = s[1], first = a.findIndex(Number.isInteger), split = Math.min(a.length - 1, first + 1), locPath = a.slice(0, split), label = a.slice(split).map(x => x + 1).join(':');
         const parts = locPath.map(x => x + 1); if (b.corpus === 'bavli' && window.Reader?.dafLabel) parts[0] = window.Reader.dafLabel(locPath[0]);
         const [lemma, lang] = cat.lemmas[li];
-        return {book:s[0], head:lemma, lang, form, code:cat.codes[ci], tier:p & 3, version:'merged', rel:relOf(b.title, 'merged'), path:a, locPath, label, where:[...parts, label].join(':') + ' · ' + t('Wort') + ' ' + (tok + 1),
+        return {book:s[0], tok, head:lemma, lang, form, code:cat.codes[ci], tier:p & 3, version:'merged', rel:relOf(b.title, 'merged'), path:a, locPath, label, where:[...parts, label].join(':') + ' · ' + t('Wort') + ' ' + (tok + 1),
           ctx:K.context ? () => K.context({unit:seg, token:tok, title:b.title, version:'merged', targetForms:{includes:() => true}}, 5).then(part => { if (!part) return null; const i = part.he.findIndex(w => w.on);
             return {before:(part.before ? '… ' : '') + part.he.slice(0, i).map(w => w.t).join(' ') + ' ', hit:part.he[i]?.t || form, after:' ' + part.he.slice(i + 1).map(w => w.t).join(' ') + (part.after ? ' …' : '')}; }) : null};
       });
+      if (role) { // Satzfunktion aus der Bavli-Wortbestimmung (gemara/<traktat>.js), je Traktat nachgeladen
+        $('#sInfo').textContent = t('Satzfunktionen werden geladen …');
+        const need = [...new Set(hits.map(h => h.book))], data = new Map(await Promise.all(need.map(b => { const title = cat.books[b].title, slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+          return load('gemara/' + slug + '.js', () => window.GEMARA_CARDS?.[title]).then(g => [b, g]).catch(() => [b, null]); })));
+        if (my !== token) return;
+        const roleOf = h => { const g = data.get(h.book), i = g?.units[JSON.stringify(h.path)]?.[h.tok], r = i == null ? null : g.readings[i]; return r?.[2]?.[0]?.[4] || ''; };
+        return show(my, hits.filter(h => roleOf(h) === role), t('Satzfunktion') + ': ' + t(role), b => short(cat.books[b].title));
+      }
       return show(my, hits, '', b => short(cat.books[b].title));
     }
     form.addEventListener('submit', e => { if (!corpus()) return; e.preventDefault(); e.stopImmediatePropagation(); run().catch(() => { $('#sInfo').textContent = t('Die Suche ist fehlgeschlagen.'); }); }, true);
