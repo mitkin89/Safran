@@ -339,6 +339,7 @@ window.LibrarySearch = (() => {
         }
         if(sBusy()){void O.cancelSearch();searchId++;searchPending=false;sSetBusy();$('#sProgress').hidden=true;}
         $('#sxKinds [data-syntax-kind="'+(record.type==='word'?'word':'clause')+'"]').click();
+        if(record.type==='word')await window.LibraryTalmudSearch?.setCorpus?.(record.corpus||''); // gespeichertes Muster: Korpus zuerst, dann dessen Bücher
         $(selector).value=record.book;
         const setGram=(gram,prefix='')=>{for(const [key,id]of Object.entries(GRAM_IDS))$('#'+prefix+id).value=gram?.[key]||'';};
         if(record.type==='word'){$('#gQuery').value=record.query;setGram(record.gram);$('#gError').hidden=true;return;}
@@ -351,7 +352,7 @@ window.LibrarySearch = (() => {
     window.LibrarySyntaxPatterns.create({
       root:$('#sxSavedPatterns'),esc,t:(...args)=>I18N.t(...args),storage:localStorage,files:window.api,
       capture:()=>{
-        if(!$('#gForm').hidden)return {type:'word',book:$('#gBook').value,query:$('#gQuery').value,gram:gramParams()||{}};
+        if(!$('#gForm').hidden)return {type:'word',corpus:$('#gCorpus').value,book:$('#gBook').value,query:$('#gQuery').value,gram:gramParams()||{}};
         if($('#sxAdvanced').checked){
           if(!syntaxBuilder.valid())throw Error(syntaxBuilder.error()||'Ungültiges Suchmuster.');
           return {type:'advanced',book:$('#sxAdvancedBook').value,pattern:syntaxBuilder.query()};
@@ -480,7 +481,7 @@ window.LibrarySearch = (() => {
         }
         return `<div class="muted">${labels.join(' · ')}</div>`;
       }).join('');
-      if (r.external) return `<div class="sres${extra || ''}" data-i="${i}"><span class="t">${esc(r.title)}</span> <span class="muted">${esc(r.where)}${r.note ? ' · ' + r.note : ''}</span>${r.tier != null ? ` <span class="tsTier t${r.tier}">${esc(I18N.t(r.tierLabel))}</span>` : ''}<div class="snip" dir="rtl" lang="he">${esc(sn.before)}<mark>${esc(sn.hit)}</mark>${esc(sn.after)}</div></div>`; // Grammatiksuche in Mischna, Tosefta, Talmud (library-talmud-search.js)
+      if (r.external) return `<div class="sres${extra || ''}" data-i="${i}"><span class="t">${esc(r.title)}</span> <span class="muted">${esc(r.where)}${r.note ? ' · ' + r.note : ''}</span>${r.tier != null ? ` <span class="tsTier t${r.tier}">${esc(I18N.t(r.tierLabel))}</span>` : ''}<div class="snip" dir="rtl" lang="he">${esc(sn.before)}<mark${r.head ? ` class="wcLink" title="${esc(I18N.t('Wortkarte öffnen'))}"` : ''}>${esc(sn.hit)}</mark>${esc(sn.after)}</div></div>`; // Grammatiksuche in Mischna, Tosefta, Talmud (library-talmud-search.js)
       return `<div class="sres${extra || ''}" data-i="${i}"><span class="t">${esc(r.title)}</span> <span class="muted">${esc(r.where)} · <span class="badge ${r.kind}">${KIND_LABEL[r.kind]}</span>${esc(shortVer(r.versionTitle))}</span><div class="snip" dir="${r.kind === 'he' ? 'rtl' : 'ltr'}">${r.parts ? r.parts.map(x => x.m ? `<mark>${esc(x.t)}</mark>` : esc(x.t)).join('') : `${esc(sn.before)}<mark>${esc(sn.hit)}</mark>${esc(sn.after)}`}</div>${roles}${window.SyntaxExplanation.render(r.explanation,{esc,t:(...args)=>I18N.t(...args)})}${window.SyntaxTree.render(r.sentenceTree,{esc,t:(...args)=>I18N.t(...args)})}</div>`;
     };
     const sKindOrder = () => (I18N.lang === 'de' ? ['de', 'en', 'he', 'other'] : I18N.lang === 'he' ? ['he', 'de', 'en', 'other'] : ['en', 'de', 'he', 'other']);
@@ -616,7 +617,7 @@ window.LibrarySearch = (() => {
       // Satzausschnitt eines externen Treffers nachtragen (Kontext wird nachgeladen)
       setSnippet(i, snippet) {
         if (!sResults[i]?.external) return; sResults[i].snippet = snippet;
-        const el = $('#sOut').querySelector(`.sres[data-i="${i}"] .snip`); if (el) el.innerHTML = esc(snippet.before) + '<mark>' + esc(snippet.hit) + '</mark>' + esc(snippet.after);
+        const el = $('#sOut').querySelector(`.sres[data-i="${i}"] .snip`); if (el) el.innerHTML = esc(snippet.before) + (sResults[i].head ? `<mark class="wcLink" title="${esc(I18N.t('Wortkarte öffnen'))}">` : '<mark>') + esc(snippet.hit) + '</mark>' + esc(snippet.after);
       },
       researchSnapshot: () => ({ params: lastSearch, hits: sResults.slice(0, 200), complete: !sBusy() && !sSumState?.res?.cancelled && sResults.length <= 200 && !(sSumState?.res?.truncated), total: sResults.length }),
       mode: () => searchMode,

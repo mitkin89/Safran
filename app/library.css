@@ -3916,3 +3916,4 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .tsTier.t3 { background: #c0763033; border-color: #c0763088; }
 .gTiers .tsTier { font-size: 12px; padding: 2px 9px; cursor: pointer; }
 .gTiers .tsTier[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
+.sres mark.wcLink { cursor: pointer; text-decoration: underline dotted; }

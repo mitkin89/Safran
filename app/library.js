@@ -3206,6 +3206,7 @@
     const el = e.target.closest('.sres');
     if (!el || e.target.closest('.sxExplain, .sxSourceTree')) return;
     const r = searchUI.resultAt(+el.dataset.i, el.dataset.cp);
+    if (r?.external && r.head && e.target.closest('mark')) { wordCardsUI.openCorpusForms(r.head, false, 'card'); return; } // Trefferwort → Wortkarte
     const entry = entries.find(x => x.rel === r.rel);
     if (!entry) return;
     { const tg = { rel: r.rel, sectionPath: r.loc && r.loc.path, rowLabel: r.loc ? r.loc.label : undefined }, gg = groupsByKey.get(keyOf(entry)); if (e.metaKey || e.ctrlKey) openGroupBg(gg, tg); else openGroup(gg, tg, false); }

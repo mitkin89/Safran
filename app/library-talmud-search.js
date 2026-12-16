@@ -97,7 +97,7 @@ window.LibraryTalmudSearch = (() => {
       tierBar.hidden = !hits.some(h => h.tier != null);
       tierBar.innerHTML = `<span class="muted">${esc(t('Herkunft'))}:</span> ` + TIERS.map((l, i) => tierN[i] ? `<button type="button" class="tsTier t${i}" data-tier="${i}" aria-pressed="${tiersOn.has(i)}">${esc(t(l))} <small>${tierN[i].toLocaleString(I18N.loc)}</small></button>` : '').join(' ');
       const results = shown.map(h => ({external:true, kind:'he', title:bookName(h.book), versionTitle:h.version || '', rel:h.rel, path:h.path, loc:{path:h.locPath, label:h.label}, where:h.where,
-        note:`<bdi lang="he">${esc(h.head)}</bdi>${h.lang === 'A' ? ' (' + esc(t('aram.')) + ')' : ''}${h.code ? ' · ' + esc(desc(h.code)) : ''}`, tier:h.tier, tierLabel:h.tier != null ? TIERS[h.tier] : '',
+        note:`<bdi lang="he">${esc(h.head)}</bdi>${h.lang === 'A' ? ' (' + esc(t('aram.')) + ')' : ''}${h.code ? ' · ' + esc(desc(h.code)) : ''}`, head:h.head, tier:h.tier, tierLabel:h.tier != null ? TIERS[h.tier] : '',
         snippet:{before:'', hit:h.form || '', after:''}, words:h.form ? [h.form] : [], ctx:h.ctx}));
       const stats = [...counts].map(([b, n]) => ({title:bookName(b), n}));
       const titleToBook = new Map([...counts.keys()].map(b => [bookName(b), b]));
@@ -112,9 +112,12 @@ window.LibraryTalmudSearch = (() => {
       if (!Object.keys(G).length && !q) { $('#gError').hidden = false; $('#gError').textContent = t('Wähle Wortmerkmale oder gib ein Wort bzw. Lemma ein.'); return; }
       $('#gError').hidden = true; $('#sInfo').textContent = t('Suche läuft …'); $('#sOut').innerHTML = '';
       const mi = BMi(), has = Object.keys(G).length, cache = new Map(), ok = code => { if (!has) return true; if (!cache.has(code)) cache.set(code, gramTest(G, gramOf(code, mi))); return cache.get(code); }, qf = fold(q);
+      // Platzhalter: * beliebig viele, ? genau ein Buchstabe (auf Konsonanten)
+      const wild = /[*?]/.test(q) ? new RegExp('^' + q.split('').map(ch => ch === '*' ? '.*' : ch === '?' ? '.' : fold(ch)).join('') + '$') : null;
+      const qm = x => wild ? wild.test(fold(x)) : fold(x) === qf;
       if (RAB[c]) {
         const {D, byCorpus, forms} = await getMT(); if (my !== token) return;
-        const hits = byCorpus[RAB[c]].filter(h => (onlyBook == null || h.w === onlyBook) && (!q || fold(h.head) === qf || fold(h.form) === qf) && ok(h.code)).map(h => {
+        const hits = byCorpus[RAB[c]].filter(h => (onlyBook == null || h.w === onlyBook) && (!q || qm(h.head) || qm(h.form)) && ok(h.code)).map(h => {
           const [w, path, label] = D.places[h.loc], [title, version, rel] = D.works[w], parts = path.filter(n => n !== '').map(n => typeof n === 'number' ? n + 1 : n);
           return {book:w, head:h.head, form:h.form, code:h.code, tier:h.tier, version, rel, path:[...path, +label - 1], locPath:path, label, where:[...parts, label].join(':') + ' · ' + t('Wort') + ' ' + (h.tok + 1),
             ctx:() => { const a = forms.get(h.loc) || [], from = Math.max(0, h.tok - 5), to = Math.min(a.length, h.tok + 6), pick = (x, y) => a.slice(x, y).filter(Boolean).join(' '); return {before:(from > 0 ? '… ' : '') + pick(from, h.tok) + ' ', hit:a[h.tok] || h.form, after:' ' + pick(h.tok + 1, to) + (to < a.length ? ' …' : '')}; }};
@@ -125,7 +128,7 @@ window.LibraryTalmudSearch = (() => {
       const {cat} = K, okCode = new Set(); cat.codes.forEach((code, i) => { if (i && ok(code)) okCode.add(i); });
       const okBook = b => (onlyBook == null || b === onlyBook) && (c === 'talmud' ? cat.books[b].corpus !== 'tosefta' : cat.books[b].corpus === c);
       const raw = [];
-      if (q) { const ids = K.byFold.get(K.fold(q)) || [], chunks = new Map(await Promise.all([...new Set(ids.map(i => i % cat.lch))].map(n => K.chunk('l' + n).then(x => [n, x]))));
+      if (q) { const ids = wild ? [...K.byFold].filter(([k]) => wild.test(fold(k))).flatMap(([, v]) => v) : K.byFold.get(K.fold(q)) || [], chunks = new Map(await Promise.all([...new Set(ids.map(i => i % cat.lch))].map(n => K.chunk('l' + n).then(x => [n, x]))));
         for (const li of ids) for (const [form, ci, packed] of chunks.get(li % cat.lch)?.[li] || []) if (okCode.has(ci) || !has) for (const p of K.unpack(packed)) raw.push([p, li, ci, form]); }
       else { const chunks = new Map(await Promise.all([...new Set([...okCode].map(ci => ci % cat.cch))].map(n => K.chunk('c' + n).then(x => [n, x]))));
         for (const ci of okCode) for (const [li, packed] of chunks.get(ci % cat.cch)?.[ci] || []) for (const p of K.unpack(packed)) raw.push([p, li, ci, '']); }
@@ -143,6 +146,7 @@ window.LibraryTalmudSearch = (() => {
     form.addEventListener('submit', e => { if (!corpus()) return; e.preventDefault(); e.stopImmediatePropagation(); run().catch(() => { $('#sInfo').textContent = t('Die Suche ist fehlgeschlagen.'); }); }, true);
     for (const g of $('#gStem').querySelectorAll('optgroup')) g.label = t(g.label); // Sprache der Oberfläche
     applyCaps('');
+    window.LibraryTalmudSearch.setCorpus = c => { $('#gCorpus').value = c; return fillBooks().catch(() => {}); };
     return {run};
   }
   return {create, gramOf, gramTest};
