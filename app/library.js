@@ -4224,6 +4224,8 @@
     apToggle(true); ++AP.token; AP.key = '';
     $('#apTitle').textContent = rcT(corpus, 'Kategorie in der Mischna'); $('#apNav').innerHTML = '';
     const box = document.createElement('div'); box.className = 'apC'; $('#apBody').replaceChildren(box); $('#allPanel').scrollTop = 0;
+    // dieselbe Kategorienauswahl wie in der Kapitelübersicht: von hier direkt zu einer anderen Kategorie
+    { const TH = window.LibraryThings; if (TH) { box.insertAdjacentHTML('beforebegin', apRcPick(TH, corpus)); const sel = $('#apBody .apRcSel'); if (sel) sel.value = code; } }
     apRabbinicSearch(box, code, corpus, pre);
   }
   const apThPick = TH => `<div class="apThPick"><select class="apThSel" aria-label="${esc(I18N.t('Kategorie im ganzen Tanach suchen'))}"><option value="">${esc(I18N.t('Feinere Kategorie im Tanach suchen …'))}</option>${TH.codes().filter(c => !c.startsWith('003')).map(c => `<option value="${esc(c)}">${'\u2003'.repeat(Math.max(0, c.length / 3 - 2))}${esc(TH.name(c).de)}</option>`).join('')}</select> ${apIdxBtn()}</div>`;
@@ -4231,6 +4233,7 @@
     apToggle(true); ++AP.token; AP.key = ''; // laufendes Rendern der Seitenleiste abbrechen; „Zurück“ zeigt wieder die Stelle
     $('#apTitle').textContent = I18N.t('Kategorie im Tanach'); $('#apNav').innerHTML = '';
     const box = document.createElement('div'); box.className = 'apC'; $('#apBody').replaceChildren(box); $('#allPanel').scrollTop = 0;
+    { const TH = window.LibraryThings; if (TH) { box.insertAdjacentHTML('beforebegin', apThPick(TH)); const sel = $('#apBody .apThSel'); if (sel) sel.value = code; } }
     apThingsSearch(box, code, pre);
   }
   async function apThingsSearch(box, code, pre) {
@@ -4623,7 +4626,7 @@
 
   $('#apWhole').onclick = () => { AP.whole = true; apRender(); };
   $('#apNav').addEventListener('click', e => { const b = e.target.closest('button[data-b]'); const box = b && $(`#apBody .apBox[data-b="${b.dataset.b}"]`); if (box && !box.hidden) box.scrollIntoView({ block: 'start', behavior: 'auto' }); });
-  $('#apBody').addEventListener('change', e => { const sel = e.target.closest('.apThSel'); if (sel && sel.value) apThingsSearch(sel.closest('.apC'), sel.value);
+  $('#apBody').addEventListener('change', e => { const sel = e.target.closest('.apThSel'); if (sel && sel.value) { if (sel.closest('.apC')) apThingsSearch(sel.closest('.apC'), sel.value); else apThingsOpen(sel.value); }
     const rs = e.target.closest('.apRcSel'); if (rs && rs.value) apRcOpen(rs.value, rs.dataset.rcCorpus); });
   $('#apBody').addEventListener('click', async e => {
     const dl = e.target.closest('a.lkDict'); if (dl) { e.preventDefault(); linksUI.openDictIn(dl.dataset.q, { id: dl.dataset.did, name: dl.dataset.dn }); return; }
