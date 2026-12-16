@@ -93,6 +93,12 @@ window.LibraryPersons = (() => {
         const extra = outside.length ? `<div class="psOut muted">${esc(t('außerdem'))} ${outside.map(r => { const m = /^(.*) (\d+):(\d+)$/.exec(r); return m ? `<a href="#" data-ps-ref="${esc(r)}">${esc(bookName(m[1]) + ' ' + m[2] + (I18N.lang === 'de' ? ',' : ':') + m[3])}</a>` : ''; }).join(' · ')}</div>` : '';
         return `<div class="psRefs"><div class="psForms">${own}${others.length ? `<span class="muted">${esc(t('auch:'))}</span> ${others.join('<span class="psSep">·</span>')}` : ''}</div>${extra}</div>`;
       };
+      // Wege auf der Karte: Routen, deren Titel den Namen der Person trägt („Abrams Reise nach Haran“)
+      const routesHtml = i => { const R = window.BROUTES || [], forms = T.p[i][0].map(f => { const key = lemmaKey(f[2], f[0], f[3]), l = key && (window.OSHB_LEMMAS || {})[key]; return [f[1], l && /^[A-ZÄÖÜ]/.test(l[2] || '') ? cleanGloss(l[2]) : '']; }).flat(); // alle Namensformen (Abram und Abraham)
+        const nm = [...new Set(forms.filter(x => x && /^\p{Lu}/u.test(x)))].map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+        if (!nm.length || !window.__safranShowRoute) return ''; const re = new RegExp('(^|[^\\p{L}])(' + nm.join('|') + ')s?(?=[^\\p{L}]|$)', 'u');
+        const rs = R.filter(r => re.test(r.de) || re.test(r.en)); if (!rs.length) return '';
+        return `<div class="psFRow"><span class="psFKey muted">${esc(t('Wege auf der Karte'))}</span><div class="psFVal">${rs.slice(0, 12).map(r => `<button type="button" class="psRoute" data-route="${esc(r.id)}" title="${esc(r.ref)}">🧭 ${esc(I18N.lang === 'de' ? r.de : r.en)}</button>`).join(' ')}</div></div>`; };
       const filterRefs = i => { const F = formsOf(i); return new Set(F.flatMap(g => g.refs)); };
       // Stammbaum, zeilenweise: Eltern (jeweils mit deren Eltern), Geschwister, die Person, dann je Partner die gemeinsamen Kinder
       // (wie in den Daten der Kinder angegeben), zuletzt Kinder ohne genannten anderen Elternteil; jeder Name öffnet seine Wortkarte
@@ -134,11 +140,11 @@ window.LibraryPersons = (() => {
         const nm = { ...name(i), show: deOk(fde, f[1]) ? fde : f[1] }, sex = p[1] === 'F' ? '♀' : p[1] === 'M' ? '♂' : '';
         if (k > 0) // weitere Namensträger: eine Zeile – Kennzeichnung (oder Name), rechts die Zahl der Verse
           return `<details class="psPerson psOther"><summary><span class="psTitle">${ks.length ? kz(ks[0]) : `${esc(nm.show)} <bdi lang="he" dir="rtl" class="muted">${esc(f[0])}</bdi>`}</span><span class="psN muted">${verses(refs.length)}</span></summary>`
-            + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${refsHtml(i, num(lemma))}</div></details>`;
+            + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}</div></details>`;
         // die gemeinte Person (an dieser Stelle, sonst die häufigste): Karte mit Akzent
         return `<details class="psPerson psMain" open><summary><span class="psTitle"><span class="psMe" title="${esc(f[0] + ' · ' + f[1])}">${sex ? `<span class="psSex">${sex}</span> ` : ''}${esc(nm.show)} <small>${esc(f[1] !== nm.show ? f[1] : '')}</small></span>${ks.length ? `<span class="psKz">${kz(ks[0])}</span>` : ''}</span>`
           + `<span class="psN">${here ? `<b class="psHere">${esc(t('an dieser Stelle'))}</b> ` : ''}<span class="muted">${verses(refs.length)}</span></span></summary>`
-          + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${refsHtml(i, num(lemma))}</div></details>`;
+          + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}</div></details>`;
       };
       const sec = document.createElement('section'); sec.className = 'wcSec psSec';
       const ps = list.slice(0, 40).map(person);
@@ -146,6 +152,7 @@ window.LibraryPersons = (() => {
         + ps[0] + (ps.length > 1 ? `<div class="psOthersH muted">${esc(t('Weitere Namensträger'))}</div>` + ps.slice(1).join('') : '');
       sec.addEventListener('click', e => {
         const a = e.target.closest('[data-ps-ref]'); if (a) { e.preventDefault(); jumpTo(a.dataset.psRef); return; }
+        const ro = e.target.closest('.psRoute'); if (ro) { window.__safranShowRoute?.(ro.dataset.route); return; }
         const mo = e.target.closest('.psMore'); if (mo) { mo.hidden = true; mo.nextElementSibling.hidden = false; return; }
         const fb = e.target.closest('.psFilter'); if (fb && filter) { const on = fb.getAttribute('aria-pressed') !== 'true';
           sec.querySelectorAll('.psFilter').forEach(x => x.setAttribute('aria-pressed', String(on && x === fb)));

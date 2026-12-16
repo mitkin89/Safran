@@ -103,7 +103,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   const hits=api.unique(selected),dist=new Map(),fm=new Map();for(const h of hits){const k=h.corpus+'|'+h.title;if(!dist.has(k))dist.set(k,{name:h.title,corpus:h.corpus,n:0});dist.get(k).n+=h.n;}for(const r of selected){if(!fm.has(r.form))fm.set(r.form,[]);fm.get(r.form).push(r);}
   const tab=$('#fmTabs [aria-selected=true]')?.dataset.t||'card',formsList=[...fm].sort((a,b)=>api.count(b[1])-api.count(a[1]));
   const active=[scope!==(S.ctx.only||S.ctx.greek?'all':'Tanach')?t(names[scope]||scope):'',...Object.entries(filters).map(([k,v])=>label(k,v))].filter(Boolean);
-  const banner=active.length?`<p class="wcFiltBanner">${esc(t('Gefilterte Ansicht:'))} <b>${active.map(esc).join(' · ')}</b> <button type="button" data-clear>${esc(t(S.ctx.only?'Filter aufheben':'Zurück zur Wortkarte'))}</button></p>`:'';
+  const banner=active.length?`<p class="wcFiltBanner">${esc(t('Gefilterte Ansicht:'))} <b>${active.map(esc).join(' · ')}</b> <button type="button" data-clear>${esc(t(S.ctx.only?'Filter aufheben':'Zurück zur Wortkarte'))}</button>${!S.ctx.greek&&window.__safranSearchForm&&['all','Tanach','Mishnah','Tosefta','bavli','yerushalmi'].includes(scope)?` <button type="button" data-as-search title="${esc(t('Diese Auswahl in der Suche nach Wortmerkmalen öffnen – dort sammeln, exportieren, als Lesetext'))}">${esc(t('Als Suche öffnen'))}</button>`:''}</p>`:'';
   const summary=banner+`<p><b>${n.toLocaleString(I18N.loc)} ${esc(t('Belege'))}</b> · ${fm.size.toLocaleString(I18N.loc)} ${esc(t('Wortformen'))}</p>`;
   const note=S.ctx.greek&&selected.some(r=>['Josephus','Philo'].includes(r.corpus))?`<p class="muted">${esc(t('Josephus/Philo: automatische Analysen mit vorhandenen manuellen Korrekturen.'))}</p>`:'';
   S.orderHits=(a,b)=>{const u=api.mishnahBooks[a.title].order,v=api.mishnahBooks[b.title].order;return u[0]-v[0]||u[1]-v[1]||a.path[0]-b.path[0]||Number(a.label)-Number(b.label)||a.token-b.token;};
@@ -203,6 +203,13 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
  const renderingRow=e.target.closest('.mhCardTranslations .wcTrR');
  if(renderingRow){renderingRow.querySelector('[data-m-rendering]').click();return;}
  const fc=e.target.closest('.wcFiltForms .fmF[data-f]');if(fc&&state?.selected){state.selectedForm=state.selectedForm===fc.dataset.f?null:fc.dataset.f;render();return;}
+ if(e.target.closest('[data-as-search]')&&state){ // gefilterte Wortkarte → Suche nach Wortmerkmalen (Grundform + gewählte Merkmale, im Korpus der Karte)
+  const ids={pos:'gPos',stem:'gStem',tense:'gTense',person:'gPerson',gender:'gGender',number:'gNumber',state:'gState'},norm=x=>String(x||'').toLowerCase().replace(/[^a-zäöüß0-9]/g,'');
+  const alias={sg:'singular',pl:'plural',du:'dual',cstr:'constructus',abs:'absolut'},fields={};
+  for(const [dim,v] of Object.entries(state.filters||{})){const id=ids[dim];if(!id)continue;const el=document.getElementById(id);if(!el)continue;const want=alias[norm(v)]||norm(v);
+   const o=[...el.options].find(o=>o.value&&(norm(o.textContent)===want||norm(o.textContent).startsWith(want)||want.startsWith(norm(o.textContent))));if(o)fields[id]=o.value;}
+  const corpus={all:'',Tanach:'',Mishnah:'mishnah',Tosefta:'tosefta',bavli:'bavli',yerushalmi:'yerushalmi'}[state.scope]??'';
+  window.__safranSearchForm({lemma:state.ctx.head||state.ctx.heads?.[0]||'',fields,corpus});return;}
  if(e.target.closest('[data-clear]')&&state){state.filters={};state.scope=state.ctx.only||state.ctx.greek?'all':'Tanach';state.book=null;state.limit=100;state.selectedForm=null;state.formIndices=null;render();changed();return;}
  const chip=e.target.closest('.fmF[data-i]');if(chip&&state?.table){
   const indices=state.formIndices=chip.dataset.i.split(',').map(Number),rows=indices.map(i=>state.table.forms[i]).filter(Boolean);

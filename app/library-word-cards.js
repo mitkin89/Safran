@@ -140,7 +140,7 @@ window.LibraryWordCards = (() => {
     const lemma='arc:'+item.spelling;fmHistOpen(false,lemma,{aramaicRoot:item},tab,rest);corpora.reset();
     const token=++wcToken;fmCur={lemma,lem:[item.spelling],corpusOnly:true,aramaicRoot:item,dictQueries:[item.spelling,...item.members.map(m=>m.label)]};fmTrData=null;
     host.$('#formsPanel').hidden=false;host.$('#fmHead').innerHTML='<span class="fmLem" dir="rtl">'+host.esc(item.spelling)+'</span><span class="fmGloss">'+host.esc(I18N.t('Wurzel'))+' · '+host.esc(I18N.t('Aramäisch'))+'</span>';
-    host.$('#wcBody').replaceChildren();host.$('#fmBody').replaceChildren();host.$('#fmConcordanceBody').replaceChildren();fmShowTab(tab);
+    host.$('#wcBody').innerHTML='<p class="muted">'+host.esc(I18N.t('Lädt …'))+'</p>';host.$('#fmBody').replaceChildren();host.$('#fmConcordanceBody').replaceChildren();fmShowTab(tab);
     const api=await corpora.model(),rows=[];
     for(const m of item.members){
       const firstRow=rows.length;

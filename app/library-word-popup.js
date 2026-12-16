@@ -115,7 +115,7 @@ window.LibraryWordPopup = (() => {
     w.classList.add('sel');gSel={cell:apparatus?w:cell,i:r?.id||w.dataset.si};
     const place=showGreekUnit(null,{rows:rows+details,buttons,word:w.textContent,at:w,lang:'syr',dir:'rtl',on:ev=>{
       const dict=ev.target.closest('.wdict'),card=ev.target.closest('.sy-card,.sy-table');if(!dict&&!card)return false;
-      const pop=wpop,token=gTok;
+      const pop=wpop,token=gTok,btn=card||dict;btn.textContent=t('Lädt …');btn.disabled=true; // syrische Daten laden beim ersten Mal mehrere Sekunden
       Promise.resolve(matchSyriacAnalysis(query,main)).then(id=>{
         if(wpop!==pop||token!==gTok||!w.isConnected)return;
         if(dict){openDict(query,null,id);return;}

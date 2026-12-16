@@ -245,6 +245,8 @@ const langFile = () => path.join(app.getPath('userData'), 'ui-lang.txt');
 let UI_LANG = 'de';
 try { const l = require('fs').readFileSync(langFile(), 'utf8').trim(); if (l === 'en' || l === 'de' || l === 'he') UI_LANG = l; else if (!/^de/i.test(app.getLocale())) UI_LANG = 'en'; } catch { if (!/^de/i.test(app.getLocale())) UI_LANG = 'en'; }
 const M = (de, en) => (UI_LANG === 'de' ? de : en);
+// Chromium-Oberfläche (Bestätigungsdialoge „OK / Abbrechen“, Kontextmenüs) in der Sprache der Oberfläche; gilt ab dem nächsten Start
+try { if (!app.isReady()) app.commandLine.appendSwitch('lang', UI_LANG === 'he' ? 'he' : UI_LANG === 'en' ? 'en-US' : 'de'); } catch { /* egal */ }
 ipcMain.handle('app:setLang', (_e, l) => {
   if (l !== 'de' && l !== 'en' && l !== 'he') return false;
   const changed = l !== UI_LANG; UI_LANG = l;

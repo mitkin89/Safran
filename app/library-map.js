@@ -464,7 +464,7 @@ window.LibraryMap = (() => {
   // Notizen zu Orten: freie Notizen mit Feld „place“ (= Ortsname), erscheinen auch im Reiter Notizen
   const mapNotesOf = p => { try { return host.notesAll.filter(n => n.place === p[0]); } catch { return []; } };
   function mapNoteRows(p) {
-    const ns = mapNotesOf(p); return `<div class="pn"><div class="sub"><b>${host.esc(I18N.t('Notizen'))}</b> <span class="chip pnadd">＋ ${host.esc(I18N.t('Notiz zu diesem Ort'))}</span></div>` + ns.map(n => `<div class="pnote" data-id="${host.esc(n.id)}">${n.title && n.title !== p[0] ? '<b>' + host.esc(n.title) + '</b> ' : ''}${host.esc((n.note || '').slice(0, 200))}</div>`).join('') + '</div>';
+    const ns = mapNotesOf(p); return `<div class="pn"><div class="sub"><b>${host.esc(I18N.t('Notizen'))}</b> <span class="chip pnadd">＋ ${host.esc(I18N.t('Notiz zu diesem Ort'))}</span>${mapHe(p) ? ` <span class="chip plsearch" data-q="${host.esc(mapHe(p))}" title="${host.esc(I18N.t('Den hebräischen Ortsnamen in der Bibliothek suchen'))}">🔎 ${host.esc(I18N.t('In der Bibliothek suchen'))}</span>` : ''}</div>` + ns.map(n => `<div class="pnote" data-id="${host.esc(n.id)}">${n.title && n.title !== p[0] ? '<b>' + host.esc(n.title) + '</b> ' : ''}${host.esc((n.note || '').slice(0, 200))}</div>`).join('') + '</div>';
   }
   // Ereignisse an diesem Ort aus der Gliederung: jeder Vers mit dem Ort wird dem Gliederungsabschnitt zugeordnet, der ihn enthält.
   // „In …“: die Ortsangabe des Abschnitts nennt den Ort; „Erwähnt“: der Ort kommt nur im Text vor. Nur Tanach (dort gibt es Ort und Zeit).
@@ -915,6 +915,7 @@ window.LibraryMap = (() => {
       get mapOpenList() { return mapOpenList; },
       get mapRefresh() { return mapRefresh; },
       get mapSelect() { return mapSelect; },
+      get mapRouteSet() { return mapRouteSet; },
       get mapVerseN() { return mapVerseN; },
       get mapVerseSet() { return mapVerseSet; },
       get mapVerseShow() { return mapVerseShow; },

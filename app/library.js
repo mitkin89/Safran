@@ -3099,6 +3099,35 @@
     getGroups: () => groups, getPreferredVersions: () => biblePreferredVersions(), loadRootFamilies:()=>loadPassageStats(),
   });
   window.__safranSearchForm = o => searchUI.searchForm(o); // Wort-Popup → Wortmerkmal-Suche
+  // Befehlspalette (Strg/Cmd+P) und Tastenkürzel („?“)
+  if (window.LibraryPalette && !IS_PANE2) window.LibraryPalette.create({ $, esc, jumpTo, inputRef, jumpSearch, openBook: g => openGroup(g), books: () => groups,
+    openWord: w => wordCardsUI.openTextCard(w.replace(/[^\u0591-\u05f4]/g, '')).then(ok => { if (!ok) openDict(w); }), openDict: w => openDict(w),
+    commands: () => [
+      { icon: '💬', label: 'Kommentare', key: (/Mac/.test(navigator.platform) ? '⌘' : 'Strg') + '+K', run: () => $('#cmtBtn')?.click() },
+      { icon: '✦', label: 'Alles zu dieser Stelle', key: (/Mac/.test(navigator.platform) ? '⌘' : 'Strg') + '+I', run: () => apToggle(true) },
+      { icon: '🗺', label: 'Karte', run: () => mapUI.mapOpen?.() },
+      { icon: '🔎', label: 'Suche', run: () => document.querySelector('nav button[data-tab=search]')?.click() },
+      { icon: 'א', label: 'Suche nach Wortmerkmalen', run: () => { document.querySelector('nav button[data-tab=search]')?.click(); $$('#sModes [role="tab"]').find(b => b.dataset.mode === 'syntax')?.click(); } },
+      { icon: '📕', label: 'Wörterbuch', run: () => document.querySelector('nav button[data-tab=dict]')?.click() },
+      { icon: '📝', label: 'Notizen', run: () => document.querySelector('nav button[data-tab=notes]')?.click() },
+      { icon: '📖', label: 'Lesen', run: () => document.querySelector('nav button[data-tab=read]')?.click() },
+    ] });
+  window.__safranShowRoute = id => { if (!mapUI.BM) return; if ($('#mapPanel').hidden) mapUI.mapOpen(); requestAnimationFrame(() => requestAnimationFrame(() => mapUI.mapRouteSet(id))); }; // Person in der Wortkarte → Weg auf der Karte
+  // Apparat → Wortkarte: das MT-Wort des Eintrags über seine Bestimmung im Lesetext öffnen (eindeutig), sonst über die Schreibung
+  document.addEventListener('click', e => { const b = e.target.closest('.tcLemma'); if (!b) return; e.stopPropagation();
+    const bare = x => String(x).replace(/[^\u05d0-\u05ea]/g, ''), words = b.textContent.trim().split(/\s+/), want = bare(words[0]);
+    const rows = $$('#rOut .row[data-l]'), cur = rows.find(r => r.dataset.l === String(cmtRow)), pool = [...(cur ? [cur] : []), ...rows];
+    for (const r of pool) { const el = [...r.querySelectorAll('.w[data-m]')].find(x => bare(x.textContent) === want); if (el) { dblWord({ target: el }); return; } }
+    wordCardsUI.openTextCard(words[0].replace(/[^\u0591-\u05f4]/g, '')).then(ok => { if (!ok) openDict(want); }).catch(() => {}); }, true);
+  $('#mapInfo')?.addEventListener('click', e => { const c = e.target.closest('.plsearch'); if (c) { e.stopPropagation(); jumpSearch(c.dataset.q); } }); // Ortsblatt → Bibliothekssuche
+  // Notizen und Quellenblätter: Doppelklick auf ein hebräisches Wort öffnet seine Wortkarte (sonst das Wörterbuch) – wie im Leser
+  document.addEventListener('dblclick', e => {
+    if (!e.target.closest('#tab-notes, #tab-research, #nwPreview, .nw-source-excerpt, .rw-layout')) return;
+    const el = e.target, sel = (el.tagName === 'TEXTAREA' || el.tagName === 'INPUT') ? el.value.slice(el.selectionStart, el.selectionEnd) : String(window.getSelection() || '');
+    const word = sel.trim(); if (!word || /\s/.test(word) || !/[\u05d0-\u05ea]/.test(word)) return;
+    const bare = word.replace(/[^\u0591-\u05f4]/g, ''); if (!bare) return;
+    wordCardsUI.openTextCard(bare).then(ok => { if (!ok) openDict(bare.replace(/[\u0591-\u05c7]/g, '')); }).catch(() => {});
+  });
   // Vorladen im Leerlauf: Formen-Index, Wortkarten-Korpora und Sachregister – sonst dauert die erste Wortkarte 7–13 s
   if (!IS_PANE2) setTimeout(() => { const idle = f => new Promise(r => (window.requestIdleCallback || (g => setTimeout(g, 50)))(() => Promise.resolve().then(f).catch(() => {}).then(r), { timeout: 4000 }));
     (async () => { await idle(() => wordCardsUI.loadForms()); await idle(() => wordCardsUI.corpusModel()); await idle(() => wordCardsUI.lazyScript('word-card-categories.js', () => window.WORD_CARD_CATEGORIES)); })(); }, 6000);
