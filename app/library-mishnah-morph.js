@@ -289,6 +289,12 @@ window.LibraryMishnahMorph=(()=>{
     if(prev&&/^(?:[ודלש]?(?:ר'|רבי|ברבי|רבן)|רב|מר|בר|בן)$/.test(p)&&w.length>1&&!verbal&&!/^(אמר|בר|בן|רבי|רב)$/.test(w)){
      popup.querySelector('.mhm-actions')?.insertAdjacentHTML('afterbegin',`<button type="button" data-mhm-sage>${esc(t('Gelehrter'))} · <bdi lang="he" dir="rtl">${esc(w)}</bdi></button>`);
      popup.querySelector('[data-mhm-sage]')?.addEventListener('click',ev=>{ev.stopPropagation();close();openWordCard(w,{gloss:'',morph:'HNp',dictionaries:rabbinicScope(),...(form.corpus?{corpus:form.corpus}:{})});});}}
+   // „Gleiche Form suchen“ auch in Mischna, Tosefta, Bavli und Jeruschalmi (Wortmerkmale im eigenen Korpus)
+   {const rel=record.rel||word.closest('[data-rel]')?.dataset.rel||'',own=/^own\/([^/]+)\//.exec(rel)?.[1]||'';
+    const corpus=/Tosefta/.test(rel)?'tosefta':/Jerusalem Talmud|Talmud\/Yerushalmi/.test(rel)?'yerushalmi':word.closest('[data-bavli]')||/Talmud\/Bavli\//.test(rel)||(own&&window.GEMARA_CARDS?.[own])?'bavli':/Mishnah/.test(rel)?'mishnah':'';
+    const a0=actions.find(a=>/^[HA]/.test(String(a.morph||a.code||'')))||actions.find(a=>a.description&&headLemma(a)); // Talmud: Code aus der Beschreibung (talmud-describe.js)
+    if(corpus&&a0&&window.__safranSearchForm){popup.querySelector('.mhm-actions')?.insertAdjacentHTML('beforeend',`<button type="button" data-mhm-same title="${esc(t('Alle Stellen mit dieser Grundform und Bestimmung (Wortmerkmale)'))}">${esc(t('Gleiche Form suchen'))}</button>`);
+     popup.querySelector('[data-mhm-same]')?.addEventListener('click',ev=>{ev.stopPropagation();close();(async()=>{let code=String(a0.morph||a0.code||'').split('~')[0];if(!/^[HA]/.test(code)&&a0.description){await window.loadScript?.('talmud-describe.js',()=>window.TalmudDescribe).catch(()=>{});code=window.TalmudDescribe?.toCode(a0.description)||'';}window.__safranSearchForm({lemma:headLemma(a0),code,corpus});})();});}}
    if(openQumranWord&&word.classList.contains('rabbah-word')){
     const parts=[...word.querySelectorAll('.wq[data-m]')];
     const parent=word.closest('.wq[data-m]');

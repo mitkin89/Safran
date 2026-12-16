@@ -631,13 +631,13 @@ window.LibrarySearch = (() => {
         const el = $('#sOut').querySelector(`.sres[data-i="${i}"] .snip`); if (el) el.innerHTML = esc(snippet.before) + (sResults[i].head ? `<mark class="wcLink" title="${esc(I18N.t('Wortkarte öffnen'))}">` : '<mark>') + esc(snippet.hit) + '</mark>' + esc(snippet.after);
       },
       // Wort-Popup → „Wortmerkmale“: Grundform und Bestimmung (OSHB-Code) ins Formular, Tanach, sofort suchen
-      async searchForm({ lemma = '', code = '' } = {}) {
+      async searchForm({ lemma = '', code = '', corpus = '' } = {}) {
         document.querySelector('nav button[data-tab=search]')?.click();
         $$('#sModes [role="tab"]').find(b => b.dataset.mode === 'syntax')?.click();
         $('#sxKinds [data-syntax-kind="word"]')?.click();
-        await window.LibraryTalmudSearch?.setCorpus?.('');
+        await window.LibraryTalmudSearch?.setCorpus?.(corpus);
         $('#gClear').click(); $('#gQuery').value = lemma;
-        const main = (() => { try { const d = window.Morph.decode(code, '1'); return String(code).replace(/^[HA]/, '').split('/')[d.main] || ''; } catch { return ''; } })(), f = {};
+        const segs = String(code).replace(/^[HA]/, '').split('/'), main = segs.find(x => /^[VNA]/.test(x)) || segs.find(x => !/^[RCTDS]/.test(x)) || segs[segs.length - 1] || '', f = {}; // Hauptsegment: Verb/Nomen/Adjektiv vor Präfixen
         const pos = main[0];
         if (pos === 'V') { Object.assign(f, { gPos: 'V', gStem: main[1], gTense: main[2] }); const r = main.slice(3); if ('rs'.includes(main[2])) Object.assign(f, { gGender: r[0], gNumber: r[1], gState: r[2] }); else if (!'ac'.includes(main[2])) Object.assign(f, { gPerson: r[0], gGender: r[1], gNumber: r[2] }); }
         else if (pos === 'N' || pos === 'A') Object.assign(f, { gPos: pos === 'N' ? (main[1] === 'p' ? 'Np' : main[1] === 'g' ? 'Ng' : 'Nc') : 'A', gGender: main[2], gNumber: main[3], gState: main[4] });
