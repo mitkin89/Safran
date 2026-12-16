@@ -1172,6 +1172,8 @@
     "1 Beleg": "1 occurrence",
     "Aktuelles Wort": "Current word",
     "Wortkarte öffnen": "Open word card",
+    "Belegte Formen der Wiener Handschrift nach Safrans Wortbestimmung. Klick auf eine Form zeigt ihre Stellen unter der Tabelle.": "Attested forms of the Vienna manuscript according to Safran’s word analysis. Click a form to show its passages below the table.",
+    "Wiener Handschrift · Safrans Wortbestimmung: Grundform und Grammatik sind Vorschläge (Regel, Kontext, Übertragung). „Herkunft“ zeigt, worauf eine Bestimmung beruht.": "Vienna manuscript · Safran’s word analysis: lemma and grammar are proposals (rule, context, transfer). “Source” shows what an analysis is based on.",
     "Prädikat": "Predicate",
     "Objekt": "Object",
     "Präpositionale Ergänzung": "Prepositional complement",
