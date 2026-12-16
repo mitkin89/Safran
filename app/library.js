@@ -4188,9 +4188,9 @@
     titles.forEach((title, i) => { const P = books[i]; if (!P) return;
       for (const [chap, list] of Object.entries(P.ch)) { const by = new Map();
         for (const [vv, tk, hi, cd] of list) { const h = P.heads[hi], x = by.get(h) || { pos: [], codes: [] }; x.pos.push([vv, tk]); if (cd) x.codes.push(cd); by.set(h, x); }
-        for (const [head, x] of by) { const k = rcClassify(W, title, chap, head, x.codes); if (!k) continue;
-          const ok = isGroup ? k.key === code : TH.LB[code] ? k.key === code : k.main && String(k.main.code).startsWith(code);
-          if (ok) hits.push({ title, chap: /^\d+$/.test(chap) ? +chap : chap, head, pos: x.pos, fine: k.fine, code: k.main && k.main.code }); } } });
+        for (const [head, x] of by) { const k = rcClassify(W, title, chap, head, x.codes), xg = !!TH.LB[code] && (W?.[rcFold(head)]?.xg || []).includes(code); if (!k && !xg) continue; // xg: Sammelgruppe (Geräte und Maschinen, Wasserbauten) zusätzlich zur eigenen Kategorie
+          const ok = xg || (isGroup ? k.key === code : TH.LB[code] ? k.key === code : k.main && String(k.main.code).startsWith(code));
+          if (ok) hits.push({ title, chap: /^\d+$/.test(chap) ? +chap : chap, head, pos: x.pos, fine: k?.fine || '', code: k?.main && k.main.code }); } } });
     const st = { sub: '', head: (pre && hits.find(h => rcFold(h.head) === pre)?.head) || '', q: '', sort: 'n' }, count = (xs, f) => { const m = new Map(); for (const x of xs) { const k = f(x); m.set(k, (m.get(k) || 0) + x.pos.length); } return [...m].sort((a, b) => b[1] - a[1]); };
     const book = t => t.replace(/^(Mishnah|Tosefta|Jerusalem Talmud) | \(Lieberman\)$/g, '');
     const render = () => {

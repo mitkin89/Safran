@@ -230,11 +230,12 @@ test('Only a matching positional head can supply the pointed form and root', () 
   assert.equal(comparison.analyses[0].cardEntry, undefined);
   assert.equal(comparison.analyses.length, 2);
 
-  for (const label of ['שֵׁעָר', 'שִׂיעָר']) {
+  // שׁ statt שׂ ist ein anderes Wort; Voll- statt Mangelschreibung (שִׂיעָר / שׂער) dieselbe Grundform
+  for (const [label, n] of [['שֵׁעָר', 2], ['שִׂיעָר', 1]]) {
     const readings = edition.readings.slice();
     readings[record[1]] = ['שיער', [[label, '33552', '']], null, null];
     const distinct = at(11, 25, 'שֵׂיעָר', {...edition, readings}, 5, 12);
-    assert.equal(distinct.analyses.length, 2, label);
+    assert.equal(distinct.analyses.length, n, label);
   }
 });
 

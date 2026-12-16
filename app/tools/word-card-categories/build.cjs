@@ -231,6 +231,9 @@ let lbN = 0; for (const [tr, ref, head, id, gr, cat] of LB.entries) { const k = 
 // Worterklärung in Mishnat Eretz Yisrael bzw. Liebermans Tosefta Kifshuta eingeordnet; je Grundform Kategorie und Stelle der Erklärung
 const ED = JSON.parse(fs.readFileSync(path.join(__dirname, 'editorial-review.json'), 'utf8'));
 let edN = 0; for (const [k, [, code, ref]] of Object.entries(ED.entries)) { (out[k] ||= {}).ed = [code, ref]; edN++; }
+// 5e''. Sammelgruppen (gruppen.json): „Geräte und Maschinen“, „Wasserbauten“ zusätzlich zur eigenen Kategorie (xg)
+{ const GR = JSON.parse(fs.readFileSync(path.join(__dirname, 'gruppen.json'), 'utf8'));
+  for (const [code, words] of Object.entries(GR)) if (code.startsWith('lb:')) for (const w of words) { const k = fold(w); if (!k) continue; const e = out[k] || (out[k] = {}); (e.xg ||= []).includes(code) || e.xg.push(code); } }
 // 5f. Kurzbedeutung der Grundform (Safrans Mischna-Bedeutungen, sonst Levy): ihre Substantive über die Tanach-Zuordnung (gc);
 // enthält sie kein Substantiv („jeder“, „lösen“, „Feines“), ist das Wort kein Ding (gn)
 const MM = require(path.join(ROOT, 'mishnah-meanings.js')); let glossN = 0;

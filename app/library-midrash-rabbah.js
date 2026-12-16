@@ -276,7 +276,16 @@ window.MidrashRabbah = (() => {
     const head = pointed(local), other = pointed(academy);
     if (head === other) return true;
     const bare = other.replace(/[\u05b0-\u05bc\u05c7]/gu, '');
-    return head === bare || head === bare.replace(/[\u05c1\u05c2]/gu, '');
+    if (head === bare || head === bare.replace(/[\u05c1\u05c2]/gu, '')) return true;
+    // gleiche Grundform, nur anders zitiert: ה statt י am Ende (הנה / הני, Maʾagarim zitiert so) oder Voll-/Mangelschreibung (חייב / חיב) –
+    // erst ab drei Buchstaben, damit kurze Wörter getrennt bleiben (עד ≠ עוד); die Grammatik muss ohnehin passen
+    const c = x => String(x || '').normalize('NFD').replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, ch => 'כמנפצ'['ךםןףץ'.indexOf(ch)]);
+    const sd = x => (String(x || '').normalize('NFD').match(/ש[\u0591-\u05c0\u05c3-\u05c7]*[\u05c1\u05c2]/g) || []).map(m => m.slice(-1)).join('');
+    if (sd(local) && sd(academy) && sd(local) !== sd(academy)) return false; // שׂער ≠ שׁער
+    const a = c(local), b = c(academy); if (!a || !b) return false;
+    if (a.length >= 3 && a.slice(0, -1) === b.slice(0, -1) && /[הי]$/.test(a) && /[הי]$/.test(b)) return true;
+    const df = x => x.replace(/[וי]/g, '');
+    return Math.min(a.length, b.length) >= 3 && df(a) === df(b);
   }
 
   // The local descriptions use both traditional and modern German verb labels.
