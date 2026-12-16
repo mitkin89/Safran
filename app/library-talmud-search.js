@@ -81,7 +81,7 @@ window.LibraryTalmudSearch = (() => {
       book.innerHTML += cat.books.map((b, i) => [b, i]).filter(([b]) => c === 'talmud' ? b.corpus !== 'tosefta' : b.corpus === c)
         .map(([b, i]) => `<option value="${i}">${esc((b.corpus === 'yerushalmi' ? t('Jeruschalmi') + ' ' : '') + b.title.replace(/^Jerusalem Talmud /, ''))}</option>`).join('');
     }
-    form.addEventListener('click', e => { const b = e.target.closest('[data-gc]'); if (!b) return; $('#gCorpus').value = b.dataset.gc; fillBooks().catch(() => {}); window.dispatchEvent(new CustomEvent('safran-word-corpus', {detail:b.dataset.gc})); });
+    form.addEventListener('click', e => { const b = e.target.closest('[data-gc]'); if (!b) return; $('#gCorpus').value = b.dataset.gc; token++; $('#sOut').replaceChildren(); $('#sInfo').textContent = ''; for (const id of ['sChart', 'sSumPanel', 'sExport', 'sReadBtn', 'sResearchBtn']) { const el = $('#' + id); if (el) el.hidden = true; } fillBooks().catch(() => {}); window.dispatchEvent(new CustomEvent('safran-word-corpus', {detail:b.dataset.gc})); });
     tierBar.addEventListener('click', e => { const b = e.target.closest('[data-tier]'); if (!b) return; const k = +b.dataset.tier; if (tiersOn.has(k)) tiersOn.delete(k); else tiersOn.add(k); if (!tiersOn.size) tiersOn.add(k); run(); });
     const params = () => { const g = {}; for (const [k, id] of Object.entries(IDS)) { const v = $('#' + id)?.value; if (v) g[k] = v; } return g; };
     const Morph = () => window.Morph, BMi = () => window.BavliMorph ? m => window.BavliMorph.mainIndex(m) : null;

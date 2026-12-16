@@ -163,6 +163,7 @@ function normalizeInputRef(q, lookups = {}) {
       const pm = book.match(/^([bmtyj])\.?\s*(\p{Lu}[\p{L}. ]*)$/u), pt = pm && tract(pm[2].replace(/\.$/, '').trim());
       if (pt) book = TRACT_PRE[pm[1].toLowerCase()] + pt.title;
       else { const t = lookups.titleOf && lookups.titleOf(book); if (t) book = t; else if (/^\d+[ab]\b/.test(rest)) { const t2 = tract(book.replace(/\.$/, '')); if (t2 && t2.bavli) book = t2.title; } }
+      if (/^(?:m\.?\s*|Mishnah\s+)?(?:avot|abot|aboth)$/i.test(book.trim())) book = 'Pirkei Avot'; // „Avot 1:1“, „mAvot 1,1“: die Mischna (Pirke Avot), nicht Avot deRabbi Natan
       c = book + ' ' + rest;
     }
     if (!c.includes(':')) {

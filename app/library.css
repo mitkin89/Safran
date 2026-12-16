@@ -3920,3 +3920,5 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .gTiers .tsTier[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
 .sres mark.wcLink { cursor: pointer; text-decoration: underline dotted; }
 #formsPanel:has(#fmCorpusControls:not([hidden]) [data-m-root]) #fmHead .wcScope { display: none; } /* Korpus hat eigenen Umschalter „Dieses Wort / Wurzel“: den Tanach-Umschalter im Kopf nicht doppelt zeigen */
+#mapPanel > .lhead { flex-wrap: wrap; row-gap: 4px; } #mapPanel > .lhead select { max-width: 100%; } /* Kopfzeile der Karte umbrechen statt überlaufen */
+#sChart.folded > :not(.chead), #sChart.folded .chead > :not(.cfold):not(b) { display: none; } #sChart .cfold { border: 0; background: none; padding: 0 4px; cursor: pointer; } /* eingeklapptes Verteilungsdiagramm */

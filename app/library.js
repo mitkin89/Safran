@@ -1819,11 +1819,15 @@
     if (e.key !== 'Enter') return;
     if ((e.shiftKey || e.metaKey || e.ctrlKey) && jumpSearch($('#jump').value)) { $('#jump').classList.remove('bad'); return; } // Umschalt/Cmd+Enter: immer suchen
     const raw = $('#jump').value;
-    let ok = await jumpTo(inputRef(raw));
+    const norm = inputRef(raw);
+    let ok = await jumpTo(norm);
+    // erkanntes Buch mit Zahl, aber die Stelle gibt es nicht (Gen 60): nicht still suchen, sondern rot markieren
+    const knownBook = !ok && /\d/.test(String(norm || '')) && groups.some(g => String(norm).startsWith(g.title + ' '));
+    if (knownBook) { $('#jump').classList.add('bad'); $('#jump').title = I18N.t('Diese Stelle gibt es nicht: {}', norm); return; }
     if (!ok && !looksLikeLink(raw)) ok = jumpSearch(raw); // kein Buch und keine Stelle: die Wörter im Tanach suchen (ein Link wird nie gesucht)
     $('#jump').classList.toggle('bad', !ok);
   });
-  $('#jump').addEventListener('input', () => $('#jump').classList.remove('bad'));
+  $('#jump').addEventListener('input', () => { $('#jump').classList.remove('bad'); $('#jump').title = ''; });
   // Der Titel links ist zugleich das Sprungfeld: ein Klick macht daraus ein Eingabefeld (alles markiert, Tippen ersetzt es)
   { let startVal = '';
     const open = () => {
@@ -3095,6 +3099,9 @@
     getGroups: () => groups, getPreferredVersions: () => biblePreferredVersions(), loadRootFamilies:()=>loadPassageStats(),
   });
   window.__safranSearchForm = o => searchUI.searchForm(o); // Wort-Popup → Wortmerkmal-Suche
+  // Vorladen im Leerlauf: Formen-Index, Wortkarten-Korpora und Sachregister – sonst dauert die erste Wortkarte 7–13 s
+  if (!IS_PANE2) setTimeout(() => { const idle = f => new Promise(r => (window.requestIdleCallback || (g => setTimeout(g, 50)))(() => Promise.resolve().then(f).catch(() => {}).then(r), { timeout: 4000 }));
+    (async () => { await idle(() => wordCardsUI.loadForms()); await idle(() => wordCardsUI.corpusModel()); await idle(() => wordCardsUI.lazyScript('word-card-categories.js', () => window.WORD_CARD_CATEGORIES)); })(); }, 6000);
   // Grammatiksuche im Talmud (Korpus „Bavli“/„Jeruschalmi“ in der Wortmerkmal-Suche): eigener Index, Treffer öffnen die Stelle
   if (window.LibraryTalmudSearch) window.LibraryTalmudSearch.create({ $, esc, load: (f, g) => wordCardsUI.lazyScript(f, g), ui: searchUI,
     readSource: hit => { const entry = entries.find(e => e.kind === 'he' && e.title === hit.title && e.versionTitle === hit.version); if (entry) return cache.get(entry.rel) || O.read(entry.rel); },

@@ -247,13 +247,13 @@ window.LibrarySearch = (() => {
         svg += `<text transform="translate(${x0 + (gw - 6) / 2},${H - PB + 8}) rotate(-50)" text-anchor="end"><title>${esc(b)}</title>${esc(shown(b))}</text>`;
       });
       svg += '</svg>';
-      box.innerHTML = `<div class="chead"><b>${esc(I18N.t('Verteilung auf die Bücher'))}</b>
+      box.innerHTML = `<div class="chead"><button type="button" class="cfold" data-act="fold" aria-expanded="${!chartFolded()}" title="${esc(I18N.t('Diagramm ein- oder ausklappen'))}">${chartFolded() ? '▸' : '▾'}</button><b>${esc(I18N.t('Verteilung auf die Bücher'))}</b>
         <select id="distScale" title="${esc(I18N.t('Skala'))}"><option value="lin"${!log ? ' selected' : ''}>${esc(I18N.t('Linear'))}</option><option value="log"${log ? ' selected' : ''}>${esc(I18N.t('Logarithmisch'))}</option></select>
         <select id="distMode"><option value="o"${distMode === 'o' ? ' selected' : ''}>${esc(I18N.t('Vorkommen'))}</option><option value="h"${distMode === 'h' ? ' selected' : ''}>${esc(I18N.t('Verse mit Treffer'))}</option></select>
         <span class="dzoom"><button data-act="zout" title="${esc(I18N.t('Verkleinern'))}">−</button><span class="muted">${Math.round(distZoom * 100)}%</span><button data-act="zin" title="${esc(I18N.t('Vergrößern'))}">+</button></span>
         <details id="distVer"${distOpen ? ' open' : ''}><summary>${esc(I18N.t('Fassungen'))} (${sers.length}/${allSers.length})</summary><div class="verlist"><button data-act="serall">${esc(I18N.t('Alle Fassungen'))}</button> <button data-act="sernone">${esc(I18N.t('Keine'))}</button>${allSers.map((k, ai) => { const i = sers.indexOf(k), nm = label(k); return `<label class="cleg" title="${esc(nm)}"><input type="checkbox" data-ser="${ai}"${i >= 0 ? ' checked' : ''}><i style="background:${i >= 0 ? colOf(i) : 'transparent'};border:1px solid ${i >= 0 ? colOf(i) : 'var(--line)'}"></i>${esc(nm.length > 48 ? nm.slice(0, 47) + '…' : nm)}</label>`; }).join('')}</div></details>
         ${(sers.length > 12 ? [] : sers).map((k, i) => `<span class="cleg" title="${esc(label(k))}"><i style="background:${colOf(i)}"></i>${esc(label(k).length > 38 ? label(k).slice(0, 37) + '…' : label(k))}</span>`).join('')}</div><div class="cwrap">${svg}</div>`;
-      box.hidden = false;
+      box.hidden = false; box.classList.toggle('folded', chartFolded());
       box._res = res; box._allSers = allSers;
     }
     $('#sChart').addEventListener('toggle', e => { if (e.target.id === 'distVer') distOpen = e.target.open; }, true);
@@ -273,6 +273,9 @@ window.LibrarySearch = (() => {
       const w2 = $('#sChart .cwrap'); if (w2) w2.scrollLeft = Math.max(0, c * nz - x);
     }
     $('#sChart').addEventListener('wheel', e => { const w = e.target.closest && e.target.closest('.cwrap'); if (!w || !(e.ctrlKey || e.metaKey)) return; e.preventDefault(); distSetZoom(distZoom * (e.deltaY < 0 ? 1.15 : 1 / 1.15), e.clientX - w.getBoundingClientRect().left); }, { passive: false });
+    // Diagramm einklappbar (Zustand bleibt erhalten): sonst schiebt es die Trefferliste unter den Fensterrand
+    function chartFolded() { try { return localStorage.getItem('sChartFolded') !== '0'; } catch { return true; } }
+    $('#sChart').addEventListener('click', e => { if (e.target.closest('[data-act="fold"]')) { try { localStorage.setItem('sChartFolded', chartFolded() ? '0' : '1'); } catch {} renderDist($('#sChart')._res); } });
     $('#sChart').addEventListener('click', e => { const z = e.target.dataset && e.target.dataset.act; if (z === 'zin') return distSetZoom(distZoom * 1.4); if (z === 'zout') return distSetZoom(distZoom / 1.4); });
     $('#sChart').addEventListener('click', e => { if (e.target.dataset && e.target.dataset.act === 'serall') { distSel = null; return renderDist($('#sChart')._res); } if (e.target.dataset && e.target.dataset.act === 'sernone') { distSel = new Set(); return renderDist($('#sChart')._res); } const b = e.target.closest('.bar'); if (b && sSumState?.res?.external) { sSumState.res.onBook?.(b.dataset.t); return; } if (b) runSearch(b.dataset.t, lastSearch?.wordMode?{word:true}:lastSearch?.syntax); });
     let sSumState = null; // zuletzt gezeigte Buchliste (für „… weitere anzeigen“)
@@ -508,7 +511,7 @@ window.LibrarySearch = (() => {
       const gb = $('#sGroupBtn'); if (gb) { gb.setAttribute('aria-pressed', sGroupOn ? 'true' : 'false'); gb.classList.toggle('on', sGroupOn); }
       if (sResults[0]?.concordance || !sGroupOn) { $('#sOut').innerHTML = sResults.map((r, i) => sresHtml(r, i)).join(''); return; }
       const groups = searchGroups();
-      const head = groups.length < sResults.length ? `<p class="muted sgsum">${esc(I18N.t('{#} Verse · {#} Fundstellen in verschiedenen Fassungen', groups.length, sResults.length))}</p>` : '';
+      const head = groups.length < sResults.length ? `<p class="muted sgsum">${esc(I18N.t('{#} Stellen · {#} Fundstellen in verschiedenen Fassungen', groups.length, sResults.length))}</p>` : '';
       $('#sOut').innerHTML = head + groups.map(ix => {
         const [first, ...rest] = ix;
         if (!rest.length) return sresHtml(sResults[first], first);
