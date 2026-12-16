@@ -2774,6 +2774,8 @@
       const items = [];
       if (word) items.push({ label: `Im Wörterbuch nachschlagen: „${word}“`, fn: () => openDict(word) });
       items.push({ label: I18N.t('Kopieren'), fn: () => navigator.clipboard.writeText(selTxt).catch(() => {}) });
+      if (selTxt.length <= 200) items.push({ label: I18N.t('In der Bibliothek suchen: „{}“', selTxt.length > 40 ? selTxt.slice(0, 40) + '…' : selTxt), fn: () => jumpSearch(selTxt) });
+      if (row?.querySelector('.lab .bm')) items.push({ label: I18N.t('Notiz zu dieser Stelle'), fn: () => row.querySelector('.lab .bm').click() });
       const selection=researchUI?.getReaderSelection();
       if(selection?.labels?.length)items.push({label:I18N.t('Zum Quellenblatt hinzufügen …'),fn:()=>researchUI.captureSelection(selection)});
       ctxShow(e, items); return;
@@ -2783,8 +2785,15 @@
     if (!sec) return;
     const ref = `${view.group.title} ${String(sec.label).replace(/^\D+/, '') || sec.label}:${row.dataset.l}`.replace(/\s+/g, ' ');
     const url = sefariaUrl(ref);
+    // Wort unter dem Mauszeiger: Wortkarte, gleiche Form (Tanach), Suche, Notiz
+    const wEl = e.target.closest('.w[data-m],.wa[data-m],.wt[data-m],.wq[data-m],.syw[data-si],.smr-word,.mhw');
+    const sameForm = (() => { const el = e.target.closest('.w[data-m]'); if (!el) return null; try { const d = window.Morph.decode(el.dataset.m, el.dataset.l), m = d.segs[d.main], l = m?.lemma && (window.OSHB_LEMMAS || {})[m.lemma]; return l ? { lemma: l[0], code: el.dataset.m } : null; } catch { return null; } })();
     ctxShow(e, [
+      ...(wEl ? [{ label: I18N.t(wEl.classList.contains('mhw') ? 'Wortbestimmung' : 'Wortkarte öffnen'), fn: () => wEl.classList.contains('mhw') ? wEl.click() : dblWord({ target: wEl }) }] : []),
       ...(word ? [{ label: `Im Wörterbuch nachschlagen: „${word}“`, fn: () => openDict(word) }] : []),
+      ...(sameForm ? [{ label: I18N.t('Gleiche Form suchen'), fn: () => searchUI.searchForm(sameForm) }] : []),
+      ...(word ? [{ label: I18N.t('In der Bibliothek suchen: „{}“', word), fn: () => jumpSearch(word) }] : []),
+      ...(row.querySelector('.lab .bm') ? [{ label: I18N.t('Notiz zu dieser Stelle'), fn: () => row.querySelector('.lab .bm').click() }] : []),
       { label: I18N.t('Alles zu dieser Stelle'), fn: () => apToggle(true, row.dataset.l) },
       { label: I18N.t('Referenz kopieren: {}', ref), fn: () => navigator.clipboard.writeText(ref).catch(() => {}) },
       { label: 'Auf sefaria.org öffnen', fn: () => window.api.openExternal(url) },
@@ -3005,7 +3014,7 @@
   // Stellenangaben im Lesetext und in den Kommentaren (Klasse „aref“): im Reader öffnen; Cmd/Strg + Klick = neuer Tab, Umschalt + Klick = im zweiten Fenster rechts
   document.addEventListener('click', e => {
     const a = e.target.closest && e.target.closest('a.aref[data-sref]');
-    if (!a || !a.closest('#rOut, #cmtBody, #linkPanel')) return;
+    if (!a || !a.closest('#rOut, #cmtBody, #linkPanel, #nwPreview')) return;
     e.preventDefault(); e.stopPropagation();
     if (e.shiftKey && !IS_PANE2) { toPane2({ type: 'jump', ref: a.dataset.sref.replace(/-.*$/, '') }); return; }
     if (!BG(e)) navigationUI.navRemember(a); // „Zurück“ führt wieder an diese Stelle
@@ -3085,6 +3094,7 @@
     $, $$, esc, KIND_LABEL, shortVer, plainSnip, lsGet, lsSet, outlineSearch, concordanceCoverageHtml,
     getGroups: () => groups, getPreferredVersions: () => biblePreferredVersions(), loadRootFamilies:()=>loadPassageStats(),
   });
+  window.__safranSearchForm = o => searchUI.searchForm(o); // Wort-Popup → Wortmerkmal-Suche
   // Grammatiksuche im Talmud (Korpus „Bavli“/„Jeruschalmi“ in der Wortmerkmal-Suche): eigener Index, Treffer öffnen die Stelle
   if (window.LibraryTalmudSearch) window.LibraryTalmudSearch.create({ $, esc, load: (f, g) => wordCardsUI.lazyScript(f, g), ui: searchUI,
     readSource: hit => { const entry = entries.find(e => e.kind === 'he' && e.title === hit.title && e.versionTitle === hit.version); if (entry) return cache.get(entry.rel) || O.read(entry.rel); },
@@ -3207,6 +3217,12 @@
     if (!el || e.target.closest('.sxExplain, .sxSourceTree')) return;
     const r = searchUI.resultAt(+el.dataset.i, el.dataset.cp);
     if (r?.external && r.head && e.target.closest('mark')) { wordCardsUI.openCorpusForms(r.head, false, 'card'); return; } // Trefferwort → Wortkarte
+    { const mk = e.target.closest('mark'), entry0 = r && entries.find(x => x.rel === r.rel); if (mk && entry0 && !r.external && r.loc && /[\u05d0-\u05ea]/.test(mk.textContent) && !/\s/.test(mk.textContent.trim())) { // hebräisches Trefferwort: zur Stelle und gleich seine Wortkarte (eindeutig über die Bestimmung im Text)
+        const bare = x => String(x).replace(/[^\u05d0-\u05ea]/g, ''), want = bare(mk.textContent);
+        openGroup(groupsByKey.get(keyOf(entry0)), { rel: r.rel, sectionPath: r.loc.path, rowLabel: r.loc.label }, false);
+        const t0 = Date.now(), tick = () => { const row = [...document.querySelectorAll('#rOut .row[data-l]')].find(x => x.dataset.l === String(r.loc.label)); const el = row && [...row.querySelectorAll('.w[data-m],.wa[data-m],.mhw')].find(x => bare(x.textContent) === want);
+          if (el) { if (el.classList.contains('mhw')) el.click(); else dblWord({ target: el }); } else if (Date.now() - t0 < 4000) setTimeout(tick, 150); };
+        setTimeout(tick, 150); return; } }
     const entry = entries.find(x => x.rel === r.rel);
     if (!entry) return;
     { const tg = { rel: r.rel, sectionPath: r.loc && r.loc.path, rowLabel: r.loc ? r.loc.label : undefined }, gg = groupsByKey.get(keyOf(entry)); if (e.metaKey || e.ctrlKey) openGroupBg(gg, tg); else openGroup(gg, tg, false); }

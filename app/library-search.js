@@ -627,6 +627,21 @@ window.LibrarySearch = (() => {
         if (!sResults[i]?.external) return; sResults[i].snippet = snippet;
         const el = $('#sOut').querySelector(`.sres[data-i="${i}"] .snip`); if (el) el.innerHTML = esc(snippet.before) + (sResults[i].head ? `<mark class="wcLink" title="${esc(I18N.t('Wortkarte öffnen'))}">` : '<mark>') + esc(snippet.hit) + '</mark>' + esc(snippet.after);
       },
+      // Wort-Popup → „Wortmerkmale“: Grundform und Bestimmung (OSHB-Code) ins Formular, Tanach, sofort suchen
+      async searchForm({ lemma = '', code = '' } = {}) {
+        document.querySelector('nav button[data-tab=search]')?.click();
+        $$('#sModes [role="tab"]').find(b => b.dataset.mode === 'syntax')?.click();
+        $('#sxKinds [data-syntax-kind="word"]')?.click();
+        await window.LibraryTalmudSearch?.setCorpus?.('');
+        $('#gClear').click(); $('#gQuery').value = lemma;
+        const main = (() => { try { const d = window.Morph.decode(code, '1'); return String(code).replace(/^[HA]/, '').split('/')[d.main] || ''; } catch { return ''; } })(), f = {};
+        const pos = main[0];
+        if (pos === 'V') { Object.assign(f, { gPos: 'V', gStem: main[1], gTense: main[2] }); const r = main.slice(3); if ('rs'.includes(main[2])) Object.assign(f, { gGender: r[0], gNumber: r[1], gState: r[2] }); else if (!'ac'.includes(main[2])) Object.assign(f, { gPerson: r[0], gGender: r[1], gNumber: r[2] }); }
+        else if (pos === 'N' || pos === 'A') Object.assign(f, { gPos: pos === 'N' ? (main[1] === 'p' ? 'Np' : main[1] === 'g' ? 'Ng' : 'Nc') : 'A', gGender: main[2], gNumber: main[3], gState: main[4] });
+        else if (pos) f.gPos = pos;
+        for (const [id, v] of Object.entries(f)) { const el = $('#' + id); if (el && v && [...el.options].some(o => o.value === v && !o.disabled)) el.value = v; }
+        $('#gGo').click();
+      },
       researchSnapshot: () => ({ params: lastSearch, hits: sResults.slice(0, 200), complete: !sBusy() && !sSumState?.res?.cancelled && sResults.length <= 200 && !(sSumState?.res?.truncated), total: sResults.length }),
       mode: () => searchMode,
       selectedDicts: () => [...sDicts],

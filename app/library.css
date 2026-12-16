@@ -65,7 +65,7 @@ aside input { width: 100%; margin-bottom: 8px; }
 .sres .t { font-weight: 600; font-size: 16px; }
 .sres .snip { margin-top: 3px; font-size: 17px; line-height: 1.55; }
 .sres .snip[dir=rtl] { font-size: 20px; }
-.sres mark { background: color-mix(in srgb, var(--warn) 30%, transparent); color: inherit; }
+.sres mark { background: color-mix(in srgb, var(--warn) 30%, transparent); color: inherit; cursor: pointer; }
 #editionChoices { max-height: 32vh; overflow: auto; }
 #editionChoices label { display: block; padding: 2px 0; }
 #editionChoices small { color: var(--muted); margin-inline-start: 6px; }

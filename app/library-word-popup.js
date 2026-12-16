@@ -572,6 +572,11 @@ window.LibraryWordPopup = (() => {
     wpop = document.createElement('div');
     wpop.id = 'wpop';
     wpop.innerHTML = `<div class="wtop"><span dir="rtl" lang="he" class="wword">${esc(w.textContent)}</span><button class="wx" title="Schließen">✕</button></div>${rows}${lem ? `<button class="wdict" data-q="${esc(lem[0])}">Im Wörterbuch nachschlagen</button>` : ''}${mainSeg && mainSeg.lemma ? `<button class="wforms wcard" data-he-lemma="${esc(mainSeg.lemma)}" title="Wortkarte: Wörterbücher, Verteilung und Formen dieses Wortes">Wortkarte</button><button class="wforms wtable" title="Alle im Tanach belegten Formen dieses Wortes als Tabelle">Alle Formen (Tabelle)</button>` : ''}`;
+    if (lem && window.__safranSearchForm) { // gleiche Form im Tanach suchen (Wortmerkmale)
+      const b = document.createElement('button'); b.className = 'wsame'; b.textContent = I18N.t('Gleiche Form suchen'); b.title = I18N.t('Alle Stellen mit dieser Grundform und Bestimmung (Wortmerkmale)');
+      b.onclick = () => { closeWpop(); window.__safranSearchForm({ lemma: lem[0], code: w.dataset.m }); };
+      (wpop.querySelector('.wcard') || wpop.querySelector('.wdict'))?.after(b);
+    }
     if (mainSeg && mainSeg.lemma) loadForms().catch(() => {}); // Formen-Index schon laden, damit die Tabelle sofort da ist
     const wInfo = { lemma: mainSeg && mainSeg.lemma, word: w.textContent, m: w.dataset.m, l: w.dataset.l };
     { const row = w.closest('.row[data-l]'), view = reader.view, chap = apChap(view?.sections?.[view.idx]), verse = row && verseOf(row.dataset.l); // Stelle des Wortes, z. B. für die Person an dieser Stelle
