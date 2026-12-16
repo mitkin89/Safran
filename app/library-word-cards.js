@@ -29,7 +29,7 @@ window.LibraryWordCards = (() => {
       line.textContent=mishnah.reading;
       host.$('#fmHead').append(line);
     }
-    if(!greek&&!verbal(mishnah))corpusCategories(head,token,/tosefta/i.test(String(mishnah?.corpus||''))?'Tosefta':'Mishnah'); // Sachkategorie, Löw, Krauss nur für Nomina (הִידְּסוּ „zertraten“ ist nicht הֲדַס „Myrte“)
+    if(!greek&&!verbal(mishnah))sperberLine(head,token);if(!greek&&!verbal(mishnah))corpusCategories(head,token,/tosefta/i.test(String(mishnah?.corpus||''))?'Tosefta':'Mishnah'); // Sachkategorie, Löw, Krauss nur für Nomina (הִידְּסוּ „zertraten“ ist nicht הֲדַס „Myrte“)
     {const mo=mishnah?.morph;if(!greek&&mo&&((typeof mo==='string'?/^H?Np/.test(mo):[].concat(mo.pos||[]).includes('Eigenname'))))corpusBacher(head,token);}
     if(!greek&&!mishnah?.gloss&&!mishnah?.reading)corpusGloss(head,mishnah?.morph,token);
     await corpora.attach({head,greek,only:true,academy:mishnah?.academy,jerusalem:mishnah?.jerusalem,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:mishnah.talmud||(mishnah.lexical?'all':mishnah.corpus||mishnah.academy?.corpus||(mishnah.jerusalem?'yerushalmi':'')||'Mishnah'),edition:mishnah.edition}:null)},()=>token===wcToken);
@@ -60,10 +60,19 @@ window.LibraryWordCards = (() => {
     const text=[m.description,m.reading,m.lexical?m.gloss:''].filter(Boolean).join(' · ');
     return /(?:^|[·+]\s*)Verb\b/.test(text)&&!/(?:^|[·+]\s*)(?:Nomen|Substantiv|Adjektiv|Eigenname)\b/.test(text);
   }
+  // Sperber, Tarbut chomrit (Bd. I–II): Kapitel, in dem das Wort besprochen wird – nur Verweis (Kapitel, Seite), der Text liegt nicht in Safran
+  async function sperberLine(head,token){
+    const fold=s=>String(s||'').normalize('NFD').replace(/[^\u05d0-\u05ea]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]);
+    const S=await lazyScript('sperber-index.js',()=>window.SPERBER_INDEX).then(()=>window.SPERBER_INDEX).catch(()=>null);
+    const hits=S?.words[fold(head)],hd=host.$('#fmHead');if(!hits||token!==wcToken||!hd||hd.querySelector('.fmSperber'))return;
+    const e=host.esc,t=I18N.t,item=([c,p])=>{const [,he,de]=S.chapters[c],[v,n]=c.split(':');const where=t('Bd. {}',v==='1'?'I':'II')+(n!=='0'?', '+t('Kap. {}',n):'');
+      return `<span class="fmCat fmCatRef" title="${e(where+': '+he+' · '+t('S. {}',p))}">${e(where+' '+(I18N.lang==='he'?he:t(de)))} <small class="muted">${e(t('S. {}',p))}</small></span>`;};
+    hd.insertAdjacentHTML('beforeend',`<span class="fmCats fmSperber"><span class="fmCatSrc" title="${e(t('Daniel Sperber, Tarbut chomrit be-Erez Jisrael bi-jeme ha-Talmud (Bd. I 1993, Bd. II 2006): Kapitel, in dem das Wort besprochen wird'))}">${e(t('besprochen bei Sperber'))}:</span> ${hits.slice(0,3).map(item).join(' / ')}</span>`);
+  }
   async function corpusCategories(head,token,corpus='Mishnah'){
     const fold=s=>String(s||'').normalize('NFD').replace(/[^\u05d0-\u05ea]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]);
     const [W]=await Promise.all([lazyScript('word-card-categories.js',()=>window.WORD_CARD_CATEGORIES),window.LibraryThings?.loadLabels()]).catch(()=>[]);
-    const w=W?.[fold(head)],head_=host.$('#fmHead');if(!w||token!==wcToken||!head_||head_.querySelector('.fmCats'))return;
+    const w=W?.[fold(head)],head_=host.$('#fmHead');if(!w||token!==wcToken||!head_||head_.querySelector('.fmCats:not(.fmSperber)'))return;
     const e=host.esc,t=I18N.t,parts=[],more=(xs,n)=>xs.length>n?` <small class="muted">${e(I18N.t('+{} weitere',xs.length-n))}</small>`:'';
     const ref=(x,cls)=>`<button type="button" class="fmCat ${cls}" data-sref="${e(x[1])}" title="${e(x[1])}">${e(x[0])}</button>`;
     const TH=window.LibraryThings,main=TH?.rabbinicMain(w,head),sd=main?.src==='tanach'?TH.rabbinicSdbh(w,head):null;
