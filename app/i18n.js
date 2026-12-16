@@ -1172,6 +1172,7 @@
     "1 Beleg": "1 occurrence",
     "Aktuelles Wort": "Current word",
     "Wortkarte öffnen": "Open word card",
+    "Keine Kommentare zu diesem Buch in der Bibliothek. Mehr Kommentare zeigt der Download „Verknüpfungen“ (Reiter „Herunterladen“).": "No commentaries on this book in the library. The “Links” download (Download tab) adds more.",
     "Diese Stelle gibt es nicht: {}": "This passage does not exist: {}",
     "Diagramm ein- oder ausklappen": "Expand or collapse the chart",
     "In der Bibliothek suchen: „{}“": "Search the library: “{}”",

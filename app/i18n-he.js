@@ -444,6 +444,7 @@ window.I18N_HE = {
 "Wortfamilie im Lesetext markieren": "סימון משפחת המילים בטקסט",
 "Wortfamilien nach ausdrücklichen Wurzelverweisen im Open-Scriptures-Lexikon; gleich geschriebene Wurzeln werden nicht automatisch zusammengeführt.": "משפחות מילים לפי הפניות שורש מפורשות במילון Open Scriptures; שורשים שנכתבים אותו דבר אינם מאוחדים אוטומטית.",
 "Wortkarte öffnen": "פתיחת כרטיס המילה",
+"Keine Kommentare zu diesem Buch in der Bibliothek. Mehr Kommentare zeigt der Download „Verknüpfungen“ (Reiter „Herunterladen“).": "אין פירושים לספר זה בספרייה. ההורדה „קישורים“ (לשונית „הורדה“) מוסיפה עוד.",
 "Diese Stelle gibt es nicht: {}": "מקום זה אינו קיים: {}",
 "Diagramm ein- oder ausklappen": "הרחבה או כיווץ של התרשים",
 "Wortbestimmung": "ניתוח המילה",

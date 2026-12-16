@@ -71,11 +71,19 @@ window.LibraryCommentary = (() => {
         : s && v != null ? `${virt ? virt.title : reader.view.group.title} ${s.label.replace(/^\D+/, '')}:${reader.row}` : 'Kommentare';
       { const wb = $('#cmtWhole'); wb.hidden = !!virt || !s || secChapOf(s) == null; wb.textContent = I18N.t(whole?'Ausgewählter Vers':s && /[ab]$/i.test(secChapOf(s) || '') ? 'Ganze Seite' : 'Ganzes Kapitel'); wb.title = wb.textContent;wb.setAttribute('aria-pressed',String(whole)); }
       if (!s) { $('#cmtChips').innerHTML = ''; $('#cmtSum').innerHTML = ''; $('#cmtBody').innerHTML = '<p class="muted">Öffne ein Buch.</p>'; return; }
-      if (!reader.linksReady) { $('#cmtChips').innerHTML = ''; $('#cmtSum').innerHTML = ''; $('#cmtBody').innerHTML = '<p class="muted">Dafür werden die Verknüpfungen gebraucht: Reiter „Herunterladen“ → Karte „4 · Verknüpfungen“.</p>'; return; }
+      // Ohne Verknüpfungs-Download: Kommentare „X on <Buch>“, die in der Bibliothek liegen, über Kapitel:Vers zuordnen
+      let links = reader.links;
+      if (!reader.linksReady) {
+        const bookTitle = virt ? virt.title : reader.view?.group?.title, chap = secChapOf(s), suffix = ' on ' + bookTitle;
+        const own = bookTitle && chap != null ? reader.groups.filter(g => g.title.endsWith(suffix)) : [];
+        const verses = whole ? [...new Set([...document.querySelectorAll('#rOut .row[data-l]')].map(r => rowVerse(r.dataset.l)).filter(x => x > 0))] : v > 0 ? [v] : [];
+        links = own.flatMap(g => verses.map(x => ({ type: 'commentary', other: `${g.title} ${chap}:${x}`, v1: x, v2: x })));
+        if (!links.length) { $('#cmtChips').innerHTML = ''; $('#cmtSum').innerHTML = ''; $('#cmtBody').innerHTML = '<p class="muted">' + esc(I18N.t('Keine Kommentare zu diesem Buch in der Bibliothek. Mehr Kommentare zeigt der Download „Verknüpfungen“ (Reiter „Herunterladen“).')) + '</p>'; return; }
+      }
       if (v == null) { $('#cmtChips').innerHTML = ''; $('#cmtSum').innerHTML = ''; $('#cmtBody').innerHTML = '<p class="muted">Klicke links bei einer Zeile auf die Versnummer.</p>'; return; }
       // Kommentare zu diesem Vers, nach Kommentator gruppiert
       const groupsC = new Map();
-      for (const x of reader.links) {
+      for (const x of links) {
         if (x.type !== 'commentary' || !(x.v1 > 0 && (whole || (v >= x.v1 && v <= x.v2)))) continue;
         const book = splitOther(x.other);
         const name = book.replace(/ on .*$/i, '');
