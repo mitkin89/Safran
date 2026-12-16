@@ -216,7 +216,7 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
       let d = null;
       try { d = JSON.parse(await fs.readFile(path.join(dir, e.rel), 'utf8')); } catch { /* überspringen */ }
       if (d) {
-        let locator = null, shown = 0, hits = 0; const qL = q ? letters(query) : '';
+        let locator = null, shown = 0, hits = 0, occ = 0; const qL = q ? letters(query) : '';
         const predicateMatches = word => !G || gramTest(G, gramOf(word.morph, word.lemma));
         const bhsa = bhsaIndex?.books[e.title];
         const syntaxMatcher = !syntax ? null : syntax.pattern
@@ -247,7 +247,7 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
             ok: match.words.map((_w, i) => match.positions.has(i)),
           } : wlcGram(str, G, qL);
           if (!wg || !wg.ok.some(Boolean)) return;
-          hits++;
+          hits++; occ += wg.ok.filter(Boolean).length;
           if (shown >= perFile) { capped = true; return; }
           locator = locator || R.makeLocator(d.text, d.sectionNames);
           const loc = locator(p), n = wg.n;
@@ -274,7 +274,7 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
           if (results.length >= limit) truncated = true;
         });
         if(syntaxCoverage)syntaxCoverage.books.push({book:e.title,...TanakhSyntax.load(e.title).coverage,...(syntaxMatcher.coverage||basicCoverage)});
-        if (hits) stats.set(e.title, (stats.get(e.title) || 0) + hits);
+        if (hits) { stats.set(e.title, (stats.get(e.title) || 0) + hits); dist.set(e.title + '\u0000' + (e.versionTitle || '') + '\u0000' + e.kind, { t: e.title, v: e.versionTitle || '', k: e.kind, h: hits, o: occ }); } // Verteilung auch für Wortmerkmale und Klauseln
       }
       if(!d&&syntaxCoverage)syntaxCoverage.unreadable.push(e.title);
       scanned++; const now0 = Date.now();
@@ -305,7 +305,7 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
         else if (preRe) { const m = preRe.exec(n); if (!m) continue; pos = m.index + m[0].length - q.length; }
         else { pos = n.indexOf(q); if (pos < 0) continue; }
         hits++;
-        occ += mm ? Math.max(1, mm.idx.length) : preRe ? Math.max(1, [...n.matchAll(new RegExp(preRe.source, 'gu'))].length) : Math.max(1, n.split(q).length - 1);
+        occ += mm ? Math.max(1, mm.occ ?? mm.idx.length) : preRe ? Math.max(1, [...n.matchAll(new RegExp(preRe.source, 'gu'))].length) : Math.max(1, n.split(q).length - 1);
         if (truncated) continue; // nur noch zählen (Verteilung auf die Bücher)
         if (shown >= perFile) { capped = true; continue; }
         ensure();

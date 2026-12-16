@@ -21,7 +21,7 @@ function render(items,esc,names={},sharedScale=false){
   const name=esc(names[group]||group);
   return `<div class="wcGrp" style="flex:${rows.length}">${axis}<div class="wcBars">${bars}</div><div class="wcAx" title="${name}">${name}</div></div>`;
  }).join('');
- return `<div class="wcChart">${controls()}<div class="wcChartViewport"><div class="wcPlot">${plot}</div></div><div class="wcTip" hidden></div></div>`;
+ return `<div class="wcChart">${controls()}<div class="wcChartViewport"><div class="wcPlot${items.length>80?' dense':''}">${plot}</div></div><div class="wcTip" hidden></div></div>`;
 }
 function ring(slices,tot,lemHe,title,esc,wcNum,pct){
     const R0 = 94, R1 = 60, C = 100; let a0 = 0;

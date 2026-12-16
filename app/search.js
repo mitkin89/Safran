@@ -114,7 +114,8 @@ function makeMatcher({ terms, fuzzy = false, prefix = false, distance = -1, orde
     // Startpositionen je Einheit (bei einer Wortfolge: alle Wörter stehen ab dort direkt hintereinander)
     const pos = us.map(cs => { const o = []; for (let i = 0; i + cs.length <= toks.length; i++) { let ok = true; for (let j = 0; j < cs.length && ok; j++) ok = cs[j].test(toks[i + j].w); if (ok) o.push(i); } return o; });
     if (pos.some(p => !p.length)) return null;
-    if (k === 1) return { idx: span(pos[0][0], us[0].length), toks };
+    const occ = pos.reduce((a, p) => a + p.length, 0); // Vorkommen: jede Fundstelle jeder Einheit (Wortfolge zählt einmal)
+    if (k === 1) return { idx: span(pos[0][0], us[0].length), toks, occ };
     const end = (i, p) => p + us[i].length - 1;
     let found = null, budget = 5000;
     const rec = (i, chosen) => {
@@ -134,7 +135,7 @@ function makeMatcher({ terms, fuzzy = false, prefix = false, distance = -1, orde
       }
     };
     rec(0, []);
-    return found ? { idx: found.flatMap((p, i) => span(p, us[i].length)), toks } : null;
+    return found ? { idx: found.flatMap((p, i) => span(p, us[i].length)), toks, occ } : null;
   };
 }
 

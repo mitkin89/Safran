@@ -1172,6 +1172,8 @@
     "1 Beleg": "1 occurrence",
     "Aktuelles Wort": "Current word",
     "Wortkarte öffnen": "Open word card",
+    "Zur Tosefta": "Go to the Tosefta",
+    "Verteilung in der Tosefta": "Distribution in the Tosefta",
     "Belegte Formen der Wiener Handschrift nach Safrans Wortbestimmung. Klick auf eine Form zeigt ihre Stellen unter der Tabelle.": "Attested forms of the Vienna manuscript according to Safran’s word analysis. Click a form to show its passages below the table.",
     "Wiener Handschrift · Safrans Wortbestimmung: Grundform und Grammatik sind Vorschläge (Regel, Kontext, Übertragung). „Herkunft“ zeigt, worauf eine Bestimmung beruht.": "Vienna manuscript · Safran’s word analysis: lemma and grammar are proposals (rule, context, transfer). “Source” shows what an analysis is based on.",
     "Prädikat": "Predicate",
@@ -2567,12 +2569,14 @@
     if (!/\{#?\}/.test(k)) continue;
     const parts = k.split(/(\{#?\})/);
     const re = new RegExp('^' + parts.map(p => (p === '{}' ? '([\\s\\S]+?)' : p === '{#}' ? '(\\d[\\d.,]*\\+?)' : p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))).join('') + '$');
-    tpl.push({ re, v, n: k.length });
+    // schwache Vorlage („{} von {}“, „nur {}“): kaum feste Buchstaben – sonst träfe sie mitten in Buchtexte („Redaction von Dr. Zunz“)
+    const weak = parts.includes('{}') && parts.filter(p => !/^\{#?\}$/.test(p)).join('').replace(/[^A-Za-zÄÖÜäöüß]/g, '').length < 6;
+    tpl.push({ re, v, n: k.length, weak });
   }
   tpl.sort((a, b) => b.n - a.n);
   // In eingesetzten Teilen (Vorlagen) werden nur Sprachbezeichnungen und Zählangaben übersetzt, nie Eingaben des Nutzers
   const LABEL = new Set(['Englisch', 'Deutsch', 'Hebräisch', 'Andere', 'Hebr.', 'Engl.', 'zusammengeführte Fassung']);
-  const tr = s => {
+  const tr = (s, dom) => {
     if (!s) return s;
     const m = /^(\s*)([\s\S]*?)(\s*)$/.exec(s);
     const core = m[2].replace(/\s+/g, ' ');
@@ -2581,6 +2585,7 @@
     if (out === undefined) {
       for (const t of tpl) {
         const r = t.re.exec(core);
+        if (r && dom && t.weak && !r.slice(1).every(c => /^[\d.,\s+%–-]*$/.test(c) || LABEL.has(c))) continue; // schwache Vorlage nur mit Zahlen/Sprachnamen
         if (r) { let i = 1; out = t.v.replace(/\{\}/g, () => { const c = r[i++] || ''; return LABEL.has(c) || /^(\d|Zeile )/.test(c) ? c.split(', ').map(part => (LABEL.has(part) ? exact.get(part) : tr(part))).join(', ') : c; }); break; }
       }
     }
@@ -2595,8 +2600,8 @@
   const ATTRS = ['title', 'placeholder', 'alt', 'aria-label'];
   const SKIP = new Set(['SCRIPT', 'STYLE', 'TEXTAREA']);
   const SKIPCLS = /\b(cell|ct|dbody|snip|txt|nt|ex|dentry|sg|dtt|ut)\b/; // Buchtexte, Wörterbuchartikel, Notizen des Nutzers
-  const fixAttrs = el => { for (const a of ATTRS) { const v = el.getAttribute && el.getAttribute(a); if (v) { const n = el.closest?.('#textcritPanel,#tcHover,#kenWitness')?api.textCrit(v):tr(v); if (n !== v) el.setAttribute(a, n); } } };
-  const uiText = node => node.parentElement?.closest('#textcritPanel,#tcHover,#kenWitness')?api.textCrit(node.nodeValue):tr(node.nodeValue);
+  const fixAttrs = el => { for (const a of ATTRS) { const v = el.getAttribute && el.getAttribute(a); if (v) { const n = el.closest?.('#textcritPanel,#tcHover,#kenWitness')?api.textCrit(v):tr(v, true); if (n !== v) el.setAttribute(a, n); } } };
+  const uiText = node => node.parentElement?.closest('#textcritPanel,#tcHover,#kenWitness')?api.textCrit(node.nodeValue):tr(node.nodeValue, true);
   const BOOKTEXT = '.cell,.ct,.dbody,.snip,.txt,.nt,.ex,.dentry,.sg,.dtt,.ut';
   function walk(root) {
     // Nachträglich eingefügte Knoten innerhalb eines Buchtexts (z. B. Wort-Spans einer Zeile) nie übersetzen

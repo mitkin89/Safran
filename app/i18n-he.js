@@ -444,6 +444,8 @@ window.I18N_HE = {
 "Wortfamilie im Lesetext markieren": "סימון משפחת המילים בטקסט",
 "Wortfamilien nach ausdrücklichen Wurzelverweisen im Open-Scriptures-Lexikon; gleich geschriebene Wurzeln werden nicht automatisch zusammengeführt.": "משפחות מילים לפי הפניות שורש מפורשות במילון Open Scriptures; שורשים שנכתבים אותו דבר אינם מאוחדים אוטומטית.",
 "Wortkarte öffnen": "פתיחת כרטיס המילה",
+"Zur Tosefta": "לתוספתא",
+"Verteilung in der Tosefta": "התפלגות בתוספתא",
 "Belegte Formen der Wiener Handschrift nach Safrans Wortbestimmung. Klick auf eine Form zeigt ihre Stellen unter der Tabelle.": "צורות מעודות בכתב יד וינה לפי ניתוח המילים של ספרן. לחיצה על צורה מציגה את מקומותיה מתחת לטבלה.",
 "Wiener Handschrift · Safrans Wortbestimmung: Grundform und Grammatik sind Vorschläge (Regel, Kontext, Übertragung). „Herkunft“ zeigt, worauf eine Bestimmung beruht.": "כתב יד וינה · ניתוח המילים של ספרן: הערך והדקדוק הם הצעות (כלל, הקשר, העברה). „מקור“ מראה על מה מבוסס כל ניתוח.",
 "Prädikat": "נשוא",

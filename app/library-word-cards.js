@@ -32,7 +32,7 @@ window.LibraryWordCards = (() => {
     if(!greek&&!verbal(mishnah))corpusCategories(head,token,/tosefta/i.test(String(mishnah?.corpus||''))?'Tosefta':'Mishnah'); // Sachkategorie, Löw, Krauss nur für Nomina (הִידְּסוּ „zertraten“ ist nicht הֲדַס „Myrte“)
     {const mo=mishnah?.morph;if(!greek&&mo&&((typeof mo==='string'?/^H?Np/.test(mo):[].concat(mo.pos||[]).includes('Eigenname'))))corpusBacher(head,token);}
     if(!greek&&!mishnah?.gloss&&!mishnah?.reading)corpusGloss(head,mishnah?.morph,token);
-    await corpora.attach({head,greek,only:true,academy:mishnah?.academy,jerusalem:mishnah?.jerusalem,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:mishnah.lexical?'all':mishnah.corpus||mishnah.academy?.corpus||(mishnah.jerusalem?'yerushalmi':'')||'Mishnah',edition:mishnah.edition}:null)},()=>token===wcToken);
+    await corpora.attach({head,greek,only:true,academy:mishnah?.academy,jerusalem:mishnah?.jerusalem,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:mishnah.talmud||(mishnah.lexical?'all':mishnah.corpus||mishnah.academy?.corpus||(mishnah.jerusalem?'yerushalmi':'')||'Mishnah'),edition:mishnah.edition}:null)},()=>token===wcToken);
     if(token===wcToken)fmShowTab(tab);
   }
   // Kurzbedeutung, wenn die Wortkarte ohne sie geöffnet wurde (z. B. aus dem Überblick): Safrans Mischna-Bedeutungen
