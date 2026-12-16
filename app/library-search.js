@@ -266,7 +266,7 @@ window.LibrarySearch = (() => {
     }
     $('#sChart').addEventListener('wheel', e => { const w = e.target.closest && e.target.closest('.cwrap'); if (!w || !(e.ctrlKey || e.metaKey)) return; e.preventDefault(); distSetZoom(distZoom * (e.deltaY < 0 ? 1.15 : 1 / 1.15), e.clientX - w.getBoundingClientRect().left); }, { passive: false });
     $('#sChart').addEventListener('click', e => { const z = e.target.dataset && e.target.dataset.act; if (z === 'zin') return distSetZoom(distZoom * 1.4); if (z === 'zout') return distSetZoom(distZoom / 1.4); });
-    $('#sChart').addEventListener('click', e => { if (e.target.dataset && e.target.dataset.act === 'serall') { distSel = null; return renderDist($('#sChart')._res); } if (e.target.dataset && e.target.dataset.act === 'sernone') { distSel = new Set(); return renderDist($('#sChart')._res); } const b = e.target.closest('.bar'); if (b) runSearch(b.dataset.t, lastSearch?.wordMode?{word:true}:lastSearch?.syntax); });
+    $('#sChart').addEventListener('click', e => { if (e.target.dataset && e.target.dataset.act === 'serall') { distSel = null; return renderDist($('#sChart')._res); } if (e.target.dataset && e.target.dataset.act === 'sernone') { distSel = new Set(); return renderDist($('#sChart')._res); } const b = e.target.closest('.bar'); if (b && sSumState?.res?.external) { sSumState.res.onBook?.(b.dataset.t); return; } if (b) runSearch(b.dataset.t, lastSearch?.wordMode?{word:true}:lastSearch?.syntax); });
     let sSumState = null; // zuletzt gezeigte Buchliste (für „… weitere anzeigen“)
     function renderSum() {
       const { res, onlyTitle, n } = sSumState;
@@ -281,7 +281,7 @@ window.LibrarySearch = (() => {
         v.versionTitle === 'Westminster Leningrad Codex (OSHB, mit Morphologie)')).map(g => g.title));
       select.replaceChildren(select.options[0], ...SefOrder.sortTitles([...titles], title => title).map(title => new Option(title, title)));
       select.value = titles.has(book) ? book : '';
-      const word=$('#gBook'),wordBook=word.value;word.replaceChildren(...[...select.options].map(o=>o.cloneNode(true)));word.value=titles.has(wordBook)?wordBook:'';
+      const word=$('#gBook'),wordBook=word.value;if(!$('#gCorpus')?.value){word.replaceChildren(...[...select.options].map(o=>o.cloneNode(true)));word.value=titles.has(wordBook)?wordBook:'';} // Talmud/Mischna: eigene Traktatliste
       const advanced=$('#sxAdvancedBook'),saved=advanced.value;advanced.replaceChildren(...[...select.options].map(o=>o.cloneNode(true)));advanced.value=titles.has(saved)?saved:'';
     }
     let bhsaStatusRequested = false,bhsaStatusPromise;
@@ -458,7 +458,7 @@ window.LibrarySearch = (() => {
       renderSum();
       if (!onlyTitle) renderDist(res);
       $('#sExport').hidden = !sResults.length;
-      $('#sReadBtn').hidden = !sResults.length;
+      $('#sReadBtn').hidden = !sResults.length; $('#sResearchBtn').hidden = !sResults.length;
       $('#sGroupBtn').hidden = !sResults.length || !!res.concordance;
       showSearchResults();
     }
@@ -480,6 +480,7 @@ window.LibrarySearch = (() => {
         }
         return `<div class="muted">${labels.join(' · ')}</div>`;
       }).join('');
+      if (r.external) return `<div class="sres${extra || ''}" data-i="${i}"><span class="t">${esc(r.title)}</span> <span class="muted">${esc(r.where)}${r.note ? ' · ' + r.note : ''}</span>${r.tier != null ? ` <span class="tsTier t${r.tier}">${esc(I18N.t(r.tierLabel))}</span>` : ''}<div class="snip" dir="rtl" lang="he">${esc(sn.before)}<mark>${esc(sn.hit)}</mark>${esc(sn.after)}</div></div>`; // Grammatiksuche in Mischna, Tosefta, Talmud (library-talmud-search.js)
       return `<div class="sres${extra || ''}" data-i="${i}"><span class="t">${esc(r.title)}</span> <span class="muted">${esc(r.where)} · <span class="badge ${r.kind}">${KIND_LABEL[r.kind]}</span>${esc(shortVer(r.versionTitle))}</span><div class="snip" dir="${r.kind === 'he' ? 'rtl' : 'ltr'}">${r.parts ? r.parts.map(x => x.m ? `<mark>${esc(x.t)}</mark>` : esc(x.t)).join('') : `${esc(sn.before)}<mark>${esc(sn.hit)}</mark>${esc(sn.after)}`}</div>${roles}${window.SyntaxExplanation.render(r.explanation,{esc,t:(...args)=>I18N.t(...args)})}${window.SyntaxTree.render(r.sentenceTree,{esc,t:(...args)=>I18N.t(...args)})}</div>`;
     };
     const sKindOrder = () => (I18N.lang === 'de' ? ['de', 'en', 'he', 'other'] : I18N.lang === 'he' ? ['he', 'de', 'en', 'other'] : ['en', 'de', 'he', 'other']);
@@ -515,7 +516,7 @@ window.LibrarySearch = (() => {
     // Treffer als Lesetext: wie beim Lesen, jede Fundstelle als Zeile mit den gewählten Versionen nebeneinander, geordnet nach Buch und Kapitel
     let sRead = false; try { sRead = localStorage.getItem('searchRead') === '1'; } catch { /* egal */ }
     function showSearchResults() { renderSearchList(); }
-    $('#sSum').addEventListener('click', e => { const c = e.target.closest('.chip'); if (c && c.dataset.more) { sSumState.n += 100; renderSum(); return; } if (c) runSearch(c.dataset.t || 'restore', lastSearch?.wordMode?{word:true}:lastSearch?.syntax); });
+    $('#sSum').addEventListener('click', e => { const ext = sSumState?.res?.external && e.target.closest('.chip'); if (ext) { if (ext.dataset.more) { sSumState.n += 100; renderSum(); } else sSumState.res.onBook?.(ext.dataset.t || null); return; } const c = e.target.closest('.chip'); if (c && c.dataset.more) { sSumState.n += 100; renderSum(); return; } if (c) runSearch(c.dataset.t || 'restore', lastSearch?.wordMode?{word:true}:lastSearch?.syntax); });
     $('#sExport').onclick = async () => {
       const cc = !!sResults[0]?.concordance;
       const csv = [cc ? 'Titel;Version;Sprache;Stelle;Kontext;Wortform;Trefferart;Quelle;Wortposition;Zugeordnete Entsprechungen' : 'Titel;Version;Sprache;Stelle;Text'].concat(sResults.map(r => [r.title, r.versionTitle, KIND_LABEL[r.kind], r.where, plainSnip(r), ...(cc ? [r.snippet.hit, r.basis, [r.analysisSource, r.analysisReference].filter(Boolean).join(' · '), r.position, (r.parallels || []).map(p => [p.snippet.hit, p.title, p.where, p.analysisSource].join(' | ')).join(' / ')] : [])].map(x => '"' + String(x == null ? '' : x).replace(/"/g, '""') + '"').join(';')));
@@ -601,6 +602,22 @@ window.LibrarySearch = (() => {
       apply: sEntApply,
       resultAt: (i, cp) => cp == null ? sResults[i] : sResults[i]?.parallels?.[+cp],
       getLastSearch: () => lastSearch,
+      // Ergebnisse einer Suche außerhalb des Hauptprozesses (Grammatik in Mischna, Tosefta, Talmud) in der gewohnten Anzeige:
+      // Verteilung, Bücherleiste, Export, „Als Lesetext“, „Treffer sammeln“. res: {results, stats, dist, info, onBook}
+      showExternal(res) {
+        ++searchId; searchPending = false; sSetBusy(); $('#sProgress').hidden = true;
+        sResults = res.results; fullCache = null; lastSearch = { wordMode: true, external: true, query: res.query || '' };
+        $('#sOut').classList.remove('concordance'); $('#sLemmaCoverage').innerHTML = ''; $('#sSyntaxCoverage').innerHTML = '';
+        $('#sInfo').textContent = res.info || '';
+        sSumState = { res: { ...res, external: true }, onlyTitle: res.onlyTitle || null, n: 40 }; renderSum(); if (!res.onlyTitle) renderDist(res);
+        $('#sExport').hidden = !sResults.length; $('#sReadBtn').hidden = !sResults.length; $('#sGroupBtn').hidden = true; $('#sResearchBtn').hidden = !sResults.length;
+        showSearchResults();
+      },
+      // Satzausschnitt eines externen Treffers nachtragen (Kontext wird nachgeladen)
+      setSnippet(i, snippet) {
+        if (!sResults[i]?.external) return; sResults[i].snippet = snippet;
+        const el = $('#sOut').querySelector(`.sres[data-i="${i}"] .snip`); if (el) el.innerHTML = esc(snippet.before) + '<mark>' + esc(snippet.hit) + '</mark>' + esc(snippet.after);
+      },
       researchSnapshot: () => ({ params: lastSearch, hits: sResults.slice(0, 200), complete: !sBusy() && !sSumState?.res?.cancelled && sResults.length <= 200 && !(sSumState?.res?.truncated), total: sResults.length }),
       mode: () => searchMode,
       selectedDicts: () => [...sDicts],

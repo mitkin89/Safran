@@ -208,13 +208,16 @@
           <button type="button" data-syntax-kind="clause" aria-pressed="false">Klauseln &amp; Beziehungen</button>
         </div>
         <form id="gForm">
-          <div class="bar"><label>Wort oder Lemma (optional) <input id="gQuery" lang="he" dir="rtl" autocomplete="off"></label>
-          <label>Buch <select id="gBook"><option value="">Alle Bücher</option></select></label></div>
+          <div class="gCorpora" role="group" aria-label="Korpus"><button type="button" data-gc="" aria-pressed="true">Tanach</button><button type="button" data-gc="mishnah" aria-pressed="false">Mischna</button><button type="button" data-gc="tosefta" aria-pressed="false">Tosefta</button><button type="button" data-gc="bavli" aria-pressed="false">Bavli</button><button type="button" data-gc="yerushalmi" aria-pressed="false">Jeruschalmi</button><button type="button" data-gc="talmud" aria-pressed="false">Bavli und Jeruschalmi</button></div>
+          <input type="hidden" id="gCorpus" value="">
+          <div class="bar gTop"><label>Wort oder Lemma (optional) <input id="gQuery" lang="he" dir="rtl" autocomplete="off"></label>
+          <label>Buch <select id="gBook"><option value="">Alle Bücher</option></select></label>
+          <button id="gGo" class="primary" type="submit">Suchen</button></div>
         <fieldset id="gramBox" class="gram">
           <legend>Wortmerkmale</legend>
           <div class="gramRow">
             <label>Wortart <select id="gPos"><option value="">–</option><option value="V">Verb</option><option value="Nc">Nomen</option><option value="Np">Eigenname</option><option value="Ng">Gentilizium</option><option value="A">Adjektiv / Zahl</option><option value="P">Pronomen</option><option value="R">Präposition</option><option value="C">Konjunktion</option><option value="D">Adverb</option><option value="T">Partikel</option></select></label>
-            <label>Stamm <select id="gStem"><option value="">–</option><option value="q">Qal / Pe‘al</option><option value="N">Nif‘al</option><option value="p">Pi‘el / Pa‘el</option><option value="P">Pu‘al / Itpa‘al</option><option value="h">Hif‘il</option><option value="H">Hof‘al</option><option value="t">Hitpa‘el</option><option value="o">Polel</option><option value="O">Polal</option><option value="r">Hitpolel</option><option value="a">Af‘el (aram.)</option><option value="i">Itpe‘el (aram.)</option><option value="G">Itaf‘al (aram.)</option></select></label>
+            <label>Stamm <select id="gStem"><option value="">–</option><optgroup label="Hebräisch" data-lang="H"><option value="q">Qal</option><option value="N">Nif‘al</option><option value="p">Pi‘el</option><option value="P">Pu‘al</option><option value="h">Hif‘il</option><option value="H">Hof‘al</option><option value="t">Hitpa‘el</option><option value="D">Nitpa‘el</option><option value="o">Polel</option><option value="O">Polal</option><option value="r">Hitpolel</option></optgroup><optgroup label="Aramäisch" data-lang="A"><option value="q">Pe‘al</option><option value="Q">Pe‘il</option><option value="p">Pa‘el</option><option value="a">Af‘el</option><option value="i">Itpe‘el</option><option value="P">Itpa‘al</option><option value="G">Itaf‘al</option></optgroup></select></label>
             <label>Zeitform <select id="gTense"><option value="">–</option><option value="p">Perfekt</option><option value="q">Perfekt consecutivum</option><option value="i">Imperfekt</option><option value="w">Wajjiqtol</option><option value="h">Kohortativ</option><option value="j">Jussiv</option><option value="v">Imperativ</option><option value="r">Partizip aktiv</option><option value="s">Partizip passiv</option><option value="a">Infinitiv absolutus</option><option value="c">Infinitiv constructus</option></select></label>
             <label>Person <select id="gPerson"><option value="">–</option><option value="1">1.</option><option value="2">2.</option><option value="3">3.</option></select></label>
             <label>Genus <select id="gGender"><option value="">–</option><option value="m">m.</option><option value="f">f.</option><option value="c">c.</option></select></label>
@@ -225,9 +228,8 @@
             <button id="gClear" type="button">Zurücksetzen</button>
           </div>
         </fieldset>
-          <button id="gGo" class="primary" type="submit">Suchen</button>
           <p id="gError" role="alert" hidden></p>
-          <p class="muted">Durchsucht die Wortmerkmale des Westminster-Tanach, auch ohne Klauselanalyse.</p>
+          <p class="muted" id="gNote">Durchsucht die Wortmerkmale des Westminster-Tanach, auch ohne Klauselanalyse.</p>
         </form>
         <div id="sxClausePanel" hidden>
         <form id="sxForm">
@@ -275,7 +277,7 @@
       <div id="sOutline" role="tabpanel" aria-label="Gliederungssuche" hidden>
       </div>
       <div id="sChart" hidden></div>
-      <div id="sTools"><button id="sResearchBtn" type="button">Treffer sammeln</button> <button id="sGroupBtn" type="button" hidden aria-pressed="true" title="Derselbe Vers in mehreren Fassungen erscheint nur einmal; die anderen Fassungen klappen darunter auf">⧉ Fassungen zusammenfassen</button> <button id="sReadBtn" type="button" hidden title="Alle Fundstellen wie beim Lesen untereinander in einem neuen Tab zeigen, nach Buch und Kapitel geordnet, mit den gewählten Versionen nebeneinander und einer Übersicht der Bücher">📖 Alle als Lesetext öffnen</button> <button id="sExport" type="button" hidden title="Alle angezeigten Treffer als CSV-Datei speichern">⤓ Treffer als CSV</button></div>
+      <div id="sTools"><button id="sResearchBtn" type="button" hidden>Treffer sammeln</button> <button id="sGroupBtn" type="button" hidden aria-pressed="true" title="Derselbe Vers in mehreren Fassungen erscheint nur einmal; die anderen Fassungen klappen darunter auf">⧉ Fassungen zusammenfassen</button> <button id="sReadBtn" type="button" hidden title="Alle Fundstellen wie beim Lesen untereinander in einem neuen Tab zeigen, nach Buch und Kapitel geordnet, mit den gewählten Versionen nebeneinander und einer Übersicht der Bücher">📖 Alle als Lesetext öffnen</button> <button id="sExport" type="button" hidden title="Alle angezeigten Treffer als CSV-Datei speichern">⤓ Treffer als CSV</button></div>
       <div id="sProgress" hidden><progress id="sProgressBar" max="1" aria-label="Suchfortschritt"></progress> <span id="sProgressLabel" class="muted"></span></div>
       <div id="sSyntaxCoverage"></div>
       <p id="sInfo" class="muted">Suchart unter „Treffer“ wählen; Werke und Kategorien rechts auswählen.</p>

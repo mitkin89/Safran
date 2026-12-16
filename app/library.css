@@ -3904,3 +3904,15 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #sOut .tsRes .t { font-weight: 600; }
 #sOut .tsCtx { font-size: 1.15em; margin-top: 2px; }
 #sOut .tsCtx .tsHit { background: var(--hl, #f2c94c55); color: inherit; font-weight: 700; border-radius: 3px; padding: 0 2px; }
+/* Wortmerkmale: Korpusleiste, Kopfzeile, Herkunftsschalter, Herkunft am Treffer */
+#gForm .gCorpora { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+#gForm .gCorpora button[aria-pressed="true"], .gTiers button[aria-pressed="true"] { background: var(--accent-bg, #3b5b9a); color: var(--accent-fg, #fff); border-color: transparent; }
+#gForm .gTop { align-items: flex-end; gap: 10px; }
+#gForm .gTiers { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0; }
+.tsTier { font-size: 11px; border-radius: 9px; padding: 1px 7px; border: 1px solid transparent; }
+.tsTier.t0 { background: #2e7d4f33; border-color: #2e7d4f88; }
+.tsTier.t1 { background: #3b6fb633; border-color: #3b6fb688; }
+.tsTier.t2 { background: #8a8a8a33; border-color: #8a8a8a88; }
+.tsTier.t3 { background: #c0763033; border-color: #c0763088; }
+.gTiers .tsTier { font-size: 12px; padding: 2px 9px; cursor: pointer; }
+.gTiers .tsTier[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
