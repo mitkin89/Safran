@@ -284,7 +284,9 @@ window.LibraryMishnahMorph=(()=>{
    // Gelehrtenname (nach „ר'“, „רבי“, „רב“, „רבן“, „בר“, „בן“ …): Knopf zur Wortkarte mit Bacher, Generation, Lehrern und Schülern
    {const all=[...(word.closest('.txt')||document).querySelectorAll('.mhw')],prev=all[all.indexOf(word)-1],plain=s=>String(s||'').normalize('NFD').replace(/[^\u05d0-\u05ea'׳]/g,'');
     const p=plain(prev?.textContent).replace(/׳/g,"'"),w=plain(record.word).replace(/['׳]/g,'');
-    if(prev&&/^[ודלש]?(ר'|רבי|ברבי|רב|רבן|מר|בר|בן)$/.test(p)&&w.length>1&&!/^(אמר|בר|בן|רבי|רב)$/.test(w)){
+    // Vorsilbe nur vor ר'/רבי/רבן/ברבי („דבר“ = ד+בר ist kein Titel); kein Gelehrter, wenn das Wort selbst als Verb bestimmt ist (שמדליקין)
+    const verbal=actions.some(a=>/(^|\/)[HA]?V/.test(String(a.morph||a.code||''))||/\bVerb\b/.test(String(a.description||'')));
+    if(prev&&/^(?:[ודלש]?(?:ר'|רבי|ברבי|רבן)|רב|מר|בר|בן)$/.test(p)&&w.length>1&&!verbal&&!/^(אמר|בר|בן|רבי|רב)$/.test(w)){
      popup.querySelector('.mhm-actions')?.insertAdjacentHTML('afterbegin',`<button type="button" data-mhm-sage>${esc(t('Gelehrter'))} · <bdi lang="he" dir="rtl">${esc(w)}</bdi></button>`);
      popup.querySelector('[data-mhm-sage]')?.addEventListener('click',ev=>{ev.stopPropagation();close();openWordCard(w,{gloss:'',morph:'HNp',dictionaries:rabbinicScope(),...(form.corpus?{corpus:form.corpus}:{})});});}}
    if(openQumranWord&&word.classList.contains('rabbah-word')){
