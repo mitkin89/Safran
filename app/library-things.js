@@ -161,13 +161,18 @@ window.LibraryThings = (() => {
   const plantCode = c => String(c).startsWith('001003') || String(c).startsWith('001004003');
   // Sache zu einem Tanach-Lemma (Wort-Popup, Tanach-Wortkarte): SDBH-Kategorien und, aus den Registern zur Mischna/Tosefta
   // (word-card-categories.js), Löws Steckbrief nur bei Pflanzen und Krauss' Fundstellen nur bei gleicher Punktierung
+  let skeletons = null; const fold = h => String(h).normalize('NFD').replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
   async function sachInfo(lemma) {
     const lem = (window.OSHB_LEMMAS || {})[lemma]; if (!lem) return null;
     const cats = await categoriesOf(lemma).catch(() => []);
     let W = window.WORD_CARD_CATEGORIES; if (!W && window.loadScript) W = await window.loadScript('word-card-categories.js', () => window.WORD_CARD_CATEGORIES).catch(() => null);
     const k = String(lem[0]).normalize('NFD').replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
     const w = W && W[k], pointOk = !!w && (w.sp ? !!w.sp[pointing(lem[0])] : !!(w.s && cats[0] && String(w.s[0][0]).slice(0, 6) === String(cats[0].code).slice(0, 6))), plant = cats[0] && plantCode(cats[0].code);
-    return { he: lem[0], cats, loew: plant && pointOk && w.l && !w.gu && !w.gn ? w.l : null, krauss: pointOk && w.k ? w.k : null };
+    // Krauss' Register führt nur Konsonanten: bei gleich geschriebenen Tanach-Lemmata (דֶּרֶךְ „Weg“ / דָּרַךְ „treten“) ist nicht zu sagen, welches er meint
+    //   (Eigennamen zählen nicht: גַּת „Kelter“ neben der Stadt Gat bleibt eindeutig)
+    const P = window.OSHB_LEMMA_POS || (window.loadScript && await window.loadScript('oshb-lemma-pos.js', () => window.OSHB_LEMMA_POS).catch(() => null)) || {};
+    const homograph = (skeletons ||= Object.entries(window.OSHB_LEMMAS || {}).reduce((m, [id, l]) => { if (P[id]?.[0] === 'Np') return m; const x = fold(l[0]); m.set(x, (m.get(x) || 0) + 1); return m; }, new Map())).get(k) > 1;
+    return { he: lem[0], cats, loew: plant && pointOk && w.l && !w.gu && !w.gn ? w.l : null, krauss: pointOk && !homograph && w.k ? w.k : null };
   }
   // [[code, Anzahl], …] → [{code, n, total, top, fine, en}]: häufigste zuerst, weitere ab einem Fünftel der Belege
   function describeList(list) {
