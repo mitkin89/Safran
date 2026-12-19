@@ -29,6 +29,19 @@ test('jede Frage hat Kurz- und Vollfassung', () => {
   assert.ok(n > 2500, n + ' Fragen');
 });
 
+test('Kurzantworten: gehören zu vorhandenen Fragen, sind kurz und stehen in den Daten', () => {
+  const ids = new Set(require(path.join(root, 'tools/abarbanel/questions.json')).map(q => q.id));
+  const rows = fs.readFileSync(path.join(root, 'tools/abarbanel/answers-de-kurz.tsv'), 'utf8').split('\n').filter(Boolean).map(l => l.split('\t'));
+  const seen = new Set();
+  for (const [id, a, more] of rows) {
+    assert.ok(ids.has(id), 'unbekannte Frage: ' + id); assert.ok(!seen.has(id), 'doppelt: ' + id); seen.add(id);
+    assert.equal(more, undefined, 'Tabulator im Text: ' + id);
+    assert.ok(a.length > 30 && a.length < 420, 'Länge: ' + id); assert.ok((a.match(/[.!?](\s|$)/g) || []).length <= 3, 'mehr als 2–3 Sätze: ' + id);
+  }
+  let n = 0; for (const s of D.s) for (const q of s[7]) if (q[4]) n++;
+  assert.equal(n, rows.length);
+});
+
 test('Datei ist aus den aktuellen Übersetzungen gebaut', () => {
   const before = fs.readFileSync(path.join(root, 'abarbanel-de-data.js'), 'utf8');
   cp.execFileSync(process.execPath, [path.join(root, 'tools/abarbanel/build_de.cjs')], { stdio: 'ignore' });

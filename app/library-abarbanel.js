@@ -51,15 +51,15 @@ function create(host) {
   const edition = s => data().editions[s[5]];
   const link = h => { try { return window.AutoRef ? window.AutoRef.link(h, { last: '' }) : h; } catch { return h; } };
   const mark = (txt, q) => { const e = esc(txt); if (!q) return e; const k = esc(q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); return e.replace(new RegExp(k, 'gi'), m => '<mark>' + m + '</mark>'); };
-  const match = (x, q) => !q || x[2].toLowerCase().includes(q) || x[3].toLowerCase().includes(q);
+  const match = (x, q) => !q || x[2].toLowerCase().includes(q) || x[3].toLowerCase().includes(q) || !!x[4] && x[4].toLowerCase().includes(q);
 
   function secHtml(i, s, q) {
     const qs = s[7].filter(x => match(x, q)); if (!qs.length) return '';
     const id = n => i + '.' + n;
     return `<section class="abSec" data-i="${i}"><h4><a class="abGo" data-i="${i}" title="${esc(t('Zum Anfang des Abschnitts'))}">${esc(range(s))}</a> <small class="muted">${esc(counts(s))}</small>`
       + `<a class="abHe" data-ref="${esc(s[6])}" title="${esc(t('Hebräischer Wortlaut bei Abarbanel ({})', edition(s)))}">עברית ↗</a></h4><ol class="abQs">`
-      + qs.map(x => { const k = id(s[7].indexOf(x)), o = open.has(k) || (q && x[3].toLowerCase().includes(q) && !x[2].toLowerCase().includes(q));
-        return `<li class="abQ${x[1] ? ' safek' : ''}" data-k="${k}"><details${o ? ' open' : ''}><summary><span class="abN">${esc(kindName(x[1]))} ${x[0]}</span> ${mark(x[2], q)}</summary><div class="abV">${link(mark(x[3], q))}</div></details></li>`; }).join('')
+      + qs.map(x => { const k = id(s[7].indexOf(x)), o = open.has(k) || (q && !x[2].toLowerCase().includes(q));
+        return `<li class="abQ${x[1] ? ' safek' : ''}" data-k="${k}"><details${o ? ' open' : ''}><summary><span class="abN">${esc(kindName(x[1]))} ${x[0]}</span> ${mark(x[2], q)}</summary><div class="abV">${link(mark(x[3], q))}</div>${x[4] ? `<div class="abA"><b>${esc(t('Abarbanels Antwort'))}:</b> ${link(mark(x[4], q))}</div>` : ''}</details></li>`; }).join('')
       + '</ol></section>';
   }
   function render() {
@@ -86,7 +86,7 @@ function create(host) {
         html = out.length ? `<p class="muted">${esc(t('{} Treffer', n))}</p>` + out.join('') : `<p class="muted">${esc(t('Keine Treffer.'))}</p>`;
       }
     }
-    $('#abBody').innerHTML = `<p class="abNote muted">${esc(t('Deutsche Übersetzung der Fragen, mit denen Abarbanel jeden Abschnitt eröffnet; Tora nach der Ausgabe Warschau 1862, Propheten nach Tel Aviv 1960. Kurzfassung aufklappen für den vollen Wortlaut.'))}</p>` + html;
+    $('#abBody').innerHTML = `<p class="abNote muted">${esc(t('Deutsche Übersetzung der Fragen, mit denen Abarbanel jeden Abschnitt eröffnet; Tora nach der Ausgabe Warschau 1862, Propheten nach Tel Aviv 1960. Kurzfassung aufklappen für den vollen Wortlaut und, wo schon vorhanden, Abarbanels Antwort in Kürze.'))}</p>` + html;
     select(host.cmtRow);
     if (focus != null) { const el = $('#abBody .abSec[data-i="' + focus + '"]'); focus = null; if (el) el.scrollIntoView({ block: 'start' }); }
   }

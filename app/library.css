@@ -3796,6 +3796,8 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #abarbPanel .abQ.safek .abN { font-style: italic; }
 #abarbPanel .abV { margin: 4px 0 6px 1.1em; padding-inline-start: 8px; border-inline-start: 2px solid var(--line); }
 #abarbPanel .abV a.aref { cursor: pointer; color: var(--accent, #6aa0ff); }
+#abarbPanel .abA { margin: 4px 0 8px 1.1em; padding: 4px 8px; border-inline-start: 2px solid var(--accent, #6aa0ff); }
+#abarbPanel .abA a.aref { cursor: pointer; color: var(--accent, #6aa0ff); }
 #abarbPanel .abBook { margin: 12px 0 4px; }
 #abarbPanel .abChips { display: flex; flex-wrap: wrap; gap: 4px; }
 #apBody .abGoOv { cursor: pointer; color: var(--accent, #6aa0ff); }
