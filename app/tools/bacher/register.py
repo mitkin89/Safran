@@ -16,6 +16,8 @@ BOOKS = {'Genesis': 'Genesis', 'Exodus': 'Exodus', 'Leviticus': 'Leviticus', 'Nu
          'Zacharia': 'Zechariah', 'Maleachi': 'Malachi', 'Psalmen': 'Psalms', 'Proverbia': 'Proverbs', 'Hiob': 'Job', 'Hohelied': 'Song of Songs',
          'Ruth': 'Ruth', 'Klagelieder': 'Lamentations', 'Koheleth': 'Ecclesiastes', 'Esther': 'Esther', 'Daniel': 'Daniel', 'Esra': 'Ezra',
          'Nehemia': 'Nehemiah', 'Chronik I': 'I Chronicles', 'Chronik II': 'II Chronicles'}
+# Bachers Zählung weicht hier von der hebräischen Zählung der Bibliothek ab (Stellen, die es dort so nicht gibt; am Text geprüft)
+HEB = {'Exodus 20:24': 'Exodus 20:21', 'Exodus 20:25': 'Exodus 20:22', 'Jeremiah 30:25': 'Jeremiah 31:1', 'I Chronicles 21:31': 'I Chronicles 22:1'}
 TANN, PALAM, BAB = 'Agada der Tannaiten', 'Agada der palästinensischen Amoräer', 'Agada der babylonischen Amoräer'
 TT = json.load(open(os.path.join(PT, 'text.json')))['text']; TP = json.load(open(os.path.join(PP, 'text.json')))['text']
 PT = json.load(open(os.path.join(PT, 'pages.json'))); PP = json.load(open(os.path.join(PP, 'pages.json')))
@@ -58,6 +60,7 @@ for book, key, leaf, refs in entries:
     m = re.match(r'^(\d+):(\d+)', key)
     if not m: continue  # ganzes Buch („*“) oder ganzes Kapitel: keine Versverknüpfung
     verse = f'{book} {int(m.group(1))}:{int(m.group(2))}'
+    verse = HEB.get(verse, verse)
     sig = vol = None
     for tok in re.findall(r'\b[TPB]\b|\b(?:III|II|I)\b|\d+(?:\[\?\])?', re.sub(r'<[^>]+>', '', refs)):
         if tok in ('T', 'P', 'B'): sig, vol = tok, ('I' if tok == 'B' else None); continue  # B: ein Band
