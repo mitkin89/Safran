@@ -18,7 +18,7 @@
   <a href="#open-datasets"><img alt="Open datasets on Zenodo" src="https://img.shields.io/badge/open%20datasets-8%20on%20Zenodo-1682D4"></a>
 </p>
 
-<p align="center"><b>English</b> · <a href="README.de.md">Deutsch</a> · <a href="#install">Install</a> · <a href="#new-in-29">New in 2.9</a> · <a href="docs/FEATURES.md">All features</a></p>
+<p align="center"><b>English</b> · <a href="README.de.md">Deutsch</a> · <a href="#install">Install</a> · <a href="#new-in-210">New in 2.10</a> · <a href="docs/FEATURES.md">All features</a></p>
 
 ![Genesis 1 in Safran: Westminster Hebrew, S. R. Hirsch’s German translation and an interlinear line, with corresponding words highlighted.](screenshots/current/reading.png)
 
@@ -48,6 +48,13 @@
 </tr>
 </table>
 
+## New in 2.10
+
+- ❔ **Abarbanel’s questions.** All 2,628 questions with which Abarbanel opens the sections of the Torah and the Prophets, in German short and full versions, each with his own answer in one or two sentences. *Produced with Claude and checked against the Hebrew by sampling only.*
+- 👤 **Persons and things.** Who is meant at a passage, with family tree and name meanings; subject categories (animals, plants, implements, buildings, place names) for words in the Tanakh, Mishnah, Tosefta and both Talmuds, with a category search.
+- 📜 **Talmud word cards.** Every word in all 37 tractates of the Bavli and all 39 of the Yerushalmi opens a card with evidence, forms and grammar; grammar search now covers Mishnah, Tosefta and Talmud. *Work in progress: suggestions are labelled as such.*
+- 📚 **New works.** Wilhelm Bacher’s Agada volumes and Exegetische Terminologie, August Wünsche’s Midrash translations, Judah ha-Levi’s Kuzari in David Cassel’s German translation.
+
 ## New in 2.9
 
 - 🏛 **Ancient Near Eastern parallels for every Bible chapter.** The new ANET panel is a reference index to *The Context of Scripture* (COS I–IV), ANET pages and the German TUAT/TUAT.NF. Its catalogue can be searched by name and by period (such as “9th c. BCE”) and shows findspots on the map and links to freely readable editions. *References only: the protected translations themselves are not included.*
@@ -62,7 +69,7 @@
 </tr>
 </table>
 
-All changes: [2.9.0](docs/releases/2.9.0.md) · [2.9.1](docs/releases/2.9.1.md) · [Changelog](CHANGELOG.md)
+All changes: [2.10.0](docs/releases/2.10.0.md) · [2.9.0](docs/releases/2.9.0.md) · [2.9.1](docs/releases/2.9.1.md) · [Changelog](CHANGELOG.md)
 
 ## Install
 

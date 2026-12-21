@@ -1,5 +1,18 @@
 # Changelog
 
+### New in 2.10.0
+
+- Add Abarbanel’s 2,628 questions and doubts on the Torah and the Prophets in German short and full versions, with Abarbanel’s own answer in one or two sentences for 2,596 of them; margin mark, dock tab and overview box. Translations and answers were produced with Claude and checked by sampling only.
+- Add persons (STEPBible TIPNR, DAHPN) with family tree, and things: SDBH subject categories for words in the Tanakh, Mishnah, Tosefta, Bavli and Yerushalmi, with a category search. Show what pronouns, suffixes and verb subjects refer to (MACULA Hebrew).
+- Reorder the overview: statistics, persons, places and sages first, then Ancient Near Eastern parallels, inscriptions, things and Abarbanel.
+- Add word cards for all 37 Bavli and all 39 Yerushalmi tractates with Maʾagarim evidence, form suggestions and individual readings in context (work in progress, labelled as such), and a Talmud index.
+- Add Safran’s own word analysis of the Vienna Tosefta across all six orders, recheck the Kaufmann Mishnah in 63 tractates and extend the Mishnah manuscript apparatus with K, P and C sigla and German comparison notes.
+- Extend grammar search to Mishnah, Tosefta, Bavli and Yerushalmi; add a corpus bar and wildcards.
+- Include Bacher’s Agada volumes, index of Bible passages and Exegetische Terminologie, Wünsche’s Midrash translations, Cassel’s Kuzari, Goldschmidt’s Oholot and Negaim, Mishnat Eretz Yisrael on Kelim, free English Tosefta translations and a JPS 1985 interlinear.
+- Understand German reference notation in the jump field; show events, regions and waters on the map.
+- Fall back to a mirror when a file of the Sefaria export cannot be loaded; show commentaries without downloaded links; remove an edition from all books of a collection at once.
+- Add a project website in German and English (GitHub Pages).
+
 ### New in 2.9.1
 
 - Accept Sefaria downloads whose edition title differs from the catalogue only by colons, quotes or parentheses; book, language and wording are still checked.

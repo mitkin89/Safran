@@ -18,7 +18,7 @@
   <a href="#offene-datensätze"><img alt="Offene Datensätze auf Zenodo" src="https://img.shields.io/badge/offene%20Datens%C3%A4tze-8%20auf%20Zenodo-1682D4"></a>
 </p>
 
-<p align="center"><a href="README.md">English</a> · <b>Deutsch</b> · <a href="#installation">Installation</a> · <a href="#neu-in-29">Neu in 2.9</a> · <a href="docs/FEATURES.md">Alle Funktionen</a> (englisch)</p>
+<p align="center"><a href="README.md">English</a> · <b>Deutsch</b> · <a href="#installation">Installation</a> · <a href="#neu-in-210">Neu in 2.10</a> · <a href="docs/FEATURES.md">Alle Funktionen</a> (englisch)</p>
 
 ![Genesis 1 in Safran: Westminster auf Hebräisch, S. R. Hirsch auf Deutsch und eine Interlinearzeile mit markierten Wortentsprechungen.](screenshots/current/reading.png)
 
@@ -48,6 +48,13 @@
 </tr>
 </table>
 
+## Neu in 2.10
+
+- ❔ **Abarbanels Fragen.** Alle 2628 Fragen, mit denen Abarbanel die Abschnitte von Tora und Propheten eröffnet, auf Deutsch in Kurz- und Vollfassung, jeweils mit seiner eigenen Antwort in ein bis zwei Sätzen. *Mit Claude erstellt und nur stichprobenweise am hebräischen Text geprüft.*
+- 👤 **Personen und Dinge.** Wer an einer Stelle gemeint ist, mit Stammbaum und Namensdeutung; Sachkategorien (Tiere, Pflanzen, Geräte, Bauten, Ortsnamen) zu den Wörtern in Tanach, Mischna, Tosefta und beiden Talmuden, mit Kategoriesuche.
+- 📜 **Wortkarten im Talmud.** Jedes Wort in allen 37 Traktaten des Bavli und allen 39 des Jeruschalmi öffnet eine Karte mit Belegen, Formen und Grammatik; die Grammatiksuche erfasst jetzt auch Mischna, Tosefta und Talmud. *Arbeitsstand: Vorschläge sind als solche gekennzeichnet.*
+- 📚 **Neue Werke.** Wilhelm Bachers Agada-Bände und Exegetische Terminologie, August Wünsches Midrasch-Übersetzungen, Jehuda ha-Levis Kusari in der Übersetzung von David Cassel.
+
 ## Neu in 2.9
 
 - 🏛 **Altorientalische Parallelen zu jedem Bibelkapitel.** Die neue Leiste „ANET“ ist ein Verweisindex auf *The Context of Scripture* (COS I–IV), die ANET-Seiten und die deutschen Fundstellen in TUAT und TUAT.NF. Der Katalog lässt sich nach Namen und Datierung (etwa „9. Jh. v.“) durchsuchen und zeigt Fundorte auf der Karte sowie Links auf frei lesbare Editionen. *Nur Verweise: Die geschützten Übersetzungen selbst sind nicht enthalten.*
@@ -62,7 +69,7 @@
 </tr>
 </table>
 
-Alle Änderungen: [2.9.0](docs/releases/2.9.0.md) · [2.9.1](docs/releases/2.9.1.md) · [Changelog](CHANGELOG.md) (englisch)
+Alle Änderungen: [2.10.0](docs/releases/2.10.0.md) · [2.9.0](docs/releases/2.9.0.md) · [2.9.1](docs/releases/2.9.1.md) · [Changelog](CHANGELOG.md) (englisch)
 
 ## Installation
 
