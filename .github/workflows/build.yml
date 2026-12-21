@@ -42,6 +42,13 @@ jobs:
         if: runner.os == 'Linux'
         run: sudo apt-get update && sudo apt-get install -y rpm
       - run: npm run ${{ matrix.os == 'macos-latest' && 'dist' || matrix.os == 'windows-latest' && 'dist:win' || 'dist:linux' }} -- --publish never
+      # Intel-Macs: zweites Disk-Image für x64 (der Runner selbst baut arm64); eigener Dateiname, damit man es nicht verwechselt
+      - name: Build and verify macOS Intel (x64) disk image
+        if: runner.os == 'macOS'
+        run: |
+          npm exec --workspace safran -- electron-builder --config build/config.cjs --mac dmg --x64 --publish never '-c.dmg.artifactName=${productName}-${version}-intel.${ext}'
+          test -f "dist/Safran-$(node -p "require('./app/package.json').version")-intel.dmg"
+          lipo -archs dist/mac/Safran.app/Contents/MacOS/Safran | grep -x x86_64
       - name: Build and verify Linux ARM64 Debian package
         if: runner.os == 'Linux'
         run: |

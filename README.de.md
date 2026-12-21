@@ -77,7 +77,7 @@ Lade die Datei für dein System aus der [neuesten Version](https://github.com/mi
 
 | System | Datei | Start |
 | --- | --- | --- |
-| macOS (Apple Silicon: M1 oder neuer) | `.dmg` | Öffnen und Safran in den Ordner Programme ziehen. |
+| macOS 13 oder neuer | `…-arm64.dmg` für Apple Silicon (M1 oder neuer), `…-intel.dmg` für Intel-Macs | Öffnen und Safran in den Ordner Programme ziehen. |
 | Windows | Setup-`.exe` oder portable `.exe` | Installationsprogramm ausführen oder die portable App direkt starten. |
 | Linux: Debian, Ubuntu und Verwandte | `.deb` für Intel/AMD (`amd64`) oder ARM (`arm64`) | `sudo apt install ./safran_*.deb` |
 | Linux: Fedora, openSUSE | `.rpm` für Intel/AMD (`x86_64`) | `sudo dnf install ./safran-*.rpm` |

@@ -8,7 +8,7 @@
   var LABEL = { mac: 'macOS', win: 'Windows', linux: 'Linux' };
   // Welche Datei gehört zu welchem System (Reihenfolge = Empfehlung)
   var PICK = {
-    mac: [[/arm64\.dmg$/i, de ? 'Apple Silicon (M1 oder neuer), .dmg' : 'Apple Silicon (M1 or later), .dmg'], [/\.dmg$/i, '.dmg']],
+    mac: [[/arm64\.dmg$/i, de ? 'Apple Silicon (M1 oder neuer), .dmg' : 'Apple Silicon (M1 or later), .dmg'], [/intel\.dmg$/i, de ? 'Intel-Mac, .dmg' : 'Intel Mac, .dmg'], [/\.dmg$/i, '.dmg']],
     win: [[/Setup.*\.exe$/i, de ? 'Installationsprogramm (.exe)' : 'Installer (.exe)'], [/\.exe$/i, de ? 'Portable App (.exe)' : 'Portable app (.exe)']],
     linux: [[/amd64\.deb$/i, 'Debian/Ubuntu, Intel/AMD (.deb)'], [/arm64\.deb$/i, 'Debian/Ubuntu, ARM (.deb)'], [/\.rpm$/i, 'Fedora/openSUSE (.rpm)'], [/\.AppImage$/i, 'AppImage']]
   };
