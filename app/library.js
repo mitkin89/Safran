@@ -4479,7 +4479,8 @@
     // Kommentare und Parallelstellen haben eigene Fenster (Kommentar-Bereich, Verknüpfungen) und stehen hier nicht mehr;
     // Personen und Orte zuerst, dann die Statistik
     const overviewSections = P.BOXES.filter(b => !['words', 'dicts', 'commentary', 'parallels', 'places', 'persons', 'things', 'sages'].includes(b));
-    { const at = overviewSections.indexOf('anet'); overviewSections.splice(at < 0 ? 0 : at, 0, 'persons', 'places', 'things', 'sages'); } // nach der Statistik, vor den altorientalischen Parallelen
+    { const at = overviewSections.indexOf('anet'); overviewSections.splice(at < 0 ? 0 : at, 0, 'persons', 'places', 'sages'); } // nach der Statistik, vor den altorientalischen Parallelen
+    { const at = overviewSections.indexOf('inscr'); overviewSections.splice(at < 0 ? overviewSections.indexOf('sages') + 1 : at + 1, 0, 'things'); } // Dinge folgen auf die Inschriften
     overviewSections.splice(overviewSections.indexOf('loew') + 1, 0, 'dicts');
     body.innerHTML = overviewSections.map(b => {
       const items = boxes[b], n = items ? items.length : 0, w = !items && wait[b];
