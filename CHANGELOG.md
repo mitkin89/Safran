@@ -10,6 +10,7 @@
 - Extend grammar search to Mishnah, Tosefta, Bavli and Yerushalmi; add a corpus bar and wildcards.
 - Include Bacher’s Agada volumes, index of Bible passages and Exegetische Terminologie, Wünsche’s Midrash translations, Cassel’s Kuzari, Goldschmidt’s Oholot and Negaim, Mishnat Eretz Yisrael on Kelim, free English Tosefta translations and a JPS 1985 interlinear.
 - Understand German reference notation in the jump field; show events, regions and waters on the map.
+- Keep long hover previews open briefly so the pointer can move into them and scroll (#12).
 - Fall back to a mirror when a file of the Sefaria export cannot be loaded; show commentaries without downloaded links; remove an edition from all books of a collection at once.
 - Add a project website in German and English (GitHub Pages).
 

@@ -434,7 +434,12 @@ window.LibraryLinks = (() => {
   // Hinweis zu einer umgerechneten Stellenangabe (data-oref = Angabe im Text, data-vt = ihre Zählung, data-sref = hebräische Zählung)
   const versNote = a => host.versNoteText(a.dataset.oref, a.dataset.sref, a.dataset.vt);
   { let hov = null, hovT = null, hovRef = null, hovAnchor = null, hovRequest = 0; const pvCache = new Map();
-    const hideHov = () => { hovRequest++; clearTimeout(hovT); hovRef = null; hovAnchor = null; if (hov) hov.hidden = true; };
+    let hovHideT = null;
+    const hideNow = () => { clearTimeout(hovHideT); hovRequest++; clearTimeout(hovT); hovRef = null; hovAnchor = null; if (hov) { hov.hidden = true; hov.classList.remove('scroll'); } };
+    // Eine lange Vorschau (mit Scrollbalken) bleibt kurz stehen, wenn die Maus den Link verlässt: so kann man in sie hineinfahren und scrollen.
+    // Klick und Scrollen der Seite (Aufruf mit dem Ereignis) schließen sofort; kurze Vorschauen schließen wie bisher sofort.
+    const hideLater = () => { clearTimeout(hovHideT); hovHideT = setTimeout(() => { if (hov && !hov.hidden && (hov.matches(':hover') || (hovAnchor && hovAnchor.isConnected && hovAnchor.matches(':hover')))) return; hideNow(); }, 300); };
+    const hideHov = e => { if ((e && e.type) || !hov || hov.hidden || !hov.classList.contains('scroll')) return hideNow(); hideLater(); };
     // pick (Wortkarte): { vt, rtl } – die dort gewählte Fassung statt der üblichen zweiten Sprache (wcHovPick)
     // Wortkarte: in der Vorschau das Wort markieren – im Hebräischen (Westminster, über das Lemma) und, wo die Fassung wortgenau
     // zugeordnet ist (interlin.js), die zugehörigen deutschen Wörter
@@ -544,7 +549,9 @@ window.LibraryLinks = (() => {
       }
     }
     const startHov = (a, ref, quiet, below, pick) => {
-      hideHov(); hovRef = ref; hovAnchor = a;
+      // steht eine lange Vorschau, bleibt sie, bis die neue fertig ist: auf dem Weg in die Blase darf ein überfahrener Link sie nicht schließen
+      if (hov && !hov.hidden && hov.classList.contains('scroll')) { clearTimeout(hovHideT); hovRequest++; clearTimeout(hovT); } else hideNow();
+      hovRef = ref; hovAnchor = a;
       const request = hovRequest;
       hovT = setTimeout(async () => {
         const pref = { he: pick?.mt ? 'Westminster Leningrad Codex (OSHB, mit Morphologie)' : host.disp.pvHe || '', de: host.disp.pvDe || '', x: host.disp.pvX || '' };
@@ -560,7 +567,7 @@ window.LibraryLinks = (() => {
         if (request !== hovRequest || !a.isConnected) return; // Maus ist inzwischen woanders
         const none = !r.previewHtml && !(r.parts && r.parts.length) && !(r.items && r.items.length);
         if (none && quiet) return; // Wörterbuch: ohne Text keine leere Blase
-        if (!hov) { hov = document.createElement('div'); hov.id = 'lkHover'; document.body.appendChild(hov); }
+        if (!hov) { hov = document.createElement('div'); hov.id = 'lkHover'; document.body.appendChild(hov); hov.addEventListener('mouseenter', () => { clearTimeout(hovHideT); hovRequest++; clearTimeout(hovT); }); hov.addEventListener('mouseleave', hideLater); }
         const partLang=p=>/^ETCBC Peshitta/.test(p.versionTitle||'')?'syr':p.he?'he':'';
         const partHtml = p => p.items.map(t => `<div dir="${p.he ? 'rtl' : 'ltr'}"${partLang(p) ? ` lang="${partLang(p)}"${partLang(p)==='he'?' class="phe"':''}` : ''}>${host.R.cleanHtml(host.R.splitFootnotes(p.he ? host.stripHe(t) : t).main.replace(/<sup[^>]*>.*?<\/sup>/g, ''))}</div>`).join('');
         const html = r.previewHtml || (r.parts && r.parts.length ? r.parts.map((p, i) => (i ? '<hr>' : '') + host.pvVer(p.versionTitle) + `<div class="pvp" data-vt="${host.esc(p.versionTitle || '')}"${partLang(p)?` lang="${partLang(p)}"`:''}${p.he ? ' data-he="1"' : ''}>${partHtml(p)}</div>`).join('') : r.items && r.items.length ? host.pvVer(r.versionTitle) + partHtml({ items: r.items, he: r.he }) : `<i>${host.esc(I18N.t('Keine Vorschau möglich.'))}</i>`);
@@ -608,6 +615,7 @@ window.LibraryLinks = (() => {
         if (pick && pick.lem) pvMark(hov, ref, pick.lem, pick);
         if (pick && pick.greek) pvMarkGreek(hov, ref, pick.greek);
         if (pick && pick.targum) hov.querySelectorAll('.wt[data-l]').forEach(w => { if (w.dataset.l === pick.targum) w.classList.add('pvhl'); });
+        hov.scrollTop = 0; hov.classList.toggle('scroll', hov.scrollHeight > hov.clientHeight + 2); // länger als die Blase: mit der Maus erreichbar und scrollbar
         const rc = a.getBoundingClientRect(), w = hov.offsetWidth, h = hov.offsetHeight;
         if (below) { // Wörterbuch-Leiste: unter dem Link, sonst darüber
           hov.style.left = Math.max(8, Math.min(window.innerWidth - w - 8, rc.left)) + 'px';
@@ -619,7 +627,7 @@ window.LibraryLinks = (() => {
       }, 350);
     };
     hovApi = { start: startHov, hide: hideHov, current: () => hovRef,
-      hideWithin(node) { if (hovAnchor && node.contains(hovAnchor)) hideHov(); } };
+      hideWithin(node) { if (hovAnchor && node.contains(hovAnchor)) hideNow(); } };
     window.pvClear = () => pvCache.clear(); // nach Wechsel der bevorzugten Vorschau-Fassung
     host.$('#lkBody').addEventListener('mouseover', e => {
       const a = e.target.closest('a[data-ref]');

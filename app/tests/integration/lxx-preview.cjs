@@ -46,9 +46,9 @@ const server = vm.createContext({ ipcMain: { handle: (_, fn) => { previewHandler
   getLibrary: async () => ({ list: () => entries, read: async rel => JSON.parse(fs.readFileSync(path.join(repoRoot, 'bundled', rel), 'utf8')) }) });
 vm.runInContext(part(main, "ipcMain.handle('links:preview'", '// Export eines Abschnitts'), server);
 let callback, requested, highlighted;
-const box = { style: {}, hidden: true, offsetWidth: 300, offsetHeight: 200, isConnected: true };
+const box = { style: {}, hidden: true, offsetWidth: 300, offsetHeight: 200, isConnected: true, scrollTop: 0, scrollHeight: 200, clientHeight: 200, classList: { contains: () => false, toggle() {}, remove() {} } };
 Object.assign(ctx, { box, disp: {}, hov: box, hovRef: null, hovT: null, hovAnchor: null, hovRequest: 0, pvCache: new Map(),
-  setTimeout: fn => { callback = fn; return 1; }, hideHov: () => { ctx.hovRequest++; ctx.hovRef = null; ctx.hovAnchor = null; },
+  setTimeout: fn => { callback = fn; return 1; }, hideHov: () => { ctx.hovRequest++; ctx.hovRef = null; ctx.hovAnchor = null; }, hideNow: () => { ctx.hovRequest++; ctx.hovRef = null; ctx.hovAnchor = null; }, hovHideT: null, clearTimeout() {},
   LK: { preview: async (...args) => { requested = args; return previewHandler(null, ...args); } },
   R: { cleanHtml: s => s, splitFootnotes: s => ({ main: s }) }, stripHe: s => s,
   pvVer: s => `<i>${s}</i>`, pvMark() {}, pvMarkGreek: (...args) => { highlighted = args; },
