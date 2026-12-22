@@ -892,6 +892,8 @@ window.LibraryWordCards = (() => {
   let lxxRenP = null, witnessRenP = null;
   const loadWitnessRen = () => witnessRenP || (witnessRenP = lazyScript('witness-ren.js', () => window.WITNESS_REN).catch(() => { witnessRenP = null; return null; }));
   const WC_TR_WITNESSES = { Samaritan: 'he', Peshitta: 'syr' };
+  // alte Fassungen (Septuaginta, Targumim, Qumran) schon ab einem zugeordneten Beleg zeigen – bei seltenen Wörtern ist oft nur eine Stelle zugeordnet
+  const WC_TR_ANCIENT = new Set(['LXX', 'O', 'PJ', 'N', 'Q']);
   let wcTrMore = false; try { wcTrMore = localStorage.getItem('wcTrMore') === '1'; } catch { /* egal */ }
   let qRenP = null; // Lesarten der Qumran-Rollen je Lemma (tools/dss/ren.py)
   const loadQRen = () => qRenP || (qRenP = lazyScript('qumran-ren.js', () => window.QUMRAN_REN).catch(() => { qRenP = null; return null; }));
@@ -997,7 +999,7 @@ window.LibraryWordCards = (() => {
       src[key]={lang:'grc',grouped:false,labels:entry[0],cells:entry[1].map(([g,code,n,refs,form,fieldIds])=>({g,code,n,refs,form,fieldIds}))};
     }
     for (const k in src) src[k].total = src[k].cells.reduce((a, c) => a + c.n, 0);
-    const keys = Object.keys(WC_TR_LABEL).filter(k => src[k]?.total >= (Object.hasOwn(WC_TR_WITNESSES, k) || WC_TR_HEX.has(k) ? 1 : 2));
+    const keys = Object.keys(WC_TR_LABEL).filter(k => src[k]?.total >= (Object.hasOwn(WC_TR_WITNESSES, k) || WC_TR_HEX.has(k) || WC_TR_ANCIENT.has(k) ? 1 : 2));
     return { src, keys, IR: IR || WR && { books: WR.books } };
   }
   function wcScopeSources(card) {
