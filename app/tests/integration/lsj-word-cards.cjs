@@ -16,7 +16,7 @@ const part = (from, to) => {
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const nodes = new Map(), handlers = new Map(), calls = [];
 const $ = sel => {
-  if (!nodes.has(sel)) nodes.set(sel, { innerHTML: '', value: '', hidden: true, addEventListener: (event, fn) => handlers.set(sel + ':' + event, fn) });
+  if (!nodes.has(sel)) nodes.set(sel, { innerHTML: '', value: '', hidden: true, querySelectorAll: () => [], querySelector: () => null, addEventListener: (event, fn) => handlers.set(sel + ':' + event, fn) });
   return nodes.get(sel);
 };
 Object.assign(ctx, { $, esc, I18N: { t: s => s }, portraitOf: () => null, heFix: s => s,

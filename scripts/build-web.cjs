@@ -3,8 +3,8 @@
 // damit das Handy nur lädt, was gerade gebraucht wird. Aufruf: node scripts/build-web.cjs [Ausgabeordner]
 //   c/<Buch>/<Kapitel>.json       hebräische Wörter mit Lemma und Bestimmung, Überschriften
 //   t/<Fassung>/<Buch>/<Kap>.json Übersetzung und Zuordnung Wort für Wort
-//   v/<Buch>/<Kap>.<Vers>.json    zum Vers: Kommentare, alte Fassungen, Übersetzungen, Midrasch, Talmud, Parallelen, Abarbanel, Orte
-//   w/<Lemma>.json  Wortkarte;  a/<Wörterbuch>-<Nr>.json  Lexikonartikel;  p/<Werk>-<Abschnitt>.json  Midrasch;  q/<Nr>.json  Abarbanel
+//   v/<Buch>/<Kap>-<n>.json       je fünf Verse, zum Vers: Kommentare, alte Fassungen, Übersetzungen, Midrasch, Talmud, Parallelen, Abarbanel, Orte
+//   w/<Lemma>.json  Wortkarte;  a/<Wörterbuch>-<Nr/12>.json  Lexikonartikel, je zwölf;  p/<Werk>-<Abschnitt>.json  Midrasch;  q/<Nr>.json  Abarbanel
 //   s/<Fassung>.json  Suchtext;  k.json  Orte;  mo-<Sprache>.json  Bestimmungen;  m.json  Bücher, Wochenabschnitte;  o/*.json  Pakete zum Offline-Lesen
 // Nur gemeinfreie Übersetzungen (feste Liste). Judaica-Artikel mit ungeklärter Schutzfrist erscheinen hier nicht im Volltext.
 'use strict';
@@ -211,7 +211,7 @@ dicts.ge.heads.forEach((h, i) => { const x = h[0]; if (!/[\u05d0-\u05ea]/.test(x
     const read = (title, lang) => { const d = path.join(APP, 'bundled/own', title, lang), t = readJson(path.join(d, fs.readdirSync(d).find(f => f.endsWith('.json')))).text; return Array.isArray(t) ? t : t['']; };
     const K = KOMM.map(([n, l, s]) => [n, l, n === 'Raschi' && l === 'he' ? RH[B] : n === 'Raschi' && B === 'Genesis' ? RD : has(s + B) ? read(s + B, l) : null]).filter(x => x[2]);
     const A = ALT.map(([n, l, d, start]) => [n, l, own(B, d, start).text]);
-    HE[B].forEach((ch, ci) => ch.forEach((_, vi) => {
+    HE[B].forEach((ch, ci) => { const five = {}; ch.forEach((_, vi) => {
       const k = `${B} ${ci + 1}.${vi + 1}`, o = {}, at = t => (Array.isArray(t) ? t[ci]?.[vi] : t[ci + 1]?.[vi + 1]) ?? '';
       const kk = K.map(([n, l, t], j) => { const h = [].concat(at(t)).filter(Boolean).map(article).join('<br>'); if (h.length < 7000) return [n, l, h]; const id = `${B}-${ci + 1}.${vi + 1}-${j}`; put(`z/${id}.json`, h); return [n, l, plain(h).slice(0, 700).replace(/\s\S*$/, '') + ' …', id]; }).filter(x => x[2]); if (kk.length) o.k = kk; // Lange Auslegungen einzeln nachladen
       const aa = A.map(([n, l, t]) => [n, l, plain([].concat(at(t)).join(' '))]).filter(x => x[2]); if (aa.length) o.f = aa;
@@ -222,13 +222,13 @@ dicts.ge.heads.forEach((h, i) => { const x = h[0]; if (!/[\u05d0-\u05ea]/.test(x
       if (mi.length) o.m = mi.sort((a, b) => rank(a) - rank(b) || nat(a, b)); if (ta.length) o.a = ta.sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
       const pa = W.PARALLELS[`${B} ${ci + 1}`]?.[vi + 1]; if (pa) o.p = pa.slice(0, 12).map(x => { const m = /^(.*) (\d+):(\d+)~(\d+)$/.exec(x); return [m[1], +m[2], +m[3], +m[4]]; });
       if (abOf.has(k)) o.q = abOf.get(k); if (byVerse.has(k)) o.o = [...new Set(byVerse.get(k))];
-      put(`v/${B}/${ci + 1}.${vi + 1}.json`, o);
-    }));
+      (five[Math.floor(vi / 5)] ||= {})[vi + 1] = o;
+    }); for (const [n, x] of Object.entries(five)) put(`v/${B}/${ci + 1}-${n}.json`, x); }); // je fünf Verse: Cloudflare erlaubt gratis höchstens 20.000 Dateien
   }
   // Midraschtexte: ganze Abschnitte in einer Datei; Verweise darin können weitere Texte nachziehen
   const done = new Map(); for (let more = true; more;) { more = false; for (const [id, x] of [...texts]) if (!done.has(id)) { done.set(id, [x.t, article(x.src)]); more = true; } }
   const pf = {}; for (const [id, x] of done) { const [f, n] = id.split(/\.(?=\d+$)/); (pf[f] ||= {})[n] = x; } for (const [f, x] of Object.entries(pf)) put(`p/${f}.json`, x);
-  for (const [id, a] of articles) put(`a/${id}.json`, a);
+  const twelve = {}; for (const [id, a] of articles) { const [d, k] = id.split('-'); (twelve[`${d}-${Math.floor(k / 12)}`] ||= {})[id] = a; } for (const [f, x] of Object.entries(twelve)) put(`a/${f}.json`, x);
   for (const f of images) { fs.mkdirSync(path.join(OUT, 'i'), { recursive: true }); fs.copyFileSync(path.join(APP, 'bundled/judaica', f), path.join(OUT, 'i', f)); }
   // Bestimmungen in drei Sprachen: ein Eintrag je Code
   const describe = (m, t) => m.slice(1).split('/').map(c => W.Morph.segment(c, m[0])).map(s => [t(s.pos), s.stem && t(s.stem), s.tense && t(s.tense), s.info && s.info.split(', ').map(t).join(' ')].filter(Boolean).join(' · '));

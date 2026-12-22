@@ -47,6 +47,8 @@
   // ---------- Laden ----------
   const cache = new Map(), full = p => `d/${p}?v=${ver}`;
   const get = p => { if (!cache.has(p)) cache.set(p, fetch(full(p)).then(r => { if (!r.ok) throw new Error(p + ' ' + r.status); return r.json(); }).catch(e => { cache.delete(p); throw e; })); return cache.get(p); };
+  const need = (x, k) => { if (!x[k]) throw new Error('fehlt: ' + k); return x[k]; };
+  const getArt = async id => { const [d, k] = id.split('-'); return need(await get(`a/${d}-${Math.floor(k / 12)}.json`), id); }, getVerse = async (b, c, v) => need(await get(`v/${b}/${c}-${Math.floor((v - 1) / 5)}.json`), v);
   const ilTr = () => tr.find(k => k !== 'JPS') || 'Zunz', ilKey = () => il === '0' ? '' : il === 'u' ? 'U' : ilTr();
   const chapter = async (b, c) => { const ks = tr.slice(), ik = ilKey(), [H, I, ...T] = await Promise.all([get(`c/${b}/${c}.json`), ik ? get(`t/${ik}/${b}/${c}.json`) : null, ...ks.map(k => get(`t/${k}/${b}/${c}.json`))]); return { b, c, H, I, T, key: ks + '|' + ik }; };
 
@@ -153,11 +155,11 @@
     try {
       let m;
       if (!a) await word(W[1], hw(W[0]), W[2]);
-      else if (a === 'v' && v) { const V = await get(`v/${b}/${c}.${v}.json`); show(refName(b, c, v), '', verse(V), false); if (my === token) { steps(); if (V.o) get('k.json').then(K => box.querySelectorAll('[data-loc]').forEach(e => { const p = K.p[e.dataset.loc]; e.textContent = lang === 'de' ? p[0] : lang === 'he' ? p[2] || p[1] : p[1]; })).catch(() => {}); } }
+      else if (a === 'v' && v) { const V = await getVerse(b, c, v); show(refName(b, c, v), '', verse(V), false); if (my === token) { steps(); if (V.o) get('k.json').then(K => box.querySelectorAll('[data-loc]').forEach(e => { const p = K.p[e.dataset.loc]; e.textContent = lang === 'de' ? p[0] : lang === 'he' ? p[2] || p[1] : p[1]; })).catch(() => {}); } }
       else if ((m = /^w-(.+)$/.exec(a))) await word(m[1]);
       else if ((m = /^p-(.+)\.(\d+)$/.exec(a))) { const P = (await get(`p/${m[1]}.json`))[m[2]]; show(P[0], '', `<div class="art" lang="de" dir="ltr">${P[1]}</div>`, true); }
       else if ((m = /^q-(\d+)$/.exec(a))) { const Q = await get(`q/${m[1]}.json`); show(t('abar'), '', `<p class="mu" dir="auto" style="font-size:14px;margin-top:0">${esc(t('abn'))}</p><div class="art" lang="de" dir="ltr">${Q.map(([k, l, r], i) => `<p><b>${i + 1}. ${esc(k)}</b></p>${r ? `<p>${esc(r)}</p>` : ''}<details class="sub"><summary>${esc(t('full'))}</summary><p>${esc(l)}</p></details>`).join('')}</div>`, true); }
-      else { const A = await get(`a/${a}.json`); show(A.t, /[א-ת]/.test(A.t) ? 'he' : '', article(A), true); }
+      else { const A = await getArt(a); show(A.t, /[א-ת]/.test(A.t) ? 'he' : '', article(A), true); }
     } catch { if (my === token) { head(refName(b, c, v), '', !!a && a !== 'v'); failed(box, () => route()); } }
   }
   const article = A => `<p class="mu" style="margin:0 0 10px;font-size:14px">${A.s}</p><div class="art" lang="de" dir="ltr">${A.u ? `<p dir="auto">${esc(t('open'))}</p>` : A.h}</div>`;

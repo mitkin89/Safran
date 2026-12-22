@@ -56,7 +56,7 @@ const ui = require('../reader-source.cjs')() + fs.readFileSync(path.join(repoRoo
 const part = (from, to) => { const start = ui.indexOf(from), end = ui.indexOf(to, start); assert(start >= 0 && end > start, from + ' … ' + to); return ui.slice(start, end); };
 const nodes = new Map(), handlers = new Map(), calls = [];
 const node = () => ({ innerHTML: '', hidden: true, dataset: {}, style: {}, value: '', scrollTop: 0, querySelector: () => null, classList: { toggle() {}, contains: () => false }, addEventListener() {}, scrollIntoView() {} });
-const $ = sel => { if (!nodes.has(sel)) nodes.set(sel, { ...node(), addEventListener: (event, fn) => handlers.set(sel + ':' + event, fn) }); return nodes.get(sel); };
+const $ = sel => { if (!nodes.has(sel)) nodes.set(sel, { querySelectorAll: () => [], querySelector: () => null, ...node(), addEventListener: (event, fn) => handlers.set(sel + ':' + event, fn) }); return nodes.get(sel); };
 Object.assign(ctx, { $, $$: () => [], esc: s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'),
   I18N: { t: (s, ...args) => s.replace(/\{\}/g, () => args.shift()), lang: 'de', loc: 'de-DE' },
   lemByCons: null, heFix: s => s, portraitOf: () => null, fmCur: null, wcToken: 0, fmRest: null, fmShowTab() {}, fmRestBase() {},

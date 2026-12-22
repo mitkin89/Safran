@@ -1,0 +1,13 @@
+# Cloudflare: Daten tragen ihre Fassung in der Adresse (?v=…) und dürfen lange im Zwischenspeicher bleiben
+/lesen/d/a/*
+  Cache-Control: public, max-age=31536000, immutable
+/lesen/d/c/*
+  Cache-Control: public, max-age=31536000, immutable
+/lesen/d/p/*
+  Cache-Control: public, max-age=31536000, immutable
+/lesen/d/t/*
+  Cache-Control: public, max-age=31536000, immutable
+/lesen/d/v/*
+  Cache-Control: public, max-age=31536000, immutable
+/lesen/d/w/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -1,0 +1,7 @@
+{
+  // Cloudflare: liefert nur den Ordner site/ aus (Vorstellungsseite und Webfassung unter /lesen/), ohne eigenen Servercode.
+  // Bauen: pip install pillow && python3 scripts/build-site-images.py && node scripts/build-web.cjs
+  "name": "safran",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site" }
+}
