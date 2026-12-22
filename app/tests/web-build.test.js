@@ -18,10 +18,10 @@ test('Verweise haben ein Ziel: Artikel, Midrasch, lange Kommentare, Abarbanel, O
   for (const b of fs.readdirSync(path.join(OUT, 'v'))) for (const f of fs.readdirSync(path.join(OUT, 'v', b))) { const v = read(`v/${b}/${f}`); (v.m || []).forEach(x => mid(x[0])); (v.k || []).forEach(x => { if (x[3]) assert.ok(has(`z/${x[3]}.json`)); for (const m of x[2].matchAll(/data-p="([^"]+)"/g)) mid(m[1]); }); (v.q || []).forEach(x => assert.ok(has(`q/${x[0]}.json`))); (v.o || []).forEach(i => assert.ok(i < places)); }
   assert.ok(read('w/85.json').l.some(x => x[1] === 'Abraham')); assert.ok(read('v/Genesis/1.1.json').k.some(x => x[0] === 'Raschi' && x[1] === 'de'));
 });
-test('nur gemeinfreie Übersetzungen und Kommentare; Judaica-Artikel mit ungeklärter Schutzfrist ohne Text', () => {
+test('nur die freigegebenen Übersetzungen und Kommentare; Judaica-Artikel mit ungeklärter Schutzfrist ohne Text', () => {
   assert.deepEqual(read('m.json').tr.map(x => x[0]), ['Zunz', 'Philippson', 'Hirsch', 'Mendelssohn', 'Goldschmidt', 'JPS']);
   const names = new Set(); for (const b of fs.readdirSync(path.join(OUT, 'v'))) for (const f of fs.readdirSync(path.join(OUT, 'v', b))) for (const k of read(`v/${b}/${f}`).k || []) names.add(k[0]);
-  assert.deepEqual([...names].sort(), ['D. Hoffmann', 'Mendelssohn, Biur', 'Philippson', 'Raschi']);
+  assert.deepEqual([...names].sort(), ['D. Hoffmann', 'Hertz', 'Mendelssohn, Biur', 'Philippson', 'Raschi']);
   let open = 0; for (const f of fs.readdirSync(path.join(OUT, 'a'))) { const a = read('a/' + f); if (a.u) { open++; assert.equal(a.h, undefined); } else assert.ok(!/data-ej="u"/.test(a.h), f); } assert.ok(open > 0);
 });
 test('Oberfläche in Deutsch, Englisch und Hebräisch', () => {
