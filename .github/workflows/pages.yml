@@ -5,7 +5,7 @@ name: Website
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'scripts/build-site-images.py', 'scripts/build-web.cjs', 'app/register-data.js', 'screenshots/**', 'app/logo.png', '.github/workflows/pages.yml']
+    paths: ['site/**', 'scripts/build-site-images.py', 'scripts/build-web.cjs', 'scripts/web-quellen/**', 'app/register-data.js', 'screenshots/**', 'app/logo.png', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read

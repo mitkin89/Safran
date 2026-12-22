@@ -7,7 +7,7 @@
 - **Word card, field “In the encyclopaedias” (*Im Lexikon*):** lists the articles on the word; about 140 things now carry their Hebrew words by hand (*Kleidung* for בגד, שמלה, לבוש …), and 160 more sages are matched with Sefaria’s data, so their names are found in the text.
 - **From the text to the articles:** clicking a word in the Tanakh, Mishnah, Tosefta or Talmud now also shows the articles on this person, place or thing (Encyclopaedia Judaica, Hamburger, Bacher, Krauss, Löw), in the word popup and in the word card. In rabbinic texts the full name is read from the neighbouring words (*R. Yehudah b. Betera*); for a bare name the sage usually meant is listed first and marked as such.
 - The register now also leads from Abraham, Abel, Esau, Pharaoh, Israel, Shechem, Sidon and other biblical names in the text to their articles.
-- **Safran in the browser (trial, Genesis):** Hebrew text with five public-domain German translations, word card, encyclopaedia articles and a fixed link to every verse and word, made for the phone (`site/lesen/`, data built by `scripts/build-web.cjs`).
+- **Safran in the browser (trial, the whole Torah):** Hebrew text with five public-domain German translations and JPS 1917, word by word in German or with pronunciation, word cards with encyclopaedia articles and family relations; for every verse commentaries (Rashi, Philippson, D. Hoffmann, Mendelssohn’s Biur), ancient versions, Midrash and Ginzberg’s Legends in German, Talmud references, Abarbanel’s questions; search, map, weekly portion, saved verses with notes, and offline reading. Made for the phone (`site/lesen/`, data built by `scripts/build-web.cjs`).
 - Word card: show Septuagint, Targumim and Qumran from a single aligned occurrence.
 
 ### New in 2.10.0

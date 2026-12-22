@@ -1,14 +1,16 @@
 #!/usr/bin/env node
-// Baut die Daten der Webfassung (Probe: Genesis) aus den Dateien der App nach site/lesen/d/ – viele kleine Dateien,
+// Baut die Daten der Webfassung (Tora) aus den Dateien der App nach site/lesen/d/ – viele kleine Dateien,
 // damit das Handy nur lädt, was gerade gebraucht wird. Aufruf: node scripts/build-web.cjs [Ausgabeordner]
-//   c/<Kapitel>.json        hebräische Wörter mit Lemma und Bestimmung, Überschriften
-//   t/<Fassung>/<Kap>.json  Übersetzung und Zuordnung Wort für Wort
-//   w/<Lemma>.json          Wortkarte;  a/<Wörterbuch>-<Nr>.json  Lexikonartikel;  m.json  Bestimmungen, Kapitelzahlen, Fassungen
+//   c/<Buch>/<Kapitel>.json       hebräische Wörter mit Lemma und Bestimmung, Überschriften
+//   t/<Fassung>/<Buch>/<Kap>.json Übersetzung und Zuordnung Wort für Wort
+//   v/<Buch>/<Kap>.<Vers>.json    zum Vers: Kommentare, alte Fassungen, Übersetzungen, Midrasch, Talmud, Parallelen, Abarbanel, Orte
+//   w/<Lemma>.json  Wortkarte;  a/<Wörterbuch>-<Nr>.json  Lexikonartikel;  p/<Werk>-<Abschnitt>.json  Midrasch;  q/<Nr>.json  Abarbanel
+//   s/<Fassung>.json  Suchtext;  k.json  Orte;  mo-<Sprache>.json  Bestimmungen;  m.json  Bücher, Wochenabschnitte;  o/*.json  Pakete zum Offline-Lesen
 // Nur gemeinfreie Übersetzungen (feste Liste). Judaica-Artikel mit ungeklärter Schutzfrist erscheinen hier nicht im Volltext.
 'use strict';
 const fs = require('fs'), path = require('path'), vm = require('vm'), zlib = require('zlib');
 const APP = path.join(__dirname, '..', 'app'), OUT = path.resolve(process.argv[2] || path.join(__dirname, '..', 'site', 'lesen', 'd'));
-const BOOK = 'Genesis';
+const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'], SRC = path.join(__dirname, 'web-quellen');
 // Kennung -> [Anfang des Dateinamens, Anzeigename]
 const TR = {
   Zunz: ['Die vier und zwanzig Bücher der Heiligen Schrift. Unter der Redaction von Dr. Zunz', 'Zunz (1838)'],
@@ -16,8 +18,16 @@ const TR = {
   Hirsch: ['Der Pentateuch, übersetzt und erläutert von Samson Raphael Hirsch', 'S. R. Hirsch'],
   Mendelssohn: ['Die fünf Bücher Mose, übersetzt von Moses Mendelssohn', 'Mendelssohn'],
   Goldschmidt: ['Übersetzung von Lazarus Goldschmidt, Berlin 1921', 'L. Goldschmidt (1921)'],
+  JPS: [null, 'JPS 1917 (English)'],
 };
-const DICT = { ej: ['0a08d56b8c91', 'Encyclopaedia Judaica'], h1: ['400f4b85d271', 'Hamburger'], h2: ['81da38b78f57', 'Hamburger'], h3: ['f8c81259efeb', 'Hamburger'], lo: ['1642ad43f5b7', 'Löw, Flora der Juden'], ge: ['8e758bfb9dc6', 'Gesenius'] };
+// Deutsche Ortsnamen, wo die Daten nur den englischen haben
+const ORT = Object.fromEntries('Brook of Egypt=Bach Ägyptens|Calah=Kelach|Calneh=Kalne|Canaan=Kanaan|Caphtor=Kaftor|Chaldea=Chaldäa|Chinnereth=Kinneret|City of Palms=Palmenstadt|Cush=Kusch|Dan=Dan|Dathan=Datan|East=Osten|Egypt=Ägypten|Ephrath=Efrat|Great Sea=Großes Meer (Mittelmeer)|Hobah=Choba|Jordan Valley=Jordantal|King’s Highway=Königsweg|King’s Valley=Königstal|Kittim=Kittim|Lebo-hamath=Lebo-Hamat|Machpelah=Machpela|Mesopotamia=Mesopotamien|Moriah=Morija|Mount Ebal=Berg Ebal|Mount Gerizim=Berg Garizim|Mount Hermon=Hermon|Mount Hor=Berg Hor|Mount Horeb=Horeb|Mount Nebo=Berg Nebo|Mount Paran=Gebirge Paran|Mount Seir=Gebirge Seïr|Mount Shepher=Berg Schefer|Mount Sinai=Sinai|Nile=Nil|Rabbah=Rabba|Red Sea=Schilfmeer (Rotes Meer)|Rehoboth=Rechobot|Rehoboth-Ir=Rechobot-Ir|River=Strom (Eufrat)|Salt Sea=Salzmeer (Totes Meer)|Sea of Galilee=Kinneret (See Gennesaret)|Shaveh-kiriathaim=Schawe-Kirjatajim|Shephelah=Schefela|The Lord Will Provide=„Der Ewige ersieht“|Valley of Eshcol=Tal Eschkol|Valley of Gerar=Tal von Gerar|Valley of Hebron=Tal von Hebron|Valley of Jericho=Tal von Jericho|Valley of Shaveh=Tal Schawe|Valley of Siddim=Tal Siddim|Valley of the Arnon=Arnontal|Valley of Zered=Tal Sered|Way of the Red Sea=Weg zum Schilfmeer|Wilderness of Sinai=Wüste Sinai|Zoan=Zoan|Zophim=Zofim|Heliopolis=Heliopolis (On)|Euphrates=Eufrat|Arabah=Araba|Akrabbim=Akrabbim|Allon-bacuth=Allon-Bachut|Almon-diblathaim=Almon-Diblatajim|Ashteroth-karnaim=Aschterot-Karnajim|Baal-zephon=Baal-Zefon|Bamoth-baal=Bamot-Baal|Beeroth Bene-jaakan=Beerot-Bene-Jaakan|Beth-jeshimoth=Bet-Jeschimot|Chezib=Kesib|Havvoth-jair=Hawwot-Jaïr|Hazar-enan=Hazar-Enan|Hazazon-tamar=Hazezon-Tamar|Hor-haggidgad=Hor-Gidgad|Jeshimon=Jeschimon|Jahaz=Jahaz|Moreh=More|Negeb=Negev|Oboth=Obot|Paddan-aram=Paddan-Aram|Ramoth=Ramot|Sibmah=Sibma|Ziphron=Sifron|Elealeh=Elale|Erech=Erech|Atharim=Atarim|Ephron=Efron|El-bethel=El-Bet-El|Ir-moab=Ir-Moab'.split('|').map(x => x.split('=')));
+const DICT = { ej: ['0a08d56b8c91', 'Encyclopaedia Judaica'], h1: ['400f4b85d271', 'Hamburger'], h2: ['81da38b78f57', 'Hamburger'], h3: ['f8c81259efeb', 'Hamburger'], lo: ['1642ad43f5b7', 'Löw, Flora der Juden'], ge: ['8e758bfb9dc6', 'Gesenius'], bd: ['ccf02860614e', 'Brown-Driver-Briggs'] };
+// Kommentare: Kennung -> [Name, Sprache, Buchtitel in bundled/own]; Raschi hebräisch und zu Genesis deutsch aus web-quellen/
+const KOMM = [['Raschi', 'de', 'Rashi on '], ['Raschi', 'he', null], ['Philippson', 'de', 'Philippson on '], ['D. Hoffmann', 'de', 'David Zvi Hoffmann on '], ['Mendelssohn, Biur', 'he', 'Mendelssohn on ']];
+const ALT = [['Septuaginta', 'grc', 'other', 'Septuaginta (CATSS)'], ['Targum Onkelos', 'arc', 'other', 'Targum Onkelos'], ['Targum Pseudo-Jonathan', 'arc', 'other', 'Targum Pseudo-Jonathan'], ['Targum Neofiti', 'arc', 'other', 'Targum Neofiti'], ['Samaritanischer Pentateuch', 'he', 'he', 'Samaritanischer Pentateuch'], ['Peschitta', 'syr', 'other', 'ETCBC Peshitta'], ['Aleppo-Kodex', 'he', 'he', 'Aleppo-Kodex'], ['Umschrift', 'und', 'other', 'Umschrift']];
+// Midrasch und Legenden, deutsch (Wünsche, Ginzberg): Buchtitel -> [Kürzel, Anzeigename]
+const MIDR = { 'Legends of the Jews': ['LJ', 'Ginzberg, Legenden der Juden'], 'Bereshit Rabbah': ['BR', 'Bereschit Rabba'], 'Shemot Rabbah': ['SR', 'Schemot Rabba'], 'Vayikra Rabbah': ['VR', 'Wajikra Rabba'], 'Bamidbar Rabbah': ['NR', 'Bemidbar Rabba'], 'Devarim Rabbah': ['DR', 'Debarim Rabba'], 'Mekhilta DeRabbi Yishmael': ['MI', 'Mechilta'], 'Pesikta DeRav Kahana': ['PK', 'Pesikta des Rab Kahana'], 'Kohelet Rabbah': ['KR', 'Kohelet Rabba'], 'Shir HaShirim Rabbah': ['HR', 'Schir ha-Schirim Rabba'], 'Midrash Tehillim': ['MT', 'Midrasch Tehillim'], 'Midrash Mishlei': ['MM', 'Midrasch Mischle'], 'Midrash Shmuel': ['MS', 'Midrasch Samuel'] };
 
 const world = (lang = 'de') => {
   const w = { console, setTimeout, localStorage: { getItem: () => lang, setItem() {} }, navigator: { language: lang }, NodeFilter: {}, alert() {}, confirm() {}, prompt() {}, MutationObserver: class { observe() {} } };
@@ -25,7 +35,7 @@ const world = (lang = 'de') => {
 };
 const load = (w, f) => vm.runInContext(fs.readFileSync(path.join(APP, f), 'utf8'), w, { filename: f });
 const W = world();
-for (const f of ['morph.js', 'forms.js', `interlin/${BOOK}.js`, 'interlin-ren.js', 'oshb-lemmas.js', 'oshb-forms.js', 'oshb-stems.js', 'oshb-lxx.js', 'lemma-de.js', 'register-data.js']) load(W, f);
+for (const f of ['morph.js', 'forms.js', ...BOOKS.map(b => `interlin/${b}.js`), 'tipnr-data.js', 'persons-dahpn.js', 'parallels.js', 'abarbanel-de-data.js', 'map/places.js', 'interlin-ren.js', 'oshb-lemmas.js', 'oshb-forms.js', 'oshb-stems.js', 'oshb-lxx.js', 'lemma-de.js', 'register-data.js']) load(W, f);
 const T = {}; for (const l of ['en', 'he']) { const w = world(l); if (l === 'he') load(w, 'i18n-he.js'); load(w, 'i18n.js'); T[l] = s => w.I18N.t(s); }
 // Kürzel, die die Übersetzungstabelle der App nur im Zusammenhang kennt
 const SHORT = { en: { '1. Pers.': '1st pers.', '2. Pers.': '2nd pers.', '3. Pers.': '3rd pers.', absolut: 'absolute', 'Status constructus': 'construct', bestimmt: 'determined' }, he: { '1. Pers.': 'גוף ראשון', '2. Pers.': 'גוף שני', '3. Pers.': 'גוף שלישי', absolut: 'נפרד', 'Status constructus': 'נסמך', bestimmt: 'מיודע' } };
@@ -37,22 +47,40 @@ W.loadScript = async () => {}; W.I18N = { t: s => s, lang: 'de' };
 load(W, 'library-register.js');
 
 const readJson = p => JSON.parse(fs.readFileSync(p, 'utf8'));
-const own = (lang, start) => { const d = path.join(APP, 'bundled/own', BOOK, lang), f = fs.readdirSync(d).filter(x => x.normalize('NFC').startsWith(start)); if (f.length !== 1) throw new Error(`${start}: ${f.length} Dateien`); return readJson(path.join(d, f[0])); };
+const gz = f => JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(SRC, f + '.json.gz'))));
+const own = (book, lang, start) => { const d = path.join(APP, 'bundled/own', book, lang), f = fs.readdirSync(d).filter(x => x.normalize('NFC').startsWith(start)); if (f.length !== 1) throw new Error(`${start}: ${f.length} Dateien`); return readJson(path.join(d, f[0])); };
 const dicts = {}; for (const [k, [id]] of Object.entries(DICT)) dicts[k] = JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(APP, 'bundled/dict', id + '.json.gz'))));
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const fileOf = l => l.replace(/\s+/g, '_');
-let files = 0, bytes = 0;
+let files = 0, bytes = 0; const gaps = [];
 const put = (rel, data) => { const p = path.join(OUT, rel), s = JSON.stringify(data); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, s); files++; bytes += Buffer.byteLength(s); };
 
 // ---------- Lexikonartikel: nur Verweise, die hier ein Ziel haben ----------
-const TANAKH = new Set(W.OSHB_FORMS.books.map(b => b[0])), TANAKH_RE = /^(.*) (\d+)(?::(\d+))?/;
+const TANAKH = new Set(W.OSHB_FORMS.books.map(b => b[0])), midr = new Map();
+// Stelle im Midrasch -> Kennung „BR-1.2“ (Datei p/BR-1.json, Absatz 2), wenn der deutsche Text da ist
+function midrash(ref) {
+  const m = /^(.*?) (\d+):(\d+)(?::(\d+))?(?:-[\d:]+)?$/.exec(ref); if (!m) return null;
+  const [title, node] = m[1].split(', '), x = MIDR[title]; if (!x) return null;
+  if (!midr.has(title)) { const d = path.join(APP, 'bundled/own', title, 'de'); midr.set(title, readJson(path.join(d, fs.readdirSync(d).find(f => f.endsWith('.json')))).text); }
+  let T = midr.get(title); if (!Array.isArray(T)) T = T[node || '']; if (!T) return null;
+  const file = x[0] + (node ? node.replace(/^Tractate |\s/g, '') : ''), leg = x[0] === 'LJ';
+  const t = leg ? T[m[2] - 1]?.[m[3] - 1]?.[m[4] - 1] : [].concat(T[m[2] - 1]?.[m[3] - 1] ?? '').join('<br>'); if (!t || (leg && !m[4])) return null;
+  const id = leg ? `LJ-${m[2]}_${m[3]}_${m[4]}.1` : `${file}-${m[2]}.${m[3]}`;
+  if (!texts.has(id)) texts.set(id, { t: `${x[1]}${node ? ', ' + node.replace('Tractate ', '') : ''} ${leg ? `${m[2]}, ${m[3]}, ${m[4]}` : `${m[2]},${m[3]}`}`, src: t });
+  return id;
+}
+const texts = new Map();
+const plain = h => String(h).replace(/<sup[^>]*>.*?<\/sup>\s*<i class="footnote">.*?<\/i>/g, '').replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+const outer = (ref, t) => {
+  let m = /^(.*) (\d+)(?::(\d+))?/.exec(ref);
+  if (m && BOOKS.includes(m[1])) return `<a class="ref" href="#${m[1]}.${m[2]}${m[3] ? '.' + m[3] : ''}">${t}</a>`;
+  if (m && MIDR[m[1].split(', ')[0]]) { const id = midrash(ref); if (id) return `<a class="ref" href="#" data-p="${id}">${t}</a>`; }
+  const ok = m && (TANAKH.has(m[1]) || /^Mishnah /.test(m[1])) ? `${m[1]}.${m[2]}${m[3] ? '.' + m[3] : ''}` : (m = /^([A-Z][A-Za-z' ]+) (\d+[ab])(?::(\d+))?/.exec(ref)) ? `${m[1]}.${m[2]}${m[3] ? '.' + m[3] : ''}` : '';
+  return ok ? `<a class="ref ext" target="_blank" rel="noopener" href="https://www.sefaria.org/${encodeURI(ok.replace(/ /g, '_'))}">${t}</a>` : t;
+};
 function article(html) {
   return html
-    .replace(/<a class="dsrc" data-sref="([^"]*)"[^>]*>(.*?)<\/a>/g, (m, ref, t) => {
-      const x = TANAKH_RE.exec(ref); if (!x || !(TANAKH.has(x[1]) || /^Mishnah /.test(x[1]))) return t;
-      if (x[1] === BOOK) return `<a class="ref" href="#${BOOK}.${x[2]}${x[3] ? '.' + x[3] : ''}">${t}</a>`;
-      return `<a class="ref ext" target="_blank" rel="noopener" href="https://www.sefaria.org/${encodeURIComponent(x[1].replace(/ /g, '_'))}.${x[2]}${x[3] ? '.' + x[3] : ''}">${t}</a>`;
-    })
+    .replace(/<a (?=[^>]*data-sref=)[^>]*?data-sref="([^"]*)"[^>]*>(.*?)<\/a>/g, (m, ref, t) => outer(ref.replace(/&#39;/g, "'"), t))
     .replace(/<a class="(?!ref)[^"]*"[^>]*>(.*?)<\/a>/g, '$1')
     .replace(/<img src="bundled\/judaica\/([^"]+)"/g, (m, f) => { images.add(f); return `<img src="d/i/${f}"`; });
 }
@@ -75,37 +103,65 @@ dicts.ge.heads.forEach((h, i) => { const x = h[0]; if (!/[\u05d0-\u05ea]/.test(x
   await W.LibraryRegister.load();
   fs.rmSync(OUT, { recursive: true, force: true });
   // ---------- Text ----------
-  const he = own('he', 'Westminster Leningrad Codex').text, out = readJson(path.join(APP, 'outlines', BOOK + '.json'));
-  const morphs = new Map(), lemmas = new Map(), SPAN = /<span class="w" data-l="([^"]*)" data-m="([^"]*)">(.*?)<\/span>([^<]*)/g;
+  const HE = {}, morphs = new Map(), lemmas = new Map(), SPAN = /<span class="w" data-l="([^"]*)" data-m="([^"]*)">(.*?)<\/span>([^<]*)/g;
   const morphId = m => { if (!morphs.has(m)) morphs.set(m, morphs.size); return morphs.get(m); };
-  const heads = {}; // "Kap:Vers" -> Überschriften
-  for (const s of out.sections) {
-    let first = true;
-    for (const it of s.items) { if (it.mz) continue; const m = /^(\d+)(?::(\d+))?/.exec(it.ref); if (!m) continue; const k = m[1] + ':' + (m[2] || 1); (heads[k] ||= []).push(...(first ? [{ p: [s.head_de, s.head_en, s.head] }] : []), { t: [it.text_de, it.text_en, it.text] }); first = false; }
-  }
-  he.forEach((ch, ci) => {
-    const verses = ch.map((v, vi) => {
-      const words = [...v.matchAll(SPAN)].map(([, l, m, w, sep]) => {
-        const p = W.Forms.analyze(w, m, l), lem = p ? p.lemma : (l.split('/').find(x => /^\d/.test(x)) || '');
-        if (lem) { if (!lemmas.has(lem)) lemmas.set(lem, []); lemmas.get(lem).push([ci + 1, vi + 1]); }
-        return [w, lem, morphId(m), sep === ' ' ? 0 : sep];
+  const pack = { c: {}, w: {} }, index = { he: {} }; // Pakete zum Offline-Lesen, Suchtexte
+  const bare = w => w.normalize('NFD').replace(/־/g, ' ').replace(/[^א-ת ]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
+  for (const B of BOOKS) {
+    const he = HE[B] = own(B, 'he', 'Westminster Leningrad Codex').text, out = readJson(path.join(APP, 'outlines', B + '.json')), heads = {};
+    for (const s of out.sections) {
+      let first = true;
+      for (const it of s.items) { if (it.mz) continue; const m = /^(\d+)(?::(\d+))?/.exec(it.ref); if (!m) continue; const k = m[1] + ':' + (m[2] || 1); (heads[k] ||= []).push(...(first ? [{ p: [s.head_de, s.head_en, s.head] }] : []), { t: [it.text_de, it.text_en, it.text] }); first = false; }
+    }
+    index.he[B] = [];
+    he.forEach((ch, ci) => {
+      const verses = ch.map((v, vi) => {
+        const words = [...v.matchAll(SPAN)].map(([, l, m, w, sep]) => {
+          const p = W.Forms.analyze(w, m, l), lem = p ? p.lemma : (l.split('/').find(x => /^\d/.test(x)) || '');
+          if (lem) { if (!lemmas.has(lem)) lemmas.set(lem, []); lemmas.get(lem).push([B, ci + 1, vi + 1]); }
+          return [w, lem, morphId(m), sep === ' ' ? 0 : sep];
+        });
+        if (words.map(x => x[0] + (x[3] || ' ')).join('').replace(/\s+/g, '') !== v.replace(/<[^>]+>/g, '').replace(/\s+/g, '')) throw new Error(`Text verloren: ${B} ${ci + 1}:${vi + 1}`);
+        return words;
       });
-      if (words.map(x => x[0] + (x[3] || ' ')).join('').trim() !== v.replace(/<[^>]+>/g, '').trim()) throw new Error(`Text verloren: ${ci + 1}:${vi + 1}`);
-      return words;
-    });
-    const H = {}; for (const [k, x] of Object.entries(heads)) if (k.split(':')[0] == ci + 1) H[k.split(':')[1]] = x;
-    put(`c/${ci + 1}.json`, { v: verses, h: H });
-  });
-  for (const [k, [start]] of Object.entries(TR)) {
-    const text = own('de', start).text, il = W.INTERLIN_PARTS[BOOK][k];
-    text.forEach((ch, ci) => {
-      if (ch.length !== he[ci].length) throw new Error(`${k} ${ci + 1}: ${ch.length} statt ${he[ci].length} Verse`);
-      put(`t/${k}/${ci + 1}.json`, { v: ch.map(s => s.replace(/<sup[^>]*>.*?<\/sup>\s*<i class="footnote">.*?<\/i>/g, '')), i: ch.map((_, vi) => il[`${ci + 1}:${vi + 1}`] || []) });
+      const H = {}; for (const [k, x] of Object.entries(heads)) if (k.split(':')[0] == ci + 1) H[k.split(':')[1]] = x;
+      const p = `c/${B}/${ci + 1}.json`; put(p, pack.c[p] = { v: verses, h: H });
+      index.he[B].push(verses.map(v => v.map(x => bare(x[0])).join(' ')));
     });
   }
+  const JPS = gz('jps1917'), DE = {};
+  for (const [k, [start]] of Object.entries(TR)) {
+    pack[k] = {}; index[k] = {}; DE[k] = {};
+    for (const B of BOOKS) {
+      const text = k === 'JPS' ? JPS[B] : own(B, 'de', start).text, il = W.INTERLIN_PARTS[B][k] || {};
+      if (text.length !== HE[B].length) throw new Error(`${k} ${B}: ${text.length} Kapitel`);
+      DE[k][B] = index[k][B] = text.map((ch, ci) => HE[B][ci].map((_, vi) => plain(ch[vi] || '')));
+      text.forEach((ch, ci) => {
+        if (ch.length !== HE[B][ci].length) gaps.push(`${k} ${B} ${ci + 1}: ${ch.length} statt ${HE[B][ci].length}`);
+        const p = `t/${k}/${B}/${ci + 1}.json`; put(p, pack[k][p] = { v: DE[k][B][ci], i: HE[B][ci].map((_, vi) => il[`${ci + 1}:${vi + 1}`] || []) });
+      });
+    }
+  }
+  pack.U = {}; for (const B of BOOKS) HE[B].forEach((ch, ci) => { const p = `t/U/${B}/${ci + 1}.json`; put(p, pack.U[p] = { v: [], i: ch.map((_, vi) => W.INTERLIN_PARTS[B].Umschrift[`${ci + 1}:${vi + 1}`] || []) }); }); // Aussprache unter den Wörtern
+  for (const [k, x] of Object.entries(index)) put(`s/${k}.json`, x);
   // ---------- Wortkarten ----------
   const F = W.OSHB_FORMS, REN = W.INTERLIN_REN.tr, bookIx = new Map(F.books.map((b, i) => [b[0], i]));
-  let noCard = 0, withGes = 0, withReg = 0;
+  let noCard = 0, withGes = 0, withReg = 0; const lex = [];
+  const bdb = new Map(); dicts.bd.heads.forEach((h, i) => { const k = h.find(x => /^H\d+$/.test(x)); if (k) (bdb.get(k) || bdb.set(k, []).get(k)).push(i); });
+  // Orte der Tora (Karte)
+  const P = W.BMAP, places = [], placeIx = new Map(), byVerse = new Map(), glossOf = new Map(); for (const v of Object.values(W.OSHB_LEMMAS)) if (/^[A-Z]/.test(v[1]) && !glossOf.has(cons(v[0]))) glossOf.set(cons(v[0]), v[2].replace(/\. .*$/, ''));
+  for (const [en, type, lon, lat, refs, he] of P.places) {
+    const mine = refs.filter(r => r[0] < 5); if (!mine.length) continue; const i = places.length, g = glossOf.get(cons(he || '')), de = ORT[en] || (g && g[0] === en[0] ? g : en);
+    places.push([de, en, he || '', type, lon, lat, mine.map(r => r.join('.'))]);
+    for (const [b, c, v] of mine) { const k = `${BOOKS[b]} ${c}.${v}`; (byVerse.get(k) || byVerse.set(k, []).get(k)).push(i); }
+    if (he && !placeIx.has(cons(he))) placeIx.set(cons(he), i);
+  }
+  put('k.json', { W0: P.W0, N0: P.N0, kx: P.ppd * P.k, ky: P.ppd, w: P.w, h: P.h, p: places });
+  // Personen (TIPNR): Eltern, Geschwister, Partner, Kinder; Namen deutsch, wenn die Kurzbedeutung zum Namen passt
+  const TP = W.TIPNR, inTorah = new Set(BOOKS.flatMap(b => Object.values(TP.r[b] || {}).flat().map(x => x[1]))), keyOf = f => { const n = String(f[2]), c = [...lemmas.keys()].filter(k => k.split(' ')[0] === n); return c.find(k => f[3] && k === n + ' ' + f[3]) || c[0] || ''; };
+  const pname = new Map(), person = x => { const i = Array.isArray(x) ? x[0] : x; if (!pname.has(i)) { const f = TP.p[i][0][0], k = keyOf(f), g = W.OSHB_LEMMAS[k]?.[2]?.replace(/\. .*$/, ''); pname.set(i, [g && /^[A-ZÄÖÜ]/.test(g) && (g[0] === f[1][0] || /^[JYIH]/.test(f[1])) ? g : f[1], f[1], k]); } return pname.get(i); };
+  const byNum = new Map(); TP.p.forEach((p, i) => { for (const f of p[0]) (byNum.get(f[2]) || byNum.set(f[2], []).get(f[2])).push(i); });
+  const persons = n => [...new Set(byNum.get(n) || [])].filter(i => inTorah.has(i)).sort((a, b) => TP.p[b][6] - TP.p[a][6]).slice(0, 5).map(i => { const p = TP.p[i]; return [person(i), (W.PERSONS_DAHPN[i] || [])[0]?.[0] || '', ...[2, 3, 4, 5].map(j => p[j].map(person))]; });
   for (const [l, places] of lemmas) {
     const L = W.OSHB_LEMMAS[l]; if (!L) { noCard++; continue; }
     const M = W.Forms.model(F, l), dist = new Array(F.books.length).fill(0), card = { he: L[0], g: GLOSS[l] || [L[2], L[1]] };
@@ -117,7 +173,7 @@ dicts.ge.heads.forEach((h, i) => { const x = h[0]; if (!/[\u05d0-\u05ea]/.test(x
       const by = new Map(); M.forms.forEach(f => { const y = by.get(f.f) || { n: 0 }; y.n += f.n; by.set(f.f, y); });
       card.f = [...by].sort((a, b) => b[1].n - a[1].n).slice(0, 12).map(([f, y]) => [f, y.n]); card.fn = by.size;
     }
-    card.p = [...new Set(places.map(p => p.join('.')))];
+    card.p = {}; for (const [B, c, v] of places) { const a = card.p[B] ||= [], x = c + '.' + v; if (a[a.length - 1] !== x) a.push(x); }
     card.r = {}; for (const k of Object.keys(TR)) { const g = REN[k]?.[l]?.[0]; if (!g) continue;
       const by = new Map(); let all = 0; for (const x of g) { const n = x.slice(1).reduce((m, y) => m + y[1], 0), f = x.slice(1).map(y => y[0]), s = (f.some(y => y.toLowerCase() === x[0].toLowerCase()) ? x[0] : f[0]).replace(/ s$/, ''); // Grundform nur, wenn sie wirklich vorkommt („heuen“ → „heute“)
         all += n; by.set(s, (by.get(s) || 0) + n); }
@@ -127,6 +183,9 @@ dicts.ge.heads.forEach((h, i) => { const x = h[0]; if (!/[\u05d0-\u05ea]/.test(x
     // Gesenius: gleiche Punktierung; Verben stehen dort unpunktiert unter der Wurzel
     const verb = !!card.s, ge = gesHe.get(nfc(L[0])) || (verb && gesRoot.get(cons(L[0]))) || [];
     card.ge = ge.slice(0, 4).map(k => addArticle('ge', k)).filter(Boolean); if (card.ge.length) withGes++;
+    const num = +/^\d+/.exec(l)[0], bd = bdb.get('H' + num) || []; card.bd = bd.filter(k => bd.length < 2 || cons(dicts.bd.heads[k][0]) === cons(L[0])).slice(0, 4).map(k => addArticle('bd', k)).filter(Boolean);
+    const ps = persons(num); if (ps.length) card.ps = ps;
+    const pl = placeIx.get(cons(L[0])); if (pl != null && /^[A-Z]/.test(L[1])) card.k = pl;
     // Register: dieselbe Auswahl wie „Im Lexikon“ in der App
     const reg = W.LibraryRegister.forWord({ lemma: l }).map(n => {
       const o = n[3], a = [];
@@ -136,12 +195,52 @@ dicts.ge.heads.forEach((h, i) => { const x = h[0]; if (!/[\u05d0-\u05ea]/.test(x
       return [n[0][0], n[1], a.filter(x => x[1])];
     }).filter(x => x[2].length).sort((a, b) => b[2].length - a[2].length);
     if (reg.length) { card.l = reg.slice(0, 6); withReg++; }
-    put(`w/${fileOf(l)}.json`, card);
+    const p = `w/${fileOf(l)}.json`; put(p, pack.w[p] = card);
+    lex.push([l, L[0], cons(L[0]).replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]), card.g[0], card.g[1], places.length]);
   }
+  put('s/lem.json', lex.sort((a, b) => b[5] - a[5]));
+  // ---------- Zum Vers ----------
+  const RD = gz('rashi-genesis-de'), RH = gz('rashi-he'), links = new Map();
+  const link = (k, r) => (links.get(k) || links.set(k, new Set()).get(k)).add(r);
+  for (const l of zlib.gunzipSync(fs.readFileSync(path.join(SRC, 'links.tsv.gz'))).toString().split('\n')) { const [a, b] = l.split('\t'); if (b) link(a.replace(':', '.'), b); }
+  for (const B of BOOKS) for (const l of fs.readFileSync(path.join(APP, 'bundled/links', B + '.tsv'), 'utf8').split('\n')) { const [a, b, , c] = l.split('\t'); if (!b || !/^\d+:\d+$/.test(a)) continue; if (c === 'Midrash' || (c === 'Talmud' && / \d+[ab](:|$)/.test(b))) link(`${B} ${a.replace(':', '.')}`, b); }
+  const AB = W.ABARBANEL_DE.s.filter(x => BOOKS.includes(x[0])), abOf = new Map();
+  AB.forEach(([B, c1, v1, c2, v2, , , qs], i) => { put(`q/${i}.json`, qs.map(q => [q[2], q[3], q[4] || ''])); for (let c = c1; c <= c2; c++) for (let v = c === c1 ? v1 : 1; v <= (c === c2 ? v2 : HE[B][c - 1]?.length || 0); v++) (abOf.get(`${B} ${c}.${v}`) || abOf.set(`${B} ${c}.${v}`, []).get(`${B} ${c}.${v}`)).push([i, `${c1},${v1}–${c1 === c2 ? Math.min(v2, (HE[B][c2 - 1]?.length || v2)) : c2 + ',' + Math.min(v2, (HE[B][c2 - 1]?.length || v2))}`, qs.length]); });
+  const has = t => fs.existsSync(path.join(APP, 'bundled/own', t));
+  for (const B of BOOKS) {
+    const read = (title, lang) => { const d = path.join(APP, 'bundled/own', title, lang), t = readJson(path.join(d, fs.readdirSync(d).find(f => f.endsWith('.json')))).text; return Array.isArray(t) ? t : t['']; };
+    const K = KOMM.map(([n, l, s]) => [n, l, n === 'Raschi' && l === 'he' ? RH[B] : n === 'Raschi' && B === 'Genesis' ? RD : has(s + B) ? read(s + B, l) : null]).filter(x => x[2]);
+    const A = ALT.map(([n, l, d, start]) => [n, l, own(B, d, start).text]);
+    HE[B].forEach((ch, ci) => ch.forEach((_, vi) => {
+      const k = `${B} ${ci + 1}.${vi + 1}`, o = {}, at = t => (Array.isArray(t) ? t[ci]?.[vi] : t[ci + 1]?.[vi + 1]) ?? '';
+      const kk = K.map(([n, l, t], j) => { const h = [].concat(at(t)).filter(Boolean).map(article).join('<br>'); if (h.length < 7000) return [n, l, h]; const id = `${B}-${ci + 1}.${vi + 1}-${j}`; put(`z/${id}.json`, h); return [n, l, plain(h).slice(0, 700).replace(/\s\S*$/, '') + ' …', id]; }).filter(x => x[2]); if (kk.length) o.k = kk; // Lange Auslegungen einzeln nachladen
+      const aa = A.map(([n, l, t]) => [n, l, plain([].concat(at(t)).join(' '))]).filter(x => x[2]); if (aa.length) o.f = aa;
+      o.t = Object.keys(TR).map(x => [x, DE[x][B][ci][vi]]).filter(x => x[1]);
+      const mi = [], ta = [], seen = new Set();
+      for (const r of links.get(k) || []) { const id = midrash(r); if (id) { if (!seen.has(id)) { seen.add(id); const s = plain(texts.get(id).src); mi.push([id, texts.get(id).t, s.length > 150 ? s.slice(0, 150).replace(/\s\S*$/, '') + ' …' : s]); } } else if (/^Mishnah |^Sifra|^Sifrei| \d+[ab]/.test(r)) ta.push(r); }
+      const rank = x => x[0].startsWith('LJ') ? 1 : x[0].startsWith({ Genesis: 'BR', Exodus: 'SR', Leviticus: 'VR', Numbers: 'NR', Deuteronomy: 'DR' }[B]) ? 0 : x[0].startsWith('MI') && B === 'Exodus' ? 0.5 : 2, nat = (a, b) => a[1].localeCompare(b[1], 'de', { numeric: true });
+      if (mi.length) o.m = mi.sort((a, b) => rank(a) - rank(b) || nat(a, b)); if (ta.length) o.a = ta.sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
+      const pa = W.PARALLELS[`${B} ${ci + 1}`]?.[vi + 1]; if (pa) o.p = pa.slice(0, 12).map(x => { const m = /^(.*) (\d+):(\d+)~(\d+)$/.exec(x); return [m[1], +m[2], +m[3], +m[4]]; });
+      if (abOf.has(k)) o.q = abOf.get(k); if (byVerse.has(k)) o.o = [...new Set(byVerse.get(k))];
+      put(`v/${B}/${ci + 1}.${vi + 1}.json`, o);
+    }));
+  }
+  // Midraschtexte: ganze Abschnitte in einer Datei; Verweise darin können weitere Texte nachziehen
+  const done = new Map(); for (let more = true; more;) { more = false; for (const [id, x] of [...texts]) if (!done.has(id)) { done.set(id, [x.t, article(x.src)]); more = true; } }
+  const pf = {}; for (const [id, x] of done) { const [f, n] = id.split(/\.(?=\d+$)/); (pf[f] ||= {})[n] = x; } for (const [f, x] of Object.entries(pf)) put(`p/${f}.json`, x);
   for (const [id, a] of articles) put(`a/${id}.json`, a);
   for (const f of images) { fs.mkdirSync(path.join(OUT, 'i'), { recursive: true }); fs.copyFileSync(path.join(APP, 'bundled/judaica', f), path.join(OUT, 'i', f)); }
   // Bestimmungen in drei Sprachen: ein Eintrag je Code
   const describe = (m, t) => m.slice(1).split('/').map(c => W.Morph.segment(c, m[0])).map(s => [t(s.pos), s.stem && t(s.stem), s.tense && t(s.tense), s.info && s.info.split(', ').map(t).join(' ')].filter(Boolean).join(' · '));
-  put('m.json', { book: { he: 'בראשית', de: 'Genesis', en: 'Genesis' }, n: he.map(c => c.length), books: F.books.map(b => b[0]), tr: Object.entries(TR).map(([k, v]) => [k, v[1]]), m: [...morphs.keys()].map(m => [describe(m, s => s), describe(m, T.en), describe(m, T.he)]) });
-  console.log(`${files} Dateien, ${(bytes / 1e6).toFixed(1)} MB; ${lemmas.size} Wörter (${noCard} ohne Karte), Gesenius ${withGes}, Lexikon ${withReg}, ${articles.size} Artikel, davon ${[...articles.values()].filter(a => a.u).length} ungeklärt, ${images.size} Bilder`);
+  for (const [l, f] of [['de', s => s], ['en', T.en], ['he', T.he]]) put(`mo-${l}.json`, [...morphs.keys()].map(m => describe(m, f)));
+  const { PARASHOT } = require(path.join(APP, 'parashot.js')), name = readJson(path.join(APP, 'outlines/Genesis.json')) && Object.fromEntries(BOOKS.flatMap(b => readJson(path.join(APP, 'outlines', b + '.json')).sections.map(s => [s.head.replace(/^פרשת\s*/, '').replace(/[^א-ת ]/g, ''), s.head_de.replace(/^Paraschat /, '')])));
+  const par = PARASHOT.filter(p => BOOKS.includes(p.book)).map(p => [name[p.he.replace(/[^א-ת ]/g, '')] || p.name, p.name, p.he, BOOKS.indexOf(p.book), p.from.replace(':', '.')]);
+  put('o/c.json', pack.c); put('o/w.json', pack.w); put('o/U.json', pack.U); for (const k of Object.keys(TR)) put(`o/${k}.json`, pack[k]);
+  put('m.json', { b: BOOKS.map((b, i) => [b, HE[b].map(c => c.length)]), books: F.books.map(b => b[0]), tr: Object.entries(TR).map(([k, v]) => [k, v[1]]), par, week: readJson(path.join(SRC, 'parascha.json')), size: Object.fromEntries(['c', 'w', 'U', ...Object.keys(TR)].map(k => [k, zlib.gzipSync(JSON.stringify(pack[k])).length])) });
+  // Reliefkarte und Fassung (für den Zwischenspeicher im Browser)
+  fs.copyFileSync(path.join(APP, 'map/relief.jpg'), path.join(OUT, 'relief.jpg'));
+  const hash = require('crypto').createHash('sha1'); (function walk(d) { for (const f of fs.readdirSync(d).sort()) { const p = path.join(d, f); if (fs.statSync(p).isDirectory()) walk(p); else hash.update(f).update(fs.readFileSync(p)); } })(OUT);
+  fs.writeFileSync(path.join(OUT, 'version.json'), JSON.stringify(hash.digest('hex').slice(0, 10)));
+  if (gaps.length) console.log('Abweichende Verszahl:', gaps.join('; '));
+  console.log(`${files} Dateien, ${(bytes / 1e6).toFixed(1)} MB; ${lemmas.size} Wörter (${noCard} ohne Karte), Gesenius ${withGes}, Lexikon ${withReg}, ${texts.size} Midraschstellen, ${places.length} Orte, ${articles.size} Artikel, davon ${[...articles.values()].filter(a => a.u).length} ungeklärt, ${images.size} Bilder`);
 })().catch(e => { console.error(e); process.exit(1); });
