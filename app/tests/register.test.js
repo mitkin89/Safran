@@ -36,3 +36,14 @@ test('Register: bekannte Zuordnungen', () => {
   // kein christlicher Bezug
   assert.ok(!R.some(n => /^(Jesus|Johannes der|Apostel|Christentum)/.test(n[1])));
 });
+test('Register: voller Gelehrtenname aus dem Textzusammenhang', () => {
+  const L = w.LibraryRegister, t = 'אמר רבי יהודה בן בתירא משום רבן גמליאל וחכמים'.split(' ');
+  for (const i of [1, 2, 4]) assert.equal(L.nameAt(t, i), 'רבי יהודה בנ בתירא', String(i));
+  assert.equal(L.nameAt(t, 6), 'רבנ גמליאל');
+  assert.equal(L.nameKey("ר' עקיבה"), L.nameKey('רבי עקיבא'));
+});
+test('Register: bloßer Name führt zum gewöhnlich gemeinten Gelehrten, ohne fremde Vatersnamen', () => {
+  const m = h => { const L = w.LibraryRegister; return ix.meist.get((/^רבי .|^רבן /.test(h) ? 'y' : /^רב ./.test(h) ? 'b' : /^רבי?$/.test(h) ? h : '') + L.nameKey(h))?.[0]; };
+  assert.equal(m('רבי אליעזר'), 'p:elieser-ben-hyrkanos'); assert.equal(m('רב'), 'p:abba-rab'); assert.equal(m('רבי'), 'p:jehuda-ha-nassi'); assert.equal(m('רב יהודה'), 'p:jehuda-bar-ezechiel');
+  assert.ok(!(ix.name.get(w.LibraryRegister.nameKey('רבי אלעזר')) || []).some(n => / ben /.test(n[1])));
+});

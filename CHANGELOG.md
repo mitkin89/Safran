@@ -4,6 +4,7 @@
 
 - **New dictionary: Encyclopaedia Judaica (Berlin 1928–1934, vols. 1–10, Aach–Lyra)**, 15,193 headwords with 534 illustrations, linked citations and cross-references. Contributions by authors who died in 1956 or earlier are given in full, those with an unknown year of death in full with a note; for the rest only headword, author and the date they become free.
 - **Shared register of persons, places and things:** about 14,500 entries with permanent identifiers connect the Encyclopaedia Judaica, Hamburger, Bacher, Krauss (subject index) and Löw with the word card and the map. Under each dictionary article Safran shows where the same person, place or thing also appears; place cards and the list of sages in the word card open the matching article directly. Only unambiguous matches are linked.
+- **From the text to the articles:** clicking a word in the Tanakh, Mishnah, Tosefta or Talmud now also shows the articles on this person, place or thing (Encyclopaedia Judaica, Hamburger, Bacher, Krauss, Löw), in the word popup and in the word card. In rabbinic texts the full name is read from the neighbouring words (*R. Yehudah b. Betera*); for a bare name the sage usually meant is listed first and marked as such.
 - Word card: show Septuagint, Targumim and Qumran from a single aligned occurrence.
 
 ### New in 2.10.0

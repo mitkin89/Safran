@@ -104,7 +104,7 @@ for v,t,l in ((1,'p','Abednego|Abiel|Abisag|Adonibesek|Adonizedek|Ahaliab|Ahasve
 # derselbe Name in Judaica und Hamburger verschieden angesetzt (Hamburger-Stichwort -> Judaica-Stichwort)
 # bei der Durchsicht als falsch erkannt: gleiches hebräisches Wort oder ähnlicher Name, aber etwas anderes
 NICHT={(3,'Ebel'),(2,'Galia'),(2,'Gophni'),(1,'Bann'),(1,'Dathan'),(1,'Benaja'),(1,'Abisai'),(1,'Räucheraltar'),(1,'Gomorrha'),(2,'Aspamia'),(1,'Assuri'),(1,'Baal-Sebub'),(2,'Kephar Chanan'),(1,'Koriander'),(3,'Glück und Unglück'),(1,'Kameel'),(2,'Hillel'),(1,'Calah'),(1,'Arbeit'),(1,'Sklave'),(2,'Hyrkan I'),(2,'הרקנוס')}
-GLEICH={(2,'Simon ben Asai'):'Ben Asai',(2,'Rabh'):'Abba (Rab)',(2,'Gamaliel I'):'Gamliel I.',(2,'Jochanan R'):'Jochanan',(2,'Ismael R'):'Ismael',(2,'Abbahu'):'Abahu',(2,'Janai R'):'Jannai',(2,'Barkochba'):'Bar-Kochba',(2,'Josephus Flavius'):'Josephus Flavius',(2,'Elisa ben Abuja'):'Elischa ben Abuja',
+GLEICH={(1,'Canaan'):'Kanaan, Kanaanäer',(2,'Simon ben Asai'):'Ben Asai',(2,'Rabh'):'Abba (Rab)',(2,'Gamaliel I'):'Gamliel I.',(2,'Jochanan R'):'Jochanan',(2,'Ismael R'):'Ismael',(2,'Abbahu'):'Abahu',(2,'Janai R'):'Jannai',(2,'Barkochba'):'Bar-Kochba',(2,'Josephus Flavius'):'Josephus Flavius',(2,'Elisa ben Abuja'):'Elischa ben Abuja',
  (2,'Abaji'):'Abbaje',(2,'Janai'):'Alexander Jannai',(1,'Jecheskel'):'Ezechiel',(1,'Jjob'):'Hiob',(3,'Elia Levita'):'Levita, Elia, Germanus',(3,'Levi ben Gerson'):'Gersonides',(3,'Gabirol oder Gebirol'):'Gabirol, Salomo ben Jehuda ibn',(3,'Abraham Ibn Esra'):'Ibn Esra, Abraham ben Meir',(3,'Mose Ibn Esra aus Granada'):'Ibn Esra, Mose ben Jakob',(3,'Abarbanel, Isaak'):'Abravanel, Don Isaak ben Jehuda',
  (3,'Jehuda Halevi, vollständig Jehuda ben Samuel Halevi'):'Jehuda Halevi',(3,'Albo Joseph'):'Albo, Josef',(3,'Alfasi Isaak ben Jakob'):'Alfassi, Isaak ben Jakob ha-Kohen',(3,'Joseph Kimchi'):'Kimchi, Josef ben Isaak',(3,'Emden Jakob'):'Emden, Jakob Israel ben Zebi Hirsch Aschkenasi',
  (3,'Jakob Tam, deutlicher Jakob ben Meir Tam, genannt Rabenu Tam'):'Jakob ben Meir aus Ramerupt',(3,'Hai oder Haja Gaon'):'Hai ben Scherira',(3,'Luzzato Moses Chajim ben Jakob'):'Luzzatto, Mose Chajim',(3,'Abraham ben David, Rabed'):'Abraham ben David aus Posquières',(3,'Salomo ben Adereth'):'Adret, Salomo ben Abraham',
@@ -274,6 +274,21 @@ for n in nodes:
         c=D['cats'].get(cons(h))
         if c and c.get('s') and any(key(D['lemmas'][k][2] or '')==key(x) and re.match('[a-z]',D['lemmas'][k][1] or 'A') for k in alle.get(cons(h),()) for x in [n.n]+n.al) and not c.get('gu') and not c.get('gn') and len(c['s'])==1: n.t.append(c['s'][0][0])
     n.t=list(dict.fromkeys(n.t))[:2]
+# Dinge: Wortkarte des biblischen Wortes. Nur Substantive; bei gleich geschriebenen Wörtern entscheidet die Bedeutung (Gabel ≠ Zahn)
+def nomen(k):
+    p=D['pos'].get(k); return (p is None or p[0]=='N') and re.match('[a-z]',D['lemmas'][k][1] or 'A')
+stamm=lambda x:re.sub(r'(en|er|e|n|s)$','',flach(x)).replace('ae','a').replace('oe','o').replace('ue','u').replace('th','t')
+OHNE={'Baer (Bähr, Beer, Behr)','Asphalt','Lilie','Katze','Jugend','Agada, Hagada','Leiche','Körper','Blitz','Brandopfer','Salbe','Sage, Legende, Sagenkunde'} # durchgesehen: falsches Wort
+for n in nodes:
+    if n.a!='d' or n.l is not None or n.n in OHNE: continue
+    for h in n.he[:3]:
+        c=cons(h)
+        if ' ' in c: continue
+        al=alle.get(c,()); no=[k for k in al if nomen(k)]
+        g=[k for k in no if any(len(stamm(w))>2 and (stamm(w)==stamm(x) or (len(stamm(x))>3 and stamm(x) in stamm(w))) for w in re.split(r'[^\wäöüß]+',D['lemmas'][k][2] or '') for x in [n.n]+[a for a in n.al if len(a)<20])]
+        # sonst: das Wort gibt es nur einmal, und der Artikel heißt wie seine Umschrift (Keduscha) oder der Titel nennt genau dieses eine Wort
+        if not g and len(al)==1 and no and h==n.he[0] and not umschrift(n.n,h) and n.h and len(n.he)<=2: g=no
+        if g: n.l=min(g,key=lambda k:(len(k),k)); break
 # ---------- Kennungen ----------
 KF=f'{HERE}/kennungen.tsv'; alt={}
 if os.path.exists(KF):
@@ -290,8 +305,23 @@ for n in nodes:
         alt[q]=i; used.add(i)
     n.id=alt[q]
 open(KF,'w',encoding='utf-8').write(''.join(f'{i}\t{q}\n' for q,i in sorted(alt.items(),key=lambda x:x[1])))
+# Bloßer Name im Text → wer damit gewöhnlich gemeint ist (überlieferte Konvention); in der Anzeige als „meist gemeint“ gekennzeichnet
+GEMEINT={'רבי אליעזר':'p:elieser-ben-hyrkanos','רבי יהושע':'p:josua-ben-chananja','רבי יהודה':'p:jehuda-be-rabbi-ilai','רבי שמעון':'p:simon-b-jochai','רבי מאיר':'p:mair-r','רבי יוסי':'p:josse-ben-chalafta','רבי עקיבא':'p:akiba','רבי טרפון':'p:tarphon-r','רבי ישמעאל':'p:ismael-2',
+ 'רבי יוחנן':'p:jochanan-4','ריש לקיש':'p:simon-b-lakisch','רב':'p:abba-rab','שמואל':'p:samuel-2','רבי':'p:jehuda-ha-nassi','רבא':'p:raba','אביי':'p:abbaje','רב יהודה':'p:jehuda-bar-ezechiel','רב הונא':'p:huna','רב חסדא':'p:chisda','רב יוסף':'p:josef-2','רב אשי':'p:aschi','הלל':'p:hillel','שמאי':'p:samai','רבן גמליאל':'p:gamliel-ii'}
+nach={n.id:n for n in nodes}
+for h,i in GEMEINT.items():
+    if i not in nach: print('GEMEINT fehlt:',h,i); continue
+    nach[i].g=getattr(nach[i],'g',[])+[h]
 def roh(n):
     o={}
+    if hasattr(n,'g'): o['g']=n.g
+    if n.r is not None: # weitere hebräische Schreibungen des Gelehrten (Sefaria), damit der Name im Text gefunden wird
+        have={hkey(h) for h in n.he[:4]}; x=[]
+        for h in [D['rabbis'][n.r][1]]+D['rabbis'][n.r][4]:
+            h=re.sub(r'\s*\(.*?\)','',unicodedata.normalize('NFD',h)); h=re.sub('[\u0591-\u05c7]','',h).strip()
+            if ('בנ' in hkey(h).split())!=('|' in key(n.n)): continue # Kurzform ohne Vatersnamen: mehrdeutig
+            if h and hkey(h) not in have: have.add(hkey(h)); x.append(h)
+        if x: o['s']=x[:6]
     for f in 'ehkwt': 
         if getattr(n,f): o[f]=getattr(n,f)
     if n.h: o['h']=[[v,k,HD[v]['heads'][k][0]] for v,k in n.h]

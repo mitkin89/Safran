@@ -18,7 +18,7 @@ test('Judaica: geschützte Artikel nur mit Verfasser und Datum, nie mit Text', (
   let n = 0;
   for (const h of d.html) for (const m of h.matchAll(/<div class="dl ejg">(.*?)<\/div>/g)) {
     n++; const x = /\(gest\. (\d{4})\).*1\.1\.(\d{4})$/.exec(ohne(m[1]));
-    assert.ok(x, m[1]); assert.ok(+x[1] >= 1956); assert.equal(+x[2], +x[1] + 71); assert.ok(m[1].length < 500);
+    assert.ok(x, m[1]); assert.ok(+x[1] > 1956); assert.equal(+x[2], +x[1] + 71); assert.ok(m[1].length < 500);
   }
   assert.ok(n > 4000);
   // Unterzeichnete Texte stammen von Verfassern, die spätestens 1956 gestorben sind

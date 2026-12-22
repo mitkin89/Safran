@@ -2,7 +2,7 @@
 """Artikel sauber schneiden: Beginn = fett gesetztes Stichwort in Versalien am Absatzanfang.
 Innerhalb eines Artikels enden Abschnitte an den Kürzelzeilen (mehrere Verfasser möglich).
 -> lex/artikel.json: [{b,s,kopf,rest:[ {txt,kz,abt,autor,tod,st} … ]}]"""
-import re,csv,json,collections,os,datetime
+import re,csv,json,collections,os
 os.chdir(os.environ.get('JUDAICA','/home/claude/work/judaica')); os.makedirs('lex',exist_ok=True)
 TK=r"(?:[A-ZÄÖÜ](?:[-–—][a-z]{1,3}|[a-zäöüß]{0,3})\.?|[a-z]\.|v\.)"
 AB=TK+r"(?:\s?[-–—]?\s?"+TK+")*"
@@ -39,8 +39,7 @@ def status(names):
     J=[r[4].strip() if r else '' for r in rs]
     st=[(r[6] if r else '') for r in rs]
     if any('gesch' in s for s in st): return ('g',max([j for j in J if j.isdigit()] or ['']))
-    # 1956 Gestorbene sind erst ab dem 1.1.2027 frei: ein Bau davor zeigt nur Verfasser und Datum
-    if all('frei' in s for s in st) and '1956' in J and datetime.date.today()<datetime.date(2027,1,1): return ('g','1956')
+    # Stichtag 1.1.2027: frei ist, wer spätestens 1956 gestorben ist
     if all('frei' in s for s in st): return ('f',max(j for j in J if j) if any(J) else '')
     return ('u','')
 def echt(v,s,mk):

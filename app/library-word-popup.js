@@ -299,6 +299,8 @@ window.LibraryWordPopup = (() => {
     wpop.innerHTML = `<div class="wtop"><span class="wword" dir="rtl">${esc(w.textContent)}</span><button class="wx" title="${esc(I18N.t('Schließen'))}">✕</button></div>${status ? `<p class="bavliStatus">${esc(I18N.t(status))}</p>` : ''}${body}${allNotes.map(n => `<p>${esc(n)}</p>`).join('')}${choices.map((a, i) => `<button class="wdict" data-q="${esc(a.lemma)}">${esc(I18N.t('Im Wörterbuch nachschlagen'))}${choices.length > 1 ? ': ' + esc(a.lemma) + ' (' + esc(I18N.t(a.lang === 'A' ? 'Aramäisch' : 'Hebräisch')) + ')' : ''}</button> <button class="wforms bvforms" data-i="${i}">${esc(I18N.t('Belegte Formen'))}${choices.length > 1 ? ': ' + esc(a.lemma) + ' (' + esc(I18N.t(a.lang === 'A' ? 'Aramäisch' : 'Hebräisch')) + ')' : ''}</button>`).join('')}${refs.length ? `<details><summary>${esc(I18N.t('Grammatische Belege'))}</summary><ul>${refs.map(r => `<li>${esc(r)}</li>`).join('')}</ul></details>` : ''}<p class="muted">${esc(I18N.t('Eigene Morphologie · Berakhot 2a–10b'))}</p>`;
     const host = w.closest('dialog[open]') || document.body;
     host.appendChild(wpop);
+    { const pop = wpop, c = choices[0], code = a => (String(a.morph || '').slice(1).split('/')[B.mainIndex(a.morph || '')] || ''), verb = aa.every(a => /^V/.test(code(a))); // Talmud: Name oder Sache im gemeinsamen Register
+      if (c && !verb) window.LibraryRegister?.wordRow({ he: c.lemma, names: aa.some(a => /^Np/.test(code(a))) }, { before: () => { if (host !== document.body) host.close(); closeWpop(); }, max: 3 }).then(row => { if (row && wpop === pop) (pop.querySelector('.wseg:last-of-type') || pop.querySelector('.wtop')).after(row); }); }
     const r = w.getBoundingClientRect(), pw = wpop.offsetWidth, ph = wpop.offsetHeight;
     wpop.style.left = Math.max(8, Math.min(window.innerWidth - pw - 8, r.left + r.width / 2 - pw / 2)) + 'px';
     wpop.style.top = (r.bottom + ph + 6 < window.innerHeight - 8 ? r.bottom + 6 : Math.max(8, r.top - ph - 6)) + 'px';
@@ -599,6 +601,8 @@ window.LibraryWordPopup = (() => {
       markSyntax(context, context.roles.flatMap(role => role.group.filter(item => item.ref === context.ref)));
       place();
     });
+    // Artikel zu dieser Person, diesem Ort, dieser Sache nach dem gemeinsamen Register (Encyclopaedia Judaica, Hamburger, Krauss, Löw)
+    if (wInfo.lemma) window.LibraryRegister?.wordRow({ lemma: wInfo.lemma }, { before: closeWpop, max: 3 }).then(row => { if (!row || wpop !== pop || !w.isConnected) return; (pop.querySelector('.wsach') || pop.querySelector('.wseg:last-of-type') || pop.querySelector('.wtop')).after(row); place(); });
     // Sache: Kategorie (SDBH), bei Pflanzen Löw, Krauss' Fundstellen, Ort auf der Karte – Klick öffnet Liste, Steckbrief bzw. Karte
     if (wInfo.lemma && window.LibraryThings?.sachInfo) window.LibraryThings.sachInfo(wInfo.lemma).then(info => {
       if (!info || wpop !== pop || !w.isConnected) return;

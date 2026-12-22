@@ -30,10 +30,16 @@ window.LibraryWordCards = (() => {
       host.$('#fmHead').append(line);
     }
     if(!greek&&!verbal(mishnah))corpusCategories(head,token,/tosefta/i.test(String(mishnah?.corpus||''))?'Tosefta':'Mishnah'); // Sachkategorie, Löw, Krauss nur für Nomina (הִידְּסוּ „zertraten“ ist nicht הֲדַס „Myrte“)
-    {const mo=mishnah?.morph;if(!greek&&mo&&((typeof mo==='string'?/^H?Np/.test(mo):[].concat(mo.pos||[]).includes('Eigenname'))))corpusBacher(head,token);}
+    if(!greek&&properNoun(mishnah?.morph))corpusBacher(head,token);
     if(!greek&&!mishnah?.gloss&&!mishnah?.reading)corpusGloss(head,mishnah?.morph,token);
+    if(!greek&&!verbal(mishnah))registerRow({he:head,names:properNoun(mishnah?.morph)},token); // Orte, Dinge und Namen im gemeinsamen Register
     await corpora.attach({head,greek,only:true,academy:mishnah?.academy,jerusalem:mishnah?.jerusalem,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:mishnah.talmud||(mishnah.lexical?'all':mishnah.corpus||mishnah.academy?.corpus||(mishnah.jerusalem?'yerushalmi':'')||'Mishnah'),edition:mishnah.edition}:null)},()=>token===wcToken);
     if(token===wcToken)fmShowTab(tab);
+  }
+  const properNoun=mo=>!!mo&&(typeof mo==='string'?/^[HA]?Np/.test(mo):[].concat(mo.pos||[]).includes('Eigenname'));
+  // Artikel zum Wort nach dem gemeinsamen Register (library-register.js), unter dem Kopf der Wortkarte
+  function registerRow(q,token){
+    window.LibraryRegister?.wordRow(q).then(row=>{if(row&&token===wcToken&&!host.$('#fmHead .rgWord'))host.$('#fmHead').append(row);});
   }
   // Kurzbedeutung, wenn die Wortkarte ohne sie geöffnet wurde (z. B. aus dem Überblick): Safrans Mischna-Bedeutungen
   // (mishnah-meanings.js), sonst Levys erste Bedeutungsangabe (word-card-categories.js, dg)
@@ -382,6 +388,7 @@ window.LibraryWordCards = (() => {
     host.$('#fmHead .fmGloss')?.insertAdjacentHTML('afterend',fmHomonyms(D,lemma,mdl.members));
     const cur = info && info.m ? window.Forms.analyze(info.word, info.m, info.l) : null;
     host.$('#fmHead').insertAdjacentHTML('beforeend', `${lem ? `<span class="fmBtns"><button class="wdict" type="button" data-q="${host.esc(lem[0])}">Im Wörterbuch nachschlagen</button><button class="wsearch" type="button" data-q="${host.esc(lem[0])}" title="${host.esc(I18N.t('Öffnet die Suche mit diesem Wort in der ganzen Bibliothek'))}">${host.esc(I18N.t('In der Bibliothek suchen'))}</button></span>` : ''}<span class="fmCnt"${family ? '' : ` title="${host.esc(I18N.t('Strong-Nummer: Nummer des Eintrags in Strongs Konkordanz, die übliche Zählung hebräischer Wörter'))}"`}>${!family && wcPos(lemma) ? `<b class="fmPos">${host.esc(wcPos(lemma))}</b> · ` : ''}${host.esc(family ? I18N.t('{} Belege im Tanach · {} Lemmata', wcNum(mdl.total), wcNum(mdl.members.length)) : (window.Forms.topForms(mdl, 0).kinds > 1 ? I18N.t('{} Belege im Tanach · {} verschiedene Formen · Strong {}', wcNum(mdl.total), wcNum(window.Forms.topForms(mdl, 0).kinds), lemma) : I18N.t('{} Belege im Tanach · Strong {}', wcNum(mdl.total), lemma)))}</span>`);
+    if (!family) registerRow({ lemma }, token);
     if (!family && window.LibraryThings) window.LibraryThings.categoriesOf(lemma).then(cats => { // SDBH-Kategorie neben der Wortart
       const cnt = host.$('#fmHead .fmCnt'); if (token !== wcToken || !cats.length || !cnt || cnt.querySelector('.fmCat')) return;
       const html = cats.map(c => `<button type="button" class="fmCat" data-code="${host.esc(c.code)}" title="${host.esc(I18N.t('Alle Wörter dieser Kategorie im Tanach') + ' · SDBH: ' + c.en + ' · ' + I18N.t('{} von {} Belegen', wcNum(c.n), wcNum(c.total)))}">${host.esc(c.top)}${c.fine ? ' › ' + host.esc(c.fine) : ''}</button>`).join(' / ');

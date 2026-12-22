@@ -321,6 +321,14 @@ window.LibraryMishnahMorph=(()=>{
    const interlinear=germanInterlinearSection(word,esc,t);if(interlinear)(popup.querySelector('.mhm-badge')||popup.querySelector('.mhm-top'))?.insertAdjacentHTML('afterend',interlinear);
    const notes=window.LibraryMishnahAnnotations?.section(word,esc);if(notes)(popup.querySelector('.mhm-badge')||popup.querySelector('.mhm-top'))?.insertAdjacentHTML('afterend',notes);
    document.body.append(popup);position();
+   // Gemeinsames Register: Artikel zu diesem Gelehrten (voller Name aus den Nachbarwörtern), Ort oder Ding
+   if(window.LibraryRegister){
+    const own=popup,sage=!!popup.querySelector('[data-mhm-sage]'),a0=actions.find(a=>headLemma(a)),code=String(a0?.morph||a0?.code||''),names=sage||/(^|\/)[HA]?Np/.test(code)||/Eigenname/.test(String(a0?.description||''));
+    const verb=!names&&(/(^|\/)[HA]?V/.test(code)||/\bVerb\b/.test(String(a0?.description||'')));
+    const all=names?[...(word.closest('.txt')||document).querySelectorAll('.mhw')]:[],i=all.indexOf(word),from=Math.max(0,i-4),near=names?all.slice(from,i+6).map(x=>x.textContent):[];
+    const he=sage?String(record.word).normalize('NFD').replace(/[^\u05d0-\u05ea]/g,''):a0?headLemma(a0):'';
+    if(he&&!verb)window.LibraryRegister.wordRow({he,names,full:names?window.LibraryRegister.nameAt(near,i-from):''},{before:close,max:3}).then(row=>{if(row&&popup===own){(own.querySelector('.mhm-actions')||own.lastElementChild).before(row);position();}});
+   }
   }
   $('#rOut').addEventListener('click',e=>{const word=e.target.closest('.mhw');if(!word||e.detail>1||String(window.getSelection()||'').trim())return;show(word);});
   $('#rOut').addEventListener('keydown',e=>{const word=e.target.closest('.mhw');if(word&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(word);popup?.querySelector('button')?.focus();}});
