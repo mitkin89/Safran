@@ -30,8 +30,16 @@ test('nur die freigegebenen Übersetzungen und Kommentare; Judaica-Artikel mit u
 test('Oberfläche in Deutsch, Englisch und Hebräisch', () => {
   const s = fs.readFileSync(path.join(ROOT, 'site/lesen/lesen.js'), 'utf8'), T = new Function('return ' + /const TXT = (\{[\s\S]*?\n  \});/.exec(s)[1])();
   for (const [k, v] of Object.entries(T)) { assert.equal(v.length, 3, k); if (k !== 'bdb') assert.match(v[2], /[א-ת]/, k); }
-  for (const m of s.matchAll(/\bt\('(\w+)'/g)) assert.ok(T[m[1]], m[1]);
+  for (const m of s.matchAll(/\bt\('(\w+)'(?! \+)/g)) assert.ok(T[m[1]], m[1]);
 });
 test('passt in den kostenlosen Tarif von Cloudflare: unter 20.000 Dateien, keine über 25 MB', () => {
   let n = 0; (function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else { n++; assert.ok(fs.statSync(p).size < 25 * 1024 * 1024, p); } } })(OUT); assert.ok(n < 19000, String(n));
+});
+test('alte Fassungen: jedes Stück zeigt auf vorhandene hebräische Wörter, Grundformen und Bestimmungen; Texte vollständig', () => {
+  const XL = { L: read('xl-L.json'), T: read('xl-T.json'), P: read('xl-P.json') }, tab = { L: 'L', O: 'T', J: 'T', N: 'T', P: 'P' }, K = read('xk-de.json'), n = {};
+  for (const x of read('xk-he.json')) assert.equal(typeof x, 'string');
+  for (const [b, vs] of read('m.json').b) vs.forEach((k, i) => { const X = read(`x/${b}/${i + 1}.json`), C = read(`c/${b}/${i + 1}.json`).v; assert.equal(X.length, k);
+    X.forEach((v, j) => { for (const [f, segs] of Object.entries(v)) { n[f] = (n[f] || 0) + 1; for (const s of f === 'Q' ? segs.flatMap(x => x[1]) : segs) { for (const w of s[0]) assert.ok(w >= 1 && w <= C[j].length, `${b} ${i + 1}:${j + 1} ${f}`); assert.ok(s[1]); for (const t of s[3] || []) if (t[1] != null) { assert.ok(XL[tab[f]][t[1]]); assert.ok(t[2] in K); } } } }); });
+  for (const f of ['L', 'O', 'J', 'N', 'P', 'S', 'A']) assert.ok(n[f] > 5400, `${f} ${n[f]}`); assert.ok(n.Q > 2500);
+  for (const T of Object.values(XL)) for (const e of T) for (const id of e[2]) assert.ok(art(id), id);
 });
