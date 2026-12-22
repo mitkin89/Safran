@@ -46,6 +46,19 @@ aside input { width: 100%; margin-bottom: 8px; }
 
 /* Wörterbuch-Fußnoten (Hamburger): gleiche Einstellung wie bei den Haupttexten (Klick / alle anzeigen / aus) */
 #dictOut .dnote { font-size: .9em; line-height: 1.5; color: inherit; padding: 1px 8px; margin: 0 4px; background: color-mix(in srgb, var(--accent) 20%, transparent); border-inline-start: 3px solid var(--accent); border-radius: 4px; }
+/* Encyclopaedia Judaica (tools/judaica) */
+.dbody .dl.ejp { margin: 0 0 .55em; line-height: 1.55; }
+.dbody .ejs { letter-spacing: .12em; }
+.dbody .ejr { float: inline-end; clear: inline-end; max-width: 9em; margin: 2px 0 4px 10px; padding-inline-start: 7px; border-inline-start: 2px solid var(--line, #8886); font-size: .8em; line-height: 1.3; opacity: .75; }
+.dbody .dl.ejk { margin: .3em 0 .9em; font-size: .9em; opacity: .85; }
+.dbody .ejn { display: inline-block; padding: 0 6px; border-radius: 4px; background: color-mix(in srgb, #d08a00 22%, transparent); }
+.dbody .dl.ejg { padding: 6px 9px; margin: .4em 0; border-radius: 5px; background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.dbody .ejq { opacity: .6; }
+.dbody .ejb { margin: .7em 0; text-align: center; clear: both; }
+.dbody .ejb img { max-width: 100%; max-height: 70vh; border-radius: 3px; }
+.dbody .ejb figcaption { font-size: .85em; opacity: .8; margin-top: 3px; }
+.dbody .ejt { border-collapse: collapse; margin: .5em 0; font-size: .92em; }
+.dbody .ejt td { border: 1px solid var(--line, #8885); padding: 2px 6px; vertical-align: top; }
 #dictOut sup.dfn { color: var(--accent); font-weight: 700; }
 #dictOut[data-notes="click"] .dnote { display: none; }
 #dictOut[data-notes="click"] .dnote.open, #dictOut[data-notes="all"] .dnote { display: inline; }

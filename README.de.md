@@ -126,7 +126,7 @@ Die **Wörterbücher** funktionieren offline. Suche nach Stichwort oder im Artik
 - **Biblisches Hebräisch:** Brown–Driver–Briggs (BDB) und Gesenius.
 - **Rabbinisches Hebräisch und Aramäisch:** Jastrow und Levy, für Talmud und Midrasch.
 - **Altgriechisch:** Liddell & Scott und Pape, für die Septuaginta und andere griechische Texte.
-- **Jüdische Nachschlagewerke:** Samuel Krauss (griechische und lateinische Lehnwörter; Register der *Talmudischen Archäologie*) und Jacob Hamburgers *Real-Encyclopädie für Bibel und Talmud*.
+- **Jüdische Nachschlagewerke:** Samuel Krauss (griechische und lateinische Lehnwörter; Register der *Talmudischen Archäologie*), Jacob Hamburgers *Real-Encyclopädie für Bibel und Talmud* und die deutsche *Encyclopaedia Judaica* (1928–1934, Bd. 1–10, Aach–Lyra) mit Abbildungen; noch geschützte Artikel stehen mit Verfasser und dem Datum, ab dem sie frei sind.
 
 Abkürzungen werden beim Überfahren erklärt, zitierte Stellen öffnen sich im Lesefenster. Eigene Wörterbücher lassen sich im DSL-Format hinzufügen (dem Format von GoldenDict und ABBYY Lingvo).
 

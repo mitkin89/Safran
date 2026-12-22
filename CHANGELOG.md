@@ -1,5 +1,10 @@
 # Changelog
 
+### Unreleased
+
+- **New dictionary: Encyclopaedia Judaica (Berlin 1928–1934, vols. 1–10, Aach–Lyra)**, 15,193 headwords with 534 illustrations, linked citations and cross-references. Contributions by authors who died in 1956 or earlier are given in full, those with an unknown year of death in full with a note; for the rest only headword, author and the date they become free.
+- Word card: show Septuagint, Targumim and Qumran from a single aligned occurrence.
+
 ### New in 2.10.0
 
 - Add Abarbanel’s 2,628 questions and doubts on the Torah and the Prophets in German short and full versions, with Abarbanel’s own answer in one or two sentences for 2,596 of them; margin mark, dock tab and overview box. Translations and answers were produced with Claude and checked by sampling only.
