@@ -51,6 +51,7 @@ aside input { width: 100%; margin-bottom: 8px; }
 .rgRow .rgGo { font: inherit; padding: 1px 8px; border: 1px solid var(--line, #8886); border-radius: 10px; background: none; color: var(--accent); cursor: pointer; }
 .rgRow .rgGo:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 .rgWord { margin: 6px 0 2px; }
+.rgWord .rgLab { display: block; font-size: .85em; margin-bottom: 2px; }
 .rgWord .rgRow { margin: 0 0 4px; }
 /* Encyclopaedia Judaica (tools/judaica) */
 .dbody .dl.ejp { margin: 0 0 .55em; line-height: 1.55; }

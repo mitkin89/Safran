@@ -47,3 +47,14 @@ test('Register: bloßer Name führt zum gewöhnlich gemeinten Gelehrten, ohne fr
   assert.equal(m('רבי אליעזר'), 'p:elieser-ben-hyrkanos'); assert.equal(m('רב'), 'p:abba-rab'); assert.equal(m('רבי'), 'p:jehuda-ha-nassi'); assert.equal(m('רב יהודה'), 'p:jehuda-bar-ezechiel');
   assert.ok(!(ix.name.get(w.LibraryRegister.nameKey('רבי אלעזר')) || []).some(n => / ben /.test(n[1])));
 });
+test('Register: Dinge hängen am richtigen Bibelwort und an mehreren Wörtern', () => {
+  const he = k => [id(k)[3].l, ...(id(k)[3].m || [])].map(x => w.OSHB_LEMMAS[x][0].normalize('NFD').replace(/[^א-ת]/g, ''));
+  assert.ok(he('d:kleidung').includes('בגד') && he('d:kleidung').includes('שמלה'));
+  assert.ok(ix.l.get(id('d:altar')[3].l).some(n => n[0] === 'd:altar'));
+  for (const n of R) if (n[3].m) for (const l of n[3].m) assert.ok(w.OSHB_LEMMAS[l], n[0]);
+  assert.ok(!(ix.he.get('שמואל') || []).some(n => n[0][0] === 'd'));
+  assert.equal(w.RABBIS[id('p:samuel-b-nachman')[3].r][0], 'rabbi-shmuel-b-nahmani');
+});
+test('Register: Bachers Kapitel und Sefarias Zeitangabe widersprechen sich nie (Tannait/Amoräer)', () => {
+  for (const n of R) if (n[3].b != null && n[3].r != null) { const g = w.RABBIS[n[3].r][3], b = w.BACHER_RABBIS.p[n[3].b][1]; if (g && g !== 'TA') assert.equal(b === 'T', /^[TZ]/.test(g), n[0]); }
+});

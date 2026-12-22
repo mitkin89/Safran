@@ -39,7 +39,7 @@ window.LibraryWordCards = (() => {
   const properNoun=mo=>!!mo&&(typeof mo==='string'?/^[HA]?Np/.test(mo):[].concat(mo.pos||[]).includes('Eigenname'));
   // Artikel zum Wort nach dem gemeinsamen Register (library-register.js), unter dem Kopf der Wortkarte
   function registerRow(q,token){
-    window.LibraryRegister?.wordRow(q).then(row=>{if(row&&token===wcToken&&!host.$('#fmHead .rgWord'))host.$('#fmHead').append(row);});
+    window.LibraryRegister?.wordRow({...q,label:'Im Lexikon'}).then(row=>{if(row&&token===wcToken&&!host.$('#fmHead .rgWord'))host.$('#fmHead').append(row);});
   }
   // Kurzbedeutung, wenn die Wortkarte ohne sie geöffnet wurde (z. B. aus dem Überblick): Safrans Mischna-Bedeutungen
   // (mishnah-meanings.js), sonst Levys erste Bedeutungsangabe (word-card-categories.js, dg)

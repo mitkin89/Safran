@@ -1106,7 +1106,7 @@ window.I18N_HE = {
 "Neuer Wörterbuch-Tab": "לשונית מילון חדשה",
 "Noch keine Wörterbücher.": "עדיין אין מילונים.",
 "gest.": "נפ׳",
-"{} in der Encyclopaedia Judaica: alle Artikel": "{} ב־Encyclopaedia Judaica: כל הערכים", "Alle Artikel der Encyclopaedia Judaica, die mit diesem Namen beginnen": "כל ערכי Encyclopaedia Judaica הפותחים בשם זה", "meist gemeint": "הכוונה בדרך כלל", "auch in": "גם ב־", "Register": "מפתח", "Sachkategorie": "קטגוריה", "Alle Dinge dieser Kategorie": "כל הדברים בקטגוריה זו", "Auf der Karte zeigen": "להציג במפה", "Person": "אישיות", "Ort": "מקום", 
+"{} in der Encyclopaedia Judaica: alle Artikel": "{} ב־Encyclopaedia Judaica: כל הערכים", "Alle Artikel der Encyclopaedia Judaica, die mit diesem Namen beginnen": "כל ערכי Encyclopaedia Judaica הפותחים בשם זה", "meist gemeint": "הכוונה בדרך כלל", "Im Lexikon": "באנציקלופדיות", "auch in": "גם ב־", "Register": "מפתח", "Sachkategorie": "קטגוריה", "Alle Dinge dieser Kategorie": "כל הדברים בקטגוריה זו", "Auf der Karte zeigen": "להציג במפה", "Person": "אישיות", "Ort": "מקום", 
 "Text noch geschützt": "הטקסט עדיין מוגן בזכויות יוצרים",
 "frei ab": "חופשי החל מ־",
 "Todesjahr nicht ermittelt: Schutzfrist ungeklärt": "שנת הפטירה לא אותרה: מצב זכויות היוצרים אינו ברור",

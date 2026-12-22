@@ -18,7 +18,7 @@ VAR={}
 for z in '''jochanan yochanan johanan|josua yehoshua jehoschua josue joschua jehoshua|jehuda yehudah yehuda juda|simon shimon simeon schimon schimeon|eleasar elazar elasar eleazar|elieser eliezer|jose yose josse jossi josi yosi yossi yosei|isaak yitzchak yitzhak jizchak isak|ismael yishmael jischmael|jakob yaakov jacob yaakob|nathan natan|josef yosef joseph|samuel shmuel|akiba akiva akiwa|chija chiyya hiyya chiya|sera zeira seera zera zeera|mose moshe moses|salomo shlomo|elijahu eliyahu elia elija elias|chiskija chizkiyah hiskia hiskija|levi levy lewi|tarfon tarphon|mattitja matya mattja|jesaja jeschajahu jeschaja|jeremia yirmeyah jirmeja|sacharja secharja zechariah zacharias|nehemia nechemja nechemiah nehemja|chananja hananja chananyah chananiah|jannai yannai janai|jona yonah jonas|bileam balaam|pinchas pinehas pinhas|hosea hoschea|tobia tobija|obadja abdias|aaron ahron aharon|benjamin binyamin|menachem menahem|ascher asser|rebekka rebecca ribka|rahel rachel|esra ezra|ezechiel jecheskel hesekiel|josia joschija josija|jojakim jehojakim|abbaje abbaja abaye abaji|jesaja jesaia|elijahu eliahu|elischa elisa|hiob jjob ijob|habakuk chabakkuk chabakuk|noach noah|henoch chanoch|schet seth|schem sem|chebron hebron|korach korah|nachum nahum|nachor nahor|simson schimschon|meir mair|schammai samai|issachar isaschar jissachar|beerscheba berseba beerseba|ajjalon ajalon|jafet japheth jefet jephet|ischai isai|rechabeam rehabeam|jehojachin jojachin|jehoachas joahas|jehoasch joas|nathan natan|maimonides rambam|schemaja semaja|abtalion abtaljon|schimi simi|askalon aschkelon ascalon|aschdod asdod|dotan dothan|hananel chananel|jochebed jokhebed|mirjam miriam|goliat goliath|abigdor avigdor|josafat jehoschafat josaphat'''.split('|'):
     w=z.split(); 
     for x in w: VAR[x]=w[0]
-TIT={'rabbi','r','rab','rav','rabban','raw','rabbenu','rabb'}; BEN={'ben','bar','b','ibn','sohn','bat','be'}; WEG={'des','der','the','of','aus','von','d'}
+TIT={'rabbi','rebbi','ribbi','r','rab','rav','rabban','raw','rabbenu','rabb'}; BEN={'ben','bar','b','ibn','sohn','bat','be'}; WEG={'des','der','the','of','aus','von','d'}
 def flach(s):
     s=s.replace('ß','ss'); s=unicodedata.normalize('NFD',s); return ''.join(c for c in s if not unicodedata.combining(c)).lower()
 def laut(w):
@@ -170,12 +170,12 @@ bhe=collections.defaultdict(list)
 for h,i in D['bacher']['he']: bhe[i].append(h)
 for i,(name,_,refs) in enumerate(D['bacher']['p']):
     if name.startswith('Von '): continue
-    k=key(name); c=[n for n in idx.get(('p',k),()) if n.s in 'sw' or (n.s=='p' and '|' in k)]
+    k=key(name); vat='|' in k; c=[n for n in idx.get(('p',k),()) if vat==('|' in key(n.n)) and n.s in 'sw' or (n.s=='p' and '|' in k)]
     if len(c)!=1 and bhe[i]:
         hk={hkey(h) for h in bhe[i]}; c2=[n for n in (c or nodes) if n.a=='p' and n.s in 'sw' and any(hkey(x) in hk for x in n.he)]; c=c2 if len(c2)==1 else (c if len(c)==1 else [])
     if len(c)>1: c=[]
     if c and c[0].b is None: n=c[0]; st['Bacher zugeordnet']+=1
-    elif idx.get(('p',k)): st['Bacher mehrdeutig']+=1; continue
+    elif [n for n in idx.get(('p',k),()) if vat==('|' in key(n.n))]: st['Bacher mehrdeutig']+=1; continue
     else: n=neu('p',name,bhe[i],'s',f'ba:{name}'); eintragen(n,name); st['Bacher neu']+=1
     n.b=i
     for h in bhe[i]:
@@ -199,15 +199,34 @@ for n in nodes:
 FEST={'Akiba':'rabbi-akiva','Abba (Rab)':'rav','Gamliel I.':'rabban-gamliel-hazaken-(i)','Gamliel II':'rabban-gamliel','Abbaje':'abaye','Jochanan':'rabbi-yochanan-b-napacha','Chanina bar Chama':'rabbi-chanina-b-chama','Abahu':'rabbi-abahu',
  'Ismael':'rabbi-yishmael-b-elisha','Huna':'rav-huna','Jannai':'rabbi-yannai','Josef':'rav-yosef-b-chiyya','Ben Asai':'shimon-b-azzai','Ben Soma':'shimon-b-zoma','Chananja (Chanina), Brudersohn des R. Josua':'hananyah','Jeremia':'rabbi-yirmeyah',
  'Elischa ben Abuja':'elisha-ben-abuya','Eleasar Be-R. Simeon':'rabbi-elazar-b-shimon','Ammi':'rabbi-ammi','Chananja (Chanina) ben Chachinai':'rabbi-hananyah-b-hakhinai','Josse bar Chanina':'rabbi-yose-b-chanina','Chanina (Chananja) ben Teradion':'rabbi-hananyah-b-teradyon',
- 'Eleasar ha-Modai':'rabbi-elazar-hamodai','Jakob ben Kirschai (Kurschai)':'rabbi-yaakov-b-qorshai','Bar Kappara':'bar-kappara','Elieser ben Hyrkanos':'rabbi-eliezer-b-hyrcanus','Jochanan ben Sakkai':'rabban-yochanan-b-zakkai','Josua ben Chananja':'rabbi-yehoshua-b-hananyah','Hillel':'hillel'}
+ 'Eleasar ha-Modai':'rabbi-elazar-hamodai','Jakob ben Kirschai (Kurschai)':'rabbi-yaakov-b-qorshai','Bar Kappara':'bar-kappara','Elieser ben Hyrkanos':'rabbi-eliezer-b-hyrcanus','Jochanan ben Sakkai':'rabban-yochanan-b-zakkai','Josua ben Chananja':'rabbi-yehoshua-b-hananyah','Hillel':'hillel',
+ 'Samuel b. Nachman':'rabbi-shmuel-b-nahmani','Nachum aus Gimzô':'nahum-of-gamzo','Pinchas b. Chama':'rabbi-pinehas-b-hama','Jochanan ha-Sandelar':'rabbi-yohanan-hasandlar','Chalaftha aus Kefar Chananja':'rabbi-halafta-of-kefar-hanania','Reuben b. Aristobulos':'rabbi-reuven-b-itztrobeli',
+ 'Simon aus Schikmona':'rabbi-shimon-hashiqmoni','Nachman b. Isak':'rav-nahman-b-yitzhak','Mathna':'rav-matenah','Simon ben Gamliel I':'rabban-shimon-b-gamliel','Nachman':'rav-nachman-b-yaakov','Eliezer, der Sohn Jose\'s des Galiläers':'rabbi-eliezer-b-r-yose-hagelili','Samuel b. Jizchak':'rabbi-shmuel-b-yitzhak','Simon b. Absalom':'rabbi-shimon-b-avshalom','Hoschaja':'rav-hoshaya'}
 rid={r[0]:i for i,r in enumerate(D['rabbis'])}
 for h,z in FEST.items():
-    c=[n for n in nodes if n.a=='p' and n.e and n.n==h and n.s!='w' and not (h in('Jeremia','Josef','Ismael') and n.s!='s')]
+    c=[n for n in nodes if n.a=='p' and (n.e or n.b is not None or n.h) and n.n==h and n.s!='w' and not (h in('Jeremia','Josef','Ismael') and n.s!='s')]
     if not c or z not in rid: print('FEST ohne Treffer:',h,z,len(c)); continue
-    b=max(c,key=lambda n:JL[n.e[0]])
+    b=max(c,key=lambda n:JL[n.e[0]] if n.e else 0)
     for n in nodes:
         if n.r==rid[z]: n.r=None
     b.r=rid[z]
+# zweiter Durchgang: hebräischer Name bei Sefaria Wort für Wort gegen das Konsonantengerüst des deutschen Namens (שמואל בר נחמני = Samuel b. Nachmani)
+def gk(k): return tuple('|' if t=='|' else geruest_de(t) for t in k.split())
+def gh(h): return tuple('|' if t=='בנ' else geruest_he(t) for t in hkey(h).split())
+ANDERE={'Akiba ben Dossa','Chanan bar Josef','Chanan (Chanin) bar Pinchas','Ismael Be-R. Jona','Josef, Sohn des R. Schemaja','Chama bar Busi'} # durchgesehen: gleiches Gerüst, anderer Name
+GR=[]; vergeben={n.r for n in nodes if n.r is not None}; hier=collections.defaultdict(set); dort=collections.defaultdict(list)
+for i,r in enumerate(D['rabbis']):
+    if i in vergeben: continue
+    for h in [r[1]]+r[4]:
+        h=re.sub(r'\(.*?\)','',h or ''); h=re.sub(r'(^| )דמן |(^| )איש ',' ',re.sub('[\u0591-\u05c7]','',unicodedata.normalize('NFD',h)))
+        if h.strip(): hier[gh(h)].add(i)
+for n in nodes:
+    if n.a=='p' and n.s in 'sw' and n.r is None and n.n not in ANDERE: dort[gk(key(n.n))].append(n)
+for g,l in dort.items():
+    c=hier.get(g,set())
+    if len(l)==1 and len(c)==1 and len(g)>1 and sum(len(x) for x in g if x!='|')>3:
+        i=next(iter(c)); t=titel(D['rabbis'][i][1]); u=next((titel(h) for h in l[0].he if titel(h)),'')
+        if not(t and u and t!=u): l[0].r=i; st['Sefaria über Gerüst']+=1; GR.append(f"{l[0].n}={D['rabbis'][i][0]}")
 dop=collections.defaultdict(list)
 for n in nodes:
     if n.r is not None: dop[n.r].append(n)
@@ -289,6 +308,26 @@ for n in nodes:
         # sonst: das Wort gibt es nur einmal, und der Artikel heißt wie seine Umschrift (Keduscha) oder der Titel nennt genau dieses eine Wort
         if not g and len(al)==1 and no and h==n.he[0] and not umschrift(n.n,h) and n.h and len(n.he)<=2: g=no
         if g: n.l=min(g,key=lambda k:(len(k),k)); break
+# von Hand: hebräische Wörter zu einem Ding (woerter.tsv); „=“ dahinter: vieldeutig, nur das Bibelwort, dessen Bedeutung das Ding nennt
+# gleich geschriebene Bibelwörter anderer Bedeutung (Ding, deutsche Bedeutung), nach Durchsicht ausgeschlossen
+FALSCH={(a,b) for a,l in {'Bart':'Alter','Bad und Badewesen':'Hoffnung','Bund':'Lauge','Gebet':'Fadheit','Gemeinde':'Menstruation|Zeugnis|Zeugnisse|Haufen','Gleichnis':'Herrschaft','Homer':'Wein|Erdharz|Mörtel|Haufen|mit Asphalt überziehen','Jubeljahr':'Bach','Kaddisch':'heilig','Karet':'abschneiden','Kleidung':'Treulosigkeit','Aas':'Torheit','Gerste':'Orkan|Haar',
+ 'Getränke':'Mundschenk','Gnade':'geschmäht werden|Schande','Kessel':'Frühregen|Dorn','Körper':'verschließen','Krankheit':'Schmuck|Loch','Läufer':'Stück','Oel':'Fett','Riesen':'Halskette','Sabbath':'Aufhören|Sitz','Sauerteig':'Rest|Fleisch','Schiff':'Trauer','Schriften':'Seite','Sklave':'Arbeit','Strauß':'Gier','Straßen':'Schenkel','Wiesel':'Lebensdauer','Wüsten':'Mund',
+ 'Lohn':'berauschendes Getränk','Blitz':'blitzen','Brandopfer':'Unrecht|Blatt|Anlass|Aufstieg','Erstgeburt':'Frühfeige','Arzneimittel':'Gewürz','Recht':'Richter','Beweis':'Reaja','Elul':'nichtig','Rebhuhn':'Kore','Wiesel':'Lebensdauer|Hulda','Zins':'Rabbit','Weihrauch':'Lebona','Getränke':'Mundschenk|Bewässerung'}.items() for b in l.split('|')}
+WT=collections.defaultdict(list); WG=collections.defaultdict(list); zeigt=[]
+for l in open(f'{HERE}/woerter.tsv',encoding='utf-8'):
+    if l.startswith('#') or '\t' not in l: continue
+    a,b=l.rstrip('\n').split('\t'); WT[a]+=[x for x in b.split('|') if x and not x.endswith('=')]; WG[a]+=[x[:-1] for x in b.split('|') if x.endswith('=')]
+da=set()
+for n in nodes:
+    if n.a!='d' or n.n not in WT: continue
+    da.add(n.n); n.c=WT[n.n]; n.m=[]
+    for h in n.c:
+        al=[k for k in alle.get(cons(h),()) if (n.n,D['lemmas'][k][2]) not in FALSCH]; no=[k for k in al if nomen(k)] or [k for k in al if (D['pos'].get(k) or ['N'])[0] in('N','Np')] # Eigennamen (Dagon, Purim) nur, wenn es kein Gattungswort gibt
+        n.m+=[k for k in no if k!=n.l and k not in n.m]
+    for h in WG[n.n]: n.m+=[k for k in alle.get(cons(h),()) if nomen(k) and k!=n.l and k not in n.m and any(stamm(g.strip())==stamm(n.n) for g in re.split('[,;/]',D['lemmas'][k][2] or ''))]
+    if n.l is None and n.m: n.l=n.m.pop(0)
+    zeigt.append(f"{n.n}: "+', '.join(f"{D['lemmas'][k][0]} {D['lemmas'][k][2]}" for k in ([n.l] if n.l else [])+n.m))
+if '--woerter' in sys.argv: print(' | '.join(GR)); print('ohne Eintrag:',sorted(k for k,v in WT.items() if v and k not in da)); print(' | '.join(zeigt)); sys.argv.remove('--woerter')
 # ---------- Kennungen ----------
 KF=f'{HERE}/kennungen.tsv'; alt={}
 if os.path.exists(KF):
@@ -315,6 +354,9 @@ for h,i in GEMEINT.items():
 def roh(n):
     o={}
     if hasattr(n,'g'): o['g']=n.g
+    if n.a=='p' and n.s in 'sw': o['z']=1 # Gelehrter der Mischna- und Talmudzeit
+    if getattr(n,'c',None): o['c']=n.c
+    if getattr(n,'m',None): o['m']=n.m
     if n.r is not None: # weitere hebräische Schreibungen des Gelehrten (Sefaria), damit der Name im Text gefunden wird
         have={hkey(h) for h in n.he[:4]}; x=[]
         for h in [D['rabbis'][n.r][1]]+D['rabbis'][n.r][4]:
