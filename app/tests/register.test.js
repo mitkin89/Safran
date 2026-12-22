@@ -1,0 +1,38 @@
+'use strict';
+const test = require('node:test'), assert = require('node:assert'), fs = require('fs'), path = require('path'), vm = require('vm'), zlib = require('zlib');
+const app = path.join(__dirname, '..'), w = {}; w.window = w; vm.createContext(w);
+for (const f of ['register-data.js', 'oshb-lemmas.js', 'bacher-rabbis-data.js', 'rabbis-data.js', 'map/places.js', 'library-register.js']) vm.runInContext(fs.readFileSync(path.join(app, f), 'utf8'), w);
+const R = w.REGISTER, dic = {}, d = id => dic[id] ||= JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(app, 'bundled/dict', id + '.json.gz'))));
+const ix = w.LibraryRegister.index(R), id = k => ix.id.get(k);
+
+test('Register: Kennungen eindeutig und dauerhaft vergeben', () => {
+  assert.equal(new Set(R.map(n => n[0])).size, R.length);
+  const fest = new Set(fs.readFileSync(path.join(app, 'tools/register/kennungen.tsv'), 'utf8').trim().split('\n').map(l => l.split('\t')[0]));
+  for (const n of R) { assert.match(n[0], /^[pod]:[a-z0-9-]+$/); assert.ok(fest.has(n[0]), n[0]); }
+});
+test('Register: jeder Verweis trifft das genannte Stichwort', () => {
+  const HB = { 1: '400f4b85d271', 2: '81da38b78f57', 3: 'f8c81259efeb' };
+  for (const n of R) {
+    const o = n[3];
+    if (o.e) assert.equal(d('0a08d56b8c91').heads[o.e[0]][0], n[1]);
+    for (const [v, k, h] of o.h || []) assert.equal(d(HB[v]).heads[k][0], h);
+    for (const [k, h] of o.k || []) assert.equal(d('a165571fb5cb').heads[k][0], h);
+    for (const [k, h] of o.w || []) assert.equal(d('1642ad43f5b7').heads[k][0], h);
+    if (o.b != null) assert.ok(w.BACHER_RABBIS.p[o.b]); if (o.r != null) assert.ok(w.RABBIS[o.r]);
+    if (o.l != null) assert.ok(w.OSHB_LEMMAS[o.l]); if (o.p != null) assert.ok(w.BMAP.places[o.p]);
+  }
+});
+test('Register: ein Artikel, ein Bacher-Kapitel, ein Gelehrter gehört nur zu einem Eintrag', () => {
+  const seen = new Set();
+  for (const n of R) for (const k of [...(n[3].e || []).map(x => 'e' + x), ...(n[3].h || []).map(x => 'h' + x[0] + ':' + x[1]), n[3].b != null && 'b' + n[3].b, n[3].r != null && 'r' + n[3].r].filter(Boolean)) { assert.ok(!seen.has(k), n[0] + ' ' + k); seen.add(k); }
+});
+test('Register: bekannte Zuordnungen', () => {
+  const rab = k => w.RABBIS[id(k)[3].r][0];
+  assert.equal(rab('p:akiba'), 'rabbi-akiva'); assert.equal(rab('p:abba-rab'), 'rav'); assert.equal(rab('p:gamliel-ii'), 'rabban-gamliel');
+  assert.equal(w.BMAP.places[id('o:hebron')[3].p][0], 'Hebron');
+  assert.equal(w.OSHB_LEMMAS[id('p:mirjam')[3].l][0].replace(/[^א-ת]/g, ''), 'מרים');
+  // der Prophet Samuel und der Amoräer Samuel bleiben getrennt
+  const s = R.filter(n => n[1] === 'Samuel'); assert.ok(s.length >= 2); assert.ok(!s.some(n => (n[3].h || []).length > 1));
+  // kein christlicher Bezug
+  assert.ok(!R.some(n => /^(Jesus|Johannes der|Apostel|Christentum)/.test(n[1])));
+});

@@ -93,7 +93,7 @@ window.LibraryWordCards = (() => {
   window.__rbGenLabel = rbGenLabel;
   async function corpusBacher(head,token){
     const fold=s=>String(s||'').normalize('NFD').replace(/[^א-ת ]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]).replace(/[אה](?= |$)/g,'א').replace(/ בר /g,' בן ').trim(); // עקיבה = עקיבא
-    const [B,S]=await Promise.all([lazyScript('bacher-rabbis-data.js',()=>window.BACHER_RABBIS).catch(()=>null),lazyScript('rabbis-data.js',()=>window.RABBIS).catch(()=>null)]);
+    const RG=window.LibraryRegister;const [B,S]=await Promise.all([lazyScript('bacher-rabbis-data.js',()=>window.BACHER_RABBIS).catch(()=>null),lazyScript('rabbis-data.js',()=>window.RABBIS).catch(()=>null),RG?.load().catch(()=>null)]);
     const h=fold(head),head_=host.$('#fmHead');if((!B&&!S)||!h||h.includes(' ')||token!==wcToken||!head_||head_.querySelector('.fmBacher'))return;
     const TITLE=/^(רבי|רבן|רב|מר|אבא)$/,words=he=>fold(he).split(' ').filter(w=>w&&!TITLE.test(w)),key=he=>{const f=String(he||'').normalize('NFD').replace(/[^\u05d0-\u05ea ]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]).replace(/ בר /g,' בן ').trim(),ws=f.split(/\s+/).filter(w=>w&&!TITLE.test(w));return ws.join(' ')||f;}; // genau (רבה ≠ רבא); „רב“ allein bleibt „רב“
     // Personen: Sefaria-Einträge (über alle hebräischen Namen) und Bachers Kapitel, über den Namen zusammengeführt
@@ -109,6 +109,9 @@ window.LibraryWordCards = (() => {
     people.sort((a,b)=>(b.first-a.first)||a.sort-b.sort||(b.only-a.only));
     const own=people.filter(p=>p.first),sons=people.filter(p=>!p.first); // „Josua“ selbst – „… b. Josua“ (Vatersname)
     const bacherBtns=p=>p.bacher==null?'':B.p[p.bacher][2].slice(0,1).map(([ref,lab])=>` <button type="button" class="fmCat fmCatBook" data-sref="${e(ref)}" title="${e(t('Bachers Kapitel über den Gelehrten'))}">${e(lab)}</button>`).join('');
+    // Artikel über denselben Gelehrten nach dem gemeinsamen Register (Encyclopaedia Judaica, Hamburger)
+    const regOf=p=>(p.bacher!=null&&RG?.byBacher(p.bacher))||(p.sef!=null&&RG?.byRabbi(p.sef))||null,regLinks=n=>RG.links(n).filter(l=>/^(Encyclopaedia|Hamburger)/.test(l.label));
+    const regBtns=p=>{const n=regOf(p);return n?regLinks(n).map((l,j)=>` <button type="button" class="fmCat fmCatReg" data-rg="${e(n[0])}" data-j="${j}" title="${e(l.title)}">${e(l.label)}</button>`).join(''):'';};
     // Sefaria-Person → Bachers Kapitel (über die hebräischen Namen): deutscher Name nach Bacher, Klick öffnet das Kapitel
     let bIx=null;const bOf=i=>{if(!B)return null;if(!bIx){bIx=new Map();for(const [he,j] of B.he)if(!bIx.has(key(he)))bIx.set(key(he),j);}const r=S[i];for(const n of [r[1],...r[4]]){const j=bIx.get(key(n));if(j!=null)return j;}return null;};
     const nm=i=>{const r=S[i],j=bOf(i),g=r[3]?` <small class="muted">${e(r[3])}</small>`:'';
@@ -118,12 +121,13 @@ window.LibraryWordCards = (() => {
     const tree=p=>{const r=S[p.sef],row=(k,v)=>`<div class="psFRow"><span class="psFKey muted">${e(t(k))}</span><div class="psFVal">${v}</div></div>`,list=xs=>xs.map(nm).join('<span class="psSep">·</span>');
       const fam={};for(const [rel,j] of r[7])(fam[rel]||=[]).push(j);
       return `<div class="psFam rbFam">`+(r[5].length?row('Lehrer',list(r[5])):'')+Object.entries(fam).map(([k,v])=>row(REL[k]||k,list(v))).join('')+(r[6].length?row('Schüler',list(r[6].slice(0,12))+(r[6].length>12?` <small class="muted">${e(t('+{} weitere',r[6].length-12))}</small>`:'')):'')+`</div>`;};
-    const item=p=>{const g=rbGenLabel(p.gen);const top=`<span class="rbName">${e(p.name)}</span>${g?` <small class="muted">· ${e(g)}</small>`:''}${bacherBtns(p)}`;
+    const item=p=>{const g=rbGenLabel(p.gen);const top=`<span class="rbName">${e(p.name)}</span>${g?` <small class="muted">· ${e(g)}</small>`:''}${bacherBtns(p)}${regBtns(p)}`;
       return p.rel?`<details class="rbItem" open><summary>${top} <small class="muted">· ${e(t('Lehrer und Schüler'))}</small></summary>${tree(p)}</details>`:`<div class="rbItem">${top}</div>`;};
     const shown=own.slice(0,8),rest=own.length-shown.length;
     const sonsHtml=sons.length?`<div class="rbItem muted">${e(t('als Vatersname'))}: ${sons.slice(0,6).map(p=>e(p.name)+bacherBtns(p)).join('<span class="psSep">·</span>')}${sons.length>6?' '+e(t('+{} weitere',sons.length-6)):''}</div>`:'';
     head_.insertAdjacentHTML('beforeend',`<div class="fmBacher rbList"><div class="fmCatSrc" title="${e(t('Generation nach Sefarias Personendaten, sonst nach Bachers Band und Kapitel; Lehrer, Schüler und Familie nach Sefaria'))}">${e(t(own.length>1?'Gelehrte dieses Namens, nach der Zeit':'Der Gelehrte'))}:</div>${shown.map(item).join('')}${rest?`<div class="muted">${e(t('+{} weitere',rest))}</div>`:''}${sonsHtml}</div>`);
-    for(const b of head_.querySelectorAll('.fmBacher .fmCat, .fmBacher .rbLink'))b.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();host.jumpTo(b.dataset.sref);});
+    for(const b of head_.querySelectorAll('.fmBacher .fmCatReg'))b.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();regLinks(RG.byId(b.dataset.rg))[+b.dataset.j]?.run();});
+    for(const b of head_.querySelectorAll('.fmBacher .fmCat:not(.fmCatReg), .fmBacher .rbLink'))b.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();host.jumpTo(b.dataset.sref);});
   }
   // Wie die deutschen Übersetzer das Wort meist wiedergeben (lemma-de.js, nur wo die maschinelle Kurzbedeutung dort kaum vorkommt)
   const usualDe = lemma => { const x = I18N.lang === 'de' && window.LEMMA_DE && window.LEMMA_DE[lemma]; return x ? `<span class="fmUsual muted" title="${host.esc(`Häufigste Wiedergabe bei Zunz, Philippson und Breuer: ${x[1]} von ${x[2]} Belegen. Die Kurzbedeutung davor ist maschinell aus dem englischen Lexikon (BDB) übersetzt.`)}">· meist übersetzt: ${host.esc(x[0])}</span>` : ''; };

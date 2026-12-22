@@ -46,6 +46,10 @@ aside input { width: 100%; margin-bottom: 8px; }
 
 /* Wörterbuch-Fußnoten (Hamburger): gleiche Einstellung wie bei den Haupttexten (Klick / alle anzeigen / aus) */
 #dictOut .dnote { font-size: .9em; line-height: 1.5; color: inherit; padding: 1px 8px; margin: 0 4px; background: color-mix(in srgb, var(--accent) 20%, transparent); border-inline-start: 3px solid var(--accent); border-radius: 4px; }
+/* Gemeinsames Register: unter dem Stichwort, wo dieselbe Person/Sache sonst vorkommt */
+.rgRow { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px; margin: 0 0 6px; font-size: .88em; }
+.rgRow .rgGo { font: inherit; padding: 1px 8px; border: 1px solid var(--line, #8886); border-radius: 10px; background: none; color: var(--accent); cursor: pointer; }
+.rgRow .rgGo:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 /* Encyclopaedia Judaica (tools/judaica) */
 .dbody .dl.ejp { margin: 0 0 .55em; line-height: 1.55; }
 .dbody .ejs { letter-spacing: .12em; }

@@ -1106,6 +1106,7 @@ window.I18N_HE = {
 "Neuer Wörterbuch-Tab": "לשונית מילון חדשה",
 "Noch keine Wörterbücher.": "עדיין אין מילונים.",
 "gest.": "נפ׳",
+"auch in": "גם ב־", "Register": "מפתח", "Sachkategorie": "קטגוריה", "Alle Dinge dieser Kategorie": "כל הדברים בקטגוריה זו", "Auf der Karte zeigen": "להציג במפה", "Person": "אישיות", "Ort": "מקום", 
 "Text noch geschützt": "הטקסט עדיין מוגן בזכויות יוצרים",
 "frei ab": "חופשי החל מ־",
 "Todesjahr nicht ermittelt: Schutzfrist ungeklärt": "שנת הפטירה לא אותרה: מצב זכויות היוצרים אינו ברור",

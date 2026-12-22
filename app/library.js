@@ -2956,6 +2956,10 @@
     beforeCard:q=>dictionaryCardsUI?.prepareOpen(q),
   });
   dictionaryCardsUI=window.LibraryDictionaryCards.create({$,esc,cards:wordCardsUI,submit:dictionaryUI.search,loadRoots:()=>loadPassageStats(),loadGreek:loadGM});
+  window.LibraryRegister?.init({ root: $('#dictOut'), esc, jumpTo, openDict, openForms: (...x) => wordCardsUI.openForms(...x), openThings: code => apThingsOpen(code),
+    showPlace: i => { // die Karte gehört zum Leser: aus dem Wörterbuch-Reiter erst dorthin wechseln, sonst verdeckt das angedockte Wörterbuch sie wieder
+      if (!mapUI.BM) return; if (document.documentElement.dataset.tab === 'dict') showTab('read');
+      setTimeout(() => { if ($('#mapPanel').hidden) mapUI.mapOpen(); requestAnimationFrame(() => requestAnimationFrame(() => mapUI.mapSelect(i, true))); }, 60); } });
   function dictLookup(q, only, fromHist, sedraId) { return dictionaryUI.lookup(q, only, fromHist, sedraId); }
   function renderDictList() { return dictionaryUI.renderList(); }
   function renderSaved() { return dictionaryUI.renderSaved(); }
@@ -4624,7 +4628,12 @@
     const he = String(p[5] || '').split(/[,;/]/)[0], key = apPlLem.get(apCons(he)), TH = window.LibraryThings;
     const de = ((key && TH ? TH.lemmaName(key, true, 'de')[1] : '') || p[0]).split(/[,;(]/)[0].trim(), acts = [];
     if (card && key) acts.push({ label: I18N.t('Wortkarte'), title: I18N.t('Wortkarte öffnen'), run: () => wordCardsUI.openForms(key, { lemma: key }, 'card') });
-    for (const src of ['Hamburger', 'Encyclopaedia']) { const d = de && linksUI.localDictFor(src); if (d) acts.push({ label: d.name.split(/[,(]/)[0].trim(), title: I18N.t('„{}“ in {}', de, d.name), run: () => openDict(de, { id: d.id, name: d.name }) }); }
+    const RG = window.LibraryRegister, rn = RG && RG.byPlace(i); if (RG && !rn) RG.load().catch(() => {});
+    for (const src of ['Hamburger', 'Encyclopaedia']) {
+      const own = rn && RG.links(rn).find(l => l.label.startsWith(src)); // eindeutig zugeordnet: genau diesen Artikel öffnen, sonst nach dem deutschen Namen
+      if (own) { acts.push(own); continue; }
+      const d = de && linksUI.localDictFor(src); if (d) acts.push({ label: d.name.split(/[,(]/)[0].trim(), title: I18N.t('„{}“ in {}', de, d.name), run: () => openDict(de, { id: d.id, name: d.name }) });
+    }
     if (he) acts.push({ label: I18N.t('Wörterbuch'), title: I18N.t('Im Wörterbuch nachschlagen'), run: () => openDict(he) });
     return acts;
   };
