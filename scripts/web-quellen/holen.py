@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Holt einmalig, was der Webfassung noch fehlt, aus der eigenen Sefaria-Kopie (github.com/mitkin89/sefaria-mirror, Stand 30.11.2026)
 und legt es gepackt neben dieses Skript. Aufruf: holen.py <Ordner mit den ZIP-Archiven>
-Raschi zu Genesis deutsch (Bamberger 1922, hg. Igor Itkin), Raschi hebräisch („On Your Way“), JPS 1917: alle gemeinfrei.
+Raschi zu Genesis deutsch (Bamberger 1922, hg. Igor Itkin), Raschi hebräisch („On Your Way“), JPS 1917: alle gemeinfrei; JPS 1985: CC BY-NC.
 links.tsv: Verse der Tora -> Midrasch, Mischna, Talmud nach Sefarias Verknüpfungen."""
 import sys,zipfile,json,gzip,csv,io,os,re,glob
 D=sys.argv[1]; H=os.path.dirname(os.path.abspath(__file__)); B=['Genesis','Exodus','Leviticus','Numbers','Deuteronomy']
@@ -13,6 +13,7 @@ R=zipfile.ZipFile(f'{D}/json-Tanakh-Rishonim-on-Tanakh.zip'); T=zipfile.ZipFile(
 put('rashi-genesis-de.json',J(lies(R,'Rashi on Genesis/English/Raschis Pentateuchkommentar')))
 put('rashi-he.json',J({b:lies(R,f'Rashi on {b}/Hebrew/On Your Way') for b in B}))
 put('jps1917.json',J({b:lies(T,f'/{b}/English/The Holy Scriptures A New Translation') for b in B}))
+put('jps1985.json',J({b:lies(T,f'/{b}/English/Tanakh The Holy Scriptures, published by JPS') for b in B})) # © JPS, bei Sefaria CC BY-NC
 V=re.compile(r'^(Genesis|Exodus|Leviticus|Numbers|Deuteronomy) (\d+):(\d+)(?:-(\d+))?$'); ok=re.compile(r'^(Bereshit|Shemot|Vayikra|Bamidbar|Devarim) Rabbah|^Mekhilta DeRabbi Yishmael|^Sifra|^Sifrei|^Mishnah [A-Z](?!.* on )|^Pesikta D|^Midrash (Tehillim|Mishlei|Shmuel)'); out=set()
 for f in glob.glob(f'{D}/links-links[0-9]*.csv.zip'):
     z=zipfile.ZipFile(f)

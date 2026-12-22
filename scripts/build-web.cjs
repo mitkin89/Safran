@@ -7,7 +7,7 @@
 //   w/<Lemma>.json  Wortkarte;  a/<Wörterbuch>-<Nr/12>.json  Lexikonartikel, je zwölf;  p/<Werk>-<Abschnitt>.json  Midrasch;  q/<Nr>.json  Abarbanel
 //   x/<Buch>/<Kap>.json  alte Fassungen Wort für Wort unter dem Hebräischen; xl-<Fassung>.json Grundformen; xk-<Sprache>.json Bestimmungen
 //   s/<Fassung>.json  Suchtext;  k.json  Orte;  mo-<Sprache>.json  Bestimmungen;  m.json  Bücher, Wochenabschnitte;  o/*.json  Pakete zum Offline-Lesen
-// Nur gemeinfreie Übersetzungen (feste Liste). Judaica-Artikel mit ungeklärter Schutzfrist erscheinen hier nicht im Volltext.
+// Nur gemeinfreie Übersetzungen (feste Liste), dazu JPS 1985 (© Jewish Publication Society, laut Sefaria CC BY-NC: nur nichtkommerziell, mit Nennung). Judaica-Artikel mit ungeklärter Schutzfrist erscheinen hier nicht im Volltext.
 'use strict';
 const fs = require('fs'), path = require('path'), vm = require('vm'), zlib = require('zlib');
 const APP = path.join(__dirname, '..', 'app'), OUT = path.resolve(process.argv[2] || path.join(__dirname, '..', 'site', 'lesen', 'd'));
@@ -20,6 +20,7 @@ const TR = {
   Mendelssohn: ['Die fünf Bücher Mose, übersetzt von Moses Mendelssohn', 'Mendelssohn'],
   Goldschmidt: ['Übersetzung von Lazarus Goldschmidt, Berlin 1921', 'L. Goldschmidt (1921)'],
   JPS: [null, 'JPS 1917 (English)'],
+  JPS85: [null, 'JPS 1985 (English)'],
 };
 // Deutsche Ortsnamen, wo die Daten nur den englischen haben
 const ORT = Object.fromEntries('Brook of Egypt=Bach Ägyptens|Calah=Kelach|Calneh=Kalne|Canaan=Kanaan|Caphtor=Kaftor|Chaldea=Chaldäa|Chinnereth=Kinneret|City of Palms=Palmenstadt|Cush=Kusch|Dan=Dan|Dathan=Datan|East=Osten|Egypt=Ägypten|Ephrath=Efrat|Great Sea=Großes Meer (Mittelmeer)|Hobah=Choba|Jordan Valley=Jordantal|King’s Highway=Königsweg|King’s Valley=Königstal|Kittim=Kittim|Lebo-hamath=Lebo-Hamat|Machpelah=Machpela|Mesopotamia=Mesopotamien|Moriah=Morija|Mount Ebal=Berg Ebal|Mount Gerizim=Berg Garizim|Mount Hermon=Hermon|Mount Hor=Berg Hor|Mount Horeb=Horeb|Mount Nebo=Berg Nebo|Mount Paran=Gebirge Paran|Mount Seir=Gebirge Seïr|Mount Shepher=Berg Schefer|Mount Sinai=Sinai|Nile=Nil|Rabbah=Rabba|Red Sea=Schilfmeer (Rotes Meer)|Rehoboth=Rechobot|Rehoboth-Ir=Rechobot-Ir|River=Strom (Eufrat)|Salt Sea=Salzmeer (Totes Meer)|Sea of Galilee=Kinneret (See Gennesaret)|Shaveh-kiriathaim=Schawe-Kirjatajim|Shephelah=Schefela|The Lord Will Provide=„Der Ewige ersieht“|Valley of Eshcol=Tal Eschkol|Valley of Gerar=Tal von Gerar|Valley of Hebron=Tal von Hebron|Valley of Jericho=Tal von Jericho|Valley of Shaveh=Tal Schawe|Valley of Siddim=Tal Siddim|Valley of the Arnon=Arnontal|Valley of Zered=Tal Sered|Way of the Red Sea=Weg zum Schilfmeer|Wilderness of Sinai=Wüste Sinai|Zoan=Zoan|Zophim=Zofim|Heliopolis=Heliopolis (On)|Euphrates=Eufrat|Arabah=Araba|Akrabbim=Akrabbim|Allon-bacuth=Allon-Bachut|Almon-diblathaim=Almon-Diblatajim|Ashteroth-karnaim=Aschterot-Karnajim|Baal-zephon=Baal-Zefon|Bamoth-baal=Bamot-Baal|Beeroth Bene-jaakan=Beerot-Bene-Jaakan|Beth-jeshimoth=Bet-Jeschimot|Chezib=Kesib|Havvoth-jair=Hawwot-Jaïr|Hazar-enan=Hazar-Enan|Hazazon-tamar=Hazezon-Tamar|Hor-haggidgad=Hor-Gidgad|Jeshimon=Jeschimon|Jahaz=Jahaz|Moreh=More|Negeb=Negev|Oboth=Obot|Paddan-aram=Paddan-Aram|Ramoth=Ramot|Sibmah=Sibma|Ziphron=Sifron|Elealeh=Elale|Erech=Erech|Atharim=Atarim|Ephron=Efron|El-bethel=El-Bet-El|Ir-moab=Ir-Moab'.split('|').map(x => x.split('=')));
@@ -37,7 +38,7 @@ const world = (lang = 'de') => {
 };
 const load = (w, f) => vm.runInContext(fs.readFileSync(path.join(APP, f), 'utf8'), w, { filename: f });
 const W = world();
-for (const f of ['morph.js', 'forms.js', ...BOOKS.map(b => `interlin/${b}.js`), 'tipnr-data.js', 'persons-dahpn.js', 'parallels.js', 'abarbanel-de-data.js', 'map/places.js', 'gmorph.js', 'lxx-morph.js', 'targum-forms-core.js', 'targum-il.js', 'targum-lex.js', 'peshitta-alignment-data.js', 'syriac-morph.js', 'samaritan-il.js', 'qumran-il.js', ...BOOKS.map(b => `aleppo-il/${b}.js`), 'interlin-ren.js', 'oshb-lemmas.js', 'oshb-forms.js', 'oshb-stems.js', 'oshb-lxx.js', 'lemma-de.js', 'register-data.js']) load(W, f);
+for (const f of ['morph.js', 'forms.js', ...BOOKS.map(b => `interlin/${b}.js`), ...BOOKS.map(b => `jps-il/${b}.js`), 'tipnr-data.js', 'persons-dahpn.js', 'parallels.js', 'abarbanel-de-data.js', 'map/places.js', 'gmorph.js', 'lxx-morph.js', 'targum-forms-core.js', 'targum-il.js', 'targum-lex.js', 'peshitta-alignment-data.js', 'syriac-morph.js', 'samaritan-il.js', 'qumran-il.js', ...BOOKS.map(b => `aleppo-il/${b}.js`), 'interlin-ren.js', 'oshb-lemmas.js', 'oshb-forms.js', 'oshb-stems.js', 'oshb-lxx.js', 'lemma-de.js', 'register-data.js']) load(W, f);
 const T = {}; for (const l of ['en', 'he']) { const w = world(l); if (l === 'he') load(w, 'i18n-he.js'); load(w, 'i18n.js'); T[l] = s => w.I18N.t(s); }
 // Kürzel, die die Übersetzungstabelle der App nur im Zusammenhang kennt
 const SHORT = { en: { '1. Pers.': '1st pers.', '2. Pers.': '2nd pers.', '3. Pers.': '3rd pers.', absolut: 'absolute', 'Status constructus': 'construct', bestimmt: 'determined' }, he: { '1. Pers.': 'גוף ראשון', '2. Pers.': 'גוף שני', '3. Pers.': 'גוף שלישי', absolut: 'נפרד', 'Status constructus': 'נסמך', bestimmt: 'מיודע' } };
@@ -131,16 +132,19 @@ dicts.ge.heads.forEach((h, i) => { const x = h[0]; if (!/[\u05d0-\u05ea]/.test(x
       index.he[B].push(verses.map(v => v.map(x => bare(x[0])).join(' ')));
     });
   }
-  const JPS = gz('jps1917'), DE = {};
+  const JPS = { JPS: gz('jps1917'), JPS85: gz('jps1985') }, DE = {};
+  // JPS 1985: die App ordnet einzelne Wörter zu; aufeinanderfolgende Wörter desselben hebräischen Worts werden ein Stück samt Satzzeichen dazwischen
+  const joined = (text, segs) => { const out = []; let at = 0; for (const [ix, w] of segs || []) { const i = text.indexOf(w, at); if (i < 0) { jpsOff++; continue; } const p = out[out.length - 1], e = i + w.length; if (p && p[0].join() === ix.join() && !/[.;:!?“”]/.test(text.slice(p[2], i))) p[2] = e; else out.push([ix, i, e]); at = e; } return out.map(([ix, a, b]) => [ix, text.slice(a, b)]); };
+  let jpsOff = 0;
   for (const [k, [start]] of Object.entries(TR)) {
     pack[k] = {}; index[k] = {}; DE[k] = {};
     for (const B of BOOKS) {
-      const text = k === 'JPS' ? JPS[B] : own(B, 'de', start).text, il = W.INTERLIN_PARTS[B][k] || {};
+      const text = JPS[k] ? JPS[k][B] : own(B, 'de', start).text, il = W.INTERLIN_PARTS[B][k] || {};
       if (text.length !== HE[B].length) throw new Error(`${k} ${B}: ${text.length} Kapitel`);
       DE[k][B] = index[k][B] = text.map((ch, ci) => HE[B][ci].map((_, vi) => plain(ch[vi] || '')));
       text.forEach((ch, ci) => {
         if (ch.length !== HE[B][ci].length) gaps.push(`${k} ${B} ${ci + 1}: ${ch.length} statt ${HE[B][ci].length}`);
-        const p = `t/${k}/${B}/${ci + 1}.json`; put(p, pack[k][p] = { v: DE[k][B][ci], i: HE[B][ci].map((_, vi) => il[`${ci + 1}:${vi + 1}`] || []) });
+        const p = `t/${k}/${B}/${ci + 1}.json`; put(p, pack[k][p] = { v: DE[k][B][ci], i: HE[B][ci].map((_, vi) => k === 'JPS85' ? joined(DE[k][B][ci][vi], W.JPS_INTERLINEAR[B][`${ci + 1}:${vi + 1}`]) : il[`${ci + 1}:${vi + 1}`] || []) });
       });
     }
   }
@@ -302,6 +306,7 @@ dicts.ge.heads.forEach((h, i) => { const x = h[0]; if (!/[\u05d0-\u05ea]/.test(x
   const hash = require('crypto').createHash('sha1'); (function walk(d) { for (const f of fs.readdirSync(d).sort()) { const p = path.join(d, f); if (fs.statSync(p).isDirectory()) walk(p); else hash.update(f).update(fs.readFileSync(p)); } })(OUT);
   fs.writeFileSync(path.join(OUT, 'version.json'), JSON.stringify(hash.digest('hex').slice(0, 10)));
   if (lxxOff || tgOff) console.log(`Zuordnung passt nicht zum Text: Septuaginta ${lxxOff}, Targumim ${tgOff} Verse`);
+  if (jpsOff) console.log(`JPS 1985: ${jpsOff} zugeordnete Wörter nicht im Text gefunden`);
   if (gaps.length) console.log('Abweichende Verszahl:', gaps.join('; '));
   console.log(`${files} Dateien, ${(bytes / 1e6).toFixed(1)} MB; ${lemmas.size} Wörter (${noCard} ohne Karte), Gesenius ${withGes}, Lexikon ${withReg}, ${texts.size} Midraschstellen, ${places.length} Orte, ${articles.size} Artikel, davon ${[...articles.values()].filter(a => a.u).length} ungeklärt, ${images.size} Bilder`);
 })().catch(e => { console.error(e); process.exit(1); });
