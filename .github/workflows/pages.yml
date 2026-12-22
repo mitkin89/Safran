@@ -1,10 +1,11 @@
 name: Website
 # Veröffentlicht die Vorstellungsseite aus site/ auf GitHub Pages; die Bilder entstehen dabei aus screenshots/.
+# Die Daten der Webfassung (site/lesen/) baut scripts/build-web.cjs aus den Dateien der App.
 # Einmalig nötig: Repo-Einstellungen → Pages → Source: „GitHub Actions“.
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'scripts/build-site-images.py', 'screenshots/**', 'app/logo.png', '.github/workflows/pages.yml']
+    paths: ['site/**', 'scripts/build-site-images.py', 'scripts/build-web.cjs', 'app/register-data.js', 'screenshots/**', 'app/logo.png', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -26,6 +27,7 @@ jobs:
           python-version: '3.12'
       - run: pip install pillow
       - run: python3 scripts/build-site-images.py
+      - run: node scripts/build-web.cjs
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

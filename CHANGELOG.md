@@ -6,6 +6,8 @@
 - **Shared register of persons, places and things:** about 14,500 entries with permanent identifiers connect the Encyclopaedia Judaica, Hamburger, Bacher, Krauss (subject index) and Löw with the word card and the map. Under each dictionary article Safran shows where the same person, place or thing also appears; place cards and the list of sages in the word card open the matching article directly. Only unambiguous matches are linked.
 - **Word card, field “In the encyclopaedias” (*Im Lexikon*):** lists the articles on the word; about 140 things now carry their Hebrew words by hand (*Kleidung* for בגד, שמלה, לבוש …), and 160 more sages are matched with Sefaria’s data, so their names are found in the text.
 - **From the text to the articles:** clicking a word in the Tanakh, Mishnah, Tosefta or Talmud now also shows the articles on this person, place or thing (Encyclopaedia Judaica, Hamburger, Bacher, Krauss, Löw), in the word popup and in the word card. In rabbinic texts the full name is read from the neighbouring words (*R. Yehudah b. Betera*); for a bare name the sage usually meant is listed first and marked as such.
+- The register now also leads from Abraham, Abel, Esau, Pharaoh, Israel, Shechem, Sidon and other biblical names in the text to their articles.
+- **Safran in the browser (trial, Genesis):** Hebrew text with five public-domain German translations, word card, encyclopaedia articles and a fixed link to every verse and word, made for the phone (`site/lesen/`, data built by `scripts/build-web.cjs`).
 - Word card: show Septuagint, Targumim and Qumran from a single aligned occurrence.
 
 ### New in 2.10.0

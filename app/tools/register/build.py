@@ -334,6 +334,11 @@ if os.path.exists(KF):
     for l in open(KF,encoding='utf-8'):
         a,b=l.rstrip('\n').split('\t'); alt[b]=a
 used=set(alt.values()); zq=collections.Counter()
+# Biblische Namen, deren Wort im Tanach sich nicht von selbst fand (Abraham hing nur an Abram, אַבְרָם)
+LEMMA={('p','Abraham'):['85','87'],('p','Esau'):['6215'],('d','Pharao'):['6547'],('d','Philister'):['6430'],('d','Israel'):['3478'],('o','Sichem'):['7927'],('p','Lemech (Lamech)'):['3929'],('p','Abel'):['1893'],('p','Hebel'):['1893'],('p','Kain'):['7014 b','7014 a'],('p','Sarah'):['8283','8297'],('o','Jabbok'):['2999'],('o','Succoth'):['5523'],('o','Penuel'):['6439'],
+ ('o','Sidon'):['6721'],('o','Moria'):['4179'],('p','Amrafel'):['569'],('o','Kelach'):['3625'],('p','Keniter'):['7017'],('p','Gerson'):['1648'],('p','Korach'):['7141']}
+for (a,name),ls in LEMMA.items():
+    n=next(n for n in nodes if n.a==a and n.n==name and (n.h or n.e)); n.l=ls[0]; n.m=[*dict.fromkeys(ls[1:]+[k for k in getattr(n,'m',[]) or [] if k not in ls])]
 def slug(s):
     s=s.replace('ä','ae').replace('ö','oe').replace('ü','ue').replace('Ä','Ae').replace('Ö','Oe').replace('Ü','Ue').replace('Ł','L').replace('ł','l'); return re.sub('[^a-z0-9]+','-',flach(s)).strip('-')[:60].strip('-') or 'x'
 for n in nodes:

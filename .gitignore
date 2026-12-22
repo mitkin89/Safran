@@ -51,3 +51,6 @@ app/tools/mishnah-morph/check-ketubot-observations.cjs
 app/tools/mishnah-morph/check-menachot-b-observations.cjs
 app/tools/mishnah-morph/check-menachot-expansion-e-supplement-observations.cjs
 app/tools/mishnah/kaufmann-moed-point-countercheck.json
+
+# Webfassung: Daten entstehen beim Veröffentlichen (scripts/build-web.cjs)
+site/lesen/d/
