@@ -1,0 +1,61 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	32:1	1	ויהי	ס יח	Seder 18		sicher	Seder-Zeichen (ס mit Zierstrich) am rechten Rand; יח darunter blasser/andere Tinte
+mp	1	32:2	5,6	על פרעה	ה		Ex 11,1; Jer 46,25; Jer 46,25; Ez 29,2; Ez 32,2	sicher	mit ועל פרעה gezählt
+mp	1	32:2	13	נדמית	ב		Jes 6,5; Ez 32,2	sicher	mit נדמיתי
+mp	1	32:2	15	כתנים	ג		Jer 14,6; Ez 32,2; Mi 1,8	sicher	
+mm	oben	32:2	15	כתנים	כתנים ג ופראים עמדו על שפיים ואתה כתנים בימים אעשה מספד כתנים		ופראים עמדו על שפיים = Jer 14,6 | ואתה כתנים בימים = Ez 32,2 | אעשה מספד כתנים = Mi 1,8	sicher	
+mp	1	32:2	16	בימים	ה		Gen 1,22; Lev 11,9; Lev 11,10; Ez 32,2; Ps 135,6	sicher	„in den Meeren“
+mp	1	32:2	19	ותדלח	ל			sicher	
+mp	1	32:2	22	ותרפס	ל			sicher	
+mp	1	32:4	6	אטילך	ל			sicher	
+mp	1	32:4	7	והשכנתי	ל			sicher	
+mp	1	32:4	14,15,16	חית כל הארץ	ל			sicher	Kringel über חית כל und vor הארץ (nächste Zeile); Note rechts bei der Zeile von הארץ
+mm	oben	32:4	14,15,16	חית הארץ	חית הארץ י ויעש אלהים את חית הארץ ולכל חית הארץ ומוראכם וחתכם יהיה על ואת כל נפש שנים בפסוקה פגר מחנה ונטשתיך המדברה עוד בז לשד ולכפן	חית הארץ 10mal; Gen 9,10 zweimal in einem Vers	ויעש אלהים את חית הארץ = Gen 1,25 | ולכל חית הארץ = Gen 1,30 | ומוראכם וחתכם יהיה על = Gen 9,2 | ואת כל נפש שנים בפסוקה = Gen 9,10 | פגר מחנה = 1 Sam 17,46 | ונטשתיך המדברה = Ez 29,5 | עוד בז = Ez 34,28 | לשד ולכפן = Ijob 5,22	sicher	Zahl eher י als ו; die Stichworte ergeben 9 Stellen (alle, die suche.py mit Präfixen findet); Bezug zu unserem Vers (חית כל הארץ) lose
+mp	1	32:5	4,5	על ההרים	ב בסיפ		Ez 18,15; Ez 32,5	sicher	
+mp	1	32:6	3	צפתך	ל			sicher	rechtes der beiden ל, nah an Spalte 1
+mp	1	32:6	7	ואפקים	ל חס			sicher	
+mp	1	32:7	4	והקדרתי	ל			sicher	
+mp	1	32:7	6	ככביהם	ל חס			sicher	
+mp	1	32:7	10	וירח	ט		Jos 10,12; Jos 10,13; Jes 13,10; Ez 32,7; Joel 2,10; Joel 4,15; Ps 121,6; Ps 148,3; Ijob 31,26	sicher	zählt וירח „und Mond“ (ohne וַיָּרַח Gen 8,21; 27,27)
+mp	1	32:8	5	אקדירם	ל			sicher	
+mp	1	32:9	1	והכעסתי	ל			sicher	
+mp	2	32:9	8,9	על ארצות	ל			unsicher	zwischen den Spalten; Kringel vor ארצות, auf gleicher Höhe auch über בשני עשר (32:1; בשני עשר חדש ebenfalls nur einmal)
+mp	2	32:9	12	ידעתם	ד		Dtn 13,3; Jes 48,6; Jer 33,3; Ez 32,9	sicher	zählt יְדַעְתָּם
+mp	2	32:10	1	והשמותי	ב מל		Lev 26,31; Ez 32,10	sicher	
+mm	oben	32:10	6	ישערו	ושערו ב חד כת שין וחד כת ס וסימנהון ומלכיהם ושערו עליך יסערו להפיצני	ישערו 2mal, eines mit ש, eines mit ס	ומלכיהם ושערו עליך = Ez 32,10 | יסערו להפיצני = Hab 3,14	sicher	zweimal ושערו geschrieben für ישערו (Text)
+mp	2	32:11	9	תבואך	ל			sicher	
+mp	2	32:12	4	המונך	ל			sicher	
+mp	2	32:13	9	תדלחם	ב		Ez 32,13; Ez 32,13	sicher	beide im selben Vers
+mp	2	32:13	15,16	לא תדלחם	ל			unsicher	zwischen den Spalten; Kringel über לא תדלחם, auf gleicher Höhe auch über חית כל 32,4
+mp	2	32:14	2	אשקיע	ל			sicher	
+mp	2	32:14	5	כשמן	ב		Ez 32,14; Ps 133,2	sicher	
+mp	2	32:14	6	אוליך	ב			unsicher	
+mp	2	32:15	1,2,3	בתתי את ארץ	ל			sicher	linkes der beiden ל, Kringel zwischen בתתי und את
+mp	2	32:15	6	ונשמה	ל			sicher	auch Dan 10,17 ונשמה in anderem Sinn
+mp	2	32:15	8	ממלאה	ב		Ez 12,19; Ez 32,15	sicher	
+mp	2	32:15	12	יושבי	לד מל	34mal plene		sicher	suche.py: יושבי 26mal, mit Präfixen 37
+mp	2	32:16	3	וקוננוה	ל			sicher	
+mp	2	32:16	6	תקוננה	ב		Ez 32,16; Ez 32,16	sicher	beide im selben Vers
+mp	3	32:18	3	נהה	ל			sicher	
+mp	3	32:18	7,8	והורדהו אותה	ל			sicher	Kringel über והורדהו und noch einer über אותה (Gruppe)
+mp	3	32:18	11	אדרם	ל חס			sicher	auch 1Kön 12,18 אדרם (Name) und Sach 11,2 אדרים
+mp	3	32:18	14	תחתיות	ז		Jes 44,23; Ez 26,20; Ez 32,18; Ez 32,24; Ps 88,7; Ps 139,15; Klgl 3,55	sicher	Stellen nach der mm
+mm	unten	32:18	14	תחתיות	תחתיות ז נסכני שתני והורדתיך רנו שמים נהה עילם קראתי שמך		נסכני = Ps 139,15 | שתני = Ps 88,7 | והורדתיך = Ez 26,20 | רנו שמים = Jes 44,23 | נהה = Ez 32,18 | עילם = Ez 32,24 | קראתי שמך = Klgl 3,55	unsicher	erstes Stichwort unsicher gelesen (נסכני oder תסכני, Ps 139,13); andere Stichworte sicher
+mp	3	32:19	2	נעמת	ב		2Sam 1,26; Ez 32,19	sicher	zählt das Verb (Hld 7,7 נעמת anders)
+mp	3	32:19	3	רדה	ב		Gen 45,9; Ez 32,19	sicher	
+mp	3	32:19	4	והשכבה	ל			sicher	
+mp	3	32:20	6	נתנה	ב		Ez 32,20; Neh 13,10	sicher	zählt נִתָּנָה
+mp	3	32:20	7	משכו	ל חטף	einmal mit kurzem Vokal (Qamez ḥatuf, מָשְׁכוּ)		sicher	auch Ex 12,21 מִשְׁכוּ; zwei Kringel über dem Wort; חטף mit drei Punkten, in dunklerer Tinte
+mp	3	32:20	10	המוניה	ל			sicher	
+mp	3	32:21	3	אלי	ל חס			sicher	אלי statt אילי; sonst 5mal אילי
+mp	3	32:21	9,10	ירדו שכבו	ל			sicher	Kringel am Zeilenende nach ירדו
+mp	3	32:22	5	סביבותיו	ד מל		Ez 32,22; Ez 32,25; Ez 32,26; Ps 18,12	sicher	
+mm	unten	32:22	5	סביבותיו	סביבותיו ד מל שם אשור משכב שם משך סכותו דתלים		שם אשור = Ez 32,22 | משכב = Ez 32,25 | שם משך = Ez 32,26 | סכותו דתלים = Ps 18,12	sicher	דתלים = in den Psalmen
+mp	3	32:23	2	נתנו	ו		Lev 10,14; Ez 31,14; Ez 32,23; Ez 32,29; Ez 35,12; Koh 12,11	sicher	
+mm	unten	32:23	2	נתנו	נתנו ו דגש חקך למות אדום שממו קברותיה דברי חכמים כדרבנות	נִתְּנוּ (mit Dagesch im Taw) 6mal	חקך = Lev 10,14 | למות = Ez 31,14 | אדום = Ez 32,29 | שממו = Ez 35,12 | קברותיה = Ez 32,23 | דברי חכמים כדרבנות = Koh 12,11	sicher	
+mp	3	32:23	3	קברתיה	ג		Gen 35,20; Ez 32,23; Ez 32,23	unsicher	suche.py: קברתיה nur hier; vermutlich die Note der mm zu קברתה
+mp	3	32:23	9	קברתה	ג		Gen 35,20; Ez 32,23; Ez 32,24	unsicher	zwei Zeichen „ל ג“ zwischen Spalte 2 und 3; ג paßt zu קברתה (suche.py 4mal: auch 32,25)
+mp	3	32:23	?	?	ל			unsicher	rechtes Zeichen von „ל ג“, Bezug unklar; in Spalte 2 auf dieser Höhe (32,14 נאם אדני יהוה) kein Kringel
+mm	unten	32:23	9	קברתה	קברותה ג וחס ויצב יעקב מצבה ויהי קהלה	3mal und defektiv	ויצב יעקב מצבה = Gen 35,20 | ויהי קהלה = Ez 32,23	unsicher	Zahl verbessert (ב/ג übereinander), danach nur zwei Simanim; „ויהי קהלה“ (Ez 32,23) enthält קברתיה und קברתה
+mp	3	32:23	10,11,12	כלם חללים נפלים	ל			sicher	Kringel über חללים; mit folgendem נפלים (ohne ה) nur hier
+mp	3	32:24	16	תחתיות	ז		Jes 44,23; Ez 26,20; Ez 32,18; Ez 32,24; Ps 88,7; Ps 139,15; Klgl 3,55	sicher	

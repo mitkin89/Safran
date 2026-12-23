@@ -1,0 +1,638 @@
+{
+ "mp": [
+  {
+   "stelle": "33:13",
+   "woerter": [
+    12
+   ],
+   "note": "צדקתיו ק",
+   "de": "Zu lesen (Qere): „צדקתיו“.",
+   "belege": []
+  },
+  {
+   "stelle": "33:14",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:15",
+   "woerter": [
+    2
+   ],
+   "note": "כד",
+   "de": "24-mal.",
+   "belege": [],
+   "bemerkung": "Die drei Stellen, an denen Schreibung und Lesung auseinandergehen, sind nicht mitgezählt."
+  },
+  {
+   "stelle": "33:15",
+   "woerter": [
+    12
+   ],
+   "note": "ד כת ו",
+   "de": "Viermal mit ו geschrieben.",
+   "belege": [
+    "Ezek 3:21",
+    "Ezek 18:28",
+    "Ezek 33:15",
+    "Ezek 33:16"
+   ]
+  },
+  {
+   "stelle": "33:16",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Unter dem Zeichen stehen in anderer, blasser Tinte zwei oder drei Buchstaben, wohl רפ und ein weiterer. Der Zählung nach wäre es der 19. Seder."
+  },
+  {
+   "stelle": "33:16",
+   "woerter": [
+    2
+   ],
+   "note": "תיו ק",
+   "de": "Zu lesen (Qere): „חטאתיו“.",
+   "belege": [],
+   "bemerkung": "Die Note gibt nur das Wortende."
+  },
+  {
+   "stelle": "33:16",
+   "woerter": [
+    12
+   ],
+   "note": "ד כת ו",
+   "de": "Viermal mit ו geschrieben.",
+   "belege": [
+    "Ezek 3:21",
+    "Ezek 18:28",
+    "Ezek 33:15",
+    "Ezek 33:16"
+   ]
+  },
+  {
+   "stelle": "33:18",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:19",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Ezek 3:20",
+    "Ezek 18:24",
+    "Ezek 18:27",
+    "Ezek 33:19"
+   ]
+  },
+  {
+   "stelle": "33:20",
+   "woerter": [
+    8
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Ezek 11:10",
+    "Ezek 33:20"
+   ]
+  },
+  {
+   "stelle": "33:21",
+   "woerter": [
+    5
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Ezek 29:1",
+    "Ezek 33:21"
+   ]
+  },
+  {
+   "stelle": "33:21",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 33:21",
+    "Ezek 40:1"
+   ]
+  },
+  {
+   "stelle": "33:22",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Kgs 18:46",
+    "Ezek 3:14",
+    "Ezek 33:22"
+   ]
+  },
+  {
+   "stelle": "33:22",
+   "woerter": [
+    7
+   ],
+   "note": "יג מל וכל יהוש וכותב דכות",
+   "de": "13-mal plene; ganz Josua und die Schriften (Ketuvim) ebenso.",
+   "belege": [
+    "Gen 39:16",
+    "Gen 43:25",
+    "Lev 25:22",
+    "1Sam 9:6",
+    "1Sam 9:15",
+    "2Sam 3:35",
+    "2Sam 15:28",
+    "2Kgs 16:11",
+    "Ezek 33:22",
+    "Ezek 33:22",
+    "Ezek 38:18",
+    "Joel 3:4",
+    "Mal 3:23"
+   ],
+   "bemerkung": "Die Zahl geht für den Infinitiv auf; die Befehlsform בוא (Gen 24,31; 2 Sam 16,21; Jes 2,10; 30,8) ist nicht mitgezählt."
+  },
+  {
+   "stelle": "33:22",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:27",
+   "woerter": [
+    3
+   ],
+   "note": "כט חס בנב",
+   "de": "29-mal defektiv in den Propheten.",
+   "belege": [],
+   "bemerkung": "Die Stellen nennt die Masora magna."
+  },
+  {
+   "stelle": "33:27",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 10:5",
+    "Ezek 33:27"
+   ]
+  },
+  {
+   "stelle": "33:27",
+   "woerter": [
+    22
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 33:27",
+    "Job 20:21"
+   ]
+  },
+  {
+   "stelle": "33:27",
+   "woerter": [
+    24,
+    25
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:28",
+   "woerter": [
+    6,
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:29",
+   "woerter": [
+    12
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: תועבתם steht dreimal (Dtn 20,18; Ez 7,20; 33,29). Auch ה (5) ist als Lesung möglich. Auf gleicher Höhe steht in der nächsten Spalte ein Kringel hinter הנחלות (34,4) ohne eigene Note."
+  },
+  {
+   "stelle": "33:30",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "כד בסיפ",
+   "de": "24-mal in diesem Buch.",
+   "belege": [],
+   "bemerkung": "So steht es in Ezechiel 23-mal; auf 24 kommt man, wenn אתה בן אדם ohne Waw (Ez 43,10) mitzählt."
+  },
+  {
+   "stelle": "33:30",
+   "woerter": [
+    25
+   ],
+   "note": "ד מל בנב",
+   "de": "Viermal plene in den Propheten.",
+   "belege": [
+    "Judg 11:31",
+    "Jer 5:6",
+    "Jer 21:9",
+    "Ezek 33:30"
+   ]
+  },
+  {
+   "stelle": "33:31",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "33:31",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 10:22",
+    "Ezek 33:31"
+   ]
+  },
+  {
+   "stelle": "33:31",
+   "woerter": [
+    17,
+    18
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 36:4",
+    "1Sam 8:8",
+    "Jer 7:17",
+    "Ezek 8:13",
+    "Ezek 33:31"
+   ]
+  },
+  {
+   "stelle": "33:32",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "והנך allein steht viermal; einmalig ist die Verbindung mit להם."
+  },
+  {
+   "stelle": "33:32",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 33:32",
+    "Ps 119:68"
+   ],
+   "bemerkung": "Gezählt ist wohl auch die Schreibung ומטיב (Ps 119,68)."
+  },
+  {
+   "stelle": "33:33",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 33:33",
+    "Esth 9:25"
+   ]
+  },
+  {
+   "stelle": "34:3",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 34:3",
+    "Zech 11:16"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "33:20",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "אשפוט ב מל",
+     [],
+     "Zweimal plene."
+    ],
+    [
+     "וסימנהון",
+     [],
+     "Und ihre Merkworte:"
+    ],
+    [
+     "בחרב תפלו",
+     [
+      "Ezek 11:10"
+     ]
+    ],
+    [
+     "איש כדרכיו",
+     [
+      "Ezek 33:20"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "33:21",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "הכתה ב וחסירין",
+     [],
+     "Zweimal, und defektiv geschrieben."
+    ],
+    [
+     "לגלותנו וחבירו",
+     [
+      "Ezek 33:21",
+      "Ezek 40:1"
+     ],
+     "„לגלותנו“ und die Parallelstelle."
+    ]
+   ]
+  },
+  {
+   "stelle": "33:25",
+   "woerter": [
+    11
+   ],
+   "bemerkung": "Das letzte Wort sieht in der Handschrift wie שנכם aus. Gen 45,20 lautet ועינכם אל תחס, mit anderem Vokal.",
+   "teile": [
+    [
+     "ועינכם ב חד חס וחד מל",
+     [],
+     "Zweimal, einmal defektiv und einmal plene."
+    ],
+    [
+     "ועיניכם תשאו אל גלוליכם",
+     [
+      "Ezek 33:25"
+     ]
+    ],
+    [
+     "ועיניכם תראינה ואתם",
+     [
+      "Mal 1:5"
+     ]
+    ],
+    [
+     "וחד חלוף אל תחוס עינכם",
+     [
+      "Gen 45:20"
+     ],
+     "Und einmal abweichend: „אל תחוס עינכם“."
+    ]
+   ]
+  },
+  {
+   "stelle": "33:27",
+   "woerter": [
+    3
+   ],
+   "unsicher": true,
+   "bemerkung": "29 Stellen sind genannt, wie es die Zahl verlangt. Im Bibeltext steht aber 1 Kön 12,16 und Ez 33,25 plene אליהם, während die defektiven Stellen Jos 9,8 und 2 Kön 18,19 fehlen. Zwei Stichworte sind doppelt geschrieben, einige undeutlich.",
+   "teile": [
+    [
+     "אלהם כט חס בנביאייה",
+     [],
+     "29-mal defektiv in den Propheten."
+    ],
+    [
+     "ויקרא יהושע וחבר",
+     [
+      "Josh 6:6",
+      "Josh 23:2"
+     ],
+     "„ויקרא יהושע“ und die Parallelstelle."
+    ],
+    [
+     "רדפו",
+     [
+      "Judg 3:28"
+     ]
+    ],
+    [
+     "לא אמשל ושלאחריו",
+     [
+      "Judg 8:23",
+      "Judg 8:24"
+     ],
+     "„לא אמשל“ und der folgende Vers."
+    ],
+    [
+     "לכו חקרו ושלאחריו",
+     [
+      "Judg 18:2",
+      "Judg 18:4"
+     ],
+     "„לכו חקרו“ und die nächste Stelle."
+    ],
+    [
+     "לכו חקרו ושלאחריו",
+     [],
+     "(Doppelt geschrieben.)"
+    ],
+    [
+     "אל אחי",
+     [
+      "Judg 19:23"
+     ]
+    ],
+    [
+     "וירא כל ישראל",
+     [
+      "1Kgs 12:16"
+     ]
+    ],
+    [
+     "ויועץ",
+     [
+      "1Kgs 12:28"
+     ]
+    ],
+    [
+     "איזה הדרך",
+     [
+      "1Kgs 13:12"
+     ]
+    ],
+    [
+     "ויקבץ",
+     [
+      "1Kgs 22:6"
+     ]
+    ],
+    [
+     "ויפל",
+     [
+      "2Kgs 1:2"
+     ]
+    ],
+    [
+     "המבלי אין",
+     [
+      "2Kgs 1:3"
+     ]
+    ],
+    [
+     "מה משפט",
+     [
+      "2Kgs 1:7"
+     ]
+    ],
+    [
+     "הלא אמרתי",
+     [
+      "2Kgs 2:18"
+     ]
+    ],
+    [
+     "תבקשון",
+     [
+      "2Kgs 6:19"
+     ]
+    ],
+    [
+     "רכב סוס",
+     [
+      "2Kgs 9:19"
+     ]
+    ],
+    [
+     "ויקבץ יהוא",
+     [
+      "2Kgs 10:18"
+     ]
+    ],
+    [
+     "מחזיקים",
+     [
+      "2Kgs 12:8"
+     ]
+    ],
+    [
+     "ויצא אלהם אליקים",
+     [
+      "2Kgs 18:18"
+     ]
+    ],
+    [
+     "וגליתי ערותך",
+     [
+      "Ezek 16:37"
+     ]
+    ],
+    [
+     "את זקני ישראל",
+     [
+      "Ezek 20:3"
+     ]
+    ],
+    [
+     "שקוצי",
+     [
+      "Ezek 20:7"
+     ]
+    ],
+    [
+     "מה הבמה",
+     [
+      "Ezek 20:29"
+     ]
+    ],
+    [
+     "על הדם ושלאחריו",
+     [
+      "Ezek 33:25",
+      "Ezek 33:27"
+     ],
+     "„על הדם“ und die nächste Stelle."
+    ],
+    [
+     "דבר אלהם ראש פסוק",
+     [
+      "Ezek 37:19"
+     ],
+     "„דבר אלהם“ am Versanfang."
+    ],
+    [
+     "ואמרת אלהם ריש פסוק",
+     [],
+     "(Doppelt geschrieben.)"
+    ],
+    [
+     "ואמרת אלהם ריש פסוק דזכריה",
+     [
+      "Zech 1:3"
+     ],
+     "„ואמרת אלהם“ am Versanfang, in Sacharja."
+    ]
+   ]
+  }
+ ]
+}

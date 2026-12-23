@@ -1,0 +1,762 @@
+{
+ "mp": [
+  {
+   "stelle": "20:12",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ב בסיפ",
+   "de": "Zweimal in diesem Buch.",
+   "belege": [
+    "Ezek 20:12",
+    "Ezek 20:21"
+   ]
+  },
+  {
+   "stelle": "20:12",
+   "woerter": [
+    12,
+    13,
+    14
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Lev 21:23",
+    "Lev 22:9",
+    "Lev 22:16",
+    "Ezek 20:12"
+   ]
+  },
+  {
+   "stelle": "20:13",
+   "woerter": [
+    14
+   ],
+   "note": "כה בסיפ",
+   "de": "25-mal in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Zahlzeichen ist als 25 oder 28 (כח) lesbar. Im Bibeltext steht אֹתָם in Ezechiel 24-mal defektiv."
+  },
+  {
+   "stelle": "20:13",
+   "woerter": [
+    19
+   ],
+   "note": "ב חס וכל אור כות",
+   "de": "Zweimal defektiv, und in der ganzen Tora ebenso.",
+   "belege": [
+    "Ezek 20:13",
+    "Ezek 22:8"
+   ],
+   "bemerkung": "In der Tora steht שבתתי immer defektiv: Ex 31,13; Lev 19,3; 19,30; 26,2."
+  },
+  {
+   "stelle": "20:14",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 20:14",
+    "Dan 8:27"
+   ],
+   "bemerkung": "So mit Qamets (וָאֶעֱשֶׂה)."
+  },
+  {
+   "stelle": "20:15",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "bemerkung": "Das Zahlzeichen kann auch als ח gelesen werden. Gezählt ist „die Hand erheben“ ohne את: Ez 20,5 (zweimal); 20,6; 20,15; 44,12."
+  },
+  {
+   "stelle": "20:15",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: הָבִיא findet sich siebenmal (Gen 18,19; Dtn 6,23; 2 Sam 17,14; Jes 1,13; Jer 17,18; 17,24; Ez 20,15). Vermutlich ist ה zu lesen und „zu bringen“ nach למען, לבעבור oder לבלתי gezählt; das trifft fünfmal zu."
+  },
+  {
+   "stelle": "20:17",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Sam 24:11",
+    "Ezek 20:17"
+   ]
+  },
+  {
+   "stelle": "20:17",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 5:4",
+    "Ezek 20:17"
+   ],
+   "bemerkung": "In Ez 16,43 steht עשיתי nur im Ketiv."
+  },
+  {
+   "stelle": "20:18",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:18",
+   "woerter": [
+    5
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": [],
+   "bemerkung": "Das מ der Note ist verkleckst."
+  },
+  {
+   "stelle": "20:19",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Josh 2:16",
+    "2Kgs 6:2",
+    "Ezek 20:19"
+   ],
+   "bemerkung": "So mit Tsere (לֵכוּ)."
+  },
+  {
+   "stelle": "20:20",
+   "woerter": [
+    10,
+    11,
+    12
+   ],
+   "note": "כד סופ פסוק",
+   "de": "24-mal am Versende.",
+   "belege": [],
+   "bemerkung": "Ein weiterer Kringel steht zwischen כי und אני; die Zahl geht für אני יהוה אלהיכם auf."
+  },
+  {
+   "stelle": "20:21",
+   "woerter": [
+    19,
+    20
+   ],
+   "note": "ב בסיפ",
+   "de": "Zweimal in diesem Buch.",
+   "belege": [
+    "Ezek 20:12",
+    "Ezek 20:21"
+   ]
+  },
+  {
+   "stelle": "20:22",
+   "woerter": [
+    1
+   ],
+   "note": "ב בטע",
+   "de": "Zweimal mit diesem Akzent.",
+   "belege": [
+    "Ezek 20:22",
+    "Amos 1:8"
+   ],
+   "bemerkung": "Gemeint ist die Betonung auf der vorletzten Silbe, wie in Am 1,8."
+  },
+  {
+   "stelle": "20:23",
+   "woerter": [
+    1
+   ],
+   "note": "ג ראש פסוק בסיפ",
+   "de": "Dreimal am Versanfang in diesem Buch.",
+   "belege": [
+    "Ezek 16:52",
+    "Ezek 20:23",
+    "Ezek 31:17"
+   ]
+  },
+  {
+   "stelle": "20:25",
+   "woerter": [
+    10
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Josh 9:21",
+    "Isa 26:14",
+    "Isa 26:19",
+    "Isa 38:16",
+    "Ezek 20:25",
+    "Zech 1:5",
+    "Job 21:7"
+   ]
+  },
+  {
+   "stelle": "20:26",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Diese Form kommt nur hier vor. Vermutlich sind „Gaben“ mit Endung gezählt; davon finden sich aber fünf: Lev 23,38; Num 18,29; Ez 20,26; 20,31; 20,39."
+  },
+  {
+   "stelle": "20:26",
+   "woerter": [
+    7
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Judg 5:30",
+    "1Chr 2:44",
+    "Isa 46:3",
+    "Ezek 20:26",
+    "Prov 30:16"
+   ],
+   "bemerkung": "So mit Qamets oder Patach; siehe Masora magna."
+  },
+  {
+   "stelle": "20:26",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:26",
+   "woerter": [
+    12
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Lev 23:43",
+    "1Kgs 14:2",
+    "2Chr 6:29",
+    "2Chr 6:33",
+    "Isa 44:9",
+    "Isa 45:6",
+    "Jer 31:34",
+    "Ezek 20:26",
+    "Hos 9:7",
+    "Ps 9:21",
+    "Ps 78:6",
+    "Neh 4:5"
+   ]
+  },
+  {
+   "stelle": "20:27",
+   "woerter": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 3:1",
+    "Ezek 20:27"
+   ]
+  },
+  {
+   "stelle": "20:27",
+   "woerter": [
+    16
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 19:6",
+    "Isa 37:6",
+    "Ezek 20:27"
+   ]
+  },
+  {
+   "stelle": "20:28",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "2Kgs 3:19",
+    "2Kgs 3:25",
+    "Isa 44:23",
+    "Ezek 20:28",
+    "Ezek 21:3"
+   ]
+  },
+  {
+   "stelle": "20:28",
+   "woerter": [
+    29
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:29",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Sam 2:14",
+    "Ezek 20:29"
+   ]
+  },
+  {
+   "stelle": "20:29",
+   "woerter": [
+    9
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "2Sam 18:9",
+    "2Sam 18:18",
+    "Ezek 20:29",
+    "Ezra 2:61",
+    "Neh 7:63"
+   ],
+   "bemerkung": "Gezählt ist die Form וַיִּקָּרֵא."
+  },
+  {
+   "stelle": "20:30",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:31",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 10:16",
+    "Ezek 20:31"
+   ]
+  },
+  {
+   "stelle": "20:31",
+   "woerter": [
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Lev 23:38",
+    "Num 18:29",
+    "Ezek 20:31",
+    "Ezek 20:39"
+   ],
+   "bemerkung": "Gezählt ist מתנתיכם, auch mit ב. Ein weiterer Kringel steht am Zeilenende nach בהעביר."
+  },
+  {
+   "stelle": "20:31",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ל בטע",
+   "de": "Einmalig mit diesem Akzent.",
+   "belege": [],
+   "bemerkung": "In 20,30 stehen dieselben Wörter mit anderem Akzent."
+  },
+  {
+   "stelle": "20:31",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ט מיחד",
+   "de": "Neunmal für sich.",
+   "belege": [
+    "Gen 19:37",
+    "Gen 19:38",
+    "Gen 35:20",
+    "2Sam 19:25",
+    "2Kgs 10:27",
+    "2Chr 8:16",
+    "2Chr 20:26",
+    "2Chr 35:25",
+    "Ezek 20:31"
+   ],
+   "bemerkung": "Gezählt ist עד היום („bis heute“) ohne הזה. Nicht mitgerechnet sind Ri 18,1; Neh 8,17 und 8,18, wo ein anderes Wort היום näher bestimmt."
+  },
+  {
+   "stelle": "20:32",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Wort steht noch in Jes 33,11 und Ez 11,5. Vermutlich ist על רוחכם gemeint, das nur hier vorkommt."
+  },
+  {
+   "stelle": "20:32",
+   "woerter": [
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 8:20",
+    "2Kgs 17:11",
+    "Ezek 20:32"
+   ]
+  },
+  {
+   "stelle": "20:32",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "20:23",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "גם ג ראש פסוק בסיפ",
+     [],
+     "Dreimal am Versanfang in diesem Buch."
+    ],
+    [
+     "גם את שאי כלמתך",
+     [
+      "Ezek 16:52"
+     ]
+    ],
+    [
+     "גם אני נשאתי",
+     [
+      "Ezek 20:23"
+     ]
+    ],
+    [
+     "גם הם אתו",
+     [
+      "Ezek 31:17"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "20:25",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "יחיו ז",
+     [],
+     "Siebenmal."
+    ],
+    [
+     "הנשיאים יחיו",
+     [
+      "Josh 9:21"
+     ]
+    ],
+    [
+     "מתים בל יחיו",
+     [
+      "Isa 26:14"
+     ]
+    ],
+    [
+     "יחיו מתיך נבלתי יקומון",
+     [
+      "Isa 26:19"
+     ]
+    ],
+    [
+     "יהוה עליהם יחיו",
+     [
+      "Isa 38:16"
+     ]
+    ],
+    [
+     "ומשפטים לא יחיו",
+     [
+      "Ezek 20:25"
+     ]
+    ],
+    [
+     "אבותיכם איה הם",
+     [
+      "Zech 1:5"
+     ]
+    ],
+    [
+     "מדוע רשעים יחיו",
+     [
+      "Job 21:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "20:26",
+   "woerter": [
+    7
+   ],
+   "bemerkung": "Mit Patach (רַחַם) steht das Wort in Ri 5,30 und 1 Chr 2,44.",
+   "teile": [
+    [
+     "רחם ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ימצאו",
+     [
+      "Judg 5:30"
+     ]
+    ],
+    [
+     "העמוסים",
+     [
+      "Isa 46:3"
+     ]
+    ],
+    [
+     "במתנותם",
+     [
+      "Ezek 20:26"
+     ]
+    ],
+    [
+     "ושמע",
+     [
+      "1Chr 2:44"
+     ]
+    ],
+    [
+     "ועצר",
+     [
+      "Prov 30:16"
+     ]
+    ],
+    [
+     "וחד ברכת שדים ורחם",
+     [
+      "Gen 49:25"
+     ],
+     "Und einmal ורחם."
+    ],
+    [
+     "ב פת וחד קמצ",
+     [],
+     "Zweimal mit Patach und einmal mit Qamets."
+    ]
+   ]
+  },
+  {
+   "stelle": "20:26",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "ידעו יב",
+     [],
+     "Zwölfmal."
+    ],
+    [
+     "דורתיכם",
+     [
+      "Lev 23:43"
+     ]
+    ],
+    [
+     "והשתנית",
+     [
+      "1Kgs 14:2"
+     ]
+    ],
+    [
+     "יצרי",
+     [
+      "Isa 44:9"
+     ]
+    ],
+    [
+     "וממערב",
+     [
+      "Isa 45:6"
+     ]
+    ],
+    [
+     "ילמדו",
+     [
+      "Jer 31:34"
+     ]
+    ],
+    [
+     "ואטמא",
+     [
+      "Ezek 20:26"
+     ]
+    ],
+    [
+     "באו",
+     [
+      "Hos 9:7"
+     ]
+    ],
+    [
+     "תפלה",
+     [
+      "2Chr 6:29"
+     ]
+    ],
+    [
+     "תשמע דדברי ימ",
+     [
+      "2Chr 6:33"
+     ],
+     "… in der Chronik."
+    ],
+    [
+     "שיתה יהוה",
+     [
+      "Ps 9:21"
+     ]
+    ],
+    [
+     "למען",
+     [
+      "Ps 78:6"
+     ]
+    ],
+    [
+     "צרינו",
+     [
+      "Neh 4:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "20:28",
+   "woerter": [
+    15,
+    16
+   ],
+   "teile": [
+    [
+     "וכל עץ ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "והערים",
+     [
+      "2Kgs 3:25"
+     ]
+    ],
+    [
+     "והכיתם",
+     [
+      "2Kgs 3:19"
+     ]
+    ],
+    [
+     "רנו שמים",
+     [
+      "Isa 44:23"
+     ]
+    ],
+    [
+     "ליער הנגב",
+     [
+      "Ezek 21:3"
+     ]
+    ],
+    [
+     "ואביאם",
+     [
+      "Ezek 20:28"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "20:29",
+   "woerter": [
+    7,
+    8
+   ],
+   "teile": [
+    [
+     "הבאים שם ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "הבאים שם בשלה",
+     [
+      "1Sam 2:14"
+     ]
+    ],
+    [
+     "מה הבמה",
+     [
+      "Ezek 20:29"
+     ]
+    ]
+   ]
+  }
+ ]
+}

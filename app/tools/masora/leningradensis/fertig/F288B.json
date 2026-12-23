@@ -1,0 +1,850 @@
+{
+ "mp": [
+  {
+   "stelle": "23:22",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "יב בטע בסיפ",
+   "de": "Zwölfmal mit diesem Akzent in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: אמר mit Zarqa steht in Ezechiel nur achtmal (11,7; 11,16; 11,17; 12,23; 20,5; 21,29; 23,22; 24,21)."
+  },
+  {
+   "stelle": "23:23",
+   "woerter": [
+    5
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Jer 50:21",
+    "Ezek 23:23"
+   ]
+  },
+  {
+   "stelle": "23:23",
+   "woerter": [
+    6
+   ],
+   "note": "ב ומל",
+   "de": "Zweimal, und plene geschrieben.",
+   "belege": [
+    "Isa 22:5",
+    "Ezek 23:23"
+   ]
+  },
+  {
+   "stelle": "23:23",
+   "woerter": [
+    18
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "1Sam 9:22",
+    "Ezek 23:23"
+   ]
+  },
+  {
+   "stelle": "23:24",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Auf gleicher Höhe trägt in der Nachbarspalte auch העמקה (23,32) einen Kringel, am Rand steht aber nur ein ל. Beide Wörter kommen nur einmal vor."
+  },
+  {
+   "stelle": "23:25",
+   "woerter": [
+    9
+   ],
+   "note": "ב ומל",
+   "de": "Zweimal, und plene geschrieben.",
+   "belege": [
+    "Isa 5:23",
+    "Ezek 23:25"
+   ]
+  },
+  {
+   "stelle": "23:25",
+   "woerter": [
+    12
+   ],
+   "note": "ח מל",
+   "de": "Achtmal plene.",
+   "belege": [
+    "Ezek 23:25",
+    "Ezek 29:5",
+    "Ezek 38:20",
+    "Ezek 39:4",
+    "Ezek 39:5",
+    "Job 31:22",
+    "Eccl 9:12",
+    "Esth 6:13"
+   ]
+  },
+  {
+   "stelle": "23:25",
+   "woerter": [
+    18
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Lev 6:9",
+    "Lev 6:16",
+    "Lev 6:19",
+    "Lev 6:23",
+    "Lev 11:47",
+    "Ezek 23:25",
+    "Zeph 1:18",
+    "Zeph 3:8",
+    "Zech 9:4"
+   ]
+  },
+  {
+   "stelle": "23:26",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:27",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "23:27",
+   "woerter": [
+    10
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "Isa 49:18",
+    "Isa 60:4",
+    "Jer 3:2",
+    "Jer 4:30",
+    "Ezek 23:27",
+    "Ezek 23:40",
+    "Song 1:15",
+    "Song 4:1",
+    "Song 6:5",
+    "Song 7:5",
+    "Ruth 2:9"
+   ],
+   "bemerkung": "Gezählt ist das Wort als weibliche Form („deine Augen“, zu einer Frau)."
+  },
+  {
+   "stelle": "23:28",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 16:37",
+    "Ezek 23:28"
+   ],
+   "bemerkung": "Gezählt ist die weibliche Form."
+  },
+  {
+   "stelle": "23:29",
+   "woerter": [
+    2
+   ],
+   "note": "יז מל בליש",
+   "de": "17-mal plene in dieser Bedeutung.",
+   "belege": [],
+   "bemerkung": "„In dieser Bedeutung“ heißt: als weibliche Form. Siehe die Masora magna."
+  },
+  {
+   "stelle": "23:29",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:30",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht hinter עשה am Zeilenende. Vermutlich ist עָשֹׂה gezählt, wo keine weitere Form desselben Verbs folgt: so nur 2 Kön 3,16 und hier; insgesamt steht עָשֹׂה achtmal."
+  },
+  {
+   "stelle": "23:30",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:30",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Num 5:20",
+    "Ezek 23:30"
+   ]
+  },
+  {
+   "stelle": "23:31",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:32",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:32",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:33",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:34",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich nur zwei Stellen (Ez 23,34; Rut 2,9)."
+  },
+  {
+   "stelle": "23:34",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:34",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:34",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:35",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:35",
+   "woerter": [
+    17,
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Der Kringel steht am Anfang von תזנותיך; einmalig ist die Verbindung mit ואת."
+  },
+  {
+   "stelle": "23:36",
+   "woerter": [
+    6
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Ezek 20:4",
+    "Ezek 23:36"
+   ]
+  },
+  {
+   "stelle": "23:36",
+   "woerter": [
+    12
+   ],
+   "note": "יד",
+   "de": "14-mal.",
+   "belege": [
+    "Gen 19:8",
+    "Gen 26:18",
+    "Gen 31:5",
+    "Exod 1:18",
+    "Num 27:7",
+    "1Sam 9:11",
+    "2Chr 18:16",
+    "Isa 34:17",
+    "Ezek 23:36",
+    "Ezek 34:23",
+    "Ezek 42:6",
+    "Job 30:24",
+    "Ruth 1:9"
+   ],
+   "bemerkung": "Gezählt ist das hebräische Wort, nicht das gleich geschriebene aramäische in Daniel und Esra. In Gen 26,18 steht es zweimal."
+  },
+  {
+   "stelle": "23:36",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:37",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 31:43",
+    "Ezek 16:45",
+    "Ezek 23:37"
+   ]
+  },
+  {
+   "stelle": "23:38",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 34:27",
+    "Ezek 23:38",
+    "Ps 79:1"
+   ]
+  },
+  {
+   "stelle": "23:39",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:39",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:40",
+   "woerter": [
+    1
+   ],
+   "note": "ט רא פסו",
+   "de": "Neunmal am Versanfang.",
+   "belege": [
+    "Lev 26:44",
+    "Ezek 23:40",
+    "Hab 2:5",
+    "Ps 78:31",
+    "Job 19:4",
+    "Job 36:16",
+    "Ezra 5:10",
+    "Ezra 5:14",
+    "Ezra 6:5"
+   ]
+  },
+  {
+   "stelle": "23:40",
+   "woerter": [
+    9
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Kgs 14:6",
+    "Jer 49:14",
+    "Ezek 3:5",
+    "Ezek 23:40"
+   ]
+  },
+  {
+   "stelle": "23:40",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:40",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:41",
+   "woerter": [
+    4
+   ],
+   "note": "ג ומל",
+   "de": "Dreimal, und plene geschrieben.",
+   "belege": [
+    "Judg 18:21",
+    "Ezek 23:41",
+    "Ps 45:14"
+   ]
+  },
+  {
+   "stelle": "23:41",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 16:18",
+    "Ezek 23:41"
+   ]
+  },
+  {
+   "stelle": "23:42",
+   "woerter": [
+    10
+   ],
+   "note": "סבאים ק",
+   "de": "Zu lesen (Qere): „סבאים“.",
+   "belege": []
+  },
+  {
+   "stelle": "23:43",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:43",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Dieses ל steht am linken Rand neben der Lesart עתה."
+  },
+  {
+   "stelle": "23:43",
+   "woerter": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "עתה יזנו ק",
+   "de": "Zu lesen (Qere): „עתה יזנו“.",
+   "belege": []
+  },
+  {
+   "stelle": "23:43",
+   "woerter": [
+    8
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Diese Schreibung ohne Jod findet sich nur hier."
+  },
+  {
+   "stelle": "23:44",
+   "woerter": [
+    13
+   ],
+   "note": "ל כת בנב",
+   "de": "Einmalig so geschrieben in den Propheten.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Auflösung von בנב („in den Propheten“) ist nicht sicher. Die Mehrzahl אִשֹּׁת kommt nur hier vor."
+  },
+  {
+   "stelle": "23:45",
+   "woerter": [
+    1
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Num 16:2",
+    "Judg 9:9",
+    "Judg 9:13",
+    "1Sam 22:6",
+    "1Kgs 11:17",
+    "Jer 26:22",
+    "Ezek 23:45",
+    "Eccl 9:14",
+    "Neh 1:2",
+    "Neh 2:12"
+   ]
+  },
+  {
+   "stelle": "23:45",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 16:38",
+    "Ezek 23:45"
+   ],
+   "bemerkung": "In Ez 23,45 steht das Wort zweimal, das zweite Mal defektiv."
+  },
+  {
+   "stelle": "23:45",
+   "woerter": [
+    15
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Wort steht nur 23,37 und 23,45; vermutlich ist ידיהן in 23,42 mitgezählt. Auch in 23,37 trägt es einen Kringel, die Note am Rand ist dort verwischt."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "23:16",
+   "woerter": [
+    4
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite. Gezählt ist die Form mit Tsere (למראֵה).",
+   "teile": [
+    [
+     "למראה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ולא למראה עיניו",
+     [
+      "Isa 11:3"
+     ]
+    ],
+    [
+     "ותעגבה עליהם",
+     [
+      "Ezek 23:16"
+     ]
+    ],
+    [
+     "ותריין למראה",
+     [],
+     "Und zweimal למראֶה (mit Segol)."
+    ],
+    [
+     "נחמד למראה",
+     [
+      "Gen 2:9"
+     ]
+    ],
+    [
+     "מזבח גדול למראה",
+     [
+      "Josh 22:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "23:23",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "ושוע ב ומל",
+     [],
+     "Zweimal, und plene geschrieben."
+    ],
+    [
+     "פקוד ושוע וקוע",
+     [
+      "Ezek 23:23"
+     ]
+    ],
+    [
+     "ושוע אל ההר",
+     [
+      "Isa 22:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "23:23",
+   "woerter": [
+    18
+   ],
+   "bemerkung": "Geschrieben ist מקבות; im Bibeltext heißt es מקום. In 1 Sam 9,22 steht das Wort mit Artikel (הקרואים).",
+   "teile": [
+    [
+     "וקרואים ב מל",
+     [],
+     "Zweimal plene."
+    ],
+    [
+     "ויתן להם מקבות",
+     [
+      "1Sam 9:22"
+     ]
+    ],
+    [
+     "שלשים וקרואים",
+     [
+      "Ezek 23:23"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "23:25",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "יסירו ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "וצדקת צדיקים",
+     [
+      "Isa 5:23"
+     ]
+    ],
+    [
+     "ונתתי קנאתי",
+     [
+      "Ezek 23:25"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "23:29",
+   "woerter": [
+    2
+   ],
+   "unsicher": true,
+   "bemerkung": "Aufgezählt sind nur 16 Stichworte. ורגמו עליהן steht so in 23,47; gemeint ist wohl 16,40 (ורגמו אותך).",
+   "teile": [
+    [
+     "אותך יז מל בליש נקבה",
+     [],
+     "17-mal plene als weibliche Form."
+    ],
+    [
+     "אשתו",
+     [
+      "Gen 39:9"
+     ]
+    ],
+    [
+     "לאלה ולשבעה",
+     [
+      "Num 5:21"
+     ]
+    ],
+    [
+     "נשרף אותך",
+     [
+      "Judg 14:15"
+     ]
+    ],
+    [
+     "הנני נשפט",
+     [
+      "Jer 2:35"
+     ]
+    ],
+    [
+     "הנוטע אותך",
+     [
+      "Jer 11:17"
+     ]
+    ],
+    [
+     "כל מאהביך",
+     [
+      "Jer 30:14"
+     ]
+    ],
+    [
+     "ומולדותיך ביום",
+     [
+      "Ezek 16:4"
+     ]
+    ],
+    [
+     "והפשיטו",
+     [
+      "Ezek 16:39"
+     ]
+    ],
+    [
+     "ורגמו עליהן",
+     [
+      "Ezek 16:40"
+     ]
+    ],
+    [
+     "השאטות אותך",
+     [
+      "Ezek 16:57"
+     ]
+    ],
+    [
+     "וזכרתי אני",
+     [
+      "Ezek 16:60"
+     ]
+    ],
+    [
+     "ועשיתי",
+     [
+      "Ezek 16:59"
+     ]
+    ],
+    [
+     "היעמד לבך",
+     [
+      "Ezek 22:14"
+     ]
+    ],
+    [
+     "והפיצותי",
+     [
+      "Ezek 22:15"
+     ]
+    ],
+    [
+     "בחמה",
+     [
+      "Ezek 23:25"
+     ]
+    ],
+    [
+     "בשנאה",
+     [
+      "Ezek 23:29"
+     ]
+    ],
+    [
+     "ושאר אותך חס בליש נקבה",
+     [],
+     "Und die übrigen אתך sind als weibliche Form defektiv."
+    ]
+   ]
+  },
+  {
+   "stelle": "23:38",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "טמאו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "אשר טמאו אחותם",
+     [
+      "Gen 34:27"
+     ]
+    ],
+    [
+     "טמאו את מקדשי",
+     [
+      "Ezek 23:38"
+     ]
+    ],
+    [
+     "את היכל קדשך",
+     [
+      "Ps 79:1"
+     ]
+    ]
+   ]
+  }
+ ]
+}

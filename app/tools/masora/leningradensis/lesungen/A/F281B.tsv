@@ -1,0 +1,48 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	12:9	3	הלא	ח חס בסיפ	ח חסר בסיפרא	Ez 12,9; Ez 17,12; Ez 18,25; Ez 18,29; Ez 21,5; Ez 24,19; Ez 26,15	sicher	Zählung im Datensatz 7
+mp	1	12:10	1,2	אמר אליהם	ד		Ez 12,10; Ez 12,23; Ez 12,28; Ez 33,25	sicher	mit כה אמר אדני יהוה, siehe mm unten
+mp	1	12:10	11,12,13	וכל בית ישראל	יב		2 Sam 6,5; 2 Sam 6,15; Jer 9,25; Ez 11,15; Ez 12,10; Ez 37,16	unsicher	Zählung nur 6; Kringel am Zeilenanfang vor בית
+mp	1	12:11	3	מופתכם	ל			sicher	
+mp	1	12:11	9,10	בגולה בשבי	ל			sicher	
+mp	1	12:12	1,2	והנשיא אשר	ל			unsicher	kein Kringel sichtbar; Note auf Höhe der Zeile והנשיא אשר בתוכם אל; והנשיא allein 2 mal
+mp	1	12:12	19	לעין	ב חד פת	ב חד פתח	Num 34,11; Ez 12,12	sicher	siehe mm unten
+mp	1	12:13	9	בבלה	כט			sicher	Zählung 28; Kringel über ויצא (12,12) ohne eigene Note am Rand (mm: ג)
+mp	1	12:14	4	עזרה	יו ק	עזרו קרי		sicher	Qere
+mp	1	12:14	4	עזרה	ל			sicher	Kringel über עזרה; Note durch Strich von der ד-Note der Nachbarspalte getrennt
+mp	1	12:14	8	אזרה	ג		Lev 26,33; Ez 5,12; Ez 12,14	sicher	
+mp	1	12:14	12	אריק	ד		Ex 15,9; Ez 5,2; Ez 5,12; Ez 12,14	sicher	
+mp	1	12:16	1	והותרתי	ב ראש פסוק		Ez 6,8; Ez 12,16	sicher	
+mp	1	12:16	12	תועבותיהם	ג מל	ג מלא	Jer 16,18; Ez 11,21; Ez 12,16	sicher	zählt mit ותועבותיהם
+mp	1	12:16	15,16	באו שם	כב			unsicher	erster Buchstabe eher כ als י; bei 11,16 dieselbe Note als יב gelesen; Zählung באו שם 3 mal
+mp	2	12:18	5	תאכל	יז			unsicher	Zählung: תֹּאכֵל 9 mal
+mp	2	12:18	7	ברגזה	ל			sicher	
+mp	2	12:19	11,12	אל אדמת	ח		Ez 12,19; Ez 20,42; Ez 21,7; Ez 25,6; Ez 37,12	unsicher	Zählung nur 5; ein weiterer Kringel zwischen אמר und אדני (12,19) ohne eigene Note
+mp	2	12:19	17	ומימיהם	ל			sicher	
+mp	2	12:19	21	תשם	ב		Gen 47,19; Ez 12,19	sicher	siehe mm oben; 1 Sam 9,20 תָּשֶׂם nicht gezählt
+mp	2	12:19	23	ממלאה	ב		Ez 12,19; Ez 32,15	sicher	siehe mm oben; ב mit angehängtem Punkt
+mp	2	12:22	7,8,9	על אדמת ישראל	ו בסיפ	ו בסיפרא	Ez 12,22; Ez 18,2; Ez 33,24; Ez 36,6; Ez 38,18; Ez 38,19	sicher	
+mp	2	12:23	1,2,3	לכן אמר אליהם	ד		Ez 12,23; Ez 12,28; Ez 33,25	unsicher	Kringel zwischen לכן und אמר; Zählung mit לכן 3 mal, ohne לכן auch Ez 12,10
+mp	2	12:24	9	חלק	ג		Gen 27,11; Ez 12,24; Spr 26,28	sicher	Form חָלָק
+mp	2	12:24	10,11,12	בתוך בית ישראל	ל			sicher	zwei Kringel; siehe mm oben; weiterer Kringel über את אשר (12,25) ohne eigene Note
+mp	3	12:25	9	ויעשה	ב		Ez 12,25; Ez 12,28	sicher	Form וְיֵעָשֶׂה
+mp	3	12:25	19	ועשיתיו	ל			sicher	
+mp	3	12:27	13	ולעתים	ל			sicher	
+mp	3	12:27	14	רחוקות	ל מל	ל מלא		sicher	
+mp	3	12:28	8,9	לא תמשך	ב		Ez 12,25; Ez 12,28	sicher	
+mp	3	12:28	16	ויעשה	ב		Ez 12,25; Ez 12,28	sicher	
+mp	3	13:2	7	הנבאים	ל	ל קמץ		sicher	Qamets unter dem ל
+mp	3	13:3	12	רוחם	ג		Ri 8,3; Ez 13,3; Ps 104,29	sicher	
+mp	3	13:4	2	בחרבות	ב	ב קמץ	Jes 48,21; Ez 13,4	sicher	Qamets unter dem ב
+mp	3	13:5	3	בפרצות	ל			sicher	
+mp	3	13:5	4	ותגדרו	ל			sicher	
+mp	3	13:5	6,7,8	על בית ישראל	יג		Jer 3,18; Ez 13,5; Ez 39,29	unsicher	Zahl deutlich; Zählung nur 3
+mp	3	13:6	6,7	נאם יהוה	ד בס	ד בסיפרא	Ez 13,6; Ez 13,7; Ez 16,58; Ez 37,14	sicher	
+mp	3	13:6	11	ויחלו	ב		Ez 13,6; Ijob 29,23	sicher	
+mm	oben	12:24	10,11,12	בתוך בית ישראל	כל קריה בתוך בני ישראל ב מ א ובתוך בני ישראל דועבד הלוי הוא וכל שאר קריה בתוך בני ישראל ב מ א בתוך בית ישראל כי לא יהיה עוד כל חזון שוא ומקסם כזב	... בר מן אחד ...	דועבד הלוי הוא = Num 18,23 | כי לא יהיה עוד כל חזון שוא ומקסם = Ez 12,24	sicher	zweites בתוך ב?? ישראל am Zeilenanfang wohl בני geschrieben, gemeint בית; כזב geschrieben statt חלק
+mm	oben	12:19	23	ממלאה	ממלאה ב למען תשם ארצה ממלאה בתתי את ארץ מצרים		למען תשם ארצה = Ez 12,19 | בתתי את ארץ מצרים = Ez 32,15	sicher	
+mm	oben	12:19	21	תשם	תשם ב חד פתח וחד קמץ למען תשם ארצם והאדמה לא תשם וחד ותשם ארץ ומלאה		למען תשם ארצה = Ez 12,19 | והאדמה לא תשם = Gen 47,19 | ותשם ארץ ומלאה = Ez 19,7	sicher	ארצם so (statt ארצה)
+mm	unten	12:10	1,2,3,4,5,6	אמר אליהם כה אמר אדני יהוה	אמר אליהם כה אמר אדני יהוה ד הנשיא השבתי את לא תמשך עוד על הדם קדמי חס לכן	... קדמיה חסר לכן	הנשיא = Ez 12,10 | השבתי את = Ez 12,23 | לא תמשך עוד = Ez 12,28 | על הדם = Ez 33,25	sicher	
+mm	unten	12:12	19	לעין	לעין ב בתרי לישני ב חד פת וחד קמ מקום לעין אשר לא יראה	... חד פתח וחד קמץ	מקום (לעין) = Num 34,11 | אשר לא יראה = Ez 12,12	unsicher	מקום so, gemeint wohl מקדם לעין; nach לישני ein ב-ähnliches Zeichen
+mm	unten	12:7	4	צויתי	צויתי ה כי כן כי כן ואעש ואעש ונבאתי		כי כן = Lev 8,35; Lev 10,13 | ואעש = Ez 12,7; Ez 24,18 | ונבאתי = Ez 37,7	sicher	Bezugswort steht auf dem vorigen Blatt (F281A)
+mm	unten	12:14	8	אזרה	אזרה ג ואתכם והשלושית וכל אגפיו		ואתכם = Lev 26,33 | והשלישית = Ez 5,12 | וכל אגפיו = Ez 12,14	sicher	
+mm	unten	12:12	8	ויצא	ויצא ג רפי רובה טרד רוגיא		רפי = Hab 3,5 | רובה = Ez 12,12 | טרד רוגיא = Spr 22,10	unsicher	aramäische Merkworte; Zählung וְיֵצֵא 3 mal (Ez 12,12; Hab 3,5; Spr 22,10); sicher zugeordnet nur טרד רוגיא = Spr 22,10

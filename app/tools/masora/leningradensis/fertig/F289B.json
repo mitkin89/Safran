@@ -1,0 +1,795 @@
+{
+ "mp": [
+  {
+   "stelle": "24:23",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:23",
+   "woerter": [
+    3
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Lev 10:6",
+    "Deut 29:9",
+    "Isa 29:10",
+    "Ezek 24:23",
+    "Ps 24:7",
+    "Ps 24:9"
+   ]
+  },
+  {
+   "stelle": "24:23",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:23",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:24",
+   "woerter": [
+    1
+   ],
+   "note": "ס יד",
+   "de": "Seder: Hier beginnt ein Leseabschnitt, der 14.",
+   "belege": [],
+   "bemerkung": "Die Zahl יד (14) steht in blasserer Tinte unter dem ס."
+  },
+  {
+   "stelle": "24:24",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Name steht auch Ez 1,3; einmalig ist die Verbindung mit והיה oder mit לכם."
+  },
+  {
+   "stelle": "24:24",
+   "woerter": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Drei Kringel verbinden die vier Wörter. Die Verbindung steht aber auch Ez 13,9 und 23,49."
+  },
+  {
+   "stelle": "24:25",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Einmalig ist die Verbindung משא נפשם."
+  },
+  {
+   "stelle": "24:26",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:27",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:27",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Sam 25:24",
+    "Isa 40:27",
+    "Ezek 24:27"
+   ],
+   "bemerkung": "Gezählt ist die Form mit וּ. Ein Leser las ב."
+  },
+  {
+   "stelle": "25:3",
+   "woerter": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 6:3",
+    "Ezek 25:3",
+    "Ezek 36:4"
+   ],
+   "bemerkung": "Der erste Kringel steht zwischen שמעו und דבר, der zweite zwischen אדני und יהוה."
+  },
+  {
+   "stelle": "25:3",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 25:3",
+    "Ezek 35:10"
+   ],
+   "bemerkung": "Der Kringel steht zwischen יען und אמרך; gezählt ist die Verbindung."
+  },
+  {
+   "stelle": "25:3",
+   "woerter": [
+    18
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Josh 13:32",
+    "Ezek 25:3"
+   ]
+  },
+  {
+   "stelle": "25:4",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 23:28",
+    "Ezek 25:4"
+   ]
+  },
+  {
+   "stelle": "25:4",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:4",
+   "woerter": [
+    8
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "bemerkung": "Diese Form steht nur hier. Gezählt sind vermutlich die Formen von טירה mit Waw: 1 Chr 6,39; Ez 25,4; Ez 46,23."
+  },
+  {
+   "stelle": "25:4",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:4",
+   "woerter": [
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:5",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Gen 37:2",
+    "Josh 10:4",
+    "2Kgs 14:6",
+    "2Kgs 14:14",
+    "2Kgs 25:7",
+    "2Chr 25:24",
+    "Jer 2:9",
+    "Jer 25:21",
+    "Ezek 25:5",
+    "Job 42:16"
+   ],
+   "bemerkung": "Gezählt ist die Verbindung mit בְּנֵי („die Söhne von“)."
+  },
+  {
+   "stelle": "25:5",
+   "woerter": [
+    6,
+    7,
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 25:21",
+    "Ezek 25:5"
+   ],
+   "bemerkung": "Gezählt ist die Verbindung mit בְּנֵי („die Söhne von“)."
+  },
+  {
+   "stelle": "25:6",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:6",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:6",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:7",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "לבז ק",
+   "de": "Zu lesen (Qere): „לבז“.",
+   "belege": []
+  },
+  {
+   "stelle": "25:8",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ח בטע בסיפ",
+   "de": "Achtmal mit diesem Akzent in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht ganz: כה אמר mit Tifcha steht in Ezechiel neunmal (2,4; 3,11; 3,27; 7,5; 12,10; 20,27; 23,46; 24,3; 25,8)."
+  },
+  {
+   "stelle": "25:8",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Deut 17:14",
+    "1Sam 8:5",
+    "1Sam 8:20",
+    "Ezek 25:8"
+   ]
+  },
+  {
+   "stelle": "25:9",
+   "woerter": [
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Josh 20:4",
+    "Judg 20:15",
+    "Judg 20:42",
+    "Ezek 25:9"
+   ]
+  },
+  {
+   "stelle": "25:9",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:9",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 56:11",
+    "Ezek 25:9"
+   ]
+  },
+  {
+   "stelle": "25:9",
+   "woerter": [
+    13
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Num 33:49",
+    "Josh 12:3",
+    "Josh 13:20",
+    "Ezek 25:9"
+   ]
+  },
+  {
+   "stelle": "25:9",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:9",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "תימה ק",
+   "de": "Zu lesen (Qere): „וקריתימה“.",
+   "belege": [],
+   "bemerkung": "Am Rand steht nur der Schluss des Wortes."
+  },
+  {
+   "stelle": "25:11",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:12",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 24:6",
+    "Ezek 25:12"
+   ]
+  },
+  {
+   "stelle": "25:12",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 5:19",
+    "Ezek 25:12"
+   ],
+   "bemerkung": "Einmal defektiv, einmal plene; siehe die Masora magna."
+  },
+  {
+   "stelle": "25:13",
+   "woerter": [
+    6
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "25:13",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:14",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:14",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:15",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 25:15",
+    "Ezek 36:5"
+   ]
+  },
+  {
+   "stelle": "25:16",
+   "woerter": [
+    7
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "Isa 40:22",
+    "Isa 51:13",
+    "Ezek 25:16",
+    "Ps 104:2"
+   ],
+   "bemerkung": "Das Zahlzeichen ist beschädigt. In Jes 40,22 steht das Wort mit Artikel."
+  },
+  {
+   "stelle": "25:17",
+   "woerter": [
+    5
+   ],
+   "note": "ל ומל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": [],
+   "bemerkung": "In Ps 39,12 steht das Wort anders punktiert."
+  },
+  {
+   "stelle": "26:1",
+   "woerter": [
+    1
+   ],
+   "note": "חצי הספ",
+   "de": "Mitte des Buches.",
+   "belege": [],
+   "bemerkung": "Mit diesem Vers beginnt die zweite Hälfte: Von den 1273 Versen Ezechiels gehen ihm 636 voraus. Die verzierte Note steht zwischen zwei Spalten; auf gleicher Höhe steht in der anderen 25,10."
+  },
+  {
+   "stelle": "26:2",
+   "woerter": [
+    11
+   ],
+   "note": "ב בסיפ",
+   "de": "Zweimal in diesem Buch.",
+   "belege": [
+    "Ezek 26:2",
+    "Ezek 41:25"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Patach (דַּלְתות); siehe die Masora magna."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "24:17",
+   "woerter": [
+    8
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite.",
+   "teile": [
+    [
+     "חבוש ג ב חסירין וא מל",
+     [],
+     "Dreimal: zweimal defektiv und einmal plene."
+    ],
+    [
+     "ביום חבש",
+     [
+      "Isa 30:26"
+     ]
+    ],
+    [
+     "פארך",
+     [
+      "Ezek 24:17"
+     ]
+    ],
+    [
+     "טמנם בעפר",
+     [
+      "Job 40:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "25:3",
+   "woerter": [
+    18
+   ],
+   "teile": [
+    [
+     "נחל ב חד קמץ וחד פתח",
+     [],
+     "Zweimal: einmal mit Qamets und einmal mit Patach."
+    ],
+    [
+     "אל מקדשי כי נחל",
+     [
+      "Ezek 25:3"
+     ]
+    ],
+    [
+     "אשר נחל משה",
+     [
+      "Josh 13:32"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "25:5",
+   "woerter": [
+    6,
+    7
+   ],
+   "bemerkung": "Das erste Stichwort ist abgerieben, וחביר („und die Parallelstelle“) undeutlich; die zehn Stellen gehen mit der Zählung auf.",
+   "teile": [
+    [
+     "ואת בני י",
+     [],
+     "Zehnmal."
+    ],
+    [
+     "זילפה",
+     [
+      "Gen 37:2"
+     ]
+    ],
+    [
+     "עלו אלי ועז",
+     [
+      "Josh 10:4"
+     ]
+    ],
+    [
+     "המכים",
+     [
+      "2Kgs 14:6"
+     ]
+    ],
+    [
+     "התערבות",
+     [
+      "2Kgs 14:14",
+      "2Chr 25:24"
+     ]
+    ],
+    [
+     "צדקיהו דמלכים",
+     [
+      "2Kgs 25:7"
+     ]
+    ],
+    [
+     "לכן עד אריב",
+     [
+      "Jer 2:9"
+     ]
+    ],
+    [
+     "עמון וחביר",
+     [
+      "Ezek 25:5",
+      "Jer 25:21"
+     ]
+    ],
+    [
+     "ויחי איוב",
+     [
+      "Job 42:16"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "25:5",
+   "woerter": [
+    6,
+    7,
+    8
+   ],
+   "teile": [
+    [
+     "ואת בני עמון ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "את אדום ואת מואב",
+     [
+      "Jer 25:21"
+     ]
+    ],
+    [
+     "ונתתי את רבה לנוה גמלים",
+     [
+      "Ezek 25:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "25:9",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "הישימת ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ויחנו על הירדן",
+     [
+      "Num 33:49"
+     ]
+    ],
+    [
+     "עד ים כנרות",
+     [
+      "Josh 12:3"
+     ]
+    ],
+    [
+     "ובית פעור ואשדות",
+     [
+      "Josh 13:20"
+     ]
+    ],
+    [
+     "לכן הנני פתח את",
+     [
+      "Ezek 25:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "25:12",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "ויאשמו ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "על כן אלה אכלה ארץ",
+     [
+      "Isa 24:6"
+     ]
+    ],
+    [
+     "ויאשמו אשום ונקמו בהם",
+     [
+      "Ezek 25:12"
+     ]
+    ],
+    [
+     "וחד למען יחרבו ויאשמו",
+     [
+      "Ezek 6:6"
+     ],
+     "Und einmal וְיאשמו."
+    ]
+   ]
+  },
+  {
+   "stelle": "25:12",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "אשום ב חד מל וחד חס",
+     [],
+     "Zweimal: einmal plene und einmal defektiv."
+    ],
+    [
+     "אשם הוא אשם",
+     [
+      "Lev 5:19"
+     ]
+    ],
+    [
+     "ויאשמו אשום ונקמו",
+     [
+      "Ezek 25:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "26:2",
+   "woerter": [
+    11
+   ],
+   "bemerkung": "Gezählt ist die Form mit Patach (דַּלְתות). Der Schluss ist verblasst; die drei Ausnahmen sind nicht genannt, vermutlich 2 Chr 4,9; Jer 36,23; Neh 6,1 (דְּלָתות).",
+   "teile": [
+    [
+     "דלתות ב בסיפר",
+     [],
+     "Zweimal in diesem Buch."
+    ],
+    [
+     "נשברה",
+     [
+      "Ezek 26:2"
+     ]
+    ],
+    [
+     "ועשויה אליהן",
+     [
+      "Ezek 41:25"
+     ]
+    ],
+    [
+     "וכל קריה דכותהון ב מ ג",
+     [],
+     "Und in der ganzen Schrift ebenso, außer dreimal."
+    ]
+   ]
+  }
+ ]
+}

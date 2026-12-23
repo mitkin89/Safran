@@ -1,0 +1,44 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	14:4	30	נעניתי	ב		Ez 14,4; Ps 119,107	sicher	
+mp	1	14:4	32	בה	בא ק	Qere בא		sicher	
+mp	1	14:6	10,11	שובו והשיבו	ב		Ez 14,6; Ez 18,30	sicher	Kringel zwischen/über Anfang von והשיבו; Zahl paßt auf die Folge שובו והשיבו
+mp	1	14:6	16	תועבתיכם	ל כת	לית כתיב		sicher	einzige Schreibung תועבתיכם (sonst תועבותיכם)
+mp	1	14:7	1,2	כי איש	כז			unsicher	Lesung כז klar; suche.py zählt nur 20 für כי איש
+mp	1	14:7	4,5	מבית ישראל	ו		Lev 17,3; Lev 17,8; Lev 17,10; Lev 22,18; Ez 14,4; Ez 14,7	sicher	
+mp	1	14:7	6	ומהגר	ל			sicher	
+mp	1	14:7	10	וינזר	ל			sicher	
+mp	1	14:7	29	נענה	ב		Jes 53,7; Ez 14,7	sicher	
+mp	1	14:8	1,2	ונתתי פני	ד		Lev 17,10; Lev 26,17; Ez 14,8	unsicher	Lesung ד; suche.py findet nur 3 ונתתי פני (mit את noch Lev 20,6; Ez 15,7)
+mp	1	14:8	5	והשמתיהו	ל			sicher	
+mp	1	14:9	8	פתיתי	ל			sicher	
+mp	1	14:9	16	והשמדתיו	ל			sicher	
+mp	1	14:10	1	ונשאו	י		Ex 18,22; Num 4,25; Num 11,17; Num 14,33; Ez 14,10; Ez 26,17; Ez 27,32; Ez 44,10; Ez 44,12; Ez 44,13	sicher	
+mp	1	14:10	3	כעון	ב		Ez 14,10 (zweimal)	sicher	beide im selben Vers
+mp	2	14:11	1,2,3	למען לא יתעו	ל			sicher	Kringel auf למען, zwischen למען und לא sowie vor יתעו; Note oben am Rand
+mp	2	14:11	9	יטמאו	ב		Ez 14,11; Ez 37,23	sicher	nur יִטַּמְּאוּ (nicht 5 weitere andersvokalisierte Formen)
+mp	2	14:13	12	ושברתי	ל בטע	לית בטעם		unsicher	kein Kringel erkennbar; ושברתי nur hier mit Betonung auf der vorletzten Silbe
+mp	2	14:13	16	והשלחתי	ג		Lev 26,22; Ez 14,13; Am 8,11	sicher	
+mp	2	14:14	7	דנאל	ג חס	ג חסר	Ez 14,14; Ez 14,20; Ez 28,3	sicher	rechts der Spalte; Schreibung דנאל
+mp	2	14:14	7	דנאל	דניאל ק	Qere דניאל		sicher	
+mp	2	14:15	1	לו	כב			sicher	Zahl der לוּ einschließlich verwandter Formen
+mp	2	14:15	4	אעביר	ג		Ex 33,19; Ez 14,15; Sach 13,2	sicher	
+mp	2	14:15	6	ושכלתה	ל			sicher	Qamets unter dem ל
+mp	2	14:17	4,5,6	על הארץ ההיא	ל בענ	לית בענינא (nur hier im Zusammenhang על, sonst אל הארץ ההיא)		unsicher	letzter Buchstabe verschmiert, Schriftbild auch als בעת lesbar; Kringel über הארץ
+mp	3	14:19	3	אשלח	ט		Gen 38,17; Ex 8,24; Ex 10,10; Ex 23,27; Dtn 32,24; 1 Kön 9,7; 2 Chr 7,13; Ez 5,16; Ez 14,19	sicher	
+mp	3	14:20	2	דנאל	ג חס	ג חסר	Ez 14,14; Ez 14,20; Ez 28,3	sicher	rechts der Spalte
+mp	3	14:20	2	דנאל	דניאל ק	Qere דניאל		sicher	
+mp	3	14:20	11,12,13,14	אם בן אם בת	ל			sicher	Kringel über בן und בת
+mp	3	14:21	1,2,3,4,5	כי כה אמר אדני יהוה	יג		Jes 30,15; Jes 52,4; Ez 14,21; Ez 16,59; Ez 23,28; Ez 23,46; Ez 25,6; Ez 26,7; Ez 26,19; Ez 29,13; Ez 32,11; Ez 34,11; Am 5,3	sicher	
+mp	3	14:21	17,18	אל ירושלם	יג			unsicher	Lesung klar; suche.py zählt 17 אל ירושלם im Tanach, 7 in den Propheten
+mp	3	14:22	4	פלטה	ג חס	ג חסר	Ex 10,5; Ez 14,22; 1 Chr 4,43	sicher	
+mp	3	14:22	5	המוצאים	ב		Ez 14,22; Ez 47,8	sicher	
+mp	3	14:22	9	יוצאים	ד מל	ד מלא	Ez 14,22; Ez 47,8; Ez 47,12; Sach 6,8	sicher	rechts der Spalte; Kringel über יוצאים
+mp	3	14:23	1	ונחמו	ל			sicher	
+mp	3	14:23	11,12	לא חנם	ל			sicher	Kringel vor חנם am Zeilenanfang (לא Ende der Vorzeile)
+mm	oben	14:4	30	נעניתי	נעניתי ב ומל נעניתי לו בה נעניתי עד מאד		נעניתי ב ומל | נעניתי לו בה = Ez 14,4 | נעניתי עד מאד = Ps 119,107	sicher	
+mm	oben	14:7	29	נענה	נענה ב נגש והוא נענה אני יהוה נענה לו		נענה ב | נגש והוא נענה = Jes 53,7 | אני יהוה נענה לו = Ez 14,7	sicher	
+mm	oben	14:21	1,2,3,4,5	כי כה אמר אדני יהוה	כי כה אמר אדני יהוה יג אף כי ארבעת ועשיתי אתך דבזית שנאת העלה עליהם מחאך יד הנני מביא אל צר בתתי דעיר נחרבות אקבץ בבל תבואך בקרתים בשובה ונחת באפס עשקו העיר היוצאת אלף		כי כה אמר אדני יהוה יג | אף כי ארבעת = Ez 14,21 | ועשיתי אתך דבזית = Ez 16,59 | שנאת = Ez 23,28 | העלה עליהם = Ez 23,46 | מחאך יד = Ez 25,6 | הנני מביא אל צר = Ez 26,7 | בתתי דעיר נחרבות = Ez 26,19 | אקבץ = Ez 29,13 | בבל תבואך = Ez 32,11 | בקרתים = Ez 34,11 | בשובה ונחת = Jes 30,15 | באפס עשקו = Jes 52,4 | העיר היוצאת אלף = Am 5,3	sicher	בקרתים eher בקרבתם o. ä. geschrieben
+mm	unten	14:19	3	אשלח	אשלח ט את אימתי מזי רעב והכרתי או דבר ויאמר פרעה יהי כן הן אעצר השמים וא ואשלח את כל האדם	וא = וחד	אשלח ט | את אימתי = Ex 23,27 | מזי רעב = Dtn 32,24 | והכרתי = 1 Kön 9,7 | או דבר = Ez 14,19 | ויאמר פרעה = Ex 8,24 | יהי כן = Ex 10,10 | הן אעצר השמים = 2 Chr 7,13 | וא ואשלח את כל האדם = Sach 8,10	sicher	nur 7 (+1) der 9 Stellen genannt; es fehlen Gen 38,17 und Ez 5,16. Am Zeilenende ein ט-ähnliches Schlußzeichen
+mm	unten	14:20	4	ואיוב	ואיוב ד ונח דניאל וחבירו הבל יפצה פיהו ואיוב עבדי		ואיוב ד | ונח דניאל וחבירו = Ez 14,20; Ez 14,14 | הבל יפצה פיהו = Ijob 35,16 | ואיוב עבדי = Ijob 42,8	sicher	
+mm	unten	14:22	4	פלטה	פלטה ג חס ואכל את יתר הפלטה והנה נותרה בה ובאו הימה		פלטה ג חס | ואכל את יתר הפלטה = Ex 10,5 | והנה נותרה בה = Ez 14,22 | ובאו הימה = Ez 47,8	sicher	ובאו הימה gehört sachlich zur Note המוצאים; dritte defektive Stelle wäre 1 Chr 4,43
+mm	unten	14:22	5	המוצאים	המוצאים ב וסימנהון והנה נותרה בה פליטה ובאו הימה אל הימה		המוצאים ב וסימנהון | והנה נותרה בה פליטה = Ez 14,22 | ובאו הימה אל הימה = Ez 47,8	sicher	פליטה in der Note plene

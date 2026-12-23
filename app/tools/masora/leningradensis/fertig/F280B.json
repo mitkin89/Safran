@@ -1,0 +1,679 @@
+{
+ "mp": [
+  {
+   "stelle": "10:8",
+   "woerter": [
+    1
+   ],
+   "note": "כ",
+   "de": "20-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "10:8",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:9",
+   "woerter": [
+    17
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Exod 24:17",
+    "Lev 13:3",
+    "Lev 13:32",
+    "Num 9:16",
+    "Ezek 10:9",
+    "Dan 1:13",
+    "Dan 8:26"
+   ]
+  },
+  {
+   "stelle": "10:11",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Ezek 10:11",
+    "Ezek 43:16",
+    "Ezek 43:17",
+    "Ezek 46:21"
+   ]
+  },
+  {
+   "stelle": "10:12",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:12",
+   "woerter": [
+    3
+   ],
+   "note": "ל חס",
+   "de": "Einmalig defektiv.",
+   "belege": []
+  },
+  {
+   "stelle": "10:12",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:13",
+   "woerter": [
+    3
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "1Chr 9:19",
+    "Isa 40:3",
+    "Isa 64:6",
+    "Ezek 10:13",
+    "Hab 2:2",
+    "Ps 42:8"
+   ],
+   "bemerkung": "Gezählt ist die Schreibung mit Waw; 1 Chr 9,19 ist es ein Eigenname."
+  },
+  {
+   "stelle": "10:14",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:14",
+   "woerter": [
+    8
+   ],
+   "note": "יו",
+   "de": "16-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Ein Leser las יז (17). Im Bibeltext steht וּפְנֵי 17-mal (Ez 1,10 dreimal, 41,19 zweimal)."
+  },
+  {
+   "stelle": "10:15",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 10:15",
+    "Ezek 10:19"
+   ]
+  },
+  {
+   "stelle": "10:15",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 10:15",
+    "Ezek 10:20"
+   ]
+  },
+  {
+   "stelle": "10:16",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 10:16",
+    "Ezek 20:31"
+   ]
+  },
+  {
+   "stelle": "10:16",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 10:16",
+    "Prov 25:3"
+   ]
+  },
+  {
+   "stelle": "10:16",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ג בנב",
+   "de": "Dreimal in den Propheten.",
+   "belege": [
+    "Judg 1:22",
+    "Ezek 10:16",
+    "Ezek 31:17"
+   ]
+  },
+  {
+   "stelle": "10:17",
+   "woerter": [
+    7,
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:19",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 10:15",
+    "Ezek 10:19"
+   ]
+  },
+  {
+   "stelle": "10:19",
+   "woerter": [
+    19,
+    20
+   ],
+   "note": "כח מיח",
+   "de": "28-mal, besonders (ohne den Gottesnamen unmittelbar davor).",
+   "belege": [],
+   "bemerkung": "Gezählt sind offenbar die Stellen, an denen „Gott Israels“ nicht unmittelbar an den Gottesnamen anschließt."
+  },
+  {
+   "stelle": "10:20",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 10:15",
+    "Ezek 10:20"
+   ]
+  },
+  {
+   "stelle": "10:20",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 50:7",
+    "Jer 32:8",
+    "Ezek 10:20"
+   ]
+  },
+  {
+   "stelle": "10:21",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:22",
+   "woerter": [
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Lev 14:11",
+    "Ezek 10:22",
+    "Ezek 33:31"
+   ]
+  },
+  {
+   "stelle": "11:1",
+   "woerter": [
+    10
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "Ezek 10:19",
+    "Ezek 11:1",
+    "Ezek 47:18",
+    "Zech 14:8"
+   ]
+  },
+  {
+   "stelle": "11:1",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:1",
+   "woerter": [
+    22
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Der Name steht in derselben Form auch Jer 35,3."
+  },
+  {
+   "stelle": "11:1",
+   "woerter": [
+    24
+   ],
+   "note": "ל חס",
+   "de": "Einmalig defektiv.",
+   "belege": []
+  },
+  {
+   "stelle": "11:1",
+   "woerter": [
+    26
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 11:1",
+    "Ezek 11:13"
+   ],
+   "bemerkung": "Ez 11,13 mit „und“."
+  },
+  {
+   "stelle": "11:2",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:2",
+   "woerter": [
+    9
+   ],
+   "note": "ד חס",
+   "de": "Viermal defektiv.",
+   "belege": [],
+   "bemerkung": "Gezählt sind die defektiven Formen von „Berater“, auch Jes 1,26; Nah 1,11 und Esr 8,25."
+  },
+  {
+   "stelle": "11:3",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:5",
+   "woerter": [
+    8,
+    9,
+    10
+   ],
+   "note": "ד בסיפ",
+   "de": "Viermal in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich in Ezechiel nur drei Stellen (Ez 11,5; 21,8; 30,6)."
+  },
+  {
+   "stelle": "11:7",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "יב בטע בסיפ",
+   "de": "Zwölfmal mit diesem Akzent in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Welche Akzentfolge gezählt ist, bleibt offen: „Darum, so spricht“ steht in Ezechiel 25-mal, mit den Akzenten dieser Stelle nur dreimal (Ez 11,7; 21,29; 36,5)."
+  },
+  {
+   "stelle": "11:8",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Num 12:8",
+    "Deut 5:5",
+    "Ezek 11:8"
+   ]
+  },
+  {
+   "stelle": "11:9",
+   "woerter": [
+    1
+   ],
+   "note": "ג רא פסוק",
+   "de": "Dreimal am Versanfang.",
+   "belege": [
+    "Isa 65:9",
+    "Ezek 11:9",
+    "Ezek 20:34"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "10:8",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "Alle 20 Stellen gehen auf; nur mit anderem Anlaut („und es wird erscheinen“) kommt Lev 9,6 hinzu.",
+   "teile": [
+    [
+     "וירא כ וסימנהון",
+     [],
+     "Zwanzigmal, und dies sind ihre Merkworte:"
+    ],
+    [
+     "אל אברם",
+     [
+      "Gen 12:7"
+     ]
+    ],
+    [
+     "ויהי אברם",
+     [
+      "Gen 17:1"
+     ]
+    ],
+    [
+     "באלני ממרא",
+     [
+      "Gen 18:1"
+     ]
+    ],
+    [
+     "והוא אל תרד מצרימה",
+     [
+      "Gen 26:2"
+     ]
+    ],
+    [
+     "בלילה ההוא",
+     [
+      "Gen 26:24"
+     ]
+    ],
+    [
+     "אל יעקב",
+     [
+      "Gen 35:9"
+     ]
+    ],
+    [
+     "ויאסר יוסף",
+     [
+      "Gen 46:29"
+     ]
+    ],
+    [
+     "בלבת אש מתוך הסנה",
+     [
+      "Exod 3:2"
+     ]
+    ],
+    [
+     "ויקהל עליהם קרח",
+     [
+      "Num 16:19"
+     ]
+    ],
+    [
+     "ויהי בהקהל העדה על משה",
+     [
+      "Num 17:7"
+     ]
+    ],
+    [
+     "ויבא משה",
+     [
+      "Lev 9:23",
+      "Num 20:6"
+     ]
+    ],
+    [
+     "וירא יהוה באהל בעמוד",
+     [
+      "Deut 31:15"
+     ]
+    ],
+    [
+     "ומלאך יהוה",
+     [
+      "Judg 6:12"
+     ]
+    ],
+    [
+     "וירכב על כרוב ויעף",
+     [
+      "2Sam 22:11"
+     ]
+    ],
+    [
+     "וירא מלאך יהוה",
+     [
+      "Judg 13:3"
+     ]
+    ],
+    [
+     "אל שלמה וחבירו",
+     [
+      "1Kgs 9:2",
+      "2Chr 7:12"
+     ],
+     "„Dem Salomo“ und die Parallelstelle."
+    ],
+    [
+     "לכרובים תבנית",
+     [
+      "Ezek 10:8"
+     ]
+    ],
+    [
+     "וירא בגבהו",
+     [
+      "Ezek 19:11"
+     ]
+    ],
+    [
+     "וחד וירא אליכם כבוד יי",
+     [
+      "Lev 9:6"
+     ],
+     "Und einmal: „und es wird euch erscheinen …“."
+    ]
+   ]
+  },
+  {
+   "stelle": "10:16",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "לרום ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "לרום מעל",
+     [
+      "Ezek 10:16"
+     ]
+    ],
+    [
+     "שמים",
+     [
+      "Prov 25:3"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "10:20",
+   "woerter": [
+    10
+   ],
+   "bemerkung": "Der Schreiber hat beim zweiten Stichwort כלבים („Hunde“) statt כרובים („Cherubim“) geschrieben.",
+   "teile": [
+    [
+     "ואדע ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ואדע כי לא אבוש",
+     [
+      "Isa 50:7"
+     ]
+    ],
+    [
+     "ואדע כי כלבים המה",
+     [
+      "Ezek 10:20"
+     ]
+    ],
+    [
+     "ואדע כי דבר",
+     [
+      "Jer 32:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "10:22",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "ואותם ג ב מל וחד חס",
+     [],
+     "Dreimal, zweimal plene und einmal defektiv."
+    ],
+    [
+     "והעמיד הכהן המטהר",
+     [
+      "Lev 14:11"
+     ]
+    ],
+    [
+     "ודמות פניהם",
+     [
+      "Ezek 10:22"
+     ]
+    ],
+    [
+     "ויבאו",
+     [
+      "Ezek 33:31"
+     ]
+    ],
+    [
+     "קדמי חסיר",
+     [],
+     "Die erste Stelle ist defektiv."
+    ]
+   ]
+  },
+  {
+   "stelle": "11:2",
+   "woerter": [
+    9
+   ],
+   "bemerkung": "Gezählt sind die defektiven Schreibungen des Wortes „Berater“. Beim vierten Stichwort sind die Buchstaben zusammengezogen.",
+   "teile": [
+    [
+     "ד חסירין בלישנין",
+     [],
+     "Viermal defektiv in diesem Wort."
+    ],
+    [
+     "והיעצים עצת רע",
+     [
+      "Ezek 11:2"
+     ]
+    ],
+    [
+     "ויעציך כבתחלה",
+     [
+      "Isa 1:26"
+     ]
+    ],
+    [
+     "יעץ בליעל",
+     [
+      "Nah 1:11"
+     ]
+    ],
+    [
+     "ויעציו ושריו",
+     [
+      "Ezra 8:25"
+     ]
+    ],
+    [
+     "וכל יעצי דכותהו",
+     [
+      "Isa 19:11",
+      "Job 3:14"
+     ],
+     "Und jedes יעצי („Berater von“) ebenso."
+    ]
+   ]
+  }
+ ]
+}

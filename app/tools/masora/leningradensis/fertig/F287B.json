@@ -1,0 +1,785 @@
+{
+ "mp": [
+  {
+   "stelle": "21:34",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "בחזות steht nur hier. Vermutlich zusammen mit ובחזות (2 Chr 9,29) und לחזות (Ps 27,4) gezählt."
+  },
+  {
+   "stelle": "21:34",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "21:35",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 42:22",
+    "Ezek 21:35"
+   ]
+  },
+  {
+   "stelle": "21:35",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "21:35",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "21:36",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "21:36",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 21:36",
+    "Ps 94:8"
+   ]
+  },
+  {
+   "stelle": "21:37",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 23:16",
+    "Ezek 21:37"
+   ]
+  },
+  {
+   "stelle": "21:37",
+   "woerter": [
+    11,
+    12,
+    13
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: אני יהוה דברתי steht 15-mal, mit vorangehendem כי fünfmal."
+  },
+  {
+   "stelle": "22:2",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "כד בסיפ",
+   "de": "24-mal in diesem Buch.",
+   "belege": [],
+   "bemerkung": "So steht es in Ezechiel 23-mal; auf 24 kommt man, wenn אתה בן אדם ohne Waw (Ez 43,10) mitzählt."
+  },
+  {
+   "stelle": "22:2",
+   "woerter": [
+    12
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Wort steht dreimal: Ez 11,18; 16,2; 22,2. In Ez 16,2 ist es im Bibeltext aber defektiv geschrieben (תועבתיה)."
+  },
+  {
+   "stelle": "22:3",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 13:22",
+    "Ezek 22:3"
+   ]
+  },
+  {
+   "stelle": "22:4",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 16:22",
+    "Ezek 22:4"
+   ]
+  },
+  {
+   "stelle": "22:4",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:4",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:4",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:4",
+   "woerter": [
+    11
+   ],
+   "note": "י מל בנביא",
+   "de": "Zehnmal plene in den Propheten.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext steht ותבוא in den Propheten zwölfmal plene."
+  },
+  {
+   "stelle": "22:4",
+   "woerter": [
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:5",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 22:5",
+    "Ezek 22:10"
+   ]
+  },
+  {
+   "stelle": "22:5",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 28:20",
+    "Ezek 22:5"
+   ]
+  },
+  {
+   "stelle": "22:6",
+   "woerter": [
+    1
+   ],
+   "note": "י רא פס בסיפ",
+   "de": "Zehnmal am Versanfang in diesem Buch.",
+   "belege": [
+    "Ezek 3:8",
+    "Ezek 7:10",
+    "Ezek 15:4",
+    "Ezek 15:5",
+    "Ezek 16:44",
+    "Ezek 16:49",
+    "Ezek 22:6",
+    "Ezek 28:3",
+    "Ezek 31:3",
+    "Ezek 39:8"
+   ]
+  },
+  {
+   "stelle": "22:7",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 22:7",
+    "Esth 2:7"
+   ]
+  },
+  {
+   "stelle": "22:8",
+   "woerter": [
+    4
+   ],
+   "note": "ב חס וכל אורי",
+   "de": "Zweimal defektiv, und ebenso in der ganzen Tora.",
+   "belege": [
+    "Ezek 20:13",
+    "Ezek 22:8"
+   ],
+   "bemerkung": "Sonst schreibt Ezechiel das Wort plene (שבתותי)."
+  },
+  {
+   "stelle": "22:9",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:10",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 22:5",
+    "Ezek 22:10"
+   ]
+  },
+  {
+   "stelle": "22:12",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:12",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:12",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 22:7",
+    "Ezek 22:12"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Artikel, בַּעֹשֶׁק."
+  },
+  {
+   "stelle": "22:13",
+   "woerter": [
+    3
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Exod 33:22",
+    "Exod 33:23",
+    "Judg 12:3",
+    "1Sam 28:21",
+    "Ezek 21:22",
+    "Ezek 21:22",
+    "Ezek 22:13",
+    "Ps 119:109",
+    "Job 13:14"
+   ],
+   "bemerkung": "Die Stellen nennt die Masora magna zu Ez 21,22; בכפי ist mitgezählt."
+  },
+  {
+   "stelle": "22:13",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:14",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:14",
+   "woerter": [
+    6
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Judg 17:10",
+    "2Sam 14:26",
+    "Ezek 22:14",
+    "Esth 9:26",
+    "Dan 10:14"
+   ]
+  },
+  {
+   "stelle": "22:14",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Ezek 17:24",
+    "Ezek 22:14",
+    "Ezek 36:36",
+    "Ezek 37:14"
+   ]
+  },
+  {
+   "stelle": "22:15",
+   "woerter": [
+    1
+   ],
+   "note": "ל מל",
+   "de": "Einmalig plene.",
+   "belege": []
+  },
+  {
+   "stelle": "22:16",
+   "woerter": [
+    1
+   ],
+   "note": "ס יב",
+   "de": "Seder 12: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "22:18",
+   "woerter": [
+    7
+   ],
+   "note": "לסיג ק",
+   "de": "Zu lesen (Qere): „לסיג“.",
+   "belege": [],
+   "bemerkung": "Im Text steht לסוג (Ketiv)."
+  },
+  {
+   "stelle": "22:20",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:20",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "להנתיך steht nur hier. Vermutlich ist die Note mit dem ל zu והנחתי in der nächsten Zeile vertauscht. Ein Leser bezog sie auf בזמה (Ez 22,11), das zweimal vorkommt, aber keinen Kringel trägt."
+  },
+  {
+   "stelle": "22:20",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "In dieser Form (אֶקְבֹּץ) nur hier."
+  },
+  {
+   "stelle": "22:20",
+   "woerter": [
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Masora magna zählt dieses Wort zweimal (Ez 22,20; 37,14); dazu kommt Ri 6,18. Vermutlich ist die Note mit dem ב zu להנתיך vertauscht."
+  },
+  {
+   "stelle": "22:21",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 22:21",
+    "Hag 1:9"
+   ]
+  },
+  {
+   "stelle": "22:21",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:22",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:22",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:24",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:24",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "21:35",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "השב ב חד ראש פסו וחד סופ פסוק",
+     [],
+     "Zweimal, einmal am Versanfang und einmal am Versende."
+    ],
+    [
+     "משסה ואין",
+     [
+      "Isa 42:22"
+     ]
+    ],
+    [
+     "אל תערה",
+     [
+      "Ezek 21:35"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "21:36",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "בערים ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ונתתיך ביד אנשים",
+     [
+      "Ezek 21:36"
+     ]
+    ],
+    [
+     "בינו בערים",
+     [
+      "Ps 94:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "22:5",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "המהומה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "את המארה",
+     [
+      "Deut 28:20"
+     ]
+    ],
+    [
+     "רבת",
+     [
+      "Ezek 22:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "22:6",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "Gezählt ist nur das Buch Ezechiel. In Ez 16,49 steht im Text עון סדם statt עון בית.",
+   "teile": [
+    [
+     "הנה י ראש פסוק",
+     [],
+     "Zehnmal am Versanfang."
+    ],
+    [
+     "הנה נתתי את",
+     [
+      "Ezek 3:8"
+     ]
+    ],
+    [
+     "הנה היום",
+     [
+      "Ezek 7:10"
+     ]
+    ],
+    [
+     "הנה בהיותו תמים",
+     [
+      "Ezek 15:5"
+     ]
+    ],
+    [
+     "הנה לאש נתן לאכלה",
+     [
+      "Ezek 15:4"
+     ]
+    ],
+    [
+     "הנה כל המשל",
+     [
+      "Ezek 16:44"
+     ]
+    ],
+    [
+     "זה היה עון בית",
+     [
+      "Ezek 16:49"
+     ]
+    ],
+    [
+     "הנה נשיאי ישראל",
+     [
+      "Ezek 22:6"
+     ]
+    ],
+    [
+     "אשור ארז בלבנון",
+     [
+      "Ezek 31:3"
+     ]
+    ],
+    [
+     "הנה חכם",
+     [
+      "Ezek 28:3"
+     ]
+    ],
+    [
+     "הנה באה ונהיתה",
+     [
+      "Ezek 39:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "22:7",
+   "woerter": [
+    1,
+    2
+   ],
+   "teile": [
+    [
+     "אב ואם ב וסימנהון",
+     [],
+     "Zweimal, und ihre Stichworte."
+    ],
+    [
+     "אב ואם הקלו בך",
+     [
+      "Ezek 22:7"
+     ]
+    ],
+    [
+     "כי אין לה אב",
+     [
+      "Esth 2:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "22:12",
+   "woerter": [
+    12
+   ],
+   "bemerkung": "Beide Stichworte stammen aus Ez 22,12; als zweite Stelle ist wohl Ez 22,7 gemeint.",
+   "teile": [
+    [
+     "בעשק ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ואתי שכחת נאם אדני",
+     [
+      "Ezek 22:12"
+     ]
+    ],
+    [
+     "ותבצעי רעיך בעשק",
+     [
+      "Ezek 22:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "22:14",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "לימים ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "וערך",
+     [
+      "Judg 17:10"
+     ]
+    ],
+    [
+     "ובגלחו",
+     [
+      "2Sam 14:26"
+     ]
+    ],
+    [
+     "היעמד",
+     [
+      "Ezek 22:14"
+     ]
+    ],
+    [
+     "ובאתי",
+     [
+      "Dan 10:14"
+     ]
+    ],
+    [
+     "על כן",
+     [
+      "Esth 9:26"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "22:20",
+   "woerter": [
+    18
+   ],
+   "bemerkung": "Nicht genannt ist Ri 6,18, wo das Wort ebenso punktiert ist.",
+   "teile": [
+    [
+     "והנחתי ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "כן אקבץ",
+     [
+      "Ezek 22:20"
+     ]
+    ],
+    [
+     "ונתתי רוחי בכם",
+     [
+      "Ezek 37:14"
+     ]
+    ]
+   ]
+  }
+ ]
+}

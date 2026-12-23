@@ -1,0 +1,808 @@
+{
+ "mp": [
+  {
+   "stelle": "17:9",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:9",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:9",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:9",
+   "woerter": [
+    20
+   ],
+   "note": "ג חס בנב",
+   "de": "Dreimal defektiv in den Propheten.",
+   "belege": [
+    "Isa 40:11",
+    "Jer 32:17",
+    "Ezek 17:9"
+   ],
+   "bemerkung": "Gezählt sind vermutlich die defektiven Formen von זרוע mit vorangestelltem ב (auch mit Endung)."
+  },
+  {
+   "stelle": "17:10",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 17:10",
+    "Ezek 27:26",
+    "Ezek 42:16"
+   ]
+  },
+  {
+   "stelle": "17:10",
+   "woerter": [
+    12
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "17:12",
+   "woerter": [
+    5
+   ],
+   "note": "ח חס בסיפ",
+   "de": "Achtmal defektiv in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht ganz: Im Bibeltext steht הלא in Ezechiel siebenmal defektiv (12,9; 17,12; 18,25; 18,29; 21,5; 24,19; 26,15)."
+  },
+  {
+   "stelle": "17:12",
+   "woerter": [
+    23
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "bemerkung": "Die Zahl geht auf, wenn man מבבלה (Jer 27,16) mitzählt."
+  },
+  {
+   "stelle": "17:13",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Im Bibeltext finden sich drei Stellen: 2 Kön 25,25; Jer 41,1; Ez 17,13. Vielleicht sind die beiden gleichlautenden Berichte nur einmal gezählt."
+  },
+  {
+   "stelle": "17:14",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:15",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "So mit Tsere (הָעֹשֵׂה) nur hier."
+  },
+  {
+   "stelle": "17:16",
+   "woerter": [
+    3
+   ],
+   "note": "ג בטע בסיפ",
+   "de": "Dreimal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Ezek 5:11",
+    "Ezek 17:16",
+    "Ezek 35:11"
+   ],
+   "bemerkung": "Gemeint ist נאם mit Zarqa."
+  },
+  {
+   "stelle": "17:16",
+   "woerter": [
+    13
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Num 15:31",
+    "2Kgs 19:21",
+    "Isa 37:22",
+    "Ezek 17:16",
+    "Ezek 17:19",
+    "Ps 22:25",
+    "Ps 69:34",
+    "Ps 102:18"
+   ]
+  },
+  {
+   "stelle": "17:16",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Der Kringel steht zwischen den beiden Wörtern; die Verbindung ואשר הפר kommt nur hier vor."
+  },
+  {
+   "stelle": "17:17",
+   "woerter": [
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 46:22",
+    "Ezek 17:17",
+    "Zech 4:6",
+    "Dan 4:11"
+   ],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht am Zeilenende vor בחיל. Gezählt ist vermutlich בְחַיִל ohne Dagesch; aber auch בחיל גדול kommt viermal vor (Ez 17,17; Dan 11,13; zweimal Dan 11,25)."
+  },
+  {
+   "stelle": "17:17",
+   "woerter": [
+    7
+   ],
+   "note": "ב מל בסיפ",
+   "de": "Zweimal plene in diesem Buch.",
+   "belege": [
+    "Ezek 17:17",
+    "Ezek 43:20"
+   ]
+  },
+  {
+   "stelle": "17:18",
+   "woerter": [
+    12
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "1Kgs 18:40",
+    "2Kgs 10:24",
+    "Isa 49:24",
+    "Isa 49:25",
+    "Jer 32:4",
+    "Jer 46:6",
+    "Ezek 17:18",
+    "Joel 3:5",
+    "Amos 9:1",
+    "Prov 19:5",
+    "Prov 28:26",
+    "Eccl 7:26",
+    "Dan 12:1"
+   ]
+  },
+  {
+   "stelle": "17:19",
+   "woerter": [
+    12
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Num 15:31",
+    "2Kgs 19:21",
+    "Isa 37:22",
+    "Ezek 17:16",
+    "Ezek 17:19",
+    "Ps 22:25",
+    "Ps 69:34",
+    "Ps 102:18"
+   ]
+  },
+  {
+   "stelle": "17:19",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 17:19",
+    "Ps 89:29"
+   ]
+  },
+  {
+   "stelle": "17:19",
+   "woerter": [
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 17:19",
+    "Ps 33:10"
+   ]
+  },
+  {
+   "stelle": "17:20",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:20",
+   "woerter": [
+    7
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "bemerkung": "Die Zahl geht auf, wenn man מבבלה (Jer 27,16) mitzählt."
+  },
+  {
+   "stelle": "17:21",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "מברחיו ק",
+   "de": "Zu lesen (Qere): „מברחיו“.",
+   "belege": []
+  },
+  {
+   "stelle": "17:21",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:22",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:22",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal mit Qamets.",
+   "belege": [
+    "1Chr 21:23",
+    "Ezek 9:10",
+    "Ezek 17:22"
+   ],
+   "bemerkung": "Unter dem Zahlzeichen steht ein Qamets: Gezählt sind die Formen von נתתי mit Qamets."
+  },
+  {
+   "stelle": "17:22",
+   "woerter": [
+    11
+   ],
+   "note": "יד",
+   "de": "14-mal.",
+   "belege": [
+    "Num 23:9",
+    "Deut 32:42",
+    "Josh 15:9",
+    "2Chr 25:12",
+    "Isa 40:21",
+    "Isa 41:4",
+    "Isa 41:26",
+    "Isa 42:11",
+    "Isa 48:16",
+    "Ezek 17:22",
+    "Prov 8:23",
+    "Song 4:8",
+    "Eccl 3:11"
+   ],
+   "bemerkung": "In Hld 4,8 steht das Wort zweimal."
+  },
+  {
+   "stelle": "17:22",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 17:22",
+    "Hos 14:7"
+   ]
+  },
+  {
+   "stelle": "17:22",
+   "woerter": [
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:23",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:23",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 7:14",
+    "Ezek 17:23"
+   ],
+   "bemerkung": "So mit Cholem (כֹּל צפור) nur an diesen beiden Stellen; mit כָּל noch Dtn 4,17 und 14,11."
+  },
+  {
+   "stelle": "17:23",
+   "woerter": [
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:24",
+   "woerter": [
+    16
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 30:37",
+    "Ezek 17:24",
+    "Ezek 21:3"
+   ]
+  },
+  {
+   "stelle": "17:24",
+   "woerter": [
+    22,
+    23
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Ezek 17:24",
+    "Ezek 22:14",
+    "Ezek 36:36",
+    "Ezek 37:14"
+   ]
+  },
+  {
+   "stelle": "18:2",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "18:2",
+   "woerter": [
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 31:29",
+    "Jer 31:30",
+    "Ezek 18:2"
+   ]
+  },
+  {
+   "stelle": "18:4",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Kgs 19:2",
+    "Ezek 18:4"
+   ]
+  },
+  {
+   "stelle": "18:4",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 18:4",
+    "Ezek 18:20"
+   ]
+  },
+  {
+   "stelle": "18:6",
+   "woerter": [
+    4
+   ],
+   "note": "ב זק קמ",
+   "de": "Zweimal mit Zaqef und Qamets.",
+   "belege": [
+    "Ezek 18:6",
+    "Ezek 18:15"
+   ]
+  },
+  {
+   "stelle": "18:6",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 18:6",
+    "Ezek 18:11"
+   ]
+  },
+  {
+   "stelle": "18:6",
+   "woerter": [
+    17,
+    18
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 18:19",
+    "Ezek 18:6"
+   ]
+  },
+  {
+   "stelle": "18:7",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "18:7",
+   "woerter": [
+    6
+   ],
+   "note": "כד",
+   "de": "24-mal.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "17:5",
+   "woerter": [
+    12
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite. Das Zahlzeichen sieht wie ח aus; aufgezählt sind fünf Stellen.",
+   "teile": [
+    [
+     "שמו ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "על מים",
+     [
+      "Ezek 17:5"
+     ]
+    ],
+    [
+     "רכלים",
+     [
+      "Ezek 17:4"
+     ]
+    ],
+    [
+     "עדות",
+     [
+      "Ps 81:6"
+     ]
+    ],
+    [
+     "אדון",
+     [
+      "Ps 105:21"
+     ]
+    ],
+    [
+     "וחד ושמו אצל",
+     [
+      "Lev 6:3"
+     ],
+     "Und einmal ושמו."
+    ]
+   ]
+  },
+  {
+   "stelle": "17:10",
+   "woerter": [
+    7,
+    8
+   ],
+   "teile": [
+    [
+     "רוח הקדים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "הלא כגעת בה רוח",
+     [
+      "Ezek 17:10"
+     ]
+    ],
+    [
+     "במים רבים הביאוך השאטים",
+     [
+      "Ezek 27:26"
+     ]
+    ],
+    [
+     "מדד רוח הקדים",
+     [
+      "Ezek 42:16"
+     ]
+    ],
+    [
+     "ותריין ורוח הקדים",
+     [],
+     "Und zweimal ורוח הקדים."
+    ],
+    [
+     "נשא את הארבה",
+     [
+      "Exod 10:13"
+     ]
+    ],
+    [
+     "ותתש בחמה לארץ השלכה",
+     [
+      "Ezek 19:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "17:10",
+   "woerter": [
+    13
+   ],
+   "bemerkung": "Am Schluss steht תבריך, im Bibeltext תברך.",
+   "teile": [
+    [
+     "צמחה ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "כל טרפי צמחה",
+     [
+      "Ezek 17:9"
+     ]
+    ],
+    [
+     "על ערגת צמחה",
+     [
+      "Ezek 17:10"
+     ]
+    ],
+    [
+     "כי כארץ תוציא צמחה",
+     [
+      "Isa 61:11"
+     ]
+    ],
+    [
+     "תבריך",
+     [
+      "Ps 65:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "17:16",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "בזה ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "כי דבר יהוה בזה",
+     [
+      "Num 15:31"
+     ]
+    ],
+    [
+     "בזה לך לעגה לך",
+     [
+      "2Kgs 19:21"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "Isa 37:22"
+     ],
+     "Und die Parallelstelle."
+    ],
+    [
+     "אשר בזה את אלתו",
+     [
+      "Ezek 17:16"
+     ]
+    ],
+    [
+     "אם לא אלתי",
+     [
+      "Ezek 17:19"
+     ]
+    ],
+    [
+     "ואת אסיריו",
+     [
+      "Ps 69:34"
+     ]
+    ],
+    [
+     "ולא שקץ",
+     [
+      "Ps 22:25"
+     ]
+    ],
+    [
+     "פנה",
+     [
+      "Ps 102:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "17:22",
+   "woerter": [
+    12
+   ],
+   "bemerkung": "Beim zweiten Stichwort steht wohl ולכו; im Bibeltext heißt es ילכו.",
+   "teile": [
+    [
+     "ינקותיו ב וכת כן",
+     [],
+     "Zweimal, und so geschrieben."
+    ],
+    [
+     "מראש ינקותיו",
+     [
+      "Ezek 17:22"
+     ]
+    ],
+    [
+     "ולכו ינקותיו",
+     [
+      "Hos 14:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "18:4",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "כנפש ב וסימנהון",
+     [],
+     "Zweimal, und ihre Merkworte:"
+    ],
+    [
+     "כי כעת מחר אשים",
+     [
+      "1Kgs 19:2"
+     ]
+    ],
+    [
+     "כנפש האב",
+     [
+      "Ezek 18:4"
+     ]
+    ],
+    [
+     "וחד וכנפש הבן לי הנה",
+     [
+      "Ezek 18:4"
+     ],
+     "Und einmal וכנפש."
+    ]
+   ]
+  },
+  {
+   "stelle": "18:6",
+   "woerter": [
+    17,
+    18
+   ],
+   "teile": [
+    [
+     "ואל אשה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ואל אשה בנדת טמאתה לא תקרב",
+     [
+      "Lev 18:19"
+     ]
+    ],
+    [
+     "ואל אשה נדה לא יקרב",
+     [
+      "Ezek 18:6"
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	33:13	12	צדקתו	צדקתיו ק	קרי		sicher	Text צדקתו; Note wohl צדקותיו oder צדקתיו geschrieben
+mp	1	33:14	1	ובאמרי	ל			sicher	
+mp	1	33:15	2	ישיב	כד			sicher	Kringel über ישיב; WTT 24x (ohne die 3 Ketiv-Formen)
+mp	1	33:15	12	חיו	ד כת ו	ד כתיב ו	Ez 3,21; Ez 18,28; Ez 33,15; Ez 33,16	sicher	חיו mit ו geschrieben
+mp	1	33:16	1	כל	ס יט	סדר יט		unsicher	großes ס mit Zeichen darüber, darunter verblaßt wohl יט (Seder 19; vgl. ס יח bei 32,1); hier beginnt 33,16 in der Zeile
+mp	1	33:16	2	חטאתו	תיו ק	חטאתיו קרי		sicher	Text חטאתו; Note gibt nur das Wortende (ותיו oder תיו)
+mp	1	33:16	12	חיו	ד כת ו	ד כתיב ו	Ez 3,21; Ez 18,28; Ez 33,15; Ez 33,16	sicher	
+mp	1	33:18	6,7	ומת בהם	ל			sicher	Kringel am Zeilenanfang vor בהם; Gruppe ומת בהם
+mp	1	33:19	1	ובשוב	ד		Ez 3,20; Ez 18,24; Ez 18,27; Ez 33,19	sicher	
+mp	1	33:20	8	אשפוט	ב מל	ב מלא	Ez 11,10; Ez 33,20	sicher	siehe mm
+mp	1	33:21	5	בעשרי	ב חס	ב חסר	Ez 29,1; Ez 33,21	sicher	
+mp	1	33:21	14	הכתה	ב		Ez 33,21; Ez 40,1	sicher	siehe mm
+mp	1	33:22	1,2	ויד יהוה	ג		1 Kön 18,46; Ez 3,14; Ez 33,22	sicher	zweiter Kringel zwischen יהוה und היתה; ויד יהוה היתה nur 2x (1 Kön 18,46; Ez 33,22)
+mp	1	33:22	7	בוא	יג מל וכל יהוש וכותב דכות	יג מלא וכל יהושע וכתובים דכותהון		unsicher	„13x plene, und ganz Josua und die Ketuvim ebenso“; letzte Wörter klein geschrieben (וכותב); WTT בוא plene 18x, ohne Josua und Ketuvim 15x
+mp	1	33:22	16	ויפתח	ל			sicher	mit Qamets (Nifal)
+mp	2	33:27	3	אלהם	כט חס בנב	כט חסר בנביאים		sicher	siehe mm; WTT 28 Verse
+mp	2	33:27	16,17	ואשר על	ב		2 Kön 10,5; Ez 33,27	sicher	Kringel zwischen ואשר und על
+mp	2	33:27	22	לאכלו	ב		Ez 33,27; Hi 20,21	sicher	
+mp	2	33:27	25	ובמערות	ל			sicher	
+mp	2	33:28	6,7	ונשבת גאון	ל			sicher	Kringel über ונשבת/גאון und am Zeilenende nach גאון
+mp	2	33:29	12	תועבתם	ח			unsicher	ח oder ה; WTT תועבתם 3x (Dtn 20,18; Ez 7,20; 33,29); auf gleicher Höhe hat Spalte 3 einen Kringel über הנחלות (34,4; WTT 2x: 34,4; 34,21), für den keine eigene Note dasteht
+mp	3	33:30	1,2,3	ואתה בן אדם	כד בסיפ	כד בסיפרא		sicher	WTT 23x in Ezechiel; Kringel zwischen den Wörtern
+mp	3	33:30	25	היוצא	ד מל בנב	ד מלא בנביאים	Ri 11,31; Jer 5,6; Jer 21,9; Ez 33,30	sicher	
+mp	3	33:31	1,2	ויבואו אליך	ל מל	ל מלא		sicher	zwei Kringel, über ויבואו und vor אליך; וְיבואו plene 1x
+mp	3	33:31	11	ואותם	ב		Ez 10,22; Ez 33,31	sicher	
+mp	3	33:31	17,18	המה עשים	ה		Ex 36,4; 1 Sam 8,8; Jer 7,17; Ez 8,13; Ez 33,31	sicher	Kringel zwischen המה und עשים
+mp	3	33:32	1,2	והנך להם	ל			sicher	Kringel über dem Ende von והנך (Zeilenende); והנך allein 4x, והנך להם 1x
+mp	3	33:32	7	ומטב	ב			unsicher	WTT ומטב 1x; dazu ומיטב Ex 22,4 mit Patach plene
+mp	3	33:33	1	ובבאה	ב		Ez 33,33; Est 9,25	sicher	
+mp	3	34:3	7	הבריאה	ב		Ez 34,3; Sach 11,16	sicher	siehe mm
+mm	oben	33:20	8	אשפוט	אשפוט ב מל וסימנהון בחרב תפלו איש כדרכיו	ב מלא	בחרב תפלו = Ez 11,10 | איש כדרכיו = Ez 33,20	sicher	
+mm	oben	33:21	14	הכתה	הכתה ב וחסירין לגלותנו וחבירו		לגלותנו וחבירו = Ez 33,21; Ez 40,1	sicher	„und defektiv“
+mm	oben	33:25	11	ועינכם	ועינכם ב חד חס וחד מל ועיניכם תשאו אל גלוליכם ועיניכם תראינה ואתם	חד חסר וחד מלא	ועיניכם תשאו אל גלוליכם = Ez 33,25 | ועיניכם תראינה ואתם = Mal 1,5	sicher	keine mp auf dem Blatt
+mm	oben	33:25	11	ועינכם	וחד חלוף אל תחוס עינכם	וחד חלוף	אל תחוס עינכם = Gen 45,20	unsicher	„und einmal abweichend“, Fortsetzung der vorigen Note; Handschrift sieht wie אל יחוס / שנכם aus; Gen 45,20 ועינְכם אל תחס
+mm	oben	34:3	7	הבריאה	הבריאה ב את החלב תאכלו כי הנה אנכי מקים רעה		את החלב תאכלו = Ez 34,3 | כי הנה אנכי מקים רעה = Sach 11,16	sicher	
+mm	unten	33:27	3	אלהם	אלהם כט חס בנביאייה ויקרא יהושע וחבר רדפו לא אמשל ושלאחריו לכו חקרו ושלאחריו אל אחי וירא כל ישראל ויועץ איזה הדרך ויקבץ ויפל המבלי אין מה משפט הלא אמרתי תבקשון רכב סוס ויקבץ יהוא מחזיקים ויצא אלהם אליקים וגליתי ערותך את זקני ישראל שקוצי מה הבמה על הדם ושלאחריו דבר אלהם ראש פסוק ואמרת אלהם ריש פסוק דזכריה	כט חסר בנביאים	ויקרא יהושע וחבר = Jos 6,6; Jos 23,2 | רדפו = Ri 3,28 | לא אמשל ושלאחריו = Ri 8,23; Ri 8,24 | לכו חקרו ושלאחריו = Ri 18,2; Ri 18,4 | אל אחי = Ri 19,23 | וירא כל ישראל = 1 Kön 12,16 | ויועץ = 1 Kön 12,28 | איזה הדרך = 1 Kön 13,12 | ויקבץ = 1 Kön 22,6 | ויפל = 2 Kön 1,2 | המבלי אין = 2 Kön 1,3 | מה משפט = 2 Kön 1,7 | הלא אמרתי = 2 Kön 2,18 | תבקשון = 2 Kön 6,19 | רכב סוס = 2 Kön 9,19 | ויקבץ יהוא = 2 Kön 10,18 | מחזיקים = 2 Kön 12,8 | ויצא אלהם אליקים = 2 Kön 18,18 | וגליתי ערותך = Ez 16,37 | את זקני ישראל = Ez 20,3 | שקוצי = Ez 20,7 | מה הבמה = Ez 20,29 | על הדם ושלאחריו = Ez 33,25; Ez 33,27 | דבר אלהם ראש פסוק = Ez 37,19 | ואמרת אלהם ריש פסוק דזכריה = Sach 1,3	unsicher	genau 29 Stellen genannt; 1 Kön 12,16 und Ez 33,25 haben im WTT (33,25 auch im Text des Blattes) אליהם, dagegen fehlen Jos 9,8 und 2 Kön 18,19 (WTT אלהם); einige Stichworte undeutlich geschrieben (רדפו, תבקשון, וגליתי ערותך)

@@ -1,0 +1,953 @@
+{
+ "mp": [
+  {
+   "stelle": "34:4",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:4",
+   "woerter": [
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Kein Kringel erkennbar. In derselben Zeile ist auch בקשתם einmalig."
+  },
+  {
+   "stelle": "34:5",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 34:5",
+    "Ezek 34:5"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers; die Note steht eine Zeile tiefer als das Wort."
+  },
+  {
+   "stelle": "34:5",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 34:5",
+    "Ezek 34:5"
+   ]
+  },
+  {
+   "stelle": "34:6",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 4:13",
+    "Ezek 34:6"
+   ],
+   "bemerkung": "Ohne erkennbaren Kringel; Höhe und Zahl passen zu diesem Wort."
+  },
+  {
+   "stelle": "34:6",
+   "woerter": [
+    9,
+    10,
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 19:28",
+    "Ezek 34:6"
+   ],
+   "bemerkung": "Die Masora magna zählt vier Stellen, weil sie auch על כל פני ohne ו mitrechnet."
+  },
+  {
+   "stelle": "34:6",
+   "woerter": [
+    15
+   ],
+   "note": "יג פסו ואין ואין",
+   "de": "13 Verse mit ואין … ואין.",
+   "belege": [
+    "Deut 32:39",
+    "1Sam 22:8",
+    "1Kgs 18:26",
+    "2Kgs 4:31",
+    "Isa 2:7",
+    "Isa 22:22",
+    "Isa 41:28",
+    "Isa 42:22",
+    "Isa 63:5",
+    "Jer 14:19",
+    "Ezek 34:6",
+    "Hab 3:17",
+    "Eccl 4:1"
+   ],
+   "bemerkung": "Belege nach der Masora magna. Im Bibeltext haben noch weitere Verse mehrfach ואין."
+  },
+  {
+   "stelle": "34:6",
+   "woerter": [
+    16
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "Ezek 34:6",
+    "Mic 6:8",
+    "Ps 142:5",
+    "1Chr 28:9"
+   ]
+  },
+  {
+   "stelle": "34:8",
+   "woerter": [
+    22
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 13:8",
+    "Ezek 34:8"
+   ]
+  },
+  {
+   "stelle": "34:8",
+   "woerter": [
+    28,
+    29
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:9",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:10",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ח בטע בסיפ",
+   "de": "Achtmal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Ezek 6:11",
+    "Ezek 16:36",
+    "Ezek 30:13",
+    "Ezek 31:15",
+    "Ezek 34:10",
+    "Ezek 38:17",
+    "Ezek 45:9",
+    "Ezek 46:16"
+   ],
+   "bemerkung": "Gezählt sind die Stellen am Versanfang (Gerschajim); mitten im Vers steht dieser Akzent noch Ez 7,2."
+  },
+  {
+   "stelle": "34:10",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:10",
+   "woerter": [
+    20,
+    21
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:10",
+   "woerter": [
+    24
+   ],
+   "note": "ה כת בנב",
+   "de": "Fünfmal so geschrieben in den Propheten.",
+   "belege": [
+    "1Sam 25:43",
+    "Ezek 7:4",
+    "Ezek 7:9",
+    "Ezek 29:12",
+    "Ezek 34:10"
+   ],
+   "bemerkung": "Gezählt ist die Schreibung ohne ה am Ende; 1 Sam 25,43 hat ותהיין."
+  },
+  {
+   "stelle": "34:11",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 34:11",
+    "Ezek 34:20"
+   ]
+  },
+  {
+   "stelle": "34:11",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:12",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:12",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:12",
+   "woerter": [
+    14
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 32:1",
+    "Exod 18:20",
+    "Num 21:3",
+    "Ezek 34:12",
+    "1Chr 6:50"
+   ]
+  },
+  {
+   "stelle": "34:12",
+   "woerter": [
+    16
+   ],
+   "note": "ג כת כן",
+   "de": "Dreimal so geschrieben.",
+   "belege": [
+    "2Sam 17:9",
+    "2Sam 17:12",
+    "Ezek 34:12"
+   ]
+  },
+  {
+   "stelle": "34:13",
+   "woerter": [
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich drei Stellen (Jes 56,7; Ez 34,13; Neh 1,9). Vermutlich ist das Ketiv והבואתים (Neh 1,9) eigens gezählt."
+  },
+  {
+   "stelle": "34:13",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 34:13",
+    "Ezek 37:21"
+   ]
+  },
+  {
+   "stelle": "34:13",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:13",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:14",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Auf gleicher Höhe trägt in der Nachbarspalte ותהיינה צאני (34,8) einen Kringel, das ebenfalls einmalig ist."
+  },
+  {
+   "stelle": "34:14",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 49:20",
+    "Ezek 34:14"
+   ]
+  },
+  {
+   "stelle": "34:14",
+   "woerter": [
+    15
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Judg 3:29",
+    "Ezek 34:14",
+    "Hab 1:16",
+    "1Chr 4:40"
+   ]
+  },
+  {
+   "stelle": "34:14",
+   "woerter": [
+    17,
+    18,
+    19
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Ezek 6:2",
+    "Ezek 19:9",
+    "Ezek 34:13",
+    "Ezek 34:14",
+    "Ezek 36:1"
+   ]
+  },
+  {
+   "stelle": "34:15",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:16",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Mit ו davor steht es noch Ez 34,4."
+  },
+  {
+   "stelle": "34:16",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:16",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:16",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:17",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 31:6",
+    "Ezek 13:11",
+    "Ezek 34:17"
+   ]
+  },
+  {
+   "stelle": "34:17",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:18",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:18",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:18",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:20",
+   "woerter": [
+    2,
+    3,
+    4
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Kleines ט ohne Punkt am Zeilenende, vielleicht nur Zeilenfüller. Was gezählt wird, ist unklar."
+  },
+  {
+   "stelle": "34:20",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Gezählt ist wohl אדני יהוה אליהם; יהוה אליהם allein steht auch Lev 10,11; Num 20,6; Jer 25,17."
+  },
+  {
+   "stelle": "34:20",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 34:11",
+    "Ezek 34:20"
+   ]
+  },
+  {
+   "stelle": "34:21",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 34:4",
+    "Ezek 34:21"
+   ]
+  },
+  {
+   "stelle": "34:21",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 35:26",
+    "Ezek 34:21"
+   ],
+   "bemerkung": "Ex 35,26 ist ohne ו geschrieben."
+  },
+  {
+   "stelle": "34:21",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl ist blass und teils nachgezogen und passt nicht: החוצה steht 16-mal, אל החוצה nur hier."
+  },
+  {
+   "stelle": "34:23",
+   "woerter": [
+    5
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Deut 15:9",
+    "1Sam 25:28",
+    "2Sam 19:8",
+    "Jer 44:17",
+    "Jer 50:19",
+    "Ezek 34:23",
+    "Mic 5:3",
+    "Ps 28:3",
+    "Eccl 2:21"
+   ]
+  },
+  {
+   "stelle": "34:23",
+   "woerter": [
+    9
+   ],
+   "note": "ה מל",
+   "de": "Fünfmal plene.",
+   "belege": [
+    "1Kgs 3:14",
+    "1Kgs 11:4",
+    "Ezek 34:23",
+    "Ps 122:5",
+    "Song 4:4"
+   ],
+   "bemerkung": "Ohne das Zwölfprophetenbuch, die Chronik und Esra-Nehemia, wo die Schreibung mit י häufig ist."
+  },
+  {
+   "stelle": "34:23",
+   "woerter": [
+    15
+   ],
+   "note": "יד",
+   "de": "14-mal.",
+   "belege": [
+    "Gen 19:8",
+    "Gen 26:18",
+    "Gen 26:18",
+    "Gen 31:5",
+    "Exod 1:18",
+    "Num 27:7",
+    "1Sam 9:11",
+    "Isa 34:17",
+    "Ezek 23:36",
+    "Ezek 34:23",
+    "Ezek 42:6",
+    "Job 30:24",
+    "Ruth 1:9",
+    "2Chr 18:16"
+   ],
+   "bemerkung": "Ohne die aramäischen Stellen."
+  },
+  {
+   "stelle": "34:24",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 34:24",
+    "Joel 2:27"
+   ]
+  },
+  {
+   "stelle": "34:25",
+   "woerter": [
+    5
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Lev 26:6",
+    "Isa 13:11",
+    "Jer 7:34",
+    "Jer 48:35",
+    "Ezek 7:24",
+    "Ezek 23:27",
+    "Ezek 23:48",
+    "Ezek 26:13",
+    "Ezek 30:10",
+    "Ezek 30:13",
+    "Ezek 34:25",
+    "Hos 1:4",
+    "Hos 2:13"
+   ]
+  },
+  {
+   "stelle": "34:26",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "34:6",
+   "woerter": [
+    9,
+    10,
+    11
+   ],
+   "bemerkung": "Gezählt ist mit und ohne ו; die Masora parva zählt nur ועל כל פני (zweimal). Geschrieben ist עשר statt עשו (1 Chr 5,10).",
+   "teile": [
+    [
+     "ועל כל פני ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ארץ הככר",
+     [
+      "Gen 19:28"
+     ]
+    ],
+    [
+     "והרעב היה על כל",
+     [
+      "Gen 41:56"
+     ]
+    ],
+    [
+     "ישגו צאני",
+     [
+      "Ezek 34:6"
+     ]
+    ],
+    [
+     "ובימי שאול עשר",
+     [
+      "1Chr 5:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "34:6",
+   "woerter": [
+    15,
+    16,
+    17
+   ],
+   "bemerkung": "Die Schrift ist teilweise verlaufen; im Stichwort המאס (Jer 14,19) steht vor dem א noch ein Zeichen, das wie ר aussieht. קשרתכם ist für קשרתם geschrieben.",
+   "teile": [
+    [
+     "יג פסוק אית בהון ואין ואין וסימנהון",
+     [],
+     "13 Verse, in denen ואין … ואין steht; und ihre Stichworte:"
+    ],
+    [
+     "ראו",
+     [
+      "Deut 32:39"
+     ]
+    ],
+    [
+     "כי קשרתכם",
+     [
+      "1Sam 22:8"
+     ]
+    ],
+    [
+     "וגחזי",
+     [
+      "2Kgs 4:31"
+     ]
+    ],
+    [
+     "ויקחו",
+     [
+      "1Kgs 18:26"
+     ]
+    ],
+    [
+     "ותמלא",
+     [
+      "Isa 2:7"
+     ]
+    ],
+    [
+     "ונתתי מפתח",
+     [
+      "Isa 22:22"
+     ]
+    ],
+    [
+     "והוא עם בזוז ושסוי",
+     [
+      "Isa 42:22"
+     ]
+    ],
+    [
+     "וארא",
+     [
+      "Isa 41:28"
+     ]
+    ],
+    [
+     "ואביט",
+     [
+      "Isa 63:5"
+     ]
+    ],
+    [
+     "המאס",
+     [
+      "Jer 14:19"
+     ]
+    ],
+    [
+     "ישגו",
+     [
+      "Ezek 34:6"
+     ]
+    ],
+    [
+     "כי תאנה",
+     [
+      "Hab 3:17"
+     ]
+    ],
+    [
+     "ושבתי",
+     [
+      "Eccl 4:1"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "34:12",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "אתהם ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "וישכם",
+     [
+      "Gen 32:1"
+     ]
+    ],
+    [
+     "והזהרת",
+     [
+      "Exod 18:20"
+     ]
+    ],
+    [
+     "ויחרם",
+     [
+      "Num 21:3"
+     ]
+    ],
+    [
+     "כבקרת",
+     [
+      "Ezek 34:12"
+     ]
+    ],
+    [
+     "יקראו דדברי ימים",
+     [
+      "1Chr 6:50"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "34:14",
+   "woerter": [
+    16
+   ],
+   "teile": [
+    [
+     "תרעינה ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ופרה ודב תרעינה",
+     [
+      "Isa 11:7"
+     ]
+    ],
+    [
+     "ומרעה שמן",
+     [
+      "Ezek 34:14"
+     ]
+    ],
+    [
+     "וצאני מרמס רגליכם",
+     [
+      "Ezek 34:19"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "34:14",
+   "woerter": [
+    17,
+    18,
+    19
+   ],
+   "teile": [
+    [
+     "אל הרי ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "בסוגר",
+     [
+      "Ezek 19:9"
+     ]
+    ],
+    [
+     "ורעיתם",
+     [
+      "Ezek 34:13"
+     ]
+    ],
+    [
+     "במרעה",
+     [
+      "Ezek 34:14"
+     ]
+    ],
+    [
+     "שים פניך",
+     [
+      "Ezek 6:2"
+     ]
+    ],
+    [
+     "הנבא",
+     [
+      "Ezek 36:1"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "34:17",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "Geschrieben ist צאנו statt צאני.",
+   "teile": [
+    [
+     "ואתנה ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ואתנה ידעתן",
+     [
+      "Gen 31:6"
+     ]
+    ],
+    [
+     "ואתנה צאנו",
+     [
+      "Ezek 34:17"
+     ]
+    ],
+    [
+     "אבני אלגביש",
+     [
+      "Ezek 13:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "34:18",
+   "woerter": [
+    13,
+    14
+   ],
+   "teile": [
+    [
+     "ואת הנותרים ל",
+     [],
+     "Einmalig."
+    ],
+    [
+     "וחד מקברים את העברים",
+     [
+      "Ezek 39:14"
+     ],
+     "Und einmal ohne ו:"
+    ]
+   ]
+  }
+ ]
+}

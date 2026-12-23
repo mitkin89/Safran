@@ -1,0 +1,767 @@
+{
+ "mp": [
+  {
+   "stelle": "32:25",
+   "woerter": [
+    8
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "Ezek 32:22",
+    "Ezek 32:25",
+    "Ezek 32:26",
+    "Ps 18:12"
+   ]
+  },
+  {
+   "stelle": "32:25",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 32:23",
+    "Ezek 32:25",
+    "Ezek 32:26"
+   ],
+   "bemerkung": "Gezählt sind alle drei Schreibungen: קברתיה (32,23), קברתה und קברותיה (32,26)."
+  },
+  {
+   "stelle": "32:25",
+   "woerter": [
+    15
+   ],
+   "note": "כא",
+   "de": "21-mal.",
+   "belege": [],
+   "bemerkung": "Die 21 Stellen zählt die Masora magna zu 16,34 auf; sie rechnet dabei Formen mit Qamets und mit Vorsilbe mit."
+  },
+  {
+   "stelle": "32:25",
+   "woerter": [
+    26
+   ],
+   "note": "ד קמ",
+   "de": "Viermal mit Qamets.",
+   "belege": [
+    "Exod 5:16",
+    "Isa 33:16",
+    "Ezek 32:25",
+    "2Chr 28:5"
+   ]
+  },
+  {
+   "stelle": "32:26",
+   "woerter": [
+    3
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Name Tubal steht achtmal; sechs Stellen sind es nur in den Propheten: Jes 66,19; Ez 27,13; 32,26; 38,2; 38,3; 39,1."
+  },
+  {
+   "stelle": "32:26",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:27",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:27",
+   "woerter": [
+    16
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Exod 36:38",
+    "Exod 38:17",
+    "Exod 38:19",
+    "Exod 38:28",
+    "2Kgs 10:7",
+    "Ezek 1:22",
+    "Ezek 7:18",
+    "Ezek 27:30",
+    "Ezek 32:27",
+    "Ezek 44:20",
+    "Ps 139:17",
+    "Job 2:12",
+    "1Chr 12:33"
+   ]
+  },
+  {
+   "stelle": "32:27",
+   "woerter": [
+    22
+   ],
+   "note": "ב בעינ",
+   "de": "Zweimal in dieser Bedeutung.",
+   "belege": [
+    "Ezek 32:23",
+    "Ezek 32:27"
+   ],
+   "bemerkung": "בעינ ist wohl בענין, „in dieser Bedeutung“ oder „in diesem Abschnitt“. חִתִּית heißt hier „Schrecken“; sonst bedeutet das Wort „Hetiterin“."
+  },
+  {
+   "stelle": "32:28",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:28",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:29",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:29",
+   "woerter": [
+    7
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Lev 10:14",
+    "Ezek 31:14",
+    "Ezek 32:23",
+    "Ezek 32:29",
+    "Ezek 35:12",
+    "Eccl 12:11"
+   ]
+  },
+  {
+   "stelle": "32:29",
+   "woerter": [
+    17
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [
+    "Ezek 32:29",
+    "Ps 115:17",
+    "Ps 143:7"
+   ]
+  },
+  {
+   "stelle": "32:30",
+   "woerter": [
+    1
+   ],
+   "note": "ה ראש פסוק",
+   "de": "Fünfmal am Versanfang.",
+   "belege": [
+    "Gen 49:31",
+    "Isa 34:15",
+    "Ezek 32:29",
+    "Ezek 32:30",
+    "Ps 76:4"
+   ]
+  },
+  {
+   "stelle": "32:30",
+   "woerter": [
+    6
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "32:31",
+   "woerter": [
+    4
+   ],
+   "note": "ו פת",
+   "de": "Sechsmal mit Patach.",
+   "belege": [
+    "2Sam 13:39",
+    "Ezek 32:31",
+    "Amos 7:3",
+    "Amos 7:6",
+    "Jonah 3:9",
+    "Zech 1:17"
+   ],
+   "bemerkung": "Gezählt ist נחם mit und ohne ו; dazu kommen die Stellen in Jesaja, die die Masora magna eigens nennt."
+  },
+  {
+   "stelle": "32:31",
+   "woerter": [
+    7
+   ],
+   "note": "ט קר",
+   "de": "Neunmal [ … ]",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Text hat המונה, gelesen wird המונו. קר meint wohl das Lesen (Qere); was neunmal gezählt ist, bleibt offen."
+  },
+  {
+   "stelle": "32:32",
+   "woerter": [
+    4
+   ],
+   "note": "חתיתי ק",
+   "de": "Zu lesen (Qere): „חתיתי“.",
+   "belege": []
+  },
+  {
+   "stelle": "32:32",
+   "woerter": [
+    16
+   ],
+   "note": "ד כת כן",
+   "de": "Viermal so geschrieben.",
+   "belege": [
+    "Ezek 31:18",
+    "Ezek 32:31",
+    "Ezek 32:32",
+    "Ezek 39:11"
+   ]
+  },
+  {
+   "stelle": "33:2",
+   "woerter": [
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:4",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: ולא נזהר steht auch in 33,5. Vermutlich ist השופר ולא נזהר gemeint, das nur hier steht."
+  },
+  {
+   "stelle": "33:4",
+   "woerter": [
+    8
+   ],
+   "note": "י מל בנב",
+   "de": "Zehnmal plene in den Propheten.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht ganz: Plene steht ותבוא in den Propheten zwölfmal."
+  },
+  {
+   "stelle": "33:5",
+   "woerter": [
+    7,
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:6",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:7",
+   "woerter": [
+    4
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Ezek 3:17",
+    "Ezek 33:7",
+    "Hos 9:8",
+    "Ps 37:32",
+    "Song 7:5"
+   ],
+   "bemerkung": "Gezählt sind die Schreibungen צפה und צופה (Ps 37,32; Hld 7,5)."
+  },
+  {
+   "stelle": "33:8",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:9",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "1Kgs 13:10",
+    "2Kgs 9:18",
+    "2Kgs 9:20",
+    "Ezek 3:19",
+    "Ezek 33:9"
+   ]
+  },
+  {
+   "stelle": "33:9",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ג זוגין",
+   "de": "Drei Paare.",
+   "belege": [],
+   "bemerkung": "Gemeint sind die Verse mit „ואתה … נפשך“; Ez 3,19 und 3,21 haben ואתה את נפשך."
+  },
+  {
+   "stelle": "33:10",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "כד בסיפ",
+   "de": "24-mal in diesem Buch.",
+   "belege": [],
+   "bemerkung": "So steht es in Ezechiel 23-mal; auf 24 kommt man, wenn אתה בן אדם ohne Waw (Ez 43,10) mitzählt."
+  },
+  {
+   "stelle": "33:10",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:11",
+   "woerter": [
+    23
+   ],
+   "note": "ז מל",
+   "de": "Siebenmal plene.",
+   "belege": [
+    "Gen 42:20",
+    "Lev 8:35",
+    "Num 18:32",
+    "Jer 22:26",
+    "Jer 27:13",
+    "Jer 42:22",
+    "Ezek 33:11"
+   ]
+  },
+  {
+   "stelle": "33:12",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "כד בס",
+   "de": "24-mal in diesem Buch.",
+   "belege": [],
+   "bemerkung": "So steht es in Ezechiel 23-mal; auf 24 kommt man, wenn אתה בן אדם ohne Waw (Ez 43,10) mitzählt."
+  },
+  {
+   "stelle": "33:12",
+   "woerter": [
+    8
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Deut 33:21",
+    "Ezek 18:20",
+    "Ezek 33:12",
+    "Prov 11:5",
+    "Prov 11:6"
+   ]
+  },
+  {
+   "stelle": "33:12",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 33:12",
+    "Mic 3:8"
+   ]
+  },
+  {
+   "stelle": "33:12",
+   "woerter": [
+    22
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Exod 23:7",
+    "Ezek 33:12",
+    "Hab 2:4",
+    "Ps 37:21",
+    "Ps 112:4",
+    "Ps 116:5",
+    "Prov 10:25",
+    "Prov 21:26",
+    "Prov 29:6",
+    "Job 27:17"
+   ]
+  },
+  {
+   "stelle": "33:12",
+   "woerter": [
+    25
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:12",
+   "woerter": [
+    28
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "32:30",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "שמה ה ראש פסוק",
+     [],
+     "Fünfmal am Versanfang."
+    ],
+    [
+     "שמה קברו",
+     [
+      "Gen 49:31"
+     ]
+    ],
+    [
+     "שמה נסיכי",
+     [
+      "Ezek 32:30"
+     ]
+    ],
+    [
+     "שמה אדום",
+     [
+      "Ezek 32:29"
+     ]
+    ],
+    [
+     "שבר רשפי קשת",
+     [
+      "Ps 76:4"
+     ]
+    ],
+    [
+     "קננה",
+     [
+      "Isa 34:15"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:31",
+   "woerter": [
+    4
+   ],
+   "bemerkung": "Im Bibeltext heißt es Sach 1,17 עוד את ציון. Joel 2,14 hat denselben Wortlaut wie Jon 3,9, aber mit Qamets.",
+   "teile": [
+    [
+     "נחם ו פתח",
+     [],
+     "Sechsmal mit Patach."
+    ],
+    [
+     "על אמנון כי מת",
+     [
+      "2Sam 13:39"
+     ]
+    ],
+    [
+     "אותם יראה פרעה",
+     [
+      "Ezek 32:31"
+     ]
+    ],
+    [
+     "נחם יהוה על זאת וחבירו",
+     [
+      "Amos 7:3",
+      "Amos 7:6"
+     ],
+     "„נחם יהוה על זאת“ und die Parallelstelle."
+    ],
+    [
+     "מי יודע ישוב ונחם",
+     [
+      "Jonah 3:9"
+     ]
+    ],
+    [
+     "עוד על ציון",
+     [
+      "Zech 1:17"
+     ]
+    ],
+    [
+     "וכל ישעיהו דכותיהון",
+     [
+      "Isa 49:13",
+      "Isa 51:3",
+      "Isa 52:9"
+     ],
+     "Und ganz Jesaja ebenso."
+    ]
+   ]
+  },
+  {
+   "stelle": "33:7",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "צפה ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "נתתיך וחבירו",
+     [
+      "Ezek 3:17",
+      "Ezek 33:7"
+     ],
+     "„נתתיך“ und die Parallelstelle."
+    ],
+    [
+     "צפה רשע",
+     [
+      "Ps 37:32"
+     ]
+    ],
+    [
+     "פני דמשק",
+     [
+      "Song 7:5"
+     ]
+    ],
+    [
+     "צפה אפרים עם אלהי",
+     [
+      "Hos 9:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "33:9",
+   "woerter": [
+    8,
+    9
+   ],
+   "bemerkung": "Geschrieben ist אלוהים; der Bibeltext hat 2 Kön 9,20 אליהם.",
+   "teile": [
+    [
+     "ולא שב ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "בדרך בא",
+     [
+      "1Kgs 13:10"
+     ]
+    ],
+    [
+     "המלאך",
+     [
+      "2Kgs 9:18"
+     ]
+    ],
+    [
+     "בא עד אלוהים",
+     [
+      "2Kgs 9:20"
+     ]
+    ],
+    [
+     "הזהרת הזהרת",
+     [
+      "Ezek 3:19",
+      "Ezek 33:9"
+     ],
+     "„הזהרת“, beide Stellen."
+    ]
+   ]
+  },
+  {
+   "stelle": "33:12",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "צדקת ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "עשה",
+     [
+      "Deut 33:21"
+     ]
+    ],
+    [
+     "צדקת הצדיק הצדיק",
+     [
+      "Ezek 18:20",
+      "Ezek 33:12"
+     ],
+     "„צדקת הצדיק“, beide Stellen."
+    ],
+    [
+     "תמים",
+     [
+      "Prov 11:5"
+     ]
+    ],
+    [
+     "ישרים",
+     [
+      "Prov 11:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "33:12",
+   "woerter": [
+    22
+   ],
+   "bemerkung": "Das Zahlzeichen sieht hier wie ו (6) aus; zehn Stichworte folgen, und die Randnote zählt ebenfalls zehn.",
+   "teile": [
+    [
+     "וצדיק י",
+     [],
+     "Zehnmal."
+    ],
+    [
+     "מדבר שקר תרחק",
+     [
+      "Exod 23:7"
+     ]
+    ],
+    [
+     "אמר אל בני עמך",
+     [
+      "Ezek 33:12"
+     ]
+    ],
+    [
+     "הנה עפלה",
+     [
+      "Hab 2:4"
+     ]
+    ],
+    [
+     "זרח בחשך אור",
+     [
+      "Ps 112:4"
+     ]
+    ],
+    [
+     "חנון יהוה",
+     [
+      "Ps 116:5"
+     ]
+    ],
+    [
+     "יכין וצדיק ילבש",
+     [
+      "Job 27:17"
+     ]
+    ],
+    [
+     "לוה",
+     [
+      "Ps 37:21"
+     ]
+    ],
+    [
+     "בפשע איש",
+     [
+      "Prov 29:6"
+     ]
+    ],
+    [
+     "כעבר סופה",
+     [
+      "Prov 10:25"
+     ]
+    ],
+    [
+     "כל היום",
+     [
+      "Prov 21:26"
+     ]
+    ]
+   ]
+  }
+ ]
+}

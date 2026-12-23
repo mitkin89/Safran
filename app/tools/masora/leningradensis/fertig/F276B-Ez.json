@@ -1,0 +1,553 @@
+{
+ "mp": [
+  {
+   "stelle": "1:1",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich drei Stellen (2 Kön 25,27; Jer 52,31; Ez 1,1)."
+  },
+  {
+   "stelle": "1:1",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:1",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:2",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:3",
+   "woerter": [
+    1
+   ],
+   "note": "ב כת ה",
+   "de": "Zweimal mit ה geschrieben.",
+   "belege": [
+    "1Kgs 13:32",
+    "Ezek 1:3"
+   ],
+   "bemerkung": "Der letzte Buchstabe ist verlaufen; ein Leser las א und bezog die Note auf אל אשר יהיה (Ez 1,12). Sonst wird die Form היו geschrieben. Dieselbe Angabe haben auch Vat.Urb.ebr.1 und Wien.Codex.Hebr.016."
+  },
+  {
+   "stelle": "1:3",
+   "woerter": [
+    2,
+    3,
+    4
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Ezek 1:3",
+    "Ezek 26:1",
+    "Ezek 29:1",
+    "Ezek 29:17",
+    "Ezek 30:20",
+    "Ezek 31:1",
+    "Ezek 32:1",
+    "Ezek 32:17"
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Note steht eine Zeile höher; ein Leser las ה und bezog sie auf החמישית (Ez 1,2). Vermutlich sind die acht Stellen in Ezechiel gemeint, im ganzen Tanach sind es 27."
+  },
+  {
+   "stelle": "1:3",
+   "woerter": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:4",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ח בסיפ",
+   "de": "Achtmal in diesem Buch.",
+   "belege": [],
+   "bemerkung": "Gezählt sind וארא והנה und ואראה והנה: Ez 1,4; 2,9; 8,2; 8,7; 8,10; 10,1; 10,9; 44,4."
+  },
+  {
+   "stelle": "1:4",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 9:24",
+    "Ezek 1:4"
+   ]
+  },
+  {
+   "stelle": "1:4",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:5",
+   "woerter": [
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 41:21",
+    "Lev 14:37",
+    "Ezek 1:5",
+    "Nah 2:5"
+   ],
+   "bemerkung": "Mit ומראיהן gezählt."
+  },
+  {
+   "stelle": "1:5",
+   "woerter": [
+    9
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Ezek 1:5",
+    "Ezek 1:23",
+    "Ezek 1:23",
+    "Ezek 42:9",
+    "Zech 5:9"
+   ],
+   "bemerkung": "Mit ולהנה gezählt; Ez 1,23 zweimal."
+  },
+  {
+   "stelle": "1:6",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:7",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 1:7",
+    "Job 29:9"
+   ]
+  },
+  {
+   "stelle": "1:7",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Kgs 18:44",
+    "Ezek 1:7"
+   ]
+  },
+  {
+   "stelle": "1:7",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 1:7",
+    "Dan 10:6"
+   ]
+  },
+  {
+   "stelle": "1:8",
+   "woerter": [
+    1
+   ],
+   "note": "וידי ק",
+   "de": "Zu lesen (Qere): „וידי“.",
+   "belege": []
+  },
+  {
+   "stelle": "1:8",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ב בסיפ",
+   "de": "Zweimal in diesem Buch.",
+   "belege": [
+    "Ezek 1:8",
+    "Ezek 1:17"
+   ],
+   "bemerkung": "Das Ketiv in Ez 7,2 ist nicht mitgezählt."
+  },
+  {
+   "stelle": "1:8",
+   "woerter": [
+    9
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Gen 9:23",
+    "Exod 25:20",
+    "Exod 37:9",
+    "Ezek 1:8",
+    "Ezek 1:11",
+    "Ezek 8:16",
+    "Ezek 40:44",
+    "Ps 34:6",
+    "2Chr 3:13"
+   ]
+  },
+  {
+   "stelle": "1:9",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 1:9",
+    "Ezek 1:12",
+    "Ezek 1:17"
+   ]
+  },
+  {
+   "stelle": "1:10",
+   "woerter": [
+    5
+   ],
+   "note": "יו",
+   "de": "16-mal.",
+   "belege": [
+    "1Sam 13:12",
+    "2Sam 14:24",
+    "2Sam 14:28",
+    "Isa 3:15",
+    "Ezek 1:10",
+    "Ezek 1:10",
+    "Ezek 1:10",
+    "Ezek 10:14",
+    "Ezek 41:19",
+    "Ezek 41:19",
+    "Ezek 41:21",
+    "Nah 2:11",
+    "Ps 82:2",
+    "Job 38:30",
+    "Esth 7:8",
+    "1Chr 12:9"
+   ]
+  },
+  {
+   "stelle": "1:10",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Josh 17:7",
+    "Ezek 1:10"
+   ]
+  },
+  {
+   "stelle": "1:10",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 1:10",
+    "2Chr 3:17"
+   ]
+  },
+  {
+   "stelle": "1:10",
+   "woerter": [
+    13
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Ezek 1:10",
+    "Ezek 1:10",
+    "Ezek 1:16",
+    "Ezek 1:18"
+   ]
+  },
+  {
+   "stelle": "1:11",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 1:11",
+    "Joel 1:17"
+   ]
+  },
+  {
+   "stelle": "1:11",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:12",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 32:34",
+    "Num 33:54",
+    "Ezek 1:12",
+    "Ezek 42:14",
+    "Ruth 1:16"
+   ],
+   "bemerkung": "Ein zweiter Kringel steht zwischen אשר und יהיה; die Zahl passt zu אל אשר."
+  },
+  {
+   "stelle": "1:12",
+   "woerter": [
+    15
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 1:9",
+    "Ezek 1:12",
+    "Ezek 1:17"
+   ]
+  },
+  {
+   "stelle": "1:13",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:13",
+   "woerter": [
+    17
+   ],
+   "note": "ט מל",
+   "de": "Neunmal plene.",
+   "belege": [],
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich zwölf plene geschriebene Stellen. Dieselbe Angabe haben auch Vat.Urb.ebr.1 und Wien.Codex.Hebr.016."
+  },
+  {
+   "stelle": "1:14",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:14",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 8:3",
+    "Gen 8:7",
+    "Ezek 1:14"
+   ],
+   "bemerkung": "Über dem Wort steht kein Kringel; die Masora magna auf der nächsten Seite nennt dieselbe Zahl."
+  },
+  {
+   "stelle": "1:16",
+   "woerter": [
+    1
+   ],
+   "note": "ל רא פס",
+   "de": "Einmalig am Versanfang.",
+   "belege": []
+  },
+  {
+   "stelle": "1:16",
+   "woerter": [
+    8
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Ezek 1:10",
+    "Ezek 1:10",
+    "Ezek 1:16",
+    "Ezek 1:18"
+   ]
+  },
+  {
+   "stelle": "1:16",
+   "woerter": [
+    10
+   ],
+   "note": "ד בטע",
+   "de": "Viermal mit diesem Akzent.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: ומעשיהם steht nur zweimal (beide in Ez 1,16), mit Zakef finden sich samt מעשיהם drei Stellen (Jes 29,15; Ez 1,16; Jon 3,10)."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "1:5",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "מראיהן ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ומראיהן רע כאשר",
+     [
+      "Gen 41:21"
+     ]
+    ],
+    [
+     "ומראיהן שפל מן הקיר",
+     [
+      "Lev 14:37"
+     ]
+    ],
+    [
+     "מראיהן כברקים",
+     [
+      "Nah 2:5"
+     ]
+    ],
+    [
+     "וזה מראיהן דמות",
+     [
+      "Ezek 1:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "1:5",
+   "woerter": [
+    9
+   ],
+   "bemerkung": "Im letzten Stichwort ist das Wort vor להנה undeutlich; im Bibeltext steht ולהנה כנפים.",
+   "teile": [
+    [
+     "להנה ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ומתוכה דמות",
+     [
+      "Ezek 1:5"
+     ]
+    ],
+    [
+     "ותחת הרקיע שנים בפסוק",
+     [
+      "Ezek 1:23"
+     ],
+     "Zweimal im Vers."
+    ],
+    [
+     "בבאו להנה",
+     [
+      "Ezek 42:9"
+     ]
+    ],
+    [
+     "אתו להנה כנפים",
+     [
+      "Zech 5:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "1:11",
+   "woerter": [
+    3
+   ],
+   "bemerkung": "Das letzte Wort ist entstellt geschrieben; gemeint ist תחת.",
+   "teile": [
+    [
+     "פרדות ב וכת כן",
+     [],
+     "Zweimal, und so geschrieben."
+    ],
+    [
+     "וכנפיהם פרדות",
+     [
+      "Ezek 1:11"
+     ]
+    ],
+    [
+     "עבשו פרדות תחת",
+     [
+      "Joel 1:17"
+     ]
+    ]
+   ]
+  }
+ ]
+}

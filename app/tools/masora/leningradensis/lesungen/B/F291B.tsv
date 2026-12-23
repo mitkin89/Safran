@@ -1,0 +1,38 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	28:26	15	מסביבותם	ל			sicher	
+mp	1	28:26	17,18,19,20	כי אני יהוה אלהיהם	ה		Ez 28,26; Ez 34,30; Ez 39,22; Ez 39,28; Sach 10,6	sicher	Zeichen sieht wie ח aus; dazu in der Tora Ex 29,46; Lev 26,44; Kringel zwischen allen Wörtern
+mp	1	29:1	3	בעשרי	ב חס		Ez 29,1; Ez 33,21	sicher	
+mp	1	29:2	4,5	פניך על	ב		Ez 29,2; Ez 35,2	sicher	Kringel über פניך und vor על; zählt שים פניך על
+mp	1	29:3	7,8	הנני עליך	ל בסיפ	1mal im Buch		sicher	Kringel zwischen den Wörtern; männliches Suffix
+mp	1	29:3	18,19	אמר לי	ז		Gen 20,5; 2Kön 8,14; 1Chr 28,3; Ez 29,3; Neh 2,18	unsicher	auch ו lesbar; Kringel über לי (rechts); suche.py findet אמר לי nur 5mal (Partizip/andere Punktierung mitgezählt), Bezug nicht geklärt
+mp	1	29:3	22	עשיתני	ל			sicher	
+mp	1	29:4	3	חחים	חחים ק	Qere חחים		sicher	im Text חחיים (Ketiv)
+mp	1	29:4	8	בקשקשתיך	ב		Ez 29,4 (2mal)	sicher	
+mp	1	29:4	16	בקשקשתיך	ב		Ez 29,4 (2mal)	sicher	
+mp	1	29:5	11	תפול	ח מל		Ez 23,25; Ez 29,5; Ez 38,20; Ez 39,4; Ez 39,5; Ijob 31,22; Est 6,13	sicher	suche.py findet 7; ה und ח sehen bei diesem Schreiber gleich aus
+mp	1	29:5	16,17	לחית הארץ	י		Gen 1,25; Gen 1,30; Gen 9,2; Gen 9,10 (2mal); 1Sam 17,46; Ez 29,5; Ez 34,28; Ijob 5,22	sicher	Kringel vor הארץ am Zeilenanfang; zählt חית הארץ mit jedem Vorsatz (suche.py: 9)
+mp	2	29:7	4	בכף	בכף ק	Qere בכף		sicher	im Text בכפך (Ketiv)
+mp	2	29:7	5	תרוץ	ג מל		Ez 29,7; Koh 9,11; Spr 4,12	sicher	zählt המרוץ Koh 9,11 mit; die mm sagt ב
+mm	oben	29:7	5	תרוץ	תרוץ ב מל בתפשם בך בכפך כתב כי לא לקלים המרוץ ולא לגבורים		בתפשם בך בכפך כתב = Ez 29,7 | כי לא לקלים המרוץ ולא לגבורים = Koh 9,11	sicher	בכפך כתב = Ketiv; mp hat ג
+mp	2	29:7	10	ובהשענם	ל			sicher	
+mp	2	29:9	5	וחרבה	ל			sicher	
+mp	2	29:10	10,11	לחרבות חרב	ל			sicher	Kringel nach לחרבות am Zeilenende
+mp	2	29:10	13	ממגדל	ב		Ez 29,10; Ez 30,6	sicher	
+mm	oben	29:10	15,16	ועד גבול	ועד גבול ד מן השיחור ושלמה היה ויהי מושל ממגדול סונה		מן השיחור = Jos 13,3 | ושלמה היה = 1 Kön 5,1 | ויהי מושל = 2 Chr 9,26 | ממגדול סונה = Ez 29,10	sicher	ohne mp
+mm	oben	29:12	10,11,12,13,14	בתוך ערים מחרבות תהיין שממה	קדמיה בתוך ערים מחרבות תהיין שממה תנינה וערים בתוך ערים נחרבות תהיינה	erste Stelle …; zweite Stelle …	בתוך ערים מחרבות תהיין שממה = Ez 29,12 | וערים בתוך ערים נחרבות תהיינה = Ez 30,7	sicher	Anfang von וערים verbessert (auch דערים lesbar); Text 30,7 ועריו
+mp	2	29:12	12	מחרבות	ל			sicher	
+mp	2	29:12	17	והפצתי	ל חס			sicher	
+mp	2	29:12	21	וזריתים	ל מל			sicher	Ez 30,23.26 ohne zweites Jod
+mp	3	29:13	1	כי	פ	offener Abschnitt (פתוחה)		sicher	פ mit Punkt in der leeren ersten Zeile der Spalte, über 29,13
+mp	3	29:13	16	שמה	הי סופ פסוק	15mal am Versende		sicher	הי = 15; am linken Rand, blaß
+mm	unten	29:13	16	שמה	שמה ד סופ פסוק בסיפ מקץ ארבעים ואחמל בעשרים וחמש ושם העיר מיום	4mal am Versende im Buch	מקץ ארבעים = Ez 29,13 | ואחמל = Ez 36,21 | בעשרים וחמש = Ez 40,1 | ושם העיר מיום = Ez 48,35	sicher	
+mp	3	29:15	6	תתנשא	ל			sicher	
+mp	3	29:15	8,9	על הגוים	ה		Jer 1,10; Jer 10,25; Jer 46,1; Ez 29,15; Sach 1,15	sicher	Kringel vor הגוים am Zeilenanfang; Zeichen sieht wie ח aus
+mm	unten	29:15	8,9	על הגוים	על הגוים ה ראה הפקדתיך שפך חמתך דירמ אשר היה דבר יהוה ותתנשא השאננים		ראה הפקדתיך = Jer 1,10 | שפך חמתך דירמ = Jer 10,25 | אשר היה דבר יהוה = Jer 46,1 | ותתנשא = Ez 29,15 | השאננים = Sach 1,15	sicher	דירמ = „in Jeremia"
+mp	3	29:15	10	והמעטתים	ל			sicher	
+mp	3	29:16	11,12,13,14	וידעו כי אני אדני	ב		Ez 28,24; Ez 29,16	sicher	Kringel zwischen allen Wörtern
+mp	3	29:17	5	בראשון	ח		Gen 8,13; Ex 12,18; Num 9,5; Ez 29,17; Ez 30,20; Ez 45,18; Ez 45,21; Joel 2,23	sicher	
+mm	unten	29:17	5	בראשון	בראשון ח ויהי באחת בארבעה ויעשו את הפסח ויהי בעשרים ויהי באחת עשרה כה אמר אדני יהוה בראשון בארבעה דשבועת ובני ציון גילו		ויהי באחת = Gen 8,13 | בארבעה = Ex 12,18 | ויעשו את הפסח = Num 9,5 | ויהי בעשרים = Ez 29,17 | ויהי באחת עשרה = Ez 30,20 | כה אמר אדני יהוה = Ez 45,18 | בראשון בארבעה דשבועת = Ez 45,21 | ובני ציון גילו = Joel 2,23	sicher	
+mp	3	29:18	15	מקרח	ל			sicher	
+mp	3	29:18	19	ושכר	ב		1Chr 26,4; Ez 29,18	sicher	
+mp	3	29:18	28,29	עבד עליה	ל			sicher	Kringel zwischen den Wörtern

@@ -1,0 +1,860 @@
+{
+ "mp": [
+  {
+   "stelle": "46:14",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "46:15",
+   "woerter": [
+    1
+   ],
+   "note": "יעשו ק",
+   "de": "Zu lesen (Qere): „יעשו“.",
+   "belege": []
+  },
+  {
+   "stelle": "46:15",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Exod 40:29",
+    "Lev 14:20",
+    "Judg 13:19",
+    "1Kgs 8:64",
+    "2Chr 7:7",
+    "Ezek 45:17",
+    "Ezek 46:15"
+   ],
+   "bemerkung": "In 1 Kön 8,64 steht es zweimal."
+  },
+  {
+   "stelle": "46:15",
+   "woerter": [
+    11
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Num 28:24",
+    "Ezek 46:15",
+    "Neh 10:34"
+   ],
+   "bemerkung": "Gezählt ist עולת vor תמיד oder התמיד, siehe die Masora magna."
+  },
+  {
+   "stelle": "46:15",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Exod 29:42",
+    "Num 28:6",
+    "Ezek 46:15",
+    "Ezra 3:5"
+   ]
+  },
+  {
+   "stelle": "46:16",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ח בטע בסיפ",
+   "de": "Achtmal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Ezek 6:11",
+    "Ezek 16:36",
+    "Ezek 30:13",
+    "Ezek 31:15",
+    "Ezek 34:10",
+    "Ezek 38:17",
+    "Ezek 45:9",
+    "Ezek 46:16"
+   ],
+   "bemerkung": "Gezählt sind die Stellen am Versanfang; mit denselben Akzenten steht es auch im Innern von Ez 7,2."
+  },
+  {
+   "stelle": "46:17",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Lev 11,38 hat dieselben Buchstaben, ist aber anders punktiert (וכי יֻתן)."
+  },
+  {
+   "stelle": "46:17",
+   "woerter": [
+    5
+   ],
+   "note": "ז",
+   "de": "Siebenmal mit Patach.",
+   "belege": [
+    "Deut 28:55",
+    "2Sam 1:15",
+    "2Kgs 9:1",
+    "Isa 27:12",
+    "Ezek 46:17",
+    "Zech 11:7"
+   ],
+   "bemerkung": "Unter dem Zahlzeichen steht ein Patach. In Sach 11,7 kommt das Wort zweimal vor."
+  },
+  {
+   "stelle": "46:17",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "46:18",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 10:17",
+    "1Sam 2:15",
+    "Ezek 46:18"
+   ]
+  },
+  {
+   "stelle": "46:18",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "46:18",
+   "woerter": [
+    15
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "46:19",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Num 34:11",
+    "1Kgs 7:39",
+    "Isa 30:6",
+    "Ezek 46:19"
+   ],
+   "bemerkung": "Gezählt ist כֶּתף mit Segol; in 1 Kön 7,39 steht es zweimal. Mit Qamets (כָּתף) kommen vier weitere Stellen vor."
+  },
+  {
+   "stelle": "46:19",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 46:19",
+    "Ezra 8:29"
+   ],
+   "bemerkung": "So punktiert (הַלִּשְׁכוֹת) nur an diesen beiden Stellen."
+  },
+  {
+   "stelle": "46:19",
+   "woerter": [
+    17
+   ],
+   "note": "בירכתים ק",
+   "de": "Zu lesen (Qere): „בירכתים“.",
+   "belege": []
+  },
+  {
+   "stelle": "46:20",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "46:21",
+   "woerter": [
+    1
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Zahlzeichen ist verbessert, ein hoher Strich wie von einem ל ist stehen geblieben. Die Zahl passt nicht: Plene steht das Wort nur zweimal (Ez 46,21; Ps 18,20); dreimal ist es defektiv (Ez 37,1; 42,1; 47,2)."
+  },
+  {
+   "stelle": "46:21",
+   "woerter": [
+    12
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort steht nur in diesem Vers, und zwar zweimal."
+  },
+  {
+   "stelle": "46:21",
+   "woerter": [
+    15
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Note ist für das zweite Vorkommen wiederholt. Im Bibeltext gibt es nur diese beiden Stellen."
+  },
+  {
+   "stelle": "46:22",
+   "woerter": [
+    13
+   ],
+   "note": "הי נקוד",
+   "de": "15 Wörter sind mit Punkten versehen.",
+   "belege": [],
+   "bemerkung": "Gemeint sind die 15 Stellen der Bibel mit Punkten über den Buchstaben: Gen 16,5; 18,9; 19,33; 33,4; 37,12; Num 3,39; 9,10; 21,30; 29,15; Dtn 29,28; 2 Sam 19,20; Jes 44,9; Ez 41,20; 46,22; Ps 27,13."
+  },
+  {
+   "stelle": "46:23",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "46:24",
+   "woerter": [
+    2
+   ],
+   "note": "ח בטע בסיפ",
+   "de": "Achtmal mit diesem Akzent in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "„Und er sprach zu mir“ mit Atnach steht in Ezechiel nur siebenmal (2,1; 3,4; 3,10; 8,9; 8,13; 11,2; 46,24). Vermutlich ist Ez 40,45 („und er redete zu mir“) mitgezählt."
+  },
+  {
+   "stelle": "47:1",
+   "woerter": [
+    1
+   ],
+   "note": "ב וחס",
+   "de": "Zweimal, und defektiv geschrieben.",
+   "belege": [
+    "Ezek 47:1",
+    "Ezek 47:6"
+   ]
+  },
+  {
+   "stelle": "47:1",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:2",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:2",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:2",
+   "woerter": [
+    12
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "2Chr 25:23",
+    "Ezek 8:3",
+    "Ezek 11:1",
+    "Ezek 47:2"
+   ]
+  },
+  {
+   "stelle": "47:3",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:3",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:5",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:5",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:5",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:6",
+   "woerter": [
+    3,
+    4,
+    5
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Ezek 8:12",
+    "Ezek 8:15",
+    "Ezek 8:17",
+    "Ezek 47:6"
+   ]
+  },
+  {
+   "stelle": "47:6",
+   "woerter": [
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 40:24",
+    "Ezek 43:1",
+    "Ezek 47:6"
+   ]
+  },
+  {
+   "stelle": "47:6",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 47:1",
+    "Ezek 47:6"
+   ]
+  },
+  {
+   "stelle": "47:7",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:8",
+   "woerter": [
+    5
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext steht das Wort dreimal plene (Ez 14,22; 47,8; 47,12)."
+  },
+  {
+   "stelle": "47:8",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:8",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Wort allein kommt siebenmal vor. Vermutlich ist die Verbindung mit dem folgenden Wort gemeint: וירדו על steht nur hier."
+  },
+  {
+   "stelle": "47:8",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Wort steht auch Ez 14,22. Ein Leser bezog die Note auf das folgende ונרפאו, das tatsächlich nur hier so geschrieben ist."
+  },
+  {
+   "stelle": "47:8",
+   "woerter": [
+    17
+   ],
+   "note": "ונרפו ק",
+   "de": "Zu lesen (Qere): „ונרפו“.",
+   "belege": []
+  },
+  {
+   "stelle": "47:8",
+   "woerter": [
+    17
+   ],
+   "note": "ויתיר א",
+   "de": "Und überflüssiges Alef.",
+   "belege": []
+  },
+  {
+   "stelle": "47:9",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:9",
+   "woerter": [
+    13
+   ],
+   "note": "יח וכל חיו",
+   "de": "18-mal, und jedes „leben wird er“ (חיו יחיה) ebenso.",
+   "belege": [],
+   "bemerkung": "Die Zahl geht auf: יִחְיֶה steht 27-mal, davon neunmal in der Verbindung חיה oder חיו יחיה, die hier eigens genannt ist."
+  },
+  {
+   "stelle": "47:9",
+   "woerter": [
+    23
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 6:14",
+    "Ezek 47:9"
+   ],
+   "bemerkung": "Gleich geschrieben, aber verschieden punktiert."
+  },
+  {
+   "stelle": "47:9",
+   "woerter": [
+    24
+   ],
+   "note": "ב זקף קמץ",
+   "de": "Zweimal mit Zaqef und Qamets.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Mit dem Akzent Zaqef findet sich das Wort nur hier. Mit Qamets außerhalb des Versendes steht es noch Dtn 19,4; Ez 18,13; 18,24 und Neh 6,11, dort mit Atnach."
+  },
+  {
+   "stelle": "47:10",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Der Kringel steht zwischen den beiden Wörtern."
+  },
+  {
+   "stelle": "47:10",
+   "woerter": [
+    2
+   ],
+   "note": "עמדו ק",
+   "de": "Zu lesen (Qere): „עמדו“.",
+   "belege": [],
+   "bemerkung": "In der Handschrift lautet das geschriebene Wort ועמדו, nicht יעמדו."
+  },
+  {
+   "stelle": "47:10",
+   "woerter": [
+    2
+   ],
+   "note": "ותיר ו",
+   "de": "Und überflüssiges Waw.",
+   "belege": [],
+   "bemerkung": "Die Note setzt die Schreibung ועמדו voraus, die auch im Text der Handschrift steht."
+  },
+  {
+   "stelle": "47:10",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:10",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "So ohne Mappiq im ה nur hier."
+  },
+  {
+   "stelle": "47:10",
+   "woerter": [
+    20,
+    21
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Num 11:33",
+    "1Chr 18:8",
+    "Ezek 47:9",
+    "Ezek 47:10",
+    "Job 1:3"
+   ]
+  },
+  {
+   "stelle": "47:11",
+   "woerter": [
+    1
+   ],
+   "note": "בצאתיו ק",
+   "de": "Zu lesen (Qere): „בצאתיו“.",
+   "belege": []
+  },
+  {
+   "stelle": "47:12",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "46:15",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "עולת ג מל וסימנהון",
+     [],
+     "Dreimal plene, und dies sind ihre Merkworte:"
+    ],
+    [
+     "על עלת התמיד דפסח",
+     [
+      "Num 28:24"
+     ],
+     "„Zum ständigen Brandopfer“ beim Abschnitt über Pessach."
+    ],
+    [
+     "ועשו את הכבש",
+     [
+      "Ezek 46:15"
+     ]
+    ],
+    [
+     "לחם המערכת ולמנחת",
+     [
+      "Neh 10:34"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "46:15",
+   "woerter": [
+    11,
+    12
+   ],
+   "teile": [
+    [
+     "עלת תמיד ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "העשויה בהר סיני",
+     [
+      "Num 28:6"
+     ]
+    ],
+    [
+     "עלת תמיד לדרתיכם",
+     [
+      "Exod 29:42"
+     ]
+    ],
+    [
+     "יעשו את הכבש",
+     [
+      "Ezek 46:15"
+     ]
+    ],
+    [
+     "ואחרי כן עלת תמיד",
+     [
+      "Ezra 3:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "46:17",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "לאחד ז פתח",
+     [],
+     "Siebenmal mit Patach."
+    ],
+    [
+     "מתת לאחד מהם",
+     [
+      "Deut 28:55"
+     ]
+    ],
+    [
+     "ויקרא דוד",
+     [
+      "2Sam 1:15"
+     ]
+    ],
+    [
+     "ואלישע הנביא",
+     [
+      "2Kgs 9:1"
+     ]
+    ],
+    [
+     "ואתם תלקטו",
+     [
+      "Isa 27:12"
+     ]
+    ],
+    [
+     "וכי יתן מתנה",
+     [
+      "Ezek 46:17"
+     ]
+    ],
+    [
+     "קראתי נעם ב בו",
+     [
+      "Zech 11:7"
+     ],
+     "„Ich nannte ‚Huld‘“, zweimal in diesem Vers."
+    ]
+   ]
+  },
+  {
+   "stelle": "46:18",
+   "woerter": [
+    1,
+    2
+   ],
+   "teile": [
+    [
+     "ולא יקח ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "אשר לא ישא פנים",
+     [
+      "Deut 10:17"
+     ]
+    ],
+    [
+     "ולא יקח ממך בשר מבשל",
+     [
+      "1Sam 2:15"
+     ]
+    ],
+    [
+     "ולא יקח הנשיא",
+     [
+      "Ezek 46:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "47:1",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "Geschrieben ist והבית statt הבית.",
+   "teile": [
+    [
+     "וישבני ב וחס בסיפ",
+     [],
+     "Zweimal, und defektiv geschrieben, in diesem Buch."
+    ],
+    [
+     "אל פתח הבית",
+     [
+      "Ezek 47:1"
+     ]
+    ],
+    [
+     "ויולכני",
+     [
+      "Ezek 47:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "47:9",
+   "woerter": [
+    2
+   ],
+   "unsicher": true,
+   "bemerkung": "Verse mit dreimaligem כל gibt es im Bibeltext weit mehr als zwei; wonach die Masoreten hier genauer ausgewählt haben, bleibt offen.",
+   "teile": [
+    [
+     "ב פסוק אית בהון כל כל כל",
+     [],
+     "In zwei Versen steht dreimal „alles“ (כל כל כל)."
+    ],
+    [
+     "והיה כל נפש חיה אשר",
+     [
+      "Ezek 47:9"
+     ]
+    ],
+    [
+     "כל אלה אנשי",
+     [
+      "1Chr 12:39"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "47:10",
+   "woerter": [
+    20,
+    21
+   ],
+   "bemerkung": "Auch hier ist ועמדו geschrieben, wie im Text der Handschrift (Ez 47,10).",
+   "teile": [
+    [
+     "רבה מאד ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "הבשר עודנו בין שניהם",
+     [
+      "Num 11:33"
+     ]
+    ],
+    [
+     "והיה כל נפש חיה אשר ישרץ",
+     [
+      "Ezek 47:9"
+     ]
+    ],
+    [
+     "והיה ועמדו עליו דוגים",
+     [
+      "Ezek 47:10"
+     ]
+    ],
+    [
+     "ומטבחת ומכון ערי",
+     [
+      "1Chr 18:8"
+     ]
+    ],
+    [
+     "ויהי מקנהו שבעת אלפי צאן",
+     [
+      "Job 1:3"
+     ]
+    ]
+   ]
+  }
+ ]
+}

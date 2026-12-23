@@ -1,0 +1,897 @@
+{
+ "mp": [
+  {
+   "stelle": "32:1",
+   "woerter": [
+    1
+   ],
+   "note": "ס יח",
+   "de": "Seder 18: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Die Zahl steht in blasserer Tinte unter dem Zeichen."
+  },
+  {
+   "stelle": "32:2",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 11:1",
+    "Jer 46:25",
+    "Jer 46:25",
+    "Ezek 29:2",
+    "Ezek 32:2"
+   ],
+   "bemerkung": "Gezählt ist על פרעה mit und ohne ו; Jer 46,25 hat zwei Stellen."
+  },
+  {
+   "stelle": "32:2",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 32:2",
+    "Obad 1:5"
+   ]
+  },
+  {
+   "stelle": "32:2",
+   "woerter": [
+    15
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 14:6",
+    "Ezek 32:2",
+    "Mic 1:8"
+   ]
+  },
+  {
+   "stelle": "32:2",
+   "woerter": [
+    16
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 1:22",
+    "Lev 11:9",
+    "Lev 11:10",
+    "Ezek 32:2",
+    "Ps 135:6"
+   ],
+   "bemerkung": "Gezählt ist בַּיַּמִּים, „in den Meeren“."
+  },
+  {
+   "stelle": "32:2",
+   "woerter": [
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:2",
+   "woerter": [
+    22
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:4",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:4",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:4",
+   "woerter": [
+    14,
+    15,
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:5",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ב בסיפ",
+   "de": "Zweimal in diesem Buch.",
+   "belege": [
+    "Ezek 18:15",
+    "Ezek 32:5"
+   ]
+  },
+  {
+   "stelle": "32:6",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:6",
+   "woerter": [
+    7
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "32:7",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:7",
+   "woerter": [
+    6
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "32:7",
+   "woerter": [
+    10
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Josh 10:12",
+    "Josh 10:13",
+    "Isa 13:10",
+    "Ezek 32:7",
+    "Joel 2:10",
+    "Joel 4:15",
+    "Ps 121:6",
+    "Ps 148:3",
+    "Job 31:26"
+   ]
+  },
+  {
+   "stelle": "32:8",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:9",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:9",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Auf gleicher Höhe steht in der ersten Spalte ein Kringel über בשני עשר (32,1), das ebenfalls nur einmal vorkommt; das ל könnte auch dazu gehören."
+  },
+  {
+   "stelle": "32:9",
+   "woerter": [
+    12
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Deut 13:3",
+    "Isa 48:6",
+    "Jer 33:3",
+    "Ezek 32:9"
+   ]
+  },
+  {
+   "stelle": "32:10",
+   "woerter": [
+    1
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Lev 26:31",
+    "Ezek 32:10"
+   ]
+  },
+  {
+   "stelle": "32:11",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:12",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:13",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 32:13",
+    "Ezek 32:13"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "32:13",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:14",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:14",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 32:14",
+    "Ps 133:2"
+   ]
+  },
+  {
+   "stelle": "32:14",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Sam 13:13",
+    "Ezek 32:14"
+   ]
+  },
+  {
+   "stelle": "32:15",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:15",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "So punktiert nur hier; Dan 10,17 hat ונשמה als anderes Wort."
+  },
+  {
+   "stelle": "32:15",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 12:19",
+    "Ezek 32:15"
+   ]
+  },
+  {
+   "stelle": "32:15",
+   "woerter": [
+    12
+   ],
+   "note": "לד מל",
+   "de": "34-mal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Plene steht יושבי 26-mal, mit Vorsilben 37-mal. Ein Leser hält auch „ל“ und „ד מל“ für möglich."
+  },
+  {
+   "stelle": "32:16",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:16",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 32:16",
+    "Ezek 32:16"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "32:18",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:18",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:18",
+   "woerter": [
+    11
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "32:18",
+   "woerter": [
+    14
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Josh 15:19",
+    "Isa 44:23",
+    "Ezek 26:20",
+    "Ezek 32:18",
+    "Ezek 32:24",
+    "Ps 88:7",
+    "Lam 3:55"
+   ]
+  },
+  {
+   "stelle": "32:19",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Sam 1:26",
+    "Ezek 32:19"
+   ]
+  },
+  {
+   "stelle": "32:19",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 45:9",
+    "Ezek 32:19"
+   ]
+  },
+  {
+   "stelle": "32:19",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:20",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 32:20",
+    "Neh 13:10"
+   ]
+  },
+  {
+   "stelle": "32:20",
+   "woerter": [
+    7
+   ],
+   "note": "ל חטף",
+   "de": "Einmalig mit Chatef (kurzem Qamets).",
+   "belege": [],
+   "bemerkung": "So punktiert, מָשְׁכוּ, nur hier. חטף meint wohl das kurze Qamets."
+  },
+  {
+   "stelle": "32:20",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:21",
+   "woerter": [
+    3
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "32:21",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:22",
+   "woerter": [
+    5
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "Ezek 32:22",
+    "Ezek 32:25",
+    "Ezek 32:26",
+    "Ps 18:12"
+   ]
+  },
+  {
+   "stelle": "32:23",
+   "woerter": [
+    2
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Lev 10:14",
+    "Ezek 31:14",
+    "Ezek 32:23",
+    "Ezek 32:29",
+    "Ezek 35:12",
+    "Eccl 12:11"
+   ]
+  },
+  {
+   "stelle": "32:23",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 32:23",
+    "Ezek 32:25",
+    "Ezek 32:26"
+   ],
+   "bemerkung": "Gezählt sind alle drei Schreibungen: קברתיה, קברתה (32,25) und קברותיה (32,26)."
+  },
+  {
+   "stelle": "32:23",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 35:20",
+    "Ezek 32:23",
+    "Ezek 32:24"
+   ],
+   "bemerkung": "Gezählt ist קְבֻרָתָהּ; Ez 32,25 hat ein anders punktiertes קברתה. Rechts neben der Zahl steht noch ein einzelnes ל, zu dem kein Kringel zu finden ist."
+  },
+  {
+   "stelle": "32:23",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Sonst steht חללים הנפלים, mit ה."
+  },
+  {
+   "stelle": "32:24",
+   "woerter": [
+    16
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Josh 15:19",
+    "Isa 44:23",
+    "Ezek 26:20",
+    "Ezek 32:18",
+    "Ezek 32:24",
+    "Ps 88:7",
+    "Lam 3:55"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "32:2",
+   "woerter": [
+    15
+   ],
+   "teile": [
+    [
+     "כתנים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ופראים עמדו על שפיים",
+     [
+      "Jer 14:6"
+     ]
+    ],
+    [
+     "ואתה כתנים בימים",
+     [
+      "Ezek 32:2"
+     ]
+    ],
+    [
+     "אעשה מספד כתנים",
+     [
+      "Mic 1:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:4",
+   "woerter": [
+    14,
+    15,
+    16
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Stichworte ergeben nur neun Stellen, und mehr finden sich im Bibeltext nicht. Ez 32,4 selbst heißt חית כל הארץ und ist nicht genannt.",
+   "teile": [
+    [
+     "חית הארץ י",
+     [],
+     "Zehnmal."
+    ],
+    [
+     "ויעש אלהים את חית הארץ",
+     [
+      "Gen 1:25"
+     ]
+    ],
+    [
+     "ולכל חית הארץ",
+     [
+      "Gen 1:30"
+     ]
+    ],
+    [
+     "ומוראכם וחתכם יהיה על",
+     [
+      "Gen 9:2"
+     ]
+    ],
+    [
+     "ואת כל נפש שנים בפסוקה",
+     [
+      "Gen 9:10",
+      "Gen 9:10"
+     ],
+     "„ואת כל נפש“, zweimal im Vers."
+    ],
+    [
+     "פגר מחנה",
+     [
+      "1Sam 17:46"
+     ]
+    ],
+    [
+     "ונטשתיך המדברה",
+     [
+      "Ezek 29:5"
+     ]
+    ],
+    [
+     "עוד בז",
+     [
+      "Ezek 34:28"
+     ]
+    ],
+    [
+     "לשד ולכפן",
+     [
+      "Job 5:22"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:10",
+   "woerter": [
+    6
+   ],
+   "bemerkung": "Das erste י von ישערו sieht beide Male wie ein ו aus.",
+   "teile": [
+    [
+     "ישערו ב חד כת שין וחד כת ס",
+     [],
+     "Zweimal, einmal mit ש und einmal mit ס geschrieben."
+    ],
+    [
+     "וסימנהון",
+     [],
+     "Und ihre Merkworte:"
+    ],
+    [
+     "ומלכיהם ישערו עליך",
+     [
+      "Ezek 32:10"
+     ]
+    ],
+    [
+     "יסערו להפיצני",
+     [
+      "Hab 3:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:18",
+   "woerter": [
+    14
+   ],
+   "bemerkung": "Das erste Stichwort ist undeutlich, wohl verschrieben für נתתני; Jos 15,19 ist die einzige Stelle, die sonst fehlt. עולם steht für עילם (32,24).",
+   "teile": [
+    [
+     "תחתיות ז",
+     [],
+     "Siebenmal."
+    ],
+    [
+     "נסכני",
+     [
+      "Josh 15:19"
+     ]
+    ],
+    [
+     "שתני",
+     [
+      "Ps 88:7"
+     ]
+    ],
+    [
+     "והורדתיך",
+     [
+      "Ezek 26:20"
+     ]
+    ],
+    [
+     "רנו שמים",
+     [
+      "Isa 44:23"
+     ]
+    ],
+    [
+     "נהה",
+     [
+      "Ezek 32:18"
+     ]
+    ],
+    [
+     "עולם",
+     [
+      "Ezek 32:24"
+     ]
+    ],
+    [
+     "קראתי שמך",
+     [
+      "Lam 3:55"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:22",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "סביבותיו ד מל",
+     [],
+     "Viermal plene."
+    ],
+    [
+     "שם אשור",
+     [
+      "Ezek 32:22"
+     ]
+    ],
+    [
+     "משכב",
+     [
+      "Ezek 32:25"
+     ]
+    ],
+    [
+     "שם משך",
+     [
+      "Ezek 32:26"
+     ]
+    ],
+    [
+     "סכתו דתלים",
+     [
+      "Ps 18:12"
+     ],
+     "„סכתו“ in den Psalmen."
+    ]
+   ]
+  },
+  {
+   "stelle": "32:23",
+   "woerter": [
+    2
+   ],
+   "bemerkung": "Gezählt ist נִתְּנוּ, „sie wurden gegeben“.",
+   "teile": [
+    [
+     "נתנו ו דגש",
+     [],
+     "Sechsmal mit Dagesch."
+    ],
+    [
+     "חקך",
+     [
+      "Lev 10:14"
+     ]
+    ],
+    [
+     "למות",
+     [
+      "Ezek 31:14"
+     ]
+    ],
+    [
+     "אדום",
+     [
+      "Ezek 32:29"
+     ]
+    ],
+    [
+     "שממו",
+     [
+      "Ezek 35:12"
+     ]
+    ],
+    [
+     "קברותיה",
+     [
+      "Ezek 32:23"
+     ]
+    ],
+    [
+     "דברי חכמים כדרבנות",
+     [
+      "Eccl 12:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:23",
+   "woerter": [
+    9
+   ],
+   "bemerkung": "Nur zwei Stichworte; die dritte Stelle ist Ez 32,24. Die Zahl ist in der Handschrift verbessert, wohl aus ב.",
+   "teile": [
+    [
+     "קברותה ג וחס",
+     [],
+     "Dreimal, und defektiv geschrieben."
+    ],
+    [
+     "ויצב יעקב מצבה",
+     [
+      "Gen 35:20"
+     ]
+    ],
+    [
+     "ויהי קהלה",
+     [
+      "Ezek 32:23"
+     ]
+    ]
+   ]
+  }
+ ]
+}

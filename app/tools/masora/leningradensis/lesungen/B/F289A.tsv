@@ -1,0 +1,57 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mm	oben	23:45	?	ואנשים	ואנשים י ויקמו לפני משה הזית החדלתי הגפן כי נודע דוד ויברח אדד הוא אלנתן צדיקם המה עיר קטנה ויבא חנני אחד ואקום לילה		ויקמו לפני משה = Num 16,2 | הזית החדלתי = Ri 9,9 | הגפן = Ri 9,13 | כי נודע דוד = 1 Sam 22,6 | ויברח אדד הוא = 1 Kön 11,17 | אלנתן = Jer 26,22 | צדיקם המה = Ez 23,45 | עיר קטנה = Koh 9,14 | ויבא חנני אחד = Neh 1,2 | ואקום לילה = Neh 2,12	sicher	Bezugswort auf dem vorigen Blatt (F288B, dort mp י)
+mp	1	23:47	5	וברא	ג		Jes 4,5; Ez 23,47; Am 4,13	sicher	
+mp	1	23:47	6	אותהן	ל			sicher	
+mp	1	23:47	10	יהרגו	ב		Ez 23,47; Ps 94,6	unsicher	Zahl klar; kein Kringel erkennbar, Zuordnung nach Zeile und Zählung
+mp	1	23:48	1	והשבתי	יג		Lev 26,6; Jes 13,11; Jer 7,34; Jer 48,35; Ez 7,24; Ez 23,27; Ez 23,48; Ez 26,13; Ez 30,10; Ez 30,13; Ez 34,25; Hos 1,4; Hos 2,13	sicher	
+mp	1	23:48	8,9	ולא תעשינה	ב		Ez 23,48; Hi 5,12	sicher	Kringel vor תעשינה am Zeilenanfang
+mp	1	23:48	10	כזמתכנה	ל			sicher	
+mp	1	23:49	2	זמתכנה	ל			sicher	
+mp	1	23:49	3	עליכן	ל			sicher	
+mp	1	23:49	4	וחטאי	ל			sicher	
+mp	1	23:49	6	תשאינה	ל כת כן	einmalig, so geschrieben		sicher	
+mp	1	24:1	6	התשיעית	ב מל		2Kön 25,1; Ez 24,1	sicher	2Kön 17,6 (Hosea) nicht mitgezählt, vgl. mm; über ויהי 24:1,1 ein weiterer Kringel ohne Randnote
+mm	oben	24:1	6	התשיעית	התשיעית ב מל דצדקיהו דמלכים ויהי דבר יהוה		דצדקיהו דמלכים = 2 Kön 25,1 | ויהי דבר יהוה = Ez 24,1	sicher	דצדקיהו etwas verwischt
+mp	1	24:2	3	כתוב	ל מל			sicher	bezieht sich auf das Ketiv כתוב
+mp	1	24:2	3	כתוב	כתב ק	Qere כְּתָב		sicher	
+mp	1	24:2	16,17	אל ירושלם	יג			sicher	suche.py findet 17 (davon 6 in 1/2Chr); Kringel zwischen אל und ירושלם
+mp	1	24:3	12	שפת	ג		2Kön 4,38; Ez 24,3	sicher	in Ez 24,3 zweimal; Kringel über beiden שפת (24:3,12 und 24:3,14)
+mp	1	24:4	11	מלא	ה		Gen 29,27; Gen 44,1; 1Sam 16,1; Ez 24,4; Ps 83,17	sicher	
+mm	unten	24:4	11	מלא	מלא ה מלא שבע זאת אמתחת האנשים מלא קרנך מבחר הצאן פניהם קלון וחד ומלא חפניך גחלי		מלא שבע זאת = Gen 29,27 | אמתחת האנשים = Gen 44,1 | מלא קרנך = 1 Sam 16,1 | מבחר הצאן = Ez 24,4; Ez 24,5 | פניהם קלון = Ps 83,17 | וחד ומלא חפניך גחלי = Ez 10,2	sicher	מבחר הצאן ist der Anfang von 24:5, das Wort steht am Ende von 24:4
+mp	1	24:5	5	דור	ל			sicher	
+mp	1	24:5	8	רתח	ל			sicher	
+mp	1	24:5	9	רתחיה	ל			sicher	
+mp	2	24:6	6,7	אוי עיר	ב		Ez 24,6; Ez 24,9	sicher	
+mm	unten	24:6	6,7	אוי עיר	אוי עיר ב אוי עיר הדמים הדמים		אוי עיר הדמים = Ez 24,6; Ez 24,9	sicher	
+mp	2	24:6	11	חלאתה	ל			sicher	ohne Mappiq einmalig
+mp	2	24:6	19	הוציאה	ל			sicher	
+mp	2	24:7	8	שמתהו	ב		Ez 19,5; Ez 24,7	sicher	
+mp	2	24:8	12	הכסות	ל			sicher	
+mp	2	24:9	6,7	אוי עיר	ב		Ez 24,6; Ez 24,9	sicher	
+mp	2	24:9	12	המדורה	ל			sicher	
+mp	2	24:10	5	התם	ג			sicher	nur eine Stelle dieser Form gefunden
+mp	2	24:10	7	והרקח	ל			sicher	Kringel auch über המרקחה (24:10,8, ebenfalls einmalig), am Rand nur ein ל in dieser Zeile
+mp	2	24:10	10	יחרו	ל			sicher	
+mp	2	24:11	1	והעמידה	ל			sicher	
+mp	2	24:11	4	רקה	ל			sicher	
+mp	2	24:11	7	וחרה	ב בטע	2mal mit dieser Betonung	Ez 24,11; Hi 30,30	sicher	
+mm	oben	24:11	7	וחרה	וחרה ב בטע למען תחם וחרה נחשתה ועצמי חרה מני חרב		למען תחם וחרה נחשתה = Ez 24,11 | ועצמי חרה מני חרב = Hi 30,30	sicher	
+mp	2	24:11	12	תתם	ל			sicher	
+mp	2	24:12	3,4	ולא תצא	ו		1Kön 2,36; Ez 3,25; Ez 24,12; Ps 44,10; Ps 60,12; Ps 108,12	sicher	
+mm	unten	24:12	3,4	ולא תצא	ולא תצא ו ויקרא לשמעי ואתה בן אדם הנה נתנו תאנים חלאת בצבאותינו וחביר		ויקרא לשמעי = 1 Kön 2,36 | ואתה בן אדם הנה נתנו = Ez 3,25 | תאנים חלאת = Ez 24,12 | בצבאותינו וחביר = Ps 44,10; Ps 60,12; Ps 108,12	sicher	וחביר = „und seine Gefährten“ (Parallelstellen)
+mp	2	24:13	4	טהרתיך	ל			sicher	
+mp	2	24:13	6	טהרת	ל			sicher	
+mp	2	24:14	1,2,3	אני יהוה דברתי	ב רא פסוק	2mal am Versanfang	Num 14,35; Ez 24,14	sicher	Kringel über אני יהוה; die Zahl stimmt für אני יהוה דברתי
+mp	3	24:14	11	אנחם	ג		Jes 1,24; Jes 57,6; Ez 24,14	sicher	
+mp	3	24:14	13	וכעלילותיך	ל			sicher	
+mp	3	24:16	4	לקח	ח		Gen 27,46; Dtn 27,25; 2Kön 2,3; 2Kön 2,5; Ez 24,16; Ez 37,19; Ez 37,21; Spr 9,7	sicher	
+mp	3	24:16	9	במגפה	ל			sicher	
+mp	3	24:16	14	ולוא	ג			sicher	Zählung unklar (in Ez nur 16,56 und 24,16; in Jer 3)
+mp	3	24:17	3	מתים	ג			sicher	Zählung unklar (מֵתים 7mal)
+mp	3	24:17	8	חבוש	ג		Jes 30,26; Ez 24,17; Ijob 40,13	sicher	mm dazu auf F289B unten
+mp	3	24:17	20	תאכל	יז			sicher	mit Tsere: 17 Stellen, stimmt
+mp	3	24:18	11	צויתי	ה		Lev 8,35; Lev 10,13; Ez 12,7; Ez 24,18; Ez 37,7	sicher	
+mp	3	24:21	1,2,3	אמר לבית ישראל	ג		Ez 24,21; Ez 36,22; Am 5,4	sicher	Kringel zwischen לבית und ישראל; Am 5,4 nach der mm
+mm	unten	24:21	1,2,3	אמר לבית ישראל	אמירא לבית ישראל ג הנני מחלל את לא למענכם דרשוני וחיו		הנני מחלל את = Ez 24,21 | לא למענכם = Ez 36,22 | דרשוני וחיו = Am 5,4	sicher	erstes Wort אמירא (oder אמיריא) = „das Sagen an“
+mp	3	24:21	16	ומחמל	ב			unsicher	nur eine Stelle gefunden; zwei Kringel (über ומחמל und vor נפשכם)
+mp	3	24:21	16,17	ומחמל נפשכם	ל			sicher	

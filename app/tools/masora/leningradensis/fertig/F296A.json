@@ -1,0 +1,904 @@
+{
+ "mp": [
+  {
+   "stelle": "36:27",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:28",
+   "woerter": [
+    5
+   ],
+   "note": "ב חס בסיפ",
+   "de": "Zweimal defektiv in diesem Buch.",
+   "belege": [
+    "Ezek 36:28",
+    "Ezek 47:14"
+   ]
+  },
+  {
+   "stelle": "36:28",
+   "woerter": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "note": "ל בסיפ וכל ירמי דכות ב מ א",
+   "de": "Einmalig in diesem Buch, und ganz Jeremia ebenso außer einer Stelle.",
+   "belege": [],
+   "bemerkung": "In Jeremia steht ואנכי אהיה לכם לאלהים in 11,4 und 30,22, dagegen 24,7 להם. Welche Stelle als Ausnahme gilt, sagt die Note nicht."
+  },
+  {
+   "stelle": "36:29",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 36:25",
+    "Ezek 36:29"
+   ]
+  },
+  {
+   "stelle": "36:29",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 36:29",
+    "Joel 2:19"
+   ]
+  },
+  {
+   "stelle": "36:30",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:31",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 20:43",
+    "Ezek 36:31"
+   ]
+  },
+  {
+   "stelle": "36:32",
+   "woerter": [
+    1
+   ],
+   "note": "ה רא פסו בסיפ",
+   "de": "Fünfmal am Versanfang in diesem Buch.",
+   "belege": [
+    "Ezek 3:6",
+    "Ezek 13:5",
+    "Ezek 16:5",
+    "Ezek 29:11",
+    "Ezek 36:32"
+   ]
+  },
+  {
+   "stelle": "36:32",
+   "woerter": [
+    10
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Isa 45:16",
+    "Ezek 36:32"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Dagesch im ש; ohne Dagesch steht בושו noch Ps 22,6."
+  },
+  {
+   "stelle": "36:33",
+   "woerter": [
+    9
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Jer 5:25",
+    "Ezek 36:33"
+   ]
+  },
+  {
+   "stelle": "36:34",
+   "woerter": [
+    1
+   ],
+   "note": "ח רא פסו",
+   "de": "Achtmal am Versanfang.",
+   "belege": [
+    "Gen 1:2",
+    "Lev 25:23",
+    "Lev 26:43",
+    "Deut 11:11",
+    "Josh 13:5",
+    "Isa 24:5",
+    "Ezek 36:34",
+    "Hos 2:24"
+   ]
+  },
+  {
+   "stelle": "36:35",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:35",
+   "woerter": [
+    6
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Gen 13:10",
+    "Deut 11:10",
+    "Isa 51:3",
+    "Isa 58:11",
+    "Jer 31:12",
+    "Ezek 36:35",
+    "Joel 2:3"
+   ]
+  },
+  {
+   "stelle": "36:35",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 36:35",
+    "Ezek 36:38"
+   ]
+  },
+  {
+   "stelle": "36:35",
+   "woerter": [
+    12
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Ezek 36:35",
+    "Job 28:10"
+   ],
+   "bemerkung": "Ijob 28,10 hat בצורות mit anderer Punktierung."
+  },
+  {
+   "stelle": "36:36",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:36",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Ezek 17:24",
+    "Ezek 22:14",
+    "Ezek 36:36",
+    "Ezek 37:14"
+   ]
+  },
+  {
+   "stelle": "36:38",
+   "woerter": [
+    1
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Jer 12:3",
+    "Ezek 36:38",
+    "Ezek 36:38",
+    "Mic 2:12",
+    "Zech 9:16",
+    "Ps 44:12",
+    "Ps 44:23"
+   ],
+   "bemerkung": "In diesem Vers steht das Wort zweimal."
+  },
+  {
+   "stelle": "36:38",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:38",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 36:35",
+    "Ezek 36:38"
+   ]
+  },
+  {
+   "stelle": "36:38",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "37:1",
+   "woerter": [
+    1
+   ],
+   "note": "ה ראש פסו",
+   "de": "Fünfmal am Versanfang.",
+   "belege": [
+    "Jer 12:8",
+    "Ezek 37:1",
+    "Ps 42:4",
+    "Ps 114:2",
+    "Prov 31:14"
+   ]
+  },
+  {
+   "stelle": "37:1",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 37:1",
+    "Ezek 42:1",
+    "Ezek 47:2"
+   ],
+   "bemerkung": "Gezählt ist die Schreibung ohne י nach dem צ."
+  },
+  {
+   "stelle": "37:1",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Masora magna zählt zwei Stellen, und so viele finden sich (Ez 37,1; 40,2)."
+  },
+  {
+   "stelle": "37:3",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "37:4",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "37:5",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: לעצמות האלה steht nur hier, העצמות האלה dreimal (Ez 37,3; 37,4; 37,11)."
+  },
+  {
+   "stelle": "37:6",
+   "woerter": [
+    4
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "37:7",
+   "woerter": [
+    3
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Lev 8:35",
+    "Lev 10:13",
+    "Ezek 12:7",
+    "Ezek 24:18",
+    "Ezek 37:7"
+   ]
+  },
+  {
+   "stelle": "37:7",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 37:7",
+    "Job 2:5"
+   ]
+  },
+  {
+   "stelle": "37:8",
+   "woerter": [
+    1
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Exod 12:13",
+    "1Sam 19:3",
+    "Ezek 37:8",
+    "Ezek 41:8",
+    "Eccl 2:13",
+    "Eccl 3:22",
+    "Eccl 4:4",
+    "Eccl 8:17",
+    "Esth 8:6",
+    "Esth 8:6",
+    "Dan 10:7",
+    "Dan 12:5"
+   ],
+   "bemerkung": "In Est 8,6 steht das Wort zweimal."
+  },
+  {
+   "stelle": "37:9",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ט בטע בסיפ",
+   "de": "Neunmal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Ezek 3:1",
+    "Ezek 4:15",
+    "Ezek 8:5",
+    "Ezek 8:6",
+    "Ezek 8:8",
+    "Ezek 37:3",
+    "Ezek 37:4",
+    "Ezek 37:9",
+    "Ezek 46:20"
+   ],
+   "bemerkung": "Akzent: Zaqef. Belege nach der Masora magna am oberen Rand."
+  },
+  {
+   "stelle": "37:9",
+   "woerter": [
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "37:9",
+   "woerter": [
+    23
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "37:10",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "37:10",
+   "woerter": [
+    4
+   ],
+   "note": "י מל",
+   "de": "Zehnmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext steht ותבוא 21-mal plene."
+  },
+  {
+   "stelle": "37:10",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 7:19",
+    "Gen 30:43",
+    "Num 14:7",
+    "1Kgs 7:47",
+    "2Kgs 10:4",
+    "Ezek 37:10"
+   ]
+  },
+  {
+   "stelle": "37:11",
+   "woerter": [
+    1
+   ],
+   "note": "יב בטע",
+   "de": "Zwölfmal mit diesem Akzent.",
+   "belege": [
+    "Gen 2:23",
+    "Gen 32:10",
+    "Exod 18:10",
+    "Num 11:21",
+    "Num 16:28",
+    "1Sam 17:37",
+    "1Sam 23:10",
+    "1Kgs 1:24",
+    "2Kgs 5:17",
+    "Ezek 37:11",
+    "Esth 5:12",
+    "2Chr 2:11"
+   ],
+   "bemerkung": "Akzent: Zarqa. Gezählt sind die Stellen am Versanfang; mitten im Vers steht er noch dreimal."
+  },
+  {
+   "stelle": "37:11",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "37:11",
+   "woerter": [
+    15
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 29:14",
+    "Jer 40:15",
+    "Ezek 37:11"
+   ]
+  },
+  {
+   "stelle": "37:11",
+   "woerter": [
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Form steht nur hier. Vermutlich sind verwandte Formen mitgezählt: נגזרו (Ps 88,6) und נגזרתי (Klgl 3,54)."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "36:20",
+   "woerter": [
+    17
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite. Gezählt ist die Form mit Qamets (יָצָאוּ); ב בו heißt „zweimal in ihm“, nämlich im Vers 1 Kön 20,18.",
+   "teile": [
+    [
+     "יצאו ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "השער",
+     [
+      "Josh 2:5"
+     ]
+    ],
+    [
+     "שאול",
+     [
+      "1Sam 14:41"
+     ]
+    ],
+    [
+     "לשלום ב בו",
+     [
+      "1Kgs 20:18"
+     ]
+    ],
+    [
+     "הנשבעים",
+     [
+      "Isa 48:1"
+     ]
+    ],
+    [
+     "וידרכו",
+     [
+      "Jer 9:2"
+     ]
+    ],
+    [
+     "מהאש יצאו",
+     [
+      "Ezek 15:7"
+     ]
+    ],
+    [
+     "ויחללו",
+     [
+      "Ezek 36:20"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:34",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "Acht Stellen, aber nur sieben Stichworte: Hos 2,24 fehlt.",
+   "teile": [
+    [
+     "והארץ ח ראש פסוקין",
+     [],
+     "Achtmal am Versanfang."
+    ],
+    [
+     "היתה תהו ובהו",
+     [
+      "Gen 1:2"
+     ]
+    ],
+    [
+     "תמכר לצמיתת",
+     [
+      "Lev 25:23"
+     ]
+    ],
+    [
+     "תעזב מהם",
+     [
+      "Lev 26:43"
+     ]
+    ],
+    [
+     "ארץ הרים",
+     [
+      "Deut 11:11"
+     ]
+    ],
+    [
+     "הגבלי",
+     [
+      "Josh 13:5"
+     ]
+    ],
+    [
+     "חנפה",
+     [
+      "Isa 24:5"
+     ]
+    ],
+    [
+     "הנשמה",
+     [
+      "Ezek 36:34"
+     ]
+    ],
+    [
+     "וחד הארץ אשר הכה יהוה",
+     [
+      "Num 32:4"
+     ],
+     "Und einmal ohne ו:"
+    ]
+   ]
+  },
+  {
+   "stelle": "36:35",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "החרבות ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "היתה כגן עדן",
+     [
+      "Ezek 36:35"
+     ]
+    ],
+    [
+     "כצאן",
+     [
+      "Ezek 36:38"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "37:1",
+   "woerter": [
+    8
+   ],
+   "bemerkung": "Die Masora parva hat ג statt ב.",
+   "teile": [
+    [
+     "ויניחני ב ומל",
+     [],
+     "Zweimal, und plene geschrieben."
+    ],
+    [
+     "בתוך הבקעה",
+     [
+      "Ezek 37:1"
+     ]
+    ],
+    [
+     "אל הר גבה",
+     [
+      "Ezek 40:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "37:5",
+   "woerter": [
+    12
+   ],
+   "bemerkung": "Der Anfang der Note liegt unter einem Fleck; Wort und Zahl sind aus den Resten und den drei Stichworten erschlossen.",
+   "teile": [
+    [
+     "וחייתם ג ומל",
+     [],
+     "Dreimal, und plene geschrieben."
+    ],
+    [
+     "הנה אני מביא בכם",
+     [
+      "Ezek 37:5"
+     ]
+    ],
+    [
+     "וקרמתי עליכם",
+     [
+      "Ezek 37:6"
+     ]
+    ],
+    [
+     "ונתתי רוחי בכם",
+     [
+      "Ezek 37:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "37:8",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "ב בו heißt „zweimal in ihm“, nämlich im Vers Est 8,6; mit Dan 10,7 und 12,5 geht die Zahl auf.",
+   "teile": [
+    [
+     "וראיתי יב",
+     [],
+     "Zwölfmal."
+    ],
+    [
+     "ופסחתי",
+     [
+      "Exod 12:13"
+     ]
+    ],
+    [
+     "והגדתי",
+     [
+      "1Sam 19:3"
+     ]
+    ],
+    [
+     "גידים",
+     [
+      "Ezek 37:8"
+     ]
+    ],
+    [
+     "לבית גבה",
+     [
+      "Ezek 41:8"
+     ]
+    ],
+    [
+     "יתרון",
+     [
+      "Eccl 2:13"
+     ]
+    ],
+    [
+     "כי אין טוב",
+     [
+      "Eccl 3:22"
+     ]
+    ],
+    [
+     "כשרון",
+     [
+      "Eccl 4:4"
+     ]
+    ],
+    [
+     "את כל מעשה",
+     [
+      "Eccl 8:17"
+     ]
+    ],
+    [
+     "כי איככה ב בו",
+     [
+      "Esth 8:6"
+     ]
+    ],
+    [
+     "דניאל דניאל",
+     [
+      "Dan 10:7",
+      "Dan 12:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "37:9",
+   "woerter": [
+    1,
+    2
+   ],
+   "unsicher": true,
+   "bemerkung": "Akzent: Zaqef. Das Wort תמצא ist nachgebessert und nicht sicher lesbar; ein Leser las תנינא. Die neun Stellen gehen auf.",
+   "teile": [
+    [
+     "ויאמר אלי ט בטע בסיפ",
+     [],
+     "Neunmal mit diesem Akzent in diesem Buch."
+    ],
+    [
+     "שא נא עיניך",
+     [
+      "Ezek 8:5"
+     ]
+    ],
+    [
+     "ראה",
+     [
+      "Ezek 4:15"
+     ]
+    ],
+    [
+     "תמצא אכל",
+     [
+      "Ezek 3:1"
+     ]
+    ],
+    [
+     "הראה אותה",
+     [
+      "Ezek 8:6"
+     ]
+    ],
+    [
+     "חתר נא בקיר",
+     [
+      "Ezek 8:8"
+     ]
+    ],
+    [
+     "הנבא",
+     [
+      "Ezek 37:4"
+     ]
+    ],
+    [
+     "הרוח",
+     [
+      "Ezek 37:9"
+     ]
+    ],
+    [
+     "התחיינה",
+     [
+      "Ezek 37:3"
+     ]
+    ],
+    [
+     "המקום",
+     [
+      "Ezek 46:20"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "37:11",
+   "woerter": [
+    15
+   ],
+   "bemerkung": "Nur zwei Stichworte; die dritte Stelle ist Ez 37,11 selbst.",
+   "teile": [
+    [
+     "ואבדה ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "חכמת חכמיו",
+     [
+      "Isa 29:14"
+     ]
+    ],
+    [
+     "שארית יהודה",
+     [
+      "Jer 40:15"
+     ]
+    ]
+   ]
+  }
+ ]
+}

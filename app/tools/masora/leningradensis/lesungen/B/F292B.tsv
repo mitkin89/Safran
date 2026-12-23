@@ -1,0 +1,60 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	30:23	5	וזריתם	ל כת כן	einmal so geschrieben		sicher	sonst Ez 29,12 וזריתים; vgl. mm
+mp	1	30:24	14	ונאק	ל			sicher	
+mp	1	30:24	15	נאקות	ל			sicher	
+mp	1	30:25	13,14	בתתי חרבי	ל			sicher	Kringel am Ende von בתתי vor einer ausradierten Lücke; בתתי allein 6mal, בתתי חרבי einmal
+mm	oben	30:24	1	וחזקתי	וחזקתי ב וחזקתי את לב פרעה ורדף אח את זרעות וחד והחזקתי את	וחזקתי 2mal; einmal והחזקתי את	וחזקתי את לב פרעה ורדף אח(ריהם) = Ex 14,4 | את זרעות = Ez 30,24 | וחד והחזקתי את = Ez 30,25	sicher	
+mm	oben	30:23	5	וזריתם	וזריתים דמחרבות מל של דזרעותיו זריתם כתב ושאר זרותים	וזריתים bei „מחרבות“ plene; das bei „זרועותיו“ (30,22) וזריתם geschrieben	דמחרבות = Ez 29,12 | דזרעותיו = Ez 30,23	unsicher	erstes Wort sieht wie זריתים/חריתים aus; „של“ und „כתב“ (wohl כת, auch כת כן möglich) undeutlich; Schluß „ושאר זרותים“ = die übrigen (Ez 12,15; 30,26 וזריתי אותם)
+mp	1	31:2	9	המונו	ג מל		Ri 4,7; Ez 31,2; Ez 32,31	sicher	
+mp	1	31:2	10,11	אל מי	ג		2Kön 9,5; Ez 31,2; Ez 31,18	sicher	Kringel über מי
+mp	1	31:2	13	בגדלך	ב		Dtn 9,26; Ez 31,2	sicher	rechtes der beiden ב, das linke zu ורם 31,10
+mm	oben	31:2	13	בגדלך	בגדלך ב אשר פדית אל מי דמית בגדלך		אשר פדית = Dtn 9,26 | אל מי דמית בגדלך = Ez 31,2	sicher	
+mp	1	31:4	2	גדלוהו	ל			sicher	
+mp	1	31:4	4	רממתהו	ל			sicher	steht zwischen den Spalten; Kringel auch bei אל ההרים 31,12 (dort 7mal, ל paßt nicht)
+mp	1	31:4	6	נהרתיה	ל חס			sicher	31,15 נהרותיה plene
+mp	1	31:4	12	שלחה	ו		Gen 43,8; 1Sam 16,11; 1Sam 16,19; 2Kön 4,22; Ez 17,7; Ez 31,4	sicher	Kringel am Spaltenrand
+mm	unten	31:4	12	שלחה	שלחה ו ויאמר יהודה אל ישראל ויאמר שלחה אלי שלחה נא לי שלחה וקחם ודליותיו ואת תעלתיה		ויאמר יהודה אל ישראל = Gen 43,8 | ויאמר שלחה אלי = 1 Sam 16,19 | שלחה נא לי = 2 Kön 4,22 | שלחה וקחם = 1 Sam 16,11 | ודליותיו = Ez 17,7 | ואת תעלתיה = Ez 31,4	sicher	geschrieben וקחם, Text 1Sam 16,11 וקחנו
+mp	1	31:5	3	גבהא	ל וכת א	einmal, und mit א geschrieben		sicher	
+mp	1	31:5	4	קמתו	ב חס			sicher	defektiv 9mal, davon 8 im Exodus (Lade, Tisch, Altäre); in den Propheten nur hier; ב aber deutlich
+mp	1	31:5	9	סרעפתיו	ל			sicher	
+mp	2	31:5	11	פארתו	פארתיו ק	Qere: פארתיו		sicher	rechts der Spalte 2; Ketiv פארתו
+mp	2	31:6	1	בסעפתיו	ל			sicher	
+mp	2	31:6	2	קננו	ל			sicher	
+mp	2	31:6	13	ישבו	ב			unsicher	Kringel über ישבו (vor כל); ישבו כל nur hier, יֵשְׁבוּ 20mal, Sinn der ב unklar
+mp	2	31:7	1	וייף	ל			sicher	
+mp	2	31:7	2	בגדלו	ג			sicher	suche.py: בגדלו nur hier; Zahl ג deutlich, Kringel über בגדלו. In Zeile 6 der Spalte 1 steht וזרעות 30,25 (4mal) ohne Kringel
+mp	2	31:8	10	סעפתיו	ל			sicher	
+mp	2	31:8	11	וערמנים	ל			sicher	Kringel vor/über לא; Note rechts der Spalte
+mp	2	31:8	14	כפארתיו	ל			unsicher	ein ל zwischen den Spalten, auf gleicher Höhe Kringel auch über רדתו 31,15 (ebenfalls einmalig)
+mp	2	31:8	20	דמה	ב		Ez 31,8; Ps 144,4	sicher	
+mp	2	31:9	1	יפה	ה		2Sam 14,25; Ez 31,9; Hld 1,16; Koh 3,11; Koh 5,17	sicher	zählt יָפֶה (mit Segol)
+mp	2	31:9	5	ויקנאהו	ל			sicher	
+mm	oben	31:10	1	לכן	לכן יא בטע בסיפ המנכם חשבתי תמשך כסתותיכנה ושובו אלי גדפו הבדרך סיר פרעה למענכם	לכן 11mal mit diesem Akzent (Gerschajim) im Buch	המנכם = Ez 5,7 | חשבתי = Ez 12,23 | תמשך = Ez 12,28 | כסתותיכנה = Ez 13,20 | ושובו = Ez 14,6 | אלי = Ez 17,19 | גדפו = Ez 20,27 | הבדרך = Ez 20,30 | סיר = Ez 24,6 | פרעה = Ez 30,22 | למענכם = Ez 36,22	sicher	nach suche.py genau diese 11 mit Gerschajim; Bezugswort 30,22 steht auf dem vorigen Blatt, 31,10 hat Rebia; חשבתי für השבתי; אלי wohl für אלתי; nach בסיפ ein Häkchen (Kürzung)
+mp	2	31:10	6,7	יען אשר	ג בטע	3mal mit diesem Akzent (Zaqef gadol)	Dtn 1,36; Jer 25,8; Ez 31,10	sicher	
+mp	2	31:10	14	עבותים	ג מל		Ez 3,25; Ez 4,8; Ez 31,10	sicher	
+mp	2	31:10	15,16	ורם לבבו	ב		Ez 31,10; Dan 11,12	sicher	linkes der beiden ב rechts der Spalte; ורם לבבו
+mp	2	31:11	5	עשו	כג			sicher	Zahl 23 deutlich, עשׂו/עשׂה (Inf.) nach suche.py 12mal
+mp	2	31:12	5	ויטשהו	ב		Ez 31,12; Ez 31,12	sicher	beide im selben Vers
+mp	2	31:12	12	ותשברנה	?			unlesbar	verkleckster Buchstabe mit Punkt (י/ו-artig); ל daneben zu והורדת 31,18; ותשברנה nur hier
+mp	2	31:12	22	ויטשהו	ב		Ez 31,12; Ez 31,12	sicher	Note wiederholt; Kringel am Zeilenende
+mp	2	31:13	7,8	ואל פארתיו	ל			sicher	Kringel zwischen ואל und פארתיו
+mp	3	31:14	7,8	עצי מים	ל			sicher	Kringel über מים
+mp	3	31:14	9,10	ולא יתנו	ל			sicher	
+mp	3	31:14	16,17	ולא יעמדו	ל			sicher	Kringel am Zeilenende nach ולא
+mp	3	31:14	18	אליהם	ל			sicher	einmal mit Tsere (אֵלֵיהֶם); links von dem ל zu וייף
+mp	3	31:14	25	נתנו	ו		Lev 10,14; Ez 31,14; Ez 32,23; Ez 32,29; Ez 35,12; Koh 12,11	sicher	zählt נִתְּנוּ
+mp	3	31:15	7	שאולה	י			sicher	שאולה/שאלה (Unterwelt) nach suche.py Gen 37,35; 42,38; 44,29; 44,31; Num 16,30; 16,33; Ez 31,15; 31,16; 31,17 = 9
+mp	3	31:15	9	כסתי	ל			sicher	Ps 143,9 כסתי in anderem Sinn
+mp	3	31:15	15	ויכלאו	ל			sicher	
+mp	3	31:15	18	ואקדר	ל			sicher	
+mp	3	31:16	7	שאולה	י			sicher	wie 31,15
+mp	3	31:16	11	וינחמו	ב		Ri 21,6; Ez 31,16	sicher	zählt Nifal
+mp	3	31:16	18	וטוב	יז			sicher	וטוב nach suche.py 22mal (mit וָטוֹב); auch „וז“ lesbar
+mp	3	31:17	5	שאולה	י			sicher	wie 31,15
+mp	3	31:18	1,2	אל מי	ג		2Kön 9,5; Ez 31,2; Ez 31,18	sicher	
+mp	3	31:18	6	ובגדל	ב		Jes 9,8; Ez 31,18	sicher	
+mp	3	31:18	9	והורדת	ל			sicher	Hofal nur hier
+mp	3	31:18	16,17	בתוך ערלים	ג		Ez 31,18; Ez 32,28; Ez 32,32	sicher	Kringel vor ערלים am Zeilenanfang
+mm	unten	31:18	16,17	בתוך ערלים	בתוך ערלים ג תשכב תשבר ותשכבוה שכב בתוך וב בתוך חללים בתוך חללים נתנו שנים בפסוקה	בתוך ערלים 3mal; zweimal בתוך חללים, beide in einem Vers	תשכב = Ez 31,18 | תשבר ותשכב = Ez 32,28 | והשכב בתוך = Ez 32,32 | בתוך חללים נתנו שנים בפסוקה = Ez 32,25	sicher	geschrieben ותשכבוה שכב, zu trennen ותשכב והשכב; וב = und zwei
+mp	3	31:18	25	המונה	ד כת ה		Ez 31,18; Ez 32,31; Ez 32,32; Ez 39,11	sicher	
+mm	unten	31:18	25	המונה	המונה ד כת כן אל מי דמית בתרי אותם יראה את חתיתי וחסמת היא		אל מי דמית בתרי = Ez 31,18 | אותם יראה = Ez 32,31 | את חתיתי = Ez 32,32 | וחסמת היא = Ez 39,11	sicher	בתרי = das zweite „אל מי דמית“; steht unter Spalte 1

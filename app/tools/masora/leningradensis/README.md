@@ -9,4 +9,6 @@ Die Noten sind von KI-Agenten von den Fotos des Leningradensis abgeschrieben (Vo
 - `node bauen.js` schreibt `app/masora-own.js` (Verzeichnis) und je Buch eine Datei in `app/masora-own/`
 - `layout.py`, `crop2.py` (Ausschnitte), `suche.py` (Zählung), `vergleich2.py`, `pruefen.py`: Hilfsskripte mit festen Pfaden auf den Arbeitsordner
 
-Erfasst sind Jesaja und Jeremia (Blatt 220 verso bis 276 verso). Auf dem ersten und letzten Blatt fehlen die Noten zu Könige und Ezechiel; Blatt 245 verso ist zweigeteilt (`F245B` Jesaja, `F245B-Jer` Jeremia). Akzentzahlen sind nur bei Jeremia nachgezählt. Fotos sind nicht enthalten, nur Links (Sefaria).
+Erfasst sind Jesaja, Jeremia und Ezechiel (Blatt 220 verso bis 304 recto). Auf dem ersten und letzten Blatt fehlen die Noten zu Könige und Hosea; Blatt 245 verso und 276 verso sind zweigeteilt (`F245B` Jesaja, `F245B-Jer` Jeremia; `F276B` Jeremia, `F276B-Ez` Ezechiel). Akzentzahlen sind nur bei Jeremia und Ezechiel nachgezählt. Fotos sind nicht enthalten, nur Links (Sefaria).
+
+Gegenprobe (`abgleich.js`): Wo die Heidelberger Handschriften (BIMA) am selben Wort eine Zahl haben, stimmt sie bei Jesaja, Jeremia und Ezechiel in 106 von 118 Fällen mit der eigenen Lesung überein. Abweichungen können an der anderen Handschrift liegen und sind nicht geändert.

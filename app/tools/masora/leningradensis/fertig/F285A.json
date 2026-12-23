@@ -1,0 +1,708 @@
+{
+ "mp": [
+  {
+   "stelle": "18:8",
+   "woerter": [
+    8
+   ],
+   "note": "כד",
+   "de": "24-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "18:9",
+   "woerter": [
+    1
+   ],
+   "note": "סדר ט",
+   "de": "Seder 9: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Großes ס mit kleinem ד darüber, darunter die Nummer ט."
+  },
+  {
+   "stelle": "18:10",
+   "woerter": [
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal mit Tsere.",
+   "belege": [
+    "Gen 30:19",
+    "1Sam 22:20",
+    "2Sam 9:12",
+    "Ezek 18:10"
+   ],
+   "bemerkung": "Unter dem Zahlzeichen stehen Tsere und ein Strich: gemeint ist בֵּן mit Tsere vor Maqqef."
+  },
+  {
+   "stelle": "18:10",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 18:10",
+    "Ps 17:4"
+   ]
+  },
+  {
+   "stelle": "18:11",
+   "woerter": [
+    12,
+    13,
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 18:6",
+    "Ezek 18:11"
+   ]
+  },
+  {
+   "stelle": "18:12",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 18:12",
+    "Ezek 18:16"
+   ]
+  },
+  {
+   "stelle": "18:12",
+   "woerter": [
+    5
+   ],
+   "note": "ב זק קמ",
+   "de": "Zweimal mit Zaqef und Qamets.",
+   "belege": [
+    "Lev 5:23",
+    "Ezek 18:12"
+   ]
+  },
+  {
+   "stelle": "18:12",
+   "woerter": [
+    8
+   ],
+   "note": "כד",
+   "de": "24-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "18:13",
+   "woerter": [
+    7
+   ],
+   "note": "יח וכל חיו",
+   "de": "18-mal, und jedes חיו (יחיה) ebenso.",
+   "belege": [],
+   "bemerkung": "Die Zahl geht auf: יִחְיֶה steht 27-mal, davon neunmal nach חיה oder חיו."
+  },
+  {
+   "stelle": "18:13",
+   "woerter": [
+    14
+   ],
+   "note": "ד",
+   "de": "Viermal mit Qamets.",
+   "belege": [
+    "Exod 31:14",
+    "Lev 24:16",
+    "Deut 13:6",
+    "Ezek 18:13"
+   ],
+   "bemerkung": "Unter dem Zahlzeichen steht ein Qamets. Gezählt sind die Stellen, an denen das Qamets nicht bei Etnachta oder am Versende steht."
+  },
+  {
+   "stelle": "18:14",
+   "woerter": [
+    7
+   ],
+   "note": "ז חס",
+   "de": "Siebenmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht ganz: Im Bibeltext findet sich die Mehrzahl חטאת sechsmal defektiv (Num 5,6; 2 Kön 13,2; 24,3; Jer 50,20; Ez 18,14; Klgl 4,13)."
+  },
+  {
+   "stelle": "18:15",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב בסיפ",
+   "de": "Zweimal in diesem Buch.",
+   "belege": [
+    "Ezek 18:15",
+    "Ezek 32:5"
+   ]
+  },
+  {
+   "stelle": "18:16",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 18:12",
+    "Ezek 18:16"
+   ]
+  },
+  {
+   "stelle": "18:16",
+   "woerter": [
+    12
+   ],
+   "note": "ל זקף קמץ וכל שם אנש דכות",
+   "de": "Einmalig mit Zaqef und Qamets, und jeder Personenname (Natan) ebenso.",
+   "belege": []
+  },
+  {
+   "stelle": "18:18",
+   "woerter": [
+    3
+   ],
+   "note": "ל בט",
+   "de": "Einmalig mit diesem Akzent.",
+   "belege": []
+  },
+  {
+   "stelle": "18:19",
+   "woerter": [
+    2
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "18:19",
+   "woerter": [
+    16
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Kgs 16:25",
+    "2Kgs 3:2",
+    "2Kgs 13:11",
+    "Ezek 18:19"
+   ]
+  },
+  {
+   "stelle": "18:20",
+   "woerter": [
+    1
+   ],
+   "note": "ל רא פס",
+   "de": "Einmalig am Versanfang.",
+   "belege": []
+  },
+  {
+   "stelle": "18:20",
+   "woerter": [
+    15
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Deut 33:21",
+    "Ezek 18:20",
+    "Ezek 33:12",
+    "Prov 11:5",
+    "Prov 11:6"
+   ]
+  },
+  {
+   "stelle": "18:20",
+   "woerter": [
+    20,
+    21
+   ],
+   "note": "הרשע ק",
+   "de": "Zu lesen (Qere): „הרשע“.",
+   "belege": []
+  },
+  {
+   "stelle": "18:21",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "חטאותיו ק",
+   "de": "Zu lesen (Qere): „חטאותיו“.",
+   "belege": [],
+   "bemerkung": "Das Ende des Wortes ist verwischt."
+  },
+  {
+   "stelle": "18:21",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "bemerkung": "Gezählt sind die Stellen, an denen „Sünde“ mit „tun“ verbunden ist (siehe Masora magna)."
+  },
+  {
+   "stelle": "18:23",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "18:23",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "18:24",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Ezek 3:20",
+    "Ezek 18:24",
+    "Ezek 18:27",
+    "Ezek 33:19"
+   ]
+  },
+  {
+   "stelle": "18:24",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "צדקתיו ק",
+   "de": "Zu lesen (Qere): „צדקתיו“.",
+   "belege": [],
+   "bemerkung": "Unter צ und ת der Randnote steht ein Qamets."
+  },
+  {
+   "stelle": "18:25",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Neben dem ל steht ein Strich, wohl ein Patach: so (הֲדַרְכִּי) nur hier."
+  },
+  {
+   "stelle": "18:26",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב ראש פסוק",
+   "de": "Zweimal am Versanfang.",
+   "belege": [
+    "Ezek 18:26",
+    "Ezek 33:18"
+   ],
+   "bemerkung": "Das ב ist aus einem ל verbessert."
+  },
+  {
+   "stelle": "18:26",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "18:27",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Ezek 3:20",
+    "Ezek 18:24",
+    "Ezek 18:27",
+    "Ezek 33:19"
+   ]
+  },
+  {
+   "stelle": "18:28",
+   "woerter": [
+    1
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "1Sam 17:42",
+    "2Kgs 5:21",
+    "Ezek 18:14",
+    "Ezek 18:28",
+    "Job 42:16"
+   ],
+   "bemerkung": "In Hiob 42,16 nach dem Qere."
+  },
+  {
+   "stelle": "18:28",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "וישב ק",
+   "de": "Zu lesen (Qere): „וישב“.",
+   "belege": []
+  },
+  {
+   "stelle": "18:28",
+   "woerter": [
+    8
+   ],
+   "note": "ד כת ו",
+   "de": "Viermal mit ו geschrieben.",
+   "belege": [
+    "Ezek 3:21",
+    "Ezek 18:28",
+    "Ezek 33:15",
+    "Ezek 33:16"
+   ]
+  },
+  {
+   "stelle": "18:29",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "18:30",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 14:6",
+    "Ezek 18:30"
+   ]
+  },
+  {
+   "stelle": "18:31",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 37:22",
+    "Ezek 18:31",
+    "Ezek 20:7"
+   ],
+   "bemerkung": "Gezählt ist die Befehlsform (הַשְׁלִיכוּ)."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "18:14",
+   "woerter": [
+    12,
+    13
+   ],
+   "bemerkung": "Jer 3,16 (ולא יֵעשה, Nifal) ist nicht mitgezählt.",
+   "teile": [
+    [
+     "ולא יעשה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ההוא אמר ולא יעשה ודבר",
+     [
+      "Num 23:19"
+     ]
+    ],
+    [
+     "ויראה ולא יעשה כהן",
+     [
+      "Ezek 18:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "18:15",
+   "woerter": [
+    1,
+    2
+   ],
+   "bemerkung": "Die beiden Ausnahmen haben אל ההרים.",
+   "teile": [
+    [
+     "על ההרים ב בס",
+     [],
+     "Zweimal in diesem Buch."
+    ],
+    [
+     "אכל",
+     [
+      "Ezek 18:15"
+     ]
+    ],
+    [
+     "רמותך",
+     [
+      "Ezek 32:5"
+     ]
+    ],
+    [
+     "וכל קריה כות ב מ ב",
+     [],
+     "Und in der ganzen Schrift ebenso, außer zweimal."
+    ],
+    [
+     "נפצים",
+     [
+      "1Kgs 22:17"
+     ]
+    ],
+    [
+     "שיר למעלות",
+     [
+      "Ps 121:1"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "18:20",
+   "woerter": [
+    15
+   ],
+   "bemerkung": "Für תצילנו (Ez 33,12) steht הצילנו.",
+   "teile": [
+    [
+     "צדקת ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "חלקת מחקק",
+     [
+      "Deut 33:21"
+     ]
+    ],
+    [
+     "הצילנו",
+     [
+      "Ezek 33:12"
+     ]
+    ],
+    [
+     "הנפש",
+     [
+      "Ezek 18:20"
+     ]
+    ],
+    [
+     "צדקת תמים",
+     [
+      "Prov 11:5"
+     ]
+    ],
+    [
+     "ישרים",
+     [
+      "Prov 11:6"
+     ]
+    ],
+    [
+     "וחד וצדקת צדיקים",
+     [
+      "Isa 5:23"
+     ],
+     "Und einmal וצדקת."
+    ]
+   ]
+  },
+  {
+   "stelle": "18:20",
+   "woerter": [
+    20,
+    21
+   ],
+   "bemerkung": "Aufgezählt sind Wörter, die ohne ה geschrieben, aber mit ה gelesen werden (Ketiv und Qere).",
+   "teile": [
+    [
+     "יג חסירין ה בראש תיבות",
+     [],
+     "13-mal fehlt ein ה am Wortanfang."
+    ],
+    [
+     "השלל",
+     [
+      "1Sam 14:32"
+     ]
+    ],
+    [
+     "הגבורים",
+     [
+      "2Sam 23:9"
+     ]
+    ],
+    [
+     "השבכה",
+     [
+      "1Kgs 7:20"
+     ]
+    ],
+    [
+     "האחד",
+     [
+      "1Kgs 4:7"
+     ]
+    ],
+    [
+     "אסא",
+     [
+      "1Kgs 15:18"
+     ]
+    ],
+    [
+     "ויקשר",
+     [
+      "2Kgs 15:25"
+     ]
+    ],
+    [
+     "וישמח",
+     [
+      "2Kgs 11:20"
+     ]
+    ],
+    [
+     "העם",
+     [
+      "Jer 17:19"
+     ]
+    ],
+    [
+     "הארץ",
+     [
+      "Jer 10:13"
+     ]
+    ],
+    [
+     "הדבר",
+     [
+      "Jer 40:3"
+     ]
+    ],
+    [
+     "המלכים",
+     [
+      "Jer 52:32"
+     ]
+    ],
+    [
+     "הרשע",
+     [
+      "Ezek 18:20"
+     ]
+    ],
+    [
+     "העמים",
+     [
+      "Lam 1:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "18:21",
+   "woerter": [
+    7,
+    8
+   ],
+   "bemerkung": "Beim dritten Stichwort ist sachlich nur 1 Kön 15,3 möglich (dort: „die Sünden seines Vaters“). דומרי steht wohl für דזמרי („von Simri“); בשבי steht nicht im Vers. Das letzte Stichwort klingt an 2 Kön 24,20 an, gemeint ist wegen Jojakim 2 Kön 24,3.",
+   "teile": [
+    [
+     "חטייה ועשייה ח",
+     [],
+     "„Sünde“ mit „tun“ achtmal."
+    ],
+    [
+     "את חטאתם",
+     [
+      "Num 5:7"
+     ]
+    ],
+    [
+     "ואת חטאתכם אשר",
+     [
+      "Deut 9:21"
+     ]
+    ],
+    [
+     "וילכו בכל חטאת ירבעם",
+     [
+      "1Kgs 15:3"
+     ]
+    ],
+    [
+     "על חטאתיו אשר חטא",
+     [
+      "1Kgs 16:19"
+     ]
+    ],
+    [
+     "בתרי דפסוק דומרי",
+     [],
+     "Das zweite Mal im Vers, bei Simri."
+    ],
+    [
+     "וילכו בכל חטאות ירבעם לא סרו",
+     [
+      "2Kgs 17:22"
+     ]
+    ],
+    [
+     "והנה בשבי הוליד בן",
+     [
+      "Ezek 18:14"
+     ]
+    ],
+    [
+     "והרשע כי ישוב",
+     [
+      "Ezek 18:21"
+     ]
+    ],
+    [
+     "כי על אף יהוה דיהויקים",
+     [
+      "2Kgs 24:3"
+     ],
+     "… von Jojakim."
+    ]
+   ]
+  }
+ ]
+}

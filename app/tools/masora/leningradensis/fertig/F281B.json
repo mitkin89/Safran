@@ -1,0 +1,756 @@
+{
+ "mp": [
+  {
+   "stelle": "12:9",
+   "woerter": [
+    3
+   ],
+   "note": "ח חס בסיפ",
+   "de": "Achtmal defektiv in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich in Ezechiel sieben defektive Stellen."
+  },
+  {
+   "stelle": "12:10",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Ezek 12:10",
+    "Ezek 12:23",
+    "Ezek 12:28",
+    "Ezek 33:25"
+   ]
+  },
+  {
+   "stelle": "12:10",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Gen 50:8",
+    "Judg 9:6",
+    "Judg 16:31",
+    "1Sam 22:1",
+    "1Sam 22:16",
+    "2Sam 6:5",
+    "2Sam 6:15",
+    "1Kgs 4:12",
+    "Jer 9:25",
+    "Ezek 11:15",
+    "Ezek 12:10",
+    "Ezek 37:16"
+   ],
+   "bemerkung": "Gezählt ist וכל בית; mit „Israel“ sind es nur sechs Stellen."
+  },
+  {
+   "stelle": "12:11",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:11",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:12",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Ein Kringel ist nicht zu sehen; der Bezug ergibt sich aus der Höhe der Zeile. Die Wortgruppe steht nur hier."
+  },
+  {
+   "stelle": "12:12",
+   "woerter": [
+    19
+   ],
+   "note": "ב חד פת",
+   "de": "Zweimal, einmal davon mit Patach.",
+   "belege": [
+    "Num 34:11",
+    "Ezek 12:12"
+   ]
+  },
+  {
+   "stelle": "12:13",
+   "woerter": [
+    9
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht genau: Im Bibeltext finden sich 28 Stellen."
+  },
+  {
+   "stelle": "12:14",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "רו ק",
+   "de": "Zu lesen (Qere): „עזרו“.",
+   "belege": [],
+   "bemerkung": "Der Schreiber gibt nur die beiden letzten Buchstaben des Wortes an."
+  },
+  {
+   "stelle": "12:14",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:14",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Lev 26:33",
+    "Ezek 5:12",
+    "Ezek 12:14"
+   ]
+  },
+  {
+   "stelle": "12:14",
+   "woerter": [
+    12
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Exod 15:9",
+    "Ezek 5:2",
+    "Ezek 5:12",
+    "Ezek 12:14"
+   ]
+  },
+  {
+   "stelle": "12:16",
+   "woerter": [
+    1
+   ],
+   "note": "ב ראש פסוק",
+   "de": "Zweimal am Versanfang.",
+   "belege": [
+    "Ezek 6:8",
+    "Ezek 12:16"
+   ]
+  },
+  {
+   "stelle": "12:16",
+   "woerter": [
+    12
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Jer 16:18",
+    "Ezek 11:21",
+    "Ezek 12:16"
+   ],
+   "bemerkung": "Ez 11,21 mit „und“."
+  },
+  {
+   "stelle": "12:16",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich drei Stellen (Ez 11,16; 12,16; 36,20). Bei Ez 11,16 steht dieselbe Zahl."
+  },
+  {
+   "stelle": "12:18",
+   "woerter": [
+    5
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort steht viel häufiger, in dieser Form mit Tsere aber nur neunmal."
+  },
+  {
+   "stelle": "12:18",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:19",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "„Zum Boden (Israels)“ steht nur fünfmal. Vermutlich sind in Ezechiel auch die Stellen mit Suffix gezählt (Ez 34,13; 36,24; 37,21), dann sind es acht."
+  },
+  {
+   "stelle": "12:19",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:19",
+   "woerter": [
+    21
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 47:19",
+    "Ezek 12:19"
+   ]
+  },
+  {
+   "stelle": "12:19",
+   "woerter": [
+    23
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 12:19",
+    "Ezek 32:15"
+   ]
+  },
+  {
+   "stelle": "12:22",
+   "woerter": [
+    7,
+    8,
+    9
+   ],
+   "note": "ו בסיפ",
+   "de": "Sechsmal in diesem Buch.",
+   "belege": [
+    "Ezek 12:22",
+    "Ezek 18:2",
+    "Ezek 33:24",
+    "Ezek 36:6",
+    "Ezek 38:18",
+    "Ezek 38:19"
+   ]
+  },
+  {
+   "stelle": "12:23",
+   "woerter": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Ezek 12:10",
+    "Ezek 12:23",
+    "Ezek 12:28",
+    "Ezek 33:25"
+   ]
+  },
+  {
+   "stelle": "12:24",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 27:11",
+    "Ezek 12:24",
+    "Prov 26:28"
+   ]
+  },
+  {
+   "stelle": "12:24",
+   "woerter": [
+    10,
+    11,
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:25",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 12:25",
+    "Ezek 12:28"
+   ]
+  },
+  {
+   "stelle": "12:25",
+   "woerter": [
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:27",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:27",
+   "woerter": [
+    14
+   ],
+   "note": "ל מל",
+   "de": "Einmalig plene.",
+   "belege": []
+  },
+  {
+   "stelle": "12:28",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 12:25",
+    "Ezek 12:28"
+   ]
+  },
+  {
+   "stelle": "12:28",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 12:25",
+    "Ezek 12:28"
+   ]
+  },
+  {
+   "stelle": "13:2",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig mit Qamets.",
+   "belege": [],
+   "bemerkung": "Unter dem Zahlbuchstaben steht ein Qamets."
+  },
+  {
+   "stelle": "13:3",
+   "woerter": [
+    12
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Judg 8:3",
+    "Ezek 13:3",
+    "Ps 104:29"
+   ]
+  },
+  {
+   "stelle": "13:4",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal mit Qamets.",
+   "belege": [
+    "Isa 48:21",
+    "Ezek 13:4"
+   ],
+   "bemerkung": "Unter dem Zahlbuchstaben steht ein Qamets."
+  },
+  {
+   "stelle": "13:5",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "13:5",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "13:5",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Mit „Israel“ steht die Wendung nur dreimal, על בית allein 26-mal. Vermutlich sind die 13 Stellen in den Büchern Jesaja bis Sacharja gezählt."
+  },
+  {
+   "stelle": "13:6",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ד בס",
+   "de": "Viermal in diesem Buch.",
+   "belege": [
+    "Ezek 13:6",
+    "Ezek 13:7",
+    "Ezek 16:58",
+    "Ezek 37:14"
+   ]
+  },
+  {
+   "stelle": "13:6",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 13:6",
+    "Job 29:23"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "12:7",
+   "woerter": [
+    4
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite.",
+   "teile": [
+    [
+     "צויתי ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "כי כן",
+     [
+      "Lev 8:35"
+     ]
+    ],
+    [
+     "כי כן",
+     [
+      "Lev 10:13"
+     ]
+    ],
+    [
+     "ואעש",
+     [
+      "Ezek 12:7"
+     ]
+    ],
+    [
+     "ואעש",
+     [
+      "Ezek 24:18"
+     ]
+    ],
+    [
+     "ונבאתי",
+     [
+      "Ezek 37:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "12:10",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "teile": [
+    [
+     "אמר אליהם כה אמר אדני יהוה ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "הנשיא",
+     [
+      "Ezek 12:10"
+     ]
+    ],
+    [
+     "השבתי את",
+     [
+      "Ezek 12:23"
+     ]
+    ],
+    [
+     "לא תמשך עוד",
+     [
+      "Ezek 12:28"
+     ]
+    ],
+    [
+     "על הדם",
+     [
+      "Ezek 33:25"
+     ]
+    ],
+    [
+     "קדמ חס לכן",
+     [],
+     "Bei der ersten Stelle fehlt לכן („darum“)."
+    ]
+   ]
+  },
+  {
+   "stelle": "12:12",
+   "woerter": [
+    8
+   ],
+   "unsicher": true,
+   "bemerkung": "Aramäischer Merksatz. Gezählt ist die Form וְיֵצֵא; die drei Stellen stehen fest, welches Merkwort zu welcher Stelle gehört, ist erschlossen. Ein Leser las רוגיא statt רוגזא.",
+   "teile": [
+    [
+     "ויצא ג רפי",
+     [],
+     "Dreimal mit schwachem Waw (וְ)."
+    ],
+    [
+     "רובה",
+     [
+      "Ezek 12:12"
+     ]
+    ],
+    [
+     "טרד",
+     [
+      "Prov 22:10"
+     ]
+    ],
+    [
+     "רוגזא",
+     [
+      "Hab 3:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "12:12",
+   "woerter": [
+    19
+   ],
+   "bemerkung": "Das erste Stichwort lautet im Bibeltext מקדם לעין, hier steht מקום. Dort ist es ein Ortsname, bei Ezechiel „mit dem Auge“.",
+   "teile": [
+    [
+     "לעין ב בתרי לשנ ב חד פת וחד קמ",
+     [],
+     "Zweimal, in zwei Bedeutungen: einmal mit Patach, einmal mit Qamets."
+    ],
+    [
+     "מקום לעין",
+     [
+      "Num 34:11"
+     ]
+    ],
+    [
+     "אשר לא יראה",
+     [
+      "Ezek 12:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "12:14",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "אזרה ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ואתכם",
+     [
+      "Lev 26:33"
+     ]
+    ],
+    [
+     "והשלושית",
+     [
+      "Ezek 5:12"
+     ]
+    ],
+    [
+     "וכל אגפיו",
+     [
+      "Ezek 12:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "12:19",
+   "woerter": [
+    21
+   ],
+   "bemerkung": "Der Schreiber hat ארצם statt ארצה geschrieben.",
+   "teile": [
+    [
+     "תשם ב חד פתח וחד קמץ",
+     [],
+     "Zweimal, einmal mit Patach und einmal mit Qamets."
+    ],
+    [
+     "למען תשם ארצם",
+     [
+      "Ezek 12:19"
+     ]
+    ],
+    [
+     "והאדמה לא תשם",
+     [
+      "Gen 47:19"
+     ]
+    ],
+    [
+     "וחד ותשם ארץ ומלאה",
+     [
+      "Ezek 19:7"
+     ],
+     "Und einmal mit „und“: „da verödete das Land und was darin war“."
+    ]
+   ]
+  },
+  {
+   "stelle": "12:19",
+   "woerter": [
+    23
+   ],
+   "teile": [
+    [
+     "ממלאה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "למען תשם ארצה ממלאה",
+     [
+      "Ezek 12:19"
+     ]
+    ],
+    [
+     "בתתי את ארץ מצרים",
+     [
+      "Ezek 32:15"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "12:24",
+   "woerter": [
+    10,
+    11,
+    12
+   ],
+   "bemerkung": "Beim letzten Stichwort steht בני, gemeint ist בית („Haus“). Der Vers ist aus dem Gedächtnis angeführt: Im Bibeltext steht חלק statt כזב.",
+   "teile": [
+    [
+     "כל קרייה בתוך בני ישראל ב מ א",
+     [],
+     "Überall heißt es „inmitten der Kinder Israels“, außer einmal:"
+    ],
+    [
+     "ובתוך בני ישראל דועבד הלוי הוא",
+     [
+      "Num 18:23"
+     ],
+     "„und inmitten der Kinder Israels“, im Vers „der Levit soll den Dienst tun“."
+    ],
+    [
+     "וכל שאר קרייה בתוך בני ישראל ב מ א",
+     [],
+     "Und überall sonst heißt es „inmitten der Kinder Israels“, außer einmal:"
+    ],
+    [
+     "בתוך בני ישראל כי לא יהיה עוד כל חזון שוא ומקסם כזב",
+     [
+      "Ezek 12:24"
+     ]
+    ]
+   ]
+  }
+ ]
+}

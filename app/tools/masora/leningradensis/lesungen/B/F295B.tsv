@@ -1,0 +1,53 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	36:4	19	הנעזבות	ל			sicher	
+mp	1	36:5	2,3	כה אמר	יב בטע בסיפ	12mal mit diesem Akzent im Buch		unsicher	Kringel zwischen לכן und כה; wohl כה אמר mit Zinnor (in Ezechiel 16mal); לכן mit Revia hat 36:7 eine eigene Note
+mp	1	36:5	16	כלא	ל כתב א	einmal mit א geschrieben		sicher	
+mp	1	36:5	26,27	בשאט נפש	ל			sicher	Kringel zwischen den Wörtern; sonst בשאט בנפש (Ez 25,15); ein Kringel zwischen ארצי und להם (36:5) hat keine Note
+mp	1	36:6	1	לכן	ב בטע בסיפ	2mal mit diesem Akzent im Buch	Ez 28,6; Ez 36,6	sicher	לכן mit Zaqef gadol
+mp	1	36:6	20,21	כלמת גוים	ל			sicher	Kringel zwischen den Wörtern
+mp	1	36:7	1	לכן	כב בטע בסיפ	22mal mit diesem Akzent im Buch		sicher	לכן mit Revia; Zählung 23
+mp	1	36:8	1	ואתם	יד בטע		Jos 18,6; Ri 9,18; Ez 36,8; Neh 13,18	unsicher	ואתם mit Gerschajim steht 4mal; Masora magna hat ד, hier aber deutlich יד
+mm	oben	36:8	1	ואתם	ואתם ד בטע קמית ישראל וכתבון שבותא	ואתם 4mal mit diesem Akzent	ואתם ד בטע | קמית = Ri 9,18 | ישראל = Ez 36,8 | וכתבון = Jos 18,6 | שבותא = Neh 13,18	unsicher	Gerschajim; Stichworte teils aramäisch, letzter Buchstabe von קמית undeutlich; mp hat יד
+mp	1	36:8	5	תתנו	ג		Ex 5,18; Num 35,13; Ez 36,8	sicher	Pausalform (mit Tsere)
+mp	1	36:8	6	ופריכם	ל			sicher	
+mp	1	36:8	11	קרבו	ב		Ez 36,8; Hos 7,6	sicher	nach der Masora magna כי קרבו (Piel)
+mm	oben	36:8	11	קרבו	קרבו ב כי קרבו לבוא כי קרבו כתנור		קרבו ב | כי קרבו לבוא = Ez 36,8 | כי קרבו כתנור = Hos 7,6	sicher	
+mp	1	36:9	7	ונזרעתם	ל			sicher	
+mp	2	36:10	8	ונשבו	ל וחס			sicher	
+mp	2	36:10	11	תבנינה	ב		Jes 44,26; Ez 36,10	sicher	
+mp	2	36:11	5,6	ורבו ופרו	ל			sicher	Kringel über ופרו; sonst ופרו ורבו
+mp	2	36:11	9	כקדמותיכם	ל			sicher	
+mp	2	36:11	10	והטבתי	ט חס			sicher	
+mp	2	36:12	1	והולכתי	ב		Jes 42,16; Ez 36,12	sicher	ein Kringel zwischen אם und לא (36:5, Sp. 1) steht auf gleicher Höhe; dort keine andere Note
+mp	2	36:12	10	לנחלה	חי	18		unsicher	so geschrieben (ח vor י); suche.py findet לנחלה 15mal
+mp	2	36:12	12	תוסף	ג חס		Ez 36,12; Spr 30,6; Ijob 40,32	unsicher	Belege nur vermutet; תוסף insgesamt 6mal in verschiedener Punktierung
+mp	2	36:13	10	אתי	את ק	Qere		sicher	
+mp	2	36:13	13	גויך	גוייך ק	Qere		sicher	
+mp	2	36:14	6	וגויך	וגוייך ק	Qere		sicher	
+mp	2	36:14	9	תכשלי	תשכלי ק	Qere		sicher	
+mp	2	36:15	3	אליך	כט	29		sicher	אֵלַיִךְ; suche.py: 27 mit den Pausalformen
+mp	2	36:15	12	וגויך	וגוייך ק	Qere		sicher	
+mp	2	36:15	15	תכשלי	ל וחס			unsicher	braune Tinte rechts der Spalte, neben der Qere-Zeile; ausgefüllter Kringel über תכשלי
+mp	2	36:17	6,7	על אדמתם	ח			sicher	Kringel zwischen על und אדמתם; suche.py findet על אדמתם 9mal (ohne מעל)
+mp	2	36:17	10	בדרכם	ל			sicher	
+mp	2	36:17	11	ובעלילותם	ל			sicher	
+mp	2	36:17	12	כטמאת	ב		Lev 15,26; Ez 36,17	sicher	
+mp	3	36:19	4	ויזרו	ל			sicher	
+mp	3	36:19	6	כדרכם	ל			sicher	
+mp	3	36:20	2,3	אל הגוים	ה		Jes 66,19; Ez 36,20; Ez 39,28; Sach 2,12; Ps 79,6	sicher	Kringel über הגוים
+mp	3	36:20	5,6	באו שם	ב			unsicher	Kringel zwischen באו und שם; suche.py findet באו שם 3mal (Ez 11,16; 12,16; 36,20)
+mp	3	36:20	11	באמר	ג		Dtn 4,10; Ez 36,20; Ps 42,4	sicher	
+mm	oben	36:20	11	באמר	באמר ג וחס באמר יהוה אלי הקהל באמר להם עם יהוה אלה אלי כל היום איה אלהיך וחד ויהי כאמר		באמר ג וחס | באמר יהוה אלי הקהל = Dtn 4,10 | באמר להם עם יהוה אלה = Ez 36,20 | אלי כל היום איה אלהיך = Ps 42,4 | וחד ויהי כאמר = Jos 6,8	sicher	
+mp	3	36:20	16	ומארצו	ל			sicher	
+mp	3	36:20	17	יצאו	ח	8mal mit Qamets	Jos 2,5; 1Sam 14,41; 1Kön 20,18; Jes 48,1; Jer 9,2; Ez 15,7; Ez 36,20	sicher	Qamets unter dem Zahlbuchstaben; in 1Kön 20,18 zweimal
+mp	3	36:21	12	שמה	יח סופ פסו	18mal am Versende		sicher	suche.py findet שמה am Versende öfter (30)
+mp	3	36:22	23,24	באתם שם	יב		Dtn 1,37; 1Sam 2,14; 1Sam 10,5; 1Sam 10,10; 1Kön 19,9; Jer 49,36; Ez 11,16; Ez 12,16; Ez 20,29; Ez 36,20; Ez 36,22; Ez 47,9	sicher	Formen von בוא mit שם; Belege nach der Masora magna; Kringel zwischen באתם und שם
+mm	unten	36:22	23,24	באתם שם	בואה שם יב ויהוה התאנף בי על דבריכם ככה יעשו לכל ישראל ויהי כבאך הגבעתה אל המערה וילן נדחי עולם ואהי להם למקדש למען יספרו מה הבמה באמר להם אשר ישרץ למענכם	kommen + שם 12mal	בואה שם יב | ויהוה התאנף בי על דבריכם = Dtn 1,37 | ככה יעשו לכל ישראל = 1 Sam 2,14 | ויהי כבאך = 1 Sam 10,5 | הגבעתה = 1 Sam 10,10 | אל המערה וילן = 1 Kön 19,9 | נדחי עולם = Jer 49,36 | ואהי להם למקדש = Ez 11,16 | למען יספרו = Ez 12,16 | מה הבמה = Ez 20,29 | באמר להם = Ez 36,20 | אשר ישרץ = Ez 47,9 | למענכם = Ez 36,22	sicher	erstes Stichwort steht wörtlich Dtn 4,21, gemeint ist Dtn 1,37 (לא תבא שם); נדחי עולם mit Ketiv
+mp	3	36:23	5	המחלל	ל			sicher	
+mp	3	36:24	11,12	אל אדמתכם	ב		Jer 42,12; Ez 36,24	sicher	Kringel zwischen אל und אדמתכם
+mm	oben	36:24	11,12	אל אדמתכם	אל אדמתכם והשב אתכם אל אדמתכם הבאתי אתכם אל אדמתכם		אל אדמתכם | והשב אתכם אל אדמתכם = Jer 42,12 | הבאתי אתכם אל אדמתכם = Ez 36,24	sicher	ohne Zahl; mp hat ב
+mp	3	36:25	1	וזרקתי	ס	Seder		unsicher	großes verziertes ס zwischen Sp. 2 und 3 neben der Zeile, in der 36:25 beginnt (Sp. 2: 36:17)
+mp	3	36:25	4	טהורים	ג		Ez 36,25; Spr 15,26; Esr 6,20	sicher	Kringel zwischen מים und טהורים; Belege nach der Masora magna (Spr: וטהרים)
+mm	unten	36:25	4	טהורים	טהורים ג וזרקתי כי הטהרו וטהרים אמרי נעם		טהורים ג | וזרקתי = Ez 36,25 | כי הטהרו = Esr 6,20 | וטהרים אמרי נעם = Spr 15,26	sicher	
+mp	3	36:25	5	וטהרתם	ב		Num 31,24; Ez 36,25	sicher	
+mm	unten	36:25	5	וטהרתם	וטהרתם ב וכבסתם בגדיכם ביום וזרקתי על		וטהרתם ב | וכבסתם בגדיכם ביום = Num 31,24 | וזרקתי על = Ez 36,25	sicher	

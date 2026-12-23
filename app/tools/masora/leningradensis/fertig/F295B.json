@@ -1,0 +1,793 @@
+{
+ "mp": [
+  {
+   "stelle": "36:4",
+   "woerter": [
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:5",
+   "woerter": [
+    1
+   ],
+   "note": "יב בטע בסיפ",
+   "de": "Zwölfmal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Ezek 5:7",
+    "Ezek 12:23",
+    "Ezek 12:28",
+    "Ezek 13:20",
+    "Ezek 14:6",
+    "Ezek 17:19",
+    "Ezek 20:27",
+    "Ezek 20:30",
+    "Ezek 24:6",
+    "Ezek 30:22",
+    "Ezek 36:5",
+    "Ezek 36:22"
+   ],
+   "bemerkung": "Die Handschrift hat hier Gerschajim; damit geht die Zahl auf."
+  },
+  {
+   "stelle": "36:5",
+   "woerter": [
+    16
+   ],
+   "note": "ל כתב א",
+   "de": "Nur hier mit א geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "36:5",
+   "woerter": [
+    26,
+    27
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:6",
+   "woerter": [
+    1
+   ],
+   "note": "ב בטע בסיפ",
+   "de": "Zweimal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Ezek 28:6",
+    "Ezek 36:6"
+   ],
+   "bemerkung": "Akzent: Zaqef gadol."
+  },
+  {
+   "stelle": "36:6",
+   "woerter": [
+    20,
+    21
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:7",
+   "woerter": [
+    1
+   ],
+   "note": "כב בטע בסיפ",
+   "de": "22-mal mit diesem Akzent in diesem Buch.",
+   "belege": [],
+   "bemerkung": "Akzent: Revia. Die Zahl geht auf, weil die Handschrift in 36,5 Gerschajim hat."
+  },
+  {
+   "stelle": "36:8",
+   "woerter": [
+    1
+   ],
+   "note": "יד בטע",
+   "de": "14-mal mit diesem Akzent.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Masora magna zählt vier Stellen, und so viele finden sich mit Gerschajim (Jos 18,6; Ri 9,18; Ez 36,8; Neh 13,18). Vermutlich ist das י vor dem ד ein Versehen."
+  },
+  {
+   "stelle": "36:8",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 5:18",
+    "Num 35:13",
+    "Ezek 36:8"
+   ],
+   "bemerkung": "Ex 5,18 ist mit Dagesch im נ punktiert, die beiden anderen Stellen ohne."
+  },
+  {
+   "stelle": "36:8",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:8",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 36:8",
+    "Hos 7:6"
+   ]
+  },
+  {
+   "stelle": "36:9",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:10",
+   "woerter": [
+    8
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "36:10",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 44:26",
+    "Ezek 36:10"
+   ]
+  },
+  {
+   "stelle": "36:11",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Nur hier in dieser Reihenfolge; ופרו ורבו steht Gen 8,17 und Jer 23,3."
+  },
+  {
+   "stelle": "36:11",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:11",
+   "woerter": [
+    10
+   ],
+   "note": "ט חס",
+   "de": "Neunmal defektiv.",
+   "belege": [],
+   "bemerkung": "Die Form selbst steht nur hier; gezählt sind wohl die Formen von היטיב ohne י."
+  },
+  {
+   "stelle": "36:12",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 42:16",
+    "Ezek 36:12"
+   ]
+  },
+  {
+   "stelle": "36:12",
+   "woerter": [
+    10
+   ],
+   "note": "הי",
+   "de": "15-mal.",
+   "belege": [
+    "Num 18:21",
+    "Num 18:24",
+    "Deut 29:7",
+    "Josh 11:23",
+    "Josh 14:9",
+    "Josh 14:13",
+    "Josh 14:14",
+    "Josh 24:32",
+    "1Kgs 8:36",
+    "1Kgs 8:53",
+    "Ezek 36:12",
+    "Ezek 44:28",
+    "Ps 33:12",
+    "Ps 136:21",
+    "2Chr 6:27"
+   ]
+  },
+  {
+   "stelle": "36:12",
+   "woerter": [
+    12
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [
+    "Ezek 36:12",
+    "Prov 19:19",
+    "Prov 23:28"
+   ],
+   "bemerkung": "Gezählt ist die Form תוֹסִף ohne י nach dem ס."
+  },
+  {
+   "stelle": "36:13",
+   "woerter": [
+    10
+   ],
+   "note": "את ק",
+   "de": "Zu lesen (Qere): „את“.",
+   "belege": []
+  },
+  {
+   "stelle": "36:13",
+   "woerter": [
+    13
+   ],
+   "note": "גוייך ק",
+   "de": "Zu lesen (Qere): „גוייך“.",
+   "belege": []
+  },
+  {
+   "stelle": "36:14",
+   "woerter": [
+    6
+   ],
+   "note": "וגוייך ק",
+   "de": "Zu lesen (Qere): „וגוייך“.",
+   "belege": []
+  },
+  {
+   "stelle": "36:14",
+   "woerter": [
+    9
+   ],
+   "note": "תשכלי ק",
+   "de": "Zu lesen (Qere): „תשכלי“.",
+   "belege": []
+  },
+  {
+   "stelle": "36:15",
+   "woerter": [
+    3
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext findet sich diese Form (weiblich „zu dir“) 27-mal."
+  },
+  {
+   "stelle": "36:15",
+   "woerter": [
+    12
+   ],
+   "note": "וגוייך ק",
+   "de": "Zu lesen (Qere): „וגוייך“.",
+   "belege": []
+  },
+  {
+   "stelle": "36:15",
+   "woerter": [
+    15
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": [],
+   "bemerkung": "In rötlicher Tinte geschrieben, wohl nachgetragen."
+  },
+  {
+   "stelle": "36:17",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich neun Stellen (Jes 14,1; Jer 16,15; 23,8; Ez 28,25; 34,27; 36,17; 39,26; 39,28; Am 9,15)."
+  },
+  {
+   "stelle": "36:17",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:17",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:17",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 15:26",
+    "Ezek 36:17"
+   ]
+  },
+  {
+   "stelle": "36:19",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:19",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:20",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 66:19",
+    "Ezek 36:20",
+    "Ezek 39:28",
+    "Zech 2:12",
+    "Ps 79:6"
+   ]
+  },
+  {
+   "stelle": "36:20",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich drei Stellen (Ez 11,16; 12,16; 36,20)."
+  },
+  {
+   "stelle": "36:20",
+   "woerter": [
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 4:10",
+    "Ezek 36:20",
+    "Ps 42:4"
+   ]
+  },
+  {
+   "stelle": "36:20",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:20",
+   "woerter": [
+    17
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Josh 2:5",
+    "1Sam 14:41",
+    "1Kgs 20:18",
+    "1Kgs 20:18",
+    "Isa 48:1",
+    "Jer 9:2",
+    "Ezek 15:7",
+    "Ezek 36:20"
+   ],
+   "bemerkung": "Unter dem Zahlbuchstaben steht ein Qamets: Gezählt ist die Form יָצָאוּ. In 1 Kön 20,18 steht sie zweimal."
+  },
+  {
+   "stelle": "36:21",
+   "woerter": [
+    12
+   ],
+   "note": "יח סופ פסו",
+   "de": "18-mal am Versende.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext steht שָׁמָּה 27-mal am Versende."
+  },
+  {
+   "stelle": "36:22",
+   "woerter": [
+    23,
+    24
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [],
+   "bemerkung": "Gezählt sind Formen von בוא mit שם; die Masora magna am unteren Rand nennt die zwölf Stellen."
+  },
+  {
+   "stelle": "36:23",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:24",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 42:12",
+    "Ezek 36:24"
+   ]
+  },
+  {
+   "stelle": "36:25",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Das große verzierte ס steht neben der Zeile, in der dieser Vers beginnt."
+  },
+  {
+   "stelle": "36:25",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 36:25",
+    "Prov 15:26",
+    "Ezra 6:20"
+   ],
+   "bemerkung": "Spr 15,26 hat וטהרים, ohne ו nach dem ה."
+  },
+  {
+   "stelle": "36:25",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Num 31:24",
+    "Ezek 36:25"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "36:8",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "Akzent: Gerschajim. Die Stichworte sind teils aramäisch: „ihr seid aufgestanden“, „Israel“, „und schreibt“, „der Sabbat“. Das erste ist undeutlich geschrieben. Die Masora parva hat יד statt ד.",
+   "teile": [
+    [
+     "ואתם ד בטע",
+     [],
+     "Viermal mit diesem Akzent."
+    ],
+    [
+     "קמתון",
+     [
+      "Judg 9:18"
+     ]
+    ],
+    [
+     "ישראל",
+     [
+      "Ezek 36:8"
+     ]
+    ],
+    [
+     "וכתבון",
+     [
+      "Josh 18:6"
+     ]
+    ],
+    [
+     "שבותא",
+     [
+      "Neh 13:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:8",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "קרבו ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "כי קרבו לבוא",
+     [
+      "Ezek 36:8"
+     ]
+    ],
+    [
+     "כי קרבו כתנור",
+     [
+      "Hos 7:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:20",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "באמר ג וחס",
+     [],
+     "Dreimal, und defektiv geschrieben."
+    ],
+    [
+     "באמר יהוה אלי הקהל",
+     [
+      "Deut 4:10"
+     ]
+    ],
+    [
+     "באמר להם עם יהוה אלה",
+     [
+      "Ezek 36:20"
+     ]
+    ],
+    [
+     "אלי כל היום איה אלהיך",
+     [
+      "Ps 42:4"
+     ]
+    ],
+    [
+     "וחד ויהי כאמר",
+     [
+      "Josh 6:8"
+     ],
+     "Und einmal mit כ:"
+    ]
+   ]
+  },
+  {
+   "stelle": "36:22",
+   "woerter": [
+    23,
+    24
+   ],
+   "bemerkung": "Das erste Stichwort hat den Wortlaut von Dtn 4,21; gemeint ist Dtn 1,37 (לא תבא שם). Im sechsten Stichwort ist עילם oder עולם (so das Ketiv Jer 49,36) zu lesen.",
+   "teile": [
+    [
+     "בואה שם יב",
+     [],
+     "Formen von „kommen“ (בוא) mit שם: zwölfmal."
+    ],
+    [
+     "ויהוה התאנף בי על דבריכם",
+     [
+      "Deut 1:37"
+     ]
+    ],
+    [
+     "ככה יעשו לכל ישראל",
+     [
+      "1Sam 2:14"
+     ]
+    ],
+    [
+     "ויהי כבאך",
+     [
+      "1Sam 10:5"
+     ]
+    ],
+    [
+     "הגבעתה",
+     [
+      "1Sam 10:10"
+     ]
+    ],
+    [
+     "אל המערה וילן",
+     [
+      "1Kgs 19:9"
+     ]
+    ],
+    [
+     "נדחי עילם",
+     [
+      "Jer 49:36"
+     ]
+    ],
+    [
+     "ואהי להם למקדש",
+     [
+      "Ezek 11:16"
+     ]
+    ],
+    [
+     "למען יספרו",
+     [
+      "Ezek 12:16"
+     ]
+    ],
+    [
+     "מה הבמה",
+     [
+      "Ezek 20:29"
+     ]
+    ],
+    [
+     "באמר להם",
+     [
+      "Ezek 36:20"
+     ]
+    ],
+    [
+     "אשר ישרץ",
+     [
+      "Ezek 47:9"
+     ]
+    ],
+    [
+     "למענכם",
+     [
+      "Ezek 36:22"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:24",
+   "woerter": [
+    11,
+    12
+   ],
+   "bemerkung": "Ohne Zahl; die Masora parva zählt zwei Stellen.",
+   "teile": [
+    [
+     "אל אדמתכם",
+     [],
+     "Zu אל אדמתכם:"
+    ],
+    [
+     "והשב אתכם אל אדמתכם",
+     [
+      "Jer 42:12"
+     ]
+    ],
+    [
+     "הבאתי אתכם אל אדמתכם",
+     [
+      "Ezek 36:24"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:25",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "טהורים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "וזרקתי",
+     [
+      "Ezek 36:25"
+     ]
+    ],
+    [
+     "כי הטהרו",
+     [
+      "Ezra 6:20"
+     ]
+    ],
+    [
+     "וטהרים אמרי נעם",
+     [
+      "Prov 15:26"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:25",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "וטהרתם ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "וכבסתם בגדיכם ביום",
+     [
+      "Num 31:24"
+     ]
+    ],
+    [
+     "וזרקתי על",
+     [
+      "Ezek 36:25"
+     ]
+    ]
+   ]
+  }
+ ]
+}
