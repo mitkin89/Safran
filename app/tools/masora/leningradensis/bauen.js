@@ -18,6 +18,7 @@ function deutsch(note){
  return N[m[1]]+(m[2]?m[2]==='מל'?' plene':' defektiv':'')+'.';
 }
 const rows=(leser,blatt)=>fs.readFileSync(path.join(here,'lesungen',leser,blatt+'.tsv'),'utf8').split('\n').map(l=>l.split('\t')).filter(t=>t[0]==='mp');
+const datei=b=>'masora-own/'+b.toLowerCase().replace(/ /g,'-')+'.js';
 function build(){
  const notes=json('anmerkungen.json'),mm=json('mm.json'),used=new Set(),pages=[],citations={},index={};let contexts=0,readings=0;
  // Die beiden Probeblätter liegen noch als Rohlesungen mit getrennten Vermerken vor.
@@ -45,7 +46,7 @@ function build(){
    const e={uuid,type,label:phrase,...(extra.unsicher?{uncertain:true}:{}),...(extra.bemerkung?{remark:extra.bemerkung}:{}),
     locations:[{book:b.buch,chapter:c,verse:v,endChapter:c,endVerse:v,label:b.buch+' '+stelle,phrase,wordIndex:at,method:'manuscript-reading'}],
     readings:teile.map(([text,ref=[],de='',status],i)=>[text,ref,glatt(de),status]).map(([text,ref,de,status],i)=>({uuid:uuid+'-'+i,text,dir:'rtl',...(ref.length?{references:ref.map(label=>({label}))}:{}),...(de?{de,status:status||'draft'}:{})}))};
-   for(const r of e.readings)for(const x of r.references||[]){const loc=D.bibleRef(x.label);if(!loc)throw Error('Stelle unlesbar: '+x.label);verse(loc.book,loc.chapter,loc.verse);const k=loc.book+' '+loc.chapter,row=[ID,page.id,uuid];if(!(citations[k]??=[]).some(y=>y[2]===uuid))citations[k].push(row);}
+   for(const r of e.readings)for(const x of r.references||[]){const loc=D.bibleRef(x.label);if(!loc)throw Error('Stelle unlesbar: '+x.label);verse(loc.book,loc.chapter,loc.verse);const k=loc.book+' '+loc.chapter,row=uuid.slice(ID.length+1);if(!(citations[k]??=[]).includes(row))citations[k].push(row);}
    page.contexts.push(e);contexts++;readings+=e.readings.length;
   };
   const fertig=path.join(here,'fertig',b.id+'.json');
@@ -58,8 +59,13 @@ function build(){
   for(const c of chapters)(index[c]??=[]).push([ID,page.id]);pages.push(page);
  }
  const rest=Object.keys(notes).filter(k=>k[0]!=='_'&&!used.has(k));if(rest.length)throw Error('Anmerkung ohne Note: '+rest.join(', '));
- return {schema:1,manuscript:{id:ID,label:'Codex Leningradensis',own:true},counts:{manuscripts:1,pages:pages.length,transcribedMasoraContexts:contexts,readings},chapters:index,citations,pages};
+ const parts={};for(const p of pages){const book=p.chapters[0].replace(/ \d+$/,'');(parts[book]??=[]).push(p);}
+ return {index:{schema:1,manuscript:{id:ID,label:'Codex Leningradensis',own:true},counts:{manuscripts:1,pages:pages.length,transcribedMasoraContexts:contexts,readings},parts:Object.fromEntries(Object.keys(parts).map(b=>[b,datei(b)])),chapters:index,citations,pages:Object.entries(parts).flatMap(([part,l])=>l.map(p=>({id:p.id,label:p.label,chapters:p.chapters,part})))},parts};
 }
-const wrap=d=>'// Masora des Codex Leningradensis: eigene, KI-gestützte Lesung nach Fotos; siehe tools/masora/leningradensis/README.md\n(function(d){if(typeof module!=="undefined"&&module.exports)module.exports=d;else window.MASORA_OWN=d;})('+JSON.stringify(d)+');\n';
-module.exports={build,wrap};
-if(require.main===module){const d=build();fs.writeFileSync(path.join(app,'masora-own.js'),wrap(d));console.log(d.counts);}
+const KOPF='// Masora des Codex Leningradensis: eigene, KI-gestützte Lesung nach Fotos; siehe tools/masora/leningradensis/README.md\n';
+const wrap=d=>KOPF+'(function(d){if(typeof module!=="undefined"&&module.exports)module.exports=d;else window.MASORA_OWN=d;})('+JSON.stringify(d)+');\n';
+const wrapPart=(book,pages)=>KOPF+'(function(d){if(typeof module!=="undefined"&&module.exports)module.exports=d;else (window.MASORA_OWN_PARTS??={})[d.book]=d;})('+JSON.stringify({book,pages})+');\n';
+// Dateiname → Inhalt: das Verzeichnis und je Buch eine Datei
+function files(){const {index,parts}=build();return {'masora-own.js':wrap(index),...Object.fromEntries(Object.entries(parts).map(([b,p])=>[index.parts[b],wrapPart(b,p)]))};}
+module.exports={build,files};
+if(require.main===module){fs.mkdirSync(path.join(app,'masora-own'),{recursive:true});for(const [f,s]of Object.entries(files())){fs.writeFileSync(path.join(app,f),s);console.log(f,s.length);}console.log(build().index.counts);}

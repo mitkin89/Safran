@@ -49,13 +49,17 @@
   const sourceSnapshot=page=>JSON.stringify(page.contexts.filter(c=>c.type==='BibleText').flatMap(c=>c.readings.map(r=>[r.uuid,text(r),r.references])));
   const locationCache=new WeakMap();let wordLinks=null;
   function setWordLinks(data){if(data?.schema!==1)throw Error('Unsupported Masorah word links');wordLinks=data;}
-  // Eigene Lesungen (masora-own.js) stehen getrennt vom unveränderten BIMA-Bestand und werden erst zur Laufzeit dazugenommen.
+  // Eigene Lesungen (masora-own.js, je Buch masora-own/*.js) stehen getrennt vom unveränderten BIMA-Bestand und werden erst zur Laufzeit dazugenommen.
   function withOwn(index,own){
     if(own?.schema!==1)throw Error('Unsupported own Masorah readings');
     const merge=(a={},b={})=>{const out={...a};for(const [k,rows]of Object.entries(b))out[k]=[...rows,...(a[k]||[])];return out;};
+    // Zitate stehen kurz als „Blatt-Notiz“; hier werden sie zu [Handschrift, Seite, Notiz].
+    const ms=own.manuscript.id,citations=Object.fromEntries(Object.entries(own.citations).map(([k,rows])=>[k,rows.map(x=>[ms,ms+'-'+x.slice(0,x.search(/-m[pm]-/)),ms+'-'+x])]));
     const counts={...index.counts};for(const k of ['manuscripts','pages','transcribedMasoraContexts'])counts[k]+=own.counts[k];
-    return {...index,counts,manuscripts:[own.manuscript,...index.manuscripts],chapters:merge(index.chapters,own.chapters),citations:merge(index.citations,own.citations),pages:{...index.pages,...Object.fromEntries(own.pages.map(p=>[p.id,{manuscript:own.manuscript.id,label:p.label,chapters:p.chapters}]))}};
+    return {...index,counts,manuscripts:[own.manuscript,...index.manuscripts],chapters:merge(index.chapters,own.chapters),citations:merge(index.citations,citations),pages:{...index.pages,...Object.fromEntries(own.pages.map(p=>[p.id,{manuscript:ms,label:p.label,chapters:p.chapters,part:p.part}]))}};
   }
+  // Welche Buchdateien der eigenen Lesung eine Abfrage braucht (null = alle Seiten).
+  function ownParts(index,own,ids){return [...new Set((ids===null?own.pages.map(p=>p.id):[...ids]).map(id=>index.pages[id]?.part).filter(Boolean))];}
   function locations(page,entry){
     if(page.own)return entry.locations||[];
     const source=sourceLocations(page,entry);if(source.length)return source;
@@ -202,6 +206,6 @@
     }
     return [...groups.values()].sort((a,b)=>(a.location?.chapter??Infinity)-(b.location?.chapter??Infinity)||(a.location?.verse??Infinity)-(b.location?.verse??Infinity)||(a.location?.wordIndex??Infinity)-(b.location?.wordIndex??Infinity));
   }
-  const api={withOwn,matchingLabel,labelTarget,targetMatches,citationLocations,sourceLocations,sourceSnapshot,setWordLinks,matchTokens,pageIds,manuscripts,text,prose,referenceSummary,query,bibleRef,covers,locations,forVerse,wordTokens,explain,wordGroups};
+  const api={withOwn,ownParts,matchingLabel,labelTarget,targetMatches,citationLocations,sourceLocations,sourceSnapshot,setWordLinks,matchTokens,pageIds,manuscripts,text,prose,referenceSummary,query,bibleRef,covers,locations,forVerse,wordTokens,explain,wordGroups};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.MasoraData=api;
 })(typeof window!=='undefined'?window:globalThis);
