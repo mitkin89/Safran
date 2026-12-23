@@ -12,6 +12,7 @@ def gelesen():
         for l in open(f):
             k, r = l.rstrip('\n').split('\t'); p, j = k.split(':'); i = 2*int(p[:-1]) - (2 if p[-1] == 'a' else 1); de, a = [], []
             for g in r.split(' | '):
+                if not g: continue
                 n, w = g.split(':', 1); x = None if '/' in n else [] if n == '-' else [int(z) for z in n.split(',')]
                 for q in w.split(' '): de.append(q); a.append(x)
             out.append((t, p, j, V[str(i)][str(int(j)-1)]['he'], de, a))

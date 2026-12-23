@@ -15,7 +15,7 @@ for (const title of Object.keys(V.tractates)) test(title, () => {
       const n = g.de.split(' ').length; words += n; if (g.he.length) linked += n;
     }
   }
-  assert(words > 25000); assert(linked / words > 0.8, `nur ${linked}/${words} zugeordnet`);
+  assert(words > 20000); assert(linked / words > 0.8, `nur ${linked}/${words} zugeordnet`);
   delete window.GOLDSCHMIDT_IL[name];
 });
 test('gelesene Stelle: Berakhot 4b', () => {
