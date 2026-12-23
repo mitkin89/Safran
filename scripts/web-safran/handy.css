@@ -1,6 +1,6 @@
 /* Safran am Handy: oben eine Zeile mit der Stelle, unten feste Leiste, Wort- und Verswerkzeuge als Blatt von unten (quer: rechts).
    Gilt nur mit der Klasse „handy“ (page.js); die Rechneransicht bleibt, wie sie ist. */
-#hTop, #hNav, #hGriff, #hBlatt, #hSchleier, #hTabs { display: none; }
+#hTop, #hNav, #hGriff, #hBlatt, #hSchleier, #hTabs, #hWorte { display: none; }
 .handy { --hKopf: calc(48px + env(safe-area-inset-top)); --hOben: var(--hKopf); --hUnten: calc(56px + env(safe-area-inset-bottom)); --hBlatt: 44dvh; -webkit-tap-highlight-color: transparent; }
 .handy body { padding: 0 !important; margin: 0 !important; overflow-x: hidden; }
 .handy :is(input:not([type=checkbox], [type=radio], [type=range]), select, textarea) { font-size: 16px !important; min-height: 40px; }
@@ -109,3 +109,4 @@ html.handy[data-tab=dict] body #dictPanel#dictPanel { top: 0 !important; transfo
 html.handy #hMeldung { left: 16px; right: 16px; bottom: calc(var(--hUnten) + 14px); transform: none; }
 #hTop ~ #hMeldung { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 90; padding: 12px 16px; border-radius: 12px; background: #23262b; color: #fff; font-size: 14.5px; line-height: 1.35; box-shadow: 0 8px 26px #0005; } #hTop ~ #hMeldung[hidden] { display: none; }
 .handy #hGriff { gap: 0; } .handy #hGriff b { flex: 1; text-align: center; } .handy #hGriff i { width: 48px; } .handy #hGriff svg { width: 19px; height: 19px; opacity: .8; } .handy #hGriff [data-g=share] { display: flex; align-items: center; justify-content: center; }
+.handy #hWorte:not([hidden]) { display: block; z-index: 99; overflow-y: auto; background: var(--bg, Canvas); border: 1px solid var(--line, #8884); border-radius: 12px; box-shadow: 0 8px 26px #0004; padding: 4px; } .handy :is(#suggest, #dictSug, #mapQList) { border-radius: 12px !important; box-sizing: border-box; z-index: 99 !important; } .handy :is(#hWorte .si, #dictSug .sg, #mapQList .mq) { min-height: 44px; padding: 4px 12px; display: flex; align-items: center; gap: 10px; font-size: 16.5px; border-radius: 8px; box-sizing: border-box; } .handy #dictSug .sg b { flex: none; max-width: 65%; } .handy #dictSug .sg small { flex: 1; min-width: 0; text-align: end; }

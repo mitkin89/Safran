@@ -16,7 +16,7 @@ const list = execFileSync('git', ['ls-files', '-z', '.'], { cwd: APP, maxBuffer:
 // Kleine Änderungen an Skripten der App, nur für den Browser: Bilder aus b/ zulassen; am Handy keine 9 MB Wortkartendaten auf Vorrat laden
 const PATCH = {
   'reader.js': [["      return im ? `<img", "      const ex = !im && /\\ssrc=\"(b\\/[0-9a-f]{16}-(\\d+)x(\\d+)\\.(?:jpg|png))\"/.exec(m); if (ex) return `<img src=\"${ex[1]}\" width=\"${ex[2]}\" height=\"${ex[3]}\" loading=\"lazy\" alt=\"\">`;\n      return im ? `<img"]],
-  'library.js': [["  // ---------- Neuer Tab: Wochenabschnitt", "  window.__springe = ref => jumpTo(ref, false); // Link zu einem Vers (handy.js)\n  // ---------- Neuer Tab: Wochenabschnitt"], ["      { label: I18N.t('Referenz kopieren: {}', ref)", "      ...(window.__teilen ? [{ label: window.__teilen.text(), fn: () => window.__teilen(ref) }] : []),\n      { label: I18N.t('Referenz kopieren: {}', ref)"], ["if (!IS_PANE2) setTimeout(() => { const idle", "if (!IS_PANE2 && !document.documentElement.classList.contains('handy')) setTimeout(() => { const idle"]],
+  'library.js': [["  attachSuggest($('#jump'));", "  attachSuggest($('#jump')); window.__vorschlaege = attachSuggest; // auch für das Stellenfeld am Handy"], ["  // ---------- Neuer Tab: Wochenabschnitt", "  window.__springe = ref => jumpTo(ref, false); // Link zu einem Vers (handy.js)\n  // ---------- Neuer Tab: Wochenabschnitt"], ["      { label: I18N.t('Referenz kopieren: {}', ref)", "      ...(window.__teilen ? [{ label: window.__teilen.text(), fn: () => window.__teilen(ref) }] : []),\n      { label: I18N.t('Referenz kopieren: {}', ref)"], ["if (!IS_PANE2) setTimeout(() => { const idle", "if (!IS_PANE2 && !document.documentElement.classList.contains('handy')) setTimeout(() => { const idle"]],
 };
 const read = f => { const b = fs.readFileSync(path.join(APP, f)); if (!PATCH[f]) return b; let t = b.toString(); for (const [x, y] of PATCH[f]) { if (t.split(x).length !== 2) throw new Error(f + ' hat sich geändert: ' + x); t = t.replace(x, () => y); } return Buffer.from(t); }, nfc = s => s.normalize('NFC');
 fs.rmSync(OUT, { recursive: true, force: true }); fs.mkdirSync(path.join(OUT, 's'), { recursive: true });
@@ -72,6 +72,10 @@ let pics = 0; const liftPics = buf => { const t = buf.toString(); if (t.length <
     for (let k = 0; k <= html.length; k++) { if (k === html.length || (size > 900000 && k > from)) { parts.push([...store(json(html.slice(from, k))), from]); from = k; size = 0; } if (k < html.length) size += html[k].length; }
     T.dict[it.id] = { n: html.length, h: store(json(head)), a: parts }; catalog[it.id] = { stamp: [raw.length, 0, 0].join(':'), name: j.name, count: j.heads.length, lang: j.indexLang || '' }; T.lib[`dict/${it.id}.json`] = ['-', raw.length, 1];
   }
+  // Wortvorschläge beim Tippen: je Anfangsbuchstabe eine kleine Liste, damit dafür nicht alle Stichwörter (6 MB) geladen werden müssen
+  { const { norm } = require(path.join(APP, 'dsl.js')), by = {}; T.sugDicts = []; T.sug = {};
+    for (const it of dm.items) { const d = await D.load(it.id), no = T.sugDicts.push(it.id) - 1; for (const [k, n] of d.idx) { if (!k) continue; const c = [...k][0], a = ((by[c] ??= [])[no] ??= []), head = d.heads[n][0]; a.push([k, head]); } }
+    for (const c in by) T.sug[c] = store(json(by[c].map(a => a || 0))); }
   T.lib['dict/_catalog.txt'] = JSON.stringify({ version: 1, items: catalog }); T.lib['dict/_bundled.txt'] = JSON.stringify({ ship: dm.items.map(x => x.id), bundled: dm.items.map(x => x.id), removed: [], hash: Object.fromEntries(dm.items.map(x => [x.id, x.hash])) });
   // Artikel zu jeder Stelle: Bücher auf 120 Dateien verteilt
   const C = await D.buildCites(), shards = Array.from({ length: 120 }, () => ({})); T.citeDicts = C.dicts.map(x => x.id);

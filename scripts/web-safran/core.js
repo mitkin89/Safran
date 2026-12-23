@@ -152,12 +152,12 @@ const requireFrom = from => Object.assign(id => {
   if (f.endsWith('.json')) { m.exports = JSON.parse(new TextDecoder().decode(loadSync(TAB.f[f.slice(5)]))); return m.exports; }
   const fn = MODULES[f.slice(5)] || new Function('module', 'exports', 'require', '__dirname', '__filename', new TextDecoder().decode(loadSync(TAB.f[f.slice(5)])) + '\n//# sourceURL=' + f);
   try { fn.call(m.exports, m, m.exports, requireFrom(f), path.dirname(f), f); } catch (e) { loaded.delete(f); throw e; }
-  if (f === '/app/dsl.js') webDicts(m.exports.Dictionaries);
+  if (f === '/app/dsl.js') webDicts(m.exports.Dictionaries, m.exports.norm);
   return m.exports;
 }, { resolve: id => resolve(from, id) });
 
 // ---------- Wörterbücher: Stichwörter ganz, Artikel nur stückweise laden ----------
-function webDicts(D) {
+function webDicts(D, norm) {
   const P = D.prototype, load0 = P.load, build0 = P.buildCites, json = async s => JSON.parse(new TextDecoder().decode(await load(s)));
   P.load = async function (id) {
     if (this.cache.has(id)) return this.cache.get(id); const w = TAB.dict[id]; if (!w || await user.get(this.file(id))) return load0.call(this, id);
@@ -169,6 +169,18 @@ function webDicts(D) {
     this.cache.set(id, j); return j;
   };
   for (const m of ['fulltext', 'syriacMentions']) { const f = P[m]; P[m] = async function (q, o = {}) { const only = [].concat(o.only || []); await Promise.all((await this.list()).filter(d => !only.length || only.includes(d.id)).map(async d => { const j = await this.load(d.id); if (j.all) await j.all(); })); return f.call(this, q, o); }; }
+  // Wortvorschläge: mitgelieferte Wörterbücher aus der Liste des Anfangsbuchstabens, eigene wie in der App. Leerzeichen vorn: nur Vorschläge, kein Wörterbuch auf Vorrat laden
+  const lists = {}; let warm = false;
+  P.suggest = async function (query, limit = 12) {
+    const q = norm(query); if (!q) return []; if (/^\s/.test(query)) limit = 40; const c = [...q][0], out = [], seen = new Set(), all = await this.list(), sug = TAB.sug[c] ? await (lists[c] ||= json(TAB.sug[c]).catch(e => { delete lists[c]; throw e; })) : [];
+    for (const d of all) {
+      const no = TAB.sugDicts.indexOf(d.id), own = no < 0 || await user.get(this.file(d.id)), j = own ? await this.load(d.id) : null, a = own ? j.idx : sug[no] || []; let lo = 0, hi = a.length, taken = 0;
+      while (lo < hi) { const m = (lo + hi) >> 1; if (a[m][0] < q) lo = m + 1; else hi = m; }
+      for (let i = lo; i < a.length && taken < limit && a[i][0].startsWith(q); i++) { const head = own ? j.heads[a[i][1]][0] : a[i][1], key = norm(head); if (!key || seen.has(key)) continue; seen.add(key); taken++; out.push({ head, key, dict: d.name }); }
+    }
+    if (!warm && !/^\s/.test(query)) { warm = true; setTimeout(async () => { for (const d of all) await this.load(d.id).catch(() => {}); }, 400); } // gleich wird nachgeschlagen
+    return out.map((x, i) => [x, i]).sort((a, b) => a[0].key.length - b[0].key.length || a[1] - b[1]).map(a => a[0]).slice(0, limit);
+  };
   const shard = s => (shard[s] ||= json(TAB.cites[s]));
   // Artikel, die eine Stelle anführen: aus dem beim Bauen erzeugten Verzeichnis (eigene Wörterbücher bleiben hier außen vor)
   P.citesAt = async function (book, chap, verse) {

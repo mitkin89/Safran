@@ -81,7 +81,8 @@ function sheetPlace() {
   const grid = () => `<div class="hKap">${opts.map((o, i) => `<button type="button" data-a="kap" data-i="${i}" aria-current="${o.selected}">${esc(short(o))}</button>`).join('')}</div>`, line = (a, i, label, ref, cur) => `<button type="button" class="hZeile" data-a="${a}" data-i="${i}"${cur ? ' aria-current="true"' : ''}><span dir="auto">${esc(label)}</span>${ref ? `<small dir="ltr">${esc(ref)}</small>` : ''}</button>`;
   openSheet(t('open'), `<form class="hForm"><input id="hRef" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="${esc(t('ph'))}"><button class="primary" type="submit">${t('go')}</button></form>${!$('#navBack').disabled ? row('back', t('recentBack')) : ''}${row('books', t('allBooks'))}${reading && shown2('#olBtn') ? row('ol', t('outline')) : ''}${opts.length > 1 ? `<h4>${t('chap')}</h4><div class="hWahl" id="hArt" hidden><button type="button" data-a="art" data-keep="1" data-v="num">${t('nums')}</button><button type="button" data-a="art" data-keep="1" data-v="tit">${t('heads')}</button></div><input id="hFilter" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${esc(t('filter'))}" hidden><div id="hListe"></div>` : ''}`,
     { back: () => click('#navBack'), books: () => list(true), ol: () => click('#olBtn'), kap: b => { s.selectedIndex = +b.dataset.i; s.dispatchEvent(new Event('change', { bubbles: true })); scrollTo(0, 0); }, gl: b => { const x = items[+b.dataset.i]; go(`${title} ${x.ref.split(/[-–,;]/)[0].trim()}`); }, art: b => { try { localStorage.setItem(natural ? 'hKapArt' : 'hAbsArt', b.dataset.v); } catch { /* ohne Speicher */ } mode = b.dataset.v; draw(); } });
-  sheet.querySelector('form').onsubmit = e => { e.preventDefault(); const v = $('#hRef').value.trim(); if (!v) return; $('#hRef').blur(); shut(); jump(v); };
+  { const f = $('#hRef'); window.__vorschlaege?.(f); f.addEventListener('keydown', e => { if (e.key === 'Escape') f.blur(); }); }
+  sheet.querySelector('form').onsubmit = e => { e.preventDefault(); const v = $('#hRef').value.trim(); if (!v) return; const sg = $('#suggest'); if (sg) sg.hidden = true; $('#hRef').blur(); shut(); jump(v); };
   if (opts.length < 2) return;
   const title = book(), box = $('#hListe'), filter = $('#hFilter'), here = short(s.selectedOptions[0] || opts[0]); let items = [], mode = 'num';
   const draw = () => {
@@ -213,6 +214,28 @@ async function missing() {
   d.innerHTML = `<button type="button"><span>${esc(t('also').replace('{}', t(want)))} <b>${esc(list.filter(x => names.get(x).has(want)).join(', '))}</b></span></button>`; d.querySelector('button').onclick = () => { const s2 = $('#cmtLang'); s2.value = want; s2.dispatchEvent(new Event('change', { bubbles: true })); }; body.before(d);
 }
 
+// ---------- Vorschläge beim Tippen ----------
+// Listen der App (Stellen, Wörterbuch, Karte) so legen, dass die Bildschirmtastatur sie nicht verdeckt: unter das Feld, sonst darüber
+const FELD = { suggest: () => $('#suggest')?._for, dictSug: () => $('#dictQ'), mapQList: () => $('#mapQ'), hWorte: () => wortFeld };
+function fit() {
+  if (!on()) return; const vv = window.visualViewport, oben = vv ? vv.offsetTop : 0, unten = oben + (vv ? vv.height : innerHeight) - (nav.offsetHeight || 0);
+  for (const id in FELD) { const b = document.getElementById(id), f = FELD[id](); if (!b || b.hidden || !f) continue; const r = f.getBoundingClientRect(), unter = unten - r.bottom - 8, ueber = r.top - oben - 8, s = b.style; s.position = 'fixed'; s.left = '12px'; s.right = '12px'; s.width = 'auto'; s.minWidth = '0'; s.maxWidth = 'none';
+    if (unter >= 170 || unter >= ueber) { s.maxHeight = Math.max(120, Math.min(330, unter)) + 'px'; s.top = r.bottom + 4 + 'px'; } else { s.maxHeight = Math.min(330, ueber) + 'px'; s.top = Math.max(oben + 4, r.top - 4 - Math.min(b.scrollHeight + 2, Math.min(330, ueber))) + 'px'; } }
+}
+new MutationObserver(m => { if (on() && m.some(x => FELD[x.target.id])) fit(); }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['hidden'] });
+if (window.visualViewport) for (const e of ['resize', 'scroll']) window.visualViewport.addEventListener(e, fit);
+// Suchfelder ohne eigene Liste: Stichwörter der Wörterbücher; angetippt wird in der Textsuche gleich gesucht
+const WORTE = '#sq, #gQuery, #sxSubject, #sxVerb, #sxObject'; let wortFeld = null, wortNo = 0, wortZeit = 0;
+const worte = el('div', 'hWorte', ''); worte.hidden = true; const wortWeg = () => { wortNo++; clearTimeout(wortZeit); worte.hidden = true; };
+document.addEventListener('input', e => { const f = e.target; if (!on() || !f.matches?.(WORTE)) return; clearTimeout(wortZeit); const no = ++wortNo, m = /^(.*?)([^\s"“”„]*)$/s.exec(f.value), pre = m[1], w = m[2]; if (w.replace(/[^\p{L}]/gu, '').length < 2) { worte.hidden = true; return; }
+  wortZeit = setTimeout(async () => { let r = []; try { r = (await window.offline.dictSuggest(' ' + w)).list || []; } catch { /* ohne Vorschläge */ } if (no !== wortNo || document.activeElement !== f) return; const heb = f.id !== 'sq', bare = x => x.normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05c7]/g, '').toLowerCase(), ww = bare(w), seen = new Set([ww]), l = [];
+    for (const x of r) { const h = String(x.head).replace(/[\u0591-\u05af*]/g, '').replace(/\s*[([,;].*$/, '').trim(), k = bare(h); if (!k.startsWith(ww) || h.length > 40 || seen.has(k) || (heb && !/[א-ת]/.test(h))) continue; seen.add(k); l.push(h); if (l.length > 7) break; }
+    worte.innerHTML = l.map(h => `<div class="si" dir="auto">${esc(h)}</div>`).join(''); worte.dataset.pre = pre; wortFeld = f; worte.hidden = !l.length; fit(); }, 120); });
+worte.addEventListener('pointerdown', e => e.preventDefault()); // Feld behält den Fokus
+worte.addEventListener('click', e => { const d = e.target.closest('.si'), f = wortFeld; if (!d || !f) return; f.value = worte.dataset.pre + d.textContent.replace(/[\u0591-\u05c7]/g, m => (m === '\u05be' ? ' ' : '')); // ohne Vokalzeichen: findet jede Schreibung
+  wortWeg(); if (f.id === 'sq') { f.blur(); click('#sGo'); } else f.focus(); });
+document.addEventListener('focusout', e => { if (e.target === wortFeld) setTimeout(() => { if (document.activeElement !== wortFeld) wortWeg(); }, 150); }); document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches?.(WORTE)) wortWeg(); }, true);
+
 // ---------- Suche und Wörterbuch ----------
 function searchUi() { if ($('#hSuchOpt') || !$('#sCorpora')) return; const b = document.createElement('button'); b.type = 'button'; b.id = 'hSuchOpt'; b.onclick = () => { document.body.classList.toggle('hSuchOpt'); }; b.textContent = t('sopt') + ' ▾'; $('#sCorpora').after(b); if (on() && !localStorage.getItem('hKorpus')) { localStorage.setItem('hKorpus', '1'); $('#sCorpora [data-sc-corpus=Tanakh]')?.click(); } } // Voreinstellung am Handy: Tanach (alles zu durchsuchen lädt sehr viel)
 document.addEventListener('keydown', e => { if (on() && e.key === 'Enter' && e.target.matches?.('#sq, #dictQ')) { const f = e.target; setTimeout(() => { f.blur(); for (const s of document.querySelectorAll('#suggest, #dictSug')) s.hidden = true; }, 60); } });
@@ -228,7 +251,7 @@ const LAYERS = [
   ['fassungen', wahl, () => { $('#verList').hidePopover(); $('#verBox').open = false; }],
   ['zeilen', () => vis('#ilPop'), () => click('#ilBtn')], ['anzeige', () => vis('#dispPanel'), () => click('#dispClose')],
   ['wort', () => $('#wpop'), () => click('#wpop .wx')], ['mischna', () => $('#mishnahMorphPopup, #mishnahNotesPopup'), down],
-  ['woerterbuecher', () => tab() === 'dict' && vis('#dictSelP'), () => click('#dictSelB')], ['stichwoerter', () => vis('#dheadPop'), () => { $('#dheadPop').hidden = true; }],
+  ['woerterbuecher', () => tab() === 'dict' && vis('#dictSelP'), () => click('#dictSelB')], ['worte', () => !worte.hidden, wortWeg], ['vorschlaege', () => vis('#suggest') || vis('#dictSug'), () => { for (const x of document.querySelectorAll('#suggest, #dictSug')) x.hidden = true; }], ['stichwoerter', () => vis('#dheadPop'), () => { $('#dheadPop').hidden = true; }],
   ['notiz', () => tab() === 'notes' && $('#nwBackToList') && document.querySelector('[data-mobile-view=editor]'), () => click('#nwBackToList')],
   ['liste', () => listOpen() && tab() === 'read' && !$('#rMain').hidden, () => list(false)],
   ['herkunft', () => from && tab() === 'read' && !dock(), () => { const f = from; from = null; click(`nav [data-tab=${f.tab}]`); setTimeout(() => scrollTo(0, f.y), 60); }],
@@ -248,7 +271,7 @@ let named = null; function names() { const h = $('#rOut .row.head'), first = $('
 function sync() { if (!on() || !$('#rSection')) return; tabs(); if (!titles && $('#ntCal a')) loadTitles().catch(() => {}); bars(); hint(); star(); names(); follow(); const he = lang() === 'he' ? 'rtl' : 'ltr'; for (const x of [sheet, nav]) if (x.dir !== he) x.dir = he; veil.classList.toggle('auf', ['blatt', 'fassungen', 'zeilen', 'anzeige'].includes((layer() || [])[0])); const lk = $('#dockTabs [data-panel=link] .dock-tab-label'); if (lk && lk.textContent === 'Left') lk.textContent = 'Links'; word(); panelChanged(); searchUi(); guardSync(); missing().catch(() => {}); }
 let wait = 0; const later = () => { if (!wait) wait = setTimeout(() => { wait = 0; sync(); }, 90); };
 addEventListener('click', e => { if (on() && e.target.closest?.('#tree .lib-item, #recent > *')) { from = null; setTimeout(() => { list(false); sync(); }, 60); } later(); setTimeout(later, 400); }, true);
-new MutationObserver(m => { if (m.some(x => !x.target.closest?.('#hTop,#hNav,#hGriff,#hBlatt,#hTabs'))) later(); }).observe(root, { subtree: true, childList: true, attributes: true, attributeFilter: ['hidden', 'class', 'data-tab', 'open', 'disabled'] });
+new MutationObserver(m => { if (m.some(x => !x.target.closest?.('#hTop,#hNav,#hGriff,#hBlatt,#hTabs,#hWorte'))) later(); }).observe(root, { subtree: true, childList: true, attributes: true, attributeFilter: ['hidden', 'class', 'data-tab', 'open', 'disabled'] });
 { const u = Date.now(), i = setInterval(() => { if ($('#tree .lib-item')) { clearInterval(i); if (on()) list(false); sync(); } else if (Date.now() - u > 60000) clearInterval(i); }, 60); }
 addEventListener('resize', () => { if (on() && $('#rOut .row.hVers')) setTimeout(reveal, 250); });
 matchMedia('(max-width: 760px)').addEventListener('change', () => { if (on()) { list(false); sync(); } });
