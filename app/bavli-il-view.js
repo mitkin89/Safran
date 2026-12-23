@@ -9,7 +9,7 @@
   function expand(raw, title, base) {
     const read = new Set(raw.read), pages = {};
     Object.entries(raw.pages).forEach(([page, rows]) => {
-      const ready = base && base.pages[page]; if (ready) { pages[page] = ready; return; }
+      const ready = base && base.pages[page]; if (ready && !read.has(page)) { pages[page] = ready; return; }
       let built;
       Object.defineProperty(pages, page, { enumerable: true, get() {
         if (built) return built;
@@ -21,7 +21,7 @@
             goldschmidt.push({ he: key === '-' || key === '?' ? [] : key.split(',').map(n => n.split('/').length === 3 ? n.replace('/', ':') : n.includes('/') ? `${page}:${n}` : `${page}:${ri + 1}/${n}`), de: g.slice(at + 1), status: read.has(page) ? 'reviewed' : key === '?' ? 'uncertain' : 'machine' });
           });
         });
-        return built = { he, goldschmidt };
+        return built = { he, goldschmidt, ...(ready ? { pinner: ready.pinner } : {}) };
       } });
     });
     return { title, pages, versions: base ? base.versions : { goldschmidt: { label: 'Goldschmidt' } } };
@@ -108,7 +108,8 @@
     async function load(t, page) {
       const name = file(t);
       const [raw, base] = await Promise.all([host.load('bavli-goldschmidt/' + name + '.js', () => g.GOLDSCHMIDT_IL && g.GOLDSCHMIDT_IL[name]),
-        withPinner(t, page) ? host.load('bavli-il-data.js', () => g.BAVLI_IL) : null]);
+        withPinner(t, page) ? host.load('bavli-il-data.js', () => g.BAVLI_IL) : null,
+        host.load('mishnah-german-case.js', () => g.MISHNAH_GERMAN_CAPITALISED).catch(() => null)]);
       const pages = expand(raw, t, base).pages, names = Object.keys(pages), at = names.indexOf(page);
       return pages[page] && { page: pages[page], near: [-2, -1, 1, 2].map(d => pages[names[at + d]]) };
     }
@@ -129,7 +130,7 @@
           }, []);
           pieces.forEach(x => {
             if (prev != null) line.append(x.order === prev + 1 ? ' ' : ' … '); prev = x.end;
-            const piece = document.createElement('span'); piece.className = 'gil-piece gil-' + x.status + (x.words.length ? '' : ' gil-free'); piece.textContent = x.de;
+            const piece = document.createElement('span'); piece.className = 'gil-piece gil-' + x.status + (x.words.length || !/\p{L}/u.test(x.de) ? '' : ' gil-free'); piece.textContent = x.de;
             piece.dataset.words = x.words.join(','); piece.dataset.row = row; piece.title = LABEL[version] + ' · ' + tr(statusLabel({ status: x.status, he: x.words })); line.append(piece);
           });
           if (prev == null && by[version + ':weiter']) { const more = document.createElement('span'); more.className = 'gil-piece gil-more'; more.textContent = '…'; more.dataset.words = by[version + ':weiter'][0].words.join(','); more.dataset.row = row; line.append(more); }
@@ -147,7 +148,10 @@
       if (!use.length) return;
       const loaded = await load(t, page), data = loaded?.page;
       if (token !== generation || getView() !== view || pageOf(view) !== page || !data) return;
-      const rows = rowsOf(data, use, page, loaded.near); let done = 0, failed = 0;
+      const rows = rowsOf(data, use, page, loaded.near);
+      // Goldschmidt druckt die Mischna in Großbuchstaben; angezeigt wird wie in der Mischna die übliche Schreibung
+      const recase = g.MishnahGermanInterlinear?.recaseGroups;
+      if (recase) rows.forEach((groups, r) => { const own = groups.filter(x => x.version === 'goldschmidt').sort((x, y) => x.order - y.order); if (own.length) rows[r] = [...recase(own), ...groups.filter(x => x.version !== 'goldschmidt')]; }); let done = 0, failed = 0;
       for (const cell of root.querySelectorAll('.cell[data-k="he"][data-rel]')) {
         const label = cell.closest('.row')?.dataset.l, txt = cell.querySelector('.txt'), r = Number(label) - 1;
         if (!txt || !data.he[r]) continue;
