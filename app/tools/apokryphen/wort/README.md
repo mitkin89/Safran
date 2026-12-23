@@ -6,5 +6,5 @@ Griechisch: `bundled/own/<Titel>/other/Septuaginta (Rahlfs).json`. Deutsch: `bun
 2. `pruefen.py <Buch>` – Wortlaut und Wortnummern, griechische Wörter ohne Deutsch
 3. `bauen.py` – schreibt `app/kautzsch-il/<Titel>.js`
 
-`lesung/<Buch>/textfehler-*.txt` sammelt vermutete Lesefehler der deutschen Transkription; der Text ist unverändert.
+Auffällige Stellen im deutschen Text sind an den Seitenbildern geprüft: `DRUCK.md`.
 Prüfung: `node --test tests/kautzsch-il.test.js`.
