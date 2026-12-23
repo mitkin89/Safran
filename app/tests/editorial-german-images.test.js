@@ -27,7 +27,9 @@ test('all 419 German files retain every original image; note and shape changes a
   const d=delta.get(f.source_file)||{footnotes:0,footnote_markers:0};
   d.footnotes+=f.footnotes_delta;d.footnote_markers+=f.footnote_markers_delta;delta.set(f.source_file,d);
  }
- const extended={'Herxheimer on Psalms':20,'Philippson on Hosea':2,'Philippson on I Chronicles':19,'Philippson on I Kings':1,'Philippson on Proverbs':2,'Philippson on Zechariah':2};
+ // Kautzschs Sirach: 43,1a mit zwei Anmerkungen; Vorwort (drei Absätze, 24 Anmerkungen)
+ for(const [title,n] of [['Ben Sira',2],['Ben Sira (Kautzsch, Zusatz)',24]])delta.set(before.texts.find(t=>t.title===title).source,{footnotes:n,footnote_markers:n});
+ const extended={'Ben Sira (Kautzsch, Zusatz)':3,'Herxheimer on Psalms':20,'Philippson on Hosea':2,'Philippson on I Chronicles':19,'Philippson on I Kings':1,'Philippson on Proverbs':2,'Philippson on Zechariah':2};
  const manifest=read('bundled/manifest.json').items.filter(i=>i.kind==='de');
  const newGold=manifest.filter(i=>i.versionTitle==='Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]');
  const imports=['zeraim','moed','nezikin','kodashim','tahorot','band12'].flatMap(seder=>read('tools/mishnah-german/goldschmidt-'+seder+'-import.json'));

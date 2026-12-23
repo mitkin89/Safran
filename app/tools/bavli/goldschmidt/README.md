@@ -10,4 +10,4 @@ Deutsche Wörter der Goldschmidt-Übersetzung ↔ Wörter der William-Davidson-A
 
 Nur Seiten mit `##` in `korrekturen/` gelten als gelesen und erscheinen als geprüft; alles andere ist in der App als maschineller Vorschlag gekennzeichnet. Gemessen an Berakhot 2a–10b (früher geprüfte Stellen): 87 % der Vorschläge richtig, 84 % der Wörter richtig zugeordnet.
 
-Gelesen: alle zwölf Traktate aus Seraim und Moed, alle sieben aus Naschim, alle acht aus Nesikin und aus Kodaschim Zevachim, Menachot, Chullin, Bekhorot, Arakhin, Temurah und Keritot (Dezember 2026); noch offen (Maschinenvorschlag): Meilah, Tamid, Niddah. Berakhot 2a–3b in ../interlinear, 4a–6b von Hand, der Rest von Opus-Agenten nach LESEN.md; Stichproben nachgelesen. Textfehler der deutschen Vorlage: `textfehler/`.
+Gelesen: alle zwölf Traktate aus Seraim und Moed, alle sieben aus Naschim, alle acht aus Nesikin, alle neun aus Kodaschim und Niddah (Dezember 2026), also der ganze Bavli. Berakhot 2a–3b in ../interlinear, 4a–6b von Hand, der Rest von Opus-Agenten nach LESEN.md; Stichproben nachgelesen. Textfehler der deutschen Vorlage: `textfehler/`.

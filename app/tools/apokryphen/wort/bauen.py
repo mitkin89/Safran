@@ -4,6 +4,7 @@ import json, os, re, sys; from daten import *; from pruefen import lesen
 A = f'{APP}/kautzsch-il'; os.makedirs(A, exist_ok=True); W = L = V = 0
 fertig = {}
 for b, t in BUECHER.items():
+    t = 'Ben Sira' if b == 'Sir' else t  # Titel in Safran; griechische Datei unter „Jesus Sirach (Septuaginta)“
     pages = {}
     for c, verse in enumerate(laden(b), 1):
         fehler, out = lesen(b, c, verse)

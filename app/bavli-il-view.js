@@ -12,14 +12,16 @@
   // Mechilta: ein Werk mit Traktaten (Dateien mekhilta-wuensche/<Traktat>.js), „Seite“ = Kapitel
   const MEKHILTA = 'Mekhilta DeRabbi Yishmael', mekhilta = ['Pischa', 'Vayehi Beshalach', 'Shirah', 'Vayassa', 'Amalek', 'Bachodesh', 'Nezikin', 'Kaspa', 'Shabbata'];
   // Apokryphen, deren griechischer Text (Rahlfs) mit Kautzschs Übersetzung verbunden ist (Dateien kautzsch-il/<Titel>.js), „Seite“ = Kapitel
-  const apocrypha = ['Das Buch Baruch', 'Der Brief Jeremias', 'Das dritte Buch der Makkabäer', 'Die Psalmen Salomos', 'Prayer of Manasseh', 'Makkabäer I', 'Makkabäer II', 'Makkabäer IV', 'Weisheit Salomos (Septuaginta)', 'Esdras I (Septuaginta)', 'Judit (Septuaginta)', 'Susanna (Septuaginta)', 'Bel und der Drache (Septuaginta)', 'Tobit (Septuaginta)'];
+  const apocrypha = ['Das Buch Baruch', 'Der Brief Jeremias', 'Das dritte Buch der Makkabäer', 'Die Psalmen Salomos', 'Prayer of Manasseh', 'Makkabäer I', 'Makkabäer II', 'Makkabäer IV', 'Weisheit Salomos (Septuaginta)', 'Esdras I (Septuaginta)', 'Judit (Septuaginta)', 'Susanna (Septuaginta)', 'Bel und der Drache (Septuaginta)', 'Tobit (Septuaginta)', 'Ben Sira'];
   // Eigene Titel wegen abweichender Verszählung: Kautzschs Ausgabe verweist auf den griechischen Text, dort steht die Zuordnung
-  const greekTitle = { 'The Wisdom of Solomon': 'Weisheit Salomos (Septuaginta)', 'Das dritte Buch Esra': 'Esdras I (Septuaginta)', 'Book of Judith': 'Judit (Septuaginta)', 'The Book of Susanna': 'Susanna (Septuaginta)', 'Book of Tobit': 'Tobit (Septuaginta)' };
+  const greekTitle = { 'The Wisdom of Solomon': 'Weisheit Salomos (Septuaginta)', 'Das dritte Buch Esra': 'Esdras I (Septuaginta)', 'Book of Judith': 'Judit (Septuaginta)', 'The Book of Susanna': 'Susanna (Septuaginta)', 'Book of Tobit': 'Tobit (Septuaginta)', 'Ben Sira (Kautzsch, Zusatz)': 'Ben Sira' };
+  // Kautzschs Stücke ohne hebräisches Gegenstück: Kapitel des Zusatzes → griechisches Kapitel (52 = Vorwort)
+  const SIRACH = [1, 4, 6, 7, 10, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 33, 34, 36, 33, 37, 38, 40, 42, 43, 44, 47, 48, 50, 52];
   // Griechische Fassungen, zu denen Safran Kautzschs Übersetzung hat; „Seite“ der zweiten Fassung mit Zusatz
   const RAHLFS = 'Septuaginta (Rahlfs)', THEODOTION = 'Septuaginta (Rahlfs, Theodotion)';
   const greekVersions = title => title === 'Susanna (Septuaginta)' || title === 'Bel und der Drache (Septuaginta)' ? { [THEODOTION]: '', [RAHLFS]: ' LXX' } : { [RAHLFS]: '' };
   // „Zusätze zu Daniel“ 2 = Bel nach der alten Septuaginta, 3 = nach Theodotion
-  const greekTarget = (title, chapter) => title === 'Zusätze zu Daniel' ? (chapter === 2 || chapter === 3 ? ['Bel und der Drache (Septuaginta)', 1, chapter === 2 ? RAHLFS : THEODOTION] : null) : greekTitle[title] ? [greekTitle[title], chapter, Object.keys(greekVersions(greekTitle[title]))[0]] : null;
+  const greekTarget = (title, chapter) => title === 'Zusätze zu Daniel' ? (chapter === 2 || chapter === 3 ? ['Bel und der Drache (Septuaginta)', 1, chapter === 2 ? RAHLFS : THEODOTION] : null) : greekTitle[title] ? [greekTitle[title], title === 'Ben Sira (Kautzsch, Zusatz)' ? SIRACH[chapter - 1] : chapter, Object.keys(greekVersions(greekTitle[title]))[0]] : null;
   const ALIAS = { 'Makkabäer III': 'Das dritte Buch der Makkabäer' }; // Sammeltitel aus library-works.js
   // Midraschwerke ohne Traktate: Dateien midrasch-wuensche/<Werk>_<n>.js zu je 25 Kapiteln
   const midrash = { 'Bereshit Rabbah': 'Wünsche (1881)', 'Shemot Rabbah': 'Wünsche (1882)', 'Vayikra Rabbah': 'Wünsche (1884)' };
