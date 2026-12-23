@@ -172,7 +172,7 @@ window.MidrashRabbah = (() => {
       ? lazy('bavli-context/' + slug + '.js', () => window.BAVLI_CONTEXT?.[title]).catch(() => null)
       : null;
     const gemara = corpus === 'bavli'
-      ? Promise.all([lazy('gemara/' + slug + '.js', () => window.GEMARA_CARDS?.[title]), lazy('talmud-index/harmonize.js', () => window.TALMUD_HARMONIZE).catch(() => null), lazy('bavli-glossen.js', () => window.bavliGloss).catch(() => null)]).then(([g]) => g).catch(() => null)
+      ? Promise.all([lazy('gemara/' + slug + '.js', () => window.GEMARA_CARDS?.[title]), lazy('talmud-index/harmonize.js', () => window.TALMUD_HARMONIZE).catch(() => null), lazy('bavli-glossen.js', () => window.bavliGloss).catch(() => null), lazy('bavli-formen.js', () => window.bavliForm).catch(() => null)]).then(([g]) => g).catch(() => null)
       : null;
     const jerusalemContext = jerusalemGrammar.has(title)
       ? lazy('yerushalmi-context/' + slug + '.js', () => window.YERUSHALMI_CONTEXT?.[title]).catch(() => null)
@@ -222,6 +222,14 @@ window.MidrashRabbah = (() => {
     const review = data.verbReviews?.[address]?.[index] ??
       extra?.readings[extra.units[address]?.[index]];
     return review && review[0] === hit[0] ? review : hit;
+  }
+
+  // Geklärte Bestimmung an die Stelle der unsicheren setzen; Bedeutung über die neue, sonst über die alte Grundform
+  function clarified(option, fx, form) {
+    const [lemma, morph, source, gloss0, role, note, subject] = option, of = (l, m) => window.bavliGloss ? window.bavliGloss(form, l, m, gloss0, note) : gloss0;
+    const next = of(fx.lemma, fx.morph), pos = m => m.slice(1).split('/').filter(x => x[0] !== 'S').pop()?.[0];
+    return [fx.lemma, fx.morph, source, next === gloss0 ? of(lemma, morph) : next, pos(morph) === pos(fx.morph) ? role : '',
+      [note, 'Bisher: ' + lemma + ' ' + morph].filter(Boolean).join(' · '), subject];
   }
 
   function rabbahEntry(book, address, index, word) {
@@ -352,13 +360,18 @@ window.MidrashRabbah = (() => {
     const [, status, options0, pages] = hit;
     // Safran-Formabgleich (tools/talmud-index/harmonize.cjs): eindeutige Abweichung bei gleicher punktierter Form vereinheitlicht
     const hz = window.TALMUD_HARMONIZE?.[book.title]?.[location[0] + '#' + location[1]];
-    const options = hz && options0[0] ? [[hz[0], hz[1], ...options0[0].slice(2, 5), [options0[0][5], hz[2]].filter(Boolean).join(' · '), options0[0][6]], ...options0.slice(1)] : options0;
-    const badge = window.GEMARA_CARDS[book.title].labels[status];
+    const options1 = hz && options0[0] ? [[hz[0], hz[1], ...options0[0].slice(2, 5), [options0[0][5], hz[2]].filter(Boolean).join(' · '), options0[0][6]], ...options0.slice(1)] : options0;
+    const label = window.GEMARA_CARDS[book.title].labels[status];
+    // Unsichere Bestimmungen, nach der punktierten Form geklärt (tools/bavli-formen/build.cjs)
+    const fx = !hz && options1[0] && window.bavliForm?.(hit[0], options1[0][0], options1[0][1], label);
+    const options = !fx?.changed ? options1 : [clarified(options1[0], fx, hit[0]),
+      ...options1.slice(1).filter(o => o[0] !== fx.lemma || o[1] !== fx.morph)];
+    const badge = fx ? fx.label : label;
     if (!options.length) return {...form, badge};
 
     const existing = form.analyses.filter(a => a.academy);
     const proposals = options.map(([lemma,morph,source,gloss0,role,note,subject]) => {
-      const gloss = window.bavliGloss ? window.bavliGloss(hit[0], lemma, morph, gloss0, note) : gloss0; // berichtigte Bedeutungen: tools/bavli-glossen
+      const gloss = fx?.gloss && lemma === fx.lemma && morph === fx.morph ? fx.gloss : window.bavliGloss ? window.bavliGloss(hit[0], lemma, morph, gloss0, note) : gloss0; // berichtigte Bedeutungen: tools/bavli-glossen
       const language = {H:'Hebräisch',A:'Babylonisches Aramäisch'}[morph[0]];
       const decoded = morph && window.BavliMorph && window.Morph
         ? window.BavliMorph.describe({lemma,morph}, window.Morph).map(s => s.label).join(' + ') : '';

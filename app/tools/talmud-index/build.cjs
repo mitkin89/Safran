@@ -8,7 +8,7 @@
 'use strict';
 const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
 const ROOT = path.resolve(__dirname, '../..'), OUT = path.join(ROOT, 'talmud-index');
-const BM = require(path.join(ROOT, 'bavli-core.js')), { toCode } = require('./describe.cjs');
+const BM = require(path.join(ROOT, 'bavli-core.js')), { toCode } = require('./describe.cjs'), { bavliForm } = require(path.join(ROOT, 'bavli-formen.js'));
 const load = (dir, key) => { const c = { window: {} }; c.window.window = c.window;
   for (const f of fs.readdirSync(path.join(ROOT, dir)).filter(f => f.endsWith('.js')).sort()) vm.runInNewContext(fs.readFileSync(path.join(ROOT, dir, f), 'utf8'), c);
   return c.window[key] || {}; };
@@ -42,8 +42,9 @@ for (const title of Object.keys(G).sort()) {
     const ck = mb?.check.get(addr) || [list.length, null], si = segs.push([bi, JSON.parse(addr), ck[0], ck[1]]) - 1;
     list.forEach((r, tok) => { const rd = r ? g.readings[r] : null; let o = rd?.[2]?.[0]; if (!o || !o[0]) return;
       const hz = HARM[title]?.[addr + '#' + tok]; if (hz) o = [hz[0], hz[1], ...o.slice(2)]; // Formabgleich (harmonize.cjs)
+      const fx = hz ? null : bavliForm(rd[0], o[0], o[1] || '', g.labels[rd[1]] || rd[1]); if (fx) o = [fx.lemma, fx.morph, ...o.slice(2)]; // nach der Form geklärt (tools/bavli-formen)
       const morph = o[1] || '', head = BM.headLemma({ lemma: o[0], morph }) || o[0].split('/').at(-1), lang = morph[0] === 'A' ? 'A' : 'H';
-      let tier = tierOf(g.labels[rd[1]] || rd[1]); if (tier !== 3 && mb?.lem.get(addr + '#' + tok)?.includes(fold(head))) tier = 0;
+      let tier = fx ? 2 : tierOf(g.labels[rd[1]] || rd[1]); if (tier !== 3 && mb?.lem.get(addr + '#' + tok)?.includes(fold(head))) tier = 0;
       const subj = /^[123][mfc][sp]$/.test(o[6] || '') ? '~' + o[6] : ''; // Subjektklitikon (מְפַלֵּיגְנָא „ich bin uneins“)
       post(head, lang, rd[0], morph + subj, si, tok, tier); });
   }
