@@ -1,0 +1,3691 @@
+[
+{
+"f": "55301789e993",
+"title": "Aggadat Bereshit",
+"heTitle": "אגדת בראשית",
+"kind": "he",
+"versionTitle": "Krakow, 1903",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "ad31cfd85ae9",
+"title": "Aggadat Bereshit",
+"heTitle": "אגדת בראשית",
+"kind": "en",
+"versionTitle": "Sefaria Community Translation",
+"license": "CC0",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "496e54356ecb",
+"title": "Arakhin",
+"heTitle": "ערכין",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "db0034fa6359",
+"title": "Arakhin",
+"heTitle": "ערכין",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "876d7ba58263",
+"title": "Arakhin",
+"heTitle": "ערכין",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "2fa4d39d8ddf",
+"title": "Avodah Zarah",
+"heTitle": "עבודה זרה",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "97fcd73ad3e2",
+"title": "Avodah Zarah",
+"heTitle": "עבודה זרה",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "35a705fed6a0",
+"title": "Avodah Zarah",
+"heTitle": "עבודה זרה",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "3a02148ad5fb",
+"title": "Avot DeRabbi Natan",
+"heTitle": "אבות דרבי נתן",
+"kind": "he",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "0a13fbfe0eb7",
+"title": "Avot DeRabbi Natan",
+"heTitle": "אבות דרבי נתן",
+"kind": "en",
+"versionTitle": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "cd6ad8f95952",
+"title": "Avot DeRabbi Natan, Recension B",
+"heTitle": "אבות דרבי נתן נוסח ב",
+"kind": "he",
+"versionTitle": "Vienna, 1887",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "23c8cd464176",
+"title": "Bamidbar Rabbah",
+"heTitle": "במדבר רבה",
+"kind": "he",
+"versionTitle": "Midrash Rabbah -- TE",
+"license": "CC-BY-NC",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "398c12a42675",
+"title": "Bamidbar Rabbah",
+"heTitle": "במדבר רבה",
+"kind": "en",
+"versionTitle": "The Sefaria Midrash Rabbah, 2022",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "f6f5a5771f19",
+"title": "Bava Batra",
+"heTitle": "בבא בתרא",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "788540d0fce7",
+"title": "Bava Batra",
+"heTitle": "בבא בתרא",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "156a2b73489e",
+"title": "Bava Batra",
+"heTitle": "בבא בתרא",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "979de1dc3fc4",
+"title": "Bava Kamma",
+"heTitle": "בבא קמא",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "cf2a83b228ea",
+"title": "Bava Kamma",
+"heTitle": "בבא קמא",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "07c6c97488a1",
+"title": "Bava Kamma",
+"heTitle": "בבא קמא",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "33fdb081478a",
+"title": "Bava Metzia",
+"heTitle": "בבא מציעא",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "03b9bdcd7515",
+"title": "Bava Metzia",
+"heTitle": "בבא מציעא",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "7a0b1678ee4b",
+"title": "Bava Metzia",
+"heTitle": "בבא מציעא",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "f226596614b4",
+"title": "Beitzah",
+"heTitle": "ביצה",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "b9b44c5776de",
+"title": "Beitzah",
+"heTitle": "ביצה",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "48255b5e6592",
+"title": "Beitzah",
+"heTitle": "ביצה",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "88d0d026713a",
+"title": "Bekhorot",
+"heTitle": "בכורות",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "d1aaac3f23ce",
+"title": "Bekhorot",
+"heTitle": "בכורות",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "97471ee63a27",
+"title": "Bekhorot",
+"heTitle": "בכורות",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "dd5ee1873bdb",
+"title": "Berakhot",
+"heTitle": "ברכות",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Zeraim"
+]
+},
+{
+"f": "31c6f263e4fb",
+"title": "Berakhot",
+"heTitle": "ברכות",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Zeraim"
+]
+},
+{
+"f": "2437e1b8a72f",
+"title": "Berakhot",
+"heTitle": "ברכות",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Zeraim"
+]
+},
+{
+"f": "36f7e6086ca3",
+"title": "Bereshit Rabbah",
+"heTitle": "בראשית רבה",
+"kind": "he",
+"versionTitle": "Midrash Rabbah -- TE",
+"license": "CC-BY-NC",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "c03a8d91a045",
+"title": "Bereshit Rabbah",
+"heTitle": "בראשית רבה",
+"kind": "en",
+"versionTitle": "The Sefaria Midrash Rabbah, 2022",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "c4471847e0d5",
+"title": "Chagigah",
+"heTitle": "חגיגה",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "1604759c3339",
+"title": "Chagigah",
+"heTitle": "חגיגה",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "77f9f1184450",
+"title": "Chagigah",
+"heTitle": "חגיגה",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "7eeb1a1170ee",
+"title": "Chullin",
+"heTitle": "חולין",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "b16b078319e7",
+"title": "Chullin",
+"heTitle": "חולין",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "b52b1decf3eb",
+"title": "Chullin",
+"heTitle": "חולין",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "70c38f792e01",
+"title": "Devarim Rabbah",
+"heTitle": "דברים רבה",
+"kind": "he",
+"versionTitle": "Midrash Rabbah -- TE",
+"license": "CC-BY-NC",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "f62136ba72b2",
+"title": "Devarim Rabbah",
+"heTitle": "דברים רבה",
+"kind": "en",
+"versionTitle": "The Sefaria Midrash Rabbah, 2022",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "eb1da91c50b8",
+"title": "Eikhah Rabbah",
+"heTitle": "איכה רבה",
+"kind": "he",
+"versionTitle": "Midrash Rabbah -- TE",
+"license": "CC-BY-NC",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "ea896012f170",
+"title": "Eikhah Rabbah",
+"heTitle": "איכה רבה",
+"kind": "en",
+"versionTitle": "The Sefaria Midrash Rabbah, 2022",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "bcf6ff0f8023",
+"title": "Ein Yaakov (Glick Edition)",
+"heTitle": "עין יעקב (מאת שמואל צבי גליק)",
+"kind": "he",
+"versionTitle": "En Jacob, translated by SH Glick, 1916",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "5ba85375f45d",
+"title": "Ein Yaakov (Glick Edition)",
+"heTitle": "עין יעקב (מאת שמואל צבי גליק)",
+"kind": "en",
+"versionTitle": "En Jacob, translated by SH Glick, 1916",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "69b5d4317675",
+"title": "Eruvin",
+"heTitle": "עירובין",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "8d7477227125",
+"title": "Eruvin",
+"heTitle": "עירובין",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "da26c5a42564",
+"title": "Eruvin",
+"heTitle": "עירובין",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "09ae4c7e5647",
+"title": "Esther Rabbah",
+"heTitle": "אסתר רבה",
+"kind": "he",
+"versionTitle": "Midrash Rabbah -- TE",
+"license": "CC-BY-NC",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "816171d6ca19",
+"title": "Esther Rabbah",
+"heTitle": "אסתר רבה",
+"kind": "en",
+"versionTitle": "The Sefaria Midrash Rabbah, 2022",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "b1d65789b7a1",
+"title": "Gittin",
+"heTitle": "גיטין",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "76c664904b36",
+"title": "Gittin",
+"heTitle": "גיטין",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "a890fbc28689",
+"title": "Gittin",
+"heTitle": "גיטין",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "905ccbaa6adf",
+"title": "Horayot",
+"heTitle": "הוריות",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "40049ff6bd85",
+"title": "Horayot",
+"heTitle": "הוריות",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "4968b032eba6",
+"title": "Horayot",
+"heTitle": "הוריות",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "c3c184dac9cb",
+"title": "Jerusalem Talmud Avodah Zarah",
+"heTitle": "תלמוד ירושלמי עבודה זרה",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "d9612d053bbb",
+"title": "Jerusalem Talmud Avodah Zarah",
+"heTitle": "תלמוד ירושלמי עבודה זרה",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "63129f22c9f8",
+"title": "Jerusalem Talmud Bava Batra",
+"heTitle": "תלמוד ירושלמי בבא בתרא",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "5d4fcdb19a9d",
+"title": "Jerusalem Talmud Bava Batra",
+"heTitle": "תלמוד ירושלמי בבא בתרא",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "cc8baf043229",
+"title": "Jerusalem Talmud Bava Kamma",
+"heTitle": "תלמוד ירושלמי בבא קמא",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "d1656d23c755",
+"title": "Jerusalem Talmud Bava Kamma",
+"heTitle": "תלמוד ירושלמי בבא קמא",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "8bd61ad548fd",
+"title": "Jerusalem Talmud Bava Metzia",
+"heTitle": "תלמוד ירושלמי בבא מציעא",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "c02a070d2b17",
+"title": "Jerusalem Talmud Bava Metzia",
+"heTitle": "תלמוד ירושלמי בבא מציעא",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "76df38f1eb8d",
+"title": "Jerusalem Talmud Beitzah",
+"heTitle": "תלמוד ירושלמי ביצה",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "05995200c322",
+"title": "Jerusalem Talmud Beitzah",
+"heTitle": "תלמוד ירושלמי ביצה",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "faaa9553b218",
+"title": "Jerusalem Talmud Berakhot",
+"heTitle": "תלמוד ירושלמי ברכות",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "5925eec8558a",
+"title": "Jerusalem Talmud Berakhot",
+"heTitle": "תלמוד ירושלמי ברכות",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "66ff751af976",
+"title": "Jerusalem Talmud Bikkurim",
+"heTitle": "תלמוד ירושלמי בכורים",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "510015130f21",
+"title": "Jerusalem Talmud Bikkurim",
+"heTitle": "תלמוד ירושלמי בכורים",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "3056aa53e240",
+"title": "Jerusalem Talmud Chagigah",
+"heTitle": "תלמוד ירושלמי חגיגה",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "89ab2808c54c",
+"title": "Jerusalem Talmud Chagigah",
+"heTitle": "תלמוד ירושלמי חגיגה",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "e00d76e11b8a",
+"title": "Jerusalem Talmud Challah",
+"heTitle": "תלמוד ירושלמי חלה",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "400b4742ca97",
+"title": "Jerusalem Talmud Challah",
+"heTitle": "תלמוד ירושלמי חלה",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "8a8735c4462a",
+"title": "Jerusalem Talmud Demai",
+"heTitle": "תלמוד ירושלמי דמאי",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "79f003a72988",
+"title": "Jerusalem Talmud Demai",
+"heTitle": "תלמוד ירושלמי דמאי",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "852f1faab791",
+"title": "Jerusalem Talmud Eruvin",
+"heTitle": "תלמוד ירושלמי עירובין",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "70de5b8a02e3",
+"title": "Jerusalem Talmud Eruvin",
+"heTitle": "תלמוד ירושלמי עירובין",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "fbc968745c8f",
+"title": "Jerusalem Talmud Gittin",
+"heTitle": "תלמוד ירושלמי גיטין",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nashim"
+]
+},
+{
+"f": "c60c168c45bd",
+"title": "Jerusalem Talmud Gittin",
+"heTitle": "תלמוד ירושלמי גיטין",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nashim"
+]
+},
+{
+"f": "373e4e750d2c",
+"title": "Jerusalem Talmud Horayot",
+"heTitle": "תלמוד ירושלמי הוריות",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "a584deba63b7",
+"title": "Jerusalem Talmud Horayot",
+"heTitle": "תלמוד ירושלמי הוריות",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "b897e955967b",
+"title": "Jerusalem Talmud Ketubot",
+"heTitle": "תלמוד ירושלמי כתובות",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nashim"
+]
+},
+{
+"f": "cf0cbf5c530f",
+"title": "Jerusalem Talmud Ketubot",
+"heTitle": "תלמוד ירושלמי כתובות",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nashim"
+]
+},
+{
+"f": "5ad35ad7c4bb",
+"title": "Jerusalem Talmud Kiddushin",
+"heTitle": "תלמוד ירושלמי קידושין",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nashim"
+]
+},
+{
+"f": "e7d70754c63b",
+"title": "Jerusalem Talmud Kiddushin",
+"heTitle": "תלמוד ירושלמי קידושין",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nashim"
+]
+},
+{
+"f": "c5f0016b667f",
+"title": "Jerusalem Talmud Kilayim",
+"heTitle": "תלמוד ירושלמי כלאים",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "9b8fbe8fc707",
+"title": "Jerusalem Talmud Kilayim",
+"heTitle": "תלמוד ירושלמי כלאים",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "0a039b6ea8b1",
+"title": "Jerusalem Talmud Maaser Sheni",
+"heTitle": "תלמוד ירושלמי מעשר שני",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "80e8036304a0",
+"title": "Jerusalem Talmud Maaser Sheni",
+"heTitle": "תלמוד ירושלמי מעשר שני",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "16ff8a4cf773",
+"title": "Jerusalem Talmud Maasrot",
+"heTitle": "תלמוד ירושלמי מעשרות",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "ec379f2e8878",
+"title": "Jerusalem Talmud Maasrot",
+"heTitle": "תלמוד ירושלמי מעשרות",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "524a271d92eb",
+"title": "Jerusalem Talmud Makkot",
+"heTitle": "תלמוד ירושלמי מכות",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "ffcae0d6a6c0",
+"title": "Jerusalem Talmud Makkot",
+"heTitle": "תלמוד ירושלמי מכות",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "a6730db84abc",
+"title": "Jerusalem Talmud Megillah",
+"heTitle": "תלמוד ירושלמי מגילה",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "cee38046ace8",
+"title": "Jerusalem Talmud Megillah",
+"heTitle": "תלמוד ירושלמי מגילה",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "0e360f4f1a2d",
+"title": "Jerusalem Talmud Moed Katan",
+"heTitle": "תלמוד ירושלמי מועד קטן",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "f3f07b8e363b",
+"title": "Jerusalem Talmud Moed Katan",
+"heTitle": "תלמוד ירושלמי מועד קטן",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "8afbe2238244",
+"title": "Jerusalem Talmud Nazir",
+"heTitle": "תלמוד ירושלמי נזיר",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nashim"
+]
+},
+{
+"f": "10473b96049a",
+"title": "Jerusalem Talmud Nazir",
+"heTitle": "תלמוד ירושלמי נזיר",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nashim"
+]
+},
+{
+"f": "9cc5ea2c402f",
+"title": "Jerusalem Talmud Nedarim",
+"heTitle": "תלמוד ירושלמי נדרים",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nashim"
+]
+},
+{
+"f": "3a2dd758d1a1",
+"title": "Jerusalem Talmud Nedarim",
+"heTitle": "תלמוד ירושלמי נדרים",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nashim"
+]
+},
+{
+"f": "d229e9647773",
+"title": "Jerusalem Talmud Niddah",
+"heTitle": "תלמוד ירושלמי נדה",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Tahorot"
+]
+},
+{
+"f": "68d86e7b3735",
+"title": "Jerusalem Talmud Niddah",
+"heTitle": "תלמוד ירושלמי נדה",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Tahorot"
+]
+},
+{
+"f": "adcdc20c12ed",
+"title": "Jerusalem Talmud Orlah",
+"heTitle": "תלמוד ירושלמי ערלה",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "57bdb091a3c9",
+"title": "Jerusalem Talmud Orlah",
+"heTitle": "תלמוד ירושלמי ערלה",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "fc459956dc95",
+"title": "Jerusalem Talmud Peah",
+"heTitle": "תלמוד ירושלמי פאה",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "0ee45c25d01a",
+"title": "Jerusalem Talmud Peah",
+"heTitle": "תלמוד ירושלמי פאה",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "4046a944f4a6",
+"title": "Jerusalem Talmud Pesachim",
+"heTitle": "תלמוד ירושלמי פסחים",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "d5f55eb47edf",
+"title": "Jerusalem Talmud Pesachim",
+"heTitle": "תלמוד ירושלמי פסחים",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "8113675dfb2b",
+"title": "Jerusalem Talmud Rosh Hashanah",
+"heTitle": "תלמוד ירושלמי ראש השנה",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "74e9a78bfd76",
+"title": "Jerusalem Talmud Rosh Hashanah",
+"heTitle": "תלמוד ירושלמי ראש השנה",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "71d5bee47b9d",
+"title": "Jerusalem Talmud Sanhedrin",
+"heTitle": "תלמוד ירושלמי סנהדרין",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "c4916f7f60cf",
+"title": "Jerusalem Talmud Sanhedrin",
+"heTitle": "תלמוד ירושלמי סנהדרין",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "f6625496d60a",
+"title": "Jerusalem Talmud Shabbat",
+"heTitle": "תלמוד ירושלמי שבת",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "e973640cc813",
+"title": "Jerusalem Talmud Shabbat",
+"heTitle": "תלמוד ירושלמי שבת",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "15bc8608e2f2",
+"title": "Jerusalem Talmud Shekalim",
+"heTitle": "תלמוד ירושלמי שקלים",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "79cde3b9587e",
+"title": "Jerusalem Talmud Shekalim",
+"heTitle": "תלמוד ירושלמי שקלים",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "3b41cb40fbfc",
+"title": "Jerusalem Talmud Sheviit",
+"heTitle": "תלמוד ירושלמי שביעית",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "73e09339fcfb",
+"title": "Jerusalem Talmud Sheviit",
+"heTitle": "תלמוד ירושלמי שביעית",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "d768ce7e508b",
+"title": "Jerusalem Talmud Shevuot",
+"heTitle": "תלמוד ירושלמי שבועות",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "3f55e943fefb",
+"title": "Jerusalem Talmud Shevuot",
+"heTitle": "תלמוד ירושלמי שבועות",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nezikin"
+]
+},
+{
+"f": "9f7f3bb9df7d",
+"title": "Jerusalem Talmud Sotah",
+"heTitle": "תלמוד ירושלמי סוטה",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nashim"
+]
+},
+{
+"f": "72a1e7d1a19c",
+"title": "Jerusalem Talmud Sotah",
+"heTitle": "תלמוד ירושלמי סוטה",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nashim"
+]
+},
+{
+"f": "76bd1e301bb4",
+"title": "Jerusalem Talmud Sukkah",
+"heTitle": "תלמוד ירושלמי סוכה",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "679c83bdd2bd",
+"title": "Jerusalem Talmud Sukkah",
+"heTitle": "תלמוד ירושלמי סוכה",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "b6891b979437",
+"title": "Jerusalem Talmud Taanit",
+"heTitle": "תלמוד ירושלמי תענית",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "d510dd9fb9be",
+"title": "Jerusalem Talmud Taanit",
+"heTitle": "תלמוד ירושלמי תענית",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "20e7fe9b994a",
+"title": "Jerusalem Talmud Terumot",
+"heTitle": "תלמוד ירושלמי תרומות",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "d8cb20d5c31a",
+"title": "Jerusalem Talmud Terumot",
+"heTitle": "תלמוד ירושלמי תרומות",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Zeraim"
+]
+},
+{
+"f": "fa9b701cae60",
+"title": "Jerusalem Talmud Yevamot",
+"heTitle": "תלמוד ירושלמי יבמות",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nashim"
+]
+},
+{
+"f": "da9942c1291b",
+"title": "Jerusalem Talmud Yevamot",
+"heTitle": "תלמוד ירושלמי יבמות",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Nashim"
+]
+},
+{
+"f": "964d153dbec3",
+"title": "Jerusalem Talmud Yoma",
+"heTitle": "תלמוד ירושלמי יומא",
+"kind": "he",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "2de9d1bf14a7",
+"title": "Jerusalem Talmud Yoma",
+"heTitle": "תלמוד ירושלמי יומא",
+"kind": "en",
+"versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Yerushalmi",
+"Seder Moed"
+]
+},
+{
+"f": "19909c1fd7ad",
+"title": "Keritot",
+"heTitle": "כריתות",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "56bddb84f14b",
+"title": "Keritot",
+"heTitle": "כריתות",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "f2296006be5d",
+"title": "Keritot",
+"heTitle": "כריתות",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "e3a8a90f31bb",
+"title": "Ketubot",
+"heTitle": "כתובות",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "d8fd7ea72d45",
+"title": "Ketubot",
+"heTitle": "כתובות",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "1fa1940e8a23",
+"title": "Ketubot",
+"heTitle": "כתובות",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "eed0d9e8dddd",
+"title": "Kiddushin",
+"heTitle": "קידושין",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "21d47a7c16be",
+"title": "Kiddushin",
+"heTitle": "קידושין",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "3ca03a7544d3",
+"title": "Kiddushin",
+"heTitle": "קידושין",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "5451a74ec4f0",
+"title": "Kohelet Rabbah",
+"heTitle": "קוהלת רבה",
+"kind": "he",
+"versionTitle": "Midrash Rabbah -- TE",
+"license": "CC-BY-NC",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "2f30d753d660",
+"title": "Kohelet Rabbah",
+"heTitle": "קוהלת רבה",
+"kind": "en",
+"versionTitle": "The Sefaria Midrash Rabbah, 2022",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "c3b278300000",
+"title": "Makkot",
+"heTitle": "מכות",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "c7fa5cc1bb21",
+"title": "Makkot",
+"heTitle": "מכות",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "3069f7003879",
+"title": "Makkot",
+"heTitle": "מכות",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "9929786cb1db",
+"title": "Megillah",
+"heTitle": "מגילה",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "baaa1dfaae97",
+"title": "Megillah",
+"heTitle": "מגילה",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "7e6323826775",
+"title": "Megillah",
+"heTitle": "מגילה",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "aa5bde7a2d99",
+"title": "Meilah",
+"heTitle": "מעילה",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "b7368a3fe94c",
+"title": "Meilah",
+"heTitle": "מעילה",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "3b00e2cb7b65",
+"title": "Meilah",
+"heTitle": "מעילה",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "7a2ce30528f8",
+"title": "Mekhilta DeRabbi Shimon Ben Yochai",
+"heTitle": "מכילתא דרבי שמעון בן יוחאי",
+"kind": "he",
+"versionTitle": "Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Halakhah"
+]
+},
+{
+"f": "b39f7aff7aa4",
+"title": "Mekhilta DeRabbi Yishmael",
+"heTitle": "מכילתא דרבי ישמעאל",
+"kind": "he",
+"versionTitle": "Beeri Edition, Koren, Jerusalem, 2019",
+"license": "CC-BY-NC",
+"categories": [
+"Midrash",
+"Halakhah"
+]
+},
+{
+"f": "6eec747c231c",
+"title": "Mekhilta DeRabbi Yishmael",
+"heTitle": "מכילתא דרבי ישמעאל",
+"kind": "en",
+"versionTitle": "Mechilta, translated by Rabbi Shraga Silverstein",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Halakhah"
+]
+},
+{
+"f": "53bc8de820d2",
+"title": "Menachot",
+"heTitle": "מנחות",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "af79c2dd2d0b",
+"title": "Menachot",
+"heTitle": "מנחות",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "2a9a9995adba",
+"title": "Menachot",
+"heTitle": "מנחות",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "39da8acfc44d",
+"title": "Midrash Aggadah",
+"heTitle": "מדרש אגדה",
+"kind": "he",
+"versionTitle": "Midrash Aggadah, ed. Buber, Vienna, 1894.",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "340c9f17b888",
+"title": "Midrash Lekach Tov",
+"heTitle": "מדרש לקח טוב",
+"kind": "he",
+"versionTitle": "Midrash Lekach Tov on Torah, Vilna 1884",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Lekach Tov"
+]
+},
+{
+"f": "7abee1f28cf7",
+"title": "Midrash Lekach Tov on Ecclesiastes",
+"heTitle": "מדרש לקח טוב על קהלת",
+"kind": "he",
+"versionTitle": "Tobia ben Elieser's Commentar zu Koheleth, Berlin 1904",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Lekach Tov"
+]
+},
+{
+"f": "1fd82b2b2813",
+"title": "Midrash Lekach Tov on Esther",
+"heTitle": "מדרש לקח טוב על אסתר",
+"kind": "he",
+"versionTitle": "Sifre DeAgadeta, Vilna 1886",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Lekach Tov"
+]
+},
+{
+"f": "63b21626fc0b",
+"title": "Midrash Lekach Tov on Lamentations",
+"heTitle": "מדרש לקח טוב על איכה",
+"kind": "he",
+"versionTitle": "The Commentary of R. Tobia ben Elieser on Echah. London, 1908",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Lekach Tov"
+]
+},
+{
+"f": "99562a10e120",
+"title": "Midrash Lekach Tov on Ruth",
+"heTitle": "מדרש לקח טוב על רות",
+"kind": "he",
+"versionTitle": "Perush Lekach Tov. Pesikta Zutrata on Ruth, Mainz 1887",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Lekach Tov"
+]
+},
+{
+"f": "3a396fac5378",
+"title": "Midrash Lekach Tov on Song of Songs",
+"heTitle": "מדרש לקח טוב על שיר השירים",
+"kind": "he",
+"versionTitle": "The Commentary of R. Tobia ben Elieser on Canticles. London, 1908",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Lekach Tov"
+]
+},
+{
+"f": "6fab9abdc43b",
+"title": "Midrash Mishlei",
+"heTitle": "מדרש משלי",
+"kind": "he",
+"versionTitle": "מדרש משלי - שלמה באבער",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "da4b5da88b49",
+"title": "Midrash Mishlei",
+"heTitle": "מדרש משלי",
+"kind": "en",
+"versionTitle": "Sefaria Community Translation",
+"license": "CC0",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "c8411f002e7c",
+"title": "Midrash Sekhel Tov",
+"heTitle": "מדרש שכל טוב",
+"kind": "he",
+"versionTitle": "Sechel Tob, Berlin 1900-1901",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "dfe9752eab1e",
+"title": "Midrash Shmuel",
+"heTitle": "מדרש שמואל",
+"kind": "he",
+"versionTitle": "Krakow, 1893",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "a61c923b561c",
+"title": "Midrash Tanchuma",
+"heTitle": "מדרש תנחומא",
+"kind": "he",
+"versionTitle": "Midrash Tanchuma -- Torat Emet",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "4b8aabd6cbe9",
+"title": "Midrash Tanchuma",
+"heTitle": "מדרש תנחומא",
+"kind": "en",
+"versionTitle": "Midrash Tanhuma-Yelammedenu, trans. Samuel A. Berman",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "f3b24f0a6aba",
+"title": "Midrash Tanchuma Buber",
+"heTitle": "תנחומא בובר",
+"kind": "he",
+"versionTitle": "Midrash Tanhuma haKadum veHaYashan, S. Buber, 1885",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "9e295cf8c827",
+"title": "Midrash Tanchuma Buber",
+"heTitle": "תנחומא בובר",
+"kind": "en",
+"versionTitle": "Midrash Tanhuma, S. Buber Recension; trans. by John T. Townsend, 1989.",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "b24f03f8ab91",
+"title": "Midrash Tannaim on Deuteronomy",
+"heTitle": "מדרש תנאים על ספר דברים",
+"kind": "he",
+"versionTitle": "Berlin, 1908",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Halakhah"
+]
+},
+{
+"f": "0403c7420f3b",
+"title": "Midrash Tehillim",
+"heTitle": "מדרש תהילים",
+"kind": "he",
+"versionTitle": "OYW",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "ee211b0ebd78",
+"title": "Mishnat Rabbi Eliezer",
+"heTitle": "משנת רבי אליעזר",
+"kind": "he",
+"versionTitle": "New York, 1934",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "1737df9050cd",
+"title": "Moed Katan",
+"heTitle": "מועד קטן",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "fc87c569e8ed",
+"title": "Moed Katan",
+"heTitle": "מועד קטן",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "f9d914f90750",
+"title": "Moed Katan",
+"heTitle": "מועד קטן",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "1aa90ea942f0",
+"title": "Nazir",
+"heTitle": "נזיר",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "2109808e704b",
+"title": "Nazir",
+"heTitle": "נזיר",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "a9835c11b24a",
+"title": "Nazir",
+"heTitle": "נזיר",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "660e47a84dad",
+"title": "Nedarim",
+"heTitle": "נדרים",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "f7faf2a9cf5f",
+"title": "Nedarim",
+"heTitle": "נדרים",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "4bd46ef646b4",
+"title": "Nedarim",
+"heTitle": "נדרים",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "adc540f5bd6a",
+"title": "Niddah",
+"heTitle": "נדה",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Tahorot"
+]
+},
+{
+"f": "c6c745e6456b",
+"title": "Niddah",
+"heTitle": "נדה",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Tahorot"
+]
+},
+{
+"f": "0161e82b5290",
+"title": "Niddah",
+"heTitle": "נדה",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Tahorot"
+]
+},
+{
+"f": "9f46165509f2",
+"title": "Otzar Midrashim",
+"heTitle": "אוצר מדרשים",
+"kind": "he",
+"versionTitle": "Otzar Midrashim, New York, 1915",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "2dadd839c7c1",
+"title": "Otzar Midrashim",
+"heTitle": "אוצר מדרשים",
+"kind": "en",
+"versionTitle": "Sefaria Community Translation",
+"license": "CC0",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "c3e21c5b2d13",
+"title": "Pesachim",
+"heTitle": "פסחים",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "10278c644b8c",
+"title": "Pesachim",
+"heTitle": "פסחים",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "635f94f434a0",
+"title": "Pesachim",
+"heTitle": "פסחים",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "9df3c5038651",
+"title": "Pesikta DeRav Kahana",
+"heTitle": "פסיקתא דרב כהנא",
+"kind": "he",
+"versionTitle": "Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "a21add183d68",
+"title": "Pesikta DeRav Kahana",
+"heTitle": "פסיקתא דרב כהנא",
+"kind": "en",
+"versionTitle": "Sefaria Community Translation",
+"license": "CC0",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "8527f9ab6a5c",
+"title": "Pesikta Rabbati",
+"heTitle": "פסיקתא רבתי",
+"kind": "he",
+"versionTitle": "OYW",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "07207088d442",
+"title": "Pesikta Rabbati",
+"heTitle": "פסיקתא רבתי",
+"kind": "en",
+"versionTitle": "Sefaria Community Translation",
+"license": "CC0",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "f4e5577ea1ac",
+"title": "Pirkei DeRabbi Eliezer",
+"heTitle": "פרקי דרבי אליעזר",
+"kind": "he",
+"versionTitle": "Pirke DeRabbi Eliezer, Sefaria Vocalized Edition",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "0a54d351e103",
+"title": "Pirkei DeRabbi Eliezer",
+"heTitle": "פרקי דרבי אליעזר",
+"kind": "en",
+"versionTitle": "Pirke de Rabbi Eliezer, trans. Rabbi Gerald Friedlander, London, 1916",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "f91435340076",
+"title": "Rosh Hashanah",
+"heTitle": "ראש השנה",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "058e3e9c11c3",
+"title": "Rosh Hashanah",
+"heTitle": "ראש השנה",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "07a094901746",
+"title": "Rosh Hashanah",
+"heTitle": "ראש השנה",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "dd2667d34fb7",
+"title": "Ruth Rabbah",
+"heTitle": "רות רבה",
+"kind": "he",
+"versionTitle": "Midrash Rabbah -- TE",
+"license": "CC-BY-NC",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "29714efa0b0c",
+"title": "Ruth Rabbah",
+"heTitle": "רות רבה",
+"kind": "en",
+"versionTitle": "The Sefaria Midrash Rabbah, 2022",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "f9c9b5a8eca7",
+"title": "Sanhedrin",
+"heTitle": "סנהדרין",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "211407bbda7b",
+"title": "Sanhedrin",
+"heTitle": "סנהדרין",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "32e077dafaa8",
+"title": "Sanhedrin",
+"heTitle": "סנהדרין",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "38243078ef08",
+"title": "Seder Olam Rabbah",
+"heTitle": "סדר עולם רבה",
+"kind": "he",
+"versionTitle": "Seder Olam, Warsaw 1904",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah",
+"Seder Olam Rabbah"
+]
+},
+{
+"f": "711ba3522e4f",
+"title": "Seder Olam Zutta",
+"heTitle": "סדר עולם זוטא",
+"kind": "he",
+"versionTitle": "Seder Olam Zuta, Rabbi M. Grossberg. London, 1910",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "3e6ef83a6115",
+"title": "Seder Olam Zutta",
+"heTitle": "סדר עולם זוטא",
+"kind": "en",
+"versionTitle": "Sefaria Community Translation",
+"license": "CC0",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "93876820441e",
+"title": "Sefer HaYashar (midrash)",
+"heTitle": "ספר הישר (מדרש)",
+"kind": "he",
+"versionTitle": "Sefer HaYashar, Livorno 1870",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "64ec1df181d2",
+"title": "Sefer HaYashar (midrash)",
+"heTitle": "ספר הישר (מדרש)",
+"kind": "en",
+"versionTitle": "Sefer ha-Yashar,  trans. Edward B.M. Browne, New York, 1876",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "00a7d27bf424",
+"title": "Shabbat",
+"heTitle": "שבת",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "4f20696edc9e",
+"title": "Shabbat",
+"heTitle": "שבת",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "85692b92f374",
+"title": "Shabbat",
+"heTitle": "שבת",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "0c43d7d51b89",
+"title": "Shemot Rabbah",
+"heTitle": "שמות רבה",
+"kind": "he",
+"versionTitle": "Midrash Rabbah -- TE",
+"license": "CC-BY-NC",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "70e45ad736f1",
+"title": "Shemot Rabbah",
+"heTitle": "שמות רבה",
+"kind": "en",
+"versionTitle": "The Sefaria Midrash Rabbah, 2022",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "fc17883c9f33",
+"title": "Shevuot",
+"heTitle": "שבועות",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "0d9c26005f13",
+"title": "Shevuot",
+"heTitle": "שבועות",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "4eabf48d077c",
+"title": "Shevuot",
+"heTitle": "שבועות",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nezikin"
+]
+},
+{
+"f": "8980887a7c30",
+"title": "Shir HaShirim Rabbah",
+"heTitle": "שיר השירים רבה",
+"kind": "he",
+"versionTitle": "Midrash Rabbah -- TE",
+"license": "CC-BY-NC",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "74202a9c6049",
+"title": "Shir HaShirim Rabbah",
+"heTitle": "שיר השירים רבה",
+"kind": "en",
+"versionTitle": "The Sefaria Midrash Rabbah, 2022",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "185cf2f7fc35",
+"title": "Sifra",
+"heTitle": "ספרא",
+"kind": "he",
+"versionTitle": "Venice 1545",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Halakhah"
+]
+},
+{
+"f": "04e3d5d816d1",
+"title": "Sifra",
+"heTitle": "ספרא",
+"kind": "en",
+"versionTitle": "Sifra by Rabbi Shraga Silverstein",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Halakhah"
+]
+},
+{
+"f": "3ba9965746ee",
+"title": "Sifrei Aggadah on Esther",
+"heTitle": "ספרי דאגדתא על מגילת אסתר",
+"kind": "he",
+"versionTitle": "Vilna, 1886",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "fadd36a54e7f",
+"title": "Sifrei Bamidbar",
+"heTitle": "ספרי במדבר",
+"kind": "he",
+"versionTitle": "Wikisource",
+"license": "CC-BY-SA",
+"categories": [
+"Midrash",
+"Halakhah"
+]
+},
+{
+"f": "c5335ced43ce",
+"title": "Sifrei Bamidbar",
+"heTitle": "ספרי במדבר",
+"kind": "en",
+"versionTitle": "Sifrei by Rabbi Shraga Silverstein",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Halakhah"
+]
+},
+{
+"f": "b49b212827f4",
+"title": "Sifrei Devarim",
+"heTitle": "ספרי דברים",
+"kind": "he",
+"versionTitle": "Sefaria Vocalized Edition",
+"license": "CC0",
+"categories": [
+"Midrash",
+"Halakhah"
+]
+},
+{
+"f": "c187115d844d",
+"title": "Sifrei Devarim",
+"heTitle": "ספרי דברים",
+"kind": "en",
+"versionTitle": "Trans. by Marty Jaffee, 2015",
+"license": "CC-BY-NC",
+"categories": [
+"Midrash",
+"Halakhah"
+]
+},
+{
+"f": "ecd9da5bc038",
+"title": "Sifrei Zuta",
+"heTitle": "ספרי זוטא",
+"kind": "he",
+"versionTitle": "Leipzig, 1917",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Halakhah"
+]
+},
+{
+"f": "f0b1e60755f4",
+"title": "Sotah",
+"heTitle": "סוטה",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "b923f9bd85c8",
+"title": "Sotah",
+"heTitle": "סוטה",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "28c81e55a56e",
+"title": "Sotah",
+"heTitle": "סוטה",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "5eba88478b94",
+"title": "Sukkah",
+"heTitle": "סוכה",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "d8ea0ff5815a",
+"title": "Sukkah",
+"heTitle": "סוכה",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "db9dac110970",
+"title": "Sukkah",
+"heTitle": "סוכה",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "eb1ed967e175",
+"title": "Taanit",
+"heTitle": "תענית",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "9272ac1b7f77",
+"title": "Taanit",
+"heTitle": "תענית",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "7342bee863e0",
+"title": "Taanit",
+"heTitle": "תענית",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "efccd35dddbd",
+"title": "Tamid",
+"heTitle": "תמיד",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "8a989996cfb8",
+"title": "Tamid",
+"heTitle": "תמיד",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "9554faa8d8e2",
+"title": "Tamid",
+"heTitle": "תמיד",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "6586fded7b31",
+"title": "Tanna DeBei Eliyahu Rabbah",
+"heTitle": "תנא דבי אליהו רבה",
+"kind": "he",
+"versionTitle": "OYW (segmentation according to Warsaw 1880)",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "b72dd478d26d",
+"title": "Tanna DeBei Eliyahu Zuta",
+"heTitle": "תנא דבי אליהו זוטא",
+"kind": "he",
+"versionTitle": "Tanna deBei Eliyahu Zuta",
+"license": "Public Domain",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "c7674a0615a2",
+"title": "Temurah",
+"heTitle": "תמורה",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "fa0fb1b6869b",
+"title": "Temurah",
+"heTitle": "תמורה",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "7083ae93daeb",
+"title": "Temurah",
+"heTitle": "תמורה",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "c7734f8f75eb",
+"title": "Tractate Avadim",
+"heTitle": "מסכת עבדים",
+"kind": "he",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "a5ef6c1a0d70",
+"title": "Tractate Avadim",
+"heTitle": "מסכת עבדים",
+"kind": "en",
+"versionTitle": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "811dd04eff00",
+"title": "Tractate Derekh Eretz Rabbah",
+"heTitle": "מסכת דרך ארץ רבה",
+"kind": "he",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "eea9f52ba2a6",
+"title": "Tractate Derekh Eretz Rabbah",
+"heTitle": "מסכת דרך ארץ רבה",
+"kind": "en",
+"versionTitle": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "98887f5d00be",
+"title": "Tractate Derekh Eretz Zuta",
+"heTitle": "מסכת דרך ארץ זוטא",
+"kind": "he",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "a10c31373615",
+"title": "Tractate Derekh Eretz Zuta",
+"heTitle": "מסכת דרך ארץ זוטא",
+"kind": "en",
+"versionTitle": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "303ff59e1e73",
+"title": "Tractate Gerim",
+"heTitle": "מסכת גרים",
+"kind": "he",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "06a0c984f096",
+"title": "Tractate Gerim",
+"heTitle": "מסכת גרים",
+"kind": "en",
+"versionTitle": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "4ee88b8e3147",
+"title": "Tractate Kallah",
+"heTitle": "מסכת כלה",
+"kind": "he",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "aa71bbc70d9f",
+"title": "Tractate Kallah",
+"heTitle": "מסכת כלה",
+"kind": "en",
+"versionTitle": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "aea831c04131",
+"title": "Tractate Kallah Rabbati",
+"heTitle": "מסכת כלה רבתי",
+"kind": "he",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "21b1617912b6",
+"title": "Tractate Kallah Rabbati",
+"heTitle": "מסכת כלה רבתי",
+"kind": "en",
+"versionTitle": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "c43b3110564e",
+"title": "Tractate Kutim",
+"heTitle": "מסכת כותים",
+"kind": "he",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "546c320926b2",
+"title": "Tractate Kutim",
+"heTitle": "מסכת כותים",
+"kind": "en",
+"versionTitle": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "35d2afcc1c7e",
+"title": "Tractate Mezuzah",
+"heTitle": "מסכת מזוזה",
+"kind": "he",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "7a3cd17a931d",
+"title": "Tractate Mezuzah",
+"heTitle": "מסכת מזוזה",
+"kind": "en",
+"versionTitle": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "f56f70e64fc3",
+"title": "Tractate Sefer Torah",
+"heTitle": "מסכת ספר תורה",
+"kind": "he",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "4a3b33ce6294",
+"title": "Tractate Sefer Torah",
+"heTitle": "מסכת ספר תורה",
+"kind": "en",
+"versionTitle": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "4f904092a835",
+"title": "Tractate Semachot",
+"heTitle": "מסכת שמחות",
+"kind": "he",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "3895690204f3",
+"title": "Tractate Semachot",
+"heTitle": "מסכת שמחות",
+"kind": "en",
+"versionTitle": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "cb721a826283",
+"title": "Tractate Soferim",
+"heTitle": "מסכת סופרים",
+"kind": "he",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "3db51ef7216c",
+"title": "Tractate Soferim",
+"heTitle": "מסכת סופרים",
+"kind": "en",
+"versionTitle": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "adf661c835be",
+"title": "Tractate Tefillin",
+"heTitle": "מסכת תפילין",
+"kind": "he",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "715bf9220eaa",
+"title": "Tractate Tefillin",
+"heTitle": "מסכת תפילין",
+"kind": "en",
+"versionTitle": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "4d372d70690e",
+"title": "Tractate Tzitzit",
+"heTitle": "מסכת ציצית",
+"kind": "he",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "9ace9791aa70",
+"title": "Tractate Tzitzit",
+"heTitle": "מסכת ציצית",
+"kind": "en",
+"versionTitle": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+"license": "CC-BY",
+"categories": [
+"Talmud",
+"Bavli",
+"Minor Tractates"
+]
+},
+{
+"f": "baed36b91a4f",
+"title": "Vayikra Rabbah",
+"heTitle": "ויקרא רבה",
+"kind": "he",
+"versionTitle": "Midrash Rabbah -- TE",
+"license": "CC-BY-NC",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "5482483109f0",
+"title": "Vayikra Rabbah",
+"heTitle": "ויקרא רבה",
+"kind": "en",
+"versionTitle": "The Sefaria Midrash Rabbah, 2022",
+"license": "CC-BY",
+"categories": [
+"Midrash",
+"Aggadah",
+"Midrash Rabbah"
+]
+},
+{
+"f": "b94a7e1f219e",
+"title": "Yalkut Shimoni on Torah",
+"heTitle": "ילקוט שמעוני על התורה",
+"kind": "he",
+"versionTitle": "Torat Emet",
+"license": "CC-BY-NC",
+"categories": [
+"Midrash",
+"Aggadah"
+]
+},
+{
+"f": "8a01fe8a64e5",
+"title": "Yevamot",
+"heTitle": "יבמות",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "3ca7a03e75ca",
+"title": "Yevamot",
+"heTitle": "יבמות",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "c9153b587471",
+"title": "Yevamot",
+"heTitle": "יבמות",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Nashim"
+]
+},
+{
+"f": "817a3ba69234",
+"title": "Yoma",
+"heTitle": "יומא",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "b95b087668e4",
+"title": "Yoma",
+"heTitle": "יומא",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "f667a56820da",
+"title": "Yoma",
+"heTitle": "יומא",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Moed"
+]
+},
+{
+"f": "f5fc83afc4b9",
+"title": "Zevachim",
+"heTitle": "זבחים",
+"kind": "he",
+"versionTitle": "William Davidson Edition - Vocalized Aramaic",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "57f57ac2da5a",
+"title": "Zevachim",
+"heTitle": "זבחים",
+"kind": "de",
+"versionTitle": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+"license": "Public Domain",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+},
+{
+"f": "b61ac0d05ca2",
+"title": "Zevachim",
+"heTitle": "זבחים",
+"kind": "en",
+"versionTitle": "William Davidson Edition - English",
+"license": "CC-BY-NC",
+"categories": [
+"Talmud",
+"Bavli",
+"Seder Kodashim"
+]
+}
+]

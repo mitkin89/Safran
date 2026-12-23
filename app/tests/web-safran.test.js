@@ -35,7 +35,7 @@ test('Verknüpfungen, Themen und Kommentare von Sefaria sind schon dabei, nur mi
   for (const x of JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/web-quellen/kommentare/index.json')))) { assert.match(x.license, x.kind === 'he' ? /^(Public Domain|PD|CC0|CC-BY(-SA|-NC)?|unknown)$/ : /^(Public Domain|PD|CC0|CC-BY(-SA|-NC)?)$/, x.title); assert.doesNotMatch(x.versionTitle, /McCaul/); }
 });
 test('geschützte Übersetzungen und Judaica-Artikel mit ungeklärter Schutzfrist fehlen', async () => {
-  const bad = /Dawidowicz|Buber|Tur-Sinai|Zürcher|Elberfelder/; for (const e of Object.values(JSON.parse(TAB.lib['library.json']).entries)) assert.doesNotMatch(e.versionTitle, bad); for (const f in TAB.f) if (f.startsWith('bundled/own/')) assert.doesNotMatch(f, bad);
+  const bad = /Dawidowicz|Rosenzweig|Martin Buber|Tur-Sinai|Zürcher|Elberfelder/; for (const e of Object.values(JSON.parse(TAB.lib['library.json']).entries)) assert.doesNotMatch(e.versionTitle, bad); for (const f in TAB.f) if (f.startsWith('bundled/own/')) assert.doesNotMatch(f, bad);
   const joseph = Object.values(JSON.parse(TAB.lib['library.json']).entries).filter(e => /Joseph Breuer/.test(e.versionTitle)); assert.equal(joseph.length, 4); // mit Erlaubnis der Breuer Foundation
   for (const s of TAB.dict['0a08d56b8c91'].a) assert.doesNotMatch(data(s).toString(), /data-ej=\\"u\\"/); for (const f in TAB.f) assert.doesNotMatch(f, /^(tools|tests)\/|manifest\.private|interlin\.private/i);
 });
@@ -55,4 +55,11 @@ test('Abbildungen liegen einzeln, Vorschau und Tabs kennen die Bereiche der App'
   const reader = fs.readdirSync(path.join(OUT, 'j')).find(f => /^reader-/.test(f)), w = { window: {} }; w.self = w.window; w.module = undefined; vm.runInNewContext(fs.readFileSync(path.join(OUT, 'j', reader), 'utf8'), w); const R = w.window.R || w.window.Reader || Object.values(w.window).find(x => x && x.cleanHtml);
   assert.match(R.cleanHtml(`<img src="b/${pics[0]}">`), /loading="lazy"/); assert.equal(R.cleanHtml('<img src="https://example.org/x.jpg">'), ''); assert.equal(R.cleanHtml('<img src="b/../x.jpg" onerror="1">'), '');
   const js = fs.readFileSync(path.join(ROOT, 'scripts/web-safran/handy.js'), 'utf8'), html = fs.readFileSync(path.join(OUT, 'index.html'), 'utf8'); for (const [, id] of /const PV = '([^']+)'/.exec(js)[1].matchAll(/#(\w+)/g)) assert.ok(html.includes(`id="${id}"`), id);
+});
+
+test('Rabbinische Texte: ganzer Bavli mit Originaltext und Goldschmidt, Jeruschalmi, Midraschim; Wortzuordnung passt zum Text', () => {
+  const E = Object.values(JSON.parse(TAB.lib['library.json']).entries), have = (t, k, re = /./) => E.some(e => e.title === t && e.kind === k && re.test(e.versionTitle)), V = require('../bavli-il-view.js');
+  for (const t of Object.keys(V.tractates || {})) { assert.ok(have(t, 'he', /Vocalized/), t); assert.ok(have(t, 'de', /Goldschmidt/), t); }
+  assert.equal(new Set(E.filter(e => /^Jerusalem Talmud /.test(e.title) && e.kind === 'he').map(e => e.title)).size, 39); for (const t of ['Sifra', 'Sifrei Bamidbar', 'Sifrei Devarim', 'Midrash Tanchuma', 'Bereshit Rabbah', 'Mekhilta DeRabbi Yishmael']) assert.ok(have(t, 'he'), t);
+  const idx = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/web-quellen/rabbinisch/index.json'), 'utf8')); for (const x of idx) assert.match(x.license, /^(Public Domain|PD|CC0|CC-BY(-SA|-NC)?)$/, x.title);
 });
