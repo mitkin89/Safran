@@ -1,0 +1,57 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	42:11	6,7	דרך הצפון	ו		Ez 40,20; Ez 40,44; Ez 40,46; Ez 41,11; Ez 42,1; Ez 42,11	sicher	
+mp	1	42:11	8	כארכן	ל			sicher	
+mp	1	42:11	10	רחבן	ל			sicher	Note am rechten Rand, Kringel links über dem Wort (vor וכל)
+mp	1	42:11	12	מוצאיהן	ל			sicher	
+mp	1	42:11	13	וכמשפטיהן	ל			sicher	
+mm	unten	42:11	13	וכמשפטיהן	וכמשפטיהן ל וכפתחיהן ובפתחי ל וכפתחי כערף ל בערף	je einmalig, mit כ bzw. ב	וכמשפטיהן, וכפתחיהן = Ez 42,11 | ובפתחי = Ez 33,30 | וכפתחי = Ez 42,12 | כערף = 2 Kön 17,14 | בערף = Gen 49,8	sicher	Paare einmaliger Formen mit כ/ב; ל steht jeweils nur nach dem ersten Wort
+mp	1	42:12	11	הגדרת	ל			sicher	
+mp	1	42:12	12	הגינה	ל			sicher	
+mp	1	42:12	15	בבואן	ב		Gen 30,38; Ez 42,12	sicher	steht neben dem Seder-Zeichen
+mp	1	42:13	1	ויאמר	ס כה	Seder 25		sicher	Seder-Zeichen am rechten Rand, Zahl כה blaß
+mp	1	42:13	7,8	אשר אל	ח		Ex 28,26; Ex 39,19; Jer 36,23; Ez 8,14; Ez 40,44; Ez 41,12; Ez 42,13; Ez 47,16	sicher	Kringel nach אשר am Zeilenende
+mp	1	42:13	19	קרובים	ה מל	5mal plene	1 Chr 12,41; Jes 33,13; Ez 23,5; Ez 42,13; Est 9,20	sicher	
+mp	1	42:13	27,28	והמנחה והחטאת	ל			sicher	Kringel vor והחטאת am Zeilenanfang
+mp	1	42:13	32	קדש	יג חס	13mal defektiv	Ex 29,31; Lev 6,9; Lev 6,19; Lev 6,20; Lev 10,13; Lev 21,7; Lev 21,8; Lev 24,9; Num 6,5; Num 6,8; Dtn 26,19; Ez 42,13; Neh 8,9; Neh 8,11	sicher	suche.py findet 14
+mm	oben	42:13	32	קדש	קדש יג חסורין ובשלת את בשרו והנותר מהנה הכהן המחטא כל אשר יגע בבשרה אשה זנה וקדשתו קדמ דפסו והיתה לאהרן ולבניו כל ימי נזרו ולתתך עליון ויאמר אלי ויאמר נחמיה הלוים מחשים		ובשלת את בשרו = Ex 29,31 | והנותר מהנה = Lev 6,9 | הכהן המחטא = Lev 6,19 | כל אשר יגע בבשרה = Lev 6,20 | אשה זנה = Lev 21,7 | וקדשתו קדמ דפסו = Lev 21,8 | והיתה לאהרן ולבניו = Lev 24,9 | כל ימי נזרו = Num 6,5; Num 6,8 | ולתתך עליון = Dtn 26,19 | ויאמר אלי = Ez 42,13 | ויאמר נחמיה = Neh 8,9 | הלוים מחשים = Neh 8,11	sicher	Lev 10,13 (auch defektiv im Westminster-Text) nicht genannt; וקדשתו evtl. וקדשתי geschrieben
+mm	oben	42:14	1	בבאם	בבאם ג חס כל אוריתא בבאם הכהנים אשר לא נתתה לישראל לבוא בהם	3mal defektiv, dazu die ganze Tora	כל אוריתא = Ex 28,43; Ex 30,20; Ex 40,32 | בבאם הכהנים = Ez 42,14 | אשר לא נתתה לישראל לבוא בהם = 2 Chr 20,10	sicher	Bezugswort ohne mp; Zahl 3 zählt Tora wohl als eine Stelle
+mp	1	42:14	4	יצאו	יד		Gen 15,14; Num 27,21; Dtn 28,7; Jos 8,5; Ri 21,21; 2 Kön 7,12; 2 Kön 20,18; 2 Chr 21,15; Jes 39,7; Jer 17,19; Ez 21,24; Ez 30,9; Ez 42,14; Sach 14,8	sicher	
+mm	unten	42:14	4	יצאו	יצאו יד וסימנהון דן אנכי על פיו בדרך אחד לקראתנו בנות שילו ונתפשם מים חיים בשער דרכים מלאכים מהקדש מעיך וא ויצאו הגבורים	יֵצְאוּ 14mal, und einmal וְיֵצְאוּ	דן אנכי = Gen 15,14 | על פיו = Num 27,21 | בדרך אחד = Dtn 28,7 | לקראתנו = Jos 8,5 | בנות שילו = Ri 21,21 | ונתפשם = 2 Kön 7,12 | מים חיים = Sach 14,8 | בשער = Jer 17,19 | דרכים = Ez 21,24 | מלאכים = Ez 30,9 | מהקדש = Ez 42,14 | מעיך = 2 Chr 21,15 | וא ויצאו הגבורים = Jer 46,9	sicher	2 Kön 20,18 und Jes 39,7 nicht genannt; וא = und eins (?)
+mp	1	42:14	9,10	ושם יניחו	ל			sicher	Kringel nach ושם am Zeilenende
+mp	1	42:14	18	ילבשו	ולבשו ק			sicher	
+mp	1	42:14	18	ילבשו	ג		Ez 42,14; Ez 44,19	unsicher	Note am rechten Rand, einziger Kringel der Zeile über dem Ketib ילבשו (Zeilenmitte links); Zahl ג (evtl. ב); suche.py findet ולבשו 2mal
+mp	1	42:15	1	וכלה	ו		Gen 41,30; Lev 16,20; Num 4,15; Jos 24,20; Jes 27,10; Ez 42,15	sicher	
+mp	1	42:15	6	והוציאני	ל			sicher	
+mp	1	42:15	13	ומדדו	ל			sicher	
+mp	1	42:16	7	אמות	מאות ק			sicher	
+mp	2	42:19	1	סבב	ד		1 Sam 7,16; 2 Chr 33,14; Ez 42,19; Koh 9,14	sicher	zählt וסבב mit
+mp	2	42:20	4	חומה	ל בטע	einmalig mit diesem Akzent		sicher	Kringel über חומה
+mp	2	43:1	1	ויולכני	ג		Ez 40,24; Ez 43,1; Ez 47,6	sicher	
+mp	2	43:1	6	פנה	ג		Dtn 29,17; Jos 15,7; Ez 43,1	sicher	
+mp	2	43:2	9	כקול	י		Ez 1,24; Ez 10,5; Ez 43,2; Joel 2,5; Nah 2,8; Koh 7,6; Dan 10,6	sicher	Zahlzeichen stark gebogen, sieht auch wie כ aus; 1,24 dreimal, Joel 2,5 zweimal, zusammen 10
+mm	unten	43:2	9	כקול	ואשמע ג בו מרכבות ב בו והצב הסירים והנה כבוד הכרובים		ואשמע ג בו = Ez 1,24 | מרכבות ב בו = Joel 2,5 | והצב = Nah 2,8 | הסירים = Koh 7,6 | והנה כבוד = Ez 43,2 | הכרובים = Ez 10,5	sicher	Stellen zu כקול, ohne Stichwort und Zahl am Anfang; Dan 10,6 nicht genannt
+mp	2	43:2	13	האירה	ל			sicher	
+mp	2	43:2	14	מכבדו	ג חס	3mal defektiv	Dtn 5,21; Jes 10,16; Ez 43,2	sicher	zählt כבדו ohne Vorsilbe mit
+mp	2	43:3	12	ומראות	ל			sicher	
+mp	2	43:3	20,21	אל פני	ב		Ez 43,3; Ez 44,4	sicher	
+mp	2	43:5	3	ותביאני	ג חס	3mal defektiv	1 Sam 20,8; Ez 11,24; Ez 43,5	sicher	zählt תביאני mit; Schreibung im Westminster-Text mit י
+mp	3	43:6	2	מדבר	ח		Gen 31,29; Ex 34,33; Num 7,89; 1 Sam 25,17; Ez 2,2; Ez 43,6; Ps 34,14; Ps 52,5	sicher	dazu noch ומדבר 2 Sam 14,13
+mp	3	43:7	5,6	את מקום	ל			sicher	
+mp	3	43:7	8,9	ואת מקום	ל			sicher	
+mp	3	43:7	20	יטמאו	ב		Num 5,3; Ez 43,7	sicher	
+mp	3	43:7	29	ובפגרי	ל			sicher	
+mp	3	43:8	2	ספם	ל			sicher	
+mp	3	43:8	4	ספי	ל			sicher	
+mp	3	43:8	11	וטמאו	ל			sicher	
+mp	3	43:8	15	בתועבותם	ב מל	2mal plene	Ez 43,8; Ez 44,13	sicher	
+mp	3	43:9	1	עתה	כה חס	25mal ohne Waw (עתה am Versanfang)		sicher	suche.py: עתה am Versanfang genau 25mal
+mp	3	43:10	1,2	אתה בן	ל			sicher	Kringel zwischen אתה und בן; אתה ohne ו am Versanfang im Buch nur hier
+mp	3	43:10	2,3	בן אדם	ז ראש פסוק בסיפ	7mal am Versanfang im Buch		unsicher	zweiter Kringel zwischen בן und אדם; Bezug und Zahl gehen nicht auf (בן אדם am Versanfang in Ez 41mal; ואתה בן אדם 23mal)
+mp	3	43:10	12	ומדדו	ב		Dtn 21,2; Ez 43,10	sicher	
+mp	3	43:10	14	תכנית	ב		Ez 28,12; Ez 43,10	sicher	
+mm	oben	43:10	14	תכנית	תכנית ב אתה חותם		אתה חותם = Ez 28,12	sicher	zweite Stelle (hier) ohne Stichwort; das Wort eher wie תבנית geschrieben
+mp	3	43:11	1,2	ואם נכלמו	ל			sicher	Kringel vor נכלמו am Zeilenanfang
+mp	3	43:11	8	ותכונתו	ב		Ez 43,11; Ijob 23,3	sicher	zählt ohne ו mit
+mp	3	43:11	9	ומוצאיו	ל			sicher	
+mp	3	43:11	17	צורתי	צורתיו ק			sicher	
+mp	3	43:11	20	תורתו	תורתיו ק			sicher	

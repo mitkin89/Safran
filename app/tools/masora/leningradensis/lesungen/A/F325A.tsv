@@ -1,0 +1,54 @@
+mp	1	1:10	4	ויסגר	ל			sicher	
+mp	1	1:10	8	מזבחי	ח		Ex 20,23; Ex 21,14; 1 Sam 2,28; 1 Sam 2,33; Jes 56,7; Jes 60,7; Mal 1,7; Mal 1,10	sicher	mm oben zählt dieselben acht Stellen
+mp	1	1:11	4,5	ועד מבואו	ל			sicher	Kringel zwischen ועד und מבואו
+mp	1	1:11	5	מבואו	ד			unsicher	ד zwischen Punkten; zweiter Kringel über מבואו; suche.py findet nur drei Stellen (Mal 1,11; Ps 104,19; Ps 113,3)
+mp	1	1:11	11	מקטר	ל			unsicher	kein Kringel zu sehen; ל steht links neben der Zeile, מֻקְטָר nur hier (וזריתי gegenüber in Spalte 2 steht fünfmal)
+mp	1	1:11	12	מגש	ל			sicher	
+mp	1	1:11	15	טהורה	ה			unsicher	ה wie ח geschrieben; mm oben zählt die Stellen auf, Ps 19,10 und Mal 1,11 darunter
+mp	1	1:12	2	מחללים	ב		1 Kön 1,40; Mal 1,12	sicher	
+mp	1	1:12	3	אותו	כד מל			sicher	
+mp	1	1:12	9	וניבו	ל			sicher	
+mp	1	1:13	3	מתלאה	ל			sicher	
+mp	1	1:13	4	והפחתם	ל			sicher	
+mp	1	1:13	14	החולה	ב מל			unsicher	Kringel über החולה; suche.py: maskulin nur hier, feminin Ez 34,4 und Ez 34,16
+mp	1	1:13	18	הארצה	ל			sicher	
+mp	1	1:13	19	אותה	ב מל בסיפ		Hos 4,19; Mal 1,13	sicher	in den Zwölf Propheten zusammen gezählt; geht auf
+mp	1	1:14	2	נוכל	ז			unsicher	Lesung ז klar, Kringel über נוכל; mm F324B oben: ג (Gen 3,2; Jes 4,1; Mal 1,14)
+mp	1	1:14	8	משחת	ב		Mal 1,14; Spr 25,26	sicher	mit zwei Qamets (מָשְׁחָת)
+mp	1	1:14	9	לאדני	ז כת			unsicher	zweizeilig ז / כת (so geschrieben: אדני); Zählung geht nicht auf (elf Stellen)
+mp	2	2:2	1,2	אם לא	ח ראש פסוק וכל איוב דכות ב מ ב	achtmal am Versanfang, und ganz Ijob ebenso außer zwei		sicher	Gen 24,38; Ex 22,7; Dtn 28,58; 2 Kön 9,26; Mal 2,2; Ps 7,13; Ps 131,2; Hld 1,8
+mp	2	2:2	18	המארה	ב		Dtn 28,20; Mal 2,2	sicher	
+mp	2	2:2	19	וארותי	ל			sicher	
+mp	2	2:2	21	ברכותיכם	ל			sicher	
+mp	2	2:3	2	גער	ב		Mal 2,3; Ps 68,31	sicher	Ps 68,31 anders vokalisiert (גְּעַר)
+mp	2	2:3	10	פרש	ג		1 Chr 7,16; Mal 2,3 (zweimal)	sicher	Kringel zwischen פרש und חגיכם bzw. über ש; mm F325B oben zählt פרש
+mp	2	2:4	10,11	את לוי	ל			sicher	Kringel zwischen den Wörtern
+mp	2	2:5	5	והשלום	ב		Sach 8,19; Mal 2,5	sicher	
+mp	2	2:6	4	בפיהו	ל			unsicher	Lesung klar; suche.py findet auch Ps 5,10
+mp	2	2:6	6,7	לא נמצא	ב		2 Sam 17,13; Mal 2,6	sicher	Kringel zwischen den Wörtern
+mp	2	2:6	10	ובמישור	י מל			sicher	Kringel über ובמישור; zählt wohl מישור ohne Artikel-He (suche.py findet elf Formen)
+mp	2	2:7	6	ותורה	ה		Ez 7,26; Mal 2,7; Ps 78,5; Spr 6,23; Neh 9,14	sicher	ה wie ח geschrieben; geht als fünf auf
+mp	2	2:7	8	מפיהו	ל			sicher	
+mp	2	2:8	8	שחתם	ל			sicher	
+mp	3	2:9	5	נבזים	ל			sicher	
+mp	3	2:9	6	ושפלים	ל			sicher	
+mp	3	2:9	15	ונשאים	ל			sicher	
+mp	3	2:10	4	לכלנו	ב		Mal 2,10; Spr 1,14	sicher	in der Handschrift לכלם? am Zeilenende (לכלנו mit engem Schluß)
+mp	3	2:10	8	בראנו	ל			sicher	
+mp	3	2:11	6	ובירושלם	כא			sicher	
+mp	3	2:11	13	אהב	ט			sicher	אָהֵב
+mp	3	2:11	15,16	בת אל	ל			sicher	Kringel zwischen בת und אל
+mp	3	2:12	1,2	יכרת יהוה	ב		Mal 2,12; Ps 12,4	sicher	Kringel zwischen den Wörtern
+mp	3	2:12	5	יעשנה	ב		Mal 2,12; Spr 6,32	sicher	
+mp	3	2:12	10	ומגיש	ל			sicher	
+mp	3	2:13	1	וזאת	יז ראש פסוק	17-mal am Versanfang		unsicher	suche.py findet 16 Versanfänge (wie zu Sach 14,12)
+mp	3	2:13	10	ואנקה	ל			sicher	
+mp	3	2:13	13	פנות	ב		Ez 43,17; Mal 2,13	sicher	פְּנוֹת
+mp	3	2:13	16	ולקחת	ד		Gen 30,15; Gen 43,18; 2 Kön 5,26; Mal 2,13	sicher	Infinitiv ולקחת
+mp	3	2:14	18	ואשת	ו		Gen 7,13; 1 Chr 2,24; Jes 54,6; Mal 2,14; Spr 6,26; Spr 27,15	sicher	
+mm	oben	1:7	?	מגישים	מגישים ג ב מל וא חס והיא מוצקת על מזבחי מגשים מנחה		מגישים ג | ב מל וא חס | והיא מוצקת = 2 Kön 4,5 | על מזבחי = Mal 1,7 | מגשים מנחה = 1 Kön 5,1	sicher	Bezugswort (Mal 1,7, Wort 1) auf der vorigen Seite F324B; dort mp ב
+mm	oben	1:10	8	מזבחי	מזבחי ח במעלות בערמה ובחור אתו אכרית והביאותים כל צאן תאירו מגישים		מזבחי ח | במעלות = Ex 20,23 | בערמה = Ex 21,14 | ובחור אתו = 1 Sam 2,28 | אכרית = 1 Sam 2,33 | והביאותים = Jes 56,7 | כל צאן = Jes 60,7 | תאירו = Mal 1,10 | מגישים = Mal 1,7	sicher	
+mm	oben	1:11	15	טהורה	טהורה ה הבהמה הטהורה הבהמה כל צפור יראת יהוה וממזרח שמש וא וטהורה		טהורה ה | הבהמה הטהורה = Gen 7,2 | הבהמה = Gen 7,8 | כל צפור = Dtn 14,11 | יראת יהוה = Ps 19,10 | וממזרח שמש = Mal 1,11 | וא וטהורה	unsicher	ה wie ח; Gen 8,20 (הטהורה) ist nicht erkennbar genannt; וא וטהורה am Schluß: Lesung wahrscheinlich, Stelle offen
+mm	unten	1:1	?	מלאכי	מלאכי ב וסימנהון		מלאכי ב וסימנהון	sicher	Bezugswort (Mal 1,1) auf der vorigen Seite; nach וסימנהון folgen keine Stichworte, dann gleich die nächste Note
+mm	unten	1:3	?	ואת עשו	ואת עשו ב ואתן שנאתי ואשים		ואת עשו ב | ואתן = Jos 24,4 | שנאתי ואשים = Mal 1,3	sicher	Bezugswort (Mal 1,3, Wörter 1,2) auf der vorigen Seite
+mm	unten	2:2	1,2	אם לא	אם לא ח ראש פסוק אם לא אל בית אבי אם לא ימצא אם לא תשמר אם לא את דמי אם תשמעו אם לא ישוב אם לא שויתי אם לא תדעו וכל איוב דכותה ב מ ב ואם לא אפוא ואם לא ישמעו		אם לא ח ראש פסוק | אם לא אל בית אבי = Gen 24,38 | אם לא ימצא = Ex 22,7 | אם לא תשמר = Dtn 28,58 | אם לא את דמי = 2 Kön 9,26 | אם תשמעו = Mal 2,2 | אם לא ישוב = Ps 7,13 | אם לא שויתי = Ps 131,2 | אם לא תדעו = Hld 1,8 | וכל איוב דכותה ב מ ב | ואם לא אפוא = Hi 24,25 | ואם לא ישמעו = Hi 36,12	sicher	אם תשמעו: לא ausgelassen (so geschrieben, etwa תשמיעו); Hld 1,8 im Text תדעי; אפוא undeutlich (etwa אטוא)

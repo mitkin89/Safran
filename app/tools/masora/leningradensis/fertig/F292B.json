@@ -1,0 +1,922 @@
+{
+ "mp": [
+  {
+   "stelle": "30:23",
+   "woerter": [
+    5
+   ],
+   "note": "ל כת כן",
+   "de": "Einmalig, so geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "30:24",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "30:24",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "30:25",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:2",
+   "woerter": [
+    9
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Judg 4:7",
+    "Ezek 31:2",
+    "Ezek 32:31"
+   ],
+   "bemerkung": "Ez 32,31 ist nach der Lesung (Qere) gezählt."
+  },
+  {
+   "stelle": "31:2",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 9:5",
+    "Ezek 31:2",
+    "Ezek 31:18"
+   ]
+  },
+  {
+   "stelle": "31:2",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 9:26",
+    "Ezek 31:2"
+   ]
+  },
+  {
+   "stelle": "31:4",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:4",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Auf gleicher Höhe steht in der nächsten Spalte ein Kringel vor ההרים (31,12), zu dem keine eigene Note steht."
+  },
+  {
+   "stelle": "31:4",
+   "woerter": [
+    6
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "31:4",
+   "woerter": [
+    12
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 43:8",
+    "1Sam 16:11",
+    "1Sam 16:19",
+    "2Kgs 4:22",
+    "Ezek 17:7",
+    "Ezek 31:4"
+   ]
+  },
+  {
+   "stelle": "31:5",
+   "woerter": [
+    3
+   ],
+   "note": "ל וכת א",
+   "de": "Einmalig, und mit א geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "31:5",
+   "woerter": [
+    4
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Defektiv steht das Wort neunmal, achtmal davon in Ex 25–38; in den Propheten ist Ez 31,5 die einzige Stelle."
+  },
+  {
+   "stelle": "31:5",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:5",
+   "woerter": [
+    11
+   ],
+   "note": "פארתיו ק",
+   "de": "Zu lesen (Qere): „פארתיו“.",
+   "belege": []
+  },
+  {
+   "stelle": "31:6",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:6",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:6",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: יֵשְׁבוּ steht etwa 20-mal; ישבו כל nur hier. Was gezählt ist, bleibt offen."
+  },
+  {
+   "stelle": "31:7",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:7",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist גָּדְלוֹ mit und ohne Vorsilbe: Dtn 5,21; 11,2; Ez 31,7."
+  },
+  {
+   "stelle": "31:8",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:8",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Ein Leser bezog die Note auf וערמנים, das ebenfalls nur hier steht; der Kringel steht über כפארתיו."
+  },
+  {
+   "stelle": "31:8",
+   "woerter": [
+    20
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 31:8",
+    "Ps 144:4"
+   ]
+  },
+  {
+   "stelle": "31:9",
+   "woerter": [
+    1
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "2Sam 14:25",
+    "Ezek 31:9",
+    "Song 1:16",
+    "Eccl 3:11",
+    "Eccl 5:17"
+   ]
+  },
+  {
+   "stelle": "31:9",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:10",
+   "woerter": [
+    6
+   ],
+   "note": "ג בטע",
+   "de": "Dreimal mit diesem Akzent.",
+   "belege": [
+    "Deut 1:36",
+    "Jer 25:8",
+    "Ezek 31:10"
+   ]
+  },
+  {
+   "stelle": "31:10",
+   "woerter": [
+    14
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Ezek 3:25",
+    "Ezek 4:8",
+    "Ezek 31:10"
+   ]
+  },
+  {
+   "stelle": "31:10",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 31:10",
+    "Dan 11:12"
+   ]
+  },
+  {
+   "stelle": "31:11",
+   "woerter": [
+    5
+   ],
+   "note": "כג",
+   "de": "23-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl 23 ist deutlich, passt aber nicht: Als Infinitiv steht עשו viermal (Jer 4,18; 7,5; 22,4; Ez 31,11), mit der Schreibung עשה zwölfmal."
+  },
+  {
+   "stelle": "31:12",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 31:12",
+    "Ezek 31:12"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "31:12",
+   "woerter": [
+    12
+   ],
+   "note": "[…]",
+   "de": "[ … ]",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Note ist verkleckst und nicht mehr lesbar; ותשברנה steht nur hier, zu erwarten wäre also ל."
+  },
+  {
+   "stelle": "31:12",
+   "woerter": [
+    22
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 31:12",
+    "Ezek 31:12"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "31:13",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:14",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:14",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:14",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:14",
+   "woerter": [
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:14",
+   "woerter": [
+    25
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Lev 10:14",
+    "Ezek 31:14",
+    "Ezek 32:23",
+    "Ezek 32:29",
+    "Ezek 35:12",
+    "Eccl 12:11"
+   ]
+  },
+  {
+   "stelle": "31:15",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:15",
+   "woerter": [
+    7
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Gen 37:35",
+    "Gen 42:38",
+    "Gen 44:29",
+    "Gen 44:31",
+    "Num 16:30",
+    "Num 16:33",
+    "Ezek 31:15",
+    "Ezek 31:16",
+    "Ezek 31:17",
+    "Ps 9:18"
+   ],
+   "bemerkung": "Gezählt sind die Schreibungen שאולה und שאלה; zu zehn kommt man mit לשאולה Ps 9,18."
+  },
+  {
+   "stelle": "31:15",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "So punktiert, כִּסֵּתִי, nur hier; Ps 143,9 hat כִסִּתִי."
+  },
+  {
+   "stelle": "31:15",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:15",
+   "woerter": [
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:16",
+   "woerter": [
+    7
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Gen 37:35",
+    "Gen 42:38",
+    "Gen 44:29",
+    "Gen 44:31",
+    "Num 16:30",
+    "Num 16:33",
+    "Ezek 31:15",
+    "Ezek 31:16",
+    "Ezek 31:17",
+    "Ps 9:18"
+   ],
+   "bemerkung": "Gezählt sind die Schreibungen שאולה und שאלה; zu zehn kommt man mit לשאולה Ps 9,18."
+  },
+  {
+   "stelle": "31:16",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Judg 21:6",
+    "Ezek 31:16"
+   ]
+  },
+  {
+   "stelle": "31:16",
+   "woerter": [
+    18
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "31:17",
+   "woerter": [
+    5
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Gen 37:35",
+    "Gen 42:38",
+    "Gen 44:29",
+    "Gen 44:31",
+    "Num 16:30",
+    "Num 16:33",
+    "Ezek 31:15",
+    "Ezek 31:16",
+    "Ezek 31:17",
+    "Ps 9:18"
+   ],
+   "bemerkung": "Gezählt sind die Schreibungen שאולה und שאלה; zu zehn kommt man mit לשאולה Ps 9,18."
+  },
+  {
+   "stelle": "31:18",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 9:5",
+    "Ezek 31:2",
+    "Ezek 31:18"
+   ]
+  },
+  {
+   "stelle": "31:18",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 9:8",
+    "Ezek 31:18"
+   ]
+  },
+  {
+   "stelle": "31:18",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:18",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 31:18",
+    "Ezek 32:28",
+    "Ezek 32:32"
+   ]
+  },
+  {
+   "stelle": "31:18",
+   "woerter": [
+    25
+   ],
+   "note": "ד כת ה",
+   "de": "Viermal mit ה geschrieben.",
+   "belege": [
+    "Ezek 31:18",
+    "Ezek 32:31",
+    "Ezek 32:32",
+    "Ezek 39:11"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "30:22",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite. Gemeint ist der Akzent Gerschajim; das לכן in 31,10 trägt einen anderen. Geschrieben ist חשבתי für השבתי (12,23) und אלי wohl für אלתי (17,19).",
+   "teile": [
+    [
+     "לכן יא בטע בסיפ",
+     [],
+     "Elfmal mit diesem Akzent in diesem Buch."
+    ],
+    [
+     "המנכם",
+     [
+      "Ezek 5:7"
+     ]
+    ],
+    [
+     "חשבתי",
+     [
+      "Ezek 12:23"
+     ]
+    ],
+    [
+     "תמשך",
+     [
+      "Ezek 12:28"
+     ]
+    ],
+    [
+     "כסתותיכנה",
+     [
+      "Ezek 13:20"
+     ]
+    ],
+    [
+     "ושובו",
+     [
+      "Ezek 14:6"
+     ]
+    ],
+    [
+     "אלי",
+     [
+      "Ezek 17:19"
+     ]
+    ],
+    [
+     "גדפו",
+     [
+      "Ezek 20:27"
+     ]
+    ],
+    [
+     "הבדרך",
+     [
+      "Ezek 20:30"
+     ]
+    ],
+    [
+     "סיר",
+     [
+      "Ezek 24:6"
+     ]
+    ],
+    [
+     "פרעה",
+     [
+      "Ezek 30:22"
+     ]
+    ],
+    [
+     "למענכם",
+     [
+      "Ezek 36:22"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "30:23",
+   "woerter": [
+    5
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Note unterscheidet die Schreibungen וזריתים (29,12) und וזריתם (30,23). Die Wörter של und זרותים sind nicht sicher zu deuten.",
+   "teile": [
+    [
+     "וזריתים דמחרבות מל",
+     [
+      "Ezek 29:12"
+     ],
+     "Das וזריתים beim Wort „מחרבות“ ist plene geschrieben."
+    ],
+    [
+     "של",
+     [],
+     "[ … ]",
+     "partial"
+    ],
+    [
+     "דזרעותיו זריתם כתב",
+     [
+      "Ezek 30:23"
+     ],
+     "Bei „זרעותיו“ ist זריתם geschrieben."
+    ],
+    [
+     "ושאר זרותים",
+     [],
+     "Und die übrigen: [ … ]",
+     "partial"
+    ]
+   ]
+  },
+  {
+   "stelle": "30:24",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "וחזקתי ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "וחזקתי את לב פרעה ורדף אח",
+     [
+      "Exod 14:4"
+     ]
+    ],
+    [
+     "את זרעות",
+     [
+      "Ezek 30:24"
+     ]
+    ],
+    [
+     "וחד והחזקתי את",
+     [
+      "Ezek 30:25"
+     ],
+     "Und einmal „והחזקתי את“."
+    ]
+   ]
+  },
+  {
+   "stelle": "31:2",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "בגדלך ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "אשר פדית",
+     [
+      "Deut 9:26"
+     ]
+    ],
+    [
+     "אל מי דמית בגדלך",
+     [
+      "Ezek 31:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "31:4",
+   "woerter": [
+    12
+   ],
+   "bemerkung": "Geschrieben ist וקחם; der Bibeltext hat 1 Sam 16,11 וקחנו.",
+   "teile": [
+    [
+     "שלחה ו",
+     [],
+     "Sechsmal."
+    ],
+    [
+     "ויאמר יהודה אל ישראל",
+     [
+      "Gen 43:8"
+     ]
+    ],
+    [
+     "ויאמר שלחה אלי",
+     [
+      "1Sam 16:19"
+     ]
+    ],
+    [
+     "שלחה נא לי",
+     [
+      "2Kgs 4:22"
+     ]
+    ],
+    [
+     "שלחה וקחם",
+     [
+      "1Sam 16:11"
+     ]
+    ],
+    [
+     "ודליותיו",
+     [
+      "Ezek 17:7"
+     ]
+    ],
+    [
+     "ואת תעלתיה",
+     [
+      "Ezek 31:4"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "31:18",
+   "woerter": [
+    16,
+    17
+   ],
+   "bemerkung": "Die Wörter ותשכב והשכב sind in der Handschrift falsch getrennt: ותשכבוה שכב.",
+   "teile": [
+    [
+     "בתוך ערלים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "תשכב",
+     [
+      "Ezek 31:18"
+     ]
+    ],
+    [
+     "תשבר ותשכב",
+     [
+      "Ezek 32:28"
+     ]
+    ],
+    [
+     "והשכב בתוך",
+     [
+      "Ezek 32:32"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "31:18",
+   "woerter": [
+    25
+   ],
+   "bemerkung": "Einige Buchstaben sind undeutlich oder verschrieben (יראה, חתיתי); die Stellen stehen fest.",
+   "teile": [
+    [
+     "המונה ד כת כן",
+     [],
+     "Viermal so geschrieben."
+    ],
+    [
+     "אל מי דמית בתרי",
+     [
+      "Ezek 31:18"
+     ],
+     "„אל מי דמית“, das zweite."
+    ],
+    [
+     "אותם יראה",
+     [
+      "Ezek 32:31"
+     ]
+    ],
+    [
+     "את חתיתי",
+     [
+      "Ezek 32:32"
+     ]
+    ],
+    [
+     "וחסמת היא",
+     [
+      "Ezek 39:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:25",
+   "woerter": [
+    1,
+    2
+   ],
+   "bemerkung": "Das Wort steht auf der nächsten Seite. Die Note schließt in der Handschrift an die zu בתוך ערלים (31,18) an.",
+   "teile": [
+    [
+     "וב בתוך חללים",
+     [],
+     "Und zweimal „בתוך חללים“."
+    ],
+    [
+     "בתוך חללים נתנו שנים בפסוקה",
+     [
+      "Ezek 32:25",
+      "Ezek 32:25"
+     ],
+     "Zweimal in diesem Vers."
+    ]
+   ]
+  }
+ ]
+}

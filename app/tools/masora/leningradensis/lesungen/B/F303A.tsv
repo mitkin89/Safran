@@ -1,0 +1,41 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	47:12	11,12	לא יבול	ב		Ez 47,12; Ps 1,3	sicher	Kringel über יבול
+mp	1	47:12	15	יתם	ל			sicher	
+mp	1	47:12	17	לחדשיו	ל			sicher	לל nebeneinander, zwei Kringel
+mp	1	47:12	18	יבכר	ל			sicher	zweites ל; suche.py noch Lev 27,26 (יְבֻכַּר)
+mp	1	47:12	25	והיו	והיה ק			sicher	
+mp	1	47:12	30	לתרופה	ל			sicher	
+mp	1	47:13	5	גה	ל כת ה	einmalig, geschrieben mit ה		unsicher	letzter Buchstabe sieht wie ח aus (Schreiber schreibt ה oft so)
+mp	1	47:13	11,12	לשני עשר	ו		Ex 24,4; Ex 28,21; Ex 39,14; Ri 19,29; Ez 47,13; 1Chr 27,15	sicher	mit לשנים עשר zusammen 6
+mp	1	47:14	3,4	איש כאחיו	ב		Lev 7,10; Ez 47,14	sicher	
+mp	1	47:14	9	לתתה	ב		Ex 22,16; Ez 47,14	sicher	
+mp	1	47:14	10	לאבתיכם	ב חס בסיפ		Ez 36,28; Ez 47,14	sicher	
+mp	1	47:15	4,5	לפאת צפונה	ג		Jos 15,5; Jos 18,12; Ez 47,15	sicher	
+mm	oben	47:15	4,5	לפאת צפונה	לפאת צפנה ג וגבול קדמה ים המלח ויהי להם הגבול וזה גבול		וגבול קדמה ים המלח = Jos 15,5 | ויהי להם הגבול = Jos 18,12 | וזה גבול = Ez 47,15	sicher	
+mp	1	47:15	10	חתלן	ב		Ez 47,15; Ez 48,1	sicher	
+mp	1	47:15	12	צדדה	ב		Num 34,8; Ez 47,15	sicher	
+mp	1	47:16	2	ברותה	ל			sicher	לל nebeneinander, zwei Kringel
+mp	1	47:16	3	סברים	ל			sicher	zweites ל
+mp	1	47:16	12	התיכון	ל מל			sicher	
+mp	1	47:17	9	וצפון	ב		Jos 13,27; Ez 47,17	sicher	
+mp	1	47:18	10,11	ארץ ישראל	ג בסיפ		Ez 27,17; Ez 40,2; Ez 47,18	sicher	Kringel am Rand vor ישראל
+mp	2	47:19	7	מריבות	ל ומל			sicher	
+mp	2	47:20	10,11	זאת פאת	ב		Jos 18,14; Ez 47,20	sicher	
+mp	2	47:22	2	תפלו	ו חס		Num 5,22; Jos 13,6; Ez 47,22; Jona 1,7; Ps 140,11; Est 3,7	sicher	defektive Schreibungen des Hifil von נפל nach der mm
+mm	oben	47:22	2	תפלו	תפלו ו חס בליש לצבות בטן ולנפל ירך רק הפלה לישראל ויפלו גורלות ויפל דיונה והיה תפולו אותה בנחלה באש יפלם במהמרת והפיל פור הוא הגורל	6mal defektiv in dieser Bedeutung	לצבות בטן ולנפל ירך = Num 5,22 | רק הפלה לישראל = Jos 13,6 | ויפלו גורלות ויפל דיונה = Jona 1,7 | והיה תפולו אותה בנחלה = Ez 47,22 | באש יפלם במהמרת = Ps 140,11 | והפיל פור הוא הגורל = Est 3,7	sicher	בליש = בלישנא
+mp	2	47:22	10	הולדו	ב		Lev 25,45; Ez 47,22	sicher	mit הולידו Lev 25,45; unter dem ב ein Strich (Patach)
+mm	oben	47:22	10	הולדו	הולדו ב חד חס וחד מל וגם מבני התושבים הגרים בתוככם		וגם מבני התושבים = Lev 25,45 | הגרים בתוככם = Ez 47,22	sicher	Koh 7,1 הולדו andere Form
+mp	2	47:22	15	כאזרח	ג		Jos 8,33; Ez 47,22; Ps 37,35	unsicher	suche.py 7, außerhalb der Tora 3; steht zwischen Sp. 2 und 3, dort Kringel über חמשה ועשרים 48,8 ohne eigene Note
+mp	2	47:23	4,5	גר הגר	ב			unsicher	Kringel zwischen גר und הגר (Pergament beschädigt); suche.py nur Ez 47,23
+mp	2	48:1	6,7	אל יד	ה		2Sam 18,4; Ez 48,1; Ps 123,2	sicher	nach der mm ohne Ester; Ez 48,1 und Ps 123,2 je zweimal
+mm	unten	48:1	6,7	אל יד	אל יד ה ואלה שמות השבטים שנים בו הנה כעיני עבדים שנים בו ויעמד המלך אל יד השער וכל מגלה דכות ב מ א על יד ונתון הלבוש	… und ganz Ester ebenso, ausgenommen eines (על יד)	ואלה שמות השבטים = Ez 48,1 | הנה כעיני עבדים = Ps 123,2 | ויעמד המלך אל יד השער = 2 Sam 18,4 | ונתון הלבוש = Est 6,9	sicher	
+mp	3	48:4	5	קדמה	ג חס		Ez 48,4; Ez 48,5; Ez 48,27	sicher	
+mp	3	48:6	6,7	ועד פאת	ב		Ez 48,3; Ez 48,6	sicher	
+mp	3	48:8	17	וארך	ג		Ez 45,6; Ez 45,7; Ez 48,8	sicher	
+mp	3	48:8	18	כאחד	יב		Gen 3,22; Gen 49,16; Ri 16,7; Ri 16,11; Ri 17,11; 1Sam 17,36; 2Sam 2,18; 2Sam 9,11; 2Sam 13,13; Ez 48,8; Ob 1,11; 2Chr 18,12	sicher	
+mm	unten	48:8	18	כאחד	כאחד יב הן האדם היה דן ידין עמו וחליתי והייתי כאחד ותניד ויואל הפלשתי ועשהאל קל ברגליו מבני המלך הנבלים החלקים גם אתה והמלאך אשר הלך דדברי ימים וחד וכאחד השרים תפלו		הן האדם היה = Gen 3,22 | דן ידין עמו = Gen 49,16 | וחליתי והייתי כאחד ותניד = Ri 16,7; Ri 16,11 | ויואל = Ri 17,11 | הפלשתי = 1 Sam 17,36 | ועשהאל קל ברגליו = 2 Sam 2,18 | מבני המלך = 2 Sam 9,11 | הנבלים = 2 Sam 13,13 | החלקים = Ez 48,8 | גם אתה = Ob 1,11 | והמלאך אשר הלך דדברי ימים = 2 Chr 18,12 | וכאחד השרים תפלו = Ps 82,7	unsicher	Zeilenanfang (וחליתי) verwischt; ותניד (und seine zweite Stelle) nicht sicher
+mp	3	48:10	1	ולאלה	ג		Lev 11,24; Ez 9,5; Ez 48,10	sicher	
+mp	3	48:10	6	צפונה	נב			sicher	suche.py plene 37, dazu Schreibungen צפנה
+mp	3	48:10	18	ונגבה	כט			sicher	Zählung unklar, wohl נגבה in allen Formen
+mp	3	48:10	24,25	מקדש יהוה	ח			unsicher	Kringel zwischen den Wörtern; suche.py nur 3 (Num 19,20; Ez 48,10; 1Chr 22,19)
+mp	3	48:11	2	המקדש	ל			sicher	mit dieser Punktierung einmalig

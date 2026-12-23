@@ -5,9 +5,9 @@ window.LibraryMasora = (() => {
     const panel=$('#masoraPanel'),body=$('#masoraBody'),D=window.MasoraData;
     const t=(...args)=>window.I18N.t(...args),safe=s=>esc(String(s??''));
     const kinds={mp:'Masora parva',mm:'Masora magna',mf:'Masora finalis',gl:'Glosse',cm:'Kommentar',sn:'Schreibernotiz',ge:'Glossareintrag',tg:'Targum',uncategorized:'Ohne Zuordnung'};
-    let fontSize=16,index=null,indexPending=null,generation=0,limit=100,timer=null,contextKey='';
+    let fontSize=16,index=null,own=null,indexPending=null,generation=0,limit=100,timer=null,contextKey='';
     const T=window.MasoraTranslations,translationParts=new Map(),translationPending=new Map();let translationIndex=null,translationMap=null,translationIndexPending=null;
-    const datasets={},pending=new Map();let targets=[],follow=false,followTimer=null,lastFollow='';
+    const datasets={},pending=new Map(),ownLoaded=new Set();let targets=[],follow=false,followTimer=null,lastFollow='';
     try{follow=localStorage.getItem('masoraFollow')==='1';}catch{}
     try{fontSize=Number(localStorage.getItem('masoraFs'))||16;}catch{}
     fontSize=Math.max(12,Math.min(28,fontSize));
@@ -22,7 +22,7 @@ window.LibraryMasora = (() => {
       return index?Promise.resolve(index):indexPending||(indexPending=load('masora-index.js',()=>window.MASORA_INDEX).then(async d=>{
         if(d?.schema!==1)throw Error('Unsupported Masorah index');
         D.setWordLinks(await load('masora-word-links.js',()=>window.MASORA_WORD_LINKS));
-        const own=await load('masora-own.js',()=>window.MASORA_OWN);d=D.withOwn(d,own);datasets[own.manuscript.id]={id:own.manuscript.id,pages:own.pages};index=d;
+        own=await load('masora-own.js',()=>window.MASORA_OWN);d=D.withOwn(d,own);datasets[own.manuscript.id]={id:own.manuscript.id,pages:[]};index=d;
         $('#masoraMs').innerHTML='<option value="">'+safe(t('Alle Handschriften'))+'</option>'+d.manuscripts.map(m=>'<option value="'+safe(m.id)+'">'+safe(m.label)+'</option>').join('');
         return d;
       }).finally(()=>{indexPending=null;}));
@@ -34,6 +34,13 @@ window.LibraryMasora = (() => {
         pending.set(id,load(meta.file,()=>window.MASORA_DATA?.[id]).then(d=>{if(d?.id!==id)throw Error('Wrong manuscript');return datasets[id]=d;}).finally(()=>pending.delete(id)));
       }
       return pending.get(id);
+    }
+    // Die eigene Lesung liegt je Buch in einer Datei; geladen wird nur, was die Abfrage braucht.
+    function getOwn(ids){
+      return Promise.all(D.ownParts(index,own,ids).filter(p=>!ownLoaded.has(p)).map(p=>{
+        if(!pending.has('own '+p))pending.set('own '+p,load(own.parts[p],()=>window.MASORA_OWN_PARTS?.[p]).then(d=>{if(d?.book!==p)throw Error('Wrong own part');if(!ownLoaded.has(p)){ownLoaded.add(p);datasets[own.manuscript.id].pages.push(...d.pages);}}).finally(()=>pending.delete('own '+p)));
+        return pending.get('own '+p);
+      }));
     }
     async function getTranslations(hits){
       if(!translationIndex)await (translationIndexPending||(translationIndexPending=load('masora-translations/index.js',()=>window.MASORA_TRANSLATION_INDEX).then(data=>{translationMap=T.index(data);translationIndex=data;}).finally(()=>{translationIndexPending=null;})));
@@ -97,7 +104,7 @@ window.LibraryMasora = (() => {
       try{
         await getIndex();if(token!==generation||panel.hidden)return;
         const ids=D.pageIds(index,ctx,options.scope),ms=D.manuscripts(index,ids).filter(id=>!options.manuscript||id===options.manuscript);
-        await Promise.all(ms.map(getManuscript));if(token!==generation||panel.hidden)return;
+        await Promise.all(ms.map(id=>id===own.manuscript.id?getOwn(ids):getManuscript(id)));if(token!==generation||panel.hidden)return;
         const hits=D.query(index,datasets,ctx,options),verseMode=options.scope==='verse'&&!!ctx.verse;
         const split=verseMode?D.forVerse(hits,ctx):{primary:hits,related:[]};
         // Die eigenen Noten (Leningradensis) dürfen die übrigen Handschriften im Kapitel nicht hinter „Weitere anzeigen“ verdrängen.
@@ -120,7 +127,7 @@ window.LibraryMasora = (() => {
         body.innerHTML='<p id="masoraWordStatus" role="status"></p>'+(translationError?'<p class="muted">'+safe(t('Arbeitsübersetzungen konnten nicht geladen werden. Die Originalnotizen bleiben verfügbar.'))+'</p>':'')+intro+navigation+rows+empty+(split.primary.length>cap?'<button type="button" id="masoraMore">'+safe(t('Weitere anzeigen'))+'</button>':'')+
           '<footer class="masora-credit"><p>'+safe(t('Offline-Bestand: {} Handschriften · {} Seiten · {} Masora-Einträge',index.counts.manuscripts,index.counts.pages,index.counts.transcribedMasoraContexts))+'</p>'+
           (!index.complete?'<p>'+safe(t('Teilimport: Weitere veröffentlichte Seiten werden noch geladen.'))+'</p>':'')+
-          '<p>Corpus Masoreticum / BIMA · <a href="'+safe(index.source.licenseUrl)+'" class="masora-external">'+safe(index.source.license)+'</a> · '+safe(t('Import'))+' '+safe(index.source.retrieved)+'</p><p>'+safe(t('Codex Leningradensis: eigene, KI-gestützte Lesung nach Fotos, bisher Jesaja und Jeremia; nicht fachlich geprüft.'))+'</p></footer>';
+          '<p>Corpus Masoreticum / BIMA · <a href="'+safe(index.source.licenseUrl)+'" class="masora-external">'+safe(index.source.license)+'</a> · '+safe(t('Import'))+' '+safe(index.source.retrieved)+'</p><p>'+safe(t('Codex Leningradensis: eigene, KI-gestützte Lesung nach Fotos, bisher Josua und Jesaja bis Maleachi; nicht fachlich geprüft.'))+'</p></footer>';
         body.dataset.resultKey=key;body.dataset.listKey=listKey;syncControls();markCurrent(ctx);
       }catch(e){
         if(token!==generation||panel.hidden)return;
@@ -190,7 +197,7 @@ window.LibraryMasora = (() => {
         }catch{const status=$('#masoraWordStatus');if(status)status.textContent=t('Die Stelle konnte nicht geöffnet werden.');}
         return;
       }
-      const link=e.target.closest('.masora-external');if(link){e.preventDefault();if(/^https:\/\/(bima2\.corpusmasoreticum\.de|manuscripts\.sefaria\.org|creativecommons\.org)\//.test(link.href))openExternal(link.href);return;}
+      const link=e.target.closest('.masora-external');if(link){e.preventDefault();if(/^https:\/\/(bima2\.corpusmasoreticum\.de|manuscripts\.sefaria\.org|archive\.org|creativecommons\.org)\//.test(link.href))openExternal(link.href);return;}
       if(e.target.closest('#masoraMore')){limit+=100;render();}
       if(e.target.closest('#masoraRetry'))render();
       if(e.target.closest('#masoraBrowse')){$('#masoraScope').value='all';filter();}

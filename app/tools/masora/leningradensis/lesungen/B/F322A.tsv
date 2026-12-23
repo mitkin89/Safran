@@ -1,0 +1,35 @@
+mp	1	8:3	5,6	אל ציון	ל			sicher	Kringel zwischen אל und ציון
+mp	1	8:3	10	ונקראה	ב		Sach 8,3; Est 2,14	sicher	
+mp	1	8:3	14,15	והר יהוה	ל			sicher	Kringel zwischen והר und יהוה
+mp	1	8:4	5	עד	יב חס	zwölfmal defektiv	Gen 8,22; Gen 19,12; 2 Sam 14,32; 1 Kön 12,5; Jer 2,9; Jer 13,27; Jer 33,13; Hos 12,1; Hos 12,10; Mi 1,15; Sach 8,4; Sach 8,20	sicher	
+mp	1	8:7	11	ומארץ	ו			unsicher	Lesung eindeutig ו; gefunden 7: Gen 24,7; Gen 47,15; 1 Sam 30,16; Jer 17,26; Jer 48,33; Jer 50,8; Sach 8,7
+mp	1	8:9	1,2	כה אמר	ה בטע בסיפ	fünfmal mit diesem Akzent im Buch (Zwölf)	Am 3,12; Sach 2,12; Sach 8,9; Sach 8,14; Sach 8,23	sicher	ה wie ח geschrieben; mm auf F322B unten zählt fünf (כה אמר ה בטע בסיפ)
+mp	1	8:9	5	תחזקנה	ה		Ri 7,11; 2 Sam 2,7; Ez 22,14; Sach 8,9; Sach 8,13	sicher	sieht eher wie ח aus; ה/ח gleich geschrieben, Zählung = 5
+mp	2	8:9	8,9	בימים האלה	ה			unsicher	Kringel vor האלה; Zahl zählt laut mm auch andere Formen: Sach 8,9; Sach 8,15; Est 1,5; Est 9,26; Est 9,28
+mp	2	8:9	17	יסד	ד		1 Kön 6,37; Hag 2,18; Sach 8,9; Esr 3,6	sicher	Esr 3,6 mit Qamets
+mp	2	8:9	22	להבנות	ב		Hag 1,2; Sach 8,9	sicher	
+mp	2	8:10	8	נהיה	ח		1 Kön 1,27; 1 Kön 12,24; Joel 2,2; Mi 2,4; Sach 8,10; Spr 13,19; Neh 6,8; 2 Chr 11,4	sicher	
+mp	2	8:10	9	ושכר	ב		1 Kön 5,20; Sach 8,10	sicher	
+mp	2	8:10	17	הצר	ג		Num 10,9; Sach 8,10; Est 7,4	sicher	siehe mm: zweimal mit Qamets
+mp	2	8:10	18	ואשלח	ל			sicher	
+mp	2	8:11	3	כימים	ד		Dtn 1,46; Dtn 10,10; Sach 8,11; Est 9,22	sicher	
+mp	2	8:12	3	השלום	ד		2 Kön 9,22; Jer 25,37; Jer 33,9; Sach 8,12	sicher	
+mp	2	8:12	11	והשמים	ב		1 Kön 18,45; Sach 8,12	sicher	
+mp	2	8:13	8,9	ובית ישראל	ב		Ez 3,7; Sach 8,13	sicher	
+mp	2	8:14	1,2	כי כה	ה			unsicher	ה/ח; in den Zwölf 6mal כי כה (ohne כי כה אמר עמוס Am 7,11 fünf: Am 5,3; Am 5,4; Hag 2,6; Sach 2,12; Sach 8,14)
+mp	2	8:14	8	להרע	ו		Gen 31,7; Lev 5,4; Jer 4,22; Jer 25,29; Sach 8,14; Ps 15,4	sicher	
+mp	2	8:14	10	בהקציף	ל			sicher	
+mp	3	8:17	8	ושבעת	ל			sicher	
+mp	3	8:18	1	ויהי	כ בטע ראש פסוק	zwanzigmal mit diesem Akzent (Tevir) am Versanfang		sicher	Zahl כ, nicht ב; Zählung ויהי mit Tevir am Versanfang = 20
+mp	3	8:19	17	ולשמחה	ג		Ri 16,23; Sach 8,19; Koh 2,2	sicher	
+mp	3	8:19	18	ולמעדים	ב חד חס וחד מל	zweimal, einmal defektiv und einmal plene	Gen 1,14; Sach 8,19	sicher	
+mp	3	8:20	5	עד	יב חס	zwölfmal defektiv	Gen 8,22; Gen 19,12; 2 Sam 14,32; 1 Kön 12,5; Jer 2,9; Jer 13,27; Jer 33,13; Hos 12,1; Hos 12,10; Mi 1,15; Sach 8,4; Sach 8,20	sicher	
+mp	3	8:21	3,4,5	אחת אל אחת	ב		Ex 36,13; Sach 8,21	sicher	beide Wörter mit Patach; Kringel auch am Zeilenende über ישבי
+mp	3	8:21	13	ולבקש	ד		1 Sam 25,29; Sach 8,21; Ps 104,21; Est 4,8	sicher	
+mm	oben	8:9	8,9	בימים האלה	בימים האלה ה תחזקנה ידיכם ובמלאות הימים האלה על כן קראו לימים האלה והימים האלה נזכרים כן שבתי זממתי		בימים האלה ה | תחזקנה ידיכם = Sach 8,9 | ובמלאות הימים האלה = Est 1,5 | על כן קראו לימים האלה = Est 9,26 | והימים האלה נזכרים = Est 9,28 | כן שבתי זממתי = Sach 8,15	sicher	zählt auch הימים האלה mit anderem Präfix
+mm	oben	7:14	1	ואסערם	אל תעצבו אנא חטא אללי לי כי הייתי ואסערם ואילו האחד וישם לדניאל בלטשאצר		אל תעצבו = Gen 45,5 | אנא חטא = Ex 32,31 | אללי לי כי הייתי = Mi 7,1 | ואסערם = Sach 7,14 | ואילו האחד = Koh 4,10 | וישם לדניאל בלטשאצר = Dan 1,7	sicher	durch Punkt abgetrennt, ohne Lemma und Zahl; Wörter mit Munach und Revia im selben Wort; Bezug ואסערם steht auf dem vorigen Blatt
+mm	oben	8:10	17	הצר	הצר ג ב קמצ וכי תבאו מלחמה וליוצא ולבא אין שלום כי אין הצר		הצר ג ב קמצ | וכי תבאו מלחמה = Num 10,9 | וליוצא ולבא אין שלום = Sach 8,10 | כי אין הצר = Est 7,4	sicher	
+mm	oben	8:3	10	ונקראה	ונקראה ב ירושלם כי אם חפץ		ונקראה ב | ירושלם = Sach 8,3 | כי אם חפץ = Est 2,14	sicher	
+mm	unten	8:21	13	ולבקש	ולבקש ד ויקם אדם לרדפך והלכו ישביו לבקש מאל אכלם ולבקש מלפניו		ולבקש ד | ויקם אדם לרדפך = 1 Sam 25,29 | והלכו ישביו = Sach 8,21 | לבקש מאל אכלם = Ps 104,21 | ולבקש מלפניו = Est 4,8	sicher	ישביו so geschrieben (Text ישבי)
+mm	unten	8:4	6	ישבו	ישבו כ וסימנהון לגר הושב בארצך בסכות נשיכם אחים נשיכם בסעפותיו קננו ציים רבים בארץ יי וקינים רבעים רבעים וישכון ישחו ישרים עדי עד כתוב לארץ		ישבו כ וסימנהון | לגר = Gen 47,4 | הושב = Gen 47,6 | בארצך = Ex 23,33 | בסכות = Lev 23,42 | נשיכם = Dtn 3,19 | אחים = Dtn 25,5 | נשיכם = Jos 1,14 | בסעפותיו קננו = Ez 31,6 | ציים = Jer 50,39 | רבים = Hos 3,4 | בארץ יי = Hos 9,3 | וקינים = Sach 8,4 | רבעים = 2 Kön 10,30 | רבעים = 2 Kön 15,12 | וישכון = Hi 15,28 | ישחו = Hi 38,40 | ישרים = Ps 140,14 | עדי עד = Ps 132,12 | כתוב = Neh 8,14 | לארץ = Klgl 2,10	sicher	erstes Stichwort לגר/לגור undeutlich; וקינים steht für זקנים; בסעפותיו etwas undeutlich; Zählung = 20
+mm	unten	8:11	3	כימים	כימים ה ותשבו בקדש ימים הראשנים הראשנים כימים אשר נחו		כימים ה | ותשבו בקדש = Dtn 1,46 | ימים הראשנים = Dtn 10,10 | הראשנים = Sach 8,11 | כימים אשר נחו = Est 9,22	unsicher	Zahl sieht wie ה/ח aus, mp ד und nur vier Stellen

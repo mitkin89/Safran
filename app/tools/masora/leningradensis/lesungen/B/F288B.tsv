@@ -1,0 +1,55 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mm	oben	23:16	?	למראה	למראה ב ולא למראה עיניו ותעגבה עליהם ותרי למראה נחמד למראה מזבח גדול למראה	למראֵה 2mal; dazu zwei למראֶה	ולא למראה עיניו = Jes 11,3 | ותעגבה עליהם = Ez 23,16 | נחמד למראה = Gen 2,9 | מזבח גדול למראה = Jos 22,10	sicher	Bezugswort auf dem vorigen Blatt (23:16)
+mp	1	23:22	3,4	כה אמר	יב בטע בסיפ	12mal mit diesem Akzent im Buch	Ez 11,7; Ez 11,16; Ez 11,17; Ez 12,23; Ez 20,5; Ez 21,29; Ez 23,22; Ez 24,21	sicher	Kringel vor אמר am Zeilenanfang (zwischen כה und אמר); nach suche.py nur 8mal אמר mit Zarqa in Ez, Zahl 12 aber deutlich
+mp	1	23:23	5	פקוד	ב מל		Jer 50,21; Ez 23,23	sicher	
+mp	1	23:23	6	ושוע	ב ומל		Jes 22,5; Ez 23,23	sicher	
+mm	oben	23:23	6	ושוע	ושוע ב ומל פקוד ושוע וקוע ושוע אל ההר		פקוד ושוע וקוע = Ez 23,23 | ושוע אל ההר = Jes 22,5	sicher	
+mp	1	23:23	18	וקרואים	ב מל		1Sam 9,22; Ez 23,23	sicher	zählt הקרואים mit
+mm	oben	23:23	18	וקרואים	וקרואים ב מל ויתן להם מקבות שלשים וקרואים		ויתן להם מקבות = 1 Sam 9,22 | שלשים וקרואים = Ez 23,23	sicher	geschrieben מקבות (Text 1Sam 9,22: מקום); Schreiberversehen
+mp	1	23:24	3	הצן	ל			unsicher	nur ein ל zwischen den Spalten auf dieser Höhe, Kringel aber über הצן (Sp. 1) und über העמקה 23:32,8 (Sp. 2); beide Wörter einmalig
+mp	1	23:25	9	יסירו	ב ומל		Jes 5,23; Ez 23,25	sicher	
+mm	oben	23:25	9	יסירו	יסירו ב וצדקת צדיקים ונתתי קנאתי		וצדקת צדיקים = Jes 5,23 | ונתתי קנאתי = Ez 23,25	sicher	
+mp	1	23:25	12	תפול	ח מל		Ez 23,25; Ez 29,5; Ez 38,20; Ez 39,4; Ez 39,5; Hi 31,22; Est 6,13	sicher	suche.py findet 7
+mp	1	23:25	18	תאכל	ט		Lev 6,9; Lev 6,16; Lev 6,19; Lev 6,23; Lev 11,47; Ez 23,25; Zef 1,18; Zef 3,8; Sach 9,4	sicher	
+mp	1	23:26	1	והפשיטוך	ל			sicher	
+mp	1	23:27	1	והשבתי	ס	Seder		sicher	großes ס mit Zierstrich (ז-ähnlich) darüber
+mp	1	23:27	10	עיניך	יא		Jes 49,18; Jes 60,4; Jer 3,2; Jer 4,30; Ez 23,27; Ez 23,40; Hld 1,15; Hld 4,1; Hld 6,5; Hld 7,5; Rut 2,9	sicher	
+mp	1	23:28	10	שנאת	ב		Ez 16,37; Ez 23,28	sicher	
+mp	2	23:29	2	אותך	יז מל בליש	17mal plene in weiblicher Bedeutung		sicher	
+mm	unten	23:29	2	אותך	אותך יז מל בליש נקבה אשתו לאלה ולשבעה נשרף אותך הנני נשפט הנוטע אותך כל מאהביך ומולדותיך ביום והפשיטו ורגמו עליהן השאטות אותך וזכרתי אני ועשיתי היעמד לבך והפיצותי בחמה בשנאה ושאר אותך חס בליש נקבה		אשתו = Gen 39,9 | לאלה ולשבעה = Num 5,21 | נשרף אותך = Ri 14,15 | הנני נשפט = Jer 2,35 | הנוטע אותך = Jer 11,17 | כל מאהביך = Jer 30,14 | ומולדותיך ביום = Ez 16,4 | והפשיטו = Ez 16,39 | ורגמו = Ez 16,40 | עליהן = ? | השאטות אותך = Ez 16,57 | וזכרתי אני = Ez 16,60 | ועשיתי = Ez 16,59 | היעמד לבך = Ez 22,14 | והפיצותי = Ez 22,15 | בחמה = Ez 23,25 | בשנאה = Ez 23,29	sicher	עליהן unklar: ורגמו עליהן steht 23,47 (ohne אותך), gemeint wohl 16,40; Ez 16,4 bei Westminster defektiv
+mp	2	23:29	7	ועזבוך	ל			sicher	
+mp	2	23:30	1	עשה	ב			sicher	Kringel nach עשה am Zeilenende; עָשֹׂה nach suche.py 8mal
+mp	2	23:30	4	בזנותך	ל			sicher	
+mp	2	23:30	9	נטמאת	ב		Num 5,20; Ez 23,30	sicher	
+mp	2	23:31	5	כוסה	ל			sicher	
+mp	2	23:32	11	לצחק	ל			sicher	
+mp	2	23:32	13	מרבה	ל			sicher	
+mp	2	23:33	3	תמלאי	ל			sicher	
+mp	2	23:34	1	ושתית	ג		Ez 23,34; Rut 2,9	sicher	suche.py findet 2
+mp	2	23:34	3	ומצית	ל			sicher	
+mp	2	23:34	6	תגרמי	ל			sicher	
+mp	2	23:34	8	תנתקי	ל			sicher	
+mp	2	23:35	12	גוך	ל			sicher	
+mp	2	23:35	18	תזנותיך	ל			sicher	תזנותָיך mit Qamets auch Ez 16,25
+mp	2	23:36	6	התשפוט	ב מל		Ez 20,4; Ez 23,36	sicher	
+mp	2	23:36	11	והגד	יד			unsicher	Zahl klar; Kringel über והגד (Zeile gleich hoch); mögliche Zählung הַגֵּד/וְהַגֵּד (10) mit weiteren Formen
+mp	2	23:36	14	תועבותיהן	ל			sicher	
+mp	2	23:37	10	בניהן	ג		Gen 31,43; Ez 16,45; Ez 23,37	sicher	zählt לבניהן und ובניהן mit; über בידיהן (23:37,4) auch ein Kringel, daneben am Rand nur ein ausradierter Rest
+mp	3	23:38	5	טמאו	ג		Gen 34,27; Ez 23,38; Ps 79,1	sicher	
+mm	unten	23:38	5	טמאו	טמאו ג אשר טמאו אחותם טמאו את מקדשי את היכל קדשך		אשר טמאו אחותם = Gen 34,27 | טמאו את מקדשי = Ez 23,38 | את היכל קדשך = Ps 79,1	sicher	
+mp	3	23:39	1	ובשחטם	ל			sicher	
+mp	3	23:39	11,12	והנה כה	ל			sicher	
+mp	3	23:40	1	ואף	ט רא פסו	9mal am Versanfang	Lev 26,44; Ez 23,40; Hab 2,5; Ps 78,31; Hi 19,4; Hi 36,16; Esra 5,10; Esra 5,14; Esra 6,5	sicher	
+mp	3	23:40	9	שלוח	ד		1Kön 14,6; Jer 49,14; Ez 3,5; Ez 23,40	sicher	kleines ד mit kurzem Dach (ז-ähnlich), gleiche Form wie ד auf F289B
+mp	3	23:40	14	רחצת	ל			sicher	
+mp	3	23:40	15	כחלת	ל			sicher	
+mp	3	23:41	4	כבודה	ג ומל		Ri 18,21; Ez 23,41; Ps 45,14	sicher	Ri 18,21 הכבודה mitgezählt
+mp	3	23:41	8	וקטרתי	ב		Ez 16,18; Ez 23,41	sicher	
+mp	3	23:42	10	סובאים	סבאים ק	Qere סָבָאים		sicher	
+mp	3	23:43	2	לבלה	ל			unsicher	Kringel über לבלה und נאופים (23:43,3), am Rand nur ein ל für diese Spalte (das zweite gehört zu גוך 23:35)
+mp	3	23:43	4,6	עת יזנה	עתה ל יזנו ק	Qere עתה (ל) / יזנו		unsicher	erstes Wort undeutlich (עתה oder עתי); Text עתי זנה gegliedert geschrieben
+mp	3	23:43	8	תזנותה	ב חס			unsicher	über dem Wort nur ein ausgefüllter Punkt; die Form ist einmalig, zweite defektive Schreibung nicht gefunden
+mp	3	23:44	13	אשת	ל כת בנב			unsicher	Kringel über אשת; drei Zeilen ל / כת / בנב
+mp	3	23:45	1	ואנשים	י		Num 16,2; Ri 9,9; Ri 9,13; 1Sam 22,6; 1Kön 11,17; Jer 26,22; Ez 23,45; Koh 9,14; Neh 1,2; Neh 2,12	sicher	
+mp	3	23:45	7	נאפות	ג		Ez 16,38; Ez 23,45	sicher	zählt wohl 23:45 נאפת mit
+mp	3	23:45	15	בידיהן	ג		Ez 23,37; Ez 23,42; Ez 23,45	sicher	23,42 ידיהן mitgezählt

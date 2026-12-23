@@ -1,17 +1,17 @@
 # Schemot 9 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; W. H. C. Propp; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel erzählt die fünfte bis siebte Plage: Viehpest (V. 1–7), Geschwüre (V. 8–12) und Hagel (V. 13–35). Wie die Plagen insgesamt geordnet sind, wird zu Kap. 7 besprochen. Hier wendet sich vieles. Zum ersten Mal sterben Tiere, dann auch Menschen. Die Zauberer verschwinden aus der Geschichte. Einige Ägypter nehmen Gottes Wort ernst, und der Pharao sagt erstmals: „Ich habe gesündigt.“ Zugleich heißt es nun, dass Gott selbst sein Herz festmacht. Schwierig sind vor allem drei Punkte: was sich ändert, wenn Gott selbst das Herz des Pharao festmacht, woher nach dem Tod „allen Viehs“ wieder Vieh kommt und warum die Tora mitten im Gespräch von Flachs und Gerste spricht.
 
 **1–2 Mose geht wieder zum Pharao: Gott verlangt die Freilassung, „denn wenn du dich weigerst und sie noch festhältst …“.**
-Neu ist der Vorwurf des Festhaltens. Alter hört darin wachsende Ungeduld, Daʿat Mikra das Bild einer Hand, die Israel gepackt hat. Darauf antwortet in V. 3 Gottes Hand (Cassuto). Daʿat Mikra vermutet, dass der Pharao nach seinen gebrochenen Zusagen wieder an den „Gott der Hebräer“ erinnert werden muss, als hätte er nie von ihm gehört.
+Neu ist der Vorwurf des Festhaltens. Alter hört darin wachsende Ungeduld, Daʿat Mikra das Bild einer Hand, die Israel gepackt hat. Darauf antwortet in V. 3 Gottes Hand (Cassuto). Sarna achtet auf den Übergang: Eben war von den heiligen Tieren Ägyptens die Rede (8,22), nun sterben die Tiere. Das führt ihre Verehrung ins Absurde. Daʿat Mikra vermutet, dass der Pharao nach seinen gebrochenen Zusagen wieder an den „Gott der Hebräer“ erinnert werden muss, als hätte er nie von ihm gehört.
 
 **3 Die Hand des Ewigen kommt über das Vieh auf dem Feld, mit einer sehr schweren Pest.**
-In 8,15 sprachen die Zauberer noch von einem Finger Gottes, jetzt ist es die ganze Hand (Cassuto). Weder Mose noch Aaron geben ein Zeichen. Luzzatto erklärt das damit, dass hier Leben genommen wird: Bei der Viehpest wie beim Tod der Erstgeborenen handelt Gott allein. Daʿat Mikra hört hier die Zusage vom Dornbusch in Erfüllung gehen, dass Gott seine Hand gegen Ägypten ausstrecken werde (3,20).
-- *Was ist an der Verbform „hoja“ besonders?* So steht das Wort für „sein“ nur hier. Alter und Cassuto hören den vierbuchstabigen Namen anklingen, Propp hört wenigstens den Gleichklang. Nach Alter zeigt sich Gottes Sein damit als Macht, die eingreift. Daʿat Mikra und Propp erwägen auch die Bedeutung „herabfallen“.
-- *Gab es in Ägypten schon Kamele?* Alter und Propp halten die Erwähnung für einen Rückgriff aus späterer Zeit, denn zahme Kamele waren in Ägypten noch lange selten. Cassuto kennt den Streit um die Zähmung, sieht die Tiere aber für die Zeit Moses als gesichert an.
-- *Hatte die Pest eine natürliche Ursache?* Der Forscher Eichhorn (bei Luzzatto) führte sie auf das viele Ungeziefer zurück, das die Weiden verdorben habe; Israels Herden seien verschont geblieben, weil Hirten sich auf Heilmittel verstanden. Luzzatto lässt einen natürlichen Anteil gelten, doch bleibe ein Wunder dabei: Schon dass das Ungeziefer Goschen mied, war nicht natürlich, und vielleicht blieb Israels Vieh gerade deshalb gesund. Kitchen folgt der Forscherin G. Hort: Das Vieh habe sich auf der Weide mit Milzbrand angesteckt. Dazu passt, dass der Vers nur das Vieh „auf dem Feld“ nennt.
+In 8,15 sprachen die Zauberer noch von einem Finger Gottes, jetzt ist es die ganze Hand (Cassuto, Sarna). Im Akkadischen nannte man Krankheiten „Hand der Ischtar“ oder „Hand des Nergal“, nach der Gottheit, der man sie zuschrieb (Sarna). Weder Mose noch Aaron geben ein Zeichen. Luzzatto erklärt das damit, dass hier Leben genommen wird: Bei der Viehpest wie beim Tod der Erstgeborenen handelt Gott allein. Daʿat Mikra hört hier die Zusage vom Dornbusch in Erfüllung gehen, dass Gott seine Hand gegen Ägypten ausstrecken werde (3,20).
+- *Was ist an der Verbform „hoja“ besonders?* So steht das Wort für „sein“ nur hier. Alter und Cassuto hören den vierbuchstabigen Namen anklingen, ebenso ohne Zweifel Sarna, Propp hört wenigstens den Gleichklang. Nach Alter zeigt sich Gottes Sein damit als Macht, die eingreift. Daʿat Mikra und Propp erwägen auch die Bedeutung „herabfallen“. Diese Ableitung nennt auch Sarna in einer Anmerkung und verweist auf die „verderbliche Pest“ in Ps 91,3, wo ein verwandtes Wort bei *dewer* steht.
+- *Gab es in Ägypten schon Kamele?* Alter und Propp halten die Erwähnung für einen Rückgriff aus späterer Zeit, denn zahme Kamele waren in Ägypten noch lange selten. Cassuto kennt den Streit um die Zähmung, sieht die Tiere aber für die Zeit Moses als gesichert an. Sarna gibt beiden Seiten etwas recht. Als verbreitetes Lasttier diente das Kamel erst ab dem 12. Jahrhundert v.; in ägyptischen Texten und Bildern erscheint es nicht vor der Perserzeit, und auch die Mari-Texte schweigen. Bekannt war es aber viel früher. Sarna nennt mesopotamische Wortlisten und einen sumerischen Text über Kamelmilch, eine Schnur aus Kamelhaar in Ägypten (um 2000 v.), eine kleine Bronzefigur aus Byblos (vor 2100 v.) und eine Liste aus Alalach mit Futter für ein Kamel (18. Jh. v.). Gezähmt wurde es nach Sarna zuerst in Südarabien, im 3. Jahrtausend v., und verbreitete sich nur langsam. Lange blieb es eine Seltenheit; ein Reicher mochte sich einige als Zeichen seines Ranges halten. So könne man die Erwähnung hier und in der Genesis wörtlich nehmen.
+- *Hatte die Pest eine natürliche Ursache?* Der Forscher Eichhorn (bei Luzzatto) führte sie auf das viele Ungeziefer zurück, das die Weiden verdorben habe; Israels Herden seien verschont geblieben, weil Hirten sich auf Heilmittel verstanden. Luzzatto lässt einen natürlichen Anteil gelten, doch bleibe ein Wunder dabei: Schon dass das Ungeziefer Goschen mied, war nicht natürlich, und vielleicht blieb Israels Vieh gerade deshalb gesund. Kitchen folgt der Forscherin G. Hort: Das Vieh habe sich auf der Weide mit Milzbrand angesteckt. Auch Sarna hält Milzbrand für wahrscheinlich; den Boden hätten die Haufen verwesender Frösche verseucht. Dazu passt, dass der Vers nur das Vieh „auf dem Feld“ nennt.
 
 **4–5 Israels Vieh bleibt verschont, und Gott setzt die Frist auf morgen.**
 Im Hebräischen klingen *dewer*, „Pest“, und *dawar*, „Sache“, zusammen: Von Israels Besitz stirbt keine „Sache“, und Gott tut diese „Sache“ (Cassuto, Propp, Daʿat Mikra).
@@ -25,7 +25,7 @@ Im Hebräischen klingen *dewer*, „Pest“, und *dawar*, „Sache“, zusammen:
   - Alle Arten waren betroffen, nicht alle Tiere: So eine Möglichkeit bei Hoffmann.
 
 **7 Der Pharao lässt nachforschen und findet Israels Vieh unversehrt. Sein Herz bleibt schwer.**
-„Schwer“ ist die Pest und „schwer“ sein Herz; im Hebräischen ist es dasselbe Wort (Alter). Boten sendet er aus, das Volk aber will er nicht aussenden (Cassuto). Diesmal bittet er nicht um Fürsprache. Nach Daʿat Mikra war die Seuche so schnell vorüber, dass es nichts mehr zu beenden gab.
+„Schwer“ ist die Pest und „schwer“ sein Herz; im Hebräischen ist es dasselbe Wort (Alter). Boten sendet er aus, das Volk aber will er nicht aussenden (Cassuto). Dass er überhaupt nachforschen lässt, zeigt für Sarna, wie seine Selbstsicherheit schwindet. Diesmal bittet er nicht um Fürsprache. Nach Daʿat Mikra war die Seuche so schnell vorüber, dass es nichts mehr zu beenden gab.
 - *Warum überzeugt ihn der Befund nicht?* Daʿat Mikra vermutet, dass er sich eine Erklärung zurechtlegte: Das Ungeziefer habe die Weiden der Ägypter vergiftet, auf denen Israels Herden nicht grasten.
 
 **8 Ohne Warnung sollen Mose und Aaron Ruß aus einem Ofen nehmen, und Mose soll ihn vor den Augen des Pharao zum Himmel werfen.**
@@ -34,12 +34,13 @@ Im Hebräischen klingen *dewer*, „Pest“, und *dawar*, „Sache“, zusammen:
   - Die Krankheit ist hitzig, darum stammt auch ihr Stoff aus dem heißen Ofen: So Hoffmann, ähnlich Alter.
   - Asche gleicht der kranken Haut: Propp verweist auf ein akkadisches Wort, das sowohl Asche als auch ein schuppiges Hautleiden bezeichnet.
   - Der Stoff bewirkt nichts: Luzzatto betont, dass der Wurf nur ein Zeichen ist. Durch die Handlung des Propheten wird sichtbar, dass Gott das Wunder will.
+  - Der Sinn bleibt offen: So Sarna, für den Stoff wie für die Handlung. Klar sei nur, warum der Pharao zusehen soll: Er soll merken, dass dies nicht die übliche Krankheit ist.
 - *Warum nehmen beide den Ruß, wirft ihn aber nur Mose?* Cassuto stellt sich vor, dass sie ihn in ein Gefäß taten, weil man nicht mit schwarzen Händen vor den König tritt. Hoffmann folgt Philo: Was auf der Erde beginnt, bewirkt Aaron, was vom Himmel kommt, Mose. Luzzatto vermutet, dass Mose von nun an selbst handelt, weil die Plagen Leib, Leben und Nahrung bedrohen. Propp denkt an Aarons künftiges Priesteramt, zu dem es schlecht passen würde, eine verunreinigende Hautkrankheit auszulösen.
 
 **9–10 Der Ruß wird zu Staub über ganz Ägypten, und an Mensch und Tier brechen Geschwüre auf.**
-Das Wort *schechin* hängt mit Hitze zusammen (Alter, Hoffmann, Propp, Daʿat Mikra). Dass zwei Handvoll oder vier für ein ganzes Land reichen, versteht Luzzatto als bildhafte Übersteigerung, Daʿat Mikra als Vermehrung oder Vermischung mit dem Staub des Landes.
-- *Welche Krankheit ist gemeint?* Cassuto denkt an Pocken. Propp nennt die „Nilgeschwüre“ an den Beinen, hält aber auch etwas Ernsteres für möglich. Hoffmann vergleicht einen in Ägypten verbreiteten Ausschlag; das Wunder liege dann darin, dass er auf Moses Tat hin sofort ausbrach. Kitchen übernimmt Horts Vorschlag, einen durch Stechfliegen übertragenen, nicht tödlichen Hautmilzbrand. Alter hält die Frage für ungeklärt.
-- *Starben Menschen daran?* Nein, sagt Luzzatto mit Rosenmüller: Mose hätte es sonst erwähnt, und V. 15 setzt voraus, dass Gott die Menschen noch nicht mit der Pest getroffen hat.
+Das Wort *schechin* hängt mit Hitze zusammen (Alter, Hoffmann, Propp, Daʿat Mikra, Sarna). Dass zwei Handvoll oder vier für ein ganzes Land reichen, versteht Luzzatto als bildhafte Übersteigerung, Daʿat Mikra als Vermehrung oder Vermischung mit dem Staub des Landes.
+- *Welche Krankheit ist gemeint?* Cassuto denkt an Pocken. Propp nennt die „Nilgeschwüre“ an den Beinen, hält aber auch etwas Ernsteres für möglich. Hoffmann vergleicht einen in Ägypten verbreiteten Ausschlag; das Wunder liege dann darin, dass er auf Moses Tat hin sofort ausbrach. Kitchen übernimmt Horts Vorschlag, einen durch Stechfliegen übertragenen, nicht tödlichen Hautmilzbrand. Auch Sarna denkt an Milzbrand, falls die vorigen Plagen richtig gedeutet sind. Die Krankheit müsse in Ägypten verbreitet und gefürchtet gewesen sein, denn Dtn 28,27 droht eigens mit dem „*schechin* Ägyptens“. Alter hält die Frage für ungeklärt.
+- *Starben Menschen daran?* Nein, sagt Luzzatto mit Rosenmüller: Mose hätte es sonst erwähnt, und V. 15 setzt voraus, dass Gott die Menschen noch nicht mit der Pest getroffen hat. Sarna spricht nicht von Toten, sieht hier aber zum ersten Mal Menschenleben unmittelbar bedroht.
 
 **11 Die Zauberer können vor Mose nicht mehr stehen, denn auch sie sind krank.**
 Damit endet ihr Weg in der Tora. Erst ahmten sie die Zeichen nach, bei den Läusen gaben sie auf, danach schwiegen sie. Jetzt können sie sich nicht einmal selbst schützen (Cassuto, Daʿat Mikra). „Vor jemandem stehen“ kann auch „ihm dienen“ und „ihm standhalten“ heißen, was die Szene verschärft (Alter, Propp).
@@ -59,22 +60,22 @@ Die Zauberer konnten nicht stehen, Mose stellt sich aufrecht vor den König (Cas
 **14 „Diesmal sende ich alle meine Plagen in dein Herz“, damit du erkennst, dass keiner auf der ganzen Erde ist wie ich.**
 Weil der Pharao das Volk nicht „sendet“, „sendet“ Gott seine Plagen (Alter, Cassuto). Damit ist auch die Frage aus 5,2 beantwortet, wer denn der Ewige sei (Cassuto). Jede der drei Plagenreihen beginnt mit einer solchen Lehre. Hoffmann erklärt das mit Abarbanel: Die erste zeigt, dass es den Ewigen gibt (7,17), die zweite, dass er die Welt lenkt und zwischen Menschen unterscheidet (8,18), die dritte, dass seine Macht ohnegleichen ist. Darin sieht Hoffmann auch ein Zeichen, dass die Erzählung aus einem Guss ist.
 - *Was heißt „alle meine Plagen“?*
-  - Die ganze letzte Reihe, die mit dem Hagel beginnt und mit dem Tod der Erstgeborenen endet: So Cassuto.
-  - Der Hagel selbst: So Hoffmann und Luzzatto. In einem Land fast ohne Regen musste ein solches Unwetter mit Donner und Blitz besonders erschrecken (Hoffmann). Luzzatto denkt an die Folgen: Vernichtete Ernten bringen Hunger, und der wiegt alle anderen Plagen auf.
+  - Die ganze letzte Reihe, die mit dem Hagel beginnt und mit dem Tod der Erstgeborenen endet: So Cassuto, als eine Möglichkeit auch Sarna.
+  - Der Hagel selbst: So Hoffmann und Luzzatto. In einem Land fast ohne Regen musste ein solches Unwetter mit Donner und Blitz besonders erschrecken (Hoffmann). Luzzatto denkt an die Folgen: Vernichtete Ernten bringen Hunger, und der wiegt alle anderen Plagen auf. Dass die Wendung die umfassenden Folgen meint, ist auch Sarnas zweite Möglichkeit.
   - Eine Drohung in menschlicher Redeweise: So Daʿat Mikra. Wie ein Kämpfer sagt Gott, er habe bisher nur einen Teil seiner Waffen gebraucht. Als weitere Möglichkeiten nennt es den Tod der Erstgeborenen und den Hagel.
 - *Was meinte Raschi?* In gängigen Ausgaben liest man bei ihm, die Plage der „Erstgeborenen“ (*bechorot*) wiege alle anderen auf, was hier kaum passt. Luzzatto hält die Lesart eines alten Drucks aus Lissabon und vieler Handschriften für richtig: Raschi schrieb *bazzoret*, „Hungersnot“.
 - *Warum „in dein Herz“?* So erklärt es Luzzattos Schüler M. Ehrenreich: Dem König fehlt auch im Hunger kein Brot. Ihn trifft die Not nur im Herzen, wenn er sein Volk leiden sieht. Cassuto hört dagegen schon den Tod der Erstgeborenen anklingen.
 
 **15–16 Gott hätte den Pharao längst mit der Pest vernichten können. Er ließ ihn bestehen, um seine Macht zu zeigen und seinen Namen bekannt zu machen.**
-V. 15 nennt, was möglich gewesen wäre: Schon mit dem Vieh hätten auch die Menschen sterben können (Cassuto, Daʿat Mikra, Propp mit Raschi). Dass es viele Plagen gibt und nicht einen einzigen Schlag, ist also Absicht. Je mehr geschieht, desto mehr wird man davon erzählen (Daʿat Mikra).
+V. 15 nennt, was möglich gewesen wäre: Schon mit dem Vieh hätten auch die Menschen sterben können (Cassuto, Daʿat Mikra, Propp mit Raschi). Dass es viele Plagen gibt und nicht einen einzigen Schlag, ist also Absicht. Je mehr geschieht, desto mehr wird man davon erzählen (Daʿat Mikra). Dem König wird damit gesagt, dass er nicht aus eigenem Verdienst oder eigener Kraft noch lebt, sondern weil Gott Geduld übt (Sarna).
 - *Ägypten oder die ganze Erde?* Das hebräische Wort kann beides heißen. Alter und Propp verstehen hier die Erde. Für Alter weist sich der Gott Israels durch seine Taten in der Geschichte vor allen Menschen aus. Dass sich die Nachricht verbreitet, zeigen später Kanaaniter und Philister (Jos 2,10 bei Propp; 1 Sam 4,8 bei Daʿat Mikra).
 
 **17 „Noch immer bist du mistolel gegen mein Volk und lässt es nicht ziehen.“**
 - *Was bedeutet das seltene Wort?*
   - „Du erhebst dich“: So Daʿat Mikra, Cassuto und Propp. Für Cassuto passt die Strafe dazu: Wer sich hoch erhebt, den trifft es von oben.
   - Hochmut, der zu Willkür gegen Schwache wird: So Luzzatto.
-  - „Du trittst sie nieder“ oder machst sie zum Damm, über den man geht: So Raschi (bei Propp) und Hoffmann.
-  - „Du versperrst ihnen den Weg“: So Alter, der an den Wall eines Belagerungsheeres denkt.
+  - „Du trittst sie nieder“ oder machst sie zum Damm, über den man geht: So Raschi (bei Propp) und Hoffmann. Sarna führt dafür Raschbam, den Midrasch und wohl auch Onkelos an.
+  - „Du versperrst ihnen den Weg“: So Alter, der an den Wall eines Belagerungsheeres denkt. Auch Sarna erwägt „sich wie ein Wall entgegenstellen“, hält das nur hier belegte Wort aber für unsicher.
 
 **18 Morgen um diese Zeit fällt ein Hagel, wie ihn Ägypten seit seiner Gründung nicht erlebt hat.**
 Hagel ist dort selten (Cassuto, Hoffmann, Daʿat Mikra). Die Wendung klingt ägyptisch: Auch ägyptische Texte messen Großes daran, was es seit der Gründung des Landes gab (Cassuto mit einem Beispiel aus der Zeit Thutmosis’ III., ähnlich Propp). Luzzatto findet den Ausdruck „gegründet“ sachlich passend, weil erst Bauarbeiten das vom Nil überschwemmte Land bewohnbar machten; er vergleicht Venedig.
@@ -82,6 +83,7 @@ Hagel ist dort selten (Cassuto, Hoffmann, Daʿat Mikra). Die Wendung klingt ägy
 **19 Der Pharao soll sein Vieh und alles auf dem Feld in Sicherheit bringen lassen, denn was draußen bleibt, stirbt.**
 Zum ersten Mal droht Menschen der Tod, und darum bekommt der Pharao einen Tag Zeit, sie in Schutz zu bringen (Daʿat Mikra).
 - *Warum hilft Gott den Ägyptern, der Plage zu entgehen?* Luzzatto sammelt die Antworten:
+  - Aus Erbarmen: So der Midrasch, dem Sarna folgt. Selbst im Zorn schont Gott die Frevler und ihre Tiere.
   - Der Hagel galt der Ernte, nicht dem Leben. Darum zeigt Gott auch Sündern einen Weg (Ps 25,8). Luzzatto führt das unter dem Namen Mendelssohns an; der Gedanke steht schon bei Ramban. Luzzattos Schüler Josef Jare wendet ein, dass die Warnung in einem Tag gar nicht das ganze Land erreichen konnte. Nur die Höflinge haben sie gehört.
   - Mose gab den Rat von sich aus, um dem König freundlich zu erscheinen: So Abarbanel.
   - Es ist weder Rat noch Warnung: So Luzzatto selbst. Mose erklärt, warum der Hagel erst morgen kommt. Die Frist soll sichtbar machen, wer Gottes Wort ernst nimmt. Daran sollten sich Israel und auch die Ägypter später erinnern.
@@ -95,12 +97,12 @@ Befohlen war die Hand, ausgestreckt wird der Stab: Gemeint ist die Hand, die ihn
 
 **24–25 Feuer lodert mitten im Hagel. Er erschlägt Mensch und Vieh auf dem Feld, trifft alles Kraut und zerbricht die Bäume.**
 Dreimal steht in V. 25 „Feld“, jedes Mal mit „alles“. Cassuto hört darin drei wuchtige Schläge. In V. 13–35 kommt „Hagel“ vierzehnmal und „Feld“ siebenmal vor.
-- *Feuer im Eis?* Cassuto denkt an gezackte Blitze. Naftali Herz Wessely, dem Luzzatto zustimmt, versteht ein Feuer, das von selbst brannte, ohne an etwas zu haften. Propp hält es für am wahrscheinlichsten, dass die Hagelstücke selbst brannten, will das aber nicht entscheiden. Hagel und Feuer gehören auch sonst zu Gottes Waffen, etwa in Jes 30,30. An einen Vulkanausbruch denkt Propp nicht.
+- *Feuer im Eis?* Cassuto denkt an gezackte Blitze. Naftali Herz Wessely, dem Luzzatto zustimmt, versteht ein Feuer, das von selbst brannte, ohne an etwas zu haften. So erklärt auch Sarna das Verb, das sonst nur in Ez 1,4 vorkommt: ein Feuer, das sich selbst nährt. Geschildert werde ein langes, wildes Unwetter mit ununterbrochenen Blitzen. Propp hält es für am wahrscheinlichsten, dass die Hagelstücke selbst brannten, will das aber nicht entscheiden. Hagel und Feuer gehören auch sonst zu Gottes Waffen, etwa in Jes 30,30. An einen Vulkanausbruch denkt Propp nicht.
 - *Wieder „alles“?* Einiges bleibt für die Heuschrecken übrig (V. 32; 10,5). Cassuto versteht das Wort auch hier als Steigerung.
 
 **26 Nur in Goschen, wo Israel wohnt, fällt kein Hagel.**
 In V. 22–25 steht fünfmal „Land Ägypten“ und einmal „zur Erde“. An siebter Stelle folgt Goschen. Cassuto vergleicht diese Ruhe mit dem siebten Tag nach sechs Tagen Arbeit.
-- *Zum Hintergrund:* Frühlingsgewitter ziehen vom Mittelmeer nilaufwärts. Das Wadi Tumilat, in dem Kitchen Goschen sucht, liegt abseits davon (Kitchen nach Hort).
+- *Zum Hintergrund:* Frühlingsgewitter ziehen vom Mittelmeer nilaufwärts. Das Wadi Tumilat, in dem Kitchen Goschen sucht, liegt abseits davon (Kitchen nach Hort). Sarna lässt die Gewitter umgekehrt von Oberägypten nach Norden ziehen. Auch dann bliebe Goschen verschont, weil das enge Niltal sie festhielte.
 
 **27 Der Pharao lässt Mose und Aaron rufen: „Diesmal habe ich gesündigt. Der Ewige ist im Recht, ich und mein Volk sind im Unrecht.“**
 Seine Worte stammen aus der Sprache des Gerichts (Alter, Cassuto, Propp).
@@ -108,27 +110,30 @@ Seine Worte stammen aus der Sprache des Gerichts (Alter, Cassuto, Propp).
   - Er gibt nur diese eine Schuld zu und übergeht alle früheren: So Alter und Cassuto. Daʿat Mikra hört den Wunsch nach einer milden Strafe. Vielleicht meine er auch, dass er die Warnung vor dem Hagel nicht weitergab und so den Tod seiner Leute verschuldete.
   - „Endlich sehe ich es ein“: So Luzzatto, ähnlich wie Adam in Gen 2,23 „diesmal“ sagt.
   - Diese Warnung war schärfer als die früheren: Das hält Hoffmann für möglich.
+  - Er greift Gottes Wort auf: Sarna hört ein Echo von V. 14, wo Gott „diesmal“ alle seine Plagen ankündigt. Im Hebräischen stimmt allerdings nur das Wort *paʿam* überein, nicht die ganze Wendung.
 - *Ist das Volk mitschuldig?* Ja, sagt Luzzatto. Der Pharao hatte sich mit ihm beraten, und es stimmte der Unterdrückung zu. Dabei hätte es ihn hindern können: Selbst die schwachen Hebammen verweigerten den Befehl, ohne dass er sie strafte. Nach Daʿat Mikra kann hier auch ein Alleinherrscher sprechen, für den König und Volk eins sind.
 
 **28 Sie sollen beten, denn es sei genug; dann werde er das Volk ziehen lassen.**
-Er spricht vom „Donner Gottes“, nicht vom Donner des Ewigen. Cassuto und Daʿat Mikra schließen daraus, dass er eine höhere Macht anerkennt, aber noch nicht den Gott Israels. Hoffmann urteilt günstiger: Jetzt habe er verstanden, von wem die Plage kommt.
+Zum ersten Mal scheint das Zugeständnis des Pharao ohne Einschränkung zu sein (Sarna). Er spricht vom „Donner Gottes“, nicht vom Donner des Ewigen. Cassuto und Daʿat Mikra schließen daraus, dass er eine höhere Macht anerkennt, aber noch nicht den Gott Israels. Hoffmann urteilt günstiger: Jetzt habe er verstanden, von wem die Plage kommt.
 
 **29 Mose will außerhalb der Stadt seine Hände ausbreiten; dann hört das Unwetter auf, „damit du erkennst, dass dem Ewigen die Erde gehört“.**
-Nicht weil der Pharao glaubwürdig wäre, wird die Bitte erfüllt, sondern damit er Gottes Herrschaft erkennt (Daʿat Mikra, Cassuto).
+Nicht weil der Pharao glaubwürdig wäre, wird die Bitte erfüllt, sondern damit er Gottes Herrschaft erkennt (Daʿat Mikra, Cassuto). Nicht Ägyptens Götter gebieten über die Natur, sondern er (Sarna). Die ausgebreiteten Hände sind eine Haltung des Gebets (Sarna, vgl. 1 Kön 8,22; Jes 1,15).
 - *Warum muss er die Stadt verlassen?* Er sucht Stille (Cassuto). Nach dem Midrasch war die Stadt voller Götzenbilder (Daʿat Mikra, Hoffmann mit Raschi). Isaak Pardo (bei Luzzatto) vermutet, dass es nur draußen hagelte und Mose sehen wollte, worum er bat. So erklärt sich auch, wie Boten ihn unterwegs erreichen konnten.
 - *Warum steht das nur hier?* Früher setzte Mose das Ende auf den nächsten Tag. Diesmal soll es sofort aufhören, also muss er sagen, dass er zuvor hinausgeht (Hoffmann).
 
 **30 „Du und deine Diener, ich weiß, dass ihr euch noch nicht vor dem Ewigen fürchtet.“**
-Mose lässt sich nicht täuschen und betet trotzdem (Cassuto, Hoffmann). Der Pharao hat Angst vor dem Hagel, aber keine Ehrfurcht vor Gott (Alter, Cassuto).
+Mose lässt sich nicht täuschen und betet trotzdem (Cassuto, Hoffmann, ähnlich Sarna). Der Pharao hat Angst vor dem Hagel, aber keine Ehrfurcht vor Gott (Alter, Cassuto).
 
 **31–32 Flachs und Gerste sind zerschlagen, denn sie standen schon in Knospe und Ähre; Weizen und Emmer reifen später und bleiben verschont.**
-Aus Flachs machte man Leinen, aus Gerste billiges Brot für Arme und Sklaven, aus Weizen das bessere. Emmer, eine alte Weizenart, kennt man aus ägyptischen Brotfunden (Cassuto).
+Aus Flachs machte man Leinen, aus Gerste billiges Brot für Arme und Sklaven, aus Weizen das bessere. Emmer, eine alte Weizenart, kennt man aus ägyptischen Brotfunden (Cassuto). Sarna ergänzt, dass Leinen der bevorzugte Kleiderstoff war und man aus Gerste auch Bier braute; der Verlust traf also die Wirtschaft schwer. Viele Übersetzungen schreiben statt Emmer „Dinkel“. Das hält er für falsch, weil Dinkel in Ägypten nicht wuchs. Die Reihenfolge ist über Kreuz gestellt: Flachs, Gerste, Gerste, Flachs (Lekach Tow bei Sarna).
 - *Warum steht das mitten in der Erzählung?*
   - Der Leser erfährt den Stand des Schadens, bevor Mose betet: So Cassuto.
-  - Es erklärt, was die Heuschrecken noch zu fressen finden: So Hoffmann und Daʿat Mikra. Man würde den Satz am Ende des Kapitels erwarten. Er steht aber hier, damit die Verstockung des Pharao direkt an ihre Erklärung in 10,1 anschließt (Hoffmann).
+  - Es erklärt, was die Heuschrecken noch zu fressen finden: So Hoffmann und Daʿat Mikra, ebenso Sarna. Man würde den Satz am Ende des Kapitels erwarten. Er steht aber hier, damit die Verstockung des Pharao direkt an ihre Erklärung in 10,1 anschließt (Hoffmann).
   - Mose spricht noch: So Saadja (bei Hoffmann, ähnlich eine Möglichkeit bei Daʿat Mikra). Er kann den Hagel beenden, aber Zerstörtes nicht zurückholen. Hoffmann findet das nicht im einfachen Wortsinn.
   - Es begründet V. 30: Weil das wichtigere Getreide noch steht, nimmt der Pharao die Sache nicht ernst genug. Auch das erwähnt Daʿat Mikra.
-- *In welchem Monat hagelte es?* Der Auszug fällt in den „Monat der Ähre“ (13,4), etwa März bis April. Hier hat die Gerste schon Wochen vorher Ähren. Propp sieht darin keinen Fehler: In Ägypten reift sie früher als in Kanaan, nämlich im Februar oder Anfang März. Der Erzähler kennt also das ägyptische Bauernjahr. Propp erklärt das damit, dass man in Kanaan seit jeher ägyptisches Getreide kaufte. Auch Kitchen kommt nach Hort auf Februar, Hoffmann auf Januar.
+  - Es hält die Spannung: Nach V. 30 weiß der Leser noch nicht, wie Mose auf die Bitte antwortet. So Sarna als zweiten Grund.
+  - Ein Angebot an den König: So Ramban (bei Sarna), der auch diese Verse Mose sprechen lässt. Bei ehrlicher Umkehr seien Weizen und Emmer noch zu retten.
+- *In welchem Monat hagelte es?* Der Auszug fällt in den „Monat der Ähre“ (13,4), etwa März bis April. Hier hat die Gerste schon Wochen vorher Ähren. Propp sieht darin keinen Fehler: In Ägypten reift sie früher als in Kanaan, nämlich im Februar oder Anfang März. Der Erzähler kennt also das ägyptische Bauernjahr. Propp erklärt das damit, dass man in Kanaan seit jeher ägyptisches Getreide kaufte. Auch Kitchen kommt nach Hort auf Februar, Sarna auf Anfang Februar, Hoffmann auf Januar.
 
 **33 Mose geht hinaus und breitet die Hände aus; Donner, Hagel und Regen hören auf.**
 Dass alles auf einmal endet, zeigt Gottes Hand ebenso wie der Ausbruch (Hoffmann). Gewöhnlich geht Hagel in Regen über oder kommt mit ihm. Hier fällt kein Tropfen mehr (Daʿat Mikra, Luzzatto).
@@ -137,3 +142,4 @@ Dass alles auf einmal endet, zeigt Gottes Hand ebenso wie der Ausbruch (Hoffmann
 Eben hatte er „ich habe gesündigt“ gesagt; mit demselben Wort heißt es nun, dass er fortfährt (Alter, Cassuto, Daʿat Mikra).
 - *Warum stehen hier beide Ausdrücke, „schwer“ und „fest“?* Hoffmann unterscheidet: Ein schweres Herz ist taub für das Gewissen; darum vergisst der Pharao sein Versprechen. Ein festes Herz kennt keine Furcht vor neuen Strafen. Das Erste gilt auch für die Diener, das Zweite nur für den König. Für Daʿat Mikra folgt eines aus dem anderen: Er beschwert sein Herz mit Absicht, und dann ist es fest.
 - *Wer handelt nun, der Pharao oder Gott?* Hier ist es der Pharao, einen Vers später sagt Gott „ich“. Für Propp beschreiben beide Verse denselben Vorgang. Daʿat Mikra achtet auf den Zeitpunkt: Bei den Geschwüren blieb der König hart, während die Plage noch andauerte; das schreibt die Tora Gott zu. Hier ist die Gefahr vorüber, und die Rückkehr zum alten Trotz sieht aus wie seine eigene Natur. Erst 10,1 deckt auf, dass Gott auch dahintersteht.
+- *Was heißt „durch Mose“ am Schluss?* Sarna folgert, dass Mose dem Volk weitergesagt hatte, was Gott über den Pharao voraussah.

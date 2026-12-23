@@ -1,0 +1,817 @@
+{
+ "mp": [
+  {
+   "stelle": "45:17",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Exod 40:29",
+    "Lev 14:20",
+    "Judg 13:19",
+    "1Kgs 8:64",
+    "1Kgs 8:64",
+    "Ezek 45:17",
+    "Ezek 46:15",
+    "2Chr 7:7"
+   ]
+  },
+  {
+   "stelle": "45:17",
+   "woerter": [
+    24,
+    25,
+    26,
+    27
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Ein Kringel steht vor בעד, ein zweiter zwischen בית und ישראל."
+  },
+  {
+   "stelle": "45:18",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ד בטע בסיפ",
+   "de": "Viermal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Ezek 28:25",
+    "Ezek 44:9",
+    "Ezek 45:18",
+    "Ezek 46:1"
+   ],
+   "bemerkung": "Gezählt ist כה אמר mit Zarqa am Versanfang."
+  },
+  {
+   "stelle": "45:18",
+   "woerter": [
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 29:36",
+    "Ezek 43:20",
+    "Ezek 45:18"
+   ]
+  },
+  {
+   "stelle": "45:19",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "45:20",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Wortgruppe steht fünfmal, in Ex 26,4, Ez 45,20 und dreimal in Dtn 22,3."
+  },
+  {
+   "stelle": "45:20",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: בשבעה בחדש steht nur hier. Auch בראשון (45,21) hat einen Kringel ohne eigene Note, steht aber siebenmal."
+  },
+  {
+   "stelle": "45:21",
+   "woerter": [
+    10
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 5:24",
+    "Ezek 21:28",
+    "Ezek 45:21",
+    "Hab 3:9"
+   ],
+   "bemerkung": "Gezählt ist שְׁבֻעוֹת mit Schwa."
+  },
+  {
+   "stelle": "45:21",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Gezählt ist שְׁבֻעוֹת mit Schwa."
+  },
+  {
+   "stelle": "45:21",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 13:7",
+    "Num 28:17",
+    "Ezek 45:21"
+   ]
+  },
+  {
+   "stelle": "45:22",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "45:23",
+   "woerter": [
+    12
+   ],
+   "note": "כ",
+   "de": "20-mal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Form mit Artikel. Auch שבעת פרים davor hat einen Kringel, aber keine eigene Note."
+  },
+  {
+   "stelle": "45:23",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Gen 7:10",
+    "Exod 13:7",
+    "Judg 14:17",
+    "Isa 30:26",
+    "Ezek 45:23",
+    "Ezek 45:25",
+    "1Chr 9:25",
+    "2Chr 30:22"
+   ],
+   "bemerkung": "Mitgezählt ist לשבעת הימים."
+  },
+  {
+   "stelle": "45:23",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "כ",
+   "de": "20-mal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist שעיר עזים ohne „und“."
+  },
+  {
+   "stelle": "45:23",
+   "woerter": [
+    18
+   ],
+   "note": "כ",
+   "de": "20-mal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Form mit Artikel."
+  },
+  {
+   "stelle": "45:25",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Gen 7:10",
+    "Exod 13:7",
+    "Judg 14:17",
+    "Isa 30:26",
+    "Ezek 45:23",
+    "Ezek 45:25",
+    "1Chr 9:25",
+    "2Chr 30:22"
+   ],
+   "bemerkung": "Mitgezählt ist לשבעת הימים."
+  },
+  {
+   "stelle": "45:25",
+   "woerter": [
+    12
+   ],
+   "note": "ה בסיפ",
+   "de": "Fünfmal in diesem Buch.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die defektive Schreibung עלה mit und ohne Vorsilben: Ez 40,38; 43,24; 44,11; 45,25; 46,4."
+  },
+  {
+   "stelle": "46:1",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ד בט בסי",
+   "de": "Viermal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Ezek 28:25",
+    "Ezek 44:9",
+    "Ezek 45:18",
+    "Ezek 46:1"
+   ],
+   "bemerkung": "Gezählt ist כה אמר mit Zarqa am Versanfang."
+  },
+  {
+   "stelle": "46:1",
+   "woerter": [
+    11
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Ezek 44:1",
+    "Ezek 44:2",
+    "Ezek 44:2",
+    "Ezek 46:1",
+    "Job 41:7"
+   ],
+   "bemerkung": "Gezählt sind die Stellen, an denen סגור „verschlossen“ heißt."
+  },
+  {
+   "stelle": "46:1",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Num 28:9",
+    "Ezek 46:1"
+   ]
+  },
+  {
+   "stelle": "46:2",
+   "woerter": [
+    4
+   ],
+   "note": "ה מל",
+   "de": "Fünfmal plene.",
+   "belege": [
+    "1Kgs 7:6",
+    "Ezek 40:7",
+    "Ezek 46:2",
+    "Ezek 46:8",
+    "2Chr 15:8"
+   ],
+   "bemerkung": "Gezählt ist אולם im Sinn von „Vorhalle“, ohne Vorsilbe."
+  },
+  {
+   "stelle": "46:2",
+   "woerter": [
+    14
+   ],
+   "note": "ל מל",
+   "de": "Einmalig plene.",
+   "belege": []
+  },
+  {
+   "stelle": "46:2",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "46:3",
+   "woerter": [
+    1
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Exod 11:8",
+    "Exod 33:10",
+    "Isa 27:13",
+    "Isa 60:14",
+    "Ezek 46:3",
+    "Ps 99:5",
+    "Ps 99:9"
+   ]
+  },
+  {
+   "stelle": "46:4",
+   "woerter": [
+    3
+   ],
+   "note": "ל חס",
+   "de": "Einmalig defektiv.",
+   "belege": []
+  },
+  {
+   "stelle": "46:8",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Exod 34:34",
+    "Num 7:89",
+    "Ezek 46:8",
+    "Ezek 46:9"
+   ]
+  },
+  {
+   "stelle": "46:9",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Exod 34:34",
+    "Num 7:89",
+    "Ezek 46:8",
+    "Ezek 46:9"
+   ]
+  },
+  {
+   "stelle": "46:9",
+   "woerter": [
+    32
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 14:2",
+    "Ezek 46:9"
+   ],
+   "bemerkung": "In Jes 57,2 steht נְכֹחוֹ, ein anderes Wort."
+  },
+  {
+   "stelle": "46:9",
+   "woerter": [
+    33
+   ],
+   "note": "יצא ק",
+   "de": "Zu lesen (Qere): „יצא“.",
+   "belege": [],
+   "bemerkung": "Im Text steht יצאו (Ketiv)."
+  },
+  {
+   "stelle": "46:10",
+   "woerter": [
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 17:6",
+    "Gen 35:11",
+    "Isa 49:17",
+    "Ezek 46:10"
+   ],
+   "bemerkung": "Gezählt ist die Form יֵצֵאוּ am Versende."
+  },
+  {
+   "stelle": "46:11",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "46:12",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "46:12",
+   "woerter": [
+    12
+   ],
+   "note": "יב פסוק את את ואת את",
+   "de": "Zwölf Verse mit את, את, ואת, את.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Wortfolge im ganzen Vers; die Zahl geht genau auf."
+  },
+  {
+   "stelle": "46:13",
+   "woerter": [
+    7
+   ],
+   "note": "כ",
+   "de": "20-mal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Form mit Artikel."
+  },
+  {
+   "stelle": "46:14",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Exod 16:21",
+    "Exod 30:7",
+    "Exod 36:3",
+    "Lev 6:5",
+    "2Sam 13:4",
+    "Isa 28:19",
+    "Isa 50:4",
+    "Ezek 46:13",
+    "Ezek 46:14",
+    "Ezek 46:15",
+    "Zeph 3:5",
+    "1Chr 23:30",
+    "2Chr 13:11"
+   ]
+  },
+  {
+   "stelle": "46:14",
+   "woerter": [
+    9
+   ],
+   "note": "ט מל",
+   "de": "Neunmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Voll geschrieben finden sich nur acht Stellen: 1 Kön 6,6; 18,1; 22,2; 2 Kön 19,29; Jes 37,30; Ez 5,12; 46,14; Ijob 42,14."
+  },
+  {
+   "stelle": "46:14",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Ein Kringel ist nicht zu sehen; das Wort steht nur hier."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "45:15",
+   "woerter": [
+    6
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite. Gezählt ist המאתים; השבעים davor stammt aus Num 3,46.",
+   "teile": [
+    [
+     "השבעים והמאתים ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ואת פדויי השלשה והשבעים",
+     [
+      "Num 3:46"
+     ]
+    ],
+    [
+     "ושה אחת",
+     [
+      "Ezek 45:15"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "45:17",
+   "woerter": [
+    18,
+    19
+   ],
+   "bemerkung": "Hinter המלך steht ב בו, „zweimal in ihm“: 1 Kön 8,64 zählt doppelt. מנוח ist undeutlich geschrieben.",
+   "teile": [
+    [
+     "ואת המנחה ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "ואת מזבח העלה שם",
+     [
+      "Exod 40:29"
+     ]
+    ],
+    [
+     "והעלה הכהן",
+     [
+      "Lev 14:20"
+     ]
+    ],
+    [
+     "ויקח מנוח",
+     [
+      "Judg 13:19"
+     ]
+    ],
+    [
+     "ביום ההוא המלך",
+     [
+      "1Kgs 8:64"
+     ]
+    ],
+    [
+     "ב בו",
+     [],
+     "Zweimal in diesem Vers."
+    ],
+    [
+     "ועל הנשיא יהיה",
+     [
+      "Ezek 45:17"
+     ]
+    ],
+    [
+     "יעשו את הכבש",
+     [
+      "Ezek 46:15"
+     ]
+    ],
+    [
+     "ויקדש שלמה",
+     [
+      "2Chr 7:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "45:17",
+   "woerter": [
+    20,
+    21
+   ],
+   "unsicher": true,
+   "bemerkung": "Der Anfang der dritten Zeile ist stark abgerieben. Dort steht wohl והעלה; der Sache nach muss die Stelle Lev 14,13 gemeint sein.",
+   "teile": [
+    [
+     "ואת העלה ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ואת העלה המציאו",
+     [
+      "Lev 9:13"
+     ]
+    ],
+    [
+     "והעלה",
+     [
+      "Lev 14:13"
+     ]
+    ],
+    [
+     "ועל הנשיא יהיה ולכפר בעד בית יש",
+     [
+      "Ezek 45:17"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "45:21",
+   "woerter": [
+    12,
+    13
+   ],
+   "teile": [
+    [
+     "מצות יאכל ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "את שבעת הימים",
+     [
+      "Exod 13:7"
+     ]
+    ],
+    [
+     "ובחמשה עשר יום",
+     [
+      "Num 28:17"
+     ]
+    ],
+    [
+     "בראשון דיחזקאל",
+     [
+      "Ezek 45:21"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "46:3",
+   "woerter": [
+    1
+   ],
+   "unsicher": true,
+   "bemerkung": "יראה steht wohl für וראה. Das letzte Wort sieht wie המנמו aus; gemeint ist ein zweites רוממו, denn Ps 99,5 und 99,9 beginnen gleich.",
+   "teile": [
+    [
+     "והשתחוו ז וסימ",
+     [],
+     "Siebenmal, und das sind die Stichworte."
+    ],
+    [
+     "עבדיך",
+     [
+      "Exod 11:8"
+     ]
+    ],
+    [
+     "יראה",
+     [
+      "Exod 33:10"
+     ]
+    ],
+    [
+     "בשופר",
+     [
+      "Isa 27:13"
+     ]
+    ],
+    [
+     "שחוח",
+     [
+      "Isa 60:14"
+     ]
+    ],
+    [
+     "השער",
+     [
+      "Ezek 46:3"
+     ]
+    ],
+    [
+     "רוממו",
+     [
+      "Ps 99:5"
+     ]
+    ],
+    [
+     "המנמו",
+     [
+      "Ps 99:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "46:8",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "Das zweite הנשיא meint Ez 46,9; dort steht ובבוא עם הארץ.",
+   "teile": [
+    [
+     "ובבוא ד",
+     [],
+     "Viermal,"
+    ],
+    [
+     "ב מל וב חס וסימנהון",
+     [],
+     "zweimal plene und zweimal defektiv, und das sind die Stichworte."
+    ],
+    [
+     "משה",
+     [
+      "Exod 34:34"
+     ]
+    ],
+    [
+     "משה",
+     [
+      "Num 7:89"
+     ]
+    ],
+    [
+     "הנשיא",
+     [
+      "Ezek 46:8"
+     ]
+    ],
+    [
+     "הנשיא",
+     [
+      "Ezek 46:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "46:9",
+   "woerter": [
+    22,
+    23
+   ],
+   "bemerkung": "In Ez 47,2 steht im Bibeltext ויוצאני, nicht ויביאני.",
+   "teile": [
+    [
+     "שער צפונה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "והבא דרך שער",
+     [
+      "Ezek 46:9"
+     ]
+    ],
+    [
+     "ויביאני דרך שער",
+     [
+      "Ezek 47:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "46:10",
+   "woerter": [
+    6
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Mitte der Zeile ist stark abgerieben. Das unlesbare Stichwort muss Gen 17,6 meinen; Gen 35,11 ist zweimal angeführt.",
+   "teile": [
+    [
+     "יצאו ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "[…]",
+     [
+      "Gen 17:6"
+     ],
+     "[ … ] …",
+     "partial"
+    ],
+    [
+     "מחלציך",
+     [
+      "Gen 35:11"
+     ]
+    ],
+    [
+     "מהרסיך",
+     [
+      "Isa 49:17"
+     ]
+    ],
+    [
+     "אני אל שדי",
+     [
+      "Gen 35:11"
+     ]
+    ],
+    [
+     "והנשיא",
+     [
+      "Ezek 46:10"
+     ]
+    ]
+   ]
+  }
+ ]
+}

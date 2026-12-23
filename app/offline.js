@@ -8,6 +8,7 @@ const L = require('./lib');
 const { TextUpdates } = require('./text-updates');
 const { randomUUID, createHash } = require('crypto');
 const { parseLibraryIndex, parseDownload } = require('./library-integrity');
+const GK = require('./goldschmidt-korrektur');
 
 const BUCKET_PREFIX = '/sefaria-export/';
 // Durchschnittliche Dateigröße in KB (gemessen an der öffentlichen Bucket-Auflistung, nur für die Schätzung)
@@ -313,7 +314,26 @@ class Library {
       delete this.index.entries[rel]; gone++;
     }
     if (gone) await this.save();
+    await this.correctGoldschmidt();
     return this;
+  }
+
+  // schon geladene Goldschmidt-Traktate nach dem Druck berichtigen (einmal je Stand der Berichtigungen, s. goldschmidt-korrektur.js).
+  // „bytes“ bleibt die Größe der Sefaria-Datei: daran erkennt checkUpdates eine neue Fassung auf Sefaria.
+  async correctGoldschmidt() {
+    const open = Object.values(this.index.entries || {}).filter(GK.applies); if (!open.length) return;
+    let stand; try { stand = await GK.stand(); } catch { return; }
+    let n = 0;
+    for (const e of open) {
+      if (e.corrected === stand) continue;
+      const file = path.join(this.dir, e.rel);
+      try {
+        const old = await fs.readFile(file), buf = await GK.correct(e, old);
+        if (buf !== old) { const tmp = file + '.' + randomUUID() + '.tmp'; try { await fs.writeFile(tmp, buf, { flag: 'wx' }); await renameRetry(tmp, file); } finally { await fs.unlink(tmp).catch(() => {}); } }
+        e.corrected = stand; n++;
+      } catch { /* Datei fehlt oder ist nicht lesbar: beim nächsten Start wieder */ }
+    }
+    if (n) await this.save();
   }
 
   save() {
@@ -390,13 +410,15 @@ class Library {
             if (doc.repairedSegments) buf = Buffer.from(JSON.stringify(doc)); // Zahl 0 als leeres Segment gespeichert
             if (isCancelled()) return;
             await fs.mkdir(path.dirname(dest), { recursive: true });
+            size = buf.length; // Größe auf Sefaria, auch wenn der Text danach berichtigt wird (Vergleich in checkUpdates)
+            let corrected;
+            if (GK.applies(e)) { try { buf = await GK.correct(e, buf); corrected = await GK.stand(); } catch { /* ohne Berichtigung speichern; der nächste Start holt sie nach */ } }
             await fs.writeFile(dest + '.part', buf);
             await renameRetry(dest + '.part', dest);
-            size = buf.length;
             const heTitle = doc.heTitle || '';
             this.index.entries[rel] = {
               rel, title: e.title, heTitle, language: e.language, versionTitle: e.versionTitle,
-              categories: e.categories, kind: kindOf(e), bytes: size,
+              categories: e.categories, kind: kindOf(e), bytes: size, ...(corrected ? { corrected } : {}),
             };
             if (this.index.removedDownloads?.includes(rel)) this.index.removedDownloads = this.index.removedDownloads.filter(r => r !== rel);
             if (++sinceSave >= 25) { sinceSave = 0; await this.save(); }

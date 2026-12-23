@@ -1,0 +1,31 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mm	unten	48:8	18	כאחד	כאחד יב הן שבטי וחליתי וחליתי מבניו מהם הצביים מבני המלך כאחד הנבלים החלקים ונכרים למיכיהו דדברי ימ וכאחד השרים		הן = Gen 3,22 | שבטי = Gen 49,16 | וחליתי וחליתי = Ri 16,7; Ri 16,11 | מבניו = Ri 17,11 | מהם = 1 Sam 17,36 | הצביים = 2 Sam 2,18 | מבני המלך = 2 Sam 9,11 | כאחד הנבלים = 2 Sam 13,13 | החלקים = Ez 48,8 | ונכרים = Ob 1,11 | למיכיהו דדברי ימ = 2 Chr 18,12 | וכאחד השרים = Ps 82,7	sicher	Bezugswort auf dem vorigen Blatt (48:8); geschrieben ונכברים o. ä.
+mm	unten	48:10	1	ולאלה	ה בתריין טעמין וסימנהון קרבו שובו ולאלה זאת	5 Wörter mit zwei Akzenten (Gerschajim und Telischa gedola)	קרבו = Lev 10,4 | שובו = 2 Kön 17,13 | ולאלה = Ez 48,10 | זאת = Zef 2,15	sicher	Bezugswort auf dem vorigen Blatt (48:10); nur vier Stichworte genannt, fünfte Stelle wohl Gen 5,29
+mp	1	48:12	3	תרומיה	ל			sicher	
+mp	1	48:14	5	ימר	ל			sicher	so punktiert (יָמֵר) einmalig
+mp	1	48:14	7	יעבור	יעביר	יעביר ק		sicher	ohne ק; kein Kringel, sondern Punkt über dem Wort
+mp	1	48:15	4	ברחב	ל וחס			sicher	so punktiert (בָּרֹחַב) einmalig
+mm	oben	48:15	5,6	על פני	על פני ד בעינ וסימנהון האיתון כי ארך וחמשת אלפים והנותר תנינ דפסוק	4mal im Abschnitt; bei והנותר das zweite des Verses	האיתון = Ez 40,15 | כי ארך = Ez 42,8 | וחמשת אלפים = Ez 48,15 | והנותר תנינ דפסוק = Ez 48,21	sicher	Fortsetzung in der 2. Zeile unter der Note למושב; mp dazu bei 48,21
+mp	1	48:15	13	למושב	ב		Ez 48,15; Ps 132,13	sicher	
+mm	oben	48:15	13	למושב	למושב ב חל הוא בעיר כי בחר יהוה בציון אוה למושב		חל הוא בעיר = Ez 48,15 | כי בחר יהוה בציון אוה למושב = Ps 132,13	sicher	geschrieben בעיר (Text לעיר)
+mp	1	48:15	17	בתוכה	בתוכו ק			sicher	
+mp	1	48:16	2	מדותיה	ל			sicher	
+mp	1	48:16	12	חמש	חמש כתב ולא קרי	geschrieben, aber nicht gelesen		sicher	
+mp	1	48:16	16	ומפאת	ב		Ez 45,7; Ez 48,16	sicher	
+mp	1	48:16	22	ופאת	ח		Lev 21,5; Jos 18,15; Ez 47,18; Ez 47,19; Ez 47,20; Ez 48,16; Ez 48,33	sicher	Ez 48,16 zweimal
+mp	1	48:17	7	ונגבה	כט			sicher	Zählung unklar, wie 48,10
+mp	2	48:18	17	תבואתה	תו ק	תבואתו ק		sicher	nur die Endung geschrieben
+mp	2	48:19	1	והעבד	ל			sicher	
+mp	2	48:19	3	יעבדוהו	ג מל		Ri 10,6; Ez 48,19; Ps 72,11	sicher	
+mm	oben	48:19	3	יעבדוהו	יעבדוהו עבדוהו ג מל ויעזבו את יהוה ולא עבדוהו והעבד העיר יעבדוהו וישתחוו לו כל מל		ויעזבו את יהוה ולא עבדוהו = Ri 10,6 | והעבד העיר יעבדוהו = Ez 48,19 | וישתחוו לו כל מל = Ps 72,11	sicher	מל am Ende = מלכים
+mp	2	48:20	6,7	בחמשה ועשרים	ל			sicher	
+mp	2	48:21	19,20	על פני	ד בצורת הבית	4mal im Abschnitt vom Tempelplan (Ez 40–48)	Ez 40,15; Ez 42,8; Ez 48,15; Ez 48,21	sicher	
+mm	unten	48:21	28	חלקים	חלקים ג וסימנהון והתחלקו ויכתבוה לעמת		והתחלקו = Jos 18,5 | ויכתבוה = Jos 18,9 | לעמת = Ez 48,21	sicher	suche.py 4 (auch Jos 18,6)
+mp	2	48:21	35	בתוכה	ב כת ה	2mal mit ה geschrieben (Qere ו)	Ez 48,15; Ez 48,21	sicher	ה wie ח geschrieben
+mp	2	48:21	35	בתוכה	בתוכו ק			sicher	
+mp	3	48:27	5	קדמה	ג חס		Ez 48,4; Ez 48,5; Ez 48,27	sicher	
+mm	unten	48:27	5	קדמה	קדמה ג חסירין וסימנהון נפתלי מנשה זבולן וסימנ נמז		נפתלי = Ez 48,4 | מנשה = Ez 48,5 | זבולן = Ez 48,27	sicher	
+mp	3	48:28	15,16	על הים	ב בסיפ		Ez 47,18; Ez 48,28	sicher	
+mp	3	48:30	2	תוצאת	ב כת כן		Num 34,8; Ez 48,30	sicher	
+mm	oben	48:30	4,5	מפאת צפון	מפאת צפון ב צפונה קים			unsicher	Lesung deutlich (קים = קדים?); מפאת צפון nach suche.py nur Ez 48,30, zweite Stelle nicht belegbar
+mp	3	48:31	8	שלושה	יו מל וכל מגל דכו	16mal plene, und die ganze (Ester-)Rolle ebenso	Jos 15,14; 2Sam 14,27; Ez 40,21; Ez 48,31; 1Chr 2,3; 1Chr 11,15; 1Chr 12,40; 2Chr 20,25	sicher	suche.py nur 8 ohne Präfix; letztes Wort דכו oder דכות

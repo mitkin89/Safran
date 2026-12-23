@@ -1,0 +1,102 @@
+{
+ "mp": [
+  {
+   "stelle": "48:33",
+   "woerter": [
+    2
+   ],
+   "note": "ד בסיפ",
+   "de": "Viermal in diesem Buch.",
+   "belege": [
+    "Ezek 47:19",
+    "Ezek 48:10",
+    "Ezek 48:17",
+    "Ezek 48:33"
+   ],
+   "bemerkung": "Auch mit „und“ gezählt."
+  },
+  {
+   "stelle": "48:34",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל ראש פסו",
+   "de": "Einmalig am Versanfang.",
+   "belege": []
+  },
+  {
+   "stelle": "48:35",
+   "woerter": [
+    1
+   ],
+   "note": "ג ראש פסוק",
+   "de": "Dreimal am Versanfang.",
+   "belege": [
+    "Ezek 48:35",
+    "Ps 12:9",
+    "Job 18:11"
+   ]
+  },
+  {
+   "stelle": "48:35",
+   "woerter": [
+    9
+   ],
+   "note": "יח סוף פסוק",
+   "de": "18-mal am Versende.",
+   "belege": [],
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext steht שמה 27-mal am Versende, davon viermal in Ezechiel. Dieselbe Angabe haben auch BnF.Hebreu.6 und Vat.Urb.ebr.1."
+  },
+  {
+   "stelle": "48:35",
+   "woerter": [
+    9
+   ],
+   "note": "סכום הפסוקים אלף ומאתים ושבעים ושלשה",
+   "de": "Summe der Verse: 1273.",
+   "belege": [],
+   "bemerkung": "Schlussvermerk der Masoreten unter dem Ende des Buches Ezechiel. Die Zahl stimmt: Auch der heutige Bibeltext zählt in Ezechiel 1273 Verse."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "48:33",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "נגבה ד בסיפר וסימנהון",
+     [],
+     "Viermal in diesem Buch, und dies sind ihre Merkworte:"
+    ],
+    [
+     "ואת פאת תימנה",
+     [
+      "Ezek 47:19"
+     ]
+    ],
+    [
+     "ולאלה",
+     [
+      "Ezek 48:10"
+     ]
+    ],
+    [
+     "והיה מגרש",
+     [
+      "Ezek 48:17"
+     ]
+    ],
+    [
+     "ופאת רפ",
+     [
+      "Ezek 48:33"
+     ],
+     "„Und die Seite“, am Versanfang."
+    ]
+   ]
+  }
+ ]
+}

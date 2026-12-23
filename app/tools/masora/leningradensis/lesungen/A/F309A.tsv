@@ -1,0 +1,35 @@
+mp	1	1:1	5	בַנֹּקְדִים	ל			sicher	rechter Rand
+mp	1	1:1	6	מִתְּקוֹעַ	ל			unsicher	Linker Rand, nur ein ל; auch zwischen אשר und חזה steht ein Kringel, für den keine eigene Note zu sehen ist (אשר חזה 6-mal)
+mp	1	1:2	1	וַיֹּאמַר	ז בטע	ז בטעם		sicher	ויאמר mit Patach (וַיֹּאמַר) und Revia
+mp	1	1:2	11	וְיָבֵשׁ	ה		Jes 19,5; Ez 17,9; Am 1,2; Ps 90,6; Ijob 14,11	unsicher	Zahlbuchstabe sieht wie ein durchgestrichenes ה aus; ה passt zu 5 Belegen
+mp	1	1:3	13	דּוּשָׁם	ל			sicher	
+mp	1	1:5	8	וְתוֹמֵךְ	ב מל		Am 1,5; Am 1,8	sicher	
+mp	1	1:5	11	עֶדֶן	ד		2 Kön 19,12; Jes 37,12; Ez 27,23; Am 1,5	sicher	siehe Masora magna
+mp	1	1:5	15	קִירָה	ב		2 Kön 16,9; Am 1,5	sicher	
+mp	1	1:5	16,17	אָמַר יְהוָה	ב סופ פסוק	ב סוף פסוק		unsicher	Kringel am Zeilenanfang vor יהוה, also אמר/יהוה; אמר יהוה steht in den Zwölf 7-mal am Versende (Am 1,5; 1,15; 2,3; 5,17; 7,3; Zef 3,20; Hag 1,8)
+mp	1	1:7	6	אַרְמְנֹתֶיהָ	ד חס		Jes 34,13; Hos 8,14; Am 1,7; Am 1,10	sicher	
+mp	1	1:8	4	וְתוֹמֵךְ	ב מל		Am 1,5; Am 1,8	sicher	
+mp	2	1:8	7	וַהֲשִׁיבוֹתִי	ב בטע	ב בטעם	Am 1,8	unsicher	והשיבותי plene nur hier; וַהֲשִׁבֹתִי defektiv 9-mal, der Akzentbezug ist offen
+mp	2	1:9	13	הַסְגִּירָם	ל			sicher	Punktierung הַסְגִּירָם nur hier
+mp	2	1:9	17,18	וְלֹא זָכְרוּ	ג		Ri 8,34; Am 1,9; Neh 9,17	sicher	Kringel nach ולא am Zeilenende
+mp	2	1:11	13	רָדְפוֹ	ל			sicher	Form רָדְפוֹ nur hier
+mp	2	1:11	22	שְׁמָרָה	ל			sicher	Punktierung שְׁמָרָה nur hier
+mp	2	1:13	14	בִּקְעָם	ל			sicher	
+mp	2	1:13	15	הָרוֹת	ל			sicher	
+mp	2	1:14	1	וְהִצַּתִּי	ו		Jer 17,27; Jer 21,14; Jer 43,12; Jer 49,27; Jer 50,32; Am 1,14	sicher	
+mp	3	2:1	13	שָׂרְפוֹ	ל			sicher	Form שָׂרְפוֹ nur hier
+mp	3	2:1	17	לַשִּׂיד	ל			sicher	
+mp	3	2:3	2	שׁוֹפֵט	ו מל		Jes 3,2; Am 2,3; Ps 7,12; Ps 9,5; Spr 29,14; 2 Chr 26,21	sicher	
+mp	3	2:4	13	מָאֳסָם	ל			sicher	Punktierung מָאֳסָם nur hier
+mp	3	2:4	19	שָׁמָרוּ	ו	ו קמץ	Gen 41,35; Num 9,23; Jer 16,11; Am 2,4; Ps 78,56; Ps 119,158	sicher	שָׁמָרוּ mit Qamets, siehe Masora magna
+mp	3	2:4	20,21	וַיַּתְעוּם כִּזְבֵיהֶם	ל			sicher	Kringel zwischen ויתעום und כזביהם; beide Wörter stehen nur hier
+mp	3	2:6	13	מִכְרָם	ג		Num 20,19; Am 2,6; Neh 13,15	sicher	
+mp	3	2:6	18	נַעֲלָיִם	ב		Am 2,6; Am 8,6	sicher	
+mp	3	2:7	3,4	עֲפַר אֶרֶץ	ג		2 Sam 22,43; Am 2,7; Ijob 14,19	sicher	Kringel nach עפר am Zeilenende; siehe Masora magna
+mm	oben	2:4	19	שָׁמָרוּ	שמרו ו קמצ אכל בערים ושמרו את משמרת יהוה שמרו ואתי עזבו ואת תורתי לא שמרו ועדותיו לא שמרו		אכל בערים ושמרו = Gen 41,35 | את משמרת יהוה שמרו = Num 9,23 | ואתי עזבו ואת תורתי לא שמרו = Jer 16,11 | ועדותיו לא שמרו = Ps 78,56	unsicher	Zahl 6, genannt nur 4; es fehlen Am 2,4 und Ps 119,158. Letztes Wort undeutlich (שמרו oder שמרון)
+mm	oben	2:7	3,4	עֲפַר אֶרֶץ	עפר ארץ ג ואשחקם השאפים על תשטף ספיחיה עפר		ואשחקם = 2 Sam 22,43 | השאפים על = Am 2,7 | תשטף ספיחיה עפר = Ijob 14,19	sicher	2 Sam 22,43 כעפר ארץ
+mm	oben	2:6	13	מִכְרָם	מכרם ג ואם מימיך נשתה על מכרם בכסף ואעיד ביום		ואם מימיך נשתה = Num 20,19 | על מכרם בכסף = Am 2,6 | ואעיד ביום = Neh 13,15	sicher	
+mm	unten	1:9	17,18	וְלֹא זָכְרוּ	ולא זכרו ג בני ישראל ברית אחים נפלאתיך		בני ישראל = Ri 8,34 | ברית אחים = Am 1,9 | נפלאתיך = Neh 9,17	sicher	
+mm	unten	1:5	11	עֶדֶן	עדן ד ההצילו ההצילו ושברתי חרן וכנה		ההצילו = 2 Kön 19,12 | ההצילו = Jes 37,12 | ושברתי = Am 1,5 | חרן וכנה = Ez 27,23	sicher	
+mm	unten	2:3	6	אֶהֱרוֹג	אהרוג ב חד מל וחד חס וסימנהון וכל שריה אהרוג עמו ואחריתה בחרב		וכל שריה אהרוג עמו = Am 2,3 | ואחריתה בחרב = Am 9,1	sicher	keine mp auf dem Blatt; Am 9,1 im Text וְאַחֲרִיתָם
+mm	unten	1:14	1,2	וְהִצַּתִּי אֵשׁ	והצתי אש ל בעינינא ושאר עינינ ושלחתי אש	והצתי אש לית בענינא ושאר ענינא ושלחתי אש	והצתי אש = Am 1,14 | ושלחתי אש = Am 1,4; Am 1,7; Am 1,10; Am 1,12; Am 2,2; Am 2,5	sicher	„im Abschnitt nur hier, sonst im Abschnitt ושלחתי אש“

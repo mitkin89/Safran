@@ -126,7 +126,7 @@ The **dictionaries** work offline. Search by headword or inside the entries, or 
 - **Biblical Hebrew:** Brown–Driver–Briggs (BDB) and Gesenius.
 - **Rabbinic Hebrew and Aramaic:** Jastrow and Levy, for Talmud and Midrash.
 - **Ancient Greek:** Liddell & Scott and Pape, for the Septuagint and other Greek texts.
-- **Jewish reference works:** Samuel Krauss (Greek and Latin loanwords; index of the *Talmudische Archäologie*), Jacob Hamburger’s *Real-Encyclopädie für Bibel und Talmud* and the German *Encyclopaedia Judaica* (1928–1934, vols. 1–10, Aach–Lyra) with illustrations; articles still in copyright appear with author and the date they become free.
+- **Jewish reference works:** Samuel Krauss (Greek and Latin loanwords; index of the *Talmudische Archäologie*), Jacob Hamburger’s *Real-Encyclopädie für Bibel und Talmud* and the German *Encyclopaedia Judaica* (1928–1934, vols. 1–10, Aach–Lyra) and the *Jüdisches Lexikon* (1927–1930, A–Z), both with illustrations; articles still in copyright appear with author and the date they become free.
 
 Abbreviations are explained when you hover over them, and cited passages open in the reader. You can add your own dictionaries in DSL format (the format of GoldenDict and ABBYY Lingvo).
 

@@ -1,0 +1,44 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	34:27	7,8	תתן יבולה	ד		Ps 85,13; Ez 34,27	unsicher	nach der Masora magna mit ונתנה הארץ (Lev 25,19) und נתנה יבולה (Ps 67,7) gezählt; Kringel zwischen den Wörtern; ein Kringel zwischen ונתן und עץ (34:27) hat keine Note
+mm	oben	34:27	7,8	תתן יבולה	תתן יבולה ד ונתנה הארץ פריה והארץ תתן יבולה וארצנו תתן יבולה ארץ נתנה יבולה		תתן יבולה ד | ונתנה הארץ פריה = Lev 25,19 | והארץ תתן יבולה = Ez 34,27 | וארצנו תתן יבולה = Ps 85,13 | ארץ נתנה יבולה = Ps 67,7	sicher	
+mp	1	34:27	21	והצלתים	ל			sicher	
+mp	1	34:27	23,24	העבדים בהם	ג		Ex 1,14; Lev 25,46; Ez 34,27	sicher	עבד + בהם, nach der Masora magna; Kringel zwischen den Wörtern
+mm	oben	34:27	23,24	העבדים בהם	עבידה בהם ג בליש אשר עבדו בהם לעולם בהם תעבדו והצלתים מיד העבדים	עבד mit בהם dreimal in dieser Form	עבידה בהם ג בליש | אשר עבדו בהם = Ex 1,14 | לעולם בהם תעבדו = Lev 25,46 | והצלתים מיד העבדים = Ez 34,27	sicher	עבידה: ו oder י im Wort nicht sicher
+mp	1	34:28	6,7	וחית הארץ	י			unsicher	kurzes י (kaum ו); וחית הארץ nur hier, חית הארץ weitere 5mal, dazu mit Vorsilben; Kringel zwischen den Wörtern
+mp	1	34:29	1,2	והקמתי להם	ל			sicher	Kringel zwischen den Wörtern
+mp	1	34:29	3	מטע	ב		Jes 61,3; Ez 34,29	sicher	
+mm	unten	34:29	3	מטע	מטע ב חד קמץ וחד פתח וקורא להם אילו הצדק והקמתי להם	מטע zweimal, einmal mit Qamets und einmal mit Patach	מטע ב חד קמץ וחד פתח | וקורא להם אילו הצדק = Jes 61,3 | והקמתי להם = Ez 34,29	sicher	אילו geschrieben (Text אילי)
+mp	1	34:29	11,12	ולא ישאו	ד		Ex 28,43; Lev 22,9; Ez 34,29; Ez 39,10	sicher	Kringel rechts vor ישאו am Zeilenanfang
+mp	1	34:30	6	אתם	לח			unsicher	ל über ח geschrieben, Tinte abgeblättert; אִתָּם suche.py 37
+mp	1	34:31	1	ואתן	ל			sicher	
+mp	1	34:31	6,7,8	אתם אני אלהיכם	ל			sicher	zwei Kringel: zwischen אתם und אני sowie zwischen אני und אלהיכם
+mp	1	35:2	3,4,5	שים פניך על	ב		Ez 29,2; Ez 35,2	sicher	Kringel über שים; שים פניך על zweimal
+mp	1	35:3	11,12	ונטיתי ידי	יז			unsicher	zweiter Buchstabe ז oder ו; Kringel zwischen ונטיתי und ידי; נטיתי ידי nur 5mal, dagegen ist die Form יָדַי 17mal zu finden
+mp	2	35:5	4,5	איבת עולם	ב		Ez 25,15; Ez 35,5	sicher	Kringel vor עולם am Zeilenanfang
+mm	oben	35:5	4,5	איבת עולם	איבת עולם ב בשאט בנפש למשחית ותגר את בני ישראל		איבת עולם ב | בשאט בנפש למשחית = Ez 25,15 | ותגר את בני ישראל = Ez 35,5	sicher	
+mp	2	35:7	5	לשממה	ל			sicher	so punktiert
+mp	2	35:7	9	עבר	ל חס בסיפ			sicher	sonst in Ezechiel עובר (6mal)
+mp	2	35:7	10	ושב	ג		1Sam 17,15; Jes 6,10; Ez 35,7	sicher	mit Qamets unter ו
+mm	unten	35:7	10	ושב	ושב ג ודוד הלך ושב ולבבו יבין ושב והכרתי ממנו		ושב ג | ודוד הלך ושב = 1 Sam 17,15 | ולבבו יבין ושב = Jes 6,10 | והכרתי ממנו = Ez 35,7	sicher	
+mm	unten	35:8	1	ומלאתי	ומלאתי ד את דבריך הגאיות רמותך את הריו את הבית הזה		ומלאתי ד | את דבריך = 1 Kön 1,14 | הגאיות רמותך = Ez 32,5 | את הריו = Ez 35,8 | את הבית הזה = Hag 2,7	sicher	ohne mp auf dem Blatt
+mp	2	35:8	6	וגאותיך	ג מל		2Kön 2,16; Ez 6,3; Ez 35,8	unsicher	Belege nach der Masora magna; die Schreibung mit ו (וגאותיך)
+mm	unten	35:8	6	וגאותיך	וגאותיך ג מל וישליכהו להרים ולגבעות קדמי דסיפ גבעותיך וגאותיך		וגאותיך ג מל | וישליכהו = 2 Kön 2,16 | להרים ולגבעות קדמי דסיפ = Ez 6,3 | גבעותיך וגאותיך = Ez 35,8	unsicher	קדמי דסיפ = die erste (Stelle) des Buches, im Unterschied zu Ez 36,4; ד von דסיפ undeutlich
+mp	2	35:9	6	תישבנה	תשבנה ק	Qere		sicher	
+mp	2	35:10	6,7	ואת שתי	ו		Gen 19,15; Gen 32,23; Ex 28,25; Ex 39,18; 1Sam 30,18; Ez 35,10	sicher	ohne ואת שתי הכלית, das die Masora magna eigens nennt; ein Kringel vor אמרך (35:10) ist ohne eigene Note
+mm	oben	35:10	6,7	ואת שתי	ואת שתי ו וכמו השחר עלה ויקם בלילה הוא ואת שתי קצות וחבירו ויקם דויד יען אמרך וכל שתי הכלית דכות		ואת שתי ו | וכמו השחר עלה = Gen 19,15 | ויקם בלילה הוא = Gen 32,23 | ואת שתי קצות וחבירו = Ex 28,25; Ex 39,18 | ויקם דויד = 1 Sam 30,18 | יען אמרך = Ez 35,10 | וכל שתי הכלית דכות = Ex 29,13; Ex 29,22; Lev 3,4; Lev 3,10; Lev 3,15; Lev 4,9; Lev 7,4; Lev 8,16; Lev 8,25	sicher	ויקם דויד geschrieben, gemeint ויכם דוד (1Sam 30,17)
+mp	2	35:10	11	וירשנוה	ל			sicher	
+mp	2	35:11	11	עשיתה	ח מל		1Sam 14,43; 1Sam 15,6; 1Sam 24,19; 1Sam 24,20; 2Sam 3,24; 2Sam 12,21; 2Sam 16,10; Ez 35,11	sicher	
+mp	2	35:11	12	משנאתיך	ל			sicher	
+mp	2	35:11	17	אשפטך	ל			sicher	
+mp	2	35:12	8	נאצותיך	ל			sicher	
+mp	3	35:12	15	שממה	שממו ק	Qere		sicher	
+mp	3	35:12	18	נתנו	ו		Lev 10,14; Ez 31,14; Ez 32,23; Ez 32,29; Ez 35,12; Koh 12,11	sicher	steht links neben der Qere-Note
+mp	3	35:13	4	והעתרתם	ל			sicher	
+mp	3	35:14	5	כשמח	ל			sicher	
+mm	unten	35:15	1	כשמחתך	בשמחתכם ל שמחתכם ל כשמחתך ל	jede der drei Formen einmal	בשמחתכם ל = Jes 66,5 | שמחתכם ל = Num 10,10 | כשמחתך ל = Ez 35,15	sicher	ohne mp auf dem Blatt
+mp	3	36:1	1,2,3	ואתה בן אדם	כד בסיפ	24mal im Buch		unsicher	suche.py findet 23; Kringel vor בן und vor אדם
+mp	3	36:1	5,6	אל הרי	ה		Ez 6,2; Ez 19,9; Ez 34,13; Ez 34,14; Ez 36,1	sicher	Kringel zwischen אל und הרי
+mp	3	36:2	5,6	יען אמר	ל			sicher	Kringel zwischen יען und אמר; יען אמר mit יאר auch Ez 29,9, יען אמר האויב nur hier
+mp	3	36:3	18	ותעלו	ל			sicher	
+mp	3	36:3	21	לשון	יז			sicher	לָשׁוֹן mit Qamets 17mal; Kringel zwischen לשון und ודבת
+mp	3	36:4	4,5,6	שמעו דבר אדני	ג		Ez 6,3; Ez 25,3; Ez 36,4	sicher	Kringel vor דבר und vor אדני; ein Kringel vor יהוה in 36:4 (כה אמר אדני יהוה) hat keine eigene Note

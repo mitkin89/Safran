@@ -1,0 +1,25 @@
+mp	1	2:12	18,19	וְאֶל כָּל	ב בסיפ	ב בסיפרא	Hag 2,12; Sach 7,5	unsicher	Kringel zwischen ואל und כל; in den Zwölf laut suche.py nur hier ואל כל, dazu Sach 7,5 אל כל; zusammen ב
+mp	1	2:12	21	הֲיִקְדָּשׁ	ל			sicher	
+mp	1	2:13	5	טְמֵא	ד		Lev 22,4; Jes 6,5; Hag 2,13	sicher	so punktiert (Constructus)
+mp	1	2:13	9	הֲיִטְמָא	ל			sicher	
+mp	1	2:14	17,18	וַאֲשֶׁר יַקְרִיבוּ	ל			sicher	Kringel am Zeilenanfang vor יקריבו
+mp	1	2:15	9	מִטֶּרֶם	ל			sicher	
+mp	1	2:15	10	שׂוּם	ל			sicher	so punktiert einmalig
+mp	1	2:15	12,13	אֶל אֶבֶן	ל			sicher	Kringel über dem zweiten אבן; einmalig ist אל אבן
+mp	1	2:16	13	פּוּרָה	ג		Jes 63,3; Hag 2,16	unsicher	Kringel über פורה; פורה nur zweimal belegt, dritte Stelle offen; ג eindeutig
+mp	1	2:17	10,11	וְאֵין אֶתְכֶם	ל			sicher	Kringel zwischen den Wörtern
+mp	2	2:18	12,13	לְמִן הַיּוֹם	ז		Ex 9,18; Dtn 4,32; Dtn 9,7; 2 Sam 19,25; Jer 7,25; Jer 32,31; Hag 2,18	sicher	Kringel am Zeilenanfang vor היום
+mp	2	2:18	15	יֻסַּד	ד		1 Kön 6,37; Sach 8,9; Hag 2,18; Esr 3,6	sicher	s. mm
+mp	2	2:19	6	וְהַתְּאֵנָה	ב		Joel 1,12; Hag 2,19	sicher	
+mp	2	2:21	7,8	אֲנִי מַרְעִישׁ	ל			sicher	Kringel zwischen den Wörtern
+mp	2	2:21	9,10,11,12	אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ	יג		Gen 1,1; Ex 20,11; Ex 31,17; Dtn 4,26; Dtn 30,19; Dtn 31,28; 2 Kön 19,15; Jes 37,16; Jer 23,24; Jer 32,17; Hag 2,6; Hag 2,21; 2 Chr 2,11	sicher	mehrere Kringel über der Wortgruppe; s. mm
+mp	2	2:22	11	וְיָרְדוּ	ז		Ex 11,8; Num 16,30; Jes 34,7; Ez 26,16; Ez 27,29; Ez 47,8; Hag 2,22	sicher	so punktiert; s. mm
+mp	2	2:22	15	בְּחֶרֶב	ח		1 Sam 17,45; 1 Sam 17,47; 2 Sam 12,9; Jes 31,8; Jer 20,4; Ez 28,23; Dan 11,33; Hag 2,22	sicher	so punktiert; ח steht dicht neben dem Seder-Zeichen
+mp	2	2:23	1	בַּיּוֹם	ס יד	סדר 14		sicher	Seder-Zeichen (großes ס mit Aufsatz), darunter die Zahl יד; auf Höhe der Zeile בחרב אחיו ביום ההוא
+mp	2	2:23	14	כַּחוֹתָם	ג		Hld 8,6 (2mal); Hag 2,23	sicher	s. mm
+mp	2	2:23	19,20	יְהוָה צְבָאוֹת	שלשים ושמונה פסוקים			sicher	Schlussvermerk nach dem Ende von Haggai: 38 Verse
+mm	oben	2:23	14	כַּחוֹתָם	כחותם ג ביום ההוא נאם שימני כחותם על לבך ב בו		ביום ההוא נאם = Hag 2,23 | שימני כחותם על לבך ב בו = Hld 8,6 (2mal)	sicher	Block 1; nach נאם verbesserte/zusammengedrängte Buchstaben
+mm	oben	2:21	9,10,11,12	אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ	את השמים ואת הארץ יג בראשית זכור את יום השבת ביני העידתי בכם וחבירו הקהילו אלי ויתפלל חזקיהו וחבירו אהה אדני יהוה אדני אם יסתר איש אני מרעיש ואני מרעיש ויאמר חורם		בראשית = Gen 1,1 | זכור את יום השבת = Ex 20,11 | ביני = Ex 31,17 | העידתי בכם וחבירו = Dtn 4,26; Dtn 30,19 | הקהילו אלי = Dtn 31,28 | ויתפלל חזקיהו וחבירו = 2 Kön 19,15; Jes 37,16 | אהה אדני יהוה = Jer 32,17 | אם יסתר איש = Jer 23,24 | אני מרעיש = Hag 2,21 | ואני מרעיש = Hag 2,6 | ויאמר חורם = 2 Chr 2,11	sicher	Block 2; יהוה durch Klecks verbessert, danach אדני wiederholt; nach ויתפלל ein Zeilenfüller ל
+mm	unten	2:18	15	יֻסַּד	יסד ד בשנה הרביעית שימו נא תחזקנה מיום		בשנה הרביעית = 1 Kön 6,37 | שימו נא = Hag 2,18 | תחזקנה = Sach 8,9 | מיום = Esr 3,6	unsicher	Block 1, Zeile 1; Tinte stark abgerieben; danach steht die Note ein zweites Mal (nächste Zeile dieser Tabelle)
+mm	unten	2:18	15	יֻסַּד	יסד ? בשנה הרביעית שימו נא תחזקנה מיום		בשנה הרביעית = 1 Kön 6,37 | שימו נא = Hag 2,18 | תחזקנה = Sach 8,9 | מיום = Esr 3,6	unsicher	Block 1, Zeile 1, zweite Hälfte; wohl irrtümliche Wiederholung; Zahlzeichen (י/ז/ד?) und נא kaum lesbar
+mm	unten	2:22	11	וְיָרְדוּ	וירדו ז עבדיך חיים ראמים עמם כסאותם מאניותיהם הערבה והפכתי		עבדיך = Ex 11,8 | חיים = Num 16,30 | ראמים עמם = Jes 34,7 | כסאותם = Ez 26,16 | מאניותיהם = Ez 27,29 | הערבה = Ez 47,8 | והפכתי = Hag 2,22	unsicher	Block 1, Zeile 2; stark abgerieben, einzelne Buchstaben nach den Stellen erschlossen

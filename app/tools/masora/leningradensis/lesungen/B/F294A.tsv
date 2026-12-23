@@ -1,0 +1,36 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	33:13	12	צדקתו	צדקתיו ק	Qere: צדקתיו		sicher	Ketiv צדקתו
+mp	1	33:14	1	ובאמרי	ל			sicher	
+mp	1	33:15	2	ישיב	כד			sicher	suche.py: ישיב 27mal
+mp	1	33:15	12	חיו	ד כת ו	4mal mit ו geschrieben	Ez 3,21; Ez 18,28; Ez 33,15; Ez 33,16	sicher	
+mp	1	33:16	1	כל	ס רפ?	Seder		unsicher	Seder-Zeichen am rechten Rand bei der Zeile von 33,16; darunter blasse, abgeriebene Zahl in anderer Tinte (רפ + unklarer Buchstabe)
+mp	1	33:16	2	חטאתו	תיו ק	Qere: חטאתיו		sicher	am Rand nur „תיו ק“ geschrieben (Kringel über תו)
+mp	1	33:16	12	חיו	ד כת ו	4mal mit ו geschrieben	Ez 3,21; Ez 18,28; Ez 33,15; Ez 33,16	sicher	
+mp	1	33:18	6,7	ומת בהם	ל			sicher	Kringel vor בהם am Zeilenanfang
+mp	1	33:19	1	ובשוב	ד		Ez 3,20; Ez 18,24; Ez 18,27; Ez 33,19	sicher	
+mp	1	33:20	8	אשפוט	ב מל		Ez 11,10; Ez 33,20	sicher	
+mm	oben	33:20	8	אשפוט	אשפוט ב מל וסימנהון בחרב תפלו איש כדרכיו		בחרב תפלו = Ez 11,10 | איש כדרכיו = Ez 33,20	sicher	
+mp	1	33:21	5	בעשרי	ב חס		Ez 29,1; Ez 33,21	sicher	Gen 8,5 בעשירי plene
+mp	1	33:21	14	הכתה	ב		Ez 33,21; Ez 40,1	sicher	
+mm	oben	33:21	14	הכתה	הכתה ב וחסירין לגלותנו וחבירו	2mal und defektiv	לגלותנו וחבירו = Ez 33,21; Ez 40,1	sicher	
+mp	1	33:22	1,2	ויד יהוה	ג		1Kön 18,46; Ez 3,14; Ez 33,22	sicher	zwei Kringel, zwischen ויד und יהוה und vor היתה; mit היתה nur 2mal
+mp	1	33:22	7	בוא	יג מל וכל יהוש וכתב דכות	13mal plene; ganz Josua und die Ketuvim ebenso	Gen 39,16; Gen 43,25; Lev 25,22; 1Sam 9,6; 1Sam 9,15; 2Sam 3,35; 2Sam 15,28; 2Kön 16,11; Ez 33,22; Ez 33,22; Ez 38,18; Joel 3,4; Mal 3,23	sicher	Belege = Infinitive außerhalb Josua/Ketuvim; Imperative (Gen 24,31; 2Sam 16,21; Jes 2,10; 30,8) nicht gezählt
+mp	1	33:22	16,17	ויפתח פי	ל			sicher	
+mm	oben	33:25	11	ועינכם	ועיניכם ב חד חס וחד מל ועיניכם תשאו אל גלוליכם ועיניכם תראינה ואתם וחד חלוף אל תחוס ענכם	2mal, eines defektiv, eines plene; eine Abweichung: ועינכם אל תחס	ועיניכם תשאו אל גלוליכם = Ez 33,25 | ועיניכם תראינה ואתם = Mal 1,5 | אל תחוס = Gen 45,20	sicher	letztes Wort wohl עינכם, Buchstaben eng; kein mp zu diesem Wort; Kringel ohne Note auf diesem Blatt: vor ישבי 33,24 und nach לכן 33,25
+mp	2	33:27	3	אלהם	כט חס בנב	29mal defektiv in den Propheten		sicher	suche.py bestätigt 29
+mm	unten	33:27	3	אלהם	אלהם כט חס בנביאייה ויקרא יהושע וחבר רדפו לא אמשל ושלאחריו לכו חקרו ושלאחריו לכו חקריו ושלאחריו אל אחי וירא כל ישראל ויועץ איזה הדרך ויקבץ ויפל המבלי אין מה משפט הלא אמרה תבקשון רכב סוס ויקבץ יהוא מחזיקים ויצא אלהם אליקים וגלותי ערותך את זקני ישראל שקוצי מה הבמה על הדם ושלאחריו דבר אלהם ראש פסוק ואמרת אלהם ריש פסוק ואמרת אלהם ריש פסוק דזכריה	אלהם 29mal defektiv in den Propheten	ויקרא יהושע וחבר = Jos 6,6; Jos 23,2 | רדפו = Ri 3,28 | לא אמשל ושלאחריו = Ri 8,23; Ri 8,24 | לכו חקרו ושלאחריו = Ri 18,2; Ri 18,4 | אל אחי = Ri 19,23 | וירא כל ישראל = 1 Kön 12,16 | ויועץ = 1 Kön 12,28 | איזה הדרך = 1 Kön 13,12 | ויקבץ = 1 Kön 22,6 | ויפל = 2 Kön 1,2 | המבלי אין = 2 Kön 1,3 | מה משפט = 2 Kön 1,7 | הלא אמרה = 2 Kön 2,18 | תבקשון = 2 Kön 6,19 | רכב סוס = 2 Kön 9,19 | ויקבץ יהוא = 2 Kön 10,18 | מחזיקים = 2 Kön 12,8 | ויצא אלהם אליקים = 2 Kön 18,18 | וגלותי ערותך = Ez 16,37 | את זקני ישראל = Ez 20,3 | שקוצי = Ez 20,7 | מה הבמה = Ez 20,29 | על הדם ושלאחריו = Ez 33,25; Ez 33,27 | דבר אלהם ראש פסוק = Ez 37,19 | ואמרת אלהם ריש פסוק דזכריה = Sach 1,3	unsicher	zwei Doppelschreibungen (לכו חקרו ושלאחריו; ואמרת אלהם ריש פסוק); 1Kön 12,16 und Ez 33,25 haben im Text אליהם; nicht genannt: Jos 9,8 und 2Kön 18,19; „רדפו“ und „וגלותי ערותך“ undeutlich geschrieben
+mp	2	33:27	16,17	ואשר על	ב		2Kön 10,5; Ez 33,27	sicher	
+mp	2	33:27	22	לאכלו	ב		Ez 33,27; Ijob 20,21	sicher	
+mp	2	33:27	24,25	במצדות ובמערות	ל			sicher	Kringel zwischen במצדות und ובמערות; ובמערות auch allein einmalig
+mp	2	33:28	6,7,8	ונשבת גאון עזה	ל			sicher	Kringel zwischen ונשבת und גאון und am Zeilenende; Ez 30,18 ונשבת בה גאון עזה
+mp	2	33:29	12	תועבתם	ח			unsicher	Kringel über תועבתם; suche.py: תועבתם 3mal (Dtn 20,18; Ez 7,20; 33,29); Buchstabe ח, ה nicht ganz auszuschließen; auf gleicher Höhe in Spalte 3 Kringel über הנחלות 34,4 (2mal)
+mp	3	33:30	1,2,3	ואתה בן אדם	כד בסיפ	24mal im Buch		sicher	zwei Kringel; suche.py 23mal
+mp	3	33:30	25	היוצא	ד מל בנב	4mal plene in den Propheten	Ri 11,31; Jer 5,6; Ez 33,30	sicher	suche.py findet nur 3 in den Propheten
+mp	3	33:31	1	ויבואו	ל מל			sicher	zweiter Kringel über אליך (Gruppe ויבואו אליך)
+mp	3	33:31	11	ואותם	ב		Ez 10,22; Ez 33,31	sicher	
+mp	3	33:31	17,18	המה עשים	ה		Ex 36,4; 1Sam 8,8; Jer 7,17; Ez 8,13; Ez 33,31	sicher	
+mp	3	33:32	1	והנך	ל			sicher	וְהִנְּךָ so nur hier
+mp	3	33:32	7	ומטב	ב		Ez 33,32; Ps 119,68	sicher	mit ומטיב
+mp	3	33:33	1	ובבאה	ב		Ez 33,33; Est 9,25	sicher	
+mp	3	34:3	7	הבריאה	ב		Ez 34,3; Sach 11,16	sicher	
+mm	oben	34:3	7	הבריאה	הבריאה ב את החלב תאכלו כי הנה אנכי מקים רעה		את החלב תאכלו = Ez 34,3 | כי הנה אנכי מקים רעה = Sach 11,16	sicher	

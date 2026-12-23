@@ -1,0 +1,702 @@
+{
+ "mp": [
+  {
+   "stelle": "44:5",
+   "woerter": [
+    23
+   ],
+   "note": "תורתיו ק",
+   "de": "Zu lesen (Qere): „תורתיו“.",
+   "belege": [],
+   "bemerkung": "Im Text steht תורתו (Ketiv)."
+  },
+  {
+   "stelle": "44:6",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Num 17:25",
+    "1Sam 15:23",
+    "Ezek 2:8",
+    "Ezek 44:6"
+   ],
+   "bemerkung": "Gezählt ist מֶרִי, betont auf der ersten Silbe."
+  },
+  {
+   "stelle": "44:6",
+   "woerter": [
+    14
+   ],
+   "note": "ה בטע",
+   "de": "Fünfmal mit diesem Akzent.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht zu תועבותיכם unter dem Kringel: Das Wort steht nur viermal, mit diesem Akzent nur hier und Ez 14,6. Liest man ח, passt sie zu רב לכם in derselben Zeile (achtmal), dort aber mit verschiedenen Akzenten."
+  },
+  {
+   "stelle": "44:7",
+   "woerter": [
+    13
+   ],
+   "note": "ב ומל",
+   "de": "Zweimal, und plene geschrieben.",
+   "belege": [
+    "Num 28:26",
+    "Ezek 44:7"
+   ]
+  },
+  {
+   "stelle": "44:8",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:9",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ד בטע בסיפ",
+   "de": "Viermal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Ezek 28:25",
+    "Ezek 44:9",
+    "Ezek 45:18",
+    "Ezek 46:1"
+   ],
+   "bemerkung": "Gezählt ist כה אמר mit Zarqa am Versanfang."
+  },
+  {
+   "stelle": "44:9",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Form עֶרֶל mit Segol."
+  },
+  {
+   "stelle": "44:9",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Mit Segol; in Gen 17,14 steht וְעָרֵל."
+  },
+  {
+   "stelle": "44:10",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Sonst heißt es בתעות בני ישראל (Ez 44,15; 48,11)."
+  },
+  {
+   "stelle": "44:11",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Wortgruppe פקד mit אל: Jer 46,25; 50,18 (zweimal); Ez 44,11."
+  },
+  {
+   "stelle": "44:12",
+   "woerter": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Drei Kringel verbinden die Wortgruppe. Sonst steht נשאתי ידי להם."
+  },
+  {
+   "stelle": "44:13",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:13",
+   "woerter": [
+    15
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Ezek 43:8",
+    "Ezek 44:13"
+   ]
+  },
+  {
+   "stelle": "44:14",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 12:13",
+    "Jer 42:21",
+    "Ezek 44:14"
+   ]
+  },
+  {
+   "stelle": "44:15",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 27:9",
+    "Josh 3:3",
+    "Ezek 44:15"
+   ]
+  },
+  {
+   "stelle": "44:15",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ט בסיפ",
+   "de": "Neunmal in diesem Buch.",
+   "belege": [
+    "Ezek 2:3",
+    "Ezek 4:13",
+    "Ezek 6:5",
+    "Ezek 35:5",
+    "Ezek 37:21",
+    "Ezek 43:7",
+    "Ezek 44:9",
+    "Ezek 44:15",
+    "Ezek 48:11"
+   ]
+  },
+  {
+   "stelle": "44:16",
+   "woerter": [
+    1
+   ],
+   "note": "יט רא פס",
+   "de": "19-mal am Versanfang.",
+   "belege": []
+  },
+  {
+   "stelle": "44:17",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 29:22",
+    "Jer 3:16",
+    "Ezek 44:17"
+   ]
+  },
+  {
+   "stelle": "44:17",
+   "woerter": [
+    18
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Sam 5:9",
+    "Ezek 44:17"
+   ],
+   "bemerkung": "Gezählt ist וָבַיְתָה, „und drinnen“."
+  },
+  {
+   "stelle": "44:18",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 39:28",
+    "Ezek 44:18"
+   ]
+  },
+  {
+   "stelle": "44:18",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Auch ובצאתם (44,19) in derselben Zeile hat einen Kringel, aber keine eigene Note."
+  },
+  {
+   "stelle": "44:19",
+   "woerter": [
+    15
+   ],
+   "note": "ל חס",
+   "de": "Einmalig defektiv.",
+   "belege": []
+  },
+  {
+   "stelle": "44:19",
+   "woerter": [
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 44:19",
+    "Ps 17:14"
+   ],
+   "bemerkung": "In Dtn 26,4 steht וְהִנִּיחוֹ, „und er stelle ihn hin“."
+  },
+  {
+   "stelle": "44:19",
+   "woerter": [
+    19
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Mehrzahl לשכת mit und ohne Vorsilben: Ez 44,19; 45,5; 1 Chr 9,33."
+  },
+  {
+   "stelle": "44:20",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:20",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:20",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:20",
+   "woerter": [
+    10
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Exod 36:38",
+    "Exod 38:17",
+    "Exod 38:19",
+    "Exod 38:28",
+    "2Kgs 10:7",
+    "Ezek 1:22",
+    "Ezek 7:18",
+    "Ezek 27:30",
+    "Ezek 32:27",
+    "Ezek 44:20",
+    "Ps 139:17",
+    "Job 2:12",
+    "1Chr 12:33"
+   ]
+  },
+  {
+   "stelle": "44:22",
+   "woerter": [
+    13
+   ],
+   "note": "ל בסיפ",
+   "de": "Einmalig in diesem Buch.",
+   "belege": []
+  },
+  {
+   "stelle": "44:22",
+   "woerter": [
+    18
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Lev 21:7",
+    "Lev 21:7",
+    "2Sam 23:6",
+    "2Kgs 20:18",
+    "Isa 39:7",
+    "Jer 49:29",
+    "Ezek 22:25",
+    "Ezek 23:25",
+    "Ezek 44:22",
+    "Job 27:13"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Qamets."
+  },
+  {
+   "stelle": "44:23",
+   "woerter": [
+    10
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "44:24",
+   "woerter": [
+    5
+   ],
+   "note": "למשפט ק",
+   "de": "Zu lesen (Qere): „למשפט“.",
+   "belege": [],
+   "bemerkung": "Im Text steht לשפט (Ketiv)."
+  },
+  {
+   "stelle": "44:24",
+   "woerter": [
+    8
+   ],
+   "note": "ישפטוהו ק",
+   "de": "Zu lesen (Qere): „ישפטוהו“.",
+   "belege": [],
+   "bemerkung": "Im Text steht ושפטהו (Ketiv)."
+  },
+  {
+   "stelle": "44:24",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Lev 18:4",
+    "Lev 26:43",
+    "Ezek 5:6",
+    "Ezek 20:16",
+    "Ezek 44:24"
+   ]
+  },
+  {
+   "stelle": "44:25",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:25",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:25",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Auch ולאם in der Zeile darüber hat einen Kringel, aber keine eigene Note."
+  },
+  {
+   "stelle": "44:25",
+   "woerter": [
+    19
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 44:25",
+    "Hos 9:4"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Qamets."
+  },
+  {
+   "stelle": "44:26",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Gezählt ist יִסְפְּרוּ, „sie sollen zählen“. In derselben Zeile hat auch וביום (44,27) einen Kringel; וביום באו steht ebenfalls nur einmal."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "44:7",
+   "woerter": [
+    13
+   ],
+   "bemerkung": "Die Handschrift schreibt im Kopf בהקריבם und im Stichwort zu Ez 44,7 בהבריאכם statt בהביאכם.",
+   "teile": [
+    [
+     "בהקריבם ב ומל וסימנהון",
+     [],
+     "Zweimal, und plene geschrieben, und das sind die Stichworte."
+    ],
+    [
+     "וביום הבכורים בהקריבכם מנחה",
+     [
+      "Num 28:26"
+     ]
+    ],
+    [
+     "בהבריאכם בני נכר ערלי",
+     [
+      "Ezek 44:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:11",
+   "woerter": [
+    4,
+    5
+   ],
+   "teile": [
+    [
+     "כל לשון פקדות על קרי",
+     [],
+     "Alle Formen von „bestellen, heimsuchen“ liest man mit על,"
+    ],
+    [
+     "ב מ ד אל",
+     [],
+     "außer viermal mit אל."
+    ],
+    [
+     "אמון",
+     [
+      "Jer 46:25"
+     ]
+    ],
+    [
+     "מלך בבל",
+     [
+      "Jer 50:18"
+     ]
+    ],
+    [
+     "שנים בו",
+     [],
+     "Zweimal in diesem Vers."
+    ],
+    [
+     "פקדות",
+     [
+      "Ezek 44:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:15",
+   "woerter": [
+    11,
+    12
+   ],
+   "bemerkung": "Genannt sind nur acht der neun Stellen; Ez 35,5 fehlt.",
+   "teile": [
+    [
+     "כל סיפרא בית ישראל",
+     [],
+     "Im ganzen Buch steht בית ישראל,"
+    ],
+    [
+     "בר מן ט וסימנהון בני ישראל",
+     [],
+     "außer neunmal בני ישראל, und das sind die Stichworte."
+    ],
+    [
+     "שולח אני אותך",
+     [
+      "Ezek 2:3"
+     ]
+    ],
+    [
+     "ככה יאכלו",
+     [
+      "Ezek 4:13"
+     ]
+    ],
+    [
+     "ונתתי את פגרי",
+     [
+      "Ezek 6:5"
+     ]
+    ],
+    [
+     "ודבר אליהם",
+     [
+      "Ezek 37:21"
+     ]
+    ],
+    [
+     "אשר אשכן שם",
+     [
+      "Ezek 43:7"
+     ]
+    ],
+    [
+     "לכל בן נכר",
+     [
+      "Ezek 44:9"
+     ]
+    ],
+    [
+     "והכהנים הלוים",
+     [
+      "Ezek 44:15"
+     ]
+    ],
+    [
+     "לכהנים המקדש",
+     [
+      "Ezek 48:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:17",
+   "woerter": [
+    10,
+    11
+   ],
+   "teile": [
+    [
+     "ולא יעלה ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "לא תזרע ולא",
+     [
+      "Deut 29:22"
+     ]
+    ],
+    [
+     "לא יאמרו עוד ארון",
+     [
+      "Jer 3:16"
+     ]
+    ],
+    [
+     "צמר",
+     [
+      "Ezek 44:17"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:19",
+   "woerter": [
+    17
+   ],
+   "teile": [
+    [
+     "והניחו ב וסימנהון",
+     [],
+     "Zweimal, und das sind die Stichworte."
+    ],
+    [
+     "והניחו אותם",
+     [
+      "Ezek 44:19"
+     ]
+    ],
+    [
+     "ישבעו בנים והניחו יתרם לעולליהם",
+     [
+      "Ps 17:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:23",
+   "woerter": [
+    1,
+    2
+   ],
+   "bemerkung": "Im Stichwort zu Ez 44,23 steht ינצ statt יורו, wohl unter dem Einfluss von ינאצון davor; gemeint sein kann nur dieser Vers, denn es gibt nur vier Stellen.",
+   "teile": [
+    [
+     "ואת עמי ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ואת עמי ינאצון",
+     [
+      "Jer 33:24"
+     ]
+    ],
+    [
+     "ואת עמי ינצ",
+     [
+      "Ezek 44:23"
+     ]
+    ],
+    [
+     "וישלחו ויאספו",
+     [
+      "1Sam 5:11"
+     ]
+    ],
+    [
+     "וישלחו",
+     [
+      "1Sam 5:10"
+     ]
+    ]
+   ]
+  }
+ ]
+}

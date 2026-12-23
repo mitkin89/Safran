@@ -1,0 +1,50 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	43:11	26	וישמרו	ל			sicher	Mit Verbindungs-Waw und Chireq einmal (sonst וַיִּשמרו Ps 59,1; Neh 12,45)
+mp	1	43:12	4,5,6	על ראש ההר	ה		Ex 34,2; 1 Sam 26,13; 2 Kön 1,9; Jes 30,17; Ez 43,12	unsicher	Zwei Noten ה ה nebeneinander, Kringel zwischen על ראש und zwei Kringel zwischen ראש ההר; die erste auf die ganze Gruppe bezogen
+mp	1	43:12	5,6	ראש ההר	ה		Ex 34,2; 1 Sam 26,13; 2 Kön 1,9; Jes 30,17; Ez 43,12	unsicher	Zweites ה derselben Zeile; ראש ההר steht zusammen mit אל 11mal, mit על 5mal; vielleicht Doppelsetzung
+mp	1	43:12	11,12	קדש קדשים	ה בנביא ובכתוב	fünfmal in Propheten und Schriften	Ez 43,12; Ez 45,3; Ez 48,12; Dan 9,24; 1 Chr 23,13	sicher	Punkt statt Kringel vor קדשים (Gruppe über den Zeilenwechsel); ה dem ח ähnlich, Zahl paßt zu ה
+mp	1	43:13	13,14	אל שפתה	ד בליש	viermal in dieser Wortgruppe (אל mit שפה, sonst על)	Ez 43,13; Ez 47,7; Spr 27,2; 2 Chr 4,2	sicher	Siehe Masora magna oben
+mm	oben	43:13	13,14	אל שפתה	כל לשון שפת שפתו שפם על ב מ ד אל וגבולה אל שפתה בשובני והנה אל שפת משפתו אל שפתו עגול דדב ימים נכרי ואל שפתיך	alle Formen von שפה/שפם stehen mit על, ausgenommen (בר מן) vier mit אל; דדב ימים = „der Chronik“	וגבולה אל שפתה = Ez 43,13 | בשובני והנה אל שפת = Ez 47,7 | משפתו אל שפתו עגול = 2 Chr 4,2 | נכרי ואל שפתיך = Spr 27,2	sicher	Zweites Wort der Reihe שפתו oder שפתי; Anfang der 2. Zeile (ימים) etwas verwischt
+mp	1	43:13	19	גב	ל			sicher	גַּב mit Patach einmal (גֵּב/גַּב auch Ez 16,24 גֶּב)
+mp	1	43:14	1	ומחיק	ל			sicher	
+mp	1	43:14	3,4	עד העזרה	ב		Ez 43,14 (2x)	sicher	Linker Rand (zwischen Spalte 1 und 2), Kringel über העזרה
+mp	1	43:14	11	ומהעזרה	ל			sicher	
+mp	1	43:14	13,14	עד העזרה	ב		Ez 43,14 (2x)	sicher	Zweites Vorkommen im Vers, eigene Note rechts
+mp	1	43:15	1	וההראל	ל			sicher	
+mp	1	43:15	4	ומהאראיל	ל וכת	einmal und so geschrieben		sicher	Schreibung im Text des Codex: ומהאראיל
+mp	1	43:16	1,2	והאראיל	והאריאל ק	Qere והאריאל		sicher	
+mp	1	43:16	12	רבעיו	ל			sicher	
+mp	1	43:17	10	רבעיה	ל			sicher	
+mp	1	43:17	16	והחיק	ל			sicher	
+mp	1	43:17	20	ומעלתהו	ב			unsicher	Kein Kringel in der Zeile סביב ומעלתהו פנות קדים erkennbar; ומעלתהו und פנות קדים stehen je nur einmal, פנות 8mal. Zuordnung offen; פנות als Infinitiv: Ez 43,17 und Mal 2,13?
+mp	2	43:18	9,10	אלה חקות	ט		Jer 5,24; Jer 10,3; Jer 31,35; Jer 33,25; Ez 43,18; Ez 44,5; Ez 46,14; Mi 6,16; Hi 38,33	sicher	Kringel zwischen אלה und חקות; zählt חֻקּוֹת (mit defektivem חקת Jer 31,35 neun)
+mp	2	43:18	13	העשותו	ב מל	zweimal plene	Ez 43,18	unsicher	Diese Form (Nifal-Infinitiv mit Suffix, plene) nur hier gefunden; zweite Stelle nicht belegt. Kringel eindeutig über העשותו
+mp	2	43:18	17	ולזרק	ל			sicher	Steht zwischen Spalte 2 und 3; Kringel auch über ויכלו und והיה ביום (43:27) ohne eigene Note – das ל könnte auch dafür gelten
+mp	2	43:19	3,4	הכהנים הלוים	יג		Dtn 17,9; Dtn 17,18; Dtn 24,8; Jos 8,33; Ez 43,19; Esr 10,5; Neh 10,29; Neh 10,35; Neh 11,20; 1 Chr 9,2; 2 Chr 5,5; 2 Chr 23,18; 2 Chr 30,27	sicher	Kringel am Zeilenende
+mm	unten	43:19	3,4	הכהנים הלוים	הכהנים הלוים יג ובאת אל הכהנים והיה כשבתו השמר בנגע הצרעת וכל ישראל וזקניו ונתתה אל הכהנים והיושבים הראשנים העלו אתם וישם יהוידע פקדות ויברכו את העם ויקם עזרא והגורלות הפלנו ושאר העם ושאר ישראל		ובאת אל הכהנים = Dtn 17,9 | והיה כשבתו = Dtn 17,18 | השמר בנגע הצרעת = Dtn 24,8 | וכל ישראל וזקניו = Jos 8,33 | ונתתה אל הכהנים = Ez 43,19 | והיושבים הראשנים = 1 Chr 9,2 | העלו אתם = 2 Chr 5,5 | וישם יהוידע פקדות = 2 Chr 23,18 | ויברכו את העם = 2 Chr 30,27 | ויקם עזרא = Esr 10,5 | והגורלות הפלנו = Neh 10,35 | ושאר העם = Neh 10,29 | ושאר ישראל = Neh 11,20	sicher	
+mp	2	43:20	4,7,11	על ואל ואל	יד פסוק על אל אל	14 Verse mit על … אל … אל		sicher	Kein Kringel, Versnote; Zahl deutlich יד
+mm	oben	43:20	14	וחטאת	וחטאת ג וסימנהון וחטאת על המזבח וחטאת אתו וחטאת את המקדש		וחטאת על המזבח = Ex 29,36 | וחטאת אתו = Ez 43,20 | וחטאת את המקדש = Ez 45,18	sicher	
+mp	2	43:20	15	אותו	ב מל בסיפ	zweimal plene in diesem Buch	Ez 17,17; Ez 43,20	sicher	
+mp	2	43:21	9	למקדש	ג		Ez 43,21; Ez 45,4; 1 Chr 28,10	sicher	Mit Artikel (לַמִּקדש)
+mp	2	43:22	8	וחטאו	ל			sicher	Num 19,19 ist וְחִטְּאוֹ
+mp	2	43:22	12	חטאו	ל			sicher	Piel; im Qal öfter. Zwei ל nebeneinander für diese Zeile
+mp	2	43:23	1	בכלותך	ל			sicher	
+mp	2	43:24	1	והקרבתם	ל			unsicher	Kringel und ל eindeutig; וְהִקרַבתֶּם steht aber 13mal (Num 16,17 auch mit לפני יהוה), einmal nur in den Propheten
+mp	2	43:24	10	עלה	ה חס בסיפ	fünfmal defektiv in diesem Buch	Ez 40,38; Ez 43,24; Ez 44,11; Ez 45,25; Ez 46,4	sicher	ה/ח schwer zu scheiden; Zahl paßt zu ה (עלה mit Vorsilben)
+mp	2	43:25	7,8,9	ופר בן בקר	ב		Lev 23,18; Ez 43,25	sicher	Kringel zwischen ופר und בן und am Zeilenanfang vor בקר
+mm	oben	43:25	7,8,9	ופר בן בקר	ופר בן בקר ב והקרבתם על הלחם שבעת ימים		והקרבתם על הלחם = Lev 23,18 | שבעת ימים = Ez 43,25	sicher	
+mp	3	43:26	9,10	ידו	ידיו ק	Qere ידיו		sicher	
+mp	3	43:27	1	Seder	ס כו	Seder 26		sicher	Großes verziertes ס am linken Rand mit Zeichen darüber, darunter כו in blasserer Tinte; Zeile ומלאו ידו ויכלו
+mp	3	43:27	13	עולותיכם	ל מל	einmal plene		sicher	Kringel auch über הם מזרע (43:19,6.7 – einmal) in Spalte 2 auf gleicher Höhe; das ל könnte auch dorthin gehören
+mp	3	43:27	16	ורצאתי	ל כת א	einmal, mit א geschrieben		sicher	
+mp	3	44:1	1	וישב	כה			sicher	
+mp	3	44:1	10	סגור	ה		Ez 44,1; Ez 44,2 (2x); Ez 46,1; Hi 41,7	sicher	Ohne זהב סגור und Hos 13,8/Hi 28,15
+mp	3	44:2	9	יפתח	ה		Ez 44,2; Ez 46,1 (2x); Hi 12,14; Hi 32,19	sicher	Note einem ת ähnlich; Kringel über יפתח am Zeilenende und zwischen הזה und סגור (letzterer ohne eigene Note). Zahl nach der Masora magna unten
+mm	unten	44:2	9	יפתח	יפתח ה ויאמר אלי יהוה וביום השבת יפתח וביום החדש יסגר על איש הנה בטני כיין לא		ויאמר אלי יהוה = Ez 44,2 | וביום השבת יפתח = Ez 46,1 | וביום החדש = Ez 46,1 | יסגר על איש = Hi 12,14 | הנה בטני כיין לא = Hi 32,19	sicher	
+mp	3	44:2	12	יבא	ל חס בסיפ	einmal defektiv in diesem Buch		sicher	Geschrieben חס mit Schlußstrich; zwischen Spalte 2 und 3
+mp	3	44:2	21	סגור	ה		Ez 44,1; Ez 44,2 (2x); Ez 46,1; Hi 41,7	sicher	
+mp	3	44:3	12	אלם	יג מל א חס בצור הבית	dreizehn: plene; einmal defektiv im Abschnitt „Gestalt des Hauses“ (צורת הבית)		unsicher	Zahl יג und Wortlaut deutlich; Zählung (אולם plene 13mal, אֻלם defektiv öfter) nicht eindeutig nachvollziehbar
+mp	3	44:4	16,17,18	ואפל אל פני	ב		Ez 43,3; Ez 44,4	sicher	Kringel zwischen אל und פני; siehe Masora magna oben
+mm	oben	44:4	17,18	אל פני	אל פני ב וכמראה המראה ויביאני דרך שער הצפון		וכמראה המראה = Ez 43,3 | ויביאני דרך שער הצפון = Ez 44,4	sicher	Gilt für ואפל אל פני
+mp	3	44:5	10	ובאזניך	ג		Ez 3,10; Ez 40,4; Ez 44,5	sicher	Weiterer Kringel über לבך am Ende der Zeile darüber, ohne eigene Note
+mp	3	44:5	11	שמע	ג	dreimal mit Qamets	Ez 3,10; Ez 40,4; Ez 44,5	sicher	Qamets unter dem Zahlbuchstaben

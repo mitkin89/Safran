@@ -1,0 +1,890 @@
+{
+ "mp": [
+  {
+   "stelle": "26:3",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 5:8",
+    "Ezek 26:3",
+    "Ezek 28:22"
+   ]
+  },
+  {
+   "stelle": "26:3",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:4",
+   "woerter": [
+    2
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "2Kgs 25:10",
+    "2Chr 8:5",
+    "Isa 26:1",
+    "Ezek 26:4",
+    "Ps 51:20",
+    "Lam 2:7",
+    "Neh 2:13",
+    "Neh 4:1"
+   ],
+   "bemerkung": "Stellen nach der Masora magna; gezählt ist die Mehrzahl, auch mit Vorsatz. Außerhalb von Jeremia findet sie sich auch Hld 5,7."
+  },
+  {
+   "stelle": "26:4",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort findet sich nur hier."
+  },
+  {
+   "stelle": "26:6",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:7",
+   "woerter": [
+    19,
+    20,
+    21
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:9",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:9",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:9",
+   "woerter": [
+    4
+   ],
+   "note": "ל כת כן",
+   "de": "Einmalig, so geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "26:9",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort findet sich nur hier."
+  },
+  {
+   "stelle": "26:10",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:10",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig mit Patach.",
+   "belege": [],
+   "bemerkung": "Unter dem ל steht ein Patach: So mit Patach nur hier."
+  },
+  {
+   "stelle": "26:10",
+   "woerter": [
+    10
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "Ezek 26:10",
+    "Ezek 26:12",
+    "Ezek 27:11"
+   ],
+   "bemerkung": "In Ez 27,11 steht das Wort zweimal."
+  },
+  {
+   "stelle": "26:10",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:10",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:11",
+   "woerter": [
+    6
+   ],
+   "note": "ל ומל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "26:12",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "So punktiert nur hier."
+  },
+  {
+   "stelle": "26:12",
+   "woerter": [
+    6
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "Ezek 26:10",
+    "Ezek 26:12",
+    "Ezek 27:11"
+   ],
+   "bemerkung": "In Ez 27,11 steht das Wort zweimal."
+  },
+  {
+   "stelle": "26:12",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:13",
+   "woerter": [
+    1
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Lev 26:6",
+    "Isa 13:11",
+    "Jer 7:34",
+    "Jer 48:35",
+    "Ezek 7:24",
+    "Ezek 23:27",
+    "Ezek 23:48",
+    "Ezek 26:13",
+    "Ezek 30:10",
+    "Ezek 30:13",
+    "Ezek 34:25",
+    "Hos 1:4",
+    "Hos 2:13"
+   ]
+  },
+  {
+   "stelle": "26:13",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:13",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:13",
+   "woerter": [
+    7
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Exod 23:13",
+    "Isa 60:18",
+    "Isa 65:19",
+    "Jer 6:7",
+    "Jer 33:10",
+    "Ezek 19:9",
+    "Ezek 26:13",
+    "Nah 2:14",
+    "Job 37:4",
+    "Neh 6:7"
+   ]
+  },
+  {
+   "stelle": "26:15",
+   "woerter": [
+    5
+   ],
+   "note": "י מל",
+   "de": "Zehnmal plene.",
+   "belege": [],
+   "bemerkung": "Gezählt ist צור mit Cholem und Waw, auch mit Vorsatz; die zehn Stellen stehen bei 27,3."
+  },
+  {
+   "stelle": "26:16",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Exod 31:10",
+    "Exod 35:19",
+    "Exod 39:41",
+    "Lev 8:30",
+    "Ezek 26:16"
+   ],
+   "bemerkung": "In Ex 31,10 steht die Verbindung dreimal."
+  },
+  {
+   "stelle": "26:16",
+   "woerter": [
+    18
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 26:16",
+    "Zeph 1:13",
+    "Eccl 10:6"
+   ],
+   "bemerkung": "Gezählt ist die Form mit zwei Tsere."
+  },
+  {
+   "stelle": "26:16",
+   "woerter": [
+    20
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 27:3",
+    "Ezek 26:16",
+    "Ezek 32:10",
+    "Job 7:18"
+   ]
+  },
+  {
+   "stelle": "26:17",
+   "woerter": [
+    1
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Exod 18:22",
+    "Num 4:25",
+    "Num 11:17",
+    "Num 14:33",
+    "Ezek 14:10",
+    "Ezek 26:17",
+    "Ezek 27:32",
+    "Ezek 44:10",
+    "Ezek 44:12",
+    "Ezek 44:13"
+   ]
+  },
+  {
+   "stelle": "26:17",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:17",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:17",
+   "woerter": [
+    21,
+    22
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 25:10",
+    "Ezek 26:17"
+   ],
+   "bemerkung": "Der Kringel steht zwischen den beiden Wörtern."
+  },
+  {
+   "stelle": "26:17",
+   "woerter": [
+    22
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Num 13:32",
+    "Ezek 26:17"
+   ]
+  },
+  {
+   "stelle": "26:18",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:19",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 20:16",
+    "Ezek 26:19"
+   ]
+  },
+  {
+   "stelle": "26:19",
+   "woerter": [
+    14
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 2:1",
+    "2Chr 35:14",
+    "Ezek 26:19"
+   ]
+  },
+  {
+   "stelle": "26:20",
+   "woerter": [
+    1
+   ],
+   "note": "ס יה",
+   "de": "Seder: Hier beginnt ein Leseabschnitt, der 15.",
+   "belege": [],
+   "bemerkung": "Die Zahl יה (15) steht in blasserer Tinte unter dem ס."
+  },
+  {
+   "stelle": "26:20",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 44:7",
+    "Ezek 26:20"
+   ]
+  },
+  {
+   "stelle": "26:20",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:21",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 26:21",
+    "Ezek 27:36"
+   ],
+   "bemerkung": "Gezählt ist die weibliche Form."
+  },
+  {
+   "stelle": "26:21",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:21",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:2",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "כד בסיפ",
+   "de": "24-mal in diesem Buch.",
+   "belege": [],
+   "bemerkung": "So steht es in Ezechiel 23-mal; auf 24 kommt man, wenn אתה בן אדם ohne Waw (Ez 43,10) mitzählt."
+  },
+  {
+   "stelle": "27:3",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "הישבת ק",
+   "de": "Zu lesen (Qere): „הישבת“.",
+   "belege": []
+  },
+  {
+   "stelle": "27:3",
+   "woerter": [
+    6
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort findet sich nur hier."
+  },
+  {
+   "stelle": "27:3",
+   "woerter": [
+    17
+   ],
+   "note": "י מל",
+   "de": "Zehnmal plene.",
+   "belege": [
+    "1Kgs 5:15",
+    "Isa 8:16",
+    "Ezek 26:15",
+    "Ezek 27:3",
+    "Ezek 27:8",
+    "Ezek 28:12",
+    "Hos 9:13",
+    "Ps 83:8",
+    "Ps 87:4"
+   ],
+   "bemerkung": "In Ez 27,3 steht das Wort zweimal. In Jes 8,16 ist es kein Ortsname."
+  },
+  {
+   "stelle": "27:4",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "So punktiert nur hier."
+  },
+  {
+   "stelle": "27:5",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:6",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:6",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:6",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "So punktiert nur hier."
+  },
+  {
+   "stelle": "27:6",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "כתיים ק",
+   "de": "Zu lesen (Qere): „כתיים“.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "26:4",
+   "woerter": [
+    2
+   ],
+   "unsicher": true,
+   "bemerkung": "Gezählt ist die Mehrzahl; die drei Ausnahmen in Jeremia haben die Einzahl חומת. שוורה ist undeutlich, gemeint ist wohl בצורה. Bei שבר ist auch Hld 5,7 (שמרי) erwogen worden.",
+   "teile": [
+    [
+     "חמות ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "נתצו",
+     [
+      "2Kgs 25:10"
+     ]
+    ],
+    [
+     "עיר",
+     [
+      "Isa 26:1"
+     ]
+    ],
+    [
+     "ושחתו",
+     [
+      "Ezek 26:4"
+     ]
+    ],
+    [
+     "שבר",
+     [
+      "Neh 2:13"
+     ]
+    ],
+    [
+     "ארוכה",
+     [
+      "Neh 4:1"
+     ]
+    ],
+    [
+     "היטיבה ברצונך",
+     [
+      "Ps 51:20"
+     ]
+    ],
+    [
+     "בת חורון",
+     [
+      "2Chr 8:5"
+     ]
+    ],
+    [
+     "זנח יהוה מזבחו",
+     [
+      "Lam 2:7"
+     ]
+    ],
+    [
+     "וכל ירמיהו דכותהון ב מ ג",
+     [],
+     "Und in ganz Jeremia ebenso, außer dreimal:"
+    ],
+    [
+     "חומות שוורה",
+     [
+      "Jer 15:20"
+     ]
+    ],
+    [
+     "דדמשק",
+     [
+      "Jer 49:27"
+     ]
+    ],
+    [
+     "נפלה",
+     [
+      "Jer 51:44"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "26:10",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "חומותיך ד מל",
+     [],
+     "Viermal plene."
+    ],
+    [
+     "תרעשנה חומותיך",
+     [
+      "Ezek 26:10"
+     ]
+    ],
+    [
+     "ושללו חילך ובזזו",
+     [
+      "Ezek 26:12"
+     ]
+    ],
+    [
+     "בני ארוד וחילך שנים בפסוקה",
+     [
+      "Ezek 27:11"
+     ],
+     "Zweimal in diesem Vers."
+    ],
+    [
+     "דובנו בני נכר חמתיך חס דחס",
+     [
+      "Isa 60:10"
+     ],
+     "In diesem Vers ganz defektiv: חמתיך."
+    ],
+    [
+     "ושאר חומתיך כות",
+     [
+      "Isa 49:16",
+      "Isa 60:18",
+      "Isa 62:6"
+     ],
+     "Und die übrigen sind חומתיך geschrieben."
+    ]
+   ]
+  },
+  {
+   "stelle": "26:16",
+   "woerter": [
+    10,
+    11
+   ],
+   "unsicher": true,
+   "bemerkung": "Das Bezugswort ואת בגדי ist nicht genannt; es ergibt sich aus den Stichworten und der Randnote „siebenmal“. ותנית ist undeutlich; „der zweite und dritte“ meint wohl die beiden anderen Verse mit השרד.",
+   "teile": [
+    [
+     "השרד ג בו",
+     [
+      "Exod 31:10"
+     ],
+     "Bei השרד dreimal in einem Vers."
+    ],
+    [
+     "השרד ותנית ותלית דפסוק",
+     [
+      "Exod 35:19",
+      "Exod 39:41"
+     ],
+     "Bei השרד [ … ] und das dritte im Vers.",
+     "partial"
+    ],
+    [
+     "משמן המשחה",
+     [
+      "Lev 8:30"
+     ]
+    ],
+    [
+     "רקמתם",
+     [
+      "Ezek 26:16"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "26:19",
+   "woerter": [
+    14
+   ],
+   "bemerkung": "Im Bibeltext ist Ex 30,8 defektiv geschrieben (ובהעלת).",
+   "teile": [
+    [
+     "בהעלות ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "עליך את תהום",
+     [
+      "Ezek 26:19"
+     ]
+    ],
+    [
+     "את אליהו בסערה",
+     [
+      "2Kgs 2:1"
+     ]
+    ],
+    [
+     "העלה",
+     [
+      "2Chr 35:14"
+     ]
+    ],
+    [
+     "וחד ובהעלות",
+     [
+      "Exod 30:8"
+     ],
+     "Und einmal ובהעלות."
+    ]
+   ]
+  },
+  {
+   "stelle": "26:20",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "תחתיות ז ומל",
+     [],
+     "Siebenmal, und plene geschrieben."
+    ],
+    [
+     "נתתני",
+     [
+      "Josh 15:19"
+     ]
+    ],
+    [
+     "שתני",
+     [
+      "Ps 88:7"
+     ]
+    ],
+    [
+     "והורדתיך",
+     [
+      "Ezek 26:20"
+     ]
+    ],
+    [
+     "רנו שמים",
+     [
+      "Isa 44:23"
+     ]
+    ],
+    [
+     "נהה",
+     [
+      "Ezek 32:18"
+     ]
+    ],
+    [
+     "עילם",
+     [
+      "Ezek 32:24"
+     ]
+    ],
+    [
+     "קראתי שמך",
+     [
+      "Lam 3:55"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "27:2",
+   "woerter": [
+    5,
+    6
+   ],
+   "teile": [
+    [
+     "על צר ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ואתה בן אדם שא על צר קינה",
+     [
+      "Ezek 27:2"
+     ]
+    ],
+    [
+     "מי יעץ זאת על צר",
+     [
+      "Isa 23:8"
+     ]
+    ]
+   ]
+  }
+ ]
+}

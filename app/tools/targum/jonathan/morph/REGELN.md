@@ -47,3 +47,57 @@ Je Vers eine Kopfzeile `# 1:1`, dann je Wort eine Zeile `Nummer Teil+Teil…`, j
 - Ist der Text verschrieben, folgt auch das Lexem dem gemeinten Wort; die Anmerkung nennt beides.
 - Vor einem neuen Lexem auch ähnliche Schreibungen suchen (נימוס steht als נמוס, מארה als מאירה im Lexikon).
 - Zweite Lesung als Probe, ohne Kenntnis der ersten (`BLIND=1 python3 zeigen.py …`): Hosea 7, Amos 2, Micha 6, Sacharja 9, Maleachi 2, zusammen 1.369 Wörter; Lexem 99,1 %, Form 98,6 %, alles zusammen 97,8 % gleich. Die 30 Abweichungen sind einzeln entschieden.
+
+## Auftrag für Leser ab Josua
+1. REGELN.md ganz lesen, dann als Muster etwa 150 Zeilen aus `lesung/Haggai.1-2.txt`.
+2. Je Kapitel `python3 zeigen.py <Buch> <Kapitel>` in den eigenen Ordner unter /tmp/tj6/ ausgeben und lesen. „gelesen:“ = dieselbe Form in den schon fertigen Büchern, bei mehreren mit Häufigkeit; „ähnlich gelesen:“ = gleiche Konsonanten, andere Vokale. Beides nur Vorschlag, der Vers entscheidet.
+3. Eine Datei je zugeteiltem Abschnitt: `lesung/<Buch>.<von>-<bis>.txt`; kapitelweise schreiben, damit bei Abbruch nichts verloren geht.
+4. Vor einem neuen Lexem `lex.py` (auch andere Schreibung, Wurzel, `en:`) und `python3 abgleich.py neu | grep …`: schon angesetzte neue Lexeme genau gleich übernehmen (Lexem/Wurzel/Bedeutung).
+5. Eigennamen: steht der Name im Lexikon, die Nummer nehmen und bei Bedarf `% DE Nummer=Name`; sonst `=Name//Deutsche Form` mit `nmpr`. Mehrteilige Ortsnamen (בית חורון, קרית יערים): jedes Wort mit demselben Namenslexem `=בית_חורון//Bet_Choron`; steht der Name im Lexikon (קרית ארבע 52f), die Nummer. Übersetzt der Targum den Namen (מישר, רמתא als „Ebene, Höhe“), dann das gewöhnliche Wort. Stammesbezeichnung ראובן, גד usw. `nmpr`; „Kanaaniter, Chittiter“ mit Artikel-Endung `subs`.
+6. Zahlen: `numr.<Genus>.<Status>`; das Genus ist das des Gezählten (עַסְרָא גֻּבְרִין = m). „erster, zweiter“ `adjv`. עסר nach Einer („elf bis neunzehn“) ebenfalls `numr`. מאה und אלף als Zahl immer `numr` mit eigenem Genus: מאה `f`, אלף `m`.
+7. Prüfen mit `pruefen.py`: 0 Fehler, 0 fehlend, keine fehlende Bedeutung. Danach die eigene Datei einmal auf Genus, Status und Stamm durchsehen.
+8. Nur die eigene Datei und den eigenen Ordner beschreiben; kein git; keine Skripte, die Bestimmungen erzeugen (nur Nummerierung und Zeichenfolge dürfen automatisch sein); keine weiteren Agenten.
+9. Bericht: höchstens 10 Zeilen, nur Zweifel, vermutete Druckfehler, uneindeutige Regeln.
+
+## Festlegungen aus Josua und Richter
+- כל vor ד („alles, was“) `c`. מכא „von hier“ ungetrennt 498. אפך „fliehen“ 293, הפך „umkehren, zerstören“ 3c4.
+- Chiwwiter `=חואי//Chiwwiter`; Ajalon 5c0, Elon `=אילון//Elon`; Tabor b09; Pinchas 8ef; Issachar 62e; Binjamin 6c6; Rama `=רמתא//Rama`; Baschan `=מתנן//Baschan`.
+- זמן „Mal“ feminin, „Zeit, Frist“ maskulin. רתיך immer feminin.
+- Völkernamen mit Endung ‑אה/‑אי `subs`, ohne Endung `nmpr`.
+- Grenzbeschreibungen: נָפֵק, סָלֵק, נָחִית Partizip; נְפַק, סְלֵיק, נְחַת Perfekt, je nach Vokalen.
+- Zweite Lesung als Probe ohne Kenntnis der ersten: Josua 2 und 7, Richter 5 (Deboralied) und 14, zusammen 2.162 Wörter; Lexem 99,1 %, Form 97,5 %, alles zusammen 97,1 % gleich. Die meisten der 63 Abweichungen sind Ansatzfragen (Itpeel oder Itpaal, Genus); sechs Stellen wurden berichtigt oder mit einer Anmerkung versehen.
+- דיל + Suffix „mein, dein“ 2b1 `prep~…`; ירדנא 3ae `nmpr`; דלמא 13d `conj`. Zweiteilige Bücher: Dateien `lesung/I_Kings.<von>-<bis>.txt`, Aufruf `python3 zeigen.py "I Kings" 1`.
+
+## Festlegungen aus Samuel
+- `skelett.py <Buch> …` stellt neue Lexeme neben ähnlich geschriebene; nach jedem Buch durchsehen und Doppeltes in `vereinheitlichen.py` eintragen.
+- „belagern“ ede (צור). Schlomo `=שלמה//Schlomo`, Jischai `=ישי//Jischai`, Benajahu `=בניהו//Benajahu`; יונתן und יהונתן bleiben zwei Lexeme. גבעתא ist der Ort Gibea, wenn der MT גבעה/גבעת שאול hat, sonst „Hügel“.
+- Mehrteilige Personennamen (עובד אדום) wie Ortsnamen: jedes Wort mit demselben Lexem.
+- גמירא vor בישתא ist Partizip „beschlossen“ (36f), sonst Nomen „Vernichtung“ (494).
+- Zweite Lesung als Probe ohne Kenntnis der ersten: I Samuel 2 und 25, II Samuel 11 und 23, zusammen 2.665 Wörter; Lexem 98,8 %, Form 98,3 %, alles zusammen 97,6 % gleich. Von den 64 Abweichungen führten drei zu einer Berichtigung (dazu I 23:8 und II 20:15), der Rest sind Ansatzfragen.
+
+## Festlegungen aus Könige
+- קְרֵיב „nahte sich“ Peal, קָרֵיב „brachte dar“ Pael. „Die Könige von“ (מלכי דבית), פתגמי, אידרי vor ד `c`, sonst bleibt es bei `e`.
+- Chilkija, Zidkija (auch צדקיהו), Achasja und Achasjahu getrennt, ebenso Joram/Jehoram, Joasch/Jehoasch. Ramot Gilead 14ff + 664; Ben-Hadad 85 + 6fd.
+- סְפַר „Buch der …“ 225, סְפַר „Ufer“ 5b6.
+- Zweite Lesung als Probe ohne Kenntnis der ersten: I Könige 7 und 19, II Könige 4 und 19, zusammen 2.605 Wörter; Lexem 98,0 %, Form 97,8 %, alles zusammen 96,6 % gleich. Von den 89 Abweichungen betreffen 15 nur die Nennform eines neuen Wortes (קרונתא „Kapitell“); acht Wörter wurden berichtigt.
+
+## Hinweise für Jesaja, Jeremia, Ezechiel
+- Der Targum schreibt hier frei um; das hebräische Gegenstück hilft oft nicht. Sinn aus dem aramäischen Satz selbst gewinnen, Bezug von Suffixen und Partizipien im ganzen Vers prüfen.
+- Parallelstellen gleich behandeln: Jesaja 36–39 mit II Könige 18–20, Jeremia 39 und 52 mit II Könige 24–25, Jesaja 2,2–4 mit Micha 4,1–3, Jeremia 49 mit Obadja; Abweichungen im Text beachten.
+- Ist ein seltenes Wort nur aus Zusammenhang oder MT gedeutet, immer `?` mit kurzer Anmerkung.
+
+## Festlegungen aus Jesaja
+- קדישא דישראל „der Heilige Israels“ `subs.ms.e`. „Hitze“ שחין eigenes Lexem, „Geschwür“ 8a0. „dürsten“ 9cc, Adjektiv צחי „dürr“ eigenes Lexem.
+- Seltene Wörter zuerst in Jastrow und Levy nachschlagen: `python3 wb.py <Konsonanten>` nach Stichwort (auch Nennform auf א versuchen), `python3 wb.py st:Jeremiah:4` für alle Einträge, die das Kapitel anführen.
+- Druckvermerke wie [ת"א] „andere Fassung“ sind kein Wort des Targums: eigenes Lexem mit `!`.
+- `vereinheitlichen.py` legt nach der Schreibung zusammen. Gleich geschriebene, aber verschiedene Wörter (חבל „Strick“ und „Geburtswehe“, צור „Zur“ und „Zor“) dort ausnehmen; nach jedem Lauf die Änderungen gegen eine Sicherung prüfen.
+- Zweite Lesung als Probe ohne Kenntnis der ersten: Jesaja 10, 28, 41 und 53, zusammen 1.979 Wörter; Lexem 98,2 %, Form 97,4 %, alles zusammen 96,2 % gleich. Von den 76 Abweichungen führten drei zu einer Berichtigung, der Rest sind Ansatzfragen.
+
+## Festlegungen aus Jeremia
+- הָאֲנָא „siehe, ich“ getrennt: `ad:intj` + `163:prps.1s`. לרוחצן „in Sicherheit“ 13cf `advb`.
+- „Kehrt/wohnt“ תבו: Jeremia 40,9 und II Könige 25,24 beide „wohnt“ (MT שבו).
+- Weicht die Endung im Genus vom Bezugswort ab, folgt die Bestimmung dem Bezugswort, mit `!`. Wird Jerusalem oder die Gemeinde als Frau angeredet, `2fs`, auch bei männlicher Endung.
+- Nebukadrezzar und Nebukadnezar, Konja, Konjahu und Jechonja, Jesanja und Jaasanja bleiben getrennt, wie der Text sie schreibt. Mehrteilige Namen wie Nergal-Scharezer, Rab-Mag, Bet-Gamul: ein Lexem für alle Teile.
+- כלב in „wie das Herz einer Frau“ ist כ + לב, nicht „Hund“.
+- Gleich geschrieben, aber verschieden: עכובי „Distel“ und „Spinne“; חלם „Chalam“ (Ort) und „Chelem“ (Person); כרדיט „Grützkuchen“ und כרדוט „Leibrock“.
+- Zweite Lesung als Probe ohne Kenntnis der ersten: Jeremia 9, 15, 22 und 48, zusammen 1.987 Wörter; Lexem 97,8 %, Form 97,4 %, alles zusammen 96,1 % gleich. Von den 78 Abweichungen führten zwei zu einer Berichtigung, der Rest sind Ansatzfragen.

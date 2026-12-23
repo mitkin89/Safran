@@ -1,0 +1,64 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	40:17	1,2,3,4	ויביאני אל החצר החיצונה	ל ושאר ויוציאני אל החצר החיצונה	einmalig; sonst ויוציאני אל החצר החיצונה		sicher	Kringel zwischen den vier Wörtern; ויוציאני ohne deutliches erstes ו geschrieben
+mp	1	40:19	1,2	וימד רחב	ל			sicher	
+mp	1	40:19	3,4	מלפני השער	ל			sicher	
+mp	1	40:19	5	התחתונה	ל בטע	einmalig mit diesem Akzent		sicher	Kringel links über dem Wort; התחתונה mit Ton auf der vorletzten Silbe
+mp	1	40:19	13	והצפון	ל			sicher	
+mp	1	40:21	1	ותאו	ותאיו ק			sicher	
+mp	1	40:21	3	שלושה	יז מל וכל מגלה דכותה	17mal plene, und ganz Ester ebenso		unsicher	auch יו möglich (zweiter Buchstabe klein); suche.py: 16 plene außerhalb Esters (alle Formen), 5 in Ester
+mm	oben	40:21	3	שלושה	שלושה יז מל וירש משם כלב ויולדו לאבשלום ותאיו שלושה מפו ושערי העיר בני יהודה ער ואונן ואחריו אלעזר וירדו שלושה ואבשי אחי יואב שנים בו מן השלושה בשנים ב בו אלה עשה בני מושי ויהיו שם עם דוד שלשה פנים וימה ויהיו ימים שלושה וכל מגלה דכותהון		וירש משם כלב = Jos 15,14 | ויולדו לאבשלום = 2 Sam 14,27 | ותאיו שלושה מפו = Ez 40,21 | ושערי העיר = Ez 48,31 | בני יהודה ער ואונן = 1 Chr 2,3 | ואחריו אלעזר = 1 Chr 11,12 | וירדו שלושה = 1 Chr 11,15 | ואבשי אחי יואב שנים בו = 1 Chr 11,20 | מן השלושה בשנים ב בו = 1 Chr 11,21 | אלה עשה = 1 Chr 11,24 | בני מושי = 1 Chr 23,23 | ויהיו שם עם דוד = 1 Chr 12,40 | שלשה פנים וימה = 2 Chr 4,4 | ויהיו ימים שלושה = 2 Chr 20,25 | וכל מגלה = Est 3,12; Est 3,13; Est 8,9; Est 8,12; Est 9,1	sicher	Zahl יז (evtl. יו); 1 Chr 23,23 ist im Westminster-Text defektiv; 1 Chr 11,25 nicht genannt
+mp	1	40:21	7	ואילו	ליו ק	ואיליו		sicher	
+mp	1	40:21	9	ואלמו	למיו ק	ואלמיו		sicher	
+mp	1	40:21	20,21	ועשרים באמה	ד		Ex 26,2; Ex 36,9; Ez 40,21; Sach 5,2	sicher	Kringel zwischen ועשרים und באמה
+mm	oben	40:21	20,21	ועשרים באמה	עשרים באמה ד ארך היריעה וחבירו ותאו שלשה מגלה		ארך היריעה וחבירו = Ex 26,2; Ex 36,9 | ותאו שלשה = Ez 40,21 | מגלה = Sach 5,2	sicher	
+mp	1	40:22	1	וחלונו	וחלוניו ק			sicher	
+mp	1	40:22	1	וחלונו	ג מל	3mal plene		unsicher	steht direkt unter וחלוניו ק, zwischen Spalte 1 und 2; kein eigener Kringel gefunden, daher Bezug unsicher (evtl. 40:30 ואלמות)
+mp	1	40:22	3	ואלמו	ואלמיו ק			sicher	mit ותמריו unter einem gemeinsamen ק
+mp	1	40:22	5	ותמרו	ותמריו ק			sicher	gemeinsames ק mit ואלמיו
+mp	1	40:22	13	ובמעלות	ל			sicher	einmalig in dieser Vokalisation (ובַמעלות Ez 40,49)
+mp	1	40:22	17	ואילמו	ואלמיו ק			sicher	
+mp	1	40:23	7	ולקדים	ל			sicher	
+mp	1	40:24	1	ויולכני	ג		Ez 40,24; Ez 43,1; Ez 47,6	sicher	
+mp	1	40:24	2,3	דרך הדרום	ז		Ez 40,24; Ez 40,27; Ez 40,44; Ez 40,45; Ez 42,12	sicher	je zweimal in 40,24 und 40,27
+mm	unten	40:24	2,3	דרך הדרום	דרך הדרום ז וסימנהון ויולכני דרך הדרום שנים בו ושער לחצר הפנימי שניהם בו ופניהם דרך הדרום זה הלשכה אשר פניה וכפתחי הלשכות		ויולכני דרך הדרום שנים בו = Ez 40,24 | ושער לחצר הפנימי שניהם בו = Ez 40,27 | ופניהם דרך הדרום = Ez 40,44 | זה הלשכה אשר פניה = Ez 40,45 | וכפתחי הלשכות = Ez 42,12	sicher	
+mp	2	40:24	9	אילו	ליו ק	איליו		sicher	
+mp	2	40:24	11	ואילמו	מיו ק	ואילמיו		sicher	
+mp	2	40:25	3	ולאילמו	למיו ק	ולאילמיו		sicher	
+mp	2	40:26	3	עלותו	תיו ק	עלותיו		sicher	
+mp	2	40:26	5	ואלמו	למיו ק	ואלמיו		sicher	
+mp	2	40:26	15	אילו	ליו ק	איליו		sicher	
+mp	2	40:27	4,5	דרך הדרום	ז		Ez 40,24; Ez 40,27; Ez 40,44; Ez 40,45; Ez 42,12	sicher	je zweimal in 40,24 und 40,27
+mp	2	40:27	12,13	מאה אמות	ל			sicher	
+mp	2	40:28	2,3	אל חצר	ב		Ez 40,28; Ez 40,31	sicher	אל חָצר absolut; mit Status constructus noch Jer 32,8; Ez 8,16
+mp	2	40:28	9,10	השער הדרום	ל			sicher	Kringel nach השער am Zeilenende
+mp	2	40:29	1	ותאו	איו ק	ותאיו		sicher	
+mp	2	40:29	3	ואילו	ליו ק	ואיליו		sicher	
+mp	2	40:29	5	ואלמו	למיו ק	ואלמיו		sicher	
+mp	2	40:29	11	ולאלמו	למיו ק	ולאלמיו		sicher	
+mp	2	40:30	1	ואלמות	ל			sicher	
+mp	2	40:31	2,3	אל חצר	ב		Ez 40,28; Ez 40,31	sicher	Kringel nach אל am Zeilenende
+mp	2	40:31	4	החצונה	ג כת	3mal so geschrieben	Ez 40,31; Ez 42,7; Ez 42,8	sicher	
+mp	2	40:31	7	אילו	ליו ק	איליו		sicher	
+mp	2	40:31	10	שמונה	ד מל	4mal plene		unsicher	links daneben ein kleines, abgesetztes יוד-ähnliches Zeichen; suche.py findet plene in den Propheten 5 (Ri 3,14; 2 Sam 8,13; Jer 52,29; Ez 40,31; Ez 40,41), im ganzen Tanach 17
+mp	2	40:31	11	מעלו	מעליו ק			sicher	
+mp	2	40:33	1	ותאו	תאיו ק	ותאיו		sicher	steht links von ליו
+mp	2	40:33	3	ואלו	ליו ק	ואליו		sicher	
+mp	3	40:33	5	ואלמו	למיו ק	ואלמיו		sicher	
+mp	3	40:33	11	ולאלמו	מיו ק	ולאלמיו		sicher	
+mp	3	40:34	1	ואלמו	מיו ק	ואלמיו		sicher	
+mp	3	40:34	7	אלו	אליו ק			sicher	
+mp	3	40:34	13	מעלו	מעליו ק			sicher	
+mp	3	40:36	1	תאו	איו ק	תאיו		sicher	
+mp	3	40:36	1	תאו	ל רא פס	einmalig am Versanfang		unsicher	Bezug auf תאו (ohne ו am Versanfang) aus dem Sinn; nur ein Kringel
+mp	3	40:36	3	אלו	ליו ק	אליו		sicher	
+mp	3	40:36	5	ואלמו	מיו ק	ואלמיו		sicher	
+mp	3	40:37	1	ואילו	ליו ק	ואיליו		sicher	
+mp	3	40:37	7	אילו	איליו ק			sicher	
+mp	3	40:37	13	מעלו	ליו ק	מעליו		sicher	
+mp	3	40:38	6	ידיחו	ב		2 Chr 4,6; Ez 40,38	sicher	
+mp	3	40:38	8	העלה	ה חס בס	5mal defektiv im Buch	Ez 40,38; Ez 43,24; Ez 44,11; Ez 46,4	unsicher	suche.py findet nur 4 defektive Formen von עולה (Opfer) in Ez; Zahl könnte auch ח sein
+mp	3	40:39	9	לשחוט	ב חד מל	2mal, einmal plene	Gen 22,10; Ez 40,39	sicher	
+mp	3	40:40	7	הצפונה	ג		Ez 8,14; Ez 40,40	sicher	suche.py findet nur 2
+mp	3	40:41	3,6	מפה מפה	יא כת ה	11mal mit ה geschrieben	Ez 40,10; Ez 40,12; Ez 40,39; Ez 40,41; Ez 40,48; Ez 40,49	sicher	Kringel über beiden מפה; 40,10 dreimal, 40,41; 40,48; 40,49 je zweimal
+mm	unten	40:42	?	לעולה	לעולה ה קמצ זאת התורה כל הבקר וגם עולה לרב ראה הבקר וארבעה	לָעולה 5mal mit Qamets	זאת התורה = Lev 7,37 | כל הבקר = Num 7,87 | וגם עולה לרב = 2 Chr 29,35 | ראה הבקר = 2 Sam 24,22 | וארבעה = Ez 40,42	sicher	Bezugswort auf dem nächsten Blatt (40:42, Wort 3)
+mm	unten	40:46	?	הקרבים	קרבים הקרבים ג ואמר הלשכה	קְרֵבים, הקְרֵבים 3mal	ואמר = Dtn 20,3 | הלשכה = Ez 40,46	sicher	Bezugswort auf dem nächsten Blatt (40:46); dritte Stelle Ez 45,4 nicht als Stichwort genannt

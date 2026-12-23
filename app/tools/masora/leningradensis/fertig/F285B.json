@@ -1,0 +1,637 @@
+{
+ "mp": [
+  {
+   "stelle": "19:1",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 19:1",
+    "Ezek 28:12",
+    "Ezek 32:2"
+   ]
+  },
+  {
+   "stelle": "19:2",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:2",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "So mit Qamets nur hier; in Jes 35,7 ist das Wort anders punktiert."
+  },
+  {
+   "stelle": "19:2",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "So punktiert nur hier (vgl. 1 Sam 14,30; 2 Sam 12,29)."
+  },
+  {
+   "stelle": "19:2",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:3",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 19:3",
+    "Ezek 19:5"
+   ]
+  },
+  {
+   "stelle": "19:4",
+   "woerter": [
+    6
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Judg 1:7",
+    "1Sam 5:1",
+    "2Kgs 23:30",
+    "2Chr 22:9",
+    "Jer 26:23",
+    "Ezek 19:4",
+    "Ezek 19:9"
+   ],
+   "bemerkung": "Gezählt sind die Formen mit Qibbuts (וַיְבִאֻהוּ); in Ri 1,7 steht das Wort plene."
+  },
+  {
+   "stelle": "19:5",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:5",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 19:3",
+    "Ezek 19:5"
+   ]
+  },
+  {
+   "stelle": "19:5",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 19:5",
+    "Ezek 24:7"
+   ]
+  },
+  {
+   "stelle": "19:7",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:9",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "2Kgs 22:5",
+    "2Kgs 22:9",
+    "2Chr 24:8",
+    "Ezek 19:9"
+   ],
+   "bemerkung": "Gezählt sind die Formen mit Qibbuts; in 2 Kön 22,5 nach dem Qere (וְיִתְּנֻהוּ)."
+  },
+  {
+   "stelle": "19:9",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 19:4",
+    "Ezek 19:9"
+   ],
+   "bemerkung": "So mit Patach; in 2 Chr 33,11 steht בַּחֹחִים."
+  },
+  {
+   "stelle": "19:9",
+   "woerter": [
+    4
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Judg 1:7",
+    "1Sam 5:1",
+    "2Kgs 23:30",
+    "2Chr 22:9",
+    "Jer 26:23",
+    "Ezek 19:4",
+    "Ezek 19:9"
+   ],
+   "bemerkung": "Gezählt sind die Formen mit Qibbuts (וַיְבִאֻהוּ); in Ri 1,7 steht das Wort plene."
+  },
+  {
+   "stelle": "19:9",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:9",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:9",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Ezek 6:2",
+    "Ezek 19:9",
+    "Ezek 34:13",
+    "Ezek 34:14",
+    "Ezek 36:1"
+   ]
+  },
+  {
+   "stelle": "19:10",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Lev 14:5",
+    "Lev 14:50",
+    "Jer 17:8",
+    "Jer 51:13",
+    "Ezek 17:5",
+    "Ezek 19:10",
+    "Ps 29:3"
+   ]
+  },
+  {
+   "stelle": "19:11",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:11",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:11",
+   "woerter": [
+    16
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "19:12",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 10:13",
+    "Ezek 19:12"
+   ]
+  },
+  {
+   "stelle": "19:12",
+   "woerter": [
+    14
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 37:20",
+    "Gen 37:33",
+    "Ezek 15:5",
+    "Ezek 19:12"
+   ]
+  },
+  {
+   "stelle": "19:14",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Lev 9:24",
+    "Lev 10:2",
+    "Ezek 19:14"
+   ],
+   "bemerkung": "So punktiert (וַתֵּצֵא) dreimal; in Ri 9,20 steht וְתֵצֵא."
+  },
+  {
+   "stelle": "19:14",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "כז",
+   "de": "27-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich 25 Stellen."
+  },
+  {
+   "stelle": "19:14",
+   "woerter": [
+    13
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "20:1",
+   "woerter": [
+    1
+   ],
+   "note": "סדר י",
+   "de": "Seder 10: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Großes ס mit kleinem ד darüber, darunter die Nummer י."
+  },
+  {
+   "stelle": "20:1",
+   "woerter": [
+    4
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [],
+   "bemerkung": "Gezählt ist חמשי auch mit ה: Ez 20,1; Sach 7,3; 1 Chr 12,11 (siehe Masora magna)."
+  },
+  {
+   "stelle": "20:3",
+   "woerter": [
+    13
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "20:4",
+   "woerter": [
+    3
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Ezek 20:4",
+    "Ezek 23:36"
+   ],
+   "bemerkung": "Die Masora magna zählt drei Stellen, weil sie תשפוט (2 Chr 1,11) mitrechnet."
+  },
+  {
+   "stelle": "20:5",
+   "woerter": [
+    8
+   ],
+   "note": "ל וכל אף דכות",
+   "de": "Einmalig, und bei אף („Zorn“) immer ebenso.",
+   "belege": [],
+   "bemerkung": "Mit אף steht das Wort noch fünfmal: Ex 11,8; 1 Sam 20,34; 2 Chr 25,10; Jes 7,4; Klgl 2,3."
+  },
+  {
+   "stelle": "20:5",
+   "woerter": [
+    19,
+    20
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "bemerkung": "Das Zahlzeichen kann auch als ח gelesen werden. Gezählt ist „die Hand erheben“ ohne את: Ez 20,5 (zweimal); 20,6; 20,15; 44,12."
+  },
+  {
+   "stelle": "20:6",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 20:6",
+    "Eccl 2:3"
+   ]
+  },
+  {
+   "stelle": "20:7",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ה פסו בסיפ",
+   "de": "Fünf Verse in diesem Buch.",
+   "belege": [],
+   "bemerkung": "Kein Kringel. Gemeint sind Verspaare, von denen das eine את hat, das andere nicht (hier שקוצי, in 20,8 את שקוצי); siehe Masora magna."
+  },
+  {
+   "stelle": "20:8",
+   "woerter": [
+    22,
+    23
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 20:8",
+    "Ezek 20:21"
+   ]
+  },
+  {
+   "stelle": "20:8",
+   "woerter": [
+    25,
+    26,
+    27
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 19:19",
+    "Ezek 20:8"
+   ]
+  },
+  {
+   "stelle": "20:9",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:10",
+   "woerter": [
+    4
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "19:12",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "הוביש ב מל",
+     [],
+     "Zweimal plene."
+    ],
+    [
+     "הוביש פריה",
+     [
+      "Ezek 19:12"
+     ]
+    ],
+    [
+     "הוביש תירוש",
+     [
+      "Joel 1:10"
+     ]
+    ],
+    [
+     "וכל יהושע דכותהון",
+     [
+      "Josh 2:10",
+      "Josh 4:23",
+      "Josh 5:1"
+     ],
+     "Und im ganzen Buch Josua ebenso."
+    ]
+   ]
+  },
+  {
+   "stelle": "20:1",
+   "woerter": [
+    4
+   ],
+   "bemerkung": "פולג ist nicht geklärt; der Name ist gedrängt geschrieben, nach der Zählung ist Jirmeja in 1 Chr 12,11 gemeint.",
+   "teile": [
+    [
+     "החמישי ג חסור",
+     [],
+     "Dreimal defektiv."
+    ],
+    [
+     "באו אנשים",
+     [
+      "Ezek 20:1"
+     ]
+    ],
+    [
+     "האבכה בחדש",
+     [
+      "Zech 7:3"
+     ]
+    ],
+    [
+     "פולג",
+     [],
+     "[ … ]",
+     "partial"
+    ],
+    [
+     "וירמיה החמישי",
+     [
+      "1Chr 12:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "20:4",
+   "woerter": [
+    3
+   ],
+   "bemerkung": "Mitgezählt ist תשפוט ohne ה (2 Chr 1,11).",
+   "teile": [
+    [
+     "התשפוט ג מל",
+     [],
+     "Dreimal plene."
+    ],
+    [
+     "התשפוט בן אדם",
+     [
+      "Ezek 20:4"
+     ]
+    ],
+    [
+     "את אהלה",
+     [
+      "Ezek 23:36"
+     ]
+    ],
+    [
+     "אשר תשפוט את",
+     [
+      "2Chr 1:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "20:7",
+   "woerter": [
+    3,
+    4
+   ],
+   "bemerkung": "Fünf Verspaare: Im ersten Vers fehlt את, im zweiten steht es. Beim zweiten Vers des dritten Paares (20,23) hat der Schreiber את ausgelassen. Das Wort nach קדמיה ist nicht sicher zu lesen.",
+   "teile": [
+    [
+     "ה פסוק בסיפ",
+     [],
+     "Fünf Verse in diesem Buch."
+    ],
+    [
+     "קדמיה ותינ לית בהון את",
+     [],
+     "Beim ersten [ … ] steht kein את.",
+     "partial"
+    ],
+    [
+     "ואני נתתי לך ונשאת עון בית",
+     [
+      "Ezek 4:5"
+     ]
+    ],
+    [
+     "וכלית את אלה ונשאת את עון בית יהודה",
+     [
+      "Ezek 4:6"
+     ]
+    ],
+    [
+     "ונתתי פני באיש ההוא",
+     [
+      "Ezek 14:8"
+     ]
+    ],
+    [
+     "ונתתי את פני בהם מהאש",
+     [
+      "Ezek 15:7"
+     ]
+    ],
+    [
+     "וגם אני נשאתי ידי להם במדבר",
+     [
+      "Ezek 20:15"
+     ]
+    ],
+    [
+     "גם אני נשאתי ידי להם",
+     [
+      "Ezek 20:23"
+     ]
+    ],
+    [
+     "והסרתי לב האבן מבשרם",
+     [
+      "Ezek 11:19"
+     ]
+    ],
+    [
+     "והסרתי את לב האבן מבשרכם",
+     [
+      "Ezek 36:26"
+     ]
+    ],
+    [
+     "ואמר אליהם איש שקוצי עיניו השליכו",
+     [
+      "Ezek 20:7"
+     ]
+    ],
+    [
+     "וימרו בי ולא אבו איש את שקוצי",
+     [
+      "Ezek 20:8"
+     ]
+    ]
+   ]
+  }
+ ]
+}

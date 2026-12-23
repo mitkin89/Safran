@@ -1,0 +1,80 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	15:2	9	הזמורה	ב		Ez 8,17; Ez 15,2	sicher	
+mp	1	15:3	1	היקח	ב		Jes 49,24; Ez 15,3	sicher	
+mp	1	15:3	5	למלאכה	ז		Lev 13,51; Ez 15,3; Ez 15,4; Ez 15,5 (zweimal)	unsicher	Lesung ז; suche.py zählt 5 לִמְלָאכָה (dazu 5 לַמְּלָאכָה)
+mp	1	15:3	10	לתלות	ב		Ez 15,3; Est 6,4	sicher	
+mp	1	15:4	3	נתן	כא			sicher	paßt genau: Stellen in der Masora magna F283B unten
+mp	1	15:4	11	נחר	ל			sicher	Qamets unter dem ל
+mp	1	15:4	12	היצלח	ל			sicher	Patach unter dem ל
+mp	1	15:5	10	אכלתהו	ד		Gen 37,20; Gen 37,33; Ez 15,5; Ez 19,12	sicher	
+mp	1	15:5	11	ויחר	ל			sicher	
+mp	1	15:7	5	מהאש	ל			sicher	
+mp	1	15:7	6	יצאו	ח		Jos 2,5; 1 Sam 14,41; 1 Kön 20,18 (zweimal); Jes 48,1; Jer 9,2; Ez 15,7; Ez 36,20	sicher	nur יָצָאוּ mit Qamets
+mp	1	15:7	7	והאש	ג		Lev 6,5; 2 Chr 7,1; Ez 15,7	sicher	
+mp	1	15:7	13	בשומי	ב		Ez 15,7; Ijob 38,9	sicher	
+mp	1	16:2	7	תועבתיה	ג		Ez 11,18; Ez 16,2; Ez 22,2	sicher	zählt beide Schreibungen
+mp	1	16:3	8	ומלדתיך	ב		Ez 16,3; Ez 16,4	sicher	zählt beide Schreibungen
+mp	1	16:3	14	חתית	ל			sicher	Kringel rechts vor חתית am Zeilenanfang; das Wort noch 16,45, daher vielleicht ואמך חתית
+mp	2	16:4	3	הולדת	ג		Gen 40,20; Ez 16,4; Ez 16,5	sicher	
+mp	2	16:4	6	כרת	ל			sicher	nur hier mit Dagesch im ר; Kringel über כרת
+mp	2	16:4	7	שרך	ל			sicher	
+mp	2	16:4	8	ובמים	ג		Jes 23,3; Jes 43,16; Ez 16,4	sicher	nur וּבְמַיִם
+mp	2	16:4	14	המלחת	ל			sicher	
+mp	2	16:5	2	חסה	ל			sicher	
+mp	2	16:5	9	לחמלה	ל			sicher	
+mp	2	16:5	11	ותשלכי	ל			sicher	Note links am Zeilenende, Kringel über ותשלכי
+mp	2	16:5	12,13	אל פני	ט			unsicher	Lesung ט klar, Bezug unsicher: suche.py zählt 22 אל פני (außerhalb Ezechiels 7), 2 אל פני השדה; steht links neben dem ל, Kringel hinter אל am Zeilenende; nicht Zahl des benachbarten Seder-ס
+mp	2	16:5	18	הלדת	ג		Gen 40,20; Ez 16,4; Ez 16,5	sicher	
+mp	2	16:6	4	מתבוססת	ב		Ez 16,6; Ez 16,22	sicher	
+mp	2	16:6	9	חיי	ב		Ez 16,6 (zweimal)	sicher	
+mp	2	16:6	13	חיי	ב		Ez 16,6 (zweimal)	sicher	rechts der Spalte
+mp	2	16:7	1	רבבה	ד		Gen 24,60; Lev 26,8; Dtn 32,30; Ez 16,7	sicher	
+mp	2	16:7	5	ותרבי	ל			sicher	
+mp	2	16:7	6	ותגדלי	ל			sicher	
+mp	2	16:7	7	ותבאי	ג		Ez 16,7; Rut 3,17; Hld 4,8	sicher	Stellen nach der Masora magna (תבאי/ותבאי)
+mp	2	16:7	9	עדיים	ל			sicher	
+mp	2	16:7	11	נכנו	ב		Gen 37,21; Ez 16,7	sicher	gleiche Schreibung, andere Bedeutung (Gen: נַכֶּנּוּ)
+mp	2	16:7	13	צמח	ל			sicher	
+mp	2	16:7	15	ערם	ל חס	לית חסר		sicher	defektiv ערם auch 16,22 im Text Westminster
+mp	2	16:8	3	ואראך	ב		Ez 16,6; Ez 16,8	sicher	
+mp	2	16:8	5	עתך	ב		Ez 16,8; Koh 7,17	sicher	
+mp	2	16:8	7	דדים	ד		Ez 16,8; Ez 23,17; Spr 7,18; Hld 5,1	sicher	
+mp	2	16:8	16	בברית	ג		Dtn 29,11; 1 Sam 20,8; Ez 16,8	sicher	nur בִּבְרִית
+mp	2	16:8	21	ותהיי	ל			sicher	
+mp	2	16:9	1	וארחצך	ל			sicher	
+mp	2	16:9	3	ואשטף	ל			sicher	
+mp	2	16:9	5	מעליך	ל			unsicher	Kringel über מעליך, Note ל klar; Masora magna zählt ד, vielleicht דמיך מעליך gemeint
+mp	2	16:10	1	ואלבישך	ל			sicher	
+mp	2	16:10	3	ואנעלך	ל			sicher	
+mp	2	16:10	5	ואחבשך	ל			sicher	
+mp	2	16:11	2	עדי	ב		Ez 16,11; Ez 23,40	sicher	nur עֶדִי
+mp	2	16:11	6	ידיך	ג		Ez 16,11; Ez 22,14; Zef 3,16	sicher	
+mp	2	16:11	7	ורביד	ל			sicher	
+mp	2	16:11	9	גרונך	ל			sicher	
+mp	2	16:12	5	ועגילים	ל			sicher	
+mp	3	16:13	5	ששי	שש ק	Qere שש		sicher	
+mp	3	16:13	11	ושמן	ו		Ez 16,13; Ez 16,19; Ez 27,17; Spr 21,17; Spr 21,20; Esra 3,7	sicher	Qamets unter dem ו (וָשֶׁמֶן)
+mp	3	16:13	12	אכלתי	אכלת ק	Qere אכלת		sicher	
+mp	3	16:13	15,16	במאד מאד	ו		Gen 17,2; Gen 17,6; Gen 17,20; Ex 1,7; Ez 9,9; Ez 16,13	sicher	
+mp	3	16:14	1	ויצא	ס	Seder		sicher	großes ס mit Zierhaken; darunter blasse, wohl spätere Zahl (ז?)
+mp	3	16:14	9	בהדרי	ל			sicher	
+mp	3	16:15	10,11	כל עובר	ל			unsicher	Kringel unten zwischen כל und עובר, zu dieser Note oder על כל עובר
+mp	3	16:15	12,13	לו יהי	ל			sicher	Kringel zwischen לו und יהי
+mp	3	16:16	6	טלאות	ל			sicher	
+mp	3	16:18	5	ותכסים	ל			sicher	
+mp	3	16:18	8	נתתי	נתת ק	Qere נתת		sicher	
+mp	3	16:19	6	ושמן	ו		Ez 16,13; Ez 16,19; Ez 27,17; Spr 21,17; Spr 21,20; Esra 3,7	sicher	Qamets unter dem ו; rechts der Spalte
+mp	3	16:19	8	האכלתיך	ל			sicher	
+mp	3	16:19	9	ונתתיהו	ל			unsicher	Masora magna zählt ב (Ri 4,7); Note ל vielleicht zu ונתתיהו לפניהם
+mp	3	16:19	11	לריח	יו		Ex 29,25; Ex 29,41; Lev 2,12; Lev 3,16; Lev 4,31; Lev 8,21; Lev 8,28; Lev 17,6; Num 15,24; Num 18,17; Num 28,6; Num 28,27; Num 29,2; Num 29,6; Ez 16,19; Hld 1,3	sicher	
+mp	3	16:19	13	ויהי	ב		Ez 16,19; Ps 33,9	sicher	nur וַיֶּהִי
+mp	3	16:20	7	ילדת	ג		Ri 13,3; 1 Sam 4,20; Ez 16,20	sicher	
+mp	3	16:20	9	ותזבחים	ל			sicher	
+mp	3	16:20	13	מתזנתך	מתזנותיך ק	Qere מתזנותיך		sicher	Randschrift gedrängt
+mm	oben	16:7	7	ותבאי	תבאי ותבאי ג בעדי עדיים אל תבאי ריקם אתי מל	אתי מל = אתי מלבנון	תבאי ותבאי ג | בעדי עדיים = Ez 16,7 | אל תבאי ריקם = Rut 3,17 | אתי מל = Hld 4,8	sicher	
+mm	oben	16:8	16	בברית	בברית ג לעברך בברית יהוה אלהיך ואבוא בברית אתך ועשית חסד על עבדך		בברית ג | לעברך בברית יהוה אלהיך = Dtn 29,11 | ואבוא בברית אתך = Ez 16,8 | ועשית חסד על עבדך = 1 Sam 20,8	sicher	
+mm	oben	16:8	16,17	בברית אתך	בברית אתך ד בליש ואבוא בברית אתך וזכרתי אני את בריתי וכרתי להם ואני זאת	ד בלישנא (את im Sinn „mit“)	בברית אתך ד בליש | ואבוא בברית אתך = Ez 16,8 | וזכרתי אני את בריתי = Ez 16,60 | וכרתי להם = Ez 37,26 | ואני זאת = Jes 59,21	sicher	
+mm	oben	16:9	5	מעליך	מעליך ד ויאמר אליה עלי מה לידידי בביתי ואשטף דמיך מעליך ועתה אשבר מטהו		מעליך ד | ויאמר אליה עלי = 1 Sam 1,14 | מה לידידי בביתי = Jer 11,15 | ואשטף דמיך מעליך = Ez 16,9 | ועתה אשבר מטהו = Nah 1,13	sicher	
+mm	unten	16:8	7	דדים	דדים ד ג חס וא מל והנה עתך עת דדים למשכב לכה נרוה אכלו רעים	ג חסר וחד מלא	דדים ד ג חס וא מל | והנה עתך עת דדים = Ez 16,8 | למשכב = Ez 23,17 | לכה נרוה = Spr 7,18 | אכלו רעים = Hld 5,1	sicher	
+mm	unten	16:19	9	ונתתיהו	ונתתיהו ב ומשכתי אליך ונתתיהו לפניהם		ונתתיהו ב | ומשכתי אליך = Ri 4,7 | ונתתיהו לפניהם = Ez 16,19	sicher	
+mm	unten	16:19	11	לריח	לריח יו וסימנהון ולקחת הכבש קרבן והקטירם חלבה ואת הקרב ואת הכרעים כפיהם וזרק מעיני אך בכור עלת תמיד בכורים ראש השנה מלבד ולחמי שמניך		לריח יו וסימנהון | ולקחת = Ex 29,25 | הכבש = Ex 29,41 | קרבן = Lev 2,12 | והקטירם = Lev 3,16 | חלבה = Lev 4,31 | ואת הקרב ואת הכרעים = Lev 8,21 | כפיהם = Lev 8,28 | וזרק = Lev 17,6 | מעיני = Num 15,24 | אך בכור = Num 18,17 | עלת תמיד = Num 28,6 | בכורים = Num 28,27 | ראש השנה = Num 29,2 | מלבד = Num 29,6 | ולחמי = Ez 16,19 | שמניך = Hld 1,3	sicher	alle 16 Stellen; וזרק und הכרעים verschliffen geschrieben

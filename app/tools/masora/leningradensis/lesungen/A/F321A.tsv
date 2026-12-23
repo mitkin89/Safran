@@ -1,0 +1,48 @@
+mp	1	4:11	8,9	על ימין	ל			sicher	Kringel am Zeilenanfang vor ימין, also zwischen den Wörtern; ימין mit Schwa nur hier, על ימין mit Qamets viermal
+mp	1	4:11	12	שמאולה	ג		Sach 4,3; Sach 4,11; Spr 3,16	sicher	zählt die Form mit Mappiq in allen Schreibungen, auch בשמאולה
+mp	1	4:12	7	שבלי	ל			sicher	
+mp	1	4:12	12	צנתרות	ל			sicher	
+mp	1	4:12	14	המריקים	ל			sicher	
+mp	1	5:1	3,4	עיני ואראה	ג		Sach 5,1; Sach 6,1; Dan 8,3	sicher	Kringel vor עיני und zwischen עיני und ואראה; MM oben: ואשא עיני ואראה (Wörter 2–4)
+mp	1	5:2	12,13	עשרים באמה	ד		Ex 26,2; Ex 36,9; Ez 40,21; Sach 5,2	sicher	Kringel am Zeilenanfang vor באמה; ועשרים mitgezählt
+mp	1	5:3	5	היוצאת	ה מל		Am 5,3; Sach 5,3; Sach 5,5; Sach 5,6; Ps 144,14	sicher	Tinte abgeplatzt; links neben ה noch ein Strich (י oder ו?), daher möglich ה י מל. Zahl ה oder ח: zählt יוצאת plene mit und ohne Vorsilbe
+mp	1	5:3	14	כמוה	ד		Ex 30,38; 1 Sam 21,10; Sach 5,3	sicher	in Sach 5,3 zweimal
+mp	1	5:4	1	הוצאתיה	ל			sicher	
+mp	1	5:4	6,7	אל בית	ד בסיפ			unsicher	Kringel unten zwischen den Wörtern. Am Zwischenrand stehen ד und weiter links ג, darunter בסיפ; ג gehört wohl zu והוכן 5,11. MM unten zählt ואל בית ג בסיפר (Sach 5,4 zweimal; Mal 3,10), dazu passt ד nicht
+mp	1	5:4	14	ולנה	ל			sicher	
+mp	1	5:4	17	וכלתו	ל			sicher	1 Sam 4,19 וכלתו ist ein anderes Wort
+mp	1	5:4	18,19	ואת עציו	ב		Lev 14,45; Sach 5,4	sicher	Kringel unten zwischen den Wörtern
+mp	1	5:4	20,21	ואת אבניו	ל			sicher	Kringel zwischen den Wörtern
+mp	2	5:5	12	היוצאת	ה מל		Am 5,3; Sach 5,3; Sach 5,5; Sach 5,6; Ps 144,14	sicher	Zahl ה oder ח; dieselbe Note bei 5,3
+mp	2	5:6	2,3	מה היא	ד		Gen 23,15; Num 13,18; Sach 5,6; Ps 39,5	sicher	Kringel zwischen den Wörtern; in der Tora מה הוא geschrieben
+mp	2	5:6	10	עינם	ב		Jes 13,18; Sach 5,6	sicher	
+mp	2	5:7	3	עפרת	ד חס			unsicher	Lesung sicher, Kringel über עפרת; defektiv nach suche.py fünf Stellen: Num 31,22; Jer 6,29; Sach 5,7; 5,8; Hi 19,24
+mp	2	5:7	7	אחת	ו זק פת	ו זקף פתח	Ex 16,33; Jos 6,14; 1 Sam 26,8; 2 Sam 6,19; Sach 5,7; Dan 11,1	sicher	אחת mit Zakef und Patach, ohne תורה, מדה, שנה אחת; MM oben
+mp	2	5:8	13,14	אל פיה	ל			sicher	Kringel unten zwischen den Wörtern
+mp	2	5:9	5,6	שתים נשים	ג		1 Kön 3,16; Ez 23,2; Sach 5,9	sicher	Kringel zwischen den Wörtern
+mp	2	5:9	7	יוצאות	ב מל		Sach 5,9; Sach 6,5	sicher	MM unten
+mp	2	5:9	10	ולהנה	ה		Ez 1,5; Ez 1,23; Ez 42,9; Sach 5,9	sicher	Zahl ה oder ח; Ez 1,23 zweimal; mit und ohne Waw gezählt
+mp	2	5:9	12	ככנפי	ל			sicher	
+mp	2	5:10	8	מולכות	ל			sicher	
+mp	2	5:11	4	לה	ג		Num 32,42; Sach 5,11; Rut 2,14	sicher	לה ohne Mappiq; MM unten
+mp	2	5:11	8	והוכן	ג		Jes 16,5; Nah 2,6; Sach 5,11	sicher	MM unten; die Note steht links neben dem ד zu 5,4
+mp	2	5:11	9	והניחה	ל			sicher	
+mp	2	6:1	2,3,4	ואשא עיני ואראה	ג		Sach 5,1; Sach 6,1; Dan 8,3	sicher	Kringel zwischen ואשא und עיני und am Zeilenanfang vor ואראה; MM oben
+mp	3	6:1	12	וההרים	ל			sicher	
+mp	3	6:2	2	הראשנה	ה		Ri 20,39; 1 Sam 14,14; Jer 36,28; Mi 4,8; Sach 6,2	sicher	Zahl ה oder ח; defektive Schreibung
+mp	3	6:3	8	ברדים	ל			sicher	
+mp	3	6:3	9	אמצים	ל			sicher	
+mp	3	6:5	9	יוצאות	ב מל		Sach 5,9; Sach 6,5	sicher	MM unten
+mp	3	6:5	10	מהתיצב	ב מל		2 Sam 21,5; Sach 6,5	sicher	
+mp	3	6:6	16,17	ארץ התימן	ל			sicher	Kringel zwischen den Wörtern
+mp	3	6:7	8,9	לכו התהלכו	ל			sicher	Kringel zwischen den Wörtern; steht unter dem ל zu מולכות 5,10
+mp	3	6:7	11	ותתהלכנה	ל			sicher	
+mp	3	6:8	1	ויזעק	ד		Ri 4,10; Ri 4,13; Jona 3,7; Sach 6,8	sicher	so punktiert (Hifil)
+mp	3	6:8	7	היוצאים	ד מל		Ez 14,22; Ez 47,8; Ez 47,12; Sach 6,8	sicher	יוצאים plene, mit und ohne Artikel
+mm	oben	5:1	2,3,4	ואשא עיני ואראה	ואשא עיני ואראה ג מגלה עפה ארבע מרכבות והנה איל אחד		ואשא עיני ואראה ג | מגלה עפה = Sach 5,1 | ארבע מרכבות = Sach 6,1 | והנה איל אחד = Dan 8,3	sicher	rechter Block; איל ohne sichtbares Jod (אל). Daneben oben rechts groß לג mit Punkten: Lagenzahl 33, keine Masora
+mm	oben	5:7	7	אחת	אחת ו זקף פתח קח צנצנת ויסבו את העיר ויחלק גזריון את אשה וכל חקה מדה שנה תורה דכותהון ב מ חד נקי יהיה לביתו שנה אחת וכל אתנח וסוף פסוק דכותהון	וכל ... דכותהון בר מן חד	אחת ו זקף פתח | קח צנצנת = Ex 16,33 | ויסבו את העיר = Jos 6,14 | ויחלק = 2 Sam 6,19 | גזריון | את אשה = Sach 5,7 | וכל חקה מדה שנה תורה דכותהון ב מ חד | נקי יהיה לביתו שנה אחת = Dtn 24,5 | וכל אתנח וסוף פסוק דכותהון	unsicher	linker Block. „גזריון“ (oder גדריון) nicht gedeutet; nach suche.py fehlen von den sechs Stellen 1 Sam 26,8 (פעם אחת) und Dan 11,1 (בשנת אחת), eine davon wird gemeint sein. Zeichen ב מ mit Strichen = „außer“
+mm	unten	5:4	6,7	אל בית	ואל בית ג בסיפר הוצאתיה ב בו הביאו את כל המעשר		ואל בית ג בסיפר | הוצאתיה ב בו = Sach 5,4 | הביאו את כל המעשר = Mal 3,10	sicher	ב בו: zweimal im selben Vers; Schreibung בסיפר undeutlich; Zahl in der mp dagegen ד
+mm	unten	5:7	4	נשאת	נשאת ג אם נשאת נשא לנו והנה ככר עפרת כי נשאת למעלה מלכותו		נשאת ג | אם נשאת נשא לנו = 2 Sam 19,43 | והנה ככר עפרת = Sach 5,7 | כי נשאת למעלה מלכותו = 1 Chr 14,2	sicher	keine mp auf dem Blatt
+mm	unten	5:9	7	יוצאות	יוצאות ב מל הסוסים השחורים		יוצאות ב מל | הסוסים השחורים = Sach 6,5; Sach 6,6	unsicher	Kopf am Ende der zweiten Zeile, Stichwort in der dritten. Nur ein Stichwort (Nachbarvers von 6,5); die andere Stelle ist Sach 5,9. Erstes Wort gedrängt
+mm	unten	5:11	4	לה	לה ג לא מפק ה ויקרא לה נבח לבנות לה בית ויאמר לה בעז		לה ג לא מפק ה | ויקרא לה נבח = Num 32,42 | לבנות לה בית = Sach 5,11 | ויאמר לה בעז = Rut 2,14	sicher	„das He wird nicht ausgesprochen“ (ohne Mappiq); rechter Block
+mm	unten	5:11	8	והוכן	והוכן ג ב מל וא חס בחסד כסא והניחה שם הסוכך		והוכן ג ב מל וא חס | בחסד כסא = Jes 16,5 | והניחה שם = Sach 5,11 | הסוכך = Nah 2,6	sicher	וא חס: Nah 2,6 והכן

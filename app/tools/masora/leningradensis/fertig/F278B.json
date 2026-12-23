@@ -1,0 +1,729 @@
+{
+ "mp": [
+  {
+   "stelle": "5:6",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:6",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Lev 18:4",
+    "Lev 26:15",
+    "Ezek 5:6"
+   ],
+   "bemerkung": "Ez 39,21 zählt nicht mit; dort steht die Einzahl מִשְׁפָּטִי."
+  },
+  {
+   "stelle": "5:6",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Lev 18:4",
+    "Lev 26:43",
+    "Ezek 5:6",
+    "Ezek 20:16",
+    "Ezek 44:24"
+   ]
+  },
+  {
+   "stelle": "5:7",
+   "woerter": [
+    1
+   ],
+   "note": "יא בטע בסיפ",
+   "de": "Elfmal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Ezek 5:7",
+    "Ezek 12:23",
+    "Ezek 12:28",
+    "Ezek 13:20",
+    "Ezek 14:6",
+    "Ezek 17:19",
+    "Ezek 20:27",
+    "Ezek 20:30",
+    "Ezek 24:6",
+    "Ezek 30:22",
+    "Ezek 36:22"
+   ],
+   "bemerkung": "Gemeint ist לכן mit Gerschajim."
+  },
+  {
+   "stelle": "5:7",
+   "woerter": [
+    19
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 5:7",
+    "Ezek 11:12"
+   ]
+  },
+  {
+   "stelle": "5:8",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 5:8",
+    "Ezek 26:3",
+    "Ezek 28:22"
+   ],
+   "bemerkung": "Gezählt ist die weibliche Form עָלַיִךְ."
+  },
+  {
+   "stelle": "5:9",
+   "woerter": [
+    15
+   ],
+   "note": "ה חס",
+   "de": "Fünfmal defektiv.",
+   "belege": [
+    "Ezek 5:9",
+    "Ezek 5:11",
+    "Ezek 7:3",
+    "Ezek 16:22",
+    "Ezek 16:43"
+   ]
+  },
+  {
+   "stelle": "5:11",
+   "woerter": [
+    4
+   ],
+   "note": "ג בטע בסיפ",
+   "de": "Dreimal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Ezek 5:11",
+    "Ezek 17:16",
+    "Ezek 35:11"
+   ],
+   "bemerkung": "Gemeint ist נאם mit Zarqa (Zinnor)."
+  },
+  {
+   "stelle": "5:11",
+   "woerter": [
+    8
+   ],
+   "note": "ג פסוק בסיפ",
+   "de": "Drei Verse in diesem Buch.",
+   "belege": [
+    "Ezek 5:11",
+    "Ezek 24:17",
+    "Ezek 34:8"
+   ],
+   "bemerkung": "Die Note gilt dem ganzen Vers: drei Verse im Buch mit der Folge לא, ולא, לא (siehe die Masora magna)."
+  },
+  {
+   "stelle": "5:11",
+   "woerter": [
+    20,
+    21
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Deut 13:9",
+    "Deut 19:21",
+    "Ezek 5:11",
+    "Ezek 7:4",
+    "Ezek 7:9"
+   ]
+  },
+  {
+   "stelle": "5:11",
+   "woerter": [
+    26
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Plene steht das Wort fünfmal (Jer 13,14; Ez 5,11; 7,4; 7,9; Sach 11,6), davon dreimal in Ezechiel. Zu Ez 7,4 und 7,9 schreibt die Masora selbst „fünfmal plene“."
+  },
+  {
+   "stelle": "5:12",
+   "woerter": [
+    7
+   ],
+   "note": "ט מל",
+   "de": "Neunmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Wort ist hier defektiv geschrieben. Vermutlich ist die Schreibung והשלשית gezählt, die genau neunmal vorkommt."
+  },
+  {
+   "stelle": "5:12",
+   "woerter": [
+    11
+   ],
+   "note": "ט מל",
+   "de": "Neunmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Plene finden sich mit und ohne Vorsilben nur acht Stellen."
+  },
+  {
+   "stelle": "5:12",
+   "woerter": [
+    14
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Lev 26:33",
+    "Ezek 5:12",
+    "Ezek 12:14"
+   ]
+  },
+  {
+   "stelle": "5:13",
+   "woerter": [
+    3
+   ],
+   "note": "ל כת כן",
+   "de": "Einmalig so geschrieben.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Ebenso geschrieben steht das Wort auch in 1Chr 22,9."
+  },
+  {
+   "stelle": "5:13",
+   "woerter": [
+    5
+   ],
+   "note": "ו פסוק בם בם",
+   "de": "Sechs Verse mit zweimal בם.",
+   "belege": [
+    "Judg 2:22",
+    "Ezek 5:13",
+    "Ezek 25:17",
+    "Ezek 28:25",
+    "Ezek 35:11",
+    "Hos 14:10"
+   ]
+  },
+  {
+   "stelle": "5:13",
+   "woerter": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Wortfolge steht fünfmal (Ez 5,13; 17,21; 21,37; 26,14; 37,14)."
+  },
+  {
+   "stelle": "5:13",
+   "woerter": [
+    13
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht wohl über בכלותי, das nur hier vorkommt. Vermutlich gilt die Note dem Wort davor: בקנאתי steht viermal (Num 25,11; 2Kön 10,16; Ez 5,13; 36,6)."
+  },
+  {
+   "stelle": "5:15",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:15",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:15",
+   "woerter": [
+    14
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "5:16",
+   "woerter": [
+    11
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Gen 38:17",
+    "Exod 8:24",
+    "Exod 10:10",
+    "Exod 23:27",
+    "Deut 32:24",
+    "1Kgs 9:7",
+    "2Chr 7:13",
+    "Ezek 5:16",
+    "Ezek 14:19"
+   ],
+   "bemerkung": "Gezählt ist die Form אֲשַׁלַּח."
+  },
+  {
+   "stelle": "5:16",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:16",
+   "woerter": [
+    15
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Num 19:10",
+    "Deut 18:16",
+    "Ezek 5:16"
+   ],
+   "bemerkung": "Gezählt ist die Form אֹסֵף, in Num 19,10 mit Artikel."
+  },
+  {
+   "stelle": "5:17",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:17",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:17",
+   "woerter": [
+    16
+   ],
+   "note": "פ פ",
+   "de": "Zeichen für einen offenen Abschnitt.",
+   "belege": [],
+   "bemerkung": "Die beiden Buchstaben stehen in der Leerzeile nach dem Vers."
+  },
+  {
+   "stelle": "6:1",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Darunter steht in blasserer Tinte ב: der zweite Seder des Buches."
+  },
+  {
+   "stelle": "6:2",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Ezek 6:2",
+    "Ezek 19:9",
+    "Ezek 34:13",
+    "Ezek 34:14",
+    "Ezek 36:1"
+   ]
+  },
+  {
+   "stelle": "6:2",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "6:3",
+   "woerter": [
+    5,
+    6,
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 6:3",
+    "Ezek 25:3",
+    "Ezek 36:4"
+   ]
+  },
+  {
+   "stelle": "6:3",
+   "woerter": [
+    15
+   ],
+   "note": "ולגאיות ק",
+   "de": "Zu lesen (Qere): „ולגאיות“.",
+   "belege": []
+  },
+  {
+   "stelle": "6:6",
+   "woerter": [
+    2
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "6:6",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "6:6",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "6:6",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "6:8",
+   "woerter": [
+    1
+   ],
+   "note": "ב ראש פסוק",
+   "de": "Zweimal am Versanfang.",
+   "belege": [
+    "Ezek 6:8",
+    "Ezek 12:16"
+   ]
+  },
+  {
+   "stelle": "6:9",
+   "woerter": [
+    3
+   ],
+   "note": "ה מל בסיפ",
+   "de": "Fünfmal plene in diesem Buch.",
+   "belege": [
+    "Ezek 6:9",
+    "Ezek 20:27",
+    "Ezek 23:35",
+    "Ezek 40:3"
+   ],
+   "bemerkung": "In Ez 23,35 steht das Wort zweimal."
+  },
+  {
+   "stelle": "6:9",
+   "woerter": [
+    21
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "6:9",
+   "woerter": [
+    22
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Josh 21:44",
+    "Ezek 6:9"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "5:6",
+   "woerter": [
+    2,
+    3
+   ],
+   "teile": [
+    [
+     "את משפטי ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "את משפטי תעשו",
+     [
+      "Lev 18:4"
+     ]
+    ],
+    [
+     "בחקותי תמאסו ואם את משפטי",
+     [
+      "Lev 26:15"
+     ]
+    ],
+    [
+     "ותמר את משפטי לרשעה",
+     [
+      "Ezek 5:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "5:6",
+   "woerter": [
+    7,
+    8
+   ],
+   "teile": [
+    [
+     "ואת חקותי ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "את משפטי תעשו",
+     [
+      "Lev 18:4"
+     ]
+    ],
+    [
+     "והארץ תעזב מהם",
+     [
+      "Lev 26:43"
+     ]
+    ],
+    [
+     "ותמר את משפטי לרשעה",
+     [
+      "Ezek 5:6"
+     ]
+    ],
+    [
+     "יען במשפטי מאסו",
+     [
+      "Ezek 20:16"
+     ]
+    ],
+    [
+     "ועל ריב המה יעמדו",
+     [
+      "Ezek 44:24"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "5:8",
+   "woerter": [
+    6,
+    7
+   ],
+   "teile": [
+    [
+     "הנני עליך ג וסימנהון",
+     [],
+     "Dreimal, und das sind ihre Merkworte:"
+    ],
+    [
+     "לכן כה אמר יהוה",
+     [
+      "Ezek 5:8"
+     ]
+    ],
+    [
+     "אל הנני צר והעליתי",
+     [
+      "Ezek 26:3"
+     ]
+    ],
+    [
+     "הנני עליך צידון",
+     [
+      "Ezek 28:22"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Das Wort והעליתי ist entstellt geschrieben (etwa והעבלתמי), gemeint ist Ez 26,3. Was אל vor הנני bedeutet, bleibt offen."
+  },
+  {
+   "stelle": "5:11",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "ג פסוק בסיפ",
+     [],
+     "Drei Verse in diesem Buch."
+    ],
+    [
+     "אם לא יען את מקדשי",
+     [
+      "Ezek 5:11"
+     ]
+    ],
+    [
+     "האנק דם מתים",
+     [
+      "Ezek 24:17"
+     ]
+    ],
+    [
+     "אם לא יען היות צאני לבז",
+     [
+      "Ezek 34:8"
+     ]
+    ]
+   ],
+   "bemerkung": "Die Regel nennt die Note nicht: Nur diese drei Verse des Buches haben die Folge לא, ולא, לא."
+  },
+  {
+   "stelle": "5:11",
+   "woerter": [
+    20,
+    21
+   ],
+   "teile": [
+    [
+     "ולא תחוס ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "לא תאבה לו ולא תשמע",
+     [
+      "Deut 13:9"
+     ]
+    ],
+    [
+     "עין בעין שן בשן",
+     [
+      "Deut 19:21"
+     ]
+    ],
+    [
+     "וגם אני אגרע",
+     [
+      "Ezek 5:11"
+     ]
+    ],
+    [
+     "כדרכיך עליך אתן",
+     [
+      "Ezek 7:9"
+     ]
+    ],
+    [
+     "כי דרכיך עליך",
+     [
+      "Ezek 7:4"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "6:9",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "אותי ה מל בסיפר",
+     [],
+     "Fünfmal plene in diesem Buch."
+    ],
+    [
+     "וזכרו פליטיכם אותי",
+     [
+      "Ezek 6:9"
+     ]
+    ],
+    [
+     "עוד זאת גדפו אותי",
+     [
+      "Ezek 20:27"
+     ]
+    ],
+    [
+     "לכן כה אמר אדני יהוה יען שכחת אותי",
+     [
+      "Ezek 23:35"
+     ]
+    ],
+    [
+     "שנים בפסוק",
+     [],
+     "Zwei in diesem Vers."
+    ],
+    [
+     "ויבא אותי שמה",
+     [
+      "Ezek 40:3"
+     ]
+    ]
+   ]
+  }
+ ]
+}

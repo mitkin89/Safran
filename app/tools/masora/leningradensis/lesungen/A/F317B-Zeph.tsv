@@ -1,0 +1,32 @@
+mp	1	1:1	1	דבר	ס	Seder		sicher	großes ס mit Haken darüber, rechter Rand; darunter blasse grünliche Schrift, wohl jünger
+mp	2	1:1	10	גדליה	ה		Jer 40,5;Jer 40,6;Jer 40,8;Jer 41,16;Zef 1,1	sicher	ohne Punkt über der Zahl; ה oder ח
+mp	2	1:1	14	חזקיה	ג		Spr 25,1;Zef 1,1;Neh 10,18	sicher	außer 2Kgs 18; siehe Masora magna
+mp	2	1:2	1	אסף	ג		Jer 8,13;Mi 2,12;Zef 1,2	sicher	
+mp	2	1:3	9	והמכשלות	ל			sicher	
+mp	2	1:4	7	יושבי	לד מל			sicher	
+mp	2	1:4	18	הכמרים	ב		2 Kön 23,5;Zef 1,4	sicher	
+mp	2	1:5	11	והנשבעים	ל			sicher	
+mp	2	1:5	12	במלכם	ג		2 Sam 20,2;Ps 149,2;Zef 1,5	sicher	
+mp	2	1:6	5,6	ואשר לא	ח		Ex 9,21;Ex 21,13;Dtn 11,2;Jes 52,15;Ez 18,18;Mi 3,5;Zef 1,6;Neh 10,31	sicher	Kringel unter der Linie zwischen den Wörtern
+mp	2	1:6	11	דרשהו	ל			sicher	
+mp	2	1:7	2,3,4	מפני אדני יהוה	ג			unsicher	Kringel zwischen מפני und אדני (Zeilenanfang) und zwischen אדני und יהוה; die Verbindung מפני אדני יהוה findet sich nur hier
+mp	2	1:7	14	קראיו	ל			sicher	
+mp	2	1:8	1,2	והיה ביום	ה		Dtn 21,16;1 Sam 13,22;1 Kön 2,37;Jes 14,3;Zef 1,8	sicher	mit Schwa (בְּיוֹם); ohne Punkt über der Zahl, ה oder ח
+mp	2	1:8	6,7	על השרים	ב		Zef 1,8;Est 5,11	sicher	Buchstabe verbessert, sieht fast wie ת aus; Kringel unter der Linie zwischen den Wörtern
+mp	3	1:9	4	הדולג	ל			sicher	
+mp	3	1:9	5,6	על המפתן	ל			sicher	Kringel vor dem Zeilenanfang; Note am rechten Rand der Spalte
+mp	3	1:9	9	הממלאים	ל			unsicher	deutlich ל, aber die Masora magna desselben Blattes zählt ב (Zef 1,9; Ijob 3,15)
+mp	3	1:9	13	ומרמה	ה		Zef 1,9;Ps 5,7;Ps 36,4;Ps 55,12;Ps 55,24	sicher	siehe Masora magna
+mp	3	1:10	7	צעקה	ד וכל אורי דכות	viermal, und die ganze Tora ebenso	Jes 5,7;Jer 48,3;Jer 49,21;Zef 1,10	sicher	אורי = אוריתא; Tora: Gen 27,34; Ex 11,6; Ex 12,30. Kringel auch zwischen והיה und ביום (Zef 1,10, Zeile darüber) ohne eigene Note
+mp	3	1:11	3	המכתש	ב		Ri 15,19;Zef 1,11	sicher	
+mp	3	1:11	11	נטילי	ל			sicher	
+mp	3	1:12	7	בנרות	ל			sicher	
+mp	3	1:12	9,10	על האנשים	ה		Ex 5,9;2 Kön 18,27;Jes 36,12;Zef 1,12;1 Chr 19,5	sicher	siehe Masora magna; Kringel unter der Linie zwischen den Wörtern
+mp	3	1:12	11	הקפאים	ל			sicher	
+mp	3	1:12	12,13	על שמריהם	ל			sicher	Kringel unter der Linie zwischen den Wörtern
+mp	3	1:14	6	ומהר	ל			sicher	in dieser Punktierung; Jes 16,5 וּמְהִר
+mp	3	1:15	10	ומשואה	ב מל בנביא			unsicher	ומשואה (Zeile eng geschrieben, wohl nachgetragen; Schlußbuchstabe wie ת) nur hier plene; Zählung unklar, vielleicht Bezug auf שאה/שואה
+mm	oben	1:1	14	חזקיה	חזקיה ג אל צפניה גם אלה אטר ומן ויהי בשנת שלוש להושע עד וישלח מלך אשור דכות בר מן א חזקיהו ויהי בשנה הרביעית		חזקיה ג | אל צפניה = Zef 1,1 | גם אלה = Spr 25,1 | אטר = Neh 10,18 | ומן ויהי בשנת שלוש להושע = 2 Kön 18,1 | עד וישלח מלך אשור = 2 Kön 18,17 | דכות | בר מן א | חזקיהו ויהי בשנה הרביעית = 2 Kön 18,9	sicher	Von 2 Kön 18,1 bis 18:17 ebenso חזקיה, mit einer Ausnahme (2 Kön 18,9 חזקיהו)
+mm	unten	1:12	9,10	על האנשים	על האנשים ה תכבד העבדה על הלא על האנשים וחבירו ופקדתי על האנשים וילכו ויגידו לדוד על		על האנשים ה | תכבד העבדה על = Ex 5,9 | הלא על האנשים וחבירו = 2 Kön 18,27; Jes 36,12 | ופקדתי על האנשים = Zef 1,12 | וילכו ויגידו לדוד על = 1 Chr 19,5	sicher	Anfang der Zeile abgerieben
+mm	unten	1:9	13	ומרמה	ומרמה ה הממלאים איש דמים ומרמה דברי פיו און ומרמה ולא ימיש מרחבה תוך ומרמה אנשי דמים		ומרמה ה | הממלאים = Zef 1,9 | איש דמים ומרמה = Ps 5,7 | דברי פיו און ומרמה = Ps 36,4 | ולא ימיש מרחבה תוך ומרמה = Ps 55,12 | אנשי דמים = Ps 55,24	sicher	
+mm	unten	1:9	9	הממלאים	הממלאים ב בית אדניהם או עם שרים וחד והממלאים למני ממסך		הממלאים ב | בית אדניהם = Zef 1,9 | או עם שרים = Ijob 3,15 | וחד והממלאים למני ממסך = Jes 65,11	sicher	

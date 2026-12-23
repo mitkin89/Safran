@@ -1,0 +1,54 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mm	unten	24:17	?	חבוש	חבוש ג ב חסירין וא מל ביום חבש פארך טמנם בעפר	3mal, zwei defektiv, eines plene	ביום חבש = Jes 30,26 | פארך = Ez 24,17 | טמנם בעפר = Ijob 40,13	sicher	Bezugswort auf dem vorigen Blatt (F289A, dort mp ג)
+mp	1	24:23	1	ופארכם	ל			sicher	
+mp	1	24:23	3	ראשיכם	ו		Lev 10,6; Dtn 29,9; Jes 29,10; Ez 24,23; Ps 24,7; Ps 24,9	sicher	
+mp	1	24:23	10	ונמקתם	ל			sicher	
+mp	1	24:23	12	ונהמתם	ל			sicher	
+mp	1	24:24	1	והיה	ס	Seder		sicher	großes ס mit Zierstrich; darunter blaß (andere Hand/Tinte) יד, wohl Sederzahl
+mp	1	24:24	1,2	והיה יחזקאל	ל			unsicher	Kringel über יחזקאל am Zeilenanfang; das Wort allein kommt 2mal vor (Ez 1,3), in der Verbindung oder mit לכם einmalig
+mp	1	24:24	10,11,12,13	וידעתם כי אני אדני	ל			unsicher	drei Kringel zwischen den Wörtern der Gruppe; die Verbindung steht auch Ez 13,9; 23,49 (einmalig ist in der Zeile darüber בבאה, dort kein Kringel)
+mp	1	24:25	16	משא	ל			sicher	משא נפשם einmalig; auf derselben Höhe auch Sp. 2 הנני נטיתי (25:7,2.3) mit Kringel ohne eigene Note
+mp	1	24:26	6	להשמעות	ל			sicher	
+mp	1	24:27	3,4	יפתח פיך	ל			sicher	
+mp	1	24:27	7	ותדבר	ג		1Sam 25,24; Jes 40,27; Ez 24,27	sicher	
+mp	1	25:3	5,6,7	דבר אדני יהוה	ג		Ez 6,3; Ez 25,3; Ez 36,4	sicher	Kringel vor דבר und vor יהוה (Gruppe über den Zeilenwechsel)
+mp	1	25:3	12,13	יען אמרך	ב		Ez 25,3; Ez 35,10	sicher	zwei Kringel (vor und nach אמרך)
+mp	1	25:3	18	נחל	ב		Jos 13,32; Ez 25,3	sicher	
+mm	oben	25:3	18	נחל	נחל ב חד קמץ וחד פתח אל מקדשי כי נחל אשר נחל משה		אל מקדשי כי נחל = Ez 25,3 | אשר נחל משה = Jos 13,32	sicher	
+mp	1	25:4	2,3	הנני נתנך	ב		Ez 23,28; Ez 25,4	sicher	zwei Kringel; ohne Jer 20,4 (männlich)
+mp	1	25:4	7	וישבו	ל			sicher	
+mp	2	25:4	8	טירותיהם	ג מל			sicher	suche.py findet die Form nur hier
+mp	2	25:4	15	פריך	ל			sicher	
+mp	2	25:4	18	חלבך	ל			sicher	
+mp	2	25:5	6,7	ואת בני	י		Gen 37,2; Jos 10,4; 2Kön 14,6; 2Kön 14,14; 2Kön 25,7; 2Chr 25,24; Jer 2,9; Jer 25,21; Ez 25,5; Ijob 42,16	sicher	am Rand י ב nebeneinander: zwei Noten (zwei Kringel, vgl. mm)
+mm	unten	25:5	6,7	ואת בני	ואת בני י זילפה עלו אלי ועז המכים התערבות צדקיהו דמלכים לכן עד אריב עמון וחביר ויחי איוב		זילפה = Gen 37,2 | עלו אלי ועז = Jos 10,4 | המכים = 2 Kön 14,6 | התערבות = 2 Kön 14,14; 2 Chr 25,24 | צדקיהו דמלכים = 2 Kön 25,7 | לכן עד אריב = Jer 2,9 | עמון וחביר = Ez 25,5; Jer 25,21 | ויחי איוב = Ijob 42,16	sicher	זילפה und בני verwischt, וחביר undeutlich
+mp	2	25:5	6,7,8	ואת בני עמון	ב		Jer 25,21; Ez 25,5	sicher	
+mm	unten	25:5	6,7,8	ואת בני עמון	ואת בני עמון ב את אדום ואת מואב ונתתי את רבה לנוה גמלים		את אדום ואת מואב = Jer 25,21 | ונתתי את רבה לנוה גמלים = Ez 25,5	sicher	
+mp	2	25:6	7	מחאך	ל			sicher	
+mp	2	25:6	9	ורקעך	ל			sicher	
+mp	2	25:6	13	שאטך	ל			sicher	
+mp	2	25:7	8	לבג	לבז ק	Qere לְבַז		sicher	
+mp	2	25:8	1,2	כה אמר	ח בטע בסיפ	8mal mit diesem Akzent im Buch	Ez 3,11; Ez 3,27; Ez 7,5; Ez 12,10; Ez 20,27; Ez 23,46; Ez 24,3; Ez 25,8	sicher	אמר mit Tifcha, יהוה mit Etnachta
+mp	2	25:8	10,11	ככל הגוים	ד		Dtn 17,14; 1Sam 8,5; 1Sam 8,20; Ez 25,8	sicher	in derselben Zeile Kringel über לכן (25:9,1) ohne Randnote
+mp	2	25:9	7	מהערים	ד		Jos 20,4; Ri 20,15; Ri 20,42; Ez 25,9	sicher	
+mp	2	25:9	8,9	מעריו מקצהו	ל			sicher	Kringel zwischen den beiden Wörtern
+mp	2	25:9	9	מקצהו	ב		Jes 56,11; Ez 25,9	sicher	
+mp	2	25:9	13	הישימת	ד		Num 33,49; Jos 12,3; Jos 13,20; Ez 25,9	sicher	
+mm	oben	25:9	13	הישימת	הישימת ד ויחנו על הירדן עד ים כנרות ובית פעור ואשדות לכן הנני פתח את		ויחנו על הירדן = Num 33,49 | עד ים כנרות = Jos 12,3 | ובית פעור ואשדות = Jos 13,20 | לכן הנני פתח את = Ez 25,9	sicher	
+mp	2	25:9	16	וקריתמה	ל			sicher	Kringel über dem Wort; auf gleicher Höhe auch דבר 25:3 in Sp. 1 (dort zur Gruppe mit ג gerechnet)
+mp	2	25:9	16	וקריתמה	תימה ק	Qere וְקִרְיָתָיְמָה		sicher	nur der Wortschluß ausgeschrieben
+mp	2	25:10	1	לבני	חצי הספ	Hälfte des Buches		sicher	mit Verzierung darüber und darunter; steht neben 25:10, Bezugswort nicht bezeichnet
+mp	2	25:11	1	ובמואב	ל			sicher	
+mp	3	25:12	12	ויאשמו	ב		Jes 24,6; Ez 25,12	sicher	
+mm	oben	25:12	12	ויאשמו	ויאשמו ב על כן אלה אכלה ארץ ויאשמו אשום ונקמו בהם וחד למען יחרבו ויאשמו		על כן אלה אכלה ארץ = Jes 24,6 | ויאשמו אשום ונקמו בהם = Ez 25,12 | וחד למען יחרבו ויאשמו = Ez 6,6	sicher	die dritte Stelle mit וי- (וְיֶאשמו)
+mp	3	25:12	13	אשום	ב		Lev 5,19; Ez 25,12	sicher	
+mm	oben	25:12	13	אשום	אשום ב חד מל וחד חס אשם הוא אשם ויאשמו אשום ונקמו		אשם הוא אשם = Lev 5,19 | ויאשמו אשום ונקמו = Ez 25,12	sicher	
+mp	3	25:13	6	ונטתי	ל חס			sicher	
+mp	3	25:13	17	ודדנה	ל			sicher	
+mp	3	25:14	10	כאפי	ל			sicher	
+mp	3	25:14	11	וכחמתי	ל			sicher	
+mp	3	25:15	11	בשאט	ב		Ez 25,15; Ez 36,5	sicher	
+mp	3	25:16	7	נוטה	ד מל		Jes 51,13; Ez 25,16; Ps 104,2	unsicher	Zahlzeichen teilweise abgerieben; suche.py findet 3 (mit הנוטה Jes 40,22: 4)
+mp	3	25:17	5	בתוכחות	ל ומל			sicher	
+mp	3	26:2	11	דלתות	ב בסיפ	2mal im Buch	Ez 26,2; Ez 41,25	sicher	in 26:2 außerdem Kringel vor יען (26:2,3) ohne Randnote
+mm	unten	26:2	11	דלתות	דלתות ב בסיפר נשברה ועשויה אליהן וכל קריה דכותהון ב מ ג	2mal im Buch; ebenso die ganze Schrift außer 3	נשברה = Ez 26,2 | ועשויה אליהן = Ez 41,25	unsicher	קריה verwischt (auch קדמיה denkbar), gemeint die Vokalisation דַּלְתות gegen דְּלָתות

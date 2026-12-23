@@ -1,0 +1,707 @@
+{
+ "mp": [
+  {
+   "stelle": "34:27",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "bemerkung": "Die Masora magna am oberen Rand nennt die vier Stellen und rechnet dabei ähnliche Wendungen mit."
+  },
+  {
+   "stelle": "34:27",
+   "woerter": [
+    21
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:27",
+   "woerter": [
+    23,
+    24
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist das Verb עבד mit בהם: Ex 1,14; Lev 25,46; Ez 34,27 (nach der Masora magna)."
+  },
+  {
+   "stelle": "34:28",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: וחית הארץ steht nur hier, חית הארץ mit und ohne Vorsilben neunmal."
+  },
+  {
+   "stelle": "34:29",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:29",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 61:3",
+    "Ezek 34:29"
+   ]
+  },
+  {
+   "stelle": "34:29",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Exod 28:43",
+    "Lev 22:9",
+    "Ezek 34:29",
+    "Ezek 39:10"
+   ]
+  },
+  {
+   "stelle": "34:30",
+   "woerter": [
+    6
+   ],
+   "note": "לח",
+   "de": "38-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Beschädigt; das ל steht über dem ח. Ein Leser hielt die Note für unlesbar. Im Bibeltext steht אִתָּם 37-mal."
+  },
+  {
+   "stelle": "34:31",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:31",
+   "woerter": [
+    6,
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:2",
+   "woerter": [
+    3,
+    4,
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 29:2",
+    "Ezek 35:2"
+   ]
+  },
+  {
+   "stelle": "35:3",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Zweiter Zahlbuchstabe unsicher (ז oder ו). Die Zahl passt nicht: ונטיתי steht siebenmal, ונטיתי ידי dreimal."
+  },
+  {
+   "stelle": "35:5",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 25:15",
+    "Ezek 35:5"
+   ]
+  },
+  {
+   "stelle": "35:7",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:7",
+   "woerter": [
+    9
+   ],
+   "note": "ל חס בסיפ",
+   "de": "Nur hier in diesem Buch defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "35:7",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Sam 17:15",
+    "Isa 6:10",
+    "Ezek 35:7"
+   ]
+  },
+  {
+   "stelle": "35:8",
+   "woerter": [
+    6
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Schreibung mit ו in den Formen von גיא: 2 Kön 2,16; Ez 6,3; Ez 35,8 (nach der Masora magna)."
+  },
+  {
+   "stelle": "35:9",
+   "woerter": [
+    6
+   ],
+   "note": "תשבנה ק",
+   "de": "Zu lesen (Qere): „תשבנה“.",
+   "belege": []
+  },
+  {
+   "stelle": "35:10",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 19:15",
+    "Gen 32:23",
+    "Lev 8:16",
+    "Lev 8:25",
+    "1Sam 30:18",
+    "Ezek 35:10"
+   ],
+   "bemerkung": "Die Masora magna am oberen Rand stellt die sechs Stellen anders zusammen."
+  },
+  {
+   "stelle": "35:10",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:11",
+   "woerter": [
+    11
+   ],
+   "note": "ח מל",
+   "de": "Achtmal plene.",
+   "belege": [
+    "1Sam 14:43",
+    "1Sam 15:6",
+    "1Sam 24:19",
+    "1Sam 24:20",
+    "2Sam 3:24",
+    "2Sam 12:21",
+    "2Sam 16:10",
+    "Ezek 35:11"
+   ]
+  },
+  {
+   "stelle": "35:11",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:11",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:12",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:12",
+   "woerter": [
+    15
+   ],
+   "note": "שממו ק",
+   "de": "Zu lesen (Qere): „שממו“.",
+   "belege": []
+  },
+  {
+   "stelle": "35:12",
+   "woerter": [
+    18
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Lev 10:14",
+    "Ezek 31:14",
+    "Ezek 32:23",
+    "Ezek 32:29",
+    "Ezek 35:12",
+    "Eccl 12:11"
+   ]
+  },
+  {
+   "stelle": "35:13",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:14",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:1",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "כד בסיפ",
+   "de": "24-mal in diesem Buch.",
+   "belege": [],
+   "bemerkung": "So steht es in Ezechiel 23-mal; auf 24 kommt man, wenn אתה בן אדם ohne Waw (Ez 43,10) mitzählt."
+  },
+  {
+   "stelle": "36:1",
+   "woerter": [
+    5,
+    6,
+    7
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Ezek 6:2",
+    "Ezek 19:9",
+    "Ezek 34:13",
+    "Ezek 34:14",
+    "Ezek 36:1"
+   ]
+  },
+  {
+   "stelle": "36:2",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Vermutlich ist יען אמר האויב gemeint; יען אמר steht auch Ez 29,9."
+  },
+  {
+   "stelle": "36:3",
+   "woerter": [
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:3",
+   "woerter": [
+    21
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "36:4",
+   "woerter": [
+    4,
+    5,
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 6:3",
+    "Ezek 25:3",
+    "Ezek 36:4"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "34:27",
+   "woerter": [
+    7,
+    8
+   ],
+   "bemerkung": "Gezählt sind auch Wendungen mit נתנה. ונתנה הארץ פריה ist Lev 25,19.",
+   "teile": [
+    [
+     "תתן יבולה ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ונתנה הארץ פריה",
+     [
+      "Lev 25:19"
+     ]
+    ],
+    [
+     "והארץ תתן יבולה",
+     [
+      "Ezek 34:27"
+     ]
+    ],
+    [
+     "וארצנו תתן יבולה",
+     [
+      "Ps 85:13"
+     ]
+    ],
+    [
+     "ארץ נתנה יבולה",
+     [
+      "Ps 67:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "34:27",
+   "woerter": [
+    23,
+    24
+   ],
+   "teile": [
+    [
+     "עבידה בהם ג בליש",
+     [],
+     "Das Verb עבד mit בהם: dreimal in dieser Bedeutung."
+    ],
+    [
+     "אשר עבדו בהם",
+     [
+      "Exod 1:14"
+     ]
+    ],
+    [
+     "לעולם בהם תעבדו",
+     [
+      "Lev 25:46"
+     ]
+    ],
+    [
+     "והצלתים מיד העבדים",
+     [
+      "Ezek 34:27"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "34:29",
+   "woerter": [
+    3
+   ],
+   "bemerkung": "Geschrieben ist אילו statt אילי; הצדק ist undeutlich geschrieben.",
+   "teile": [
+    [
+     "מטע ב חד קמץ וחד פתח",
+     [],
+     "Zweimal, einmal mit Qamets und einmal mit Patach."
+    ],
+    [
+     "וקורא להם אילו הצדק",
+     [
+      "Isa 61:3"
+     ]
+    ],
+    [
+     "והקמתי להם",
+     [
+      "Ezek 34:29"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "35:5",
+   "woerter": [
+    4,
+    5
+   ],
+   "teile": [
+    [
+     "איבת עולם ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "בשאט בנפש למשחית",
+     [
+      "Ezek 25:15"
+     ]
+    ],
+    [
+     "ותגר את בני ישראל",
+     [
+      "Ezek 35:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "35:7",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "ושב ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ודוד הלך ושב",
+     [
+      "1Sam 17:15"
+     ]
+    ],
+    [
+     "ולבבו יבין ושב",
+     [
+      "Isa 6:10"
+     ]
+    ],
+    [
+     "והכרתי ממנו",
+     [
+      "Ezek 35:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "35:8",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "ומלאתי ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "את דבריך",
+     [
+      "1Kgs 1:14"
+     ]
+    ],
+    [
+     "הגאיות רמותך",
+     [
+      "Ezek 32:5"
+     ]
+    ],
+    [
+     "את הריו",
+     [
+      "Ezek 35:8"
+     ]
+    ],
+    [
+     "את הבית הזה",
+     [
+      "Hag 2:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "35:8",
+   "woerter": [
+    6
+   ],
+   "bemerkung": "Gezählt ist die Schreibung mit ו in den Formen von גיא. קדמי דסיפר heißt „die erste (Stelle) des Buches“, zum Unterschied von Ez 36,4.",
+   "teile": [
+    [
+     "וגאותיך ג מל",
+     [],
+     "Dreimal plene."
+    ],
+    [
+     "וישליכהו",
+     [
+      "2Kgs 2:16"
+     ]
+    ],
+    [
+     "להרים ולגבעות קדמי דסיפר",
+     [
+      "Ezek 6:3"
+     ]
+    ],
+    [
+     "גבעותיך וגאותיך",
+     [
+      "Ezek 35:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "35:10",
+   "woerter": [
+    6,
+    7
+   ],
+   "bemerkung": "„Und sein Gefährte“ (וחבירו) meint die gleichlautende Parallelstelle Ex 39,18. Der Vers 1 Sam 30,18 beginnt mit ויצל דוד; ויקם דויד ist wohl verschrieben.",
+   "teile": [
+    [
+     "ואת שתי ו",
+     [],
+     "Sechsmal."
+    ],
+    [
+     "וכמו השחר עלה",
+     [
+      "Gen 19:15"
+     ]
+    ],
+    [
+     "ויקם בלילה הוא",
+     [
+      "Gen 32:23"
+     ]
+    ],
+    [
+     "ואת שתי קצות וחבירו",
+     [
+      "Exod 28:25",
+      "Exod 39:18"
+     ]
+    ],
+    [
+     "ויקם דויד",
+     [
+      "1Sam 30:18"
+     ]
+    ],
+    [
+     "יען אמרך",
+     [
+      "Ezek 35:10"
+     ]
+    ],
+    [
+     "וכל שתי הכליות דכות",
+     [
+      "Exod 29:13",
+      "Exod 29:22",
+      "Lev 3:4",
+      "Lev 3:10",
+      "Lev 3:15",
+      "Lev 4:9",
+      "Lev 7:4",
+      "Lev 8:16",
+      "Lev 8:25"
+     ],
+     "Und alle Stellen mit שתי הכליות ebenso."
+    ]
+   ]
+  },
+  {
+   "stelle": "35:15",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "בשמחתכם ל",
+     [
+      "Isa 66:5"
+     ],
+     "Einmalig."
+    ],
+    [
+     "שמחתכם ל",
+     [
+      "Num 10:10"
+     ],
+     "Einmalig."
+    ],
+    [
+     "כשמחתך ל",
+     [
+      "Ezek 35:15"
+     ],
+     "Einmalig."
+    ]
+   ]
+  }
+ ]
+}

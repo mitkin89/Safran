@@ -1,0 +1,46 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	40:41	12	ישחטו	ל			sicher	Pausalform ישחָטו einmalig
+mp	1	40:42	3	לעולה	ה		Lev 7,37; Num 7,87; 2 Sam 24,22; 2 Chr 29,35; Ez 40,42	sicher	Masora magna (voriges Blatt, unten) hat ה mit Qamets und nennt 5 Stellen
+mp	1	40:42	18	ויניחו	ל			sicher	einmalig וְיַנִּיחו (sonst וַיניחו)
+mp	1	40:42	26	והזבח	ל			sicher	
+mp	1	40:43	1	והשפתים	ל			sicher	
+mp	1	40:43	4	מוכנים	ל			sicher	
+mp	1	40:43	11	הקרבן	ל			sicher	
+mp	1	40:44	1	ומחוצה	ל			sicher	
+mp	1	40:44	5	שרים	ח			unsicher	Zahlzeichen deutlich ח; suche.py: שָׁרים (Sänger) ohne Artikel nur 4 (2 Sam 19,36; Ez 40,44; Ps 68,26; Koh 2,8)
+mp	1	40:44	8,9	אשר אל	ח		Ex 28,26; Ex 39,19; Jer 36,23; Ez 8,14; Ez 40,44; Ez 41,12; Ez 42,13; Ez 47,16	sicher	
+mm	unten	40:44	8,9	אשר אל	אשר אל ח וסימנהון ועשית וחבירו ויעשו והמלך ויבא אתי ומחוצה הגזרה חמת ???ומה		ועשית וחבירו = Ex 28,26; Ex 39,19 | ויעשו = ? | והמלך = Jer 36,23 | ויבא אתי = Ez 8,14 | ומחוצה = Ez 40,44 | הגזרה = Ez 41,12 | חמת = Ez 47,16 | ???ומה = Ez 42,13	unsicher	zuerst wie אשר על geschrieben; Fleck über וסימנהון und dem letzten Wort; ויעשו (evtl. ויעשר) nicht sicher zuzuordnen; 42,13 als achte Stelle erschlossen
+mp	1	40:44	13	ופניהם	ט		Gen 9,23; Ex 25,20; Ex 37,9; 2 Chr 3,13; Ez 1,8; Ez 1,11; Ez 8,16; Ez 40,44; Ps 34,6	sicher	
+mp	1	40:44	23	הצפן	ל חס	einmalig defektiv		sicher	
+mp	1	40:45	1	וידבר	ס כד	Seder 24		sicher	Seder-Zeichen am rechten Rand mit Zahl כד
+mm	unten	40:45	3	זה	זה י וסימנהון העיר והלשכות לשחק והראה כל עמת ולשמוח נסיתי וגדולה זה לעגם ועדותי זה בסת פ?	זֹה/זוֹ 10mal	העיר = 2 Kön 6,19 | והלשכות = Ez 40,45 | לשחק = Koh 2,2 | והראה = Koh 2,24 | כל עמת = Koh 5,15 | ולשמוח = Koh 5,18 | נסיתי = Koh 7,23 | וגדולה = Koh 9,13 | זה לעגם = Hos 7,16 | ועדותי זה = Ps 132,12	unsicher	Bezugswort hier ohne mp; Schlußzeichen nach dem letzten Stichwort (בסת פ? o. ä.) nicht sicher lesbar; Hos 7,16 und Ps 132,12 im Text זו geschrieben
+mp	1	40:45	7,8	דרך הדרום	ז		Ez 40,24; Ez 40,27; Ez 40,44; Ez 40,45; Ez 42,12	sicher	je zweimal in 40,24 und 40,27; Kringel vor הדרום am Zeilenanfang
+mp	1	40:46	4,5	דרך הצפון	ו		Ez 40,20; Ez 40,44; Ez 40,46; Ez 41,11; Ez 42,1; Ez 42,11	sicher	
+mp	1	40:46	13	הקרבים	ג		Dtn 20,3; Ez 40,46; Ez 45,4	sicher	קְרֵבים; Masora magna auf dem vorigen Blatt unten
+mp	1	40:47	10	מרבעת	ל			sicher	
+mp	1	40:47	11	והמזבח	ב		1 Kön 13,5; Ez 40,47	sicher	
+mp	2	40:48	1	ויבאני	ב חס	2mal defektiv	Ez 40,48; Ez 42,1	sicher	
+mp	2	40:48	6	אל	ל חס באמ?	einmalig defektiv …		unsicher	nach באמ Abkürzungspunkte (באמ׳); Auflösung unsicher
+mm	unten	40:48	6	אל	כל דכרייא דבהמתא וכל בנינא וכל רברבניא וכל מלא דחס חול וכל עלוותא קודש			unsicher	Regel ohne Stellen und ohne Stichwort: wohl zu איל/אֵל (Widder, Bauteil, Vornehme … profan, Gottheit heilig), Bezug auf 40:48 אֵל (oder 41:3 איל) erschlossen; בנינא auch wie במנא lesbar, דכרייא geschrieben etwa דברויא
+mp	2	40:49	9	ובמעלות	ל			sicher	einmalig in dieser Vokalisation (ובְמעלות Ez 40,22)
+mp	2	40:49	13	ועמדים	יא חס	11mal defektiv		sicher	
+mp	2	41:1	15,16	רחב האהל	ל			sicher	
+mp	2	41:3	4,5	איל הפתח	ל			sicher	
+mp	2	41:4	9,10,11	אל פני ההיכל	ל			sicher	Kringel nach אל und vor ההיכל
+mp	3	41:6	2,3,4	צלע אל צלע	ל			sicher	Kringel zwischen אל und צלע
+mp	3	41:6	5	שלוש	ה מל	5mal plene	Num 22,32; Dtn 16,16; Dtn 19,2; Ez 41,6; Ez 41,22	sicher	zählt שָׁלוֹשׁ in Tora und Propheten; in den Schriften weitere Stellen; Ez 40,11 שְׁלוֹשׁ (עשרה) andere Form
+mp	3	41:6	16	אחוזים	ב		Ez 41,6	sicher	beide Stellen im selben Vers
+mp	3	41:7	1	ורחבה	ל			sicher	zwei ל dicht nebeneinander für ורחבה und ונסבה
+mp	3	41:7	2	ונסבה	ל			sicher	
+mp	3	41:7	7	מוסב	ל			sicher	evtl. mit הבית (מוסב הבית)
+mp	3	41:7	24	לתיכונה	ב מל	2mal plene	Ri 7,19; Ez 41,7	sicher	
+mm	oben	41:8	1	וראיתי	וראיתי יב את הדם וראיתי מה והגדתי לך וראיתי והנה עליהם גידים וראיתי לבית וראיתי אני שיש יתרון וראיתי כי אין טוב וראיתי אני את כל עמל ו את כל מעשה האלהים כי איככה אוכל ב בו וראיתי אני דניאל וחברו		את הדם = Ex 12,13 | וראיתי מה והגדתי לך = 1 Sam 19,3 | וראיתי והנה עליהם גידים = Ez 37,8 | וראיתי לבית = Ez 41,8 | וראיתי אני שיש יתרון = Koh 2,13 | וראיתי כי אין טוב = Koh 3,22 | וראיתי אני את כל עמל = Koh 4,4 | את כל מעשה האלהים = Koh 8,17 | כי איככה אוכל ב בו = Est 8,6 | וראיתי אני דניאל וחברו = Dan 10,7; Dan 12,5	sicher	Bezugswort hier ohne mp
+mp	3	41:8	6	מיסדות	מוסדות ק			sicher	
+mp	3	41:8	13	אצילה	ל			sicher	
+mp	3	41:9	10	מנח	ל			sicher	
+mp	3	41:11	1	ופתח	ה		Gen 6,16; Lev 8,35; 2 Chr 4,22; Ez 41,11	sicher	
+mm	oben	41:11	1	ופתח	ופתח ה ופתח התבה ופתח אהל מועד ופתח הצלע ופתח הבית דלתותיו הפנימיות		ופתח התבה = Gen 6,16 | ופתח אהל מועד = Lev 8,35 | ופתח הצלע = Ez 41,11 | ופתח הבית דלתותיו הפנימיות = 2 Chr 4,22	sicher	Ez 41,11 zweimal im Vers, zusammen 5
+mp	3	41:11	3	למנח	ל			sicher	
+mp	3	41:11	6,7	דרך הצפון	ו		Ez 40,20; Ez 40,44; Ez 40,46; Ez 41,11; Ez 42,1; Ez 42,11	sicher	
+mp	3	41:11	13	המנח	ל			sicher	
+mm	unten	41:12	7,8	דרך הים	דרך הים ב פאת עבר הירדן		פאת = Ez 41,12 | עבר הירדן = Jes 8,23	sicher	Bezugswort hier ohne mp

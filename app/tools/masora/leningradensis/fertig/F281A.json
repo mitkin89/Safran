@@ -1,0 +1,732 @@
+{
+ "mp": [
+  {
+   "stelle": "11:11",
+   "woerter": [
+    1
+   ],
+   "note": "ג ראש פסו",
+   "de": "Dreimal am Versanfang.",
+   "belege": [
+    "Gen 38:25",
+    "Ezek 10:20",
+    "Ezek 11:11"
+   ]
+  },
+  {
+   "stelle": "11:12",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 5:7",
+    "Ezek 11:12"
+   ]
+  },
+  {
+   "stelle": "11:13",
+   "woerter": [
+    5
+   ],
+   "note": "ז וכל עזר",
+   "de": "Siebenmal, und im ganzen Buch Esra ebenso.",
+   "belege": [
+    "2Sam 20:23",
+    "1Chr 4:36",
+    "1Chr 11:22",
+    "1Chr 11:31",
+    "1Chr 27:14",
+    "2Chr 20:14",
+    "Ezek 11:13"
+   ]
+  },
+  {
+   "stelle": "11:15",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:15",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Gen 50:8",
+    "Judg 9:6",
+    "Judg 16:31",
+    "1Sam 22:1",
+    "1Sam 22:16",
+    "2Sam 6:5",
+    "2Sam 6:15",
+    "1Kgs 4:12",
+    "Jer 9:25",
+    "Ezek 11:15",
+    "Ezek 12:10",
+    "Ezek 37:16"
+   ],
+   "bemerkung": "Gezählt ist וכל בית; mit „Israel“ sind es nur sechs Stellen."
+  },
+  {
+   "stelle": "11:15",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal mit Patach.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Unter dem Zahlbuchstaben steht ein Patach. Die Zahl passt nicht: Mit Patach findet sich רַחֲקוּ nur hier."
+  },
+  {
+   "stelle": "11:16",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 11:16",
+    "Ezek 11:17"
+   ]
+  },
+  {
+   "stelle": "11:16",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 9:15",
+    "Ezek 11:16"
+   ],
+   "bemerkung": "Gezählt ist wohl Jer 9,15 (והפצותים) mit."
+  },
+  {
+   "stelle": "11:16",
+   "woerter": [
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 8:14",
+    "Ezek 11:16"
+   ]
+  },
+  {
+   "stelle": "11:16",
+   "woerter": [
+    19,
+    20
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich drei Stellen (Ez 11,16; 12,16; 36,20). Bei Ez 12,16 steht dieselbe Zahl."
+  },
+  {
+   "stelle": "11:17",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Allein steht מן העמים zehnmal. Vermutlich ist die ganze Wendung „ich sammle euch aus den Völkern“ gemeint, die es nur hier gibt."
+  },
+  {
+   "stelle": "11:17",
+   "woerter": [
+    16
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 11:17",
+    "Ezek 20:34",
+    "Ezek 20:41"
+   ]
+  },
+  {
+   "stelle": "11:17",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:18",
+   "woerter": [
+    1
+   ],
+   "note": "י רא פסו",
+   "de": "Zehnmal am Versanfang.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Am Versanfang steht das Wort im Bibeltext 13-mal."
+  },
+  {
+   "stelle": "11:20",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "11:20",
+   "woerter": [
+    2
+   ],
+   "note": "ט חס וכל אור דכות ב מ א",
+   "de": "Neunmal defektiv, und in der ganzen Tora ebenso, außer einmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Vermutlich sind alle Formen von חקתי mitgezählt: In der Tora ist nur Gen 26,5 plene, sonst finden sich aber zehn defektive Stellen statt neun."
+  },
+  {
+   "stelle": "11:21",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:21",
+   "woerter": [
+    4
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Jer 16:18",
+    "Ezek 11:21",
+    "Ezek 12:16"
+   ],
+   "bemerkung": "Ez 12,16 ohne „und“."
+  },
+  {
+   "stelle": "11:22",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "כח",
+   "de": "28-mal.",
+   "belege": [],
+   "bemerkung": "Wie bei Ez 10,19 sind offenbar die Stellen gezählt, an denen „Gott Israels“ nicht unmittelbar an den Gottesnamen anschließt."
+  },
+  {
+   "stelle": "11:23",
+   "woerter": [
+    4,
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:23",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Exod 3:12",
+    "Exod 19:16",
+    "Josh 18:13",
+    "Ezek 11:23"
+   ]
+  },
+  {
+   "stelle": "11:24",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 3:14",
+    "Ezek 11:24"
+   ]
+  },
+  {
+   "stelle": "11:24",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 11:24",
+    "Ezek 16:29",
+    "Ezek 23:16"
+   ]
+  },
+  {
+   "stelle": "11:25",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig mit Qamets.",
+   "belege": [],
+   "bemerkung": "Unter dem Zahlbuchstaben steht ein Qamets."
+  },
+  {
+   "stelle": "12:2",
+   "woerter": [
+    7
+   ],
+   "note": "ל חס בסיפ",
+   "de": "Einmalig defektiv in diesem Buch.",
+   "belege": []
+  },
+  {
+   "stelle": "12:2",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 66:19",
+    "Ezek 12:2"
+   ]
+  },
+  {
+   "stelle": "12:2",
+   "woerter": [
+    19,
+    20,
+    21,
+    22
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:3",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Gen 6:14",
+    "Num 10:2",
+    "Num 21:8",
+    "Josh 5:2",
+    "1Sam 10:7",
+    "Jer 27:2",
+    "Ezek 12:3"
+   ]
+  },
+  {
+   "stelle": "12:3",
+   "woerter": [
+    10
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Wort steht 24-mal, die Zahl passt also nicht. Zweimal steht „bei Tag vor ihren Augen“ (Ez 12,3; 12,4), ebenso ממקומך in derselben Zeile (Ez 12,3; 38,15), das hier auf Rasur steht."
+  },
+  {
+   "stelle": "12:4",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:4",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:6",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Num 34:11",
+    "1Kgs 7:39",
+    "Isa 30:6",
+    "Isa 46:7",
+    "Isa 49:22",
+    "Ezek 12:6",
+    "Ezek 12:7",
+    "Ezek 46:19"
+   ],
+   "bemerkung": "Gezählt sind acht Verse; 1 Kön 7,39 enthält die Wendung zweimal."
+  },
+  {
+   "stelle": "12:6",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 12:6",
+    "Ezek 12:7",
+    "Ezek 12:12"
+   ]
+  },
+  {
+   "stelle": "12:6",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:7",
+   "woerter": [
+    4
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Lev 8:35",
+    "Lev 10:13",
+    "Ezek 12:7",
+    "Ezek 24:18",
+    "Ezek 37:7"
+   ]
+  },
+  {
+   "stelle": "12:7",
+   "woerter": [
+    10
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Num 9:15",
+    "Deut 28:67",
+    "2Chr 13:11",
+    "Ezek 12:7"
+   ],
+   "bemerkung": "Ein Leser las ה (5). In der Masora magna steht ה, aufgezählt sind dort aber ebenfalls vier Stellen."
+  },
+  {
+   "stelle": "12:7",
+   "woerter": [
+    17,
+    18
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Num 34:11",
+    "1Kgs 7:39",
+    "Isa 30:6",
+    "Isa 46:7",
+    "Isa 49:22",
+    "Ezek 12:6",
+    "Ezek 12:7",
+    "Ezek 46:19"
+   ],
+   "bemerkung": "Gezählt sind acht Verse; 1 Kön 7,39 enthält die Wendung zweimal."
+  },
+  {
+   "stelle": "12:8",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "„Zu mir am Morgen“ steht auch Ez 33,22. Vermutlich ist die ganze Wendung „das Wort des Ewigen erging an mich am Morgen“ gemeint."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "11:11",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "היא ג ראשי פסוקין",
+     [],
+     "Dreimal am Versanfang."
+    ],
+    [
+     "היא מוצאת והיא של",
+     [
+      "Gen 38:25"
+     ]
+    ],
+    [
+     "היא החיה אשר",
+     [
+      "Ezek 10:20"
+     ]
+    ],
+    [
+     "לא תהיה לכם לסיר",
+     [
+      "Ezek 11:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "11:13",
+   "woerter": [
+    5
+   ],
+   "bemerkung": "Zur Zahl sieben kommen die Stellen in Esra hinzu.",
+   "teile": [
+    [
+     "בניה ז",
+     [],
+     "Siebenmal."
+    ],
+    [
+     "ויואב",
+     [
+      "2Sam 20:23"
+     ]
+    ],
+    [
+     "כהנבאי",
+     [
+      "Ezek 11:13"
+     ]
+    ],
+    [
+     "ואליועיני",
+     [
+      "1Chr 4:36"
+     ]
+    ],
+    [
+     "מן קבצאל",
+     [
+      "1Chr 11:22"
+     ]
+    ],
+    [
+     "עשתי עשר",
+     [
+      "1Chr 27:14"
+     ]
+    ],
+    [
+     "איתי",
+     [
+      "1Chr 11:31"
+     ]
+    ],
+    [
+     "ויחזיאל",
+     [
+      "2Chr 20:14"
+     ]
+    ],
+    [
+     "וכל עזר דכותהון",
+     [
+      "Ezra 10:25",
+      "Ezra 10:30",
+      "Ezra 10:35",
+      "Ezra 10:43"
+     ],
+     "Und im ganzen Buch Esra ebenso."
+    ]
+   ]
+  },
+  {
+   "stelle": "11:13",
+   "woerter": [
+    7
+   ],
+   "bemerkung": "Verspaare: Einmal steht ein Buchstabe mehr und ein Wort weniger, das andere Mal umgekehrt (hier ואפל mit „laut“ gegen ואפלה in Ez 9,8). Angekündigt sind fünf Paare, aufgezählt nur vier.",
+   "teile": [
+    [
+     "ה זוגין מן ב קדמייה נסב אות וחס מלא ותינינא חס אות ויתיר מלא",
+     [],
+     "Fünf Paare aus je zwei Versen: Der erste hat einen Buchstaben mehr und ein Wort weniger, der zweite einen Buchstaben weniger und ein Wort mehr."
+    ],
+    [
+     "את יהוה אלהיך תירא ואתו תעבד",
+     [
+      "Deut 6:13"
+     ]
+    ],
+    [
+     "את יהוה אלהיך",
+     [
+      "Deut 10:20"
+     ]
+    ],
+    [
+     "על פי שנים עדים",
+     [
+      "Deut 17:6"
+     ]
+    ],
+    [
+     "לא יקום עד אחד",
+     [
+      "Deut 19:15"
+     ]
+    ],
+    [
+     "אשר אמר אליהם זאת המנוחה",
+     [
+      "Isa 28:12"
+     ]
+    ],
+    [
+     "כי עם מרי הוא בנים",
+     [
+      "Isa 30:9"
+     ]
+    ],
+    [
+     "ויהי כהכותם ונאשאר",
+     [
+      "Ezek 9:8"
+     ]
+    ],
+    [
+     "ויהי כהנבאי",
+     [
+      "Ezek 11:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "11:23",
+   "woerter": [
+    8,
+    9
+   ],
+   "teile": [
+    [
+     "על ההר ד וסימנהון",
+     [],
+     "Viermal, und dies sind ihre Merkworte:"
+    ],
+    [
+     "תעבדון את האלהים על",
+     [
+      "Exod 3:12"
+     ]
+    ],
+    [
+     "וענן כבד",
+     [
+      "Exod 19:16"
+     ]
+    ],
+    [
+     "ועבר משם",
+     [
+      "Josh 18:13"
+     ]
+    ],
+    [
+     "ויעמד",
+     [
+      "Ezek 11:23"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "12:7",
+   "woerter": [
+    10
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Zahl ה (5) passt nicht: Aufgezählt und im Bibeltext vorhanden sind vier Stellen; am Seitenrand steht ד (4). Beim ersten Stichwort scheint והיה statt יהיה geschrieben.",
+   "teile": [
+    [
+     "ובערב ה וסימנהון",
+     [],
+     "Fünfmal, und dies sind ihre Merkworte:"
+    ],
+    [
+     "ובערב והיה על המשכן",
+     [
+      "Num 9:15"
+     ]
+    ],
+    [
+     "בבקר תאמר מי יתן ערב ובערב",
+     [
+      "Deut 28:67"
+     ]
+    ],
+    [
+     "ובערב חתרתי לי בקיר",
+     [
+      "Ezek 12:7"
+     ]
+    ],
+    [
+     "ומקטרים ליהוה",
+     [
+      "2Chr 13:11"
+     ]
+    ]
+   ]
+  }
+ ]
+}

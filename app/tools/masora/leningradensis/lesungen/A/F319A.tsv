@@ -1,0 +1,29 @@
+mp	1	1:8	9	ואכבד	ואכבדה ק	ואכבדה קרי		sicher	Text ואכבד
+mp	1	1:9	5	לִמְעָט	ב		2 Chr 29,34; Hag 1,9	sicher	Qamets unter dem ב; Num 26,56 am Versende ausgenommen; s. mm
+mp	1	1:9	8	וְנָפַחְתִּי	ב		Ez 22,21; Hag 1,9	sicher	s. mm
+mp	1	1:10	6	מִטָּל	ג		Gen 27,28; Dtn 33,13; Hag 1,10	sicher	מִטַּל/מִטָּל
+mp	1	1:10	8	כָּלְאָה	ל			sicher	
+mp	1	1:11	13,14	וְעַל אֲשֶׁר	ד		1 Sam 30,14; 2 Sam 12,6; 1 Kön 16,7; Hag 1,11	sicher	Kringel zwischen den Wörtern; s. mm
+mp	1	1:12	10,11	וְכֹל שְׁאֵרִית	ג		Jes 46,3; Jer 39,3; Hag 1,12	sicher	s. mm; Kringel am Zeilenanfang vor שארית
+mp	1	1:12	16,17	וְעַל דִּבְרֵי	ל			sicher	laut suche.py noch 1 Chr 29,29 (2mal); wohl nur auf Propheten zu beziehen
+mp	1	1:13	5	בְּמַלְאֲכוּת	ל			sicher	
+mp	1	1:14	1	וַיָּעַר	ג		1 Chr 5,26; 2 Chr 21,16; Hag 1,14	sicher	
+mp	2	1:14	10,11	וְאֶת רוּחַ	ד		1 Chr 5,26; Sach 13,2; Hag 1,14	sicher	Kringel zwischen den Wörtern
+mp	2	1:14	25,26	בְּבֵית יְהוָה	לט			sicher	39; suche.py zählt ebenfalls 39
+mp	2	2:2	1,2	אֱמָר נָא	יא זוג מתח בטע	יא זוגין מתחלפין בטעם		sicher	Kringel am Zeilenanfang vor נא; אמר נא 5mal, elf Paare nach dem Akzent/Ton gegensätzlich
+mp	2	2:3	11,12	וּמָה אַתֶּם	ל			sicher	
+mp	2	2:4	22,23,24	נְאֻם יְהוָה צְבָאוֹת	כו			sicher	26; suche.py zählt ebenfalls 26
+mp	2	2:4	?		ד			unsicher	braune, blassere Tinte, daneben getilgtes לד (?); steht auf Höhe der Zeile נאם יהוה ועשו כי אני (Sp. 2) = לאמר הן ישא איש בשר (Sp. 3, Hag 2,11–12); kein Kringel erkennbar
+mp	3	2:6	4,5	יְהוָה צְבָאוֹת	ה			unsicher	Kringel zwischen יהוה und צבאות; Bezug der Zahl offen (evtl. längere Wortgruppe)
+mp	3	2:6	11	מַרְעִישׁ	ל			sicher	Kringel vor מרעיש; einmalig ist ואני מרעיש (מרעיש selbst 3mal)
+mp	3	2:6	13,14,15	הַשָּׁמַיִם וְאֶת הָאָרֶץ	ה			unsicher	Kringel zwischen השמים und ואת; השמים ואת הארץ 13mal. Vermutlich ist ואת הים (nächste Zeile, 5mal, s. mm) gemeint
+mp	3	2:7	9	וּמִלֵּאתִי	ד		1 Kön 1,14; Ez 32,5; Ez 35,8; Hag 2,7	sicher	s. mm
+mp	3	2:8	3	וְלִי	ח		Ri 14,16; 1 Sam 18,8; 1 Kön 1,26; Ps 60,9; Ps 116,6; Ps 139,17; Dan 4,33; Hag 2,8	sicher	s. mm
+mp	3	2:9	12	וּבַמָּקוֹם	ל			sicher	so punktiert einmalig
+mm	oben	1:9	8	וְנָפַחְתִּי	ונפחתי ב וכנסתי אתכם והבאתם הבית ואינון בתרין לשנין	ונפחתי ב … und sie sind in zwei Bedeutungen	וכנסתי אתכם = Ez 22,21 | והבאתם הבית = Hag 1,9	sicher	Block 1
+mm	oben	2:8	3	וְלִי	ולי ח לא הגדתה נתנו לדוד רבבות ולי אני עבדך לי הכסף ולי הזהב לי גלעד קדמייה דלותי ולי יהושיע ולי הדברי ורברבני ולי מה יקרו רעיך אל		לא הגדתה = Ri 14,16 | נתנו לדוד רבבות = 1 Sam 18,8 | ולי אני עבדך = 1 Kön 1,26 | לי הכסף ולי הזהב = Hag 2,8 | לי גלעד קדמייה = Ps 60,9 | דלותי ולי יהושיע = Ps 116,6 | ולי הדברי ורברבני = Dan 4,33 | ולי מה יקרו רעיך אל = Ps 139,17	sicher	Block 2; גלעד קדמייה: das erste (Ps 60), nicht Ps 108,9
+mm	oben	2:7	9	וּמִלֵּאתִי	ומלאתי ד ואני אבוא אחריך ומלאתי הגאיות ומלאתי את הריו את הבית הזה		ואני אבוא אחריך = 1 Kön 1,14 | ומלאתי הגאיות = Ez 32,5 | ומלאתי את הריו = Ez 35,8 | את הבית הזה = Hag 2,7	sicher	Block 2, Zeile 2 Ende und Zeile 3
+mm	unten	2:6	16,17	וְאֶת הַיָּם	ואת הים ה ואת הים האחד ואת הים נתן תריהון דמלכים ואת הורד ואני מרעיש ואת הים נתן דדברי ימי		ואת הים האחד = 1 Kön 7,44 | ואת הים נתן = 1 Kön 7,39 | ואת הורד = 2 Kön 16,17 | ואני מרעיש = Hag 2,6 | ואת הים נתן דדברי ימי = 2 Chr 4,10	sicher	Block 1; ואני und das letzte ואת mit Verbesserung/Klecks
+mm	unten	1:11	13,14	וְעַל אֲשֶׁר	ועל אשר ד אנחנו פשטנו ואת הכבשה וגם ביד יהוא ואקרא חרב		אנחנו פשטנו = 1 Sam 30,14 | ואת הכבשה = 2 Sam 12,6 | וגם ביד יהוא = 1 Kön 16,7 | ואקרא חרב = Hag 1,11	sicher	Block 2, Zeile 1
+mm	unten	1:12	10,11	וְכֹל שְׁאֵרִית	וכל שארית ג שמעו אלי מלך בבל העם		שמעו אלי = Jes 46,3 | מלך בבל = Jer 39,3 | העם = Hag 1,12	sicher	Block 2, Zeile 1 Ende
+mm	unten	1:9	5	לִמְעָט	מעט ז קמצ ונשארתם ואוספה יתנו בגוים פנה וקצף רק הכהנים תרוין מנהון למעט וכל אתנח וסופ פסו דכוותהון	מעט ז mit Qamets … zwei davon למעט, und jedes Etnachta und Versende ebenso	ונשארתם = Dtn 28,62 | ואוספה = 2 Sam 12,8 | יתנו בגוים = Hos 8,10 | פנה = Hag 1,9 | וקצף = Sach 1,15 | רק הכהנים = 2 Chr 29,34	sicher	Block 2, Zeile 2–3; nur sechs Stellen genannt, die siebte ist wohl Hag 1,6 (Revia); Qamets unter dem ע von למעט

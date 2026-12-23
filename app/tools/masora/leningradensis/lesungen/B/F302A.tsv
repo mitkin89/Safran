@@ -1,0 +1,45 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mm	oben	45:15	?	המאתים	השבעים והמאתים ב ואת פדויי השלשה והשבעים ושה אחת		ואת פדויי השלשה והשבעים = Num 3,46 | ושה אחת = Ez 45,15	sicher	Bezugswort auf dem vorigen Blatt (45:15, dort mp ב); השבעים am Anfang wohl verkürztes Stichwort aus Num 3,46
+mp	1	45:17	18,19	ואת המנחה	ח		Ex 40,29; Lev 14,20; Ri 13,19; 1Kön 8,64; Ez 45,17; Ez 46,15; 2Chr 7,7	sicher	Kringel zwischen den Wörtern; 1Kön 8,64 zweimal, zusammen 8
+mm	oben	45:17	18,19	ואת המנחה	ואת המנחה ח ואת מזבח העלה שם והעלה הכהן ויקח מנוח ביום ההוא המלך ב בו ועל הנשיא יהיה יעשו את הכבש ויקדש שלמה		ואת מזבח העלה שם = Ex 40,29 | והעלה הכהן = Lev 14,20 | ויקח מנוח = Ri 13,19 | ביום ההוא המלך ב בו = 1 Kön 8,64 | ועל הנשיא יהיה = Ez 45,17 | יעשו את הכבש = Ez 46,15 | ויקדש שלמה = 2 Chr 7,7	sicher	ב בו = zweimal im Vers
+mm	unten	45:17	20,21	ואת העולה	ואת העלה ג ואת העלה המציאו ???? ועל הנשיא יהיה ולכפר בעד בית יש		המציאו = Lev 9,13 | ???? = Lev 14,13 | ועל הנשיא יהיה ולכפר בעד בית יש = Ez 45,17	unsicher	das erste Wort der dritten Zeile stark verblaßt (וחי?ל?), müßte Lev 14,13 meinen (dort ושחט)
+mp	1	45:17	24,25	לכפר בעד	ל			sicher	Kringel vor בעד am Zeilenanfang; dunkler Punkt über ישראל wohl Fleck
+mp	1	45:18	1,2	כה אמר	ד בטע בסיפ	4mal mit diesem Akzent im Buch (am Versanfang)	Ez 28,25; Ez 44,9; Ez 45,18; Ez 46,1	sicher	Kringel zwischen den Wörtern; mit Zarqa am Versanfang genau 4mal
+mp	1	45:18	13	וחטאת	ג		Ex 29,36; Ez 43,20; Ez 45,18	sicher	zählt וחִטֵּאתָ
+mp	1	45:19	6,7	אל מזוזת	ל			sicher	Kringel zwischen den Wörtern
+mp	1	45:20	1,2	וכן תעשה	ד		Ex 26,4; Dtn 22,3; Ez 45,20	sicher	Kringel zwischen den Wörtern; suche.py 5mal (Dtn 22,3 dreimal); ד deutlich
+mp	1	45:20	3,4	בשבעה בחדש	ה			unsicher	Kringel vor בחדש am Zeilenanfang; suche.py: בשבעה בחדש nur hier; Bezug der Zahl unklar
+mp	1	45:21	10	שבעות	ד		Jer 5,24; Ez 21,28; Ez 45,21; Hab 3,9	sicher	zählt שְׁבֻעוֹת; über בראשון (45:21) ein Kringel ohne Note
+mp	1	45:21	10,11	שבעות ימים	ל			sicher	Kringel vor ימים am Zeilenanfang
+mm	oben	45:21	12,13	מצות יאכל	מצות יאכל ג את שבעת הימים ובחמשה עשר יום בראשון דיחזקאל		את שבעת הימים = Ex 13,7 | ובחמשה עשר יום = Num 28,17 | בראשון דיחזקאל = Ez 45,21	sicher	
+mp	1	45:21	12,13	מצות יאכל	ג		Ex 13,7; Num 28,17; Ez 45,21	sicher	Kringel zwischen den Wörtern
+mp	1	45:22	10,11	פר חטאת	ל			sicher	Kringel zwischen den Wörtern; 45:23 über פרים ein Kringel ohne Note
+mp	1	45:23	12	ליום	כ	20mal		sicher	לַיּוֹם genau 20mal
+mp	1	45:23	13,14	שבעת הימים	ח		Ex 13,7; Ri 14,17; Jes 30,26; Ez 45,23; Ez 45,25; 2Chr 30,22	sicher	Kringel vor הימים am Zeilenanfang; suche.py nur 6mal; ח auch bei 45:25
+mp	1	45:23	18	ליום	כ	20mal		sicher	
+mp	2	45:25	9,10	שבעת הימים	ח		Ex 13,7; Ri 14,17; Jes 30,26; Ez 45,23; Ez 45,25; 2Chr 30,22	sicher	Kringel zwischen den Wörtern; suche.py nur 6mal; über בחמשה (45:25) ein Kringel ohne Note
+mp	2	45:25	12	כעלה	ה בסיפ	5mal im Buch (defektiv)	Ez 40,38; Ez 43,24; Ez 44,11; Ez 45,25; Ez 46,4	sicher	zählt עֹלה defektiv mit Präfixen
+mp	2	46:1	1,2	כה אמר	ד בט בסי	4mal mit diesem Akzent im Buch (am Versanfang)	Ez 28,25; Ez 44,9; Ez 45,18; Ez 46,1	sicher	Kringel zwischen den Wörtern
+mp	2	46:1	11	סגור	ה		Ez 44,1; Ez 44,2; Ez 46,1; Hi 41,7	sicher	ה wie ח; 44,2 zweimal, ohne זהב סגור zusammen 5
+mp	2	46:1	15,16	וביום השבת	ב		Num 28,9; Ez 46,1	sicher	Kringel zwischen den Wörtern
+mp	2	46:2	4	אולם	ה מל		1Kön 7,6; Ez 40,7; Ez 46,2; Ez 46,8; 2Chr 15,8	sicher	weiterer Kringel über דרך; zählt אוּלָם „Vorhalle“ plene
+mp	2	46:2	14	עולתו	ל מל			sicher	
+mp	2	46:2	17	והשתחוה	ל			sicher	
+mm	unten	46:3	1	והשתחוו	והשתחוו ז וסימ עבדיך יראה בשופר שחוח השער רוממו המנמו		עבדיך = Ex 11,8 | יראה = Ex 33,10 | בשופר = Jes 27,13 | שחוח = Jes 60,14 | השער = Ez 46,3 | רוממו = Ps 99,5; Ps 99,9	sicher	letztes Wort liest sich המנמו oder הממנו (רוממו der Psalm? / zweimal), Sinn offenbar beide Stellen in Ps 99
+mp	2	46:3	1	והשתחוו	ז		Ex 11,8; Ex 33,10; Jes 27,13; Jes 60,14; Ez 46,3; Ps 99,5; Ps 99,9	sicher	
+mp	2	46:4	3	יקרב	ל חס			sicher	יַקְרִב; die Note daneben (ג) gehört zu 45:21
+mp	2	46:8	1	ובבוא	ד		Ex 34,34; Num 7,89; Ez 46,8; Ez 46,9	unsicher	Zeichen verblaßt, ד oder ג; mm unten und mp zu 46:9 haben ד
+mm	unten	46:9	1	ובבוא	ובבוא ד ב מל וב חס וסימנהון משה משה הנשיא הנשיא	4mal, 2 plene, 2 defektiv	משה = Ex 34,34; Num 7,89 | הנשיא = Ez 46,8; Ez 46,9	sicher	teilweise verblaßt; 46,9 steht im Text עם הארץ, nicht הנשיא
+mp	3	46:9	1	ובבוא	ד		Ex 34,34; Num 7,89; Ez 46,8; Ez 46,9	sicher	Kringel über dem Wortende
+mm	unten	46:9	22,23	שער צפונה	שער צפנה ב והבא דרך שער ויביאני דרך שער		והבא דרך שער = Ez 46,9 | ויביאני דרך שער = Ez 47,2	sicher	ויביאני: 47,2 hat ויוציאני דרך שער; ohne mp
+mp	3	46:9	32	נכחו	ב		Ex 14,2; Ez 46,9	sicher	נִכְחוֹ
+mp	3	46:9	33	יצאו	יצא ק	Ketiv/Qere		sicher	
+mm	unten	46:10	6	יצאו	יצאו ד וסי ?מאד מחלציך מהרסיך א?? אל שד? והנשיא		במאד = Gen 17,6 | מחלציך, אל שדי = Gen 35,11 | מהרסיך = Jes 49,17 | והנשיא = Ez 46,10	unsicher	stark verblaßt; אני אל שדי (?) scheint Dublette zu Gen 35,11
+mp	3	46:10	6	יצאו	ד		Gen 17,6; Gen 35,11; Jes 49,17; Ez 46,10	sicher	יֵצֵאוּ
+mp	3	46:11	9,10	ולכבשים מתת	ל			sicher	Kringel vor/über מתת; מתת ידו 2mal (46,5; 46,11)
+mp	3	46:12	1,2,3	וכי יעשה הנשיא	ל			sicher	zwei Kringel in der Wortgruppe
+mp	3	46:12	?	את את ואת את	יב פסוק את את ואת את	12 Verse mit der Folge את, את, ואת, את	Gen 3,24; Gen 11,27; Gen 33,5; Gen 37,2; Dtn 22,24; Ri 16,24; 2Sam 3,25; 1Kön 22,31; Jer 32,35; Jer 41,10; Ez 30,22; Ez 46,12	sicher	Kringel vor נדבה (Wort 8); Note zum ganzen Vers, Zahl stimmt genau
+mp	3	46:13	7	ליום	כ	20mal		sicher	
+mp	3	46:14	4,5	בבקר בבקר	יג		Ex 16,21; Ex 30,7; Ex 36,3; Lev 6,5; 2Sam 13,4; Jes 28,19; Jes 50,4; Ez 46,13; Ez 46,14; Ez 46,15; Zef 3,5; 1Chr 23,30; 2Chr 13,11	sicher	Kringel zwischen den Wörtern; über ומנחה (Wort 1) ein Kringel ohne Note
+mp	3	46:14	9	שלישית	ט מל		1Kön 6,6; 1Kön 18,1; 1Kön 22,2; 2Kön 19,29; Jes 37,30; Ez 5,12; Ez 46,14; Hi 42,14	sicher	suche.py: שלישית plene mit und ohne Präfix 8mal
+mp	3	46:14	11	לרס	ל			sicher	

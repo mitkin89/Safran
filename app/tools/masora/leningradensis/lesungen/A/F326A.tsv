@@ -1,0 +1,19 @@
+mp	1	3:18	3,6	בין בין	ג פסו בין בין	drei Verse mit בין … בין		unsicher	kein Kringel; vierzeilig am rechten Rand, betrifft den ganzen Vers; פסו = פסוקים
+mp	1	3:18	5	לרשע	ה		2 Chr 6,23; Jes 3,11; Mal 3,18; Spr 9,7; Spr 24,24	sicher	ה wie ח geschrieben; לְרָשָׁע (mit Schwa) geht als fünf auf
+mp	1	3:19	6	כתנור	ג		Hos 7,6; Hos 7,7; Mal 3,19	sicher	כַּתַּנּוּר (mit Artikel)
+mp	1	3:19	9	זדים	ד			unsicher	wie zu Mal 3,15: zehn Stellen, außerhalb von Psalm 119 vier (Jes 13,11; Mal 3,15; Mal 3,19; Ps 86,14)
+mp	1	3:19	14	ולהט	ל			sicher	
+mp	1	3:19	25,26	שרש וענף	ל			unsicher	kein Kringel zu sehen; ל links neben der Zeile לא יעזב להם שרש וענף
+mp	1	3:20	1	וזרחה	ל			sicher	
+mp	1	3:20	7	ומרפא	ג		Jer 33,6; Mal 3,20; Spr 16,24	sicher	
+mp	1	3:20	9	ויצאתם	ב		Ri 21,21; Mal 3,20	sicher	
+mp	1	3:20	12	מרבק	ד		1 Sam 28,24; Jer 46,21; Am 6,4; Mal 3,20	sicher	
+mp	1	3:21	1	ועסותם	ל			sicher	
+mp	1	3:22	1	זכרו	ל			unsicher	Kringel über זכרו; ל mit Fleck oder zusätzlichem Strich; suche.py findet זִכְרוּ öfter, vielleicht zu זכרו תורת
+mp	1	3:22	9,10,11	על כל ישראל	ב			unsicher	Kringel über כל und zwischen כל und ישראל; suche.py zählt על כל ישראל zwanzigmal, Bezug offen
+mp	1	3:23	6	אליה	ה		2 Kön 1,3; 2 Kön 1,4; 2 Kön 1,8; 2 Kön 1,12; Mal 3,23	sicher	mm unten; Kurzform אליה für Elija
+mp	1	3:23	9	בוא	יג מל וכל שמוא וכתיב דכות ב מ ה	13-mal plene, und ganz Samuel und die Schriften ebenso außer fünf		unsicher	Kringel über בוא; letzte Zahl ה oder ח; suche.py: plene außerhalb von Samuel und Schriften vierzehnmal
+mp	2	3:24	15	חרם	ב סופ פסוק	zweimal am Versende	Mi 7,2; Mal 3,24	sicher	Kringel über חרם
+mp	2	3:24	15	חרם	חמשים וחמשה פסוקים	55 Verse		sicher	Schlussvermerk nach dem Buchende, dreizeilig: Verszahl des Buches Maleachi
+mm	oben	3:10	?	בזאת	בזאת ג ובחנוני נא לא לכם בזאת ויהי בזאת קצף וחד ובזאת עליך קצף		בזאת ג | ובחנוני נא = Mal 3,10 | לא לכם בזאת = 2 Chr 20,17 | ויהי בזאת קצף = 1 Chr 27,24 | וחד ובזאת עליך קצף = 2 Chr 19,2	sicher	Bezugswort (Mal 3,10, Wort 13) auf der vorigen Seite F325B
+mm	unten	3:23	6	אליה	אליה ה ולכן כה אמר ומלאך יהוה אזור ויען הנה אנכי שלח וכל כתיבי דכותהון ב מ חד		אליה ה | ולכן כה אמר = 2 Kön 1,4 | ומלאך יהוה = 2 Kön 1,3 | אזור = 2 Kön 1,8 | ויען = 2 Kön 1,12 | הנה אנכי שלח = Mal 3,23 | וכל כתיבי דכותהון ב מ חד	sicher	Schluß: und alle Schriften ebenso außer einer Stelle

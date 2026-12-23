@@ -6,7 +6,9 @@ Die Noten sind von KI-Agenten von den Fotos des Leningradensis abgeschrieben (Vo
 - `fertig/<Blatt>.json`: am Bild zusammengeführte Fassung (Vorgaben: `ZUSAMMENFUEHREN.md`); `unsicher` und `bemerkung` erscheinen in der App
 - `mm.json`, `anmerkungen.json`: dasselbe für die zwei Probeblätter F221B und F235B
 - `blaetter.json`: Blätter mit Versbereich und Bildadresse
-- `node bauen.js` schreibt `app/masora-own.js`
+- `node bauen.js` schreibt `app/masora-own.js` (Verzeichnis) und je Buch eine Datei in `app/masora-own/`
 - `layout.py`, `crop2.py` (Ausschnitte), `suche.py` (Zählung), `vergleich2.py`, `pruefen.py`: Hilfsskripte mit festen Pfaden auf den Arbeitsordner
 
-Erfasst sind Jesaja und Jeremia (Blatt 220 verso bis 276 verso). Auf dem ersten und letzten Blatt fehlen die Noten zu Könige und Ezechiel; Blatt 245 verso ist zweigeteilt (`F245B` Jesaja, `F245B-Jer` Jeremia). Akzentzahlen sind nur bei Jeremia nachgezählt. Fotos sind nicht enthalten, nur Links (Sefaria).
+Erfasst sind Josua (Blatt 121 verso bis 135 verso) und Jesaja bis Maleachi (Blatt 220 verso bis 326 recto). Auf Blatt 220 verso fehlen die Noten zu Könige; auf dem letzten die Liste der Verse und Sedarim der Propheten nach Maleachi. Blätter mit zwei Büchern sind geteilt (`F276B` Jeremia, `F276B-Ez` Ezechiel); bei den Zwölf Propheten verteilt `aufteilen.py <Arbeitsordner>` die Lesungen auf die Bücher. Vier Fotos sind bei Sefaria abgeschnitten (305 recto, 306 verso, 311 verso, 324 recto), dafür dienen die vollen Aufnahmen bei archive.org. Akzentzahlen sind ab Jeremia und bei Josua nachgezählt. Fotos sind nicht enthalten, nur Links (Sefaria, archive.org).
+
+Gegenprobe (`abgleich.js`): Wo die Heidelberger Handschriften (BIMA) am selben Wort eine Zahl haben, stimmt sie in Josua und Jesaja bis Maleachi in 211 von 244 Fällen mit der eigenen Lesung überein. Abweichungen können an der anderen Handschrift liegen und sind nicht geändert.

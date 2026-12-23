@@ -11,3 +11,7 @@ Deutsche Wörter der Goldschmidt-Übersetzung ↔ Wörter der William-Davidson-A
 Nur Seiten mit `##` in `korrekturen/` gelten als gelesen und erscheinen als geprüft; alles andere ist in der App als maschineller Vorschlag gekennzeichnet. Gemessen an Berakhot 2a–10b (früher geprüfte Stellen): 87 % der Vorschläge richtig, 84 % der Wörter richtig zugeordnet.
 
 Gelesen: alle zwölf Traktate aus Seraim und Moed, alle sieben aus Naschim, alle acht aus Nesikin, alle neun aus Kodaschim und Niddah (Dezember 2026), also der ganze Bavli. Berakhot 2a–3b in ../interlinear, 4a–6b von Hand, der Rest von Opus-Agenten nach LESEN.md; Stichproben nachgelesen. Textfehler der deutschen Vorlage: `textfehler/`.
+
+## Berichtigter Text (23.12.2026)
+
+Der deutsche Text ist seither nach dem Druck berichtigt. `fertig/` und die App-Dateien haben den neuen Wortlaut; `korrekturen/` und `textfehler/` beziehen sich noch auf den alten Sefaria-Text. `anwenden.py` und `uebernehmen.sh` deshalb nicht mehr über einen fertigen Traktat laufen lassen: Änderungen an der Zuordnung direkt in `fertig/<Traktat>.txt` eintragen, dann `bauen.py`. Denselben Wortlaut stellt `app/goldschmidt-korrektur.js` mit `app/goldschmidt-korrekturen.json` in der von Sefaria geladenen Fassung her.

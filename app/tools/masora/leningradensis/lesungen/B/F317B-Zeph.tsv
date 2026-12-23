@@ -1,0 +1,32 @@
+mp	1	1:1	1	דְּבַר	ס	Seder		sicher	mit Zeichen darüber
+mp	2	1:1	10	גְּדַלְיָה	ה		Jer 40,5; Jer 40,6; Jer 40,8; Jer 41,16; Zef 1,1	sicher	ohne Punkt
+mp	2	1:1	14	חִזְקִיָּה	ג		Spr 25,1; Neh 10,18; Zef 1,1	sicher	s. Masora magna (außer im Abschnitt 2 Kön 18)
+mp	2	1:2	1	אָסֹף	ג		Jer 8,13; Mi 2,12; Zef 1,2	sicher	
+mp	2	1:3	9	וְהַמַּכְשֵׁלוֹת	ל			sicher	
+mp	2	1:4	7	יוֹשְׁבֵי	לד מל	34mal plene		sicher	Zahl nicht genau nachgezählt (je nach Präfixen 26 und mehr)
+mp	2	1:4	18	הַכְּמָרִים	ב		2 Kön 23,5; Zef 1,4	sicher	
+mp	2	1:5	11	וְהַנִּשְׁבָּעִים	ל			sicher	
+mp	2	1:5	12	בְּמַלְכָּם	ג		2 Sam 20,2; Ps 149,2; Zef 1,5	sicher	
+mp	2	1:6	5,6	וַאֲשֶׁר לֹא	ח		Ex 9,21; Ex 21,13; Dtn 11,2; Jes 52,15; Ez 18,18; Mi 3,5; Neh 10,31; Zef 1,6	sicher	ohne Punkt
+mp	2	1:6	11	דְרָשֻׁהוּ	ל			sicher	
+mp	2	1:7	2,3,4	מִפְּנֵי אֲדֹנָי יְהוִה	ג			unsicher	Kringel vor אדני (Zeilenanfang) und zwischen אדני und יהוה, also מפני אדני יהוה; Lesung klar, nach Westminster nur hier
+mp	2	1:7	14	קְרֻאָיו	ל			sicher	in dieser Punktierung
+mp	2	1:8	1,2	וְהָיָה בְּיוֹם	ה		Dtn 21,16; 1 Sam 13,22; 1 Kön 2,37; Jes 14,3; Zef 1,8	sicher	ohne Punkt
+mp	2	1:8	6,7	עַל הַשָּׂרִים	ב		Est 5,11; Zef 1,8	sicher	Zahlbuchstabe verzogen
+mp	3	1:9	4	הַדּוֹלֵג	ל			sicher	
+mp	3	1:9	5,6	עַל הַמִּפְתָּן	ל			sicher	Kringel vor המפתן am Zeilenanfang
+mp	3	1:9	9	הַמְמַלְאִים	ל			sicher	ל deutlich; die Masora magna unten zählt הממלאים dagegen 2 (Ijob 3,15)
+mp	3	1:9	13	וּמִרְמָה	ה		Ps 5,7; Ps 36,4; Ps 55,12; Ps 55,24; Zef 1,9	sicher	
+mp	3	1:10	7	צְעָקָה	ד וכל אורי דכות	viermal, und die ganze Tora ebenso	Jes 5,7; Jer 48,3; Jer 49,21; Zef 1,10	sicher	Kringel auch zwischen והיה und ביום (Wort 1, 2), dazu keine Note
+mp	3	1:11	3	הַמַּכְתֵּשׁ	ב		Ri 15,19; Zef 1,11	sicher	
+mp	3	1:11	11	נְטִילֵי	ל			sicher	
+mp	3	1:12	7	בַּנֵּרוֹת	ל			sicher	
+mp	3	1:12	9,10	עַל הָאֲנָשִׁים	ה		Ex 5,9; 2 Kön 18,27; Jes 36,12; 1 Chr 19,5; Zef 1,12	sicher	
+mp	3	1:12	11	הַקֹּפְאִים	ל			sicher	
+mp	3	1:12	12,13	עַל שִׁמְרֵיהֶם	ל			sicher	
+mp	3	1:14	6	וּמַהֵר	ל			sicher	Jes 16,5 anders punktiert
+mp	3	1:15	10	וּמְשׁוֹאָה	ב מל בנביא	zweimal plene in den Propheten		unsicher	Lesung sicher; nach Westminster in den Propheten nur hier (Ijob 30,3; 38,27 defektiv); das Wort endet im Bild eher auf ת als auf ה
+mm	oben	1:1	14	חִזְקִיָּה	חזקיה ג אל צפניה גם אלה אטר ומן ויהי בשנת שלוש להושע עד וישלח מלך אשור דכות בר מן א חזקיהו ויהי בשנה הרביעית		חזקיה ג | אל צפניה = Zef 1,1 | גם אלה = Spr 25,1 | אטר = Neh 10,18 | ומן ויהי בשנת שלוש להושע = 2 Kön 18,1 | עד וישלח מלך אשור דכות = 2 Kön 18,17 | בר מן א חזקיהו ויהי בשנה הרביעית = 2 Kön 18,9	sicher	
+mm	unten	1:12	9,10	עַל הָאֲנָשִׁים	על האנשים ה תכבד העבדה על הלא על האנשים וחבירו ופקדתי על האנשים וילכו ויגידו לדוד על		על האנשים ה | תכבד העבדה על = Ex 5,9 | הלא על האנשים = 2 Kön 18,27 | וחבירו = Jes 36,12 | ופקדתי על האנשים = Zef 1,12 | וילכו ויגידו לדוד על = 1 Chr 19,5	sicher	
+mm	unten	1:9	13	וּמִרְמָה	ומרמה ה הממלאים איש דמים ומרמה דברי פיו און ומרמה ולא ימיש מרחבה תוך ומרמה אנשי דמים		ומרמה ה | הממלאים = Zef 1,9 | איש דמים ומרמה = Ps 5,7 | דברי פיו און ומרמה = Ps 36,4 | ולא ימיש מרחבה תוך ומרמה = Ps 55,12 | אנשי דמים = Ps 55,24	sicher	
+mm	unten	1:9	9	הַמְמַלְאִים	הממלאים ב בית אדניהם או עם שרים וחד והממלאים למני ממסך		הממלאים ב | בית אדניהם = Zef 1,9 | או עם שרים = Ijob 3,15 | וחד והממלאים למני ממסך = Jes 65,11	sicher	

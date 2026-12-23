@@ -1,0 +1,690 @@
+{
+ "mp": [
+  {
+   "stelle": "39:25",
+   "woerter": [
+    9
+   ],
+   "note": "שבות ק",
+   "de": "Zu lesen (Qere): „שְׁבוּת“.",
+   "belege": []
+  },
+  {
+   "stelle": "39:26",
+   "woerter": [
+    1
+   ],
+   "note": "ב חד חס וחד מל",
+   "de": "Zweimal, einmal defektiv und einmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Diese Schreibung (ohne Alef) steht nur hier. Vermutlich ist als zweite Stelle Ez 44,13 („und sie tragen ihre Schmach“, mit Alef) gemeint."
+  },
+  {
+   "stelle": "39:27",
+   "woerter": [
+    6
+   ],
+   "note": "כה חס בסיפ",
+   "de": "25-mal defektiv in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht ganz: Im Bibeltext steht אֹתָם in Ezechiel 24-mal defektiv. Auch כח (28) wäre lesbar."
+  },
+  {
+   "stelle": "39:27",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "39:28",
+   "woerter": [
+    3,
+    4,
+    5
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Exod 29:46",
+    "Lev 26:44",
+    "Ezek 28:26",
+    "Ezek 34:30",
+    "Ezek 39:22",
+    "Ezek 39:28",
+    "Zech 10:6"
+   ],
+   "bemerkung": "Ex 29,46 zweimal im Vers."
+  },
+  {
+   "stelle": "39:28",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 66:19",
+    "Ezek 36:20",
+    "Ezek 39:28",
+    "Zech 2:12",
+    "Ps 79:6"
+   ]
+  },
+  {
+   "stelle": "39:28",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "39:29",
+   "woerter": [
+    7
+   ],
+   "note": "ב בטע",
+   "de": "Zweimal mit diesem Akzent.",
+   "belege": [
+    "Ezek 22:22",
+    "Ezek 39:29"
+   ],
+   "bemerkung": "Das Wort steht überhaupt nur zweimal, im Bibeltext mit zwei verschiedenen Verbindungsakzenten."
+  },
+  {
+   "stelle": "39:29",
+   "woerter": [
+    10,
+    11,
+    12
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "2Sam 1:12",
+    "Jer 3:18",
+    "Ezek 13:5",
+    "Ezek 39:29"
+   ],
+   "bemerkung": "Die Zahl geht mit 2 Sam 1,12 („und über das Haus Israel“) auf."
+  },
+  {
+   "stelle": "40:1",
+   "woerter": [
+    4
+   ],
+   "note": "ב בטע ל",
+   "de": "Zweimal, mit diesem Akzent einmalig.",
+   "belege": [
+    "Ezek 33:21",
+    "Ezek 40:1"
+   ],
+   "bemerkung": "Ez 33,21 trägt das Wort einen anderen Akzent (Etnachta), hier Telischa. „Akzent“ ist undeutlich geschrieben."
+  },
+  {
+   "stelle": "40:1",
+   "woerter": [
+    5
+   ],
+   "note": "לה",
+   "de": "35-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "40:1",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 33:21",
+    "Ezek 40:1"
+   ]
+  },
+  {
+   "stelle": "40:1",
+   "woerter": [
+    23
+   ],
+   "note": "נא",
+   "de": "51-mal.",
+   "belege": [],
+   "bemerkung": "Die Zahl geht auf, wenn die plene geschriebene Form Ez 40,3 mitgezählt ist; defektiv steht das Wort 50-mal."
+  },
+  {
+   "stelle": "40:2",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 46:2",
+    "Exod 38:8",
+    "Ezek 8:3",
+    "Ezek 40:2"
+   ]
+  },
+  {
+   "stelle": "40:2",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Deut 9:4",
+    "Ezek 40:2",
+    "Song 1:4",
+    "Song 2:4"
+   ]
+  },
+  {
+   "stelle": "40:2",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 37:1",
+    "Ezek 40:2"
+   ]
+  },
+  {
+   "stelle": "40:2",
+   "woerter": [
+    12
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Num 2:20",
+    "2Sam 20:8",
+    "Ezek 40:2",
+    "Ps 52:8",
+    "Ps 132:18",
+    "1Chr 11:42",
+    "2Chr 32:12"
+   ]
+  },
+  {
+   "stelle": "40:3",
+   "woerter": [
+    1
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": [],
+   "bemerkung": "Neh 8,2 mit denselben Buchstaben ist anders punktiert."
+  },
+  {
+   "stelle": "40:3",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ד בטע",
+   "de": "Viermal mit diesem Akzent.",
+   "belege": [
+    "Gen 18:8",
+    "Ezek 40:3",
+    "Zech 1:8",
+    "Zech 14:12"
+   ],
+   "bemerkung": "Gezählt sind alle vier Stellen der Verbindung, im Bibeltext mit verschiedenen Akzenten."
+  },
+  {
+   "stelle": "40:4",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nur für Ezechiel (40,4; 40,45; 41,22); dazu kommt Sach 6,8."
+  },
+  {
+   "stelle": "40:4",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 3:10",
+    "Ezek 40:4",
+    "Ezek 44:5"
+   ]
+  },
+  {
+   "stelle": "40:4",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 3:10",
+    "Ezek 40:4",
+    "Ezek 44:5"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Qamets."
+  },
+  {
+   "stelle": "40:4",
+   "woerter": [
+    10
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Gen 44:1",
+    "Exod 17:14",
+    "Num 17:11",
+    "Num 21:8",
+    "Num 24:21",
+    "1Kgs 20:24",
+    "Ezek 4:2",
+    "Ezek 40:4",
+    "Job 22:22"
+   ]
+  },
+  {
+   "stelle": "40:4",
+   "woerter": [
+    19
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 40:4"
+   ],
+   "bemerkung": "Die zweite Stelle ist Ex 9,16 (defektiv); vgl. die Masora magna."
+  },
+  {
+   "stelle": "40:4",
+   "woerter": [
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "40:6",
+   "woerter": [
+    1
+   ],
+   "note": "יו מל וכל מגל דכות ב מ ב",
+   "de": "16-mal plene, und die ganze (Ester-)Rolle ebenso, außer zweimal.",
+   "belege": [
+    "1Sam 4:13",
+    "1Kgs 3:15",
+    "1Kgs 7:14",
+    "1Kgs 12:12",
+    "1Kgs 13:11",
+    "1Kgs 22:15",
+    "1Kgs 22:30",
+    "1Kgs 22:37",
+    "2Kgs 9:30",
+    "Isa 38:1",
+    "Ezek 14:1",
+    "Ezek 23:44",
+    "Ezek 36:20",
+    "Ezek 40:6",
+    "Job 1:6",
+    "Job 2:1"
+   ],
+   "bemerkung": "Die beiden defektiven Stellen in Ester sind Est 5,5 und 7,1."
+  },
+  {
+   "stelle": "40:6",
+   "woerter": [
+    9
+   ],
+   "note": "תיו ק",
+   "de": "Zu lesen (Qere): „בְּמַעֲלוֹתָיו“.",
+   "belege": [],
+   "bemerkung": "Am Rand ist nur die Endung ausgeschrieben."
+  },
+  {
+   "stelle": "40:9",
+   "woerter": [
+    7
+   ],
+   "note": "ואיליו ק",
+   "de": "Zu lesen (Qere): „וְאֵילָיו“.",
+   "belege": []
+  },
+  {
+   "stelle": "40:10",
+   "woerter": [
+    8
+   ],
+   "note": "יא כת ה",
+   "de": "Elfmal mit He geschrieben.",
+   "belege": [
+    "Ezek 40:10",
+    "Ezek 40:12",
+    "Ezek 40:39",
+    "Ezek 40:41",
+    "Ezek 40:48",
+    "Ezek 40:49"
+   ],
+   "bemerkung": "Gegenüber der Schreibung mit Waw (מפו). In Ez 40,10 dreimal, in 40,41; 40,48 und 40,49 je zweimal."
+  },
+  {
+   "stelle": "40:10",
+   "woerter": [
+    14
+   ],
+   "note": "ב כת בנב",
+   "de": "Zweimal so geschrieben in den Propheten.",
+   "belege": [
+    "Ezek 40:10"
+   ],
+   "bemerkung": "Gezählt ist die Schreibung mit nur einem Jod; Ez 27,21 steht im Bibeltext plene. Vgl. die Masora magna."
+  },
+  {
+   "stelle": "40:11",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": [],
+   "bemerkung": "Ein dicker Punkt am Zeilenende vertritt den Kringel."
+  },
+  {
+   "stelle": "40:12",
+   "woerter": [
+    9
+   ],
+   "note": "יא כת ה",
+   "de": "Elfmal mit He geschrieben.",
+   "belege": [
+    "Ezek 40:10",
+    "Ezek 40:12",
+    "Ezek 40:39",
+    "Ezek 40:41",
+    "Ezek 40:48",
+    "Ezek 40:49"
+   ],
+   "bemerkung": "Gegenüber der Schreibung mit Waw (מפו). In Ez 40,10 dreimal, in 40,41; 40,48 und 40,49 je zweimal."
+  },
+  {
+   "stelle": "40:13",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "40:14",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "40:15",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ד בצורת הבית",
+   "de": "Viermal in der „Gestalt des Hauses“ (Ezechiels Tempelplan, Kap. 40–48).",
+   "belege": [
+    "Ezek 40:15",
+    "Ezek 42:8",
+    "Ezek 48:15",
+    "Ezek 48:21"
+   ],
+   "bemerkung": "Gezählt sind „auf der Vorderseite“ mit und ohne „und“; vgl. die Masora magna."
+  },
+  {
+   "stelle": "40:15",
+   "woerter": [
+    4
+   ],
+   "note": "האיתון ק",
+   "de": "Zu lesen (Qere): „הָאִיתוֹן“.",
+   "belege": []
+  },
+  {
+   "stelle": "40:16",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "40:2",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "במראות ד ב מל וב חס",
+     [],
+     "Viermal, zweimal plene und zweimal defektiv."
+    ],
+    [
+     "הלילה",
+     [
+      "Gen 46:2"
+     ]
+    ],
+    [
+     "הצבאות",
+     [
+      "Exod 38:8"
+     ]
+    ],
+    [
+     "ירושלימה",
+     [
+      "Ezek 8:3"
+     ]
+    ],
+    [
+     "במראות אלהים",
+     [
+      "Ezek 40:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "40:4",
+   "woerter": [
+    19
+   ],
+   "bemerkung": "Das vorletzte Wort ist verkürzt und nicht ganz deutlich geschrieben.",
+   "teile": [
+    [
+     "הראותכה ב חד מל וחד חס",
+     [],
+     "Zweimal, einmal plene und einmal defektiv."
+    ],
+    [
+     "ואולם בעבור",
+     [
+      "Exod 9:16"
+     ]
+    ],
+    [
+     "כי למען הראותכה",
+     [
+      "Ezek 40:4"
+     ]
+    ],
+    [
+     "בתרי מל",
+     [],
+     "Die letzte Stelle ist plene."
+    ]
+   ]
+  },
+  {
+   "stelle": "40:7",
+   "woerter": [
+    15
+   ],
+   "bemerkung": "„Gestalt des Hauses“ nennen die Masoreten Ezechiels Tempelplan (Kap. 40–48).",
+   "teile": [
+    [
+     "אולם ה מל בסיפ",
+     [],
+     "Fünfmal plene in diesem Buch."
+    ],
+    [
+     "כל צורת הבית אלם חס בר מן ה וסימנהון",
+     [],
+     "In der ganzen „Gestalt des Hauses“ defektiv außer fünfmal, und dies sind ihre Merkworte:"
+    ],
+    [
+     "וסף השער",
+     [
+      "Ezek 40:7"
+     ]
+    ],
+    [
+     "ועב עץ",
+     [
+      "Ezek 41:25"
+     ]
+    ],
+    [
+     "ושלאחרין",
+     [
+      "Ezek 41:26"
+     ],
+     "Und der (Vers) danach."
+    ],
+    [
+     "ובא הנשיא דרך אולם השער",
+     [
+      "Ezek 46:2"
+     ]
+    ],
+    [
+     "ובבוא הנשיא",
+     [
+      "Ezek 46:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "40:10",
+   "woerter": [
+    14
+   ],
+   "bemerkung": "Die Note setzt mitten in einer längeren Regel ein; ihr Anfang fehlt hier. Ez 27,21 steht im Bibeltext plene.",
+   "teile": [
+    [
+     "אילים דכותהון",
+     [],
+     "[ … ] „Widder“ (plene) ebenso.",
+     "partial"
+    ],
+    [
+     "אילם ב בנביא",
+     [],
+     "Defektiv zweimal in den Propheten:"
+    ],
+    [
+     "בכרים ואילים ועתודים",
+     [
+      "Ezek 27:21"
+     ]
+    ],
+    [
+     "ומדה אחת לאילם",
+     [
+      "Ezek 40:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "40:15",
+   "woerter": [
+    1,
+    2
+   ],
+   "bemerkung": "„Gestalt des Hauses“ ist Ezechiels Tempelplan (Kap. 40–48). Die neun Ausnahmen der übrigen Schrift sind nicht genannt, sondern aus der Zahl erschlossen.",
+   "teile": [
+    [
+     "כל צורת הבית דיחזקאל אל פני בר מן ד על פני",
+     [],
+     "In der ganzen „Gestalt des Hauses“ bei Ezechiel steht אל פני, außer viermal על פני:"
+    ],
+    [
+     "ועל פני השער האיתון",
+     [
+      "Ezek 40:15"
+     ]
+    ],
+    [
+     "כי ארך הלשכות",
+     [
+      "Ezek 42:8"
+     ]
+    ],
+    [
+     "וחמשת אלפים הנותר ברחב",
+     [
+      "Ezek 48:15"
+     ]
+    ],
+    [
+     "והנותר לנשיא בתרייה דפסוקא",
+     [
+      "Ezek 48:21"
+     ],
+     "Das letzte in dem Vers."
+    ],
+    [
+     "וכל קריה דכותהון ב מ ט אל פני ואל פני",
+     [
+      "Exod 23:17",
+      "Lev 6:7",
+      "Lev 9:5",
+      "Lev 14:53",
+      "Lev 16:2",
+      "Num 17:8",
+      "Num 20:10",
+      "Ezek 16:5",
+      "Neh 2:13"
+     ],
+     "Und in der ganzen Schrift ebenso (על פני), außer neunmal אל פני und ואל פני."
+    ]
+   ]
+  }
+ ]
+}

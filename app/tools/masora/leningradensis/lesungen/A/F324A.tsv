@@ -1,0 +1,50 @@
+mp	1	13:3	19	אביהו	ז			sicher	Zahl geht auf (mm unten zählt sieben Stellen ohne die Personennamen Abija)
+mp	1	13:3	21	ילדיו	ב		Sach 13,3 (zweimal)	unsicher	ילדיו mit Cholem steht zweimal in diesem Vers; Kringel über ילדיו
+mp	1	13:4	7	מחזינו	ל			sicher	
+mp	1	13:4	8	בהנבאתו	ל			sicher	
+mp	1	13:5	6,7	עבד אדמה	ב		Gen 4,2; Sach 13,5	sicher	Kringel zwischen den Wörtern
+mp	1	13:5	11	הקנני	ל			sicher	
+mp	1	13:6	3,4	מה המכות	ל			sicher	Kringel zwischen den Wörtern; daneben am Rand ו zu Spalte 2 (Sach 14,3)
+mp	1	13:6	10	הכיתי	ל			sicher	mit Qibbutz (Hof.) nur hier
+mp	1	13:7	2	עורי	ח			unsicher	ח oder ה; Kringel über עורי; Zählung offen (mit Schuruk 11 Stellen in 6 Versen, davon wohl die mit Ton auf der letzten Silbe)
+mp	1	13:7	14	ותפוצין	ל			sicher	
+mp	1	13:7	19	הצערים	ב			unsicher	Lesung klar, Kringel über הצערים; suche.py findet nur diese Stelle
+mp	1	13:8	6,7	פי שנים	ג		Dtn 21,17; 2 Kön 2,9; Sach 13,8	sicher	Kringel vor שנים am Zeilenanfang; Dtn 17,6 (על פי שנים) nicht gezählt
+mp	2	13:9	5	וצרפתים	ל			sicher	
+mp	2	13:9	6	כצרף	ב		Sach 13,9; Ps 66,10	sicher	
+mp	2	13:9	9	ובחנתים	ב		Jer 9,6; Sach 13,9	sicher	
+mp	2	13:9	10	כבחן	ו		1 Chr 29,17; Jes 28,16; Jer 11,20; Jer 17,10; Jer 20,12; Ez 21,18	unsicher	Kringel über כבחן; כבחן selbst nur hier, sechsmal steht בחן ohne Vorsilbe
+mp	2	13:9	22,23,24,25	והוא יאמר יהוה אלהי	ל			sicher	Kringel nach והוא, nach יאמר und nach יהוה
+mp	2	14:1	5	וחלק	ל			sicher	
+mp	2	14:2	10	ונשסו	ל			sicher	
+mp	2	14:2	13	תשגלנה	תשכבנה ק	Qere: תשכבנה		sicher	
+mp	2	14:3	3	ונלחם	ה		Ex 1,10; 1 Sam 8,20; 1 Sam 17,32; Sach 14,3; Dan 11,11	sicher	ה wie ח geschrieben; mm oben zählt fünf
+mp	2	14:3	5	ההם	ו			unsicher	kein Kringel zu sehen; ו am rechten Rand der Zeile ההם כיום הלחמו ביום קרב, Bezug offen
+mp	2	14:4	7	הזתים	ל			unsicher	kein Kringel zu sehen; links der Zeile על הר הזתים אשר על. Vermutlich הזתים defektiv, nur hier
+mp	2	14:4	13	ונבקע	ה			unsicher	ה oder ח; Kringel über ונבקע; suche.py findet nur diese Stelle
+mp	2	14:4	18	וימה	ג		Gen 13,14; Jos 15,46; Sach 14,4	sicher	mm oben; Ez 48 (dreimal ימה mit ו, anders vokalisiert) nicht gezählt
+mp	2	14:4	22	ומש	ל			sicher	als Verbform nur hier (Gen 10,23 Name)
+mp	2	14:5	1	ונסתם	ג		Lev 26,17; Sach 14,5 (zweimal)	sicher	
+mp	2	14:5	9	אצל	ג		1 Chr 8,38; 1 Chr 9,44; Sach 14,5	sicher	mit Patach unter צ
+mp	3	14:5	23,24	קדשים עמך	ל			sicher	Kringel zwischen den Wörtern
+mp	3	14:6	8	יקפאון	וקפאון ק	Qere: וקפאון		sicher	
+mp	3	14:8	4	יצאו	יד		Gen 15,14; Num 27,21; Dtn 28,7; Jos 8,5; Ri 21,21; 2 Kön 7,12; 2 Kön 20,18; 2 Chr 21,15; Jes 39,7; Jer 17,19; Ez 21,24; Ez 30,9; Ez 42,14; Sach 14,8	sicher	יצאו im Imperfekt (Jod mit Tsere), Pausalformen nicht gezählt
+mp	3	14:8	17	ובחרף	ל			sicher	
+mp	3	14:9	1,2	והיה יהוה	ו		Gen 28,21; Ri 2,18; 1 Sam 24,16; 2 Kön 18,7; Jer 17,7; Sach 14,9	sicher	Kringel zwischen den Wörtern
+mp	3	14:10	4	כערבה	ב		Jes 33,9; Sach 14,10	sicher	
+mp	3	14:10	9	וראמה	ל			sicher	zwei Kringel über dem Wort (über מ und über ה), aber nur eine Note
+mp	3	14:10	12,13	למשער בנימן	ל			sicher	Kringel nach למשער am Zeilenende; ל ohne Punkt darüber
+mp	3	14:10	20	הפנים	ל			sicher	so vokalisiert nur hier
+mp	3	14:10	21	ומגדל	ז		Gen 11,4; Jos 15,37; Jos 19,38; Ri 9,51; Sach 14,10; Neh 12,39 (zweimal)	sicher	Zahl geht auf; Note rechts der Zeile
+mp	3	14:10	24	יקבי	ל			sicher	
+mp	3	14:12	1	וזאת	יז ראש פסוק	17-mal am Versanfang		unsicher	Lesung יז klar; suche.py findet 16 Versanfänge
+mp	3	14:12	14	המק	ל			sicher	
+mm	oben	14:3	3	ונלחם	ונלחם ה הבה נתחכמה לו והיינו גם אנחנו עבדך ויצא יהוה ונלחם ויתמרמר מלך הנגב		ונלחם ה | הבה נתחכמה לו = Ex 1,10 | והיינו גם אנחנו = 1 Sam 8,20 | עבדך = 1 Sam 17,32 | ויצא יהוה ונלחם = Sach 14,3 | ויתמרמר מלך הנגב = Dan 11,11	sicher	ויתמרמר ist undeutlich geschrieben (etwa וממודמיד)
+mm	oben	14:4	18	וימה	וימה ג ויהוה אמר אל אברם אחרי מעקרון וימה כל אשר על ונבקע הר הזיתים		וימה ג | ויהוה אמר אל אברם אחרי = Gen 13,14 | מעקרון וימה כל אשר על = Jos 15,46 | ונבקע הר הזיתים = Sach 14,4	sicher	
+mm	oben	14:5	1	ונסתם	ונסתם ג ונסתם ואין רדף אתכם ונסתם גיא הרי כי שנים בפסוקה		ונסתם ג | ונסתם ואין רדף אתכם = Lev 26,17 | ונסתם גיא הרי כי שנים בפסוקה = Sach 14,5	sicher	שנים בפסוקה: zweimal in diesem Vers; wohl אתכם, geschrieben etwa אתכמ
+mm	oben	14:14	?	לרב מאד	לרב מאד ה ואסף חיל ויעש שלמה ותתן למלך כי במצער ויאספו ירוש		לרב מאד ה | ואסף חיל = Sach 14,14 | ויעש שלמה = 2 Chr 4,18 | ותתן למלך = 2 Chr 9,9 | כי במצער = 2 Chr 24,24 | ויאספו ירוש = 2 Chr 30,13	sicher	Bezugswort לרב מאד (Sach 14,14, Wörter 13,14) auf der nächsten Seite F324B
+mm	unten	12:10	?	והביטו	והביטו ב והביטו אחרי משה והביטו אלי את אשר דקרו ותרי הביטו הביטו אליו ונהרו הביטו ארחות		והביטו ב | והביטו אחרי משה = Ex 33,8 | והביטו אלי את אשר דקרו = Sach 12,10 | ותרי הביטו | הביטו אליו ונהרו = Ps 34,6 | הביטו ארחות = Hi 6,19	sicher	Bezugswort (Sach 12,10) auf der vorigen Seite F323B
+mm	unten	12:8	?	כאלהים	כאלהים ג והייתם כאלהים ידעי ובית דוד כאלהים מי אל גדול		כאלהים ג | והייתם כאלהים ידעי = Gen 3,5 | ובית דוד כאלהים = Sach 12,8 | מי אל גדול = Ps 77,14	sicher	Bezugswort (Sach 12,8) auf der vorigen Seite; ידעי undeutlich
+mm	unten	13:3	19	אביהו	אביהו ז אנתתה רגזת מן ביתה מלכא חזיה ודקרה בראשה		אביהו ז | אנתתה = Ri 14,10 | רגזת = Ri 14,19 | מן ביתה = Ri 16,31 | מלכא = 1 Kön 5,15 | חזיה = 2 Chr 3,1 | ודקרה = Sach 13,3 | בראשה = 1 Chr 26,10	unsicher	aramäische Stichworte; Zeile 2 am Anfang abgerieben (חזיה oder הויה); Zuordnung der Stichworte nach dem Inhalt, die sieben Stellen gehen auf
+mm	unten	13:9	9	ובחנתים	ובחנתים ב הננ צרפם ובחנתים כבחן		ובחנתים ב | הננ צרפם = Jer 9,6 | ובחנתים כבחן = Sach 13,9	sicher	geschrieben etwa ובחנתינם / ובחנתים; צרפם statt צורפם
+mm	unten	14:5	1	ונסתם	ונסתם ג ואין רדף ובא יהוה ב בו		ונסתם ג | ואין רדף = Lev 26,17 | ובא יהוה ב בו = Sach 14,5	sicher	ב בו: zweimal darin (im selben Vers)

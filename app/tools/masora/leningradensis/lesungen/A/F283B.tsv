@@ -1,0 +1,45 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	16:21	1	ותשחטי	ל			sicher	
+mp	1	16:21	2,3	את בני	ל			unsicher	Kringel über בני; nur auf את בני oder ותשחטי … beziehbar, בָּנָי sonst Ex 21,5; 1 Sam 2,24
+mp	1	16:22	6	זכרתי	זכרת ק	Qere זכרת		sicher	
+mp	1	16:22	14	מתבוססת	ב		Ez 16,6; Ez 16,22	sicher	
+mp	1	16:22	15	בדמך	ב		Ez 16,22; Ez 22,4	sicher	nur בְּדָמֵךְ
+mp	1	16:24	3	גב	ל			sicher	nur hier גֶּב
+mp	1	16:25	3,4	ראש דרך	ל			sicher	Kringel zwischen ראש und דרך
+mp	1	16:25	7	ותתעבי	ל			sicher	
+mp	1	16:25	17	תזנתך	תזנותיך ק	Qere תזנותיך		sicher	
+mp	1	16:26	10	תזנתך	ב חד מל וחד חס	ב, חד מלא וחד חסר	Ez 16,26; Ez 16,29	sicher	plene 16,29, defektiv 16,26
+mp	1	16:27	12	הנכלמות	ל			sicher	
+mp	1	16:28	5	מבלתי	ב		Num 14,16; Ez 16,28	sicher	
+mp	1	16:28	6	שבעתך	ל			sicher	
+mp	1	16:28	7	ותזנים	ל			sicher	rechts der Spalte, eng über dem ב der Folgezeile
+mp	1	16:28	8,9	וגם לא	ה		Ez 16,28; Rut 2,8; Koh 9,11 (dreimal)	sicher	Kringel vor לא am Zeilenanfang
+mp	1	16:28	10	שבעת	ב		Ez 16,28; Ez 16,29	sicher	
+mp	1	16:29	3	תזנותך	ב		Ez 16,26; Ez 16,29	sicher	
+mp	2	16:31	7	עשיתי	עשית ק	Qere עשית		sicher	
+mp	2	16:31	12	הייתי	היית ק	Qere היית		sicher	
+mp	2	16:33	11	ותשחדי	ל			sicher	
+mp	2	16:34	12	ואתנן	ה			unsicher	Kringel über ואתנן; Zahl nicht eindeutig (אתנן mit Formen Dtn 23,19; Ez 16,31.34.34.41; Mi 1,7; Hos 9,1)
+mp	2	16:35	3,4,5	שמעי דבר יהוה	ב		Jer 22,29; Ez 16,35	sicher	
+mp	2	16:36	7	נחשתך	ל			sicher	
+mp	2	16:36	8	ותגלה	ל			sicher	
+mp	2	16:37	10,11,12	ואת כל אשר	ה			unsicher	Kringel über כל und אשר; suche.py zählt 17 וְאֵת כָּל אֲשֶׁר
+mp	2	16:37	12,13	אשר אהבת	ל			sicher	Kringel zwischen אשר und אהבת; Note rechts der Spalte neben dem ה
+mp	2	16:37	13	אהבת	ב		Jes 57,8; Ez 16,37	sicher	nur אָהַבְתְּ
+mp	2	16:38	3	נאפות	ג		Ez 16,38; Ez 23,45 (zweimal)	sicher	rechts der Spalte
+mp	2	16:38	4	ושפכת	ל וחס	לית וחסר		sicher	
+mp	3	16:40	7	ובתקוך	ל			sicher	
+mp	3	16:42	1	והנחתי	ה		Ex 33,14; Ez 16,42; Ez 21,22; Ez 22,20; Ez 37,14	unsicher	Lesung ה sicher; וַהֲנִחֹתִי zählt suche.py 3 (dazu Ri 6,18; Ez 22,20; Ez 37,14 וְהִנַּחְתִּי)
+mp	3	16:42	4	וסרה	ג בטע	ג בטעם	1 Sam 16,23; Jes 11,13; Ez 16,42	sicher	Betonung auf der ersten Silbe סָרָה; Kringel über וסרה
+mp	3	16:43	4	זכרתי	זכרת ק	Qere זכרת		sicher	כ undeutlich geschrieben
+mp	3	16:43	23	עשיתי	עשית ק	Qere עשית		sicher	
+mp	3	16:44	7	כאמה	ל			sicher	
+mp	3	16:45	4	געלת	ל			sicher	
+mp	3	16:46	8	שמאולך	ל ומל	לית ומלא		sicher	
+mp	3	16:47	4	ובתועבותיהן	ג מלין יא אותין	eines von drei Wörtern mit elf Buchstaben		sicher	ohne Einzelnachweis
+mm	oben	16:20	7	ילדת	ילדת ג הנה נא את עקרה ולא וכעת מותה ותדברנה ותקחי את בניך וחד והרית וילדת בן		ילדת ג | הנה נא את עקרה ולא = Ri 13,3 | וכעת מותה ותדברנה = 1 Sam 4,20 | ותקחי את בניך = Ez 16,20 | וחד והרית וילדת בן = Ri 13,3	sicher	Bezugswort auf der Vorseite F283A
+mm	oben	16:22	15	בדמך	בדמיך ב מתבוססת בדמך אשר שפכת		בדמיך ב | מתבוססת בדמך = Ez 16,22 | אשר שפכת = Ez 22,4	sicher	Stichwort mit Jod geschrieben
+mm	oben	16:25	13,14	לכל עובר	לכל עבר ב ותפשקי את וישם דדברי הימים		לכל עבר ב | ותפשקי את = Ez 16,25 | וישם דדברי הימים = 2 Chr 7,21	sicher	
+mm	oben	16:28	8,9	וגם לא	ואם לא ה וגם לא שבעת שבתי וראה תחת השמש שלשה בפסוקה וגם לא תעבורי	lies וגם לא ה	ואם לא ה | וגם לא שבעת = Ez 16,28 | שבתי וראה תחת השמש שלשה בפסוקה = Koh 9,11 | וגם לא תעבורי = Rut 2,8	sicher	Stichwort ואם (so) statt וגם
+mm	unten	16:34	14	נתן	נתן כא והפדה פקדיהם ואלעזר ויעלו ילד הספר פרוח שאו ואבד לאש הפך משכב ויתמרמר שפן פתשגן הסכל יביאו תבן מרומים משכב ויתנהו		נתן כא | והפדה = Lev 19,20 | פקדיהם = Num 26,62 | ואלעזר = Jos 24,33 | ויעלו = Ri 16,5 | ילד = Jes 9,5 | הספר = Jes 29,12 | פרוח = Jes 35,2 | שאו = Jer 13,20 | ואבד = Jer 51,55 | לאש = Ez 15,4 | הפך = Ez 16,34 | משכב = Ez 32,25 | ויתמרמר = Dan 11,11 | שפן = 2 Chr 34,16 | פתשגן = Est 4,8 | הסכל = Koh 10,6 | יביאו = Est 6,8 | תבן = Ex 5,16 | מרומים = Jes 33,16 | משכב = Ez 32,25 | ויתנהו = 2 Chr 28,5	sicher	erst נִתַּן, am Ende vier mit Qamets; alle 21 belegt. ואלעזר und פקדיהם beschädigt
+mm	unten	16:38	3	נאפות	נאפות ג ושפטתיך משפטי נאפות ואנשים צדיקים ב בו בתרי נאפת כת	בתראה נאפת כתיב	נאפות ג | ושפטתיך משפטי נאפות = Ez 16,38 | ואנשים צדיקים ב בו = Ez 23,45 | בתרי נאפת כת = Ez 23,45	sicher	die letzte Stelle in Ez 23,45 ist defektiv נאפת geschrieben

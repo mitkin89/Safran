@@ -10,7 +10,7 @@ const fs = require('fs'), path = require('path'), zlib = require('zlib'), crypto
 const ROOT = path.join(__dirname, '..'), APP = path.join(ROOT, 'app'), SRC = path.join(__dirname, 'web-safran'), OUT = path.resolve(process.argv.slice(2).find(x => !x.startsWith('--')) || path.join(ROOT, 'site', 'safran'));
 const SKIP = /^(tools|tests|build|node_modules|dist)\/|^(main|preload)\.js$|^(package|package-lock)\.json$|^(index|offline|library)\.html$|\.(md|d\.ts|map)$|^\.|^test/;
 // David Dawidowicz: Schutzfrist nicht geklärt. Joseph Breuer († 1980) erscheint mit ausdrücklicher Erlaubnis der Breuer Foundation (SOURCES.de.md)
-const PROTECTED = /Dawidowicz/, EJ = '0a08d56b8c91';
+const PROTECTED = /Dawidowicz/, EJ = new Set(['0a08d56b8c91', '4c0e72b934f4']); // Encyclopaedia Judaica, Jüdisches Lexikon
 const NOTE = '<p>Für diesen Artikel ist die Schutzfrist noch ungeklärt. Der Text steht deshalb nicht im Netz.</p><p lang="en">The copyright term of this article has not been settled yet, so its text is not online.</p><p lang="he" dir="rtl">זכויות היוצרים של ערך זה טרם הובררו, ולכן הטקסט אינו מוצג ברשת.</p>';
 const list = execFileSync('git', ['ls-files', '-z', '.'], { cwd: APP, maxBuffer: 1 << 28 }).toString().split('\0').filter(f => f && !SKIP.test(f));
 // Kleine Änderungen an Skripten der App, nur für den Browser: Bilder aus b/ zulassen; am Handy keine 9 MB Wortkartendaten auf Vorrat laden
@@ -67,8 +67,8 @@ let pics = 0; const liftPics = buf => { const t = buf.toString(); if (t.length <
   const { Dictionaries, cleanHead } = require(path.join(APP, 'dsl.js')), tmp = fs.mkdtempSync(path.join(require('os').tmpdir(), 'safran-dict-')), D = new Dictionaries(tmp), dm = JSON.parse(read('bundled/dict/manifest.json')), catalog = {}, images = new Set(); let closed = 0;
   for (const it of dm.items) {
     const j = JSON.parse(zlib.gunzipSync(read(`bundled/dict/${it.id}.json.gz`)));
-    if (it.id === EJ) j.html = j.html.map(h => { if (!/data-ej="u"/.test(h)) return h; closed++; return ((/<div class="dl dl-src">.*?<\/div>/.exec(h) || [''])[0]) + NOTE; });
-    for (const h of j.html) for (const m of h.matchAll(/bundled\/judaica\/([^"]+)"/g)) images.add('bundled/judaica/' + m[1]);
+    if (EJ.has(it.id)) j.html = j.html.map(h => { if (!/data-ej="u"/.test(h)) return h; closed++; return ((/<div class="dl dl-src">.*?<\/div>/.exec(h) || [''])[0]) + NOTE; });
+    for (const h of j.html) for (const m of h.matchAll(/(bundled\/(?:judaica|juedisches-lexikon)\/[^"]+)"/g)) images.add(m[1]);
     const raw = json(j); fs.writeFileSync(path.join(tmp, it.id + '.json'), raw); const d = await D.load(it.id), { html, ...head } = d, parts = []; let from = 0, size = 0;
     for (let k = 0; k <= html.length; k++) { if (k === html.length || (size > 900000 && k > from)) { parts.push([...store(json(html.slice(from, k))), from]); from = k; size = 0; } if (k < html.length) size += html[k].length; }
     T.dict[it.id] = { n: html.length, h: store(json(head)), a: parts }; catalog[it.id] = { stamp: [raw.length, 0, 0].join(':'), name: j.name, count: j.heads.length, lang: j.indexLang || '' }; T.lib[`dict/${it.id}.json`] = ['-', raw.length, 1];
@@ -87,7 +87,7 @@ let pics = 0; const liftPics = buf => { const t = buf.toString(); if (t.length <
   for (const f of list) {
     const k = nfc(f), ext = path.extname(f).toLowerCase();
     if (f.startsWith('bundled/own/') && !shown.has(k)) continue; if (/^bundled\/dict\//.test(f)) { if (f.endsWith('manifest.json')) T.f[k] = store(read(f)); continue; }
-    if (f.startsWith('bundled/judaica/')) { if (images.has(f)) put(f, read(f)); continue; }
+    if (/^bundled\/(judaica|juedisches-lexikon)\//.test(f)) { if (images.has(f)) put(f, read(f)); continue; }
     if (/^\.(js|cjs|json|tsv|txt|gz|csv)$/.test(ext)) {
       const buf = f === 'bundled/manifest.json' ? json(man) : f.startsWith('bundled/own/') ? liftPics(read(f)) : read(f), small = ext !== '.json' && ext !== '.gz' && buf.length < 150000;
       if (now.has(f)) direct(f, buf); T.f[k] = store(buf, ext === '.gz' ? 2 : 1); if (ext === '.js' && !now.has(f)) JS[k] = T.f[k][0];
@@ -113,5 +113,5 @@ let pics = 0; const liftPics = buf => { const t = buf.toString(); if (t.length <
   const packedSize = b => zlib.gzipSync(b).length, GR = {}; for (const m of out.matchAll(/<script src="([^"]+)"/g)) if (!m[1].includes('start-')) GR[m[1]] = packedSize(fs.readFileSync(path.join(OUT, m[1]))) + 2000; GR.kern = packedSize(Buffer.from(core)); GR.verzeichnis = fs.statSync(path.join(OUT, 's', tab[0] + '.gz')).size; GR.bereit = 150000;
   put(`j/start-${ver}.js`, Buffer.from(fs.readFileSync(path.join(SRC, 'start.js')).toString().replace('__GR__', () => JSON.stringify(GR))));
   put('index.html', Buffer.from(out)); put('library.html', Buffer.from(out));
-  console.log(`${files} Dateien, ${(bytes / 1e6).toFixed(1)} MB; ${Object.keys(entries).length} Texte (${extra.size} Kommentare von Sefaria; ${links} Verknüpfungen, ${TH.index.length} Themen; ${drop.size} geschützte ausgelassen), ${dm.items.length} Wörterbücher (${closed} Judaica-Artikel ohne Text), ${pics} Bilder ausgelagert, alle Texte ${mb} MB, Kern ${(core.length / 1e3).toFixed(0)} kB, Fassung ${ver}`);
+  console.log(`${files} Dateien, ${(bytes / 1e6).toFixed(1)} MB; ${Object.keys(entries).length} Texte (${extra.size} Kommentare von Sefaria; ${links} Verknüpfungen, ${TH.index.length} Themen; ${drop.size} geschützte ausgelassen), ${dm.items.length} Wörterbücher (${closed} Artikel mit ungeklärter Schutzfrist ohne Text), ${pics} Bilder ausgelagert, alle Texte ${mb} MB, Kern ${(core.length / 1e3).toFixed(0)} kB, Fassung ${ver}`);
 })().catch(e => { console.error(e); process.exit(1); });

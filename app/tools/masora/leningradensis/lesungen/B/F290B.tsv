@@ -1,0 +1,62 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mm	oben	26:17	?	יושביה	יושביה מל ארץ אכלת יושביה חתיתם		ארץ אכלת יושביה = Num 13,32 | חתיתם = Ez 26,17	sicher	Bezugswort auf dem vorigen Blatt (26:17); im linken Block nach אלישה durch „o" abgesetzt; keine Zahl
+mm	oben	27:7	12	אלישה	אלישה ג ובני יון אלישה ותרשישה וחביר מאיי אלישה היה	וחביר = und Parallele	ובני יון אלישה ותרשישה = Gen 10,4; 1 Chr 1,7 | מאיי אלישה היה = Ez 27,7	sicher	
+mp	1	27:9	2	גבל	ב		Ez 27,9; Ps 83,8	sicher	zählt die Form גְּבָל mit
+mp	1	27:9	7	בדקך	ג		Ez 27,9; Ez 27,27	sicher	Kringel über ק; suche.py findet nur 2
+mp	1	27:9	14	לערב	ב		Ri 19,9; Ez 27,9	sicher	
+mp	1	27:10	10	תלו	ב		Ez 27,10; Ez 27,11	sicher	
+mp	1	27:11	5	חומותיך	ד מל		Ez 26,10; Ez 26,12; Ez 27,11 (2mal)	sicher	
+mp	1	27:11	7	וגמדים	ל			sicher	Pergament beschädigt, Kringel nicht sichtbar
+mp	1	27:11	8	במגדלותיך	ל			sicher	
+mp	1	27:11	11	תלו	ב		Ez 27,10; Ez 27,11	sicher	
+mp	1	27:11	13	חומותיך	ד מל		Ez 26,10; Ez 26,12; Ez 27,11 (2mal)	sicher	
+mm	oben	27:12	6	בכסף	בכסף הי בכסף מלא בנכסים רבים לא כי קנו אקנה וחבירו ואכנה בו כרמך אשר מאן הנה צרפתיך חנם נמכרתם ובזהב וייפהו בכסף ברזל יקסמו ויוציאם מימינו ינשאוהו מעזים	בְּכֶסֶף 15mal	בכסף מלא = Gen 23,9 | בנכסים רבים = Jos 22,8 | לא כי קנו אקנה וחבירו = 2 Sam 24,24; 1 Chr 21,22; 1 Chr 21,24 | ואכנה בו כרמך = 1 Kön 21,6 | אשר מאן = 1 Kön 21,15 | הנה צרפתיך = Jes 48,10 | חנם נמכרתם = Jes 52,3 | ובזהב וייפהו = Jer 10,4 | בכסף ברזל = Ez 27,12 | יקסמו = Mi 3,11 | ויוציאם = Ps 105,37 | מימינו = Klgl 5,4 | ינשאוהו = Esra 1,4 | מעזים = Dan 11,38	sicher	ואכנה (oder ואבנה) בו כרמך so geschrieben, Text 1Kön 21,6: תנה לי את כרמך; bei וחבירו 1Chr 21,22/24 zusammen gemeint; Dan 11,38 hat ובכסף
+mp	1	27:13	2	תבל	ו		Jes 66,19; Ez 27,13; Ez 32,26; Ez 38,2; Ez 38,3; Ez 39,1	sicher	nur Propheten, mit ותבל (dazu Gen 10,2; 1Chr 1,5)
+mp	1	27:13	3	ומשך	ב		1Chr 1,17; Ez 27,13	sicher	וָמֶשֶׁךְ mit Qamets
+mp	1	27:14	7	עזבוניך	ד		Ez 27,12; Ez 27,14; Ez 27,22; Ez 27,33	sicher	
+mp	1	27:15	6	סחרת	ג חס		Ez 27,15	sicher	nur 1mal; zählt vielleicht verwandte Formen (סחרתך 27,12.16.18)
+mp	1	27:15	11	והבנים	והבנים ק	Qere והבנים		sicher	im Text והובנים (Ketiv)
+mp	2	27:16	4	מעשיך	ל			sicher	ein zweiter Kringel steht über בנפך (ebenfalls einmalig), dafür keine eigene Note
+mp	2	27:16	9	וראמת	ג כת כן	3mal so geschrieben	Dtn 4,43; Jos 20,8; Ez 27,16	sicher	
+mp	2	27:16	12	בעזבוניך	ל			sicher	
+mp	2	27:17	2,3	וארץ ישראל	ג בס	3mal im Buch	Ez 27,17; Ez 40,2; Ez 47,18	sicher	Kringel vor ישראל am Zeilenanfang
+mp	2	27:17	6	בחטי	ל			sicher	
+mp	2	27:17	7	מנית	ב		Ri 11,33; Ez 27,17	sicher	zwei Kringel (über מ und über ת)
+mp	2	27:17	8	ופנג	ל			sicher	
+mp	2	27:18	9	חלבון	ל			sicher	
+mp	2	27:18	11	צחר	ל			sicher	צָחַר so punktiert einmalig
+mp	2	27:19	3	מאוזל	ל			sicher	
+mp	2	27:19	5	נתנו	ג		1Chr 29,14; Ez 27,19	sicher	mit Dagesch im 2. Nun nur 2 Stellen gefunden
+mp	2	27:19	7	עשות	ל			sicher	
+mp	2	27:19	8,9	קדה וקנה	ל			sicher	Kringel zwischen den Wörtern
+mp	2	27:21	2,3	וכל נשיאי	ב		Num 31,13; Ez 27,21	sicher	Kringel zwischen den Wörtern
+mp	2	27:21	9	ואילים	ג חס		Ex 29,1; Lev 23,18; 2Chr 13,9	unsicher	zählt die defektiven Stellen (ואילם); Verteilung von „ג ה/ח" und darunter „חס" auf die zwei Kringel der Zeile erschlossen
+mp	2	27:21	10	ועתודים	ה		Dtn 32,14; Jes 1,11; Jes 34,6; Ez 27,21; Ez 39,18	unsicher	Buchstabe sieht wie ח aus
+mp	2	27:22	6	בראש	ה ל			unsicher	auch ח ל lesbar; Bedeutung unklar (בראש כל 6mal: Jes 51,20; Ez 16,31; Ez 27,22; Nah 3,10; Klgl 2,19; Klgl 4,1)
+mp	2	27:23	2	וכנה	ל			sicher	
+mp	2	27:23	3	ועדן	ד		2Kön 19,12; Jes 37,12; Ez 27,23; Am 1,5	sicher	עֶדֶן mit Segol
+mp	2	27:23	7	כלמד	ל			sicher	
+mp	2	27:24	3	במכללים	ל			unsicher	Kringel bei במכללים nicht sicher zu sehen; auf gleicher Höhe in Sp. 3 Kringel über השבעת (27:33,4, ebenfalls einmalig)
+mp	2	27:24	11	וארזים	ל			sicher	
+mp	2	27:24	12	במרכלתך	ל			sicher	
+mp	2	27:25	5	ותמלאי	ל			sicher	
+mp	2	27:25	6	ותכבדי	ל			sicher	
+mp	2	27:26	4	השטים	ב חס		Ez 27,8; Ez 27,26	sicher	zählt שטים 27,8 mit
+mp	2	27:26	6,7	רוח הקדים	ב		Ez 17,10; Ez 27,26; Ez 42,16	sicher	Kringel zwischen den Wörtern; suche.py findet 3 (42,16 Himmelsrichtung)
+mp	3	27:27	2	ועזבוניך	ל			sicher	
+mp	3	27:27	4	מלחיך	ל			sicher	
+mp	3	27:27	7	בדקך	ג		Ez 27,9; Ez 27,27	sicher	ein weiterer Kringel über מערבך (Wort 9) ohne eigene Note; suche.py findet 2 (wie 27:9)
+mp	3	27:27	15,16	ובכל קהלך	ל			sicher	Kringel zwischen den Wörtern; Note rechts der Spalte
+mp	3	27:28	2	זעקת	ג		Gen 18,20; Jes 15,5; Ez 27,28	sicher	
+mp	3	27:28	5	מגרשות	ל			sicher	
+mp	3	27:29	1	וירדו	ז		Ex 11,8; Num 16,30; Jes 34,7; Ez 26,16; Ez 27,29; Ez 47,8; Hag 2,22	sicher	
+mp	3	27:30	4	ויזעקו	ל			sicher	verblaßt
+mp	3	27:30	6	ויעלו	ג		Jos 4,16; Ez 27,30; Joel 4,12	sicher	Note zwischen den Spalten; סחרי (27:21,6; Sp. 2, gleiche Höhe) käme auch 3mal vor, hat aber keinen Kringel
+mp	3	27:30	9	ראשיהם	יג		Ex 36,38; Ex 38,17; Ex 38,19; Ex 38,28; 2Kön 10,7; 1Chr 12,33; Ez 1,22; Ez 7,18; Ez 27,30; Ez 32,27; Ez 44,20; Ps 139,17; Ijob 2,12	sicher	verblaßt
+mm	unten	27:30	9	ראשיהם	ראשיהם יג ואת עמודיו והאדנים לעמודים ועמודיהם ארבעה ואת האלף ושבע ויהי כבוא הספר ודמות על ראשי החדים ויחגרו שקים והשמיעו עליך ולא ישכבו לא יגלחו ומבני יששכר ולי מה יקרו וישאו את		ואת עמודיו = Ex 36,38 | והאדנים לעמודים = Ex 38,17 | ועמודיהם ארבעה = Ex 38,19 | ואת האלף ושבע = Ex 38,28 | ויהי כבוא הספר = 2 Kön 10,7 | ודמות על ראשי החדים = Ez 1,22 | ויחגרו שקים = Ez 7,18 | והשמיעו עליך = Ez 27,30 | ולא ישכבו = Ez 32,27 | לא יגלחו = Ez 44,20 | ומבני יששכר = 1 Chr 12,33 | ולי מה יקרו = Ps 139,17 | וישאו את = Ijob 2,12	sicher	החדים (oder החיים) geschrieben, Text Ez 1,22 החיה; ויחגרו statt וחגרו
+mp	3	27:32	3	בניהם	ל			sicher	בְּנִיהֶם mit Chireq einmalig
+mp	3	27:32	8	כצור	י? מל			unsicher	stark verblaßt; links vom י Reste eines zweiten Buchstabens (?)
+mp	3	27:33	9	ומערביך	ל			sicher	Note rechts der Spalte
+mp	3	27:33	11,12	מלכי ארץ	ב		Ez 27,33; Klgl 4,12	sicher	Kringel nach מלכי am Zeilenende; so mm: dazu alle Psalmen
+mm	unten	27:33	11,12	מלכי ארץ	מלכי ארץ ב העשרת לא האמינו מלכי ארץ וכל תלים דכות ב מ א את כבודך	2mal, dazu alle Psalmen ebenso außer einer Stelle	העשרת = Ez 27,33 | לא האמינו מלכי ארץ = Klgl 4,12 | את כבודך = Ps 102,16	sicher	Ausnahme Ps 102,16 (מלכי הארץ); vor מ א steht deutlich ב
+mp	3	27:35	9	רעמו	ל			sicher	

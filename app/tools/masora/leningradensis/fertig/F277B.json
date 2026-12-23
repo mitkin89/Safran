@@ -1,0 +1,739 @@
+{
+ "mp": [
+  {
+   "stelle": "3:3",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "3:3",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "3:3",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "bemerkung": "Mit אתן אליך und ונתן אליך gezählt; siehe die Masora magna."
+  },
+  {
+   "stelle": "3:3",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "3:5",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 33:19",
+    "Ezek 3:5",
+    "Ezek 3:6"
+   ]
+  },
+  {
+   "stelle": "3:5",
+   "woerter": [
+    10
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Kgs 14:6",
+    "Jer 49:14",
+    "Ezek 3:5",
+    "Ezek 23:40"
+   ]
+  },
+  {
+   "stelle": "3:6",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 49:22",
+    "Ezek 3:6",
+    "Zeph 3:9"
+   ],
+   "bemerkung": "Mit ואל עמים gezählt."
+  },
+  {
+   "stelle": "3:6",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 33:19",
+    "Ezek 3:5",
+    "Ezek 3:6"
+   ]
+  },
+  {
+   "stelle": "3:6",
+   "woerter": [
+    8
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Vokalisation לָשׁוֹן."
+  },
+  {
+   "stelle": "3:7",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 3:7",
+    "Zech 8:13"
+   ]
+  },
+  {
+   "stelle": "3:7",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "3:7",
+   "woerter": [
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 28:38",
+    "Ezek 3:7"
+   ]
+  },
+  {
+   "stelle": "3:8",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Judg 18:26",
+    "Ezek 3:8",
+    "Job 37:18"
+   ]
+  },
+  {
+   "stelle": "3:8",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "In dieser Vokalisation nur hier."
+  },
+  {
+   "stelle": "3:9",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Deut 7:18",
+    "Deut 20:1",
+    "Deut 31:8",
+    "Ezek 3:9",
+    "Ps 91:5",
+    "Prov 31:21"
+   ]
+  },
+  {
+   "stelle": "3:10",
+   "woerter": [
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 3:10",
+    "Ezek 40:4",
+    "Ezek 44:5"
+   ]
+  },
+  {
+   "stelle": "3:11",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Wörter stehen auch 1 Kön 12,7; Jer 1,17; 7,27. Einmalig ist nur die Verbindung mit folgendem ואמרת אליהם."
+  },
+  {
+   "stelle": "3:12",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "3:13",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "3:14",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 3:14",
+    "Ezek 11:24"
+   ]
+  },
+  {
+   "stelle": "3:14",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Kgs 18:46",
+    "Ezek 3:14",
+    "Ezek 33:22"
+   ]
+  },
+  {
+   "stelle": "3:15",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 9:31",
+    "Lev 2:14",
+    "Ezek 3:15"
+   ],
+   "bemerkung": "Gezählt ist אביב ohne Artikel; ein weiterer Kringel steht zwischen תל und אביב."
+  },
+  {
+   "stelle": "3:15",
+   "woerter": [
+    10
+   ],
+   "note": "ואשב ק",
+   "de": "Zu lesen (Qere): „ואשב“.",
+   "belege": []
+  },
+  {
+   "stelle": "3:17",
+   "woerter": [
+    3
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Ezek 3:17",
+    "Ezek 33:7",
+    "Hos 9:8",
+    "Ps 37:32",
+    "Song 7:5"
+   ],
+   "bemerkung": "Mit der Schreibung צופה gezählt."
+  },
+  {
+   "stelle": "3:17",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 18:20",
+    "Ezek 3:17",
+    "Ezek 33:7"
+   ],
+   "bemerkung": "Zweimal defektiv, einmal plene; siehe die Masora magna."
+  },
+  {
+   "stelle": "3:18",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "3:18",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 3:18",
+    "Ezek 3:19"
+   ]
+  },
+  {
+   "stelle": "3:18",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "3:19",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "1Kgs 13:10",
+    "2Kgs 9:18",
+    "2Kgs 9:20",
+    "Ezek 3:19",
+    "Ezek 33:9"
+   ]
+  },
+  {
+   "stelle": "3:19",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 3:18",
+    "Ezek 3:19"
+   ]
+  },
+  {
+   "stelle": "3:20",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Ezek 3:20",
+    "Ezek 18:24",
+    "Ezek 18:27",
+    "Ezek 33:19"
+   ]
+  },
+  {
+   "stelle": "3:20",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "3:20",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "bemerkung": "Mit ולא תזכרנה (Jes 65,17) gezählt."
+  },
+  {
+   "stelle": "3:20",
+   "woerter": [
+    18
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [
+    "Ezek 3:20",
+    "Ezek 18:24",
+    "Ezek 33:13"
+   ]
+  },
+  {
+   "stelle": "3:21",
+   "woerter": [
+    11
+   ],
+   "note": "ד כת ו",
+   "de": "Viermal mit ו geschrieben.",
+   "belege": [
+    "Ezek 3:21",
+    "Ezek 18:28",
+    "Ezek 33:15",
+    "Ezek 33:16"
+   ]
+  },
+  {
+   "stelle": "3:23",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Auch über ואקום steht ein Kringel, zu dem keine eigene Note erkennbar ist."
+  },
+  {
+   "stelle": "3:23",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "3:25",
+   "woerter": [
+    7
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Ezek 3:25",
+    "Ezek 4:8",
+    "Ezek 31:10"
+   ]
+  },
+  {
+   "stelle": "3:25",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "1Kgs 2:36",
+    "Ezek 3:25",
+    "Ezek 24:12",
+    "Ps 44:10",
+    "Ps 60:12",
+    "Ps 108:12"
+   ]
+  },
+  {
+   "stelle": "3:26",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Lev 20:14",
+    "Lev 26:37",
+    "Num 27:17",
+    "Deut 28:13",
+    "1Sam 25:31",
+    "Isa 7:7",
+    "Ezek 3:26",
+    "Dan 11:29"
+   ]
+  },
+  {
+   "stelle": "3:27",
+   "woerter": [
+    2
+   ],
+   "note": "ט מל בליש",
+   "de": "Neunmal plene in dieser Bedeutung.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zählweise ist unklar: אותך in dieser Form (männlich, plene) findet sich 16-mal, davon neunmal in der Tora."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "3:3",
+   "woerter": [
+    14,
+    15
+   ],
+   "bemerkung": "Das erste Stichwort ist wie תחת geschrieben; gemeint ist ונתת.",
+   "teile": [
+    [
+     "נתן אליך ה בלישנ",
+     [],
+     "Fünfmal in dieser Bedeutung."
+    ],
+    [
+     "תחת אל הארון",
+     [
+      "Exod 25:16"
+     ]
+    ],
+    [
+     "ונתתה את הכפרת",
+     [
+      "Exod 25:21"
+     ]
+    ],
+    [
+     "ונתן אליך אות או מופת",
+     [
+      "Deut 13:2"
+     ]
+    ],
+    [
+     "את המגלה הזאת",
+     [
+      "Ezek 3:3"
+     ]
+    ],
+    [
+     "ואתה בן אדם",
+     [
+      "Ezek 2:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "3:7",
+   "woerter": [
+    1,
+    2
+   ],
+   "teile": [
+    [
+     "ובית ישראל ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ובית ישראל לא יאבו לשמע",
+     [
+      "Ezek 3:7"
+     ]
+    ],
+    [
+     "והיה כאשר הייתם קללה",
+     [
+      "Zech 8:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "3:8",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "חזקים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "וירא מיכה כי חזקים",
+     [
+      "Judg 18:26"
+     ]
+    ],
+    [
+     "חזקים לעמת פניהם",
+     [
+      "Ezek 3:8"
+     ]
+    ],
+    [
+     "חזקים כראי מוצק",
+     [
+      "Job 37:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "3:15",
+   "woerter": [
+    11
+   ],
+   "bemerkung": "In Ez 3,15 ist das Qere mitgezählt.",
+   "teile": [
+    [
+     "ואשב ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ואשב בהר ארבעים יום",
+     [
+      "Deut 9:9"
+     ]
+    ],
+    [
+     "ואשב על כסא ישראל וחביר",
+     [
+      "1Kgs 8:20",
+      "2Chr 6:10"
+     ],
+     "Und die Parallelstelle."
+    ],
+    [
+     "ואבוא אל הגולה שנים בפסוקה",
+     [
+      "Ezek 3:15"
+     ],
+     "Zweimal im Vers."
+    ]
+   ]
+  },
+  {
+   "stelle": "3:17",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "והזהרת ג ב חס וחד מל",
+     [],
+     "Dreimal, zweimal defektiv und einmal plene."
+    ],
+    [
+     "והזהרתה אתהם",
+     [
+      "Exod 18:20"
+     ]
+    ],
+    [
+     "והזהרת אתם וחבירו",
+     [
+      "Ezek 3:17",
+      "Ezek 33:7"
+     ],
+     "Und die Parallelstelle."
+    ]
+   ]
+  },
+  {
+   "stelle": "3:19",
+   "woerter": [
+    5,
+    6
+   ],
+   "teile": [
+    [
+     "ולא שב ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "וילך בדרך אחר",
+     [
+      "1Kgs 13:10"
+     ]
+    ],
+    [
+     "וילך רכב הסוס",
+     [
+      "2Kgs 9:18"
+     ]
+    ],
+    [
+     "ויגד הצפה",
+     [
+      "2Kgs 9:20"
+     ]
+    ],
+    [
+     "ואתה כי הזהרת וחבירו",
+     [
+      "Ezek 3:19",
+      "Ezek 33:9"
+     ],
+     "Und die Parallelstelle."
+    ]
+   ]
+  },
+  {
+   "stelle": "3:25",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "עבותים ג מל",
+     [],
+     "Dreimal plene."
+    ],
+    [
+     "הנה נתנו עליך עבותים",
+     [
+      "Ezek 3:25"
+     ]
+    ],
+    [
+     "והנה נתתי",
+     [
+      "Ezek 4:8"
+     ]
+    ],
+    [
+     "ויתן צמרתו אל בין עבותים",
+     [
+      "Ezek 31:10"
+     ]
+    ]
+   ]
+  }
+ ]
+}

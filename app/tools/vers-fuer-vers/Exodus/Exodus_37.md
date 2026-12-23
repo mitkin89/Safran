@@ -1,8 +1,8 @@
 # Schemot 37 – Zusammenfassung aus Kommentaren
 
-Grundlage: U. Cassuto; Daʿat Mikra; R. Alter; W. H. C. Propp; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: U. Cassuto; Daʿat Mikra; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
-Nach dem Zelt entstehen die Geräte für sein Inneres: die Lade mit der Deckplatte (V. 1–9), der Tisch (V. 10–16), der Leuchter (V. 17–24) und der Räucheraltar (V. 25–28). Ein Vers über Salböl und Räucherwerk schließt das Kapitel ab (V. 29). Der Text folgt Kap. 25 und 30 oft Wort für Wort; dort sind Formen und Bedeutung der Geräte erklärt. Zwei Dinge sind hier anders. Alles, was den Gebrauch betrifft, bleibt weg, weil nur von der Herstellung die Rede ist (Cassuto, Daʿat Mikra). Und der Räucheraltar steht nun bei den übrigen Geräten. Kleine Abweichungen im Ausdruck haben meist keinen eigenen Sinn (Alter, ähnlich Cassuto).
+Nach dem Zelt entstehen die Geräte für sein Inneres: die Lade mit der Deckplatte (V. 1–9), der Tisch (V. 10–16), der Leuchter (V. 17–24) und der Räucheraltar (V. 25–28). Ein Vers über Salböl und Räucherwerk schließt das Kapitel ab (V. 29). Der Text folgt Kap. 25 und 30 oft Wort für Wort; dort sind Formen und Bedeutung der Geräte erklärt. Zwei Dinge sind hier anders. Alles, was den Gebrauch betrifft, bleibt weg, weil nur von der Herstellung die Rede ist (Cassuto, Daʿat Mikra). Und der Räucheraltar steht nun bei den übrigen Geräten. Die Reihenfolge führt nach Sarna vom Heiligeren zum weniger Heiligen: zuerst die Lade für das Allerheiligste, dann Tisch, Leuchter und Räucheraltar für das Heilige, dazu Öl und Räucherwerk, die man dort braucht, zuletzt Altar und Becken für den Hof (38,1–8). Kleine Abweichungen im Ausdruck haben meist keinen eigenen Sinn (Alter, ähnlich Cassuto).
 
 **1–5 Bezalel macht die Lade aus Akazienholz, überzieht sie mit Gold und versieht sie mit Ringen und Tragstangen.**
 Vorlage ist 25,10–14. Es fehlen die Anweisungen, die Stangen nie herauszuziehen und „das Zeugnis“ in die Lade zu legen (25,15–16). Vom Zeugnis und den Stangen berichtet erst 40,20 (Cassuto). Im Befehl hieß es bei der Lade „sie sollen machen“, sonst meist „du sollst machen“; ausgeführt wird nun alles von Bezalel und den Leuten, die er anleitet (Alter).
@@ -10,7 +10,8 @@ Vorlage ist 25,10–14. Es fehlen die Anweisungen, die Stangen nie herauszuziehe
   - Wegen der Heiligkeit der Lade: So Ibn Esra und Ramban (bei Propp). Daʿat Mikra hält zweierlei für möglich: Bezalel machte sie eigenhändig, oder er überwachte diese Arbeit besonders sorgfältig.
   - Weil ein neuer Teil beginnt: Mit der Lade fängt die Reihe der Geräte an (Cassuto; auch von Daʿat Mikra erwogen).
   - Wegen seiner Hingabe: Er widmete sich dem Werk mehr als die anderen, darum trägt es seinen Namen. So Raschi, den Alter anführt. Mitarbeiter hatte er nach Alter trotzdem.
-- *Machte Bezalel auch die übrigen Geräte selbst?* Der Text sagt nur „er machte“. Ibn Esra bejaht es, doch die Form kann auch „man machte“ bedeuten. Propp lässt offen, ob Bezalel alle Geräte oder nur die wichtigsten eigenhändig schuf.
+- *Machte Bezalel auch die übrigen Geräte selbst?* Der Text sagt nur „er machte“. Ibn Esra bejaht es, doch die Form kann auch „man machte“ bedeuten. Propp lässt offen, ob Bezalel alle Geräte oder nur die wichtigsten eigenhändig schuf. Ramban (bei Sarna) unterscheidet: Die Lade fertigte Bezalel wegen ihres Ranges selbst an, bei allem anderen leitete und beaufsichtigte er die Arbeit.
+- *Sagt nicht Mose, er habe die Lade gemacht (Dtn 10,3)?* Sarna versteht das wie die Rede vom Haus, „das König Salomo baute“ (1 Kön 6,2). Salomo hat den Tempel ja auch nicht mit eigenen Händen errichtet.
 - *Steckte er die Stangen schon jetzt in die Ringe?* In 40,20 tut es Mose noch einmal. Ehrlich (bei Propp) versteht V. 5 als bloßes Anpassen.
 
 **6–9 Er macht die goldene Deckplatte mit den zwei Cherubim, die ihre Flügel darüber ausbreiten.**

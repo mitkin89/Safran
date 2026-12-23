@@ -1,0 +1,50 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mm	oben	43:13	13,14	אל שפתה	כל לשון שפת שפתי שפם על ב מ ד אל וגבולה אל שפתה ב שובני והנה אל שפת משפתו אל שפתו עגול דדב ימים נכרי ואל שפתיך	bei allen Formen von שפה steht על, außer 4mal אל	וגבולה אל שפתה = Ez 43,13 | שובני והנה אל שפת = Ez 47,7 | משפתו אל שפתו עגול דדברי הימים = 2 Chr 4,2 | נכרי ואל שפתיך = Spr 27,2	sicher	ב מ = בר מן; ב vor שובני unklar (סביב?); שובני meint בשובני 47,7
+mp	1	43:11	26	וישמרו	ל			sicher	וְיִשְׁמְרוּ
+mp	1	43:12	4,5	על ראש	ח			unsicher	Kringel zwischen על und ראש; zwei Noten ח ה nebeneinander; Bezug und Zahl des ersten unklar (על ראש ההר 5mal)
+mp	1	43:12	5,6	ראש ההר	ה		Ex 34,2; 1Sam 26,13; 2Kön 1,9; Jes 30,17; Ez 43,12	sicher	Kringel zwischen ראש und ההר (doppelt?); Zahl paßt zu על ראש ההר
+mp	1	43:12	11,12	קדש קדשים	ה בנביא ובכתיב	5mal in Propheten und Schriften	Ez 43,12; Ez 45,3; Ez 48,12; Dan 9,24; 1Chr 23,13	sicher	Kringel vor קדשים am Zeilenanfang
+mp	1	43:13	13,14	אל שפתה	ד בליש	4mal in dieser Wendung (אל mit שפה)	Ez 43,13; Ez 47,7; Spr 27,2; 2Chr 4,2	sicher	Kringel zwischen den Wörtern; vgl. mm oben
+mp	1	43:13	19	גב	ל			sicher	גַּב
+mp	1	43:14	1	ומחיק	ל			sicher	
+mp	1	43:14	3,4	עד העזרה	ב		Ez 43,14	sicher	zweimal im Vers; Kringel zwischen den Wörtern
+mp	1	43:14	11	ומהעזרה	ל			sicher	
+mp	1	43:14	13,14	עד העזרה	ב		Ez 43,14	sicher	zweimal im Vers
+mp	1	43:15	1	וההראל	ל			sicher	
+mp	1	43:15	4	ומהאראיל	ל וכת	einmal, und so geschrieben (וכתיב)		sicher	
+mp	1	43:16	1	והאראיל	והאריאל ק	Ketiv/Qere		sicher	
+mp	1	43:16	12	רבעיו	ל			sicher	
+mp	1	43:17	10	רבעיה	ל			sicher	
+mp	1	43:17	16	והחיק	ל			sicher	
+mp	1	43:17	21	פנות	ב		Ez 43,17; Mal 2,13	unsicher	פְּנוֹת; kein deutlicher Kringel, nach Zeile und Zahl zugeordnet
+mp	2	43:18	10	חקות	ט		Jer 5,24; Jer 10,3; Jer 31,35; Jer 33,25; Ez 43,18; Ez 44,5; Ez 46,14; Mi 6,16; Hi 38,33	sicher	Kringel über חקות bzw. zwischen אלה und חקות; zählt חֻקּוֹת samt defektivem Jer 31,35
+mp	2	43:18	13	העשותו	ב מל			unsicher	Kringel vor העשותו; Lesung klar; suche.py: העשותו nur hier, zweite Stelle nicht gefunden
+mp	2	43:18	17	ולזרק	ל			sicher	das ל steht im Feld zwischen Spalte 2 und 3 in Höhe von ולזרק; auch ויכלו und והיה ביום (43:27, Spalte 3) haben Kringel ohne eigene Note
+mm	unten	43:19	3,4	הכהנים הלוים	הכהנים הלוים יג ובאת אל הכהנים והיה כשבתו השמר בנגע הצרעת וכל ישראל וזקניו ונתתה אל הכהנים והיושבים הראשנים העלו אתם וישם יהוידע פקדות ויברכו את העם ויקם עזרא והגורלות הפלנו ושאר העם ושאר ישראל		ובאת אל הכהנים = Dtn 17,9 | והיה כשבתו = Dtn 17,18 | השמר בנגע הצרעת = Dtn 24,8 | וכל ישראל וזקניו = Jos 8,33 | ונתתה אל הכהנים = Ez 43,19 | והיושבים הראשנים = 1 Chr 9,2 | העלו אתם = 2 Chr 5,5 | וישם יהוידע פקדות = 2 Chr 23,18 | ויברכו את העם = 2 Chr 30,27 | ויקם עזרא = Esr 10,5 | והגורלות הפלנו = Neh 10,35 | ושאר העם = Neh 10,29 | ושאר ישראל = Neh 11,20	sicher	
+mp	2	43:19	3,4	הכהנים הלוים	יג		Dtn 17,9; Dtn 17,18; Dtn 24,8; Jos 8,33; Ez 43,19; Esr 10,5; Neh 10,29; Neh 10,35; Neh 11,20; 1Chr 9,2; 2Chr 5,5; 2Chr 23,18; 2Chr 30,27	sicher	Kringel nach הכהנים am Zeilenende
+mm	oben	43:20	14	וחטאת	וחטאת ג וסימנהון וחטאת על המזבח וחטאת אתו וחטאת את המקדש		וחטאת על המזבח = Ex 29,36 | וחטאת אתו = Ez 43,20 | וחטאת את המקדש = Ez 45,18	sicher	ohne mp auf diesem Blatt
+mp	2	43:20	4,7,11	על אל אל	יד פסוק על אל אל	14 Verse mit der Folge על, אל, אל		sicher	Note fünfzeilig zu 43:20; Text hat על … ואל … ואל; suche nach der reinen Folge (mit/ohne ו) ergibt 24 Verse
+mp	2	43:20	15	אותו	ב מל בסיפ	2mal plene im Buch	Ez 17,17; Ez 43,20	sicher	
+mp	2	43:21	9	למקדש	ג		Ez 43,21; Ez 45,4; 1Chr 28,10	sicher	לַמקדש
+mp	2	43:22	8	וחטאו	ל			sicher	וְחִטְּאוּ; Num 19,19 וְחִטְּאוֹ
+mp	2	43:22	12	חטאו	ל			sicher	חִטְּאוּ; Kringel verblaßt; erstes von zwei ל
+mp	2	43:23	1	בכלותך	ל			sicher	zweites von zwei ל
+mp	2	43:24	1	והקרבתם	ל			sicher	וְהִקְרַבְתָּם mit Qamets/Akzent; konsonantisch 13mal
+mp	2	43:24	10	עלה	ה חס בסיפ	5mal defektiv im Buch	Ez 40,38; Ez 43,24; Ez 44,11; Ez 45,25; Ez 46,4	sicher	zählt mit Präfixen; ה wie ח
+mm	oben	43:25	7,8,9	ופר בן בקר	ופר בן בקר ב והקרבתם על הלחם שבעת ימים		והקרבתם על הלחם = Lev 23,18 | שבעת ימים = Ez 43,25	sicher	
+mp	2	43:25	7,8,9	ופר בן בקר	ב		Lev 23,18; Ez 43,25	sicher	Kringel nach ופר und vor בקר
+mp	3	43:26	9	ידו	ידיו ק	Ketiv/Qere		sicher	
+mp	3	43:27	1	ויכלו	ס	Seder-Zeichen		sicher	großes ס mit Aufsatz am linken Rand in Höhe von 43:27; כו daneben spätere Zählung
+mp	3	43:27	13	עולותיכם	ל מל			sicher	auf gleicher Höhe hat auch הם מזרע (43:19, Spalte 2) einen Kringel ohne eigene Note
+mp	3	43:27	16	ורצאתי	ל כת א	einmal mit א geschrieben		sicher	
+mp	3	44:1	1	וישב	כה	25mal		sicher	וַיָּשֶׁב genau 25mal
+mp	3	44:1	10	סגור	ה		Ez 44,1; Ez 44,2; Ez 46,1; Hi 41,7	sicher	44,2 zweimal; ohne זהב סגור
+mp	3	44:2	9	יפתח	ה		Ez 44,2; Ez 46,1; Hi 12,14; Hi 32,19	sicher	46,1 zweimal; vgl. mm unten
+mm	unten	44:2	9	יפתח	יפתח ה ויאמר אלי יהוה וביום השבת יפתח וביום החדש יסגר על איש הנה בטני כיין לא		ויאמר אלי יהוה = Ez 44,2 | וביום השבת יפתח = Ez 46,1 | וביום החדש = Ez 46,1 | יסגר על איש = Hi 12,14 | הנה בטני כיין לא = Hi 32,19	sicher	
+mp	3	44:2	12	יבא	ל חסי בסיפ	einmal defektiv im Buch		sicher	
+mp	3	44:2	21	סגור	ה		Ez 44,1; Ez 44,2; Ez 46,1; Hi 41,7	sicher	44,2 zweimal
+mp	3	44:3	12	אלם	יג מל ? חס בצור הבית	13mal plene, ? defektiv in der Beschreibung des Tempelbaus		unsicher	sechszeilig; Zahl vor חס klein und undeutlich (ח, ה oder ג); erste Zahl יג (evtl. ינ); Zählung mit suche.py nicht nachvollziehbar
+mp	3	44:4	17,18	אל פני	ב		Ez 43,3; Ez 44,4	sicher	אֶל פָּנָי; Kringel zwischen den Wörtern; über לבך (44:5) ein Kringel ohne Note
+mm	oben	44:4	17,18	אל פני	אל פני ב וכמראה המראה ויביאני דרך שער הצפון		וכמראה המראה = Ez 43,3 | ויביאני דרך שער הצפון = Ez 44,4	sicher	
+mp	3	44:5	10	ובאזניך	ג		Ez 3,10; Ez 40,4; Ez 44,5	sicher	
+mp	3	44:5	11	שמע	ג	dreimal mit Qamets	Ez 3,10; Ez 40,4; Ez 44,5	sicher	Qamets unter dem ג

@@ -1,0 +1,798 @@
+{
+ "mp": [
+  {
+   "stelle": "43:11",
+   "woerter": [
+    26
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:12",
+   "woerter": [
+    4,
+    5,
+    6
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 34:2",
+    "1Sam 26:13",
+    "2Kgs 1:9",
+    "Isa 30:17",
+    "Ezek 43:12"
+   ],
+   "bemerkung": "Nebeneinander stehen zwei Noten ה; diese ist auf על ראש ההר bezogen. Ein Leser las hier ח."
+  },
+  {
+   "stelle": "43:12",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Zweite Note ה derselben Zeile. ראש ההר steht viel öfter, nur על ראש ההר fünfmal; vielleicht ist die Note doppelt gesetzt."
+  },
+  {
+   "stelle": "43:12",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ה בנביא ובכתוב",
+   "de": "Fünfmal in Propheten und Schriften.",
+   "belege": [
+    "Ezek 43:12",
+    "Ezek 45:3",
+    "Ezek 48:12",
+    "Dan 9:24",
+    "1Chr 23:13"
+   ]
+  },
+  {
+   "stelle": "43:13",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ד בליש",
+   "de": "Viermal in dieser Wortgruppe.",
+   "belege": [],
+   "bemerkung": "Gezählt ist „Lippe, Rand“ mit אל statt על: Ez 43,13; 47,7; Spr 27,2; 2 Chr 4,2."
+  },
+  {
+   "stelle": "43:13",
+   "woerter": [
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Mit Patach."
+  },
+  {
+   "stelle": "43:14",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:14",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 43:14",
+    "Ezek 43:14"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "43:14",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:14",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 43:14",
+    "Ezek 43:14"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "43:15",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:15",
+   "woerter": [
+    4
+   ],
+   "note": "ל וכת",
+   "de": "Einmalig, und so geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "43:16",
+   "woerter": [
+    1
+   ],
+   "note": "והאריאל ק",
+   "de": "Zu lesen (Qere): „והאריאל“.",
+   "belege": [],
+   "bemerkung": "Im Text steht והאראיל (Ketiv)."
+  },
+  {
+   "stelle": "43:16",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:17",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:17",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:17",
+   "woerter": [
+    21
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 43:17",
+    "Mal 2:13"
+   ],
+   "unsicher": true,
+   "bemerkung": "Kein Kringel ist zu sehen. Bezogen auf פְּנוֹת mit Schwa geht die Zahl auf; פִּנּוֹת „Ecken“ ist ein anderes Wort."
+  },
+  {
+   "stelle": "43:18",
+   "woerter": [
+    10
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Jer 5:24",
+    "Jer 10:3",
+    "Jer 31:35",
+    "Jer 33:25",
+    "Ezek 43:18",
+    "Ezek 44:5",
+    "Ezek 46:14",
+    "Mic 6:16",
+    "Job 38:33"
+   ],
+   "bemerkung": "Gezählt ist חֻקּוֹת, auch das defektiv geschriebene in Jer 31,35."
+  },
+  {
+   "stelle": "43:18",
+   "woerter": [
+    13
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Diese Form steht nur hier. Mit dem Wortstamm „getan werden“ stehen noch להעשות Est 9,1 und 9,14."
+  },
+  {
+   "stelle": "43:18",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:19",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Deut 17:9",
+    "Deut 17:18",
+    "Deut 24:8",
+    "Josh 8:33",
+    "Ezek 43:19",
+    "Ezra 10:5",
+    "Neh 10:29",
+    "Neh 10:35",
+    "Neh 11:20",
+    "1Chr 9:2",
+    "2Chr 5:5",
+    "2Chr 23:18",
+    "2Chr 30:27"
+   ]
+  },
+  {
+   "stelle": "43:20",
+   "woerter": [
+    4
+   ],
+   "note": "יד פסוק על אל אל",
+   "de": "14 Verse mit על, אל, אל.",
+   "belege": [],
+   "bemerkung": "Die Note gilt dem ganzen Vers (על … ואל … ואל); einen Kringel hat sie nicht."
+  },
+  {
+   "stelle": "43:20",
+   "woerter": [
+    15
+   ],
+   "note": "ב מל בסיפ",
+   "de": "Zweimal plene in diesem Buch.",
+   "belege": [
+    "Ezek 17:17",
+    "Ezek 43:20"
+   ]
+  },
+  {
+   "stelle": "43:21",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 43:21",
+    "Ezek 45:4",
+    "1Chr 28:10"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Artikel."
+  },
+  {
+   "stelle": "43:22",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:22",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Gezählt ist חִטְּאוּ, „sie haben entsündigt“; חָטְאוּ „sie haben gesündigt“ steht öfter."
+  },
+  {
+   "stelle": "43:23",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:24",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Einmalig mit Qamets, „du sollst sie darbringen“; sonst steht וְהִקְרַבְתֶּם, „ihr sollt darbringen“."
+  },
+  {
+   "stelle": "43:24",
+   "woerter": [
+    10
+   ],
+   "note": "ה חס בסיפ",
+   "de": "Fünfmal defektiv in diesem Buch.",
+   "belege": [
+    "Ezek 40:38",
+    "Ezek 43:24",
+    "Ezek 44:11",
+    "Ezek 45:25",
+    "Ezek 46:4"
+   ],
+   "bemerkung": "Gezählt ist das Wort mit und ohne Vorsilben."
+  },
+  {
+   "stelle": "43:25",
+   "woerter": [
+    7,
+    8,
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 23:18",
+    "Ezek 43:25"
+   ]
+  },
+  {
+   "stelle": "43:26",
+   "woerter": [
+    9
+   ],
+   "note": "ידיו ק",
+   "de": "Zu lesen (Qere): „ידיו“.",
+   "belege": [],
+   "bemerkung": "Im Text steht ידו (Ketiv)."
+  },
+  {
+   "stelle": "43:27",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Unter dem Zeichen steht in anderer, blasser Tinte die Zahl כו (26). Über ויכלו steht außerdem ein Kringel ohne eigene Note."
+  },
+  {
+   "stelle": "43:27",
+   "woerter": [
+    13
+   ],
+   "note": "ל מל",
+   "de": "Einmalig plene.",
+   "belege": [],
+   "bemerkung": "In der Nachbarspalte hat auf gleicher Höhe הם מזרע (43,19) einen Kringel; auch das steht nur einmal."
+  },
+  {
+   "stelle": "43:27",
+   "woerter": [
+    16
+   ],
+   "note": "ל כת א",
+   "de": "Einmalig, mit א geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "44:1",
+   "woerter": [
+    1
+   ],
+   "note": "כה",
+   "de": "25-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "44:1",
+   "woerter": [
+    10
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Ezek 44:1",
+    "Ezek 44:2",
+    "Ezek 44:2",
+    "Ezek 46:1",
+    "Job 41:7"
+   ],
+   "bemerkung": "Gezählt sind die Stellen, an denen סגור „verschlossen“ heißt."
+  },
+  {
+   "stelle": "44:2",
+   "woerter": [
+    9
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Ezek 44:2",
+    "Ezek 46:1",
+    "Ezek 46:1",
+    "Job 12:14",
+    "Job 32:19"
+   ]
+  },
+  {
+   "stelle": "44:2",
+   "woerter": [
+    12
+   ],
+   "note": "ל חסי בסיפ",
+   "de": "Einmalig defektiv in diesem Buch.",
+   "belege": []
+  },
+  {
+   "stelle": "44:2",
+   "woerter": [
+    21
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Ezek 44:1",
+    "Ezek 44:2",
+    "Ezek 44:2",
+    "Ezek 46:1",
+    "Job 41:7"
+   ],
+   "bemerkung": "Gezählt sind die Stellen, an denen סגור „verschlossen“ heißt."
+  },
+  {
+   "stelle": "44:3",
+   "woerter": [
+    12
+   ],
+   "note": "יג מל א חס בצור הבית",
+   "de": "13-mal plene; einmal defektiv in der „Gestalt des Hauses“.",
+   "belege": [
+    "1Kgs 7:6",
+    "Ezek 40:7",
+    "Ezek 46:2",
+    "Ezek 46:8",
+    "Ps 73:4",
+    "Job 2:5",
+    "Job 5:8",
+    "Job 13:3",
+    "1Chr 7:16",
+    "1Chr 7:17",
+    "1Chr 8:39",
+    "1Chr 8:40",
+    "2Chr 15:8"
+   ],
+   "unsicher": true,
+   "bemerkung": "Die 13 vollen Schreibungen אולם gehen auf, auch mit gleich geschriebenen anderen Wörtern. Defektiv steht das Wort in der Tempelbeschreibung aber mehrmals; das kleine Zeichen vor חס ist wohl א, ein Leser hielt es für unleserlich."
+  },
+  {
+   "stelle": "44:4",
+   "woerter": [
+    17,
+    18
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 43:3",
+    "Ezek 44:4"
+   ],
+   "bemerkung": "Gezählt ist אֶל פָּנָי mit Qamets."
+  },
+  {
+   "stelle": "44:5",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 3:10",
+    "Ezek 40:4",
+    "Ezek 44:5"
+   ]
+  },
+  {
+   "stelle": "44:5",
+   "woerter": [
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal, mit Qamets.",
+   "belege": [
+    "Ezek 3:10",
+    "Ezek 40:4",
+    "Ezek 44:5"
+   ],
+   "bemerkung": "Unter der Zahl steht ein Qamets: Gezählt ist שְׁמָע."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "43:13",
+   "woerter": [
+    13,
+    14
+   ],
+   "bemerkung": "Hinter עגול steht דדב ימים, „in der Chronik“.",
+   "teile": [
+    [
+     "כל לשון שפת שפתי שפם על",
+     [],
+     "Alle Formen von „Lippe, Rand“ und „Bart“ stehen mit על,"
+    ],
+    [
+     "ב מ ד אל",
+     [],
+     "außer viermal mit אל."
+    ],
+    [
+     "וגבולה אל שפתה",
+     [
+      "Ezek 43:13"
+     ]
+    ],
+    [
+     "בשובני והנה אל שפת",
+     [
+      "Ezek 47:7"
+     ]
+    ],
+    [
+     "משפתו אל שפתו עגול דדב ימים",
+     [
+      "2Chr 4:2"
+     ]
+    ],
+    [
+     "נכרי ואל שפתיך",
+     [
+      "Prov 27:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "43:19",
+   "woerter": [
+    3,
+    4
+   ],
+   "teile": [
+    [
+     "הכהנים הלוים יג",
+     [],
+     "13-mal."
+    ],
+    [
+     "ובאת אל הכהנים",
+     [
+      "Deut 17:9"
+     ]
+    ],
+    [
+     "והיה כשבתו",
+     [
+      "Deut 17:18"
+     ]
+    ],
+    [
+     "השמר בנגע הצרעת",
+     [
+      "Deut 24:8"
+     ]
+    ],
+    [
+     "וכל ישראל וזקניו",
+     [
+      "Josh 8:33"
+     ]
+    ],
+    [
+     "ונתתה אל הכהנים",
+     [
+      "Ezek 43:19"
+     ]
+    ],
+    [
+     "והיושבים הראשנים",
+     [
+      "1Chr 9:2"
+     ]
+    ],
+    [
+     "העלו אתם",
+     [
+      "2Chr 5:5"
+     ]
+    ],
+    [
+     "וישם יהוידע פקדות",
+     [
+      "2Chr 23:18"
+     ]
+    ],
+    [
+     "ויברכו את העם",
+     [
+      "2Chr 30:27"
+     ]
+    ],
+    [
+     "ויקם עזרא",
+     [
+      "Ezra 10:5"
+     ]
+    ],
+    [
+     "והגורלות הפלנו",
+     [
+      "Neh 10:35"
+     ]
+    ],
+    [
+     "ושאר העם",
+     [
+      "Neh 10:29"
+     ]
+    ],
+    [
+     "ושאר ישראל",
+     [
+      "Neh 11:20"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "43:20",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "וחטאת ג וסימנהון",
+     [],
+     "Dreimal, und das sind die Stichworte."
+    ],
+    [
+     "וחטאת על המזבח",
+     [
+      "Exod 29:36"
+     ]
+    ],
+    [
+     "וחטאת אתו",
+     [
+      "Ezek 43:20"
+     ]
+    ],
+    [
+     "וחטאת את המקדש",
+     [
+      "Ezek 45:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "43:25",
+   "woerter": [
+    7,
+    8,
+    9
+   ],
+   "teile": [
+    [
+     "ופר בן בקר ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "והקרבתם על הלחם",
+     [
+      "Lev 23:18"
+     ]
+    ],
+    [
+     "שבעת ימים",
+     [
+      "Ezek 43:25"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:2",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "יפתח ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ויאמר אלי יהוה",
+     [
+      "Ezek 44:2"
+     ]
+    ],
+    [
+     "וביום השבת יפתח",
+     [
+      "Ezek 46:1"
+     ]
+    ],
+    [
+     "וביום החדש",
+     [
+      "Ezek 46:1"
+     ]
+    ],
+    [
+     "יסגר על איש",
+     [
+      "Job 12:14"
+     ]
+    ],
+    [
+     "הנה בטני כיין לא",
+     [
+      "Job 32:19"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:4",
+   "woerter": [
+    17,
+    18
+   ],
+   "teile": [
+    [
+     "אל פני ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "וכמראה המראה",
+     [
+      "Ezek 43:3"
+     ]
+    ],
+    [
+     "ויביאני דרך שער הצפון",
+     [
+      "Ezek 44:4"
+     ]
+    ]
+   ]
+  }
+ ]
+}
