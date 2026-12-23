@@ -503,7 +503,7 @@ window.LibraryOutline = (() => {
   host.$('#tpBody').addEventListener('click', e => {
     const t = e.target.closest('button, a'); if (!t) return;
     if (t.dataset.slug) return openTopic(t.dataset.slug);
-    if (t.dataset.ref) { host.hovApi && host.hovApi.hide(); return host.jumpTo(t.dataset.ref.replace(/-.*$/, ''), host.BG(e)); }
+    if (t.dataset.ref) { host.hovApi && host.hovApi.hide(); return host.jumpTo(t.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1'), host.BG(e)); }
     if (t.dataset.tab) { tpS.tab = t.dataset.tab; tpS.n = 60; return renderTopicPanel(); }
     if (t.dataset.act === 'allbooks') { tpS.books = new Set(); tpS.n = 60; return renderTopicPanel(); }
     if (t.dataset.act === 'more') { tpS.n += 100; return renderTopicPanel(); }
@@ -520,7 +520,7 @@ window.LibraryOutline = (() => {
   host.$('#tpBody').addEventListener('contextmenu', e => {
     const a = e.target.closest('a[data-ref]');
     if (!a || (window.getSelection() + '')) return;
-    const ref = a.dataset.ref.replace(/-.*$/, '');
+    const ref = a.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1');
     host.hovApi && host.hovApi.hide();
     const items = [{ label: 'Öffnen', fn: () => host.jumpTo(ref, false) }, { label: 'Im neuen Tab öffnen', fn: () => host.jumpTo(ref, true) }];
     if (!host.IS_PANE2) items.push({ label: 'Im zweiten Fenster öffnen', fn: () => host.openInPane2(null, { jump: ref }) });

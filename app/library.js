@@ -3020,7 +3020,7 @@
     const a = e.target.closest && e.target.closest('a.aref[data-sref]');
     if (!a || !a.closest('#rOut, #cmtBody, #linkPanel, #nwPreview')) return;
     e.preventDefault(); e.stopPropagation();
-    if (e.shiftKey && !IS_PANE2) { toPane2({ type: 'jump', ref: a.dataset.sref.replace(/-.*$/, '') }); return; }
+    if (e.shiftKey && !IS_PANE2) { toPane2({ type: 'jump', ref: a.dataset.sref.replace(/(\d[ab]?)-.*$/, '$1') }); return; }
     if (!BG(e)) navigationUI.navRemember(a); // „Zurück“ führt wieder an diese Stelle
     // Targum-Stelle: fehlt das Targum als eigenes Buch, hilfsweise den Vers (dort stehen Onkelos, Pseudo-Jonathan und Neofiti als Spalten)
     jumpTo(a.dataset.sref, BG(e)).then(ok => ok || !a.dataset.alt ? ok : jumpTo(a.dataset.alt, BG(e))).then(ok => {
@@ -3042,7 +3042,7 @@
     const s = e.target.closest('.dsrc[data-sref]');
     if (s) {   // Quellenangabe im Artikel (z. B. „Rosh Hashanah 18b“): im Reader öffnen; Cmd/Strg + Klick = neuer Tab, Umschalt + Klick = im zweiten Fenster rechts
       e.preventDefault();
-      if (e.shiftKey && !IS_PANE2) { toPane2({ type: 'jump', ref: s.dataset.sref.replace(/-.*$/, '') }); return; }
+      if (e.shiftKey && !IS_PANE2) { toPane2({ type: 'jump', ref: s.dataset.sref.replace(/(\d[ab]?)-.*$/, '$1') }); return; }
       jumpTo(s.dataset.sref, BG(e)).then(ok => {
         s.classList.toggle('dmiss', !ok);
         s.title = ok ? '' : 'Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).';
@@ -3062,7 +3062,7 @@
     // Quellenlink (z. B. „Ned. 41ᵃ“): öffnen, im neuen Tab oder im zweiten Fenster rechts
     const src = e.target.closest('.dsrc[data-sref]');
     if (src) {
-      const ref = src.dataset.sref.replace(/-.*$/, '');
+      const ref = src.dataset.sref.replace(/(\d[ab]?)-.*$/, '$1');
       items.push({ label: `Öffnen: ${src.textContent.trim()}`, fn: () => jumpTo(ref, false) });
       items.push({ label: 'Im neuen Tab öffnen', fn: () => jumpTo(ref, true) });
       if (!IS_PANE2) items.push({ label: 'Im zweiten Fenster (rechts) öffnen', fn: () => toPane2({ type: 'jump', ref }) });
@@ -3847,7 +3847,7 @@
   async function apSnips(token, title, chap, verse) {
     for (const a of $$('#apBody .apBox a[data-ref]')) {
       const box = a.closest('.apBox'); if (!box || !AP_SNIP_BOXES.includes(box.dataset.b) || a.parentElement.classList.contains('off')) continue;
-      const ref = a.dataset.ref.replace(/-.*$/, ''), vv = verse != null ? verse : (+a.dataset.v1 || null);
+      const ref = a.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1'), vv = verse != null ? verse : (+a.dataset.v1 || null);
       let txt = apSnipCache.get(ref);
       if (txt === undefined) { try { const r = await linksUI.LK.preview(ref); txt = r && r.items ? r.items.join(' ') : ''; } catch { txt = ''; } apSnipCache.set(ref, txt); if (apSnipCache.size > 300) apSnipCache.delete(apSnipCache.keys().next().value); }
       if (token !== AP.token) return;
@@ -4718,7 +4718,7 @@
     const tp = e.target.closest('[data-slug]'); if (tp) { outlineUI.openTopic(tp.dataset.slug, false); return; }
     const nt = e.target.closest('.apNote'); if (nt) { const n = notesUI.notesAll.find(x => x.id === nt.dataset.id); if (n) notesUI.openNoteDlg(n, { canDelete: true }); return; }
     const a = e.target.closest('a[data-ref]');
-    if (a) { linksUI.hovApi && linksUI.hovApi.hide(); if (a.parentElement.classList.contains('off')) return; await jumpTo(a.dataset.ref.replace(/-.*$/, ''), BG(e)); return; }
+    if (a) { linksUI.hovApi && linksUI.hovApi.hide(); if (a.parentElement.classList.contains('off')) return; await jumpTo(a.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1'), BG(e)); return; }
     const b = e.target.closest('button[data-pv]');
     if (b) { // Vorschau unter dem Eintrag, wie im Verknüpfungs-Fenster
       const nxt = b.parentElement.nextElementSibling;
@@ -4730,11 +4730,11 @@
     }
   });
   $('#apBody').addEventListener('toggle', e => { if (!e.target.matches || !e.target.matches('details.apDicAll')) return; try { localStorage.setItem('apDictsOpen', e.target.open ? '1' : '0'); } catch { /* egal */ } }, true); // Wörterbücher auf/zu merken
-  $('#apBody').addEventListener('mouseover', e => { const a = e.target.closest('a[data-ref]'); if (!a || !linksUI.hovApi || a.parentElement.classList.contains('off') || a.dataset.ref === linksUI.hovApi.current()) return; linksUI.hovApi.start(a, a.dataset.ref.replace(/-.*$/, ''), true, false); });
+  $('#apBody').addEventListener('mouseover', e => { const a = e.target.closest('a[data-ref]'); if (!a || !linksUI.hovApi || a.parentElement.classList.contains('off') || a.dataset.ref === linksUI.hovApi.current()) return; linksUI.hovApi.start(a, a.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1'), true, false); });
   $('#apBody').addEventListener('mouseout', e => { const a = e.target.closest('a[data-ref]'); if (a && linksUI.hovApi && !a.contains(e.relatedTarget)) linksUI.hovApi.hide(); });
   $('#allPanel').addEventListener('scroll', () => linksUI.hovApi && linksUI.hovApi.hide(), { passive: true });
   // Leiste „Inschriften“: Vorschau beim Überfahren einer Stelle wie im Überblick
-  $('#inBody').addEventListener('mouseover', e => { const a = e.target.closest('a[data-ref]'); if (!a || !linksUI.hovApi || a.dataset.ref === linksUI.hovApi.current()) return; linksUI.hovApi.start(a, a.dataset.ref.replace(/-.*$/, ''), false, false); });
+  $('#inBody').addEventListener('mouseover', e => { const a = e.target.closest('a[data-ref]'); if (!a || !linksUI.hovApi || a.dataset.ref === linksUI.hovApi.current()) return; linksUI.hovApi.start(a, a.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1'), false, false); });
   $('#inBody').addEventListener('mouseout', e => { const a = e.target.closest('a[data-ref]'); if (a && linksUI.hovApi && !a.contains(e.relatedTarget)) linksUI.hovApi.hide(); });
   $('#inBody').addEventListener('scroll', () => linksUI.hovApi && linksUI.hovApi.hide(), { passive: true, capture: true });
   document.addEventListener('keydown', e => {

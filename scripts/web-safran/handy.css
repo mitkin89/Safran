@@ -1,7 +1,7 @@
 /* Safran am Handy: oben eine Zeile mit der Stelle, unten feste Leiste, Wort- und Verswerkzeuge als Blatt von unten (quer: rechts).
    Gilt nur mit der Klasse „handy“ (page.js); die Rechneransicht bleibt, wie sie ist. */
-#hTop, #hNav, #hGriff, #hBlatt, #hSchleier { display: none; }
-.handy { --hOben: calc(48px + env(safe-area-inset-top)); --hUnten: calc(56px + env(safe-area-inset-bottom)); --hBlatt: 44dvh; -webkit-tap-highlight-color: transparent; }
+#hTop, #hNav, #hGriff, #hBlatt, #hSchleier, #hTabs { display: none; }
+.handy { --hKopf: calc(48px + env(safe-area-inset-top)); --hOben: var(--hKopf); --hUnten: calc(56px + env(safe-area-inset-bottom)); --hBlatt: 44dvh; -webkit-tap-highlight-color: transparent; }
 .handy body { padding: 0 !important; margin: 0 !important; overflow-x: hidden; }
 .handy :is(input:not([type=checkbox], [type=radio], [type=range]), select, textarea) { font-size: 16px !important; min-height: 40px; }
 .handy > body > header { display: none !important; }
@@ -10,7 +10,7 @@
 .handy .layout, .handy .layout.collapsed { display: block !important; }
 
 /* ---------- Leisten ---------- */
-.handy #hTop { display: flex; align-items: center; position: fixed; inset: 0 0 auto 0; height: var(--hOben); padding: env(safe-area-inset-top) 4px 0; box-sizing: border-box; z-index: 40; background: var(--bg, Canvas); border-bottom: 1px solid var(--line, #8883); }
+.handy #hTop { display: flex; align-items: center; position: fixed; inset: 0 0 auto 0; height: var(--hKopf); padding: env(safe-area-inset-top) 4px 0; box-sizing: border-box; z-index: 40; background: var(--bg, Canvas); border-bottom: 1px solid var(--line, #8883); }
 .handy #hTop button { height: 44px; min-width: 44px; border: 0; background: none; color: inherit; font: inherit; border-radius: 10px; display: flex; align-items: center; justify-content: center; }
 .handy #hTop #hStelle { flex: 1; min-width: 0; font-weight: 600; font-size: 18px; gap: 6px; } .handy #hStelle span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .handy #hStelle::after { content: ""; width: 7px; height: 7px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg) translate(-2px, -2px); opacity: .5; flex: none; }
 .handy #hTop #hAa { font-size: 19px; font-family: Georgia, serif; } .handy #hTop button:disabled { opacity: .25; }
@@ -18,6 +18,14 @@
 .handy #hNav button { flex: 1 1 0; min-width: 0; border: 0; border-radius: 0; background: none; color: inherit; font: 11.5px/1.2 var(--ui-font, system-ui, sans-serif); padding: 6px 2px 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; opacity: .72; }
 .handy #hNav button[aria-current=true] { color: var(--accent, #1f4e8c); opacity: 1; font-weight: 600; } .handy svg.hI { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .handy body.hTastatur #hNav { display: none; } .handy body.hTastatur { --hUnten: 0px; }
+
+/* Tabs: eigene Zeile, sobald zwei Texte offen sind; sonst nur ＋ oben */
+.handy.hMehrTabs:not(.quer, [data-tab=search], [data-tab=notes], [data-tab=dict]) { --hOben: calc(var(--hKopf) + 40px); } .handy.hMehrTabs:not(.quer, [data-tab=search], [data-tab=notes], [data-tab=dict]) #hTabs { display: flex; position: fixed; left: 0; right: 0; top: var(--hKopf); height: 40px; z-index: 39; overflow-x: auto; scrollbar-width: none; background: var(--bg, Canvas); border-bottom: 1px solid var(--line, #8883); direction: ltr; box-sizing: border-box; }
+.handy #hTabs::-webkit-scrollbar { display: none; } .handy #hTabs button { border: 0; background: none; color: inherit; font: 14px/1 var(--ui-font, system-ui, sans-serif); height: 39px; padding: 0; } .handy #hTabs .hT { flex: none; display: flex; border-bottom: 2.5px solid transparent; box-sizing: border-box; height: 40px; } .handy #hTabs .hT button:first-child { padding: 0 2px 0 14px; max-width: 170px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; opacity: .65; } .handy #hTabs [data-x] { width: 36px; opacity: .45; font-size: 12px; } .handy #hTabs [data-neu] { flex: none; width: 48px; font-size: 19px; }
+.handy #hTabs .hT[aria-current=true] { border-bottom-color: var(--accent, #1f4e8c); } .handy #hTabs .hT[aria-current=true] button:first-child { opacity: 1; font-weight: 600; } .handy #hTop #hPlus { font-size: 21px; } .handy.hMehrTabs:not(.quer) #hTop #hPlus { display: none; }
+/* Vorschau, Kapitelliste */
+.handy #lkHover { opacity: 0 !important; pointer-events: none !important; } .handy .hVorschau { max-height: 46dvh; overflow-y: auto; overscroll-behavior: contain; font-size: 16px; line-height: 1.5; margin: 0 0 12px; } .handy .hVorschau .phe { font-family: var(--he-font); font-size: 1.4em; line-height: 1.75; } .handy .hVorschau .pvVer { display: block; font-size: 12px; font-style: italic; opacity: .6; margin: 0 0 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .handy .hVorschau hr { border: 0; border-top: 1px solid var(--line, #8883); margin: 10px 0; } .handy .hVorschau .pvhl { background: color-mix(in srgb, var(--accent, #1f4e8c) 26%, transparent); border-radius: 3px; } .handy .hVorschau [lang=syr] { font-family: "Safran Syriac", sans-serif; font-size: 1.5em; } .handy .hVorschau .vnote { font-size: 13px; opacity: .75; margin-bottom: 6px; }
+.handy #hBlatt div.hForm button { flex: 1; min-height: 46px; } .handy #hBlatt .hUnter { flex-direction: column; } .handy #hFilter { width: 100%; box-sizing: border-box; margin: 10px 0 4px; min-height: 44px; } .handy #hFilter[hidden], .handy #hArt[hidden] { display: none; } .handy #hArt { margin-bottom: 10px; } .handy #hListe h5 { margin: 16px 0 2px; font-size: 13px; opacity: .65; } .handy #hListe .hZeile { height: auto; min-height: 46px; padding-top: 8px; padding-bottom: 8px; text-align: start; } .handy #hListe .hZeile span { white-space: normal; line-height: 1.35; } .handy #hListe .hZeile small { flex: none; } .handy #hListe .hZeile[aria-current=true] { color: var(--accent, #1f4e8c); font-weight: 600; }
 
 /* ---------- Lesen ---------- */
 .handy #stick { position: fixed !important; left: -9999px !important; top: 0 !important; width: 700px; visibility: hidden; } .handy #verList { visibility: visible; } .handy #cmpBar { margin: 8px 0; }

@@ -20,7 +20,9 @@ const url = id => `${BASE}s/${id}.gz`;
 const shipped = p => { if (p.startsWith('/app/')) return TAB.f[p.slice(5)]; if (!p.startsWith(LIB) || gone.has(p)) return undefined; const r = p.slice(LIB.length); return TAB.lib[r] || (r.startsWith('own/') ? TAB.f['bundled/' + r] : undefined); };
 const text = (buf, o) => { const enc = typeof o === 'string' ? o : o && o.encoding; return enc ? (/^utf-?8$/i.test(enc) ? new TextDecoder().decode(buf) : Buffer.from(buf).toString(enc)) : Buffer.from(buf.buffer, buf.byteOffset, buf.byteLength); };
 const packs = new Map(); // mehrere kleine Dateien in einer (Themen)
-async function load([id, , kind, key]) {
+const inflight = new Map(); // zwei gleichzeitige Anfragen nach derselben Datei: nur einmal holen
+function load(s) { if (typeof s[3] === 'string') return fetchData(s); if (!inflight.has(s[0])) { const r = fetchData(s); inflight.set(s[0], r); r.catch(() => {}).finally(() => inflight.delete(s[0])); } return inflight.get(s[0]); }
+async function fetchData([id, , kind, key]) {
   if (typeof key === 'string') { if (!packs.has(id)) { if (packs.size > 40) packs.delete(packs.keys().next().value); packs.set(id, load([id, 0, 1]).then(b => JSON.parse(new TextDecoder().decode(b)))); } return new TextEncoder().encode(JSON.stringify((await packs.get(id))[key])); }
   for (let i = 0; ; i++) {
     try { const r = await fetch(url(id)); if (!r.ok) throw new Error('HTTP ' + r.status); return new Uint8Array(await (kind === 2 ? r : new Response(r.body.pipeThrough(new DecompressionStream('gzip')))).arrayBuffer()); }

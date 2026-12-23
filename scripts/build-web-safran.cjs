@@ -13,13 +13,22 @@ const SKIP = /^(tools|tests|build|node_modules|dist)\/|^(main|preload)\.js$|^(pa
 const PROTECTED = /Dawidowicz/, EJ = '0a08d56b8c91';
 const NOTE = '<p>Für diesen Artikel ist die Schutzfrist noch ungeklärt. Der Text steht deshalb nicht im Netz.</p><p lang="en">The copyright term of this article has not been settled yet, so its text is not online.</p><p lang="he" dir="rtl">זכויות היוצרים של ערך זה טרם הובררו, ולכן הטקסט אינו מוצג ברשת.</p>';
 const list = execFileSync('git', ['ls-files', '-z', '.'], { cwd: APP, maxBuffer: 1 << 28 }).toString().split('\0').filter(f => f && !SKIP.test(f));
-const read = f => fs.readFileSync(path.join(APP, f)), nfc = s => s.normalize('NFC');
+// Kleine Änderungen an Skripten der App, nur für den Browser: Bilder aus b/ zulassen; am Handy keine 9 MB Wortkartendaten auf Vorrat laden
+const PATCH = {
+  'reader.js': [["      return im ? `<img", "      const ex = !im && /\\ssrc=\"(b\\/[0-9a-f]{16}-(\\d+)x(\\d+)\\.(?:jpg|png))\"/.exec(m); if (ex) return `<img src=\"${ex[1]}\" width=\"${ex[2]}\" height=\"${ex[3]}\" loading=\"lazy\" alt=\"\">`;\n      return im ? `<img"]],
+  'library.js': [["if (!IS_PANE2) setTimeout(() => { const idle", "if (!IS_PANE2 && !document.documentElement.classList.contains('handy')) setTimeout(() => { const idle"]],
+};
+const read = f => { const b = fs.readFileSync(path.join(APP, f)); if (!PATCH[f]) return b; let t = b.toString(); for (const [x, y] of PATCH[f]) { if (t.split(x).length !== 2) throw new Error(f + ' hat sich geändert: ' + x); t = t.replace(x, () => y); } return Buffer.from(t); }, nfc = s => s.normalize('NFC');
 fs.rmSync(OUT, { recursive: true, force: true }); fs.mkdirSync(path.join(OUT, 's'), { recursive: true });
 let files = 0, bytes = 0; const put = (rel, buf) => { const p = path.join(OUT, rel); fs.mkdirSync(path.dirname(p), { recursive: true }); if (!fs.existsSync(p)) files++; fs.writeFileSync(p, buf); bytes += buf.length; if (buf.length > 25 * 1024 * 1024) throw new Error('über 25 MB: ' + rel); };
 const seen = new Set();
 // Inhalt ablegen -> [Kennung, Größe, 1]; kind 2: Datei ist selbst ein Archiv und wird so ausgeliefert, wie sie ist
-function store(buf, kind = 1) { buf = Buffer.from(buf); const id = crypto.createHash('sha1').update(kind + ':').update(buf).digest('hex').slice(0, 16); if (!seen.has(id)) { seen.add(id); put(`s/${id}.gz`, kind === 2 ? buf : zlib.gzipSync(buf, { level: 7 })); } return [id, buf.length, kind]; }
+const zipSize = new Map(); // Kennung -> Größe beim Laden
+function store(buf, kind = 1) { buf = Buffer.from(buf); const id = crypto.createHash('sha1').update(kind + ':').update(buf).digest('hex').slice(0, 16); if (!seen.has(id)) { seen.add(id); const z = kind === 2 ? buf : zlib.gzipSync(buf, { level: 7 }); zipSize.set(id, z.length); put(`s/${id}.gz`, z); } return [id, buf.length, kind]; }
 const json = x => Buffer.from(JSON.stringify(x));
+// Abbildungen stecken als base64 in den Texten (Philippson, Krauss, Mischnajot …). Große kommen als eigene Dateien nach b/ und laden erst, wenn sie ins Bild rücken
+const dims = b => { if (b[0] === 0x89) return [b.readUInt32BE(16), b.readUInt32BE(20)]; for (let i = 2; i + 9 < b.length;) { if (b[i] !== 0xff) { i++; continue; } const m = b[i + 1]; if (m >= 0xc0 && m <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(m)) return [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)]; if (m === 0xff) { i++; continue; } i += 2 + b.readUInt16BE(i + 2); } return null; };
+let pics = 0; const liftPics = buf => { const t = buf.toString(); if (t.length < 1e6 || !t.includes('data:image/')) return buf; return Buffer.from(t.replace(/<img src=\\"data:image\/(jpeg|png);base64,([A-Za-z0-9+\/=]{8000,})\\"/g, (m, kind, d) => { const b = Buffer.from(d, 'base64'), wh = dims(b); if (!wh) return m; const f = `b/${crypto.createHash('sha1').update(b).digest('hex').slice(0, 16)}-${wh[0]}x${wh[1]}.${kind === 'png' ? 'png' : 'jpg'}`; put(f, b); pics++; return `<img src=\\"${f}\\"`; })); };
 
 (async () => {
   // ---------- Was die Seite sofort lädt ----------
@@ -75,7 +84,7 @@ const json = x => Buffer.from(JSON.stringify(x));
     if (f.startsWith('bundled/own/') && !shown.has(k)) continue; if (/^bundled\/dict\//.test(f)) { if (f.endsWith('manifest.json')) T.f[k] = store(read(f)); continue; }
     if (f.startsWith('bundled/judaica/')) { if (images.has(f)) put(f, read(f)); continue; }
     if (/^\.(js|cjs|json|tsv|txt|gz|csv)$/.test(ext)) {
-      const buf = f === 'bundled/manifest.json' ? json(man) : read(f), small = ext !== '.json' && ext !== '.gz' && buf.length < 150000;
+      const buf = f === 'bundled/manifest.json' ? json(man) : f.startsWith('bundled/own/') ? liftPics(read(f)) : read(f), small = ext !== '.json' && ext !== '.gz' && buf.length < 150000;
       if (now.has(f)) direct(f, buf); T.f[k] = store(buf, ext === '.gz' ? 2 : 1); if (ext === '.js' && !now.has(f)) JS[k] = T.f[k][0];
       if (small && /^\.c?js$/.test(ext) && !f.includes('/')) MODULES.push([k, buf.toString()]);
     } else put(f, read(f));
@@ -87,7 +96,8 @@ const json = x => Buffer.from(JSON.stringify(x));
   const tab = store(json(T)), core = [fs.readFileSync(path.join(SRC, 'vendor.js')), 'const MODULES={' + MODULES.filter(([k]) => uses.has(k)).map(fn).join(',\n') + '};', fs.readFileSync(path.join(SRC, 'core.js')).toString().replace('__TAB__', () => `s/${tab[0]}.gz`)].join('\n');
   const mods = '{' + ['preload.js', 'lib.js', 'sefaria.js'].map(k => `${JSON.stringify(k)}:function(module,exports,require){${read(k)}\n}`).join(',') + '}';
   const V = crypto.createHash('sha1').update(core).update(json(JS)).update(html).update(fs.readFileSync(path.join(SRC, 'page.js'))).update(fs.readFileSync(path.join(SRC, 'web.css'))).update(fs.readFileSync(path.join(SRC, 'start.js'))).update(fs.readFileSync(path.join(SRC, 'handy.js'))).update(fs.readFileSync(path.join(SRC, 'handy.css'))); for (const f of now) V.update(read(f)); const ver = V.digest('hex').slice(0, 10);
-  const page = fs.readFileSync(path.join(SRC, 'page.js')).toString().replace('__JS__', () => JSON.stringify(JS)).replace('__MODS__', () => mods).replace('__V__', ver);
+  const mb = Math.round(Object.values(entries).reduce((n, e) => n + (zipSize.get((T.lib[e.rel] || T.f['bundled/' + e.rel])[0]) || 0), 0) / 1e6); // so viel lädt eine Suche in allen Texten
+  const page = fs.readFileSync(path.join(SRC, 'page.js')).toString().replace('__MB__', mb).replace('__JS__', () => JSON.stringify(JS)).replace('__MODS__', () => mods).replace('__V__', ver);
   put(`j/core-${ver}.js`, Buffer.from(core)); put(`j/page-${ver}.js`, Buffer.from(page)); put('web.css', Buffer.concat(['web.css', 'handy.css'].map(f => fs.readFileSync(path.join(SRC, f))))); put(`j/handy-${ver}.js`, fs.readFileSync(path.join(SRC, 'handy.js')));
   const out = html.replace(/<meta http-equiv="Content-Security-Policy"[^>]*>/, `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' https: blob:; script-src 'self' blob:; worker-src 'self' blob:; connect-src 'self' https:; object-src 'none'; form-action 'none'"><meta name="robots" content="noindex"><link rel="icon" href="logo.png">`)
     .replace('<script src="theme.js">', `<script src="j/start-${ver}.js"></script>\n  <script src="theme.js">`)
@@ -98,5 +108,5 @@ const json = x => Buffer.from(JSON.stringify(x));
   const packedSize = b => zlib.gzipSync(b).length, GR = {}; for (const m of out.matchAll(/<script src="([^"]+)"/g)) if (!m[1].includes('start-')) GR[m[1]] = packedSize(fs.readFileSync(path.join(OUT, m[1]))) + 2000; GR.kern = packedSize(Buffer.from(core)); GR.verzeichnis = fs.statSync(path.join(OUT, 's', tab[0] + '.gz')).size; GR.bereit = 150000;
   put(`j/start-${ver}.js`, Buffer.from(fs.readFileSync(path.join(SRC, 'start.js')).toString().replace('__GR__', () => JSON.stringify(GR))));
   put('index.html', Buffer.from(out)); put('library.html', Buffer.from(out));
-  console.log(`${files} Dateien, ${(bytes / 1e6).toFixed(1)} MB; ${Object.keys(entries).length} Texte (${extra.size} Kommentare von Sefaria; ${links} Verknüpfungen, ${TH.index.length} Themen; ${drop.size} geschützte ausgelassen), ${dm.items.length} Wörterbücher (${closed} Judaica-Artikel ohne Text), Kern ${(core.length / 1e3).toFixed(0)} kB, Fassung ${ver}`);
+  console.log(`${files} Dateien, ${(bytes / 1e6).toFixed(1)} MB; ${Object.keys(entries).length} Texte (${extra.size} Kommentare von Sefaria; ${links} Verknüpfungen, ${TH.index.length} Themen; ${drop.size} geschützte ausgelassen), ${dm.items.length} Wörterbücher (${closed} Judaica-Artikel ohne Text), ${pics} Bilder ausgelagert, alle Texte ${mb} MB, Kern ${(core.length / 1e3).toFixed(0)} kB, Fassung ${ver}`);
 })().catch(e => { console.error(e); process.exit(1); });

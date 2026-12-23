@@ -17,7 +17,7 @@ window.LibraryCommentary = (() => {
       const items = [];
       const selTxt = (window.getSelection() + '').trim();
       if (h) {
-        const ref = h.dataset.ref.replace(/-.*$/, '');
+        const ref = h.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1');
         items.push({ label: 'Öffnen', fn: () => jumpTo(ref, false) }, { label: 'Im neuen Tab öffnen', fn: () => jumpTo(ref, true) });
         if (!IS_PANE2) items.push({ label: 'Im zweiten Fenster öffnen', fn: () => openInPane2(null, { jump: ref }) });
       }
@@ -36,7 +36,7 @@ window.LibraryCommentary = (() => {
       if (jl) { const t = [...$$('#cmtBody .cmt')].find(x => x.dataset.n === jl.dataset.n); if (t) { t.classList.remove('closed'); cmtClosed.delete(jl.dataset.n); panelScrollTo(t, 'start'); } return; }
       const h = e.target.closest('h4[data-ref]');
       if (!h) return;
-      if (e.target.closest('.go')) return jumpTo(h.dataset.ref.replace(/-.*$/, ''), true);
+      if (e.target.closest('.go')) return jumpTo(h.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1'), true);
       const c = h.closest('.cmt'); if (!c) return; // Klick auf den Namen klappt diesen Kommentar ein/aus
       const closed = c.classList.toggle('closed');
       if (closed) cmtClosed.add(c.dataset.n); else cmtClosed.delete(c.dataset.n);

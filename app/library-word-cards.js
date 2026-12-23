@@ -1993,7 +1993,7 @@ window.LibraryWordCards = (() => {
     host.$('#wcBody').addEventListener('focusin', e => { const b = e.target.closest('.wcBar[data-b]'); if (b) tip(b, true); });
     host.$('#wcBody').addEventListener('focusout', e => { const b = e.target.closest('.wcBar[data-b]'); if (b) tip(b, false); });
   }
-  { const refOf = e => { const a = e.target.closest('.fmRL a[data-ref], .dbody .dsrc[data-sref]'); return a ? [a, (a.dataset.ref || a.dataset.sref).replace(/-.*$/, '')] : [null, '']; };
+  { const refOf = e => { const a = e.target.closest('.fmRL a[data-ref], .dbody .dsrc[data-sref]'); return a ? [a, (a.dataset.ref || a.dataset.sref).replace(/(\d[ab]?)-.*$/, '$1')] : [null, '']; };
     host.$('#formsPanel').addEventListener('mouseover', e => { const [a, ref] = refOf(e); if (!a || !host.hovApi || ref === host.hovApi.current()) return; host.hovApi.start(a, ref, true, false, wcHovPick(a)); });
     host.$('#formsPanel').addEventListener('mouseout', e => { const [a] = refOf(e); if (a && host.hovApi && !a.contains(e.relatedTarget)) host.hovApi.hide(); }); }
   { let z = 1; try { z = +localStorage.getItem('fmZoom') || 1; } catch { /* egal */ }

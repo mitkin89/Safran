@@ -40,7 +40,7 @@ test('geschützte Übersetzungen und Judaica-Artikel mit ungeklärter Schutzfris
   for (const s of TAB.dict['0a08d56b8c91'].a) assert.doesNotMatch(data(s).toString(), /data-ej=\\"u\\"/); for (const f in TAB.f) assert.doesNotMatch(f, /^(tools|tests)\/|manifest\.private|interlin\.private/i);
 });
 test('Dateien: keine über 25 MB, zusammen mit der Tora-Fassung unter 20.000', () => {
-  let n = 0; (function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else { n++; assert.ok(fs.statSync(p).size < 25 * 1024 * 1024, p); } } })(OUT); assert.ok(n < 7500, String(n));
+  let n = 0; (function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else { n++; assert.ok(fs.statSync(p).size < 25 * 1024 * 1024, p); } } })(OUT); assert.ok(n < 7900, String(n)); // Tora-Fassung: rund 11.850;
 });
 test('Handyansicht: eigene Schicht, Beschriftungen in drei Sprachen, bedient nur vorhandene Knöpfe', () => {
   const S = f => fs.readFileSync(path.join(ROOT, 'scripts/web-safran', f), 'utf8'), js = S('handy.js'), css = S('handy.css').replace(/\/\*[\s\S]*?\*\//g, ''), html = fs.readFileSync(path.join(OUT, 'index.html'), 'utf8');
@@ -48,4 +48,11 @@ test('Handyansicht: eigene Schicht, Beschriftungen in drei Sprachen, bedient nur
   const T = vm.runInNewContext('(' + /const TXT = (\{[\s\S]*?\n\});/.exec(js)[1] + ')'); for (const [k, v] of Object.entries(T)) assert.ok(v.length === 3 && v.every(x => x.trim()), k); for (const [, k] of js.matchAll(/(?<!I18N\.)\bt\('(\w+)'\)/g)) assert.ok(T[k], k);
   for (const id of ['prevSec', 'nextSec', 'rSection', 'rTitle', 'jump', 'navBack', 'verSummary', 'verBox', 'ilBtn', 'dispBtn', 'dispClose', 'fsPlus', 'fsMinus', 'olBtn', 'bookSearch', 'mapBtn', 'rResearchBtn', 'expBtn', 'addOwn', 'goGet', 'togglePanel', 'uiLang', 'uiTheme', 'cmtLang', 'cmtTitle', 'sCorpora']) { assert.ok(js.includes('#' + id), id); assert.ok(html.includes(`id="${id}"`), id + ' fehlt in library.html'); }
   for (const r of css.split('}')) { const sel = r.split('{')[0].trim(); if (sel && !sel.startsWith('@')) assert.match(sel, /\.handy|^#hTop, #hNav|hTop:is/, sel); } // die Rechneransicht bleibt unberührt
+});
+
+test('Abbildungen liegen einzeln, Vorschau und Tabs kennen die Bereiche der App', () => {
+  const pics = fs.readdirSync(path.join(OUT, 'b')); assert.ok(pics.length > 500 && pics.every(f => /^[0-9a-f]{16}-\d+x\d+\.(jpg|png)$/.test(f)));
+  const reader = fs.readdirSync(path.join(OUT, 'j')).find(f => /^reader-/.test(f)), w = { window: {} }; w.self = w.window; w.module = undefined; vm.runInNewContext(fs.readFileSync(path.join(OUT, 'j', reader), 'utf8'), w); const R = w.window.R || w.window.Reader || Object.values(w.window).find(x => x && x.cleanHtml);
+  assert.match(R.cleanHtml(`<img src="b/${pics[0]}">`), /loading="lazy"/); assert.equal(R.cleanHtml('<img src="https://example.org/x.jpg">'), ''); assert.equal(R.cleanHtml('<img src="b/../x.jpg" onerror="1">'), '');
+  const js = fs.readFileSync(path.join(ROOT, 'scripts/web-safran/handy.js'), 'utf8'), html = fs.readFileSync(path.join(OUT, 'index.html'), 'utf8'); for (const [, id] of /const PV = '([^']+)'/.exec(js)[1].matchAll(/#(\w+)/g)) assert.ok(html.includes(`id="${id}"`), id);
 });

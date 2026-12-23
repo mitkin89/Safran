@@ -94,9 +94,9 @@ window.LibraryLinkSearch = (() => {
     }
     // Ansicht aus den Treffern bauen: Reihenfolge (nach Quelle / nach Ziel), Filter-Chips (Zielbuch bzw. Kapitel), Karten
     const bookOf = ref => { const m = String(ref).match(/^(.*?)\s+\d[\w:.-]*$/); return m ? m[1] : String(ref); };
-    const chapOf = ref => String(ref).replace(/-.*$/, '').replace(/:[^:\s]*$/, '');
+    const chapOf = ref => String(ref).replace(/(\d[ab]?)-.*$/, '$1').replace(/:[^:\s]*$/, '');
     let tgtLang = 'he', rawRows = [], dictRows = [], fixedBook = '', order = 'src', facet = '', lastHead = '';
-    const tKey = ref => { const m = String(ref).replace(/-.*$/, '').match(/^(.*?)\s+(\d+)([ab]?)(?::(\d+))?(?::(\d+))?/); return m ? [m[1], +m[2], m[3] || '', +(m[4] || 0), +(m[5] || 0)] : [String(ref), 0, '', 0, 0]; };
+    const tKey = ref => { const m = String(ref).replace(/(\d[ab]?)-.*$/, '$1').match(/^(.*?)\s+(\d+)([ab]?)(?::(\d+))?(?::(\d+))?/); return m ? [m[1], +m[2], m[3] || '', +(m[4] || 0), +(m[5] || 0)] : [String(ref), 0, '', 0, 0]; };
     const cmp = (x, y) => { for (let i = 0; i < x.length; i++) { if (x[i] < y[i]) return -1; if (x[i] > y[i]) return 1; } return 0; };
     function facets() {
       const books = new Map(); for (const r of rawRows) { const b = bookOf(r.other); books.set(b, (books.get(b) || 0) + 1); }
@@ -191,13 +191,13 @@ window.LibraryLinkSearch = (() => {
       const mt = e.target.closest('.lkMoreT');
       if (mt) { e.preventDefault(); const g = rowsAll[+mt.dataset.i]; if (!g) return; g.all = true; const h = mt.closest('.lkHead'); const extra = g.to.slice(CAP).map((x, k) => `<a class="lkRef" data-ref="${esc(x.other)}" title="${esc(t('Ziel öffnen') + ': ' + x.other)}">${esc(label(x, g, k + CAP))}</a>`).join(' · '); mt.insertAdjacentHTML('beforebegin', ' · ' + extra); mt.remove(); void h; return; }
       const ob = e.target.closest('.lkOpen');
-      if (ob) { e.preventDefault(); const to = ob.dataset.to.split('|'); Promise.resolve(jumpTo(ob.dataset.ref.replace(/-.*$/, ''), true)).then(() => setTimeout(() => flash(ob.dataset.ref, to), 300)); return; }
+      if (ob) { e.preventDefault(); const to = ob.dataset.to.split('|'); Promise.resolve(jumpTo(ob.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1'), true)).then(() => setTimeout(() => flash(ob.dataset.ref, to), 300)); return; }
       const xa = e.target.closest('a.lkXref'); if (xa) { e.preventDefault(); window.Xref?.show(xa.dataset.xref); return; }
       const a = e.target.closest('a.lkRef, a.lkDict'); if (!a) return;
       e.preventDefault();
       if (a.classList.contains('lkDict')) { openDict(a.dataset.q, a.dataset.did ? { id: a.dataset.did, name: a.dataset.dn || a.title || '' } : null); return; }
       const nt = e.metaKey || e.ctrlKey, to = a.dataset.to ? a.dataset.to.split('|') : null;
-      Promise.resolve(jumpTo(a.dataset.ref.replace(/-.*$/, ''), nt)).then(() => { if (to) setTimeout(() => flash(a.dataset.ref, to), 250); });
+      Promise.resolve(jumpTo(a.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1'), nt)).then(() => { if (to) setTimeout(() => flash(a.dataset.ref, to), 250); });
     });
   }
   return { init };

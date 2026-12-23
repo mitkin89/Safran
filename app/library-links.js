@@ -43,7 +43,7 @@ window.LibraryLinks = (() => {
     if (!host.view || !host.view.group || host.view.sres) return;
     const title = host.view.group.title, isM = /^Mishnah /.test(title);
     const per = new Map(); // Zeile -> Ziele (ohne Doppelte)
-    const add = (v, ref) => { let a = per.get(v); if (!a) per.set(v, (a = [])); const k = ref.replace(/-.*$/, ''); if (!a.some(x => x.replace(/-.*$/, '') === k)) a.push(ref); };
+    const add = (v, ref) => { let a = per.get(v); if (!a) per.set(v, (a = [])); const k = ref.replace(/(\d[ab]?)-.*$/, '$1'); if (!a.some(x => x.replace(/-.*$/, '') === k)) a.push(ref); };
     const labs = host.$$('#rOut .row[data-l]').map(r => verseOf(r.dataset.l)).filter(v => v != null);
     if (MT && MT.has(title)) {
       if (isM) { if (/^\d+$/.test(chap)) for (const v of labs) MT.toTalmud(title, chap, v).forEach(r => add(v, r)); }
@@ -227,7 +227,7 @@ window.LibraryLinks = (() => {
   host.$('#rOut').addEventListener('click', e => {
     const j = e.target.closest('.mtj');
     if (j && j.classList.contains('mtt')) { tfJump(j, host.BG(e)); return; }
-    if (j) host.jumpTo(j.dataset.ref.replace(/-.*$/, ''), host.BG(e));
+    if (j) host.jumpTo(j.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1'), host.BG(e));
   });
   host.$('#lkBtn').onclick = () => { lkVerse = null; renderLinkPanel(); };
   host.$('#lkWhole').onclick = () => {
@@ -416,7 +416,7 @@ window.LibraryLinks = (() => {
     const a = e.target.closest('a[data-ref]');
     if (a) {
       if (a.parentElement.classList.contains('off')) return;
-      await host.jumpTo(a.dataset.ref.replace(/-.*$/, ''), host.BG(e));
+      await host.jumpTo(a.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1'), host.BG(e));
       return;
     }
     const b = e.target.closest('button[data-pv]');
@@ -638,7 +638,7 @@ window.LibraryLinks = (() => {
     host.$('#cmtBody').addEventListener('mouseover', e => {
       const a = e.target.closest('a.aref[data-sref]');
       if (!a) return;
-      const ref = a.dataset.sref.replace(/-.*$/, '');
+      const ref = a.dataset.sref.replace(/(\d[ab]?)-.*$/, '$1');
       if (ref === hovRef) return;
       startHov(a, ref, true, false);
     });
@@ -649,7 +649,7 @@ window.LibraryLinks = (() => {
     host.$('#rOut').addEventListener('mouseover', e => {
       const a = e.target.closest && e.target.closest('a.aref[data-sref]');
       if (!a) return;
-      const ref = a.dataset.sref.replace(/-.*$/, '');
+      const ref = a.dataset.sref.replace(/(\d[ab]?)-.*$/, '$1');
       if (ref === hovRef) return;
       startHov(a, ref, true, true);
     });
@@ -666,7 +666,7 @@ window.LibraryLinks = (() => {
     host.$('#dictOut').addEventListener('mouseover', e => {
       const a = e.target.closest('.dsrc[data-sref]');
       if (!a) return;
-      const ref = a.dataset.sref.replace(/-.*$/, '');
+      const ref = a.dataset.sref.replace(/(\d[ab]?)-.*$/, '$1');
       if (ref === hovRef) return;
       startHov(a, ref, true, true);
     });
