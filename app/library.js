@@ -1071,7 +1071,7 @@
     remember:()=>rememberKinds(),reload:async expected=>{if(view===expected)await loadView();},
   });
   const bavliInterlinearUI = window.BavliInterlinear.create({
-    $,esc,getView:()=>view,chapterOf:s=>apChap(s),portraitOf,load:(...args)=>wordCardsUI.lazyScript(...args),
+    $,esc,getView:()=>view,chapterOf:s=>apChap(s),portraitOf,load:(...args)=>wordCardsUI.lazyScript(...args),remember:()=>rememberKinds(),
     reload:async expected=>{if(view===expected)await loadView();},
   });
   const interlinearUI = window.LibraryInterlinear.create({

@@ -1999,7 +1999,8 @@ body.il .cell[data-k="he"] .ilt[data-i="16"] { color: var(--il16); }
 .gil .gil-block { display:inline-flex; flex-direction:column; align-items:center; vertical-align:top; margin:0 .25em .6em; max-width:100%; }
 .gil .gil-he { display:block; text-align:center; }
 .gil .gil-de { display:block; direction:ltr; unicode-bidi:isolate; font:400 .6em/1.25 var(--ui-font, system-ui, sans-serif); max-width:12em; min-height:1.25em; margin-top:.2em; text-align:center; }
-.gil .gil-goldschmidt, .gil .gil-wuensche { color:var(--il2); }
+.gil .gil-goldschmidt, .gil .gil-wuensche, .gil .gil-kautzsch { color:var(--il2); }
+.cell[data-gt] .gil .gil-de, .cell[data-gt] .gil.txt .gil-de { font-size:.78em; }
 .gil .gil-pinner { color:var(--il7); }
 .gil-piece { cursor:pointer; border-radius:3px; }
 .gil-machine { text-decoration:underline dotted color-mix(in srgb, currentColor 55%, transparent); text-underline-offset:.2em; }
