@@ -1,0 +1,642 @@
+{
+ "mp": [
+  {
+   "stelle": "22:3",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:3",
+   "woerter": [
+    15
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "22:4",
+   "woerter": [
+    3
+   ],
+   "note": "כג",
+   "de": "23-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Was gezählt ist, bleibt offen: Als Infinitiv findet sich „עשו“ nur viermal (Jer 4,18; 7,5; 22,4; Ez 31,11)."
+  },
+  {
+   "stelle": "22:4",
+   "woerter": [
+    22
+   ],
+   "note": "ועבדיו ק",
+   "de": "Zu lesen (Qere): „ועבדיו“.",
+   "belege": []
+  },
+  {
+   "stelle": "22:4",
+   "woerter": [
+    23
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "2Chr 13:17",
+    "2Chr 20:25",
+    "Jer 22:4",
+    "Jer 27:12",
+    "Jer 49:1",
+    "Ezek 30:11"
+   ]
+  },
+  {
+   "stelle": "22:5",
+   "woerter": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 22:16",
+    "Jer 22:5"
+   ],
+   "bemerkung": "„בי נשבעתי“ allein steht viermal; die Masora magna dazu steht auf der vorigen Seite."
+  },
+  {
+   "stelle": "22:6",
+   "woerter": [
+    21
+   ],
+   "note": "נושבו ק",
+   "de": "Zu lesen (Qere): „נושבו“.",
+   "belege": [],
+   "bemerkung": "Die ersten beiden Buchstaben sind ineinander geschrieben; ein Leser las „נשבו“."
+  },
+  {
+   "stelle": "22:7",
+   "woerter": [
+    3
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Zahlzeichen kann auch ו (sechs) sein; dazu passen die sechs Stellen, plene und defektiv zusammen: Gen 19,13; Ri 20,42; Jes 1,4; Jer 6,28; 22,7; 2Chr 27,2."
+  },
+  {
+   "stelle": "22:8",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich 19 Stellen."
+  },
+  {
+   "stelle": "22:9",
+   "woerter": [
+    6,
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:10",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 26:14",
+    "Jer 22:10"
+   ]
+  },
+  {
+   "stelle": "22:10",
+   "woerter": [
+    5
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "22:10",
+   "woerter": [
+    8
+   ],
+   "note": "ה כת וו",
+   "de": "Fünfmal mit ו geschrieben.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Als Infinitiv findet sich „בכו“ nur viermal (Jes 30,19; Jer 22,10; Mi 1,10; Klgl 1,2). Vermutlich ist 2Sam 13,36 mitgezählt."
+  },
+  {
+   "stelle": "22:11",
+   "woerter": [
+    6
+   ],
+   "note": "יא חס",
+   "de": "Elfmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Als Name findet sich „שלם“ in dieser Schreibung neunmal. Die Note ist mit anderer, bräunlicher Tinte geschrieben."
+  },
+  {
+   "stelle": "22:11",
+   "woerter": [
+    11
+   ],
+   "note": "ב מהדו ועד",
+   "de": "Zweimal; die andere Stelle ist „מהדו ועד“ (Est 1,1).",
+   "belege": [
+    "Jer 22:11",
+    "Esth 1:1"
+   ],
+   "bemerkung": "Das letzte Wort ist durch einen Tintenfleck teilweise verdeckt."
+  },
+  {
+   "stelle": "22:12",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: „כי במקום“ steht nur hier, „במקום אשר“ deutlich öfter."
+  },
+  {
+   "stelle": "22:12",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ה מיח",
+   "de": "Fünfmal als besondere Fälle.",
+   "belege": [
+    "Gen 35:12",
+    "Gen 42:34",
+    "Gen 49:15",
+    "Deut 3:12",
+    "Jer 22:12"
+   ],
+   "bemerkung": "מיח steht für מיחדין. Die übrigen Stellen haben „את השמים ואת הארץ“, siehe die Masora magna."
+  },
+  {
+   "stelle": "22:13",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 1:31",
+    "Jer 22:13"
+   ]
+  },
+  {
+   "stelle": "22:14",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:14",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:14",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig mit Qamets.",
+   "belege": [],
+   "bemerkung": "Unter dem ל steht nur das Vokalzeichen Qamets."
+  },
+  {
+   "stelle": "22:16",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 15:14",
+    "Jer 22:16",
+    "Jer 30:13"
+   ],
+   "bemerkung": "Gemeint ist „dan“ im Sinn von „richten“, siehe die Masora magna."
+  },
+  {
+   "stelle": "22:16",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Mit „הלא היא“ in Jos 10,13 finden sich nur zwei Stellen."
+  },
+  {
+   "stelle": "22:17",
+   "woerter": [
+    4
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Judg 16:15",
+    "Jer 22:17",
+    "Prov 22:17",
+    "Prov 23:33",
+    "Eccl 5:1"
+   ]
+  },
+  {
+   "stelle": "22:17",
+   "woerter": [
+    12
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: „לשפוך“ steht plene nur hier."
+  },
+  {
+   "stelle": "22:18",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:18",
+   "woerter": [
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Sam 13:1",
+    "Jer 22:18",
+    "Song 8:8"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Qamets."
+  },
+  {
+   "stelle": "22:18",
+   "woerter": [
+    24
+   ],
+   "note": "ל כת ה",
+   "de": "Einmalig so, mit ה geschrieben.",
+   "belege": [],
+   "bemerkung": "Das ה steht eine Zeile tiefer. „הדה“ in Jes 11,8 ist ein anderes Wort."
+  },
+  {
+   "stelle": "22:20",
+   "woerter": [
+    1
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Num 21:17",
+    "1Sam 25:35",
+    "Isa 21:2",
+    "Isa 40:9",
+    "Jer 22:20",
+    "Jer 46:11"
+   ]
+  },
+  {
+   "stelle": "22:20",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:20",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:21",
+   "woerter": [
+    1
+   ],
+   "note": "ב רא פסוק",
+   "de": "Zweimal am Versanfang.",
+   "belege": [
+    "Jer 22:21",
+    "Eccl 1:16"
+   ],
+   "bemerkung": "Ein Kringel ist nicht zu erkennen."
+  },
+  {
+   "stelle": "22:23",
+   "woerter": [
+    2
+   ],
+   "note": "ישבת ק",
+   "de": "Zu lesen (Qere): „ישבת“.",
+   "belege": []
+  },
+  {
+   "stelle": "22:23",
+   "woerter": [
+    5
+   ],
+   "note": "מקננת ק",
+   "de": "Zu lesen (Qere): „מקננת“.",
+   "belege": []
+  },
+  {
+   "stelle": "22:23",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Kgs 6:9",
+    "Jer 22:23"
+   ]
+  },
+  {
+   "stelle": "22:23",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:23",
+   "woerter": [
+    13
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "22:24",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 22:24",
+    "Jer 22:28",
+    "Jer 37:1"
+   ]
+  },
+  {
+   "stelle": "22:24",
+   "woerter": [
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "22:4",
+   "woerter": [
+    21
+   ],
+   "teile": [
+    [
+     "ועבדו ב חס",
+     [],
+     "Zweimal defektiv."
+    ],
+    [
+     "ויצו שאול את עבדיו",
+     [
+      "1Sam 18:22"
+     ]
+    ],
+    [
+     "כי אם עשות עשו",
+     [
+      "Jer 22:4"
+     ]
+    ]
+   ],
+   "bemerkung": "Gemeint ist die geschriebene Form (Ketiv) ohne י. „עשות עשו“ steht für „עשו תעשו“."
+  },
+  {
+   "stelle": "22:4",
+   "woerter": [
+    23
+   ],
+   "teile": [
+    [
+     "ועמו ו",
+     [],
+     "Sechsmal."
+    ],
+    [
+     "כי עשות עשו עשות",
+     [
+      "Jer 22:4"
+     ]
+    ],
+    [
+     "ואל צדקיה מלך יהודה דברתי",
+     [
+      "Jer 27:12"
+     ]
+    ],
+    [
+     "לבני עמון כה אמר יהוה הבנים",
+     [
+      "Jer 49:1"
+     ]
+    ],
+    [
+     "הוא ועמו אתו עריצי גוים",
+     [
+      "Ezek 30:11"
+     ]
+    ],
+    [
+     "ויכו בהם אביה ועמו",
+     [
+      "2Chr 13:17"
+     ]
+    ],
+    [
+     "ויבא יהושפט ועמו",
+     [
+      "2Chr 20:25"
+     ]
+    ]
+   ],
+   "bemerkung": "Das erste Stichwort ist verschrieben; im Bibeltext steht „כי אם עשו תעשו“."
+  },
+  {
+   "stelle": "22:12",
+   "woerter": [
+    8,
+    9
+   ],
+   "teile": [
+    [
+     "ואת הארץ ה מיחדי",
+     [],
+     "Fünfmal als besondere Fälle."
+    ],
+    [
+     "אשר נתתי לאברהם",
+     [
+      "Gen 35:12"
+     ]
+    ],
+    [
+     "וירא מנחה כי טוב",
+     [
+      "Gen 49:15"
+     ]
+    ],
+    [
+     "ואת הארץ תסחרו",
+     [
+      "Gen 42:34"
+     ]
+    ],
+    [
+     "הזאת ירשנו",
+     [
+      "Deut 3:12"
+     ]
+    ],
+    [
+     "לא יראה עוד",
+     [
+      "Jer 22:12"
+     ]
+    ],
+    [
+     "וכל את השמים ואת הארץ דכותהון",
+     [],
+     "Und alle Stellen mit „את השמים ואת הארץ“ ebenso."
+    ]
+   ]
+  },
+  {
+   "stelle": "22:16",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "דן ג בלשון דינות",
+     [],
+     "Dreimal in der Bedeutung „richten“."
+    ],
+    [
+     "וגם את הגוי אשר",
+     [
+      "Gen 15:14"
+     ]
+    ],
+    [
+     "דן דין עני ואביון",
+     [
+      "Jer 22:16"
+     ]
+    ],
+    [
+     "אין דן דינך למזור",
+     [
+      "Jer 30:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "22:18",
+   "woerter": [
+    17
+   ],
+   "teile": [
+    [
+     "אחות ג ומל",
+     [],
+     "Dreimal, und plene."
+    ],
+    [
+     "ולאבשלום",
+     [
+      "2Sam 13:1"
+     ]
+    ],
+    [
+     "אל יהויקים",
+     [
+      "Jer 22:18"
+     ]
+    ],
+    [
+     "לנו קטנה",
+     [
+      "Song 8:8"
+     ]
+    ],
+    [
+     "וחד ולאחות אשר",
+     [
+      "Ezek 44:25"
+     ],
+     "Und einmal „ולאחות“."
+    ]
+   ]
+  }
+ ]
+}

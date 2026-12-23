@@ -9,4 +9,4 @@ Die Noten sind von KI-Agenten von den Fotos des Leningradensis abgeschrieben (Vo
 - `node bauen.js` schreibt `app/masora-own.js`
 - `layout.py`, `crop2.py` (Ausschnitte), `suche.py` (Zählung), `vergleich2.py`, `pruefen.py`: Hilfsskripte mit festen Pfaden auf den Arbeitsordner
 
-Erfasst ist ganz Jesaja (Blatt 220 verso bis 245 verso). Auf dem ersten und letzten Blatt fehlen die Noten zu Könige und Jeremia. Akzentzahlen sind nicht nachgezählt. Fotos sind nicht enthalten.
+Erfasst sind Jesaja und Jeremia (Blatt 220 verso bis 276 verso). Auf dem ersten und letzten Blatt fehlen die Noten zu Könige und Ezechiel; Blatt 245 verso ist zweigeteilt (`F245B` Jesaja, `F245B-Jer` Jeremia). Akzentzahlen sind nur bei Jeremia nachgezählt. Fotos sind nicht enthalten, nur Links (Sefaria).

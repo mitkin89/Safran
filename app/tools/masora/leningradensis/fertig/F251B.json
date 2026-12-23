@@ -1,0 +1,686 @@
+{
+ "mp": [
+  {
+   "stelle": "10:10",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "bemerkung": "Mitgezählt ist ואדני יהוה, das ebenso gelesen wird: Jes 50,7; Jer 10,10; Am 9,5; Sach 9,14."
+  },
+  {
+   "stelle": "10:11",
+   "woerter": [
+    2
+   ],
+   "note": "ל ומל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "10:11",
+   "woerter": [
+    3
+   ],
+   "note": "ל ומל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "10:12",
+   "woerter": [
+    1
+   ],
+   "note": "ה רא פסוק",
+   "de": "Fünfmal am Versanfang.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: עֹשֵׂה mit Tsere steht viermal am Versanfang (Jer 10,12; 51,15; Am 5,8; Ps 103,6), עֹשֶׂה achtmal. Der Zahlbuchstabe kann auch ח sein."
+  },
+  {
+   "stelle": "10:13",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 2:30",
+    "Jer 10:13",
+    "Jer 51:16"
+   ]
+  },
+  {
+   "stelle": "10:13",
+   "woerter": [
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Kgs 16:17",
+    "1Kgs 18:42",
+    "Jer 10:13"
+   ]
+  },
+  {
+   "stelle": "10:13",
+   "woerter": [
+    7
+   ],
+   "note": "ד חס בנב ובכת",
+   "de": "Viermal defektiv in den Propheten und Schriften.",
+   "belege": [
+    "Josh 22:14",
+    "Jer 10:13",
+    "Jer 51:16",
+    "Ps 135:7"
+   ]
+  },
+  {
+   "stelle": "10:13",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "הארץ ק",
+   "de": "Zu lesen (Qere): „הארץ“.",
+   "belege": []
+  },
+  {
+   "stelle": "10:15",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 10:15",
+    "Jer 51:18"
+   ]
+  },
+  {
+   "stelle": "10:16",
+   "woerter": [
+    1
+   ],
+   "note": "ט ראש פסוק בסיפ",
+   "de": "Neunmal am Versanfang in diesem Buch.",
+   "belege": [
+    "Jer 10:16",
+    "Jer 15:17",
+    "Jer 16:2",
+    "Jer 23:20",
+    "Jer 23:21",
+    "Jer 30:24",
+    "Jer 31:32",
+    "Jer 44:10",
+    "Jer 51:19"
+   ]
+  },
+  {
+   "stelle": "10:16",
+   "woerter": [
+    9
+   ],
+   "note": "לג",
+   "de": "33-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "10:17",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "יושבת ק",
+   "de": "Zu lesen (Qere): „יושבת“.",
+   "belege": []
+  },
+  {
+   "stelle": "10:18",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Judg 20:16",
+    "Jer 10:18"
+   ]
+  },
+  {
+   "stelle": "10:18",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 10:18",
+    "Zeph 1:17"
+   ]
+  },
+  {
+   "stelle": "10:19",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:20",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:20",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 6:29",
+    "Jer 10:20"
+   ]
+  },
+  {
+   "stelle": "10:20",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:20",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 4:20",
+    "Jer 10:20"
+   ]
+  },
+  {
+   "stelle": "10:21",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Isa 9:12",
+    "Isa 31:1",
+    "Jer 10:21",
+    "Jer 50:4",
+    "Hos 5:4",
+    "Jonah 1:9"
+   ]
+  },
+  {
+   "stelle": "10:21",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:23",
+   "woerter": [
+    5
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 4:11",
+    "Jer 10:23",
+    "Zeph 1:17",
+    "Prov 27:19",
+    "Job 28:28"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Qamets unter dem ל, ohne das Buch Kohelet."
+  },
+  {
+   "stelle": "10:23",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 10:23",
+    "Ezek 7:14"
+   ]
+  },
+  {
+   "stelle": "10:24",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:25",
+   "woerter": [
+    18
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Lev 24:9",
+    "Lev 26:16",
+    "Jer 10:25"
+   ]
+  },
+  {
+   "stelle": "10:25",
+   "woerter": [
+    22
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 10:25",
+    "Ps 79:7"
+   ]
+  },
+  {
+   "stelle": "11:2",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 11:2",
+    "Jer 18:11",
+    "Jer 36:31"
+   ]
+  },
+  {
+   "stelle": "11:3",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ג בטע בסיפ",
+   "de": "Dreimal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Jer 11:3",
+    "Jer 26:4",
+    "Jer 38:26"
+   ]
+  },
+  {
+   "stelle": "11:5",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:6",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ד בנ בסיפ",
+   "de": "Viermal [ mit dieser Betonung? ] in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "status": "partial",
+   "bemerkung": "Das zweite Wort ist blass; ein Leser las בט („mit diesem Akzent“). Mit denselben Akzenten steht die Wendung in Jeremia am Versanfang viermal: 1,7; 3,11; 11,6; 15,1."
+  },
+  {
+   "stelle": "11:7",
+   "woerter": [
+    6
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Plene steht das Wort nur hier; defektiv steht es noch 1 Sam 8,8 und 2 Sam 7,6."
+  },
+  {
+   "stelle": "11:8",
+   "woerter": [
+    9
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Jer 11:8",
+    "Ps 81:13"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "10:2",
+   "woerter": [
+    16
+   ],
+   "teile": [
+    [
+     "מהבמה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "כי יחתו הגוים",
+     [
+      "Jer 10:2"
+     ]
+    ],
+    [
+     "בני הזהר עשות",
+     [
+      "Eccl 12:12"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite. מהבמה ist verschrieben für מהמה; auch הגוים und בני הזהר sind undeutlich geschrieben."
+  },
+  {
+   "stelle": "10:10",
+   "woerter": [
+    1,
+    2
+   ],
+   "teile": [
+    [
+     "ויהוה אלהים ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "אמת",
+     [
+      "Jer 10:10"
+     ]
+    ],
+    [
+     "ואדני יעזר לי מי הוא",
+     [
+      "Isa 50:7"
+     ]
+    ],
+    [
+     "והנוגע בארץ",
+     [
+      "Amos 9:5"
+     ]
+    ],
+    [
+     "בשופר יתקע והלך",
+     [
+      "Zech 9:14"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Der Anfang ist stark abgerieben; ואדני und והנוגע sind nur in Spuren zu erkennen. Mitgezählt ist ואדני יהוה, das ebenso gelesen wird; die Worte מי הוא stammen aus Jes 50,9."
+  },
+  {
+   "stelle": "10:10",
+   "woerter": [
+    4,
+    5
+   ],
+   "teile": [
+    [
+     "הוא אלהים ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "מקצפו תרעש",
+     [
+      "Jer 10:10"
+     ]
+    ],
+    [
+     "ונשמע וימס",
+     [
+      "Josh 2:11"
+     ]
+    ],
+    [
+     "דעו כי יהוה",
+     [
+      "Ps 100:3"
+     ]
+    ],
+    [
+     "ויאמר יהוה",
+     [
+      "2Chr 20:6"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Stark abgerieben; die Stichworte sind nach Spuren gelesen, die vier Stellen gehen aber auf."
+  },
+  {
+   "stelle": "10:18",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "קולע ב חד מל וחד חס",
+     [],
+     "Zweimal, einmal plene und einmal defektiv."
+    ],
+    [
+     "כל זה קולע באבן",
+     [
+      "Judg 20:16"
+     ]
+    ],
+    [
+     "הנני קולע את ישבי",
+     [
+      "Jer 10:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "10:23",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "לאדם ה קמצין",
+     [],
+     "Fünfmal mit Qamets."
+    ],
+    [
+     "מי שם פה לאדם",
+     [
+      "Exod 4:11"
+     ]
+    ],
+    [
+     "ידעתי יהוה כי לא",
+     [
+      "Jer 10:23"
+     ]
+    ],
+    [
+     "והצרותי לאדם",
+     [
+      "Zeph 1:17"
+     ]
+    ],
+    [
+     "ויאמר לאדם הן",
+     [
+      "Job 28:28"
+     ]
+    ],
+    [
+     "כמים",
+     [
+      "Prov 27:19"
+     ]
+    ],
+    [
+     "וכל קהלת דכותהון ב מ ב",
+     [],
+     "Und ganz Kohelet ebenso, außer zwei:"
+    ],
+    [
+     "שטוב",
+     [
+      "Eccl 2:26"
+     ]
+    ],
+    [
+     "שלא",
+     [
+      "Eccl 2:21"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "10:25",
+   "woerter": [
+    8,
+    9
+   ],
+   "teile": [
+    [
+     "ירמיה ועל משפחות",
+     [
+      "Jer 10:25"
+     ],
+     "In Jeremia steht ועל משפחות,"
+    ],
+    [
+     "תהלים ועל ממלכות",
+     [
+      "Ps 79:6"
+     ],
+     "in den Psalmen ועל ממלכות,"
+    ],
+    [
+     "וסימנהון כי הנני קורא לכל משפחות ממלכות",
+     [
+      "Jer 1:15"
+     ],
+     "und ihr Merksatz ist:"
+    ]
+   ],
+   "bemerkung": "Der Merksatz nennt beide Wörter in der Reihenfolge der Bücher: erst Jeremia (משפחות), dann die Psalmen (ממלכות)."
+  },
+  {
+   "stelle": "11:8",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "בשרירות ב מל",
+     [],
+     "Zweimal plene."
+    ],
+    [
+     "ולא שמעו ולא דקרא את",
+     [
+      "Jer 11:8"
+     ]
+    ],
+    [
+     "ואשלחהו",
+     [
+      "Ps 81:13"
+     ]
+    ],
+    [
+     "ושאר שרירות […] כת",
+     [],
+     "Und die übrigen (Stellen mit) שרירות sind [ … ] geschrieben.",
+     "partial"
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Der Anfang ist abgerieben. Vor dem letzten Wort steht vermutlich בשררות, also die Schreibung ohne י. דקרא את verweist wohl auf קרא את in Jer 11,6, zum Unterschied von Jer 7,24."
+  },
+  {
+   "stelle": "11:8",
+   "woerter": [
+    22,
+    23
+   ],
+   "teile": [
+    [
+     "ולא עשו ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "חסד",
+     [
+      "Judg 8:35"
+     ]
+    ],
+    [
+     "על אשר לא שמעו",
+     [
+      "2Kgs 18:12"
+     ]
+    ],
+    [
+     "ולא שמעו",
+     [
+      "Jer 11:8"
+     ]
+    ],
+    [
+     "ויהי לימים מימים",
+     [
+      "2Chr 21:19"
+     ]
+    ],
+    [
+     "[…]",
+     [
+      "Exod 1:17"
+     ],
+     "[ … ]",
+     "partial"
+    ]
+   ],
+   "bemerkung": "Das Wort steht auf der nächsten Seite. Das letzte Stichwort ist verwischt; die Stelle Ex 1,17 ist aus der Zahl erschlossen."
+  }
+ ]
+}

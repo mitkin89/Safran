@@ -1,0 +1,725 @@
+{
+ "mp": [
+  {
+   "stelle": "33:26",
+   "woerter": [
+    3
+   ],
+   "note": "ה מל",
+   "de": "Fünfmal plene.",
+   "belege": [
+    "Lev 26:42",
+    "Jer 30:18",
+    "Jer 33:26",
+    "Jer 46:27",
+    "Jer 51:19"
+   ]
+  },
+  {
+   "stelle": "33:26",
+   "woerter": [
+    13
+   ],
+   "note": "ד ביסי",
+   "de": "Viermal, [ mit Sin ].",
+   "belege": [
+    "Jer 33:26",
+    "Amos 7:9",
+    "Amos 7:16",
+    "Ps 105:9"
+   ],
+   "status": "partial",
+   "unsicher": true,
+   "bemerkung": "Das zweite Wort ist schwer zu lesen (ביסי oder בישי); vermutlich ist die Schreibung mit Sin statt Zade gemeint. Zahl und Bezug sind sicher."
+  },
+  {
+   "stelle": "33:26",
+   "woerter": [
+    16
+   ],
+   "note": "אשיב ק",
+   "de": "Zu lesen (Qere): „אָשִׁיב“.",
+   "belege": []
+  },
+  {
+   "stelle": "33:26",
+   "woerter": [
+    20
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 12:15",
+    "Jer 33:26",
+    "Zech 10:6"
+   ],
+   "bemerkung": "Sach 10,6 ohne Waw."
+  },
+  {
+   "stelle": "34:1",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "In dieser Schreibung mit Waw nur hier. Vermutlich ist ונבוכדנצר in Dan 3,2 mitgezählt."
+  },
+  {
+   "stelle": "34:1",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "In Jos 13,21 stehen dieselben Buchstaben in der Einzahl."
+  },
+  {
+   "stelle": "34:1",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:3",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Gezählt ist der Infinitiv תָּפֹשׂ."
+  },
+  {
+   "stelle": "34:3",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 34:3",
+    "Jer 38:23"
+   ]
+  },
+  {
+   "stelle": "34:3",
+   "woerter": [
+    10
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Deut 28:32",
+    "2Sam 22:28",
+    "Jer 20:4",
+    "Jer 34:3",
+    "Jer 39:12",
+    "Prov 23:26",
+    "Neh 1:6"
+   ]
+  },
+  {
+   "stelle": "34:3",
+   "woerter": [
+    16
+   ],
+   "note": "כב",
+   "de": "22-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "34:3",
+   "woerter": [
+    20
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 20:6",
+    "Jer 32:5",
+    "Jer 34:3",
+    "Ps 87:4"
+   ]
+  },
+  {
+   "stelle": "34:5",
+   "woerter": [
+    4
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Gen 31:3",
+    "Jer 34:5",
+    "Prov 22:28"
+   ]
+  },
+  {
+   "stelle": "34:6",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:7",
+   "woerter": [
+    5,
+    6,
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 34:1",
+    "Jer 34:7",
+    "Jer 44:2"
+   ],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht zwischen על und ירושלם. Vermutlich ist על ירושלם ועל gezählt; נלחמים על ירושלם steht nur zweimal."
+  },
+  {
+   "stelle": "34:7",
+   "woerter": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "note": "ב פסוק על ועל אל ואל",
+   "de": "Zwei Verse mit der Folge על … ועל … אל … ואל.",
+   "belege": [],
+   "bemerkung": "Der andere Vers ist Jer 33,4."
+  },
+  {
+   "stelle": "34:9",
+   "woerter": [
+    10
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 58:6",
+    "Jer 34:9",
+    "Jer 34:10",
+    "Jer 34:11",
+    "Jer 34:16"
+   ]
+  },
+  {
+   "stelle": "34:9",
+   "woerter": [
+    15
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 34:9",
+    "Mic 7:2",
+    "Job 41:9",
+    "2Chr 31:12"
+   ]
+  },
+  {
+   "stelle": "34:10",
+   "woerter": [
+    8
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "1Kgs 20:34",
+    "2Kgs 23:3",
+    "Jer 34:10",
+    "2Chr 15:12",
+    "2Chr 23:1"
+   ]
+  },
+  {
+   "stelle": "34:10",
+   "woerter": [
+    22
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Pausalform."
+  },
+  {
+   "stelle": "34:11",
+   "woerter": [
+    1
+   ],
+   "note": "ל מל בנביא",
+   "de": "Einmalig plene in den Prophetenbüchern.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Plene steht das Wort auch Sach 1,6 und viermal in Richter und Könige."
+  },
+  {
+   "stelle": "34:11",
+   "woerter": [
+    4
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Num 13:26",
+    "Deut 1:25",
+    "Josh 22:32",
+    "1Sam 5:3",
+    "2Sam 3:26",
+    "1Kgs 12:16",
+    "2Kgs 22:20",
+    "Jer 34:11",
+    "2Chr 10:16",
+    "2Chr 34:28"
+   ],
+   "bemerkung": "Gezählt ist der Hifil, plene und defektiv."
+  },
+  {
+   "stelle": "34:11",
+   "woerter": [
+    12
+   ],
+   "note": "ויכבשום ק",
+   "de": "Zu lesen (Qere): „וַיִּכְבְּשׁוּם“.",
+   "belege": []
+  },
+  {
+   "stelle": "34:14",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ב רא פסוק",
+   "de": "Zweimal am Versanfang.",
+   "belege": [
+    "Deut 15:1",
+    "Jer 34:14"
+   ]
+  },
+  {
+   "stelle": "34:14",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 15:12",
+    "Jer 34:14"
+   ],
+   "bemerkung": "Gezählt ist das Verb."
+  },
+  {
+   "stelle": "34:14",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:14",
+   "woerter": [
+    25
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Lev 8:24",
+    "Jer 6:10",
+    "Jer 7:24",
+    "Jer 7:26",
+    "Jer 11:8",
+    "Jer 17:23",
+    "Jer 34:14",
+    "Jer 44:5",
+    "Job 36:10",
+    "Job 36:15"
+   ]
+  },
+  {
+   "stelle": "34:15",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Kgs 15:5",
+    "Jer 34:15"
+   ]
+  },
+  {
+   "stelle": "34:16",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:16",
+   "woerter": [
+    14
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 58:6",
+    "Jer 34:9",
+    "Jer 34:10",
+    "Jer 34:11",
+    "Jer 34:16"
+   ]
+  },
+  {
+   "stelle": "34:16",
+   "woerter": [
+    17
+   ],
+   "note": "יו חס בסיפ",
+   "de": "16-mal defektiv in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der zweite Buchstabe kann auch ז sein (17). Im Bibeltext steht אֹתָם in diesem Buch 17-mal defektiv."
+  },
+  {
+   "stelle": "34:17",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 3:13",
+    "Jer 25:8",
+    "Jer 34:17"
+   ],
+   "bemerkung": "Ein weiterer Kringel steht schon zwischen אתם und לא."
+  },
+  {
+   "stelle": "34:17",
+   "woerter": [
+    29
+   ],
+   "note": "לזעוה ק",
+   "de": "Zu lesen (Qere): „לְזַעֲוָה“.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "33:26",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "יעקוב ה מל",
+     [],
+     "Fünfmal plene."
+    ],
+    [
+     "וזכרתי את בריתי יעקוב",
+     [
+      "Lev 26:42"
+     ]
+    ],
+    [
+     "הנני שב",
+     [
+      "Jer 30:18"
+     ]
+    ],
+    [
+     "גם זרע יעקוב",
+     [
+      "Jer 33:26"
+     ]
+    ],
+    [
+     "ושב יעקוב תינו",
+     [
+      "Jer 46:27"
+     ],
+     "(das zweite Vorkommen)"
+    ],
+    [
+     "לא כאלה חלק",
+     [
+      "Jer 51:19"
+     ]
+    ]
+   ],
+   "bemerkung": "Der gleiche Vers steht schon Jer 30,10; dort ist יעקב defektiv geschrieben."
+  },
+  {
+   "stelle": "33:26",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "ישחק ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "תטיף",
+     [
+      "Amos 7:16"
+     ]
+    ],
+    [
+     "במות",
+     [
+      "Amos 7:9"
+     ]
+    ],
+    [
+     "גם זרע",
+     [
+      "Jer 33:26"
+     ]
+    ],
+    [
+     "ושבועת דתלים",
+     [
+      "Ps 105:9"
+     ],
+     "(das in den Psalmen)"
+    ]
+   ]
+  },
+  {
+   "stelle": "34:9",
+   "woerter": [
+    15
+   ],
+   "teile": [
+    [
+     "אחיהו ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ביהודה",
+     [
+      "Jer 34:9"
+     ]
+    ],
+    [
+     "יצודו",
+     [
+      "Mic 7:2"
+     ]
+    ],
+    [
+     "ושמעו",
+     [
+      "2Chr 31:12"
+     ]
+    ],
+    [
+     "ידבקו",
+     [
+      "Job 41:9"
+     ]
+    ]
+   ],
+   "bemerkung": "Die letzten beiden Stichworte sind undeutlich geschrieben; ein Leser las „הבקו“ statt „ידבקו“. ושמעו steht für ושמעי."
+  },
+  {
+   "stelle": "34:10",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "בברית ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "אשלחך",
+     [
+      "1Kgs 20:34"
+     ]
+    ],
+    [
+     "וישמעו כל השרים",
+     [
+      "Jer 34:10"
+     ]
+    ],
+    [
+     "ויעמד",
+     [
+      "2Kgs 23:3"
+     ]
+    ],
+    [
+     "ויבאו",
+     [
+      "2Chr 15:12"
+     ]
+    ],
+    [
+     "ובשנה השביעית דדברי ימים",
+     [
+      "2Chr 23:1"
+     ],
+     "(das in der Chronik)"
+    ]
+   ]
+  },
+  {
+   "stelle": "34:10",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "בברית ה וסימנהון",
+     [],
+     "Fünfmal. Ihre Merkworte:"
+    ],
+    [
+     "ואני בברית אשלחך",
+     [
+      "1Kgs 20:34"
+     ]
+    ],
+    [
+     "וישמעו כל השרים",
+     [
+      "Jer 34:10"
+     ]
+    ],
+    [
+     "ויבאו בברית",
+     [
+      "2Chr 15:12"
+     ]
+    ],
+    [
+     "ובשנה השביעית דדברי אימים",
+     [
+      "2Chr 23:1"
+     ],
+     "(das in der Chronik)"
+    ],
+    [
+     "ויעמד כל העם",
+     [
+      "2Kgs 23:3"
+     ]
+    ],
+    [
+     "ותלתה בברית",
+     [],
+     "Und dreimal בִּבְרִית (ohne Artikel):"
+    ],
+    [
+     "לעברך בברית",
+     [
+      "Deut 29:11"
+     ]
+    ],
+    [
+     "כי בברית יהוה",
+     [
+      "1Sam 20:8"
+     ]
+    ],
+    [
+     "ואשבע לך ואבוא בברית",
+     [
+      "Ezek 16:8"
+     ]
+    ]
+   ],
+   "bemerkung": "ותלתה ist undeutlich geschrieben."
+  },
+  {
+   "stelle": "34:14",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "teile": [
+    [
+     "מקץ שבע שנים ב ראשי פסוקין",
+     [],
+     "Zweimal am Versanfang."
+    ],
+    [
+     "שנים תעשה שמטה",
+     [
+      "Deut 15:1"
+     ]
+    ],
+    [
+     "מקץ שבע שנים תשלחו",
+     [
+      "Jer 34:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "34:14",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "ועבדך ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "כי ימכר לך אחיך",
+     [
+      "Deut 15:12"
+     ]
+    ],
+    [
+     "מקץ שבע שנים דירמיה",
+     [
+      "Jer 34:14"
+     ],
+     "(das in Jeremia)"
+    ]
+   ]
+  }
+ ]
+}

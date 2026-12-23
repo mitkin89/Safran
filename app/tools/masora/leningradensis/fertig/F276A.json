@@ -1,0 +1,545 @@
+{
+ "mp": [
+  {
+   "stelle": "52:7",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Num 16:31",
+    "1Kgs 1:40",
+    "2Kgs 25:4",
+    "Jer 52:7"
+   ]
+  },
+  {
+   "stelle": "52:7",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Judg 17:8",
+    "Jer 33:5",
+    "Jer 52:7"
+   ]
+  },
+  {
+   "stelle": "52:7",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: על גן steht zweimal (2 Kön 25,4; Jer 52,7). Vermutlich ist גן המלך gezählt, das mit Jer 39,4 dreimal steht."
+  },
+  {
+   "stelle": "52:8",
+   "woerter": [
+    9
+   ],
+   "note": "ל חס בנב",
+   "de": "Einmalig defektiv in den Prophetenbüchern.",
+   "belege": []
+  },
+  {
+   "stelle": "52:10",
+   "woerter": [
+    7
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Num 19:5",
+    "2Sam 13:8",
+    "2Kgs 25:7",
+    "Jer 39:6",
+    "Jer 52:10"
+   ]
+  },
+  {
+   "stelle": "52:10",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "52:11",
+   "woerter": [
+    12
+   ],
+   "note": "בית ק",
+   "de": "Zu lesen (Qere): „בית“.",
+   "belege": []
+  },
+  {
+   "stelle": "52:11",
+   "woerter": [
+    14
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Mehrzahl ohne ו, mit und ohne Artikel: 2 Chr 23,18; Jer 52,11."
+  },
+  {
+   "stelle": "52:13",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "52:14",
+   "woerter": [
+    3
+   ],
+   "note": "ז כת כן",
+   "de": "Siebenmal so geschrieben.",
+   "belege": [
+    "Jer 1:18",
+    "Jer 39:8",
+    "Jer 51:58",
+    "Jer 52:14",
+    "Ezek 26:4",
+    "Song 5:7",
+    "Neh 4:1"
+   ],
+   "bemerkung": "Gezählt ist die Schreibung ohne erstes Waw in der Bedeutung „Mauern“, auch mit Vorsilbe, aber ohne Endung."
+  },
+  {
+   "stelle": "52:15",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 52:15",
+    "Jer 52:16"
+   ]
+  },
+  {
+   "stelle": "52:16",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 52:15",
+    "Jer 52:16"
+   ]
+  },
+  {
+   "stelle": "52:16",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 25:12",
+    "Jer 52:16"
+   ]
+  },
+  {
+   "stelle": "52:17",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "לט",
+   "de": "39-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "52:17",
+   "woerter": [
+    21
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "bemerkung": "Die Form בבלה steht 28-mal; mitgezählt ist wohl מבבלה (Jer 27,16)."
+  },
+  {
+   "stelle": "52:18",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Josh 6:24",
+    "2Kgs 25:14",
+    "1Chr 18:8",
+    "Jer 52:18"
+   ]
+  },
+  {
+   "stelle": "52:19",
+   "woerter": [
+    14
+   ],
+   "note": "ל מל",
+   "de": "Einmalig plene.",
+   "belege": []
+  },
+  {
+   "stelle": "52:20",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Chr 4:15",
+    "Jer 52:20"
+   ]
+  },
+  {
+   "stelle": "52:20",
+   "woerter": [
+    21
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "52:20",
+   "woerter": [
+    22,
+    23,
+    24
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "bemerkung": "Stellen nach der Masora magna: 1 Kön 7,45 (nach der Leseform); 2 Kön 25,16; 2 Chr 4,18; Jer 52,20. Nicht gezählt sind Ex 25,39 und 2 Kön 4,4, wo es nicht um die Geräte des Tempels geht."
+  },
+  {
+   "stelle": "52:21",
+   "woerter": [
+    5
+   ],
+   "note": "קומת ק",
+   "de": "Zu lesen (Qere): „קומת“.",
+   "belege": []
+  },
+  {
+   "stelle": "52:21",
+   "woerter": [
+    7
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [],
+   "bemerkung": "Gezählt ist das Wort „Säule“ ohne ו: Num 14,14 (mit Vorsilbe) und Jer 52,21."
+  },
+  {
+   "stelle": "52:21",
+   "woerter": [
+    14
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Kgs 7:26",
+    "2Chr 4:5",
+    "Jer 52:21"
+   ]
+  },
+  {
+   "stelle": "52:22",
+   "woerter": [
+    12
+   ],
+   "note": "ל מל",
+   "de": "Einmalig plene.",
+   "belege": []
+  },
+  {
+   "stelle": "52:23",
+   "woerter": [
+    2
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [
+    "1Kgs 7:18",
+    "1Kgs 7:42",
+    "Jer 52:23"
+   ],
+   "bemerkung": "Gezählt sind offenbar nur die Prophetenbücher; dieselbe Schreibung steht auch in Ex 39,25, Num 13,23 und Hld 6,11. Ein Leser las ב (zwei)."
+  },
+  {
+   "stelle": "52:25",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Sam 18:5",
+    "2Kgs 25:19",
+    "Jer 11:21",
+    "Jer 52:25"
+   ]
+  },
+  {
+   "stelle": "52:25",
+   "woerter": [
+    20,
+    21
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "52:7",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "הארץ ist zweimal geschrieben, gemeint ist nur eine Stelle.",
+   "teile": [
+    [
+     "ותבקע ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "האדמה",
+     [
+      "Num 16:31"
+     ]
+    ],
+    [
+     "הארץ הארץ",
+     [
+      "1Kgs 1:40"
+     ]
+    ],
+    [
+     "העיר העיר",
+     [
+      "2Kgs 25:4",
+      "Jer 52:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "52:7",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "מהעיר ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "וילך האיש",
+     [
+      "Judg 17:8"
+     ]
+    ],
+    [
+     "באים",
+     [
+      "Jer 33:5"
+     ]
+    ],
+    [
+     "ותבקע דירמיה",
+     [
+      "Jer 52:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "52:16",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "Aramäischer Merksatz für Einzahl und Mehrzahl. Das erste מסכינותה ist nachgezogen.",
+   "teile": [
+    [
+     "מלכים מדלת",
+     [
+      "2Kgs 25:12"
+     ],
+     "Könige: מדלת (Einzahl)."
+    ],
+    [
+     "ירמיהו ומדלות",
+     [
+      "Jer 52:15",
+      "Jer 52:16"
+     ],
+     "Jeremia: ומדלות (Mehrzahl)."
+    ],
+    [
+     "וסימנה מלכיא מסכינותה יחידיה ירמיה מסכינותה סגיאה",
+     [],
+     "Und das Merkwort: Die Könige – ihre Armut ist einzeln; Jeremia – seine Armut ist viel."
+    ]
+   ]
+  },
+  {
+   "stelle": "52:18",
+   "woerter": [
+    13,
+    14
+   ],
+   "teile": [
+    [
+     "כלי הנחשת ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "והעיר שרפו באש",
+     [
+      "Josh 6:24"
+     ]
+    ],
+    [
+     "ואת הסירות וחבירו",
+     [
+      "2Kgs 25:14",
+      "Jer 52:18"
+     ],
+     "„Und die Töpfe“ und die Parallelstelle."
+    ],
+    [
+     "ומטבחת ומכון ערי",
+     [
+      "1Chr 18:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "52:20",
+   "woerter": [
+    3,
+    4
+   ],
+   "bemerkung": "Im Bibeltext der Chronik steht את הים אחד.",
+   "teile": [
+    [
+     "הים אחד ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "העמדים שנים",
+     [
+      "Jer 52:20"
+     ]
+    ],
+    [
+     "את הים האחד דדברי ימים",
+     [
+      "2Chr 4:15"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "52:20",
+   "woerter": [
+    22,
+    23,
+    24
+   ],
+   "bemerkung": "In 1 Kön 7,45 ist האלה die Leseform (Qere).",
+   "teile": [
+    [
+     "כל הכלים האלה ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ואת הסירות ואת דמלכים דריש פסוק",
+     [
+      "1Kgs 7:45"
+     ],
+     "„Und die Töpfe und die …“ in Könige, am Versanfang."
+    ],
+    [
+     "לנחשת",
+     [
+      "2Kgs 25:16"
+     ]
+    ],
+    [
+     "לנחשתם",
+     [
+      "Jer 52:20"
+     ]
+    ],
+    [
+     "לא נחקר דדברי הימים",
+     [
+      "2Chr 4:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "52:21",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "ועביו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ועביו טפח ושפתו",
+     [
+      "1Kgs 7:26"
+     ]
+    ],
+    [
+     "ועביו ארבע אצבעות",
+     [
+      "Jer 52:21"
+     ]
+    ],
+    [
+     "מחזיק בתים",
+     [
+      "2Chr 4:5"
+     ]
+    ]
+   ]
+  }
+ ]
+}

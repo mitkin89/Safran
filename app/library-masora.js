@@ -120,7 +120,7 @@ window.LibraryMasora = (() => {
         body.innerHTML='<p id="masoraWordStatus" role="status"></p>'+(translationError?'<p class="muted">'+safe(t('Arbeitsübersetzungen konnten nicht geladen werden. Die Originalnotizen bleiben verfügbar.'))+'</p>':'')+intro+navigation+rows+empty+(split.primary.length>cap?'<button type="button" id="masoraMore">'+safe(t('Weitere anzeigen'))+'</button>':'')+
           '<footer class="masora-credit"><p>'+safe(t('Offline-Bestand: {} Handschriften · {} Seiten · {} Masora-Einträge',index.counts.manuscripts,index.counts.pages,index.counts.transcribedMasoraContexts))+'</p>'+
           (!index.complete?'<p>'+safe(t('Teilimport: Weitere veröffentlichte Seiten werden noch geladen.'))+'</p>':'')+
-          '<p>Corpus Masoreticum / BIMA · <a href="'+safe(index.source.licenseUrl)+'" class="masora-external">'+safe(index.source.license)+'</a> · '+safe(t('Import'))+' '+safe(index.source.retrieved)+'</p><p>'+safe(t('Codex Leningradensis: eigene, KI-gestützte Lesung nach Fotos, bisher das Buch Jesaja; nicht fachlich geprüft.'))+'</p></footer>';
+          '<p>Corpus Masoreticum / BIMA · <a href="'+safe(index.source.licenseUrl)+'" class="masora-external">'+safe(index.source.license)+'</a> · '+safe(t('Import'))+' '+safe(index.source.retrieved)+'</p><p>'+safe(t('Codex Leningradensis: eigene, KI-gestützte Lesung nach Fotos, bisher Jesaja und Jeremia; nicht fachlich geprüft.'))+'</p></footer>';
         body.dataset.resultKey=key;body.dataset.listKey=listKey;syncControls();markCurrent(ctx);
       }catch(e){
         if(token!==generation||panel.hidden)return;
@@ -190,7 +190,7 @@ window.LibraryMasora = (() => {
         }catch{const status=$('#masoraWordStatus');if(status)status.textContent=t('Die Stelle konnte nicht geöffnet werden.');}
         return;
       }
-      const link=e.target.closest('.masora-external');if(link){e.preventDefault();if(/^https:\/\/((?:bima2|melon)\.corpusmasoreticum\.de|creativecommons\.org)\//.test(link.href))openExternal(link.href);return;}
+      const link=e.target.closest('.masora-external');if(link){e.preventDefault();if(/^https:\/\/(bima2\.corpusmasoreticum\.de|manuscripts\.sefaria\.org|creativecommons\.org)\//.test(link.href))openExternal(link.href);return;}
       if(e.target.closest('#masoraMore')){limit+=100;render();}
       if(e.target.closest('#masoraRetry'))render();
       if(e.target.closest('#masoraBrowse')){$('#masoraScope').value='all';filter();}

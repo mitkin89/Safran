@@ -1,0 +1,852 @@
+{
+ "mp": [
+  {
+   "stelle": "51:20",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:22",
+   "woerter": [
+    4
+   ],
+   "note": "כב",
+   "de": "22-mal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist das Wort in der Bedeutung „und eine Frau“; die gleich geschriebene Form in Lev 22,22 bedeutet „Feueropfer“. Das כ ist einem ב sehr ähnlich; ein Leser las ב ב."
+  },
+  {
+   "stelle": "51:23",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 51:23",
+    "Amos 5:16"
+   ]
+  },
+  {
+   "stelle": "51:23",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:24",
+   "woerter": [
+    4
+   ],
+   "note": "לד מל",
+   "de": "34-mal plene.",
+   "belege": [],
+   "bemerkung": "Dieselbe Note steht bei Jer 21,6 und 50,21. Das ל ist blasser geschrieben und etwas abgesetzt; ein Leser las zwei Noten, ל und ד מל."
+  },
+  {
+   "stelle": "51:25",
+   "woerter": [
+    8,
+    9,
+    10
+   ],
+   "note": "יד",
+   "de": "14-mal.",
+   "belege": [
+    "Gen 13:15",
+    "Num 14:21",
+    "Deut 19:8",
+    "Deut 34:1",
+    "Josh 2:3",
+    "Josh 2:24",
+    "Josh 9:24",
+    "Josh 10:40",
+    "Josh 11:16",
+    "Josh 11:23",
+    "Josh 21:43",
+    "Jer 45:4",
+    "Jer 51:25",
+    "Ps 72:19"
+   ],
+   "bemerkung": "Mitgezählt ist ואת כל הארץ in Jer 45,4."
+  },
+  {
+   "stelle": "51:25",
+   "woerter": [
+    19,
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:26",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:27",
+   "woerter": [
+    13
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 8:4",
+    "2Kgs 19:37",
+    "Isa 37:38",
+    "Jer 51:27"
+   ]
+  },
+  {
+   "stelle": "51:27",
+   "woerter": [
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:27",
+   "woerter": [
+    22
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 51:27",
+    "Ps 119:120"
+   ]
+  },
+  {
+   "stelle": "51:28",
+   "woerter": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Kringel stehen zwischen allen Wörtern der Gruppe; gezählt ist die ganze Wortfolge."
+  },
+  {
+   "stelle": "51:29",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:30",
+   "woerter": [
+    12
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht genau: Defektiv mit Endung steht das Wort viermal (Num 24,5; Jer 30,18; 51,30; Ps 78,28)."
+  },
+  {
+   "stelle": "51:30",
+   "woerter": [
+    14
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 15:5",
+    "Jer 51:30",
+    "Jonah 2:7",
+    "Lam 2:9"
+   ],
+   "bemerkung": "Gezählt sind offenbar alle Stellen mit dieser Aussprache, auch die anders geschriebenen Jes 15,5 und Jona 2,7."
+  },
+  {
+   "stelle": "51:31",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 51:31",
+    "Amos 4:13"
+   ]
+  },
+  {
+   "stelle": "51:31",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 19:4",
+    "Jer 51:31"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Qamets."
+  },
+  {
+   "stelle": "51:32",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:33",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ה בטע בסיפ",
+   "de": "Fünfmal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Jer 16:9",
+    "Jer 29:8",
+    "Jer 33:4",
+    "Jer 42:18",
+    "Jer 51:33"
+   ]
+  },
+  {
+   "stelle": "51:34",
+   "woerter": [
+    1
+   ],
+   "note": "אכלני ק",
+   "de": "Zu lesen (Qere): „אכלני“.",
+   "belege": [],
+   "bemerkung": "Ein ק gilt für dieses und das übernächste Wort zusammen."
+  },
+  {
+   "stelle": "51:34",
+   "woerter": [
+    3
+   ],
+   "note": "הממני ק",
+   "de": "Zu lesen (Qere): „הממני“.",
+   "belege": []
+  },
+  {
+   "stelle": "51:34",
+   "woerter": [
+    8
+   ],
+   "note": "הציגני ק",
+   "de": "Zu lesen (Qere): „הציגני“.",
+   "belege": []
+  },
+  {
+   "stelle": "51:34",
+   "woerter": [
+    12
+   ],
+   "note": "בלעני ק",
+   "de": "Zu lesen (Qere): „בלעני“.",
+   "belege": []
+  },
+  {
+   "stelle": "51:34",
+   "woerter": [
+    18
+   ],
+   "note": "הדיחני קרי",
+   "de": "Zu lesen (Qere): „הדיחני“.",
+   "belege": []
+  },
+  {
+   "stelle": "51:35",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 16:5",
+    "Jer 51:35"
+   ]
+  },
+  {
+   "stelle": "51:35",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht genau: ישבת ציון steht zweimal, aber in Jes 12,6 plene. Defektiv ist das Wort ישבת allein häufiger."
+  },
+  {
+   "stelle": "51:36",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:36",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Sam 14:24",
+    "2Kgs 9:7",
+    "Jer 51:36"
+   ]
+  },
+  {
+   "stelle": "51:36",
+   "woerter": [
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 20:18",
+    "Jer 51:36"
+   ]
+  },
+  {
+   "stelle": "51:37",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 9:10",
+    "Jer 51:37",
+    "Job 15:28"
+   ]
+  },
+  {
+   "stelle": "51:38",
+   "woerter": [
+    2
+   ],
+   "note": "ד חסיר",
+   "de": "Viermal defektiv.",
+   "belege": [],
+   "bemerkung": "Gezählt ist כפרים „junge Löwen“ ohne zweites Jod, mit und ohne Vorsilbe: Jer 2,15; 51,38; Ez 19,2; Nah 2,12."
+  },
+  {
+   "stelle": "51:39",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 5:12",
+    "Jer 51:39",
+    "Dan 1:16"
+   ],
+   "bemerkung": "Die Note steht zwischen zwei Spalten. Auch חדלו (51,30) auf gleicher Höhe steht dreimal am Versanfang."
+  },
+  {
+   "stelle": "51:39",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:39",
+   "woerter": [
+    9
+   ],
+   "note": "ה בשינה",
+   "de": "Fünfmal in der Bedeutung „Schlaf“.",
+   "belege": [
+    "Jer 51:39",
+    "Jer 51:57",
+    "Ps 132:4",
+    "Eccl 5:11",
+    "Esth 6:1"
+   ]
+  },
+  {
+   "stelle": "51:40",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 11:19",
+    "Jer 25:34",
+    "Jer 51:40",
+    "Ps 37:14"
+   ]
+  },
+  {
+   "stelle": "51:41",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 25:26",
+    "Jer 51:41"
+   ]
+  },
+  {
+   "stelle": "51:41",
+   "woerter": [
+    5
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 48:2",
+    "Jer 49:25",
+    "Jer 51:41",
+    "Ps 145:21"
+   ],
+   "bemerkung": "Gezählt ist die Einzahl; in Jer 49,25 nach der Leseform (Qere)."
+  },
+  {
+   "stelle": "51:42",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:43",
+   "woerter": [
+    1
+   ],
+   "note": "ג ריאש פסוק",
+   "de": "Dreimal am Versanfang.",
+   "belege": [
+    "Jer 51:43",
+    "Hos 5:10",
+    "Lam 1:5"
+   ]
+  },
+  {
+   "stelle": "51:44",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 46:1",
+    "Jer 50:2",
+    "Jer 51:44"
+   ]
+  },
+  {
+   "stelle": "51:44",
+   "woerter": [
+    5
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Judg 6:18",
+    "Jer 51:44"
+   ]
+  },
+  {
+   "stelle": "51:44",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:44",
+   "woerter": [
+    15
+   ],
+   "note": "ג בסיפ",
+   "de": "Dreimal in diesem Buch.",
+   "belege": [],
+   "bemerkung": "Dieselbe Note steht bei Jer 15,20. Gezählt ist das Wort חומת mit und ohne Vorsilbe: Jer 15,20; 49,27; 51,44."
+  },
+  {
+   "stelle": "51:46",
+   "woerter": [
+    1
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Deut 4:9",
+    "Deut 4:19",
+    "Deut 12:30",
+    "Jer 51:46",
+    "Prov 30:9"
+   ]
+  },
+  {
+   "stelle": "51:46",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 20:3",
+    "Isa 7:4",
+    "Jer 51:46"
+   ]
+  },
+  {
+   "stelle": "51:46",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "51:16",
+   "woerter": [
+    2
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite.",
+   "teile": [
+    [
+     "תתו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "לקול תתו המון מים",
+     [
+      "Jer 10:13",
+      "Jer 51:16"
+     ]
+    ],
+    [
+     "למען תתו בידך כיום הזה",
+     [
+      "Deut 2:30"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:34",
+   "woerter": [
+    14
+   ],
+   "bemerkung": "Gezählt ist תנין mit und ohne Vorsilbe. Die Zahl ist verbessert; genannt werden acht Stellen. In Jes 51,9 steht מחוללת.",
+   "teile": [
+    [
+     "כתנין ח בלישנין",
+     [],
+     "Achtmal in verschiedenen Formen."
+    ],
+    [
+     "כי ידבר",
+     [
+      "Exod 7:9"
+     ]
+    ],
+    [
+     "וישלך",
+     [
+      "Exod 7:10"
+     ]
+    ],
+    [
+     "הים",
+     [
+      "Job 7:12"
+     ]
+    ],
+    [
+     "מחוללות",
+     [
+      "Isa 51:9"
+     ]
+    ],
+    [
+     "ואצאה",
+     [
+      "Neh 2:13"
+     ]
+    ],
+    [
+     "והרג",
+     [
+      "Isa 27:1"
+     ]
+    ],
+    [
+     "בלעני",
+     [
+      "Jer 51:34"
+     ]
+    ],
+    [
+     "תרמס",
+     [
+      "Ps 91:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:36",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "ונקמתי ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ונקמתי דמי עבדי",
+     [
+      "2Kgs 9:7"
+     ]
+    ],
+    [
+     "ונקמתי את נקמתך",
+     [
+      "Jer 51:36"
+     ]
+    ],
+    [
+     "ונקמתי מאיבי ולא טעם",
+     [
+      "1Sam 14:24"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:36",
+   "woerter": [
+    17
+   ],
+   "bemerkung": "Die Note steht am oberen Rand; am unteren Rand ist sie mit anderen Stichworten wiederholt.",
+   "teile": [
+    [
+     "מקורה ב חד מל וחד חס",
+     [],
+     "Zweimal, einmal plene und einmal defektiv."
+    ],
+    [
+     "את מקרה",
+     [
+      "Lev 20:18"
+     ]
+    ],
+    [
+     "והחרבתי את ימה",
+     [
+      "Jer 51:36"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:36",
+   "woerter": [
+    17
+   ],
+   "bemerkung": "Wiederholung der Note am unteren Rand. Im Bibeltext steht והבשתי.",
+   "teile": [
+    [
+     "מקורה ב חד חס וחד מל",
+     [],
+     "Zweimal, einmal defektiv und einmal plene."
+    ],
+    [
+     "וגלה את ערותה",
+     [
+      "Lev 20:18"
+     ]
+    ],
+    [
+     "והבישתי את מקורה",
+     [
+      "Jer 51:36"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:39",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "שנת ה בשינה",
+     [],
+     "Fünfmal in der Bedeutung „Schlaf“."
+    ],
+    [
+     "וישנו שנת",
+     [
+      "Jer 51:39"
+     ]
+    ],
+    [
+     "וישנו שנת",
+     [
+      "Jer 51:57"
+     ]
+    ],
+    [
+     "אם אתן שנת",
+     [
+      "Ps 132:4"
+     ]
+    ],
+    [
+     "מתוקה",
+     [
+      "Eccl 5:11"
+     ]
+    ],
+    [
+     "נדדה שנת",
+     [
+      "Esth 6:1"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:44",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "בל ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ופקדתי על בל בבבל",
+     [
+      "Jer 51:44"
+     ]
+    ],
+    [
+     "הוביש בל חת מרדך",
+     [
+      "Jer 50:2"
+     ]
+    ],
+    [
+     "כרע בל קרס נבו היו עצביהם",
+     [
+      "Isa 46:1"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:44",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "בבבל ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "וידבר וחבירו",
+     [
+      "2Kgs 25:28",
+      "Jer 52:32"
+     ],
+     "„Und er redete“ und die Parallelstelle."
+    ],
+    [
+     "אהבו",
+     [
+      "Isa 48:14"
+     ]
+    ],
+    [
+     "ולקח",
+     [
+      "Jer 29:22"
+     ]
+    ],
+    [
+     "ופקדתי",
+     [
+      "Jer 51:44"
+     ]
+    ],
+    [
+     "ומכלי",
+     [
+      "2Chr 36:7"
+     ]
+    ],
+    [
+     "וכען",
+     [
+      "Ezra 5:17"
+     ]
+    ],
+    [
+     "באדין",
+     [
+      "Ezra 6:1"
+     ]
+    ]
+   ]
+  }
+ ]
+}

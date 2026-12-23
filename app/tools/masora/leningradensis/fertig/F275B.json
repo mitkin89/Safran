@@ -1,0 +1,694 @@
+{
+ "mp": [
+  {
+   "stelle": "51:47",
+   "woerter": [
+    2,
+    3,
+    4
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Sam 2:31",
+    "2Kgs 20:17",
+    "Isa 39:6",
+    "Jer 51:47"
+   ],
+   "unsicher": true,
+   "bemerkung": "Gezählt sind offenbar die Stellen, an denen nicht נאם יהוה folgt; Am 4,2 (mit כי davor) ist nicht mitgezählt."
+  },
+  {
+   "stelle": "51:47",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:48",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 31:12",
+    "Jer 51:48"
+   ]
+  },
+  {
+   "stelle": "51:48",
+   "woerter": [
+    13
+   ],
+   "note": "ל מל",
+   "de": "Einmalig plene.",
+   "belege": []
+  },
+  {
+   "stelle": "51:49",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Num 14:3",
+    "Jer 51:49",
+    "Ps 118:13",
+    "Esth 6:13"
+   ]
+  },
+  {
+   "stelle": "51:50",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:51",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: כסתה כלמה steht auch in Ps 69,8. Vermutlich ist פנינו mitgezählt; so steht die Wortfolge nur hier."
+  },
+  {
+   "stelle": "51:51",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "bemerkung": "Gezählt sind die Stellen, an denen vor dem Wort „Heiligtum“ על statt אל steht: 2 Chr 29,21; Jer 51,51; Dan 9,17."
+  },
+  {
+   "stelle": "51:52",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:53",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:55",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:55",
+   "woerter": [
+    12
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 51:55",
+    "Mic 1:4",
+    "Job 11:16"
+   ],
+   "bemerkung": "Gezählt ist die Form ohne Artikel."
+  },
+  {
+   "stelle": "51:56",
+   "woerter": [
+    6
+   ],
+   "note": "ח מל",
+   "de": "Achtmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht genau: In der Einzahl steht das Wort siebenmal plene (Jes 21,2 und 33,1 je zweimal). Acht ergeben sich vermutlich mit השודדים in Jer 51,48. Ein Leser las ה (fünf)."
+  },
+  {
+   "stelle": "51:57",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:57",
+   "woerter": [
+    8
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Jer 51:39",
+    "Jer 51:57",
+    "Ps 132:4",
+    "Eccl 5:11",
+    "Esth 6:1"
+   ],
+   "bemerkung": "Gezählt ist die Bedeutung „Schlaf“."
+  },
+  {
+   "stelle": "51:57",
+   "woerter": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 46:18",
+    "Jer 48:15",
+    "Jer 51:57"
+   ]
+  },
+  {
+   "stelle": "51:58",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:58",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:58",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 40:30",
+    "Jer 51:58"
+   ]
+  },
+  {
+   "stelle": "51:58",
+   "woerter": [
+    21
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 51:58",
+    "Jer 51:64"
+   ]
+  },
+  {
+   "stelle": "51:59",
+   "woerter": [
+    1
+   ],
+   "note": "ס ל",
+   "de": "Seder 30: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Das blasse ל unter dem ס zählt die Leseabschnitte."
+  },
+  {
+   "stelle": "51:59",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 32:12",
+    "Jer 51:59"
+   ]
+  },
+  {
+   "stelle": "51:59",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 46:2",
+    "Jer 51:59"
+   ]
+  },
+  {
+   "stelle": "51:59",
+   "woerter": [
+    22,
+    23
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:60",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "2Chr 36:20",
+    "Jer 50:1",
+    "Jer 50:29",
+    "Jer 50:45",
+    "Jer 51:60"
+   ],
+   "bemerkung": "In Jer 51,60 steht die Wortgruppe zweimal."
+  },
+  {
+   "stelle": "51:60",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 30:2",
+    "Jer 51:60",
+    "Neh 8:3"
+   ]
+  },
+  {
+   "stelle": "51:60",
+   "woerter": [
+    14,
+    15,
+    16
+   ],
+   "note": "כח",
+   "de": "28-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "51:60",
+   "woerter": [
+    17
+   ],
+   "note": "ו חס",
+   "de": "Sechsmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Über dem Wort ist kein Kringel zu sehen. Vermutlich sind die sechs Stellen in den Prophetenbüchern gemeint, mit und ohne Artikel: 1 Kön 11,41; 2 Kön 15,15; 23,3; 23,24; Jer 32,12; 51,60."
+  },
+  {
+   "stelle": "51:61",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Sam 10:5",
+    "Jer 51:61"
+   ]
+  },
+  {
+   "stelle": "51:62",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:62",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:63",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Sam 11:19",
+    "Jer 51:63"
+   ]
+  },
+  {
+   "stelle": "51:63",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:64",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:64",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:64",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 4:6",
+    "Jer 6:19",
+    "Jer 32:42",
+    "Jer 51:64"
+   ]
+  },
+  {
+   "stelle": "51:64",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 51:58",
+    "Jer 51:64"
+   ]
+  },
+  {
+   "stelle": "51:64",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 1:1",
+    "Jer 26:20",
+    "Jer 36:10",
+    "Jer 51:64"
+   ]
+  },
+  {
+   "stelle": "52:1",
+   "woerter": [
+    14
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "2Kgs 24:18",
+    "Jer 52:1"
+   ],
+   "bemerkung": "Gemeint ist die Schreibung חמיטל, ohne das ו von חמוטל."
+  },
+  {
+   "stelle": "52:1",
+   "woerter": [
+    14
+   ],
+   "note": "חמוטל ק",
+   "de": "Zu lesen (Qere): „חמוטל“.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "51:49",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "לנפל ד וחס",
+     [],
+     "Viermal, und defektiv geschrieben."
+    ],
+    [
+     "ולמה יהוה מביא אתנו",
+     [
+      "Num 14:3"
+     ]
+    ],
+    [
+     "גם בבל לנפל חללי",
+     [
+      "Jer 51:49"
+     ]
+    ],
+    [
+     "דחה דחיתני לנפל",
+     [
+      "Ps 118:13"
+     ]
+    ],
+    [
+     "אם מזרע היהודים",
+     [
+      "Esth 6:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:51",
+   "woerter": [
+    11,
+    12
+   ],
+   "unsicher": true,
+   "bemerkung": "Das erste מקדשי kann auch מקדשו gelesen werden. Die letzten beiden Wörter sind eng geschrieben und ungeklärt; in Dan 9,17 folgt למען אדני.",
+   "teile": [
+    [
+     "כל לשון מקדשי מקדשו מקדשך אל ב מ ג",
+     [],
+     "Bei jeder Form von מקדשי, מקדשו, מקדשך steht אל, außer dreimal (על):"
+    ],
+    [
+     "בשנו כי שמענו חרפה",
+     [
+      "Jer 51:51"
+     ]
+    ],
+    [
+     "ויביאו שבעה פרים",
+     [
+      "2Chr 29:21"
+     ]
+    ],
+    [
+     "על מקדשך השמם",
+     [
+      "Dan 9:17"
+     ]
+    ],
+    [
+     "אם יהוה",
+     [],
+     "[ … ]",
+     "partial"
+    ]
+   ]
+  },
+  {
+   "stelle": "51:55",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "כמים ג רפי",
+     [],
+     "Dreimal ohne Artikel."
+    ],
+    [
+     "כמים מגרים",
+     [
+      "Mic 1:4"
+     ]
+    ],
+    [
+     "והמו גליהם",
+     [
+      "Jer 51:55"
+     ]
+    ],
+    [
+     "כמים עברו",
+     [
+      "Job 11:16"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:61",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "כבאך ב וחס",
+     [],
+     "Zweimal, und defektiv geschrieben."
+    ],
+    [
+     "ויהי כבאך שם דשמואל",
+     [
+      "1Sam 10:5"
+     ]
+    ],
+    [
+     "כבאך בבל וראית וקראת הדברים",
+     [
+      "Jer 51:61"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:64",
+   "woerter": [
+    16,
+    17
+   ],
+   "bemerkung": "Im Bibeltext lautet Jer 36,10 ויקרא ברוך בספר. Auf Jer 26,20 verweist nur וחבירו; die Stelle ist aus der Zählung erschlossen.",
+   "teile": [
+    [
+     "דברי ירמיהו ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "בן חלקיהו",
+     [
+      "Jer 1:1"
+     ]
+    ],
+    [
+     "מן בקרוא ברוך בספר",
+     [
+      "Jer 36:10"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "Jer 26:20"
+     ],
+     "Und seine Entsprechung."
+    ],
+    [
+     "עד הנה דברי ירמיהו",
+     [
+      "Jer 51:64"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "52:2",
+   "woerter": [
+    8
+   ],
+   "bemerkung": "Im Bibeltext der Handschrift steht das Wort in Jer 52,2 plene, gegen die Note; defektiv ist nur Jer 27,1.",
+   "teile": [
+    [
+     "יהויקים ב חסירין וסימ",
+     [],
+     "Zweimal defektiv, und ihre Stichworte:"
+    ],
+    [
+     "ממלכות",
+     [
+      "Jer 27:1"
+     ]
+    ],
+    [
+     "ויעש הרע בעיני יהוה",
+     [
+      "Jer 52:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "52:3",
+   "woerter": [
+    6,
+    7
+   ],
+   "bemerkung": "Die Note stellt die beiden Parallelstellen gegenüber.",
+   "teile": [
+    [
+     "דמלכים היתה בירושלם וביהודה",
+     [
+      "2Kgs 24:20"
+     ],
+     "In Könige: „in Jerusalem und in Juda“."
+    ],
+    [
+     "דירמיה כי על אף יהוה היתה בירושלם ויהודה",
+     [
+      "Jer 52:3"
+     ],
+     "In Jeremia: „in Jerusalem und Juda“."
+    ]
+   ]
+  }
+ ]
+}

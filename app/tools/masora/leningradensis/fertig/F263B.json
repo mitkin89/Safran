@@ -1,0 +1,807 @@
+{
+ "mp": [
+  {
+   "stelle": "32:4",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 32:4",
+    "Jer 36:12"
+   ]
+  },
+  {
+   "stelle": "32:4",
+   "woerter": [
+    5
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "1Kgs 18:40",
+    "2Kgs 10:24",
+    "Isa 49:24",
+    "Isa 49:25",
+    "Jer 32:4",
+    "Jer 46:6",
+    "Ezek 17:18",
+    "Joel 3:5",
+    "Amos 9:1",
+    "Prov 19:5",
+    "Prov 28:26",
+    "Eccl 7:26",
+    "Dan 12:1"
+   ]
+  },
+  {
+   "stelle": "32:4",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 32:4",
+    "Jer 38:3"
+   ]
+  },
+  {
+   "stelle": "32:4",
+   "woerter": [
+    20
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Bezug ist offen: Nur עינו hat einen Kringel, und dazu gehört schon das Qere. Vermutlich gilt die Zahl dem Wort תראינה, das in dieser Form sechsmal vorkommt."
+  },
+  {
+   "stelle": "32:4",
+   "woerter": [
+    20
+   ],
+   "note": "עיניו ק",
+   "de": "Zu lesen (Qere): „עיניו“.",
+   "belege": []
+  },
+  {
+   "stelle": "32:5",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 20:6",
+    "Jer 32:5",
+    "Jer 34:3",
+    "Ps 87:4"
+   ]
+  },
+  {
+   "stelle": "32:7",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:8",
+   "woerter": [
+    5
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Form דדי findet sich dreimal, so auch die Masora magna. ח könnte auch ה sein."
+  },
+  {
+   "stelle": "32:8",
+   "woerter": [
+    21
+   ],
+   "note": "יז מל",
+   "de": "17-mal plene.",
+   "belege": [],
+   "bemerkung": "Die Zahlzeichen sind verbunden geschrieben. Die 17 Stellen nennt die Masora magna unten auf der Seite."
+  },
+  {
+   "stelle": "32:8",
+   "woerter": [
+    30
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 50:7",
+    "Jer 32:8",
+    "Ezek 10:20"
+   ]
+  },
+  {
+   "stelle": "32:9",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 32:9",
+    "Ezra 8:25",
+    "Ezra 8:26"
+   ]
+  },
+  {
+   "stelle": "32:9",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Gezählt ist wohl die Verbindung; הכסף allein kommt oft vor."
+  },
+  {
+   "stelle": "32:10",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:10",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:10",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:12",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht über ואתן, das oft vorkommt. Vermutlich ist ואתן את הספר gemeint, das nur hier steht."
+  },
+  {
+   "stelle": "32:12",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 32:12",
+    "Jer 51:59"
+   ]
+  },
+  {
+   "stelle": "32:12",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "An den anderen Stellen heißt es חנמאל בן דדי."
+  },
+  {
+   "stelle": "32:12",
+   "woerter": [
+    14
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Exod 7:20",
+    "Num 25:6",
+    "Jer 28:5",
+    "Jer 32:12"
+   ]
+  },
+  {
+   "stelle": "32:14",
+   "woerter": [
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Deut 31:26",
+    "Jer 32:14",
+    "Ezek 24:5",
+    "Zech 6:10"
+   ],
+   "bemerkung": "In Dtn 31,26 defektiv geschrieben."
+  },
+  {
+   "stelle": "32:14",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:14",
+   "woerter": [
+    21
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "1Kgs 8:46",
+    "1Kgs 8:50",
+    "1Chr 14:10",
+    "2Chr 6:36",
+    "Jer 27:2",
+    "Jer 32:14"
+   ]
+  },
+  {
+   "stelle": "32:15",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:16",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 9:26",
+    "Jer 32:16"
+   ]
+  },
+  {
+   "stelle": "32:16",
+   "woerter": [
+    5
+   ],
+   "note": "ל בסיפ",
+   "de": "Einmalig in diesem Buch.",
+   "belege": []
+  },
+  {
+   "stelle": "32:17",
+   "woerter": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Gen 1:1",
+    "Exod 20:11",
+    "Exod 31:17",
+    "Deut 4:26",
+    "Deut 30:19",
+    "Deut 31:28",
+    "2Kgs 19:15",
+    "Isa 37:16",
+    "Jer 23:24",
+    "Jer 32:17",
+    "Hag 2:6",
+    "Hag 2:21",
+    "2Chr 2:11"
+   ],
+   "bemerkung": "Gezählt ist die ganze Verbindung „den Himmel und die Erde“."
+  },
+  {
+   "stelle": "32:17",
+   "woerter": [
+    13
+   ],
+   "note": "ה חס",
+   "de": "Fünfmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "„Mit deinem Arm“ steht so nur Dtn 9,29 und Jer 32,17. Fünf Stellen ergeben sich nur, wenn ובזרעך „und in deinen Nachkommen“ mitgezählt wird (Gen 28,14; Dtn 28,46; 2 Kön 5,27)."
+  },
+  {
+   "stelle": "32:18",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 7:10",
+    "Jer 32:18",
+    "Ps 31:24"
+   ]
+  },
+  {
+   "stelle": "32:18",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: האל הגדול steht auch Dan 9,4; Neh 1,5; 9,32. In Jeremia kommt es nur hier vor."
+  },
+  {
+   "stelle": "32:19",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 32:19",
+    "Nah 1:3",
+    "Ps 145:8"
+   ],
+   "bemerkung": "An den beiden anderen Stellen steht וגדל."
+  },
+  {
+   "stelle": "32:19",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ו וכל תלים דכות ב מ ב",
+   "de": "Sechsmal, und alle Stellen in den Psalmen ebenso, außer zwei.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Außerhalb der Psalmen finden sich neun Stellen, ohne die Sprüche sechs."
+  },
+  {
+   "stelle": "32:20",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 44:23",
+    "Jer 32:20",
+    "Ps 78:71"
+   ]
+  },
+  {
+   "stelle": "32:21",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 1:12",
+    "Jer 32:21",
+    "Ruth 2:18"
+   ]
+  },
+  {
+   "stelle": "32:21",
+   "woerter": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 26:15",
+    "Jer 32:21"
+   ]
+  },
+  {
+   "stelle": "32:21",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 4:34",
+    "Deut 26:8",
+    "Jer 32:21"
+   ]
+  },
+  {
+   "stelle": "32:21",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 26:8",
+    "Jer 32:21"
+   ]
+  },
+  {
+   "stelle": "32:22",
+   "woerter": [
+    1
+   ],
+   "note": "ס יח",
+   "de": "Seder 18: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Die blasse Zahl unter dem ס zählt die Leseabschnitte. Das Zeichen steht zwischen zwei Spalten auf der Höhe dieses Versanfangs; ein Leser bezog es auf 32,15."
+  },
+  {
+   "stelle": "32:23",
+   "woerter": [
+    2
+   ],
+   "note": "ד חס",
+   "de": "Viermal defektiv.",
+   "belege": [
+    "Josh 12:1",
+    "Josh 19:47",
+    "2Kgs 17:24",
+    "Jer 32:23"
+   ]
+  },
+  {
+   "stelle": "32:23",
+   "woerter": [
+    7
+   ],
+   "note": "ובתורתך ק",
+   "de": "Zu lesen (Qere): „ובתורתך“.",
+   "belege": []
+  },
+  {
+   "stelle": "32:24",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 32:24",
+    "Jer 33:4"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "32:5",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "יוליך ב ח מ וח",
+     [],
+     "Zweimal: einmal plene und einmal defektiv."
+    ],
+    [
+     "ובבל יולך",
+     [
+      "Jer 32:5"
+     ]
+    ],
+    [
+     "כי עוף הש",
+     [
+      "Eccl 10:20"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:8",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "דדי ג חסירין ואינון בענינ",
+     [],
+     "Dreimal defektiv, und zwar in diesem Abschnitt:"
+    ],
+    [
+     "ויבא",
+     [
+      "Jer 32:8"
+     ]
+    ],
+    [
+     "ואקנה",
+     [
+      "Jer 32:9"
+     ]
+    ],
+    [
+     "לעיני",
+     [
+      "Jer 32:12"
+     ]
+    ]
+   ],
+   "bemerkung": "ואינון בענינ ist undeutlich geschrieben; ein Leser las „ואתן בעינ“."
+  },
+  {
+   "stelle": "32:8",
+   "woerter": [
+    21
+   ],
+   "teile": [
+    [
+     "בנימין יז מל",
+     [],
+     "17-mal plene."
+    ],
+    [
+     "אחיו",
+     [
+      "Gen 42:4"
+     ]
+    ],
+    [
+     "ויהי",
+     [
+      "Gen 35:18"
+     ]
+    ],
+    [
+     "ואני",
+     [
+      "Gen 43:14"
+     ]
+    ],
+    [
+     "וירא",
+     [
+      "Gen 43:16"
+     ]
+    ],
+    [
+     "אמו",
+     [
+      "Gen 43:29"
+     ]
+    ],
+    [
+     "והנה",
+     [
+      "Gen 45:12"
+     ]
+    ],
+    [
+     "בבקר",
+     [
+      "Gen 49:27"
+     ]
+    ],
+    [
+     "וממטה",
+     [
+      "Josh 21:4",
+      "Josh 21:17"
+     ]
+    ],
+    [
+     "אחריך",
+     [
+      "Judg 5:14"
+     ]
+    ],
+    [
+     "ויעברו",
+     [
+      "Judg 10:9"
+     ]
+    ],
+    [
+     "ויהי",
+     [
+      "1Sam 9:1"
+     ]
+    ],
+    [
+     "ואלף",
+     [
+      "1Sam 13:2"
+     ]
+    ],
+    [
+     "וידבר",
+     [
+      "2Sam 3:19"
+     ]
+    ],
+    [
+     "אמר דמלכים",
+     [
+      "1Kgs 12:23"
+     ],
+     "(das in den Königsbüchern)"
+    ],
+    [
+     "שדי",
+     [
+      "Jer 32:8"
+     ]
+    ],
+    [
+     "תקעו",
+     [
+      "Hos 5:8"
+     ]
+    ],
+    [
+     "מחלקות",
+     [
+      "Neh 11:36"
+     ]
+    ]
+   ],
+   "bemerkung": "Zu וממטה kommen Jos 21,4 und 21,17 in Frage; dort ist der Name im Bibeltext defektiv geschrieben. Die übrigen 16 Stellen sind plene."
+  },
+  {
+   "stelle": "32:8",
+   "woerter": [
+    30
+   ],
+   "teile": [
+    [
+     "ואדע ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "על כן שמתי פני",
+     [
+      "Isa 50:7"
+     ]
+    ],
+    [
+     "ואדע כי דבר יהוה",
+     [
+      "Jer 32:8"
+     ]
+    ],
+    [
+     "וחביר",
+     [
+      "Ezek 10:20"
+     ],
+     "„und sein Gefährte“ (die ähnliche Stelle)"
+    ]
+   ]
+  },
+  {
+   "stelle": "32:20",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "ותעשה ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "לך אלהים אחרים",
+     [
+      "1Kgs 14:9"
+     ]
+    ],
+    [
+     "ותלך ותעשה כדבר אליהו",
+     [
+      "1Kgs 17:15"
+     ]
+    ],
+    [
+     "אשר שמת אותות",
+     [
+      "Jer 32:20"
+     ]
+    ],
+    [
+     "כדגי הים כרמש",
+     [
+      "Hab 1:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:21",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "ותצא ג חד חסיר וב מל",
+     [],
+     "Dreimal: einmal defektiv und zweimal plene."
+    ],
+    [
+     "ותוצא הארץ דשא",
+     [
+      "Gen 1:12"
+     ]
+    ],
+    [
+     "ותצא את עמך",
+     [
+      "Jer 32:21"
+     ]
+    ],
+    [
+     "ותוצא ותתן",
+     [
+      "Ruth 2:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:21",
+   "woerter": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "teile": [
+    [
+     "את עמך את ישראל ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ותצא את עמך את ישראל",
+     [
+      "Jer 32:21"
+     ]
+    ],
+    [
+     "וברך את עמך",
+     [
+      "Deut 26:15"
+     ]
+    ]
+   ]
+  }
+ ]
+}

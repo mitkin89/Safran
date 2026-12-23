@@ -1,0 +1,776 @@
+{
+ "mp": [
+  {
+   "stelle": "50:14",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 50:14",
+    "Ezek 16:51"
+   ]
+  },
+  {
+   "stelle": "50:15",
+   "woerter": [
+    7
+   ],
+   "note": "אשיותיה ק",
+   "de": "Zu lesen (Qere): „אשיותיה“.",
+   "belege": []
+  },
+  {
+   "stelle": "50:15",
+   "woerter": [
+    10
+   ],
+   "note": "ל ומל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "50:16",
+   "woerter": [
+    2
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Jer 50:16",
+    "Prov 22:8"
+   ]
+  },
+  {
+   "stelle": "50:17",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:17",
+   "woerter": [
+    6
+   ],
+   "note": "סג",
+   "de": "63-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht genau: Im Bibeltext finden sich 62 Stellen."
+  },
+  {
+   "stelle": "50:17",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Sam 9:10",
+    "Jer 50:17",
+    "Job 13:28"
+   ],
+   "bemerkung": "In 2 Sam 9,10 mit „und“ davor."
+  },
+  {
+   "stelle": "50:17",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Einmalig ist die Verbindung beider Wörter. Die Note steht zwischen den Spalten und kann auch מאבסיה (50,26) gelten, das ebenfalls einen Kringel hat und nur einmal vorkommt."
+  },
+  {
+   "stelle": "50:17",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:18",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 11:22",
+    "Jer 23:2",
+    "Jer 29:32",
+    "Jer 50:18"
+   ]
+  },
+  {
+   "stelle": "50:19",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:19",
+   "woerter": [
+    6
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Deut 15:9",
+    "1Sam 25:28",
+    "2Sam 19:8",
+    "Jer 44:17",
+    "Jer 50:19",
+    "Ezek 34:23",
+    "Mic 5:3",
+    "Ps 28:3",
+    "Eccl 2:21"
+   ]
+  },
+  {
+   "stelle": "50:19",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich drei Stellen (Jos 13,11; 2 Kön 10,33; Jer 50,19)."
+  },
+  {
+   "stelle": "50:20",
+   "woerter": [
+    11
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Gen 5:24",
+    "Isa 19:7",
+    "Jer 49:10",
+    "Jer 50:20",
+    "Ps 37:10",
+    "Ps 103:16",
+    "Prov 23:5",
+    "Job 3:21",
+    "Job 23:8",
+    "Job 24:24",
+    "Job 27:19",
+    "Eccl 6:2"
+   ]
+  },
+  {
+   "stelle": "50:20",
+   "woerter": [
+    13
+   ],
+   "note": "ו חס",
+   "de": "Sechsmal defektiv.",
+   "belege": [
+    "Num 5:6",
+    "2Kgs 13:2",
+    "2Kgs 24:3",
+    "Jer 50:20",
+    "Ezek 18:14",
+    "Lam 4:13"
+   ],
+   "bemerkung": "Gezählt ist die Mehrzahl in dieser Schreibung, auch mit Vorsilbe."
+  },
+  {
+   "stelle": "50:20",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:20",
+   "woerter": [
+    19,
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Einmalig ist die Verbindung beider Wörter; אשאיר allein steht auch in 1 Sam 25,22."
+  },
+  {
+   "stelle": "50:21",
+   "woerter": [
+    7
+   ],
+   "note": "לד מל",
+   "de": "34-mal plene.",
+   "belege": [],
+   "bemerkung": "Gezählt sind offenbar 34 Verse, Formen mit Vorsilben eingeschlossen."
+  },
+  {
+   "stelle": "50:21",
+   "woerter": [
+    8
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Jer 50:21",
+    "Ezek 23:23"
+   ]
+  },
+  {
+   "stelle": "50:21",
+   "woerter": [
+    15,
+    16,
+    17
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Der genaue Wortlaut steht dreimal (1 Kön 9,4; Jer 50,21; 2 Chr 7,17); ähnlich sind Ex 29,35 und 2 Kön 21,8."
+  },
+  {
+   "stelle": "50:23",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 41:7",
+    "Jer 50:23"
+   ]
+  },
+  {
+   "stelle": "50:24",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:25",
+   "woerter": [
+    4
+   ],
+   "note": "יב מל",
+   "de": "Zwölfmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: אוצרו steht so nur dreimal (Dtn 28,12; Jes 33,6; Jer 50,25). Vermutlich sind andere Formen des Wortes mitgezählt."
+  },
+  {
+   "stelle": "50:25",
+   "woerter": [
+    12,
+    13,
+    14
+   ],
+   "note": "הי",
+   "de": "15-mal.",
+   "belege": [],
+   "bemerkung": "Die Zahl 15 ist הי geschrieben. Gezählt ist der Gottesname auch ohne ל; in Jer 46,10 steht er zweimal."
+  },
+  {
+   "stelle": "50:26",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "In der Zeile haben מאבסיה und סלוה je einen Kringel; beide Wörter sind einmalig, und die Note kann auch dem ersten gelten."
+  },
+  {
+   "stelle": "50:26",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:27",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Einmalig in dieser Vokalisation."
+  },
+  {
+   "stelle": "50:27",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Einmalig in dieser Vokalisation."
+  },
+  {
+   "stelle": "50:27",
+   "woerter": [
+    4
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "1Sam 13:12",
+    "Jer 50:27",
+    "Ps 55:16",
+    "Ps 104:8",
+    "Ps 107:26"
+   ]
+  },
+  {
+   "stelle": "50:29",
+   "woerter": [
+    13
+   ],
+   "note": "לה קרי ולא כת",
+   "de": "„לה“ wird gelesen, steht aber nicht geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "50:29",
+   "woerter": [
+    26
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:31",
+   "woerter": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 3:15",
+    "Jer 2:19",
+    "Jer 49:5",
+    "Jer 50:31"
+   ]
+  },
+  {
+   "stelle": "50:32",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Jer 17:27",
+    "Jer 21:14",
+    "Jer 43:12",
+    "Jer 49:27",
+    "Jer 50:32",
+    "Amos 1:14"
+   ]
+  },
+  {
+   "stelle": "50:33",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Einmalig ist die Verbindung beider Wörter."
+  },
+  {
+   "stelle": "50:33",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Der Kringel steht zwischen den beiden Wörtern."
+  },
+  {
+   "stelle": "50:35",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist „Schwert“ mit על; die Stellen nennt die Masora magna."
+  },
+  {
+   "stelle": "50:36",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Einmalig ist die Verbindung beider Wörter."
+  },
+  {
+   "stelle": "50:37",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ב בליש",
+   "de": "Zweimal in dieser Wortform.",
+   "belege": [],
+   "bemerkung": "Gezählt ist אל bei „Pferde“, wo sonst על steht: 2 Kön 9,33 und Jer 50,37 (siehe Masora magna)."
+  },
+  {
+   "stelle": "50:38",
+   "woerter": [
+    7
+   ],
+   "note": "ב כת כן",
+   "de": "Zweimal so geschrieben.",
+   "belege": [
+    "Jer 50:38",
+    "Hos 11:2"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "50:27",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "ירדו ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ואמר עתה",
+     [
+      "1Sam 13:12"
+     ]
+    ],
+    [
+     "ועלו שמים",
+     [
+      "Ps 107:26"
+     ]
+    ],
+    [
+     "יעלו הרים",
+     [
+      "Ps 104:8"
+     ]
+    ],
+    [
+     "חרבו",
+     [
+      "Jer 50:27"
+     ]
+    ],
+    [
+     "ישימות עלימו",
+     [
+      "Ps 55:16"
+     ]
+    ]
+   ],
+   "bemerkung": "Im Stichwort zu Ps 107,26 steht ועלו statt יעלו."
+  },
+  {
+   "stelle": "50:29",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "חנו ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ואתם חנו מחוץ למחנה",
+     [
+      "Num 31:19"
+     ]
+    ],
+    [
+     "השמיעו אל",
+     [
+      "Jer 50:29"
+     ]
+    ]
+   ],
+   "bemerkung": "Gezählt ist die Befehlsform „lagert euch“."
+  },
+  {
+   "stelle": "50:29",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "י קרי ולא כת",
+     [],
+     "Zehn Wörter werden gelesen, sind aber nicht geschrieben."
+    ],
+    [
+     "בני",
+     [
+      "Judg 20:13"
+     ]
+    ],
+    [
+     "פרות",
+     [
+      "2Sam 8:3"
+     ]
+    ],
+    [
+     "כן",
+     [
+      "2Sam 18:20"
+     ]
+    ],
+    [
+     "בניו",
+     [
+      "2Kgs 19:37"
+     ]
+    ],
+    [
+     "צבאות",
+     [
+      "2Kgs 19:31"
+     ]
+    ],
+    [
+     "באים",
+     [
+      "Jer 31:38"
+     ]
+    ],
+    [
+     "לה",
+     [
+      "Jer 50:29"
+     ]
+    ],
+    [
+     "אלי",
+     [
+      "Ruth 3:5"
+     ]
+    ],
+    [
+     "אלי",
+     [
+      "Ruth 3:17"
+     ]
+    ]
+   ],
+   "bemerkung": "Angekündigt sind zehn, genannt neun Stichworte; es fehlt איש in 2 Sam 16,23."
+  },
+  {
+   "stelle": "50:32",
+   "woerter": [
+    4,
+    5
+   ],
+   "teile": [
+    [
+     "ואין לו ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "וכשל זדון",
+     [
+      "Jer 50:32"
+     ]
+    ],
+    [
+     "יכרת משיח",
+     [
+      "Dan 9:26"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "50:34",
+   "woerter": [
+    15
+   ],
+   "teile": [
+    [
+     "לישבי ג חסירין",
+     [],
+     "Dreimal defektiv."
+    ],
+    [
+     "הרגיע את הארץ",
+     [
+      "Jer 50:34"
+     ]
+    ],
+    [
+     "מקור",
+     [
+      "Zech 13:1"
+     ]
+    ],
+    [
+     "לך יהוה חיים יקח",
+     [],
+     "[ … ]",
+     "partial"
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Im Bibeltext finden sich nur zwei defektive Stellen (Jer 50,34; Sach 13,1). Das dritte Stichwort ist in den Buchstaben unsicher und keiner Stelle zuzuordnen."
+  },
+  {
+   "stelle": "50:35",
+   "woerter": [
+    1,
+    2
+   ],
+   "teile": [
+    [
+     "כל לשון חרב חרבו אל קרי בר מן ה על",
+     [],
+     "Bei jeder Form von „Schwert“ und „sein Schwert“ liest man אל, außer fünfmal על."
+    ],
+    [
+     "כי הנה בעיר אשר",
+     [
+      "Jer 25:29"
+     ]
+    ],
+    [
+     "חרב על כשדים",
+     [
+      "Jer 50:35"
+     ]
+    ],
+    [
+     "בחרב תפלו על גבול ישראל",
+     [
+      "Ezek 11:10"
+     ]
+    ],
+    [
+     "או חרב אביא",
+     [
+      "Ezek 14:17"
+     ]
+    ],
+    [
+     "חרב עורי ויעל רעו",
+     [
+      "Zech 13:7"
+     ]
+    ]
+   ],
+   "bemerkung": "Das letzte Stichwort weicht vom Bibeltext ab (dort על רעי)."
+  },
+  {
+   "stelle": "50:37",
+   "woerter": [
+    2,
+    3
+   ],
+   "teile": [
+    [
+     "כל לשון סוסים סוסיו הסוסים על בר מן ב אל",
+     [],
+     "Bei jeder Form von „Pferde“, „seine Pferde“, „die Pferde“ steht על, außer zweimal אל."
+    ],
+    [
+     "ויאמר שמטוה",
+     [
+      "2Kgs 9:33"
+     ]
+    ],
+    [
+     "חרב אל סוסיו",
+     [
+      "Jer 50:37"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "50:39",
+   "woerter": [
+    10,
+    11
+   ],
+   "teile": [
+    [
+     "ולא תשב ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "אשה תארש",
+     [
+      "Deut 28:30"
+     ]
+    ],
+    [
+     "ארץ מלחה",
+     [
+      "Jer 17:6"
+     ]
+    ],
+    [
+     "ישבו ציים",
+     [
+      "Jer 50:39"
+     ]
+    ],
+    [
+     "ארבעים שנה",
+     [
+      "Ezek 29:11"
+     ]
+    ]
+   ]
+  }
+ ]
+}

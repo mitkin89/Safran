@@ -1,0 +1,734 @@
+{
+ "mp": [
+  {
+   "stelle": "20:13",
+   "woerter": [
+    1
+   ],
+   "note": "ס י",
+   "de": "Seder 10: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Die Zahl unter dem ס zählt die Leseabschnitte."
+  },
+  {
+   "stelle": "20:14",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:15",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 20:15",
+    "Ps 86:4"
+   ]
+  },
+  {
+   "stelle": "20:15",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:16",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 20:16",
+    "Job 1:1"
+   ],
+   "bemerkung": "„והיה האיש“ ohne „ההוא“ kommt noch viermal vor."
+  },
+  {
+   "stelle": "20:16",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 20:16",
+    "Ezek 26:19"
+   ]
+  },
+  {
+   "stelle": "20:17",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:17",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:18",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 21:15",
+    "Jer 20:18",
+    "Job 7:6"
+   ]
+  },
+  {
+   "stelle": "20:18",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Chr 32:21",
+    "Jer 20:18"
+   ]
+  },
+  {
+   "stelle": "21:1",
+   "woerter": [
+    1
+   ],
+   "note": "ה בטע בסיפ",
+   "de": "Fünfmal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Jer 21:1",
+    "Jer 34:1",
+    "Jer 34:8",
+    "Jer 35:1",
+    "Jer 44:16"
+   ],
+   "bemerkung": "Das Zahlzeichen ה sieht dem ח ähnlich. Gemeint ist der Akzent Tevir."
+  },
+  {
+   "stelle": "21:2",
+   "woerter": [
+    1
+   ],
+   "note": "ל ראש פסוק",
+   "de": "Einmalig am Versanfang.",
+   "belege": []
+  },
+  {
+   "stelle": "21:2",
+   "woerter": [
+    15
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Deut 6:23",
+    "Jer 21:2",
+    "Neh 6:9"
+   ],
+   "bemerkung": "In Dtn 6,23 steht „ואותנו“."
+  },
+  {
+   "stelle": "21:3",
+   "woerter": [
+    5
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "21:4",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "21:4",
+   "woerter": [
+    20,
+    21
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 25:25",
+    "Jer 21:4",
+    "Jer 41:3"
+   ]
+  },
+  {
+   "stelle": "21:5",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "21:5",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: „חזקה“ steht viel öfter, „ובזרוע חזקה“ nur hier."
+  },
+  {
+   "stelle": "21:6",
+   "woerter": [
+    3
+   ],
+   "note": "לד מל",
+   "de": "34-mal plene.",
+   "belege": []
+  },
+  {
+   "stelle": "21:6",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 21:6",
+    "Ezek 38:22"
+   ]
+  },
+  {
+   "stelle": "21:7",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "2Sam 11:1",
+    "2Sam 24:20",
+    "Jer 21:7",
+    "Jer 25:19"
+   ]
+  },
+  {
+   "stelle": "21:7",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Gen 14:16",
+    "Gen 47:21",
+    "Num 13:18",
+    "Deut 2:4",
+    "Josh 6:10",
+    "Judg 9:45",
+    "1Sam 31:9",
+    "2Sam 12:31",
+    "1Chr 10:9",
+    "1Chr 20:3",
+    "Jer 21:7",
+    "Neh 7:5"
+   ]
+  },
+  {
+   "stelle": "21:7",
+   "woerter": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "note": "ד פסוק מן מן ומן",
+   "de": "Vier Verse mit „מן … מן … ומן“.",
+   "belege": [],
+   "bemerkung": "Die Note gilt dem ganzen Vers. Die Stellen nennt die Masora magna."
+  },
+  {
+   "stelle": "21:7",
+   "woerter": [
+    36,
+    37
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "21:7",
+   "woerter": [
+    39,
+    40
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 21:7",
+    "Prov 6:34",
+    "Job 16:13",
+    "Job 27:22"
+   ]
+  },
+  {
+   "stelle": "21:7",
+   "woerter": [
+    41,
+    42
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "21:9",
+   "woerter": [
+    8
+   ],
+   "note": "ד מל בנביא",
+   "de": "Viermal plene in den Propheten.",
+   "belege": [
+    "Judg 11:31",
+    "Jer 5:6",
+    "Jer 21:9",
+    "Ezek 33:30"
+   ],
+   "bemerkung": "Gezählt ist „היוצא“ mit und ohne ו."
+  },
+  {
+   "stelle": "21:9",
+   "woerter": [
+    15
+   ],
+   "note": "וחיה ק",
+   "de": "Zu lesen (Qere): „וחיה“.",
+   "belege": []
+  },
+  {
+   "stelle": "21:11",
+   "woerter": [
+    1
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich zehn Stellen. Vermutlich sind nur die sechs in den Propheten gezählt (2Sam 9,2; 1Kön 10,12; Jes 22,21; 58,1; Jer 21,11; 35,18)."
+  },
+  {
+   "stelle": "21:12",
+   "woerter": [
+    12
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Jer 21:12",
+    "Ps 72:4"
+   ]
+  },
+  {
+   "stelle": "21:12",
+   "woerter": [
+    23
+   ],
+   "note": "מעלליכם ק",
+   "de": "Zu lesen (Qere): „מעלליכם“.",
+   "belege": []
+  },
+  {
+   "stelle": "21:13",
+   "woerter": [
+    15
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [],
+   "bemerkung": "Nach der Masora magna ist die zweite Stelle „במעונות“ in Hi 38,40."
+  },
+  {
+   "stelle": "21:14",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich sechs Stellen (Jer 17,27; 21,14; 43,12; 49,27; 50,32; Am 1,14). Ein Leser las ו (sechs)."
+  },
+  {
+   "stelle": "21:14",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "21:3",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "תאמרון ט",
+     [],
+     "Neunmal."
+    ],
+    [
+     "ויצו",
+     [
+      "Gen 32:5"
+     ]
+    ],
+    [
+     "למלאכים",
+     [
+      "1Sam 11:9"
+     ]
+    ],
+    [
+     "בטחנו דמ",
+     [
+      "2Kgs 18:22"
+     ],
+     "In Könige."
+    ],
+    [
+     "ושיאך",
+     [
+      "2Kgs 19:10"
+     ]
+    ],
+    [
+     "ושיאך",
+     [
+      "Isa 37:10"
+     ]
+    ],
+    [
+     "קשר",
+     [
+      "Isa 8:12"
+     ]
+    ],
+    [
+     "אדניכם",
+     [
+      "2Kgs 19:6"
+     ]
+    ],
+    [
+     "צדקיהו",
+     [
+      "Jer 21:3"
+     ]
+    ],
+    [
+     "אדניכם",
+     [
+      "Isa 37:6"
+     ]
+    ]
+   ],
+   "bemerkung": "„ושיאך“ steht für „ישאך“. Das aramäische „תאמרון“ in Jer 10,11 ist nicht mitgezählt."
+  },
+  {
+   "stelle": "21:7",
+   "woerter": [
+    10,
+    11
+   ],
+   "teile": [
+    [
+     "ואת עבדיו ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ויהי לתשובת הש",
+     [
+      "2Sam 11:1"
+     ]
+    ],
+    [
+     "וישקף ארונה",
+     [
+      "2Sam 24:20"
+     ]
+    ],
+    [
+     "ואחרי כן",
+     [
+      "Jer 21:7"
+     ]
+    ],
+    [
+     "את פרעה",
+     [
+      "Jer 25:19"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "21:7",
+   "woerter": [
+    12,
+    13
+   ],
+   "teile": [
+    [
+     "ואת העם יב וסימנהון",
+     [],
+     "Zwölfmal, und ihre Merkworte."
+    ],
+    [
+     "הרכוש",
+     [
+      "Gen 14:16"
+     ]
+    ],
+    [
+     "העביר",
+     [
+      "Gen 47:21"
+     ]
+    ],
+    [
+     "הישב",
+     [
+      "Num 13:18"
+     ]
+    ],
+    [
+     "צו",
+     [
+      "Deut 2:4"
+     ]
+    ],
+    [
+     "יהושע",
+     [
+      "Josh 6:10"
+     ]
+    ],
+    [
+     "ואבימלך",
+     [
+      "Judg 9:45"
+     ]
+    ],
+    [
+     "ויפשטו דש",
+     [
+      "1Sam 31:9"
+     ],
+     "In Samuel."
+    ],
+    [
+     "וידבקו דדב",
+     [
+      "1Chr 10:9"
+     ],
+     "In der Chronik."
+    ],
+    [
+     "במגרה",
+     [
+      "2Sam 12:31"
+     ]
+    ],
+    [
+     "במגרה",
+     [
+      "1Chr 20:3"
+     ]
+    ],
+    [
+     "עבדיו",
+     [
+      "Jer 21:7"
+     ]
+    ],
+    [
+     "להתיחש",
+     [
+      "Neh 7:5"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Stichwort „וידבקו“ steht schon in 1Chr 10,2, am Anfang desselben Abschnitts."
+  },
+  {
+   "stelle": "21:7",
+   "woerter": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "teile": [
+    [
+     "ד פסוק מן ומן ומן",
+     [],
+     "Vier Verse mit „מן … מן … ומן“."
+    ],
+    [
+     "ויעש יהוה כדבר משה",
+     [
+      "Exod 8:9"
+     ]
+    ],
+    [
+     "ם יקריב מכם",
+     [
+      "Lev 1:2"
+     ]
+    ],
+    [
+     "וממחצית בני ישראל",
+     [
+      "Num 31:30"
+     ]
+    ],
+    [
+     "ואחרי כן נאם יי",
+     [
+      "Jer 21:7"
+     ]
+    ]
+   ],
+   "bemerkung": "Im Kopf steht „מן ומן ומן“, in der Masora parva richtig „מן מן ומן“. Vor „יקריב“ steht nur ein ם, wohl für „אדם“."
+  },
+  {
+   "stelle": "21:13",
+   "woerter": [
+    15
+   ],
+   "teile": [
+    [
+     "ומי יבוא במעונותינו",
+     [
+      "Jer 21:13"
+     ],
+     "„Wer kommt in unsere Wohnungen?“"
+    ],
+    [
+     "כי ישחו במעונות",
+     [
+      "Job 38:40"
+     ]
+    ],
+    [
+     "שלמ דשלמ",
+     [],
+     "Ganz plene."
+    ],
+    [
+     "ומענתי טרפה",
+     [
+      "Nah 2:13"
+     ]
+    ],
+    [
+     "חס דחס",
+     [],
+     "Ganz defektiv."
+    ],
+    [
+     "ואל מעונתם ירבצון",
+     [
+      "Ps 104:22"
+     ]
+    ],
+    [
+     "מל דחס",
+     [],
+     "Erst plene, dann defektiv."
+    ],
+    [
+     "תשכח מעונים כתב",
+     [],
+     "[ … ] geschrieben.",
+     "partial"
+    ],
+    [
+     "ושאר קריי מענות כת",
+     [],
+     "Und die übrigen [ … ] sind „מענות“ geschrieben.",
+     "partial"
+    ]
+   ],
+   "bemerkung": "Die Note ordnet die Schreibungen von „מעונות“. Der Schluss ist nicht sicher aufzulösen; ein Leser las „ותשכון מעונתם“ und dachte an Hi 37,8.",
+   "unsicher": true
+  },
+  {
+   "stelle": "22:5",
+   "woerter": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "teile": [
+    [
+     "בי נשבעתי נאם יהוה ב וסימנהון",
+     [],
+     "Zweimal, und ihre Merkworte."
+    ],
+    [
+     "ויאמר בי נשבעתי נאם יהוה",
+     [
+      "Gen 22:16"
+     ]
+    ],
+    [
+     "ואם לא תשמעו",
+     [
+      "Jer 22:5"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Wort steht auf der nächsten Seite."
+  }
+ ]
+}

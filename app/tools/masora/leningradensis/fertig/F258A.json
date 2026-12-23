@@ -1,0 +1,694 @@
+{
+ "mp": [
+  {
+   "stelle": "23:16",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Buchstabe ist klein und verwischt (י, vielleicht ו). על דברי steht 15-mal in 14 Versen, davon neunmal außerhalb der Chronik."
+  },
+  {
+   "stelle": "23:17",
+   "woerter": [
+    2
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Num 6:23",
+    "1Sam 2:30",
+    "Jer 23:17"
+   ]
+  },
+  {
+   "stelle": "23:17",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: וכל הלך steht in dieser Schreibung nur hier, plene (וכל הולך) noch Lev 11,27 und 11,42."
+  },
+  {
+   "stelle": "23:18",
+   "woerter": [
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Sam 24:16",
+    "Jer 23:18",
+    "Lam 3:50"
+   ]
+  },
+  {
+   "stelle": "23:18",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Judg 9:7",
+    "Isa 42:23",
+    "Jer 23:18"
+   ]
+  },
+  {
+   "stelle": "23:18",
+   "woerter": [
+    13
+   ],
+   "note": "דברו ק",
+   "de": "Zu lesen (Qere): „דברו“.",
+   "belege": []
+  },
+  {
+   "stelle": "23:19",
+   "woerter": [
+    2
+   ],
+   "note": "ב כת ס",
+   "de": "Zweimal mit ס geschrieben.",
+   "belege": [
+    "Jer 23:19",
+    "Jer 30:23"
+   ]
+  },
+  {
+   "stelle": "23:20",
+   "woerter": [
+    2
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Blass, die Buchstaben gehen ineinander (vielleicht יא). Die Zahl passt nicht: לא ישוב steht 16-mal."
+  },
+  {
+   "stelle": "23:20",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "אף יהוה allein steht viel öfter. Vermutlich ist die Wendung אף יהוה עד עשתו gemeint; sie steht zweimal: Jer 23,20 und 30,24."
+  },
+  {
+   "stelle": "23:21",
+   "woerter": [
+    1
+   ],
+   "note": "ט ראש פסו בסיפ",
+   "de": "Neunmal am Versanfang in diesem Buch.",
+   "belege": [
+    "Jer 10:16",
+    "Jer 15:17",
+    "Jer 16:2",
+    "Jer 23:20",
+    "Jer 23:21",
+    "Jer 30:24",
+    "Jer 31:32",
+    "Jer 44:10",
+    "Jer 51:19"
+   ]
+  },
+  {
+   "stelle": "23:22",
+   "woerter": [
+    4
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "23:23",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:23",
+   "woerter": [
+    2
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Deut 32:17",
+    "Jer 23:23"
+   ]
+  },
+  {
+   "stelle": "23:23",
+   "woerter": [
+    8
+   ],
+   "note": "ה חס וכל אורית כות",
+   "de": "Fünfmal defektiv, und in der ganzen Tora ebenso.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Außerhalb der Tora finden sich nur vier defektive Stellen: 1 Sam 26,13; Jes 57,9; Jer 23,23; Ps 38,12. Das letzte Zeichen von אורית ist nicht deutlich."
+  },
+  {
+   "stelle": "23:24",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 23:24",
+    "Ps 10:8",
+    "Ps 64:5"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Artikel."
+  },
+  {
+   "stelle": "23:26",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 23:26",
+    "Jer 23:32"
+   ]
+  },
+  {
+   "stelle": "23:26",
+   "woerter": [
+    9
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Defektiv ohne י steht תרמת nur hier. Jer 14,14 ist ותרמות geschrieben und wird ותרמית gelesen."
+  },
+  {
+   "stelle": "23:28",
+   "woerter": [
+    1
+   ],
+   "note": "ב רא פסו",
+   "de": "Zweimal am Versanfang.",
+   "belege": [
+    "Jer 23:28",
+    "Jer 28:9"
+   ]
+  },
+  {
+   "stelle": "23:28",
+   "woerter": [
+    11
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Num 11:23",
+    "2Sam 19:44",
+    "1Kgs 6:12",
+    "1Kgs 17:1",
+    "Isa 55:11",
+    "Isa 66:2",
+    "Jer 1:12",
+    "Jer 23:28",
+    "Jer 23:29",
+    "Jer 29:10",
+    "Job 29:22",
+    "Jonah 4:2"
+   ],
+   "bemerkung": "Jer 23,28 zählt doppelt."
+  },
+  {
+   "stelle": "23:28",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 5:12",
+    "Jer 23:28"
+   ]
+  },
+  {
+   "stelle": "23:29",
+   "woerter": [
+    3
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Num 11:23",
+    "2Sam 19:44",
+    "1Kgs 6:12",
+    "1Kgs 17:1",
+    "Isa 55:11",
+    "Isa 66:2",
+    "Jer 1:12",
+    "Jer 23:28",
+    "Jer 23:29",
+    "Jer 29:10",
+    "Job 29:22",
+    "Jonah 4:2"
+   ],
+   "bemerkung": "Dieselbe Note wie zu 23,28; dieser Vers zählt doppelt."
+  },
+  {
+   "stelle": "23:30",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ג כת כן",
+   "de": "Dreimal so geschrieben.",
+   "belege": [
+    "Jer 14:15",
+    "Jer 23:15",
+    "Jer 23:30"
+   ],
+   "bemerkung": "Gezählt ist על הנבאים in dieser Schreibung (ohne zweites י)."
+  },
+  {
+   "stelle": "23:32",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 23:26",
+    "Jer 23:32"
+   ]
+  },
+  {
+   "stelle": "23:32",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Kgs 13:11",
+    "Jer 23:32"
+   ]
+  },
+  {
+   "stelle": "23:32",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Der Kringel über בשקריהם ist zugelaufen; auch das folgende ובפחזותם kommt nur hier vor."
+  },
+  {
+   "stelle": "23:32",
+   "woerter": [
+    19
+   ],
+   "note": "ל ומל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "23:33",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:34",
+   "woerter": [
+    1
+   ],
+   "note": "ג ראש פסו",
+   "de": "Dreimal am Versanfang.",
+   "belege": [
+    "Deut 13:6",
+    "Jer 23:34",
+    "Ezek 14:9"
+   ]
+  },
+  {
+   "stelle": "23:35",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 21:14",
+    "Deut 22:26",
+    "Isa 34:14",
+    "Jer 23:35",
+    "Prov 29:5"
+   ]
+  },
+  {
+   "stelle": "23:36",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:37",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 30:19",
+    "Jer 23:37"
+   ]
+  },
+  {
+   "stelle": "23:38",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:38",
+   "woerter": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "כא",
+   "de": "21-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: לכן כה אמר יהוה steht in Jeremia 26-mal, im ganzen Tanach 34-mal."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "23:18",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "וירא ג וסימנהון",
+     [],
+     "Dreimal; ihre Merkworte:"
+    ],
+    [
+     "והיה יהוה לדין ושפט",
+     [
+      "1Sam 24:16"
+     ]
+    ],
+    [
+     "וירא וישמע את דברו",
+     [
+      "Jer 23:18"
+     ]
+    ],
+    [
+     "עד ישקיף וירא",
+     [
+      "Lam 3:50"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "23:19",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "מתחולל ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "הנה סערת יהוה",
+     [
+      "Jer 23:19"
+     ]
+    ],
+    [
+     "כל ימי רשע הוא מתחולל",
+     [
+      "Job 15:20"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "23:24",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "אם ח ראש פסוקין בסיפרא",
+     [],
+     "Achtmal am Versanfang in diesem Buch."
+    ],
+    [
+     "תשוב ישראל",
+     [
+      "Jer 4:1"
+     ]
+    ],
+    [
+     "יצאתי",
+     [
+      "Jer 14:18"
+     ]
+    ],
+    [
+     "ימושו",
+     [
+      "Jer 31:36"
+     ]
+    ],
+    [
+     "אם עוננו ענו",
+     [
+      "Jer 14:7"
+     ]
+    ],
+    [
+     "יסתר איש",
+     [
+      "Jer 23:24"
+     ]
+    ],
+    [
+     "שוב",
+     [
+      "Jer 42:10"
+     ]
+    ],
+    [
+     "טוב",
+     [
+      "Jer 42:6"
+     ]
+    ],
+    [
+     "בצרים",
+     [
+      "Jer 49:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "23:28",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "לתבן ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ויפץ העם בכל ארץ",
+     [
+      "Exod 5:12"
+     ]
+    ],
+    [
+     "ואשר דברי אתו",
+     [
+      "Jer 23:28"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "23:32",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "ויספרום ב ומל",
+     [],
+     "Zweimal, und plene."
+    ],
+    [
+     "ויספרום לאביהם",
+     [
+      "1Kgs 13:11"
+     ]
+    ],
+    [
+     "ויתעם",
+     [
+      "Jer 23:32"
+     ]
+    ]
+   ],
+   "bemerkung": "Das letzte Stichwort sieht wie ויתעם aus; im Text steht ויתעו."
+  },
+  {
+   "stelle": "23:34",
+   "woerter": [
+    12,
+    13
+   ],
+   "teile": [
+    [
+     "ועל ביתו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "על עבדך ועל",
+     [
+      "2Sam 7:25"
+     ]
+    ],
+    [
+     "וחביר",
+     [
+      "1Chr 17:23"
+     ],
+     "Und die Parallelstelle."
+    ],
+    [
+     "והנביא",
+     [
+      "Jer 23:34"
+     ]
+    ]
+   ],
+   "bemerkung": "וחביר (abgekürzt für וחבירו) verweist auf die Parallelstelle in der Chronik."
+  },
+  {
+   "stelle": "23:35",
+   "woerter": [
+    4,
+    5
+   ],
+   "teile": [
+    [
+     "על רעהו ה וסימנהון",
+     [],
+     "Fünfmal; ihre Merkworte:"
+    ],
+    [
+     "וכי יזיד איש על רעהו להרגו",
+     [
+      "Exod 21:14"
+     ]
+    ],
+    [
+     "כי כאשר יקום",
+     [
+      "Deut 22:26"
+     ]
+    ],
+    [
+     "ושעיר",
+     [
+      "Isa 34:14"
+     ]
+    ],
+    [
+     "כה תאמרון איש על רעהו",
+     [
+      "Jer 23:35"
+     ]
+    ],
+    [
+     "גבר מחליק",
+     [
+      "Prov 29:5"
+     ]
+    ]
+   ],
+   "bemerkung": "Die Stichworte weichen in der Schreibung vom Text ab (dort יזד und תאמרו)."
+  },
+  {
+   "stelle": "23:37",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "ענך ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "כשמעתו ענך",
+     [
+      "Isa 30:19"
+     ]
+    ],
+    [
+     "כה תאמר",
+     [
+      "Jer 23:37"
+     ]
+    ]
+   ]
+  }
+ ]
+}

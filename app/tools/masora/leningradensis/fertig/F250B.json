@@ -1,0 +1,785 @@
+{
+ "mp": [
+  {
+   "stelle": "8:10",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:11",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "In Jer 6,14 steht וירפאו mit א."
+  },
+  {
+   "stelle": "8:11",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: נְקַלָּה steht zweimal (Jer 6,14; 8,11), dazu נִקְלֶה in Ps 38,8 und Spr 12,9."
+  },
+  {
+   "stelle": "8:11",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "1Chr 12:19",
+    "Isa 26:3",
+    "Isa 57:19",
+    "Jer 6:14",
+    "Jer 8:11"
+   ]
+  },
+  {
+   "stelle": "8:11",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Jer 6:14",
+    "Jer 8:11",
+    "Jer 30:5",
+    "Ezek 13:10",
+    "Ezek 13:16"
+   ]
+  },
+  {
+   "stelle": "8:12",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:12",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "כ בסופ פסוק",
+   "de": "20-mal am Versende.",
+   "belege": []
+  },
+  {
+   "stelle": "8:13",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:14",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 8:14",
+    "Jer 35:11"
+   ]
+  },
+  {
+   "stelle": "8:14",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:15",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 8:15",
+    "Jer 14:19"
+   ]
+  },
+  {
+   "stelle": "8:15",
+   "woerter": [
+    6
+   ],
+   "note": "ל כת ה",
+   "de": "Einmalig, mit ה geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "8:16",
+   "woerter": [
+    11
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "2Kgs 11:19",
+    "2Chr 29:18",
+    "Jer 8:16"
+   ],
+   "bemerkung": "Gezählt ist die Form וַיָּבוֹאוּ; וְיָבוֹאוּ in Ez 33,31 gehört nicht dazu."
+  },
+  {
+   "stelle": "8:16",
+   "woerter": [
+    14
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Jer 8:16",
+    "Jer 47:2",
+    "Ps 24:1"
+   ]
+  },
+  {
+   "stelle": "8:18",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:18",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Ein zweites ל steht links neben dem ersten, ohne eigenen Kringel. Vermutlich gilt es עלי יגון, das nur hier steht."
+  },
+  {
+   "stelle": "8:18",
+   "woerter": [
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 1:5",
+    "Jer 8:18",
+    "Lam 1:22"
+   ]
+  },
+  {
+   "stelle": "8:19",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 33:17",
+    "Jer 8:19"
+   ]
+  },
+  {
+   "stelle": "8:19",
+   "woerter": [
+    17
+   ],
+   "note": "ל וכת כן",
+   "de": "Einmalig, und so geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "8:23",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Judg 11:37",
+    "Jer 8:23"
+   ]
+  },
+  {
+   "stelle": "9:1",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 19:23",
+    "Jer 9:1"
+   ]
+  },
+  {
+   "stelle": "9:2",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "9:2",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ב בלש",
+   "de": "Zweimal in verschiedener Bedeutung.",
+   "belege": [
+    "Jer 9:2",
+    "1Chr 4:41"
+   ],
+   "bemerkung": "In 1 Chr 4,41 bedeutet dieselbe Buchstabenfolge „denn Weide“. Zu einem weiteren Kringel zwischen אל und רעה fehlt eine eigene Note."
+  },
+  {
+   "stelle": "9:2",
+   "woerter": [
+    14
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Josh 2:5",
+    "1Sam 14:41",
+    "1Kgs 20:18",
+    "Isa 48:1",
+    "Jer 9:2",
+    "Ezek 15:7",
+    "Ezek 36:20"
+   ],
+   "bemerkung": "Sehr blass. Gezählt ist die Form יָצָאוּ mit Qamets; in 1 Kön 20,18 steht sie zweimal."
+  },
+  {
+   "stelle": "9:3",
+   "woerter": [
+    12
+   ],
+   "note": "ב חד מל",
+   "de": "Zweimal, einmal plene.",
+   "belege": [
+    "Jer 9:3",
+    "Jer 17:9"
+   ]
+  },
+  {
+   "stelle": "9:4",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "9:4",
+   "woerter": [
+    9
+   ],
+   "note": "ב וכל נא דכות",
+   "de": "Zweimal, und alle Stellen mit נא ebenso.",
+   "belege": [
+    "Isa 59:13",
+    "Jer 9:4"
+   ],
+   "bemerkung": "Gezählt ist die Form דַּבֶּר."
+  },
+  {
+   "stelle": "9:5",
+   "woerter": [
+    1
+   ],
+   "note": "ל רא פס",
+   "de": "Einmalig am Versanfang.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die unteren Zeichen sind verblasst; ein Leser las ל ח מכ (achtmal steht מכון שבתך)."
+  },
+  {
+   "stelle": "9:6",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "note": "ד מיוחד",
+   "de": "Viermal in dieser Form.",
+   "belege": [
+    "Jer 9:6",
+    "Jer 11:22",
+    "Jer 23:15",
+    "Jer 25:8"
+   ],
+   "bemerkung": "Gezählt sind die Stellen ohne folgendes אלהי ישראל."
+  },
+  {
+   "stelle": "9:6",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 9:6",
+    "Zech 13:9"
+   ]
+  },
+  {
+   "stelle": "9:7",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "שחוט ק",
+   "de": "Zu lesen (Qere): „שחוט“.",
+   "belege": []
+  },
+  {
+   "stelle": "9:7",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ל וכל זהב שחוט דכות",
+   "de": "Einmalig, und alle Stellen mit זהב שחוט ebenso.",
+   "belege": []
+  },
+  {
+   "stelle": "9:7",
+   "woerter": [
+    12
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Josh 9:16",
+    "Jer 9:7",
+    "Prov 26:24"
+   ]
+  },
+  {
+   "stelle": "9:8",
+   "woerter": [
+    11
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Gen 41:38",
+    "Judg 18:4",
+    "2Sam 11:25",
+    "1Kgs 14:5",
+    "Isa 56:12",
+    "Jer 5:9",
+    "Jer 5:29",
+    "Jer 9:8"
+   ]
+  },
+  {
+   "stelle": "9:9",
+   "woerter": [
+    18
+   ],
+   "note": "ל בסיפ",
+   "de": "Einmalig in diesem Buch.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "8:13",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "אסף ג וחסירין",
+     [],
+     "Dreimal, und defektiv geschrieben."
+    ],
+    [
+     "אסף אסיפם",
+     [
+      "Jer 8:13"
+     ]
+    ],
+    [
+     "אאסף",
+     [
+      "Mic 2:12"
+     ]
+    ],
+    [
+     "אסף",
+     [
+      "Zeph 1:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "8:14",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "ונבוא ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "האספו ונבואה",
+     [
+      "Jer 8:14"
+     ]
+    ],
+    [
+     "ונאמר באו ונבוא",
+     [
+      "Jer 35:11"
+     ]
+    ]
+   ],
+   "bemerkung": "Im ersten Stichwort steht ונבואה wie in Jer 4,5; gemeint ist ונבוא in Jer 8,14."
+  },
+  {
+   "stelle": "8:16",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "ויבואו ג מל",
+     [],
+     "Dreimal plene."
+    ],
+    [
+     "דרך שער הר דמלכים",
+     [
+      "2Kgs 11:19"
+     ]
+    ],
+    [
+     "ארץ ומלואה",
+     [
+      "Jer 8:16"
+     ]
+    ],
+    [
+     "ויבואו פנימה",
+     [
+      "2Chr 29:18"
+     ]
+    ]
+   ],
+   "bemerkung": "הר ist Abkürzung für הרצים; דמלכים heißt „im Buch der Könige“."
+  },
+  {
+   "stelle": "8:16",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "ומלואה ג מל",
+     [],
+     "Dreimal plene."
+    ],
+    [
+     "ויבואו ויאכלו ארץ ומלואה",
+     [
+      "Jer 8:16"
+     ]
+    ],
+    [
+     "וישבו",
+     [
+      "Jer 47:2"
+     ]
+    ],
+    [
+     "וישבי בה",
+     [
+      "Ps 24:1"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Das zweite Stichwort ist wohl verschrieben für וישטפו (Jer 47,2)."
+  },
+  {
+   "stelle": "8:19",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "מרחקים ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ותראינה ארץ מרחקים",
+     [
+      "Isa 33:17"
+     ]
+    ],
+    [
+     "היהוה אין בציון",
+     [
+      "Jer 8:19"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "8:19",
+   "woerter": [
+    18
+   ],
+   "teile": [
+    [
+     "בהבלי ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "מדוע הכעסוני",
+     [
+      "Jer 8:19"
+     ]
+    ],
+    [
+     "היש",
+     [
+      "Jer 14:22"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "8:23",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "עיני כי",
+     [],
+     "30-mal."
+    ],
+    [
+     "ואשימה עיני",
+     [
+      "Gen 44:21"
+     ]
+    ],
+    [
+     "ועיני מקור דמעה",
+     [
+      "Jer 8:23"
+     ]
+    ],
+    [
+     "נשבה",
+     [
+      "Jer 13:17"
+     ]
+    ],
+    [
+     "ושמתי עיני",
+     [
+      "Jer 24:6"
+     ]
+    ],
+    [
+     "ואשים",
+     [
+      "Jer 40:4"
+     ]
+    ],
+    [
+     "אגרע",
+     [
+      "Ezek 5:11"
+     ]
+    ],
+    [
+     "בחמה",
+     [
+      "Ezek 8:18"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "Ezek 9:10"
+     ]
+    ],
+    [
+     "כדרכיך",
+     [
+      "Ezek 7:9"
+     ]
+    ],
+    [
+     "כי דרכיך",
+     [
+      "Ezek 7:4"
+     ]
+    ],
+    [
+     "ותחס עיני",
+     [
+      "Ezek 20:17"
+     ]
+    ],
+    [
+     "ושמתי",
+     [
+      "Amos 9:4"
+     ]
+    ],
+    [
+     "מכעס עיני",
+     [
+      "Ps 6:8"
+     ]
+    ],
+    [
+     "בכעס",
+     [
+      "Ps 31:10"
+     ]
+    ],
+    [
+     "איעצה עליך",
+     [
+      "Ps 32:8"
+     ]
+    ],
+    [
+     "הצילני",
+     [
+      "Ps 54:9"
+     ]
+    ],
+    [
+     "דאבה מני",
+     [
+      "Ps 88:10"
+     ]
+    ],
+    [
+     "בשורי בקמים עלי",
+     [
+      "Ps 92:12"
+     ]
+    ],
+    [
+     "חלצת",
+     [
+      "Ps 116:8"
+     ]
+    ],
+    [
+     "ותשוב",
+     [
+      "Job 7:7"
+     ]
+    ],
+    [
+     "ראתה",
+     [
+      "Job 13:1"
+     ]
+    ],
+    [
+     "ובהמרותם",
+     [
+      "Job 17:2"
+     ]
+    ],
+    [
+     "ותכה מכעס",
+     [
+      "Job 17:7"
+     ]
+    ],
+    [
+     "דלפה עיני",
+     [
+      "Job 16:20"
+     ]
+    ],
+    [
+     "ראתך",
+     [
+      "Job 42:5"
+     ]
+    ],
+    [
+     "ירדה מים שנים בפסוק",
+     [
+      "Lam 1:16"
+     ],
+     "Zweimal im Vers."
+    ],
+    [
+     "נגרה ולא",
+     [
+      "Lam 3:49"
+     ]
+    ],
+    [
+     "עללה",
+     [
+      "Lam 3:51"
+     ]
+    ],
+    [
+     "פלגי מים",
+     [
+      "Lam 3:48"
+     ]
+    ]
+   ],
+   "bemerkung": "Die Zahl 30 ist hier als כי (20 + 10) geschrieben. וחבירו („und sein Gefährte“) meint eine weitere Stelle mit fast gleichem Wortlaut."
+  }
+ ]
+}

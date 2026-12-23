@@ -1,0 +1,30 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	23:39	3	ונשיתי	ל			sicher	
+mp	1	23:39	5	נשא	ל			sicher	So punktiert nur hier.
+mp	1	23:39	8,9	ואת העיר	ח		Ri 1,8; Ri 18,27; 2 Kön 20,6; Jes 38,6; Jer 19,11; Jer 23,39; Jer 26,6; Jer 38,23	sicher	Zahl geht auf.
+mp	1	24:1	7	מועדים	ל ומל			sicher	Plene (Dan 12,7 ist מוֹעדים).
+mp	1	24:1	30	ויבאם	ל חס			sicher	
+mp	1	24:2	15	תאכלנה	ד		Jer 24,2; Jer 24,3; Jer 24,8; Jer 29,17	sicher	Mit לא davor; vgl. Masora magna oben.
+mp	1	24:3	14	והרעות	ג		Gen 41,20; Gen 41,27; Jer 24,3	sicher	Gen 41,27 defektiv.
+mp	1	24:3	19	תאכלנה	ד		Jer 24,2; Jer 24,3; Jer 24,8; Jer 29,17	sicher	
+mp	2	24:6	9	ובניתים	ב		Jer 24,6; Jer 33,7	sicher	Die zweite Note daneben (ל) gehört zu Spalte 3 (25,1).
+mp	2	24:6	12	ונטעתים	ג		Jer 24,6; Jer 32,41; Am 9,15	sicher	
+mp	2	24:7	1,2	ונתתי להם	ד			unsicher	Buchstabe ohne Punkt, unmittelbar über dem Seder-ס (wohl ד). ונתתי להם steht sechsmal in fünf Versen, mit לב viermal: Jer 24,7; Jer 32,39; Ez 11,19 (zweimal).
+mp	2	24:7	4	לדעת	ס יב	Seder 12		sicher	Großes ס mit Zahl יב am rechten Rand; reicht über die Zeilen 24,7 אתוש ונתתי … bis לדעת אתי. Sederbeginn vermutlich 24,7.
+mp	2	24:7	17	ישבו	ג		1 Kön 8,47; 2 Chr 6,38; Jer 24,7	sicher	Zählt „Umkehr mit dem Herzen“, vgl. Masora magna unten. Auf gleicher Höhe trägt in Spalte 3 auch אמון (25,3) einen Kringel; בן אמון steht ebenfalls dreimal (Jer 1,2; Jer 25,3; Zef 1,1).
+mp	2	24:8	5	תאכלנה	ד		Jer 24,2; Jer 24,3; Jer 24,8; Jer 29,17	sicher	
+mp	2	24:8	19,20	ואת שארית	ב		Jer 24,8; Jer 25,20	sicher	Kringel zwischen den Wörtern.
+mp	2	24:8	25	והישבים	ג		1 Chr 9,2; 2 Chr 30,25; Jer 24,8	sicher	Vgl. Masora magna unten. In 24,8 auch über כן אתן ein Kringel, ohne eigene Note.
+mp	2	24:9	3	לזעוה	לזעוה ק			sicher	Qere; Ketiv לזועה.
+mp	2	24:10	3,4,5,6	את החרב את הרעב	ב		Jer 24,10; Jer 29,17	sicher	Drei Kringel über der Wortgruppe את החרב את הרעב; vgl. Masora magna unten.
+mp	3	25:1	4,5	על ירמיהו	ד		Jer 18,18; Jer 25,1; Jer 37,15; Jer 39,11	sicher	Vgl. Masora magna unten.
+mp	3	25:1	19	הראשנית	ל			sicher	
+mp	3	25:3	23	אשכים	ג מל בליש	dreimal plene in dieser Form		sicher	Im Text vier Stellen: Jer 25,3; Jer 35,15; Jer 44,4; Spr 27,14. Die Masora magna nennt drei, ohne 35,15.
+mp	3	25:5	17,18,19,20	למן עולם ועד עולם	ב		Jer 7,7; Jer 25,5	sicher	Kringel unter/zwischen למן und עולם.
+mm	oben	24:1	22,23	ואת שרי	ואת שרי ג יורם צעירה דמלכים ויראני יהוה והנה שני ויעבר יהורם צעירה דדבר ימים		ואת שרי ג | יורם צעירה דמלכים = 2 Kön 8,21 | ויראני יהוה והנה שני = Jer 24,1 | ויעבר יהורם צעירה דדבר ימים = 2 Chr 21,9	sicher	Handschrift ויראני, im Text הראני. Keine mp-Note am Wort (das Zeichen vor ואת ist Telischa).
+mm	oben	24:2	15	תאכלנה	תאכלנה ד הדוד אחד ושלאחריו והשערים אשר לא וכתאנים		תאכלנה ד | הדוד אחד = Jer 24,2 | ושלאחריו = Jer 24,3 | והשערים אשר לא = Jer 29,17 | וכתאנים = Jer 24,8	sicher	ושלאחריו = „und der folgende Vers“.
+mm	oben	25:3	23	אשכים	אשכים השכים ג מל וסימנהון מן שלש עשרה ואשלח דאל נא מברך רעהו	dreimal plene	אשכים השכים ג מל | מן שלש עשרה = Jer 25,3 | ואשלח דאל נא = Jer 44,4 | מברך רעהו = Spr 27,14	sicher	Im Text ist auch Jer 35,15 plene.
+mm	unten	24:7	17	ישבו	שיבה לבם ג והשיבו אל לבם דמלכים כי ישבו אלי בכל לבם ישבו אליך בכל דברי הימים		שיבה לבם ג | והשיבו אל לבם דמלכים = 1 Kön 8,47 | כי ישבו אלי בכל לבם = Jer 24,7 | ישבו אליך בכל דברי הימים = 2 Chr 6,38	unsicher	Kopf „Umkehr ihres Herzens dreimal“ (שיבה oder שובה). Zuordnung der Chronikstelle nach בכל לבם (ושבו אליך בכל לבם).
+mm	unten	24:8	25	והישבים	והישבים ג בארץ מצרים והישבים ביהודה הראשנים אשר		והישבים ג | בארץ מצרים = Jer 24,8 | והישבים ביהודה = 2 Chr 30,25 | הראשנים אשר = 1 Chr 9,2	sicher	
+mm	unten	24:10	3,4,5,6	את החרב את הרעב	את החרב את הרעב ב ושלחתי בם את משלח בם את החרב		את החרב את הרעב ב | ושלחתי בם את = Jer 24,10 | משלח בם את החרב = Jer 29,17	sicher	
+mm	unten	25:1	4,5	על ירמיהו	על ירמיהו ד וסימנהון לכו ונחשבה על ירמ הראשנית לנבוכדנאצר ויקצפו השרים ויצו		על ירמיהו ד | לכו ונחשבה על ירמ = Jer 18,18 | הראשנית לנבוכדנאצר = Jer 25,1 | ויקצפו השרים = Jer 37,15 | ויצו = Jer 39,11	sicher	Name in der Note mit נ geschrieben, im Text נבוכדראצר.

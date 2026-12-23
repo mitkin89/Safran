@@ -34,4 +34,4 @@ Each source response has a SHA-256 recorded in
 These notes do not come from Corpus Masoreticum. They are Safran's own AI-assisted
 reading from photographs of the manuscript, not yet reviewed by a specialist; see
 `tools/masora/leningradensis/README.md`. No photograph is included, only a link to
-the image on the Heidelberg server.
+the image at Sefaria.

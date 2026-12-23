@@ -1,0 +1,726 @@
+{
+ "mp": [
+  {
+   "stelle": "29:8",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "note": "ב בט בסיפ",
+   "de": "Zweimal mit diesem Akzent in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Mit denselben Akzenten finden sich in Jeremia drei Stellen (16,9; 29,8; 51,33)."
+  },
+  {
+   "stelle": "29:8",
+   "woerter": [
+    21
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:9",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 3:10",
+    "Jer 29:9"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Schwa unter dem Bet; die Masora magna dazu steht auf der vorigen Seite."
+  },
+  {
+   "stelle": "29:10",
+   "woerter": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "ו בטע בסיפ",
+   "de": "Sechsmal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Jer 4:27",
+    "Jer 10:18",
+    "Jer 29:10",
+    "Jer 30:5",
+    "Jer 32:42",
+    "Jer 48:40"
+   ]
+  },
+  {
+   "stelle": "29:10",
+   "woerter": [
+    16
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Num 11:23",
+    "2Sam 19:44",
+    "1Kgs 6:12",
+    "1Kgs 17:1",
+    "Isa 55:11",
+    "Isa 66:2",
+    "Jer 1:12",
+    "Jer 23:28",
+    "Jer 23:29",
+    "Jer 29:10",
+    "Jonah 4:2",
+    "Job 29:22"
+   ],
+   "bemerkung": "In Jer 23,28 steht das Wort zweimal."
+  },
+  {
+   "stelle": "29:11",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 20:6",
+    "Deut 31:27",
+    "Jer 29:11"
+   ],
+   "bemerkung": "Auch zwischen „כי“ und „אנכי“ steht ein Kringel; mit „כי“ wären es nur zwei Stellen."
+  },
+  {
+   "stelle": "29:11",
+   "woerter": [
+    5
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: So geschrieben findet sich das Wort im Bibeltext nur hier."
+  },
+  {
+   "stelle": "29:12",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:13",
+   "woerter": [
+    5
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "29:14",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "שבותכם ק",
+   "de": "Zu lesen (Qere): „שבותכם“.",
+   "belege": []
+  },
+  {
+   "stelle": "29:14",
+   "woerter": [
+    14
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "1Sam 7:16",
+    "Jer 29:14"
+   ]
+  },
+  {
+   "stelle": "29:15",
+   "woerter": [
+    7
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "bemerkung": "Die Form בבלה steht 28-mal; mitgezählt ist wohl מבבלה (Jer 27,16)."
+  },
+  {
+   "stelle": "29:16",
+   "woerter": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "ז בטע בסיפ",
+   "de": "Siebenmal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Jer 4:3",
+    "Jer 16:3",
+    "Jer 16:5",
+    "Jer 22:6",
+    "Jer 29:16",
+    "Jer 31:7",
+    "Jer 49:12"
+   ]
+  },
+  {
+   "stelle": "29:16",
+   "woerter": [
+    14
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl geht nicht einfach auf: Plene steht das Wort im Bibeltext öfter. Die Masora magna am unteren Rand nennt Einschränkungen."
+  },
+  {
+   "stelle": "29:17",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Verbindung steht nur hier, „משלח“ in dieser Form siebenmal."
+  },
+  {
+   "stelle": "29:17",
+   "woerter": [
+    19,
+    20
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 24:2",
+    "Jer 24:3",
+    "Jer 24:8",
+    "Jer 29:17"
+   ]
+  },
+  {
+   "stelle": "29:18",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Jer 27:13",
+    "Jer 29:18",
+    "Jer 38:2",
+    "Jer 42:17",
+    "Jer 42:22",
+    "Jer 44:12",
+    "Jer 44:13",
+    "Ezek 6:11"
+   ]
+  },
+  {
+   "stelle": "29:18",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "לזעוה ק",
+   "de": "Zu lesen (Qere): „לזעוה“.",
+   "belege": []
+  },
+  {
+   "stelle": "29:19",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 18:19",
+    "Jer 29:19",
+    "Jer 35:13"
+   ]
+  },
+  {
+   "stelle": "29:20",
+   "woerter": [
+    10
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "bemerkung": "Die Form בבלה steht 28-mal; mitgezählt ist wohl מבבלה (Jer 27,16)."
+  },
+  {
+   "stelle": "29:21",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 27:12",
+    "Jer 29:21"
+   ],
+   "bemerkung": "In Jer 27,12 steht der Name in der kürzeren Form „צדקיה“."
+  },
+  {
+   "stelle": "29:21",
+   "woerter": [
+    21
+   ],
+   "note": "יו חס בסיפ",
+   "de": "16-mal defektiv in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich in Jeremia 17 defektive Stellen. Die Lesung יז (17) ist weniger wahrscheinlich."
+  },
+  {
+   "stelle": "29:22",
+   "woerter": [
+    8
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "2Kgs 25:28",
+    "Isa 48:14",
+    "Jer 29:22",
+    "Jer 51:44",
+    "Jer 52:32",
+    "Ezra 5:17",
+    "Ezra 6:1",
+    "2Chr 36:7"
+   ]
+  },
+  {
+   "stelle": "29:22",
+   "woerter": [
+    10
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Gen 48:20",
+    "Jer 29:22"
+   ]
+  },
+  {
+   "stelle": "29:22",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:23",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 29:23",
+    "Ps 28:3"
+   ]
+  },
+  {
+   "stelle": "29:23",
+   "woerter": [
+    15
+   ],
+   "note": "לה מל",
+   "de": "35-mal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich 28 Stellen."
+  },
+  {
+   "stelle": "29:23",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Note ist blass, das Bezugswort nicht sicher. Zu „צויתם“ passt die Zahl nicht: So punktiert findet sich das Wort viermal."
+  },
+  {
+   "stelle": "29:23",
+   "woerter": [
+    18,
+    19,
+    20
+   ],
+   "note": "היודע ק",
+   "de": "Zu lesen (Qere): „היודע“.",
+   "belege": []
+  },
+  {
+   "stelle": "29:24",
+   "woerter": [
+    2
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "2Chr 11:2",
+    "2Chr 17:8",
+    "Jer 26:20",
+    "Jer 29:24",
+    "Jer 36:12"
+   ]
+  },
+  {
+   "stelle": "29:25",
+   "woerter": [
+    12
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "29:25",
+   "woerter": [
+    19,
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:26",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:26",
+   "woerter": [
+    8
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 41:34",
+    "Jer 29:26",
+    "Esth 2:3",
+    "2Chr 31:13"
+   ]
+  },
+  {
+   "stelle": "29:26",
+   "woerter": [
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 28:34",
+    "Jer 29:26",
+    "Hos 9:7"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "29:10",
+   "woerter": [
+    16
+   ],
+   "bemerkung": "Die Zeile ist verblasst; einzelne Buchstaben sind erst mit Hilfe der Stellen lesbar. In Jer 23,28 steht das Wort zweimal.",
+   "teile": [
+    [
+     "דברי יג",
+     [],
+     "13-mal."
+    ],
+    [
+     "היקרך",
+     [
+      "Num 11:23"
+     ]
+    ],
+    [
+     "הקלותני",
+     [
+      "2Sam 19:44"
+     ]
+    ],
+    [
+     "הבית הזה",
+     [
+      "1Kgs 6:12"
+     ]
+    ],
+    [
+     "התשבי",
+     [
+      "1Kgs 17:1"
+     ]
+    ],
+    [
+     "כן יהיה",
+     [
+      "Isa 55:11"
+     ]
+    ],
+    [
+     "עשתה",
+     [
+      "Isa 66:2"
+     ]
+    ],
+    [
+     "היטבת לראות",
+     [
+      "Jer 1:12"
+     ]
+    ],
+    [
+     "הלא כה דברי",
+     [
+      "Jer 23:29"
+     ]
+    ],
+    [
+     "הנביא אשר אתו",
+     [
+      "Jer 23:28"
+     ]
+    ],
+    [
+     "שנים בפסוקה",
+     [
+      "Jer 23:28"
+     ],
+     "Zweimal in demselben Vers."
+    ],
+    [
+     "כי לפי מלאת",
+     [
+      "Jer 29:10"
+     ]
+    ],
+    [
+     "ויתפלל",
+     [
+      "Jonah 4:2"
+     ]
+    ],
+    [
+     "אחרי דברי לא",
+     [
+      "Job 29:22"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "29:14",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "המקומות ב מל",
+     [],
+     "Zweimal plene."
+    ],
+    [
+     "וסימנהון",
+     [],
+     "Und dies sind ihre Merkworte."
+    ],
+    [
+     "ושפט את ישראל את כל",
+     [
+      "1Sam 7:16"
+     ]
+    ],
+    [
+     "וקבצתי אתכם מכל הגוים",
+     [
+      "Jer 29:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "29:16",
+   "woerter": [
+    14
+   ],
+   "unsicher": true,
+   "bemerkung": "Das Wort nach „בפסו“ ist nicht sicher zu lesen; vielleicht sind die Schriften gemeint, in denen die Form ebenfalls plene steht. Die dritte Stelle der Zählung bleibt offen.",
+   "teile": [
+    [
+     "היושב ג מל",
+     [],
+     "Dreimal plene."
+    ],
+    [
+     "כי כה אמר יי אל המלך",
+     [
+      "Jer 29:16"
+     ]
+    ],
+    [
+     "שנים בפסו",
+     [
+      "Jer 29:16"
+     ],
+     "Zweimal in demselben Vers."
+    ],
+    [
+     "וכת[…]ב",
+     [],
+     "[ … ]",
+     "partial"
+    ],
+    [
+     "וכל יהוש דכו",
+     [],
+     "Und ganz Josua ebenso,"
+    ],
+    [
+     "ב מ א חס",
+     [],
+     "außer einer defektiven Stelle:"
+    ],
+    [
+     "ורכב ברזל",
+     [
+      "Josh 17:16"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "29:24",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "שמעיהו ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "וגם איש היה מתנבא",
+     [
+      "Jer 26:20"
+     ]
+    ],
+    [
+     "הנחלמי",
+     [
+      "Jer 29:24"
+     ]
+    ],
+    [
+     "וירד בית המלך",
+     [
+      "Jer 36:12"
+     ]
+    ],
+    [
+     "ויהי דבר יהוה דד[…]ב ימים",
+     [
+      "2Chr 11:2"
+     ],
+     "„ויהי דבר יהוה“ [ in der Chronik ]",
+     "partial"
+    ],
+    [
+     "ועמהם הלוים",
+     [
+      "2Chr 17:8"
+     ]
+    ],
+    [
+     "וכל ושמעיהו דכותהון",
+     [
+      "2Chr 31:15",
+      "2Chr 35:9"
+     ],
+     "Und jedes „ושמעיהו“ ebenso,"
+    ],
+    [
+     "בר מן חד ושמעיה הנביא",
+     [
+      "2Chr 12:5"
+     ],
+     "außer einmal „ושמעיה הנביא“."
+    ],
+    [
+     "וכל עזרא דכותהון",
+     [],
+     "Und das ganze Buch Esra (mit Nehemia) ebenso."
+    ]
+   ]
+  },
+  {
+   "stelle": "29:26",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "משגע ג וחסירין",
+     [],
+     "Dreimal, und defektiv."
+    ],
+    [
+     "וסימנהון",
+     [],
+     "Und dies sind ihre Merkworte."
+    ],
+    [
+     "היית משגע",
+     [
+      "Deut 28:34"
+     ]
+    ],
+    [
+     "לכל איש משגע",
+     [
+      "Jer 29:26"
+     ]
+    ],
+    [
+     "משגע איש הרוח",
+     [
+      "Hos 9:7"
+     ]
+    ]
+   ]
+  }
+ ]
+}

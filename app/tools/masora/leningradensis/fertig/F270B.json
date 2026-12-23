@@ -1,0 +1,673 @@
+{
+ "mp": [
+  {
+   "stelle": "44:3",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:3",
+   "woerter": [
+    16
+   ],
+   "note": "ב חס בסיפ",
+   "de": "Zweimal defektiv in diesem Buch.",
+   "belege": [
+    "Jer 35:15",
+    "Jer 44:3"
+   ],
+   "bemerkung": "Mitgezählt ist ולאבתיכם (Jer 35,15)."
+  },
+  {
+   "stelle": "44:4",
+   "woerter": [
+    15
+   ],
+   "note": "ט חס",
+   "de": "Neunmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Diese Form steht nur hier. Vermutlich sind defektive Formen von תועבה zusammengezählt; im Bibeltext finden sich so nicht neun."
+  },
+  {
+   "stelle": "44:5",
+   "woerter": [
+    6
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Lev 8:24",
+    "Jer 6:10",
+    "Jer 7:24",
+    "Jer 7:26",
+    "Jer 11:8",
+    "Jer 17:23",
+    "Jer 34:14",
+    "Jer 44:5",
+    "Job 36:10",
+    "Job 36:15"
+   ]
+  },
+  {
+   "stelle": "44:6",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:7",
+   "woerter": [
+    15
+   ],
+   "note": "ל חסיר",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "44:7",
+   "woerter": [
+    19
+   ],
+   "note": "כב",
+   "de": "22-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "44:8",
+   "woerter": [
+    2
+   ],
+   "note": "יא כת יוד",
+   "de": "Elfmal mit Jod geschrieben.",
+   "belege": [],
+   "bemerkung": "Gezählt ist מעשי mit und ohne Vorsilbe; die Stellen nennt die Masora magna am oberen Rand."
+  },
+  {
+   "stelle": "44:9",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:9",
+   "woerter": [
+    13
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "44:10",
+   "woerter": [
+    3,
+    4,
+    5
+   ],
+   "note": "ד בסיפ",
+   "de": "Viermal in diesem Buch.",
+   "belege": [
+    "Jer 7:25",
+    "Jer 32:20",
+    "Jer 35:14",
+    "Jer 44:10"
+   ]
+  },
+  {
+   "stelle": "44:11",
+   "woerter": [
+    1
+   ],
+   "note": "ג בטע בסיפ",
+   "de": "Dreimal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Jer 9:14",
+    "Jer 44:11",
+    "Jer 50:18"
+   ],
+   "bemerkung": "Gemeint ist die Akzentfolge von לכן כה אמר (Revia, dann Gerschajim)."
+  },
+  {
+   "stelle": "44:11",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 10:7",
+    "Jer 44:11"
+   ]
+  },
+  {
+   "stelle": "44:13",
+   "woerter": [
+    3
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Jer 44:13",
+    "2Chr 31:6"
+   ]
+  },
+  {
+   "stelle": "44:14",
+   "woerter": [
+    1
+   ],
+   "note": "יז ראש פסוק ולא לא",
+   "de": "17 Verse mit ולא am Versanfang und danach לא.",
+   "belege": [],
+   "bemerkung": "Das Wort ראש ist verwischt. Die Stellen nennt die Masora magna am unteren Rand."
+  },
+  {
+   "stelle": "44:14",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 44:14",
+    "Lam 2:22"
+   ]
+  },
+  {
+   "stelle": "44:14",
+   "woerter": [
+    12
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Josh 22:29",
+    "Jer 44:14",
+    "2Chr 30:9"
+   ]
+  },
+  {
+   "stelle": "44:14",
+   "woerter": [
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 22:27",
+    "Jer 44:14",
+    "Esth 9:3"
+   ]
+  },
+  {
+   "stelle": "44:15",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:15",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 35:26",
+    "Jer 44:15",
+    "Esth 1:20"
+   ]
+  },
+  {
+   "stelle": "44:15",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Josh 11:13",
+    "Jer 44:15"
+   ]
+  },
+  {
+   "stelle": "44:17",
+   "woerter": [
+    2
+   ],
+   "note": "כג",
+   "de": "23-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Form עָשֹׂה (Infinitiv) findet sich im Bibeltext deutlich seltener."
+  },
+  {
+   "stelle": "44:17",
+   "woerter": [
+    13
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "44:17",
+   "woerter": [
+    26
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:17",
+   "woerter": [
+    28
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Sam 11:23",
+    "Jer 44:17"
+   ]
+  },
+  {
+   "stelle": "44:17",
+   "woerter": [
+    30
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Deut 15:9",
+    "1Sam 25:28",
+    "2Sam 19:8",
+    "Jer 44:17",
+    "Jer 50:19",
+    "Ezek 34:23",
+    "Mic 5:3",
+    "Ps 28:3",
+    "Eccl 2:21"
+   ]
+  },
+  {
+   "stelle": "44:18",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 16:4",
+    "Jer 44:18"
+   ]
+  },
+  {
+   "stelle": "44:19",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 44:19",
+    "Jer 44:25"
+   ]
+  },
+  {
+   "stelle": "44:19",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 18:25",
+    "Isa 36:10",
+    "Jer 44:19"
+   ]
+  },
+  {
+   "stelle": "44:19",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: כונים steht auch Jer 7,18."
+  },
+  {
+   "stelle": "44:19",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:20",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "44:20",
+   "woerter": [
+    10,
+    11,
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Judg 16:30",
+    "Jer 44:20"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "44:8",
+   "woerter": [
+    2
+   ],
+   "bemerkung": "Gezählt ist מעשי mit und ohne Vorsilbe; Ps 8,4 ist nicht genannt. Im letzten Stichwort steht נא, der Bibeltext hat יגמר בעדי.",
+   "teile": [
+    [
+     "במעשי יא כת י",
+     [],
+     "Elfmal mit Jod geschrieben."
+    ],
+    [
+     "קוריהם",
+     [
+      "Isa 59:6"
+     ]
+    ],
+    [
+     "משפטי",
+     [
+      "Jer 1:16"
+     ]
+    ],
+    [
+     "להכעסני",
+     [
+      "Jer 44:8"
+     ]
+    ],
+    [
+     "ויקטרו דדברי ימים",
+     [
+      "2Chr 34:25"
+     ]
+    ],
+    [
+     "תמשילהו",
+     [
+      "Ps 8:7"
+     ]
+    ],
+    [
+     "שמחתני",
+     [
+      "Ps 92:5"
+     ]
+    ],
+    [
+     "המה ראו",
+     [
+      "Ps 107:24"
+     ]
+    ],
+    [
+     "גדלים",
+     [
+      "Ps 111:2"
+     ]
+    ],
+    [
+     "נאמנים",
+     [
+      "Ps 111:7"
+     ]
+    ],
+    [
+     "לא אמות",
+     [
+      "Ps 118:17"
+     ]
+    ],
+    [
+     "יגמר נא",
+     [
+      "Ps 138:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:8",
+   "woerter": [
+    14,
+    15,
+    16,
+    17
+   ],
+   "bemerkung": "Vor dem zweiten למען למען steht in der Handschrift ein ו; gemeint ist das doppelte למען ohne ו.",
+   "teile": [
+    [
+     "כל אמצע פסוק למען ולמען ב מ ו ולמען למען",
+     [],
+     "In der Versmitte steht immer למען … ולמען, außer sechs Stellen mit למען … למען:"
+    ],
+    [
+     "כי ידעתיו למען אשר",
+     [
+      "Gen 18:19"
+     ]
+    ],
+    [
+     "כי מאת יהוה היתה",
+     [
+      "Josh 11:20"
+     ]
+    ],
+    [
+     "ואטמא אותם במתנותם",
+     [
+      "Ezek 20:26"
+     ]
+    ],
+    [
+     "ותלתה ראש פסוק",
+     [],
+     "Und drei am Versanfang:"
+    ],
+    [
+     "למען תינקו",
+     [
+      "Isa 66:11"
+     ]
+    ],
+    [
+     "למען טבח",
+     [
+      "Ezek 21:15"
+     ]
+    ],
+    [
+     "למען דעת כל עמי",
+     [
+      "Josh 4:24"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:11",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "ולהכרית ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "כי להשמיד בלבבו",
+     [
+      "Isa 10:7"
+     ]
+    ],
+    [
+     "הנני שם",
+     [
+      "Jer 44:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:14",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "יז פסוק אית בהון ולא לא",
+     [],
+     "17 Verse, in denen ולא und danach לא steht:"
+    ],
+    [
+     "ולא תעלה במעלות",
+     [
+      "Exod 20:23"
+     ]
+    ],
+    [
+     "ולא תחניפו את הארץ",
+     [
+      "Num 35:33"
+     ]
+    ],
+    [
+     "ולא נשאר איש בעי",
+     [
+      "Josh 8:17"
+     ]
+    ],
+    [
+     "ולא דבר שאול",
+     [
+      "1Sam 20:26"
+     ]
+    ],
+    [
+     "ולא האמנתי לדברים דמלכים",
+     [
+      "1Kgs 10:7"
+     ]
+    ],
+    [
+     "וחבירו דדברי הימים",
+     [
+      "2Chr 9:6"
+     ],
+     "Und die Parallelstelle in der Chronik."
+    ],
+    [
+     "ולא שמעו ויקשו",
+     [
+      "2Kgs 17:14"
+     ]
+    ],
+    [
+     "ולא ישעה אל המזבחות",
+     [
+      "Isa 17:8"
+     ]
+    ],
+    [
+     "ולא תוציאו משא",
+     [
+      "Jer 17:22"
+     ]
+    ],
+    [
+     "ולא יהיה פליט",
+     [
+      "Jer 44:14"
+     ]
+    ],
+    [
+     "ולא ילמדו עוד",
+     [
+      "Jer 31:34"
+     ]
+    ],
+    [
+     "ולא יהיו עוד בז",
+     [
+      "Ezek 34:28"
+     ]
+    ],
+    [
+     "ולא יקח הנשיא",
+     [
+      "Ezek 46:18"
+     ]
+    ],
+    [
+     "ולא שמע עמי לקולי",
+     [
+      "Ps 81:12"
+     ]
+    ],
+    [
+     "ולא נעשה פסח",
+     [
+      "2Chr 35:18"
+     ]
+    ],
+    [
+     "ולא ערך אלי מלים",
+     [
+      "Job 32:14"
+     ]
+    ],
+    [
+     "ולא שמעתי",
+     [
+      "Prov 5:13"
+     ]
+    ]
+   ]
+  }
+ ]
+}

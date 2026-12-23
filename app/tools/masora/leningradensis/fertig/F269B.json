@@ -1,0 +1,620 @@
+{
+ "mp": [
+  {
+   "stelle": "41:18",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל ראש פסוק",
+   "de": "Einmalig am Versanfang.",
+   "belege": []
+  },
+  {
+   "stelle": "42:1",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "42:1",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 42:1",
+    "Jer 43:2"
+   ]
+  },
+  {
+   "stelle": "42:2",
+   "woerter": [
+    1
+   ],
+   "note": "ז בטע",
+   "de": "Siebenmal mit diesem Akzent.",
+   "belege": [
+    "Gen 11:3",
+    "Gen 11:4",
+    "Gen 42:21",
+    "1Sam 11:9",
+    "2Kgs 7:6",
+    "Jer 42:2",
+    "Jonah 1:7"
+   ],
+   "bemerkung": "Gemeint ist der Akzent Gerschajim."
+  },
+  {
+   "stelle": "42:3",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Judg 14:15",
+    "Jer 42:3",
+    "Job 11:6",
+    "Job 12:7"
+   ]
+  },
+  {
+   "stelle": "42:3",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Kgs 20:24",
+    "Jer 42:3"
+   ],
+   "bemerkung": "Nicht gezählt sind Jer 24,10 und 29,17, wo das Wort „Pest“ bedeutet."
+  },
+  {
+   "stelle": "42:4",
+   "woerter": [
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 44:10",
+    "Josh 2:21",
+    "Jer 42:4"
+   ]
+  },
+  {
+   "stelle": "42:5",
+   "woerter": [
+    1
+   ],
+   "note": "ג ראש פסוק",
+   "de": "Dreimal am Versanfang.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext beginnen zehn Verse mit והמה, und die Masora magna nennt zehn Stellen."
+  },
+  {
+   "stelle": "42:6",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 42:6",
+    "Eccl 12:14"
+   ],
+   "bemerkung": "Gezählt ist אם טוב ואם רע; אם טוב allein steht fünfmal."
+  },
+  {
+   "stelle": "42:6",
+   "woerter": [
+    9
+   ],
+   "note": "אנחנו קרי",
+   "de": "Zu lesen (Qere): „אנחנו“.",
+   "belege": []
+  },
+  {
+   "stelle": "42:8",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Sam 17:16",
+    "2Sam 19:9",
+    "Jer 42:8"
+   ]
+  },
+  {
+   "stelle": "42:8",
+   "woerter": [
+    14,
+    15,
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 23:2",
+    "Jer 42:8"
+   ]
+  },
+  {
+   "stelle": "42:10",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Josh 23:12",
+    "1Kgs 9:6",
+    "1Kgs 22:28",
+    "2Chr 18:27",
+    "Jer 42:10"
+   ]
+  },
+  {
+   "stelle": "42:11",
+   "woerter": [
+    1
+   ],
+   "note": "כג ראש פסוק ומיצ אל אל",
+   "de": "23 Verse beginnen mit אל und haben in der Mitte noch einmal אל.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich 30 solche Verse. ומיצ steht für ומיצעא („und die Mitte“)."
+  },
+  {
+   "stelle": "42:11",
+   "woerter": [
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "42:12",
+   "woerter": [
+    1
+   ],
+   "note": "ס כד",
+   "de": "Seder 24: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Die Zahl unter dem ס zählt die Leseabschnitte."
+  },
+  {
+   "stelle": "42:12",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 36:24",
+    "Jer 42:12"
+   ]
+  },
+  {
+   "stelle": "42:12",
+   "woerter": [
+    9
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 47:23",
+    "Isa 1:7",
+    "Jer 27:10",
+    "Jer 42:12",
+    "Ezek 36:24",
+    "Ezek 37:14"
+   ]
+  },
+  {
+   "stelle": "42:13",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: לבלתי שמע steht viermal, mit der Schreibung שמוע zusammen sechsmal."
+  },
+  {
+   "stelle": "42:14",
+   "woerter": [
+    1
+   ],
+   "note": "ט ראש פסו",
+   "de": "Neunmal am Versanfang.",
+   "belege": [
+    "1Chr 16:18",
+    "Isa 49:9",
+    "Jer 3:1",
+    "Jer 25:5",
+    "Jer 42:14",
+    "Amos 8:5",
+    "Zech 7:3",
+    "Ps 71:11",
+    "Ps 105:11"
+   ]
+  },
+  {
+   "stelle": "42:15",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 17:15",
+    "Jer 42:15"
+   ]
+  },
+  {
+   "stelle": "42:15",
+   "woerter": [
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 22:24",
+    "Jer 42:15",
+    "Job 18:2"
+   ]
+  },
+  {
+   "stelle": "42:15",
+   "woerter": [
+    19
+   ],
+   "note": "ט חס",
+   "de": "Neunmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht genau: Im Bibeltext finden sich acht Stellen in der Bedeutung „zu kommen“."
+  },
+  {
+   "stelle": "42:16",
+   "woerter": [
+    17,
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Auf gleicher Höhe hat in der Nachbarspalte auch שוב תשבו (42,10) einen Kringel; dort steht keine eigene Note."
+  },
+  {
+   "stelle": "42:17",
+   "woerter": [
+    1
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "Exod 7:19",
+    "Exod 26:24",
+    "Num 17:3",
+    "Num 31:3",
+    "1Kgs 8:59",
+    "Jer 18:23",
+    "Jer 42:17",
+    "Hos 9:17",
+    "Prov 3:22",
+    "Song 7:9",
+    "Lam 1:21"
+   ]
+  },
+  {
+   "stelle": "42:17",
+   "woerter": [
+    12
+   ],
+   "note": "ל מל בסיפ",
+   "de": "Einmalig plene in diesem Buch.",
+   "belege": []
+  },
+  {
+   "stelle": "42:18",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ה בטע בסיפ",
+   "de": "Fünfmal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Jer 16:9",
+    "Jer 29:8",
+    "Jer 33:4",
+    "Jer 42:18",
+    "Jer 51:33"
+   ]
+  },
+  {
+   "stelle": "42:18",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "2Chr 20:23",
+    "Jer 6:12",
+    "Jer 42:18",
+    "Zech 11:6",
+    "Ezra 4:6"
+   ]
+  },
+  {
+   "stelle": "42:18",
+   "woerter": [
+    19
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Lev 10:9",
+    "Num 15:18",
+    "Jer 42:18"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "42:4",
+   "woerter": [
+    11
+   ],
+   "bemerkung": "Der Anfang der Zeile ist abgerieben; ותאמר ist undeutlich.",
+   "teile": [
+    [
+     "כדבריכם ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ותאמר כדבריכם",
+     [
+      "Josh 2:21"
+     ]
+    ],
+    [
+     "ויאמר גם עתה",
+     [
+      "Gen 44:10"
+     ]
+    ],
+    [
+     "הנני מתפלל",
+     [
+      "Jer 42:4"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "42:5",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "Das Zahlzeichen י sieht fast wie ו (sechs) aus; genannt werden zehn Stellen.",
+   "teile": [
+    [
+     "והמה י ראש פסוק",
+     [],
+     "Zehnmal am Versanfang."
+    ],
+    [
+     "טרם ישכבון",
+     [
+      "Josh 2:8"
+     ]
+    ],
+    [
+     "לקחו",
+     [
+      "Judg 18:27"
+     ]
+    ],
+    [
+     "מביאים",
+     [
+      "1Kgs 10:25"
+     ]
+    ],
+    [
+     "מרו",
+     [
+      "Isa 63:10"
+     ]
+    ],
+    [
+     "אמרו",
+     [
+      "Jer 42:5"
+     ]
+    ],
+    [
+     "אם ישמעו",
+     [
+      "Ezek 2:5"
+     ]
+    ],
+    [
+     "לא ידעו",
+     [
+      "Mic 4:12"
+     ]
+    ],
+    [
+     "עזרו עם דויד",
+     [
+      "1Chr 12:22"
+     ]
+    ],
+    [
+     "כאדם",
+     [
+      "Hos 6:7"
+     ]
+    ],
+    [
+     "לשואה",
+     [
+      "Ps 63:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "42:12",
+   "woerter": [
+    8,
+    9
+   ],
+   "teile": [
+    [
+     "אל אדמתכם ב וסימנהון",
+     [],
+     "Zweimal, und ihre Merkworte:"
+    ],
+    [
+     "ולקחתי אתכם מן הגוים",
+     [
+      "Ezek 36:24"
+     ]
+    ],
+    [
+     "ורחם אתכם והשיב אתכם",
+     [
+      "Jer 42:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "42:14",
+   "woerter": [
+    11,
+    12
+   ],
+   "bemerkung": "In Ex 19,16 ist וקל ohne Waw geschrieben.",
+   "teile": [
+    [
+     "וקול שופר ג וסימנהון",
+     [],
+     "Dreimal, und ihre Merkworte:"
+    ],
+    [
+     "ויהי ביום השלישי",
+     [
+      "Exod 19:16"
+     ]
+    ],
+    [
+     "לאמר כי ארץ מצרים",
+     [
+      "Jer 42:14"
+     ]
+    ],
+    [
+     "בחצצרות וקול שופר הריעו",
+     [
+      "Ps 98:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "42:15",
+   "woerter": [
+    17
+   ],
+   "teile": [
+    [
+     "תשמון ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "אם אתם שום תשמון פניכם",
+     [
+      "Jer 42:15"
+     ]
+    ],
+    [
+     "ולא תשמון עליו נשך",
+     [
+      "Exod 22:24"
+     ]
+    ],
+    [
+     "עד אנה תשימון קנצי",
+     [
+      "Job 18:2"
+     ]
+    ],
+    [
+     "וחד",
+     [],
+     "Und einmal:"
+    ],
+    [
+     "ותשימון לשמר",
+     [
+      "Ezek 44:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "42:18",
+   "woerter": [
+    26,
+    27
+   ],
+   "teile": [
+    [
+     "ולא תראו ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "לא תראו רוח",
+     [
+      "2Kgs 3:17"
+     ]
+    ],
+    [
+     "ולא תראו עוד את המקום הזה",
+     [
+      "Jer 42:18"
+     ]
+    ]
+   ]
+  }
+ ]
+}

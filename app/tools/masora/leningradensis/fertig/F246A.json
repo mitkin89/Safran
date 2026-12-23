@@ -1,0 +1,701 @@
+{
+ "mp": [
+  {
+   "stelle": "1:8",
+   "woerter": [
+    7
+   ],
+   "note": "ל חס",
+   "de": "Einmalig defektiv.",
+   "belege": []
+  },
+  {
+   "stelle": "1:9",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 6:7",
+    "Jer 1:9"
+   ]
+  },
+  {
+   "stelle": "1:10",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Jer 1:10",
+    "Jer 10:25",
+    "Jer 46:1",
+    "Ezek 29:15",
+    "Zech 1:15"
+   ]
+  },
+  {
+   "stelle": "1:10",
+   "woerter": [
+    12
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "bemerkung": "Gezählt sind verwandte Formen: Jer 1,10; Mal 1,4; Ijob 12,14 (siehe Masora magna)."
+  },
+  {
+   "stelle": "1:11",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Verbindung steht auch Jer 24,3."
+  },
+  {
+   "stelle": "1:11",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 1:11",
+    "Jer 48:17"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Patach."
+  },
+  {
+   "stelle": "1:11",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 1:11",
+    "Eccl 12:5"
+   ],
+   "bemerkung": "An der zweiten Stelle (Koh 12,5) steht das Wort mit Artikel."
+  },
+  {
+   "stelle": "1:12",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 66:2",
+    "Jer 1:12"
+   ]
+  },
+  {
+   "stelle": "1:13",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 1:13",
+    "Job 41:12"
+   ]
+  },
+  {
+   "stelle": "1:13",
+   "woerter": [
+    15
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 1:13",
+    "Dan 10:6",
+    "2Chr 32:2"
+   ]
+  },
+  {
+   "stelle": "1:14",
+   "woerter": [
+    7,
+    8,
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 1:14",
+    "Jer 25:29"
+   ]
+  },
+  {
+   "stelle": "1:16",
+   "woerter": [
+    3
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht über אותם, das viel öfter vorkommt; was gezählt wird, ist unklar. Ein Leser bezog die Note auf רעתם, das in Jeremia neunmal steht."
+  },
+  {
+   "stelle": "1:16",
+   "woerter": [
+    13
+   ],
+   "note": "יא כת י",
+   "de": "Elfmal mit Jod geschrieben.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "למעשי steht nur hier. Vermutlich ist מעשי („Werke von“) auch ohne Präfix und mit ב mitgezählt; das ergibt im Bibeltext zwölf Stellen."
+  },
+  {
+   "stelle": "1:17",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:18",
+   "woerter": [
+    5
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 1:18",
+    "2Chr 19:5",
+    "2Chr 32:30",
+    "2Chr 33:14"
+   ]
+  },
+  {
+   "stelle": "1:18",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:18",
+   "woerter": [
+    11,
+    12,
+    13
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich neun Stellen."
+  },
+  {
+   "stelle": "1:19",
+   "woerter": [
+    4
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "2Sam 17:17",
+    "Isa 56:10",
+    "Jer 1:19",
+    "Jer 5:22",
+    "Jer 6:10",
+    "Jer 11:11",
+    "Jer 15:20",
+    "Hos 8:5",
+    "Ps 21:12",
+    "Song 8:7",
+    "Lam 4:14"
+   ],
+   "bemerkung": "Nicht gezählt sind Jos 15,63 (Ketiv) und Ez 42,5 (anderes Verb)."
+  },
+  {
+   "stelle": "1:19",
+   "woerter": [
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich vier Stellen (Dtn 23,15; Jer 1,19; Spr 2,12; Spr 2,16)."
+  },
+  {
+   "stelle": "2:2",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "2:2",
+   "woerter": [
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "2:3",
+   "woerter": [
+    5
+   ],
+   "note": "ב כת ה",
+   "de": "Zweimal mit He geschrieben.",
+   "belege": [
+    "Jer 2:3",
+    "Ezek 48:18"
+   ],
+   "bemerkung": "Gezählt ist die Schreibung mit He für „sein Ertrag“; in Ez 48,18 steht sie im Ketiv."
+  },
+  {
+   "stelle": "2:4",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "2:5",
+   "woerter": [
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 17:15",
+    "Jer 2:5"
+   ],
+   "bemerkung": "Unter der Zahl steht ein Punkt, vielleicht ein Chireq."
+  },
+  {
+   "stelle": "2:6",
+   "woerter": [
+    1
+   ],
+   "note": "ד רא פסו ולא לא ולא",
+   "de": "Vier Verse mit ולא am Versanfang und der Folge ולא – לא – ולא.",
+   "belege": [
+    "Num 18:32",
+    "1Sam 12:21",
+    "Jer 2:6",
+    "Ps 78:8"
+   ]
+  },
+  {
+   "stelle": "2:6",
+   "woerter": [
+    23,
+    24
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "2:7",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "In dieser Form („sein Gutes“) nur hier; dieselben Buchstaben stehen anders punktiert auch Koh 6,6 und Est 8,5."
+  },
+  {
+   "stelle": "2:8",
+   "woerter": [
+    1
+   ],
+   "note": "ג ראש פסו",
+   "de": "Dreimal am Versanfang.",
+   "belege": [
+    "Jer 2:8",
+    "Ezra 2:36",
+    "Neh 7:39"
+   ]
+  },
+  {
+   "stelle": "2:8",
+   "woerter": [
+    18
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Jer 2:8",
+    "Jer 12:13"
+   ]
+  },
+  {
+   "stelle": "2:9",
+   "woerter": [
+    2
+   ],
+   "note": "יב חס",
+   "de": "Zwölfmal defektiv.",
+   "belege": [
+    "Gen 8:22",
+    "Gen 19:12",
+    "2Sam 14:32",
+    "1Kgs 12:5",
+    "Jer 2:9",
+    "Jer 13:27",
+    "Jer 33:13",
+    "Hos 12:1",
+    "Hos 12:10",
+    "Mic 1:15",
+    "Zech 8:4",
+    "Zech 8:20"
+   ]
+  },
+  {
+   "stelle": "2:9",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Gen 37:2",
+    "Josh 10:4",
+    "2Kgs 14:6",
+    "2Kgs 14:14",
+    "2Kgs 25:7",
+    "2Chr 25:24",
+    "Jer 2:9",
+    "Jer 25:21",
+    "Ezek 25:5",
+    "Job 42:16"
+   ],
+   "bemerkung": "Ein Leser las ו (6). Mit ואת in der Bedeutung „und die Söhne von“ finden sich genau zehn Stellen."
+  },
+  {
+   "stelle": "2:10",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Mit zwei Jod steht das Wort außer hier in Jes 23,12 nur im Ketiv und in Ez 27,6 nur im Qere; welche Stelle gemeint ist, ist unklar."
+  },
+  {
+   "stelle": "2:10",
+   "woerter": [
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 25:13",
+    "Jer 2:10",
+    "1Chr 1:29"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "1:9",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "ויגע ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "על פי ויאמר",
+     [
+      "Isa 6:7"
+     ]
+    ],
+    [
+     "וישלח יהוה",
+     [
+      "Jer 1:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "1:10",
+   "woerter": [
+    5,
+    6
+   ],
+   "teile": [
+    [
+     "על הגוים ה וסימנהון",
+     [],
+     "Fünfmal, und ihre Stichworte:"
+    ],
+    [
+     "הפקדתיך",
+     [
+      "Jer 1:10"
+     ]
+    ],
+    [
+     "שפך חמתך דירמיהו",
+     [
+      "Jer 10:25"
+     ]
+    ],
+    [
+     "אשר היה",
+     [
+      "Jer 46:1"
+     ]
+    ],
+    [
+     "מן הממלכות",
+     [
+      "Ezek 29:15"
+     ]
+    ],
+    [
+     "השאננים",
+     [
+      "Zech 1:15"
+     ]
+    ]
+   ],
+   "bemerkung": "דירמיהו („in Jeremia“) unterscheidet Jer 10,25 von Ps 79,6."
+  },
+  {
+   "stelle": "1:10",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "ולהרוס ג מל בלישנ",
+     [],
+     "Dreimal plene, in dieser Wortbedeutung."
+    ],
+    [
+     "ולהאביד ולהרוס",
+     [
+      "Jer 1:10"
+     ]
+    ],
+    [
+     "המה יבנו ואני אהרוס",
+     [
+      "Mal 1:4"
+     ]
+    ],
+    [
+     "הן יהרוס ולא",
+     [
+      "Job 12:14"
+     ]
+    ]
+   ],
+   "bemerkung": "Gezählt sind verschiedene Formen desselben Verbs."
+  },
+  {
+   "stelle": "1:12",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "לעשתו ה וחס",
+     [],
+     "Fünfmal, und defektiv geschrieben."
+    ],
+    [
+     "וממהר האלהים לעשתו",
+     [
+      "Gen 41:32"
+     ]
+    ],
+    [
+     "ואז יקרב לעשתו",
+     [
+      "Exod 12:48"
+     ]
+    ],
+    [
+     "בפיך ובלבבך לעשתו",
+     [
+      "Deut 30:14"
+     ]
+    ],
+    [
+     "כי שקד אני על דברי",
+     [
+      "Jer 1:12"
+     ]
+    ],
+    [
+     "כי לא יכלו לעשתו",
+     [
+      "2Chr 30:3"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "1:13",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "teile": [
+    [
+     "ויהי דבר יי אלי שנית ב וסי",
+     [],
+     "Zweimal, und die Stichworte:"
+    ],
+    [
+     "סיר נפוח אני ראה",
+     [
+      "Jer 1:13"
+     ]
+    ],
+    [
+     "האזור",
+     [
+      "Jer 13:3"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Stichwort האזור („der Gürtel“) steht erst im folgenden Vers, Jer 13,4."
+  },
+  {
+   "stelle": "1:13",
+   "woerter": [
+    15
+   ],
+   "teile": [
+    [
+     "ופניו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "מפני צפונה",
+     [
+      "Jer 1:13"
+     ]
+    ],
+    [
+     "ופניו למלחמה",
+     [
+      "2Chr 32:2"
+     ]
+    ],
+    [
+     "וגויתו כתרשיש",
+     [
+      "Dan 10:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "1:18",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "לעיר ד וסימנהון",
+     [],
+     "Viermal, und ihre Stichworte:"
+    ],
+    [
+     "ואני הנה נתתיך",
+     [
+      "Jer 1:18"
+     ]
+    ],
+    [
+     "ויעמד שפטים",
+     [
+      "2Chr 19:5"
+     ]
+    ],
+    [
+     "וישרם למטה",
+     [
+      "2Chr 32:30"
+     ]
+    ],
+    [
+     "חומה חיצנה",
+     [
+      "2Chr 33:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "2:10",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "וקדר ג וסימנהון",
+     [],
+     "Dreimal, und ihre Stichworte:"
+    ],
+    [
+     "וקדר ואדבאל",
+     [
+      "Gen 25:13",
+      "1Chr 1:29"
+     ]
+    ],
+    [
+     "וקדר שלחו והתבננו",
+     [
+      "Jer 2:10"
+     ]
+    ],
+    [
+     "וקדר שלחו והתבוננו",
+     [
+      "Jer 2:10"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Stichwort zu Jer 2,10 ist doppelt geschrieben; וקדר ואדבאל steht an zwei Stellen."
+  }
+ ]
+}

@@ -1,0 +1,749 @@
+{
+ "mp": [
+  {
+   "stelle": "33:4",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:4",
+   "woerter": [
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 32:24",
+    "Jer 33:4"
+   ]
+  },
+  {
+   "stelle": "33:5",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:5",
+   "woerter": [
+    16
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Judg 17:8",
+    "Jer 33:5",
+    "Jer 52:7"
+   ]
+  },
+  {
+   "stelle": "33:6",
+   "woerter": [
+    2
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "1Sam 7:10",
+    "Isa 8:7",
+    "Jer 33:6",
+    "Jer 33:18",
+    "Jer 48:35",
+    "Jer 50:9",
+    "Nah 3:3",
+    "Ps 135:7"
+   ],
+   "bemerkung": "Mitgezählt ist ומעלה in Jer 50,9."
+  },
+  {
+   "stelle": "33:6",
+   "woerter": [
+    5
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Deutlich ד geschrieben; die Masora magna zählt drei, und so viele Stellen hat auch der Bibeltext: Jer 33,6; Mal 3,20; Spr 16,24."
+  },
+  {
+   "stelle": "33:6",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 33:6",
+    "Hos 11:3"
+   ],
+   "bemerkung": "Hos 11,3 ohne Waw."
+  },
+  {
+   "stelle": "33:7",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 24:6",
+    "Jer 33:7"
+   ]
+  },
+  {
+   "stelle": "33:7",
+   "woerter": [
+    9
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Judg 20:32",
+    "1Kgs 13:6",
+    "Isa 1:26",
+    "Jer 33:7",
+    "Jer 33:11"
+   ]
+  },
+  {
+   "stelle": "33:8",
+   "woerter": [
+    8
+   ],
+   "note": "לכל ק",
+   "de": "Zu lesen (Qere): „לְכָל“.",
+   "belege": []
+  },
+  {
+   "stelle": "33:8",
+   "woerter": [
+    8
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "33:9",
+   "woerter": [
+    8
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Masora magna hat ד (4). In den Prophetenbüchern stehen vier Stellen: Jer 26,6; 33,9; 44,8; Sach 12,3."
+  },
+  {
+   "stelle": "33:9",
+   "woerter": [
+    26
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "2Kgs 9:22",
+    "Jer 25:37",
+    "Jer 33:9",
+    "Zech 8:12"
+   ],
+   "bemerkung": "Gezählt ist הַשָּׁלוֹם mit Artikel, nicht das Fragewort הֲשָׁלוֹם."
+  },
+  {
+   "stelle": "33:9",
+   "woerter": [
+    28,
+    29
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Sam 3:11",
+    "Jer 33:9",
+    "Jer 33:9"
+   ],
+   "bemerkung": "In Jer 33,9 zweimal."
+  },
+  {
+   "stelle": "33:10",
+   "woerter": [
+    5
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Exod 23:13",
+    "Isa 60:18",
+    "Isa 65:19",
+    "Jer 6:7",
+    "Jer 33:10",
+    "Ezek 19:9",
+    "Ezek 26:13",
+    "Nah 2:14",
+    "Job 37:4",
+    "Neh 6:7"
+   ]
+  },
+  {
+   "stelle": "33:10",
+   "woerter": [
+    21
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:11",
+   "woerter": [
+    30
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Judg 20:32",
+    "1Kgs 13:6",
+    "Isa 1:26",
+    "Jer 33:7",
+    "Jer 33:11"
+   ]
+  },
+  {
+   "stelle": "33:13",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב פסו",
+   "de": "In zwei Versen.",
+   "belege": [
+    "Jer 32:44",
+    "Jer 33:13"
+   ],
+   "unsicher": true,
+   "bemerkung": "„פסו“ steht zwischen ב und dem ד zu 33,21 und könnte auch zu diesem gehören. In Jer 32,44 steht ובערי ההר."
+  },
+  {
+   "stelle": "33:13",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 32:44",
+    "Jer 33:13"
+   ]
+  },
+  {
+   "stelle": "33:13",
+   "woerter": [
+    14
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Deutlich ג geschrieben; die Masora magna zählt zwei, und so viele Stellen hat auch der Bibeltext: Jer 33,13; Ps 81,7."
+  },
+  {
+   "stelle": "33:13",
+   "woerter": [
+    18
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 33:13",
+    "Ps 147:4"
+   ]
+  },
+  {
+   "stelle": "33:14",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Bezug der Zahl ist unklar: אל בית ישראל steht elfmal, in Jeremia nur hier."
+  },
+  {
+   "stelle": "33:15",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Judg 14:4",
+    "Jer 33:15",
+    "Jer 50:4",
+    "Jer 50:20",
+    "Joel 4:1",
+    "Dan 12:1",
+    "Dan 12:1",
+    "2Chr 16:7"
+   ],
+   "bemerkung": "In Dan 12,1 zweimal."
+  },
+  {
+   "stelle": "33:16",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Großes ס mit einem Zeichen darüber; darunter verblasste, nicht lesbare Buchstaben. Ein Leser deutete sie als Zählung des Seder (26)."
+  },
+  {
+   "stelle": "33:16",
+   "woerter": [
+    6
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Jer 33:16",
+    "Jer 50:39",
+    "Job 18:15"
+   ]
+  },
+  {
+   "stelle": "33:16",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 23:6",
+    "Jer 33:16"
+   ]
+  },
+  {
+   "stelle": "33:17",
+   "woerter": [
+    9
+   ],
+   "note": "ה חס בסיפ",
+   "de": "Fünfmal defektiv in diesem Buch.",
+   "belege": [
+    "Jer 2:15",
+    "Jer 22:30",
+    "Jer 33:17",
+    "Jer 34:22",
+    "Jer 40:10"
+   ]
+  },
+  {
+   "stelle": "33:18",
+   "woerter": [
+    7
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "1Sam 7:10",
+    "Isa 8:7",
+    "Jer 33:6",
+    "Jer 33:18",
+    "Jer 48:35",
+    "Jer 50:9",
+    "Nah 3:3",
+    "Ps 135:7"
+   ],
+   "bemerkung": "Mitgezählt ist ומעלה in Jer 50,9."
+  },
+  {
+   "stelle": "33:18",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Kgs 3:3",
+    "Jer 33:18",
+    "Jer 48:35"
+   ]
+  },
+  {
+   "stelle": "33:19",
+   "woerter": [
+    6
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Ein Leser las ג (3). Plene steht das Wort dreimal: Gen 48,20; Jer 18,5; 33,19; in den Prophetenbüchern zweimal."
+  },
+  {
+   "stelle": "33:20",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 17:21",
+    "Jer 33:20"
+   ]
+  },
+  {
+   "stelle": "33:21",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 33:21",
+    "Jer 33:22",
+    "1Chr 15:4",
+    "2Chr 29:4"
+   ],
+   "bemerkung": "Darunter steht „פסו“ (Vers), das wohl zur Nachbarnote 33,13 gehört."
+  },
+  {
+   "stelle": "33:22",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 32:13",
+    "Jer 33:22"
+   ]
+  },
+  {
+   "stelle": "33:22",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 33:21",
+    "Jer 33:22",
+    "1Chr 15:4",
+    "2Chr 29:4"
+   ]
+  },
+  {
+   "stelle": "33:22",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:24",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:24",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Sam 5:10",
+    "1Sam 5:11",
+    "Jer 33:24",
+    "Ezek 44:23"
+   ]
+  },
+  {
+   "stelle": "33:25",
+   "woerter": [
+    9
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Plene steht das Wort nur achtmal. Vermutlich ist חקת in Jer 31,35 mitgezählt."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "32:44",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "וכתוב ה מל",
+     [],
+     "Fünfmal plene."
+    ],
+    [
+     "וכתוב בספר וחתום",
+     [
+      "Jer 32:44"
+     ]
+    ],
+    [
+     "כתוב לך דסמיך מלך בבל",
+     [
+      "Ezek 24:2"
+     ],
+     "(das bei „סמך מלך בבל“)"
+    ],
+    [
+     "וכתוב עליו",
+     [
+      "Ezek 37:16"
+     ]
+    ],
+    [
+     "רבי תורתי",
+     [
+      "Hos 8:12"
+     ]
+    ],
+    [
+     "בכתוב עמי",
+     [
+      "Ps 87:6"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Das Wort steht auf der vorigen Seite. Das Stichwort „רבי תורתי“ ist schwer lesbar und auch aus Hos 8,12 erschlossen; plene steht auch Hab 2,2."
+  },
+  {
+   "stelle": "33:5",
+   "woerter": [
+    16
+   ],
+   "teile": [
+    [
+     "מהעיר ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "וילך האיש מהעיר",
+     [
+      "Judg 17:8"
+     ]
+    ],
+    [
+     "בא להלהם",
+     [
+      "Jer 33:5"
+     ]
+    ],
+    [
+     "ותבקע העיר דירמיה",
+     [
+      "Jer 52:7"
+     ],
+     "(das in Jeremia)"
+    ]
+   ],
+   "bemerkung": "„בא להלהם“ ist verschrieben für באים להלחם."
+  },
+  {
+   "stelle": "33:6",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "ומרפא ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "הנני מעלה לה ארכה ומרפא",
+     [
+      "Jer 33:6"
+     ]
+    ],
+    [
+     "וזרחה לכם יראי שמי",
+     [
+      "Mal 3:20"
+     ]
+    ],
+    [
+     "מתוק לנפש ומרפא",
+     [
+      "Prov 16:24"
+     ]
+    ]
+   ],
+   "bemerkung": "Die Masora parva hat ד (4)."
+  },
+  {
+   "stelle": "33:6",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "רפאתים ורפאתים ב ומל",
+     [],
+     "Zweimal, und plene."
+    ],
+    [
+     "הנני מעלה לה ארכה",
+     [
+      "Jer 33:6"
+     ]
+    ],
+    [
+     "ולא ידעו כי רפאתים",
+     [
+      "Hos 11:3"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "33:8",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "עונותיהם ב מל וסימנהון",
+     [],
+     "Zweimal plene. Ihre Merkworte:"
+    ],
+    [
+     "וסלחתי לכל עונותיהם",
+     [
+      "Jer 33:8"
+     ]
+    ],
+    [
+     "ויכלמו מעונותיהם",
+     [
+      "Ezek 43:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "33:9",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "גויי ד מל",
+     [],
+     "Viermal plene."
+    ],
+    [
+     "והיתה לי לשם",
+     [
+      "Jer 33:9"
+     ]
+    ],
+    [
+     "ונאספו עליה כל",
+     [
+      "Zech 12:3"
+     ]
+    ],
+    [
+     "וספרים כתב דדברי ימים",
+     [
+      "2Chr 32:17"
+     ]
+    ],
+    [
+     "וכל אוריתא דכותהון",
+     [],
+     "Und die ganze Tora ebenso."
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Ziffer ist undeutlich; die Masora parva hat ג (3). Plene steht das Wort in den Prophetenbüchern auch Jer 26,6 und 44,8; in 2 Chr 32,17 hat der Bibeltext גוי."
+  },
+  {
+   "stelle": "33:13",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "תעברנה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "עד תעברנה",
+     [
+      "Jer 33:13"
+     ]
+    ],
+    [
+     "מדוד",
+     [
+      "Ps 81:7"
+     ]
+    ]
+   ],
+   "bemerkung": "Die Masora parva hat ג (3)."
+  },
+  {
+   "stelle": "33:13",
+   "woerter": [
+    18
+   ],
+   "teile": [
+    [
+     "מונה ב ומל",
+     [],
+     "Zweimal, und plene."
+    ],
+    [
+     "תעברנה הצאן על ידי מונה",
+     [
+      "Jer 33:13"
+     ]
+    ],
+    [
+     "ומספר",
+     [
+      "Ps 147:4"
+     ]
+    ]
+   ]
+  }
+ ]
+}

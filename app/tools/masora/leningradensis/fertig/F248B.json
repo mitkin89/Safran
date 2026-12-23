@@ -1,0 +1,874 @@
+{
+ "mp": [
+  {
+   "stelle": "5:16",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:16",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Num 19:15",
+    "Jer 5:16",
+    "Ps 5:10",
+    "Job 29:19"
+   ]
+  },
+  {
+   "stelle": "5:17",
+   "woerter": [
+    6
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Mit dieser Punktierung ist das Wort nur in Jer 5,17 und Ijob 1,18 plene geschrieben."
+  },
+  {
+   "stelle": "5:17",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:17",
+   "woerter": [
+    19
+   ],
+   "note": "ג ב י",
+   "de": "Dreimal. [ … ]",
+   "belege": [
+    "Lev 5:22",
+    "Num 13:19",
+    "Jer 5:17"
+   ],
+   "status": "partial",
+   "unsicher": true,
+   "bemerkung": "Das ג ist sicher, auch die Masora magna zählt drei Stellen. Der Sinn der beiden Zeichen danach (ב mit Strich darüber, kleines י) ist unklar."
+  },
+  {
+   "stelle": "5:18",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Jer 3:16",
+    "Jer 3:18",
+    "Jer 5:18",
+    "Jer 50:4",
+    "Joel 3:2",
+    "Joel 4:1",
+    "Zech 8:23",
+    "Neh 13:15"
+   ]
+  },
+  {
+   "stelle": "5:19",
+   "woerter": [
+    17
+   ],
+   "note": "יב מל בסיפ",
+   "de": "Zwölfmal plene in diesem Buch.",
+   "belege": [
+    "Jer 4:22",
+    "Jer 5:19",
+    "Jer 9:5",
+    "Jer 9:23",
+    "Jer 13:5",
+    "Jer 13:25",
+    "Jer 16:11",
+    "Jer 20:11",
+    "Jer 25:6",
+    "Jer 31:34",
+    "Jer 32:39",
+    "Jer 37:18"
+   ]
+  },
+  {
+   "stelle": "5:19",
+   "woerter": [
+    19,
+    20
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 31:16",
+    "Josh 24:20",
+    "Jer 5:19"
+   ]
+  },
+  {
+   "stelle": "5:20",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 5:20",
+    "Amos 3:13"
+   ]
+  },
+  {
+   "stelle": "5:20",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:22",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 5:22",
+    "Jer 7:19"
+   ],
+   "bemerkung": "In Jer 7,19 defektiv geschrieben."
+  },
+  {
+   "stelle": "5:22",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 30:21",
+    "Lev 6:11",
+    "Lev 6:15",
+    "Lev 24:9",
+    "Jer 5:22"
+   ]
+  },
+  {
+   "stelle": "5:22",
+   "woerter": [
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:22",
+   "woerter": [
+    19
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Sam 22:8",
+    "Ps 18:8",
+    "Jer 5:22"
+   ]
+  },
+  {
+   "stelle": "5:24",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Josh 22:33",
+    "Jer 2:6",
+    "Jer 5:24",
+    "Ps 129:8"
+   ]
+  },
+  {
+   "stelle": "5:24",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 5:24",
+    "Ps 46:3"
+   ]
+  },
+  {
+   "stelle": "5:24",
+   "woerter": [
+    11
+   ],
+   "note": "יורה ק",
+   "de": "Zu lesen (Qere): „יורה“.",
+   "belege": []
+  },
+  {
+   "stelle": "5:24",
+   "woerter": [
+    16
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich acht Stellen."
+  },
+  {
+   "stelle": "5:25",
+   "woerter": [
+    1
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Jer 5:25",
+    "Ezek 36:33"
+   ]
+  },
+  {
+   "stelle": "5:25",
+   "woerter": [
+    4
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "Josh 24:19",
+    "Isa 59:2",
+    "Jer 5:25",
+    "Ezek 21:29"
+   ],
+   "bemerkung": "Gezählt ist חטאותיכם mit verschiedenen Vorsilben."
+  },
+  {
+   "stelle": "5:26",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:26",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:26",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:27",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:27",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:29",
+   "woerter": [
+    10
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Gen 41:38",
+    "Judg 18:4",
+    "2Sam 11:25",
+    "1Kgs 14:5",
+    "Isa 56:12",
+    "Jer 5:9",
+    "Jer 5:29",
+    "Jer 9:8"
+   ],
+   "bemerkung": "Der Kringel steht zwischen אשר und כזה. Die Zahl geht auf, wenn וכזה in Ri 18,4 mitgezählt wird. Ein Leser las ה (fünfmal)."
+  },
+  {
+   "stelle": "5:30",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:31",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:31",
+   "woerter": [
+    8
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "Exod 9:27",
+    "Judg 12:2",
+    "1Chr 28:2",
+    "Jer 2:11",
+    "Jer 2:32",
+    "Jer 5:31",
+    "Jer 8:7",
+    "Jer 31:14",
+    "Hos 11:7",
+    "Esth 7:3",
+    "Esth 7:4"
+   ]
+  },
+  {
+   "stelle": "5:31",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 10:3",
+    "Jer 5:31"
+   ]
+  },
+  {
+   "stelle": "6:1",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 4:6",
+    "Jer 6:1"
+   ]
+  },
+  {
+   "stelle": "6:1",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "6:1",
+   "woerter": [
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 6:1",
+    "Esth 2:18",
+    "Zeph 3:18"
+   ]
+  },
+  {
+   "stelle": "6:1",
+   "woerter": [
+    16
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Judg 5:28",
+    "2Sam 6:16",
+    "1Chr 15:29",
+    "Jer 6:1"
+   ]
+  },
+  {
+   "stelle": "6:2",
+   "woerter": [
+    1
+   ],
+   "note": "ס ג",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Daneben die Zahl ג: der dritte Seder."
+  },
+  {
+   "stelle": "6:2",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "6:2",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 6:2",
+    "Ps 102:7"
+   ]
+  },
+  {
+   "stelle": "6:4",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "6:5",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 6:4",
+    "Jer 6:5",
+    "Jer 31:6"
+   ]
+  },
+  {
+   "stelle": "6:5",
+   "woerter": [
+    3
+   ],
+   "note": "ג ל",
+   "de": "Dreimal; einmalig mit Qamets.",
+   "belege": [
+    "Jer 6:5",
+    "Jer 36:30",
+    "Jer 49:9"
+   ],
+   "unsicher": true,
+   "bemerkung": "Unter dem ל steht ein Qamets. בלילה steht dreimal im Buch Jeremia, mit Qamets außerhalb des Versendes nur hier. Das ג steht eine Zeile höher und könnte auch die Note zu קומו ונעלה wiederholen."
+  },
+  {
+   "stelle": "6:6",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: כי כה אמר ist viel häufiger. Vermutlich ist כי כה אמר יהוה צבאות ohne „Gott Israels“ gemeint (Jer 6,6; 27,19; Sach 2,12; 8,14; Hag 2,6)."
+  },
+  {
+   "stelle": "6:6",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 5:23",
+    "Jer 6:6"
+   ]
+  },
+  {
+   "stelle": "6:7",
+   "woerter": [
+    1
+   ],
+   "note": "חצי המק",
+   "de": "Die Hälfte der Schrift.",
+   "belege": [],
+   "bemerkung": "Die Note steht zwischen zwei Zierzeichen am Rand; המק steht für המקרא."
+  },
+  {
+   "stelle": "6:7",
+   "woerter": [
+    2
+   ],
+   "note": "ביר ק",
+   "de": "Zu lesen (Qere): „ביר“.",
+   "belege": []
+  },
+  {
+   "stelle": "6:7",
+   "woerter": [
+    10
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Exod 23:13",
+    "Isa 60:18",
+    "Isa 65:19",
+    "Jer 6:7",
+    "Jer 33:10",
+    "Ezek 19:9",
+    "Ezek 26:13",
+    "Job 37:4",
+    "Neh 6:7",
+    "Nah 2:14"
+   ]
+  },
+  {
+   "stelle": "6:7",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 1:6",
+    "Jer 6:7"
+   ]
+  },
+  {
+   "stelle": "6:8",
+   "woerter": [
+    11
+   ],
+   "note": "לה מל",
+   "de": "35-mal plene.",
+   "belege": []
+  },
+  {
+   "stelle": "6:9",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "4:28",
+   "woerter": [
+    14,
+    15
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite.",
+   "teile": [
+    [
+     "ולא אשוב ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "עד כלותם וחביר",
+     [
+      "2Sam 22:38",
+      "Ps 18:38"
+     ],
+     "… und die Parallelstelle."
+    ],
+    [
+     "ולא נחמתי",
+     [
+      "Jer 4:28"
+     ]
+    ],
+    [
+     "בטרם אלך ולא אשוב",
+     [
+      "Job 10:21"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "5:15",
+   "woerter": [
+    20,
+    21
+   ],
+   "bemerkung": "In Dtn 13,9 steht im Bibeltext לא תאבה.",
+   "teile": [
+    [
+     "ולא תשמע ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ואם יפנה לבבך",
+     [
+      "Deut 30:17"
+     ]
+    ],
+    [
+     "ולא תאבה",
+     [
+      "Deut 13:9"
+     ]
+    ],
+    [
+     "הנני מביא עליכם",
+     [
+      "Jer 5:15"
+     ]
+    ],
+    [
+     "עד אנה ייי",
+     [
+      "Hab 1:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "5:16",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "פתוח ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "וכל כלי",
+     [
+      "Num 19:15"
+     ]
+    ],
+    [
+     "אשפתו כקבר",
+     [
+      "Jer 5:16"
+     ]
+    ],
+    [
+     "קבר פתוח",
+     [
+      "Ps 5:10"
+     ]
+    ],
+    [
+     "שרשי פתוח",
+     [
+      "Job 29:19"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "5:17",
+   "woerter": [
+    19
+   ],
+   "teile": [
+    [
+     "בהנה ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "לחטא בהנה",
+     [
+      "Lev 5:22"
+     ]
+    ],
+    [
+     "הבמחנים",
+     [
+      "Num 13:19"
+     ]
+    ],
+    [
+     "ואכל קצירך",
+     [
+      "Jer 5:17"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "5:22",
+   "woerter": [
+    15,
+    16
+   ],
+   "teile": [
+    [
+     "חק עולם ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ורחצו ידיהם ורגליהם",
+     [
+      "Exod 30:21"
+     ]
+    ],
+    [
+     "כל זכר בבני אהרן",
+     [
+      "Lev 6:11"
+     ]
+    ],
+    [
+     "והכהן המשיח תחתיו",
+     [
+      "Lev 6:15"
+     ]
+    ],
+    [
+     "והיתה לאהרן",
+     [
+      "Lev 24:9"
+     ]
+    ],
+    [
+     "האותי לא תיראו נאם ייי",
+     [
+      "Jer 5:22"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "5:24",
+   "woerter": [
+    15
+   ],
+   "bemerkung": "Die Buchstaben von להם כקסם sind undeutlich und sehen eher wie לכם aus.",
+   "teile": [
+    [
+     "שבעות ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "חקות קציר",
+     [
+      "Jer 5:24"
+     ]
+    ],
+    [
+     "והיה להם כקסם",
+     [
+      "Ezek 21:28"
+     ]
+    ],
+    [
+     "חג שבעות ימים",
+     [
+      "Ezek 45:21"
+     ]
+    ],
+    [
+     "מטות",
+     [
+      "Hab 3:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "5:31",
+   "woerter": [
+    11,
+    12
+   ],
+   "teile": [
+    [
+     "ומה תעשו ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ומה תעשו לאחריתה",
+     [
+      "Jer 5:31"
+     ]
+    ],
+    [
+     "ומה תעשו ליום פקודה",
+     [
+      "Isa 10:3"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "6:1",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "העיזו ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "חד חס וחד מל",
+     [],
+     "Einmal defektiv und einmal plene."
+    ],
+    [
+     "העיזו אל תעמדו",
+     [
+      "Jer 4:6"
+     ]
+    ],
+    [
+     "העזו בני בנימן",
+     [
+      "Jer 6:1"
+     ]
+    ]
+   ]
+  }
+ ]
+}

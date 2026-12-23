@@ -1,0 +1,328 @@
+{
+ "mp": [
+  {
+   "stelle": "52:27",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [],
+   "bemerkung": "Gezählt sind alle Formen von „und er schlug / sie schlugen sie“, gleich wie geschrieben: Jos 8,22; Ri 15,8; 18,27; 1 Sam 5,6; 2 Kön 25,21; Jer 52,27."
+  },
+  {
+   "stelle": "52:27",
+   "woerter": [
+    5
+   ],
+   "note": "ט חס",
+   "de": "Neunmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht genau: Defektiv mit Endung steht „und er tötete ihn/sie“ achtmal. Vermutlich ist וימת in Gen 38,10 mitgezählt."
+  },
+  {
+   "stelle": "52:27",
+   "woerter": [
+    9
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "2Kgs 17:23",
+    "2Kgs 25:21",
+    "Jer 52:27",
+    "Job 36:10"
+   ]
+  },
+  {
+   "stelle": "52:29",
+   "woerter": [
+    2
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Judg 3:14",
+    "Jer 52:29",
+    "Ezek 40:31"
+   ],
+   "bemerkung": "Stellen nach der Masora magna, dazu die Chronik. Plene steht das Wort aber auch in 2 Sam 8,13, Ez 40,41 und Koh 11,2."
+  },
+  {
+   "stelle": "52:31",
+   "woerter": [
+    6
+   ],
+   "note": "ל חס",
+   "de": "Einmalig defektiv.",
+   "belege": []
+  },
+  {
+   "stelle": "52:31",
+   "woerter": [
+    20,
+    21
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "bemerkung": "Stellen nach der Masora magna: 2 Chr 3,2; 16,12; Jer 52,31; Est 2,16. Gezählt sind Jahresangaben mit מלכותו."
+  },
+  {
+   "stelle": "52:31",
+   "woerter": [
+    21
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [
+    "Num 24:7",
+    "1Kgs 2:12",
+    "Jer 52:31"
+   ]
+  },
+  {
+   "stelle": "52:31",
+   "woerter": [
+    27
+   ],
+   "note": "יג חס",
+   "de": "13-mal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht genau: Im Bibeltext finden sich 14 Stellen."
+  },
+  {
+   "stelle": "52:31",
+   "woerter": [
+    30
+   ],
+   "note": "הכלוא ק",
+   "de": "Zu lesen (Qere): „הכלוא“.",
+   "belege": []
+  },
+  {
+   "stelle": "52:32",
+   "woerter": [
+    8
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Isa 22:23",
+    "Jer 52:32",
+    "Ps 9:5",
+    "Ps 132:11",
+    "Ps 132:12",
+    "Neh 3:7"
+   ],
+   "bemerkung": "Gezählt ist die Form ohne Artikel."
+  },
+  {
+   "stelle": "52:32",
+   "woerter": [
+    9
+   ],
+   "note": "המלכים ק",
+   "de": "Zu lesen (Qere): „המלכים“.",
+   "belege": []
+  },
+  {
+   "stelle": "52:32",
+   "woerter": [
+    13
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "2Kgs 25:28",
+    "2Chr 36:7",
+    "Isa 48:14",
+    "Jer 29:22",
+    "Jer 51:44",
+    "Jer 52:32",
+    "Ezra 5:17",
+    "Ezra 6:1"
+   ]
+  },
+  {
+   "stelle": "52:33",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "bemerkung": "Die zweite Stelle ist 2 Kön 25,29; dort ist das Wort mit א geschrieben."
+  },
+  {
+   "stelle": "52:33",
+   "woerter": [
+    11
+   ],
+   "note": "ד חס",
+   "de": "Viermal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht genau: Defektiv finden sich drei Stellen (2 Kön 25,30; Jer 52,33; Koh 5,17)."
+  },
+  {
+   "stelle": "52:34",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 25:30",
+    "Jer 52:34"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "52:29",
+   "woerter": [
+    2
+   ],
+   "bemerkung": "Das zweite „acht“ in Jer 52,29 ist defektiv geschrieben. Plene stehen auch 2 Sam 8,13, Ez 40,41 und Koh 11,2, die die Note nicht nennt.",
+   "teile": [
+    [
+     "שמונה ג מל",
+     [],
+     "Dreimal plene."
+    ],
+    [
+     "שמונה דעגלון",
+     [
+      "Judg 3:14"
+     ],
+     "„Achtzehn“ bei Eglon."
+    ],
+    [
+     "שמונה דלנבוכדנאצר קידמייה דירמיה",
+     [
+      "Jer 52:29"
+     ],
+     "„Achtzehn“ bei Nebukadnezar, das erste in Jeremia."
+    ],
+    [
+     "ומעלות שמונה מעלו",
+     [
+      "Ezek 40:31"
+     ]
+    ],
+    [
+     "וכל דברי ימים דכות",
+     [],
+     "Und die ganze Chronik ebenso."
+    ]
+   ]
+  },
+  {
+   "stelle": "52:31",
+   "woerter": [
+    20,
+    21
+   ],
+   "bemerkung": "Gezählt sind Jahresangaben mit מלכותו; die Parallelstelle 2 Kön 25,27 hat מלכו.",
+   "teile": [
+    [
+     "בשנת מלכותו ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "נשא אויל מרדך דירמ",
+     [
+      "Jer 52:31"
+     ]
+    ],
+    [
+     "ויחל",
+     [
+      "2Chr 3:2"
+     ]
+    ],
+    [
+     "ויחלא אסא",
+     [
+      "2Chr 16:12"
+     ]
+    ],
+    [
+     "ותלקח אסתר",
+     [
+      "Esth 2:16"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "52:32",
+   "woerter": [
+    8
+   ],
+   "bemerkung": "והיה לכסא ist versehentlich doppelt geschrieben; שבת steht für ישבת. Die Zahl wird vom ל der nächsten Zeile berührt und sieht wie ג aus.",
+   "teile": [
+    [
+     "לכסא ו",
+     [],
+     "Sechsmal."
+    ],
+    [
+     "ממעל לכסא",
+     [
+      "Jer 52:32"
+     ]
+    ],
+    [
+     "והיה לכסא והיה לכסא כבוד",
+     [
+      "Isa 22:23"
+     ]
+    ],
+    [
+     "שבת לכסא שפט צדק",
+     [
+      "Ps 9:5"
+     ]
+    ],
+    [
+     "אשית לכסא לך",
+     [
+      "Ps 132:11"
+     ]
+    ],
+    [
+     "ישבו לכסא לך",
+     [
+      "Ps 132:12"
+     ]
+    ],
+    [
+     "לכסא פחת",
+     [
+      "Neh 3:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "52:34",
+   "woerter": [
+    17
+   ],
+   "bemerkung": "Schlussvermerk unter dem Ende des Buches Jeremia.",
+   "teile": [
+    [
+     "סכום הפסוקים אלף ושלש מאות וששים וארבעה",
+     [],
+     "Summe der Verse: 1364."
+    ]
+   ]
+  }
+ ]
+}

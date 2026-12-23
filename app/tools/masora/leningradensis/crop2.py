@@ -1,8 +1,10 @@
+from PIL import ImageFile
+ImageFile.LOAD_TRUNCATED_IMAGES=True
 import json,os
 from PIL import Image
 L=json.load(open('layout.json'));U=[l.split()[0] for l in open('urls.txt').read().split('\n') if l]
 for n,v in L.items():
-    if n in('F221B','F235B','F246A'): continue
+    pass
     im=Image.open(f'voll/{n}.jpg').convert('RGB');s=im.width/1000;b=sorted(v['boxes'],reverse=True);y0,y1=min(x[1] for x in b)-12,max(x[3] for x in b)+4
     os.makedirs(f'seiten/{n}',exist_ok=True)
     for c in range(3):

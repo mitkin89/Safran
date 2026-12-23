@@ -1,0 +1,507 @@
+{
+ "mp": [
+  {
+   "stelle": "23:39",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:39",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:39",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Judg 1:8",
+    "Judg 18:27",
+    "2Kgs 20:6",
+    "Isa 38:6",
+    "Jer 19:11",
+    "Jer 23:39",
+    "Jer 26:6",
+    "Jer 38:23"
+   ]
+  },
+  {
+   "stelle": "24:1",
+   "woerter": [
+    7
+   ],
+   "note": "ל ומל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "24:1",
+   "woerter": [
+    30
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "24:2",
+   "woerter": [
+    15
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 24:2",
+    "Jer 24:3",
+    "Jer 24:8",
+    "Jer 29:17"
+   ],
+   "bemerkung": "Gezählt ist die Verbindung לא תאכלנה."
+  },
+  {
+   "stelle": "24:3",
+   "woerter": [
+    14
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 41:20",
+    "Gen 41:27",
+    "Jer 24:3"
+   ],
+   "bemerkung": "Gen 41,27 defektiv geschrieben."
+  },
+  {
+   "stelle": "24:3",
+   "woerter": [
+    19
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 24:2",
+    "Jer 24:3",
+    "Jer 24:8",
+    "Jer 29:17"
+   ],
+   "bemerkung": "Gezählt ist die Verbindung לא תאכלנה."
+  },
+  {
+   "stelle": "24:6",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 24:6",
+    "Jer 33:7"
+   ],
+   "bemerkung": "Jer 33,7 defektiv geschrieben."
+  },
+  {
+   "stelle": "24:6",
+   "woerter": [
+    12
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 24:6",
+    "Jer 32:41",
+    "Amos 9:15"
+   ]
+  },
+  {
+   "stelle": "24:7",
+   "woerter": [
+    1
+   ],
+   "note": "ס יב",
+   "de": "Seder 12: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Die Zahl unter dem ס zählt die Leseabschnitte. Der Kringel zwischen ונתתי und להם hat keine eigene Note."
+  },
+  {
+   "stelle": "24:7",
+   "woerter": [
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Kgs 8:47",
+    "2Chr 6:38",
+    "Jer 24:7"
+   ],
+   "bemerkung": "Gezählt ist nicht die Form, sondern die Umkehr mit dem Herzen, siehe die Masora magna."
+  },
+  {
+   "stelle": "24:8",
+   "woerter": [
+    5
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 24:2",
+    "Jer 24:3",
+    "Jer 24:8",
+    "Jer 29:17"
+   ],
+   "bemerkung": "Gezählt ist die Verbindung לא תאכלנה."
+  },
+  {
+   "stelle": "24:8",
+   "woerter": [
+    19,
+    20
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 24:8",
+    "Jer 25:20"
+   ]
+  },
+  {
+   "stelle": "24:8",
+   "woerter": [
+    25
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Chr 9:2",
+    "2Chr 30:25",
+    "Jer 24:8"
+   ]
+  },
+  {
+   "stelle": "24:9",
+   "woerter": [
+    3
+   ],
+   "note": "לזעוה ק",
+   "de": "Zu lesen (Qere): „לזעוה“.",
+   "belege": []
+  },
+  {
+   "stelle": "24:10",
+   "woerter": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 24:10",
+    "Jer 29:17"
+   ]
+  },
+  {
+   "stelle": "25:1",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 18:18",
+    "Jer 25:1",
+    "Jer 37:15",
+    "Jer 39:11"
+   ]
+  },
+  {
+   "stelle": "25:1",
+   "woerter": [
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:3",
+   "woerter": [
+    23
+   ],
+   "note": "ג מל בליש",
+   "de": "Dreimal plene in dieser Form.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Plene stehen vier Stellen: Jer 25,3; 35,15; 44,4; Spr 27,14. Die Masora magna nennt 35,15 nicht."
+  },
+  {
+   "stelle": "25:5",
+   "woerter": [
+    17,
+    18,
+    19,
+    20
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 7:7",
+    "Jer 25:5"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "24:1",
+   "woerter": [
+    22,
+    23
+   ],
+   "teile": [
+    [
+     "ואת שרי ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "יורם צעירה דמלכים",
+     [
+      "2Kgs 8:21"
+     ]
+    ],
+    [
+     "ויראני יהוה והנה שני",
+     [
+      "Jer 24:1"
+     ]
+    ],
+    [
+     "ויעבר יהורם צעירה דדבר ימים",
+     [
+      "2Chr 21:9"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Stichwort lautet ויראני, im Text steht הראני. דמלכים heißt „im Buch der Könige“, דדבר ימים „in der Chronik“."
+  },
+  {
+   "stelle": "24:2",
+   "woerter": [
+    15
+   ],
+   "teile": [
+    [
+     "תאכלנה ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "הדוד אחד",
+     [
+      "Jer 24:2"
+     ]
+    ],
+    [
+     "ושלאחריו",
+     [
+      "Jer 24:3"
+     ],
+     "Und der folgende Vers."
+    ],
+    [
+     "והשערים אשר לא",
+     [
+      "Jer 29:17"
+     ]
+    ],
+    [
+     "וכתאנים",
+     [
+      "Jer 24:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "24:7",
+   "woerter": [
+    17,
+    18,
+    19,
+    20
+   ],
+   "teile": [
+    [
+     "שובה לבם ג",
+     [],
+     "Die Umkehr ihres Herzens: dreimal."
+    ],
+    [
+     "והשיבו אל לבם דמלכים",
+     [
+      "1Kgs 8:47"
+     ]
+    ],
+    [
+     "כי ישבו אלי בכל לבם",
+     [
+      "Jer 24:7"
+     ]
+    ],
+    [
+     "ישבו אליך בכל דברי הימים",
+     [
+      "2Chr 6:38"
+     ]
+    ]
+   ],
+   "bemerkung": "Das erste Wort kann auch שיבה gelesen werden. In 2 Chr 6,38 steht im Text ושבו."
+  },
+  {
+   "stelle": "24:8",
+   "woerter": [
+    25
+   ],
+   "teile": [
+    [
+     "והישבים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "בארץ מצרים",
+     [
+      "Jer 24:8"
+     ]
+    ],
+    [
+     "והישבים ביהודה",
+     [
+      "2Chr 30:25"
+     ]
+    ],
+    [
+     "הראשנים אשר",
+     [
+      "1Chr 9:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "24:10",
+   "woerter": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "teile": [
+    [
+     "את החרב את הרעב ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ושלחתי בם",
+     [
+      "Jer 24:10"
+     ]
+    ],
+    [
+     "את משלח בם את החרב",
+     [
+      "Jer 29:17"
+     ]
+    ]
+   ],
+   "bemerkung": "Im Text von Jer 29,17 steht הנני משלח statt את משלח."
+  },
+  {
+   "stelle": "25:1",
+   "woerter": [
+    4,
+    5
+   ],
+   "teile": [
+    [
+     "על ירמיהו ד וסימנהון",
+     [],
+     "Viermal; ihre Merkworte:"
+    ],
+    [
+     "לכו ונחשבה על ירמי",
+     [
+      "Jer 18:18"
+     ]
+    ],
+    [
+     "הראשנית לנבוכדנאצר",
+     [
+      "Jer 25:1"
+     ]
+    ],
+    [
+     "ויקצפו השרים",
+     [
+      "Jer 37:15"
+     ]
+    ],
+    [
+     "ויצו",
+     [
+      "Jer 39:11"
+     ]
+    ]
+   ],
+   "bemerkung": "Der Name ist in der Note mit נ geschrieben, im Text steht נבוכדראצר."
+  },
+  {
+   "stelle": "25:3",
+   "woerter": [
+    23
+   ],
+   "teile": [
+    [
+     "אשכים השכים ג מל וסימנהון",
+     [],
+     "Dreimal plene; ihre Merkworte:"
+    ],
+    [
+     "מן שלש עשרה",
+     [
+      "Jer 25:3"
+     ]
+    ],
+    [
+     "ואשלח דאל נא",
+     [
+      "Jer 44:4"
+     ]
+    ],
+    [
+     "מברך רעהו",
+     [
+      "Prov 27:14"
+     ]
+    ]
+   ],
+   "bemerkung": "Auch Jer 35,15 steht השכים plene; diese Stelle zählt die Note nicht."
+  }
+ ]
+}

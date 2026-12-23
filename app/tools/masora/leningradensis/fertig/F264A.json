@@ -1,0 +1,612 @@
+{
+ "mp": [
+  {
+   "stelle": "32:24",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:27",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "2Kgs 10:9",
+    "Jer 32:27",
+    "Ezek 37:5",
+    "Ezek 37:12",
+    "Ezek 37:19",
+    "Ezek 37:21",
+    "2Chr 2:3"
+   ],
+   "bemerkung": "Der Kringel steht erst nach אני; die Zahl passt zu הנה אני."
+  },
+  {
+   "stelle": "32:27",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:29",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Verblasst; auch יו (16) ist möglich. Die Zahl passt nicht: Im Bibeltext steht על העיר 19-mal."
+  },
+  {
+   "stelle": "32:29",
+   "woerter": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:29",
+   "woerter": [
+    25
+   ],
+   "note": "ל חס בנב",
+   "de": "Einmalig defektiv in den Prophetenbüchern.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Auch Jer 7,18 ist defektiv geschrieben. Mit vorangehendem למען nur hier."
+  },
+  {
+   "stelle": "32:30",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:31",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Exod 9:18",
+    "Deut 4:32",
+    "Deut 9:7",
+    "2Sam 19:25",
+    "Jer 7:25",
+    "Jer 32:31",
+    "Hag 2:18"
+   ]
+  },
+  {
+   "stelle": "32:31",
+   "woerter": [
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:32",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "1Sam 11:8",
+    "2Sam 20:2",
+    "2Sam 24:9",
+    "Isa 5:3",
+    "Isa 5:7",
+    "Jer 32:32"
+   ]
+  },
+  {
+   "stelle": "32:33",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 32:33",
+    "Jer 32:33"
+   ],
+   "bemerkung": "Beide Male in diesem Vers."
+  },
+  {
+   "stelle": "32:35",
+   "woerter": [
+    26
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "2Kgs 13:6",
+    "Jer 32:35"
+   ]
+  },
+  {
+   "stelle": "32:35",
+   "woerter": [
+    26
+   ],
+   "note": "החטיא",
+   "de": "Zu lesen (Qere): „הַחֲטִיא“.",
+   "belege": [],
+   "bemerkung": "Ohne das übliche ק geschrieben."
+  },
+  {
+   "stelle": "32:36",
+   "woerter": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 21:12",
+    "Jer 23:2",
+    "Jer 32:36"
+   ]
+  },
+  {
+   "stelle": "32:36",
+   "woerter": [
+    18,
+    19,
+    20
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Jer 27:13",
+    "Jer 29:18",
+    "Jer 32:36",
+    "Jer 38:2",
+    "Jer 42:17",
+    "Jer 42:22",
+    "Jer 44:13",
+    "Ezek 6:11"
+   ],
+   "bemerkung": "Die Handschrift schreibt hier ברעב ohne Waw; so geht die Zahl auf. Ein Leser las ה (5)."
+  },
+  {
+   "stelle": "32:37",
+   "woerter": [
+    16
+   ],
+   "note": "ב חד חס",
+   "de": "Zweimal, einmal davon defektiv.",
+   "belege": [
+    "Jer 32:37",
+    "Hos 11:11"
+   ]
+  },
+  {
+   "stelle": "32:39",
+   "woerter": [
+    8
+   ],
+   "note": "יב מל בסיפ",
+   "de": "Zwölfmal plene in diesem Buch.",
+   "belege": [
+    "Jer 4:22",
+    "Jer 5:19",
+    "Jer 9:5",
+    "Jer 9:23",
+    "Jer 13:5",
+    "Jer 13:25",
+    "Jer 16:11",
+    "Jer 20:11",
+    "Jer 25:6",
+    "Jer 31:34",
+    "Jer 32:39",
+    "Jer 37:18"
+   ]
+  },
+  {
+   "stelle": "32:40",
+   "woerter": [
+    14
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Lev 26:36",
+    "Jer 5:24",
+    "Jer 32:40",
+    "Zeph 1:12",
+    "Ps 28:3",
+    "Ps 78:18",
+    "Ps 84:6",
+    "Job 1:5",
+    "Eccl 9:3"
+   ]
+  },
+  {
+   "stelle": "32:41",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 65:19",
+    "Jer 32:41"
+   ]
+  },
+  {
+   "stelle": "32:41",
+   "woerter": [
+    3
+   ],
+   "note": "ל כת כן",
+   "de": "Einmalig, so geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "32:41",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 24:6",
+    "Jer 32:41",
+    "Amos 9:15"
+   ]
+  },
+  {
+   "stelle": "32:42",
+   "woerter": [
+    10,
+    11,
+    12
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: את כל הרעה steht 19-mal, mit הגדולה dreimal."
+  },
+  {
+   "stelle": "32:42",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 4:6",
+    "Jer 6:19",
+    "Jer 32:42",
+    "Jer 51:64"
+   ]
+  },
+  {
+   "stelle": "32:44",
+   "woerter": [
+    4
+   ],
+   "note": "ה מל",
+   "de": "Fünfmal plene.",
+   "belege": [
+    "Jer 32:44",
+    "Ezek 24:2",
+    "Ezek 37:16",
+    "Hos 8:12",
+    "Ps 87:6"
+   ],
+   "unsicher": true,
+   "bemerkung": "Stellen nach der Masora magna auf der nächsten Seite; dort ist das Stichwort zu Hos 8,12 schwer lesbar. Plene steht auch Hab 2,2."
+  },
+  {
+   "stelle": "32:44",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 32:44",
+    "Jer 33:13"
+   ]
+  },
+  {
+   "stelle": "33:1",
+   "woerter": [
+    9
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Deut 32:36",
+    "1Kgs 14:10",
+    "2Kgs 14:26",
+    "Jer 33:1",
+    "Jer 36:5",
+    "Jer 39:15",
+    "Neh 6:10",
+    "1Chr 12:1"
+   ]
+  },
+  {
+   "stelle": "33:2",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "32:19",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "גדל ג חד חס וב מל",
+     [],
+     "Dreimal, einmal defektiv und zweimal plene."
+    ],
+    [
+     "גדל העצה ורב העליליה",
+     [
+      "Jer 32:19"
+     ]
+    ],
+    [
+     "הכנפים",
+     [
+      "Ezek 17:3"
+     ]
+    ],
+    [
+     "כנפים",
+     [
+      "Ezek 17:7"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite."
+  },
+  {
+   "stelle": "32:31",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "אותה ב מל בסיפ",
+     [],
+     "Zweimal plene in diesem Buch."
+    ],
+    [
+     "למן היום אשר בנו או",
+     [
+      "Jer 32:31"
+     ]
+    ],
+    [
+     "יהוה יוצר אותה להכינה",
+     [
+      "Jer 33:2"
+     ]
+    ]
+   ],
+   "bemerkung": "„או“ mit Punkt ist Abkürzung für אותה. מל ist verblasst."
+  },
+  {
+   "stelle": "32:32",
+   "woerter": [
+    16,
+    17
+   ],
+   "teile": [
+    [
+     "ואיש יהודה ו",
+     [],
+     "Sechsmal."
+    ],
+    [
+     "ויפקדם בבזק",
+     [
+      "1Sam 11:8"
+     ]
+    ],
+    [
+     "ואיש יהודה דבקו במלכם",
+     [
+      "2Sam 20:2"
+     ]
+    ],
+    [
+     "ויתן יואב את מספר מפקד",
+     [
+      "2Sam 24:9"
+     ]
+    ],
+    [
+     "ועתה יושב ירושלם",
+     [
+      "Isa 5:3"
+     ]
+    ],
+    [
+     "כי כרם יהוה צבאות",
+     [
+      "Isa 5:7"
+     ]
+    ],
+    [
+     "על כל רעת בני ישראל",
+     [
+      "Jer 32:32"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:36",
+   "woerter": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "teile": [
+    [
+     "לכן כה אמר יהוה אלהי ישראל ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "הנני מביא רעה",
+     [
+      "2Kgs 21:12"
+     ]
+    ],
+    [
+     "על הרעים",
+     [
+      "Jer 23:2"
+     ]
+    ],
+    [
+     "ועתה לכן",
+     [
+      "Jer 32:36"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:37",
+   "woerter": [
+    16
+   ],
+   "teile": [
+    [
+     "והושבתים ב חד מל וחד חס וסימנ",
+     [],
+     "Zweimal, einmal plene und einmal defektiv. Ihre Merkworte:"
+    ],
+    [
+     "על בתיהם",
+     [
+      "Hos 11:11"
+     ]
+    ],
+    [
+     "לבטח",
+     [
+      "Jer 32:37"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:38",
+   "woerter": [
+    4,
+    5,
+    6
+   ],
+   "teile": [
+    [
+     "כל ירמיה ואנכי אהיה להם ב מ א",
+     [],
+     "In ganz Jeremia steht ואנכי אהיה להם, außer einmal:"
+    ],
+    [
+     "והיו לי לעם ואני",
+     [
+      "Jer 32:38"
+     ]
+    ],
+    [
+     "וכל יחזקאל דכות ב מ א",
+     [],
+     "Und in ganz Ezechiel ebenso (ואני), außer einmal:"
+    ],
+    [
+     "וזרקתי עליכם מים טהורים וטהרתם",
+     [
+      "Ezek 36:25",
+      "Ezek 36:28"
+     ]
+    ]
+   ],
+   "bemerkung": "Bei Ezechiel ist ואנכי אהיה לכם in Ez 36,28 gemeint; das Stichwort nennt den nahen Vers 36,25."
+  },
+  {
+   "stelle": "32:41",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "ונטעתים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ובניתים ולא אהרס",
+     [
+      "Jer 24:6"
+     ]
+    ],
+    [
+     "וששתי",
+     [
+      "Jer 32:41"
+     ]
+    ],
+    [
+     "על אדמתם",
+     [
+      "Amos 9:15"
+     ]
+    ]
+   ]
+  }
+ ]
+}

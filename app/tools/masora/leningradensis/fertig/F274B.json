@@ -1,0 +1,807 @@
+{
+ "mp": [
+  {
+   "stelle": "50:41",
+   "woerter": [
+    5
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Exod 19:6",
+    "Isa 55:5",
+    "Jer 6:22",
+    "Jer 50:41"
+   ]
+  },
+  {
+   "stelle": "50:41",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 50:41",
+    "Joel 4:12",
+    "Job 14:12"
+   ],
+   "bemerkung": "In Joel 4,12 plene geschrieben."
+  },
+  {
+   "stelle": "50:42",
+   "woerter": [
+    2
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "1Chr 13:9",
+    "Jer 50:42"
+   ]
+  },
+  {
+   "stelle": "50:42",
+   "woerter": [
+    9
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 57:20",
+    "Jer 6:23",
+    "Jer 50:42",
+    "Lam 2:13"
+   ]
+  },
+  {
+   "stelle": "50:43",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 37:5",
+    "Jer 50:43"
+   ]
+  },
+  {
+   "stelle": "50:44",
+   "woerter": [
+    11
+   ],
+   "note": "אריצם קר",
+   "de": "Zu lesen (Qere): „אריצם“.",
+   "belege": []
+  },
+  {
+   "stelle": "50:44",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 49:19",
+    "Jer 50:44"
+   ]
+  },
+  {
+   "stelle": "50:44",
+   "woerter": [
+    21,
+    22
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 49:19",
+    "Jer 50:44"
+   ],
+   "bemerkung": "In Jer 49,19 ist das Wort anders geschrieben (יעידני)."
+  },
+  {
+   "stelle": "50:44",
+   "woerter": [
+    23,
+    24
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 49:19",
+    "Jer 50:44"
+   ]
+  },
+  {
+   "stelle": "50:45",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Jer 50:1",
+    "Jer 50:29",
+    "Jer 50:45",
+    "Jer 51:60",
+    "2Chr 36:20"
+   ],
+   "bemerkung": "In Jer 51,60 steht die Wendung zweimal."
+  },
+  {
+   "stelle": "50:45",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 49:20",
+    "Jer 50:45"
+   ]
+  },
+  {
+   "stelle": "50:45",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist „planen“ mit אל: Jer 49,20; 50,45; Nah 1,9 (siehe Masora magna)."
+  },
+  {
+   "stelle": "51:1",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:2",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:3",
+   "woerter": [
+    3
+   ],
+   "note": "כתב ולא קרי",
+   "de": "Geschrieben, aber nicht gelesen.",
+   "belege": []
+  },
+  {
+   "stelle": "51:3",
+   "woerter": [
+    12
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "51:3",
+   "woerter": [
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 40:2",
+    "Jer 51:3"
+   ]
+  },
+  {
+   "stelle": "51:6",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 51:6",
+    "Jer 51:45"
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Note steht zwischen den Spalten und kann auch הנה כאריה (50,44) gelten, das ebenfalls einen Kringel hat und zweimal vorkommt (Jer 49,19; 50,44)."
+  },
+  {
+   "stelle": "51:6",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:7",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:7",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:7",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 51:7",
+    "Nah 2:5"
+   ],
+   "bemerkung": "In Nah 2,5 plene geschrieben."
+  },
+  {
+   "stelle": "51:8",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:9",
+   "woerter": [
+    1
+   ],
+   "note": "רפינו ק",
+   "de": "Zu lesen (Qere): „רפינו“.",
+   "belege": []
+  },
+  {
+   "stelle": "51:10",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "51:10",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich drei Stellen (Jes 64,5; Jer 51,10; Dan 9,18). Vermutlich sind nur die Prophetenbücher gezählt."
+  },
+  {
+   "stelle": "51:10",
+   "woerter": [
+    8,
+    9,
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 34:10",
+    "Jer 51:10"
+   ]
+  },
+  {
+   "stelle": "51:11",
+   "woerter": [
+    5
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 41:2",
+    "Jer 51:11",
+    "Ezra 1:1",
+    "Ezra 1:5",
+    "2Chr 36:22"
+   ]
+  },
+  {
+   "stelle": "51:11",
+   "woerter": [
+    15
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 36:10",
+    "Jer 51:11",
+    "Dan 11:17",
+    "1Chr 21:15"
+   ]
+  },
+  {
+   "stelle": "51:12",
+   "woerter": [
+    2
+   ],
+   "note": "ד כת כן",
+   "de": "Viermal so geschrieben.",
+   "belege": [
+    "2Kgs 25:10",
+    "Jer 51:12",
+    "Lam 2:7",
+    "Neh 2:13"
+   ],
+   "bemerkung": "Gezählt ist die Mehrzahl ohne zweites Waw; in Neh 2,13 mit Vorsilbe."
+  },
+  {
+   "stelle": "51:12",
+   "woerter": [
+    10
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Josh 1:11",
+    "1Sam 7:3",
+    "1Sam 23:22",
+    "Isa 14:21",
+    "Jer 51:12",
+    "2Chr 35:4",
+    "2Chr 35:6"
+   ],
+   "bemerkung": "Gezählt ist die Befehlsform, auch mit „und“; in 2 Chr 35,4 nach der Leseform."
+  },
+  {
+   "stelle": "51:13",
+   "woerter": [
+    1
+   ],
+   "note": "שכנת ק",
+   "de": "Zu lesen (Qere): „שכנת“.",
+   "belege": []
+  },
+  {
+   "stelle": "51:13",
+   "woerter": [
+    7
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "51:14",
+   "woerter": [
+    12
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Isa 16:9",
+    "Isa 16:10",
+    "Jer 25:30",
+    "Jer 48:33",
+    "Jer 51:14"
+   ],
+   "bemerkung": "In Jer 48,33 steht das Wort dreimal."
+  },
+  {
+   "stelle": "51:16",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 2:30",
+    "Jer 10:13",
+    "Jer 51:16"
+   ]
+  },
+  {
+   "stelle": "51:16",
+   "woerter": [
+    7
+   ],
+   "note": "ג חס בנביא",
+   "de": "Dreimal defektiv in den Prophetenbüchern.",
+   "belege": [
+    "Josh 22:14",
+    "Jer 10:13",
+    "Jer 51:16"
+   ]
+  },
+  {
+   "stelle": "51:17",
+   "woerter": [
+    7
+   ],
+   "note": "ד חס",
+   "de": "Viermal defektiv.",
+   "belege": [
+    "Isa 40:19",
+    "Isa 41:7",
+    "Jer 51:17",
+    "Prov 25:4"
+   ],
+   "bemerkung": "Die Masora magna schreibt als Zahl drei, nennt aber ebenfalls vier Stellen."
+  },
+  {
+   "stelle": "51:18",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 10:15",
+    "Jer 51:18"
+   ]
+  },
+  {
+   "stelle": "51:19",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 10:16",
+    "Jer 51:19",
+    "Job 16:2"
+   ]
+  },
+  {
+   "stelle": "51:19",
+   "woerter": [
+    4
+   ],
+   "note": "ה מל",
+   "de": "Fünfmal plene.",
+   "belege": [
+    "Lev 26:42",
+    "Jer 30:18",
+    "Jer 33:26",
+    "Jer 46:27",
+    "Jer 51:19"
+   ]
+  },
+  {
+   "stelle": "51:19",
+   "woerter": [
+    9
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Jer 51:19",
+    "Zech 10:11",
+    "Prov 10:13",
+    "Prov 22:8",
+    "Prov 26:3"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "50:45",
+   "woerter": [
+    11,
+    12
+   ],
+   "teile": [
+    [
+     "כל לשון מחשבה על ב מ ג",
+     [],
+     "Bei jeder Form von „planen“ steht על, außer dreimal (אל)."
+    ],
+    [
+     "אשר יעץ אל אדום",
+     [
+      "Jer 49:20"
+     ]
+    ],
+    [
+     "אשר חשב",
+     [
+      "Jer 50:45"
+     ]
+    ],
+    [
+     "מה תחשבון אל יהוה",
+     [
+      "Nah 1:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:3",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "ח כותב ולא קרו",
+     [],
+     "Acht Wörter sind geschrieben, werden aber nicht gelesen."
+    ],
+    [
+     "נא",
+     [
+      "2Kgs 5:18"
+     ]
+    ],
+    [
+     "את",
+     [
+      "Jer 38:16"
+     ]
+    ],
+    [
+     "ידרך",
+     [
+      "Jer 51:3"
+     ]
+    ],
+    [
+     "חמש דנגב",
+     [
+      "Ezek 48:16"
+     ]
+    ],
+    [
+     "אמנון",
+     [
+      "2Sam 13:33"
+     ]
+    ],
+    [
+     "במקום",
+     [
+      "2Sam 15:21"
+     ]
+    ],
+    [
+     "כאשר",
+     [
+      "Jer 39:12"
+     ]
+    ],
+    [
+     "גאל",
+     [
+      "Ruth 3:12"
+     ]
+    ]
+   ],
+   "bemerkung": "Bei den letzten vier Stichworten ist das nicht gelesene Wort אם. „חמש דנגב“ steht unter einem braunen Fleck."
+  },
+  {
+   "stelle": "51:9",
+   "woerter": [
+    13,
+    14
+   ],
+   "teile": [
+    [
+     "אל השמים ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ואתה תשמע השמים אל מקום דמלכים",
+     [
+      "1Kgs 8:30"
+     ]
+    ],
+    [
+     "כי נגע אל השמים",
+     [
+      "Jer 51:9"
+     ]
+    ],
+    [
+     "ויקרא אל השמים מעל",
+     [
+      "Ps 50:4"
+     ]
+    ],
+    [
+     "וירם ימינו",
+     [
+      "Dan 12:7"
+     ]
+    ],
+    [
+     "וחד ואל השמים ואין אורם",
+     [
+      "Jer 4:23"
+     ],
+     "„Und eine“: einmal mit „und“ davor."
+    ]
+   ],
+   "bemerkung": "Vier Stellen mit אל und eine mit ואל."
+  },
+  {
+   "stelle": "51:11",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "העיר ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ממזרח",
+     [
+      "Isa 41:2"
+     ]
+    ],
+    [
+     "הברו החצים",
+     [
+      "Jer 51:11"
+     ]
+    ],
+    [
+     "ניקומו",
+     [
+      "Ezra 1:5"
+     ]
+    ],
+    [
+     "ובשנת ובשנת שתים",
+     [
+      "Ezra 1:1",
+      "2Chr 36:22"
+     ]
+    ]
+   ],
+   "bemerkung": "ניקומו ist so geschrieben; im Bibeltext steht ויקומו."
+  },
+  {
+   "stelle": "51:11",
+   "woerter": [
+    15
+   ],
+   "teile": [
+    [
+     "להשחיתה ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "כי על בבל מיזמתו",
+     [
+      "Jer 51:11"
+     ]
+    ],
+    [
+     "המבלעדי יהוה עליתי דישעיה",
+     [
+      "Isa 36:10"
+     ]
+    ],
+    [
+     "ובת הנשים יתן",
+     [
+      "Dan 11:17"
+     ]
+    ],
+    [
+     "וכהשחית",
+     [
+      "1Chr 21:15"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:17",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "צרף ג חסירין",
+     [],
+     "Dreimal defektiv."
+    ],
+    [
+     "נבער כל אדם בוסייה",
+     [
+      "Jer 51:17"
+     ]
+    ],
+    [
+     "הפסל נסך חרש",
+     [
+      "Isa 40:19"
+     ]
+    ],
+    [
+     "ויחזק חרש",
+     [
+      "Isa 41:7"
+     ]
+    ],
+    [
+     "הגו סיגים מכסף",
+     [
+      "Prov 25:4"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Als Zahl steht drei, genannt sind aber vier Stellen; die Masora parva zählt vier. Das Wort בוסייה ist unsicher; vielleicht ist בתרייה „die letzte“ gemeint, im Unterschied zu Jer 10,14."
+  },
+  {
+   "stelle": "51:19",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "ושבט ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ושבט נחלתו",
+     [
+      "Jer 51:19"
+     ]
+    ],
+    [
+     "ושבט עברתו יכלה",
+     [
+      "Prov 22:8"
+     ]
+    ],
+    [
+     "ושבט מיצרים יסור",
+     [
+      "Zech 10:11"
+     ]
+    ],
+    [
+     "לגו חסר לב",
+     [
+      "Prov 10:13"
+     ]
+    ],
+    [
+     "לגו כסילים",
+     [
+      "Prov 26:3"
+     ]
+    ]
+   ]
+  }
+ ]
+}

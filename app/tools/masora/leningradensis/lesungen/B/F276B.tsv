@@ -1,0 +1,20 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	52:27	1,2	ויכה אותם	ו		Jos 8,22; Ri 15,8; Ri 18,27; 1 Sam 5,6; 2 Kön 25,21; Jer 52,27	sicher	Kringel hinter אותם, ausgefüllter Punkt über ויכה; Note rechts am Rand; zählt ויך/ויכה/ויכו mit אותם (gleich ob אתם oder אותם)
+mp	1	52:27	5	וימתם	ט חס		Gen 38,7; Gen 38,10; 2 Sam 4,7; 1 Kön 2,34; 1 Kön 13,26; 1 Kön 15,28; 2 Kön 14,19; Jer 52,27; 2 Chr 22,9	sicher	zählt die defektiven Formen von וימת… („er tötete“) mit Endung und Gen 38,10; die Note steht neben dem ב zu 52:34 וארחתו
+mp	1	52:27	9	ויגל	ד		2 Kön 17,23; 2 Kön 25,21; Jer 52,27; Hi 36,10	sicher	וַיִּגֶל; mit וְיִגֶל Hi 36,15 wären es fünf
+mp	1	52:29	2	שמונה	ג מל		Ri 3,14; Jer 52,29; Ez 40,31	sicher	dazu ganz Chronik plene; auch Masora magna
+mp	1	52:31	6	יהויכן	ל חס			sicher	יהויכן ohne Jod
+mp	1	52:31	20,21	בשנת מלכתו	ד		Jer 52,31; Est 2,16; 2 Chr 3,2; 2 Chr 16,12	sicher	Kringel am rechten Rand vor מלכתו (Wortgruppe über den Zeilenwechsel); auch Masora magna; zählt בשנת … מלכותו
+mp	1	52:31	21	מלכתו	ג חס		Num 24,7; 1 Kön 2,12; Jer 52,31	sicher	
+mp	1	52:31	27	ויצא	יג חס			sicher	das חס steht unter der Zahl, neben dem Qere הכלוא; וַיֹּצֵא defektiv ergibt in der Suche 14 (2 Sam 22,20 mitgezählt)
+mp	1	52:31	31	הכלוא	הכלוא ק			sicher	Qere zu הכליא
+mp	1	52:32	8	לכסא	ו		Jes 22,23; Jer 52,32; Ps 9,5; Ps 132,11; Ps 132,12; Neh 3,7	sicher	לְכִסֵּא ohne Artikel; auch Masora magna
+mp	1	52:32	10	המלכים	המלכים ק			sicher	Qere zu מלכים
+mp	1	52:32	13	בבבל	ח		2 Kön 25,28; Jes 48,14; Jer 29,22; Jer 51,44; Jer 52,32; Esr 5,17; Esr 6,1; 2 Chr 36,7	sicher	
+mp	1	52:33	1	ושנה	ב		2 Kön 25,29; Jer 52,33	sicher	2 Kön 25,29 geschrieben ושנא
+mp	2	52:33	11	חיו	ד חס		2 Kön 25,30; Jer 52,33; Koh 5,17	sicher	die Suche findet nur drei: 2 Kön 25,30; Jer 52,33; Koh 5,17 (Ketiv)
+mp	2	52:34	1	וארחתו	ב		2 Kön 25,30; Jer 52,34	sicher	über ארחת steht ebenfalls ein Kringel, ohne eigene Note; vielleicht gehört das ב auch dazu
+mp	2	52:34	17	חייו	סכום הפסוקים אלף ושלש מאות וששים וארבעה			sicher	Schlußvermerk unter dem Ende des Buches, drei Zeilen: Summe der Verse 1364
+mm	oben	52:29	2	שמונה	שמונה ג מל שמונה דעגלון שמונה דלנבוכדנאצר קידמייה דירמיה ומעלות שמונה מעלו וכל דברי ימים דכות	שמונה ג מלאים … וכל דברי הימים דכותהון	שמונה ג מל | שמונה דעגלון = Ri 3,14 | שמונה דלנבוכדנאצר קידמייה דירמיה = Jer 52,29 | ומעלות שמונה מעלו = Ez 40,31 | וכל דברי ימים דכות = 2 Chr 11,21; 2 Chr 13,1; 2 Chr 34,1; 2 Chr 34,8; 2 Chr 36,9	sicher	קידמייה: das erste שמונה des Verses (das zweite ist defektiv); in Zeile 3 ist שמונה eng geschrieben, ים in ימים zusammengedrängt
+mm	oben	52:31	20,21	בשנת מלכתו	בשנת מלכותו ד נשא אויל מרדך דירמ ויחל ויחלא אסא ותלקח אסתר	בשנת מלכותו ד נשא אויל מרדך דירמיה …	בשנת מלכותו ד | נשא אויל מרדך דירמ = Jer 52,31 | ויחל = 2 Chr 3,2 | ויחלא אסא = 2 Chr 16,12 | ותלקח אסתר = Est 2,16	sicher	zählt Stellen mit בשנת … (ל)מלכותו; דירמ im Unterschied zu 2 Kön 25,27 (מלכו)
+mm	oben	52:32	8	לכסא	לכסא ו ממעל לכסא והיה לכסא והיה לכסא כבוד ישבת לכסא שפט צדק אשית לכסא לך ישבו לכסא לך לכסא פחת		לכסא ו | ממעל לכסא = Jer 52,32 | והיה לכסא והיה לכסא כבוד = Jes 22,23 | ישבת לכסא שפט צדק = Ps 9,5 | אשית לכסא לך = Ps 132,11 | ישבו לכסא לך = Ps 132,12 | לכסא פחת = Neh 3,7	sicher	Zahl ו (der Aufstrich des ל darunter berührt sie, daher wie ג aussehend); והיה לכסא doppelt geschrieben; das Jod von ישבת undeutlich

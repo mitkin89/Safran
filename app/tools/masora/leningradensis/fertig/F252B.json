@@ -1,0 +1,783 @@
+{
+ "mp": [
+  {
+   "stelle": "12:6",
+   "woerter": [
+    21
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Jer 12:6",
+    "Esth 2:2"
+   ]
+  },
+  {
+   "stelle": "12:7",
+   "woerter": [
+    12
+   ],
+   "note": "ב וחס",
+   "de": "Zweimal, und defektiv geschrieben.",
+   "belege": [
+    "Jer 12:7",
+    "Lam 1:5"
+   ]
+  },
+  {
+   "stelle": "12:8",
+   "woerter": [
+    1
+   ],
+   "note": "ה ראש פסוק",
+   "de": "Fünfmal am Versanfang.",
+   "belege": [
+    "Jer 12:8",
+    "Ezek 37:1",
+    "Ps 42:4",
+    "Ps 114:2",
+    "Prov 31:14"
+   ],
+   "bemerkung": "Gezählt sind nach der Masora magna die Verse, die mit היתה beginnen."
+  },
+  {
+   "stelle": "12:9",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 15:11",
+    "Isa 18:6",
+    "Jer 12:9",
+    "Jer 12:9"
+   ]
+  },
+  {
+   "stelle": "12:9",
+   "woerter": [
+    9
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Jer 12:9",
+    "Jer 40:10",
+    "Joel 1:14",
+    "Joel 2:16",
+    "Joel 2:16",
+    "Ps 50:5"
+   ]
+  },
+  {
+   "stelle": "12:10",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 63:18",
+    "Jer 12:10"
+   ]
+  },
+  {
+   "stelle": "12:11",
+   "woerter": [
+    3
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 24:4",
+    "Jer 12:11",
+    "Jer 14:2",
+    "Jer 23:10",
+    "Joel 1:10"
+   ]
+  },
+  {
+   "stelle": "12:11",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:12",
+   "woerter": [
+    10
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Deut 4:24",
+    "Deut 9:3",
+    "Deut 12:20",
+    "Jer 12:12",
+    "Joel 2:5"
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Zahl steht unter einem braunen Fleck (ה oder ח); fünf Stellen gibt es."
+  },
+  {
+   "stelle": "12:12",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Deut 4:32",
+    "Deut 13:8",
+    "Deut 28:64",
+    "Jer 12:12",
+    "Jer 25:33"
+   ]
+  },
+  {
+   "stelle": "12:13",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 12:13",
+    "Amos 6:6"
+   ]
+  },
+  {
+   "stelle": "12:13",
+   "woerter": [
+    8
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: ובשו steht dreimal, immer defektiv (Jes 19,9; Jer 12,13; Mi 3,7)."
+  },
+  {
+   "stelle": "12:14",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:14",
+   "woerter": [
+    20,
+    21,
+    22
+   ],
+   "note": "ג מיחד",
+   "de": "Dreimal in dieser Verbindung.",
+   "belege": [
+    "Jer 12:14",
+    "Hos 1:7",
+    "Zech 8:15"
+   ],
+   "bemerkung": "Siehe die Masora magna."
+  },
+  {
+   "stelle": "12:15",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Großes ס mit einem Zeichen darüber; darunter steht blass ו, wohl die Zählung des Seder (6)."
+  },
+  {
+   "stelle": "12:15",
+   "woerter": [
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: ורחמתים steht nur hier und Jer 33,26; ohne ו steht רחמתים noch Sach 10,6."
+  },
+  {
+   "stelle": "12:16",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 12:16",
+    "Zech 2:6"
+   ]
+  },
+  {
+   "stelle": "12:16",
+   "woerter": [
+    6
+   ],
+   "note": "ל געי",
+   "de": "Einmalig mit Gaʿja.",
+   "belege": [],
+   "bemerkung": "Gemeint ist wohl das Betonungszeichen Gaʿja (Meteg)."
+  },
+  {
+   "stelle": "12:16",
+   "woerter": [
+    8
+   ],
+   "note": "ב בסיפ",
+   "de": "Zweimal in diesem Buch.",
+   "belege": [
+    "Jer 12:16",
+    "Jer 12:16"
+   ]
+  },
+  {
+   "stelle": "13:1",
+   "woerter": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 13:1",
+    "Jer 17:19",
+    "Jer 27:2"
+   ]
+  },
+  {
+   "stelle": "13:1",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ג בס",
+   "de": "Dreimal in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: הלוך וקנית steht nur hier und Jer 19,1; הלוך steht in Jeremia siebenmal."
+  },
+  {
+   "stelle": "13:2",
+   "woerter": [
+    6
+   ],
+   "note": "ה חס",
+   "de": "Fünfmal defektiv.",
+   "belege": [
+    "Gen 24:47",
+    "Deut 10:5",
+    "1Kgs 8:21",
+    "Jer 13:2"
+   ],
+   "bemerkung": "Die fünfte Stelle nennt die Masora magna: Jes 51,16, dort steht das Wort im Bibeltext plene."
+  },
+  {
+   "stelle": "13:3",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 1:13",
+    "Jer 13:3"
+   ]
+  },
+  {
+   "stelle": "13:4",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: וקום לך steht zweimal, קום לך ohne ו siebenmal."
+  },
+  {
+   "stelle": "13:4",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Sam 9:3",
+    "Jer 13:4"
+   ],
+   "unsicher": true,
+   "bemerkung": "Der Bezug ist erschlossen: Die Note steht neben der Zeile, ein eigener Kringel fehlt. Ein Leser verband sie mit בס zu „zweimal in diesem Buch“ und bezog sie auf Jer 13,12 (vgl. 14,17)."
+  },
+  {
+   "stelle": "13:6",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 13:4",
+    "Jer 13:6",
+    "Jer 13:7"
+   ]
+  },
+  {
+   "stelle": "13:11",
+   "woerter": [
+    16,
+    17,
+    18
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Kgs 12:21",
+    "1Kgs 12:23",
+    "Jer 13:11",
+    "Neh 4:10"
+   ]
+  },
+  {
+   "stelle": "13:11",
+   "woerter": [
+    24
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 10:21",
+    "Deut 26:19",
+    "Jer 13:11",
+    "Zeph 3:19"
+   ]
+  },
+  {
+   "stelle": "13:12",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ג בטע בס",
+   "de": "Dreimal mit diesem Akzent in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "In Jeremia steht ואמרת אליהם mit diesen Akzenten viermal (13,12; 13,13; 15,2; 19,11), davon dreimal am Versanfang."
+  },
+  {
+   "stelle": "13:12",
+   "woerter": [
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 43:7",
+    "Jer 13:12",
+    "Jer 40:14"
+   ]
+  },
+  {
+   "stelle": "13:12",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 10:26",
+    "Jer 13:12",
+    "2Chr 20:12"
+   ]
+  },
+  {
+   "stelle": "13:12",
+   "woerter": [
+    23
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "2Sam 23:7",
+    "2Kgs 3:17",
+    "Isa 6:4",
+    "Jer 13:12",
+    "Jer 13:12",
+    "Ps 71:8",
+    "Ps 126:2",
+    "Prov 20:17"
+   ]
+  },
+  {
+   "stelle": "13:13",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 13:13",
+    "1Chr 12:16"
+   ]
+  },
+  {
+   "stelle": "13:13",
+   "woerter": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Num 33:52",
+    "Josh 9:24",
+    "Jer 13:13",
+    "Zeph 1:18"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "12:6",
+   "woerter": [
+    21
+   ],
+   "teile": [
+    [
+     "טובות ב מל",
+     [],
+     "Zweimal plene."
+    ],
+    [
+     "וסימנהון",
+     [],
+     "Und ihre Merkworte:"
+    ],
+    [
+     "אל תאמין בם כי ידברו",
+     [
+      "Jer 12:6"
+     ]
+    ],
+    [
+     "כי נערות דאסתר",
+     [
+      "Esth 2:2"
+     ]
+    ]
+   ],
+   "bemerkung": "דאסתר bedeutet „aus Ester“."
+  },
+  {
+   "stelle": "12:7",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "איביה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "את ידידות",
+     [
+      "Jer 12:7"
+     ]
+    ],
+    [
+     "שלו כי",
+     [
+      "Lam 1:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "12:8",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "היתה ה ראש פסוק",
+     [],
+     "Fünfmal am Versanfang."
+    ],
+    [
+     "לי נחלתי",
+     [
+      "Jer 12:8"
+     ]
+    ],
+    [
+     "על יד יהוה",
+     [
+      "Ezek 37:1"
+     ]
+    ],
+    [
+     "היתה לי דמעתי לחם",
+     [
+      "Ps 42:4"
+     ]
+    ],
+    [
+     "יהודה לקדשו",
+     [
+      "Ps 114:2"
+     ]
+    ],
+    [
+     "כאניות",
+     [
+      "Prov 31:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "12:12",
+   "woerter": [
+    11,
+    12
+   ],
+   "teile": [
+    [
+     "מקצה הארץ ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "על כל שפיים במדבר",
+     [
+      "Jer 12:12"
+     ]
+    ],
+    [
+     "לקול תתו המון מים",
+     [
+      "Jer 10:13"
+     ]
+    ],
+    [
+     "ותנינ",
+     [
+      "Jer 51:16"
+     ],
+     "Und die zweite Stelle mit diesem Wortlaut."
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Note schreibt הארץ, im Bibeltext steht hier ארץ. Die Zahl ist ב, die Merkworte führen aber auf drei Stellen."
+  },
+  {
+   "stelle": "12:14",
+   "woerter": [
+    20,
+    21,
+    22
+   ],
+   "teile": [
+    [
+     "ואת בית יהודה ג מיחד",
+     [],
+     "Dreimal in dieser Verbindung (ohne בית ישראל davor)."
+    ],
+    [
+     "אתוש מתוכם",
+     [
+      "Jer 12:14"
+     ]
+    ],
+    [
+     "ארחם והושעתים",
+     [
+      "Hos 1:7"
+     ]
+    ],
+    [
+     "כאשר זממתי",
+     [
+      "Zech 8:15"
+     ]
+    ],
+    [
+     "וכל את בית ישראל ואת בית יהודה דכותהון",
+     [
+      "Jer 31:27",
+      "Jer 31:31"
+     ],
+     "Und alle Stellen mit את בית ישראל ואת בית יהודה ebenso."
+    ]
+   ]
+  },
+  {
+   "stelle": "12:16",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "למד ב בתר לשנ",
+     [],
+     "Zweimal, in zwei Bedeutungen."
+    ],
+    [
+     "והנון",
+     [],
+     "Und das sind sie:"
+    ],
+    [
+     "אם למד",
+     [
+      "Jer 12:16"
+     ]
+    ],
+    [
+     "למוד את ירושלם",
+     [
+      "Zech 2:6"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Die beiden Bedeutungen sind „lernen“ und „messen“. Das Wort nach לשנ ist undeutlich; ein Leser las וחזון."
+  },
+  {
+   "stelle": "13:2",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "ואשם ה חס",
+     [],
+     "Fünfmal defektiv."
+    ],
+    [
+     "ואשם הנזם על אפה",
+     [
+      "Gen 24:47"
+     ]
+    ],
+    [
+     "הלחות",
+     [
+      "Deut 10:5"
+     ]
+    ],
+    [
+     "שם מקום דמלכים",
+     [
+      "1Kgs 8:21"
+     ]
+    ],
+    [
+     "ואשים דברי בפיך",
+     [
+      "Isa 51:16"
+     ]
+    ],
+    [
+     "על מתני",
+     [
+      "Jer 13:2"
+     ]
+    ]
+   ],
+   "bemerkung": "In Jes 51,16 steht das Wort plene, auch hier in der Note. דמלכים bedeutet „aus dem Buch der Könige“."
+  },
+  {
+   "stelle": "13:6",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "פרתה ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "וקום לך וטמנהו",
+     [
+      "Jer 13:4"
+     ]
+    ],
+    [
+     "ויהי מקץ ימים",
+     [
+      "Jer 13:6"
+     ]
+    ],
+    [
+     "ואלך פרתה",
+     [
+      "Jer 13:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "13:11",
+   "woerter": [
+    24
+   ],
+   "teile": [
+    [
+     "ולשם ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ולשם ילד",
+     [
+      "Gen 10:21"
+     ]
+    ],
+    [
+     "ולתתך עליון",
+     [
+      "Deut 26:19"
+     ]
+    ],
+    [
+     "כאשר ידבק",
+     [
+      "Jer 13:11"
+     ]
+    ],
+    [
+     "מעניך",
+     [
+      "Zeph 3:19"
+     ]
+    ]
+   ],
+   "bemerkung": "Nach עליון steht noch ein einzelnes Zeichen (wohl ט), dessen Sinn unklar ist."
+  }
+ ]
+}

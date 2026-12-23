@@ -1,0 +1,909 @@
+{
+ "mp": [
+  {
+   "stelle": "11:8",
+   "woerter": [
+    22,
+    23
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 1:17",
+    "Judg 8:35",
+    "2Kgs 18:12",
+    "Jer 11:8",
+    "2Chr 21:19"
+   ]
+  },
+  {
+   "stelle": "11:9",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: ובישבי steht nur hier und Ez 39,6."
+  },
+  {
+   "stelle": "11:10",
+   "woerter": [
+    1
+   ],
+   "note": "ל רא פסוק",
+   "de": "Einmalig am Versanfang.",
+   "belege": []
+  },
+  {
+   "stelle": "11:10",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Lev 16:21",
+    "Jer 11:10",
+    "Ps 65:4",
+    "Ps 79:8"
+   ]
+  },
+  {
+   "stelle": "11:10",
+   "woerter": [
+    8
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "2Sam 22:45",
+    "Jer 11:10",
+    "Jer 13:10",
+    "2Chr 6:20"
+   ]
+  },
+  {
+   "stelle": "11:11",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:11",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: לא יוכלו steht sechsmal, יוכלו insgesamt 13-mal."
+  },
+  {
+   "stelle": "11:11",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 11:11",
+    "Ezek 8:18",
+    "Zech 7:13"
+   ]
+  },
+  {
+   "stelle": "11:12",
+   "woerter": [
+    3,
+    4,
+    5
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "bemerkung": "Siehe die Masora magna. Ohne die Stellen mit איש יהודה finden sich im Bibeltext sieben."
+  },
+  {
+   "stelle": "11:12",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "כ",
+   "de": "20-mal.",
+   "belege": [],
+   "bemerkung": "Der Buchstabe sieht einem ב ähnlich; אל האלהים steht im Bibeltext 20-mal."
+  },
+  {
+   "stelle": "11:13",
+   "woerter": [
+    7
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Num 23:10",
+    "Jer 11:13",
+    "Job 15:20",
+    "Job 21:21",
+    "Job 38:21"
+   ]
+  },
+  {
+   "stelle": "11:13",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 11:13",
+    "Hos 9:10"
+   ]
+  },
+  {
+   "stelle": "11:13",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:14",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 2:9",
+    "Jer 7:16",
+    "Jer 11:14"
+   ],
+   "bemerkung": "Ein Kringel ist nicht zu erkennen; die Note steht auf der Höhe dieser Wörter, und die Zahl geht auf."
+  },
+  {
+   "stelle": "11:15",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 5:1",
+    "Isa 5:1",
+    "Jer 11:15"
+   ]
+  },
+  {
+   "stelle": "11:15",
+   "woerter": [
+    7
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: ובשר in dieser Vokalisierung steht viermal, in jeder Vokalisierung zwölfmal. Der Buchstabe kann auch ה sein."
+  },
+  {
+   "stelle": "11:15",
+   "woerter": [
+    10
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Sam 1:14",
+    "Jer 11:15",
+    "Ezek 16:9",
+    "Nah 1:13"
+   ]
+  },
+  {
+   "stelle": "11:15",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:16",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 11:16",
+    "Ezek 1:24"
+   ]
+  },
+  {
+   "stelle": "11:16",
+   "woerter": [
+    15
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Isa 5:17",
+    "Isa 14:30",
+    "Isa 61:5",
+    "Jer 3:15",
+    "Jer 11:16",
+    "Mic 5:5"
+   ]
+  },
+  {
+   "stelle": "11:17",
+   "woerter": [
+    3
+   ],
+   "note": "ל מל",
+   "de": "Einmalig plene.",
+   "belege": []
+  },
+  {
+   "stelle": "11:17",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:18",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:18",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 11:18",
+    "Ps 71:20"
+   ]
+  },
+  {
+   "stelle": "11:19",
+   "woerter": [
+    5
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 11:19",
+    "Jer 25:34",
+    "Jer 51:40",
+    "Ps 37:14"
+   ]
+  },
+  {
+   "stelle": "11:19",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Josh 2:4",
+    "2Sam 18:29",
+    "Jer 11:19",
+    "Hos 8:4",
+    "Ps 35:15"
+   ],
+   "bemerkung": "ה und ח sind hier kaum zu unterscheiden; fünf Stellen gibt es."
+  },
+  {
+   "stelle": "11:20",
+   "woerter": [
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 11:20",
+    "Jer 20:12",
+    "Ps 12:3",
+    "1Chr 12:34"
+   ]
+  },
+  {
+   "stelle": "11:20",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 11:20",
+    "Jer 20:12"
+   ]
+  },
+  {
+   "stelle": "11:21",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Sam 18:5",
+    "2Kgs 25:19",
+    "Jer 11:21",
+    "Jer 52:25"
+   ]
+  },
+  {
+   "stelle": "11:21",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 11:21",
+    "Jer 38:24"
+   ]
+  },
+  {
+   "stelle": "11:22",
+   "woerter": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl gilt wohl für dieses Buch: Jer 9,6; 11,22; 29,17; 49,35. Eine fünfte Stelle steht Sach 8,7."
+  },
+  {
+   "stelle": "12:1",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ב ראש פסוק",
+   "de": "Zweimal am Versanfang.",
+   "belege": [
+    "Jer 12:1",
+    "Ps 119:137"
+   ]
+  },
+  {
+   "stelle": "12:1",
+   "woerter": [
+    15
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Jer 12:1",
+    "Lam 1:5",
+    "Dan 3:29",
+    "Dan 6:5",
+    "Ezra 4:22",
+    "Ezra 6:9"
+   ]
+  },
+  {
+   "stelle": "12:1",
+   "woerter": [
+    17
+   ],
+   "note": "ב וחס",
+   "de": "Zweimal, und defektiv geschrieben.",
+   "belege": [
+    "Jer 12:1",
+    "Ps 59:6"
+   ]
+  },
+  {
+   "stelle": "12:2",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:3",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 12:3",
+    "Job 10:18"
+   ]
+  },
+  {
+   "stelle": "12:3",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 6:27",
+    "Jer 12:3"
+   ]
+  },
+  {
+   "stelle": "12:3",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:3",
+   "woerter": [
+    9
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Jer 12:3",
+    "Ezek 36:38",
+    "Ezek 36:38",
+    "Mic 2:12",
+    "Zech 9:16",
+    "Ps 44:12",
+    "Ps 44:23"
+   ]
+  },
+  {
+   "stelle": "12:3",
+   "woerter": [
+    11
+   ],
+   "note": "ו חס",
+   "de": "Sechsmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "והקדשם steht nur hier; worauf sich die Zahl bezieht, ist unklar."
+  },
+  {
+   "stelle": "12:4",
+   "woerter": [
+    5
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Buchstabe ist verkleckst (ה oder ח). ועשב steht nur hier und Ps 104,14."
+  },
+  {
+   "stelle": "12:4",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:4",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:5",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:5",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "12:5",
+   "woerter": [
+    10
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 47:14",
+    "Jer 12:5",
+    "Jer 33:13",
+    "Jer 44:1",
+    "Neh 9:35"
+   ]
+  },
+  {
+   "stelle": "12:5",
+   "woerter": [
+    13
+   ],
+   "note": "ב מל בנביא",
+   "de": "Zweimal plene in den Propheten.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Note ist verwischt; ein Leser las statt „in den Propheten“ „in diesem Buch“ (בסיפ). Plene steht בוטח Jes 37,10; Jer 5,17 und 12,5."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "11:12",
+   "woerter": [
+    3,
+    4,
+    5
+   ],
+   "teile": [
+    [
+     "יהודה וישבי ירושלם ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "והלכו",
+     [
+      "Jer 11:12"
+     ]
+    ],
+    [
+     "ושמעו שמעו",
+     [
+      "Jer 19:3"
+     ]
+    ],
+    [
+     "הקשיבו",
+     [
+      "2Chr 20:15"
+     ]
+    ],
+    [
+     "ויקד יהושפט",
+     [
+      "2Chr 20:18"
+     ]
+    ],
+    [
+     "וישכימו",
+     [
+      "2Chr 20:20"
+     ]
+    ],
+    [
+     "וישכב",
+     [
+      "2Chr 32:33"
+     ]
+    ],
+    [
+     "ויתע מנשה",
+     [
+      "2Chr 33:9"
+     ]
+    ],
+    [
+     "ושאר איש יהודה וישבי ירושלם",
+     [
+      "Jer 4:4",
+      "Jer 17:25",
+      "Jer 32:32",
+      "2Chr 34:30"
+     ],
+     "An den übrigen Stellen heißt es איש יהודה וישבי ירושלם."
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Nach והלכו stehen zwei ähnliche, abgekürzte Wörter (שמעו); sicher zuzuordnen ist nur Jer 19,3. So finden sich sieben statt acht Stellen."
+  },
+  {
+   "stelle": "11:13",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "לבשת ב וחס",
+     [],
+     "Zweimal, und defektiv geschrieben."
+    ],
+    [
+     "שמתם מזבחות",
+     [
+      "Jer 11:13"
+     ]
+    ],
+    [
+     "וינזרו לבשת ויהיו",
+     [
+      "Hos 9:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "11:16",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "המולה ב חד מל וחד חס",
+     [],
+     "Zweimal, einmal plene und einmal defektiv."
+    ],
+    [
+     "לקול המולה",
+     [
+      "Jer 11:16"
+     ]
+    ],
+    [
+     "קול המול כקול מחנ חס",
+     [
+      "Ezek 1:24"
+     ],
+     "Defektiv geschrieben."
+    ]
+   ]
+  },
+  {
+   "stelle": "11:18",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "הראיתני ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ויהוה הודיעני",
+     [
+      "Jer 11:18"
+     ]
+    ],
+    [
+     "אשר הראיתני",
+     [
+      "Ps 71:20"
+     ]
+    ]
+   ],
+   "bemerkung": "In Ps 71,20 steht im Text (Ketiv) הראיתנו. Der letzte Buchstabe des ersten Wortes ist undeutlich; ein Leser las auch hier הראיתנו."
+  },
+  {
+   "stelle": "11:19",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "בלחמו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ויליד ביתו",
+     [
+      "Lev 22:11"
+     ]
+    ],
+    [
+     "קדמו",
+     [
+      "Isa 21:14"
+     ]
+    ],
+    [
+     "נשחיתה",
+     [
+      "Jer 11:19"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "11:21",
+   "woerter": [
+    16,
+    17
+   ],
+   "teile": [
+    [
+     "ולא תמות ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "לא תנבא",
+     [
+      "Jer 11:21"
+     ]
+    ],
+    [
+     "איש אל ידע",
+     [
+      "Jer 38:24"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "12:3",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "תראני ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ואתה יהוה ידעתני",
+     [
+      "Jer 12:3"
+     ]
+    ],
+    [
+     "אגוע",
+     [
+      "Job 10:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "12:6",
+   "woerter": [
+    1,
+    2
+   ],
+   "teile": [
+    [
+     "ב פסוק בסיפ גם גם גם",
+     [],
+     "In diesem Buch zwei Verse mit dreimal גם."
+    ],
+    [
+     "כי גם אחיך ובית אביך",
+     [
+      "Jer 12:6"
+     ]
+    ],
+    [
+     "כי גם נביא גם כהן חנפו",
+     [
+      "Jer 23:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "12:10",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "בוססו ב חד מל וחד חס",
+     [],
+     "Zweimal, einmal plene und einmal defektiv."
+    ],
+    [
+     "צרינו בססו",
+     [
+      "Isa 63:18"
+     ]
+    ],
+    [
+     "רעים רבים […]",
+     [
+      "Jer 12:10"
+     ],
+     "[ … ] Der Schluss ist nicht lesbar.",
+     "partial"
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Das Wort steht auf der nächsten Seite. Das Ende der Zeile ist verwischt; ein Leser las שחתו כרמי."
+  },
+  {
+   "stelle": "12:12",
+   "woerter": [
+    13,
+    14
+   ],
+   "teile": [
+    [
+     "ועד קצה ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "וסימנהון",
+     [],
+     "Und ihre Merkworte:"
+    ],
+    [
+     "והפיצך",
+     [
+      "Deut 28:64"
+     ]
+    ],
+    [
+     "כי שאל נא",
+     [
+      "Deut 4:32"
+     ]
+    ],
+    [
+     "מאלהי",
+     [
+      "Deut 13:8"
+     ]
+    ],
+    [
+     "והיו חללי יהוה מקצה",
+     [
+      "Jer 25:33"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Das Wort steht auf der nächsten Seite. Der Anfang der Note ist fast unlesbar und aus den Stellen erschlossen; die fünfte Stelle ist Jer 12,12 selbst."
+  }
+ ]
+}

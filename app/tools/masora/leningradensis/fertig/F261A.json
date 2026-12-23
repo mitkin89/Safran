@@ -1,0 +1,608 @@
+{
+ "mp": [
+  {
+   "stelle": "28:6",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Sam 1:23",
+    "Jer 28:6",
+    "Ps 107:29"
+   ]
+  },
+  {
+   "stelle": "28:7",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Sam 25:24",
+    "Jer 28:7"
+   ],
+   "bemerkung": "In Jes 49,20 ist das Wort anders punktiert."
+  },
+  {
+   "stelle": "28:7",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 28:7",
+    "Jer 36:21",
+    "1Chr 28:8"
+   ]
+  },
+  {
+   "stelle": "28:8",
+   "woerter": [
+    1
+   ],
+   "note": "ח מל בסיפ",
+   "de": "Achtmal plene in diesem Buch.",
+   "belege": [
+    "Jer 5:31",
+    "Jer 7:25",
+    "Jer 8:1",
+    "Jer 13:13",
+    "Jer 26:16",
+    "Jer 28:8",
+    "Jer 29:1",
+    "Jer 44:4"
+   ]
+  },
+  {
+   "stelle": "28:8",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 28:8",
+    "2Chr 20:9"
+   ]
+  },
+  {
+   "stelle": "28:8",
+   "woerter": [
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Kgs 20:18",
+    "Jer 28:8"
+   ]
+  },
+  {
+   "stelle": "28:9",
+   "woerter": [
+    1
+   ],
+   "note": "ב ריש פסוק",
+   "de": "Zweimal am Versanfang.",
+   "belege": [
+    "Jer 23:28",
+    "Jer 28:9"
+   ]
+  },
+  {
+   "stelle": "28:10",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Kgs 13:26",
+    "Jer 28:10"
+   ]
+  },
+  {
+   "stelle": "28:11",
+   "woerter": [
+    2
+   ],
+   "note": "חצי הספר",
+   "de": "Mitte des Buches.",
+   "belege": []
+  },
+  {
+   "stelle": "28:12",
+   "woerter": [
+    7
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Plene steht diese Form im Bibeltext nur hier, dazu Lev 22,22 mit anderer Punktierung."
+  },
+  {
+   "stelle": "28:13",
+   "woerter": [
+    1
+   ],
+   "note": "ו מל בסיפ",
+   "de": "Sechsmal plene in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich in Jeremia sieben Stellen."
+  },
+  {
+   "stelle": "28:13",
+   "woerter": [
+    9
+   ],
+   "note": "ל כת כן",
+   "de": "Einmalig so geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "28:14",
+   "woerter": [
+    18
+   ],
+   "note": "י חס",
+   "de": "Zehnmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: So geschrieben findet sich der Name im Bibeltext siebenmal."
+  },
+  {
+   "stelle": "28:15",
+   "woerter": [
+    7,
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:15",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:16",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:1",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:1",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 4:18",
+    "Jer 29:1"
+   ]
+  },
+  {
+   "stelle": "29:1",
+   "woerter": [
+    24
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "bemerkung": "Die Form בבלה steht 28-mal; mitgezählt ist wohl מבבלה (Jer 27,16)."
+  },
+  {
+   "stelle": "29:2",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Kgs 11:19",
+    "2Kgs 10:13",
+    "Jer 29:2"
+   ],
+   "bemerkung": "In 1 Kön 11,19 und 2 Kön 10,13 steht das Wort ohne „und“."
+  },
+  {
+   "stelle": "29:3",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:3",
+   "woerter": [
+    7
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich zwölf Stellen."
+  },
+  {
+   "stelle": "29:3",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "bemerkung": "Die zweite Stelle ist wohl Jer 39,5, wo der Name mit Resch geschrieben ist (נבוכדראצר)."
+  },
+  {
+   "stelle": "29:3",
+   "woerter": [
+    17
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "bemerkung": "Die Form בבלה steht 28-mal; mitgezählt ist wohl מבבלה (Jer 27,16)."
+  },
+  {
+   "stelle": "29:5",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:6",
+   "woerter": [
+    1
+   ],
+   "note": "ה ראש פסוק",
+   "de": "Fünfmal am Versanfang.",
+   "belege": [
+    "Exod 35:5",
+    "Josh 4:2",
+    "Jer 29:6",
+    "Hos 14:3",
+    "Prov 8:10"
+   ]
+  },
+  {
+   "stelle": "29:7",
+   "woerter": [
+    1
+   ],
+   "note": "ס יה",
+   "de": "Seder 15: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "29:7",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich sieben Stellen, den Namen Schallum mitgezählt."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "28:7",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "באזניך ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ותפל על רגליו",
+     [
+      "1Sam 25:24"
+     ]
+    ],
+    [
+     "אך שמע נא",
+     [
+      "Jer 28:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "28:8",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "ולפניך ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "וינבאו",
+     [
+      "Jer 28:8"
+     ]
+    ],
+    [
+     "לפני הבית הזה",
+     [
+      "2Chr 20:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "28:16",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "Das Wort „שערורת“ am Zeilenende ist teilweise abgerieben. Gemeint ist der Akzent Revia.",
+   "teile": [
+    [
+     "לכן הי בטע בסיפ",
+     [],
+     "15-mal mit diesem Akzent in diesem Buch."
+    ],
+    [
+     "וסימנהון",
+     [],
+     "Und dies sind ihre Merkworte."
+    ],
+    [
+     "אריב",
+     [
+      "Jer 2:9"
+     ]
+    ],
+    [
+     "דברכם",
+     [
+      "Jer 5:14"
+     ]
+    ],
+    [
+     "מכשלים",
+     [
+      "Jer 6:21"
+     ]
+    ],
+    [
+     "צורפם",
+     [
+      "Jer 9:6"
+     ]
+    ],
+    [
+     "מאכילם",
+     [
+      "Jer 9:14"
+     ]
+    ],
+    [
+     "יוכלו",
+     [
+      "Jer 11:11"
+     ]
+    ],
+    [
+     "ענתות",
+     [
+      "Jer 11:21"
+     ]
+    ],
+    [
+     "הבחורים",
+     [
+      "Jer 11:22"
+     ]
+    ],
+    [
+     "שערורת",
+     [
+      "Jer 18:13"
+     ]
+    ],
+    [
+     "משלחך",
+     [
+      "Jer 28:16"
+     ]
+    ],
+    [
+     "רכב",
+     [
+      "Jer 35:19"
+     ]
+    ],
+    [
+     "יהודה",
+     [
+      "Jer 44:11"
+     ]
+    ],
+    [
+     "אשור",
+     [
+      "Jer 50:18"
+     ]
+    ],
+    [
+     "איים",
+     [
+      "Jer 50:39"
+     ]
+    ],
+    [
+     "מקורה",
+     [
+      "Jer 51:36"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "29:1",
+   "woerter": [
+    9,
+    10
+   ],
+   "teile": [
+    [
+     "אל יתר ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "וילך משה וישב אל יתר",
+     [
+      "Exod 4:18"
+     ]
+    ],
+    [
+     "ואלה דברי הספר",
+     [
+      "Jer 29:1"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "29:6",
+   "woerter": [
+    12
+   ],
+   "bemerkung": "Die Zahl geht mit acht auf, da 1 Sam 4,9 doppelt zählt; He und Chet sehen bei diesem Schreiber gleich aus. Nach „והיו“ steht ein undeutliches Wort, wo der Bibeltext „לאנשים“ hat.",
+   "teile": [
+    [
+     "לאנשים ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "התחזקו והיו […]",
+     [
+      "1Sam 4:9"
+     ],
+     "„התחזקו והיו“ [ … ]",
+     "partial"
+    ],
+    [
+     "שנים בפסוקה",
+     [
+      "1Sam 4:9"
+     ],
+     "Zweimal in demselben Vers."
+    ],
+    [
+     "ולקחתי את לחמי ואת מימי",
+     [
+      "1Sam 25:11"
+     ]
+    ],
+    [
+     "קחו נשים והולידו בנים",
+     [
+      "Jer 29:6"
+     ]
+    ],
+    [
+     "ויצקו לאנשים",
+     [
+      "2Kgs 4:40"
+     ]
+    ],
+    [
+     "במעי והיו לכם דרות",
+     [
+      "Ruth 1:11"
+     ],
+     "„במעי והיו לכם“ im Buch Rut."
+    ],
+    [
+     "ואף כי תשלחנה",
+     [
+      "Ezek 23:40"
+     ]
+    ],
+    [
+     "וחד רק לאנשים האל",
+     [
+      "Gen 19:8"
+     ],
+     "Und einmal „רק לאנשים האל“."
+    ]
+   ]
+  },
+  {
+   "stelle": "29:9",
+   "woerter": [
+    2
+   ],
+   "bemerkung": "Das Wort steht auf der nächsten Seite. Das erste Stichwort meint Jer 3,10 („לא שבה אלי“); der Schreiber ist wohl in die Wendung „לא שב אפו“ (Jes 5,25) geraten.",
+   "teile": [
+    [
+     "בשקר ב בסיפר",
+     [],
+     "Zweimal in diesem Buch."
+    ],
+    [
+     "וסימנהון",
+     [],
+     "Und dies sind ihre Merkworte."
+    ],
+    [
+     "וגם בכל זאת לא שב אפו",
+     [
+      "Jer 3:10"
+     ]
+    ],
+    [
+     "כי בשקר הם",
+     [
+      "Jer 29:9"
+     ]
+    ]
+   ]
+  }
+ ]
+}

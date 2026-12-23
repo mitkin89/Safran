@@ -1,0 +1,774 @@
+{
+ "mp": [
+  {
+   "stelle": "27:8",
+   "woerter": [
+    5,
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:8",
+   "woerter": [
+    17
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 41:42",
+    "Jer 27:8",
+    "Jer 27:11",
+    "Job 39:19",
+    "Job 41:14"
+   ]
+  },
+  {
+   "stelle": "27:8",
+   "woerter": [
+    25,
+    26,
+    27
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:9",
+   "woerter": [
+    4
+   ],
+   "note": "ג פסוק אל ואל ואל ואל ואל",
+   "de": "Drei Verse mit der Folge „אל … ואל … ואל … ואל … ואל“.",
+   "belege": [
+    "Jer 27:3",
+    "Jer 27:9",
+    "Hag 2:12"
+   ]
+  },
+  {
+   "stelle": "27:11",
+   "woerter": [
+    3
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich acht Stellen."
+  },
+  {
+   "stelle": "27:11",
+   "woerter": [
+    5
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 41:42",
+    "Jer 27:8",
+    "Jer 27:11",
+    "Job 39:19",
+    "Job 41:14"
+   ]
+  },
+  {
+   "stelle": "27:11",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:11",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:12",
+   "woerter": [
+    2
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "1Kgs 22:11",
+    "Jer 27:12",
+    "Jer 28:1",
+    "Jer 29:3",
+    "Jer 49:34",
+    "1Chr 3:16"
+   ]
+  },
+  {
+   "stelle": "27:12",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 42:19",
+    "Jer 27:12",
+    "Mal 3:10"
+   ]
+  },
+  {
+   "stelle": "27:12",
+   "woerter": [
+    18
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Jer 22:4",
+    "Jer 27:12",
+    "Jer 49:1",
+    "Ezek 30:11",
+    "2Chr 13:17",
+    "2Chr 20:25"
+   ]
+  },
+  {
+   "stelle": "27:13",
+   "woerter": [
+    2
+   ],
+   "note": "ז מל",
+   "de": "Siebenmal plene.",
+   "belege": [
+    "Gen 42:20",
+    "Lev 8:35",
+    "Num 18:32",
+    "Jer 22:26",
+    "Jer 27:13",
+    "Jer 42:22",
+    "Ezek 33:11"
+   ]
+  },
+  {
+   "stelle": "27:13",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Jer 27:13",
+    "Jer 29:18",
+    "Jer 38:2",
+    "Jer 42:17",
+    "Jer 42:22",
+    "Jer 44:12",
+    "Jer 44:13",
+    "Ezek 6:11"
+   ]
+  },
+  {
+   "stelle": "27:13",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "אל",
+   "de": "[ „אל“ ]",
+   "belege": [],
+   "unsicher": true,
+   "status": "partial",
+   "bemerkung": "Das Zeichen ist wohl als verbundenes Alef-Lamed zu lesen und bestätigt „אל“ (nicht „על“); ein Leser las ל mit undeutlichem Zusatz. Die Verbindung steht nur hier."
+  },
+  {
+   "stelle": "27:16",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ו בטע בסיפ",
+   "de": "Sechsmal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Jer 27:16",
+    "Jer 28:11",
+    "Jer 33:12",
+    "Jer 34:17",
+    "Jer 38:2",
+    "Jer 42:18"
+   ],
+   "bemerkung": "Gemeint ist die Akzentfolge Zarqa und Segol am Versabschnitt; die Stellen nennt die Masora magna am unteren Rand."
+  },
+  {
+   "stelle": "27:16",
+   "woerter": [
+    24
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:16",
+   "woerter": [
+    30,
+    31
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 14:16",
+    "Jer 27:16"
+   ]
+  },
+  {
+   "stelle": "27:18",
+   "woerter": [
+    1
+   ],
+   "note": "ח פסוק ואם ואם",
+   "de": "Acht Verse mit „ואם … ואם“.",
+   "belege": [
+    "Lev 26:15",
+    "Lev 27:20",
+    "Lev 27:27",
+    "Josh 22:23",
+    "Jer 27:18",
+    "Amos 9:3",
+    "Mal 1:6",
+    "2Chr 15:2"
+   ]
+  },
+  {
+   "stelle": "27:18",
+   "woerter": [
+    15,
+    16,
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Note steht zwischen zwei Spalten auf gleicher Höhe mit „ואל צדקיה“ (27,12), wo ebenfalls ein Kringel steht, und könnte auch dorthin gehören. Einmalig sind beide Verbindungen."
+  },
+  {
+   "stelle": "27:18",
+   "woerter": [
+    17,
+    18
+   ],
+   "note": "לט",
+   "de": "39-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "27:18",
+   "woerter": [
+    21,
+    22
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 23:24",
+    "Jer 27:18",
+    "Neh 13:16"
+   ]
+  },
+  {
+   "stelle": "27:18",
+   "woerter": [
+    23
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "bemerkung": "Die Form בבלה steht 28-mal; mitgezählt ist wohl מבבלה (Jer 27,16)."
+  },
+  {
+   "stelle": "27:19",
+   "woerter": [
+    6
+   ],
+   "note": "ה פסוק אל ועל ועל ועל",
+   "de": "Fünf Verse mit der Folge „אל … ועל … ועל … ועל“.",
+   "belege": [
+    "2Sam 2:9",
+    "Jer 7:20",
+    "Jer 27:19",
+    "Jer 31:12",
+    "Jer 46:25"
+   ],
+   "bemerkung": "He und Chet sehen bei diesem Schreiber gleich aus; mit fünf geht die Zahl auf."
+  },
+  {
+   "stelle": "27:20",
+   "woerter": [
+    9
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Auch über „בגלותו“ steht ein Kringel, aber es gibt nur eine Note. Der Name ist nur hier mit Waw geschrieben; auch „בגלותו“ ist einmalig."
+  },
+  {
+   "stelle": "27:20",
+   "woerter": [
+    15
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "bemerkung": "Die Form בבלה steht 28-mal; mitgezählt ist wohl מבבלה (Jer 27,16)."
+  },
+  {
+   "stelle": "27:22",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Auch zwischen „יהיו“ und „עד“ steht ein Kringel; diese Verbindung ist ebenfalls einmalig."
+  },
+  {
+   "stelle": "27:22",
+   "woerter": [
+    8
+   ],
+   "note": "יו חס בסיפ",
+   "de": "16-mal defektiv in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich in Jeremia 17 defektive Stellen. Die Lesung יז (17) ist weniger wahrscheinlich."
+  },
+  {
+   "stelle": "28:1",
+   "woerter": [
+    4
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 1:1",
+    "Jer 26:1",
+    "Jer 27:1",
+    "Jer 28:1",
+    "Jer 49:34"
+   ]
+  },
+  {
+   "stelle": "28:1",
+   "woerter": [
+    6
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "1Kgs 22:11",
+    "Jer 27:12",
+    "Jer 28:1",
+    "Jer 29:3",
+    "Jer 49:34",
+    "1Chr 3:16"
+   ]
+  },
+  {
+   "stelle": "28:1",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "בשנה ק",
+   "de": "Zu lesen (Qere): „בשנה“.",
+   "belege": []
+  },
+  {
+   "stelle": "28:1",
+   "woerter": [
+    22,
+    23
+   ],
+   "note": "לט",
+   "de": "39-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "28:2",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 28:2",
+    "Jer 29:25",
+    "Jer 44:25"
+   ],
+   "bemerkung": "Der Kringel steht nach „כה“ am Zeilenende; mit der ganzen Einleitungsformel geht die Zahl auf."
+  },
+  {
+   "stelle": "28:4",
+   "woerter": [
+    12
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "bemerkung": "Die Form בבלה steht 28-mal; mitgezählt ist wohl מבבלה (Jer 27,16)."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "27:2",
+   "woerter": [
+    9
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite. Das Kopfwort der Note ist verbessert und verkleckst, aber durch die Stellen gesichert.",
+   "teile": [
+    [
+     "ונתתם ו",
+     [],
+     "Sechsmal."
+    ],
+    [
+     "אויב אויב",
+     [
+      "1Kgs 8:46",
+      "2Chr 6:36"
+     ]
+    ],
+    [
+     "לרחמים",
+     [
+      "1Kgs 8:50"
+     ]
+    ],
+    [
+     "מוסרות",
+     [
+      "Jer 27:2"
+     ]
+    ],
+    [
+     "בכלי חרש",
+     [
+      "Jer 32:14"
+     ]
+    ],
+    [
+     "האעלה דדברי ימים",
+     [
+      "1Chr 14:10"
+     ],
+     "„האעלה“ in der Chronik."
+    ]
+   ]
+  },
+  {
+   "stelle": "27:8",
+   "woerter": [
+    17
+   ],
+   "bemerkung": "Vor „תתן לסוס“ steht ein undeutliches Wort; der Bibeltext hat „התתן לסוס“. In Jer 27,11 steht im Bibeltext „יביא“ statt „יבוא“.",
+   "teile": [
+    [
+     "צוארו ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ויסר פרעה",
+     [
+      "Gen 41:42"
+     ]
+    ],
+    [
+     "את הגוי והממלכה",
+     [
+      "Jer 27:8"
+     ]
+    ],
+    [
+     "והגוי אשר יבוא",
+     [
+      "Jer 27:11"
+     ]
+    ],
+    [
+     "[…] תתן לסוס",
+     [
+      "Job 39:19"
+     ],
+     "[ … ] „תתן לסוס“",
+     "partial"
+    ],
+    [
+     "בצוארו ילין עז",
+     [
+      "Job 41:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "27:12",
+   "woerter": [
+    2
+   ],
+   "bemerkung": "Nach „יהויקים“ ist ein Wort verkleckst; gelesen ist „וחד“.",
+   "teile": [
+    [
+     "צדקיה ו",
+     [],
+     "Sechsmal."
+    ],
+    [
+     "כנענה דמל",
+     [
+      "1Kgs 22:11"
+     ],
+     "„כנענה“ im Buch der Könige."
+    ],
+    [
+     "הביאו את צואריכם",
+     [
+      "Jer 27:12"
+     ]
+    ],
+    [
+     "ויהי בשנה ההיא",
+     [
+      "Jer 28:1"
+     ]
+    ],
+    [
+     "ביד אלעשה",
+     [
+      "Jer 29:3"
+     ]
+    ],
+    [
+     "אל עילם",
+     [
+      "Jer 49:34"
+     ]
+    ],
+    [
+     "ובני יהויקים",
+     [
+      "1Chr 3:16"
+     ]
+    ],
+    [
+     "וחד וצדקיה",
+     [
+      "Neh 10:2"
+     ],
+     "Und einmal „וצדקיה“."
+    ]
+   ]
+  },
+  {
+   "stelle": "27:12",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "הביאו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "הביאו את צואריכם",
+     [
+      "Jer 27:12"
+     ]
+    ],
+    [
+     "אם כנים אתם",
+     [
+      "Gen 42:19"
+     ]
+    ],
+    [
+     "את המעשר",
+     [
+      "Mal 3:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "27:16",
+   "woerter": [
+    9,
+    10
+   ],
+   "bemerkung": "Gemeint ist die Akzentfolge Zarqa und Segol. Einzelne Stichworte sind undeutlich geschrieben, die sechs Stellen aber durch die Akzente gesichert.",
+   "teile": [
+    [
+     "כה אמר ו בט בס",
+     [],
+     "Sechsmal mit diesem Akzent in diesem Buch."
+    ],
+    [
+     "ואל הכהנים",
+     [
+      "Jer 27:16"
+     ]
+    ],
+    [
+     "חנניה",
+     [
+      "Jer 28:11"
+     ]
+    ],
+    [
+     "הישב תנינ",
+     [
+      "Jer 38:2"
+     ],
+     "„הישב“, das zweite Mal."
+    ],
+    [
+     "החרב",
+     [
+      "Jer 33:12"
+     ]
+    ],
+    [
+     "דרור",
+     [
+      "Jer 34:17"
+     ]
+    ],
+    [
+     "נתך",
+     [
+      "Jer 42:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "27:18",
+   "woerter": [
+    4,
+    5
+   ],
+   "bemerkung": "Der Anfang „ואם יש ג“ steht im rechten Block schon einmal und bricht dort ab.",
+   "teile": [
+    [
+     "ואם יש ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ואם יש בי עון המיתני",
+     [
+      "1Sam 20:8"
+     ]
+    ],
+    [
+     "ואם יש עון והמיתני",
+     [
+      "2Sam 14:32"
+     ]
+    ],
+    [
+     "ואם יש דבר יהוה",
+     [
+      "Jer 27:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "28:2",
+   "woerter": [
+    1,
+    2
+   ],
+   "unsicher": true,
+   "bemerkung": "Das Zahlzeichen sieht wie acht aus (oder wie fünf), aufgeführt sind aber neun Stellen. In Jer 19,15 hat der Bibeltext „מבי“.",
+   "teile": [
+    [
+     "כה אמר ח בטע בסיפ",
+     [],
+     "Achtmal mit diesem Akzent in diesem Buch."
+    ],
+    [
+     "היטיבו",
+     [
+      "Jer 7:3"
+     ]
+    ],
+    [
+     "מבוא",
+     [
+      "Jer 19:15"
+     ]
+    ],
+    [
+     "תשמעו",
+     [
+      "Jer 23:16"
+     ]
+    ],
+    [
+     "שברתי",
+     [
+      "Jer 28:2"
+     ]
+    ],
+    [
+     "יען",
+     [
+      "Jer 29:25"
+     ]
+    ],
+    [
+     "עוד",
+     [
+      "Jer 31:23"
+     ]
+    ],
+    [
+     "הלך",
+     [
+      "Jer 35:13"
+     ]
+    ],
+    [
+     "ראיתם",
+     [
+      "Jer 44:2"
+     ]
+    ],
+    [
+     "חומות",
+     [
+      "Jer 51:58"
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,5 +1,7 @@
 # Zwei Lesungen zur fertigen Fassung zusammenführen
 
+Akzentangaben lassen sich mit `suche.py "Wort" akzent` prüfen und belegen.
+
 Vorgaben der Leser: `<Arbeitsordner>/LESEN2.md` (zuerst lesen). Lesungen: `<Arbeitsordner>/A2/<Blatt>.tsv`, `<Arbeitsordner>/B2/<Blatt>.tsv`; Gegenüberstellung `<Arbeitsordner>/vergleich/<Blatt>.txt`; Bilder `<Arbeitsordner>/seiten/<Blatt>/`, `<Arbeitsordner>/voll/<Blatt>.jpg`.
 
 1. **Jede Abweichung am Bild entscheiden** (vergrößern!). Auch Noten, die nur einer hat: wirklich da? Doppelt eingetragene (Rand zwischen zwei Spalten) nur einmal. Bleibt es offen: wahrscheinlichere Lesung, `unsicher`, andere Lesung in die Bemerkung.

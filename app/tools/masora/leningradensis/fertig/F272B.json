@@ -1,0 +1,976 @@
+{
+ "mp": [
+  {
+   "stelle": "48:23",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 11:8",
+    "Jer 48:23"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Qamets (גָּמוּל)."
+  },
+  {
+   "stelle": "48:24",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Wortverbindung steht nur hier. Der Kringel steht zwischen den beiden Wörtern; was gezählt wird, ist unklar. Möglich, aber weniger wahrscheinlich ist יו (16)."
+  },
+  {
+   "stelle": "48:26",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "48:26",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 19:14",
+    "Jer 48:26"
+   ]
+  },
+  {
+   "stelle": "48:27",
+   "woerter": [
+    1
+   ],
+   "note": "ג פסוק ואם אם",
+   "de": "Drei Verse mit ואם und אם.",
+   "belege": [
+    "Lev 27:7",
+    "Num 11:15",
+    "Jer 48:27"
+   ]
+  },
+  {
+   "stelle": "48:27",
+   "woerter": [
+    9
+   ],
+   "note": "נמצא ק",
+   "de": "Zu lesen (Qere): „נמצא“.",
+   "belege": []
+  },
+  {
+   "stelle": "48:28",
+   "woerter": [
+    7
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "1Sam 4:9",
+    "2Sam 2:7",
+    "2Sam 13:28",
+    "2Kgs 11:8",
+    "2Chr 23:7",
+    "Jer 48:28",
+    "Jer 50:8"
+   ],
+   "bemerkung": "Gezählt ist die Form וִהְיוּ."
+  },
+  {
+   "stelle": "48:28",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 48:28",
+    "Hos 7:11"
+   ]
+  },
+  {
+   "stelle": "48:29",
+   "woerter": [
+    4
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 2:12",
+    "Jer 48:29",
+    "Job 40:11",
+    "Job 40:12"
+   ]
+  },
+  {
+   "stelle": "48:29",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "48:30",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "48:31",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Zu dieser Zeile gehören zwei Noten, aber drei Kringel; der dritte steht über כלה, das 18-mal vorkommt."
+  },
+  {
+   "stelle": "48:31",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "48:32",
+   "woerter": [
+    1
+   ],
+   "note": "ב ראש פסוק",
+   "de": "Zweimal am Versanfang.",
+   "belege": [
+    "Jer 48:32",
+    "Job 28:11"
+   ]
+  },
+  {
+   "stelle": "48:32",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "48:33",
+   "woerter": [
+    5
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich sieben Stellen (Gen 24,7; 47,15; 1 Sam 30,16; Jer 17,26; 48,33; 50,8; Sach 8,7)."
+  },
+  {
+   "stelle": "48:33",
+   "woerter": [
+    15
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Isa 16:9",
+    "Isa 16:10",
+    "Jer 25:30",
+    "Jer 48:33",
+    "Jer 51:14"
+   ],
+   "bemerkung": "In Jer 48,33 steht das Wort dreimal."
+  },
+  {
+   "stelle": "48:34",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 48:34",
+    "Prov 21:13",
+    "Eccl 9:17"
+   ]
+  },
+  {
+   "stelle": "48:34",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 15:4",
+    "Jer 48:34"
+   ]
+  },
+  {
+   "stelle": "48:34",
+   "woerter": [
+    11
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 15:5",
+    "Jer 48:3",
+    "Jer 48:5",
+    "Jer 48:34"
+   ],
+   "bemerkung": "Gezählt sind verschiedene Schreibungen, auch מחרונים (Jer 48,3)."
+  },
+  {
+   "stelle": "48:34",
+   "woerter": [
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 15:5",
+    "Isa 19:24",
+    "Jer 48:34"
+   ]
+  },
+  {
+   "stelle": "48:35",
+   "woerter": [
+    1
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Lev 26:6",
+    "Isa 13:11",
+    "Jer 7:34",
+    "Jer 48:35",
+    "Ezek 7:24",
+    "Ezek 23:27",
+    "Ezek 23:48",
+    "Ezek 26:13",
+    "Ezek 30:10",
+    "Ezek 30:13",
+    "Ezek 34:25",
+    "Hos 1:4",
+    "Hos 2:13"
+   ]
+  },
+  {
+   "stelle": "48:35",
+   "woerter": [
+    5
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "1Sam 7:10",
+    "Isa 8:7",
+    "Jer 33:6",
+    "Jer 33:18",
+    "Jer 48:35",
+    "Jer 50:9",
+    "Nah 3:3",
+    "Ps 135:7"
+   ],
+   "bemerkung": "Jer 50,9 (ומעלה) ist mitgezählt."
+  },
+  {
+   "stelle": "48:35",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Kgs 3:3",
+    "Jer 33:18",
+    "Jer 48:35"
+   ]
+  },
+  {
+   "stelle": "48:36",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 48:36",
+    "Ps 87:7"
+   ],
+   "bemerkung": "Vermutlich zählt die Note auch כחלילים in diesem Vers und das anders punktierte כחללים in Ps 87,7."
+  },
+  {
+   "stelle": "48:37",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ד פסו כל וכל כל",
+   "de": "Vier Verse mit כל, וכל und כל.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Diese Folge steht in fünf Versen (Lev 11,42; Jos 24,31; Ri 2,7; Jer 48,37; Ez 21,3)."
+  },
+  {
+   "stelle": "48:38",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "2Kgs 19:26",
+    "Isa 37:27",
+    "Jer 48:38",
+    "Ps 129:6"
+   ]
+  },
+  {
+   "stelle": "48:38",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 15:3",
+    "Jer 48:38"
+   ]
+  },
+  {
+   "stelle": "48:40",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ו בטע בסיפ",
+   "de": "Sechsmal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Jer 4:27",
+    "Jer 10:18",
+    "Jer 29:10",
+    "Jer 30:5",
+    "Jer 32:42",
+    "Jer 48:40"
+   ]
+  },
+  {
+   "stelle": "48:40",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 28:49",
+    "Jer 48:40"
+   ]
+  },
+  {
+   "stelle": "48:41",
+   "woerter": [
+    3
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist מצדות mit seinen Vorsilben: Ri 6,2; 1 Sam 23,14; 23,19; 24,1; Jes 33,16; Jer 48,41; 51,30; Ez 33,27."
+  },
+  {
+   "stelle": "48:41",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Num 5:13",
+    "Jer 48:41"
+   ]
+  },
+  {
+   "stelle": "48:41",
+   "woerter": [
+    11
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "2Sam 17:10",
+    "Jer 48:41",
+    "Jer 49:22",
+    "Ezek 28:2",
+    "Ezek 28:6"
+   ]
+  },
+  {
+   "stelle": "48:41",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 48:41",
+    "Jer 49:22"
+   ]
+  },
+  {
+   "stelle": "48:42",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "לא",
+   "de": "31-mal.",
+   "belege": [],
+   "bemerkung": "Die Masora magna am unteren Rand zählt 32 und nimmt ועל יהוה (Spr 19,3) hinzu."
+  },
+  {
+   "stelle": "48:44",
+   "woerter": [
+    1
+   ],
+   "note": "הנס ק",
+   "de": "Zu lesen (Qere): „הנס“.",
+   "belege": []
+  },
+  {
+   "stelle": "48:44",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "48:45",
+   "woerter": [
+    8
+   ],
+   "note": "ג סבר יצאת",
+   "de": "Dreimal, wo man יצאת erwarten würde.",
+   "belege": [],
+   "bemerkung": "סבר steht für סביר („man könnte meinen“): אש ist sonst weiblich."
+  },
+  {
+   "stelle": "48:45",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 43:2",
+    "Jer 48:45",
+    "Joel 1:19"
+   ]
+  },
+  {
+   "stelle": "48:45",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "48:47",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "49:1",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "49:1",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "49:2",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "49:2",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Wortverbindung steht achtmal, immer in Jeremia. Möglich ist auch die Lesung ח (acht); nach der Buchstabenform ist ה (fünf) wahrscheinlicher."
+  },
+  {
+   "stelle": "49:2",
+   "woerter": [
+    17
+   ],
+   "note": "ה חסיר בנביא",
+   "de": "Fünfmal defektiv in den Propheten.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: In den Propheten finden sich sechs Stellen (Jos 15,45; Jos 17,11 zweimal; Ri 1,27 zweimal; Jer 49,2). Möglich ist auch die Lesung ח (acht); nach der Buchstabenform ist ה wahrscheinlicher."
+  },
+  {
+   "stelle": "49:3",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "49:3",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "49:3",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "48:27",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "ג פסוקין אית בהון ואם אם",
+     [],
+     "Drei Verse, in denen ואם und אם stehen."
+    ],
+    [
+     "ואם מבן ששים שנה",
+     [
+      "Lev 27:7"
+     ]
+    ],
+    [
+     "ואם ככה את עשה לי",
+     [
+      "Num 11:15"
+     ]
+    ],
+    [
+     "ואם לא השחוק היה לך ישראל אם בג",
+     [
+      "Jer 48:27"
+     ]
+    ]
+   ],
+   "bemerkung": "בג ist eine Abkürzung für בגנבים."
+  },
+  {
+   "stelle": "48:28",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "כיונה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "והיו כיונה",
+     [
+      "Jer 48:28"
+     ]
+    ],
+    [
+     "פותה",
+     [
+      "Hos 7:11"
+     ]
+    ],
+    [
+     "תקנן",
+     [
+      "Jer 48:28"
+     ]
+    ],
+    [
+     "ויהי אפרים",
+     [
+      "Hos 7:11"
+     ]
+    ]
+   ],
+   "bemerkung": "Die beiden Stichworte sind verschränkt: פותה gehört zu Hos 7,11, תקנן zu Jer 48,28."
+  },
+  {
+   "stelle": "48:34",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "קול צעקה מחרנים כת כן",
+     [
+      "Jer 48:3"
+     ],
+     "So geschrieben."
+    ],
+    [
+     "מעלה הלוחית וחבירו חורנים כת",
+     [
+      "Jer 48:5",
+      "Isa 15:5"
+     ],
+     "Mit der Parallelstelle; geschrieben חורנים."
+    ],
+    [
+     "מזעקת חשבון חרנים כת",
+     [
+      "Jer 48:34"
+     ],
+     "Geschrieben חרנים."
+    ]
+   ],
+   "bemerkung": "Die Note unterscheidet die Schreibungen von חורנים. In Jer 48,3 steht im Text מחרונים."
+  },
+  {
+   "stelle": "48:34",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "שלישיה ג ב חסירין וחד מל וסימנהון",
+     [],
+     "Dreimal, zweimal defektiv und einmal plene; ihre Stichworte:"
+    ],
+    [
+     "עגלת שלישיה וחבירו",
+     [
+      "Jer 48:34",
+      "Isa 15:5"
+     ]
+    ],
+    [
+     "יהיה ישראל שלישיה",
+     [
+      "Isa 19:24"
+     ]
+    ]
+   ],
+   "bemerkung": "Defektiv sind Jer 48,34 und Jes 15,5, plene ist Jes 19,24."
+  },
+  {
+   "stelle": "48:35",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "מעלה ח וסימנהון",
+     [],
+     "Achtmal, und ihre Stichworte:"
+    ],
+    [
+     "שמואל",
+     [
+      "1Sam 7:10"
+     ]
+    ],
+    [
+     "אסייה",
+     [
+      "Jer 33:6"
+     ]
+    ],
+    [
+     "שיצי",
+     [
+      "Jer 33:18"
+     ]
+    ],
+    [
+     "נהריהון",
+     [
+      "Isa 8:7"
+     ]
+    ],
+    [
+     "דמואבייא",
+     [
+      "Jer 48:35"
+     ]
+    ],
+    [
+     "וברק",
+     [
+      "Nah 3:3"
+     ]
+    ],
+    [
+     "ברקין",
+     [
+      "Ps 135:7"
+     ]
+    ],
+    [
+     "בבבל",
+     [
+      "Jer 50:9"
+     ]
+    ]
+   ],
+   "bemerkung": "Die Stichworte bilden einen aramäischen Merksatz; die Stellen sind nach dem Sinn zugeordnet. שיצי („vertilgte“) zu Jer 33,18 ist nur erschlossen."
+  },
+  {
+   "stelle": "48:42",
+   "woerter": [
+    5,
+    6
+   ],
+   "teile": [
+    [
+     "על יהוה לב",
+     [],
+     "32-mal."
+    ],
+    [
+     "ובקר",
+     [
+      "Exod 16:7"
+     ]
+    ],
+    [
+     "בתת",
+     [
+      "Exod 16:8"
+     ]
+    ],
+    [
+     "לכן אתה",
+     [
+      "Num 16:11"
+     ]
+    ],
+    [
+     "אבינו",
+     [
+      "Num 27:3"
+     ]
+    ],
+    [
+     "בהצתם",
+     [
+      "Num 26:9"
+     ]
+    ],
+    [
+     "והנביא",
+     [
+      "Deut 13:6"
+     ]
+    ],
+    [
+     "מרת נפש",
+     [
+      "1Sam 1:10"
+     ]
+    ],
+    [
+     "ויחפאו",
+     [
+      "2Kgs 17:9"
+     ]
+    ],
+    [
+     "ונשען",
+     [
+      "Isa 10:20"
+     ]
+    ],
+    [
+     "הנלוים",
+     [
+      "Isa 56:6"
+     ]
+    ],
+    [
+     "תתענג",
+     [
+      "Isa 58:14"
+     ]
+    ],
+    [
+     "בטוב",
+     [
+      "Jer 29:32"
+     ]
+    ],
+    [
+     "השכירהו",
+     [
+      "Jer 48:26"
+     ]
+    ],
+    [
+     "ונשמד",
+     [
+      "Jer 48:42"
+     ]
+    ],
+    [
+     "ממך",
+     [
+      "Nah 1:11"
+     ]
+    ],
+    [
+     "הכושים",
+     [
+      "2Chr 16:8"
+     ]
+    ],
+    [
+     "ובעת",
+     [
+      "2Chr 16:7"
+     ]
+    ],
+    [
+     "ויאמצו",
+     [
+      "2Chr 13:18"
+     ]
+    ],
+    [
+     "בצר לו",
+     [
+      "2Chr 15:4"
+     ]
+    ],
+    [
+     "בשובכם",
+     [
+      "2Chr 30:9"
+     ]
+    ],
+    [
+     "דברו",
+     [
+      "2Chr 32:16"
+     ]
+    ],
+    [
+     "יתיצבו",
+     [
+      "Ps 2:2"
+     ]
+    ],
+    [
+     "ישועו",
+     [
+      "Ps 18:42"
+     ]
+    ],
+    [
+     "והתענג",
+     [
+      "Ps 37:4"
+     ]
+    ],
+    [
+     "ובטח",
+     [
+      "Ps 37:5",
+      "Prov 28:25"
+     ]
+    ],
+    [
+     "השלך",
+     [
+      "Ps 55:23"
+     ]
+    ],
+    [
+     "שברו",
+     [
+      "Ps 146:5"
+     ]
+    ],
+    [
+     "להתיצב וחבירו ב בו",
+     [
+      "Job 1:6",
+      "Job 2:1"
+     ]
+    ],
+    [
+     "ראשיה אולת",
+     [
+      "Prov 19:3"
+     ]
+    ]
+   ],
+   "bemerkung": "Die Masora parva zählt 31; die 32. Stelle ist ועל יהוה (Spr 19,3). ב בו („zweimal darin“) meint Ijob 2,1, ראשיה wohl „sein Anfang“, nämlich des Verses."
+  }
+ ]
+}

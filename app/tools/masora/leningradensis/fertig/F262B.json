@@ -1,0 +1,900 @@
+{
+ "mp": [
+  {
+   "stelle": "30:20",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "30:21",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "30:21",
+   "woerter": [
+    11,
+    12,
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 30:21",
+    "Ps 24:10",
+    "Esth 7:5"
+   ]
+  },
+  {
+   "stelle": "30:21",
+   "woerter": [
+    14
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 44:32",
+    "Jer 30:21",
+    "Prov 11:15",
+    "Prov 20:16",
+    "Prov 27:13"
+   ]
+  },
+  {
+   "stelle": "30:23",
+   "woerter": [
+    6
+   ],
+   "note": "ג כת ס",
+   "de": "Dreimal mit ס geschrieben.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: סער steht so nur Jer 30,23 und Jona 1,4; וסער kommt Jer 23,19 und 25,32 vor."
+  },
+  {
+   "stelle": "30:23",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Kgs 17:20",
+    "Jer 30:23"
+   ]
+  },
+  {
+   "stelle": "30:24",
+   "woerter": [
+    6,
+    7,
+    8
+   ],
+   "note": "יז פסוק עד ועד",
+   "de": "17 Verse mit der Folge עד … ועד.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht genau: Im Bibeltext finden sich 18 Verse."
+  },
+  {
+   "stelle": "30:24",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 23:20",
+    "Jer 30:24"
+   ]
+  },
+  {
+   "stelle": "31:3",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 14:35",
+    "Jer 31:3"
+   ]
+  },
+  {
+   "stelle": "31:3",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 31:3",
+    "Mic 6:8"
+   ]
+  },
+  {
+   "stelle": "31:3",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Judg 16:15",
+    "Jer 31:3"
+   ]
+  },
+  {
+   "stelle": "31:3",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:4",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:4",
+   "woerter": [
+    9
+   ],
+   "note": "ג מיחד רפ קמצ",
+   "de": "Dreimal in dieser besonderen Form: ohne Dagesch und mit Qamets.",
+   "belege": [
+    "Deut 23:13",
+    "Jer 19:2",
+    "Jer 31:4"
+   ]
+  },
+  {
+   "stelle": "31:5",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 17:10",
+    "Jer 31:5"
+   ]
+  },
+  {
+   "stelle": "31:5",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:6",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 6:4",
+    "Jer 6:5",
+    "Jer 31:6"
+   ]
+  },
+  {
+   "stelle": "31:7",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 44:23",
+    "Isa 49:13",
+    "Jer 31:7"
+   ]
+  },
+  {
+   "stelle": "31:7",
+   "woerter": [
+    13
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "1Chr 16:35",
+    "Jer 4:5",
+    "Jer 31:7",
+    "Jer 31:10",
+    "Amos 3:9"
+   ],
+   "bemerkung": "In Jer 4,5 steht das Wort zweimal."
+  },
+  {
+   "stelle": "31:7",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 31:7",
+    "Ps 86:2"
+   ]
+  },
+  {
+   "stelle": "31:7",
+   "woerter": [
+    18,
+    19,
+    20
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 31:7",
+    "Ezek 11:13"
+   ],
+   "unsicher": true,
+   "bemerkung": "Ein Kringel ist nicht zu sehen; die Zahl passt zu את שארית ישראל. Die Note steht zwischen zwei Spalten; ein Leser bezog sie auf ברמה in 31,15."
+  },
+  {
+   "stelle": "31:8",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 31:8",
+    "Ezek 34:13"
+   ]
+  },
+  {
+   "stelle": "31:9",
+   "woerter": [
+    1
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Ein Leser las ו (sechs). Das passt zum Bibeltext, wo sich sechs Stellen finden."
+  },
+  {
+   "stelle": "31:9",
+   "woerter": [
+    18
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Judg 1:29",
+    "Jer 31:9",
+    "Hos 5:5",
+    "Hos 9:13",
+    "Hos 10:11"
+   ]
+  },
+  {
+   "stelle": "31:10",
+   "woerter": [
+    8
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "1Chr 16:35",
+    "Jer 4:5",
+    "Jer 31:7",
+    "Jer 31:10",
+    "Amos 3:9"
+   ],
+   "bemerkung": "In Jer 4,5 steht das Wort zweimal."
+  },
+  {
+   "stelle": "31:10",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig, mit Tsere.",
+   "belege": [],
+   "bemerkung": "Unter dem ל stehen die zwei Punkte des Tsere für die Form מְזָרֵה."
+  },
+  {
+   "stelle": "31:10",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:10",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 40:11",
+    "Jer 31:10"
+   ]
+  },
+  {
+   "stelle": "31:12",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 31:12",
+    "Jer 51:48"
+   ]
+  },
+  {
+   "stelle": "31:12",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 2:2",
+    "Jer 31:12",
+    "Mic 4:1"
+   ]
+  },
+  {
+   "stelle": "31:12",
+   "woerter": [
+    12
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [
+    "Gen 27:28",
+    "Gen 27:37",
+    "Jer 31:12"
+   ]
+  },
+  {
+   "stelle": "31:12",
+   "woerter": [
+    24
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "1Chr 17:9",
+    "Jer 31:12",
+    "Prov 3:2"
+   ],
+   "bemerkung": "Die drei Stellen nennt die Masora magna unten auf der Seite. Auch Klgl 4,15 ist plene geschrieben."
+  },
+  {
+   "stelle": "31:13",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 40:30",
+    "Jer 31:13"
+   ]
+  },
+  {
+   "stelle": "31:14",
+   "woerter": [
+    5
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "Exod 9:27",
+    "Judg 12:2",
+    "1Chr 28:2",
+    "Jer 2:11",
+    "Jer 2:32",
+    "Jer 5:31",
+    "Jer 8:7",
+    "Jer 31:14",
+    "Hos 11:7",
+    "Esth 7:3",
+    "Esth 7:4"
+   ]
+  },
+  {
+   "stelle": "31:15",
+   "woerter": [
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal, mit Qamets.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Form נִשְׁמָע findet sich neunmal, davon viermal als „wir hören, wir gehorchen“."
+  },
+  {
+   "stelle": "31:16",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "כה בטע בסיפ",
+   "de": "25-mal mit diesem Akzent in diesem Buch.",
+   "belege": [],
+   "bemerkung": "Gezählt ist כה אמר mit diesen Akzenten, auch nach כי. Die zweite Ziffer kann auch als ח gelesen werden."
+  },
+  {
+   "stelle": "31:16",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:17",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:18",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:18",
+   "woerter": [
+    10
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Form steht viermal (Jer 31,18; 38,26; Ijob 33,5; 33,32), überall gleich geschrieben."
+  },
+  {
+   "stelle": "31:19",
+   "woerter": [
+    3
+   ],
+   "note": "ג בטע",
+   "de": "Dreimal mit diesem Akzent.",
+   "belege": [
+    "2Chr 18:26",
+    "Jer 31:19",
+    "Ps 116:7"
+   ],
+   "bemerkung": "Gezählt sind die Stellen mit der Betonung auf der letzten Silbe."
+  },
+  {
+   "stelle": "31:19",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 31:19",
+    "Ezra 8:22",
+    "Ezra 9:6"
+   ]
+  },
+  {
+   "stelle": "31:20",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 31:20",
+    "Prov 8:30"
+   ]
+  },
+  {
+   "stelle": "31:20",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Judg 5:12",
+    "Jer 31:20",
+    "Job 21:3"
+   ]
+  },
+  {
+   "stelle": "31:20",
+   "woerter": [
+    12
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Deut 7:18",
+    "Jer 31:20"
+   ]
+  },
+  {
+   "stelle": "31:20",
+   "woerter": [
+    17
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 31:20",
+    "Zech 9:15",
+    "Ps 46:7",
+    "Song 5:4"
+   ]
+  },
+  {
+   "stelle": "31:20",
+   "woerter": [
+    20
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 31:20",
+    "Hab 3:2"
+   ]
+  },
+  {
+   "stelle": "31:21",
+   "woerter": [
+    4
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Form שִׂמִי findet sich nur hier."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "30:21",
+   "woerter": [
+    11,
+    12,
+    13
+   ],
+   "teile": [
+    [
+     "מי הוא זה ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ערב את לבו",
+     [
+      "Jer 30:21"
+     ]
+    ],
+    [
+     "מלך הכבוד קדמי",
+     [
+      "Ps 24:10"
+     ],
+     "[ das erste ]",
+     "partial"
+    ],
+    [
+     "אשר מלאו לבו",
+     [
+      "Esth 7:5"
+     ]
+    ]
+   ],
+   "bemerkung": "Das letzte Zeichen von קדמי ist undeutlich. „Das erste“ passt nicht recht: מי הוא זה steht erst in Ps 24,10, in 24,8 heißt es מי זה."
+  },
+  {
+   "stelle": "31:7",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "הושע ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "יי את עמך",
+     [
+      "Jer 31:7"
+     ]
+    ],
+    [
+     "עבדך",
+     [
+      "Ps 86:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "31:9",
+   "woerter": [
+    18
+   ],
+   "teile": [
+    [
+     "ואפרים ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ואפרים לא הוריש",
+     [
+      "Judg 1:29"
+     ]
+    ],
+    [
+     "כי הייתי לישראל",
+     [
+      "Jer 31:9"
+     ]
+    ],
+    [
+     "עגלה מלמדה",
+     [
+      "Hos 10:11"
+     ]
+    ],
+    [
+     "להוציא אל הורג",
+     [
+      "Hos 9:13"
+     ]
+    ],
+    [
+     "וכשלו בעונם",
+     [
+      "Hos 5:5"
+     ]
+    ],
+    [
+     "וכל מנשה ואפרים דכותהון",
+     [
+      "Num 26:28",
+      "Josh 14:4",
+      "Josh 16:4",
+      "Isa 9:20",
+      "Ps 60:9",
+      "Ps 108:9",
+      "2Chr 34:6",
+      "2Chr 34:9"
+     ],
+     "Und alle Stellen mit „Manasse und Ephraim“ ebenso."
+    ]
+   ]
+  },
+  {
+   "stelle": "31:12",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "תירש ג חס",
+     [],
+     "Dreimal defektiv."
+    ],
+    [
+     "ויתן לך האלהים",
+     [
+      "Gen 27:28"
+     ]
+    ],
+    [
+     "ודגן ותירוש סמכתיו",
+     [
+      "Gen 27:37"
+     ]
+    ],
+    [
+     "על דגן ועל תירוש",
+     [
+      "Jer 31:12"
+     ]
+    ]
+   ],
+   "bemerkung": "In den Stichworten selbst ist das Wort plene geschrieben."
+  },
+  {
+   "stelle": "31:12",
+   "woerter": [
+    24
+   ],
+   "teile": [
+    [
+     "יוסיפו ג מל",
+     [],
+     "Dreimal plene."
+    ],
+    [
+     "בני עולה לבלתו",
+     [
+      "1Chr 17:9"
+     ]
+    ],
+    [
+     "לדאבה עוד",
+     [
+      "Jer 31:12"
+     ]
+    ],
+    [
+     "כי ארך ימים ושנות חיים",
+     [
+      "Prov 3:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "31:13",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "ובחורים ב חד חס וחד מל",
+     [],
+     "Zweimal: einmal defektiv und einmal plene."
+    ],
+    [
+     "אז תשמח",
+     [
+      "Jer 31:13"
+     ]
+    ],
+    [
+     "ויעפו נערים וייגעו",
+     [
+      "Isa 40:30"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "31:13",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "ושמחתים ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "בבית תפלתי",
+     [
+      "Isa 56:7"
+     ]
+    ],
+    [
+     "מיגונם",
+     [
+      "Jer 31:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "31:14",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "טובי ב ומל",
+     [],
+     "Zweimal, und plene geschrieben."
+    ],
+    [
+     "אם אעביר כל טובי",
+     [
+      "Exod 33:19"
+     ]
+    ],
+    [
+     "ועמי את טובי",
+     [
+      "Jer 31:14"
+     ]
+    ]
+   ],
+   "bemerkung": "Der Bibeltext hat in Ex 33,19 אני statt אם."
+  },
+  {
+   "stelle": "31:23",
+   "woerter": [
+    18,
+    19
+   ],
+   "teile": [
+    [
+     "יברכך יהוה ד מיחד",
+     [],
+     "Viermal in dieser besonderen Form."
+    ],
+    [
+     "אפס כי לא יהיה",
+     [
+      "Deut 15:4"
+     ]
+    ],
+    [
+     "וישמרך",
+     [
+      "Num 6:24"
+     ]
+    ],
+    [
+     "נוה צדק הר הקדש",
+     [
+      "Jer 31:23"
+     ]
+    ],
+    [
+     "והנה בעז בא מבית",
+     [
+      "Ruth 2:4"
+     ]
+    ],
+    [
+     "וכל תלים דכות",
+     [
+      "Ps 128:5",
+      "Ps 134:3"
+     ],
+     "Und alle Stellen in den Psalmen ebenso."
+    ]
+   ],
+   "bemerkung": "Das Wort steht auf der nächsten Seite."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "mp": [
+  {
+   "stelle": "1:1",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 1:1",
+    "Jer 26:20",
+    "Jer 36:10",
+    "Jer 51:64"
+   ]
+  },
+  {
+   "stelle": "1:1",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 1:1",
+    "Neh 11:10"
+   ]
+  },
+  {
+   "stelle": "1:1",
+   "woerter": [
+    10
+   ],
+   "note": "כול חס ב מ […] מל",
+   "de": "Überall defektiv, außer [ … ] plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl ist verblasst; ein Leser las יו (16). Mit Jod geschrieben steht der Name, auch mit Präfixen, an 16 Stellen."
+  },
+  {
+   "stelle": "1:3",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 14:1",
+    "Isa 7:1",
+    "Jer 1:3",
+    "Esth 1:1",
+    "Ruth 1:1"
+   ]
+  },
+  {
+   "stelle": "1:5",
+   "woerter": [
+    2
+   ],
+   "note": "אצרך ק",
+   "de": "Zu lesen (Qere): „אצרך“.",
+   "belege": []
+  },
+  {
+   "stelle": "1:5",
+   "woerter": [
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 37:18",
+    "Jer 1:5",
+    "Jer 13:16"
+   ]
+  },
+  {
+   "stelle": "1:6",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 1:6",
+    "Ps 121:4",
+    "Prov 30:15"
+   ],
+   "bemerkung": "In Spr 30,15 ist הנה anders punktiert (hēnnā)."
+  },
+  {
+   "stelle": "1:7",
+   "woerter": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": []
+}

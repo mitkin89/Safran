@@ -1,4 +1,5 @@
 # schreibt vergleich/<Blatt>.txt: gleiche Noten kurz, Abweichungen ausführlich
+import os as _o;_o.chdir("/tmp/lj")
 import re,sys,os,json
 k=lambda s:re.sub('[^א-ת?]','',s or '')
 def rd(l,n):

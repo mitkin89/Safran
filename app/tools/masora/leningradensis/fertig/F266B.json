@@ -1,0 +1,589 @@
+{
+ "mp": [
+  {
+   "stelle": "36:18",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "כג",
+   "de": "23-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: ויאמר להם steht 38-mal."
+  },
+  {
+   "stelle": "36:19",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: אל ידע steht viermal; auch ידע mit dieser Vokalisation kommt nicht so oft vor."
+  },
+  {
+   "stelle": "36:20",
+   "woerter": [
+    12
+   ],
+   "note": "לג",
+   "de": "33-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Geschrieben ist deutlich 33. Zum selben Wort steht in Jer 36,6 und 36,13 die Zahl 37, und diese stimmt mit dem Bibeltext überein."
+  },
+  {
+   "stelle": "36:21",
+   "woerter": [
+    16
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 28:7",
+    "Jer 36:21",
+    "1Chr 28:8"
+   ]
+  },
+  {
+   "stelle": "36:22",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:22",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:23",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 5:7",
+    "Jer 36:23"
+   ],
+   "bemerkung": "In 2 Kön 5,7 defektiv geschrieben."
+  },
+  {
+   "stelle": "36:23",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 36:23",
+    "Neh 6:1",
+    "2Chr 4:9"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Qamets außerhalb des Buches Ezechiel; so sagt es die Masora magna."
+  },
+  {
+   "stelle": "36:23",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 36:23",
+    "Ezek 10:7"
+   ]
+  },
+  {
+   "stelle": "36:24",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Exod 12:30",
+    "1Sam 18:22",
+    "1Sam 22:6",
+    "2Sam 13:31",
+    "2Sam 13:36",
+    "2Sam 15:18",
+    "Jer 36:24"
+   ]
+  },
+  {
+   "stelle": "36:25",
+   "woerter": [
+    5
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "36:26",
+   "woerter": [
+    1
+   ],
+   "note": "ס כ",
+   "de": "Seder 20: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Das כ unter dem ס zählt die Leseabschnitte; daneben steht ein geschwungener Zierstrich."
+  },
+  {
+   "stelle": "36:26",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Chr 5:24",
+    "1Chr 27:19",
+    "Jer 36:26"
+   ],
+   "bemerkung": "In 1 Chr 5,24 mit „und“ davor."
+  },
+  {
+   "stelle": "36:26",
+   "woerter": [
+    12
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 36:14",
+    "Jer 36:26",
+    "Jer 38:1",
+    "Ezra 10:41"
+   ],
+   "bemerkung": "In Esra 10,41 mit „und“ davor."
+  },
+  {
+   "stelle": "36:26",
+   "woerter": [
+    19,
+    20
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 36:26",
+    "Jer 43:6"
+   ]
+  },
+  {
+   "stelle": "36:27",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 36:27",
+    "Zech 7:12",
+    "Neh 5:6"
+   ]
+  },
+  {
+   "stelle": "36:29",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:30",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:30",
+   "woerter": [
+    18
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Kgs 13:24",
+    "1Kgs 13:25",
+    "1Kgs 13:28",
+    "Jer 36:30"
+   ]
+  },
+  {
+   "stelle": "36:31",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 32:36",
+    "Jer 36:31",
+    "Ps 135:14"
+   ]
+  },
+  {
+   "stelle": "36:31",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: והבאתי עליהם steht nur in Jer 36,31 und 49,37. Das Zahlzeichen kann auch ה (fünf) sein."
+  },
+  {
+   "stelle": "36:31",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Josh 9:6",
+    "Jer 36:31"
+   ]
+  },
+  {
+   "stelle": "36:32",
+   "woerter": [
+    1
+   ],
+   "note": "ב ראש פסוק",
+   "de": "Zweimal am Versanfang.",
+   "belege": [
+    "Jer 36:32",
+    "Jer 37:4"
+   ]
+  },
+  {
+   "stelle": "36:32",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 36:14",
+    "Jer 36:32",
+    "Jer 43:6"
+   ]
+  },
+  {
+   "stelle": "37:1",
+   "woerter": [
+    1
+   ],
+   "note": "ב קמצ",
+   "de": "Zweimal mit Qamets.",
+   "belege": [
+    "Jer 37:1",
+    "1Chr 3:4"
+   ]
+  },
+  {
+   "stelle": "37:3",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "37:3",
+   "woerter": [
+    7
+   ],
+   "note": "ב בנביא",
+   "de": "Zweimal in den Propheten.",
+   "belege": [
+    "Jer 37:3",
+    "Jer 37:13"
+   ]
+  },
+  {
+   "stelle": "37:3",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 25:18",
+    "Jer 37:3"
+   ]
+  },
+  {
+   "stelle": "37:4",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "36:13",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "שמע ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "צעקו ויהוה שמע",
+     [
+      "Ps 34:18"
+     ]
+    ],
+    [
+     "זה עני קרא ויי",
+     [
+      "Ps 34:7"
+     ]
+    ],
+    [
+     "ובשועו אליו שמע",
+     [
+      "Ps 22:25"
+     ]
+    ],
+    [
+     "ויגד להם",
+     [
+      "Jer 36:13"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite. Gezählt ist שמע mit Qamets und Tsere."
+  },
+  {
+   "stelle": "36:20",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "פקדה ד חס",
+     [],
+     "Viermal defektiv."
+    ],
+    [
+     "וכל יש לו נתן בידו",
+     [
+      "Gen 39:4"
+     ]
+    ],
+    [
+     "חצרה ואת המגלה הפקדו",
+     [
+      "Jer 36:20"
+     ]
+    ],
+    [
+     "ובעל פקדת ושמו יראייה",
+     [
+      "Jer 37:13"
+     ]
+    ],
+    [
+     "ויפקדו את ירמיהו בחצר המטרה",
+     [
+      "Jer 37:21"
+     ]
+    ]
+   ],
+   "bemerkung": "Gezählt sind Formen des Stammes פקד, die hier ohne י geschrieben sind; in Gen 39,4 ist es ויפקדהו."
+  },
+  {
+   "stelle": "36:23",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "כקרוא ב מל וחד חס",
+     [],
+     "Zweimal: plene und einmal defektiv."
+    ],
+    [
+     "כקרא מלך ישראל",
+     [
+      "2Kgs 5:7"
+     ]
+    ],
+    [
+     "ויהי כקרוא יהודי",
+     [
+      "Jer 36:23"
+     ]
+    ],
+    [
+     "שלש",
+     [
+      "Jer 36:23"
+     ]
+    ]
+   ],
+   "bemerkung": "Vor מל ist wohl חד („einmal“) ausgefallen. שלש steht nach dem Schlusszeichen nachgetragen und setzt das Stichwort fort."
+  },
+  {
+   "stelle": "36:23",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "דלתות ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "שלש דלתות",
+     [
+      "Jer 36:23"
+     ]
+    ],
+    [
+     "ודלתות לעזרה",
+     [
+      "2Chr 4:9"
+     ]
+    ],
+    [
+     "לא העמדתי",
+     [
+      "Neh 6:1"
+     ]
+    ],
+    [
+     "וכל יחזקאל דכות ב מ ב",
+     [],
+     "Und ganz Ezechiel ebenso, außer zwei Stellen."
+    ],
+    [
+     "נשברה דלת",
+     [
+      "Ezek 26:2"
+     ]
+    ],
+    [
+     "ועשויה אליהן",
+     [
+      "Ezek 41:25"
+     ]
+    ]
+   ],
+   "bemerkung": "Gezählt ist die Form mit Qamets."
+  },
+  {
+   "stelle": "36:27",
+   "woerter": [
+    11,
+    12
+   ],
+   "teile": [
+    [
+     "ואת הדברים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "שרף המלך",
+     [
+      "Jer 36:27"
+     ]
+    ],
+    [
+     "ולבני שמו שמיר",
+     [
+      "Zech 7:12"
+     ]
+    ],
+    [
+     "ויחר לי מאד כאשר",
+     [
+      "Neh 5:6"
+     ]
+    ]
+   ],
+   "bemerkung": "Im Stichwort zu Sach 7,12 steht ולבני statt ולבם."
+  },
+  {
+   "stelle": "36:31",
+   "woerter": [
+    5,
+    6
+   ],
+   "teile": [
+    [
+     "וכל עבדיו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "כי ידין יהוה עמו",
+     [
+      "Deut 32:36"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "Ps 135:14"
+     ],
+     "Und die Parallelstelle."
+    ],
+    [
+     "ופקדתי עליו",
+     [
+      "Jer 36:31"
+     ]
+    ],
+    [
+     "וחד פרעה קצף על עבדיו",
+     [
+      "Gen 41:10"
+     ],
+     "Und einmal ohne „und“ davor."
+    ]
+   ],
+   "bemerkung": "Im Kopf steht וכל, gemeint ist ועל."
+  }
+ ]
+}

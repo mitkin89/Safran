@@ -1,0 +1,683 @@
+{
+ "mp": [
+  {
+   "stelle": "7:5",
+   "woerter": [
+    3
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Jer 7:5",
+    "Jer 10:5"
+   ]
+  },
+  {
+   "stelle": "7:5",
+   "woerter": [
+    10
+   ],
+   "note": "ד כת ו",
+   "de": "Viermal mit ו geschrieben.",
+   "belege": [
+    "Jer 4:18",
+    "Jer 7:5",
+    "Jer 22:4",
+    "Ezek 31:11"
+   ],
+   "bemerkung": "Das ו steht eine Zeile tiefer; ein Leser hielt es für eine eigene Note (sechsmal) zu בין איש."
+  },
+  {
+   "stelle": "7:6",
+   "woerter": [
+    1
+   ],
+   "note": "ג רא פסוק",
+   "de": "Dreimal am Versanfang.",
+   "belege": [
+    "Gen 23:4",
+    "Jer 7:6",
+    "Ps 119:19"
+   ]
+  },
+  {
+   "stelle": "7:7",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "7:7",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 7:7",
+    "Ezek 36:28"
+   ]
+  },
+  {
+   "stelle": "7:8",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "י וכל דברי הימ דכות",
+   "de": "Zehnmal, und die ganze Chronik ebenso.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl ist י oder ו. Außerhalb der Chronik finden sich neun Stellen; 2 Kön 22,13 hat die Wendung zweimal."
+  },
+  {
+   "stelle": "7:10",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "7:10",
+   "woerter": [
+    16
+   ],
+   "note": "ל מל וכל יחזק דכות",
+   "de": "Einmalig plene, und ganz Ezechiel ebenso.",
+   "belege": []
+  },
+  {
+   "stelle": "7:12",
+   "woerter": [
+    7
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Schreibung שילו: zweimal in Ri 21,21 und hier."
+  },
+  {
+   "stelle": "7:12",
+   "woerter": [
+    12
+   ],
+   "note": "ה מל",
+   "de": "Fünfmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Plene geschrieben finden sich acht Stellen in sieben Versen."
+  },
+  {
+   "stelle": "7:13",
+   "woerter": [
+    3
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "7:13",
+   "woerter": [
+    12
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "1Sam 17:16",
+    "2Chr 36:15",
+    "Jer 7:13",
+    "Jer 7:25",
+    "Jer 11:7",
+    "Jer 25:4",
+    "Jer 29:19",
+    "Jer 32:33",
+    "Jer 35:14",
+    "Jer 35:15",
+    "Jer 44:4"
+   ],
+   "bemerkung": "Gezählt ist השכם als Infinitiv; der Kringel steht über dem folgenden ודבר."
+  },
+  {
+   "stelle": "7:14",
+   "woerter": [
+    18
+   ],
+   "note": "ח חס",
+   "de": "Achtmal defektiv.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Schreibung שלו mit verschiedenen Vorsilben: Ri 21,19; 1 Sam 1,24; 3,21; 14,3; Jer 7,14; 26,9; 41,5; Ps 78,60."
+  },
+  {
+   "stelle": "7:16",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 2:9",
+    "Jer 7:16",
+    "Jer 11:14"
+   ]
+  },
+  {
+   "stelle": "7:16",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Die Note ist unten verkleckst."
+  },
+  {
+   "stelle": "7:17",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "7:17",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 36:4",
+    "1Sam 8:8",
+    "Jer 7:17",
+    "Ezek 8:13",
+    "Ezek 33:31"
+   ]
+  },
+  {
+   "stelle": "7:18",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Judg 1:7",
+    "Jer 7:18"
+   ]
+  },
+  {
+   "stelle": "7:18",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 7:18",
+    "Jer 13:14"
+   ]
+  },
+  {
+   "stelle": "7:19",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 5:22",
+    "Jer 7:19"
+   ]
+  },
+  {
+   "stelle": "7:19",
+   "woerter": [
+    7
+   ],
+   "note": "יז חס בסיפ",
+   "de": "17-mal defektiv in diesem Buch.",
+   "belege": []
+  },
+  {
+   "stelle": "7:20",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich 30 Stellen."
+  },
+  {
+   "stelle": "7:21",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "note": "ו בטע בסיפ",
+   "de": "Sechsmal mit diesem Akzent in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Mit dieser Akzentfolge finden sich im Buch Jeremia fünf Stellen (7,21; 27,21; 29,4; 32,15; 35,19)."
+  },
+  {
+   "stelle": "7:22",
+   "woerter": [
+    9
+   ],
+   "note": "הוציאי ק",
+   "de": "Zu lesen (Qere): „הוציאי“.",
+   "belege": []
+  },
+  {
+   "stelle": "7:22",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das kleine י steht unmittelbar neben dem Seder-Zeichen; ein Leser hielt es für dessen Zahl. Zu 7,8 steht wohl dieselbe Note."
+  },
+  {
+   "stelle": "7:22",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 7:22",
+    "Jer 17:26"
+   ],
+   "unsicher": true,
+   "bemerkung": "Über den Wörtern ist kein Kringel zu erkennen; die Zuordnung folgt aus der Zählung."
+  },
+  {
+   "stelle": "7:23",
+   "woerter": [
+    1
+   ],
+   "note": "ס ד",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Darunter sehr blass die Zahl ד: der vierte Seder. Ein Leser las ו (sechs)."
+  },
+  {
+   "stelle": "7:24",
+   "woerter": [
+    1
+   ],
+   "note": "ט פסוק ולא ולא ולא",
+   "de": "Neun Verse mit ולא, ולא, ולא.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Verse mit dreimal ולא finden sich weit mehr als neun."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "7:7",
+   "woerter": [
+    7,
+    8
+   ],
+   "teile": [
+    [
+     "נתתי לאבותיכם ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ושכנתי אתכם",
+     [
+      "Jer 7:7"
+     ]
+    ],
+    [
+     "וישבתם בארץ",
+     [
+      "Ezek 36:28"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "7:7",
+   "woerter": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "bemerkung": "In Jer 25,5 steht im Bibeltext ושבו.",
+   "teile": [
+    [
+     "למן עולם ועד עולם ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ושכנתי אתכם",
+     [
+      "Jer 7:7"
+     ]
+    ],
+    [
+     "וישבו",
+     [
+      "Jer 25:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "7:7",
+   "woerter": [
+    11,
+    12
+   ],
+   "teile": [
+    [
+     "ועד עולם יב וסימנהון",
+     [],
+     "Zwölfmal, und dies sind ihre Merkworte:"
+    ],
+    [
+     "למרבה",
+     [
+      "Isa 9:6"
+     ]
+    ],
+    [
+     "ימושו",
+     [
+      "Isa 59:21"
+     ]
+    ],
+    [
+     "לאמר",
+     [
+      "Jer 25:5"
+     ]
+    ],
+    [
+     "ושכנתי אתכם",
+     [
+      "Jer 7:7"
+     ]
+    ],
+    [
+     "ושמתי",
+     [
+      "Mic 4:7"
+     ]
+    ],
+    [
+     "ויברך",
+     [
+      "1Chr 29:10"
+     ]
+    ],
+    [
+     "ואנחנו",
+     [
+      "Ps 115:18"
+     ]
+    ],
+    [
+     "יהי שם יהוה",
+     [
+      "Ps 113:2"
+     ]
+    ],
+    [
+     "וחסד יי",
+     [
+      "Ps 103:17"
+     ]
+    ],
+    [
+     "יחל יש",
+     [
+      "Ps 131:3"
+     ]
+    ],
+    [
+     "ירושלם",
+     [
+      "Ps 125:2"
+     ]
+    ],
+    [
+     "ישמר",
+     [
+      "Ps 121:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "7:11",
+   "woerter": [
+    2
+   ],
+   "bemerkung": "Die Schrift ist verlaufen; כתב ist nicht sicher zu lesen.",
+   "teile": [
+    [
+     "פרצים ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "חד מל וחד חס",
+     [],
+     "Einmal plene und einmal defektiv."
+    ],
+    [
+     "המערת פרצים",
+     [
+      "Jer 7:11"
+     ]
+    ],
+    [
+     "ובאו בה פריצים",
+     [
+      "Ezek 7:22"
+     ]
+    ],
+    [
+     "קדמייה פרצים כתב בתרייה שלמ",
+     [],
+     "Das erste ist פרצים geschrieben, das letzte vollständig."
+    ]
+   ],
+   "unsicher": true
+  },
+  {
+   "stelle": "7:12",
+   "woerter": [
+    7
+   ],
+   "bemerkung": "In Ri 21,21 steht zweimal שילו ohne ב.",
+   "teile": [
+    [
+     "בשילו ג כת כן",
+     [],
+     "Dreimal so geschrieben."
+    ],
+    [
+     "וראיתם והנה יצאו ב בו",
+     [
+      "Judg 21:21"
+     ],
+     "… zweimal darin."
+    ],
+    [
+     "כי לכו נא אל מקומי",
+     [
+      "Jer 7:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "7:12",
+   "woerter": [
+    12
+   ],
+   "bemerkung": "Die Tinte ist abgeplatzt und teils nachgezogen; die Zahl ist nicht zu lesen, mehrere Stichworte sind aus den Buchstabenresten erschlossen. Die Stellen ergeben acht.",
+   "teile": [
+    [
+     "בראשנה […] דמל",
+     [],
+     "[ … ] plene.",
+     "partial"
+    ],
+    [
+     "כי הרג תהרגנו",
+     [
+      "Deut 13:10"
+     ]
+    ],
+    [
+     "לענותו כאשר",
+     [
+      "2Sam 7:10"
+     ]
+    ],
+    [
+     "לבלותו",
+     [
+      "1Chr 17:9"
+     ]
+    ],
+    [
+     "כי לכו נא אל מקומי אשר",
+     [
+      "Jer 7:12"
+     ]
+    ],
+    [
+     "כל מכה יבוסי ב בפס",
+     [
+      "1Chr 11:6"
+     ],
+     "… zwei im Vers."
+    ],
+    [
+     "כי למבראשנה",
+     [
+      "1Chr 15:13"
+     ]
+    ],
+    [
+     "ואמצא",
+     [
+      "Neh 7:5"
+     ]
+    ]
+   ],
+   "unsicher": true
+  },
+  {
+   "stelle": "7:13",
+   "woerter": [
+    3
+   ],
+   "bemerkung": "Die Schrift ist verlaufen.",
+   "teile": [
+    [
+     "עשותכם ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "חד מל וחד חס",
+     [],
+     "Einmal plene und einmal defektiv."
+    ],
+    [
+     "ואתי צוה יהוה בעת ההיא",
+     [
+      "Deut 4:14"
+     ]
+    ],
+    [
+     "ועתה יען עשותכם",
+     [
+      "Jer 7:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "7:17",
+   "woerter": [
+    4,
+    5
+   ],
+   "bemerkung": "Die Tinte ist stellenweise abgeplatzt.",
+   "teile": [
+    [
+     "המה עשים ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ויבאו כל החכמים",
+     [
+      "Exod 36:4"
+     ]
+    ],
+    [
+     "ככל המעשים אשר",
+     [
+      "1Sam 8:8"
+     ]
+    ],
+    [
+     "האינך ראה מה",
+     [
+      "Jer 7:17"
+     ]
+    ],
+    [
+     "תעבות גדלות",
+     [
+      "Ezek 8:13"
+     ]
+    ],
+    [
+     "כי עגבים בפיהם",
+     [
+      "Ezek 33:31"
+     ]
+    ]
+   ]
+  }
+ ]
+}

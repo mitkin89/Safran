@@ -23,4 +23,6 @@ module.exports=async({win,js,waitFor,book})=>{
  await go(53,5);await waitFor("document.querySelector('#masoraPlace').textContent.endsWith('53:5')&&document.querySelector('[data-masora-context^=\"leningradensis-\"]')",'Jes 53,5');await shot('53');
  await go(3,1);await waitFor("document.querySelector('#masoraPlace').textContent.endsWith('3:1')",'zurück');
  await js("document.querySelector('#masoraWhole').click()");await waitFor("[...document.querySelectorAll('.masora-page-source p')].some(p=>p.textContent.startsWith('Vat.Urb.ebr.1'))&&document.querySelector('[data-masora-context^=\"leningradensis-\"]')",'neben den Heidelberger Handschriften');
+ await js("document.querySelector('#masoraWhole').click()");await book('Jeremiah');await waitFor("document.querySelector('#rSection option[value=\"51\"]')&&document.querySelectorAll('#rSection option').length===52",'Jeremia');
+ await go(31,34);await waitFor("document.querySelector('#masoraPlace').textContent.endsWith('31:34')&&document.querySelector('[data-masora-context^=\"leningradensis-F263\"]')",'Jer 31,34');await shot('jer');
 };

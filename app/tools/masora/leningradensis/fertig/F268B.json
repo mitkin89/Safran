@@ -1,0 +1,816 @@
+{
+ "mp": [
+  {
+   "stelle": "39:17",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: ולא תנתן steht nur zweimal im Bibeltext. Der Bezug der Zahl bleibt offen."
+  },
+  {
+   "stelle": "39:18",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Darunter steht blass, wohl von späterer Hand, eine Zahl."
+  },
+  {
+   "stelle": "40:1",
+   "woerter": [
+    16
+   ],
+   "note": "ב את רבקה",
+   "de": "Zweimal; die andere Stelle: „… את רבקה“.",
+   "belege": [
+    "Gen 25:20",
+    "Jer 40:1"
+   ],
+   "bemerkung": "Das Stichwort את רבקה verweist auf Gen 25,20."
+  },
+  {
+   "stelle": "40:1",
+   "woerter": [
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "40:1",
+   "woerter": [
+    24,
+    25
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: ירושלם ויהודה steht dreimal, ויהודה allein 39-mal. Das Zeichen kann auch ו (sechs) sein."
+  },
+  {
+   "stelle": "40:3",
+   "woerter": [
+    1
+   ],
+   "note": "נא",
+   "de": "51-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht genau: Im Bibeltext finden sich 50 Stellen (Form „er brachte“)."
+  },
+  {
+   "stelle": "40:3",
+   "woerter": [
+    14
+   ],
+   "note": "הדבר קרי",
+   "de": "Zu lesen (Qere): „הדבר“.",
+   "belege": []
+  },
+  {
+   "stelle": "40:4",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "40:4",
+   "woerter": [
+    17,
+    18,
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "40:4",
+   "woerter": [
+    37,
+    38
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: ללכת שמה steht nur hier. Der Bezug der Zahl bleibt offen."
+  },
+  {
+   "stelle": "40:5",
+   "woerter": [
+    4
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Judg 5:12",
+    "Jer 40:5"
+   ],
+   "bemerkung": "In Ri 5,12 hat das Wort eine andere Bedeutung („und führe gefangen“)."
+  },
+  {
+   "stelle": "40:5",
+   "woerter": [
+    6
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Jer 40:5",
+    "Jer 40:6",
+    "Jer 40:8",
+    "Jer 41:16",
+    "Zeph 1:1"
+   ],
+   "bemerkung": "Gezählt ist die Namensform ohne Waw am Ende; siehe die Masora magna."
+  },
+  {
+   "stelle": "40:5",
+   "woerter": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "2Kgs 25:22",
+    "Jer 39:14",
+    "Jer 40:5",
+    "Jer 40:9",
+    "Jer 40:11",
+    "Jer 41:2",
+    "Jer 43:6"
+   ]
+  },
+  {
+   "stelle": "40:5",
+   "woerter": [
+    32
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "40:7",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 40:7",
+    "Jer 40:11"
+   ]
+  },
+  {
+   "stelle": "40:7",
+   "woerter": [
+    22
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "2Sam 5:13",
+    "Isa 3:12",
+    "Jer 6:12",
+    "Jer 40:7",
+    "Jer 41:16",
+    "Ezek 9:6",
+    "Esth 3:13",
+    "Esth 8:11",
+    "Ezra 10:1"
+   ],
+   "bemerkung": "Der Kringel steht zwischen ונשים und וטף; die Zahl passt zu ונשים."
+  },
+  {
+   "stelle": "40:7",
+   "woerter": [
+    28
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Chr 9:1",
+    "Jer 40:7"
+   ]
+  },
+  {
+   "stelle": "40:7",
+   "woerter": [
+    29
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "bemerkung": "Die Form בבלה steht 28-mal; mitgezählt ist wohl מבבלה (Jer 27,16)."
+  },
+  {
+   "stelle": "40:8",
+   "woerter": [
+    3
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Jer 40:5",
+    "Jer 40:6",
+    "Jer 40:8",
+    "Jer 41:16",
+    "Zeph 1:1"
+   ]
+  },
+  {
+   "stelle": "40:8",
+   "woerter": [
+    4
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "1Sam 7:5",
+    "1Sam 7:6",
+    "1Sam 7:7",
+    "Jer 40:6",
+    "Jer 40:8",
+    "Jer 40:12",
+    "Jer 40:13",
+    "Jer 41:1"
+   ]
+  },
+  {
+   "stelle": "40:8",
+   "woerter": [
+    16
+   ],
+   "note": "עיפי ק",
+   "de": "Zu lesen (Qere): „עיפי“.",
+   "belege": []
+  },
+  {
+   "stelle": "40:8",
+   "woerter": [
+    22,
+    23
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 25:23",
+    "Jer 40:7",
+    "Jer 40:8"
+   ]
+  },
+  {
+   "stelle": "40:8",
+   "woerter": [
+    23
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "2Kgs 25:23",
+    "Jer 18:21",
+    "Jer 40:7",
+    "Jer 40:8"
+   ]
+  },
+  {
+   "stelle": "40:9",
+   "woerter": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "2Kgs 25:22",
+    "Jer 39:14",
+    "Jer 40:5",
+    "Jer 40:9",
+    "Jer 40:11",
+    "Jer 41:2",
+    "Jer 43:6"
+   ]
+  },
+  {
+   "stelle": "40:9",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 25:24",
+    "Jer 40:9"
+   ]
+  },
+  {
+   "stelle": "40:9",
+   "woerter": [
+    12
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "bemerkung": "Gezählt ist auch לעבוד in 2 Chr 33,16 und 34,33."
+  },
+  {
+   "stelle": "40:10",
+   "woerter": [
+    3
+   ],
+   "note": "ה חס בסיפ",
+   "de": "Fünfmal defektiv in diesem Buch.",
+   "belege": [
+    "Jer 2:15",
+    "Jer 22:30",
+    "Jer 33:17",
+    "Jer 34:22",
+    "Jer 40:10"
+   ],
+   "bemerkung": "Das Zahlzeichen kann auch ח (acht) sein; acht Stellen ergeben sich, wenn man הישב mitzählt."
+  },
+  {
+   "stelle": "40:10",
+   "woerter": [
+    16
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "40:11",
+   "woerter": [
+    1
+   ],
+   "note": "ו ראש פסו בסיפ",
+   "de": "Sechsmal am Versanfang in diesem Buch.",
+   "belege": [
+    "Jer 3:10",
+    "Jer 5:18",
+    "Jer 13:26",
+    "Jer 26:20",
+    "Jer 36:25",
+    "Jer 40:11"
+   ]
+  },
+  {
+   "stelle": "40:11",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Sam 14:47",
+    "Jer 40:11"
+   ]
+  },
+  {
+   "stelle": "40:11",
+   "woerter": [
+    19,
+    20
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 40:7",
+    "Jer 40:11"
+   ]
+  },
+  {
+   "stelle": "40:11",
+   "woerter": [
+    20
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "In der Zeile stehen zwei Kringel und zweimal die Zahl ב. Worauf sich die zweite bezieht, ist offen: הפקיד allein steht elfmal im Bibeltext."
+  },
+  {
+   "stelle": "40:11",
+   "woerter": [
+    24,
+    25,
+    26,
+    27
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "2Kgs 25:22",
+    "Jer 39:14",
+    "Jer 40:5",
+    "Jer 40:9",
+    "Jer 40:11",
+    "Jer 41:2",
+    "Jer 43:6"
+   ]
+  },
+  {
+   "stelle": "40:12",
+   "woerter": [
+    14
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "1Sam 7:5",
+    "1Sam 7:6",
+    "1Sam 7:7",
+    "Jer 40:6",
+    "Jer 40:8",
+    "Jer 40:12",
+    "Jer 40:13",
+    "Jer 41:1"
+   ]
+  },
+  {
+   "stelle": "40:12",
+   "woerter": [
+    15
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Zahlzeichen ist stark verblasst; die Zahl passt zum Bibeltext."
+  },
+  {
+   "stelle": "40:13",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Num 23:6",
+    "Jer 40:13",
+    "Jer 41:11",
+    "Jer 41:16",
+    "Jer 43:4",
+    "Jer 43:5",
+    "Esth 9:3"
+   ]
+  },
+  {
+   "stelle": "40:13",
+   "woerter": [
+    12
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "1Sam 7:5",
+    "1Sam 7:6",
+    "1Sam 7:7",
+    "Jer 40:6",
+    "Jer 40:8",
+    "Jer 40:12",
+    "Jer 40:13",
+    "Jer 41:1"
+   ]
+  },
+  {
+   "stelle": "40:14",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 43:7",
+    "Jer 13:12",
+    "Jer 40:14"
+   ],
+   "bemerkung": "In Gen 43,7 mit Waw geschrieben."
+  },
+  {
+   "stelle": "40:14",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "40:15",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "In Neh 13,25 ist ואכה anders punktiert."
+  },
+  {
+   "stelle": "40:15",
+   "woerter": [
+    19
+   ],
+   "note": "יט",
+   "de": "19-mal.",
+   "belege": [],
+   "bemerkung": "Gezählt sind beide Formen, יֵדַע und יֵדָע."
+  },
+  {
+   "stelle": "40:15",
+   "woerter": [
+    21
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 10:24",
+    "Jer 40:15",
+    "Ps 121:6"
+   ]
+  },
+  {
+   "stelle": "40:15",
+   "woerter": [
+    28
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 29:14",
+    "Jer 40:15",
+    "Ezek 37:11"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "39:12",
+   "woerter": [
+    5,
+    6
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite.",
+   "teile": [
+    [
+     "ואל תעש ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "אל תשלח",
+     [
+      "Gen 22:12"
+     ]
+    ],
+    [
+     "קחנו ועיניך",
+     [
+      "Jer 39:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "39:18",
+   "woerter": [
+    2
+   ],
+   "bemerkung": "Im Bibeltext heißt es in Ez 33,5 נזהר נפשו מלט.",
+   "teile": [
+    [
+     "מלט ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "כי מלט אמלטך ובחרב",
+     [
+      "Jer 39:18"
+     ]
+    ],
+    [
+     "ולא יכלו",
+     [
+      "Isa 46:2"
+     ]
+    ],
+    [
+     "וחד",
+     [],
+     "Und einmal:"
+    ],
+    [
+     "הוא נזהר נפש ומלט",
+     [
+      "Ezek 33:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "40:3",
+   "woerter": [
+    14
+   ],
+   "bemerkung": "Gemeint sind Wörter, die ohne ה geschrieben, aber mit ה gelesen werden.",
+   "teile": [
+    [
+     "יג חסירין ה בראש תיבותה",
+     [],
+     "13 Wörter, denen am Wortanfang ein ה fehlt."
+    ],
+    [
+     "השלל",
+     [
+      "1Sam 14:32"
+     ]
+    ],
+    [
+     "הגבורים",
+     [
+      "2Sam 23:9"
+     ]
+    ],
+    [
+     "האחד",
+     [
+      "1Kgs 4:7"
+     ]
+    ],
+    [
+     "השבכה",
+     [
+      "1Kgs 7:20"
+     ]
+    ],
+    [
+     "אסא",
+     [
+      "1Kgs 15:18"
+     ]
+    ],
+    [
+     "בית המלך דמלכים",
+     [
+      "2Kgs 11:20"
+     ]
+    ],
+    [
+     "בשער בני העם",
+     [
+      "Jer 17:19"
+     ]
+    ],
+    [
+     "בארמון",
+     [
+      "2Kgs 15:25"
+     ]
+    ],
+    [
+     "בקצה ארץ",
+     [
+      "Jer 10:13"
+     ]
+    ],
+    [
+     "והדבר",
+     [
+      "Jer 40:3"
+     ]
+    ],
+    [
+     "המלכים דירמיהו",
+     [
+      "Jer 52:32"
+     ]
+    ],
+    [
+     "הרשע",
+     [
+      "Ezek 18:20"
+     ]
+    ],
+    [
+     "העמים",
+     [
+      "Lam 1:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "40:5",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "גדליה ה וסימנהון",
+     [],
+     "Fünfmal, und ihre Merkworte:"
+    ],
+    [
+     "ושבה",
+     [
+      "Jer 40:5"
+     ]
+    ],
+    [
+     "ויבא",
+     [
+      "Jer 40:6"
+     ]
+    ],
+    [
+     "ויבאו",
+     [
+      "Jer 40:8"
+     ]
+    ],
+    [
+     "אחר הכה",
+     [
+      "Jer 41:16"
+     ]
+    ],
+    [
+     "דבר יהוה אשר היה אל צפניה",
+     [
+      "Zeph 1:1"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "40:8",
+   "woerter": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "bemerkung": "Vergleich der beiden Parallelverse 2 Kön 25,23 und Jer 40,8. Im Bibeltext steht נתניה in Könige und נתניהו in Jeremia; die Note hat es umgekehrt.",
+   "teile": [
+    [
+     "מלכים",
+     [],
+     "In Könige:"
+    ],
+    [
+     "גדליהו המצפה בן נתניהו ויוחנן בן קרח ושריה בן תנחמת הנטפתי ויאזניהו",
+     [
+      "2Kgs 25:23"
+     ]
+    ],
+    [
+     "דירמיה",
+     [],
+     "In Jeremia:"
+    ],
+    [
+     "גדליה המצפתה בן נתניה ויוחנן ויונתן בני קרח ושריה בן תנחמת ובני עיפי הנטופתי ויזניהו",
+     [
+      "Jer 40:8"
+     ]
+    ]
+   ]
+  }
+ ]
+}

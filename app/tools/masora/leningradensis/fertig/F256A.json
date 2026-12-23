@@ -1,0 +1,729 @@
+{
+ "mp": [
+  {
+   "stelle": "19:8",
+   "woerter": [
+    14
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "19:9",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Verbindung steht nur hier. „בנתיהם“ allein findet sich in dieser Schreibung viermal (Dtn 12,31; Jer 7,31; 19,9; Neh 10,31)."
+  },
+  {
+   "stelle": "19:10",
+   "woerter": [
+    6
+   ],
+   "note": "ט מל בלש זכר",
+   "de": "Neunmal plene in männlicher Bedeutung.",
+   "belege": [
+    "Judg 13:15",
+    "1Kgs 20:25",
+    "1Kgs 22:24",
+    "Jer 19:10",
+    "Ezek 2:6",
+    "Ezek 3:22",
+    "Ezek 21:34",
+    "Ezek 38:9",
+    "Ezek 40:4"
+   ],
+   "bemerkung": "Hinter מל steht noch ein kleiner Strich; ein Leser las „מלו“. Die Stellen nennt die Masora magna."
+  },
+  {
+   "stelle": "19:11",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Masora magna zählt die ganze Wendung dreimal. Vermutlich meint die Zwei die Schreibung mit „אליהם“ (Jer 19,11; 25,28); in Sach 1,3 steht „אלהם“."
+  },
+  {
+   "stelle": "19:11",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Judg 1:8",
+    "Judg 18:27",
+    "2Kgs 20:6",
+    "Isa 38:6",
+    "Jer 19:11",
+    "Jer 23:39",
+    "Jer 26:6",
+    "Jer 38:23"
+   ]
+  },
+  {
+   "stelle": "19:11",
+   "woerter": [
+    23
+   ],
+   "note": "ל כת ה",
+   "de": "Einmalig so, mit ה geschrieben.",
+   "belege": [],
+   "bemerkung": "Die Schreibung להרפה steht noch in 2Sam 21,20.22, dort aber als anderes Wort."
+  },
+  {
+   "stelle": "19:11",
+   "woerter": [
+    29
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "19:12",
+   "woerter": [
+    7
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "2Chr 34:24",
+    "Jer 19:12"
+   ],
+   "bemerkung": "Gezählt ist „יושביו“ mit ו, auch mit Vorsilbe."
+  },
+  {
+   "stelle": "19:12",
+   "woerter": [
+    8
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Gen 42:25",
+    "Exod 32:29",
+    "Deut 23:15",
+    "Jer 17:10",
+    "Jer 19:12",
+    "Dan 12:11",
+    "Ezra 9:8",
+    "Ezra 9:9"
+   ]
+  },
+  {
+   "stelle": "19:13",
+   "woerter": [
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 19:13",
+    "Jer 32:29"
+   ]
+  },
+  {
+   "stelle": "19:14",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:15",
+   "woerter": [
+    9
+   ],
+   "note": "מביא ק",
+   "de": "Zu lesen (Qere): „מביא“.",
+   "belege": []
+  },
+  {
+   "stelle": "19:15",
+   "woerter": [
+    27
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Als Infinitiv findet sich „שמוע“ plene fünfmal (Jes 28,12; 30,9; Jer 17,23; 19,15; Dan 9,11)."
+  },
+  {
+   "stelle": "20:1",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "לט",
+   "de": "39-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "20:2",
+   "woerter": [
+    1
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Josh 10:40",
+    "1Kgs 22:24",
+    "1Kgs 22:34",
+    "2Kgs 2:8",
+    "2Kgs 2:14",
+    "2Kgs 8:21",
+    "Isa 37:36",
+    "Jer 20:2",
+    "Jer 52:27"
+   ],
+   "bemerkung": "In 2Kön 2,14 steht das Wort zweimal."
+  },
+  {
+   "stelle": "20:2",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:2",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "לט",
+   "de": "39-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "20:3",
+   "woerter": [
+    3
+   ],
+   "note": "יג חס",
+   "de": "13-mal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht genau: Im Bibeltext finden sich 14 Stellen."
+  },
+  {
+   "stelle": "20:4",
+   "woerter": [
+    12
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "1Sam 17:45",
+    "1Sam 17:47",
+    "2Sam 12:9",
+    "Isa 31:8",
+    "Jer 20:4",
+    "Ezek 28:23",
+    "Dan 11:33",
+    "Hag 2:22"
+   ]
+  },
+  {
+   "stelle": "20:4",
+   "woerter": [
+    14
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Deut 28:32",
+    "2Sam 22:28",
+    "Jer 20:4",
+    "Jer 34:3",
+    "Jer 39:12",
+    "Prov 23:26",
+    "Neh 1:6"
+   ]
+  },
+  {
+   "stelle": "20:5",
+   "woerter": [
+    2,
+    3,
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:5",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 20:5",
+    "Job 39:16"
+   ]
+  },
+  {
+   "stelle": "20:5",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:5",
+   "woerter": [
+    13,
+    14,
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 24:13",
+    "Jer 20:5"
+   ],
+   "bemerkung": "In 2Kön 24,13 steht „את“ ohne ו."
+  },
+  {
+   "stelle": "20:5",
+   "woerter": [
+    21
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:5",
+   "woerter": [
+    22
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 14:2",
+    "Jer 20:5"
+   ]
+  },
+  {
+   "stelle": "20:5",
+   "woerter": [
+    23
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Lev 17:5",
+    "Isa 14:2",
+    "Jer 20:5"
+   ]
+  },
+  {
+   "stelle": "20:5",
+   "woerter": [
+    24
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "bemerkung": "Die Form בבלה steht 28-mal; mitgezählt ist wohl מבבלה (Jer 27,16)."
+  },
+  {
+   "stelle": "20:6",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Josh 7:9",
+    "Josh 9:11",
+    "2Kgs 23:2",
+    "Jer 17:20",
+    "Jer 20:6",
+    "Hab 2:8",
+    "Hab 2:17",
+    "Nah 1:5"
+   ]
+  },
+  {
+   "stelle": "20:6",
+   "woerter": [
+    8
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 20:6",
+    "Jer 32:5",
+    "Jer 34:3",
+    "Ps 87:4"
+   ]
+  },
+  {
+   "stelle": "20:7",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:7",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "20:7",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 32:29",
+    "Jer 3:5",
+    "Jer 20:7"
+   ]
+  },
+  {
+   "stelle": "20:7",
+   "woerter": [
+    7
+   ],
+   "note": "ב מל בסב",
+   "de": "Zweimal plene [ … ].",
+   "belege": [],
+   "status": "partial",
+   "unsicher": true,
+   "bemerkung": "Das dritte Wort ist undeutlich (בסב oder בנב). Plene steht „לשחוק“ in Jer 20,7; Koh 2,2; 3,4; 10,19."
+  },
+  {
+   "stelle": "20:8",
+   "woerter": [
+    4
+   ],
+   "note": "ל זק קמ",
+   "de": "Einmalig mit Zaqef und Qamets.",
+   "belege": []
+  },
+  {
+   "stelle": "20:9",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 20:9",
+    "Ps 77:5"
+   ]
+  },
+  {
+   "stelle": "20:9",
+   "woerter": [
+    12
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "20:9",
+   "woerter": [
+    13
+   ],
+   "note": "ה חס",
+   "de": "Fünfmal defektiv.",
+   "belege": [],
+   "bemerkung": "Der Zahlbuchstabe ist abgerieben; ein Leser las ח. Zu ה passen die fünf Stellen von „עצמתי“: Gen 50,25; Ex 13,19; 1Kön 13,31; Jer 20,9; Klgl 1,13."
+  },
+  {
+   "stelle": "20:10",
+   "woerter": [
+    11
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel ist verwischt. „שלומי“ ist hier plene geschrieben, die Note passt also nicht dazu; vielleicht gehört sie zu einem anderen Wort der Zeile."
+  },
+  {
+   "stelle": "20:11",
+   "woerter": [
+    10
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "20:12",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: So steht die Verbindung nur Jer 11,20 und 20,12; ähnlich sind Ps 7,10 und 26,2."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "19:10",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "אותך ט מל בלשון זכר",
+     [],
+     "Neunmal plene in männlicher Bedeutung."
+    ],
+    [
+     "ויאמר מנוח",
+     [
+      "Judg 13:15"
+     ]
+    ],
+    [
+     "ואתה תמנה לך",
+     [
+      "1Kgs 20:25"
+     ]
+    ],
+    [
+     "ויגש צדקיהו",
+     [
+      "1Kgs 22:24"
+     ]
+    ],
+    [
+     "ושברת הבקבק לעיני",
+     [
+      "Jer 19:10"
+     ]
+    ],
+    [
+     "ואתה בן אדם",
+     [
+      "Ezek 2:6"
+     ]
+    ],
+    [
+     "ותהי עלי שם יד",
+     [
+      "Ezek 3:22"
+     ]
+    ],
+    [
+     "בחזות לך שוא",
+     [
+      "Ezek 21:34"
+     ]
+    ],
+    [
+     "ועלית כשואה",
+     [
+      "Ezek 38:9"
+     ]
+    ],
+    [
+     "וידבר אלי",
+     [
+      "Ezek 40:4"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "19:11",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "teile": [
+    [
+     "ואמרת אליהם כה אמר יהוה צבאות ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ככה אשבר",
+     [
+      "Jer 19:11"
+     ]
+    ],
+    [
+     "שתו",
+     [
+      "Jer 25:28"
+     ]
+    ],
+    [
+     "שבו אלי",
+     [
+      "Zech 1:3"
+     ]
+    ]
+   ],
+   "bemerkung": "In Jer 25,27 und 43,10 folgt noch „אלהי ישראל“; diese Stellen zählen nicht mit."
+  },
+  {
+   "stelle": "19:13",
+   "woerter": [
+    15
+   ],
+   "teile": [
+    [
+     "גגתיהם ב חד חס וחד מל",
+     [],
+     "Zweimal, einmal defektiv und einmal plene."
+    ],
+    [
+     "אשר קטרו על",
+     [
+      "Jer 19:13"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "Jer 32:29"
+     ],
+     "Und die Parallelstelle."
+    ],
+    [
+     "קדמי חסיר",
+     [],
+     "Die erste Stelle ist defektiv."
+    ]
+   ]
+  },
+  {
+   "stelle": "20:5",
+   "woerter": [
+    13,
+    14,
+    15
+   ],
+   "teile": [
+    [
+     "ואת כל אוצרות ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "את כל חסן העיר הזאת",
+     [
+      "Jer 20:5"
+     ]
+    ],
+    [
+     "ויצא משם",
+     [
+      "2Kgs 24:13"
+     ]
+    ]
+   ],
+   "bemerkung": "In 2Kön 24,13 steht „את“ ohne ו."
+  },
+  {
+   "stelle": "20:5",
+   "woerter": [
+    22
+   ],
+   "teile": [
+    [
+     "ולקחום ב ומל",
+     [],
+     "Zweimal, und plene."
+    ],
+    [
+     "ובזזום ולקחום והביאום",
+     [
+      "Jer 20:5"
+     ]
+    ],
+    [
+     "ולקחום עמים והביאום אל מקומם",
+     [
+      "Isa 14:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "20:5",
+   "woerter": [
+    23
+   ],
+   "teile": [
+    [
+     "והביאום ג וסימנהון",
+     [],
+     "Dreimal, und ihre Merkworte."
+    ],
+    [
+     "למען אשר יביאו בני",
+     [
+      "Lev 17:5"
+     ]
+    ],
+    [
+     "ולקחום עמים והביאום",
+     [
+      "Isa 14:2"
+     ]
+    ],
+    [
+     "ובזזום ולקחום",
+     [
+      "Jer 20:5"
+     ]
+    ]
+   ],
+   "bemerkung": "„בני“ ist undeutlich geschrieben."
+  }
+ ]
+}

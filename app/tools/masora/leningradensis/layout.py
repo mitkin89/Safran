@@ -1,3 +1,5 @@
+from PIL import ImageFile
+ImageFile.LOAD_TRUNCATED_IMAGES=True
 import numpy as np,glob,json,os
 from PIL import Image,ImageDraw,ImageFilter
 from scipy import ndimage as nd

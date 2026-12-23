@@ -1,0 +1,865 @@
+{
+ "mp": [
+  {
+   "stelle": "3:22",
+   "woerter": [
+    4
+   ],
+   "note": "ל כת ה",
+   "de": "Einmalig mit He geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "3:22",
+   "woerter": [
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Josh 9:25",
+    "2Sam 5:1",
+    "Jer 3:22",
+    "Ezra 9:15"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Schwa."
+  },
+  {
+   "stelle": "3:23",
+   "woerter": [
+    1
+   ],
+   "note": "יח",
+   "de": "18-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "3:24",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "3:24",
+   "woerter": [
+    3
+   ],
+   "note": "ג פסוק את את ואת ואת",
+   "de": "Drei Verse mit der Folge את – את – ואת – ואת.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Vers hat die Folge את את ואת את ואת. Sie findet sich an vier Stellen: Ex 6,23; 1 Kön 15,22; Jer 3,24; 2 Chr 16,6. Die Masora magna nennt zwei Verse."
+  },
+  {
+   "stelle": "3:24",
+   "woerter": [
+    5
+   ],
+   "note": "ח מל וכל ישת דכות ב מ א",
+   "de": "Achtmal plene; ebenso alle in Josua, Richter und Psalmen, außer einer Stelle.",
+   "belege": [
+    "Gen 47:3",
+    "Jer 3:24",
+    "Jer 14:20",
+    "Jer 16:19",
+    "Ezra 7:27",
+    "1Chr 12:18",
+    "2Chr 29:9",
+    "2Chr 34:21"
+   ],
+   "bemerkung": "Die Abkürzung ישת steht für Josua, Richter und Psalmen; die Ausnahme ist Ps 22,5."
+  },
+  {
+   "stelle": "3:24",
+   "woerter": [
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 46:34",
+    "Jer 3:24",
+    "Jer 3:25"
+   ]
+  },
+  {
+   "stelle": "3:25",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "3:25",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "3:25",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich elf Stellen. Ein zweiter Kringel steht nach ליהוה; ליהוה אלהינו findet sich achtmal."
+  },
+  {
+   "stelle": "3:25",
+   "woerter": [
+    10
+   ],
+   "note": "ח מל וכיל יהוש ושפ ותהיל דכות ב מ א",
+   "de": "Achtmal plene; ebenso alle in Josua, Richter und Psalmen, außer einer Stelle.",
+   "belege": [],
+   "bemerkung": "Dieselbe Note wie zu אבותינו in Jer 3,24; gezählt ist dort die Form ohne „und“. וכיל steht für וכל."
+  },
+  {
+   "stelle": "4:1",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "4:2",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "In dieser Form nur hier; Gen 22,18 und 26,4 sind anders punktiert."
+  },
+  {
+   "stelle": "4:3",
+   "woerter": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "ז בטע בסיפ",
+   "de": "Siebenmal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Jer 4:3",
+    "Jer 16:3",
+    "Jer 16:5",
+    "Jer 22:6",
+    "Jer 29:16",
+    "Jer 31:7",
+    "Jer 49:12"
+   ],
+   "bemerkung": "Gezählt sind die Versanfänge; mit demselben Akzent im Versinnern steht die Wendung auch Jer 24,8."
+  },
+  {
+   "stelle": "4:3",
+   "woerter": [
+    7
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "2Kgs 18:22",
+    "Isa 36:7",
+    "Isa 41:27",
+    "Jer 4:3",
+    "Jer 4:10",
+    "Jer 4:11",
+    "2Chr 11:14",
+    "2Chr 32:12"
+   ],
+   "bemerkung": "Nicht gezählt ist das aramäische Esr 7,14."
+  },
+  {
+   "stelle": "4:3",
+   "woerter": [
+    10
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "1Kgs 11:36",
+    "1Kgs 15:4",
+    "2Kgs 8:19",
+    "Jer 4:3",
+    "Hos 10:12",
+    "Prov 13:23",
+    "Prov 21:4",
+    "2Chr 21:7"
+   ],
+   "bemerkung": "In Spr 21,4 ist das Wort defektiv geschrieben (siehe Masora magna)."
+  },
+  {
+   "stelle": "4:4",
+   "woerter": [
+    3
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Defektiv findet sich diese Form nur hier."
+  },
+  {
+   "stelle": "4:5",
+   "woerter": [
+    3
+   ],
+   "note": "כא",
+   "de": "21-mal.",
+   "belege": [],
+   "bemerkung": "Nicht gezählt ist das aramäische Esr 5,1."
+  },
+  {
+   "stelle": "4:5",
+   "woerter": [
+    6
+   ],
+   "note": "תקעו ק",
+   "de": "Zu lesen (Qere): „תקעו“.",
+   "belege": []
+  },
+  {
+   "stelle": "4:5",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "4:5",
+   "woerter": [
+    12
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Jer 4:5",
+    "Jer 31:7",
+    "Jer 31:10",
+    "Amos 3:9",
+    "1Chr 16:35"
+   ],
+   "bemerkung": "In diesem Vers zweimal (siehe Masora magna)."
+  },
+  {
+   "stelle": "4:5",
+   "woerter": [
+    14
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 7:9",
+    "Jer 4:5",
+    "Ps 132:7"
+   ]
+  },
+  {
+   "stelle": "4:6",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "4:6",
+   "woerter": [
+    4
+   ],
+   "note": "ב חד מל",
+   "de": "Zweimal, davon einmal plene.",
+   "belege": [
+    "Isa 10:31",
+    "Jer 4:6"
+   ],
+   "bemerkung": "Im Bibeltext sind beide Stellen plene geschrieben."
+  },
+  {
+   "stelle": "4:7",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "4:7",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "4:7",
+   "woerter": [
+    8
+   ],
+   "note": "ו חס",
+   "de": "Sechsmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Defektiv finden sich neun Stellen."
+  },
+  {
+   "stelle": "4:7",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "4:9",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal mit Patach.",
+   "belege": [
+    "Jer 4:9",
+    "Job 3:3"
+   ],
+   "bemerkung": "Unter der Zahl steht ein Patach."
+  },
+  {
+   "stelle": "4:10",
+   "woerter": [
+    5,
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Zwei Kringel stehen zwischen den drei Wörtern; ein Leser bezog die Note nur auf השא."
+  },
+  {
+   "stelle": "4:10",
+   "woerter": [
+    10
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "2Kgs 18:22",
+    "Isa 36:7",
+    "Isa 41:27",
+    "Jer 4:3",
+    "Jer 4:10",
+    "Jer 4:11",
+    "2Chr 11:14",
+    "2Chr 32:12"
+   ]
+  },
+  {
+   "stelle": "4:10",
+   "woerter": [
+    17,
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "4:11",
+   "woerter": [
+    14
+   ],
+   "note": "לה מל",
+   "de": "35-mal plene.",
+   "belege": []
+  },
+  {
+   "stelle": "4:12",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ב ואשר יגרתי",
+   "de": "Zweimal; die andere Stelle: „ואשר יגרתי“ (Ijob 3,25).",
+   "belege": [
+    "Jer 4:12",
+    "Job 3:25"
+   ]
+  },
+  {
+   "stelle": "4:13",
+   "woerter": [
+    5
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Judg 5:28",
+    "Jer 4:13"
+   ]
+  },
+  {
+   "stelle": "4:13",
+   "woerter": [
+    6
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 8:11",
+    "2Sam 1:23",
+    "Jer 4:13",
+    "Job 7:6",
+    "Job 9:25"
+   ],
+   "bemerkung": "Das Zahlzeichen ist ungewöhnlich breit geschrieben; die Zahl fünf geht auf."
+  },
+  {
+   "stelle": "4:14",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "4:16",
+   "woerter": [
+    7
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Jer 4:16",
+    "Jer 31:6"
+   ]
+  },
+  {
+   "stelle": "4:16",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Kgs 15:20",
+    "Jer 4:16"
+   ]
+  },
+  {
+   "stelle": "4:17",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 15:23",
+    "Jer 4:17"
+   ],
+   "bemerkung": "In zwei Bedeutungen (siehe Masora magna)."
+  },
+  {
+   "stelle": "4:18",
+   "woerter": [
+    3
+   ],
+   "note": "ד כת ו",
+   "de": "Viermal mit Waw geschrieben.",
+   "belege": [
+    "Jer 4:18",
+    "Jer 7:5",
+    "Jer 22:4",
+    "Ezek 31:11"
+   ],
+   "bemerkung": "Gezählt ist der Infinitiv „tun“."
+  },
+  {
+   "stelle": "4:19",
+   "woerter": [
+    3
+   ],
+   "note": "אוחילה ק",
+   "de": "Zu lesen (Qere): „אוחילה“.",
+   "belege": []
+  },
+  {
+   "stelle": "4:19",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 4:19",
+    "Prov 20:1"
+   ]
+  },
+  {
+   "stelle": "4:19",
+   "woerter": [
+    15
+   ],
+   "note": "שמעת ק",
+   "de": "Zu lesen (Qere): „שמעת“.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "3:24",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "ב פסוק דמיין",
+     [],
+     "Zwei Verse, die einander gleichen."
+    ],
+    [
+     "ויקח אהרן",
+     [
+      "Exod 6:23"
+     ]
+    ],
+    [
+     "[…]ור את ה[…]ה שנין",
+     [],
+     "[ … ] …",
+     "partial"
+    ],
+    [
+     "והבשת אכלה את יגיע",
+     [
+      "Jer 3:24"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Stark verblasst. Gemeint ist wohl die Folge את את ואת את ואת, die auch 1 Kön 15,22 und 2 Chr 16,6 steht; ob das unleserliche Mittelstück diese Stellen nennt, bleibt offen."
+  },
+  {
+   "stelle": "3:24",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "מנעורינו ג וסימ",
+     [],
+     "Dreimal, und die Stichworte:"
+    ],
+    [
+     "ואמרתם אנשי מקנה",
+     [
+      "Gen 46:34"
+     ]
+    ],
+    [
+     "יגיע אבותינו",
+     [
+      "Jer 3:24"
+     ]
+    ],
+    [
+     "נשכבה בבשתנו",
+     [
+      "Jer 3:25"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "4:3",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "ניר ח וסימנהון",
+     [],
+     "Achtmal, und ihre Stichworte:"
+    ],
+    [
+     "כי למען דוד",
+     [
+      "1Kgs 15:4"
+     ]
+    ],
+    [
+     "ולבנו אתן",
+     [
+      "1Kgs 11:36"
+     ]
+    ],
+    [
+     "ולא אבה יי",
+     [
+      "2Kgs 8:19"
+     ]
+    ],
+    [
+     "וחביר",
+     [
+      "2Chr 21:7"
+     ],
+     "Und die Parallelstelle."
+    ],
+    [
+     "נירו לכם",
+     [
+      "Jer 4:3"
+     ]
+    ],
+    [
+     "זרעו לכם",
+     [
+      "Hos 10:12"
+     ]
+    ],
+    [
+     "רב אכל ניר",
+     [
+      "Prov 13:23"
+     ]
+    ],
+    [
+     "רום עינים",
+     [
+      "Prov 21:4"
+     ]
+    ],
+    [
+     "בתרי חס",
+     [],
+     "Das letzte defektiv."
+    ]
+   ]
+  },
+  {
+   "stelle": "4:5",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "ואמרו ו",
+     [],
+     "Sechsmal."
+    ],
+    [
+     "הושע יי את עמך את שארית",
+     [
+      "Jer 31:7"
+     ]
+    ],
+    [
+     "ואמרו הושיענו אלהי ישענו",
+     [
+      "1Chr 16:35"
+     ]
+    ],
+    [
+     "תקעו שופר",
+     [
+      "Jer 4:5"
+     ]
+    ],
+    [
+     "שנים בפסוק",
+     [],
+     "Zweimal im Vers."
+    ],
+    [
+     "מזרה ישראל",
+     [
+      "Jer 31:10"
+     ]
+    ],
+    [
+     "האספו ונבואה",
+     [
+      "Jer 4:5"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Der Anfang der Zeilen ist verblasst. Das letzte Stichwort hat den Wortlaut von Jer 4,5; als sechste Stelle ist wohl Am 3,9 (ואמרו האספו) gemeint."
+  },
+  {
+   "stelle": "4:5",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "נבואה ג ב מל וחד חס וסימנ",
+     [],
+     "Dreimal, zweimal plene und einmal defektiv, und die Stichworte:"
+    ],
+    [
+     "ועתה לכו ונבואה",
+     [
+      "2Kgs 7:9"
+     ]
+    ],
+    [
+     "הגידו ביהודה ובירושלם",
+     [
+      "Jer 4:5"
+     ]
+    ],
+    [
+     "נבואה למשכנותיו",
+     [
+      "Ps 132:7"
+     ]
+    ],
+    [
+     "קדמ חס",
+     [],
+     "Das erste defektiv."
+    ]
+   ]
+  },
+  {
+   "stelle": "4:6",
+   "woerter": [
+    9,
+    10
+   ],
+   "teile": [
+    [
+     "אנכי מביא ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "שאו נס ציונה",
+     [
+      "Jer 4:6"
+     ]
+    ],
+    [
+     "שמעי הארץ",
+     [
+      "Jer 6:19"
+     ]
+    ],
+    [
+     "כאשר הבאתי",
+     [
+      "Jer 32:42"
+     ]
+    ],
+    [
+     "ככה תשקע",
+     [
+      "Jer 51:64"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "4:13",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "מרכבותיו ב מל",
+     [],
+     "Zweimal plene."
+    ],
+    [
+     "מדוע אחרו פעמי מרכבותיו",
+     [
+      "Judg 5:28"
+     ]
+    ],
+    [
+     "וכסופה מרכבתיו",
+     [
+      "Jer 4:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "4:16",
+   "woerter": [
+    12,
+    13
+   ],
+   "teile": [
+    [
+     "על ערי ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "וישמע בן הדד דמלכ",
+     [
+      "1Kgs 15:20"
+     ]
+    ],
+    [
+     "הזכירו לגוים",
+     [
+      "Jer 4:16"
+     ]
+    ]
+   ],
+   "bemerkung": "דמלכ („in den Königen“) unterscheidet die Stelle von 2 Chr 16,4, wo אל ערי steht."
+  },
+  {
+   "stelle": "4:17",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "מרתה ב בתר ליש",
+     [],
+     "Zweimal, in zwei Bedeutungen."
+    ],
+    [
+     "ויבאו מרת",
+     [
+      "Exod 15:23"
+     ]
+    ],
+    [
+     "כי אתי מרתה",
+     [
+      "Jer 4:17"
+     ]
+    ]
+   ],
+   "bemerkung": "Das erste Stichwort ist am Zeilenende verkürzt."
+  }
+ ]
+}

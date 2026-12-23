@@ -1,0 +1,887 @@
+{
+ "mp": [
+  {
+   "stelle": "26:11",
+   "woerter": [
+    12
+   ],
+   "note": "לב",
+   "de": "32-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "26:11",
+   "woerter": [
+    21
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Deut 5:1",
+    "Jer 26:11",
+    "Jer 26:15",
+    "Job 13:17"
+   ]
+  },
+  {
+   "stelle": "26:12",
+   "woerter": [
+    19,
+    20,
+    21
+   ],
+   "note": "יג חס האלה",
+   "de": "13-mal ohne „האלה“.",
+   "belege": [
+    "Gen 24:66",
+    "Exod 4:30",
+    "Lev 8:36",
+    "Deut 1:18",
+    "1Sam 3:18",
+    "Jer 26:2",
+    "Jer 26:12",
+    "Jer 30:2",
+    "Jer 36:2",
+    "Jer 36:13",
+    "Jer 36:16",
+    "Jer 36:20",
+    "Jer 36:28"
+   ],
+   "bemerkung": "Gezählt sind die Stellen, an denen auf die Wortgruppe nicht „האלה“ folgt."
+  },
+  {
+   "stelle": "26:13",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:14",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Josh 9:25",
+    "Jer 26:14"
+   ]
+  },
+  {
+   "stelle": "26:15",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 17:26",
+    "Jer 26:15"
+   ],
+   "bemerkung": "In 2 Kön 17,26 steht die Form plene."
+  },
+  {
+   "stelle": "26:15",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:15",
+   "woerter": [
+    22,
+    23
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich drei Stellen (1 Sam 15,20; Jer 25,17; 26,15)."
+  },
+  {
+   "stelle": "26:15",
+   "woerter": [
+    26
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Deut 5:1",
+    "Jer 26:11",
+    "Jer 26:15",
+    "Job 13:17"
+   ]
+  },
+  {
+   "stelle": "26:16",
+   "woerter": [
+    8
+   ],
+   "note": "ח מל בסיפ",
+   "de": "Achtmal plene in diesem Buch.",
+   "belege": [
+    "Jer 5:31",
+    "Jer 7:25",
+    "Jer 8:1",
+    "Jer 13:13",
+    "Jer 26:16",
+    "Jer 28:8",
+    "Jer 29:1",
+    "Jer 44:4"
+   ]
+  },
+  {
+   "stelle": "26:16",
+   "woerter": [
+    15,
+    16,
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich drei Stellen (Jer 26,16; Mi 4,5; Ps 20,8). Vermutlich zählt die Note nur die Propheten."
+  },
+  {
+   "stelle": "26:18",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "מיכה ק",
+   "de": "Zu lesen (Qere): „מיכה“.",
+   "belege": []
+  },
+  {
+   "stelle": "26:18",
+   "woerter": [
+    23
+   ],
+   "note": "ה מל",
+   "de": "Fünfmal plene.",
+   "belege": [
+    "Jer 26:18",
+    "Esth 2:6",
+    "1Chr 3:5",
+    "2Chr 25:1",
+    "2Chr 32:9"
+   ]
+  },
+  {
+   "stelle": "26:19",
+   "woerter": [
+    8
+   ],
+   "note": "ב חס בסיפ",
+   "de": "Zweimal defektiv in diesem Buch.",
+   "belege": [
+    "Jer 14:22",
+    "Jer 26:19"
+   ]
+  },
+  {
+   "stelle": "26:19",
+   "woerter": [
+    28
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "26:20",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 26:20",
+    "Jer 26:21",
+    "Jer 26:23"
+   ]
+  },
+  {
+   "stelle": "26:20",
+   "woerter": [
+    9
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "2Chr 11:2",
+    "2Chr 17:8",
+    "Jer 26:20",
+    "Jer 29:24",
+    "Jer 36:12"
+   ]
+  },
+  {
+   "stelle": "26:20",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich 19 Stellen."
+  },
+  {
+   "stelle": "26:21",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 26:21",
+    "2Chr 32:3"
+   ]
+  },
+  {
+   "stelle": "26:21",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Chr 29:24",
+    "Jer 26:21",
+    "Jer 36:12"
+   ]
+  },
+  {
+   "stelle": "26:21",
+   "woerter": [
+    15
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Gen 28:17",
+    "Gen 32:8",
+    "Exod 2:14",
+    "1Sam 12:18",
+    "1Sam 18:12",
+    "1Sam 21:13",
+    "1Sam 28:5",
+    "1Sam 28:20",
+    "2Sam 6:9",
+    "Jer 26:21",
+    "1Chr 13:12",
+    "2Chr 20:3"
+   ],
+   "bemerkung": "Gezählt ist die Form „er fürchtete sich“, plene und defektiv zusammen."
+  },
+  {
+   "stelle": "26:22",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 37:36",
+    "Jer 26:22"
+   ]
+  },
+  {
+   "stelle": "26:23",
+   "woerter": [
+    1
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Lev 24:23",
+    "Num 13:32",
+    "Num 15:36",
+    "Josh 6:23",
+    "Josh 10:23",
+    "1Sam 12:8",
+    "2Kgs 10:26",
+    "Jer 26:23",
+    "1Chr 19:16",
+    "2Chr 1:17",
+    "2Chr 23:11",
+    "2Chr 29:16"
+   ]
+  },
+  {
+   "stelle": "26:23",
+   "woerter": [
+    5
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Judg 1:7",
+    "1Sam 5:1",
+    "2Kgs 23:30",
+    "Jer 26:23",
+    "Ezek 19:4",
+    "Ezek 19:9",
+    "2Chr 22:9"
+   ],
+   "bemerkung": "Gezählt ist die Mehrzahlform, plene und defektiv zusammen."
+  },
+  {
+   "stelle": "26:24",
+   "woerter": [
+    3,
+    4,
+    5
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "2Kgs 22:12",
+    "2Kgs 25:22",
+    "Jer 26:24",
+    "Jer 39:14",
+    "Jer 40:5",
+    "Jer 40:9",
+    "Jer 40:11",
+    "Jer 41:2",
+    "Jer 43:6",
+    "2Chr 34:20"
+   ]
+  },
+  {
+   "stelle": "27:1",
+   "woerter": [
+    1
+   ],
+   "note": "ג ראש פסוק",
+   "de": "Dreimal am Versanfang.",
+   "belege": [
+    "Gen 1:1",
+    "Jer 26:1",
+    "Jer 27:1"
+   ]
+  },
+  {
+   "stelle": "27:1",
+   "woerter": [
+    3
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Defektiv ist der Name im Bibeltext nur hier geschrieben."
+  },
+  {
+   "stelle": "27:1",
+   "woerter": [
+    5
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "27:2",
+   "woerter": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 13:1",
+    "Jer 17:19",
+    "Jer 27:2"
+   ],
+   "bemerkung": "Gezählt sind die Versanfänge; mit vorangehendem „כי“ steht die Wortgruppe noch dreimal in Jesaja."
+  },
+  {
+   "stelle": "27:2",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Gen 6:14",
+    "Num 10:2",
+    "Num 21:8",
+    "Josh 5:2",
+    "1Sam 10:7",
+    "Jer 27:2",
+    "Ezek 12:3"
+   ]
+  },
+  {
+   "stelle": "27:2",
+   "woerter": [
+    9
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "1Kgs 8:46",
+    "1Kgs 8:50",
+    "1Chr 14:10",
+    "2Chr 6:36",
+    "Jer 27:2",
+    "Jer 32:14"
+   ]
+  },
+  {
+   "stelle": "27:3",
+   "woerter": [
+    2
+   ],
+   "note": "ג פסוק אל ואל ואל ואל ואל",
+   "de": "Drei Verse mit der Folge „אל … ואל … ואל … ואל … ואל“.",
+   "belege": [
+    "Jer 27:3",
+    "Jer 27:9",
+    "Hag 2:12"
+   ],
+   "bemerkung": "Dieselbe Note steht ausführlich als Masora magna am unteren Rand."
+  },
+  {
+   "stelle": "27:4",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Num 27:19",
+    "Jer 27:4"
+   ],
+   "bemerkung": "In Num 27,19 steht die Form mit He am Ende."
+  },
+  {
+   "stelle": "27:4",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich sieben Stellen."
+  },
+  {
+   "stelle": "27:5",
+   "woerter": [
+    1
+   ],
+   "note": "ס יד",
+   "de": "Seder 14: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Das Zahlzeichen unter dem Samech ist blass; der nächste Seder (29,7) trägt die Zahl 15."
+  },
+  {
+   "stelle": "27:5",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 45:12",
+    "Jer 27:5"
+   ]
+  },
+  {
+   "stelle": "27:5",
+   "woerter": [
+    10,
+    11,
+    12
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Num 11:31",
+    "Jer 27:5",
+    "Ezek 39:14",
+    "Amos 5:8",
+    "Amos 9:6"
+   ]
+  },
+  {
+   "stelle": "27:5",
+   "woerter": [
+    15
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [],
+   "bemerkung": "Die zweite Stelle ist Ps 89,22, dort ohne die Vorsilben (זרועי)."
+  },
+  {
+   "stelle": "27:5",
+   "woerter": [
+    19
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: So punktiert findet sich das Wort im Bibeltext dreimal (Jer 18,4; 27,5; 1 Chr 13,4)."
+  },
+  {
+   "stelle": "27:6",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Ein Kringel ist nicht deutlich zu erkennen. „לעבדו“ allein steht auch Zef 3,9; einmalig ist die Verbindung „לו לעבדו“."
+  },
+  {
+   "stelle": "27:7",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 22:28",
+    "Jer 27:7"
+   ],
+   "bemerkung": "In Dtn 2,33 und 33,9 wird die Mehrzahl „seine Söhne“ gelesen; diese Stellen zählen nicht mit."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "26:18",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "המורשתי ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "חד מל וחד חס",
+     [],
+     "Einmal plene und einmal defektiv."
+    ],
+    [
+     "מיכה המורשתי",
+     [
+      "Jer 26:18"
+     ]
+    ],
+    [
+     "דבר יהוה אשר היה אל מיכה",
+     [
+      "Mic 1:1"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "26:19",
+   "woerter": [
+    6,
+    7
+   ],
+   "teile": [
+    [
+     "וכל יהודה ז",
+     [],
+     "Siebenmal."
+    ],
+    [
+     "ואמרת אלהם שמעו",
+     [
+      "Jer 17:20"
+     ]
+    ],
+    [
+     "ההמת המתהו",
+     [
+      "Jer 26:19"
+     ]
+    ],
+    [
+     "ויקד יהושפט",
+     [
+      "2Chr 20:18"
+     ]
+    ],
+    [
+     "ויעשו הלוים",
+     [
+      "2Chr 23:8"
+     ]
+    ],
+    [
+     "ויצא לפני אסא",
+     [
+      "2Chr 15:2"
+     ]
+    ],
+    [
+     "ויעבירהו עבדיו",
+     [
+      "2Chr 35:24"
+     ]
+    ],
+    [
+     "ולא נעשה פסח כמהו",
+     [
+      "2Chr 35:18"
+     ]
+    ],
+    [
+     "וכל ראש פסוק דכותהון",
+     [
+      "2Chr 20:13",
+      "Neh 13:12"
+     ],
+     "Und alle am Versanfang ebenso."
+    ]
+   ]
+  },
+  {
+   "stelle": "26:19",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "ויחל ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "משה",
+     [
+      "Exod 32:11"
+     ]
+    ],
+    [
+     "איש האלהים",
+     [
+      "1Kgs 13:6"
+     ]
+    ],
+    [
+     "יהואחז",
+     [
+      "2Kgs 13:4"
+     ]
+    ],
+    [
+     "חזקיהו",
+     [
+      "Jer 26:19"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "26:20",
+   "woerter": [
+    1,
+    2
+   ],
+   "teile": [
+    [
+     "וגם איש ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ואיש לא יעלה",
+     [
+      "Exod 34:3"
+     ]
+    ],
+    [
+     "היה מתנבא",
+     [
+      "Jer 26:20"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "26:21",
+   "woerter": [
+    5
+   ],
+   "bemerkung": "Das vorletzte Wort ist undeutlich geschrieben. Im Bibeltext von 2 Chr 32,3 steht „עם שריו“ statt „וכל שריו“.",
+   "teile": [
+    [
+     "גבוריו ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "וכל גבוריו",
+     [
+      "Jer 26:21"
+     ]
+    ],
+    [
+     "וכל שריו וגבריו",
+     [
+      "2Chr 32:3"
+     ]
+    ],
+    [
+     "בתריי חס",
+     [],
+     "Die letzte Stelle defektiv."
+    ]
+   ]
+  },
+  {
+   "stelle": "26:23",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "ויוציאו יב",
+     [],
+     "Zwölfmal."
+    ],
+    [
+     "ושימנהון",
+     [],
+     "Und dies sind ihre Merkworte."
+    ],
+    [
+     "המקלל",
+     [
+      "Lev 24:23"
+     ]
+    ],
+    [
+     "דבת",
+     [
+      "Num 13:32"
+     ]
+    ],
+    [
+     "כל העדה",
+     [
+      "Num 15:36"
+     ]
+    ],
+    [
+     "ויבאו",
+     [
+      "Josh 6:23"
+     ]
+    ],
+    [
+     "ויעשו כן",
+     [
+      "Josh 10:23"
+     ]
+    ],
+    [
+     "כאשר בא",
+     [
+      "1Sam 12:8"
+     ]
+    ],
+    [
+     "מצבות",
+     [
+      "2Kgs 10:26"
+     ]
+    ],
+    [
+     "אוריה",
+     [
+      "Jer 26:23"
+     ]
+    ],
+    [
+     "נגפו",
+     [
+      "1Chr 19:16"
+     ]
+    ],
+    [
+     "הטמאה",
+     [
+      "2Chr 29:16"
+     ]
+    ],
+    [
+     "ויעלו",
+     [
+      "2Chr 1:17"
+     ]
+    ],
+    [
+     "בן המלך",
+     [
+      "2Chr 23:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "27:3",
+   "woerter": [
+    2
+   ],
+   "bemerkung": "Das zweite Stichwort weicht vom Bibeltext ab (Jer 27,9: „ואתם אל תשמעו“).",
+   "teile": [
+    [
+     "ג פסוק אל ואל ואל ואל ואל",
+     [],
+     "Drei Verse mit der Folge „אל … ואל … ואל … ואל … ואל“."
+    ],
+    [
+     "ושלחתם אל מלך",
+     [
+      "Jer 27:3"
+     ]
+    ],
+    [
+     "ואתם לא תשמיע",
+     [
+      "Jer 27:9"
+     ]
+    ],
+    [
+     "הן ישא איש בשר קדש",
+     [
+      "Hag 2:12"
+     ]
+    ]
+   ]
+  }
+ ]
+}

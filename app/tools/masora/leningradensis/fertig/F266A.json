@@ -1,0 +1,945 @@
+{
+ "mp": [
+  {
+   "stelle": "35:17",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: הנני מביא steht 17-mal, davon siebenmal in Jeremia."
+  },
+  {
+   "stelle": "35:17",
+   "woerter": [
+    21,
+    22
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: דברתי עליהם steht nur hier. Mit verwandten Formen (דברתי על, עליו, עליה) sind es in Jeremia vier Stellen: 18,8; 19,15; 25,13; 35,17."
+  },
+  {
+   "stelle": "35:18",
+   "woerter": [
+    1
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Num 4:34",
+    "Num 4:38",
+    "Num 4:46",
+    "2Sam 9:2",
+    "1Kgs 10:12",
+    "Isa 22:21",
+    "Isa 58:1",
+    "Jer 21:11",
+    "Jer 35:18",
+    "2Chr 9:11"
+   ]
+  },
+  {
+   "stelle": "35:18",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:19",
+   "woerter": [
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Schreibung ohne ה (יונדב) in Jeremia: 35,6; 35,10; 35,19. Sie kommt auch in 2 Sam 13 vor."
+  },
+  {
+   "stelle": "36:2",
+   "woerter": [
+    1
+   ],
+   "note": "יב ראש פסוק",
+   "de": "Zwölfmal am Versanfang.",
+   "belege": [
+    "Gen 33:11",
+    "Lev 8:2",
+    "Num 3:45",
+    "Num 7:5",
+    "Num 8:6",
+    "Num 20:8",
+    "Num 20:25",
+    "Jer 13:4",
+    "Jer 36:2",
+    "Jer 43:9",
+    "Prov 27:13",
+    "Job 22:22"
+   ]
+  },
+  {
+   "stelle": "36:2",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Gen 24:66",
+    "Exod 4:30",
+    "Exod 24:3",
+    "Lev 8:36",
+    "Deut 1:18",
+    "Jer 26:2",
+    "Jer 26:12",
+    "Jer 30:2",
+    "Jer 36:2",
+    "Jer 36:13"
+   ],
+   "bemerkung": "Das Zahlzeichen ist verwischt. Zehn Stellen gibt es für כל הדברים אשר."
+  },
+  {
+   "stelle": "36:3",
+   "woerter": [
+    20
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 31:34",
+    "Jer 36:3"
+   ]
+  },
+  {
+   "stelle": "36:4",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:5",
+   "woerter": [
+    1
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "2Kgs 16:15",
+    "Jer 36:5",
+    "Jer 36:26",
+    "Jer 37:21",
+    "Jer 38:10"
+   ],
+   "bemerkung": "Unter dem Zahlbuchstaben steht Segol: Gezählt ist ויצוה mit Segol."
+  },
+  {
+   "stelle": "36:5",
+   "woerter": [
+    7
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Deut 32:36",
+    "1Kgs 14:10",
+    "2Kgs 14:26",
+    "Jer 33:1",
+    "Jer 36:5",
+    "Jer 39:15",
+    "Neh 6:10",
+    "1Chr 12:1"
+   ]
+  },
+  {
+   "stelle": "36:6",
+   "woerter": [
+    18
+   ],
+   "note": "לז",
+   "de": "37-mal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist באזני mit Tsere („in die Ohren von“)."
+  },
+  {
+   "stelle": "36:7",
+   "woerter": [
+    6
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Exod 14:2",
+    "Exod 14:26",
+    "Jer 26:3",
+    "Jer 36:7",
+    "Jonah 3:8",
+    "Ps 22:28",
+    "2Chr 7:14",
+    "Ps 59:15"
+   ]
+  },
+  {
+   "stelle": "36:7",
+   "woerter": [
+    12
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 9:19",
+    "Deut 29:23",
+    "Jer 36:7"
+   ]
+  },
+  {
+   "stelle": "36:8",
+   "woerter": [
+    7
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Gen 7:5",
+    "Exod 4:28",
+    "Exod 19:7",
+    "Num 20:9",
+    "1Sam 17:20",
+    "2Sam 5:25",
+    "1Kgs 15:5",
+    "Jer 36:8",
+    "1Chr 14:16",
+    "1Chr 24:19"
+   ]
+  },
+  {
+   "stelle": "36:8",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:9",
+   "woerter": [
+    3
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Lev 19:25",
+    "1Kgs 14:25",
+    "Jer 36:9",
+    "Ezek 1:2",
+    "2Chr 12:2"
+   ]
+  },
+  {
+   "stelle": "36:9",
+   "woerter": [
+    10
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [
+    "Jer 36:9",
+    "Zech 7:1",
+    "1Chr 24:11"
+   ]
+  },
+  {
+   "stelle": "36:10",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 1:1",
+    "Jer 26:20",
+    "Jer 36:10",
+    "Jer 51:64"
+   ]
+  },
+  {
+   "stelle": "36:10",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:10",
+   "woerter": [
+    21,
+    22,
+    23
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: באזני כל העם steht nur hier, mit „und“ davor noch in Jer 28,7."
+  },
+  {
+   "stelle": "36:11",
+   "woerter": [
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: מכיהו steht in dieser Schreibung nur in Jer 36,11 und 36,13. Vermutlich sind die beiden Zahlen der Zeile vertauscht: מכיהו zweimal, גמריהו (mit וגמריהו) viermal."
+  },
+  {
+   "stelle": "36:11",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 36:10",
+    "Jer 36:11"
+   ],
+   "bemerkung": "Mit „und“ davor (וגמריהו) steht der Name noch in Jer 36,12 und 36,25."
+  },
+  {
+   "stelle": "36:12",
+   "woerter": [
+    11
+   ],
+   "note": "ו מל",
+   "de": "Sechsmal plene.",
+   "belege": [
+    "Judg 6:10",
+    "Isa 10:13",
+    "Jer 36:12",
+    "Ezek 3:15",
+    "Ezek 8:1",
+    "2Chr 18:9"
+   ],
+   "unsicher": true,
+   "bemerkung": "Der Zahlbuchstabe ist kurz und unten eingebogen; möglich ist auch י (zehn). Gezählt werden sechs Stellen."
+  },
+  {
+   "stelle": "36:12",
+   "woerter": [
+    23
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 32:4",
+    "Jer 36:12"
+   ]
+  },
+  {
+   "stelle": "36:12",
+   "woerter": [
+    26,
+    27
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 26:21",
+    "Jer 36:12",
+    "1Chr 29:24"
+   ]
+  },
+  {
+   "stelle": "36:13",
+   "woerter": [
+    3
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Jer 36:11",
+    "Jer 36:13"
+   ]
+  },
+  {
+   "stelle": "36:13",
+   "woerter": [
+    8
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 36:13",
+    "Ps 22:25",
+    "Ps 34:7",
+    "Ps 34:18"
+   ]
+  },
+  {
+   "stelle": "36:13",
+   "woerter": [
+    12
+   ],
+   "note": "לז",
+   "de": "37-mal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist באזני mit Tsere („in die Ohren von“)."
+  },
+  {
+   "stelle": "36:14",
+   "woerter": [
+    9
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Jer 36:14",
+    "Jer 40:8",
+    "Jer 41:9",
+    "1Chr 25:12",
+    "2Chr 17:8"
+   ],
+   "bemerkung": "In 2 Chr 17,8 mit „und“ davor."
+  },
+  {
+   "stelle": "36:14",
+   "woerter": [
+    11
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Jer 36:14",
+    "Jer 36:26",
+    "Jer 38:1",
+    "Ezra 10:41"
+   ],
+   "bemerkung": "In Esra 10,41 mit „und“ davor."
+  },
+  {
+   "stelle": "36:14",
+   "woerter": [
+    23
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 12:19",
+    "Gen 24:51",
+    "2Kgs 4:24",
+    "2Kgs 4:29",
+    "Jer 36:14"
+   ]
+  },
+  {
+   "stelle": "36:14",
+   "woerter": [
+    27
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 36:14",
+    "Jer 36:32",
+    "Jer 43:6"
+   ]
+  },
+  {
+   "stelle": "36:15",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:15",
+   "woerter": [
+    6
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "2Sam 7:22",
+    "2Sam 18:12",
+    "Jer 36:15",
+    "Ps 44:2",
+    "Job 28:22",
+    "1Chr 17:20"
+   ]
+  },
+  {
+   "stelle": "36:15",
+   "woerter": [
+    9
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Gen 20:8",
+    "Gen 35:4",
+    "Exod 32:3",
+    "Deut 31:11",
+    "Deut 31:28",
+    "2Kgs 23:2",
+    "Jer 36:15",
+    "2Chr 34:30"
+   ]
+  },
+  {
+   "stelle": "36:16",
+   "woerter": [
+    13
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: הגיד mit Tsere und י findet sich nur hier."
+  },
+  {
+   "stelle": "36:17",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 36:17",
+    "Jer 43:6"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "35:17",
+   "woerter": [
+    11,
+    12
+   ],
+   "teile": [
+    [
+     "אל יהודה ו",
+     [],
+     "Sechsmal."
+    ],
+    [
+     "וישב אליהו",
+     [
+      "Gen 38:22"
+     ]
+    ],
+    [
+     "ואלה הדברים",
+     [
+      "Jer 30:4"
+     ]
+    ],
+    [
+     "הנני מביא",
+     [
+      "Jer 35:17"
+     ]
+    ],
+    [
+     "לתקופת",
+     [
+      "2Chr 24:23"
+     ]
+    ],
+    [
+     "תשלחני",
+     [
+      "Neh 2:5"
+     ]
+    ],
+    [
+     "אגרות",
+     [
+      "Neh 2:7"
+     ]
+    ]
+   ],
+   "bemerkung": "Im ersten Stichwort steht אליהו für אל יהודה. In Jer 30,4 mit „und“ davor."
+  },
+  {
+   "stelle": "35:19",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "לכן יד בטע בסיפ",
+     [],
+     "14-mal mit diesem Akzent in diesem Buch."
+    ],
+    [
+     "אריב",
+     [
+      "Jer 2:9"
+     ]
+    ],
+    [
+     "דברכם",
+     [
+      "Jer 5:14"
+     ]
+    ],
+    [
+     "מכשלים",
+     [
+      "Jer 6:21"
+     ]
+    ],
+    [
+     "צרפם",
+     [
+      "Jer 9:6"
+     ]
+    ],
+    [
+     "מאכילם",
+     [
+      "Jer 9:14"
+     ]
+    ],
+    [
+     "יאכלו",
+     [
+      "Jer 11:11"
+     ]
+    ],
+    [
+     "ענתות",
+     [
+      "Jer 11:21"
+     ]
+    ],
+    [
+     "הבחורים",
+     [
+      "Jer 11:22"
+     ]
+    ],
+    [
+     "שערורית",
+     [
+      "Jer 18:13"
+     ]
+    ],
+    [
+     "משלחך",
+     [
+      "Jer 28:16"
+     ]
+    ],
+    [
+     "רכב",
+     [
+      "Jer 35:19"
+     ]
+    ],
+    [
+     "יהודה",
+     [
+      "Jer 44:11"
+     ]
+    ],
+    [
+     "אשור",
+     [
+      "Jer 50:18"
+     ]
+    ],
+    [
+     "איים",
+     [
+      "Jer 50:39"
+     ]
+    ],
+    [
+     "מקורה",
+     [
+      "Jer 51:36"
+     ]
+    ]
+   ],
+   "bemerkung": "Gezählt ist לכן mit Revia am Versanfang. Angekündigt sind 14, genannt aber 15 Stichworte. יאכלו steht nach Reihenfolge und Akzent für יוכלו in Jer 11,11."
+  },
+  {
+   "stelle": "36:6",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "ובאת ז בטע",
+     [],
+     "Siebenmal mit diesem Akzent."
+    ],
+    [
+     "והקימתי",
+     [
+      "Gen 6:18"
+     ]
+    ],
+    [
+     "ושמעו",
+     [
+      "Exod 3:18"
+     ]
+    ],
+    [
+     "הכהנים",
+     [
+      "Deut 17:9"
+     ]
+    ],
+    [
+     "הכהן",
+     [
+      "Deut 26:3"
+     ]
+    ],
+    [
+     "וקראת",
+     [
+      "Jer 36:6"
+     ]
+    ],
+    [
+     "ושלשת",
+     [
+      "1Sam 20:19"
+     ]
+    ],
+    [
+     "הגולה",
+     [
+      "Zech 6:10"
+     ]
+    ]
+   ],
+   "bemerkung": "Gemeint ist die Betonung auf der letzten Silbe."
+  },
+  {
+   "stelle": "36:7",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "וישובו ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "ויחנו",
+     [
+      "Exod 14:2"
+     ]
+    ],
+    [
+     "המים",
+     [
+      "Exod 14:26"
+     ]
+    ],
+    [
+     "אולי",
+     [
+      "Jer 26:3"
+     ]
+    ],
+    [
+     "אולי",
+     [
+      "Jer 36:7"
+     ]
+    ],
+    [
+     "ויתכסו",
+     [
+      "Jonah 3:8"
+     ]
+    ],
+    [
+     "ויכנעו",
+     [
+      "2Chr 7:14"
+     ]
+    ],
+    [
+     "יזכרו",
+     [
+      "Ps 22:28"
+     ]
+    ],
+    [
+     "לערב",
+     [
+      "Ps 59:15"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:7",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "האף ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "כי יגרתי",
+     [
+      "Deut 9:19"
+     ]
+    ],
+    [
+     "מה חרי",
+     [
+      "Deut 29:23"
+     ]
+    ],
+    [
+     "כי גדול",
+     [
+      "Jer 36:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:8",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "צוהו י",
+     [],
+     "Zehnmal."
+    ],
+    [
+     "נח",
+     [
+      "Gen 7:5"
+     ]
+    ],
+    [
+     "ויגד",
+     [
+      "Exod 4:28"
+     ]
+    ],
+    [
+     "לזקני",
+     [
+      "Exod 19:7"
+     ]
+    ],
+    [
+     "המטה",
+     [
+      "Num 20:9"
+     ]
+    ],
+    [
+     "דוד",
+     [
+      "1Sam 17:20"
+     ]
+    ],
+    [
+     "ויעש",
+     [
+      "2Sam 5:25"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "1Chr 14:16"
+     ],
+     "Und die Parallelstelle."
+    ],
+    [
+     "עשה",
+     [
+      "1Kgs 15:5"
+     ]
+    ],
+    [
+     "ברוך",
+     [
+      "Jer 36:8"
+     ]
+    ],
+    [
+     "פקדתם",
+     [
+      "1Chr 24:19"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:9",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "התשעי ג חס",
+     [],
+     "Dreimal defektiv."
+    ],
+    [
+     "דקראו צום",
+     [
+      "Jer 36:9"
+     ]
+    ],
+    [
+     "התשעי דכסליו",
+     [
+      "Zech 7:1"
+     ]
+    ],
+    [
+     "לישוע התשעי דדברי הימים",
+     [
+      "1Chr 24:11"
+     ]
+    ]
+   ]
+  }
+ ]
+}

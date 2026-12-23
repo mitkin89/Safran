@@ -1,0 +1,850 @@
+{
+ "mp": [
+  {
+   "stelle": "15:11",
+   "woerter": [
+    5
+   ],
+   "note": "שריתיך ק",
+   "de": "Zu lesen (Qere): „שריתיך“.",
+   "belege": []
+  },
+  {
+   "stelle": "15:11",
+   "woerter": [
+    17
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "1Kgs 8:46",
+    "Jer 15:11",
+    "Ezek 36:2",
+    "Ps 9:7",
+    "2Chr 26:13"
+   ]
+  },
+  {
+   "stelle": "15:13",
+   "woerter": [
+    7
+   ],
+   "note": "ה פסוק ובכל ובכל",
+   "de": "Fünf Verse mit „und in allem … und in allem“.",
+   "belege": [
+    "Gen 1:26",
+    "Isa 7:19",
+    "Jer 15:13",
+    "Esth 8:17",
+    "Neh 9:10"
+   ],
+   "bemerkung": "Gezählt sind Verse, in denen ובכל genau zweimal steht."
+  },
+  {
+   "stelle": "15:13",
+   "woerter": [
+    8
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Isa 43:24",
+    "Isa 44:22",
+    "Jer 15:13"
+   ]
+  },
+  {
+   "stelle": "15:14",
+   "woerter": [
+    12
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Lev 6:2",
+    "Lev 6:5",
+    "Lev 6:6",
+    "Jer 15:14",
+    "Jer 17:4"
+   ]
+  },
+  {
+   "stelle": "15:15",
+   "woerter": [
+    1
+   ],
+   "note": "ז ראש פסוק בסיפ",
+   "de": "Siebenmal am Versanfang in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: אתה steht in Jeremia nur in 15,15 und 46,28 am Versanfang. Vermutlich gehört die Note zu 16,1 auf gleicher Höhe: „Und das Wort des Ewigen erging an mich“ (mit לאמר) eröffnet in Jeremia sieben Verse."
+  },
+  {
+   "stelle": "15:16",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "15:16",
+   "woerter": [
+    5
+   ],
+   "note": "דברך ק",
+   "de": "Zu lesen (Qere): „דברך“.",
+   "belege": []
+  },
+  {
+   "stelle": "15:17",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "15:17",
+   "woerter": [
+    8
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Lev 13:46",
+    "Deut 32:12",
+    "Deut 33:28",
+    "Isa 27:10",
+    "Jer 15:17",
+    "Jer 49:31",
+    "Lam 1:1",
+    "Lam 3:28"
+   ]
+  },
+  {
+   "stelle": "15:17",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "15:18",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "15:18",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "15:19",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "15:19",
+   "woerter": [
+    16
+   ],
+   "note": "ז חס",
+   "de": "Siebenmal defektiv.",
+   "belege": [
+    "Judg 2:19",
+    "2Sam 23:10",
+    "Jer 15:19",
+    "Jer 24:7",
+    "Hos 3:5",
+    "Hos 14:8",
+    "Ps 6:11"
+   ]
+  },
+  {
+   "stelle": "15:20",
+   "woerter": [
+    4
+   ],
+   "note": "ג בסיפ",
+   "de": "Dreimal in diesem Buch.",
+   "belege": [],
+   "bemerkung": "Gezählt ist das Wort חומת mit und ohne Vorsilbe: Jer 15,20; 49,27; 51,44."
+  },
+  {
+   "stelle": "15:20",
+   "woerter": [
+    10
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "Josh 7:12",
+    "2Sam 17:17",
+    "Isa 56:10",
+    "Jer 1:19",
+    "Jer 6:10",
+    "Jer 11:11",
+    "Jer 15:20",
+    "Hos 8:5",
+    "Ps 18:39",
+    "Song 8:7",
+    "Lam 4:14"
+   ],
+   "bemerkung": "Mitgezählt sind die defektiv geschriebenen Stellen Jos 7,12 und Ps 18,39."
+  },
+  {
+   "stelle": "15:21",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 15:21",
+    "Mic 6:4"
+   ]
+  },
+  {
+   "stelle": "15:21",
+   "woerter": [
+    6
+   ],
+   "note": "ל חס",
+   "de": "Einmalig defektiv.",
+   "belege": []
+  },
+  {
+   "stelle": "16:2",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ג וכל חזקא דכות במ א",
+   "de": "Dreimal, und ganz Ezechiel ebenso, außer einer Stelle.",
+   "belege": [
+    "Deut 28:41",
+    "Jer 16:2",
+    "Ps 78:8"
+   ],
+   "bemerkung": "In Ezechiel steht die Verbindung in 13,21; 34,28; 34,29 und 41,6. Welche Stelle ausgenommen ist, sagt die Note nicht."
+  },
+  {
+   "stelle": "16:3",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 22:6",
+    "Jer 16:3"
+   ]
+  },
+  {
+   "stelle": "16:3",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Josh 5:5",
+    "2Sam 5:14",
+    "Jer 16:3"
+   ],
+   "bemerkung": "Die beiden anderen Stellen sind defektiv geschrieben; 1 Chr 14,4 hat eine andere Form."
+  },
+  {
+   "stelle": "16:3",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 16:3",
+    "Lam 2:12"
+   ]
+  },
+  {
+   "stelle": "16:3",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "16:3",
+   "woerter": [
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "16:4",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 16:4",
+    "Ezek 28:8"
+   ]
+  },
+  {
+   "stelle": "16:5",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "note": "ז בטע",
+   "de": "Siebenmal mit diesem Akzent.",
+   "belege": [
+    "Jer 4:3",
+    "Jer 16:3",
+    "Jer 16:5",
+    "Jer 22:6",
+    "Jer 29:16",
+    "Jer 31:7",
+    "Jer 49:12"
+   ]
+  },
+  {
+   "stelle": "16:5",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "16:5",
+   "woerter": [
+    11
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "bemerkung": "Gezählt ist ספוד mit und ohne Vorsilbe: Jer 16,5; Sach 7,5; Koh 3,4."
+  },
+  {
+   "stelle": "16:5",
+   "woerter": [
+    13
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: תנד in dieser Form steht hebräisch nur hier."
+  },
+  {
+   "stelle": "16:6",
+   "woerter": [
+    6
+   ],
+   "note": "ט פסוקין לא ולא ולא ולא",
+   "de": "Neun Verse mit „nicht … und nicht … und nicht … und nicht“.",
+   "belege": [
+    "Deut 4:28",
+    "Deut 5:17",
+    "Josh 23:7",
+    "2Kgs 17:35",
+    "2Kgs 19:32",
+    "Isa 5:27",
+    "Isa 37:33",
+    "Jer 16:6",
+    "Ezek 7:11"
+   ]
+  },
+  {
+   "stelle": "16:6",
+   "woerter": [
+    12
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "16:7",
+   "woerter": [
+    2
+   ],
+   "note": "ל כת ס",
+   "de": "Einmalig mit Samech geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "16:7",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Sam 14:2",
+    "Jer 16:7"
+   ]
+  },
+  {
+   "stelle": "16:7",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 29:2",
+    "Jer 16:7",
+    "Ps 104:11"
+   ]
+  },
+  {
+   "stelle": "16:7",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 16:7",
+    "1Chr 19:2"
+   ]
+  },
+  {
+   "stelle": "16:9",
+   "woerter": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "ה בטע בסיפ",
+   "de": "Fünfmal mit diesem Akzent in diesem Buch.",
+   "belege": [
+    "Jer 16:9",
+    "Jer 29:8",
+    "Jer 33:4",
+    "Jer 42:18",
+    "Jer 51:33"
+   ]
+  },
+  {
+   "stelle": "16:10",
+   "woerter": [
+    7,
+    8,
+    9
+   ],
+   "note": "כח",
+   "de": "28-mal.",
+   "belege": [],
+   "bemerkung": "Der zweite Buchstabe ist nicht ganz deutlich; ein Leser las כה (25). Die Verbindung steht 28-mal, mit את davor 25-mal."
+  },
+  {
+   "stelle": "16:10",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ג מיחד",
+   "de": "Dreimal [ … ].",
+   "belege": [],
+   "status": "partial",
+   "unsicher": true,
+   "bemerkung": "Das zweite Wort der Note ist undeutlich und seine Bedeutung offen. על מה steht 18-mal, davon sechsmal mit Segol."
+  },
+  {
+   "stelle": "16:11",
+   "woerter": [
+    7
+   ],
+   "note": "יג מל בסיפ",
+   "de": "13-mal plene in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: In Jeremia steht das Wort zwölfmal plene."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "15:11",
+   "woerter": [
+    17
+   ],
+   "teile": [
+    [
+     "האויב ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "רחוקה",
+     [
+      "1Kgs 8:46"
+     ]
+    ],
+    [
+     "יען אמר האויב",
+     [
+      "Ezek 36:2"
+     ]
+    ],
+    [
+     "חרבות לנצח",
+     [
+      "Ps 9:7"
+     ]
+    ],
+    [
+     "לעזר למלך",
+     [
+      "2Chr 26:13"
+     ]
+    ],
+    [
+     "הפגעתי בך",
+     [
+      "Jer 15:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "15:13",
+   "woerter": [
+    7
+   ],
+   "bemerkung": "Das Wort נעשה ist versehentlich doppelt geschrieben.",
+   "teile": [
+    [
+     "ה פסוק ובכל ובכל",
+     [],
+     "Fünf Verse mit „und in allem … und in allem“."
+    ],
+    [
+     "נעשה נעשה אדם בצלמנו",
+     [
+      "Gen 1:26"
+     ]
+    ],
+    [
+     "חילך ואוצרותיך",
+     [
+      "Jer 15:13"
+     ]
+    ],
+    [
+     "ובאו ונחו כלם בנחלי",
+     [
+      "Isa 7:19"
+     ]
+    ],
+    [
+     "ובכל מדינה ומדינה",
+     [
+      "Esth 8:17"
+     ]
+    ],
+    [
+     "ותתן אותת ומופתים",
+     [
+      "Neh 9:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "15:17",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "בדד ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "כל ימי אשר",
+     [
+      "Lev 13:46"
+     ]
+    ],
+    [
+     "ינחנו ואין",
+     [
+      "Deut 32:12"
+     ]
+    ],
+    [
+     "וישכן ישראל",
+     [
+      "Deut 33:28"
+     ]
+    ],
+    [
+     "כי עיר",
+     [
+      "Isa 27:10"
+     ]
+    ],
+    [
+     "קומו",
+     [
+      "Jer 49:31"
+     ]
+    ],
+    [
+     "ישבתי",
+     [
+      "Jer 15:17"
+     ]
+    ],
+    [
+     "איכה ישבה",
+     [
+      "Lam 1:1"
+     ]
+    ],
+    [
+     "ישב",
+     [
+      "Lam 3:28"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "15:20",
+   "woerter": [
+    10
+   ],
+   "bemerkung": "Elf Stellen, aber nur zehn Stichworte: Klgl 4,14 fehlt.",
+   "teile": [
+    [
+     "יוכלו יא",
+     [],
+     "Elfmal."
+    ],
+    [
+     "לקום",
+     [
+      "Josh 7:12"
+     ]
+    ],
+    [
+     "אמחצם",
+     [
+      "Ps 18:39"
+     ]
+    ],
+    [
+     "ויהונתן",
+     [
+      "2Sam 17:17"
+     ]
+    ],
+    [
+     "צפו",
+     [
+      "Isa 56:10"
+     ]
+    ],
+    [
+     "ונלחמו ונלחמו",
+     [
+      "Jer 1:19",
+      "Jer 15:20"
+     ]
+    ],
+    [
+     "אדברה",
+     [
+      "Jer 6:10"
+     ]
+    ],
+    [
+     "מביא",
+     [
+      "Jer 11:11"
+     ]
+    ],
+    [
+     "זנח",
+     [
+      "Hos 8:5"
+     ]
+    ],
+    [
+     "מים",
+     [
+      "Song 8:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "16:4",
+   "woerter": [
+    13,
+    14
+   ],
+   "teile": [
+    [
+     "ובחרב וברעב ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ממותי תחלואים",
+     [
+      "Jer 16:4"
+     ]
+    ],
+    [
+     "ומן אז חדלנו",
+     [
+      "Jer 44:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "16:5",
+   "woerter": [
+    1,
+    2
+   ],
+   "teile": [
+    [
+     "כי כה ז בטע בסיפ וסימנהון",
+     [],
+     "Siebenmal mit diesem Akzent in diesem Buch, und ihre Merkworte:"
+    ],
+    [
+     "נירו",
+     [
+      "Jer 4:3"
+     ]
+    ],
+    [
+     "הבנים",
+     [
+      "Jer 16:3"
+     ]
+    ],
+    [
+     "מרזח",
+     [
+      "Jer 16:5"
+     ]
+    ],
+    [
+     "גלעד",
+     [
+      "Jer 22:6"
+     ]
+    ],
+    [
+     "המלך",
+     [
+      "Jer 29:16"
+     ]
+    ],
+    [
+     "רנו",
+     [
+      "Jer 31:7"
+     ]
+    ],
+    [
+     "משפטם",
+     [
+      "Jer 49:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "16:7",
+   "woerter": [
+    7,
+    8
+   ],
+   "teile": [
+    [
+     "על מת ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "מתאבלת על מת",
+     [
+      "2Sam 14:2"
+     ]
+    ],
+    [
+     "ולא יפרסו להם",
+     [
+      "Jer 16:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "16:7",
+   "woerter": [
+    14,
+    15
+   ],
+   "teile": [
+    [
+     "על אביו ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "תנחומים",
+     [
+      "Jer 16:7"
+     ]
+    ],
+    [
+     "לנחמו דדברי הימים",
+     [
+      "1Chr 19:2"
+     ]
+    ]
+   ]
+  }
+ ]
+}

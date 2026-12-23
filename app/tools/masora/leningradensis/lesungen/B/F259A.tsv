@@ -1,0 +1,32 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	25:7	8	הכעיסני	הכעיסני ק	Qere: הכעיסני		sicher	Ketiv הכעסוני; in der Note sieht das י nach ע wie ו aus
+mp	1	25:7	11	לרע	ג		Jer 7,6; Jer 25,7; Koh 8,9	sicher	gezählt לְרַע (לרע לכם nur 2-mal)
+mp	1	25:8	1	לכן	ב בטע בסיפ	zweimal mit diesem Akzent im Buch	Jer 25,8; Jer 32,28	sicher	Zaqef gadol
+mp	1	25:8	6	יען	ג בטע	dreimal mit diesem Akzent	Dtn 1,36; Jer 25,8; Ez 31,10	sicher	Zaqef gadol; vgl. Masora magna
+mp	1	25:9	15	והבאתים	ד			unsicher	Lesung klar; וַהֲבִאֹתִים so noch Ez 23,22; andere Schreibungen Jes 56,7 und Neh 1,9 (והביאותים), Ez 34,13 (והביאתים)
+mp	1	25:9	26	והחרמתים	ל			sicher	
+mp	1	25:10	12	רחים	ב			unsicher	Lesung klar; רֵחַיִם steht 3-mal (Dtn 24,6; Jes 47,2; Jer 25,10), dazu ברחים Num 11,8
+mp	1	25:12	2	כמלאות	ג			unsicher	Lesung klar; כמלאות mit א+ו nur hier, vgl. כמלאת 2 Kön 4,6 und Ez 5,2 (zusammen 3)
+mp	2	25:13	2	והבאתי	והבאתי ק	Qere: והבאתי		sicher	Ketiv והבאיתי; die beiden ersten Buchstaben der Note eng
+mp	2	25:13	20,21,22	על כל הגוים	י			unsicher	י oder ו; Kringel zwischen על/כל und hinter כל; על כל הגוים 8-mal im Tanach
+mp	2	25:14	9	גדולים	ו מל	sechsmal plene	Ri 5,16; 1 Chr 17,8; Jer 25,14; Koh 10,4; Neh 11,14; Neh 12,43	sicher	mit und ohne Artikel; vgl. Masora magna
+mp	2	25:14	13	וכמעשה	ב		Lev 18,3; Jer 25,14	sicher	vgl. Masora magna
+mp	2	25:15	1,2,3,4,5,6	כי כה אמר יהוה אלהי ישראל	ה		Jos 7,13; 1 Kön 11,31; 1 Kön 17,14; Jer 25,15; Jer 33,4	sicher	ה wie ח geschrieben; Kringel über אמר, vor אלהי und zwischen אלהי/ישראל
+mp	2	25:15	15	והשקיתה	ל מל	einmalig, und plene		sicher	
+mp	2	25:15	23	אותך	יז מל בלע זכר	17-mal plene im Maskulinum		unsicher	zweiter Buchstabe eher ז als ו; אוֹתְךָ plene (mask.) steht 16-mal
+mp	2	25:18	1	את	ד רא פסו בס	viermal am Versanfang im Buch	Jer 25,18; Jer 25,19; Jer 25,21; Jer 43,6	sicher	genau 4 Verse in Jer beginnen mit dem Wort את; Kringel zwischen את und ירושלם
+mp	2	25:18	11	אתם	יו חס בסיפ	16-mal defektiv im Buch		unsicher	zweiter Buchstabe ו oder ז; אֹתָם defektiv 17-mal in Jer
+mp	2	25:19	5,6	ואת עבדיו	ד		2 Sam 11,1; 2 Sam 24,20; Jer 21,7; Jer 25,19	sicher	
+mp	3	25:22	11	האי	ב		Jes 20,6; Jer 25,22	sicher	
+mp	3	25:23	4	תימא	ה		Gen 25,15; 1 Chr 1,30; Jes 21,14; Jer 25,23; Hiob 6,19	sicher	zählt auch תמא; ה wie ח geschrieben
+mp	3	25:24	1,2,3	ואת כל מלכי	ה		Jer 25,20; Jer 25,22; Jer 25,24; Jer 25,25; Jer 25,26	unsicher	ה oder ח; Kringel links hinter מלכי am Zeilenende. ואת כל מלכי steht 10-mal, in genau 5 Versen
+mp	3	25:26	12,13	הממלכות הארץ	ל			sicher	Kringel am Ende von הממלכות (Zeilenende), gemeint wohl הממלכות הארץ; Fuß des ל verkleckst
+mp	3	25:26	19	ששך	ב		Jer 25,26; Jer 51,41	sicher	
+mp	3	25:27	14	תקומו	ב		Jos 8,7; Jer 25,27	sicher	Jos 8,7 defektiv תָּקֻמוּ
+mm	oben	25:6	15	ארע	ארע ב כי לא ארע ולא ארע		ארע ב | כי לא ארע = 1 Sam 26,21 | ולא ארע = Jer 25,6	sicher	Bezugswort steht auf der vorigen Seite; ר sieht zweimal wie ד aus
+mm	oben	25:8	6	יען	יען ג בטע אשר מלא אחרי אשר לא שמע אשר גבהת		יען ג בטע | אשר מלא אחרי = Dtn 1,36 | אשר לא שמע = Jer 25,8 | אשר גבהת = Ez 31,10	sicher	שמע mit Punkt = שמעתם
+mm	oben	25:14	9	גדולים	גדולים ו מל גדלים חקרי לב כי עבדו בם גם המה כי מרפא יניח חטאים גדולים ליהוה זבחים ועשיתי דדבר ימים		גדולים ו מל | גדלים חקרי לב = Ri 5,16 | כי עבדו בם גם המה = Jer 25,14 | כי מרפא יניח חטאים גדולים = Koh 10,4 | ליהוה | זבחים = Neh 12,43 | ועשיתי דדבר ימים = 1 Chr 17,8	unsicher	ליהוה nicht zuzuordnen, der Zahl nach fehlt Neh 11,14 (הגדולים)
+mm	oben	25:14	13	וכמעשה	וכמעשה ב ומארץ כנען אשר אני כי עבדו הם גם המה		וכמעשה ב | ומארץ כנען אשר אני = Lev 18,3 | כי עבדו הם גם המה = Jer 25,14	sicher	Kopfwort sieht wie וממעשה aus; geschrieben ומארץ, Text ארץ; הם statt בם
+mm	unten	25:18	?	?	וד ראש פסוק אית בהון את ואת ואת את בגדי השרד ואת השלחן את כל כליו את אשר תשיג ידו	וד = „und vier“	וד ראש פסוק אית בהון את ואת ואת | את בגדי השרד = Ex 35,19; Ex 39,41 | ואת השלחן את כל כליו = Ex 39,36 | את אשר תשיג ידו = Lev 14,31	unsicher	Fortsetzung der Note „ו פסוקין“ (zu 25,21); die belegten Verse haben die Folge את – את – ואת
+mm	unten	25:21	1	את	ו פסוקין ראש את ואת ואת את אדום ואת מואב את הקיני את עוץ בכרו ואת בוז את יתדת המשכן את ארון העדות את בצר במדבר בארץ		ו פסוקין ראש את ואת ואת | את אדום ואת מואב = Jer 25,21 | את הקיני = Gen 15,19 | את עוץ בכרו ואת בוז = Gen 22,21 | את יתדת המשכן = Ex 35,18 | את ארון העדות = Ex 39,35 | את בצר במדבר בארץ = Dtn 4,43	sicher	sechs Verse, die mit את beginnen, gefolgt von genau ואת … ואת
+mm	unten	25:27	?	?	אל כל ישבי הארץ ב הידד כדרכים יענה ממכון שבתו השגיח ותרין על כל ישבי הארץ מצפון תפתח הרעה		אל כל ישבי הארץ ב | הידד כדרכים יענה = Jer 25,30 | ממכון שבתו השגיח = Ps 33,14 | ותרין על כל ישבי הארץ | מצפון תפתח הרעה = Jer 1,14	sicher	Bezugswort steht auf der nächsten Seite (Jer 25,30; „ותרין“ = zweimal mit על, Jer 1,14 und 25,29)

@@ -1,0 +1,925 @@
+{
+ "mp": [
+  {
+   "stelle": "13:13",
+   "woerter": [
+    23,
+    24,
+    25
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 19:25",
+    "Jer 13:13"
+   ]
+  },
+  {
+   "stelle": "13:13",
+   "woerter": [
+    26
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht über ירושלם; worauf sich die Zahl bezieht, ist unklar (ישבי ירושלם steht 15-mal, davon in Jeremia sechsmal)."
+  },
+  {
+   "stelle": "13:14",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 7:18",
+    "Jer 13:14"
+   ]
+  },
+  {
+   "stelle": "13:14",
+   "woerter": [
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 31:43",
+    "Jer 13:14",
+    "Ezek 2:4"
+   ]
+  },
+  {
+   "stelle": "13:14",
+   "woerter": [
+    11
+   ],
+   "note": "ה מל",
+   "de": "Fünfmal plene.",
+   "belege": [
+    "Jer 13:14",
+    "Ezek 5:11",
+    "Ezek 7:4",
+    "Ezek 7:9",
+    "Zech 11:6"
+   ],
+   "bemerkung": "ה und ח sind hier kaum zu unterscheiden; fünf Stellen gibt es."
+  },
+  {
+   "stelle": "13:14",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "13:15",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 8:9",
+    "Jer 13:15",
+    "Joel 1:2"
+   ]
+  },
+  {
+   "stelle": "13:16",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 13:16",
+    "Ps 139:12"
+   ]
+  },
+  {
+   "stelle": "13:16",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 37:18",
+    "Jer 1:5",
+    "Jer 13:16"
+   ]
+  },
+  {
+   "stelle": "13:16",
+   "woerter": [
+    14
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Isa 5:20",
+    "Isa 42:6",
+    "Isa 49:6",
+    "Isa 51:4",
+    "Isa 60:19",
+    "Isa 60:19",
+    "Isa 60:20",
+    "Jer 13:16",
+    "Jer 31:35",
+    "Jer 31:35",
+    "Hab 3:11",
+    "Job 3:9",
+    "Job 30:26"
+   ]
+  },
+  {
+   "stelle": "13:16",
+   "woerter": [
+    18
+   ],
+   "note": "ושית ק",
+   "de": "Zu lesen (Qere): „ושית“.",
+   "belege": []
+  },
+  {
+   "stelle": "13:17",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 13:17",
+    "Ps 17:12",
+    "Lam 3:10"
+   ]
+  },
+  {
+   "stelle": "13:17",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 13:17",
+    "Job 22:29"
+   ]
+  },
+  {
+   "stelle": "13:17",
+   "woerter": [
+    15
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 14:14",
+    "Exod 22:9",
+    "Jer 13:17"
+   ]
+  },
+  {
+   "stelle": "13:18",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 13:18",
+    "Esth 5:14"
+   ]
+  },
+  {
+   "stelle": "13:18",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "ולגבירה steht nur hier; mit הגבירה (1 Kön 11,19; 2 Kön 10,13) wären es drei."
+  },
+  {
+   "stelle": "13:18",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "13:19",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "13:19",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 13:19",
+    "Jer 13:19"
+   ]
+  },
+  {
+   "stelle": "13:20",
+   "woerter": [
+    2
+   ],
+   "note": "שאו ק",
+   "de": "Zu lesen (Qere): „שאו“.",
+   "belege": []
+  },
+  {
+   "stelle": "13:20",
+   "woerter": [
+    5
+   ],
+   "note": "וראו ק",
+   "de": "Zu lesen (Qere): „וראו“.",
+   "belege": []
+  },
+  {
+   "stelle": "13:20",
+   "woerter": [
+    5
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Kleines ד ohne Punkt links neben dem Qere וראו, ein Kringel fehlt; worauf es sich bezieht, ist unklar."
+  },
+  {
+   "stelle": "13:20",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "13:21",
+   "woerter": [
+    10
+   ],
+   "note": "ח חס",
+   "de": "Achtmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: אלפים steht so nur hier; Formen des Wortes ohne ו finden sich noch Gen 36,30; Sach 12,5 und 12,6. Der Buchstabe kann auch ה sein."
+  },
+  {
+   "stelle": "13:22",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: נגלו steht nur hier und Gen 35,7."
+  },
+  {
+   "stelle": "13:22",
+   "woerter": [
+    10
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Jer 13:22",
+    "Jer 13:26",
+    "Nah 3:5"
+   ]
+  },
+  {
+   "stelle": "13:23",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 54:13",
+    "Jer 13:23"
+   ]
+  },
+  {
+   "stelle": "13:23",
+   "woerter": [
+    11
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "1Sam 12:25",
+    "Isa 1:16",
+    "Jer 13:23",
+    "Prov 17:17",
+    "Prov 19:6"
+   ]
+  },
+  {
+   "stelle": "13:24",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 49:7",
+    "Jer 13:24"
+   ]
+  },
+  {
+   "stelle": "13:24",
+   "woerter": [
+    3
+   ],
+   "note": "ח מל וכל יחזק דכות",
+   "de": "Achtmal plene, und in ganz Ezechiel ebenso.",
+   "belege": [
+    "2Kgs 12:5",
+    "Isa 60:15",
+    "Jer 13:24",
+    "Jer 18:16",
+    "Zeph 2:15",
+    "Zeph 3:6",
+    "Ps 144:4",
+    "Esth 3:3"
+   ],
+   "bemerkung": "יחזק ist die Abkürzung für Ezechiel."
+  },
+  {
+   "stelle": "13:26",
+   "woerter": [
+    1
+   ],
+   "note": "ו רא פסוק בסיפ",
+   "de": "Sechsmal am Versanfang in diesem Buch.",
+   "belege": [
+    "Jer 3:10",
+    "Jer 5:18",
+    "Jer 13:26",
+    "Jer 26:20",
+    "Jer 36:25",
+    "Jer 40:11"
+   ]
+  },
+  {
+   "stelle": "13:27",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 13:27",
+    "Ezek 24:13"
+   ]
+  },
+  {
+   "stelle": "13:27",
+   "woerter": [
+    17
+   ],
+   "note": "[…] חס",
+   "de": "[ … ] defektiv. Die Zahl ist nicht lesbar.",
+   "belege": [],
+   "status": "partial",
+   "unsicher": true,
+   "bemerkung": "Die Zahl liegt unter einem braunen Fleck (Reste wie ח oder ה). עוד steht zwölfmal defektiv."
+  },
+  {
+   "stelle": "14:1",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: על דברי steht in dieser Vokalisierung 15-mal in 14 Versen."
+  },
+  {
+   "stelle": "14:1",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "14:2",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Sam 1:22",
+    "Jer 14:2"
+   ]
+  },
+  {
+   "stelle": "14:3",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 14:3",
+    "Neh 3:5"
+   ]
+  },
+  {
+   "stelle": "14:3",
+   "woerter": [
+    4
+   ],
+   "note": "צעריהם ק",
+   "de": "Zu lesen (Qere): „צעריהם“.",
+   "belege": [],
+   "bemerkung": "Im Text steht צעוריהם; die Note schreibt das Qere ohne zweites Jod."
+  },
+  {
+   "stelle": "14:3",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Jer 14:3",
+    "Ps 107:4",
+    "Job 32:3",
+    "Lam 1:6",
+    "Lam 2:9"
+   ]
+  },
+  {
+   "stelle": "14:3",
+   "woerter": [
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "וחפו steht nur hier. Vermutlich ist das dreimalige חפו gemeint, siehe die Masora magna zu 14,4."
+  },
+  {
+   "stelle": "14:5",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 14:5",
+    "Ps 22:1",
+    "Prov 5:19"
+   ]
+  },
+  {
+   "stelle": "14:5",
+   "woerter": [
+    6
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "ועזוב steht mit Cholem nur hier, insgesamt fünfmal, immer plene."
+  },
+  {
+   "stelle": "14:6",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "14:6",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 14:6",
+    "Ezek 32:2",
+    "Mic 1:8"
+   ]
+  },
+  {
+   "stelle": "14:7",
+   "woerter": [
+    2
+   ],
+   "note": "ל מל",
+   "de": "Einmalig plene.",
+   "belege": []
+  },
+  {
+   "stelle": "14:7",
+   "woerter": [
+    11
+   ],
+   "note": "ג כת כן",
+   "de": "Dreimal so geschrieben.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "משובתינו steht nur hier; worauf sich die Zahl bezieht, ist unklar."
+  },
+  {
+   "stelle": "14:8",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב רא פסו",
+   "de": "Zweimal am Versanfang.",
+   "belege": [
+    "Jer 14:8",
+    "Jer 17:13"
+   ]
+  },
+  {
+   "stelle": "14:9",
+   "woerter": [
+    3
+   ],
+   "note": "כ",
+   "de": "20-mal.",
+   "belege": [],
+   "bemerkung": "Ein Leser las מ (40) und bezog die Note auf יוכל; der Kringel steht über כאיש, das 20-mal vorkommt."
+  },
+  {
+   "stelle": "14:10",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "14:10",
+   "woerter": [
+    8
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Judg 9:9",
+    "Judg 9:11",
+    "Judg 9:13",
+    "Jer 14:10"
+   ]
+  },
+  {
+   "stelle": "14:10",
+   "woerter": [
+    18
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 14:10",
+    "Hos 8:13"
+   ]
+  },
+  {
+   "stelle": "14:10",
+   "woerter": [
+    19
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: חטאתם steht in dieser Vokalisierung sechsmal."
+  },
+  {
+   "stelle": "14:12",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht zwischen כי und יצמו; worauf sich die Zahl bezieht, ist unklar."
+  },
+  {
+   "stelle": "14:12",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ג פסוק",
+   "de": "Drei Verse.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Note nennt keinen Gegenstand. Vermutlich sind die Verse mit כי – וכי – כי gemeint: 1 Sam 22,17; 2 Sam 16,10 und Jer 14,12."
+  },
+  {
+   "stelle": "14:12",
+   "woerter": [
+    9
+   ],
+   "note": "ל חס בסיפ",
+   "de": "Einmal defektiv in diesem Buch.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "13:14",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "והאבות ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "וסימנהון",
+     [],
+     "Und ihre Merkworte:"
+    ],
+    [
+     "מבערים",
+     [
+      "Jer 7:18"
+     ]
+    ],
+    [
+     "והבנים",
+     [
+      "Jer 13:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "13:15",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "והאזינו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "שמעו והאזינו אל תגבהו",
+     [
+      "Jer 13:15"
+     ]
+    ],
+    [
+     "והאזינו כל מרחקי ארץ",
+     [
+      "Isa 8:9"
+     ]
+    ],
+    [
+     "כל ישבי הארץ",
+     [
+      "Joel 1:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "13:16",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "יחשך ב חד חס וחד מל",
+     [],
+     "Zweimal, einmal defektiv und einmal plene."
+    ],
+    [
+     "בטרם יחשך ובטרם יתנגפו",
+     [
+      "Jer 13:16"
+     ]
+    ],
+    [
+     "גם חשך לא יחשיך ממך",
+     [
+      "Ps 139:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "13:17",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "גוה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ואם לא תשמעוה במסתרים",
+     [
+      "Jer 13:17"
+     ]
+    ],
+    [
+     "כי השפילו ותאמר",
+     [
+      "Job 22:29"
+     ]
+    ],
+    [
+     "וחד וגוה מגבר יכסה",
+     [
+      "Job 33:17"
+     ],
+     "Und einmal וגוה."
+    ]
+   ]
+  },
+  {
+   "stelle": "14:3",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "ואדיריהם ב חד חס וחד מל",
+     [],
+     "Zweimal, einmal defektiv und einmal plene."
+    ],
+    [
+     "ואדיריהם שלחו צעריהם",
+     [
+      "Jer 14:3"
+     ]
+    ],
+    [
+     "ואדיריהם לא הביאו צורם",
+     [
+      "Neh 3:5"
+     ]
+    ],
+    [
+     "אשר אדירים שדדו כת כן",
+     [
+      "Zech 11:2"
+     ],
+     "So geschrieben."
+    ],
+    [
+     "ובנות גוים אדרם חס דחס",
+     [
+      "Ezek 32:18"
+     ],
+     "Ganz defektiv geschrieben."
+    ],
+    [
+     "ושאר שלמ דשלמ",
+     [],
+     "Und die übrigen sind ganz plene geschrieben."
+    ]
+   ]
+  },
+  {
+   "stelle": "14:4",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "חפו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "חפו איש ראשו",
+     [
+      "2Sam 15:30"
+     ]
+    ],
+    [
+     "בשו אכרים חפו",
+     [
+      "Jer 14:4"
+     ]
+    ],
+    [
+     "ופני המן חפו",
+     [
+      "Esth 7:8"
+     ]
+    ],
+    [
+     "וחד וחפו בשו והכלמו",
+     [
+      "Jer 14:3"
+     ],
+     "Und einmal וחפו."
+    ]
+   ]
+  },
+  {
+   "stelle": "14:5",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "אילת ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "כי גם אילת בשדה",
+     [
+      "Jer 14:5"
+     ]
+    ],
+    [
+     "על אילת השחר",
+     [
+      "Ps 22:1"
+     ]
+    ],
+    [
+     "אילת אהבים ויעלת",
+     [
+      "Prov 5:19"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "14:16",
+   "woerter": [
+    3,
+    4
+   ],
+   "teile": [
+    [
+     "המה נבאים ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "והעם אשר המה",
+     [
+      "Jer 14:16"
+     ]
+    ],
+    [
+     "מושיבים מבבל",
+     [
+      "Jer 27:16"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Wort steht auf der nächsten Seite. In Jer 27,16 steht im Bibeltext מושבים מבבלה."
+  }
+ ]
+}

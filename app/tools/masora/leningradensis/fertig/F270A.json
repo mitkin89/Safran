@@ -1,0 +1,715 @@
+{
+ "mp": [
+  {
+   "stelle": "42:19",
+   "woerter": [
+    1
+   ],
+   "note": "ב רא פסו",
+   "de": "Zweimal am Versanfang.",
+   "belege": [
+    "Gen 42:30",
+    "Jer 42:19"
+   ]
+  },
+  {
+   "stelle": "42:19",
+   "woerter": [
+    12
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: So geschrieben steht das Wort dreimal (Dtn 4,26; 30,19; Jer 42,19)."
+  },
+  {
+   "stelle": "42:20",
+   "woerter": [
+    2
+   ],
+   "note": "התעיתם ק",
+   "de": "Zu lesen (Qere): „התעיתם“.",
+   "belege": []
+  },
+  {
+   "stelle": "42:20",
+   "woerter": [
+    4
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Jer 17:21",
+    "Jer 42:20"
+   ]
+  },
+  {
+   "stelle": "42:20",
+   "woerter": [
+    18
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Num 9:3",
+    "2Sam 7:17",
+    "1Chr 17:15",
+    "1Chr 29:2",
+    "Jer 42:20"
+   ]
+  },
+  {
+   "stelle": "42:21",
+   "woerter": [
+    1
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Jer 42:21",
+    "1Chr 17:10"
+   ]
+  },
+  {
+   "stelle": "42:21",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 12:13",
+    "Jer 42:21",
+    "Ezek 44:14"
+   ]
+  },
+  {
+   "stelle": "42:22",
+   "woerter": [
+    8
+   ],
+   "note": "ז מל",
+   "de": "Siebenmal plene.",
+   "belege": [
+    "Gen 42:20",
+    "Lev 8:35",
+    "Num 18:32",
+    "Jer 22:26",
+    "Jer 27:13",
+    "Jer 42:22",
+    "Ezek 33:11"
+   ]
+  },
+  {
+   "stelle": "43:2",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 42:1",
+    "Jer 43:2",
+    "Neh 12:32"
+   ]
+  },
+  {
+   "stelle": "43:2",
+   "woerter": [
+    8,
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Zwei Kringel verbinden die drei Wörter."
+  },
+  {
+   "stelle": "43:3",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:4",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Num 23:6",
+    "Jer 40:13",
+    "Jer 41:11",
+    "Jer 41:16",
+    "Jer 43:4",
+    "Jer 43:5",
+    "Esth 9:3"
+   ]
+  },
+  {
+   "stelle": "43:6",
+   "woerter": [
+    1
+   ],
+   "note": "ד רא פס בסיפ",
+   "de": "Viermal am Versanfang in diesem Buch.",
+   "belege": [
+    "Jer 25:18",
+    "Jer 25:19",
+    "Jer 25:21",
+    "Jer 43:6"
+   ]
+  },
+  {
+   "stelle": "43:6",
+   "woerter": [
+    20,
+    21
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Zahlzeichen ist schmal; ein Leser las י (zehn). Vermutlich ist בן אחיקם בן שפן gezählt, das siebenmal vorkommt."
+  },
+  {
+   "stelle": "43:6",
+   "woerter": [
+    24,
+    25
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 36:26",
+    "Jer 43:6"
+   ]
+  },
+  {
+   "stelle": "43:6",
+   "woerter": [
+    27,
+    28
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 36:17",
+    "Jer 43:6"
+   ]
+  },
+  {
+   "stelle": "43:6",
+   "woerter": [
+    30
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 36:14",
+    "Jer 36:32",
+    "Jer 43:6"
+   ]
+  },
+  {
+   "stelle": "43:9",
+   "woerter": [
+    1
+   ],
+   "note": "יב ראש פסו",
+   "de": "Zwölfmal am Versanfang.",
+   "belege": [
+    "Gen 33:11",
+    "Lev 8:2",
+    "Num 3:45",
+    "Num 7:5",
+    "Num 8:6",
+    "Num 20:8",
+    "Num 20:25",
+    "Jer 13:4",
+    "Jer 36:2",
+    "Jer 43:9",
+    "Prov 27:13",
+    "Job 22:22"
+   ]
+  },
+  {
+   "stelle": "43:9",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Sam 12:31",
+    "Jer 43:9"
+   ]
+  },
+  {
+   "stelle": "43:10",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב בטע",
+   "de": "Zweimal mit diesem Akzent.",
+   "belege": [
+    "Jer 25:27",
+    "Jer 43:10"
+   ]
+  },
+  {
+   "stelle": "43:10",
+   "woerter": [
+    26
+   ],
+   "note": "שפרירו ק",
+   "de": "Zu lesen (Qere): „שפרירו“.",
+   "belege": []
+  },
+  {
+   "stelle": "43:11",
+   "woerter": [
+    1
+   ],
+   "note": "ובא ק",
+   "de": "Zu lesen (Qere): „ובא“.",
+   "belege": []
+  },
+  {
+   "stelle": "43:12",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Jer 17:27",
+    "Jer 21:14",
+    "Jer 43:12",
+    "Jer 49:27",
+    "Jer 50:32",
+    "Amos 1:14"
+   ]
+  },
+  {
+   "stelle": "43:12",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:12",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:12",
+   "woerter": [
+    13
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Lev 13:45",
+    "Jer 43:12",
+    "Ps 84:7",
+    "Ps 109:19"
+   ],
+   "bemerkung": "Die Masora magna am oberen Rand hat ein anderes Zahlzeichen (ה), nennt aber ebenfalls vier Stellen."
+  },
+  {
+   "stelle": "43:13",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 10:26",
+    "Jer 43:13",
+    "Ezek 26:11"
+   ]
+  },
+  {
+   "stelle": "44:1",
+   "woerter": [
+    6,
+    7,
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 44:1",
+    "Esth 9:20",
+    "Esth 9:30"
+   ]
+  },
+  {
+   "stelle": "44:1",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 44:1",
+    "Jer 46:14"
+   ]
+  },
+  {
+   "stelle": "44:1",
+   "woerter": [
+    16
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 47:14",
+    "Jer 12:5",
+    "Jer 33:13",
+    "Jer 44:1",
+    "Neh 9:35"
+   ],
+   "bemerkung": "Gezählt ist die Form mit dieser Vokalisation. Ein Leser bezog die Note als ח auf „כה אמר“ (44,2) in der nächsten Zeile."
+  },
+  {
+   "stelle": "44:2",
+   "woerter": [
+    24,
+    25
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 32:28",
+    "Jer 44:2"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "42:21",
+   "woerter": [
+    9,
+    10
+   ],
+   "teile": [
+    [
+     "ולכל אשר ג וסימנהון",
+     [],
+     "Dreimal, und ihre Stichworte:"
+    ],
+    [
+     "ולכל אשר יצא על הבית",
+     [
+      "2Kgs 12:13"
+     ]
+    ],
+    [
+     "ולכל אשר שלחני אליכם",
+     [
+      "Jer 42:21"
+     ]
+    ],
+    [
+     "לכל עבדתו ולכל אשר יעשה בו",
+     [
+      "Ezek 44:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "43:6",
+   "woerter": [
+    24,
+    25
+   ],
+   "teile": [
+    [
+     "ואת ירמיהו ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ואת ירמיהו הנביא",
+     [
+      "Jer 43:6"
+     ]
+    ],
+    [
+     "ויצוה המלך את ירחמאל בן המלך",
+     [
+      "Jer 36:26"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "43:6",
+   "woerter": [
+    27,
+    28
+   ],
+   "teile": [
+    [
+     "ואת ברוך ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "שאלו לאמר",
+     [
+      "Jer 36:17"
+     ]
+    ],
+    [
+     "אשר הניח",
+     [
+      "Jer 43:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "43:9",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "במלבן ב וסימנהון",
+     [],
+     "Zweimal, und ihre Stichworte:"
+    ],
+    [
+     "והעביר אותם",
+     [
+      "2Sam 12:31"
+     ]
+    ],
+    [
+     "וטמנתם",
+     [
+      "Jer 43:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "43:10",
+   "woerter": [
+    1,
+    2
+   ],
+   "teile": [
+    [
+     "ואמרת אליהם ב בטע בסופרא",
+     [],
+     "Zweimal mit diesem Akzent in diesem Buch."
+    ],
+    [
+     "שתו ושכרו",
+     [
+      "Jer 25:27"
+     ]
+    ],
+    [
+     "הנני שלח",
+     [
+      "Jer 43:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "43:12",
+   "woerter": [
+    13
+   ],
+   "bemerkung": "Die Zahl passt nicht: Genannt sind vier Stellen, mehr finden sich im Bibeltext nicht, und die Masora parva hat ד (viermal).",
+   "teile": [
+    [
+     "יעטה ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "והצרוע אשר בו הנגע",
+     [
+      "Lev 13:45"
+     ]
+    ],
+    [
+     "כאשר יעטה הרעה",
+     [
+      "Jer 43:12"
+     ]
+    ],
+    [
+     "ותהי לו כבגד יעטה",
+     [
+      "Ps 109:19"
+     ]
+    ],
+    [
+     "גם ברכות יעטה מורה",
+     [
+      "Ps 84:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "43:13",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "מצבות ג וסימנהון",
+     [],
+     "Dreimal, und ihre Stichworte:"
+    ],
+    [
+     "ויוציאו את מצבות",
+     [
+      "2Kgs 10:26"
+     ]
+    ],
+    [
+     "בית שמש",
+     [
+      "Jer 43:13"
+     ]
+    ],
+    [
+     "ומצבות עוזך",
+     [
+      "Ezek 26:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:1",
+   "woerter": [
+    6,
+    7,
+    8
+   ],
+   "teile": [
+    [
+     "אל כל היהודים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "הדבר אשר היה אל ירמיהו",
+     [
+      "Jer 44:1"
+     ]
+    ],
+    [
+     "וישלח ספרים",
+     [
+      "Esth 9:30"
+     ]
+    ],
+    [
+     "וישלח",
+     [
+      "Esth 9:20"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:2",
+   "woerter": [
+    1,
+    2
+   ],
+   "bemerkung": "Gemeint ist כה אמר am Versanfang mit Gerschajim. Die Zahl ist acht, genannt sind aber neun Stellen, die alle diesen Akzent haben.",
+   "teile": [
+    [
+     "כה אמר ח בטע בסיפ",
+     [],
+     "Achtmal mit diesem Akzent in diesem Buch."
+    ],
+    [
+     "היטיבו",
+     [
+      "Jer 7:3"
+     ]
+    ],
+    [
+     "מביא",
+     [
+      "Jer 19:15"
+     ]
+    ],
+    [
+     "תשמעו",
+     [
+      "Jer 23:16"
+     ]
+    ],
+    [
+     "שברתי",
+     [
+      "Jer 28:2"
+     ]
+    ],
+    [
+     "יען",
+     [
+      "Jer 29:25"
+     ]
+    ],
+    [
+     "עוד",
+     [
+      "Jer 31:23"
+     ]
+    ],
+    [
+     "הלוך",
+     [
+      "Jer 35:13"
+     ]
+    ],
+    [
+     "ראיתם",
+     [
+      "Jer 44:2"
+     ]
+    ],
+    [
+     "חומות",
+     [
+      "Jer 51:58"
+     ]
+    ]
+   ]
+  }
+ ]
+}
