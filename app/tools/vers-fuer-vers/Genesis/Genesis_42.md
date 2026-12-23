@@ -1,6 +1,6 @@
 # Genesis 42 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Der Hunger führt zehn Söhne Jakobs nach Ägypten, wo sie vor Josef stehen, ohne ihn zu erkennen. Gegenüber der Szene an der Grube ist die Macht nun anders verteilt. Damals schickte der Vater Josef zu den Brüdern, jetzt schickt er die Brüder, ohne es zu wissen, zu Josef (Sarna). Josef klagt sie als Spione an, behält Simeon zurück und verlangt, dass sie Benjamin bringen. Unter dem Druck sprechen die Brüder erstmals offen über ihre Schuld.
 
@@ -36,6 +36,7 @@ Damit beginnt sich sein Jugendtraum zu erfüllen (37,7; Daʿat Mikra, Sarna).
 **7 Josef erkennt sie, stellt sich fremd und spricht hart.**
 „Erkennen“ und „sich fremd stellen“ klingen im Hebräischen fast gleich. Das Erkennen verbindet die Szene mit dem Gewand, das Jakob erkennen musste (37,32–33), und mit Tamars Pfändern (38,25; Alter, für das Gewand auch Daʿat Mikra). Daʿat Mikra führt den Ramban an, nach dem Josef sein Gesicht teilweise verhüllte. Eine andere dort genannte Erklärung sieht darin Rücksicht: Die Brüder sollten sich nicht schämen, sich vor ihm zu verneigen. Auf die Frage nach ihrer Herkunft nennen die Brüder ungefragt auch den Zweck ihrer Reise (Luzzatto, Sarna).
 - *Ein weiteres Wortspiel:* „Er stellte sich fremd“ klingt auch an das Verb aus 37,18 an, wo die Brüder Pläne gegen Josef schmiedeten. Nun plant er gegen sie (Sarna).
+- *Wie weit reicht das Motiv?* In V. 7–8 steht der Wortstamm viermal. Grumet verfolgt ihn bis zu Isaak zurück, der den verkleideten Jakob nicht erkannte (27,23), und zu Jakobs Aufforderung an Laban, sein Eigentum herauszusuchen (31,32). Jakobs Täuschung wirkt so in seiner Familie weiter, und nun verbirgt sich auch Josef hinter fremden Kleidern.
 
 **8 Sie aber erkennen ihn nicht.**
 - *Warum wird das Erkennen wiederholt?* Luzzatto sieht eine Steigerung: Nachdem Josef ihre Stimmen gehört hat, ist er sicher. Sarna erklärt es aus dem Stil, als Gegenstück zum Nichterkennen der Brüder.
@@ -46,6 +47,9 @@ Damit beginnt sich sein Jugendtraum zu erfüllen (37,7; Daʿat Mikra, Sarna).
 **9 Josef denkt an seine Träume und nennt die Brüder Spione.**
 Ihre Verneigung ruft die Träume zurück, zugleich aber auch den Hass, den sie ausgelöst hatten (Alter, Sarna). Ein solcher Blick in die Erinnerung einer Figur ist in der Bibel selten (Alter). Die Anklage ist glaubhaft, denn Ägyptens Nordostgrenze war gefährdet, und Reisende wurden dort kontrolliert (Sarna). Schon Amenemhet I., der im 20. Jahrhundert v. die 12. Dynastie begründete, baute Festungen gegen Einwanderer aus Asien (Kitchen). Nach Luzzatto liefert ihm ihre unverlangte Auskunft den Vorwand: Wer sich zu früh rechtfertigt, macht sich verdächtig.
 - *Warum behandelt er sie so?* Alter betont den alten Zorn. Sarna beschreibt widerstreitende Gefühle: Josef sorgt sich um Vater und Bruder und will prüfen, ob sich die Brüder geändert haben. Daʿat Mikra führt den Netziv an: Nicht Rache treibe ihn, vielmehr müsse auch der zweite Traum, eine Art Prophetie, in Erfüllung gehen. Sforno findet schon im ersten Traum, dass alle Brüder kommen müssen. Josef ibn Kaspi bemerkt, dass der Text hier das erlittene Unrecht nicht erwähnt. So entstehe nicht der Eindruck, Josef räche sich entgegen Lev 19,18 (beide bei Daʿat Mikra).
+- *Will er die Träume erfüllen?* So erklärt es Ramban. Josef merkt, dass noch keiner ganz eingetroffen ist: Im ersten verneigten sich alle elf Brüder, und Benjamin fehlt. Darum lässt er ihn holen und gibt sich noch nicht zu erkennen. Danach soll sich der zweite Traum erfüllen, zu dem auch der Vater gehört. Ohne diesen Grund wäre es für Ramban eine schwere Sünde, den Vater so lange leiden zu lassen.
+- *Sucht Josef nach der Wahrheit?* Nach Rabbi Joel Bin-Nun (bei Grumet) hält Josef seinen Verkauf für einen Ausschluss aus der Familie des Bundes und verdächtigt sogar den Vater (vgl. 41,57). Sein Vorgehen soll klären, ob das stimmt.
+- *Hat er überhaupt einen Plan?* Zunächst nicht, meint Grumet. Josef hatte mit der Vergangenheit abgeschlossen und muss nun entscheiden, ob er die Brüder wieder in sein Leben lässt. Die Erinnerung an die Träume zeigt ihm, dass sein ägyptisches Leben auch eine Fortsetzung des alten sein könnte. Gegen Ramban wendet er ein: Die Täuschung geht weiter, als alle elf Brüder sich schon verneigt haben (43,26). Ramban selbst nennt für den Becher einen eigenen Grund: Josef will prüfen, ob die Brüder auch Benjamin hassen, bevor er ihn mit ihnen ziehen lässt.
 - *„Blöße des Landes“:* Luzzatto nennt zwei Erklärungen, die leicht angreifbare Stelle und die verborgenen Dinge des Landes. Sarna denkt an Schwächen der Befestigung, Daʿat Mikra an Staatsgeheimnisse. Alter achtet auf das Bild: Wer die Blöße eines Landes ansieht, vergeht sich an ihm.
 - *Warum gerade Spionage?* Darauf stand der Tod. Daʿat Mikra hört eine versteckte Anspielung, denn auch wer einen Menschen raubt und verkauft, hat sein Leben verwirkt (Dtn 24,7). Möglich sei auch ein Bezug auf ihren Plan, Josef zu töten.
 
@@ -79,11 +83,12 @@ Das hebräische Wort für die Haft wurde auch für Josefs Gefängnis verwendet. 
 
 **18 Am dritten Tag macht Josef ein milderes Angebot.**
 Er begründet es damit, dass er Gott fürchtet. Dieselben Worte fielen bei der Bindung Isaaks über Abraham (22,12; Daʿat Mikra). Gottesfurcht hält auch einen Mächtigen von Unrecht ab (Sarna). Nach Radak, den Daʿat Mikra anführt, will er die Familien nicht hungern lassen.
-- *Hat er seinen Plan geändert?* Sarna lässt offen, ob die Drohung von Anfang an nur Druck ausüben sollte. Möglich sei auch, dass Josef das Leid des Vaters und der hungernden Familien bedachte.
+- *Hat er seinen Plan geändert?* Sarna lässt offen, ob die Drohung von Anfang an nur Druck ausüben sollte. Möglich sei auch, dass Josef das Leid des Vaters und der hungernden Familien bedachte. Grumet vergleicht beide Reden: Erst droht Josef, schwört beim Pharao und nennt die Brüder am Anfang und am Ende Spione. Nach drei Tagen spricht er von Gott, vom Leben und von den Hungernden zu Hause. In dieser Zeit sei sein Plan entstanden.
 
 **19 Nur einer bleibt, die anderen bringen Getreide nach Hause.**
 Statt neun Brüdern soll nun ein einziger in Haft bleiben. Daʿat Mikra betont die Eile: Die Angehörigen dürfen nicht in Lebensgefahr geraten.
 - *Wer wählt den Gefangenen aus?* Josef sagt nur „einer“ und überlässt nach Daʿat Mikra den Brüdern die Wahl. In V. 24 greift er dann doch selbst zu und erleichtert so ihr Gewissen. Daʿat Mikra sieht hier eine schwere Frage des jüdischen Rechts berührt: Eine bedrohte Gruppe darf niemanden aus ihrer Mitte dem Tod ausliefern, um sich zu retten.
+- *Was wird jetzt geprüft?* Die Lage gleicht dem Verkauf: Ein Bruder ist verschwunden, und die anderen könnten ohne ihn weiterleben. Josef will sehen, ob sie Simeon holen oder ihn aufgeben wie einst ihn selbst (Grumet).
 
 **20 Benjamin soll ihre Worte bestätigen, „und ihr werdet nicht sterben“.**
 - *Welcher Tod droht?* Hunger, denn ohne Benjamin bekommen sie nichts mehr zu kaufen (Luzzatto, Sarna). Daʿat Mikra denkt an die Todesstrafe für Spione. Es führt dazu Sforno an, der vermutet, dass Ägyptens Arm bis nach Kanaan reichte.
@@ -95,7 +100,7 @@ Sie hatten seine Not gesehen und sein Flehen überhört, nun trifft sie selbst N
 - *Ein Wort mit Nachgeschichte:* „Wir sind schuldig“ steht hier am Anfang ihres Bekenntnisses. Mit demselben Wortstamm, „Aschamnu“, beginnt bis heute das Sündenbekenntnis Israels (Daʿat Mikra).
 
 **22 Ruben erinnert an seine Warnung.**
-„Vergeht euch nicht an dem Kind“ gibt freier wieder, was er in 37,22 gesagt hatte. Nun werde Josefs Blut eingefordert. Er hält ihn also für tot (Luzzatto, Sarna). Daʿat Mikra verweist auf 9,5: Gott fordert Rechenschaft für Menschenleben. Nach dem Netziv, den es anführt, sagt Ruben „Kind“ mit Bedacht: Was Josef tat, waren Kindereien. Raschi, dessen Kommentar dort abgedruckt ist, hört in „auch sein Blut“ zusätzlich das Leben des alten Vaters.
+„Vergeht euch nicht an dem Kind“ gibt freier wieder, was er in 37,22 gesagt hatte. Nun werde Josefs Blut eingefordert. Er hält ihn also für tot (Luzzatto, Sarna). Daʿat Mikra verweist auf 9,5: Gott fordert Rechenschaft für Menschenleben. Nach dem Netziv, den es anführt, sagt Ruben „Kind“ mit Bedacht: Was Josef tat, waren Kindereien. Raschi, dessen Kommentar dort abgedruckt ist, hört in „auch sein Blut“ zusätzlich das Leben des alten Vaters. Grumet hört vor allem Rechthaberei: Während die Brüder ihre Schuld gemeinsam bekennen, nimmt Ruben sich davon aus.
 
 **23 Sie ahnen nicht, dass Josef sie versteht.**
 Bisher sprach ein Dolmetscher zwischen ihnen. In den Vätererzählungen ist es das einzige Mal, dass verschiedene Sprachen das Gespräch behindern (Sarna). Raschi nennt als Dolmetscher Josefs Sohn Manasse. Daʿat Mikra nimmt an, dass er gerade weggegangen war und sie sich deshalb unbelauscht glaubten. Alter weist auf das Wort „hören“: Damals hörten die Brüder nicht auf Josef, jetzt hört er sie.
@@ -108,7 +113,7 @@ Die Reue bewegt ihn, doch er will sich noch nicht zeigen (Sarna). Es ist das ers
 
 **25 Heimlich lässt er ihnen das Geld in die Säcke legen.**
 Dazu bekommen sie Proviant. Daʿat Mikra bemerkt den Gegensatz: Als Josef in der Grube lag, aßen die Brüder, ohne ihm etwas zu geben (37,25).
-- *Warum das Geld?* Es erinnert an das Silber, für das Josef verkauft wurde (Alter, Daʿat Mikra). Passt die Erzählung zu den Verhältnissen der Väterzeit, so ist an abgewogenes Silber zu denken, nicht an Münzen (Alter; vgl. 23,16). Sarna hält den Grund für unklar. Josef könnte ihre Ehrlichkeit prüfen oder den Druck erhöhen wollen. In einer Fußnote nennt Daʿat Mikra die Erklärung, es sei eine Entschädigung für die Haft.
+- *Warum das Geld?* Es erinnert an das Silber, für das Josef verkauft wurde (Alter, Daʿat Mikra). Passt die Erzählung zu den Verhältnissen der Väterzeit, so ist an abgewogenes Silber zu denken, nicht an Münzen (Alter; vgl. 23,16). Sarna hält den Grund für unklar. Josef könnte ihre Ehrlichkeit prüfen oder den Druck erhöhen wollen. In einer Fußnote nennt Daʿat Mikra die Erklärung, es sei eine Entschädigung für die Haft. Grumet vermutet eine weitere Absicht: Kommen die Söhne mit Geld, aber ohne einen Bruder heim, muss Jakob denken, sie hätten ihn verkauft. So könnte auch die Wahrheit über Josef ans Licht kommen.
 
 **26–27 Unterwegs findet einer der Brüder sein Geld.**
 Das geschieht an einem Rastplatz, als er seinen Esel füttern will. Daʿat Mikra denkt an eine Herberge für Reisende, Sarna an ein einfaches Zeltlager.
@@ -124,7 +129,7 @@ Sie geben das Gespräch meist wörtlich wieder. Statt „Söhne eines Mannes“ 
 
 **33–34 Die Bedingung klingt in ihrem Bericht milder.**
 Simeon sei nur „bei ihm gelassen“ worden, und von Todesgefahr sagen sie nichts. Daʿat Mikra erklärt mit dem Ramban, dass sie Jakob dazu bewegen wollen, Benjamin mitzuschicken.
-- *Was wird ihnen zusätzlich versprochen?* Handel im Land, so Alter. Sarna übersetzt „sich frei bewegen“, lässt aber auch „handeln“ zu. Josef selbst hatte davon nichts gesagt (Daʿat Mikra).
+- *Was wird ihnen zusätzlich versprochen?* Handel im Land, so Alter. Sarna übersetzt „sich frei bewegen“, lässt aber auch „handeln“ zu. Josef selbst hatte davon nichts gesagt (Daʿat Mikra). Dasselbe Verb gebrauchte Hamor, als er für Dina freien Handel im Land anbot (34,10). Nach Grumet kann gerade dieser Zusatz Jakob misstrauisch machen: Hatten die Söhne auch mit Simeon ein Geschäft gemacht?
 
 **35 Beim Leeren der Säcke findet jeder sein Geld.**
 Alle erschrecken, auch der Vater. „Sie sahen“ und „sie fürchteten sich“ klingen im Hebräischen fast gleich (Sarna, Daʿat Mikra).
@@ -132,7 +137,7 @@ Alle erschrecken, auch der Vater. „Sie sahen“ und „sie fürchteten sich“
 
 **36 „Mich macht ihr kinderlos“, klagt Jakob.**
 Das betonte „mich“ am Satzanfang rückt seinen eigenen Schmerz in den Mittelpunkt (Alter, Sarna). Mit „auf mich“ endet die Klage auch; ihr Gleichmaß grenzt an Dichtung (Alter). Josef und Simeon sind fort, nun soll auch Benjamin gehen.
-- *Verdächtigt er die Söhne?* Der Midrasch bejaht es (Daʿat Mikra). Luzzatto widerspricht für Simeon: Jakob glaubt nicht, dass sie ihn getötet haben. Weil er Benjamin nicht ziehen lassen will, gibt er Simeon verloren.
+- *Verdächtigt er die Söhne?* Der Midrasch bejaht es (Daʿat Mikra), ebenso Grumet, der dafür auf Abraham, den Sohn des Maimonides, verweist: Das zurückgekehrte Geld und der fehlende Bruder wecken den Verdacht eines Verkaufs. Luzzatto widerspricht für Simeon: Jakob glaubt nicht, dass sie ihn getötet haben. Weil er Benjamin nicht ziehen lassen will, gibt er Simeon verloren.
 - *„Auf mich kommt alles“:* Luzzatto bezieht es auf jedes denkbare Unglück, nicht allein auf diese drei Söhne.
 - *Hofft er noch?* Von Josef und Simeon sagt Jakob dasselbe: „Er ist nicht mehr da.“ Alter hört darin zwei Möglichkeiten. Entweder gibt Jakob auch Simeon verloren, oder er hofft im Stillen, dass auch Josef nur fort ist und nicht tot.
 

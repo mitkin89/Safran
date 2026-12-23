@@ -1,6 +1,6 @@
 # Genesis 43 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Der Hunger zwingt die Familie zu einer zweiten Reise nach Ägypten. Juda übernimmt die Verantwortung für Benjamin, und Jakob lässt ihn schließlich ziehen. In Ägypten erwartet die Brüder kein Verhör, sondern ein Festmahl. Dass der Gastgeber ihr Bruder Josef ist, wissen sie noch immer nicht.
 
@@ -29,8 +29,9 @@ In Kapitel 42 steht davon nichts. Dort erzählen sie scheinbar ungefragt von Vat
 - *Wie alt ist Benjamin?* Das Wort „Knabe“ legt sein Alter nicht fest. Sarna hält ihn für noch sehr jung. Daʿat Mikra weist auf seine zehn Söhne hin (46,21), Alter schätzt ihn auf mindestens Ende zwanzig.
 
 **9–10 Juda bürgt mit seiner Person für den Bruder.**
-Er gebraucht zwei Rechtsformeln: Er steht für Benjamin ein wie ein Bürge für einen Schuldner, und von ihm darf Rechenschaft gefordert werden. Die zweite Formel gehört vor allem zur Haftung für vergossenes Blut (Sarna; Daʿat Mikra vergleicht 9,5). Ruben hatte voreilig das Leben seiner Söhne angeboten (42,37), Juda haftet selbst. Dabei stammte von ihm einst der Vorschlag, Josef zu verkaufen (Alter). Zugleich drängt er: Ohne das Zögern wären sie längst zweimal zurück.
+Er gebraucht zwei Rechtsformeln: Er steht für Benjamin ein wie ein Bürge für einen Schuldner, und von ihm darf Rechenschaft gefordert werden. Die zweite Formel gehört vor allem zur Haftung für vergossenes Blut (Sarna; Daʿat Mikra vergleicht 9,5). Ruben hatte voreilig das Leben seiner Söhne angeboten (42,37), Juda haftet selbst. Dabei stammte von ihm einst der Vorschlag, Josef zu verkaufen (Alter). Was er selbst nach Tamars Botschaft gelernt hat, verlangt er nun auch vom Vater: das Liebste zu wagen, damit die Familie eine Zukunft hat (Grumet). Zugleich drängt er: Ohne das Zögern wären sie längst zweimal zurück.
 - *„Schuldig für alle Tage“:* Sarna denkt an die Last eines Gewissens, das nie zur Ruhe kommt. Daʿat Mikra versteht es als lebenslange Schuld gegenüber dem Vater. Raschi, den es ebenfalls bringt, denkt an die kommende Welt.
+- *Woran erinnert der Satz Jakob?* „Ich bürge für ihn, von meiner Hand sollst du ihn fordern“ ist fast so gebaut wie Jakobs eigene Worte an Laban über die verlorenen Tiere (31,39). Ob Juda das beabsichtigt, lässt Grumet offen. Jedenfalls hält er dem Vater dessen eigene Redlichkeit vor.
 
 **11 Jakob gibt nach und lässt ein Geschenk aus den Erträgen des Landes packen.**
 Einige dieser Waren führte schon die Karawane mit sich, die Josef nach Ägypten brachte (37,25). Nun bringen die Brüder sie ihm selbst, ohne es zu ahnen (Alter, Sarna). Daʿat Mikra hält es für möglich, dass die Gaben Josef an jene Karawane erinnern.
@@ -50,7 +51,7 @@ Den Namen Benjamin spricht er nicht aus. Das Wort „Bruder“ soll die Söhne a
 
 **14 Jakob bittet „El Schaddai“ um Erbarmen und fügt sich.**
 Nach allen Vorkehrungen bleibt ihm nur noch das Gebet (Sarna). Der Gottesname erinnert an Isaaks Segen (28,3) und an Gottes eigene Zusage (35,11; Daʿat Mikra). Der „andere Bruder“ ist Simeon. Jakob nennt ihn nicht beim Namen, weil er ihm grollt (Daʿat Mikra). Der Midrasch hört darin eine Andeutung auf Josef. Daʿat Mikra verweist dazu auf Rahels Wunsch bei dessen Geburt: „Der Ewige füge mir einen anderen Sohn hinzu“ (30,24).
-- *„Wie ich kinderlos bin, bin ich kinderlos“:* Nach Luzzatto wägt Jakob ab: Wer schon so viel verloren hat, darf auch einen gefährlichen Ausweg wagen. Ebenso spricht Ester, bevor sie ungerufen zum König geht (Est 4,16). Sarna hört Ergebung. Alter findet zugleich den klagenden Ton wieder, den Jakob auch in 42,36 anschlägt.
+- *„Wie ich kinderlos bin, bin ich kinderlos“:* Nach Luzzatto wägt Jakob ab: Wer schon so viel verloren hat, darf auch einen gefährlichen Ausweg wagen. Ebenso spricht Ester, bevor sie ungerufen zum König geht (Est 4,16). Sarna hört Ergebung. Alter findet zugleich den klagenden Ton wieder, den Jakob auch in 42,36 anschlägt. Grumet erinnert an Rebekka, die mit demselben Verb fürchtete, beide Söhne an einem Tag zu verlieren (27,45).
 
 **15 Die Brüder ziehen nach Ägypten und stehen vor Josef.**
 Daʿat Mikra sieht eine Parallele: Jakob schickte einst Esau, der ihn töten wollte, ein Geschenk. Jetzt sendet er unwissend eines an Josef, den seine Brüder hatten töten wollen. Zu einem Gespräch kommt es noch nicht. Vielleicht übersieht Josef sie mit Absicht, um ihre Unruhe zu steigern (Sarna).
@@ -79,9 +80,10 @@ Ihr Gott habe ihnen einen Schatz geschenkt, sagt er, ihre Zahlung sei angekommen
 
 **24–25 Im Haus erhalten sie Wasser und Futter und legen das Geschenk bereit.**
 Der Vers nimmt den Faden von Vers 17 wieder auf (Sarna). Luzzatto unterscheidet mehrere Räume: Zuerst standen sie am Eingang, dann kamen sie in einen äußeren Teil, wo sie sich wuschen. Gegessen wurde im inneren. Wahrscheinlich richteten sie auch sich selbst und ihre Kleidung nach der staubigen Reise her (Daʿat Mikra). Das Werk gibt auch eine Beobachtung Alschichs wieder: Was der Verwalter jetzt tut, widerlegt ihre Ängste aus Vers 18. Sogar die Esel, um die sie fürchteten, werden versorgt.
+- *Gibt Josef sich versteckt zu erkennen?* Grumet nimmt es an. Das geschlachtete Tier (V. 16), das Wasser für die Füße und das Futter für die Esel erinnern ihn an die Gastfreundschaft Abrahams und Rebekkas (18,4–7; 24,25.32). Der Text schreibt Wasser und Futter freilich nur dem Verwalter zu. Dazu zählt Grumet die Gottesfurcht in 42,18, die Frage nach dem Vater (V. 27), den Segen für Benjamin (V. 29) und die Sitzordnung (V. 33). Nach seiner Lesart möchte Josef gefunden werden, aber nur, wenn die Brüder ihn wirklich suchen. Sie kommen nicht darauf.
 
 **26 Josef kommt, sie überreichen das Geschenk und werfen sich nieder.**
-Alle zusammen verneigen sich vor ihm. So erfüllt sich, ohne dass sie es merken, was Josef geträumt hatte (37,7; Daʿat Mikra). Im zweiten Traum verneigte sich auch die Sonne (37,9). Daʿat Mikra führt dazu den Neziv an, der schon in Jakobs Geschenk eine unbewusste Erfüllung sieht.
+Alle zusammen verneigen sich vor ihm. So erfüllt sich, ohne dass sie es merken, was Josef geträumt hatte (37,7; Daʿat Mikra). Im zweiten Traum verneigte sich auch die Sonne (37,9). Daʿat Mikra führt dazu den Netziv an, der schon in Jakobs Geschenk eine unbewusste Erfüllung sieht.
 
 **27–28 Josef fragt nach dem Vater, und sie verneigen sich nochmals.**
 Der strenge Ton des ersten Verhörs ist verschwunden. Josef gibt sich vertraut und herzlich, und seine Frage verrät mehr Nähe, als die Höflichkeit verlangt (Daʿat Mikra). Das Wort „Schalom“ kann an den letzten Auftrag Jakobs an ihn erinnern: Er sollte nach dem Wohlergehen der Brüder sehen (37,14; Daʿat Mikra).
@@ -101,6 +103,7 @@ Das hebräische Wort für „Erbarmen“ meint hier nicht Mitleid, sondern Zunei
 **32 Josef, die Brüder und die Ägypter essen getrennt.**
 Josef speist allein, weil sein Rang es verlangt (Daʿat Mikra, Sarna). Den Ägyptern war das gemeinsame Mahl mit Hebräern durch feste Regeln verboten (Sarna, Daʿat Mikra). Herodot berichtet Ähnliches über den Umgang mit Griechen: Kein Ägypter küsste einen Griechen, benutzte dessen Kochgerät oder aß Fleisch, das mit dessen Messer geschnitten war (Sarna).
 - *Was stößt die Ägypter ab?* Sarna nennt die Verachtung für Fremde und besonders für Hirten (46,34), dazu das Essen von Schafen. Auch Daʿat Mikra bezieht den Ausdruck auf die Menschen und auf ihre Speise. Luzzatto wendet ein, dass in Josefs Haus sicher nur Erlaubtes gekocht wurde, schon wegen seiner Frau, einer Priestertochter. Speisegesetze allein erklären die Trennung nicht: Auch Juden laden Fremde an ihren Tisch, wenn das Essen erlaubt ist. Er hält das Verbot für gesichert, seinen Grund aber für unbekannt.
+- *Fällt es den Brüdern nicht auf?* Josef sitzt weder bei den Hebräern noch bei den Ägyptern. Auch das könnte nach Grumet die Frage wecken, ob er überhaupt Ägypter ist.
 
 **33 Die Brüder sitzen nach dem Alter geordnet und staunen.**
 Die Sitzordnung kann nur von Josef stammen (Alter, Daʿat Mikra, Sarna). Er kennt sie, sie kennen ihn nicht, und an diesem Tisch wird der Unterschied sichtbar (Alter). Im Midrasch gibt Josef vor, das Alter der Brüder mit Hilfe seines Bechers zu erkennen (Sarna, Daʿat Mikra). Sarna führt auch Chiskuni an, der das Staunen auf die getrennten Tische bezieht. Auch die Ägypter dürften sich gewundert haben, dass ihr Herr fremde Hirten einlädt (Sarna).

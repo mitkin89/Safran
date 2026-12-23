@@ -1,8 +1,10 @@
 # Genesis 39 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Josef steigt im Haus seines ägyptischen Herrn auf, wird von dessen Frau bedrängt, verleumdet und eingesperrt. Anfang und Schluss des Kapitels entsprechen einander: Zweimal wird Josef ein Haus anvertraut, zweimal heißt es, der Ewige sei mit ihm. Viermal steht dieser Satz im Kapitel. Er gibt Ereignissen, die zufällig aussehen, ihren Zusammenhang und erklärt, wie aus dem verwöhnten Jungen ein gefestigter Mann wird (Sarna). Auch die Leitwörter „alles“, „Hand“, „Haus“, „Segen“ und „gelingen“ halten den Text zusammen. Für Alter ist kaum ein anderer Abschnitt der Genesis so regelmäßig gebaut.
+
+- *Warum geht die Erzählung mit Josef weiter?* Lot, Ismael und Esau verlassen die Familie, werden Väter eigener Völker und treten dann zurück. Auch Josef ist fort und heiratet später eine Ägypterin. Dass die Genesis ihm trotzdem folgt, hält Grumet für überraschend. Offen bleibt damit lange, ob er zur Familie und zu ihrem Bund zurückfindet.
 
 **1 Josef wird nach Ägypten gebracht, und Potifar kauft ihn.**
 Nach dem Kapitel über Juda knüpft der Vers wieder an 37,36 an (Daʿat Mikra, Sarna). Beide hören im betonten Wort „Ägypter“ schon die spätere Knechtschaft Israels. Alter hält es für möglich, dass „ein ägyptischer Mann“ das Gegenstück zum abschätzigen „ein hebräischer Mann“ in V. 14 bildet. Name und Titel des Käufers zeigen, in was für ein vornehmes Haus Josef gerät (Sarna).
@@ -16,6 +18,7 @@ Er darf im Haus bleiben und muss nicht aufs Feld. Das ist sein erster Aufstieg (
 
 **3 Der Herr erkennt, woher Josefs Erfolg kommt.**
 Er schließt aus Josefs Tüchtigkeit auf göttliche Hilfe (Sarna). Ähnlich urteilten Abimelech über Isaak (26,28) und Laban über Jakob (30,27; Daʿat Mikra). Der Midrasch, den Daʿat Mikra anführt, sagt: Der Name Gottes war Josef geläufig. Tatsächlich spricht Josef auch vor Nichtisraeliten immer wieder von Gott (V. 9; 41,16).
+- *Weiß es auch Josef?* Grumet bezweifelt das, anders als der eben genannte Midrasch. Was sein Herr bemerkt, müsse Josef erst lernen. Seine Abstürze versteht Grumet darum als Schritte einer Erziehung, die erst vor dem Pharao ans Ziel kommt (41,16).
 
 **4 Josef wird persönlicher Diener und dann Verwalter des Hauses.**
 Das Wort für seinen Dienst klingt vornehmer als das übliche Wort für Sklavenarbeit (Luzzatto). Luzzatto zählt damit drei Stufen des Aufstiegs, Sarna vier. Das Amt des Hausverwalters ist auch aus ägyptischen Texten bekannt (Sarna).
@@ -29,6 +32,7 @@ Dasselbe hatte Jakob bei Laban bewirkt (30,27.30). Daʿat Mikra erinnert zudem a
 Er verlangt nicht einmal mehr eine Abrechnung (Daʿat Mikra, ähnlich eine von Luzzatto angeführte Erklärung). Der Hinweis auf seine Schönheit bereitet das Folgende vor. Mit denselben Worten wurde seine Mutter Rahel beschrieben (29,17). Von keinem anderen Mann sagt die Bibel dies in dieser Form (Sarna).
 - *Was ist mit dem Brot gemeint?* Luzzatto folgt Raschbam: Der Herr wusste vom ganzen Haushalt nur noch, was auf seinem Tisch stand. Ibn Esra meint, ein Hebräer habe die Speisen nicht berühren dürfen. Luzzatto widerspricht: Ein Sklave übernahm die Bräuche des Hauses. Eine alte Auslegung versteht „Brot“ als Umschreibung für die Ehefrau (vgl. V. 9; Spr 30,20). Sarna nennt sie neben der Erklärung aus den ägyptischen Speisesitten (43,32). Für Daʿat Mikra trifft sie den tieferen Sinn.
 - *Ein drohender Unterton?* „In der Hand lassen“ bedeutet sonst „preisgeben“. Dieselben Wörter kehren in V. 12–13 wieder, wo das Gewand in der Hand der Frau bleibt. Sarna hört darin eine absichtliche Andeutung kommenden Unheils.
+- *Warum steht die Schönheit erst hier?* Der Midrasch Tanchuma (bei Grumet) achtet auf die Stellung nach dem Aufstieg: Als Josef sich in seinem Amt sah, begann er zu essen, zu trinken und sich das Haar zu richten. Gott hält ihm dort vor, dass sein Vater unterdessen um ihn trauert, und schickt ihm die Prüfung mit der Frau seines Herrn.
 
 **7 Die Frau seines Herrn fordert ihn auf, mit ihr zu schlafen.**
 Ihr Name fehlt. Die Bezeichnung „Frau seines Herrn“ zeigt, wie gefährlich eine Weigerung für Josef ist (Sarna). Daʿat Mikra erwägt, dass die Einleitung an 22,1 erinnern soll: Auch Josef wird geprüft.
@@ -37,8 +41,11 @@ Ihr Name fehlt. Die Bezeichnung „Frau seines Herrn“ zeigt, wie gefährlich e
 
 **8–9 Josef weigert sich und nennt seine Gründe.**
 Auf ihren Befehl aus zwei hebräischen Wörtern folgt eine Antwort aus fünfunddreißig; der Gegensatz kennzeichnet beide Personen (Alter). Über „er weigerte sich“ steht ein seltener, lang gezogener Akzent. Daʿat Mikra hört darin einen überlegten und festen Entschluss. Sarna unterscheidet drei Gründe: das Vertrauen des Herrn, dessen Recht als Ehemann und die Sünde vor Gott. Luzzatto erklärt „das große Unrecht“ als Undank; selbst wenn Potifar nichts erfährt, weiß Gott davon. Daʿat Mikra entnimmt dem Vers, dass jedes Unrecht an einem Menschen auch Gott trifft. Dieselbe Wendung „nichts vorenthalten“ steht in der Erzählung von Isaaks Bindung (22,12), wo auch Abraham geprüft wird (Daʿat Mikra).
-- *Warum sagt Josef „Gott“ und nicht den Gottesnamen?* Er spricht mit einer Frau aus einem anderen Volk (Sarna, ähnlich der von Daʿat Mikra angeführte Neziw).
+- *Warum sagt Josef „Gott“ und nicht den Gottesnamen?* Er spricht mit einer Frau aus einem anderen Volk (Sarna, ähnlich der von Daʿat Mikra angeführte Netziv).
 - *Galt Ehebruch auch bei anderen Völkern als Unrecht?* Ja. Daʿat Mikra verweist auf die Worte des Pharao (12,18) und Abimelechs (26,10), auf Hammurabis Gesetze und auf die ägyptische Erzählung von den zwei Brüdern. Sarna sieht dennoch einen Unterschied: Im Alten Orient war Ehebruch vor allem eine Kränkung des Ehemanns, in Israel verstößt er gegen Gottes Willen. Josef nennt beides.
+- *Warum nennt Josef Gott erst am Schluss?* Die Überlieferung hört hier Josefs Standhaftigkeit.
+  - Ramban erklärt die Reihenfolge aus der Lage: Josef beginnt mit dem Vertrauensbruch, weil er meint, dass die Frau das eher versteht. Danach nennt er die Sünde vor Gott. Radak denkt an das Verbot des Ehebruchs, das Gott allen Menschen gegeben hat. In Bereschit Rabba (87,5) sagt Josef, er fürchte seinen Vater, seinen Herrn und Gott.
+  - Grumet liest die Absage kritischer. Josef rede vor allem von seinem Herrn und von der eigenen Stellung im Haus. Darin hört Grumet Selbstgefallen, ja ein Spiel mit der Gefahr, das die Frau eher ermutigt. Selbst „gegen Gott“ hält er nicht für eindeutig, denn das hebräische Wort kann auch nur verstärken. So erklärt Radak die Größe Ninives in Jona 3,3. In unserem Vers bezieht Radak es allerdings auf Gott.
 
 **10 Sie redet Tag für Tag auf ihn ein, doch er hört nicht auf sie.**
 Auf seine Gründe geht sie nicht ein, sie setzt auf Ausdauer (Sarna). Nach den Weisen dauerte das ein ganzes Jahr (Daʿat Mikra).
@@ -69,7 +76,7 @@ Es soll als Beweis dienen. Schon einmal wurde Josef ein Kleid genommen und für 
 **17–18 Ihrem Mann erzählt sie die Geschichte etwas anders.**
 Jetzt spricht sie vom „hebräischen Sklaven“, um die Anmaßung zu betonen. Vor dem Gesinde, das selbst aus Sklaven bestand, hatte sie das Wort vermieden (Alter). Statt „mit uns“ sagt sie nun „mit mir“; das soll den Ehemann eifersüchtig machen (Sarna). Daʿat Mikra verweist auf Nechama Leibowitz, die den Hergang und die beiden Fassungen der Frau Zeile für Zeile verglichen hat.
 - *Was lässt sie weg?* Dass Josef mit ihr schlafen wollte, sagt sie diesmal nicht ausdrücklich. Sarna vermutet, dass dies half, ihm das Leben zu retten.
-- *Beschuldigt sie auch ihren Mann?* Ohne Satzzeichen lässt sich der Satz ebenso als Vorwurf lesen: Du hast ihn hergebracht, damit er mit mir seinen Mutwillen treibt (Alter).
+- *Beschuldigt sie auch ihren Mann?* Ohne Satzzeichen lässt sich der Satz ebenso als Vorwurf lesen: Du hast ihn hergebracht, damit er mit mir seinen Mutwillen treibt (Alter). Auch Grumet hört den Vorwurf, hier wie in V. 14, und schließt auf Spannungen zwischen den Eheleuten. Ähnlich schob Adam die Schuld auf „die Frau, die du mir gegeben hast“ (3,12).
 
 **19 Der Herr wird zornig.**
 „Solche Dinge“ bedeutet einfach „so und so“ (Luzzatto).
@@ -77,10 +84,11 @@ Jetzt spricht sie vom „hebräischen Sklaven“, um die Anmaßung zu betonen. V
 
 **20 Josef kommt in das Gefängnis für die Gefangenen des Königs.**
 Es liegt auf dem Anwesen seines Herrn (vgl. 40,3; Sarna, Daʿat Mikra). Haftstrafen kennt das übrige altorientalische Recht nicht, in Ägypten sind sie gut bezeugt. Die Erzählung trifft also eine ägyptische Eigenheit. Ein Papyrus berichtet sogar von Sklaven, die in das „kleine Gefängnis“ eines hohen Schatzbeamten kamen (Sarna). Nach Ps 105,18 lag Josef in Fesseln.
-- *Warum wird er nicht hingerichtet?* Daʿat Mikra hält es für wahrscheinlich, dass Potifar seiner Frau nicht glaubte. Sarna erwägt solche Zweifel oder besondere Zuneigung zu Josef. Luzzatto nennt zwei Ansichten: Potifar war unsicher (Ibn Esra), oder er wusste um Josefs Unschuld und wollte seine Frau decken. Dass Josef sich verteidigt hat, sagt der Text nicht. Sarna nimmt es an, denn auch sein Flehen in der Grube erfährt man erst später (42,21). Daʿat Mikra vermutet, dass er seine Unschuld beteuerte, seine Herrin aber nicht bloßstellte.
+- *Warum wird er nicht hingerichtet?* Daʿat Mikra hält es für wahrscheinlich, dass Potifar seiner Frau nicht glaubte. Sarna erwägt solche Zweifel oder besondere Zuneigung zu Josef. Luzzatto nennt zwei Ansichten: Potifar war unsicher (Ibn Esra), oder er wusste um Josefs Unschuld und wollte seine Frau decken. Dass Josef sich verteidigt hat, sagt der Text nicht. Sarna nimmt es an, denn auch sein Flehen in der Grube erfährt man erst später (42,21). Daʿat Mikra vermutet, dass er seine Unschuld beteuerte, seine Herrin aber nicht bloßstellte. Grumet hält für gut möglich, dass Potifar nur handelt, weil die Anklage ihn bloßstellt. Den wertvollen Mann behalte er in der Nähe, um ihn vielleicht einmal zurückzuholen.
 - *Was bedeutet „Sohar“?* Das Wort für das Gefängnis steht nur in dieser Erzählung. Luzzatto hält es mit Ibn Esra für ägyptisch. Sarna denkt an einen runden, umschlossenen Bau, schließt ein Fremdwort aber nicht aus.
 - *Ein Hinweis auf das Alter der Tora:* Luzzatto zieht aus diesem Wort einen Schluss. Der Text erklärt es sofort selbst: „der Ort, wo die Gefangenen des Königs lagen“. Die Propheten sprechen oft vom Gefängnis, gebrauchen dafür aber immer andere Ausdrücke. Also schrieb hier Mose ein ägyptisches Wort, das seine Zeitgenossen kannten und spätere Geschlechter nicht mehr.
 - *Wohin gehört „und er war dort im Gefängnis“?* Luzzatto (nach seinem Schüler Sch. Modena) zieht den Satz zu V. 21: Während Josef dort war, stand der Ewige ihm bei. Alter und Sarna folgen ihm.
+- *Ein Abstieg?* Nur dem Anschein nach, bemerkt Grumet. Im Gefängnis des Königs begegnet Josef den Männern, durch die der Pharao später von ihm erfährt. In Potifars Haus hätte er sie kaum getroffen.
 
 **21 Auch im Gefängnis ist der Ewige mit Josef.**
 Hier kann sich Josef noch durch keine Leistung empfehlen. Darum braucht er zuerst Gottes Güte (Sarna). Luzzatto unterscheidet: „Güte“ geht vom Liebenden aus, „Gunst“ haftet am Geliebten. Daʿat Mikra sieht einen Vorklang des Auszugs, bei dem Gott dem Volk Gunst bei den Ägyptern gibt (Ex 3,21).
@@ -90,3 +98,4 @@ Hier kann sich Josef noch durch keine Leistung empfehlen. Darum braucht er zuers
 
 **23 Der Aufseher kontrolliert nichts, denn der Ewige lässt Josef alles gelingen.**
 Der Schluss nimmt die Verse 2–6 wieder auf. Was Josef im Haus des Herrn erreicht hatte, wiederholt sich im Gefängnis (Alter, Daʿat Mikra, Sarna).
+- *Ein kleines Wort:* Potifar weiß von „nichts“ (*meʾuma*, V. 6), „nichts“ hat er Josef vorenthalten (V. 9), der Aufseher sieht nach „nichts“, und Josef beteuert später, „nichts“ getan zu haben (40,15). Vier der sechs Belege in der Genesis stehen in dieser Geschichte. Für Grumet entgeht den beiden Herren, was Josef tut, weil Gott es lenkt. Josef selbst erkenne noch nicht, dass auch sein Unglück aus dieser Quelle kommt.

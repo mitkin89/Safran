@@ -1,6 +1,6 @@
 # Genesis 30 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Der erste Teil erzählt vom Wettstreit der Schwestern Rahel und Lea und von der Geburt weiterer acht Kinder Jakobs. Er endet mit Josef, dem lange ersehnten Sohn Rahels. Im zweiten Teil handelt Jakob mit Laban einen neuen Lohn aus und wird reich. Beide Teile führen zu derselben Frage: Was bewirken menschliche Mittel, und was kommt von Gott?
 
@@ -10,7 +10,7 @@ Kinderlosigkeit galt als Schande, und der Anblick der Schwester verschärft den 
 
 **2 Jakob wird zornig: „Bin ich an Gottes Stelle?“**
 Nur Gott entscheidet darüber, wer Kinder bekommt (Sarna). Mit derselben Frage wird Rahels Sohn Josef einmal seinen Brüdern antworten (50,19; Daʿat Mikra).
-- *Warum so heftig?* Daʿat Mikra hört Schmerz im Zorn und vermutet auch alten Groll: Rahel musste von der Täuschung in der Hochzeitsnacht gewusst haben. Die Weisen tadeln Jakob, weil man so nicht mit einer Bedrängten spricht (Daʿat Mikra). Wie eine bessere Antwort klingt, zeigt Elkana gegenüber Hanna (1 Sam 1,8; Daʿat Mikra). Noch ein zweites Mal erzählt der Text von Jakobs Zorn, und wieder hat Rahel damit zu tun: beim Streit mit Laban, den ihr Diebstahl ausgelöst hat (31,36; Daʿat Mikra).
+- *Warum so heftig?* Daʿat Mikra hört Schmerz im Zorn und vermutet auch alten Groll: Rahel musste von der Täuschung in der Hochzeitsnacht gewusst haben. Die Weisen tadeln Jakob, weil man so nicht mit einer Bedrängten spricht (Daʿat Mikra). Wie eine bessere Antwort klingt, zeigt Elkana gegenüber Hanna (1 Sam 1,8; Daʿat Mikra). Noch ein zweites Mal erzählt der Text von Jakobs Zorn, und wieder hat Rahel damit zu tun: beim Streit mit Laban, den ihr Diebstahl ausgelöst hat (31,36; Daʿat Mikra). Grumet hört Ohnmacht: Jakob soll geben, was nicht in seiner Macht liegt. Auch vermisst Grumet ein Gebet für Rahel, wie Isaak es für Rebekka sprach (25,21). Ramban erwägt allerdings, dass Jakob gewiss gebetet hat und nicht erhört wurde.
 - *Was fehlt hier?* In anderen Erzählungen erfährt die kinderlose Frau durch einen Boten Gottes, dass sie gebären wird. Rahel wendet sich stattdessen an ihren Mann und muss dann selbst einen Weg suchen (Alter).
 
 **3 Rahel gibt ihm ihre Magd Bilha.**
@@ -31,7 +31,7 @@ Rahel beschreibt ihr Verhältnis zu Lea als ein Ringen. Darin gleicht sie Jakob,
 
 **9 Auch Lea gibt Jakob ihre Magd.**
 Sie hat bereits vier Söhne. Ihr Grund wird nicht genannt.
-- *Warum tut sie es?* Nach Sarna wünschte Jakob sich vielleicht mehr Kinder, und Lea stellte das über die eigene Kränkung. Später spricht sie davon wie von einem Verdienst (V. 18). Auch Daʿat Mikra denkt an den Wunsch nach mehr Söhnen, räumt aber ein, dass ein sicherer Beleg fehlt. Leas Schritt wurde verschieden beurteilt. Der Chatam Sofer (M. Sofer) sieht darin einen Treubruch an Rahel. Der Neziv (N. Z. J. Berlin) nimmt sie in Schutz und beruft sich auf ihre eigenen Worte in V. 18 (beide bei Daʿat Mikra).
+- *Warum tut sie es?* Nach Sarna wünschte Jakob sich vielleicht mehr Kinder, und Lea stellte das über die eigene Kränkung. Später spricht sie davon wie von einem Verdienst (V. 18). Auch Daʿat Mikra denkt an den Wunsch nach mehr Söhnen, räumt aber ein, dass ein sicherer Beleg fehlt. Leas Schritt wurde verschieden beurteilt. Der Chatam Sofer (M. Sofer) sieht darin einen Treubruch an Rahel. Der Netziv (N. Z. J. Berlin) nimmt sie in Schutz und beruft sich auf ihre eigenen Worte in V. 18 (beide bei Daʿat Mikra).
 
 **10–11 Gad: „Glück ist gekommen.“**
 „Gad“ bedeutet Glück. Der Midrasch erklärt, warum bei Silpa keine Schwangerschaft erwähnt wird: Sie war so jung, dass man sie ihr nicht ansah (Daʿat Mikra).
@@ -49,12 +49,12 @@ Die Weizenernte liegt etwa im Mai (Sarna). Ruben ist vermutlich erst vier oder f
 - *Hilft die Pflanze?* Der Fortgang spricht dagegen. Lea gibt sie weg und bekommt drei Kinder, Rahel behält sie und muss weiter warten (Sarna, ähnlich Daʿat Mikra). Zudem wird Gott in den Versen bis zur Geburt Josefs siebenmal genannt. Sarna hält das kaum für Zufall: Der Text weist den Aberglauben stillschweigend zurück.
 
 **15 Die Schwestern handeln eine Nacht gegen die Dudaim aus.**
-Zum ersten Mal hört man die beiden miteinander reden, und das Gespräch ist bitter (Alter). Lea wirft Rahel vor, ihr den Mann genommen zu haben. Damit vergisst sie, was Rahel für sie getan hat (Daʿat Mikra). Wie zwischen Jakob und Esau wird ein Vorrecht gegen etwas Pflanzliches getauscht, nur gibt es diesmal die Jüngere her (Alter). Sarna hört auch im Verb „liegen“ einen Missklang: Zärtlich ist es in der Genesis nirgends gemeint.
+Zum ersten Mal hört man die beiden miteinander reden, und das Gespräch ist bitter (Alter). Lea wirft Rahel vor, ihr den Mann genommen zu haben. Damit vergisst sie, was Rahel für sie getan hat (Daʿat Mikra). Wie zwischen Jakob und Esau wird ein Vorrecht gegen etwas Pflanzliches getauscht, nur gibt es diesmal die Jüngere her (Alter). Sarna hört auch im Verb „liegen“ einen Missklang: Zärtlich ist es in der Genesis nirgends gemeint. Zu Leas Vorwurf bemerkt auch Grumet, dass es eher umgekehrt war: Sie hatte Rahels Mann bekommen.
 
 **16 Lea geht Jakob entgegen: „Zu mir sollst du kommen.“**
 Gemeint ist ihr Zelt, denn jede der Frauen hatte ein eigenes (Luzzatto, Daʿat Mikra). „Gemietet“ hat sie ihn, weil er sonst meist bei Rahel wohnte und diese für den Verzicht bezahlt wurde (Luzzatto).
 - *Warum geht sie hinaus?* Daʿat Mikra führt Radak an: Sie wollte vermeiden, dass Jakob erst Rahels Zelt betritt und von dort weggeholt werden muss.
-- *Was sagt das über Jakob?* Er fügt sich wortlos, wie schon bei Bilha. Aus Leas Wortwahl schließt Alter, dass er sie bis dahin gemieden hat.
+- *Was sagt das über Jakob?* Er fügt sich wortlos, wie schon bei Bilha. Aus Leas Wortwahl schließt Alter, dass er sie bis dahin gemieden hat. Grumet sieht eine Umkehrung der ersten zwanzig Generationen. Dort kommen Frauen fast nur vor, weil sie Kinder gebären; hier verfügen die Frauen über Jakob, ohne ihn zu fragen. Über seine Arbeit bestimmt Laban, über seine Nächte bestimmen die Schwestern.
 - *Warum erzählt die Tora etwas so Privates?* Ovadja Sforno sieht darin die Lauterkeit der Eltern Israels: Es geht ihnen um Kinder, nicht um Lust, und Lea nimmt der Schwester nichts gegen deren Willen. Auch der Talmud lobt sie. Eine Frau, die ihren Mann so bittet, bekomme Söhne von besonderer Einsicht, wie sie später dem Stamm Issachar nachgesagt wird (1 Chr 12,33; beide bei Daʿat Mikra).
 
 **17–18 Issachar: „Gott hat mir meinen Lohn gegeben.“**
@@ -84,10 +84,11 @@ Rahel deutet den Namen doppelt. „Asaf“ blickt zurück: Gott hat ihre Schande
 **25 Nach Josefs Geburt will Jakob nach Hause.**
 Die zweiten sieben Dienstjahre sind um (Daʿat Mikra). Alter rechnet wegen der vielen Geburten sogar mit einigen Jahren mehr. Gottes Zusage zahlreicher Nachkommen beginnt sich zu erfüllen, nun steht die versprochene Heimkehr an (28,15; Sarna).
 - *Warum gerade jetzt?* Daʿat Mikra führt Radak an: Solange Rahel kein Kind hatte, hätte Laban sie zurückhalten können. Es vermutet weiter, dass Jakob lange auf eine Nachricht seiner Mutter gewartet hatte, die ihn rufen wollte (27,45). Sein „Schick mich fort“ nimmt das Verb auf, mit dem sie diese Nachricht angekündigt hatte.
-- *Warum „an meinen Ort und in mein Land“?* Er hat in Haran geheiratet und Kinder bekommen, und doch ist nur Kanaan seine Heimat (Daʿat Mikra).
+- *Warum „an meinen Ort und in mein Land“?* Er hat in Haran geheiratet und Kinder bekommen, und doch ist nur Kanaan seine Heimat (Daʿat Mikra). Grumet hört in „mein Ort“ dagegen, wie blass die Erinnerung geworden ist. Von Vaterhaus und Verheißung sagt Jakob nichts.
 
 **26 Er fordert seine Frauen und Kinder.**
 Mehrmals betont er, wie er gedient hat (Alter, Daʿat Mikra). Sarna erklärt den rechtlichen Hintergrund. Jakob hat eine Schuld abgearbeitet. Wer seinen Dienst beendet, soll nicht mit leeren Händen gehen (vgl. Dtn 15,13–14). Auch das Verb „fortschicken“ gebraucht man für das Freilassen eines Dieners. Laban versteht den Wink und fragt darum gleich nach dem Lohn (Sarna). Die Kinder nennt er, weil bei einem Sklaven Frau und Nachkommen dem Herrn gehörten (Ex 21,4). Er macht klar, dass das für ihn nicht gilt.
+- *Fordert er oder bittet er?* Grumet liest den Vers anders als Sarna: Jakob erbittet sogar, was ihm längst gehört, seine Frauen und Kinder. Dreimal steht in dem einen Satz die Wurzel „dienen“. Er spricht, als gälte für ihn das Sklavengesetz, und zwar in der für Laban günstigsten Auslegung.
 
 **27 Laban gibt zu, dass er um Jakobs willen gesegnet ist.**
 Dasselbe wird von Potifar und Josef erzählt (39,5; Daʿat Mikra).
@@ -95,7 +96,7 @@ Auf die höfliche Einleitung folgt keine Bitte. Luzzatto ergänzt sie: „Geh ni
 - *Was heißt „nichaschti“?* Sonst bedeutet es „durch Wahrsagen erfahren“. So versteht es Daʿat Mikra und denkt dabei an die Terafim, die Rahel später mitnimmt (31,19). Wahrsagen war bei den Aramäern verbreitet; aus Aram holt man später auch Bileam (Num 23,7), der gestehen muss, dass es gegen Jakob nichts ausrichtet (Num 23,23; Daʿat Mikra). Alter und Sarna halten das hier für unpassend. Einleuchtender finden sie eine Verbindung mit dem Akkadischen: „Ich bin reich geworden.“
 
 **28 „Nenne mir deinen Lohn.“**
-Laban übergeht den Wunsch nach Abreise und tut so, als wolle Jakob nur um künftigen Lohn verhandeln (Sarna).
+Laban übergeht den Wunsch nach Abreise und tut so, als wolle Jakob nur um künftigen Lohn verhandeln (Sarna). Grumet hört in „nenne“ (nokva) einen Anklang an „weiblich“ (nekeva): Als Jakob zuletzt seinen Lohn bestimmen durfte, wählte er Rahel und diente vierzehn Jahre. Die Höhe des Lohns ist Laban nach Grumet gleichgültig, denn er will vor allem Jakob behalten.
 
 **29–30 Jakob erinnert an seine Leistung.**
 Statt einen Preis zu nennen, stellt er fest, was Laban ihm verdankt. Aus wenigem Vieh ist eine große Menge geworden (Alter, Sarna). Den Erfolg schreibt er Gott zu, aber Gottes Segen kam eben mit ihm. D. Hoffmann, den Daʿat Mikra anführt, sieht beides zusammenwirken: Der Segen macht die Arbeit fruchtbar und setzt sie zugleich voraus. Jetzt will er auch für die eigene Familie sorgen.
@@ -136,8 +137,8 @@ Der Satz ist dunkel, wie Daʿat Mikra einräumt.
 
 **41–42 Die Stäbe legt er nur für die kräftigen Tiere aus.**
 So bekommt Laban die schwachen und Jakob die starken. Gerade die kräftigen trugen eher die verborgene Anlage (Feliks bei Alter, ähnlich Sarna). Luzzatto denkt an die Zeit des Wurfs: kräftige Tiere werfen im Frühjahr, schwache Junge kommen im Herbst. Daʿat Mikra meint, die schwachen würden später brünstig.
-- *Ist das redlich?* Luzzatto verteidigt Jakob. Laban hatte ihn mit Lea betrogen und zu sieben weiteren Jahren gezwungen. Auch Gottes Hilfe steht für ihn fest. Alter spricht dagegen von einem Täuschungsplan und erinnert daran, dass auch beim erschlichenen Segen Ziegen im Spiel waren (27,9). Daʿat Mikra nennt mehrere Gründe für Jakob. Gegen einen Betrüger darf man sich mit List wehren (vgl. 2 Sam 22,27). Er arbeitete offen vor aller Augen. Und weder Laban noch seine Söhne, die ihm sonst vieles vorwerfen, beschweren sich je über die Stäbe.
+- *Ist das redlich?* Luzzatto verteidigt Jakob. Laban hatte ihn mit Lea betrogen und zu sieben weiteren Jahren gezwungen. Auch Gottes Hilfe steht für ihn fest. Alter spricht dagegen von einem Täuschungsplan und erinnert daran, dass auch beim erschlichenen Segen Ziegen im Spiel waren (27,9). Daʿat Mikra nennt mehrere Gründe für Jakob. Gegen einen Betrüger darf man sich mit List wehren (vgl. 2 Sam 22,27). Er arbeitete offen vor aller Augen. Und weder Laban noch seine Söhne, die ihm sonst vieles vorwerfen, beschweren sich je über die Stäbe. Grumet urteilt streng, gleich ob Jakob mit Volksglauben oder mit Zucht arbeitet: Statt offen sein Recht zu verlangen, handelt er wieder hinter dem Rücken des anderen, wie einst beim Vater. Und wie damals den Bruder entfremdet er sich nun die Schwäger (31,1).
 - *Wozu überhaupt Stäbe, wenn Gott hilft?* Reggio antwortet: Der Mensch soll das Seine tun und danach auf Gott vertrauen (bei Daʿat Mikra).
 
 **43 Jakob wird außerordentlich reich.**
-Das Verb für „sich ausbreiten“ stand schon in Gottes Zusage von Bet-El (28,14), sie erfüllt sich nun (Sarna). Es ist auch dasselbe Wort, mit dem Jakob Labans Zuwachs beschrieb (V. 30; Daʿat Mikra). Die seltenen Tiere konnte er gegen Knechte, Mägde, Kamele und Esel eintauschen (Sarna). Eine ähnliche Liste steht bei Abram (12,16), und auch er war in der Fremde (Daʿat Mikra).
+Das Verb für „sich ausbreiten“ stand schon in Gottes Zusage von Bet-El (28,14), sie erfüllt sich nun (Sarna). Es ist auch dasselbe Wort, mit dem Jakob Labans Zuwachs beschrieb (V. 30; Daʿat Mikra). Die seltenen Tiere konnte er gegen Knechte, Mägde, Kamele und Esel eintauschen (Sarna). Eine ähnliche Liste steht bei Abram (12,16), und auch er war in der Fremde (Daʿat Mikra). Grumet vergleicht Isaak, der ausgerechnet in einer Hungersnot hundertfach erntete (26,1.12): Bei Vater wie Sohn kommt der Reichtum von Gott, nicht aus eigenem Geschick.

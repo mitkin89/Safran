@@ -1,10 +1,11 @@
 # Genesis 26 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Nur in diesem Kapitel steht Isaak als Handelnder im Mittelpunkt (Alter). Vieles erinnert an Abraham: die Hungersnot, die als Schwester ausgegebene Frau, der Streit um Brunnen und der Vertrag mit dem König. Isaak wird so als Erbe der Verheißung bestätigt. Er allein unter den Erzvätern darf das Land nie verlassen (Daʿat Mikra). Mit 180 Jahren lebt er dort auch am längsten (35,28; Daʿat Mikra).
 
 - *Lose Stücke oder ein Ganzes?* Darüber sind die Forscher uneins. Alter entscheidet die Frage nicht, hält aber die Stellung des Kapitels für notwendig: Zwischen dem Kauf der Erstgeburt und dem Segen muss von Isaak selbst erzählt werden, von seinem Recht auf das Land und seinem Gedeihen dort. Daʿat Mikra zeigt eine Klammer: Beide Gottesreden (V. 2–5 und 24) nennen am Anfang wie am Schluss Abraham.
+- *Was macht Isaak zum Erzvater?* Grumet liest das Kapitel als Geschichte einer Reifung. Zuerst ahmt Isaak den Vater nach, ohne es recht zu können, am Ende setzt er dessen Werk aus eigener Entscheidung fort. Etwas Neues schafft er nicht, doch ohne einen beharrlichen Bewahrer hätte Abrahams Neubeginn keinen Bestand gehabt.
 
 **1 Eine Hungersnot treibt Isaak nach Gerar.**
 Der Text verweist selbst auf die frühere Hungersnot zur Zeit Abrahams (12,10). Gerar lag am Weg nach Ägypten und hatte gewiss Vorräte. Auch der Vertrag aus 21,22–34 ließ Gutes hoffen (Sarna).
@@ -17,9 +18,10 @@ Der Text verweist selbst auf die frühere Hungersnot zur Zeit Abrahams (12,10). 
   - Kitchen hält für denkbar, dass der König und seine Leute aus der Ägäis stammten und erst später „Philister“ genannt wurden (siehe zu 21,32).
 
 **2 Gott verbietet ihm, nach Ägypten zu ziehen.**
-Von Abraham verlangte Gott den Aufbruch, von Isaak das Bleiben. Sarna sieht in beidem eine Probe: Wer von seinen Herden lebt, setzt mit dem Bleiben alles aufs Spiel. Luzzatto sieht den Zweck darin, dass Isaak gerade im Hungergebiet Gottes Fürsorge erfahren soll (V. 12). Schon Abraham wollte nicht, dass sein Sohn das Land verlässt (24,6; Daʿat Mikra).
+Von Abraham verlangte Gott den Aufbruch, von Isaak das Bleiben. Sarna sieht in beidem eine Probe: Wer von seinen Herden lebt, setzt mit dem Bleiben alles aufs Spiel. Luzzatto sieht den Zweck darin, dass Isaak gerade im Hungergebiet Gottes Fürsorge erfahren soll (V. 12). Schon Abraham wollte nicht, dass sein Sohn das Land verlässt (24,6; Daʿat Mikra). Grumet beachtet auch die Form: Bei Abraham blieb das Ziel offen (12,1; 22,2). Isaak hört zunächst ähnlich unbestimmte Worte, dann aber sogleich den klaren Auftrag, hier zu wohnen (V. 3).
 - *Warum darf gerade Isaak nicht fort?* Der Midrasch, den Daʿat Mikra anführt, erinnert an den Altar von Morija: Isaak gleicht einem Ganzopfer, das außerhalb des heiligen Bezirks untauglich wird.
-- *Ist „wohne im Land“ mehr als eine Erlaubnis?* Die Weisen hörten darin die Aufforderung, zu säen und zu pflanzen. Der Neziv (N. Z. J. Berlin) leitet daraus das Gebot ab, das Land Israel zu besiedeln (beide bei Daʿat Mikra).
+- *Wollte er denn nach Ägypten?* Gesagt wird das nicht, sein Ziel ist Gerar. Grumet versteht das Verbot als Hinweis, er solle gar nicht erst versuchen, den Weg des Vaters zu wiederholen (12,10).
+- *Ist „wohne im Land“ mehr als eine Erlaubnis?* Die Weisen hörten darin die Aufforderung, zu säen und zu pflanzen. Der Netziv (N. Z. J. Berlin) leitet daraus das Gebot ab, das Land Israel zu besiedeln (beide bei Daʿat Mikra).
 
 **3 Gott verspricht ihm Beistand, Segen und „all diese Länder“.**
 Isaak soll im Land als Fremder leben, also ohne eigene Rechte. Darauf antwortet die Zusage „Ich werde mit dir sein“ (Sarna). Der Eid an Abraham ist der vom Berg Morija (22,16; Daʿat Mikra).
@@ -30,7 +32,7 @@ Isaak soll im Land als Fremder leben, also ohne eigene Rechte. Darauf antwortet 
 Die Worte wiederholen, was Abraham nach der Bindung Isaaks hörte (22,17–18; Daʿat Mikra). Jeder der Erzväter erhält diese Zusage. Was mit Israel geschieht, geht demnach alle Völker an (Sarna).
 
 **5 Der Grund ist Abrahams Gehorsam.**
-Noch die Nachkommen leben nach Sarna von diesem Verdienst.
+Noch die Nachkommen leben nach Sarna von diesem Verdienst. Grumet sieht darin auch eine Last: Isaak erfährt, dass er den Segen erbt und nicht selbst erworben hat. Dabei stammen die Worte aus der Verheißung nach der Bindung, bei der er selbst auf dem Altar lag.
 - *Was meinen die vielen Wörter für Gottes Gebote?* Für Sarna drückt die Häufung aus, dass Abraham in allem gehorchte. Luzzatto unterscheidet: „Gebot“ heißt jede Anordnung, auch eine einmalige wie der Auszug aus der Heimat. „Satzung“ gilt auf Dauer, wie die Beschneidung. „Weisung“ regelt, was zu tun ist, wenn ein bestimmter Fall eintritt. Hier meint sie Recht und Wohltätigkeit, die Abraham als Gottes Weg erkannte, ohne dass ein Befehl berichtet wird. Daʿat Mikra führt mehrere Deutungen an, darunter die Gebote, die schon Noahs Nachkommen galten, und die Ansicht der Weisen, Abraham habe die ganze Tora gehalten. Raschbam, ebenfalls dort, denkt an Gebote, deren Sinn jedem einleuchtet, etwa gegen Raub und Unzucht oder für Recht und Gastfreundschaft. Sie galten schon vor dem Sinai und wurden Israel dort neu auferlegt.
 - *Zum Hintergrund:* Die Wendung „meinen Dienst wahren“ hat ein Gegenstück im Akkadischen. Dort steht sie, wo ein König treuen Leuten Land schenkt (Daʿat Mikra).
 
@@ -40,6 +42,7 @@ Er tut, was Gott verlangt hat. Das Verb deutet auf einen längeren Aufenthalt (D
 **7 Er gibt Rebekka als seine Schwester aus.**
 Wie Abraham (20,11) fürchtet er, ihretwegen getötet zu werden. Hier geht die Gefahr aber von den Männern des Ortes aus und nicht vom König (Alter). Isaak greift erst zu der List, als man nach seiner Frau fragt (Sarna).
 - *Hätte ihn das Beispiel des Vaters nicht warnen müssen?* Daʿat Mikra verteidigt ihn: Bei Lebensgefahr verlässt man sich nicht auf ein Wunder.
+- *Warum misslingt die List?* Grumet hält sich an die Reihenfolge des Textes: Mit zwei Söhnen im Haus war die Ausrede kaum glaubhaft, und auch am Fenster ist Isaak unvorsichtig. Er übernimmt das Verfahren des Vaters, aber nicht dessen Geschick.
 - *Dreimal dieselbe Geschichte (12,10–20; 20)?* Sarna nennt diese Fassung die einfachste: Rebekka wird nicht geholt, der König lädt keine Schuld auf sich, und deshalb gibt es auch keine Geschenke. Für Daʿat Mikra ist sie ein eigenes Ereignis unter einem anderen König. Diesem stand wohl vor Augen, was seinem Vorgänger mit Sara geschehen war. Er rührt Rebekka nicht an und beobachtet erst einmal.
 
 **8 Der König sieht vom Fenster aus, wie Isaak mit Rebekka zärtlich ist.**
@@ -58,7 +61,7 @@ Mit seinen Worten bestätigt er ungewollt, dass Isaak die Sitten der Leute richt
 Das hebräische Verb kann „schaden“ und „berühren“ heißen; Sarna hört beides. Luzzatto versteht es als „schaden“. Isaak werde mitgenannt, weil es schicklicher klinge und mancher ihm die Täuschung übel nehmen könne. Daʿat Mikra ergänzt, wer die Frau begehrt, vergreife sich zuerst am Mann. Dasselbe Verb steht in 20,6, wo Gott den früheren König hinderte, Sara zu „berühren“. Mit dem Erlass beginnt sich die Zusage „Ich werde mit dir sein“ zu erfüllen (Daʿat Mikra).
 
 **12 Isaak sät und erntet das Hundertfache.**
-Der Segen aus V. 3 zeigt sich sofort, und das im Hungerjahr. Anders als bei Abraham stammt der Reichtum nicht aus Geschenken des Königs, sondern aus eigener Arbeit (Alter). Sesshaft wird Isaak damit nicht: Auch die Hirten von Mari bauten zeitweise Getreide an (Sarna). Von keinem anderen Erzvater wird Ackerbau so ausdrücklich berichtet. Korn und fruchtbarer Boden kehren in dem Segen wieder, den Isaak später erteilt (27,28; Daʿat Mikra).
+Der Segen aus V. 3 zeigt sich sofort, und das im Hungerjahr. Anders als bei Abraham stammt der Reichtum nicht aus Geschenken des Königs, sondern aus eigener Arbeit (Alter). Sesshaft wird Isaak damit nicht: Auch die Hirten von Mari bauten zeitweise Getreide an (Sarna). Von keinem anderen Erzvater wird Ackerbau so ausdrücklich berichtet. Korn und fruchtbarer Boden kehren in dem Segen wieder, den Isaak später erteilt (27,28; Daʿat Mikra). Für Grumet ist die Aussaat ein erster eigener Schritt. Hirten ziehen in der Dürre weiter, Isaak aber bindet sich gerade jetzt an den Boden. Vernünftig ist das nicht, darum nennt der Text sogleich Gottes Segen als Grund des Erfolgs.
 - *Hundertfach wovon?* Vom ausgesäten Korn (Sarna) oder von der Menge, die man erwartet hatte (Daʿat Mikra nach dem Targum Onkelos).
 - *Was wuchs dort?* Der Text sagt es nicht. Sarna denkt an Weizen, der im Herbst gesät und im Frühsommer geerntet wird. Die griechische Übersetzung las statt „hundert Maße“ „hundertfache Gerste“; beide Wörter sind im Hebräischen fast gleich (Daʿat Mikra).
 
@@ -70,6 +73,7 @@ Dreimal steht das Wort für „groß werden“. Es umfasst Besitz, Ehre und poli
 **15 Die Philister schütten Abrahams Brunnen zu.**
 Ohne Wasser kann ein Hirte nicht leben. Die Winterfluten verschlammten solche Brunnen ohnehin; man kleidete sie mit Stein aus und musste sie immer wieder reinigen (Sarna).
 - *Warum zerstören sie, was sie selbst brauchen könnten?* Um Isaak zu vertreiben, sagt Sarna: Da der König Gewalt gegen ihn verboten hat, bleibt ihnen die Schikane. Daʿat Mikra führt ältere Erklärungen an. Die Weisen nennen die Angst vor feindlichen Truppen, denen die Brunnen nützen würden. Nach Chiskuni sollte Isaak keinen Besitzanspruch erwerben. Alter erkennt schlichte Missgunst: Was man selbst nicht haben kann, soll keiner haben.
+- *Richtet sich die Tat gegen Abrahams Andenken?* So sieht es Grumet. Die Brunnen zeigten jedem Reisenden, dass Abraham hier gewesen war, ähnlich wie seine Altäre. Solange er lebte, wagte niemand, sie zuzuschütten. Nach seinem Tod soll mit ihnen auch sein Anspruch verschwinden, entgegen dem Bund aus 21,27–33.
 
 **16 Abimelech fordert Isaak auf, zu gehen.**
 - *Schutz oder Vertreibung?* Luzzatto liest die Worte freundlich: Isaak soll nur die Hauptstadt verlassen, weil die Großen ihn beneiden und der König ihn nicht schützen kann. Ähnlich urteilt Sarna. Daʿat Mikra sieht eine Ausweisung, mit der der König den Vertrag aus Kapitel 21 praktisch aufhebt. Dieser sollte für drei Generationen gelten (21,23).
@@ -80,7 +84,7 @@ Er fügt sich ohne Widerspruch (Sarna), bleibt aber im weiteren Gebiet von Gerar
 - *Wo liegt es?* Daʿat Mikra nennt die Vermutung, der Name lebe im Wadi Dscherur westlich von Kadesch weiter. Wer Gerar auf dem Tel Haror sucht, denkt an einen Zufluss des Besor weiter nördlich.
 
 **18 Er gräbt die Brunnen seines Vaters wieder auf und gibt ihnen die alten Namen.**
-Die Namen belegen, dass die Brunnen ihm gehören (Sarna; ebenso Raschbam, den Daʿat Mikra anführt). Saadja, den Daʿat Mikra ebenfalls anführt, rühmt darin die Achtung vor dem Vater. Zum Lohn sei Isaaks eigener Name nie geändert worden, anders als der Abrahams und Jakobs.
+Die Namen belegen, dass die Brunnen ihm gehören (Sarna; ebenso Raschbam, den Daʿat Mikra anführt). Saadja, den Daʿat Mikra ebenfalls anführt, rühmt darin die Achtung vor dem Vater. Zum Lohn sei Isaaks eigener Name nie geändert worden, anders als der Abrahams und Jakobs. Grumet erkennt einen Wandel: Isaak wiederholt nicht mehr unbedacht, was der Vater tat, er bewahrt bewusst dessen Erbe und stellt sich selbst dabei zurück.
 - *Was besagten die Namen?* J. Z. Mecklenburg, den Daʿat Mikra anführt, vermutet, Abraham habe mit ihnen an Gottes Taten erinnert. Die Philister wollten mit den Brunnen auch diese Lehre begraben, und Isaak brachte sie zurück.
 
 **19 Seine Knechte stoßen auf „lebendiges Wasser“.**
@@ -94,7 +98,7 @@ Sie fordern nicht den Boden, sondern nur das Wasser, das nach ihrer Meinung ihre
 Der Name bedeutet Feindschaft oder Anklage (vgl. Esr 4,6; Sarna, Alter, Daʿat Mikra). Eine Erklärung gibt der Text diesmal nicht. Chiskuni, den Daʿat Mikra anführt, versteht das so: Beim ersten Mal konnte es noch um ein Recht gehen, beim zweiten Mal war es offenkundig nur Feindschaft.
 
 **22 Der dritte Brunnen bleibt unbestritten und heißt „Rehobot“, Weite.**
-Isaak ist ein weiteres Mal ausgewichen. Der Ort wird meist mit Ruheibe gleichgesetzt, rund 30 Kilometer südwestlich von Beerscheba (Sarna). Dort gibt es große, sehr alte Brunnen. Luzzatto hört in Isaaks Worten die Hoffnung auf ein größeres Gebiet und auf Gedeihen. Daʿat Mikra denkt eher an viele Nachkommen. Alter sieht einen Vorblick: Am Ende werden auch Jakob und Esau im selben Land genug Platz haben.
+Isaak ist ein weiteres Mal ausgewichen. Der Ort wird meist mit Ruheibe gleichgesetzt, rund 30 Kilometer südwestlich von Beerscheba (Sarna). Dort gibt es große, sehr alte Brunnen. Luzzatto hört in Isaaks Worten die Hoffnung auf ein größeres Gebiet und auf Gedeihen. Daʿat Mikra denkt eher an viele Nachkommen. Alter sieht einen Vorblick: Am Ende werden auch Jakob und Esau im selben Land genug Platz haben. Grumet sieht darin nicht nur Nachgiebigkeit. Isaak streitet nicht, wie Abraham es tat (21,25), aber er gibt auch nicht auf. Diese stille Zähigkeit sei seine eigentliche Stärke. Das Verb für sein Weiterziehen steht in der Tora sonst nur bei Abrahams erstem Weg durch das Land (12,8).
 - *Warum erzählt die Tora so genau von Brunnen?* Radak, den Daʿat Mikra anführt, vergleicht die Gegenden: In dem Land, das den Vätern schon gehörte, gruben sie ungestört. Um das Philisterland gab es Streit, und so blieb es auch bei ihren Nachkommen.
 
 **23 Isaak zieht nach Beerscheba hinauf.**
@@ -103,10 +107,11 @@ Hier hatte er mit dem Vater gelebt, und hier hatte Abraham Gott angerufen (21,33
 **24 In der Nacht erscheint ihm Gott und erneuert den Segen.**
 Die Rede bei Nacht hat ein Gegenstück bei Jakob, der hier vor dem Zug nach Ägypten ebenfalls hört: „Fürchte dich nicht“ (46,2–4; Daʿat Mikra). Zum ersten Mal nennt sich Gott nach einem Menschen, „Gott deines Vaters Abraham“ (Daʿat Mikra, Sarna). Sarna hört darin Nähe und zugleich die Zusage, dass der Bund vom Vater auf den Sohn übergeht. Neu ist auch der Gedanke, dass das Verdienst der Vorfahren den Nachkommen zugutekommt (Sarna). „Mein Diener“ heißen in der Tora nur die Erzväter, Mose und Kaleb. Was der Titel meint, zeigt Kaleb: Er blieb standhaft, als fast alle den Mut verloren (Num 14,24; Sarna).
 - *Wovor soll Isaak sich nicht fürchten?* Daʿat Mikra führt den Kommentar Or ha-Chajim an: Nach der Vertreibung konnte er glauben, Gott habe ihn verlassen.
+- *Was bringt diese zweite Rede Neues?* Inhaltlich wenig, neu ist das „Fürchte dich nicht“. Alle drei Erzväter hören es, jeder in einem Augenblick, in dem ihm die Verheißung gefährdet scheint (15,1; 46,3; Grumet). Der erste Segen galt Isaak nach Grumet um Abrahams willen. Nun empfängt er ihn als der, der Abrahams Nachfolge selbst gewählt hat.
 - *Wie alt ist die Bezeichnung „Gott des Vaters“?* Im Alten Orient ist sie seit dem 19. Jahrhundert v. belegt. In der Genesis ist sie häufig, am Dornbusch steht sie noch einmal (Ex 3,6). Danach heißt es in der Tora „Gott eurer Väter“. Der Gang der Erzählung verlangt sie nicht. Sarna hält sie darum für ein echtes Erbe aus der Frühzeit der Religion Israels. Dass sie nie für Abrahams Vater steht, passt zu Jos 24,2: Terach diente anderen Göttern.
 
 **25 Er baut einen Altar, schlägt sein Zelt auf und lässt einen Brunnen graben.**
-Der Altar ist ein Dank für die Erscheinung. Im Land der Philister hatte Isaak keinen gebaut, weil der Boden dort nicht sein Eigentum war (Daʿat Mikra). Hier opfert später auch Jakob dem „Gott seines Vaters Isaak“ (46,1; Sarna). Das Graben beginnt erst; vom Erfolg berichtet V. 32 (Sarna, Daʿat Mikra).
+Der Altar ist ein Dank für die Erscheinung. Im Land der Philister hatte Isaak keinen gebaut, weil der Boden dort nicht sein Eigentum war (Daʿat Mikra). Hier opfert später auch Jakob dem „Gott seines Vaters Isaak“ (46,1; Sarna). Das Graben beginnt erst; vom Erfolg berichtet V. 32 (Sarna, Daʿat Mikra). Altar, Anrufung Gottes und Zelt: Dieselben drei Handlungen, nur in anderer Folge, werden von Abram bei seiner Ankunft im Land erzählt (12,8; Grumet).
 
 **26 Abimelech kommt mit Achusat und dem Heerführer Pichol.**
 Mit einem hohen Beamten und dem obersten Offizier sucht der König nun selbst den Kontakt. Der wohlhabende Nachbar an der Grenze macht ihm wohl Sorgen (Sarna). „Freund“ ist hier ein Hoftitel für einen Berater (Sarna, Daʿat Mikra). Daʿat Mikra belegt ihn aus der ägyptischen Sinuhe-Erzählung, aus den Amarna-Briefen und vom Hof Davids und Salomos (2 Sam 15,37; 1 Kön 4,5).
@@ -114,7 +119,7 @@ Mit einem hohen Beamten und dem obersten Offizier sucht der König nun selbst de
 - *Derselbe Pichol wie in 21,22?* Daʿat Mikra hält das für möglich, ebenso aber, dass „Pichol“ die philistinische Amtsbezeichnung des Heerführers war.
 
 **27 Isaak hält ihnen Hass und Vertreibung vor.**
-Offener Tadel statt verborgenen Grolls entspricht dem späteren Gebot in Lev 19,17 (Daʿat Mikra). Der Hass meint nach Luzzatto die Großen des Hofes, nicht den König. Sein Wort für die Vertreibung heißt eigentlich nur „wegschicken“. Dass es feindselig gemeint war, zeigt erst die Lage (Alter). Daʿat Mikra zählt drei Vorwürfe: den unerwarteten Besuch, den Hass und die Vertreibung. Die Gäste beantworten sie in den nächsten beiden Versen.
+Offener Tadel statt verborgenen Grolls entspricht dem späteren Gebot in Lev 19,17 (Daʿat Mikra). Der Hass meint nach Luzzatto die Großen des Hofes, nicht den König. Sein Wort für die Vertreibung heißt eigentlich nur „wegschicken“. Dass es feindselig gemeint war, zeigt erst die Lage (Alter). Daʿat Mikra zählt drei Vorwürfe: den unerwarteten Besuch, den Hass und die Vertreibung. Die Gäste beantworten sie in den nächsten beiden Versen. Grumet fällt der Gegensatz zu den Brunnenstreiten auf, denen Isaak auswich. Jetzt hält er einem König mit Heerführer stand, auch wenn seine Schärfe vielleicht Furcht verdeckt. Anders als Abraham (21,27–30) gibt er dem König auch keine Tiere.
 
 **28 Sie bitten um einen Vertrag, weil Gott sichtbar mit Isaak ist.**
 Erkannt haben sie das an seiner Ernte, seinen Brunnen und seinem Reichtum (Sarna). Das Wort für den Eid bezeichnet eigentlich den Fluch, der den Vertragsbrüchigen trifft (Sarna, Daʿat Mikra). Mit Abraham hatte der König für sich und sein Haus verhandelt. Jetzt spricht er im Namen seines Volkes (Daʿat Mikra, ähnlich Sarna). Der frühere König sagte „Gott“ (21,22), dieser sagt „der Ewige“. Daʿat Mikra erklärt es damit, dass Abraham den Namen in Beerscheba öffentlich angerufen hatte (21,33).
@@ -127,12 +132,13 @@ Er denkt an den Schutzbefehl aus V. 11 (Sarna, Daʿat Mikra). Isaaks Wort vom We
 Ein Mahl gehörte in der alten Welt oft zum Vertragsschluss (Sarna). Ein Midrasch, den Daʿat Mikra anführt, rühmt Isaaks Demut: Er bewirtet den Mann, der ihn fortgeschickt hat.
 
 **31 Am Morgen schwören sie einander, und die Gäste gehen in Frieden.**
-„In Frieden“ kann ein rechtlicher Ausdruck sein (Sarna) oder eine übliche Formel beim Abschied nach einem Vertrag (Alter). Daʿat Mikra hört mehr Herzlichkeit als in der Erzählung von Abraham: Hier heißt es „einer dem anderen“, wörtlich „seinem Bruder“, und Isaak begleitet die Gäste. Über die ganze Szene setzt es den Spruch, dass Gott auch die Feinde eines Menschen mit ihm versöhnt (Spr 16,7).
+„In Frieden“ kann ein rechtlicher Ausdruck sein (Sarna) oder eine übliche Formel beim Abschied nach einem Vertrag (Alter). Daʿat Mikra hört mehr Herzlichkeit als in der Erzählung von Abraham: Hier heißt es „einer dem anderen“, wörtlich „seinem Bruder“, und Isaak begleitet die Gäste. Über die ganze Szene setzt es den Spruch, dass Gott auch die Feinde eines Menschen mit ihm versöhnt (Spr 16,7). Grumet hört in dem Geleit eher Unruhe: Isaak fühlt sich noch bedroht und möchte die Gäste rasch loswerden. Von Abraham wird nichts Ähnliches erzählt.
 
 **32–33 Am selben Tag wird Wasser gefunden. Der Brunnen heißt „Schiwa“, die Stadt Beerscheba.**
 Der Fund am Tag des Eides ist kein Zufall. Er verbindet den Namen mit dem Schwur (Sarna).
 - *„Sieben“ oder „Eid“?* Das Wort bedeutet „sieben“, die Erzählung zielt aber auf „Eid“ (Alter, Sarna). Sarna schließt daraus, dass sie die ältere Geschichte mit den sieben Lämmern voraussetzt (21,28–31). Dazu passt, dass der Name Abimelech in beiden Erzählungen genau siebenmal steht (Sarna). Kitchen erkennt gar keine doppelte Erklärung: Der Brunnen heiße nach den sieben Lämmern, und Isaak habe nur den alten Namen erneuert.
 - *Trug der Ort den Namen nicht schon seit Abraham?* Isaak gibt dem alten Namen einen neuen Sinn (Sarna). Daʿat Mikra führt Ramban an: Es sei wahrscheinlich Abrahams eigener Brunnen, den Isaak neu grub und wieder so nannte.
+- *Warum wird der Name hier Isaak zugeschrieben?* Offenbar hatte er sich nach Abraham nicht durchgesetzt, meint Grumet. Erst die zweite Generation gibt ihm Dauer. Darin sieht er Isaaks Aufgabe im Kleinen: Was der Vater begann, bleibt, weil der Sohn es erneuert.
 - *Welche Stadt?* Zur Zeit der Erzväter gab es dort noch keine, sagt Sarna: Die älteste israelitische Siedlung auf dem Tell gehört ins 13.–11. Jahrhundert v. Eben das passt zur Erzählung, die nur Brunnen und Altar kennt und nie einen König oder Bewohner von Beerscheba. Dieser Satz sage den Lesern, woher die bekannte Stadt ihren Namen hat. Auch Kitchen denkt für die Zeit der Erzväter eher an Brunnen als an eine Siedlung, hält ältere Reste aber für möglich. Daʿat Mikra nimmt an, dass zwischen Abrahams und Isaaks Vertrag eine Stadt entstand.
 
 **34 Esau heiratet mit vierzig Jahren zwei hetitische Frauen.**

@@ -1,6 +1,6 @@
 # Genesis 2 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Die ersten drei Verse schließen die Schöpfungswoche ab. Danach geht es um den Menschen: Er bekommt einen Garten, eine Aufgabe, ein Verbot und eine Gefährtin. Alter spricht von zwei Schöpfungsberichten, die einander ergänzen; Sarna und Cassuto sehen hier keinen zweiten Bericht, sondern eine nähere Ausführung, die Kapitel 1 voraussetzt.
 
@@ -17,6 +17,9 @@ Die ersten drei Verse schließen die Schöpfungswoche ab. Danach geht es um den 
   - *Mann und Frau zugleich oder nacheinander:* Kapitel 1 nennt nur die Tatsache, nicht die Reihenfolge.
   - *Himmel und Erde an einem „Tag“, Pflanzen und Tiere nach dem Menschen:* Siehe zu den Versen 4, 5, 9 und 19.
 - *Ist es überhaupt ein Schöpfungsbericht?* Nein: Meer, Fische und Gestirne kommen gar nicht vor, und die Erschaffung des Viehs wird nicht erzählt (Cassuto). Auch Sarna meint, für sich genommen wäre der Bericht auffallend unvollständig.
+- *Was will jedes der beiden Kapitel zeigen?* Grumet führt zwei neuere Ausleger an: J. B. Soloveitchik sieht zwei Typen des Menschen beschrieben, M. Breuer zwei Weisen, in denen Gott der Welt begegnet. Er selbst fügt zwei Gedanken hinzu:
+  - Kapitel 1 zeigt die Welt, wie sie sein soll, Kapitel 2 die Welt, wie sie ist, unfertig und voller Überraschungen. Dort heißt es „sehr gut“, hier „nicht gut“ (V. 18). Dazu passt ein Midrasch (bei Grumet): Mit strengem Recht allein könnte die Welt nicht bestehen, darum verband Gott es mit Erbarmen (Bereschit Rabba 12,15).
+  - Kapitel 1 lässt erkennen, wer Gott ist. Kapitel 2 und 3 fragen, wer der Mensch ist und wie er so wurde.
 - *Was verbindet die beiden Teile?*
   - Vor der Erschaffung des Mannes und vor der der Frau spricht Gott seine Absicht aus (1,26; 2,18; Cassuto, Sarna).
   - Gott benennt Tag, Himmel und Erde, der Mensch die Tiere, über die er herrschen soll (Cassuto, ähnlich Sarna).
@@ -30,16 +33,19 @@ Die ersten drei Verse schließen die Schöpfungswoche ab. Danach geht es um den 
 
 **1 Himmel und Erde sind vollendet, mit allem, was zu ihnen gehört.**
 Das Wort für „Heer“ bezeichnet sonst meist die Gestirne. Hier schließt es die Geschöpfe der Erde ein (Luzzatto, Daʿat Mikra, Sarna, Cassuto). Daʿat Mikra hört in „Heer“ auch den Dienst mit: Alles Geschaffene steht unter Gottes Befehl.
+- *Gehören die Verse 1–3 noch zu Kapitel 1?* Die Kapitelzählung stammt erst aus dem 13. Jahrhundert, die überlieferte hebräische Einteilung gibt dem siebten Tag einen eigenen Abschnitt, wie jedem der sechs anderen. Die jüdische Tradition liest ihn als Abschluss der Schöpfungswoche. Grumet nennt Gründe für beides. Für die Trennung spricht, dass alle gewohnten Formeln fehlen. Für die Verbindung sprechen der Gottesname, die Zählung der Tage und die Rückkehr zu „Himmel und Erde“ aus 1,1. Die Formeln fehlen, weil sie zum Erschaffen gehören und an diesem Tag nichts erschaffen wird.
 
 **2 Am siebten Tag ist das Werk fertig, und Gott hört auf zu arbeiten.**
 Das hebräische Verb bedeutet „aufhören“ (Luzzatto, Sarna) oder einfach „keine Arbeit tun“ (Cassuto). Von Ausruhen ist nicht die Rede. Der Tag wird in drei Sätzen genannt, von denen jeder im Hebräischen sieben Wörter hat (V. 2–3; Cassuto, Daʿat Mikra).
-- *Hat Gott am siebten Tag noch gearbeitet?* Nein, er war bereits fertig (Luzzatto, Cassuto; für Sarna möglich). Cassuto belegt den Sprachgebrauch: Auch wenn es heißt, dass jemand „vollendete“ und dann etwas tat, war das Werk schon vorher abgeschlossen (17,22; 24,19; Ex 40,33–34). Daʿat Mikra führt Saadja an, für den erst der Segen dieses Tages die Schöpfung vollständig macht.
+- *Hat Gott am siebten Tag noch gearbeitet?* Nein, er war bereits fertig (Luzzatto, Cassuto; für Sarna möglich). Cassuto belegt den Sprachgebrauch: Auch wenn es heißt, dass jemand „vollendete“ und dann etwas tat, war das Werk schon vorher abgeschlossen (17,22; 24,19; Ex 40,33–34). Daʿat Mikra führt Saadja an, für den erst der Segen dieses Tages die Schöpfung vollständig macht. Ähnlich ein Midrasch (bei Grumet): Der Welt fehlte noch die Ruhe. Grumet versteht darum „durch den siebten Tag“ statt „am siebten Tag“.
 - *Stand ursprünglich „am sechsten Tag“?* So lesen es die samaritanische und die griechische Fassung. Luzzatto hält das für eine nachträgliche Glättung, wie schon der Talmud von der griechischen Übersetzung berichtet (Megilla 9a). Sein Grund: Dass jemand das schwierige „siebten“ in „sechsten“ änderte, ist leicht zu verstehen, das Umgekehrte nicht. Auch Cassuto verteidigt den hebräischen Text; mit der Änderung ginge der dreifache Kehrvers verloren.
 - *Was unterscheidet diesen Tag vom achten oder neunten, an denen Gott auch nichts erschuf?* Er war der erste Tag ohne neues Werk, und er macht die Siebenereinheit voll, nach der seither jede Woche zählt (Cassuto).
 
 **3 Gott segnet den siebten Tag und heiligt ihn.**
 Zum ersten Mal wird etwas heilig genannt, und es ist eine Zeit, kein Ort. Das babylonische Schöpfungsepos endet dagegen mit dem Bau eines Tempels (Sarna). Die gewohnte Formel von Abend und Morgen fehlt. Der Segen gilt der Zeit selbst: Wer die Arbeit ruhen lässt, folgt Gottes Vorbild, erkennt aber auch die Grenzen seiner Macht, denn an diesem Tag bleibt die Natur unangetastet (Sarna).
 - *Ist das schon das Schabbatgebot?* Luzzatto und Daʿat Mikra sprechen von einer Vorbereitung darauf. Sarna sieht die Grundlage einer Einrichtung, die später allein Israel gegeben wird. Nach Cassuto ist die Heiligkeit des Tages älter als Israel und geht alle Menschen an. Als Zeichen nennt er, dass hier „Gott“ steht, der Name, den alle Völker kennen, und dass die Zehn Gebote „Gedenke“ sagen, also Bekanntes voraussetzen.
+- *Was bedeutet der Segen für einen Tag?* Wen Gott segnet, dem gibt er nach Grumet eine Möglichkeit, die der Gesegnete selbst verwirklichen muss. Beim siebten Tag geschieht das erst, als Israel den Schabbat hält.
+- *Wer richtet sich nach wem?* „Segnen“ und „heiligen“ stehen in der Tora nur hier und im Schabbatgebot (Ex 20,11) beieinander. Aus dem „darum“ jenes Verses schließt Grumet, dass Gott an diesem Tag aufhörte, damit der Mensch es ebenfalls kann. Üblich ist die umgekehrte Erklärung, dass der Mensch ruht, weil Gott geruht hat.
 - *Warum fällt das Wort „Schabbat“ nicht?* Es bezeichnet eine wiederkehrende Einrichtung und ein Bundeszeichen Israels, das es noch nicht gibt (Sarna). Nur das verwandte Verb klingt an (Sarna, Cassuto).
 - *Stammt der Schabbat aus Babylonien?* Dort hieß der Vollmondtag „schapattu“, und der 7., 14., 19., 21. und 28. des Monats galten als gefährlich. Manche leiteten den Schabbat davon ab. Dagegen sprechen:
   - Es waren keine Ruhetage. Der König, der Arzt und der Seher sollten bestimmte Dinge unterlassen, weil sie misslingen würden (Cassuto).
@@ -47,7 +53,7 @@ Zum ersten Mal wird etwas heilig genannt, und es ist eine Zeit, kein Ort. Das ba
   - Die Tage hingen am Mond. Israels Woche läuft unabhängig von jedem Himmelskörper weiter. Sie ist im Alten Orient ohne Gegenstück, obwohl man dort sieben Tage gern als Einheit nahm, etwa bei einem Tempelfest des Königs Gudea im 22. Jh. v. (Sarna).
   - Cassuto sieht darum bewussten Widerspruch: kein Tag des Mondes, sondern dessen, der den Mond schuf; kein Unglückstag, sondern ein gesegneter; kein Besänftigen zorniger Götter, sondern Ruhe für Mensch und Tier.
 - *Was heißt „das Gott erschuf, um zu machen“?* Ibn Esra und Radak denken an die Geschöpfe, die das Werk fortsetzen (angeführt von Sarna). Luzzatto versteht: von allem Erschaffen und Machen. Nach Cassuto fasst der Satz das Ganze zusammen: „Erschaffen“ greift auf 1,1 zurück, „machen“ auf die einzelnen Werke.
-- *Wer ist der Partner dieses Tages?* Die sechs Tage bilden Paare, der siebte bleibt allein. Ein Midrasch gibt ihm Israel zum Gefährten (Daʿat Mikra).
+- *Wer ist der Partner dieses Tages?* Die sechs Tage bilden Paare, der siebte bleibt allein. Ein Midrasch gibt ihm Israel zum Gefährten (Daʿat Mikra). Grumet erklärt damit auch die Aussage des Talmuds, Gott habe am Sinai den Berg über Israel gehalten (Schabbat 88a): Ohne die Annahme der Tora wäre die ganze Schöpfung unerfüllt geblieben.
 
 **4 Eine Überschrift leitet zur Geschichte des Menschen über.**
 Am Ende steht die Erde vor dem Himmel, weil es nun um das Geschehen auf der Erde geht (Sarna).
@@ -63,7 +69,7 @@ Den Boden zu bebauen gilt als ursprünglicher Beruf des Menschen (Sarna).
   - *Nur Wurzeln:* Luzzatto meint, damals seien nur die Wurzeln entstanden, wie die Weisen sagen (Chullin 60b). Dass alles Wachstum auf den Menschen wartete, zeigt, wie viel er Gott gilt.
   - *Nur Dornen und Getreide:* So Cassuto. Diese beiden kehren in der Strafe wieder: Der Boden trägt „Dornen und Disteln“, und der Mensch muss das „Kraut des Feldes“ essen, also Brot (3,18–19). Auch die Begründung passt genau: Dornen fehlen ohne Regen, Kornfelder ohne Ackerbauer. Alle übrigen Pflanzen sind längst da.
   - *Nur eine Gegend:* Daʿat Mikra erwägt, dass allein der Landstrich beschrieben wird, aus dessen Erde der Mensch geformt wurde.
-- *Warum gehört der Regen zum Menschen?* Er ist kein bloßer Naturvorgang, sondern Gottes Antwort auf menschliches Tun (Daʿat Mikra mit Dtn 11,11–17; ähnlich Cassuto zu V. 6).
+- *Warum gehört der Regen zum Menschen?* Er ist kein bloßer Naturvorgang, sondern Gottes Antwort auf menschliches Tun (Daʿat Mikra mit Dtn 11,11–17; ähnlich Cassuto zu V. 6). Grumet findet in den beiden Gründen, kein Regen und kein Mensch, die Leitfrage der ganzen Erzählung: Bringt Gott allein die Welt zum Blühen, oder hat der Mensch daran Anteil?
 
 **6 Feuchtigkeit steigt auf und tränkt den Boden.**
 Das seltene Wort „ed“ ist unsicher. Luzzatto denkt an eine Bodenfeuchte, die Samen und Wurzeln am Leben hielt, Cassuto und Sarna an Wasser aus der Tiefe. Daʿat Mikra nennt die alten Übersetzungen „Wolke“ und „Quelle“. Zu Cassutos Deutung passt, dass der Garten ebenfalls von einem Strom und nicht vom Regen lebt (V. 10).
@@ -76,7 +82,7 @@ Das seltene Wort „ed“ ist unsicher. Luzzatto denkt an eine Bodenfeuchte, die
 - *Ist Gott wie ein Töpfer dargestellt?* So verstehen Sarna, Alter und Daʿat Mikra das Verb. Cassuto betont die Zurückhaltung des Textes, der „Staub“ statt „Ton“ sagt und Gottes Hände nicht erwähnt.
 - *Was ist anders als in der Umwelt?* In Ägypten formt der Gott Chnum Menschen auf der Töpferscheibe, in Mesopotamien mischt man Lehm mit dem Blut eines getöteten Gottes (Sarna, Cassuto). Dort entstehen Menschen in Massen, hier stammen alle von einem einzigen Paar und sind Geschwister (Cassuto).
 - *Was ist der „Lebensatem“?* Das Atmen, das auch Tiere haben (Luzzatto). Nur der Mensch aber empfängt es unmittelbar von Gott (Luzzatto, Sarna, Daʿat Mikra). Daraus schließt Luzzatto, dass der Geist beim Tod nicht zu Staub wird, sondern zu Gott zurückkehrt (Koh 12,7). Was die Seele eigentlich ist, sage die Tora nicht, weil es das menschliche Begreifen übersteigt.
-- *Woher kam die Erde?* Die Weisen sagen teils: vom Ort des späteren Altars, teils: aus allen Teilen der Welt. Die zweite Antwort deutet der Neziw so, dass der Mensch überall leben könne (Daʿat Mikra führt beides an).
+- *Woher kam die Erde?* Die Weisen sagen teils: vom Ort des späteren Altars, teils: aus allen Teilen der Welt. Die zweite Antwort deutet der Netziv so, dass der Mensch überall leben könne (Daʿat Mikra führt beides an).
 
 **8 Gott pflanzt einen Garten in Eden und setzt den Menschen hinein.**
 Eden ist eine Landschaft, der Garten nur ein Teil davon (Luzzatto, Sarna, Daʿat Mikra). Den Namen verbindet Sarna mit Üppigkeit, Cassuto mit reichlicher Bewässerung. Daʿat Mikra ergänzt, dass Gott den Menschen als Verwalter einsetzt. Eigentümer des Landes wird er nicht, wie später auch Israel nicht (Lev 25,23).
@@ -105,6 +111,7 @@ Für die „Erkenntnis von Gut und Böse“ nennen die Kommentare sehr verschied
 - *Freie Wahl:* Er handelt aus Willen, nicht aus bloßer Natur (Luzzatto zu 3,5).
 - *Menschliche Maßstäbe:* Was als gut gilt, wechselt mit Alter und Gesellschaft. Verbindlich festlegen kann es nur Gott (Daʿat Mikra, das auch auf Maimonides verweist).
 - *Name nach dem Ausgang:* Durch die Übertretung lernt der Mensch das Leid kennen. So deutet es ein Midrasch, dem Daʿat Mikra sich anschließt.
+- *Zwei Arten zu leben:* So Grumet. Der Baum des Lebens steht für ein Dasein ohne Tod, aber auch ohne echte Entscheidung, wie es die Engel führen. Der Baum der Erkenntnis steht für ein sterbliches Leben, in dem die Wahl zwischen Gut und Böse zählt, gerade weil die Zeit begrenzt ist. Beides zugleich hat nur Gott (3,22).
 
 **10 Ein Strom bewässert den Garten und teilt sich in vier.**
 Der Garten hängt nicht vom Regen ab (Luzzatto, Sarna, Cassuto). Die vier Arme stehen wohl für die vier Weltgegenden (Sarna).
@@ -140,9 +147,11 @@ Der Mensch soll lernen, sein Begehren zu begrenzen. Sarna und Cassuto sehen dari
 - *Warum stirbt Adam nicht am selben Tag?*
   - *Die Strafe wurde gemildert:* So Luzzatto und Daʿat Mikra, nach Luzzatto, weil Adam aus Leichtsinn und nicht aus Bosheit fehlte.
   - *Er verliert den Zugang zum Baum des Lebens* und muss deshalb einmal sterben. So Cassuto und Sarna, die im Text keine Milderung finden. Die Drohung sei so einfach gefasst, weil der Mensch noch unerfahren wie ein Kind war (Cassuto).
+  - *Er wird sterblich:* So Grumet. Der Fortgang zeigt nach ihm, dass kein Tod am selben Tag gemeint war.
   - *Andere Vorschläge*, etwa schweres Leid statt Tod oder eine absichtliche Übertreibung, weist Cassuto zurück: Der Wortlaut sagt schlicht „sterben“, und Gott droht nicht, was er nicht meint.
-- *War der Mensch vorher unsterblich?* Nein. Nach Luzzatto wäre er auch ohne Sünde gestorben, denn er ist aus Staub (3,19). Nach Sarna und Cassuto hätte ihm der Baum des Lebens die Unsterblichkeit geben können.
+- *War der Mensch vorher unsterblich?* Meist wird es verneint. Nach Luzzatto wäre er auch ohne Sünde gestorben, denn er ist aus Staub (3,19). Nach Sarna und Cassuto hätte ihm der Baum des Lebens die Unsterblichkeit geben können. Grumet sieht es anders: Im Garten gab es keinen Tod, erst mit der Erkenntnis kommt die Sterblichkeit.
 - *Wusste Adam, was der Tod ist?* Nur wenn er Tiere hatte sterben sehen. Dass Gott Ungehorsam missbilligt, verstand er auch so (Sarna).
+- *Wollte Gott, dass der Mensch gehorcht?* Grumet stellt die ungewohnte Gegenfrage, ob Gott nicht gerade den mündigen, wenn auch sterblichen Menschen wollte. Dann wären die Frau und die Schlange Schritte auf dem Weg dorthin. Er denkt auch an einen Versuch mit offenem Ausgang, weil Gott dem Menschen wirkliche Freiheit lässt. Sarna, Cassuto und Daʿat Mikra nehmen das Verbot dagegen als ernst gemeinte Forderung.
 
 **18 Es ist nicht gut, dass der Mensch allein ist.**
 Er ist auf Gemeinschaft angelegt (Sarna; Daʿat Mikra mit Maimonides). Gott hat seine Meinung nicht geändert. Der Mensch sollte erst spüren, was ihm fehlt, damit er die Gefährtin schätzt (Luzzatto). Das „sehr gut“ aus 1,31 gilt erst, als auch die Frau erschaffen ist (Cassuto). Luzzattos Schüler Igel ergänzt: Von allem Geschaffenen heißt es, es sei gut, also nach Gottes Willen geworden. „Nicht gut“ sagt, dass dieser Wille hier noch nicht erfüllt ist.
@@ -153,14 +162,14 @@ Er ist auf Gemeinschaft angelegt (Sarna; Daʿat Mikra mit Maimonides). Gott hat 
 Namen zu geben ist ein Zeichen von Herrschaft (Luzzatto, Sarna, Cassuto, Daʿat Mikra).
 - *Entstanden die Tiere erst nach dem Menschen?* Nein. Der Vers will keine Reihenfolge angeben (Sarna, Daʿat Mikra), oder er blickt auf ihre frühere Erschaffung zurück (Luzzatto). Cassuto nimmt an, dass Gott von den vorhandenen Arten einzelne Tiere eigens für diese Begegnung formte. Er beobachtet, dass in Vers 19 das Vieh fehlt, in Vers 20 aber als Erstes benannt wird. Es lebte also schon beim Menschen, und nur Wild und Vögel mussten zu ihm gebracht werden.
 - *Kommen die Vögel aus dem Wasser (1,20) oder aus der Erde?* Der Talmud antwortet: aus Schlamm, der beides enthält (Chullin 27b; Sarna, Daʿat Mikra).
-- *War das ein misslungener Versuch, eine Partnerin zu finden?* Cassuto weist das zurück. Der Text nennt als Zweck nur die Benennung. Sonst geschieht in diesem Abschnitt sofort, was Gott will, und er wusste gewiss, was der Mensch selbst sah. Er wollte in ihm die Sehnsucht nach einem Gegenüber wecken, damit er das Geschenk schätzt.
+- *War das ein misslungener Versuch, eine Partnerin zu finden?* Cassuto weist das zurück. Der Text nennt als Zweck nur die Benennung. Sonst geschieht in diesem Abschnitt sofort, was Gott will, und er wusste gewiss, was der Mensch selbst sah. Er wollte in ihm die Sehnsucht nach einem Gegenüber wecken, damit er das Geschenk schätzt. Nach Grumet lernt der Mensch dabei sich selbst kennen: Um passende Namen zu finden, muss er jedes Tier verstehen, und jedes Mal merkt er, wie anders er ist.
 
 **20 Der Mensch findet für alle Tiere Namen, aber für sich keine Hilfe.**
 Verstand und Sprache hat er von Anfang an (Sarna). Die Tiere treten als Paare auf, er aber bleibt ohne Gegenüber und spürt es nun (Sarna, ähnlich Daʿat Mikra). Einen Namen, der seinem eigenen entspricht, vergibt er erst in Vers 23 (Cassuto). Hier wird „Adam“ nach der überlieferten Vokalisation erstmals zum Eigennamen (Sarna).
 
 **21 Gott versenkt ihn in tiefen Schlaf und nimmt eine seiner Rippen.**
 Sarna und Cassuto lesen die Rippe als Sinnbild für die enge Bindung der Eheleute. Mit dem Knochen wurde auch Fleisch entnommen, sonst könnte der Mann nicht „Fleisch von meinem Fleisch“ sagen (Cassuto). Dass ein Körperteil die Rolle seines Trägers anzeigt, kennt auch die Umwelt: Athene, die Göttin der Weisheit, entspringt der Stirn des Zeus (Sarna).
-- *Wozu der Schlaf?* Der Mensch soll keinen Schmerz spüren und Gott nicht beim Wirken zusehen (Sarna). Cassuto nennt einen erzählerischen Grund: Ein Eingriff am wachen Menschen hätte die Schönheit der Szene gestört.
+- *Wozu der Schlaf?* Der Mensch soll keinen Schmerz spüren und Gott nicht beim Wirken zusehen (Sarna). Cassuto nennt einen erzählerischen Grund: Ein Eingriff am wachen Menschen hätte die Schönheit der Szene gestört. Grumet vermutet, dass der Mann nichts von ihrer Herkunft wissen sollte. Sonst sähe er in der Frau nur einen Teil seiner selbst und kein eigenständiges Gegenüber. In V. 23 benennt der Mann diese Herkunft allerdings selbst.
 - *Ist das wörtlich zu nehmen?* Nein, sagt Daʿat Mikra. Es macht sich die Deutung des Resch Lakisch zu eigen, dass der Mensch das Geschehen im Traum sah, und findet darin den tieferen Sinn des Textes. Es führt aber auch Saadja an, der die Szene wörtlich verstand.
 - *War der erste Mensch Mann und Frau zugleich?* So lehrt es ein Midrasch. Luzzatto findet dafür in der Tora keinen Hinweis.
 
@@ -170,14 +179,14 @@ Das Verb passt zum festen Material und zum hebräischen Wort für Rippe, das auc
 **23 Der Mensch begrüßt sie mit einem Gedicht.**
 Er spricht erst, als ein Mensch da ist, der antworten kann (Alter). „Bein und Fleisch“ ist sonst ein Ausdruck für Verwandtschaft, der hier buchstäblich zutrifft (Cassuto). Dreimal sagt er „diese“, am Anfang, in der Mitte und am Ende.
 - *Was heißt „happaʿam“?* „Endlich“ (Luzzatto, Sarna, Cassuto). Daʿat Mikra bezieht das Wort auf die Rippe, die er im Traum gesehen hat.
-- *„Isch“ und „Ischa“:* Die Wörter klingen ähnlich, haben aber verschiedene Wurzeln (Luzzatto, Sarna, Cassuto, Daʿat Mikra). Mit dem Namen, der seinem eigenen entspricht, erkennt der Mann die Frau als ebenbürtig an (Sarna). Auch für sich selbst gebraucht er jetzt zum ersten Mal das Wort „isch“, vorher heißt er nur „adam“ (Sarna). „Vom Mann genommen“ hat ein Gegenstück in 3,19 und 3,23. Wie der Mensch der Erde verbunden bleibt, aus der er kommt, so die Frau dem Mann (Cassuto).
+- *„Isch“ und „Ischa“:* Die Wörter klingen ähnlich, haben aber verschiedene Wurzeln (Luzzatto, Sarna, Cassuto, Daʿat Mikra). Mit dem Namen, der seinem eigenen entspricht, erkennt der Mann die Frau als ebenbürtig an (Sarna). Auch für sich selbst gebraucht er jetzt zum ersten Mal das Wort „isch“, vorher heißt er nur „adam“ (Sarna). „Vom Mann genommen“ hat ein Gegenstück in 3,19 und 3,23. Wie der Mensch der Erde verbunden bleibt, aus der er kommt, so die Frau dem Mann (Cassuto). Grumet ergänzt: „Adam“ verweist auf den Erdboden, aus dem auch die Tiere kommen (V. 19). Mit „isch“ gibt der Mensch sich selbst einen Namen, der ihn von ihnen abhebt.
 
 **24 Darum verlässt ein Mann Vater und Mutter und hängt an seiner Frau.**
 Hier spricht nicht Adam, sondern die Tora (Luzzatto, Cassuto, Daʿat Mikra, Sarna).
-- *Muss man die Eltern verlassen?* Nein. Gemeint ist, dass sich ein Mann in der Regel für seine Frau entscheidet, wenn er wählen muss (Luzzatto). Cassuto denkt an die Gründung einer neuen Familie. Dass der Vers an eine alte Mutterherrschaft erinnere, wie manche meinten, weist Cassuto zurück: In dieser Erzählung gilt der Mann als Haupt der Familie (3,16).
+- *Muss man die Eltern verlassen?* Nein. Gemeint ist, dass sich ein Mann in der Regel für seine Frau entscheidet, wenn er wählen muss (Luzzatto). Cassuto denkt an die Gründung einer neuen Familie. Dass der Vers an eine alte Mutterherrschaft erinnere, wie manche meinten, weist Cassuto zurück: In dieser Erzählung gilt der Mann als Haupt der Familie (3,16). Grumet liest das Verlassen als Schritt zur Selbständigkeit: Erst wer ein eigener Mensch geworden ist, kann sich fest an einen anderen binden.
 - *„Ein Fleisch“:* Zur körperlichen Liebe gehört die seelische Bindung (Sarna, Cassuto, Daʿat Mikra). Weil sie andauert, entstehen Familien und Gesellschaften (Luzzatto). Das Verb „hängen“ gebraucht die Bibel auch für die Treue zu Gott (Sarna, Daʿat Mikra). Es setzt zwei eigenständige Wesen voraus, die doch eins werden (Sarna).
 - *Einehe:* D. Hoffmann, den Daʿat Mikra anführt, entnimmt dem Vers, dass die Ehe mit einer Frau der gottgewollte Zustand ist und die Vielehe nur geduldet wurde. Auch Cassuto zählt den Wert der Einehe zu den Lehren des Abschnitts.
 
 **25 Beide sind nackt und schämen sich nicht.**
 Der Vers bereitet das nächste Kapitel vor. „Nackt“ (arom) klingt an „schlau“ (arum) an, das Wort für die Schlange in 3,1 (Sarna). Der Leser ahnt bereits, dass die Unschuld nicht dauern wird (Alter).
-- *Warum keine Scham?* Sie kennen Gut und Böse noch nicht. Scham entsteht aus den Gedanken, die der Anblick weckt (Luzzatto), oder aus dem Wissen, dass Begehren auch zum Schlechten führen kann (Cassuto). Nach Sarna ist ihr Verhältnis zu Gott noch ungestört. Dass sie noch kein Begehren gekannt hätten, steht nach Cassuto nicht da.
+- *Warum keine Scham?* Sie kennen Gut und Böse noch nicht. Scham entsteht aus den Gedanken, die der Anblick weckt (Luzzatto), oder aus dem Wissen, dass Begehren auch zum Schlechten führen kann (Cassuto). Nach Sarna ist ihr Verhältnis zu Gott noch ungestört. Dass sie noch kein Begehren gekannt hätten, steht nach Cassuto nicht da. Grumet nimmt dagegen genau das an: Solange es keinen Tod gab, brauchte es keine Nachkommen und kein Verlangen danach.

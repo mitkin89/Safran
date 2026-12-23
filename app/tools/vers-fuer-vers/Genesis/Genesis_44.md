@@ -1,6 +1,6 @@
 # Genesis 44 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Josef stellt die Brüder ein letztes Mal auf die Probe. Sein Silberbecher wird in Benjamins Sack gefunden, und Benjamin soll als Sklave in Ägypten bleiben. Nun muss sich zeigen, ob die Brüder auch Rahels zweiten Sohn im Stich lassen. Juda antwortet mit einer langen Rede und bietet sich selbst als Ersatz an.
 
@@ -13,6 +13,7 @@ Er gibt mehr Getreide, als bezahlt wurde. So wirkt der angebliche Diebstahl spä
 Das Gefäß ist größer als ein gewöhnlicher Trinkbecher (Daʿat Mikra, Sarna). Dass es aus Silber ist, erinnert nach Sarna an den Preis, für den Josef verkauft wurde (37,28). Das Wort für Silber und Geld kommt in den Kapiteln 42–45 zwanzigmal vor, ebenso oft, wie Silberstücke für Josef gezahlt wurden (Sarna).
 - *Woher kommt das Wort?* „Gawia“ stammt nach Sarna wahrscheinlich aus dem Ägyptischen, wo es ein Gefäß für Trankopfer bezeichnet. Sonst steht es für große Weingefäße und für die Ölkelche am Leuchter.
 - *Was will Josef herausfinden?* Daʿat Mikra: ob sich die Brüder für den anderen Sohn der geliebten Frau einsetzen. Daran könne er erkennen, ob ihr Hass der Bevorzugung Rahels galt oder seinem eigenen Verhalten. Es führt auch andere Erklärungen an: Der Kummer solle den Verkauf sühnen, oder Josef prüfe, ob der Mitgebrachte wirklich Benjamin sei.
+- *Hatte sich die Treue nicht schon an Simeon gezeigt?* Grumet sieht einen Unterschied. Simeon war Leas Sohn und gehörte zu den Wortführern. Erst bei einem Sohn Rahels entscheidet sich, ob die alte Eifersucht vorbei ist.
 
 **3 Bei Tagesanbruch ziehen die Brüder mit ihren Eseln ab.**
 Ihre Furcht, Freiheit und Tiere zu verlieren (43,18), scheint widerlegt (Sarna, Daʿat Mikra). Nach dem Weingenuss haben sie fest geschlafen. Die beladenen Säcke prüfen sie nicht, obwohl sie es nach der ersten Reise besser wissen könnten (Daʿat Mikra). Das Verb für „entlassen“ hatte Jakob in seinem Gebet verwendet (43,14). Daʿat Mikra hört hier einen Bezug auf diese Bitte.
@@ -37,6 +38,7 @@ Seine ersten Worte sind schwer zu verstehen.
 
 **11–12 Die Säcke werden vom Ältesten bis zum Jüngsten durchsucht, der Becher findet sich bei Benjamin.**
 Die Eile der Brüder soll ihre Unschuld beweisen (Daʿat Mikra, Sarna). Zunächst scheint die Suche ihnen recht zu geben (Sarna). Die Reihenfolge verdeckt, dass der Verwalter das Ergebnis kennt (Daʿat Mikra nach Raschi). Daʿat Mikra vergleicht die Szene mit Labans Suche in Kapitel 31. Dort blieb Rahels Diebstahl verborgen, hier wird bei ihrem Sohn etwas gefunden, das er nicht gestohlen hat. Selbst die Wörter kehren wieder: suchen, finden, groß und klein. Auch die Hausgötter dienten wie der Becher der Wahrsagung.
+- *Was könnten die Brüder denken?* Wenn sie von Rahels Diebstahl wissen, liegt der Verdacht nahe, Benjamin gleiche seiner Mutter. Schon Bereschit Rabba (92,8; bei Grumet) lässt sie ihn einen Dieb und Sohn einer Diebin nennen. Dort bekommen sie zur Antwort: Hier stehen Brüder, die ihren Bruder verkauft haben. Einen bequemeren Vorwand, ihn fallen zu lassen, hätten sie kaum finden können (Grumet).
 
 **13 Sie zerreißen ihre Kleider und kehren alle in die Stadt zurück.**
 Dasselbe tat ihr Vater, als sie ihm Josefs Gewand brachten (37,34; Sarna, Daʿat Mikra). Das Zerreißen ist ein Zeichen der Trauer. Daʿat Mikra nennt zwei Gründe: Benjamin könnte doch zum Tod verurteilt werden, und auch lebenslange Sklaverei kommt dem Verlust des Lebens nahe. Deshalb steht in der Tora auf Menschenraub dieselbe Strafe wie auf Mord (Ex 21,12.16).
@@ -64,6 +66,7 @@ Es beginnt die längste Rede der Genesis. Ihr Ziel ist Judas Angebot am Schluss.
 - *Bitte oder Angriff?* Daʿat Mikra stellt zwei Ansichten gegenüber. Raschi hört nach dem Midrasch Härte: Von Anfang an habe Josef Vorwände gesucht. Ramban hört nur das Werben um Mitleid. „Er trat vor“ steht auch bei Abraham, als er für Sodom eintritt (18,23).
 - *Warum „in die Ohren meines Herrn“?* Daʿat Mikra führt Reggio an: Wegen der Sitzordnung, des Geldes und des Bechers ahnt Juda, dass der Ägypter Hebräisch versteht. Er will ihn ohne Dolmetscher erreichen, der die Worte entstellen könnte.
 - *„Du bist wie Pharao“:* Luzzatto (nach seinem Schüler A. Ch. Mainster) versteht es als Entschuldigung. Einem so hohen Herrn zu widersprechen, steht Juda eigentlich nicht zu. Sarna hört auch den Hinweis, dass Josef begnadigen kann. Daʿat Mikra hält das ebenfalls für möglich und erinnert daran, dass Juda selbst einst ein Todesurteil aufhob, als er seinen Irrtum erkannte (38,26).
+- *Wie verändert Juda den Hergang?* Kein Wort davon, dass Josef die Brüder je beschuldigt hat, weder als Spione noch als Diebe. Bei aller Höflichkeit klingt es nun so, als habe eher Josef Unrecht getan: Er fragte nach der Familie und will ihr jetzt den Liebsten nehmen. Grumet vergleicht Jakobs empörte Rede an Laban (31,36–42), die ebenfalls die ganze Vorgeschichte aufrollt.
 
 **19 Juda erinnert daran, dass Josef nach Vater und Bruder gefragt hat.**
 - *Hat Josef wirklich gefragt?* Luzzatto (nach seinem Schüler A. Ch. Mainster): Nein, er warf ihnen Spionage vor und brachte sie so zum Reden. Juda stellt es klug anders dar, um harte Worte nicht zu wiederholen. Sarna und Daʿat Mikra meinen dagegen, die Frage sei gestellt und in Kapitel 42 nur ausgelassen worden. Luzzatto erwähnt diese Ansicht ebenfalls, aber als die seines Sohnes.
@@ -84,10 +87,11 @@ Ohne Benjamin, so die Bedingung, dürften sie nicht wiederkommen. Alter hört im
 Jakobs Auftrag gibt er wörtlich wieder (43,2), die Antwort der Söhne freier (Alter). Den alten Spionagevorwurf und Simeons Haft erwähnt er bewusst nicht (Daʿat Mikra).
 
 **27 „Zwei Söhne hat mir meine Frau geboren“, zitiert er Jakob.**
-Jakob spricht, als wäre Rahel seine einzige Frau. Juda, Leas Sohn, kann das inzwischen aussprechen und hält trotzdem zum Vater (Alter). Der Satz ist vorher nirgends überliefert. Daʿat Mikra vermutet, Juda spreche hier aus, was der Vater empfindet. Vielleicht deute er auch an, dass der Hass auf Josef nicht Rahel galt. Auch der Erzähler nennt allein Rahel „Jakobs Frau“ (46,19). In 49,31 sagt Jakob bei Sara und Rebekka „seine Frau“, bei Lea lässt er das Wort weg (Daʿat Mikra).
+Jakob spricht, als wäre Rahel seine einzige Frau. Juda, Leas Sohn, kann das inzwischen aussprechen und hält trotzdem zum Vater (Alter). Darin liegt für Grumet das stärkste Wort der Rede. Josef hört, dass die Brüder die Vorliebe des Vaters hinnehmen, an der einst alles zerbrach. Der Satz ist vorher nirgends überliefert. Daʿat Mikra vermutet, Juda spreche hier aus, was der Vater empfindet. Vielleicht deute er auch an, dass der Hass auf Josef nicht Rahel galt. Auch der Erzähler nennt allein Rahel „Jakobs Frau“ (46,19). In 49,31 sagt Jakob bei Sara und Rebekka „seine Frau“, bei Lea lässt er das Wort weg (Daʿat Mikra).
 
 **28 Vom ersten Sohn heißt es: zerrissen, und seither nicht gesehen.**
 Zuerst wiederholt Juda wörtlich, was Jakob beim Anblick von Josefs Gewand ausrief (37,33; Alter). Der zweite Halbsatz lässt einen Zweifel erkennen: Ganz hat Jakob sich mit Josefs Tod nicht abgefunden (Alter, Daʿat Mikra, Sarna).
+- *Was erfährt Josef hier?* Zum ersten Mal hört er, dass der Vater ihn für ein Opfer wilder Tiere hält. Nach Grumet beantwortet das eine Frage, die ihn lange gequält haben muss: warum Jakob nie nach ihm suchte. Vielleicht weckt es auch Schuldgefühle, weil er selbst sich nicht gemeldet hat.
 
 **29 Verliert er auch den zweiten, so stirbt er im Unglück.**
 Juda gibt Jakobs Worte aus 42,38 wieder. Daʿat Mikra verweist auf Raschi, der den Schmerz erklärt: In Benjamin fand Jakob Trost für Rahel und Josef. Mit ihm verlöre er alle drei auf einmal. „Graues Haar im Unglück“ ist das Gegenbild zu Abraham, der in gutem Alter sterben durfte (15,15; Daʿat Mikra).
@@ -97,7 +101,7 @@ Beider Leben ist miteinander verbunden. Daʿat Mikra vergleicht die Liebe zwisch
 - *Wer trägt die Schuld am Tod des Vaters?* Juda sagt „deine Knechte“, also die Brüder. So versteht es auch Daʿat Mikra. Sarna hört dahinter den Vorwurf an Josef, er sei verantwortlich.
 
 **32 Juda erklärt, dass er für Benjamin gebürgt hat.**
-Er wiederholt seine Zusage aus 43,9. Zugleich begründet er, warum gerade er spricht (Alter). Josef weiß ja, dass er nicht der Älteste ist (Sarna).
+Er wiederholt seine Zusage aus 43,9. Zugleich begründet er, warum gerade er spricht (Alter). Josef weiß ja, dass er nicht der Älteste ist (Sarna). Nach Grumet hat Josef eine solche Zusage noch von keinem Bruder gehört: Einer steht ganz persönlich ein, für Benjamin und ebenso für den Vater.
 
 **33 Er bietet sich an Benjamins Stelle als Sklave an.**
 Auf diese Bitte zielt die ganze Rede. Das Angebot, alle zu behalten, hatte Josef abgelehnt, weil es Unschuldige getroffen hätte. Nun schlägt Juda einen Tausch vor: Der Bürge tritt ein, wo der andere nicht zahlen kann (Luzzatto). Von ihm kam einst der Rat, Josef zu verkaufen (37,26–27). Jetzt wählt er für sich das Los, das er dem Bruder zugedacht hatte (Alter, Sarna).
