@@ -1,0 +1,57 @@
+// Safran im Browser: ersetzt Electron auf der Seite. preload.js der App läuft unverändert dahinter und spricht mit core.js (Web Worker).
+// Das Bauskript setzt ein: JS (Pfad -> Kennung der nachladbaren Datenskripte), MODS (Quelltext von preload.js, lib.js, sefaria.js), V (Fassung)
+(() => {
+'use strict';
+const JS = __JS__, MODS = __MODS__, V = '__V__', top0 = (() => { try { return window.parent !== window && window.parent.__safranKern ? window.parent : window; } catch { return window; } })();
+document.documentElement.classList.add('web');
+{ const m = document.createElement('meta'); m.name = 'viewport'; m.content = 'width=device-width, initial-scale=1'; if (!document.querySelector('meta[name=viewport]')) document.head.append(m); }
+// ---------- Verbindung zum Kern ----------
+if (top0 === window) {
+  const w = new Worker('j/core-' + V + '.js'); let n = 0; w.onerror = e => console.error('Kern:', e.message, e.filename, e.lineno);
+  w.postMessage({ base: new URL('.', location.href).href }); window.__safranKern = () => { const c = new MessageChannel(); w.postMessage({ port: c.port2, frame: ++n }, [c.port2]); return c.port1; };
+}
+const port = top0.__safranKern(), wait = new Map(), on = new Map(); let seq = 0;
+const L = (de, en, he) => ({ de, en, he }[(() => { try { return localStorage.getItem('uiLang') || localStorage.getItem('lang'); } catch { return 'de'; } })()] || (/^de/i.test(navigator.language) ? de : en));
+port.onmessage = async ({ data: m }) => {
+  if (m.ask) { let r; try { r = await ASK[m.ask](m.data); } catch (e) { console.warn(e); } port.postMessage({ answer: m.id, data: r }); return; }
+  if (m.ch) { for (const f of on.get(m.ch) || []) f({}, ...m.a); return; }
+  const w = wait.get(m.id); if (!w) return; wait.delete(m.id); if ('err' in m) w[1](new Error(m.err)); else w[0](m.r);
+};
+addEventListener('pagehide', e => { if (!e.persisted && top0 !== window) port.postMessage({ bye: 1 }); });
+const plain = x => { try { return structuredClone(x); } catch { return JSON.parse(JSON.stringify(x)); } };
+const electron = {
+  contextBridge: { exposeInMainWorld: (k, v) => { window[k] = v; } },
+  ipcRenderer: { invoke: (ch, ...a) => new Promise((ok, no) => { const id = ++seq; wait.set(id, [ok, no]); port.postMessage({ id, ch, a: plain(a) }); }), send: (ch, ...a) => port.postMessage({ ch, a: plain(a) }), on: (ch, f) => { if (!on.has(ch)) on.set(ch, []); on.get(ch).push(f); } },
+  webUtils: { getPathForFile: file => { const id = 'p' + Date.now() + ++seq; port.postMessage({ upload: { id, file } }); return `/upload/${id}/${file.name}`.normalize('NFC'); } },
+  webFrame: { setZoomFactor: z => { document.documentElement.style.zoom = z === 1 ? '' : z; } },
+};
+// ---------- Fenster, Dateien und Drucken ----------
+function box(html) { const d = document.createElement('dialog'); d.className = 'webDialog'; d.innerHTML = html; document.body.append(d); d.addEventListener('close', () => d.remove()); d.showModal(); return d; }
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const ASK = {
+  external(u) { if (/^(https?|mailto):/i.test(u)) { const w = window.open(u, '_blank', 'noopener'); return !!w; } return false; },
+  message(o) {
+    if (o.message === 'folder') o = { ...o, message: L('Ordner auf deinem Rechner kann nur Safran für den Computer öffnen.', 'Only Safran for your computer can open folders.', 'רק Safran למחשב יכול לפתוח תיקיות.') };
+    return new Promise(ok => { const bs = o.buttons && o.buttons.length ? o.buttons : ['OK'], d = box(`${o.title ? `<h3>${esc(o.title)}</h3>` : ''}<p>${esc(o.message)}</p>${o.detail ? `<p class="webDetail">${esc(o.detail)}</p>` : ''}<div class="webBtns">${bs.map((b, i) => `<button type="button" value="${i}"${i === o.defaultId ? ' autofocus' : ''}>${esc(b)}</button>`).join('')}</div>`); let r = o.cancelId ?? bs.length - 1;
+      d.onclick = e => { const b = e.target.closest('button'); if (b) { r = +b.value; d.close(); } }; d.addEventListener('close', () => ok({ response: r, checkboxChecked: false })); });
+  },
+  open(o) { return new Promise(ok => { const i = document.createElement('input'), ext = (o.filters || []).flatMap(f => f.extensions || []).filter(x => x !== '*'); i.type = 'file'; i.multiple = (o.properties || []).includes('multiSelections'); if (ext.length) i.accept = ext.map(x => '.' + x).join(','); i.onchange = () => ok([...i.files].map(file => ({ file }))); i.oncancel = () => ok([]); i.click(); }); },
+  download({ name, data }) { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data])); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); },
+  print({ html }) { return new Promise(ok => { const f = document.createElement('iframe'); f.style.cssText = 'position:fixed;width:0;height:0;border:0'; f.srcdoc = html; f.onload = () => { f.contentWindow.focus(); f.contentWindow.print(); setTimeout(() => f.remove(), 60000); ok(true); }; document.body.append(f); }); },
+};
+// ---------- Datenskripte: gepackt laden und entpacken ----------
+const src = Object.getOwnPropertyDescriptor(HTMLScriptElement.prototype, 'src'), made = new Map();
+const unpack = id => { if (!made.has(id)) made.set(id, fetch(`s/${id}.gz`).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).blob(); }).then(b => URL.createObjectURL(new Blob([b], { type: 'text/javascript' }))).catch(e => { made.delete(id); throw e; })); return made.get(id); };
+Object.defineProperty(HTMLScriptElement.prototype, 'src', { ...src, set(v) { const id = JS[String(v).replace(/^\.\//, '').replace(/\?.*$/, '')]; if (!id) return src.set.call(this, v); this.dataset.src = v; unpack(id).then(u => src.set.call(this, u), () => this.dispatchEvent(new Event('error'))); } });
+// ---------- Tasten, die am Rechner das Menü auslöst ----------
+addEventListener('keydown', e => { if ((e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'f' && on.get('find:open')) { e.preventDefault(); for (const f of on.get('find:open')) f({}); } });
+// ---------- Handy: Bücherliste ist ein Klappfenster ----------
+const small = () => matchMedia('(max-width: 760px)').matches, shut = () => { const l = document.querySelector('.layout'); if (l && !l.classList.contains('collapsed')) document.querySelector('#togglePanel')?.click(); };
+addEventListener('load', () => { if (small()) { const u = Date.now(), t = setInterval(() => { if (document.querySelector('#tree .lib-item')) { clearInterval(t); shut(); } else if (Date.now() - u > 20000) clearInterval(t); }, 60); } });
+addEventListener('click', e => { if (small() && e.target.closest?.('#tree .lib-item, #recent > *')) setTimeout(shut, 60); });
+try { if (localStorage.getItem('welcomeNever') == null) { localStorage.setItem('welcomeNever', '1'); localStorage.setItem('updCheck', '0'); } } catch { /* ohne Speicher */ }
+// ---------- preload.js ausführen ----------
+window.process = { platform: /Mac|iPhone|iPad/.test(navigator.platform) ? 'darwin' : 'linux', env: {} };
+const done = {}, need = id => { if (id === 'electron') return electron; const k = id.replace(/^\.\//, '').replace(/\.js$/, '') + '.js'; if (done[k]) return done[k].exports; const m = done[k] = { exports: {} }; if (!MODS[k]) throw new Error('Modul fehlt: ' + id); MODS[k](m, m.exports, need); return m.exports; };
+need('./preload.js'); delete window.process;
+})();

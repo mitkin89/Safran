@@ -1,0 +1,36 @@
+// Safran im Browser (scripts/build-web-safran.cjs, scripts/web-safran/): Programmkern läuft ohne Electron, nichts Geschütztes dabei
+const test = require('node:test'), assert = require('node:assert'), fs = require('fs'), os = require('os'), path = require('path'), zlib = require('zlib'), vm = require('vm'), { execFileSync } = require('child_process');
+const ROOT = path.join(__dirname, '..', '..'), OUT = fs.mkdtempSync(path.join(os.tmpdir(), 'safran-voll-'));
+let TAB, call; const data = s => zlib.gunzipSync(fs.readFileSync(path.join(OUT, 's', s[0] + '.gz')));
+test.before(async () => {
+  execFileSync(process.execPath, [path.join(ROOT, 'scripts/build-web-safran.cjs'), OUT], { stdio: 'ignore' });
+  const core = fs.readFileSync(path.join(OUT, 'j', fs.readdirSync(path.join(OUT, 'j')).find(f => f.startsWith('core-'))), 'utf8'), id = /fetch\(BASE \+ 's\/(\w+)\.gz'\)/.exec(core)[1]; TAB = JSON.parse(data([id]));
+  // Web Worker nachgestellt: Dateien vom „Server“ aus dem Ausgabeordner, ohne Datenbank
+  const file = u => fs.readFileSync(path.join(OUT, decodeURIComponent(u.replace('http://x/', ''))));
+  const w = { console, setTimeout, clearTimeout, setInterval, clearInterval, queueMicrotask, performance, URL, TextDecoder, TextEncoder, Response, DecompressionStream, AbortController, structuredClone, crypto: globalThis.crypto, navigator: { platform: 'Linux', language: 'de', userAgent: 'x' }, location: { href: 'http://x/j/core.js' }, postMessage() {},
+    fetch: async u => u.startsWith('http://x/') ? new Response(file(u)) : new Response('', { status: 503 }), XMLHttpRequest: class { open(m, u) { this.u = u; } send() { this.status = 200; const b = file(this.u); this.response = b.buffer.slice(b.byteOffset, b.byteOffset + b.length); } } };
+  w.self = w; vm.createContext(w); vm.runInContext(core, w, { filename: 'core.js' });
+  const wait = new Map(); let n = 0; const port = { postMessage(m) { const f = wait.get(m.id); if (!f) return; wait.delete(m.id); 'err' in m ? f[1](new Error(m.err)) : f[0](m.r); } };
+  w.onmessage({ data: { base: 'http://x/' } }); w.onmessage({ data: { port, frame: 1 } });
+  call = (ch, ...a) => new Promise((ok, no) => { const id = ++n; wait.set(id, [ok, no]); port.onmessage({ data: { id, ch, a } }); });
+});
+test.after(() => fs.rmSync(OUT, { recursive: true, force: true }));
+test('Bibliothek, Text, Gliederung, Verknüpfungen und Satzbau wie in der App', async () => {
+  const lib = await call('off:library'), books = new Set(lib.filter(x => x.kind === 'he' && /^Westminster/.test(x.versionTitle)).map(x => x.title)); assert.equal(books.size, 39);
+  const gen = lib.find(x => x.title === 'Genesis' && /^Westminster/.test(x.versionTitle)); assert.equal((await call('off:read', gen.rel)).text.length, 50);
+  assert.ok((await call('outline:get', 'Isaiah')).sections.length > 5); assert.ok((await call('links:section', 'Genesis', '1')).some(x => /^Rashi on Genesis/.test(x.other)));
+  assert.ok((await call('off:wordSyntax', 'Isaiah', '7:14', 3)).roles.length); assert.match((await call('links:preview', 'Isaiah 7:14', ['he', 'de'])).parts[1].items[0], /Immanuel/);
+});
+test('Wörterbücher: Nachschlagen, Vorschläge, Artikel zur Stelle; Suche; Notizen', async () => {
+  assert.equal((await call('dict:list')).list.length, 18); assert.ok((await call('dict:lookup', 'עלמה', null, false)).results.length > 2); assert.ok((await call('dict:suggest', 'עלמ')).list.length);
+  const c = (await call('dict:cites', 'Isaiah', '7', 14)).list; assert.ok(c.length > 5 && c[0].head && c[0].dict); const e = await call('dict:entries', c[0].dictId, [c[0].k]); assert.ok(e.list[0].length > 20);
+  await call('notes:save', { id: 'n1', ref: 'Genesis 1:1', text: 'Probe' }); assert.equal((await call('notes:list'))[0].text, 'Probe');
+});
+test('geschützte Übersetzungen und Judaica-Artikel mit ungeklärter Schutzfrist fehlen', async () => {
+  const bad = /Joseph Breuer|Dawidowicz|Buber|Tur-Sinai|Zürcher|Elberfelder/; for (const e of Object.values(JSON.parse(TAB.lib['library.json']).entries)) assert.doesNotMatch(e.versionTitle, bad); for (const f in TAB.f) if (f.startsWith('bundled/own/')) assert.doesNotMatch(f, bad);
+  for (const b of ['Jeremiah', 'Ezekiel']) assert.doesNotMatch(data(TAB.f[`interlin/${b}.js`]).toString(), /"Breuer":/);
+  for (const s of TAB.dict['0a08d56b8c91'].a) assert.doesNotMatch(data(s).toString(), /data-ej=\\"u\\"/); for (const f in TAB.f) assert.doesNotMatch(f, /^(tools|tests)\/|manifest\.private|interlin\.private/i);
+});
+test('Dateien: keine über 25 MB, zusammen mit der Tora-Fassung unter 20.000', () => {
+  let n = 0; (function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else { n++; assert.ok(fs.statSync(p).size < 25 * 1024 * 1024, p); } } })(OUT); assert.ok(n < 7500, String(n));
+});

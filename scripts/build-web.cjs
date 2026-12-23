@@ -4,13 +4,13 @@
 //   c/<Buch>/<Kapitel>.json       hebräische Wörter mit Lemma und Bestimmung, Überschriften
 //   t/<Fassung>/<Buch>/<Kap>.json Übersetzung und Zuordnung Wort für Wort
 //   v/<Buch>/<Kap>-<n>.json       je fünf Verse, zum Vers: Kommentare, alte Fassungen, Übersetzungen, Midrasch, Talmud, Parallelen, Abarbanel, Orte
-//   w/<Lemma>.json  Wortkarte;  a/<Wörterbuch>-<Nr/12>.json  Lexikonartikel, je zwölf;  p/<Werk>-<Abschnitt>.json  Midrasch;  q/<Nr>.json  Abarbanel
+//   w/<Lemma>.json  Wortkarte;  a/<Wörterbuch>-<Nr/24>.json  Lexikonartikel, je 24;  p/<Werk>-<Abschnitt>.json  Midrasch;  q/<Nr>.json  Abarbanel
 //   x/<Buch>/<Kap>.json  alte Fassungen Wort für Wort unter dem Hebräischen; xl-<Fassung>.json Grundformen; xk-<Sprache>.json Bestimmungen
 //   s/<Fassung>.json  Suchtext;  k.json  Orte;  mo-<Sprache>.json  Bestimmungen;  m.json  Bücher, Wochenabschnitte;  o/*.json  Pakete zum Offline-Lesen
 // Nur gemeinfreie Übersetzungen (feste Liste), dazu JPS 1985 (© Jewish Publication Society, laut Sefaria CC BY-NC: nur nichtkommerziell, mit Nennung). Judaica-Artikel mit ungeklärter Schutzfrist erscheinen hier nicht im Volltext.
 'use strict';
 const fs = require('fs'), path = require('path'), vm = require('vm'), zlib = require('zlib');
-const APP = path.join(__dirname, '..', 'app'), OUT = path.resolve(process.argv[2] || path.join(__dirname, '..', 'site', 'lesen', 'd'));
+const APP = path.join(__dirname, '..', 'app'), OUT = path.resolve(process.argv.slice(2).find(x => !x.startsWith('--')) || path.join(__dirname, '..', 'site', 'lesen', 'd'));
 const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'], SRC = path.join(__dirname, 'web-quellen');
 // Kennung -> [Anfang des Dateinamens, Anzeigename]
 const TR = {
@@ -292,7 +292,7 @@ dicts.ge.heads.forEach((h, i) => { const x = h[0]; if (!/[\u05d0-\u05ea]/.test(x
   // Midraschtexte: ganze Abschnitte in einer Datei; Verweise darin können weitere Texte nachziehen
   const done = new Map(); for (let more = true; more;) { more = false; for (const [id, x] of [...texts]) if (!done.has(id)) { done.set(id, [x.t, article(x.src)]); more = true; } }
   const pf = {}; for (const [id, x] of done) { const [f, n] = id.split(/\.(?=\d+$)/); (pf[f] ||= {})[n] = x; } for (const [f, x] of Object.entries(pf)) put(`p/${f}.json`, x);
-  const twelve = {}; for (const [id, a] of articles) { const [d, k] = id.split('-'); (twelve[`${d}-${Math.floor(k / 12)}`] ||= {})[id] = a; } for (const [f, x] of Object.entries(twelve)) put(`a/${f}.json`, x);
+  const twelve = {}; for (const [id, a] of articles) { const [d, k] = id.split('-'); (twelve[`${d}-${Math.floor(k / 24)}`] ||= {})[id] = a; } for (const [f, x] of Object.entries(twelve)) put(`a/${f}.json`, x);
   for (const f of images) { fs.mkdirSync(path.join(OUT, 'i'), { recursive: true }); fs.copyFileSync(path.join(APP, 'bundled/judaica', f), path.join(OUT, 'i', f)); }
   // Bestimmungen in drei Sprachen: ein Eintrag je Code
   const describe = (m, t) => m.slice(1).split('/').map(c => W.Morph.segment(c, m[0])).map(s => [t(s.pos), s.stem && t(s.stem), s.tense && t(s.tense), s.info && s.info.split(', ').map(t).join(' ')].filter(Boolean).join(' · '));
@@ -309,4 +309,6 @@ dicts.ge.heads.forEach((h, i) => { const x = h[0]; if (!/[\u05d0-\u05ea]/.test(x
   if (jpsOff) console.log(`JPS 1985: ${jpsOff} zugeordnete Wörter nicht im Text gefunden`);
   if (gaps.length) console.log('Abweichende Verszahl:', gaps.join('; '));
   console.log(`${files} Dateien, ${(bytes / 1e6).toFixed(1)} MB; ${lemmas.size} Wörter (${noCard} ohne Karte), Gesenius ${withGes}, Lexikon ${withReg}, ${texts.size} Midraschstellen, ${places.length} Orte, ${articles.size} Artikel, davon ${[...articles.values()].filter(a => a.u).length} ungeklärt, ${images.size} Bilder`);
+  // Cloudflare (WORKERS_CI) liefert dazu ganz Safran aus; für GitHub Pages wäre es mit der Tora-Fassung zu groß
+  if (process.env.WORKERS_CI || process.argv.includes('--safran')) require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'build-web-safran.cjs')], { stdio: 'inherit' });
 })().catch(e => { console.error(e); process.exit(1); });

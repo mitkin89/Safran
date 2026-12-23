@@ -3,7 +3,7 @@ const test = require('node:test'), assert = require('node:assert'), fs = require
 const ROOT = path.join(__dirname, '..', '..'), OUT = fs.mkdtempSync(path.join(os.tmpdir(), 'safran-web-'));
 const read = p => JSON.parse(fs.readFileSync(path.join(OUT, p), 'utf8')), has = p => fs.existsSync(path.join(OUT, p)), wf = l => `w/${l.replace(/\s+/g, '_')}.json`;
 const memo = new Map(), once = p => memo.get(p) || memo.set(p, read(p)).get(p);
-const verse = (b, c, v) => once(`v/${b}/${c}-${Math.floor((v - 1) / 5)}.json`)[v], art = id => { const [d, k] = id.split('-'), f = `a/${d}-${Math.floor(k / 12)}.json`; return has(f) && once(f)[id]; };
+const verse = (b, c, v) => once(`v/${b}/${c}-${Math.floor((v - 1) / 5)}.json`)[v], art = id => { const [d, k] = id.split('-'), f = `a/${d}-${Math.floor(k / 24)}.json`; return has(f) && once(f)[id]; };
 const verses = () => fs.readdirSync(path.join(OUT, 'v')).flatMap(b => fs.readdirSync(path.join(OUT, 'v', b)).flatMap(f => Object.values(once(`v/${b}/${f}`))));
 test.before(() => execFileSync(process.execPath, [path.join(ROOT, 'scripts/build-web.cjs'), OUT], { stdio: 'ignore' }));
 test.after(() => fs.rmSync(OUT, { recursive: true, force: true }));

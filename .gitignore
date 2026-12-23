@@ -54,3 +54,4 @@ app/tools/mishnah/kaufmann-moed-point-countercheck.json
 
 # Webfassung: Daten entstehen beim Veröffentlichen (scripts/build-web.cjs)
 site/lesen/d/
+site/safran/
