@@ -3,7 +3,8 @@
   'use strict';
   const versions = ['goldschmidt', 'pinner'];
   // Traktate mit Goldschmidts Übersetzung und Wortzuordnung (Dateien bavli-goldschmidt/<Traktat>.js)
-  const tractates = { Berakhot: 'Berachot', Shabbat: 'Schabbat', Eruvin: 'Eruwin', Pesachim: 'Pesachim', Yoma: 'Joma', Sukkah: 'Sukka', Beitzah: 'Beza', 'Rosh Hashanah': 'Rosch ha-Schana', Taanit: 'Taanit', Megillah: 'Megilla', 'Moed Katan': 'Moed Katan', Chagigah: 'Chagiga' };
+  const tractates = { Berakhot: 'Berachot', Shabbat: 'Schabbat', Eruvin: 'Eruwin', Pesachim: 'Pesachim', Yoma: 'Joma', Sukkah: 'Sukka', Beitzah: 'Beza', 'Rosh Hashanah': 'Rosch ha-Schana', Taanit: 'Taanit', Megillah: 'Megilla', 'Moed Katan': 'Moed Katan', Chagigah: 'Chagiga',
+    Yevamot: 'Jebamot', Ketubot: 'Ketubbot', Nedarim: 'Nedarim', Nazir: 'Nasir', Sotah: 'Sota', Gittin: 'Gittin', Kiddushin: 'Qidduschin' };
   const file = title => title.replace(/[^A-Za-z]/g, '_');
   // [hebräisches Segment, „n[,n]:Text|…“] → Seiten im Format von bavli-il-data.js; bereits vorhandene Seiten (mit Pinner) gehen vor
   function expand(raw, title, base) {
