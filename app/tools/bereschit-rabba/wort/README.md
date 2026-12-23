@@ -2,5 +2,5 @@
 
 Die Skripte liegen in `../../mechilta/wort/` und arbeiten im aktuellen Verzeichnis:
 `propose.py <he.json> "Bereshit Rabbah"` (Sefaria-Export, merged.json) → `gedaechtnis.py` → `und.py` → Lesen nach `LESEN.md` → `anwenden.py Bereshit_Rabbah` → `bauen.py` (schreibt `app/midrasch-wuensche/`, je 25 Kapitel eine Datei).
-`bauen.py --zurueck` stellt `vorschlag/` aus den App-Dateien wieder her. `textfehler/` sammelt vermutete Fehler im deutschen Text; berichtigt sind bisher nur drei verirrte Zeichen „<“ (38:1, 42:5, 34:7), die in der Leseansicht Text verschluckten.
+`bauen.py --zurueck` stellt `vorschlag/` aus den App-Dateien wieder her. `textfehler/` sammelt vermutete Fehler im deutschen Text; berichtigt sind die Bibelstellen (nach dem zitierten Wortlaut und der Stellenangabe im Hebräischen; Vermerk `| berichtigt`), drei verirrte Zeichen „<“ und ein fremder englischer Einschub in 36:2.
 Prüfung: `node --test tests/bereschit-rabba-wuensche.test.js` und `SAFRAN_SMOKE_BERESHIT_RABBAH=1 electron tests/electron/smoke.cjs`.
