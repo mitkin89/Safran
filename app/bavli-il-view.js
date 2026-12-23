@@ -22,7 +22,7 @@
   const greekTarget = (title, chapter) => title === 'Zusätze zu Daniel' ? (chapter === 2 || chapter === 3 ? ['Bel und der Drache (Septuaginta)', 1, chapter === 2 ? RAHLFS : THEODOTION] : null) : greekTitle[title] ? [greekTitle[title], chapter, Object.keys(greekVersions(greekTitle[title]))[0]] : null;
   const ALIAS = { 'Makkabäer III': 'Das dritte Buch der Makkabäer' }; // Sammeltitel aus library-works.js
   // Midraschwerke ohne Traktate: Dateien midrasch-wuensche/<Werk>_<n>.js zu je 25 Kapiteln
-  const midrash = { 'Bereshit Rabbah': 'Wünsche (1881)', 'Shemot Rabbah': 'Wünsche (1882)' };
+  const midrash = { 'Bereshit Rabbah': 'Wünsche (1881)', 'Shemot Rabbah': 'Wünsche (1882)', 'Vayikra Rabbah': 'Wünsche (1884)' };
   const file = title => title.replace(/[^A-Za-z]/g, '_');
   // [hebräisches Segment, „n[,n]:Text|…“] → Seiten im Format von bavli-il-data.js; bereits vorhandene Seiten (mit Pinner) gehen vor
   function expand(raw, title, base, version = 'goldschmidt') {
