@@ -8,5 +8,5 @@ Hebräisch: Beeri-Ausgabe (Koren, Jerusalem 2019) aus dem Sefaria-Export (`Mekhi
 4. `anwenden.py <Traktat>` – prüft und schreibt `fertig/<Traktat>.txt`
 5. `bauen.py` – schreibt `app/mekhilta-wuensche/<Traktat>.js`
 
-`zeige.py` zeigt die fertige Zuordnung. `textfehler/` sammelt vermutete Lese- und Druckfehler der deutschen Transkription; am Text selbst wurde nichts geändert.
+`zeige.py` zeigt die fertige Zuordnung. `textfehler/` sammelt vermutete Lese- und Druckfehler der deutschen Transkription; die Bibelstellen sind berichtigt (nach dem Wortlaut des Zitats und der Stellenangabe im Hebräischen; Vermerk `| berichtigt`), alles Übrige ist unverändert.
 Prüfung: `node --test tests/mekhilta-wuensche.test.js` und `SAFRAN_SMOKE_MEKHILTA=1 electron tests/electron/smoke.cjs`.
