@@ -42,3 +42,10 @@ test('geschützte Übersetzungen und Judaica-Artikel mit ungeklärter Schutzfris
 test('Dateien: keine über 25 MB, zusammen mit der Tora-Fassung unter 20.000', () => {
   let n = 0; (function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else { n++; assert.ok(fs.statSync(p).size < 25 * 1024 * 1024, p); } } })(OUT); assert.ok(n < 7500, String(n));
 });
+test('Handyansicht: eigene Schicht, Beschriftungen in drei Sprachen, bedient nur vorhandene Knöpfe', () => {
+  const S = f => fs.readFileSync(path.join(ROOT, 'scripts/web-safran', f), 'utf8'), js = S('handy.js'), css = S('handy.css').replace(/\/\*[\s\S]*?\*\//g, ''), html = fs.readFileSync(path.join(OUT, 'index.html'), 'utf8');
+  assert.match(html, /<script src="j\/handy-\w+\.js">/); assert.ok(fs.readFileSync(path.join(OUT, 'web.css'), 'utf8').includes('#hNav'));
+  const T = vm.runInNewContext('(' + /const TXT = (\{[\s\S]*?\n\});/.exec(js)[1] + ')'); for (const [k, v] of Object.entries(T)) assert.ok(v.length === 3 && v.every(x => x.trim()), k); for (const [, k] of js.matchAll(/\bt\('(\w+)'\)/g)) assert.ok(T[k], k);
+  for (const id of ['prevSec', 'nextSec', 'rSection', 'rTitle', 'jump', 'navBack', 'verSummary', 'verBox', 'ilBtn', 'dispBtn', 'dispClose', 'fsPlus', 'fsMinus', 'olBtn', 'bookSearch', 'mapBtn', 'rResearchBtn', 'expBtn', 'addOwn', 'goGet', 'togglePanel', 'uiLang', 'uiTheme', 'cmtLang', 'cmtTitle', 'sCorpora']) { assert.ok(js.includes('#' + id), id); assert.ok(html.includes(`id="${id}"`), id + ' fehlt in library.html'); }
+  for (const r of css.split('}')) { const sel = r.split('{')[0].trim(); if (sel && !sel.startsWith('@')) assert.match(sel, /\.handy|^#hTop, #hNav|hTop:is/, sel); } // die Rechneransicht bleibt unberührt
+});

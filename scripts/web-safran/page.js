@@ -4,7 +4,7 @@
 'use strict';
 const JS = __JS__, MODS = __MODS__, V = '__V__', top0 = (() => { try { return window.parent !== window && window.parent.__safranKern ? window.parent : window; } catch { return window; } })();
 document.documentElement.classList.add('web');
-{ const m = document.createElement('meta'); m.name = 'viewport'; m.content = 'width=device-width, initial-scale=1'; if (!document.querySelector('meta[name=viewport]')) document.head.append(m); }
+{ const m = document.createElement('meta'); m.name = 'viewport'; m.content = 'width=device-width, initial-scale=1, viewport-fit=cover'; if (!document.querySelector('meta[name=viewport]')) document.head.append(m); }
 // ---------- Verbindung zum Kern ----------
 if (top0 === window) {
   const w = new Worker('j/core-' + V + '.js'); let n = 0; w.onerror = e => { console.error('Kern:', e.message, e.filename, e.lineno); window.__laden?.stufe('fehler'); }; w.onmessage = e => { if (e.data && e.data.stufe) window.__laden?.stufe(e.data.stufe); };
@@ -45,10 +45,8 @@ const unpack = id => { if (!made.has(id)) made.set(id, fetch(`s/${id}.gz`).then(
 Object.defineProperty(HTMLScriptElement.prototype, 'src', { ...src, set(v) { const id = JS[String(v).replace(/^\.\//, '').replace(/\?.*$/, '')]; if (!id) return src.set.call(this, v); this.dataset.src = v; unpack(id).then(u => src.set.call(this, u), () => this.dispatchEvent(new Event('error'))); } });
 // ---------- Tasten, die am Rechner das Menü auslöst ----------
 addEventListener('keydown', e => { if ((e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'f' && on.get('find:open')) { e.preventDefault(); for (const f of on.get('find:open')) f({}); } });
-// ---------- Handy: Bücherliste ist ein Klappfenster ----------
-const small = () => matchMedia('(max-width: 760px)').matches, shut = () => { const l = document.querySelector('.layout'); if (l && !l.classList.contains('collapsed')) document.querySelector('#togglePanel')?.click(); };
-addEventListener('load', () => { if (small()) { const u = Date.now(), t = setInterval(() => { if (document.querySelector('#tree .lib-item')) { clearInterval(t); shut(); } else if (Date.now() - u > 20000) clearInterval(t); }, 60); } });
-addEventListener('click', e => { if (small() && e.target.closest?.('#tree .lib-item, #recent > *')) setTimeout(shut, 60); });
+// ---------- Handy: Klasse „handy“ (und „quer“) am Wurzelelement; alles Weitere in handy.css und handy.js ----------
+{ const q = matchMedia('(max-width: 760px), (max-height: 500px) and (pointer: coarse)'), l = matchMedia('(max-height: 500px) and (orientation: landscape)'), set = () => { document.documentElement.classList.toggle('handy', q.matches && top0 === window); document.documentElement.classList.toggle('quer', q.matches && l.matches); }; q.addEventListener('change', set); l.addEventListener('change', set); set(); }
 try { if (localStorage.getItem('welcomeNever') == null) { localStorage.setItem('welcomeNever', '1'); localStorage.setItem('updCheck', '0'); } } catch { /* ohne Speicher */ }
 // ---------- preload.js ausführen ----------
 window.process = { platform: /Mac|iPhone|iPad/.test(navigator.platform) ? 'darwin' : 'linux', env: {} };

@@ -1,0 +1,85 @@
+/* Safran am Handy: oben eine Zeile mit der Stelle, unten feste Leiste, Wort- und Verswerkzeuge als Blatt von unten (quer: rechts).
+   Gilt nur mit der Klasse „handy“ (page.js); die Rechneransicht bleibt, wie sie ist. */
+#hTop, #hNav, #hGriff, #hBlatt, #hSchleier { display: none; }
+.handy { --hOben: calc(48px + env(safe-area-inset-top)); --hUnten: calc(56px + env(safe-area-inset-bottom)); --hBlatt: 44dvh; -webkit-tap-highlight-color: transparent; }
+.handy body { padding: 0 !important; margin: 0 !important; overflow-x: hidden; }
+.handy :is(input:not([type=checkbox], [type=radio], [type=range]), select, textarea) { font-size: 16px !important; min-height: 40px; }
+.handy > body > header { display: none !important; }
+.handy main { padding: var(--hOben) 12px calc(var(--hUnten) + 24px) !important; }
+.handy main, .handy main > section, .handy #tab-read .layout, .handy #reader, .handy #rMain, .handy body.dock-open #tab-read .layout, .handy body.dual-dock-open #tab-read .layout, .handy body.dock-open #tab-search { width: auto !important; max-width: none !important; margin-right: 0 !important; margin-left: 0 !important; }
+.handy .layout, .handy .layout.collapsed { display: block !important; }
+
+/* ---------- Leisten ---------- */
+.handy #hTop { display: flex; align-items: center; position: fixed; inset: 0 0 auto 0; height: var(--hOben); padding: env(safe-area-inset-top) 4px 0; box-sizing: border-box; z-index: 40; background: var(--bg, Canvas); border-bottom: 1px solid var(--line, #8883); }
+.handy #hTop button { height: 44px; min-width: 44px; border: 0; background: none; color: inherit; font: inherit; border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+.handy #hTop #hStelle { flex: 1; min-width: 0; font-weight: 600; font-size: 18px; gap: 6px; } .handy #hStelle span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .handy #hStelle::after { content: ""; width: 7px; height: 7px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg) translate(-2px, -2px); opacity: .5; flex: none; }
+.handy #hTop #hAa { font-size: 19px; font-family: Georgia, serif; } .handy #hTop button:disabled { opacity: .25; }
+.handy #hNav { display: flex; position: fixed; inset: auto 0 0 0; height: var(--hUnten); padding-bottom: env(safe-area-inset-bottom); box-sizing: border-box; z-index: 70; background: var(--bg, Canvas); border-top: 1px solid var(--line, #8883); }
+.handy #hNav button { flex: 1 1 0; min-width: 0; border: 0; border-radius: 0; background: none; color: inherit; font: 11.5px/1.2 var(--ui-font, system-ui, sans-serif); padding: 6px 2px 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; opacity: .72; }
+.handy #hNav button[aria-current=true] { color: var(--accent, #1f4e8c); opacity: 1; font-weight: 600; } .handy svg.hI { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.handy body.hTastatur #hNav { display: none; } .handy body.hTastatur { --hUnten: 0px; }
+
+/* ---------- Lesen ---------- */
+.handy #stick { position: fixed !important; left: -9999px !important; top: 0 !important; width: 700px; visibility: hidden; } .handy #verList { visibility: visible; } .handy #cmpBar { margin: 8px 0; }
+.handy #rOut .olhead { flex-wrap: wrap; justify-content: center; } .handy #rOut .olhead.olcont small { flex-basis: 100%; text-align: center; }
+.handy #rOut { font-size: var(--fs) !important; }
+.handy #rOut .row { grid-template-columns: 34px minmax(0, 1fr) !important; column-gap: 4px !important; }
+.handy #rOut .row > .lab { grid-column: 1; grid-row: 1 / span 12; } .handy #rOut .row > :not(.lab) { grid-column: 2 !important; }
+.handy #rOut .row > .cell { min-width: 0; padding-left: 0 !important; padding-right: 0 !important; }
+.handy #rOut .row.head { display: none; }
+.handy #rOut .lab > :not(.verse-tool, .bm) { display: none !important; } .handy #rOut .lab > .bm:not(.on, .has, .marked, [data-note-count]:not([data-note-count="0"])) { display: none !important; }
+.handy #rOut .lab .verse-tool { min-width: 44px; min-height: 44px; margin: -8px 0 0 -10px; padding: 0; font-size: 14px; font-weight: 600; color: var(--accent, #1f4e8c); border: 0; background: none; display: flex; align-items: center; justify-content: center; text-decoration: none; }
+.handy #rOut .row.hVers { background: color-mix(in srgb, var(--accent, #1f4e8c) 8%, transparent); border-radius: 8px; }
+.handy .newtab, .handy #rEmpty { padding: 8px 4px; }
+
+/* ---------- Bücherliste ---------- */
+.handy .layout:not(.collapsed) > aside { position: fixed; inset: 0 0 var(--hUnten) 0; z-index: 60; overflow-y: auto; background: var(--bg, Canvas); padding: calc(10px + env(safe-area-inset-top)) 14px 14px; width: auto !important; max-height: none !important; box-sizing: border-box; }
+.handy #tree :is(.lib-item, summary) { min-height: 44px; display: flex; align-items: center; font-size: 16px; } .handy .treehead button { min-width: 44px; min-height: 40px; }
+
+/* ---------- Blatt mit Werkzeugen ---------- */
+.handy #leftDockTabs, .handy .panel-resize-handle, .handy .pinB, .handy #leftOpen, .handy #splitBtn, .handy #cmtFollow { display: none !important; }
+.handy body:has(aside.docked:not([hidden])) #hGriff { display: flex; align-items: center; justify-content: space-between; position: fixed; left: 0; right: 0; top: var(--hBlatt); height: 40px; z-index: 47; background: var(--bg, Canvas); border-radius: 16px 16px 0 0; box-shadow: 0 -4px 18px #0003; touch-action: none; }
+.handy #hGriff::before { content: ""; position: absolute; left: 50%; top: 8px; width: 40px; height: 4px; margin-left: -20px; border-radius: 2px; background: currentColor; opacity: .25; }
+.handy #hGriff button { height: 40px; min-width: 48px; border: 0; background: none; color: inherit; font-size: 17px; } .handy #hGriff b { font-size: 15px; padding-top: 8px; pointer-events: none; }
+.handy body #dockTabs:not([hidden]) { left: 0 !important; right: 0 !important; width: 100% !important; max-width: none !important; top: calc(var(--hBlatt) + 40px) !important; bottom: auto !important; height: 46px !important; z-index: 46; overflow-x: auto; scrollbar-width: none; box-shadow: none !important; background: var(--bg, Canvas); padding: 0 6px !important; gap: 2px !important; justify-content: flex-start; }
+.handy #dockTabs button { min-height: 44px !important; min-width: 0 !important; padding: 0 12px !important; font-size: 14.5px !important; } .handy #dockTabs .dock-tab-label { display: inline !important; } .handy #dockTabs .dock-tab-icon { display: none; }
+.handy #dockTabs :is(.dock-actions, .dock-back, .dock-side-switch, button:disabled) { display: none !important; }
+.handy #dockTabs { counter-reset: none; } .handy #dockTabs [data-panel] { order: 20; } .handy #dockTabs [data-panel=cmt] { order: 1; } .handy #dockTabs [data-panel=all] { order: 2; } .handy #dockTabs [data-panel=forms] { order: 3; } .handy #dockTabs [data-panel=textcrit] { order: 4; } .handy #dockTabs [data-panel=masora] { order: 5; } .handy #dockTabs [data-panel=link] { order: 6; } .handy #dockTabs [data-panel=topic] { order: 7; } .handy #dockTabs [data-panel=dict] { order: 8; }
+.handy body aside.docked.docked:not([hidden]) { left: 0 !important; right: 0 !important; width: 100% !important; max-width: none !important; min-width: 0 !important; top: calc(var(--hBlatt) + 86px) !important; bottom: var(--hUnten) !important; height: auto !important; max-height: none !important; z-index: 45; overscroll-behavior: contain; box-shadow: none !important; border: 0 !important; box-sizing: border-box; }
+.handy body:has(aside.docked:not([hidden])) main { padding-bottom: calc(100dvh - var(--hBlatt) + 24px) !important; }
+.handy:is([data-tab=search], [data-tab=notes], [data-tab=dict]) :is(#dockTabs, #hGriff) { display: none !important; } .handy:is([data-tab=search], [data-tab=notes]) aside.docked { display: none !important; }
+.handy aside.docked button { min-height: 38px; } .handy #cmtHead .bar { gap: 6px; } .handy :is(#cmtPrev, #cmtNext, #cmtFsMinus, #cmtFsPlus) { min-width: 40px; }
+.handy aside.docked > div:first-child [id$=Close], .handy aside.docked .lhead [id$=Close] { display: none; }
+.handy.quer body:has(aside.docked:not([hidden])) #hGriff { left: 50%; top: var(--hOben); border-radius: 0; } .handy.quer #hGriff::before { display: none; } .handy.quer body #dockTabs:not([hidden]) { left: 50% !important; width: 50% !important; top: calc(var(--hOben) + 40px) !important; }
+.handy.quer body aside.docked.docked:not([hidden]) { left: 50% !important; width: 50% !important; top: calc(var(--hOben) + 86px) !important; } .handy.quer body:has(aside.docked:not([hidden])) main { padding-right: calc(50% + 10px) !important; padding-bottom: calc(var(--hUnten) + 24px) !important; }
+.handy #cmtFehlt { margin: 10px 0 14px; padding: 10px 12px; border-radius: 10px; background: color-mix(in srgb, var(--accent, #1f4e8c) 9%, transparent); font-size: 14px; }
+
+/* ---------- Wort antippen ---------- */
+.handy #wpop { position: fixed !important; left: 0 !important; right: 0 !important; top: auto !important; bottom: var(--hUnten) !important; width: auto !important; max-width: none !important; max-height: 46dvh !important; overflow-y: auto; box-sizing: border-box; border-radius: 16px 16px 0 0; border-width: 1px 0 0; box-shadow: 0 -4px 18px #0003; padding: 14px 16px; z-index: 65; font-size: 16px; display: flex; flex-direction: column; }
+/* zuerst Bedeutung und Wortkarte, danach Satzbau und Bezüge */
+.handy #wpop > * { order: 5; flex: none; } .handy #wpop > .wtop { order: 0; } .handy #wpop > .wseg { order: 1; } .handy #wpop > .wcard { order: 2; } .handy #wpop > :is(.wdict, .wforms) { order: 3; }
+.handy #wpop .wtop { position: sticky; top: -14px; background: inherit; padding: 6px 0; z-index: 1; } .handy #wpop button { min-height: 44px; font-size: 15px; } .handy #wpop .wx { min-width: 44px; } .handy #wpop .wword { font-size: 1.7em; }
+.handy.quer #wpop { left: 50% !important; max-height: calc(100dvh - var(--hOben) - var(--hUnten)) !important; }
+
+/* ---------- Eigenes Blatt: Stelle, Aa, Mehr ---------- */
+.handy #hSchleier.auf { display: block; position: fixed; inset: 0; z-index: 88; background: #0006; }
+.handy #hBlatt.auf { display: block; position: fixed; left: 0; right: 0; bottom: 0; max-height: 82dvh; overflow-y: auto; overscroll-behavior: contain; z-index: 90; background: var(--bg, Canvas); border-radius: 18px 18px 0 0; padding: 14px 16px calc(18px + env(safe-area-inset-bottom)); box-sizing: border-box; box-shadow: 0 -6px 30px #0004; font: 16px/1.4 var(--ui-font, system-ui, sans-serif); }
+.handy #hBlatt h3 { margin: 4px 0 12px; font-size: 18px; display: flex; justify-content: space-between; align-items: center; } .handy #hBlatt h3 button { border: 0; background: none; font-size: 18px; min-width: 44px; min-height: 40px; color: inherit; } .handy #hBlatt h4 { margin: 18px 0 8px; font-size: 13px; font-weight: 600; opacity: .65; }
+.handy .hZeile { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 12px; min-height: 50px; padding: 6px 2px; border: 0; border-top: 1px solid var(--line, #8883); border-radius: 0; background: none; color: inherit; font: inherit; text-align: start; } .handy .hZeile small { opacity: .6; font-size: 13px; max-width: 55%; text-align: end; }
+.handy .hForm { display: flex; gap: 8px; } .handy .hForm input { flex: 1; min-width: 0; min-height: 46px; } .handy .hForm button { min-height: 46px; padding: 0 16px; } .handy .hWahl { display: flex; gap: 6px; } .handy .hWahl button { min-width: 48px; min-height: 44px; }
+.handy .hKap { display: grid; grid-template-columns: repeat(auto-fill, minmax(50px, 1fr)); gap: 6px; } .handy .hKap button { min-height: 46px; padding: 0; font-size: 16px; } .handy .hKap button[aria-current=true], .handy .hWahl button[aria-pressed=true] { background: var(--accent, #1f4e8c); color: var(--bg, #fff); border-color: transparent; }
+/* Fenster der App, die am Rechner an ihren Knöpfen hängen */
+.handy :is(#verList, #ilPop, #dispPanel):not([hidden]) { position: fixed !important; left: 0 !important; right: 0 !important; top: auto !important; bottom: 0 !important; width: auto !important; max-width: none !important; max-height: 78dvh !important; margin: 0 !important; overflow-y: auto; border-radius: 18px 18px 0 0 !important; border-width: 1px 0 0 !important; box-sizing: border-box; padding: 16px 16px calc(20px + env(safe-area-inset-bottom)) !important; z-index: 95 !important; box-shadow: 0 -6px 30px #0004; }
+.handy :is(#verList, #ilPop, #dispPanel) :is(label, button) { min-height: 42px; }
+.handy #suggest { max-width: calc(100vw - 16px) !important; z-index: 99 !important; } .handy #suggest .si { min-height: 42px; display: flex; align-items: center; }
+.handy dialog { max-width: calc(100vw - 16px) !important; }
+
+.handy #verList .version-row > :not(.voption) { display: none !important; } .handy #verList .voption { flex: 1; } /* Löschen bleibt der Rechneransicht */
+/* ---------- Suche und Wörterbuch ---------- */
+.handy #tab-search { padding-top: 0; } .handy #hTop:is([data-tab=search], [data-tab=notes], [data-tab=dict]) { display: none; } .handy:is([data-tab=search], [data-tab=notes], [data-tab=dict]) { --hOben: calc(8px + env(safe-area-inset-top)); }
+.handy:is([data-tab=search], [data-tab=notes], [data-tab=dict]) #hTop { display: none; }
+.handy #sText { display: flex; flex-direction: column; } .handy #sBar { position: sticky; top: 0; z-index: 5; background: var(--bg, Canvas); padding: 6px 0; order: -2; flex-wrap: nowrap !important; margin: 4px 0 8px; } .handy #sBar #sq { flex: 1; min-width: 0; min-height: 46px; } .handy #sBar button { min-height: 46px; min-width: 44px; }
+.handy #sCorpora { order: -1; flex-wrap: nowrap !important; overflow-x: auto; scrollbar-width: none; margin: 0 -12px 6px !important; padding: 0 12px; } .handy #sCorpora button { flex: none; min-height: 40px; padding: 0 14px; }
+.handy body:not(.hSuchOpt) #sText > :is(#sOpts, #sAdv, #sHint) { display: none; } .handy body:not(.hSuchOpt) #sModes { display: none; } .handy #sModes { flex-wrap: nowrap !important; overflow-x: auto; } .handy #sModes button { flex: none; min-height: 42px; }
+.handy #hSuchOpt { order: 0; align-self: flex-start; border: 0; background: none; color: var(--accent, #1f4e8c); min-height: 40px; padding: 0 2px; font-size: 14.5px; } html:not(.handy) #hSuchOpt { display: none; }
+.handy[data-tab=dict] #dictPanel { position: fixed !important; inset: 0 0 var(--hUnten) 0 !important; width: 100% !important; max-width: none !important; height: auto !important; max-height: none !important; box-sizing: border-box; padding: calc(8px + env(safe-area-inset-top)) 12px 12px !important; } .handy #dictBar button { min-height: 40px; }

@@ -8,34 +8,6 @@
 .webBtns button { font: inherit; padding: 7px 16px; border-radius: 8px; border: 1px solid #8888; background: ButtonFace; color: ButtonText; cursor: pointer; }
 /* Diese Fassung bringt ihre Texte mit: keine Anleitung zum Herunterladen, keine Einträge, die nur am Rechner gehen */
 .web #startGuide, .web .startGuide, .web #chooseDir, .web #reveal, .web #ownExport, .web #updNow, .web label:has(> #updAuto) { display: none !important; }
-/* ---------- Handy ---------- */
-@media (max-width: 760px) {
-  .web body { padding: 0 !important; margin: 0 !important; overflow-x: hidden; }
-  .web header { gap: 2px; padding: 4px 6px !important; flex-wrap: nowrap; }
-  .web header nav { display: flex; flex: none; } .web header nav button { padding: 7px 8px !important; font-size: 14px; }
-  .web #tabbar { flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; } .web header:not(:has(.x)) #tabbar { overflow-x: auto; }
-  .web #moreMenu { flex: none; } .web #moreList { right: 6px; max-width: calc(100vw - 12px); }
-  .web main { padding: 0 10px !important; }
-  .web main, .web main > section, .web #tab-read .layout, .web #reader, .web #rMain { width: auto !important; max-width: none !important; margin-right: 0 !important; margin-left: 0 !important; }
-  .web body.dock-open #tab-read .layout, .web body.dual-dock-open #tab-read .layout, .web body.dock-open #tab-search { margin-right: 0 !important; margin-left: 0 !important; }
-  .web .layout, .web .layout.collapsed { display: block !important; }
-  .web .layout:not(.collapsed) > aside { position: fixed; inset: 44px 0 0 0; z-index: 60; overflow-y: auto; background: var(--bg, Canvas); padding: 12px; width: auto !important; max-height: none !important; }
-  .web #tree .lib-item { padding-top: 7px; padding-bottom: 7px; }
-  .web #stick .bar { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .web #stick .bar > * { flex: none; } .web #stick .bl { display: none; } .web #stick .spacer { display: none; } .web #splitBtn { display: none !important; }
-  .web #rOut .row { grid-template-columns: 26px minmax(0, 1fr) !important; column-gap: 6px !important; }
-  .web #rOut .row > .lab { grid-column: 1; grid-row: 1 / span 12; } .web #rOut .row > :not(.lab) { grid-column: 2 !important; }
-  .web #rOut .row > .cell { min-width: 0; padding-left: 0 !important; padding-right: 0 !important; }
-  .web .newtab, .web #rEmpty { padding: 0 4px; }
-  /* Werkzeuge: unteres Blatt, der Vers bleibt darüber sichtbar */
-  .web body aside.docked.docked:is(aside), .web body #dockTabs { left: 0 !important; right: 0 !important; width: 100% !important; max-width: none !important; min-width: 0 !important; }
-  html.web:is([data-tab=search], [data-tab=notes]) :is(aside.docked, #dockTabs) { display: none !important; }
-  .web #dockTabs:not([hidden]) { top: 42dvh !important; bottom: auto !important; overflow-x: auto; box-shadow: 0 -4px 16px #0003; }
-  .web aside.docked:not([hidden]) { top: calc(42dvh + 40px) !important; bottom: 0 !important; height: auto !important; max-height: none !important; }
-  .web body:has(aside.docked:not([hidden])) main { padding-bottom: 60dvh !important; }
-  .web #leftDockTabs, .web .dock-open-left, .web #leftOpen { display: none !important; }
-  .web dialog { max-width: calc(100vw - 16px) !important; }
-  .web #tab-search .bar input[id=sq] { flex: 1 1 100%; min-width: 0; }
-}
 /* Ladebalken (Farben wie die Oberfläche) */
 #webLaden { position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: #fbfaf7; color: #222; font: 16px/1.5 -apple-system, "Segoe UI", Inter, sans-serif; transition: opacity .4s; }
 #webLaden.weg { opacity: 0; pointer-events: none; }
