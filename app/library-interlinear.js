@@ -309,7 +309,7 @@ window.LibraryInterlinear = (() => {
       if(mishnah?.active()){await mishnah.refresh();ilPopRender();return;}
       mishnah?.invalidate();
       if(bavli?.active()){document.body.classList.remove('il');await bavli.refresh();ilPopRender();return;}
-      bavli?.invalidate();
+      bavli?.invalidate(); bavli?.pointer?.();
       const title = getView() && getView().group ? getView().group.title : '', ALL = await loadIL(title ? [title] : []);
       if (tok !== ilTok) return;
       const s0 = getView() && getView().sections && getView().sections[getView().idx], c0 = s0 && apChap(s0), names = ALL && title ? Object.keys(ALL).filter(n => ALL[n][title] && (!c0 || Object.keys(ALL[n][title]).some(k => k.startsWith(c0 + ':')))) : []; // nur Kapitel, für die eine Zuordnung vorliegt

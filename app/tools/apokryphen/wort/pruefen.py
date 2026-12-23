@@ -21,9 +21,14 @@ def lesen(buch, c, verse):
                     a.append(z)
             gr.append((a, t))
         ist = [w for _, t in gr for w in t]
-        if ist != d:
+        if d is not None and ist != d:
             k = next((i for i, (p, q) in enumerate(zip(ist, d)) if p != q), min(len(ist), len(d))); fehler.append(f'{c}:{v} Wortlaut ab Wort {k + 1}: „{" ".join(ist[k:k+4])}“ statt „{" ".join(d[k:k+4])}“')
         out[int(v)] = gr
+    if buch in STROM:  # Wortlaut des ganzen Kapitels in der Reihenfolge der griechischen Verse
+        ist = [(v, w) for v in sorted(out) for _, t in out[v] for w in t]; d = [w for v in strom(buch)[c - 1] for w in v]
+        if [w for _, w in ist] != d:
+            k = next((i for i, (p, q) in enumerate(zip(ist, d)) if p[1] != q), min(len(ist), len(d))); fehler.append(f'{c}:{ist[k][0] if k < len(ist) else "Ende"} Wortlaut des Kapitels: „{" ".join(w for _, w in ist[k:k+5])}“ statt „{" ".join(d[k:k+5])}“')
+        return fehler, out
     fehler += [f'{c}:{i} fehlt' for i in range(1, len(verse) + 1) if i not in out and (verse[i - 1][1])]
     return fehler, out
 if __name__ == '__main__':

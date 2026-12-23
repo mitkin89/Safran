@@ -11,7 +11,9 @@
   // Mechilta: ein Werk mit Traktaten (Dateien mekhilta-wuensche/<Traktat>.js), „Seite“ = Kapitel
   const MEKHILTA = 'Mekhilta DeRabbi Yishmael', mekhilta = ['Pischa', 'Vayehi Beshalach', 'Shirah', 'Vayassa', 'Amalek', 'Bachodesh', 'Nezikin', 'Kaspa', 'Shabbata'];
   // Apokryphen, deren griechischer Text (Rahlfs) mit Kautzschs Übersetzung verbunden ist (Dateien kautzsch-il/<Titel>.js), „Seite“ = Kapitel
-  const apocrypha = ['Das Buch Baruch', 'Der Brief Jeremias', 'Das dritte Buch der Makkabäer', 'Die Psalmen Salomos', 'Prayer of Manasseh', 'Makkabäer I', 'Makkabäer II', 'Makkabäer IV'];
+  const apocrypha = ['Das Buch Baruch', 'Der Brief Jeremias', 'Das dritte Buch der Makkabäer', 'Die Psalmen Salomos', 'Prayer of Manasseh', 'Makkabäer I', 'Makkabäer II', 'Makkabäer IV', 'Weisheit Salomos (Septuaginta)', 'Esdras I (Septuaginta)'];
+  // Eigene Titel wegen abweichender Verszählung: Kautzschs Ausgabe verweist auf den griechischen Text, dort steht die Zuordnung
+  const greekTitle = { 'The Wisdom of Solomon': 'Weisheit Salomos (Septuaginta)', 'Das dritte Buch Esra': 'Esdras I (Septuaginta)' };
   const ALIAS = { 'Makkabäer III': 'Das dritte Buch der Makkabäer' }; // Sammeltitel aus library-works.js
   // Midraschwerke ohne Traktate: Dateien midrasch-wuensche/<Werk>_<n>.js zu je 25 Kapiteln
   const midrash = { 'Bereshit Rabbah': 'Wünsche (1881)', 'Shemot Rabbah': 'Wünsche (1882)' };
@@ -175,6 +177,18 @@
       });
       txt.replaceChildren(frag); txt.classList.add('gil');
     }
+    // Auf der Seite von Kautzschs Ausgabe: Knopf zum selben Kapitel des griechischen Textes
+    function pointer(root) {
+      root.querySelectorAll('.gil-notice').forEach(n => n.remove());
+      const view = getView(), target = greekTitle[view?.group?.title], p = target && view.sections?.[view.idx]?.path;
+      if (!target || !host.open || p?.length !== 1 || !Number.isInteger(p[0]) || !host.has?.(target)) return;
+      note(root, () => host.open(target, p[0] + 1));
+    }
+    function note(root, run) {
+      const box = document.createElement('p'), add = document.createElement('button'); box.className = 'gil-notice muted'; add.type = 'button'; add.className = 'gil-add';
+      add.textContent = tr('Griechischen Text mit Kautzsch Wort für Wort zeigen'); add.onclick = run; box.append(add);
+      const top = root.querySelector('.row.head'); if (top) top.after(box); else root.prepend(box);
+    }
     async function refresh() {
       const token = ++generation; if (!active()) return;
       const view = getView(), t = title(), page = pageOf(view), use = available().filter(v => picksNow().includes(v)), root = $('#rOut');
@@ -185,9 +199,7 @@
       if (apo() && !root.querySelector('.cell[data-gt]')) {
         $('#ilBtn').classList.remove('on');
         const version = view.group.versions?.find(v => v.language === 'Greek' && /Rahlfs\)/.test(v.versionTitle || '')); if (!version) return;
-        const note = document.createElement('p'), add = document.createElement('button'); note.className = 'gil-notice muted'; add.type = 'button'; add.className = 'gil-add';
-        add.textContent = tr('Griechischen Text mit Kautzsch Wort für Wort zeigen'); add.onclick = async () => { view.selected.add(version.rel); host.remember?.(); await host.reload(view); };
-        note.append(add); const top = root.querySelector('.row.head'); if (top) top.after(note); else root.prepend(note); return;
+        note(root, async () => { view.selected.add(version.rel); host.remember?.(); await host.reload(view); }); return;
       }
       const loaded = await load(t, page), data = loaded?.page;
       if (token !== generation || getView() !== view || pageOf(view) !== page || !data) return;
@@ -241,8 +253,8 @@
       txt.querySelectorAll('.gil-piece').forEach(p => { const ws = p.dataset.words.split(','); if (p === piece || ws.some(w => w && hit.has(w))) { p.classList.add('gil-hit'); if (!piece) ws.forEach(w => hit.add(w)); } });
       txt.querySelectorAll('.gil-word').forEach(w => { if (hit.has(w.dataset.gil.split('/')[1])) w.classList.add('gil-hit'); });
     });
-    return { active, refresh, menu, choose, invalidate: () => { generation++; } };
+    return { active, refresh, pointer: () => pointer($('#rOut')), menu, choose, invalidate: () => { generation++; } };
   }
-  const api = { tractates, mekhilta, midrash, apocrypha, file, expand, indexPage, visible, statusLabel, rowsOf, blocks, split, create };
+  const api = { greekTitle, tractates, mekhilta, midrash, apocrypha, file, expand, indexPage, visible, statusLabel, rowsOf, blocks, split, create };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else g.BavliInterlinear = api;
 })(typeof window !== 'undefined' ? window : globalThis);

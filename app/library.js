@@ -1072,6 +1072,7 @@
   });
   const bavliInterlinearUI = window.BavliInterlinear.create({
     $,esc,getView:()=>view,chapterOf:s=>apChap(s),portraitOf,load:(...args)=>wordCardsUI.lazyScript(...args),remember:()=>rememberKinds(),
+    has:title=>entries.some(e=>e.title===title),open:(title,chapter)=>jumpTo(title+' '+chapter),
     reload:async expected=>{if(view===expected)await loadView();},
   });
   const interlinearUI = window.LibraryInterlinear.create({

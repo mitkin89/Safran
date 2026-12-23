@@ -7,16 +7,17 @@ const makk = require('../tools/apokryphen/wort/makkabaeer.js'); // 1., 2. und 4.
 global.window = global.window || {};
 const letters = s => String(s).replace(/<sup[^>]*>[^<]*<\/sup>\s*<i class="footnote">(?:[^<]|<i>.*?<\/i>|<(?!\/?i\b)[^>]*>)*<\/i>/gs, '').replace(/<sup[^>]*>[^<]*<\/sup>/g, '').replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, '').replace(/[^\p{L}]/gu, '');
 for (const title of V.apocrypha) test(title, () => {
-  const name = V.file(title); (0, eval)(fs.readFileSync(path.join(root, 'kautzsch-il', name + '.js'), 'utf8'));
-  const raw = window.KAUTZSCH_IL[name], data = V.expand(raw, title, null, 'kautzsch'), rows = /^Makkabäer/.test(title) && makk(title), gr = rows ? rows.map(c => c.map(v => v[0])) : read(title, 'other/Septuaginta (Rahlfs).json'), de = rows ? rows.map(c => c.map(v => v[1])) : read(title, 'de/' + KA);
+  const name = V.file(title), german = Object.keys(V.greekTitle).find(k => V.greekTitle[k] === title); (0, eval)(fs.readFileSync(path.join(root, 'kautzsch-il', name + '.js'), 'utf8'));
+  const raw = window.KAUTZSCH_IL[name], data = V.expand(raw, title, null, 'kautzsch'), rows = /^Makkabäer/.test(title) && makk(title), gr = rows ? rows.map(c => c.map(v => v[0])) : read(title, 'other/Septuaginta (Rahlfs).json'), de = rows ? rows.map(c => c.map(v => v[1])) : read(german || title, 'de/' + KA);
   assert.strictEqual(Object.keys(data.pages).length, gr.length); assert.deepStrictEqual(raw.read, Object.keys(raw.pages), 'alle Kapitel gelesen');
   let words = 0, linked = 0;
   for (const [c, page] of Object.entries(data.pages)) {
     assert.strictEqual(raw.pages[c].length, gr[c - 1].length);
     raw.pages[c].forEach(([g, r], j) => {
       assert.strictEqual(letters(g), letters(gr[c - 1][j]), `${title} ${c}:${j + 1} griechisch`);
-      assert.strictEqual(letters(r ? r.split('|').map(x => x.replace(/^[^:]*:/, '')).join(' ') : ''), letters(de[c - 1][j]), `${title} ${c}:${j + 1} deutsch`);
+      if (!german) assert.strictEqual(letters(r ? r.split('|').map(x => x.replace(/^[^:]*:/, '')).join(' ') : ''), letters(de[c - 1][j]), `${title} ${c}:${j + 1} deutsch`);
     });
+    if (german) assert.strictEqual(letters(raw.pages[c].map(([, r]) => r ? r.split('|').map(x => x.replace(/^[^:]*:/, '')).join(' ') : '').join('')), de[c - 1].map(letters).join(''), `${title} ${c} deutsch`);
     const anchors = new Set(page.he.flat().map(([a]) => a));
     for (const g of page.kautzsch) { assert(g.he.every(a => anchors.has(a)), `${c} ${g.he}`); const n = g.de.split(' ').length; words += n; if (g.he.length) linked += n; }
     // jede Wortgruppe einmal; Zusätze stehen in ihrem Vers (Verse ohne griechisches Wort bleiben leer)
