@@ -27,3 +27,8 @@ test('The reader knows the edition as an interlinear source of the Prophets',()=
  assert.match(lib,/Jonathan: 'Targum Jonathan \(Mikraot Gedolot'/);assert.match(il,/'JPS1985', 'Jonathan'\]/);
  for(const e of entries)assert(e.versionTitle.startsWith('Targum Jonathan (Mikraot Gedolot'));
 });
+test('Additions of the Targum reach the interlinear row as marked additions',()=>{
+ const lib=fs.readFileSync(path.join(root,'library.js'),'utf8'),src=lib.match(/function tgSegs\([\s\S]*?\n  }/)[0];
+ const segs=vm.runInNewContext('('+src+')')({Jonathan:{Jonah:[['1 2 - 3,4']]}},'Jonathan','Jonah','1',1,'א ב ג ד');
+ assert.equal(JSON.stringify(segs),JSON.stringify([[[1],'א'],[[2],'ב'],[[],'ג',null,{kind:'addition'}],[[3,4],'ד']]));
+});

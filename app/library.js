@@ -1014,7 +1014,7 @@
   function tgSegs(T, name, book, chap, v, text) {
     const ch = T && T[name] && T[name][book] && T[name][book][+chap - 1], m = ch && ch[v - 1]; if (!m) return null;
     const ws = String(text || '').trim().split(/\s+/), ks = m.split(' '); if (ws.length !== ks.length) return null;
-    return ws.map((w, k) => [ks[k] === '-' ? [] : ks[k].split(',').map(Number), w]);
+    return ws.map((w, k) => ks[k] === '-' ? [[], w, null, { kind: 'addition' }] : [ks[k].split(',').map(Number), w]); // Zusätze des Targums: eigene Spalte ohne hebräisches Wort
   }
   const tgVer = (g, name) => (g && g.versions || []).find(x => String(x.versionTitle || '').startsWith(IL_TG[name])) || null;
   async function tgDoc(g, name) {
@@ -3448,7 +3448,7 @@
         const cell=[...row.querySelectorAll('.cell[data-mt]')].find(c=>c.dataset.rel===primary.entry.rel);
         if(!cell)return [];
         const groups=[...cell.querySelectorAll('.ilg, .w')].filter(n=>!n.parentElement.closest('.ilg')).map(n=>{
-          const original=(n.querySelector('.ilw')||n).textContent.trim();
+          const original=n.matches('.il-extra')?'—':(n.querySelector('.ilw')||n).textContent.trim();
           const lines=[...n.querySelectorAll('.ilt')].filter(l=>witnesses.includes(l.dataset.tr)).map(l=>{
             const copy=l.cloneNode(true);
             copy.querySelectorAll('summary').forEach(node=>node.remove());

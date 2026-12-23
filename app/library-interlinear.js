@@ -47,11 +47,22 @@ window.LibraryInterlinear = (() => {
       const units = new Map(); // Anfang -> Ende
       for (let i = 1; i <= n; i++) { const r = find(i); units.set(r, Math.max(units.get(r) || 0, i)); }
       const multi = trs.length > 1, mk = (cls, txt, ix) => { const e = document.createElement('span'); e.className = cls; if (txt != null) e.textContent = txt; if (ix) e.dataset.ix = ix.join(','); return e; };
+      // Zusätze der Targumim: eigene Spalte, über der statt eines hebräischen Wortes ein Strich steht (CSS); immer ausgeschrieben
+      const extraColumns = (parts, name) => {
+        const runs = []; parts.sort((x, y) => x[0] - y[0]).forEach(x => { const r = runs[runs.length - 1]; if (r && r[r.length - 1][0] === x[0] - 1) r.push(x); else runs.push([x]); });
+        return runs.map(run => {
+          const g = mk('ilg il-extra'); g.appendChild(mk('ilw')); g.dataset.multi = multi ? '1' : ''; g.title = I18N.t('Zusatz des Targums: ohne Entsprechung im Hebräischen');
+          trs.forEach(([nm]) => { const line = mk('ilt'); line.dataset.tr = nm; line.dataset.i = order.indexOf(nm) + 1; if (nm === name) { line.lang = 'arc'; line.dir = 'rtl'; line.append(mk('ils il-plus', run.map(x => x[1]).join(' '))); } g.appendChild(line); });
+          return { first: run[0][0], g };
+        });
+      };
       [...units].forEach(([st, en]) => {
+        const before = [], after = [];
         const lines = info.map(inf => {
           const { name, lead, marks, sig } = inf;
           const line = mk('ilt'); line.dataset.tr = name; line.dataset.i = order.indexOf(name) + 1; line.title = (IL_LABEL[name] || name) + (sig ? ' · ' + sig : ''); if (name === 'JPS1985') { line.lang = 'en'; line.dir = 'ltr'; } else if(name==='Peshitta'){line.lang='syr';line.dir='rtl';line.classList.add('il-ps');} else if(name==='Aleppo'){line.lang='he';line.dir='rtl';line.classList.add('il-ma');if(sig){if(!inf.shown){inf.shown=true;line.classList.add('il-ma-lost');}line.title=I18N.t(IL_LABEL.Aleppo)+' · '+I18N.t('Aleppo-Kodex hier verloren; MAM folgt anderen tiberischen Handschriften');}} else if(name==='Samaritan'){line.lang='he';line.dir='rtl';line.classList.add('il-smr');} else if (name === 'LXX') line.lang = 'grc'; else if (IL_TG[name]) { line.lang = 'arc'; line.dir = 'rtl'; } else if (sig) { line.lang = 'he'; line.dir = 'rtl'; line.classList.add('ilq'); }
           const parts = []; for (let L = st; L <= en; L++) (lead.get(L) || []).forEach(x => parts.push(x));
+          if (IL_TG[name]) { const extra = parts.filter(x => x[4]?.kind === 'addition'); if (extra.length) { const own = parts.filter(x => x[4]?.kind !== 'addition'), min = Math.min(...own.map(x => x[0])); parts.length = 0; parts.push(...own); extraColumns(extra, name).forEach(c => (c.first < min ? before : after).push(c.g)); } }
           if (sig && name !== 'Samaritan' && name !== 'Aleppo' && parts.length && !inf.shown) { inf.shown = true; line.append(mk('ilsig', sig)); } // Sigel der Rolle beim ersten erhaltenen Wort des Verses
           const sorted = parts.sort((x, y) => x[0] - y[0]), runEnd = new Map(); // lange Zusätze (ab 4 Wörtern) eingeklappt
           for (let j = 0; j < sorted.length; ) { if (sorted[j][4]?.kind !== 'addition') { j++; continue; } let e = j; while (e + 1 < sorted.length && sorted[e + 1][4]?.kind === 'addition' && sorted[e + 1][0] === sorted[e][0] + 1) e++; if (e - j >= 3) runEnd.set(j, e); j = e + 1; }
@@ -65,6 +76,8 @@ window.LibraryInterlinear = (() => {
         ws[st - 1].parentNode.insertBefore(g, ws[st - 1]);
         for (let nd = ws[st - 1], last = ws[en - 1]; nd; ) { const nx = nd.nextSibling; inner.appendChild(nd); if (nd === last) break; nd = nx; }
         lines.forEach(l => g.appendChild(l));
+        before.forEach(x => g.before(x));
+        if (after.length) { const nx = g.nextSibling, at = nx && nx.nodeType === 3 && /^\s*[־׀׃]/.test(nx.data) ? nx : g; at.after(...after); } // Maqaf, Paseq und Sof Pasuq bleiben am Wort
       });
     }
     // ---------- Wörter über alle geöffneten Versionen verbinden ----------

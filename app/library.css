@@ -1704,6 +1704,12 @@ body.il .cell[data-k="he"] .ilt[data-tr="JPS1985"] { color: var(--accent); }
 .illc[data-tr="JPS1985"], .ilpR:has(input[value="JPS1985"]) { --c: var(--accent); }
 /* Targum Jonathan (Propheten): Farbe wie Onkelos (Tora) – beide stehen nie im selben Buch */
 body.il .cell[data-k="he"] .ilt[data-tr="Jonathan"] { color: var(--il6); }
+/* Zusätze der Targumim: eigene Spalte ohne hebräisches Wort */
+body.il .cell[data-k="he"] .il-extra > .ilw { user-select: none; text-align: center; color: var(--muted, #888); }
+body.il .cell[data-k="he"] .il-extra > .ilw::before { content: "—"; opacity: .7; }
+body.il .cell[data-k="he"] .il-extra > .ilt { max-width: 15em; }
+body.il .cell[data-k="he"] .il-extra .il-plus { padding: 0 .25em; font-style: normal; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+body.il .cell[data-k="he"] .il-extra .il-plus::before { content: none; }
 .illc[data-tr="Jonathan"], .ilpR:has(input[value="Jonathan"]) { --c: var(--il6); }
 /* Interlinear: Auswahl der Werke (Häkchen mit Bild) */
 .ilpop { position: fixed; z-index: 60; width: min(360px, calc(100vw - 16px)); max-height: 70vh; overflow: auto; padding: 8px; background: var(--bg); color: var(--fg, inherit); border: 1px solid var(--line, #8886); border-radius: 10px; box-shadow: 0 8px 28px rgba(0,0,0,.18); font: 13px var(--ui-font, system-ui, sans-serif); }

@@ -1690,6 +1690,7 @@
     'Nach einer maschinellen Wort-für-Wort-Zuordnung der Targumim zum Westminster-Text (gleiche Wurzel, gleiche Bedeutung, feste Wiedergaben, Wortfolge); gezählt sind die aramäischen Lexeme ohne Vorsilben (ETCBC Targum Corpus, CC BY-NC 4.0). Klick auf ein Wort schlägt es im Wörterbuch nach.': 'Based on a machine word-by-word alignment of the Targumim with the Westminster text (shared root, shared meaning, fixed renderings, word order); counted are the Aramaic lexemes without prefixes (ETCBC Targum Corpus, CC BY-NC 4.0). Click a word to look it up in the dictionary.',
     'Targum Onkelos (Sperber), Wort für Wort maschinell zugeordnet': 'Targum Onkelos (Sperber), aligned word by word by machine',
     'Targum Pseudo-Jonathan; Zusätze bleiben ohne Zuordnung': 'Targum Pseudo-Jonathan; additions stay unaligned',
+    'Zusatz des Targums: ohne Entsprechung im Hebräischen': 'Addition of the Targum: no counterpart in the Hebrew',
     'Targum Neofiti 1; Zusätze bleiben ohne Zuordnung': 'Targum Neofiti 1; additions stay unaligned',
     'Targum Jonathan zu den Propheten (Mikraot Gedolot), Wort für Wort durchgesehen; Zusätze bleiben ohne Zuordnung': 'Targum Jonathan on the Prophets (Mikraot Gedolot), reviewed word by word; additions stay unaligned',
     'Septuaginta': 'Septuagint',
