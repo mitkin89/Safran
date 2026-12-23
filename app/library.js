@@ -1529,6 +1529,8 @@
         q = rg[1] + ' ' + rg[2] + ':' + Math.min(...set);
       } }
     const m = String(q).trim().match(/^(.*?)\s*(?:\b(?:daf|kapitel|chapter|kap)\s*)?(\d+[ab]?)(?:\s*[:,.\s]\s*(?:(?:vers|verse|v)\.?\s*)?(\d+))?(?::\d+)*$/i);
+    // Titel, der selbst auf eine Zahl endet („…, Cave 4 34:10“): die Zahl gehört zum Titel
+    if (m) { const lq = String(q).trim().toLowerCase(), e = groups.filter(g => /\d$/.test(g.title) && lq.startsWith(g.title.toLowerCase() + ' ')).sort((a, b) => b.title.length - a.title.length)[0], r = e && lq.slice(e.title.length + 1).match(/^(\d+[ab]?)(?::(\d+))?/); if (r) { m[1] = e.title; m[2] = r[1]; m[3] = r[2]; } }
     if (!m) {
       // nur ein Buchname ohne Zahl („genesis“ + Enter): Buch von vorn (erstes Kapitel) öffnen
       const b = normT(q);

@@ -16,7 +16,7 @@ const list = execFileSync('git', ['ls-files', '-z', '.'], { cwd: APP, maxBuffer:
 // Kleine Änderungen an Skripten der App, nur für den Browser: Bilder aus b/ zulassen; am Handy keine 9 MB Wortkartendaten auf Vorrat laden
 const PATCH = {
   'reader.js': [["      return im ? `<img", "      const ex = !im && /\\ssrc=\"(b\\/[0-9a-f]{16}-(\\d+)x(\\d+)\\.(?:jpg|png))\"/.exec(m); if (ex) return `<img src=\"${ex[1]}\" width=\"${ex[2]}\" height=\"${ex[3]}\" loading=\"lazy\" alt=\"\">`;\n      return im ? `<img"]],
-  'library.js': [["if (!IS_PANE2) setTimeout(() => { const idle", "if (!IS_PANE2 && !document.documentElement.classList.contains('handy')) setTimeout(() => { const idle"]],
+  'library.js': [["  // ---------- Neuer Tab: Wochenabschnitt", "  window.__springe = ref => jumpTo(ref, false); // Link zu einem Vers (handy.js)\n  // ---------- Neuer Tab: Wochenabschnitt"], ["      { label: I18N.t('Referenz kopieren: {}', ref)", "      ...(window.__teilen ? [{ label: window.__teilen.text(), fn: () => window.__teilen(ref) }] : []),\n      { label: I18N.t('Referenz kopieren: {}', ref)"], ["if (!IS_PANE2) setTimeout(() => { const idle", "if (!IS_PANE2 && !document.documentElement.classList.contains('handy')) setTimeout(() => { const idle"]],
 };
 const read = f => { const b = fs.readFileSync(path.join(APP, f)); if (!PATCH[f]) return b; let t = b.toString(); for (const [x, y] of PATCH[f]) { if (t.split(x).length !== 2) throw new Error(f + ' hat sich geändert: ' + x); t = t.replace(x, () => y); } return Buffer.from(t); }, nfc = s => s.normalize('NFC');
 fs.rmSync(OUT, { recursive: true, force: true }); fs.mkdirSync(path.join(OUT, 's'), { recursive: true });

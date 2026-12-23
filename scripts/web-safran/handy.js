@@ -13,6 +13,7 @@ const TXT = {
   pvNone: ['Keine Vorschau möglich.', 'No preview available.', 'אין תצוגה מקדימה.'], pvLoad: ['Vorschau lädt …', 'Loading preview …', 'טוען תצוגה מקדימה …'], inTab: ['In neuem Tab', 'In new tab', 'בלשונית חדשה'], bgTab: ['In neuem Tab geöffnet', 'Opened in new tab', 'נפתח בלשונית חדשה'], addTab: ['Neuer Tab', 'New tab', 'לשונית חדשה'],
   nums: ['Nummern', 'Numbers', 'מספרים'], heads: ['Überschriften', 'Headings', 'כותרות'], filter: ['Überschriften filtern …', 'Filter headings …', 'סינון כותרות …'], none: ['Nichts gefunden.', 'Nothing found.', 'לא נמצא דבר.'],
   allT: ['Alle Texte durchsuchen?', 'Search all texts?', 'לחפש בכל הטקסטים?'], allP: ['Beim ersten Mal lädt Safran dafür etwa {} MB. Danach liegen die Texte auf deinem Gerät.', 'The first time, Safran downloads about {} MB for this. After that the texts stay on your device.', 'בפעם הראשונה Safran מוריד לשם כך כ־{} MB. לאחר מכן הטקסטים נשמרים במכשיר.'], allTan: ['Nur im Tanach suchen', 'Search only the Tanakh', 'חיפוש בתנ״ך בלבד'], allGo: ['Trotzdem alles durchsuchen', 'Search everything anyway', 'לחפש בכול בכל זאת'],
+  share: ['Link zum Vers teilen', 'Share link to this verse', 'שיתוף קישור לפסוק'], copied: ['Link kopiert: {}', 'Link copied: {}', 'הקישור הועתק: {}'],
   closeTab: ['Diesen Text schließen', 'Close this text', 'סגירת הטקסט'], also: ['Auch auf {}:', 'Also in {}:', 'גם ב{}:'],
   close: ['Schließen', 'Close', 'סגירה'], prev: ['Voriges Kapitel', 'Previous chapter', 'הפרק הקודם'], next: ['Nächstes Kapitel', 'Next chapter', 'הפרק הבא'], sopt: ['Suchoptionen', 'Search options', 'אפשרויות חיפוש'], drag: ['Blatt größer oder kleiner', 'Make sheet larger or smaller', 'הגדלה או הקטנה'],
   en: ['Englisch', 'English', 'אנגלית'], he: ['Hebräisch', 'Hebrew', 'עברית'], de: ['Deutsch', 'German', 'גרמנית'],
@@ -33,7 +34,7 @@ function bars() {
     drawn = lang();
     top.innerHTML = `<button type="button" id="hVor" aria-label="${t('prev')}">${svg('left')}</button><button type="button" id="hStelle"><span></span></button><button type="button" id="hNach" aria-label="${t('next')}">${svg('right')}</button><button type="button" id="hPlus" aria-label="${t('addTab')}">＋</button><button type="button" id="hAa" aria-label="${t('view')}">Aa</button>`;
     nav.innerHTML = ['read', 'books', 'search', 'dict', 'more'].map(k => `<button type="button" data-h="${k}">${svg(k)}<span>${t(k)}</span></button>`).join('');
-    grip.innerHTML = `<button type="button" data-g="fav" aria-label="${t('fav')}" title="${t('fav')}">☆</button><b></b><button type="button" data-g="close" aria-label="${t('close')}">✕</button>`;
+    grip.innerHTML = `<button type="button" data-g="fav" aria-label="${t('fav')}" title="${t('fav')}">☆</button><button type="button" data-g="share" aria-label="${t('share')}" title="${t('share')}"><svg class="hI" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.500M8 7l4-3.500L16 7M6 11H5v9.500h14V11h-1"/></svg></button><b></b><i></i><button type="button" data-g="close" aria-label="${t('close')}">✕</button>`;
   }
   const reading = reads(), name = place();
   $('#hStelle span').textContent = reading ? name : t('open'); $('#hVor').disabled = !reading || $('#prevSec').disabled; $('#hNach').disabled = !reading || $('#nextSec').disabled; $('#hAa').hidden = !reading;
@@ -120,7 +121,7 @@ function reveal() { // gewählten Vers über das Blatt rollen: Ende des Verses a
   const d = b.top < oben || b.height > unten - oben ? b.top - oben : b.bottom > unten ? b.bottom - unten : 0; if (Math.abs(d) > 2) scrollBy({ top: d, behavior: 'smooth' });
 }
 document.addEventListener('click', e => { if (!on()) return; const r = e.target.closest?.('#rOut .row[data-l]'); if (r) { for (const x of document.querySelectorAll('#rOut .row.hVers')) x.classList.remove('hVers'); vers = r.dataset.l; if (e.target.closest('.lab')) { r.classList.add('hVers'); if (height < 30) setH(44); setTimeout(reveal, 350); setTimeout(reveal, 1200); } setTimeout(sync, 60); } }, true);
-grip.addEventListener('click', e => { const g = e.target.closest('[data-g]')?.dataset.g; if (g === 'close') closeDock(); else if (g === 'fav') $(`#rOut .row[data-l="${CSS.escape(vers)}"] .bm`)?.click(); sync(); });
+grip.addEventListener('click', e => { const g = e.target.closest('[data-g]')?.dataset.g; if (g === 'close') closeDock(); else if (g === 'share') { const o = $('#rSection').selectedOptions[0]?.textContent.trim() || ''; share(`${book()} ${o.replace(/^\D+/, '') || o}${vers ? ':' + vers : ''}`); } else if (g === 'fav') $(`#rOut .row[data-l="${CSS.escape(vers)}"] .bm`)?.click(); sync(); });
 { let y0 = 0, h0 = 0, drag = false; grip.addEventListener('pointerdown', e => { if (e.target.closest('button') || root.classList.contains('quer')) return; y0 = e.clientY; h0 = height; drag = true; grip.setPointerCapture(e.pointerId); }); grip.addEventListener('pointermove', e => { if (drag) root.style.setProperty('--hBlatt', Math.max(8, Math.min(88, h0 + (e.clientY - y0) / innerHeight * 100)) + 'dvh'); });
   const end = e => { if (!drag) return; drag = false; const d = e.clientY - y0, h = h0 + d / innerHeight * 100; if (Math.abs(d) < 8) setH(height < 30 ? 44 : 9); else if (h > 66) { setH(44); closeDock(); } else setH(h < 27 ? 9 : 44); reveal(); sync(); const stop = x => { x.preventDefault(); x.stopPropagation(); }; addEventListener('click', stop, { capture: true, once: true }); setTimeout(() => removeEventListener('click', stop, { capture: true }), 350); }; grip.addEventListener('pointerup', end); grip.addEventListener('pointercancel', end); }
 // Wort: angetipptes Wort über das Wortblatt holen; die Wortkarte füllt fast den Schirm
@@ -148,10 +149,12 @@ const tabEls = () => [...document.querySelectorAll('#tabbar .tab')], tabName = x
 function addTab() { from = null; toRead(); closeDock(); click('#tabNew'); scrollTo(0, 0); }
 function goTab(i) { const l = tabEls(); if (!l[i]) return; from = null; closeDock(); l[i].click(); later(); }
 let stripKey = ''; function tabs() {
-  const l = tabEls(), k = lang() + l.map(x => tabName(x) + (x.classList.contains('active') ? '*' : '')).join('|'); root.classList.toggle('hMehrTabs', l.length > 1); if (k === stripKey) return; stripKey = k;
+  const l = tabEls(), k = lang() + l.map(x => tabName(x) + (x.classList.contains('active') ? '*' : '')).join('|'); root.classList.toggle('hMehrTabs', l.length > 1); if (k === stripKey) return; stripKey = k; strip.zeigen(); setTimeout(strip.zeigen, 700);
   strip.innerHTML = l.map((x, i) => `<div class="hT" data-i="${i}" aria-current="${x.classList.contains('active')}"><button type="button">${esc(tabName(x))}</button><button type="button" data-x aria-label="${t('closeTab')}">✕</button></div>`).join('') + `<button type="button" data-neu aria-label="${t('addTab')}">＋</button>`;
   const c = strip.querySelector('[aria-current=true]'); if (c) strip.scrollLeft = c.offsetLeft - (strip.clientWidth - c.offsetWidth) / 2;
 }
+// Beim Herunterscrollen weicht die Leiste, beim Hochscrollen, am Anfang und beim Tabwechsel ist sie wieder da
+{ let y = 0, sum = 0; const show = v => root.classList.toggle('hTabsWeg', !v); addEventListener('scroll', () => { if (!on()) return; const n = Math.max(0, scrollY), d = n - y; y = n; if (n < 60) { sum = 0; return show(true); } if (n + innerHeight > root.scrollHeight - 4) return; sum = Math.sign(d) === Math.sign(sum) ? sum + d : d; if (sum > 24) show(false); else if (sum < -24) show(true); }, { passive: true }); strip.zeigen = () => { sum = 0; show(true); }; }
 strip.addEventListener('click', e => { if (e.target.closest('[data-neu]')) return addTab(); const d = e.target.closest('.hT'); if (!d) return; if (e.target.closest('[data-x]')) { const x = tabEls()[+d.dataset.i]; if (d.getAttribute('aria-current') === 'true') closeDock(); x?.querySelector('[data-x]')?.click(); later(); } else goTab(+d.dataset.i); });
 { let p = null; const wide = e => { for (let x = e; x && x !== document.body; x = x.parentElement) if (x.scrollWidth > x.clientWidth + 4 && /auto|scroll/.test(getComputedStyle(x).overflowX)) return true; return false; };
   document.addEventListener('touchstart', e => { const c = e.touches[0]; p = on() && e.touches.length === 1 && tab() === 'read' && !listOpen() && tabEls().length > 1 && e.target.closest?.('#reader') && !e.target.closest('input, select, aside, dialog') && c.clientX > 24 && c.clientX < innerWidth - 24 && !wide(e.target) ? { x: c.clientX, y: c.clientY, t: e.timeStamp } : null; }, { passive: true });
@@ -165,6 +168,23 @@ function askAll(e) { if (!on() || through || wholeOk() || $('#sText')?.hidden ||
   openSheet(t('allT'), `<p>${esc(t('allP').replace('{}', window.__safranMB || 200))}</p><div class="hForm hUnter"><button type="button" class="primary" data-a="tan">${t('allTan')}</button><button type="button" data-a="alle">${t('allGo')}</button></div>`, { tan: () => { $('#sCorpora [data-sc-corpus=Tanakh]')?.click(); run(); }, alle: () => { try { localStorage.setItem('hAlles', '1'); } catch { /* ohne Speicher */ } run(); } }); }
 addEventListener('click', e => { if (e.target.closest?.('#sGo') && $('#sProgress')?.hidden !== false) askAll(e); }, true);
 addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.id === 'sq') askAll(e); }, true);
+
+// ---------- Link zu einem Vers: …/safran/#Isaiah_7:14 (am Handy über das Blatt, am Rechner im Rechtsklick-Menü) ----------
+async function share(ref) {
+  const url = location.origin + location.pathname.replace(/[^/]*$/, '') + '#' + encodeURI(ref.trim().replace(/\s+/g, '_')).replace(/#/g, '%23'), name = nice(ref);
+  if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ title: `${name} – Safran`, text: name, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  try { await navigator.clipboard.writeText(url); say(t('copied').replace('{}', name)); } catch { prompt(t('share'), url); }
+}
+window.__teilen = Object.assign(share, { text: () => t('share') });
+async function fromLink() {
+  let ref = ''; try { ref = decodeURIComponent(location.hash.slice(1)).replace(/_/g, ' ').trim(); } catch { /* kein gültiger Link */ } if (!/ \d/.test(ref) || ref.length > 200) return;
+  history.replaceState(history.state, '', location.pathname + location.search);
+  const known = (await window.offline.library()).some(e => ref.startsWith(e.title + ' ')); if (!known) return say(t('notIn').replace('{}', nice(ref)));
+  toRead(); if (!$('.newtab input')) { click('#tabNew'); await new Promise(f => setTimeout(f, 150)); }
+  if (on()) list(false); if (!window.__springe || await window.__springe(ref) === false) go(ref); for (const ms of [150, 600, 1500]) setTimeout(() => { const x = $('#suggest'); if (x) x.hidden = true; }, ms);
+}
+addEventListener('hashchange', () => fromLink().catch(() => {}));
+if (location.hash.length > 1) { const u = Date.now(), i = setInterval(() => { if ($('#tree .lib-item') && $('#tabbar .tab')) { clearInterval(i); setTimeout(() => fromLink().catch(() => {}), 400); } else if (Date.now() - u > 120000) clearInterval(i); }, 80); }
 
 // ---------- Karte: kennt nur Maus und Mausrad; Finger werden übersetzt (gilt auch für Tablets) ----------
 { const cv = $('#mapCv'); if (cv) {
