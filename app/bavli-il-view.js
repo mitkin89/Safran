@@ -6,7 +6,8 @@
   const versions = ['goldschmidt', 'pinner', 'wuensche', 'kautzsch'];
   // Traktate mit Goldschmidts Übersetzung und Wortzuordnung (Dateien bavli-goldschmidt/<Traktat>.js)
   const tractates = { Berakhot: 'Berachot', Shabbat: 'Schabbat', Eruvin: 'Eruwin', Pesachim: 'Pesachim', Yoma: 'Joma', Sukkah: 'Sukka', Beitzah: 'Beza', 'Rosh Hashanah': 'Rosch ha-Schana', Taanit: 'Taanit', Megillah: 'Megilla', 'Moed Katan': 'Moed Katan', Chagigah: 'Chagiga',
-    Yevamot: 'Jebamot', Ketubot: 'Ketubbot', Nedarim: 'Nedarim', Nazir: 'Nasir', Sotah: 'Sota', Gittin: 'Gittin', Kiddushin: 'Qidduschin' };
+    Yevamot: 'Jebamot', Ketubot: 'Ketubbot', Nedarim: 'Nedarim', Nazir: 'Nasir', Sotah: 'Sota', Gittin: 'Gittin', Kiddushin: 'Qidduschin',
+    'Bava Kamma': 'Baba Kamma', 'Bava Metzia': 'Baba Mezia', 'Bava Batra': 'Baba Batra', Sanhedrin: 'Sanhedrin', Makkot: 'Makkot', Shevuot: 'Schewuot', 'Avodah Zarah': 'Awoda Sara', Horayot: 'Horajot' };
   // Mechilta: ein Werk mit Traktaten (Dateien mekhilta-wuensche/<Traktat>.js), „Seite“ = Kapitel
   const MEKHILTA = 'Mekhilta DeRabbi Yishmael', mekhilta = ['Pischa', 'Vayehi Beshalach', 'Shirah', 'Vayassa', 'Amalek', 'Bachodesh', 'Nezikin', 'Kaspa', 'Shabbata'];
   // Apokryphen, deren griechischer Text (Rahlfs) mit Kautzschs Übersetzung verbunden ist (Dateien kautzsch-il/<Titel>.js), „Seite“ = Kapitel
