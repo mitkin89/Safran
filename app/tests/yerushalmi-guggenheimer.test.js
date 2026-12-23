@@ -19,7 +19,7 @@ test('Kapitel als eine Seite: Zeilen „Halacha:Abschnitt“, jede Wortgruppe ge
   const r = one.labels.indexOf('4:1'), w = one.he[r].findIndex(([, x]) => x.normalize('NFD').replace(/[^א-ת]/g, '') === 'הליסטין');
   assert.match(rows[r].filter(g => g.words.includes(w)).map(g => g.de).join(' '), /robbers/); assert(rows[r].every(g => g.status === 'reviewed'));
 });
-test('Berakhot ist ganz gelesen', () => { const raw = load('Berakhot'); assert.deepStrictEqual(raw.read.length, Object.keys(raw.pages).length); });
+test('ganz Seraim ist gelesen', () => { for (const t of V.yerushalmi) { const raw = load(t); assert.strictEqual(raw.read.length, Object.keys(raw.pages).length, t); } });
 test('Übersetzung in der Nachbarhalacha steht unter ihrem hebräischen Text: Kilajim 9:5', () => {
   const one = V.chapterPage(V.expand(load('Kilayim'), 'Jerusalem Talmud Kilayim', null, 'guggenheimer').pages, '9'), rows = V.rowsOf(one, ['guggenheimer'], '9');
   assert.match(rows[one.labels.indexOf('5:1')].map(g => g.de).join(' '), /washermen/); assert.doesNotMatch(rows[one.labels.indexOf('6:1')].map(g => g.de).join(' '), /washermen/);
