@@ -1,6 +1,6 @@
 # Schemot 8 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel führt die Froschplage zu Ende (V. 1–11) und erzählt von zwei weiteren: den *kinnim*, Läusen oder Mücken (V. 12–15), und dem *arow*, wilden Tieren oder Fliegen (V. 16–28). Vieles geschieht hier zum ersten Mal. Der Pharao bittet Mose um Fürsprache und nennt dabei den Ewigen (V. 4). Seine Zauberer versagen und sprechen vom „Finger Gottes“ (V. 14–15). Israel wird ausdrücklich verschont (V. 18). Und der König beginnt zu verhandeln (V. 21–24), bricht aber zweimal sein Wort. Wie die Plagen aufgebaut sind und wie sich Natur und Wunder in ihnen verhalten, steht zu 7,14 und 7,17. In vielen Ausgaben beginnt das Kapitel vier Verse früher. Hier gilt die hebräische Zählung.
 
@@ -12,14 +12,14 @@ Dass Mose die Warnung überbracht und der Pharao sie abgewiesen hat, wird nicht 
 Dem König hilft das nicht. Er braucht nicht noch mehr Frösche, sondern jemanden, der sie vertreibt (Cassuto). Luzzatto vermutet einen Kunstgriff: Sie nahmen Wasser mit Froschlaich und beschleunigten das Schlüpfen.
 
 **4 Der Pharao bittet Mose und Aaron, beim Ewigen für ihn einzutreten, und verspricht, das Volk zum Opfern ziehen zu lassen.**
-In 5,2 kannte er den Ewigen nicht, in 5,4 schickte er die beiden an die Arbeit zurück. Nun lässt er sie holen und nennt den Namen selbst (Cassuto, Propp). Ein Wunder rückgängig zu machen, beweist die größte Macht (Propp), und das können seine Zauberer nicht. Er denkt auch an sein Volk, aber zuerst an sich: „von mir und von meinem Volk“ (Daʿat Mikra).
+In 5,2 kannte er den Ewigen nicht, in 5,4 schickte er die beiden an die Arbeit zurück. Nun lässt er sie holen und nennt den Namen selbst (Cassuto, Propp, Sarna). Ein Wunder rückgängig zu machen, beweist die größte Macht (Propp), und das können seine Zauberer nicht. Auch für Sarna beginnt hier die Demütigung des Königs: Seine Leute können Frösche nur hinzufügen, aber keine wegschaffen. Er denkt auch an sein Volk, aber zuerst an sich: „von mir und von meinem Volk“ (Daʿat Mikra).
 - *Warum gibt er erst jetzt nach?* Beim Blut konnte man nach Wasser graben, und er selbst spürte wenig davon. Die Frösche aber kamen in sein Haus und an seinen Körper (Luzzatto, Hoffmann, ähnlich Alter und Daʿat Mikra). Ibn Esra (bei Luzzatto) meint, er habe eingesehen, dass die Zauberer das Übel nur vermehren. Luzzatto widerspricht: Er hatte sie gar nicht gerufen, um es zu beseitigen, sondern um Mose nachzuahmen.
 - *Was verspricht er?* Nur einen Urlaub für das Opfer, nicht die Freilassung (Propp). Wie und wen er ziehen lässt, sagt er nicht. Daʿat Mikra sieht darin ein Zeichen, dass er es nicht ernst meint.
 
 **5 Mose überlässt es dem Pharao, den Zeitpunkt zu bestimmen, an dem die Frösche verschwinden.**
 „Für wann“ heißt nicht: Wann soll ich beten? Mose will sofort beten; der König soll sagen, bis zu welchem Tag das Gebet erfüllt sein soll (Raschi bei Luzzatto, Alter und Propp). Ramban (bei Daʿat Mikra) sieht keinen Unterschied zum einfachen „wann“.
 - *Was bedeutet hitpaʾer alai?* Der Ausdruck ist ungewöhnlich; wörtlich heißt er etwa „rühme dich über mich“.
-  - Du darfst bestimmen: Mose gönnt dem König den kleinen Vorrang, die Stunde zu wählen. So Cassuto und Alter, ähnlich Luzzatto und Hoffmann: Tritt auf, als wärst du mein Herr. Propp hört gespielte Demut.
+  - Du darfst bestimmen: Mose gönnt dem König den kleinen Vorrang, die Stunde zu wählen. So Cassuto und Alter, ähnlich Luzzatto und Hoffmann: Tritt auf, als wärst du mein Herr. Auch Sarna versteht: Ich überlasse dir die Wahl. Sonst bedeutet das Verb mit *al* aber „sich brüsten gegen“ (Ri 7,2; Jes 10,15). Propp hört gespielte Demut.
   - Eine Höflichkeit gegenüber dem König: So Daʿat Mikra und Ibn Esra (bei Hoffmann).
   - Eine Herausforderung: Verlange etwas so Schweres, dass ich daran scheitern müsste. So Raschi (bei Hoffmann).
 - *Warum lässt Mose ihn wählen?* Trifft das Ende genau zur gewählten Stunde ein, kann es kein Zufall sein (Hoffmann). Auch dass die Sterne oder der Lauf der Natur es herbeigeführt hätten, kann dann niemand behaupten (Daʿat Mikra).
@@ -52,7 +52,7 @@ Das Wort für „Erleichterung“ bedeutet eigentlich „weiter Raum“, das Geg
 Wer eben erst sein Wort gebrochen hat, verdient keine Warnung (Cassuto). Dass „aller Staub“ zu Ungeziefer wurde, ist Übertreibung: Es war so viel, dass es danach aussah (Luzzatto, Cassuto). Staub steht in der Bibel oft für das Unzählbare (Propp). Leibtag beobachtet, dass Befehl und Ausführung bei den Plagen oft wechseln: Hier soll Aaron den Stab ausstrecken, und er streckt die Hand mit dem Stab aus. Er vermutet eine Absicht dahinter. Weder Hand noch Stab sollen als Quelle der Kraft gelten, denn Gott handelt. Cassuto und Daʿat Mikra sehen darin nur die Freude am wechselnden Ausdruck.
 - *Welche Tiere sind gemeint?*
   - Läuse: So die Targume und die rabbinische Überlieferung (bei Hoffmann), auch Alter mit Blick auf das spätere Hebräisch.
-  - Mücken oder andere fliegende Stecher: So die Septuaginta und Philo, der in Ägypten lebte (bei Luzzatto und Hoffmann). Cassuto neigt dazu, weil die Tiere vom Boden auf Menschen und Vieh gelangen; ähnlich Kitchen. Philo schreibt, sie drängen sogar in Nase und Ohren.
+  - Mücken oder andere fliegende Stecher: So die Septuaginta und Philo, der in Ägypten lebte (bei Luzzatto und Hoffmann). Cassuto neigt dazu, weil die Tiere vom Boden auf Menschen und Vieh gelangen; ähnlich Kitchen. Sarna führt die Deutung ebenfalls an. Mücken seien in Ägypten schon im Oktober und November lästig und übertrügen gefährliche Krankheiten; nach den ersten beiden Plagen hätten sie sich ungeheuer vermehrt. Philo schreibt, sie drängen sogar in Nase und Ohren.
   - Sandflöhe, die aus dem Boden kommen: So B. Jacob (bei Propp).
   - Vermittlung: Nach Luzzatto meinte das Wort zuerst ein ägyptisches Insekt. In Kanaan gab es dieses nicht, und so ging der Name auf die Laus über.
 - *Wurde der Staub wirklich zu Tieren?* So klingt der Text. Daʿat Mikra bietet daneben an, dass der Schlag Eier und Tiere im Boden weckte, die sich dann rasend vermehrten. Hoffmann denkt an etwas, das in Ägypten nicht üblich war, sonst hätten die Zauberer nicht so gestaunt.
@@ -66,8 +66,9 @@ Der Satz überrascht: Erst heißt es wie bisher, dass sie ebenso taten, dann, da
 - *Warum gelingt es ihnen gerade jetzt nicht?* Luzzatto erkennt Gottes Plan. Zuerst wählte Gott Zeichen, die sich nachahmen ließen. Das bestärkte den Pharao in seinem Nein. Dann beendete er das Spiel, damit Israel nicht an Moses Zeichen irre wird. Ein talmudischer Lehrer (bei Luzzatto) sagt, Dämonen könnten nichts erschaffen, was kleiner ist als ein Gerstenkorn.
 
 **15 Die Zauberer sagen: „Das ist der Finger Gottes.“ Der Pharao hört trotzdem nicht.**
-Sie bezeugen selbst, dass hier kein Zauber am Werk ist (Hoffmann). Damit scheiden sie als Gegner aus. Erwähnt werden sie nur noch einmal, als sie wegen ihrer Geschwüre nicht vor Mose stehen können (9,11; Daʿat Mikra).
+Sie bezeugen selbst, dass hier kein Zauber am Werk ist (Hoffmann). Damit scheiden sie als Gegner aus. Ihr Können ist erschöpft (Sarna). Erwähnt werden sie nur noch einmal, als sie wegen ihrer Geschwüre nicht vor Mose stehen können (9,11; Daʿat Mikra).
 - *Wie weit geht ihr Eingeständnis?*
+  - Ein Eingriff, über den Menschen keine Macht haben: So Sarna. Welche Gottheit handelt, bleibt noch offen. Das klärt erst die nächste Plage.
   - Nur halb: So Cassuto. Sie sagen „Gott“ und nicht „der Ewige“, und sie sagen „Finger“ und nicht „Hand“. Eine höhere Macht habe also nachgeholfen, mehr nicht. Auch Alter hört im Finger weniger als in der Hand, von der sonst die Rede ist.
   - Ein Schlag von oben, aber nicht vom Gott Moses: So Ibn Esra (bei Luzzatto).
   - Ganz: So Luzzatto. Mit der Hand schlägt man, mit dem Finger gibt man ein Zeichen (Jes 58,9). „Finger Gottes“ bedeutet: Gott hat es befohlen. Darum versuchen sie es auch nicht mehr.
@@ -82,9 +83,9 @@ Die zweite Dreiergruppe beginnt wie die erste, am Morgen und am Nil (Cassuto, Da
 **17 Schickst du mein Volk nicht weg, so schicke ich den *arow* in deine Häuser und auf den Boden.**
 Die beiden Verben lauten im Hebräischen fast gleich, und die Strafe entspricht der Weigerung (Alter, ähnlich Cassuto und Daʿat Mikra).
 - *Was ist der arow?* Das Wort steht nur bei dieser Plage. Die meisten leiten es von „mischen“ ab.
-  - Wilde Tiere aller Art: So der Midrasch (bei Hoffmann und Propp), Josephus und viele Ausleger (bei Luzzatto). Dafür spricht, dass der *arow* nach Ps 78,45 die Ägypter „fraß“. Auch droht Gott anderswo mit wilden Tieren (Lev 26,22; Propp).
+  - Wilde Tiere aller Art: So der Midrasch (bei Hoffmann und Propp), Josephus und viele Ausleger (bei Luzzatto). Im Midrasch ist es die Ansicht Rabbi Jehudas; Rabbi Nechemja denkt an Insekten (bei Sarna). Dafür spricht, dass der *arow* nach Ps 78,45 die Ägypter „fraß“. Auch droht Gott anderswo mit wilden Tieren (Lev 26,22; Propp).
   - Wölfe, die nachts jagen: So Raschbam (bei Luzzatto), der an *erew*, „Abend“, denkt. Cassuto überzeugt das nicht.
-  - Stechende Fliegen: So die Septuaginta und Philo mit der „Hundsfliege“ (bei Luzzatto und Hoffmann). Philo beschreibt sie als dreist wie ein Hund und aufdringlich wie eine Fliege; sie lässt erst ab, wenn sie satt ist. Hoffmann schließt sich an, weil der Text nach einer einzigen Art klingt. Auch Kitchen denkt mit Hort an eine stechende Fliege.
+  - Stechende Fliegen: So die Septuaginta und Philo mit der „Hundsfliege“ (bei Luzzatto und Hoffmann). Philo beschreibt sie als dreist wie ein Hund und aufdringlich wie eine Fliege; sie lässt erst ab, wenn sie satt ist. Hoffmann schließt sich an, weil der Text nach einer einzigen Art klingt. Auch Kitchen denkt mit Hort an eine stechende Fliege. Sarna bestimmt die Hundsfliege als den Wadenstecher (*Stomoxys calcitrans*), eine blutsaugende Fliege, die auch Milzbrand überträgt. Sicher sei die Deutung nicht.
   - Ein Gemisch von Fliegen oder Kleingetier: So Aquila (bei Luzzatto), ihm folgend Luzzatto, ähnlich Cassuto und Alter.
 - *Was spricht für Insekten?*
   - Gegen Raubtiere kann man die Türen schließen (Luzzatto), Insekten kommen überall hinein (Cassuto).
@@ -94,17 +95,20 @@ Die beiden Verben lauten im Hebräischen fast gleich, und die Strafe entspricht 
   - Die Plage bildet dann ein Paar mit den *kinnim* (Cassuto, Alter, Daʿat Mikra). Daʿat Mikra stellt beide Deutungen vor und merkt an, dass die zweite zu dieser Einteilung passt.
 
 **18 An diesem Tag nimmt Gott das Land Goschen aus, „damit du erkennst, dass ich der Ewige bin inmitten des Landes“.**
-Eine Plage, die an einer Grenze haltmacht, kann kein Zufall sein. Gerade Fliegen waren in Ägypten alltäglich; erst die Ausnahme Goschens beweist, wer sie schickt (Hoffmann). „Inmitten des Landes“ heißt: Gott kümmert sich um das, was auf der Erde geschieht, und lenkt es (Luzzatto, ähnlich Cassuto und Daʿat Mikra). Hoffmann hört auch, dass er selbst in Ägypten ist, um zu strafen. Dass Israel in Goschen „steht“ und nicht „wohnt“, könnte andeuten, dass es dort nur auf den Aufbruch wartet (Daʿat Mikra).
+Eine Plage, die an einer Grenze haltmacht, kann kein Zufall sein. Gerade Fliegen waren in Ägypten alltäglich; erst die Ausnahme Goschens beweist, wer sie schickt (Hoffmann). Sarna nimmt den angesagten Zeitpunkt (V. 19) hinzu. Beides zeige, dass nicht irgendein Gott handelt, wie die Zauberer es noch offenließen, sondern der Gott Israels. „Inmitten des Landes“ heißt: Gott kümmert sich um das, was auf der Erde geschieht, und lenkt es (Luzzatto, ähnlich Cassuto und Daʿat Mikra). Hoffmann hört auch, dass er selbst in Ägypten ist, um zu strafen. Dass Israel in Goschen „steht“ und nicht „wohnt“, könnte andeuten, dass es dort nur auf den Aufbruch wartet (Daʿat Mikra).
 - *Traf es Israel bei den ersten drei Plagen?*
   - Ja: So Ibn Esra (bei Luzzatto und Hoffmann). Verschont wurde Israel nur dort, wo es dasteht.
   - Nein: So die Rabbinen. Jakob ben Ascher (bei Luzzatto) hält Ibn Esra entgegen, dass Gott treffen und retten kann, wen er will. Nach Hoffmann verstand es sich bei Plagen, die Mose und Aaron selbst auslösten, von selbst: Sie wollten nicht die eigenen Leute schlagen. Der *arow* und die Viehseuche kommen ohne ihr Zutun, also muss es gesagt werden. Daʿat Mikra erinnert daran, dass der Bericht nicht bei jeder Plage alles wiederholt.
-  - Kaum, wegen der Lage: Goschen lag nach Luzzatto am Rand Ägyptens und trank kein Nilwasser. Israeliten, die anderswo lebten, können Blut und Frösche aber miterlebt haben. Kitchen erklärt mit Hort auch die Ausnahme bei den Fliegen geographisch. Goschen lag im Wadi Tumilat, abseits der Bedingungen, unter denen sie sich im Niltal vermehrten.
+  - Der Text schweigt: Sarna stellt fest, dass Israels Verschonung nur bei fünf der zehn Plagen erwähnt wird, nämlich bei *arow*, Viehpest, Hagel, Finsternis und dem Tod der Erstgeborenen (8,18; 9,4.6; 9,26; 10,23; 11,7).
+  - Kaum, wegen der Lage: Goschen lag nach Luzzatto am Rand Ägyptens und trank kein Nilwasser. Israeliten, die anderswo lebten, können Blut und Frösche aber miterlebt haben. Kitchen erklärt mit Hort auch die Ausnahme bei den Fliegen geographisch. Goschen lag im Wadi Tumilat, abseits der Bedingungen, unter denen sie sich im Niltal vermehrten. Ähnlich Sarna, der auf das Mittelmeerklima Goschens verweist.
+- *Was verrät der Name Goschen?* Ägyptisch ist er nach Sarna nicht nachgewiesen, sehr wahrscheinlich ist er semitisch. Er hänge wohl mit *gusch*, „Erdklumpen“, zusammen (Ijob 7,5), wie der Ortsname Gusch Chalaw in Galiläa. Ein Land Goschen gab es auch südlich von Hebron (Jos 10,41; 11,16) und eine Stadt dieses Namens in Juda (Jos 15,51). Zusammen mit Sukkot, Migdol und Baal-Zefon in derselben Gegend (12,37; 14,2) spreche das dafür, dass dort früh Semiten lebten. Ägyptische Texte bezeugen Semiten und andere Asiaten im Nordosten des Landes um 2250 und um 1700 v. Genau beschreibt keine Quelle, wo Goschen lag; die Hinweise zusammen führen Sarna wie Kitchen ins Wadi Tumilat.
 
 **19 „Ich setze *pedut* zwischen mein Volk und dein Volk. Morgen geschieht dieses Zeichen.“**
 Aus der Grenze zwischen Gebieten wird eine zwischen Völkern: Israel gehört nicht dem Pharao (Daʿat Mikra).
 - *Was heißt pedut?* Überall sonst bedeutet es „Erlösung“ oder „Loskauf“.
   - Unterscheidung: So die Septuaginta (bei Propp), Cassuto und an erster Stelle Daʿat Mikra. Raschbam (bei Luzzatto und Propp) verbindet beides, denn wer rettet, trennt den Geretteten von der Gefahr.
   - Erlösung: So Alter. Das „zwischen“ sagt schon, dass getrennt wird; das Wort selbst behält seinen gewöhnlichen Sinn. Ebenso Propp: Dass Israel gerettet wird, macht den Unterschied aus. Ähnlich Hoffmann, der „Freiheit“ übersetzt und „um zu unterscheiden“ ergänzt.
+  - Ungeklärt: Nach Sarna verlangt der Zusammenhang zwar „Unterscheidung“. Wie das Wort zu dieser Bedeutung kommt, sei aber nicht zu erklären, denn an den übrigen Stellen heißt es „Erlösung“ (Ps 111,9; 130,7).
   - Schutz auch außerhalb Goschens: So Ramban und Mendelssohn (bei Luzzatto). Begegnet das Tier in Ägypten einem Israeliten, schadet es ihm nicht. Daʿat Mikra hält das für möglich, Luzzatto lehnt es ab. Der Vers fasse nur allgemein zusammen, was V. 18 im Einzelnen sagt.
 - *Warum erst morgen?* Ein angekündigter Zeitpunkt schließt den Zufall aus (Raschbam bei Propp). Zugleich hat der König noch eine Nacht, um nachzugeben (Kirsch bei Propp).
 
@@ -121,17 +125,17 @@ Es ist sein erstes Gegenangebot. Das letzte Wort nimmt fast alles zurück, was d
 **22 Mose lehnt ab: Was wir opfern, ist den Ägyptern ein Gräuel. Würden sie uns nicht steinigen?**
 - *Was ist „der Gräuel Ägyptens“?*
   - Die Opferung selbst: Israel schlachtet Tiere, die man in Ägypten nicht schlachten darf. So Hoffmann, Propp und an erster Stelle Daʿat Mikra, ähnlich Alter. Daʿat Mikra lässt offen, ob sie als heilig oder als unrein galten.
-  - Die Götter Ägyptens: Tiere, die man dort verehrte, nennt die Tora verächtlich „Gräuel“. So ein Ausleger bei Ibn Esra (bei Luzzatto): Vor dem König habe Mose „Götter“ gesagt und erst beim Schreiben das Schimpfwort gewählt. Hoffmann hält es für undenkbar, dass Mose dem Pharao ankündigte, seine Götter zu schlachten. Cassuto lässt beide Deutungen zu.
+  - Die Götter Ägyptens: Tiere, die man dort verehrte, nennt die Tora verächtlich „Gräuel“. So ein Ausleger bei Ibn Esra (bei Luzzatto): Vor dem König habe Mose „Götter“ gesagt und erst beim Schreiben das Schimpfwort gewählt. Hoffmann hält es für undenkbar, dass Mose dem Pharao ankündigte, seine Götter zu schlachten. Cassuto lässt beide Deutungen zu. Sarna hält die Doppeldeutigkeit für gewollt: Für ägyptische Ohren spricht Mose von etwas Unantastbarem (vgl. Gen 43,32; 46,34), für israelitische von den Tiergöttern als Gräuel.
   - „Heilig“: Luzzatto vermutet hinter dem Wort eine ägyptische Wurzel für Reinheit und Heiligkeit. Die Hebräer hätten sie ins Gegenteil gewendet.
 - *Trifft das Argument zu?*
   - Für spätere Zeit ja: Herodot (5. Jh. v.) berichtet, dass Ägypter keine Kühe opferten und mancherorts auch keine Schafe oder Ziegen. Diodor will gesehen haben, wie eine Menge jemanden umbrachte, der eine Katze getötet hatte. In persischer Zeit zerstörten ägyptische Priester den jüdischen Tempel auf der Nilinsel Elephantine; ob es dabei um die Opfer ging, lässt sich nur vermuten (alles bei Propp). Luzzatto führt Juvenal und Plutarch an: Nachbarstädte bekämpften einander, sogar mit Steinen, weil den einen heilig war, was die anderen aßen.
   - Für das 2. Jahrtausend ist es weniger sicher: Damals war Ägypten fremden Kulten gegenüber recht offen. Propp und Alter erwägen deshalb, dass sich hier Verhältnisse späterer Zeit spiegeln. Propp hält es auch für möglich, dass Mose den König nur hinhält, so wie bei der Bitte um drei Tage (3,18).
 
 **23 „Drei Tage weit wollen wir in die Wüste ziehen und opfern, wie der Ewige es uns sagen wird.“**
-Mose besteht auf der ersten Forderung (3,18; 5,3). Gott bestimmt, wie man ihm dient, und nicht der Pharao (Cassuto). Wie die Feier im Einzelnen aussieht, werden sie erst in der Wüste erfahren (Hoffmann; vgl. 10,26). Propp hört einen leisen Vorklang der Gesetzgebung am Sinai.
+Mose besteht auf der ersten Forderung (3,18; 5,3). Gott bestimmt, wie man ihm dient, und nicht der Pharao (Cassuto). Wie die Feier im Einzelnen aussieht, werden sie erst in der Wüste erfahren (Hoffmann; vgl. 10,26). Für Sarna gehört das zu Moses Begründung: Weil sie das verlangte Tier noch nicht kennen, könnte es gerade eines sein, dessen Opferung die Ägypter empört. Propp hört einen leisen Vorklang der Gesetzgebung am Sinai.
 
 **24 Der Pharao gibt nach: Sie dürfen in die Wüste, nur nicht zu weit. „Betet für mich!“**
-Das betonte „ich“ soll zeigen, dass die Entscheidung noch bei ihm liegt (Cassuto). Alter hört eher Verzweiflung heraus. Bei den Fröschen bat er zuerst und versprach danach; jetzt ist es umgekehrt, und er wirkt gefügiger (Daʿat Mikra).
+Das betonte „ich“ soll zeigen, dass die Entscheidung noch bei ihm liegt (Cassuto, Sarna). Alter hört eher Verzweiflung heraus. Bei den Fröschen bat er zuerst und versprach danach; jetzt ist es umgekehrt, und er wirkt gefügiger (Daʿat Mikra).
 - *Was heißt „nicht zu weit“?* Nach Daʿat Mikra lehnt er die drei Tage ab; Cassuto meint, er übergehe sie stillschweigend. Denkbar ist auch: drei Tage, aber nicht mehr (Daʿat Mikra als zweite Deutung, ähnlich Alter). Propp lässt es offen. Der König fürchtet, seine Arbeiter für immer zu verlieren (Alter). Hoffmann versteht es anders: Er erwartet, dass Mose erst beim Aufbruch für ihn betet, und bittet ihn, das bald zu tun.
 
 **25 Mose will sofort beten, warnt aber: „Nur soll der Pharao uns nicht noch einmal täuschen.“**
