@@ -78,7 +78,22 @@ grip.addEventListener('click', e => { const g = e.target.closest('[data-g]')?.da
   const end = e => { if (!drag) return; drag = false; const d = e.clientY - y0, h = h0 + d / innerHeight * 100; if (Math.abs(d) < 8) setH(height < 30 ? 44 : 9); else if (h > 66) { setH(44); closeDock(); } else setH(h < 27 ? 9 : 44); reveal(); sync(); }; grip.addEventListener('pointerup', end); grip.addEventListener('pointercancel', end); }
 // Wort: angetipptes Wort über das Wortblatt holen; die Wortkarte füllt fast den Schirm
 let pop = null; function word() { const w = $('#wpop'); if (w === pop) return; pop = w; if (!w || root.classList.contains('quer')) return; setTimeout(() => { const s = $('#rOut .w.sel, #rOut .sel'); if (!s || !w.isConnected) return; const d = s.getBoundingClientRect().bottom + 40 - w.getBoundingClientRect().top; if (d > 0) scrollBy({ top: d, behavior: 'smooth' }); }, 120); }
-let panel = ''; function panelChanged() { const d = dock(), id = d ? d.id : ''; if (id === panel) return; const was = panel; panel = id; if (id === 'formsPanel') setH(9); else if (was === 'formsPanel' || !id) setH(44); if (id) setTimeout(() => { reveal(); $(`#dockTabs [aria-selected=true]`)?.scrollIntoView({ inline: 'center', block: 'nearest' }); }, 200); }
+let panel = ''; function panelChanged() { const d = dock(), id = d ? d.id : ''; if (id === panel) return; const was = panel; panel = id; const gross = /^(formsPanel|mapPanel)$/; if (gross.test(id)) setH(9); else if (gross.test(was) || !id) setH(44); if (id) setTimeout(() => { reveal(); $(`#dockTabs [aria-selected=true]`)?.scrollIntoView({ inline: 'center', block: 'nearest' }); }, 200); }
+
+// ---------- Karte: kennt nur Maus und Mausrad; Finger werden übersetzt (gilt auch für Tablets) ----------
+{ const cv = $('#mapCv'); if (cv) {
+  let one = null, two = null, last = { t: 0, x: 0, y: 0 };
+  const fire = (type, x, y, at = cv, more = {}) => at.dispatchEvent(new (type === 'wheel' ? WheelEvent : MouseEvent)(type, { bubbles: true, cancelable: true, view: window, clientX: x, clientY: y, button: 0, ...more }));
+  const pair = l => { const [a, b] = l; return { x: (a.clientX + b.clientX) / 2, y: (a.clientY + b.clientY) / 2, d: Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY) || 1 }; }, drop = () => fire('mouseup', 0, 0, window); // Loslassen neben der Karte wählt keinen Ort
+  cv.addEventListener('touchstart', e => { e.preventDefault(); const l = e.targetTouches; if (l.length === 1) { one = { x: l[0].clientX, y: l[0].clientY, moved: false }; two = null; } else if (l.length === 2) { if (one && one.moved) drop(); one = null; two = pair(l); fire('mousedown', two.x, two.y); } }, { passive: false });
+  cv.addEventListener('touchmove', e => { e.preventDefault(); const l = e.targetTouches;
+    if (two && l.length >= 2) { const n = pair(l); fire('mousemove', n.x, n.y); fire('wheel', n.x, n.y, cv, { ctrlKey: true, deltaY: -Math.log(n.d / two.d) / 0.012 }); fire('mousedown', n.x, n.y); two = n; }
+    else if (one && l.length === 1) { const { clientX: x, clientY: y } = l[0]; if (!one.moved) { if (Math.hypot(x - one.x, y - one.y) < 8) return; one.moved = true; fire('mousedown', one.x, one.y); } fire('mousemove', x, y); } }, { passive: false });
+  const end = e => { e.preventDefault(); if (two) { drop(); two = null; const l = e.targetTouches; one = l.length === 1 ? { x: l[0].clientX, y: l[0].clientY, moved: true } : null; if (one) fire('mousedown', one.x, one.y); return; }
+    if (!one) return; const { x, y, moved } = one; one = null; if (moved) return drop(); if (e.type === 'touchcancel') return;
+    if (e.timeStamp - last.t < 320 && Math.hypot(x - last.x, y - last.y) < 30) { last.t = 0; fire('dblclick', x, y); return; } last = { t: e.timeStamp, x, y }; fire('mousedown', x, y); fire('mouseup', x, y); };
+  cv.addEventListener('touchend', end, { passive: false }); cv.addEventListener('touchcancel', end, { passive: false });
+} }
 
 // ---------- Kommentare, die es in der gewählten Sprache nicht gibt ----------
 let kinds = null, missKey = '';

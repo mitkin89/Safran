@@ -54,6 +54,13 @@
 .handy.quer body aside.docked.docked:not([hidden]) { left: 50% !important; width: 50% !important; top: calc(var(--hOben) + 86px) !important; } .handy.quer body:has(aside.docked:not([hidden])) main { padding-right: calc(50% + 10px) !important; padding-bottom: calc(var(--hUnten) + 24px) !important; }
 .handy #cmtFehlt { margin: 10px 0 14px; padding: 10px 12px; border-radius: 10px; background: color-mix(in srgb, var(--accent, #1f4e8c) 9%, transparent); font-size: 14px; }
 
+/* Karte: möglichst viel Fläche, Leisten einzeilig zum Wischen, Knöpfe fingergroß */
+.handy #mapPanel { padding: 6px 10px !important; gap: 6px !important; } .handy :is(#mapSplit, #mapResize) { display: none !important; }
+.handy #mapPanel .lhead > b { display: none; } .handy #mapPanel .lhead { gap: 6px; flex-wrap: nowrap !important; overflow: visible; position: static; } .handy #mapPanel .lhead > * { margin: 0 !important; } .handy #mapPanel .lhead > button { flex: none; min-width: 40px; } .handy #mapBack:disabled { display: none; } .handy #mapQBox { flex: 1; min-width: 0; } .handy #mapQ { width: 100%; box-sizing: border-box; } .handy #mapRoute { flex: 0 1 104px; width: 104px !important; min-width: 0 !important; }
+.handy #mapPanel .mapopts, .handy #mapPer { flex-wrap: nowrap !important; overflow-x: auto; scrollbar-width: none; } .handy #mapPanel .mapopts > *, .handy #mapPer > * { flex: none; }
+.handy #mapWrap { flex: 1 1 60% !important; min-height: 180px; } .handy #mapPanel #mapScroll { flex: 0 1 auto; max-height: 34% !important; } .handy #mapZoomB { gap: 6px; } .handy #mapZoomB button { width: 42px; height: 42px; min-height: 0; font-size: 20px; } .handy #mapLegend { right: 58px; }
+.handy.quer #mapPanel #mapScroll { max-height: 56px !important; } .handy.quer #mapPanel .lhead > :not(#mapQBox, #mapBack) { display: none; } .handy.quer #mapPanel .mapopts { display: none; } .handy.quer #mapZoomB { flex-direction: row; } .handy.quer #mapZoomB button:is(#mapRulB, #mapJerB, #mapLegB) { display: none; } .handy.quer #mapWrap { min-height: 110px; }
+
 /* ---------- Wort antippen ---------- */
 .handy #wpop { position: fixed !important; left: 0 !important; right: 0 !important; top: auto !important; bottom: var(--hUnten) !important; width: auto !important; max-width: none !important; max-height: 46dvh !important; overflow-y: auto; box-sizing: border-box; border-radius: 16px 16px 0 0; border-width: 1px 0 0; box-shadow: 0 -4px 18px #0003; padding: 14px 16px; z-index: 65; font-size: 16px; display: flex; flex-direction: column; }
 /* zuerst Bedeutung und Wortkarte, danach Satzbau und Bezüge */
