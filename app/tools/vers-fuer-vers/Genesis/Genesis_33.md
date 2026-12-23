@@ -23,7 +23,7 @@ Er will wissen, ob sie Jakobs Kinder oder seine Diener sind (Luzzatto). Jakob ne
 Nur bei Rahel wird der Sohn vor der Mutter genannt. Daʿat Mikra führt dazu eine Sitte vornehmer Frauen an, einen Sohn vor sich hergehen zu lassen. Der Midrasch sieht darin Josefs Versuch, seine Mutter vor Esaus Blicken zu schützen.
 
 **8 Esau fragt nach den Herden, die ihm begegnet sind.**
-Vielleicht stellt er sich unwissend, weil er meint, die Boten hätten ohne Jakobs Erlaubnis geredet (Luzzatto). Jakob sagt, er suche Esaus Gunst. Dass er ihn besänftigen will (32,21), behält er für sich (Daʿat Mikra).
+Vielleicht stellt er sich unwissend, weil er meint, die Boten hätten ohne Jakobs Erlaubnis geredet (Luzzatto nach seinem Schüler A. Ch. Mainster). Jakob sagt, er suche Esaus Gunst. Dass er ihn besänftigen will (32,21), behält er für sich (Daʿat Mikra).
 
 **9 Esau lehnt das Geschenk zunächst ab.**
 Ein höfliches Sträuben gehört zur Sitte (Sarna). Esau ist aber auch wirklich wohlhabend. Er sagt „mein Bruder“, Jakob bleibt bei „mein Herr“ (Alter).

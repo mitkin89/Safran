@@ -7,7 +7,7 @@ Das Kapitel unterbricht die Josefsgeschichte und erzählt von Juda und seiner Sc
 **1 Juda trennt sich von den Brüdern und zieht nach Adullam.**
 Er steigt vom Bergland in das westliche Hügelland hinab. Dasselbe Verb beschreibt vorher und nachher den Weg nach Ägypten (Alter, Daʿat Mikra). Adullam spielt später in Davids Leben eine Rolle (Sarna, Daʿat Mikra).
 - *Wann geschieht das?* Vom Verkauf Josefs bis zum Umzug nach Ägypten vergehen nur zweiundzwanzig Jahre, und nach 46,12 hat Perez dann schon Söhne. Luzzatto (mit Ibn Esra und Gersonides) und Daʿat Mikra setzen Judas Heirat deshalb vor den Verkauf, auch Alter rechnet damit. Sarna widerspricht: „Um jene Zeit“ knüpfe an den Verkauf an. Die Jahre reichten knapp, wenn die Zwillinge beim Umzug erst etwa ein Jahr alt waren. Zu 46,12 passt das nicht. Sarna führt dafür zwei Lösungen an: eine andere Überlieferung oder eine Liste, die später geborene Enkel mitzählt.
-- *Warum steht es dann hier?* Luzzatto: Was die ganze Familie betrifft, geht Judas eigener Geschichte vor.
+- *Warum steht es dann hier?* Luzzatto (nach seinem Schüler Ehud Lolli): Was die ganze Familie betrifft, geht Judas eigener Geschichte vor.
 
 **2 Juda heiratet die Tochter des Kanaaniters Schua.**
 Ihr Name bleibt ungenannt.

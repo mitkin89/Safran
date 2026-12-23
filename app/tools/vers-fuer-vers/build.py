@@ -1,14 +1,17 @@
-"""Baut den Kommentar „Vers für Vers (KI-Entwurf) on Genesis“ aus den Markdown-Kapiteln in tools/vers-fuer-vers/Genesis/.
+"""Baut die Kommentare „Vers für Vers (KI-Entwurf) on …“ aus den Markdown-Kapiteln in tools/vers-fuer-vers/<Buch>/.
 
 Aufruf (im Ordner app): python3 tools/vers-fuer-vers/build.py && node tools/ownlinks/build.js --only "Vers für Vers (KI-Entwurf) on Genesis"
+(ebenso für „… on Leviticus“).
 Korrekturen gehören in die Markdown-Dateien, nicht in die JSON-Datei."""
 import hashlib, html, json, os, re
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'Genesis')
-TITLE = 'Vers für Vers (KI-Entwurf) on Genesis'
-VERSION = 'KI-Zusammenfassung aus Luzzatto, Daʿat Mikra, Alter, Sarna und Cassuto (Entwurf, noch nicht redigiert)'
-VERSES = [31,25,24,26,32,22,24,22,29,32,32,20,18,24,21,16,27,33,38,18,34,24,20,67,34,35,46,22,35,43,54,33,20,31,29,43,36,30,23,23,57,38,34,34,28,34,31,22,33,26]
+HERE = os.path.dirname(os.path.abspath(__file__))
+SHAPE = json.load(open(os.path.join(ROOT, 'tools/ownlinks/tanakh_shape.json'), encoding='utf-8'))
+BOOKS = {
+    'Genesis': 'KI-Zusammenfassung aus Luzzatto, Daʿat Mikra, Alter, Sarna und Cassuto (Entwurf, noch nicht redigiert)',
+    'Leviticus': 'KI-Zusammenfassung aus Hoffmann, Milgrom, Luzzatto, Daʿat Mikra und Alter (Entwurf, noch nicht redigiert)',
+}
 
 
 def inline(t):
@@ -34,9 +37,9 @@ def numbers(s):
     return out
 
 
-def chapter(c):
-    lines = open(os.path.join(SRC, f'Genesis_{c:02}.md'), encoding='utf-8').read().split('\n')
-    verses, intro, cur = [''] * VERSES[c - 1], [], None
+def chapter(book, c):
+    lines = open(os.path.join(HERE, book, f'{book}_{c:02}.md'), encoding='utf-8').read().split('\n')
+    verses, intro, cur = [''] * SHAPE[book][c - 1], [], None
     blocks = []
     for l in lines:
         m = re.match(r'^\*\*(\d+)(b?)((?:\s?[–-]\s?\d+)?(?:, \d+(?:\s?[–-]\s?\d+)?)*) (.+)\*\*\s*$', l)
@@ -53,23 +56,26 @@ def chapter(c):
             if not verses[n - 1]: verses[n - 1] = f'<i>Zusammen mit Vers {first} erklärt.</i>'
     i = body(intro)
     if i: verses[0] = i + '<br><br>' + verses[0]
-    assert all(verses), (c, [n for n, v in enumerate(verses, 1) if not v])
+    assert all(verses), (book, c, [n for n, v in enumerate(verses, 1) if not v])
     return verses
 
 
-def main():
-    text = [chapter(c) for c in range(1, 51)]
-    book = {'title': TITLE, 'heTitle': '', 'language': 'English', 'versionTitle': VERSION, 'versionSource': 'eigener Text',
+def build(name, version):
+    title = f'Vers für Vers (KI-Entwurf) on {name}'
+    text = [chapter(name, c) for c in range(1, len(SHAPE[name]) + 1)]
+    book = {'title': title, 'heTitle': '', 'language': 'English', 'versionTitle': version, 'versionSource': 'eigener Text',
             'sectionNames': ['Chapter', 'Verse'], 'text': text}
-    rel = f'own/{TITLE}/de/{VERSION}.json'
+    rel = f'own/{title}/de/{version}.json'
     p = os.path.join(ROOT, 'bundled', rel); os.makedirs(os.path.dirname(p), exist_ok=True)
     buf = json.dumps(book, ensure_ascii=False).encode(); open(p, 'wb').write(buf)
     mp = os.path.join(ROOT, 'bundled', 'manifest.json'); man = json.load(open(mp, encoding='utf-8'))
-    item = {'rel': rel, 'title': TITLE, 'heTitle': '', 'language': 'English', 'versionTitle': VERSION,
+    item = {'rel': rel, 'title': title, 'heTitle': '', 'language': 'English', 'versionTitle': version,
             'categories': ['Eigene Texte', 'Kommentare'], 'kind': 'de', 'hash': hashlib.sha1(buf).hexdigest()}
-    man['items'] = [x for x in man['items'] if x['title'] != TITLE] + [item]
+    at = next((i for i, x in enumerate(man['items']) if x['title'] == title), len(man['items']))
+    man['items'][at:at + 1] = [item]
     open(mp, 'w', encoding='utf-8').write(json.dumps(man, ensure_ascii=False, indent=1) + '\n')
-    print(sum(map(len, text)), 'Verse,', len(buf), 'Bytes')
+    print(name, sum(map(len, text)), 'Verse,', len(buf), 'Bytes')
 
 
-if __name__ == '__main__': main()
+if __name__ == '__main__':
+    for b, v in BOOKS.items(): build(b, v)

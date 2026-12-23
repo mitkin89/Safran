@@ -1,0 +1,108 @@
+# Wajikra 8 – Zusammenfassung aus Kommentaren
+
+Grundlage: D. Z. Hoffmann; S. D. Luzzatto; Daʿat Mikra; R. Alter; J. Milgrom; M. Leibtag (Vorträge); K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+
+Auf die Opfergesetze folgt die erste Erzählung des Buches (Alter, Leibtag): Mose weiht Aaron und seine Söhne sieben Tage lang zu Priestern. Er führt damit aus, was Gott ihm in Ex 29 aufgetragen hat. Leibtag rechnet den Stoff deshalb eigentlich zum Buch Exodus. Milgrom erklärt den Abstand so: Mose musste erst die Opferordnung aus Kap. 1–7 kennen, bevor er die Weihe vollziehen konnte. Das Kapitel führt vom Waschen und Einkleiden über die Salbung zu drei Opfern (Sündopfer, Ganzopfer, Einsetzungsopfer) und endet mit den Vorschriften für die sieben Tage. Siebenmal kehrt der Satz wieder, dass alles nach Gottes Gebot geschah (Milgrom).
+- *Wann war das?* Nach der verbreiteten jüdischen Überlieferung begannen die sieben Tage am 23. Adar, und der achte Tag (9,1) war der 1. Nissan. Rabbi Akiba lässt sie erst am 1. Nissan beginnen. Hoffmann und Daʿat Mikra sehen diese Ansicht näher am Wortlaut von Ex 40,2. Leibtag hält den achten Tag für den 1. Nissan.
+- *Zum Hintergrund:* In Emar in Syrien wurde im 13. Jh. v. eine Hohepriesterin in neun Tagen eingesetzt und dabei mit Öl gesalbt. Kitchen sieht darin ein Argument gegen eine späte Entstehung der biblischen Weihe, die im Vergleich kurz und einfach sei.
+
+**1–2 Mose soll Aaron und seine Söhne holen, dazu Kleider, Salböl, Opfertiere und Brot.**
+Gebraucht werden ein Stier als Sündopfer, je ein Widder für Ganzopfer und Einsetzungsopfer und ein Korb mit ungesäuerten Broten. Alles gilt aus Ex 28–29 als bekannt (Hoffmann, Daʿat Mikra, Milgrom). Die Liste folgt hier dem Ablauf der Feier: erst die Kleider, dann die Opfer (Hoffmann, Milgrom).
+- *Was heißt „nimm“ bei Menschen?* Nach den Weisen: durch Worte gewinnen (Hoffmann, Milgrom).
+
+**3–4 Die Gemeinde versammelt sich am Eingang des Zeltes der Begegnung.**
+In Ex 29 fehlt diese Anweisung. Alle sollen die Weihe ihrer Priester miterleben und sie künftig in Ehren halten (Daʿat Mikra). Milgrom vergleicht die Einweihung von Salomos Tempel (1 Kön 8,1–2).
+- *Wer ist „die ganze Gemeinde“?* Der Midrasch denkt an ganz Israel, das auf wunderbare Weise in dem kleinen Raum Platz fand. Luzzatto widerspricht: Diese Deutung setze die Gemeinde (*eda*) mit dem versammelten Volk (*kahal*) gleich, und das sei falsch. Wen er stattdessen meint, sagt er nicht. Hoffmann verweist auf Ibn Esra, der an die Vertreter der Gemeinde denkt. Milgrom schließt bloße Stammesführer aus und neigt zum ganzen Volk. Nach Daʿat Mikra steht das ganze Volk außen vor dem Hof, das Gesicht zum Eingang gewandt.
+
+**5 Mose erklärt: Was jetzt geschieht, hat der Ewige geboten.**
+Mose handelt nicht nach eigenem Ermessen (Hoffmann, Daʿat Mikra). Das ist wichtig, weil er seinen eigenen Bruder einsetzt; Daʿat Mikra führt dazu Raschi an. Möglich ist auch, dass Mose hier den Abschnitt Ex 29 vortrug und der Text das nur andeutet (Daʿat Mikra, Milgrom).
+
+**6 Mose lässt Aaron und seine Söhne sich mit Wasser waschen.**
+- *Ganz oder nur Hände und Füße?* Ibn Esra denkt an Hände und Füße. Hoffmann, Daʿat Mikra und Milgrom verstehen mit den Weisen ein Tauchbad des ganzen Körpers. Hoffmann und Milgrom stützen sich auf den hebräischen Ausdruck, der anders lautet als bei der täglichen Waschung (Ex 30,20).
+- *Wo?* Milgrom nimmt den Vorhof an. Daʿat Mikra vermutet ein Becken außerhalb, damit die Männer den Hof schon rein betreten.
+
+**7 Mose zieht Aaron Leibrock, Gürtel, Obergewand und Efod an und bindet den Efod mit seinem Band fest.**
+Das Einkleiden durch Mose ist schon ein Teil der Amtsübergabe (Milgrom). Der Leibrock ist aus Leinen, das Obergewand ganz aus blauem Purpur, mit Granatäpfeln und Glöckchen am Saum. Die Beinkleider fehlen, weil Aaron sie schon selbst angezogen hatte (Hoffmann, Daʿat Mikra).
+- *Was ist der Efod?* Ein kostbares, schürzenartiges Stück aus Gold, Purpur und Leinen mit zwei Schulterteilen. Nach Daʿat Mikra bedeckt es vor allem die Rückseite von den Ellbogen bis zu den Fersen, nach Milgrom die Hüften.
+
+**8 Er legt ihm das Brustschild an und gibt die Urim und Tummim hinein.**
+Das Brustschild ist eine gefaltete Tasche mit zwölf Edelsteinen, auf denen die Namen der Stämme stehen. Durch die Urim und Tummim befragte man Gott (Daʿat Mikra, Milgrom).
+- *Was waren sie?* Die Tora beschreibt sie nicht. Daʿat Mikra nennt Raschis Ansicht, der ausgeschriebene Gottesname sei gemeint, und betont mit den Weisen: Antwort erhielt nur ein Priester, auf dem heiliger Geist ruhte. Luzzatto schließt aus dem Vers, dass sie nicht fest im Schild saßen. Vielleicht seien es 22 Täfelchen mit den Buchstaben des Alphabets gewesen, benannt nach dem ersten (Alef, „Ur“) und dem letzten (Taw, „Tam“). Der Priester habe sie einzeln gezogen, und Gott habe die Antwort gefügt. Milgrom führt eine ähnliche Deutung an, hält sie aber für unbewiesen. Gegen die Annahme zweier Lose für Ja und Nein wendet er ein, dass manche Antworten ausführlicher sind (2 Sam 5,23–24). Für ihn bleibt das Rätsel offen.
+
+**9 Auf den Kopf kommt der Turban, vorn daran das goldene Stirnblatt.**
+Der Turban wird um den Kopf gewickelt. Das Stirnblatt trägt die Aufschrift „heilig dem Ewigen“ und heißt darum auch „heiliges Diadem“ (Daʿat Mikra). Nach Ex 28,38 gleicht es Mängel an den Gaben der Israeliten aus (Milgrom). Das hebräische Wort *ziz* bedeutet sonst „Blüte“.
+
+**10 Mose salbt die Wohnung und alles, was darin ist.**
+Das Salböl besteht aus Olivenöl und duftenden Gewürzen (Ex 30,23–24). Es macht die Gegenstände heilig (Daʿat Mikra, Milgrom).
+- *Warum erst jetzt?* In Ex 40 steht die Salbung der Wohnung vor dem Einkleiden. Ibn Esra liest hier deshalb: „Mose hatte gesalbt“ (Hoffmann, Milgrom). Daʿat Mikra hält die Reihenfolge unseres Kapitels für den wirklichen Ablauf; Ex 40 zählt nur auf, was zu tun ist.
+- *Warum Öl?* Alter erwägt einen alltäglichen Ursprung: Wer sich nach dem Bad einölte, machte sich festlich bereit (2 Sam 12,20).
+
+**11 Den Altar besprengt er siebenmal und salbt ihn, ebenso die Geräte und das Wasserbecken.**
+Ein ausdrücklicher Befehl zum siebenmaligen Sprengen fehlt in Exodus. Daʿat Mikra schließt aus V. 13, dass Mose auch hier auf Gottes Wort hin handelte.
+- *Warum bekommt der Altar mehr als die anderen Geräte?* Er soll „hochheilig“ sein (Ex 40,10); Hoffmann führt dazu Ramban an, der die Besprengung der Priester vergleicht. Daʿat Mikra begründet es mit seiner Aufgabe: Er soll Israels Sünden sühnen. Milgrom erwägt außerdem einen Schutz, weil der Altar offen im Hof steht und leicht unrein wird.
+
+**12 Mose gießt Aaron Salböl auf den Kopf und weiht ihn so.**
+Begossen wird nur der Hohepriester (Hoffmann). Nach den Weisen strich Mose das Öl auch zwischen die Augenbrauen (Hoffmann, Daʿat Mikra). Milgrom hält keine zweite Handlung für nötig: „Salben“ sei hier das Gießen selbst. Die Salbung verleiht dem Priester keine besonderen Geistesgaben, anders als dem König. Sie befugt ihn, mit dem Heiligen umzugehen (Milgrom).
+
+**13 Dann kleidet Mose Aarons Söhne ein.**
+Sie tragen Leibrock, Gürtel und eine hohe Kopfbedeckung. Der Gürtel verbindet als einziges ihrer Kleider Wolle und Leinen. Diese Mischung ist sonst verboten, weil sie dem Heiligen vorbehalten ist (Milgrom).
+- *Wurden auch die Söhne gesalbt?* Ex 40,15 verlangt es, hier fehlt es. Hoffmann hält mit Ramban die Besprengung in V. 30 für ihre Salbung, ebenso Milgrom. Daʿat Mikra nimmt an, dass Mose auch sie salbte und der Text abkürzt.
+
+**14 Der Stier für das Sündopfer wird gebracht, und Aaron und seine Söhne stützen die Hände auf ihn.**
+Die Handauflegung ist Sache derer, für die das Opfer dargebracht wird. Hier sind es die künftigen Priester, die noch nicht selbst amtieren (Milgrom).
+- *Warum steht „er stützte“ in der Einzahl?* Aaron ist die Hauptperson (Daʿat Mikra als Möglichkeit). Hoffmann führt die Tosefta an: Beim Stier legten sie die Hände nacheinander auf, bei den Widdern (V. 18 und 22) alle zugleich.
+
+**15 Mose streicht Blut an die Hörner des Altars, entsündigt ihn und gießt den Rest an seinen Sockel.**
+Die Hörner sind die vier erhöhten Ecken. Das Blut reinigt, das Öl weiht (Milgrom, ähnlich Alter).
+- *Wer schlachtet?* Nach Daʿat Mikra Mose. Hoffmann stimmt zu, bemerkt aber: Der Text lässt den Namen weg, weil diese Arbeit kein Priesterdienst ist. Milgrom übersetzt „es wurde geschlachtet“.
+- *Wovon muss ein neuer Altar gereinigt werden?* Von allem Gewöhnlichen, sagt Daʿat Mikra. Milgrom denkt an leichte Unreinheiten der Priester, die eine Woche lang in seiner Nähe leben. Eine alte jüdische Deutung, für den Bau sei vielleicht etwas geraubt oder widerwillig gegeben worden, lehnt er ab: Dann hätte das Volk das Opfer bringen müssen.
+- *Warum erst nach der Salbung (V. 11)?* In Ex 29,36 steht das Reinigen vor dem Salben. Milgrom hält jene Folge für die sachlich richtige.
+- *„Um auf ihm Sühne zu erwirken“:* Daʿat Mikra und Milgrom beziehen das mit Raschi und Ibn Esra auf die Zukunft. Von nun an kann der Altar Israel zur Sühne dienen.
+
+**16–17 Die Fettstücke werden auf dem Altar verbrannt, der übrige Stier außerhalb des Lagers.**
+- *Warum isst niemand das Fleisch?* Sonst verbrennt man ein Sündopfer draußen nur, wenn sein Blut ins Zelt gebracht wurde. Das war hier nicht der Fall (Daʿat Mikra, Milgrom). Milgrom erklärt: Aaron und seine Söhne dürfen von einem Opfer, das für sie selbst sühnt, nichts genießen, und Mose ist kein Priester.
+
+**18–21 Der erste Widder wird als Ganzopfer dargebracht.**
+Der Ablauf folgt Kap. 1: Handauflegung, Schlachten, Blut an den Altar, Zerlegen, Waschen, Verbrennen.
+- *Wurde die Haut abgezogen?* Der Text schweigt. Ramban hält es für selbstverständlich. Hoffmann findet mit Wessely wahrscheinlicher, dass die Haut ausnahmsweise mitverbrannt wurde. Sonst wäre erwähnt, dass Mose sie erhielt, wie bei der Brust in V. 29.
+- *Warum steht Moses Name nur bei manchen Handlungen?* Genannt wird er beim eigentlichen Dienst am Altar. Schlachten, Zerlegen und Waschen darf auch ein Nichtpriester (Hoffmann, Milgrom).
+
+**22 Der zweite Widder ist das Opfer der Einsetzung.**
+Er ist das Hauptopfer des Tages (Daʿat Mikra). In seinem Rang steht er zwischen den hochheiligen Opfern und dem Friedensopfer. Milgrom sieht darin ein Abbild der Männer, die gerade vom gewöhnlichen in den heiligen Stand übergehen. Nach den Weisen legten sie die Hände voller Freude auf (Daʿat Mikra).
+- *Was heißt milluim?* Wörtlich „Füllungen“, nach der Wendung „jemandem die Hand füllen“. Hoffmann und Milgrom verstehen „in ein Amt einsetzen“. Hoffmann denkt als Möglichkeit an die Opferstücke, die den Priestern auf die Hände gelegt wurden (V. 27), oder mit den Weisen an ein Vollständigmachen der Vollmacht. Milgrom verweist auf dieselbe Wendung im Akkadischen. Daʿat Mikra erwägt: jemandes Kraft ergänzen, ihn bevollmächtigen.
+
+**23–24 Mose streicht Blut an das rechte Ohr, den rechten Daumen und die rechte große Zehe, zuerst bei Aaron, dann bei den Söhnen.**
+Das Blut stammt vom eben geschlachteten zweiten Widder; was übrig ist, kommt ringsum an den Altar. Am Ohr verstehen manche das Läppchen, die Weisen den harten Knorpel in der Mitte (Daʿat Mikra, Milgrom).
+- *Was bedeutet der Ritus?* Alter sieht im Ohr das Zeichen des Hörens und Gehorchens, in Hand und Fuß das des Handelns. Zugleich entsprechen die Körperenden den Hörnern und dem Sockel des Altars. Auch Milgrom vergleicht den Altar: Das Blut reinigt und schützt die äußersten, verletzlichen Stellen; diese stehen für den ganzen Menschen. Daʿat Mikra bemerkt, dass der Grund nicht genannt wird. Den gleichen Ritus gibt es nur noch bei dem, der von *zaraat* geheilt ist (14,14); gemeinsam ist beiden Fällen der Übergang in einen neuen Stand.
+
+**25–28 Fett, rechter Schenkel und drei Brote werden den Priestern auf die Hände gelegt, vor Gott geschwungen und verbrannt.**
+Mose nimmt je ein Stück von drei Brotsorten: einen Kuchen, einen Ölkuchen und einen dünnen Fladen. Er legt alles auf die Hände Aarons und seiner Söhne und schwingt es mit ihnen, nach Daʿat Mikra nacheinander, zuerst mit Aaron. Dann nimmt er es zurück und verbrennt es auf dem Altar.
+- *Was geschieht bei der tenufa?* Meist übersetzt man „Schwingung“. Milgrom und Kitchen verstehen ein Emporheben, Kitchen mit Verweis auf Ägypten. Nach Milgrom geht die Gabe dadurch aus dem Besitz der Opfernden in Gottes Besitz über.
+- *Warum wird der Schenkel verbrannt?* Sonst gehört er dem amtierenden Priester (7,33). Milgrom meint, Mose solle nicht als Priester gelten. Nach Daʿat Mikra hätte er Brust und Schenkel nicht allein aufessen können.
+
+**29 Die Brust des Widders erhält Mose als Anteil.**
+Einmal bekommt auch er eine Priestergabe (Hoffmann), denn er versieht in diesen Tagen das Amt des Hohepriesters (Daʿat Mikra). Milgrom betont die Grenze: Mose ist nur Priester auf Zeit, bis es rechtmäßige Priester gibt. Die Brust wird für sich geschwungen, weil sie nicht für den Altar bestimmt ist (Milgrom, ähnlich Hoffmann).
+
+**30 Mose besprengt Aaron, seine Söhne und ihre Kleider mit Salböl und Blut vom Altar.**
+Das Blut kann heiligen, weil es zuvor den Altar berührt hat und dadurch selbst heilig ist (Milgrom).
+- *Warum erst hier?* In Ex 29,21 steht die Besprengung vor der Schwingung. Hoffmann folgt Ramban: Sie war der letzte Schritt, der die Weihe vollendet. Auch für Daʿat Mikra gibt unser Kapitel den wirklichen Ablauf wieder, während Exodus alles zusammenfasst, was mit Blut und Öl geschieht.
+- *Wurde Aaron selbst besprengt?* Ja, sagt Daʿat Mikra: er und seine Kleider. Milgrom bezieht den Vers nur auf Aarons Kleider, da er selbst seit V. 12 geweiht ist. So las schon Wessely (bei Hoffmann).
+- *Waren Öl und Blut gemischt?* Daʿat Mikra und Milgrom nehmen es an, Ramban ließ es offen. Hoffmann neigt zu getrenntem Sprengen, weil das Öl für die Söhne zugleich die Salbung war.
+
+**31–32 Aaron und seine Söhne kochen das Fleisch im Hof und essen es dort mit dem Brot; Reste werden verbrannt.**
+„Eingang des Zeltes“ meint den Vorhof (Daʿat Mikra, Milgrom). Wie bei hochheiligen Opfern essen nur die Priester, und nur am heiligen Ort (Hoffmann, Daʿat Mikra). Anders als beim Dankopfer ist kein gesäuertes Brot dabei (Daʿat Mikra, Milgrom). Gegessen werden darf bis zum Morgen (Ex 29,34). Dass etwas übrig bleibt, setzt der Text voraus: Fünf Männer konnten die Menge kaum bewältigen (Hoffmann, Daʿat Mikra).
+
+**33 Sieben Tage lang sollen sie den Eingang des Zeltes nicht verlassen, denn so lange dauert ihre Einsetzung.**
+Gemeint ist der Vorhof (Daʿat Mikra). Alter weist auf ein Wortspiel hin: „Einsetzung“, „vollenden“ und „die Hand füllen“ haben im Hebräischen dieselbe Wurzel. Milgrom vergleicht die sieben Tage mit anderen Übergangszeiten im Leben, etwa nach der Geburt, bei der Hochzeit und in der Trauer.
+- *Galt das Verbot ohne Ausnahme?* Ramban beschränkt es auf die Zeit des Dienstes. Hoffmann widerspricht mit Hinweis auf V. 35: Verlangt ist ständiges Bleiben. Milgrom hält für wahrscheinlich, dass sie den Hof überhaupt nicht verließen. Daʿat Mikra nimmt an, dass sie für notwendige Bedürfnisse hinausgehen durften.
+
+**34 Was heute geschah, hat der Ewige zu tun geboten, um Sühne zu erwirken.**
+- *Wurde alles täglich wiederholt?* Die Opfer ja (Hoffmann, Daʿat Mikra, Milgrom), denn Ex 29,35–37 nennt sieben Tage. Nach den Weisen gilt das auch für die Salbung der Priester (Hoffmann); Milgrom stimmt mit Vorbehalt zu.
+- *Welche Sühne ist gemeint?* Hoffmann denkt mit den meisten Auslegern an das Sündopfer. Milgrom bezieht das Wort auf die übrigen Opfer, weil das Sündopfer hier dem Altar gilt. Daʿat Mikra sieht das Ziel darin, dass die Priester selbst frei von Schuld sind und dann für Israel Sühne erwirken können.
+
+**35 Tag und Nacht sollen sie bleiben und den Auftrag des Ewigen wahren, damit sie nicht sterben.**
+Der Zusatz „so ist mir geboten“ ist nötig, weil dieser Befehl in Ex 29 nicht steht (Hoffmann, Milgrom). Die Tage dienten auch dem Lernen: Aaron und seine Söhne sahen an Mose, wie man die Opfer darbringt (Daʿat Mikra).
+- *Was sollen sie wahren?* Hoffmann erwägt eine Bewachung des Heiligtums. Milgrom versteht: Gottes Verbote beachten, also nicht hinausgehen, das Zelt nicht betreten und nicht selbst am Altar amtieren. Daʿat Mikra hört eine ernste Warnung und erinnert an Nadab und Abihu, die kurz darauf etwas taten, was Gott nicht geboten hatte (10,1).
+
+**36 Aaron und seine Söhne tun alles, was der Ewige durch Mose geboten hat.**
+Der Schluss lobt sie: Sie ließen nichts aus (Daʿat Mikra). Bisher wurde an ihnen gehandelt, nun handeln sie zum ersten Mal selbst (Milgrom). Der Satz greift V. 4–5 auf und rahmt so das Kapitel (Alter, Milgrom). Leibtag vergleicht den Nasiräer in Num 6, einen Nichtpriester, der sich Gott weiht: Am Ende seiner Zeit steht eine Opferfeier, die dieser Weihe sehr ähnlich ist.

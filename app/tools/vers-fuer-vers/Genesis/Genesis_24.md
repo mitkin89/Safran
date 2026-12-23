@@ -17,7 +17,7 @@ Der Schwur gilt dem „Gott des Himmels und Gott der Erde“. Der Titel passt zu
 
 **4 Der Knecht soll in Abrahams Land und zu seiner Verwandtschaft gehen.**
 Die Worte erinnern an den ersten Ruf Gottes an Abraham (12,1; Alter, Daʿat Mikra). Damals musste er diese Heimat verlassen, nun schickt er für seinen Sohn dorthin.
-- *Muss die Frau aus der Familie stammen?* Nein, sagt Luzzatto mit Abarbanel. Die Familie hat Vorrang, doch notfalls genügt eine Frau aus der Stadt. Sonst hätte der Knecht gleich nach dem Haus Nahors gefragt, statt am Brunnen auf ein Zeichen zu warten. Daʿat Mikra nimmt an, dass Abraham eine Verwandte wünscht. Er nennt aber keinen Namen, weil die Frau auch in Glauben und Charakter geeignet sein muss.
+- *Muss die Frau aus der Familie stammen?* Nein, sagt Luzzatto mit Abarbanel. Die Familie hat Vorrang, doch notfalls genügt eine Frau aus der Stadt. Sonst hätte der Knecht, so Luzzattos Schüler A. Ch. Mainster, gleich nach dem Haus Nahors gefragt, statt am Brunnen auf ein Zeichen zu warten. Daʿat Mikra nimmt an, dass Abraham eine Verwandte wünscht. Er nennt aber keinen Namen, weil die Frau auch in Glauben und Charakter geeignet sein muss.
 
 **5–6 Der Knecht fragt nach, und Abraham warnt ihn streng.**
 Was geschieht, wenn die Frau nicht mitkommen will? Isaak darf auf keinen Fall in das Land der Väter zurückgebracht werden. Sarna erklärt das mit den Verheißungen: An Isaak hängen die Nachkommen ebenso wie der Besitz des Landes. Kein anderer Erzvater bleibt sein Leben lang dort. Auch in der Hungersnot wird Gott ihm die Reise nach Ägypten verbieten (26,2; Daʿat Mikra, Sarna).
@@ -65,7 +65,7 @@ Mit einem einzigen Krug muss sie die Strecke viele Male zurücklegen. Alter verg
 
 **21 Der Mann sieht staunend zu und schweigt.**
 Dass er sie nicht unterbricht, erklärt Daʿat Mikra mit seiner Ergriffenheit: So viel Güte hat er noch nie gesehen.
-- *Was will er noch wissen?* Ob sie zu Abrahams Familie gehört (Luzzatto). Durch bloßes Zusehen kann er das nicht erfahren. Er hält also seinen Dank zurück, bis er sie gefragt hat.
+- *Was will er noch wissen?* Ob sie zu Abrahams Familie gehört (Luzzatto nach seinem Schüler E. E. Igel). Durch bloßes Zusehen kann er das nicht erfahren. Er hält also seinen Dank zurück, bis er sie gefragt hat.
 
 **22 Er holt einen goldenen Nasenring und zwei Armreife hervor.**
 Mit den Gaben will er sich als großzügiger Gast empfehlen, bevor er nach einem Nachtlager fragt (Luzzatto). Sarna sieht darin auch einen Dank für die schwere Arbeit. Ein „Beka“ ist ein halber Schekel, etwa sechs Gramm (Sarna).
@@ -114,7 +114,7 @@ Jetzt erfährt man, dass der Knecht still „in seinem Herzen“ gebetet hat (Da
 
 **47–48 Zuerst die Frage, dann der Schmuck.**
 Das ist die auffälligste Abweichung vom ersten Bericht (V. 22–23).
-- *Warum dreht er die Reihenfolge um?* Hätte er gesagt, dass er eine Unbekannte beschenkte, so wüsste die Familie, dass auch eine andere Frau infrage kam. Das hätte V. 38 widersprochen (Luzzatto, ähnlich Sarna). Alter denkt an den Anstand: Die Familie soll nicht glauben, er habe Brautgeschenke gemacht, ohne nach der Herkunft zu fragen.
+- *Warum dreht er die Reihenfolge um?* Hätte er gesagt, dass er eine Unbekannte beschenkte, so wüsste die Familie, dass auch eine andere Frau infrage kam. Das hätte V. 38 widersprochen (Luzzatto nach seinem Schüler A. Ch. Mainster, ähnlich Sarna). Alter denkt an den Anstand: Die Familie soll nicht glauben, er habe Brautgeschenke gemacht, ohne nach der Herkunft zu fragen.
 - *Was fehlt sonst?* Gewicht und Material des Schmucks, denn beides können die Anwesenden sehen. Auch die Frage nach dem Nachtlager und Rebekkas Einladung lässt er aus, wohl um sie nicht in Verlegenheit zu bringen (Daʿat Mikra).
 
 „Tochter des Bruders meines Herrn“ ist weit gefasst. Rebekka ist Nahors Enkelin, und Enkel gelten als Kinder (Daʿat Mikra). Sarna versteht „Bruder“ allgemein als Verwandten.
@@ -140,7 +140,7 @@ Das Mahl, das er in V. 33 aufgeschoben hatte, holt er nun nach. Um die Abreise b
 **55 Bruder und Mutter wollen Rebekka noch behalten.**
 - *Wie lange?* Wörtlich steht dort „Tage oder zehn“. Luzzatto versteht mit Onkelos ein Jahr oder zehn Monate, ebenso Daʿat Mikra. Alter übersetzt mit etwa zehn Tagen, räumt aber ein, dass die längere Frist als Wunsch verständlicher wäre. Sarna nennt beide Deutungen, ohne zu entscheiden.
 - *Wozu?* Daʿat Mikra nennt den Brauch, der Braut Zeit für ihre Ausstattung zu geben, und den Verdacht, man habe auf weitere Geschenke gehofft.
-- *Wo ist Betuel?* Luzzatto führt an, er habe zu seinem Wort gestanden und keinen Aufschub gewollt. Daʿat Mikra nennt auch die Erklärung, der Abschied sei Mutter und Bruder schwerer gefallen.
+- *Wo ist Betuel?* Luzzatto (nach seinem Schüler A. Ch. Mainster) führt an, er habe zu seinem Wort gestanden und keinen Aufschub gewollt. Daʿat Mikra nennt auch die Erklärung, der Abschied sei Mutter und Bruder schwerer gefallen.
 
 **56 Der Knecht drängt zur Abreise.**
 Er hat ein Argument, dem man schwer widersprechen kann: Gott hat den Weg gelingen lassen, also soll der Mensch ihn nicht aufhalten.
@@ -167,7 +167,7 @@ Eigene Mägde zeigen ihren hohen Stand (Sarna, Daʿat Mikra). Für die Frauen is
 
 **64 Rebekka sieht Isaak und lässt sich vom Kamel herab.**
 Von beiden heißt es mit denselben Worten, dass sie aufblicken und sehen. Sarna schließt daraus auf ein Erkennen im selben Augenblick. Alter beachtet den Wechsel des Blicks: Isaak sieht aus der Ferne nur Kamele, Rebekka kurz darauf schon einen Mann.
-- *Warum steigt sie ab, bevor sie weiß, wer er ist?* Manche stellen den Vers hinter V. 65, so Ibn Esra (angeführt von Luzzatto und Daʿat Mikra). Luzzatto braucht das nicht: Der Knecht habe gesagt, dass sie bald am Ziel seien, und so habe sie in dem ersten Mann, der ihnen entgegenkam, Isaak vermutet. Daʿat Mikra sieht im raschen Absteigen eine Geste der Ehrerbietung.
+- *Warum steigt sie ab, bevor sie weiß, wer er ist?* Manche stellen den Vers hinter V. 65, so Ibn Esra (angeführt von Luzzatto und Daʿat Mikra). Luzzatto (nach seinem Schüler A. Ch. Mainster) braucht das nicht: Der Knecht habe gesagt, dass sie bald am Ziel seien, und so habe sie in dem ersten Mann, der ihnen entgegenkam, Isaak vermutet. Daʿat Mikra sieht im raschen Absteigen eine Geste der Ehrerbietung.
 
 **65 „Das ist mein Herr.“ Rebekka verhüllt sich.**
 Bisher war Abraham der Herr. Nun nennt der Knecht auch Isaak so, weil er der Erbe ist (Sarna, Daʿat Mikra).

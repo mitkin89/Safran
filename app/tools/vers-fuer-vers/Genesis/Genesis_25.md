@@ -66,7 +66,7 @@ Zwanzig Jahre haben beide gewartet (vgl. V. 26). Dabei hatte die Familie Rebekka
 **22 Die Kinder stoßen sich im Mutterleib, und Rebekka befragt Gott.**
 Das ungewöhnliche Verb beschreibt heftige Stöße und deutet den späteren Streit schon an (Sarna).
 - *„Wozu bin ich?“* Der Satz ist unvollständig. Er kann heißen: Wozu habe ich mir ein Kind gewünscht? Oder: Wozu lebe ich noch? Luzzatto und Sarna führen beides an. Alter hört einen abgebrochenen Ausruf.
-- *Wohin geht sie?* Luzzatto meint, sie habe an einem stillen Ort gebetet, vielleicht in Beer-Lahai-Roi, und dort Antwort erhalten. An diesen Ort denkt auch Sarna. Daʿat Mikra versteht eine Anfrage bei einem Propheten und führt den Midrasch an, der das Lehrhaus Schems und Ebers nennt. Warum nicht zu Abraham, dem Propheten (20,7)? Um ihn zu schonen, meinen die Tosafisten. Radak vermutet, dass sie gerade ihn fragte (beide in Daʿat Mikra).
+- *Wohin geht sie?* Luzzatto meint, sie habe an einem stillen Ort gebetet, vielleicht (so sein Schüler A. Ch. Mainster) in Beer-Lahai-Roi, und dort Antwort erhalten. An diesen Ort denkt auch Sarna. Daʿat Mikra versteht eine Anfrage bei einem Propheten und führt den Midrasch an, der das Lehrhaus Schems und Ebers nennt. Warum nicht zu Abraham, dem Propheten (20,7)? Um ihn zu schonen, meinen die Tosafisten. Radak vermutet, dass sie gerade ihn fragte (beide in Daʿat Mikra).
 
 **23 Zwei Völker sind in ihr, und der Ältere wird dem Jüngeren dienen.**
 Gottes Antwort hat die Form eines Gedichts. Sie erklärt die Unruhe als Kampf um den Vorrang (Sarna). Erfüllt sieht man sie in der Unterwerfung Edoms unter David (Luzzatto, Sarna) und unter Hyrkan (Luzzatto).
