@@ -7,7 +7,7 @@ document.documentElement.classList.add('web');
 { const m = document.createElement('meta'); m.name = 'viewport'; m.content = 'width=device-width, initial-scale=1'; if (!document.querySelector('meta[name=viewport]')) document.head.append(m); }
 // ---------- Verbindung zum Kern ----------
 if (top0 === window) {
-  const w = new Worker('j/core-' + V + '.js'); let n = 0; w.onerror = e => console.error('Kern:', e.message, e.filename, e.lineno);
+  const w = new Worker('j/core-' + V + '.js'); let n = 0; w.onerror = e => { console.error('Kern:', e.message, e.filename, e.lineno); window.__laden?.stufe('fehler'); }; w.onmessage = e => { if (e.data && e.data.stufe) window.__laden?.stufe(e.data.stufe); };
   w.postMessage({ base: new URL('.', location.href).href }); window.__safranKern = () => { const c = new MessageChannel(); w.postMessage({ port: c.port2, frame: ++n }, [c.port2]); return c.port1; };
 }
 const port = top0.__safranKern(), wait = new Map(), on = new Map(); let seq = 0;

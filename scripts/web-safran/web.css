@@ -36,3 +36,14 @@
   .web dialog { max-width: calc(100vw - 16px) !important; }
   .web #tab-search .bar input[id=sq] { flex: 1 1 100%; min-width: 0; }
 }
+/* Ladebalken (Farben wie die Oberfläche) */
+#webLaden { position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: #fbfaf7; color: #222; font: 16px/1.5 -apple-system, "Segoe UI", Inter, sans-serif; transition: opacity .4s; }
+#webLaden.weg { opacity: 0; pointer-events: none; }
+#webLaden img { width: 120px; margin-bottom: 6px; }
+#webLaden .wlBalken { width: min(320px, 74vw); height: 6px; border-radius: 3px; background: #00000018; overflow: hidden; }
+#webLaden .wlBalken i { display: block; height: 100%; width: 0; border-radius: 3px; background: #1f4e8c; }
+#webLaden .wlText { font-variant-numeric: tabular-nums; }
+#webLaden .wlZeit { min-height: 1.5em; font-size: 14px; opacity: .7; }
+#webLaden button { font: inherit; padding: 6px 16px; border-radius: 8px; border: 1px solid #8888; background: transparent; color: inherit; cursor: pointer; }
+:root[data-theme=dark] #webLaden { background: #1c1c1e; color: #eee; } :root[data-theme=dark] #webLaden .wlBalken { background: #ffffff22; } :root[data-theme=dark] #webLaden .wlBalken i { background: #7fa8dc; } :root[data-theme=dark] #webLaden img { filter: invert(1); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) #webLaden { background: #1c1c1e; color: #eee; } :root:not([data-theme=light]) #webLaden .wlBalken { background: #ffffff22; } :root:not([data-theme=light]) #webLaden .wlBalken i { background: #7fa8dc; } :root:not([data-theme=light]) #webLaden img { filter: invert(1); } }

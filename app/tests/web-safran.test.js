@@ -27,6 +27,13 @@ test('Wörterbücher: Nachschlagen, Vorschläge, Artikel zur Stelle; Suche; Noti
   assert.ok((await call('dict:lookup', 'Zitrone', null, true)).results.length > 3);
   await call('notes:save', { id: 'n1', ref: 'Genesis 1:1', text: 'Probe' }); assert.equal((await call('notes:list'))[0].text, 'Probe');
 });
+test('Verknüpfungen, Themen und Kommentare von Sefaria sind schon dabei, nur mit freier Lizenz, ohne christliche Themen', async () => {
+  assert.equal((await call('links:status')).complete, true); assert.equal((await call('topics:status')).complete, true); assert.ok((await call('links:section', 'Isaiah', '7')).length > 1000);
+  assert.ok((await call('topics:section', 'Genesis', '1', 1)).some(x => x.slug === 'creation')); assert.equal((await call('topics:get', 'abraham')).he, 'אברהם'); const slugs = (await call('topics:list')).map(x => x.s); assert.ok(!slugs.some(x => /jesus|christ|crucif/.test(x)));
+  const r = await call('links:texts', ['Ramban on Genesis 1:1', 'Ibn Ezra on Isaiah 7:14'], 'en', true); for (const x of Object.values(r)) assert.ok(x.items.length); assert.ok((await call('links:texts', ['Radak on Isaiah 7:14'], 'he', true))['Radak on Isaiah 7:14'].items.length);
+  const he = new Set((await call('off:library')).filter(x => x.kind === 'he').map(x => x.title)), n = a => [...he].filter(t => t.startsWith(a + ' on ')).length; assert.equal(n('Rashi'), 75); assert.equal(n('Radak'), 25); assert.equal(n('Ibn Ezra'), 29);
+  for (const x of JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/web-quellen/kommentare/index.json')))) { assert.match(x.license, x.kind === 'he' ? /^(Public Domain|PD|CC0|CC-BY(-SA|-NC)?|unknown)$/ : /^(Public Domain|PD|CC0|CC-BY(-SA|-NC)?)$/, x.title); assert.doesNotMatch(x.versionTitle, /McCaul/); }
+});
 test('geschützte Übersetzungen und Judaica-Artikel mit ungeklärter Schutzfrist fehlen', async () => {
   const bad = /Dawidowicz|Buber|Tur-Sinai|Zürcher|Elberfelder/; for (const e of Object.values(JSON.parse(TAB.lib['library.json']).entries)) assert.doesNotMatch(e.versionTitle, bad); for (const f in TAB.f) if (f.startsWith('bundled/own/')) assert.doesNotMatch(f, bad);
   const joseph = Object.values(JSON.parse(TAB.lib['library.json']).entries).filter(e => /Joseph Breuer/.test(e.versionTitle)); assert.equal(joseph.length, 4); // mit Erlaubnis der Breuer Foundation

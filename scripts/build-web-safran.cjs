@@ -30,12 +30,27 @@ const json = x => Buffer.from(JSON.stringify(x));
   const own = {}; for (const f of list) if (f.startsWith('bundled/own/')) own[nfc(f.slice(8))] = f;
   const missing = man.items.filter(x => !own[nfc(x.rel)]); if (missing.length) console.log(`${missing.length} Texte des Verzeichnisses liegen nicht im Git und fehlen: ${missing.slice(0, 5).map(x => x.rel).join('; ')}`); man.items = man.items.filter(x => own[nfc(x.rel)]);
   const entries = {}; for (const it of man.items) { if (it.hidden) continue; const rel = nfc(it.rel); entries[rel] = { rel, title: it.title, heTitle: it.heTitle || '', language: it.language, versionTitle: it.versionTitle, categories: it.categories, kind: it.kind, bytes: fs.statSync(path.join(APP, own[rel])).size, own: true, bundled: true, bundledHash: it.hash }; }
-  // Dazu, was sonst erst von Sefaria geladen wird und schon für web.cjs aufbereitet ist: Raschi (hebräisch; Genesis auch deutsch) und JPS 1985 zur Tora
-  const Q = n => JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(__dirname, 'web-quellen', n + '.json.gz')))), add = (title, kind, versionTitle, text, categories, more = {}) => { const rel = `own/${title}/${kind}/${versionTitle.replace(/[:?*"<>|\/\\]/g, '')}.json`, buf = json({ title, heTitle: '', language: kind === 'he' ? 'Hebrew' : 'English', versionTitle, sectionNames: Array.isArray(text[0]?.[0]) ? ['Chapter', 'Verse', 'Comment'] : ['Chapter', 'Verse'], text, ...more }); T.f['bundled/' + rel] = store(buf); entries[rel] = { rel, title, heTitle: '', language: kind === 'he' ? 'Hebrew' : 'English', versionTitle, categories, kind, bytes: buf.length, own: true, bundled: true, bundledHash: T.f['bundled/' + rel][0] }; man.items.push({ ...entries[rel], hash: entries[rel].bundledHash }); };
-  const rh = Q('rashi-he'), jp = Q('jps1985'), cat = man.items.find(x => x.title === 'Hertz on Exodus').categories;
-  for (const b of Object.keys(rh)) add('Rashi on ' + b, 'he', 'On Your Way', rh[b], cat, { license: 'Public Domain' });
-  add('Rashi on Genesis', 'de', 'Raschis Pentateuchkommentar, übersetzt von Selig Bamberger (Hamburg 1922), hg. von Igor Itkin', Q('rashi-genesis-de'), cat, { license: 'Public Domain' });
-  for (const b of Object.keys(jp)) add(b, 'en', 'Tanakh: The Holy Scriptures, published by JPS (1985)', jp[b], man.items.find(x => x.title === b).categories, { license: 'CC-BY-NC' });
+  // Dazu, was die App erst von Sefaria lädt, hier gleich dabei (scripts/web-quellen/): JPS 1985 zur Tora, Kommentare und Targume mit freier Lizenz
+  const QD = path.join(__dirname, 'web-quellen'), Q = n => JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(QD, n + '.json.gz')))), LK = require(path.join(APP, 'links.js')), safe = x => String(x || '_').replace(/[\\:*?"<>|\u0000-\u001f\/]/g, '_').replace(/^\.+$/, '_').replace(/[. ]+$/, '').slice(0, 150) || '_';
+  const extra = new Map(), add = (x, doc) => { const buf = json(doc), rel = `sef/${x.f || crypto.createHash('sha1').update(x.title + x.versionTitle).digest('hex').slice(0, 12)}.json`; T.lib[rel] = store(buf); entries[rel] = { rel, title: x.title, heTitle: x.heTitle || '', language: x.kind === 'he' ? 'Hebrew' : 'English', versionTitle: x.versionTitle, categories: x.categories, kind: x.kind, bytes: buf.length, web: true }; if (/ on /.test(x.title) && (!extra.has(x.title) || x.kind === 'he')) extra.set(x.title, doc); };
+  const jp = Q('jps1985'), jv = 'Tanakh: The Holy Scriptures, published by JPS (1985)'; for (const b of Object.keys(jp)) add({ title: b, kind: 'en', versionTitle: jv, categories: man.items.find(x => x.title === b).categories }, { title: b, language: 'English', versionTitle: jv, license: 'CC-BY-NC', sectionNames: ['Chapter', 'Verse'], text: jp[b] });
+  for (const x of JSON.parse(fs.readFileSync(path.join(QD, 'kommentare/index.json')))) add(x, JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(QD, 'kommentare', x.f + '.json.gz')))));
+  // ---------- Verknüpfungen: Lücken bei den Kommentaren schließt die App beim Lesen (fillCommentaryGaps); hier schon beim Bauen ----------
+  let links = 0; const filled = v => Array.isArray(v) ? v.some(y => String(y || '').trim()) : String(v || '').trim() !== '', sizes = {};
+  for (let i = 0; i < 8; i++) for (const part of zlib.gunzipSync(fs.readFileSync(path.join(QD, `verknuepfungen-${i}.tsv.gz`))).toString().split(/^#/m)) {
+    if (!part) continue; const cut = part.indexOf('\n'), book = part.slice(0, cut); let rows = part.slice(cut + 1).split('\n').filter(Boolean);
+    const known = new Set(); for (const l of rows) { const [, o, ty] = l.split('\t'); if (ty === 'commentary') known.add(LK.splitRef(o).book); }
+    for (const title of known) {
+      const d = title.endsWith(' on ' + book) && extra.get(title); if (!d) continue; const arr = Array.isArray(d.text) ? d.text : Array.isArray(d.text['']) ? d.text[''] : null; if (!arr) continue; const covered = new Set();
+      rows = rows.filter(l => { const [tail, o, ty] = l.split('\t'); if (ty !== 'commentary' || LK.splitRef(o).book !== title) return true; const sp = LK.splitRef(o); if (!LK.resolveText(d, sp.tail)) return false; const m = /^(\d+):(\d+)(?:-(\d+))?$/.exec(tail); if (m) for (let v = +m[2]; v <= +(m[3] || m[2]); v++) covered.add(m[1] + ':' + v); return true; });
+      arr.forEach((ch, c) => { if (Array.isArray(ch)) ch.forEach((v, j) => { if (filled(v) && !covered.has(`${c + 1}:${j + 1}`)) rows.push(`${c + 1}:${j + 1}\t${title} ${c + 1}:${j + 1}\tcommentary\tCommentary`); }); });
+    }
+    links += rows.length; T.lib[`links/by_book/${safe(book)}.tsv`] = store(rows.join('\n') + '\n'); sizes[safe(book) + '.tsv'] = T.lib[`links/by_book/${safe(book)}.tsv`][1];
+  }
+  T.lib['links/state.json'] = JSON.stringify({ done: Array.from({ length: 17 }, (_, i) => i), sizes });
+  // ---------- Themen: je 60 in einer Datei (Eintrag: Kennung, Größe, 1, Schlüssel darin) ----------
+  const TH = Q('themen'), packed = (dir, all, n) => { const ks = Object.keys(all).sort(); for (let i = 0; i < ks.length; i += n) { const part = ks.slice(i, i + n), s = store(json(Object.fromEntries(part.map(k => [k, all[k]])))); for (const k of part) T.lib[`topics/${dir}/${k}.json`] = [s[0], 1, 1, k]; } };
+  packed('t', TH.t, 60); packed('by_book', TH.b, 12); T.lib['topics/index.json'] = store(json(TH.index)); T.lib['topics/state.json'] = JSON.stringify({ complete: true, count: TH.index.length, total: TH.index.length });
   T.lib['library.json'] = JSON.stringify({ version: 1, entries });
   const shown = new Set(man.items.map(x => 'bundled/' + nfc(x.rel)));
   // ---------- Wörterbücher ----------
@@ -65,16 +80,23 @@ const json = x => Buffer.from(JSON.stringify(x));
       if (small && /^\.c?js$/.test(ext) && !f.includes('/')) MODULES.push([k, buf.toString()]);
     } else put(f, read(f));
   }
-  const main = read('main.js').toString(); MODULES.push(['main.js', main]);
+  const main = read('main.js').toString().replace('  try { base = await fillCommentaryGaps(book, chap, base); } catch { /* Ergänzung ist nur ein Zusatz */ }\n', ''); // schon beim Bauen erledigt
+  if (main.length === read('main.js').toString().length) throw new Error('main.js: links:section hat sich geändert'); MODULES.push(['main.js', main]);
   // ---------- Kern und Seite ----------
   const fn = ([k, s]) => `${JSON.stringify(k)}:function(module,exports,require,__dirname,__filename){${s}\n}`, uses = new Set(), byName = new Map(MODULES), walk = k => { if (uses.has(k) || !byName.has(k)) return; uses.add(k); for (const m of byName.get(k).matchAll(/require\('\.\/([^']+)'\)/g)) { walk(m[1]); walk(m[1] + '.js'); } }; walk('main.js'); walk('searchWorker.js');
   const tab = store(json(T)), core = [fs.readFileSync(path.join(SRC, 'vendor.js')), 'const MODULES={' + MODULES.filter(([k]) => uses.has(k)).map(fn).join(',\n') + '};', fs.readFileSync(path.join(SRC, 'core.js')).toString().replace('__TAB__', () => `s/${tab[0]}.gz`)].join('\n');
   const mods = '{' + ['preload.js', 'lib.js', 'sefaria.js'].map(k => `${JSON.stringify(k)}:function(module,exports,require){${read(k)}\n}`).join(',') + '}';
-  const V = crypto.createHash('sha1').update(core).update(json(JS)).update(html).update(fs.readFileSync(path.join(SRC, 'page.js'))).update(fs.readFileSync(path.join(SRC, 'web.css'))); for (const f of now) V.update(read(f)); const ver = V.digest('hex').slice(0, 10);
+  const V = crypto.createHash('sha1').update(core).update(json(JS)).update(html).update(fs.readFileSync(path.join(SRC, 'page.js'))).update(fs.readFileSync(path.join(SRC, 'web.css'))).update(fs.readFileSync(path.join(SRC, 'start.js'))); for (const f of now) V.update(read(f)); const ver = V.digest('hex').slice(0, 10);
   const page = fs.readFileSync(path.join(SRC, 'page.js')).toString().replace('__JS__', () => JSON.stringify(JS)).replace('__MODS__', () => mods).replace('__V__', ver);
   put(`j/core-${ver}.js`, Buffer.from(core)); put(`j/page-${ver}.js`, Buffer.from(page)); put('web.css', fs.readFileSync(path.join(SRC, 'web.css')));
   const out = html.replace(/<meta http-equiv="Content-Security-Policy"[^>]*>/, `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' https: blob:; script-src 'self' blob:; worker-src 'self' blob:; connect-src 'self' https:; object-src 'none'; form-action 'none'"><meta name="robots" content="noindex"><link rel="icon" href="logo.png">`)
-    .replace('<script src="theme.js">', `<script src="j/page-${ver}.js"></script>\n  <script src="theme.js">`).replace('</head>', '  <link rel="stylesheet" href="web.css">\n</head>').replace(/(<(?:script src|link rel="stylesheet" href)=")([^"]+)"/g, (m, a, f) => `${a}${J[f] || (f.startsWith('j/') ? f : f + '?v=' + ver)}"`);
+    .replace('<script src="theme.js">', `<script src="j/start-${ver}.js"></script>\n  <script src="theme.js">`)
+    .replace(/<body[^>]*>/, m => m + '\n  <div id="webLaden" role="status"><img src="logo.png" alt=""><div class="wlText">Safran</div><div class="wlBalken" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i></i></div><div class="wlZeit"></div></div>')
+    .replace('<script src="i18n-he.js">', `<script src="j/page-${ver}.js"></script>\n  <script src="i18n-he.js">`).replace('</head>', '  <link rel="stylesheet" href="web.css">\n</head>').replace(/(<(?:script src|link rel="stylesheet" href)=")([^"]+)"/g, (m, a, f) => `${a}${J[f] || (f.startsWith('j/') ? f : f + '?v=' + ver)}"`);
+  if (!out.includes('id="webLaden"') || !out.includes('j/page-')) throw new Error('library.html hat sich geändert: Ladebalken oder page.js nicht eingesetzt');
+  // Ladebalken: Größe jeder Datei beim Start (gepackt); die letzten Schritte im Kern zählen wie Dateien
+  const packedSize = b => zlib.gzipSync(b).length, GR = {}; for (const m of out.matchAll(/<script src="([^"]+)"/g)) if (!m[1].includes('start-')) GR[m[1]] = packedSize(fs.readFileSync(path.join(OUT, m[1]))) + 2000; GR.kern = packedSize(Buffer.from(core)); GR.verzeichnis = fs.statSync(path.join(OUT, 's', tab[0] + '.gz')).size; GR.bereit = 150000;
+  put(`j/start-${ver}.js`, Buffer.from(fs.readFileSync(path.join(SRC, 'start.js')).toString().replace('__GR__', () => JSON.stringify(GR))));
   put('index.html', Buffer.from(out)); put('library.html', Buffer.from(out));
-  console.log(`${files} Dateien, ${(bytes / 1e6).toFixed(1)} MB; ${Object.keys(entries).length} Texte (${drop.size} geschützte ausgelassen), ${dm.items.length} Wörterbücher (${closed} Judaica-Artikel ohne Text), Kern ${(core.length / 1e3).toFixed(0)} kB, Fassung ${ver}`);
+  console.log(`${files} Dateien, ${(bytes / 1e6).toFixed(1)} MB; ${Object.keys(entries).length} Texte (${extra.size} Kommentare von Sefaria; ${links} Verknüpfungen, ${TH.index.length} Themen; ${drop.size} geschützte ausgelassen), ${dm.items.length} Wörterbücher (${closed} Judaica-Artikel ohne Text), Kern ${(core.length / 1e3).toFixed(0)} kB, Fassung ${ver}`);
 })().catch(e => { console.error(e); process.exit(1); });

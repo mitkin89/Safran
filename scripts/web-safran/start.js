@@ -1,0 +1,25 @@
+// Ladebalken: läuft als Erstes. Der Anteil richtet sich nach der Größe der Dateien (GR, vom Bauskript), die Restzeit nach dem bisherigen Tempo.
+(() => {
+'use strict';
+const GR = __GR__, t0 = performance.now(), ready = {}; let sum = 0, shown = 0, over = false, last = t0;
+for (const k in GR) sum += GR[k];
+const TXT = { de: ['Safran wird geladen', 'noch etwa {} Sekunden', 'gleich fertig', 'Das Laden dauert ungewöhnlich lange oder ist fehlgeschlagen.', 'Neu laden'], en: ['Loading Safran', 'about {} seconds left', 'almost done', 'Loading is taking unusually long or has failed.', 'Reload'], he: ['Safran נטען', 'עוד כ־{} שניות', 'כמעט מוכן', 'הטעינה נמשכת זמן רב מהרגיל או נכשלה.', 'טעינה מחדש'] };
+let lang = 'de'; try { lang = localStorage.getItem('uiLang') || (/^de/i.test(navigator.language) ? 'de' : /^(he|iw)/i.test(navigator.language) ? 'he' : 'en'); } catch { /* ohne Speicher */ } const T = TXT[lang] || TXT.en;
+const done = () => { let n = 0; for (const k in ready) n += GR[k] || 0; return n / sum; }, box = () => document.getElementById('webLaden');
+const mark = k => { if (GR[k] && !ready[k]) { ready[k] = 1; last = performance.now(); } };
+document.addEventListener('load', e => { const s = e.target; if (s.tagName === 'SCRIPT') mark(s.getAttribute('src')); }, true);
+window.__laden = { stufe(s) { if (s === 'fehler') return fail(); mark(s); } };
+function fail() { const b = box(); if (!b || over) return; over = true; b.querySelector('.wlText').textContent = T[3]; b.querySelector('.wlZeit').innerHTML = ''; const n = document.createElement('button'); n.type = 'button'; n.textContent = T[4]; n.onclick = () => location.reload(); b.querySelector('.wlZeit').append(n); }
+function tick() {
+  if (over) return; const b = box(), now = performance.now();
+  if (document.querySelector('#tree .lib-item')) { over = true; if (b) { b.querySelector('.wlBalken i').style.width = '100%'; b.classList.add('weg'); setTimeout(() => b.remove(), 450); } return; }
+  if (b) {
+    const p = Math.min(.98, done()); shown = Math.max(shown, shown + (p - shown) * .25); const f = b.querySelector('.wlBalken'); f.firstElementChild.style.width = (shown * 100).toFixed(1) + '%'; f.setAttribute('aria-valuenow', Math.round(shown * 100));
+    b.dir = lang === 'he' ? 'rtl' : 'ltr'; b.querySelector('.wlText').textContent = `${T[0]} … ${Math.round(shown * 100)} %`;
+    const s = p > .06 ? (now - t0) / 1000 * (1 - p) / p : 0; if (now - t0 > 900) b.querySelector('.wlZeit').textContent = p >= .98 || (p > .06 && s < 1.5) ? T[2] : p > .06 ? T[1].replace('{}', Math.max(2, Math.round(s))) : '';
+    if (now - last > 45000) return fail();
+  }
+  setTimeout(tick, 80);
+}
+tick();
+})();

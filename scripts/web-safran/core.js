@@ -19,7 +19,9 @@ const url = id => `${BASE}s/${id}.gz`;
 // mitgelieferte Datei zu einem Pfad: /app/… direkt, die Texte der Bibliothek ohne Kopie aus bundled/
 const shipped = p => { if (p.startsWith('/app/')) return TAB.f[p.slice(5)]; if (!p.startsWith(LIB) || gone.has(p)) return undefined; const r = p.slice(LIB.length); return TAB.lib[r] || (r.startsWith('own/') ? TAB.f['bundled/' + r] : undefined); };
 const text = (buf, o) => { const enc = typeof o === 'string' ? o : o && o.encoding; return enc ? (/^utf-?8$/i.test(enc) ? new TextDecoder().decode(buf) : Buffer.from(buf).toString(enc)) : Buffer.from(buf.buffer, buf.byteOffset, buf.byteLength); };
-async function load([id, , kind]) {
+const packs = new Map(); // mehrere kleine Dateien in einer (Themen)
+async function load([id, , kind, key]) {
+  if (typeof key === 'string') { if (!packs.has(id)) { if (packs.size > 40) packs.delete(packs.keys().next().value); packs.set(id, load([id, 0, 1]).then(b => JSON.parse(new TextDecoder().decode(b)))); } return new TextEncoder().encode(JSON.stringify((await packs.get(id))[key])); }
   for (let i = 0; ; i++) {
     try { const r = await fetch(url(id)); if (!r.ok) throw new Error('HTTP ' + r.status); return new Uint8Array(await (kind === 2 ? r : new Response(r.body.pipeThrough(new DecompressionStream('gzip')))).arrayBuffer()); }
     catch (e) { if (i > 1) throw fail('EIO', id + ' ' + e.message); await new Promise(f => setTimeout(f, 400 * (i + 1))); }
@@ -174,8 +176,9 @@ function webDicts(D) {
 }
 
 // ---------- Start ----------
+const stage = s => { if (!wt.workerData && self.postMessage) self.postMessage({ stufe: s }); }; // für den Ladebalken
 async function boot(base) {
-  BASE = base; const t = await fetch(BASE + '__TAB__'); TAB = JSON.parse(await new Response(t.body.pipeThrough(new DecompressionStream('gzip'))).text());
+  BASE = base; stage('kern'); const t = await fetch(BASE + '__TAB__'); if (!t.ok) throw new Error('HTTP ' + t.status); TAB = JSON.parse(await new Response(t.body.pipeThrough(new DecompressionStream('gzip'))).text()); stage('verzeichnis');
   db = await openDb(); for (const [p, s] of Object.entries(TAB.lib)) if (typeof s === 'string') TAB.lib[p] = { inline: s };
   if (db) for (const p of await user.keys('/data/')) if (/^\/data\/[^/]+$/.test(p)) mem.set(p, await user.get(p));
   try { for (const p of JSON.parse(new TextDecoder().decode(mem.get('/data/.entfernt').d))) gone.add(p); } catch { /* nichts entfernt */ }
@@ -184,7 +187,7 @@ async function boot(base) {
 // Hat die Nutzerin eigene Texte hinzugefügt, gibt es ein eigenes Verzeichnis: die mitgelieferten Einträge darin immer auf den Stand des Servers bringen
 async function refreshIndex() {
   const p = LIB + 'library.json', u = await user.get(p); if (!u) return; let j; try { j = JSON.parse(new TextDecoder().decode(u.d)); } catch { return; }
-  const ship = JSON.parse(TAB.lib['library.json'].inline).entries, skip = new Set(j.skipBundled || []), own = Object.fromEntries(Object.entries(j.entries).filter(([, e]) => !e.bundled));
+  const ship = JSON.parse(TAB.lib['library.json'].inline).entries, skip = new Set(j.skipBundled || []), own = Object.fromEntries(Object.entries(j.entries).filter(([, e]) => !e.bundled && !e.web));
   j.entries = { ...Object.fromEntries(Object.entries(ship).filter(([k]) => !skip.has(k) && !own[k])), ...own }; await user.put(p, { d: bytes(JSON.stringify(j)), t: Date.now() });
 }
 let ready = null; const errOf = e => String((e && e.message) || e);
@@ -207,7 +210,7 @@ self.onmessage = e => {
     const early = []; self.onmessage = x => { if (pp._l.message) pp.emit('message', x.data.m); else early.push(x.data.m); };
     boot(m.base).then(() => { requireFrom('/app/x.js')('./' + m.start); early.forEach(x => pp.emit('message', x)); }).catch(x => self.postMessage({ m: { type: 'error', error: errOf(x) } })); return;
   }
-  if (m.base) ready = boot(m.base).then(refreshIndex).then(() => { requireFrom('/app/x.js')('./main.js'); return Promise.resolve(); });
+  if (m.base) ready = boot(m.base).then(refreshIndex).then(() => { requireFrom('/app/x.js')('./main.js'); stage('bereit'); }); if (m.base) ready.catch(e => self.postMessage({ stufe: 'fehler', text: errOf(e) }));
   if (m.port) connect(m.port, m.frame);
 };
 })();
